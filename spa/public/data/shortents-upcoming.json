@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T10:37:04.892Z",
+ "builtAt": "2026-12-11T10:47:08.434Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 20,
  "candidates": [
   {
-   "keyword": "21일 조희대 탄핵 유감",
+   "keyword": "21일 임시회의 탄핵 유감",
    "sources": [
     "nate"
    ],
-   "articles90": 39,
-   "recent20": 1,
-   "press": 36,
-   "firstArticleAt": "2026-12-11T09:10:00.000Z",
+   "articles90": 37,
+   "recent20": 0,
+   "press": 34,
+   "firstArticleAt": "2026-12-11T09:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,44 +43,12 @@
    ]
   },
   {
-   "keyword": "전국법관대표 임시회의 소집",
+   "keyword": "삼성, 구자욱 보상 박시후 지명",
    "sources": [
-    "daum"
-   ],
-   "articles90": 35,
-   "recent20": 1,
-   "press": 33,
-   "firstArticleAt": "2026-12-11T09:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전국법관대표, ‘조희대 대법원장 탄핵’ 안건 임시회의 21일 소집…유...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-11T10:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836542?sid=102"
-    },
-    {
-     "title": "전국법관대표 임시회의 21일 소집…목적은 '조희대 탄핵 유감 표명'",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-11T10:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982298?sid=102"
-    },
-    {
-     "title": "법관대표회의, 21일 임시회의…조희대 탄핵소추 의견 표명",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-11T10:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561039?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성 박시후 지명",
-   "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 22,
-   "recent20": 3,
+   "recent20": 1,
    "press": 22,
    "firstArticleAt": "2026-12-11T09:19:00.000Z",
    "exclusive": true,
@@ -107,47 +75,15 @@
    ]
   },
   {
-   "keyword": "강유정 교통법규 위반",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 12,
-   "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2026-12-11T09:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강유정, '스쿨존 위반' 사과…전별금 논란엔 \"매우 예외적 상황\"",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-11T10:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002470150?sid=100"
-    },
-    {
-     "title": "속도 위반부터 1억 전별금까지…강유정 답변은?",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-11T10:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370480?sid=100"
-    },
-    {
-     "title": "배현진, 강유정 교통위반 12건 추가 공개…\"상습 무법 운전자\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T10:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341045?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "천대엽 대법원장 권한대행",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-11T09:09:00.000Z",
+   "articles90": 16,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-11T09:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,99 +108,34 @@
    ]
   },
   {
-   "keyword": "강금실 국정원장 청문회",
+   "keyword": "일본 원숭이 펀치 사망",
    "sources": [
     "daum"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-11T09:33:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T09:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강금실, 친중 논란에 \"중국만 다닌 것 아냐...취임 하자마자 방미 추진...",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-11T10:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982305?sid=100"
+     "title": "전 세계 울린 ‘인형 껴안은 아기 원숭이’ 펀치, 두 살도 못 채우고 떠...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-11T10:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736001?sid=104"
     },
     {
-     "title": "강금실 \"반미? 전혀 아냐\"…북·중 핵잠 질문엔 '쩔쩔'",
-     "press": "news.jtbc.co.kr",
+     "title": "“인형 품고 버텼는데”…전 세계 울린 아기 원숭이 펀치, 끝내 하늘로",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-11T10:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001287167"
+    },
+    {
+     "title": "오랑우탄 인형으로 화제 된 일본 원숭이 ‘펀치’ 사망…생후 16개월",
+     "press": "khan.co.kr",
      "publishedAt": "2026-12-11T10:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525188?sid=100"
-    },
-    {
-     "title": "‘친북 성향’ 추궁…강금실 답변은?",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-11T10:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370469?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "왕즈이",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-11T09:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'57연승·시즌 12승 도전 마침표' 안세영, 왕즈이에 0-2 충격패…월드투...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-11T10:30:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436602"
-    },
-    {
-     "title": "한일전부터 켜진 빨간불…안세영 역전승이 허무해졌다, 왕즈이에 시즌 ...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-11T09:42:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/477/0000643538"
-    },
-    {
-     "title": "‘충격패’ 안세영, 왕즈이에게 패해 57연승 마감… 왕중왕전 탈락",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-11T09:27:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/396/0000763499"
-    }
-   ]
-  },
-  {
-   "keyword": "조원태 한진칼 최대주주 복귀",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T09:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조원태 한진그룹 회장, 한진칼 최대주주 복귀",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-11T10:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003496146?sid=103"
-    },
-    {
-     "title": "조원태 vs 호반, 칼 최대주주 지위두고 ‘엎치락 뒤치락’",
-     "press": "segye.com",
-     "publishedAt": "2026-12-11T09:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182430?sid=101"
-    },
-    {
-     "title": "조원태, 한 달 만에 '한진칼 최대주주' 탈환…호반과 0.36%p 차",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-11T09:34:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103086"
+     "link": "https://n.news.naver.com/mnews/article/032/0003488527?sid=103"
     }
    ]
   },
@@ -301,49 +172,87 @@
    ]
   },
   {
-   "keyword": "트럼프 시진핑 통화",
+   "keyword": "왕즈이",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T09:16:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T09:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"중국계 이민자 피살 관련 시진핑과 통화…유족 美 입국\"(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T09:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379020?sid=104"
+     "title": "'57연승·시즌 12승 도전 마침표' 안세영, 왕즈이에 0-2 충격패…월드투...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-11T10:30:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436602"
     },
     {
-     "title": "중국인 집단폭행 美 10대에…트럼프 “미성년자 종신형 가능해야”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T09:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776840?sid=104"
+     "title": "한일전부터 켜진 빨간불…안세영 역전승이 허무해졌다, 왕즈이에 시즌 ...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-11T09:42:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/477/0000643538"
     },
     {
-     "title": "트럼프 \"시진핑과 통화해 중국계 피살자 유족 美입국 지원\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-11T09:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855377?sid=104"
+     "title": "‘충격패’ 안세영, 왕즈이에게 패해 57연승 마감… 왕중왕전 탈락",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-11T09:27:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/396/0000763499"
     }
    ]
   },
   {
-   "keyword": "이상민 생중계 결정",
+   "keyword": "조원태 한진칼 최대주주 복귀",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T09:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조원태 한진그룹 회장, 한진칼 최대주주 복귀",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-11T10:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003496146?sid=103"
+    },
+    {
+     "title": "조원태 vs 호반, 칼 최대주주 지위두고 ‘엎치락 뒤치락’",
+     "press": "segye.com",
+     "publishedAt": "2026-12-11T09:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182430?sid=101"
+    },
+    {
+     "title": "조원태, 한 달 만에 '한진칼 최대주주' 탈환…호반과 0.36%p 차",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-11T09:34:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103086"
+    }
+   ]
+  },
+  {
+   "keyword": "이상민 내란 사건 생중계 결정",
    "sources": [
     "nate"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-11T09:14:00.000Z",
+   "firstArticleAt": "2026-12-11T09:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대법, 14일 이상민 전 행안부 장관 내란 사건 상고심 생중계",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-11T10:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409936?sid=102"
+    },
     {
      "title": "이상민 전 행안장관 내란 상고심 14일 생중계된다",
      "press": "khan.co.kr",
@@ -355,21 +264,15 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-11T09:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002445594?sid=102"
-    },
-    {
-     "title": "대법원, 14일 이상민 ‘내란 혐의’ 상고심 선고 생중계 결정",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-11T09:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571947?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1312,
-  "matched": 603,
-  "avgLeadMin": 525,
+  "flagged": 1313,
+  "matched": 600,
+  "avgLeadMin": 527,
   "recent": [
    {
     "keyword": "충남아산 변성환 감독 선임",
