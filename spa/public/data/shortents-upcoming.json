@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T11:37:27.538Z",
+ "builtAt": "2026-12-11T11:47:31.240Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,27 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
-  {
-   "keyword": "조희대 탄핵소추",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 35,
-   "recent20": 5,
-   "press": 25,
-   "firstArticleAt": "2026-12-11T10:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'5·18 발원지' 전남대 학생회 \"다수 의석 앞세워 조희대 탄핵 강행\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-11T11:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656895?sid=102"
-    },
-    {
-     "title": "천대엽 \"탄핵소추, 참담\"...법관대표회의 21일 임시회 소집",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T11:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445630?sid=102"
-    },
-    {
-     "title": "조희대 탄핵 심판 현실화…안태훈 \"헌법에 따른 정당한 탄핵\" 권영현 \"대...",
-     "press": "natv.go.kr",
-     "publishedAt": "2026-12-11T11:24:00.000Z",
-     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514796"
-    }
-   ]
-  },
   {
    "keyword": "웅진씽크빅 개인정보 유출",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
    "firstArticleAt": "2026-12-11T10:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "웅진씽크빅 해킹 피해 확산…스마트올·딸기콩까지 아동 개인정보 비상",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-11T11:44:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851309"
+    },
     {
      "title": "웅진씽크빅, API 탈취 해킹으로 고객 개인정보 추가 유출",
      "press": "businesspost.co.kr",
@@ -65,56 +40,50 @@
      "press": "sedaily.com",
      "publishedAt": "2026-12-11T11:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004692042?sid=101"
-    },
-    {
-     "title": "웅진씽크빅, 개인정보 추가 유출…보호자·자녀 이름 등 탈취",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-11T11:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982327?sid=102"
     }
    ]
   },
   {
-   "keyword": "수능 만점자",
+   "keyword": "10대 여성 다리 아래 던진 20대 구속",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-11T10:15:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-11T10:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "수능 성적표 배부…얼굴공개 만점자 \"AI 불신 없애고 싶어\"",
+     "title": "10대 여성 다리 밑으로 던지고 \"장난으로\"…20대 남성 구속",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T11:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935467?sid=102"
+     "publishedAt": "2026-12-11T11:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935476?sid=102"
     },
     {
-     "title": "\"AI發 불신 없애고 싶었다\"…얼굴 공개한 수능 만점자 박준혁군",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-11T11:10:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467370"
+     "title": "10대 女 다리 아래로 던진 20대 男 구속…법원 \"도주 우려\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-11T11:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219502?sid=102"
     },
     {
-     "title": "“AI 이기겠다”…이름 공개한 수능 만점자",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-11T11:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370502?sid=102"
+     "title": "10대 여성 다리 아래로 던지고 \"장난이었다\"…20대 남성 구속",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-11T11:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424215?sid=102"
     }
    ]
   },
   {
-   "keyword": "21일 임시회의 유감 표명",
+   "keyword": "조희대 탄핵 유감 표명 예정",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T10:09:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T10:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -125,16 +94,16 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002445630?sid=102"
     },
     {
-     "title": "전국법관대표 21일 임시회의…‘조희대 탄핵’ 유감 표명하나",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-11T11:18:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261211500208"
+     "title": "조희대 탄핵 심판 현실화…안태훈 \"헌법에 따른 정당한 탄핵\" 권영현 \"대...",
+     "press": "natv.go.kr",
+     "publishedAt": "2026-12-11T11:24:00.000Z",
+     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514796"
     },
     {
-     "title": "전국법관대표회의, 21일 임시회의 소집… '조희대 탄핵' 의견 표명",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-11T10:52:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456852"
+     "title": "[종합] 인천가정법원, 曺 탄핵 논의 없이 전체 회의 종료",
+     "press": "news.ifm.kr",
+     "publishedAt": "2026-12-11T11:12:00.000Z",
+     "link": "https://news.ifm.kr/news/articleView.html?idxno=487080"
     }
    ]
   },
@@ -143,10 +112,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T10:14:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T10:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,45 +140,12 @@
    ]
   },
   {
-   "keyword": "시국선언",
+   "keyword": "이용수 할머니 백수연",
    "sources": [
     "daum"
    ],
-   "articles90": 5,
+   "articles90": 21,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T10:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"오늘은 대법원장, 내일은 누구인가\"…충청권 대학가도 시국선언",
-     "press": "jbnews.com",
-     "publishedAt": "2026-12-11T11:26:00.000Z",
-     "link": "https://www.jbnews.com/news/articleView.html?idxno=1518182"
-    },
-    {
-     "title": "학생 개개인도 대자보 붙였다…대학가 시국선언 잇따라",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-11T11:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409943?sid=102"
-    },
-    {
-     "title": "[상식] 시국선언 뜻은…당면한 정세에 대한 입장을 밝히는 일",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-12-11T11:08:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=420301"
-    }
-   ]
-  },
-  {
-   "keyword": "이용수 할머니 백수연 축하해요",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 18,
-   "recent20": 3,
    "press": 4,
    "firstArticleAt": "2026-12-11T10:21:00.000Z",
    "exclusive": false,
@@ -236,78 +172,12 @@
    ]
   },
   {
-   "keyword": "왕즈이",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T10:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'저 자신을 이기지 못했다' 안세영, 왕즈이에 0-2 완패 후 눈물...\"더 강...",
-     "press": "maniareport.com",
-     "publishedAt": "2026-12-11T11:36:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/425/0000216042"
-    },
-    {
-     "title": "'공포의 대상, 세계 1위 안세영 천적은 왕즈이…58연승 저지는 훌륭한 ...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-11T11:30:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/117/0004132606"
-    },
-    {
-     "title": "\"안세영 넘었는가?\" 질문에…中 왕즈이 단호했다! \"한 번 이겼을 뿐이다...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T10:59:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/311/0002089140"
-    }
-   ]
-  },
-  {
-   "keyword": "천대엽 대법원장 권한대행",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T10:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "천대엽 \"탄핵소추, 참담\"...법관대표회의 21일 임시회 소집",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T11:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445630?sid=102"
-    },
-    {
-     "title": "천대엽 권한대행, 긴급 대법관회의 소집… \"참담한 심정 금할 수 없어\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-11T10:24:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456835"
-    },
-    {
-     "title": "대법원장 권한대행 체제…'대법관 공석' 사태 장기화 우려[여의뷰]",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-11T10:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001083405?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "한준호, 민주당 소명 의지 있다",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-11T10:31:00.000Z",
    "exclusive": false,
@@ -332,77 +202,13 @@
      "link": "https://n.news.naver.com/mnews/article/119/0003165619?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "제임스 네일",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T10:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "KIA, 네일·올러·카스트로와 재계약",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-11T10:43:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/056/0012311739"
-    },
-    {
-     "title": "\"13승·183이닝 던지고 20만 달러를 깎았다\"… 네일의 낭만이 완성한 '46...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-11T10:30:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/014/0005618033"
-    },
-    {
-     "title": "네일·올러·카스트로, 내년에도 호랑이 유니폼… KIA, 외인 전원 재계약",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-11T10:10:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/396/0000763501"
-    }
-   ]
-  },
-  {
-   "keyword": "독립 크리스마스 트리",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-11T10:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "Freedom 250 크리스마스 빌리지 개막 및 트리 점등식, 개회사 하는 미셸...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T10:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379076?sid=102"
-    },
-    {
-     "title": "불 밝힌 미국 독립 250주년 기념 크리스마스 트리",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T10:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379072?sid=102"
-    },
-    {
-     "title": "미국 독립 250주년 기념 크리스마스 트리 점등",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T10:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379069?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1316,
-  "matched": 602,
-  "avgLeadMin": 525,
+  "flagged": 1315,
+  "matched": 600,
+  "avgLeadMin": 524,
   "recent": [
    {
     "keyword": "트럼프, 미중 무역휴전 연장",
