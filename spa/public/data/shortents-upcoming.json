@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T17:19:38.893Z",
+ "builtAt": "2026-12-11T17:29:42.624Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-11T16:06:00.000Z",
    "exclusive": false,
@@ -41,45 +41,13 @@
      "link": "https://m.entertain.naver.com/article/213/0001411512"
     }
    ]
-  },
-  {
-   "keyword": "전현무 나 혼자 산다",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T15:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전현무, '트민남' 포기 선언...\"힘들어서 못 따라가겠다\" (나 혼자 산다...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T16:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089218"
-    },
-    {
-     "title": "김민 크리스마스 준비→구성환 고흥 먹방 투어, 다음주 '나 혼자 산다' ...",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-11T16:04:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306553"
-    },
-    {
-     "title": "\"귀여워서 안 뛸 수 없다\" 전현무, '번식장 구조견' 순무 근황 공개",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-11T15:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652460"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1322,
-  "matched": 591,
-  "avgLeadMin": 508,
+  "flagged": 1321,
+  "matched": 590,
+  "avgLeadMin": 509,
   "recent": [
    {
     "keyword": "이스라엘 정권교체 아이젠코트 취임",
