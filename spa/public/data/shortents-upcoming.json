@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T10:57:11.714Z",
+ "builtAt": "2026-12-11T11:07:16.541Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,31 +8,31 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "21일 임시회의 탄핵 유감",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 24,
+   "articles90": 18,
    "recent20": 2,
-   "press": 24,
-   "firstArticleAt": "2026-12-11T09:29:00.000Z",
+   "press": 18,
+   "firstArticleAt": "2026-12-11T09:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "전국법관대표회의, 21일 임시회의 소집… '조희대 탄핵' 의견 표명",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-11T10:52:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456852"
-    },
     {
      "title": "조희대 탄핵안 가결에…전국 법관대표 21일 임시회의",
      "press": "ajunews.com",
      "publishedAt": "2026-12-11T10:52:00.000Z",
      "link": "https://www.ajunews.com/view/20261211195004749"
+    },
+    {
+     "title": "전국법관대표회의, 21일 임시회의 소집… '조희대 탄핵' 의견 표명",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-11T10:52:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456852"
     },
     {
      "title": "전국법관대표, 21일 임시회의…‘조희대 탄핵’ 유감 표명할 듯",
@@ -43,34 +43,34 @@
    ]
   },
   {
-   "keyword": "삼성, 구자욱 보상 박시후 지명",
+   "keyword": "석유 최고가격 60원 인하",
    "sources": [
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 1,
-   "press": 20,
-   "firstArticleAt": "2026-12-11T09:28:00.000Z",
-   "exclusive": true,
+   "articles90": 16,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-11T09:38:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "프로야구 삼성, 구자욱 보상 선수로 좌완 박시후 지명",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-11T10:50:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/056/0012311759"
+     "title": "13차 석유 최고가격제…리터당 60원 인하",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-11T11:06:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546842"
     },
     {
-     "title": "삼성라이온즈, 구자욱 보상 선수로 좌완 투수 박시후 영입",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-11T10:32:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733419"
+     "title": "석유 최고가격 리터당 60원 인하⋯ 적용 기간도 2주로 ‘단축’",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-11T11:02:00.000Z",
+     "link": "https://www.viva100.com/article/20261211500732"
     },
     {
-     "title": "삼성, SSG 이적 구자욱 보상 선수로 좌완 박시후 지명",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T10:25:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/422/0000935456"
+     "title": "석유 최고가격 5개월 만에 내렸다…휘발유·경유·등유 60원씩 인하",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-11T10:46:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103088"
     }
    ]
   },
@@ -80,10 +80,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T09:31:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-11T09:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -113,7 +113,7 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-11T09:40:00.000Z",
    "exclusive": false,
@@ -140,14 +140,46 @@
    ]
   },
   {
-   "keyword": "조원태 한진칼 최대주주 복귀",
+   "keyword": "미국 크리스마스 트리 점등",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
+   "articles90": 17,
+   "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-11T09:34:00.000Z",
+   "firstArticleAt": "2026-12-11T09:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미국 독립 250주년 크리스마스 트리 점등식",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T10:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379071?sid=102"
+    },
+    {
+     "title": "미국 독립 250주년 기념 크리스마스 트리 점등",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T10:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379066?sid=102"
+    },
+    {
+     "title": "미국 독립 250주년 기념 트리 점등",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T10:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379074?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "조원태, 한진칼 최대주주 복귀",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T09:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,44 +204,88 @@
    ]
   },
   {
-   "keyword": "트럼프 시진핑 통화",
+   "keyword": "왕즈이",
    "sources": [
-    "signal.bz"
+    "google"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-11T09:45:00.000Z",
+   "firstArticleAt": "2026-12-11T09:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"소년 흉악범도 종신형 선고\"…소년범 처벌 강화",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-11T10:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982319?sid=104"
+     "title": "\"안세영 넘었는가?\" 질문에…中 왕즈이 단호했다! \"한 번 이겼을 뿐이다...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-11T10:59:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/311/0002089140"
     },
     {
-     "title": "트럼프 \"중국계 이민자 피살 관련 시진핑과 통화…유족 美 입국\"(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T09:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379020?sid=104"
+     "title": "'57연승·시즌 12승 도전 마침표' 안세영, 왕즈이에 0-2 충격패…월드투...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-11T10:30:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436602"
     },
     {
-     "title": "중국인 집단폭행 美 10대에…트럼프 “미성년자 종신형 가능해야”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T09:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776840?sid=104"
+     "title": "한일전부터 켜진 빨간불…안세영 역전승이 허무해졌다, 왕즈이에 시즌 ...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-11T09:42:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/477/0000643538"
+    }
+   ]
+  },
+  {
+   "keyword": "시진핑 G20 방미",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T09:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "시진핑, G20 참석차 13~16일 訪美… 트럼프 “무역전쟁 휴전 연장할 것”",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-11T10:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165620?sid=104"
+    },
+    {
+     "title": "중국 외교부 “시진핑, G20 참석차 美 마이애미 방문”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-11T10:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692031?sid=104"
+    },
+    {
+     "title": "시진핑 또 미국 간다, G20 정상회의 계기 트럼프와 회담",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-11T09:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424199?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1311,
-  "matched": 598,
-  "avgLeadMin": 527,
+  "flagged": 1309,
+  "matched": 596,
+  "avgLeadMin": 524,
   "recent": [
+   {
+    "keyword": "삼성 박시후 지명",
+    "hitKeyword": "삼성 박시후 지명",
+    "hitAt": "2026-12-11T20:00:00+09:00",
+    "leadMin": 73
+   },
+   {
+    "keyword": "삼성, 구자욱 보상 박시후 지명",
+    "hitKeyword": "삼성 박시후 지명",
+    "hitAt": "2026-12-11T20:00:00+09:00",
+    "leadMin": 13
+   },
    {
     "keyword": "충남아산 변성환 감독 선임",
     "hitKeyword": "충남아산 변성환 선임",
@@ -257,18 +333,6 @@
     "hitKeyword": "박상원 한화 FA 계약",
     "hitAt": "2026-12-11T18:30:00+09:00",
     "leadMin": 3
-   },
-   {
-    "keyword": "김수현, 지뢰 폭발 장병에 3억 기부",
-    "hitKeyword": "김수현 DMZ 장병 지원",
-    "hitAt": "2026-12-11T18:00:00+09:00",
-    "leadMin": 250
-   },
-   {
-    "keyword": "김수현, 3억 기부",
-    "hitKeyword": "김수현 DMZ 장병 지원",
-    "hitAt": "2026-12-11T18:00:00+09:00",
-    "leadMin": 230
    }
   ]
  }
