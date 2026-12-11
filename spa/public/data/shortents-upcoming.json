@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T00:48:06.481Z",
+ "builtAt": "2026-12-11T00:58:10.192Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 13,
  "candidates": [
+  {
+   "keyword": "코스피 급락, 매도 사이드카",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 95,
+   "recent20": 29,
+   "press": 80,
+   "firstArticleAt": "2026-12-11T00:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "코스피, 美 긴축·AI 투자 우려에 장 초반 4%대 급락 출발···매도 사이...",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-11T00:55:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645544"
+    },
+    {
+     "title": "코스피, 매도 사이드카 발동…美 반도체주 쇼크에 5,160선 후퇴",
+     "press": "news2day.co.kr",
+     "publishedAt": "2026-12-11T00:54:00.000Z",
+     "link": "https://www.news2day.co.kr/article/20261211500067"
+    },
+    {
+     "title": "美 증시 하락에 코스피 장 초반 3%대 낙폭…5100선으로 밀려",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-11T00:54:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1144079"
+    }
+   ]
+  },
   {
    "keyword": "뉴욕증시 급락",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 83,
-   "recent20": 38,
-   "press": 67,
-   "firstArticleAt": "2026-12-10T23:48:00.000Z",
+   "articles90": 77,
+   "recent20": 17,
+   "press": 64,
+   "firstArticleAt": "2026-12-11T00:05:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "AI 자금난 덮친 코스피…장 초반 4% 급락에 매도 사이드카",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-11T00:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571835?sid=101"
+     "title": "코스피, 美 긴축·AI 투자 우려에 장 초반 4%대 급락 출발···매도 사이...",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-11T00:55:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645544"
     },
     {
-     "title": "미국발 기술주 충격에 코스피 4% 급락…매도 사이드카",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-11T00:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001167566?sid=101"
+     "title": "비트코인 6400만원선 다시 붕괴…미 증시 급락·긴축 우려",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-11T00:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001890653?sid=101"
     },
     {
-     "title": "코스피 '5100선' 위태⋯美 긴축·AI 자금난에 4% 급락",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-11T00:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001083158?sid=101"
+     "title": "원·달러 환율, 美 증시 급락·긴축 우려에 1330.7원···9.5원↑",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-11T00:48:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156630"
     }
    ]
   },
@@ -47,30 +79,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 41,
-   "recent20": 11,
-   "press": 40,
+   "articles90": 43,
+   "recent20": 6,
+   "press": 42,
    "firstArticleAt": "2026-12-10T23:35:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
+     "title": "GD, YG 떠난 지 3년 만에 또 이적설…갤럭시코퍼레이션 \"사실무근\" [공식...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-11T00:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000497805"
+    },
+    {
+     "title": "“GD 매출 비중 75~80%” …갤럭시코퍼, 지드래곤 이적설에 선긋기 “사...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-11T00:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/016/0002735656"
+    },
+    {
      "title": "갤럭시코퍼레이션 \"지드래곤 전속계약 유효…이적설 사실무근\"",
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-11T00:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005855064?sid=103"
-    },
-    {
-     "title": "갤럭시코퍼레이션 \"지드래곤과 전속계약 유효…타 기획사 논의는 사실무...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T00:46:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000217"
-    },
-    {
-     "title": "갤럭시코퍼레이션, GD 이적설 부인 \"전속계약 유효...타 기획사와 접촉...",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-11T00:46:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62087"
     }
    ]
   },
@@ -79,30 +111,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 25,
-   "recent20": 7,
-   "press": 24,
+   "articles90": 33,
+   "recent20": 9,
+   "press": 31,
    "firstArticleAt": "2026-12-10T23:50:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "범여, 한준호 후보직 사퇴 요구… \"신뢰성 큰 의문\"·\"국민이 부적격 판...",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T00:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935219?sid=100"
+     "title": "서정욱 \"한준호 '결정적 한 방' 없다? 확실한 80방 있어\"[뉴스락]",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-11T00:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219286?sid=100"
     },
     {
-     "title": "조국혁신당 “이력 부풀리기 한준호 사퇴하라”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-11T00:38:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612110030?mtm_campaign=naver"
+     "title": "혁신당‧진보당 “한준호 자진 사퇴하라” 공식 요구",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-11T00:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014772?sid=100"
     },
     {
-     "title": "혁신당, 한준호 ‘자진 사퇴’ 요구…“이재명 정부에 부담 주지 말라”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-11T00:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311364?sid=100"
+     "title": "조국혁신당 '한준호 자진 사퇴' 요구, \"이재명 정부에 부담주지 말라\" :...",
+     "press": "huffingtonpost.kr",
+     "publishedAt": "2026-12-11T00:50:00.000Z",
+     "link": "https://www.huffingtonpost.kr/article/262841"
     }
    ]
   },
@@ -111,30 +143,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 10,
-   "press": 22,
+   "articles90": 37,
+   "recent20": 17,
+   "press": 30,
    "firstArticleAt": "2026-12-10T23:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국힘, 헌재 앞 현장 의총...“조희대 탄핵안 속전속결 기각해야”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-11T00:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014771?sid=100"
+     "title": "국민의힘, 헌법재판소에 조희대 대법원장 탄핵소추안 각하·기각 촉구",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-11T00:56:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245749"
     },
     {
-     "title": "野, 헌재 찾아 조희대 탄핵 신속심판 촉구 … \"2월 인사 전까지 결론 내...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-11T00:46:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/11/2026121150070.html"
+     "title": "[포토] 국민의힘 '대법원장 탄핵 기각하라'",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-11T00:54:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456658"
     },
     {
-     "title": "헌정사 첫 탄핵심판에…고대·한양대 학생회 시국선언",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-11T00:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005364617?sid=102"
+     "title": "국민의힘, 헌재 앞 비상 의총...\"조희대 탄핵 신속히 각하·기각해야\"",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-11T00:54:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570502"
+    }
+   ]
+  },
+  {
+   "keyword": "양현준, 셀틱 역전승 견인",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-10T23:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "양현준, 시즌 3호 골에 결승 PK 유도… 셀틱 역전승 견인",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-11T00:52:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321474"
+    },
+    {
+     "title": "양현준, 시즌 3호 골에 결승 PK 유도까지-셀틱 3연승 견인",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-11T00:28:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96740"
+    },
+    {
+     "title": "양현준, 유로파리그 헤딩 동점골에 PK 유도…팀 역전승 견인",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-11T00:16:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/028/0002836404"
     }
    ]
   },
@@ -143,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T23:25:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-10T23:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,41 +235,74 @@
    ]
   },
   {
-   "keyword": "양현준, 셀틱 역전승 견인",
+   "keyword": "출근하는 노경필 법원행정처장",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T23:36:00.000Z",
+   "articles90": 17,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T00:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "양현준, 시즌 3호 골에 결승 PK 유도까지-셀틱 3연승 견인",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-11T00:28:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96740"
+     "title": "탄핵 가결에 ‘새벽 급귀국’한 노경필, 이 넥타이 매고 곧장 출근",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-11T00:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839294?sid=102"
     },
     {
-     "title": "양현준, 유로파리그 헤딩 동점골에 PK 유도…팀 역전승 견인",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-11T00:16:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/028/0002836404"
+     "title": "출근하는 노경필 법원행정처장 '취재진 질문에는 묵묵부답'",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009339545?sid=102"
     },
     {
-     "title": "'韓 국가대표' 양현준이 다 했다! 동점골에 결승 PK 유도까지...\"기차처...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-11T00:00:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/109/0005652218"
+     "title": "'대법원장 대행 체제 돌입' 출근하는 노경필 법원행정처장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009339546?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "엔스케일",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-10T23:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"자금조달 난항 엔스케일, 데이터센터 부지 매각도 검토\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-11T00:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409758?sid=104"
+    },
+    {
+     "title": "'엔스케일 쇼크' 코스피 4%대 급락…장 초반 매도 사이드카",
+     "press": "news.bizwatch.co.kr",
+     "publishedAt": "2026-12-11T00:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/648/0000053458?sid=101"
+    },
+    {
+     "title": "[특징주] 엔스케일 美 데이터센터 공사 중단…삼성전기, 7%대 하락",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-11T00:10:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2659714"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1320,
+  "flagged": 1322,
   "matched": 627,
   "avgLeadMin": 473,
   "recent": [
