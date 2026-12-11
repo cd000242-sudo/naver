@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T21:21:10.301Z",
+ "builtAt": "2026-12-11T21:31:13.824Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,22 +11,22 @@
  "measured": 28,
  "candidates": [
   {
-   "keyword": "지예은 바타 결혼",
+   "keyword": "바타",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 9,
-   "recent20": 3,
+   "articles90": 8,
+   "recent20": 2,
    "press": 8,
    "firstArticleAt": "2026-12-11T20:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "건물주 기안84 돈도 많은데‥지예은 청첩장 받고 현타 “내게 결혼은 별...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-11T21:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196470"
+     "title": "지예은♥바타, “가장 따뜻한 12월” 결혼…유재석 사회·위댐보이즈 축...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-11T21:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001287191"
     },
     {
      "title": "바타와 결혼 지예은, 악의 없이 ‘나혼산’ 멤버들 광역 저격 “순간 다...",
@@ -43,44 +43,12 @@
    ]
   },
   {
-   "keyword": "국제유가",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T20:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중동 긴장 완화에 수요 둔화 우려까지…국제유가 6%↓",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-11T21:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211188?sid=104"
-    },
-    {
-     "title": "[美증시 특징주] 국제유가 급락에 항공주 폭등…연료비 부담 완화 기대...",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-11T21:10:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1144341"
-    },
-    {
-     "title": "네타냐후 퇴진에 국제유가 6% 안팎 급락…8월 초 이후 최저",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T20:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016495020?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "류현진",
    "sources": [
     "google"
    ],
    "articles90": 8,
-   "recent20": 7,
+   "recent20": 5,
    "press": 4,
    "firstArticleAt": "2026-12-11T20:10:00.000Z",
    "exclusive": false,
@@ -107,39 +75,71 @@
    ]
   },
   {
-   "keyword": "트럼프-푸틴, 두 차례 휴전",
+   "keyword": "지예은 나 혼자 산다",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 4,
-   "recent20": 0,
+   "articles90": 6,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T20:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "건물주 기안84 돈도 많은데‥지예은 청첩장 받고 현타 “내게 결혼은 별...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-11T21:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196470"
+    },
+    {
+     "title": "바타와 결혼 지예은, 악의 없이 ‘나혼산’ 멤버들 광역 저격 “순간 다...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-11T21:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196468"
+    },
+    {
+     "title": "기안84, 팬티 위생 논란에 “기괴해” 지예은 일침 “안 갈아입는 게 더...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-11T21:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196466"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 푸틴 휴전 합의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-11T20:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "버스 피격 25명 사망…\"두 차례 휴전 제안\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-11T21:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409986?sid=104"
+    },
+    {
+     "title": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T21:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445721?sid=104"
+    },
+    {
      "title": "트럼프 \"푸틴, 연말 연초 두차례 휴전 동의\"...크렘린 \"푸틴 제안\"",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-11T20:55:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002445719?sid=104"
-    },
-    {
-     "title": "트럼프 '휴전 동의' 발표한 날…키이우 도심서 장성 노린 차량 폭탄",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-11T20:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424250?sid=104"
-    },
-    {
-     "title": "트럼프 \"푸틴, 연말연시 두 차례 휴전 동의\"…포로 교환도",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T20:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935508?sid=104"
     }
    ]
   },
   {
-   "keyword": "우크라 차량 폭발 4명 사망",
+   "keyword": "우크라 키이우 차량 폭발 사망",
    "sources": [
     "nate"
    ],
@@ -173,7 +173,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1328,
+  "flagged": 1330,
   "matched": 595,
   "avgLeadMin": 508,
   "recent": [
