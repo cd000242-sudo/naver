@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T12:07:39.119Z",
+ "builtAt": "2026-12-11T12:17:42.384Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,194 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "주진모 민혜연 아들 임신",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T10:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "주진모♥민혜연, 결혼 7년 만에 찾아온 첫아이 성별은 '아들'… \"시상식...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-11T11:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000497998"
-    },
-    {
-     "title": "주진모♥민혜연, 결혼 7년만 첫 아이 성별 공개…“아들이기를 원해”",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-11T11:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003546425"
-    },
-    {
-     "title": "주진모♥민혜연, 2세 성별은 아들이었다..\"아들이길 원하긴했다\"[핫피플...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-11T11:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652404"
-    }
-   ]
-  },
-  {
    "keyword": "조희대 탄핵 논란",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T10:46:00.000Z",
+   "articles90": 8,
+   "recent20": 4,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T11:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "정성호 \"극에 달하면 뒤집혀\" 우려…참여연대 \"급박하게 탄핵\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-11T12:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656901?sid=100"
+    },
+    {
+     "title": "'직무 정지용' 탄핵?…남용 막을 해법은",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-11T12:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409956?sid=100"
+    },
     {
      "title": "'탄핵·한준호' 역풍에 李 지지율 5%p 급락…취임 후 최저 35%",
      "press": "news.tvchosun.com",
      "publishedAt": "2026-12-11T12:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000656897?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "러시아 우크라이나 공습",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T11:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"푸틴 기자회견 끝나자마자…\" 우크라 전역에 대규모 공습",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-11T12:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364918?sid=104"
     },
     {
-     "title": "[데일리안 오늘뉴스 종합] 曺탄핵안 통과 민주당, 남겨진 건 '전면 필버...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-11T11:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165625?sid=100"
+     "title": "러, 푸틴 회견 직후 대규모 공습...5명 사망·교량 타격",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T12:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445646?sid=104"
     },
     {
-     "title": "해외출장 재판관들 조기 귀국…헌재 ‘曺탄핵 심리’ 속도전",
-     "press": "donga.com",
-     "publishedAt": "2026-12-11T11:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769205?sid=102"
+     "title": "러, 푸틴 회견 직후 대규모 공습…우크라 최소 5명 숨져",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-11T11:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311772?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "주진모 민혜연 아들 임신",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T10:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'예비 아빠' 주진모, 2세 성별 확인 후 함박웃음⋯\"아들이길 원했다\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-11T12:14:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2659997"
+    },
+    {
+     "title": "주진모♥민혜연, 결혼 7년만 첫 아이 성별 공개…\"아들 원해\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-11T12:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005454321"
+    },
+    {
+     "title": "주진모♥민혜연, 결혼 7년 만에 찾아온 첫아이 성별은 '아들'… \"시상식...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-11T11:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000497998"
+    }
+   ]
+  },
+  {
+   "keyword": "이용수 할머니 백수연",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T10:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이용수 할머니 백수연 대구서 열려",
+     "press": "tbc.co.kr",
+     "publishedAt": "2026-12-11T12:16:00.000Z",
+     "link": "https://www.tbc.co.kr/news/view?pno=20261211153108AE00010&id=214480"
+    },
+    {
+     "title": "99세 생신 이용수 할머니 “젊은 세대 韓日 오가며 역사 배워야”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-11T12:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571963?sid=102"
+    },
+    {
+     "title": "백수 앞둔 이용수 할머니의 소망 \"위안부 역사관 새로 지어 후세에 진실...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-11T11:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000970948?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "시국선언",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T10:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "충남대·충북대 총학 \"보복탄핵 중단해야 \" 공동 시국선언",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T12:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016494957?sid=102"
+    },
+    {
+     "title": "\"오늘은 대법원장, 내일은 누구인가\"…충청권 대학가도 시국선언",
+     "press": "jbnews.com",
+     "publishedAt": "2026-12-11T11:26:00.000Z",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1518182"
+    },
+    {
+     "title": "학생 개개인도 대자보 붙였다…대학가 시국선언 잇따라",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-11T11:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409943?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호입니다 청문회 사과",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T11:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"청문회 도중 거짓말·말 바꾸기 10번...사과 53번\" [앵커리포트]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T11:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445634?sid=100"
+    },
+    {
+     "title": "위증 가능성 꺼내자 \"죄송합니다\"…한준호, 청문회서 또",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-11T11:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409945?sid=100"
+    },
+    {
+     "title": "\"형님, 한준호입니다\"…청문회 뒤 동료 의원들에게 보낸 메시지 내용은",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-11T11:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045407?sid=100"
     }
    ]
   },
@@ -79,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T10:44:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-11T11:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,103 +235,7 @@
    ]
   },
   {
-   "keyword": "한준호입니다 청문회 사과",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T11:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"청문회 도중 거짓말·말 바꾸기 10번...사과 53번\" [앵커리포트]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T11:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445634?sid=100"
-    },
-    {
-     "title": "\"형님, 한준호입니다\"…청문회 뒤 동료 의원들에게 보낸 메시지 내용은",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-11T11:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045407?sid=100"
-    },
-    {
-     "title": "위증 가능성 꺼내자 \"죄송합니다\"…한준호, 청문회서 또",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-11T11:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409945?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "러시아 우크라이나 공습",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T11:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "러, 푸틴 회견 직후 대규모 공습…우크라 최소 5명 숨져",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-11T11:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311772?sid=104"
-    },
-    {
-     "title": "러시아, 우크라 전역에 대규모 공습⋯젤렌스키 \"요격미사일 부족\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-11T11:44:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2659991"
-    },
-    {
-     "title": "러, 푸틴 회견 직후 대규모 공습…우크라 전역서 사상자 속출",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-11T11:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409947?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "이용수 할머니 백수연",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T10:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "백수 앞둔 이용수 할머니의 소망 \"위안부 역사관 새로 지어 후세에 진실...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-11T11:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970948?sid=102"
-    },
-    {
-     "title": "99세 이용수 할머니의 간절한 당부 \"위안부 역사 기억해주세요\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T11:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341090?sid=102"
-    },
-    {
-     "title": "이용수 할머니 백수연…“한일 오가며 역사 배워야”",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-11T11:20:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261211500211"
-    }
-   ]
-  },
-  {
-   "keyword": "아기 원숭이 펀치 사망",
+   "keyword": "펀치 사망",
    "sources": [
     "daum"
    ],
