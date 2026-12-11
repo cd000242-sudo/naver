@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T15:59:06.798Z",
+ "builtAt": "2026-12-11T16:09:11.153Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,21 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
   {
-   "keyword": "류현진",
+   "keyword": "전현무 나 혼자 산다",
    "sources": [
-    "signal.bz",
-    "google"
+    "daum"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T14:32:00.000Z",
+   "articles90": 12,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-11T14:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김민 크리스마스 준비→구성환 고흥 먹방 투어, 다음주 '나 혼자 산다' ...",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-11T16:04:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306553"
+    },
+    {
+     "title": "\"귀여워서 안 뛸 수 없다\" 전현무, '번식장 구조견' 순무 근황 공개",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-11T15:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652460"
+    },
+    {
+     "title": "기안84 \"진, 노래방에서 콘서트처럼 해서 놀라\" (나 혼자 산다)",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-11T15:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089215"
+    }
+   ]
+  },
+  {
+   "keyword": "류현진",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T14:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이서진, 류현진 아내 사랑에 “난 나한테 모든 걸 해주는 여자를 좋아하...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-11T16:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498026"
+    },
     {
      "title": "‘비서진’ 배지현 “류현진, 싸워도 쿨해” [TV나우]",
      "press": "tvdaily.co.kr",
@@ -34,27 +71,28 @@
      "press": "starnewskorea.com",
      "publishedAt": "2026-12-11T15:31:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003494883"
-    },
-    {
-     "title": "'비서진' 류현진·배지현, 인천 30년 단골 삼겹살 맛집 회식",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-11T15:10:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306543"
     }
    ]
   },
   {
    "keyword": "바타",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-11T14:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'바타♥' 지예은, 기안84에 팩폭 \"결혼할 수 있겠냐…팬티 안 갈아입는...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-11T16:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411512"
+    },
     {
      "title": "'바타♥' 지예은, 기안84 '팬티 논란'에 경악 \"오빠가 기괴해\"",
      "press": "osen.co.kr",
@@ -66,76 +104,38 @@
      "press": "starnewskorea.com",
      "publishedAt": "2026-12-11T15:27:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003494882"
-    },
-    {
-     "title": "지예은♥바타, 오늘 유재석 사회로 결혼…동갑내기 부부 탄생 [MD투데이...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-11T15:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004132678"
     }
    ]
   },
   {
-   "keyword": "조희대 대법원장 탄핵 논란",
+   "keyword": "지예은 팬티 논란",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-11T15:00:00.000Z",
+   "firstArticleAt": "2026-12-11T15:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌재, 탄핵심판 맡을 주심 배당… 14일 첫 재판관 전원 회의",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-11T15:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014953?sid=102"
+     "title": "'바타♥' 지예은, 기안84에 팩폭 \"결혼할 수 있겠냐…팬티 안 갈아입는...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-11T16:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411512"
     },
     {
-     "title": "尹탄핵엔 응원봉, 曺탄핵엔 대자보…달라진 청년 민심, 왜?",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-11T15:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144207?sid=100"
+     "title": "'바타♥' 지예은, 기안84 '팬티 논란'에 경악 \"오빠가 기괴해\"",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-11T15:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652454"
     },
     {
-     "title": "[주간政談<상>] 한준호 거짓말 논란…\"어떤 기사 나올지 감도 안 왔다\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-11T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561044?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "박상수 박상우 상무 승진",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T15:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "두산그룹, 오너 5세 나란히 임원 승진…반도체·신사업 맡는다",
-     "press": "greened.kr",
-     "publishedAt": "2026-12-11T15:51:00.000Z",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=357269"
-    },
-    {
-     "title": "두산家 5세 경영 본격화… 박상수·박상우 상무 승진",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-11T15:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014935?sid=101"
-    },
-    {
-     "title": "두산 오너 5세 박상수·박상우 나란히 상무 승진…반도체·미래사업 담...",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-11T15:44:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779826"
+     "title": "기안84, 지예은 \"팬티 좀 갈아입어\" 팩폭에 백기..\"매일 갈아입겠다\"",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-11T15:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004474513"
     }
    ]
   },
@@ -145,7 +145,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-11T14:45:00.000Z",
    "exclusive": false,
@@ -170,43 +170,11 @@
      "link": "https://n.news.naver.com/mnews/article/001/0016494983?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "러시아 우크라이나 공습",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T14:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "러, 우크라 자포리자 버스 공습···20명 사망",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-11T15:58:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779837"
-    },
-    {
-     "title": "‘우크라 영웅’ 원스타, 도심 차량폭발로 사망…“러시아 공작 추정”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-11T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890757?sid=104"
-    },
-    {
-     "title": "러시아 미사일 공습에 우크라이나 민간 피해…하루 만에 25명 부상",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-11T14:36:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631179"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1321,
+  "flagged": 1323,
   "matched": 594,
   "avgLeadMin": 508,
   "recent": [
