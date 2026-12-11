@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T01:08:14.028Z",
+ "builtAt": "2026-12-11T01:18:17.474Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "코스피 급락, 매도 사이드카",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 95,
-   "recent20": 14,
-   "press": 82,
+   "articles90": 97,
+   "recent20": 11,
+   "press": 84,
    "firstArticleAt": "2026-12-11T00:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "FOMC 후폭풍에 AI 우려까지…매도 사이드카 코스피, 3%대 하락세 [시황]",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-11T01:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165301?sid=101"
+     "title": "'매도 사이드카 발동' 코스피 … 기관·외인은 '팔자' 개인은 1조대 폭풍...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-11T01:16:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150092.html"
     },
     {
-     "title": "코스피, 장 초반 3%대 하락하며 5100선…삼전닉스 약세",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-11T01:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855082?sid=101"
+     "title": "[포토] 개장 7분 만에 매도 사이드카...코스피 4%대 급락",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-11T01:16:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150094.html"
     },
     {
-     "title": "[위클리오늘] 코스피 5100선 출발···환율 1330원대",
-     "press": "weeklytoday.com",
-     "publishedAt": "2026-12-11T01:02:00.000Z",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805272"
+     "title": "코스피, AI 투자·긴축 공포에 5100선 추락…매도 사이드카 발동",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-11T01:12:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733350"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 기각 촉구",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 51,
+   "recent20": 16,
+   "press": 43,
+   "firstArticleAt": "2026-12-10T23:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국힘, 헌재 앞 의총⋯\"헌정사 초유 '대법원장 탄핵' 즉각 기각\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-11T01:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001083171?sid=100"
+    },
+    {
+     "title": "국힘, 오늘 '曺탄핵안 규탄' 헌재 앞 의총·장외집회 총력전",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-11T01:16:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789042"
+    },
+    {
+     "title": "헌재 향한 국힘…\"曺 탄핵안 정답은 각하·기각\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-11T01:16:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2029904"
+    }
+   ]
+  },
+  {
+   "keyword": "12월 수출 역대 최대",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 47,
+   "recent20": 13,
+   "press": 40,
+   "firstArticleAt": "2026-12-11T00:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "수출 사상 최대 랠리에도 반도체 쏠림…현대차·기아·POSCO홀딩스 온도...",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-11T01:16:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513271"
+    },
+    {
+     "title": "12월 1~10일 수출액 50조 원 넘어 '역대 최대'…절반은 반도체",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-11T01:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000970801?sid=101"
+    },
+    {
+     "title": "12월 초순 수출 377억달러 역대 최대…반도체 48.1% 차지",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-11T01:12:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=405957"
     }
    ]
   },
@@ -48,158 +112,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 42,
+   "articles90": 31,
    "recent20": 3,
-   "press": 42,
-   "firstArticleAt": "2026-12-10T23:39:00.000Z",
+   "press": 31,
+   "firstArticleAt": "2026-12-10T23:49:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "갤럭시, 지드래곤 이적설 두 번째 부인…“새 음악 함께 준비”[공식]",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-11T01:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001287053"
+    },
+    {
+     "title": "갤럭시코퍼레이션 “GD 전속계약 유효…타사 논의 사실 무근”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-11T01:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/011/0004691818"
+    },
     {
      "title": "갤럭시코퍼레이션, 지드래곤 이적설에 \"전속계약 현재 유효\"",
      "press": "ize.co.kr",
      "publishedAt": "2026-12-11T01:05:00.000Z",
      "link": "https://m.entertain.naver.com/article/465/0000021649"
-    },
-    {
-     "title": "GD, YG 떠난 지 3년 만에 또 이적설…갤럭시코퍼레이션 \"사실무근\" [공식...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-11T00:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000497805"
-    },
-    {
-     "title": "“GD 매출 비중 75~80%” …갤럭시코퍼, 지드래곤 이적설에 선긋기 “사...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-11T00:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/016/0002735656"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 기각 촉구",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 45,
-   "recent20": 15,
-   "press": 37,
-   "firstArticleAt": "2026-12-10T23:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국힘, 헌재 앞 의총서 조희대 탄핵 반발…\"신속히 각하·기각해야\"",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-11T01:06:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=758812"
-    },
-    {
-     "title": "헌재 찾은 국힘 \"내년 2월 법관 인사 전 조희대 탄핵 결론 내달라\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-11T01:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005617768?sid=100"
-    },
-    {
-     "title": "헌재 찾은 국힘 \"조희대 탄핵안 속전속결 각하·기각해야\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-11T01:06:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449137"
-    }
-   ]
-  },
-  {
-   "keyword": "12월 수출 역대 최대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 38,
-   "recent20": 17,
-   "press": 33,
-   "firstArticleAt": "2026-12-11T00:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "반도체 수출 243.8% 급증…이달 1~10일 수출액 역대 최대",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-11T01:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395953?sid=101"
-    },
-    {
-     "title": "12월 초순 수출 377억 달러로 83.4%↑...반도체 수출 역대최대",
-     "press": "efnews.co.kr",
-     "publishedAt": "2026-12-11T01:04:00.000Z",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134695"
-    },
-    {
-     "title": "[속보] '또 역대 최대' 반도체 힘으로 12월 1∼10일 수출 377억달러",
-     "press": "economist.co.kr",
-     "publishedAt": "2026-12-11T01:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/243/0000107043?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호, 직무 전문성 논란",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 22,
-   "recent20": 4,
-   "press": 20,
-   "firstArticleAt": "2026-12-10T23:56:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조국혁신당, 한준호 행안부 장관 후보자 사퇴 촉구⋯\"신뢰·전문성 모두...",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-11T01:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001083170?sid=100"
-    },
-    {
-     "title": "'친여' 혁신당, 한준호 사퇴 공식요구…\"청문회로 의문만 커져\"",
-     "press": "kado.net",
-     "publishedAt": "2026-12-11T00:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000216527?sid=100"
-    },
-    {
-     "title": "[속보] 조국혁신당, \"한준호, 이재명 정부에 부담 주지 말고 자진 사퇴...",
-     "press": "jmbc.co.kr",
-     "publishedAt": "2026-12-11T00:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/659/0000049480?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "출근하는 노경필 법원행정처장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T00:04:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[단독] '새벽 귀국' 노경필, 법원 내부망에 글...\"비통한 심정 금할 수 ...",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T01:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445320?sid=102"
-    },
-    {
-     "title": "급귀국한 노경필 법원행정처장...‘헌법 넥타이’ 매고 출근",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-11T01:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014773?sid=102"
-    },
-    {
-     "title": "탄핵 가결에 ‘새벽 급귀국’한 노경필, 이 넥타이 매고 곧장 출근",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-11T00:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839294?sid=102"
     }
    ]
   },
@@ -208,13 +144,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 1,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-10T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "양현준, 머리로 동점골 넣고 결승 PK까지 유도...셀틱 역전승 견인",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-11T01:15:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/018/0006423910"
+    },
     {
      "title": "양현준, 시즌 3호 골에 결승 PK 유도… 셀틱 역전승 견인",
      "press": "jeonmae.co.kr",
@@ -226,12 +168,38 @@
      "press": "mediafine.co.kr",
      "publishedAt": "2026-12-11T00:28:00.000Z",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96740"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호, 청문회 날 제주 명예도민 수여",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-10T23:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘거짓-과장 논란’ 한준호, 청문회날 제주 명예도민 됐다",
+     "press": "donga.com",
+     "publishedAt": "2026-12-11T00:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769061?sid=100"
     },
     {
-     "title": "양현준, 유로파리그 헤딩 동점골에 PK 유도…팀 역전승 견인",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-11T00:16:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/028/0002836404"
+     "title": "배우자 감귤밭 논란 속…한준호, 청문회 날 제주 명예도민 수여안 통과",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-11T00:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005776433?sid=100"
+    },
+    {
+     "title": "‘학력·경력 논란’ 한준호, 청문회날 제주 명예도민 됐다",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-11T00:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571831?sid=100"
     }
    ]
   },
@@ -248,7 +216,7 @@
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 주민센터서 전입신고 마쳐",
+     "title": "靑관저 입주한 李, 종로구민 됐다…전입신고",
      "press": "donga.com",
      "publishedAt": "2026-12-11T01:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003769066?sid=100"
@@ -257,13 +225,13 @@
      "title": "청와대 관저 입주한 이 대통령, '전입신고 합니다'",
      "press": "newsis.com",
      "publishedAt": "2026-12-11T00:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014377336?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/003/0014377338?sid=100"
     },
     {
-     "title": "전입신고 마친 이재명 대통령",
+     "title": "청와대 관저 입주한 이 대통령, 전입신고",
      "press": "newsis.com",
      "publishedAt": "2026-12-11T00:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014377339?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/003/0014377342?sid=100"
     }
    ]
   }
