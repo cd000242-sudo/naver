@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T14:48:39.394Z",
+ "builtAt": "2026-12-11T14:58:42.740Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -10,38 +10,6 @@
  },
  "measured": 27,
  "candidates": [
-  {
-   "keyword": "류현진 비서진 배지현",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 5,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T14:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김광규 \"류현진과 사우나 같이 해…혹등고래 올라오는 줄\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T14:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009341130"
-    },
-    {
-     "title": "\"사춘기 남학생, 꼴도 보기 싫어\" 이서진, 류현진 모교 방문에 질색 팔...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-11T14:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003494875"
-    },
-    {
-     "title": "류현진, 이서진·김광규 지각 지적…\"형님 아니었으면 집합\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T14:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009341129"
-    }
-   ]
-  },
   {
    "keyword": "키이우 차량 폭발",
    "sources": [
@@ -107,6 +75,38 @@
    ]
   },
   {
+   "keyword": "현대캐피탈 3연승",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T13:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대캐피탈, 허수봉 20득점 활약 속 3연승 가도",
+     "press": "stnsports.co.kr",
+     "publishedAt": "2026-12-11T14:38:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/450/0000155934"
+    },
+    {
+     "title": "'허수봉 클러치 맹폭·블로킹 12-4 압도' 현대캐피탈, KB손보 꺾고 3연승...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-11T14:04:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436611"
+    },
+    {
+     "title": "현대캐피탈, KB손보 꺾고 선두 유지…흥국생명은 진땀승",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-11T13:48:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/055/0001409971"
+    }
+   ]
+  },
+  {
    "keyword": "전화",
    "sources": [
     "google"
@@ -131,17 +131,17 @@
      "link": "https://m.entertain.naver.com/article/109/0005652434"
     },
     {
-     "title": "'굿파트너2' 권혁, 학원 문 닫고 사라져...김소은, 전화했지만 \"없는 번...",
-     "press": "slist.kr",
+     "title": "그린피스, 메타엠에 발목···계약 종료 뒤 15명 휴대전화번호 유출",
+     "press": "nbntv.co.kr",
      "publishedAt": "2026-12-11T13:34:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789152"
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028889"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1320,
+  "flagged": 1319,
   "matched": 597,
   "avgLeadMin": 513,
   "recent": [
