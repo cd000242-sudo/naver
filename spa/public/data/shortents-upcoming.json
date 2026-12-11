@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T04:40:16.364Z",
+ "builtAt": "2026-12-11T04:50:19.852Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 29,
  "candidates": [
   {
-   "keyword": "강유정 인사청문회",
+   "keyword": "강유정 후보자 인사청문회",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 57,
-   "recent20": 18,
+   "articles90": 61,
+   "recent20": 13,
    "press": 23,
-   "firstArticleAt": "2026-12-11T03:20:00.000Z",
+   "firstArticleAt": "2026-12-11T03:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강유정 인사청문회, 여야 모두 '스쿨존 법규 위반' 질타…\"송구하다\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-11T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144144?sid=102"
+     "title": "강유정 스쿨존 속도위반 도마…與野 한목소리 질타",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-11T04:48:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261211022092024"
     },
     {
-     "title": "목깁스 하고 인사청문회 참석한 조은희 국민의힘 의원 [TF포착]",
+     "title": "강유정, 교통법규 26회 위반에 \"이유 막론하고 송구\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-11T04:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982240?sid=100"
+    },
+    {
+     "title": "강유정 \"한국 문화가 세계로 뻗어 나갈 수 있게 할 것\" [TF사진관]",
      "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-11T04:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000560870?sid=100"
-    },
-    {
-     "title": "강유정, 스쿨존 속도위반·세금 체납 지적에 \"송구\"",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-11T04:34:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261211508410?OutUrl=naver"
-    }
-   ]
-  },
-  {
-   "keyword": "김유정 1억 기부",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 15,
-   "recent20": 7,
-   "press": 14,
-   "firstArticleAt": "2026-12-11T03:13:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김유정, 독립운동 교육·후손 지원에 1억 원 기부…두 차례 나눠 전달",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-11T04:38:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251496"
-    },
-    {
-     "title": "日여행 사진에 비난 쏟아졌는데…김유정 뒤늦게 드러난 선행",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-11T04:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275867?sid=103"
-    },
-    {
-     "title": "김유정, 조용히 나눴다…뒤늦게 알려진 통 큰 기부 [투데이픽]",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-11T04:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330913"
+     "publishedAt": "2026-12-11T04:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000560889?sid=100"
     }
    ]
   },
@@ -79,24 +47,24 @@
    "sources": [
     "daum"
    ],
-   "articles90": 13,
+   "articles90": 14,
    "recent20": 4,
-   "press": 13,
+   "press": 14,
    "firstArticleAt": "2026-12-11T03:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "작년 일자리 24만 개 증가‥건설업, 집계 이래 가장 많이 감소",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-11T04:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541528?sid=101"
+    },
+    {
      "title": "지난해 일자리 24만 개 증가…건설업 역대 최다폭 감소",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-11T04:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000935297?sid=101"
-    },
-    {
-     "title": "작년 일자리 0.9% 증가 그쳐…건설업 역대 최대 감소",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-11T04:32:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467340"
     },
     {
      "title": "20대 일자리, 3년 연속 감소...국가데이터처, \"신규 채용 일자리 감소가...",
@@ -107,99 +75,66 @@
    ]
   },
   {
-   "keyword": "광주 문성고등학교",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-11T03:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "AI 부정행위 의심 속 ‘정면 돌파’ 택한 수능 만점자...광주 문성고 박...",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-11T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136199?sid=102"
-    },
-    {
-     "title": "광주 문성고 박준혁, 2027학년도 수능 만점…전국 4명 중 1명",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-11T04:30:00.000Z",
-     "link": "https://www.ajunews.com/view/20261211132244735"
-    },
-    {
-     "title": "전남광주 통합 첫 수능 만점자…전국 4명 중 1명 배출",
-     "press": "econovill.com",
-     "publishedAt": "2026-12-11T04:04:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=760486"
-    }
-   ]
-  },
-  {
-   "keyword": "강금실 후보자 청문회 참석",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T03:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강금실 청문회서 ‘친중 논란’ 설전…“친중·반미 이분법” “사드 배...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-11T04:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311526?sid=100"
-    },
-    {
-     "title": "野, 강금실 청문회서 안보관·전문성 추궁…與 \"친중·반미 분류 부적절...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T04:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014378182?sid=100"
-    },
-    {
-     "title": "'中 편향' 지적에 美 인연 줄줄이 꺼낸 강금실…\"중국만 다닌 것 아냐\"",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-11T03:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045364?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "양경수 민주노총 위원장",
+   "keyword": "김수현, 지뢰 폭발 장병에 3억 기부",
    "sources": [
     "nate"
    ],
    "articles90": 6,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-11T03:17:00.000Z",
+   "firstArticleAt": "2026-12-11T03:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "민주노총 창립 첫 3선 위원장…\"초광역특구 노동특례 단호히 반대\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-11T04:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548858?sid=101"
+     "title": "‘DMZ 수색대 출신’ 김수현, 北지뢰 부상 장병에 3억 기부",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-11T04:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735855?sid=102"
     },
     {
-     "title": "양경수 민주노총 위원장 첫 ‘3연임’ 성공",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-11T04:06:00.000Z",
-     "link": "https://www.naeil.com/news/read/612044?ref=naver"
+     "title": "김수현, '지뢰 폭발 부상' 장병들에 3억 쾌척",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-11T04:16:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110324731470"
     },
     {
-     "title": "민주노총 직선 5기 위원장에 양경수 선출...첫 3선",
-     "press": "tongilnews.com",
-     "publishedAt": "2026-12-11T03:58:00.000Z",
-     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218540"
+     "title": "김수현, 지뢰 사고 장병에 3억…같은 수색대 출신으로 온정",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-11T03:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000133150"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 사퇴 촉구 기자회견",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T03:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국힘 행안위원들 \"한준호 지명 철회하라…즉각 사퇴하고 수사부터 받아...",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-11T04:48:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906410"
+    },
+    {
+     "title": "野, 한준호 사퇴 총공세…\"국민 신뢰 파탄·정치사 비극\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T04:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009340340?sid=100"
+    },
+    {
+     "title": "한준호 후보자 사퇴 촉구 기자회견 연 국민의힘 행안위원들",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T04:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016493945?sid=100"
     }
    ]
   },
@@ -209,12 +144,18 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-11T03:17:00.000Z",
+   "firstArticleAt": "2026-12-11T03:26:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프, 아이젠코트 이스라엘 총리와 통화...\"백악관으로 초청\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T04:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445439?sid=104"
+    },
     {
      "title": "이스라엘 네타냐후 실각... 팔레스타인 \"협력 기대\"·이란 \"도살자의 최...",
      "press": "hidomin.com",
@@ -226,77 +167,38 @@
      "press": "polinews.co.kr",
      "publishedAt": "2026-12-11T03:55:00.000Z",
      "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750530"
-    },
-    {
-     "title": "이스라엘 '모자이크 연정' 곳곳 암초…우파·중도·좌파에 초정통파·아...",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-11T03:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548854?sid=104"
     }
    ]
   },
   {
-   "keyword": "삼권분립",
+   "keyword": "김유정 1억 기부 소식",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T03:15:00.000Z",
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T04:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대법원장 탄핵에 교회언론회 “삼권분립 훼손 우려, 권력 절제해야”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-11T04:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890683?sid=103"
+     "title": "김유정, 조용히 나눴다…뒤늦게 알려진 통 큰 기부 [투데이픽]",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-11T04:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330913"
     },
     {
-     "title": "경기도의회 국힘 “조희대 대법원장 탄핵은 삼권분립 뿌리 뽑은 폭거”",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-11T04:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136193?sid=100"
+     "title": "김유정, 드라마가 맺어준 특별한 인연…독립운동 역사 보존·후손 위해...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-11T04:32:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851289"
     },
     {
-     "title": "대법원장 탄핵안 가결에 대학가서 성명 물결... \"삼권분립 깨졌다\"",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-11T04:10:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251498"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 사퇴 촉구 기자회견",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T03:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 후보자 사퇴 촉구 기자회견 연 국민의힘 행안위원들",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T04:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016493945?sid=100"
-    },
-    {
-     "title": "국민의힘, 한준호 장관 후보자 사퇴 촉구 기자회견",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T04:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016493942?sid=100"
-    },
-    {
-     "title": "국힘 \"재난 취재 경험 한준호, 국가적 재난 될 판…사퇴 후 수사부터\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-11T04:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454114?sid=100"
+     "title": "김유정, 日 여행 논란 속 1억 기부 뒤늦게 공개",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-11T04:28:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612110199"
     }
    ]
   },
@@ -306,12 +208,18 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-11T03:18:00.000Z",
+   "firstArticleAt": "2026-12-11T03:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[뉴스1 PICK] '조희대 탄핵안 통과' 급거 귀국한 노경필 법원행정처장·...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T04:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009340329?sid=102"
+    },
     {
      "title": "조희대 대법원장 탄핵안 가결…민주당 vs 사법부 전면전 돌입",
      "press": "ilyo.co.kr",
@@ -323,20 +231,77 @@
      "press": "newscj.com",
      "publishedAt": "2026-12-11T03:58:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3456695"
+    }
+   ]
+  },
+  {
+   "keyword": "정시 대학입학정보박람회 개막",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T03:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 2027학년도 정시 대학입학정보박람회",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-11T04:00:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/11/2026121150163.html"
     },
     {
-     "title": "초유의 대법원장 직무정지에 법관들 “헌정질서 위협”, “법원 어용기...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-11T03:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002735841?sid=102"
+     "title": "2027학년도 정시 대학입학정보박람회 개막",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T03:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016493913?sid=102"
+    },
+    {
+     "title": "\"성적표 들고 코엑스로\"…'사탐런·영어 변수' 속 해법 찾는 2027 정시박...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-11T03:28:00.000Z",
+     "link": "https://www.ajunews.com/view/20261211122050652"
+    }
+   ]
+  },
+  {
+   "keyword": "자원봉사자의 기념 오찬",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T03:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "세계 자원봉사자의 해 기념 오찬 간담회 인사말하는 이 대통령",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T03:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014378130?sid=100"
+    },
+    {
+     "title": "이재명 대통령, 세계 자원봉사자의 해 기념 오찬 간담회",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T03:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014378132?sid=100"
+    },
+    {
+     "title": "세계 자원봉사자의 해 기념 오찬 국민의례",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T03:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016493888?sid=100"
     }
    ]
   },
   {
    "keyword": "박지성, 메시와 테베스 은퇴 경기 출전",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
@@ -364,13 +329,45 @@
      "link": "https://m.sports.naver.com/wfootball/article/052/0002445406"
     }
    ]
+  },
+  {
+   "keyword": "삼권분립",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T04:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대법원장 탄핵에 교회언론회 “삼권분립 훼손 우려, 권력 절제해야”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-11T04:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001890683?sid=103"
+    },
+    {
+     "title": "경기도의회 국힘 “조희대 대법원장 탄핵은 삼권분립 뿌리 뽑은 폭거”",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-11T04:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136193?sid=100"
+    },
+    {
+     "title": "대법원장 탄핵안 가결에 대학가서 성명 물결... \"삼권분립 깨졌다\"",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-12-11T04:10:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251498"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1299,
-  "matched": 609,
-  "avgLeadMin": 511,
+  "flagged": 1301,
+  "matched": 608,
+  "avgLeadMin": 512,
   "recent": [
    {
     "keyword": "현대차",
