@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T16:49:27.218Z",
+ "builtAt": "2026-12-11T16:59:30.974Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-11T15:34:00.000Z",
    "exclusive": false,
@@ -39,38 +39,6 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-11T15:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016494990?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "바타",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T15:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'오늘 (12일) 결혼' 지예은♥바타, '미공개' 웨딩화보 또 풀렸다..달달 ...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-11T16:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652466"
-    },
-    {
-     "title": "'바타♥' 지예은, 기안84에 팩폭 \"결혼할 수 있겠냐…팬티 안 갈아입는...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-11T16:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411512"
-    },
-    {
-     "title": "'바타♥' 지예은, 기안84 '팬티 논란'에 경악 \"오빠가 기괴해\"",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-11T15:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652454"
     }
    ]
   },
@@ -103,6 +71,38 @@
      "press": "starnewskorea.com",
      "publishedAt": "2026-12-11T15:31:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003494883"
+    }
+   ]
+  },
+  {
+   "keyword": "바타",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-11T15:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'오늘 (12일) 결혼' 지예은♥바타, '미공개' 웨딩화보 또 풀렸다..달달 ...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-11T16:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652466"
+    },
+    {
+     "title": "'바타♥' 지예은, 기안84에 팩폭 \"결혼할 수 있겠냐…팬티 안 갈아입는...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-11T16:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411512"
+    },
+    {
+     "title": "'바타♥' 지예은, 기안84 '팬티 논란'에 경악 \"오빠가 기괴해\"",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-11T15:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652454"
     }
    ]
   }
