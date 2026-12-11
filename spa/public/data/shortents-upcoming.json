@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T14:58:42.740Z",
+ "builtAt": "2026-12-11T15:08:47.045Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,90 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 30,
  "candidates": [
+  {
+   "keyword": "중국산 부품 세탁",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T13:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "그리어 美무역대표 “한국, ‘中 부품 세탁’…美 기업에 피해 줘”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-11T14:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571972?sid=104"
+    },
+    {
+     "title": "\"한국 車, 中부품 세탁해 美서 돈 벌어\"… 美무역대표 '표적 관세' 정조...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-11T14:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618050?sid=101"
+    },
+    {
+     "title": "美무역대표 \"韓, 中부품 세탁해 美서 이익\"…'표적 관세' 역설",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T14:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379130?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "류현진 비서진 배지현",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T14:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "류현진 \"재단 만든 이유? 박찬호 보고 배워...아이들 생기며 환아에 관...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-11T15:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411510"
+    },
+    {
+     "title": "김광규 \"류현진과 사우나 같이 해…혹등고래 올라오는 줄\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T14:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009341130"
+    },
+    {
+     "title": "류현진, 이서진·김광규 지각 지적…\"형님 아니었으면 집합\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T14:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009341129"
+    }
+   ]
+  },
   {
    "keyword": "키이우 차량 폭발",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-11T14:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘우크라 영웅’ 원스타, 도심 차량폭발로 사망…“러시아 공작 추정”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-11T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001890757?sid=104"
+    },
     {
      "title": "'우크라 영웅' 훈장 받은 장성, 키이우 한복판 차량 폭발로 사망(종합)",
      "press": "yna.co.kr",
@@ -33,18 +103,45 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-11T14:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003165633?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "구속",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T13:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "배우 황정민 스토킹 여성, 구속에 징역형 실형 위기까지 간 까닭은…",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T15:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014379142"
     },
     {
-     "title": "우크라 키이우 도심 차량 폭발로 4명 사망…\"고위 장교 3명 폭사·러 공...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-11T14:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618049?sid=104"
+     "title": "10대 여성 다리 아래로 던진 20대男 구속…피해자 위중한데 \"장난이었다...",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-11T14:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063789?sid=102"
+    },
+    {
+     "title": "서울 구로구서 10대 여성 교량 아래로 던진 20대 구속…살인미수 혐의",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-11T14:16:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851316"
     }
    ]
   },
   {
    "keyword": "펀치 원숭이",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 4,
@@ -75,76 +172,114 @@
    ]
   },
   {
-   "keyword": "현대캐피탈 3연승",
+   "keyword": "러시아 우크라이나 공습",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T13:38:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T14:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현대캐피탈, 허수봉 20득점 활약 속 3연승 가도",
-     "press": "stnsports.co.kr",
-     "publishedAt": "2026-12-11T14:38:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/450/0000155934"
+     "title": "‘우크라 영웅’ 원스타, 도심 차량폭발로 사망…“러시아 공작 추정”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-11T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001890757?sid=104"
     },
     {
-     "title": "'허수봉 클러치 맹폭·블로킹 12-4 압도' 현대캐피탈, KB손보 꺾고 3연승...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-11T14:04:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436611"
+     "title": "러시아 미사일 공습에 우크라이나 민간 피해…하루 만에 25명 부상",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-11T14:36:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631179"
     },
     {
-     "title": "현대캐피탈, KB손보 꺾고 선두 유지…흥국생명은 진땀승",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-11T13:48:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/055/0001409971"
+     "title": "군수공장 취업인 줄 알았는데 우크라이나 최전선? 캄보디아 男, 구조 요...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-11T14:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154580"
     }
    ]
   },
   {
-   "keyword": "전화",
+   "keyword": "지예은 청첩장 모임",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 4,
-   "recent20": 0,
+   "articles90": 3,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-11T13:34:00.000Z",
+   "firstArticleAt": "2026-12-11T13:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "에어프레미아, 메타엠 이어 또 외주 뚫렸다···이름·전화 유출 가능성",
-     "press": "nbntv.co.kr",
-     "publishedAt": "2026-12-11T14:12:00.000Z",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028892"
+     "title": "방탄소년단(BTS) 진, 지예은♥바타 결혼식 불참한다 ('나 혼자 산다')",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-11T15:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498022"
     },
     {
-     "title": "\"내 전화 안 받아\" 존박, 힙합하다 '15년 절친' 곽진언 잃었다",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-11T13:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652434"
+     "title": "기안84, ‘예비 신부’ 지예은 저격에 각성…김신영 “순간 다 긁혔다”...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-11T14:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330960"
     },
     {
-     "title": "그린피스, 메타엠에 발목···계약 종료 뒤 15명 휴대전화번호 유출",
-     "press": "nbntv.co.kr",
-     "publishedAt": "2026-12-11T13:34:00.000Z",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028889"
+     "title": "'나 혼자 산다' 기안84, 훠궈 맛집서 지예은 결혼식 청첩장 모임",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-11T13:56:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306542"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T13:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘굿파트너2’ 지승현, ‘불륜남’ 이어 ‘허수애비’ 등극…친딸 버리...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-11T14:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154582"
+    },
+    {
+     "title": "'굿파트너2' 김소은, 지승현 찾아 무릎 꿇었다...\"한 번만 봐줘\"",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-11T14:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089197"
+    },
+    {
+     "title": "‘굿파트너2’ 지승현, 재혼 아내 김소은 외도 용서했다…장나라에 ‘소...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-11T13:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154579"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1319,
+  "flagged": 1322,
   "matched": 597,
   "avgLeadMin": 513,
   "recent": [
+   {
+    "keyword": "이스라엘 정권교체 아이젠코트 취임",
+    "hitKeyword": "아이젠코트 이스라엘 정권교체",
+    "hitAt": "2026-12-12T00:00:00+09:00",
+    "leadMin": 468
+   },
    {
     "keyword": "미 무역대표 한국 부품 세탁",
     "hitKeyword": "그리어 한국 부품 세탁 지적",
@@ -198,12 +333,6 @@
     "hitKeyword": "구로구 여성 추락 남성 구속",
     "hitAt": "2026-12-11T22:00:00+09:00",
     "leadMin": 72
-   },
-   {
-    "keyword": "펀치 사망",
-    "hitKeyword": "펀치 생후 16개월 사망",
-    "hitAt": "2026-12-11T22:00:00+09:00",
-    "leadMin": 42
    }
   ]
  }
