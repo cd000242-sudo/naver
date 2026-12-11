@@ -62,6 +62,8 @@ export function agentTextProviderToCli(value: AgentTextProvider): 'codex' | 'cla
  *   안정 ID를 기본으로 사용하고, 접근 불가 시 STANDARD로 안전 폴백한다.
  */
 export const GEMINI_IMAGE_MODELS = {
+  /** Nano Banana 3 — official generateContent image model, verified 2026-12-11. */
+  NANO_BANANA_3: 'gemini-nano-banana-3',
   /** 나노바나나 (구버전) — 정식 GA, 모든 사용자 작동 (이미지 퀄 좋음, 한글 텍스트 약함) */
   STANDARD: 'gemini-2.5-flash-image',
   /** Value: latest stable Nano Banana image model. */
@@ -377,7 +379,7 @@ export function routeTextToVision(textKey: string): VisionRouting {
 export const NANO_BANANA_USER_KEY_TO_MODEL: Record<string, { model: string; resolution: string }> = {
   'gemini-3-pro-4k': { model: GEMINI_IMAGE_MODELS.NANO_BANANA_PRO, resolution: '4K' },
   'gemini-3-pro': { model: GEMINI_IMAGE_MODELS.NANO_BANANA_PRO, resolution: '1K' },
-  'gemini-3-1-flash': { model: GEMINI_IMAGE_MODELS.NANO_BANANA_2, resolution: '1K' },
+  'gemini-3-1-flash': { model: GEMINI_IMAGE_MODELS.NANO_BANANA_3, resolution: '1K' },
   'gemini-2.5-flash': { model: GEMINI_IMAGE_MODELS.STANDARD, resolution: '1K' },
   'imagen-4': { model: IMAGEN_MODELS.V4, resolution: '1K' },
 };
@@ -408,6 +410,7 @@ export const FAKE_MODEL_IDS_BANNED = [
  *   FAKE_MODEL_IDS_BANNED 제거로 사라질 뻔한 가드를 양성 화이트리스트로 대체·강화한다.
  */
 export const VERIFIED_IMAGE_MODELS = [
+  'gemini-nano-banana-3',
   'gemini-2.5-flash-image',
   'gemini-3.1-flash-lite-image',
   'gemini-3.1-flash-image',

@@ -3236,9 +3236,9 @@ function hideProgressFloatingButton(): void {
 }
 
 const imageSourceNames: Record<string, string> = {
-  'nano-banana-2': '🍌 나노바나나2 (Nano Banana 2.1, ₩97/장) ★',
+  'nano-banana-2': '🍌 나노바나나3 (Nano Banana 3, 1K 출력 약 ₩46/장) ★',
   // [2026-10-10] 옛 큐에 남은 프로 값은 나노바나나2로 이관되어 실행된다
-  'nano-banana-pro': '🍌 나노바나나2 (Nano Banana 2.1, ₩97/장) ★',
+  'nano-banana-pro': '🍌 나노바나나3 (Nano Banana 3, 1K 출력 약 ₩46/장) ★',
   'naver': '🔍 네이버 검색',
   'pollinations': '🌸 Pollinations (무료)',
   'openai-image': '🦆 덕트테이프 (gpt-image-2.6)',

@@ -18,7 +18,7 @@ export interface StudioEngine {
 
 // Mirror of IMAGE_ENGINE_CATALOG (나노바나나2 · 덕테이프 · flow · dropshot · genspark).
 const STUDIO_ENGINES: readonly StudioEngine[] = [
-  { value: 'nano-banana-2', label: '🍌 나노바나나2 (Gemini 3.1 Flash)', costKrw: 97, note: '적정 가격 · 한글 텍스트 가능 · ★ 추천' },
+  { value: 'nano-banana-2', label: '🍌 나노바나나3 (Nano Banana 3)', costKrw: 46, note: '1K 출력 예상 비용 · 입력·사고 비용 별도 · API 유료 · 한글 가능' },
   { value: 'openai-image', label: '🦆 덕테이프 (OpenAI gpt-image-2.6 Flare / Sunburst)', costKrw: 18, note: '한글 텍스트 가능 · 계정에 따라 Org 인증 필요할 수 있음 · 기본 2.6 Sunburst·Medium 단가' },
   { value: 'flow', label: '🍌 Flow (Google Labs)', costKrw: 0, note: 'Google Labs UI 자동화 · 로그인 필요 · 순차 생성' },
   { value: 'dropshot', label: '🍌 리더스 나노바나나 무제한', costKrw: 0, note: '구독자 무제한 · 추가비용 0원 (Pro 월 구독료 별도)' },

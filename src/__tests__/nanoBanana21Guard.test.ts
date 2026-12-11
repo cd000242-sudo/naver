@@ -54,7 +54,7 @@ describe('배선(소스 가드)', () => {
     const gen = readFileSync(resolve('src/image/nanoBananaProGenerator.ts'), 'utf8');
     expect(gen).toContain('applyNanoBanana21Availability(selectedModel)');
     expect(gen).toContain('markNanoBanana21UnavailableIfModelError(lastSelectedModel, statusCode,');
-    expect(gen).toContain('sendImageLog(NANO_BANANA_21_FALLBACK_NOTICE)');
+    expect(gen).toContain('sendImageLog(nanoBananaVersionFallbackNotice(lastSelectedModel))');
     const ipc = readFileSync(resolve('src/main/ipc/imageHandlers.ts'), 'utf8');
     expect(ipc).toContain('applyNanoBanana21Availability(route.model)');
     expect(ipc).toContain('markNanoBanana21UnavailableIfModelError(previewModel,');

@@ -628,7 +628,7 @@ function friendlyErrorMessage(error) {
                 window.showOpenAiTierWarningModal?.('rate-limit-hit');
             }
             catch { }
-            return '🚨 OpenAI RPM 한도 도달 (Tier 시스템). 화면 모달의 안내 참고 또는 다른 엔진(Nano Banana 2/ImageFX)으로 전환하세요.';
+            return '🚨 OpenAI RPM 한도 도달 (Tier 시스템). 화면 모달의 안내 참고 또는 다른 엔진(Nano Banana 3/ImageFX)으로 전환하세요.';
         }
         return '⚠️ AI 이미지 생성 할당량이 부족합니다. 잠시 후 다시 시도하거나, 설정에서 할당량을 확인해주세요.';
     }
@@ -3017,7 +3017,7 @@ async function generateAIImagesForHeadings(headings, formData, structuredContent
         'codex-image': 'Codex 구독 이미지',
         'gemini-cli-image': 'Gemini 구독 이미지',
         'nano-banana': '나노바나나',
-        'nano-banana-2': '나노바나나2',
+        'nano-banana-2': '나노바나나3',
         'openai-image': 'OpenAI DALL-E',
     };
     appendLog(`🎨 ${sourceNames[imageSource] || imageSource}로 ${headings.length}개 이미지 생성 시작...`);

@@ -15,7 +15,7 @@ import { decodeBase64Async } from '../utils/base64Async.js';
 import { sanitizeDropshotErrorMessage } from '../../image/dropshotBrowser.js';
 import { trackChild, untrackChild } from '../../runtime/childProcessRegistry.js';
 import { resolveStylePreviewEngine } from '../../image/stylePreviewEnginePolicy.js';
-import { applyNanoBanana21Availability, markNanoBanana21UnavailableIfModelError } from '../../image/nanoBanana21Guard.js';
+import { applyNanoBanana21Availability, markNanoBanana21UnavailableIfModelError, nanoBananaVersionFallbackNotice } from '../../image/nanoBanana21Guard.js';
 
 // [2026-10-10] 젠스파크 로그인 결과를 dropshot 과 같은 응답 모양({loggedIn,message,phase,ready,code})으로 맞춘다.
 function toGensparkLoginReply(status: { state: string; message: string; code?: string }) {
@@ -431,7 +431,8 @@ export function registerImageHandlers(ctx: IpcContext): void {
                         {
                             contents: [{ parts: [{ text: fullPrompt }] }],
                             generationConfig: {
-                                responseModalities: ['Text', 'Image']
+                                responseModalities: ['TEXT', 'IMAGE'],
+                                imageConfig: { imageSize: '1K', aspectRatio: Object.prototype.hasOwnProperty.call(ratioToSize, ratio) ? ratio : '1:1' }
                             }
                         },
                         {
@@ -439,7 +440,7 @@ export function registerImageHandlers(ctx: IpcContext): void {
                             timeout: 120000
                         }
                     );
-                    // [2026-10-20] 나노바나나2 = 2.1. 2.1 이 모델로 거부되면 같은 엔진 직전 버전으로 한 번만 다시.
+                    // Model rejection alone allows one explicit retry on the previous Nano Banana version.
                     let previewModel = applyNanoBanana21Availability(route.model);
                     let response;
                     try {
@@ -447,6 +448,7 @@ export function registerImageHandlers(ctx: IpcContext): void {
                     } catch (previewErr: any) {
                         const reason = String(previewErr?.response?.data?.error?.message || previewErr?.message || '');
                         if (!markNanoBanana21UnavailableIfModelError(previewModel, previewErr?.response?.status, reason)) throw previewErr;
+                        console.warn(nanoBananaVersionFallbackNotice(previewModel));
                         previewModel = applyNanoBanana21Availability(previewModel);
                         response = await postPreview(previewModel);
                     }
@@ -454,7 +456,7 @@ export function registerImageHandlers(ctx: IpcContext): void {
                     const candidates = response.data?.candidates;
                     if (candidates?.[0]?.content?.parts) {
                         for (const part of candidates[0].content.parts) {
-                            if (part.inlineData?.data) {
+                            if (part.thought !== true && part.inlineData?.data) {
                                 // [SPEC-FREEZE-GUARD-001-P2 R2] 워커 디코딩 (1MB+ inline data 메인 스레드 블로킹 차단)
                                 const buffer = await decodeBase64Async(part.inlineData.data);
                                 const fileName = `test-${style}-gemini-${Date.now()}.png`;
@@ -677,14 +679,14 @@ export function registerImageHandlers(ctx: IpcContext): void {
 
                     const response = await axios.post(
                         `https://generativelanguage.googleapis.com/v1beta/models/${route.model}:generateContent`,
-                        { contents: [{ parts: [{ text: finalPrompt }] }], generationConfig: { responseModalities: ['Text', 'Image'] } },
+                        { contents: [{ parts: [{ text: finalPrompt }] }], generationConfig: { responseModalities: ['TEXT', 'IMAGE'], imageConfig: { imageSize: '1K', aspectRatio: '1:1' } } },
                         { headers: { 'Content-Type': 'application/json', 'x-goog-api-key': geminiApiKey }, timeout: 120000 }
                     );
 
                     const candidates = response.data?.candidates;
                     if (candidates?.[0]?.content?.parts) {
                         for (const part of candidates[0].content.parts) {
-                            if (part.inlineData?.data) {
+                            if (part.thought !== true && part.inlineData?.data) {
                                 // [SPEC-FREEZE-GUARD-001-P2 R2] 워커 디코딩 (1MB+ Gemini cache 저장)
                                 const cacheBuffer = await decodeBase64Async(part.inlineData.data);
                                 await fsp.writeFile(cachePath, cacheBuffer);

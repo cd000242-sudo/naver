@@ -3693,7 +3693,7 @@
                             <option value="codex-image" data-icon="🐙" data-price="ChatGPT 구독 이미지 도구 | 별도 비용 없음 · 구독 한도 사용 | Codex 연결 필요" selected>Codex 구독 이미지 (GPT 이미지 · 별도 비용 없음)</option>
                             <option value="gemini-cli-image" data-icon="✨" data-price="Gemini 구독 이미지 도구 | 별도 비용 없음 · 구독 한도 사용 | Gemini CLI 연결 필요">Gemini 구독 이미지 (Gemini CLI · 별도 비용 없음)</option>
                             <option value="collect-photos" data-icon="📷" data-price="뉴스·웹 실사진 수집 | 무료 · 저작권 안내 동의 필요 | 맞는 사진 없으면 빈 칸">관련 사진 찾기 (뉴스·웹 사진 · 무료)</option>
-                            <option value="nano-banana-2" data-icon="🍌" data-price="Gemini 3.1 Flash Image | ₩97/장 | 한글 가능">나노바나나 2</option>
+                            <option value="nano-banana-2" data-icon="🍌" data-price="Nano Banana 3 | 1K 출력 약 ₩46/장 | 한글 가능">나노바나나3</option>
                             <option value="openai-image" data-icon="🦆" data-price="gpt-image-2.6 Sunburst(기본)/Flare | $0.006~$0.21 | 한글 최강">덕테이프 · OpenAI</option>
                             <!-- v2.10.295: DALL-E 3 옵션 완전 삭제 — OpenAI 2026-05-12 폐기 + 사용자 요청 -->
 
@@ -3794,11 +3794,11 @@
                     <!-- 안내 문구 -->
                     <p class="studio-help">덕테이프는 환경설정에 등록한 OpenAI API 키를 사용합니다.</p>
 
-                    <!-- 🍌 나노바나나2 모델 및 프로젝트 한도 안내 -->
+                    <!-- 🍌 나노바나나3 모델 및 프로젝트 한도 안내 -->
                     <details style="margin-bottom: 0.75rem; font-size: 0.75rem; color: var(--text-muted);">
-                        <summary style="cursor: pointer; font-weight: 600; color: var(--text-strong);">나노바나나 2 사용 한도</summary>
+                        <summary style="cursor: pointer; font-weight: 600; color: var(--text-strong);">나노바나나3 사용 한도</summary>
                         <div style="margin-top: 0.5rem; padding: 0.5rem 0.75rem; background: rgba(251, 191, 36, 0.08); border-radius: 8px; border: 1px solid rgba(251, 191, 36, 0.2); line-height: 1.5;">
-                            <p style="margin: 0 0 0.5rem 0;"><strong>나노바나나2 (Gemini 3.1 Flash Image):</strong><br>종료된 preview ID 대신 안정 모델을 사용합니다. 사용 가능 여부와 RPM·TPM·RPD는 프로젝트 등급과 과금 상태에 따라 달라지므로 Google AI Studio 사용량 페이지에서 확인하세요.</p>
+                            <p style="margin: 0 0 0.5rem 0;"><strong>나노바나나3 (Nano Banana 3):</strong><br>gemini-nano-banana-3 모델을 사용합니다. API 무료 티어 없음 · 1K 이미지 출력 약 ₩46/장($0.0336, 환산 ₩1,380/USD), 입력·사고 토큰 비용 별도. 사용 가능 여부와 RPM·TPM·RPD는 프로젝트 등급과 과금 상태에 따라 달라지므로 Google AI Studio 사용량 페이지에서 확인하세요.</p>
                         </div>
                     </details>
 
@@ -6041,7 +6041,7 @@
                                 style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.75rem; line-height: 1.6;">
                                 ✅ <strong>정책/계정 설정에 따라 무료 티어 또는 과금</strong> | 할당량은 각 AI 정책에 따름<br>
                                 ✅ <strong>글 생성</strong>: Gemini 3.5 Flash-Lite/3.8 Flash/3.6 Flash/4 Argon · GPT-6/6.1/Astra · Claude Haiku 5.5/Sonnet 5.5/Opus 5.5/Fable 5.1 (3단계 + 최상위 선택)<br>
-                                ✅ <strong>이미지 생성</strong>: 나노바나나2 (Gemini 3.1 Flash · 유료) / Flow (AI Pro/Ultra 무료) / ImageFX (Imagen 3.5 · 무료) / 공공자료
+                                ✅ <strong>이미지 생성</strong>: 나노바나나3 (Nano Banana 3 · 유료) / Flow (AI Pro/Ultra 무료) / ImageFX (Imagen 3.5 · 무료) / 공공자료
                             </p>
 
                             <!-- ✅ [2026-01-27] AI 텍스트 엔진 저장 버튼 — [v2.10.168] var(--primary-gold) 미정의 fix -->
@@ -6136,11 +6136,12 @@
                                 </div>
                             </div>
 
-                            <!-- 🍌 나노바나나 (Gemini API) — 기본 나노바나나2 -->
+                            <!-- 🍌 나노바나나 (Gemini API) — 기본 나노바나나3 -->
                             <div style="background: rgba(251, 191, 36, 0.1); padding: 0.875rem; border-radius: 10px; border-left: 4px solid #fbbf24;">
-                                <div style="font-weight: 700; color: #d97706; margin-bottom: 0.35rem; font-size: 0.95rem;">🍌 나노바나나 (Gemini API, 기본 나노바나나2)</div>
+                                <div style="font-weight: 700; color: #d97706; margin-bottom: 0.35rem; font-size: 0.95rem;">🍌 나노바나나 (Gemini API, 기본 나노바나나3)</div>
                                 <div style="font-size: 0.8rem; color: #1f2937; line-height: 1.7;">
-                                    • <strong>나노바나나2 (Gemini 3.1 Flash): ₩97/장</strong> ★ 기본값<br>
+                                    • <strong>나노바나나3 (Nano Banana 3): 1K 출력 약 ₩46/장</strong> ★ 기본값<br>
+                                    • API 무료 티어 없음 · 입력·사고 토큰 비용 별도 · 환산 ₩1,380/USD<br>
                                     • Imagen 4 폴백: <strong>₩46/장</strong> (안전망)
                                 </div>
                             </div>
@@ -6152,7 +6153,7 @@
                                     <span>🍌 Flow</span><strong style="color: #10b981;">₩0</strong>
                                     <span>✨ ImageFX</span><strong style="color: #10b981;">₩0</strong>
                                     <span>🦆 덕트테이프 (Med)</span><strong>₩126</strong>
-                                    <span>🍌 Gemini 3.1 Flash</span><strong>₩679</strong>
+                                    <span>🍌 Nano Banana 3 · 1K 출력</span><strong>약 ₩322</strong>
                                     <span>🦆 덕트테이프 (High)</span><strong style="color: #dc2626;">₩518</strong>
                                 </div>
                             </div>
@@ -6176,10 +6177,10 @@
                                     </label>
                                     <select id="nano-banana-main-model"
                                         style="width: 100%; padding: 0.6rem; background: var(--bg-secondary); border: 1px solid rgba(251, 191, 36, 0.3); border-radius: 6px; color: var(--text-strong); font-size: 0.85rem; cursor: pointer;">
-                                        <option value="gemini-3-1-flash" selected>🍌 나노바나나2 (Gemini 3.1 Flash) - ₩97 ★ 권장</option>
+                                        <option value="gemini-3-1-flash" selected>🍌 나노바나나3 (Nano Banana 3) - 1K 출력 약 ₩46 ★ 권장</option>
                                     </select>
                                     <p style="font-size: 0.7rem; color: var(--text-muted); margin-top: 0.25rem;">
-                                        ℹ️ 첫 번째 이미지와 블로그 썸네일에 적용됩니다. 기본값: 나노바나나2.
+                                        ℹ️ 첫 번째 이미지와 블로그 썸네일에 적용됩니다. 기본값: 나노바나나3.
                                     </p>
                                 </div>
                                 <div>
@@ -6189,7 +6190,7 @@
                                     </label>
                                     <select id="nano-banana-sub-model"
                                         style="width: 100%; padding: 0.6rem; background: var(--bg-secondary); border: 1px solid rgba(251, 191, 36, 0.3); border-radius: 6px; color: var(--text-strong); font-size: 0.85rem; cursor: pointer;">
-                                        <option value="gemini-3-1-flash" selected>🍌 나노바나나2 (Gemini 3.1 Flash) - ₩97 ★ 권장</option>
+                                        <option value="gemini-3-1-flash" selected>🍌 나노바나나3 (Nano Banana 3) - 1K 출력 약 ₩46 ★ 권장</option>
                                     </select>
                                 </div>
                             </div>
@@ -7844,7 +7845,7 @@
                                 style="display: flex; align-items: center; gap: 0.5rem; padding: 0.75rem; background: var(--bg-secondary); border: 2px solid rgba(251, 191, 36, 0.4); border-radius: 8px; cursor: pointer;">
                                 <input type="radio" name="continuous-modal-shopping-subimage-source"
                                     value="nano-banana-2" style="accent-color: #fbbf24;">
-                                <span style="color: var(--text-strong); font-size: 0.75rem; font-weight: 600;">🍌 나노바나나2 (AI)</span>
+                                <span style="color: var(--text-strong); font-size: 0.75rem; font-weight: 600;">🍌 나노바나나3 (AI)</span>
                             </label>
                             <label
                                 style="display: flex; align-items: center; gap: 0.5rem; padding: 0.75rem; background: var(--bg-secondary); border: 1px solid var(--border-light); border-radius: 8px; cursor: pointer;">
@@ -7878,7 +7879,7 @@
                             </label>
                         </div>
                         <p style="margin: 0.5rem 0 0 0; font-size: 0.7rem; color: var(--text-muted);">
-                            ℹ️ AI: 나노바나나2·덕트테이프(gpt-image-2.6)·리더스 무제한·Codex·Gemini 구독 이미지만 대표 상품 이미지 기반 생성 | 수집: 크롤링 원본 그대로<br>🐙 Codex·Gemini 구독 이미지: 구독 사용량으로 소제목 이미지만 새로 그립니다 (썸네일은 원본 그대로)
+                            ℹ️ AI: 나노바나나3·덕트테이프(gpt-image-2.6)·리더스 무제한·Codex·Gemini 구독 이미지만 대표 상품 이미지 기반 생성 | 수집: 크롤링 원본 그대로<br>🐙 Codex·Gemini 구독 이미지: 구독 사용량으로 소제목 이미지만 새로 그립니다 (썸네일은 원본 그대로)
                         </p>
                     </div>
 
@@ -9887,7 +9888,7 @@
                                     style="display: flex; align-items: center; gap: 0.5rem; padding: 0.75rem; background: var(--bg-secondary); border: 2px solid rgba(251, 191, 36, 0.4); border-radius: 8px; cursor: pointer;">
                                     <input type="radio" name="ma-shopping-subimage-source" value="nano-banana-2"
                                         style="accent-color: #fbbf24;">
-                                    <span style="color: var(--text-strong); font-size: 0.75rem; font-weight: 600;">🍌 나노바나나2 (AI)</span>
+                                    <span style="color: var(--text-strong); font-size: 0.75rem; font-weight: 600;">🍌 나노바나나3 (AI)</span>
                                 </label>
                                 <label
                                     style="display: flex; align-items: center; gap: 0.5rem; padding: 0.75rem; background: var(--bg-secondary); border: 1px solid var(--border-light); border-radius: 8px; cursor: pointer;">
@@ -9921,7 +9922,7 @@
                                 </label>
                             </div>
                             <p style="margin: 0.5rem 0 0 0; font-size: 0.7rem; color: var(--text-muted);">
-                                ℹ️ AI: 나노바나나2·덕트테이프(gpt-image-2.6)·리더스 무제한·Codex·Gemini 구독 이미지만 대표 상품 이미지 기반 생성 | 수집: 크롤링 원본 그대로<br>🐙 Codex·Gemini 구독 이미지: 구독 사용량으로 소제목 이미지만 새로 그립니다 (썸네일은 원본 그대로)
+                                ℹ️ AI: 나노바나나3·덕트테이프(gpt-image-2.6)·리더스 무제한·Codex·Gemini 구독 이미지만 대표 상품 이미지 기반 생성 | 수집: 크롤링 원본 그대로<br>🐙 Codex·Gemini 구독 이미지: 구독 사용량으로 소제목 이미지만 새로 그립니다 (썸네일은 원본 그대로)
                             </p>
                         </div>
 
@@ -12643,11 +12644,11 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <!-- ★ 추천 (나노바나나2) -->
+                        <!-- ★ 추천 (나노바나나3) -->
                         <tr style="border-bottom: 1px solid rgba(255,255,255,0.05); background: rgba(251, 191, 36, 0.08);">
-                            <td style="padding: 0.7rem; font-weight: bold; color: #fbbf24;">🍌 나노바나나2 <span style="font-size: 0.7rem; color: #4ade80;">[★기본 추천]</span></td>
-                            <td style="padding: 0.7rem; color: #e2e8f0;">Gemini 3.1 Flash Image · 적정가 · 4K</td>
-                            <td style="padding: 0.7rem; text-align: right; color: #fca5a5;">₩97</td>
+                            <td style="padding: 0.7rem; font-weight: bold; color: #fbbf24;">🍌 나노바나나3 <span style="font-size: 0.7rem; color: #4ade80;">[★기본 추천]</span></td>
+                            <td style="padding: 0.7rem; color: #e2e8f0;">Nano Banana 3 · 기본 1K</td>
+                            <td style="padding: 0.7rem; text-align: right; color: #fca5a5;">약 ₩46</td>
                             <td style="padding: 0.7rem; text-align: right; color: #4ade80;">가능 ✓</td>
                         </tr>
                         <!-- 덕테이프 (gpt-image-2.6, 품질 5단계 중 3단계 표기) -->
@@ -12706,11 +12707,11 @@
                     </thead>
                     <tbody>
                         <tr style="border-bottom: 1px solid rgba(255,255,255,0.05); background: rgba(251,191,36,0.06);">
-                            <td style="padding: 0.6rem; color: #fbbf24; font-weight: bold;">🍌 나노바나나2 <span style="font-size:0.7rem; color:#4ade80;">[★기본]</span></td>
-                            <td style="padding: 0.6rem; text-align: right; color: #cbd5e1;">₩97</td>
-                            <td style="padding: 0.6rem; text-align: right; color: #cbd5e1;">₩97</td>
-                            <td style="padding: 0.6rem; text-align: right; color: #cbd5e1;">₩388</td>
-                            <td style="padding: 0.6rem; text-align: right; color: #cbd5e1;">₩679</td>
+                            <td style="padding: 0.6rem; color: #fbbf24; font-weight: bold;">🍌 나노바나나3 <span style="font-size:0.7rem; color:#4ade80;">[★기본]</span></td>
+                            <td style="padding: 0.6rem; text-align: right; color: #cbd5e1;">약 ₩46</td>
+                            <td style="padding: 0.6rem; text-align: right; color: #cbd5e1;">약 ₩46</td>
+                            <td style="padding: 0.6rem; text-align: right; color: #cbd5e1;">약 ₩184</td>
+                            <td style="padding: 0.6rem; text-align: right; color: #cbd5e1;">약 ₩322</td>
                         </tr>
                         <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
                             <td style="padding: 0.6rem; color: #a78bfa; font-weight: bold;">🦆 덕테이프 medium (gpt-image-2.6)</td>
@@ -12744,7 +12745,7 @@
                 </table>
                 </div>
                 <div style="margin-bottom: 1.5rem; padding: 0.7rem 0.9rem; background: rgba(59,130,246,0.08); border-left: 3px solid #3b82f6; border-radius: 4px; font-size: 0.8rem; color: #bfdbfe; line-height: 1.6;">
-                    💡 <b>글+이미지 합산 예시</b> (Gemini Flash 글 ₩26 + 나노바나나2 전체 7장 ₩679) = <b>약 ₩705/편</b>.
+                    💡 <b>글+이미지 합산 예시</b> (Gemini Flash 글 ₩26 + 나노바나나3 1K 출력 7장 약 ₩322) = <b>약 ₩348/편 (입력·사고 토큰 비용 별도)</b>.
                     무료 조합(Gemini 무료 쿼터 글 + Flow/Dropshot 이미지)이면 <b>사실상 ₩0/편</b>도 가능합니다.
                 </div>
 
@@ -12777,7 +12778,7 @@
                         <div style="margin-top: 0.6rem; padding: 0.6rem 0.7rem; background: rgba(239, 68, 68, 0.08); border: 1px solid rgba(239, 68, 68, 0.3); border-radius: 6px; font-size: 0.76rem; color: #fecaca; line-height: 1.6;">
                             ⚠️ <b>Flow가 안 되나요?</b><br>
                             ① 먼저 <b>제미나이(Google AI) 구독이 Plus(Pro) 이상</b>인지 확인하세요. 무료 계정은 막히기 쉽습니다.<br>
-                            ② 다른 엔진(덕트테이프·나노바나나2·Dropshot)으로 직접 바꿔서 쓰세요. 앱이 알아서 엔진을 바꾸지는 않습니다.
+                            ② 다른 엔진(덕트테이프·나노바나나3·Dropshot)으로 직접 바꿔서 쓰세요. 앱이 알아서 엔진을 바꾸지는 않습니다.
                         </div>
                     </div>
 
@@ -12803,7 +12804,7 @@
                     <h5 style="margin: 0 0 0.5rem 0; color: #60a5fa; font-size: 0.92rem;">💡 실전 운용 팁 — 비용 최소화</h5>
                     <ul style="margin: 0; padding-left: 1.2rem; color: #e5e7eb; font-size: 0.82rem; line-height: 1.7;">
                         <li><strong style="color: #4ade80;">대량·무료</strong> → Flow(쿼터 내) 또는 Dropshot 구독(무제한)</li>
-                        <li><strong style="color: #fbbf24;">한글 썸네일</strong> → 나노바나나2(₩97) / 덕테이프(₩18~74)</li>
+                        <li><strong style="color: #fbbf24;">한글 썸네일</strong> → 나노바나나3(1K 출력 약 ₩46) / 덕테이프(₩18~74)</li>
                         <li><strong style="color: #f472b6;">쇼핑커넥트 모드</strong> → 수집 이미지 자동 사용 (AI 엔진 우회 = ₩0)</li>
                     </ul>
                 </div>
@@ -12839,7 +12840,7 @@
                         </h5>
                         <ul style="margin: 0; padding-left: 1.2rem; color: #e5e7eb; font-size: 0.85rem; line-height: 1.7;">
                             <li><strong>글생성:</strong> <strong>Gemini 3.5 Flash-Lite</strong> (★기본 추천 · ₩26 · 절약 ₩21) — 더 단단한 문장이 필요하면 <strong>GPT-6.1 Terra</strong>(₩59 · 절약 ₩43)</li>
-                            <li><strong>이미지:</strong> 덕트테이프(Low ₩8~) · 나노바나나2(₩97, 한글 텍스트 가능)</li>
+                            <li><strong>이미지:</strong> 덕트테이프(Low ₩8~) · 나노바나나3(1K 출력 약 ₩46, 한글 텍스트 가능)</li>
                             <li style="margin-top: 0.5rem; color: #f472b6; font-weight: bold; background: rgba(244, 114, 182, 0.15); padding: 0.25rem 0.5rem; border-radius: 4px; display: inline-block;">
                                 구독 없이 쓴 만큼만 — 한도 막힘 없음</li>
                         </ul>
@@ -12855,9 +12856,9 @@
                         </h5>
                         <ul style="margin: 0; padding-left: 1.2rem; color: #e5e7eb; font-size: 0.85rem; line-height: 1.7;">
                             <li><strong>글:</strong> Claude Fable 5.1 (₩588 · 절약 ₩437) — 균형을 원하면 Claude Sonnet 5.5 (₩118 · 절약 ₩87)</li>
-                            <li><strong>썸네일·본문 모두:</strong> <strong>나노바나나2</strong> (Gemini 3.1 Flash Image · 한글 가능 · ₩97/장) — 한글 썸네일 권장</li>
+                            <li><strong>썸네일·본문 모두:</strong> <strong>나노바나나3</strong> (Nano Banana 3 · 한글 가능 · 1K 출력 약 ₩46/장) — 한글 썸네일 권장</li>
                             <li style="margin-top: 0.5rem; color: #fbbf24; font-weight: bold; background: rgba(245, 158, 11, 0.1); padding: 0.25rem 0.5rem; border-radius: 4px; display: inline-block;">
-                                총 비용: 약 ₩1,267 / 편 (글 ₩588 + 이미지 7장 ₩679)</li>
+                                총 비용: 약 ₩910 / 편 (글 ₩588 + 1K 이미지 출력 7장 약 ₩322, 입력·사고 토큰 비용 별도)</li>
                         </ul>
                         <div style="margin-top: 0.8rem; font-size: 0.8rem; color: #fde68a; background: rgba(245, 158, 11, 0.1); padding: 0.6rem; border-radius: 6px; line-height: 1.5;">
                             💡 중요 브랜드 포스트 · $10(약 ₩14,000)으로 약 7편

@@ -30,8 +30,8 @@ const ROUTES: Readonly<Record<string, StylePreviewEngineRoute>> = Object.freeze(
   'nano-banana-2': {
     engine: 'nano-banana-2',
     kind: 'gemini',
-    cacheKey: 'nano-banana-2',
-    model: GEMINI_IMAGE_MODELS.NANO_BANANA_2,
+    cacheKey: 'nano-banana-3',
+    model: GEMINI_IMAGE_MODELS.NANO_BANANA_3,
   },
   'nano-banana-pro': {
     engine: 'nano-banana-pro',

@@ -326,6 +326,12 @@ function calculateCost(provider: ApiProvider, input: TrackingInput, now: Date = 
 
   switch (provider) {
     case 'gemini': {
+      // Nano Banana 3 / 2.1: default 1K image output only ($30/M × 1120 tokens).
+      // Input and thinking charges are separate; current image callers report images only.
+      // Source: https://aistudio.google.com/docs/pricing#gemini-nano-banana-3 (2026-12-11).
+      if ((model === 'gemini-nano-banana-3' || model === 'gemini-nano-banana-2.1') && input.images !== undefined) {
+        return Math.max(0, input.images) * 0.0336;
+      }
       // ✅ [v1.4.77] 공식 2026-04 단가로 전면 교정 (이전 구 2.0 시절 단가 → Flash output 6.25배 과소 계상 버그)
       // source: ai.google.dev/gemini-api/docs/pricing
       // 200K 토큰 초과 시 Pro 계열은 2배 요금 (>200K 분기 적용)

@@ -35,21 +35,20 @@ export interface ImageEngineSpec {
   freeTierNote: string;
 }
 
-/** 나노바나나2 — 적정 가격 · 한글 텍스트 가능 (기본 추천 엔진) */
+/** Nano Banana 3. Keep the saved provider/slot keys for existing installations. */
 export const NANO_BANANA_2: ImageEngineSpec = {
   value: 'nano-banana-2',
-  label: '나노바나나2',
-  tagline: '적정 가격 · 한글 텍스트 가능 · 4K (★ 추천)',
-  model: GEMINI_IMAGE_MODELS.NANO_BANANA_2,
+  label: '나노바나나3',
+  tagline: 'Nano Banana 3 · 한글 텍스트 가능 · 기본 1K (★ 추천)',
+  model: GEMINI_IMAGE_MODELS.NANO_BANANA_3,
   forceModelKey: 'gemini-3-1-flash',
-  costKrw: 97,
+  costKrw: 46,
   koreanText: true,
   icon: '🍌',
   freeTierNote:
-    '무료 플랜: Nano Banana 2.1(gemini-nano-banana-2.1)은 무료 한도가 프로젝트·지역·과금 상태에 ' +
-    '따라 다르며 유료 전용일 수 있습니다. 무료 티어 이미지 요청은 일반적으로 모델별 일일 한도(RPD)가 ' +
-    '적용되고 매일 자정(태평양시) 초기화됩니다. 정확한 한도는 Google AI Studio 사용량 페이지에서 ' +
-    '프로젝트별로 확인하세요.',
+    'Nano Banana 3(gemini-nano-banana-3)는 유료 API 모델이며 무료 티어는 없습니다. ' +
+    '기본 1K 이미지 출력 $0.0336(약 ₩46, 환율 ₩1,380 기준), 입력·사고 토큰 비용은 별도입니다. ' +
+    '프로젝트별 사용 한도는 Google AI Studio에서 확인하세요.',
 };
 
 /** 나노바나나 프로 — 이미지 끝판왕 · 한글 최강 · 고가 */
@@ -81,7 +80,7 @@ export const NANO_BANANA: ImageEngineSpec = {
   freeTierNote:
     '무료 플랜: Gemini 2.5 Flash Image는 정식 GA 모델로 무료 티어에서 사용 가능하나, ' +
     '이미지 생성 요청은 모델별 일일 한도(RPD)가 적용되고 매일 자정(태평양시) 초기화됩니다. ' +
-    '한글 텍스트가 깨질 수 있어 한글 텍스트가 필요하면 나노바나나2를 권장합니다.',
+    '한글 텍스트가 깨질 수 있어 한글 텍스트가 필요하면 나노바나나3를 권장합니다.',
 };
 
 /** 덕테이프 — OpenAI gpt-image-2.6 (Sunburst 기본 / Flare, 2.5 도 선택 가능) · 한글 텍스트 가능 */

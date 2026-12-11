@@ -36,7 +36,7 @@ import { normalizeRetiredNanoSlotModel } from '../runtime/imageProviderMigration
 import {
   applyNanoBanana21Availability,
   markNanoBanana21UnavailableIfModelError,
-  NANO_BANANA_21_FALLBACK_NOTICE,
+  nanoBananaVersionFallbackNotice,
 } from './nanoBanana21Guard.js';
 
 // ✅ [2026-03-02] 실시간 이미지 생성 로그 → 렌더러 UI로 IPC 전송
@@ -119,7 +119,8 @@ const MODEL_COST_KRW: Record<string, number> = {
   //   gemini-3.1-flash-image: 나노바나나2 (Flash) — 추정 ₩97
   //   gemini-3-pro-image: 나노바나나 프로 — $0.134/장 ≈ ₩185
   'gemini-3.1-flash-lite-image': 46,
-  'gemini-nano-banana-2.1': 97,    // 나노바나나 2.1 — 공식 단가 미확인, 3.1 Flash 와 같은 추정치
+  'gemini-nano-banana-3': 46,     // 1K image output $0.0336 × ₩1,380; input/thinking billed separately
+  'gemini-nano-banana-2.1': 46,   // same official 1K image output price
   'gemini-3.1-flash-image': 97,    // 나노바나나2 (Gemini 3.1 Flash Image)
   'gemini-3-pro-image': 185,       // 나노바나나 프로 (Gemini 3 Pro Image)
   'gemini-2.5-flash-image': 54,            // 나노바나나 구버전 (~₩54/장)
@@ -1370,8 +1371,8 @@ async function generateSingleImageWithGemini(
         'gemini-3-pro-4k': { model: 'gemini-3-pro-image', resolution: '4K' },
         // 사용자 UI: "나노바나나 프로"
         'gemini-3-pro': { model: 'gemini-3-pro-image', resolution: '1K' },
-        // 사용자 UI: "나노바나나2" — [2026-10-20] Nano Banana 2.1 (최신). 거부되면 아래 폴백 체인이 3.1 Flash Image 로.
-        'gemini-3-1-flash': { model: 'gemini-nano-banana-2.1', resolution: '1K' },
+        // Stored slot key is retained; current API model is Nano Banana 3.
+        'gemini-3-1-flash': { model: 'gemini-nano-banana-3', resolution: '1K' },
         // Imagen 4 — Tier 1+ 작동 확인됨
         'imagen-4': { model: 'imagen-4.0-generate-001', resolution: '1K' },
         // 나노바나나 (구버전 — Gemini 2.5 Flash Image)
@@ -1453,6 +1454,7 @@ async function generateSingleImageWithGemini(
 
         // Stable Nano Banana models only. Imagen 4 is deprecated and is no longer an automatic fallback.
         const FALLBACK_CHAIN: Array<{ name: string; model: string; type: 'gemini' | 'imagen' }> = [
+          { name: '나노바나나 3', model: 'gemini-nano-banana-3', type: 'gemini' },
           { name: '나노바나나 2.1', model: 'gemini-nano-banana-2.1', type: 'gemini' },
           { name: '나노바나나2', model: 'gemini-3.1-flash-image', type: 'gemini' },
           { name: '나노바나나 라이트', model: 'gemini-3.1-flash-lite-image', type: 'gemini' },
@@ -1523,7 +1525,7 @@ async function generateSingleImageWithGemini(
                 {
                   contents: [{ parts: fallbackParts }],
                   generationConfig: {
-                    responseModalities: ['Text', 'Image'],
+                    responseModalities: ['TEXT', 'IMAGE'],
                     imageConfig: { imageSize: '1K', aspectRatio: effectiveRatio }
                   }
                 },
@@ -1534,7 +1536,7 @@ async function generateSingleImageWithGemini(
               const fallbackCandidates = fallbackResponse.data?.candidates;
               if (fallbackCandidates?.[0]?.content?.parts) {
                 for (const fbPart of fallbackCandidates[0].content.parts) {
-                  if (fbPart.inlineData?.data) {
+                  if (fbPart.thought !== true && fbPart.inlineData?.data) {
                     // [SPEC-FREEZE-GUARD-001-P2 R3] 워커 디코딩 (1MB+ Gemini fallback inline data)
                     let fbBuffer: Buffer = await decodeBase64Async(fbPart.inlineData.data);
                     const fbExt = (fbPart.inlineData.mimeType || '').includes('jpeg') ? 'jpg' : 'png';
@@ -1640,7 +1642,7 @@ async function generateSingleImageWithGemini(
         {
           contents: [{ parts }],
           generationConfig: {
-            responseModalities: ['Text', 'Image'],
+            responseModalities: ['TEXT', 'IMAGE'],
             imageConfig: imageConfigOptions
           }
         },
@@ -1677,7 +1679,7 @@ async function generateSingleImageWithGemini(
 
       if (candidates && candidates[0]?.content?.parts) {
         for (const part of candidates[0].content.parts) {
-          if (part.inlineData && part.inlineData.data) {
+          if (part.thought !== true && part.inlineData && part.inlineData.data) {
             const imageData = part.inlineData.data;
             const mimeType = part.inlineData.mimeType || 'image/png';
             const extension = mimeType.includes('jpeg') || mimeType.includes('jpg') ? 'jpg' : 'png';
@@ -1775,8 +1777,8 @@ async function generateSingleImageWithGemini(
       //   대응: 안정 모델(gemini-2.5-flash-image)로 즉시 전환 + 명확한 안내
       // [2026-10-20] 2.1 자체가 모델로 거부되면 다음 재시도부터 같은 엔진의 직전 버전(3.1 Flash Image) — 화면 로그 남김.
       if (markNanoBanana21UnavailableIfModelError(lastSelectedModel, statusCode, `${errorMessage}\n${String((error as any)?.response?.data?.error?.message || '')}`)) {
-        console.warn(`[NanoBananaPro] 🔁 ${lastSelectedModel} 모델 오류(${statusCode}) → 다음 시도부터 gemini-3.1-flash-image`);
-        sendImageLog(NANO_BANANA_21_FALLBACK_NOTICE);
+        console.warn(`[NanoBananaPro] 🔁 ${lastSelectedModel} 모델 오류(${statusCode}) → 다음 시도부터 ${applyNanoBanana21Availability(lastSelectedModel)}`);
+        sendImageLog(nanoBananaVersionFallbackNotice(lastSelectedModel));
       }
       const isBadModelError = statusCode === 400 && (
         errorMessage.toLowerCase().includes('model') ||
@@ -1860,6 +1862,13 @@ async function generateSingleImageWithGemini(
       // ✅ [2026-02-21] 최대 재시도 도달 → throw 대신 break → Imagen 4 최종 안전망으로 이동
       // ✅ [2026-03-09 FIX] 사용자 친화적 에러 메시지로 개선
       if (attempt === maxRetries) {
+        if (isModelLocked) {
+          const code = errorMessage.includes('응답에서 이미지를 찾을 수 없습니다') ? 'EMPTY_RESPONSE'
+            : isQuotaError ? 'QUOTA' : isServerError ? 'SERVER' : isAuthError ? 'AUTH' : isTimeoutError ? 'TIMEOUT' : 'UNKNOWN';
+          recordNanoFailure(code, errorMessage);
+          sendImageLog(`⚠️ 선택한 이미지 모델(${lastSelectedModel}) 생성 실패 — 다른 모델로 변경하지 않았습니다.`);
+          return null;
+        }
         const userFriendlyMsg = getImageErrorMessage(error);
         if (isQuotaError) {
           const poolInfo = keyPool ? ` (${keyPool.getAvailableCount()}/${keyPool.getTotalCount()}개 키 사용 가능)` : '';
@@ -1950,6 +1959,7 @@ async function generateSingleImageWithGemini(
 
           // 검증된 안정 ID만 사용한다.
           const NANO_ROTATION = [
+            { name: '나노바나나 3', model: 'gemini-nano-banana-3' },
             { name: '나노바나나 2.1', model: 'gemini-nano-banana-2.1' },
             { name: '나노바나나2', model: 'gemini-3.1-flash-image' },
             { name: '나노바나나 라이트', model: 'gemini-3.1-flash-lite-image' },
@@ -1992,9 +2002,13 @@ async function generateSingleImageWithGemini(
   }
 
   // ===== 🔥 [2026-04-06] 최종 안전망: 나노바나나 계열 전체 로테이션 =====
+  if (isModelLocked) {
+    return null;
+  }
   // 선택 모델 재시도 실패 후 → 다른 나노바나나 모델을 순차 시도
   // Stable models only; ended preview/experimental IDs are permanently excluded.
   const FINAL_ROTATION = [
+    { name: '나노바나나 3', model: 'gemini-nano-banana-3' },
     { name: '나노바나나 2.1', model: 'gemini-nano-banana-2.1' },
     { name: '나노바나나2', model: 'gemini-3.1-flash-image' },
     { name: '나노바나나 라이트', model: 'gemini-3.1-flash-lite-image' },
@@ -2052,7 +2066,7 @@ async function generateSingleImageWithGemini(
       if (!candidates?.[0]?.content?.parts) continue;
 
       for (const part of candidates[0].content.parts) {
-        if (part.inlineData?.mimeType?.startsWith('image/')) {
+        if (part.thought !== true && part.inlineData?.mimeType?.startsWith('image/')) {
           // [SPEC-FREEZE-GUARD-001-P2 R3] 워커 디코딩 (1MB+ Gemini 후처리 직전)
           let finalBuffer: Buffer = await decodeBase64Async(part.inlineData.data);
           const extension = part.inlineData.mimeType.includes('jpeg') ? 'jpg' : 'png';
@@ -2185,7 +2199,7 @@ ABSOLUTE REQUIREMENTS:
       {
         contents: [{ parts: [{ text: prompt }] }],
         generationConfig: {
-          responseModalities: ['Text', 'Image'],
+          responseModalities: ['TEXT', 'IMAGE'],
           imageConfig: { imageSize: '1K' }
         }
       },
@@ -2195,7 +2209,7 @@ ABSOLUTE REQUIREMENTS:
     const candidates = response.data?.candidates;
     if (candidates?.[0]?.content?.parts) {
       for (const part of candidates[0].content.parts) {
-        if (part.inlineData?.data) {
+        if (part.thought !== true && part.inlineData?.data) {
           // [SPEC-FREEZE-GUARD-001-P2 R3] 워커 디코딩 (1MB+ Gemini edit 경로)
           const buffer = await decodeBase64Async(part.inlineData.data);
           const { writeImageFile } = await import('./imageUtils.js');
@@ -2267,7 +2281,7 @@ ABSOLUTE REQUIREMENTS:
       {
         contents: [{ parts: [{ text: prompt }] }],
         generationConfig: {
-          responseModalities: ['Text', 'Image'],
+          responseModalities: ['TEXT', 'IMAGE'],
           imageConfig: { imageSize: '1K' }
         }
       },
@@ -2277,7 +2291,7 @@ ABSOLUTE REQUIREMENTS:
     const candidates = response.data?.candidates;
     if (candidates?.[0]?.content?.parts) {
       for (const part of candidates[0].content.parts) {
-        if (part.inlineData?.data) {
+        if (part.thought !== true && part.inlineData?.data) {
           // [SPEC-FREEZE-GUARD-001-P2 R3] 워커 디코딩 (1MB+ Gemini edit 경로)
           const buffer = await decodeBase64Async(part.inlineData.data);
           const { writeImageFile } = await import('./imageUtils.js');

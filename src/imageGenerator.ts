@@ -476,7 +476,7 @@ export async function generateImages(options: GenerateImagesOptions, apiKeys?: {
   // ✅ [엔진명 한글 매핑]
   const providerDisplayNames: Record<string, string> = {
     'nano-banana': '나노바나나 (Gemini 2.5 Flash Image, ₩54/장)',
-    'nano-banana-2': '나노바나나2 (Nano Banana 2.1, ₩97/장)',
+    'nano-banana-2': '나노바나나3 (Nano Banana 3, 1K 이미지 출력 약 ₩46/장 · 입력/사고 별도)',
     'nano-banana-pro': '나노바나나 프로 (Gemini 3 Pro Image, ₩185/장)',
     'openai-image': 'OpenAI 덕테이프',
     'dall-e-3': 'GPT 이미지 시리즈 (OpenAI, 기존 DALL-E 설정 자동 전환)',
@@ -1144,7 +1144,7 @@ export async function generateImages(options: GenerateImagesOptions, apiKeys?: {
 
   // nano-banana-2 폴백 실행 (Gemini API)
   try {
-    console.log(`[이미지생성] 🍌 폴백: 나노바나나2(Gemini)로 ${items.length}개 이미지 생성 시작...`);
+    console.log(`[이미지생성] 🍌 폴백: 나노바나나3(Gemini)로 ${items.length}개 이미지 생성 시작...`);
     const fallbackImages = await generateWithNanoBananaPro(
       items,
       options.postTitle,
@@ -1159,7 +1159,7 @@ export async function generateImages(options: GenerateImagesOptions, apiKeys?: {
       NANO_PROVIDER_TO_MODEL_KEY['nano-banana-2'], // [2026-10-10] 폴백도 나노바나나2 모델로 고정
       shouldForceSequentialImages
     );
-    console.log(`[이미지생성] ✅ 폴백 나노바나나2(Gemini)로 ${fallbackImages.length}개 이미지 생성 완료!`);
+    console.log(`[이미지생성] ✅ 폴백 나노바나나3(Gemini)로 ${fallbackImages.length}개 이미지 생성 완료!`);
     return finalizeImages(annotateEngineTrace(fallbackImages, {
       requestedProvider,
       actualProvider: 'nano-banana-2',

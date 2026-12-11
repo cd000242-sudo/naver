@@ -275,6 +275,9 @@ if (arch === 'universal') {
 }
 if (has('--publish')) {
   builderArgs.push('--publish', 'always');
+} else {
+  // CI may contain release credentials; packaging alone must never publish installers.
+  builderArgs.push('--publish', 'never');
 }
 
 run('npx', builderArgs, env);

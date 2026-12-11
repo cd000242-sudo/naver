@@ -23,7 +23,7 @@ export type GstopDecision =
 const GSTOP_ENGINE_LABELS: Readonly<Record<string, string>> = Object.freeze({
   'agent-codex': '코덱스', 'agent-claude': '클로드 코드', 'agent-gemini': '제미나이',
   gemini: 'Gemini', openai: 'OpenAI', claude: 'Claude', perplexity: 'Perplexity',
-  'codex-image': '코덱스', 'gemini-cli-image': '제미나이 구독', 'nano-banana-2': '나노바나나2',
+  'codex-image': '코덱스', 'gemini-cli-image': '제미나이 구독', 'nano-banana-2': '나노바나나3',
   'openai-image': 'GPT 이미지', flow: 'Flow', dropshot: '드롭샷', genspark: '젠스파크', imagefx: 'ImageFX',
   pollinations: 'Pollinations',
 });

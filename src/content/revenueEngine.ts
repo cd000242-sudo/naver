@@ -411,7 +411,7 @@ export function estimateMonthlyCosts(config: {
   // 이미지 비용 (포스팅당 7장 기준)
   const imageCostPerPost: Record<typeof config.imageEngine, number> = {
     'flow': 0,
-    'nano-banana-2': 378,       // ₩54 × 7 (gemini-2.5-flash-image 정식 단가)
+    'nano-banana-2': 322,       // 약 ₩46 × 7 (Nano Banana 3 1K 이미지 출력, 입력·사고 비용 별도)
     'duct-tape-med': 539,        // ₩77 × 7
     'duct-tape-high': 1960,      // ₩280 × 7
   };

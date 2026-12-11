@@ -30,7 +30,7 @@ const DAILY_IMAGE_CHOICES = [
   { id: 'dropshot', label: '리더스 나노바나나 무제한 (구독자 0원)' },
   { id: 'codex-image', label: 'Codex 구독 이미지 (GPT 이미지 · 별도 비용 없음)' },
   { id: 'gemini-cli-image', label: 'Gemini 구독 이미지 (Gemini CLI · 별도 비용 없음)' },
-  { id: 'nano-banana-2', label: '나노바나나2 (API 키 · 유료)' },
+  { id: 'nano-banana-2', label: '나노바나나3 (API 키 · 유료)' },
   { id: 'openai-image', label: 'OpenAI 이미지 (API 키 · 유료)' },
 ];
 export const DAILY_IMAGE_MODES = Object.freeze([

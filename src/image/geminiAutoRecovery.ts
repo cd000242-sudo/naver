@@ -45,6 +45,7 @@ export async function detectGeminiTierAndModels(apiKey: string): Promise<GeminiT
   const baseUrl = 'https://generativelanguage.googleapis.com/v1beta';
   // Official stable model IDs only. Ended preview IDs must never re-enter recovery.
   const candidates = [
+    'gemini-nano-banana-3',                        // current Nano Banana API model
     'gemini-3-pro-image',                          // 나노바나나 프로 (Gemini 3 Pro Image)
     'gemini-nano-banana-2.1',                      // 나노바나나 2.1 (2026-10-20 최신)
     'gemini-3.1-flash-image',                      // 나노바나나2 (Gemini 3.1 Flash Image)
@@ -134,6 +135,7 @@ export async function pickWorkingImageModel(
 
   // 2. 작동 가능 모델 중 가장 가까운 동급 선택 — 신형 우선
   const PREFERENCE_ORDER = [
+    'gemini-nano-banana-3',                      // current Nano Banana API model
     'gemini-3-pro-image',                        // 나노바나나 프로, 1순위
     'gemini-nano-banana-2.1',                    // 나노바나나 2.1
     'gemini-3.1-flash-image',                    // 나노바나나2
@@ -273,7 +275,7 @@ export async function diagnoseGeminiAccess(apiKey: string): Promise<{
         const methods = m.supportedGenerationMethods || [];
         const id = (m.name || '').toLowerCase();
         return methods.includes('generateContent') &&
-               (id.includes('image') || id.includes('imagen'));
+               (id.includes('image') || id.includes('imagen') || id.includes('nano-banana'));
       })
       .map((m: any) => (m.name || '').replace('models/', ''));
     const textGen = models
@@ -281,11 +283,12 @@ export async function diagnoseGeminiAccess(apiKey: string): Promise<{
         const methods = m.supportedGenerationMethods || [];
         const id = (m.name || '').toLowerCase();
         return methods.includes('generateContent') &&
-               !id.includes('image') && !id.includes('imagen') && id.includes('gemini');
+               !id.includes('image') && !id.includes('imagen') && !id.includes('nano-banana') && id.includes('gemini');
       })
       .map((m: any) => (m.name || '').replace('models/', ''));
 
     const appCandidates = [
+      'gemini-nano-banana-3',
       'gemini-3-pro-image',
       'gemini-nano-banana-2.1',
       'gemini-3.1-flash-image',

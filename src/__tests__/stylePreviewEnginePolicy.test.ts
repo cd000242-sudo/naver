@@ -22,12 +22,12 @@ describe('style preview engine routing', () => {
       kind: 'gemini', model: 'gemini-3.1-flash-lite-image',
     });
     expect(resolveStylePreviewEngine('nano-banana-2')).toMatchObject({
-      kind: 'gemini', model: 'gemini-nano-banana-2.1',
+      kind: 'gemini', model: 'gemini-nano-banana-3',
     });
     // [2026-10-10] 프로·2.5는 화면에서 내려가 옛 값이 들어와도 나노바나나2 경로로 간다
     for (const retired of ['nano-banana', 'nano-banana-pro']) {
       expect(resolveStylePreviewEngine(retired)).toMatchObject({
-        engine: 'nano-banana-2', kind: 'gemini', model: 'gemini-nano-banana-2.1',
+        engine: 'nano-banana-2', kind: 'gemini', model: 'gemini-nano-banana-3',
       });
     }
   });
@@ -62,5 +62,13 @@ describe('style preview engine routing', () => {
 
     expect(tableHandlers).not.toContain("ipcMain.handle('generate-test-image'");
     expect(imageHandlers.match(/safeHandle\('generate-test-image'/g)).toHaveLength(1);
+  });
+
+  it('version-busts preview cache and explicitly requests final 1K images at the intended ratio', () => {
+    expect(resolveStylePreviewEngine('nano-banana-2')?.cacheKey).toBe('nano-banana-3');
+    const handlers = fs.readFileSync(path.join(ROOT, 'main/ipc/imageHandlers.ts'), 'utf-8');
+    expect(handlers).toContain("imageConfig: { imageSize: '1K', aspectRatio: Object.prototype.hasOwnProperty.call(ratioToSize, ratio) ? ratio : '1:1' }");
+    expect(handlers).toContain("imageConfig: { imageSize: '1K', aspectRatio: '1:1' }");
+    expect(handlers.match(/part\.thought !== true && part\.inlineData\?\.data/g)).toHaveLength(2);
   });
 });

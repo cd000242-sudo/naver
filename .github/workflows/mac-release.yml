@@ -2,6 +2,12 @@ name: Build macOS Universal Release
 
 on:
   workflow_dispatch:
+    inputs:
+      private_release:
+        description: 'Keep installers in a private draft release (disable only for an explicitly public release)'
+        type: boolean
+        required: true
+        default: true
   # macOS 빌드는 사용자가 요청했을 때 수동으로 실행합니다.
 
 permissions:
@@ -45,9 +51,8 @@ jobs:
             install_with_retry npm install
           fi
 
-      - name: Build and publish macOS universal release
+      - name: Build macOS installers without publishing
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           CSC_LINK: ${{ secrets.MAC_CSC_LINK }}
           CSC_KEY_PASSWORD: ${{ secrets.MAC_CSC_KEY_PASSWORD }}
           APPLE_ID: ${{ secrets.APPLE_ID }}
@@ -56,29 +61,61 @@ jobs:
         run: |
           if [ -z "${CSC_LINK}" ]; then
             echo "::warning::MAC_CSC_LINK is not set. Building unsigned artifacts; Gatekeeper and customer auto-update may not work reliably."
-            npm run release:mac:unsigned
+            npm run dist:mac:unsigned
           else
-            npm run release:mac
+            npm run dist:mac
           fi
 
       - name: Upload macOS assets to GitHub Release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PRIVATE_RELEASE: ${{ inputs.private_release }}
         run: |
-          VERSION=$(node -p "require('./package.json').version")
-          TAG="v${VERSION}"
-          if ! gh release view "${TAG}" >/dev/null 2>&1; then
-            gh release create "${TAG}" --title "${TAG}" --notes "macOS release artifacts"
-          fi
-          shopt -s nullglob
-          assets=(release_final/*.dmg release_final/*.zip release_final/*.blockmap release_final/latest-mac.yml)
-          if [ ${#assets[@]} -eq 0 ]; then
-            echo "No macOS assets found"
+          set -euo pipefail
+          if [[ "${PRIVATE_RELEASE}" != "true" && "${PRIVATE_RELEASE}" != "false" ]]; then
+            echo "::error::Release visibility must be explicitly specified."
             exit 1
           fi
+          VERSION=$(node -p "require('./package.json').version")
+          if ! [[ "${VERSION}" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
+            echo "::error::Invalid package version."
+            exit 1
+          fi
+          TAG="v${VERSION}"
+          shopt -s nullglob
+          assets=(
+            "release_final/Better-Life-Naver-${VERSION}-arm64.dmg"
+            "release_final/Better-Life-Naver-${VERSION}-arm64.zip"
+            "release_final/Better-Life-Naver-${VERSION}-x64.dmg"
+            "release_final/Better-Life-Naver-${VERSION}-x64.zip"
+            release_final/latest-mac.yml
+          )
+          for asset in "${assets[@]}"; do
+            if [ ! -s "${asset}" ]; then
+              echo "::error::Missing macOS asset: ${asset}"
+              exit 1
+            fi
+          done
+          if ! grep -qx "version: ${VERSION}" release_final/latest-mac.yml; then
+            echo "::error::latest-mac.yml version does not match the build."
+            exit 1
+          fi
+          assets+=(release_final/*"${VERSION}"*.blockmap)
+          if IS_DRAFT=$(gh release view "${TAG}" --json isDraft --jq '.isDraft'); then
+            if [[ "${PRIVATE_RELEASE}" == "true" && "${IS_DRAFT}" != "true" ]]; then
+              echo "::error::Refusing to upload private installers into an existing public release."
+              exit 1
+            fi
+          else
+            gh release create "${TAG}" --draft --target "${GITHUB_SHA}" --title "${TAG}" --notes "macOS release artifacts"
+          fi
           gh release upload "${TAG}" "${assets[@]}" --clobber
+          if [[ "${PRIVATE_RELEASE}" == "false" ]]; then
+            gh release edit "${TAG}" --draft=false
+          fi
 
       - name: Upload macOS artifacts
+        if: ${{ inputs.private_release == false }}
         uses: actions/upload-artifact@v4
         with:
           name: better-life-naver-mac-universal

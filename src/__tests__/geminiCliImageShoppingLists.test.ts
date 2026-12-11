@@ -90,7 +90,7 @@ describe('Gemini 구독 이미지 - 쇼핑 소제목 이미지 소스 라디오'
   }
 
   it('두 곳의 안내 문구가 두 구독 이미지를 말하고 한 줄 길이를 유지한다 (긴 설명 없음)', () => {
-    const hint = 'AI: 나노바나나2·덕트테이프(gpt-image-2.6)·리더스 무제한·Codex·Gemini 구독 이미지만 대표 상품 이미지 기반 생성';
+    const hint = 'AI: 나노바나나3·덕트테이프(gpt-image-2.6)·리더스 무제한·Codex·Gemini 구독 이미지만 대표 상품 이미지 기반 생성';
     expect(html.split(hint).length - 1).toBe(2);
     const second = '🐙 Codex·Gemini 구독 이미지: 구독 사용량으로 소제목 이미지만 새로 그립니다 (썸네일은 원본 그대로)';
     expect(html.split(second).length - 1).toBe(2);

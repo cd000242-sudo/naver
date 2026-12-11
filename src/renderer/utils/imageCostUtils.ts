@@ -20,7 +20,7 @@ export function getCostRiskProviderLabel(provider: string): string {
     const p = String(provider || '').trim();
     if (p === 'pollinations') return 'Pollinations';
     if (p === 'nano-banana') return '나노바나나 (Gemini 2.5 Flash Image, ₩54/장)';
-    if (p === 'nano-banana-2') return '나노바나나2 (Nano Banana 2.1, ₩97/장)';
+    if (p === 'nano-banana-2') return '나노바나나3 (1K 출력 약 ₩46/장, 입력·사고 비용 별도)';
     if (p === 'nano-banana-pro') return '나노바나나 프로 (Gemini 3 Pro Image, ₩185/장)';
     if (p === 'openai-image') return 'OpenAI 덕트테이프 (gpt-image-2.6 Sunburst / Flare)';
     if (p === 'dall-e-3') return 'OpenAI GPT 이미지 시리즈 (레거시 설정)';

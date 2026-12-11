@@ -598,7 +598,7 @@ export function initHeadingImageGeneration(): void {
 
   // ✅ [2026-02-02] 이미지 소스 한글 이름 매핑
   const imageSourceNames: Record<string, string> = {
-    'nano-banana-2': '나노바나나2 (Gemini 3.1 Flash)',
+    'nano-banana-2': '나노바나나3 (Nano Banana 3)',
     'nano-banana-pro': '나노 바나나 프로 (Gemini)',
     'pollinations': 'Pollinations',
     'naver': '네이버 이미지 검색',
@@ -970,7 +970,7 @@ export function initHeadingImageGeneration(): void {
             const flowLoggedIn = Boolean(flowResult?.loggedIn ?? flowResult?.ok);
             if (!flowLoggedIn) {
               appendLog(`❌ ${flowResult.message}`, 'images-log-output');
-              alert(`❌ Flow 사용을 위해 Google 로그인이 필요합니다.\n\n원인: ${flowResult.message}\n\nFlow는 labs.google의 Google AI Pro 구독자 무료 쿼터를 사용합니다.\n\n👉 이미지 설정 모달 → "🔗 Google 계정 연동" 버튼 클릭 → labs.google.com 로그인 진행하세요.\n\n로그인 안 했다면 다른 엔진(나노바나나 2 / ImageFX / DeepInfra)을 선택하세요.`);
+              alert(`❌ Flow 사용을 위해 Google 로그인이 필요합니다.\n\n원인: ${flowResult.message}\n\nFlow는 labs.google의 Google AI Pro 구독자 무료 쿼터를 사용합니다.\n\n👉 이미지 설정 모달 → "🔗 Google 계정 연동" 버튼 클릭 → labs.google.com 로그인 진행하세요.\n\n로그인 안 했다면 다른 엔진(나노바나나3 / ImageFX / DeepInfra)을 선택하세요.`);
               generateImagesBtnMain.disabled = false;
               generateImagesBtnMain.innerHTML = '<span style="font-size: 1.25rem;">🎨</span><span>프롬프트대로 이미지 생성하기</span>';
               return;
@@ -980,7 +980,7 @@ export function initHeadingImageGeneration(): void {
           } catch (flowErr: any) {
             console.error('[ImageGen] Flow 연결 확인 실패:', flowErr);
             appendLog(`❌ Flow 연결 확인 IPC 실패: ${flowErr.message}`, 'images-log-output');
-            alert(`❌ Flow 연결 상태를 확인할 수 없습니다.\n\n원인: ${flowErr.message}\n\n👉 이미지 설정 모달 → "🔗 Google 계정 연동" 버튼으로 재로그인하거나, 다른 엔진(나노바나나 2 / DeepInfra)을 선택하세요.`);
+            alert(`❌ Flow 연결 상태를 확인할 수 없습니다.\n\n원인: ${flowErr.message}\n\n👉 이미지 설정 모달 → "🔗 Google 계정 연동" 버튼으로 재로그인하거나, 다른 엔진(나노바나나3 / DeepInfra)을 선택하세요.`);
             generateImagesBtnMain.disabled = false;
             generateImagesBtnMain.innerHTML = '<span style="font-size: 1.25rem;">🎨</span><span>프롬프트대로 이미지 생성하기</span>';
             return;

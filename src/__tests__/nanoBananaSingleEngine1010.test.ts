@@ -158,10 +158,9 @@ describe('renderer — 별칭·이관', () => {
     expect(multi).toContain('normalizeRetiredNanoEngine(queueItem.imageSource)');
   });
 
-  it('연속발행 나노바나나2 라벨이 3.1 Flash ₩97 로 고쳐졌다 (기존 2.5 ₩54 오표기 버그)', () => {
+  it('연속발행은 기존 provider 키를 유지하며 Nano Banana 3 출력 예상 비용을 표시한다', () => {
     const cp = read('renderer/modules/continuousPublishing.ts');
-    // [2026-10-20] 나노바나나2 = Nano Banana 2.1 (모델 목록 API 실측 최신). 가격 표기 ₩97 은 그대로.
-    expect(cp).toContain("'nano-banana-2': '🍌 나노바나나2 (Nano Banana 2.1, ₩97/장) ★'");
+    expect(cp).toContain("'nano-banana-2': '🍌 나노바나나3 (Nano Banana 3, 1K 출력 약 ₩46/장) ★'");
     expect(cp).not.toContain('Gemini 2.5 Flash Image, ₩54/장');
   });
 });

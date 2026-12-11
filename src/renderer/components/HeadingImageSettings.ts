@@ -110,7 +110,7 @@ export const MODE_NAMES: Record<HeadingImageMode, string> = {
 
 export const SOURCE_NAMES: Record<GlobalImageSource, string> = {
   'nano-banana': '나노바나나 (₩54/장, Gemini 2.5 Flash Image)',
-  'nano-banana-2': '나노바나나2 (₩97/장, Nano Banana 2.1)',
+  'nano-banana-2': '나노바나나3 (1K 출력 약 ₩46/장, Nano Banana 3)',
   'nano-banana-pro': '나노바나나 프로 (₩185/장, Gemini 3 Pro Image)',
   'pollinations': 'Pollinations',
   'openai-image': 'OpenAI Image (gpt-image-2.6 Sunburst / Flare)',
@@ -892,7 +892,7 @@ export function createHeadingImageModal(): void {
             <div id="local-folder-fallback-engine-wrap" style="display: none; margin-top: 8px; padding: 10px 12px; border-radius: 8px; background: rgba(99,102,241,0.08); border: 1px dashed rgba(99,102,241,0.3);">
               <div style="font-size: 11px; color: #a5b4fc; margin-bottom: 6px; font-weight: 600;">🎨 부족분 생성에 사용할 AI 엔진</div>
               <select id="local-folder-fallback-engine" style="width: 100%; padding: 8px 10px; border-radius: 6px; background: #1e1e2e; color: #e2e8f0; border: 1px solid rgba(99,102,241,0.3); font-size: 12px; cursor: pointer;">
-                <option value="nano-banana-2" selected>나노바나나2 (₩97/장, Nano Banana 2.1)</option>
+                <option value="nano-banana-2" selected>나노바나나3 (1K 출력 약 ₩46/장, Nano Banana 3)</option>
                 <option value="openai-image">덕트테이프 (gpt-image-2.6 Sunburst / Flare)</option>
                 <option value="flow">Flow (Google Labs)</option>
               </select>
@@ -1013,8 +1013,8 @@ export function createHeadingImageModal(): void {
           </label>
           <label class="source-option" data-value="nano-banana-2" style="cursor: pointer; padding: 12px; border-radius: 10px; border: 2px solid #e5e7eb; background: linear-gradient(135deg, #fef3c7, #fde68a); text-align: center; transition: all 0.2s;">
             <div style="font-size: 1.5rem;">🍌</div>
-            <div style="font-size: 12px; font-weight: 600; color: #92400e;">나노바나나2 ★</div>
-            <div style="font-size: 10px; color: #a16207;">Gemini 3.1 Flash | ₩97/장 | 한글 가능</div>
+            <div style="font-size: 12px; font-weight: 600; color: #92400e;">나노바나나3 ★</div>
+            <div style="font-size: 10px; color: #a16207;">Nano Banana 3 | 1K 출력 약 ₩46/장 | 한글 가능</div>
           </label>
           <label class="source-option" data-value="openai-image" style="cursor: pointer; padding: 12px; border-radius: 10px; border: 2px solid #e5e7eb; background: linear-gradient(135deg, #ede9fe, #c4b5fd); text-align: center; transition: all 0.2s;">
             <div style="font-size: 1.5rem;">🦆</div>
@@ -1318,7 +1318,7 @@ export function createHeadingImageModal(): void {
               <label style="display: block; font-size: 12px; font-weight: 600; color: #374151; margin-bottom: 6px;">🔧 테스트용 AI 엔진 (저장 안 됨)</label>
               <select id="test-engine-select" style="width: 100%; padding: 10px 12px; border: 2px solid #e5e7eb; border-radius: 10px; font-size: 13px; color: #374151; background: white; cursor: pointer; transition: border-color 0.2s;" onfocus="this.style.borderColor='#6366f1'" onblur="this.style.borderColor='#e5e7eb'">
                 <option value="">📌 현재 저장된 엔진 사용</option>
-                <option value="nano-banana-2">🍌 나노바나나2 (Gemini 3.1 Flash, ₩97/장, 한글 가능) ★추천</option>
+                <option value="nano-banana-2">🍌 나노바나나3 (Nano Banana 3, 1K 출력 약 ₩46/장, 한글 가능) ★추천</option>
                 <option value="openai-image">🦆 덕트테이프 (gpt-image-2.6 Sunburst / Flare)</option>
               </select>
             </div>
@@ -2436,22 +2436,22 @@ export function createHeadingImageModal(): void {
         <div style="display: grid; gap: 12px;">
           <!-- 🍌 나노 바나나 프로 (Gemini) - 분리 -->
           <div style="background: rgba(251, 191, 36, 0.1); padding: 14px; border-radius: 12px; border: 1px solid rgba(251, 191, 36, 0.3); display: flex; flex-direction: column; gap: 10px;">
-            <label style="display: block; font-weight: 600; color: #fbbf24; font-size: 13px; margin-bottom: 2px;">🍌 나노바나나2 (Gemini 3.1 Flash) <span style="color: #22c55e; font-size: 11px;">★ 추천</span></label>
+            <label style="display: block; font-weight: 600; color: #fbbf24; font-size: 13px; margin-bottom: 2px;">🍌 나노바나나3 (Nano Banana 3) <span style="color: #22c55e; font-size: 11px;">★ 추천</span></label>
             
             <div>
               <label style="display: block; font-weight: 500; color: #d1d5db; margin-bottom: 6px; font-size: 12px;">🖼️ 썸네일 (대표) 모델</label>
               <select id="submodal-nano-main-model" style="width: 100%; padding: 10px; background: #1a1a2e; border: 2px solid rgba(251, 191, 36, 0.4); border-radius: 8px; color: white; font-size: 13px; cursor: pointer;">
-                <option value="gemini-3-1-flash">⚡ 나노바나나2 (Nano Banana 2.1) - ₩97/장 ★추천</option>
+                <option value="gemini-3-1-flash">⚡ 나노바나나3 (Nano Banana 3) - 1K 출력 약 ₩46/장 ★추천</option>
               </select>
               <div style="font-size: 10px; color: #9ca3af; margin-top: 4px; line-height: 1.4;">
-                ℹ️ 나노바나나2(Gemini 3.1 Flash)는 한글 텍스트가 가능합니다.
+                ℹ️ 나노바나나3는 한글 텍스트를 지원합니다. 1K 출력 예상 비용이며 입력·사고 토큰 비용은 별도입니다. API 유료.
               </div>
             </div>
 
             <div>
               <label style="display: block; font-weight: 500; color: #d1d5db; margin-bottom: 6px; font-size: 12px;">📝 본문 (서브) 모델</label>
               <select id="submodal-nano-sub-model" style="width: 100%; padding: 10px; background: #1a1a2e; border: 2px solid rgba(251, 191, 36, 0.4); border-radius: 8px; color: white; font-size: 13px; cursor: pointer;">
-                <option value="gemini-3-1-flash">⚡ 나노바나나2 (Nano Banana 2.1) - ₩97/장 ★추천</option>
+                <option value="gemini-3-1-flash">⚡ 나노바나나3 (Nano Banana 3) - 1K 출력 약 ₩46/장 ★추천</option>
               </select>
             </div>
           </div>
@@ -2698,12 +2698,12 @@ function showOpenAiTierWarningModal(reason: 'precheck' | 'rate-limit-hit' = 'pre
       <div style="background: rgba(34, 197, 94, 0.08); border: 1px solid rgba(34, 197, 94, 0.3); border-radius: 8px; padding: 0.85rem 1rem; margin-bottom: 1.25rem;">
         <div style="font-weight: 700; color: #86efac; font-size: 0.85rem; margin-bottom: 0.5rem;">💡 초보 사용자 추천 엔진</div>
         <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.78rem; color: #d1fae5; line-height: 1.7;">
-          <li><b>Nano Banana 2</b> (Gemini 3.1 Flash) — ₩97/장, Tier 한도 없음, 한글 네이티브</li>
+          <li><b>Nano Banana 3</b> (Nano Banana 3) — 1K 출력 약 ₩46/장, API 유료, 한글 네이티브</li>
           <li><b>ImageFX</b> — Google Labs 실험 엔진 (계정/IP 제한 가능)</li>
         </ul>
       </div>
       <div style="display: flex; gap: 0.5rem; justify-content: flex-end;">
-        <button type="button" id="openai-tier-warning-cancel" style="padding: 0.6rem 1rem; background: linear-gradient(135deg, #22c55e, #16a34a); color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem;">🍌 Nano Banana 2로 변경 (추천)</button>
+        <button type="button" id="openai-tier-warning-cancel" style="padding: 0.6rem 1rem; background: linear-gradient(135deg, #22c55e, #16a34a); color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: 0.85rem;">🍌 Nano Banana 3로 변경 (추천)</button>
         <button type="button" id="openai-tier-warning-proceed" style="padding: 0.6rem 1rem; background: rgba(239, 68, 68, 0.15); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.4); border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 0.85rem;">알겠습니다, OpenAI로 진행</button>
       </div>
     </div>
@@ -2725,7 +2725,7 @@ function showOpenAiTierWarningModal(reason: 'precheck' | 'rate-limit-hit' = 'pre
       (opt as HTMLElement).style.borderColor = v === 'nano-banana-2' ? '#667eea' : '#e5e7eb';
       (opt as HTMLElement).style.transform = v === 'nano-banana-2' ? 'scale(1.02)' : 'scale(1)';
     });
-    try { (window as any).toastManager?.success?.('✅ Nano Banana 2로 변경됨 (₩97/장, Tier 제한 없음)'); } catch { /* ignore */ }
+    try { (window as any).toastManager?.success?.('✅ Nano Banana 3로 변경됨 (1K 출력 약 ₩46/장, API 유료)'); } catch { /* ignore */ }
     modal.remove();
   });
   // 배경 클릭 시 닫기 (변경 없음)
