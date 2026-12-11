@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T04:20:08.906Z",
+ "builtAt": "2026-12-11T04:30:12.866Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 29,
  "candidates": [
-  {
-   "keyword": "인사청문회 강유정",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 65,
-   "recent20": 5,
-   "press": 30,
-   "firstArticleAt": "2026-12-11T02:51:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강유정, 교통법규 26건 위반 사과… \"국회 오면서는 남편이 거의 운전\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-11T04:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970838?sid=103"
-    },
-    {
-     "title": "\"이유를 막론하고 국민께 송구\" 강유정, 잦은 교통법규 위반에 사과",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-11T04:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005364703?sid=100"
-    },
-    {
-     "title": "강유정 문체부 장관 인사청문회…與 \"장관 자격 충분\" 野 \"임명 막아야...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T04:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014378187?sid=100"
-    }
-   ]
-  },
   {
    "keyword": "강금실 국정원장 후보자",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 55,
-   "recent20": 7,
-   "press": 29,
-   "firstArticleAt": "2026-12-11T02:53:00.000Z",
+   "articles90": 46,
+   "recent20": 4,
+   "press": 25,
+   "firstArticleAt": "2026-12-11T03:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "강금실, 안보관 논란에 “국가보안법 폐지 발언 한 적 없다”",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-11T04:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370416?sid=100"
+    },
     {
      "title": "강금실, 북미 정상회담에 \"가능성이 있다고 보고 있다\"",
      "press": "hankyung.com",
@@ -65,12 +39,38 @@
      "press": "hankyung.com",
      "publishedAt": "2026-12-11T04:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005364706?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "일자리 24만개 증가",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 17,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-11T03:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "지난해 건설업 일자리 역대 최대 감소…20대 일자리 3년째 뒷걸음",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-11T04:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735850?sid=101"
     },
     {
-     "title": "강금실 \"정치적 중립 확고히…취임하면 방미부터 추진\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T04:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016493940?sid=100"
+     "title": "일자리 24만개 늘었지만…20대 13만개 줄고 70세 이상 19만개 증가",
+     "press": "thepowernews.co.kr",
+     "publishedAt": "2026-12-11T04:18:00.000Z",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612111315064054de3f0aa1be_7"
+    },
+    {
+     "title": "지난해 일자리 2695만개…6070 고령층 늘고 2040 허리층 줄었다",
+     "press": "pointe.co.kr",
+     "publishedAt": "2026-12-11T04:08:00.000Z",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89214"
     }
    ]
   },
@@ -79,62 +79,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 8,
-   "press": 12,
-   "firstArticleAt": "2026-12-11T02:54:00.000Z",
+   "articles90": 18,
+   "recent20": 6,
+   "press": 13,
+   "firstArticleAt": "2026-12-11T03:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "참여연대, 한준호 행안부 장관 후보자 자격 정면 비판… \"거짓 이력·언...",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-11T04:28:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245767"
+    },
+    {
      "title": "한준호 후보자 사퇴 촉구 기자회견 연 국민의힘 행안위원들",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-11T04:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016493945?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/001/0016493947?sid=100"
     },
     {
-     "title": "국민의힘, 한준호 장관 후보자 사퇴 촉구 기자회견",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T04:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016493943?sid=100"
-    },
-    {
-     "title": "국힘 \"재난 취재 경험 한준호, 국가적 재난 될 판…사퇴 후 수사부터\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-11T04:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454114?sid=100"
+     "title": "한준호 \"다리가 풀리네, 내 상황 어때요?\"…'잘하고 계셔요♥' 답한 사람...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T04:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009340276?sid=100"
     }
    ]
   },
   {
-   "keyword": "김유정 1억 기부",
+   "keyword": "현대차그룹, 협력사에 8.5조 지원",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 12,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-11T02:57:00.000Z",
-   "exclusive": true,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-11T03:12:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김유정, 독립운동 역사에 마음 보탰다…교육·후손 지원에 1억원 기부",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-11T03:40:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631052"
+     "title": "현대차그룹, 협력사 미래차 전환에 8.5조 지원…정부와 상생협력",
+     "press": "thepowernews.co.kr",
+     "publishedAt": "2026-12-11T04:26:00.000Z",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612111323579287de3f0aa1be_7"
     },
     {
-     "title": "김유정, 독립기념관·보훈청에 1억 기부… \"기부처 직접 알아봐\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-11T03:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000970836"
+     "title": "현대차그룹, 미래차 전환에 8.5조 푼다···정부와 상생 협약",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-11T04:20:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645571"
     },
     {
-     "title": "[공식] 日여행 악플, 누가 책임지나?..\"김유정, '역사 공부' 후 1억 기부...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-11T03:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003494749"
+     "title": "중기부·산업부·현대차, 8.5조원 규모 미래차 전환·협력사 상생 협력 ...",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-11T04:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454115?sid=101"
     }
    ]
   },
@@ -143,94 +143,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
    "firstArticleAt": "2026-12-11T03:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "독감 입원환자 7년 만에 최다…10명 중 7명 고령층",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-11T04:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165416?sid=102"
+    },
+    {
+     "title": "독감 의심환자 7주 연속 증가…입원환자 약 7년 만에 최다",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-11T04:20:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094032"
+    },
+    {
      "title": "독감 입원환자 2020년 1월 이후 최다…65세 이상이 68%",
      "press": "hankyung.com",
      "publishedAt": "2026-12-11T04:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005364709?sid=102"
-    },
-    {
-     "title": "‘걸려도 또 걸리는’ 독감, 7주 연속 증가…입원환자 6년 만에 최다",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-11T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708134?sid=102"
-    },
-    {
-     "title": "독감 입원환자 약 7년 만에 최다…10명 중 7명은 고령층",
-     "press": "docdocdoc.co.kr",
-     "publishedAt": "2026-12-11T03:54:00.000Z",
-     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045399"
     }
    ]
   },
   {
-   "keyword": "현대차, 협력사 미래차 8.5조 지원",
+   "keyword": "삼권분립",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T02:54:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-11T03:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "중기부·산업부·현대차, 8.5조원 규모 미래차 전환·협력사 상생 협력 ...",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-11T04:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454115?sid=101"
+     "title": "대법원장 탄핵에 교회언론회 “삼권분립 훼손 우려, 권력 절제해야”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-11T04:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001890683?sid=103"
     },
     {
-     "title": "정의선 현대차그룹, 8.5조 상생 지원…협력사 미래차·AI 전환 속도 높인...",
-     "press": "megaeconomy.co.kr",
-     "publishedAt": "2026-12-11T04:06:00.000Z",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065583785527947"
+     "title": "경기도의회 국힘 “조희대 대법원장 탄핵은 삼권분립 뿌리 뽑은 폭거”",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-11T04:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136193?sid=100"
     },
     {
-     "title": "현대차 상생자금 8.5조 푼다…지역사회·소상공인까지",
-     "press": "newstree.kr",
-     "publishedAt": "2026-12-11T03:26:00.000Z",
-     "link": "https://www.newstree.kr/article/view/ntr202612110014"
+     "title": "대법원장 탄핵안 가결에 대학가서 성명 물결... \"삼권분립 깨졌다\"",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-12-11T04:10:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251498"
     }
    ]
   },
   {
-   "keyword": "LG전자 직원 징역 8년",
+   "keyword": "양경수 민주노총 위원장",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T02:51:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-11T03:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘LG전자 흉기난동’ 직원 2명 중상…협력사 직원 징역 8년",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-11T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571876?sid=102"
+     "title": "양경수 민주노총 위원장 첫 ‘3연임’ 성공",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-11T04:06:00.000Z",
+     "link": "https://www.naeil.com/news/read/612044?ref=naver"
     },
     {
-     "title": "'LG전자 흉기난동' 협력업체 직원, 1심 징역 8년",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-11T03:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219353?sid=102"
+     "title": "민주노총 직선 5기 위원장에 양경수 선출...첫 3선",
+     "press": "tongilnews.com",
+     "publishedAt": "2026-12-11T03:58:00.000Z",
+     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218540"
     },
     {
-     "title": "'LG전자 흉기난동' 협력업체 직원 1심 징역 8년…法 \"살인 미필적 고의 ...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-11T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005617840?sid=102"
+     "title": "'3선' 양경수 민주노총 위원장 \"정년 연장, 청년 일자리와 별개 문제\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T03:50:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000568"
     }
    ]
   },
@@ -267,43 +267,43 @@
    ]
   },
   {
-   "keyword": "에메리 감독, 빌라 2031년까지",
+   "keyword": "박지성, 메시와 테베스 은퇴 경기 출전",
    "sources": [
     "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-11T02:54:00.000Z",
+   "firstArticleAt": "2026-12-11T03:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[EPL] '유로파리그 5회 우승' 에메리 감독, 2031년까지 애스턴 빌라와 동...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T03:25:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000457"
+     "title": "‘해버지’ 박지성, 메시와 함께 뛴다… 테베스 은퇴무대 ‘들썩’",
+     "press": "segye.com",
+     "publishedAt": "2026-12-11T04:06:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/022/0004182356"
     },
     {
-     "title": "[오피셜] 맨유가 원했던 '유로파의 왕' 에메리, 결국 애스턴 빌라 택했...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-11T03:18:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/445/0000497863"
+     "title": "박지성, 테베스 은퇴경기서 메시와 한 팀으로 경기 뛴다",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-11T04:04:00.000Z",
+     "link": "https://www.insight.co.kr/news/585783"
     },
     {
-     "title": "'유로파의 왕' 에메리 감독, 애스턴 빌라와 2031년까지 계약 연장",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-11T02:54:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110324595726"
+     "title": "박지성, 메시와 뛴다...맨유 옛 동료 테베스 은퇴경기 초청",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T03:41:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/052/0002445406"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1298,
-  "matched": 608,
-  "avgLeadMin": 508,
+  "flagged": 1296,
+  "matched": 606,
+  "avgLeadMin": 509,
   "recent": [
    {
     "keyword": "사이드카",
