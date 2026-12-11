@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T14:28:31.978Z",
+ "builtAt": "2026-12-11T14:38:36.210Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "중국산 부품 세탁",
+   "keyword": "현대캐피탈 3연승",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T13:03:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T13:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"한국 車, 中부품 세탁해 美서 돈 벌어\"… 美무역대표 '표적 관세' 정조...",
-     "press": "fnnews.com",
+     "title": "'허수봉 클러치 맹폭·블로킹 12-4 압도' 현대캐피탈, KB손보 꺾고 3연승...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-11T14:04:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436611"
+    },
+    {
+     "title": "현대캐피탈, KB손보 꺾고 선두 유지…흥국생명은 진땀승",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-11T13:48:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/055/0001409971"
+    },
+    {
+     "title": "현대캐피탈, KB손해보험 꺾고 3연승-흥국생명은 도로공사 제압",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-11T13:38:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96790"
+    }
+   ]
+  },
+  {
+   "keyword": "펀치 원숭이",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T14:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "오랑우탄 인형 꼭 안고 버티던 日 원숭이 ‘펀치’…16개월 만에 세상 ...",
+     "press": "radiokorea.com",
      "publishedAt": "2026-12-11T14:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618050?sid=101"
+     "link": "https://www.radiokorea.com/news/article.php?uid=512317"
     },
     {
-     "title": "美무역대표 \"韓, 中부품 세탁해 美서 이익\"…'표적 관세' 역설",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T14:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379130?sid=104"
+     "title": "애착 인형 끌고 다니던 동물원 아이돌…원숭이 ‘펀치’ 생후 16개월만...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-11T14:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005776858?sid=104"
     },
     {
-     "title": "美무역대표 \"한국이 중국 부품 세탁해 판매\"…트럼프 관세 정당성 주장",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-11T13:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970959?sid=104"
+     "title": "엄마 대신 인형 꼭 안고 다니던 아기 원숭이 펀치, 끝내 하늘나라로",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-11T14:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063786?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "키이우 차량 폭발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T14:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 우크라이나 키이우서 차량 폭발로 고위 장교 등 4명 사망…\"테러...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-11T14:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165633?sid=104"
+    },
+    {
+     "title": "우크라 키이우 도심 차량 폭발로 4명 사망…\"고위 장교 3명 폭사·러 공...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-11T14:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618049?sid=104"
+    },
+    {
+     "title": "우크라서 테러 추정 차량 폭발로 4명 사망…\"고위 장교 3명 폭사\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T14:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341127?sid=104"
     }
    ]
   },
@@ -48,7 +112,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-11T13:34:00.000Z",
    "exclusive": false,
@@ -75,34 +139,34 @@
    ]
   },
   {
-   "keyword": "SK, KCC 꺾고 단독 3위!",
+   "keyword": "곽상언 대법원장 탄핵 반대",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-11T13:04:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-11T13:18:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "워니 더블더블·톨렌티노 21점…SK, KCC 잡고 단독 3위로",
+     "title": "[투나잇이슈] 曺 탄핵 심판 절차 개시…여야, 헌재 앞 여론전",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T13:31:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/422/0000935487"
+     "publishedAt": "2026-12-11T13:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935491?sid=100"
     },
     {
-     "title": "‘부상 복귀’ 톨렌티노·안영준 맹활약…SK, KCC 꺾고 단독 3위 도약",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-11T13:07:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/241/0003546432"
+     "title": "여, 대법원장 탄핵 후속 절차 착수…야, 장외 여론전 ‘맞불’",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-11T13:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311926?sid=100"
     },
     {
-     "title": "'톨렌티노 21점·안영준 부상 복귀 맹활약' 서울 SK, 부산 KCC 꺾고 단독...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-11T13:04:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436607"
+     "title": "고려대·한양대 등 학생회 성명…대법원장 탄핵소추 규탄",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-11T13:18:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779757"
     }
    ]
   }
@@ -110,9 +174,21 @@
  "hitRate": {
   "days": 7,
   "flagged": 1319,
-  "matched": 598,
-  "avgLeadMin": 512,
+  "matched": 597,
+  "avgLeadMin": 513,
   "recent": [
+   {
+    "keyword": "미 무역대표 한국 부품 세탁",
+    "hitKeyword": "그리어 한국 부품 세탁 지적",
+    "hitAt": "2026-12-11T23:30:00+09:00",
+    "leadMin": 112
+   },
+   {
+    "keyword": "중국산 부품 세탁",
+    "hitKeyword": "그리어 한국 부품 세탁 지적",
+    "hitAt": "2026-12-11T23:30:00+09:00",
+    "leadMin": 82
+   },
    {
     "keyword": "흥국생명 요시하라 감독",
     "hitKeyword": "흥국생명 도로공사 제압",
@@ -160,18 +236,6 @@
     "hitKeyword": "펀치 생후 16개월 사망",
     "hitAt": "2026-12-11T22:00:00+09:00",
     "leadMin": 42
-   },
-   {
-    "keyword": "펀치",
-    "hitKeyword": "펀치 생후 16개월 사망",
-    "hitAt": "2026-12-11T22:00:00+09:00",
-    "leadMin": 32
-   },
-   {
-    "keyword": "왕즈이",
-    "hitKeyword": "안세영 왕즈이 패배",
-    "hitAt": "2026-12-11T21:00:00+09:00",
-    "leadMin": 163
    }
   ]
  }
