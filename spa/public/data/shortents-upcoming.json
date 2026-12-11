@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T23:11:53.459Z",
+ "builtAt": "2026-12-11T23:21:57.297Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,24 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "뉴욕증시 혼조, 기술주 상승",
+   "keyword": "뉴욕증시 혼조 마감",
    "sources": [
-    "nate"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 27,
-   "recent20": 3,
-   "press": 26,
-   "firstArticleAt": "2026-12-11T21:44:00.000Z",
+   "articles90": 21,
+   "recent20": 2,
+   "press": 20,
+   "firstArticleAt": "2026-12-11T21:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[뉴욕증시] 기술주 반등 '혼조', 반도체 4%↑···유가 급락·항공주 '훨...",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-11T23:17:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645627"
+    },
     {
      "title": "뉴욕증시 유가 급락 속 혼조 마감…기술주 반등에 나스닥 1%대 상승",
      "press": "sidae.com",
@@ -33,44 +40,6 @@
      "press": "newstopkorea.com",
      "publishedAt": "2026-12-11T23:00:00.000Z",
      "link": "https://www.newstopkorea.com/ko-kr/articles/49680"
-    },
-    {
-     "title": "기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑]",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-11T22:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005364956?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "겨울",
-   "sources": [
-    "google"
-   ],
-   "articles90": 24,
-   "recent20": 9,
-   "press": 17,
-   "firstArticleAt": "2026-12-11T21:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "패딩 대신 경량 외투·냉면…이상고온에 달라진 유통가 겨울 풍경",
-     "press": "newsway.co.kr",
-     "publishedAt": "2026-12-11T23:02:00.000Z",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026121116573699727"
-    },
-    {
-     "title": "[비즈 트래블] 오래된 광장에 피어난 따뜻한 불빛…폴란드 겨울 장터 넷",
-     "press": "bizwnews.com",
-     "publishedAt": "2026-12-11T23:02:00.000Z",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=154967"
-    },
-    {
-     "title": "빛·음악, 골목·광장의 만남…크리스마스가 내려앉은 환상적 겨울여행...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-11T23:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692095?sid=102"
     }
    ]
   },
@@ -80,12 +49,18 @@
     "nate"
    ],
    "articles90": 13,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-11T21:50:00.000Z",
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-11T22:03:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "‘굿파트너2’ 장나라, 지승현에 또 배신 당했다…시청률 14.8%",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-11T23:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005776874"
+    },
     {
      "title": "장나라 ‘굿파트너2’ 16.4% 찍었다…2년 만의 대상 청신호",
      "press": "mk.co.kr",
@@ -97,12 +72,38 @@
      "press": "newsen.com",
      "publishedAt": "2026-12-11T22:57:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001196483"
+    }
+   ]
+  },
+  {
+   "keyword": "지예은♥바타, 오늘 결혼식",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T22:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "지예은♥바타, 생일이 이젠 결혼기념일…열애 인정 8개월 만에 부부 된...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-11T23:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001287201"
     },
     {
-     "title": "장나라, 지승현에 또 배신당해 '충격'...시청률 14.8%('굿파트너2')",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-11T22:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000643568"
+     "title": "지예은♥바타, 오늘(12일) 결혼…유재석 사회·김종국 축가",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-11T23:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154594"
+    },
+    {
+     "title": "지예은♥바타, 드디어 오늘(12일) 결혼한다…사회는 유재석→축가는 김...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-11T23:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788620"
     }
    ]
   },
@@ -111,10 +112,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T21:48:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-11T21:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,34 +140,98 @@
    ]
   },
   {
-   "keyword": "지예은♥바타, 오늘 결혼식",
+   "keyword": "사기",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T22:18:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T22:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "지예은♥바타, 드디어 오늘(12일) 결혼한다…사회는 유재석→축가는 김...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-11T23:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788620"
+     "title": "사기범의 '가등기 방패' 뚫었다…피해 회복 길 열어준 변호사",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-11T23:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454366?sid=102"
     },
     {
-     "title": "지예은♥바타, 오늘 결혼 \"알콩달콩 잘 살게요\"...유재석 사회·김종국 ...",
-     "press": "slist.kr",
+     "title": "[주末머니]완전 자회사 편입 후보, 미리 사기보다 '이때' 사라는데…",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-11T22:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855442?sid=101"
+    },
+    {
+     "title": "\"1루수가 누구야?\" 사기꾼인가 희생자인가 '유 캔 씨 에브리씽'",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2026-12-11T22:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082642"
+    }
+   ]
+  },
+  {
+   "keyword": "gpt 6.3",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T22:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“24시간 넘게 혼자 일하는 AI 나왔다”…오픈AI, 3주 만에 새 GPT 공개",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-11T23:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839523?sid=104"
+    },
+    {
+     "title": "오픈AI, 최첨단 AI 'GPT-6.3 아스트라' 출시...\"하루 이상 자율작업\"",
+     "press": "opinionnews.co.kr",
      "publishedAt": "2026-12-11T22:56:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789186"
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148269"
     },
     {
-     "title": "기안84가 원앙 한 쌍에 그린 지예은♥바타…“저희 집에 가져다 놓겠다...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T22:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001149906"
+     "title": "오픈AI, GPT-6.3 아스트라 출시…코딩·업무 성능 강화",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-11T22:28:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722208"
+    }
+   ]
+  },
+  {
+   "keyword": "김유정 1억 기부",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T22:30:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김유정이 일본서 입은 48만원 점퍼…알고 보니[누구템]",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-11T23:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424288?sid=101"
+    },
+    {
+     "title": "김유정, 1억 기부 비공개 요청에 담긴 역사 공부의 중요성",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-11T22:54:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96803"
+    },
+    {
+     "title": "[공식] \"직접 기부처 찾아 조용히\"…김유정, 드라마 방송 전부터 종영 직...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-11T22:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788614"
     }
    ]
   },
@@ -176,7 +241,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-11T22:01:00.000Z",
    "exclusive": false,
@@ -201,11 +266,43 @@
      "link": "https://n.news.naver.com/mnews/article/015/0005364949?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "내부 둘러보는 김정은",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-11T22:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강남군식료공장 내부 둘러보는 김정은",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T22:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016495107?sid=100"
+    },
+    {
+     "title": "[이슈&한반도] 김정은은 중국·경제단은 러시아…“실리 극대화” 외",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-11T22:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311993?sid=100"
+    },
+    {
+     "title": "강남군 경공업 공장 내부 둘러보는 김정은",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T22:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016495095?sid=100"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1330,
+  "flagged": 1335,
   "matched": 607,
   "avgLeadMin": 513,
   "recent": [
