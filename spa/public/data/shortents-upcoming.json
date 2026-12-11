@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T05:40:41.411Z",
+ "builtAt": "2026-12-11T05:50:45.185Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,62 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 64,
-   "recent20": 19,
+   "articles90": 61,
+   "recent20": 8,
    "press": 39,
-   "firstArticleAt": "2026-12-11T04:14:00.000Z",
+   "firstArticleAt": "2026-12-11T04:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 인사말 하는 강유정 문화체육관광부 장관 후보자",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-11T05:40:00.000Z",
-     "link": "https://www.ajunews.com/view/20261211143723998"
+     "title": "강유정 청문회서 교통법규 26회 위반·세금 체납 논란…여야 모두 질타",
+     "press": "segye.com",
+     "publishedAt": "2026-12-11T05:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182381?sid=100"
+    },
+    {
+     "title": "\"그럼 남편이?\"...울컥한 배현진, 강유정 해명에 '발끈'",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-11T05:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424049?sid=100"
     },
     {
      "title": "[포토] 답변하는 강유정 문체부 장관 후보자",
      "press": "ajunews.com",
      "publishedAt": "2026-12-11T05:40:00.000Z",
      "link": "https://www.ajunews.com/view/20261211143808000"
-    },
-    {
-     "title": "포르쉐 등 교통법규 위반 26건…강유정 \"다 제가 운전한 건 아니고\" [현...",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-11T05:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982248?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "박상신 심야 소집 사과",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 36,
-   "recent20": 14,
-   "press": 36,
-   "firstArticleAt": "2026-12-11T04:52:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이해욱 회장 대신 머리 숙인 박상신 DL이앤씨 대표이사",
-     "press": "newscape.co.kr",
-     "publishedAt": "2026-12-11T05:38:00.000Z",
-     "link": "http://www.newscape.co.kr/news/articleView.html?idxno=126484"
-    },
-    {
-     "title": "박상신 DL이앤씨 대표, ‘심야 소집·야간 회의’ 논란 공식 사과",
-     "press": "dizzotv.com",
-     "publishedAt": "2026-12-11T05:36:00.000Z",
-     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/11/2026121180112.html"
-    },
-    {
-     "title": "박상신 DL이앤씨 대표, '심야소집' 사과... 당사자 이해욱 회장은?",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-11T05:36:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261211509826?OutUrl=naver"
     }
    ]
   },
@@ -80,29 +48,61 @@
     "signal.bz"
    ],
    "articles90": 34,
-   "recent20": 10,
+   "recent20": 8,
    "press": 33,
-   "firstArticleAt": "2026-12-11T04:12:00.000Z",
+   "firstArticleAt": "2026-12-11T04:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 \"외국군대 안 도와주면 어쩌나 걱정? 전혀 하지 않아도 돼\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-11T05:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454159?sid=100"
+    },
+    {
+     "title": "“외국 군대 안 도와주면 어쩌나 걱정 말라”…李, 자력방위 강조",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-11T05:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571898?sid=100"
+    },
     {
      "title": "이재명 \"자력방위 충분\"…한국과 북한 군사력 순위는?",
      "press": "topstarnews.net",
      "publishedAt": "2026-12-11T05:40:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298932"
+    }
+   ]
+  },
+  {
+   "keyword": "수능 만점자",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 33,
+   "recent20": 5,
+   "press": 28,
+   "firstArticleAt": "2026-12-11T04:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "수능만점자 당당하게 얼굴 공개 \"친구들이 증인...검증 자리도 임하겠다...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-11T05:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617913?sid=102"
     },
     {
-     "title": "李대통령 \"외국 군대가 안 도와주면 어쩌나 걱정 안해도 돼\"",
-     "press": "seouleconews.com",
-     "publishedAt": "2026-12-11T05:38:00.000Z",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95610"
+     "title": "스마트폰 멀리하고 교과서 가까이… 전남광주 문성고서 수능 만점 나왔...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-11T05:44:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456766"
     },
     {
-     "title": "李대통령 “‘외국 군대가 안 도와주면 어쩌나’ 걱정할 필요 없다”…...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-11T05:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182376?sid=100"
+     "title": "[속보] 당당히 얼굴 밝힌 수능 만점자 “남들 속여 명예 얻는 세태 안타...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-11T05:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064037?sid=102"
     }
    ]
   },
@@ -111,30 +111,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 18,
+   "articles90": 20,
+   "recent20": 3,
+   "press": 20,
    "firstArticleAt": "2026-12-11T04:27:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
+     "title": "“독립유공자 후손 도움 되고파 직접 물색” 김유정, 1억 기부",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-11T05:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836461?sid=102"
+    },
+    {
+     "title": "‘일본行’ 논란 덮은 김유정의 선행, 독립운동가 후손 위해 1억 쾌척",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-11T05:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/016/0002735882"
+    },
+    {
      "title": "김유정, 일본 사진으로 뭇매 맞았는데…남몰래 독립운동가 후손 위해 '...",
      "press": "xportsnews.com",
      "publishedAt": "2026-12-11T05:39:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002089003"
-    },
-    {
-     "title": "‘100일의 거짓말’ 김유정, 독립기념관 등에 1억 기부…기부처도 직접...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-11T05:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488464?sid=103"
-    },
-    {
-     "title": "“‘대한독립만세’ 외치고 日 여행?” 오해였다…김유정, ‘이곳’에 ...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-11T05:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708158?sid=103"
     }
    ]
   },
@@ -143,9 +143,9 @@
    "sources": [
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 6,
-   "press": 15,
+   "articles90": 14,
+   "recent20": 3,
+   "press": 14,
    "firstArticleAt": "2026-12-11T04:34:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -171,49 +171,23 @@
    ]
   },
   {
-   "keyword": "치매",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-11T04:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "LG유플러스, 사람의 움직임까지 감지하는 6G…독거노인 안전·치매 환자...",
-     "press": "e-science.co.kr",
-     "publishedAt": "2026-12-11T05:38:00.000Z",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142095"
-    },
-    {
-     "title": "교촌, 노인복지관에 치매 예방 키트 전달",
-     "press": "newslock.co.kr",
-     "publishedAt": "2026-12-11T05:36:00.000Z",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142353"
-    },
-    {
-     "title": "대한치매구강건강협회, 의료급여 어르신 구강검진 사각지대 해소 앞장",
-     "press": "fntoday.co.kr",
-     "publishedAt": "2026-12-11T05:32:00.000Z",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=406086"
-    }
-   ]
-  },
-  {
    "keyword": "아이브 앙코르 콘서트 포스터 공개",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
    "firstArticleAt": "2026-12-11T04:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "아이브, 일본 양대 돔 매진시키고 다시 서울로…내년 1월 앙코르 콘서트",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-11T05:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788542"
+    },
     {
      "title": "아이브, 내년 1월 29~31일 앙코르 콘서트 개최",
      "press": "beyondpost.co.kr",
@@ -225,44 +199,70 @@
      "press": "news.jtbc.co.kr",
      "publishedAt": "2026-12-11T05:05:00.000Z",
      "link": "https://m.entertain.naver.com/article/437/0000525125"
-    },
-    {
-     "title": "아이브, 자신감 넘치는 포즈…월드 투어 앙코르 콘서트 포스터 공개",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T04:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009340354"
     }
    ]
   },
   {
-   "keyword": "김다현",
+   "keyword": "정시 대학입학정보박람회",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 6,
+   "articles90": 11,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-11T04:13:00.000Z",
+   "firstArticleAt": "2026-12-11T04:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"나만의 세상을 만들기 위해\"…김다현, 2027학년도 대학 진학 않기로",
-     "press": "ajunews.com",
+     "title": "[현장르포] \"어느 대학 갈 수 있을까?\"… 정시박람회서 성적별 눈높이 ...",
+     "press": "news.unn.net",
+     "publishedAt": "2026-12-11T05:48:00.000Z",
+     "link": "https://news.unn.net/news/articleView.html?idxno=602381"
+    },
+    {
+     "title": "경기대, 2027학년도 정시 박람회 현장",
+     "press": "kyosu.net",
+     "publishedAt": "2026-12-11T05:30:00.000Z",
+     "link": "https://www.kyosu.net/news/articleView.html?idxno=213697"
+    },
+    {
+     "title": "정시 상담을 위해 길게 늘어선 줄",
+     "press": "newspim.com",
      "publishedAt": "2026-12-11T05:24:00.000Z",
-     "link": "https://www.ajunews.com/view/20261211141238878"
+     "link": "https://www.newspim.com/news/view/20261211000704"
+    }
+   ]
+  },
+  {
+   "keyword": "AI 페스티벌 배경훈 발표",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T04:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국민 500만명 AI 도전…일상 속 활용 확산",
+     "press": "koit.co.kr",
+     "publishedAt": "2026-12-11T05:42:00.000Z",
+     "link": "https://www.koit.co.kr/news/articleView.html?idxno=210402"
     },
     {
-     "title": "김다현, 2027학년도 대학 진학 포기 \"1년이란 덤의 시간…나만의 세상 만...",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-11T05:16:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62090"
+     "title": "전국민 AI 페스티벌, 비전 발표하는 배경훈 부총리",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T05:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016494122?sid=105"
     },
     {
-     "title": "김다현, 10년 만에 저승 변호사로…려욱·재윤과 '신과 함께' 무대 선다",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-11T05:12:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631070"
+     "title": "국민 500만명 AI 경진대회 참여…내년엔 피지컬 AI까지 확대",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-11T04:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424005?sid=105"
     }
    ]
   },
@@ -272,7 +272,7 @@
     "nate"
    ],
    "articles90": 5,
-   "recent20": 3,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-11T05:06:00.000Z",
    "exclusive": false,
@@ -299,34 +299,34 @@
    ]
   },
   {
-   "keyword": "정시 대학입학정보박람회",
+   "keyword": "김다현",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 16,
-   "recent20": 2,
+   "articles90": 5,
+   "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-11T04:11:00.000Z",
+   "firstArticleAt": "2026-12-11T04:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경기대, 2027학년도 정시 박람회 현장",
-     "press": "kyosu.net",
-     "publishedAt": "2026-12-11T05:30:00.000Z",
-     "link": "https://www.kyosu.net/news/articleView.html?idxno=213697"
-    },
-    {
-     "title": "정시 상담을 위해 길게 늘어선 줄",
-     "press": "newspim.com",
+     "title": "\"나만의 세상을 만들기 위해\"…김다현, 2027학년도 대학 진학 않기로",
+     "press": "ajunews.com",
      "publishedAt": "2026-12-11T05:24:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000704"
+     "link": "https://www.ajunews.com/view/20261211141238878"
     },
     {
-     "title": "정시 대학입학정보박람회 방문한 한성숙 총리",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T05:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016494124?sid=100"
+     "title": "김다현, 2027학년도 대학 진학 포기 \"1년이란 덤의 시간…나만의 세상 만...",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-11T05:16:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62090"
+    },
+    {
+     "title": "김다현, 10년 만에 저승 변호사로…려욱·재윤과 '신과 함께' 무대 선다",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-11T05:12:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631070"
     }
    ]
   },
@@ -338,10 +338,16 @@
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-11T04:20:00.000Z",
+   "firstArticleAt": "2026-12-11T04:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이스라엘 이란 정권 교체 목표 유지할 듯…미국과 전략 조율 과제",
+     "press": "tokenpost.kr",
+     "publishedAt": "2026-12-11T05:42:00.000Z",
+     "link": "https://www.tokenpost.kr/news/economy/453130"
+    },
     {
      "title": "‘네타냐후 없는 이스라엘’…정권교체에 세계는 기대, 정국은 안갯속",
      "press": "joongang.co.kr",
@@ -353,44 +359,6 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-11T05:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012311542?sid=104"
-    },
-    {
-     "title": "트럼프, 아이젠코트 이스라엘 총리와 통화...\"백악관으로 초청\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T04:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445439?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "AI 페스티벌 배경훈 발표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T04:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전국민 AI 페스티벌, 비전 발표하는 배경훈 부총리",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T05:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016494126?sid=105"
-    },
-    {
-     "title": "국민 500만명 AI 경진대회 참여…내년엔 피지컬 AI까지 확대",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-11T04:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424005?sid=105"
-    },
-    {
-     "title": "AI 비전 발표하는 배경훈 장관",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T04:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014378258?sid=105"
     }
    ]
   },
@@ -417,7 +385,7 @@
      "title": "조별리그 마지막 경기 펼치는 서승재-김원호",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-11T04:48:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016494059"
+     "link": "https://m.sports.naver.com/general/article/001/0016494058"
     },
     {
      "title": "세계 1위 서승재-김원호, BWF 파이널스 조별리그 3연승…4강 진출",
@@ -430,9 +398,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1310,
-  "matched": 612,
-  "avgLeadMin": 518,
+  "flagged": 1302,
+  "matched": 609,
+  "avgLeadMin": 520,
   "recent": [
    {
     "keyword": "박지성, 메시와 테베스 은퇴 경기 출전",
