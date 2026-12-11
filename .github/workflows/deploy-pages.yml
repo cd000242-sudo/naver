@@ -46,6 +46,9 @@ jobs:
           VITE_AFFILIATE_OPERATOR: ${{ vars.LEWORD_AFFILIATE_OPERATOR }}
         run: npm run build
 
+      - name: Verify Muse referral sharing and navigation
+        run: node --test spa/tests/muse*.test.mjs spa/tests/nav-menu-model.test.mjs spa/tests/navbar-render.test.mjs spa/tests/navbar-style.test.mjs scripts/tests/muse-referrals*.test.mjs scripts/tests/prepare-muse-gas.test.mjs
+
       - name: Verify keyword quality and campaign freshness
         run: node --test scripts/tests/youtube-topic-quality.test.mjs scripts/tests/affiliate-freshness.test.mjs scripts/tests/recommendation-view.test.mjs scripts/tests/recommendation-ui-contract.test.mjs scripts/tests/issue-recommendation-view.test.mjs scripts/tests/affiliate-recommendation.test.mjs scripts/tests/recommendation-expiry.test.mjs scripts/tests/coupang-discovery.test.mjs scripts/tests/coupang-worker-patch.test.mjs spa/tests/bridge-only-ai.test.mjs spa/tests/homefeed-model.test.mjs spa/tests/homefeed-trends.test.mjs spa/tests/homefeed-speed.test.mjs spa/tests/homefeed-contract.test.mjs spa/tests/homefeed-editorial.test.mjs spa/tests/homefeed-bridge.test.mjs spa/tests/topic-briefs-model.test.mjs spa/tests/topic-briefs-ui.test.mjs spa/tests/board-fallback.test.mjs spa/tests/board-bridge-recovery.test.mjs spa/tests/board-preferences.test.mjs spa/tests/my-blog-public.test.mjs spa/tests/my-blog-tab.test.mjs spa/tests/golden-editorial.test.mjs spa/tests/golden-current-briefs.test.mjs spa/tests/golden-focus-model.test.mjs spa/tests/golden-focus-ui.test.mjs spa/tests/golden-daily-model.test.mjs spa/tests/post-plan-site.test.mjs spa/tests/adsense-benchmark.test.mjs spa/tests/adsense-competition.test.mjs spa/tests/adsense-now.test.mjs spa/tests/keyword-enrich.test.mjs spa/tests/today-picks-ui.test.mjs spa/tests/today-picks-model.test.mjs spa/tests/today-picks-archive.test.mjs spa/tests/homefeed-make-titles.test.mjs spa/tests/homefeed-sources.test.mjs spa/tests/leword-web-session.test.mjs spa/tests/app-key-sync.test.mjs spa/tests/purchase-guide.test.mjs
 
@@ -84,7 +87,7 @@ jobs:
             ! -name 'fail.html' \
             ! -name 'leword-pro-web.html' \
             -exec cp _site/index.html {} \;
-          routes=(products detail leword-detail leword orbit pricing download chatbots reviews community login signup me lookup refund privacy terms)
+          routes=(products detail leword-detail leword orbit pricing download chatbots muse-tokens reviews community login signup me lookup refund privacy terms)
           for page in "${routes[@]}"; do
             if [ -f "_site/${page}/index.html" ]; then
               cp "_site/${page}/index.html" "_site/${page}.html"

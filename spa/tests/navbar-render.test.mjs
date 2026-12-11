@@ -8,7 +8,7 @@ import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 
 const require = createRequire(import.meta.url);
-const NINE_PAGES = ['/', '/leword', '/products', '/download', '/chatbots', '/pricing', '/lookup', '/reviews', '/community'];
+const TEN_PAGES = ['/', '/leword', '/products', '/download', '/chatbots', '/muse-tokens', '/pricing', '/lookup', '/reviews', '/community'];
 const SESSION_KEY = 'leaderspro.leword.session.v2';
 
 function load(path, hooks, env) {
@@ -72,13 +72,13 @@ function regions(html) {
 const BOARD_LINKS = [...['notice', 'news', 'greeting', 'levelup', 'qna', 'request', 'inquiry', 'free', 'promo'].map((id) => '/community?board=' + id), '/community?board=promo&amp;platform=google', '/community?board=secret'];
 const QNA = '/community?board=qna';
 
-test('both the bar and the phone sheet link to every one of the nine pages (community: through its seven boards)', () => {
+test('both the bar and the phone sheet link to every one of the ten pages (community: through its seven boards)', () => {
     const { bar, sheet } = regions(render('/'));
     const boards = (region) => hrefs(region).filter((href) => href.startsWith('/community'));
     // Seven boards in board order (the promo board as naver then google). Bar: the community dropdown sits next to 홈, 질문하기 is the last item.
     assert.deepEqual(boards(bar), [...BOARD_LINKS, QNA]);
     assert.deepEqual(boards(sheet), [QNA, ...BOARD_LINKS], 'phone list: 질문하기 has its own place before the community boards');
-    for (const page of NINE_PAGES.filter((entry) => entry !== '/community')) {
+    for (const page of TEN_PAGES.filter((entry) => entry !== '/community')) {
         assert.ok(hrefs(bar).includes(page), `bar links ${page}`);
         assert.ok(hrefs(sheet).includes(page), `sheet links ${page}`);
     }
@@ -185,7 +185,7 @@ test('phone sheet order: login + free trial first, then headed groups, every row
     const titles = [...sheet.matchAll(/<p class="site-nav-sheet-group">([^<]*)<\/p>/g)].map((match) => match[1]);
     assert.deepEqual(titles, ['제품', '무료로 쓰기 · 구매', '함께하기', '커뮤니티']);
     const rows = tagsOf(sheet, 'a').filter((tag) => /site-nav-sheet-item/.test(tag)).map((tag) => attr(tag, 'href'));
-    assert.deepEqual(rows, ['/', '/leword', '/products', '/download', '/chatbots', '/pricing', '/lookup', '/reviews', QNA, ...BOARD_LINKS]);
+    assert.deepEqual(rows, ['/', '/leword', '/products', '/download', '/chatbots', '/muse-tokens', '/pricing', '/lookup', '/reviews', QNA, ...BOARD_LINKS]);
     assert.equal(tagsOf(sheet, 'details').length, 0, 'no accordions');
 });
 

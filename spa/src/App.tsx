@@ -19,6 +19,7 @@ const OrbitPage = lazy(() => import('./pages/OrbitPage'));
 const PricingPage = lazy(() => import('./pages/PricingPage'));
 const DownloadPage = lazy(() => import('./pages/DownloadPage'));
 const ChatbotsPage = lazy(() => import('./pages/ChatbotsPage'));
+const MuseTokensPage = lazy(() => import('./pages/MuseTokensPage'));
 const ReviewsPage = lazy(() => import('./pages/ReviewsPage'));
 const CommunityEntry = lazy(() => import('./pages/CommunityEntry'));
 const MyPage = lazy(() => import('./pages/MyPage'));
@@ -83,6 +84,8 @@ function App() {
                     <Route path="/download.html" element={<DownloadPage />} />
                     <Route path="/chatbots" element={<ChatbotsPage />} />
                     <Route path="/chatbots.html" element={<ChatbotsPage />} />
+                    <Route path="/muse-tokens" element={<MuseTokensPage />} />
+                    <Route path="/muse-tokens.html" element={<MuseTokensPage />} />
                     <Route path="/reviews" element={<ReviewsPage />} />
                     <Route path="/reviews.html" element={<ReviewsPage />} />
                     {/* One site login window for community and LEWORD; without a login the community opens its read-only boards (CommunityEntry). */}

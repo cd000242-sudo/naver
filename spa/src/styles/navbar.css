@@ -58,7 +58,7 @@
 .site-nav-bar {
     box-sizing: border-box;
     height: var(--site-nav-h);
-    max-width: 1280px;
+    max-width: 1440px;
     margin: 0 auto;
     padding: 0 24px;
     display: flex;
@@ -197,18 +197,18 @@
 .site-nav-sheet-item.site-nav-sheet-item-buy, .site-nav-sheet-item.site-nav-sheet-item-buy[aria-current="page"] { margin: 4px 0; background: var(--sn-buy); color: var(--sn-on-buy); border-bottom-color: transparent; }
 .site-nav-sheet-item.site-nav-sheet-item-buy[aria-current="page"] { box-shadow: inset 4px 0 0 var(--sn-on-buy); }
 
-/* Below 1180px the eight bar items cannot fit: the bar keeps brand + free trial + [menu]. */
-@media (max-width: 1180px) {
+/* Below 1280px the nine bar items cannot fit: the bar keeps brand + free trial + [menu]. */
+@media (max-width: 1280px) {
     .site-nav-menu { display: none; }
     .site-nav-burger { display: inline-flex; }
     .site-nav-account, .site-nav-login { display: none; }
     .site-nav-actions { margin-left: auto; }
     .site-nav.is-menu-open .site-nav-actions > .site-nav-btn-cta { display: none; }
 }
-/* The bar is a tight fit (eight items since 질문하기 got its own place, a logged-in id widens the buttons, the notice
+/* The bar is a tight fit (nine items including 뮤즈AI 토큰, a logged-in id widens the buttons, the notice
    badge widens 커뮤니티): from the breakpoint up the items are trimmed and the free-trial button takes its short label,
-   so the items and the buttons never touch. The bar itself stops growing at 1280px, so this holds for every wider window. */
-@media (min-width: 1181px) {
+   so the items and the buttons never touch. The bar itself stops growing at 1440px, so this holds for every wider window. */
+@media (min-width: 1281px) {
     .site-nav-bar { gap: 14px; }
     .site-nav-list { gap: 2px; }
     .site-nav-link { padding: 0 9px; font-size: 17px; }
@@ -219,11 +219,11 @@
     .site-nav-account-id { max-width: 72px; }
 }
 /* Just above the breakpoint even that is not enough: the brand keeps its logo and gives up the words. */
-@media (min-width: 1181px) and (max-width: 1279px) {
+@media (min-width: 1281px) and (max-width: 1439px) {
     .site-nav-brand-text { display: none; }
 }
 /* A list left open while the window is widened must not linger over the page. */
-@media (min-width: 1181px) {
+@media (min-width: 1281px) {
     .site-nav-sheet { display: none !important; }
 }
 @media (max-width: 720px) {
@@ -242,6 +242,11 @@
     .site-nav-bar { padding: 0 12px; }
     .site-nav-brand { font-size: 16px; gap: 8px; }
     .site-nav-actions .site-nav-btn { padding: 0 10px; }
+}
+@media (max-width: 360px) {
+    .site-nav-brand { font-size: 14px; gap: 6px; }
+    .site-nav-actions { gap: 6px; }
+    .site-nav-burger { gap: 6px; padding: 0 8px; }
 }
 @media (prefers-reduced-motion: reduce) {
     .site-nav *, .site-nav *::before, .site-nav *::after { transition: none !important; }

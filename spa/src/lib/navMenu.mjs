@@ -6,14 +6,14 @@ import { LOGIN_PATH, SIGNUP_PATH, loginPath } from './siteAuthModel.mjs';
  * and the login-button routing. Pure data and functions so node:test can pin them without a browser.
  *
  * Design 1 (light bar), agreed 2026-11-07. Order since 2026-11-25:
- * Home · Community ▾ · LEWORD · Product ▾ · Free chatbot · Buy ▾ · Reviews · 질문하기
+ * Home · Community ▾ · LEWORD · Product ▾ · Free chatbot · Muse tokens · Buy ▾ · Reviews · 질문하기
  * (the community opens straight onto one of its seven boards, 2026-11-08; the promo board as two sub-tabs).
  * 질문하기 (contract 1116) is also its own item, the last one: the board is a click away, not inside a dropdown.
  * `accent` (a display field like `featured`) marks the green, gently moving Buy button; `silver` marks the locked board's row.
  */
 
 /** Below this width the bar turns into the [menu] button and the full-height list. */
-export const NAV_BREAKPOINT = 1180;
+export const NAV_BREAKPOINT = 1280;
 
 /** Yellow call-to-action on the right of the bar. */
 export const NAV_CTA = Object.freeze({ label: '무료체험 시작', shortLabel: '무료체험', to: '/pricing' });
@@ -80,6 +80,7 @@ export const NAV_ITEMS = Object.freeze([
         ]),
     }),
     link('chatbots', '무료 챗봇', '/chatbots'),
+    link('muse-tokens', '뮤즈AI 토큰', '/muse-tokens'),
     // [2026-11-25] 가격·구매 → 구매하기: the green button (accent), gently moving on the desktop bar.
     Object.freeze({
         type: 'group', key: 'buy', label: '구매하기', accent: 'buy', items: Object.freeze([
@@ -108,6 +109,7 @@ export const NAV_MOBILE_SECTIONS = Object.freeze([
     Object.freeze({
         title: '무료로 쓰기 · 구매', items: Object.freeze([
             row('chatbots', '무료 챗봇', '/chatbots'),
+            row('muse-tokens', '뮤즈AI 토큰', '/muse-tokens', '추천코드 공유'),
             row('pricing', '무료체험·구매', '/pricing', undefined, { icon: 'trial-purchase', accent: 'buy' }),
             row('lookup', '주문 조회', '/lookup', undefined, { icon: 'order-search' }),
         ]),

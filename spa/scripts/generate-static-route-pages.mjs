@@ -60,6 +60,11 @@ const routes = [
     description: 'Leaders Pro 사용자 후기와 자동화 성과 사례를 확인하세요.',
   },
   {
+    path: 'muse-tokens',
+    title: '뮤즈AI 토큰 · 추천코드 공유 | Leaders Pro',
+    description: '회원들의 Muse 추천코드를 둘러보고 내 코드를 공유하세요. 내가 사용한 코드는 계정별로 따로 보관합니다.',
+  },
+  {
     path: 'community',
     title: '커뮤니티 | Leaders Pro',
     description: 'Leaders Pro 공지, 업데이트, 사용 팁과 커뮤니티 소식을 확인하세요.',

@@ -20,6 +20,7 @@ function Footer() {
                     <Link to="/refund" style={linkStyle}>환불정책</Link>
                     <Link to="/privacy" style={linkStyle}>개인정보처리방침</Link>
                     <Link to="/chatbots" style={linkStyle}>무료 챗봇</Link>
+                    <Link to="/muse-tokens" style={linkStyle}>뮤즈AI 토큰</Link>
                     <Link to="/lookup" style={linkStyle}>주문 조회</Link>
                     <a href="mailto:tjdgus24280@naver.com" style={linkStyle}>고객 문의</a>
                 </div>
