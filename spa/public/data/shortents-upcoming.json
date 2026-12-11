@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T23:01:49.022Z",
+ "builtAt": "2026-12-11T23:11:53.459Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 25,
  "candidates": [
   {
+   "keyword": "뉴욕증시 혼조, 기술주 상승",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 27,
+   "recent20": 3,
+   "press": 26,
+   "firstArticleAt": "2026-12-11T21:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴욕증시 유가 급락 속 혼조 마감…기술주 반등에 나스닥 1%대 상승",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-11T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167668?sid=101"
+    },
+    {
+     "title": "뉴욕증시, 유가 6%급락 속 혼조 마감...나스닥 1.1%↑",
+     "press": "newstopkorea.com",
+     "publishedAt": "2026-12-11T23:00:00.000Z",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49680"
+    },
+    {
+     "title": "기술주 반발 매수 속 혼조 마감…나스닥 1.1%↑ [뉴욕증시 브리핑]",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-11T22:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364956?sid=101"
+    }
+   ]
+  },
+  {
    "keyword": "겨울",
    "sources": [
     "google"
    ],
    "articles90": 24,
-   "recent20": 10,
-   "press": 16,
-   "firstArticleAt": "2026-12-11T21:35:00.000Z",
+   "recent20": 9,
+   "press": 17,
+   "firstArticleAt": "2026-12-11T21:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "패딩 대신 경량 외투·냉면…이상고온에 달라진 유통가 겨울 풍경",
+     "press": "newsway.co.kr",
+     "publishedAt": "2026-12-11T23:02:00.000Z",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026121116573699727"
+    },
+    {
+     "title": "[비즈 트래블] 오래된 광장에 피어난 따뜻한 불빛…폴란드 겨울 장터 넷",
+     "press": "bizwnews.com",
+     "publishedAt": "2026-12-11T23:02:00.000Z",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=154967"
+    },
     {
      "title": "빛·음악, 골목·광장의 만남…크리스마스가 내려앉은 환상적 겨울여행...",
      "press": "sedaily.com",
      "publishedAt": "2026-12-11T23:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004692095?sid=102"
-    },
-    {
-     "title": "버스정류장 겨울 바람막이, 보행로 폭도 따져야",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-12-11T23:00:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=420634"
-    },
-    {
-     "title": "\"겨울의 낭만을 한가득\" 호텔서 특별한 추억 쌓아볼까[주말&호텔·리조...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T23:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379257?sid=101"
     }
    ]
   },
@@ -47,13 +79,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 4,
-   "press": 12,
+   "articles90": 13,
+   "recent20": 3,
+   "press": 13,
    "firstArticleAt": "2026-12-11T21:50:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "장나라 ‘굿파트너2’ 16.4% 찍었다…2년 만의 대상 청신호",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-11T23:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001149912"
+    },
     {
      "title": "‘굿파트너2’ 딸 유나 또 배신한 지승현, 14.8% 자체 최고 시청률",
      "press": "newsen.com",
@@ -65,56 +103,50 @@
      "press": "spotvnews.co.kr",
      "publishedAt": "2026-12-11T22:53:00.000Z",
      "link": "https://m.entertain.naver.com/article/477/0000643568"
-    },
-    {
-     "title": "'굿파트너2' 지승현, 장나라 분노 유발 '두번째 배신'...자체 최고 14.8%...",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-11T22:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021657"
     }
    ]
   },
   {
-   "keyword": "트럼프 푸틴 휴전 합의",
+   "keyword": "휘발유",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 9,
+   "articles90": 5,
    "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-11T21:45:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-11T21:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"푸틴, 연말연시 두 차례 휴전 동의\"…우크라 동의는 불분명",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-11T22:58:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092585"
+     "title": "휘발유값 30주째 내렸다지만…하락 폭은 겨우 1원대",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-11T23:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839525?sid=104"
     },
     {
-     "title": "'트럼프 중재' 러·우크라, 임시 휴전 합의…크렘린궁 \"푸틴, 먼저 제안...",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-11T22:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454360?sid=104"
+     "title": "뚝뚝 떨어지는 기름값…휘발유·경유 30주 연속 하락",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-11T23:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275952?sid=101"
     },
     {
-     "title": "러, 우크라 대공습‥\"푸틴, 연말연초 휴전 동의\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-11T22:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541683?sid=104"
+     "title": "30주 연속 떨어진 휘발유값, 60원/ℓ 더 내린다",
+     "press": "e-platform.net",
+     "publishedAt": "2026-12-11T22:34:00.000Z",
+     "link": "http://www.e-platform.net/news/articleView.html?idxno=107851"
     }
    ]
   },
   {
-   "keyword": "지예은♥바타, 오늘 결혼식!",
+   "keyword": "지예은♥바타, 오늘 결혼식",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T21:37:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-11T22:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,104 +171,103 @@
    ]
   },
   {
-   "keyword": "휘발유",
+   "keyword": "한준호 청문회 사과",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-11T21:48:00.000Z",
+   "firstArticleAt": "2026-12-11T22:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "30주 연속 떨어진 휘발유값, 60원/ℓ 더 내린다",
-     "press": "e-platform.net",
-     "publishedAt": "2026-12-11T22:34:00.000Z",
-     "link": "http://www.e-platform.net/news/articleView.html?idxno=107851"
+     "title": "[금주의 관심인물] 탄핵심판대 오른 조희대·'이력 논란' 한준호",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T23:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016495116?sid=102"
     },
     {
-     "title": "전국 주유소 기름값 30주 연속 하락…서울 휘발유 4주째 1800원대",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-11T21:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219528?sid=101"
+     "title": "“I am 멘사예요”…한준호 '스펙 부풀리기' 논란에 패러디 봇물",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-11T22:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136261?sid=100"
     },
     {
-     "title": "주유소 기름값 30주째 하락…서울 휘발유 4주 연속 1800원대",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-11T21:48:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103095"
+     "title": "한준호 논란 얼마나 심각하길래…'용혜인 사태'의 98% [신현보의 딥데이...",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-11T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364949?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1328,
-  "matched": 596,
+  "flagged": 1330,
+  "matched": 607,
   "avgLeadMin": 513,
   "recent": [
    {
-    "keyword": "뉴욕증시 급락",
-    "hitKeyword": "뉴욕증시 반도체 반등",
-    "hitAt": "2026-12-12T07:30:00+09:00",
-    "leadMin": 1312
+    "keyword": "국회 앞 차량 폭발",
+    "hitKeyword": "키이우 차량 폭발 사망",
+    "hitAt": "2026-12-12T08:00:00+09:00",
+    "leadMin": 2501
    },
    {
-    "keyword": "우크라 차량 폭발 사망",
-    "hitKeyword": "우크라 장성 사망",
-    "hitAt": "2026-12-12T07:30:00+09:00",
-    "leadMin": 170
+    "keyword": "급락 나스닥 3.03%",
+    "hitKeyword": "나스닥 반도체 반등",
+    "hitAt": "2026-12-12T08:00:00+09:00",
+    "leadMin": 1432
    },
    {
-    "keyword": "우크라 도심 폭발로 사망",
-    "hitKeyword": "우크라 장성 사망",
-    "hitAt": "2026-12-12T07:30:00+09:00",
-    "leadMin": 99
+    "keyword": "키이우 차량 폭발",
+    "hitKeyword": "키이우 차량 폭발 사망",
+    "hitAt": "2026-12-12T08:00:00+09:00",
+    "leadMin": 501
    },
    {
-    "keyword": "우크라 차량 폭발 4명 사망",
-    "hitKeyword": "우크라 장성 사망",
-    "hitAt": "2026-12-12T07:30:00+09:00",
-    "leadMin": 89
+    "keyword": "기안84 러닝 권태기",
+    "hitKeyword": "기안84 선물",
+    "hitAt": "2026-12-12T08:00:00+09:00",
+    "leadMin": 431
    },
    {
-    "keyword": "우크라 키이우 차량 폭발 사망",
-    "hitKeyword": "우크라 장성 사망",
-    "hitAt": "2026-12-12T07:30:00+09:00",
-    "leadMin": 59
+    "keyword": "지예은과 기안84 팬티 논란",
+    "hitKeyword": "기안84 선물",
+    "hitAt": "2026-12-12T08:00:00+09:00",
+    "leadMin": 391
    },
    {
-    "keyword": "뉴욕증시 혼조 마감",
-    "hitKeyword": "뉴욕증시 반도체 반등",
-    "hitAt": "2026-12-12T07:30:00+09:00",
-    "leadMin": 49
+    "keyword": "트럼프 푸틴 휴전 합의",
+    "hitKeyword": "트럼프 푸틴 포로 교환",
+    "hitAt": "2026-12-12T08:00:00+09:00",
+    "leadMin": 260
    },
    {
-    "keyword": "조원태 한진칼 최대주주 복귀",
-    "hitKeyword": "조원태 한진칼 최대주주 탈환",
-    "hitAt": "2026-12-12T07:00:00+09:00",
-    "leadMin": 693
+    "keyword": "키이우 차량 폭발 사망",
+    "hitKeyword": "키이우 차량 폭발 사망",
+    "hitAt": "2026-12-12T08:00:00+09:00",
+    "leadMin": 139
    },
    {
-    "keyword": "조원태, 한진칼 최대주주 복귀",
-    "hitKeyword": "조원태 한진칼 최대주주 탈환",
-    "hitAt": "2026-12-12T07:00:00+09:00",
-    "leadMin": 653
+    "keyword": "트럼프-푸틴, 두 차례 휴전",
+    "hitKeyword": "트럼프 푸틴 포로 교환",
+    "hitAt": "2026-12-12T08:00:00+09:00",
+    "leadMin": 119
    },
    {
-    "keyword": "박예승 파이널 확정",
-    "hitKeyword": "안세영 파이널 탈락",
-    "hitAt": "2026-12-12T06:30:00+09:00",
-    "leadMin": 5630
+    "keyword": "트럼프-푸틴 연말 휴전",
+    "hitKeyword": "트럼프 푸틴 포로 교환",
+    "hitAt": "2026-12-12T08:00:00+09:00",
+    "leadMin": 79
    },
    {
-    "keyword": "삼성, 구자욱 보상으로 박시후 지명",
-    "hitKeyword": "박시후 보상선수 이적",
-    "hitAt": "2026-12-12T06:30:00+09:00",
-    "leadMin": 301
+    "keyword": "기술주 반등 나스닥 상승",
+    "hitKeyword": "나스닥 반도체 반등",
+    "hitAt": "2026-12-12T08:00:00+09:00",
+    "leadMin": 18
    }
   ]
  }
