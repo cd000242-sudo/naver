@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T08:26:14.149Z",
+ "builtAt": "2026-12-11T08:36:18.286Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,90 +8,149 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
-  {
-   "keyword": "헌재의 조희대 탄핵심판 논의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 59,
-   "recent20": 12,
-   "press": 54,
-   "firstArticleAt": "2026-12-11T07:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보]헌재, 曺탄핵심판 본격화…\"주심 지정·14일 재판관회의\"",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-11T08:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123414?sid=100"
-    },
-    {
-     "title": "탄핵소추단, \"강경 성명 썼다\" 조희대에 12·3 긴급회의록 공개 요구",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-11T08:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139231?sid=102"
-    },
-    {
-     "title": "[뉴스초점] 조희대 탄핵심판 절차 본격화…\"신속·공정한 심판\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T08:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935395?sid=102"
-    }
-   ]
-  },
   {
    "keyword": "두산 5세 상무 승진",
    "sources": [
     "nate"
    ],
-   "articles90": 60,
-   "recent20": 11,
-   "press": 52,
+   "articles90": 69,
+   "recent20": 12,
+   "press": 61,
    "firstArticleAt": "2026-12-11T07:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "두산 총수일가 박상수·박상우 나란히 상무 승진…재벌가 5세로는 처음",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-11T08:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836504?sid=101"
+     "title": "두산그룹 5세 박상수·박상우, 나란히 상무 승진",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-11T08:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219471?sid=103"
     },
     {
-     "title": "두산, 94년생 오너 5세 전면 배치…박상수·박상우 상무 승진",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-11T08:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002251849?sid=101"
+     "title": "\"2조3000억 들인 SK실트론 안착이 숙제\" 두산 오너5세 박상수·박상우 나...",
+     "press": "catchnews.kr",
+     "publishedAt": "2026-12-11T08:32:00.000Z",
+     "link": "https://www.catchnews.kr/news/articleView.html?idxno=131617"
     },
     {
-     "title": "두산, 오너 5세 박상수·박상우 상무 승진…반도체·미래 성장 챙긴다",
-     "press": "consumernews.co.kr",
-     "publishedAt": "2026-12-11T08:18:00.000Z",
-     "link": "http://www.consumernews.co.kr/news/articleView.html?idxno=770354"
+     "title": "두산그룹, 오너 5세 박상수·박상우 나란히 상무 승진…본격 '세대교체...",
+     "press": "financialreview.co.kr",
+     "publishedAt": "2026-12-11T08:32:00.000Z",
+     "link": "http://www.financialreview.co.kr/news/articleView.html?idxno=47087"
     }
    ]
   },
   {
-   "keyword": "천대엽 대법원장 권한대행",
+   "keyword": "강유정 인사청문회",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 41,
-   "recent20": 5,
-   "press": 37,
-   "firstArticleAt": "2026-12-11T06:57:00.000Z",
+   "articles90": 32,
+   "recent20": 8,
+   "press": 28,
+   "firstArticleAt": "2026-12-11T07:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조계원 \"게임 육성도 필요\"에 강유정 \"지스타 확장 고민\"",
+     "press": "inven.co.kr",
+     "publishedAt": "2026-12-11T08:29:00.000Z",
+     "link": "https://m.sports.naver.com/esports/article/442/0000199866"
+    },
+    {
+     "title": "강유정 청문회서 교통법규 위반·후원금 등 논란…“내로남불”·“문화...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-11T08:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311647?sid=100"
+    },
+    {
+     "title": "김어준 방송 출연해 후원금 1억여원 받은 강유정… “떳떳한 십시일반”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-11T08:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211134?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "천대엽 탄핵 참담 공백 최소화",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 28,
+   "recent20": 2,
+   "press": 27,
+   "firstArticleAt": "2026-12-11T07:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "천대엽 권한대행 \"권한 범위·전원합의체 운영 신중 결정\"",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-11T08:34:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467355"
+    },
     {
      "title": "긴급 대법관회의 소집한 천대엽 권한대행…“참담한 심정 금할 수 없어...",
      "press": "kukinews.com",
      "publishedAt": "2026-12-11T08:22:00.000Z",
      "link": "https://www.kukinews.com/article/view/kuk202612110164?mtm_campaign=naver"
     },
+    {
+     "title": "'조희대 직무정지'로 권한대행 맡은 천대엽…\"참담한 심정\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-11T08:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144190?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "민주당 국민의힘 고발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 30,
+   "recent20": 4,
+   "press": 25,
+   "firstArticleAt": "2026-12-11T07:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“적반하장도 유분수”…한병도, ‘의장실 농성’ 국힘 고발 검토",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-11T08:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571943?sid=100"
+    },
+    {
+     "title": "[퇴근길 정치 픽] 조희대 탄핵 후폭풍…국민의힘, 국회 보이콧·장외투...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T08:30:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000979"
+    },
+    {
+     "title": "[조희대 탄핵 후폭풍] 국민의힘 의원들이 전하는 당시 상황",
+     "press": "sisaweek.com",
+     "publishedAt": "2026-12-11T08:24:00.000Z",
+     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239492"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 심리 시작",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 17,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-11T07:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
     {
      "title": "曺 탄핵소추에 대법원장 대행 체제...전합 운영·인선 차질 우려",
      "press": "ntoday.co.kr",
@@ -103,102 +162,12 @@
      "press": "newscham.net",
      "publishedAt": "2026-12-11T08:20:00.000Z",
      "link": "https://newscham.net/130296/"
-    }
-   ]
-  },
-  {
-   "keyword": "민주당 국민의힘 고발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 30,
-   "recent20": 3,
-   "press": 26,
-   "firstArticleAt": "2026-12-11T07:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[조희대 탄핵 후폭풍] 국민의힘 의원들이 전하는 당시 상황",
-     "press": "sisaweek.com",
-     "publishedAt": "2026-12-11T08:24:00.000Z",
-     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239492"
     },
     {
-     "title": "민주 “국회의장 감금 가해자가 고발 운운, 기막힐 노릇”…국힘 고발 ...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-11T08:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836505?sid=100"
-    },
-    {
-     "title": "與, '구둣발 논란' 조 의장 野고발 검토에 맞고발 검토…\"의회민주주의...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T08:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014378889?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "강유정 인사청문회 교통법규 위반",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-11T07:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강유정 “보좌진 30분 만에 실직”…1억5000만원 전별금·교통위반 놓고...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-11T08:20:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612110163?mtm_campaign=naver"
-    },
-    {
-     "title": "강유정 청문회서 '교통법규 위반·전별금' 공방…여야, 자질·도덕성 충...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-11T08:09:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092507"
-    },
-    {
-     "title": "강유정 ‘교통법규 위반’에 민주당도 사과 요구...“이유 막론 송구”",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-11T08:08:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1144249"
-    }
-   ]
-  },
-  {
-   "keyword": "김수현 3억 기부",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-11T06:58:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'수색대 출신' 김수현, 지뢰 부상 장병 위해 3억원 기부",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-11T08:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056115"
-    },
-    {
-     "title": "'DMZ 수색대 출신' 김수현, 지뢰 부상 장병에 3억 기부",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-11T08:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005364797?sid=102"
-    },
-    {
-     "title": "[퇴근길이슈] 김유정 기부·김수현 장병 위해·혜리 시상식·지드래곤 이...",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-11T08:08:00.000Z",
-     "link": "http://www.joynews24.com/view/2036591"
+     "title": "헌재, 조희대 탄핵심판 주심 결정하고 답변서 요청… 헌재 누리집 게시...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-11T08:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182418?sid=102"
     }
    ]
   },
@@ -210,75 +179,80 @@
    "articles90": 15,
    "recent20": 3,
    "press": 15,
-   "firstArticleAt": "2026-12-11T06:59:00.000Z",
+   "firstArticleAt": "2026-12-11T07:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호에 묻혔지만…'투강' 강금실·강유정 운명은?",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-11T08:28:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174006"
+    },
+    {
+     "title": "'진보 성향' 참여연대-경실련, 한준호 행안장관 후보자 사퇴 촉구",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-11T08:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165595?sid=102"
+    },
     {
      "title": "한준호, 민주당 의원들에 문자…“잘못된 부분 바로잡고 추가 소명\"",
      "press": "chosun.com",
      "publishedAt": "2026-12-11T08:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004014845?sid=100"
-    },
-    {
-     "title": "참여연대, 한준호 사퇴 촉구…“공직자 전체 신뢰 훼손”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-11T08:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424163?sid=102"
-    },
-    {
-     "title": "\"잘하고 계셔요♥\" 청문회서 靑 대변인실과 문자 주고받은 한준호…논란...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-11T08:07:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750574"
     }
    ]
   },
   {
-   "keyword": "수사",
+   "keyword": "충남아산 변성환 감독 선임",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-11T07:44:00.000Z",
-   "exclusive": false,
-   "capped": true,
+   "articles90": 15,
+   "recent20": 1,
+   "press": 15,
+   "firstArticleAt": "2026-12-11T07:36:00.000Z",
+   "exclusive": true,
+   "capped": false,
    "samples": [
     {
-     "title": "[속보] 30대男, 가출 여중생 꾀어내 성관계…“사귀는 사이” 수사 중 또...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-11T08:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708251?sid=102"
+     "title": "변성환 감독, 충남아산 지휘봉 잡는다…“공격적인 축구할 것”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-11T08:18:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612110162?mtm_campaign=naver"
     },
     {
-     "title": "“불법사채 범죄에 위장수사 도입해야”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-11T08:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890727?sid=004"
+     "title": "[오피셜] 충남아산, 제6대 사령탑에 변성환 감독 선임 “공격적인 축구...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-11T08:09:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/144/0001154537"
     },
     {
-     "title": "또래 여학생 사진으로 딥페이크 제작…중학생 경찰 수사",
-     "press": "ysmbc.co.kr",
-     "publishedAt": "2026-12-11T08:22:00.000Z",
-     "link": "https://ysmbc.co.kr/NewsArticle/1549875"
+     "title": "[오피셜] 수원 삼성 떠났던 변성환 감독, 1년 만에 K리그 복귀! 충남아산...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-11T08:06:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/477/0000643523"
     }
    ]
   },
   {
    "keyword": "네일",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
    "firstArticleAt": "2026-12-11T07:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "아니, 네일은 아트이기 전에 KIA의 빛인가요…땅 파도 1원 한장 안 나오...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-11T08:30:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/117/0004132564"
+    },
     {
      "title": "네일 몸값 낮춰 계약..KIA, 외인 3명과 모두 재계약",
      "press": "kjmbc.co.kr",
@@ -290,12 +264,102 @@
      "press": "ohmynews.com",
      "publishedAt": "2026-12-11T07:51:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/047/0002539235"
+    }
+   ]
+  },
+  {
+   "keyword": "대한민국",
+   "sources": [
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-11T08:04:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "2045년 대한민국은…법륜스님·최재천 등 미래를 논하다",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T08:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016494718?sid=101"
     },
     {
-     "title": "“네일은 삭감을 자존심 스크래치로 여기지 않았다”…KIA 외인 에이스는...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-11T07:41:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/144/0001154525"
+     "title": "대한민국유권자총연맹 부산 지방의정대상 시상",
+     "press": "news.skbroadband.com",
+     "publishedAt": "2026-12-11T08:28:00.000Z",
+     "link": "https://news.skbroadband.com/news/articleView.html?idxno=245795"
+    },
+    {
+     "title": "스포츠윤리센터, 대한민국 교육 기부 대상 교육부 장관 표창 수상",
+     "press": "segye.com",
+     "publishedAt": "2026-12-11T08:14:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/022/0004182420"
+    }
+   ]
+  },
+  {
+   "keyword": "광주대표도서관 1주기",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T07:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "광주대표도서관 붕괴 참사 1주기…민형배 시장, 추모·유가족 위로",
+     "press": "kfenews.co.kr",
+     "publishedAt": "2026-12-11T08:14:00.000Z",
+     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669876"
+    },
+    {
+     "title": "민형배 전남광주통합시장, 도서관 붕괴 1주기 추모…안전관리 강화",
+     "press": "econovill.com",
+     "publishedAt": "2026-12-11T08:10:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=760551"
+    },
+    {
+     "title": "\"1년 지나도 그대로\"…광주대표도서관 붕괴 1주기 추모",
+     "press": "kjmbc.co.kr",
+     "publishedAt": "2026-12-11T08:05:00.000Z",
+     "link": "https://kjmbc.co.kr/NewsArticle/1549862"
+    }
+   ]
+  },
+  {
+   "keyword": "기술유출 신종 위협 대응",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T07:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "산업부, AI 해킹 등 기술유출 위협 대응 간담회",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T08:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016494668?sid=101"
+    },
+    {
+     "title": "산업부, AI 해킹·스마트안경 등 신종 기술유출 위협 대응 민·관 간담회...",
+     "press": "widedaily.com",
+     "publishedAt": "2026-12-11T07:52:00.000Z",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=306281"
+    },
+    {
+     "title": "산업부, AI 해킹·AI 안경 등 기술유출 신종 위협에 민·관 공동 대응",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-11T07:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165579?sid=101"
     }
    ]
   },
@@ -304,13 +368,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T07:04:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T07:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[포토] 규탄 발언하는 장동혁 대표",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-11T08:28:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368868"
+    },
     {
      "title": "[포토] 국민의힘, 대법원장 탄핵 규탄 사법독립 수호 범국민대회",
      "press": "sisafocus.co.kr",
@@ -322,19 +392,44 @@
      "press": "newscj.com",
      "publishedAt": "2026-12-11T08:08:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3456806"
+    }
+   ]
+  },
+  {
+   "keyword": "김수현, 북지뢰 부상 장병에 기부",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T07:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'수색대 출신' 김수현, 北지뢰 부상 장병에 3억 기부",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-11T07:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006424147"
     },
     {
-     "title": "[포토] 규탄 발언하는 장동혁 대표",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-11T08:08:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456814"
+     "title": "‘수색대 출신’ 김수현, 北지뢰 부상 장병 치료에 3억 기부",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-11T07:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839465?sid=100"
+    },
+    {
+     "title": "'수색대 출신' 김수현, 北지뢰 부상 장병에 3억 기부…소속사도 몰랐다",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-11T07:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005454221"
     }
    ]
   },
   {
    "keyword": "호랑이",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 3,
@@ -383,26 +478,38 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009340921?sid=101"
     },
     {
-     "title": "한국은행-대한상공회의소 공동세미나 축사하는 김정관 장관",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T07:32:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000963"
-    },
-    {
      "title": "축사하는 김정관 장관",
      "press": "newspim.com",
      "publishedAt": "2026-12-11T07:32:00.000Z",
      "link": "https://www.newspim.com/news/view/20261211000961"
+    },
+    {
+     "title": "한국은행-대한상공회의소 공동세미나 축사하는 김정관 장관",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T07:32:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000963"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1314,
+  "flagged": 1316,
   "matched": 609,
   "avgLeadMin": 544,
   "recent": [
+   {
+    "keyword": "남유정, 보험 자격증 취득!",
+    "hitKeyword": "남유정 우울감 고백",
+    "hitAt": "2026-12-11T17:30:00+09:00",
+    "leadMin": 522
+   },
+   {
+    "keyword": "왕즈이 파이널스 승리",
+    "hitKeyword": "안세영 왕즈이 패배",
+    "hitAt": "2026-12-11T17:30:00+09:00",
+    "leadMin": 58
+   },
    {
     "keyword": "안세영 월드투어 파이널스",
     "hitKeyword": "안세영 조별리그 탈락",
@@ -450,18 +557,6 @@
     "hitKeyword": "김유정 독립유공자 지원 기부",
     "hitAt": "2026-12-11T16:00:00+09:00",
     "leadMin": 1279
-   },
-   {
-    "keyword": "DL이앤씨 대표 심야소집 사과",
-    "hitKeyword": "DL이앤씨 심야소집 사과",
-    "hitAt": "2026-12-11T16:00:00+09:00",
-    "leadMin": 19
-   },
-   {
-    "keyword": "30대 여성 자수",
-    "hitKeyword": "여중생 유인 30대 구속",
-    "hitAt": "2026-12-11T15:30:00+09:00",
-    "leadMin": 8860
    }
   ]
  }
