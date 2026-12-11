@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T10:47:08.434Z",
+ "builtAt": "2026-12-11T10:57:11.714Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 37,
-   "recent20": 0,
-   "press": 34,
-   "firstArticleAt": "2026-12-11T09:18:00.000Z",
+   "articles90": 24,
+   "recent20": 2,
+   "press": 24,
+   "firstArticleAt": "2026-12-11T09:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전국법관대표, ‘조희대 대법원장 탄핵’ 안건 임시회의 21일 소집…유...",
+     "title": "전국법관대표회의, 21일 임시회의 소집… '조희대 탄핵' 의견 표명",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-11T10:52:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456852"
+    },
+    {
+     "title": "조희대 탄핵안 가결에…전국 법관대표 21일 임시회의",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-11T10:52:00.000Z",
+     "link": "https://www.ajunews.com/view/20261211195004749"
+    },
+    {
+     "title": "전국법관대표, 21일 임시회의…‘조희대 탄핵’ 유감 표명할 듯",
      "press": "hani.co.kr",
      "publishedAt": "2026-12-11T10:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002836542?sid=102"
-    },
-    {
-     "title": "전국법관대표 임시회의 21일 소집…목적은 '조희대 탄핵 유감 표명'",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-11T10:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982298?sid=102"
-    },
-    {
-     "title": "법관대표회의, 21일 임시회의…조희대 탄핵소추 의견 표명",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-11T10:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561039?sid=102"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 22,
+   "articles90": 20,
    "recent20": 1,
-   "press": 22,
-   "firstArticleAt": "2026-12-11T09:19:00.000Z",
+   "press": 20,
+   "firstArticleAt": "2026-12-11T09:28:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "프로야구 삼성, 구자욱 보상 선수로 좌완 박시후 지명",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-11T10:50:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/056/0012311759"
+    },
     {
      "title": "삼성라이온즈, 구자욱 보상 선수로 좌완 투수 박시후 영입",
      "press": "hidomin.com",
@@ -65,12 +71,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-11T10:25:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/422/0000935456"
-    },
-    {
-     "title": "[오피셜]오후 6시15분, 보도자료도 없이 문자 한 통…삼성이 마감 시간...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-11T10:20:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/445/0000497992"
     }
    ]
   },
@@ -80,10 +80,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 16,
+   "articles90": 11,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-11T09:18:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-11T09:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,49 +108,23 @@
    ]
   },
   {
-   "keyword": "일본 원숭이 펀치 사망",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T09:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전 세계 울린 ‘인형 껴안은 아기 원숭이’ 펀치, 두 살도 못 채우고 떠...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-11T10:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736001?sid=104"
-    },
-    {
-     "title": "“인형 품고 버텼는데”…전 세계 울린 아기 원숭이 펀치, 끝내 하늘로",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-11T10:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001287167"
-    },
-    {
-     "title": "오랑우탄 인형으로 화제 된 일본 원숭이 ‘펀치’ 사망…생후 16개월",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-11T10:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488527?sid=103"
-    }
-   ]
-  },
-  {
    "keyword": "제임스 네일",
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-11T09:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "KIA, 네일·올러·카스트로와 재계약",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-11T10:43:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/056/0012311739"
+    },
     {
      "title": "\"13승·183이닝 던지고 20만 달러를 깎았다\"… 네일의 낭만이 완성한 '46...",
      "press": "fnnews.com",
@@ -162,44 +136,6 @@
      "press": "sportsworldi.com",
      "publishedAt": "2026-12-11T10:10:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/396/0000763501"
-    },
-    {
-     "title": "2억원 포기한다고? 네일의 KIA 사랑 '찐'이었다…\"이번 결정 쉽게 해준 ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T09:48:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/311/0002089102"
-    }
-   ]
-  },
-  {
-   "keyword": "왕즈이",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T09:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'57연승·시즌 12승 도전 마침표' 안세영, 왕즈이에 0-2 충격패…월드투...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-11T10:30:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436602"
-    },
-    {
-     "title": "한일전부터 켜진 빨간불…안세영 역전승이 허무해졌다, 왕즈이에 시즌 ...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-11T09:42:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/477/0000643538"
-    },
-    {
-     "title": "‘충격패’ 안세영, 왕즈이에게 패해 57연승 마감… 왕중왕전 탈락",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-11T09:27:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/396/0000763499"
     }
    ]
   },
@@ -209,12 +145,18 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-11T09:18:00.000Z",
+   "firstArticleAt": "2026-12-11T09:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조원태, 한진칼 최대주주 복귀…호반 측과 지분율 격차 0.36%",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-11T10:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002251866?sid=101"
+    },
     {
      "title": "조원태 한진그룹 회장, 한진칼 최대주주 복귀",
      "press": "etnews.com",
@@ -226,52 +168,46 @@
      "press": "segye.com",
      "publishedAt": "2026-12-11T09:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004182430?sid=101"
-    },
-    {
-     "title": "조원태, 한 달 만에 '한진칼 최대주주' 탈환…호반과 0.36%p 차",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-11T09:34:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103086"
     }
    ]
   },
   {
-   "keyword": "이상민 내란 사건 생중계 결정",
+   "keyword": "트럼프 시진핑 통화",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-11T09:20:00.000Z",
+   "firstArticleAt": "2026-12-11T09:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대법, 14일 이상민 전 행안부 장관 내란 사건 상고심 생중계",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-11T10:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409936?sid=102"
+     "title": "트럼프 \"소년 흉악범도 종신형 선고\"…소년범 처벌 강화",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-11T10:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982319?sid=104"
     },
     {
-     "title": "이상민 전 행안장관 내란 상고심 14일 생중계된다",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-11T10:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488525?sid=102"
+     "title": "트럼프 \"중국계 이민자 피살 관련 시진핑과 통화…유족 美 입국\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T09:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379020?sid=104"
     },
     {
-     "title": "대법, 이상민 '내란중요임무종사' 선고 생중계 결정",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T09:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445594?sid=102"
+     "title": "중국인 집단폭행 美 10대에…트럼프 “미성년자 종신형 가능해야”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-11T09:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005776840?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1313,
-  "matched": 600,
+  "flagged": 1311,
+  "matched": 598,
   "avgLeadMin": 527,
   "recent": [
    {
