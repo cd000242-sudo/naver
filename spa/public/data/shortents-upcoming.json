@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T10:27:00.471Z",
+ "builtAt": "2026-12-11T10:37:04.892Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 22,
  "candidates": [
-  {
-   "keyword": "석유 최고가격 인하",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 47,
-   "recent20": 0,
-   "press": 44,
-   "firstArticleAt": "2026-12-11T09:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "석유 최고가 리터당 60원 인하…내년까지 연장할 듯",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-11T10:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692033?sid=101"
-    },
-    {
-     "title": "정부, 석유최고가격 60원 인하…주유소 기름값 인하 여지 생겨",
-     "press": "busan.com",
-     "publishedAt": "2026-12-11T09:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001411472?sid=101"
-    },
-    {
-     "title": "석유 최고가격 리터당 60원 인하…휘발유 1724원·경유 1713원",
-     "press": "korea.kr",
-     "publishedAt": "2026-12-11T09:45:00.000Z",
-     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977826&call_from=naver_news"
-    }
-   ]
-  },
   {
    "keyword": "21일 조희대 탄핵 유감",
    "sources": [
     "nate"
    ],
-   "articles90": 44,
-   "recent20": 2,
-   "press": 41,
-   "firstArticleAt": "2026-12-11T09:02:00.000Z",
+   "articles90": 39,
+   "recent20": 1,
+   "press": 36,
+   "firstArticleAt": "2026-12-11T09:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,14 +43,14 @@
    ]
   },
   {
-   "keyword": "전국법관대표회의 임시회의",
+   "keyword": "전국법관대표 임시회의 소집",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 43,
-   "recent20": 2,
-   "press": 37,
-   "firstArticleAt": "2026-12-11T09:01:00.000Z",
+   "articles90": 35,
+   "recent20": 1,
+   "press": 33,
+   "firstArticleAt": "2026-12-11T09:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,46 +75,79 @@
    ]
   },
   {
-   "keyword": "한준호 인사청문회 사과",
+   "keyword": "삼성 박시후 지명",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-11T09:07:00.000Z",
-   "exclusive": false,
+   "articles90": 22,
+   "recent20": 3,
+   "press": 22,
+   "firstArticleAt": "2026-12-11T09:19:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "한준호, 골수기증도 '거짓'…\"재난문자 믿어도 되냔 말까지\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-11T10:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525190?sid=100"
+     "title": "삼성라이온즈, 구자욱 보상 선수로 좌완 투수 박시후 영입",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-11T10:32:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733419"
     },
     {
-     "title": "이재명 지지율 35% 취임 후 최저…한준호·조희대 겹악재",
-     "press": "4th.kr",
+     "title": "삼성, SSG 이적 구자욱 보상 선수로 좌완 박시후 지명",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T10:25:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/422/0000935456"
+    },
+    {
+     "title": "[오피셜]오후 6시15분, 보도자료도 없이 문자 한 통…삼성이 마감 시간...",
+     "press": "mhnse.com",
      "publishedAt": "2026-12-11T10:20:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124031"
+     "link": "https://m.sports.naver.com/kbaseball/article/445/0000497992"
+    }
+   ]
+  },
+  {
+   "keyword": "강유정 교통법규 위반",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 12,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-11T09:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강유정, '스쿨존 위반' 사과…전별금 논란엔 \"매우 예외적 상황\"",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-11T10:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002470150?sid=100"
     },
     {
-     "title": "“형님, 한준호입니다” 동료 의원들에게 보낸 메시지",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-11T10:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839479?sid=100"
+     "title": "속도 위반부터 1억 전별금까지…강유정 답변은?",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-11T10:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370480?sid=100"
+    },
+    {
+     "title": "배현진, 강유정 교통위반 12건 추가 공개…\"상습 무법 운전자\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T10:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341045?sid=100"
     }
    ]
   },
   {
    "keyword": "천대엽 대법원장 권한대행",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 25,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-11T09:07:00.000Z",
+   "articles90": 24,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-11T09:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,98 +172,34 @@
    ]
   },
   {
-   "keyword": "박상수 박상우 상무 승진",
+   "keyword": "강금실 국정원장 청문회",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-11T08:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "두산, '오너가 5세' 박상수·박상우 나란히 상무 승진",
-     "press": "s-journal.co.kr",
-     "publishedAt": "2026-12-11T10:24:00.000Z",
-     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46273"
-    },
-    {
-     "title": "두산그룹 오너가 5세 박상수·박상우, 나란히 상무 승진",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-12-11T10:16:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5069460"
-    },
-    {
-     "title": "두산家 5세 박상수·박상우 상무 승진…신사업 발굴 힘 싣는다",
-     "press": "ntoday.co.kr",
-     "publishedAt": "2026-12-11T10:06:00.000Z",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131624"
-    }
-   ]
-  },
-  {
-   "keyword": "김형연",
-   "sources": [
-    "google"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-11T09:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "판사 출신 김형연 vs 검사 출신 한동훈, 조희대 탄핵 두고 격돌",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-11T10:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836541?sid=100"
-    },
-    {
-     "title": "김형연 “李대통령 무죄 선고했으면 탄핵 안 했을 것” 한동훈 “본질이...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-11T10:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839481?sid=100"
-    },
-    {
-     "title": "김형연 \"조희대, 사법 쿠데타\"…한동훈 \"본질은 판결 보복\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T09:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935441?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이상민 대법 생중계",
-   "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-11T08:58:00.000Z",
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-11T09:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대법, 14일 이상민 전 장관 내란 사건 상고심 선고 '생중계'",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-11T09:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541597?sid=102"
+     "title": "강금실, 친중 논란에 \"중국만 다닌 것 아냐...취임 하자마자 방미 추진...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-11T10:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982305?sid=100"
     },
     {
-     "title": "대법, 14일 이상민 전 장관 ‘내란 혐의’ 상고심 생중계",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-11T09:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311671?sid=102"
+     "title": "강금실 \"반미? 전혀 아냐\"…북·중 핵잠 질문엔 '쩔쩔'",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-11T10:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525188?sid=100"
     },
     {
-     "title": "'내란 가담' 이상민 대법 선고 생중계…구속 만료 나흘 전",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-11T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561030?sid=102"
+     "title": "‘친북 성향’ 추궁…강금실 답변은?",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-11T10:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370469?sid=100"
     }
    ]
   },
@@ -272,12 +209,18 @@
     "google"
    ],
    "articles90": 9,
-   "recent20": 0,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-11T09:06:00.000Z",
+   "firstArticleAt": "2026-12-11T09:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'57연승·시즌 12승 도전 마침표' 안세영, 왕즈이에 0-2 충격패…월드투...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-11T10:30:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436602"
+    },
     {
      "title": "한일전부터 켜진 빨간불…안세영 역전승이 허무해졌다, 왕즈이에 시즌 ...",
      "press": "spotvnews.co.kr",
@@ -289,18 +232,13 @@
      "press": "sportsworldi.com",
      "publishedAt": "2026-12-11T09:27:00.000Z",
      "link": "https://m.sports.naver.com/general/article/396/0000763499"
-    },
-    {
-     "title": "안세영, 왕즈이에 0-2 완패…왕중왕전 조별리그 탈락",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-11T09:22:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888994"
     }
    ]
   },
   {
    "keyword": "조원태 한진칼 최대주주 복귀",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 4,
@@ -331,14 +269,46 @@
    ]
   },
   {
+   "keyword": "제임스 네일",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T09:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"13승·183이닝 던지고 20만 달러를 깎았다\"… 네일의 낭만이 완성한 '46...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-11T10:30:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/014/0005618033"
+    },
+    {
+     "title": "네일·올러·카스트로, 내년에도 호랑이 유니폼… KIA, 외인 전원 재계약",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-11T10:10:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/396/0000763501"
+    },
+    {
+     "title": "2억원 포기한다고? 네일의 KIA 사랑 '찐'이었다…\"이번 결정 쉽게 해준 ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-11T09:48:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/311/0002089102"
+    }
+   ]
+  },
+  {
    "keyword": "트럼프 시진핑 통화",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T08:59:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-11T09:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -363,99 +333,34 @@
    ]
   },
   {
-   "keyword": "충남아산 변성환 감독 복귀",
+   "keyword": "이상민 생중계 결정",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T09:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오피셜]1년 만에 K리그로 복귀! 'K리그2 준우승 경력' 변성환 감독, 충...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-11T09:35:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/076/0004474449"
-    },
-    {
-     "title": "변성환 감독, 1년 만에 현장 복귀...K리그2 충남아산 지휘봉 잡는다",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-11T09:28:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/081/0003708294"
-    },
-    {
-     "title": "변성환 감독, 충남아산 지휘봉 잡는다…1년 만에 현장 복귀",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-11T09:02:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/055/0001409918"
-    }
-   ]
-  },
-  {
-   "keyword": "제임스 네일",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-11T09:40:00.000Z",
+   "firstArticleAt": "2026-12-11T09:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "네일·올러·카스트로, 내년에도 호랑이 유니폼… KIA, 외인 전원 재계약",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-11T10:10:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/396/0000763501"
+     "title": "이상민 전 행안장관 내란 상고심 14일 생중계된다",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-11T10:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488525?sid=102"
     },
     {
-     "title": "2억원 포기한다고? 네일의 KIA 사랑 '찐'이었다…\"이번 결정 쉽게 해준 ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T09:48:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/311/0002089102"
+     "title": "대법, 이상민 '내란중요임무종사' 선고 생중계 결정",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T09:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445594?sid=102"
     },
     {
-     "title": "'동료 위해 연봉 20만달러 깎았다' KIA 네일, 통 큰 양보로 올러·카스트...",
-     "press": "maniareport.com",
-     "publishedAt": "2026-12-11T09:40:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/425/0000216037"
-    }
-   ]
-  },
-  {
-   "keyword": "이스라엘 정권교체 아이젠코트 취임",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-11T09:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전쟁출구 찾는 이스라엘 새 총리…트럼프와 손잡았지만 '소수연정'이 발...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-11T09:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396007?sid=104"
-    },
-    {
-     "title": "트럼프, 이스라엘 신임 총리 아이젠코트에 축하 전화…“탁월한 총리될...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-11T09:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064070?sid=104"
-    },
-    {
-     "title": "이스라엘 아이젠코트, 정권교체 성공…네타냐후 실각",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-11T09:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064069?sid=104"
+     "title": "대법원, 14일 이상민 ‘내란 혐의’ 상고심 선고 생중계 결정",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-11T09:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571947?sid=102"
     }
    ]
   }
@@ -463,9 +368,39 @@
  "hitRate": {
   "days": 7,
   "flagged": 1312,
-  "matched": 600,
-  "avgLeadMin": 528,
+  "matched": 603,
+  "avgLeadMin": 525,
   "recent": [
+   {
+    "keyword": "충남아산 변성환 감독 선임",
+    "hitKeyword": "충남아산 변성환 선임",
+    "hitAt": "2026-12-11T19:30:00+09:00",
+    "leadMin": 114
+   },
+   {
+    "keyword": "석유 최고가격 인하",
+    "hitKeyword": "석유 최고가 인하",
+    "hitAt": "2026-12-11T19:30:00+09:00",
+    "leadMin": 53
+   },
+   {
+    "keyword": "석유 가격 60원 인하",
+    "hitKeyword": "석유 최고가 인하",
+    "hitAt": "2026-12-11T19:30:00+09:00",
+    "leadMin": 43
+   },
+   {
+    "keyword": "석유 최고가 60원 인하",
+    "hitKeyword": "석유 최고가 인하",
+    "hitAt": "2026-12-11T19:30:00+09:00",
+    "leadMin": 23
+   },
+   {
+    "keyword": "충남아산 변성환 감독 복귀",
+    "hitKeyword": "충남아산 변성환 선임",
+    "hitAt": "2026-12-11T19:30:00+09:00",
+    "leadMin": 3
+   },
    {
     "keyword": "최태원 회장 대담",
     "hitKeyword": "최태원 신현송 금리 대담",
@@ -495,36 +430,6 @@
     "hitKeyword": "김수현 DMZ 장병 지원",
     "hitAt": "2026-12-11T18:00:00+09:00",
     "leadMin": 230
-   },
-   {
-    "keyword": "김수현, 지뢰 부상 장병에 3억 기부",
-    "hitKeyword": "김수현 DMZ 장병 지원",
-    "hitAt": "2026-12-11T18:00:00+09:00",
-    "leadMin": 209
-   },
-   {
-    "keyword": "네일",
-    "hitKeyword": "네일 연봉 삭감 수용",
-    "hitAt": "2026-12-11T18:00:00+09:00",
-    "leadMin": 118
-   },
-   {
-    "keyword": "김수현 3억 기부",
-    "hitKeyword": "김수현 DMZ 장병 지원",
-    "hitAt": "2026-12-11T18:00:00+09:00",
-    "leadMin": 54
-   },
-   {
-    "keyword": "두산 5세 상무 승진",
-    "hitKeyword": "두산 구단주대행 승진",
-    "hitAt": "2026-12-11T18:00:00+09:00",
-    "leadMin": 34
-   },
-   {
-    "keyword": "김수현, 북지뢰 부상 장병에 기부",
-    "hitKeyword": "김수현 DMZ 장병 지원",
-    "hitAt": "2026-12-11T18:00:00+09:00",
-    "leadMin": 24
    }
   ]
  }
