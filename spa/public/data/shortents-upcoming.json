@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T12:27:45.947Z",
+ "builtAt": "2026-12-11T12:37:50.206Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "한준호, 의원들에 사과",
+   "keyword": "미 무역대표 한국 부품 세탁",
    "sources": [
-    "nate"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-11T11:00:00.000Z",
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-11T11:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[따져보니] 증인 거짓말은 징역인데…후보자는 '사과'면 끝?",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-11T12:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656906?sid=100"
+     "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-11T12:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488531?sid=104"
     },
     {
-     "title": "한준호, 與의원들에 문자… “잘못된 부분 바로잡을 것”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-11T11:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211158?sid=100"
+     "title": "美 USTR 대표, 한국 자동차 산업 직격탄… \"중국산 부품 세탁\"",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-11T12:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165627?sid=104"
     },
     {
-     "title": "\"청문회 도중 거짓말·말 바꾸기 10번...사과 53번\" [앵커리포트]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T11:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445634?sid=100"
+     "title": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-11T12:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836545?sid=104"
     }
    ]
   },
   {
-   "keyword": "이용수 할머니 백수연",
+   "keyword": "SK KCC 제압",
    "sources": [
     "daum"
    ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 8,
-   "firstArticleAt": "2026-12-11T11:07:00.000Z",
-   "exclusive": false,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T11:54:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "\"한일 왕래하며 과거사 청산\"…이용수 할머니 백수연",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T12:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935482?sid=102"
+     "title": "톨렌티노·안영준 활약…프로농구 SK, KCC 잡고 단독 3위",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-11T12:30:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/055/0001409967"
     },
     {
-     "title": "백수 맞은 이용수 할머니…“역사교육 통해 위안부 문제 풀어야”",
-     "press": "yeongnam.com",
-     "publishedAt": "2026-12-11T12:20:00.000Z",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261211026406222"
+     "title": "부상 복귀 안영준·톨렌티노 활약… SK, KCC 꺾고 단독 3위",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-11T12:29:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/025/0003571964"
     },
     {
-     "title": "이용수 할머니 백수연 대구서 열려",
-     "press": "tbc.co.kr",
-     "publishedAt": "2026-12-11T12:16:00.000Z",
-     "link": "https://www.tbc.co.kr/news/view?pno=20261211153108AE00010&id=214480"
+     "title": "[AI상보] '워니·톨렌티노 46점 합작' SK, KCC 추격 뿌리치고 단독 3위 도...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T12:10:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211001081"
     }
    ]
   },
@@ -80,7 +81,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-11T11:30:00.000Z",
    "exclusive": false,
@@ -107,17 +108,89 @@
    ]
   },
   {
+   "keyword": "한준호, 의원들에 사과",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T11:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[따져보니] 증인 거짓말은 징역인데…후보자는 '사과'면 끝?",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-11T12:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656906?sid=100"
+    },
+    {
+     "title": "한준호, 與의원들에 문자… “잘못된 부분 바로잡을 것”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-11T11:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211158?sid=100"
+    },
+    {
+     "title": "\"청문회 도중 거짓말·말 바꾸기 10번...사과 53번\" [앵커리포트]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T11:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445634?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이용수 할머니 99세 축하",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T11:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이용수 할머니, 대구 백수연서 “한·일 청년 교류로 위안부 문제 풀어...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-11T12:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014872?sid=102"
+    },
+    {
+     "title": "백수 맞은 이용수 할머니…“역사교육 통해 위안부 문제 풀어야”",
+     "press": "yeongnam.com",
+     "publishedAt": "2026-12-11T12:20:00.000Z",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261211026406222"
+    },
+    {
+     "title": "‘위안부 증언’ 99세 생신 이용수 할머니 “이젠 日과 친하게 지내야”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-11T12:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571963?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "주진모 민혜연 아들 임신",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 6,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-11T11:07:00.000Z",
+   "firstArticleAt": "2026-12-11T11:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "7년 딩크였던 주진모♥민혜연, 2세 성별 최초 공개…\"보수적인 마음 있...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-11T12:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788593"
+    },
     {
      "title": "'예비 아빠' 주진모, 2세 성별 확인 후 함박웃음⋯\"아들이길 원했다\"",
      "press": "etoday.co.kr",
@@ -129,50 +202,77 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-11T12:07:00.000Z",
      "link": "https://m.entertain.naver.com/article/008/0005454321"
-    },
-    {
-     "title": "주진모♥민혜연, 결혼 7년 만에 찾아온 첫아이 성별은 '아들'… \"시상식...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-11T11:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000497998"
     }
    ]
   },
   {
-   "keyword": "웅진씽크빅 개인정보 유출",
+   "keyword": "강금실 국정원장 후보 청문회",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T11:00:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T11:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "웅진씽크빅 해킹 피해 확산…스마트올·딸기콩까지 아동 개인정보 비상",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-11T11:44:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851309"
+     "title": "[포토] 안경 고쳐쓰는 강금실 국정원장 후보자",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-11T12:20:00.000Z",
+     "link": "https://www.ajunews.com/view/20261211211737799"
     },
     {
-     "title": "웅진씽크빅, API 탈취 해킹으로 고객 개인정보 추가 유출",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-11T11:30:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454344"
+     "title": "강금실 “한미 정보협력 강화…국보법 폐지 말한 적 없어”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-11T12:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311779?sid=100"
     },
     {
-     "title": "웅진씽크빅 개인정보 추가 유출 확인…보호자 이름부터 자녀 학습 이력...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-11T11:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692042?sid=101"
+     "title": "[비하인드 뉴스] \"부창부수라니!\" \"싸가지가\"…강금실도 '깜짝'",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-11T12:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525217?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 우회 파병 반박",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T11:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "靑, 청해부대 '우회파병' 주장에 \"매우 유감\"…李대통령도 \"매우 부적절...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-11T12:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618042?sid=100"
+    },
+    {
+     "title": "이 대통령 \"청해부대 우회 파병 주장, 매우 부적절\"…여당 일각 반박",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-11T12:14:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889005"
+    },
+    {
+     "title": "靑, 청해부대 '우회 파병' 주장에 작심 반박…\"국민 속여 참전? 결단코 ...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-11T11:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855415?sid=100"
     }
    ]
   },
   {
    "keyword": "펀치",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 5,
@@ -203,14 +303,47 @@
    ]
   },
   {
-   "keyword": "흥국생명 요시하라 감독",
+   "keyword": "조희대 직무정지 효력 정지 신청",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T11:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현직 변호사, '조희대 직무정지 효력 정지' 가처분 신청",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T12:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445647?sid=102"
+    },
+    {
+     "title": "현직 변호사, ‘조희대 직무정지’ 효력 정지 가처분신청",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-11T12:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839499?sid=102"
+    },
+    {
+     "title": "현직 변호사, '조희대 직무정지' 효력 정지 가처분 신청…헌법소원도",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T11:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379109?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "흥국생명 요시하라 감독",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 4,
    "recent20": 1,
    "press": 2,
-   "firstArticleAt": "2026-12-11T10:59:00.000Z",
+   "firstArticleAt": "2026-12-11T11:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -262,15 +395,15 @@
      "title": "트리 점등 퍼포먼스",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-11T11:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016494946?sid=103"
+     "link": "https://n.news.naver.com/mnews/article/001/0016494947?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1314,
-  "matched": 599,
+  "flagged": 1317,
+  "matched": 598,
   "avgLeadMin": 522,
   "recent": [
    {
