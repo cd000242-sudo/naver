@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T19:30:24.114Z",
+ "builtAt": "2026-12-11T19:40:28.417Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-11T18:17:00.000Z",
    "exclusive": false,
@@ -41,11 +41,76 @@
      "link": "https://n.news.naver.com/mnews/article/018/0006424244?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "미국 셧다운 임시예산안",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T18:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美상원, 셧다운 방지 임시예산안 처리에 제동…서머타임 법안 변수",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T19:33:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261212000017"
+    },
+    {
+     "title": "미 상원, 하원 통과한 임시 예산안 표결할 듯...셧다운 방지 수순",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T19:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445694?sid=104"
+    },
+    {
+     "title": "美상원, 하원 임시예산안 절차표결 통과…셧다운 피할듯",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T18:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379178?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "우크라 차량 폭발 사망",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T18:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "우크라 '국가 영웅' 출신 장성, 키이우 차량 폭발로 사망",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T19:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935504?sid=104"
+    },
+    {
+     "title": "러, 푸틴 회견 직후 우크라 대공습‥버스 피격 25명 사망",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-11T19:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541658?sid=104"
+    },
+    {
+     "title": "우크라 자포리자서 러 버스 공격에 25명 사망…젤렌스키 \"미친 짓\"(종합...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T18:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341148?sid=104"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1322,
+  "flagged": 1323,
   "matched": 590,
   "avgLeadMin": 509,
   "recent": [
