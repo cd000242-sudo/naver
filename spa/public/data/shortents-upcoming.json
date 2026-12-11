@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T05:00:24.373Z",
+ "builtAt": "2026-12-11T05:10:28.686Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,122 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 30,
+ "measured": 29,
  "candidates": [
   {
-   "keyword": "강유정 후보자 인사청문회",
+   "keyword": "강유정 후보자 청문회",
    "sources": [
     "nate"
    ],
-   "articles90": 58,
+   "articles90": 48,
    "recent20": 9,
-   "press": 26,
-   "firstArticleAt": "2026-12-11T03:31:00.000Z",
+   "press": 30,
+   "firstArticleAt": "2026-12-11T03:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강유정 후보자 스쿨존 위반에 “제가 운전한 건 아니지만, 이유 막론하...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-11T04:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708145?sid=103"
+     "title": "강유정 “불법 웹툰 근절, 초국가범죄 TF 협업 검토”…교통·세금엔 “...",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-11T05:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003496048?sid=105"
     },
     {
-     "title": "강유정, 스쿨존 속도위반·세금 체납 지적에 “이유 막론하고 송구”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-11T04:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571886?sid=100"
+     "title": "배현진, 강유정 도로교통법 위반 '맹공'",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-11T05:04:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779350"
     },
     {
-     "title": "강유정, 스쿨존 등 교통법규 26차례 위반에 사과...'1.5억 전별금' 논란...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-11T04:56:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570559"
+     "title": "강유정 “‘100일의 거짓말’에 세계적 관심’…K콘텐츠 경쟁력 강화에...",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-11T05:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002251815?sid=103"
     }
    ]
   },
   {
-   "keyword": "김수현, 지뢰 폭발 장병에 3억 기부",
+   "keyword": "조희대 탄핵심판",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-11T03:32:00.000Z",
+   "articles90": 43,
+   "recent20": 7,
+   "press": 30,
+   "firstArticleAt": "2026-12-11T03:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조희대 탄핵 뒤 누가 웃나…헌재 결론 늦어질수록 민주당에 유리?",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-11T05:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063773?sid=100"
+    },
+    {
+     "title": "‘2026헌나1’ 헌정사 초유 대법원장 탄핵심판 개시…헌재, 오늘 오후 3...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-11T05:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836451?sid=102"
+    },
+    {
+     "title": "“이재명 동문을 기억한다” “민주당은 국민에게 사과하라”…조희대...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-11T04:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571887?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "광주대표도서관 1주기",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-11T03:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[현장속으로] 유가족의 시계는 그날에 멈춤…광주대표도서관 참사 1주기",
+     "press": "namdonews.com",
+     "publishedAt": "2026-12-11T05:04:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=932060"
+    },
+    {
+     "title": "광주대표도서관 붕괴 1주기…유족들 “왜 죽어야 했는지 답을 달라”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-11T04:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836449?sid=102"
+    },
+    {
+     "title": "광주대표도서관 추모식 참석한 민형배 시장",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T04:42:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000652"
+    }
+   ]
+  },
+  {
+   "keyword": "김수현, 3억 기부",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T03:43:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[공식] 김수현, 北 지뢰 부상 장병에 3억 기부…소속사 몰래 한 선행",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-11T05:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154497"
+    },
     {
      "title": "김수현, 지뢰 폭발 부상 장병에 3억 기부",
      "press": "bntnews.co.kr",
@@ -65,23 +135,48 @@
      "press": "isplus.com",
      "publishedAt": "2026-12-11T04:52:00.000Z",
      "link": "https://m.entertain.naver.com/article/241/0003546354"
+    }
+   ]
+  },
+  {
+   "keyword": "광주도서관 붕괴 추모",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T04:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "광주대표도서관 붕괴 1주기…유족들 “왜 죽어야 했는지 답을 달라”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-11T04:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836449?sid=102"
     },
     {
-     "title": "'수색대대 출신' 김수현, 지뢰 폭발 사고입은 장병들에 3억원 기부…치...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-11T04:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788525"
+     "title": "광주대표도서관 추모식 참석한 민형배 시장",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T04:42:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000652"
+    },
+    {
+     "title": "광주대표도서관 참사 추모식서 헌화",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T04:41:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000657"
     }
    ]
   },
   {
    "keyword": "치매",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 5,
-   "recent20": 4,
+   "recent20": 3,
    "press": 5,
    "firstArticleAt": "2026-12-11T04:06:00.000Z",
    "exclusive": false,
@@ -108,200 +203,9 @@
    ]
   },
   {
-   "keyword": "한준호 사퇴 촉구 기자회견",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T03:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국힘 행안위원들 \"한준호 지명 철회하라…즉각 사퇴하고 수사부터 받아...",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-11T04:48:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906410"
-    },
-    {
-     "title": "野, 한준호 사퇴 총공세…\"국민 신뢰 파탄·정치사 비극\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T04:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009340340?sid=100"
-    },
-    {
-     "title": "한준호 후보자 사퇴 촉구 기자회견 연 국민의힘 행안위원들",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T04:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016493945?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김유정 1억 기부 소식",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T04:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "日여행 억까 당한 김유정, 1억 기부 왜 알리지 않았나‥비밀리에 선행 ...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-11T04:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196327"
-    },
-    {
-     "title": "김유정, 드라마가 맺어준 특별한 인연…독립운동 역사 보존·후손 위해...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-11T04:32:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851289"
-    },
-    {
-     "title": "김유정, 조용히 나눴다…뒤늦게 알려진 통 큰 기부 [투데이픽]",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-11T04:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330913"
-    }
-   ]
-  },
-  {
-   "keyword": "이스라엘 정권교체",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T03:33:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프, 아이젠코트 이스라엘 총리와 통화...\"백악관으로 초청\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T04:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445439?sid=104"
-    },
-    {
-     "title": "이스라엘 네타냐후 실각... 팔레스타인 \"협력 기대\"·이란 \"도살자의 최...",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-11T04:20:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733388"
-    },
-    {
-     "title": "[이슈] 이스라엘 아이젠코트 정부 공식 출범, 이란 정책 '핵 저지' 집중...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-11T03:55:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750530"
-    }
-   ]
-  },
-  {
-   "keyword": "자원봉사자의 기념 오찬",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T03:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "세계 자원봉사자의 해 기념 오찬 간담회 인사말하는 이 대통령",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T03:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014378126?sid=100"
-    },
-    {
-     "title": "이재명 대통령, 세계 자원봉사자의 해 기념 오찬 간담회",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T03:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014378132?sid=100"
-    },
-    {
-     "title": "세계 자원봉사자의 해 기념 오찬 국민의례",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T03:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016493888?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "노경필 대법원장 탄핵 입장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T03:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[뉴스1 PICK] '조희대 탄핵안 통과' 급거 귀국한 노경필 법원행정처장·...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T04:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009340329?sid=102"
-    },
-    {
-     "title": "조희대 대법원장 탄핵안 가결…민주당 vs 사법부 전면전 돌입",
-     "press": "ilyo.co.kr",
-     "publishedAt": "2026-12-11T04:34:00.000Z",
-     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=514042"
-    },
-    {
-     "title": "노경필 법원행정처장 \"대법원장 직무 정지, 사법 독립 토대 훼손\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-11T03:58:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456695"
-    }
-   ]
-  },
-  {
-   "keyword": "박지성, 메시와 테베스 은퇴 경기 출전",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T03:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘해버지’ 박지성, 메시와 함께 뛴다… 테베스 은퇴무대 ‘들썩’",
-     "press": "segye.com",
-     "publishedAt": "2026-12-11T04:06:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/022/0004182356"
-    },
-    {
-     "title": "박지성, 테베스 은퇴경기서 메시와 한 팀으로 경기 뛴다",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-11T04:04:00.000Z",
-     "link": "https://www.insight.co.kr/news/585783"
-    },
-    {
-     "title": "박지성, 메시와 뛴다...맨유 옛 동료 테베스 은퇴경기 초청",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T03:41:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/052/0002445406"
-    }
-   ]
-  },
-  {
    "keyword": "김다현",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 3,
@@ -332,39 +236,7 @@
    ]
   },
   {
-   "keyword": "삼권분립",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T04:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대법원장 탄핵에 교회언론회 “삼권분립 훼손 우려, 권력 절제해야”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-11T04:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890683?sid=103"
-    },
-    {
-     "title": "경기도의회 국힘 “조희대 대법원장 탄핵은 삼권분립 뿌리 뽑은 폭거”",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-11T04:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136193?sid=100"
-    },
-    {
-     "title": "대법원장 탄핵안 가결에 대학가서 성명 물결... \"삼권분립 깨졌다\"",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-11T04:10:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251498"
-    }
-   ]
-  },
-  {
-   "keyword": "고대 이집트 미라 전시",
+   "keyword": "고대 이집트 미라 신비",
    "sources": [
     "nate"
    ],
@@ -388,20 +260,94 @@
      "link": "https://n.news.naver.com/mnews/article/001/0016493929?sid=103"
     },
     {
-     "title": "고대 이집트 특별전 '미라, 봉인된 신비' 개막",
+     "title": "'고대 이집트 5천년 전 일상 속으로'",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-11T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016493932?sid=103"
+     "link": "https://n.news.naver.com/mnews/article/001/0016493933?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "세계 자원봉사자 기념 오찬",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-11T03:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령, 자원봉사자들에 90도 인사…\"헌신에 걸맞은 인정과 예우\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-11T05:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855268?sid=100"
+    },
+    {
+     "title": "세계 자원봉사자의 해 기념 오찬 간담회 인사말하는 이 대통령",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T03:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014378134?sid=100"
+    },
+    {
+     "title": "이재명 대통령, 세계 자원봉사자의 해 기념 오찬 간담회",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T03:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014378132?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1302,
-  "matched": 607,
-  "avgLeadMin": 513,
+  "flagged": 1307,
+  "matched": 614,
+  "avgLeadMin": 523,
   "recent": [
+   {
+    "keyword": "데이터 센터",
+    "hitKeyword": "로완 데이터센터 중단",
+    "hitAt": "2026-12-11T14:00:00+09:00",
+    "leadMin": 5875
+   },
+   {
+    "keyword": "이스라엘 UTJ 연정 합류",
+    "hitKeyword": "이스라엘 연정 출범",
+    "hitAt": "2026-12-11T14:00:00+09:00",
+    "leadMin": 2279
+   },
+   {
+    "keyword": "이스라엘",
+    "hitKeyword": "이스라엘 연정 출범",
+    "hitAt": "2026-12-11T14:00:00+09:00",
+    "leadMin": 776
+   },
+   {
+    "keyword": "이스라엘 정권교체",
+    "hitKeyword": "이스라엘 연정 출범",
+    "hitAt": "2026-12-11T14:00:00+09:00",
+    "leadMin": 423
+   },
+   {
+    "keyword": "지드래곤 논의 사실무근",
+    "hitKeyword": "지드래곤 결별설 부인",
+    "hitAt": "2026-12-11T14:00:00+09:00",
+    "leadMin": 272
+   },
+   {
+    "keyword": "지드래곤 계약 사실무근",
+    "hitKeyword": "지드래곤 결별설 부인",
+    "hitAt": "2026-12-11T14:00:00+09:00",
+    "leadMin": 252
+   },
+   {
+    "keyword": "에메리 감독, 빌라 2031년까지",
+    "hitKeyword": "에메리 빌라 재계약",
+    "hitAt": "2026-12-11T14:00:00+09:00",
+    "leadMin": 50
+   },
    {
     "keyword": "현대차",
     "hitKeyword": "현대차그룹 8.5조 지원",
@@ -419,48 +365,6 @@
     "hitKeyword": "현대차그룹 8.5조 지원",
     "hitAt": "2026-12-11T13:30:00+09:00",
     "leadMin": 20
-   },
-   {
-    "keyword": "사이드카",
-    "hitKeyword": "코스피 급락 사이드카",
-    "hitAt": "2026-12-11T13:00:00+09:00",
-    "leadMin": 50
-   },
-   {
-    "keyword": "UAE 유조선 피격",
-    "hitKeyword": "이지호 UAE 파병 자원",
-    "hitAt": "2026-12-11T12:30:00+09:00",
-    "leadMin": 8097
-   },
-   {
-    "keyword": "수능 성적표 배부",
-    "hitKeyword": "수능 성적표 배부",
-    "hitAt": "2026-12-11T12:30:00+09:00",
-    "leadMin": 81
-   },
-   {
-    "keyword": "14기 광수 백합 커플 탄생",
-    "hitKeyword": "나솔사계 국제 커플 탄생",
-    "hitAt": "2026-12-11T12:00:00+09:00",
-    "leadMin": 182
-   },
-   {
-    "keyword": "코스피 매도 사이드카 발동",
-    "hitKeyword": "코스피 5100선 추락",
-    "hitAt": "2026-12-11T12:00:00+09:00",
-    "leadMin": 10
-   },
-   {
-    "keyword": "게임",
-    "hitKeyword": "토스트 알바 게임 등장",
-    "hitAt": "2026-12-11T11:30:00+09:00",
-    "leadMin": 5705
-   },
-   {
-    "keyword": "공무원 고향사랑기금 횡령",
-    "hitKeyword": "대덕구 늦깎이 공무원",
-    "hitAt": "2026-12-11T11:00:00+09:00",
-    "leadMin": 1160
    }
   ]
  }
