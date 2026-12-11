@@ -15,3 +15,4 @@ export function normalizeMuseCode(value: unknown): string;
 export function validateMuseCode(value: unknown): string;
 export function normalizeMuseBoard(value: unknown): MuseBoard;
 export function orderMuseCodes(items: readonly MuseCode[], previousOrder?: readonly string[], random?: () => number): MuseCode[];
+export function reshuffleMuseCodes(items: readonly MuseCode[], random?: () => number): MuseCode[];

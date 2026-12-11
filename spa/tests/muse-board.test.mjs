@@ -10,6 +10,20 @@ const tick = () => new Promise(resolve => setTimeout(resolve, 0));
 
 function mountHook(token, replies = {}) {
   const browser = fakeBrowser(replies);
+  let now = 0, intervalId = 0;
+  const intervals = new Map();
+  const timerDelays = [];
+  window.setInterval = (callback, delay) => { const id = ++intervalId; intervals.set(id, { callback, delay, at: now + delay }); timerDelays.push(delay); return id; };
+  window.clearInterval = id => intervals.delete(id);
+  const advance = ms => {
+    const end = now + ms;
+    while (true) {
+      const next = [...intervals.values()].sort((a, b) => a.at - b.at)[0];
+      if (!next || next.at > end) break;
+      now = next.at; next.at += next.delay; next.callback();
+    }
+    now = end;
+  };
   if (token) browser.store.set(key, JSON.stringify(session(token)));
   const state = [], refs = [], effects = [];
   let cursor = 0, refCursor = 0, mounted = false;
@@ -23,7 +37,7 @@ function mountHook(token, replies = {}) {
   const render = () => { cursor = 0; refCursor = 0; return useMuseBoard(token); };
   render(); mounted = true;
   const cleanups = effects.map(effect => effect());
-  return { ...browser, render, unmount: () => cleanups.forEach(cleanup => cleanup?.()) };
+  return { ...browser, render, advance, timerDelays, activeTimers: () => intervals.size, unmount: () => cleanups.forEach(cleanup => cleanup?.()) };
 }
 
 test('manual use/undo persists through API and refresh; copy alone never sends use', async () => {
@@ -136,4 +150,50 @@ test('late older list cannot override newer list, and unmounted requests are ign
     pending[2]({ text: async () => JSON.stringify({ ok: true, items: [item('after')], usedCodes: [] }) }); await third;
     assert.equal(b.render().board.items[0].id, 'new');
   } finally { restoreBrowser(); }
+});
+
+test('60-second timer shuffles only other cards, preserves own/used objects and notice, then cleans up', async () => {
+  const b = mountHook('first', { 'muse-codes-list': { ok: true, items: [item('a'), item('b', 'XYZ987')], ownCode: { ...item('own', 'OWN123'), isMine: true }, usedCodes: [{ ...item('used', 'USE123'), usedAt: '2026-12-11T00:00:00Z' }] } });
+  try {
+    await tick();
+    b.render().shuffle();
+    const before = b.render();
+    assert.deepEqual(b.timerDelays, [60000]);
+    b.advance(59999);
+    assert.equal(b.render().board, before.board);
+    b.advance(1);
+    const after = b.render();
+    assert.notDeepEqual(after.board.items.map(card => card.id), before.board.items.map(card => card.id));
+    assert.equal(after.board.ownCode, before.board.ownCode);
+    assert.equal(after.board.usedCodes, before.board.usedCodes);
+    assert.equal(after.notice, before.notice);
+    assert.deepEqual(b.actions(), ['muse-codes-list'], 'the timer does not fetch or mutate server records');
+    b.unmount(); assert.equal(b.activeTimers(), 0);
+    b.advance(120000); assert.equal(b.render().board, after.board);
+  } finally { b.unmount(); restoreBrowser(); }
+});
+
+test('timer skips loading and pending writes, resumes after them, and ignores an account switch', async () => {
+  const payload = { ok: true, items: [item('a'), item('b', 'XYZ987')], ownCode: null, usedCodes: [] };
+  const b = mountHook('first', { 'muse-codes-list': payload });
+  try {
+    await tick();
+    let finish;
+    globalThis.fetch = () => new Promise(resolve => { finish = resolve; });
+    const before = b.render().board;
+    const reloading = b.render().reload(); b.advance(60000);
+    assert.equal(b.render().board, before, 'no moving cards while a refresh is pending');
+    finish({ text: async () => JSON.stringify(payload) }); await reloading;
+    const afterRefresh = b.render().board;
+    assert.deepEqual(afterRefresh.items.map(card => card.id), before.items.map(card => card.id), 'refresh retains prior order');
+    b.advance(60000); assert.notDeepEqual(b.render().board.items.map(card => card.id), afterRefresh.items.map(card => card.id));
+    const beforeWrite = b.render().board;
+    const writing = b.render().save('NEW123', 'active'); b.advance(60000);
+    assert.equal(b.render().board, beforeWrite, 'no moving cards during a write');
+    finish({ text: async () => JSON.stringify({ ok: false, code: 'BUSY', message: '다시 시도' }) }); await writing;
+    b.advance(60000); assert.notDeepEqual(b.render().board.items.map(card => card.id), beforeWrite.items.map(card => card.id));
+    const beforeSwitch = b.render().board;
+    b.store.set(key, JSON.stringify(session('second'))); b.advance(60000);
+    assert.equal(b.render().board, beforeSwitch, 'an old account timer cannot update current UI');
+  } finally { b.unmount(); restoreBrowser(); }
 });

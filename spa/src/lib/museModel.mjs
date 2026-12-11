@@ -49,3 +49,11 @@ export function orderMuseCodes(items, previousOrder = [], random = Math.random) 
   }, []);
   return [...retained, ...shuffled];
 }
+
+/** A requested reshuffle visibly changes two or more cards, preserving each card object. */
+export function reshuffleMuseCodes(items, random = Math.random) {
+  if (items.length < 2) return [...items];
+  const shuffled = orderMuseCodes(items, [], random);
+  return shuffled.every((item, index) => item.id === items[index].id)
+    ? [...shuffled.slice(1), shuffled[0]] : shuffled;
+}

@@ -27,12 +27,16 @@ export default function MuseBoardView(props: MuseBoardViewProps) {
         <div role="status" aria-live="polite" style={{ minHeight: 22, color: c.green, fontSize: 14 }}>{notice || (busy ? '변경 사항을 저장하고 있어요…' : '')}</div>
         <section aria-labelledby="muse-shared-title" style={{ display: 'grid', gap: 18 }}>
           <div style={{ ...s.row, justifyContent: 'space-between' }}>
-            <div style={{ display: 'grid', gap: 6 }}><h2 id="muse-shared-title" style={s.h2}>회원 추천코드 <span style={{ color: c.gold, fontSize: 19 }}>{ready ? board.items.length : ''}</span></h2><p style={s.muted}>무작위 순서로 보여드려요. 복사만 하면 사용 기록으로 이동하지 않아요.</p></div>
+            <div style={{ display: 'grid', gap: 6 }}><h2 id="muse-shared-title" style={s.h2}>회원 추천코드 <span style={{ color: c.gold, fontSize: 19 }}>{ready ? board.items.length + (board.ownCode ? 1 : 0) : ''}</span></h2><p style={s.muted}>내 코드는 첫 칸 고정, 다른 코드는 1분마다 자동으로 섞어요. 복사만 하면 사용 기록으로 이동하지 않아요.</p></div>
             <div style={s.row}><button type="button" disabled={unavailable} style={{ ...s.button, ...disabledStyle(unavailable) }} onClick={onReload}>새로고침</button><button type="button" disabled={unavailable || board.items.length < 2} style={{ ...s.button, ...disabledStyle(unavailable || board.items.length < 2) }} onClick={onShuffle}>순서 섞기</button></div>
           </div>
           {loading && <p role="status" style={s.muted}>추천코드를 불러오는 중…</p>}
-          {ready && board.items.length === 0 && !error && <div style={{ ...s.panel, textAlign: 'center', padding: '38px 20px', display: 'grid', gap: 8 }}><strong style={{ fontSize: 18 }}>{board.usedCodes.length || board.ownCode ? '새로 사용할 공유 코드가 없어요' : '아직 공유된 코드가 없어요'}</strong><p style={s.muted}>{board.usedCodes.length || board.ownCode ? '내 코드와 사용한 코드는 각각의 영역에서 확인할 수 있어요.' : '첫 추천코드를 등록하고 회원들과 함께 나눠보세요.'}</p></div>}
-          <div style={s.grid}>{board.items.map(item => <MuseCodeCard key={item.id} item={item} member={member} busy={busy} onCopy={onCopy} onUse={onUse} />)}</div>
+          {ready && board.items.length === 0 && !board.ownCode && !error && <div style={{ ...s.panel, textAlign: 'center', padding: '38px 20px', display: 'grid', gap: 8 }}><strong style={{ fontSize: 18 }}>{board.usedCodes.length ? '새로 사용할 공유 코드가 없어요' : '아직 공유된 코드가 없어요'}</strong><p style={s.muted}>{board.usedCodes.length ? '사용한 코드는 아래 내 사용 기록에서 확인할 수 있어요.' : '첫 추천코드를 등록하고 회원들과 함께 나눠보세요.'}</p></div>}
+          <div data-muse-grid="shared" style={s.grid}>
+            {board.ownCode && <MuseCodeCard key={board.ownCode.id} item={board.ownCode} member={member} busy={busy} onCopy={onCopy} onUse={onUse} />}
+            {board.items.map(item => <MuseCodeCard key={item.id} item={item} member={member} busy={busy} onCopy={onCopy} onUse={onUse} />)}
+          </div>
+          {ready && board.ownCode && board.items.length === 0 && !error && <p style={s.muted}>다른 회원의 코드가 등록되면 내 코드 옆에 표시돼요. 내 코드는 첫 칸에 고정됩니다.</p>}
         </section>
         {member && <section aria-labelledby="muse-used-title" style={{ display: 'grid', gap: 18, paddingTop: 28, borderTop: `1px solid ${c.line}` }}>
           <div style={{ display: 'grid', gap: 6 }}><h2 id="muse-used-title" style={{ ...s.h2, color: c.green }}>✓ 내가 사용한 코드 <span style={{ fontSize: 19 }}>{board.usedCodes.length}</span></h2><p style={s.muted}>나에게만 보이는 사용 기록이에요. 잘못 표시했다면 취소할 수 있어요.</p></div>

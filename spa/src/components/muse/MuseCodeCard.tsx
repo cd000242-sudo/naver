@@ -10,15 +10,15 @@ export default function MuseCodeCard({ item, member, used = false, busy, onCopy,
   const pending = busy === item.id;
   const unavailable = Boolean(busy);
   return (
-    <article aria-label={`${item.nickname}의 추천코드`} data-muse-code={item.id} style={{ ...s.panel, background: used ? c.greenSoft : c.white, borderColor: used ? '#b9dfc5' : c.line, display: 'grid', gap: 16, alignContent: 'start', minWidth: 0 }}>
+    <article aria-label={item.isMine ? '내 추천코드 · 첫 칸 고정' : `${item.nickname}의 추천코드`} data-muse-code={item.id} style={{ ...s.panel, background: used ? c.greenSoft : item.isMine ? c.goldSoft : c.white, borderColor: used ? '#b9dfc5' : item.isMine ? '#dfcf96' : c.line, display: 'grid', gap: 16, alignContent: 'start', minWidth: 0 }}>
       <div style={{ ...s.row, justifyContent: 'space-between', gap: 8 }}>
         <span style={{ fontSize: 14, color: c.muted, overflowWrap: 'anywhere' }}>{item.nickname}</span>
         <span style={{ fontSize: 12, fontWeight: 600, color: used ? c.green : c.gold, padding: '4px 9px', borderRadius: 99, background: used ? '#dff2e5' : c.goldSoft }}>
-          {used ? '✓ 내가 사용함' : '공유 중'}
+          {item.isMine ? '내 코드 · 고정' : used ? '✓ 내가 사용함' : '공유 중'}
         </span>
       </div>
       <MuseMaskedCode code={item.code} used={used} />
-      {item.isMine ? <p style={s.muted}>내 추천코드에서 공유 상태를 관리할 수 있어요.</p> : used ? (
+      {item.isMine ? <div style={{ display: 'grid', gap: 8 }}><p style={{ ...s.muted, fontWeight: 600, color: item.status === 'active' ? c.green : c.muted }}>{item.status === 'active' ? '다른 회원에게 공유 중' : '공유 일시중지 · 나에게만 표시'}</p><p style={s.muted}>내 코드는 복사하거나 사용할 수 없어요. 위에서 공유 상태를 관리해 주세요.</p></div> : used ? (
         <>
           <p style={s.muted}>직접 사용 완료로 표시한 코드입니다.{item.status !== 'active' ? ' · 공유 종료' : ''}</p>
           <button type="button" disabled={unavailable} style={{ ...s.button, justifySelf: 'start', ...disabledStyle(unavailable) }} onClick={() => onUse(item, false)}>{pending ? '저장 중…' : '표시 취소'}</button>

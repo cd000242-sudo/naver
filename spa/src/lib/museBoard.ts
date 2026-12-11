@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { loadCommunitySession } from './communitySession';
 import type { ApiResult } from './communityApi';
 import { museApi } from './museApi';
-import { normalizeMuseBoard, orderMuseCodes, type MuseBoard, type MuseCode } from './museModel.mjs';
+import { normalizeMuseBoard, orderMuseCodes, reshuffleMuseCodes, type MuseBoard, type MuseCode } from './museModel.mjs';
 
 const emptyBoard = (): MuseBoard => ({ items: [], ownCode: null, usedCodes: [] });
 
@@ -18,14 +18,17 @@ export function useMuseBoard(token: string) {
   const requestNumber = useRef(0);
   const order = useRef<string[]>([]);
   const operation = useRef(false);
+  const loadingRequest = useRef(true);
   const current = useCallback(() => alive.current && (loadCommunitySession()?.communityToken || '') === token, [token]);
 
   const reload = useCallback(async (): Promise<boolean> => {
     if (!current()) return false;
     const request = ++requestNumber.current;
+    loadingRequest.current = true;
     setLoading(true); setError('');
     const result = await museApi.list();
     if (!current() || request !== requestNumber.current) return false;
+    loadingRequest.current = false;
     setLoading(false);
     if (!result.ok) { setError(result.message); return false; }
     const next = normalizeMuseBoard(result);
@@ -55,7 +58,7 @@ export function useMuseBoard(token: string) {
       return current();
     } finally {
       operation.current = false;
-      if (current()) { setBusy(''); setLoading(false); }
+      if (current()) { loadingRequest.current = false; setBusy(''); setLoading(false); }
     }
   };
 
@@ -66,15 +69,21 @@ export function useMuseBoard(token: string) {
     void mutate('delete', () => museApi.remove(board.ownCode!.id), '내 추천코드를 삭제했어요.');
   };
   const markUsed = (item: MuseCode, used: boolean) => mutate(item.id, () => museApi.markUsed(item.id, used), used ? '내 사용 기록에 저장했어요. 다른 회원의 목록에는 계속 보입니다.' : '사용 완료 표시를 취소했어요.');
-  const shuffle = () => {
-    if (operation.current || !current()) return;
+  const rotate = useCallback((announce: boolean) => {
+    if (operation.current || loadingRequest.current || !current()) return;
     setBoard(previous => {
-      const items = orderMuseCodes(previous.items);
+      if (previous.items.length < 2) return previous;
+      const items = reshuffleMuseCodes(previous.items);
       order.current = items.map(item => item.id);
       return { ...previous, items };
     });
-    setNotice('추천코드 순서를 바꿨어요.');
-  };
+    if (announce) setNotice('추천코드 순서를 바꿨어요.');
+  }, [current]);
+  const shuffle = () => rotate(true);
+  useEffect(() => {
+    const timer = window.setInterval(() => rotate(false), 60000);
+    return () => window.clearInterval(timer);
+  }, [rotate]);
   const copy = async (code: string) => {
     if (!current()) return;
     if (board.ownCode?.code === code) { setError('내 추천코드는 복사할 수 없어요. 다른 회원의 코드를 이용해 주세요.'); return; }

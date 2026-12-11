@@ -121,3 +121,26 @@ test('failed registration preserves draft, confirmed registration clears it, and
   tree = render({ ownCode: null });
   assert.equal(nodes(tree, 'input')[0].props.value, '');
 });
+
+test('own code is the first grid card, counted with others, and never offers copy or use', () => {
+  const ownCode = code('own', { code: 'OW1234', isMine: true });
+  const html = show({ member: true, board: { items: [code('b'), code('a')], ownCode, usedCodes: [] } });
+  const grid = html.slice(html.indexOf('data-muse-grid="shared"'));
+  assert.deepEqual([...grid.matchAll(/data-muse-code="([^"]+)"/g)].map(match => match[1]), ['own', 'b', 'a']);
+  const ownCard = grid.slice(grid.indexOf('<article'), grid.indexOf('</article>'));
+  assert.match(ownCard, /내 코드 · 고정/);
+  assert.doesNotMatch(ownCard, /<button|코드 복사|사용 완료 표시/);
+  assert.match(html, /회원 추천코드 <span[^>]*>3<\/span>/);
+  assert.match(html, /내 코드는 첫 칸 고정/);
+  assert.match(html, /다른 코드는 1분마다 자동으로 섞/);
+});
+
+test('a paused own code remains first even with no other cards and accurately says sharing is paused', () => {
+  const html = show({ member: true, board: { items: [], ownCode: code('own', { isMine: true, status: 'paused' }), usedCodes: [] } });
+  const grid = html.slice(html.indexOf('data-muse-grid="shared"'));
+  assert.match(grid, /data-muse-code="own"/);
+  assert.match(grid, /공유 일시중지/);
+  assert.doesNotMatch(grid.slice(0, grid.indexOf('</article>')), /다른 회원에게 공유 중/);
+  assert.match(html, /회원 추천코드 <span[^>]*>1<\/span>/);
+  assert.match(html, /다른 회원의 코드가 등록되면 내 코드 옆에/);
+});

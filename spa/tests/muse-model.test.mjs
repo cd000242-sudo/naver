@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { normalizeMuseCode, validateMuseCode, normalizeMuseBoard, orderMuseCodes } from '../src/lib/museModel.mjs';
+import { normalizeMuseCode, validateMuseCode, normalizeMuseBoard, orderMuseCodes, reshuffleMuseCodes } from '../src/lib/museModel.mjs';
 
 const item = (id, extra = {}) => ({ id, code: id.toUpperCase().slice(0, 6).padEnd(6, '1'), nickname: '봄날', status: 'active', createdAt: '2026-12-11T00:00:00Z', updatedAt: '2026-12-11T00:00:00Z', isMine: false, ...extra });
 
@@ -55,4 +55,19 @@ test('random order is immutable, maintains the existing order after use/refresh,
   assert.deepEqual(orderMuseCodes([item('a'), item('c'), item('d')], shuffled.map(x => x.id), () => 0).map(x => x.id), [...shuffled.filter(x => x.id !== 'b').map(x => x.id), 'd']);
   assert.deepEqual(orderMuseCodes([], ['a']), []);
   assert.deepEqual(orderMuseCodes([item('a')], ['a', 'a']).map(x => x.id), ['a']);
+});
+
+test('reshuffling always changes a multi-card order without changing cards or the input array', () => {
+  const source = Object.freeze([Object.freeze(item('a')), Object.freeze(item('b')), Object.freeze(item('c'))]);
+  for (const random of [() => 0, () => 0.999]) {
+    const next = reshuffleMuseCodes(source, random);
+    assert.notDeepEqual(next.map(card => card.id), source.map(card => card.id));
+    assert.deepEqual([...next.map(card => card.id)].sort(), ['a', 'b', 'c']);
+    assert.ok(next.every(card => source.includes(card)));
+  }
+  const pair = source.slice(0, 2);
+  assert.deepEqual(reshuffleMuseCodes(pair, () => 0.999).map(card => card.id), ['b', 'a']);
+  assert.deepEqual(source.map(card => card.id), ['a', 'b', 'c']);
+  assert.deepEqual(reshuffleMuseCodes([]), []);
+  assert.deepEqual(reshuffleMuseCodes([source[0]]), [source[0]]);
 });
