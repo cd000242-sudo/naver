@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T19:40:28.417Z",
+ "builtAt": "2026-12-11T19:50:31.926Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T18:17:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-11T18:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -39,6 +39,39 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-11T18:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006424244?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "우크라 차량 폭발 사망",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T19:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "러, 우크라 버스 타격해 25명 사망...젤렌스키 \"야만적\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T19:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445705?sid=104"
+    },
+    {
+     "title": "우크라 '국가 영웅' 출신 장성, 키이우 차량 폭발로 사망",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T19:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935504?sid=104"
+    },
+    {
+     "title": "러, 푸틴 회견 직후 우크라 대공습‥버스 피격 25명 사망",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-11T19:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541658?sid=104"
     }
    ]
   },
@@ -71,39 +104,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-11T18:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014379178?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "우크라 차량 폭발 사망",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T18:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "우크라 '국가 영웅' 출신 장성, 키이우 차량 폭발로 사망",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T19:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935504?sid=104"
-    },
-    {
-     "title": "러, 푸틴 회견 직후 우크라 대공습‥버스 피격 25명 사망",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-11T19:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541658?sid=104"
-    },
-    {
-     "title": "우크라 자포리자서 러 버스 공격에 25명 사망…젤렌스키 \"미친 짓\"(종합...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T18:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341148?sid=104"
     }
    ]
   }
