@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T02:49:31.803Z",
+ "builtAt": "2026-12-11T02:59:34.748Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 52,
-   "recent20": 9,
-   "press": 46,
-   "firstArticleAt": "2026-12-11T01:20:00.000Z",
+   "articles90": 48,
+   "recent20": 3,
+   "press": 43,
+   "firstArticleAt": "2026-12-11T01:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "강금실 “한미정보협력 강화, 北비핵화 포기 못해”… 野는 ‘가족사업...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-11T02:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839384?sid=100"
+    },
+    {
+     "title": "강금실 \"정치적 중립 확고히…한미 정보협력 강화할 것\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T02:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935273?sid=100"
+    },
     {
      "title": "강금실 국가정보원장 후보자 \"헌법 수호 의지 분명히 하고 정치적 중립...",
      "press": "ngonews.kr",
      "publishedAt": "2026-12-11T02:40:00.000Z",
      "link": "https://www.ngonews.kr/news/articleView.html?idxno=245762"
-    },
-    {
-     "title": "강금실 “국정원, 권력 아닌 실력으로 인정받아야…정치적 중립 확고히...",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-11T02:38:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261211500112"
-    },
-    {
-     "title": "인사청문회 나온 강금실이 북한에 대해 “부인할 수 없다”며 꺼낸 말",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-11T02:38:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182384"
     }
    ]
   },
@@ -48,30 +48,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 42,
-   "recent20": 4,
-   "press": 36,
-   "firstArticleAt": "2026-12-11T01:20:00.000Z",
+   "articles90": 37,
+   "recent20": 5,
+   "press": 33,
+   "firstArticleAt": "2026-12-11T01:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "사상 초유 대법원장 탄핵심판...'중대 위법' 쟁점에 曺 대응은",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-11T02:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002395972?sid=100"
+     "title": "'조희대 탄핵심판' 헌재 재판관 간담회…오후 브리핑",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T02:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935276?sid=102"
     },
     {
-     "title": "헌정 사상 첫 대법원장 탄핵심판 돌입…헌재, 오후 3시 브리핑",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-11T02:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063772?sid=102"
+     "title": "조희대 탄핵심판 본격화…헌재, 사상 첫 대법원장 파면 여부 심리 착수",
+     "press": "news.ifm.kr",
+     "publishedAt": "2026-12-11T02:54:00.000Z",
+     "link": "https://news.ifm.kr/news/articleView.html?idxno=487023"
     },
     {
-     "title": "헌재, ‘曺 탄핵심판’ 재판관간담회 돌입…오후에 첫 브리핑 [세상&]",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-11T02:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002735783?sid=102"
+     "title": "헌법재판소, 재판관 간담회 소집…조희대 탄핵심판 사건 본격 논의",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-11T02:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488443?sid=102"
     }
    ]
   },
@@ -80,10 +80,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 32,
-   "recent20": 1,
-   "press": 32,
-   "firstArticleAt": "2026-12-11T01:22:00.000Z",
+   "articles90": 26,
+   "recent20": 0,
+   "press": 26,
+   "firstArticleAt": "2026-12-11T01:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -100,10 +100,10 @@
      "link": "https://n.news.naver.com/mnews/article/016/0002735759?sid=101"
     },
     {
-     "title": "12월 열흘 동안 수출 377억 달러...반도체 244% 급증하며 '역대 최대'",
-     "press": "mdtoday.co.kr",
+     "title": "반도체가 견인한 수출…12월 초순 377억달러 역대 ‘최대’",
+     "press": "kbmaeil.com",
      "publishedAt": "2026-12-11T02:22:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631001"
+     "link": "https://www.kbmaeil.com/article/20261211500107"
     }
    ]
   },
@@ -116,27 +116,27 @@
    "articles90": 25,
    "recent20": 4,
    "press": 23,
-   "firstArticleAt": "2026-12-11T01:24:00.000Z",
+   "firstArticleAt": "2026-12-11T01:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 증시 급락·AI 투자 불안에… 코스피 장중 4%대 추락, 5100선 위협",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-11T02:50:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733362"
+    },
+    {
+     "title": "AI자금난·고금리 폭풍… 코스피 개장 7분만에 매도 사이드카",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-11T02:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839372?sid=101"
+    },
     {
      "title": "코스피 4%대 급락...5거래일 만에 또 매도 사이드카",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-11T02:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002445389?sid=101"
-    },
-    {
-     "title": "코스피, 美 AI 자금난·추가 긴축 우려에 4.41% 급락...5100선 위협",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-12-11T02:44:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196167"
-    },
-    {
-     "title": "美 추가 긴축·AI 자금난 악재 겹쳐…매도 사이드카 코스피 급락",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-11T02:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548833?sid=101"
     }
    ]
   },
@@ -145,30 +145,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-12-11T01:20:00.000Z",
+   "articles90": 18,
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2026-12-11T01:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[인사] LG 3개 공익재단 이사장에 이명관 전 LG인화원장",
-     "press": "lkp.news",
-     "publishedAt": "2026-12-11T02:34:00.000Z",
-     "link": "http://www.lkp.news/news/articleView.html?idxno=87048"
-    },
-    {
-     "title": "LG 3곳 공익재단 이사장에 이명관 전 LG인화원장 선임",
-     "press": "megaeconomy.co.kr",
-     "publishedAt": "2026-12-11T02:32:00.000Z",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065580049912048"
+     "title": "LG공익재단이사장에 이명관",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-11T02:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839402?sid=101"
     },
     {
      "title": "LG 공익재단 3곳 신임 이사장에 이명관 전 LG인화원장 선임",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-11T02:26:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503313"
+     "press": "seoultimes.news",
+     "publishedAt": "2026-12-11T02:54:00.000Z",
+     "link": "https://www.seoultimes.news/news/article.html?no=2000103388"
+    },
+    {
+     "title": "LG, 3개 공익재단 신임 이사장에 이명관 전 LG인화원장 선임",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-11T02:52:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513287"
     }
    ]
   },
@@ -177,30 +177,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
+   "articles90": 22,
    "recent20": 6,
-   "press": 18,
-   "firstArticleAt": "2026-12-11T01:20:00.000Z",
+   "press": 16,
+   "firstArticleAt": "2026-12-11T01:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "수도권 의대 합격선 표준점수 9점 하락… “물수능에 재수 행렬”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-11T02:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839391?sid=102"
+    },
+    {
+     "title": "2027학년도 수능 표준점수 등급컷, 수능결과 원점수 수능성적표 배부…...",
+     "press": "christiantoday.co.kr",
+     "publishedAt": "2026-12-11T02:52:00.000Z",
+     "link": "https://www.christiantoday.co.kr/news/379245"
+    },
     {
      "title": "2027학년도 수능 성적표 배부.. 정시 경쟁 본격화",
      "press": "chmbc.co.kr",
      "publishedAt": "2026-12-11T02:46:00.000Z",
      "link": "https://chmbc.co.kr/article/14182136"
-    },
-    {
-     "title": "수능 성적표 배부.. 정시 진학지도 강화",
-     "press": "news.mbccb.co.kr",
-     "publishedAt": "2026-12-11T02:46:00.000Z",
-     "link": "http://news.mbccb.co.kr/home/sub.php?menukey=61&mod=view&RECEIVE_DATE=20261211&SEQUENCE=0111"
-    },
-    {
-     "title": "전남광주 통합 이후 첫 수능 만점 주인공은…광주 문성고 박준혁",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-11T02:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855217?sid=102"
     }
    ]
   },
@@ -210,13 +210,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 3,
-   "press": 11,
+   "articles90": 16,
+   "recent20": 2,
+   "press": 12,
    "firstArticleAt": "2026-12-11T01:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 하블리첵 체코 부총리 접견…'두코바니 원전' 이행 논의",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935271?sid=100"
+    },
     {
      "title": "李대통령, 하블리첵 체코 부총리 만나…\"안보·경제 협력 더 확대되길\"",
      "press": "news1.kr",
@@ -228,12 +234,6 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-11T02:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002445385?sid=100"
-    },
-    {
-     "title": "李 만난 체코 제1부총리 “두코바니 사업, 100년 만 기념비적인 협업”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-11T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006423961?sid=100"
     }
    ]
   },
@@ -243,7 +243,7 @@
     "daum"
    ],
    "articles90": 10,
-   "recent20": 4,
+   "recent20": 3,
    "press": 10,
    "firstArticleAt": "2026-12-11T01:32:00.000Z",
    "exclusive": false,
@@ -270,44 +270,12 @@
    ]
   },
   {
-   "keyword": "엔키화이트햇",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-11T01:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엔키화이트햇, 상장 첫날 228% 급등…공격형 보안 성장성 주목 [종목 NOW...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-11T01:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005617796?sid=101"
-    },
-    {
-     "title": "엔키화이트햇, 코스닥 입성… AI 보안·글로벌 시장 확대",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-11T01:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002251790?sid=105"
-    },
-    {
-     "title": "엔키화이트햇, 코스닥 성공 입성…\"AI 기반 보안 기술 혁신 가속화\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T01:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014377621?sid=105"
-    }
-   ]
-  },
-  {
    "keyword": "박지성",
    "sources": [
     "google"
    ],
    "articles90": 7,
-   "recent20": 3,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-11T01:36:00.000Z",
    "exclusive": false,
@@ -334,34 +302,66 @@
    ]
   },
   {
-   "keyword": "야구",
+   "keyword": "강유정 스쿨존 위반 사과",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 7,
-   "recent20": 2,
+   "articles90": 6,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-11T01:25:00.000Z",
+   "firstArticleAt": "2026-12-11T02:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "KBO, 야구 심판 5년마다 보수교육 의무화…게임 라이선스 사업 입찰도",
-     "press": "segye.com",
-     "publishedAt": "2026-12-11T02:40:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/022/0004182352"
+     "title": "“법규 위반 송구”…강유정, ‘스쿨존 상습 속도위반’ 지적에 사과",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-11T02:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488440?sid=103"
     },
     {
-     "title": "'야구심판 전문성 높인다' KBO, KBSA·명지전문대와 함께 2027년 첫 보수...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-11T02:31:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/108/0003494743"
+     "title": "강유정, 스쿨존 상습 위반·세금 체납 등 지적에 \"송구하다\" 사과",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-11T02:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454083?sid=100"
     },
     {
-     "title": "비 와도 운동하고 낡은 야구장 잔디도 교체…부산 기장 생활체육시설에...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-11T02:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839336?sid=102"
+     "title": "강유정, 스쿨존 위반 지적에 사과…\"모두 내가 운전한 건 아냐\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-11T02:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617830?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "천대엽 권한대행 체제",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T01:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헌정사상 첫 대법원장 탄핵소추…조희대 직무정지, 천대엽 권한대행 체...",
+     "press": "shindonga.donga.com",
+     "publishedAt": "2026-12-11T02:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/262/0000019917?sid=100"
+    },
+    {
+     "title": "대법원 직무대행 체제로…법원행정처장 \"비통\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T02:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935275?sid=102"
+    },
+    {
+     "title": "초유의 '대법원장 권한대행' 체제...행정처장 \"비통한 심정\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T02:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445386?sid=102"
     }
    ]
   },
@@ -371,10 +371,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T01:26:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-11T01:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -399,66 +399,99 @@
    ]
   },
   {
-   "keyword": "뮤즈 한국 출시",
+   "keyword": "야구",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 4,
-   "recent20": 0,
+   "articles90": 5,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-11T01:38:00.000Z",
+   "firstArticleAt": "2026-12-11T02:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "메타 ‘뮤즈’ 한국 상륙 다음날…앤트로픽 AI에이전트 ‘듀엣’ 출시",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-11T02:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836427?sid=105"
+     "title": "KBO, 야구 심판 5년마다 보수교육 의무화…게임 라이선스 사업 입찰도",
+     "press": "segye.com",
+     "publishedAt": "2026-12-11T02:40:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/022/0004182352"
     },
     {
-     "title": "한국 여행객 10명 중 6명 AI로 여행 계획…아고다, 메타 '뮤즈' 연동",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T01:42:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000370"
+     "title": "'야구심판 전문성 높인다' KBO, KBSA·명지전문대와 함께 2027년 첫 보수...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-11T02:31:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/108/0003494743"
     },
     {
-     "title": "[체험기] 메타 AI 비서 ‘뮤즈’ … ‘피클’처럼 전화 안 되지만 PC 연...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-11T01:38:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150100.html"
+     "title": "비 와도 운동하고 낡은 야구장 잔디도 교체…부산 기장 생활체육시설에...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-11T02:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839336?sid=102"
     }
    ]
   },
   {
-   "keyword": "한성숙 총리 국가시험 TF 발언",
+   "keyword": "폴란드",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 16,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T01:21:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-11T02:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한성숙 총리 \"시험 부정행위, 반사회적 범죄…공정성 확보에 속도\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T02:38:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000550"
+     "title": "폴란드관광청, 겨울 여행 필수코스 4대 크리스마스 마켓 !",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-11T02:52:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779211"
     },
     {
-     "title": "국가 시험 공정성 확보 TF 2차 회의, 발언하는 한성숙 총리",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T02:18:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000489"
+     "title": "동화 속 겨울 풍경이 눈앞에…연말연시 떠나기 좋은 폴란드 크리스마스...",
+     "press": "tournews21.com",
+     "publishedAt": "2026-12-11T02:36:00.000Z",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=150265"
     },
     {
-     "title": "국가 시험 공정성 확보 TF 2차 회의 참석하는 한성숙 총리",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T02:18:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000490"
+     "title": "폴란드 관광청, 연말연시 주요 도시 '크리스마스 마켓' 4곳 소개… 내년...",
+     "press": "discoverynews.kr",
+     "publishedAt": "2026-12-11T02:24:00.000Z",
+     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1109446"
+    }
+   ]
+  },
+  {
+   "keyword": "엔키화이트햇",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T01:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "엔키화이트햇, 상장 첫날 228% 급등…공격형 보안 성장성 주목 [종목 NOW...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-11T01:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617796?sid=101"
+    },
+    {
+     "title": "엔키화이트햇, 코스닥 입성… AI 보안·글로벌 시장 확대",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-11T01:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002251790?sid=105"
+    },
+    {
+     "title": "엔키화이트햇, 코스닥 성공 입성…\"AI 기반 보안 기술 혁신 가속화\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T01:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014377621?sid=105"
     }
    ]
   },
@@ -467,10 +500,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
+   "articles90": 3,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-11T01:24:00.000Z",
+   "firstArticleAt": "2026-12-11T01:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -495,42 +528,41 @@
    ]
   },
   {
-   "keyword": "폴란드",
+   "keyword": "한성숙 총리 국가시험 TF 발언",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T02:18:00.000Z",
+   "articles90": 15,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-11T01:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "동화 속 겨울 풍경이 눈앞에…연말연시 떠나기 좋은 폴란드 크리스마스...",
-     "press": "tournews21.com",
-     "publishedAt": "2026-12-11T02:36:00.000Z",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=150265"
+     "title": "한성숙 총리 \"시험 부정행위, 반사회적 범죄…공정성 확보에 속도\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T02:38:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000550"
     },
     {
-     "title": "폴란드 관광청, 연말연시 주요 도시 '크리스마스 마켓' 4곳 소개… 내년...",
-     "press": "discoverynews.kr",
-     "publishedAt": "2026-12-11T02:24:00.000Z",
-     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1109446"
-    },
-    {
-     "title": "[여행소식] 폴란드관광청, 대표 크리스마스 마켓 4곳 소개",
-     "press": "yna.co.kr",
+     "title": "국가 시험 공정성 확보 TF 2차 회의, 발언하는 한성숙 총리",
+     "press": "newspim.com",
      "publishedAt": "2026-12-11T02:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016493711?sid=103"
+     "link": "https://www.newspim.com/news/view/20261211000489"
+    },
+    {
+     "title": "국가 시험 공정성 확보 TF 2차 회의 참석하는 한성숙 총리",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T02:18:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000490"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1304,
+  "flagged": 1305,
   "matched": 616,
   "avgLeadMin": 502,
   "recent": [
