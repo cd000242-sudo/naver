@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T20:50:55.460Z",
+ "builtAt": "2026-12-11T21:01:00.683Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,81 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 29,
  "candidates": [
   {
-   "keyword": "우크라 도심 폭발로 사망",
+   "keyword": "바타",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T20:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "지예은♥바타, '94년생' 동갑내기 오늘(12일) 부부 탄생…사회 유재석·...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-11T21:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089243"
+    },
+    {
+     "title": "지예은♥바타, 공개 열애 8개월만에 결혼…\"깊은 믿음 바탕\" [N디데이]",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T20:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009341174"
+    },
+    {
+     "title": "\"BTS 진은 못와\" 지예은♥바타, 오늘(12일) 결혼식..유재석 사회·김종국...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-11T20:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003494889"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프-푸틴, 두 차례 휴전",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T20:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 \"푸틴, 연말 연초 두차례 휴전 동의\"...크렘린 \"푸틴 제안\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T20:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445719?sid=104"
+    },
+    {
+     "title": "트럼프 '휴전 동의' 발표한 날…키이우 도심서 장성 노린 차량 폭탄",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-11T20:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424250?sid=104"
+    },
+    {
+     "title": "트럼프 \"푸틴, 연말연시 두 차례 휴전 동의\"…포로 교환도",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T20:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935508?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "우크라 차량 폭발 4명 사망",
    "sources": [
     "nate"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-11T19:31:00.000Z",
+   "firstArticleAt": "2026-12-11T19:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -35,42 +99,10 @@
      "link": "https://www.kbmaeil.com/article/20261212500014"
     },
     {
-     "title": "우크라 '국가 영웅' 출신 장성, 키이우 차량 폭발로 사망",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T19:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935504?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "키이우 차량 폭발 사망",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T19:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프 '휴전 동의' 발표한 날…키이우 도심서 장성 노린 차량 폭탄",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-11T20:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424250?sid=104"
-    },
-    {
      "title": "러, 우크라 버스 타격해 25명 사망...젤렌스키 \"야만적\"",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-11T19:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002445705?sid=104"
-    },
-    {
-     "title": "우크라 '국가 영웅' 출신 장성, 키이우 차량 폭발로 사망",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T19:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935504?sid=104"
     }
    ]
   },
@@ -80,7 +112,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-11T20:07:00.000Z",
    "exclusive": false,
@@ -105,43 +137,11 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002445710?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "트럼프 푸틴 휴전 합의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T20:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T20:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445710?sid=104"
-    },
-    {
-     "title": "트럼프 \"푸틴, 연말연시 두 차례 휴전 동의\"…포로 교환도",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T20:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935508?sid=104"
-    },
-    {
-     "title": "트럼프 “푸틴, 연말연초 두차례 휴전 동의”",
-     "press": "koreatimes.com",
-     "publishedAt": "2026-12-11T20:02:00.000Z",
-     "link": "https://www.koreatimes.com/article/11635039?utm_source=naver"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1324,
+  "flagged": 1326,
   "matched": 589,
   "avgLeadMin": 510,
   "recent": [
