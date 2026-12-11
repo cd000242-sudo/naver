@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T18:40:05.304Z",
+ "builtAt": "2026-12-11T18:50:08.902Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 29,
  "candidates": [
   {
    "keyword": "트럼프 푸틴 휴전 합의",
@@ -16,12 +16,18 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-11T17:15:00.000Z",
+   "firstArticleAt": "2026-12-11T17:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"푸틴, 연말연초 두차례 휴전 동의\"…크렘린궁 \"푸틴 제안\"(종합...",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T18:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016495010?sid=104"
+    },
     {
      "title": "트럼프 \"푸틴, 연말연시 두 차례 휴전 동의\"",
      "press": "fnnews.com",
@@ -33,12 +39,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-11T18:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014379177?sid=104"
-    },
-    {
-     "title": "트럼프, 푸틴의 우크라전 연말·연초 휴전 제안에 동의",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T17:54:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261212000009"
     }
    ]
   }
