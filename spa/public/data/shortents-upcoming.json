@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T15:28:55.104Z",
+ "builtAt": "2026-12-11T15:38:59.417Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "류현진",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 6,
+   "articles90": 11,
+   "recent20": 2,
+   "press": 7,
    "firstArticleAt": "2026-12-11T14:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "‘비서진’ 배지현 “류현진, 싸워도 쿨해” [TV나우]",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-11T15:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000056142"
+    },
+    {
+     "title": "배지현, ♥류현진과 부부싸움 후 방문까지 '쾅'..\"진짜 열 받아\" [비서진...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-11T15:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003494883"
+    },
+    {
      "title": "'비서진' 류현진·배지현, 인천 30년 단골 삼겹살 맛집 회식",
      "press": "enter.etoday.co.kr",
      "publishedAt": "2026-12-11T15:10:00.000Z",
      "link": "https://enter.etoday.co.kr/news/view/306543"
-    },
-    {
-     "title": "류현진 \"재단 만든 이유? 박찬호 보고 배워...아이들 생기며 환아에 관...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-11T15:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411510"
-    },
-    {
-     "title": "김광규 \"류현진과 사우나 같이 해…혹등고래 올라오는 줄\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T14:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009341130"
     }
    ]
   },
@@ -47,10 +48,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T14:00:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-11T14:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -71,39 +72,6 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-11T14:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003165633?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "펀치 원숭이",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T14:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "오랑우탄 인형 꼭 안고 버티던 日 원숭이 ‘펀치’…16개월 만에 세상 ...",
-     "press": "radiokorea.com",
-     "publishedAt": "2026-12-11T14:26:00.000Z",
-     "link": "https://www.radiokorea.com/news/article.php?uid=512317"
-    },
-    {
-     "title": "애착 인형 끌고 다니던 동물원 아이돌…원숭이 ‘펀치’ 생후 16개월만...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T14:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776858?sid=104"
-    },
-    {
-     "title": "엄마 대신 인형 꼭 안고 다니던 아기 원숭이 펀치, 끝내 하늘나라로",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-11T14:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063786?sid=104"
     }
    ]
   },
@@ -142,10 +110,11 @@
   {
    "keyword": "조희대 대법원장 탄핵 논란",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-11T15:00:00.000Z",
    "exclusive": false,
@@ -204,34 +173,66 @@
    ]
   },
   {
-   "keyword": "굿파트너 2",
+   "keyword": "펀치 원숭이",
    "sources": [
-    "nate"
+    "google"
    ],
    "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-11T14:01:00.000Z",
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T14:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'굿파트너2' 지승현, 김소은 외도 용서하고 재결합 [종합]",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T15:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089208"
+     "title": "오랑우탄 인형 꼭 안고 버티던 日 원숭이 ‘펀치’…16개월 만에 세상 ...",
+     "press": "radiokorea.com",
+     "publishedAt": "2026-12-11T14:26:00.000Z",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512317"
     },
     {
-     "title": "‘굿파트너2’ 지승현, ‘불륜남’ 이어 ‘허수애비’ 등극…친딸 버리...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-11T14:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001154582"
+     "title": "애착 인형 끌고 다니던 동물원 아이돌…원숭이 ‘펀치’ 생후 16개월만...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-11T14:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005776858?sid=104"
     },
     {
-     "title": "'굿파트너2' 김소은, 지승현 찾아 무릎 꿇었다...\"한 번만 봐줘\"",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T14:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089197"
+     "title": "엄마 대신 인형 꼭 안고 다니던 아기 원숭이 펀치, 끝내 하늘나라로",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-11T14:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063786?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "펀치 사망",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T14:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "오랑우탄 인형 꼭 안고 버티던 日 원숭이 ‘펀치’…16개월 만에 세상 ...",
+     "press": "radiokorea.com",
+     "publishedAt": "2026-12-11T14:26:00.000Z",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512317"
+    },
+    {
+     "title": "애착 인형 끌고 다니던 동물원 아이돌…원숭이 ‘펀치’ 생후 16개월만...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-11T14:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005776858?sid=104"
+    },
+    {
+     "title": "엄마 대신 인형 꼭 안고 다니던 아기 원숭이 펀치, 끝내 하늘나라로",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-11T14:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063786?sid=104"
     }
    ]
   }
@@ -239,7 +240,7 @@
  "hitRate": {
   "days": 7,
   "flagged": 1321,
-  "matched": 597,
+  "matched": 596,
   "avgLeadMin": 513,
   "recent": [
    {
