@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T19:50:31.926Z",
+ "builtAt": "2026-12-11T20:00:35.778Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 29,
  "candidates": [
   {
    "keyword": "트럼프 푸틴 휴전 합의",
@@ -45,11 +45,10 @@
   {
    "keyword": "우크라 차량 폭발 사망",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-11T19:13:00.000Z",
    "exclusive": false,
@@ -81,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-11T18:34:00.000Z",
    "exclusive": false,
