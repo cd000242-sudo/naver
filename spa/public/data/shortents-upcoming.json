@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T22:11:30.432Z",
+ "builtAt": "2026-12-11T22:21:34.109Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,21 +8,59 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 27,
  "candidates": [
+  {
+   "keyword": "뉴욕증시 혼조 마감",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 22,
+   "recent20": 7,
+   "press": 20,
+   "firstArticleAt": "2026-12-11T21:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오늘의 글로벌마켓] 뉴욕증시, 기술주 반등 속 3대지수 혼조세",
+     "press": "opinionnews.co.kr",
+     "publishedAt": "2026-12-11T22:18:00.000Z",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148271"
+    },
+    {
+     "title": "뉴욕증시, 기술주 반발매수 유입 혼조마감…나스닥 1.1%↑",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-11T22:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142602?sid=104"
+    },
+    {
+     "title": "뉴욕증시, 기술주 반발 매수 속 혼조…나스닥 1.1%↑",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-11T22:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275948?sid=101"
+    }
+   ]
+  },
   {
    "keyword": "겨울",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 16,
-   "recent20": 6,
-   "press": 12,
+   "articles90": 17,
+   "recent20": 4,
+   "press": 13,
    "firstArticleAt": "2026-12-11T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "겨울 별미 생굴의 배신…초장·소주 곁들여도 소용없다?",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-11T22:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410000?sid=102"
+    },
     {
      "title": "[겨울엔 이거지] 붕어빵 한 봉지도 부담…겨울철 길거리 간식의 변신",
      "press": "dailian.co.kr",
@@ -34,12 +72,38 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-11T22:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003165651?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "바타",
+   "sources": [
+    "google"
+   ],
+   "articles90": 14,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-11T20:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "BTS 진, 지예은♥바타 결혼식 불참-기안84가 전한 이유",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-11T22:18:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96796"
     },
     {
-     "title": "올 겨울 호빵 안 팔린다는데…하루 주문 10배 몰린 ‘반전 신제품’",
-     "press": "segye.com",
-     "publishedAt": "2026-12-11T22:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182479?sid=101"
+     "title": "기안84가 원앙 한 쌍에 그린 지예은♥바타…“저희 집에 가져다 놓겠다...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-11T22:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001149906"
+    },
+    {
+     "title": "지예은·바타, 유재석 사회·김종국 축가-결혼 다짐 \"알콩달콩\"",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-11T22:16:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96795"
     }
    ]
   },
@@ -48,10 +112,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-11T20:47:00.000Z",
+   "articles90": 10,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-11T20:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,44 +140,12 @@
    ]
   },
   {
-   "keyword": "지예은 바타 결혼",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-11T20:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "지예은, 기안84에 전한 결혼 스토리...\"♥바타가 먼저 결혼하자고\" (나 ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T22:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089248"
-    },
-    {
-     "title": "지예은♥바타·유정→하정우♥차정원, 이번 주말 ★들 줄줄이 웨딩마치...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-11T22:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003494902"
-    },
-    {
-     "title": "BTS 진, 오늘(12일) '지예은♥바타' 결혼식 불참..기안84가 전한 '피치 못...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-11T21:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004474528"
-    }
-   ]
-  },
-  {
    "keyword": "2026년 12월 운세",
    "sources": [
     "nate"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-11T21:00:00.000Z",
    "exclusive": false,
@@ -145,7 +177,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-11T21:16:00.000Z",
    "exclusive": false,
@@ -177,7 +209,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-11T21:22:00.000Z",
    "exclusive": false,
@@ -209,12 +241,18 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-11T20:48:00.000Z",
+   "firstArticleAt": "2026-12-11T21:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "굿파트너2, 최고 시청률 16.4%",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-11T22:18:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612120023"
+    },
     {
      "title": "[스브스夜] '굿파트너2' 장나라, \"배신은 항상 재발한다\"···거듭된 지...",
      "press": "ent.sbs.co.kr",
@@ -226,51 +264,45 @@
      "press": "xportsnews.com",
      "publishedAt": "2026-12-11T21:50:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002089247"
-    },
-    {
-     "title": "'굿파트너2' 장나라, 불륜 커플 밀월여행 보냈다…\"훈련된 사람들\"",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-11T20:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788603"
     }
    ]
   },
   {
-   "keyword": "한준호 청문회 의원 사과",
+   "keyword": "류효영과 이태성 가족 반대",
    "sources": [
     "nate"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-11T21:00:00.000Z",
+   "firstArticleAt": "2026-12-11T21:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'용혜인 사태'의 98%…한준호 논란 얼마나 심각하길래 [신현보의 딥데이...",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-11T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005364949?sid=100"
+     "title": "신랑수업2, 류효영 가족 반대",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-11T22:18:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612120025"
     },
     {
-     "title": "[신동립 잡기노트]\"한준호를 잘 패네\"···주먹의 언어",
-     "press": "thereport.co.kr",
-     "publishedAt": "2026-12-11T21:10:00.000Z",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94288"
+     "title": "'싱글대디' 이태성, ♥류효영 가족 반대에도 직진..\"도망가지 않을래\" (...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-11T21:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652476"
     },
     {
-     "title": "한준호 ‘장관 적합도’ 17% 그쳐…범여권서도 “자진 사퇴하라”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-11T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571984?sid=100"
+     "title": "배우 커플 성사 직전에..류효영, ♥돌싱 이태성 가족 반대에 '눈물' [신...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-11T21:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003494897"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1335,
+  "flagged": 1336,
   "matched": 597,
   "avgLeadMin": 516,
   "recent": [
