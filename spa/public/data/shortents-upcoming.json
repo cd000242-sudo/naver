@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T08:06:06.871Z",
+ "builtAt": "2026-12-11T08:16:10.359Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,63 +15,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 60,
-   "recent20": 10,
-   "press": 56,
-   "firstArticleAt": "2026-12-11T06:37:00.000Z",
+   "articles90": 62,
+   "recent20": 16,
+   "press": 57,
+   "firstArticleAt": "2026-12-11T06:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘2026헌나1’ 조희대 탄핵심판 개시…주심 재판관 지정, 답변서 제출 요...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-11T08:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488505?sid=102"
+     "title": "헌재, 조희대 대법원장 탄핵심판 절차 돌입…14일 재판관 전원회의",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-11T08:14:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851304"
     },
     {
-     "title": "헌재, 조희대 탄핵 심판 주심 배당...14일 첫 재판관 회의",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T08:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445544?sid=102"
+     "title": "헌재 “탄핵심판, 신속 진행 방침”…조희대 탄핵심판 주심 비공개 지정",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-11T08:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836501?sid=102"
     },
     {
-     "title": "헌재 ‘조희대 탄핵’ 접수 하루 만에 주심 배당, 윤석열보다 하루 빨랐...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-12-11T08:00:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/262862"
+     "title": "헌재 \"조희대 탄핵 신속·공정 심리\"⋯'임기 내 선고'엔 말 아껴",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-11T08:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001083384?sid=100"
     }
    ]
   },
   {
    "keyword": "천대엽 대법원장 권한대행",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 65,
-   "recent20": 4,
-   "press": 56,
-   "firstArticleAt": "2026-12-11T06:37:00.000Z",
+   "articles90": 51,
+   "recent20": 3,
+   "press": 47,
+   "firstArticleAt": "2026-12-11T06:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'조희대 직무정지'로 권한대행 맡은 천대엽…\"참담한 심정\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-11T08:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144190?sid=102"
+    },
+    {
+     "title": "‘대법원장 대행’ 천대엽 “초유의 사태 참담…권한 범위·전원합의체...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-11T08:14:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=20261211170325368120ae620e86_1"
+    },
     {
      "title": "천대엽 권한대행 \"비통한 심정\"…헌재, 사건 배당 완료",
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-11T08:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001409901?sid=100"
-    },
-    {
-     "title": "천대엽 대법원장 권한대행 \"참담한 심정…권한범위, 논의 거쳐 결정\"",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-11T07:56:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322019"
-    },
-    {
-     "title": "조희대 직무정지…'제왕적 대법원장'에 갇힌 사법부",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-11T07:54:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323903&inflow=N"
     }
    ]
   },
@@ -80,13 +79,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 31,
-   "recent20": 7,
-   "press": 31,
-   "firstArticleAt": "2026-12-11T06:38:00.000Z",
+   "articles90": 26,
+   "recent20": 5,
+   "press": 26,
+   "firstArticleAt": "2026-12-11T06:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "카디프생명 품는 한투금융…변액보험 시너지 기대, 적자·판매망은 과제",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T08:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009340906?sid=101"
+    },
     {
      "title": "'숙원 해소' 한국투자금융지주, 카디프생명 인수 계약…생명보험업 진출",
      "press": "financialpost.co.kr",
@@ -98,12 +103,6 @@
      "press": "job-post.co.kr",
      "publishedAt": "2026-12-11T08:02:00.000Z",
      "link": "https://www.job-post.co.kr/news/articleView.html?idxno=244791"
-    },
-    {
-     "title": "한국투자금융지주, 카디프생명 인수 계약 체결",
-     "press": "finomy.com",
-     "publishedAt": "2026-12-11T07:58:00.000Z",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=269741"
     }
    ]
   },
@@ -112,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 7,
+   "articles90": 29,
+   "recent20": 4,
    "press": 25,
    "firstArticleAt": "2026-12-11T06:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "與, '구둣발 논란' 조 의장 野고발 검토에 맞고발 검토…\"의회민주주의...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T08:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014378889?sid=100"
+    },
     {
      "title": "한병도 “‘조정식 고발 검토’ 국힘, 적반하장…법적 대응할 것”",
      "press": "etoday.co.kr",
@@ -130,12 +135,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-11T08:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014378874?sid=100"
-    },
-    {
-     "title": "민주당, ‘의장실 앞 점거’ 국민의힘 맞고발 검토…“명백한 현행법 위...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-11T08:02:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612110145?mtm_campaign=naver"
     }
    ]
   },
@@ -144,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 7,
-   "press": 16,
+   "articles90": 18,
+   "recent20": 4,
+   "press": 17,
    "firstArticleAt": "2026-12-11T06:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[퇴근길이슈] 김유정 기부·김수현 장병 위해·혜리 시상식·지드래곤 이...",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-11T08:08:00.000Z",
+     "link": "http://www.joynews24.com/view/2036591"
+    },
     {
      "title": "수색대 ‘특급전사’ 출신 김수현 “‘北 지뢰 폭발’ 부상 장병들 위해...",
      "press": "sedaily.com",
@@ -162,44 +167,6 @@
      "press": "starnewskorea.com",
      "publishedAt": "2026-12-11T08:02:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003494798"
-    },
-    {
-     "title": "김유정 1억·김수현 3억·박진영 5100만원…국가에 헌신한 이들 기억한 ...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-11T08:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788573"
-    }
-   ]
-  },
-  {
-   "keyword": "수사",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 5,
-   "press": 11,
-   "firstArticleAt": "2026-12-11T07:27:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "국민의힘, 한준호 '이력·해명 논란' 겨냥…사퇴·수사 촉구",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-11T08:02:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231139"
-    },
-    {
-     "title": "김지용 중수청장, 주한 미대사관 차석 면담…국제수사공조 강화 논의",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T07:59:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000990"
-    },
-    {
-     "title": "성폭행 신고 뒤 숨진 알바생…'부실수사 의혹' 경찰관들 불송치",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-11T07:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525164?sid=102"
     }
    ]
   },
@@ -208,30 +175,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-11T06:44:00.000Z",
+   "articles90": 15,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-11T07:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'일상 속 인권을 책으로 읽다'…국제앰네스티, 2026 추천도서 19권 선정",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-11T07:54:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245770"
+     "title": "‘동자동사랑방’ 태평양공익인권상 수상…쪽방주민 주거권 보호",
+     "press": "tfmedia.co.kr",
+     "publishedAt": "2026-12-11T08:14:00.000Z",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209690"
     },
     {
-     "title": "이재준 수원시장, \"시민 누구나 일상에서 인권 누리게 할 것\"",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-12-11T07:50:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043865"
+     "title": "근로복지공단, 일하는 사람의 권리·존엄 지키는 인권경영 성과 인정",
+     "press": "cnbnews.com",
+     "publishedAt": "2026-12-11T08:14:00.000Z",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1027877"
     },
     {
-     "title": "전북교육청, 인권주간 운영…희망학교 74개교서 인권교육",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-11T07:42:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779545"
+     "title": "한국전력기술 등 경북혁신도시 3개 기관, 인권존중 한목소리··· 인권경...",
+     "press": "epj.co.kr",
+     "publishedAt": "2026-12-11T08:12:00.000Z",
+     "link": "http://www.epj.co.kr/news/articleView.html?idxno=40009"
     }
    ]
   },
@@ -240,13 +207,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 10,
    "recent20": 2,
-   "press": 9,
+   "press": 10,
    "firstArticleAt": "2026-12-11T06:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "\"잘하고 계셔요♥\" 청문회서 靑 대변인실과 문자 주고받은 한준호…논란...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-11T08:07:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750574"
+    },
     {
      "title": "曺 탄핵·한준호 인사 후폭풍 … 李지지율 35%로 최저",
      "press": "mk.co.kr",
@@ -258,12 +231,38 @@
      "press": "ilyo.co.kr",
      "publishedAt": "2026-12-11T07:48:00.000Z",
      "link": "https://ilyo.co.kr/?ac=article_view&entry_id=514054"
+    }
+   ]
+  },
+  {
+   "keyword": "수사",
+   "sources": [
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-11T07:39:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "김지용 중수청장, 美수사기관 대표단 첫 접견…\"국제공조 강화\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-11T08:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424161?sid=102"
     },
     {
-     "title": "‘범여’ 혁신당·진보당, 한준호 사퇴 요구…“정직성·신뢰성에 의문...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-11T07:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002735959?sid=100"
+     "title": "국민의힘, 한준호 '이력·해명 논란' 겨냥…사퇴·수사 촉구",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-11T08:02:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231139"
+    },
+    {
+     "title": "김지용 중수청장, 주한 미대사관 차석 면담…국제수사공조 강화 논의",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T07:59:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000990"
     }
    ]
   },
@@ -272,13 +271,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
    "firstArticleAt": "2026-12-11T06:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "고대안암·구로병원, 응급의료기관 평가 A등급 획득",
+     "press": "bosa.co.kr",
+     "publishedAt": "2026-12-11T08:08:00.000Z",
+     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018736"
+    },
     {
      "title": "고대구로병원, '2026년 응급의료기관 평가' A등급 획득",
      "press": "medipana.com",
@@ -290,12 +295,6 @@
      "press": "wowtv.co.kr",
      "publishedAt": "2026-12-11T07:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/215/0001275904?sid=102"
-    },
-    {
-     "title": "경남도, 평일 야간과 주말·공휴일에도 정신응급 안전망 가동",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T07:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016494603?sid=102"
     }
    ]
   },
@@ -305,13 +304,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 1,
-   "press": 8,
+   "press": 9,
    "firstArticleAt": "2026-12-11T07:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "네일 몸값 낮춰 계약..KIA, 외인 3명과 모두 재계약",
+     "press": "kjmbc.co.kr",
+     "publishedAt": "2026-12-11T08:05:00.000Z",
+     "link": "https://kjmbc.co.kr/NewsArticle/1549865"
+    },
     {
      "title": "연봉 삭감 수용한 네일의 헌신, KIA 외인 레전드로 남을까",
      "press": "ohmynews.com",
@@ -323,12 +328,6 @@
      "press": "sports.khan.co.kr",
      "publishedAt": "2026-12-11T07:41:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/144/0001154525"
-    },
-    {
-     "title": "KIA, 네일·올러·카스트로와 재계약…외국인 선수 모두 잔류",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-11T07:36:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/028/0002836486"
     }
    ]
   },
@@ -337,62 +336,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 2,
+   "articles90": 13,
+   "recent20": 5,
    "press": 7,
    "firstArticleAt": "2026-12-11T06:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] '이재명 재판 재개' 외치는 장동혁",
+     "title": "[포토] 국민의힘, 대법원장 탄핵 규탄 사법독립 수호 범국민대회",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-11T08:12:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368866"
+    },
+    {
+     "title": "[포토] 규탄 발언하는 장동혁 대표",
      "press": "newscj.com",
-     "publishedAt": "2026-12-11T08:04:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456795"
+     "publishedAt": "2026-12-11T08:08:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456814"
     },
     {
-     "title": "[포토] 발언하는 장동혁 대표",
+     "title": "[포토] '대법원장 탄핵 규탄' 발언하는 장동혁 대표",
      "press": "newscj.com",
-     "publishedAt": "2026-12-11T08:04:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456792"
-    },
-    {
-     "title": "국민의힘 “헌재, 속전속결로 각하·기각해야”…청와대 인근 규탄대회...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-11T07:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488501?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "제5회 한국은행-대한상공회의소 공동세미나",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 17,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T06:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "소회 밝히는 최태원 대한상공회의소 회장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T07:32:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000960"
-    },
-    {
-     "title": "공동세미나 자리한 신현송 총재-최태원 회장-김정관 장관",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T07:32:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000964"
-    },
-    {
-     "title": "한국은행-대한상공회의소 공동세미나 축사하는 김정관 장관",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T07:32:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000963"
+     "publishedAt": "2026-12-11T08:08:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456806"
     }
    ]
   },
@@ -428,13 +395,45 @@
      "link": "https://www.artinsight.co.kr/news/view.php?no=83702"
     }
    ]
+  },
+  {
+   "keyword": "제5회 한국은행-대한상공회의소 공동세미나",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T06:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "공동세미나 자리한 신현송 총재-최태원 회장-김정관 장관",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T07:32:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000964"
+    },
+    {
+     "title": "한국은행-대한상공회의소 공동세미나 축사하는 김정관 장관",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T07:32:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000963"
+    },
+    {
+     "title": "소회 밝히는 최태원 대한상공회의소 회장",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T07:32:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000960"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1313,
-  "matched": 610,
-  "avgLeadMin": 543,
+  "flagged": 1311,
+  "matched": 609,
+  "avgLeadMin": 544,
   "recent": [
    {
     "keyword": "안세영 월드투어 파이널스",
