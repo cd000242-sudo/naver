@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T05:10:28.686Z",
+ "builtAt": "2026-12-11T05:20:33.089Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 48,
-   "recent20": 9,
-   "press": 30,
-   "firstArticleAt": "2026-12-11T03:44:00.000Z",
+   "articles90": 49,
+   "recent20": 6,
+   "press": 33,
+   "firstArticleAt": "2026-12-11T03:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강유정 “불법 웹툰 근절, 초국가범죄 TF 협업 검토”…교통·세금엔 “...",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-11T05:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003496048?sid=105"
+     "title": "강유정, 과태료·세금 체납 지적에 \"제 불찰인 건 사실\"",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-11T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395983?sid=100"
     },
     {
-     "title": "배현진, 강유정 도로교통법 위반 '맹공'",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-11T05:04:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779350"
+     "title": "野 \"김어준 방송 통해 후원금 1억\" 지적에...강유정 \"떳떳한 십시일반\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-11T05:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454141?sid=100"
     },
     {
-     "title": "강유정 “‘100일의 거짓말’에 세계적 관심’…K콘텐츠 경쟁력 강화에...",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-11T05:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002251815?sid=103"
+     "title": "강유정 \"교통법규 위반 송구\"‥세금 체납엔 \"납부했지만 불찰\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-11T05:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541530?sid=100"
     }
    ]
   },
@@ -47,30 +47,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 43,
-   "recent20": 7,
-   "press": 30,
-   "firstArticleAt": "2026-12-11T03:42:00.000Z",
+   "articles90": 44,
+   "recent20": 4,
+   "press": 31,
+   "firstArticleAt": "2026-12-11T03:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 탄핵 뒤 누가 웃나…헌재 결론 늦어질수록 민주당에 유리?",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-11T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063773?sid=100"
+     "title": "조희대 탄핵에 대학가 시국선언 잇따라…\"삼권분립 무너졌다\"",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-11T05:18:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733395"
     },
     {
-     "title": "‘2026헌나1’ 헌정사 초유 대법원장 탄핵심판 개시…헌재, 오늘 오후 3...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-11T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836451?sid=102"
+     "title": "김민석 “조희대 위법 행위 엄중 책임 묻고 민주주의 토대 굳건히 할 것...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-11T05:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370434?sid=100"
     },
     {
-     "title": "“이재명 동문을 기억한다” “민주당은 국민에게 사과하라”…조희대...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-11T04:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571887?sid=102"
+     "title": "오세훈 \"헌법재판소, 대법원장 탄핵심판 청구 신속히 기각해야\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T05:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016494115?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이 대통령 자력방위",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 28,
+   "recent20": 10,
+   "press": 28,
+   "firstArticleAt": "2026-12-11T03:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령 \"외국군대 안도와준다는 걱정 전혀 안해도 돼\"",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-11T05:18:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240308"
+    },
+    {
+     "title": "李대통령 “韓 군사력 세계 5위…외국 군대가 안 도와주면 어쩌나 걱정...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-11T05:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735868?sid=100"
+    },
+    {
+     "title": "李 대통령, 美 전략자산 미전개 우려에…\"자력방위를 하고도 남는다\"",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-11T05:16:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322010"
+    }
+   ]
+  },
+  {
+   "keyword": "김수현, 3억 기부",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2026-12-11T04:16:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“잘했다”·“먼저 문의해 와” 김수현, 소속사도 몰랐다‥北 지뢰 부...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-11T05:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003815656"
+    },
+    {
+     "title": "김수현, 시상식 참석하더니 이번엔 미담… 지뢰 부상 장병 위해 3억 기부",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-11T05:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000970848"
+    },
+    {
+     "title": "김수현, 북한 지뢰 폭발 부상 장병에 3억-같은 수색대 출신",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-11T05:10:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96779"
     }
    ]
   },
@@ -81,11 +145,17 @@
    ],
    "articles90": 15,
    "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-11T03:43:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-11T04:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "광주대표도서관 참사 1주기…유족들 추모제서 \"책임자 사과해야\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T05:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016494116?sid=102"
+    },
     {
      "title": "[현장속으로] 유가족의 시계는 그날에 멈춤…광주대표도서관 참사 1주기",
      "press": "namdonews.com",
@@ -97,44 +167,38 @@
      "press": "hani.co.kr",
      "publishedAt": "2026-12-11T04:52:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002836449?sid=102"
-    },
-    {
-     "title": "광주대표도서관 추모식 참석한 민형배 시장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T04:42:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000652"
     }
    ]
   },
   {
-   "keyword": "김수현, 3억 기부",
+   "keyword": "치매",
    "sources": [
-    "nate"
+    "google"
    ],
    "articles90": 7,
-   "recent20": 3,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-11T03:43:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-11T04:06:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[공식] 김수현, 北 지뢰 부상 장병에 3억 기부…소속사 몰래 한 선행",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-11T05:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001154497"
+     "title": "'하루 4.5분'에 치매 위험 50% 뚝… 연구로 밝혀진 비밀",
+     "press": "news.hidoc.co.kr",
+     "publishedAt": "2026-12-11T05:14:00.000Z",
+     "link": "https://news.hidoc.co.kr/news/articleView.html?idxno=71314"
     },
     {
-     "title": "김수현, 지뢰 폭발 부상 장병에 3억 기부",
-     "press": "bntnews.co.kr",
+     "title": "김조한, 치매 앓다 떠난 父 생각에 울컥...\"아들은 잊어도 가수로는 기...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-11T05:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411443"
+    },
+    {
+     "title": "치매 예방 영양제·음식은? 초기증상부터 기억력 관리까지 알아두세요",
+     "press": "christiantoday.co.kr",
      "publishedAt": "2026-12-11T04:58:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612110208"
-    },
-    {
-     "title": "김수현, 지뢰 폭발 부상 장병 위해 3억원 기부…”개인적으로 진행” [...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-11T04:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003546354"
+     "link": "https://www.christiantoday.co.kr/news/379250"
     }
    ]
   },
@@ -143,13 +207,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 14,
+   "articles90": 15,
    "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-11T04:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "광주대표도서관 참사 1주기…유족들 추모제서 \"책임자 사과해야\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T05:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016494116?sid=102"
+    },
     {
      "title": "광주대표도서관 붕괴 1주기…유족들 “왜 죽어야 했는지 답을 달라”",
      "press": "hani.co.kr",
@@ -161,44 +231,6 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-11T04:42:00.000Z",
      "link": "https://www.newspim.com/news/view/20261211000652"
-    },
-    {
-     "title": "광주대표도서관 참사 추모식서 헌화",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T04:41:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000657"
-    }
-   ]
-  },
-  {
-   "keyword": "치매",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T04:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "치매 예방 영양제·음식은? 초기증상부터 기억력 관리까지 알아두세요",
-     "press": "christiantoday.co.kr",
-     "publishedAt": "2026-12-11T04:58:00.000Z",
-     "link": "https://www.christiantoday.co.kr/news/379250"
-    },
-    {
-     "title": "교촌 ‘바르고 봉사단’, 노인복지관에 치매 예방 키트·치킨 전달",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-11T04:56:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612110120"
-    },
-    {
-     "title": "교촌에프앤비, 임직원 참여 봉사활동…치매 예방 키트 100개 제작",
-     "press": "newspost.kr",
-     "publishedAt": "2026-12-11T04:52:00.000Z",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=228381"
     }
    ]
   },
@@ -208,62 +240,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
    "firstArticleAt": "2026-12-11T04:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "김다현, 2027학년도 대학 진학 포기 \"1년이란 덤의 시간…나만의 세상 만...",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-11T05:16:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62090"
+    },
+    {
+     "title": "김다현, 10년 만에 저승 변호사로…려욱·재윤과 '신과 함께' 무대 선다",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-11T05:12:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631070"
+    },
+    {
      "title": "김다현, 대학 진학 않기로",
      "press": "topstarnews.net",
      "publishedAt": "2026-12-11T04:34:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298758"
-    },
-    {
-     "title": "김다현, 2027학년도 대학 미진학 결정",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-12-11T04:24:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5068960"
-    },
-    {
-     "title": "김다현, '심수봉 저격 논란' 딛고 마이웨이 간다..\"대학 진학하지 않기...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-11T04:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652255"
-    }
-   ]
-  },
-  {
-   "keyword": "고대 이집트 미라 신비",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-11T03:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "4600년 전 이집트 삶 한눈에…예술의 전당 특별전",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-11T04:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370424?sid=115"
-    },
-    {
-     "title": "고대 이집트 특별전 '미라, 봉인된 신비'를 찾아서",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016493929?sid=103"
-    },
-    {
-     "title": "'고대 이집트 5천년 전 일상 속으로'",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016493933?sid=103"
     }
    ]
   },
@@ -289,7 +289,7 @@
      "title": "세계 자원봉사자의 해 기념 오찬 간담회 인사말하는 이 대통령",
      "press": "newsis.com",
      "publishedAt": "2026-12-11T03:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014378134?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/003/0014378126?sid=100"
     },
     {
      "title": "이재명 대통령, 세계 자원봉사자의 해 기념 오찬 간담회",
@@ -298,13 +298,45 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014378132?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "고대 이집트 미라 신비",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-11T03:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "4600년 전 이집트 삶 한눈에…예술의 전당 특별전",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-11T04:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370424?sid=115"
+    },
+    {
+     "title": "고대 이집트 특별전 '미라, 봉인된 신비'를 찾아서",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T03:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016493929?sid=103"
+    },
+    {
+     "title": "고대 이집트 특별전 '미라, 봉인된 신비' 개막",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T03:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016493932?sid=103"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1307,
-  "matched": 614,
-  "avgLeadMin": 523,
+  "matched": 613,
+  "avgLeadMin": 524,
   "recent": [
    {
     "keyword": "데이터 센터",
