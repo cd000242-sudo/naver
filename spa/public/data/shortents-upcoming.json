@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T09:06:29.565Z",
+ "builtAt": "2026-12-11T09:16:32.921Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "박상수 박상우 상무 승진",
    "sources": [
-    "nate"
+    "nate",
+    "daum"
    ],
-   "articles90": 59,
+   "articles90": 47,
    "recent20": 4,
-   "press": 59,
-   "firstArticleAt": "2026-12-11T07:37:00.000Z",
+   "press": 47,
+   "firstArticleAt": "2026-12-11T07:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘두산그룹 5세’ 박상수·박상우 상무 승진",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-11T09:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692011?sid=101"
+    },
+    {
+     "title": "두산 오너가 5세 신사업 전면에⋯장남 박상수•박상우, 상무 승진",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-11T09:08:00.000Z",
+     "link": "https://www.viva100.com/article/20261211500717"
+    },
     {
      "title": "두산그룹, 오너가 5세 박상수·박상우 나란히 상무 승진",
      "press": "sidae.com",
      "publishedAt": "2026-12-11T09:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/417/0001167662?sid=101"
-    },
-    {
-     "title": "'94년생' 두산 오너가 5세 박상수·박상우 상무 승진",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-11T08:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001083394?sid=101"
-    },
-    {
-     "title": "두산 오너가 5세 박상수·박상우 나란히 상무 승진",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-11T08:56:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126686"
     }
    ]
   },
@@ -47,30 +48,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 34,
-   "recent20": 5,
-   "press": 34,
-   "firstArticleAt": "2026-12-11T07:38:00.000Z",
+   "articles90": 31,
+   "recent20": 6,
+   "press": 31,
+   "firstArticleAt": "2026-12-11T07:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "CU 고객센터 해킹…이름·전화번호 등 개인정보 500여건 유출",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-11T09:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002735984?sid=101"
+     "title": "롯데온 이어 CU까지…유통가 잇단 개인정보 유출에 ‘보안 비상’",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-11T09:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/117/0004132583?sid=103"
     },
     {
-     "title": "CU 고객센터 서버 뚫렸다…BGF리테일, 이름·연락처 등 개인정보 497건 해...",
-     "press": "newsquest.co.kr",
-     "publishedAt": "2026-12-11T09:02:00.000Z",
-     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306997"
+     "title": "생크림빵 식중독균 검출 이어 고객정보 497건 유출... CU 잇단 사고",
+     "press": "ttlnews.com",
+     "publishedAt": "2026-12-11T09:08:00.000Z",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171853"
     },
     {
-     "title": "편의점 CU도 개인정보 유출...고객센터 이용 고객 성명·연락처 등 497건",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-11T09:00:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322028"
+     "title": "CU 고객센터서 개인정보 497건 유출…이름·연락처 등 포함",
+     "press": "digitalchosun.dizzo.com",
+     "publishedAt": "2026-12-11T09:06:00.000Z",
+     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/11/2026121180162.html"
     }
    ]
   },
@@ -79,30 +80,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 36,
+   "articles90": 32,
    "recent20": 6,
-   "press": 32,
-   "firstArticleAt": "2026-12-11T07:37:00.000Z",
+   "press": 29,
+   "firstArticleAt": "2026-12-11T07:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌재, 조희대 대법원장 탄핵심판 착수…관건은 ‘정년’",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-11T09:04:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74320"
+     "title": "헌재, 조희대 탄핵심판 주심 배당 완료…14일 전담팀 논의",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-11T09:14:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888991"
     },
     {
-     "title": "최초의 '대법원장 탄핵 심판'이 시작된다 [영상]",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-11T09:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970924?sid=102"
+     "title": "헌법재판소, 조희대 탄핵심판 주심 배당…법조계 '뒤숭숭'",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-11T09:08:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612111803481546923c501012_1"
     },
     {
-     "title": "헌재, 조희대 탄핵심판 주심 배당 완료…\"신속히 심리\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-11T09:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525174?sid=102"
+     "title": "대법원장 탄핵심판에 헌재 게시판 '후끈'",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-11T09:06:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108807"
+    }
+   ]
+  },
+  {
+   "keyword": "왕즈이",
+   "sources": [
+    "google"
+   ],
+   "articles90": 17,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-11T08:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'승률 97.3%로 시즌 마감' 안세영, 왕즈이에 덜미…배드민턴 BWF 파이널스...",
+     "press": "maniareport.com",
+     "publishedAt": "2026-12-11T09:12:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/425/0000216036"
+    },
+    {
+     "title": "안세영도 사람이었다, 中 왕즈이에 0-2 완패…결국 눈물 보였다→눈 앞...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-11T09:11:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/117/0004132580"
+    },
+    {
+     "title": "또 왕즈이에 불의의 일격…안세영, 파이널스 조별리그 탈락",
+     "press": "donga.com",
+     "publishedAt": "2026-12-11T09:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769185?sid=102"
     }
    ]
   },
@@ -111,13 +144,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-11T07:38:00.000Z",
+   "articles90": 14,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-11T07:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "강금실 \"국정원장 되면 방미부터 추진\"… '안보관·전문성' 도마에",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-11T09:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000970926?sid=100"
+    },
     {
      "title": "강금실 “北 핵무기, 방어용으로만 봐선 안 돼”",
      "press": "sedaily.com",
@@ -129,44 +168,6 @@
      "press": "hankyung.com",
      "publishedAt": "2026-12-11T08:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005364849?sid=100"
-    },
-    {
-     "title": "여야, 강금실 청문회서 '안보관' 공방…康 \"방미 최우선 추진\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-11T08:46:00.000Z",
-     "link": "https://www.ajunews.com/view/20261211171657499"
-    }
-   ]
-  },
-  {
-   "keyword": "천대엽 대법원장 권한대행의 참담한 심정",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
-   "recent20": 0,
-   "press": 14,
-   "firstArticleAt": "2026-12-11T07:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "천대엽 \"탄핵소추, 참담\"...법관대표회의 소집 요구도",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T08:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445566?sid=102"
-    },
-    {
-     "title": "대법원장 탄핵에 긴급 대법관회의 소집…천대엽 \"참담한 심정\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-11T08:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656871?sid=102"
-    },
-    {
-     "title": "천대엽 대법원장 권한대행 \"탄핵소추 참담...공백 최소화\"",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-11T08:38:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107185"
     }
    ]
   },
@@ -175,13 +176,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 12,
+   "articles90": 13,
+   "recent20": 1,
+   "press": 13,
    "firstArticleAt": "2026-12-11T08:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "정부, AI발 암호 위협 대응…국가 양자보안 전략 재점검",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-11T09:12:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635572"
+    },
     {
      "title": "“AI가 암호체계 근간 흔든다”…정부, 양자보안 전략 점검 나서",
      "press": "mk.co.kr",
@@ -193,12 +200,38 @@
      "press": "kmib.co.kr",
      "publishedAt": "2026-12-11T08:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/005/0001890728?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "천대엽 대법원장 권한대행의 참담한 심정",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-11T07:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[조희대 탄핵] \"침통·대형재난\" 판심 '부글부글'… 천대엽 \"참담한 심정...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-11T09:11:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750584"
     },
     {
-     "title": "\"금융·공공·핵심기반시설 PQC 전환 가속화\"... AI전략위, 양자보안 전...",
-     "press": "boannews.com",
-     "publishedAt": "2026-12-11T08:26:00.000Z",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=147953"
+     "title": "전국법관대표회의, 21일 임시회의 소집...대법원장 탄핵에 일선 판사들...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-11T09:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618020?sid=102"
+    },
+    {
+     "title": "천대엽 \"탄핵소추, 참담\"...법관대표회의 소집 요구도",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T08:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445566?sid=102"
     }
    ]
   },
@@ -207,13 +240,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 10,
-   "recent20": 5,
-   "press": 8,
+   "articles90": 11,
+   "recent20": 2,
+   "press": 9,
    "firstArticleAt": "2026-12-11T08:10:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "이재정 전 통일부장관, 대한적십자사 신임 회장으로 선출",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-11T09:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000970927?sid=102"
+    },
     {
      "title": "통일장관 출신 이재정, 적십자 수장으로…남북 민간교류 메시지 주목(종...",
      "press": "news1.kr",
@@ -225,12 +264,39 @@
      "press": "docdocdoc.co.kr",
      "publishedAt": "2026-12-11T08:52:00.000Z",
      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045414"
+    }
+   ]
+  },
+  {
+   "keyword": "대한민국",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 5,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T08:50:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[신년특별인터뷰] 신상진 성남시장, '대한민국 기준, 성남' 주창...\"그 해...",
+     "press": "ilyoseoul.co.kr",
+     "publishedAt": "2026-12-11T09:14:00.000Z",
+     "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526379"
     },
     {
-     "title": "대한적십자사 제32대 회장에 이재정 전 통일부 장관 선출",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T08:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776828?sid=102"
+     "title": "산업현장 AI 전환 해법 제시…STEPI, ‘대한민국 기술혁신AX대상’ 수상",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-11T09:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735990?sid=105"
+    },
+    {
+     "title": "\"대한민국의 NEXT 반도체는?\"…2045 전략 발표 앞두고 사회적 리더 대담",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-11T09:10:00.000Z",
+     "link": "https://www.ajunews.com/view/20261211172258509"
     }
    ]
   },
@@ -239,10 +305,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T07:44:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-11T07:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,49 +333,23 @@
    ]
   },
   {
-   "keyword": "시진핑 G20 방미",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T07:43:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "시진핑 13∼16일 방미…G20 계기 올해 네 번째 미중 정상회담",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T08:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935417?sid=104"
-    },
-    {
-     "title": "[마이애미 G20 D-3] 시진핑, 13∼16일 방미…트럼프와 4번째 회담",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T08:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014378947?sid=104"
-    },
-    {
-     "title": "시진핑, 13~16일 방미, 마이애미 G20서 올해 네번째 정상회담",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T08:22:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211001012"
-    }
-   ]
-  },
-  {
    "keyword": "제레미 비슬리",
    "sources": [
     "google"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-11T07:42:00.000Z",
+   "firstArticleAt": "2026-12-11T07:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "롯데, 외인 원투펀치 지켰다...로드리게스-비슬리와 재계약",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-11T09:15:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/410/0001149881"
+    },
     {
      "title": "롯데, 로드리게스·비슬리와 재계약… 외인 구성 완료",
      "press": "bntnews.co.kr",
@@ -321,54 +361,47 @@
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-11T08:05:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/081/0003708239"
-    },
-    {
-     "title": "[오피셜]데이터에 투자한 건 이해한다…하지만 ERA 4.96 비슬리, 4점대 ...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-11T08:05:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/445/0000497951"
     }
    ]
   },
   {
-   "keyword": "대한민국",
+   "keyword": "시진핑 G20 방미",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T08:41:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T08:22:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "[칼럼] 몽테스키외의 '법의 정신'은 왜 대한민국에서 길을 잃었나",
-     "press": "abcn.kr",
-     "publishedAt": "2026-12-11T08:50:00.000Z",
-     "link": "https://www.abcn.kr/news/articleView.html?idxno=95580"
+     "title": "시진핑, 13∼16일 방미...G20 계기 트럼프와 회담",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T09:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445590?sid=104"
     },
     {
-     "title": "[시포TV] 박형수 \"대법원장 탄핵은 대한민국 헌정 질서에 대한 탄핵\"",
-     "press": "sisafocus.co.kr",
+     "title": "시진핑 13∼16일 방미…G20 계기 올해 네 번째 미중 정상회담",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T08:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935417?sid=104"
+    },
+    {
+     "title": "[마이애미 G20 D-3] 시진핑, 13∼16일 방미…트럼프와 4번째 회담",
+     "press": "newsis.com",
      "publishedAt": "2026-12-11T08:42:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368867"
-    },
-    {
-     "title": "갤럭시코퍼레이션 최용호 대표, ‘대한민국 AI 리더’ TOP5…피지컬 AI 사...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-11T08:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/241/0003546411?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/003/0014378947?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1316,
-  "matched": 611,
-  "avgLeadMin": 543,
+  "flagged": 1314,
+  "matched": 608,
+  "avgLeadMin": 541,
   "recent": [
    {
     "keyword": "김수현, 지뢰 폭발 장병에 3억 기부",
