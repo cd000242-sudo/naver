@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T06:41:25.453Z",
+ "builtAt": "2026-12-11T06:51:29.726Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,34 @@
  "measured": 28,
  "candidates": [
   {
-   "keyword": "DL이앤씨 대표 심야소집 사과",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 73,
-   "recent20": 11,
-   "press": 70,
-   "firstArticleAt": "2026-12-11T05:12:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박상신 DL이앤씨 대표, DL그룹 회장 '심야소집' 논란 사과",
-     "press": "whitepaper.co.kr",
-     "publishedAt": "2026-12-11T06:38:00.000Z",
-     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269688"
-    },
-    {
-     "title": "\"사표 받아놨어?\"…DL이앤씨 노조, 그룹 갑질 추가 폭로",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-11T06:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548900?sid=101"
-    },
-    {
-     "title": "이해욱 DL그룹 회장 갑질 의혹에 DL이앤씨 대표 재발 방지 약속",
-     "press": "beyondpost.co.kr",
-     "publishedAt": "2026-12-11T06:36:00.000Z",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=202612111527037349205868f676_30"
-    }
-   ]
-  },
-  {
-   "keyword": "박상신 심야 소집 사과",
+   "keyword": "카디프생명 인수",
    "sources": [
     "daum"
    ],
-   "articles90": 68,
+   "articles90": 79,
    "recent20": 9,
-   "press": 68,
-   "firstArticleAt": "2026-12-11T05:12:00.000Z",
-   "exclusive": true,
+   "press": 77,
+   "firstArticleAt": "2026-12-11T05:22:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "박상신 DL이앤씨 대표, DL그룹 회장 '심야소집' 논란 사과",
-     "press": "whitepaper.co.kr",
-     "publishedAt": "2026-12-11T06:38:00.000Z",
-     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269688"
+     "title": "한국투자금융지주, 카디프생명 지분 100% 인수 계약 체결",
+     "press": "cnbizm.com",
+     "publishedAt": "2026-12-11T06:46:00.000Z",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=324650"
     },
     {
-     "title": "DL이앤씨 대표, 심야소집 논란 사과…\"무거운 책임 통감\"",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-11T06:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275890?sid=101"
+     "title": "한투 카디프생명 인수와 예탁원 해킹 등 이시각 주요뉴스",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-11T06:46:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449210"
     },
     {
-     "title": "DL이앤씨 대표, '직원 심야 소집' 공식 사과…\"무거운 책임 통감\"",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-11T06:32:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368852"
+     "title": "한국투자금융지주, 생명보험업 진출…카디프생명 인수 계약",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-11T06:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219433?sid=101"
     }
    ]
   },
@@ -79,30 +47,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 83,
-   "recent20": 22,
+   "articles90": 82,
+   "recent20": 20,
    "press": 60,
-   "firstArticleAt": "2026-12-11T05:27:00.000Z",
+   "firstArticleAt": "2026-12-11T05:32:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "조희대 대법원장 국회 탄핵 가결 전후(前後)...법원 판사들 찬반 엇갈리...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-11T06:40:00.000Z",
-     "link": "http://www.breaknews.com/1259161"
+     "title": "'盧 사위' 곽상언 \"조희대 탄핵에 반대표 던졌다…대법원장 목 따는 행...",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-11T06:48:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733405"
     },
     {
-     "title": "‘노무현 사위’ 곽상언, 당론과 달리 반대표…“탄핵 주도 세력, 책임...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T06:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776663?sid=100"
+     "title": "이 대통령 모교 중앙대도 동참…조희대 탄핵에 대학가 규탄 봇물",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-11T06:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144178?sid=102"
     },
     {
-     "title": "與 내부서도 조희대 탄핵 후폭풍 우려…“대법원장 목 따는 행위”",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-11T06:40:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261211027172070"
+     "title": "김형오 전 의장, 개헌자문위원장 사퇴…\"대법원장 탄핵, 사법부 독립 걱...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-11T06:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525147?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "DL이앤씨 대표 심야소집 사과",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 63,
+   "recent20": 9,
+   "press": 59,
+   "firstArticleAt": "2026-12-11T05:24:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "DL이앤씨 박상신 대표, '심야 소집' 사과…이해욱 회장은 침묵",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-11T06:48:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612110157"
+    },
+    {
+     "title": "DL이앤씨, 대표이사 명의 사과문 공지...노조, 반발",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T06:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445499?sid=101"
+    },
+    {
+     "title": "“욕설 듣고 쫓겨난 뒤 바로 해고”…DL이앤씨 노조, ‘직원 심야 소집...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-11T06:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370442?sid=101"
     }
    ]
   },
@@ -112,30 +112,30 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 56,
-   "recent20": 15,
+   "articles90": 54,
+   "recent20": 17,
    "press": 42,
-   "firstArticleAt": "2026-12-11T06:04:00.000Z",
+   "firstArticleAt": "2026-12-11T06:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "與 내부서도 조희대 탄핵 후폭풍 우려…“대법원장 목 따는 행위”",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-11T06:40:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261211027172070"
+     "title": "[속보]헌재, 조희대 탄핵심판 주심 배당 완료…14일 재판관회의",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-11T06:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839456?sid=100"
     },
     {
-     "title": "헌재, 14일 재판관회의서 조희대 탄핵심판 일정 논의… 전담 연구팀 구...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-11T06:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211093?sid=102"
+     "title": "헌재, 조희대 대법원장 탄핵심판 주심 배당…14일 재판관회의",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-11T06:50:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2659945"
     },
     {
-     "title": "헌재, 조희대 탄핵심판 주심 배당 완료…曺에 답변서 제출 요청",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T06:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014378651?sid=102"
+     "title": "헌재 “조희대 탄핵 신속히 판결…14일 전담연구팀 구성 논의”",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-11T06:48:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328054/?sc=Naver"
     }
    ]
   },
@@ -144,30 +144,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 55,
+   "articles90": 57,
    "recent20": 15,
-   "press": 30,
-   "firstArticleAt": "2026-12-11T05:12:00.000Z",
+   "press": 29,
+   "firstArticleAt": "2026-12-11T05:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "질문에 답변하는 강유정 후보자",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-11T06:40:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779470"
+     "title": "넷플릭스도 영화기금 내나…강유정, OTT 분담 로드맵 약속",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-11T06:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142585?sid=103"
     },
     {
-     "title": "답변하는 강유정 문화체육관광부 장관 후보자",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-11T06:40:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779472"
+     "title": "'교통위반 26건' 논란에 고개 숙인 강유정 \"모두 제가 운전한 건 아니지...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-11T06:46:00.000Z",
+     "link": "https://www.insight.co.kr/news/585829"
     },
     {
-     "title": "강유정 \"기초예술 지원 강화\"…문화 양극화 지적",
-     "press": "hg-times.com",
-     "publishedAt": "2026-12-11T06:36:00.000Z",
-     "link": "https://www.hg-times.com/news/articleView.html?idxno=307839"
+     "title": "물마시는 강유정 문화체육관광부 장관 후보자",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-11T06:44:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779478"
     }
    ]
   },
@@ -176,30 +176,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 5,
-   "press": 26,
-   "firstArticleAt": "2026-12-11T05:16:00.000Z",
+   "articles90": 31,
+   "recent20": 9,
+   "press": 27,
+   "firstArticleAt": "2026-12-11T05:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“선거 끝났는데” “자제해야”…한준호가 드러낸 도구적 언론관",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-11T06:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836472?sid=102"
+     "title": "참여연대 \"한준호, 국민 신뢰 잃어..자진사퇴해야\"",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-11T06:48:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107170"
     },
     {
-     "title": "조희대 탄핵 이탈표·한준호 사퇴 압박…범여권 파열음",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-11T06:36:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094125"
+     "title": "진보당마저 ‘한준호 사퇴’…“이재명 정부 큰 걸림돌 될 것”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-11T06:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735931?sid=100"
     },
     {
-     "title": "참여연대 \"한준호, 국민 신뢰 잃어…스스로 거취 정리해야\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T06:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016494367?sid=102"
+     "title": "참여연대 \"신뢰 잃은 한준호 후보자 장관 자격 없다\"",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-11T06:46:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086585"
     }
    ]
   },
@@ -209,13 +209,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 21,
+   "articles90": 18,
    "recent20": 1,
-   "press": 21,
-   "firstArticleAt": "2026-12-11T05:16:00.000Z",
+   "press": 18,
+   "firstArticleAt": "2026-12-11T05:25:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "'수색대 출신' 김수현, DMZ 지뢰 부상 장병에 3억 기부",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T06:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/422/0000935356"
+    },
     {
      "title": "'100일의 거짓말' 끝났고, 군복 벗었지만…김유정·김수현, 잊지 않은 것...",
      "press": "mydaily.co.kr",
@@ -227,12 +233,6 @@
      "press": "osen.co.kr",
      "publishedAt": "2026-12-11T06:18:00.000Z",
      "link": "https://m.entertain.naver.com/article/109/0005652292"
-    },
-    {
-     "title": "배우 김수현, 'DMZ 지뢰' 부상 장병들에 3억원 기부",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T06:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445483?sid=102"
     }
    ]
   },
@@ -242,13 +242,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 16,
-   "recent20": 5,
-   "press": 14,
+   "articles90": 17,
+   "recent20": 3,
+   "press": 15,
    "firstArticleAt": "2026-12-11T05:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "iM뱅크, 녹색금융 확대 및 인권경영 강화 성과 인정받아",
+     "press": "popcornnews.net",
+     "publishedAt": "2026-12-11T06:44:00.000Z",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=143835"
+    },
     {
      "title": "광주도시공사, 광주교통공사와 인권존중 합동 캠페인 전개",
      "press": "betanews.net",
@@ -260,12 +266,70 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-11T06:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016494359?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "안세영 왕중왕전 패배",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 13,
+   "recent20": 8,
+   "press": 11,
+   "firstArticleAt": "2026-12-11T05:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“왕즈이에게…” 57연승 내달리던 안세영, 오늘 전해진 너무 충격적인...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-11T06:50:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182490"
     },
     {
-     "title": "“색동원 성폭력 피해자 시설 전원 멈춰야”…시민단체, 인권위 긴급구...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-11T06:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004691917?sid=102"
+     "title": "안세영, 왕중왕전 조별리그 충격 탈락…상대는 또 中 왕즈이",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T06:45:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/422/0000935354"
+    },
+    {
+     "title": "안세영 57연승에서 멈췄다… 왕즈이에게 올해 두번째 패배",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-11T06:43:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/025/0003571915"
+    }
+   ]
+  },
+  {
+   "keyword": "한은 대한상의 공동세미나",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-11T06:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한은 총재와 대한상의 회장의 특별 대담",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T06:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009340677?sid=101"
+    },
+    {
+     "title": "한은 \"국내 AI 기업 시가총액, 상장기업의 37.3% 차지\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-11T06:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454178?sid=101"
+    },
+    {
+     "title": "신현송·최태원, AI 시대 지속 가능한 성장 논의…한은·대한상의 세미...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-11T06:02:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449216"
     }
    ]
   },
@@ -274,10 +338,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-11T05:12:00.000Z",
+   "articles90": 13,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-11T05:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -302,50 +366,24 @@
    ]
   },
   {
-   "keyword": "안세영 57연승 마감",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 11,
-   "press": 11,
-   "firstArticleAt": "2026-12-11T06:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "안세영, 57연승서 멈췄다…왕즈이에 0-2패·4강행도 안갯속",
-     "press": "kado.net",
-     "publishedAt": "2026-12-11T06:38:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/654/0000216562"
-    },
-    {
-     "title": "안세영, 57연승 끝...올해 유일하게 패배 안긴 '이 선수'에게 0-2로 져",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-11T06:36:00.000Z",
-     "link": "https://www.insight.co.kr/news/585833"
-    },
-    {
-     "title": "배드민턴 안세영, 왕중왕전 조별리그 탈락 '충격'…최다승 신기록 무산",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T06:35:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014378649"
-    }
-   ]
-  },
-  {
    "keyword": "수사",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-11T05:51:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-11T05:58:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "가평 도로변서 옷 일부 불에 탄 남성 숨진 채 발견…경찰 수사",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-11T06:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136216?sid=102"
+    },
     {
      "title": "부안경찰 간부, 수사 대상 피의자와 필리핀 골프여행…경찰 감찰 착수",
      "press": "segye.com",
@@ -357,44 +395,6 @@
      "press": "lawissue.co.kr",
      "publishedAt": "2026-12-11T06:26:00.000Z",
      "link": "https://www.lawissue.co.kr/view.php?ud=202612111523411744b3279dfb36_12"
-    },
-    {
-     "title": "중수청, 사회약자범죄 전담수사관 교육… 면담·진술분석 역량 강화",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-11T06:24:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231002"
-    }
-   ]
-  },
-  {
-   "keyword": "한은 대한상의 공동세미나",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-11T06:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한은 \"국내 AI 기업 시가총액, 상장기업의 37.3% 차지\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-11T06:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454178?sid=101"
-    },
-    {
-     "title": "신현송·최태원, AI 시대 지속 가능한 성장 논의…한은·대한상의 세미...",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-11T06:02:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449216"
-    },
-    {
-     "title": "국내 AI 기업, 상장사 시총 37% 차지…한은 \"응용 부문 키워야\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-11T06:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424068?sid=101"
     }
    ]
   },
@@ -404,7 +404,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-11T05:54:00.000Z",
    "exclusive": false,
@@ -429,45 +429,13 @@
      "link": "https://www.ajunews.com/view/20261211145823059"
     }
    ]
-  },
-  {
-   "keyword": "총리 한성숙, 부스 방문",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-11T05:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "숙명여대 부스 방문한 한성숙 국무총리",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T06:02:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000779"
-    },
-    {
-     "title": "한성숙 총리, 청소년 대상 마약 예방 캠페인 참석",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T05:56:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000764"
-    },
-    {
-     "title": "2027학년도 정시 대학입학정보 박람회 찾은 한성숙 총리",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T05:56:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000765"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1317,
-  "matched": 616,
-  "avgLeadMin": 540,
+  "flagged": 1310,
+  "matched": 611,
+  "avgLeadMin": 542,
   "recent": [
    {
     "keyword": "30대 여성 자수",
