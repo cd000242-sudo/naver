@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T11:47:31.240Z",
+ "builtAt": "2026-12-11T11:57:34.656Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -10,39 +10,6 @@
  },
  "measured": 24,
  "candidates": [
-  {
-   "keyword": "웅진씽크빅 개인정보 유출",
-   "sources": [
-    "signal.bz",
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-11T10:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "웅진씽크빅 해킹 피해 확산…스마트올·딸기콩까지 아동 개인정보 비상",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-11T11:44:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851309"
-    },
-    {
-     "title": "웅진씽크빅, API 탈취 해킹으로 고객 개인정보 추가 유출",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-11T11:30:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454344"
-    },
-    {
-     "title": "웅진씽크빅 개인정보 추가 유출 확인…보호자 이름부터 자녀 학습 이력...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-11T11:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692042?sid=101"
-    }
-   ]
-  },
   {
    "keyword": "10대 여성 다리 아래 던진 20대 구속",
    "sources": [
@@ -76,17 +43,55 @@
    ]
   },
   {
+   "keyword": "웅진씽크빅 개인정보 유출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-11T10:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "웅진씽크빅 해킹 피해 확산…스마트올·딸기콩까지 아동 개인정보 비상",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-11T11:44:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851309"
+    },
+    {
+     "title": "웅진씽크빅, API 탈취 해킹으로 고객 개인정보 추가 유출",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-11T11:30:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454344"
+    },
+    {
+     "title": "웅진씽크빅 개인정보 추가 유출 확인…보호자 이름부터 자녀 학습 이력...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-11T11:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692042?sid=101"
+    }
+   ]
+  },
+  {
    "keyword": "조희대 탄핵 유감 표명 예정",
    "sources": [
     "nate"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-11T10:22:00.000Z",
+   "firstArticleAt": "2026-12-11T10:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "법관대표회의, 21일 임시회의…'조희대 탄핵'에 뭉치는 법조계(종합2보...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T11:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341099?sid=102"
+    },
     {
      "title": "천대엽 \"탄핵소추, 참담\"...법관대표회의 21일 임시회 소집",
      "press": "ytn.co.kr",
@@ -98,44 +103,6 @@
      "press": "natv.go.kr",
      "publishedAt": "2026-12-11T11:24:00.000Z",
      "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514796"
-    },
-    {
-     "title": "[종합] 인천가정법원, 曺 탄핵 논의 없이 전체 회의 종료",
-     "press": "news.ifm.kr",
-     "publishedAt": "2026-12-11T11:12:00.000Z",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=487080"
-    }
-   ]
-  },
-  {
-   "keyword": "아기 원숭이 펀치 사망",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T10:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "어미에게 버림받고 오랑우탄 인형 품던 원숭이 펀치 숨져",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-11T11:21:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092560"
-    },
-    {
-     "title": "인형 안고 다니던 아기 원숭이 펀치 사망…일본 이치카와시 발표",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-12-11T11:12:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=420303"
-    },
-    {
-     "title": "전 세계 울린 ‘인형 껴안은 아기 원숭이’ 펀치, 두 살도 못 채우고 떠...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-11T10:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736001?sid=104"
     }
    ]
   },
@@ -144,10 +111,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 21,
-   "recent20": 1,
+   "articles90": 15,
+   "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-11T10:21:00.000Z",
+   "firstArticleAt": "2026-12-11T10:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -202,13 +169,45 @@
      "link": "https://n.news.naver.com/mnews/article/119/0003165619?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "아기 원숭이 펀치 사망",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T10:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "어미에게 버림받고 오랑우탄 인형 품던 원숭이 펀치 숨져",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-11T11:21:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092560"
+    },
+    {
+     "title": "인형 안고 다니던 아기 원숭이 펀치 사망…일본 이치카와시 발표",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-12-11T11:12:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=420303"
+    },
+    {
+     "title": "전 세계 울린 ‘인형 껴안은 아기 원숭이’ 펀치, 두 살도 못 채우고 떠...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-11T10:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736001?sid=104"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1315,
-  "matched": 600,
-  "avgLeadMin": 524,
+  "flagged": 1314,
+  "matched": 599,
+  "avgLeadMin": 523,
   "recent": [
    {
     "keyword": "트럼프, 미중 무역휴전 연장",
