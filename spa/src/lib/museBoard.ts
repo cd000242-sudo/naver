@@ -41,17 +41,18 @@ export function useMuseBoard(token: string) {
     return () => { alive.current = false; requestNumber.current += 1; };
   }, [reload]);
 
-  const mutate = async (key: string, send: () => Promise<ApiResult>, success: string) => {
-    if (operation.current || !current()) return;
+  const mutate = async (key: string, send: () => Promise<ApiResult>, success: string): Promise<boolean> => {
+    if (operation.current || !current()) return false;
     operation.current = true;
     requestNumber.current += 1;
     setBusy(key); setError(''); setNotice('');
     try {
       const result = await send();
-      if (!current()) return;
-      if (!result.ok) { setError(result.message); return; }
+      if (!current()) return false;
+      if (!result.ok) { setError(result.message); return false; }
       const refreshed = await reload();
       if (current()) setNotice(refreshed ? success : '저장은 완료됐어요. 목록을 다시 불러와 확인해 주세요.');
+      return current();
     } finally {
       operation.current = false;
       if (current()) { setBusy(''); setLoading(false); }
@@ -75,11 +76,13 @@ export function useMuseBoard(token: string) {
     setNotice('추천코드 순서를 바꿨어요.');
   };
   const copy = async (code: string) => {
+    if (!current()) return;
+    if (board.ownCode?.code === code) { setError('내 추천코드는 복사할 수 없어요. 다른 회원의 코드를 이용해 주세요.'); return; }
     try {
       await navigator.clipboard.writeText(code);
-      if (current()) setNotice(`${code} 복사됨 · Muse에서 입력한 뒤 사용 완료를 표시해 주세요.`);
+      if (current()) setNotice('코드를 복사했어요. Muse에서 입력한 뒤 사용 완료를 표시해 주세요.');
     } catch {
-      if (current()) setError('자동 복사를 사용할 수 없어요. 카드의 코드 6자리를 직접 선택해 복사해 주세요.');
+      if (current()) setError('코드 복사가 차단되었어요. 브라우저의 클립보드 권한을 확인한 뒤 다시 시도해 주세요.');
     }
   };
   return { board, loading, ready, error, notice, busy, reload, save, remove, markUsed, shuffle, copy };

@@ -10,7 +10,7 @@ function MuseWorkspace({ session }: { session: CommunitySession | null }) {
   return <MuseBoardView member={Boolean(session)} nickname={session?.nickname || ''}
     board={state.board} loading={state.loading} ready={state.ready} error={state.error} notice={state.notice} busy={state.busy}
     onReload={() => { void state.reload(); }} onShuffle={state.shuffle}
-    onSave={(code, status) => { void state.save(code, status); }} onDelete={state.remove}
+    onSave={state.save} onDelete={state.remove}
     onUse={(item, used) => { void state.markUsed(item, used); }} onCopy={(code) => { void state.copy(code); }} />;
 }
 

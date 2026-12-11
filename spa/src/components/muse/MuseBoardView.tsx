@@ -1,12 +1,12 @@
 import type { MuseBoard, MuseCode } from '../../lib/museModel.mjs';
-import { MUSE_JOIN_URL } from '../../lib/museModel.mjs';
 import MuseCodeCard from './MuseCodeCard';
 import MuseOwnCode from './MuseOwnCode';
+import MuseGuide from './MuseGuide';
 import { disabledStyle, museColor as c, museStyles as s } from './museStyles';
 
 export type MuseBoardViewProps = {
   member: boolean; nickname: string; board: MuseBoard; loading: boolean; ready: boolean; error: string; notice: string; busy: string;
-  onReload: () => void; onShuffle: () => void; onSave: (code: string, status: 'active' | 'paused') => void;
+  onReload: () => void; onShuffle: () => void; onSave: (code: string, status: 'active' | 'paused') => Promise<boolean>;
   onDelete: () => void; onUse: (item: MuseCode, used: boolean) => void; onCopy: (code: string) => void;
 };
 
@@ -21,17 +21,7 @@ export default function MuseBoardView(props: MuseBoardViewProps) {
           <h1 id="muse-page-title" style={{ margin: 0, fontSize: 'clamp(32px, 5vw, 48px)', fontWeight: 800, lineHeight: 1.2, letterSpacing: '-1.5px', color: c.ink }}>뮤즈AI 토큰</h1>
           <p style={{ ...s.muted, fontSize: 17, maxWidth: 720 }}>내 추천코드를 나누고, 필요한 코드를 찾아보세요.<br />사용한 코드는 아래에 초록색으로 모아둘 수 있어요.</p>
         </header>
-        <section aria-label="추천코드 이용 순서" style={{ ...s.panel, display: 'grid', gap: 16 }}>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))', gap: 20 }}>
-            {['마음에 드는 코드 복사', 'Muse 설정에서 초대코드 입력', '돌아와서 사용 완료 표시'].map((text, index) => (
-              <div key={text} style={{ ...s.row, flexWrap: 'nowrap', alignItems: 'flex-start' }}>
-                <span style={{ background: c.goldSoft, color: c.gold, borderRadius: 50, minWidth: 28, height: 28, display: 'grid', placeItems: 'center', fontSize: 13, fontWeight: 700 }}>{index + 1}</span>
-                <span style={{ fontSize: 15, paddingTop: 3, lineHeight: 1.5 }}>{text}</span>
-              </div>
-            ))}
-          </div>
-          <p style={{ ...s.muted, fontSize: 13 }}>입력 가능 시간·초대 한도·실제 혜택은 Muse 계정 화면에서 확인해 주세요. 이곳의 사용 표시는 내가 남기는 기록이며 토큰 지급 확인이 아닙니다. <a href={MUSE_JOIN_URL} target="_blank" rel="noopener noreferrer" style={{ color: c.green, fontWeight: 600 }}>Muse 바로가기 ↗</a></p>
-        </section>
+        <MuseGuide />
         <MuseOwnCode member={member} nickname={props.nickname} ownCode={board.ownCode} busy={busy} ready={ready} onSave={props.onSave} onDelete={props.onDelete} />
         {error && <div role="alert" style={{ ...s.panel, borderColor: '#e7bdb4', background: '#fff7f4', ...s.row, justifyContent: 'space-between' }}><span style={{ fontSize: 14, color: '#963827' }}>{error}</span><button type="button" style={{ ...s.button, ...disabledStyle(unavailable) }} disabled={unavailable} onClick={onReload}>다시 불러오기</button></div>}
         <div role="status" aria-live="polite" style={{ minHeight: 22, color: c.green, fontSize: 14 }}>{notice || (busy ? '변경 사항을 저장하고 있어요…' : '')}</div>

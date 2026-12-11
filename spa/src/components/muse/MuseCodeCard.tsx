@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { loginPath } from '../../lib/siteAuthModel.mjs';
 import { MUSE_JOIN_URL, MUSE_PAGE_PATH, type MuseCode } from '../../lib/museModel.mjs';
 import { disabledStyle, museColor as c, museStyles as s } from './museStyles';
+import MuseMaskedCode from './MuseMaskedCode';
 
 type Props = { item: MuseCode; member: boolean; used?: boolean; busy: string; onCopy: (code: string) => void; onUse: (item: MuseCode, used: boolean) => void };
 
@@ -16,8 +17,8 @@ export default function MuseCodeCard({ item, member, used = false, busy, onCopy,
           {used ? '✓ 내가 사용함' : '공유 중'}
         </span>
       </div>
-      <strong style={{ fontFamily: 'ui-monospace, SFMono-Regular, Consolas, monospace', fontSize: 30, fontWeight: 700, letterSpacing: 3, color: used ? c.green : c.ink }}>{item.code}</strong>
-      {used ? (
+      <MuseMaskedCode code={item.code} used={used} />
+      {item.isMine ? <p style={s.muted}>내 추천코드에서 공유 상태를 관리할 수 있어요.</p> : used ? (
         <>
           <p style={s.muted}>직접 사용 완료로 표시한 코드입니다.{item.status !== 'active' ? ' · 공유 종료' : ''}</p>
           <button type="button" disabled={unavailable} style={{ ...s.button, justifySelf: 'start', ...disabledStyle(unavailable) }} onClick={() => onUse(item, false)}>{pending ? '저장 중…' : '표시 취소'}</button>

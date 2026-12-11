@@ -42,6 +42,7 @@ test('manual use/undo persists through API and refresh; copy alone never sends u
     await tick(); assert.equal(b.render().ready, true);
     await b.render().copy('ABC123');
     assert.equal(copied, 'ABC123');
+    assert.doesNotMatch(b.render().notice, /ABC123|C123/);
     assert.deepEqual(b.actions(), ['muse-codes-list']);
     await b.render().markUsed(item('a'), true);
     assert.deepEqual(b.render().board.usedCodes.map(card => card.id), ['a']);
@@ -50,6 +51,22 @@ test('manual use/undo persists through API and refresh; copy alone never sends u
     assert.equal(b.render().board.usedCodes.length, 0);
     assert.equal(b.render().board.items.length, 2);
     b.render().shuffle(); assert.equal(b.render().board.items.length, 2);
+  } finally { b.unmount(); if (descriptor) Object.defineProperty(globalThis, 'navigator', descriptor); else delete globalThis.navigator; restoreBrowser(); }
+});
+
+test('own code cannot reach clipboard, while another full code copies without appearing in notice', async () => {
+  const ownCode = { ...item('mine', 'OWN123'), isMine: true };
+  const b = mountHook('first', { 'muse-codes-list': { ok: true, items: [item('other', 'XYZ987')], ownCode, usedCodes: [] } });
+  const descriptor = Object.getOwnPropertyDescriptor(globalThis, 'navigator');
+  const copied = [];
+  Object.defineProperty(globalThis, 'navigator', { configurable: true, value: { clipboard: { writeText: async value => { copied.push(value); } } } });
+  try {
+    await tick();
+    await b.render().copy('OWN123');
+    assert.deepEqual(copied, []);
+    await b.render().copy('XYZ987');
+    assert.deepEqual(copied, ['XYZ987']);
+    assert.doesNotMatch(b.render().notice, /XYZ987|Z987/);
   } finally { b.unmount(); if (descriptor) Object.defineProperty(globalThis, 'navigator', descriptor); else delete globalThis.navigator; restoreBrowser(); }
 });
 
@@ -62,14 +79,29 @@ test('save errors remain visible, successful pause/delete refreshes, and deletio
   });
   try {
     await tick();
-    await b.render().save('!', 'active');
+    assert.equal(await b.render().save('!', 'active'), false);
     assert.match(b.render().error, /6자리/);
-    await b.render().save('ABC123', 'paused');
+    assert.equal(await b.render().save('ABC123', 'paused'), true);
     assert.equal(b.render().board.ownCode.status, 'paused');
     window.confirm = () => false; b.render().remove();
     assert.ok(!b.actions().includes('muse-code-delete'));
     window.confirm = () => true; b.render().remove(); await tick();
     assert.equal(b.render().board.ownCode, null);
+  } finally { b.unmount(); restoreBrowser(); }
+});
+
+test('save reports success to reset input even when the subsequent list refresh fails', async () => {
+  let saved = false;
+  const b = mountHook('first', {
+    'muse-codes-list': () => saved ? { ok: false, code: 'BUSY', message: '잠시 뒤 다시 확인' } : { ok: true, items: [], ownCode: null, usedCodes: [] },
+    'muse-code-save': () => { saved = true; return { ok: true }; },
+  });
+  try {
+    await tick();
+    assert.equal(await b.render().save('ABC123', 'active'), true);
+    assert.equal(b.render().board.ownCode, null);
+    assert.match(b.render().notice, /저장은 완료/);
+    assert.equal(b.render().busy, '');
   } finally { b.unmount(); restoreBrowser(); }
 });
 

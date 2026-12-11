@@ -21,7 +21,8 @@ test('guest board offers login return, official link, and does not promise verif
   assert.match(html, /뮤즈AI 토큰/);
   assert.match(html, /href="\/login\?next=%2Fmuse-tokens"/);
   assert.match(html, /https:\/\/muse.ai\/join/);
-  assert.match(html, /ABC123/);
+  assert.match(html, /AB/);
+  assert.doesNotMatch(html, /ABC123|C123/);
   assert.match(html, /실제 혜택/);
   assert.doesNotMatch(html, /지급 완료/);
   assert.doesNotMatch(html, /내 추천코드 등록<\/button>/);
@@ -38,12 +39,13 @@ test('member has separate copy and use actions; personal used records have undo 
   assert.ok(html.indexOf('내가 사용한 코드') > html.indexOf('회원 추천코드'));
 });
 
-test('own code is read-only with pause/delete controls and no use action', () => {
+test('own code is masked with pause/delete controls and no copy, input, or use action', () => {
   const html = show({ member: true, board: { items: [], ownCode: code('me', { isMine: true, status: 'paused' }), usedCodes: [] } });
   assert.match(html, /다시 공유/);
   assert.match(html, /삭제/);
   assert.doesNotMatch(html, /사용 완료 표시<\/button>/);
-  assert.match(html, /readOnly|readonly/);
+  assert.doesNotMatch(html, /<input|>코드 복사<\/button>|ABC123|C123/);
+  assert.match(html, /AB/);
 });
 
 test('untrusted card fields are rendered as text, error retry and empty states remain available', () => {
@@ -55,16 +57,67 @@ test('untrusted card fields are rendered as text, error retry and empty states r
   assert.match(show({ loading: true, ready: false }), /불러오는 중/);
 });
 
-test('Enter on an existing paused code never resumes sharing; registration submit still works', () => {
+test('existing paused code has no registration form; registration submit still works', () => {
   const hooks = { useState: initial => [initial, () => {}], useEffect() {} };
   const OwnCode = createLoader(hooks)('../../src/components/muse/MuseOwnCode.tsx').default;
   const forms = node => !node || typeof node !== 'object' ? [] : node.type === 'form' ? [node] : (Array.isArray(node) ? node : [node.props?.children]).flatMap(forms);
   let saves = 0;
   const props = { member: true, nickname: '봄날', busy: '', ready: true, onSave() { saves += 1; }, onDelete() {} };
   const own = OwnCode({ ...props, ownCode: code('mine', { isMine: true, status: 'paused' }) });
-  forms(own)[0].props.onSubmit({ preventDefault() {} });
+  assert.equal(forms(own).length, 0);
   assert.equal(saves, 0);
   const fresh = OwnCode({ ...props, ownCode: null });
   forms(fresh)[0].props.onSubmit({ preventDefault() {} });
   assert.equal(saves, 1);
+});
+
+test('shared, used and own cards expose only prefix and a constant mosaic; copy receives the full other code', () => {
+  const load = createLoader();
+  const Card = load('../../src/components/muse/MuseCodeCard.tsx').default;
+  const renderCard = props => renderToStaticMarkup(createElement(require('react-router-dom').MemoryRouter, null, createElement(Card, props)));
+  const base = { item: code('a'), member: true, busy: '', onCopy() {}, onUse() {} };
+  for (const extra of [{}, { used: true }, { item: code('me', { isMine: true }) }]) {
+    const html = renderCard({ ...base, ...extra });
+    assert.match(html, /AB/);
+    assert.doesNotMatch(html, /ABC123|C123/);
+    assert.match(html, /나머지 4자리 숨김/);
+  }
+  const buttons = node => !node || typeof node !== 'object' ? [] : node.type === 'button' ? [node] : (Array.isArray(node) ? node : [node.props?.children]).flatMap(buttons);
+  let copied = '';
+  const tree = Card({ ...base, onCopy(value) { copied = value; } });
+  buttons(tree).find(button => button.props.children === '코드 복사').props.onClick();
+  assert.equal(copied, 'ABC123');
+  assert.ok(!buttons(Card({ ...base, item: code('me', { isMine: true }) })).some(button => button.props.children === '코드 복사'));
+});
+
+test('failed registration preserves draft, confirmed registration clears it, and deletion returns to an empty form', async () => {
+  let draft;
+  let dependencies;
+  const pending = [];
+  const hooks = {
+    useState(initial) { if (draft === undefined) draft = initial; return [draft, next => { draft = next; }]; },
+    useEffect(effect, deps) { if (!dependencies || deps.some((value, index) => value !== dependencies[index])) { dependencies = deps; pending.push(effect); } },
+  };
+  const OwnCode = createLoader(hooks)('../../src/components/muse/MuseOwnCode.tsx').default;
+  const nodes = (node, type) => !node || typeof node !== 'object' ? [] : node.type === type ? [node] : (Array.isArray(node) ? node : [node.props?.children]).flatMap(child => nodes(child, type));
+  let saveSuccess = false;
+  const props = { member: true, nickname: '봄날', busy: '', ready: true, ownCode: null, onSave: async () => saveSuccess, onDelete() {} };
+  const render = extra => { const result = OwnCode({ ...props, ...extra }); pending.splice(0).forEach(effect => effect()); return result; };
+  let tree = render({});
+  nodes(tree, 'input')[0].props.onChange({ target: { value: 'xyz987' } });
+  tree = render({});
+  await nodes(tree, 'form')[0].props.onSubmit({ preventDefault() {} });
+  tree = render({});
+  assert.equal(nodes(tree, 'input')[0].props.value, 'XYZ987', 'failure/no saved code keeps the entry');
+  saveSuccess = true;
+  await nodes(tree, 'form')[0].props.onSubmit({ preventDefault() {} });
+  tree = render({});
+  assert.equal(nodes(tree, 'input')[0].props.value, '', 'successful save clears even when list refresh has not supplied ownCode');
+  nodes(tree, 'input')[0].props.onChange({ target: { value: 'xyz987' } });
+  tree = render({ ownCode: code('mine', { code: 'XYZ987', isMine: true }) });
+  assert.equal(nodes(tree, 'input').length, 0);
+  assert.equal(draft, '', 'registration clears component state, not just hides the input');
+  tree = render({ ownCode: null });
+  tree = render({ ownCode: null });
+  assert.equal(nodes(tree, 'input')[0].props.value, '');
 });
