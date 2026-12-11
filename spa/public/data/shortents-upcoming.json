@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T09:26:36.510Z",
+ "builtAt": "2026-12-11T09:36:41.097Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,55 @@
  "measured": 22,
  "candidates": [
   {
+   "keyword": "석유 최고가격 인하",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 38,
+   "recent20": 6,
+   "press": 36,
+   "firstArticleAt": "2026-12-11T09:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "석유 최고가격 리터당 60원 인하…민생안정·정유업계 수출 경쟁력 동시...",
+     "press": "energydaily.co.kr",
+     "publishedAt": "2026-12-11T09:34:00.000Z",
+     "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206100"
+    },
+    {
+     "title": "석유 최고가격, 6개월 만에 60원 인하...적용 주기 2주 단축",
+     "press": "asiaa.co.kr",
+     "publishedAt": "2026-12-11T09:32:00.000Z",
+     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275728"
+    },
+    {
+     "title": "정부, 석유 최고가격 60원 인하…휘발유 1724원·경유 1713원",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-11T09:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002251864?sid=101"
+    }
+   ]
+  },
+  {
    "keyword": "포스코그룹 임원 인사",
    "sources": [
     "nate"
    ],
-   "articles90": 43,
-   "recent20": 1,
-   "press": 43,
-   "firstArticleAt": "2026-12-11T07:58:00.000Z",
+   "articles90": 36,
+   "recent20": 2,
+   "press": 36,
+   "firstArticleAt": "2026-12-11T08:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "포스코그룹 임원인사…AX·GX 조직개편",
+     "press": "smedaily.co.kr",
+     "publishedAt": "2026-12-11T09:32:00.000Z",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367448"
+    },
     {
      "title": "포스코그룹 임원인사…김영규‧변상칠 전무 승진",
      "press": "thebigdata.co.kr",
@@ -33,120 +71,117 @@
      "press": "ferrotimes.com",
      "publishedAt": "2026-12-11T09:02:00.000Z",
      "link": "http://www.ferrotimes.com/news/articleView.html?idxno=52047"
-    },
-    {
-     "title": "포스코그룹, 2027년 정기 임원 인사 및 조직 개편 단행",
-     "press": "peoplewatch.co.kr",
-     "publishedAt": "2026-12-11T08:58:00.000Z",
-     "link": "https://www.peoplewatch.co.kr/article/view/ppw202612110008"
     }
    ]
   },
   {
    "keyword": "박상수 박상우 상무 승진",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 41,
+   "articles90": 32,
    "recent20": 4,
-   "press": 41,
-   "firstArticleAt": "2026-12-11T07:57:00.000Z",
+   "press": 32,
+   "firstArticleAt": "2026-12-11T08:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "두산, 1994년생 오너가 5세 동반 승진…박상수·박상우 상무 선임",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-11T09:34:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368873"
+    },
+    {
+     "title": "두산 오너 5세 나란히 상무 승진…반도체·신사업 전면에",
+     "press": "newstopkorea.com",
+     "publishedAt": "2026-12-11T09:26:00.000Z",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49678"
+    },
     {
      "title": "두산 오너가 5세 박상수·박상우 상무 승진",
      "press": "smedaily.co.kr",
      "publishedAt": "2026-12-11T09:22:00.000Z",
      "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367447"
-    },
-    {
-     "title": "두산그룹, 2027년 임원인사 단행 …‘오너가 5세’ 박상수·박상우 상무...",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-11T09:20:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111803298160001"
-    },
-    {
-     "title": "‘두산그룹 5세’ 박상수·박상우 상무 승진",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-11T09:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692011?sid=101"
     }
    ]
   },
   {
-   "keyword": "한화 박상원과 FA 계약",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 28,
-   "recent20": 3,
-   "press": 27,
-   "firstArticleAt": "2026-12-11T08:04:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박상원, 한화에 남는다…FA 계약 2+2년 최대 27억원 [공식]",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-11T09:18:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/382/0001309895"
-    },
-    {
-     "title": "박상원, 한화와 최대 4년 27억원에 FA계약",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-11T09:13:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/081/0003708283"
-    },
-    {
-     "title": "프로야구 한화, 박상원과 최대 4년 27억 원에 FA 계약 체결",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-11T09:12:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/056/0012311667"
-    }
-   ]
-  },
-  {
-   "keyword": "헌재 조희대 탄핵심판 착수",
+   "keyword": "한준호 인사청문회 사과",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 2,
-   "press": 26,
-   "firstArticleAt": "2026-12-11T07:57:00.000Z",
+   "articles90": 27,
+   "recent20": 4,
+   "press": 24,
+   "firstArticleAt": "2026-12-11T08:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌재, 조희대 탄핵심판 주심 배당 완료…14일 전담팀 논의",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-11T09:14:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888991"
+     "title": "국민의힘 \"'거짓말 논란' 한준호 임명은 청년에 대한 모욕\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-11T09:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000970934?sid=100"
     },
     {
-     "title": "헌법재판소, 조희대 탄핵심판 주심 배당…법조계 '뒤숭숭'",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-11T09:08:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612111803481546923c501012_1"
+     "title": "시민단체, 한준호 행안장관 후보자 사퇴 촉구 \"거짓말 장관 인정하겠나...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T09:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009340998?sid=102"
     },
     {
-     "title": "대법원장 탄핵심판에 헌재 게시판 '후끈'",
-     "press": "00news.co.kr",
-     "publishedAt": "2026-12-11T09:06:00.000Z",
-     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108807"
+     "title": "청문회 마친 한준호, 민주당 의원들에게 사과 문자…\"진심으로 송구\" [뉴...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-11T09:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982295?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "전국법관대표회의 임시회의",
+   "sources": [
+    "signal.bz",
+    "daum"
+   ],
+   "articles90": 26,
+   "recent20": 14,
+   "press": 22,
+   "firstArticleAt": "2026-12-11T08:36:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국법관대표 임시회의 21일 소집…'조희대 탄핵 유감 표명' 논의",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-11T09:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409927?sid=102"
+    },
+    {
+     "title": "전국법관대표회의, 21일 임시회의 개최…조희대 탄핵 입장 표명할 듯",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-11T09:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839478?sid=102"
+    },
+    {
+     "title": "전국법관대표회의, 21일 임시회의...'조희대 탄핵 유감' 메시지 낼듯",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T09:29:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211001052"
     }
    ]
   },
   {
    "keyword": "CU 개인정보 유출 497건",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 3,
-   "press": 24,
-   "firstArticleAt": "2026-12-11T07:58:00.000Z",
+   "articles90": 20,
+   "recent20": 1,
+   "press": 20,
+   "firstArticleAt": "2026-12-11T08:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -175,13 +210,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 21,
-   "recent20": 6,
-   "press": 19,
-   "firstArticleAt": "2026-12-11T08:02:00.000Z",
+   "articles90": 18,
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2026-12-11T08:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘충격패’ 안세영, 왕즈이에게 패해 57연승 마감… 왕중왕전 탈락",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-11T09:27:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/396/0000763499"
+    },
     {
      "title": "안세영, 왕즈이에 0-2 완패…왕중왕전 조별리그 탈락",
      "press": "gokorea.kr",
@@ -193,76 +234,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-11T09:17:00.000Z",
      "link": "https://m.sports.naver.com/general/article/003/0014378979"
-    },
-    {
-     "title": "안세영, 왕즈이에 무릎…57연승 마감",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T09:17:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014378980"
-    }
-   ]
-  },
-  {
-   "keyword": "천대엽 대법원장 권한대행의 참담한 심정",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 7,
-   "press": 14,
-   "firstArticleAt": "2026-12-11T08:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "천대엽 권한대행, 긴급 대법관회의 소집... \"참담한 심정\"",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-11T09:20:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890463"
-    },
-    {
-     "title": "초유의 ‘대법원장 권한대행’ 체제...천대엽 “참담한 심정, 사법공백...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-11T09:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571950?sid=102"
-    },
-    {
-     "title": "초유의 '사법부 권한대행' 체제…천대엽 대행 \"재판 독립\" 강조",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-11T09:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001083395?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "충남아산 변성환 감독 선임",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-11T07:57:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘유소년 육성+K2 준우승 경력’ 변성환, 충남아산 6대 감독 부임 “고...",
-     "press": "news.monsterzym.com",
-     "publishedAt": "2026-12-11T09:20:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/409/0000023125"
-    },
-    {
-     "title": "[오피셜] 수원삼성 지휘했던 변성환 감독, 1부 승격 목표 충남아산 부임...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-11T09:15:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/411/0000091261"
-    },
-    {
-     "title": "변성환 감독, 충남아산 지휘봉 잡는다…1년 만에 현장 복귀",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-11T09:02:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/055/0001409918"
     }
    ]
   },
@@ -271,13 +242,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 13,
+   "articles90": 16,
+   "recent20": 4,
+   "press": 14,
    "firstArticleAt": "2026-12-11T08:10:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "적십자사 회장에 이재정 전 통일부 장관 선출...인요한 철회",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-11T09:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561033?sid=102"
+    },
     {
      "title": "'인요한 철회' 적십자사 신임 회장에 이재정 전 통일부 장관",
      "press": "dailian.co.kr",
@@ -289,44 +266,102 @@
      "press": "viva100.com",
      "publishedAt": "2026-12-11T09:22:00.000Z",
      "link": "https://www.viva100.com/article/20261211500720"
-    },
-    {
-     "title": "李대통령 인준 못 받은 인요한…적십자사 신임 회장에 이재정 전 장관",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-11T09:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571949?sid=102"
     }
    ]
   },
   {
-   "keyword": "국가AI전략위 양자보안",
+   "keyword": "조희대 탄핵 논의 시작",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-11T08:00:00.000Z",
+   "articles90": 14,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-11T08:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정부, AI발 암호 위협 대응…국가 양자보안 전략 재점검",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-11T09:12:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635572"
+     "title": "[조희대 탄핵] \"침통·대형재난\" 판심 '부글부글'… 천대엽 \"참담한 심정...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-11T09:11:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750584"
     },
     {
-     "title": "“AI가 암호체계 근간 흔든다”…정부, 양자보안 전략 점검 나서",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T08:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776777?sid=105"
+     "title": "대법원장 탄핵심판에 헌재 게시판 '후끈'",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-11T09:06:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108807"
     },
     {
-     "title": "AI가 기존 암호체계까지 위협…국가AI전략위 양자보안 전략 점검",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-11T08:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890728?sid=101"
+     "title": "천대엽 \"탄핵소추, 참담\"...법관대표회의 소집 요구도",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T08:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445566?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "충남아산 변성환 감독 선임",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-11T08:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오피셜]1년 만에 K리그로 복귀! 'K리그2 준우승 경력' 변성환 감독, 충...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-11T09:35:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/076/0004474449"
+    },
+    {
+     "title": "변성환 감독, 1년 만에 현장 복귀...K리그2 충남아산 지휘봉 잡는다",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-11T09:28:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/081/0003708294"
+    },
+    {
+     "title": "‘유소년 육성+K2 준우승 경력’ 변성환, 충남아산 6대 감독 부임 “고...",
+     "press": "news.monsterzym.com",
+     "publishedAt": "2026-12-11T09:20:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/409/0000023125"
+    }
+   ]
+  },
+  {
+   "keyword": "김형연",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 6,
+   "press": 8,
+   "firstArticleAt": "2026-12-11T08:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김형연·한동훈, 조희대 대법원장 탄핵 정당성 놓고 공개토론",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-11T09:28:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568105"
+    },
+    {
+     "title": "김형연 \"사법 쿠데타\" vs 한동훈 \"판결 보복\"…조희대 탄핵 맞장토론",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-11T09:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656877?sid=100"
+    },
+    {
+     "title": "김형연 “민주당, 李 무죄면 조희대 탄핵 안했을 것”…한동훈 “그게 ...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-11T09:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014859?sid=100"
     }
    ]
   },
@@ -335,46 +370,51 @@
    "sources": [
     "google"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-11T07:58:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-11T08:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "강금실 \"비핵화 포기 못 해…한미 정보협력 강화해야\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T09:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935436?sid=161"
+    },
+    {
+     "title": "강금실 청문회서 적격성 공방...\"취임 시 방미부터\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T09:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445608?sid=100"
+    },
     {
      "title": "강금실 \"국정원장 되면 방미부터 추진\"… '안보관·전문성' 도마에",
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-11T09:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000970926?sid=100"
-    },
-    {
-     "title": "강금실 \"취임하면 방미부터 추진\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-11T08:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005364849?sid=100"
-    },
-    {
-     "title": "강금실 “北 핵무기, 방어용으로만 봐선 안 돼”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-11T08:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004691995?sid=100"
     }
    ]
   },
   {
    "keyword": "대한민국",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 5,
-   "recent20": 4,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-11T09:05:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "'지방정부 AX 추진 공로' 지역정보개발원, 대한민국 AI서비스 대상 수상",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-11T09:30:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434876"
+    },
     {
      "title": "[신년특별인터뷰] 신상진 성남시장, '대한민국 기준, 성남' 주창...\"그 해...",
      "press": "ilyoseoul.co.kr",
@@ -386,153 +426,51 @@
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-11T09:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002735990?sid=105"
-    },
-    {
-     "title": "\"대한민국의 NEXT 반도체는?\"…2045 전략 발표 앞두고 사회적 리더 대담",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-11T09:10:00.000Z",
-     "link": "https://www.ajunews.com/view/20261211172258509"
     }
    ]
   },
   {
-   "keyword": "김형연",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T08:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 탄핵 두고 맞붙은 한동훈·김형연… '판결 불복'이냐 '사법권 수...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-11T09:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970930?sid=100"
-    },
-    {
-     "title": "한동훈 vs 혁신당 김형연, 조희대 대법원장 탄핵 두고 격론",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T09:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445595?sid=100"
-    },
-    {
-     "title": "김형연 \"사법 쿠데타\" vs 한동훈 \"판결 보복\"…曺탄핵 맞장토론",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T09:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016494784?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "광주대표도서관 1주기",
+   "keyword": "이스라엘 정권교체 아이젠코트 취임",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-11T07:59:00.000Z",
+   "firstArticleAt": "2026-12-11T08:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "민형배 시장, 대표도서관 붕괴사고 1주기 '네 분의 희생 잊지 않겠다'",
-     "press": "newsworker.co.kr",
-     "publishedAt": "2026-12-11T08:44:00.000Z",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=519308"
+     "title": "트럼프, 이스라엘 신임 총리 아이젠코트에 축하 전화…“탁월한 총리될...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-11T09:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064070?sid=104"
     },
     {
-     "title": "광주대표도서관 붕괴 참사 1주기…민형배 시장, 추모·유가족 위로",
-     "press": "kfenews.co.kr",
-     "publishedAt": "2026-12-11T08:14:00.000Z",
-     "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=669876"
+     "title": "이스라엘 아이젠코트, 정권교체 성공…네타냐후 실각",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-11T09:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064069?sid=104"
     },
     {
-     "title": "민형배 전남광주통합시장, 도서관 붕괴 1주기 추모…안전관리 강화",
-     "press": "econovill.com",
-     "publishedAt": "2026-12-11T08:10:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=760551"
-    }
-   ]
-  },
-  {
-   "keyword": "시진핑 G20 방미",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T08:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "시진핑, 13∼16일 방미...G20 계기 트럼프와 회담",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T09:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445590?sid=104"
-    },
-    {
-     "title": "시진핑 13∼16일 방미…G20 계기 올해 네 번째 미중 정상회담",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T08:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935417?sid=104"
-    },
-    {
-     "title": "[마이애미 G20 D-3] 시진핑, 13∼16일 방미…트럼프와 4번째 회담",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T08:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014378947?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "제레미 비슬리",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T08:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "롯데, 외인 원투펀치 지켰다...로드리게스-비슬리와 재계약",
+     "title": "네타냐후 '19년 집권' 막내려…전쟁출구 찾는 이스라엘",
      "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T09:15:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/410/0001149881"
-    },
-    {
-     "title": "롯데, 로드리게스·비슬리와 재계약… 외인 구성 완료",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-11T08:28:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612110224"
-    },
-    {
-     "title": "롯데, 올시즌 20승 합작 로드리게스-비슬리와 2027년에도 함께 간다...외...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-11T08:05:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/081/0003708239"
+     "publishedAt": "2026-12-11T08:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005776807?sid=104"
     }
    ]
   },
   {
    "keyword": "제임스 네일",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T08:05:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-11T08:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -555,14 +493,52 @@
      "link": "https://m.sports.naver.com/kbaseball/article/117/0004132564"
     }
    ]
+  },
+  {
+   "keyword": "트럼프 시진핑 통화",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T08:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 \"시진핑과 통화해 중국계 피살자 유족 美입국 지원\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-11T09:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855377?sid=104"
+    },
+    {
+     "title": "시진핑 13∼16일 방미…G20 계기 올해 네 번째 미중 정상회담",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T08:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935417?sid=104"
+    },
+    {
+     "title": "트럼프 \"시진핑과 '중국계 이민자 피살' 통화…유족 美입국\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T08:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016494686?sid=104"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1313,
+  "flagged": 1315,
   "matched": 605,
   "avgLeadMin": 527,
   "recent": [
+   {
+    "keyword": "한화 박상원과 FA 계약",
+    "hitKeyword": "박상원 한화 FA 계약",
+    "hitAt": "2026-12-11T18:30:00+09:00",
+    "leadMin": 3
+   },
    {
     "keyword": "김수현, 지뢰 폭발 장병에 3억 기부",
     "hitKeyword": "김수현 DMZ 장병 지원",
@@ -616,12 +592,6 @@
     "hitKeyword": "남유정 우울감 고백",
     "hitAt": "2026-12-11T17:30:00+09:00",
     "leadMin": 522
-   },
-   {
-    "keyword": "왕즈이 파이널스 승리",
-    "hitKeyword": "안세영 왕즈이 패배",
-    "hitAt": "2026-12-11T17:30:00+09:00",
-    "leadMin": 58
    }
   ]
  }
