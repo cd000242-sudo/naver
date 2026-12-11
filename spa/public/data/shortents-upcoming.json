@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T14:18:28.476Z",
+ "builtAt": "2026-12-11T14:28:31.978Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "현대캐피탈 꺾고 3연승",
+   "keyword": "중국산 부품 세탁",
    "sources": [
     "nate"
    ],
-   "articles90": 10,
+   "articles90": 7,
    "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-11T12:55:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-11T13:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'허수봉 클러치 맹폭·블로킹 12-4 압도' 현대캐피탈, KB손보 꺾고 3연승...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-11T14:04:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436611"
+     "title": "\"한국 車, 中부품 세탁해 美서 돈 벌어\"… 美무역대표 '표적 관세' 정조...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-11T14:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618050?sid=101"
     },
     {
-     "title": "현대캐피탈, KB손보 꺾고 선두 유지…흥국생명은 진땀승",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-11T13:48:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/055/0001409971"
+     "title": "美무역대표 \"韓, 中부품 세탁해 美서 이익\"…'표적 관세' 역설",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T14:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379130?sid=104"
     },
     {
-     "title": "현대캐피탈, KB손해보험 꺾고 3연승-흥국생명은 도로공사 제압",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-11T13:38:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96790"
+     "title": "美무역대표 \"한국이 중국 부품 세탁해 판매\"…트럼프 관세 정당성 주장",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-11T13:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000970959?sid=104"
     }
    ]
   },
@@ -75,73 +75,41 @@
    ]
   },
   {
-   "keyword": "미 무역대표 한국 부품 세탁",
+   "keyword": "SK, KCC 꺾고 단독 3위!",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-11T13:03:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-11T13:04:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "美무역대표 \"韓, 中부품 세탁해 美서 이익\"…'표적 관세' 역설",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T14:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379130?sid=104"
+     "title": "워니 더블더블·톨렌티노 21점…SK, KCC 잡고 단독 3위로",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T13:31:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/422/0000935487"
     },
     {
-     "title": "미 무역대표 \"한국이 중국산 부품 세탁...미국에 해 끼쳐\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T13:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445671?sid=104"
-    },
-    {
-     "title": "美무역대표 \"韓, 중국산 부품 수입해 세탁…美기업에 피해\" 주장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T13:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341117?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "은행",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T12:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "KB, 삼성생명 꺾고 파죽의 6연승 질주…신한은행 0.5경기 차 추격",
+     "title": "‘부상 복귀’ 톨렌티노·안영준 맹활약…SK, KCC 꺾고 단독 3위 도약",
      "press": "isplus.com",
-     "publishedAt": "2026-12-11T14:01:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/241/0003546437"
+     "publishedAt": "2026-12-11T13:07:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/241/0003546432"
     },
     {
-     "title": "NH농협금융, 지주·은행·보험 기획 부장 인사",
-     "press": "thedailypost.kr",
-     "publishedAt": "2026-12-11T13:46:00.000Z",
-     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117804"
-    },
-    {
-     "title": "KB국민은행, 청년 창업가 육성 'KB유니콘클럽' 6기 성과공유회...11월 '창...",
-     "press": "thebigdata.co.kr",
-     "publishedAt": "2026-12-11T12:52:00.000Z",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202612111557014729d0a8833aad_23"
+     "title": "'톨렌티노 21점·안영준 부상 복귀 맹활약' 서울 SK, 부산 KCC 꺾고 단독...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-11T13:04:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436607"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1320,
+  "flagged": 1319,
   "matched": 598,
   "avgLeadMin": 512,
   "recent": [
