@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T15:38:59.417Z",
+ "builtAt": "2026-12-11T15:49:03.137Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "류현진",
@@ -44,17 +44,55 @@
    ]
   },
   {
+   "keyword": "기안84 러닝 권태기",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T14:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"내가 왜 뛰지?\" 기안84, '러닝 권태기' 왔다 ('나혼산')",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-11T14:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652444"
+    },
+    {
+     "title": "러닝 열풍 전파자 기안84 \"러닝 질렸다\" 고백 → 반려묘 공개 ('나 혼자...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-11T14:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498019"
+    },
+    {
+     "title": "기안84, 러닝84 맞아? '런태기' 고백 \"질려..내가 왜 뛰나 현타와\"",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-11T14:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004474506"
+    }
+   ]
+  },
+  {
    "keyword": "키이우 차량 폭발",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-11T14:14:00.000Z",
+   "firstArticleAt": "2026-12-11T14:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "키이우에서 차량 폭발해 ‘우크라 영웅’ 훈장 받은 장성 등 4명 숨져",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-11T15:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311944?sid=104"
+    },
     {
      "title": "‘우크라 영웅’ 원스타, 도심 차량폭발로 사망…“러시아 공작 추정”",
      "press": "kmib.co.kr",
@@ -66,52 +104,13 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-11T14:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016494983?sid=104"
-    },
-    {
-     "title": "[속보] 우크라이나 키이우서 차량 폭발로 고위 장교 등 4명 사망…\"테러...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-11T14:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165633?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "구속",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T14:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "배우 황정민 스토킹 여성, 구속에 징역형 실형 위기까지 간 까닭은…",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T15:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014379142"
-    },
-    {
-     "title": "10대 여성 다리 아래로 던진 20대男 구속…피해자 위중한데 \"장난이었다...",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-11T14:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063789?sid=102"
-    },
-    {
-     "title": "서울 구로구서 10대 여성 교량 아래로 던진 20대 구속…살인미수 혐의",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-11T14:16:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851316"
     }
    ]
   },
   {
    "keyword": "조희대 대법원장 탄핵 논란",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
@@ -139,107 +138,11 @@
      "link": "https://n.news.naver.com/mnews/article/005/0001890755?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "러시아 우크라이나 공습",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T14:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘우크라 영웅’ 원스타, 도심 차량폭발로 사망…“러시아 공작 추정”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-11T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890757?sid=104"
-    },
-    {
-     "title": "러시아 미사일 공습에 우크라이나 민간 피해…하루 만에 25명 부상",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-11T14:36:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631179"
-    },
-    {
-     "title": "군수공장 취업인 줄 알았는데 우크라이나 최전선? 캄보디아 男, 구조 요...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-11T14:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001154580"
-    }
-   ]
-  },
-  {
-   "keyword": "펀치 원숭이",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T14:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "오랑우탄 인형 꼭 안고 버티던 日 원숭이 ‘펀치’…16개월 만에 세상 ...",
-     "press": "radiokorea.com",
-     "publishedAt": "2026-12-11T14:26:00.000Z",
-     "link": "https://www.radiokorea.com/news/article.php?uid=512317"
-    },
-    {
-     "title": "애착 인형 끌고 다니던 동물원 아이돌…원숭이 ‘펀치’ 생후 16개월만...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T14:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776858?sid=104"
-    },
-    {
-     "title": "엄마 대신 인형 꼭 안고 다니던 아기 원숭이 펀치, 끝내 하늘나라로",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-11T14:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063786?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "펀치 사망",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T14:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "오랑우탄 인형 꼭 안고 버티던 日 원숭이 ‘펀치’…16개월 만에 세상 ...",
-     "press": "radiokorea.com",
-     "publishedAt": "2026-12-11T14:26:00.000Z",
-     "link": "https://www.radiokorea.com/news/article.php?uid=512317"
-    },
-    {
-     "title": "애착 인형 끌고 다니던 동물원 아이돌…원숭이 ‘펀치’ 생후 16개월만...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T14:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776858?sid=104"
-    },
-    {
-     "title": "엄마 대신 인형 꼭 안고 다니던 아기 원숭이 펀치, 끝내 하늘나라로",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-11T14:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063786?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1321,
+  "flagged": 1322,
   "matched": 596,
   "avgLeadMin": 513,
   "recent": [
