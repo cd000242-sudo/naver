@@ -45,6 +45,14 @@ test.beforeAll(async () => {
     const electron = require('electron');
     electron.app.setAppPath(root);
     electron.app.setPath('downloads', ${JSON.stringify(downloadSavePath)});
+    // Observe the real startup account activation; renderer binding alone is too early.
+    globalThis.__ldbFixtureAccountReady = false;
+    const handle = electron.ipcMain.handle.bind(electron.ipcMain);
+    electron.ipcMain.handle = (channel, listener) => handle(channel, channel === 'config:set' ? async (event, payload) => {
+      const result = await listener(event, payload);
+      if (payload && payload.__userId) globalThis.__ldbFixtureAccountReady = true;
+      return result;
+    } : listener);
     const nodeRequire = require('node:module').createRequire(root + '/package.json');
     const axios = nodeRequire('axios').default;
     const originalAdapter = axios.getAdapter(axios.defaults.adapter);
@@ -61,7 +69,6 @@ test.beforeAll(async () => {
     http.Server.prototype.listen = function (...args) {
       if (args[0] === 47630 && args[1] === '127.0.0.1') {
         args[0] = 0;
-        http.Server.prototype.listen = originalListen;
         this.once('listening', () => { process.env.LDB_E2E_PORT = String(this.address().port); });
       }
       return originalListen.apply(this, args);
@@ -90,19 +97,32 @@ test.beforeAll(async () => {
   page.on('pageerror', error => runtimeErrors.push(error.message));
   page.on('dialog', dialog => { void dialog.dismiss(); });
   await page.waitForFunction(() => (window as any).__ldbPostsBound === true && typeof (window as any).applyLdbMainAccount === 'function');
+  await expect.poll(() => app.evaluate(() => (globalThis as any).__ldbFixtureAccountReady), {
+    timeout: 30_000, message: 'Renderer startup must finish activating its account settings before fixture writes',
+  }).toBe(true);
   accountId = await page.evaluate(async ({ login, imageSavePath }) => {
     const result = await (window as any).api.addBlogAccount('LDB E2E 계정', '카테고리 표시 이름', login, 'not-a-real-password', {});
     if (!result.success || !result.account?.id) throw new Error('Fixture account creation failed');
-    // Match the isolated license identity used by asynchronous renderer startup.
-    const license = await (window as any).api.getLicense();
-    const fixtureUser = license?.license?.userId || await (window as any).api.getDeviceId();
-    if (!fixtureUser) throw new Error('Isolated license identity missing');
-    await (window as any).api.saveConfig({ __userId: fixtureUser, ldbBridgeEnabled: true, customImageSavePath: imageSavePath });
+    // Use the account scope startup has already activated, without resetting its config cache.
+    if (!(window as any).__accountSettings?.getCurrentUserId()) throw new Error('Isolated account scope missing');
+    await (window as any).api.saveConfig({ ldbBridgeEnabled: true, customImageSavePath: imageSavePath });
     return result.account.id;
   }, { login: fixtureLogin, imageSavePath: customImageSavePath });
-  const credentials = await page.evaluate(() => (window as any).api.getLdbBridgeToken());
-  expect(credentials.ok).toBe(true);
-  token = credentials.token;
+  await expect.poll(async () => {
+    const state = await page.evaluate(async () => {
+      const api = (window as any).api;
+      const credentials = await api.getLdbBridgeToken();
+      const config = await api.getConfig();
+      return { ok: credentials.ok, enabled: credentials.enabled, token: credentials.token,
+        configured: config.ldbBridgeEnabled, imagePath: config.customImageSavePath };
+    });
+    token = state.token;
+    // Assertion diagnostics deliberately exclude the bearer token.
+    return { ok: state.ok, enabled: state.enabled, tokenPresent: Boolean(token),
+      configured: state.configured, imagePath: state.imagePath };
+  }, { timeout: 30_000, message: 'The enabled bridge must be ready in the activated fixture account' }).toEqual({
+    ok: true, enabled: true, tokenPresent: true, configured: true, imagePath: customImageSavePath,
+  });
   await expect.poll(() => app.evaluate(() => Number(process.env.LDB_E2E_PORT || 0))).toBeGreaterThan(0);
   const port = await app.evaluate(() => Number(process.env.LDB_E2E_PORT || 0));
   expect(port).not.toBe(47630);
