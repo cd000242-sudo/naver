@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T04:00:02.004Z",
+ "builtAt": "2026-12-11T04:10:05.591Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,195 +11,66 @@
  "measured": 28,
  "candidates": [
   {
-   "keyword": "조희대 탄핵심판",
+   "keyword": "강금실 국정원장 후보자",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 45,
+   "articles90": 56,
    "recent20": 8,
-   "press": 40,
-   "firstArticleAt": "2026-12-11T02:31:00.000Z",
+   "press": 30,
+   "firstArticleAt": "2026-12-11T02:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "여야, 조희대 탄핵 놓고 정면충돌...“헌법 위반 책임” vs “사법부 장...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-11T03:58:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74300"
+     "title": "강금실 \"국정원, 美와 정보협력 협의 중…취임 시 방미부터\"(종합)",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-11T04:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000560863?sid=100"
     },
     {
-     "title": "대자보도 쏟아진다…조희대 탄핵심판에 대학가도 반발 [세상&]",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-11T03:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002735847?sid=102"
+     "title": "강금실 \"北, 안보 위협 하나 협력 대상이기도…부인할 수 없어\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T04:02:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000447"
     },
     {
-     "title": "민주 \"조희대, 여론 향한 변론 멈추고 헌재 심판 성실히 임해야\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T03:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445409?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "강금실 국정원장 후보자",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 61,
-   "recent20": 5,
-   "press": 33,
-   "firstArticleAt": "2026-12-11T02:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강금실, '친중' 논란에 \"미국과도 많은 교류…취임 시 방미 우선 추진\"",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-11T03:58:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261211508168?OutUrl=naver"
-    },
-    {
-     "title": "강금실 \"한반도 비핵화 포기할 수 없는 목표…한미 정보협력 강화\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-11T03:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195233?sid=100"
-    },
-    {
-     "title": "강금실, '친중' 논란에 \"미국과도 많은 교류…반미 전혀 아냐\"(종합)",
+     "title": "[뉴스1 PICK] '친중' 논란' 강금실, \"미국과도 많은 교류…반미 성향 없...",
      "press": "news1.kr",
-     "publishedAt": "2026-12-11T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009340235?sid=100"
+     "publishedAt": "2026-12-11T04:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009340260?sid=100"
     }
    ]
   },
   {
-   "keyword": "강유정 인사청문회",
+   "keyword": "강유정 교통법규 위반",
    "sources": [
     "daum"
    ],
-   "articles90": 68,
+   "articles90": 22,
    "recent20": 4,
-   "press": 28,
-   "firstArticleAt": "2026-12-11T02:43:00.000Z",
+   "press": 21,
+   "firstArticleAt": "2026-12-11T02:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "강유정, '교통법규 상습 위반' 여야 질타에 \"송구하다\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-11T04:06:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449200"
+    },
+    {
+     "title": "강유정 명의 차량 '교통법규 위반 26건'…배현진 \"누가 운전했나\"",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-11T04:02:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321999"
+    },
     {
      "title": "여야, 강유정 교통법규 위반 이력 한목소리 질타",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-11T03:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002445411?sid=100"
-    },
-    {
-     "title": "강유정, 26차례 교통법규 위반에 \"모두 제가 운전한 건 아니지만 송구\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-11T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000560861?sid=100"
-    },
-    {
-     "title": "강유정 \"교통법규 위반 송구\"…세금 체납엔 \"납부했지만 불찰\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T03:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016493896?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "20대 일자리 감소",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 28,
-   "recent20": 1,
-   "press": 28,
-   "firstArticleAt": "2026-12-11T02:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "일자리 24만개 늘었지만…청년 줄고 고령층은 늘어",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-11T03:42:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612110089?mtm_campaign=naver"
-    },
-    {
-     "title": "정년 연장 논의 한창인데… 20대는 들어갈 자리부터 줄었다",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-11T03:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087883?sid=101"
-    },
-    {
-     "title": "작년 건설업 일자리 11만개 줄어 역대 최대 감소 … 20대 고용도 3년째 ...",
-     "press": "worktoday.co.kr",
-     "publishedAt": "2026-12-11T03:30:00.000Z",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93649"
-    }
-   ]
-  },
-  {
-   "keyword": "이 대통령 지지율 35% 최저",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-11T02:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "갤럽 \"이 대통령 국정지지율 35%…취임 뒤 최저치\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T03:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935291?sid=100"
-    },
-    {
-     "title": "李대통령 국정 긍정률 35%…취임 후 바닥 찍었다",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-11T03:44:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261211500130"
-    },
-    {
-     "title": "[속보] 李대통령 지지율 35% 취임 후 최저…한준호 부적합 54% [한국갤럽...",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-11T03:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136189?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 사퇴 촉구",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 20,
-   "recent20": 0,
-   "press": 16,
-   "firstArticleAt": "2026-12-11T02:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국민의힘 \"끝까지 비루한 거짓말·변명\"…한준호 지명철회 요구",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-11T03:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409818?sid=100"
-    },
-    {
-     "title": "참여연대, 한준호 자진 사퇴 촉구 … \"인사검증 실패의 책임은 李 대통...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-11T03:38:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/11/2026121150152.html"
-    },
-    {
-     "title": "국힘, 한준호 사퇴 압박…\"헌혈과 골수 이식 헷갈려 하는 사람 어딨나\"",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-11T03:32:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173980"
     }
    ]
   },
@@ -208,10 +79,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 17,
+   "articles90": 15,
    "recent20": 0,
-   "press": 16,
-   "firstArticleAt": "2026-12-11T02:32:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-11T02:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -236,34 +107,66 @@
    ]
   },
   {
-   "keyword": "현대차그룹, 협력사에 8.5조 지원",
+   "keyword": "한준호 사퇴 촉구",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-11T02:34:00.000Z",
+   "articles90": 17,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-11T02:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현대차그룹, 미래차·AI 전환에 8.5조투입…정부·유관기관과 상생협약...",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-11T03:56:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=731633"
+     "title": "한준호 후보자 사퇴 촉구 기자회견하는 국민의힘 행안위",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T04:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009340266?sid=100"
     },
     {
-     "title": "현대차그룹, 8.5조원 상생 지원… 부품사 경쟁력 키운다",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-11T03:50:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456735"
+     "title": "한준호 후보자 사퇴 촉구 기자회견하는 野 행안위",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T04:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009340265?sid=100"
     },
     {
-     "title": "현대차그룹, 협력사 미래차 전환에 8.5조 원 지원…정부와 상생협력 강...",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-11T03:40:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173983"
+     "title": "野 행안위, 한준호 후보자 사퇴 촉구 기자회견",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T04:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009340267?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "현대차, 협력사 미래차 8.5조 지원",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-11T02:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정의선 현대차그룹, 8.5조 상생 지원…협력사 미래차·AI 전환 속도 높인...",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-12-11T04:06:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065583785527947"
+    },
+    {
+     "title": "현대차 상생자금 8.5조 푼다…지역사회·소상공인까지",
+     "press": "newstree.kr",
+     "publishedAt": "2026-12-11T03:26:00.000Z",
+     "link": "https://www.newstree.kr/article/view/ntr202612110014"
+    },
+    {
+     "title": "현대차그룹, 2030년까지 8.5조원 상생 지원…미래차 생태계 강화",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-11T03:22:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368829"
     }
    ]
   },
@@ -272,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-11T02:34:00.000Z",
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-11T03:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -300,141 +203,114 @@
    ]
   },
   {
-   "keyword": "김건모 10년 솔파미레도시라솔",
+   "keyword": "LG전자 직원 징역 8년",
    "sources": [
     "nate"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-11T02:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김건모, 10년 만에 직접 쓴 노래…'솔파미레도시라솔' 15일 공개",
-     "press": "gpkorea.com",
-     "publishedAt": "2026-12-11T03:22:00.000Z",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149550"
-    },
-    {
-     "title": "김건모, 10년 만에 자작곡 발표…35년 음악 인생 담은 '솔파미레도시라...",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-11T03:16:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631049"
-    },
-    {
-     "title": "김건모 노래, 10년 만에 자작곡",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-11T03:08:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298820"
-    }
-   ]
-  },
-  {
-   "keyword": "사이드카",
-   "sources": [
-    "signal.bz",
-    "google"
    ],
    "articles90": 7,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T02:39:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-11T02:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스피 장 초반 4% 급락…매도 사이드카",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-11T03:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311506?sid=101"
+     "title": "‘LG전자 흉기난동’ 직원 2명 중상…협력사 직원 징역 8년",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-11T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571876?sid=102"
     },
     {
-     "title": "미국발 '긴축 공포'에 코스피 급락‥매도 사이드카",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-11T03:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541513?sid=101"
+     "title": "'LG전자 흉기난동' 협력업체 직원, 1심 징역 8년",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-11T03:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219353?sid=102"
     },
     {
-     "title": "사이드카 \"저 또 왔어요...ㅎㅎ\" [자막뉴스]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T03:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445395?sid=101"
+     "title": "‘LG전자 흉기난동’ 협력업체 직원, 1심서 징역 8년",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-11T02:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708127?sid=102"
     }
    ]
   },
   {
-   "keyword": "송미령 장관 우박 피해 점검",
+   "keyword": "노경필 대법원장 탄핵 입장",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-11T02:31:00.000Z",
+   "firstArticleAt": "2026-12-11T02:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "우박피해 제주현장 찾은 송미령 장관…농가들 '특별재난지역·보험개선...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T03:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014378089?sid=102"
+     "title": "노경필 법원행정처장 \"대법원장 직무 정지, 사법 독립 토대 훼손\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-11T03:58:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456695"
     },
     {
-     "title": "송미령 장관, 제주 우박 피해 농가 방문…\"신속한 복구 지원할 것\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-11T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219352?sid=103"
+     "title": "초유의 대법원장 직무정지에 법관들 “헌정질서 위협”, “법원 어용기...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-11T03:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735841?sid=102"
     },
     {
-     "title": "제주 우박 피해 농가에 복구비·저리 융자…감귤 가공수매 검토",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-11T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006423960?sid=101"
+     "title": "노경필 법원행정처장 \"조희대 대법원장 탄핵, 사법 독립 토대 훼손… 비...",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-11T03:08:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568088"
     }
    ]
   },
   {
-   "keyword": "쌍둥이 판다 루이 후이바오",
+   "keyword": "에메리 감독, 빌라 2031년까지",
    "sources": [
     "nate"
    ],
-   "articles90": 26,
+   "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-11T02:32:00.000Z",
+   "firstArticleAt": "2026-12-11T02:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'루이·후이야, 잘 가'",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014377914?sid=102"
+     "title": "[EPL] '유로파리그 5회 우승' 에메리 감독, 2031년까지 애스턴 빌라와 동...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T03:25:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000457"
     },
     {
-     "title": "루이·후이바오의 마지막 인사",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014377919?sid=102"
+     "title": "[오피셜] 맨유가 원했던 '유로파의 왕' 에메리, 결국 애스턴 빌라 택했...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-11T03:18:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/445/0000497863"
     },
     {
-     "title": "중국으로 떠나는 쌍둥이 판다 루이·후이바오",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014377921?sid=102"
+     "title": "'유로파의 왕' 에메리 감독, 애스턴 빌라와 2031년까지 계약 연장",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-11T02:54:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110324595726"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1297,
-  "matched": 608,
-  "avgLeadMin": 508,
+  "flagged": 1298,
+  "matched": 609,
+  "avgLeadMin": 507,
   "recent": [
+   {
+    "keyword": "사이드카",
+    "hitKeyword": "코스피 급락 사이드카",
+    "hitAt": "2026-12-11T13:00:00+09:00",
+    "leadMin": 50
+   },
    {
     "keyword": "UAE 유조선 피격",
     "hitKeyword": "이지호 UAE 파병 자원",
@@ -486,12 +362,6 @@
    {
     "keyword": "12월 수출 377억달러",
     "hitKeyword": "12월 초 수출 최대",
-    "hitAt": "2026-12-11T11:00:00+09:00",
-    "leadMin": 22
-   },
-   {
-    "keyword": "김다현, 대학 진학 포기하고 미래 설계",
-    "hitKeyword": "김다현 대학 진학 포기",
     "hitAt": "2026-12-11T11:00:00+09:00",
     "leadMin": 22
    }
