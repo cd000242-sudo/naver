@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T22:41:41.940Z",
+ "builtAt": "2026-12-11T22:51:45.568Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 32,
-   "recent20": 8,
-   "press": 30,
+   "articles90": 33,
+   "recent20": 5,
+   "press": 31,
    "firstArticleAt": "2026-12-11T21:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "반도체 반등에 나스닥 1.09% 상승, 유가 6% 급락에 다우는 하락",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-11T22:50:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779906"
+    },
     {
      "title": "뉴욕증시, 기술주 반발매수로 나스닥 1.1%↑ 이스라엘 네타냐후 퇴진에...",
      "press": "smedaily.co.kr",
@@ -33,12 +39,6 @@
      "press": "biz.sbs.co.kr",
      "publishedAt": "2026-12-11T22:37:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/374/0000548953?sid=101"
-    },
-    {
-     "title": "뉴욕 증시, 기술주 중심 매수 유입되며 혼조 마감",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T22:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445735?sid=104"
     }
    ]
   },
@@ -47,51 +47,77 @@
    "sources": [
     "google"
    ],
-   "articles90": 16,
+   "articles90": 17,
    "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-12-11T21:15:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-11T21:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"이 날씨에 패딩이냐\" 따뜻한 겨울, 차가운 소비심리 [주末머니]",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-11T22:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855441?sid=101"
+     "title": "오래된 수건은 일단 현관에 가져가세요...겨울에 '이 방법' 딱이네요 [위...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-11T22:50:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1180154"
     },
     {
-     "title": "서울엔 겨울장마, 강원 설국…김윤석·구교환도 갇힌 '폭설' [황덕현의...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T22:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341213?sid=110"
+     "title": "“겨울방학에 뭐 할까?”…서울 자치구 캠프·특강 한눈에 [지금 우리 동...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-11T22:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182482?sid=102"
     },
     {
-     "title": "[패션&뷰티] 머리 말리는 시간도 줄인다…겨울철 헤어케어의 진화",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T22:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341215?sid=101"
+     "title": "겨울밤 땅속에서 ‘쿵’…급격한 냉각이 부르는 빙진",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-12-11T22:46:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=420627"
     }
    ]
   },
   {
-   "keyword": "트럼프 푸틴, 연말 휴전 동의",
+   "keyword": "굿파트너 2",
    "sources": [
     "nate"
    ],
+   "articles90": 10,
+   "recent20": 4,
+   "press": 10,
+   "firstArticleAt": "2026-12-11T21:50:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'굿파트너2' 지승현, 장나라 분노 유발 '두번째 배신'...자체 최고 14.8%...",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-11T22:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021657"
+    },
+    {
+     "title": "장나라, 어디까지 올라갈래? ‘굿파트너2’ 또 자체최고시청률 경신 ’...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-11T22:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652493"
+    },
+    {
+     "title": "‘굿파트너2’ 장나라, 김지상에 또 배신당했다…시청률 14.8%↑ 자체 최...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-11T22:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154592"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 푸틴 휴전 합의",
+   "sources": [
+    "signal.bz"
+   ],
    "articles90": 9,
-   "recent20": 1,
+   "recent20": 0,
    "press": 9,
    "firstArticleAt": "2026-12-11T21:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "트럼프 \"푸틴과 생산적 대화…연말연초 두 차례 휴전 동의\"",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-11T22:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275949?sid=104"
-    },
     {
      "title": "러, 우크라 대공습‥\"푸틴, 연말연초 휴전 동의\"",
      "press": "imnews.imbc.com",
@@ -103,38 +129,12 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-11T21:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004219531?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 5,
-   "press": 8,
-   "firstArticleAt": "2026-12-11T21:50:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘굿파트너2’ 장나라, 김지상에 또 배신당했다…시청률 14.8%↑ 자체 최...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-11T22:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001154592"
     },
     {
-     "title": "‘굿파트너2’ 장나라 “딱 2년” 당부에 지승현 “걱정 마”…결국 미...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-11T22:32:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182622"
-    },
-    {
-     "title": "'굿파트너2' 장나라X김혜윤, '이혼지연' 계획→충격의 두번째 배신 '16.4...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-11T22:30:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789177"
+     "title": "트럼프 \"푸틴과 연말 연초 휴전 합의\"...푸틴·젤렌스키도 휴전 확인",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-11T21:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142601?sid=104"
     }
    ]
   },
@@ -206,7 +206,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1332,
+  "flagged": 1329,
   "matched": 597,
   "avgLeadMin": 512,
   "recent": [
