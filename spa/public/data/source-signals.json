@@ -8,39 +8,18 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "코스피 4% 급락 매도 발동",
-          "title": "코스피 4% 급락 매도 발동",
-          "rawKeyword": "코스피 4% 급락 매도 발동",
+          "keyword": "헌재 조희대 탄핵심판 브리핑",
+          "title": "헌재 조희대 탄핵심판 브리핑",
+          "rawKeyword": "헌재 조희대 탄핵심판 브리핑",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
           "expansions": [
-            "코스피 급락",
-            "코스피 급락 이유",
-            "코스피랩",
-            "코스피지수",
-            "코스피 야간선물",
-            "코스피200",
-            "코스피 코스닥 뜻",
-            "코스피 뜻"
-          ],
-          "expansionSeed": "코스피"
-        },
-        {
-          "id": "naver-2",
-          "rank": 2,
-          "keyword": "조희대 탄핵 기각 촉구",
-          "title": "조희대 탄핵 기각 촉구",
-          "rawKeyword": "조희대 탄핵 기각 촉구",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "naver",
-          "expansions": [
             "조희대 탄핵",
             "조희대 탄핵 이유",
-            "조희대 탄핵안",
             "조희대 대법원장",
             "조희대 임기",
+            "조희대 탄핵안",
             "조희대고향",
             "조희대 나무위키",
             "조희대프로필"
@@ -48,76 +27,34 @@
           "expansionSeed": "조희대"
         },
         {
+          "id": "naver-2",
+          "rank": 2,
+          "keyword": "강금실 국정원장 후보자",
+          "title": "강금실 국정원장 후보자",
+          "rawKeyword": "강금실 국정원장 후보자",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "naver",
+          "expansions": [
+            "국정원장 강금실",
+            "국정원장 후보자",
+            "강금실프로필",
+            "강금실 나무위키",
+            "강금실 자녀",
+            "강금실 중국",
+            "강금실 학력",
+            "강금실고향"
+          ],
+          "expansionSeed": "강금실"
+        },
+        {
           "id": "naver-3",
           "rank": 3,
-          "keyword": "헌재 방문 국힘 지도부",
-          "title": "헌재 방문 국힘 지도부",
-          "rawKeyword": "헌재 방문 국힘 지도부",
+          "keyword": "이재명 체코 부총리 접견",
+          "title": "이재명 체코 부총리 접견",
+          "rawKeyword": "이재명 체코 부총리 접견",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 98,
-          "source": "naver",
-          "expansions": [
-            "헌재소장",
-            "헌재 탄핵",
-            "헌재 뜻",
-            "김용준 헌재소장",
-            "헌재 재판관",
-            "헌재 재판관 수",
-            "헌재 기각",
-            "헌재법"
-          ],
-          "expansionSeed": "헌재"
-        },
-        {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "한준호 사퇴 요구와 신상털기 우려",
-          "title": "한준호 사퇴 요구와 신상털기 우려",
-          "rawKeyword": "한준호 사퇴 요구와 신상털기 우려",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "한준호 사퇴",
-            "한준호 나무위키",
-            "행안부장관 한준호",
-            "한준호 아나운서",
-            "한준호의원",
-            "한준호 학력",
-            "한준호 프로필",
-            "한준호 국회의원"
-          ],
-          "expansionSeed": "한준호"
-        },
-        {
-          "id": "naver-5",
-          "rank": 5,
-          "keyword": "수능 성적표 배부",
-          "title": "수능 성적표 배부",
-          "rawKeyword": "수능 성적표 배부",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "수능 성적표 배부일",
-            "수능 성적표 배부일 재수생",
-            "수능 성적표 배부 시간",
-            "수능 성적표 배부일 시간",
-            "수능 성적표 배부일 언제",
-            "2027 수능 성적표 배부일",
-            "재수생 수능 성적표 배부",
-            "수능 성적표 배부일 학교"
-          ],
-          "expansionSeed": "수능 성적표 배부"
-        },
-        {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "이재명 지지율 최저치",
-          "title": "이재명 지지율 최저치",
-          "rawKeyword": "이재명 지지율 최저치",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
           "source": "naver",
           "expansions": [
             "이재명 지지율",
@@ -132,88 +69,137 @@
           "expansionSeed": "이재명"
         },
         {
+          "id": "naver-4",
+          "rank": 4,
+          "keyword": "대기 오염",
+          "title": "대기 오염",
+          "rawKeyword": "대기 오염",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "naver",
+          "expansions": [
+            "대기 오염 사례",
+            "대기 오염 원인",
+            "대기 오염의 사례",
+            "대기 오염 사례 기사",
+            "대기 오염의 원인",
+            "대기 오염의 영향",
+            "대기 오염의 문제점",
+            "대기 오염의 심각성"
+          ],
+          "expansionSeed": "대기 오염"
+        },
+        {
+          "id": "naver-5",
+          "rank": 5,
+          "keyword": "사이드카",
+          "title": "사이드카",
+          "rawKeyword": "사이드카",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "naver",
+          "expansions": [
+            "사이드카 뜻",
+            "매도 사이드카",
+            "사이드카 칵테일",
+            "매수 사이드카",
+            "모닝사이드카페",
+            "청라 어롱사이드 카페",
+            "주식 사이드카",
+            "코스피 사이드카"
+          ],
+          "expansionSeed": "사이드카"
+        },
+        {
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "수능 성적표 배부 날",
+          "title": "수능 성적표 배부 날",
+          "rawKeyword": "수능 성적표 배부 날",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "수능 성적표 배부 날짜"
+          ],
+          "expansionSeed": "수능 성적표 배부 날"
+        },
+        {
           "id": "naver-7",
           "rank": 7,
-          "keyword": "야구 fa",
-          "title": "야구",
-          "rawKeyword": "야구",
+          "keyword": "조권 구용규",
+          "title": "조권",
+          "rawKeyword": "조권",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "naver",
           "expansions": [
-            "야구 fa",
-            "야구 순위",
-            "프로야구 fa",
-            "야구 일정",
-            "불꽃야구",
-            "야구 드라마",
-            "프로야구",
-            "펨코 야구"
+            "조권 구용규",
+            "조권 동성",
+            "조권 젠더리스",
+            "조권 나무위키",
+            "조권 괄사",
+            "조권 양성",
+            "조권 목견인기",
+            "2am 조권"
           ],
-          "expansionSeed": "야구"
+          "expansionSeed": "조권"
         },
         {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "강금실 인사청문회",
-          "title": "강금실 인사청문회",
-          "rawKeyword": "강금실 인사청문회",
+          "keyword": "혜리 시상식 태도 사과",
+          "title": "혜리 시상식 태도 사과",
+          "rawKeyword": "혜리 시상식 태도 사과",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "강금실 인사청문회",
-            "강금실프로필",
-            "강금실 나무위키",
-            "강금실 자녀",
-            "강금실 중국",
-            "강금실 학력",
-            "국정원장 강금실",
-            "강금실고향"
+            "혜리 나무위키",
+            "혜리 류준열",
+            "혜리 우태",
+            "혜리 드라마",
+            "혜리 음문석",
+            "사과영양성분",
+            "꿀사과",
+            "청송사과"
           ],
-          "expansionSeed": "강금실"
+          "expansionSeed": "혜리"
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "지드래곤 계약 사실무근",
-          "title": "지드래곤 계약 사실무근",
-          "rawKeyword": "지드래곤 계약 사실무근",
+          "keyword": "최정 fa",
+          "title": "최정",
+          "rawKeyword": "최정",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "지드래곤 장발",
-            "지드래곤 나무위키",
-            "지드래곤 소속사",
-            "지드래곤 마마",
-            "지드래곤 노래",
-            "지드래곤 차",
-            "지드래곤 집",
-            "지드래곤 사주"
+            "최정훈",
+            "최정원",
+            "최정 fa",
+            "한지민 최정훈",
+            "최정 나무위키",
+            "최정윤",
+            "최정민",
+            "최저임금 2026"
           ],
-          "expansionSeed": "지드래곤"
+          "expansionSeed": "최정"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "엔키화이트햇",
-          "title": "엔키화이트햇",
-          "rawKeyword": "엔키화이트햇",
+          "keyword": "위성락",
+          "title": "위성락",
+          "rawKeyword": "위성락",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "엔키화이트햇 공모주",
-            "엔키화이트햇 수요예측",
-            "엔키화이트햇 상장",
-            "엔키화이트햇 상장일",
-            "엔키화이트햇 공모주 청약",
-            "엔키화이트햇 주가",
-            "엔키화이트햇 공모가",
-            "엔키화이트햇 균등"
+            "위성락고향"
           ],
-          "expansionSeed": "엔키화이트햇"
+          "expansionSeed": "위성락"
         }
       ]
     },
@@ -440,106 +426,107 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "코스피 매도 사이드카",
-          "title": "코스피 매도 사이드카",
-          "rawKeyword": "코스피 매도 사이드카",
+          "keyword": "김건모 10년 자작곡",
+          "title": "김건모 10년 자작곡",
+          "rawKeyword": "김건모 10년 자작곡",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "코스피 매도 사이드카 뜻",
-            "코스피 매도 사이드카 발동",
-            "코스피 매도 사이드카란",
-            "코스피 매도 사이드카 횟수",
-            "코스피 매도 사이드카 기준",
-            "코스피 매도 사이드카 조건",
-            "코스피 매도 사이드카 발동 조건"
+            "김건모 콘서트",
+            "김건모 와이프",
+            "김건모 엄마",
+            "김건모 노래",
+            "김건모 잘못된 만남",
+            "김건모 어제보다",
+            "김건모 핑계",
+            "김건모 광주콘서트"
           ],
-          "expansionSeed": "코스피 매도 사이드카"
+          "expansionSeed": "김건모"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "강금실 국정원장 후보자",
-          "title": "강금실 국정원장 후보자",
-          "rawKeyword": "강금실 국정원장 후보자",
+          "keyword": "취임 후 최저",
+          "title": "취임 후 최저",
+          "rawKeyword": "취임 후 최저",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "국정원장 강금실",
-            "국정원장 후보자",
-            "강금실프로필",
-            "강금실 나무위키",
-            "강금실 자녀",
-            "강금실 중국",
-            "강금실 학력",
-            "강금실고향"
+            "취임 뜻",
+            "이취임식",
+            "취임식",
+            "취임사",
+            "개업화분 취임",
+            "이취임",
+            "취임 화분",
+            "국세청장 취임식"
           ],
-          "expansionSeed": "강금실"
+          "expansionSeed": "취임"
         },
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "주택공급통합지원센터 한성숙 총리",
-          "title": "주택공급통합지원센터 한성숙 총리",
-          "rawKeyword": "주택공급통합지원센터 한성숙 총리",
+          "keyword": "쌍둥이 판다 루이 후이바오",
+          "title": "쌍둥이 판다 루이 후이바오",
+          "rawKeyword": "쌍둥이 판다 루이 후이바오",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "한성숙 국무총리",
-            "국무총리",
-            "일본 총리",
-            "이스라엘 총리",
-            "아베 총리",
-            "김민석 국무총리",
-            "프랑스 총리",
-            "영국 총리"
+            "루이바오 후이바오",
+            "루이후이바오",
+            "쌍둥이자리",
+            "쌍둥이 돼지국밥",
+            "쌍둥이",
+            "쌍둥이횟집",
+            "쌍둥이네",
+            "샴쌍둥이"
           ],
-          "expansionSeed": "한성숙"
+          "expansionSeed": "쌍둥"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "수능 성적표",
-          "title": "수능 성적표",
-          "rawKeyword": "수능 성적표",
+          "keyword": "SSG 오태곤 기부",
+          "title": "SSG 오태곤 기부",
+          "rawKeyword": "SSG 오태곤 기부",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "수능 성적표 배부일",
-            "수능 성적표 조회",
-            "수능 성적표 보는법",
-            "수능 성적표 발급",
-            "재수생 수능 성적표",
-            "재수생 수능 성적표 수령",
-            "수능 성적표 조회 모바일",
-            "수능 성적표 배부"
+            "오태곤 fa",
+            "오태곤 등장곡",
+            "연예인기부",
+            "기부단체",
+            "기부팔찌",
+            "기부금영수증발급명세서",
+            "기부영어로",
+            "물품기부"
           ],
-          "expansionSeed": "수능 성적표"
+          "expansionSeed": "오태곤"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "헌재 조희대 탄핵심판",
-          "title": "헌재 조희대 탄핵심판",
-          "rawKeyword": "헌재 조희대 탄핵심판",
+          "keyword": "우박 송미령 장관",
+          "title": "우박 송미령 장관",
+          "rawKeyword": "우박 송미령 장관",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "조희대 탄핵",
-            "조희대 탄핵 이유",
-            "조희대 대법원장",
-            "조희대 임기",
-            "조희대 탄핵안",
-            "조희대고향",
-            "조희대 나무위키",
-            "조희대프로필"
+            "제주도 우박",
+            "우박 뜻",
+            "우박 원인",
+            "광주 우박",
+            "제주 우박",
+            "우박 이유",
+            "우박 영어로",
+            "제주도 우박 피해"
           ],
-          "expansionSeed": "조희대"
+          "expansionSeed": "우박"
         }
       ]
     },
@@ -2049,11 +2036,417 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "기은수, 김도훈 엄마 된다..'은퇴요원+관리팀' 합류",
+          "title": "기은수, 김도훈 엄마 된다..'은퇴요원+관리팀' 합류",
+          "rawKeyword": "기은수, 김도훈 엄마 된다..'은퇴요원+관리팀' 합류",
+          "description": "스타뉴스 최신 기사 · 기은수, 김도훈 엄마 된다..'은퇴요원+관리팀' 합류",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121111503472235",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "김도훈 배우",
+            "김도훈 투어스",
+            "김도훈 나무위키",
+            "김도훈 감독",
+            "오나라 김도훈",
+            "김도훈 군대",
+            "김도훈 작가",
+            "김도훈 무빙"
+          ],
+          "expansionSeed": "김도훈",
+          "ago": "16분 전",
+          "agoMinutes": 16,
+          "publishedLabel": "2026-12-11T02:52:06.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121111503472235_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "기은수, 김도훈 엄마 된다..'은퇴요원+관리팀' 합류 최신 이슈와 핵심 내용 정리",
+              "home": "기은수, 김도훈 엄마 된다..'은퇴요원+관리팀' 합류, 기은수, 김도훈 엄마 된다..'은퇴요원+관리팀' 합류 관련 확인할 점",
+              "topic": "기은수, 김도훈 엄마 된다..'은퇴요원+관리팀' 합류",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 기은수, 김도훈 엄마 된다..'은퇴요원+관리팀' 합류",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/11/2026121111503472235",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121111503472235_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "기은수, 김도훈 엄마 된다..'은퇴요원+관리팀' 합류"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-11T03:10:14.771Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
+          "keyword": "어차피 대상은 '김부장'?..진짜 차원이 다르다, '2026 SBS 연기대상' 역대급 흥행작 풍년",
+          "title": "어차피 대상은 '김부장'?..진짜 차원이 다르다, '2026 SBS 연기대상' 역대급 흥행작 풍년",
+          "rawKeyword": "어차피 대상은 '김부장'?..진짜 차원이 다르다, '2026 SBS 연기대상' 역대급 흥행작 풍년",
+          "description": "스타뉴스 최신 기사 · 어차피 대상은 '김부장'?..진짜 차원이 다르다, '2026 SBS 연기대상' 역대급 흥행작 풍년",
+          "priority": 99,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121111155098766",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "어짜피 어차피",
+            "어차피 어짜피",
+            "어차피 뜻",
+            "어차피떠난사람",
+            "어차피 영어로",
+            "어차피조연인데",
+            "어차피한번 살아",
+            "어차피잘될놈"
+          ],
+          "expansionSeed": "어차피",
+          "ago": "30분 전",
+          "agoMinutes": 30,
+          "publishedLabel": "2026-12-11T02:38:03.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121111155098766_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "어차피 대상은 '김부장'?..진짜 차원이 다르다, '2026 SBS 연기대상' 역대급 흥행작 풍년 최신 이슈와 핵심 내용 정리",
+              "home": "어차피 대상은 '김부장'?..진짜 차원이 다르다, '2026 SBS 연기대상' 역대급 흥행작 풍년, 어차피 대상은 '김부장'?..진짜 차원이 다르다, '2026 SBS 연기대상' 역대급 흥행작 풍년 관련 확인할 점",
+              "topic": "어차피 대상은 '김부장'?..진짜 차원이 다르다, '2026 SBS 연기대상' 역대급 흥행작 풍년",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 어차피 대상은 '김부장'?..진짜 차원이 다르다, '2026 SBS 연기대상' 역대급 흥행작 풍년",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/11/2026121111155098766",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121111155098766_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "어차피 대상은 '김부장'?..진짜 차원이 다르다, '2026 SBS 연기대상' 역대급 흥행작 풍년"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-11T03:10:14.771Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
+          "keyword": "이서진, 류현진♥배지현 결혼 조언에 \"난 사과의 아이콘\" 공감",
+          "title": "이서진, 류현진♥배지현 결혼 조언에 \"난 사과의 아이콘\" 공감",
+          "rawKeyword": "이서진, 류현진♥배지현 결혼 조언에 \"난 사과의 아이콘\" 공감",
+          "description": "스타뉴스 최신 기사 · 이서진, 류현진♥배지현 결혼 조언에 \"난 사과의 아이콘\" 공감",
+          "priority": 98,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/11/2026121111320924823",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "공감 뜻",
+            "공감세포",
+            "공감헤어",
+            "ebs 공감",
+            "공감 영어로",
+            "수면공감",
+            "홍대공감",
+            "이오공감"
+          ],
+          "expansionSeed": "이서진",
+          "ago": "31분 전",
+          "agoMinutes": 31,
+          "publishedLabel": "2026-12-11T02:37:50.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121111320924823_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "이서진, 류현진♥배지현 결혼 조언에 \"난 사과의 아이콘\" 공감 최신 이슈와 핵심 내용 정리",
+              "home": "이서진, 류현진♥배지현 결혼 조언에 \"난 사과의 아이콘\" 공감, 이서진, 류현진♥배지현 결혼 조언에 \"난 사과의 아이콘\" 공감 관련 확인할 점",
+              "topic": "이서진, 류현진♥배지현 결혼 조언에 \"난 사과의 아이콘\" 공감",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 이서진, 류현진♥배지현 결혼 조언에 \"난 사과의 아이콘\" 공감",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/11/2026121111320924823",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121111320924823_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "이서진, 류현진♥배지현 결혼 조언에 \"난 사과의 아이콘\" 공감"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-11T03:10:14.771Z"
+          }
+        },
+        {
+          "id": "issue-4",
+          "rank": 4,
+          "keyword": "스트레이키즈 '건강 관리 잘 하세요!'",
+          "title": "스트레이키즈 '건강 관리 잘 하세요!'",
+          "rawKeyword": "스트레이키즈 '건강 관리 잘 하세요!'",
+          "description": "스타뉴스 최신 기사 · 스트레이키즈 '건강 관리 잘 하세요!'",
+          "priority": 97,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/music/2026/12/11/2026121111290767436",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "스트레이키즈 현진",
+            "스트레이키즈 필릭스",
+            "스트레이키즈 콘서트",
+            "스트레이키즈 한",
+            "스트레이키즈 나무위키",
+            "스트레이키즈 리노",
+            "스트레이키즈 창빈",
+            "스트레이키즈 승민"
+          ],
+          "expansionSeed": "하세요",
+          "ago": "38분 전",
+          "agoMinutes": 38,
+          "publishedLabel": "2026-12-11T02:30:50.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121111290767436_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "스트레이키즈 '건강 관리 잘 하세요!' 최신 이슈와 핵심 내용 정리",
+              "home": "스트레이키즈 '건강 관리 잘 하세요!', 스트레이키즈 '건강 관리 잘 하세요!' 관련 확인할 점",
+              "topic": "스트레이키즈 '건강 관리 잘 하세요!'",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 스트레이키즈 '건강 관리 잘 하세요!'",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/music/2026/12/11/2026121111290767436",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121111290767436_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "스트레이키즈 '건강 관리 잘 하세요!'"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-11T03:10:14.771Z"
+          }
+        },
+        {
+          "id": "issue-5",
+          "rank": 5,
+          "keyword": "브아걸 제아, 라이브 공연 돌연 연기 \"발치 때문..발음 샌다\"",
+          "title": "브아걸 제아, 라이브 공연 돌연 연기 \"발치 때문..발음 샌다\"",
+          "rawKeyword": "브아걸 제아, 라이브 공연 돌연 연기 \"발치 때문..발음 샌다\"",
+          "description": "스타뉴스 최신 기사 · 브아걸 제아, 라이브 공연 돌연 연기 \"발치 때문..발음 샌다\"",
+          "priority": 96,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121111241020727",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "브아걸 가인",
+            "브아걸 나무위키",
+            "브아걸 제아",
+            "브아걸 미료",
+            "브아걸 love",
+            "브아걸 나르샤",
+            "브아걸 어쩌다",
+            "브아걸 노래"
+          ],
+          "expansionSeed": "브아걸",
+          "ago": "38분 전",
+          "agoMinutes": 38,
+          "publishedLabel": "2026-12-11T02:30:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121111241020727_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "브아걸 제아, 라이브 공연 돌연 연기 \"발치 때문..발음 샌다\" 최신 이슈와 핵심 내용 정리",
+              "home": "브아걸 제아, 라이브 공연 돌연 연기 \"발치 때문..발음 샌다\", 브아걸 제아, 라이브 공연 돌연 연기 \"발치 때문..발음 샌다\" 관련 확인할 점",
+              "topic": "브아걸 제아, 라이브 공연 돌연 연기 \"발치 때문..발음 샌다\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 브아걸 제아, 라이브 공연 돌연 연기 \"발치 때문..발음 샌다\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/11/2026121111241020727",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121111241020727_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "브아걸 제아, 라이브 공연 돌연 연기 \"발치 때문..발음 샌다\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-11T03:10:14.771Z"
+          }
+        },
+        {
+          "id": "issue-6",
+          "rank": 6,
+          "keyword": "레드벨벳 조이, 또 주인공 꿰찼다..인탁과 '찰나의 스토커' 출연",
+          "title": "레드벨벳 조이, 또 주인공 꿰찼다..인탁과 '찰나의 스토커' 출연",
+          "rawKeyword": "레드벨벳 조이, 또 주인공 꿰찼다..인탁과 '찰나의 스토커' 출연",
+          "description": "스타뉴스 최신 기사 · 레드벨벳 조이, 또 주인공 꿰찼다..인탁과 '찰나의 스토커' 출연",
+          "priority": 95,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121111100317280",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "주인공 영어로",
+            "문무 주인공",
+            "듄 주인공",
+            "성탄의 주인공",
+            "포켓몬 주인공",
+            "스파이더맨 주인공",
+            "gta6 주인공",
+            "먼작귀 주인공"
+          ],
+          "expansionSeed": "주인공",
+          "ago": "44분 전",
+          "agoMinutes": 44,
+          "publishedLabel": "2026-12-11T02:24:02.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121111100317280_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "레드벨벳 조이, 또 주인공 꿰찼다..인탁과 '찰나의 스토커' 출연 최신 이슈와 핵심 내용 정리",
+              "home": "레드벨벳 조이, 또 주인공 꿰찼다..인탁과 '찰나의 스토커' 출연, 레드벨벳 조이, 또 주인공 꿰찼다..인탁과 '찰나의 스토커' 출연 관련 확인할 점",
+              "topic": "레드벨벳 조이, 또 주인공 꿰찼다..인탁과 '찰나의 스토커' 출연",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 레드벨벳 조이, 또 주인공 꿰찼다..인탁과 '찰나의 스토커' 출연",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/11/2026121111100317280",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121111100317280_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "레드벨벳 조이, 또 주인공 꿰찼다..인탁과 '찰나의 스토커' 출연"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-11T03:10:14.771Z"
+          }
+        },
+        {
+          "id": "issue-7",
+          "rank": 7,
+          "keyword": "34기 옥순, 인연 못 찾았지만..\"낯선 환경서 뚝딱거려\"",
+          "title": "34기 옥순, 인연 못 찾았지만..\"낯선 환경서 뚝딱거려\"",
+          "rawKeyword": "34기 옥순, 인연 못 찾았지만..\"낯선 환경서 뚝딱거려\"",
+          "description": "스타뉴스 최신 기사 · 34기 옥순, 인연 못 찾았지만..\"낯선 환경서 뚝딱거려\"",
+          "priority": 94,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121110555015665",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "나는솔로 34기",
+            "34기 옥순",
+            "34기 현숙",
+            "34기 영숙",
+            "34기 순자",
+            "34기 영자",
+            "34기 영호",
+            "34기 영철"
+          ],
+          "expansionSeed": "34기",
+          "ago": "47분 전",
+          "agoMinutes": 47,
+          "publishedLabel": "2026-12-11T02:21:48.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110555015665_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "34기 옥순, 인연 못 찾았지만..\"낯선 환경서 뚝딱거려\" 최신 이슈와 핵심 내용 정리",
+              "home": "34기 옥순, 인연 못 찾았지만..\"낯선 환경서 뚝딱거려\", 34기 옥순, 인연 못 찾았지만..\"낯선 환경서 뚝딱거려\" 관련 확인할 점",
+              "topic": "34기 옥순, 인연 못 찾았지만..\"낯선 환경서 뚝딱거려\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 34기 옥순, 인연 못 찾았지만..\"낯선 환경서 뚝딱거려\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/11/2026121110555015665",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110555015665_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "34기 옥순, 인연 못 찾았지만..\"낯선 환경서 뚝딱거려\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-11T03:10:14.771Z"
+          }
+        },
+        {
+          "id": "issue-8",
+          "rank": 8,
           "keyword": "'55세' 이영애, '75세' ♥남편·쌍둥이 위해 요리하며..행복한 엄마",
           "title": "'55세' 이영애, '75세' ♥남편·쌍둥이 위해 요리하며..행복한 엄마",
           "rawKeyword": "'55세' 이영애, '75세' ♥남편·쌍둥이 위해 요리하며..행복한 엄마",
           "description": "스타뉴스 최신 기사 · '55세' 이영애, '75세' ♥남편·쌍둥이 위해 요리하며..행복한 엄마",
-          "priority": 100,
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121110311194997",
           "sourceLabel": "스타뉴스",
@@ -2068,8 +2461,8 @@
             "순자엄마"
           ],
           "expansionSeed": "이영애",
-          "ago": "3분 전",
-          "agoMinutes": 3,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-11T02:03:48.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110311194997_1.jpg",
           "insight": {
@@ -2101,17 +2494,17 @@
               "'55세' 이영애, '75세' ♥남편·쌍둥이 위해 요리하며..행복한 엄마"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-11T02:08:59.609Z"
+            "collectedAt": "2026-12-11T03:10:14.771Z"
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-9",
+          "rank": 9,
           "keyword": "'300억대 사기 구속' 차가원 소속사서 또 이탈..하성운, 빅플래닛과 계약 만료",
           "title": "'300억대 사기 구속' 차가원 소속사서 또 이탈..하성운, 빅플래닛과 계약 만료",
           "rawKeyword": "'300억대 사기 구속' 차가원 소속사서 또 이탈..하성운, 빅플래닛과 계약 만료",
           "description": "스타뉴스 최신 기사 · '300억대 사기 구속' 차가원 소속사서 또 이탈..하성운, 빅플래닛과 계약 만료",
-          "priority": 99,
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121110405739385",
           "sourceLabel": "스타뉴스",
@@ -2126,8 +2519,8 @@
             "보건증 만료기간"
           ],
           "expansionSeed": "차가원",
-          "ago": "9분 전",
-          "agoMinutes": 9,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-11T01:58:31.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110405739385_1.jpg",
           "insight": {
@@ -2159,17 +2552,17 @@
               "'300억대 사기 구속' 차가원 소속사서 또 이탈..하성운, 빅플래닛과 계약 만료"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-11T02:08:59.609Z"
+            "collectedAt": "2026-12-11T03:10:14.771Z"
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-10",
+          "rank": 10,
           "keyword": "지드래곤X김태호PD '굿데이2' JTBC 손잡았다..라인업 확정",
           "title": "지드래곤X김태호PD '굿데이2' JTBC 손잡았다..라인업 확정",
           "rawKeyword": "지드래곤X김태호PD '굿데이2' JTBC 손잡았다..라인업 확정",
           "description": "스타뉴스 최신 기사 · 지드래곤X김태호PD '굿데이2' JTBC 손잡았다..라인업 확정",
-          "priority": 98,
+          "priority": 91,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/11/2026121110455020966",
           "sourceLabel": "스타뉴스",
@@ -2184,8 +2577,8 @@
             "굿데이 2025 가수"
           ],
           "expansionSeed": "굿데이2",
-          "ago": "16분 전",
-          "agoMinutes": 16,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-11T01:50:57.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110455020966_2.jpg",
           "insight": {
@@ -2217,417 +2610,11 @@
               "지드래곤X김태호PD '굿데이2' JTBC 손잡았다..라인업 확정"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-11T02:08:59.609Z"
-          }
-        },
-        {
-          "id": "issue-4",
-          "rank": 4,
-          "keyword": "'최종선택 NO' 34기 순자 \"스스로 부족..낯선 비난 힘들었다\" 심경",
-          "title": "'최종선택 NO' 34기 순자 \"스스로 부족..낯선 비난 힘들었다\" 심경",
-          "rawKeyword": "'최종선택 NO' 34기 순자 \"스스로 부족..낯선 비난 힘들었다\" 심경",
-          "description": "스타뉴스 최신 기사 · '최종선택 NO' 34기 순자 \"스스로 부족..낯선 비난 힘들었다\" 심경",
-          "priority": 97,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121110371082517",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "34기 순자",
-            "34기 최종선택",
-            "나솔 34기 최종선택",
-            "나는솔로 34기",
-            "34기 옥순",
-            "34기 현숙",
-            "34기 영숙",
-            "34기 영자"
-          ],
-          "expansionSeed": "최종선택",
-          "ago": "24분 전",
-          "agoMinutes": 24,
-          "publishedLabel": "2026-12-11T01:42:48.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110371082517_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'최종선택 NO' 34기 순자 \"스스로 부족..낯선 비난 힘들었다\" 심경 최신 이슈와 핵심 내용 정리",
-              "home": "'최종선택 NO' 34기 순자 \"스스로 부족..낯선 비난 힘들었다\" 심경, '최종선택 NO' 34기 순자 \"스스로 부족..낯선 비난 힘들었다\" 심경 관련 확인할 점",
-              "topic": "'최종선택 NO' 34기 순자 \"스스로 부족..낯선 비난 힘들었다\" 심경",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '최종선택 NO' 34기 순자 \"스스로 부족..낯선 비난 힘들었다\" 심경",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/11/2026121110371082517",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110371082517_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'최종선택 NO' 34기 순자 \"스스로 부족..낯선 비난 힘들었다\" 심경"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-11T02:08:59.609Z"
-          }
-        },
-        {
-          "id": "issue-5",
-          "rank": 5,
-          "keyword": "'삼시세끼' 요리 실력 숨은 이유..차승원 \"아내 입맛이 고급\" 깜짝 고백",
-          "title": "'삼시세끼' 요리 실력 숨은 이유..차승원 \"아내 입맛이 고급\" 깜짝 고백",
-          "rawKeyword": "'삼시세끼' 요리 실력 숨은 이유..차승원 \"아내 입맛이 고급\" 깜짝 고백",
-          "description": "스타뉴스 최신 기사 · '삼시세끼' 요리 실력 숨은 이유..차승원 \"아내 입맛이 고급\" 깜짝 고백",
-          "priority": 96,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121110263745945",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "요리학원",
-            "요리 레시피",
-            "흑백요리사3",
-            "흑백요리사",
-            "두부요리",
-            "흑백요리사2",
-            "군자요리주점",
-            "문어요리"
-          ],
-          "expansionSeed": "삼시세끼",
-          "ago": "32분 전",
-          "agoMinutes": 32,
-          "publishedLabel": "2026-12-11T01:35:35.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110263745945_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'삼시세끼' 요리 실력 숨은 이유..차승원 \"아내 입맛이 고급\" 깜짝 고백 최신 이슈와 핵심 내용 정리",
-              "home": "'삼시세끼' 요리 실력 숨은 이유..차승원 \"아내 입맛이 고급\" 깜짝 고백, '삼시세끼' 요리 실력 숨은 이유..차승원 \"아내 입맛이 고급\" 깜짝 고백 관련 확인할 점",
-              "topic": "'삼시세끼' 요리 실력 숨은 이유..차승원 \"아내 입맛이 고급\" 깜짝 고백",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '삼시세끼' 요리 실력 숨은 이유..차승원 \"아내 입맛이 고급\" 깜짝 고백",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/11/2026121110263745945",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110263745945_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'삼시세끼' 요리 실력 숨은 이유..차승원 \"아내 입맛이 고급\" 깜짝 고백"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-11T02:08:59.609Z"
-          }
-        },
-        {
-          "id": "issue-6",
-          "rank": 6,
-          "keyword": "산다라박·공민지, 박봄·CL 없이 일본서 만났다..\"도쿄 데이트\"",
-          "title": "산다라박·공민지, 박봄·CL 없이 일본서 만났다..\"도쿄 데이트\"",
-          "rawKeyword": "산다라박·공민지, 박봄·CL 없이 일본서 만났다..\"도쿄 데이트\"",
-          "description": "스타뉴스 최신 기사 · 산다라박·공민지, 박봄·CL 없이 일본서 만났다..\"도쿄 데이트\"",
-          "priority": 95,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121110225623635",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "데이트 코스",
-            "데이트 할거",
-            "두시의 데이트 안영미입니다",
-            "실내 데이트",
-            "이색데이트",
-            "데이트 뜻",
-            "데이트 가볼만한곳",
-            "비오는날 데이트"
-          ],
-          "expansionSeed": "데이트",
-          "ago": "32분 전",
-          "agoMinutes": 32,
-          "publishedLabel": "2026-12-11T01:35:05.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110225623635_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "산다라박·공민지, 박봄·CL 없이 일본서 만났다..\"도쿄 데이트\" 최신 이슈와 핵심 내용 정리",
-              "home": "산다라박·공민지, 박봄·CL 없이 일본서 만났다..\"도쿄 데이트\", 산다라박·공민지, 박봄·CL 없이 일본서 만났다..\"도쿄 데이트\" 관련 확인할 점",
-              "topic": "산다라박·공민지, 박봄·CL 없이 일본서 만났다..\"도쿄 데이트\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 산다라박·공민지, 박봄·CL 없이 일본서 만났다..\"도쿄 데이트\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/11/2026121110225623635",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110225623635_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "산다라박·공민지, 박봄·CL 없이 일본서 만났다..\"도쿄 데이트\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-11T02:08:59.609Z"
-          }
-        },
-        {
-          "id": "issue-7",
-          "rank": 7,
-          "keyword": "슈퍼주니어-D&E, 'AAA'서 최초 공개한 '페이스 체크' MV 티저 오픈..압도적 카리스마",
-          "title": "슈퍼주니어-D&E, 'AAA'서 최초 공개한 '페이스 체크' MV 티저 오픈..압도적 카리스마",
-          "rawKeyword": "슈퍼주니어-D&E, 'AAA'서 최초 공개한 '페이스 체크' MV 티저 오픈..압도적 카리스마",
-          "description": "스타뉴스 최신 기사 · 슈퍼주니어-D&E, 'AAA'서 최초 공개한 '페이스 체크' MV 티저 오픈..압도적 카리스마",
-          "priority": 94,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/11/2026121110260181373",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "최초합 뜻",
-            "생애최초 주담대",
-            "디딤돌 생애최초",
-            "생애최초",
-            "최초합",
-            "생애최초대출",
-            "생애최초 조건",
-            "최초의 어둑시니"
-          ],
-          "expansionSeed": "최초",
-          "ago": "34분 전",
-          "agoMinutes": 34,
-          "publishedLabel": "2026-12-11T01:33:25.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110260181373_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "슈퍼주니어-D&E, 'AAA'서 최초 공개한 '페이스 체크' MV 티저 오픈..압도적 카리스마 최신 이슈와 핵심 내용 정리",
-              "home": "슈퍼주니어-D&E, 'AAA'서 최초 공개한 '페이스 체크' MV 티저 오픈..압도적 카리스마, 슈퍼주니어-D&E, 'AAA'서 최초 공개한 '페이스 체크' MV 티저 오픈..압도적 카리스마 관련 확인할 점",
-              "topic": "슈퍼주니어-D&E, 'AAA'서 최초 공개한 '페이스 체크' MV 티저 오픈..압도적 카리스마",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 슈퍼주니어-D&E, 'AAA'서 최초 공개한 '페이스 체크' MV 티저 오픈..압도적 카리스마",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/music/2026/12/11/2026121110260181373",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110260181373_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "슈퍼주니어-D&E, 'AAA'서 최초 공개한 '페이스 체크' MV 티저 오픈..압도적 카리스마"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-11T02:08:59.609Z"
-          }
-        },
-        {
-          "id": "issue-8",
-          "rank": 8,
-          "keyword": "'굿파트너2' 장나라·김혜윤, 멱살잡이 소동 포착..하드코어 전쟁 시작",
-          "title": "'굿파트너2' 장나라·김혜윤, 멱살잡이 소동 포착..하드코어 전쟁 시작",
-          "rawKeyword": "'굿파트너2' 장나라·김혜윤, 멱살잡이 소동 포착..하드코어 전쟁 시작",
-          "description": "스타뉴스 최신 기사 · '굿파트너2' 장나라·김혜윤, 멱살잡이 소동 포착..하드코어 전쟁 시작",
-          "priority": 93,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/12/11/2026121110100386498",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "시작스터디카페",
-            "시작 가호",
-            "평창 시작",
-            "광주 시작",
-            "입덧 시작시기",
-            "시작의 아이",
-            "이유식 시작시기",
-            "즈 시작 단어"
-          ],
-          "expansionSeed": "굿파트너2",
-          "ago": "47분 전",
-          "agoMinutes": 47,
-          "publishedLabel": "2026-12-11T01:20:42.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110100386498_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'굿파트너2' 장나라·김혜윤, 멱살잡이 소동 포착..하드코어 전쟁 시작 최신 이슈와 핵심 내용 정리",
-              "home": "'굿파트너2' 장나라·김혜윤, 멱살잡이 소동 포착..하드코어 전쟁 시작, '굿파트너2' 장나라·김혜윤, 멱살잡이 소동 포착..하드코어 전쟁 시작 관련 확인할 점",
-              "topic": "'굿파트너2' 장나라·김혜윤, 멱살잡이 소동 포착..하드코어 전쟁 시작",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '굿파트너2' 장나라·김혜윤, 멱살잡이 소동 포착..하드코어 전쟁 시작",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/11/2026121110100386498",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110100386498_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'굿파트너2' 장나라·김혜윤, 멱살잡이 소동 포착..하드코어 전쟁 시작"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-11T02:08:59.609Z"
-          }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "\"인생 최대 긴장감\" 탁재훈, 생애 첫 주례 맡았다..이혼 이력에 자격 논란",
-          "title": "\"인생 최대 긴장감\" 탁재훈, 생애 첫 주례 맡았다..이혼 이력에 자격 논란",
-          "rawKeyword": "\"인생 최대 긴장감\" 탁재훈, 생애 첫 주례 맡았다..이혼 이력에 자격 논란",
-          "description": "스타뉴스 최신 기사 · \"인생 최대 긴장감\" 탁재훈, 생애 첫 주례 맡았다..이혼 이력에 자격 논란",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/11/2026121110073566297",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "자격지심",
-            "자격증",
-            "한국자격증협회",
-            "kpc 자격",
-            "itq자격증",
-            "기초수급자 자격",
-            "화물운송자격증",
-            "지게차 자격증"
-          ],
-          "expansionSeed": "인생",
-          "ago": "47분 전",
-          "agoMinutes": 47,
-          "publishedLabel": "2026-12-11T01:20:41.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110073566297_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "\"인생 최대 긴장감\" 탁재훈, 생애 첫 주례 맡았다..이혼 이력에 자격 논란 최신 이슈와 핵심 내용 정리",
-              "home": "\"인생 최대 긴장감\" 탁재훈, 생애 첫 주례 맡았다..이혼 이력에 자격 논란, \"인생 최대 긴장감\" 탁재훈, 생애 첫 주례 맡았다..이혼 이력에 자격 논란 관련 확인할 점",
-              "topic": "\"인생 최대 긴장감\" 탁재훈, 생애 첫 주례 맡았다..이혼 이력에 자격 논란",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · \"인생 최대 긴장감\" 탁재훈, 생애 첫 주례 맡았다..이혼 이력에 자격 논란",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/11/2026121110073566297",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110073566297_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "\"인생 최대 긴장감\" 탁재훈, 생애 첫 주례 맡았다..이혼 이력에 자격 논란"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-11T02:08:59.609Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "낙오 위기..이서진 vs 한지민, '그냥사람친구'들의 내기 현장",
-          "title": "낙오 위기..이서진 vs 한지민, '그냥사람친구'들의 내기 현장",
-          "rawKeyword": "낙오 위기..이서진 vs 한지민, '그냥사람친구'들의 내기 현장",
-          "description": "스타뉴스 최신 기사 · 낙오 위기..이서진 vs 한지민, '그냥사람친구'들의 내기 현장",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/11/2026121110083214601",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "낙오 뜻",
-            "낙오자",
-            "낙오전",
-            "낙오하다",
-            "낙오 되는 꿈",
-            "낙오되다",
-            "낙오자들",
-            "낙오전 나무위키"
-          ],
-          "expansionSeed": "한지민",
-          "ago": "52분 전",
-          "agoMinutes": 52,
-          "publishedLabel": "2026-12-11T01:15:42.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110083214601_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "낙오 위기..이서진 vs 한지민, '그냥사람친구'들의 내기 현장 최신 이슈와 핵심 내용 정리",
-              "home": "낙오 위기..이서진 vs 한지민, '그냥사람친구'들의 내기 현장, 낙오 위기..이서진 vs 한지민, '그냥사람친구'들의 내기 현장 관련 확인할 점",
-              "topic": "낙오 위기..이서진 vs 한지민, '그냥사람친구'들의 내기 현장",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 낙오 위기..이서진 vs 한지민, '그냥사람친구'들의 내기 현장",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/11/2026121110083214601",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121110083214601_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "낙오 위기..이서진 vs 한지민, '그냥사람친구'들의 내기 현장"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-11T02:08:59.609Z"
+            "collectedAt": "2026-12-11T03:10:14.771Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-11T02:11:09.359Z"
+  "updatedAt": "2026-12-11T03:12:28.832Z"
 }
