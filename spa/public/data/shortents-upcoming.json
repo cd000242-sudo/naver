@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T13:58:20.470Z",
+ "builtAt": "2026-12-11T14:08:24.979Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,23 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "현대캐피탈 3연승",
+   "keyword": "현대캐피탈 꺾고 3연승",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 1,
-   "press": 12,
+   "press": 11,
    "firstArticleAt": "2026-12-11T12:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'허수봉 클러치 맹폭·블로킹 12-4 압도' 현대캐피탈, KB손보 꺾고 3연승...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-11T14:04:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436611"
+    },
     {
      "title": "현대캐피탈, KB손보 꺾고 선두 유지…흥국생명은 진땀승",
      "press": "news.sbs.co.kr",
@@ -33,89 +39,114 @@
      "press": "mediafine.co.kr",
      "publishedAt": "2026-12-11T13:38:00.000Z",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96790"
-    },
-    {
-     "title": "‘허수봉 20득점’ 현대캐피탈, KB손해보험 꺾고 3연승+선두 질주…흥국...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-11T13:22:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/468/0001287182"
     }
    ]
   },
   {
-   "keyword": "흥국생명 도로공사 제압",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-11T12:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "현대캐피탈, KB손해보험 꺾고 3연승-흥국생명은 도로공사 제압",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-11T13:38:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96790"
-    },
-    {
-     "title": "[AI그래픽] 11일 KOVO 흥국생명-도로공사, 흥국생명 공격 성공률 4% 우위",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T13:24:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211001093"
-    },
-    {
-     "title": "'외국인 듀오 41점 폭격!' 흥국생명 대혈투 승자였다, '에이스 32득점 원...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-11T13:02:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/076/0004474494"
-    }
-   ]
-  },
-  {
-   "keyword": "구속",
+   "keyword": "은행",
    "sources": [
     "google"
    ],
    "articles90": 5,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T12:55:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-11T12:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "10대 여성 다리 아래로 던진 20대 남성 구속…\"장난이었다\" 진술",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-11T13:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525225?sid=102"
-    },
-    {
-     "title": "다리 아래로 지인 던지고 \"장난\"...20대 피의자 구속",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T13:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445665?sid=102"
-    },
-    {
-     "title": "경찰, 박나래 ‘주사이모’ 사건 수사팀 재편…김세의 구속한 팀이 맡는...",
+     "title": "KB, 삼성생명 꺾고 파죽의 6연승 질주…신한은행 0.5경기 차 추격",
      "press": "isplus.com",
-     "publishedAt": "2026-12-11T13:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003546435"
+     "publishedAt": "2026-12-11T14:01:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/241/0003546437"
+    },
+    {
+     "title": "NH농협금융, 지주·은행·보험 기획 부장 인사",
+     "press": "thedailypost.kr",
+     "publishedAt": "2026-12-11T13:46:00.000Z",
+     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117804"
+    },
+    {
+     "title": "KB국민은행, 청년 창업가 육성 'KB유니콘클럽' 6기 성과공유회...11월 '창...",
+     "press": "thebigdata.co.kr",
+     "publishedAt": "2026-12-11T12:52:00.000Z",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202612111557014729d0a8833aad_23"
+    }
+   ]
+  },
+  {
+   "keyword": "미 무역대표 한국 부품 세탁",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T13:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美무역대표 \"韓, 中부품 세탁해 美서 이익\"…'표적 관세' 역설",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T14:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379130?sid=104"
+    },
+    {
+     "title": "미 무역대표 \"한국이 중국산 부품 세탁...미국에 해 끼쳐\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T13:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445671?sid=104"
+    },
+    {
+     "title": "美무역대표 \"韓, 중국산 부품 수입해 세탁…美기업에 피해\" 주장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T13:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341117?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "전화",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T13:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"내 전화 안 받아\" 존박, 힙합하다 '15년 절친' 곽진언 잃었다",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-11T13:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652434"
+    },
+    {
+     "title": "그린피스, 메타엠에 발목···계약 종료 뒤 15명 휴대전화번호 유출",
+     "press": "nbntv.co.kr",
+     "publishedAt": "2026-12-11T13:34:00.000Z",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028889"
+    },
+    {
+     "title": "'굿파트너2' 권혁, 학원 문 닫고 사라져...김소은, 전화했지만 \"없는 번...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-11T13:34:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789152"
     }
    ]
   },
   {
    "keyword": "천대엽 대법원장 권한대행",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T12:34:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-11T12:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -138,176 +169,38 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002445650?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "미 무역대표 한국 부품 세탁",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T12:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미 무역대표 \"한국이 중국산 부품 세탁...미국에 해 끼쳐\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T13:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445671?sid=104"
-    },
-    {
-     "title": "美무역대표 \"韓, 중국산 부품 수입해 세탁…美기업에 피해\" 주장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T13:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341117?sid=104"
-    },
-    {
-     "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-11T12:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488531?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "은행",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T12:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "NH농협금융, 지주·은행·보험 기획 부장 인사",
-     "press": "thedailypost.kr",
-     "publishedAt": "2026-12-11T13:46:00.000Z",
-     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117804"
-    },
-    {
-     "title": "KB국민은행, 청년 창업가 육성 'KB유니콘클럽' 6기 성과공유회...11월 '창...",
-     "press": "thebigdata.co.kr",
-     "publishedAt": "2026-12-11T12:52:00.000Z",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202612111557014729d0a8833aad_23"
-    },
-    {
-     "title": "문페이, 은행 계좌로 보낸 급여가 스테이블코인으로…메타마스크에 금...",
-     "press": "venturesquare.net",
-     "publishedAt": "2026-12-11T12:45:00.000Z",
-     "link": "https://www.venturesquare.net/1136583/"
-    }
-   ]
-  },
-  {
-   "keyword": "전화",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T13:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"내 전화 안 받아\" 존박, 힙합하다 '15년 절친' 곽진언 잃었다",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-11T13:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652434"
-    },
-    {
-     "title": "'굿파트너2' 권혁, 학원 문 닫고 사라져...김소은, 전화했지만 \"없는 번...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-11T13:34:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789152"
-    },
-    {
-     "title": "그린피스, 메타엠에 발목···계약 종료 뒤 15명 휴대전화번호 유출",
-     "press": "nbntv.co.kr",
-     "publishedAt": "2026-12-11T13:34:00.000Z",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028889"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 의원 사과 메시지",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T12:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 허언증 논란에…“거짓말은 습관이죠” 이재명 과거글 소환",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T13:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776855?sid=100"
-    },
-    {
-     "title": "'사과 문자' 보낸 한준호...청문회 내내 거짓 논란 추궁",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T13:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445667?sid=100"
-    },
-    {
-     "title": "한준호, 당 의원들에 사과 문자...범여권마저 \"사퇴\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T12:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445654?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이용수 할머니 99세 생신",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T12:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "백수 맞은 이용수 할머니…\"한일 오가며 배울 역사학교 지어야\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-11T13:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165631?sid=102"
-    },
-    {
-     "title": "남은 생존자 5명뿐…99세 '백수연' 이용수 할머니 \"소녀상 지켜주길\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-11T12:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656918?sid=102"
-    },
-    {
-     "title": "이용수 할머니 ’99세 생일잔치‘... “청년들은 日과 친하게 지내야”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-11T12:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014872?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1323,
-  "matched": 597,
-  "avgLeadMin": 514,
+  "flagged": 1320,
+  "matched": 598,
+  "avgLeadMin": 512,
   "recent": [
+   {
+    "keyword": "흥국생명 요시하라 감독",
+    "hitKeyword": "흥국생명 도로공사 제압",
+    "hitAt": "2026-12-11T23:00:00+09:00",
+    "leadMin": 92
+   },
+   {
+    "keyword": "굿파트너 2",
+    "hitKeyword": "굿파트너2 갈등",
+    "hitAt": "2026-12-11T23:00:00+09:00",
+    "leadMin": 32
+   },
+   {
+    "keyword": "흥국생명 도로공사 제압",
+    "hitKeyword": "흥국생명 도로공사 제압",
+    "hitAt": "2026-12-11T23:00:00+09:00",
+    "leadMin": 22
+   },
+   {
+    "keyword": "구속",
+    "hitKeyword": "구로 다리 추락 구속",
+    "hitAt": "2026-12-11T23:00:00+09:00",
+    "leadMin": 12
+   },
    {
     "keyword": "일본 원숭이 펀치 사망",
     "hitKeyword": "펀치 생후 16개월 사망",
@@ -343,30 +236,6 @@
     "hitKeyword": "안세영 왕즈이 패배",
     "hitAt": "2026-12-11T21:00:00+09:00",
     "leadMin": 163
-   },
-   {
-    "keyword": "수능 만점자",
-    "hitKeyword": "수능 만점자 공개",
-    "hitAt": "2026-12-11T21:00:00+09:00",
-    "leadMin": 33
-   },
-   {
-    "keyword": "트럼프, 미중 무역휴전 연장",
-    "hitKeyword": "트럼프 뉴욕 폭행 대응",
-    "hitAt": "2026-12-11T20:30:00+09:00",
-    "leadMin": 742
-   },
-   {
-    "keyword": "트럼프 미중 무역휴전 연장",
-    "hitKeyword": "트럼프 뉴욕 폭행 대응",
-    "hitAt": "2026-12-11T20:30:00+09:00",
-    "leadMin": 672
-   },
-   {
-    "keyword": "트럼프 소년범 처벌 강화",
-    "hitKeyword": "트럼프 뉴욕 폭행 대응",
-    "hitAt": "2026-12-11T20:30:00+09:00",
-    "leadMin": 652
    }
   ]
  }
