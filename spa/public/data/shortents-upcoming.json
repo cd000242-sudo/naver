@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T12:17:42.384Z",
+ "builtAt": "2026-12-11T12:27:45.947Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 논란",
+   "keyword": "한준호, 의원들에 사과",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 4,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T11:18:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-11T11:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정성호 \"극에 달하면 뒤집혀\" 우려…참여연대 \"급박하게 탄핵\"",
+     "title": "[따져보니] 증인 거짓말은 징역인데…후보자는 '사과'면 끝?",
      "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-11T12:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656901?sid=100"
+     "publishedAt": "2026-12-11T12:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656906?sid=100"
     },
     {
-     "title": "'직무 정지용' 탄핵?…남용 막을 해법은",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-11T12:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409956?sid=100"
+     "title": "한준호, 與의원들에 문자… “잘못된 부분 바로잡을 것”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-11T11:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211158?sid=100"
     },
     {
-     "title": "'탄핵·한준호' 역풍에 李 지지율 5%p 급락…취임 후 최저 35%",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-11T12:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656897?sid=100"
+     "title": "\"청문회 도중 거짓말·말 바꾸기 10번...사과 53번\" [앵커리포트]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T11:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445634?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이용수 할머니 백수연",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 4,
+   "press": 8,
+   "firstArticleAt": "2026-12-11T11:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"한일 왕래하며 과거사 청산\"…이용수 할머니 백수연",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T12:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935482?sid=102"
+    },
+    {
+     "title": "백수 맞은 이용수 할머니…“역사교육 통해 위안부 문제 풀어야”",
+     "press": "yeongnam.com",
+     "publishedAt": "2026-12-11T12:20:00.000Z",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261211026406222"
+    },
+    {
+     "title": "이용수 할머니 백수연 대구서 열려",
+     "press": "tbc.co.kr",
+     "publishedAt": "2026-12-11T12:16:00.000Z",
+     "link": "https://www.tbc.co.kr/news/view?pno=20261211153108AE00010&id=214480"
     }
    ]
   },
@@ -79,10 +111,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T10:56:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T11:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -103,102 +135,6 @@
      "press": "mhnse.com",
      "publishedAt": "2026-12-11T11:31:00.000Z",
      "link": "https://m.entertain.naver.com/article/445/0000497998"
-    }
-   ]
-  },
-  {
-   "keyword": "이용수 할머니 백수연",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T10:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이용수 할머니 백수연 대구서 열려",
-     "press": "tbc.co.kr",
-     "publishedAt": "2026-12-11T12:16:00.000Z",
-     "link": "https://www.tbc.co.kr/news/view?pno=20261211153108AE00010&id=214480"
-    },
-    {
-     "title": "99세 생신 이용수 할머니 “젊은 세대 韓日 오가며 역사 배워야”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-11T12:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571963?sid=102"
-    },
-    {
-     "title": "백수 앞둔 이용수 할머니의 소망 \"위안부 역사관 새로 지어 후세에 진실...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-11T11:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970948?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "시국선언",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T10:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "충남대·충북대 총학 \"보복탄핵 중단해야 \" 공동 시국선언",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T12:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016494957?sid=102"
-    },
-    {
-     "title": "\"오늘은 대법원장, 내일은 누구인가\"…충청권 대학가도 시국선언",
-     "press": "jbnews.com",
-     "publishedAt": "2026-12-11T11:26:00.000Z",
-     "link": "https://www.jbnews.com/news/articleView.html?idxno=1518182"
-    },
-    {
-     "title": "학생 개개인도 대자보 붙였다…대학가 시국선언 잇따라",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-11T11:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409943?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호입니다 청문회 사과",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T11:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"청문회 도중 거짓말·말 바꾸기 10번...사과 53번\" [앵커리포트]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T11:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445634?sid=100"
-    },
-    {
-     "title": "위증 가능성 꺼내자 \"죄송합니다\"…한준호, 청문회서 또",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-11T11:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409945?sid=100"
-    },
-    {
-     "title": "\"형님, 한준호입니다\"…청문회 뒤 동료 의원들에게 보낸 메시지 내용은",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-11T11:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045407?sid=100"
     }
    ]
   },
@@ -235,13 +171,13 @@
    ]
   },
   {
-   "keyword": "펀치 사망",
+   "keyword": "펀치",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
    "firstArticleAt": "2026-12-11T11:12:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -253,25 +189,89 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299120"
     },
     {
+     "title": "\"펀치야, 잘 가\"…전 세계 울린 日 아기 원숭이, 세상 떠났다",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-11T11:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364916?sid=104"
+    },
+    {
      "title": "어미에게 버림받고 오랑우탄 인형 품던 원숭이 펀치 숨져",
      "press": "jnilbo.com",
      "publishedAt": "2026-12-11T11:21:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092560"
+    }
+   ]
+  },
+  {
+   "keyword": "흥국생명 요시하라 감독",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-11T10:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 요시하라 토모코 감독-표승주, 간절한 마음",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-11T12:20:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/076/0004474484"
     },
     {
-     "title": "인형 안고 다니던 아기 원숭이 펀치 사망…일본 이치카와시 발표",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-12-11T11:12:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=420303"
+     "title": "요시하라 감독 ‘문지윤 향해 엄지 척’[포토]",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-11T11:13:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/311/0002089145"
+    },
+    {
+     "title": "요시하라 감독 ‘만족스러운 미소’’[포토]",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-11T11:13:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/311/0002089146"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 독립 250주년 트리 점등",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-11T11:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미셸 박 스틸 주한미국대사 개회사",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T11:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016494952?sid=103"
+    },
+    {
+     "title": "미국 독립 250주년을 기념하며",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T11:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016494951?sid=103"
+    },
+    {
+     "title": "트리 점등 퍼포먼스",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T11:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016494946?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1315,
-  "matched": 600,
-  "avgLeadMin": 521,
+  "flagged": 1314,
+  "matched": 599,
+  "avgLeadMin": 522,
   "recent": [
    {
     "keyword": "왕즈이",
