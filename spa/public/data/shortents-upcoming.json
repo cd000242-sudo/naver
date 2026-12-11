@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T00:58:10.192Z",
+ "builtAt": "2026-12-11T01:08:14.028Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,84 +8,59 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 13,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "코스피 급락, 매도 사이드카",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 95,
-   "recent20": 29,
-   "press": 80,
-   "firstArticleAt": "2026-12-11T00:17:00.000Z",
+   "recent20": 14,
+   "press": 82,
+   "firstArticleAt": "2026-12-11T00:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스피, 美 긴축·AI 투자 우려에 장 초반 4%대 급락 출발···매도 사이...",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-12-11T00:55:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645544"
+     "title": "FOMC 후폭풍에 AI 우려까지…매도 사이드카 코스피, 3%대 하락세 [시황]",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-11T01:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165301?sid=101"
     },
     {
-     "title": "코스피, 매도 사이드카 발동…美 반도체주 쇼크에 5,160선 후퇴",
-     "press": "news2day.co.kr",
-     "publishedAt": "2026-12-11T00:54:00.000Z",
-     "link": "https://www.news2day.co.kr/article/20261211500067"
+     "title": "코스피, 장 초반 3%대 하락하며 5100선…삼전닉스 약세",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-11T01:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855082?sid=101"
     },
     {
-     "title": "美 증시 하락에 코스피 장 초반 3%대 낙폭…5100선으로 밀려",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-11T00:54:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1144079"
-    }
-   ]
-  },
-  {
-   "keyword": "뉴욕증시 급락",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 77,
-   "recent20": 17,
-   "press": 64,
-   "firstArticleAt": "2026-12-11T00:05:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "코스피, 美 긴축·AI 투자 우려에 장 초반 4%대 급락 출발···매도 사이...",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-12-11T00:55:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645544"
-    },
-    {
-     "title": "비트코인 6400만원선 다시 붕괴…미 증시 급락·긴축 우려",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-11T00:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890653?sid=101"
-    },
-    {
-     "title": "원·달러 환율, 美 증시 급락·긴축 우려에 1330.7원···9.5원↑",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-11T00:48:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156630"
+     "title": "[위클리오늘] 코스피 5100선 출발···환율 1330원대",
+     "press": "weeklytoday.com",
+     "publishedAt": "2026-12-11T01:02:00.000Z",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805272"
     }
    ]
   },
   {
    "keyword": "지드래곤 계약 사실무근",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 43,
-   "recent20": 6,
+   "articles90": 42,
+   "recent20": 3,
    "press": 42,
-   "firstArticleAt": "2026-12-10T23:35:00.000Z",
+   "firstArticleAt": "2026-12-10T23:39:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "갤럭시코퍼레이션, 지드래곤 이적설에 \"전속계약 현재 유효\"",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-11T01:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021649"
+    },
     {
      "title": "GD, YG 떠난 지 3년 만에 또 이적설…갤럭시코퍼레이션 \"사실무근\" [공식...",
      "press": "mhnse.com",
@@ -97,44 +72,6 @@
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-11T00:51:00.000Z",
      "link": "https://m.entertain.naver.com/article/016/0002735656"
-    },
-    {
-     "title": "갤럭시코퍼레이션 \"지드래곤 전속계약 유효…이적설 사실무근\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-11T00:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855064?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호, 이재명 정부에 사퇴하라!",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 33,
-   "recent20": 9,
-   "press": 31,
-   "firstArticleAt": "2026-12-10T23:50:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서정욱 \"한준호 '결정적 한 방' 없다? 확실한 80방 있어\"[뉴스락]",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-11T00:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219286?sid=100"
-    },
-    {
-     "title": "혁신당‧진보당 “한준호 자진 사퇴하라” 공식 요구",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-11T00:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014772?sid=100"
-    },
-    {
-     "title": "조국혁신당 '한준호 자진 사퇴' 요구, \"이재명 정부에 부담주지 말라\" :...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-12-11T00:50:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/262841"
     }
    ]
   },
@@ -143,42 +80,138 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 37,
-   "recent20": 17,
-   "press": 30,
+   "articles90": 45,
+   "recent20": 15,
+   "press": 37,
    "firstArticleAt": "2026-12-10T23:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국민의힘, 헌법재판소에 조희대 대법원장 탄핵소추안 각하·기각 촉구",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-11T00:56:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245749"
+     "title": "국힘, 헌재 앞 의총서 조희대 탄핵 반발…\"신속히 각하·기각해야\"",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-11T01:06:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=758812"
     },
     {
-     "title": "[포토] 국민의힘 '대법원장 탄핵 기각하라'",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-11T00:54:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456658"
+     "title": "헌재 찾은 국힘 \"내년 2월 법관 인사 전 조희대 탄핵 결론 내달라\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-11T01:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617768?sid=100"
     },
     {
-     "title": "국민의힘, 헌재 앞 비상 의총...\"조희대 탄핵 신속히 각하·기각해야\"",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-11T00:54:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570502"
+     "title": "헌재 찾은 국힘 \"조희대 탄핵안 속전속결 각하·기각해야\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-11T01:06:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449137"
+    }
+   ]
+  },
+  {
+   "keyword": "12월 수출 역대 최대",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 38,
+   "recent20": 17,
+   "press": 33,
+   "firstArticleAt": "2026-12-11T00:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "반도체 수출 243.8% 급증…이달 1~10일 수출액 역대 최대",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-11T01:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395953?sid=101"
+    },
+    {
+     "title": "12월 초순 수출 377억 달러로 83.4%↑...반도체 수출 역대최대",
+     "press": "efnews.co.kr",
+     "publishedAt": "2026-12-11T01:04:00.000Z",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134695"
+    },
+    {
+     "title": "[속보] '또 역대 최대' 반도체 힘으로 12월 1∼10일 수출 377억달러",
+     "press": "economist.co.kr",
+     "publishedAt": "2026-12-11T01:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/243/0000107043?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호, 직무 전문성 논란",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 22,
+   "recent20": 4,
+   "press": 20,
+   "firstArticleAt": "2026-12-10T23:56:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조국혁신당, 한준호 행안부 장관 후보자 사퇴 촉구⋯\"신뢰·전문성 모두...",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-11T01:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001083170?sid=100"
+    },
+    {
+     "title": "'친여' 혁신당, 한준호 사퇴 공식요구…\"청문회로 의문만 커져\"",
+     "press": "kado.net",
+     "publishedAt": "2026-12-11T00:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000216527?sid=100"
+    },
+    {
+     "title": "[속보] 조국혁신당, \"한준호, 이재명 정부에 부담 주지 말고 자진 사퇴...",
+     "press": "jmbc.co.kr",
+     "publishedAt": "2026-12-11T00:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/659/0000049480?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "출근하는 노경필 법원행정처장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 19,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T00:04:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[단독] '새벽 귀국' 노경필, 법원 내부망에 글...\"비통한 심정 금할 수 ...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T01:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445320?sid=102"
+    },
+    {
+     "title": "급귀국한 노경필 법원행정처장...‘헌법 넥타이’ 매고 출근",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-11T01:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014773?sid=102"
+    },
+    {
+     "title": "탄핵 가결에 ‘새벽 급귀국’한 노경필, 이 넥타이 매고 곧장 출근",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-11T00:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839294?sid=102"
     }
    ]
   },
   {
    "keyword": "양현준, 셀틱 역전승 견인",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T23:36:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-10T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -203,109 +236,68 @@
    ]
   },
   {
-   "keyword": "트럼프 소년범 처벌 강화",
+   "keyword": "이재명 대통령 전입신고",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T23:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프 \"상습범에 관대한 판사 민사상 제재\"",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-11T00:06:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2123951"
-    },
-    {
-     "title": "\"흉악 소년범도 종신형\"...트럼프, 폭력범죄 처벌 강화 행정명령",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T23:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445281?sid=104"
-    },
-    {
-     "title": "트럼프, 중범죄 소년범에 성인 형사절차 적용 행정명령",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-10T23:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409744?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "출근하는 노경필 법원행정처장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 17,
+   "articles90": 19,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-11T00:04:00.000Z",
+   "firstArticleAt": "2026-12-11T00:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "탄핵 가결에 ‘새벽 급귀국’한 노경필, 이 넥타이 매고 곧장 출근",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-11T00:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839294?sid=102"
+     "title": "李대통령, 주민센터서 전입신고 마쳐",
+     "press": "donga.com",
+     "publishedAt": "2026-12-11T01:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769066?sid=100"
     },
     {
-     "title": "출근하는 노경필 법원행정처장 '취재진 질문에는 묵묵부답'",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T00:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009339545?sid=102"
+     "title": "청와대 관저 입주한 이 대통령, '전입신고 합니다'",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T00:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014377336?sid=100"
     },
     {
-     "title": "'대법원장 대행 체제 돌입' 출근하는 노경필 법원행정처장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T00:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009339546?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "엔스케일",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T23:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"자금조달 난항 엔스케일, 데이터센터 부지 매각도 검토\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-11T00:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409758?sid=104"
-    },
-    {
-     "title": "'엔스케일 쇼크' 코스피 4%대 급락…장 초반 매도 사이드카",
-     "press": "news.bizwatch.co.kr",
-     "publishedAt": "2026-12-11T00:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/648/0000053458?sid=101"
-    },
-    {
-     "title": "[특징주] 엔스케일 美 데이터센터 공사 중단…삼성전기, 7%대 하락",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-11T00:10:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2659714"
+     "title": "전입신고 마친 이재명 대통령",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T00:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014377339?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1322,
+  "flagged": 1315,
   "matched": 627,
-  "avgLeadMin": 473,
+  "avgLeadMin": 482,
   "recent": [
+   {
+    "keyword": "대한민국 국제지상군방위산업전",
+    "hitKeyword": "대한민국 고령화 전망",
+    "hitAt": "2026-12-11T10:00:00+09:00",
+    "leadMin": 4089
+   },
+   {
+    "keyword": "대한민국 정부",
+    "hitKeyword": "대한민국 고령화 전망",
+    "hitAt": "2026-12-11T10:00:00+09:00",
+    "leadMin": 3104
+   },
+   {
+    "keyword": "김지수",
+    "hitKeyword": "김지수 프라하 원룸 공개",
+    "hitAt": "2026-12-11T10:00:00+09:00",
+    "leadMin": 92
+   },
+   {
+    "keyword": "AI 긴축 우려에 증시 급락",
+    "hitKeyword": "미국 증시 급락",
+    "hitAt": "2026-12-11T10:00:00+09:00",
+    "leadMin": 72
+   },
    {
     "keyword": "창기트윈스",
     "hitKeyword": "홍창기 트윈스 작별",
@@ -341,30 +333,6 @@
     "hitKeyword": "슈화 합성사진 일침",
     "hitAt": "2026-12-11T08:30:00+09:00",
     "leadMin": 507
-   },
-   {
-    "keyword": "다리오 아모데이 앤트로픽 CEO",
-    "hitKeyword": "아모데이 올해의 인물",
-    "hitAt": "2026-12-11T08:00:00+09:00",
-    "leadMin": 63
-   },
-   {
-    "keyword": "다리오 아모데이 CEO 선정",
-    "hitKeyword": "아모데이 올해의 인물",
-    "hitAt": "2026-12-11T08:00:00+09:00",
-    "leadMin": 43
-   },
-   {
-    "keyword": "SF9 찬희, 1월 11일 입대",
-    "hitKeyword": "12월 11일 운세",
-    "hitAt": "2026-12-11T07:30:00+09:00",
-    "leadMin": 2561
-   },
-   {
-    "keyword": "지수",
-    "hitKeyword": "뉴욕증시 3대 지수 급락",
-    "hitAt": "2026-12-11T07:30:00+09:00",
-    "leadMin": 769
    }
   ]
  }
