@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T20:00:35.778Z",
+ "builtAt": "2026-12-11T20:10:40.253Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T18:31:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T18:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"푸틴, 연말연시 두 차례 휴전 동의\"…포로 교환도",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T20:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935508?sid=104"
+    },
+    {
+     "title": "트럼프 “푸틴, 연말연초 두차례 휴전 동의”",
+     "press": "koreatimes.com",
+     "publishedAt": "2026-12-11T20:02:00.000Z",
+     "link": "https://www.koreatimes.com/article/11635039?utm_source=naver"
+    },
     {
      "title": "트럼프 \"푸틴과 통화...러시아·우크라이나 연말 연초 연휴 휴전 합의\"",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-11T19:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002445692?sid=104"
-    },
-    {
-     "title": "트럼프 \"푸틴, 연말연초 두 차례 휴전 동의\"…크렘린 \"푸틴 제안\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-11T19:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409978?sid=104"
-    },
-    {
-     "title": "트럼프 \"푸틴, 연말연시 두 차례 휴전 동의\"…우크라 동의는 불투명",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-11T18:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424244?sid=104"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-11T19:13:00.000Z",
    "exclusive": false,
@@ -71,38 +71,6 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-11T19:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001541658?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 셧다운 임시예산안",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T18:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美상원, 셧다운 방지 임시예산안 처리에 제동…서머타임 법안 변수",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T19:33:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261212000017"
-    },
-    {
-     "title": "미 상원, 하원 통과한 임시 예산안 표결할 듯...셧다운 방지 수순",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T19:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445694?sid=104"
-    },
-    {
-     "title": "美상원, 하원 임시예산안 절차표결 통과…셧다운 피할듯",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T18:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379178?sid=104"
     }
    ]
   }
