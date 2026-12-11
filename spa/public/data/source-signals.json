@@ -8,32 +8,11 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "21일 임시회의 조희대 유감",
-          "title": "21일 임시회의 조희대 유감",
-          "rawKeyword": "21일 임시회의 조희대 유감",
+          "keyword": "이용수 할머니 99세 생신",
+          "title": "이용수 할머니 99세 생신",
+          "rawKeyword": "이용수 할머니 99세 생신",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
-          "source": "naver",
-          "expansions": [
-            "임시회의뜻",
-            "조희대 탄핵",
-            "조희대 탄핵 이유",
-            "조희대 대법원장",
-            "조희대 임기",
-            "조희대 탄핵안",
-            "조희대고향",
-            "조희대 나무위키"
-          ],
-          "expansionSeed": "임시회"
-        },
-        {
-          "id": "naver-2",
-          "rank": 2,
-          "keyword": "이용수 할머니 99세 생신 축하",
-          "title": "이용수 할머니 99세 생신 축하",
-          "rawKeyword": "이용수 할머니 99세 생신 축하",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
           "source": "naver",
           "expansions": [
             "이용수 할머니",
@@ -42,31 +21,52 @@
             "이용수칙 뜻",
             "이용수내과",
             "이용수기 공모전 뜻",
-            "축하화환",
-            "축하화분"
+            "생신 축하 문구",
+            "생신 뜻"
           ],
           "expansionSeed": "이용수"
         },
         {
+          "id": "naver-2",
+          "rank": 2,
+          "keyword": "구자욱 보상 박시후 지명",
+          "title": "구자욱 보상 박시후 지명",
+          "rawKeyword": "구자욱 보상 박시후 지명",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "naver",
+          "expansions": [
+            "구자욱 나무위키",
+            "구자욱 채원빈",
+            "구자욱 ssg",
+            "구자욱 fa",
+            "구자욱 정수빈",
+            "구자욱 연봉",
+            "구자욱 두산",
+            "구자욱 이적"
+          ],
+          "expansionSeed": "구자욱"
+        },
+        {
           "id": "naver-3",
           "rank": 3,
-          "keyword": "천대엽 대법원장 권한대행",
-          "title": "천대엽 대법원장 권한대행",
-          "rawKeyword": "천대엽 대법원장 권한대행",
+          "keyword": "조희대 탄핵 우려 확산",
+          "title": "조희대 탄핵 우려 확산",
+          "rawKeyword": "조희대 탄핵 우려 확산",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "naver",
           "expansions": [
-            "대법원장 권한대행",
-            "천대엽 대법관",
-            "천대엽고향",
-            "대통령 권한대행",
-            "대통령 권한대행 서열",
-            "권한대행 뜻",
-            "권한대행 순위",
-            "권한대행 권한 범위"
+            "조희대 탄핵",
+            "조희대 탄핵 이유",
+            "조희대 탄핵안",
+            "조희대 대법원장",
+            "조희대 임기",
+            "조희대고향",
+            "조희대 나무위키",
+            "조희대프로필"
           ],
-          "expansionSeed": "천대엽"
+          "expansionSeed": "조희대"
         },
         {
           "id": "naver-4",
@@ -92,53 +92,95 @@
         {
           "id": "naver-5",
           "rank": 5,
-          "keyword": "미국 셧다운 임시예산안",
-          "title": "미국 셧다운 임시예산안",
-          "rawKeyword": "미국 셧다운 임시예산안",
+          "keyword": "천대엽 대법원장 권한대행",
+          "title": "천대엽 대법원장 권한대행",
+          "rawKeyword": "천대엽 대법원장 권한대행",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "naver",
           "expansions": [
-            "미국 셧다운",
-            "미국 셧다운 기간",
-            "미국 셧다운 뜻",
-            "미국 환율",
-            "미국 금리",
-            "미국증시",
-            "미국시간",
-            "미국구글"
+            "대법원장 권한대행",
+            "천대엽 대법관",
+            "천대엽고향",
+            "대통령 권한대행",
+            "대통령 권한대행 서열",
+            "권한대행 뜻",
+            "권한대행 순위",
+            "권한대행 권한 범위"
           ],
-          "expansionSeed": "미국"
+          "expansionSeed": "천대엽"
         },
         {
           "id": "naver-6",
           "rank": 6,
-          "keyword": "삼성 구자욱 보상으로 박시후 지명",
-          "title": "삼성 구자욱 보상으로 박시후 지명",
-          "rawKeyword": "삼성 구자욱 보상으로 박시후 지명",
+          "keyword": "칸쵸호빵",
+          "title": "칸",
+          "rawKeyword": "칸",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "naver",
           "expansions": [
-            "구자욱 나무위키",
-            "구자욱 채원빈",
-            "구자욱 ssg",
-            "구자욱 fa",
-            "구자욱 정수빈",
-            "구자욱 연봉",
-            "구자욱 두산",
-            "구자욱 이적"
+            "칸쵸호빵",
+            "칸 자동차",
+            "칸투칸",
+            "칸 영화제",
+            "칸초호빵",
+            "카니발",
+            "칸쵸 초코호빵",
+            "카니"
           ],
-          "expansionSeed": "구자욱"
+          "expansionSeed": "칸"
         },
         {
           "id": "naver-7",
           "rank": 7,
+          "keyword": "탈북민 살인 보험금 징역",
+          "title": "탈북민 살인 보험금 징역",
+          "rawKeyword": "탈북민 살인 보험금 징역",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "naver",
+          "expansions": [
+            "탈북민 정유나",
+            "탈북민 한송이",
+            "탈북민 한유미",
+            "탈북민 김이혁",
+            "탈북민 이철은",
+            "탈북민 수",
+            "탈북민 주은주",
+            "탈북민강우철"
+          ],
+          "expansionSeed": "탈북민"
+        },
+        {
+          "id": "naver-8",
+          "rank": 8,
+          "keyword": "주진모 민혜연 아들 태어났다",
+          "title": "주진모 민혜연 아들 태어났다",
+          "rawKeyword": "주진모 민혜연 아들 태어났다",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 93,
+          "source": "naver",
+          "expansions": [
+            "민혜연 주진모",
+            "주진모 와이프",
+            "주진모 장동건",
+            "주진모 리즈",
+            "주진모 근황",
+            "주진모 박시연",
+            "주진모 사랑",
+            "주진모 영화"
+          ],
+          "expansionSeed": "주진모"
+        },
+        {
+          "id": "naver-9",
+          "rank": 9,
           "keyword": "강성태",
           "title": "강성태",
           "rawKeyword": "강성태",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
+          "priority": 92,
           "source": "naver",
           "expansions": [
             "강성태 앱",
@@ -153,13 +195,13 @@
           "expansionSeed": "강성태"
         },
         {
-          "id": "naver-8",
-          "rank": 8,
+          "id": "naver-10",
+          "rank": 10,
           "keyword": "한국경제신문",
           "title": "한국경제신문",
           "rawKeyword": "한국경제신문",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 93,
+          "priority": 91,
           "source": "naver",
           "expansions": [
             "한국경제신문 구독",
@@ -172,48 +214,6 @@
             "한국경제신문 뉴스"
           ],
           "expansionSeed": "한국경제신문"
-        },
-        {
-          "id": "naver-9",
-          "rank": 9,
-          "keyword": "류현진 아내 사랑에 대해",
-          "title": "류현진 아내 사랑에 대해",
-          "rawKeyword": "류현진 아내 사랑에 대해",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 92,
-          "source": "naver",
-          "expansions": [
-            "류현진 이정후",
-            "류현진 와이프",
-            "류현진 나무위키",
-            "류현진 연봉",
-            "류현진 계약",
-            "류현진 fa",
-            "이정후 류현진",
-            "류현진재단"
-          ],
-          "expansionSeed": "류현진"
-        },
-        {
-          "id": "naver-10",
-          "rank": 10,
-          "keyword": "청계천",
-          "title": "청계천",
-          "rawKeyword": "청계천",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 91,
-          "source": "naver",
-          "expansions": [
-            "청계천 빛초롱축제",
-            "청계천 포켓몬",
-            "청계천 축제",
-            "청계천 맛집",
-            "청계천 야경",
-            "청계천 파작",
-            "청계천 카페",
-            "청계천의 빛"
-          ],
-          "expansionSeed": "청계천"
         }
       ]
     },
@@ -431,107 +431,107 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "석유 60원 인하",
-          "title": "석유 60원 인하",
-          "rawKeyword": "석유 60원 인하",
+          "keyword": "이용수 할머니 백수연",
+          "title": "이용수 할머니 백수연",
+          "rawKeyword": "이용수 할머니 백수연",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "석유가격",
-            "석유난로",
-            "석유 최고가격제",
-            "흥구석유",
-            "금호석유화학",
-            "한국쉘석유",
-            "한국석유",
-            "한국석유공사"
+            "이용수 할머니",
+            "이용수축구감독",
+            "이용수칙 뜻",
+            "이용수내과",
+            "이용수기 공모전 뜻",
+            "백수연 뜻",
+            "백수연회 뜻",
+            "할머니의 부뚜막"
           ],
-          "expansionSeed": "석유"
+          "expansionSeed": "이용수"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "조원태 한진칼 최대주주",
-          "title": "조원태 한진칼 최대주주",
-          "rawKeyword": "조원태 한진칼 최대주주",
+          "keyword": "삼성 박시후 지명",
+          "title": "삼성 박시후 지명",
+          "rawKeyword": "삼성 박시후 지명",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "한진칼 조원태",
-            "대한항공 조원태",
-            "조원태 회장",
-            "조원태 압수수색",
-            "조원태 나무위키",
-            "한진 조원태",
-            "조원태블록딜 뜻",
-            "한진칼 주가"
+            "ssg 박시후",
+            "박시후 나락",
+            "박시후 나무위키",
+            "박시후 틱톡",
+            "박시후 야구",
+            "박시후 ssg",
+            "박시후 야구선수",
+            "삼성전자"
           ],
-          "expansionSeed": "조원태"
+          "expansionSeed": "박시후"
         },
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "지예은",
-          "title": "지예은",
-          "rawKeyword": "지예은",
+          "keyword": "주진모 민혜연 성별은",
+          "title": "주진모 민혜연 성별은",
+          "rawKeyword": "주진모 민혜연 성별은",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "지예은 결혼식",
-            "지예은 바타",
-            "지예은 나무위키",
-            "지예은 갑상선",
-            "지예은 한예종",
-            "바타 지예은",
-            "지예은 사주",
-            "지예은 웨딩"
+            "민혜연 주진모",
+            "주진모 와이프",
+            "주진모 장동건",
+            "주진모 리즈",
+            "주진모 근황",
+            "주진모 박시연",
+            "주진모 사랑",
+            "주진모 영화"
           ],
-          "expansionSeed": "지예은"
+          "expansionSeed": "주진모"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "SK KCC 단독",
-          "title": "SK KCC 단독",
-          "rawKeyword": "SK KCC 단독",
+          "keyword": "250주년 크리스마스 트리",
+          "title": "250주년 크리스마스 트리",
+          "rawKeyword": "250주년 크리스마스 트리",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "부산 KCC 이지스",
-            "sk하이닉스",
-            "sk엔카",
-            "sk텔레콤",
-            "sk 브로드밴드",
-            "sk스토아",
-            "sk렌터카",
-            "sk careers"
+            "크리스마스 트리",
+            "미국 250주년",
+            "250주년 독립기념일",
+            "트리니티항공",
+            "트리 오너먼트",
+            "트리 장식",
+            "트리 꾸미기",
+            "트리플에스"
           ],
-          "expansionSeed": "SK"
+          "expansionSeed": "250주년"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "개인정보 유출",
-          "title": "개인정보 유출",
-          "rawKeyword": "개인정보 유출",
+          "keyword": "조희대 탄핵",
+          "title": "조희대 탄핵",
+          "rawKeyword": "조희대 탄핵",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "개인정보 유출 조회",
-            "페이코 개인정보 유출",
-            "티빙 개인정보 유출",
-            "쿠팡 개인정보 유출",
-            "우체국 개인정보 유출",
-            "삼성증권 개인정보 유출",
-            "개인정보 유출 보상",
-            "개인정보 유출 신고"
+            "조희대 탄핵 이유",
+            "조희대 탄핵 표결",
+            "조희대 탄핵 여론조사",
+            "조희대 탄핵소추안",
+            "조희대 탄핵안",
+            "조희대 탄핵 사유",
+            "조희대 탄핵 가결",
+            "조희대 탄핵 반대"
           ],
-          "expansionSeed": "개인정보 유출"
+          "expansionSeed": "조희대 탄핵"
         }
       ]
     },
@@ -2060,8 +2060,8 @@
             "얼굴 리프팅"
           ],
           "expansionSeed": "김민정",
-          "ago": "48분 전",
-          "agoMinutes": 48,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-11T16:20:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121123524696292_1.jpg",
           "insight": {
@@ -2118,8 +2118,8 @@
             "천년의 이상형"
           ],
           "expansionSeed": "이서진",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-11T15:38:35.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121200315241104_1.jpg",
           "insight": {
@@ -2176,8 +2176,8 @@
             "받아들여"
           ],
           "expansionSeed": "배지현",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-11T15:31:49.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121123021066370_1.jpg",
           "insight": {
@@ -2234,8 +2234,8 @@
             "기안84 충재"
           ],
           "expansionSeed": "기안84",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-11T15:27:46.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121120242655897_1.jpg",
           "insight": {
@@ -2292,8 +2292,8 @@
             "기안84 전시회"
           ],
           "expansionSeed": "기안84",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-11T15:18:11.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121120294454532_1.jpg",
           "insight": {
@@ -2616,5 +2616,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-11T17:11:54.458Z"
+  "updatedAt": "2026-12-11T18:11:33.282Z"
 }
