@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T03:19:45.671Z",
+ "builtAt": "2026-12-11T03:29:50.632Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 28,
  "candidates": [
   {
-   "keyword": "이 대통령 지지율 35%로 최저",
+   "keyword": "조희대 대법원장 탄핵소추 가결",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 50,
-   "recent20": 2,
-   "press": 48,
-   "firstArticleAt": "2026-12-11T01:50:00.000Z",
+   "articles90": 73,
+   "recent20": 8,
+   "press": 53,
+   "firstArticleAt": "2026-12-11T02:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "인사 논란에 중도층 이탈..李대통령 지지율 35% ‘취임 후 최저’",
-     "press": "kpenews.com",
-     "publishedAt": "2026-12-11T03:12:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4354184"
+     "title": "2년 전 비상계엄 규탄했던 동아대 총학생회, 이번엔 대법원장 탄핵 규탄...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-11T03:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839428?sid=102"
     },
     {
-     "title": "李대통령, 지지율 35%로 하락…한준호 '부적합' 54%[한국갤럽]",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-11T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003495988?sid=100"
+     "title": "사상 첫 대법원장 탄핵소추에 대학가도 잇단 성명…\"사법부 독립 침해\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T03:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014378039?sid=102"
     },
     {
-     "title": "[속보] 李대통령 지지율 35% 최저치…한준호 '적합' 17%, '부적합' 54%[여...",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-11T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002470026?sid=100"
+     "title": "초유의 대법원장 직무정지에 법관들 “헌정질서 위협”, “법원 어용기...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-11T03:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735841?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "강유정 인사청문회",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 92,
+   "recent20": 12,
+   "press": 40,
+   "firstArticleAt": "2026-12-11T02:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강유정 “보좌진 퇴직 수당 턱없이 부족해 전별금 지급”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-11T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735843?sid=103"
+    },
+    {
+     "title": "교통 위반·체납·전별금…강유정 청문회, 자질 검증 공방",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-11T03:24:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094016"
+    },
+    {
+     "title": "강금실·강유정 청문회 시작…여야 격돌 2차전",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-11T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409809?sid=100"
     }
    ]
   },
@@ -48,94 +80,94 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 81,
-   "recent20": 21,
-   "press": 36,
-   "firstArticleAt": "2026-12-11T02:15:00.000Z",
+   "articles90": 86,
+   "recent20": 15,
+   "press": 38,
+   "firstArticleAt": "2026-12-11T02:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 물 마시는 강금실 국정원장 후보자",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-11T03:18:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456724"
+     "title": "강금실 \"북미 정상회담, 양쪽 수요 있어 가능성…취임하면 美 방문부터...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014378041?sid=100"
     },
     {
-     "title": "[포토] 질의 받는 강금실 국정원장 후보자",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-11T03:16:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456722"
+     "title": "강금실 청문회 초반 난타전…과거 전력 도마 위",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-11T03:24:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094012"
     },
     {
-     "title": "강금실 \"북미, 대화에 수요 있고 나름 적극적…정상회담 가능성 있다\"",
+     "title": "강금실 안보관 놓고 여야 공방…與 \"황당 주장\" 野 \"흔들리는 안보관\"",
      "press": "news1.kr",
-     "publishedAt": "2026-12-11T03:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009340195?sid=100"
+     "publishedAt": "2026-12-11T03:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009340201?sid=100"
     }
    ]
   },
   {
-   "keyword": "헌재 조희대 탄핵심판 브리핑",
+   "keyword": "수능 성적표 배부",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 23,
-   "recent20": 1,
-   "press": 23,
-   "firstArticleAt": "2026-12-11T01:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "헌재, '조희대 탄핵심판' 절차 본격화…재판관 간담회 열고 TF·주심 논...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-11T03:14:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L261211120729e232"
-    },
-    {
-     "title": "'조희대 탄핵심판' 헌재 재판관 간담회…오후 브리핑",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T02:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935276?sid=102"
-    },
-    {
-     "title": "조희대 탄핵심판 본격화…헌재, 사상 첫 대법원장 파면 여부 심리 착수",
-     "press": "news.ifm.kr",
-     "publishedAt": "2026-12-11T02:54:00.000Z",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=487023"
-    }
-   ]
-  },
-  {
-   "keyword": "강유정 인사청문회 교통위반",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 21,
-   "recent20": 6,
-   "press": 20,
+   "articles90": 20,
+   "recent20": 2,
+   "press": 15,
    "firstArticleAt": "2026-12-11T02:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강유정 문체부 장관 후보자, 교통법규 위반 논란 속 문화정책 비전 제시",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-11T03:18:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74295"
+     "title": "\"성적표 들고 코엑스로\"…'사탐런·영어 변수' 속 해법 찾는 2027 정시박...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-11T03:28:00.000Z",
+     "link": "https://www.ajunews.com/view/20261211122050652"
     },
     {
-     "title": "강유정, 인사청문회서 스쿨존 속도위반 뭇매…野, 조희대 탄핵 비판",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T03:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009340183?sid=100"
+     "title": "광주 문성고교생, 전남광주 통합 첫 수능 만점",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-11T03:22:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434682"
     },
     {
-     "title": "인사청문회 나온 강유정이 드라마 '100일의 거짓말' 언급하며 꺼낸 말",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-11T03:06:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182395"
+     "title": "개교이래 첫 수능 만점자 배출한 문성고…축하 분위기 '들썩'",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T03:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014378025?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "LG 공익재단 이명관",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-11T02:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "LG 공익재단 3곳 새 수장에 ‘인사통’ 이명관 전 인화원장",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-11T03:22:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111159226510943"
+    },
+    {
+     "title": "LG 공익재단 이사장에 이명관 전 인화원장 선임",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-11T03:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219355?sid=103"
+    },
+    {
+     "title": "LG공익재단이사장에 이명관",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-11T02:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839402?sid=101"
     }
    ]
   },
@@ -144,13 +176,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
+   "articles90": 13,
    "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-11T01:52:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-11T02:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이재명 대통령, 체코 카렐 하블리첵 부총리 접견…신규원전 협력 증진 ...",
+     "press": "e-platform.net",
+     "publishedAt": "2026-12-11T03:24:00.000Z",
+     "link": "http://www.e-platform.net/news/articleView.html?idxno=107828"
+    },
     {
      "title": "李 대통령, 체코 제1부총리 접견…안보·경제 협력 확대 기대",
      "press": "iminju.net",
@@ -162,59 +200,27 @@
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-11T03:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003708130?sid=100"
-    },
-    {
-     "title": "시공사 교체 고비 속 신뢰 재확인..李대통령, 체코 부총리 접견",
-     "press": "kpenews.com",
-     "publishedAt": "2026-12-11T03:04:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4354173"
     }
    ]
   },
   {
-   "keyword": "수능 성적표 배부",
+   "keyword": "김건모, 10년 자작곡 발표",
    "sources": [
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-11T01:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "개교이래 첫 수능 만점자 배출한 문성고…축하 분위기 '들썩'",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014378025?sid=102"
-    },
-    {
-     "title": "수도권 의대 합격선 표준점수 9점 하락… “물수능에 재수 행렬”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-11T02:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839391?sid=102"
-    },
-    {
-     "title": "2027학년도 수능 표준점수 등급컷, 수능결과 원점수 수능성적표 배부일...",
-     "press": "christiantoday.co.kr",
-     "publishedAt": "2026-12-11T02:52:00.000Z",
-     "link": "https://www.christiantoday.co.kr/news/379245"
-    }
-   ]
-  },
-  {
-   "keyword": "김건모 10년 자작곡 발표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 4,
-   "press": 12,
+   "articles90": 13,
+   "recent20": 2,
+   "press": 13,
    "firstArticleAt": "2026-12-11T02:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김건모, 10년 만에 직접 쓴 노래…'솔파미레도시라솔' 15일 공개",
+     "press": "gpkorea.com",
+     "publishedAt": "2026-12-11T03:22:00.000Z",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149550"
+    },
     {
      "title": "김건모, 10년 만에 자작곡 발표…35년 음악 인생 담은 '솔파미레도시라...",
      "press": "mdtoday.co.kr",
@@ -226,12 +232,6 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-12-11T03:08:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298820"
-    },
-    {
-     "title": "김건모, 10년 만의 자작곡으로 돌아온다...15일 '솔파미레도시라솔' 공개",
-     "press": "nc.press",
-     "publishedAt": "2026-12-11T03:05:00.000Z",
-     "link": "https://www.nc.press/news/articleView.html?idxno=633152"
     }
    ]
   },
@@ -241,7 +241,7 @@
     "daum"
    ],
    "articles90": 12,
-   "recent20": 3,
+   "recent20": 1,
    "press": 12,
    "firstArticleAt": "2026-12-11T02:02:00.000Z",
    "exclusive": false,
@@ -268,67 +268,67 @@
    ]
   },
   {
-   "keyword": "한성숙 총리, 국가시험 공정성 회의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 19,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-11T02:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한 총리 “국가시험부정행위 응시제한 10년·유사시험 응시불가 검토”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-11T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002735832?sid=100"
-    },
-    {
-     "title": "韓총리, 국가시험 부정행위 '최대 10년 응시 제한' 검토 지시…유사 시...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-11T02:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123391?sid=100"
-    },
-    {
-     "title": "한 총리 \"국가시험 부정행위 시 수능처럼 응시제한 10년 검토\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-11T02:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541507?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "사이드카",
    "sources": [
     "signal.bz",
     "google"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 3,
    "press": 7,
-   "firstArticleAt": "2026-12-11T01:50:00.000Z",
+   "firstArticleAt": "2026-12-11T02:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "코스피 장 초반 4% 급락…매도 사이드카",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-11T03:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311506?sid=101"
+    },
+    {
+     "title": "미국발 '긴축 공포'에 코스피 급락‥매도 사이드카",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-11T03:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541513?sid=101"
+    },
     {
      "title": "사이드카 \"저 또 왔어요...ㅎㅎ\" [자막뉴스]",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-11T03:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002445395?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "야구",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T02:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'LG 5R 신인' 사고 제대로 쳤다! '대한유소년야구연맹 출신' 김건, 이영...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-11T03:25:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/117/0004132465"
     },
     {
-     "title": "12월초 역대급 수출과 코스피 매도 사이드카 등 이시각 주요뉴스",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-11T02:50:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449157"
+     "title": "\"단순한 야구공·배트 대신 이것 쐈다\"… 키움 '전체 1순위' 하현승, 모...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-11T03:24:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/014/0005617848"
     },
     {
-     "title": "AI자금난·고금리 폭풍… 코스피 개장 7분만에 매도 사이드카",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-11T02:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839372?sid=101"
+     "title": "KBO, 야구 심판 5년마다 보수교육 의무화…게임 라이선스 사업 입찰도",
+     "press": "segye.com",
+     "publishedAt": "2026-12-11T02:40:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/022/0004182352"
     }
    ]
   },
@@ -365,34 +365,35 @@
    ]
   },
   {
-   "keyword": "야구",
+   "keyword": "위성락",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 5,
-   "recent20": 0,
+   "articles90": 4,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-12-11T02:01:00.000Z",
+   "firstArticleAt": "2026-12-11T02:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "KBO, 야구 심판 5년마다 보수교육 의무화…게임 라이선스 사업 입찰도",
-     "press": "segye.com",
-     "publishedAt": "2026-12-11T02:40:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/022/0004182352"
+     "title": "위성락 \"한미, 핵잠·농축·재처리 협의 신속히 재개 합의\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-11T03:24:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456727"
     },
     {
-     "title": "'야구심판 전문성 높인다' KBO, KBSA·명지전문대와 함께 2027년 첫 보수...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-11T02:31:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/108/0003494743"
+     "title": "위성락 \"핵잠 등 협의 신속 재개 합의\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-11T03:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541516?sid=104"
     },
     {
-     "title": "비 와도 운동하고 낡은 야구장 잔디도 교체…부산 기장 생활체육시설에...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-11T02:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839336?sid=102"
+     "title": "위성락 \"美와 핵잠·농축 협의 재개키로…한미관계 진전 공감\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-11T02:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000548828?sid=101"
     }
    ]
   },
@@ -429,42 +430,41 @@
    ]
   },
   {
-   "keyword": "위성락",
+   "keyword": "쌍둥이 판다 루이 후이바오",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 3,
+   "articles90": 26,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-11T01:56:00.000Z",
+   "firstArticleAt": "2026-12-11T02:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "위성락 \"美와 핵잠·농축 협의 재개키로…한미관계 진전 공감\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-11T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548828?sid=101"
+     "title": "루이·후이바오의 마지막 인사",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014377915?sid=102"
     },
     {
-     "title": "위성락 \"미국과 핵잠·핵연료농축 협의 재개키로 합의\"",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-11T02:20:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124190"
+     "title": "'잘 가, 루이·후이바오",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014377917?sid=102"
     },
     {
-     "title": "위성락 “한미, 핵잠·핵연료농축 협의 신속 재개”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-11T01:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311462?sid=104"
+     "title": "'굿바이 루이·후이바오'",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014377916?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1300,
+  "flagged": 1303,
   "matched": 612,
   "avgLeadMin": 492,
   "recent": [
