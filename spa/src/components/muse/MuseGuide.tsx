@@ -32,6 +32,11 @@ export default function MuseGuide() {
       <h2 id="muse-guide-title" style={{ ...s.h2, fontSize: 20 }}>초대코드 사용부터 내 코드 공유까지</h2>
       <a href={MUSE_JOIN_URL} target="_blank" rel="noopener noreferrer" style={{ ...s.button, color: c.green }}>Muse 열기 ↗</a>
     </div>
+    <aside aria-labelledby="muse-invite-deadline-title" style={{ border: '1px solid #efc5bb', background: '#fff4ed', borderRadius: 12, padding: 18, display: 'grid', gap: 8 }}>
+      <h3 id="muse-invite-deadline-title" style={{ margin: 0, fontSize: 16, color: '#89451f' }}>Muse 가입 후 48시간 이내에 입력하세요</h3>
+      <p style={{ ...s.muted, color: c.ink }}>다른 회원의 추천코드는 <strong>코드를 입력하는 사람이 Muse에 가입한 시점부터 48시간 이내</strong>에 설정에서 입력해야 합니다. 가입했다면 먼저 코드를 입력해 주세요.</p>
+      <p style={{ ...s.muted, fontSize: 13 }}>48시간은 새 가입자의 입력 기한이며, 공유된 코드가 등록 후 48시간 만에 만료된다는 뜻은 아닙니다. 실제 입력 가능 여부는 본인 Muse 설정에서 확인해 주세요. <a href="https://ai-muninn.com/en/blog/meta-muse-taiwan-invite-code-guide#get-an-invite-code-before-you-sign-up-because-the-48-hours-start-when-you-join" target="_blank" rel="noopener noreferrer" style={{ color: c.green }}>앱 화면 안내 보기 ↗</a></p>
+    </aside>
     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))', gap: 18 }}>
       <div style={{ display: 'grid', gap: 8, padding: 18, background: c.greenSoft, borderRadius: 12 }}>
         <strong style={{ color: c.green, fontSize: 16 }}>다른 회원 코드 사용하기</strong>
