@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T16:19:14.872Z",
+ "builtAt": "2026-12-11T16:29:19.372Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,47 +11,15 @@
  "measured": 28,
  "candidates": [
   {
-   "keyword": "전현무 나 혼자 산다",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-11T15:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전현무, '트민남' 포기 선언...\"힘들어서 못 따라가겠다\" (나 혼자 산다...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T16:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089218"
-    },
-    {
-     "title": "김민 크리스마스 준비→구성환 고흥 먹방 투어, 다음주 '나 혼자 산다' ...",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-11T16:04:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306553"
-    },
-    {
-     "title": "\"귀여워서 안 뛸 수 없다\" 전현무, '번식장 구조견' 순무 근황 공개",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-11T15:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652460"
-    }
-   ]
-  },
-  {
    "keyword": "바타",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T14:53:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T15:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -81,7 +49,7 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-11T15:00:00.000Z",
    "exclusive": false,
@@ -108,12 +76,12 @@
    ]
   },
   {
-   "keyword": "지예은 팬티 논란",
+   "keyword": "지예은과 기안84 팬티 논란",
    "sources": [
     "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-11T15:01:00.000Z",
    "exclusive": false,
@@ -138,11 +106,43 @@
      "link": "https://m.entertain.naver.com/article/076/0004474513"
     }
    ]
+  },
+  {
+   "keyword": "삼성, 구자욱 보상으로 박시후 지명",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T15:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'308억 사나이' 떠난 빈자리, 왜 외야수 아닌 투수였나…삼성 박시후 지...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-11T16:22:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/076/0004474515"
+    },
+    {
+     "title": "'구자욱 보상선수' 박시후는 박진만 픽? \"잘 쓸 수 있을 듯\"…타자보단...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-11T15:14:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/477/0000643546"
+    },
+    {
+     "title": "'308억' 구자욱 떠나보내고도 ‘300홈런’ 김재환 아닌 통산 6승 투수 지...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-11T15:06:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005652447"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1323,
+  "flagged": 1325,
   "matched": 594,
   "avgLeadMin": 508,
   "recent": [
