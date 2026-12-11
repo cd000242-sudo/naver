@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T21:01:00.683Z",
+ "builtAt": "2026-12-11T21:11:05.266Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "바타",
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 4,
+   "press": 6,
    "firstArticleAt": "2026-12-11T20:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "지예은·바타, 오늘 결혼…\"알콩달콩 잘 살겠다\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T21:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014379220"
+    },
+    {
+     "title": "유재석 사회·김종국 축가…지예은♥바타, 오늘(12일) 부부 된다 \"신행은...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-11T21:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000643559"
+    },
+    {
      "title": "지예은♥바타, '94년생' 동갑내기 오늘(12일) 부부 탄생…사회 유재석·...",
      "press": "xportsnews.com",
      "publishedAt": "2026-12-11T21:00:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002089243"
-    },
-    {
-     "title": "지예은♥바타, 공개 열애 8개월만에 결혼…\"깊은 믿음 바탕\" [N디데이]",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T20:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009341174"
-    },
-    {
-     "title": "\"BTS 진은 못와\" 지예은♥바타, 오늘(12일) 결혼식..유재석 사회·김종국...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-11T20:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003494889"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-11T20:02:00.000Z",
    "exclusive": false,
@@ -75,12 +75,44 @@
    ]
   },
   {
+   "keyword": "류현진",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T20:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'비서진' 배지현 \"남편 류현진, 부부싸움 후 역대급 투구…얄밉더라\" [텔...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-11T21:02:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110335775487"
+    },
+    {
+     "title": "류현진♥배지현 \"롱디 연애, 애틋해서 못 헤어졌다\" (비서진) [TV온에어...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-11T21:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000056144"
+    },
+    {
+     "title": "류현진 \"박찬호 보며 배웠다\"…재단 설립하게 된 이유 [RE:TV]",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T20:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009341169"
+    }
+   ]
+  },
+  {
    "keyword": "우크라 차량 폭발 4명 사망",
    "sources": [
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-11T19:42:00.000Z",
    "exclusive": false,
@@ -105,46 +137,50 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002445705?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "중국산 부품 세탁",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T20:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[글로벌 인사이트] 美무역대표, 한국 자동차까지 정조준…\"中부품 원산...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-11T20:34:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9497"
-    },
-    {
-     "title": "美 무역대표, 한국차 겨냥 “중국산 부품 세탁”",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-11T20:16:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261212500003"
-    },
-    {
-     "title": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T20:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445710?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1326,
-  "matched": 589,
-  "avgLeadMin": 510,
+  "matched": 595,
+  "avgLeadMin": 508,
   "recent": [
+   {
+    "keyword": "펀치 원숭이",
+    "hitKeyword": "아기 원숭이 펀치 사망",
+    "hitAt": "2026-12-12T06:00:00+09:00",
+    "leadMin": 381
+   },
+   {
+    "keyword": "중국산 부품 세탁",
+    "hitKeyword": "한국 부품 세탁 주장",
+    "hitAt": "2026-12-12T06:00:00+09:00",
+    "leadMin": 351
+   },
+   {
+    "keyword": "구속",
+    "hitKeyword": "구로구 여성 추락 남성 구속",
+    "hitAt": "2026-12-12T06:00:00+09:00",
+    "leadMin": 351
+   },
+   {
+    "keyword": "굿파트너 2",
+    "hitKeyword": "굿파트너2 눈물 엔딩",
+    "hitAt": "2026-12-12T06:00:00+09:00",
+    "leadMin": 351
+   },
+   {
+    "keyword": "펀치 사망",
+    "hitKeyword": "아기 원숭이 펀치 사망",
+    "hitAt": "2026-12-12T06:00:00+09:00",
+    "leadMin": 321
+   },
+   {
+    "keyword": "전현무 나 혼자 산다",
+    "hitKeyword": "전현무 유기견 봉사",
+    "hitAt": "2026-12-12T06:00:00+09:00",
+    "leadMin": 291
+   },
    {
     "keyword": "이스라엘 정권교체 아이젠코트 취임",
     "hitKeyword": "아이젠코트 이스라엘 정권교체",
@@ -168,42 +204,6 @@
     "hitKeyword": "흥국생명 도로공사 제압",
     "hitAt": "2026-12-11T23:00:00+09:00",
     "leadMin": 92
-   },
-   {
-    "keyword": "굿파트너 2",
-    "hitKeyword": "굿파트너2 갈등",
-    "hitAt": "2026-12-11T23:00:00+09:00",
-    "leadMin": 32
-   },
-   {
-    "keyword": "흥국생명 도로공사 제압",
-    "hitKeyword": "흥국생명 도로공사 제압",
-    "hitAt": "2026-12-11T23:00:00+09:00",
-    "leadMin": 22
-   },
-   {
-    "keyword": "구속",
-    "hitKeyword": "구로 다리 추락 구속",
-    "hitAt": "2026-12-11T23:00:00+09:00",
-    "leadMin": 12
-   },
-   {
-    "keyword": "일본 원숭이 펀치 사망",
-    "hitKeyword": "펀치 생후 16개월 사망",
-    "hitAt": "2026-12-11T22:00:00+09:00",
-    "leadMin": 133
-   },
-   {
-    "keyword": "아기 원숭이 펀치 사망",
-    "hitKeyword": "펀치 생후 16개월 사망",
-    "hitAt": "2026-12-11T22:00:00+09:00",
-    "leadMin": 93
-   },
-   {
-    "keyword": "10대 여성 다리 아래 던진 20대 구속",
-    "hitKeyword": "구로구 여성 추락 남성 구속",
-    "hitAt": "2026-12-11T22:00:00+09:00",
-    "leadMin": 72
    }
   ]
  }
