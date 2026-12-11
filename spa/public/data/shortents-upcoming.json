@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T12:37:50.206Z",
+ "builtAt": "2026-12-11T12:47:53.705Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,8 +8,40 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
+  {
+   "keyword": "SK KCC 단독 3위",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-11T11:54:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "프로농구 SK, KCC에 87-81 신승…단독 3위 도약",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T12:32:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/003/0014379116"
+    },
+    {
+     "title": "톨렌티노·안영준 활약…프로농구 SK, KCC 잡고 단독 3위",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-11T12:30:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/055/0001409967"
+    },
+    {
+     "title": "부상 복귀 안영준·톨렌티노 활약… SK, KCC 꺾고 단독 3위",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-11T12:29:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/025/0003571964"
+    }
+   ]
+  },
   {
    "keyword": "미 무역대표 한국 부품 세탁",
    "sources": [
@@ -44,34 +76,34 @@
    ]
   },
   {
-   "keyword": "SK KCC 제압",
+   "keyword": "한준호, 의원들에 사과",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 8,
-   "recent20": 2,
+   "articles90": 7,
+   "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-11T11:54:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-11T11:20:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "톨렌티노·안영준 활약…프로농구 SK, KCC 잡고 단독 3위",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-11T12:30:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/055/0001409967"
+     "title": "진보 성향 시민단체도 \"한준호 사퇴하라\"…여론 악화에 커지는 낙마론",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-11T12:40:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612112130476a35"
     },
     {
-     "title": "부상 복귀 안영준·톨렌티노 활약… SK, KCC 꺾고 단독 3위",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-11T12:29:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/025/0003571964"
+     "title": "[따져보니] 증인 거짓말은 징역인데…후보자는 '사과'면 끝?",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-11T12:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656906?sid=100"
     },
     {
-     "title": "[AI상보] '워니·톨렌티노 46점 합작' SK, KCC 추격 뿌리치고 단독 3위 도...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T12:10:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211001081"
+     "title": "한준호, 與의원들에 문자… “잘못된 부분 바로잡을 것”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-11T11:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211158?sid=100"
     }
    ]
   },
@@ -108,50 +140,24 @@
    ]
   },
   {
-   "keyword": "한준호, 의원들에 사과",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T11:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[따져보니] 증인 거짓말은 징역인데…후보자는 '사과'면 끝?",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-11T12:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656906?sid=100"
-    },
-    {
-     "title": "한준호, 與의원들에 문자… “잘못된 부분 바로잡을 것”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-11T11:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211158?sid=100"
-    },
-    {
-     "title": "\"청문회 도중 거짓말·말 바꾸기 10번...사과 53번\" [앵커리포트]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T11:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445634?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "이용수 할머니 99세 축하",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-11T11:12:00.000Z",
+   "firstArticleAt": "2026-12-11T11:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "남은 생존자 5명뿐…99세 '백수연' 이용수 할머니 \"소녀상 지켜주길\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-11T12:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656918?sid=102"
+    },
     {
      "title": "이용수 할머니, 대구 백수연서 “한·일 청년 교류로 위안부 문제 풀어...",
      "press": "chosun.com",
@@ -163,12 +169,39 @@
      "press": "yeongnam.com",
      "publishedAt": "2026-12-11T12:20:00.000Z",
      "link": "https://www.yeongnam.com/web/view.php?key=20261211026406222"
+    }
+   ]
+  },
+  {
+   "keyword": "펀치",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T11:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "어미 대신 오랑우탄 인형 품던 日 아기원숭이 ‘펀치’, 16개월 만에 세...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-11T12:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769210?sid=104"
     },
     {
-     "title": "‘위안부 증언’ 99세 생신 이용수 할머니 “이젠 日과 친하게 지내야”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-11T12:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571963?sid=102"
+     "title": "\"힘내 펀치야\" 전 세계가 응원했는데…인형 안고 다니던 日 아기 원숭이...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-11T12:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855420?sid=104"
+    },
+    {
+     "title": "아기 원숭이 펀치 사망…사인은?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-11T12:04:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299120"
     }
    ]
   },
@@ -179,7 +212,7 @@
     "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-11T11:24:00.000Z",
    "exclusive": false,
@@ -206,104 +239,39 @@
    ]
   },
   {
-   "keyword": "강금실 국정원장 후보 청문회",
+   "keyword": "김요한 오연희 상견례",
    "sources": [
     "daum"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T11:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 안경 고쳐쓰는 강금실 국정원장 후보자",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-11T12:20:00.000Z",
-     "link": "https://www.ajunews.com/view/20261211211737799"
-    },
-    {
-     "title": "강금실 “한미 정보협력 강화…국보법 폐지 말한 적 없어”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-11T12:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311779?sid=100"
-    },
-    {
-     "title": "[비하인드 뉴스] \"부창부수라니!\" \"싸가지가\"…강금실도 '깜짝'",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-11T12:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525217?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 우회 파병 반박",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T11:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "靑, 청해부대 '우회파병' 주장에 \"매우 유감\"…李대통령도 \"매우 부적절...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-11T12:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618042?sid=100"
-    },
-    {
-     "title": "이 대통령 \"청해부대 우회 파병 주장, 매우 부적절\"…여당 일각 반박",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-11T12:14:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889005"
-    },
-    {
-     "title": "靑, 청해부대 '우회 파병' 주장에 작심 반박…\"국민 속여 참전? 결단코 ...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-11T11:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855415?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "펀치",
-   "sources": [
-    "signal.bz",
-    "google"
    ],
    "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T11:12:00.000Z",
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T11:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "아기 원숭이 펀치 사망…사인은?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-11T12:04:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299120"
+     "title": "'공개연애' 김요한♥오연희와 '결혼' 급물살? 드디어 상견례...父만났다...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-11T12:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652422"
     },
     {
-     "title": "\"펀치야, 잘 가\"…전 세계 울린 日 아기 원숭이, 세상 떠났다",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-11T11:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005364916?sid=104"
+     "title": "\"김요한, 과거 SM 계약 제안도 받아\"...예비 며느리 오연희 앞 폭풍 아들...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-11T12:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498012"
     },
     {
-     "title": "어미에게 버림받고 오랑우탄 인형 품던 원숭이 펀치 숨져",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-11T11:21:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092560"
+     "title": "김요한♥오연희, 결혼 청신호 켜졌나..열애 두 달 만 상견례→父도 '활...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-11T12:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003494860"
     }
    ]
   },
   {
-   "keyword": "조희대 직무정지 효력 정지 신청",
+   "keyword": "조희대 직무정지 가처분 신청",
    "sources": [
     "nate"
    ],
@@ -333,76 +301,11 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014379109?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "흥국생명 요시하라 감독",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-11T11:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 요시하라 토모코 감독-표승주, 간절한 마음",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-11T12:20:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/076/0004474484"
-    },
-    {
-     "title": "요시하라 감독 ‘문지윤 향해 엄지 척’[포토]",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T11:13:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/311/0002089145"
-    },
-    {
-     "title": "요시하라 감독 ‘만족스러운 미소’’[포토]",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T11:13:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/311/0002089146"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 독립 250주년 트리 점등",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-11T11:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미셸 박 스틸 주한미국대사 개회사",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T11:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016494952?sid=103"
-    },
-    {
-     "title": "미국 독립 250주년을 기념하며",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T11:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016494951?sid=103"
-    },
-    {
-     "title": "트리 점등 퍼포먼스",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T11:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016494947?sid=103"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1317,
+  "flagged": 1318,
   "matched": 598,
   "avgLeadMin": 522,
   "recent": [
