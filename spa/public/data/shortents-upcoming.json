@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-10T23:57:48.026Z",
+ "builtAt": "2026-12-11T00:07:52.752Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 17,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "AI 긴축 우려에 증시 급락",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 71,
-   "recent20": 16,
-   "press": 52,
-   "firstArticleAt": "2026-12-10T22:28:00.000Z",
+   "articles90": 65,
+   "recent20": 8,
+   "press": 47,
+   "firstArticleAt": "2026-12-10T22:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[해외시황] 뉴욕증시, AI 자금난·추가 긴축 우려에 '급락'…나스닥 3.03...",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-10T23:54:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=758777"
+     "title": "코스피 장초반 3.95% 급락, 삼성전자 4.82%·SK하이닉스 6.31% '와르르'",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-11T00:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779008"
     },
     {
-     "title": "긴축 공포 AI 돈줄로 번져..뉴욕증시 3% 안팎 급락",
-     "press": "kpenews.com",
-     "publishedAt": "2026-12-10T23:52:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4353453"
+     "title": "뉴욕증시 3% 급락…AI 데이터센터 자금난에 고금리 공포 겹쳤다",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-11T00:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395940?sid=104"
     },
     {
-     "title": "뉴욕증시 긴축·AI 투자 우려에 3% 안팎 급락 : 한국 NXT 시장에서도 삼...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-12-10T23:50:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/262840"
+     "title": "뉴욕증시, AI 자금난·추가 긴축 우려에 약세…3% 안팎 급락",
+     "press": "newstopkorea.com",
+     "publishedAt": "2026-12-10T23:58:00.000Z",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49658"
     }
    ]
   },
   {
-   "keyword": "이재용 장남 UAE 자원",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 41,
-   "recent20": 14,
-   "press": 39,
-   "firstArticleAt": "2026-12-10T22:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재용 장남 이지호, UAE 아크부대 복무 자원...내년 11월까지 통역장교...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-10T23:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000970788?sid=101"
-    },
-    {
-     "title": "이재용 장남 이지호, UAE 파병 자원...통역업무 등 수행",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-10T23:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445280?sid=101"
-    },
-    {
-     "title": "이재용 장남 이지호 중위, UAE 아크부대 파병 자원…美 시민권 포기 이...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-10T23:54:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570451"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵심판 진행",
+   "keyword": "조희대 탄핵심판",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 30,
-   "recent20": 11,
-   "press": 26,
-   "firstArticleAt": "2026-12-10T22:31:00.000Z",
+   "articles90": 53,
+   "recent20": 16,
+   "press": 41,
+   "firstArticleAt": "2026-12-10T22:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 대법원장 탄핵심판 막 올라…헌재, 무작위 추첨으로 주심 지정",
-     "press": "pointe.co.kr",
-     "publishedAt": "2026-12-10T23:56:00.000Z",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89181"
+     "title": "헌정사 첫 대법원장 탄핵심판 본격화…김상환 헌재소장 '묵묵부답'",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-11T00:06:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=321960"
     },
     {
-     "title": "조희대 대법원장 탄핵심판 본격화…김상환 헌재소장 묵묵부답 출근",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-10T23:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409746?sid=102"
+     "title": "[속보] 조희대 운명 결정할 헌재 탄핵 심판 절차 시작…오늘 주심 배당",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-11T00:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163702?sid=102"
     },
     {
-     "title": "김상환 헌재소장, 조희대 탄핵심판 집중심리 여부에 \"묵묵부답\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-10T23:52:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000146"
+     "title": "'조희대 탄핵'에 급거 귀국한 노경필 행정처장…출근길 묵묵부답",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T00:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009339463?sid=102"
     }
    ]
   },
@@ -111,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 4,
-   "press": 26,
-   "firstArticleAt": "2026-12-10T22:31:00.000Z",
+   "articles90": 24,
+   "recent20": 3,
+   "press": 24,
+   "firstArticleAt": "2026-12-10T22:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "19년 최장기 총리 네타냐후 실각⋯이스라엘 정권 교체 [종합]",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-11T00:04:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2659689"
+    },
     {
      "title": "네타냐후 결국 퇴출…이스라엘 새 내각 대이란 정책은",
      "press": "mt.co.kr",
@@ -129,215 +103,93 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-10T23:52:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001409745?sid=104"
-    },
-    {
-     "title": "19년 집권 네타냐후 실각…이스라엘 새 총리에 아이젠코트",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-10T23:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063766?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "위성락, 핵잠 협의 재개",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-10T22:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한미, 핵잠·핵연료 협의 재개 합의…6개월 공백 끝내나",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-10T23:48:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69336"
-    },
-    {
-     "title": "위성락 \"미국과 핵잠·핵연료농축 협의 신속 재개키로 합의\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-10T23:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409740?sid=104"
-    },
-    {
-     "title": "위성락 \"한미, 핵잠·핵연료농축 협의 신속히 재개하기로\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-10T23:14:00.000Z",
-     "link": "https://www.ajunews.com/view/20261211080537714"
     }
    ]
   },
   {
    "keyword": "철도",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 7,
+   "articles90": 9,
    "recent20": 3,
-   "press": 7,
+   "press": 9,
    "firstArticleAt": "2026-12-10T22:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "부산~양산 25분 시대 열린다...양산도시철도 31일 정식 개통",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-11T00:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617718?sid=102"
+    },
+    {
+     "title": "김포 철도망 확충에 '더블 역세권' 기대…'한강 푸르지오 리버프론트' ...",
+     "press": "bizwork.co.kr",
+     "publishedAt": "2026-12-11T00:00:00.000Z",
+     "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=421682"
+    },
+    {
      "title": "'양산 북정까지 25분' 도시철도 양산선 31일 개통",
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-10T23:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004219262?sid=102"
-    },
-    {
-     "title": "양산~부산 이동 편해진다…도시철도 양산선 31일 개통",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-10T23:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488403?sid=102"
-    },
-    {
-     "title": "부산~양산 잇는 도시철도 양산선, 31일 정식 개통...\"25분 생활권\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-10T23:44:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778876"
     }
    ]
   },
   {
-   "keyword": "비핵화는 우리의 적",
+   "keyword": "한준호 청문회 문자 인정",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-10T22:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "북한 외무성 \"비핵화는 위헌이며 우리의 적\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-10T23:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000560702?sid=100"
-    },
-    {
-     "title": "北 \"비핵화는 위헌\"…한미 NCG 회의 결과 강력 반발",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-10T23:13:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092256"
-    },
-    {
-     "title": "北외무성 \"비핵화는 위헌\"…한미 NCG에 핵사용 교리 발동 거론",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-10T23:00:00.000Z",
-     "link": "https://www.ajunews.com/view/20261211075650689"
-    }
-   ]
-  },
-  {
-   "keyword": "김지수",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 5,
    "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-10T22:30:00.000Z",
+   "firstArticleAt": "2026-12-10T22:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김지수, 프라하 집 공개 “단칸방…작품 생각 안 하고 산다”",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-10T23:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000525060"
+     "title": "\"잘하고 계셔요♥\" 문자 누구인가…\"靑 대변인 안귀령? 김성완? 한준호...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-11T00:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656716?sid=100"
     },
     {
-     "title": "'여행사 대표' 김지수, 프라하 원룸 공개…\"남자 하숙생 같은 집…온수...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-10T23:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009339365"
-    },
-    {
-     "title": "은퇴 안 했다던 김지수, 프라하선 여행사 대표…원룸은 “남자 하숙생 ...",
+     "title": "“나 어떤 상황” “잘하고 계세요”…한준호, 청문회 도중 청와대와 문...",
      "press": "mk.co.kr",
-     "publishedAt": "2026-12-10T22:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001149806"
-    }
-   ]
-  },
-  {
-   "keyword": "남유정, 보험 자격증 취득!",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-10T22:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "남유정, 영끌해서 서울에 집 샀다더니 “손해보험설계사 자격증 취득해...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-10T23:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652216"
+     "publishedAt": "2026-12-10T23:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005776418?sid=100"
     },
     {
-     "title": "결별 후 2년…남유정, 제2의 인생 준비 하나? \"최근 손해보험설계사 자...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-10T23:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004132386"
-    },
-    {
-     "title": "브브걸 출신 남유정, 보험설계사 자격증 땄다 \"우울 지수 높아져\"…왜?...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-10T23:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330861"
-    }
-   ]
-  },
-  {
-   "keyword": "14기 광수 백합 커플 탄생",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T22:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'나솔사계' 최초 국제 커플 탄생…14기 광수♥백합·1기 영호♥국화 [종...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-10T23:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002088926"
-    },
-    {
-     "title": "'나솔사계' 14기광수♥백합·1기영호♥국화 '글로벌 2커플' 탄생",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-10T22:54:00.000Z",
-     "link": "http://www.joynews24.com/view/2036304"
-    },
-    {
-     "title": "'나솔사계' 최초 국제 커플 탄생..14기 광수♥백합·1기 영호♥국화 최...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-10T22:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004474319"
+     "title": "한준호에 실시간 동향 전한 靑...서범수 \"청와대가 청문회 조율하고 있...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-10T23:37:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000090"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1330,
-  "matched": 640,
-  "avgLeadMin": 487,
+  "flagged": 1324,
+  "matched": 635,
+  "avgLeadMin": 486,
   "recent": [
+   {
+    "keyword": "이윤석",
+    "hitKeyword": "이윤석 민머리 공개",
+    "hitAt": "2026-12-11T09:00:00+09:00",
+    "leadMin": 557
+   },
+   {
+    "keyword": "이재용 장남 UAE 자원",
+    "hitKeyword": "이재용 장남 파병 자원",
+    "hitAt": "2026-12-11T09:00:00+09:00",
+    "leadMin": 2
+   },
    {
     "keyword": "슈화",
     "hitKeyword": "슈화 합성사진 일침",
@@ -385,18 +237,6 @@
     "hitKeyword": "안세영 파이널스 2연승",
     "hitAt": "2026-12-11T07:00:00+09:00",
     "leadMin": 558
-   },
-   {
-    "keyword": "아이젠코트 네타냐후 실각",
-    "hitKeyword": "아이젠코트 연정 출범",
-    "hitAt": "2026-12-11T07:00:00+09:00",
-    "leadMin": 3
-   },
-   {
-    "keyword": "양경수, 민주노총 첫 3선",
-    "hitKeyword": "민주노총 양경수 당선",
-    "hitAt": "2026-12-11T06:30:00+09:00",
-    "leadMin": 387
    }
   ]
  }
