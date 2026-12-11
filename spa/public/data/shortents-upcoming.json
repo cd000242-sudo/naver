@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T13:48:17.143Z",
+ "builtAt": "2026-12-11T13:58:20.470Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,12 +11,44 @@
  "measured": 27,
  "candidates": [
   {
+   "keyword": "현대캐피탈 3연승",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-11T12:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대캐피탈, KB손보 꺾고 선두 유지…흥국생명은 진땀승",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-11T13:48:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/055/0001409971"
+    },
+    {
+     "title": "현대캐피탈, KB손해보험 꺾고 3연승-흥국생명은 도로공사 제압",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-11T13:38:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96790"
+    },
+    {
+     "title": "‘허수봉 20득점’ 현대캐피탈, KB손해보험 꺾고 3연승+선두 질주…흥국...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-11T13:22:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/468/0001287182"
+    }
+   ]
+  },
+  {
    "keyword": "흥국생명 도로공사 제압",
    "sources": [
     "daum"
    ],
    "articles90": 10,
-   "recent20": 1,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-11T12:38:00.000Z",
    "exclusive": false,
@@ -48,7 +80,7 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 3,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-11T12:55:00.000Z",
    "exclusive": false,
@@ -108,14 +140,46 @@
    ]
   },
   {
+   "keyword": "미 무역대표 한국 부품 세탁",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T12:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미 무역대표 \"한국이 중국산 부품 세탁...미국에 해 끼쳐\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T13:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445671?sid=104"
+    },
+    {
+     "title": "美무역대표 \"韓, 중국산 부품 수입해 세탁…美기업에 피해\" 주장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T13:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341117?sid=104"
+    },
+    {
+     "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-11T12:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488531?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "은행",
    "sources": [
     "google"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T12:23:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-11T12:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -140,67 +204,35 @@
    ]
   },
   {
-   "keyword": "이용수 할머니 99세 생신",
+   "keyword": "전화",
    "sources": [
     "signal.bz",
-    "nate"
+    "google"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T12:20:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T13:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "백수 맞은 이용수 할머니…\"한일 오가며 배울 역사학교 지어야\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-11T13:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165631?sid=102"
+     "title": "\"내 전화 안 받아\" 존박, 힙합하다 '15년 절친' 곽진언 잃었다",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-11T13:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652434"
     },
     {
-     "title": "남은 생존자 5명뿐…99세 '백수연' 이용수 할머니 \"소녀상 지켜주길\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-11T12:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656918?sid=102"
+     "title": "'굿파트너2' 권혁, 학원 문 닫고 사라져...김소은, 전화했지만 \"없는 번...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-11T13:34:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789152"
     },
     {
-     "title": "이용수 할머니 ’99세 생일잔치‘... “청년들은 日과 친하게 지내야”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-11T12:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014872?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "미 무역대표 한국 부품 세탁",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T12:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美무역대표 \"韓, 중국산 부품 수입해 세탁…美기업에 피해\" 주장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T13:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341117?sid=104"
-    },
-    {
-     "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-11T12:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488531?sid=104"
-    },
-    {
-     "title": "美 USTR 대표, 한국 자동차 산업에 직격탄… \"중국산 부품 세탁\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-11T12:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165627?sid=104"
+     "title": "그린피스, 메타엠에 발목···계약 종료 뒤 15명 휴대전화번호 유출",
+     "press": "nbntv.co.kr",
+     "publishedAt": "2026-12-11T13:34:00.000Z",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028889"
     }
    ]
   },
@@ -210,7 +242,7 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-11T12:40:00.000Z",
    "exclusive": false,
@@ -233,6 +265,39 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-11T12:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002445654?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이용수 할머니 99세 생신",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T12:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "백수 맞은 이용수 할머니…\"한일 오가며 배울 역사학교 지어야\"",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-11T13:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165631?sid=102"
+    },
+    {
+     "title": "남은 생존자 5명뿐…99세 '백수연' 이용수 할머니 \"소녀상 지켜주길\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-11T12:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656918?sid=102"
+    },
+    {
+     "title": "이용수 할머니 ’99세 생일잔치‘... “청년들은 日과 친하게 지내야”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-11T12:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014872?sid=102"
     }
    ]
   }
