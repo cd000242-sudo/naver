@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T23:32:00.921Z",
+ "builtAt": "2026-12-11T23:42:05.178Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,13 +13,12 @@
   {
    "keyword": "뉴욕증시 혼조 마감",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-11T22:06:00.000Z",
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-11T22:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -44,49 +43,23 @@
    ]
   },
   {
-   "keyword": "굿파트너 2",
+   "keyword": "지예은 바타, 오늘 결혼식",
    "sources": [
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-11T22:03:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘굿파트너2’ 장나라, 지승현에 또 배신 당했다…시청률 14.8%",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T23:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005776874"
-    },
-    {
-     "title": "장나라 ‘굿파트너2’ 16.4% 찍었다…2년 만의 대상 청신호",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T23:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001149912"
-    },
-    {
-     "title": "‘굿파트너2’ 딸 유나 또 배신한 지승현, 14.8% 자체 최고 시청률",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-11T22:57:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196483"
-    }
-   ]
-  },
-  {
-   "keyword": "지예은♥바타, 오늘 결혼식",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 4,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T22:18:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-11T22:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "지예은·위댐보이즈 바타, 오늘(12일) 비공개 결혼",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-11T23:32:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779922"
+    },
     {
      "title": "‘동갑내기’ 지예은·바타, 오늘(12일) 결혼…유재석 사회·김종국 축가",
      "press": "mk.co.kr",
@@ -98,12 +71,71 @@
      "press": "newsen.com",
      "publishedAt": "2026-12-11T23:22:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001196485"
+    }
+   ]
+  },
+  {
+   "keyword": "필라델피아 반도체 지수",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T22:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[뉴욕증시] 기술주 반등 '혼조', 반도체 4%↑···유가 급락·항공주 '훨...",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-11T23:17:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645627"
     },
     {
-     "title": "지예은♥바타, 오늘(12일) 결혼…유재석 사회·김종국 축가",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-11T23:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001154594"
+     "title": "뉴욕증시, 반도체 저가매수에 나스닥 1%↑…다우는 약보합",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-11T23:14:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612120002"
+    },
+    {
+     "title": "반도체 반등에 나스닥 1.09% 상승, 유가 6% 급락에 다우는 하락",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-11T22:50:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779906"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 공장 준공식",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T22:43:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은, 국빈 방중 후 첫 공개행보는 ‘지방공장’ 준공식",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-11T23:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736059?sid=100"
+    },
+    {
+     "title": "김정은, 지방공장 찾아 \"10년 혁명 신뢰\"…자립경제 성과 강조",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-11T23:21:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092589"
+    },
+    {
+     "title": "김정은, 올해 첫 지방발전 공장 준공식 참석…'지방발전 20×10' 점검",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T23:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341236?sid=100"
     }
    ]
   },
@@ -138,142 +170,62 @@
      "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148269"
     }
    ]
-  },
-  {
-   "keyword": "김유정 1억 기부",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T22:30:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김유정이 일본서 입은 48만원 점퍼…알고 보니[누구템]",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-11T23:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424288?sid=101"
-    },
-    {
-     "title": "김유정, 1억 기부 비공개 요청에 담긴 역사 공부의 중요성",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-11T22:54:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96803"
-    },
-    {
-     "title": "[공식] \"직접 기부처 찾아 조용히\"…김유정, 드라마 방송 전부터 종영 직...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-11T22:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788614"
-    }
-   ]
-  },
-  {
-   "keyword": "사기",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T22:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "사기범의 '가등기 방패' 뚫었다…피해 회복 길 열어준 변호사",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-11T23:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454366?sid=102"
-    },
-    {
-     "title": "[주末머니]완전 자회사 편입 후보, 미리 사기보다 '이때' 사라는데…",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-11T22:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855442?sid=101"
-    },
-    {
-     "title": "\"1루수가 누구야?\" 사기꾼인가 희생자인가 '유 캔 씨 에브리씽'",
-     "press": "kstar.kbs.co.kr",
-     "publishedAt": "2026-12-11T22:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082642"
-    }
-   ]
-  },
-  {
-   "keyword": "휘발유",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T22:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "휘발유값 30주째 내렸다지만…하락 폭은 겨우 1원대",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-11T23:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839525?sid=104"
-    },
-    {
-     "title": "뚝뚝 떨어지는 기름값…휘발유·경유 30주 연속 하락",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-11T23:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275952?sid=101"
-    },
-    {
-     "title": "30주 연속 떨어진 휘발유값, 60원/ℓ 더 내린다",
-     "press": "e-platform.net",
-     "publishedAt": "2026-12-11T22:34:00.000Z",
-     "link": "http://www.e-platform.net/news/articleView.html?idxno=107851"
-    }
-   ]
-  },
-  {
-   "keyword": "내부 둘러보는 김정은",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-11T22:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강남군식료공장 내부 둘러보는 김정은",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T22:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016495107?sid=100"
-    },
-    {
-     "title": "[이슈&한반도] 김정은은 중국·경제단은 러시아…“실리 극대화” 외",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-11T22:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311993?sid=100"
-    },
-    {
-     "title": "강남군 경공업 공장 내부 둘러보는 김정은",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T22:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016495095?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1333,
-  "matched": 605,
-  "avgLeadMin": 515,
+  "flagged": 1334,
+  "matched": 611,
+  "avgLeadMin": 528,
   "recent": [
+   {
+    "keyword": "국제유가 하락",
+    "hitKeyword": "국제유가 6% 급락",
+    "hitAt": "2026-12-12T08:30:00+09:00",
+    "leadMin": 5720
+   },
+   {
+    "keyword": "수능 부정행위 심의 연장",
+    "hitKeyword": "내신냥이 부정행위 글 조작",
+    "hitAt": "2026-12-12T08:30:00+09:00",
+    "leadMin": 2571
+   },
+   {
+    "keyword": "띠별 운세",
+    "hitKeyword": "12월 12일 띠별 운세",
+    "hitAt": "2026-12-12T08:30:00+09:00",
+    "leadMin": 1513
+   },
+   {
+    "keyword": "12월 수출 377억 달러 급증",
+    "hitKeyword": "12월 12일 띠별 운세",
+    "hitAt": "2026-12-12T08:30:00+09:00",
+    "leadMin": 1240
+   },
+   {
+    "keyword": "국제유가",
+    "hitKeyword": "국제유가 6% 급락",
+    "hitAt": "2026-12-12T08:30:00+09:00",
+    "leadMin": 129
+   },
+   {
+    "keyword": "2026년 12월 운세",
+    "hitKeyword": "12월 12일 띠별 운세",
+    "hitAt": "2026-12-12T08:30:00+09:00",
+    "leadMin": 89
+   },
+   {
+    "keyword": "굿파트너 2",
+    "hitKeyword": "굿파트너2 7회 방영",
+    "hitAt": "2026-12-12T08:30:00+09:00",
+    "leadMin": 78
+   },
+   {
+    "keyword": "김유정 1억 기부",
+    "hitKeyword": "김유정 여주연상 수상",
+    "hitAt": "2026-12-12T08:30:00+09:00",
+    "leadMin": 8
+   },
    {
     "keyword": "국회 앞 차량 폭발",
     "hitKeyword": "키이우 차량 폭발 사망",
@@ -285,54 +237,6 @@
     "hitKeyword": "나스닥 반도체 반등",
     "hitAt": "2026-12-12T08:00:00+09:00",
     "leadMin": 1432
-   },
-   {
-    "keyword": "키이우 차량 폭발",
-    "hitKeyword": "키이우 차량 폭발 사망",
-    "hitAt": "2026-12-12T08:00:00+09:00",
-    "leadMin": 501
-   },
-   {
-    "keyword": "기안84 러닝 권태기",
-    "hitKeyword": "기안84 선물",
-    "hitAt": "2026-12-12T08:00:00+09:00",
-    "leadMin": 431
-   },
-   {
-    "keyword": "지예은과 기안84 팬티 논란",
-    "hitKeyword": "기안84 선물",
-    "hitAt": "2026-12-12T08:00:00+09:00",
-    "leadMin": 391
-   },
-   {
-    "keyword": "트럼프 푸틴 휴전 합의",
-    "hitKeyword": "트럼프 푸틴 포로 교환",
-    "hitAt": "2026-12-12T08:00:00+09:00",
-    "leadMin": 260
-   },
-   {
-    "keyword": "키이우 차량 폭발 사망",
-    "hitKeyword": "키이우 차량 폭발 사망",
-    "hitAt": "2026-12-12T08:00:00+09:00",
-    "leadMin": 139
-   },
-   {
-    "keyword": "트럼프-푸틴, 두 차례 휴전",
-    "hitKeyword": "트럼프 푸틴 포로 교환",
-    "hitAt": "2026-12-12T08:00:00+09:00",
-    "leadMin": 119
-   },
-   {
-    "keyword": "트럼프-푸틴 연말 휴전",
-    "hitKeyword": "트럼프 푸틴 포로 교환",
-    "hitAt": "2026-12-12T08:00:00+09:00",
-    "leadMin": 79
-   },
-   {
-    "keyword": "기술주 반등 나스닥 상승",
-    "hitKeyword": "나스닥 반도체 반등",
-    "hitAt": "2026-12-12T08:00:00+09:00",
-    "leadMin": 18
    }
   ]
  }
