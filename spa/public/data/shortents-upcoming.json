@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T00:38:03.204Z",
+ "builtAt": "2026-12-11T00:48:06.481Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,103 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "뉴욕증시 급락",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 80,
-   "recent20": 34,
-   "press": 66,
-   "firstArticleAt": "2026-12-10T23:30:00.000Z",
+   "articles90": 83,
+   "recent20": 38,
+   "press": 67,
+   "firstArticleAt": "2026-12-10T23:48:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "美증시 충격에 코스피 4%대 급락…개장 7분 만에 매도 사이드카",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-11T00:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219282?sid=101"
+     "title": "AI 자금난 덮친 코스피…장 초반 4% 급락에 매도 사이드카",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-11T00:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571835?sid=101"
     },
     {
-     "title": "美물가 충격에 코스피 매도 사이드카…4% 가까이 급락(상보)",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-11T00:36:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449131"
+     "title": "미국발 기술주 충격에 코스피 4% 급락…매도 사이드카",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-11T00:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167566?sid=101"
     },
     {
-     "title": "[특징주] 美 긴축·AI 부채 우려에 삼전 4.9%·닉스 6.3% 급락 출발",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T00:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016493261?sid=101"
+     "title": "코스피 '5100선' 위태⋯美 긴축·AI 자금난에 4% 급락",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-11T00:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001083158?sid=101"
     }
    ]
   },
   {
-   "keyword": "지드래곤 논의 사실무근",
+   "keyword": "지드래곤 계약 사실무근",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 36,
-   "recent20": 8,
-   "press": 35,
+   "articles90": 41,
+   "recent20": 11,
+   "press": 40,
    "firstArticleAt": "2026-12-10T23:35:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "지드래곤과 3년 만에 결별설…소속사 \"사실무근\" [공식]",
-     "press": "atstar1.com",
-     "publishedAt": "2026-12-11T00:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/415/0000054743"
+     "title": "갤럭시코퍼레이션 \"지드래곤 전속계약 유효…이적설 사실무근\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-11T00:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855064?sid=103"
     },
     {
-     "title": "\"지드래곤, 타 기획사와 계약 논의는 사실 무근\"… 이적설 부인",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-11T00:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000970795"
+     "title": "갤럭시코퍼레이션 \"지드래곤과 전속계약 유효…타 기획사 논의는 사실무...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T00:46:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000217"
     },
     {
-     "title": "[공식] 지드래곤, 이적설 뜨거운데…갤럭시 측 \"계약 유지 중\" 선 그었다",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T00:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002088937"
+     "title": "갤럭시코퍼레이션, GD 이적설 부인 \"전속계약 유효...타 기획사와 접촉...",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-11T00:46:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62087"
     }
    ]
   },
   {
    "keyword": "한준호, 이재명 정부에 사퇴하라!",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 8,
-   "press": 23,
-   "firstArticleAt": "2026-12-10T23:10:00.000Z",
+   "articles90": 25,
+   "recent20": 7,
+   "press": 24,
+   "firstArticleAt": "2026-12-10T23:50:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "범여, 한준호 후보직 사퇴 요구… \"신뢰성 큰 의문\"·\"국민이 부적격 판...",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T00:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935219?sid=100"
+    },
+    {
+     "title": "조국혁신당 “이력 부풀리기 한준호 사퇴하라”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-11T00:38:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612110030?mtm_campaign=naver"
+    },
     {
      "title": "혁신당, 한준호 ‘자진 사퇴’ 요구…“이재명 정부에 부담 주지 말라”",
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-11T00:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012311364?sid=100"
-    },
-    {
-     "title": "조국혁신당도 한준호 사퇴 촉구 “이재명 정부 부담 주지 말길”",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-11T00:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370391?sid=100"
-    },
-    {
-     "title": "강명구 \"민주, 대법원장 탄핵은 사법테러…한준호, 장관 자격 없고 의원...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-11T00:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045327?sid=100"
     }
    ]
   },
@@ -113,95 +111,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 8,
-   "press": 17,
+   "articles90": 26,
+   "recent20": 10,
+   "press": 22,
    "firstArticleAt": "2026-12-10T23:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 국민의힘 의원들 '조희대 대법원장 탄핵 기각 촉구'",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-11T00:36:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456643"
+     "title": "국힘, 헌재 앞 현장 의총...“조희대 탄핵안 속전속결 기각해야”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-11T00:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014771?sid=100"
     },
     {
-     "title": "[포토] 조희대 대법원장 탄핵 기각 촉구하는 국민의힘 의원들",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-11T00:36:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456644"
-    },
-    {
-     "title": "정점식 \"헌재, 조희대 탄핵 신속 기각·각하해야\"[노컷네컷]",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-11T00:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219280?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "출근하는 김상환 헌재소장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-10T23:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "헌재, '조희대 탄핵' 심리 돌입 … 김상환 소장, 기피 사유 질문엔 침묵",
+     "title": "野, 헌재 찾아 조희대 탄핵 신속심판 촉구 … \"2월 인사 전까지 결론 내...",
      "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-11T00:32:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/11/2026121150053.html"
+     "publishedAt": "2026-12-11T00:46:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/11/2026121150070.html"
     },
     {
-     "title": "초유의 대법원장 탄핵심판 본격화…김상환 헌재소장 묵묵부답 출근",
-     "press": "womennews.co.kr",
-     "publishedAt": "2026-12-11T00:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/310/0000142570?sid=100"
-    },
-    {
-     "title": "김상환 헌재소장 출근길 침묵…사상 초유 대법원장 탄핵심판 절차",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-11T00:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195217?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "엔스케일",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-10T23:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'엔스케일 쇼크' 코스피 4%대 급락…장 초반 매도 사이드카",
-     "press": "news.bizwatch.co.kr",
-     "publishedAt": "2026-12-11T00:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/648/0000053458?sid=101"
-    },
-    {
-     "title": "\"자금조달 난항 엔스케일, 데이터센터 부지 매각도 검토\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-11T00:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548799?sid=101"
-    },
-    {
-     "title": "[특징주] 엔스케일 美 데이터센터 공사 중단…삼성전기, 7%대 하락",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-11T00:10:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2659714"
+     "title": "헌정사 첫 탄핵심판에…고대·한양대 학생회 시국선언",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-11T00:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364617?sid=102"
     }
    ]
   },
@@ -210,10 +143,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-10T23:13:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-10T23:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,13 +169,45 @@
      "link": "https://n.news.naver.com/mnews/article/055/0001409744?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "양현준, 셀틱 역전승 견인",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-10T23:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "양현준, 시즌 3호 골에 결승 PK 유도까지-셀틱 3연승 견인",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-11T00:28:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96740"
+    },
+    {
+     "title": "양현준, 유로파리그 헤딩 동점골에 PK 유도…팀 역전승 견인",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-11T00:16:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/028/0002836404"
+    },
+    {
+     "title": "'韓 국가대표' 양현준이 다 했다! 동점골에 결승 PK 유도까지...\"기차처...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-11T00:00:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/109/0005652218"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1323,
-  "matched": 631,
-  "avgLeadMin": 474,
+  "flagged": 1320,
+  "matched": 627,
+  "avgLeadMin": 473,
   "recent": [
    {
     "keyword": "창기트윈스",
