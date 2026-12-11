@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T13:28:09.567Z",
+ "builtAt": "2026-12-11T13:38:13.411Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,14 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "KB 6연승",
+   "keyword": "현대캐피탈 3연승",
    "sources": [
     "daum"
    ],
-   "articles90": 26,
-   "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-11T12:02:00.000Z",
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-11T12:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,46 +43,78 @@
    ]
   },
   {
-   "keyword": "미 무역대표 한국 부품 세탁",
+   "keyword": "강유정 스쿨존 위반 사과",
    "sources": [
-    "signal.bz",
     "daum"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-11T12:00:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-11T12:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美무역대표 \"韓, 중국산 부품 수입해 세탁…美기업에 피해\" 주장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T13:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341117?sid=104"
+     "title": "[강유정 청문회] 정책은 K-콘텐츠 도약, 검증은 도덕성 논란",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-11T13:24:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108809"
     },
     {
-     "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-11T12:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488531?sid=104"
+     "title": "\"남편이 주로 운전했지만\"…강유정, 스쿨존 상습 위반 사과",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-11T13:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275942?sid=100"
     },
     {
-     "title": "美 USTR 대표, 한국 자동차 산업에 직격탄… \"중국산 부품 세탁\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-11T12:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165627?sid=104"
+     "title": "\"모두 제가 운전한 건 아니지만…\" 강유정, 거듭 사과",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-11T13:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364926?sid=100"
     }
    ]
   },
   {
-   "keyword": "이용수 할머니 99세 축하",
+   "keyword": "흥국생명 도로공사 제압",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
+   "articles90": 9,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T12:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[AI그래픽] 11일 KOVO 흥국생명-도로공사, 흥국생명 공격 성공률 4% 우위",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T13:24:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211001093"
+    },
+    {
+     "title": "'외국인 듀오 41점 폭격!' 흥국생명 대혈투 승자였다, '에이스 32득점 원...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-11T13:02:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/076/0004474494"
+    },
+    {
+     "title": "여자배구 흥국생명, 풀세트 접전 끝 도로공사에 진땀승",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T13:00:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/421/0009341116"
+    }
+   ]
+  },
+  {
+   "keyword": "이용수 할머니 99세 생신",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-11T12:13:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -94,28 +126,29 @@
      "link": "https://n.news.naver.com/mnews/article/119/0003165631?sid=102"
     },
     {
-     "title": "99세 이용수 할머니의 백수연 날 \"잊지 말아야 할 위안부 역사...이 대통...",
-     "press": "pn.or.kr",
-     "publishedAt": "2026-12-11T13:20:00.000Z",
-     "link": "https://www.pn.or.kr/news/articleView.html?idxno=34510"
-    },
-    {
      "title": "남은 생존자 5명뿐…99세 '백수연' 이용수 할머니 \"소녀상 지켜주길\"",
      "press": "news.tvchosun.com",
      "publishedAt": "2026-12-11T12:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000656918?sid=102"
+    },
+    {
+     "title": "이용수 할머니 ’99세 생일잔치‘... “청년들은 日과 친하게 지내야”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-11T12:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014872?sid=102"
     }
    ]
   },
   {
    "keyword": "천대엽 대법원장 권한대행",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T12:08:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T12:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -140,15 +173,79 @@
    ]
   },
   {
-   "keyword": "은행",
+   "keyword": "미 무역대표 한국 부품 세탁",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T12:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美무역대표 \"韓, 중국산 부품 수입해 세탁…美기업에 피해\" 주장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T13:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341117?sid=104"
+    },
+    {
+     "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-11T12:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488531?sid=104"
+    },
+    {
+     "title": "美 USTR 대표, 한국 자동차 산업에 직격탄… \"중국산 부품 세탁\"",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-11T12:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165627?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "전화",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 6,
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T12:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "그린피스, 메타엠에 발목···계약 종료 뒤 15명 휴대전화번호 유출",
+     "press": "nbntv.co.kr",
+     "publishedAt": "2026-12-11T13:34:00.000Z",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028889"
+    },
+    {
+     "title": "'굿파트너2' 권혁, 학원 문 닫고 사라져...김소은, 전화했지만 \"없는 번...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-11T13:34:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789152"
+    },
+    {
+     "title": "'68년생 한동훈'은 누구인가…이호선, 휴대전화 끝 네 자리 일치 주장하...",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-11T12:14:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331175"
+    }
+   ]
+  },
+  {
+   "keyword": "은행",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T12:08:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-11T12:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -173,44 +270,12 @@
    ]
   },
   {
-   "keyword": "주진모 민혜연 아들 임신",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T12:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "주진모♥민혜연, 첫 아이 성별 공개 \"아들, 두상 잘 생겨\"",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-11T12:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056138"
-    },
-    {
-     "title": "7년 딩크였던 주진모♥민혜연, 2세 성별 최초 공개…\"보수적인 마음 있...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-11T12:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788593"
-    },
-    {
-     "title": "'예비 아빠' 주진모, 2세 성별 확인 후 함박웃음⋯\"아들이길 원했다\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-11T12:14:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2659997"
-    }
-   ]
-  },
-  {
    "keyword": "기아샵 개인정보 유출",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-11T12:12:00.000Z",
    "exclusive": false,
@@ -235,45 +300,13 @@
      "link": "https://www.g-enews.com/view.php?ud=202612112110147171923c501012_1"
     }
    ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T12:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'굿파트너2' 박해진, 재산분할 포기하라는 장나라에 \"적당히 해\"",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T13:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089187"
-    },
-    {
-     "title": "‘굿파트너2’ 권해효 조정실 등판·새 의뢰인 한준우 ‘이혼 전쟁’",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-11T12:50:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306544"
-    },
-    {
-     "title": "‘굿파트너2’ 박해진, 분노한 한준우 제압…장나라 사태 수습",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-11T12:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330956"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1322,
-  "matched": 601,
-  "avgLeadMin": 519,
+  "flagged": 1323,
+  "matched": 599,
+  "avgLeadMin": 517,
   "recent": [
    {
     "keyword": "일본 원숭이 펀치 사망",
