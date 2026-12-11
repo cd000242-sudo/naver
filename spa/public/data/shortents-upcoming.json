@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T03:29:50.632Z",
+ "builtAt": "2026-12-11T03:39:54.182Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,34 @@
  "measured": 28,
  "candidates": [
   {
-   "keyword": "조희대 대법원장 탄핵소추 가결",
+   "keyword": "조희대 탄핵심판",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 73,
-   "recent20": 8,
-   "press": 53,
-   "firstArticleAt": "2026-12-11T02:01:00.000Z",
+   "articles90": 51,
+   "recent20": 3,
+   "press": 44,
+   "firstArticleAt": "2026-12-11T02:17:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "2년 전 비상계엄 규탄했던 동아대 총학생회, 이번엔 대법원장 탄핵 규탄...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-11T03:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839428?sid=102"
+     "title": "[기자수첩] 조희대 탄핵안이 던진 민주당의 메시지...나치와 닮은 그들...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-11T03:38:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134124"
     },
     {
-     "title": "사상 첫 대법원장 탄핵소추에 대학가도 잇단 성명…\"사법부 독립 침해\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T03:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014378039?sid=102"
+     "title": "조희대 탄핵안 통과 후폭풍…여야 여론전",
+     "press": "natv.go.kr",
+     "publishedAt": "2026-12-11T03:38:00.000Z",
+     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514784"
     },
     {
-     "title": "초유의 대법원장 직무정지에 법관들 “헌정질서 위협”, “법원 어용기...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-11T03:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002735841?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "강유정 인사청문회",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 92,
-   "recent20": 12,
-   "press": 40,
-   "firstArticleAt": "2026-12-11T02:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강유정 “보좌진 퇴직 수당 턱없이 부족해 전별금 지급”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-11T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002735843?sid=103"
-    },
-    {
-     "title": "교통 위반·체납·전별금…강유정 청문회, 자질 검증 공방",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-11T03:24:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094016"
-    },
-    {
-     "title": "강금실·강유정 청문회 시작…여야 격돌 2차전",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-11T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409809?sid=100"
+     "title": "[기자수첩] 조희대 대법원장 '강경 성명', 초안과 결정 경위 밝혀야 한...",
+     "press": "newswhoplus.com",
+     "publishedAt": "2026-12-11T03:30:00.000Z",
+     "link": "https://www.newswhoplus.com/news/articleView.html?idxno=76787"
     }
    ]
   },
@@ -80,62 +48,158 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 86,
-   "recent20": 15,
-   "press": 38,
+   "articles90": 89,
+   "recent20": 10,
+   "press": 39,
    "firstArticleAt": "2026-12-11T02:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강금실 \"북미 정상회담, 양쪽 수요 있어 가능성…취임하면 美 방문부터...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014378041?sid=100"
+     "title": "강금실 국정원장 후보자 “정치적 중립 확고히...한미 정보협력 강화”",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-11T03:38:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74299"
     },
     {
-     "title": "강금실 청문회 초반 난타전…과거 전력 도마 위",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-11T03:24:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094012"
+     "title": "여야, 강금실 안보관·전문성 공방",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-11T03:37:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092360"
     },
     {
-     "title": "강금실 안보관 놓고 여야 공방…與 \"황당 주장\" 野 \"흔들리는 안보관\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009340201?sid=100"
+     "title": "강금실 \"국보법 폐지 주장한 적 없어\"…친중 논란에는 \"美와도 많은 교...",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-11T03:34:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733386"
     }
    ]
   },
   {
-   "keyword": "수능 성적표 배부",
+   "keyword": "20대 일자리 감소",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-11T02:01:00.000Z",
+   "articles90": 26,
+   "recent20": 5,
+   "press": 26,
+   "firstArticleAt": "2026-12-11T02:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"성적표 들고 코엑스로\"…'사탐런·영어 변수' 속 해법 찾는 2027 정시박...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-11T03:28:00.000Z",
-     "link": "https://www.ajunews.com/view/20261211122050652"
+     "title": "작년 건설업 일자리 11만개 줄어 역대 최대 감소 … 20대 고용도 3년째 ...",
+     "press": "worktoday.co.kr",
+     "publishedAt": "2026-12-11T03:30:00.000Z",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93649"
     },
     {
-     "title": "광주 문성고교생, 전남광주 통합 첫 수능 만점",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-11T03:22:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434682"
+     "title": "12월 초순 수출 역대 최대…지난해 건설·청년 일자리는 감소",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-11T03:26:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317520"
     },
     {
-     "title": "개교이래 첫 수능 만점자 배출한 문성고…축하 분위기 '들썩'",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014378025?sid=102"
+     "title": "지난해 일자리 24만 개 증가...건설업, 최대 감소",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445401?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "김유정 1억 기부",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 20,
+   "recent20": 6,
+   "press": 18,
+   "firstArticleAt": "2026-12-11T02:10:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김유정, 독립기념관·보훈청에 1억 기부… \"기부처 직접 알아봐\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-11T03:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000970836"
+    },
+    {
+     "title": "[공식] 日여행 악플, 누가 책임지나?..\"김유정, '역사 공부' 후 1억 기부...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-11T03:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003494749"
+    },
+    {
+     "title": "생일 같은 ‘웅가 커플’ 김유정·박진영, 선행도 찰떡궁합…1억·5100만...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-11T03:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001287093"
+    }
+   ]
+  },
+  {
+   "keyword": "수능 만점자",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 20,
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2026-12-11T02:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전남광주 통합 첫 수능 만점자 탄생…학교 수업·기출문제 중심 학습",
+     "press": "thepowernews.co.kr",
+     "publishedAt": "2026-12-11T03:32:00.000Z",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612111121536781caa2b7671d_7"
+    },
+    {
+     "title": "당당하게 얼굴 밝힌 수능만점 박준혁 군 “AI 때문에 온 불신 없애고 싶...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-11T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163714?sid=102"
+    },
+    {
+     "title": "광주 문성고 개교 43년 만의 첫 수능 만점…주인공은 '박준혁' 군",
+     "press": "kpinews.kr",
+     "publishedAt": "2026-12-11T03:27:00.000Z",
+     "link": "https://www.kpinews.kr/newsView/1065583213874089"
+    }
+   ]
+  },
+  {
+   "keyword": "협력업체 직원 징역 8년",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 13,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-11T02:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘LG전자 흉기난동’ 직원 2명 중상…협력사 직원 징역 8년",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-11T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003571876?sid=102"
+    },
+    {
+     "title": "'LG전자 흉기난동' 협력업체 직원, 1심 징역 8년",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-11T03:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219353?sid=102"
+    },
+    {
+     "title": "'LG전자 흉기난동' 협력업체 직원 1심 징역 8년…法 \"살인 미필적 고의 ...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-11T02:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617840?sid=102"
     }
    ]
   },
@@ -144,10 +208,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 14,
+   "articles90": 12,
    "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-11T02:02:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-11T02:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,46 +236,14 @@
    ]
   },
   {
-   "keyword": "이재명, 체코 부총리 접견",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-11T02:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재명 대통령, 체코 카렐 하블리첵 부총리 접견…신규원전 협력 증진 ...",
-     "press": "e-platform.net",
-     "publishedAt": "2026-12-11T03:24:00.000Z",
-     "link": "http://www.e-platform.net/news/articleView.html?idxno=107828"
-    },
-    {
-     "title": "李 대통령, 체코 제1부총리 접견…안보·경제 협력 확대 기대",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-11T03:18:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=173977"
-    },
-    {
-     "title": "李대통령, 체코 부총리와 신규 원전 논의…“두코바니 원전 차질 없는 ...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-11T03:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708130?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "김건모, 10년 자작곡 발표",
    "sources": [
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-11T02:07:00.000Z",
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-11T02:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,34 +268,66 @@
    ]
   },
   {
-   "keyword": "삼권분립",
+   "keyword": "독감 입원환자 최다",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-11T02:02:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-11T02:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대법원장 탄핵은 삼권분립의 파괴인가, 실현인가",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-12-11T03:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000053971?sid=100"
+     "title": "독감 7주 연속 증가…입원환자도 2020년 1월 이후 '최고치'",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-11T03:24:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789079"
     },
     {
-     "title": "“삼권분립 위협”… 외신들 초미 관심",
-     "press": "munhwa.com",
+     "title": "독감 급증, 지난해 절정기 2배 …입원환자 2020년 1월 이후 '최고치'",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-11T03:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000548852?sid=103"
+    },
+    {
+     "title": "독감 입원 환자 7년 만에 최다… 10명 중 7명이 65세 이상",
+     "press": "chosun.com",
      "publishedAt": "2026-12-11T03:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839422?sid=104"
+     "link": "https://n.news.naver.com/mnews/article/023/0004014800?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "강유정 스쿨존 위반 사과",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T02:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "청문회에 선 강유정, 스쿨존 위반 지적에 \"송구\"…여야, 자료 제출 놓고...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-11T03:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617851?sid=103"
     },
     {
-     "title": "“삼권분립 ‘삼권복종’으로 바꿔”… 박형준 전 부산시장 ‘조희대 탄...",
-     "press": "busan.com",
-     "publishedAt": "2026-12-11T03:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001411398?sid=100"
+     "title": "강유정, 인사청문회서 스쿨존 속도위반 뭇매…野, 조희대 탄핵 비판",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T03:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009340183?sid=100"
+    },
+    {
+     "title": "강유정 후보자, 교통법규 위반 26건…“제 차를 남편이 운전, 송구”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-11T03:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836440?sid=103"
     }
    ]
   },
@@ -274,7 +338,7 @@
     "google"
    ],
    "articles90": 8,
-   "recent20": 3,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-11T02:22:00.000Z",
    "exclusive": false,
@@ -305,10 +369,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T02:01:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-11T02:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -333,45 +397,12 @@
    ]
   },
   {
-   "keyword": "박지성",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T02:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박지성, 오는 20일 '맨유 절친' 테베스 은퇴 경기 출전 확정… 메시·에...",
-     "press": "besteleven.com",
-     "publishedAt": "2026-12-11T02:39:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/343/0000149722"
-    },
-    {
-     "title": "박지성, 메시와 함께 뛴다…'절친' 테베스 은퇴 기념 경기 출전 예정",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T02:36:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/421/0009340080"
-    },
-    {
-     "title": "박지성-메시 조합 실화인가 '호날두까지 합류 가능성'...맨유 황금기 멤...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-11T02:36:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/477/0000643466"
-    }
-   ]
-  },
-  {
    "keyword": "위성락",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-11T02:20:00.000Z",
    "exclusive": false,
@@ -430,6 +461,38 @@
    ]
   },
   {
+   "keyword": "박지성",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T02:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박지성, 오는 20일 '맨유 절친' 테베스 은퇴 경기 출전 확정… 메시·에...",
+     "press": "besteleven.com",
+     "publishedAt": "2026-12-11T02:39:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/343/0000149722"
+    },
+    {
+     "title": "박지성, 메시와 함께 뛴다…'절친' 테베스 은퇴 기념 경기 출전 예정",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T02:36:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/421/0009340080"
+    },
+    {
+     "title": "박지성-메시 조합 실화인가 '호날두까지 합류 가능성'...맨유 황금기 멤...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-11T02:36:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/477/0000643466"
+    }
+   ]
+  },
+  {
    "keyword": "쌍둥이 판다 루이 후이바오",
    "sources": [
     "nate"
@@ -442,32 +505,44 @@
    "capped": false,
    "samples": [
     {
+     "title": "'루이·후이야, 잘 가'",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014377914?sid=102"
+    },
+    {
+     "title": "중국으로 떠나는 쌍둥이 판다 루이·후이바오",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014377921?sid=102"
+    },
+    {
      "title": "루이·후이바오의 마지막 인사",
      "press": "newsis.com",
      "publishedAt": "2026-12-11T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014377915?sid=102"
-    },
-    {
-     "title": "'잘 가, 루이·후이바오",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014377917?sid=102"
-    },
-    {
-     "title": "'굿바이 루이·후이바오'",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014377916?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/003/0014377919?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1303,
+  "flagged": 1301,
   "matched": 612,
-  "avgLeadMin": 492,
+  "avgLeadMin": 505,
   "recent": [
+   {
+    "keyword": "UAE 유조선 피격",
+    "hitKeyword": "이지호 UAE 파병 자원",
+    "hitAt": "2026-12-11T12:30:00+09:00",
+    "leadMin": 8097
+   },
+   {
+    "keyword": "수능 성적표 배부",
+    "hitKeyword": "수능 성적표 배부",
+    "hitAt": "2026-12-11T12:30:00+09:00",
+    "leadMin": 81
+   },
    {
     "keyword": "14기 광수 백합 커플 탄생",
     "hitKeyword": "나솔사계 국제 커플 탄생",
@@ -515,18 +590,6 @@
     "hitKeyword": "김다현 대학 진학 포기",
     "hitAt": "2026-12-11T11:00:00+09:00",
     "leadMin": 22
-   },
-   {
-    "keyword": "양현준 결승 PK 유도",
-    "hitKeyword": "양현준 MOM 선정",
-    "hitAt": "2026-12-11T11:00:00+09:00",
-    "leadMin": 12
-   },
-   {
-    "keyword": "사이드카",
-    "hitKeyword": "코스피 매도 사이드카",
-    "hitAt": "2026-12-11T10:30:00+09:00",
-    "leadMin": 9607
    }
   ]
  }
