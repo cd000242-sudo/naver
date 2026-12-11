@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T00:27:59.342Z",
+ "builtAt": "2026-12-11T00:38:03.204Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,209 +8,260 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
-   "keyword": "AI 긴축 우려에 증시 급락",
+   "keyword": "뉴욕증시 급락",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 70,
-   "recent20": 16,
-   "press": 50,
-   "firstArticleAt": "2026-12-10T22:58:00.000Z",
+   "articles90": 80,
+   "recent20": 34,
+   "press": 66,
+   "firstArticleAt": "2026-12-10T23:30:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "뉴욕증시 급락 충격에 코스피 '매도 사이드카' 발동",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-11T00:26:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162187"
+     "title": "美증시 충격에 코스피 4%대 급락…개장 7분 만에 매도 사이드카",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-11T00:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219282?sid=101"
     },
     {
-     "title": "AI 돈줄 불안에…3대 지수 3%↓ [뉴욕증시]",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/024/0000110232?sid=101"
+     "title": "美물가 충격에 코스피 매도 사이드카…4% 가까이 급락(상보)",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-11T00:36:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449131"
     },
     {
-     "title": "코스피, 미국발 '삭풍'에 장초반 4%대 급락…5,100대로 밀려(종합)",
+     "title": "[특징주] 美 긴축·AI 부채 우려에 삼전 4.9%·닉스 6.3% 급락 출발",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016493203?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵심판",
-   "sources": [
-    "signal.bz",
-    "daum"
-   ],
-   "articles90": 55,
-   "recent20": 11,
-   "press": 44,
-   "firstArticleAt": "2026-12-10T22:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "외신, 조희대 탄핵 가결 주목…\"韓여당-사법부 갈등 심화\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T00:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935212?sid=104"
-    },
-    {
-     "title": "정성호, ‘조희대 탄핵’ 우려 “어떻게 될지…무거운 책임감”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-11T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571832?sid=100"
-    },
-    {
-     "title": "[종합]조희대, 탄핵 사유 6가지 조목조목 반박…헌재, 사법권 독립·헌법...",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-11T00:21:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=326058"
+     "publishedAt": "2026-12-11T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016493261?sid=101"
     }
    ]
   },
   {
    "keyword": "지드래곤 논의 사실무근",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 30,
-   "recent20": 5,
-   "press": 29,
+   "articles90": 36,
+   "recent20": 8,
+   "press": 35,
    "firstArticleAt": "2026-12-10T23:35:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "1년 가까이 돈 결별설에…지드래곤 측 “계약 종료·타 기획사 논의 사...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-11T00:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/119/0003165273"
+     "title": "지드래곤과 3년 만에 결별설…소속사 \"사실무근\" [공식]",
+     "press": "atstar1.com",
+     "publishedAt": "2026-12-11T00:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/415/0000054743"
     },
     {
-     "title": "지드래곤 측, 전속계약 종료·이적설 전면 부인…\"글로벌 프로젝트 준비...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-11T00:20:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570471"
+     "title": "\"지드래곤, 타 기획사와 계약 논의는 사실 무근\"… 이적설 부인",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-11T00:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000970795"
     },
     {
-     "title": "갤럭시코퍼레이션 \"GD 전속계약 유효…타 기획사와 논의 안해\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T00:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016493182?sid=103"
+     "title": "[공식] 지드래곤, 이적설 뜨거운데…갤럭시 측 \"계약 유지 중\" 선 그었다",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-11T00:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002088937"
     }
    ]
   },
   {
-   "keyword": "철도",
+   "keyword": "한준호, 이재명 정부에 사퇴하라!",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 24,
+   "recent20": 8,
+   "press": 23,
+   "firstArticleAt": "2026-12-10T23:10:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "혁신당, 한준호 ‘자진 사퇴’ 요구…“이재명 정부에 부담 주지 말라”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-11T00:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311364?sid=100"
+    },
+    {
+     "title": "조국혁신당도 한준호 사퇴 촉구 “이재명 정부 부담 주지 말길”",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-11T00:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370391?sid=100"
+    },
+    {
+     "title": "강명구 \"민주, 대법원장 탄핵은 사법테러…한준호, 장관 자격 없고 의원...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-11T00:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045327?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 기각 촉구",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 19,
+   "recent20": 8,
+   "press": 17,
+   "firstArticleAt": "2026-12-10T23:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 국민의힘 의원들 '조희대 대법원장 탄핵 기각 촉구'",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-11T00:36:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456643"
+    },
+    {
+     "title": "[포토] 조희대 대법원장 탄핵 기각 촉구하는 국민의힘 의원들",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-11T00:36:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456644"
+    },
+    {
+     "title": "정점식 \"헌재, 조희대 탄핵 신속 기각·각하해야\"[노컷네컷]",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-11T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219280?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "출근하는 김상환 헌재소장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-10T23:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헌재, '조희대 탄핵' 심리 돌입 … 김상환 소장, 기피 사유 질문엔 침묵",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-11T00:32:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/11/2026121150053.html"
+    },
+    {
+     "title": "초유의 대법원장 탄핵심판 본격화…김상환 헌재소장 묵묵부답 출근",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-11T00:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142570?sid=100"
+    },
+    {
+     "title": "김상환 헌재소장 출근길 침묵…사상 초유 대법원장 탄핵심판 절차",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-11T00:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195217?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "엔스케일",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 16,
-   "recent20": 8,
-   "press": 16,
-   "firstArticleAt": "2026-12-10T23:01:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-10T23:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국가철도망 구축계획 반영, 축포는 아직 이르다",
-     "press": "ohmynews.com",
+     "title": "'엔스케일 쇼크' 코스피 4%대 급락…장 초반 매도 사이드카",
+     "press": "news.bizwatch.co.kr",
      "publishedAt": "2026-12-11T00:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002539136?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/648/0000053458?sid=101"
     },
     {
-     "title": "제5차 국가철도망 구축계획안 공개… 복정역세권 인근 ‘경기남부광역...",
+     "title": "\"자금조달 난항 엔스케일, 데이터센터 부지 매각도 검토\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-11T00:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000548799?sid=101"
+    },
+    {
+     "title": "[특징주] 엔스케일 美 데이터센터 공사 중단…삼성전기, 7%대 하락",
      "press": "etoday.co.kr",
-     "publishedAt": "2026-12-11T00:20:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2659730"
-    },
-    {
-     "title": "[현장] ‘새벽에도 안전부터’ 수도권 철도 대동맥, 원효가도교 ‘첫 거...",
-     "press": "mcnews.co.kr",
-     "publishedAt": "2026-12-11T00:18:00.000Z",
-     "link": "http://mcnews.co.kr/87038"
+     "publishedAt": "2026-12-11T00:10:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2659714"
     }
    ]
   },
   {
-   "keyword": "이스라엘 정권교체",
+   "keyword": "트럼프 소년범 처벌 강화",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-10T23:04:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-10T23:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이스라엘 최장수 총리 네타냐후 실각···군 참모총장 출신 아이젠코트...",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-11T00:08:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162183"
+     "title": "트럼프 \"상습범에 관대한 판사 민사상 제재\"",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-11T00:06:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2123951"
     },
     {
-     "title": "19년 최장기 총리 네타냐후 실각⋯이스라엘 정권 교체 [종합]",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-11T00:04:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2659689"
+     "title": "\"흉악 소년범도 종신형\"...트럼프, 폭력범죄 처벌 강화 행정명령",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-10T23:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445281?sid=104"
     },
     {
-     "title": "네타냐후 결국 퇴출…이스라엘 새 내각 대이란 정책은",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-10T23:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005453958?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프 미중 무역휴전 연장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-10T23:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아이젠코트 정부 출범…트럼프 \"中과 무역휴전 연장\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T00:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935203?sid=104"
-    },
-    {
-     "title": "트럼프, '내년 1월 만료' 미중 무역 휴전에 \"연장할 것\"",
+     "title": "트럼프, 중범죄 소년범에 성인 형사절차 적용 행정명령",
      "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-10T23:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001409743?sid=104"
-    },
-    {
-     "title": "트럼프, 내년 1월 만료 미중 무역휴전에 \"연장할 것\"",
-     "press": "opinionnews.co.kr",
-     "publishedAt": "2026-12-10T23:14:00.000Z",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148199"
+     "publishedAt": "2026-12-10T23:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001409744?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1320,
+  "flagged": 1323,
   "matched": 631,
-  "avgLeadMin": 485,
+  "avgLeadMin": 474,
   "recent": [
+   {
+    "keyword": "창기트윈스",
+    "hitKeyword": "홍창기 트윈스 작별",
+    "hitAt": "2026-12-11T09:30:00+09:00",
+    "leadMin": 527
+   },
+   {
+    "keyword": "네타냐후",
+    "hitKeyword": "네타냐후 실각",
+    "hitAt": "2026-12-11T09:30:00+09:00",
+    "leadMin": 143
+   },
+   {
+    "keyword": "젠슨 황 불륜 판단착오",
+    "hitKeyword": "젠슨 황 불륜 사과",
+    "hitAt": "2026-12-11T09:30:00+09:00",
+    "leadMin": 133
+   },
    {
     "keyword": "이윤석",
     "hitKeyword": "이윤석 민머리 공개",
@@ -252,24 +303,6 @@
     "hitKeyword": "뉴욕증시 3대 지수 급락",
     "hitAt": "2026-12-11T07:30:00+09:00",
     "leadMin": 769
-   },
-   {
-    "keyword": "서울 아파트값 2주 연속 하락",
-    "hitKeyword": "강남 아파트값 하락",
-    "hitAt": "2026-12-11T07:30:00+09:00",
-    "leadMin": 366
-   },
-   {
-    "keyword": "2026년 12월 11일 운세",
-    "hitKeyword": "12월 11일 운세",
-    "hitAt": "2026-12-11T07:30:00+09:00",
-    "leadMin": 33
-   },
-   {
-    "keyword": "BWF 월드투어 파이널스",
-    "hitKeyword": "안세영 파이널스 2연승",
-    "hitAt": "2026-12-11T07:00:00+09:00",
-    "leadMin": 558
    }
   ]
  }
