@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T23:21:57.297Z",
+ "builtAt": "2026-12-11T23:32:00.921Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,30 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-12-11T21:56:00.000Z",
+   "articles90": 18,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-11T22:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "유가 6% 급락에 기술주 반등…나스닥 1.1% 상승 마감",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-11T23:28:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69422"
+    },
+    {
+     "title": "뉴욕증시, 혼조 마감...유가급락 속 기술주 반발매수 나스닥 1.1%↑",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-11T23:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525232?sid=102"
+    },
     {
      "title": "[뉴욕증시] 기술주 반등 '혼조', 반도체 4%↑···유가 급락·항공주 '훨...",
      "press": "seoulfn.com",
      "publishedAt": "2026-12-11T23:17:00.000Z",
      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645627"
-    },
-    {
-     "title": "뉴욕증시 유가 급락 속 혼조 마감…기술주 반등에 나스닥 1%대 상승",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-11T23:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001167668?sid=101"
-    },
-    {
-     "title": "뉴욕증시, 유가 6%급락 속 혼조 마감...나스닥 1.1%↑",
-     "press": "newstopkorea.com",
-     "publishedAt": "2026-12-11T23:00:00.000Z",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49680"
     }
    ]
   },
@@ -49,7 +49,7 @@
     "nate"
    ],
    "articles90": 13,
-   "recent20": 2,
+   "recent20": 1,
    "press": 12,
    "firstArticleAt": "2026-12-11T22:03:00.000Z",
    "exclusive": true,
@@ -80,94 +80,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
+   "articles90": 7,
+   "recent20": 4,
+   "press": 6,
    "firstArticleAt": "2026-12-11T22:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "지예은♥바타, 생일이 이젠 결혼기념일…열애 인정 8개월 만에 부부 된...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-11T23:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001287201"
+     "title": "‘동갑내기’ 지예은·바타, 오늘(12일) 결혼…유재석 사회·김종국 축가",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-11T23:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005776876"
+    },
+    {
+     "title": "“내 생애 가장 따뜻한 12월” 지예은♥바타, 오늘(12일) 결혼…유재석...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-11T23:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196485"
     },
     {
      "title": "지예은♥바타, 오늘(12일) 결혼…유재석 사회·김종국 축가",
      "press": "sports.khan.co.kr",
      "publishedAt": "2026-12-11T23:18:00.000Z",
      "link": "https://m.entertain.naver.com/article/144/0001154594"
-    },
-    {
-     "title": "지예은♥바타, 드디어 오늘(12일) 결혼한다…사회는 유재석→축가는 김...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-11T23:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788620"
-    }
-   ]
-  },
-  {
-   "keyword": "휘발유",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T21:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "휘발유값 30주째 내렸다지만…하락 폭은 겨우 1원대",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-11T23:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839525?sid=104"
-    },
-    {
-     "title": "뚝뚝 떨어지는 기름값…휘발유·경유 30주 연속 하락",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-11T23:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275952?sid=101"
-    },
-    {
-     "title": "30주 연속 떨어진 휘발유값, 60원/ℓ 더 내린다",
-     "press": "e-platform.net",
-     "publishedAt": "2026-12-11T22:34:00.000Z",
-     "link": "http://www.e-platform.net/news/articleView.html?idxno=107851"
-    }
-   ]
-  },
-  {
-   "keyword": "사기",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T22:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "사기범의 '가등기 방패' 뚫었다…피해 회복 길 열어준 변호사",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-11T23:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454366?sid=102"
-    },
-    {
-     "title": "[주末머니]완전 자회사 편입 후보, 미리 사기보다 '이때' 사라는데…",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-11T22:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855442?sid=101"
-    },
-    {
-     "title": "\"1루수가 누구야?\" 사기꾼인가 희생자인가 '유 캔 씨 에브리씽'",
-     "press": "kstar.kbs.co.kr",
-     "publishedAt": "2026-12-11T22:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082642"
     }
    ]
   },
@@ -176,13 +112,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-11T22:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "오픈AI, 24시간 혼자 일하는 ‘GPT-6.3’ 출시…챗GPT 사용량 3배",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-11T23:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424289?sid=105"
+    },
     {
      "title": "“24시간 넘게 혼자 일하는 AI 나왔다”…오픈AI, 3주 만에 새 GPT 공개",
      "press": "munhwa.com",
@@ -194,12 +136,6 @@
      "press": "opinionnews.co.kr",
      "publishedAt": "2026-12-11T22:56:00.000Z",
      "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148269"
-    },
-    {
-     "title": "오픈AI, GPT-6.3 아스트라 출시…코딩·업무 성능 강화",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-11T22:28:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722208"
     }
    ]
   },
@@ -236,34 +172,66 @@
    ]
   },
   {
-   "keyword": "한준호 청문회 사과",
+   "keyword": "사기",
    "sources": [
-    "signal.bz"
+    "google"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-11T22:01:00.000Z",
+   "firstArticleAt": "2026-12-11T22:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[금주의 관심인물] 탄핵심판대 오른 조희대·'이력 논란' 한준호",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T23:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016495116?sid=102"
+     "title": "사기범의 '가등기 방패' 뚫었다…피해 회복 길 열어준 변호사",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-11T23:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454366?sid=102"
     },
     {
-     "title": "“I am 멘사예요”…한준호 '스펙 부풀리기' 논란에 패러디 봇물",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-11T22:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136261?sid=100"
+     "title": "[주末머니]완전 자회사 편입 후보, 미리 사기보다 '이때' 사라는데…",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-11T22:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855442?sid=101"
     },
     {
-     "title": "한준호 논란 얼마나 심각하길래…'용혜인 사태'의 98% [신현보의 딥데이...",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-11T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005364949?sid=100"
+     "title": "\"1루수가 누구야?\" 사기꾼인가 희생자인가 '유 캔 씨 에브리씽'",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2026-12-11T22:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082642"
+    }
+   ]
+  },
+  {
+   "keyword": "휘발유",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T22:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "휘발유값 30주째 내렸다지만…하락 폭은 겨우 1원대",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-11T23:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839525?sid=104"
+    },
+    {
+     "title": "뚝뚝 떨어지는 기름값…휘발유·경유 30주 연속 하락",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-11T23:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275952?sid=101"
+    },
+    {
+     "title": "30주 연속 떨어진 휘발유값, 60원/ℓ 더 내린다",
+     "press": "e-platform.net",
+     "publishedAt": "2026-12-11T22:34:00.000Z",
+     "link": "http://www.e-platform.net/news/articleView.html?idxno=107851"
     }
    ]
   },
@@ -302,9 +270,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1335,
-  "matched": 607,
-  "avgLeadMin": 513,
+  "flagged": 1333,
+  "matched": 605,
+  "avgLeadMin": 515,
   "recent": [
    {
     "keyword": "국회 앞 차량 폭발",
