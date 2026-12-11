@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T16:29:19.372Z",
+ "builtAt": "2026-12-11T16:39:23.509Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "바타",
+   "keyword": "전현무 나 혼자 산다",
    "sources": [
-    "signal.bz",
-    "google"
+    "daum"
    ],
-   "articles90": 5,
+   "articles90": 9,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T15:01:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-11T15:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'바타♥' 지예은, 기안84에 팩폭 \"결혼할 수 있겠냐…팬티 안 갈아입는...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-11T16:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411512"
+     "title": "전현무, '트민남' 포기 선언...\"힘들어서 못 따라가겠다\" (나 혼자 산다...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-11T16:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089218"
     },
     {
-     "title": "'바타♥' 지예은, 기안84 '팬티 논란'에 경악 \"오빠가 기괴해\"",
+     "title": "김민 크리스마스 준비→구성환 고흥 먹방 투어, 다음주 '나 혼자 산다' ...",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-11T16:04:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306553"
+    },
+    {
+     "title": "\"귀여워서 안 뛸 수 없다\" 전현무, '번식장 구조견' 순무 근황 공개",
      "press": "osen.co.kr",
-     "publishedAt": "2026-12-11T15:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652454"
-    },
-    {
-     "title": "기안84, 지예은♥바타 청첩장에 씁쓸..\"나도 갈 수 있을까\" [별별TV][나혼...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-11T15:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003494882"
+     "publishedAt": "2026-12-11T15:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652460"
     }
    ]
   },
@@ -48,10 +47,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T15:00:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-11T15:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,14 +75,78 @@
    ]
   },
   {
+   "keyword": "바타",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T15:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'오늘 (12일) 결혼' 지예은♥바타, '미공개' 웨딩화보 또 풀렸다..달달 ...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-11T16:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652466"
+    },
+    {
+     "title": "'바타♥' 지예은, 기안84에 팩폭 \"결혼할 수 있겠냐…팬티 안 갈아입는...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-11T16:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411512"
+    },
+    {
+     "title": "'바타♥' 지예은, 기안84 '팬티 논란'에 경악 \"오빠가 기괴해\"",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-11T15:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652454"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 셧다운 임시예산안",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T15:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미국 상원, 임시예산안 표결 예정…셧다운 회피 전망",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-11T16:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311946?sid=104"
+    },
+    {
+     "title": "美상원, 하원 임시예산안 표결 선회…연방정부 '셧다운' 막판 회피 수순",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-11T15:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618055?sid=104"
+    },
+    {
+     "title": "美상원, 하원 통과한 임시예산안 표결할 듯…셧다운 방지 수순",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T15:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016494990?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "지예은과 기안84 팬티 논란",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T15:01:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-11T15:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -106,44 +169,12 @@
      "link": "https://m.entertain.naver.com/article/076/0004474513"
     }
    ]
-  },
-  {
-   "keyword": "삼성, 구자욱 보상으로 박시후 지명",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T15:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'308억 사나이' 떠난 빈자리, 왜 외야수 아닌 투수였나…삼성 박시후 지...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-11T16:22:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/076/0004474515"
-    },
-    {
-     "title": "'구자욱 보상선수' 박시후는 박진만 픽? \"잘 쓸 수 있을 듯\"…타자보단...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-11T15:14:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/477/0000643546"
-    },
-    {
-     "title": "'308억' 구자욱 떠나보내고도 ‘300홈런’ 김재환 아닌 통산 6승 투수 지...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-11T15:06:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/109/0005652447"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1325,
-  "matched": 594,
+  "flagged": 1323,
+  "matched": 592,
   "avgLeadMin": 508,
   "recent": [
    {
