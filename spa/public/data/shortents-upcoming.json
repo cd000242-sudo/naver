@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T13:18:05.845Z",
+ "builtAt": "2026-12-11T13:28:09.567Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "KB 6연승",
@@ -16,41 +16,42 @@
     "daum"
    ],
    "articles90": 26,
-   "recent20": 4,
-   "press": 18,
-   "firstArticleAt": "2026-12-11T11:54:00.000Z",
+   "recent20": 3,
+   "press": 19,
+   "firstArticleAt": "2026-12-11T12:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘허수봉 20득점’ 현대캐피탈, KB손해보험 꺾고 3연승+선두 질주…흥국...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-11T13:22:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/468/0001287182"
+    },
+    {
+     "title": "[AI상보] '삼각편대 51점 합작' 현대캐피탈, KB손보 꺾고 3연승 질주",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T13:21:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211001092"
+    },
     {
      "title": "선두 현대캐피탈, 꼴찌 KB손보 꺾고 3연승…흥국생명은 2위 도로공사에...",
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-11T13:14:00.000Z",
      "link": "https://m.sports.naver.com/volleyball/article/081/0003708314"
-    },
-    {
-     "title": "[WKBL] KB스타즈, 삼성생명 꺾고 6연승 '공동 2위'…박지수, 21P-14R '162호...",
-     "press": "swtvnews.com",
-     "publishedAt": "2026-12-11T13:04:00.000Z",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065617283226983"
-    },
-    {
-     "title": "‘1승5패→6연승→공동 2위’…KB, 박지수 앞세워 삼성생명에 12점차 완...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-11T13:04:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/144/0001154578"
     }
    ]
   },
   {
-   "keyword": "중국산 부품 세탁",
+   "keyword": "미 무역대표 한국 부품 세탁",
    "sources": [
-    "nate"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-11T11:58:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-11T12:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -61,80 +62,80 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009341117?sid=104"
     },
     {
-     "title": "\"한국, 중국산 부품 세탁\"…美무역대표, 韓 자동차 기업 '비판'",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-11T12:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005364921?sid=104"
-    },
-    {
      "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트...",
      "press": "khan.co.kr",
      "publishedAt": "2026-12-11T12:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003488531?sid=104"
+    },
+    {
+     "title": "美 USTR 대표, 한국 자동차 산업에 직격탄… \"중국산 부품 세탁\"",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-11T12:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165627?sid=104"
     }
    ]
   },
   {
-   "keyword": "SK, KCC 꺾고 단독 3위!",
+   "keyword": "이용수 할머니 99세 축하",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T12:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "백수 맞은 이용수 할머니…\"한일 오가며 배울 역사학교 지어야\"",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-11T13:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165631?sid=102"
+    },
+    {
+     "title": "99세 이용수 할머니의 백수연 날 \"잊지 말아야 할 위안부 역사...이 대통...",
+     "press": "pn.or.kr",
+     "publishedAt": "2026-12-11T13:20:00.000Z",
+     "link": "https://www.pn.or.kr/news/articleView.html?idxno=34510"
+    },
+    {
+     "title": "남은 생존자 5명뿐…99세 '백수연' 이용수 할머니 \"소녀상 지켜주길\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-11T12:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656918?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "천대엽 대법원장 권한대행",
    "sources": [
     "nate"
    ],
    "articles90": 6,
    "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-11T11:59:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘부상 복귀’ 톨렌티노·안영준 맹활약…SK, KCC 꺾고 단독 3위 도약",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-11T13:07:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/241/0003546432"
-    },
-    {
-     "title": "'톨렌티노 21점·안영준 부상 복귀 맹활약' 서울 SK, 부산 KCC 꺾고 단독...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-11T13:04:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436607"
-    },
-    {
-     "title": "부상 복귀 안영준·톨렌티노 활약… SK, KCC 꺾고 단독 3위",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-11T12:29:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/025/0003571964"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 심판 시작",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T11:54:00.000Z",
+   "firstArticleAt": "2026-12-11T12:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[아주경제 오늘의 뉴스 종합] 헌재, 조희대 대법원장 탄핵심판 본격 착...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-11T12:46:00.000Z",
-     "link": "https://www.ajunews.com/view/20261211214142826"
+     "title": "고려대·한양대 등 학생회 성명…대법원장 탄핵소추 규탄",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-11T13:18:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779757"
     },
     {
-     "title": "조희대 대법원장 탄핵에 법원 내부 '참담'…한변·민변도 우려 표명",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-11T12:37:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=326226"
+     "title": "15개大 총학, ‘대법원장 탄핵’ 공동행동 예고",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-11T13:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211162?sid=102"
     },
     {
-     "title": "헌재, '조희대 탄핵심판' 본격 착수...\"주심 지정·14일 재판관회의\"",
+     "title": "천대엽 \"탄핵소추, 참담\"...법관대표회의 21일 임시회 소집",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T12:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445649?sid=102"
+     "publishedAt": "2026-12-11T12:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445650?sid=102"
     }
    ]
   },
@@ -172,43 +173,9 @@
    ]
   },
   {
-   "keyword": "이용수 할머니 99세 축하",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T12:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "남은 생존자 5명뿐…99세 '백수연' 이용수 할머니 \"소녀상 지켜주길\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-11T12:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656918?sid=102"
-    },
-    {
-     "title": "이용수 할머니 ’99세 생일잔치‘... “청년들은 日과 친하게 지내야”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-11T12:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014872?sid=102"
-    },
-    {
-     "title": "백수 맞은 이용수 할머니…“역사교육 통해 위안부 문제 풀어야”",
-     "press": "yeongnam.com",
-     "publishedAt": "2026-12-11T12:20:00.000Z",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261211026406222"
-    }
-   ]
-  },
-  {
    "keyword": "주진모 민혜연 아들 임신",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 0,
@@ -234,38 +201,6 @@
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-11T12:14:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2659997"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호, 의원들에 사과",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T12:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"사과·비전 충분\" 민주당 방어에도…한준호 사퇴 요구 확산",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-11T12:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396010?sid=100"
-    },
-    {
-     "title": "한준호, 당 의원들에 사과 문자...범여권마저 \"사퇴\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T12:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445654?sid=100"
-    },
-    {
-     "title": "진보 성향 시민단체도 \"한준호 사퇴하라\"…여론 악화에 커지는 낙마론",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-11T12:40:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612112130476a35"
     }
    ]
   },
@@ -302,41 +237,41 @@
    ]
   },
   {
-   "keyword": "러시아 우크라이나 공습",
+   "keyword": "굿파트너 2",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-11T11:53:00.000Z",
+   "firstArticleAt": "2026-12-11T12:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"푸틴 기자회견 끝나자마자…\" 우크라 전역에 대규모 공습",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-11T12:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005364918?sid=104"
+     "title": "'굿파트너2' 박해진, 재산분할 포기하라는 장나라에 \"적당히 해\"",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-11T13:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089187"
     },
     {
-     "title": "러, 푸틴 회견 직후 대규모 공습...5명 사망·교량 타격",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T12:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445646?sid=104"
+     "title": "‘굿파트너2’ 권해효 조정실 등판·새 의뢰인 한준우 ‘이혼 전쟁’",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-11T12:50:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306544"
     },
     {
-     "title": "러, 푸틴 회견 직후 대규모 공습…우크라 최소 5명 숨져",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-11T11:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311772?sid=104"
+     "title": "‘굿파트너2’ 박해진, 분노한 한준우 제압…장나라 사태 수습",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-11T12:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330956"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1321,
+  "flagged": 1322,
   "matched": 601,
   "avgLeadMin": 519,
   "recent": [
