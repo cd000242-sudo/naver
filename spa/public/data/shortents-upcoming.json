@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T14:08:24.979Z",
+ "builtAt": "2026-12-11T14:18:28.476Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-11T12:45:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-11T12:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,34 +43,34 @@
    ]
   },
   {
-   "keyword": "은행",
+   "keyword": "전화",
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T12:40:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-11T13:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "KB, 삼성생명 꺾고 파죽의 6연승 질주…신한은행 0.5경기 차 추격",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-11T14:01:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/241/0003546437"
+     "title": "에어프레미아, 메타엠 이어 또 외주 뚫렸다···이름·전화 유출 가능성",
+     "press": "nbntv.co.kr",
+     "publishedAt": "2026-12-11T14:12:00.000Z",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028892"
     },
     {
-     "title": "NH농협금융, 지주·은행·보험 기획 부장 인사",
-     "press": "thedailypost.kr",
-     "publishedAt": "2026-12-11T13:46:00.000Z",
-     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117804"
+     "title": "\"내 전화 안 받아\" 존박, 힙합하다 '15년 절친' 곽진언 잃었다",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-11T13:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652434"
     },
     {
-     "title": "KB국민은행, 청년 창업가 육성 'KB유니콘클럽' 6기 성과공유회...11월 '창...",
-     "press": "thebigdata.co.kr",
-     "publishedAt": "2026-12-11T12:52:00.000Z",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202612111557014729d0a8833aad_23"
+     "title": "그린피스, 메타엠에 발목···계약 종료 뒤 15명 휴대전화번호 유출",
+     "press": "nbntv.co.kr",
+     "publishedAt": "2026-12-11T13:34:00.000Z",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028889"
     }
    ]
   },
@@ -80,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-11T13:03:00.000Z",
    "exclusive": false,
@@ -107,66 +107,34 @@
    ]
   },
   {
-   "keyword": "전화",
+   "keyword": "은행",
    "sources": [
     "google"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-11T13:34:00.000Z",
+   "firstArticleAt": "2026-12-11T12:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"내 전화 안 받아\" 존박, 힙합하다 '15년 절친' 곽진언 잃었다",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-11T13:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652434"
+     "title": "KB, 삼성생명 꺾고 파죽의 6연승 질주…신한은행 0.5경기 차 추격",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-11T14:01:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/241/0003546437"
     },
     {
-     "title": "그린피스, 메타엠에 발목···계약 종료 뒤 15명 휴대전화번호 유출",
-     "press": "nbntv.co.kr",
-     "publishedAt": "2026-12-11T13:34:00.000Z",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028889"
+     "title": "NH농협금융, 지주·은행·보험 기획 부장 인사",
+     "press": "thedailypost.kr",
+     "publishedAt": "2026-12-11T13:46:00.000Z",
+     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=117804"
     },
     {
-     "title": "'굿파트너2' 권혁, 학원 문 닫고 사라져...김소은, 전화했지만 \"없는 번...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-11T13:34:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789152"
-    }
-   ]
-  },
-  {
-   "keyword": "천대엽 대법원장 권한대행",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T12:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "고려대·한양대 등 학생회 성명…대법원장 탄핵소추 규탄",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-11T13:18:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779757"
-    },
-    {
-     "title": "15개大 총학, ‘대법원장 탄핵’ 공동행동 예고",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-11T13:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211162?sid=102"
-    },
-    {
-     "title": "천대엽 \"탄핵소추, 참담\"...법관대표회의 21일 임시회 소집",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T12:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445650?sid=102"
+     "title": "KB국민은행, 청년 창업가 육성 'KB유니콘클럽' 6기 성과공유회...11월 '창...",
+     "press": "thebigdata.co.kr",
+     "publishedAt": "2026-12-11T12:52:00.000Z",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202612111557014729d0a8833aad_23"
     }
    ]
   }
