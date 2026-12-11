@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T01:58:31.530Z",
+ "builtAt": "2026-12-11T02:08:35.538Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "12월 수출 377억달러",
+   "keyword": "이재명 지지율 최저치",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 74,
-   "recent20": 7,
-   "press": 61,
-   "firstArticleAt": "2026-12-11T00:29:00.000Z",
+   "articles90": 60,
+   "recent20": 20,
+   "press": 55,
+   "firstArticleAt": "2026-12-11T01:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "반도체 호황의 힘…12월 초 수출 377억달러로 '역대 최대'",
-     "press": "mbnmoney.mbn.co.kr",
-     "publishedAt": "2026-12-11T01:50:00.000Z",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005981745"
+     "title": "이 대통령 지지율 35%, 민주 34%…정부 출범 뒤 최저 [갤럽]",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-11T02:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836426?sid=100"
     },
     {
-     "title": "한국 수출 10일 만에 377억 달러 신기록…반도체 243.8% 폭증",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-11T01:48:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851269"
+     "title": "李대통령 지지율 35%·민주당 34%…정부 출범 후 동반 최저",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-11T02:04:00.000Z",
+     "link": "https://www.ajunews.com/view/20261211105716446"
     },
     {
-     "title": "12월 초순 수출 377억달러 '역대 최대'…반도체 243.8% 급증하며 견인",
-     "press": "pointe.co.kr",
-     "publishedAt": "2026-12-11T01:44:00.000Z",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89197"
+     "title": "이재명 지지율 35%로 취임 후 최저…민주당도 역대 최저치[갤럽]",
+     "press": "kado.net",
+     "publishedAt": "2026-12-11T02:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000216535?sid=100"
     }
    ]
   },
@@ -47,46 +47,149 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 59,
-   "recent20": 9,
-   "press": 50,
-   "firstArticleAt": "2026-12-11T00:35:00.000Z",
+   "articles90": 58,
+   "recent20": 7,
+   "press": 52,
+   "firstArticleAt": "2026-12-11T00:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "헌재, 조희대 탄핵심판 심리 돌입…민주 \"신속·공정 판단\" vs 국힘 \"속전...",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-11T02:06:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317508"
+    },
+    {
+     "title": "국힘, 헌재 앞 의총…\"조희대 탄핵안 속전속결 각하·기각해야\"",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-11T01:58:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107155"
+    },
     {
      "title": "국민의힘, 헌재 앞서 규탄 집회 \"위헌 탄핵안 즉시 기각해야\"",
      "press": "obsnews.co.kr",
      "publishedAt": "2026-12-11T01:56:00.000Z",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546792"
+    }
+   ]
+  },
+  {
+   "keyword": "강금실 인사청문회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 73,
+   "recent20": 44,
+   "press": 37,
+   "firstArticleAt": "2026-12-11T01:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "청문회 선 강금실 \"北 위협이자 대화 대상…한반도 비핵화, 포기 못 할 ...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-11T02:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144127?sid=100"
     },
     {
-     "title": "헌재 앞 몰려간 국힘 \"'조희대 위헌탄핵' 속전속결 기각해야\"[영상]",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-11T01:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219312?sid=100"
+     "title": "강금실 “비핵화 포기 못해”…안보관 논란 일축",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-11T02:06:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612110062?mtm_campaign=naver"
     },
     {
-     "title": "헌재 방문한 국민의힘… 조희대 탄핵 기각·각하 촉구 [뉴시스Pic]",
+     "title": "강금실 친중 논란에 “미국과도 많은 교류”… 與도 엄호",
+     "press": "donga.com",
+     "publishedAt": "2026-12-11T02:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769082?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "엔키화이트햇",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 29,
+   "recent20": 0,
+   "press": 28,
+   "firstArticleAt": "2026-12-11T00:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "엔키화이트햇, 상장 첫날 228% 급등…공격형 보안 성장성 주목 [종목 NOW...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-11T01:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005617796?sid=101"
+    },
+    {
+     "title": "엔키화이트햇, 코스닥 입성… AI 보안·글로벌 시장 확대",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-11T01:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002251790?sid=105"
+    },
+    {
+     "title": "엔키화이트햇, 코스닥 성공 입성…\"AI 기반 보안 기술 혁신 가속화\"",
      "press": "newsis.com",
-     "publishedAt": "2026-12-11T01:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014377721?sid=100"
+     "publishedAt": "2026-12-11T01:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014377621?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "수능 성적표 배부",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 49,
+   "recent20": 5,
+   "press": 15,
+   "firstArticleAt": "2026-12-11T00:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "2027학년도 수능성적표 배부일, 수원 창현고 교실 풍경 [포토뉴스]",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-11T02:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136182?sid=102"
+    },
+    {
+     "title": "\"가채점보다 잘 나왔어요\"\"후련하네요\"…수능 성적표 받아든 수험생들",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T02:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009339901?sid=102"
+    },
+    {
+     "title": "[르포] 손에 쥔 수능성적표에 희비 교차…\"홀가분\"·\"허무\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T02:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016493623?sid=102"
     }
    ]
   },
   {
    "keyword": "지드래곤 계약 사실무근",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 0,
-   "press": 17,
-   "firstArticleAt": "2026-12-11T00:30:00.000Z",
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-11T00:41:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "\"난 한 마디도\"…지드래곤, 소속사 이적설 부인 속 SNS 보니",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-11T02:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/015/0005364664"
+    },
     {
      "title": "지드래곤 소속사, 이적설 재차 부인",
      "press": "topstarnews.net",
@@ -98,49 +201,44 @@
      "press": "sportsseoul.com",
      "publishedAt": "2026-12-11T01:13:00.000Z",
      "link": "https://m.entertain.naver.com/article/468/0001287053"
-    },
-    {
-     "title": "갤럭시코퍼레이션 “GD 전속계약 유효…타사 논의 사실 무근”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-11T01:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/011/0004691818"
     }
    ]
   },
   {
-   "keyword": "트럼프 시진핑 통화",
+   "keyword": "야구",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T00:30:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T00:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[세계家] 도널드 트럼프 미국 대통령 ㉝ㅣ 외교·안보·통상 현안 대응...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-11T01:48:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635415"
+     "title": "김우빈, 독단적인 행보에 제대로 찍혔다…야구 배트 들고 살벌한 대치 ...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-11T02:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788510"
     },
     {
-     "title": "트럼프, 中 이민자 피살 계기…“강력범죄 미성년자 성인처럼 처벌”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-11T01:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890662?sid=104"
+     "title": "프로야구 SSG 오태곤, 이웃사랑 성금 5000만원 기부",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-11T01:29:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/448/0000656745"
     },
     {
-     "title": "트럼프, 중국계 이민자 피살에 소년범 처벌 강화…“시진핑과도 통화”",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-11T01:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165296?sid=104"
+     "title": "넷마블 '마구마구 2026', tvN 야구 드라마 '기프트' 콜라보 실시",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-11T01:25:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326075"
     }
    ]
   },
   {
-   "keyword": "국힘 지도부 헌재 방문",
+   "keyword": "헌재 방문 국힘 지도부",
    "sources": [
     "signal.bz"
    ],
@@ -174,10 +272,46 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1300,
-  "matched": 616,
-  "avgLeadMin": 500,
+  "flagged": 1299,
+  "matched": 620,
+  "avgLeadMin": 498,
   "recent": [
+   {
+    "keyword": "공무원 고향사랑기금 횡령",
+    "hitKeyword": "대덕구 늦깎이 공무원",
+    "hitAt": "2026-12-11T11:00:00+09:00",
+    "leadMin": 1160
+   },
+   {
+    "keyword": "양현준, 셀틱 역전승 견인",
+    "hitKeyword": "양현준 MOM 선정",
+    "hitAt": "2026-12-11T11:00:00+09:00",
+    "leadMin": 72
+   },
+   {
+    "keyword": "12월 수출 역대 최대",
+    "hitKeyword": "12월 초 수출 최대",
+    "hitAt": "2026-12-11T11:00:00+09:00",
+    "leadMin": 52
+   },
+   {
+    "keyword": "12월 수출 377억달러",
+    "hitKeyword": "12월 초 수출 최대",
+    "hitAt": "2026-12-11T11:00:00+09:00",
+    "leadMin": 22
+   },
+   {
+    "keyword": "김다현, 대학 진학 포기하고 미래 설계",
+    "hitKeyword": "김다현 대학 진학 포기",
+    "hitAt": "2026-12-11T11:00:00+09:00",
+    "leadMin": 22
+   },
+   {
+    "keyword": "양현준 결승 PK 유도",
+    "hitKeyword": "양현준 MOM 선정",
+    "hitAt": "2026-12-11T11:00:00+09:00",
+    "leadMin": 12
+   },
    {
     "keyword": "사이드카",
     "hitKeyword": "코스피 매도 사이드카",
@@ -201,42 +335,6 @@
     "hitKeyword": "대한민국 고령화 전망",
     "hitAt": "2026-12-11T10:00:00+09:00",
     "leadMin": 3104
-   },
-   {
-    "keyword": "김지수",
-    "hitKeyword": "김지수 프라하 원룸 공개",
-    "hitAt": "2026-12-11T10:00:00+09:00",
-    "leadMin": 92
-   },
-   {
-    "keyword": "AI 긴축 우려에 증시 급락",
-    "hitKeyword": "미국 증시 급락",
-    "hitAt": "2026-12-11T10:00:00+09:00",
-    "leadMin": 72
-   },
-   {
-    "keyword": "창기트윈스",
-    "hitKeyword": "홍창기 트윈스 작별",
-    "hitAt": "2026-12-11T09:30:00+09:00",
-    "leadMin": 527
-   },
-   {
-    "keyword": "네타냐후",
-    "hitKeyword": "네타냐후 실각",
-    "hitAt": "2026-12-11T09:30:00+09:00",
-    "leadMin": 143
-   },
-   {
-    "keyword": "젠슨 황 불륜 판단착오",
-    "hitKeyword": "젠슨 황 불륜 사과",
-    "hitAt": "2026-12-11T09:30:00+09:00",
-    "leadMin": 133
-   },
-   {
-    "keyword": "이윤석",
-    "hitKeyword": "이윤석 민머리 공개",
-    "hitAt": "2026-12-11T09:00:00+09:00",
-    "leadMin": 557
    }
   ]
  }
