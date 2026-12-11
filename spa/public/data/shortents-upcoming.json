@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T10:06:53.466Z",
+ "builtAt": "2026-12-11T10:16:57.066Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,16 +13,21 @@
   {
    "keyword": "전국법관대표회의 임시회의",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
    "articles90": 42,
-   "recent20": 5,
+   "recent20": 3,
    "press": 36,
-   "firstArticleAt": "2026-12-11T08:38:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-11T09:01:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전국법관대표 임시회의 21일 소집…목적은 '조희대 탄핵 유감 표명'",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-11T10:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982298?sid=102"
+    },
     {
      "title": "법관대표회의, 21일 임시회의…조희대 탄핵소추 의견 표명",
      "press": "news.tf.co.kr",
@@ -34,12 +39,6 @@
      "press": "newsverse.kr",
      "publishedAt": "2026-12-11T09:58:00.000Z",
      "link": "https://www.newsverse.kr/news/articleView.html?idxno=12224"
-    },
-    {
-     "title": "전국법관대표 임시회의 21일 소집…'조희대 탄핵' 의견표명 논의",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-11T09:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219493?sid=102"
     }
    ]
   },
@@ -49,7 +48,7 @@
     "nate"
    ],
    "articles90": 24,
-   "recent20": 5,
+   "recent20": 2,
    "press": 23,
    "firstArticleAt": "2026-12-11T09:05:00.000Z",
    "exclusive": false,
@@ -76,14 +75,46 @@
    ]
   },
   {
+   "keyword": "석유 최고가 60원 인하",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 20,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-11T09:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "석유가격 최고제 6개월만에 60원 내려…2주후 또 조정",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-11T10:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525185?sid=101"
+    },
+    {
+     "title": "석유 최고가 리터당 60원 인하…내년까지 연장할 듯",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-11T10:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692033?sid=101"
+    },
+    {
+     "title": "정부, 석유최고가격 60원 인하…주유소 기름값 인하 여지 생겨",
+     "press": "busan.com",
+     "publishedAt": "2026-12-11T09:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411472?sid=101"
+    }
+   ]
+  },
+  {
    "keyword": "한준호 인사청문회 사과",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-11T08:42:00.000Z",
+   "articles90": 19,
+   "recent20": 1,
+   "press": 15,
+   "firstArticleAt": "2026-12-11T08:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -100,42 +131,10 @@
      "link": "https://n.news.naver.com/mnews/article/666/0000136248?sid=100"
     },
     {
-     "title": "한준호, 청문회 중 청와대 관계자와 문자… '상황 어떤가요?'에 '잘하고...",
-     "press": "thepublic.kr",
+     "title": "\"형님, 한준호입니다. 심려끼쳐 송구\" 민주당 의원들에 사과 문자",
+     "press": "hidomin.com",
      "publishedAt": "2026-12-11T09:48:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331052"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성 박시후 지명",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 18,
-   "recent20": 9,
-   "press": 18,
-   "firstArticleAt": "2026-12-11T09:19:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[공식발표] '308억' 구자욱 보상선수 떴다! '드래프트 마지막 픽' 박시후...",
-     "press": "sportalkorea.com",
-     "publishedAt": "2026-12-11T10:06:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/139/0002257325"
-    },
-    {
-     "title": "삼성, SSG와 FA 계약한 구자욱 보상 선수로 투수 박시후 지명",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-11T09:59:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/055/0001409929"
-    },
-    {
-     "title": "삼성, 구자욱 보상선수로 좌완 박시후 지명",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T09:58:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/410/0001149893"
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733417"
     }
    ]
   },
@@ -144,10 +143,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 19,
+   "articles90": 15,
    "recent20": 1,
-   "press": 18,
-   "firstArticleAt": "2026-12-11T08:42:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-11T08:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,49 +171,23 @@
    ]
   },
   {
-   "keyword": "석유 최고가 60원 인하",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-11T09:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "석유 최고가 리터당 60원 인하…내년까지 연장할 듯",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-11T10:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692033?sid=101"
-    },
-    {
-     "title": "정부, 석유최고가격 60원 인하…주유소 기름값 인하 여지 생겨",
-     "press": "busan.com",
-     "publishedAt": "2026-12-11T09:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001411472?sid=101"
-    },
-    {
-     "title": "석유 최고가 6개월만에 60원 인하...적용 주기는 2주로 단축",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-11T09:44:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733416"
-    }
-   ]
-  },
-  {
    "keyword": "박상수 박상우 상무 승진",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
+   "articles90": 13,
    "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-11T08:39:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-11T08:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "두산그룹 오너가 5세 박상수·박상우, 나란히 상무 승진",
+     "press": "newsinside.kr",
+     "publishedAt": "2026-12-11T10:16:00.000Z",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5069460"
+    },
     {
      "title": "두산家 5세 박상수·박상우 상무 승진…신사업 발굴 힘 싣는다",
      "press": "ntoday.co.kr",
@@ -226,12 +199,6 @@
      "press": "nbntv.co.kr",
      "publishedAt": "2026-12-11T09:56:00.000Z",
      "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028849"
-    },
-    {
-     "title": "두산, 1994년생 오너가 5세 동반 승진…박상수·박상우 상무 선임",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-11T09:34:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368873"
     }
    ]
   },
@@ -240,10 +207,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 13,
+   "articles90": 12,
    "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-11T08:39:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-11T08:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -300,46 +267,14 @@
    ]
   },
   {
-   "keyword": "강금실 국정원장 후보자",
-   "sources": [
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-11T08:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강금실 “취임하면 방미부터… 한·미 정보협력, 평화 열쇠”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-11T09:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890741?sid=100"
-    },
-    {
-     "title": "강금실···국민의힘 \"전문성 없다·친중\"",
-     "press": "thereport.co.kr",
-     "publishedAt": "2026-12-11T09:54:00.000Z",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94312"
-    },
-    {
-     "title": "강금실 \"비핵화 포기 못 해…한미 정보협력 강화해야\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T09:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935436?sid=161"
-    }
-   ]
-  },
-  {
    "keyword": "충남아산 변성환 감독 선임",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-11T08:44:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-11T08:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -364,50 +299,24 @@
    ]
   },
   {
-   "keyword": "이스라엘 정권교체 아이젠코트 취임",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T08:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전쟁출구 찾는 이스라엘 새 총리…트럼프와 손잡았지만 '소수연정'이 발...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-11T09:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396007?sid=104"
-    },
-    {
-     "title": "트럼프, 이스라엘 신임 총리 아이젠코트에 축하 전화…“탁월한 총리될...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-11T09:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064070?sid=104"
-    },
-    {
-     "title": "이스라엘 아이젠코트, 정권교체 성공…네타냐후 실각",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-11T09:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064069?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "제임스 네일",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-11T08:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "네일·올러·카스트로, 내년에도 호랑이 유니폼… KIA, 외인 전원 재계약",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-11T10:10:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/396/0000763501"
+    },
     {
      "title": "2억원 포기한다고? 네일의 KIA 사랑 '찐'이었다…\"이번 결정 쉽게 해준 ...",
      "press": "xportsnews.com",
@@ -419,12 +328,6 @@
      "press": "maniareport.com",
      "publishedAt": "2026-12-11T09:40:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/425/0000216037"
-    },
-    {
-     "title": "183이닝 ERA 3.49 에이스가 연봉 삭감? 네일의 통큰 결단, KIA 외인 전원...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T08:48:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/410/0001149876"
     }
    ]
   },
@@ -457,6 +360,38 @@
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-11T09:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005855377?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이스라엘 정권교체 아이젠코트 취임",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T08:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전쟁출구 찾는 이스라엘 새 총리…트럼프와 손잡았지만 '소수연정'이 발...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-11T09:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396007?sid=104"
+    },
+    {
+     "title": "트럼프, 이스라엘 신임 총리 아이젠코트에 축하 전화…“탁월한 총리될...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-11T09:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064070?sid=104"
+    },
+    {
+     "title": "이스라엘 아이젠코트, 정권교체 성공…네타냐후 실각",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-11T09:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064069?sid=104"
     }
    ]
   }
