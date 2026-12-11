@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T22:51:45.568Z",
+ "builtAt": "2026-12-11T23:01:49.022Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
-  {
-   "keyword": "기술주 반등 나스닥 상승",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 33,
-   "recent20": 5,
-   "press": 31,
-   "firstArticleAt": "2026-12-11T21:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "반도체 반등에 나스닥 1.09% 상승, 유가 6% 급락에 다우는 하락",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-11T22:50:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779906"
-    },
-    {
-     "title": "뉴욕증시, 기술주 반발매수로 나스닥 1.1%↑ 이스라엘 네타냐후 퇴진에...",
-     "press": "smedaily.co.kr",
-     "publishedAt": "2026-12-11T22:38:00.000Z",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367449"
-    },
-    {
-     "title": "뉴욕증시, 혼조 마감...유가급락 속 기술주 반발매수 나스닥 1.1%↑",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-11T22:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548953?sid=101"
-    }
-   ]
-  },
   {
    "keyword": "겨울",
    "sources": [
     "google"
    ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 12,
+   "articles90": 24,
+   "recent20": 10,
+   "press": 16,
    "firstArticleAt": "2026-12-11T21:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오래된 수건은 일단 현관에 가져가세요...겨울에 '이 방법' 딱이네요 [위...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-11T22:50:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1180154"
+     "title": "빛·음악, 골목·광장의 만남…크리스마스가 내려앉은 환상적 겨울여행...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-11T23:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692095?sid=102"
     },
     {
-     "title": "“겨울방학에 뭐 할까?”…서울 자치구 캠프·특강 한눈에 [지금 우리 동...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-11T22:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182482?sid=102"
-    },
-    {
-     "title": "겨울밤 땅속에서 ‘쿵’…급격한 냉각이 부르는 빙진",
+     "title": "버스정류장 겨울 바람막이, 보행로 폭도 따져야",
      "press": "vegannews.co.kr",
-     "publishedAt": "2026-12-11T22:46:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=420627"
+     "publishedAt": "2026-12-11T23:00:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=420634"
+    },
+    {
+     "title": "\"겨울의 낭만을 한가득\" 호텔서 특별한 추억 쌓아볼까[주말&호텔·리조...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T23:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379257?sid=101"
     }
    ]
   },
@@ -79,30 +47,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
+   "articles90": 12,
    "recent20": 4,
-   "press": 10,
+   "press": 12,
    "firstArticleAt": "2026-12-11T21:50:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
+     "title": "‘굿파트너2’ 딸 유나 또 배신한 지승현, 14.8% 자체 최고 시청률",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-11T22:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196483"
+    },
+    {
+     "title": "장나라, 지승현에 또 배신당해 '충격'...시청률 14.8%('굿파트너2')",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-11T22:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000643568"
+    },
+    {
      "title": "'굿파트너2' 지승현, 장나라 분노 유발 '두번째 배신'...자체 최고 14.8%...",
      "press": "ize.co.kr",
      "publishedAt": "2026-12-11T22:44:00.000Z",
      "link": "https://m.entertain.naver.com/article/465/0000021657"
-    },
-    {
-     "title": "장나라, 어디까지 올라갈래? ‘굿파트너2’ 또 자체최고시청률 경신 ’...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-11T22:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652493"
-    },
-    {
-     "title": "‘굿파트너2’ 장나라, 김지상에 또 배신당했다…시청률 14.8%↑ 자체 최...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-11T22:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001154592"
     }
    ]
   },
@@ -112,29 +80,61 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 0,
+   "recent20": 2,
    "press": 9,
-   "firstArticleAt": "2026-12-11T21:23:00.000Z",
+   "firstArticleAt": "2026-12-11T21:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"푸틴, 연말연시 두 차례 휴전 동의\"…우크라 동의는 불분명",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-11T22:58:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092585"
+    },
+    {
+     "title": "'트럼프 중재' 러·우크라, 임시 휴전 합의…크렘린궁 \"푸틴, 먼저 제안...",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-11T22:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454360?sid=104"
+    },
     {
      "title": "러, 우크라 대공습‥\"푸틴, 연말연초 휴전 동의\"",
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-11T22:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001541683?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "지예은♥바타, 오늘 결혼식!",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T21:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "지예은♥바타, 드디어 오늘(12일) 결혼한다…사회는 유재석→축가는 김...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-11T23:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788620"
     },
     {
-     "title": "트럼프 \"푸틴, 연말연초 두 차례 휴전 동의\" 크렘린 \"푸틴 제안\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-11T21:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219531?sid=104"
+     "title": "지예은♥바타, 오늘 결혼 \"알콩달콩 잘 살게요\"...유재석 사회·김종국 ...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-11T22:56:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789186"
     },
     {
-     "title": "트럼프 \"푸틴과 연말 연초 휴전 합의\"...푸틴·젤렌스키도 휴전 확인",
-     "press": "womennews.co.kr",
-     "publishedAt": "2026-12-11T21:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/310/0000142601?sid=104"
+     "title": "기안84가 원앙 한 쌍에 그린 지예은♥바타…“저희 집에 가져다 놓겠다...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-11T22:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001149906"
     }
    ]
   },
@@ -144,10 +144,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T21:22:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T21:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -170,45 +170,13 @@
      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103095"
     }
    ]
-  },
-  {
-   "keyword": "지예은♥바타, 오늘 결혼식!",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T21:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "기안84가 원앙 한 쌍에 그린 지예은♥바타…“저희 집에 가져다 놓겠다...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T22:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001149906"
-    },
-    {
-     "title": "BTS 진, 오늘(12일) '지예은♥바타' 결혼식 불참..기안84가 전한 '피치 못...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-11T21:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004474528"
-    },
-    {
-     "title": "지예은♥바타, 암 투병 이겨내고 오늘(12일) 결혼..유재석 앞 사랑의 맹...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-11T21:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652478"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1329,
-  "matched": 597,
-  "avgLeadMin": 512,
+  "flagged": 1328,
+  "matched": 596,
+  "avgLeadMin": 513,
   "recent": [
    {
     "keyword": "뉴욕증시 급락",
