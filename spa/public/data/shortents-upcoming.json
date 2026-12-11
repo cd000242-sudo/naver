@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T01:28:21.340Z",
+ "builtAt": "2026-12-11T01:38:25.483Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,35 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "코스피 급락, 매도 사이드카",
+   "keyword": "12월 수출 377억달러",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 97,
-   "recent20": 9,
-   "press": 85,
-   "firstArticleAt": "2026-12-11T00:20:00.000Z",
+   "articles90": 67,
+   "recent20": 15,
+   "press": 53,
+   "firstArticleAt": "2026-12-11T00:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI 자금난 우려에 코스피 5170대로 긴축 부담까지…SK하이닉스 7%↓",
-     "press": "smedaily.co.kr",
-     "publishedAt": "2026-12-11T01:24:00.000Z",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367380"
+     "title": "12월 초순 수출 377억달러…같은 기간 역대 최대",
+     "press": "nextdaily.co.kr",
+     "publishedAt": "2026-12-11T01:36:00.000Z",
+     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255941"
     },
     {
-     "title": "미국 데이터센터 공사 멈추자 코스피 매도 사이드카",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-11T01:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454035?sid=101"
+     "title": "12월 1~10일 수출 377억 달러 역대 최대",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-11T01:36:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546791"
     },
     {
-     "title": "코스피 '미 증시 급락'에 장중 5180선 약세, 코스닥은 710선 하락",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-11T01:18:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454252"
+     "title": "12월 초 수출도 역대 최대···반도체 전년比 243.8%↑",
+     "press": "todaykorea.co.kr",
+     "publishedAt": "2026-12-11T01:34:00.000Z",
+     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410089"
     }
    ]
   },
@@ -47,62 +48,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 58,
-   "recent20": 16,
+   "articles90": 59,
+   "recent20": 9,
    "press": 48,
-   "firstArticleAt": "2026-12-11T00:04:00.000Z",
+   "firstArticleAt": "2026-12-11T00:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "사상 첫 사법수장 탄핵 경악…\"국민이 지켜본 권력남용 헌법 훼손\"",
-     "press": "economytalk.kr",
-     "publishedAt": "2026-12-11T01:26:00.000Z",
-     "link": "https://www.economytalk.kr/news/articleView.html?idxno=425840"
+     "title": "조희대 탄핵에 대구 법조계 우려…'법관 일괄 사표' 주장도",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T01:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009339823?sid=102"
     },
     {
-     "title": "헌재로 간 국힘…“조희대 탄핵 속전속결로 각하·기각해야”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-11T01:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002735686?sid=100"
+     "title": "헌법재판소 찾은 국민의힘 “대법원장 탄핵 세계 조롱거리, 즉시 기각하...",
+     "press": "busan.com",
+     "publishedAt": "2026-12-11T01:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411380?sid=100"
     },
     {
-     "title": "헌재로 진격한 국민의힘…정점식 \"속전속결로 대법원장 탄핵 기각해야\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-11T01:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165317?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "12월 수출 역대 최대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 52,
-   "recent20": 10,
-   "press": 45,
-   "firstArticleAt": "2026-12-11T00:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "반도체 호조 여전… 12월 초순 수출 '역대 최대'",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-11T01:26:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456674"
-    },
-    {
-     "title": "12월 초 수출 377억달러 '역대 최대'...반도체 244% 급증, 무역흑자도 신...",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-12-11T01:26:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196153"
-    },
-    {
-     "title": "반도체가 이끈 수출 질주…12월 1~10일 수출 83.4% 급증, 역대 최대 기록",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-11T01:26:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467796"
+     "title": "曺 탄핵안 가결에 헌재 찾은 국힘 “신속히 각하·기각해야”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-11T01:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004691828?sid=100"
     }
    ]
   },
@@ -112,13 +81,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 2,
-   "press": 24,
-   "firstArticleAt": "2026-12-11T00:00:00.000Z",
+   "articles90": 21,
+   "recent20": 1,
+   "press": 21,
+   "firstArticleAt": "2026-12-11T00:14:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "지드래곤 소속사, 이적설 재차 부인",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-11T01:30:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16298730"
+    },
     {
      "title": "갤럭시, 지드래곤 이적설 두 번째 부인…“새 음악 함께 준비”[공식]",
      "press": "sportsseoul.com",
@@ -130,118 +105,157 @@
      "press": "sedaily.com",
      "publishedAt": "2026-12-11T01:11:00.000Z",
      "link": "https://m.entertain.naver.com/article/011/0004691818"
-    },
-    {
-     "title": "갤럭시코퍼레이션, 지드래곤 이적설에 \"전속계약 현재 유효\"",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-11T01:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021649"
     }
    ]
   },
   {
-   "keyword": "이재명 대통령 전입신고",
+   "keyword": "출근하는 노경필 법원행정처장",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T00:31:00.000Z",
-   "exclusive": false,
+   "articles90": 16,
+   "recent20": 6,
+   "press": 13,
+   "firstArticleAt": "2026-12-11T00:23:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[현장영상] 이 대통령, 청운효자동 주민센터 전입신고",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T01:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935239?sid=100"
+     "title": "법원행정처장 “대법원장 탄핵소추 비통”…“사법독립 토대 훼손”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-11T01:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004691831?sid=102"
     },
     {
-     "title": "李, 종로구 청운효자동주민센터 전입신고 완료",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-11T01:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001210987?sid=100"
+     "title": "[속보] 노경필 법원행정처장 \"대법원장 탄핵소추 비통…사법독립 토대 ...",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-11T01:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136180?sid=102"
     },
     {
-     "title": "靑관저 입주한 李, 종로구민 됐다…전입신고",
-     "press": "donga.com",
-     "publishedAt": "2026-12-11T01:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769066?sid=100"
+     "title": "노경필 법원행정처장 \"탄핵소추안 의결 비통...사법 독립 토대 훼손\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-11T01:34:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2659818"
     }
    ]
   },
   {
-   "keyword": "양현준, 셀틱 역전승 견인",
+   "keyword": "김다현, 대학 진학 포기하고 미래 설계",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 5,
+   "articles90": 9,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T00:00:00.000Z",
-   "exclusive": false,
+   "press": 9,
+   "firstArticleAt": "2026-12-11T00:28:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "양현준, 머리로 동점골 넣고 결승 PK까지 유도...셀틱 역전승 견인",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-11T01:15:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/018/0006423910"
+     "title": "\"더 나은 미래 위해\" 김다현, 대학 안 가는 이유 밝혔다 [전문]",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-11T01:26:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110323322150"
     },
     {
-     "title": "양현준, 시즌 3호 골에 결승 PK 유도… 셀틱 역전승 견인",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-12-11T00:52:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321474"
+     "title": "'올해 18세' 김다현, 대학 안 간다… 직접 밝힌 이유",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-11T01:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000970799"
     },
     {
-     "title": "양현준, 시즌 3호 골에 결승 PK 유도까지-셀틱 3연승 견인",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-11T00:28:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96740"
+     "title": "'17세' 김다현, 대학 진학 포기…\"1년 덤의 시간, 나만의 세상 설계\"",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-11T01:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004474349"
     }
    ]
   },
   {
-   "keyword": "한준호, 청문회 날 제주 명예도민 수여",
+   "keyword": "국힘 지도부 헌재 방문",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-10T23:59:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T00:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘거짓-과장 논란’ 한준호, 청문회날 제주 명예도민 됐다",
-     "press": "donga.com",
-     "publishedAt": "2026-12-11T00:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769061?sid=100"
+     "title": "헌재로 간 국힘…“조희대 탄핵 속전속결로 각하·기각해야”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-11T01:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002735686?sid=100"
     },
     {
-     "title": "배우자 감귤밭 논란 속…한준호, 청문회 날 제주 명예도민 수여안 통과",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T00:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776433?sid=100"
+     "title": "헌재 몰려간 국힘 \"조희대 탄핵, 속전속결 기각해야\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-11T01:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539151?sid=100"
     },
     {
-     "title": "‘학력·경력 논란’ 한준호, 청문회날 제주 명예도민 됐다",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-11T00:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003571831?sid=100"
+     "title": "국힘, 헌재 앞 비상 의총…“조희대 탄핵 신속 각하·기각해야”",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-11T01:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136178?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 시진핑 통화",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T00:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프, 중국계 이민자 피살에 소년범 처벌 강화…“시진핑과도 통화”",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-11T01:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165296?sid=104"
+    },
+    {
+     "title": "트럼프-시진핑, '중국계 이민자 피살' 관련 통화···\"유족, 美 입국\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-11T00:30:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2029872"
+    },
+    {
+     "title": "아이젠코트 정부 출범…트럼프 \"中과 무역휴전 연장\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T00:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935203?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1310,
-  "matched": 624,
-  "avgLeadMin": 483,
+  "flagged": 1306,
+  "matched": 621,
+  "avgLeadMin": 496,
   "recent": [
+   {
+    "keyword": "사이드카",
+    "hitKeyword": "코스피 매도 사이드카",
+    "hitAt": "2026-12-11T10:30:00+09:00",
+    "leadMin": 9607
+   },
+   {
+    "keyword": "코스피 급락, 매도 사이드카",
+    "hitKeyword": "코스피 매도 사이드카",
+    "hitAt": "2026-12-11T10:30:00+09:00",
+    "leadMin": 32
+   },
    {
     "keyword": "대한민국 국제지상군방위산업전",
     "hitKeyword": "대한민국 고령화 전망",
@@ -289,18 +303,6 @@
     "hitKeyword": "이윤석 민머리 공개",
     "hitAt": "2026-12-11T09:00:00+09:00",
     "leadMin": 557
-   },
-   {
-    "keyword": "이재용 장남 UAE 자원",
-    "hitKeyword": "이재용 장남 파병 자원",
-    "hitAt": "2026-12-11T09:00:00+09:00",
-    "leadMin": 2
-   },
-   {
-    "keyword": "슈화",
-    "hitKeyword": "슈화 합성사진 일침",
-    "hitAt": "2026-12-11T08:30:00+09:00",
-    "leadMin": 507
    }
   ]
  }
