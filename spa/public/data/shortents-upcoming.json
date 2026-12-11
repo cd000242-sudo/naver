@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T12:57:57.348Z",
+ "builtAt": "2026-12-11T13:08:02.403Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,133 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "SK KCC 단독 3위",
+   "keyword": "중국산 부품 세탁",
    "sources": [
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-11T11:54:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "프로농구 SK, KCC에 87-81 신승…단독 3위 도약",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T12:32:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/003/0014379116"
-    },
-    {
-     "title": "톨렌티노·안영준 활약…프로농구 SK, KCC 잡고 단독 3위",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-11T12:30:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/055/0001409967"
-    },
-    {
-     "title": "부상 복귀 안영준·톨렌티노 활약… SK, KCC 꺾고 단독 3위",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-11T12:29:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/025/0003571964"
-    }
-   ]
-  },
-  {
-   "keyword": "미 무역대표 한국 부품 세탁",
-   "sources": [
-    "signal.bz",
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-11T11:58:00.000Z",
+   "articles90": 18,
+   "recent20": 1,
+   "press": 18,
+   "firstArticleAt": "2026-12-11T11:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美무역대표 \"韓, 중국산 부품 수입해 세탁…美기업에 피해\" 주장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T13:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341117?sid=104"
+    },
+    {
+     "title": "\"한국, 중국산 부품 세탁\"…美무역대표, 韓 자동차 기업 '비판'",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-11T12:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364921?sid=104"
+    },
     {
      "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트...",
      "press": "khan.co.kr",
      "publishedAt": "2026-12-11T12:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003488531?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "SK 단독 3위",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 13,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-11T11:54:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘부상 복귀’ 톨렌티노·안영준 맹활약…SK, KCC 꺾고 단독 3위 도약",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-11T13:07:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/241/0003546432"
     },
     {
-     "title": "美 USTR 대표, 한국 자동차 산업 직격탄… \"중국산 부품 세탁\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-11T12:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165627?sid=104"
+     "title": "'톨렌티노 21점·안영준 부상 복귀 맹활약' 서울 SK, 부산 KCC 꺾고 단독...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-11T13:04:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436607"
     },
     {
-     "title": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-11T12:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836545?sid=104"
+     "title": "프로농구 SK, KCC에 87-81 신승…단독 3위 도약",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T12:32:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/003/0014379116"
+    }
+   ]
+  },
+  {
+   "keyword": "김요한 오연희 상견례",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T11:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김요한♥오연희, 父와 낚시터 상견례→실물에 감탄 \"예뻐해주셔서 좋아...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-11T13:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411505"
+    },
+    {
+     "title": "김요한, ♥오연희와 부모님 상견례 장소는 낚시터…번쩍 안고 배 태웠다...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-11T12:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089185"
+    },
+    {
+     "title": "'공개연애' 김요한♥오연희와 '결혼' 급물살? 드디어 상견례...父만났다...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-11T12:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652422"
+    }
+   ]
+  },
+  {
+   "keyword": "이용수 할머니",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T12:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이용수 할머니, 백수연서 \"이제는 일본과 친하게 지내야 합니다\"",
+     "press": "kyongbuk.co.kr",
+     "publishedAt": "2026-12-11T12:48:00.000Z",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093956"
+    },
+    {
+     "title": "남은 생존자 5명뿐…99세 '백수연' 이용수 할머니 \"소녀상 지켜주길\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-11T12:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656918?sid=102"
+    },
+    {
+     "title": "이용수 할머니, 대구 백수연서 “한·일 청년 교류로 위안부 문제 풀어...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-11T12:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014872?sid=102"
     }
    ]
   },
@@ -80,10 +143,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T11:29:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T11:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,141 +171,45 @@
    ]
   },
   {
-   "keyword": "러시아 우크라이나 공습",
+   "keyword": "조희대 탄핵 심판 시작",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T11:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"푸틴 기자회견 끝나자마자…\" 우크라 전역에 대규모 공습",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-11T12:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005364918?sid=104"
-    },
-    {
-     "title": "러, 푸틴 회견 직후 대규모 공습...5명 사망·교량 타격",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T12:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445646?sid=104"
-    },
-    {
-     "title": "러, 푸틴 회견 직후 대규모 공습…우크라 최소 5명 숨져",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-11T11:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311772?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "KB스타즈 6연승",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 6,
+   "press": 5,
    "firstArticleAt": "2026-12-11T11:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "박지수 21점 14리바운드 맹활약…KB, 삼성생명 꺾고 6연승",
-     "press": "joongang.co.kr",
+     "title": "[아주경제 오늘의 뉴스 종합] 헌재, 조희대 대법원장 탄핵심판 본격 착...",
+     "press": "ajunews.com",
      "publishedAt": "2026-12-11T12:46:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/025/0003571966"
+     "link": "https://www.ajunews.com/view/20261211214142826"
     },
     {
-     "title": "[AI상보] '박지수 21점 14리바운드' KB, 삼성생명 꺾고 파죽의 6연승 질주",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T12:24:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211001084"
+     "title": "조희대 대법원장 탄핵에 법원 내부 '참담'…한변·민변도 우려 표명",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-11T12:37:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326226"
     },
     {
-     "title": "여자농구 KB, 박지수 활약 속 삼성생명 꺾고 파죽의 6연승",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T12:24:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/421/0009341111"
-    }
-   ]
-  },
-  {
-   "keyword": "주진모 민혜연 아들 임신",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T11:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "주진모♥민혜연, 첫 아이 성별 공개 \"아들, 두상 잘 생겨\"",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-11T12:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056138"
-    },
-    {
-     "title": "7년 딩크였던 주진모♥민혜연, 2세 성별 최초 공개…\"보수적인 마음 있...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-11T12:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788593"
-    },
-    {
-     "title": "'예비 아빠' 주진모, 2세 성별 확인 후 함박웃음⋯\"아들이길 원했다\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-11T12:14:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2659997"
-    }
-   ]
-  },
-  {
-   "keyword": "김요한 아버지 상견례",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T11:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김요한, ♥오연희와 부모님 상견례 장소는 낚시터…번쩍 안고 배 태웠다...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T12:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089185"
-    },
-    {
-     "title": "\"김요한, 과거 SM 계약 제안도 받아\"...예비 며느리 오연희 앞 폭풍 아들...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-11T12:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000498012"
-    },
-    {
-     "title": "김요한♥오연희, 결혼 청신호 켜졌나..열애 두 달 만 상견례→父도 '활...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-11T12:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003494860"
+     "title": "헌재, '조희대 탄핵심판' 본격 착수...\"주심 지정·14일 재판관회의\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T12:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445649?sid=102"
     }
    ]
   },
   {
    "keyword": "은행",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 6,
-   "recent20": 3,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-11T12:08:00.000Z",
    "exclusive": false,
@@ -269,7 +236,7 @@
    ]
   },
   {
-   "keyword": "이용수 할머니 99세 축하",
+   "keyword": "주진모 민혜연 아들 임신",
    "sources": [
     "signal.bz",
     "nate"
@@ -277,92 +244,59 @@
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-11T12:13:00.000Z",
+   "firstArticleAt": "2026-12-11T12:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "남은 생존자 5명뿐…99세 '백수연' 이용수 할머니 \"소녀상 지켜주길\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-11T12:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656918?sid=102"
+     "title": "주진모♥민혜연, 첫 아이 성별 공개 \"아들, 두상 잘 생겨\"",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-11T12:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000056138"
     },
     {
-     "title": "이용수 할머니, 대구 백수연서 “한·일 청년 교류로 위안부 문제 풀어...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-11T12:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014872?sid=102"
+     "title": "7년 딩크였던 주진모♥민혜연, 2세 성별 최초 공개…\"보수적인 마음 있...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-11T12:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788593"
     },
     {
-     "title": "백수 맞은 이용수 할머니…“역사교육 통해 위안부 문제 풀어야”",
-     "press": "yeongnam.com",
-     "publishedAt": "2026-12-11T12:20:00.000Z",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261211026406222"
+     "title": "'예비 아빠' 주진모, 2세 성별 확인 후 함박웃음⋯\"아들이길 원했다\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-11T12:14:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2659997"
     }
    ]
   },
   {
-   "keyword": "펀치",
+   "keyword": "러시아 우크라이나 공습",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T11:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"힘내 펀치야\" 전 세계가 응원했는데…인형 안고 다니던 日 아기 원숭이...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-11T12:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855420?sid=104"
-    },
-    {
-     "title": "아기 원숭이 펀치 사망…사인은?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-11T12:04:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299120"
-    },
-    {
-     "title": "\"펀치야, 잘 가\"…전 세계 울린 日 아기 원숭이, 세상 떠났다",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-11T11:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005364916?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 직무정지 가처분 신청",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T11:50:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-11T11:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현직 변호사, '조희대 직무정지 효력 정지' 가처분 신청",
+     "title": "\"푸틴 기자회견 끝나자마자…\" 우크라 전역에 대규모 공습",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-11T12:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005364918?sid=104"
+    },
+    {
+     "title": "러, 푸틴 회견 직후 대규모 공습...5명 사망·교량 타격",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T12:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445647?sid=102"
+     "publishedAt": "2026-12-11T12:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445646?sid=104"
     },
     {
-     "title": "현직 변호사, ‘조희대 직무정지’ 효력 정지 가처분신청",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-11T12:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839499?sid=102"
-    },
-    {
-     "title": "현직 변호사, '조희대 직무정지' 효력 정지 가처분 신청…헌법소원도",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T11:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379109?sid=102"
+     "title": "러, 푸틴 회견 직후 대규모 공습…우크라 최소 5명 숨져",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-11T11:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311772?sid=104"
     }
    ]
   }
@@ -370,9 +304,39 @@
  "hitRate": {
   "days": 7,
   "flagged": 1319,
-  "matched": 598,
-  "avgLeadMin": 522,
+  "matched": 601,
+  "avgLeadMin": 519,
   "recent": [
+   {
+    "keyword": "일본 원숭이 펀치 사망",
+    "hitKeyword": "펀치 생후 16개월 사망",
+    "hitAt": "2026-12-11T22:00:00+09:00",
+    "leadMin": 133
+   },
+   {
+    "keyword": "아기 원숭이 펀치 사망",
+    "hitKeyword": "펀치 생후 16개월 사망",
+    "hitAt": "2026-12-11T22:00:00+09:00",
+    "leadMin": 93
+   },
+   {
+    "keyword": "10대 여성 다리 아래 던진 20대 구속",
+    "hitKeyword": "구로구 여성 추락 남성 구속",
+    "hitAt": "2026-12-11T22:00:00+09:00",
+    "leadMin": 72
+   },
+   {
+    "keyword": "펀치 사망",
+    "hitKeyword": "펀치 생후 16개월 사망",
+    "hitAt": "2026-12-11T22:00:00+09:00",
+    "leadMin": 42
+   },
+   {
+    "keyword": "펀치",
+    "hitKeyword": "펀치 생후 16개월 사망",
+    "hitAt": "2026-12-11T22:00:00+09:00",
+    "leadMin": 32
+   },
    {
     "keyword": "왕즈이",
     "hitKeyword": "안세영 왕즈이 패배",
@@ -402,36 +366,6 @@
     "hitKeyword": "트럼프 뉴욕 폭행 대응",
     "hitAt": "2026-12-11T20:30:00+09:00",
     "leadMin": 652
-   },
-   {
-    "keyword": "트럼프 시진핑 통화",
-    "hitKeyword": "트럼프 뉴욕 폭행 대응",
-    "hitAt": "2026-12-11T20:30:00+09:00",
-    "leadMin": 592
-   },
-   {
-    "keyword": "트럼프 셧다운 미군 철수",
-    "hitKeyword": "트럼프 뉴욕 폭행 대응",
-    "hitAt": "2026-12-11T20:30:00+09:00",
-    "leadMin": 520
-   },
-   {
-    "keyword": "석유 최고가격 60원 인하",
-    "hitKeyword": "석유 최고가 60원 인하",
-    "hitAt": "2026-12-11T20:30:00+09:00",
-    "leadMin": 23
-   },
-   {
-    "keyword": "석유 최고가 60원 인하",
-    "hitKeyword": "석유 최고가 60원 인하",
-    "hitAt": "2026-12-11T20:30:00+09:00",
-    "leadMin": 3
-   },
-   {
-    "keyword": "삼성 박시후 지명",
-    "hitKeyword": "삼성 박시후 지명",
-    "hitAt": "2026-12-11T20:00:00+09:00",
-    "leadMin": 73
    }
   ]
  }
