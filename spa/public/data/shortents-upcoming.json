@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T21:11:05.266Z",
+ "builtAt": "2026-12-11T21:21:10.301Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 28,
  "candidates": [
   {
-   "keyword": "바타",
+   "keyword": "지예은 바타 결혼",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 6,
-   "recent20": 4,
-   "press": 6,
+   "articles90": 9,
+   "recent20": 3,
+   "press": 8,
    "firstArticleAt": "2026-12-11T20:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "건물주 기안84 돈도 많은데‥지예은 청첩장 받고 현타 “내게 결혼은 별...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-11T21:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196470"
+    },
+    {
+     "title": "바타와 결혼 지예은, 악의 없이 ‘나혼산’ 멤버들 광역 저격 “순간 다...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-11T21:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196468"
+    },
+    {
      "title": "지예은·바타, 오늘 결혼…\"알콩달콩 잘 살겠다\"",
      "press": "newsis.com",
      "publishedAt": "2026-12-11T21:07:00.000Z",
      "link": "https://m.entertain.naver.com/article/003/0014379220"
+    }
+   ]
+  },
+  {
+   "keyword": "국제유가",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T20:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중동 긴장 완화에 수요 둔화 우려까지…국제유가 6%↓",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-11T21:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211188?sid=104"
     },
     {
-     "title": "유재석 사회·김종국 축가…지예은♥바타, 오늘(12일) 부부 된다 \"신행은...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-11T21:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000643559"
+     "title": "[美증시 특징주] 국제유가 급락에 항공주 폭등…연료비 부담 완화 기대...",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-11T21:10:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1144341"
     },
     {
-     "title": "지예은♥바타, '94년생' 동갑내기 오늘(12일) 부부 탄생…사회 유재석·...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T21:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089243"
+     "title": "네타냐후 퇴진에 국제유가 6% 안팎 급락…8월 초 이후 최저",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T20:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016495020?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "류현진",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 7,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T20:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이서진, 배현진♥류현진 소개팅 제안 거절 “아담한 여자 좋아”(비서진...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-11T21:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196475"
+    },
+    {
+     "title": "올해만 5억 기부 류현진♥배지현, 부부싸움은 현실판 “핸드폰 까요?”...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-11T21:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196476"
+    },
+    {
+     "title": "류현진, 미모의 ♥배지현과 결혼 비결 “야구 잘해서”(비서진)",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-11T21:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196474"
     }
    ]
   },
@@ -48,7 +112,7 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-11T20:02:00.000Z",
    "exclusive": false,
@@ -75,49 +139,23 @@
    ]
   },
   {
-   "keyword": "류현진",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T20:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'비서진' 배지현 \"남편 류현진, 부부싸움 후 역대급 투구…얄밉더라\" [텔...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-11T21:02:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110335775487"
-    },
-    {
-     "title": "류현진♥배지현 \"롱디 연애, 애틋해서 못 헤어졌다\" (비서진) [TV온에어...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-11T21:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056144"
-    },
-    {
-     "title": "류현진 \"박찬호 보며 배웠다\"…재단 설립하게 된 이유 [RE:TV]",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T20:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009341169"
-    }
-   ]
-  },
-  {
    "keyword": "우크라 차량 폭발 4명 사망",
    "sources": [
     "nate"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-11T19:42:00.000Z",
+   "firstArticleAt": "2026-12-11T20:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "러시아, 우크라 버스 공격…20명 사망",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-11T21:16:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612120006"
+    },
     {
      "title": "트럼프 '휴전 동의' 발표한 날…키이우 도심서 장성 노린 차량 폭탄",
      "press": "edaily.co.kr",
@@ -129,19 +167,13 @@
      "press": "kbmaeil.com",
      "publishedAt": "2026-12-11T20:36:00.000Z",
      "link": "https://www.kbmaeil.com/article/20261212500014"
-    },
-    {
-     "title": "러, 우크라 버스 타격해 25명 사망...젤렌스키 \"야만적\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T19:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445705?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1326,
+  "flagged": 1328,
   "matched": 595,
   "avgLeadMin": 508,
   "recent": [
