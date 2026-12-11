@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T16:09:11.153Z",
+ "builtAt": "2026-12-11T16:19:14.872Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -18,10 +18,16 @@
    "articles90": 12,
    "recent20": 2,
    "press": 8,
-   "firstArticleAt": "2026-12-11T14:48:00.000Z",
+   "firstArticleAt": "2026-12-11T15:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전현무, '트민남' 포기 선언...\"힘들어서 못 따라가겠다\" (나 혼자 산다...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-11T16:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089218"
+    },
     {
      "title": "김민 크리스마스 준비→구성환 고흥 먹방 투어, 다음주 '나 혼자 산다' ...",
      "press": "enter.etoday.co.kr",
@@ -33,44 +39,6 @@
      "press": "osen.co.kr",
      "publishedAt": "2026-12-11T15:55:00.000Z",
      "link": "https://m.entertain.naver.com/article/109/0005652460"
-    },
-    {
-     "title": "기안84 \"진, 노래방에서 콘서트처럼 해서 놀라\" (나 혼자 산다)",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T15:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089215"
-    }
-   ]
-  },
-  {
-   "keyword": "류현진",
-   "sources": [
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T14:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이서진, 류현진 아내 사랑에 “난 나한테 모든 걸 해주는 여자를 좋아하...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-11T16:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000498026"
-    },
-    {
-     "title": "‘비서진’ 배지현 “류현진, 싸워도 쿨해” [TV나우]",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-11T15:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056142"
-    },
-    {
-     "title": "배지현, ♥류현진과 부부싸움 후 방문까지 '쾅'..\"진짜 열 받아\" [비서진...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-11T15:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003494883"
     }
    ]
   },
@@ -108,6 +76,38 @@
    ]
   },
   {
+   "keyword": "류현진",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T15:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이서진, 류현진 아내 사랑에 “난 나한테 모든 걸 해주는 여자를 좋아하...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-11T16:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498026"
+    },
+    {
+     "title": "‘비서진’ 배지현 “류현진, 싸워도 쿨해” [TV나우]",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-11T15:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000056142"
+    },
+    {
+     "title": "배지현, ♥류현진과 부부싸움 후 방문까지 '쾅'..\"진짜 열 받아\" [비서진...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-11T15:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003494883"
+    }
+   ]
+  },
+  {
    "keyword": "지예은 팬티 논란",
    "sources": [
     "nate"
@@ -136,38 +136,6 @@
      "press": "sportschosun.com",
      "publishedAt": "2026-12-11T15:30:00.000Z",
      "link": "https://m.entertain.naver.com/article/076/0004474513"
-    }
-   ]
-  },
-  {
-   "keyword": "키이우 차량 폭발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T14:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "키이우에서 차량 폭발해 ‘우크라 영웅’ 훈장 받은 장성 등 4명 숨져",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-11T15:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311944?sid=104"
-    },
-    {
-     "title": "‘우크라 영웅’ 원스타, 도심 차량폭발로 사망…“러시아 공작 추정”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-11T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890757?sid=104"
-    },
-    {
-     "title": "'우크라 영웅' 훈장 받은 장성, 키이우 한복판 차량 폭발로 사망(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T14:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016494983?sid=104"
     }
    ]
   }
