@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T10:16:57.066Z",
+ "builtAt": "2026-12-11T10:27:00.471Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,90 +8,20 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 21,
  "candidates": [
   {
-   "keyword": "전국법관대표회의 임시회의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 42,
-   "recent20": 3,
-   "press": 36,
-   "firstArticleAt": "2026-12-11T09:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전국법관대표 임시회의 21일 소집…목적은 '조희대 탄핵 유감 표명'",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-11T10:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982298?sid=102"
-    },
-    {
-     "title": "법관대표회의, 21일 임시회의…조희대 탄핵소추 의견 표명",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-11T10:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561039?sid=102"
-    },
-    {
-     "title": "전국법관대표회의, 추가 임시회의 결정…'조희대 탄핵' 유감 표명 검토",
-     "press": "newsverse.kr",
-     "publishedAt": "2026-12-11T09:58:00.000Z",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12224"
-    }
-   ]
-  },
-  {
-   "keyword": "21일 조희대 탄핵 논의",
+   "keyword": "석유 최고가격 인하",
    "sources": [
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 2,
-   "press": 23,
-   "firstArticleAt": "2026-12-11T09:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 탄핵에 전국 판사 대표들 21일 다시 모인다",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-11T10:02:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733418"
-    },
-    {
-     "title": "전국법관대표회의, 추가 임시회의 결정…'조희대 탄핵' 유감 표명 검토",
-     "press": "newsverse.kr",
-     "publishedAt": "2026-12-11T09:58:00.000Z",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12224"
-    },
-    {
-     "title": "전국법관대표 임시회의 21일 소집…'조희대 탄핵' 의견표명 논의",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-11T09:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219493?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "석유 최고가 60원 인하",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 18,
+   "articles90": 47,
+   "recent20": 0,
+   "press": 44,
    "firstArticleAt": "2026-12-11T09:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "석유가격 최고제 6개월만에 60원 내려…2주후 또 조정",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-11T10:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525185?sid=101"
-    },
     {
      "title": "석유 최고가 리터당 60원 인하…내년까지 연장할 듯",
      "press": "sedaily.com",
@@ -103,6 +33,76 @@
      "press": "busan.com",
      "publishedAt": "2026-12-11T09:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/082/0001411472?sid=101"
+    },
+    {
+     "title": "석유 최고가격 리터당 60원 인하…휘발유 1724원·경유 1713원",
+     "press": "korea.kr",
+     "publishedAt": "2026-12-11T09:45:00.000Z",
+     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977826&call_from=naver_news"
+    }
+   ]
+  },
+  {
+   "keyword": "21일 조희대 탄핵 유감",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 44,
+   "recent20": 2,
+   "press": 41,
+   "firstArticleAt": "2026-12-11T09:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국법관대표, ‘조희대 대법원장 탄핵’ 안건 임시회의 21일 소집…유...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-11T10:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836542?sid=102"
+    },
+    {
+     "title": "전국법관대표 임시회의 21일 소집…목적은 '조희대 탄핵 유감 표명'",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-11T10:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982298?sid=102"
+    },
+    {
+     "title": "법관대표회의, 21일 임시회의…조희대 탄핵소추 의견 표명",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-11T10:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561039?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "전국법관대표회의 임시회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 43,
+   "recent20": 2,
+   "press": 37,
+   "firstArticleAt": "2026-12-11T09:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국법관대표, ‘조희대 대법원장 탄핵’ 안건 임시회의 21일 소집…유...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-11T10:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836542?sid=102"
+    },
+    {
+     "title": "전국법관대표 임시회의 21일 소집…목적은 '조희대 탄핵 유감 표명'",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-11T10:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982298?sid=102"
+    },
+    {
+     "title": "법관대표회의, 21일 임시회의…조희대 탄핵소추 의견 표명",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-11T10:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561039?sid=102"
     }
    ]
   },
@@ -111,62 +111,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-11T08:53:00.000Z",
+   "articles90": 18,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-11T09:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호, 골수기증도 '거짓'…\"재난문자 믿어도 되냔 말까지\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-11T10:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525190?sid=100"
+    },
+    {
+     "title": "이재명 지지율 35% 취임 후 최저…한준호·조희대 겹악재",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-11T10:20:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124031"
+    },
     {
      "title": "“형님, 한준호입니다” 동료 의원들에게 보낸 메시지",
      "press": "munhwa.com",
      "publishedAt": "2026-12-11T10:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002839479?sid=100"
-    },
-    {
-     "title": "민주당, 한준호 청문회 후에도 엄호 기조…“의혹 소상히 설명”",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-11T09:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136248?sid=100"
-    },
-    {
-     "title": "\"형님, 한준호입니다. 심려끼쳐 송구\" 민주당 의원들에 사과 문자",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-11T09:48:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733417"
     }
    ]
   },
   {
-   "keyword": "이상민 상고심 생중계",
+   "keyword": "천대엽 대법원장 권한대행",
    "sources": [
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-11T08:48:00.000Z",
+   "articles90": 25,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-11T09:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이상민 전 행안장관 내란 상고심 14일 생중계된다",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-11T10:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488525?sid=102"
+     "title": "천대엽 권한대행, 긴급 대법관회의 소집… \"참담한 심정 금할 수 없어\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-11T10:24:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456835"
     },
     {
-     "title": "대법, 14일 이상민 전 장관 내란 사건 상고심 선고 '생중계'",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-11T09:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541597?sid=102"
+     "title": "대법원장 권한대행 체제…'대법관 공석' 사태 장기화 우려[여의뷰]",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-11T10:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001083405?sid=102"
     },
     {
-     "title": "대법, 14일 이상민 전 장관 ‘내란 혐의’ 상고심 생중계",
+     "title": "천대엽 권한대행 “참담…재판 공백 최소화”",
      "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-11T09:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311671?sid=102"
+     "publishedAt": "2026-12-11T10:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311681?sid=100"
     }
    ]
   },
@@ -175,13 +175,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 12,
    "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-11T08:50:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-11T08:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "두산, '오너가 5세' 박상수·박상우 나란히 상무 승진",
+     "press": "s-journal.co.kr",
+     "publishedAt": "2026-12-11T10:24:00.000Z",
+     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46273"
+    },
     {
      "title": "두산그룹 오너가 5세 박상수·박상우, 나란히 상무 승진",
      "press": "newsinside.kr",
@@ -193,12 +199,70 @@
      "press": "ntoday.co.kr",
      "publishedAt": "2026-12-11T10:06:00.000Z",
      "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131624"
+    }
+   ]
+  },
+  {
+   "keyword": "김형연",
+   "sources": [
+    "google"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-11T09:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "판사 출신 김형연 vs 검사 출신 한동훈, 조희대 탄핵 두고 격돌",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-11T10:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836541?sid=100"
     },
     {
-     "title": "두산그룹, 박상수·박상우 '오너가 5세' 나란히 상무 승진…신규 임원 ...",
-     "press": "nbntv.co.kr",
-     "publishedAt": "2026-12-11T09:56:00.000Z",
-     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028849"
+     "title": "김형연 “李대통령 무죄 선고했으면 탄핵 안 했을 것” 한동훈 “본질이...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-11T10:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839481?sid=100"
+    },
+    {
+     "title": "김형연 \"조희대, 사법 쿠데타\"…한동훈 \"본질은 판결 보복\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T09:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935441?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이상민 대법 생중계",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-11T08:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대법, 14일 이상민 전 장관 내란 사건 상고심 선고 '생중계'",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-11T09:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541597?sid=102"
+    },
+    {
+     "title": "대법, 14일 이상민 전 장관 ‘내란 혐의’ 상고심 생중계",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-11T09:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311671?sid=102"
+    },
+    {
+     "title": "'내란 가담' 이상민 대법 선고 생중계…구속 만료 나흘 전",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-11T09:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561030?sid=102"
     }
    ]
   },
@@ -207,10 +271,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 12,
+   "articles90": 9,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-11T08:50:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-11T09:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,99 +299,34 @@
    ]
   },
   {
-   "keyword": "김형연",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-11T08:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김형연 \"조희대, 사법 쿠데타\"…한동훈 \"본질은 판결 보복\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T09:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935441?sid=100"
-    },
-    {
-     "title": "김형연 \"민주, 李 무죄였다면 曺탄핵 안 했을 것\"…한동훈 \"상식적 얘기...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-11T09:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424194?sid=100"
-    },
-    {
-     "title": "한동훈·김형연, 조희대 탄핵 정면충돌…“판결 보복” vs “절차 위법”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-11T09:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182429?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "충남아산 변성환 감독 선임",
+   "keyword": "조원태 한진칼 최대주주 복귀",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T08:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오피셜]1년 만에 K리그로 복귀! 'K리그2 준우승 경력' 변성환 감독, 충...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-11T09:35:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/076/0004474449"
-    },
-    {
-     "title": "변성환 감독, 1년 만에 현장 복귀...K리그2 충남아산 지휘봉 잡는다",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-11T09:28:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/081/0003708294"
-    },
-    {
-     "title": "‘유소년 육성+K2 준우승 경력’ 변성환, 충남아산 6대 감독 부임 “고...",
-     "press": "news.monsterzym.com",
-     "publishedAt": "2026-12-11T09:20:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/409/0000023125"
-    }
-   ]
-  },
-  {
-   "keyword": "제임스 네일",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T08:47:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-11T09:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "네일·올러·카스트로, 내년에도 호랑이 유니폼… KIA, 외인 전원 재계약",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-11T10:10:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/396/0000763501"
+     "title": "조원태 한진그룹 회장, 한진칼 최대주주 복귀",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-11T10:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003496146?sid=103"
     },
     {
-     "title": "2억원 포기한다고? 네일의 KIA 사랑 '찐'이었다…\"이번 결정 쉽게 해준 ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T09:48:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/311/0002089102"
+     "title": "조원태 vs 호반, 칼 최대주주 지위두고 ‘엎치락 뒤치락’",
+     "press": "segye.com",
+     "publishedAt": "2026-12-11T09:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182430?sid=101"
     },
     {
-     "title": "'동료 위해 연봉 20만달러 깎았다' KIA 네일, 통 큰 양보로 올러·카스트...",
-     "press": "maniareport.com",
-     "publishedAt": "2026-12-11T09:40:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/425/0000216037"
+     "title": "조원태, 한 달 만에 '한진칼 최대주주' 탈환…호반과 0.36%p 차",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-11T09:34:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103086"
     }
    ]
   },
@@ -364,14 +363,79 @@
    ]
   },
   {
+   "keyword": "충남아산 변성환 감독 복귀",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T09:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오피셜]1년 만에 K리그로 복귀! 'K리그2 준우승 경력' 변성환 감독, 충...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-11T09:35:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/076/0004474449"
+    },
+    {
+     "title": "변성환 감독, 1년 만에 현장 복귀...K리그2 충남아산 지휘봉 잡는다",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-11T09:28:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/081/0003708294"
+    },
+    {
+     "title": "변성환 감독, 충남아산 지휘봉 잡는다…1년 만에 현장 복귀",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-11T09:02:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/055/0001409918"
+    }
+   ]
+  },
+  {
+   "keyword": "제임스 네일",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T09:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "네일·올러·카스트로, 내년에도 호랑이 유니폼… KIA, 외인 전원 재계약",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-11T10:10:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/396/0000763501"
+    },
+    {
+     "title": "2억원 포기한다고? 네일의 KIA 사랑 '찐'이었다…\"이번 결정 쉽게 해준 ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-11T09:48:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/311/0002089102"
+    },
+    {
+     "title": "'동료 위해 연봉 20만달러 깎았다' KIA 네일, 통 큰 양보로 올러·카스트...",
+     "press": "maniareport.com",
+     "publishedAt": "2026-12-11T09:40:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/425/0000216037"
+    }
+   ]
+  },
+  {
    "keyword": "이스라엘 정권교체 아이젠코트 취임",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T08:50:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-11T09:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -399,8 +463,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1312,
-  "matched": 601,
-  "avgLeadMin": 527,
+  "matched": 600,
+  "avgLeadMin": 528,
   "recent": [
    {
     "keyword": "최태원 회장 대담",
