@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T15:49:03.137Z",
+ "builtAt": "2026-12-11T15:59:06.798Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,10 +16,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T14:23:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T14:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -44,34 +44,98 @@
    ]
   },
   {
-   "keyword": "기안84 러닝 권태기",
+   "keyword": "바타",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T14:25:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-11T14:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"내가 왜 뛰지?\" 기안84, '러닝 권태기' 왔다 ('나혼산')",
+     "title": "'바타♥' 지예은, 기안84 '팬티 논란'에 경악 \"오빠가 기괴해\"",
      "press": "osen.co.kr",
-     "publishedAt": "2026-12-11T14:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652444"
+     "publishedAt": "2026-12-11T15:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652454"
     },
     {
-     "title": "러닝 열풍 전파자 기안84 \"러닝 질렸다\" 고백 → 반려묘 공개 ('나 혼자...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-11T14:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000498019"
+     "title": "기안84, 지예은♥바타 청첩장에 씁쓸..\"나도 갈 수 있을까\" [별별TV][나혼...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-11T15:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003494882"
     },
     {
-     "title": "기안84, 러닝84 맞아? '런태기' 고백 \"질려..내가 왜 뛰나 현타와\"",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-11T14:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004474506"
+     "title": "지예은♥바타, 오늘 유재석 사회로 결혼…동갑내기 부부 탄생 [MD투데이...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-11T15:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004132678"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 대법원장 탄핵 논란",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T15:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헌재, 탄핵심판 맡을 주심 배당… 14일 첫 재판관 전원 회의",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-11T15:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014953?sid=102"
+    },
+    {
+     "title": "尹탄핵엔 응원봉, 曺탄핵엔 대자보…달라진 청년 민심, 왜?",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-11T15:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144207?sid=100"
+    },
+    {
+     "title": "[주간政談<상>] 한준호 거짓말 논란…\"어떤 기사 나올지 감도 안 왔다\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-11T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561044?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "박상수 박상우 상무 승진",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T15:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "두산그룹, 오너 5세 나란히 임원 승진…반도체·신사업 맡는다",
+     "press": "greened.kr",
+     "publishedAt": "2026-12-11T15:51:00.000Z",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=357269"
+    },
+    {
+     "title": "두산家 5세 경영 본격화… 박상수·박상우 상무 승진",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-11T15:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014935?sid=101"
+    },
+    {
+     "title": "두산 오너 5세 박상수·박상우 나란히 상무 승진…반도체·미래사업 담...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-11T15:44:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779826"
     }
    ]
   },
@@ -80,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T14:23:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-11T14:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,43 +172,43 @@
    ]
   },
   {
-   "keyword": "조희대 대법원장 탄핵 논란",
+   "keyword": "러시아 우크라이나 공습",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-11T15:00:00.000Z",
+   "firstArticleAt": "2026-12-11T14:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "尹탄핵엔 응원봉, 曺탄핵엔 대자보…달라진 청년 민심, 왜?",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-11T15:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144207?sid=100"
+     "title": "러, 우크라 자포리자 버스 공습···20명 사망",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-11T15:58:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779837"
     },
     {
-     "title": "[주간政談<상>] 한준호 거짓말 논란…\"어떤 기사 나올지 감도 안 왔다\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-11T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561044?sid=100"
-    },
-    {
-     "title": "李 지지율 ‘취임 후 최저’ 35%… 曺 탄핵·한준호 겹악재",
+     "title": "‘우크라 영웅’ 원스타, 도심 차량폭발로 사망…“러시아 공작 추정”",
      "press": "kmib.co.kr",
-     "publishedAt": "2026-12-11T15:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890755?sid=100"
+     "publishedAt": "2026-12-11T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001890757?sid=104"
+    },
+    {
+     "title": "러시아 미사일 공습에 우크라이나 민간 피해…하루 만에 25명 부상",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-11T14:36:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631179"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1322,
-  "matched": 596,
-  "avgLeadMin": 513,
+  "flagged": 1321,
+  "matched": 594,
+  "avgLeadMin": 508,
   "recent": [
    {
     "keyword": "이스라엘 정권교체 아이젠코트 취임",
