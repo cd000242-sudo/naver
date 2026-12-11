@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T13:08:02.403Z",
+ "builtAt": "2026-12-11T13:18:05.845Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
+  {
+   "keyword": "KB 6연승",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 26,
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2026-12-11T11:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "선두 현대캐피탈, 꼴찌 KB손보 꺾고 3연승…흥국생명은 2위 도로공사에...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-11T13:14:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/081/0003708314"
+    },
+    {
+     "title": "[WKBL] KB스타즈, 삼성생명 꺾고 6연승 '공동 2위'…박지수, 21P-14R '162호...",
+     "press": "swtvnews.com",
+     "publishedAt": "2026-12-11T13:04:00.000Z",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065617283226983"
+    },
+    {
+     "title": "‘1승5패→6연승→공동 2위’…KB, 박지수 앞세워 삼성생명에 12점차 완...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-11T13:04:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/144/0001154578"
+    }
+   ]
+  },
   {
    "keyword": "중국산 부품 세탁",
    "sources": [
     "nate"
    ],
-   "articles90": 18,
+   "articles90": 16,
    "recent20": 1,
-   "press": 18,
-   "firstArticleAt": "2026-12-11T11:44:00.000Z",
+   "press": 16,
+   "firstArticleAt": "2026-12-11T11:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,14 +75,14 @@
    ]
   },
   {
-   "keyword": "SK 단독 3위",
+   "keyword": "SK, KCC 꺾고 단독 3위!",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 13,
+   "articles90": 6,
    "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-11T11:54:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-11T11:59:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -67,106 +99,10 @@
      "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436607"
     },
     {
-     "title": "프로농구 SK, KCC에 87-81 신승…단독 3위 도약",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T12:32:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/003/0014379116"
-    }
-   ]
-  },
-  {
-   "keyword": "김요한 오연희 상견례",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T11:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김요한♥오연희, 父와 낚시터 상견례→실물에 감탄 \"예뻐해주셔서 좋아...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-11T13:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411505"
-    },
-    {
-     "title": "김요한, ♥오연희와 부모님 상견례 장소는 낚시터…번쩍 안고 배 태웠다...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T12:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089185"
-    },
-    {
-     "title": "'공개연애' 김요한♥오연희와 '결혼' 급물살? 드디어 상견례...父만났다...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-11T12:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652422"
-    }
-   ]
-  },
-  {
-   "keyword": "이용수 할머니",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T12:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이용수 할머니, 백수연서 \"이제는 일본과 친하게 지내야 합니다\"",
-     "press": "kyongbuk.co.kr",
-     "publishedAt": "2026-12-11T12:48:00.000Z",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4093956"
-    },
-    {
-     "title": "남은 생존자 5명뿐…99세 '백수연' 이용수 할머니 \"소녀상 지켜주길\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-11T12:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656918?sid=102"
-    },
-    {
-     "title": "이용수 할머니, 대구 백수연서 “한·일 청년 교류로 위안부 문제 풀어...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-11T12:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014872?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호, 의원들에 사과",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T11:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"사과·비전 충분\" 민주당 방어에도…한준호 사퇴 요구 확산",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-11T12:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396010?sid=100"
-    },
-    {
-     "title": "한준호, 당 의원들에 사과 문자...범여권마저 \"사퇴\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T12:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445654?sid=100"
-    },
-    {
-     "title": "진보 성향 시민단체도 \"한준호 사퇴하라\"…여론 악화에 커지는 낙마론",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-11T12:40:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612112130476a35"
+     "title": "부상 복귀 안영준·톨렌티노 활약… SK, KCC 꺾고 단독 3위",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-11T12:29:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/025/0003571964"
     }
    ]
   },
@@ -209,7 +145,7 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-11T12:08:00.000Z",
    "exclusive": false,
@@ -236,13 +172,46 @@
    ]
   },
   {
+   "keyword": "이용수 할머니 99세 축하",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T12:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "남은 생존자 5명뿐…99세 '백수연' 이용수 할머니 \"소녀상 지켜주길\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-11T12:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656918?sid=102"
+    },
+    {
+     "title": "이용수 할머니 ’99세 생일잔치‘... “청년들은 日과 친하게 지내야”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-11T12:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014872?sid=102"
+    },
+    {
+     "title": "백수 맞은 이용수 할머니…“역사교육 통해 위안부 문제 풀어야”",
+     "press": "yeongnam.com",
+     "publishedAt": "2026-12-11T12:20:00.000Z",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261211026406222"
+    }
+   ]
+  },
+  {
    "keyword": "주진모 민혜연 아들 임신",
    "sources": [
     "signal.bz",
     "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-11T12:07:00.000Z",
    "exclusive": false,
@@ -269,14 +238,78 @@
    ]
   },
   {
-   "keyword": "러시아 우크라이나 공습",
+   "keyword": "한준호, 의원들에 사과",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-11T11:44:00.000Z",
+   "firstArticleAt": "2026-12-11T12:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"사과·비전 충분\" 민주당 방어에도…한준호 사퇴 요구 확산",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-11T12:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396010?sid=100"
+    },
+    {
+     "title": "한준호, 당 의원들에 사과 문자...범여권마저 \"사퇴\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T12:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445654?sid=100"
+    },
+    {
+     "title": "진보 성향 시민단체도 \"한준호 사퇴하라\"…여론 악화에 커지는 낙마론",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-11T12:40:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612112130476a35"
+    }
+   ]
+  },
+  {
+   "keyword": "기아샵 개인정보 유출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T12:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "기아샵 해킹에 고객 90만 명 정보 노출…차량번호·계약정보까지 털렸다...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-11T13:12:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851311"
+    },
+    {
+     "title": "NHN클라우드 해킹 도미노…기아샵 고객 90만명 개인정보·차량정보 유출",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-11T12:20:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L261211211319941e"
+    },
+    {
+     "title": "NHN클라우드 해킹 불똥 ‘기아샵’으로…고객 90만명 회원 정보 털려",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-11T12:12:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612112110147171923c501012_1"
+    }
+   ]
+  },
+  {
+   "keyword": "러시아 우크라이나 공습",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T11:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -303,7 +336,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1319,
+  "flagged": 1321,
   "matched": 601,
   "avgLeadMin": 519,
   "recent": [
