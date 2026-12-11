@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T06:10:55.319Z",
+ "builtAt": "2026-12-11T06:21:16.924Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,55 @@
  "measured": 26,
  "candidates": [
   {
+   "keyword": "강유정 후보자 청문회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 52,
+   "recent20": 15,
+   "press": 36,
+   "firstArticleAt": "2026-12-11T04:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강유정 \"교통법규 위반 송구\"…세금 체납엔 \"납부했지만 불찰\"",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-11T06:20:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888959"
+    },
+    {
+     "title": "김재원 \"강유정, 국가 전략 비전 아쉽다\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-11T06:20:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779427"
+    },
+    {
+     "title": "강유정 \"스쿨존 위반 송구\"…野 \"준법의식 마비\"",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-11T06:20:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198505"
+    }
+   ]
+  },
+  {
    "keyword": "이재명 대통령 자력방위",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 5,
-   "press": 32,
-   "firstArticleAt": "2026-12-11T04:43:00.000Z",
+   "articles90": 30,
+   "recent20": 2,
+   "press": 29,
+   "firstArticleAt": "2026-12-11T04:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령 \"외국 군대 안 도와주면 어쩌나…걱정 안 해도 돼\"",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-11T06:18:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=888958"
+    },
     {
      "title": "李대통령 \"미국 전략자산 한반도 전개 없어도 걱정할 필요 없다\"",
      "press": "ikbc.co.kr",
@@ -33,44 +71,6 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-11T06:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001409850?sid=100"
-    },
-    {
-     "title": "李대통령 \"외국 군대 안 도와줘도 걱정 말라… 韓 자력방위 충분\"",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-11T05:56:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570596"
-    }
-   ]
-  },
-  {
-   "keyword": "강유정 장관 후보자",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 43,
-   "recent20": 3,
-   "press": 31,
-   "firstArticleAt": "2026-12-11T04:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강유정 “교통법규 위반 송구”…위반 26건·전별금 도마",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-11T06:04:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261211500263"
-    },
-    {
-     "title": "강유정, 세금 체납에 “제 불찰”…보좌진 전별금 논란엔 “퇴직수당 적...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-11T05:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424058?sid=103"
-    },
-    {
-     "title": "강유정, '김어준 방송' 후원금 1억 논란에 \"떳떳한 십시일반\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-11T05:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656806?sid=100"
     }
    ]
   },
@@ -79,30 +79,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-11T04:50:00.000Z",
+   "articles90": 24,
+   "recent20": 5,
+   "press": 24,
+   "firstArticleAt": "2026-12-11T04:52:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "배우 김수현, DMZ 지뢰 폭발 부상 장병에 3억원 기부",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-11T05:56:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092433"
+     "title": "김수현, 지뢰 폭발 발목 절단 장병들에 3억 기부 \"소속사 모르게 개인적...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-11T06:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652292"
     },
     {
-     "title": "[공식]김수현, 소속사 몰래 기부..지뢰사고 軍장병 위해 3억 '쾌척'",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-11T05:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003494769"
+     "title": "배우 김수현, 'DMZ 지뢰' 부상 장병들에 3억원 기부",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T06:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445483?sid=102"
     },
     {
-     "title": "'수색대 출신' 김수현, DMZ 지뢰 부상 장병에 3억 기부",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-11T05:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219400?sid=103"
+     "title": "[공식] 김수현, 소속사도 몰랐다…조용히 3억 기부, 지뢰 폭발로 다친 장...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-11T06:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089037"
+    }
+   ]
+  },
+  {
+   "keyword": "헌재, 조희대 탄핵 심판 논의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 24,
+   "recent20": 19,
+   "press": 22,
+   "firstArticleAt": "2026-12-11T05:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "曺대법원장 탄핵 헌재로…與 ‘신속 심판’ 촉구·野 ‘국회 보이콧’",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-11T06:20:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612111514052540965"
+    },
+    {
+     "title": "\"조희대 탄핵 명분 부족…국민의힘도 헌재 압박 중단해야\"[박영환의 시...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-11T06:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123402?sid=100"
+    },
+    {
+     "title": "[속보] 헌재, 조희대 탄핵심판 주심 재판관 배당...14일 재판관회의 소...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-11T06:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002395989?sid=100"
     }
    ]
   },
@@ -111,10 +143,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 22,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-11T04:46:00.000Z",
+   "articles90": 20,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-11T04:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,34 +171,66 @@
    ]
   },
   {
-   "keyword": "조희대 대법원장 탄핵신속 기각해야",
+   "keyword": "인권",
    "sources": [
-    "signal.bz"
+    "google"
    ],
    "articles90": 13,
-   "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-11T04:42:00.000Z",
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-12-11T04:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 탄핵 후폭풍…야권, 외신·여론조사 등 여론전 확대",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-11T05:50:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323868&inflow=N"
+     "title": "사랑의연탄나눔운동, 대구변호사회 '애산 이인 인권상'",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-11T06:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014378584?sid=102"
     },
     {
-     "title": "[속보] 대법원장 탄핵안 가결.. 野 \"보복 탄핵\" vs 與 \"책임 물은 것\"",
-     "press": "jmbc.co.kr",
-     "publishedAt": "2026-12-11T05:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/659/0000049497?sid=100"
+     "title": "조폐공사, 제4회 '위험성평가 경진대회' 개최·'세계 인권의 날' 맞아 인...",
+     "press": "wsobi.com",
+     "publishedAt": "2026-12-11T06:12:00.000Z",
+     "link": "https://www.wsobi.com/news/articleView.html?idxno=400418"
     },
     {
-     "title": "오세훈 \"당명에 '민주' 쓴들 본질은 독재\"…대법원장 탄핵 맹비판",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-11T05:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424041?sid=102"
+     "title": "TS·도로공사·한전기술, '공공기관 인권경영협의체' 출범",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-11T06:12:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503491"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 즉각 철회해야",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-11T04:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국민의힘·조국혁신당, 한목소리로 \"한준호 사퇴해야\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-11T06:20:00.000Z",
+     "link": "https://www.ajunews.com/view/20261211144828048"
+    },
+    {
+     "title": "국힘 제주도당 \"한준호 명예 제주도민증 수여 즉각 철회해야\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T06:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009340557?sid=102"
+    },
+    {
+     "title": "국민의힘 정점식 “한준호와 부적절한 문자 주고받은 청와대 관계자, 경...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-11T05:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488469?sid=100"
     }
    ]
   },
@@ -175,126 +239,62 @@
    "sources": [
     "daum"
    ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2026-12-11T04:44:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-11T04:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "왕즈이 공격 받아내는 안세영",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T06:11:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016494296"
+    },
+    {
+     "title": "조별리그 마지막 경기 나선 안세영",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T06:11:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016494299"
+    },
     {
      "title": "[속보] 안세영, 천적 왕즈이에 1게임 11-21 패…B조 최종전서 탈락 위기",
      "press": "gukjenews.com",
      "publishedAt": "2026-12-11T06:00:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779419"
-    },
-    {
-     "title": "[속보] 세계 랭킹 1위 안세영이 무너졌다! 中 1인자 왕즈이에 압도적으...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-11T05:55:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/477/0000643498"
-    },
-    {
-     "title": "[속보] '대충격' 안세영 크게 무너졌다! 조별리그 탈락할 수도…세계 1위...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-11T05:55:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/311/0002089015"
     }
    ]
   },
   {
-   "keyword": "광주대표도서관 1주기 추모",
+   "keyword": "롯데 외인 구성 완료",
    "sources": [
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T04:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"형 왜 죽었어\"…광주대표도서관 참사 1주기 추모식, 눈물 속 엄수",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-11T06:02:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092424"
-    },
-    {
-     "title": "\"1년 지났는데 책임지는 이 없어\"…'광주 대표도서관 붕괴 참사' 1주기 ...",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-11T05:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002470053?sid=102"
-    },
-    {
-     "title": "광주대표도서관 노동자 1주기 추모제",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-11T05:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014378360?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "배경훈 부총리, AI 페스티벌 참석",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
    "press": 6,
-   "firstArticleAt": "2026-12-11T04:41:00.000Z",
+   "firstArticleAt": "2026-12-11T05:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전국민 500만명 AI 도전…일상 속 활용 확산",
-     "press": "koit.co.kr",
+     "title": "[오피셜] '10승·규정이닝·리그 적응 완료' 원투펀치 다 잡았다… 롯데...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-11T06:01:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/076/0004474413"
+    },
+    {
+     "title": "롯데, 투수 로드리게스·비슬리와도 재계약… 2027시즌 외인 구성 완료",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-11T05:54:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/396/0000763482"
+    },
+    {
+     "title": "롯데, '10승' 로드리게스·비슬리와 재계약…외인 구성 완료",
+     "press": "newsis.com",
      "publishedAt": "2026-12-11T05:42:00.000Z",
-     "link": "https://www.koit.co.kr/news/articleView.html?idxno=210402"
-    },
-    {
-     "title": "'전국민 AI 페스티벌' 참석한 배경훈 부총리",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T05:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016494138?sid=105"
-    },
-    {
-     "title": "KT그룹희망나눔재단, '한국형 AI 콘텐츠'의 진수, 한 자리에 모았다",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-11T05:07:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503346"
-    }
-   ]
-  },
-  {
-   "keyword": "아이브 앙코르 콘서트",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T04:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아이브, KSPO DOME서 월드투어 피날레…앙코르 공연 개최",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-11T06:00:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306531"
-    },
-    {
-     "title": "아이브, 일본 양대 돔 매진시키고 다시 서울로…내년 1월 앙코르 콘서트",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-11T05:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788542"
-    },
-    {
-     "title": "아이브, 내년 1월 29~31일 앙코르 콘서트 개최",
-     "press": "beyondpost.co.kr",
-     "publishedAt": "2026-12-11T05:34:00.000Z",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=202612111431369815d3244b4fed_30"
+     "link": "https://m.sports.naver.com/kbaseball/article/003/0014378460"
     }
    ]
   },
@@ -336,7 +336,7 @@
     "nate"
    ],
    "articles90": 11,
-   "recent20": 3,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-11T04:56:00.000Z",
    "exclusive": false,
@@ -349,16 +349,16 @@
      "link": "https://www.newspim.com/news/view/20261211000779"
     },
     {
-     "title": "2027학년도 정시 대학입학정보 박람회 찾은 한성숙 총리",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-11T05:56:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261211000765"
-    },
-    {
      "title": "한성숙 총리, 청소년 대상 마약 예방 캠페인 참석",
      "press": "newspim.com",
      "publishedAt": "2026-12-11T05:56:00.000Z",
      "link": "https://www.newspim.com/news/view/20261211000764"
+    },
+    {
+     "title": "2027학년도 정시 대학입학정보 박람회 찾은 한성숙 총리",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-11T05:56:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261211000765"
     }
    ]
   },
@@ -369,7 +369,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-11T05:04:00.000Z",
    "exclusive": false,
@@ -392,6 +392,38 @@
      "press": "metroseoul.co.kr",
      "publishedAt": "2026-12-11T05:04:00.000Z",
      "link": "https://www.metroseoul.co.kr/article/20261211500147"
+    }
+   ]
+  },
+  {
+   "keyword": "배경훈 부총리 AI 페스티벌 참석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T05:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국민 500만명 AI 도전…일상 속 활용 확산",
+     "press": "koit.co.kr",
+     "publishedAt": "2026-12-11T05:42:00.000Z",
+     "link": "https://www.koit.co.kr/news/articleView.html?idxno=210402"
+    },
+    {
+     "title": "'전국민 AI 페스티벌' 참석한 배경훈 부총리",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T05:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016494138?sid=105"
+    },
+    {
+     "title": "KT그룹희망나눔재단, '한국형 AI 콘텐츠'의 진수, 한 자리에 모았다",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-11T05:07:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2503346"
     }
    ]
   },
@@ -430,7 +462,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1309,
+  "flagged": 1314,
   "matched": 613,
   "avgLeadMin": 528,
   "recent": [
