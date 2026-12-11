@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T20:30:47.711Z",
+ "builtAt": "2026-12-11T20:40:52.031Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 28,
  "candidates": [
+  {
+   "keyword": "중국산 부품 세탁",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-11T20:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[글로벌 인사이트] 美무역대표, 한국 자동차까지 정조준…\"中부품 원산...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-11T20:34:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9497"
+    },
+    {
+     "title": "美 무역대표, 한국차 겨냥 “중국산 부품 세탁”",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-11T20:16:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261212500003"
+    },
+    {
+     "title": "트럼프 행정부 \"한국이 중국산 부품 세탁...표적 관세 필요\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T20:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445710?sid=104"
+    }
+   ]
+  },
   {
    "keyword": "트럼프 푸틴 휴전 합의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T19:02:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-11T19:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,7 +75,7 @@
    ]
   },
   {
-   "keyword": "우크라 차량 폭발 사망",
+   "keyword": "키이우 차량 폭발 사망",
    "sources": [
     "signal.bz"
    ],
@@ -77,7 +109,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1323,
+  "flagged": 1324,
   "matched": 590,
   "avgLeadMin": 509,
   "recent": [
