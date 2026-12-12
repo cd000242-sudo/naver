@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T23:41:03.502Z",
+ "builtAt": "2026-12-12T23:51:07.393Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-12T22:20:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T23:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -48,7 +48,7 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-12T23:00:00.000Z",
    "exclusive": false,
@@ -75,17 +75,56 @@
    ]
   },
   {
+   "keyword": "김정은 식료설비종합공장 현지지도",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-12T22:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은, 식료설비종합공장 현지지도…지방발전 설비 국산화 강조",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T23:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341724?sid=100"
+    },
+    {
+     "title": "北 김정은, 식료설비공장 현지지도…\"국산화 비중 늘려야\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T23:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379846?sid=100"
+    },
+    {
+     "title": "中 다녀온 김정은, 연일 공장 찾더니 \"국산화 비중 늘려라\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-12T23:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657034?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "트럼프 젤렌스키 통화",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 2,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-12T22:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"러·우크라 성탄·새해 휴전 합의\"…양국, 휴전 날짜 놓고 이견",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-12T23:46:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010004911"
+    },
     {
      "title": "트럼프 ″푸틴 공세 중단 예상…젤렌스키도 휴전 동의″",
      "press": "fnnews.com",
@@ -97,12 +136,6 @@
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-12T23:22:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2660085"
-    },
-    {
-     "title": "트럼프, G20서 시진핑과 별도 만찬...백악관 \"합의 발표 없을 듯\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-12T22:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445997?sid=104"
     }
    ]
   },
@@ -111,13 +144,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-12T22:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "민주당 지지율 20%대 위기···‘조희대 탄핵’ ‘한준호 논란’ 겹악재",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-12-12T23:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000054012?sid=100"
+    },
     {
      "title": "\"한준호 임명 찬성 與의원 반도 안 될 것\"…민주당 내부서도 우려 목소...",
      "press": "news.tvchosun.com",
@@ -129,12 +168,39 @@
      "press": "munhwa.com",
      "publishedAt": "2026-12-12T22:58:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002839582?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T23:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "린, OST 퀸 컴백…'신의 구슬' 애틋한 로맨스 노래",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-12T23:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000525306"
     },
     {
-     "title": "野 \"'무능·국민불신' 한준호 지명 철회하라\"...與 \"국민여론 지켜보자...",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-12T22:30:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328104/?sc=Naver"
+     "title": "'신의 구슬' 안보현·이성민, 절벽으로 몸 던졌다…시청률 하락 4.0% [종...",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-12T23:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021669"
+    },
+    {
+     "title": "'신의 구슬' 호송대, 몽골군 추격 피해 절벽아래 전원 입수",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T23:18:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789363"
     }
    ]
   },
@@ -143,13 +209,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-12T22:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "지예은♥바타, 부부 티 팍팍 나네…나란히 브이 하며 행복한 미소 [★해...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-12T23:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089516"
+    },
     {
      "title": "지예은♥바타, 결혼식 현장 공개…달콤한 볼 뽀뽀",
      "press": "mk.co.kr",
@@ -161,45 +233,6 @@
      "press": "newsen.com",
      "publishedAt": "2026-12-12T23:21:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001196816"
-    },
-    {
-     "title": "아빠는 웃고 지예은은 울었다…♥바타, 눈물 닦던 버진로드서 댄스 배틀",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-12T23:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001150015"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 식료설비종합공장 현지지도",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T22:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "北 김정은, 식료설비공장 현지지도…\"국산화 비중 늘려야\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T23:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379846?sid=100"
-    },
-    {
-     "title": "김정은, 연이틀 경제행보…식료설비공장 찾아 \"국산화비중 늘려야\"(종합...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T23:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016495723?sid=100"
-    },
-    {
-     "title": "김정은, 연이틀 경제 행보…식료설비공장서 \"국산화비중 늘려야\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T22:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935689?sid=100"
     }
    ]
   },
@@ -208,13 +241,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-12T22:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "파타야서 한국인 여성 시신…도주했던 20대 체포",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T23:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935697?sid=104"
+    },
     {
      "title": "한국인 추정 여성 태국서 숨진 채 발견…20대 한국 남성 체포",
      "press": "sidae.com",
@@ -226,54 +265,47 @@
      "press": "insight.co.kr",
      "publishedAt": "2026-12-12T22:48:00.000Z",
      "link": "https://www.insight.co.kr/news/585929"
-    },
-    {
-     "title": "태국 콘도서 숨진 한국인 여성…2주 넘게 방치한 20대男 체포",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-12T22:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275996?sid=104"
     }
    ]
   },
   {
-   "keyword": "신의 구슬",
+   "keyword": "놀면 뭐하니",
    "sources": [
-    "signal.bz",
-    "nate"
+    "daum"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-12T23:10:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T23:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'신의 구슬' 호송대, 몽골군 추격 피해 절벽아래 전원 입수",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-12T23:18:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789363"
-    },
-    {
-     "title": "'신의 구슬' 호송대, 몽골군 피해 절벽 입수",
+     "title": "'놀면 뭐하니?' 서울가요제 시청률 7.0%…예능 1위",
      "press": "topstarnews.net",
-     "publishedAt": "2026-12-12T23:14:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299773"
+     "publishedAt": "2026-12-12T23:42:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299780"
     },
     {
-     "title": "린, OST 여왕 귀환…'신의 구슬' OST '하루였고 전부였다' 발매",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-12T23:14:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789360"
+     "title": "'놀면 뭐하니', 95 서울가요제 올해 최고 시청률",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-12T23:26:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612130015"
+    },
+    {
+     "title": "‘놀면 뭐하니?’, 김희선 MC ‘95 서울가요제’ 통했다… 올해 자체 최...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-12T23:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546567"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1315,
-  "matched": 579,
-  "avgLeadMin": 510,
+  "flagged": 1314,
+  "matched": 577,
+  "avgLeadMin": 512,
   "recent": [
    {
     "keyword": "이스라엘 가자지구 공격",
