@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T08:15:31.690Z",
+ "builtAt": "2026-12-12T08:25:35.887Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,59 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 시국선언",
+   "keyword": "광주 K리그1 잔류",
    "sources": [
     "daum"
    ],
-   "articles90": 34,
-   "recent20": 6,
-   "press": 27,
-   "firstArticleAt": "2026-12-12T06:46:00.000Z",
+   "articles90": 58,
+   "recent20": 21,
+   "press": 35,
+   "firstArticleAt": "2026-12-12T06:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "계엄 규탄 대학생들, 대법원장 탄핵 반대 나섰다",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-12T08:12:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890498"
+     "title": "\"선수들이 왜 우리가 피해를 봐야 하냐고 묻더라\" 극적 잔류에도 웃지 ...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-12T08:24:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/477/0000643630"
     },
     {
-     "title": "[속보] \"침묵말라\" 주목 끈 시국선언문 놓고 '술렁' 왜?",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-12T08:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275978?sid=102"
+     "title": "[B11 현장] \"이제 이 감독이 그림을 한 번 만들어봐!\"...'잔류 확정' 이정...",
+     "press": "besteleven.com",
+     "publishedAt": "2026-12-12T08:24:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/343/0000149749"
     },
     {
-     "title": "TK 학생들, 삼권분립 수호 등 목소리[초유의 대법원장 탄핵]",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-12T08:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618138?sid=102"
+     "title": "광주FC, 서울 이랜드에 역전승…K리그1 잔류",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T08:22:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/422/0000935643"
     }
    ]
   },
   {
    "keyword": "세르비아 폭발물 공장 폭발",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 13,
-   "recent20": 2,
+   "articles90": 12,
+   "recent20": 1,
    "press": 12,
-   "firstArticleAt": "2026-12-12T06:46:00.000Z",
+   "firstArticleAt": "2026-12-12T07:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "새벽 3시 ‘쾅쾅쾅’ 연쇄 폭발…세르비아 폭약 제조 공장서 대규모 폭...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-12T08:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005776958?sid=104"
+    },
     {
      "title": "세르비아 폭발물 공장서 대규모 연쇄 폭발…수백명 부상",
      "press": "mbn.mk.co.kr",
@@ -65,12 +72,38 @@
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-12T07:58:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2660045"
+    }
+   ]
+  },
+  {
+   "keyword": "조국",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T07:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조국 \"법원행정처 폐지 지금이 골든타임\"…野 \"빈집털이 하겠다는 것\"(종...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T08:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379590?sid=100"
     },
     {
-     "title": "모두가 잠든 새벽 3시 ‘쾅쾅쾅’ 연쇄 폭발···세르비아 폭약 제조 공...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-12T07:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488573?sid=104"
+     "title": "조국 \"법원행정처 폐지\"…野 \"대법원장 궐위 틈탄 빈집털이\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T07:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341472?sid=100"
+    },
+    {
+     "title": "조국 \"제2의 조희대 막으려면 법원행정처 폐지해야…지금이 골든타임\"",
+     "press": "kado.net",
+     "publishedAt": "2026-12-12T07:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000216610?sid=100"
     }
    ]
   },
@@ -79,10 +112,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-12T06:46:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-12T07:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,140 +140,107 @@
    ]
   },
   {
-   "keyword": "조국",
+   "keyword": "도경완, 한정판 시계 자랑",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-12T06:48:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T07:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조국 \"법원행정처 폐지\"…野 \"대법원장 궐위 틈탄 빈집털이\"(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T07:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341472?sid=100"
+     "title": "도경완, 가난 코스프레 끝? 日 한정판 시계 자랑 “할인 받아도 미친 X”...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-12T08:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196611"
     },
     {
-     "title": "조국 \"제2의 조희대 막으려면 법원행정처 폐지해야…지금이 골든타임\"",
-     "press": "kado.net",
-     "publishedAt": "2026-12-12T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000216610?sid=100"
+     "title": "서민들 염장 지르더니…'가난 코스프레' 도경완, 이번엔 한정판 시계 자...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-12T07:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788663"
     },
     {
-     "title": "[속보] 조국 \"법원행정처까지 폐지 안 하면 실패\"… \"대법원장 탄핵 후...",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-12T07:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033918?sid=100"
+     "title": "‘가난 코스프레 논란’ 도경완, 한정판 시계 자랑 “가격 들으면 정신...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-12T07:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652718"
     }
    ]
   },
   {
-   "keyword": "중국 수수 구매 G20",
+   "keyword": "걷기",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T06:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중국, 미국 수수 35만톤 사들였다…G20 미중 정상회담 앞 '유화 제스처'",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-12T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454425?sid=101"
-    },
-    {
-     "title": "미국 향한 선의 표시인가…중국, 미국산 수수 다량 구매",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-12T07:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982381?sid=104"
-    },
-    {
-     "title": "中, 미중 정상회담 앞두고 미국산 수수 구매 재개",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T06:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935634?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "재정",
-   "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-12T06:50:00.000Z",
+   "firstArticleAt": "2026-12-12T06:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"교육재정 건전성 강화\" 경기도교육청, '계약심사 사례집' 발간",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-12T07:32:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=731703"
+     "title": "근로복지공단 울산병원, 지역민과 걷기행사 마련",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-12T08:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445870?sid=102"
     },
     {
-     "title": "한국재정정보원, 대한민국 교육기부 대상 수상",
-     "press": "chungnamilbo.co.kr",
-     "publishedAt": "2026-12-12T07:10:00.000Z",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926396"
+     "title": "근로복지공단 울산병원, ‘울산시민과 함께하는 건강 한 걸음’ 걷기대...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-12T08:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163771?sid=102"
     },
     {
-     "title": "취득세 6500억 거둔 검단, 청사는 임시…인천시 재정 배분 논란",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-12T06:50:00.000Z",
-     "link": "https://www.viva100.com/article/20261212500159"
+     "title": "근로복지공단 울산병원, 내년 1월8일 개원…걷기대회 소통",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T06:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379555?sid=102"
     }
    ]
   },
   {
-   "keyword": "굿파트너 2",
+   "keyword": "조희대 탄핵 규탄 확대",
    "sources": [
     "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-12T06:52:00.000Z",
+   "firstArticleAt": "2026-12-12T07:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘굿파트너2’ 지승현, 두 번째 배신…장나라, 딸 향한 애틋한 눈빛",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-12T07:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331009"
+     "title": "민주 \"조희대 탄핵, 삼권분립 침해 아냐…국민들께 적극 설명 예정\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-12T07:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656984?sid=100"
     },
     {
-     "title": "'굿파트너2' 장나라·김혜윤, 상간남 동반한 의뢰인에 당혹…부모 자격...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-12T07:00:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851399"
+     "title": "조희대 탄핵 반발 시국선언 전국으로 확산...대학생·고교생 발표도 이...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-12T07:28:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182673"
     },
     {
-     "title": "장나라 '굿파트너2' 8회, 박해진의 뜻밖의 위로…경쟁 관계 달라지나",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-12T06:52:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299548"
+     "title": "민주, 한준호 '형님 문자'에 \"확대해석 자체가 부적절\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-12T07:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982380?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1333,
-  "matched": 603,
-  "avgLeadMin": 535,
+  "flagged": 1331,
+  "matched": 600,
+  "avgLeadMin": 525,
   "recent": [
    {
     "keyword": "삼성생명 신한은행 제압 공동 1위",
