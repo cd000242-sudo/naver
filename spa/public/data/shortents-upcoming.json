@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T21:00:07.629Z",
+ "builtAt": "2026-12-12T21:10:10.985Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -9,72 +9,170 @@
   "minPress": 2
  },
  "measured": 23,
- "candidates": [],
+ "candidates": [
+  {
+   "keyword": "트럼프 시진핑 15일 만찬",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T20:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프, 안방 마이애미서 내일 G20 개최…미중 올해 4번째 회담",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341649?sid=104"
+    },
+    {
+     "title": "트럼프, G20서 15일 시진핑과 만찬…백악관 \"별도 발표 없다\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-12T20:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410097?sid=104"
+    },
+    {
+     "title": "트럼프, G20 때 시진핑과 또 만찬 회동…현안 합의 발표는 없을 듯",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-12T20:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454454?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김진아 LPBA 첫 우승",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T20:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"넌 우승 절대 못해\" 대인기피증 만들었던 악담... 본인도 의심했던 김...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-12T21:01:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/108/0003495010"
+    },
+    {
+     "title": "김진아, LPBA 결승 '김가영 키드' 박정현 꺾고 첫 우승",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-12T20:30:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96843"
+    },
+    {
+     "title": "“돈 없어 굶고, 가망성 없나 자책까지” LPBA 4년5개월만 첫 우승 김진...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-12T20:23:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/468/0001287277"
+    }
+   ]
+  },
+  {
+   "keyword": "윤민수 전지적 참견 시점",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-12T20:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "윤민수 \"아들 윤후, 군 복무 위해서 미국 유학 중단하고 귀국\"('전참시'...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-12T21:02:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797109200532521010"
+    },
+    {
+     "title": "이혼 윤민수, 아들 윤후 앞 돌싱 엄지원에 대시‥드레스 뒤태에 박수까...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-12T20:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196771"
+    },
+    {
+     "title": "윤민수, 가수 데뷔한 윤후 ‘부모 후광 논란’에 “외려 내가 덕 봐”(전...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-12T20:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196768"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
-  "flagged": 1316,
-  "matched": 569,
-  "avgLeadMin": 502,
+  "flagged": 1315,
+  "matched": 580,
+  "avgLeadMin": 536,
   "recent": [
    {
-    "keyword": "놀면 뭐하니",
-    "hitKeyword": "놀면뭐하니 서울가요제",
-    "hitAt": "2026-12-13T00:00:00+09:00",
-    "leadMin": 203
+    "keyword": "이재명 대통령 G20 순방",
+    "hitKeyword": "G20 미중 담판",
+    "hitAt": "2026-12-13T06:00:00+09:00",
+    "leadMin": 3680
    },
    {
-    "keyword": "세르비아 폭발물 공장 폭발",
-    "hitKeyword": "세르비아 폭발물 공장 폭발",
-    "hitAt": "2026-12-12T23:30:00+09:00",
-    "leadMin": 113
+    "keyword": "13~19일 G20 페루 순방",
+    "hitKeyword": "G20 미중 담판",
+    "hitAt": "2026-12-13T06:00:00+09:00",
+    "leadMin": 3650
    },
    {
-    "keyword": "굿파트너 2",
-    "hitKeyword": "굿파트너2 시청률 경신",
-    "hitAt": "2026-12-12T23:00:00+09:00",
-    "leadMin": 576
+    "keyword": "13~19일 순방 G20",
+    "hitKeyword": "G20 미중 담판",
+    "hitAt": "2026-12-13T06:00:00+09:00",
+    "leadMin": 3630
    },
    {
-    "keyword": "20대 졸업생 둔기 침입",
-    "hitKeyword": "양천구 고교 둔기 침입",
-    "hitAt": "2026-12-12T23:00:00+09:00",
-    "leadMin": 22
+    "keyword": "이 대통령 G20·페루 순방",
+    "hitKeyword": "G20 미중 담판",
+    "hitAt": "2026-12-13T06:00:00+09:00",
+    "leadMin": 3609
    },
    {
-    "keyword": "사랑이 온다",
-    "hitKeyword": "사랑이 온다 환청 오열",
-    "hitAt": "2026-12-12T22:30:00+09:00",
-    "leadMin": 8076
+    "keyword": "이 대통령 13~19일 G20",
+    "hitKeyword": "G20 미중 담판",
+    "hitAt": "2026-12-13T06:00:00+09:00",
+    "leadMin": 3398
    },
    {
-    "keyword": "1254회 로또 당첨 번호",
-    "hitKeyword": "로또 1254회 당첨",
-    "hitAt": "2026-12-12T22:30:00+09:00",
-    "leadMin": 93
+    "keyword": "이 대통령, 13~19일 G20 순방 참석",
+    "hitKeyword": "G20 미중 담판",
+    "hitAt": "2026-12-13T06:00:00+09:00",
+    "leadMin": 3338
    },
    {
-    "keyword": "로또",
-    "hitKeyword": "로또 1254회 당첨",
-    "hitAt": "2026-12-12T22:30:00+09:00",
-    "leadMin": 43
+    "keyword": "시진핑 G20 방미",
+    "hitKeyword": "G20 미중 담판",
+    "hitAt": "2026-12-13T06:00:00+09:00",
+    "leadMin": 2154
    },
    {
-    "keyword": "변진섭 아는 형님",
-    "hitKeyword": "아는형님 변진섭",
-    "hitAt": "2026-12-12T22:30:00+09:00",
-    "leadMin": 12
+    "keyword": "중국 수수 구매 G20",
+    "hitKeyword": "G20 미중 담판",
+    "hitAt": "2026-12-13T06:00:00+09:00",
+    "leadMin": 805
    },
    {
-    "keyword": "가능한 사랑 BBC 26편 선정",
-    "hitKeyword": "가능한 사랑 BBC 선정",
-    "hitAt": "2026-12-12T22:00:00+09:00",
-    "leadMin": 254
+    "keyword": "직장동료 살해",
+    "hitKeyword": "직장동료 살해 긴급체포",
+    "hitAt": "2026-12-13T06:00:00+09:00",
+    "leadMin": 362
    },
    {
-    "keyword": "가능한 사랑 BBC 올해 최고 영화 26편 선정",
-    "hitKeyword": "가능한 사랑 BBC 선정",
-    "hitAt": "2026-12-12T22:00:00+09:00",
-    "leadMin": 204
+    "keyword": "파타야 한국인 사망",
+    "hitKeyword": "파타야 여성 사망",
+    "hitAt": "2026-12-13T06:00:00+09:00",
+    "leadMin": 352
    }
   ]
  }
