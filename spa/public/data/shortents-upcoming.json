@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T03:53:50.128Z",
+ "builtAt": "2026-12-12T04:03:53.755Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,102 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "트럼프 푸틴 휴전 합의",
+   "keyword": "금호타이어 직원 사망",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-12T02:32:00.000Z",
+   "articles90": 21,
+   "recent20": 2,
+   "press": 21,
+   "firstArticleAt": "2026-12-12T02:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젤렌스키, 트럼프 휴전 제안 지지…\"평화 협상할 좋은 기회\"",
-     "press": "news.tf.co.kr",
+     "title": "금호타이어 1년차 직원, 회사서 쓰러진채 발견…하루만에 숨져",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T03:46:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789260"
+    },
+    {
+     "title": "회사서 쓰러진 채 발견된 금호타이어 직원, 결국 숨져…평소 '직장 내 괴...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-12T03:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165703?sid=102"
+    },
+    {
+     "title": "금호타이어 1년차 직원, 회사서 쓰러져 숨져…'괴롭힘 의혹'",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-12T03:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219559?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 지명 철회 촉구",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-12T02:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국힘, 강금실·한준호 낙마공세 고삐...\"청문회서 무능 확인\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T03:50:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789261"
+    },
+    {
+     "title": "국힘 “한준호는 ‘형님 문자’로 자리 구걸…강금실은 국정원장 결격”",
+     "press": "sedaily.com",
      "publishedAt": "2026-12-12T03:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561069?sid=104"
+     "link": "https://n.news.naver.com/mnews/article/011/0004692137?sid=100"
     },
     {
-     "title": "러시아·우크라 \"연말·연초 두 차례 휴전\" 합의",
-     "press": "news.sbs.co.kr",
+     "title": "국힘, 한준호·강금실 지명 철회 촉구…\"임명 강행하면 책임은 대통령 ...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T03:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379445?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "대법원장 탄핵 반대 행사",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T02:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "민주화 외쳤던 대학가, 이번엔 민주당 겨눴다… '曺탄핵안 가결' 역풍 기...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-12T04:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456911"
+    },
+    {
+     "title": "'계엄 규탄' 앞장섰던 대학생들, 이번엔 \"대법원장 탄핵 기각하라\"",
+     "press": "lawtv.kr",
      "publishedAt": "2026-12-12T03:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410026?sid=104"
+     "link": "https://www.lawtv.kr/news/articleView.html?idxno=61697"
     },
     {
-     "title": "트럼프 \"푸틴과 일시휴전 합의\"…이행 여부는 미지수",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T03:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935583?sid=104"
+     "title": "조희대 탄핵 뒤 ‘독재’ 공방…국힘 “국제 위상 추락” vs 민주 “계엄...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-12T03:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736115?sid=100"
     }
    ]
   },
@@ -48,10 +113,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 9,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-12T02:25:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-12T02:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,42 +141,41 @@
    ]
   },
   {
-   "keyword": "집",
+   "keyword": "이영지 영상 삭제됐다",
    "sources": [
-    "google"
+    "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T02:31:00.000Z",
-   "exclusive": true,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-12T02:36:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "영화 '업' 현실로…美 풍선 600개 달고 '하늘 나는 집' 도전",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T03:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016495344?sid=104"
+     "title": "이영지, 섭식장애 미화 철퇴 날벼락→1200만뷰 영상 삭제 “돌려주세요...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-12T03:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196560"
     },
     {
-     "title": "임신 중 새 둥지 튼 박은영, ♥의사 남편과 꾸민 방배동 신혼집→시원한...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-12T03:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411534"
-    },
-    {
-     "title": "\"엄마는 집에 숨고 피의자는 20m 거리 활보\"…딸의 절규 '호소문'",
+     "title": "\"제발 돌려줘\" 이영지, 1200만뷰 다이어트 영상 삭제에 황당…유튜브 입...",
      "press": "news1.kr",
-     "publishedAt": "2026-12-12T03:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341351?sid=102"
+     "publishedAt": "2026-12-12T03:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009341349"
+    },
+    {
+     "title": "\"얼굴이 위반인가\" 이영지, 유튜브 강도 높은 제재에 직격탄",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-12T03:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004132744"
     }
    ]
   },
   {
    "keyword": "어벤져스 둠스데이 예매 100만 돌파",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 5,
    "recent20": 0,
@@ -141,78 +205,111 @@
    ]
   },
   {
-   "keyword": "미 국방차관보 방한",
+   "keyword": "케빈 파이기 뉴스룸 출연",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T02:24:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T02:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 국방차관보 비공개 방한…전작권 전환 관련 논의",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935581?sid=100"
+     "title": "마블 사장 케빈 파이기, ‘어벤져스: 둠스데이’ 탄생 비화 공개 (뉴스...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-12T04:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330981"
     },
     {
-     "title": "미 국방차관보 방한…전작권 논의한 듯",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-12T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312027?sid=100"
+     "title": "‘마블 수장’ 케빈 파이기, ‘뉴스룸’ 뜬다",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-12T03:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763530"
     },
     {
-     "title": "美 국방부 존 노 차관보 비공개 방한…전작권 전환 논의 관측",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-12T02:51:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261212000039"
+     "title": "'마블 수장' 케빈 파이기, 13일 '뉴스룸' 출격…'어벤져스5' 비화 공개",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T03:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009341348"
     }
    ]
   },
   {
-   "keyword": "비공개 방한 전작권 논의",
+   "keyword": "최고령자 117세로 별세",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T02:24:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T02:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 국방차관보 비공개 방한…전작권 전환 관련 논의",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935581?sid=100"
+     "title": "세계 최고령자 에설 케이터럼 별세…117세 111일로 생 마감",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-12T03:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165705?sid=102"
     },
     {
-     "title": "미 국방차관보 방한…전작권 논의한 듯",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-12T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312027?sid=100"
+     "title": "“117세까지 살 수 있던 비결은…” 어제 세상 떠난 세계 최고령자",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-12T03:08:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182638"
     },
     {
-     "title": "美 국방부 존 노 차관보 비공개 방한…전작권 전환 논의 관측",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-12T02:51:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261212000039"
+     "title": "세계 최고령자 117세로 사망... 1·2차 세계대전 모두 겪어",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-12T02:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971002?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 17,
+   "recent20": 12,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T03:31:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "북한 김정은, 강남군식료공장 방문",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T03:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379470?sid=100"
+    },
+    {
+     "title": "소주 살펴보는 북한 김정은",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T03:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379472?sid=100"
+    },
+    {
+     "title": "강남군식료공장 내부 둘러보는 김정은 북한 국무위원장",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T03:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379474?sid=100"
     }
    ]
   },
   {
    "keyword": "연합뉴스 하남 트레일런",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-12T02:26:00.000Z",
+   "firstArticleAt": "2026-12-12T02:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,46 +332,26 @@
      "link": "https://m.sports.naver.com/general/article/001/0016495330"
     }
    ]
-  },
-  {
-   "keyword": "한준호 가상자산 논란 해명",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T02:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "해명 나선 인사처, 한준호 가상자산 논란에 \"전산 표출 방식 때문\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T03:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341353?sid=100"
-    },
-    {
-     "title": "한준호, 2020년 재산신고서에 2023년 항목?…주진우 \"공문서 변조 수사해...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-12T03:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045431?sid=100"
-    },
-    {
-     "title": "[속보] \"미래에서 온 재산신고서?\"… 주진우 \"한준호, 공문서 변조 여부...",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-12T02:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033916?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1323,
+  "flagged": 1328,
   "matched": 594,
   "avgLeadMin": 507,
   "recent": [
+   {
+    "keyword": "넷플릭스 월드컵 중계권",
+    "hitKeyword": "넷플릭스 월드컵 중계권 확보",
+    "hitAt": "2026-12-12T13:00:00+09:00",
+    "leadMin": 147
+   },
+   {
+    "keyword": "넷플릭스 월드컵 중계권 확보",
+    "hitKeyword": "넷플릭스 월드컵 중계권 확보",
+    "hitAt": "2026-12-12T13:00:00+09:00",
+    "leadMin": 137
+   },
    {
     "keyword": "금호타이어 직원 사망",
     "hitKeyword": "금호타이어 직원 사망",
@@ -322,18 +399,6 @@
     "hitKeyword": "푸틴 연말연시 휴전 동의",
     "hitAt": "2026-12-12T11:30:00+09:00",
     "leadMin": 17
-   },
-   {
-    "keyword": "천천히 강렬하게",
-    "hitKeyword": "천천히 강렬하게 공개",
-    "hitAt": "2026-12-12T11:30:00+09:00",
-    "leadMin": 17
-   },
-   {
-    "keyword": "앤트로픽",
-    "hitKeyword": "앤트로픽 기부 계획",
-    "hitAt": "2026-12-12T11:00:00+09:00",
-    "leadMin": 8431
    }
   ]
  }
