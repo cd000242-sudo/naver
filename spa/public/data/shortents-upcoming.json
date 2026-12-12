@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T06:14:43.362Z",
+ "builtAt": "2026-12-12T06:24:47.118Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 29,
  "candidates": [
   {
-   "keyword": "풀무원 개인정보 유출",
+   "keyword": "풀무원 고객 개인정보 유출",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 39,
-   "recent20": 18,
-   "press": 37,
+   "articles90": 48,
+   "recent20": 19,
+   "press": 46,
    "firstArticleAt": "2026-12-12T05:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "공동현관 비밀번호까지 털렸다…풀무원 고객 57만명 정보 유출",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-12T06:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045439?sid=101"
+     "title": "풀무원, 57만명 개인정보 유출…공동현관 비밀번호 5800건도 털려",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-12T06:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836573?sid=105"
     },
     {
-     "title": "“공동현관 비번 바꿔야 합니다”…풀무원 개인정보 유출",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-12T06:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890807?sid=102"
+     "title": "풀무원, 57만명 개인정보 유출…공동현관 비밀번호까지 노출",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-12T06:22:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733446"
     },
     {
-     "title": "풀무원 고객 57만 명 개인정보 유출…공동현관 비밀번호 5,800명 털려",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-12T06:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312048?sid=101"
+     "title": "풀무원 57만 명 개인정보 유출…공동현관 비밀번호까지 포함",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-12T06:22:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612121519068699e7e8286d56_1"
     }
    ]
   },
@@ -47,62 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 6,
-   "press": 14,
-   "firstArticleAt": "2026-12-12T04:45:00.000Z",
+   "articles90": 14,
+   "recent20": 4,
+   "press": 13,
+   "firstArticleAt": "2026-12-12T04:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미국 정부 셧다운 막을 임시예산안, 마감 시한 직전 상원 통과",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-12T06:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971013?sid=104"
+    },
+    {
+     "title": "미 정부 셧다운 위기 모면…임시예산안 막판 통과",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T06:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935623?sid=104"
+    },
     {
      "title": "미국 정부 셧다운 위기 피했다…상원 임시예산안 가결",
      "press": "newspost.kr",
      "publishedAt": "2026-12-12T06:08:00.000Z",
      "link": "https://www.newspost.kr/news/articleView.html?idxno=228402"
-    },
-    {
-     "title": "미국 정부 셧다운 위기 모면…임시 예산안 막판 통과",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-12T06:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410043?sid=104"
-    },
-    {
-     "title": "미 연방정부 셧다운 위기 모면…상원, 임시예산안 막판 통과",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-12T06:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836571?sid=104"
     }
    ]
   },
   {
-   "keyword": "한준호 논란",
+   "keyword": "YTN 민영화 의혹 조사",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-12T05:00:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-12T04:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국힘 \"한준호·강금실 지명 철회해야\"…靑 인사검증 시스템도 비판",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-12T06:06:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368881"
+     "title": "YTN 지분 전량 매각 압박했나…강경성 전 차관 경찰 조사",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-12T06:14:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092638"
     },
     {
-     "title": "한준호 청문보고서 채택 앞두고 여야 충돌…국민의힘 \"지명 철회하고 수...",
-     "press": "weeklytoday.com",
-     "publishedAt": "2026-12-12T06:00:00.000Z",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805342"
+     "title": "내란 특수본, 강경성 전 산업부 2차관 소환 조사",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-12T05:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014996?sid=102"
     },
     {
-     "title": "인사처, 한준호 재산신고서 논란에 \"전산상 표출 방식 때문\"",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-12T05:58:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322044"
+     "title": "'YTN 민영화 개입 의혹' 강경성 전 산업부 차관 피의자 조사",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-12T05:30:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456931"
     }
    ]
   },
@@ -111,10 +111,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-12T04:52:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-12T05:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,44 +139,12 @@
    ]
   },
   {
-   "keyword": "도경완 코스프레 논란",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-12T05:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"불경기 속, 최고급 시계\" 가난하다는 도경완의 모순 [종합]",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-12T06:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056157"
-    },
-    {
-     "title": "“정신 나간 사람처럼 보이겠지” 도경완, 가난 코스프레 끝‥전 세계 ...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-12T06:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003815696"
-    },
-    {
-     "title": "“콘셉트 노선 틀었나” 도경완, 400만원 한정판 시계 공개→‘가난 코...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-12T05:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001287233"
-    }
-   ]
-  },
-  {
    "keyword": "보스턴, 샌안토니오 꺾고 우승",
    "sources": [
     "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-12T05:05:00.000Z",
    "exclusive": false,
@@ -209,12 +177,18 @@
     "google"
    ],
    "articles90": 7,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-12T04:54:00.000Z",
+   "firstArticleAt": "2026-12-12T05:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김우빈, 야구 감독 역할인데 “주목공포증, 시구는 내 인생에 없다”(혤...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-12T06:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196588"
+    },
     {
      "title": "김우빈과 10년, 유가령과 19년…형광 시스루 신민아가 만난 ‘장기연애...",
      "press": "sportsseoul.com",
@@ -226,51 +200,77 @@
      "press": "sportsseoul.com",
      "publishedAt": "2026-12-12T05:45:00.000Z",
      "link": "https://m.entertain.naver.com/article/468/0001287234"
-    },
-    {
-     "title": "2회 만에 6%대 시청률로 껑충…김우빈, 결국 선수 20명 중 14명 방출하나...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-12T05:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788649"
     }
    ]
   },
   {
-   "keyword": "YTN 민영화 의혹 조사",
+   "keyword": "도경완 한정판 시계 자랑 논란",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-12T04:55:00.000Z",
+   "firstArticleAt": "2026-12-12T05:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "내란 특수본, 강경성 전 산업부 2차관 소환 조사",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-12T05:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014996?sid=102"
+     "title": "“정신 나간 사람처럼 보이겠지” 도경완, 가난 코스프레 끝‥전 세계 ...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-12T06:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003815696"
     },
     {
-     "title": "내란특수본, ‘YTN 매각 의혹’ 강경성 전 산업차관 소환",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-12T05:30:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612120013?mtm_campaign=naver"
+     "title": "'가난 코스프레' 논란 도경완, 한정판 시계 자랑은 도대체 왜 하나[셀럽...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-12T05:32:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797052318532500006"
     },
     {
-     "title": "'YTN 민영화 개입 의혹' 강경성 전 산업부 차관 피의자 조사",
-     "press": "newscj.com",
+     "title": "도경완, 이번엔 고가 시계 자랑…'가난 코스프레' 역풍에도 끝없는 자기...",
+     "press": "stoo.com",
      "publishedAt": "2026-12-12T05:30:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456931"
+     "link": "http://www.stoo.com/article.php?aid=110338172979"
+    }
+   ]
+  },
+  {
+   "keyword": "개발폭주 답하라",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-12T05:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "환경단체 '검증없는 개발폭주 대통령이 답하라!'",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T05:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379506?sid=102"
+    },
+    {
+     "title": "'검증없는 개발폭주 대통령이 답하라!'",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T05:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379505?sid=102"
+    },
+    {
+     "title": "검증 없는 개발 폭주 '대통령이 답하라'",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T05:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341406?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1331,
+  "flagged": 1334,
   "matched": 589,
   "avgLeadMin": 522,
   "recent": [
