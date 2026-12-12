@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T07:55:23.559Z",
+ "builtAt": "2026-12-12T08:05:27.046Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 논란",
+   "keyword": "조희대 탄핵 시국선언",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 11,
+   "articles90": 34,
    "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-12T06:28:00.000Z",
+   "press": 27,
+   "firstArticleAt": "2026-12-12T06:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[뉴스1번지] '조희대·한준호' 후폭풍…연말 정국 격랑",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T07:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935640?sid=100"
+     "title": "TK 학생들, 삼권분립 수호 등 목소리[초유의 대법원장 탄핵]",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-12T08:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618138?sid=102"
     },
     {
-     "title": "탄핵 혼란 수습하려면 헌재 '만장일치' 과제…빠른 결론 가능할까",
+     "title": "대구과학고 총학생회 명의 대법원장 탄핵 비판 글 '논란'(종합)",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T07:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016495413?sid=102"
+     "publishedAt": "2026-12-12T08:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016495417?sid=102"
     },
     {
-     "title": "홍준표 \"대학생들 일어나면 체제 무너지는 신호\" … 4·19부터 탄핵 정국...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-12T07:44:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/12/2026121250060.html"
+     "title": "대학가 대법원장 탄핵 반발…학생회 대응 '온도 차'",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-12T08:00:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906484"
+    }
+   ]
+  },
+  {
+   "keyword": "세르비아 폭발물 공장 폭발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 6,
+   "press": 12,
+   "firstArticleAt": "2026-12-12T06:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "세르비아 폭발물 공장서 대규모 연쇄 폭발…수백명 부상",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-12T08:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982384?sid=104"
+    },
+    {
+     "title": "세르비아 폭발물 공장서 연쇄 폭발⋯수백명 부상·주민 대피",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-12T07:58:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660045"
+    },
+    {
+     "title": "모두가 잠든 새벽 3시 ‘쾅쾅쾅’ 연쇄 폭발···세르비아 폭약 제조 공...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-12T07:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488573?sid=104"
     }
    ]
   },
@@ -50,10 +82,16 @@
    "articles90": 9,
    "recent20": 2,
    "press": 9,
-   "firstArticleAt": "2026-12-12T06:29:00.000Z",
+   "firstArticleAt": "2026-12-12T06:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 셧다운 급한 불 껐지만 불확실성 여전···韓 반도체·자동차 영향 ...",
+     "press": "sisajournal-e.com",
+     "publishedAt": "2026-12-12T07:58:00.000Z",
+     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425753"
+    },
     {
      "title": "미 상원, 셧다운 막을 임시예산안 가결…트럼프에 송부",
      "press": "ngonews.kr",
@@ -65,12 +103,6 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-12T07:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009341471?sid=104"
-    },
-    {
-     "title": "미 정부 셧다운 모면...임시예산안 상원 통과",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-12T07:18:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124380"
     }
    ]
   },
@@ -80,7 +112,7 @@
     "google"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-12T06:48:00.000Z",
    "exclusive": false,
@@ -112,7 +144,7 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-12T06:44:00.000Z",
    "exclusive": false,
@@ -143,10 +175,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T06:28:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-12T06:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,72 +203,9 @@
    ]
   },
   {
-   "keyword": "밀워키 이슬람 사원 총격",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T06:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "나치 문양 입고 총기 난사…美밀워키 이슬람사원 앞 2명 사상",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-12T07:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572029?sid=104"
-    },
-    {
-     "title": "美 밀워키 모스크 앞서 19세 남성 총격…2명 사망·1명 부상",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T07:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379563?sid=104"
-    },
-    {
-     "title": "맘다니 \"밀워키 이슬람센터 총격 면밀히 주시, 모스크 순찰 늘린다\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-12T06:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002539294?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "음주 운전",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T07:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"자다 운전하다 반복\"…만취 상태로 고속도로 '260km' 질주",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-12T07:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410054?sid=102"
-    },
-    {
-     "title": "“곧 운전할 것 같다” 시민 신고 적중…만취 20대의 ‘2㎞ 도주극’",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-12T07:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839556?sid=102"
-    },
-    {
-     "title": "타이어 원료 도로에 '와르르'...수원에서 음주운전도",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-12T07:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445855?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "재정",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 3,
@@ -269,10 +238,28 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1332,
-  "matched": 600,
-  "avgLeadMin": 519,
+  "flagged": 1333,
+  "matched": 603,
+  "avgLeadMin": 535,
   "recent": [
+   {
+    "keyword": "삼성생명 신한은행 제압 공동 1위",
+    "hitKeyword": "신한은행 사쿠라 결장",
+    "hitAt": "2026-12-12T17:00:00+09:00",
+    "leadMin": 8509
+   },
+   {
+    "keyword": "신한은행 델라로사 영입",
+    "hitKeyword": "신한은행 사쿠라 결장",
+    "hitAt": "2026-12-12T17:00:00+09:00",
+    "leadMin": 3081
+   },
+   {
+    "keyword": "밀워키 이슬람 사원 총격",
+    "hitKeyword": "미국 이슬람 사원 총격",
+    "hitAt": "2026-12-12T17:00:00+09:00",
+    "leadMin": 85
+   },
    {
     "keyword": "nba",
     "hitKeyword": "보스턴 NBA컵 우승",
@@ -314,24 +301,6 @@
     "hitKeyword": "보스턴 NBA컵 우승",
     "hitAt": "2026-12-12T16:30:00+09:00",
     "leadMin": 85
-   },
-   {
-    "keyword": "풀무원 고객 개인정보 유출",
-    "hitKeyword": "풀무원 개인정보 유출",
-    "hitAt": "2026-12-12T16:30:00+09:00",
-    "leadMin": 65
-   },
-   {
-    "keyword": "개인정보 유출 공동현관",
-    "hitKeyword": "풀무원 개인정보 유출",
-    "hitAt": "2026-12-12T16:30:00+09:00",
-    "leadMin": 45
-   },
-   {
-    "keyword": "정지선",
-    "hitKeyword": "정지선 직원 휴업 요구",
-    "hitAt": "2026-12-12T16:30:00+09:00",
-    "leadMin": 35
    }
   ]
  }
