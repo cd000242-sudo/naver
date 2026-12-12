@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T04:03:53.755Z",
+ "builtAt": "2026-12-12T04:13:58.231Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,13 +16,19 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 21,
-   "firstArticleAt": "2026-12-12T02:34:00.000Z",
+   "articles90": 17,
+   "recent20": 1,
+   "press": 17,
+   "firstArticleAt": "2026-12-12T02:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "입사 1년도 안됐는데…금호타이어 직원 사망 '직장 내 괴롭힘' 호소",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-12T04:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167680?sid=102"
+    },
     {
      "title": "금호타이어 1년차 직원, 회사서 쓰러진채 발견…하루만에 숨져",
      "press": "slist.kr",
@@ -34,12 +40,6 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-12T03:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003165703?sid=102"
-    },
-    {
-     "title": "금호타이어 1년차 직원, 회사서 쓰러져 숨져…'괴롭힘 의혹'",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-12T03:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219559?sid=102"
     }
    ]
   },
@@ -48,10 +48,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-12T02:42:00.000Z",
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-12T02:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,15 +108,47 @@
    ]
   },
   {
+   "keyword": "어벤져스 둠스데이 예매 100만 돌파",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-12T02:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'어벤져스: 둠스데이', 사전 예매 103만장 돌파⋯'스파이더맨4' 제쳤다",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-12T04:12:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660026"
+    },
+    {
+     "title": "‘어벤져스: 둠스데이’, 사전 예매량 103만장 돌파..‘엔드게임’ 이후...",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-12T03:30:00.000Z",
+     "link": "http://www.breaknews.com/1259384"
+    },
+    {
+     "title": "'마블 수장' 케빈 파이기, 13일 '뉴스룸' 출격…'어벤져스5' 비화 공개",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T03:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009341348"
+    }
+   ]
+  },
+  {
    "keyword": "서승재-김원호 결승 진출",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-12T02:36:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-12T02:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,66 +173,35 @@
    ]
   },
   {
-   "keyword": "이영지 영상 삭제됐다",
+   "keyword": "김정은",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-12T02:36:00.000Z",
-   "exclusive": false,
+   "articles90": 18,
+   "recent20": 6,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T03:31:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이영지, 섭식장애 미화 철퇴 날벼락→1200만뷰 영상 삭제 “돌려주세요...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T03:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196560"
-    },
-    {
-     "title": "\"제발 돌려줘\" 이영지, 1200만뷰 다이어트 영상 삭제에 황당…유튜브 입...",
+     "title": "김정은, 방중 이후 '지방공장' 준공식 참석…딸 주애도 함께[데일리 북...",
      "press": "news1.kr",
-     "publishedAt": "2026-12-12T03:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009341349"
+     "publishedAt": "2026-12-12T04:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341364?sid=100"
     },
     {
-     "title": "\"얼굴이 위반인가\" 이영지, 유튜브 강도 높은 제재에 직격탄",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-12T03:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004132744"
-    }
-   ]
-  },
-  {
-   "keyword": "어벤져스 둠스데이 예매 100만 돌파",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T02:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘어벤져스: 둠스데이’, 사전 예매량 103만장 돌파..‘엔드게임’ 이후...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-12T03:30:00.000Z",
-     "link": "http://www.breaknews.com/1259384"
+     "title": "강남군식료공장 내부 둘러보는 김정은 북한 국무위원장",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T03:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379474?sid=100"
     },
     {
-     "title": "'마블 수장' 케빈 파이기, 13일 '뉴스룸' 출격…'어벤져스5' 비화 공개",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T03:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009341348"
-    },
-    {
-     "title": "영화 ‘어벤져스: 둠스데이’ 사전 예매 100만 장 넘어…“올해 최고”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-12T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312024?sid=103"
+     "title": "소주 살펴보는 북한 김정은",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T03:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379472?sid=100"
     }
    ]
   },
@@ -269,35 +270,34 @@
    ]
   },
   {
-   "keyword": "김정은",
+   "keyword": "이영지 영상 삭제됐다",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 17,
-   "recent20": 12,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T03:31:00.000Z",
-   "exclusive": true,
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T02:50:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "북한 김정은, 강남군식료공장 방문",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379470?sid=100"
+     "title": "이영지, 섭식장애 미화 철퇴 날벼락→1200만뷰 영상 삭제 “돌려주세요...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-12T03:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196560"
     },
     {
-     "title": "소주 살펴보는 북한 김정은",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379472?sid=100"
+     "title": "\"제발 돌려줘\" 이영지, 1200만뷰 다이어트 영상 삭제에 황당…유튜브 입...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T03:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009341349"
     },
     {
-     "title": "강남군식료공장 내부 둘러보는 김정은 북한 국무위원장",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379474?sid=100"
+     "title": "\"얼굴이 위반인가\" 이영지, 유튜브 강도 높은 제재에 직격탄",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-12T03:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004132744"
     }
    ]
   },
@@ -309,10 +309,16 @@
    "articles90": 9,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-12T02:40:00.000Z",
+   "firstArticleAt": "2026-12-12T02:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "연합뉴스 하남 트레일런 안전 책임진 한체대 학생들 '숨은 조연'",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-12T04:11:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016495364"
+    },
     {
      "title": "중국 구룽차오, 2026 연합뉴스 하남 트레일런 15㎞ 정상…1시간24분49초 ...",
      "press": "topstarnews.net",
@@ -324,21 +330,15 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-12T03:32:00.000Z",
      "link": "https://m.sports.naver.com/general/article/001/0016495337"
-    },
-    {
-     "title": "남한산성·검단산 누비자…연합뉴스 하남 국제 트레일런 개막(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T03:19:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016495330"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1328,
-  "matched": 594,
-  "avgLeadMin": 507,
+  "flagged": 1327,
+  "matched": 593,
+  "avgLeadMin": 508,
   "recent": [
    {
     "keyword": "넷플릭스 월드컵 중계권",
