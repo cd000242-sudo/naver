@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T22:20:36.605Z",
+ "builtAt": "2026-12-12T22:30:39.856Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 22,
  "candidates": [
   {
-   "keyword": "엄지성",
+   "keyword": "조희대 탄핵",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T21:30:00.000Z",
+   "articles90": 15,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-12T21:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'엄지성 리그 5호골' 스완지시티, 찰턴과 1-1 무승부",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T22:16:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/001/0016495696"
+     "title": "헌정사상 첫 대법원장 탄핵심판…헌재, 조희대 정년퇴임 전에 결론 낼까",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-12T22:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005777000?sid=102"
     },
     {
-     "title": "엄지성, 시즌 5호골에 MOM까지…평점 8.92점 스완지시티 해결사",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-12T21:48:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851511"
+     "title": "국힘, 울산서 규탄대회…민주, 탄핵 당위성 강조",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-12T22:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410100?sid=100"
     },
     {
-     "title": "\"때로는 한심할 지경이었다\" 엄지성 환상골에도 1-1로 비긴 스완지 지역...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-12T21:30:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000091328"
+     "title": "\"탄핵 비판\" 대학 시국선언 확산‥다음 주 공동행동",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-12T22:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541761?sid=102"
     }
    ]
   },
@@ -48,13 +48,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-12T21:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'243회 혈투 끝 왕중왕전 3연패 무산' 배드민턴 이소희, 16년 정든 태극...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-12T22:28:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436625"
+    },
     {
      "title": "배드민턴 여자복식 간판 이소희, 16년 정든 태극마크 내려놓는다",
      "press": "yonhapnewstv.co.kr",
@@ -66,21 +72,80 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-12-12T21:28:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299724"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T21:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘굿파트너2’ 김혜윤 친모 상간남, 알고 보니 존경받던 판사 권해효…...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-12T22:26:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182761"
     },
     {
-     "title": "셔틀콕 女복식 주축 이소희, 대표팀과 작별…\"미련 없이 떠난다\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T21:15:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016495635"
+     "title": "'굿파트너2' 장나라, 5년 양다리 아내에 배신당한 의뢰인에 \"현실 직시해...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-12T21:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788695"
+    },
+    {
+     "title": "[스브스夜] '굿파트너2' 장나라, 지승현에 \"모든 것은 유나의 선택, 잘 ...",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-12T21:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000328654"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 정면 돌파",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T21:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "與, 한준호 논란에 '속앓이'...당정 지지율 최저치에 위기감",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T22:28:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789346"
+    },
+    {
+     "title": "\"형님, 한준호입니다\" 정면돌파‥강행 기류에 '우려'",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-12T22:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541762?sid=100"
+    },
+    {
+     "title": "의혹 해명에도 '사퇴 압박·반대 여론'…기로 선 한준호 운명은",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379774?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1316,
-  "matched": 583,
-  "avgLeadMin": 519,
+  "flagged": 1315,
+  "matched": 581,
+  "avgLeadMin": 509,
   "recent": [
    {
     "keyword": "김진아 LPBA 챔피언십",
