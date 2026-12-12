@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T12:57:23.069Z",
+ "builtAt": "2026-12-12T13:07:29.032Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,27 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "로또",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 37,
-   "recent20": 4,
+   "recent20": 3,
    "press": 30,
-   "firstArticleAt": "2026-12-12T11:32:00.000Z",
+   "firstArticleAt": "2026-12-12T11:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경기 광주 로또 1등 5건 폭발…동일인이면 73억 2000여만 원 '잭팟'",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-12T13:02:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780153"
+    },
     {
      "title": "1254회 로또, 전남광주 북구·광산구서 ‘14억6506만원’",
      "press": "kwangju.co.kr",
@@ -33,77 +40,38 @@
      "press": "slist.kr",
      "publishedAt": "2026-12-12T12:48:00.000Z",
      "link": "https://www.slist.kr/news/articleView.html?idxno=789322"
-    },
-    {
-     "title": "1254회 로또 1등 당첨번호 '24·33·36·39·41·43'번…1등 당첨지역 어디...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-12T12:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165738?sid=102"
     }
    ]
   },
   {
    "keyword": "세르비아 폭발물 공장 폭발",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-12T11:28:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-12T11:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "세르비아 폭약 공장 폭발 1300여명 부상…소방관 등 최소 7명 사망(종합...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T13:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379693?sid=104"
+    },
+    {
+     "title": "세르비아 폭발물 공장서 대형 폭발… 최소 7명 사망·1300명 부상",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-12T13:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456988"
+    },
     {
      "title": "'진도3 지진파' 대폭발...세르비아 폭발물 공장 초토화",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-12T12:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002445908?sid=104"
-    },
-    {
-     "title": "세르비아 폭발물 공장 연쇄 폭발…700여명 부상·주민 대피령",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-12T12:28:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96841"
-    },
-    {
-     "title": "세르비아 폭발물 공장서 대규모 폭발 사고…사상자 700여명",
-     "press": "segye.com",
-     "publishedAt": "2026-12-12T12:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182558?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "모두의 AI 함께 키워가자",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-12T11:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령, '모두의 AI’출시..\"우리 모두의 아이, 함께 키워가자”",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-12T12:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123475?sid=100"
-    },
-    {
-     "title": "이 대통령 “‘모두의 AI’는 우리 모두의 아이, 함께 잘 키워가자”",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-12T12:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488584?sid=102"
-    },
-    {
-     "title": "이재명 \"모두의 AI, 함께 잘 키워가자\"…15일 국민 서비스 출시",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-12T11:49:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092675"
     }
    ]
   },
@@ -112,10 +80,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-12T11:30:00.000Z",
+   "firstArticleAt": "2026-12-12T11:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -142,7 +110,6 @@
   {
    "keyword": "로몬",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 3,
@@ -153,7 +120,7 @@
    "capped": false,
    "samples": [
     {
-     "title": "“김동현과 눈·하관 바꾸고 싶다” 로몬 폭탄 발언에 ‘놀토’ 초토화",
+     "title": "“김동현과 하관 바꾸고 싶다” 로몬 폭탄 발언에 ‘놀토’ 초토화",
      "press": "mk.co.kr",
      "publishedAt": "2026-12-12T12:08:00.000Z",
      "link": "https://m.entertain.naver.com/article/009/0005776977"
@@ -173,34 +140,34 @@
    ]
   },
   {
-   "keyword": "서울라이트 광화문 미디어파사드",
+   "keyword": "대학가 시국선언 확산",
    "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-12T11:35:00.000Z",
+   "firstArticleAt": "2026-12-12T11:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'서울라이트 광화문' 미디어파사드",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T12:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379676?sid=103"
+     "title": "전남광주 대학 이어 고교생들도'대법원장 탄핵'규탄 확산",
+     "press": "siminsori.com",
+     "publishedAt": "2026-12-12T12:12:00.000Z",
+     "link": "https://www.siminsori.com/news/articleView.html?idxno=402797"
     },
     {
-     "title": "화려하게 펼쳐지는 2026 서울라이트 광화문",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T11:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341562?sid=102"
+     "title": "명지대도 '조희대 탄핵 반대' 시국선언…\"민주주의의 기초는 어디로 갔...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-12T11:58:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134214"
     },
     {
-     "title": "2026 서울라이트 광화문",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T11:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016495521?sid=103"
+     "title": "조희대 대법원장 탄핵 반발 확산…대구·경북 학생사회도 동참",
+     "press": "kyongbuk.co.kr",
+     "publishedAt": "2026-12-12T11:40:00.000Z",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094004"
     }
    ]
   },
@@ -210,7 +177,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-12-12T12:32:00.000Z",
    "exclusive": false,
@@ -239,10 +206,22 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1320,
-  "matched": 585,
+  "flagged": 1317,
+  "matched": 584,
   "avgLeadMin": 491,
   "recent": [
+   {
+    "keyword": "가능한 사랑 BBC 26편 선정",
+    "hitKeyword": "가능한 사랑 BBC 선정",
+    "hitAt": "2026-12-12T22:00:00+09:00",
+    "leadMin": 254
+   },
+   {
+    "keyword": "가능한 사랑 BBC 올해 최고 영화 26편 선정",
+    "hitKeyword": "가능한 사랑 BBC 선정",
+    "hitAt": "2026-12-12T22:00:00+09:00",
+    "leadMin": 204
+   },
    {
     "keyword": "반려견",
     "hitKeyword": "이주승 반려견 입양",
@@ -290,18 +269,6 @@
     "hitKeyword": "BNK 공동 4위 도약",
     "hitAt": "2026-12-12T19:30:00+09:00",
     "leadMin": 4
-   },
-   {
-    "keyword": "미국 셧다운 임시예산안",
-    "hitKeyword": "미국 임시예산안 통과",
-    "hitAt": "2026-12-12T19:00:00+09:00",
-    "leadMin": 4973
-   },
-   {
-    "keyword": "BTS, 韓 가수 최초 1조원 돌파",
-    "hitKeyword": "BTS 투어 차트 1위",
-    "hitAt": "2026-12-12T19:00:00+09:00",
-    "leadMin": 276
    }
   ]
  }
