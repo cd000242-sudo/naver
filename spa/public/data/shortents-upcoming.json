@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T15:28:18.997Z",
+ "builtAt": "2026-12-12T15:38:22.491Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-12T14:07:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-12T14:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "파타야 고급 콘도서 30대 한국 여성 숨진 채 발견…도주한 20대 韓남성 ...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-12T15:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618151?sid=104"
+    },
     {
      "title": "태국 파타야 고급 콘도서 한국인 여성 사망…도주 20대 韓남성 붙잡혀",
      "press": "newsis.com",
@@ -33,12 +39,38 @@
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-12T14:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000971029?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "윤민수 아들 윤후 매니저",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T14:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "윤후, 광고로 번 돈 얼마길래…美 명문대 생활에도 경제적 독립",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-12T15:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004474677"
     },
     {
-     "title": "파타야 콘도서 한국인 추정 여성 사망‥도주했던 20대 한국인 체포",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-12T14:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541749?sid=104"
+     "title": "윤후, 최예빈과 공개연애 중인데 “송지아랑 친구 사이?” 홍현희 핑크...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-12T15:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196756"
+    },
+    {
+     "title": "윤후, '일일 매니저' 윤민수 립밤에 \"조금 당황스러웠어요\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T15:12:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789333"
     }
    ]
   },
@@ -47,30 +79,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 18,
-   "recent20": 12,
+   "articles90": 26,
+   "recent20": 14,
    "press": 6,
    "firstArticleAt": "2026-12-12T14:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[ST포토] 김진아, '모두모두 사랑해요'",
+     "title": "[ST포토] 김진아, '트로피 좋아'",
      "press": "stoo.com",
-     "publishedAt": "2026-12-12T15:24:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110344397198"
+     "publishedAt": "2026-12-12T15:36:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110345175392"
     },
     {
-     "title": "[ST포토] 트로피 들어올리는 김진아",
+     "title": "[ST포토] 김진아, 첫 우승 상금 4천만원",
      "press": "stoo.com",
-     "publishedAt": "2026-12-12T15:24:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110344265870"
+     "publishedAt": "2026-12-12T15:36:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110345052219"
     },
     {
-     "title": "[ST포토] 김진아, 짜릿한 우승 세리머니",
+     "title": "[ST포토] 우승 소감 말하는 김진아",
      "press": "stoo.com",
-     "publishedAt": "2026-12-12T15:22:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110344186286"
+     "publishedAt": "2026-12-12T15:34:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110344941035"
     }
    ]
   },
@@ -80,13 +112,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 0,
+   "articles90": 8,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-12T14:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘굿파트너2’ 한준우·이도윤, 친아빠와 키운아빠가 함께 딸 양육하기...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-12T15:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154655"
+    },
     {
      "title": "굿파트너2 유나, 아빠 배웅 거부…9회 예고",
      "press": "bntnews.co.kr",
@@ -98,50 +136,13 @@
      "press": "sports.khan.co.kr",
      "publishedAt": "2026-12-12T14:57:00.000Z",
      "link": "https://m.entertain.naver.com/article/144/0001154654"
-    },
-    {
-     "title": "\"네가 참았으면 정상 가정\" 지승현, 장나라에 '적반하장' 태도(굿파트너...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-12T14:42:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110340648669"
-    }
-   ]
-  },
-  {
-   "keyword": "윤문식",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T14:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "윤문식, 스님 있는 자리에서 \"자식 못 낳으면 역적\"···말실수 무마한...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-12T15:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652813"
-    },
-    {
-     "title": "윤문식, 재혼하려고 자녀들에게 집 6채씩 증여…\"정확히 3등분\" (동치미...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-12T15:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089479"
-    },
-    {
-     "title": "윤문식 엄청난 재력 공개... \"집 18채 보유, 아들·딸에게 6채씩 나눠줘...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-12T14:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000498079"
     }
    ]
   },
   {
    "keyword": "광주, K리그1 잔류 확정",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 4,
@@ -172,74 +173,43 @@
    ]
   },
   {
-   "keyword": "울산 조희대 탄핵 규탄",
+   "keyword": "윤문식",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-12T14:08:00.000Z",
+   "firstArticleAt": "2026-12-12T14:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대진연, 조희대 탄핵반대 시국선언 대학생들에 \"극우들의 난동, 학우들...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-12T14:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045456?sid=102"
+     "title": "윤문식, 스님 있는 자리에서 \"자식 못 낳으면 역적\"···말실수 무마한...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-12T15:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652813"
     },
     {
-     "title": "국민의힘 울산서 대규모 장외집회…“대법원장 탄핵안 즉각 기각해야”",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-12T14:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001237302?sid=100"
-    },
-    {
-     "title": "장동혁 \"대법원장 탄핵소추, 12·10 탄핵 내란...헌재 기각해야\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-12T14:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445932?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "윤민수 윤후 매니저 활동",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T14:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'가수 데뷔' 윤후, 군 입대로 美 대학 휴학…\"父 윤민수가 매니저 활동...",
-     "press": "tenasia.co.kr",
+     "title": "윤문식, 재혼하려고 자녀들에게 집 6채씩 증여…\"정확히 3등분\" (동치미...",
+     "press": "xportsnews.com",
      "publishedAt": "2026-12-12T15:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788688"
+     "link": "https://m.entertain.naver.com/article/311/0002089479"
     },
     {
-     "title": "윤민수, 子 윤후 매니저 나선 사연 \"김연아·손흥민 부모처럼\" (전참시)...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-12T14:57:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056174"
-    },
-    {
-     "title": "윤민수, 가수 데뷔한 아들 윤후 매니저 됐다 “김연아 손흥민과 똑같아...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T14:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196739"
+     "title": "윤문식 엄청난 재력 공개... \"집 18채 보유, 아들·딸에게 6채씩 나눠줘...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-12T14:59:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498079"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1319,
-  "matched": 581,
+  "flagged": 1318,
+  "matched": 579,
   "avgLeadMin": 501,
   "recent": [
    {
