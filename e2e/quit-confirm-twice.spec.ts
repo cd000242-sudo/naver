@@ -49,8 +49,14 @@ test('cancel one close, then [종료] on the next close really quits', async () 
   // The dialog's own button handler: the same dialogAPI.send the click runs (a synthetic click on the frameless,
   // transparent always-on-top dialog is unreliable under Playwright).
   const firstClosed = first.waitForEvent('close', { timeout: 15_000 });
-  await first.evaluate(() => (document.getElementById('btnCancel') as HTMLButtonElement).click());
+  // On macOS the IPC can close the dialog before Playwright receives the click result.
+  // Only accept this race when the dialog actually closes and the main window survives.
+  await first.evaluate(() => (document.getElementById('btnCancel') as HTMLButtonElement).click()).catch(error => {
+    if (!/Target page, context or browser has been closed/.test(String(error))) throw error;
+  });
   await firstClosed;
+  expect(first.isClosed()).toBe(true);
+  expect(mainPage.isClosed()).toBe(false);
 
   const second = await requestClose();
   const exited = app.waitForEvent('close', { timeout: 40_000 });
