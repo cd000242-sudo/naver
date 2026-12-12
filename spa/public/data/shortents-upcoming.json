@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T09:56:13.961Z",
+ "builtAt": "2026-12-12T10:06:17.970Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "대법원장 탄핵 반대",
@@ -16,106 +16,42 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 53,
-   "recent20": 9,
-   "press": 34,
-   "firstArticleAt": "2026-12-12T08:28:00.000Z",
+   "articles90": 54,
+   "recent20": 12,
+   "press": 31,
+   "firstArticleAt": "2026-12-12T08:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국민의힘, 울산서 “조희대 탄핵 즉각 기각하라”",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-12T09:54:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261212500156"
-    },
-    {
-     "title": "조희대 탄핵 놓고 여야 공방⋯與 “정당한 견제” 野 “독재의 서막”",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-12T09:54:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660056"
-    },
-    {
-     "title": "오세훈 시장, '조희대 탄핵반대' 서명운동 현장 방문",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-12T09:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561086?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "약수역 운전자 구속영장 신청",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 33,
-   "recent20": 3,
-   "press": 32,
-   "firstArticleAt": "2026-12-12T08:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰, 약수역 인도 돌진 사고 낸 60대 운전자 구속영장 신청",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-12T09:50:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456973"
-    },
-    {
-     "title": "‘3명 사상’ 서울 약수역 돌진사고 운전자 구속영장 신청",
+     "title": "‘탄핵반대 대학가 시국선언’에…민주 “정당한 견제”·국힘 “국민 ...",
      "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-12T09:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312067?sid=102"
+     "publishedAt": "2026-12-12T10:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312072?sid=100"
     },
     {
-     "title": "'약수역 2명 사망 사고' 낸 60대 남성 \"급발진\"주장…구속영장",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-12T09:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045448?sid=102"
+     "title": "울산 간 국힘 \"이게 진짜 탄핵 내란\"…오세훈 \"폭정·독재 못하게 싸우...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-12T10:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657003?sid=100"
+    },
+    {
+     "title": "\"침묵하지 말라\"…대학가 이어 고등학교 계정에서도 '조희대 탄핵' 비판",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-12T10:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657002?sid=102"
     }
    ]
   },
   {
-   "keyword": "광주",
-   "sources": [
-    "google"
-   ],
-   "articles90": 35,
-   "recent20": 2,
-   "press": 21,
-   "firstArticleAt": "2026-12-12T08:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'추가시간 동점골·연장 역전골' 광주, 이랜드 2-1로 꺾고 K리그1 잔류",
-     "press": "maniareport.com",
-     "publishedAt": "2026-12-12T09:50:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/425/0000216065"
-    },
-    {
-     "title": "반 흐룬스벤 득점에 환호하는 광주 선수들",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T09:46:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/001/0016495480"
-    },
-    {
-     "title": "전남광주 '겨울장마' 계속…13일 늦은 오후부터 또 비·강풍",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-12T09:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002470204?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "파타야서 한국인 여성 시신 발견",
+   "keyword": "파타야 여성 시신 발견",
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-12T08:30:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-12T08:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -140,14 +76,46 @@
    ]
   },
   {
+   "keyword": "광주, 극적 잔류 성공!",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-12T08:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'수원+수원FC+대구+광주' 2027시즌 K리그1 14개 구단 최종 확정…김천 상...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-12T09:00:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/477/0000643636"
+    },
+    {
+     "title": "극적 승리에 광주FC 팬 환호성",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T08:49:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/421/0009341510"
+    },
+    {
+     "title": "광주FC, 극적 K리그1 잔류",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T08:49:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/421/0009341509"
+    }
+   ]
+  },
+  {
    "keyword": "세르비아 폭발물 공장 폭발",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-12T08:28:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-12T08:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -168,6 +136,70 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-12T08:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003572032?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "대구과학고 시국선언",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T08:38:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'대구과학고 총학생회' 명의 曺탄핵 비판 글··· 학생회 \"우리가 올린...",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-12-12T09:34:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=564165"
+    },
+    {
+     "title": "고등학생들도 '시국선언'…대학가는 단체행동 예고",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T09:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935656?sid=161"
+    },
+    {
+     "title": "'조희대 탄핵 비판' 대구과학고 시국선언 알고보니…\"공식 논의 없었다...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-12T08:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045445?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "넥슨",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T09:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"'메이플스토리' 285레벨까지 단숨에\"…넥슨, 올 겨울 역대급 '버닝' 혜...",
+     "press": "apnews.kr",
+     "publishedAt": "2026-12-12T10:00:00.000Z",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054110"
+    },
+    {
+     "title": "넥슨 ‘메이플스토리’ 겨울 쇼케이스…캐릭터 최고 350레벨로 확장한다...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-12T09:56:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612120034?mtm_campaign=naver"
+    },
+    {
+     "title": "오버워치 '디바'가 메이플스토리 속으로...넥슨 \"겨울 업데이트로 필요...",
+     "press": "techm.kr",
+     "publishedAt": "2026-12-12T09:38:00.000Z",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158292"
     }
    ]
   },
@@ -206,69 +238,69 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1333,
-  "matched": 594,
-  "avgLeadMin": 520,
+  "flagged": 1332,
+  "matched": 602,
+  "avgLeadMin": 522,
   "recent": [
+   {
+    "keyword": "미국 셧다운 임시예산안",
+    "hitKeyword": "미국 임시예산안 통과",
+    "hitAt": "2026-12-12T19:00:00+09:00",
+    "leadMin": 4973
+   },
+   {
+    "keyword": "BTS, 韓 가수 최초 1조원 돌파",
+    "hitKeyword": "BTS 투어 차트 1위",
+    "hitAt": "2026-12-12T19:00:00+09:00",
+    "leadMin": 276
+   },
+   {
+    "keyword": "광주FC",
+    "hitKeyword": "광주FC K리그1 잔류",
+    "hitAt": "2026-12-12T19:00:00+09:00",
+    "leadMin": 145
+   },
+   {
+    "keyword": "광주 K리그1 잔류",
+    "hitKeyword": "광주FC K리그1 잔류",
+    "hitAt": "2026-12-12T19:00:00+09:00",
+    "leadMin": 94
+   },
+   {
+    "keyword": "광주, K리그1 잔류 성공!",
+    "hitKeyword": "광주FC K리그1 잔류",
+    "hitAt": "2026-12-12T19:00:00+09:00",
+    "leadMin": 64
+   },
+   {
+    "keyword": "광주, K리그1 잔류 성공",
+    "hitKeyword": "광주FC K리그1 잔류",
+    "hitAt": "2026-12-12T19:00:00+09:00",
+    "leadMin": 54
+   },
+   {
+    "keyword": "광주FC K리그1 잔류",
+    "hitKeyword": "광주FC K리그1 잔류",
+    "hitAt": "2026-12-12T19:00:00+09:00",
+    "leadMin": 24
+   },
+   {
+    "keyword": "약수역 운전자 구속영장 신청",
+    "hitKeyword": "약수역 돌진 영장 신청",
+    "hitAt": "2026-12-12T19:00:00+09:00",
+    "leadMin": 14
+   },
+   {
+    "keyword": "광주",
+    "hitKeyword": "광주FC K리그1 잔류",
+    "hitAt": "2026-12-12T19:00:00+09:00",
+    "leadMin": 4
+   },
    {
     "keyword": "이정규 감독 잔류",
     "hitKeyword": "이정규 잔류 후 발언",
     "hitAt": "2026-12-12T18:30:00+09:00",
     "leadMin": 34
-   },
-   {
-    "keyword": "세르비아 폭발물 공장 폭발",
-    "hitKeyword": "세르비아 공장 연쇄 폭발",
-    "hitAt": "2026-12-12T18:00:00+09:00",
-    "leadMin": 55
-   },
-   {
-    "keyword": "이재용 장녀 구글 입사",
-    "hitKeyword": "이원주 구글 입사",
-    "hitAt": "2026-12-12T18:00:00+09:00",
-    "leadMin": 14
-   },
-   {
-    "keyword": "삼성생명 신한은행 제압 공동 1위",
-    "hitKeyword": "신한은행 사쿠라 결장",
-    "hitAt": "2026-12-12T17:00:00+09:00",
-    "leadMin": 8509
-   },
-   {
-    "keyword": "신한은행 델라로사 영입",
-    "hitKeyword": "신한은행 사쿠라 결장",
-    "hitAt": "2026-12-12T17:00:00+09:00",
-    "leadMin": 3081
-   },
-   {
-    "keyword": "밀워키 이슬람 사원 총격",
-    "hitKeyword": "미국 이슬람 사원 총격",
-    "hitAt": "2026-12-12T17:00:00+09:00",
-    "leadMin": 85
-   },
-   {
-    "keyword": "nba",
-    "hitKeyword": "보스턴 NBA컵 우승",
-    "hitAt": "2026-12-12T16:30:00+09:00",
-    "leadMin": 1448
-   },
-   {
-    "keyword": "CU 개인정보 유출 497건",
-    "hitKeyword": "풀무원 개인정보 유출",
-    "hitAt": "2026-12-12T16:30:00+09:00",
-    "leadMin": 1344
-   },
-   {
-    "keyword": "웅진씽크빅 개인정보 유출",
-    "hitKeyword": "풀무원 개인정보 유출",
-    "hitAt": "2026-12-12T16:30:00+09:00",
-    "leadMin": 1193
-   },
-   {
-    "keyword": "은행",
-    "hitKeyword": "우리은행 9연패 탈출",
-    "hitAt": "2026-12-12T16:30:00+09:00",
-    "leadMin": 1112
    }
   ]
  }
