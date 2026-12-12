@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T12:17:05.596Z",
+ "builtAt": "2026-12-12T12:27:08.912Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "1254회 로또 당첨 번호",
    "sources": [
     "daum"
    ],
-   "articles90": 23,
+   "articles90": 30,
    "recent20": 13,
-   "press": 19,
+   "press": 25,
    "firstArticleAt": "2026-12-12T11:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "로또 1등 '14.6억'씩 20명…판매점 한 곳서만 수동 1등 5건",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T12:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341584?sid=102"
+     "title": "로또 1254회, 70억 당첨자 나왔나…1등 수동 5명 같은 판매점 '어디?'",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-12T12:26:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660065"
     },
     {
-     "title": "로또 1254회 당첨번호 조회···'73억 초대박 움켜쥐나'",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-12T12:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561090?sid=101"
+     "title": "1254회 로또 당첨번호 '24·33·36·39·41·43'…1등 20명, 각 14억6506만...",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-12T12:24:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96840"
     },
     {
-     "title": "1254회 로또 1등 20명…각 14.6억원씩·경기 10곳 최다 당첨 지역",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-12T12:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396030?sid=101"
+     "title": "로또 1254회 1등 20명…당첨금 각 14억6500만원",
+     "press": "kado.net",
+     "publishedAt": "2026-12-12T12:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000216614?sid=101"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
+   "articles90": 7,
+   "recent20": 2,
    "press": 5,
    "firstArticleAt": "2026-12-12T11:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'놀면 뭐하니?' 최예나·주우재, 투투 무대…고 김지훈 13주기에 다시 울...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-12T12:20:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851456"
+    },
     {
      "title": "최예나, 놀면 뭐하니 촬영장 셀카",
      "press": "topstarnews.net",
@@ -65,12 +71,6 @@
      "press": "sportsworldi.com",
      "publishedAt": "2026-12-12T11:47:00.000Z",
      "link": "https://m.entertain.naver.com/article/396/0000763565"
-    },
-    {
-     "title": "고 김지훈 13주기에 되살아난 투투…'놀면 뭐하니?' 최예나·주우재의 특...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-12T11:30:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851449"
     }
    ]
   },
@@ -107,6 +107,70 @@
    ]
   },
   {
+   "keyword": "최예나",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T11:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'놀면 뭐하니?' 최예나·주우재, 투투 무대…고 김지훈 13주기에 다시 울...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-12T12:20:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851456"
+    },
+    {
+     "title": "최예나, 놀면 뭐하니 촬영장 셀카",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-12T12:16:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299690"
+    },
+    {
+     "title": "고 김지훈 13주기에 되살아난 투투…'놀면 뭐하니?' 최예나·주우재의 특...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-12T11:30:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851449"
+    }
+   ]
+  },
+  {
+   "keyword": "제주항공 참사 합동천도재",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T11:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "제주항공 참사 2주기 앞두고 합동천도재…유가족 \"아직 진실 찾지 못해...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-12T12:20:00.000Z",
+     "link": "https://www.ajunews.com/view/20261212211702995"
+    },
+    {
+     "title": "제주항공 참사 2주기 앞두고 오늘(12일) 무안공항에서 합동 천도재",
+     "press": "kjmbc.co.kr",
+     "publishedAt": "2026-12-12T11:40:00.000Z",
+     "link": "https://kjmbc.co.kr/NewsArticle/1549954"
+    },
+    {
+     "title": "12·29 여객기 참사 2주기 앞두고 무안공항에서 합동 천도재",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-12T11:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445905?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "로몬",
    "sources": [
     "google"
@@ -135,38 +199,6 @@
      "press": "newsen.com",
      "publishedAt": "2026-12-12T11:47:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001196658"
-    }
-   ]
-  },
-  {
-   "keyword": "최예나",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T11:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "최예나, 놀면 뭐하니 촬영장 셀카",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-12T12:16:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299690"
-    },
-    {
-     "title": "고 김지훈 13주기에 되살아난 투투…'놀면 뭐하니?' 최예나·주우재의 특...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-12T11:30:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851449"
-    },
-    {
-     "title": "주우재, 최예나에 90년대 춤 전수까지..투투 완벽 재현 [놀면뭐하니][★...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-12T11:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003494988"
     }
    ]
   },
@@ -239,8 +271,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1322,
-  "matched": 589,
+  "flagged": 1318,
+  "matched": 588,
   "avgLeadMin": 514,
   "recent": [
    {
