@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T10:06:17.970Z",
+ "builtAt": "2026-12-12T10:16:23.019Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "대법원장 탄핵 반대",
@@ -16,30 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 54,
-   "recent20": 12,
-   "press": 31,
-   "firstArticleAt": "2026-12-12T08:37:00.000Z",
+   "articles90": 50,
+   "recent20": 10,
+   "press": 32,
+   "firstArticleAt": "2026-12-12T08:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘탄핵반대 대학가 시국선언’에…민주 “정당한 견제”·국힘 “국민 ...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-12T10:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312072?sid=100"
+     "title": "계엄 규탄했던 대학생들, 이번엔 \"조희대 탄핵 반대\"",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-12T10:14:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467373"
     },
     {
-     "title": "울산 간 국힘 \"이게 진짜 탄핵 내란\"…오세훈 \"폭정·독재 못하게 싸우...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-12T10:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657003?sid=100"
+     "title": "장동혁 \"형이 보낸 탄핵안, 동생 헌재가 판결\"…울산서 5천명 규탄",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-12T10:12:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889055"
     },
     {
-     "title": "\"침묵하지 말라\"…대학가 이어 고등학교 계정에서도 '조희대 탄핵' 비판",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-12T10:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657002?sid=102"
+     "title": "조희대 탄핵 놓고 공방 격화…국힘 \"헌정 유린\" vs 민주 \"계엄 사과부터...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-12T10:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561087?sid=100"
     }
    ]
   },
@@ -49,7 +49,7 @@
     "nate"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-12T08:53:00.000Z",
    "exclusive": false,
@@ -62,7 +62,7 @@
      "link": "https://n.news.naver.com/mnews/article/021/0002839563?sid=104"
     },
     {
-     "title": "태국 파타야서 한국 여성 숨진 채 발견…20대 韓 남성 체포",
+     "title": "파타야 콘도서 韓 여성 숨져…2주간 시신 옆에서 지낸 남성 체포",
      "press": "donga.com",
      "publishedAt": "2026-12-12T09:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003769302?sid=104"
@@ -76,14 +76,142 @@
    ]
   },
   {
+   "keyword": "세르비아 폭발물 공장 폭발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-12T08:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "세르비아 폭약 공장서 연쇄 폭발…700명 부상·사망자 발생",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T10:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341544?sid=104"
+    },
+    {
+     "title": "세르비아 폭약 공장 폭발 600여명 부상…소방관 등 다수 사망",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T10:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379644?sid=104"
+    },
+    {
+     "title": "세르비아 군수공장 연쇄 폭발 참사…부상자 최대 600명 이상 추정",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-12T09:24:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851403"
+    }
+   ]
+  },
+  {
+   "keyword": "넥슨",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T09:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "넥슨 '휙' 국내 시험 운영…메이플스토리 월드에서 AI로 게임·웹툰 만든...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-12T10:10:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851412"
+    },
+    {
+     "title": "\"'메이플스토리' 285레벨까지 단숨에\"…넥슨, 올 겨울 역대급 '버닝' 혜...",
+     "press": "apnews.kr",
+     "publishedAt": "2026-12-12T10:00:00.000Z",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054110"
+    },
+    {
+     "title": "넥슨 ‘메이플스토리’ 겨울 쇼케이스…캐릭터 최고 350레벨로 확장한다...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-12T09:56:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612120034?mtm_campaign=naver"
+    }
+   ]
+  },
+  {
+   "keyword": "신성 불후의 명곡",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T09:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "신성, 어머니께 바친 '모란동백'…\"많이 웃고 행복하셨으면 좋겠어요\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T09:52:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789300"
+    },
+    {
+     "title": "신성, 12년 만에 어머니께 노래 바치며 눈물... \"위암 4기 아버지 간병에...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-12T09:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498067"
+    },
+    {
+     "title": "불후의 명곡 성리, 이찬원x하루",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-12T09:04:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612120122"
+    }
+   ]
+  },
+  {
+   "keyword": "조국",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T09:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한술 더 뜬 조국 \"법원행정처 폐지 적기\"…'중국 출장' 서영교, 논란 일...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-12T10:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657004?sid=100"
+    },
+    {
+     "title": "조국 \"제2·제3 조희대 등장할 수도⋯법원행정처도 폐지\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-12T09:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001083455?sid=100"
+    },
+    {
+     "title": "조국 “대법원장 직무정지된 지금이 골든타임”…與에 법원행정처 폐지...",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-12T09:36:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261212024392387"
+    }
+   ]
+  },
+  {
    "keyword": "광주, 극적 잔류 성공!",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T08:43:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-12T08:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -106,141 +234,13 @@
      "link": "https://m.sports.naver.com/kfootball/article/421/0009341509"
     }
    ]
-  },
-  {
-   "keyword": "세르비아 폭발물 공장 폭발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T08:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "세르비아 군수공장 연쇄 폭발 참사…부상자 최대 600명 이상 추정",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-12T09:24:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851403"
-    },
-    {
-     "title": "세르비아 폭발물 제조공장서 대규모 폭발로 300여명 부상",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-12T08:58:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456968"
-    },
-    {
-     "title": "세르비아 폭발물 공장서 대규모 폭발…수백명 부상·주민 대피령",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-12T08:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572032?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "대구과학고 시국선언",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T08:38:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'대구과학고 총학생회' 명의 曺탄핵 비판 글··· 학생회 \"우리가 올린...",
-     "press": "dkilbo.com",
-     "publishedAt": "2026-12-12T09:34:00.000Z",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=564165"
-    },
-    {
-     "title": "고등학생들도 '시국선언'…대학가는 단체행동 예고",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T09:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935656?sid=161"
-    },
-    {
-     "title": "'조희대 탄핵 비판' 대구과학고 시국선언 알고보니…\"공식 논의 없었다...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-12T08:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045445?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "넥슨",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T09:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"'메이플스토리' 285레벨까지 단숨에\"…넥슨, 올 겨울 역대급 '버닝' 혜...",
-     "press": "apnews.kr",
-     "publishedAt": "2026-12-12T10:00:00.000Z",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054110"
-    },
-    {
-     "title": "넥슨 ‘메이플스토리’ 겨울 쇼케이스…캐릭터 최고 350레벨로 확장한다...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-12T09:56:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612120034?mtm_campaign=naver"
-    },
-    {
-     "title": "오버워치 '디바'가 메이플스토리 속으로...넥슨 \"겨울 업데이트로 필요...",
-     "press": "techm.kr",
-     "publishedAt": "2026-12-12T09:38:00.000Z",
-     "link": "https://www.techm.kr/news/articleView.html?idxno=158292"
-    }
-   ]
-  },
-  {
-   "keyword": "조국",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T08:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조국 \"제2·제3 조희대 등장할 수도⋯법원행정처도 폐지\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-12T09:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001083455?sid=100"
-    },
-    {
-     "title": "조국 “대법원장 직무정지된 지금이 골든타임”…與에 법원행정처 폐지...",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-12T09:36:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261212024392387"
-    },
-    {
-     "title": "조희대 탄핵 외치더니 이번엔 '법원행정처 폐지'...조국의 잇단 훈수, 노...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-12T08:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087938?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1332,
-  "matched": 602,
-  "avgLeadMin": 522,
+  "matched": 601,
+  "avgLeadMin": 523,
   "recent": [
    {
     "keyword": "미국 셧다운 임시예산안",
