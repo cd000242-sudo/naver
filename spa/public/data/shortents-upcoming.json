@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T00:32:23.777Z",
+ "builtAt": "2026-12-12T00:42:27.704Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "트럼프 푸틴 휴전 합의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-11T23:05:00.000Z",
+   "articles90": 18,
+   "recent20": 6,
+   "press": 17,
+   "firstArticleAt": "2026-12-11T23:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "3404명 포로 맞교환에 세 차례 휴전 합의…성탄절 전날 밤 '러-우 기적'...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-12T00:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424304?sid=104"
+     "title": "젤렌스키도 성탄·새해 휴전 동의 “지속적 평화 협상 기회”",
+     "press": "busan.com",
+     "publishedAt": "2026-12-12T00:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411482?sid=102"
     },
     {
-     "title": "젤렌스키 \"성탄·새해 휴전 동의…지속적 평화 협상 기회\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-12T00:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982336?sid=104"
+     "title": "트럼프 \"푸틴, 연말연시 두 차례 우크라 휴전 동의\"",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-12T00:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370504?sid=104"
     },
     {
-     "title": "러·우크라, 트럼프 중재로 연말연초 두 차례 휴전…포로 3404명 교환",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-12T00:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165667?sid=104"
+     "title": "트럼프 \"푸틴, 러시아·우크라이나 두 차례 휴전에 동의\"…포로 3,404명 ...",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-12T00:36:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=406437"
     }
    ]
   },
@@ -47,13 +47,83 @@
    "sources": [
     "daum"
    ],
+   "articles90": 11,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-11T23:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'런닝맨' 의리 빛났다… 유재석 사회·김종국 축가로 완성된 지예은♥바...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-12T00:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498037"
+    },
+    {
+     "title": "\"가장 소중한 사람\" 지예은·바타, 유재석 사회로 오늘(12일) 결혼",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-12T00:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000525237"
+    },
+    {
+     "title": "지예은·바타, 오늘(12일) 결혼… 유재석 사회·김종국 축가",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-12T00:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000970985"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 강남군 봉사소 참석",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 41,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-11T23:14:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은, 방중 후 첫 행보로 지방 공장 준공식 참석… 주애·리설주 동행",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-12T00:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014972?sid=100"
+    },
+    {
+     "title": "김정은, 올해 첫 지방공장 준공식…“지역경제 자립발전 추동”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-12T00:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312000?sid=100"
+    },
+    {
+     "title": "김정은 올해 첫 지방공장 준공식 참석...자립발전 강조",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T23:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445743?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "지예은♥바타 오늘 결혼합니다",
+   "sources": [
+    "nate"
+   ],
    "articles90": 9,
-   "recent20": 1,
+   "recent20": 2,
    "press": 9,
    "firstArticleAt": "2026-12-11T23:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"가장 소중한 사람\" 지예은·바타, 유재석 사회로 오늘(12일) 결혼",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-12T00:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000525237"
+    },
     {
      "title": "지예은·바타, 오늘(12일) 결혼… 유재석 사회·김종국 축가",
      "press": "hankookilbo.com",
@@ -65,44 +135,6 @@
      "press": "insight.co.kr",
      "publishedAt": "2026-12-11T23:54:00.000Z",
      "link": "https://www.insight.co.kr/news/585867"
-    },
-    {
-     "title": "지예은♥바타, 12일 백년가약…유재석 사회·김종국 축가 '런닝맨' 의리",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-11T23:52:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851337"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 강남군 봉사소 참석",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 39,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T23:14:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은 올해 첫 지방공장 준공식 참석...자립발전 강조",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-11T23:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445743?sid=100"
-    },
-    {
-     "title": "김정은, 핵보유국 지위 공고화 속 경제발전…중국식 시장경제로 가나",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-11T23:52:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299373"
-    },
-    {
-     "title": "北 김정은, 강남군 종합봉사소 찾아 상업시설 점검",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T23:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341271?sid=100"
     }
    ]
   },
@@ -111,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 6,
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
    "firstArticleAt": "2026-12-11T23:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "해킹에 정부 전산망까지 멈춘 美…트럼프 “보안 강화”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-12T00:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211196?sid=104"
+    },
     {
      "title": "트럼프, 빅테크 뚫은 AI 해킹 공세에 연방·주정부 사이버보안 총점검·...",
      "press": "fnnews.com",
@@ -129,92 +167,59 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-11T23:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000935529?sid=104"
-    },
-    {
-     "title": "실업급여시스템 AI 공격에…美 메릴랜드주 '비상사태' 선포",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935520?sid=104"
     }
    ]
   },
   {
    "keyword": "굿파트너 2",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T23:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘굿파트너2’ 14.8% 또 자체 최고 찍었다…장나라, 김지상 두 번째 배신...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-12T00:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763513"
-    },
-    {
-     "title": "‘굿파트너2’ 시청률, 또 자체 최고 경신 金 전체 1위",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-11T23:54:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306557"
-    },
-    {
-     "title": "장나라·김혜윤, 흥행도 '굿파트너'…시즌2 14.8% 또 자체 최고 경신 [N시...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T23:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009341286"
-    }
-   ]
-  },
-  {
-   "keyword": "장나라 14.8% 최고 경신",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T23:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘굿파트너2’ 14.8% 또 자체 최고 찍었다…장나라, 김지상 두 번째 배신...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-12T00:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763513"
-    },
-    {
-     "title": "‘굿파트너2’ 시청률, 또 자체 최고 경신 金 전체 1위",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-11T23:54:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306557"
-    },
-    {
-     "title": "장나라·김혜윤, 흥행도 '굿파트너'…시즌2 14.8% 또 자체 최고 경신 [N시...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T23:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009341286"
-    }
-   ]
-  },
-  {
-   "keyword": "김주형-유해란 공동 3위",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
    "recent20": 1,
-   "press": 5,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T23:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'굿파트너2', 시청률 14.8% 기록…또 자체 최고 경신[시청률 VS.]",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-12T00:38:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797035486532490006"
+    },
+    {
+     "title": "‘굿파트너2’ 14.8% 또 자체 최고 찍었다…장나라, 김지상 두 번째 배신...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-12T00:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763513"
+    },
+    {
+     "title": "‘굿파트너2’ 시청률, 또 자체 최고 경신 金 전체 1위",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-11T23:54:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306557"
+    }
+   ]
+  },
+  {
+   "keyword": "유해란",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-11T23:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김주형-유해란, PGA·LPGA 혼성 대회 첫날 공동 3위…선두와 1타 차",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T00:37:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/003/0014379304"
+    },
     {
      "title": "김주형·유해란, 13언더파 합작…새로운 조합의 찰떡 호흡",
      "press": "edaily.co.kr",
@@ -226,45 +231,38 @@
      "press": "jnilbo.com",
      "publishedAt": "2026-12-12T00:02:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092594"
-    },
-    {
-     "title": "김주형-유해란, 혼성 골프대회 첫날 1타차 선두 추격",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-11T23:52:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/016/0002736067"
     }
    ]
   },
   {
-   "keyword": "신의 구슬",
+   "keyword": "장나라 14.8% 최고 경신",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T23:42:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-11T23:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "하윤경, 호송대 길잡이인데 멱살 잡혔다 '정체 뭐길래?' ('신의 구슬')",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-12T00:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411519"
+     "title": "'굿파트너2', 시청률 14.8% 기록…또 자체 최고 경신[시청률 VS.]",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-12T00:38:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797035486532490006"
     },
     {
-     "title": "‘신의 구슬’ 하윤경이 수상하다…쫓기고 찢기는 호송대",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-11T23:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001154598"
+     "title": "‘굿파트너2’ 14.8% 또 자체 최고 찍었다…장나라, 김지상 두 번째 배신...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-12T00:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763513"
     },
     {
-     "title": "신의구슬, 하윤경의 과거",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-11T23:48:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612120061"
+     "title": "‘굿파트너2’ 시청률, 또 자체 최고 경신 金 전체 1위",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-11T23:54:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306557"
     }
    ]
   },
@@ -274,12 +272,18 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T23:12:00.000Z",
-   "exclusive": true,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T23:26:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"손흥민 적극 추천\" 오현규, 韓 역대 16호 프리미어리거 등극 기회인가...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-12T00:35:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/076/0004474548"
+    },
     {
      "title": "\"손흥민과 함께해 기대된다\"…'MLS 우승 경력' LAFC 신임 감독, 유럽 무...",
      "press": "mydaily.co.kr",
@@ -291,44 +295,38 @@
      "press": "newdaily.co.kr",
      "publishedAt": "2026-12-11T23:46:00.000Z",
      "link": "https://www.newdaily.co.kr/site/data/html/2026/12/12/2026121250021.html"
-    },
-    {
-     "title": "'손흥민의 팀' 토트넘, 드디어 후계자 승계 작업 성공...'에이스' 매디슨...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-11T23:35:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/076/0004474539"
     }
    ]
   },
   {
-   "keyword": "상장",
+   "keyword": "옷",
    "sources": [
     "google"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-11T23:08:00.000Z",
+   "firstArticleAt": "2026-12-11T23:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[주간 IPO] 제논·엠디에스코리아 등 4곳 청약…다비오 등 2곳 상장",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-12T00:02:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2659839"
+     "title": "[인터뷰] 익숙한 옷에 새 파장을, 뉴웨이브보이즈",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-12T00:34:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945235"
     },
     {
-     "title": "“상장이 시작인데”…‘우량기업’ 낙인으로 막힌 자금줄, 도전 포기해...",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-11T23:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136264?sid=101"
+     "title": "단연코 얼죽코, 딱 떨어지는 어깨선이라면[박민지 디자이너의 옷 잘 입...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-12T00:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488547?sid=103"
     },
     {
-     "title": "우회 칩 단속 강화에 흔들리는 중국 AI 내년 YMCT 상장 운명은",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-11T23:08:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449285"
+     "title": "김가연, 클래스 달랐던 광주 금수저 “양장점서 옷 맞춰입고, 운전기사...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-11T23:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196486"
     }
    ]
   }
@@ -336,9 +334,15 @@
  "hitRate": {
   "days": 7,
   "flagged": 1335,
-  "matched": 608,
-  "avgLeadMin": 528,
+  "matched": 607,
+  "avgLeadMin": 529,
   "recent": [
+   {
+    "keyword": "뉴욕증시 혼조 마감",
+    "hitKeyword": "뉴욕증시 혼조 마감",
+    "hitAt": "2026-12-12T09:30:00+09:00",
+    "leadMin": 68
+   },
    {
     "keyword": "러시아 우크라이나 공습",
     "hitKeyword": "우크라이나 버스 피격",
@@ -392,12 +396,6 @@
     "hitKeyword": "12월 12일 띠별 운세",
     "hitAt": "2026-12-12T08:30:00+09:00",
     "leadMin": 89
-   },
-   {
-    "keyword": "굿파트너 2",
-    "hitKeyword": "굿파트너2 7회 방영",
-    "hitAt": "2026-12-12T08:30:00+09:00",
-    "leadMin": 78
    }
   ]
  }
