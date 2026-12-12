@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T13:57:47.363Z",
+ "builtAt": "2026-12-12T14:07:50.598Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "20대 졸업생 고등학교 침입",
@@ -18,10 +18,16 @@
    "articles90": 17,
    "recent20": 1,
    "press": 17,
-   "firstArticleAt": "2026-12-12T12:31:00.000Z",
+   "firstArticleAt": "2026-12-12T12:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "양천구 고등학교 침입 20대 졸업생 체포…스토킹 혐의 적용 이유는?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-12T14:06:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299701"
+    },
     {
      "title": "둔기 들고 모교 침입한 20대…경찰, 구속영장 신청",
      "press": "news1.kr",
@@ -33,12 +39,6 @@
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-12T13:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000971027?sid=102"
-    },
-    {
-     "title": "양천구서 둔기 들고 고등학교 침입한 20대 구속영장 신청",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-12T13:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410094?sid=102"
     }
    ]
   },
@@ -48,12 +48,18 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 3,
+   "recent20": 4,
    "press": 6,
-   "firstArticleAt": "2026-12-12T12:28:00.000Z",
+   "firstArticleAt": "2026-12-12T13:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "세르비아 폭약공장 연쇄 폭발 '700여명 부상'",
+     "press": "safetimes.co.kr",
+     "publishedAt": "2026-12-12T14:00:00.000Z",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248522"
+    },
     {
      "title": "세르비아 폭약 공장서 연쇄 폭발…최소 11명 사망·1600명 부상(종합)",
      "press": "news1.kr",
@@ -65,22 +71,16 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-12T13:52:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002445924?sid=104"
-    },
-    {
-     "title": "세르비아 폭발물 공장 대규모 연쇄 폭발…최소 11명 사망·1600여명 부상",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-12T13:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165739?sid=104"
     }
    ]
   },
   {
    "keyword": "울산 조희대 탄핵 규탄",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-12T12:44:00.000Z",
    "exclusive": false,
@@ -107,13 +107,45 @@
    ]
   },
   {
+   "keyword": "서은수",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-12T12:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서은수, 김우빈 독설에 야구 배트 들었다 \"네 방식은 완전 틀려먹었어\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T13:52:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789326"
+    },
+    {
+     "title": "서은수, 김우빈 퇴부서 즉각 처리 지시에 \"여긴 네 야구 교실 아냐\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T13:12:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789323"
+    },
+    {
+     "title": "김우빈vs서은수, 과격한 대립 시작... \"서은수, 야구 배트 들고 김우빈 ...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-12T13:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498074"
+    }
+   ]
+  },
+  {
    "keyword": "기프트",
    "sources": [
     "signal.bz",
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-12T12:56:00.000Z",
    "exclusive": false,
@@ -142,10 +174,22 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1319,
+  "flagged": 1317,
   "matched": 585,
   "avgLeadMin": 504,
   "recent": [
+   {
+    "keyword": "굿파트너 2",
+    "hitKeyword": "굿파트너2 시청률 경신",
+    "hitAt": "2026-12-12T23:00:00+09:00",
+    "leadMin": 576
+   },
+   {
+    "keyword": "20대 졸업생 둔기 침입",
+    "hitKeyword": "양천구 고교 둔기 침입",
+    "hitAt": "2026-12-12T23:00:00+09:00",
+    "leadMin": 22
+   },
    {
     "keyword": "사랑이 온다",
     "hitKeyword": "사랑이 온다 환청 오열",
@@ -193,18 +237,6 @@
     "hitKeyword": "세르비아 폭약 공장 폭발",
     "hitAt": "2026-12-12T21:00:00+09:00",
     "leadMin": 144
-   },
-   {
-    "keyword": "풀무원 개인정보 유출",
-    "hitKeyword": "풀무원 개인정보 유출",
-    "hitAt": "2026-12-12T21:00:00+09:00",
-    "leadMin": 23
-   },
-   {
-    "keyword": "한준호 실력 자부심 송구",
-    "hitKeyword": "왕즈이 승리 자부심",
-    "hitAt": "2026-12-12T20:30:00+09:00",
-    "leadMin": 2172
    }
   ]
  }
