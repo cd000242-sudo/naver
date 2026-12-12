@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T22:40:43.209Z",
+ "builtAt": "2026-12-12T22:50:47.114Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,67 +11,34 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "조희대 탄핵",
+   "keyword": "북한 김정은 식료설비종합공장",
    "sources": [
-    "daum"
-   ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-12T21:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "오세훈, 조희대 탄핵에 \"폭정·독재\" 비판하며 반대 서명",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-12T22:35:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092687"
-    },
-    {
-     "title": "헌정사상 첫 대법원장 탄핵심판…헌재, 조희대 정년퇴임 전에 결론 낼까",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-12T22:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005777000?sid=102"
-    },
-    {
-     "title": "국힘, 울산서 규탄대회…민주, 탄핵 당위성 강조",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-12T22:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410100?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "월드투어 파이널스 이소희-백하나",
-   "sources": [
-    "signal.bz",
     "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T21:15:00.000Z",
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T22:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'243회 혈투 끝 왕중왕전 3연패 무산' 배드민턴 이소희, 16년 정든 태극...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-12T22:28:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436625"
-    },
-    {
-     "title": "배드민턴 여자복식 간판 이소희, 16년 정든 태극마크 내려놓는다",
+     "title": "김정은, 연이틀 경제 행보…식료설비공장서 \"국산화비중 늘려야\"",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T21:58:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/422/0000935686"
+     "publishedAt": "2026-12-12T22:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935689?sid=100"
     },
     {
-     "title": "여자복식 간판 이소희, 배드민턴 대표팀 은퇴…BWF 파이널스 동메달로 ...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-12T21:28:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299724"
+     "title": "김정은, 식료설비 생산 확대 주문…국산화 비중 제고 강조",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-12T22:44:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612130741375076204ead0791_12"
+    },
+    {
+     "title": "김정은, 식료설비공장 현지지도 \"국산화비중 지속적으로 늘려야\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-12T22:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016495697?sid=100"
     }
    ]
   },
@@ -80,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T21:16:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-12T21:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -106,13 +73,46 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002445988?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "월드투어 파이널스 이소희-백하나",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T21:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'243회 혈투 끝 왕중왕전 3연패 무산' 배드민턴 이소희, 16년 정든 태극...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-12T22:28:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436625"
+    },
+    {
+     "title": "배드민턴 여자복식 간판 이소희, 16년 정든 태극마크 내려놓는다",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T21:58:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/422/0000935686"
+    },
+    {
+     "title": "여자복식 간판 이소희, 배드민턴 대표팀 은퇴…BWF 파이널스 동메달로 ...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-12T21:28:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299724"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1314,
-  "matched": 580,
-  "avgLeadMin": 510,
+  "flagged": 1313,
+  "matched": 578,
+  "avgLeadMin": 511,
   "recent": [
    {
     "keyword": "굿파트너 2",
