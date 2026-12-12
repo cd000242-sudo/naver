@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T00:02:13.019Z",
+ "builtAt": "2026-12-12T00:12:17.190Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "뉴욕증시 혼조 마감",
+   "keyword": "트럼프 푸틴 휴전 합의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-11T22:35:00.000Z",
+   "articles90": 15,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-11T22:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "뉴욕증시, 기술주 저가매수 유입…나스닥 1.1↑",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-11T23:54:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322033"
+     "title": "러·우 연말 휴전 합의…키이우 폭발 변수",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-12T00:08:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906478"
     },
     {
-     "title": "뉴욕증시, 유가 급락·AI주 반등에 혼조 마감…나스닥 1.09% 상승",
-     "press": "thefairnews.co.kr",
-     "publishedAt": "2026-12-11T23:46:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97416"
+     "title": "젤렌스키 \"성탄·새해 휴전 동의…지속적인 평화 협상 기회\"",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-11T23:48:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890482"
     },
     {
-     "title": "[뉴욕마켓워치] 유가 6% 급락에 인플레 우려 후퇴…주식 혼조·채권↑달...",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-11T23:42:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449290"
+     "title": "트럼프 \"푸틴, 휴전 동의\"…우크라 입장 불분명",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T23:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935528?sid=104"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "nate"
    ],
    "articles90": 10,
-   "recent20": 3,
+   "recent20": 1,
    "press": 10,
    "firstArticleAt": "2026-12-11T22:56:00.000Z",
    "exclusive": false,
@@ -75,12 +75,239 @@
    ]
   },
   {
-   "keyword": "신의 구슬",
+   "keyword": "굿파트너 2",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-11T22:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘굿파트너2’ 시청률, 또 자체 최고 경신 金 전체 1위",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-11T23:54:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306557"
+    },
+    {
+     "title": "장나라·김혜윤, 흥행도 '굿파트너'…시즌2 14.8% 또 자체 최고 경신 [N시...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T23:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009341286"
+    },
+    {
+     "title": "‘굿파트너2’ 장나라·김혜윤, ‘이혼 지연’ 계획 성공..최고 16.4% 자...",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-11T23:44:00.000Z",
+     "link": "http://www.breaknews.com/1259362"
+    }
+   ]
+  },
+  {
+   "keyword": "지예은 바타, 오늘 결혼식",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-11T22:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "지예은♥바타, 공개 열애 8개월 만에 오늘(12일) 결혼... 유재석 사회·...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-11T23:54:00.000Z",
+     "link": "https://www.insight.co.kr/news/585867"
+    },
+    {
+     "title": "지예은·위댐보이즈 바타, 오늘(12일) 비공개 결혼",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-11T23:32:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779922"
+    },
+    {
+     "title": "‘동갑내기’ 지예은·바타, 오늘(12일) 결혼…유재석 사회·김종국 축가",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-11T23:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005776876"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 공장 준공식",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 44,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T22:43:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은 올해 첫 지방공장 준공식 참석...자립발전 강조",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-11T23:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445743?sid=100"
+    },
+    {
+     "title": "김정은, 핵보유국 지위 공고화 속 경제발전…중국식 시장경제로 가나",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-11T23:52:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299373"
+    },
+    {
+     "title": "김정은, 새로 준공된 강남군 종합봉사소 시찰",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T23:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341273?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 AI 해킹 대응",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T22:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프, 미국 'AI 해킹' 비상에 사이버보안 점검 지시",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T23:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935529?sid=104"
+    },
+    {
+     "title": "실업급여시스템 AI 공격에…美 메릴랜드주 '비상사태' 선포",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T23:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935520?sid=104"
+    },
+    {
+     "title": "AI 해킹에 美 주정부 행정망 마비…메릴랜드 비상사태 선포",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-11T23:36:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124035"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 청문회 사과",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 6,
    "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T22:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김유정 \"한준호 장관 되면 정부 청년정책 무슨 의미 있겠나?[한판승부]",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-12T00:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219542?sid=100"
+    },
+    {
+     "title": "한준호 “부끄러움까지 말씀드렸어야”...민주당 의원들에 사과 문자",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-11T23:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136265?sid=100"
+    },
+    {
+     "title": "한준호, 민주당 의원들에 사과 문자 보내며 정면 돌파 모색",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-11T23:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618094?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "gpt 6.3",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T22:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "오픈AI, GPT-6.3 아스트라 전격 공개…24시간 지속 추론으로 AI 경쟁 격화",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-12T00:08:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851338"
+    },
+    {
+     "title": "오픈AI 'GPT-6.3 아스트라' 공개…영상·음성 직접 이해",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T00:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341294?sid=105"
+    },
+    {
+     "title": "오픈AI, 24시간 혼자 일하는 ‘GPT-6.3’ 출시…챗GPT 사용량 3배",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-11T23:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424289?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "이소희",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T23:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "배드민턴 백하나-이소희, 왕중왕전 준결승 진출…3연패 도전 계속",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T00:05:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014379289"
+    },
+    {
+     "title": "'왕중왕전' 3연패 겨냥…배드민턴 이소희·백하나 4강행",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T00:03:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/422/0000935537"
+    },
+    {
+     "title": "이소희 백하나에게 달려와 덜컥 안긴 상대 팀…웃음바다 된 믹스트존 현...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-11T23:00:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/056/0012311992"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-11T23:42:00.000Z",
    "exclusive": false,
@@ -105,143 +332,32 @@
      "link": "https://www.slist.kr/news/articleView.html?idxno=789208"
     }
    ]
-  },
-  {
-   "keyword": "한준호 청문회 사과",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T22:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 “부끄러움까지 말씀드렸어야”...민주당 의원들에 사과 문자",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-11T23:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136265?sid=100"
-    },
-    {
-     "title": "한준호, 민주당 의원들에 사과 문자 보내며 정면 돌파 모색",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-11T23:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618094?sid=100"
-    },
-    {
-     "title": "한준호 \"형님, 심려 끼쳐 송구\"...與 의원들에 돌린 사과 문자",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-11T23:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001275955?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "필라델피아 반도체 지수",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T22:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[뉴욕증시] 기술주 반등 '혼조', 반도체 4.2%↑···유가 급락·항공주...",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-12-11T23:17:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645627"
-    },
-    {
-     "title": "뉴욕증시, 반도체 저가매수에 나스닥 1%↑…다우는 약보합",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-11T23:14:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612120002"
-    },
-    {
-     "title": "반도체 반등에 나스닥 1.09% 상승, 유가 6% 급락에 다우는 하락",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-11T22:50:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779906"
-    }
-   ]
-  },
-  {
-   "keyword": "gpt 6.3",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T22:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "오픈AI, 24시간 혼자 일하는 ‘GPT-6.3’ 출시…챗GPT 사용량 3배",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-11T23:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424289?sid=105"
-    },
-    {
-     "title": "“24시간 넘게 혼자 일하는 AI 나왔다”…오픈AI, 3주 만에 새 GPT 공개",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-11T23:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839523?sid=104"
-    },
-    {
-     "title": "오픈AI, 최첨단 AI 'GPT-6.3 아스트라' 출시...\"하루 이상 자율작업\"",
-     "press": "opinionnews.co.kr",
-     "publishedAt": "2026-12-11T22:56:00.000Z",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148269"
-    }
-   ]
-  },
-  {
-   "keyword": "내부 둘러보는 김정은",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-11T22:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강남군식료공장 내부 둘러보는 김정은",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T22:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016495107?sid=100"
-    },
-    {
-     "title": "[이슈&한반도] 김정은은 중국·경제단은 러시아…“실리 극대화” 외",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-11T22:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012311993?sid=100"
-    },
-    {
-     "title": "강남군 경공업 공장 내부 둘러보는 김정은",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-11T22:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016495094?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1332,
-  "matched": 608,
-  "avgLeadMin": 527,
+  "flagged": 1334,
+  "matched": 610,
+  "avgLeadMin": 526,
   "recent": [
+   {
+    "keyword": "러시아 우크라이나 공습",
+    "hitKeyword": "우크라이나 버스 피격",
+    "hitAt": "2026-12-12T09:00:00+09:00",
+    "leadMin": 712
+   },
+   {
+    "keyword": "뉴욕증시 혼조, 기술주 상승",
+    "hitKeyword": "나스닥 기술주 반등",
+    "hitAt": "2026-12-12T09:00:00+09:00",
+    "leadMin": 48
+   },
+   {
+    "keyword": "필라델피아 반도체 지수",
+    "hitKeyword": "엔비디아 반도체 임대",
+    "hitAt": "2026-12-12T09:00:00+09:00",
+    "leadMin": 18
+   },
    {
     "keyword": "국제유가 하락",
     "hitKeyword": "국제유가 6% 급락",
@@ -283,24 +399,6 @@
     "hitKeyword": "굿파트너2 7회 방영",
     "hitAt": "2026-12-12T08:30:00+09:00",
     "leadMin": 78
-   },
-   {
-    "keyword": "김유정 1억 기부",
-    "hitKeyword": "김유정 여주연상 수상",
-    "hitAt": "2026-12-12T08:30:00+09:00",
-    "leadMin": 8
-   },
-   {
-    "keyword": "국회 앞 차량 폭발",
-    "hitKeyword": "키이우 차량 폭발 사망",
-    "hitAt": "2026-12-12T08:00:00+09:00",
-    "leadMin": 2501
-   },
-   {
-    "keyword": "급락 나스닥 3.03%",
-    "hitKeyword": "나스닥 반도체 반등",
-    "hitAt": "2026-12-12T08:00:00+09:00",
-    "leadMin": 1432
    }
   ]
  }
