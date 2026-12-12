@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T13:27:36.577Z",
+ "builtAt": "2026-12-12T13:37:40.090Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 21,
  "candidates": [
   {
-   "keyword": "로또",
+   "keyword": "20대 졸업생 둔기 침입",
    "sources": [
-    "signal.bz",
-    "google"
+    "daum"
    ],
-   "articles90": 28,
+   "articles90": 15,
    "recent20": 3,
-   "press": 27,
-   "firstArticleAt": "2026-12-12T11:58:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-12T12:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "1254회 로또 1등 당첨번호는 '24·33·36·39·41·43'...1등 20명 각 14억...",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-12T13:24:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207546"
+     "title": "20대 졸업생, 둔기 들고 고교 침입... 스토킹 혐의 구속영장 신청",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-12T13:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971027?sid=102"
     },
     {
-     "title": "한 곳서 로또 1등 5장 ‘우르르’…모두 수동, 동일인이면 73억",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-12T13:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424387?sid=102"
+     "title": "양천구서 둔기 들고 고등학교 침입한 20대 구속영장 신청",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-12T13:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410094?sid=102"
     },
     {
-     "title": "로또 1254회 1등 20명 14억 원씩…경기 광주 한 판매점서 수동 5게임",
-     "press": "jbnews.com",
-     "publishedAt": "2026-12-12T13:08:00.000Z",
-     "link": "https://www.jbnews.com/news/articleView.html?idxno=1518202"
+     "title": "'선생님 찾겠다' 둔기 들고 고교 침입한 20대 졸업생…'스토킹 혐의' 체...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-12T13:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219580?sid=102"
     }
    ]
   },
@@ -48,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-12T11:59:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-12T12:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'진도3 지진파' 대폭발...세르비아 폭발물 공장 초토화",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-12T13:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445920?sid=104"
+    },
     {
      "title": "세르비아 폭발물 공장서 대형 폭발...\"7백여 명 병원 이송\"",
      "press": "ytn.co.kr",
@@ -66,88 +71,19 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-12T13:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014379693?sid=104"
-    },
-    {
-     "title": "세르비아 폭발물 공장서 대형 폭발… 최소 7명 사망·1300명 부상",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-12T13:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456988"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 4,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T12:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘굿파트너2’ 지승현, “딱 한 번 실수, 봐주지 그랬어?” 장나라·딸 ...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-12T13:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001154652"
-    },
-    {
-     "title": "지승현, 장나라 앞 적반하장...\"한 번 실수인데 좀 봐주지!\" (굿파트너2...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-12T13:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089463"
-    },
-    {
-     "title": "'굿파트너2' 지승현, 유나에게 이민 통보...\"아빠 이해하지?\"",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-12T13:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089461"
-    }
-   ]
-  },
-  {
-   "keyword": "변진섭 아는 형님",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T12:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "변진섭 \"발라드 첫 황제는 나…신승훈에 왕자 자리 물려줘\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T13:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009341601"
-    },
-    {
-     "title": "'이다인♥' 이승기, 결혼 후 방귀쟁이 됐다 \"원치 않은 세입자\"('아는 형...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-12T13:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652792"
-    },
-    {
-     "title": "변진섭, 원조 발라드 황제의 위엄..대한민국 최초의 밀리언셀러 [아는형...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-12T13:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003494994"
     }
    ]
   },
   {
    "keyword": "기프트",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T11:59:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T12:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -170,78 +106,38 @@
      "link": "https://enter.etoday.co.kr/news/view/306578"
     }
    ]
-  },
-  {
-   "keyword": "나태주 불후의 명곡",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-12T12:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "하루, 이찬원 닮은꼴 발언으로 웃음…박민수와 '불후의 명곡' 첫 무대 도...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-12T12:39:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092677"
-    },
-    {
-     "title": "[불후의 명곡] 성리·나태주, 박남정 ‘비에 스친 날들’로 우승 of the 우...",
-     "press": "kstar.kbs.co.kr",
-     "publishedAt": "2026-12-12T12:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082647"
-    },
-    {
-     "title": "[불후의 명곡] 직장암 말기 어머니와의 가슴 아픈 사연…“노래하는 원...",
-     "press": "kstar.kbs.co.kr",
-     "publishedAt": "2026-12-12T12:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/438/0000082646"
-    }
-   ]
-  },
-  {
-   "keyword": "하루",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-12T12:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "넥스지 하루 ‘눈만 봐도 알 수 있는 잘생김’[포토엔HD]",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T12:42:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196690"
-    },
-    {
-     "title": "하루, 이찬원 닮은꼴 발언으로 웃음…박민수와 '불후의 명곡' 첫 무대 도...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-12T12:39:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092677"
-    },
-    {
-     "title": "넥스지 하루 ‘매력적인 눈빛’[포토엔HD]",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T12:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196681"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1318,
-  "matched": 582,
-  "avgLeadMin": 492,
+  "matched": 585,
+  "avgLeadMin": 504,
   "recent": [
+   {
+    "keyword": "사랑이 온다",
+    "hitKeyword": "사랑이 온다 환청 오열",
+    "hitAt": "2026-12-12T22:30:00+09:00",
+    "leadMin": 8076
+   },
+   {
+    "keyword": "1254회 로또 당첨 번호",
+    "hitKeyword": "로또 1254회 당첨",
+    "hitAt": "2026-12-12T22:30:00+09:00",
+    "leadMin": 93
+   },
+   {
+    "keyword": "로또",
+    "hitKeyword": "로또 1254회 당첨",
+    "hitAt": "2026-12-12T22:30:00+09:00",
+    "leadMin": 43
+   },
+   {
+    "keyword": "변진섭 아는 형님",
+    "hitKeyword": "아는형님 변진섭",
+    "hitAt": "2026-12-12T22:30:00+09:00",
+    "leadMin": 12
+   },
    {
     "keyword": "가능한 사랑 BBC 26편 선정",
     "hitKeyword": "가능한 사랑 BBC 선정",
@@ -277,30 +173,6 @@
     "hitKeyword": "왕즈이 승리 자부심",
     "hitAt": "2026-12-12T20:30:00+09:00",
     "leadMin": 2172
-   },
-   {
-    "keyword": "파타야 여성 시신 발견",
-    "hitKeyword": "파타야 여성 시신 발견",
-    "hitAt": "2026-12-12T19:30:00+09:00",
-    "leadMin": 64
-   },
-   {
-    "keyword": "파타야서 한국인 여성 시신 발견",
-    "hitKeyword": "파타야 여성 시신 발견",
-    "hitAt": "2026-12-12T19:30:00+09:00",
-    "leadMin": 44
-   },
-   {
-    "keyword": "광주, 극적 잔류 성공!",
-    "hitKeyword": "이정규 광주 잔류 소감",
-    "hitAt": "2026-12-12T19:30:00+09:00",
-    "leadMin": 24
-   },
-   {
-    "keyword": "BNK 연패 탈출",
-    "hitKeyword": "BNK 공동 4위 도약",
-    "hitAt": "2026-12-12T19:30:00+09:00",
-    "leadMin": 4
    }
   ]
  }
