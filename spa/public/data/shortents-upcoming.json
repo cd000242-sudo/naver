@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T08:25:35.887Z",
+ "builtAt": "2026-12-12T08:35:40.212Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "광주 K리그1 잔류",
    "sources": [
     "daum"
    ],
-   "articles90": 58,
-   "recent20": 21,
-   "press": 35,
-   "firstArticleAt": "2026-12-12T06:56:00.000Z",
+   "articles90": 67,
+   "recent20": 20,
+   "press": 37,
+   "firstArticleAt": "2026-12-12T07:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"선수들이 왜 우리가 피해를 봐야 하냐고 묻더라\" 극적 잔류에도 웃지 ...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-12T08:24:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/477/0000643630"
+     "title": "[현장목소리] '극적인 잔류' 이정규 감독 \"기쁨보다 죄송함이 크다. 초보...",
+     "press": "sportalkorea.com",
+     "publishedAt": "2026-12-12T08:33:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/139/0002257359"
     },
     {
-     "title": "[B11 현장] \"이제 이 감독이 그림을 한 번 만들어봐!\"...'잔류 확정' 이정...",
-     "press": "besteleven.com",
-     "publishedAt": "2026-12-12T08:24:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/343/0000149749"
+     "title": "'친정 서울E에 비수' 광주 아이데일 \"슬프지만, 잔류는 자랑스러워\"[승...",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-12T08:30:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945254"
     },
     {
-     "title": "광주FC, 서울 이랜드에 역전승…K리그1 잔류",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T08:22:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/422/0000935643"
+     "title": "비수 꽂은 아이데일! 광주FC, 가까스로 1부리그 잔류…이랜드 또 물거품",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-12T08:30:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/119/0003165727"
+    }
+   ]
+  },
+  {
+   "keyword": "대구과학고 시국선언",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 15,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-12T07:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대구과학고 ‘탄핵 반대’ 시국선언, 학생회도 모른 채 여론몰이",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-12T08:28:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=545627"
+    },
+    {
+     "title": "[속보] 홍준표, 대학가 시국선언에 \"대학생들 일어나면 그 체제가 무너...",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-12T08:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002470202?sid=100"
+    },
+    {
+     "title": "대학생 시국선언 확산…홍준표가 이 대통령 향해 날린 '무서운 경고'",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-12T08:24:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182681"
     }
    ]
   },
@@ -49,12 +81,18 @@
     "daum"
    ],
    "articles90": 12,
-   "recent20": 1,
+   "recent20": 2,
    "press": 12,
    "firstArticleAt": "2026-12-12T07:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "세르비아 폭발물 공장서 대규모 폭발로 수백 명 부상",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-12T08:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541723?sid=104"
+    },
     {
      "title": "새벽 3시 ‘쾅쾅쾅’ 연쇄 폭발…세르비아 폭약 제조 공장서 대규모 폭...",
      "press": "mk.co.kr",
@@ -66,12 +104,38 @@
      "press": "mbn.mk.co.kr",
      "publishedAt": "2026-12-12T08:04:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001982384?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "일본 방위비 증액",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T07:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정상 국가 도전하는 日 한국과 방위비 격차 더 커진다…'中도 경계'",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-12T08:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424375?sid=104"
     },
     {
-     "title": "세르비아 폭발물 공장서 연쇄 폭발⋯수백명 부상·주민 대피",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-12T07:58:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660045"
+     "title": "日, 5년간 방위비 545조 투입…안보 경비 합치면 740조",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-12T08:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165725?sid=104"
+    },
+    {
+     "title": "일본, 2027년부터 5년간 방위비 66.3조엔…법인세 증세도 검토",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-12T08:00:00.000Z",
+     "link": "https://www.ajunews.com/view/20261212165643971"
     }
    ]
   },
@@ -80,10 +144,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-12T07:00:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-12T07:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,34 +172,34 @@
    ]
   },
   {
-   "keyword": "미국 셧다운 임시예산안",
+   "keyword": "조희대 탄핵 규탄 확대",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-12T07:06:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-12T07:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 셧다운 급한 불 껐지만 불확실성 여전···韓 반도체·자동차 영향 ...",
-     "press": "sisajournal-e.com",
-     "publishedAt": "2026-12-12T07:58:00.000Z",
-     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425753"
+     "title": "대구과학고 ‘탄핵 반대’ 시국선언, 학생회도 모른 채 여론몰이",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-12T08:28:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=545627"
     },
     {
-     "title": "미 상원, 셧다운 막을 임시예산안 가결…트럼프에 송부",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-12T07:50:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245868"
+     "title": "‘조희대 탄핵’ 첫 주말 갈라진 도심…전국 곳곳서 찬반 집회",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-12T08:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692160?sid=100"
     },
     {
-     "title": "美상원, 셧다운 막는 임시예산안 가결…트럼프 서명만 남아(종합)",
-     "press": "news1.kr",
+     "title": "민주 \"조희대 탄핵, 삼권분립 침해 아냐…국민들께 적극 설명 예정\"",
+     "press": "news.tvchosun.com",
      "publishedAt": "2026-12-12T07:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341471?sid=104"
+     "link": "https://n.news.naver.com/mnews/article/448/0000656984?sid=100"
     }
    ]
   },
@@ -145,7 +209,7 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-12T07:15:00.000Z",
    "exclusive": false,
@@ -172,73 +236,41 @@
    ]
   },
   {
-   "keyword": "걷기",
+   "keyword": "중국 수수 구매 G20",
    "sources": [
-    "google"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-12T06:59:00.000Z",
+   "firstArticleAt": "2026-12-12T07:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "근로복지공단 울산병원, 지역민과 걷기행사 마련",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-12T08:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445870?sid=102"
+     "title": "미중 정상회담 앞둔 中, 미국산 수수 35만t 구매",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-12T08:34:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456966"
     },
     {
-     "title": "근로복지공단 울산병원, ‘울산시민과 함께하는 건강 한 걸음’ 걷기대...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-12T08:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163771?sid=102"
+     "title": "중국, 미국 수수 35만톤 사들였다…G20 미중 정상회담 앞 '유화 제스처'",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-12T07:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454425?sid=101"
     },
     {
-     "title": "근로복지공단 울산병원, 내년 1월8일 개원…걷기대회 소통",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T06:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379555?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 규탄 확대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T07:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "민주 \"조희대 탄핵, 삼권분립 침해 아냐…국민들께 적극 설명 예정\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-12T07:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656984?sid=100"
-    },
-    {
-     "title": "조희대 탄핵 반발 시국선언 전국으로 확산...대학생·고교생 발표도 이...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-12T07:28:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182673"
-    },
-    {
-     "title": "민주, 한준호 '형님 문자'에 \"확대해석 자체가 부적절\"",
+     "title": "미국 향한 선의 표시인가…중국, 미국산 수수 다량 구매",
      "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-12T07:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982380?sid=102"
+     "publishedAt": "2026-12-12T07:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982381?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1331,
+  "flagged": 1332,
   "matched": 600,
   "avgLeadMin": 525,
   "recent": [
