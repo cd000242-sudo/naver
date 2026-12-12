@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T03:03:32.130Z",
+ "builtAt": "2026-12-12T03:13:35.538Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,47 @@
  "measured": 24,
  "candidates": [
   {
+   "keyword": "금호타이어 직원 사망",
+   "sources": [
+    "signal.bz",
+    "daum"
+   ],
+   "articles90": 16,
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2026-12-12T02:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘직내괴 호소’ 금호타이어 1년차 직원, 회사서 쓰러진 뒤 사망",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-12T03:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572017?sid=102"
+    },
+    {
+     "title": "금호타이어 1년차 직원, 회사서 쓰러진 채 발견된 후 숨져",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-12T03:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855475?sid=102"
+    },
+    {
+     "title": "금호타이어 1년차 직원, 회사에서 쓰러진 다음날 숨져...경찰 조사 착수",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-12T03:04:00.000Z",
+     "link": "https://www.ajunews.com/view/20261212115936919"
+    }
+   ]
+  },
+  {
    "keyword": "한준호",
    "sources": [
     "google"
    ],
-   "articles90": 17,
-   "recent20": 6,
-   "press": 14,
-   "firstArticleAt": "2026-12-12T01:42:00.000Z",
+   "articles90": 15,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-12T01:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,98 +76,34 @@
    ]
   },
   {
-   "keyword": "금호타이어 직원 사망",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-12T02:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "회사 화장실서 쓰러진 30대 결국 사망…직장 내 괴롭힘 의혹",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-12T02:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136287?sid=102"
-    },
-    {
-     "title": "회사 화장실에서 쓰러진 채 발견된 금호타이어 직원, 병원 이송 하루 만...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-12T02:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488562?sid=102"
-    },
-    {
-     "title": "직장내 괴롭힘 호소하던 금호타이어 직원, 회사에서 쓰러진 뒤 하루 만...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-12T02:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839544?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "어벤져스 예매 100만 돌파",
    "sources": [
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 10,
    "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-12T01:35:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-12T01:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'마블 수장' 케빈 파이기, 13일 '뉴스룸' 출격…'어벤져스5' 비화 공개",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T03:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009341348"
+    },
+    {
+     "title": "영화 ‘어벤져스: 둠스데이’ 사전 예매 100만 장 넘어…“올해 최고”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-12T03:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312024?sid=103"
+    },
     {
      "title": "마블민국 대단하네..'어벤져스: 둠스데이', 개봉도 안했는데 예매량 100...",
      "press": "osen.co.kr",
      "publishedAt": "2026-12-12T02:48:00.000Z",
      "link": "https://m.entertain.naver.com/article/109/0005652554"
-    },
-    {
-     "title": "마블 '어벤져스: 둠스데이' 예매 103만 장 돌파…2026년 극장가 신기록",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-12T02:46:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851347"
-    },
-    {
-     "title": "‘어벤져스: 둠스데이’ 예매 100만장 돌파…올해 개봉작 최고 기록",
-     "press": "segye.com",
-     "publishedAt": "2026-12-12T02:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/022/0004182519"
-    }
-   ]
-  },
-  {
-   "keyword": "비공개 방한 전작권 논의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-12T01:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 국방차관보 비공개 방한…전작권 전환 관련 논의",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935581?sid=100"
-    },
-    {
-     "title": "美 국방부 존 노 차관보 비공개 방한…전작권 전환 논의 관측",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-12T02:51:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261212000039"
-    },
-    {
-     "title": "미 국방차관보 비공개 방한…전작권 관련 논의 주목",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-12T02:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982358?sid=100"
     }
    ]
   },
@@ -143,24 +112,24 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-12T01:38:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-12T01:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "[엔터, 지금 뉴시스] 지예은♥바타 오늘 결혼",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T03:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014379426"
-    },
     {
      "title": "오늘(12일)만 네 쌍의 부부 탄생…지예은♥바타부터 '1420만 유튜버' 햄...",
      "press": "tenasia.co.kr",
      "publishedAt": "2026-12-12T03:00:00.000Z",
      "link": "https://m.entertain.naver.com/article/312/0000788640"
+    },
+    {
+     "title": "[엔터, 지금 뉴시스] 지예은♥바타 오늘 결혼",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T03:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014379426"
     },
     {
      "title": "지예은·바타 오늘 결혼식…사회 유재석, 축가 김종국",
@@ -171,17 +140,55 @@
    ]
   },
   {
+   "keyword": "비공개 방한 전작권 논의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-12T01:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 국방차관보 비공개 방한…전작권 전환 관련 논의",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T03:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935581?sid=100"
+    },
+    {
+     "title": "미 국방차관보 방한…전작권 논의한 듯",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-12T03:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312027?sid=100"
+    },
+    {
+     "title": "美 국방부 존 노 차관보 비공개 방한…전작권 전환 논의 관측",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-12T02:51:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261212000039"
+    }
+   ]
+  },
+  {
    "keyword": "이영지 1200만뷰 영상 삭제",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 1,
-   "press": 7,
+   "press": 8,
    "firstArticleAt": "2026-12-12T02:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"얼굴이 위반인가\" 이영지, 유튜브 강도 높은 제재에 직격탄",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-12T03:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004132744"
+    },
     {
      "title": "이영지, 1200만뷰 다이어트 영상 삭제에 황당…“다이어트 얼마 안 했어...",
      "press": "isplus.com",
@@ -193,12 +200,39 @@
      "press": "heraldmuse.com",
      "publishedAt": "2026-12-12T02:39:00.000Z",
      "link": "https://m.entertain.naver.com/article/112/0003815691"
+    }
+   ]
+  },
+  {
+   "keyword": "집",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-12T01:54:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[하찮은 만평] 숟가락은 벌써 집에 있다",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-12-12T03:04:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=420720"
     },
     {
-     "title": "이영지, 1200만뷰 다이어트 영상 삭제",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-12T02:36:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299456"
+     "title": "'장애인 사망에도 시정명령뿐'…아름해든집 폐쇄·전원 탈시설 촉구",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-12T03:00:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245827"
+    },
+    {
+     "title": "집 얼마나 넓길래…'이병헌♥' 이민정, 단독주택서 대형 트리 설치→\"안...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-12T02:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411530"
     }
    ]
   },
@@ -207,10 +241,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-12T01:34:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-12T01:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -239,10 +273,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T01:42:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-12T02:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,50 +301,23 @@
    ]
   },
   {
-   "keyword": "집",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T01:54:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'장애인 사망에도 시정명령뿐'…아름해든집 폐쇄·전원 탈시설 촉구",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-12T03:00:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245827"
-    },
-    {
-     "title": "집 얼마나 넓길래…'이병헌♥' 이민정, 단독주택서 대형 트리 설치→\"안...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-12T02:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411530"
-    },
-    {
-     "title": "금리 함께 올랐는데…美 '매물 부족'-韓 '집값 하락'-유럽 '월세 상승' ...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-12T02:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396022?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "연합뉴스 하남 트레일런",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 3,
+   "articles90": 19,
+   "recent20": 4,
    "press": 2,
-   "firstArticleAt": "2026-12-12T01:42:00.000Z",
+   "firstArticleAt": "2026-12-12T01:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'필라정' 김세정, 2026 연합뉴스 하남 국제 트레일런 5㎞·28㎞ 동반 출전",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-12T03:06:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299474"
+    },
     {
      "title": "연합뉴스 하남 국제 트레일런 페스티벌",
      "press": "yna.co.kr",
@@ -322,21 +329,15 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-12T02:56:00.000Z",
      "link": "https://m.sports.naver.com/general/article/001/0016495310"
-    },
-    {
-     "title": "\"뛰기 좋은 하남 알렸죠\"…홍보대사도 달린 연합뉴스 트레일런",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T02:54:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016495300"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1327,
-  "matched": 599,
-  "avgLeadMin": 505,
+  "flagged": 1323,
+  "matched": 596,
+  "avgLeadMin": 507,
   "recent": [
    {
     "keyword": "젤렌스키 북한군 5만명 파병",
