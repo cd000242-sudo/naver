@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T20:50:04.354Z",
+ "builtAt": "2026-12-12T21:00:07.629Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -9,40 +9,7 @@
   "minPress": 2
  },
  "measured": 23,
- "candidates": [
-  {
-   "keyword": "트럼프 시진핑 15일 만찬",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T19:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프, G20서 15일 시진핑과 만찬…백악관 \"별도 발표 없다\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-12T20:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410097?sid=104"
-    },
-    {
-     "title": "트럼프, G20 때 시진핑과 또 만찬 회동…현안 합의 발표는 없을 듯",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-12T20:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454454?sid=104"
-    },
-    {
-     "title": "트럼프, G20서 15일 시진핑과 만찬‥백악관 \"별도 발표 없다\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-12T19:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541754?sid=104"
-    }
-   ]
-  }
- ],
+ "candidates": [],
  "hitRate": {
   "days": 7,
   "flagged": 1316,
