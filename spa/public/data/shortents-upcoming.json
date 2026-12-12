@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T22:50:47.114Z",
+ "builtAt": "2026-12-12T23:00:50.260Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,102 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "북한 김정은 식료설비종합공장",
+   "keyword": "조희대 탄핵",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T22:04:00.000Z",
+   "articles90": 18,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-12T21:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은, 연이틀 경제 행보…식료설비공장서 \"국산화비중 늘려야\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T22:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935689?sid=100"
-    },
-    {
-     "title": "김정은, 식료설비 생산 확대 주문…국산화 비중 제고 강조",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-12T22:44:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612130741375076204ead0791_12"
-    },
-    {
-     "title": "김정은, 식료설비공장 현지지도 \"국산화비중 지속적으로 늘려야\"",
+     "title": "조희대 탄핵심판 내주 본격화…일선 법원 판사들 잇단 회의",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T22:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016495697?sid=100"
+     "publishedAt": "2026-12-12T23:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016495713?sid=102"
+    },
+    {
+     "title": "장동혁, 李대통령 향해 \"깡패 두목\"···\"대법원장 탄핵은 독재 광란극...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T22:58:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789353"
+    },
+    {
+     "title": "'曺탄핵' 장동혁 강경투쟁에 비당권파도 동참...내홍 잠잠",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T22:48:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789352"
     }
    ]
   },
   {
-   "keyword": "트럼프 젤렌스키 통화",
+   "keyword": "트럼프·시진핑 15일 만찬",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T21:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프 “푸틴, 우크라이나 공세 중단할 것”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-12T22:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211239?sid=104"
-    },
-    {
-     "title": "백악관 “트럼프, G20 때 여러 약식 회담… 골프 일정은 없어”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-12T21:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015009?sid=104"
-    },
-    {
-     "title": "트럼프, G20서 시진핑과 별도 만찬...백악관 \"합의 발표 없을 듯\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-12T21:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445988?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "월드투어 파이널스 이소희-백하나",
-   "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T21:28:00.000Z",
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-12T21:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'243회 혈투 끝 왕중왕전 3연패 무산' 배드민턴 이소희, 16년 정든 태극...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-12T22:28:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436625"
+     "title": "[오늘의 아시아] G20 트럼프·시진핑 15일 만찬·말레이시아 동해안철도...",
+     "press": "kor.theasian.asia",
+     "publishedAt": "2026-12-12T22:58:00.000Z",
+     "link": "http://kor.theasian.asia/archives/425078"
     },
     {
-     "title": "배드민턴 여자복식 간판 이소희, 16년 정든 태극마크 내려놓는다",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T21:58:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/422/0000935686"
+     "title": "트럼프, 마이애미 G20 마지막 날 시진핑과 별도 만찬…미중 무역휴전 논...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-12T22:54:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851512"
     },
     {
-     "title": "여자복식 간판 이소희, 배드민턴 대표팀 은퇴…BWF 파이널스 동메달로 ...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-12T21:28:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299724"
+     "title": "李대통령, G20 참석차 출국…트럼프와 별도 정상회담 성사 주목",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-12T22:52:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103111"
     }
    ]
   }
