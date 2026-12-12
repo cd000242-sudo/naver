@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T00:52:30.996Z",
+ "builtAt": "2026-12-12T01:02:34.436Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,63 +8,63 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "트럼프 푸틴 휴전 합의",
+   "keyword": "트럼프 푸틴 휴전",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 16,
-   "recent20": 5,
-   "press": 15,
-   "firstArticleAt": "2026-12-11T23:28:00.000Z",
+   "articles90": 19,
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2026-12-11T23:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"푸틴, 연말연시 두 차례 휴전 동의…포로 교환도 확정\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-12T01:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561058?sid=104"
+    },
+    {
+     "title": "트럼프 \"푸틴, 연말연초 두 차례 휴전 동의\"…우크라 동의 여부는 불분...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-12T00:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525240?sid=104"
+    },
     {
      "title": "젤렌스키, 트럼프 제안 '연말연시 휴전' 수용 표명",
      "press": "sentv.co.kr",
      "publishedAt": "2026-12-12T00:48:00.000Z",
      "link": "https://www.sentv.co.kr/article/view/sentv202612120010"
-    },
-    {
-     "title": "젤렌스키, 美 중재 연말연초 휴전 제안 수용…전쟁 포로 3040명 교환",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-12T00:44:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261212000030"
-    },
-    {
-     "title": "젤렌스키도 성탄·새해 휴전 동의 “지속적 평화 협상 기회”",
-     "press": "busan.com",
-     "publishedAt": "2026-12-12T00:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001411482?sid=102"
     }
    ]
   },
   {
-   "keyword": "김정은 강남군 봉사소 참석",
+   "keyword": "김정은 강남군 봉사소 준공",
    "sources": [
     "signal.bz"
    ],
    "articles90": 38,
-   "recent20": 3,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-11T23:37:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "김정은, 방중 후 첫 공개일정…지방공장서 '무인화 실현' 주문",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T00:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379305?sid=100"
-    },
-    {
      "title": "김정은, 방중 후 첫 공개 행보는 지방공장…경제 성과 부각",
      "press": "mt.co.kr",
      "publishedAt": "2026-12-12T00:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005454394?sid=100"
+    },
+    {
+     "title": "김정은, 방중 후 첫 공개일정…지방공장서 '무인화 실현' 주문",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T00:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379305?sid=100"
     },
     {
      "title": "김정은, 방중 후 첫 행보로 지방 공장 준공식 참석… 주애·리설주 동행",
@@ -75,78 +75,142 @@
    ]
   },
   {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T23:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'굿파트너2' 장나라, 지승현에 또 배신당했다…시청률 14.8%",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-12T00:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006424308"
-    },
-    {
-     "title": "'굿파트너2', 시청률 14.8% 기록…또 자체 최고 경신[시청률 VS.]",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-12T00:38:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797035486532490006"
-    },
-    {
-     "title": "‘굿파트너2’ 14.8% 또 자체 최고 찍었다…장나라, 김지상 두 번째 배신...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-12T00:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763513"
-    }
-   ]
-  },
-  {
-   "keyword": "장나라 14.8% 최고 경신",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T23:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'굿파트너2' 장나라, 지승현에 또 배신당했다…시청률 14.8%",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-12T00:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006424308"
-    },
-    {
-     "title": "'굿파트너2', 시청률 14.8% 기록…또 자체 최고 경신[시청률 VS.]",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-12T00:38:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797035486532490006"
-    },
-    {
-     "title": "‘굿파트너2’ 14.8% 또 자체 최고 찍었다…장나라, 김지상 두 번째 배신...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-12T00:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763513"
-    }
-   ]
-  },
-  {
-   "keyword": "지예은♥바타 오늘 결혼합니다",
+   "keyword": "굿파트너2 14.8% 기록",
    "sources": [
     "nate"
    ],
    "articles90": 7,
    "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-11T23:29:00.000Z",
+   "firstArticleAt": "2026-12-11T23:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'굿파트너2' 장나라, 지승현에 또 배신당했다…시청률 14.8%",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-12T00:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006424308"
+    },
+    {
+     "title": "'굿파트너2', 시청률 14.8% 기록…또 자체 최고 경신[시청률 VS.]",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-12T00:38:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797034526532490006"
+    },
+    {
+     "title": "‘굿파트너2’ 14.8% 또 자체 최고 찍었다…장나라, 김지상 두 번째 배신...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-12T00:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763513"
+    }
+   ]
+  },
+  {
+   "keyword": "지예은 바타 결혼",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T23:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "지예은·바타, 오늘(12일) 결혼…동갑내기 부부 탄생",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-12T00:50:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110336263242"
+    },
+    {
+     "title": "'런닝맨' 의리 빛났다… 유재석 사회·김종국 축가로 완성된 지예은♥바...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-12T00:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498037"
+    },
+    {
+     "title": "\"가장 소중한 사람\" 지예은·바타, 유재석 사회로 오늘(12일) 결혼",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-12T00:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000525237"
+    }
+   ]
+  },
+  {
+   "keyword": "손흥민",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T23:35:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오피셜] 손흥민과 '11년 동행' 끝났다... 토트넘 이어 LAFC서 함께한 요...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-12T01:01:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/108/0003494918"
+    },
+    {
+     "title": "[공식발표] 손흥민과 '11년 인연' 미국서 마침표...'토트넘 레전드' 캡틴...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-12T01:00:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/109/0005652522"
+    },
+    {
+     "title": "'토트넘·LA서 손흥민과 11년 한솥밥' 요리스 골키퍼 은퇴",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T00:58:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/421/0009341313"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 AI 해킹 대응",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T23:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'AI 해킹 대재앙'이 벌어진다면? … 대비 방법은?",
+     "press": "bbc.com",
+     "publishedAt": "2026-12-12T00:46:00.000Z",
+     "link": "https://www.bbc.com/korean/articles/cm20vyy4nyj4o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D"
+    },
+    {
+     "title": "해킹에 정부 전산망까지 멈춘 美…트럼프 “보안 강화”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-12T00:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211196?sid=104"
+    },
+    {
+     "title": "올트먼·英 왕자부부도 여권·비자 털렸다…AI 해킹 정황 급증",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-12T00:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454390?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "지예은♥바타 오늘 결혼합니다",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T23:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,44 +235,12 @@
    ]
   },
   {
-   "keyword": "미국 AI 해킹 대응",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T23:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "해킹에 정부 전산망까지 멈춘 美…트럼프 “보안 강화”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-12T00:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211196?sid=104"
-    },
-    {
-     "title": "트럼프, 빅테크 뚫은 AI 해킹 공세에 연방·주정부 사이버보안 총점검·...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-12T00:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618099?sid=104"
-    },
-    {
-     "title": "트럼프, 미국 'AI 해킹' 비상에 사이버보안 점검 지시",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T23:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935529?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "유해란",
    "sources": [
     "google"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-11T23:42:00.000Z",
    "exclusive": false,
@@ -235,75 +267,43 @@
    ]
   },
   {
-   "keyword": "손흥민",
+   "keyword": "오반 이재윤 싸움 최강자",
    "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T23:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"손흥민 적극 추천\" 오현규, 韓 역대 16호 프리미어리거 등극 기회인가...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-12T00:35:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/076/0004474548"
-    },
-    {
-     "title": "\"손흥민과 함께해 기대된다\"…'MLS 우승 경력' LAFC 신임 감독, 유럽 무...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-12T00:07:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/117/0004132722"
-    },
-    {
-     "title": "손흥민 동료 요리스, '은퇴' 발표 … \"세계에서 가장 존경받는 골키퍼\"",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-11T23:46:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/12/2026121250021.html"
-    }
-   ]
-  },
-  {
-   "keyword": "옷",
-   "sources": [
-    "google"
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-11T23:31:00.000Z",
+   "firstArticleAt": "2026-12-11T23:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[인터뷰] 익숙한 옷에 새 파장을, 뉴웨이브보이즈",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-12T00:34:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945235"
-    },
-    {
-     "title": "단연코 얼죽코, 딱 떨어지는 어깨선이라면[박민지 디자이너의 옷 잘 입...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-12T00:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488547?sid=103"
-    },
-    {
-     "title": "김가연, 클래스 달랐던 광주 금수저 “양장점서 옷 맞춰입고, 운전기사...",
+     "title": "강호동·김동현 아니네…개리 꼽은 연예계 싸움 순위 “이재윤·오반이...",
      "press": "newsen.com",
-     "publishedAt": "2026-12-11T23:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196486"
+     "publishedAt": "2026-12-12T00:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196499"
+    },
+    {
+     "title": "개리 \"연예인 싸움 순위 1위 선출 빼고 오반·이재윤\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-12T00:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000525236"
+    },
+    {
+     "title": "개리도 인정한 연예계 '싸움 1위'…\"최강자는 오반·이재윤\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T23:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009341238"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1332,
-  "matched": 605,
-  "avgLeadMin": 528,
+  "flagged": 1334,
+  "matched": 603,
+  "avgLeadMin": 530,
   "recent": [
    {
     "keyword": "뉴욕증시 혼조 마감",
