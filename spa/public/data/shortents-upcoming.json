@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T03:13:35.538Z",
+ "builtAt": "2026-12-12T03:23:39.127Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,30 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 16,
-   "recent20": 4,
-   "press": 16,
+   "articles90": 19,
+   "recent20": 5,
+   "press": 19,
    "firstArticleAt": "2026-12-12T02:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'금호타이어 신입 직원의 죽음'…직장 내 괴롭힘 의혹 '도마 위'",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-12T03:22:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245854"
+    },
+    {
+     "title": "‘인권경영 인증’ 두 달 만에…금호타이어 신입사원 사망",
+     "press": "magazine.hankyung.com",
+     "publishedAt": "2026-12-12T03:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/050/0000114449?sid=101"
+    },
+    {
      "title": "‘직내괴 호소’ 금호타이어 1년차 직원, 회사서 쓰러진 뒤 사망",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-12T03:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003572017?sid=102"
-    },
-    {
-     "title": "금호타이어 1년차 직원, 회사서 쓰러진 채 발견된 후 숨져",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-12T03:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855475?sid=102"
-    },
-    {
-     "title": "금호타이어 1년차 직원, 회사에서 쓰러진 다음날 숨져...경찰 조사 착수",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-12T03:04:00.000Z",
-     "link": "https://www.ajunews.com/view/20261212115936919"
     }
    ]
   },
@@ -48,62 +48,63 @@
    "sources": [
     "google"
    ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-12T01:52:00.000Z",
+   "articles90": 17,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-12T01:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조국혁신당 “한준호 행정안전부 장관 후보자 자진사퇴\" 입장문",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-12T02:58:00.000Z",
-     "link": "http://www.breaknews.com/1259378"
+     "title": "[속보] 한준호, 2020년 재산신고서에 2023년 항목?…주진우 \"공문서 변조...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-12T03:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045431?sid=100"
     },
     {
-     "title": "조희대 탄핵 후폭풍...민주 내부 \"한준호 결단해야\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-12T02:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445791?sid=100"
+     "title": "국민의힘, 강금실·한준호 청문회 뒤 낙마 압박",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-12T03:18:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261212500100"
     },
     {
-     "title": "[속보] \"미래에서 온 재산신고서?\"… 주진우 \"한준호, 공문서 변조 여부...",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-12T02:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033916?sid=100"
+     "title": "野 “한준호 ‘형님 문자’로 지지 구걸…즉각 지명 철회하라”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-12T03:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001890802?sid=100"
     }
    ]
   },
   {
-   "keyword": "어벤져스 예매 100만 돌파",
+   "keyword": "서승재-김원호 결승 진출",
    "sources": [
-    "nate"
+    "nate",
+    "daum"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-12T01:48:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-12T02:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'마블 수장' 케빈 파이기, 13일 '뉴스룸' 출격…'어벤져스5' 비화 공개",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T03:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009341348"
+     "title": "'세계 최강' 부활 예고 서승재·김원호 \"최선 다하니 기회 왔다\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-12T03:14:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016495329"
     },
     {
-     "title": "영화 ‘어벤져스: 둠스데이’ 사전 예매 100만 장 넘어…“올해 최고”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-12T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312024?sid=103"
+     "title": "배드민턴 서승재·김원호, 왕중왕전 결승 진출‥대회 2연패 도전",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-12T03:02:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/214/0001541713"
     },
     {
-     "title": "마블민국 대단하네..'어벤져스: 둠스데이', 개봉도 안했는데 예매량 100...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-12T02:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652554"
+     "title": "서승재-김원호, BWF 월드투어 파이널스 결승 진출",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-12T02:53:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016495296"
     }
    ]
   },
@@ -112,10 +113,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-12T01:53:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-12T01:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -140,66 +141,34 @@
    ]
   },
   {
-   "keyword": "비공개 방한 전작권 논의",
+   "keyword": "어벤져스 둠스데이 예매 100만 돌파",
    "sources": [
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 7,
    "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-12T01:44:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-12T02:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 국방차관보 비공개 방한…전작권 전환 관련 논의",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935581?sid=100"
+     "title": "'마블 수장' 케빈 파이기, 13일 '뉴스룸' 출격…'어벤져스5' 비화 공개",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T03:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009341348"
     },
     {
-     "title": "미 국방차관보 방한…전작권 논의한 듯",
+     "title": "영화 ‘어벤져스: 둠스데이’ 사전 예매 100만 장 넘어…“올해 최고”",
      "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-12T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312027?sid=100"
+     "publishedAt": "2026-12-12T03:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312024?sid=103"
     },
     {
-     "title": "美 국방부 존 노 차관보 비공개 방한…전작권 전환 논의 관측",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-12T02:51:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261212000039"
-    }
-   ]
-  },
-  {
-   "keyword": "이영지 1200만뷰 영상 삭제",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-12T02:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"얼굴이 위반인가\" 이영지, 유튜브 강도 높은 제재에 직격탄",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-12T03:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004132744"
-    },
-    {
-     "title": "이영지, 1200만뷰 다이어트 영상 삭제에 황당…“다이어트 얼마 안 했어...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-12T02:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003546492"
-    },
-    {
-     "title": "1200만→삭제, 이건 너무했다‥‘13kg 감량’ 이영지, 섭식장애 미화? 웬...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-12T02:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003815691"
+     "title": "마블민국 대단하네..'어벤져스: 둠스데이', 개봉도 안했는데 예매량 100...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-12T02:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652554"
     }
    ]
   },
@@ -210,7 +179,7 @@
     "google"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-12T01:54:00.000Z",
    "exclusive": true,
@@ -269,75 +238,108 @@
    ]
   },
   {
-   "keyword": "조희대 탄핵 공방 격화",
+   "keyword": "이영지 1200만뷰 규정위반으로",
    "sources": [
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T02:08:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T02:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "외통위 임웅순 청문보고서 G20前 채택 불발…여야, '외교 공백' vs '탄핵...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-12T02:22:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612121117402bfb"
+     "title": "\"제발 돌려줘\" 이영지, 1200만뷰 다이어트 영상 삭제에 황당…유튜브 입...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T03:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009341349"
     },
     {
-     "title": "여야, 대법원장 탄핵 놓고 공방 격화...‘책임론·독재’ 충돌",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-12T02:12:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74326"
+     "title": "1200만→삭제, 이건 너무했다‥‘13kg 감량’ 이영지, 섭식장애 미화? 웬...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-12T02:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003815691"
     },
     {
-     "title": "‘조희대 탄핵’ 첫 주말…여야 여론전 격화 속 전국 곳곳 집회",
-     "press": "kukinews.com",
+     "title": "이영지, '1200만 뷰' 다이어트 영상 규정위반 삭제… 이유는?",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-12T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000970998?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "이주승 어머니 밤비 입양",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T02:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이주승 母, 죽은 어미 곁에서 발견된 ‘밤비’ 입양…‘나혼산’ 최고 ...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-12T03:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330976"
+    },
+    {
+     "title": "이주승 어머니, 유기견 보호소서 밤비 입양…새 가족으로 맞아",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-12T02:34:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631224"
+    },
+    {
+     "title": "'나 혼자 산다' 전현무·이주승 유기견 입양 사연…시청률 5.4% 반등",
+     "press": "topstarnews.net",
      "publishedAt": "2026-12-12T02:08:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612120008?mtm_campaign=naver"
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299445"
     }
    ]
   },
   {
    "keyword": "연합뉴스 하남 트레일런",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 19,
-   "recent20": 4,
-   "press": 2,
-   "firstArticleAt": "2026-12-12T01:44:00.000Z",
+   "articles90": 14,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T01:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "남한산성·검단산 누비자…연합뉴스 하남 국제 트레일런 개막(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-12T03:19:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016495330"
+    },
+    {
+     "title": "남한산성을 달린다…연합뉴스 하남 트레일런 개막",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T03:16:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/422/0000935586"
+    },
     {
      "title": "'필라정' 김세정, 2026 연합뉴스 하남 국제 트레일런 5㎞·28㎞ 동반 출전",
      "press": "topstarnews.net",
      "publishedAt": "2026-12-12T03:06:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299474"
-    },
-    {
-     "title": "연합뉴스 하남 국제 트레일런 페스티벌",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T02:58:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016495325"
-    },
-    {
-     "title": "검단산 달리는 연합뉴스 하남 국제 트레일런 참가자들",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T02:56:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016495310"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1323,
-  "matched": 596,
-  "avgLeadMin": 507,
+  "flagged": 1325,
+  "matched": 595,
+  "avgLeadMin": 508,
   "recent": [
    {
     "keyword": "젤렌스키 북한군 5만명 파병",
