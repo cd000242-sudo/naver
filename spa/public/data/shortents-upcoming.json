@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T16:48:49.749Z",
+ "builtAt": "2026-12-12T16:58:53.165Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T15:19:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-12T15:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,13 +43,45 @@
    ]
   },
   {
+   "keyword": "김진아 LPBA 결승",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-12T15:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[ST포토] '준우승' 박정현과 '우승' 김진아",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-12T15:38:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110345272926"
+    },
+    {
+     "title": "[영상] ‘넥스트 김가영’ 김진아, 4년 5개월 만에 감격의 LPBA 첫 우승",
+     "press": "feedapi.cloud.sbs.co.kr",
+     "publishedAt": "2026-12-12T15:38:00.000Z",
+     "link": "https://feedapi.cloud.sbs.co.kr/feed-api/article_hub/S20000002600"
+    },
+    {
+     "title": "[ST포토] 김진아, '트로피 좋아'",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-12T15:36:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110345175392"
+    }
+   ]
+  },
+  {
    "keyword": "엄지원",
    "sources": [
     "signal.bz",
     "google"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-12-12T15:30:00.000Z",
    "exclusive": false,
@@ -74,44 +106,12 @@
      "link": "https://m.entertain.naver.com/article/609/0001196764"
     }
    ]
-  },
-  {
-   "keyword": "김진아 LPBA 결승",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 16,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-12T15:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[영상] ‘넥스트 김가영’ 김진아, 4년 5개월 만에 감격의 LPBA 첫 우승",
-     "press": "feedapi.cloud.sbs.co.kr",
-     "publishedAt": "2026-12-12T15:38:00.000Z",
-     "link": "https://feedapi.cloud.sbs.co.kr/feed-api/article_hub/S20000002600"
-    },
-    {
-     "title": "[ST포토] '준우승' 박정현과 '우승' 김진아",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-12T15:38:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110345272926"
-    },
-    {
-     "title": "[ST포토] 김진아, '트로피 좋아'",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-12T15:36:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110345175392"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1316,
-  "matched": 572,
+  "flagged": 1315,
+  "matched": 571,
   "avgLeadMin": 501,
   "recent": [
    {
