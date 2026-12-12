@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T09:05:53.433Z",
+ "builtAt": "2026-12-12T09:15:57.784Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 69,
-   "recent20": 7,
-   "press": 39,
-   "firstArticleAt": "2026-12-12T07:37:00.000Z",
+   "articles90": 49,
+   "recent20": 1,
+   "press": 32,
+   "firstArticleAt": "2026-12-12T07:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -48,29 +48,29 @@
     "signal.bz"
    ],
    "articles90": 18,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-12T07:44:00.000Z",
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-12T07:57:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "'민주 텃밭' 전남광주서도 조희대 탄핵 규탄…대학가 잇단 시국선언",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T09:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341533?sid=102"
+    },
+    {
+     "title": "고등학생들도 '시국선언'…대학가는 단체행동 예고",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T09:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935656?sid=161"
+    },
     {
      "title": "\"탄핵 규탄\" 시국 선언 확산...대학가 공동행동 추진",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-12T08:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002445878?sid=102"
-    },
-    {
-     "title": "'조희대 탄핵 비판' 대구과학고 시국선언 알고보니…\"공식 논의 없었다...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-12T08:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045445?sid=102"
-    },
-    {
-     "title": "'조희대 탄핵'에 맞붙은 여야…與 \"정당한 견제\" 국민의힘 \"광란의 폭주...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-12T08:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165730?sid=100"
     }
    ]
   },
@@ -80,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-12T07:46:00.000Z",
    "exclusive": false,
@@ -107,14 +107,78 @@
    ]
   },
   {
-   "keyword": "성리 불후의명곡",
+   "keyword": "일본 방위비 증액",
    "sources": [
-    "daum"
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-12T07:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "일본, 5년 방위비 66.3조엔…법인세 인상 검토",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-12T09:06:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261212500138"
+    },
+    {
+     "title": "우익의 정상국가로 나아가는 日 한국과 방위비 격차 더 커진다…'中도 ...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-12T08:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424375?sid=104"
+    },
+    {
+     "title": "日, 5년간 방위비 545조 투입…안보 경비 합치면 740조",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-12T08:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165725?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "제주항공 희생자 기원",
+   "sources": [
+    "nate"
    ],
    "articles90": 6,
    "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-12T07:40:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-12T08:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "제주항공 참사 합동천도재…유족 \"진실 밝혀지길\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T09:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935657?sid=102"
+    },
+    {
+     "title": "[현장속으로]\"부디 편히 잠드소서\"…제주항공 참사 2주기 앞두고 눈물의...",
+     "press": "namdonews.com",
+     "publishedAt": "2026-12-12T09:02:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=932104"
+    },
+    {
+     "title": "제주항공 참사 희생자 넋 기린 합동천도재…\"진실 밝혀지길\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-12T08:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016495448?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "성리 불후의 명곡",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-12T08:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -135,134 +199,6 @@
      "press": "sports.donga.com",
      "publishedAt": "2026-12-12T08:46:00.000Z",
      "link": "https://m.entertain.naver.com/article/382/0001309994"
-    }
-   ]
-  },
-  {
-   "keyword": "일본 방위비 증액",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-12T07:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "우익의 정상국가로 나아가는 日 한국과 방위비 격차 더 커진다…'中도 ...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-12T08:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424375?sid=104"
-    },
-    {
-     "title": "日, 5년간 방위비 545조 투입…안보 경비 합치면 740조",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-12T08:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165725?sid=104"
-    },
-    {
-     "title": "일본, 2027년부터 5년간 방위비 66.3조엔…법인세 증세도 검토",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-12T08:00:00.000Z",
-     "link": "https://www.ajunews.com/view/20261212165643971"
-    }
-   ]
-  },
-  {
-   "keyword": "제주항공 희생자 기원",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T07:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[현장속으로]\"부디 편히 잠드소서\"…제주항공 참사 2주기 앞두고 눈물의...",
-     "press": "namdonews.com",
-     "publishedAt": "2026-12-12T09:02:00.000Z",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=932104"
-    },
-    {
-     "title": "제주항공 참사 희생자 넋 기린 합동천도재…\"진실 밝혀지길\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T08:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016495448?sid=102"
-    },
-    {
-     "title": "합장하며 제주항공 참사 희생자 안식 기원",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T08:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016495430?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "조국",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T07:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 탄핵 외치더니 이번엔 '법원행정처 폐지'...조국의 잇단 훈수, 노...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-12T08:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087938?sid=100"
-    },
-    {
-     "title": "조국 \"법원행정처 폐지 지금이 골든타임\"…野 \"빈집털이 하겠다는 것\"(종...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T08:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379590?sid=100"
-    },
-    {
-     "title": "조국 \"법원행정처 폐지\"…野 \"대법원장 궐위 틈탄 빈집털이\"(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T07:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341472?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "중국 수수 구매 G20",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T07:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미중 정상회담 앞둔 中, 미국산 수수 35만t 구매",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-12T08:34:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456966"
-    },
-    {
-     "title": "중국, 미국 수수 35만톤 사들였다…G20 미중 정상회담 앞 '유화 제스처'",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-12T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454425?sid=101"
-    },
-    {
-     "title": "미국 향한 선의 표시인가…중국, 미국산 수수 다량 구매",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-12T07:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982381?sid=104"
     }
    ]
   },
@@ -301,9 +237,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1336,
-  "matched": 599,
-  "avgLeadMin": 525,
+  "flagged": 1333,
+  "matched": 598,
+  "avgLeadMin": 526,
   "recent": [
    {
     "keyword": "세르비아 폭발물 공장 폭발",
