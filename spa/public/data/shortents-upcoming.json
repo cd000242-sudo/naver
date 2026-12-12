@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T06:34:51.284Z",
+ "builtAt": "2026-12-12T06:44:55.717Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "풀무원 개인정보 유출",
+   "keyword": "개인정보 유출 공동현관",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 54,
-   "recent20": 15,
-   "press": 51,
-   "firstArticleAt": "2026-12-12T05:10:00.000Z",
-   "exclusive": false,
+   "articles90": 59,
+   "recent20": 14,
+   "press": 55,
+   "firstArticleAt": "2026-12-12T05:18:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[종합] 풀무원 고객 57만명 정보 유출…공동현관 비밀번호도 노출",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-12T06:30:00.000Z",
-     "link": "https://www.ajunews.com/view/20261212152047960"
+     "title": "풀무원, 고객 개인정보 유출... '공동현관 비밀번호'도",
+     "press": "boannews.com",
+     "publishedAt": "2026-12-12T06:42:00.000Z",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=147962"
     },
     {
-     "title": "풀무원 온라인몰 ‘샵풀무원’ 개인정보 유출...공동현관 비밀번호 변경...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-12T06:30:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74333"
+     "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 털려",
+     "press": "donga.com",
+     "publishedAt": "2026-12-12T06:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769297?sid=102"
     },
     {
-     "title": "풀무원 고객 57만명 정보 유출…\"공동현관 비번 변경해야\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-12T06:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219566?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "대구과학고 탄핵 시국선언",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 20,
-   "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-12-12T05:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대학가 넘어 고교생들도 조희대 탄핵 규탄…\"사법부 독립 훼손 말라\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-12T06:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561076?sid=102"
-    },
-    {
-     "title": "대학가 넘어 고교서도 시국선언…대구과학고 \"권위가 진리를 결정하지...",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-12T06:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063803?sid=100"
-    },
-    {
-     "title": "대학가 '탄핵 반대' 목소리…헌재, 쟁점 검토",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T06:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935622?sid=102"
+     "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호까지 포함",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-12T06:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015000?sid=101"
     }
    ]
   },
@@ -79,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 12,
+   "articles90": 14,
+   "recent20": 2,
+   "press": 13,
    "firstArticleAt": "2026-12-12T05:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 셧다운 위기 모면…상원, 임시예산안 82대 14 통과",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-12T06:40:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889049"
+    },
     {
      "title": "미, '이란전쟁 자금 제한' 제외 임시예산안 통과…셧다운 모면·3월 갈등...",
      "press": "news.jtbc.co.kr",
@@ -97,12 +71,70 @@
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-12T06:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000971013?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이현중 3점슛 4개 16점",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-12T05:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이현중, G리그서 3점슛 4개 포함 16득점…팀은 12점 차 패배",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T06:30:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/422/0000935625"
     },
     {
-     "title": "미 정부 셧다운 위기 모면…임시예산안 막판 통과",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T06:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935623?sid=104"
+     "title": "‘코리안 커리’ 이현중, NBA G리그서 3점슛 4개 포함 16득점 활약",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-12T06:24:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/016/0002736140"
+    },
+    {
+     "title": "'NBA 도전' 이현중, G리그 샌디에이고 원정서 16점 활약",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T05:57:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/003/0014379525"
+    }
+   ]
+  },
+  {
+   "keyword": "대학생들 탄핵 반대",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-12T05:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 홍준표 \"대학생들 일어나면 그 체제 무너지는 신호\"…4·19부터 朴...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-12T06:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045440?sid=100"
+    },
+    {
+     "title": "조희대 탄핵 반대 대학생들…2년 전엔 학생총회, 이번엔?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-12T06:30:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299539"
+    },
+    {
+     "title": "조희대 탄핵에 대학가 '들썩'…총학생회·재학생들 잇단 '반대' 목소리",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-12T06:20:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245865"
     }
    ]
   },
@@ -112,12 +144,18 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 3,
    "press": 7,
-   "firstArticleAt": "2026-12-12T05:08:00.000Z",
+   "firstArticleAt": "2026-12-12T05:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "장나라·김혜윤 ‘굿파트너2’, 첫 회 8.4%에서 7회 14.8%로…주간 드라...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-12T06:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/119/0003165721"
+    },
     {
      "title": "김혜윤 출연 '굿파트너2', 넷플릭스 한국 1위…시청률 14.8%",
      "press": "topstarnews.net",
@@ -129,25 +167,50 @@
      "press": "sportsworldi.com",
      "publishedAt": "2026-12-12T06:28:00.000Z",
      "link": "https://m.entertain.naver.com/article/396/0000763546"
+    }
+   ]
+  },
+  {
+   "keyword": "밀워키 이슬람 사원 총격",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T05:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "맘다니 \"밀워키 이슬람센터 총격 면밀히 주시, 모스크 순찰 늘린다\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-12T06:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539294?sid=104"
     },
     {
-     "title": "'굿파트너2' 장나라X김혜윤, 임세주 남편X남친 동시 만남에 당혹",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-12T05:57:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021661"
+     "title": "美 밀워키 모스크 앞 총격…1명 사망·용의자도 숨져",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-12T06:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123465?sid=104"
+    },
+    {
+     "title": "'나치 문양' 입은 10대, 미 이슬람 사원 총격…범행 생중계까지",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-12T06:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982374?sid=104"
     }
    ]
   },
   {
    "keyword": "도경완 한정판 시계 자랑 논란",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-12T05:09:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-12T05:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,76 +235,11 @@
    ]
   },
   {
-   "keyword": "보스턴, 샌안토니오 꺾고 우승",
+   "keyword": "기후 위기 대통령 답하라",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-12T05:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘테이텀 더블 더블-조지 22점’ 보스턴, 샌안토니오 꺾고 NBA컵 정상 등...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-12T05:55:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/410/0001149974"
-    },
-    {
-     "title": "보스턴, 샌안토니오 꺾고 NBA컵 첫 우승…테이텀 MVP",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-12T05:52:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261212000067"
-    },
-    {
-     "title": "보스턴, 샌안토니오 꺾고 첫 NBA컵 우승…테이텀 MVP",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-12T05:30:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110338279844"
-    }
-   ]
-  },
-  {
-   "keyword": "밀워키 이슬람 사원 총격",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T05:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 밀워키 모스크 앞 총격…1명 사망·용의자도 숨져",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-12T06:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123465?sid=104"
-    },
-    {
-     "title": "'나치 문양' 입은 10대, 미 이슬람 사원 총격…범행 생중계까지",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-12T06:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982374?sid=104"
-    },
-    {
-     "title": "'나치 문양' 십 대 미국 이슬람 사원서 총격...\"무슬림 증오 범죄\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-12T05:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445832?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "개발폭주 답하라",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
+   "articles90": 8,
    "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-12-12T05:26:00.000Z",
@@ -249,31 +247,31 @@
    "capped": false,
    "samples": [
     {
-     "title": "'검증없는 개발폭주 대통령이 답하라!'",
+     "title": "환경단체 \"기후·생태위기, 대통령이 직접 답하라\" [뉴시스Pic]",
      "press": "newsis.com",
-     "publishedAt": "2026-12-12T05:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379505?sid=102"
+     "publishedAt": "2026-12-12T05:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379527?sid=102"
     },
     {
      "title": "환경단체 '검증없는 개발폭주 대통령이 답하라!'",
      "press": "newsis.com",
      "publishedAt": "2026-12-12T05:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379506?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/003/0014379501?sid=102"
     },
     {
-     "title": "검증 없는 개발 폭주 '대통령이 답하라'",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T05:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341402?sid=102"
+     "title": "'기후·생태위기 대통령이 답하라' 전국 환경단체 집회",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T05:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379509?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1334,
-  "matched": 594,
-  "avgLeadMin": 518,
+  "flagged": 1335,
+  "matched": 591,
+  "avgLeadMin": 517,
   "recent": [
    {
     "keyword": "세계 최고령자 사망",
