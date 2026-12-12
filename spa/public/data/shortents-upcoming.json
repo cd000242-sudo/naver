@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T04:24:01.543Z",
+ "builtAt": "2026-12-12T04:34:04.891Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,81 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "금호타이어 직원 사망",
+   "keyword": "미국 셧다운 임시예산안",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
    "articles90": 16,
-   "recent20": 2,
+   "recent20": 10,
    "press": 16,
-   "firstArticleAt": "2026-12-12T02:59:00.000Z",
+   "firstArticleAt": "2026-12-12T03:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "금호타이어 서울사무소 직원 사망에 조직문화 도마 위..내부 폭로·애도...",
-     "press": "kpenews.com",
+     "title": "美정부 셧다운 위기 모면...상원, 임시예산안 극적 통과",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-12T04:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692142?sid=104"
+    },
+    {
+     "title": "美 정부 '셧다운' 위기 모면…임시 예산안 통과",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-12T04:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000548997?sid=101"
+    },
+    {
+     "title": "미국 정부 셧다운 위기 모면…임시 예산안 막판 통과",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-12T04:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410031?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이원주 구글 입사",
+   "sources": [
+    "signal.bz",
+    "nate",
+    "daum"
+   ],
+   "articles90": 14,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-12T03:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "장남은 UAE 파병 자원, 장녀는 구글 입사…이재용 자녀 이색 행보 눈길",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-12T04:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736125?sid=101"
+    },
+    {
+     "title": "퀄컴서 인턴 했던 이재용 회장 장녀 이원주, 대학 졸업 후 첫 직장은 '구...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-12T04:24:00.000Z",
+     "link": "https://www.insight.co.kr/news/585886"
+    },
+    {
+     "title": "'삼성가 4세' 이원주, 삼성 대신 구글 行…독자 커리어 시동",
+     "press": "newsroad.co.kr",
      "publishedAt": "2026-12-12T04:20:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4355401"
-    },
-    {
-     "title": "입사 1년도 안됐는데…금호타이어 직원 사망 '직장 내 괴롭힘' 호소",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-12T04:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001167680?sid=102"
-    },
-    {
-     "title": "금호타이어 1년차 직원, 회사서 쓰러진채 발견…하루만에 숨져",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-12T03:46:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789260"
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69423"
     }
    ]
   },
   {
    "keyword": "김정은",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 19,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-12T03:31:00.000Z",
    "exclusive": true,
@@ -69,42 +101,10 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009341364?sid=100"
     },
     {
-     "title": "북한 김정은, 강남군식료공장 방문",
+     "title": "강남군식료공장 내부 둘러보는 김정은 북한 국무위원장",
      "press": "newsis.com",
      "publishedAt": "2026-12-12T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379470?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "최고령자 117세로 별세",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T02:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "117세로 생 마감한 세계 최고령자…영국 에설 케이터럼 별세",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-12T04:17:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092627"
-    },
-    {
-     "title": "세계 최고령자 에설 케이터럼 별세…117세 111일로 생 마감",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-12T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165705?sid=102"
-    },
-    {
-     "title": "“117세까지 살 수 있던 비결은…” 어제 세상 떠난 세계 최고령자",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-12T03:08:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182638"
+     "link": "https://n.news.naver.com/mnews/article/003/0014379474?sid=100"
     }
    ]
   },
@@ -114,7 +114,7 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 3,
+   "recent20": 2,
    "press": 4,
    "firstArticleAt": "2026-12-12T04:04:00.000Z",
    "exclusive": false,
@@ -141,78 +141,112 @@
    ]
   },
   {
-   "keyword": "어벤져스 둠스데이 예매 100만 돌파",
+   "keyword": "최고령자 117세로 별세",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-12-12T03:04:00.000Z",
+   "firstArticleAt": "2026-12-12T03:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'어벤져스: 둠스데이', 사전 예매 103만장 돌파⋯'스파이더맨4' 제쳤다",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-12T04:12:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660026"
+     "title": "[자막뉴스] 세계 최고령자 117세로 별세…생전에 밝힌 장수 비결은?",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-12T04:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410032?sid=104"
     },
     {
-     "title": "‘어벤져스: 둠스데이’, 사전 예매량 103만장 돌파..‘엔드게임’ 이후...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-12T03:30:00.000Z",
-     "link": "http://www.breaknews.com/1259384"
+     "title": "117세로 생 마감한 세계 최고령자…영국 에설 케이터럼 별세",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-12T04:17:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092627"
     },
     {
-     "title": "'마블 수장' 케빈 파이기, 13일 '뉴스룸' 출격…'어벤져스5' 비화 공개",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T03:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009341348"
+     "title": "세계 최고령자 에설 케이터럼 별세…117세 111일로 생 마감",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-12T03:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165705?sid=102"
     }
    ]
   },
   {
-   "keyword": "서승재-김원호 결승 진출",
+   "keyword": "케빈 파이기, 뉴스룸 출연",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-12T03:02:00.000Z",
+   "firstArticleAt": "2026-12-12T03:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서승재-김원호, 왕중왕전 결승 진출…대회 2연패까지 단 1승",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-12T03:28:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96829"
+     "title": "‘어벤져스’ 개봉 앞두고…마블 수장 케빈 파이기, 13일 ‘뉴스룸’ 출...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-12T04:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546507"
     },
     {
-     "title": "세계 1위 서승재·김원호, BWF 월드투어 파이널스 결승 진출…2연패 한 ...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-12T03:24:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299482"
+     "title": "마블 사장 케빈 파이기, ‘어벤져스: 둠스데이’ 탄생 비화 공개 (뉴스...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-12T04:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000330981"
     },
     {
-     "title": "'세계 최강' 부활 예고 서승재·김원호 \"최선 다하니 기회 왔다\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T03:14:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016495329"
+     "title": "‘마블 수장’ 케빈 파이기, ‘뉴스룸’ 뜬다",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-12T03:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763530"
+    }
+   ]
+  },
+  {
+   "keyword": "이용수 할머니 백수연",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T04:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "99세 생일 이용수 할머니...\"한일 청년 교류로 위안부 문제 풀어야\"",
+     "press": "dgmbc.com",
+     "publishedAt": "2026-12-12T04:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/657/0000058453?sid=102"
+    },
+    {
+     "title": "추경호 대구시장, 이용수 할머니 백수연 참석…‘역사의 기억과 존엄’...",
+     "press": "tk.newdaily.co.kr",
+     "publishedAt": "2026-12-12T04:22:00.000Z",
+     "link": "https://tk.newdaily.co.kr/site/data/html/2026/12/12/2026121250049.html"
+    },
+    {
+     "title": "이용수 할머니 백수연 열려…추경호 “아픈 역사 기억하고 뜻 전하겠다...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-12T04:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424341?sid=100"
     }
    ]
   },
   {
    "keyword": "연합뉴스 하남 트레일런",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 2,
+   "articles90": 7,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-12T02:56:00.000Z",
+   "firstArticleAt": "2026-12-12T03:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -237,34 +271,35 @@
    ]
   },
   {
-   "keyword": "케빈 파이기, 뉴스룸 출연",
+   "keyword": "서승재 김원호 결승 진출",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-12T03:08:00.000Z",
+   "firstArticleAt": "2026-12-12T03:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "마블 사장 케빈 파이기, ‘어벤져스: 둠스데이’ 탄생 비화 공개 (뉴스...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-12T04:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330981"
+     "title": "서승재-김원호, 왕중왕전 결승 진출…대회 2연패까지 단 1승",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-12T03:28:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96829"
     },
     {
-     "title": "‘마블 수장’ 케빈 파이기, ‘뉴스룸’ 뜬다",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-12T03:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763530"
+     "title": "세계 1위 서승재·김원호, BWF 월드투어 파이널스 결승 진출…2연패 한 ...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-12T03:24:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299482"
     },
     {
-     "title": "'마블 수장' 케빈 파이기, 13일 '뉴스룸' 출격…'어벤져스5' 비화 공개",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T03:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009341348"
+     "title": "'세계 최강' 부활 예고 서승재·김원호 \"최선 다하니 기회 왔다\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-12T03:14:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016495329"
     }
    ]
   },
@@ -303,10 +338,16 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1328,
-  "matched": 592,
-  "avgLeadMin": 509,
+  "flagged": 1330,
+  "matched": 593,
+  "avgLeadMin": 508,
   "recent": [
+   {
+    "keyword": "금호타이어 직원 사망",
+    "hitKeyword": "금호타이어 신입 사망",
+    "hitAt": "2026-12-12T13:30:00+09:00",
+    "leadMin": 26
+   },
    {
     "keyword": "넷플릭스 월드컵 중계권",
     "hitKeyword": "넷플릭스 월드컵 중계권 확보",
@@ -360,12 +401,6 @@
     "hitKeyword": "요리스 현역 은퇴",
     "hitAt": "2026-12-12T11:30:00+09:00",
     "leadMin": 47
-   },
-   {
-    "keyword": "트럼프 푸틴 휴전 합의",
-    "hitKeyword": "푸틴 연말연시 휴전 동의",
-    "hitAt": "2026-12-12T11:30:00+09:00",
-    "leadMin": 17
    }
   ]
  }
