@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T00:12:17.190Z",
+ "builtAt": "2026-12-12T00:22:20.430Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,47 +8,47 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "트럼프 푸틴 휴전 합의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 12,
+   "articles90": 17,
+   "recent20": 3,
+   "press": 14,
    "firstArticleAt": "2026-12-11T22:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "러·우크라, 트럼프 중재로 연말연초 두 차례 휴전…포로 3404명 교환",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-12T00:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165667?sid=104"
+    },
+    {
+     "title": "우크라이나·러시아, 트럼프 美 대통령 중재에 연말연초 휴전 수용",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-12T00:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855453?sid=104"
+    },
+    {
      "title": "러·우 연말 휴전 합의…키이우 폭발 변수",
      "press": "newsworks.co.kr",
      "publishedAt": "2026-12-12T00:08:00.000Z",
      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906478"
-    },
-    {
-     "title": "젤렌스키 \"성탄·새해 휴전 동의…지속적인 평화 협상 기회\"",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-11T23:48:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890482"
-    },
-    {
-     "title": "트럼프 \"푸틴, 휴전 동의\"…우크라 입장 불분명",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T23:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935528?sid=104"
     }
    ]
   },
   {
-   "keyword": "지예은♥바타 결혼 유재석 사회, 김종국 축가",
+   "keyword": "지예은 바타 결혼",
    "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 10,
-   "recent20": 1,
+   "recent20": 0,
    "press": 10,
    "firstArticleAt": "2026-12-11T22:56:00.000Z",
    "exclusive": false,
@@ -80,13 +80,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-11T22:43:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-11T22:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘굿파트너2’ 14.8% 또 자체 최고 찍었다…장나라, 김지상 두 번째 배신...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-12T00:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763513"
+    },
     {
      "title": "‘굿파트너2’ 시청률, 또 자체 최고 경신 金 전체 1위",
      "press": "enter.etoday.co.kr",
@@ -98,56 +104,82 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-11T23:53:00.000Z",
      "link": "https://m.entertain.naver.com/article/421/0009341286"
-    },
-    {
-     "title": "‘굿파트너2’ 장나라·김혜윤, ‘이혼 지연’ 계획 성공..최고 16.4% 자...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-11T23:44:00.000Z",
-     "link": "http://www.breaknews.com/1259362"
     }
    ]
   },
   {
-   "keyword": "지예은 바타, 오늘 결혼식",
+   "keyword": "장나라 14.8% 최고 경신",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 8,
    "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-11T22:56:00.000Z",
+   "firstArticleAt": "2026-12-11T22:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "지예은♥바타, 공개 열애 8개월 만에 오늘(12일) 결혼... 유재석 사회·...",
-     "press": "insight.co.kr",
+     "title": "‘굿파트너2’ 14.8% 또 자체 최고 찍었다…장나라, 김지상 두 번째 배신...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-12T00:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763513"
+    },
+    {
+     "title": "‘굿파트너2’ 시청률, 또 자체 최고 경신 金 전체 1위",
+     "press": "enter.etoday.co.kr",
      "publishedAt": "2026-12-11T23:54:00.000Z",
-     "link": "https://www.insight.co.kr/news/585867"
+     "link": "https://enter.etoday.co.kr/news/view/306557"
     },
     {
-     "title": "지예은·위댐보이즈 바타, 오늘(12일) 비공개 결혼",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-11T23:32:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779922"
-    },
-    {
-     "title": "‘동갑내기’ 지예은·바타, 오늘(12일) 결혼…유재석 사회·김종국 축가",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T23:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005776876"
+     "title": "장나라·김혜윤, 흥행도 '굿파트너'…시즌2 14.8% 또 자체 최고 경신 [N시...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-11T23:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009341286"
     }
    ]
   },
   {
-   "keyword": "김정은 공장 준공식",
+   "keyword": "미국 AI 해킹 대응",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 44,
+   "articles90": 9,
    "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-11T22:43:00.000Z",
+   "firstArticleAt": "2026-12-11T22:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프, 빅테크 뚫은 AI 해킹 공세에 연방·주정부 사이버보안 총점검·...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-12T00:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618099?sid=104"
+    },
+    {
+     "title": "트럼프, 미국 'AI 해킹' 비상에 사이버보안 점검 지시",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T23:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935529?sid=104"
+    },
+    {
+     "title": "실업급여시스템 AI 공격에…美 메릴랜드주 '비상사태' 선포",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-11T23:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935520?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 강남군 봉사소 참석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 39,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T23:14:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -164,74 +196,10 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299373"
     },
     {
-     "title": "김정은, 새로 준공된 강남군 종합봉사소 시찰",
+     "title": "새로 준공된 종합봉사소 방문한 김정은",
      "press": "news1.kr",
      "publishedAt": "2026-12-11T23:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341273?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 AI 해킹 대응",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T22:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프, 미국 'AI 해킹' 비상에 사이버보안 점검 지시",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T23:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935529?sid=104"
-    },
-    {
-     "title": "실업급여시스템 AI 공격에…美 메릴랜드주 '비상사태' 선포",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-11T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935520?sid=104"
-    },
-    {
-     "title": "AI 해킹에 美 주정부 행정망 마비…메릴랜드 비상사태 선포",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-11T23:36:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124035"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 청문회 사과",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T22:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김유정 \"한준호 장관 되면 정부 청년정책 무슨 의미 있겠나?[한판승부]",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-12T00:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219542?sid=100"
-    },
-    {
-     "title": "한준호 “부끄러움까지 말씀드렸어야”...민주당 의원들에 사과 문자",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-11T23:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136265?sid=100"
-    },
-    {
-     "title": "한준호, 민주당 의원들에 사과 문자 보내며 정면 돌파 모색",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-11T23:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618094?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/421/0009341272?sid=100"
     }
    ]
   },
@@ -240,13 +208,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 2,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-11T22:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "오픈AI, ‘GPT-6.3 아스트라’ 공개",
+     "press": "byline.network",
+     "publishedAt": "2026-12-12T00:14:00.000Z",
+     "link": "https://byline.network/?p=9004111222631740"
+    },
     {
      "title": "오픈AI, GPT-6.3 아스트라 전격 공개…24시간 지속 추론으로 AI 경쟁 격화",
      "press": "jemin.com",
@@ -258,12 +232,70 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-12T00:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009341294?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "김주형-유해란 공동 3위",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T22:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김주형·유해란, 13언더파 합작…새로운 조합의 찰떡 호흡",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-12T00:18:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/018/0006424302"
     },
     {
-     "title": "오픈AI, 24시간 혼자 일하는 ‘GPT-6.3’ 출시…챗GPT 사용량 3배",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-11T23:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424289?sid=105"
+     "title": "김주형·유해란 찰떡 호흡…혼성 골프대회 첫날 공동 3위",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-12T00:02:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092594"
+    },
+    {
+     "title": "김주형-유해란, 혼성 골프대회 첫날 1타차 선두 추격",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-11T23:52:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/016/0002736067"
+    }
+   ]
+  },
+  {
+   "keyword": "손흥민",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-11T23:12:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"손흥민과 함께해 기대된다\"…'MLS 우승 경력' LAFC 신임 감독, 유럽 무...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-12T00:07:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/117/0004132722"
+    },
+    {
+     "title": "손흥민 동료 요리스, '은퇴' 발표 … \"세계에서 가장 존경받는 골키퍼\"",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-11T23:46:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/12/2026121250021.html"
+    },
+    {
+     "title": "'손흥민의 팀' 토트넘, 드디어 후계자 승계 작업 성공...'에이스' 매디슨...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-11T23:35:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/076/0004474539"
     }
    ]
   },
@@ -293,10 +325,10 @@
      "link": "https://m.sports.naver.com/general/article/422/0000935537"
     },
     {
-     "title": "이소희 백하나에게 달려와 덜컥 안긴 상대 팀…웃음바다 된 믹스트존 현...",
-     "press": "news.kbs.co.kr",
+     "title": "'배드민턴 왕중왕전' 3연패 겨냥 이소희·백하나, 4강행 확정",
+     "press": "slist.kr",
      "publishedAt": "2026-12-11T23:00:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/056/0012311992"
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789188"
     }
    ]
   },
@@ -307,7 +339,7 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-11T23:42:00.000Z",
    "exclusive": false,
@@ -336,9 +368,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1334,
-  "matched": 610,
-  "avgLeadMin": 526,
+  "flagged": 1336,
+  "matched": 609,
+  "avgLeadMin": 527,
   "recent": [
    {
     "keyword": "러시아 우크라이나 공습",
