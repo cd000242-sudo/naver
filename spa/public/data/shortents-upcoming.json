@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T01:12:38.522Z",
+ "builtAt": "2026-12-12T01:22:41.725Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,63 +8,159 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "트럼프 푸틴 휴전",
+   "keyword": "성탄 새해 휴전 동의",
    "sources": [
     "nate"
    ],
    "articles90": 18,
-   "recent20": 4,
+   "recent20": 5,
    "press": 18,
-   "firstArticleAt": "2026-12-11T23:45:00.000Z",
+   "firstArticleAt": "2026-12-12T00:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프, \"러시아-우크라이나 연말연초 두 차례 휴전에 푸틴 동의\"",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-12T01:20:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124363"
+    },
+    {
+     "title": "트럼프·푸틴·젤렌스키, 연말연초 휴전 동의···포로 교환도 예정",
+     "press": "globale.co.kr",
+     "publishedAt": "2026-12-12T01:12:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42210"
+    },
     {
      "title": "우크라·러시아 성탄·새해 휴전 합의…포로 3040명 교환",
      "press": "kado.net",
      "publishedAt": "2026-12-12T01:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/654/0000216585?sid=104"
-    },
-    {
-     "title": "젤렌스키도 성탄·새해 휴전 동의…'연말 연초 휴전' 급물살",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-12T01:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219549?sid=104"
-    },
-    {
-     "title": "푸틴 이어 젤렌스키도 연말연시 휴전 동의… “전쟁 멈출 좋은 기회”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-12T01:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014973?sid=104"
     }
    ]
   },
   {
-   "keyword": "지예은 바타 결혼",
+   "keyword": "어벤져스: 둠스데이 사전 예매 100만 돌파",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-11T23:44:00.000Z",
+   "articles90": 18,
+   "recent20": 5,
+   "press": 18,
+   "firstArticleAt": "2026-12-11T23:53:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[공식] '바타♥' 지예은 '청첩장 모임', 최고 7.1% 찍었다 [나혼산]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-12T01:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003494920"
+     "title": "'어벤져스: 둠스데이', 사전 예매 100만 장 넘겼다… 올해 최고 기록",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-12T01:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000970987"
     },
     {
-     "title": "결혼하기 좋은 날…지예은♥바타→라붐 유정·배드키즈 연지·햄지, ‘인...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T01:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196519"
+     "title": "영화 '어벤져스:둠스데이' 사전 예매 100만 장 돌파",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-12T01:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445762?sid=103"
+    },
+    {
+     "title": "'어벤져스: 둠스데이', 사전 예매량만 103만 장 돌파…'엔드게임' 이후 ...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-12T01:10:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797037704532495011"
+    }
+   ]
+  },
+  {
+   "keyword": "스켈레톤 정승기 3년",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-12T00:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'韓 스켈레톤 간판' 정승기, 3년 만에 통산 두 번째 월드컵 금메달...김...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-12T01:01:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/076/0004474552"
+    },
+    {
+     "title": "스켈레톤 정승기, 월드컵서 3년 만에 통산 두 번째 금메달",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-12T00:58:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/214/0001541696"
+    },
+    {
+     "title": "스켈레톤 정승기, 부상 딛고 3년 만에 월드컵서 금빛 질주",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-12T00:46:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261212000031"
+    }
+   ]
+  },
+  {
+   "keyword": "유재석",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-11T23:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유재석 사회·김종국 축가…‘런닝맨’ 패밀리 총출동 속 지예은♥바타...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-12T01:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763521"
+    },
+    {
+     "title": "이상이, 손가락 떼자 핸드폰이 공중에…유재석 “거짓말” 외치다 깜짝...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-12T00:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001287207"
+    },
+    {
+     "title": "'런닝맨' 의리 빛났다… 유재석 사회·김종국 축가로 완성된 지예은♥바...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-12T00:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498037"
+    }
+   ]
+  },
+  {
+   "keyword": "지예은♥바타 오늘 결혼합니다",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-11T23:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "오늘(12일) 무슨 날이야?…지예은♥바타·유정·햄지·연지, 총 4쌍 결혼...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-12T01:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089288"
+    },
+    {
+     "title": "유재석 사회·김종국 축가…‘런닝맨’ 패밀리 총출동 속 지예은♥바타...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-12T01:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763521"
     },
     {
      "title": "지예은·바타, 오늘(12일) 결혼…동갑내기 부부 탄생",
@@ -75,14 +171,46 @@
    ]
   },
   {
+   "keyword": "미국 AI 해킹 대응",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-12T00:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "AI 해킹 비상 걸린 美…트럼프, 연방·주정부 보안 점검 지시",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-12T01:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855464?sid=104"
+    },
+    {
+     "title": "'AI 해킹 대재앙'이 벌어진다면? … 대비 방법은?",
+     "press": "bbc.com",
+     "publishedAt": "2026-12-12T00:46:00.000Z",
+     "link": "https://www.bbc.com/korean/articles/cm20vyy4nyj4o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D"
+    },
+    {
+     "title": "해킹에 정부 전산망까지 멈춘 美…트럼프 “보안 강화”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-12T00:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211196?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "김정은 강남군 봉사소 준공",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 37,
+   "articles90": 5,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T23:43:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-11T23:58:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -105,141 +233,13 @@
      "link": "https://n.news.naver.com/mnews/article/023/0004014972?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "유재석",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T23:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이상이, 손가락 떼자 핸드폰이 공중에…유재석 “거짓말” 외치다 깜짝...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-12T00:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001287207"
-    },
-    {
-     "title": "'런닝맨' 의리 빛났다… 유재석 사회·김종국 축가로 완성된 지예은♥바...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-12T00:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000498037"
-    },
-    {
-     "title": "\"가장 소중한 사람\" 지예은·바타, 유재석 사회로 오늘(12일) 결혼",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-12T00:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000525237"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 AI 해킹 대응",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T23:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'AI 해킹 대재앙'이 벌어진다면? … 대비 방법은?",
-     "press": "bbc.com",
-     "publishedAt": "2026-12-12T00:46:00.000Z",
-     "link": "https://www.bbc.com/korean/articles/cm20vyy4nyj4o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D"
-    },
-    {
-     "title": "해킹에 정부 전산망까지 멈춘 美…트럼프 “보안 강화”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-12T00:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211196?sid=104"
-    },
-    {
-     "title": "올트먼·英 왕자부부도 여권·비자 털렸다…AI 해킹 정황 급증",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-12T00:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454390?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "지예은♥바타 오늘 결혼합니다",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T23:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "지예은·바타, 오늘(12일) 결혼…동갑내기 부부 탄생",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-12T00:50:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110336263242"
-    },
-    {
-     "title": "\"가장 소중한 사람\" 지예은·바타, 유재석 사회로 오늘(12일) 결혼",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-12T00:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000525237"
-    },
-    {
-     "title": "지예은·바타, 오늘(12일) 결혼… 유재석 사회·김종국 축가",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-12T00:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000970985"
-    }
-   ]
-  },
-  {
-   "keyword": "손흥민, LAFC 현역 은퇴",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T01:00:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오피셜] 손흥민 결국 작별, 토트넘 이어 LAFC서도 함께한 '월드컵 우승...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-12T01:02:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/477/0000643581"
-    },
-    {
-     "title": "[오피셜] 손흥민과 '11년 동행' 끝났다... 토트넘 이어 LAFC서 함께한 요...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-12T01:01:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/108/0003494918"
-    },
-    {
-     "title": "[공식발표] 손흥민과 '11년 인연' 미국서 마침표...'토트넘 레전드' 캡틴...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-12T01:00:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/109/0005652522"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1333,
-  "matched": 606,
-  "avgLeadMin": 530,
+  "matched": 604,
+  "avgLeadMin": 529,
   "recent": [
    {
     "keyword": "AMRO 내년 성장률 전망",
