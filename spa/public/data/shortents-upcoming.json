@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T05:04:16.432Z",
+ "builtAt": "2026-12-12T05:14:21.354Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 21,
-   "recent20": 6,
+   "recent20": 3,
    "press": 21,
    "firstArticleAt": "2026-12-12T03:54:00.000Z",
    "exclusive": false,
@@ -50,27 +50,27 @@
    "articles90": 17,
    "recent20": 5,
    "press": 17,
-   "firstArticleAt": "2026-12-12T03:36:00.000Z",
+   "firstArticleAt": "2026-12-12T03:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "장남은 '파병', 장녀는 '구글'...이재용 자녀 이색 행보 '눈길'",
-     "press": "magazine.hankyung.com",
-     "publishedAt": "2026-12-12T05:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/050/0000114451?sid=101"
+     "title": "아들은 해군 장교로 중동행, 딸은 데이터 과학자로 구글행…이재용 두 ...",
+     "press": "greened.kr",
+     "publishedAt": "2026-12-12T05:10:00.000Z",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=357278"
     },
     {
-     "title": "이재용 장녀 이원주, 첫 직장은 구글…데이터 과학자로 출발",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-12T05:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001083439?sid=101"
+     "title": "이재용 회장 장녀 이원주, 구글 입사…데이터 전문가로 첫발",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-12T05:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001237285?sid=102"
     },
     {
-     "title": "이재용 장녀 이원주, 美 구글 본사 입사… 데이터 전문가로 첫발",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-12T04:54:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456927"
+     "title": "중동 향하는 장남·실리콘밸리 간 장녀…이재용 두 자녀의 도전",
+     "press": "ebn.co.kr",
+     "publishedAt": "2026-12-12T05:04:00.000Z",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734453"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
+   "articles90": 12,
+   "recent20": 4,
+   "press": 12,
    "firstArticleAt": "2026-12-12T04:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[박준규의 이슈언박싱] '서울대 대표'로 조희대 탄핵 지지 선언…알고 ...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-12T05:12:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134207"
+    },
     {
      "title": "“계엄 반대했고, 탄핵 역시 반대한다”… 대학가서 ‘曺 탄핵’ 규탄 ...",
      "press": "segye.com",
@@ -97,12 +103,6 @@
      "press": "ikbc.co.kr",
      "publishedAt": "2026-12-12T04:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/660/0000123458?sid=102"
-    },
-    {
-     "title": "국힘, 울산서 조희대 탄핵 규탄대회 예고…주말에도 여야 공방",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-12T04:30:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261212500036"
     }
    ]
   },
@@ -112,13 +112,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 10,
    "recent20": 2,
    "press": 8,
    "firstArticleAt": "2026-12-12T04:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "남편·상간남이 함께… 장나라·김혜윤 띠용 (굿파트너2)",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-12T05:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001309978"
+    },
     {
      "title": "'굿파트너2' 외도에 친자 의혹까지 터졌다…장나라·김혜윤, 의뢰인 행...",
      "press": "tenasia.co.kr",
@@ -130,12 +136,6 @@
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-12T04:52:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2660031"
-    },
-    {
-     "title": "장나라, 전남편 이혼까지 막았는데…또 배신 당해 (굿파트너2)",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-12T04:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001309972"
     }
    ]
   },
@@ -144,10 +144,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 15,
+   "articles90": 14,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-12T03:35:00.000Z",
+   "firstArticleAt": "2026-12-12T03:47:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -164,42 +164,42 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009341364?sid=100"
     },
     {
-     "title": "소주 살펴보는 북한 김정은",
+     "title": "강남군식료공장 내부 둘러보는 김정은 북한 국무위원장",
      "press": "newsis.com",
      "publishedAt": "2026-12-12T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379472?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/003/0014379474?sid=100"
     }
    ]
   },
   {
-   "keyword": "민주당, 14일 한준호 보고서 채택 예정",
+   "keyword": "한준호 논란",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T03:53:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-12T03:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "청문회 뒤 \"형님, 한준호입니다\" 문자...국힘 \"자리 구걸\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-12T04:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525264?sid=100"
+     "title": "이 대통령 지지율 최저치에 언론 \"한준호에 돌아선 민심\" \"민심에 귀 닫...",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-12T05:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139243?sid=102"
     },
     {
-     "title": "민주당, 14일 한준호 청문보고서 채택 예정…국힘 '부적격 의견' 병기",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-12T04:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982361?sid=100"
+     "title": "한준호·강금실 자질 논란에 커지는 인사 책임론 … 野 \"靑 검증 라인 문...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-12T04:34:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/12/2026121250050.html"
     },
     {
-     "title": "민주, 오는 14일 한준호 인사청문 보고서 채택 방침",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-12T03:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445807?sid=100"
+     "title": "2020년 서류에 2023년 항목이?…한준호 '재산신고서' 의혹, 인사혁신처 ...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-12T04:12:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182642"
     }
    ]
   },
@@ -334,8 +334,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1333,
-  "matched": 594,
+  "flagged": 1329,
+  "matched": 591,
   "avgLeadMin": 523,
   "recent": [
    {
