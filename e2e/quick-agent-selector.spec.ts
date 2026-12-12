@@ -60,13 +60,29 @@ test('header controls remain reachable in cream, dark and narrow layouts', async
     const root = await page.locator('#quick-agent-selector').boundingBox();
     const badge = await page.locator('#left-status-badges').boundingBox();
     expect(root!.y).toBeGreaterThanOrEqual(badge!.y + badge!.height);
-    for (const provider of ['claude', 'codex', 'gemini']) {
+    for (const provider of ['claude', 'codex', 'gemini', 'muse', 'muse-code']) {
       const control = page.locator(`[data-quick-agent="${provider}"]`);
       const bounds = await control.boundingBox();
       expect(bounds!.x + bounds!.width).toBeLessThanOrEqual(width);
       await control.click();
       await expect(control).toHaveAttribute('aria-pressed', 'true');
       await expect(control).toBeEnabled();
+      if (provider === 'muse-code') {
+        await expect(control).toContainText('Muse Code');
+        await expect(control).toHaveCSS('background-color', 'rgb(19, 83, 150)');
+        await expect(control).toHaveCSS('color', 'rgb(255, 255, 255)');
+        await expect(page.locator('#unified-generator')).toHaveValue('muse-code');
+        await expect(page.locator('input[name="primaryGeminiTextModel"][value="muse-code"]')).toBeChecked();
+        await expect.poll(() => page.evaluate(async () => (await (window as any).api.getConfig()).defaultAiProvider)).toBe('muse-code');
+      }
+      if (provider === 'muse') {
+        await expect(control).toContainText('Muse 웹');
+        await expect(control).toHaveCSS('background-color', 'rgb(113, 56, 173)');
+        await expect(control).toHaveCSS('color', 'rgb(255, 255, 255)');
+        await expect(page.locator('#unified-generator')).toHaveValue('muse-web');
+        await expect(page.locator('input[name="primaryGeminiTextModel"][value="muse-web"]')).toBeChecked();
+        await expect.poll(() => page.evaluate(async () => (await (window as any).api.getConfig()).defaultAiProvider)).toBe('muse-web');
+      }
     }
     await page.locator('[data-quick-connect]').click();
     await expect(page.locator('#login-manage-dialog')).toBeVisible();

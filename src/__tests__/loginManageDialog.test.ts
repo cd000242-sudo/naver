@@ -56,14 +56,14 @@ describe('[로그인 관리] button', () => {
 });
 
 describe('로그인 관리 window', () => {
-  it('two groups, every login on one line, agents last', async () => {
+  it('separates the Muse Code agent from the Muse web connection', async () => {
     mount({});
     await openWindow();
     expect(dialog().open).toBe(true);
     expect(dialog().querySelector('h2')!.textContent).toBe('로그인 관리');
-    expect([...dialog().querySelectorAll('.login-manage-group h3')].map((h) => h.textContent)).toEqual(['블로그 · 사진', '글쓰기 에이전트']);
+    expect([...dialog().querySelectorAll('.login-manage-group h3')].map((h) => h.textContent)).toEqual(['블로그 · 사진', '글쓰기 에이전트', 'Muse 웹 연결']);
     expect([...dialog().querySelectorAll<HTMLElement>('[data-site]')].map((el) => el.dataset.site))
-      .toEqual(['naver', 'instagram', 'dropshot', 'genspark', 'flow', 'agent-claude', 'agent-codex', 'agent-gemini']);
+      .toEqual(['naver', 'instagram', 'dropshot', 'genspark', 'flow', 'agent-claude', 'agent-codex', 'agent-gemini', 'muse-code', 'muse-web']);
     expect(row('agent-gemini').querySelector('.login-manage-name')!.textContent).toBe('Antigravity (Gemini)');
     expect([...row('agent-codex').querySelectorAll('button')].map((b) => b.textContent)).toEqual(['로그인', '연결 확인', '설치 · 업데이트', '환경 설정에서 자세히']);
   });

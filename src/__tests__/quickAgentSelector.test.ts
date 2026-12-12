@@ -1,5 +1,6 @@
 // @vitest-environment happy-dom
 import { afterEach, describe, expect, it, vi } from 'vitest';
+import { readFileSync } from 'node:fs';
 import { mountQuickAgentSelector } from '../renderer/modules/quickAgentSelector';
 import type { AgentLoginStatusReply } from '../renderer/utils/agentLoginState';
 
@@ -14,6 +15,8 @@ function setup(model = 'agent-claude', failInitialRead = false) {
   document.body.innerHTML = `<section id="quick"></section><input id="unified-generator"><span id="nav-text-engine-status"></span>
     <input type="radio" name="primaryGeminiTextModel" value="agent-claude" checked>
     <input type="radio" name="primaryGeminiTextModel" value="agent-codex">
+    <input type="radio" name="primaryGeminiTextModel" value="muse-web">
+    <input type="radio" name="primaryGeminiTextModel" value="muse-code">
     <input type="radio" name="primaryGeminiTextModel" value="agent-gemini"><button id="open-login-manage"></button>`;
   let config = { primaryGeminiTextModel: model, defaultAiProvider: model };
   const api = {
@@ -30,6 +33,42 @@ function setup(model = 'agent-claude', failInitialRead = false) {
 }
 
 describe('main quick agent selection', () => {
+  it('switches from Muse web to the independent CLI writing engine', async () => {
+    const c = setup('muse-web');
+    await c.view.refresh();
+    expect(c.button('muse-code').textContent).toContain('Muse Code');
+    c.button('muse-code').click();
+    await vi.waitFor(() => expect(c.api.saveConfig).toHaveBeenCalledWith({
+      primaryGeminiTextModel: 'muse-code', defaultAiProvider: 'muse-code',
+    }));
+    await vi.waitFor(() => expect(c.button('muse-code').getAttribute('aria-pressed')).toBe('true'));
+    expect(c.button('muse').getAttribute('aria-pressed')).toBe('false');
+    expect((document.getElementById('unified-generator') as HTMLInputElement).value).toBe('muse-code');
+    expect(document.querySelector<HTMLInputElement>('input[value="muse-code"]')!.checked).toBe(true);
+  });
+  it('keeps a restored Muse selection readable on a white background before its status is available', async () => {
+    const sheet = document.createElement('style');
+    sheet.textContent = readFileSync('public/quick-agent-selector.css', 'utf8');
+    document.head.append(sheet);
+    try {
+      const c = setup('muse-web');
+      await c.view.refresh();
+      const muse = c.button('muse');
+      expect(muse.getAttribute('aria-pressed')).toBe('true');
+      expect(muse.textContent).toContain('Muse 웹');
+      expect(muse.querySelector<HTMLElement>('.quick-agent-active')!.hidden).toBe(false);
+      expect((document.getElementById('unified-generator') as HTMLInputElement).value).toBe('muse-web');
+      expect(c.api.saveConfig).not.toHaveBeenCalled();
+      // White labels require a non-transparent provider color even when the probe is unavailable.
+      for (const button of c.root.querySelectorAll<HTMLElement>('[data-quick-agent]')) {
+        const color = getComputedStyle(button).getPropertyValue('--quick-agent-color').trim();
+        expect(color, button.dataset.quickAgent).toMatch(/^#[\da-f]{6}$/i);
+        const [r, g, b] = color.slice(1).match(/../g)!.map(component => parseInt(component, 16) / 255)
+          .map(channel => channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4);
+        expect(1.05 / (0.05 + 0.2126 * r + 0.7152 * g + 0.0722 * b)).toBeGreaterThanOrEqual(4.5);
+      }
+    } finally { sheet.remove(); }
+  });
   it('explicitly rechecks connection status without changing the selected engine or saving settings', async () => {
     const c = setup(); await c.view.refresh();
     c.api.agentStatus.mockClear();

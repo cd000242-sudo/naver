@@ -712,7 +712,7 @@ async function generateImagesForAutomationInner(provider, headings, postTitle, o
         }
         return false;
     };
-    const MAX_RETRIES = isFlowProvider ? 2 : 3;
+    const MAX_RETRIES = provider === 'muse-web-image' ? 1 : isFlowProvider ? 2 : 3;
     let lastError = null;
     const sequentialImages = [];
     if (isShoppingConnect) {
@@ -743,6 +743,8 @@ async function generateImagesForAutomationInner(provider, headings, postTitle, o
         };
         const filled = await gstopFillShoppingSlots({
             items: bodyItems,
+            noAutoRetry: provider === 'muse-web-image',
+            sequentialOnly: provider === 'muse-web-image',
             ledger: options.imageLedger,
             stopCheck,
             onProgress,
@@ -807,7 +809,7 @@ async function generateImagesForAutomationInner(provider, headings, postTitle, o
         }
         catch (gsPrefetchError) {
             // [2026-11-24] A limit / login / model stop of a subscription engine is the same for every slot: go to the stop window now.
-            if (generationStopIsEngineLevelError(gsPrefetchError)) throw gsPrefetchError;
+            if (generationStopIsEngineLevelError(gsPrefetchError, provider)) throw gsPrefetchError;
             // 로그인·모델·보안 확인 오류는 1장씩 해도 같으므로 아래 루프가 같은 오류를 만나 지금처럼 멈춘다.
             onProgress?.(`⚠️ [run #${runId}] ${gsPrefetchLabel(provider)} 한꺼번에 요청 실패 — 1장씩 만듭니다: ${String(gsPrefetchError?.message || gsPrefetchError).substring(0, 160)}`);
         }
@@ -939,7 +941,7 @@ async function generateImagesForAutomationInner(provider, headings, postTitle, o
                     errMsg.includes('보안'));
                 // [2026-11-24] A subscription engine (Codex / Gemini / Claude Code) that is out of quota, logged out or without the model
                 //   fails every further request of the account the same way — do not send them; hand the stop to the window.
-                if (isUnrecoverableGenspark || generationStopIsEngineLevelError(lastError) || (errMsg.includes('[ImageFX]') && (errMsg.includes('시간당 한도') ||
+                if (isUnrecoverableGenspark || generationStopIsEngineLevelError(lastError, provider) || (errMsg.includes('[ImageFX]') && (errMsg.includes('시간당 한도') ||
                     errMsg.includes('한도를 초과') ||
                     errMsg.includes('세션이 만료') ||
                     errMsg.includes('접근이 거부') ||

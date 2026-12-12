@@ -157,6 +157,8 @@ function engineLabel(generator: string): string {
     'agent-codex': '에이전트 · 코덱스(Codex)',
     'agent-claude': '에이전트 · 클로드 코드(Claude Code)',
     'agent-gemini': '에이전트 · 제미나이(Gemini)',
+    'muse-web': 'Muse 웹',
+    'muse-code': 'Muse Code',
     gemini: 'Gemini',
     openai: 'OpenAI',
     claude: 'Claude',

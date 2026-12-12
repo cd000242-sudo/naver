@@ -16,6 +16,7 @@ import { gsPrefetchBatchProvider, gsPrefetchBodyIndexes, gsPrefetchLabel, gsPref
 import { codexUserReferenceOptions, describeCodexReferenceReflectionNow } from '../utils/codexReferenceImageList.js';
 import { refreshCodexReferenceImages, reportCodexReferenceFailure } from './codexReferenceImages.js';
 import { photoCheckRetryLoop } from './photoCheckChoice.js';
+import { generationStopIsEngineLevelError, generationStopRememberMuseImage } from './generationStopImages.js';
  
 
 // --- Global declarations (exposed by renderer.ts via window) ---
@@ -609,7 +610,8 @@ export function initHeadingImageGeneration(): void {
     'local-folder': '내 폴더',
     'collect-photos': '관련 사진 찾기',
     'codex-image': 'Codex 구독 이미지',
-    'gemini-cli-image': 'Gemini 구독 이미지',
+    'muse-web-image': '🎨 Muse 이미지',
+  'gemini-cli-image': 'Gemini 구독 이미지',
   };
 
   // ✅ [2026-02-02] 실시간 이미지 미리보기 패널 (Live Preview)
@@ -1170,6 +1172,7 @@ export function initHeadingImageGeneration(): void {
               liveImagePreview.addLog(`⚠️ 썸네일 생성 실패, 소제목 이미지만 생성`);
             }
           } catch (thumbError) {
+            if (generationStopIsEngineLevelError(thumbError, imageSource)) throw thumbError;
             appendLog(`⚠️ 전용 썸네일 생성 오류: ${(thumbError as Error).message} → 스킵`, 'images-log-output');
           }
         }
@@ -1555,7 +1558,7 @@ export function initHeadingImageGeneration(): void {
               } else {
                 throw new Error(imageResult.message || 'Flow 이미지 생성 실패. Google 로그인 + AI Pro 쿼터 확인 필요.');
               }
-            } else if (imageSource === 'gemini-cli-image' || imageSource === 'dropshot' || imageSource === 'genspark' || imageSource === 'codex-image' || imageSource === 'nano-banana-2' || imageSource === 'nano-banana') {
+            } else if (imageSource === 'muse-web-image' || imageSource === 'gemini-cli-image' || imageSource === 'dropshot' || imageSource === 'genspark' || imageSource === 'codex-image' || imageSource === 'nano-banana-2' || imageSource === 'nano-banana') {
               // [2026-08-04] 누락 분기 3종 추가. dropshot(무료 구독·UI 기본 선택값),
               // nano-banana-2(₩97), nano-banana(₩54)가 분기 없이 최종 else로 떨어져
               // 최고가 nano-banana-pro(₩185)로 대체 과금되던 경로를 끊는다.
@@ -1637,6 +1640,7 @@ export function initHeadingImageGeneration(): void {
               liveImagePreview.addLog(`⏭️ ${String(heading.title || '').trim()} — 맞는 사진 없음, 비워 둠`);
               return null;
             }
+            if (generationStopIsEngineLevelError(error, imageSource)) throw error;
             appendLog(`❌ [${completedCount}/${totalHeadings}] 이미지 생성 실패: ${(error as Error).message}`, 'images-log-output');
             reportCodexReferenceFailure((error as Error)?.message);
             showImagesProgress(currentProgress, `이미지 생성 중... (${completedCount}/${totalHeadings})`, `"${heading.title}" 이미지 생성 실패`);
@@ -1683,6 +1687,7 @@ export function initHeadingImageGeneration(): void {
             const gsTabMissing = gsTabBatch.length - gsTabPrefetched.size;
             appendLog(`✅ ${gsPrefetchLabel(imageSource)}: ${gsTabPrefetched.size}/${gsTabBatch.length}장 받음${gsTabMissing > 0 ? ` — 못 받은 ${gsTabMissing}칸은 1장씩 다시 만듭니다` : ''}${gsTabPrefetched.size === 0 && gsTabResult?.message ? ` (${String(gsTabResult.message).substring(0, 160)})` : ''}`, 'images-log-output');
           } catch (gsTabError) {
+            if (generationStopIsEngineLevelError(gsTabError, imageSource)) throw gsTabError;
             appendLog(`⚠️ ${gsPrefetchLabel(imageSource)} 한꺼번에 요청 실패 — 1장씩 만듭니다: ${String((gsTabError as Error)?.message || gsTabError).substring(0, 160)}`, 'images-log-output');
           }
         }
@@ -1770,7 +1775,12 @@ export function initHeadingImageGeneration(): void {
           try {
             for (let i = 0; i < filteredHeadings.length; i++) {
               setImagePreviewBatchSlot(i);
-              results.push(await generateOne(filteredHeadings[i], i));
+              const result = await generateOne(filteredHeadings[i], i);
+              results.push(result);
+              if (imageSource === 'muse-web-image') {
+                generationStopRememberMuseImage(result,i,(heading,image)=>ImageManager.setImage(heading,image));
+                syncGlobalImagesFromImageManager();
+              }
             }
           } finally { endImagePreviewBatch(); }
         }
@@ -1971,7 +1981,7 @@ export function initHeadingImageGeneration(): void {
           aiProgressModal.update(p, `이미지 생성 중... (${i + 1}/${emptyHeadings.length})`);
           aiProgressModal.addLog(`📸 [${i + 1}/${emptyHeadings.length}] ${String(heading.title || '').trim()} 생성 중...`);
 
-          await regenerateSingleImageForHeading(originalIndex, heading.title, heading.prompt);
+          await regenerateSingleImageForHeading(originalIndex, heading.title, heading.prompt, {stopOnEngineFailure:true,provider:imageSource});
         }
         } finally { endImagePreviewBatch(); }
 
@@ -5276,7 +5286,7 @@ function headingCollectPhotoMeta(photo: any): Record<string, unknown> {
 }
 
 // ✅ 빈 소제목에 이미지 생성
-async function regenerateSingleImageForHeading(headingIndex: number, headingTitle: string, prompt: string): Promise<void> {
+async function regenerateSingleImageForHeading(headingIndex: number, headingTitle: string, prompt: string, batchOptions: {stopOnEngineFailure?:boolean;provider?:string} = {}): Promise<void> {
   try {
     const resolvedHeadingTitle = String(headingTitle || '').trim() || getHeadingTitleByIndex(headingIndex) || `소제목 ${headingIndex + 1}`;
     toastManager.info(`🔄 "${resolvedHeadingTitle}" 이미지 생성 중...`);
@@ -5445,7 +5455,7 @@ async function regenerateSingleImageForHeading(headingIndex: number, headingTitl
       } else {
         throw new Error(imageResult.message || 'Flow 이미지 생성 실패. Google 로그인 상태를 확인해주세요.');
       }
-    } else if (imageSource === 'gemini-cli-image' || imageSource === 'dropshot' || imageSource === 'genspark' || imageSource === 'codex-image' || imageSource === 'nano-banana-2' || imageSource === 'nano-banana') {
+    } else if (imageSource === 'muse-web-image' || imageSource === 'gemini-cli-image' || imageSource === 'dropshot' || imageSource === 'genspark' || imageSource === 'codex-image' || imageSource === 'nano-banana-2' || imageSource === 'nano-banana') {
       // [2026-08-04] 일괄 생성과 동일한 누락 분기 3종 — 개별 재생성에서도
       // 선택 엔진이 최고가 nano-banana-pro로 대체되던 경로를 끊는다.
       console.log(`[ImageGen] 선택 엔진으로 개별 재생성: ${imageSource}`);
@@ -5456,6 +5466,11 @@ async function regenerateSingleImageForHeading(headingIndex: number, headingTitl
         isFullAuto: true,
         ...codexUserReferenceOptions(imageSource, { isThumbnail: headingIndex === 0 }),
       });
+      if (imageResult?.success === true && imageResult.filteredByMode === true
+        && (!Array.isArray(imageResult.images) || imageResult.images.length === 0)) {
+        appendLog(`⏭️ "${resolvedHeadingTitle}" — 소제목 이미지 설정에 따라 건너뜁니다.`, 'images-log-output');
+        return;
+      }
       if (imageResult.success && imageResult.images && imageResult.images.length > 0) {
         imageUrl = imageResult.images[0].previewDataUrl || imageResult.images[0].filePath;
       } else {
@@ -5531,6 +5546,7 @@ async function regenerateSingleImageForHeading(headingIndex: number, headingTitl
     console.error('[Image] 이미지 생성 실패:', error);
     appendLog(`❌ "${String(headingTitle || '').trim() || `소제목 ${headingIndex + 1}`}" 이미지 생성 실패: ${(error as Error).message}`, 'images-log-output');
     toastManager.error(`❌ 이미지 생성 실패: ${(error as Error).message}`);
+    if (batchOptions.stopOnEngineFailure && generationStopIsEngineLevelError(error,batchOptions.provider)) throw error;
   }
 }
 

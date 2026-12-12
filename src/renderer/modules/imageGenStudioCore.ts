@@ -23,6 +23,7 @@ const STUDIO_ENGINES: readonly StudioEngine[] = [
   { value: 'flow', label: '🍌 Flow (Google Labs)', costKrw: 0, note: 'Google Labs UI 자동화 · 로그인 필요 · 순차 생성' },
   { value: 'dropshot', label: '🍌 리더스 나노바나나 무제한', costKrw: 0, note: '구독자 무제한 · 추가비용 0원 (Pro 월 구독료 별도)' },
   { value: 'genspark', label: '✨ 젠스파크 (모델 선택)', costKrw: 0, note: '로그인 필요 · 4장씩 병렬' },
+  { value: 'muse-web-image', label: '🎨 Muse 이미지', costKrw: 0, note: '기존 Muse 웹 로그인 · 계정 사용 한도 적용 · LDB 워커 연결 필요 · 순차 생성' },
 ];
 
 /**
@@ -30,6 +31,7 @@ const STUDIO_ENGINES: readonly StudioEngine[] = [
  * listed (the full-auto cost line then says "단가 미집계" instead of guessing).
  */
 export function studioEngineCostKrw(value: string): number | null {
+  if (value === 'muse-web-image') return null; // Consumer tokens do not have a verified per-image KRW price.
   const engine = STUDIO_ENGINES.find((e) => e.value === String(value || '').trim());
   return engine ? engine.costKrw : null;
 }
@@ -170,7 +172,9 @@ export function updateCostPreview(): void {
     el.textContent = '프롬프트를 입력하세요.';
     return;
   }
-  if (engine.costKrw === 0) {
+  if (engine.value === 'muse-web-image') {
+    el.textContent = `프롬프트 ${prompts}개 → 총 ${total}장 · Muse 웹 계정의 사용 한도 적용`;
+  } else if (engine.costKrw === 0) {
     el.textContent = `프롬프트 ${prompts}개 → 총 ${total}장 · 구독자 무제한 · 추가비용 0원`;
   } else {
     el.textContent = `프롬프트 ${prompts}개 → 총 ${total}장 · 예상 추가비용 약 ₩${(total * engine.costKrw).toLocaleString()}`;

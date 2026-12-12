@@ -7,10 +7,13 @@ html .quick-agent-heading button { border:1px solid var(--nv-line,#ccc); border-
 .quick-agent-heading button:disabled { opacity:.6; cursor:wait; }
 .quick-agent-options { display:flex; flex-wrap:wrap; gap:8px; align-items:stretch; }
 html .quick-agent-options button { display:flex; align-items:center; gap:8px; padding:10px 12px; min-height:42px; border:1px solid var(--nv-line,#ccc); border-radius:10px; background:var(--nv-card,var(--bg-secondary)); color:var(--nv-ink,var(--text-strong)); font:inherit; font-size:12px; cursor:pointer; }
+.quick-agent-options :where([data-quick-agent]) { --quick-agent-color:#42526b; }
 html .quick-agent-options [data-quick-agent] { flex:1 1 180px; justify-content:flex-start; border-color:color-mix(in srgb,var(--quick-agent-color) 65%,var(--nv-line,#ccc)); border-left:4px solid var(--quick-agent-color); background:color-mix(in srgb,var(--quick-agent-color) 10%,var(--nv-card,var(--bg-secondary))); font-weight:600; }
 .quick-agent-options [data-quick-agent=claude] { --quick-agent-color:#ad4825; }
 .quick-agent-options [data-quick-agent=codex] { --quick-agent-color:#087a57; }
 .quick-agent-options [data-quick-agent=gemini] { --quick-agent-color:#3158bd; }
+.quick-agent-options [data-quick-agent=muse] { --quick-agent-color:#7138ad; }
+.quick-agent-options [data-quick-agent=muse-code] { --quick-agent-color:#135396; }
 html .quick-agent-options [aria-pressed=true] { border-color:var(--quick-agent-color); background:var(--quick-agent-color); color:#fff; box-shadow:0 0 0 2px color-mix(in srgb,var(--quick-agent-color) 25%,transparent); }
 html .quick-agent-options button:focus-visible { outline:2px solid var(--nv-green,#03a05b); outline-offset:3px; }
 .quick-agent-options button:disabled { cursor:wait; opacity:.65; }

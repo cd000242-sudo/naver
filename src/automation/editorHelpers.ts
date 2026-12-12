@@ -55,6 +55,7 @@ import {
 } from './placePlacementPlan.js';
 import {
   buildExpectedOrderAnchors,
+  buildBodyProbes,
   countExpectedArticleTables,
   countExpectedPublishImages,
 } from './prePublishAssertion.js';
@@ -788,8 +789,10 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
       resolved.content = structured.bodyPlain;
     }
 
-    // ✅ 반자동 모드: 사용자가 수정한 내용이 있으면 그것을 사용하여 타이핑
-    if (resolved.imageMode === 'semi-auto') {
+    // 반자동에서 확정한 구조에는 사진만 있는 빈 섹션도 포함된다.
+    // 네이버 편집기의 잔여 텍스트로 이 원고를 덮어쓰거나 다시 분할하지 않는다.
+    const lockedManualSections = !!(structured._bodyManuallyEdited && structured._manualSectionOrderLocked);
+    if (!lockedManualSections && resolved.imageMode === 'semi-auto') {
       self.log('🔍 반자동 모드: 에디터의 현재 내용을 확인합니다...');
       const currentContent = await self.getCurrentEditorContent();
 
@@ -1083,7 +1086,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
     // 반자동이 아닌 흐름에서는 introduction이 비어있고 bodyPlain에
     // "도입부 + 첫 소제목 + 본문"이 들어오는 경우가 있어, 대표 이미지 뒤에
     // 바로 첫 소제목 이미지가 나와 글 흐름이 끊겼다.
-    if ((!structured.introduction || structured.introduction.trim().length === 0) && headings.length > 0 && bodyText.trim().length > 0) {
+    if (!lockedManualSections && (!structured.introduction || structured.introduction.trim().length === 0) && headings.length > 0 && bodyText.trim().length > 0) {
       const firstTitle = String(headings[0]?.title || '').trim();
       const firstHeadingPos = firstTitle ? bodyText.indexOf(firstTitle) : -1;
       if (firstHeadingPos > 0) {
@@ -1901,10 +1904,10 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
           let cleanBody = '';
 
           // 1-1. 본문 추출
-          if (structured._bodyManuallyEdited && heading.content && heading.content.trim().length > 0) {
+          if (lockedManualSections || (structured._bodyManuallyEdited && heading.content && heading.content.trim().length > 0)) {
             // ✅ [2026-02-28 FIX] 사용자 수정 시 위에서 직접 분할한 heading.content를 그대로 사용
             // extractBodyForHeading + 필터링 완전 우회 → 100% 원문 반영
-            cleanBody = heading.content.trim();
+            cleanBody = String(heading.content || '').trim();
             self.log(`   ✅ [편집 반영] heading.content 직접 사용: ${cleanBody.length}자`);
           } else if (structured._bodyManuallyEdited && (!heading.content || heading.content.trim().length === 0) && bodyText.trim().length > 0) {
             // ✅ [2026-03-26 FIX] _bodyManuallyEdited=true인데 heading.content가 비어있는 경우
@@ -1956,7 +1959,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
           }
 
           // 본문 복구를 먼저 끝내야 교차 배치 계획에도 최종 본문이 반영된다.
-          if (!cleanBody.trim() && bodyText.trim()) {
+          if (!lockedManualSections && !cleanBody.trim() && bodyText.trim()) {
             if (heading.content && heading.content.trim().length > 0) {
               cleanBody = heading.content.trim();
             } else {
@@ -2427,10 +2430,10 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
           // 이미지 건너뛰기 모드일 때
           const cFrame = (await self.getAttachedFrame());
           let cBody = '';
-          if (structured._bodyManuallyEdited && heading.content && heading.content.trim().length > 0) {
+          if (lockedManualSections || (structured._bodyManuallyEdited && heading.content && heading.content.trim().length > 0)) {
             // 반자동 붙여넣기/편집은 renderer에서 소제목별 content를 이미 추출한다.
             // 표시용 소제목이 정규화되어 원문과 달라져도 원문 순서를 보존한다.
-            cBody = heading.content.trim();
+            cBody = String(heading.content || '').trim();
             self.log(`   ✅ [편집 반영] 이미지 없음 경로 heading.content 직접 사용: ${cBody.length}자`);
           } else {
             // ✅ [2026-02-27 FIX] bodyText 추출 우선 — heading.content는 stale할 수 있음
@@ -2963,6 +2966,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
           resolved.structuredContent?.bodyPlain || resolved.content || ''
         ),
         expectedHashtags: hashtagsToApply,
+        bodyProbes: lockedManualSections ? buildBodyProbes(bodyText) : [],
         expectedOrderedAnchors: buildExpectedOrderAnchors(
           bodyText,
           headings.map((heading: any) => String(heading?.title || '')),

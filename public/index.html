@@ -3691,6 +3691,7 @@
                     <div class="image-source-toolbar"><div class="image-engine-field"><label for="image-source-select">생성 엔진</label><select id="image-source-select" aria-describedby="image-source-help">
                             <option value="genspark" data-icon="✨" data-price="로그인 필요 · 모델 선택 · UI 자동화">젠스파크</option>
                             <option value="codex-image" data-icon="🐙" data-price="ChatGPT 구독 이미지 도구 | 별도 비용 없음 · 구독 한도 사용 | Codex 연결 필요" selected>Codex 구독 이미지 (GPT 이미지 · 별도 비용 없음)</option>
+                            <option value="muse-web-image" data-icon="🎨" data-price="Muse 웹 계정의 사용 한도 적용 · LDB 워커 연결 필요">Muse 이미지 (웹 계정 한도 사용)</option>
                             <option value="gemini-cli-image" data-icon="✨" data-price="Gemini 구독 이미지 도구 | 별도 비용 없음 · 구독 한도 사용 | Gemini CLI 연결 필요">Gemini 구독 이미지 (Gemini CLI · 별도 비용 없음)</option>
                             <option value="collect-photos" data-icon="📷" data-price="뉴스·웹 실사진 수집 | 무료 · 저작권 안내 동의 필요 | 맞는 사진 없으면 빈 칸">관련 사진 찾기 (뉴스·웹 사진 · 무료)</option>
                             <option value="nano-banana-2" data-icon="🍌" data-price="Nano Banana 3 | 1K 출력 약 ₩46/장 | 한글 가능">나노바나나3</option>
@@ -5968,6 +5969,14 @@
                                         <p style="margin: 0.3rem 0 0 0; font-size: 0.7rem; color: var(--text-muted); line-height: 1.45;"><code>claude --model</code> 에 그대로 넘어갑니다. <strong>비워 두면 Sonnet 5.5</strong>. 모델마다 글 품질과 속도가 크게 다릅니다.</p>
                                     </div>
 
+                                    <label id="muse-code-card" class="gemini-model-card" style="cursor:pointer;border:2px solid #60a5fa;border-radius:12px;padding:1.25rem;background:var(--bg-secondary);display:flex;align-items:center;gap:1rem;">
+                                        <input type="radio" name="primaryGeminiTextModel" value="muse-code" style="width:18px;height:18px;accent-color:#135396;">
+                                        <div style="flex:1;"><div><span style="font-size:1.05rem;font-weight:800;">Muse Code</span><span style="margin-left:1rem;">CLI 직접 연결</span></div><div style="font-size:0.85rem;line-height:1.5;">설치된 Muse Code CLI로 글을 생성합니다. CLI 계정의 사용 한도가 적용됩니다.<br>로그인 관리 → Muse Code에서 CLI 로그인을 진행하세요.</div></div>
+                                    </label>
+                                    <label id="muse-web-card" class="gemini-model-card" style="cursor:pointer;border:2px solid #60a5fa;border-radius:12px;padding:1.25rem;background:var(--bg-secondary);display:flex;align-items:center;gap:1rem;">
+                                        <input type="radio" name="primaryGeminiTextModel" value="muse-web" style="width:18px;height:18px;accent-color:#2563eb;">
+                                        <div style="flex: 1;"><div><span style="font-size:1.05rem;font-weight:800;">🎨 Muse 웹</span><span style="margin-left:1rem;">기존 웹 로그인 사용</span></div><div style="font-size:0.85rem;line-height:1.5;">로그인된 Muse 웹으로 글 생성 · 계정 사용 한도 적용<br>로그인 관리 → Muse 웹에서 LDB 워커 연결 방법을 확인하세요.</div></div>
+                                    </label>
                                     <!-- 🚀 에이전트 모드 (Gemini CLI · Antigravity 구독) -->
                                     <label id="agent-gemini-card" class="gemini-model-card"
                                         style="cursor: pointer; border: 2px solid #60a5fa; border-radius: 12px; padding: 1.25rem; background: linear-gradient(135deg, #eff6ff, #dbeafe); display: flex; align-items: center; gap: 1rem; transition: all 0.2s; box-shadow: 0 4px 12px rgba(96, 165, 250, 0.15);">

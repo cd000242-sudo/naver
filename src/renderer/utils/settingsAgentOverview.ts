@@ -154,6 +154,17 @@ export function setupSettingsAgentOverview(): void {
     // 2026-12-01: each agent folds on its own; the card label stays as the folded line.
     panel.append(settingsAgentFoldWrap(target.provider, card as HTMLElement, group));
   }
+  for (const [id, name] of [['muse-code-card', 'Muse Code'], ['muse-web-card', 'Muse 웹']]) {
+    const museCard = document.getElementById(id);
+    if (!museCard) continue;
+    const museGroup = settingsAgentElement('div');
+    const connect = settingsAgentButton(name + ' 연결 관리');
+    connect.addEventListener('click', () => {
+      document.getElementById('settings-modal-close')?.click();
+      document.getElementById('open-login-manage')?.click();
+    });
+    museGroup.append(museCard, connect); panel.append(museGroup);
+  }
   // A switch changes which account the usage numbers describe.
   window.addEventListener('agent-account-changed', (event) => {
     const provider = (event as CustomEvent<{ provider?: SettingsAgentProvider }>).detail?.provider;

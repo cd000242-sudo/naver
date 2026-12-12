@@ -24,6 +24,10 @@ export interface GstopShoppingSlotsInput {
   readonly onProgress?: (message: string) => void;
   /** Tries per open slot after the batch (default 2). */
   readonly slotAttempts?: number;
+  /** For web sessions where a lost/partial response may already have consumed tokens. Only a new user action retries. */
+  readonly noAutoRetry?: boolean;
+  /** Commit each returned slot before starting another web request; never lose earlier successes in one failed IPC batch. */
+  readonly sequentialOnly?: boolean;
 }
 
 export interface GstopShoppingSlotsResult { readonly images: any[]; readonly missing: any[] }
@@ -42,15 +46,16 @@ export async function gstopFillShoppingSlots(input: GstopShoppingSlotsInput): Pr
     return true;
   };
 
-  if (ledger.size === 0 && items.length > 1 && !input.stopCheck?.()) {
+  if (!input.sequentialOnly && ledger.size === 0 && items.length > 1 && !input.stopCheck?.()) {
     try {
       const received = await input.batch(items);
       const matched = input.match(items, open(), received);
       for (const index of open()) if (matched.has(index)) take(index, matched.get(index));
       const gap = open().length;
+      if (gap > 0 && input.noAutoRetry) throw new Error('이미지 생성 결과를 확인하지 못했습니다. 자동 재시도하지 않고 멈춥니다.');
       if (gap > 0) input.onProgress?.(`🛒 묶음에서 ${items.length - gap}/${items.length}장 받음 — 빠진 ${gap}칸은 같은 엔진으로 한 장씩 다시 만듭니다.`);
     } catch (error) {
-      if (input.isEngineLevelError(error)) throw error;
+      if (input.noAutoRetry || input.isEngineLevelError(error)) throw error;
       input.onProgress?.(`⚠️ 쇼핑 묶음 요청 실패 — 같은 엔진으로 한 장씩 만듭니다: ${String((error as Error)?.message ?? error).slice(0, 120)}`);
     }
   }
@@ -61,8 +66,9 @@ export async function gstopFillShoppingSlots(input: GstopShoppingSlotsInput): Pr
       if (input.stopCheck?.()) return { images: gstopAcceptedBefore(input, items.length), missing: open().map((i) => items[i]) };
       try {
         if (take(index, await input.single(items[index]))) break;
+        if (input.noAutoRetry) throw new Error('이미지 생성 결과를 확인하지 못했습니다. 자동 재시도하지 않고 멈춥니다.');
       } catch (error) {
-        if (input.isEngineLevelError(error)) throw error;
+        if (input.noAutoRetry || input.isEngineLevelError(error)) throw error;
       }
     }
   }

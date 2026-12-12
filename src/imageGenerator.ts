@@ -6,6 +6,7 @@ import { isRetiredImageEngine, retiredImageEngineLabel } from './runtime/retired
 import { isCollectPhotosEngine } from './runtime/collectPhotosPolicy.js';
 import { isCodexImageEngine } from './runtime/codexImagePolicy.js';
 import { isGeminiCliImageEngine } from './runtime/geminiCliImagePolicy.js';
+import { asMuseWebFailure } from './runtime/museWebFailure.js';
 import {
   generateWithNanoBananaPro,
   abortImageGeneration as abortNanoBananaImageGeneration,
@@ -486,6 +487,7 @@ export async function generateImages(options: GenerateImagesOptions, apiKeys?: {
     'genspark': '젠스파크', // [2026-10-10]
     'codex-image': 'Codex 구독 이미지 (GPT 이미지 · 별도 비용 없음)', // [2026-11-03]
     'gemini-cli-image': 'Gemini 구독 이미지 (Gemini CLI · 별도 비용 없음)', // [2026-11-17]
+    'muse-web-image': 'Muse 이미지 (계정 사용 한도 및 토큰)',
     'naver': '네이버 이미지 검색',
     'local-folder': '내 폴더',
   };
@@ -524,10 +526,16 @@ export async function generateImages(options: GenerateImagesOptions, apiKeys?: {
     }
   }
   // [2026-10-10] 젠스파크는 렌더러가 실어 보내는 OpenAI 모델(options.imageModel)을 쓰지 않는다 — 표시도 생략
-  const modelSuffix = options.imageModel && normalizedProvider !== 'genspark' && normalizedProvider !== 'codex-image' && normalizedProvider !== 'gemini-cli-image' ? ` · 모델 ${options.imageModel}` : '';
+  const modelSuffix = options.imageModel && normalizedProvider !== 'genspark' && normalizedProvider !== 'codex-image' && normalizedProvider !== 'gemini-cli-image' && normalizedProvider !== 'muse-web-image' ? ` · 모델 ${options.imageModel}` : '';
   console.log(`[이미지생성] 🎨 선택된 AI 이미지 생성 엔진: ${displayName}${modelSuffix}`);
 
   assertProviderFn(normalizedProvider as ImageProvider);
+  if (normalizedProvider === 'muse-web-image' && (
+    options.isShoppingConnect || options.referenceImagePath || options.userReferenceImages?.length
+    || options.items.some(item => item.referenceImagePath || item.referenceImageUrl || item.referenceImageList?.length)
+  )) {
+    throw new Error('[MUSE_UNSUPPORTED_REFERENCE] Muse 이미지는 아직 참고 사진을 지원하지 않습니다. 참고 사진을 제거하거나 지원하는 엔진을 선택해 주세요.');
+  }
   if (options.isShoppingConnect) {
     assertShoppingReferenceGenerationSelectionSupported(normalizedProvider, options.imageModel);
   }
@@ -1075,6 +1083,26 @@ export async function generateImages(options: GenerateImagesOptions, apiKeys?: {
       const rawMsg = (geminiCliError as Error).message || '';
       console.warn(`[ImageGenerator] ⚠️ Gemini 구독 이미지 실패:`, rawMsg);
       throw new Error(`[Gemini 구독 이미지] 이미지 생성 실패: ${rawMsg}`);
+    }
+  }
+
+  // Muse consumer web uses the existing paired Chrome session; never fall back to an API engine.
+  if (normalizedProvider === 'muse-web-image') {
+    try {
+      const { generateWithMuseWebImage } = await import('./image/museWebImageGenerator.js');
+      const museImages = await generateWithMuseWebImage(items, {
+        postTitle: options.postTitle,
+        postId: options.postId,
+        stopCheck: options.stopCheck,
+        onImage: onImageGenerated,
+      });
+      return finalizeImages(await applyKoreanTextOverlayIfNeeded(annotateEngineTrace(museImages, {
+        requestedProvider,
+        actualProvider: 'muse-web-image',
+        policy: fallbackPolicy,
+      }), 'muse-web-image', options.postTitle, options.thumbnailTextInclude, items));
+    } catch (error) {
+      throw asMuseWebFailure(error, 'result');
     }
   }
 

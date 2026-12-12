@@ -7,6 +7,7 @@ import { buildPastePreviewHtml } from '../../automation/richTextPaste.js';
 import { applyPendingArticleTablesToGeneratedContent } from './articleTableComposer.js';
 import { fillSemiAutoFields, readSummaryTableOptionFromUi } from './contentGeneration.js';
 import { isAgentEngine } from '../utils/agentModeGuard.js';
+import { assertMuseWebVisionSupported } from './museWebConnect.js';
 import { buildRendererContentPolicyContext } from '../utils/contentPolicyContext.js';
 import {
     deduplicateReferenceImages,
@@ -90,6 +91,7 @@ function isFlowImageSource(provider) {
     return String(provider || '').trim() === 'flow';
 }
 function getFullAutoImageMaxAttempts(provider) {
+    if (provider === 'muse-web-image') return 1;
     return isFlowImageSource(provider) ? FLOW_FULL_AUTO_IMAGE_MAX_ATTEMPTS : FULL_AUTO_IMAGE_MAX_ATTEMPTS;
 }
 function getFullAutoTotalImageBudgetMs(provider) {
@@ -542,6 +544,7 @@ function isFatalApiError(error) {
         msg.includes('service unavailable');
 }
 function isRetryableImageError(error) {
+    if (generationStopIsEngineLevelError(error)) return false;
     if (isFatalApiError(error))
         return false;
     const msg = String(error?.message || error || '').toLowerCase();
@@ -1161,6 +1164,7 @@ async function executeFullAutoFlow(formData) {
                             }
                         }
                         catch (thumbErr) {
+                            if (generationStopIsEngineLevelError(thumbErr, currentProvider)) throw thumbErr;
                             appendLog(`⚠️ [풀오토] 전용 썸네일 생성 오류: ${thumbErr.message}`);
                         }
                     const fullAutoBodySlots = isShoppingAiMode
@@ -1239,6 +1243,8 @@ async function executeFullAutoFlow(formData) {
                     let rawBodyResult = null;
                     const filled = await gstopFillShoppingSlots({
                         items: fullAutoBodyItems,
+                        noAutoRetry: currentProvider === 'muse-web-image',
+                        sequentialOnly: currentProvider === 'muse-web-image',
                         ledger: imageStopCtx.ledger,
                         stopCheck: () => isFullAutoStopRequested(),
                         onProgress: (message) => appendLog(message),
@@ -1334,7 +1340,7 @@ async function executeFullAutoFlow(formData) {
                         modal?.addLog('⏱️ 이미지 제한 시간 초과, 발행 중단');
                         throw imgError;
                     }
-                    if (generationStopIsEngineLevelError(imgError)) {
+                    if (generationStopIsEngineLevelError(imgError, currentProvider)) {
                         // A subscription engine out of quota / logged out / without the model fails every further request the same way.
                         activeProvider = await handOffImageStop(imgError);
                         imageAttempt = 0;
@@ -3015,7 +3021,8 @@ async function generateAIImagesForHeadings(headings, formData, structuredContent
         'genspark': '젠스파크',
         'collect-photos': '관련 사진 찾기',
         'codex-image': 'Codex 구독 이미지',
-        'gemini-cli-image': 'Gemini 구독 이미지',
+        'muse-web-image': '🎨 Muse 이미지',
+  'gemini-cli-image': 'Gemini 구독 이미지',
         'nano-banana': '나노바나나',
         'nano-banana-2': '나노바나나3',
         'openai-image': 'OpenAI DALL-E',
@@ -3158,6 +3165,7 @@ async function generateAIImagesForHeadings(headings, formData, structuredContent
             }
         }
         catch (thumbErr) {
+            if (generationStopIsEngineLevelError(thumbErr, imageSource)) throw thumbErr;
             appendLog(`⚠️ 전용 썸네일 생성 오류: ${thumbErr.message}`);
         }
     }
@@ -3226,6 +3234,8 @@ async function generateAIImagesForHeadings(headings, formData, structuredContent
             };
             const filled = await gstopFillShoppingSlots({
                 items: shoppingBatchItems,
+                noAutoRetry: engine === 'muse-web-image',
+                sequentialOnly: engine === 'muse-web-image',
                 ledger: shoppingStopCtx.ledger,
                 stopCheck: () => isFullAutoStopRequested(),
                 onProgress: (message) => appendLog(message),
@@ -3421,6 +3431,7 @@ async function generateAIImagesForHeadings(headings, formData, structuredContent
             appendLog(`✅ ${gsPrefetchLabel(imageSource)}: ${gsSemiPrefetched.size}/${prebuiltItems.length}장 받음${gsSemiMissing > 0 ? ` — 못 받은 ${gsSemiMissing}칸은 1장씩 다시 만듭니다` : ''}${gsSemiPrefetched.size === 0 && gsSemiResult?.message ? ` (${String(gsSemiResult.message).substring(0, 160)})` : ''}`);
         }
         catch (gsSemiError) {
+            if (generationStopIsEngineLevelError(gsSemiError, imageSource)) throw gsSemiError;
             appendLog(`⚠️ ${gsPrefetchLabel(imageSource)} 한꺼번에 요청 실패 — 1장씩 만듭니다: ${String(gsSemiError?.message || gsSemiError).substring(0, 160)}`);
         }
     }
@@ -4149,6 +4160,7 @@ function hydrateNarrativeImageMetadata(image, heading, sourceById) {
     };
 }
 async function publishWithImageNarrative(formData) {
+    assertMuseWebVisionSupported(formData.generator);
     const modal = window.currentProgressModal ?? null;
     appendLog('📸 이미지 추론 글 모드 시작...');
     showUnifiedProgress(10, '이미지 추론 중...', 'Vision AI가 사진을 분석하고 있습니다.');

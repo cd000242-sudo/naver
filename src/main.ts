@@ -310,6 +310,8 @@ import { loadContentPolicy } from './contentPolicy/policyLoader.js';
 import { PublicationStateStore } from './contentPolicy/publicationStateStore.js';
 import { evaluatePublicationAvailability } from './contentPolicy/publishGuard.js';
 import { registerAgentHandlers } from './main/ipc/agentHandlers.js';
+import { registerMuseWebHandlers } from './main/ipc/museWebHandlers.js';
+import { startMuseWebBridge, stopMuseWebBridge } from './museWeb/index.js';
 import { registerParaphraseAnalysisHandlers } from './main/ipc/paraphraseAnalysisHandlers.js';
 import { WindowManager } from './main/core/WindowManager.js';
 import { captureE2EPublishPayload } from './main/e2ePublishCapture.js';
@@ -9763,6 +9765,17 @@ async function clearCacheOnVersionChange(): Promise<void> {
 
 app.whenReady().then(async () => {
   try {
+    registerMuseWebHandlers({
+      trustedRendererPath: path.join(publicPath, 'index.html'),
+      userDataPath: app.getPath('userData'),
+    });
+    const museWebTokenFile = path.join(app.getPath('userData'), 'muse-web-token');
+    if (fsSync.existsSync(museWebTokenFile)) {
+      void startMuseWebBridge({ tokenFile: museWebTokenFile }).catch(() => {
+        console.warn('[Muse] 브라우저 연결을 시작하지 못했습니다. 연결 설정에서 다시 시도하세요.');
+      });
+    }
+    app.on('will-quit', () => { void stopMuseWebBridge(); });
     // ✅ [LDB] 확장프로그램이 완성한 원고를 글 목록으로 받는 로컬 브리지. 발행은 하지 않는다.
     // ✅ [LDB] 확장 연결은 선택 기능이다. 환경설정에서 켠 사용자만 로컬 포트가 열린다.
     //   쓰지 않는 사용자의 PC에는 아무 포트도 열리지 않는다.
@@ -11068,11 +11081,23 @@ ipcMain.handle('vision:infer-and-write', async (_event, payload: {
       applyConfigToEnv(currentConfig);
       const { routeTextToVision, isAgentTextProvider } = await import('./runtime/modelRegistry.js');
       const textEngine = (currentConfig as any).primaryGeminiTextModel || GEMINI_TEXT_MODELS.FLASH_LITE;
-      routedProvider = routeTextToVision(textEngine).vendor;
-      narrativeTextProvider = isAgentTextProvider(textEngine) ? textEngine : routedProvider;
+      if (textEngine === 'muse-code') {
+        narrativeTextProvider = 'muse-code';
+      } else if (textEngine === 'muse-web') {
+        narrativeTextProvider = 'muse-web';
+      } else {
+        routedProvider = routeTextToVision(textEngine).vendor;
+        narrativeTextProvider = isAgentTextProvider(textEngine) ? textEngine : routedProvider;
+      }
       console.log(`[Main] vision:infer-and-write — 글로벌 엔진(${textEngine}) → vision=${routedProvider}, text=${narrativeTextProvider}`);
     } catch (configError) {
       console.warn('[Main] vision:infer-and-write config load skipped:', configError);
+    }
+    if (narrativeTextProvider === 'muse-code') {
+      throw new Error('Muse Code 연동은 사진 분석 모드를 지원하지 않습니다. 일반 글 생성에서 사용해 주세요.');
+    }
+    if (narrativeTextProvider === 'muse-web') {
+      throw new Error('Muse 웹은 사진 분석 모드를 지원하지 않습니다. 일반 글 생성에서 사용해 주세요.');
     }
     // Fallback to the payload provider only if routing failed.
     const effectiveProvider = (routedProvider ?? normalized.provider) as typeof normalized.provider;

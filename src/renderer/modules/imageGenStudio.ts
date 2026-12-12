@@ -15,6 +15,7 @@ import {
 } from './imageGenStudioLightbox.js';
 import { wireSelectDropshotRow, wireSelectFlowRow } from './dropshotLoginUi.js';
 import { gsWireSelectRow } from './gensparkLoginUi.js';
+import { ensureMuseWebReady } from './museWebConnect.js';
 import {
   getSelectedEngine,
   populateEngineSelect,
@@ -122,6 +123,7 @@ async function _run(): Promise<void> {
   }
 
   const engine = getSelectedEngine();
+  if (engine.value === 'muse-web-image' && !(await ensureMuseWebReady(api))) return;
   const count = readCount();
   const includeText = (document.getElementById('imgstudio-include-text') as HTMLInputElement | null)?.checked ?? false;
   const total = prompts.length * count;

@@ -276,7 +276,7 @@ export interface AppConfig {
   imagePreset?: 'budget' | 'premium' | 'custom';
 
   // ✅ [2026-01-25] 전역 AI 제공자 설정
-  defaultAiProvider?: 'gemini' | 'perplexity' | 'openai' | 'claude';
+  defaultAiProvider?: 'gemini' | 'perplexity' | 'openai' | 'claude' | 'muse-web' | 'muse-code';
   perplexityModel?: 'sonar' | 'sonar-pro';
 
   // ✅ [2026-03-18] Gemini API 사용량 추적 (로컬 누적)

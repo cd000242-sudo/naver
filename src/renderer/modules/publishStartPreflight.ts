@@ -12,6 +12,7 @@
 // identifier in this file carries the publishPreflight / PUBLISH_PREFLIGHT prefix.
 
 import type { AgentProvider } from '../../agentCli/types.js';
+import { ensureMuseCodeReady, ensureMuseWebReady, type MuseWebUiApi } from './museWebConnect.js';
 import {
   agentConnectClassify,
   agentConnectProviderLabel,
@@ -231,8 +232,11 @@ function publishPreflightShow(problems: readonly PublishPreflightProblem[], api:
  */
 export async function publishPreflightEnsureReady(
   request: PublishPreflightRequest,
-  api: AgentConnectApi = (window as any).api,
+  api: AgentConnectApi & MuseWebUiApi = (window as any).api,
 ): Promise<boolean> {
+  if (request.generator === 'muse-code' && !(await ensureMuseCodeReady(api))) return false;
+  if ((request.generator === 'muse-web' || request.imageSources.includes('muse-web-image'))
+    && !(await ensureMuseWebReady(api))) return false;
   const needs = publishPreflightNeeds(request.generator, request.imageSources);
   if (needs.length === 0) return true;
   if (typeof api?.agentStatus !== 'function') return true; // no bridge (unit tests / very early load): the generation-time guard still checks

@@ -15,8 +15,33 @@ export interface GenerationStopImageOptions {
 }
 
 /** limit / login / model failures of a subscription engine: the same engine fails the same way, retrying it is wasted. */
-export function generationStopIsEngineLevelError(error: unknown): boolean {
-  return gstopIsAccountLevelAgentError(error);
+export function generationStopIsEngineLevelError(error: unknown, provider?: string): boolean {
+  if (provider === 'muse-web-image') return true;
+  const value = error as {code?:unknown;message?:unknown} | null;
+  return /^MUSE_[A-Z_]+$/.test(String(value?.code ?? ''))
+    || /\[MUSE_[A-Z_]+\]/.test(String(value?.message ?? error ?? ''))
+    || gstopIsAccountLevelAgentError(error);
+}
+
+/** A lost response may already have consumed Muse tokens. Make exactly one request, then require user action. */
+export async function generationStopMuseImageRequest<T extends {success?:boolean;message?:string}>(request:()=>Promise<T>):Promise<T> {
+  try {
+    const result = await request();
+    if (!result || result.success === false) throw new Error(result?.message || 'Muse 이미지 결과를 확인하지 못했습니다.');
+    return result;
+  } catch (error) {
+    if (generationStopIsEngineLevelError(error)) throw error;
+    throw new Error('[MUSE_REQUEST_FAILED] Muse 이미지 요청 결과를 확인하지 못했습니다. 열린 Muse 작업 창에서 결과를 확인한 뒤 직접 다시 시도해 주세요.');
+  }
+}
+
+/** Save each confirmed web result before the next request can fail, keeping completed headings available for a manual resume. */
+export function generationStopRememberMuseImage(result:any,index:number,save:(heading:string,image:any)=>void):void {
+  const heading = String(result?.heading || '').trim();
+  const imageUrl = String(result?.url || result?.filePath || '').trim();
+  if (!heading || !imageUrl) return;
+  save(heading,{...result,heading,filePath:imageUrl,url:imageUrl,previewDataUrl:imageUrl,headingIndex:index,
+    provider:result.provider || 'muse-web-image',isThumbnail:result.isThumbnail === true});
 }
 
 /**

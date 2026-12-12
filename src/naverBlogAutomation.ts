@@ -74,6 +74,7 @@ import {
 } from './automation/editorDraftPopupPolicy.js';
 import {
   collectPrePublishStats,
+  DuplicateArticleError,
   evaluatePrePublishReport,
   formatHashtagPresenceDiagnostics,
   formatPrePublishReport,
@@ -2854,13 +2855,14 @@ export class NaverBlogAutomation {
           ? { ...plannedExpectations, expectedHashtags: [] }
           : plannedExpectations;
         if (expectations) {
-          let stats = await collectPrePublishStats(frame);
+          const inspectArticle = (target: typeof frame) => collectPrePublishStats(target, undefined, expectations.bodyProbes);
+          let stats = await inspectArticle(frame);
           if (isEditorBodyUnreadable(stats)) {
             this.log('[PrePublish] 본문 판독 결과가 0자로 나와 프레임을 재획득 후 재검사합니다.');
             this.mainFrame = null;
             const refreshedFrame = await this.getAttachedFrame().catch(() => frame);
             frame = refreshedFrame;
-            stats = await collectPrePublishStats(refreshedFrame);
+            stats = await inspectArticle(refreshedFrame);
           }
           const skipPrePublishReport = isEditorBodyUnreadable(stats);
           if (skipPrePublishReport) {
@@ -2887,7 +2889,10 @@ export class NaverBlogAutomation {
               this.mainFrame = null;
               const settleFrame = await this.getAttachedFrame().catch(() => frame);
               frame = settleFrame;
-              const retryStats = await collectPrePublishStats(settleFrame).catch(() => null);
+              const retryStats = await inspectArticle(settleFrame).catch(error => {
+                if (error instanceof DuplicateArticleError) throw error;
+                return null;
+              });
               if (retryStats && retryStats.bodyChars > stats.bodyChars) {
                 stats = retryStats;
               }
@@ -2907,7 +2912,7 @@ export class NaverBlogAutomation {
           if (hashtagPresenceFailed) {
             const repaired = await this.repairMissingHashtagsBeforePublish(frame, expectations, stats);
             if (repaired) {
-              stats = await collectPrePublishStats(frame);
+              stats = await inspectArticle(frame);
               report = evaluatePrePublishReport(stats, expectations);
               this.log('[PrePublish] 해시태그 복구 후 재검사');
               this.log(formatPrePublishReport(report));
@@ -2944,6 +2949,7 @@ export class NaverBlogAutomation {
           }
         }
       } catch (assertErr) {
+        if (assertErr instanceof DuplicateArticleError) throw assertErr;
         // Strict mode deliberately preserves the explicit veto. In normal
         // consumer mode diagnostics and inspection errors are warning-only.
         if (this.options.strictPrePublishVerification === true
@@ -4928,8 +4934,11 @@ export class NaverBlogAutomation {
         const sectionText = document.querySelector('.se-section-text');
         if (!sectionText) return null;
 
-        // 모든 텍스트 요소에서 내용 추출
-        const textElements = sectionText.querySelectorAll('.se-text-paragraph, [contenteditable="true"]');
+        // 같은 문단을 편집 가능 부모와 자식에서 각각 수집하지 않는다.
+        const paragraphs = sectionText.querySelectorAll('.se-text-paragraph');
+        const textElements = paragraphs.length ? paragraphs
+          : Array.from(sectionText.querySelectorAll('[contenteditable="true"]'))
+            .filter(el => !el.querySelector('[contenteditable="true"]'));
         const contentParts: string[] = [];
 
         textElements.forEach((el) => {

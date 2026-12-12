@@ -1,3 +1,6 @@
+import { generateMuseWebText } from './museWeb/index.js';
+import { runMuseCodeText } from './agentCli/museCode.js';
+import { AsyncLocalStorage } from 'node:async_hooks';
 import Anthropic from '@anthropic-ai/sdk';
 import { stripAiConclusionOpenersFromContent } from './content/aiConclusionOpener.js';
 // [SPEC-BLUEPRINT-2026 Phase 2] 본문 호출 전 설계도 — 인용·사실·상황·소제목을 재료로 넘긴다.
@@ -909,7 +912,7 @@ function runPostGenValidator(content: any, source: any): void {
 
 // [Phase 3-8/v2.10.146] ISSUE_ACTION_MAP + buildTitleRetryFeedback -> contentTitleQuality.ts
 
-async function generateTitleOnlyPatch(
+export async function generateTitleOnlyPatch(
   source: ContentSource,
   mode: PromptMode,
   categoryHint?: string,
@@ -1200,7 +1203,8 @@ JSON:
   let MAX_RETRIES = 0;
   try {
     const config = await loadConfig();
-    if ((config as any).costSaverMode === false) MAX_RETRIES = 1;
+    // A browser timeout can follow an accepted, token-consuming Muse request.
+    if ((config as any).costSaverMode === false && !isMuseTextProvider(provider)) MAX_RETRIES = 1;
   } catch { /* 기본값 유지 (절감 모드) */ }
   let bestResult: { selectedTitle?: string; titleCandidates?: TitleCandidate[]; titleAlternatives?: string[] } = {};
   let bestScore = 0;
@@ -1243,7 +1247,9 @@ JSON:
         subProvider = ((_cfg as any).subWorkProvider as any) || 'same';
       } catch { /* 기본 same */ }
 
-      if (subProvider === 'gpt-mini') {
+      if (provider === 'muse-code') {
+        raw = await callMuseText(provider, titlePromptFull, { stage: 'title' });
+      } else if (subProvider === 'gpt-mini') {
         // 사용자 명시: 부수 작업은 최신 가성비 GPT 모델 사용
         raw = await callOpenAI(titlePromptFull, titleTemp, 650, undefined, {
           modelOverride: OPENAI_TEXT_MODELS.LUNA,
@@ -1261,7 +1267,9 @@ JSON:
         });
       } else {
         // 기본 'same': 본문과 동일 모델
-        if (provider === 'agent-codex' || provider === 'agent-claude' || provider === 'agent-gemini') {
+        if (provider === 'muse-web') {
+          raw = await callMuseText(provider, titlePromptFull);
+        } else if (provider === 'agent-codex' || provider === 'agent-claude' || provider === 'agent-gemini') {
           raw = await callAgent(provider, titlePromptFull, { mode, agentProductPolicyContext, tier: 'light' });
         } else if (provider === 'perplexity') {
           raw = await callPerplexity(titlePromptFull, titleTemp, 650);
@@ -1493,7 +1501,9 @@ JSON:
   try {
     // ✅ [v2.10.56] silent 폴백 회귀 — 사용자 선택 provider 그대로 (자동 폴백 금지 원칙)
     let raw: string;
-    if (provider === 'agent-codex' || provider === 'agent-claude' || provider === 'agent-gemini') {
+    if (isMuseTextProvider(provider)) {
+      raw = await callMuseText(provider, prompt);
+    } else if (provider === 'agent-codex' || provider === 'agent-claude' || provider === 'agent-gemini') {
       raw = await callAgent(provider, prompt, { mode: 'homefeed', agentProductPolicyContext });
     } else if (provider === 'perplexity') {
       raw = await callPerplexity(prompt, 0.9, 450);
@@ -2338,7 +2348,7 @@ export type SourceCategoryHint =
   | '기타'
   // 문자열도 허용 (사용자 커스텀)
   | string;
-export type ContentGeneratorProvider = 'gemini' | 'openai' | 'claude' | 'perplexity' | 'agent-codex' | 'agent-claude' | 'agent-gemini';
+export type ContentGeneratorProvider = 'gemini' | 'openai' | 'claude' | 'perplexity' | 'agent-codex' | 'agent-claude' | 'agent-gemini' | 'muse-web' | 'muse-code';
 
 export type ArticleType =
   // 뉴스/정보
@@ -6134,11 +6144,31 @@ export function shouldRunLegacyPostDraftLlm(promptVariant: unknown): boolean {
  * [2026-09-03 사장님] 보조 LLM 호출(키워드 선정·소제목 보정)은 사용자가 고른 엔진으로만 — 벤더 하드코딩 금지,
  * 키 있는 다른 벤더로 조용히 넘어가지 않는다. 고른 엔진의 키/구독이 없으면 null (호출 측이 그 단계를 건너뛴다).
  */
+const museGenerationSignal = new AsyncLocalStorage<AbortSignal | undefined>();
+
+function isMuseTextProvider(value: unknown): value is 'muse-web' | 'muse-code' {
+  return value === 'muse-web' || value === 'muse-code';
+}
+
+async function callMuseText(
+  provider: 'muse-web' | 'muse-code',
+  prompt: string,
+  options: { signal?: AbortSignal; timeoutMs?: number; stage?: string } = {},
+): Promise<string> {
+  const generate = provider === 'muse-code' ? runMuseCodeText : generateMuseWebText;
+  const text = await generate(prompt, { signal: options.signal ?? museGenerationSignal.getStore(), timeoutMs: options.timeoutMs });
+  withActiveRun(run => {
+    run.recordModel(options.stage || `side(${provider})`, provider, provider);
+    if (options.stage === 'body') run.writeModelOutput(text, { stage: 'body', provider, model: provider, finishReason: 'complete' });
+  });
+  return text;
+}
+
 interface SideTaskRoute {
   readonly engine: string;
   /** True for subscription CLIs (codex/claude/gemini) — they take minutes, not seconds. */
   readonly subscription?: boolean;
-  readonly callModel: (prompt: string, options?: { maxTokens?: number; timeoutMs?: number }) => Promise<string>;
+  readonly callModel: (prompt: string, options?: { maxTokens?: number; timeoutMs?: number; signal?: AbortSignal }) => Promise<string>;
 }
 
 /**
@@ -6156,6 +6186,10 @@ async function resolveSideTaskRoute(
   const { resolveSelectedEngineRoute } = await import('./main/ipc/paraphraseAnalysisHandlers.js');
   const config = ((await loadConfig().catch(() => null)) as Record<string, unknown> | null) ?? {};
   const generator = String(source.generator || '').trim();
+  const selected = generator || config.primaryGeminiTextModel;
+  if (isMuseTextProvider(selected)) {
+    return { engine: selected, subscription: true, callModel: (prompt, options) => callMuseText(selected, prompt, { signal: options?.signal, timeoutMs: options?.timeoutMs, stage }) };
+  }
   const route = resolveSelectedEngineRoute(generator, config, { tier });
   if (route) {
     withActiveRun((run) => run.recordModel(`${stage}(${tier})`, generator, route.engine));
@@ -6328,6 +6362,10 @@ async function generateStructuredContentInternal(
   promptVariant: ContentPromptVariant,
 ): Promise<StructuredContent> {
   const isV3Prompt = promptVariant === 'v3';
+  // Side tasks must use the explicit engine override too, before the main draft is submitted.
+  if (isMuseTextProvider(options.provider) && source.generator !== options.provider) {
+    source = { ...source, generator: options.provider };
+  }
   // Renderer IPC never exposes the legacy retry mode. Keep the public default
   // at one provider submission even for legacy prompts, because a timeout can
   // occur after a billable provider has already accepted the request.
@@ -6390,8 +6428,14 @@ async function generateStructuredContentInternal(
     try {
       const cfg = await loadConfig();
       const textEngine = (cfg as any)?.primaryGeminiTextModel;
-      if (isAgentTextProvider(textEngine)) narrativeTextProvider = textEngine;
+      if (isAgentTextProvider(textEngine) || isMuseTextProvider(textEngine)) narrativeTextProvider = textEngine;
     } catch { /* config 로드 실패 시 vision provider 유지 */ }
+    if (narrativeTextProvider === 'muse-code' || options.provider === 'muse-code' || source.generator === 'muse-code') {
+      throw new Error('Muse Code는 사진 분석 모드를 지원하지 않습니다. 일반 글 생성에서 사용해 주세요.');
+    }
+    if (narrativeTextProvider === 'muse-web' || options.provider === 'muse-web' || source.generator === 'muse-web') {
+      throw new Error('Muse 웹은 사진 분석 모드를 지원하지 않습니다. 일반 글 생성에서 사용해 주세요.');
+    }
     assertResolvedContentGeneratorProviderAllowed(
       narrativeTextProvider,
       options.agentProductPolicyContext,
@@ -6612,7 +6656,7 @@ async function generateStructuredContentInternal(
     ? 0
     : readNonNegativeIntegerEnv('AGENT_CONTENT_MAX_ATTEMPTS', 0);
   const isAgentProvider = provider === 'agent-codex' || provider === 'agent-claude' || provider === 'agent-gemini';
-  const isSingleSubmissionConnector = isAgentProvider;
+  const isSingleSubmissionConnector = isAgentProvider || isMuseTextProvider(provider);
   const baseMaxAttempts = isSingleSubmissionConnector
     ? agentContentMaxAttempts
     : provider === 'openai'
@@ -6796,6 +6840,7 @@ async function generateStructuredContentInternal(
     expectedBodyChars = 1500,
   ): Promise<string> => {
     const repairChars = Math.min(4500, Math.max(1500, expectedBodyChars));
+    if (isMuseTextProvider(provider)) return callMuseText(provider, prompt, { signal });
     if (provider === 'agent-codex' || provider === 'agent-claude' || provider === 'agent-gemini') {
       return callAgent(provider, prompt, {
         signal,
@@ -7126,7 +7171,9 @@ async function generateStructuredContentInternal(
         };
 
         // ✅ [v2.10.28] signal을 callX에 직접 전달 — SDK 레벨 fetch abort
-        if (provider === 'agent-codex' || provider === 'agent-claude' || provider === 'agent-gemini') {
+        if (isMuseTextProvider(provider)) {
+          rawResponse = await withAbortRace(callMuseText(provider, systemPrompt, { signal, stage: 'body' }));
+        } else if (provider === 'agent-codex' || provider === 'agent-claude' || provider === 'agent-gemini') {
           rawResponse = await withAbortRace(callAgent(provider, systemPrompt, {
             signal,
             mode,
@@ -8187,6 +8234,7 @@ async function generateStructuredContentInternal(
       ) {
         _distinctnessJudgeUsed = true; // 호출 여부와 무관하게 1회로 제한
         const judgeCaller = async (jp: string): Promise<string> => {
+          if (isMuseTextProvider(provider)) return callMuseText(provider, jp, { signal });
           const jt = 0.2; // 결정적 JSON 유도
           const jc = 300; // <1000 → 60초 타임아웃 + 짧은 JSON 응답 길이거부 없음 (각 호출 내부 타임아웃+signal로 abort)
           if (provider === 'agent-codex' || provider === 'agent-claude' || provider === 'agent-gemini') {
@@ -9456,6 +9504,16 @@ export async function generateStructuredContent(
   source: ContentSource,
   options: GenerateOptions = {},
 ): Promise<StructuredContent> {
+  return museGenerationSignal.run(options.signal, () => generateStructuredContentWithRun(source, options));
+}
+
+async function generateStructuredContentWithRun(
+  source: ContentSource,
+  options: GenerateOptions,
+): Promise<StructuredContent> {
+  if (isMuseTextProvider(options.provider) && source.generator !== options.provider) {
+    source = { ...source, generator: options.provider };
+  }
   /*
    * [2026-09-22 audit P0-6] One runId per generation. Everything the pipeline does is written
    * under userData/generation-runs/<runId>/ (A search raw … G published payload, meta.json).
@@ -9647,6 +9705,7 @@ export async function generateStructuredContent(
 
 /** Label of the model the user selected for the provider (for meta / integrity). */
 async function resolveSelectedModelLabel(provider: string): Promise<string> {
+  if (isMuseTextProvider(provider)) return provider;
   try {
     const { loadConfig } = await import('./configManager.js');
     const config = ((await loadConfig().catch(() => null)) as Record<string, unknown> | null) ?? {};

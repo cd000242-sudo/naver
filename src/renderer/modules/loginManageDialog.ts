@@ -10,6 +10,7 @@ import { openSettingsModal } from '../utils/settingsModal.js';
 import { settingsAgentFoldOpen } from '../utils/settingsAgentFold.js';
 import type { AgentLoginStateProvider } from '../utils/agentLoginState.js';
 import { loginManageAgentRows, loginManageRefreshAgents } from './loginManageAgents.js';
+import { createMuseCodeConnectionRow, createMuseWebConnectionRow } from './museWebConnect.js';
 
 function loginManageGroup(title: string, rows: readonly HTMLElement[]): HTMLElement {
   const group = document.createElement('section');
@@ -39,10 +40,13 @@ export function mountLoginManageDialog(root: HTMLDialogElement): { open: () => P
     openSettingsModal();
     settingsAgentFoldOpen(provider);
   };
+  const muse = createMuseWebConnectionRow();
+  const museCode = createMuseCodeConnectionRow();
   root.replaceChildren(
     header,
     loginManageGroup('블로그 · 사진', loginHubBuildRows()),
-    loginManageGroup('글쓰기 에이전트', loginManageAgentRows({ openDetails })),
+    loginManageGroup('글쓰기 에이전트', [...loginManageAgentRows({ openDetails }), museCode.row]),
+    loginManageGroup('Muse 웹 연결', [muse.row]),
   );
   closeButton.addEventListener('click', close);
   root.addEventListener('cancel', close);
@@ -52,7 +56,7 @@ export function mountLoginManageDialog(root: HTMLDialogElement): { open: () => P
       if (typeof root.showModal === 'function') root.showModal();
       else root.setAttribute('open', '');
     }
-    await Promise.all([refreshLoginHubRows(), loginManageRefreshAgents()]);
+    await Promise.all([refreshLoginHubRows(), loginManageRefreshAgents(), museCode.refresh(), muse.refresh()]);
   };
   return { open, close };
 }

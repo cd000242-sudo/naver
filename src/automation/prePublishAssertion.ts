@@ -21,6 +21,7 @@ export interface PrePublishExpectations {
   expectedHashtags?: string[];
   /** Section/body anchors that must appear in this exact order. */
   expectedOrderedAnchors?: string[];
+  bodyProbes?: readonly string[];
 }
 
 export interface PrePublishStats {
@@ -528,9 +529,55 @@ export function formatPrePublishReport(report: PrePublishReport): string {
   return [header, ...lines].join('\n   ');
 }
 
+function compactArticle(text: string): string {
+  return text.normalize('NFKC').replace(/[^\p{L}\p{N}]/gu, '');
+}
+
+// Check unique passages across the manuscript, ignoring changes in spacing
+// and punctuation. Do not infer a duplicate from a repeated short phrase.
+export function buildBodyProbes(body: string): string[] {
+  const original = compactArticle(body);
+  // A doubled import has no unique passages until we compare its two halves.
+  const half = original.slice(0, original.length / 2);
+  const text = half.length >= 120 && half + half === original ? half : original;
+  if (text.length < 120) return [];
+  const size = 20;
+  const count = Math.min(9, Math.floor(text.length / 35));
+  const probes = Array.from({ length: count }, (_, i) => {
+    const start = Math.floor((i + 0.5) * text.length / count - size / 2);
+    const passage = text.slice(start, start + size);
+    return text.indexOf(passage) === text.lastIndexOf(passage) ? passage : '';
+  }).filter(Boolean);
+  return probes.length >= 3 && probes.length >= count * 0.75 ? probes : [];
+}
+
+export class DuplicateArticleError extends Error {
+  constructor() {
+    super('PRE_PUBLISH_BLOCKED:편집기에 본문이 두 번 들어간 것으로 보여 발행을 중단했습니다. 원고와 이미지 아래 본문을 확인해 주세요.');
+  }
+}
+
+export function assertSingleArticleBody(rootText: string, probes: readonly string[]): void {
+  if (!rootText || probes.length < 3) return;
+  const text = compactArticle(rootText);
+  let offset = 0;
+  for (let copy = 0; copy < 2; copy++) {
+    let matched = 0;
+    for (const probe of probes) {
+      const found = text.indexOf(probe, offset);
+      if (found < 0) continue;
+      matched++;
+      offset = found + probe.length;
+    }
+    if (matched < Math.ceil(probes.length * 0.8)) return;
+  }
+  throw new DuplicateArticleError();
+}
+
 export async function collectPrePublishStats(
   frame: Frame,
-  markers: string[] = DEFAULT_FORBIDDEN_MARKERS
+  markers: string[] = DEFAULT_FORBIDDEN_MARKERS,
+  bodyProbes: readonly string[] = []
 ): Promise<PrePublishStats> {
   const raw = await frame.evaluate(({ rootSelectors, panelSelector, chromeMarkers }) => {
     function isVisibleElement(element: Element): boolean {
@@ -696,6 +743,9 @@ export async function collectPrePublishStats(
     panelSelector: SMART_EDITOR_PANEL_SELECTOR,
     chromeMarkers: [...EDITOR_CHROME_ONLY_TEXT_MARKERS],
   });
+  // Only the visible document root represents a single traversal. Component
+  // and fallback selectors can include both parent and child nodes.
+  assertSingleArticleBody(raw.rootText, bodyProbes);
   const selectedBody = selectPrePublishBodyText(raw);
   const normalizedLength = (text: string): number => text.replace(/\s+/g, ' ').trim().length;
 

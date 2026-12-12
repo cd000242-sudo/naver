@@ -34,7 +34,7 @@ const UnifiedDOMCache = {
       'input[name="primaryGeminiTextModel"]:checked',
     ) as HTMLInputElement | null;
     const selectedModelTop = selectedTextModelRadio?.value;
-    const AGENT_PROVIDERS = new Set(['agent-codex', 'agent-claude', 'agent-gemini']);
+    const AGENT_PROVIDERS = new Set(['agent-codex', 'agent-claude', 'agent-gemini', 'muse-web', 'muse-code']);
     const modelToProvider: Record<string, string> = {
       'gemini-3.5-flash-lite': 'gemini',
       'gemini-3.8-flash': 'gemini',
@@ -56,6 +56,8 @@ const UnifiedDOMCache = {
       'agent-codex': 'agent-codex',
       'agent-claude': 'agent-claude',
       'agent-gemini': 'agent-gemini',
+      'muse-web': 'muse-web',
+      'muse-code': 'muse-code',
     };
     if (
       !selectedTextModelRadio?.disabled
@@ -157,7 +159,7 @@ const UnifiedDOMCache = {
       'nano-banana': 'nano-banana-2',
     };
     // ✅ [v2.11.7] 'dropshot' 추가 — 리더스 나노바나나 무제한
-    const VALID_AI_SOURCES = ['nano-banana', 'nano-banana-2', 'nano-banana-pro', 'openai-image', 'imagefx', 'flow', 'dropshot', 'genspark', 'collect-photos', 'codex-image', 'pollinations', 'local-folder', 'gemini-cli-image', 'saved'];
+    const VALID_AI_SOURCES = ['nano-banana', 'nano-banana-2', 'nano-banana-pro', 'openai-image', 'imagefx', 'flow', 'dropshot', 'genspark', 'collect-photos', 'codex-image', 'pollinations', 'local-folder', 'gemini-cli-image', 'muse-web-image', 'saved'];
 
     const normalizeSource = (raw: string | null): string | null => {
       if (!raw || raw === 'undefined' || raw === 'null') return null;

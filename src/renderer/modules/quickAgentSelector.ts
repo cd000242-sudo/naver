@@ -1,13 +1,23 @@
 import { agentLoginStateChip, agentLoginStateName, agentLoginStateOfReply, type AgentLoginStateProvider, type AgentLoginStatusReply } from '../utils/agentLoginState.js';
 import { restoreTextModelRadio } from '../utils/settingsModal.js';
+import { museCodeStatusChip, readMuseCodeStatus, museWebStatusChip, readMuseWebStatus, type MuseWebUiApi } from './museWebConnect.js';
 
 interface QuickAgentConfig { primaryGeminiTextModel?: string; defaultAiProvider?: string }
-interface QuickAgentApi {
+interface QuickAgentApi extends MuseWebUiApi {
   getConfig(): Promise<QuickAgentConfig>;
   saveConfig(patch: QuickAgentConfig): Promise<QuickAgentConfig>;
   agentStatus?(provider: AgentLoginStateProvider, options?: { forceRefresh: boolean }): Promise<AgentLoginStatusReply>;
 }
-const QUICK_AGENT_PROVIDERS: readonly AgentLoginStateProvider[] = ['claude', 'codex', 'gemini'];
+type QuickAgentProvider = AgentLoginStateProvider | 'muse' | 'muse-code';
+const QUICK_AGENT_PROVIDERS: readonly QuickAgentProvider[] = ['claude', 'codex', 'gemini', 'muse-code', 'muse'];
+function quickAgentModel(provider: QuickAgentProvider): string {
+  if (provider === 'muse-code') return provider;
+  return provider === 'muse' ? 'muse-web' : `agent-${provider}`;
+}
+function quickAgentName(provider: QuickAgentProvider): string {
+  if (provider === 'muse-code') return 'Muse Code';
+  return provider === 'muse' ? 'Muse 웹' : agentLoginStateName(provider);
+}
 
 async function quickAgentConfirm(api: QuickAgentApi, model: string): Promise<void> {
   for (let attempt = 0; attempt < 3; attempt++) {
@@ -46,7 +56,7 @@ export function mountQuickAgentSelector(root: HTMLElement, api: QuickAgentApi): 
   const controls = QUICK_AGENT_PROVIDERS.map(provider => {
     const button = document.createElement('button'); button.type = 'button'; button.dataset.quickAgent = provider;
     button.setAttribute('aria-pressed', 'false'); button.disabled = true;
-    const name = document.createElement('span'); name.textContent = agentLoginStateName(provider);
+    const name = document.createElement('span'); name.textContent = quickAgentName(provider);
     const active = document.createElement('span'); active.className = 'quick-agent-active'; active.textContent = '사용 중'; active.hidden = true;
     const status = document.createElement('span'); status.className = 'quick-agent-status'; status.textContent = '확인 중';
     button.append(name, active, status); row.append(button);
@@ -61,14 +71,14 @@ export function mountQuickAgentSelector(root: HTMLElement, api: QuickAgentApi): 
   function paint(message?: string, error = false): void {
     if (!alive) return;
     for (const control of controls) {
-      const selected = ready && activeModel === `agent-${control.provider}`;
+      const selected = ready && activeModel === quickAgentModel(control.provider);
       control.button.setAttribute('aria-pressed', String(selected)); control.active.hidden = !selected;
       control.button.disabled = busy || !ready;
     }
     root.setAttribute('aria-busy', String(busy)); note.dataset.error = String(error);
     note.textContent = message ?? (ready
       ? (activeModel !== savedModel ? '환경설정에서 변경한 엔진입니다. 여기서 선택하면 바로 저장됩니다.'
-        : activeModel.startsWith('agent-') ? '선택하면 바로 저장됩니다. 다음 글 생성부터 적용됩니다.' : '현재 환경설정의 API 엔진을 사용 중입니다. 에이전트를 선택하면 전환됩니다.')
+        : QUICK_AGENT_PROVIDERS.some(provider => quickAgentModel(provider) === activeModel) ? '선택하면 바로 저장됩니다. 다음 글 생성부터 적용됩니다.' : '현재 환경설정의 API 엔진을 사용 중입니다. 에이전트를 선택하면 전환됩니다.')
       : '저장된 에이전트를 확인하고 있습니다.');
   }
 
@@ -78,9 +88,12 @@ export function mountQuickAgentSelector(root: HTMLElement, api: QuickAgentApi): 
     recheck.disabled = true;
     await Promise.all(controls.map(async control => {
       control.status.textContent = '확인 중'; control.status.dataset.tone = 'unknown';
-      const reply = await quickAgentStatus(api, control.provider, forceRefresh);
+      const chip = control.provider === 'muse'
+        ? museWebStatusChip(await readMuseWebStatus(api))
+        : control.provider === 'muse-code'
+        ? museCodeStatusChip(await readMuseCodeStatus(api))
+        : agentLoginStateChip(agentLoginStateOfReply(await quickAgentStatus(api, control.provider, forceRefresh)));
       if (!alive || sequence !== statusSequence) return;
-      const chip = agentLoginStateChip(agentLoginStateOfReply(reply));
       control.status.textContent = chip.text; control.status.dataset.tone = chip.tone;
     }));
     if (alive && sequence === statusSequence) recheck.disabled = false;
@@ -88,12 +101,12 @@ export function mountQuickAgentSelector(root: HTMLElement, api: QuickAgentApi): 
 
   function syncExecution(model: string): void {
     restoreTextModelRadio(model);
-    const provider = QUICK_AGENT_PROVIDERS.find(item => model === `agent-${item}`);
+    const provider = QUICK_AGENT_PROVIDERS.find(item => model === quickAgentModel(item));
     if (!provider) return;
     const generator = document.getElementById('unified-generator') as HTMLInputElement | null;
     if (generator) generator.value = model;
     const summary = document.getElementById('nav-text-engine-status');
-    if (summary) summary.textContent = `현재: ${agentLoginStateName(provider)}`;
+    if (summary) summary.textContent = `현재: ${quickAgentName(provider)}`;
   }
 
   async function refresh(): Promise<void> {
@@ -116,19 +129,19 @@ export function mountQuickAgentSelector(root: HTMLElement, api: QuickAgentApi): 
     await statuses;
   }
 
-  async function select(provider: AgentLoginStateProvider): Promise<void> {
+  async function select(provider: QuickAgentProvider): Promise<void> {
     if (!ready || busy) return;
     busy = true; ++configSequence; paint('선택한 에이전트를 저장하고 있습니다.');
     let written = false;
     try {
-      const model = `agent-${provider}`;
+      const model = quickAgentModel(provider);
       await api.saveConfig({ primaryGeminiTextModel: model, defaultAiProvider: model });
       written = true;
       await quickAgentConfirm(api, model);
       if (!alive) return;
       savedModel = model; activeModel = model;
       syncExecution(model);
-      paint(`${agentLoginStateName(provider)} 저장 완료 · 다음 글 생성부터 적용됩니다.`);
+      paint(`${quickAgentName(provider)} 저장 완료 · 다음 글 생성부터 적용됩니다.`);
     } catch { paint(written ? '저장 확인을 완료하지 못했습니다. 다시 선택해 주세요.' : '저장하지 못했습니다. 이전 선택을 유지합니다. 다시 선택해 주세요.', true); }
     finally {
       busy = false;
@@ -147,12 +160,16 @@ export function mountQuickAgentSelector(root: HTMLElement, api: QuickAgentApi): 
   document.addEventListener('change', onRadio);
   window.addEventListener('text-engine-saved', onSaved);
   window.addEventListener('agent-account-changed', onAccount);
+  window.addEventListener('muse-web-status-changed', onAccount);
+  window.addEventListener('muse-code-status-changed', onAccount);
   window.addEventListener('focus', onSaved);
   paint(); void refresh();
   return { refresh, destroy: () => {
     alive = false; window.removeEventListener('text-engine-saved', onSaved);
     document.removeEventListener('change', onRadio);
     window.removeEventListener('agent-account-changed', onAccount); window.removeEventListener('focus', onSaved);
+    window.removeEventListener('muse-web-status-changed', onAccount);
+    window.removeEventListener('muse-code-status-changed', onAccount);
   } };
 }
 

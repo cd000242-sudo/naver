@@ -1018,6 +1018,8 @@ export async function initPriceInfoModal(): Promise<void> {
           'agent-codex': '🤖 에이전트 (Codex · 별도 API 키 불필요)',
           'agent-claude': '🤖 에이전트 (Claude Code · 별도 API 키 불필요)',
           'agent-gemini': '🚀 Gemini 에이전트 (Antigravity · 별도 API 키 불필요)',
+          'muse-web': '🎨 Muse 웹 (계정 사용 한도 적용)',
+          'muse-code': 'Muse Code (CLI 사용 한도 적용)',
         };
         navStatusEl.textContent = radioMatched
           ? `현재: ${modelNames[activeTextModel] || activeTextModel}`
@@ -1640,6 +1642,8 @@ export async function initPriceInfoModal(): Promise<void> {
                 'agent-codex': '🤖 에이전트 (Codex 구독)',
                 'agent-claude': '🤖 에이전트 (Claude Code 구독)',
                 'agent-gemini': '🚀 Gemini 에이전트 (Antigravity 구독)',
+                'muse-web': '🎨 Muse 웹',
+                'muse-code': 'Muse Code',
               };
               statusEl.textContent = `현재: ${names[config.primaryGeminiTextModel] || config.primaryGeminiTextModel}`;
             }

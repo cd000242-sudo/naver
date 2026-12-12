@@ -273,6 +273,11 @@ type AgentInstallProgress = Readonly<{
 }>;
 
 interface AutomationAPI {
+  museCodeStatus: () => Promise<{ state: 'ready' | 'not-installed' | 'login-required' | 'unavailable'; detail: string }>;
+  museCodeLogin: () => Promise<{ success: boolean; message: string }>;
+  museWebStatus: () => Promise<{ state: 'disconnected' | 'ready' | 'login-required' | 'busy'; lastSeenAt: number | null }>;
+  museWebConnectionInfo: () => Promise<{ port: number; token: string }>;
+  museWebOpen: () => Promise<void>;
   // ✅ [2026-03-18] Gemini API 할당량 확인 (정확한 공식 데이터 기반)
   checkGeminiQuota: (apiKey: string) => Promise<{ success: boolean; message?: string; data?: { keyValid: boolean; userPlanType: string; planLabel: string; totalModels: number; flashModels: string[]; proModels: string[]; limits: { rpm: number | string; rpd: number | string; tpm: string }; pricing: { flash_input: string; flash_output: string; pro_input: string; pro_output: string; note: string }; testCallResult: { promptTokens?: number; outputTokens?: number; totalTokens?: number; error?: string } | null; usageTracker?: { totalInputTokens: number; totalOutputTokens: number; totalCalls: number; estimatedCostUSD: number; lastUpdated?: string; firstTracked?: string }; creditBudget?: number } }>;
   // ✅ [2026-03-18] 범용 API 키 유효성 검증

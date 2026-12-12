@@ -18,6 +18,7 @@ import { resolveImagePreviewPosition } from './imagePreviewBatch.js';
 import { fullAutoAssetLabel } from '../../image/fullAuto/fullAutoImageAsset.js';
 import { checkCodexReferenceBeforeCall, resolveCodexReferenceForCall } from '../utils/codexReferenceCentral.js';
 import { imgSyncEnginePickedByUser } from '../../runtime/imageSettingsSync.js';
+import { generationStopMuseImageRequest } from './generationStopImages.js';
 
 // 전역 스코프 의존성
 declare let generatedImages: any[];
@@ -80,8 +81,9 @@ const DEFAULT_IMAGE_STABILIZE_MS = 3_000;
 const LONG_RUN_IMAGE_STABILIZE_MS = 8_000;
 const UI_AUTOMATION_IMAGE_STABILIZE_MS = 15_000;
 const FLOW_IMAGE_STABILIZE_MS = 45_000;
-const UI_AUTOMATION_IMAGE_PROVIDERS = new Set(['dropshot', 'flow', 'imagefx', 'genspark']);
+const UI_AUTOMATION_IMAGE_PROVIDERS = new Set(['muse-web-image', 'dropshot', 'flow', 'imagefx', 'genspark']);
 const SLOW_IMAGE_PROVIDERS = new Set([
+  'muse-web-image',
   'dropshot',
   'genspark',
   'flow',
@@ -723,6 +725,9 @@ function normalizeEmptyImageSuccess(options: any, result: any): any {
 }
 
 async function invokeGenerateImagesWithPolicy(options: any): Promise<any> {
+  if (options?.provider === 'muse-web-image') {
+    return generationStopMuseImageRequest(async () => normalizeEmptyImageSuccess(options, await invokeGenerateImagesIpc(options)));
+  }
   const result = normalizeEmptyImageSuccess(options, await invokeGenerateImagesIpc(options));
   const policy = normalizeImageFallbackPolicy(options?.imageFallbackPolicy);
   const message = String(result?.message || '');

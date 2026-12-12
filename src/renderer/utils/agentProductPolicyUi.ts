@@ -5,7 +5,9 @@ export type SelectableTextProvider =
   | 'perplexity'
   | 'agent-codex'
   | 'agent-claude'
-  | 'agent-gemini';
+  | 'agent-gemini'
+  | 'muse-code'
+  | 'muse-web';
 
 export interface SafeTextModelSelection {
   readonly model: string;
@@ -29,6 +31,8 @@ const SAFE_BARE_VERSION = new RegExp(`^v?${SAFE_SEMVER}$`, 'i');
 const DEFAULT_GEMINI_MODEL = 'gemini-3.5-flash-lite';
 
 function modelToProvider(model: string): SelectableTextProvider {
+  if (model === 'muse-web') return model;
+  if (model === 'muse-code') return model;
   if (model === 'agent-codex' || model === 'agent-claude' || model === 'agent-gemini') return model;
   if (model === 'perplexity-sonar') return 'perplexity';
   if (

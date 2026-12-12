@@ -18,6 +18,7 @@ import { showReviewPanel, hideReviewPanel, isReviewComplete, getReviewEdits } fr
 import { executeFullAutoFlow } from './fullAutoFlow.js';
 import type { NarrativePlan, VisionProvider } from '../../imageNarrative/types.js';
 import { GEMINI_TEXT_MODELS } from '../../runtime/modelRegistry.js';
+import { assertMuseWebVisionSupported } from './museWebConnect.js';
 import {
   beginVisionInferRequest,
   endVisionInferRequest,
@@ -186,6 +187,7 @@ async function _runQuickInference(): Promise<void> {
     } catch (cfgErr) {
       console.warn('[QuickMode] getConfig 실패 — Gemini Flash 기본:', cfgErr);
     }
+    assertMuseWebVisionSupported(textKey);
     const provider = _textKeyToVisionProvider(textKey);
     setState({ provider });
     console.log(`[QuickMode] 글 생성 모델 "${textKey}" → vision provider "${provider}"`);

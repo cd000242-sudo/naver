@@ -816,7 +816,7 @@ export async function applyImageToHeading(image: any, headingTitle: string, head
 //   (Before: nano-banana-2 / nano-banana / flow / imagefx / dropshot fell through to a NAVER search.)
 const IMAGE_REGENERATE_ENGINES = new Set([
   'nano-banana-2', 'nano-banana-pro', 'nano-banana', 'flow', 'imagefx', 'dropshot', 'genspark',
-  'openai-image', 'naver', 'collect-photos', 'codex-image', 'gemini-cli-image',
+  'openai-image', 'naver', 'collect-photos', 'codex-image', 'gemini-cli-image', 'muse-web-image',
 ]);
 
 export type ImageRegenerateRoute =

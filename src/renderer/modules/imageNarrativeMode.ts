@@ -24,6 +24,7 @@ import {
 import { executeFullAutoFlow } from './fullAutoFlow.js';
 import { autoAnalyzeHeadings } from './headingImageGen.js';
 import { fillSemiAutoFields, enableSemiAutoPublishButton } from './contentGeneration.js';
+import { assertMuseWebVisionSupported } from './museWebConnect.js';
 import {
   beginVisionInferRequest,
   endVisionInferRequest,
@@ -189,6 +190,7 @@ async function _startInference(): Promise<void> {
 
   try {
     // Modal에 실시간 단계 애니메이션을 위임한다. 추론은 단일 IPC 호출(블로킹)이라
+    assertMuseWebVisionSupported(document.querySelector<HTMLInputElement>('input[name="primaryGeminiTextModel"]:checked')?.value);
     // 수동 update만 쓰면 24%에서 멈춰 보임 → autoAnimate custom steps로 살아있게 표시.
     // 최소화(⬇)/닫기(✕)/하단 FAB 복원은 aiProgressModal에 내장되어 있다.
     progress?.show?.('📸 사진으로 글생성', {

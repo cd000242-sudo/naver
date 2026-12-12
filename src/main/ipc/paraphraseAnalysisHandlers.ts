@@ -261,6 +261,20 @@ function resolveEngineRoute(
   const key = (name: string): string => (typeof config[name] === 'string' ? (config[name] as string).trim() : '');
   const tier: SideCallTier = routeOptions.tier === 'quality' ? 'quality' : 'utility';
   const qualityModel = tier === 'quality' ? resolveQualityTierModel(generator, config) : null;
+  if (generator === 'muse-code') return {
+    engine: 'Muse Code', subscription: true, tier,
+    callModel: async (prompt, options) => {
+      const { runMuseCodeText } = await import('../../agentCli/museCode.js');
+      return runMuseCodeText(prompt, { signal: options?.signal, timeoutMs: resolveTimeout(options) });
+    },
+  };
+  if (generator === 'muse-web') return {
+    engine: 'Muse 웹', subscription: true, tier,
+    callModel: async (prompt, options) => {
+      const { generateMuseWebText } = await import('../../museWeb/index.js');
+      return generateMuseWebText(prompt, { signal: options?.signal, timeoutMs: resolveTimeout(options) });
+    },
+  };
   if (generator === 'agent-codex') return { engine: 'codex(구독)', subscription: true, tier, callModel: (p, o) => callAgentText('codex', p, o, tier === 'quality' ? 'main' : 'light') };
   if (generator === 'agent-claude') return { engine: 'claude(구독)', subscription: true, tier, callModel: (p, o) => callAgentText('claude', p, o, tier === 'quality' ? 'main' : 'light') };
   if (generator === 'agent-gemini') return { engine: 'gemini(구독)', subscription: true, tier, callModel: (p, o) => callAgentText('gemini', p, o, tier === 'quality' ? 'main' : 'light') };

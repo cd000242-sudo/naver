@@ -190,6 +190,18 @@ export const GEMINI_CLI_IMAGE: ImageEngineSpec = {
 };
 
 /** AI 생성엔진 카탈로그 — 그리드/드롭다운 노출 순서 */
+export const MUSE_WEB_IMAGE: ImageEngineSpec = {
+  value: 'muse-web-image',
+  label: 'Muse 이미지',
+  tagline: '로그인된 Muse 웹에서 생성 · 브라우저 연결 필요',
+  model: 'muse-web-image',
+  forceModelKey: null,
+  costKrw: 0,
+  koreanText: false,
+  icon: '🎨',
+  freeTierNote: 'Muse 계정의 사용 한도와 보유 토큰을 사용합니다. 별도 API 키는 필요 없으며, 한도가 소진되면 다른 엔진으로 바꾸지 않고 멈춥니다.',
+};
+
 // [2026-10-10] 사용자에게 보이는 목록에서 나노바나나 프로·2.5는 뺐다 (스펙 상수와 NANO_PROVIDER_TO_MODEL_KEY는 옛 값 호환용으로 유지).
 export const IMAGE_ENGINE_CATALOG: ImageEngineSpec[] = [
   NANO_BANANA_2,
@@ -201,6 +213,7 @@ export const IMAGE_ENGINE_CATALOG: ImageEngineSpec[] = [
 
 /** provider 값 → 엔진 스펙 조회 */
 export function getImageEngineSpec(value: string): ImageEngineSpec | undefined {
+  if (value === MUSE_WEB_IMAGE.value) return MUSE_WEB_IMAGE;
   return IMAGE_ENGINE_CATALOG.find((e) => e.value === value) ?? (value === COLLECT_PHOTOS.value ? COLLECT_PHOTOS : value === CODEX_IMAGE.value ? CODEX_IMAGE : value === GEMINI_CLI_IMAGE.value ? GEMINI_CLI_IMAGE : undefined);
 }
 

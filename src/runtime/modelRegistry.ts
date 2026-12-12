@@ -120,7 +120,7 @@ export const OPENAI_IMAGE_MODELS = {
 } as const;
 
 export type TextModelTier = 'value' | 'balanced' | 'premium';
-export type ApiTextVendor = 'gemini' | 'openai' | 'claude' | 'perplexity' | 'agent';
+export type ApiTextVendor = 'gemini' | 'openai' | 'claude' | 'perplexity' | 'agent' | 'web';
 export type OpenAiReasoningEffort = 'medium' | 'high';
 
 export interface TextModelProfile {
@@ -173,6 +173,13 @@ const GEMINI_DISPLAY_NAMES: Readonly<Record<TextModelTier, string>> = {
 /** Resolve UI/config selectors to the one API model that is actually called. */
 export function resolveTextModelProfile(value: unknown): TextModelProfile {
   const selector = String(value || '').trim();
+
+  if (selector === 'muse-code') {
+    return profile(selector, 'agent', 'balanced', selector, 'Muse Code');
+  }
+  if (selector === 'muse-web') {
+    return profile(selector, 'web', 'balanced', 'muse-web', 'Muse 웹');
+  }
 
   if (!selector) {
     return profile(selector, 'gemini', 'value', GEMINI_TEXT_MODELS.FLASH_LITE, GEMINI_DISPLAY_NAMES.value);

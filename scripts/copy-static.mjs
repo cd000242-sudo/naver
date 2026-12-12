@@ -590,6 +590,7 @@ try {
   // ✅ [2026-02-24] modules 디렉토리 인라인 (renderer.ts에서 추출된 대규모 모듈)
   const modulesDir = path.join(projectRoot, 'dist', 'renderer', 'modules');
   const modulesFiles = [
+    'museWebConnect.js',
     // [2026-09-02] 수집 이미지 → 모달 미리보기 형태 변환 · 프롬프트대로 루프의 자리 추적 (function 선언만이라 순서 무관)
     'collectedImagePreview.js',
     'headingControlPanel.js',

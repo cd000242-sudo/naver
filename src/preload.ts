@@ -42,7 +42,7 @@ type AutomationPayload = {
   structuredContent?: StructuredContent;
   generatedImages?: Array<{ heading: string; filePath: string; provider: string; alt?: string; caption?: string; blobId?: string; aiMarkOverride?: string }>;
   hashtags?: string[];
-  generator?: 'gemini' | 'openai' | 'claude' | 'perplexity' | 'agent-codex' | 'agent-claude' | 'agent-gemini';
+  generator?: 'gemini' | 'openai' | 'claude' | 'perplexity' | 'agent-codex' | 'agent-claude' | 'agent-gemini' | 'muse-web' | 'muse-code';
   keywords?: string[];
   draft?: string;
   rssUrl?: string;
@@ -204,6 +204,13 @@ contextBridge.exposeInMainWorld('api', {
   analyzeParaphraseSource: (payload: { title: string; body: string; hashtags?: string; generator: string }): Promise<{ success: boolean; analysis?: unknown; brief?: string; engine?: string; durationMs?: number; reason?: string; message?: string }> =>
     ipcRenderer.invoke('paraphrase:analyzeSource', payload),
   // ✅ 에이전트 모드(codex/claude 구독 연동) — 설치/로그인 상태 + 글생성 브리지
+  museCodeStatus: () => ipcRenderer.invoke('muse:code-status'),
+  museCodeLogin: () => ipcRenderer.invoke('muse:code-login'),
+  museWebStatus: (): Promise<{ state: 'disconnected' | 'ready' | 'login-required' | 'busy'; lastSeenAt: number | null }> =>
+    ipcRenderer.invoke('muse:web-status'),
+  museWebConnectionInfo: (): Promise<{ port: number; token: string }> =>
+    ipcRenderer.invoke('muse:web-connection'),
+  museWebOpen: (): Promise<void> => ipcRenderer.invoke('muse:web-open'),
   agentStatus: (provider: AgentProvider, options?: { forceRefresh?: boolean }): Promise<{ success: boolean; status?: AgentCliStatus; code?: string; message?: string }> =>
     ipcRenderer.invoke('agent:status', provider, options),
   // [v2.11.135] 5시간 창 사용량 가시화 (앱 자체 기록 + rate limit 리셋 시각)

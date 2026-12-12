@@ -2,6 +2,7 @@
 // Fail closed: login artifacts alone are never accepted as current entitlement.
 
 import { toastManager } from './uiManagers.js';
+import { ensureMuseCodeReady, ensureMuseWebReady } from '../modules/museWebConnect.js';
 
 interface AgentStatusLike {
   installed?: boolean;
@@ -46,10 +47,12 @@ function showBlockingMessage(message: string): void {
 /** Return true only when the selected subscription agent is currently usable. */
 /** Subscription CLI engines (Claude Code / Codex / Antigravity) — they run outside the API clients. */
 export function isAgentEngine(generator: string): boolean {
-  return generator === 'agent-codex' || generator === 'agent-claude' || generator === 'agent-gemini';
+  return generator === 'muse-web' || generator === 'muse-code' || generator === 'agent-codex' || generator === 'agent-claude' || generator === 'agent-gemini';
 }
 
 export async function ensureAgentEngineReady(generator: string): Promise<boolean> {
+  if (generator === 'muse-web') return ensureMuseWebReady();
+  if (generator === 'muse-code') return ensureMuseCodeReady();
   if (!isAgentEngine(generator)) return true;
 
   const api = window.api;

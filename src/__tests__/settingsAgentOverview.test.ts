@@ -31,7 +31,7 @@ describe('settings agents and collapsed credentials', () => {
   it('shows Claude Code first (the default writing engine) and keeps each usage box folded', () => {
     mount();
     const order = Array.from(document.querySelectorAll<HTMLInputElement>('#settings-agent-overview input[name="primaryGeminiTextModel"]')).map((input) => input.value);
-    expect(order).toEqual(['agent-claude', 'agent-codex', 'agent-gemini']);
+    expect(order).toEqual(['agent-claude', 'agent-codex', 'agent-gemini', 'muse-code', 'muse-web']);
     for (const provider of ['codex', 'claude', 'gemini']) {
       const usage = document.getElementById(`settings-${provider}-usage`)!.closest('details');
       expect(usage, provider).not.toBeNull();
