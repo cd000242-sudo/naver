@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T04:44:09.216Z",
+ "builtAt": "2026-12-12T04:54:12.812Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 6,
-   "press": 17,
-   "firstArticleAt": "2026-12-12T03:18:00.000Z",
+   "articles90": 19,
+   "recent20": 5,
+   "press": 19,
+   "firstArticleAt": "2026-12-12T03:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"셧다운되면 우크라·한국도 영향\" 으름장 통했나…미 예산안 극적 통과",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-12T04:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982360?sid=102"
+     "title": "“셧다운 땐 한국도 영향” 으름장 통했나…美 예산안 극적 통과",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-12T04:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005776922?sid=104"
     },
     {
-     "title": "\"셧다운 마감 시한 직전 통과\"…美 상원, 임시예산안 처리",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-12T04:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454408?sid=104"
+     "title": "미 연방정부 셧다운 막는 임시예산안 법안, 상원 표결 통과",
+     "press": "mbnmoney.mbn.co.kr",
+     "publishedAt": "2026-12-12T04:48:00.000Z",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005982505"
     },
     {
-     "title": "美정부 셧다운 위기 모면...상원, 임시예산안 극적 통과",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-12T04:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692142?sid=104"
+     "title": "美정부 셧다운 위기 모면…임시예산안 막판 통과",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T04:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935604?sid=104"
     }
    ]
   },
@@ -48,30 +48,62 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 12,
+   "articles90": 14,
    "recent20": 2,
-   "press": 12,
+   "press": 14,
    "firstArticleAt": "2026-12-12T03:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "이재용 장녀 이원주, 美 구글 본사 입사",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-12T04:50:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261212504397?OutUrl=naver"
+    },
+    {
+     "title": "이재용 장녀 이원주, 구글 입사…실리콘밸리서 첫발",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-12T04:46:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124040"
+    },
+    {
      "title": "이재용 회장 딸 이원주, 구글 입사…데이터 과학자로 근무",
      "press": "ikbc.co.kr",
      "publishedAt": "2026-12-12T04:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/660/0000123457?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "대구과학고 시국선언",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-12T03:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "고등학생들도 나섰다…대구과학고, 대법원장 탄핵 관련 고교 첫 시국선...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-12T04:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525263?sid=102"
     },
     {
-     "title": "장남은 UAE 파병 자원, 장녀는 구글 입사…이재용 자녀 이색 행보 눈길",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-12T04:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736125?sid=101"
+     "title": "[속보] “조희대 탄핵 정당성 소명해야”…대구과학고 학생들도 시국선...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-12T04:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182529?sid=102"
     },
     {
-     "title": "퀄컴서 인턴 했던 이재용 회장 장녀 이원주, 대학 졸업 후 첫 직장은 '구...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-12T04:24:00.000Z",
-     "link": "https://www.insight.co.kr/news/585886"
+     "title": "고교생들도 대법원장 탄핵 논쟁에 목소리…대구과학고 시국선언",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-12T04:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211204?sid=102"
     }
    ]
   },
@@ -80,13 +112,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 3,
    "press": 7,
    "firstArticleAt": "2026-12-12T04:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'굿파트너2', 역대급 의뢰인 등장⋯예측불허 이혼 사건 오늘(12일) 공개",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-12T04:52:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660031"
+    },
     {
      "title": "장나라, 전남편 이혼까지 막았는데…또 배신 당해 (굿파트너2)",
      "press": "sports.donga.com",
@@ -98,12 +136,6 @@
      "press": "starnewskorea.com",
      "publishedAt": "2026-12-12T04:42:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003494934"
-    },
-    {
-     "title": "'굿파트너2' 장나라X김혜윤, 예측불가 의뢰인에 당황",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-12T04:34:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612120108"
     }
    ]
   },
@@ -140,12 +172,44 @@
    ]
   },
   {
+   "keyword": "손흥민과 LAFC에서 은퇴",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T04:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오피셜] 끝내 손흥민과 작별 인사...21년 선수 커리어 마무리한 요리스...",
+     "press": "sportalkorea.com",
+     "publishedAt": "2026-12-12T04:53:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/139/0002257348"
+    },
+    {
+     "title": "토트넘-LAFC서 손흥민와 한솥밥...요리스, 39세에 은퇴 선언",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-12T04:14:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/018/0006424343"
+    },
+    {
+     "title": "‘손흥민과 오랜 인연’ 요리스, ‘토트넘→LAFC’ 21년 선수 생활 마무...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-12T04:06:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/382/0001309970"
+    }
+   ]
+  },
+  {
    "keyword": "케빈 파이기, 뉴스룸 출연",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-12T03:34:00.000Z",
    "exclusive": true,
@@ -177,7 +241,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-12T04:06:00.000Z",
    "exclusive": false,
@@ -209,7 +273,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-12T03:54:00.000Z",
    "exclusive": false,
@@ -241,10 +305,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T03:16:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-12T03:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,44 +331,12 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299487"
     }
    ]
-  },
-  {
-   "keyword": "손흥민과 LAFC에서 은퇴",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T04:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "토트넘-LAFC서 손흥민와 한솥밥...요리스, 39세에 은퇴 선언",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-12T04:14:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/018/0006424343"
-    },
-    {
-     "title": "‘손흥민과 오랜 인연’ 요리스, ‘토트넘→LAFC’ 21년 선수 생활 마무...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-12T04:06:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/382/0001309970"
-    },
-    {
-     "title": "[오피셜] '쏘니 잘 있어…토트넘 이어 LAFC에서도 손흥민 동료' 요리스,...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-12T04:01:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/117/0004132749"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1331,
-  "matched": 593,
+  "flagged": 1329,
+  "matched": 592,
   "avgLeadMin": 508,
   "recent": [
    {
