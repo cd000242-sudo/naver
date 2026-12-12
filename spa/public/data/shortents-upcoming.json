@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T23:31:00.121Z",
+ "builtAt": "2026-12-12T23:41:03.502Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,187 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "북한 김정은 식료설비종합공장",
+   "keyword": "은가은 박현호 딸 혈관종 고백",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T22:04:00.000Z",
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-12T22:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'살림남' 박현호·은가은 육아 갈등과 화해…시청률 최고 5.3%",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-12T23:30:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299778"
+    },
+    {
+     "title": "'살림하는 남자들2' 박현호, 딸 육아 도와준 母와 티격태격",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T23:28:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789366"
+    },
+    {
+     "title": "'은가은♥' 박현호, 딸 혈관종 투병 고백 \"대학병원서 치료, 죄책감 크다...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-12T23:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004474695"
+    }
+   ]
+  },
+  {
+   "keyword": "차정원 주지훈김남길 사회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-12T23:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "황보라도 통 크게 쏠까…예식비 다 내준 하정우, 오늘 ♥차정원과 결혼",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-12T23:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001150016"
+    },
+    {
+     "title": "하정우♥차정원, 오늘(13일) 결혼…김남길·주지훈 사회, 성시경·잔나비...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-12T23:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546570"
+    },
+    {
+     "title": "하정우-차정원, 10여년 장기 열애 결실…오늘 신라호텔서 웨딩마치",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-12T23:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005454486"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 젤렌스키 통화",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T22:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 ″푸틴 공세 중단 예상…젤렌스키도 휴전 동의″",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-12T23:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618176?sid=104"
+    },
+    {
+     "title": "트럼프, 젤렌스키에 종전 방해한다며 언성 높여⋯“모스크바 가라”",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-12T23:22:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660085"
+    },
+    {
+     "title": "트럼프, G20서 시진핑과 별도 만찬...백악관 \"합의 발표 없을 듯\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-12T22:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445997?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 임명 논란",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T22:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"한준호 임명 찬성 與의원 반도 안 될 것\"…민주당 내부서도 우려 목소...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-12T23:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657021?sid=100"
+    },
+    {
+     "title": "李 지지율 20%대 떨어지면 ‘레임덕’…한준호 임명 놓고 깊어지는 與 ...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-12T22:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839582?sid=100"
+    },
+    {
+     "title": "野 \"'무능·국민불신' 한준호 지명 철회하라\"...與 \"국민여론 지켜보자...",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-12T22:30:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328104/?sc=Naver"
+    }
+   ]
+  },
+  {
+   "keyword": "바타 결혼식에 변우석 참석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T22:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "지예은♥바타, 결혼식 현장 공개…달콤한 볼 뽀뽀",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-12T23:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005777005"
+    },
+    {
+     "title": "‘의리남’ 변우석, 지예은♥바타 결혼식 포착…직접 축의금 봉투까지",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-12T23:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196816"
+    },
+    {
+     "title": "아빠는 웃고 지예은은 울었다…♥바타, 눈물 닦던 버진로드서 댄스 배틀",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-12T23:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001150015"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 식료설비종합공장 현지지도",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T22:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "北 김정은, 식료설비공장 현지지도…\"국산화 비중 늘려야\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T23:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379846?sid=100"
+    },
     {
      "title": "김정은, 연이틀 경제행보…식료설비공장 찾아 \"국산화비중 늘려야\"(종합...",
      "press": "yna.co.kr",
@@ -33,12 +200,38 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-12T22:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000935689?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "파타야 한국인 사망",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T22:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한국인 추정 여성 태국서 숨진 채 발견…20대 한국 남성 체포",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-12T23:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167699?sid=104"
     },
     {
-     "title": "김정은, 식료설비 생산 확대 주문…국산화 비중 제고 강조",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-12T22:44:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612130741375076204ead0791_12"
+     "title": "파타야 고급 콘도서 30대 韓 여성 숨진 채 발견... 20대 한국인 남성 긴...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-12T22:48:00.000Z",
+     "link": "https://www.insight.co.kr/news/585929"
+    },
+    {
+     "title": "태국 콘도서 숨진 한국인 여성…2주 넘게 방치한 20대男 체포",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-12T22:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275996?sid=104"
     }
    ]
   },
@@ -49,7 +242,7 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 3,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-12-12T23:10:00.000Z",
    "exclusive": false,
@@ -78,10 +271,22 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1310,
-  "matched": 577,
-  "avgLeadMin": 511,
+  "flagged": 1315,
+  "matched": 579,
+  "avgLeadMin": 510,
   "recent": [
+   {
+    "keyword": "이스라엘 가자지구 공격",
+    "hitKeyword": "이스라엘 가자 공격",
+    "hitAt": "2026-12-13T08:30:00+09:00",
+    "leadMin": 351
+   },
+   {
+    "keyword": "엄지성",
+    "hitKeyword": "엄지성 통산 공동 1위",
+    "hitAt": "2026-12-13T08:30:00+09:00",
+    "leadMin": 100
+   },
    {
     "keyword": "트럼프 젤렌스키 통화",
     "hitKeyword": "트럼프 중재 휴전 합의",
@@ -129,18 +334,6 @@
     "hitKeyword": "파타야 한국인 체포",
     "hitAt": "2026-12-13T06:30:00+09:00",
     "leadMin": 664
-   },
-   {
-    "keyword": "이재명 대통령 G20 순방",
-    "hitKeyword": "G20 미중 담판",
-    "hitAt": "2026-12-13T06:00:00+09:00",
-    "leadMin": 3680
-   },
-   {
-    "keyword": "13~19일 G20 페루 순방",
-    "hitKeyword": "G20 미중 담판",
-    "hitAt": "2026-12-13T06:00:00+09:00",
-    "leadMin": 3650
    }
   ]
  }
