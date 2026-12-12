@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T16:28:42.487Z",
+ "builtAt": "2026-12-12T16:38:45.932Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "윤후",
    "sources": [
     "google"
    ],
-   "articles90": 11,
+   "articles90": 8,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-12T15:00:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-12T15:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,14 +43,79 @@
    ]
   },
   {
+   "keyword": "윤민수 전지적 참견 시점",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T15:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'전참시' 윤후, 가수 데뷔에 경제적 독립까지⋯父 윤민수는 매니저 변신",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-12T15:46:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660077"
+    },
+    {
+     "title": "윤민수 \"이 노래를 아들과 하네\"…윤후와 '미워도 다시 한번' 듀엣",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T15:30:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789334"
+    },
+    {
+     "title": "‘윤민수子’ 윤후, 입대 앞두고 美서 귀국 “엄마, 아빠 집 오가며 생...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-12T15:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652815"
+    }
+   ]
+  },
+  {
+   "keyword": "엄지원",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-12T15:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘부친상’ 엄지원, 부모님께 헌정한 대상 영상 보다 눈물 “이런 상황...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-12T16:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652823"
+    },
+    {
+     "title": "엄지원, ‘드레스 엉뽕 논란’에 입 열었다 “볼륨 좋아 보여서..늘 51kg...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-12T16:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652819"
+    },
+    {
+     "title": "부친상 엄지원, 아버지께 대상 헌정한 1년 전 영상 보다 눈물 “오늘 올...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-12T16:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196764"
+    }
+   ]
+  },
+  {
    "keyword": "김진아 LPBA 결승",
    "sources": [
     "daum"
    ],
-   "articles90": 24,
+   "articles90": 22,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T15:00:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-12T15:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,46 +140,15 @@
    ]
   },
   {
-   "keyword": "윤문식",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T14:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "윤문식, 스님 있는 자리에서 \"자식 못 낳으면 역적\"···말실수 무마한...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-12T15:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652813"
-    },
-    {
-     "title": "윤문식, 재혼하려고 자녀들에게 집 6채씩 증여…\"정확히 3등분\" (동치미...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-12T15:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089479"
-    },
-    {
-     "title": "윤문식 엄청난 재력 공개... \"집 18채 보유, 아들·딸에게 6채씩 나눠줘...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-12T14:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000498079"
-    }
-   ]
-  },
-  {
    "keyword": "BWF 파이널스 이소희-백하나",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 0,
    "press": 2,
-   "firstArticleAt": "2026-12-12T15:01:00.000Z",
+   "firstArticleAt": "2026-12-12T15:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -135,38 +169,6 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-12T15:14:00.000Z",
      "link": "https://m.sports.naver.com/general/article/001/0016495561"
-    }
-   ]
-  },
-  {
-   "keyword": "엄지원",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-12T15:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엄지원, ‘드레스 엉뽕 논란’에 입 열었다 “볼륨 좋아 보여서..늘 51kg...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-12T16:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652819"
-    },
-    {
-     "title": "부친상 엄지원, 아버지께 대상 헌정한 1년 전 영상 보다 눈물 “오늘 올...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T16:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196764"
-    },
-    {
-     "title": "48세 엄지원, 엉뽕 논란 부른 드레스 자태 “데뷔 후 항상 51㎏ 유지”(...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T15:42:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196763"
     }
    ]
   }
