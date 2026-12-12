@@ -8,11 +8,32 @@
         {
           "id": "naver-1",
           "rank": 1,
+          "keyword": "사랑이 온다 OST 발매",
+          "title": "사랑이 온다 OST 발매",
+          "rawKeyword": "사랑이 온다 OST 발매",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 100,
+          "source": "naver",
+          "expansions": [
+            "사랑이온다",
+            "사랑이 온다 ost",
+            "발매트",
+            "욕실발매트",
+            "주방발매트",
+            "현관발매트",
+            "화장실 발매트",
+            "규조토 발매트"
+          ],
+          "expansionSeed": "사랑"
+        },
+        {
+          "id": "naver-2",
+          "rank": 2,
           "keyword": "송혜교 아역 흡연 논란",
           "title": "송혜교 아역 흡연 논란",
           "rawKeyword": "송혜교 아역 흡연 논란",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 100,
+          "priority": 99,
           "source": "naver",
           "expansions": [
             "송혜교 아역",
@@ -27,55 +48,13 @@
           "expansionSeed": "송혜교"
         },
         {
-          "id": "naver-2",
-          "rank": 2,
-          "keyword": "지예은♥바타 결혼식 공개 사회 유재석 축가 김종국",
-          "title": "지예은♥바타 결혼식 공개 사회 유재석 축가 김종국",
-          "rawKeyword": "지예은♥바타 결혼식 공개 사회 유재석 축가 김종국",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "naver",
-          "expansions": [
-            "김종국 결혼식",
-            "유재석 나무위키",
-            "유재석 프로그램",
-            "유재석 집",
-            "유재석 mbti",
-            "유재석 프로필",
-            "유재석캠프",
-            "유재석 갤러리"
-          ],
-          "expansionSeed": "유재석"
-        },
-        {
           "id": "naver-3",
           "rank": 3,
-          "keyword": "모두의 AI 함께 키우자",
-          "title": "모두의 AI 함께 키우자",
-          "rawKeyword": "모두의 AI 함께 키우자",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "naver",
-          "expansions": [
-            "모두의카드",
-            "모두의요금제",
-            "모두의 ai",
-            "모두의창업",
-            "모두의주차장",
-            "모두의풋살",
-            "함께 지어져 가네",
-            "신과함께"
-          ],
-          "expansionSeed": "모두"
-        },
-        {
-          "id": "naver-4",
-          "rank": 4,
           "keyword": "세르비아 폭발물 공장 폭발",
           "title": "세르비아 폭발물 공장 폭발",
           "rawKeyword": "세르비아 폭발물 공장 폭발",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
+          "priority": 98,
           "source": "naver",
           "expansions": [
             "폭발물처리반",
@@ -90,13 +69,55 @@
           "expansionSeed": "세르비아"
         },
         {
+          "id": "naver-4",
+          "rank": 4,
+          "keyword": "서울라이트 광화문 미디어파사드",
+          "title": "서울라이트 광화문 미디어파사드",
+          "rawKeyword": "서울라이트 광화문 미디어파사드",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "naver",
+          "expansions": [
+            "서울라이트 광화문",
+            "광화문 서울라이트",
+            "서울라이트 광화문 2026",
+            "fc서울라이트",
+            "서울라이트 ddp",
+            "서울라이트 커플",
+            "서울라이트 제제",
+            "ddp 서울라이트"
+          ],
+          "expansionSeed": "서울라이트"
+        },
+        {
           "id": "naver-5",
           "rank": 5,
+          "keyword": "로또판매점",
+          "title": "로또",
+          "rawKeyword": "로또",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "naver",
+          "expansions": [
+            "로또판매점",
+            "생방송 행복드림 로또 6/45",
+            "로또당첨지역",
+            "로또 모바일구매",
+            "로또당첨번호",
+            "로또 1등",
+            "로또 추첨시간",
+            "로또 당첨금"
+          ],
+          "expansionSeed": "로또"
+        },
+        {
+          "id": "naver-6",
+          "rank": 6,
           "keyword": "파타야 한국인 사망",
           "title": "파타야 한국인 사망",
           "rawKeyword": "파타야 한국인 사망",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
+          "priority": 95,
           "source": "naver",
           "expansions": [
             "한국인의밥상",
@@ -111,109 +132,88 @@
           "expansionSeed": "한국인"
         },
         {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "하루 가수",
-          "title": "하루",
-          "rawKeyword": "하루",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "하루 가수",
-            "하루 팬카페",
-            "하루견과",
-            "하루 영화",
-            "떡보의하루",
-            "하루 권장 칼로리",
-            "농가의하루",
-            "딸기의하루"
-          ],
-          "expansionSeed": "하루"
-        },
-        {
           "id": "naver-7",
           "rank": 7,
-          "keyword": "공동 4위 진입",
-          "title": "공동 4위 진입",
-          "rawKeyword": "공동 4위 진입",
+          "keyword": "유재석 사회 김종국 축가 결혼식",
+          "title": "유재석 사회 김종국 축가 결혼식",
+          "rawKeyword": "유재석 사회 김종국 축가 결혼식",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "naver",
           "expansions": [
-            "공동급식구역",
-            "공동인증서 발급",
-            "공동경비구역 jsa",
-            "공동교육과정",
-            "공동구매항공권",
-            "공동인증서",
-            "공동구매",
-            "bios 진입"
+            "김종국 결혼식",
+            "유재석 나무위키",
+            "유재석 프로그램",
+            "유재석 집",
+            "유재석 mbti",
+            "유재석 프로필",
+            "유재석캠프",
+            "유재석 갤러리"
           ],
-          "expansionSeed": "공동"
+          "expansionSeed": "유재석"
         },
         {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "한준호 미국서 보안 우려 제기",
-          "title": "한준호 미국서 보안 우려 제기",
-          "rawKeyword": "한준호 미국서 보안 우려 제기",
+          "keyword": "이용수 할머니 백수연",
+          "title": "이용수 할머니 백수연",
+          "rawKeyword": "이용수 할머니 백수연",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "한준호 나무위키",
-            "행안부장관 한준호",
-            "한준호 아나운서",
-            "한준호의원",
-            "한준호 학력",
-            "한준호 프로필",
-            "한준호 국회의원",
-            "한준호 행안부장관"
+            "이용수 할머니",
+            "이용수축구감독",
+            "이용수칙 뜻",
+            "이용수내과",
+            "백수연 뜻",
+            "백수연회 뜻",
+            "할머니의 부뚜막",
+            "할머니 조끼"
           ],
-          "expansionSeed": "한준호"
+          "expansionSeed": "이용수"
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "유영우",
-          "title": "유영우",
-          "rawKeyword": "유영우",
+          "keyword": "굿파트너 2",
+          "title": "굿파트너 2",
+          "rawKeyword": "굿파트너 2",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "유영우 나무위키",
-            "유영우 개그맨",
-            "유영우 노래",
-            "유영우 원이",
-            "유영욱",
-            "유영우 갤러리",
-            "유영우초밥",
-            "유영원"
+            "굿파트너 2화 등장인물",
+            "굿파트너 2화",
+            "굿파트너 2 시간",
+            "굿파트너 2화 줄거리",
+            "굿파트너 2화 배우",
+            "굿파트너 2회 등장인물",
+            "굿파트너 2 한변",
+            "굿파트너 2화 여자"
           ],
-          "expansionSeed": "유영우"
+          "expansionSeed": "굿파트너 2"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "제주항공 참사 합동천도재",
-          "title": "제주항공 참사 합동천도재",
-          "rawKeyword": "제주항공 참사 합동천도재",
+          "keyword": "기온별 옷차림",
+          "title": "기온",
+          "rawKeyword": "기온",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "제주항공권",
-            "제주항공 터미널",
-            "제주항공 사고",
-            "제주항공 체크인",
-            "제주항공 수화물",
-            "제주항공 고객센터",
-            "합동천도재 뜻",
-            "합동천도재꿈해몽"
+            "기온별 옷차림",
+            "현재기온",
+            "기온쿼츠",
+            "기온 옷차림",
+            "이상기온",
+            "오늘 기온",
+            "서울기온",
+            "기온별"
           ],
-          "expansionSeed": "제주항공"
+          "expansionSeed": "기온"
         }
       ]
     },
@@ -224,88 +224,11 @@
         {
           "id": "daum-1",
           "rank": 1,
-          "keyword": "혈관종이란",
-          "title": "혈관종이란",
-          "rawKeyword": "혈관종이란",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 100,
-          "source": "daum",
-          "expansions": [
-            "혈관종이란뜻"
-          ],
-          "expansionSeed": "혈관종이란"
-        },
-        {
-          "id": "daum-2",
-          "rank": 2,
-          "keyword": "지예은 바타 결혼식",
-          "title": "지예은 바타 결혼식",
-          "rawKeyword": "지예은 바타 결혼식",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "daum",
-          "expansions": [
-            "지예은 결혼식",
-            "지예은 바타",
-            "바타 지예은",
-            "지예은",
-            "지예은 나무위키",
-            "지예은 훠궈",
-            "결혼식 하객룩",
-            "결혼식 축의금"
-          ],
-          "expansionSeed": "지예"
-        },
-        {
-          "id": "daum-3",
-          "rank": 3,
-          "keyword": "류현진 부부싸움 일화",
-          "title": "류현진 부부싸움 일화",
-          "rawKeyword": "류현진 부부싸움 일화",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "daum",
-          "expansions": [
-            "류현진 와이프",
-            "류현진 나무위키",
-            "류현진 이정후",
-            "류현진 연봉",
-            "류현진 계약",
-            "류현진 fa",
-            "류현진 고등학교",
-            "류현진 동산고"
-          ],
-          "expansionSeed": "류현진"
-        },
-        {
-          "id": "daum-4",
-          "rank": 4,
-          "keyword": "대학생 시국선언",
-          "title": "대학생 시국선언",
-          "rawKeyword": "대학생 시국선언",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "daum",
-          "expansions": [
-            "대학생 시국선언",
-            "애플 대학생 할인",
-            "대학생 국민연금",
-            "대학생 가방",
-            "대학생 대출",
-            "대학생 용돈",
-            "대학생 장학금",
-            "대학생 노트북"
-          ],
-          "expansionSeed": "대학생"
-        },
-        {
-          "id": "daum-5",
-          "rank": 5,
           "keyword": "1254회 로또 당첨 번호",
           "title": "1254회 로또 당첨 번호",
           "rawKeyword": "1254회 로또 당첨 번호",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 96,
+          "priority": 100,
           "source": "daum",
           "expansions": [
             "1254회 로또당첨번호",
@@ -314,76 +237,55 @@
           "expansionSeed": "1254회 로또 당첨 번호"
         },
         {
-          "id": "daum-6",
-          "rank": 6,
-          "keyword": "유영우 존박 눈물",
-          "title": "유영우 존박 눈물",
-          "rawKeyword": "유영우 존박 눈물",
+          "id": "daum-2",
+          "rank": 2,
+          "keyword": "류현진 비서진 배지현",
+          "title": "류현진 비서진 배지현",
+          "rawKeyword": "류현진 비서진 배지현",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 95,
+          "priority": 99,
           "source": "daum",
           "expansions": [
-            "유영우 나무위키",
-            "유영우 개그맨",
-            "유영우 노래",
-            "유영우 원이",
-            "유영우 갤러리",
-            "유영우초밥",
-            "존박 와이프",
-            "존박 맥도날드"
+            "류현진 배지현",
+            "류현진 와이프",
+            "류현진 나무위키",
+            "류현진 이정후",
+            "류현진 연봉",
+            "류현진 계약",
+            "류현진 fa",
+            "류현진 고등학교"
           ],
-          "expansionSeed": "유영우"
+          "expansionSeed": "류현진"
         },
         {
-          "id": "daum-7",
-          "rank": 7,
-          "keyword": "세르비아 폭발물 공장 폭발",
-          "title": "세르비아 폭발물 공장 폭발",
-          "rawKeyword": "세르비아 폭발물 공장 폭발",
+          "id": "daum-3",
+          "rank": 3,
+          "keyword": "대학가 시국선언 확산",
+          "title": "대학가 시국선언 확산",
+          "rawKeyword": "대학가 시국선언 확산",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 94,
+          "priority": 98,
           "source": "daum",
           "expansions": [
-            "폭발물처리반",
-            "폭발물 자격증",
-            "폭발물처리사",
-            "폭발물처리기능사",
-            "폭발물 처리반 EOD",
-            "폭발물탐지견",
-            "폭발물 신고",
-            "폭발물사용죄"
+            "대학가 시국선언",
+            "자동확산소화기",
+            "확산 뜻",
+            "확산소화기",
+            "촉진확산",
+            "확산제",
+            "확산판",
+            "주방확산소화기"
           ],
-          "expansionSeed": "세르비아"
+          "expansionSeed": "대학"
         },
         {
-          "id": "daum-8",
-          "rank": 8,
-          "keyword": "풀무원",
-          "title": "풀무원",
-          "rawKeyword": "풀무원",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 93,
-          "source": "daum",
-          "expansions": [
-            "풀무원 녹즙",
-            "풀무원 낫또",
-            "풀무원 떡볶이",
-            "풀무원 디자인밀",
-            "풀무원 생수",
-            "풀무원 스팀쿡",
-            "풀무원 그릭요거트",
-            "풀무원샵"
-          ],
-          "expansionSeed": "풀무원"
-        },
-        {
-          "id": "daum-9",
-          "rank": 9,
+          "id": "daum-4",
+          "rank": 4,
           "keyword": "홍준표 파멸 주장",
           "title": "홍준표 파멸 주장",
           "rawKeyword": "홍준표 파멸 주장",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 92,
+          "priority": 97,
           "source": "daum",
           "expansions": [
             "홍준표 구자욱",
@@ -398,25 +300,123 @@
           "expansionSeed": "홍준표"
         },
         {
+          "id": "daum-5",
+          "rank": 5,
+          "keyword": "유민상 독박투어 7회",
+          "title": "유민상 독박투어 7회",
+          "rawKeyword": "유민상 독박투어 7회",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "daum",
+          "expansions": [
+            "유민상 나무위키",
+            "유민상의 배고픈 라디오",
+            "개그맨 유민상",
+            "유민상 길어",
+            "유민상 라디오",
+            "신봉선 유민상",
+            "문무 7회",
+            "크래시2 7회"
+          ],
+          "expansionSeed": "유민상"
+        },
+        {
+          "id": "daum-6",
+          "rank": 6,
+          "keyword": "이승철 그대가 나에게",
+          "title": "이승철 그대가 나에게",
+          "rawKeyword": "이승철 그대가 나에게",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "daum",
+          "expansions": [
+            "이승철 콘서트",
+            "이승철 노래",
+            "이승철 나무위키",
+            "이승철 콘서트 서울",
+            "이승철 사위",
+            "이승철 와이프",
+            "이승철 인연",
+            "이승철 자녀"
+          ],
+          "expansionSeed": "이승철"
+        },
+        {
+          "id": "daum-7",
+          "rank": 7,
+          "keyword": "혈관종이란",
+          "title": "혈관종이란",
+          "rawKeyword": "혈관종이란",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "daum",
+          "expansions": [
+            "혈관종이란뜻"
+          ],
+          "expansionSeed": "혈관종이란"
+        },
+        {
+          "id": "daum-8",
+          "rank": 8,
+          "keyword": "이영지 다이어트 삭제",
+          "title": "이영지 다이어트 삭제",
+          "rawKeyword": "이영지 다이어트 삭제",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 93,
+          "source": "daum",
+          "expansions": [
+            "이영지 나무위키",
+            "이영지 눈밑지",
+            "이영지 싸이퍼 가사",
+            "이영지소스",
+            "도경수 이영지",
+            "이영지 곱창",
+            "삭제 이승기",
+            "삭제 가사"
+          ],
+          "expansionSeed": "이영지"
+        },
+        {
+          "id": "daum-9",
+          "rank": 9,
+          "keyword": "이승기 아는 형님",
+          "title": "이승기 아는 형님",
+          "rawKeyword": "이승기 아는 형님",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 92,
+          "source": "daum",
+          "expansions": [
+            "아는형님",
+            "아는형님 민경훈",
+            "아는형님 김희철",
+            "김희철 아는형님",
+            "아는형님 하차",
+            "이승기 이다인",
+            "이승기 와이프",
+            "이승기 나무위키"
+          ],
+          "expansionSeed": "이승기"
+        },
+        {
           "id": "daum-10",
           "rank": 10,
-          "keyword": "천천히 강렬하게",
-          "title": "천천히 강렬하게",
-          "rawKeyword": "천천히 강렬하게",
+          "keyword": "천천히강렬하게",
+          "title": "천천히강렬하게",
+          "rawKeyword": "천천히강렬하게",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "daum",
           "expansions": [
+            "천천히 강렬하게",
             "천천히 강렬하게 등장인물",
             "천천히 강렬하게 수위",
-            "천천히 강렬하게 나무위키",
             "천천히 강렬하게 몇부작",
+            "천천히 강렬하게 나무위키",
             "천천히 강렬하게 작가",
             "천천히 강렬하게 아역",
-            "천천히 강렬하게 아역배우",
-            "천천히 강렬하게 감독"
+            "천천히 강렬하게 아역배우"
           ],
-          "expansionSeed": "천천히 강렬하게"
+          "expansionSeed": "천천히강렬하게"
         }
       ]
     },
@@ -427,44 +427,44 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "천천히 강렬하게",
-          "title": "천천히 강렬하게",
-          "rawKeyword": "천천히 강렬하게",
+          "keyword": "사랑이 온다",
+          "title": "사랑이 온다",
+          "rawKeyword": "사랑이 온다",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "천천히 강렬하게 등장인물",
-            "천천히 강렬하게 수위",
-            "천천히 강렬하게 나무위키",
-            "천천히 강렬하게 몇부작",
-            "천천히 강렬하게 작가",
-            "천천히 강렬하게 아역",
-            "천천히 강렬하게 아역배우",
-            "천천히 강렬하게 감독"
+            "사랑이 온다 몇부작",
+            "사랑이 온다 ost",
+            "사랑이 온다 재방송",
+            "사랑이 온다 등장인물",
+            "사랑이 온다 시청률",
+            "사랑이 온다 ott",
+            "사랑이 온다 후속",
+            "드라마 사랑이 온다"
           ],
-          "expansionSeed": "천천히 강렬하게"
+          "expansionSeed": "사랑이 온다"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "보롬왓은 이미 크리스마스",
-          "title": "보롬왓은 이미 크리스마스",
-          "rawKeyword": "보롬왓은 이미 크리스마스",
+          "keyword": "서울라이트 광화문 미디어파사드",
+          "title": "서울라이트 광화문 미디어파사드",
+          "rawKeyword": "서울라이트 광화문 미디어파사드",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "보롬왓 크리스마스",
-            "부산 크리스마스 빌리지",
-            "샐리시의 12가지 크리스마스 게임",
-            "크리스마스 트리",
-            "크리스마스 선물",
-            "크리스마스 장식",
-            "크리스마스 공연",
-            "크리스마스 빌리지"
+            "서울라이트 광화문",
+            "광화문 서울라이트",
+            "서울라이트 광화문 2026",
+            "fc서울라이트",
+            "서울라이트 ddp",
+            "서울라이트 커플",
+            "서울라이트 제제",
+            "ddp 서울라이트"
           ],
-          "expansionSeed": "보롬왓"
+          "expansionSeed": "서울라이트"
         },
         {
           "id": "nate-3",
@@ -490,44 +490,44 @@
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "굿파트너 2",
-          "title": "굿파트너 2",
-          "rawKeyword": "굿파트너 2",
+          "keyword": "로또 1등 20명",
+          "title": "로또 1등 20명",
+          "rawKeyword": "로또 1등 20명",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "굿파트너 2화 등장인물",
-            "굿파트너 2화",
-            "굿파트너 2 시간",
-            "굿파트너 2화 줄거리",
-            "굿파트너 2화 배우",
-            "굿파트너 2회 등장인물",
-            "굿파트너 2 한변",
-            "굿파트너 2화 여자"
+            "로또 1등",
+            "로또1등",
+            "로또 1등 당첨금",
+            "로또1등도출근",
+            "로또판매점",
+            "생방송 행복드림 로또 6/45",
+            "로또당첨지역",
+            "로또 모바일구매"
           ],
-          "expansionSeed": "굿파트너 2"
+          "expansionSeed": "로또"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "놀면 뭐하니",
-          "title": "놀면 뭐하니",
-          "rawKeyword": "놀면 뭐하니",
+          "keyword": "그것이 알고 싶다",
+          "title": "그것이 알고 싶다",
+          "rawKeyword": "그것이 알고 싶다",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "놀면 뭐하니?",
-            "놀면 뭐하니 서울가요제",
-            "놀면 뭐하니? 재방송",
-            "놀면 뭐하니 ott",
-            "놀면 뭐하니? 가요제",
-            "놀면 뭐하니? 편성표",
-            "놀면 뭐하니? ott",
-            "놀면 뭐하니 355회"
+            "그것이 알고 싶다 ott",
+            "그것이 알고 싶다 1514회",
+            "그것이 알고 싶다 편성표",
+            "그것이 알고 싶다 1513회",
+            "그것이 알고 싶다 1509회",
+            "그것이 알고 싶다 예고편",
+            "창녕 그것이 알고 싶다",
+            "그것이 알고 싶다 제보 방법"
           ],
-          "expansionSeed": "놀면 뭐하니"
+          "expansionSeed": "그것이 알고 싶다"
         }
       ]
     },
@@ -2042,11 +2042,243 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "변진섭, 원조 발라드 황제의 위엄..대한민국 최초의 밀리언셀러",
+          "title": "변진섭, 원조 발라드 황제의 위엄..대한민국 최초의 밀리언셀러",
+          "rawKeyword": "변진섭, 원조 발라드 황제의 위엄..대한민국 최초의 밀리언셀러",
+          "description": "스타뉴스 최신 기사 · 변진섭, 원조 발라드 황제의 위엄..대한민국 최초의 밀리언셀러",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/12/2026121222013156956",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "밀리언셀러 도서",
+            "밀리언셀러 클럽",
+            "밀리언셀러 가수",
+            "밀리언셀러 영화 뜻",
+            "원조 뜻",
+            "원조반동굴구이",
+            "변진섭 콘서트",
+            "변진섭 히트곡"
+          ],
+          "expansionSeed": "변진섭",
+          "ago": "2분 전",
+          "agoMinutes": 2,
+          "publishedLabel": "2026-12-12T13:05:47.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121222013156956_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "변진섭, 원조 발라드 황제의 위엄..대한민국 최초의 밀리언셀러 최신 이슈와 핵심 내용 정리",
+              "home": "변진섭, 원조 발라드 황제의 위엄..대한민국 최초의 밀리언셀러, 변진섭, 원조 발라드 황제의 위엄..대한민국 최초의 밀리언셀러 관련 확인할 점",
+              "topic": "변진섭, 원조 발라드 황제의 위엄..대한민국 최초의 밀리언셀러",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 변진섭, 원조 발라드 황제의 위엄..대한민국 최초의 밀리언셀러",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/12/2026121222013156956",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121222013156956_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "변진섭, 원조 발라드 황제의 위엄..대한민국 최초의 밀리언셀러"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-12T13:09:34.262Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
+          "keyword": "강호동, 이승기 편애 의혹 터졌다..\"승기는 뱉어라, 수근이는 삼켜라\"",
+          "title": "강호동, 이승기 편애 의혹 터졌다..\"승기는 뱉어라, 수근이는 삼켜라\"",
+          "rawKeyword": "강호동, 이승기 편애 의혹 터졌다..\"승기는 뱉어라, 수근이는 삼켜라\"",
+          "description": "스타뉴스 최신 기사 · 강호동, 이승기 편애 의혹 터졌다..\"승기는 뱉어라, 수근이는 삼켜라\"",
+          "priority": 99,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/12/2026121221074316481",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "이승기 이다인",
+            "이승기 와이프",
+            "이승기 나무위키",
+            "이승기 자녀",
+            "이승기 노래",
+            "이승기 기부",
+            "이승기 삭제",
+            "삭제 이승기"
+          ],
+          "expansionSeed": "강호동",
+          "ago": "35분 전",
+          "agoMinutes": 35,
+          "publishedLabel": "2026-12-12T12:33:07.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121221074316481_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "강호동, 이승기 편애 의혹 터졌다..\"승기는 뱉어라, 수근이는 삼켜라\" 최신 이슈와 핵심 내용 정리",
+              "home": "강호동, 이승기 편애 의혹 터졌다..\"승기는 뱉어라, 수근이는 삼켜라\", 강호동, 이승기 편애 의혹 터졌다..\"승기는 뱉어라, 수근이는 삼켜라\" 관련 확인할 점",
+              "topic": "강호동, 이승기 편애 의혹 터졌다..\"승기는 뱉어라, 수근이는 삼켜라\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 강호동, 이승기 편애 의혹 터졌다..\"승기는 뱉어라, 수근이는 삼켜라\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/12/2026121221074316481",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121221074316481_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "강호동, 이승기 편애 의혹 터졌다..\"승기는 뱉어라, 수근이는 삼켜라\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-12T13:09:34.262Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
+          "keyword": "지예은♥바타, 눈물의 웨딩마치..\"예쁘게 살것 같아\" 알콩달콩 하트 눈빛",
+          "title": "지예은♥바타, 눈물의 웨딩마치..\"예쁘게 살것 같아\" 알콩달콩 하트 눈빛",
+          "rawKeyword": "지예은♥바타, 눈물의 웨딩마치..\"예쁘게 살것 같아\" 알콩달콩 하트 눈빛",
+          "description": "스타뉴스 최신 기사 · 지예은♥바타, 눈물의 웨딩마치..\"예쁘게 살것 같아\" 알콩달콩 하트 눈빛",
+          "priority": 98,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/12/2026121221295189084",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "눈빛보내기 게임",
+            "눈빛맞춤",
+            "눈빛보내기",
+            "눈빛번짐",
+            "우수에 찬 눈빛",
+            "눈빛나",
+            "눈빛담다",
+            "눈빛안경"
+          ],
+          "expansionSeed": "눈빛",
+          "ago": "36분 전",
+          "agoMinutes": 36,
+          "publishedLabel": "2026-12-12T12:32:05.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121221295189084_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "지예은♥바타, 눈물의 웨딩마치..\"예쁘게 살것 같아\" 알콩달콩 하트 눈빛 최신 이슈와 핵심 내용 정리",
+              "home": "지예은♥바타, 눈물의 웨딩마치..\"예쁘게 살것 같아\" 알콩달콩 하트 눈빛, 지예은♥바타, 눈물의 웨딩마치..\"예쁘게 살것 같아\" 알콩달콩 하트 눈빛 관련 확인할 점",
+              "topic": "지예은♥바타, 눈물의 웨딩마치..\"예쁘게 살것 같아\" 알콩달콩 하트 눈빛",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 지예은♥바타, 눈물의 웨딩마치..\"예쁘게 살것 같아\" 알콩달콩 하트 눈빛",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/12/2026121221295189084",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121221295189084_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "지예은♥바타, 눈물의 웨딩마치..\"예쁘게 살것 같아\" 알콩달콩 하트 눈빛"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-12T13:09:34.262Z"
+          }
+        },
+        {
+          "id": "issue-4",
+          "rank": 4,
+          "keyword": "'정숙 파혼' 20기 영호 '나솔사계' 컴백..\"첫째날 뽀뽀\" 화끈하네",
+          "title": "'정숙 파혼' 20기 영호 '나솔사계' 컴백..\"첫째날 뽀뽀\" 화끈하네",
+          "rawKeyword": "'정숙 파혼' 20기 영호 '나솔사계' 컴백..\"첫째날 뽀뽀\" 화끈하네",
+          "description": "스타뉴스 최신 기사 · '정숙 파혼' 20기 영호 '나솔사계' 컴백..\"첫째날 뽀뽀\" 화끈하네",
+          "priority": 97,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/12/2026121221112513629",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "34기 정숙 직업",
+            "34기 정숙",
+            "정수기",
+            "코웨이 정수기",
+            "얼음정수기",
+            "직수정수기",
+            "정수기필터",
+            "쿠쿠정수기"
+          ],
+          "expansionSeed": "정숙",
+          "ago": "46분 전",
+          "agoMinutes": 46,
+          "publishedLabel": "2026-12-12T12:22:16.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121221112513629_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'정숙 파혼' 20기 영호 '나솔사계' 컴백..\"첫째날 뽀뽀\" 화끈하네 최신 이슈와 핵심 내용 정리",
+              "home": "'정숙 파혼' 20기 영호 '나솔사계' 컴백..\"첫째날 뽀뽀\" 화끈하네, '정숙 파혼' 20기 영호 '나솔사계' 컴백..\"첫째날 뽀뽀\" 화끈하네 관련 확인할 점",
+              "topic": "'정숙 파혼' 20기 영호 '나솔사계' 컴백..\"첫째날 뽀뽀\" 화끈하네",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '정숙 파혼' 20기 영호 '나솔사계' 컴백..\"첫째날 뽀뽀\" 화끈하네",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/12/2026121221112513629",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121221112513629_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'정숙 파혼' 20기 영호 '나솔사계' 컴백..\"첫째날 뽀뽀\" 화끈하네"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-12T13:09:34.262Z"
+          }
+        },
+        {
+          "id": "issue-5",
+          "rank": 5,
           "keyword": "주우재, 최예나에 90년대 춤 전수까지..투투 완벽 재현",
           "title": "주우재, 최예나에 90년대 춤 전수까지..투투 완벽 재현",
           "rawKeyword": "주우재, 최예나에 90년대 춤 전수까지..투투 완벽 재현",
           "description": "스타뉴스 최신 기사 · 주우재, 최예나에 90년대 춤 전수까지..투투 완벽 재현",
-          "priority": 100,
+          "priority": 96,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/12/2026121219272139225",
           "sourceLabel": "스타뉴스",
@@ -2061,8 +2293,8 @@
             "엔시티 재현"
           ],
           "expansionSeed": "주우재",
-          "ago": "57분 전",
-          "agoMinutes": 57,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-12T11:11:02.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121219272139225_1.jpg",
           "insight": {
@@ -2094,17 +2326,17 @@
               "주우재, 최예나에 90년대 춤 전수까지..투투 완벽 재현"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-12T12:09:30.546Z"
+            "collectedAt": "2026-12-12T13:09:34.262Z"
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-6",
+          "rank": 6,
           "keyword": "'105억 전세사기' 이승기 \"재산? 나도 시련 있고 근심 있다\" 의미심장",
           "title": "'105억 전세사기' 이승기 \"재산? 나도 시련 있고 근심 있다\" 의미심장",
           "rawKeyword": "'105억 전세사기' 이승기 \"재산? 나도 시련 있고 근심 있다\" 의미심장",
           "description": "스타뉴스 최신 기사 · '105억 전세사기' 이승기 \"재산? 나도 시련 있고 근심 있다\" 의미심장",
-          "priority": 99,
+          "priority": 95,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/12/2026121220024482892",
           "sourceLabel": "스타뉴스",
@@ -2119,8 +2351,8 @@
             "삭제 이승기"
           ],
           "expansionSeed": "이승기",
-          "ago": "58분 전",
-          "agoMinutes": 58,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-12T11:09:37.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121220024482892_4.jpg",
           "insight": {
@@ -2152,17 +2384,17 @@
               "'105억 전세사기' 이승기 \"재산? 나도 시련 있고 근심 있다\" 의미심장"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-12T12:09:30.546Z"
+            "collectedAt": "2026-12-12T13:09:34.262Z"
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-7",
+          "rank": 7,
           "keyword": "이소라, 객석 숨죽이게 만든 명불허전 가창력..\"심장 같아\"",
           "title": "이소라, 객석 숨죽이게 만든 명불허전 가창력..\"심장 같아\"",
           "rawKeyword": "이소라, 객석 숨죽이게 만든 명불허전 가창력..\"심장 같아\"",
           "description": "스타뉴스 최신 기사 · 이소라, 객석 숨죽이게 만든 명불허전 가창력..\"심장 같아\"",
-          "priority": 98,
+          "priority": 94,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/12/2026121218482883971",
           "sourceLabel": "스타뉴스",
@@ -2177,8 +2409,8 @@
             "객석의자"
           ],
           "expansionSeed": "이소라",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-12T10:26:44.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121218482883971_1.jpg",
           "insight": {
@@ -2210,17 +2442,17 @@
               "이소라, 객석 숨죽이게 만든 명불허전 가창력..\"심장 같아\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-12T11:09:34.499Z"
+            "collectedAt": "2026-12-12T13:09:34.262Z"
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
+          "id": "issue-8",
+          "rank": 8,
           "keyword": "'현숙 현커 NO' 34기 영호, 입 열었다 \"따뜻한 응원 감사해요\"",
           "title": "'현숙 현커 NO' 34기 영호, 입 열었다 \"따뜻한 응원 감사해요\"",
           "rawKeyword": "'현숙 현커 NO' 34기 영호, 입 열었다 \"따뜻한 응원 감사해요\"",
           "description": "스타뉴스 최신 기사 · '현숙 현커 NO' 34기 영호, 입 열었다 \"따뜻한 응원 감사해요\"",
-          "priority": 97,
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/12/2026121219072522685",
           "sourceLabel": "스타뉴스",
@@ -2235,8 +2467,8 @@
             "현커 뜻"
           ],
           "expansionSeed": "현숙",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-12T10:16:28.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121219072522685_1.jpg",
           "insight": {
@@ -2268,17 +2500,17 @@
               "'현숙 현커 NO' 34기 영호, 입 열었다 \"따뜻한 응원 감사해요\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-12T11:09:34.499Z"
+            "collectedAt": "2026-12-12T13:09:34.262Z"
           }
         },
         {
-          "id": "issue-5",
-          "rank": 5,
+          "id": "issue-9",
+          "rank": 9,
           "keyword": "엔하이픈 '이번일정도 파이팅!'",
           "title": "엔하이픈 '이번일정도 파이팅!'",
           "rawKeyword": "엔하이픈 '이번일정도 파이팅!'",
           "description": "스타뉴스 최신 기사 · 엔하이픈 '이번일정도 파이팅!'",
-          "priority": 96,
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/music/2026/12/12/2026121219021325892",
           "sourceLabel": "스타뉴스",
@@ -2293,8 +2525,8 @@
             "엔하이픈 제이크"
           ],
           "expansionSeed": "엔하이픈",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "3시간 전",
+          "agoMinutes": 180,
           "publishedLabel": "2026-12-12T10:03:09.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121219021325892_1.jpg",
           "insight": {
@@ -2326,17 +2558,17 @@
               "엔하이픈 '이번일정도 파이팅!'"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-12T11:09:34.499Z"
+            "collectedAt": "2026-12-12T13:09:34.262Z"
           }
         },
         {
-          "id": "issue-6",
-          "rank": 6,
+          "id": "issue-10",
+          "rank": 10,
           "keyword": "김희선, '놀뭐' 서울가요제 MC 출격에 긴장..\"생방송 때보다 더 떨려\"",
           "title": "김희선, '놀뭐' 서울가요제 MC 출격에 긴장..\"생방송 때보다 더 떨려\"",
           "rawKeyword": "김희선, '놀뭐' 서울가요제 MC 출격에 긴장..\"생방송 때보다 더 떨려\"",
           "description": "스타뉴스 최신 기사 · 김희선, '놀뭐' 서울가요제 MC 출격에 긴장..\"생방송 때보다 더 떨려\"",
-          "priority": 95,
+          "priority": 91,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/12/2026121218122460446",
           "sourceLabel": "스타뉴스",
@@ -2351,8 +2583,8 @@
             "김희선몸국"
           ],
           "expansionSeed": "김희선",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "3시간 전",
+          "agoMinutes": 180,
           "publishedLabel": "2026-12-12T09:48:44.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121218122460446_1.jpg",
           "insight": {
@@ -2384,243 +2616,11 @@
               "김희선, '놀뭐' 서울가요제 MC 출격에 긴장..\"생방송 때보다 더 떨려\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-12T11:09:34.499Z"
-          }
-        },
-        {
-          "id": "issue-7",
-          "rank": 7,
-          "keyword": "\"너무 예쁘다\" 지예은♥바타 결혼식 미소..김종국 '사랑스러워' 축가",
-          "title": "\"너무 예쁘다\" 지예은♥바타 결혼식 미소..김종국 '사랑스러워' 축가",
-          "rawKeyword": "\"너무 예쁘다\" 지예은♥바타 결혼식 미소..김종국 '사랑스러워' 축가",
-          "description": "스타뉴스 최신 기사 · \"너무 예쁘다\" 지예은♥바타 결혼식 미소..김종국 '사랑스러워' 축가",
-          "priority": 94,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/12/2026121218324836301",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "결혼식 하객룩",
-            "결혼식 축의금",
-            "결혼식 복장",
-            "결혼식 답례품",
-            "결혼식 비용",
-            "결혼식 시간",
-            "결혼식 화환",
-            "지예은 결혼식"
-          ],
-          "expansionSeed": "너무",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
-          "publishedLabel": "2026-12-12T09:42:13.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121218324836301_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "\"너무 예쁘다\" 지예은♥바타 결혼식 미소..김종국 '사랑스러워' 축가 최신 이슈와 핵심 내용 정리",
-              "home": "\"너무 예쁘다\" 지예은♥바타 결혼식 미소..김종국 '사랑스러워' 축가, \"너무 예쁘다\" 지예은♥바타 결혼식 미소..김종국 '사랑스러워' 축가 관련 확인할 점",
-              "topic": "\"너무 예쁘다\" 지예은♥바타 결혼식 미소..김종국 '사랑스러워' 축가",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · \"너무 예쁘다\" 지예은♥바타 결혼식 미소..김종국 '사랑스러워' 축가",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/12/2026121218324836301",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121218324836301_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "\"너무 예쁘다\" 지예은♥바타 결혼식 미소..김종국 '사랑스러워' 축가"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-12T11:09:34.499Z"
-          }
-        },
-        {
-          "id": "issue-8",
-          "rank": 8,
-          "keyword": "'영자 결별' 28기 영철, 깜짝 근황 \"잘 못지내요..엄청 보고 싶다\"",
-          "title": "'영자 결별' 28기 영철, 깜짝 근황 \"잘 못지내요..엄청 보고 싶다\"",
-          "rawKeyword": "'영자 결별' 28기 영철, 깜짝 근황 \"잘 못지내요..엄청 보고 싶다\"",
-          "description": "스타뉴스 최신 기사 · '영자 결별' 28기 영철, 깜짝 근황 \"잘 못지내요..엄청 보고 싶다\"",
-          "priority": 93,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/12/2026121218251510807",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "28기 영숙",
-            "28기 옥순",
-            "28기 정숙",
-            "28기 영수",
-            "28기 영숙 직업",
-            "28기 영자",
-            "28기 순자",
-            "28기 광수"
-          ],
-          "expansionSeed": "결별",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
-          "publishedLabel": "2026-12-12T09:32:04.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121218251510807_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'영자 결별' 28기 영철, 깜짝 근황 \"잘 못지내요..엄청 보고 싶다\" 최신 이슈와 핵심 내용 정리",
-              "home": "'영자 결별' 28기 영철, 깜짝 근황 \"잘 못지내요..엄청 보고 싶다\", '영자 결별' 28기 영철, 깜짝 근황 \"잘 못지내요..엄청 보고 싶다\" 관련 확인할 점",
-              "topic": "'영자 결별' 28기 영철, 깜짝 근황 \"잘 못지내요..엄청 보고 싶다\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '영자 결별' 28기 영철, 깜짝 근황 \"잘 못지내요..엄청 보고 싶다\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/12/2026121218251510807",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121218251510807_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'영자 결별' 28기 영철, 깜짝 근황 \"잘 못지내요..엄청 보고 싶다\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-12T11:09:34.499Z"
-          }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "햄지 결혼식 현장 포착..사회 김태균·축가 천록담 \"둘이 잘 어울려\"",
-          "title": "햄지 결혼식 현장 포착..사회 김태균·축가 천록담 \"둘이 잘 어울려\"",
-          "rawKeyword": "햄지 결혼식 현장 포착..사회 김태균·축가 천록담 \"둘이 잘 어울려\"",
-          "description": "스타뉴스 최신 기사 · 햄지 결혼식 현장 포착..사회 김태균·축가 천록담 \"둘이 잘 어울려\"",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/12/2026121218120756211",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "햄지 결혼식",
-            "유튜버 햄지",
-            "햄지 나무위키",
-            "햄지 식당",
-            "유투버 햄지",
-            "햄지르",
-            "집나간햄지",
-            "햄지 집"
-          ],
-          "expansionSeed": "햄지",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
-          "publishedLabel": "2026-12-12T09:16:44.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121218120756211_4.jpg",
-          "insight": {
-            "titles": {
-              "seo": "햄지 결혼식 현장 포착..사회 김태균·축가 천록담 \"둘이 잘 어울려\" 최신 이슈와 핵심 내용 정리",
-              "home": "햄지 결혼식 현장 포착..사회 김태균·축가 천록담 \"둘이 잘 어울려\", 햄지 결혼식 현장 포착..사회 김태균·축가 천록담 \"둘이 잘 어울려\" 관련 확인할 점",
-              "topic": "햄지 결혼식 현장 포착..사회 김태균·축가 천록담 \"둘이 잘 어울려\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 햄지 결혼식 현장 포착..사회 김태균·축가 천록담 \"둘이 잘 어울려\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/12/2026121218120756211",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121218120756211_4.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "햄지 결혼식 현장 포착..사회 김태균·축가 천록담 \"둘이 잘 어울려\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-12T11:09:34.499Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "\"우리집 신생아 2명\" 무슨 일? 42세 이다해, 행복 가득 엄마 미소",
-          "title": "\"우리집 신생아 2명\" 무슨 일? 42세 이다해, 행복 가득 엄마 미소",
-          "rawKeyword": "\"우리집 신생아 2명\" 무슨 일? 42세 이다해, 행복 가득 엄마 미소",
-          "description": "스타뉴스 최신 기사 · \"우리집 신생아 2명\" 무슨 일? 42세 이다해, 행복 가득 엄마 미소",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/12/2026121217114532815",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "신생아 특례대출",
-            "신생아 옷",
-            "신생아 선물",
-            "신생아 우주복",
-            "신생아 딤플",
-            "신생아 수유텀",
-            "신생아 침대",
-            "신생아 황달"
-          ],
-          "expansionSeed": "우리집",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
-          "publishedLabel": "2026-12-12T08:15:09.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121217114532815_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "\"우리집 신생아 2명\" 무슨 일? 42세 이다해, 행복 가득 엄마 미소 최신 이슈와 핵심 내용 정리",
-              "home": "\"우리집 신생아 2명\" 무슨 일? 42세 이다해, 행복 가득 엄마 미소, \"우리집 신생아 2명\" 무슨 일? 42세 이다해, 행복 가득 엄마 미소 관련 확인할 점",
-              "topic": "\"우리집 신생아 2명\" 무슨 일? 42세 이다해, 행복 가득 엄마 미소",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · \"우리집 신생아 2명\" 무슨 일? 42세 이다해, 행복 가득 엄마 미소",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/12/2026121217114532815",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121217114532815_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "\"우리집 신생아 2명\" 무슨 일? 42세 이다해, 행복 가득 엄마 미소"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-12T11:09:34.499Z"
+            "collectedAt": "2026-12-12T13:09:34.262Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-12T12:11:25.605Z"
+  "updatedAt": "2026-12-12T13:11:48.478Z"
 }
