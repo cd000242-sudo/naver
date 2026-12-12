@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T11:26:46.969Z",
+ "builtAt": "2026-12-12T11:36:50.432Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,18 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "조희대 탄핵 촉구",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 31,
-   "recent20": 5,
-   "press": 23,
-   "firstArticleAt": "2026-12-12T09:59:00.000Z",
+   "articles90": 24,
+   "recent20": 2,
+   "press": 19,
+   "firstArticleAt": "2026-12-12T10:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,15 +44,47 @@
    ]
   },
   {
+   "keyword": "세르비아 폭발물 공장 폭발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 5,
+   "press": 11,
+   "firstArticleAt": "2026-12-12T10:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "세르비아 폭약 공장 연쇄 폭발…소방관 사망·700명 부상, 마을 대피령",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-12T11:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454436?sid=104"
+    },
+    {
+     "title": "세르비아 바리치 폭발물 공장 수차례 폭발···700여명 사상",
+     "press": "globale.co.kr",
+     "publishedAt": "2026-12-12T11:32:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42217"
+    },
+    {
+     "title": "세르비아 폭발물 공장 대규모 폭발…700여명 사상(종합)",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-12T11:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855516?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "메이플 자유전직",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 15,
+   "articles90": 11,
    "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-12T10:00:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-12T10:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,34 +109,34 @@
    ]
   },
   {
-   "keyword": "세르비아 폭발물 공장 폭발",
+   "keyword": "풀무원 개인정보 유출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 4,
-   "press": 7,
-   "firstArticleAt": "2026-12-12T10:08:00.000Z",
+   "articles90": 10,
+   "recent20": 5,
+   "press": 10,
+   "firstArticleAt": "2026-12-12T10:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'펑'하더니 지진까지…세르비아 폭발물 공장 대폭발",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-12T11:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410082?sid=104"
+     "title": "식품社 온라인몰도 개인정보 유출…풀무원, 57만여명 '피해'",
+     "press": "econovill.com",
+     "publishedAt": "2026-12-12T11:32:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=760585"
     },
     {
-     "title": "세르비아 폭발물 공장서 폭발 사고‥3백 명 부상",
+     "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호 5800여건 포함",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-12T11:26:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69425"
+    },
+    {
+     "title": "우회전 덤프트럭 치여 80대 노인 사망, 풀무원 57만 고객 정보 유출",
      "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-12T11:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541732?sid=104"
-    },
-    {
-     "title": "세르비아 폭발물 제조 공장서 연쇄 폭발…700여명 사상",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-12T11:12:00.000Z",
-     "link": "https://www.ajunews.com/view/20261212200752987"
+     "publishedAt": "2026-12-12T11:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541735?sid=102"
     }
    ]
   },
@@ -112,10 +145,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-12T10:00:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-12T10:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -132,10 +165,10 @@
      "link": "https://gamefocus.co.kr/detail.php?number=181244"
     },
     {
-     "title": "넥슨 차기 대표에 강대현 내정…메이플·던파 거쳐 내년 3월 선임 절차",
-     "press": "jemin.com",
+     "title": "\"창섭이형 나 배 터져\"…넥슨 메이플스토리, 겨울 쇼케이스서 '고봉밥'...",
+     "press": "joongangenews.com",
      "publishedAt": "2026-12-12T10:24:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851423"
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570697"
     }
    ]
   },
@@ -144,13 +177,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-12T11:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "태권도 줄이고 춤 늘린 나태주...\"동생 성리에 기대며 준비해\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T11:26:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789310"
+    },
     {
      "title": "나태주X성리, 시너지 통했다…'여의도 챔피언스' 2부 최종 우승('불후의...",
      "press": "celuvmedia.com",
@@ -162,12 +201,38 @@
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-12T11:04:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2660062"
+    }
+   ]
+  },
+  {
+   "keyword": "놀면 뭐하니",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T10:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "고 김지훈 13주기에 되살아난 투투…'놀면 뭐하니?' 최예나·주우재의 특...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-12T11:30:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851449"
     },
     {
-     "title": "새 얼굴 찾고 트로피까지…나태주·성리, 판정단 사로잡고 최종 우승 (불...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-12T11:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056167"
+     "title": "‘놀면 뭐하니?’ 95 서울가요제 개막, 이규형 오토바이 등장에 객석 부...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-12T11:14:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182708"
+    },
+    {
+     "title": "주우재, 최예나에 90년대 춤 전수까지..투투 완벽 재현 [놀면뭐하니][★...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-12T11:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003494988"
     }
    ]
   }
@@ -176,8 +241,14 @@
   "days": 7,
   "flagged": 1324,
   "matched": 593,
-  "avgLeadMin": 500,
+  "avgLeadMin": 503,
   "recent": [
+   {
+    "keyword": "한준호 실력 자부심 송구",
+    "hitKeyword": "왕즈이 승리 자부심",
+    "hitAt": "2026-12-12T20:30:00+09:00",
+    "leadMin": 2172
+   },
    {
     "keyword": "파타야 여성 시신 발견",
     "hitKeyword": "파타야 여성 시신 발견",
@@ -231,12 +302,6 @@
     "hitKeyword": "광주FC K리그1 잔류",
     "hitAt": "2026-12-12T19:00:00+09:00",
     "leadMin": 64
-   },
-   {
-    "keyword": "광주, K리그1 잔류 성공",
-    "hitKeyword": "광주FC K리그1 잔류",
-    "hitAt": "2026-12-12T19:00:00+09:00",
-    "leadMin": 54
    }
   ]
  }
