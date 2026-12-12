@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T11:16:43.714Z",
+ "builtAt": "2026-12-12T11:26:46.969Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 19,
+ "measured": 20,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 반대합니다.",
+   "keyword": "조희대 탄핵 촉구",
    "sources": [
     "nate"
    ],
-   "articles90": 41,
-   "recent20": 10,
-   "press": 31,
-   "firstArticleAt": "2026-12-12T09:48:00.000Z",
+   "articles90": 31,
+   "recent20": 5,
+   "press": 23,
+   "firstArticleAt": "2026-12-12T09:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "장동혁 \"민주당 의원이 찬성한 탄핵안, 동생인 헌재소장이 심판”",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-12T11:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123473?sid=100"
+    },
+    {
+     "title": "국힘, 울산서 장외집회… “조희대 탄핵, 독재 광란극”",
+     "press": "busan.com",
+     "publishedAt": "2026-12-12T11:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411500?sid=100"
+    },
     {
      "title": "[속보] 오세훈 서울시장, 13일 조희대 대법원장 탄핵 반대 1인 시위 나선...",
      "press": "pennmike.com",
      "publishedAt": "2026-12-12T11:16:00.000Z",
      "link": "https://www.pennmike.com/news/articleView.html?idxno=134212"
-    },
-    {
-     "title": "조희대 대법원장 탄핵에 대학가 찬반 목소리 잇따라",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-12T11:08:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=545631"
-    },
-    {
-     "title": "울산 찾은 국민의힘 \"탄핵은 독재\"‥민주 \"계엄이 독재\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-12T11:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541729?sid=100"
     }
    ]
   },
@@ -48,13 +48,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 17,
+   "articles90": 15,
    "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-12T09:48:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-12T10:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "넥슨 〈메이플스토리〉, 확장에 개선 가득했던 겨울 쇼케이스 '셀렉션'",
+     "press": "globale.co.kr",
+     "publishedAt": "2026-12-12T11:22:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42216"
+    },
     {
      "title": "넥슨 '메이플스토리' 겨울 쇼케이스 '셀렉션' 진행... 대규모 업데이트...",
      "press": "gamefocus.co.kr",
@@ -66,12 +72,6 @@
      "press": "worktoday.co.kr",
      "publishedAt": "2026-12-12T10:54:00.000Z",
      "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93682"
-    },
-    {
-     "title": "[현장] \"어디 안 간다\"…'메이플' 대격변보다 반가웠던 '신(神)창섭'의 ...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-12T10:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165735?sid=105"
     }
    ]
   },
@@ -80,13 +80,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 4,
-   "press": 6,
+   "press": 7,
    "firstArticleAt": "2026-12-12T10:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'펑'하더니 지진까지…세르비아 폭발물 공장 대폭발",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-12T11:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410082?sid=104"
+    },
     {
      "title": "세르비아 폭발물 공장서 폭발 사고‥3백 명 부상",
      "press": "imnews.imbc.com",
@@ -98,116 +104,78 @@
      "press": "ajunews.com",
      "publishedAt": "2026-12-12T11:12:00.000Z",
      "link": "https://www.ajunews.com/view/20261212200752987"
-    },
-    {
-     "title": "세르비아 폭발물 제조 공장서 대규모 폭발 사고, 700여 명 사상자 발생",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-12T11:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163776?sid=104"
     }
    ]
   },
   {
-   "keyword": "정관장 3연승 선두",
+   "keyword": "넥슨",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T09:50:00.000Z",
-   "exclusive": true,
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T10:00:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'3점 4방 19점' 한승희, 정관장 단독 선두 지켰다...소노 끈질긴 추격에...",
-     "press": "maniareport.com",
-     "publishedAt": "2026-12-12T10:25:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/425/0000216067"
+     "title": "넥슨 〈메이플스토리〉, 확장에 개선 가득했던 겨울 쇼케이스 '셀렉션'",
+     "press": "globale.co.kr",
+     "publishedAt": "2026-12-12T11:22:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42216"
     },
     {
-     "title": "정관장, 소노 꺾고 3연승…단독 선두 질주",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-12T10:06:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/055/0001410075"
+     "title": "넥슨 '메이플스토리' 겨울 쇼케이스 '셀렉션' 진행... 대규모 업데이트...",
+     "press": "gamefocus.co.kr",
+     "publishedAt": "2026-12-12T10:58:00.000Z",
+     "link": "https://gamefocus.co.kr/detail.php?number=181244"
     },
     {
-     "title": "1위 정관장과 2위 삼성의 엇갈린 희비, 3연승과 3연패, DB·LG 공동 4위, ...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-12T10:04:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/117/0004132801"
+     "title": "넥슨 차기 대표에 강대현 내정…메이플·던파 거쳐 내년 3월 선임 절차",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-12T10:24:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851423"
     }
    ]
   },
   {
-   "keyword": "제주항공 참사 합동천도재",
+   "keyword": "나태주 성리 불후의 명곡 무대",
    "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-12T10:08:00.000Z",
+   "firstArticleAt": "2026-12-12T11:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"가족은 찾았지만 진실은 못 찾아\"…제주항공 참사 합동천도재",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-12T10:15:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092673"
+     "title": "나태주X성리, 시너지 통했다…'여의도 챔피언스' 2부 최종 우승('불후의...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-12T11:04:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797073121532516010"
     },
     {
-     "title": "\"무안공항 참사 희생 영가여, 극락왕생하소서…진실규명에 조계종이 함...",
-     "press": "ibulgyo.com",
-     "publishedAt": "2026-12-12T10:10:00.000Z",
-     "link": "http://www.ibulgyo.com/news/articleView.html?idxno=445087"
+     "title": "'불후' 성리·나태주, 태권 파워 통했다⋯이창민 꺾고 최종 우승",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-12T11:04:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660062"
     },
     {
-     "title": "제주항공 참사 희생자 '합동천도재' 봉행…\"유해는 찾았지만 진실은 아...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-12T10:08:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245880"
-    }
-   ]
-  },
-  {
-   "keyword": "김단비 득점 2위",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-12T09:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘통산 득점 2위’ 김단비가 닮고 싶은 마지막…“저도 모든 걸 쏟아붓...",
-     "press": null,
-     "publishedAt": "2026-12-12T10:28:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/065/0000306085"
-    },
-    {
-     "title": "1위 정관장과 2위 삼성의 엇갈린 희비, 3연승과 3연패, DB·LG 공동 4위, ...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-12T10:04:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/117/0004132801"
-    },
-    {
-     "title": "김단비, 여자농구 '역대 최다 득점 2위' 등극…통산 8,153점",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T09:49:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/422/0000935666"
+     "title": "새 얼굴 찾고 트로피까지…나태주·성리, 판정단 사로잡고 최종 우승 (불...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-12T11:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000056167"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1325,
-  "matched": 595,
+  "flagged": 1324,
+  "matched": 593,
   "avgLeadMin": 500,
   "recent": [
    {
