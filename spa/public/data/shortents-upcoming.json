@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T12:07:01.891Z",
+ "builtAt": "2026-12-12T12:17:05.596Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
+  {
+   "keyword": "1254회 로또 당첨 번호",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 23,
+   "recent20": 13,
+   "press": 19,
+   "firstArticleAt": "2026-12-12T11:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "로또 1등 '14.6억'씩 20명…판매점 한 곳서만 수동 1등 5건",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T12:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341584?sid=102"
+    },
+    {
+     "title": "로또 1254회 당첨번호 조회···'73억 초대박 움켜쥐나'",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-12T12:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561090?sid=101"
+    },
+    {
+     "title": "1254회 로또 1등 20명…각 14.6억원씩·경기 10곳 최다 당첨 지역",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-12T12:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396030?sid=101"
+    }
+   ]
+  },
   {
    "keyword": "놀면 뭐하니",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-12T11:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "최예나, 놀면 뭐하니 촬영장 셀카",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-12T12:16:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299690"
+    },
     {
      "title": "'놀면 뭐하니?' 유영우, 무대서 울컥…\"돌아가신 아버지 생각나\"",
      "press": "sportsworldi.com",
@@ -33,44 +71,6 @@
      "press": "jemin.com",
      "publishedAt": "2026-12-12T11:30:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=851449"
-    },
-    {
-     "title": "‘놀면 뭐하니?’ 95 서울가요제 개막, 이규형 오토바이 등장에 객석 부...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-12T11:14:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182708"
-    }
-   ]
-  },
-  {
-   "keyword": "메이플 자유전직",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T10:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "넥슨 〈메이플스토리〉, 확장에 개선 가득했던 겨울 쇼케이스 '셀렉션'",
-     "press": "globale.co.kr",
-     "publishedAt": "2026-12-12T11:22:00.000Z",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42216"
-    },
-    {
-     "title": "넥슨 '메이플스토리' 겨울 쇼케이스 '셀렉션' 진행... 대규모 업데이트...",
-     "press": "gamefocus.co.kr",
-     "publishedAt": "2026-12-12T10:58:00.000Z",
-     "link": "https://gamefocus.co.kr/detail.php?number=181244"
-    },
-    {
-     "title": "'메이플스토리' 겨울 대변혁 예고…6년 만에 최고 레벨 350으로 확장",
-     "press": "worktoday.co.kr",
-     "publishedAt": "2026-12-12T10:54:00.000Z",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93682"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-12T11:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"한준호 '외교성과 홍보' 中합작사 모회사, 美서 보안우려 제기\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T12:16:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789315"
+    },
     {
      "title": "“한준호 ‘외교성과’ 中합작사 모회사, 보안우려”…한준호 측 “논리...",
      "press": "biz.heraldcorp.com",
@@ -97,12 +103,70 @@
      "press": "segye.com",
      "publishedAt": "2026-12-12T11:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004182557?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "로몬",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T11:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“김동현과 눈·하관 바꾸고 싶다” 로몬 폭탄 발언에 ‘놀토’ 초토화",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-12T12:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005776977"
     },
     {
-     "title": "\"한준호 中합작사의 모회사, 미국서 보안 우려 제기\"…한준호측 \"논리 ...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T11:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379655?sid=100"
+     "title": "로몬, '놀토' 김동현 외모에 반했다? \"눈이랑 하관 바꾸고 싶어\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T11:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009341572"
+    },
+    {
+     "title": "로몬 실물 얼마나 잘생겼으면‥신동엽 깜짝 “여자 스태프들 바글바글...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-12T11:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196658"
+    }
+   ]
+  },
+  {
+   "keyword": "최예나",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T11:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "최예나, 놀면 뭐하니 촬영장 셀카",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-12T12:16:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299690"
+    },
+    {
+     "title": "고 김지훈 13주기에 되살아난 투투…'놀면 뭐하니?' 최예나·주우재의 특...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-12T11:30:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851449"
+    },
+    {
+     "title": "주우재, 최예나에 90년대 춤 전수까지..투투 완벽 재현 [놀면뭐하니][★...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-12T11:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003494988"
     }
    ]
   },
@@ -175,9 +239,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1325,
-  "matched": 593,
-  "avgLeadMin": 513,
+  "flagged": 1322,
+  "matched": 589,
+  "avgLeadMin": 514,
   "recent": [
    {
     "keyword": "반려견",
