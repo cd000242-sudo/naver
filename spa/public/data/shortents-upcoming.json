@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T16:38:45.932Z",
+ "builtAt": "2026-12-12T16:48:49.749Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "윤후",
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-12T15:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'전참시' 윤후, 가수 데뷔에 경제적 독립까지⋯父 윤민수는 매니저 변신",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-12T15:46:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660077"
-    },
-    {
-     "title": "윤민수 \"이 노래를 아들과 하네\"…윤후와 '미워도 다시 한번' 듀엣",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-12T15:30:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789334"
-    },
-    {
-     "title": "‘윤민수子’ 윤후, 입대 앞두고 美서 귀국 “엄마, 아빠 집 오가며 생...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-12T15:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652815"
-    }
-   ]
-  },
-  {
-   "keyword": "윤민수 전지적 참견 시점",
-   "sources": [
-    "daum"
-   ],
    "articles90": 5,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T15:12:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-12T15:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -112,24 +80,24 @@
    "sources": [
     "daum"
    ],
-   "articles90": 22,
+   "articles90": 16,
    "recent20": 0,
    "press": 2,
-   "firstArticleAt": "2026-12-12T15:14:00.000Z",
+   "firstArticleAt": "2026-12-12T15:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "[ST포토] '준우승' 박정현과 '우승' 김진아",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-12T15:38:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110345272926"
-    },
     {
      "title": "[영상] ‘넥스트 김가영’ 김진아, 4년 5개월 만에 감격의 LPBA 첫 우승",
      "press": "feedapi.cloud.sbs.co.kr",
      "publishedAt": "2026-12-12T15:38:00.000Z",
      "link": "https://feedapi.cloud.sbs.co.kr/feed-api/article_hub/S20000002600"
+    },
+    {
+     "title": "[ST포토] '준우승' 박정현과 '우승' 김진아",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-12T15:38:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110345272926"
     },
     {
      "title": "[ST포토] 김진아, '트로피 좋아'",
@@ -138,46 +106,13 @@
      "link": "http://www.stoo.com/article.php?aid=110345175392"
     }
    ]
-  },
-  {
-   "keyword": "BWF 파이널스 이소희-백하나",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-12T15:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이소희-백하나 조, 일본에 1-2패…왕중왕전 3연패 무산",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T15:45:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/422/0000935682"
-    },
-    {
-     "title": "준결승 나선 이소희-백하나",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T15:18:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016495564"
-    },
-    {
-     "title": "이소희-백하나의 BWF 월드투어 파이널스 준결승",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T15:14:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016495561"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1318,
-  "matched": 573,
-  "avgLeadMin": 500,
+  "flagged": 1316,
+  "matched": 572,
+  "avgLeadMin": 501,
   "recent": [
    {
     "keyword": "놀면 뭐하니",
