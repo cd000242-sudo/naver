@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T21:30:18.806Z",
+ "builtAt": "2026-12-12T21:40:22.193Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,47 +8,86 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "트럼프 시진핑 15일 만찬",
+   "keyword": "트럼프·시진핑 15일 만찬",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T20:04:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-12T20:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[마이애미 G20 D-1] 트럼프式 다자외교…미중 무역휴전 연장할까",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T21:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379789?sid=104"
+    },
+    {
+     "title": "트럼프, G20서 시진핑과 별도 만찬...백악관 \"합의 발표 없을 듯\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-12T21:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445988?sid=104"
+    },
     {
      "title": "트럼프, G20서 15일 시진핑과 만찬…백악관 “별도 발표 없다”",
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-12T21:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012312159?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "가능한 사랑",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-12T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'가능한 사랑' 설경구 \"이창동 감독님의 '표현하지 말고 느껴라'는 말씀...",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-12T21:38:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945259"
     },
     {
-     "title": "트럼프, 안방 마이애미서 내일 G20 개최…미중 올해 4번째 회담",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341649?sid=104"
+     "title": "이창동 '가능한 사랑', 英 BBC '올해 최고의 영화 26편' 선정",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T21:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014379788"
     },
     {
-     "title": "트럼프, G20서 15일 시진핑과 만찬…백악관 \"별도 발표 없다\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-12T20:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410097?sid=104"
+     "title": "이창동 ‘가능한 사랑’, 美 시카고영화비평가협회 외국어 작품상",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-12T21:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763575"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1314,
-  "matched": 579,
+  "flagged": 1315,
+  "matched": 580,
   "avgLeadMin": 537,
   "recent": [
+   {
+    "keyword": "파타야서 한국인 체포",
+    "hitKeyword": "파타야 한국인 체포",
+    "hitAt": "2026-12-13T06:30:00+09:00",
+    "leadMin": 664
+   },
    {
     "keyword": "이재명 대통령 G20 순방",
     "hitKeyword": "G20 미중 담판",
@@ -102,12 +141,6 @@
     "hitKeyword": "직장동료 살해 긴급체포",
     "hitAt": "2026-12-13T06:00:00+09:00",
     "leadMin": 362
-   },
-   {
-    "keyword": "파타야 한국인 사망",
-    "hitKeyword": "파타야 여성 사망",
-    "hitAt": "2026-12-13T06:00:00+09:00",
-    "leadMin": 352
    }
   ]
  }
