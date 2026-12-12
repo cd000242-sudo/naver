@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T21:20:15.223Z",
+ "builtAt": "2026-12-12T21:30:18.806Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,13 +8,12 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "트럼프 시진핑 15일 만찬",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 1,
@@ -42,45 +41,13 @@
      "link": "https://n.news.naver.com/mnews/article/055/0001410097?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "김진아 LPBA 첫 우승",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T20:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"넌 우승 절대 못해\" 대인기피증 만들었던 악담... 본인도 의심했던 김...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-12T21:01:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/108/0003495010"
-    },
-    {
-     "title": "김진아, LPBA 결승 '김가영 키드' 박정현 꺾고 첫 우승",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-12T20:30:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96843"
-    },
-    {
-     "title": "“돈 없어 굶고, 가망성 없나 자책까지” LPBA 4년5개월만 첫 우승 김진...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-12T20:23:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/468/0001287277"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1315,
-  "matched": 580,
-  "avgLeadMin": 536,
+  "flagged": 1314,
+  "matched": 579,
+  "avgLeadMin": 537,
   "recent": [
    {
     "keyword": "이재명 대통령 G20 순방",
