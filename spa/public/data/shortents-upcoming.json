@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T21:50:26.004Z",
+ "builtAt": "2026-12-12T22:00:29.378Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -43,6 +43,38 @@
    ]
   },
   {
+   "keyword": "월드투어 파이널스 이소희-백하나",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T21:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "배드민턴 여자복식 간판 이소희, 16년 정든 태극마크 내려놓는다",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T21:58:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/422/0000935686"
+    },
+    {
+     "title": "여자복식 간판 이소희, 배드민턴 대표팀 은퇴…BWF 파이널스 동메달로 ...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-12T21:28:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299724"
+    },
+    {
+     "title": "셔틀콕 女복식 주축 이소희, 대표팀과 작별…\"미련 없이 떠난다\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-12T21:15:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016495635"
+    }
+   ]
+  },
+  {
    "keyword": "엄지성",
    "sources": [
     "google"
@@ -71,38 +103,6 @@
      "press": "fourfourtwo.co.kr",
      "publishedAt": "2026-12-12T21:30:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/411/0000091328"
-    }
-   ]
-  },
-  {
-   "keyword": "김진아 LPBA 첫 우승",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T20:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"넌 우승 절대 못해\" 대인기피증 만들었던 악담... 본인도 의심했던 김...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-12T21:01:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/108/0003495010"
-    },
-    {
-     "title": "김진아, LPBA 결승 '김가영 키드' 박정현 꺾고 첫 우승",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-12T20:30:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96843"
-    },
-    {
-     "title": "“돈 없어 굶고, 가망성 없나 자책까지” LPBA 4년5개월만 첫 우승 김진...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-12T20:23:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/468/0001287277"
     }
    ]
   },
@@ -141,7 +141,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1315,
+  "flagged": 1316,
   "matched": 579,
   "avgLeadMin": 527,
   "recent": [
