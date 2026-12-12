@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T08:05:27.046Z",
+ "builtAt": "2026-12-12T08:15:31.690Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "조희대 탄핵 시국선언",
@@ -16,29 +16,29 @@
     "daum"
    ],
    "articles90": 34,
-   "recent20": 4,
+   "recent20": 6,
    "press": 27,
-   "firstArticleAt": "2026-12-12T06:37:00.000Z",
+   "firstArticleAt": "2026-12-12T06:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "계엄 규탄 대학생들, 대법원장 탄핵 반대 나섰다",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-12T08:12:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890498"
+    },
+    {
+     "title": "[속보] \"침묵말라\" 주목 끈 시국선언문 놓고 '술렁' 왜?",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-12T08:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275978?sid=102"
+    },
     {
      "title": "TK 학생들, 삼권분립 수호 등 목소리[초유의 대법원장 탄핵]",
      "press": "fnnews.com",
      "publishedAt": "2026-12-12T08:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005618138?sid=102"
-    },
-    {
-     "title": "대구과학고 총학생회 명의 대법원장 탄핵 비판 글 '논란'(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T08:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016495417?sid=102"
-    },
-    {
-     "title": "대학가 대법원장 탄핵 반발…학생회 대응 '온도 차'",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-12T08:00:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906484"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 13,
-   "recent20": 6,
+   "recent20": 2,
    "press": 12,
    "firstArticleAt": "2026-12-12T06:46:00.000Z",
    "exclusive": false,
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-12T06:40:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T06:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -143,10 +143,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-12T06:44:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-12T06:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -167,38 +167,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-12T06:53:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000935634?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T06:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘굿파트너2’ 지승현, 두 번째 배신…장나라, 딸 향한 애틋한 눈빛",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-12T07:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331009"
-    },
-    {
-     "title": "'굿파트너2' 장나라·김혜윤, 상간남 동반한 의뢰인에 당혹…부모 자격...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-12T07:00:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851399"
-    },
-    {
-     "title": "장나라 '굿파트너2' 8회, 박해진의 뜻밖의 위로…경쟁 관계 달라지나",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-12T06:52:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299548"
     }
    ]
   },
@@ -232,6 +200,38 @@
      "press": "viva100.com",
      "publishedAt": "2026-12-12T06:50:00.000Z",
      "link": "https://www.viva100.com/article/20261212500159"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T06:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘굿파트너2’ 지승현, 두 번째 배신…장나라, 딸 향한 애틋한 눈빛",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-12T07:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331009"
+    },
+    {
+     "title": "'굿파트너2' 장나라·김혜윤, 상간남 동반한 의뢰인에 당혹…부모 자격...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-12T07:00:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851399"
+    },
+    {
+     "title": "장나라 '굿파트너2' 8회, 박해진의 뜻밖의 위로…경쟁 관계 달라지나",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-12T06:52:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299548"
     }
    ]
   }
