@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T10:56:36.545Z",
+ "builtAt": "2026-12-12T11:06:39.868Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,59 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 20,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 집회",
+   "keyword": "조희대 탄핵 반대합니다.",
    "sources": [
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-12T09:29:00.000Z",
+   "articles90": 43,
+   "recent20": 11,
+   "press": 32,
+   "firstArticleAt": "2026-12-12T09:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대학가 탄핵 반대 확산에 민주당, 조희대 탄핵 정당성 강조",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-12T10:52:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=545630"
+     "title": "대학가 '대법원장 탄핵 반대' 시국선언에…민주 \"사법부 독립 침해 아냐...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-12T11:04:00.000Z",
+     "link": "https://www.ajunews.com/view/20261212200248986"
     },
     {
-     "title": "[뉴스추적] 탄핵안 국회 통과 뒤에도 정당성 열 올리는 민주…오세훈도...",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-12T10:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982403?sid=100"
+     "title": "장외 시위 나선 국민의힘 “‘曺 탄핵’은 독재 광란극의 시작”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-12T11:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182556?sid=100"
     },
     {
-     "title": "이 대통령 향해 “깡패 두목”···장동혁 “대법원장 탄핵은 독재 광...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-12T10:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488580?sid=102"
+     "title": "[속보] 한동훈 “김상환 헌재소장도 회피 안 하면 탄핵할 것인가”…민...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-12T11:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001237299?sid=100"
     }
    ]
   },
   {
    "keyword": "메이플 자유전직",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 17,
+   "articles90": 18,
    "recent20": 2,
-   "press": 16,
+   "press": 17,
    "firstArticleAt": "2026-12-12T09:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "넥슨 '메이플스토리' 겨울 쇼케이스 '셀렉션' 진행... 대규모 업데이트...",
+     "press": "gamefocus.co.kr",
+     "publishedAt": "2026-12-12T10:58:00.000Z",
+     "link": "https://gamefocus.co.kr/detail.php?number=181244"
+    },
     {
      "title": "'메이플스토리' 겨울 대변혁 예고…6년 만에 최고 레벨 350으로 확장",
      "press": "worktoday.co.kr",
@@ -65,44 +72,6 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-12T10:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003165735?sid=105"
-    },
-    {
-     "title": "전직업 자유전직에 '오버워치' 콜라보까지, 메이플스토리 겨울 쇼케이스...",
-     "press": "thisisgame.com",
-     "publishedAt": "2026-12-12T10:25:00.000Z",
-     "link": "https://m.sports.naver.com/esports/article/439/0000035195"
-    }
-   ]
-  },
-  {
-   "keyword": "대법원장 탄핵 반대 행동",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-12T09:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대학가 탄핵 반대 확산에 민주당, 조희대 탄핵 정당성 강조",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-12T10:52:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=545630"
-    },
-    {
-     "title": "曺 탄핵 반대 시국선언에… 민주당 “사법부 독립 침해 아냐” 반박",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-12T10:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211212?sid=100"
-    },
-    {
-     "title": "\"학생회서 조희대 탄핵 논의 없었다\" 고교 최초 시국선언 대구과학고 진...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-12T10:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971024?sid=102"
     }
    ]
   },
@@ -111,13 +80,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 7,
+   "articles90": 9,
+   "recent20": 1,
+   "press": 8,
    "firstArticleAt": "2026-12-12T09:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "넥슨 '메이플스토리' 겨울 쇼케이스 '셀렉션' 진행... 대규모 업데이트...",
+     "press": "gamefocus.co.kr",
+     "publishedAt": "2026-12-12T10:58:00.000Z",
+     "link": "https://gamefocus.co.kr/detail.php?number=181244"
+    },
     {
      "title": "넥슨 차기 대표에 강대현 내정…메이플·던파 거쳐 내년 3월 선임 절차",
      "press": "jemin.com",
@@ -129,19 +104,45 @@
      "press": "joongangenews.com",
      "publishedAt": "2026-12-12T10:24:00.000Z",
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=570697"
+    }
+   ]
+  },
+  {
+   "keyword": "정관장 3연승 선두",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-12T09:40:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'3점 4방 19점' 한승희, 정관장 단독 선두 지켰다...소노 끈질긴 추격에...",
+     "press": "maniareport.com",
+     "publishedAt": "2026-12-12T10:25:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/425/0000216067"
     },
     {
-     "title": "용사들이 직접 선택한 메이플의 미래! 넥슨 '메이플스토리' 겨울 쇼케이...",
-     "press": "gamechosun.co.kr",
-     "publishedAt": "2026-12-12T10:18:00.000Z",
-     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228949"
+     "title": "정관장, 소노 꺾고 3연승…단독 선두 질주",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-12T10:06:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/055/0001410075"
+    },
+    {
+     "title": "1위 정관장과 2위 삼성의 엇갈린 희비, 3연승과 3연패, DB·LG 공동 4위, ...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-12T10:04:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/117/0004132801"
     }
    ]
   },
   {
    "keyword": "제주항공 참사 합동천도재",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 4,
    "recent20": 0,
@@ -169,13 +170,77 @@
      "link": "https://www.ngonews.kr/news/articleView.html?idxno=245880"
     }
    ]
+  },
+  {
+   "keyword": "세르비아 폭발물 공장 폭발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T10:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "세르비아 폭발물 공장서 대규모 폭발로 700여명 사상(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-12T11:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016495497?sid=104"
+    },
+    {
+     "title": "세르비아 폭약 공장서 연쇄 폭발…700명 부상·사망자 발생",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T10:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341544?sid=104"
+    },
+    {
+     "title": "세르비아 폭약 공장 폭발 600여명 부상…소방관 등 다수 사망",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T10:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379644?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김단비 득점 2위",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T09:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘통산 득점 2위’ 김단비가 닮고 싶은 마지막…“저도 모든 걸 쏟아붓...",
+     "press": null,
+     "publishedAt": "2026-12-12T10:28:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/065/0000306085"
+    },
+    {
+     "title": "1위 정관장과 2위 삼성의 엇갈린 희비, 3연승과 3연패, DB·LG 공동 4위, ...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-12T10:04:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/117/0004132801"
+    },
+    {
+     "title": "김단비, 여자농구 '역대 최다 득점 2위' 등극…통산 8,153점",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T09:49:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/422/0000935666"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1330,
-  "matched": 601,
-  "avgLeadMin": 513,
+  "flagged": 1328,
+  "matched": 598,
+  "avgLeadMin": 500,
   "recent": [
    {
     "keyword": "파타야 여성 시신 발견",
