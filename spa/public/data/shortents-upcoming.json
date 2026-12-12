@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T23:20:57.207Z",
+ "builtAt": "2026-12-12T23:31:00.121Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "북한 김정은 식료설비종합공장",
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-12T22:04:00.000Z",
    "exclusive": false,
@@ -49,7 +49,7 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 4,
+   "recent20": 3,
    "press": 2,
    "firstArticleAt": "2026-12-12T23:10:00.000Z",
    "exclusive": false,
@@ -62,25 +62,25 @@
      "link": "https://www.slist.kr/news/articleView.html?idxno=789363"
     },
     {
-     "title": "린, OST 여왕 귀환…'신의 구슬' OST '하루였고 전부였다' 발매",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-12T23:14:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789360"
-    },
-    {
      "title": "'신의 구슬' 호송대, 몽골군 피해 절벽 입수",
      "press": "topstarnews.net",
      "publishedAt": "2026-12-12T23:14:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299773"
+    },
+    {
+     "title": "린, OST 여왕 귀환…'신의 구슬' OST '하루였고 전부였다' 발매",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T23:14:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789360"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1312,
-  "matched": 579,
-  "avgLeadMin": 510,
+  "flagged": 1310,
+  "matched": 577,
+  "avgLeadMin": 511,
   "recent": [
    {
     "keyword": "트럼프 젤렌스키 통화",
