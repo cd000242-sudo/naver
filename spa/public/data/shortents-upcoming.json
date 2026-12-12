@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T10:26:26.377Z",
+ "builtAt": "2026-12-12T10:36:29.472Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,31 +8,32 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 21,
  "candidates": [
   {
-   "keyword": "대법원장 탄핵 반대",
+   "keyword": "대법원장 탄핵 반대 행동",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 44,
-   "recent20": 4,
-   "press": 27,
-   "firstArticleAt": "2026-12-12T08:59:00.000Z",
+   "articles90": 17,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-12T09:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한동훈 “김상환 헌재소장도 회피 안 하면 탄핵할 건가”… 민주당에 ‘...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-12T10:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087942?sid=100"
+     "title": "계엄 비판했던 대학생들…이번엔 '탄핵 반대' 시국선언",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T10:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935667?sid=102"
     },
     {
-     "title": "與, '曺탄핵 반대' 시국선언에 \"삼권분립 실현 위한 견제\" 반박",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T10:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016495490?sid=100"
+     "title": "'曺 탄핵 반대' 곽상언 “李대통령, 노무현 추도사대로 했다면 문제 없...",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-12T10:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136321?sid=100"
     },
     {
      "title": "계엄 규탄했던 대학생들, 이번엔 \"조희대 탄핵 반대\"",
@@ -48,12 +49,18 @@
     "google"
    ],
    "articles90": 9,
-   "recent20": 5,
+   "recent20": 4,
    "press": 7,
    "firstArticleAt": "2026-12-12T09:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"창섭이형 나 배 터져\"…넥슨 메이플스토리, 겨울 쇼케이스서 '고봉밥'...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-12T10:24:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570697"
+    },
     {
      "title": "넥슨 차기 대표에 강대현 내정…메이플·던파 거쳐 내년 3월 선임 절차",
      "press": "jemin.com",
@@ -61,16 +68,10 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=851423"
     },
     {
-     "title": "\"창섭이형 나 배 터져\"…넥슨 메이플스토리, 겨울 쇼케이스 '셀렉션'서...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-12T10:24:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570697"
-    },
-    {
-     "title": "용사들이 직접 선택한 메이플의 미래! 넥슨 '메이플스토리' 겨울 쇼케이...",
-     "press": "gamechosun.co.kr",
+     "title": "[현장] 넥슨 '메이플스토리', 자유 전직·350레벨·오버워치 협업 공개",
+     "press": "gamevu.co.kr",
      "publishedAt": "2026-12-12T10:18:00.000Z",
-     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228949"
+     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63157"
     }
    ]
   },
@@ -79,136 +80,128 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-12T08:58:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T09:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "태국 파타야서 30대女 시신과 2주 지낸 20대 한국男…체포 후에도 미소",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-12T10:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063806?sid=104"
+    },
+    {
+     "title": "태국서 붙잡힌 20대 한국인 남성… 여성 시신과 2주 넘게 지냈다",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-12T10:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003496204?sid=104"
+    },
     {
      "title": "[속보]태국 파타야 콘도서 한국여성 숨진채 발견…20대 韓 남성 체포",
      "press": "munhwa.com",
      "publishedAt": "2026-12-12T09:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002839563?sid=104"
-    },
-    {
-     "title": "파타야 콘도서 韓 여성 숨져…2주간 시신 옆에서 지낸 남성 체포",
-     "press": "donga.com",
-     "publishedAt": "2026-12-12T09:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769302?sid=104"
-    },
-    {
-     "title": "태국 고급 콘도서 한국인 여성 시신 발견…20대 한국男 체포",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-12T09:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136319?sid=104"
     }
    ]
   },
   {
-   "keyword": "세르비아 폭발물 공장 폭발",
+   "keyword": "제주항공 참사 합동천도재",
    "sources": [
     "signal.bz"
    ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-12T09:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"가족은 찾았지만 진실은 못 찾아\"…제주항공 참사 합동천도재",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-12T10:15:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092673"
+    },
+    {
+     "title": "\"무안공항 참사 희생 영가여, 극락왕생하소서…진실규명에 조계종이 함...",
+     "press": "ibulgyo.com",
+     "publishedAt": "2026-12-12T10:10:00.000Z",
+     "link": "http://www.ibulgyo.com/news/articleView.html?idxno=445087"
+    },
+    {
+     "title": "제주항공 참사 희생자 '합동천도재' 봉행…\"유해는 찾았지만 진실은 아...",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-12T10:08:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245880"
+    }
+   ]
+  },
+  {
+   "keyword": "대구과학고 시국선언",
+   "sources": [
+    "daum"
+   ],
    "articles90": 4,
    "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T08:58:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-12T09:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "세르비아 폭약 공장서 연쇄 폭발…700명 부상·사망자 발생",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T10:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341544?sid=104"
+     "title": "대구과학고 대법원장 탄핵 비판글…교육청 \"학생회 입장 아냐\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T10:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935668?sid=102"
     },
     {
-     "title": "세르비아 폭약 공장 폭발 600여명 부상…소방관 등 다수 사망",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T10:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379644?sid=104"
+     "title": "계엄 비판했던 대학생들…이번엔 '탄핵 반대' 시국선언",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T10:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935667?sid=102"
     },
     {
-     "title": "세르비아 군수공장 연쇄 폭발 참사…부상자 최대 600명 이상 추정",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-12T09:24:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851403"
-    }
-   ]
-  },
-  {
-   "keyword": "BNK 연패 탈출",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T09:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[BK 플레이어] BNK 믿음직한 빅맨 리카, 치열한 골밑 경쟁에서 우위",
-     "press": "basketkorea.com",
-     "publishedAt": "2026-12-12T10:11:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/351/0000089952"
-    },
-    {
-     "title": "[경기 후] ‘연패 탈출 성공’ 박정은 BNK 감독 “자유투 파울 개수는 생...",
-     "press": "basketkorea.com",
-     "publishedAt": "2026-12-12T09:59:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/351/0000089950"
-    },
-    {
-     "title": "이겼지만 고민은 여전한 BNK 박정은 감독 \"기차 타고 내려가면서 숙제 ...",
-     "press": "rookie.co.kr",
-     "publishedAt": "2026-12-12T09:56:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/398/0000106640"
-    }
-   ]
-  },
-  {
-   "keyword": "최진희 불후의 명곡 특집 2부",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T09:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "최진희 '동백 아가씨'에 이수연도 춤췄다…대기실 기립박수",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-12T10:18:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789304"
-    },
-    {
-     "title": "불후의 명곡 성리, 이찬원x하루",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-12T09:04:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612120122"
-    },
-    {
-     "title": "성리, 나태주와 '불후의 명곡' 우승 도전",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-12T09:00:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306567"
+     "title": "'대구과학고 총학생회' 명의 曺탄핵 비판 글··· 학생회 \"우리가 올린...",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-12-12T09:34:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=564165"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1329,
-  "matched": 597,
-  "avgLeadMin": 517,
+  "flagged": 1330,
+  "matched": 601,
+  "avgLeadMin": 513,
   "recent": [
+   {
+    "keyword": "파타야 여성 시신 발견",
+    "hitKeyword": "파타야 여성 시신 발견",
+    "hitAt": "2026-12-12T19:30:00+09:00",
+    "leadMin": 64
+   },
+   {
+    "keyword": "파타야서 한국인 여성 시신 발견",
+    "hitKeyword": "파타야 여성 시신 발견",
+    "hitAt": "2026-12-12T19:30:00+09:00",
+    "leadMin": 44
+   },
+   {
+    "keyword": "광주, 극적 잔류 성공!",
+    "hitKeyword": "이정규 광주 잔류 소감",
+    "hitAt": "2026-12-12T19:30:00+09:00",
+    "leadMin": 24
+   },
+   {
+    "keyword": "BNK 연패 탈출",
+    "hitKeyword": "BNK 공동 4위 도약",
+    "hitAt": "2026-12-12T19:30:00+09:00",
+    "leadMin": 4
+   },
    {
     "keyword": "미국 셧다운 임시예산안",
     "hitKeyword": "미국 임시예산안 통과",
@@ -244,30 +237,6 @@
     "hitKeyword": "광주FC K리그1 잔류",
     "hitAt": "2026-12-12T19:00:00+09:00",
     "leadMin": 54
-   },
-   {
-    "keyword": "광주FC K리그1 잔류",
-    "hitKeyword": "광주FC K리그1 잔류",
-    "hitAt": "2026-12-12T19:00:00+09:00",
-    "leadMin": 24
-   },
-   {
-    "keyword": "약수역 운전자 구속영장 신청",
-    "hitKeyword": "약수역 돌진 영장 신청",
-    "hitAt": "2026-12-12T19:00:00+09:00",
-    "leadMin": 14
-   },
-   {
-    "keyword": "광주",
-    "hitKeyword": "광주FC K리그1 잔류",
-    "hitAt": "2026-12-12T19:00:00+09:00",
-    "leadMin": 4
-   },
-   {
-    "keyword": "이정규 감독 잔류",
-    "hitKeyword": "이정규 잔류 후 발언",
-    "hitAt": "2026-12-12T18:30:00+09:00",
-    "leadMin": 34
    }
   ]
  }
