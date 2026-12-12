@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T23:00:50.260Z",
+ "builtAt": "2026-12-12T23:10:53.547Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,79 +8,53 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "조희대 탄핵",
+   "keyword": "북한 김정은 식료설비종합공장",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-12T21:35:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T22:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 탄핵심판 내주 본격화…일선 법원 판사들 잇단 회의",
+     "title": "김정은, 연이틀 경제행보…식료설비공장 찾아 \"국산화비중 늘려야\"(종합...",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T23:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016495713?sid=102"
+     "publishedAt": "2026-12-12T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016495723?sid=100"
     },
     {
-     "title": "장동혁, 李대통령 향해 \"깡패 두목\"···\"대법원장 탄핵은 독재 광란극...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-12T22:58:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789353"
-    },
-    {
-     "title": "'曺탄핵' 장동혁 강경투쟁에 비당권파도 동참...내홍 잠잠",
-     "press": "slist.kr",
+     "title": "김정은, 연이틀 경제 행보…식료설비공장서 \"국산화비중 늘려야\"",
+     "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-12T22:48:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789352"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프·시진핑 15일 만찬",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-12T21:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오늘의 아시아] G20 트럼프·시진핑 15일 만찬·말레이시아 동해안철도...",
-     "press": "kor.theasian.asia",
-     "publishedAt": "2026-12-12T22:58:00.000Z",
-     "link": "http://kor.theasian.asia/archives/425078"
+     "link": "https://n.news.naver.com/mnews/article/422/0000935689?sid=100"
     },
     {
-     "title": "트럼프, 마이애미 G20 마지막 날 시진핑과 별도 만찬…미중 무역휴전 논...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-12T22:54:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851512"
-    },
-    {
-     "title": "李대통령, G20 참석차 출국…트럼프와 별도 정상회담 성사 주목",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-12T22:52:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103111"
+     "title": "김정은, 식료설비 생산 확대 주문…국산화 비중 제고 강조",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-12T22:44:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612130741375076204ead0791_12"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1313,
-  "matched": 578,
-  "avgLeadMin": 511,
+  "flagged": 1312,
+  "matched": 579,
+  "avgLeadMin": 510,
   "recent": [
+   {
+    "keyword": "트럼프 젤렌스키 통화",
+    "hitKeyword": "트럼프 중재 휴전 합의",
+    "hitAt": "2026-12-13T08:00:00+09:00",
+    "leadMin": 19
+   },
    {
     "keyword": "굿파트너 2",
     "hitKeyword": "굿파트너2 아빠 실격",
@@ -134,12 +108,6 @@
     "hitKeyword": "G20 미중 담판",
     "hitAt": "2026-12-13T06:00:00+09:00",
     "leadMin": 3650
-   },
-   {
-    "keyword": "13~19일 순방 G20",
-    "hitKeyword": "G20 미중 담판",
-    "hitAt": "2026-12-13T06:00:00+09:00",
-    "leadMin": 3630
    }
   ]
  }
