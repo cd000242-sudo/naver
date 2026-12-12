@@ -8,21 +8,21 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "풀무원 57만명 정보 유출 비밀번호 포함",
-          "title": "풀무원 57만명 정보 유출 비밀번호 포함",
-          "rawKeyword": "풀무원 57만명 정보 유출 비밀번호 포함",
+          "keyword": "풀무원 57만명 정보 유출",
+          "title": "풀무원 57만명 정보 유출",
+          "rawKeyword": "풀무원 57만명 정보 유출",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
           "expansions": [
+            "개인정보유출",
+            "정보유출",
+            "페이코 정보유출",
             "풀무원 녹즙",
             "풀무원 낫또",
             "풀무원 떡볶이",
             "풀무원 디자인밀",
-            "풀무원 생수",
-            "풀무원 스팀쿡",
-            "풀무원 그릭요거트",
-            "풀무원샵"
+            "풀무원 생수"
           ],
           "expansionSeed": "풀무원"
         },
@@ -50,11 +50,88 @@
         {
           "id": "naver-3",
           "rank": 3,
+          "keyword": "혈관종이란",
+          "title": "혈관종이란",
+          "rawKeyword": "혈관종이란",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "naver",
+          "expansions": [
+            "혈관종이란뜻"
+          ],
+          "expansionSeed": "혈관종이란"
+        },
+        {
+          "id": "naver-4",
+          "rank": 4,
+          "keyword": "이현중 3점슛 4개 포함 16점",
+          "title": "이현중 3점슛 4개 포함 16점",
+          "rawKeyword": "이현중 3점슛 4개 포함 16점",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "naver",
+          "expansions": [
+            "이현중 g리그 일정",
+            "농구 이현중",
+            "이현중 g리그",
+            "이현중학교",
+            "이현중 nba",
+            "이현중 일정",
+            "이현중 나무위키",
+            "이현중 경기"
+          ],
+          "expansionSeed": "이현중"
+        },
+        {
+          "id": "naver-5",
+          "rank": 5,
+          "keyword": "넥슨 홈페이지",
+          "title": "넥슨",
+          "rawKeyword": "넥슨",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "naver",
+          "expansions": [
+            "넥슨 홈페이지",
+            "넥슨 김정주",
+            "넥슨게임즈",
+            "넥슨 서든어택",
+            "넥슨 주가",
+            "넥슨 오버워치",
+            "넥슨 채용",
+            "넥슨 otp"
+          ],
+          "expansionSeed": "넥슨"
+        },
+        {
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "세르비아 폭발물 공장 폭발",
+          "title": "세르비아 폭발물 공장 폭발",
+          "rawKeyword": "세르비아 폭발물 공장 폭발",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "폭발물처리반",
+            "폭발물 자격증",
+            "폭발물처리사",
+            "폭발물처리기능사",
+            "폭발물 처리반 EOD",
+            "폭발물탐지견",
+            "폭발물 신고",
+            "폭발물사용죄"
+          ],
+          "expansionSeed": "세르비아"
+        },
+        {
+          "id": "naver-7",
+          "rank": 7,
           "keyword": "미국 셧다운 임시예산안",
           "title": "미국 셧다운 임시예산안",
           "rawKeyword": "미국 셧다운 임시예산안",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
+          "priority": 94,
           "source": "naver",
           "expansions": [
             "미국 셧다운",
@@ -69,138 +146,67 @@
           "expansionSeed": "미국"
         },
         {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "혈관종이란",
-          "title": "혈관종이란",
-          "rawKeyword": "혈관종이란",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "혈관종이란뜻"
-          ],
-          "expansionSeed": "혈관종이란"
-        },
-        {
-          "id": "naver-5",
-          "rank": 5,
-          "keyword": "도경완 고가 시계 자랑 논란",
-          "title": "도경완 고가 시계 자랑 논란",
-          "rawKeyword": "도경완 고가 시계 자랑 논란",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "도경완 시계",
-            "도경완 나무위키",
-            "도경완 장윤정",
-            "도경완 하차",
-            "장윤정 도경완",
-            "차달남 도경완",
-            "도경완 사주",
-            "도경완 병"
-          ],
-          "expansionSeed": "도경완"
-        },
-        {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "아 던트 뉴스",
-          "title": "아 던트 뉴스",
-          "rawKeyword": "아 던트 뉴스",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "아던트뉴스",
-            "아던트뉴스 김장하는법"
-          ],
-          "expansionSeed": "아 던트 뉴스"
-        },
-        {
-          "id": "naver-7",
-          "rank": 7,
-          "keyword": "빌 게이츠",
-          "title": "빌 게이츠",
-          "rawKeyword": "빌 게이츠",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "naver",
-          "expansions": [
-            "빌게이츠",
-            "빌게이츠 재산",
-            "빌게이츠 나무위키",
-            "시간 빌게이츠",
-            "빌게이츠 시계",
-            "빌게이츠 명언",
-            "빌게이츠 앱스타인",
-            "유퀴즈 빌게이츠"
-          ],
-          "expansionSeed": "빌 게이츠"
-        },
-        {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "밀워키 이슬람 사원 총격",
-          "title": "밀워키 이슬람 사원 총격",
-          "rawKeyword": "밀워키 이슬람 사원 총격",
+          "keyword": "장나라 김혜윤 당혹 상황",
+          "title": "장나라 김혜윤 당혹 상황",
+          "rawKeyword": "장나라 김혜윤 당혹 상황",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "대구 이슬람사원",
-            "이슬람 사원",
-            "이슬람교",
-            "이슬람 마카체프",
-            "이슬람 돼지고기",
-            "이슬람 국가",
-            "이슬람탄탄",
-            "밀워키 임팩드릴"
+            "장나라 신랑",
+            "장나라 아기",
+            "장나라 나무위키",
+            "장나라 드라마",
+            "장나라 아빠",
+            "장나라 자녀",
+            "장나라 풀쎄라",
+            "장나라 결혼식"
           ],
-          "expansionSeed": "이슬람"
+          "expansionSeed": "장나라"
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "보스턴 샌안토니오 꺾고 첫 우승",
-          "title": "보스턴 샌안토니오 꺾고 첫 우승",
-          "rawKeyword": "보스턴 샌안토니오 꺾고 첫 우승",
+          "keyword": "한준호 재산 의혹과 문자 확대 해석",
+          "title": "한준호 재산 의혹과 문자 확대 해석",
+          "rawKeyword": "한준호 재산 의혹과 문자 확대 해석",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "보스턴 샌안토니오",
-            "보스턴백",
-            "보스턴 다이나믹스",
-            "보스턴 시간",
-            "보스턴 셀틱스",
-            "보스턴 레드삭스",
-            "보스턴 날씨",
-            "보스턴테리어"
+            "한준호 나무위키",
+            "행안부장관 한준호",
+            "한준호 아나운서",
+            "한준호의원",
+            "한준호 학력",
+            "한준호 프로필",
+            "한준호 국회의원",
+            "한준호 행안부장관"
           ],
-          "expansionSeed": "보스턴"
+          "expansionSeed": "한준호"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "정지선",
-          "title": "정지선",
-          "rawKeyword": "정지선",
+          "keyword": "재정경제부",
+          "title": "재정",
+          "rawKeyword": "재정",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "정지선 식당",
-            "정지선 셰프",
-            "정지선 건물",
-            "정지선 딤섬",
-            "정지선 위반",
-            "정지선 찜질방",
-            "정지선 꿔바로우",
-            "정지선 마라탕"
+            "재정 뜻",
+            "재정경제부",
+            "국군재정관리단",
+            "긴축재정",
+            "기획재정부",
+            "재정난",
+            "제정신 재정신",
+            "재정부"
           ],
-          "expansionSeed": "정지선"
+          "expansionSeed": "재정"
         }
       ]
     },
@@ -232,23 +238,23 @@
         {
           "id": "daum-2",
           "rank": 2,
-          "keyword": "개리 오반 싸움 1위",
-          "title": "개리 오반 싸움 1위",
-          "rawKeyword": "개리 오반 싸움 1위",
+          "keyword": "풀무원 개인정보 유출",
+          "title": "풀무원 개인정보 유출",
+          "rawKeyword": "풀무원 개인정보 유출",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "daum",
           "expansions": [
-            "개리 와이프",
-            "개리 나무위키",
-            "개리 근황",
-            "이안개리",
-            "개리슨 벨트",
-            "개리야스",
-            "개리슨바버샵",
-            "1위안"
+            "개인정보유출",
+            "풀무원 녹즙",
+            "풀무원 낫또",
+            "풀무원 떡볶이",
+            "풀무원 디자인밀",
+            "풀무원 생수",
+            "풀무원 스팀쿡",
+            "풀무원 그릭요거트"
           ],
-          "expansionSeed": "개리"
+          "expansionSeed": "풀무원"
         },
         {
           "id": "daum-3",
@@ -274,53 +280,74 @@
         {
           "id": "daum-4",
           "rank": 4,
-          "keyword": "풀무원 고객 개인정보 유출",
-          "title": "풀무원 고객 개인정보 유출",
-          "rawKeyword": "풀무원 고객 개인정보 유출",
+          "keyword": "펀치 사망",
+          "title": "펀치 사망",
+          "rawKeyword": "펀치 사망",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "daum",
           "expansions": [
-            "개인정보유출",
-            "풀무원 녹즙",
-            "풀무원 낫또",
-            "풀무원 떡볶이",
-            "풀무원 디자인밀",
-            "풀무원 생수",
-            "풀무원 스팀쿡",
-            "풀무원 그릭요거트"
+            "더 펀치",
+            "펀치 가수",
+            "펀치 원숭이",
+            "펀치 드라마",
+            "원숭이 펀치",
+            "로켓펀치",
+            "가수 펀치",
+            "펀칭기"
           ],
-          "expansionSeed": "풀무원"
+          "expansionSeed": "펀치"
         },
         {
           "id": "daum-5",
           "rank": 5,
-          "keyword": "고예림 배구선수",
-          "title": "고예림 배구선수",
-          "rawKeyword": "고예림 배구선수",
+          "keyword": "개리 오반 싸움 1위",
+          "title": "개리 오반 싸움 1위",
+          "rawKeyword": "개리 오반 싸움 1위",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "daum",
           "expansions": [
-            "배구선수 고예림",
-            "고예림 연봉",
-            "고예림 인스타",
-            "배구 고예림",
-            "고예림 배구",
-            "배구선수 황연주",
-            "배구선수 김요한",
-            "배구선수 임성진"
+            "개리 와이프",
+            "개리 나무위키",
+            "개리 근황",
+            "이안개리",
+            "개리슨 벨트",
+            "개리야스",
+            "개리슨바버샵",
+            "1위안"
           ],
-          "expansionSeed": "고예림"
+          "expansionSeed": "개리"
         },
         {
           "id": "daum-6",
           "rank": 6,
+          "keyword": "광주 아이데일 역전골",
+          "title": "광주 아이데일 역전골",
+          "rawKeyword": "광주 아이데일 역전골",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "daum",
+          "expansions": [
+            "광주 아이데일",
+            "광주 날씨",
+            "광주fc",
+            "전남광주특별시",
+            "광주 가볼만한곳",
+            "광주 맛집",
+            "광주 창억떡",
+            "광주 놀거리"
+          ],
+          "expansionSeed": "광주"
+        },
+        {
+          "id": "daum-7",
+          "rank": 7,
           "keyword": "혈관종이란",
           "title": "혈관종이란",
           "rawKeyword": "혈관종이란",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 95,
+          "priority": 94,
           "source": "daum",
           "expansions": [
             "혈관종이란뜻"
@@ -328,88 +355,67 @@
           "expansionSeed": "혈관종이란"
         },
         {
-          "id": "daum-7",
-          "rank": 7,
-          "keyword": "물극필반 뜻",
-          "title": "물극필반 뜻",
-          "rawKeyword": "물극필반 뜻",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "daum",
-          "expansions": [
-            "물극필반 뜻",
-            "물극필반 기만즉경",
-            "물극필반 유래",
-            "물극필반 사필귀정",
-            "물극필반 한자",
-            "물극필반속뜻",
-            "물극필반의 뜻",
-            "물극필반(物極必反)"
-          ],
-          "expansionSeed": "물극필반"
-        },
-        {
           "id": "daum-8",
           "rank": 8,
-          "keyword": "온앤오프 쇼! 음악중심",
-          "title": "온앤오프 쇼! 음악중심",
-          "rawKeyword": "온앤오프 쇼! 음악중심",
+          "keyword": "한준호 사과",
+          "title": "한준호 사과",
+          "rawKeyword": "한준호 사과",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "daum",
           "expansions": [
-            "쇼! 음악중심",
-            "온앤오프 나무위키",
-            "온앤오프헤어",
-            "온앤오프 라운",
-            "온앤오프 더쿠",
-            "온앤오프 콘서트",
-            "온앤오프 카페",
-            "온앤오프잉글리쉬"
+            "한준호 나무위키",
+            "행안부장관 한준호",
+            "한준호 아나운서",
+            "한준호의원",
+            "한준호 학력",
+            "한준호 프로필",
+            "한준호 국회의원",
+            "한준호 행안부장관"
           ],
-          "expansionSeed": "온앤오프"
+          "expansionSeed": "한준호"
         },
         {
           "id": "daum-9",
           "rank": 9,
-          "keyword": "우리은행 하나은행전 승리",
-          "title": "우리은행 하나은행전 승리",
-          "rawKeyword": "우리은행 하나은행전 승리",
+          "keyword": "미국 양자 수출통제 강화",
+          "title": "미국 양자 수출통제 강화",
+          "rawKeyword": "미국 양자 수출통제 강화",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "daum",
           "expansions": [
-            "우리은행 고객센터",
-            "우리은행 atm",
-            "우리은행 영업시간",
-            "우리은행 농구단",
-            "우리은행 예금금리",
-            "우리은행 모델",
-            "우리은행 리센느",
-            "우리은행 체크카드"
+            "미국 환율",
+            "미국 금리",
+            "미국증시",
+            "미국시간",
+            "미국구글",
+            "미국 이란 전쟁",
+            "미국 이란",
+            "미국 수도"
           ],
-          "expansionSeed": "우리은행"
+          "expansionSeed": "미국"
         },
         {
           "id": "daum-10",
           "rank": 10,
-          "keyword": "조진웅 두번째 시그널",
-          "title": "조진웅 두번째 시그널",
-          "rawKeyword": "조진웅 두번째 시그널",
+          "keyword": "빅오션 쇼! 음악중심",
+          "title": "빅오션 쇼! 음악중심",
+          "rawKeyword": "빅오션 쇼! 음악중심",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "daum",
           "expansions": [
-            "조진웅 시그널2",
-            "시그널2 조진웅",
-            "두번째 시그널",
-            "두번째 시그널 ott",
-            "두번째 시그널 3회",
-            "두번째 시그널 2회",
-            "두번째 시그널 1회",
-            "두번째 시그널 3화"
+            "쇼! 음악중심",
+            "빅오션 나무위키",
+            "빅오션이엔엠",
+            "빅오션 촛불하나",
+            "빅오션 뜻",
+            "빅오션 누구",
+            "빅오션 매출",
+            "빅오션 영화"
           ],
-          "expansionSeed": "조진웅"
+          "expansionSeed": "빅오션"
         }
       ]
     },
@@ -420,100 +426,100 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "혈관종이란",
-          "title": "혈관종이란",
-          "rawKeyword": "혈관종이란",
+          "keyword": "금호타이어 1년차 직원",
+          "title": "금호타이어 1년차 직원",
+          "rawKeyword": "금호타이어 1년차 직원",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "혈관종이란뜻"
+            "금호타이어 가격표",
+            "금호타이어 주가",
+            "금호타이어 마제스티9",
+            "금호타이어 등급",
+            "금호타이어 렌탈",
+            "금호타이어 중국",
+            "금호타이어 연봉",
+            "금호타이어 채용"
           ],
-          "expansionSeed": "혈관종이란"
+          "expansionSeed": "금호타이어"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "풀무원 유출 공동현관",
-          "title": "풀무원 유출 공동현관",
-          "rawKeyword": "풀무원 유출 공동현관",
+          "keyword": "상관 품평하며 묘미",
+          "title": "상관 품평하며 묘미",
+          "rawKeyword": "상관 품평하며 묘미",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "풀무원 녹즙",
-            "풀무원 낫또",
-            "풀무원 떡볶이",
-            "풀무원 디자인밀",
-            "풀무원 생수",
-            "풀무원 스팀쿡",
-            "풀무원 그릭요거트",
-            "풀무원샵"
+            "상관관계",
+            "상관 뜻",
+            "상관 사주",
+            "상관리조트",
+            "상관계수",
+            "객관적 상관물",
+            "상관없다",
+            "우미상관"
           ],
-          "expansionSeed": "풀무원"
+          "expansionSeed": "상관"
         },
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "이현중 3점슛 포함",
-          "title": "이현중 3점슛 포함",
-          "rawKeyword": "이현중 3점슛 포함",
+          "keyword": "직원 황당 결혼식",
+          "title": "직원 황당 결혼식",
+          "rawKeyword": "직원 황당 결혼식",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "이현중 g리그 일정",
-            "농구 이현중",
-            "이현중 g리그",
-            "이현중학교",
-            "이현중 nba",
-            "이현중 일정",
-            "이현중 나무위키",
-            "이현중 경기"
+            "직원 영어로",
+            "직원뿔",
+            "대학교직원신문",
+            "삼척 직원",
+            "직원기둥",
+            "성심당 직원수",
+            "삼성전자 직원수",
+            "직원식당"
           ],
-          "expansionSeed": "이현중"
+          "expansionSeed": "직원"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "장나라 김혜윤 당혹",
-          "title": "장나라 김혜윤 당혹",
-          "rawKeyword": "장나라 김혜윤 당혹",
+          "keyword": "정시 지원전략 설명회",
+          "title": "정시 지원전략 설명회",
+          "rawKeyword": "정시 지원전략 설명회",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "장나라 신랑",
-            "장나라 아기",
-            "장나라 나무위키",
-            "장나라 드라마",
-            "장나라 아빠",
-            "장나라 자녀",
-            "장나라 풀쎄라",
-            "장나라 결혼식"
+            "정시 지원 전략 설명회"
           ],
-          "expansionSeed": "장나라"
+          "expansionSeed": "정시 지원전략 설명회"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "굿파트너 2",
-          "title": "굿파트너 2",
-          "rawKeyword": "굿파트너 2",
+          "keyword": "성폭행 고문 변호사",
+          "title": "성폭행 고문 변호사",
+          "rawKeyword": "성폭행 고문 변호사",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "굿파트너 2화 등장인물",
-            "굿파트너 2화",
-            "굿파트너 2 시간",
-            "굿파트너 2화 줄거리",
-            "굿파트너 2화 배우",
-            "굿파트너 2회 등장인물",
-            "굿파트너 2 한변",
-            "굿파트너 2화 여자"
+            "성폭행변호사",
+            "성폭행 뜻",
+            "성폭행 꿈",
+            "뮤지컬 성폭행",
+            "댄서 성폭행",
+            "2살 성폭행",
+            "밀양 성폭행 사건",
+            "제자 성폭행"
           ],
-          "expansionSeed": "굿파트너 2"
+          "expansionSeed": "성폭행"
         }
       ]
     },
@@ -2028,11 +2034,127 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "어도어 '2진스' 언급에..민희진, 결국 입 열었다 \"뉴진스는 5명\"",
+          "title": "어도어 '2진스' 언급에..민희진, 결국 입 열었다 \"뉴진스는 5명\"",
+          "rawKeyword": "어도어 '2진스' 언급에..민희진, 결국 입 열었다 \"뉴진스는 5명\"",
+          "description": "스타뉴스 최신 기사 · 어도어 '2진스' 언급에..민희진, 결국 입 열었다 \"뉴진스는 5명\"",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/music/2026/12/12/2026121216580013362",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "어도어럭스",
+            "어도어 걸그룹",
+            "어도어컴퍼니",
+            "어도어 대표",
+            "어도어 뉴진스",
+            "어도어룩",
+            "어도어헤어",
+            "어도어 이도경"
+          ],
+          "expansionSeed": "어도어",
+          "ago": "3분 전",
+          "agoMinutes": 3,
+          "publishedLabel": "2026-12-12T08:04:41.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121216580013362_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "어도어 '2진스' 언급에..민희진, 결국 입 열었다 \"뉴진스는 5명\" 최신 이슈와 핵심 내용 정리",
+              "home": "어도어 '2진스' 언급에..민희진, 결국 입 열었다 \"뉴진스는 5명\", 어도어 '2진스' 언급에..민희진, 결국 입 열었다 \"뉴진스는 5명\" 관련 확인할 점",
+              "topic": "어도어 '2진스' 언급에..민희진, 결국 입 열었다 \"뉴진스는 5명\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 어도어 '2진스' 언급에..민희진, 결국 입 열었다 \"뉴진스는 5명\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/music/2026/12/12/2026121216580013362",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121216580013362_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "어도어 '2진스' 언급에..민희진, 결국 입 열었다 \"뉴진스는 5명\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-12T08:09:36.674Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
+          "keyword": "이 美친 미모가 50세..김희선, 왕리본 달고 음방 MC 출격",
+          "title": "이 美친 미모가 50세..김희선, 왕리본 달고 음방 MC 출격",
+          "rawKeyword": "이 美친 미모가 50세..김희선, 왕리본 달고 음방 MC 출격",
+          "description": "스타뉴스 최신 기사 · 이 美친 미모가 50세..김희선, 왕리본 달고 음방 MC 출격",
+          "priority": 99,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/12/2026121216521587320",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "출격 뜻",
+            "출격대기",
+            "출격 준비",
+            "출격 준비 완료",
+            "출격하다뜻",
+            "출격 영어로",
+            "출격 준비 완료 뜻",
+            "출격하다"
+          ],
+          "expansionSeed": "미모",
+          "ago": "10분 전",
+          "agoMinutes": 10,
+          "publishedLabel": "2026-12-12T07:57:06.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121216521587320_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "이 美친 미모가 50세..김희선, 왕리본 달고 음방 MC 출격 최신 이슈와 핵심 내용 정리",
+              "home": "이 美친 미모가 50세..김희선, 왕리본 달고 음방 MC 출격, 이 美친 미모가 50세..김희선, 왕리본 달고 음방 MC 출격 관련 확인할 점",
+              "topic": "이 美친 미모가 50세..김희선, 왕리본 달고 음방 MC 출격",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 이 美친 미모가 50세..김희선, 왕리본 달고 음방 MC 출격",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/12/2026121216521587320",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121216521587320_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "이 美친 미모가 50세..김희선, 왕리본 달고 음방 MC 출격"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-12T08:09:36.674Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
           "keyword": "제이홉, 역시 월클 인맥 제대로..공유·신민아·양조위 흐뭇한 미소",
           "title": "제이홉, 역시 월클 인맥 제대로..공유·신민아·양조위 흐뭇한 미소",
           "rawKeyword": "제이홉, 역시 월클 인맥 제대로..공유·신민아·양조위 흐뭇한 미소",
           "description": "스타뉴스 최신 기사 · 제이홉, 역시 월클 인맥 제대로..공유·신민아·양조위 흐뭇한 미소",
-          "priority": 100,
+          "priority": 98,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/12/2026121216301935875",
           "sourceLabel": "스타뉴스",
@@ -2047,8 +2169,8 @@
             "미소집"
           ],
           "expansionSeed": "제이홉",
-          "ago": "16분 전",
-          "agoMinutes": 16,
+          "ago": "32분 전",
+          "agoMinutes": 32,
           "publishedLabel": "2026-12-12T07:35:58.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121216301935875_1.jpg",
           "insight": {
@@ -2084,13 +2206,13 @@
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-4",
+          "rank": 4,
           "keyword": "송혜교 '천천히 강렬하게' 아닌 '불쾌하게'..\"초딩 아역 흡연, 못 보겠다\" 시청자 원성",
           "title": "송혜교 '천천히 강렬하게' 아닌 '불쾌하게'..\"초딩 아역 흡연, 못 보겠다\" 시청자 원성",
           "rawKeyword": "송혜교 '천천히 강렬하게' 아닌 '불쾌하게'..\"초딩 아역 흡연, 못 보겠다\" 시청자 원성",
           "description": "스타뉴스 최신 기사 · 송혜교 '천천히 강렬하게' 아닌 '불쾌하게'..\"초딩 아역 흡연, 못 보겠다\" 시청자 원성",
-          "priority": 99,
+          "priority": 97,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/12/2026121214383591885",
           "sourceLabel": "스타뉴스",
@@ -2138,17 +2260,17 @@
               "송혜교 '천천히 강렬하게' 아닌 '불쾌하게'..\"초딩 아역 흡연, 못 보겠다\" 시청자 원성"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-12T07:09:32.909Z"
+            "collectedAt": "2026-12-12T08:09:36.674Z"
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-5",
+          "rank": 5,
           "keyword": "넥스지 '일본 뮤직뱅크 출국!'",
           "title": "넥스지 '일본 뮤직뱅크 출국!'",
           "rawKeyword": "넥스지 '일본 뮤직뱅크 출국!'",
           "description": "스타뉴스 최신 기사 · 넥스지 '일본 뮤직뱅크 출국!'",
-          "priority": 98,
+          "priority": 96,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/music/2026/12/12/2026121215061397789",
           "sourceLabel": "스타뉴스",
@@ -2163,8 +2285,8 @@
             "넥스지 콘서트"
           ],
           "expansionSeed": "넥스지",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-12T06:07:17.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121215061397789_1.jpg",
           "insight": {
@@ -2200,13 +2322,13 @@
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
+          "id": "issue-6",
+          "rank": 6,
           "keyword": "리센느 '일본도 물들이고 올게요~'",
           "title": "리센느 '일본도 물들이고 올게요~'",
           "rawKeyword": "리센느 '일본도 물들이고 올게요~'",
           "description": "스타뉴스 최신 기사 · 리센느 '일본도 물들이고 올게요~'",
-          "priority": 97,
+          "priority": 95,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/music/2026/12/12/2026121214273188255",
           "sourceLabel": "스타뉴스",
@@ -2258,13 +2380,13 @@
           }
         },
         {
-          "id": "issue-5",
-          "rank": 5,
+          "id": "issue-7",
+          "rank": 7,
           "keyword": "박현호♥은가은 생후 10개월 딸, 혈관종 투병..최초 고백",
           "title": "박현호♥은가은 생후 10개월 딸, 혈관종 투병..최초 고백",
           "rawKeyword": "박현호♥은가은 생후 10개월 딸, 혈관종 투병..최초 고백",
           "description": "스타뉴스 최신 기사 · 박현호♥은가은 생후 10개월 딸, 혈관종 투병..최초 고백",
-          "priority": 96,
+          "priority": 94,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/12/2026121214011750223",
           "sourceLabel": "스타뉴스",
@@ -2316,13 +2438,13 @@
           }
         },
         {
-          "id": "issue-6",
-          "rank": 6,
+          "id": "issue-8",
+          "rank": 8,
           "keyword": "장나라, 딸과 다정한 눈맞춤 포착",
           "title": "장나라, 딸과 다정한 눈맞춤 포착",
           "rawKeyword": "장나라, 딸과 다정한 눈맞춤 포착",
           "description": "스타뉴스 최신 기사 · 장나라, 딸과 다정한 눈맞춤 포착",
-          "priority": 95,
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/12/2026121213343113748",
           "sourceLabel": "스타뉴스",
@@ -2372,183 +2494,9 @@
             "extraction": "playwright",
             "collectedAt": "2026-12-12T07:53:18.848Z"
           }
-        },
-        {
-          "id": "issue-7",
-          "rank": 7,
-          "keyword": "제로베이스원 '멋진 무대 기대하세요!'",
-          "title": "제로베이스원 '멋진 무대 기대하세요!'",
-          "rawKeyword": "제로베이스원 '멋진 무대 기대하세요!'",
-          "description": "스타뉴스 최신 기사 · 제로베이스원 '멋진 무대 기대하세요!'",
-          "priority": 94,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/12/2026121211582551123",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "제로베이스원 나무위키",
-            "제로베이스원 해체",
-            "제로베이스원의 친한친구",
-            "제로베이스원 한유진",
-            "제로베이스원 장하오",
-            "제로베이스원 리키",
-            "제로베이스원 콘서트",
-            "제로베이스원 김지웅"
-          ],
-          "expansionSeed": "제로베이스원",
-          "ago": "4시간 전",
-          "agoMinutes": 240,
-          "publishedLabel": "2026-12-12T03:00:26.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121211582551123_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "제로베이스원 '멋진 무대 기대하세요!' 최신 이슈와 핵심 내용 정리",
-              "home": "제로베이스원 '멋진 무대 기대하세요!', 제로베이스원 '멋진 무대 기대하세요!' 관련 확인할 점",
-              "topic": "제로베이스원 '멋진 무대 기대하세요!'",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 제로베이스원 '멋진 무대 기대하세요!'",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/music/2026/12/12/2026121211582551123",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121211582551123_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "제로베이스원 '멋진 무대 기대하세요!'"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-12T07:53:18.848Z"
-          }
-        },
-        {
-          "id": "issue-8",
-          "rank": 8,
-          "keyword": "\"5조 베팅\"..넷플릭스, 월드컵 중계권 따냈다 '유료 장벽 논란'",
-          "title": "\"5조 베팅\"..넷플릭스, 월드컵 중계권 따냈다 '유료 장벽 논란'",
-          "rawKeyword": "\"5조 베팅\"..넷플릭스, 월드컵 중계권 따냈다 '유료 장벽 논란'",
-          "description": "스타뉴스 최신 기사 · \"5조 베팅\"..넷플릭스, 월드컵 중계권 따냈다 '유료 장벽 논란'",
-          "priority": 93,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/12/2026121211445871742",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "피부장벽크림",
-            "장벽크림",
-            "피부장벽",
-            "베를린 장벽",
-            "장벽강화크림",
-            "비관세장벽",
-            "해상장벽",
-            "무역장벽"
-          ],
-          "expansionSeed": "5조",
-          "ago": "4시간 전",
-          "agoMinutes": 240,
-          "publishedLabel": "2026-12-12T02:57:59.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121211445871742_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "\"5조 베팅\"..넷플릭스, 월드컵 중계권 따냈다 '유료 장벽 논란' 최신 이슈와 핵심 내용 정리",
-              "home": "\"5조 베팅\"..넷플릭스, 월드컵 중계권 따냈다 '유료 장벽 논란', \"5조 베팅\"..넷플릭스, 월드컵 중계권 따냈다 '유료 장벽 논란' 관련 확인할 점",
-              "topic": "\"5조 베팅\"..넷플릭스, 월드컵 중계권 따냈다 '유료 장벽 논란'",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · \"5조 베팅\"..넷플릭스, 월드컵 중계권 따냈다 '유료 장벽 논란'",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/12/2026121211445871742",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121211445871742_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "\"5조 베팅\"..넷플릭스, 월드컵 중계권 따냈다 '유료 장벽 논란'"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-12T07:53:18.848Z"
-          }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "아이브, 美 빌보드 관계자 선정 '2026 최고 K팝 앨범' 랭크",
-          "title": "아이브, 美 빌보드 관계자 선정 '2026 최고 K팝 앨범' 랭크",
-          "rawKeyword": "아이브, 美 빌보드 관계자 선정 '2026 최고 K팝 앨범' 랭크",
-          "description": "스타뉴스 최신 기사 · 아이브, 美 빌보드 관계자 선정 '2026 최고 K팝 앨범' 랭크",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/12/2026121211351269640",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "랭크77",
-            "더랭크",
-            "판다랭크",
-            "fc랭크",
-            "롤 랭크",
-            "랭크셔",
-            "윌 랭크셔",
-            "블로랭크"
-          ],
-          "expansionSeed": "아이브",
-          "ago": "5시간 전",
-          "agoMinutes": 300,
-          "publishedLabel": "2026-12-12T02:41:35.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121211351269640_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "아이브, 美 빌보드 관계자 선정 '2026 최고 K팝 앨범' 랭크 최신 이슈와 핵심 내용 정리",
-              "home": "아이브, 美 빌보드 관계자 선정 '2026 최고 K팝 앨범' 랭크, 아이브, 美 빌보드 관계자 선정 '2026 최고 K팝 앨범' 랭크 관련 확인할 점",
-              "topic": "아이브, 美 빌보드 관계자 선정 '2026 최고 K팝 앨범' 랭크",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 아이브, 美 빌보드 관계자 선정 '2026 최고 K팝 앨범' 랭크",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/12/2026121211351269640",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121211351269640_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "아이브, 美 빌보드 관계자 선정 '2026 최고 K팝 앨범' 랭크"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-12T07:53:18.848Z"
-          }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-12T07:55:24.053Z"
+  "updatedAt": "2026-12-12T08:11:32.817Z"
 }
