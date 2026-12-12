@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T12:27:08.912Z",
+ "builtAt": "2026-12-12T12:37:13.656Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "1254회 로또 당첨 번호",
@@ -16,7 +16,7 @@
     "daum"
    ],
    "articles90": 30,
-   "recent20": 13,
+   "recent20": 4,
    "press": 25,
    "firstArticleAt": "2026-12-12T11:40:00.000Z",
    "exclusive": false,
@@ -43,6 +43,39 @@
    ]
   },
   {
+   "keyword": "세르비아 폭발물 공장 폭발",
+   "sources": [
+    "signal.bz",
+    "daum"
+   ],
+   "articles90": 15,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-12T11:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'진도3 지진파' 대폭발...세르비아 폭발물 공장 초토화",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-12T12:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445908?sid=104"
+    },
+    {
+     "title": "세르비아 폭발물 공장 연쇄 폭발…700여명 부상·주민 대피령",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-12T12:28:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96841"
+    },
+    {
+     "title": "세르비아 폭발물 공장서 대규모 폭발 사고…사상자 700여명",
+     "press": "segye.com",
+     "publishedAt": "2026-12-12T12:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182558?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "놀면 뭐하니",
    "sources": [
     "nate"
@@ -50,10 +83,16 @@
    "articles90": 7,
    "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-12T11:06:00.000Z",
+   "firstArticleAt": "2026-12-12T11:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "유재석, 무명시절 터보 팬미팅 MC였다 \"100만원 받아\"(놀면 뭐하니?)",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-12T12:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763567"
+    },
     {
      "title": "'놀면 뭐하니?' 최예나·주우재, 투투 무대…고 김지훈 13주기에 다시 울...",
      "press": "jemin.com",
@@ -65,22 +104,16 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-12-12T12:16:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299690"
-    },
-    {
-     "title": "'놀면 뭐하니?' 유영우, 무대서 울컥…\"돌아가신 아버지 생각나\"",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-12T11:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763565"
     }
    ]
   },
   {
-   "keyword": "한준호, 미국서 보안 우려 제기",
+   "keyword": "한준호 외교성과 보안 우려",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-12T11:15:00.000Z",
    "exclusive": false,
@@ -112,7 +145,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-12T11:11:00.000Z",
    "exclusive": false,
@@ -139,44 +172,45 @@
    ]
   },
   {
-   "keyword": "제주항공 참사 합동천도재",
+   "keyword": "하루",
    "sources": [
-    "signal.bz"
+    "google"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-12T11:27:00.000Z",
+   "firstArticleAt": "2026-12-12T11:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "제주항공 참사 2주기 앞두고 합동천도재…유가족 \"아직 진실 찾지 못해...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-12T12:20:00.000Z",
-     "link": "https://www.ajunews.com/view/20261212211702995"
+     "title": "넥스지 하루 ‘매력적인 눈빛’[포토엔HD]",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-12T12:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196681"
     },
     {
-     "title": "제주항공 참사 2주기 앞두고 오늘(12일) 무안공항에서 합동 천도재",
-     "press": "kjmbc.co.kr",
-     "publishedAt": "2026-12-12T11:40:00.000Z",
-     "link": "https://kjmbc.co.kr/NewsArticle/1549954"
+     "title": "\"승리는 시간문제\"라던 푸틴, 하루 만에 휴전 제안‥종전 가능성은?",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-12T11:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541737?sid=104"
     },
     {
-     "title": "12·29 여객기 참사 2주기 앞두고 무안공항에서 합동 천도재",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-12T11:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445905?sid=102"
+     "title": "박민수·하루 화음에 객석 눈물…이창민, 386점으로 2연승",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T11:12:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789309"
     }
    ]
   },
   {
    "keyword": "로몬",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-12T11:47:00.000Z",
    "exclusive": false,
@@ -203,77 +237,43 @@
    ]
   },
   {
-   "keyword": "유영우",
+   "keyword": "홍준표 파멸 주장",
    "sources": [
-    "signal.bz",
-    "google"
+    "daum"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-12T11:06:00.000Z",
+   "firstArticleAt": "2026-12-12T11:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'놀면 뭐하니?' 유영우, 무대서 울컥…\"돌아가신 아버지 생각나\"",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-12T11:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763565"
+     "title": "홍준표의 경고…\"대학생들 일어나면 그 체제 무너지는 신호\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-12T12:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971025?sid=100"
     },
     {
-     "title": "“돌아가신 아버지 생각나 울컥” 유영우, 존박과 듀엣 무대 중 눈물(‘...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-12T11:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005776973"
+     "title": "홍준표 “대학생들 일어나면 체제 무너지는 신호…李 정권 알고 있나”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-12T12:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692172?sid=100"
     },
     {
-     "title": "존박·유영우, 녹색지대 감성 되살렸다…'놀면 뭐하니?'서 만난 '준비 없...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-12T11:06:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851442"
-    }
-   ]
-  },
-  {
-   "keyword": "하루",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-12T10:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"승리는 시간문제\"라던 푸틴, 하루 만에 휴전 제안‥종전 가능성은?",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-12T11:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541737?sid=104"
-    },
-    {
-     "title": "박민수·하루 화음에 객석 눈물…이창민, 386점으로 2연승",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-12T11:12:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789309"
-    },
-    {
-     "title": "하루, 투병 중이던 어머니께 들려드린 노래…\"일주일 뒤 돌아가셔\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-12T10:58:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789308"
+     "title": "“대학생들이 일어나면”…홍준표, 이재명 정권에 날린 경고",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-12T11:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424382?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1318,
-  "matched": 588,
-  "avgLeadMin": 514,
+  "flagged": 1320,
+  "matched": 587,
+  "avgLeadMin": 501,
   "recent": [
    {
     "keyword": "반려견",
