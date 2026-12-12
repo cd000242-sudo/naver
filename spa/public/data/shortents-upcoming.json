@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T14:07:50.598Z",
+ "builtAt": "2026-12-12T14:17:54.469Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,14 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "20대 졸업생 고등학교 침입",
+   "keyword": "20대 고등학교 침입 체포",
    "sources": [
     "daum"
    ],
-   "articles90": 17,
+   "articles90": 13,
    "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-12T12:40:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-12T12:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -35,10 +35,10 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009341602?sid=102"
     },
     {
-     "title": "둔기 들고 모교 선생님 찾아간 졸업생… 수차례 스토킹 혐의 구속 영장",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-12T13:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971027?sid=102"
+     "title": "양천구서 둔기 들고 고등학교 침입한 20대 구속영장 신청",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-12T13:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410094?sid=102"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 4,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-12T13:02:00.000Z",
    "exclusive": false,
@@ -79,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-12T12:44:00.000Z",
+   "firstArticleAt": "2026-12-12T13:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "장동혁 \"대법원장 탄핵소추, 12·10 탄핵 내란...헌재 기각해야\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-12T14:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445932?sid=100"
+    },
     {
      "title": "형은 曺 탄핵 '발의', 동생은 탄핵 '심판 수장' … 차진아 \"김상환 소장...",
      "press": "newdaily.co.kr",
@@ -97,12 +103,6 @@
      "press": "weekly.khan.co.kr",
      "publishedAt": "2026-12-12T13:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/033/0000054005?sid=100"
-    },
-    {
-     "title": "조희대 탄핵 후 첫 주말…거리로 나선 野, 정당성 강조한 與",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-12T13:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063809?sid=100"
     }
    ]
   },
@@ -111,10 +111,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T12:40:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T12:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -174,7 +174,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1317,
+  "flagged": 1318,
   "matched": 585,
   "avgLeadMin": 504,
   "recent": [
