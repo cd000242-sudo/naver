@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T13:47:43.988Z",
+ "builtAt": "2026-12-12T13:57:47.363Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,13 +11,13 @@
  "measured": 22,
  "candidates": [
   {
-   "keyword": "20대 졸업생 둔기 침입",
+   "keyword": "20대 졸업생 고등학교 침입",
    "sources": [
     "daum"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 16,
+   "articles90": 17,
+   "recent20": 1,
+   "press": 17,
    "firstArticleAt": "2026-12-12T12:31:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -43,66 +43,66 @@
    ]
   },
   {
+   "keyword": "세르비아 폭발물 공장 폭발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-12T12:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "세르비아 폭약 공장서 연쇄 폭발…최소 11명 사망·1600명 부상(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T13:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341604?sid=104"
+    },
+    {
+     "title": "세르비아 폭발물 공장서 대형 폭발...\"최소 11명 사망·천6백 명 부상\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-12T13:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445924?sid=104"
+    },
+    {
+     "title": "세르비아 폭발물 공장 대규모 연쇄 폭발…최소 11명 사망·1600여명 부상",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-12T13:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165739?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "울산 조희대 탄핵 규탄",
    "sources": [
     "nate"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-12T12:22:00.000Z",
+   "firstArticleAt": "2026-12-12T12:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "형은 曺 탄핵 '발의', 동생은 탄핵 '심판 수장' … 차진아 \"김상환 소장...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-12T13:54:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/12/2026121250071.html"
+    },
+    {
+     "title": "“형이 발의한 탄핵안 동생이 심판”…김상환 헌재소장, 제척 대상일까",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-12-12T13:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000054005?sid=100"
+    },
     {
      "title": "조희대 탄핵 후 첫 주말…거리로 나선 野, 정당성 강조한 與",
      "press": "weekly.chosun.com",
      "publishedAt": "2026-12-12T13:37:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/053/0000063809?sid=100"
-    },
-    {
-     "title": "국민의힘, 울산서 조희대 대법원장 탄핵·이재명 재판취소 규탄대회",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T13:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016495530?sid=100"
-    },
-    {
-     "title": "국민의힘, 울산서 조희대 대법원장 탄핵 규탄",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T12:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341599?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "세르비아 폭발물 공장 폭발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T12:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'진도3 지진파' 대폭발...세르비아 폭발물 공장 초토화",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-12T13:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445920?sid=104"
-    },
-    {
-     "title": "세르비아 폭발물 공장서 대형 폭발...\"7백여 명 병원 이송\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-12T13:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445910?sid=104"
-    },
-    {
-     "title": "세르비아 폭약 공장 폭발 1300여명 부상…소방관 등 최소 7명 사망(종합...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T13:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379693?sid=104"
     }
    ]
   },
@@ -142,7 +142,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1318,
+  "flagged": 1319,
   "matched": 585,
   "avgLeadMin": 504,
   "recent": [
