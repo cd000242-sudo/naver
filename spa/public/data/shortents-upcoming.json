@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T14:48:05.510Z",
+ "builtAt": "2026-12-12T14:58:08.629Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,13 +11,45 @@
  "measured": 22,
  "candidates": [
   {
+   "keyword": "직장동료 살해",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-12T13:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "술자리 후 직장 동료 차도로 밀어 숨지게 한 50대 체포",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-12T14:52:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456999"
+    },
+    {
+     "title": "직장 동료 차도로 밀어 살해한 50대‥\"기억 안 난다\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-12T14:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541750?sid=102"
+    },
+    {
+     "title": "술 마시고 택시잡다가…직장동료 차도로 민 50대 “기억나지 않는다”,...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-12T14:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839569?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "울산 조희대 탄핵 규탄",
    "sources": [
     "signal.bz",
     "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-12T13:37:00.000Z",
    "exclusive": false,
@@ -46,7 +78,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1314,
+  "flagged": 1315,
   "matched": 583,
   "avgLeadMin": 504,
   "recent": [
