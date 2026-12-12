@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T21:40:22.193Z",
+ "builtAt": "2026-12-12T21:50:26.004Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,133 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "트럼프·시진핑 15일 만찬",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T20:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[마이애미 G20 D-1] 트럼프式 다자외교…미중 무역휴전 연장할까",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T21:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379789?sid=104"
-    },
-    {
-     "title": "트럼프, G20서 시진핑과 별도 만찬...백악관 \"합의 발표 없을 듯\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-12T21:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445988?sid=104"
-    },
-    {
-     "title": "트럼프, G20서 15일 시진핑과 만찬…백악관 “별도 발표 없다”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-12T21:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312159?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "가능한 사랑",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-12T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'가능한 사랑' 설경구 \"이창동 감독님의 '표현하지 말고 느껴라'는 말씀...",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-12T21:38:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945259"
+     "title": "백악관 “트럼프, G20 때 여러 약식 회담… 골프 일정은 없어”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-12T21:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015009?sid=104"
     },
     {
-     "title": "이창동 '가능한 사랑', 英 BBC '올해 최고의 영화 26편' 선정",
+     "title": "트럼프, G20서 시진핑과 별도 만찬…무역 상황 점검",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-12T21:46:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449301"
+    },
+    {
+     "title": "[마이애미 G20 D-1] 트럼프式 다자외교…미중 무역휴전 연장할까",
      "press": "newsis.com",
-     "publishedAt": "2026-12-12T21:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014379788"
+     "publishedAt": "2026-12-12T21:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379789?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "엄지성",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T21:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "엄지성, 시즌 5호골에 MOM까지…평점 8.92점 스완지시티 해결사",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-12T21:48:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851511"
     },
     {
-     "title": "이창동 ‘가능한 사랑’, 美 시카고영화비평가협회 외국어 작품상",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-12T21:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763575"
+     "title": "韓 축구 대박 소식! 'PL 승격 도전' 엄지성, 챔피언십 10호 골 폭발→역...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-12-12T21:30:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000228094"
+    },
+    {
+     "title": "\"때로는 한심할 지경이었다\" 엄지성 환상골에도 1-1로 비긴 스완지 지역...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2026-12-12T21:30:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000091328"
+    }
+   ]
+  },
+  {
+   "keyword": "김진아 LPBA 첫 우승",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T20:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"넌 우승 절대 못해\" 대인기피증 만들었던 악담... 본인도 의심했던 김...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-12T21:01:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/108/0003495010"
+    },
+    {
+     "title": "김진아, LPBA 결승 '김가영 키드' 박정현 꺾고 첫 우승",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-12T20:30:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96843"
+    },
+    {
+     "title": "“돈 없어 굶고, 가망성 없나 자책까지” LPBA 4년5개월만 첫 우승 김진...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-12T20:23:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/468/0001287277"
+    }
+   ]
+  },
+  {
+   "keyword": "윤민수 아들 윤후 매니저",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-12T20:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "윤민수 \"아들 윤후, 군 복무 위해서 미국 유학 중단하고 귀국\"('전참시'...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-12T21:02:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797109200532521010"
+    },
+    {
+     "title": "윤민수, 가수 데뷔한 윤후 ‘부모 후광 논란’에 “외려 내가 덕 봐”(전...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-12T20:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196768"
+    },
+    {
+     "title": "윤후, 라면 광고비 행방 의문 “윤민수 다 날 위해 썼다는데”(전참시)",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-12T20:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196767"
     }
    ]
   }
@@ -79,8 +142,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1315,
-  "matched": 580,
-  "avgLeadMin": 537,
+  "matched": 579,
+  "avgLeadMin": 527,
   "recent": [
    {
     "keyword": "파타야서 한국인 체포",
