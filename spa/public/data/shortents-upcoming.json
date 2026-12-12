@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T22:30:39.856Z",
+ "builtAt": "2026-12-12T22:40:43.209Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "조희대 탄핵",
    "sources": [
     "daum"
    ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 11,
+   "articles90": 16,
+   "recent20": 1,
+   "press": 12,
    "firstArticleAt": "2026-12-12T21:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "오세훈, 조희대 탄핵에 \"폭정·독재\" 비판하며 반대 서명",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-12T22:35:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092687"
+    },
     {
      "title": "헌정사상 첫 대법원장 탄핵심판…헌재, 조희대 정년퇴임 전에 결론 낼까",
      "press": "mk.co.kr",
@@ -33,12 +39,6 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-12T22:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001410100?sid=100"
-    },
-    {
-     "title": "\"탄핵 비판\" 대학 시국선언 확산‥다음 주 공동행동",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-12T22:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541761?sid=102"
     }
    ]
   },
@@ -76,77 +76,50 @@
    ]
   },
   {
-   "keyword": "굿파트너 2",
+   "keyword": "트럼프 젤렌스키 통화",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T21:23:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-12T21:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘굿파트너2’ 김혜윤 친모 상간남, 알고 보니 존경받던 판사 권해효…...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-12T22:26:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182761"
+     "title": "트럼프 “푸틴, 우크라이나 공세 중단할 것”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-12T22:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211239?sid=104"
     },
     {
-     "title": "'굿파트너2' 장나라, 5년 양다리 아내에 배신당한 의뢰인에 \"현실 직시해...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-12T21:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788695"
+     "title": "백악관 “트럼프, G20 때 여러 약식 회담… 골프 일정은 없어”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-12T21:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015009?sid=104"
     },
     {
-     "title": "[스브스夜] '굿파트너2' 장나라, 지승현에 \"모든 것은 유나의 선택, 잘 ...",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-12T21:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000328654"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 정면 돌파",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T21:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "與, 한준호 논란에 '속앓이'...당정 지지율 최저치에 위기감",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-12T22:28:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789346"
-    },
-    {
-     "title": "\"형님, 한준호입니다\" 정면돌파‥강행 기류에 '우려'",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-12T22:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541762?sid=100"
-    },
-    {
-     "title": "의혹 해명에도 '사퇴 압박·반대 여론'…기로 선 한준호 운명은",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379774?sid=100"
+     "title": "트럼프, G20서 시진핑과 별도 만찬...백악관 \"합의 발표 없을 듯\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-12T21:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445988?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1315,
-  "matched": 581,
-  "avgLeadMin": 509,
+  "flagged": 1314,
+  "matched": 580,
+  "avgLeadMin": 510,
   "recent": [
+   {
+    "keyword": "굿파트너 2",
+    "hitKeyword": "굿파트너2 아빠 실격",
+    "hitAt": "2026-12-13T07:30:00+09:00",
+    "leadMin": 19
+   },
    {
     "keyword": "김진아 LPBA 챔피언십",
     "hitKeyword": "김진아 LPBA 첫 우승",
@@ -200,12 +173,6 @@
     "hitKeyword": "G20 미중 담판",
     "hitAt": "2026-12-13T06:00:00+09:00",
     "leadMin": 3630
-   },
-   {
-    "keyword": "이 대통령 G20·페루 순방",
-    "hitKeyword": "G20 미중 담판",
-    "hitAt": "2026-12-13T06:00:00+09:00",
-    "leadMin": 3609
    }
   ]
  }
