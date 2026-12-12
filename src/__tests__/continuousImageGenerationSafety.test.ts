@@ -65,7 +65,7 @@ describe('continuous and multi-account image generation safety', () => {
     expect(rendererCode).toMatch(/FLOW_AUTOMATION_IMAGE_ITEM_TIMEOUT_MS\s*=\s*7\s*\*\s*60\s*\*\s*1000/);
     expect(rendererCode).toMatch(/FLOW_AUTOMATION_BATCH_MAX_TIMEOUT_MS\s*=\s*18\s*\*\s*60\s*\*\s*1000/);
     expect(rendererCode).toMatch(/const BATCH_TIMEOUT_MS = isFlowProvider/);
-    expect(rendererCode).toMatch(/const MAX_RETRIES = isFlowProvider \? 2 : 3/);
+    expect(rendererCode).toMatch(/const MAX_RETRIES = provider === 'muse-web-image' \? 1 : isFlowProvider \? 2 : 3/);
     expect(rendererCode).toMatch(/isMultiAccount:\s*true/);
     expect(rendererCode).toMatch(/longRunImageGeneration:\s*true/);
     expect(mainCode).toMatch(/imageEngineStabilizeDelayMs[\s\S]{0,120}?15_000/);

@@ -47,7 +47,8 @@ describe('이미지 관리 탭 AI 이미지 생성 (headingImageGen) — codex-i
 
   it('요청이 통째로 실패해도 멈추지 않고, 못 받은 칸은 1장씩 만든다', () => {
     expect(callBlock).toMatch(/catch \(gsTabError\) \{[\s\S]*1장씩 만듭니다/);
-    expect(callBlock).not.toMatch(/throw /);
+    expect(callBlock).toContain('if (generationStopIsEngineLevelError(gsTabError, imageSource)) throw gsTabError;');
+    expect(callBlock.replace('throw gsTabError;', '')).not.toMatch(/throw /);
   });
 
   it('받은 칸은 엔진 분기보다 먼저 쓰고, codex-image 1장 경로는 그대로 남아 있다', () => {
@@ -63,7 +64,7 @@ describe('이미지 관리 탭 AI 이미지 생성 (headingImageGen) — codex-i
   });
 
   it('요청은 소제목 반복문보다 앞에서 한 번 끝난다', () => {
-    expect(tab.indexOf('items: gsTabBatch')).toBeLessThan(tab.indexOf('results.push(await generateOne(filteredHeadings[i], i));'));
+    expect(tab.indexOf('items: gsTabBatch')).toBeLessThan(tab.indexOf('const result = await generateOne(filteredHeadings[i], i);'));
   });
 });
 

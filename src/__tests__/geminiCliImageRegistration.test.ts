@@ -72,15 +72,15 @@ describe('Gemini 구독 이미지 - 화면 등록 목록', () => {
     const html = readRoot('public/index.html');
     expect(html.match(/<option value="gemini-cli-image"/g)?.length).toBe(1);
     expect(html).toMatch(/<option value="gemini-cli-image"[^>]*>Gemini 구독 이미지 \(Gemini CLI · 별도 비용 없음\)/);
-    // The new option sits right after the Codex one.
-    expect(html).toMatch(/<option value="codex-image"[^\n]*\n\s*<option value="gemini-cli-image"/);
+    // The three account-backed choices stay together in the picker.
+    expect(html).toMatch(/<option value="codex-image"[^\n]*\n\s*<option value="muse-web-image"[^\n]*\n\s*<option value="gemini-cli-image"/);
   });
 
   it('이미지 설정 모달: 타입 유니온, 라벨, 유효값 두 곳, 카드', () => {
     const settings = read('renderer/components/HeadingImageSettings.ts');
     expect(settings).toContain("| 'gemini-cli-image'");
     expect(settings).toContain("'gemini-cli-image': '✨ Gemini 구독 이미지 (Gemini CLI · 별도 비용 없음)'");
-    expect(settings.match(/'local-folder', 'gemini-cli-image'\]/g)?.length).toBe(2);
+    expect(settings.match(/'local-folder', 'gemini-cli-image', 'muse-web-image'\]/g)?.length).toBe(2);
     expect(settings).toContain('data-value="gemini-cli-image"');
   });
 

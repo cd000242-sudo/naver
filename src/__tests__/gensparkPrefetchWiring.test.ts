@@ -25,7 +25,7 @@ describe('generateImagesForAutomation — 젠스파크 미리 한꺼번에', () 
   it('한꺼번에 요청이 실패해도 멈추지 않고 1장씩으로 넘어간다', () => {
     expect(prefetchBlock).toMatch(/catch \(gsPrefetchError\) \{[\s\S]*1장씩 만듭니다/);
     // Limit / login / model stops are the same for every slot: they go to the stop window instead of being hammered one by one.
-    expect(prefetchBlock).toContain('if (generationStopIsEngineLevelError(gsPrefetchError)) throw gsPrefetchError;');
+    expect(prefetchBlock).toContain('if (generationStopIsEngineLevelError(gsPrefetchError, provider)) throw gsPrefetchError;');
     expect(prefetchBlock.replace('throw gsPrefetchError;', '')).not.toMatch(/throw /);
   });
 
@@ -60,7 +60,7 @@ describe('generateImagesForAutomation — 젠스파크 미리 한꺼번에', () 
     expect(tab).toMatch(/items: gsTabBatch,[\s\S]*?allowPartialResults: true,/);
     expect(tab).toMatch(/gsTabPrefetched = gsPrefetchMatchImages\(gsTabItems, gsTabBodyIndexes,/);
     expect(tab).toMatch(/const gsTabReady = gsTabPrefetched\.get\(i\);\s*if \(gsTabReady\) \{[\s\S]*?\} else if \(isShoppingConnectForCurrentPost\(\)\) \{/);
-    expect(tab.indexOf('items: gsTabBatch')).toBeLessThan(tab.indexOf('results.push(await generateOne(filteredHeadings[i], i));'));
+    expect(tab.indexOf('items: gsTabBatch')).toBeLessThan(tab.indexOf('const result = await generateOne(filteredHeadings[i], i);'));
     expect(tab).toMatch(/from '\.\.\/\.\.\/image\/fullAuto\/gensparkBodyPrefetch\.js'/);
   });
 
