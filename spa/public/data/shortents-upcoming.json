@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T22:10:32.591Z",
+ "builtAt": "2026-12-12T22:20:36.605Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,47 +8,48 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "윤문식 동치미 집 증여",
+   "keyword": "엄지성",
    "sources": [
-    "daum"
+    "google"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-12T21:08:00.000Z",
+   "firstArticleAt": "2026-12-12T21:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "윤문식, 집만 18채 보유 '부동산 부자'...재혼 전 6채씩 아들·딸에 증여",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-12T22:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004474690"
+     "title": "'엄지성 리그 5호골' 스완지시티, 찰턴과 1-1 무승부",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-12T22:16:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/001/0016495696"
     },
     {
-     "title": "김한석, 딸에 쓴 돈 영수증 다 모아…\"빌려준다고 말해\" ('동치미')",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-12T22:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788699"
-    },
-    {
-     "title": "'동치미' 윤문식 집 증여, 자식 1명당 6채씩-최주봉은?",
-     "press": "mediafine.co.kr",
+     "title": "엄지성, 시즌 5호골에 MOM까지…평점 8.92점 스완지시티 해결사",
+     "press": "jemin.com",
      "publishedAt": "2026-12-12T21:48:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96851"
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851511"
+    },
+    {
+     "title": "\"때로는 한심할 지경이었다\" 엄지성 환상골에도 1-1로 비긴 스완지 지역...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2026-12-12T21:30:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000091328"
     }
    ]
   },
   {
    "keyword": "월드투어 파이널스 이소희-백하나",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-12T21:15:00.000Z",
    "exclusive": false,
@@ -73,76 +74,11 @@
      "link": "https://m.sports.naver.com/general/article/001/0016495635"
     }
    ]
-  },
-  {
-   "keyword": "엄지성",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T21:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엄지성, 시즌 5호골에 MOM까지…평점 8.92점 스완지시티 해결사",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-12T21:48:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851511"
-    },
-    {
-     "title": "\"때로는 한심할 지경이었다\" 엄지성 환상골에도 1-1로 비긴 스완지 지역...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-12T21:30:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000091328"
-    },
-    {
-     "title": "韓 축구 대박 소식! 'PL 승격 도전' 엄지성, 챔피언십 10호 골 폭발→역...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-12T21:30:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000228094"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-12T20:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'굿파트너2' 장나라, 5년 양다리 아내에 배신당한 의뢰인에 \"현실 직시해...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-12T21:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788695"
-    },
-    {
-     "title": "[스브스夜] '굿파트너2' 장나라, 지승현에 \"모든 것은 유나의 선택, 잘 ...",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-12T21:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000328654"
-    },
-    {
-     "title": "'굿파트너2' 장나라, 의뢰인 7년 시험관→얻은 딸 친자 아니었다 '충격...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-12T20:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788689"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1317,
+  "flagged": 1316,
   "matched": 583,
   "avgLeadMin": 519,
   "recent": [
