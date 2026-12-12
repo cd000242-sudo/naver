@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T23:10:53.547Z",
+ "builtAt": "2026-12-12T23:20:57.207Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -39,6 +39,39 @@
      "press": "lawissue.co.kr",
      "publishedAt": "2026-12-12T22:44:00.000Z",
      "link": "https://www.lawissue.co.kr/view.php?ud=202612130741375076204ead0791_12"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 4,
+   "press": 2,
+   "firstArticleAt": "2026-12-12T23:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'신의 구슬' 호송대, 몽골군 추격 피해 절벽아래 전원 입수",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T23:18:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789363"
+    },
+    {
+     "title": "린, OST 여왕 귀환…'신의 구슬' OST '하루였고 전부였다' 발매",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T23:14:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789360"
+    },
+    {
+     "title": "'신의 구슬' 호송대, 몽골군 피해 절벽 입수",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-12T23:14:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299773"
     }
    ]
   }
