@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T08:35:40.212Z",
+ "builtAt": "2026-12-12T08:45:45.628Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,102 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "광주 K리그1 잔류",
    "sources": [
     "daum"
    ],
-   "articles90": 67,
-   "recent20": 20,
-   "press": 37,
+   "articles90": 72,
+   "recent20": 13,
+   "press": 40,
    "firstArticleAt": "2026-12-12T07:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[현장목소리] '극적인 잔류' 이정규 감독 \"기쁨보다 죄송함이 크다. 초보...",
-     "press": "sportalkorea.com",
-     "publishedAt": "2026-12-12T08:33:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/139/0002257359"
+     "title": "광주, 창단 첫 승격 노린 서울이랜드에 2대 1 극적 역전승…K리그1 잔류",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-12T08:43:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/056/0012312066"
     },
     {
-     "title": "'친정 서울E에 비수' 광주 아이데일 \"슬프지만, 잔류는 자랑스러워\"[승...",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-12T08:30:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945254"
+     "title": "광주, 승강PO 극적 역전승...K리그1 잔류 확정",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-12T08:43:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/052/0002445873"
     },
     {
-     "title": "비수 꽂은 아이데일! 광주FC, 가까스로 1부리그 잔류…이랜드 또 물거품",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-12T08:30:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/119/0003165727"
+     "title": "광주, 서울 이랜드 꺾고 K리그1 잔류…감독 “광주만의 공격 축구 보여...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-12T08:40:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/028/0002836577"
     }
    ]
   },
   {
-   "keyword": "대구과학고 시국선언",
+   "keyword": "대학가 조희대 탄핵 시국선언",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2026-12-12T07:08:00.000Z",
+   "articles90": 23,
+   "recent20": 5,
+   "press": 22,
+   "firstArticleAt": "2026-12-12T07:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대구과학고 ‘탄핵 반대’ 시국선언, 학생회도 모른 채 여론몰이",
-     "press": "kbsm.net",
+     "title": "[속보] 대학 넘어 고교까지 시국선언 확산… 나경원 \"기성세대 침묵 깨...",
+     "press": "cjb.co.kr",
+     "publishedAt": "2026-12-12T08:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/655/0000033920?sid=100"
+    },
+    {
+     "title": "2년 전 계엄 규탄했던 대학생들…이번엔 대법원장 탄핵에 반발",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-12T08:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855504?sid=102"
+    },
+    {
+     "title": "사상 초유의 대법원장 탄핵…대학가 넘어 고교까지 시국선언 [MBN 토요와...",
+     "press": "mbn.co.kr",
      "publishedAt": "2026-12-12T08:28:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=545627"
-    },
-    {
-     "title": "[속보] 홍준표, 대학가 시국선언에 \"대학생들 일어나면 그 체제가 무너...",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-12T08:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002470202?sid=100"
-    },
-    {
-     "title": "대학생 시국선언 확산…홍준표가 이 대통령 향해 날린 '무서운 경고'",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-12T08:24:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182681"
+     "link": "https://n.news.naver.com/mnews/article/057/0001982388?sid=004"
     }
    ]
   },
   {
    "keyword": "세르비아 폭발물 공장 폭발",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
+   "articles90": 14,
+   "recent20": 3,
+   "press": 14,
    "firstArticleAt": "2026-12-12T07:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "세르비아 폭발물 공장 폭발…600명 이상 치료, 주민 6000명 대피령",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-12T08:38:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299616"
+    },
+    {
+     "title": "세르비아 폭발물 공장서 연쇄 폭발…약 300명 부상",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-12T08:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000656989?sid=104"
+    },
+    {
      "title": "세르비아 폭발물 공장서 대규모 폭발로 수백 명 부상",
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-12T08:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001541723?sid=104"
-    },
-    {
-     "title": "새벽 3시 ‘쾅쾅쾅’ 연쇄 폭발…세르비아 폭약 제조 공장서 대규모 폭...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-12T08:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005776958?sid=104"
-    },
-    {
-     "title": "세르비아 폭발물 공장서 대규모 연쇄 폭발…수백명 부상",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-12T08:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982384?sid=104"
     }
    ]
   },
@@ -120,7 +119,7 @@
    "capped": false,
    "samples": [
     {
-     "title": "정상 국가 도전하는 日 한국과 방위비 격차 더 커진다…'中도 경계'",
+     "title": "우익의 정상국가로 나아가는 日 한국과 방위비 격차 더 커진다…'中도 ...",
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-12T08:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006424375?sid=104"
@@ -140,6 +139,70 @@
    ]
   },
   {
+   "keyword": "가능한 사랑 BBC 26편 선정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T07:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이창동 감독 '가능한 사랑', 영국 BBC 선정 '올해 최고의 영화' 올랐다",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-12T08:28:00.000Z",
+     "link": "https://www.insight.co.kr/news/585909"
+    },
+    {
+     "title": "'가능한 사랑' 또 세계적 호평…BBC 올해의 영화 26편 포함",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-12T08:22:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110339394399"
+    },
+    {
+     "title": "‘가능한 사랑’, BBC가 뽑은 2026년 최고의 영화 26편 뽑혔다",
+     "press": "segye.com",
+     "publishedAt": "2026-12-12T08:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/022/0004182545"
+    }
+   ]
+  },
+  {
+   "keyword": "이재용 장녀 구글 입사",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-12T07:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성 이재용 회장 아들은 중동 파병, 장녀는 구글 입사…\"재계 안팎 주...",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-12T08:28:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245877"
+    },
+    {
+     "title": "이재용 회장 장녀 이원주씨, 미국 구글 본사 입사",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-12-12T08:26:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448558"
+    },
+    {
+     "title": "이재용 장녀 이원주, 구글서 데이터 과학자로…美 본사 근무",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-12T07:44:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612121642474544ea14faf6f5_1"
+    }
+   ]
+  },
+  {
    "keyword": "조국",
    "sources": [
     "google"
@@ -147,10 +210,16 @@
    "articles90": 6,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-12T07:10:00.000Z",
+   "firstArticleAt": "2026-12-12T07:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조희대 탄핵 외치더니 이번엔 '법원행정처 폐지'...조국의 잇단 훈수, 노...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-12T08:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087938?sid=100"
+    },
     {
      "title": "조국 \"법원행정처 폐지 지금이 골든타임\"…野 \"빈집털이 하겠다는 것\"(종...",
      "press": "newsis.com",
@@ -162,76 +231,6 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-12T07:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009341472?sid=100"
-    },
-    {
-     "title": "조국 \"제2의 조희대 막으려면 법원행정처 폐지해야…지금이 골든타임\"",
-     "press": "kado.net",
-     "publishedAt": "2026-12-12T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000216610?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 규탄 확대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T07:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대구과학고 ‘탄핵 반대’ 시국선언, 학생회도 모른 채 여론몰이",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-12T08:28:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=545627"
-    },
-    {
-     "title": "‘조희대 탄핵’ 첫 주말 갈라진 도심…전국 곳곳서 찬반 집회",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-12T08:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692160?sid=100"
-    },
-    {
-     "title": "민주 \"조희대 탄핵, 삼권분립 침해 아냐…국민들께 적극 설명 예정\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-12T07:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656984?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "도경완, 한정판 시계 자랑",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T07:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "도경완, 가난 코스프레 끝? 日 한정판 시계 자랑 “할인 받아도 미친 X”...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T08:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196611"
-    },
-    {
-     "title": "서민들 염장 지르더니…'가난 코스프레' 도경완, 이번엔 한정판 시계 자...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-12T07:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788663"
-    },
-    {
-     "title": "‘가난 코스프레 논란’ 도경완, 한정판 시계 자랑 “가격 들으면 정신...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-12T07:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652718"
     }
    ]
   },
@@ -266,13 +265,109 @@
      "link": "https://n.news.naver.com/mnews/article/057/0001982381?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "인사처 한준호 재산신고서 논란",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T07:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 재산신고서 논란에⋯인사처 “전산 표출 방식 때문”",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-12T08:42:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660047"
+    },
+    {
+     "title": "인사처, 한준호 재산신고서 서식 논란에 “전산상 표출 방식 때문”",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-12T07:56:00.000Z",
+     "link": "https://www.viva100.com/article/20261212500195"
+    },
+    {
+     "title": "인사처, 한준호 재산신고서 논란 해명…\"전산 표출 방식 문제\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-12T07:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561081?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "걷기",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T08:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“출렁다리 건너 바위 해안 따라 걷기”…삼척 초곡용굴촛대바위길",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-12-12T08:42:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=420884"
+    },
+    {
+     "title": "근로복지공단 울산병원, 지역민과 걷기행사 마련",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-12T08:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445870?sid=102"
+    },
+    {
+     "title": "근로복지공단 울산병원, ‘울산시민과 함께하는 건강 한 걸음’ 걷기대...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-12T08:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163771?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "성리 불후의 명곡",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T07:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'불후의 명곡' 첫 출연 하루, 신동엽에 깜찍 플러팅…무대선 '엄마 향한...",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-12T08:40:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092661"
+    },
+    {
+     "title": "'불후의 명곡' 태진아X이수연→박민수X하루 출격…우승자는?[Ce:스포]",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-12T08:12:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797063018532501010"
+    },
+    {
+     "title": "'웃음꽃 피는 유쾌한 토요일의 명품 MC' 이찬원, '불후의 명곡' 본방사수...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-12T07:40:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299574"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1332,
-  "matched": 600,
-  "avgLeadMin": 525,
+  "flagged": 1335,
+  "matched": 598,
+  "avgLeadMin": 526,
   "recent": [
    {
     "keyword": "삼성생명 신한은행 제압 공동 1위",
