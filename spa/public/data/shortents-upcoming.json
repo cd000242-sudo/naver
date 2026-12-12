@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T14:58:08.629Z",
+ "builtAt": "2026-12-12T15:08:11.999Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,50 +8,82 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "직장동료 살해",
+   "keyword": "파타야 한국인 사망",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 11,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-12T13:46:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-12T13:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "술자리 후 직장 동료 차도로 밀어 숨지게 한 50대 체포",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-12T14:52:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456999"
+     "title": "태국 파타야 고급 콘도서 한국인 여성 사망…도주 20대 韓남성 붙잡혀",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T14:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379701?sid=104"
     },
     {
-     "title": "직장 동료 차도로 밀어 살해한 50대‥\"기억 안 난다\"",
+     "title": "파타야서 부패한 한국 女 시신 발견... 도주했던 20대 한국인 체포",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-12T14:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971029?sid=104"
+    },
+    {
+     "title": "파타야 콘도서 한국인 추정 여성 사망‥도주했던 20대 한국인 체포",
      "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-12T14:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541750?sid=102"
+     "publishedAt": "2026-12-12T14:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541749?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-12T14:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "굿파트너2 유나, 아빠 배웅 거부…9회 예고",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-12T15:02:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612120132"
     },
     {
-     "title": "술 마시고 택시잡다가…직장동료 차도로 민 50대 “기억나지 않는다”,...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-12T14:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839569?sid=102"
+     "title": "‘굿파트너2’ 지승현, 딸 유나에 상처만 주더니 “아빠 실격, 연락하지...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-12T14:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154654"
+    },
+    {
+     "title": "\"네가 참았으면 정상 가정\" 지승현, 장나라에 '적반하장' 태도(굿파트너...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-12T14:42:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110340648669"
     }
    ]
   },
   {
    "keyword": "울산 조희대 탄핵 규탄",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-12T13:37:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-12T13:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -78,10 +110,16 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1315,
-  "matched": 583,
-  "avgLeadMin": 504,
+  "flagged": 1317,
+  "matched": 584,
+  "avgLeadMin": 503,
   "recent": [
+   {
+    "keyword": "놀면 뭐하니",
+    "hitKeyword": "놀면뭐하니 서울가요제",
+    "hitAt": "2026-12-13T00:00:00+09:00",
+    "leadMin": 203
+   },
    {
     "keyword": "세르비아 폭발물 공장 폭발",
     "hitKeyword": "세르비아 폭발물 공장 폭발",
@@ -135,12 +173,6 @@
     "hitKeyword": "가능한 사랑 BBC 선정",
     "hitAt": "2026-12-12T22:00:00+09:00",
     "leadMin": 204
-   },
-   {
-    "keyword": "반려견",
-    "hitKeyword": "이주승 반려견 입양",
-    "hitAt": "2026-12-12T21:00:00+09:00",
-    "leadMin": 7886
    }
   ]
  }
