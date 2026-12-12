@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T05:14:21.354Z",
+ "builtAt": "2026-12-12T05:24:24.498Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 3,
-   "press": 21,
-   "firstArticleAt": "2026-12-12T03:54:00.000Z",
+   "articles90": 20,
+   "recent20": 0,
+   "press": 20,
+   "firstArticleAt": "2026-12-12T04:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -47,62 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 5,
-   "press": 17,
-   "firstArticleAt": "2026-12-12T03:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아들은 해군 장교로 중동행, 딸은 데이터 과학자로 구글행…이재용 두 ...",
-     "press": "greened.kr",
-     "publishedAt": "2026-12-12T05:10:00.000Z",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=357278"
-    },
-    {
-     "title": "이재용 회장 장녀 이원주, 구글 입사…데이터 전문가로 첫발",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-12T05:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001237285?sid=102"
-    },
-    {
-     "title": "중동 향하는 장남·실리콘밸리 간 장녀…이재용 두 자녀의 도전",
-     "press": "ebn.co.kr",
-     "publishedAt": "2026-12-12T05:04:00.000Z",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734453"
-    }
-   ]
-  },
-  {
-   "keyword": "대법원장 탄핵 반대해야",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
+   "articles90": 18,
    "recent20": 4,
-   "press": 12,
+   "press": 18,
    "firstArticleAt": "2026-12-12T04:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[박준규의 이슈언박싱] '서울대 대표'로 조희대 탄핵 지지 선언…알고 ...",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-12T05:12:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=134207"
+     "title": "이재용 아들은 중동 파병, 딸은 구글행…재벌가 자녀 달라진 선택 '눈길...",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-12T05:16:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103104"
     },
     {
-     "title": "“계엄 반대했고, 탄핵 역시 반대한다”… 대학가서 ‘曺 탄핵’ 규탄 ...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-12T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182531?sid=102"
+     "title": "이재용 회장 장녀 이원주씨, 구글 본사 입사",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-12T05:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002449303?sid=105"
     },
     {
-     "title": "[속보]12·3 비상계엄 규탄 앞장선 대학생들…이번엔 대법원장 탄핵 반...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-12T04:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123458?sid=102"
+     "title": "아들은 해군 장교로 중동행, 딸은 데이터 과학자로 구글행…이재용 두 ...",
+     "press": "greened.kr",
+     "publishedAt": "2026-12-12T05:10:00.000Z",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=357278"
     }
    ]
   },
@@ -113,7 +81,7 @@
     "nate"
    ],
    "articles90": 10,
-   "recent20": 2,
+   "recent20": 1,
    "press": 8,
    "firstArticleAt": "2026-12-12T04:04:00.000Z",
    "exclusive": false,
@@ -140,66 +108,66 @@
    ]
   },
   {
+   "keyword": "대법원장 탄핵 논란",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-12T04:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[박준규의 이슈언박싱] '서울대 대표'로 조희대 탄핵 지지 선언…알고 ...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-12T05:12:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134207"
+    },
+    {
+     "title": "조희대 탄핵 공방…與 \"심판대 서야\" vs 野 \"헌정 유린 폭주\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-12T05:02:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094221"
+    },
+    {
+     "title": "조희대 탄핵해 놓고 방중하려던 서영교, 논란 일자 취소",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-12T05:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004014991?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "김정은",
    "sources": [
     "google"
    ],
-   "articles90": 14,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T03:47:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T04:08:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "해마다 20개 군에 공장 짓겠다던 김정은, 이젠 \"군소재지까지 일신\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-12T05:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539287?sid=104"
+    },
+    {
+     "title": "김정은 장남 존재설 부상…WSJ \"김주애 후계 구도 변수로\"",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-12T05:16:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733433"
+    },
     {
      "title": "김정은, 지방발전정책 3년차 첫 준공식 참석...'10년 계획 자신감'",
      "press": "tongilnews.com",
      "publishedAt": "2026-12-12T04:22:00.000Z",
      "link": "http://www.tongilnews.com/news/articleView.html?idxno=218550"
-    },
-    {
-     "title": "김정은, 방중 이후 '지방공장' 준공식 참석…딸 주애도 함께[데일리 북...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T04:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341364?sid=100"
-    },
-    {
-     "title": "강남군식료공장 내부 둘러보는 김정은 북한 국무위원장",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379474?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 논란",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T03:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령 지지율 최저치에 언론 \"한준호에 돌아선 민심\" \"민심에 귀 닫...",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-12T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139243?sid=102"
-    },
-    {
-     "title": "한준호·강금실 자질 논란에 커지는 인사 책임론 … 野 \"靑 검증 라인 문...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-12T04:34:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/12/2026121250050.html"
-    },
-    {
-     "title": "2020년 서류에 2023년 항목이?…한준호 '재산신고서' 의혹, 인사혁신처 ...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-12T04:12:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182642"
     }
    ]
   },
@@ -236,46 +204,46 @@
    ]
   },
   {
-   "keyword": "케빈 파이기 뉴스룸 출연",
+   "keyword": "BTS, 韓 가수 최초 1조원 돌파",
    "sources": [
     "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-12T04:03:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-12T04:10:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'마블 사장' 케빈 파이기, 내일(13일) '뉴스룸' 단독 출격",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-12T04:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652607"
+     "title": "방탄소년단, 빌보드·폴스타 연말투어 차트 동시 석권…\"韓 가수 최초\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T04:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014379481"
     },
     {
-     "title": "‘어벤져스’ 개봉 앞두고…마블 수장 케빈 파이기, 13일 ‘뉴스룸’ 출...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-12T04:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003546507"
+     "title": "방탄소년단(BTS), 美 폴스타 연말 투어 차트 1위..62회 공연 매출 1조원...",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-12T04:18:00.000Z",
+     "link": "http://www.breaknews.com/1259391"
     },
     {
-     "title": "마블 사장 케빈 파이기, ‘어벤져스: 둠스데이’ 탄생 비화 공개 (뉴스...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-12T04:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330981"
+     "title": "BTS, 월드투어 매출 1조원 돌파…‘韓 가수 최초’ 빌보드·폴스타 1위",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-12T04:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763534"
     }
    ]
   },
   {
-   "keyword": "세계 최고령자 별세 117세 111일",
+   "keyword": "세계 최고령자 별세",
    "sources": [
     "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-12T03:54:00.000Z",
+   "firstArticleAt": "2026-12-12T04:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -286,57 +254,57 @@
      "link": "https://n.news.naver.com/mnews/article/055/0001410032?sid=104"
     },
     {
+     "title": "“절대 다투지 않는다”…세계 최고령자 117살로 별세",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-12T04:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836567?sid=104"
+    },
+    {
      "title": "117세로 생 마감한 세계 최고령자…영국 에설 케이터럼 별세",
      "press": "jnilbo.com",
      "publishedAt": "2026-12-12T04:17:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092627"
-    },
-    {
-     "title": "세계 최고령자 에설 케이터럼 별세…117세 111일로 생 마감",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-12T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165705?sid=102"
     }
    ]
   },
   {
-   "keyword": "연합뉴스 하남 트레일런",
+   "keyword": "한준호 논란",
    "sources": [
-    "signal.bz"
+    "google"
    ],
    "articles90": 3,
    "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-12T03:46:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-12T04:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한체대 학생들, 연합뉴스 하남 트레일런 현장 안전·운영 책임졌다",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-12T04:22:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299502"
+     "title": "이 대통령 지지율 최저치에 언론 \"한준호에 돌아선 민심\" \"민심에 귀 닫...",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-12T05:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139243?sid=102"
     },
     {
-     "title": "연합뉴스 하남 트레일런 안전 책임진 한체대 학생들 '숨은 조연'",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T04:11:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016495364"
+     "title": "한준호·강금실 자질 논란에 커지는 인사 책임론 … 野 \"靑 검증 라인 문...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-12T04:34:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/12/2026121250050.html"
     },
     {
-     "title": "중국 구룽차오, 2026 연합뉴스 하남 트레일런 15㎞ 정상…1시간24분49초 ...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-12T03:46:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299487"
+     "title": "2020년 서류에 2023년 항목이?…한준호 '재산신고서' 의혹, 인사혁신처 ...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-12T04:12:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182642"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1329,
-  "matched": 591,
-  "avgLeadMin": 523,
+  "flagged": 1330,
+  "matched": 590,
+  "avgLeadMin": 524,
   "recent": [
    {
     "keyword": "김도균 승강 PO",
