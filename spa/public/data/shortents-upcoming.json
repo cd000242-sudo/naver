@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T01:22:41.725Z",
+ "builtAt": "2026-12-12T01:32:45.002Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "성탄 새해 휴전 동의",
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 5,
-   "press": 18,
+   "articles90": 21,
+   "recent20": 4,
+   "press": 20,
    "firstArticleAt": "2026-12-12T00:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, \"러시아-우크라이나 연말연초 두 차례 휴전에 푸틴 동의\"",
+     "title": "젤렌스키, 미국 중재 연말연초 휴전 동의",
      "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-12T01:20:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124363"
+     "publishedAt": "2026-12-12T01:26:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124365"
     },
     {
-     "title": "트럼프·푸틴·젤렌스키, 연말연초 휴전 동의···포로 교환도 예정",
-     "press": "globale.co.kr",
-     "publishedAt": "2026-12-12T01:12:00.000Z",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42210"
+     "title": "러·우크라, 트럼프 중재로 연말연시 휴전 추진…포로 3404명 교환",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-12T01:26:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612120007?mtm_campaign=naver"
     },
     {
-     "title": "우크라·러시아 성탄·새해 휴전 합의…포로 3040명 교환",
-     "press": "kado.net",
-     "publishedAt": "2026-12-12T01:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000216585?sid=104"
+     "title": "젤렌스키도 연말연초 휴전 동의…\"평화 협상의 기회\"",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-12T01:26:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889032"
     }
    ]
   },
   {
-   "keyword": "어벤져스: 둠스데이 사전 예매 100만 돌파",
+   "keyword": "어벤져스: 둠스데이",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 18,
-   "recent20": 5,
-   "press": 18,
-   "firstArticleAt": "2026-12-11T23:53:00.000Z",
+   "articles90": 21,
+   "recent20": 1,
+   "press": 20,
+   "firstArticleAt": "2026-12-12T00:03:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -61,16 +61,112 @@
      "link": "https://m.entertain.naver.com/article/469/0000970987"
     },
     {
+     "title": "마블 사장, '뉴스룸' 출연…'어벤져스' 비하인드 전한다",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-12T01:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006424315"
+    },
+    {
      "title": "영화 '어벤져스:둠스데이' 사전 예매 100만 장 돌파",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-12T01:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002445762?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "넷플릭스 월드컵 중계권",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 13,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-12T00:13:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "넷플릭스, 2030·2034 월드컵 중계권 확보…5조원대 베팅",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-12T01:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165678?sid=104"
     },
     {
-     "title": "'어벤져스: 둠스데이', 사전 예매량만 103만 장 돌파…'엔드게임' 이후 ...",
+     "title": "넷플릭스, 5조원 넘게 써 월드컵 중계권 따냈다... 미국 방송업계 반발",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-12T01:18:00.000Z",
+     "link": "https://www.insight.co.kr/news/585876"
+    },
+    {
+     "title": "넷플릭스, 월드컵 중계권 따냈다…'독점 유료 장벽' 논란",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-12T01:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982342?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "지예은 바타 결혼",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 5,
+   "press": 11,
+   "firstArticleAt": "2026-12-12T00:26:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "기안84, ‘10살 동생’ 지예은 결혼에 씁쓸…“내 나이 확 느껴져” (나...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-12T01:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005776898"
+    },
+    {
+     "title": "지예은·바타, 오늘(12일) 결혼…사회 유재석·김원훈, 축가 김종국",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-12T01:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/119/0003165676"
+    },
+    {
+     "title": "'동갑내기' 지예은♥바타, 오늘(12일) 결혼…유재석 사회·김종국 축가",
      "press": "celuvmedia.com",
+     "publishedAt": "2026-12-12T01:22:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797038447532496005"
+    }
+   ]
+  },
+  {
+   "keyword": "세계 최고령자 사망",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-12T00:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "3·1 운동 10년 전에 태어난 세계 최고령 할머니, 117세로 별세 [이 사람...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-12T01:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182501?sid=104"
+    },
+    {
+     "title": "세계 최고령자 英여성 117세로 별세…장수 비결은 \"긍정과 절제\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T01:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341317?sid=104"
+    },
+    {
+     "title": "세계 최고령자 117세로 사망…1909년생 마지막 생존자",
+     "press": "kyeonggi.com",
      "publishedAt": "2026-12-12T01:10:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797037704532495011"
+     "link": "https://n.news.naver.com/mnews/article/666/0000136267?sid=104"
     }
    ]
   },
@@ -107,66 +203,99 @@
    ]
   },
   {
+   "keyword": "이원주 구글 입사",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 5,
+   "press": 8,
+   "firstArticleAt": "2026-12-12T00:10:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재용 회장 장녀, 직장인 됐다...입사한 기업은?",
+     "press": "magazine.hankyung.com",
+     "publishedAt": "2026-12-12T01:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/050/0000114446?sid=101"
+    },
+    {
+     "title": "이재용 회장 장녀 이원주 씨, 美 구글 본사 입사",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-12T01:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736095?sid=101"
+    },
+    {
+     "title": "이재용 회장 장녀 이원주, 구글 입사…데이터 과학자로 첫발",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-12T01:18:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261212000034"
+    }
+   ]
+  },
+  {
    "keyword": "유재석",
    "sources": [
     "google"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-11T23:54:00.000Z",
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-12T00:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "지예은·바타, 오늘(12일) 결혼…사회 유재석·김원훈, 축가 김종국",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-12T01:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/119/0003165676"
+    },
+    {
+     "title": "'동갑내기' 지예은♥바타, 오늘(12일) 결혼…유재석 사회·김종국 축가",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-12T01:22:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797038447532496005"
+    },
     {
      "title": "유재석 사회·김종국 축가…‘런닝맨’ 패밀리 총출동 속 지예은♥바타...",
      "press": "sportsworldi.com",
      "publishedAt": "2026-12-12T01:14:00.000Z",
      "link": "https://m.entertain.naver.com/article/396/0000763521"
-    },
-    {
-     "title": "이상이, 손가락 떼자 핸드폰이 공중에…유재석 “거짓말” 외치다 깜짝...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-12T00:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001287207"
-    },
-    {
-     "title": "'런닝맨' 의리 빛났다… 유재석 사회·김종국 축가로 완성된 지예은♥바...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-12T00:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000498037"
     }
    ]
   },
   {
-   "keyword": "지예은♥바타 오늘 결혼합니다",
+   "keyword": "지예은♥바타 오늘 결혼",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T23:54:00.000Z",
+   "articles90": 7,
+   "recent20": 4,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T00:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "지예은·바타, 오늘(12일) 결혼…사회 유재석·김원훈, 축가 김종국",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-12T01:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/119/0003165676"
+    },
+    {
+     "title": "'동갑내기' 지예은♥바타, 오늘(12일) 결혼…유재석 사회·김종국 축가",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-12T01:22:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797038447532496005"
+    },
     {
      "title": "오늘(12일) 무슨 날이야?…지예은♥바타·유정·햄지·연지, 총 4쌍 결혼...",
      "press": "xportsnews.com",
      "publishedAt": "2026-12-12T01:19:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002089288"
-    },
-    {
-     "title": "유재석 사회·김종국 축가…‘런닝맨’ 패밀리 총출동 속 지예은♥바타...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-12T01:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763521"
-    },
-    {
-     "title": "지예은·바타, 오늘(12일) 결혼…동갑내기 부부 탄생",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-12T00:50:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110336263242"
     }
    ]
   },
@@ -203,43 +332,43 @@
    ]
   },
   {
-   "keyword": "김정은 강남군 봉사소 준공",
+   "keyword": "FBI 북한 사이버 수배",
    "sources": [
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-11T23:58:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-12T00:07:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은, 방중 후 첫 공개일정…지방공장서 '무인화 실현' 주문",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T00:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379305?sid=100"
+     "title": "북한 국적자 24명 美 FBI 공개수배…가상화폐 탈취·IT 위장 취업",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T01:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341319?sid=100"
     },
     {
-     "title": "김정은, 방중 후 첫 공개 행보는 지방공장…경제 성과 부각",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-12T00:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454394?sid=100"
+     "title": "“미 FBI, 사이버범죄 혐의 북한 국적자 24명 수배”···IT 노동자 위장...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-12T00:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488553?sid=100"
     },
     {
-     "title": "김정은, 방중 후 첫 행보로 지방 공장 준공식 참석… 주애·리설주 동행",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-12T00:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014972?sid=100"
+     "title": "\"미국 FBI, '사이버범죄 혐의' 북한 국적자 24명 공개수배 중\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-12T00:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410010?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1333,
-  "matched": 604,
-  "avgLeadMin": 529,
+  "flagged": 1336,
+  "matched": 601,
+  "avgLeadMin": 527,
   "recent": [
    {
     "keyword": "AMRO 내년 성장률 전망",
