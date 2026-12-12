@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T02:43:16.796Z",
+ "builtAt": "2026-12-12T02:53:28.288Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,94 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-12T01:15:00.000Z",
+   "articles90": 17,
+   "recent20": 5,
+   "press": 14,
+   "firstArticleAt": "2026-12-12T01:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'형님, 한준호입니다' 민주당 의원에 문자 한 후보자…국민의힘 비판, ...",
-     "press": "dgmbc.com",
-     "publishedAt": "2026-12-12T02:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/657/0000058450?sid=100"
+     "title": "[속보] \"미래에서 온 재산신고서?\"… 주진우 \"한준호, 공문서 변조 여부...",
+     "press": "cjb.co.kr",
+     "publishedAt": "2026-12-12T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/655/0000033916?sid=100"
     },
     {
-     "title": "한준호가 보낸 '형님 문자' 일파만파…“자리 구걸한다” 비판 확산",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-12T02:30:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182637"
+     "title": "\"형님, 한준호입니다\" 당내 사과‥\"지명 철회해야\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-12T02:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541708?sid=100"
     },
     {
-     "title": "[속보] 국민의힘 \"한준호, '형님 문자'로 자리 구걸\"…與 향해 \"국민은 ...",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-12T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002470178?sid=100"
+     "title": "[속보] 국민의힘 “한준호, ‘형님 문자’로 자리 구걸…지명 철회해야...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-12T02:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182523?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "금호타이어 직원 사망",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 8,
+   "press": 12,
+   "firstArticleAt": "2026-12-12T02:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "회사 화장실에서 쓰러진 채 발견된 금호타이어 직원, 병원 이송 하루 만...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-12T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488562?sid=102"
+    },
+    {
+     "title": "직장내 괴롭힘 호소하던 금호타이어 직원, 회사에서 쓰러진 뒤 하루 만...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-12T02:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839544?sid=102"
+    },
+    {
+     "title": "금호타이어 30대 직원 사망…직장 내 괴롭힘 의혹에 경찰 조사",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-12T02:40:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631225"
+    }
+   ]
+  },
+  {
+   "keyword": "둠스데이 사전예매 100만 돌파",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-12T01:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "마블민국 대단하네..'어벤져스: 둠스데이', 개봉도 안했는데 예매량 100...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-12T02:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652554"
+    },
+    {
+     "title": "마블 '어벤져스: 둠스데이' 예매 103만 장 돌파…2026년 극장가 신기록",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-12T02:46:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851347"
+    },
+    {
+     "title": "‘어벤져스: 둠스데이’ 예매 100만장 돌파…올해 개봉작 최고 기록",
+     "press": "segye.com",
+     "publishedAt": "2026-12-12T02:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/022/0004182519"
     }
    ]
   },
@@ -49,29 +113,29 @@
     "nate"
    ],
    "articles90": 12,
-   "recent20": 1,
+   "recent20": 2,
    "press": 12,
-   "firstArticleAt": "2026-12-12T01:18:00.000Z",
+   "firstArticleAt": "2026-12-12T01:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 국방부 존 노 차관보 비공개 방한…전작권 전환 논의 관측",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-12T02:51:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261212000039"
+    },
+    {
+     "title": "미 국방차관보 비공개 방한…전작권 관련 논의 주목",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-12T02:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982358?sid=100"
+    },
     {
      "title": "미 국방부 인태 차관보 비공개 방한…전작권 전환 쟁점 조율",
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-12T02:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003165694?sid=100"
-    },
-    {
-     "title": "존 노 美 국방차관보 비공개 방한…전작권 전환 쟁점 조율",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-12T02:00:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96822"
-    },
-    {
-     "title": "美 국방차관보 비공개 방한…장관회담 전 전작권 세부 조율",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-12T01:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454399?sid=100"
     }
    ]
   },
@@ -80,15 +144,15 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 9,
    "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-12T01:14:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-12T01:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "지예은, 바타 오늘 결혼식…사회 유재석, 축가 김종국",
+     "title": "지예은·바타 오늘 결혼식…사회 유재석, 축가 김종국",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-12T02:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003572014?sid=102"
@@ -108,81 +172,23 @@
    ]
   },
   {
-   "keyword": "둠스데이 사전예매 100만 돌파",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-12T01:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘어벤져스: 둠스데이’ 예매 100만장 돌파…올해 개봉작 최고 기록",
-     "press": "segye.com",
-     "publishedAt": "2026-12-12T02:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/022/0004182519"
-    },
-    {
-     "title": "'어벤져스: 둠스데이', 사전 예매 100만장 돌파…올해 최다",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-12T02:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656941?sid=103"
-    },
-    {
-     "title": "‘어벤져스: 둠스데이’ 예매 100만장 돌파…올해 최고 기록",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-12T02:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/028/0002836562"
-    }
-   ]
-  },
-  {
-   "keyword": "금호타이어 직원 사망",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 7,
-   "press": 10,
-   "firstArticleAt": "2026-12-12T02:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "금호타이어 30대 직원 사망…직장 내 괴롭힘 의혹에 경찰 조사",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-12T02:40:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631225"
-    },
-    {
-     "title": "금호타이어 30대 직원 회사서 쓰러진 뒤 숨져…경찰 조사 중",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-12T02:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312019?sid=102"
-    },
-    {
-     "title": "회사서 쓰러져 끝내 숨진 금호타이원 1년차 직원…경찰 조사",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-12T02:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982351?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "이영지 다이어트 영상 삭제",
    "sources": [
     "nate"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 3,
    "press": 8,
-   "firstArticleAt": "2026-12-12T01:17:00.000Z",
+   "firstArticleAt": "2026-12-12T01:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이영지, 1200만뷰 다이어트 영상 삭제에 황당…“다이어트 얼마 안 했어...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-12T02:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546492"
+    },
     {
      "title": "1200만→삭제, 이건 너무했다‥‘13kg 감량’ 이영지, 섭식장애 미화? 웬...",
      "press": "heraldmuse.com",
@@ -194,12 +200,6 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-12-12T02:36:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299456"
-    },
-    {
-     "title": "“돌려주세요”…이영지, 1200만뷰 다이어트 영상 삭제 ‘날벼락’",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-12T02:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005776909"
     }
    ]
   },
@@ -209,7 +209,7 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-12T01:34:00.000Z",
    "exclusive": false,
@@ -241,7 +241,7 @@
     "nate"
    ],
    "articles90": 17,
-   "recent20": 2,
+   "recent20": 1,
    "press": 2,
    "firstArticleAt": "2026-12-12T01:42:00.000Z",
    "exclusive": false,
@@ -270,9 +270,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1327,
-  "matched": 599,
-  "avgLeadMin": 520,
+  "flagged": 1324,
+  "matched": 597,
+  "avgLeadMin": 500,
   "recent": [
    {
     "keyword": "트럼프 푸틴 휴전",
