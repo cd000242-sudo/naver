@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T10:16:23.019Z",
+ "builtAt": "2026-12-12T10:26:26.377Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,50 +8,81 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "대법원장 탄핵 반대",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 50,
-   "recent20": 10,
-   "press": 32,
-   "firstArticleAt": "2026-12-12T08:47:00.000Z",
+   "articles90": 44,
+   "recent20": 4,
+   "press": 27,
+   "firstArticleAt": "2026-12-12T08:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한동훈 “김상환 헌재소장도 회피 안 하면 탄핵할 건가”… 민주당에 ‘...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-12T10:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087942?sid=100"
+    },
+    {
+     "title": "與, '曺탄핵 반대' 시국선언에 \"삼권분립 실현 위한 견제\" 반박",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-12T10:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016495490?sid=100"
+    },
     {
      "title": "계엄 규탄했던 대학생들, 이번엔 \"조희대 탄핵 반대\"",
      "press": "goodnews1.com",
      "publishedAt": "2026-12-12T10:14:00.000Z",
      "link": "https://www.goodnews1.com/news/articleView.html?idxno=467373"
-    },
-    {
-     "title": "장동혁 \"형이 보낸 탄핵안, 동생 헌재가 판결\"…울산서 5천명 규탄",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-12T10:12:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889055"
-    },
-    {
-     "title": "조희대 탄핵 놓고 공방 격화…국힘 \"헌정 유린\" vs 민주 \"계엄 사과부터...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-12T10:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561087?sid=100"
     }
    ]
   },
   {
-   "keyword": "파타야 여성 시신 발견",
+   "keyword": "넥슨",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 5,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T09:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "넥슨 차기 대표에 강대현 내정…메이플·던파 거쳐 내년 3월 선임 절차",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-12T10:24:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851423"
+    },
+    {
+     "title": "\"창섭이형 나 배 터져\"…넥슨 메이플스토리, 겨울 쇼케이스 '셀렉션'서...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-12T10:24:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570697"
+    },
+    {
+     "title": "용사들이 직접 선택한 메이플의 미래! 넥슨 '메이플스토리' 겨울 쇼케이...",
+     "press": "gamechosun.co.kr",
+     "publishedAt": "2026-12-12T10:18:00.000Z",
+     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228949"
+    }
+   ]
+  },
+  {
+   "keyword": "파타야서 한국인 체포",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-12T08:53:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-12T08:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T08:56:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-12T08:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,139 +139,75 @@
    ]
   },
   {
-   "keyword": "넥슨",
+   "keyword": "BNK 연패 탈출",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 5,
-   "recent20": 2,
+   "articles90": 8,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-12T09:10:00.000Z",
+   "firstArticleAt": "2026-12-12T09:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "넥슨 '휙' 국내 시험 운영…메이플스토리 월드에서 AI로 게임·웹툰 만든...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-12T10:10:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851412"
+     "title": "[BK 플레이어] BNK 믿음직한 빅맨 리카, 치열한 골밑 경쟁에서 우위",
+     "press": "basketkorea.com",
+     "publishedAt": "2026-12-12T10:11:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/351/0000089952"
     },
     {
-     "title": "\"'메이플스토리' 285레벨까지 단숨에\"…넥슨, 올 겨울 역대급 '버닝' 혜...",
-     "press": "apnews.kr",
-     "publishedAt": "2026-12-12T10:00:00.000Z",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054110"
+     "title": "[경기 후] ‘연패 탈출 성공’ 박정은 BNK 감독 “자유투 파울 개수는 생...",
+     "press": "basketkorea.com",
+     "publishedAt": "2026-12-12T09:59:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/351/0000089950"
     },
     {
-     "title": "넥슨 ‘메이플스토리’ 겨울 쇼케이스…캐릭터 최고 350레벨로 확장한다...",
-     "press": "kukinews.com",
+     "title": "이겼지만 고민은 여전한 BNK 박정은 감독 \"기차 타고 내려가면서 숙제 ...",
+     "press": "rookie.co.kr",
      "publishedAt": "2026-12-12T09:56:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612120034?mtm_campaign=naver"
+     "link": "https://m.sports.naver.com/basketball/article/398/0000106640"
     }
    ]
   },
   {
-   "keyword": "신성 불후의 명곡",
+   "keyword": "최진희 불후의 명곡 특집 2부",
    "sources": [
     "daum"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
    "firstArticleAt": "2026-12-12T09:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "신성, 어머니께 바친 '모란동백'…\"많이 웃고 행복하셨으면 좋겠어요\"",
+     "title": "최진희 '동백 아가씨'에 이수연도 춤췄다…대기실 기립박수",
      "press": "slist.kr",
-     "publishedAt": "2026-12-12T09:52:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789300"
-    },
-    {
-     "title": "신성, 12년 만에 어머니께 노래 바치며 눈물... \"위암 4기 아버지 간병에...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-12T09:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000498067"
+     "publishedAt": "2026-12-12T10:18:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789304"
     },
     {
      "title": "불후의 명곡 성리, 이찬원x하루",
      "press": "bntnews.co.kr",
      "publishedAt": "2026-12-12T09:04:00.000Z",
      "link": "https://www.bntnews.co.kr/article/view/bnt202612120122"
-    }
-   ]
-  },
-  {
-   "keyword": "조국",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T09:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한술 더 뜬 조국 \"법원행정처 폐지 적기\"…'중국 출장' 서영교, 논란 일...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-12T10:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657004?sid=100"
     },
     {
-     "title": "조국 \"제2·제3 조희대 등장할 수도⋯법원행정처도 폐지\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-12T09:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001083455?sid=100"
-    },
-    {
-     "title": "조국 “대법원장 직무정지된 지금이 골든타임”…與에 법원행정처 폐지...",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-12T09:36:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261212024392387"
-    }
-   ]
-  },
-  {
-   "keyword": "광주, 극적 잔류 성공!",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T08:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'수원+수원FC+대구+광주' 2027시즌 K리그1 14개 구단 최종 확정…김천 상...",
-     "press": "spotvnews.co.kr",
+     "title": "성리, 나태주와 '불후의 명곡' 우승 도전",
+     "press": "enter.etoday.co.kr",
      "publishedAt": "2026-12-12T09:00:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/477/0000643636"
-    },
-    {
-     "title": "극적 승리에 광주FC 팬 환호성",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T08:49:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/421/0009341510"
-    },
-    {
-     "title": "광주FC, 극적 K리그1 잔류",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T08:49:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/421/0009341509"
+     "link": "https://enter.etoday.co.kr/news/view/306567"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1332,
-  "matched": 601,
-  "avgLeadMin": 523,
+  "flagged": 1329,
+  "matched": 597,
+  "avgLeadMin": 517,
   "recent": [
    {
     "keyword": "미국 셧다운 임시예산안",
