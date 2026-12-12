@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T10:36:29.472Z",
+ "builtAt": "2026-12-12T10:46:33.470Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,21 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "대법원장 탄핵 반대 행동",
+   "keyword": "조희대 탄핵 집회",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-12T09:12:00.000Z",
+   "articles90": 29,
+   "recent20": 4,
+   "press": 24,
+   "firstArticleAt": "2026-12-12T09:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[뉴스추적] 탄핵안 국회 통과 뒤에도 정당성 열 올리는 민주…오세훈도...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-12T10:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982403?sid=100"
+    },
+    {
+     "title": "장동혁 “대법원장 탄핵은 독재 광란극···헌재, 내일이라도 기각해야...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-12T10:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488580?sid=102"
+    },
+    {
+     "title": "국민의힘 “조희대 탄핵 즉각 기각하라”",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-12T10:28:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261212500159"
+    }
+   ]
+  },
+  {
+   "keyword": "대법원장 탄핵 반대 행동",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 17,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-12T09:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"조희대 탄핵 정당성 소명하라\" 대구과학고 시국선언 '진위' 논란",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-12T10:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971024?sid=102"
+    },
     {
      "title": "계엄 비판했던 대학생들…이번엔 '탄핵 반대' 시국선언",
      "press": "yonhapnewstv.co.kr",
@@ -34,12 +71,6 @@
      "press": "kyeonggi.com",
      "publishedAt": "2026-12-12T10:26:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/666/0000136321?sid=100"
-    },
-    {
-     "title": "계엄 규탄했던 대학생들, 이번엔 \"조희대 탄핵 반대\"",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-12T10:14:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467373"
     }
    ]
   },
@@ -48,24 +79,24 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
-   "recent20": 4,
+   "articles90": 8,
+   "recent20": 0,
    "press": 7,
-   "firstArticleAt": "2026-12-12T09:10:00.000Z",
+   "firstArticleAt": "2026-12-12T09:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "\"창섭이형 나 배 터져\"…넥슨 메이플스토리, 겨울 쇼케이스서 '고봉밥'...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-12T10:24:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570697"
-    },
     {
      "title": "넥슨 차기 대표에 강대현 내정…메이플·던파 거쳐 내년 3월 선임 절차",
      "press": "jemin.com",
      "publishedAt": "2026-12-12T10:24:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=851423"
+    },
+    {
+     "title": "\"창섭이형 나 배 터져\"…넥슨 메이플스토리, 겨울 쇼케이스서 '고봉밥'...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-12T10:24:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570697"
     },
     {
      "title": "[현장] 넥슨 '메이플스토리', 자유 전직·350레벨·오버워치 협업 공개",
@@ -76,46 +107,14 @@
    ]
   },
   {
-   "keyword": "파타야서 한국인 체포",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-12T09:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "태국 파타야서 30대女 시신과 2주 지낸 20대 한국男…체포 후에도 미소",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-12T10:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063806?sid=104"
-    },
-    {
-     "title": "태국서 붙잡힌 20대 한국인 남성… 여성 시신과 2주 넘게 지냈다",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-12T10:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003496204?sid=104"
-    },
-    {
-     "title": "[속보]태국 파타야 콘도서 한국여성 숨진채 발견…20대 韓 남성 체포",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-12T09:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839563?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "제주항공 참사 합동천도재",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T09:13:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-12T09:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -138,43 +137,11 @@
      "link": "https://www.ngonews.kr/news/articleView.html?idxno=245880"
     }
    ]
-  },
-  {
-   "keyword": "대구과학고 시국선언",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 2,
-   "firstArticleAt": "2026-12-12T09:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대구과학고 대법원장 탄핵 비판글…교육청 \"학생회 입장 아냐\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T10:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935668?sid=102"
-    },
-    {
-     "title": "계엄 비판했던 대학생들…이번엔 '탄핵 반대' 시국선언",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T10:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935667?sid=102"
-    },
-    {
-     "title": "'대구과학고 총학생회' 명의 曺탄핵 비판 글··· 학생회 \"우리가 올린...",
-     "press": "dkilbo.com",
-     "publishedAt": "2026-12-12T09:34:00.000Z",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=564165"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1330,
+  "flagged": 1329,
   "matched": 601,
   "avgLeadMin": 513,
   "recent": [
