@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T02:53:28.288Z",
+ "builtAt": "2026-12-12T03:03:32.130Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,33 +13,32 @@
   {
    "keyword": "한준호",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 17,
-   "recent20": 5,
+   "recent20": 6,
    "press": 14,
-   "firstArticleAt": "2026-12-12T01:27:00.000Z",
+   "firstArticleAt": "2026-12-12T01:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조국혁신당 “한준호 행정안전부 장관 후보자 자진사퇴\" 입장문",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-12T02:58:00.000Z",
+     "link": "http://www.breaknews.com/1259378"
+    },
+    {
+     "title": "조희대 탄핵 후폭풍...민주 내부 \"한준호 결단해야\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-12T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445791?sid=100"
+    },
     {
      "title": "[속보] \"미래에서 온 재산신고서?\"… 주진우 \"한준호, 공문서 변조 여부...",
      "press": "cjb.co.kr",
      "publishedAt": "2026-12-12T02:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/655/0000033916?sid=100"
-    },
-    {
-     "title": "\"형님, 한준호입니다\" 당내 사과‥\"지명 철회해야\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-12T02:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541708?sid=100"
-    },
-    {
-     "title": "[속보] 국민의힘 “한준호, ‘형님 문자’로 자리 구걸…지명 철회해야...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-12T02:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182523?sid=100"
     }
    ]
   },
@@ -48,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 8,
-   "press": 12,
+   "articles90": 13,
+   "recent20": 3,
+   "press": 13,
    "firstArticleAt": "2026-12-12T02:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "회사 화장실서 쓰러진 30대 결국 사망…직장 내 괴롭힘 의혹",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-12T02:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136287?sid=102"
+    },
     {
      "title": "회사 화장실에서 쓰러진 채 발견된 금호타이어 직원, 병원 이송 하루 만...",
      "press": "khan.co.kr",
@@ -66,19 +71,13 @@
      "press": "munhwa.com",
      "publishedAt": "2026-12-12T02:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002839544?sid=102"
-    },
-    {
-     "title": "금호타이어 30대 직원 사망…직장 내 괴롭힘 의혹에 경찰 조사",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-12T02:40:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631225"
     }
    ]
   },
   {
-   "keyword": "둠스데이 사전예매 100만 돌파",
+   "keyword": "어벤져스 예매 100만 돌파",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 12,
    "recent20": 2,
@@ -108,17 +107,23 @@
    ]
   },
   {
-   "keyword": "미 국방차관 비공개 방한",
+   "keyword": "비공개 방한 전작권 논의",
    "sources": [
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-12T01:24:00.000Z",
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-12T01:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 국방차관보 비공개 방한…전작권 전환 관련 논의",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T03:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935581?sid=100"
+    },
     {
      "title": "美 국방부 존 노 차관보 비공개 방한…전작권 전환 논의 관측",
      "press": "newspim.com",
@@ -130,56 +135,50 @@
      "press": "mbn.mk.co.kr",
      "publishedAt": "2026-12-12T02:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001982358?sid=100"
-    },
-    {
-     "title": "미 국방부 인태 차관보 비공개 방한…전작권 전환 쟁점 조율",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-12T02:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165694?sid=100"
     }
    ]
   },
   {
    "keyword": "지예은♥바타 오늘 결혼식",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-12T01:25:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-12T01:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[엔터, 지금 뉴시스] 지예은♥바타 오늘 결혼",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T03:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014379426"
+    },
+    {
+     "title": "오늘(12일)만 네 쌍의 부부 탄생…지예은♥바타부터 '1420만 유튜버' 햄...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-12T03:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788640"
+    },
     {
      "title": "지예은·바타 오늘 결혼식…사회 유재석, 축가 김종국",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-12T02:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003572014?sid=102"
-    },
-    {
-     "title": "지예은♥바타, 드디어 부부 된다…오늘(12일) 결혼",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-12T02:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003546466"
-    },
-    {
-     "title": "지예은♥바타, 오늘(12일) 부부 된다…유재석 사회·김종국 축가",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-12T02:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004132736"
     }
    ]
   },
   {
-   "keyword": "이영지 다이어트 영상 삭제",
+   "keyword": "이영지 1200만뷰 영상 삭제",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-12T01:28:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T02:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -208,13 +207,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 1,
-   "press": 6,
+   "press": 7,
    "firstArticleAt": "2026-12-12T01:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "오픈AI, 3주 만에 최상위 모델 ‘GPT-6.3 아스트라’ 출시… 24시간 이상...",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-12T02:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002251881?sid=105"
+    },
     {
      "title": "오픈AI, GPT-6.3 아스트라 공개…코딩부터 영상 이해까지 강화",
      "press": "dailian.co.kr",
@@ -226,54 +231,125 @@
      "press": "jibs.co.kr",
      "publishedAt": "2026-12-12T02:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/661/0000087923?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 공방 격화",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-12T01:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "외통위 임웅순 청문보고서 G20前 채택 불발…여야, '외교 공백' vs '탄핵...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-12T02:22:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612121117402bfb"
     },
     {
-     "title": "질문에 답하던 AI에서 스스로 연구하는 AI로…오픈AI, 'GPT-6.3 아스트라...",
-     "press": "aitimes.kr",
-     "publishedAt": "2026-12-12T02:14:00.000Z",
-     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43194"
+     "title": "여야, 대법원장 탄핵 놓고 공방 격화...‘책임론·독재’ 충돌",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-12T02:12:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74326"
+    },
+    {
+     "title": "‘조희대 탄핵’ 첫 주말…여야 여론전 격화 속 전국 곳곳 집회",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-12T02:08:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612120008?mtm_campaign=naver"
+    }
+   ]
+  },
+  {
+   "keyword": "집",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T01:54:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'장애인 사망에도 시정명령뿐'…아름해든집 폐쇄·전원 탈시설 촉구",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-12T03:00:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245827"
+    },
+    {
+     "title": "집 얼마나 넓길래…'이병헌♥' 이민정, 단독주택서 대형 트리 설치→\"안...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-12T02:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411530"
+    },
+    {
+     "title": "금리 함께 올랐는데…美 '매물 부족'-韓 '집값 하락'-유럽 '월세 상승' ...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-12T02:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396022?sid=101"
     }
    ]
   },
   {
    "keyword": "연합뉴스 하남 트레일런",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 1,
+   "articles90": 20,
+   "recent20": 3,
    "press": 2,
    "firstArticleAt": "2026-12-12T01:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국가대표 치어리딩, 2026 하남 국제 트레일런 스타트 열기 달궜다",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-12T02:40:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299466"
+     "title": "연합뉴스 하남 국제 트레일런 페스티벌",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-12T02:58:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016495325"
     },
     {
-     "title": "국가대표 치어리딩 폭발적 응원…하남 트레일런 출발선 '열기'",
+     "title": "검단산 달리는 연합뉴스 하남 국제 트레일런 참가자들",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T02:26:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016495249"
+     "publishedAt": "2026-12-12T02:56:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016495310"
     },
     {
-     "title": "\"산 달리기 딱 좋은 날\"…연합뉴스 하남 트레일런 '후끈'",
+     "title": "\"뛰기 좋은 하남 알렸죠\"…홍보대사도 달린 연합뉴스 트레일런",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T02:20:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016495247"
+     "publishedAt": "2026-12-12T02:54:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016495300"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1324,
-  "matched": 597,
-  "avgLeadMin": 500,
+  "flagged": 1327,
+  "matched": 599,
+  "avgLeadMin": 505,
   "recent": [
+   {
+    "keyword": "젤렌스키 북한군 5만명 파병",
+    "hitKeyword": "젤렌스키 휴전 지지",
+    "hitAt": "2026-12-12T12:00:00+09:00",
+    "leadMin": 4342
+   },
+   {
+    "keyword": "비트코인 하락 전망",
+    "hitKeyword": "비트코인 추가 하락 전망",
+    "hitAt": "2026-12-12T12:00:00+09:00",
+    "leadMin": 27
+   },
    {
     "keyword": "트럼프 푸틴 휴전",
     "hitKeyword": "푸틴 연말연시 휴전 동의",
@@ -321,18 +397,6 @@
     "hitKeyword": "김지수 영상 비공개 전환",
     "hitAt": "2026-12-12T11:00:00+09:00",
     "leadMin": 1138
-   },
-   {
-    "keyword": "굿파트너2 14.8% 기록",
-    "hitKeyword": "굿파트너2 배신 전개",
-    "hitAt": "2026-12-12T11:00:00+09:00",
-    "leadMin": 57
-   },
-   {
-    "keyword": "이원주 구글 입사",
-    "hitKeyword": "이원주 구글 본사 입사",
-    "hitAt": "2026-12-12T11:00:00+09:00",
-    "leadMin": 27
    }
   ]
  }
