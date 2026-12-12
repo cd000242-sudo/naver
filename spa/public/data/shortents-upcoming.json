@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-11T23:52:09.060Z",
+ "builtAt": "2026-12-12T00:02:13.019Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "뉴욕증시 혼조 마감",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-11T22:26:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-11T22:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "뉴욕증시, 기술주 저가매수 유입…나스닥 1.1↑",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-11T23:54:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322033"
+    },
     {
      "title": "뉴욕증시, 유가 급락·AI주 반등에 혼조 마감…나스닥 1.09% 상승",
      "press": "thefairnews.co.kr",
@@ -33,44 +39,102 @@
      "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-11T23:42:00.000Z",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449290"
-    },
-    {
-     "title": "유가 6% 급락에 기술주 반등…나스닥 1.1% 상승 마감",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-11T23:28:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69422"
     }
    ]
   },
   {
-   "keyword": "지예은 바타, 오늘 결혼식",
+   "keyword": "지예은♥바타 결혼 유재석 사회, 김종국 축가",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
    "firstArticleAt": "2026-12-11T22:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "지예은·위댐보이즈 바타, 오늘(12일) 비공개 결혼",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-11T23:32:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3779922"
+     "title": "지예은♥바타, 공개 열애 8개월 만에 오늘(12일) 결혼... 유재석 사회·...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-11T23:54:00.000Z",
+     "link": "https://www.insight.co.kr/news/585867"
     },
     {
-     "title": "‘동갑내기’ 지예은·바타, 오늘(12일) 결혼…유재석 사회·김종국 축가",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-11T23:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005776876"
+     "title": "지예은♥바타, 12일 백년가약…유재석 사회·김종국 축가 '런닝맨' 의리",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-11T23:52:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851337"
     },
     {
-     "title": "“내 생애 가장 따뜻한 12월” 지예은♥바타, 오늘(12일) 결혼…유재석...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-11T23:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196485"
+     "title": "지예은·바타, 오늘 결혼…“서로 의지하며 잘 살겠다”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-11T23:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/016/0002736063"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T23:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘신의 구슬’ 하윤경이 수상하다…쫓기고 찢기는 호송대",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-11T23:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154598"
+    },
+    {
+     "title": "신의구슬, 하윤경의 과거",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-11T23:48:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612120061"
+    },
+    {
+     "title": "'신의 구슬', 몽골군과 얽힌 하윤경 과거 드러난다",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-11T23:44:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789208"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 청문회 사과",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-11T22:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 “부끄러움까지 말씀드렸어야”...민주당 의원들에 사과 문자",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-11T23:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136265?sid=100"
+    },
+    {
+     "title": "한준호, 민주당 의원들에 사과 문자 보내며 정면 돌파 모색",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-11T23:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618094?sid=100"
+    },
+    {
+     "title": "한준호 \"형님, 심려 끼쳐 송구\"...與 의원들에 돌린 사과 문자",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-11T23:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001275955?sid=100"
     }
    ]
   },
@@ -80,10 +144,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 6,
+   "articles90": 3,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-11T22:26:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-11T22:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,46 +172,14 @@
    ]
   },
   {
-   "keyword": "김정은 공장 준공식",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 42,
-   "recent20": 32,
-   "press": 5,
-   "firstArticleAt": "2026-12-11T22:43:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "새로 준공된 종합봉사소 방문한 김정은",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T23:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341272?sid=100"
-    },
-    {
-     "title": "北 김정은, 강남군 종합봉사소 찾아 상업시설 점검",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T23:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341271?sid=100"
-    },
-    {
-     "title": "김정은, 새로 준공된 강남군 종합봉사소 시찰",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-11T23:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341273?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "gpt 6.3",
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-11T22:28:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-11T22:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,34 +204,34 @@
    ]
   },
   {
-   "keyword": "신의 구슬",
+   "keyword": "내부 둘러보는 김정은",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-11T23:42:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-11T22:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "신의구슬, 하윤경의 과거",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-11T23:48:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612120061"
+     "title": "강남군식료공장 내부 둘러보는 김정은",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T22:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016495107?sid=100"
     },
     {
-     "title": "'신의 구슬', 몽골군과 얽힌 하윤경 과거 드러난다",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-11T23:44:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789208"
+     "title": "[이슈&한반도] 김정은은 중국·경제단은 러시아…“실리 극대화” 외",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-11T22:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012311993?sid=100"
     },
     {
-     "title": "신의 구슬, 몽골군과 하윤경 숨겨진 과거",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-11T23:42:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299363"
+     "title": "강남군 경공업 공장 내부 둘러보는 김정은",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-11T22:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016495094?sid=100"
     }
    ]
   }
@@ -207,8 +239,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1332,
-  "matched": 609,
-  "avgLeadMin": 529,
+  "matched": 608,
+  "avgLeadMin": 527,
   "recent": [
    {
     "keyword": "국제유가 하락",
