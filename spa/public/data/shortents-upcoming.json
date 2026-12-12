@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T14:38:01.570Z",
+ "builtAt": "2026-12-12T14:48:05.510Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -19,10 +19,16 @@
    "articles90": 6,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-12T13:13:00.000Z",
+   "firstArticleAt": "2026-12-12T13:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대진연, 조희대 탄핵반대 시국선언 대학생들에 \"극우들의 난동, 학우들...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-12T14:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045456?sid=102"
+    },
     {
      "title": "국민의힘 울산서 대규모 장외집회…“대법원장 탄핵안 즉각 기각해야”",
      "press": "kwnews.co.kr",
@@ -34,54 +40,15 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-12T14:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002445932?sid=100"
-    },
-    {
-     "title": "형은 曺 탄핵 '발의', 동생은 탄핵 '심판 수장' … 차진아 \"김상환 소장...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-12T13:54:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/12/2026121250071.html"
-    }
-   ]
-  },
-  {
-   "keyword": "서은수",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-12T13:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서은수, 김우빈 독설에 야구 배트 들었다 \"네 방식은 완전 틀려먹었어\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-12T13:52:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789326"
-    },
-    {
-     "title": "서은수, 김우빈 퇴부서 즉각 처리 지시에 \"여긴 네 야구 교실 아냐\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-12T13:12:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789323"
-    },
-    {
-     "title": "김우빈vs서은수, 과격한 대립 시작... \"서은수, 야구 배트 들고 김우빈 ...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-12T13:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000498074"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1315,
-  "matched": 584,
-  "avgLeadMin": 505,
+  "flagged": 1314,
+  "matched": 583,
+  "avgLeadMin": 504,
   "recent": [
    {
     "keyword": "세르비아 폭발물 공장 폭발",
