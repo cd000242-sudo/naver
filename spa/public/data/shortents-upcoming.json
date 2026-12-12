@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T13:07:29.032Z",
+ "builtAt": "2026-12-12T13:17:33.068Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "로또",
@@ -16,13 +16,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 37,
-   "recent20": 3,
-   "press": 30,
-   "firstArticleAt": "2026-12-12T11:40:00.000Z",
+   "articles90": 32,
+   "recent20": 2,
+   "press": 28,
+   "firstArticleAt": "2026-12-12T11:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "로또 1254회 1등 20명 14억 원씩…경기 광주 한 판매점서 수동 5게임",
+     "press": "jbnews.com",
+     "publishedAt": "2026-12-12T13:08:00.000Z",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1518202"
+    },
     {
      "title": "경기 광주 로또 1등 5건 폭발…동일인이면 73억 2000여만 원 '잭팟'",
      "press": "gukjenews.com",
@@ -34,12 +40,6 @@
      "press": "kwangju.co.kr",
      "publishedAt": "2026-12-12T12:50:00.000Z",
      "link": "http://www.kwangju.co.kr/article.php?aid=1797079500806256339"
-    },
-    {
-     "title": "1254회 로또 1등 20명…당첨금 각 14억7천만원",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-12T12:48:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789322"
     }
    ]
   },
@@ -48,13 +48,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 2,
+   "articles90": 9,
+   "recent20": 3,
    "press": 8,
    "firstArticleAt": "2026-12-12T11:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "세르비아 폭발물 공장서 대형 폭발...\"7백여 명 병원 이송\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-12T13:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445910?sid=104"
+    },
     {
      "title": "세르비아 폭약 공장 폭발 1300여명 부상…소방관 등 최소 7명 사망(종합...",
      "press": "newsis.com",
@@ -66,12 +72,38 @@
      "press": "newscj.com",
      "publishedAt": "2026-12-12T13:02:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3456988"
+    }
+   ]
+  },
+  {
+   "keyword": "변진섭 아는 형님",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T12:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'이다인♥' 이승기, 결혼 후 방귀쟁이 됐다 \"원치 않은 세입자\"('아는 형...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-12T13:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652792"
     },
     {
-     "title": "'진도3 지진파' 대폭발...세르비아 폭발물 공장 초토화",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-12T12:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445908?sid=104"
+     "title": "변진섭, 원조 발라드 황제의 위엄..대한민국 최초의 밀리언셀러 [아는형...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-12T13:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003494994"
+    },
+    {
+     "title": "발라드 황제 변진섭, 홀인원만 5번 \"트로피 하나 잃어버려\"('아는형님')",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-12T12:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652788"
     }
    ]
   },
@@ -80,10 +112,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-12T11:47:00.000Z",
+   "firstArticleAt": "2026-12-12T12:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -106,107 +138,11 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299690"
     }
    ]
-  },
-  {
-   "keyword": "로몬",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T11:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“김동현과 하관 바꾸고 싶다” 로몬 폭탄 발언에 ‘놀토’ 초토화",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-12T12:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005776977"
-    },
-    {
-     "title": "로몬, '놀토' 김동현 외모에 반했다? \"눈이랑 하관 바꾸고 싶어\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T11:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009341572"
-    },
-    {
-     "title": "로몬 실물 얼마나 잘생겼으면‥신동엽 깜짝 “여자 스태프들 바글바글...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T11:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196658"
-    }
-   ]
-  },
-  {
-   "keyword": "대학가 시국선언 확산",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T11:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전남광주 대학 이어 고교생들도'대법원장 탄핵'규탄 확산",
-     "press": "siminsori.com",
-     "publishedAt": "2026-12-12T12:12:00.000Z",
-     "link": "https://www.siminsori.com/news/articleView.html?idxno=402797"
-    },
-    {
-     "title": "명지대도 '조희대 탄핵 반대' 시국선언…\"민주주의의 기초는 어디로 갔...",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-12T11:58:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=134214"
-    },
-    {
-     "title": "조희대 대법원장 탄핵 반발 확산…대구·경북 학생사회도 동참",
-     "press": "kyongbuk.co.kr",
-     "publishedAt": "2026-12-12T11:40:00.000Z",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094004"
-    }
-   ]
-  },
-  {
-   "keyword": "하루",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-12T12:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "넥스지 하루 ‘눈만 봐도 알 수 있는 잘생김’[포토엔HD]",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T12:42:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196690"
-    },
-    {
-     "title": "하루, 이찬원 닮은꼴 발언으로 웃음…박민수와 '불후의 명곡' 첫 무대 도...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-12T12:39:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092677"
-    },
-    {
-     "title": "넥스지 하루 ‘매력적인 눈빛’[포토엔HD]",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T12:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196681"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1317,
+  "flagged": 1318,
   "matched": 584,
   "avgLeadMin": 491,
   "recent": [
