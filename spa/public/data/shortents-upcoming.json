@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T10:46:33.470Z",
+ "builtAt": "2026-12-12T10:56:36.545Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 4,
-   "press": 24,
-   "firstArticleAt": "2026-12-12T09:18:00.000Z",
+   "articles90": 24,
+   "recent20": 3,
+   "press": 19,
+   "firstArticleAt": "2026-12-12T09:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대학가 탄핵 반대 확산에 민주당, 조희대 탄핵 정당성 강조",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-12T10:52:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=545630"
+    },
     {
      "title": "[뉴스추적] 탄핵안 국회 통과 뒤에도 정당성 열 올리는 민주…오세훈도...",
      "press": "mbn.co.kr",
@@ -29,16 +35,42 @@
      "link": "https://n.news.naver.com/mnews/article/057/0001982403?sid=100"
     },
     {
-     "title": "장동혁 “대법원장 탄핵은 독재 광란극···헌재, 내일이라도 기각해야...",
+     "title": "이 대통령 향해 “깡패 두목”···장동혁 “대법원장 탄핵은 독재 광...",
      "press": "khan.co.kr",
      "publishedAt": "2026-12-12T10:37:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003488580?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "메이플 자유전직",
+   "sources": [
+    "google"
+   ],
+   "articles90": 17,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-12T09:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'메이플스토리' 겨울 대변혁 예고…6년 만에 최고 레벨 350으로 확장",
+     "press": "worktoday.co.kr",
+     "publishedAt": "2026-12-12T10:54:00.000Z",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93682"
     },
     {
-     "title": "국민의힘 “조희대 탄핵 즉각 기각하라”",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-12T10:28:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261212500159"
+     "title": "[현장] \"어디 안 간다\"…'메이플' 대격변보다 반가웠던 '신(神)창섭'의 ...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-12T10:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165735?sid=105"
+    },
+    {
+     "title": "전직업 자유전직에 '오버워치' 콜라보까지, 메이플스토리 겨울 쇼케이스...",
+     "press": "thisisgame.com",
+     "publishedAt": "2026-12-12T10:25:00.000Z",
+     "link": "https://m.sports.naver.com/esports/article/439/0000035195"
     }
    ]
   },
@@ -48,29 +80,29 @@
     "signal.bz"
    ],
    "articles90": 17,
-   "recent20": 2,
+   "recent20": 3,
    "press": 14,
-   "firstArticleAt": "2026-12-12T09:20:00.000Z",
+   "firstArticleAt": "2026-12-12T09:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"조희대 탄핵 정당성 소명하라\" 대구과학고 시국선언 '진위' 논란",
+     "title": "대학가 탄핵 반대 확산에 민주당, 조희대 탄핵 정당성 강조",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-12T10:52:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=545630"
+    },
+    {
+     "title": "曺 탄핵 반대 시국선언에… 민주당 “사법부 독립 침해 아냐” 반박",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-12T10:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211212?sid=100"
+    },
+    {
+     "title": "\"학생회서 조희대 탄핵 논의 없었다\" 고교 최초 시국선언 대구과학고 진...",
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-12T10:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000971024?sid=102"
-    },
-    {
-     "title": "계엄 비판했던 대학생들…이번엔 '탄핵 반대' 시국선언",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T10:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935667?sid=102"
-    },
-    {
-     "title": "'曺 탄핵 반대' 곽상언 “李대통령, 노무현 추도사대로 했다면 문제 없...",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-12T10:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136321?sid=100"
     }
    ]
   },
@@ -99,10 +131,10 @@
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=570697"
     },
     {
-     "title": "[현장] 넥슨 '메이플스토리', 자유 전직·350레벨·오버워치 협업 공개",
-     "press": "gamevu.co.kr",
+     "title": "용사들이 직접 선택한 메이플의 미래! 넥슨 '메이플스토리' 겨울 쇼케이...",
+     "press": "gamechosun.co.kr",
      "publishedAt": "2026-12-12T10:18:00.000Z",
-     "link": "https://www.gamevu.co.kr/news/articleView.html?idxno=63157"
+     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=228949"
     }
    ]
   },
@@ -141,7 +173,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1329,
+  "flagged": 1330,
   "matched": 601,
   "avgLeadMin": 513,
   "recent": [
