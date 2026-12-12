@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T02:12:59.781Z",
+ "builtAt": "2026-12-12T02:23:03.170Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,18 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "둠스데이 사전 예매 100만 돌파",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-12T00:46:00.000Z",
+   "articles90": 16,
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-12T00:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,34 +44,34 @@
    ]
   },
   {
-   "keyword": "트럼프 푸틴 휴전 합의",
+   "keyword": "한준호",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-12T00:44:00.000Z",
+   "articles90": 18,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-12T00:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "러-우크라 연말·새해 휴전 동의... 젤렌스키 \"전쟁 멈출 기회\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-12T02:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002539267?sid=104"
+     "title": "[속보] 국민의힘 \"한준호, '형님 문자'로 자리 구걸\"…與 향해 \"국민은 ...",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-12T02:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002470178?sid=100"
     },
     {
-     "title": "젤렌스키, 트럼프 제안 성탄절·새해 휴전 지지…\"종전 협상 기회\"(종합...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T02:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379373?sid=104"
+     "title": "국힘, 한준호·강금실 지명 철회 촉구…\"韓 '형님 문자'로 자리 구걸\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T02:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341334?sid=100"
     },
     {
-     "title": "트럼프 \"푸틴, 연말 휴전 동의\"…젤렌스키도 동의",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T01:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935567?sid=104"
+     "title": "'허언의 서사'로 점철된 한준호 논란... 공직 윤리 마지노선 무너지나?",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-12T02:10:00.000Z",
+     "link": "http://www.breaknews.com/1259370"
     }
    ]
   },
@@ -80,12 +81,18 @@
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 6,
+   "recent20": 2,
    "press": 12,
-   "firstArticleAt": "2026-12-12T00:50:00.000Z",
+   "firstArticleAt": "2026-12-12T01:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "지예은, 바타 오늘 결혼식…사회 유재석, 축가 김종국",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-12T02:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572014?sid=102"
+    },
     {
      "title": "지예은♥바타, 드디어 부부 된다…오늘(12일) 결혼",
      "press": "isplus.com",
@@ -97,12 +104,38 @@
      "press": "mydaily.co.kr",
      "publishedAt": "2026-12-12T02:03:00.000Z",
      "link": "https://m.entertain.naver.com/article/117/0004132736"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 푸틴 휴전 합의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-12T01:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 제안에 젤렌스키 화답…연말연시 휴전 성사될까",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-12T02:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165693?sid=104"
     },
     {
-     "title": "지예은♥바타, 오늘(12일) 부부 된다…유재석→기안84 스타 총출동",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-12T02:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330971"
+     "title": "러-우크라 연말·새해 휴전 동의... 젤렌스키 \"전쟁 멈출 기회\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-12T02:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539267?sid=104"
+    },
+    {
+     "title": "젤렌스키, 트럼프 제안 성탄절·새해 휴전 지지…\"종전 협상 기회\"(종합...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T02:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379373?sid=104"
     }
    ]
   },
@@ -139,34 +172,34 @@
    ]
   },
   {
-   "keyword": "유재석",
+   "keyword": "아스트라 6.3",
    "sources": [
     "google"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-12T00:46:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-12T00:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "지예은♥바타, 오늘(12일) 부부 된다…유재석 사회·김종국 축가",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-12T02:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004132736"
+     "title": "질문에 답하던 AI에서 스스로 연구하는 AI로…오픈AI, 'GPT-6.3 아스트라...",
+     "press": "aitimes.kr",
+     "publishedAt": "2026-12-12T02:14:00.000Z",
+     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43194"
     },
     {
-     "title": "지예은♥바타, 오늘(12일) 부부 된다…유재석→기안84 스타 총출동",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-12T02:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330971"
+     "title": "오픈AI, 3주 만에 새로운 AI 모델 'GPT-6.3 아스트라' 공개",
+     "press": "mbnmoney.mbn.co.kr",
+     "publishedAt": "2026-12-12T01:56:00.000Z",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005982441"
     },
     {
-     "title": "지예은, 동갑내기 ♥바타와 오늘(12일) 웨딩마치...사회 유재석·축가 김...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-12T01:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411527"
+     "title": "오픈AI, 'GPT-6.3 아스트라' 공개 ··· 멀티모달·전문 업무 역량 강화",
+     "press": "datanet.co.kr",
+     "publishedAt": "2026-12-12T01:42:00.000Z",
+     "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301172"
     }
    ]
   },
@@ -176,7 +209,7 @@
     "daum"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 7,
    "firstArticleAt": "2026-12-12T00:54:00.000Z",
    "exclusive": false,
@@ -203,66 +236,34 @@
    ]
   },
   {
-   "keyword": "아스트라 6.3",
+   "keyword": "이영지 다이어트 영상 삭제",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-12T00:56:00.000Z",
+   "articles90": 6,
+   "recent20": 4,
+   "press": 6,
+   "firstArticleAt": "2026-12-12T01:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오픈AI, 3주 만에 새로운 AI 모델 'GPT-6.3 아스트라' 공개",
-     "press": "mbnmoney.mbn.co.kr",
-     "publishedAt": "2026-12-12T01:56:00.000Z",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005982441"
+     "title": "이영지, '1200만 뷰' 다이어트 영상 규정위반 삭제… 이유는?",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-12T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000970998?sid=103"
     },
     {
-     "title": "오픈AI, 'GPT-6.3 아스트라' 공개 ··· 멀티모달·전문 업무 역량 강화",
-     "press": "datanet.co.kr",
-     "publishedAt": "2026-12-12T01:42:00.000Z",
-     "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301172"
+     "title": "“돌려주세요”…이영지, 1200만뷰 다이어트 영상 삭제 ‘날벼락’",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-12T02:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005776909"
     },
     {
-     "title": "오픈AI, 'GPT-6.3 아스트라' 공개…코딩·설계 강화하고 오디오·영상 직...",
-     "press": "epnc.co.kr",
-     "publishedAt": "2026-12-12T01:34:00.000Z",
-     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411123"
-    }
-   ]
-  },
-  {
-   "keyword": "정승기 3년 만에 금",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T00:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘하반신 마비·수술 딛고 다시 날았다’…스켈레톤 정승기, 3년 만에 월...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-12T02:10:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/241/0003546467"
-    },
-    {
-     "title": "'韓 스켈레톤 간판' 정승기, 3년 만에 통산 두 번째 월드컵 금메달...김...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-12T01:01:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/076/0004474552"
-    },
-    {
-     "title": "스켈레톤 정승기, 월드컵서 3년 만에 통산 두 번째 금메달",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-12T00:58:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/214/0001541696"
+     "title": "\"섭식장애 미화\" 이영지, 결국 규정 위반 걸렸다…1200만뷰 영상 삭제 [...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-12T02:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089295"
     }
    ]
   },
@@ -299,75 +300,75 @@
    ]
   },
   {
-   "keyword": "미국 AI 해킹 대응",
+   "keyword": "스켈레톤 정승기 3년",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-12T00:46:00.000Z",
+   "firstArticleAt": "2026-12-12T00:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI 해킹에 미 정부 전산망 멈춰…트럼프, 사이버보안 점검 지시",
-     "press": "mbn.mk.co.kr",
+     "title": "‘하반신 마비·수술 딛고 다시 날았다’…스켈레톤 정승기, 3년 만에 월...",
+     "press": "isplus.com",
      "publishedAt": "2026-12-12T02:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982348?sid=104"
+     "link": "https://m.sports.naver.com/general/article/241/0003546467"
     },
     {
-     "title": "AI 해킹 비상 걸린 美…트럼프, 연방·주정부 보안 점검 지시",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-12T01:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855464?sid=104"
+     "title": "'韓 스켈레톤 간판' 정승기, 3년 만에 통산 두 번째 월드컵 금메달...김...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-12T01:01:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/076/0004474552"
     },
     {
-     "title": "'AI 해킹 대재앙'이 벌어진다면? … 대비 방법은?",
-     "press": "bbc.com",
-     "publishedAt": "2026-12-12T00:46:00.000Z",
-     "link": "https://www.bbc.com/korean/articles/cm20vyy4nyj4o?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D"
+     "title": "스켈레톤 정승기, 월드컵서 3년 만에 통산 두 번째 금메달",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-12T00:58:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/214/0001541696"
     }
    ]
   },
   {
-   "keyword": "이영지 다이어트 영상 삭제",
+   "keyword": "하남 트레일런 개막",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 3,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T00:48:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-12T01:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“돌려주세요” 이영지 1200만 조회수 유튜브 영상 삭제, 무슨일",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-12T01:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572011?sid=102"
+     "title": "남한산성·검단산 누비자…연합뉴스 하남 국제 트레일런 개막",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-12T01:59:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016495227"
     },
     {
-     "title": "이영지, 다이어트 영상 규정위반 삭제…\"어디가 위반, 얼굴?\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T01:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014379335"
+     "title": "세계유산 남한산성·검단산 달린다…'2026 연합뉴스 하남 국제 트레일런...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-12T01:44:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299437"
     },
     {
-     "title": "이영지, 1200만뷰 다이어트 영상 삭제에 당황 \"이의제기도 거부당해\"[셀...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-12T00:48:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797036170532492005"
+     "title": "연합뉴스 하남 국제 트레일런 개막",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-12T01:43:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016495196"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1330,
-  "matched": 601,
-  "avgLeadMin": 538,
+  "flagged": 1331,
+  "matched": 600,
+  "avgLeadMin": 539,
   "recent": [
    {
     "keyword": "앤트로픽",
