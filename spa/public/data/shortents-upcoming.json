@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T12:37:13.656Z",
+ "builtAt": "2026-12-12T12:47:19.415Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "1254회 로또 당첨 번호",
+   "keyword": "로또",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 30,
-   "recent20": 4,
-   "press": 25,
-   "firstArticleAt": "2026-12-12T11:40:00.000Z",
+   "articles90": 35,
+   "recent20": 2,
+   "press": 28,
+   "firstArticleAt": "2026-12-12T11:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "1254회 로또 1등 당첨번호 '24·33·36·39·41·43'번…1등 당첨지역 어디...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-12T12:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165738?sid=102"
+    },
+    {
+     "title": "1254회 로또 1등 20명…각 14억6506만원",
+     "press": "the-today.com",
+     "publishedAt": "2026-12-12T12:40:00.000Z",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=94989"
+    },
     {
      "title": "로또 1254회, 70억 당첨자 나왔나…1등 수동 5명 같은 판매점 '어디?'",
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-12T12:26:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2660065"
-    },
-    {
-     "title": "1254회 로또 당첨번호 '24·33·36·39·41·43'…1등 20명, 각 14억6506만...",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-12T12:24:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96840"
-    },
-    {
-     "title": "로또 1254회 1등 20명…당첨금 각 14억6500만원",
-     "press": "kado.net",
-     "publishedAt": "2026-12-12T12:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000216614?sid=101"
     }
    ]
   },
@@ -48,10 +48,10 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 15,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-12T11:11:00.000Z",
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-12T11:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,14 +76,78 @@
    ]
   },
   {
-   "keyword": "놀면 뭐하니",
+   "keyword": "모두의 AI 함께 키워가자",
    "sources": [
     "nate"
    ],
    "articles90": 7,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T11:11:00.000Z",
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T11:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령, '모두의 AI’출시..\"우리 모두의 아이, 함께 키워가자”",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-12T12:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123475?sid=100"
+    },
+    {
+     "title": "이 대통령 “‘모두의 AI’는 우리 모두의 아이, 함께 잘 키워가자”",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-12T12:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488584?sid=102"
+    },
+    {
+     "title": "李대통령 \"'모두의 AI'는 우리 모두의 아이…함께 잘 키워가자\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-12T11:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855518?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "하루",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T11:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "넥스지 하루 ‘눈만 봐도 알 수 있는 잘생김’[포토엔HD]",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-12T12:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196690"
+    },
+    {
+     "title": "하루, 이찬원 닮은꼴 발언으로 웃음…박민수와 '불후의 명곡' 첫 무대 도...",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-12T12:39:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092677"
+    },
+    {
+     "title": "넥스지 하루 ‘매력적인 눈빛’[포토엔HD]",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-12T12:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196681"
+    }
+   ]
+  },
+  {
+   "keyword": "놀면 뭐하니",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T11:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,98 +172,34 @@
    ]
   },
   {
-   "keyword": "한준호 외교성과 보안 우려",
+   "keyword": "서울라이트 광화문 미디어파사드",
    "sources": [
     "nate"
    ],
    "articles90": 4,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T11:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"한준호 '외교성과 홍보' 中합작사 모회사, 美서 보안우려 제기\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-12T12:16:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789315"
-    },
-    {
-     "title": "“한준호 ‘외교성과’ 中합작사 모회사, 보안우려”…한준호 측 “논리...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-12T11:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736186?sid=100"
-    },
-    {
-     "title": "“韓 ‘성과 언급’ 中합작사 모회사, 보안 우려”…韓측 “사업 수년 ...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-12T11:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182557?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "최예나",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-12T11:11:00.000Z",
+   "firstArticleAt": "2026-12-12T11:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'놀면 뭐하니?' 최예나·주우재, 투투 무대…고 김지훈 13주기에 다시 울...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-12T12:20:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851456"
+     "title": "'서울라이트 광화문' 미디어파사드",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T12:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379673?sid=103"
     },
     {
-     "title": "최예나, 놀면 뭐하니 촬영장 셀카",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-12T12:16:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299690"
+     "title": "화려하게 펼쳐지는 2026 서울라이트 광화문",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T11:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341562?sid=102"
     },
     {
-     "title": "고 김지훈 13주기에 되살아난 투투…'놀면 뭐하니?' 최예나·주우재의 특...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-12T11:30:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851449"
-    }
-   ]
-  },
-  {
-   "keyword": "하루",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T11:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "넥스지 하루 ‘매력적인 눈빛’[포토엔HD]",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T12:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196681"
-    },
-    {
-     "title": "\"승리는 시간문제\"라던 푸틴, 하루 만에 휴전 제안‥종전 가능성은?",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-12T11:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541737?sid=104"
-    },
-    {
-     "title": "박민수·하루 화음에 객석 눈물…이창민, 386점으로 2연승",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-12T11:12:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789309"
+     "title": "2026 서울라이트 광화문",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-12T11:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016495521?sid=103"
     }
    ]
   },
@@ -235,45 +235,13 @@
      "link": "https://m.entertain.naver.com/article/609/0001196658"
     }
    ]
-  },
-  {
-   "keyword": "홍준표 파멸 주장",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T11:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "홍준표의 경고…\"대학생들 일어나면 그 체제 무너지는 신호\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-12T12:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971025?sid=100"
-    },
-    {
-     "title": "홍준표 “대학생들 일어나면 체제 무너지는 신호…李 정권 알고 있나”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-12T12:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692172?sid=100"
-    },
-    {
-     "title": "“대학생들이 일어나면”…홍준표, 이재명 정권에 날린 경고",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-12T11:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424382?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1320,
-  "matched": 587,
-  "avgLeadMin": 501,
+  "flagged": 1321,
+  "matched": 585,
+  "avgLeadMin": 491,
   "recent": [
    {
     "keyword": "반려견",
