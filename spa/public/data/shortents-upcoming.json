@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T08:45:45.628Z",
+ "builtAt": "2026-12-12T08:55:49.659Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,31 +8,63 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "광주 K리그1 잔류",
+   "keyword": "광주, K리그1 잔류 성공!",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 72,
-   "recent20": 13,
-   "press": 40,
+   "articles90": 68,
+   "recent20": 9,
+   "press": 39,
    "firstArticleAt": "2026-12-12T07:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "광주, 창단 첫 승격 노린 서울이랜드에 2대 1 극적 역전승…K리그1 잔류",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-12T08:43:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/056/0012312066"
+     "title": "남행열차 부르는 광주FC 팬",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T08:51:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/421/0009341514"
     },
     {
-     "title": "광주, 승강PO 극적 역전승...K리그1 잔류 확정",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-12T08:43:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/052/0002445873"
+     "title": "극적 승리에 광주FC 팬 환호성",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T08:49:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/421/0009341510"
+    },
+    {
+     "title": "기쁨 만끽하는 광주FC 팬",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T08:49:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/421/0009341511"
+    }
+   ]
+  },
+  {
+   "keyword": "이정규 감독 잔류",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 32,
+   "recent20": 5,
+   "press": 21,
+   "firstArticleAt": "2026-12-12T07:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "선수들과 어깨동무한 이정규 감독",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T08:50:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/421/0009341512"
+    },
+    {
+     "title": "'극적 잔류' 이정규 광주 감독 \"한 해 동안 10년 치 경험한 듯\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T08:47:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/421/0009341506"
     },
     {
      "title": "광주, 서울 이랜드 꺾고 K리그1 잔류…감독 “광주만의 공격 축구 보여...",
@@ -47,30 +79,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 5,
-   "press": 22,
-   "firstArticleAt": "2026-12-12T07:16:00.000Z",
-   "exclusive": false,
+   "articles90": 20,
+   "recent20": 4,
+   "press": 20,
+   "firstArticleAt": "2026-12-12T07:28:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 대학 넘어 고교까지 시국선언 확산… 나경원 \"기성세대 침묵 깨...",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-12T08:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033920?sid=100"
+     "title": "'조희대 탄핵 비판' 대구과학고 시국선언…총학생회는 공식 논의 없었다",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-12T08:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045445?sid=102"
     },
     {
-     "title": "2년 전 계엄 규탄했던 대학생들…이번엔 대법원장 탄핵에 반발",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-12T08:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855504?sid=102"
+     "title": "'조희대 탄핵'에 맞붙은 여야…與 \"정당한 견제\" 국민의힘 \"광란의 폭주...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-12T08:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165730?sid=100"
     },
     {
-     "title": "사상 초유의 대법원장 탄핵…대학가 넘어 고교까지 시국선언 [MBN 토요와...",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-12T08:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982388?sid=004"
+     "title": "잇따른 ‘탄핵반대 시국선언’…與 “사법부 독립 침해 아냐” 野 “국...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-12T08:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769300?sid=100"
     }
    ]
   },
@@ -79,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-12T07:18:00.000Z",
+   "articles90": 13,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-12T07:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,12 +139,44 @@
    ]
   },
   {
+   "keyword": "이재용 장녀 구글 입사",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T07:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재용 장녀 이원주, 구글 입사···실리콘밸리서 데이터 사이언티스트",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-12T08:54:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162302"
+    },
+    {
+     "title": "삼성 이재용 회장 아들은 중동 파병, 장녀는 구글 입사…\"재계 안팎 주...",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-12T08:28:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245877"
+    },
+    {
+     "title": "이재용 회장 장녀 이원주씨, 미국 구글 본사 입사",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-12-12T08:26:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448558"
+    }
+   ]
+  },
+  {
    "keyword": "일본 방위비 증액",
    "sources": [
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-12T07:31:00.000Z",
    "exclusive": false,
@@ -144,7 +208,7 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-12T07:46:00.000Z",
    "exclusive": false,
@@ -171,46 +235,14 @@
    ]
   },
   {
-   "keyword": "이재용 장녀 구글 입사",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-12T07:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성 이재용 회장 아들은 중동 파병, 장녀는 구글 입사…\"재계 안팎 주...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-12T08:28:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245877"
-    },
-    {
-     "title": "이재용 회장 장녀 이원주씨, 미국 구글 본사 입사",
-     "press": "econonews.co.kr",
-     "publishedAt": "2026-12-12T08:26:00.000Z",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448558"
-    },
-    {
-     "title": "이재용 장녀 이원주, 구글서 데이터 과학자로…美 본사 근무",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-12T07:44:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612121642474544ea14faf6f5_1"
-    }
-   ]
-  },
-  {
    "keyword": "조국",
    "sources": [
     "google"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-12T07:19:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-12T07:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,34 +267,34 @@
    ]
   },
   {
-   "keyword": "중국 수수 구매 G20",
+   "keyword": "성리 불후의명곡",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T07:36:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T07:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미중 정상회담 앞둔 中, 미국산 수수 35만t 구매",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-12T08:34:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456966"
+     "title": "나태주, 성리 위해 공중돌기까지 자제한 이유 (불후)",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-12T08:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001309994"
     },
     {
-     "title": "중국, 미국 수수 35만톤 사들였다…G20 미중 정상회담 앞 '유화 제스처'",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-12T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454425?sid=101"
+     "title": "'불후의 명곡' 첫 출연 하루, 신동엽에 깜찍 플러팅…무대선 '엄마 향한...",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-12T08:40:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092661"
     },
     {
-     "title": "미국 향한 선의 표시인가…중국, 미국산 수수 다량 구매",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-12T07:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982381?sid=104"
+     "title": "'불후의 명곡' 태진아X이수연→박민수X하루 출격…우승자는?[Ce:스포]",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-12T08:12:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797063018532501010"
     }
    ]
   },
@@ -331,41 +363,41 @@
    ]
   },
   {
-   "keyword": "성리 불후의 명곡",
+   "keyword": "중국 수수 구매 G20",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-12T07:40:00.000Z",
+   "firstArticleAt": "2026-12-12T07:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'불후의 명곡' 첫 출연 하루, 신동엽에 깜찍 플러팅…무대선 '엄마 향한...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-12T08:40:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092661"
+     "title": "미중 정상회담 앞둔 中, 미국산 수수 35만t 구매",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-12T08:34:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3456966"
     },
     {
-     "title": "'불후의 명곡' 태진아X이수연→박민수X하루 출격…우승자는?[Ce:스포]",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-12T08:12:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797063018532501010"
+     "title": "중국, 미국 수수 35만톤 사들였다…G20 미중 정상회담 앞 '유화 제스처'",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-12T07:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454425?sid=101"
     },
     {
-     "title": "'웃음꽃 피는 유쾌한 토요일의 명품 MC' 이찬원, '불후의 명곡' 본방사수...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-12T07:40:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299574"
+     "title": "미국 향한 선의 표시인가…중국, 미국산 수수 다량 구매",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-12T07:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982381?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1335,
+  "flagged": 1336,
   "matched": 598,
   "avgLeadMin": 526,
   "recent": [
