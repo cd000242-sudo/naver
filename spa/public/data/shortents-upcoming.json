@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T14:17:54.469Z",
+ "builtAt": "2026-12-12T14:27:58.246Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,35 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "20대 고등학교 침입 체포",
+   "keyword": "울산 조희대 탄핵 규탄",
    "sources": [
-    "daum"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-12T12:50:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-12T13:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "양천구 고등학교 침입 20대 졸업생 체포…스토킹 혐의 적용 이유는?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-12T14:06:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299701"
+     "title": "국민의힘 울산서 대규모 장외집회…“대법원장 탄핵안 즉각 기각해야”",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-12T14:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001237302?sid=100"
     },
     {
-     "title": "둔기 들고 모교 침입한 20대…경찰, 구속영장 신청",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T13:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341602?sid=102"
+     "title": "장동혁 \"대법원장 탄핵소추, 12·10 탄핵 내란...헌재 기각해야\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-12T14:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445932?sid=100"
     },
     {
-     "title": "양천구서 둔기 들고 고등학교 침입한 20대 구속영장 신청",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-12T13:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410094?sid=102"
+     "title": "형은 曺 탄핵 '발의', 동생은 탄핵 '심판 수장' … 차진아 \"김상환 소장...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-12T13:54:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/12/2026121250071.html"
     }
    ]
   },
@@ -48,7 +49,7 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-12T13:02:00.000Z",
    "exclusive": false,
@@ -75,46 +76,14 @@
    ]
   },
   {
-   "keyword": "울산 조희대 탄핵 규탄",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T13:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장동혁 \"대법원장 탄핵소추, 12·10 탄핵 내란...헌재 기각해야\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-12T14:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002445932?sid=100"
-    },
-    {
-     "title": "형은 曺 탄핵 '발의', 동생은 탄핵 '심판 수장' … 차진아 \"김상환 소장...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-12T13:54:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/12/2026121250071.html"
-    },
-    {
-     "title": "“형이 발의한 탄핵안 동생이 심판”…김상환 헌재소장, 제척 대상일까",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-12-12T13:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000054005?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "서은수",
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T12:56:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-12T13:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -137,46 +106,13 @@
      "link": "https://m.entertain.naver.com/article/445/0000498074"
     }
    ]
-  },
-  {
-   "keyword": "기프트",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T12:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘기프트’ 김우빈 말짱 도루묵, 연습경기 승리 후 전학생 전원 돌아가...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T13:42:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196727"
-    },
-    {
-     "title": "김우빈·서은수, 팽팽한 신경전 \"알지도 못하면서 헛소리\" (기프트) [TV나...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-12T13:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056171"
-    },
-    {
-     "title": "‘기프트’ 차빈·한시현·김용하, 실제 야구선수 출신 배우들이 그라운...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-12T12:56:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182720"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1318,
-  "matched": 585,
-  "avgLeadMin": 504,
+  "flagged": 1316,
+  "matched": 584,
+  "avgLeadMin": 505,
   "recent": [
    {
     "keyword": "굿파트너 2",
