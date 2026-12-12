@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T04:34:04.891Z",
+ "builtAt": "2026-12-12T04:44:09.216Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 10,
-   "press": 16,
-   "firstArticleAt": "2026-12-12T03:07:00.000Z",
+   "articles90": 17,
+   "recent20": 6,
+   "press": 17,
+   "firstArticleAt": "2026-12-12T03:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"셧다운되면 우크라·한국도 영향\" 으름장 통했나…미 예산안 극적 통과",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-12T04:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982360?sid=102"
+    },
+    {
+     "title": "\"셧다운 마감 시한 직전 통과\"…美 상원, 임시예산안 처리",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-12T04:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454408?sid=104"
+    },
     {
      "title": "美정부 셧다운 위기 모면...상원, 임시예산안 극적 통과",
      "press": "sedaily.com",
      "publishedAt": "2026-12-12T04:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004692142?sid=104"
-    },
-    {
-     "title": "美 정부 '셧다운' 위기 모면…임시 예산안 통과",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-12T04:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000548997?sid=101"
-    },
-    {
-     "title": "미국 정부 셧다운 위기 모면…임시 예산안 막판 통과",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-12T04:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410031?sid=104"
     }
    ]
   },
@@ -46,16 +46,21 @@
    "keyword": "이원주 구글 입사",
    "sources": [
     "signal.bz",
-    "nate",
     "daum"
    ],
-   "articles90": 14,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-12T03:07:00.000Z",
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-12T03:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이재용 회장 딸 이원주, 구글 입사…데이터 과학자로 근무",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-12T04:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123457?sid=102"
+    },
     {
      "title": "장남은 UAE 파병 자원, 장녀는 구글 입사…이재용 자녀 이색 행보 눈길",
      "press": "biz.heraldcorp.com",
@@ -67,12 +72,38 @@
      "press": "insight.co.kr",
      "publishedAt": "2026-12-12T04:24:00.000Z",
      "link": "https://www.insight.co.kr/news/585886"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T04:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "장나라, 전남편 이혼까지 막았는데…또 배신 당해 (굿파트너2)",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-12T04:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001309972"
     },
     {
-     "title": "'삼성가 4세' 이원주, 삼성 대신 구글 行…독자 커리어 시동",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-12T04:20:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69423"
+     "title": "장나라, 딸과 다정한 눈맞춤 포착 [굿파트너2]",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-12T04:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003494934"
+    },
+    {
+     "title": "'굿파트너2' 장나라X김혜윤, 예측불가 의뢰인에 당황",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-12T04:34:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612120108"
     }
    ]
   },
@@ -82,7 +113,7 @@
     "google"
    ],
    "articles90": 19,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-12T03:31:00.000Z",
    "exclusive": true,
@@ -101,90 +132,31 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009341364?sid=100"
     },
     {
-     "title": "강남군식료공장 내부 둘러보는 김정은 북한 국무위원장",
+     "title": "북한 김정은, 강남군식료공장 방문",
      "press": "newsis.com",
      "publishedAt": "2026-12-12T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379474?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T04:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘굿파트너2’ 한준우·이도윤, 장나라·김혜윤 앞 나란히 등장..예측불...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-12T04:18:00.000Z",
-     "link": "http://www.breaknews.com/1259392"
-    },
-    {
-     "title": "'굿파트너2' 장나라X김혜윤, 새 의뢰인 등장에 당황",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-12T04:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006424344"
-    },
-    {
-     "title": "‘굿파트너2’ 지승현·김소은 재결합→‘상간남’ 권혁 고소",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-12T04:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000330983"
-    }
-   ]
-  },
-  {
-   "keyword": "최고령자 117세로 별세",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T03:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[자막뉴스] 세계 최고령자 117세로 별세…생전에 밝힌 장수 비결은?",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-12T04:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410032?sid=104"
-    },
-    {
-     "title": "117세로 생 마감한 세계 최고령자…영국 에설 케이터럼 별세",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-12T04:17:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092627"
-    },
-    {
-     "title": "세계 최고령자 에설 케이터럼 별세…117세 111일로 생 마감",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-12T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165705?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/003/0014379470?sid=100"
     }
    ]
   },
   {
    "keyword": "케빈 파이기, 뉴스룸 출연",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-12-12T03:08:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-12T03:34:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "'마블 사장' 케빈 파이기, 내일(13일) '뉴스룸' 단독 출격",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-12T04:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652607"
+    },
     {
      "title": "‘어벤져스’ 개봉 앞두고…마블 수장 케빈 파이기, 13일 ‘뉴스룸’ 출...",
      "press": "isplus.com",
@@ -196,12 +168,6 @@
      "press": "enews.imbc.com",
      "publishedAt": "2026-12-12T04:03:00.000Z",
      "link": "https://m.entertain.naver.com/article/408/0000330981"
-    },
-    {
-     "title": "‘마블 수장’ 케빈 파이기, ‘뉴스룸’ 뜬다",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-12T03:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763530"
     }
    ]
   },
@@ -211,7 +177,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-12T04:06:00.000Z",
    "exclusive": false,
@@ -238,15 +204,47 @@
    ]
   },
   {
+   "keyword": "세계 최고령자 117세로",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T03:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "세계 최고령자 117세로 별세…생전에 밝힌 장수 비결은?",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-12T04:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410032?sid=104"
+    },
+    {
+     "title": "117세로 생 마감한 세계 최고령자…영국 에설 케이터럼 별세",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-12T04:17:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092627"
+    },
+    {
+     "title": "세계 최고령자 에설 케이터럼 별세…117세 111일로 생 마감",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-12T03:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165705?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "연합뉴스 하남 트레일런",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 1,
+   "articles90": 6,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-12T03:06:00.000Z",
+   "firstArticleAt": "2026-12-12T03:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -271,74 +269,41 @@
    ]
   },
   {
-   "keyword": "서승재 김원호 결승 진출",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T03:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서승재-김원호, 왕중왕전 결승 진출…대회 2연패까지 단 1승",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-12T03:28:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96829"
-    },
-    {
-     "title": "세계 1위 서승재·김원호, BWF 월드투어 파이널스 결승 진출…2연패 한 ...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-12T03:24:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299482"
-    },
-    {
-     "title": "'세계 최강' 부활 예고 서승재·김원호 \"최선 다하니 기회 왔다\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-12T03:14:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016495329"
-    }
-   ]
-  },
-  {
-   "keyword": "이영지 영상 삭제됐다",
+   "keyword": "손흥민과 LAFC에서 은퇴",
    "sources": [
     "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-12T03:12:00.000Z",
+   "firstArticleAt": "2026-12-12T04:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이영지, 섭식장애 미화 철퇴 날벼락→1200만뷰 영상 삭제 “돌려주세요...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T03:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196560"
+     "title": "토트넘-LAFC서 손흥민와 한솥밥...요리스, 39세에 은퇴 선언",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-12T04:14:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/018/0006424343"
     },
     {
-     "title": "\"제발 돌려줘\" 이영지, 1200만뷰 다이어트 영상 삭제에 황당…유튜브 입...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T03:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009341349"
+     "title": "‘손흥민과 오랜 인연’ 요리스, ‘토트넘→LAFC’ 21년 선수 생활 마무...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-12T04:06:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/382/0001309970"
     },
     {
-     "title": "\"얼굴이 위반인가\" 이영지, 유튜브 강도 높은 제재에 직격탄",
+     "title": "[오피셜] '쏘니 잘 있어…토트넘 이어 LAFC에서도 손흥민 동료' 요리스,...",
      "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-12T03:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004132744"
+     "publishedAt": "2026-12-12T04:01:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/117/0004132749"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1330,
+  "flagged": 1331,
   "matched": 593,
   "avgLeadMin": 508,
   "recent": [
