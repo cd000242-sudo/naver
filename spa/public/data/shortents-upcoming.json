@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T11:36:50.432Z",
+ "builtAt": "2026-12-12T11:46:54.454Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,21 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 촉구",
+   "keyword": "탄핵 반대 시국선언에",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-12T10:12:00.000Z",
+   "articles90": 19,
+   "recent20": 0,
+   "press": 18,
+   "firstArticleAt": "2026-12-12T10:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "민주당, '조희대 탄핵 반대' 대학가 시국선언에 \"국회의 정당한 견제”",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-12T11:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123472?sid=100"
+    },
+    {
+     "title": "[속보] 오세훈 서울시장, 13일 조희대 대법원장 탄핵 반대 1인 시위 나선...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-12T11:16:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134212"
+    },
+    {
+     "title": "조희대 대법원장 탄핵에 대학가 찬반 목소리 잇따라",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-12T11:08:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=545631"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 촉구",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 21,
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-12T10:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 대법원장 탄핵 반발 확산…대구·경북 학생사회도 동참",
+     "press": "kyongbuk.co.kr",
+     "publishedAt": "2026-12-12T11:40:00.000Z",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094004"
+    },
     {
      "title": "장동혁 \"민주당 의원이 찬성한 탄핵안, 동생인 헌재소장이 심판”",
      "press": "ikbc.co.kr",
@@ -34,12 +71,6 @@
      "press": "busan.com",
      "publishedAt": "2026-12-12T11:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/082/0001411500?sid=100"
-    },
-    {
-     "title": "[속보] 오세훈 서울시장, 13일 조희대 대법원장 탄핵 반대 1인 시위 나선...",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-12T11:16:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=134212"
     }
    ]
   },
@@ -48,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 5,
-   "press": 11,
-   "firstArticleAt": "2026-12-12T10:08:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-12T11:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "세르비아 폭발물 공장서 대규모 폭발…700여 명 부상·주민 대피령",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-12T11:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123474?sid=104"
+    },
     {
      "title": "세르비아 폭약 공장 연쇄 폭발…소방관 사망·700명 부상, 마을 대피령",
      "press": "mt.co.kr",
@@ -66,45 +103,6 @@
      "press": "globale.co.kr",
      "publishedAt": "2026-12-12T11:32:00.000Z",
      "link": "https://www.globale.co.kr/news/articleView.html?idxno=42217"
-    },
-    {
-     "title": "세르비아 폭발물 공장 대규모 폭발…700여명 사상(종합)",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-12T11:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855516?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "메이플 자유전직",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-12T10:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "넥슨 〈메이플스토리〉, 확장에 개선 가득했던 겨울 쇼케이스 '셀렉션'",
-     "press": "globale.co.kr",
-     "publishedAt": "2026-12-12T11:22:00.000Z",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42216"
-    },
-    {
-     "title": "넥슨 '메이플스토리' 겨울 쇼케이스 '셀렉션' 진행... 대규모 업데이트...",
-     "press": "gamefocus.co.kr",
-     "publishedAt": "2026-12-12T10:58:00.000Z",
-     "link": "https://gamefocus.co.kr/detail.php?number=181244"
-    },
-    {
-     "title": "'메이플스토리' 겨울 대변혁 예고…6년 만에 최고 레벨 350으로 확장",
-     "press": "worktoday.co.kr",
-     "publishedAt": "2026-12-12T10:54:00.000Z",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93682"
     }
    ]
   },
@@ -113,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 5,
-   "press": 10,
-   "firstArticleAt": "2026-12-12T10:09:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-12T10:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,14 +139,15 @@
    ]
   },
   {
-   "keyword": "넥슨",
+   "keyword": "메이플 자유전직",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-12T10:10:00.000Z",
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T10:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -165,42 +164,10 @@
      "link": "https://gamefocus.co.kr/detail.php?number=181244"
     },
     {
-     "title": "\"창섭이형 나 배 터져\"…넥슨 메이플스토리, 겨울 쇼케이스서 '고봉밥'...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-12T10:24:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570697"
-    }
-   ]
-  },
-  {
-   "keyword": "나태주 성리 불후의 명곡 무대",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T11:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "태권도 줄이고 춤 늘린 나태주...\"동생 성리에 기대며 준비해\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-12T11:26:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789310"
-    },
-    {
-     "title": "나태주X성리, 시너지 통했다…'여의도 챔피언스' 2부 최종 우승('불후의...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-12T11:04:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797073121532516010"
-    },
-    {
-     "title": "'불후' 성리·나태주, 태권 파워 통했다⋯이창민 꺾고 최종 우승",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-12T11:04:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660062"
+     "title": "'메이플스토리' 겨울 대변혁 예고…6년 만에 최고 레벨 350으로 확장",
+     "press": "worktoday.co.kr",
+     "publishedAt": "2026-12-12T10:54:00.000Z",
+     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=93682"
     }
    ]
   },
@@ -235,13 +202,109 @@
      "link": "https://m.entertain.naver.com/article/108/0003494988"
     }
    ]
+  },
+  {
+   "keyword": "모두의 AI 함께 키우자",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T10:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령 “‘모두의 AI’, 남에게 의존 않는 우리 아이로 함께 키우자...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-12T10:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692168?sid=100"
+    },
+    {
+     "title": "“많이 사용할수록 똑똑해져”…李대통령, 15일 ‘모두의 AI’ 출시 앞두...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-12T10:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005776970?sid=100"
+    },
+    {
+     "title": "李 “AI, 많이 사용할수록 똑똑해져…모두의 아이 함께 잘 키우자”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-12T10:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769304?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호, 미국서 보안 우려 제기",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T10:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“韓 ‘성과 언급’ 中합작사 모회사, 보안 우려”…韓측 “사업 수년 ...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-12T11:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182557?sid=100"
+    },
+    {
+     "title": "\"한준호 中합작사의 모회사, 미국서 보안 우려 제기\"…한준호측 \"논리 ...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T11:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379655?sid=100"
+    },
+    {
+     "title": "\"韓 '성과 거론' 中합작사 모회사, 보안우려\"…韓측 \"논리 비약\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-12T10:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016495493?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "하루",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-12T10:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"승리는 시간문제\"라던 푸틴, 하루 만에 휴전 제안‥종전 가능성은?",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-12T11:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541737?sid=104"
+    },
+    {
+     "title": "박민수·하루 화음에 객석 눈물…이창민, 386점으로 2연승",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T11:12:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789309"
+    },
+    {
+     "title": "하루, 투병 중이던 어머니께 들려드린 노래…\"일주일 뒤 돌아가셔\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T10:58:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789308"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1324,
-  "matched": 593,
-  "avgLeadMin": 503,
+  "flagged": 1326,
+  "matched": 591,
+  "avgLeadMin": 502,
   "recent": [
    {
     "keyword": "한준호 실력 자부심 송구",
