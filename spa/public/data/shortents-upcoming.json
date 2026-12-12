@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T15:58:30.781Z",
+ "builtAt": "2026-12-12T16:08:34.355Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "김진아 LPBA 첫 우승",
+   "keyword": "윤민수 전지적 참견 시점",
    "sources": [
     "daum"
    ],
-   "articles90": 28,
+   "articles90": 12,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-12T14:37:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-12T14:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'전참시' 윤후, 가수 데뷔에 경제적 독립까지⋯父 윤민수는 매니저 변신",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-12T15:46:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660077"
+    },
+    {
+     "title": "윤민수 \"이 노래를 아들과 하네\"…윤후와 '미워도 다시 한번' 듀엣",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T15:30:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789334"
+    },
+    {
+     "title": "‘윤민수子’ 윤후, 입대 앞두고 美서 귀국 “엄마, 아빠 집 오가며 생...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-12T15:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652815"
+    }
+   ]
+  },
+  {
+   "keyword": "김진아 LPBA 결승",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 26,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-12T14:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,41 +75,8 @@
    ]
   },
   {
-   "keyword": "파타야 한국인 사망",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T14:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "파타야 고급 콘도서 30대 한국 여성 숨진 채 발견…도주한 20대 韓남성 ...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-12T15:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618151?sid=104"
-    },
-    {
-     "title": "태국 파타야 고급 콘도서 한국인 여성 사망…도주 20대 韓남성 붙잡혀",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T14:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379701?sid=104"
-    },
-    {
-     "title": "파타야서 부패한 한국 女 시신 발견... 도주했던 20대 한국인 체포",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-12T14:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971029?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "굿파트너 2",
    "sources": [
-    "signal.bz",
     "nate"
    ],
    "articles90": 4,
@@ -108,15 +107,46 @@
    ]
   },
   {
-   "keyword": "윤문식",
+   "keyword": "파타야 한국인 사망",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-12T14:30:00.000Z",
+   "firstArticleAt": "2026-12-12T14:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "파타야 고급 콘도서 30대 한국 여성 숨진 채 발견…도주한 20대 韓남성 ...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-12T15:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618151?sid=104"
+    },
+    {
+     "title": "태국 파타야 고급 콘도서 한국인 여성 사망…도주 20대 韓남성 붙잡혀",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T14:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379701?sid=104"
+    },
+    {
+     "title": "파타야서 부패한 한국 女 시신 발견... 도주했던 20대 한국인 체포",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-12T14:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971029?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "윤문식",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T14:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -143,8 +173,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1319,
-  "matched": 578,
+  "flagged": 1316,
+  "matched": 574,
   "avgLeadMin": 502,
   "recent": [
    {
