@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T21:10:10.985Z",
+ "builtAt": "2026-12-12T21:20:15.223Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "트럼프 시진핑 15일 만찬",
@@ -16,13 +16,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-12T20:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프, G20서 15일 시진핑과 만찬…백악관 “별도 발표 없다”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-12T21:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312159?sid=104"
+    },
     {
      "title": "트럼프, 안방 마이애미서 내일 G20 개최…미중 올해 4번째 회담",
      "press": "news1.kr",
@@ -34,12 +40,6 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-12T20:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001410097?sid=104"
-    },
-    {
-     "title": "트럼프, G20 때 시진핑과 또 만찬 회동…현안 합의 발표는 없을 듯",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-12T20:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454454?sid=104"
     }
    ]
   },
@@ -72,38 +72,6 @@
      "press": "sportsseoul.com",
      "publishedAt": "2026-12-12T20:23:00.000Z",
      "link": "https://m.sports.naver.com/general/article/468/0001287277"
-    }
-   ]
-  },
-  {
-   "keyword": "윤민수 전지적 참견 시점",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-12T20:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "윤민수 \"아들 윤후, 군 복무 위해서 미국 유학 중단하고 귀국\"('전참시'...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-12T21:02:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797109200532521010"
-    },
-    {
-     "title": "이혼 윤민수, 아들 윤후 앞 돌싱 엄지원에 대시‥드레스 뒤태에 박수까...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T20:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196771"
-    },
-    {
-     "title": "윤민수, 가수 데뷔한 윤후 ‘부모 후광 논란’에 “외려 내가 덕 봐”(전...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T20:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196768"
     }
    ]
   }
