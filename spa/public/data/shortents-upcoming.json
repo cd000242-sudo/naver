@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T15:08:11.999Z",
+ "builtAt": "2026-12-12T15:18:15.769Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-12T13:45:00.000Z",
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-12T14:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,13 +43,45 @@
    ]
   },
   {
+   "keyword": "윤민수 전지적 참견 시점",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 10,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2026-12-12T14:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "윤후, '일일 매니저' 윤민수 립밤에 \"조금 당황스러웠어요\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T15:12:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789333"
+    },
+    {
+     "title": "윤민수, 子 윤후 매니저 자처한 이유 \"김연아·손흥민 부모님과 같아\"(전...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-12T15:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652811"
+    },
+    {
+     "title": "'가수 데뷔' 윤후, 군 입대로 美 대학 휴학…\"父 윤민수가 매니저 활동...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-12T15:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788688"
+    }
+   ]
+  },
+  {
    "keyword": "굿파트너 2",
    "sources": [
     "signal.bz",
     "nate"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-12T14:10:00.000Z",
    "exclusive": false,
@@ -80,10 +112,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T13:46:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-12T13:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -110,9 +142,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1317,
-  "matched": 584,
-  "avgLeadMin": 503,
+  "flagged": 1316,
+  "matched": 582,
+  "avgLeadMin": 501,
   "recent": [
    {
     "keyword": "놀면 뭐하니",
