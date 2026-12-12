@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T05:34:27.926Z",
+ "builtAt": "2026-12-12T05:44:32.127Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "대구과학고 시국선언",
@@ -16,12 +16,18 @@
     "daum"
    ],
    "articles90": 21,
-   "recent20": 6,
+   "recent20": 4,
    "press": 19,
-   "firstArticleAt": "2026-12-12T04:11:00.000Z",
+   "firstArticleAt": "2026-12-12T04:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조희대 탄핵소추 논쟁 확산…대학 15곳·과학고 시국선언에 야권도 공세",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-12T05:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396025?sid=100"
+    },
     {
      "title": "대구과학고 총학생회, 고교 단위 첫 대법원장 탄핵 관련 시국선언",
      "press": "news.kbs.co.kr",
@@ -33,12 +39,6 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-12T05:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005618127?sid=100"
-    },
-    {
-     "title": "[속보] 조희대 탄핵에 고등학교서도 시국선언…대학가서도 목소리 잇따...",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-12T05:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002470192?sid=102"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 0,
-   "press": 19,
-   "firstArticleAt": "2026-12-12T04:11:00.000Z",
+   "articles90": 18,
+   "recent20": 1,
+   "press": 18,
+   "firstArticleAt": "2026-12-12T04:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "셧다운 시한 3시간 앞두고 미 상원 임시예산안 통과... 내년 3월까지 예...",
+     "press": "vop.co.kr",
+     "publishedAt": "2026-12-12T05:38:00.000Z",
+     "link": "https://vop.co.kr/A00001698025.html"
+    },
     {
      "title": "美 셧다운 벼랑 끝서 피했다…상원, 임시예산안 82대 14 통과",
      "press": "newsway.co.kr",
@@ -65,12 +71,38 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-12T04:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002445824?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이재용 장녀 구글 입사",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-12T04:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재용 장녀 이원주, 구글 입사…삼성전자의 경쟁사이자 협력사",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-12T05:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525267?sid=101"
     },
     {
-     "title": "미국 정부 셧다운 위기 모면…임시 예산안 막판 통과",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-12T04:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312036?sid=104"
+     "title": "이재용 아들은 중동 파병, 딸은 구글행…재벌가 자녀 달라진 선택 '눈길...",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-12T05:16:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103104"
+    },
+    {
+     "title": "이재용 회장 장녀 이원주씨, 구글 본사 입사",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-12T05:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002449303?sid=105"
     }
    ]
   },
@@ -79,126 +111,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 10,
-   "press": 11,
+   "articles90": 15,
+   "recent20": 9,
+   "press": 15,
    "firstArticleAt": "2026-12-12T05:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "풀무원, 고객 개인정보 유출…아이디·주소·공동현관 비밀번호 등 포함",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-12T05:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165714?sid=101"
+     "title": "풀무원 개인정보 유출 사고…고객 주소부터 공동현관 비밀번호까지 노...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-12T05:38:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851356"
     },
     {
-     "title": "풀무원, 공동현관 비밀번호까지 유출",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-12T05:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692150?sid=102"
+     "title": "풀무원, 고객 개인정보 유출...공동현관 비밀번호까지",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-12T05:38:00.000Z",
+     "link": "https://www.ajunews.com/view/20261212142852946"
     },
     {
-     "title": "“현관 비밀번호 바꾸세요”… 풀무원, 고객 개인정보 유출",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-12T05:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839547?sid=102"
+     "title": "풀무원도 고객 개인정보 유출‥공동현관 비밀번호까지 털려",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-12T05:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541719?sid=101"
     }
    ]
   },
   {
-   "keyword": "굿파트너 2",
+   "keyword": "대법원장 탄핵 반대",
    "sources": [
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 17,
    "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-12T04:12:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-12T04:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "의뢰인과 상간남이 함께 찾아왔다…장나라·김혜윤 ‘당혹’ (굿파트너...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-12T05:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005776928"
+     "title": "홍준표, 조희대 탄핵안 가결에 \"국힘, 진정 야당이라면 국회의원 총사퇴...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-12T05:36:00.000Z",
+     "link": "https://www.insight.co.kr/news/585894"
     },
     {
-     "title": "‘굿파트너2’ 장나라·김혜윤, 남편 옆에 상간남까지…눈앞 상황에 ‘...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-12T05:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001154622"
+     "title": "사상 초유 대법원장 탄핵심판 본격화‥변수와 쟁점은?",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-12T05:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445831?sid=100"
     },
     {
-     "title": "남편·상간남이 함께… 장나라·김혜윤 띠용 (굿파트너2)",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-12T05:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001309978"
-    }
-   ]
-  },
-  {
-   "keyword": "대법원장 탄핵 논란",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-12T04:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[박준규의 이슈언박싱] '서울대 대표'로 조희대 탄핵 지지 선언…알고 ...",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-12T05:12:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=134207"
-    },
-    {
-     "title": "조희대 탄핵 공방…與 \"심판대 서야\" vs 野 \"헌정 유린 폭주\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-12T05:02:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094221"
-    },
-    {
-     "title": "조희대 탄핵해 놓고 방중하려던 서영교, 논란 일자 취소",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-12T05:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004014991?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "멜로망스 김민석 시민 등장",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T04:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "멜로망스 김민석, 뉴스 등장한 신사동 시민…폭설 내린 즉흥 강원도行 ...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T05:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196575"
-    },
-    {
-     "title": "“수상하게 잘생긴 시민 인터뷰” 멜로망스 김민석 뉴스 깜짝 출연",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-12T05:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572026?sid=102"
-    },
-    {
-     "title": "멜로망스 김민석, 설원 찾은 시민으로 뉴스 출연 \"즐거운 일 많이 일어...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-12T04:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411537"
+     "title": "[박인택 칼럼]'대법원장 탄핵 소추' 삼권분립 파괴가 아니다",
+     "press": "jbnews.com",
+     "publishedAt": "2026-12-12T05:24:00.000Z",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1518201"
     }
    ]
   },
@@ -208,79 +176,115 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T04:12:00.000Z",
+   "articles90": 8,
+   "recent20": 5,
+   "press": 8,
+   "firstArticleAt": "2026-12-12T04:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국민의힘, 한준호·강금실 지명 철회 촉구…\"임명 강행 책임은 대통령\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-12T05:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561073?sid=100"
+     "title": "'강적들' 대법원장 탄핵·인사 검증 논란으로 요동치는 연말 정국 진단",
+     "press": "gpkorea.com",
+     "publishedAt": "2026-12-12T05:42:00.000Z",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149571"
     },
     {
-     "title": "이 대통령 지지율 최저치에 언론 \"한준호에 돌아선 민심\" \"민심에 귀 닫...",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-12T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139243?sid=102"
+     "title": "한준호 ‘외교 성과’ 中 합작사 모기업… 美 싱크탱크 “데이터 유출”...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-12T05:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736132?sid=100"
     },
     {
-     "title": "한준호·강금실 자질 논란에 커지는 인사 책임론 … 野 \"靑 검증 라인 문...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-12T04:34:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/12/2026121250050.html"
+     "title": "한준호가 외교 성과로 내세운 中 합작사업…모기업 스카이워스 안보 논...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-12T05:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211207?sid=100"
     }
    ]
   },
   {
-   "keyword": "김정은 강남 준공식 참석",
+   "keyword": "도경완, 650개 한정판 시계 자랑",
    "sources": [
-    "signal.bz",
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-12T05:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'가난 코스프레' 논란 도경완, 한정판 시계 자랑은 도대체 왜 하나[셀럽...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-12T05:32:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797052318532500006"
+    },
+    {
+     "title": "도경완, 이번엔 고가 시계 자랑…'가난 코스프레' 역풍에도 끝없는 자기...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-12T05:30:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110338172979"
+    },
+    {
+     "title": "‘가난 코스프레’ 역풍 맞고도 또 시계 자랑…도경완, 이번엔 318만원 ...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-12T05:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001287231"
+    }
+   ]
+  },
+  {
+   "keyword": "군사반란 명예회복 촉구",
+   "sources": [
     "nate"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-12T04:08:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-12T04:58:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "해마다 20개 군에 공장 짓겠다던 김정은, 이젠 \"군소재지까지 일신\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-12T05:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002539287?sid=104"
+     "title": "12·12 군사반란 47년, 전두환 사저 앞 모인 국가폭력 피해자들 “진상규...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-12T05:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488567?sid=102"
     },
     {
-     "title": "김정은, 지방발전정책 3년차 첫 준공식 참석...'10년 계획 자신감'",
-     "press": "tongilnews.com",
-     "publishedAt": "2026-12-12T04:22:00.000Z",
-     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218550"
+     "title": "12·12 군사반란 47년…전두환 사저 앞에 모인 국가폭력 피해자들",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-12T05:18:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092631"
     },
     {
-     "title": "김정은, 방중 이후 '지방공장' 준공식 참석…딸 주애도 함께[데일리 북...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T04:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341364?sid=100"
+     "title": "12·12군사반란 47년…전두환 사저앞 \"역사의 심판에 시효 없다\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-12T04:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016495369?sid=102"
     }
    ]
   },
   {
-   "keyword": "BTS, 韓 가수 최초 1조원 돌파",
+   "keyword": "방탄소년단, 韓 최초 1조원 투어 매출",
    "sources": [
-    "signal.bz",
     "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-12T04:10:00.000Z",
+   "firstArticleAt": "2026-12-12T04:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "방탄소년단, 투어 매출 1조원 넘겼다…韓 가수 최초 빌보드·폴스타 동...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-12T04:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546508"
+    },
     {
      "title": "방탄소년단, 빌보드·폴스타 연말투어 차트 동시 석권…\"韓 가수 최초\"",
      "press": "newsis.com",
@@ -292,44 +296,6 @@
      "press": "breaknews.com",
      "publishedAt": "2026-12-12T04:18:00.000Z",
      "link": "http://www.breaknews.com/1259391"
-    },
-    {
-     "title": "BTS, 월드투어 매출 1조원 돌파…‘韓 가수 최초’ 빌보드·폴스타 1위",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-12T04:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763534"
-    }
-   ]
-  },
-  {
-   "keyword": "이용수 할머니 백수연",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T04:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "99세 생일 이용수 할머니...\"한일 청년 교류로 위안부 문제 풀어야\"",
-     "press": "dgmbc.com",
-     "publishedAt": "2026-12-12T04:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/657/0000058453?sid=102"
-    },
-    {
-     "title": "추경호 대구시장, 이용수 할머니 백수연 참석…‘역사의 기억과 존엄’...",
-     "press": "tk.newdaily.co.kr",
-     "publishedAt": "2026-12-12T04:22:00.000Z",
-     "link": "https://tk.newdaily.co.kr/site/data/html/2026/12/12/2026121250049.html"
-    },
-    {
-     "title": "이용수 할머니 백수연 열려…추경호 “아픈 역사 기억하고 뜻 전하겠다...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-12T04:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424341?sid=100"
     }
    ]
   },
@@ -368,8 +334,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1332,
-  "matched": 593,
+  "flagged": 1333,
+  "matched": 592,
   "avgLeadMin": 522,
   "recent": [
    {
