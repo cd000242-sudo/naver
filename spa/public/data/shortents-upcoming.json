@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T03:43:46.690Z",
+ "builtAt": "2026-12-12T03:53:50.128Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,40 +8,8 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
-  {
-   "keyword": "한준호",
-   "sources": [
-    "google"
-   ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-12T02:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "野 \"한준호, '형님 문자'로 자리 구걸…李대통령은 즉시 지명 철회하라...",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-12T03:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144220?sid=100"
-    },
-    {
-     "title": "\"형님, 한준호입니다\"…국힘 \"형님 문자로 자리 구걸\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-12T03:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000656950?sid=100"
-    },
-    {
-     "title": "해명 나선 인사처, 한준호 가상자산 논란에 \"전산 표출 방식 때문\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T03:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341353?sid=100"
-    }
-   ]
-  },
   {
    "keyword": "트럼프 푸틴 휴전 합의",
    "sources": [
@@ -50,10 +18,16 @@
    "articles90": 11,
    "recent20": 1,
    "press": 11,
-   "firstArticleAt": "2026-12-12T02:20:00.000Z",
+   "firstArticleAt": "2026-12-12T02:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젤렌스키, 트럼프 휴전 제안 지지…\"평화 협상할 좋은 기회\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-12T03:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561069?sid=104"
+    },
     {
      "title": "러시아·우크라 \"연말·연초 두 차례 휴전\" 합의",
      "press": "news.sbs.co.kr",
@@ -65,12 +39,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-12T03:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000935583?sid=104"
-    },
-    {
-     "title": "푸틴 회견 직후 우크라 대공습…트럼프 “푸틴, 연말 연초 휴전 동의”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-12T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312029?sid=104"
     }
    ]
   },
@@ -78,13 +46,12 @@
    "keyword": "서승재-김원호 결승 진출",
    "sources": [
     "signal.bz",
-    "nate",
-    "daum"
+    "nate"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-12T02:18:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-12T02:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -113,10 +80,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-12T02:16:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-12T02:31:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -147,7 +114,7 @@
     "nate"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-12T02:46:00.000Z",
    "exclusive": false,
@@ -245,10 +212,16 @@
    "articles90": 10,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-12T02:20:00.000Z",
+   "firstArticleAt": "2026-12-12T02:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "중국 구룽차오, 2026 연합뉴스 하남 트레일런 15㎞ 정상…1시간24분49초 ...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-12T03:46:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299487"
+    },
     {
      "title": "중국 구룽차오, 2026 연합뉴스 하남 트레일런 15㎞ 우승",
      "press": "yna.co.kr",
@@ -260,12 +233,38 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-12T03:19:00.000Z",
      "link": "https://m.sports.naver.com/general/article/001/0016495330"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 가상자산 논란 해명",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T02:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "해명 나선 인사처, 한준호 가상자산 논란에 \"전산 표출 방식 때문\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T03:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341353?sid=100"
     },
     {
-     "title": "남한산성을 달린다…연합뉴스 하남 트레일런 개막",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T03:16:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/422/0000935586"
+     "title": "한준호, 2020년 재산신고서에 2023년 항목?…주진우 \"공문서 변조 수사해...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-12T03:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045431?sid=100"
+    },
+    {
+     "title": "[속보] \"미래에서 온 재산신고서?\"… 주진우 \"한준호, 공문서 변조 여부...",
+     "press": "cjb.co.kr",
+     "publishedAt": "2026-12-12T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/655/0000033916?sid=100"
     }
    ]
   }
@@ -273,8 +272,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1323,
-  "matched": 595,
-  "avgLeadMin": 508,
+  "matched": 594,
+  "avgLeadMin": 507,
   "recent": [
    {
     "keyword": "금호타이어 직원 사망",
