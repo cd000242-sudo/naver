@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T17:29:03.868Z",
+ "builtAt": "2026-12-12T17:39:07.414Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,42 +11,41 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "엄지원",
+   "keyword": "이스라엘 가자지구 공격",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-12T16:00:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-12T16:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘부친상’ 엄지원, 부모님께 헌정한 대상 영상 보다 눈물 “이런 상황...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-12T16:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652823"
+     "title": "이스라엘 새 정부 이틀 만에 가자지구 공격...임산부 포함 4명 사망",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-12T16:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002445954?sid=104"
     },
     {
-     "title": "엄지원, ‘드레스 엉뽕 논란’에 입 열었다 “볼륨 좋아 보여서..늘 51kg...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-12T16:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652819"
+     "title": "이스라엘, 신임 총리 취임 이틀 만 가자 공격…4명 사망",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T16:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379743?sid=104"
     },
     {
-     "title": "부친상 엄지원, 아버지께 대상 헌정한 1년 전 영상 보다 눈물 “오늘 올...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T16:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196764"
+     "title": "이스라엘 새 정부 출범에도 가자 공습 지속…최소 15명 사망",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T16:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341613?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1314,
+  "flagged": 1315,
   "matched": 570,
   "avgLeadMin": 501,
   "recent": [
