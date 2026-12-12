@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-12T09:36:05.666Z",
+ "builtAt": "2026-12-12T09:46:09.918Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "대법원장 탄핵 반대",
@@ -17,41 +17,73 @@
     "nate"
    ],
    "articles90": 52,
-   "recent20": 14,
+   "recent20": 11,
    "press": 33,
-   "firstArticleAt": "2026-12-12T08:11:00.000Z",
+   "firstArticleAt": "2026-12-12T08:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "주말 서울 도심서 대법원장 탄핵 찬반 집회 잇따라",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-12T09:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525280?sid=102"
+     "title": "대학가 넘어 고교까지 ‘조희대 탄핵 반대’… 민주당 “국회의 정당한...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-12T09:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087941?sid=100"
     },
     {
-     "title": "대학가 들끓는데… 與 \"조희대 탄핵, 삼권분립 침해 아니다\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-12T09:34:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3456974"
+     "title": "국민의힘 “탄핵 내란”…민주당 “계엄 사과부터”",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-12T09:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370537?sid=100"
     },
     {
-     "title": "계엄 규탄했던 대학생들, 이번엔 대법원장 탄핵 반대…“삼권분립 지켜...",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-12T09:32:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261212027522381"
+     "title": "국힘 \"형이 보낸 탄핵안, 동생이 판결…봉숭아 학당\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-12T09:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935660?sid=100"
     }
    ]
   },
   {
-   "keyword": "광주FC K리그1 잔류",
+   "keyword": "약수역 운전자 구속영장 신청",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 32,
+   "recent20": 4,
+   "press": 30,
+   "firstArticleAt": "2026-12-12T08:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'약수역 2명 사망 사고' 낸 60대 남성 \"급발진\"주장…구속영장",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-12T09:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045448?sid=102"
+    },
+    {
+     "title": "경찰, ‘3명 사상’ 약수역 운전자 구속영장 신청",
+     "press": "donga.com",
+     "publishedAt": "2026-12-12T09:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769301?sid=102"
+    },
+    {
+     "title": "[속보] '약수역사거리서 인도 돌진해 2명 사망' 사고 낸 60대에 구속영장",
+     "press": "busan.com",
+     "publishedAt": "2026-12-12T09:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411497?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "광주 K리그1 잔류",
    "sources": [
     "daum"
    ],
-   "articles90": 44,
-   "recent20": 3,
+   "articles90": 38,
+   "recent20": 1,
    "press": 25,
-   "firstArticleAt": "2026-12-12T08:08:00.000Z",
+   "firstArticleAt": "2026-12-12T08:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,12 +108,44 @@
    ]
   },
   {
+   "keyword": "파타야서 한국인 여성 시신 발견",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 5,
+   "press": 9,
+   "firstArticleAt": "2026-12-12T08:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "태국 파타야서 한국 여성 숨진 채 발견…20대 韓 남성 체포",
+     "press": "donga.com",
+     "publishedAt": "2026-12-12T09:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769302?sid=104"
+    },
+    {
+     "title": "태국 고급 콘도서 한국인 여성 시신 발견…20대 한국男 체포",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-12T09:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136319?sid=104"
+    },
+    {
+     "title": "태국 파타야 콘도서 한국인 추정 여성 숨진 채 발견…20대 남성 체포",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-12T09:42:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851405"
+    }
+   ]
+  },
+  {
    "keyword": "세르비아 폭발물 공장 폭발",
    "sources": [
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-12T08:22:00.000Z",
    "exclusive": false,
@@ -104,38 +168,6 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-12T08:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003572032?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "파타야 여성 시신 발견",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-12T08:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 파타야 콘도서 한국인 여성 숨진 채 발견… 시신과 2주간 머문 한...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-12T09:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708345?sid=104"
-    },
-    {
-     "title": "파타야 콘도서 한국인 추정 여성 시신 발견…20대 한국인 남성 체포",
-     "press": "busan.com",
-     "publishedAt": "2026-12-12T08:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001411496?sid=102"
-    },
-    {
-     "title": "검은 비닐로 덮인 채…파타야서 한국인 추정 여성 시신 발견",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-12T08:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982391?sid=104"
     }
    ]
   },
@@ -172,10 +204,41 @@
    ]
   },
   {
+   "keyword": "조국",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T08:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조국 “대법원장 직무정지된 지금이 골든타임”…與에 법원행정처 폐지...",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-12T09:36:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261212024392387"
+    },
+    {
+     "title": "조희대 탄핵 외치더니 이번엔 '법원행정처 폐지'...조국의 잇단 훈수, 노...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-12T08:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087938?sid=100"
+    },
+    {
+     "title": "조국 \"법원행정처 폐지 지금이 골든타임\"…野 \"빈집털이 하겠다는 것\"(종...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T08:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379590?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "가능한 사랑 BBC 올해 최고 영화 26편 선정",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
@@ -185,7 +248,7 @@
    "capped": false,
    "samples": [
     {
-     "title": "BBC, '가능한 사랑' 올해 최고 영화 6위에…\"깊은 울림 전하는 작품\"",
+     "title": "K무비 또 일냈다…BBC가 뽑은 올해 최고 영화 6위에 '가능한 사랑'",
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-12T08:55:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005855506?sid=104"
@@ -203,76 +266,12 @@
      "link": "http://www.stoo.com/article.php?aid=110339394399"
     }
    ]
-  },
-  {
-   "keyword": "일본 방위비 증액",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T08:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "일본, 5년 방위비 66.3조엔…법인세 인상 검토",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-12T09:06:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261212500138"
-    },
-    {
-     "title": "우익의 정상국가로 나아가는 日 한국과 방위비 격차 더 커진다…'中도 ...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-12T08:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424375?sid=104"
-    },
-    {
-     "title": "日, 5년간 방위비 545조 투입…안보 경비 합치면 740조",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-12T08:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165725?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "성리 나태주 우승 도전",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T08:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "불후의 명곡 성리, 이찬원x하루",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-12T09:04:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612120122"
-    },
-    {
-     "title": "성리, 나태주와 '불후의 명곡' 우승 도전",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-12T09:00:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306567"
-    },
-    {
-     "title": "나태주, 성리 위해 공중돌기까지 자제한 이유 (불후)",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-12T08:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001309994"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1336,
-  "matched": 598,
+  "flagged": 1334,
+  "matched": 595,
   "avgLeadMin": 519,
   "recent": [
    {
