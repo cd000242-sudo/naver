@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T01:31:45.153Z",
+ "builtAt": "2026-12-13T01:41:48.734Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,86 +8,92 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "이 대통령 전담기구 설치",
+   "keyword": "부동산 투기 전담기구 설치",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 41,
+   "recent20": 4,
+   "press": 41,
+   "firstArticleAt": "2026-12-13T00:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李 대통령 “불법 부동산 투기 엄단…전담기구 설치·이익 환수 추진”",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-13T01:40:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261213022582471"
+    },
+    {
+     "title": "李대통령, 부동산 투기 전담기구 만든다…\"예외 없이 엄벌\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-13T01:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657048?sid=100"
+    },
+    {
+     "title": "이 대통령 \"나라 망치는 부동산 투기 엄벌… 전담기구 설치\"",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-13T01:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370566?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "대학가 시국선언",
    "sources": [
     "daum"
    ],
-   "articles90": 40,
+   "articles90": 30,
    "recent20": 9,
-   "press": 39,
-   "firstArticleAt": "2026-12-13T00:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 \"불법 부동산 투기 예외 없이 엄벌…전담기구 설치\"",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-13T01:30:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570718"
-    },
-    {
-     "title": "이 대통령 “허위 사실 기초한 선동, 엄벌해야 할 중대 사회악”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-13T01:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312188?sid=100"
-    },
-    {
-     "title": "李대통령 \"불법 부동산 투기 엄정 대응…전담기구 설치\"",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-12-13T01:20:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321701"
-    }
-   ]
-  },
-  {
-   "keyword": "하정우 차정원 결혼",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-13T00:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "하정우·차정원 결혼식…나이 11세 차",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-13T01:26:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612130032"
-    },
-    {
-     "title": "하정우♥차정원, 오늘(13일) 신라호텔서 비공개 결혼…사회 김남길·주...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-13T01:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763589"
-    },
-    {
-     "title": "하정우-차정원, 오늘 결혼…하객에 \"사진 게시 말라\" 철통보안",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-13T01:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001276008?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "태릉 공공주택지구 유네스코",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
+   "press": 14,
    "firstArticleAt": "2026-12-13T00:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "유네스코, 태릉 공공주택지구 세계유산영향평가 결과에 ‘긍정’ 의견",
+     "title": "[대학가 시국선언] 고려대 동아리연합회 운영위 “견제와 지배는 다르다...",
+     "press": "kor.theasian.asia",
+     "publishedAt": "2026-12-13T01:40:00.000Z",
+     "link": "http://kor.theasian.asia/archives/425157"
+    },
+    {
+     "title": "민주당 대전시당 청년위원장, 조희대 탄핵 비판 대학가 시국선언에 “학...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-13T01:40:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L261213103228c3e3"
+    },
+    {
+     "title": "조희대 탄핵에 ‘대학시국선언 지도’ 등장…145건 등록",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T01:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424472?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "유네스코 태릉 긍정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-13T00:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유네스코, 태릉CC 세계유산영향평가에 긍정 의견",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-13T01:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618202?sid=103"
+    },
+    {
+     "title": "유네스코, 태릉 공공주택지구 세계유산영향평가에 ‘긍정’ 검토 의견",
      "press": "hani.co.kr",
      "publishedAt": "2026-12-13T01:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002836596?sid=103"
@@ -97,27 +103,28 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-13T00:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003572069?sid=103"
-    },
-    {
-     "title": "6800가구 공급하는 태릉CC 개발 ‘청신호’… 유네스코, 영향평가 긍정...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-13T00:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211265?sid=101"
     }
    ]
   },
   {
    "keyword": "김정은 식료설비종합공장 현지지도",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 10,
    "recent20": 2,
-   "press": 9,
+   "press": 10,
    "firstArticleAt": "2026-12-13T00:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "방중 뒤 경제시찰 행보 나선 김정은 “설비생산 국산화 비중 늘려야”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-13T01:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836598?sid=100"
+    },
     {
      "title": "김정은, 식료설비종합공장 현지지도…방중 후 연이틀 경제 행보",
      "press": "ajunews.com",
@@ -129,12 +136,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-13T01:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000935740?sid=100"
-    },
-    {
-     "title": "北 김정은, 식료설비종합공장 현지지도…\"설비 생산 국산화 비중 늘려야...",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-13T01:08:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906493"
     }
    ]
   },
@@ -144,12 +145,18 @@
     "google"
    ],
    "articles90": 9,
-   "recent20": 3,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-13T00:28:00.000Z",
+   "firstArticleAt": "2026-12-13T00:41:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
+    {
+     "title": "대구경찰, 학교 안전 활동 강화…특별 치안 추진",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-13T01:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839617?sid=102"
+    },
     {
      "title": "교원 살해 협박…무술유단자 경호원 학교에 배치",
      "press": "yonhapnewstv.co.kr",
@@ -161,76 +168,6 @@
      "press": "kwnews.co.kr",
      "publishedAt": "2026-12-13T01:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/087/0001237309?sid=102"
-    },
-    {
-     "title": "전남광주시, AI사관학교 실무인재 212명 배출…25명 조기 취업 성과",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-13T01:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003496246?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "경찰 마약 특별단속",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-13T00:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰, 내년 3월까지 마약 특별단속…유흥가·의료용·온라인 집중수사",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-13T01:11:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092714"
-    },
-    {
-     "title": "경찰, '마약 전면전' 돌입…유흥가·온라인·의료용 집중수사",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T00:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935719?sid=102"
-    },
-    {
-     "title": "‘공부 잘하는 약’ 불법 처방 병·의원도 겨눈다… 경찰, 108일간 마약...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-13T00:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708368?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-13T00:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "린, '신의 구슬' OST '하루였고 전부였다' 13일 발매",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-13T01:10:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457029"
-    },
-    {
-     "title": "‘신의 구슬’ 안보현, 몽골군 포위망에 절벽 추락…긴장감 고조",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-13T01:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763586"
-    },
-    {
-     "title": "'신의 구슬' 안보현·이성민 호송대 위기…시청률 4.0%",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-13T00:58:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299808"
     }
    ]
   },
@@ -239,10 +176,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T00:09:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T01:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,74 +204,73 @@
    ]
   },
   {
-   "keyword": "허영지 열애설 뒤에서",
+   "keyword": "1254회 로또 당첨 번호",
    "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-13T00:28:00.000Z",
+   "firstArticleAt": "2026-12-13T00:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대성·허영지, 열애설 반년 만에 또 '손깍지'…강지영이 공개한 사진",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-13T01:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005454510"
+     "title": "한 사람이 5장 샀다면 ‘73억’!…로또 1등 무더기로 나온 명당",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-13T01:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005777031?sid=102"
     },
     {
-     "title": "과거 열애설 부인했던 대성·허영지, 강지영 뒤에서 몰래 손잡았다",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-13T01:12:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182790"
+     "title": "1장도 힘든데 한 곳서 수동 1등 5장 '우르르'…합산 당첨금만 73억 원",
+     "press": "economist.co.kr",
+     "publishedAt": "2026-12-13T00:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/243/0000107112?sid=101"
     },
     {
-     "title": "열애설 해명 3인방의 여유…대성·허영지 뒤로 손잡고, 강지영은 ‘?’",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-13T00:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001287317"
+     "title": "로또 '73억' 초대박?…한 곳서 1등 '수동 5장' 나왔다",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-13T00:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982421?sid=102"
     }
    ]
   },
   {
-   "keyword": "트럼프 소년범 처벌 강화",
+   "keyword": "풀무원 고객 개인정보 유출",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T00:06:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T00:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"소년범 처벌 강화해야…전 세계가 비웃어\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T01:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935752?sid=104"
+     "title": "풀무원 57만명 개인정보 유출...공동현관 비밀번호까지 노출 우려",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-13T01:18:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322057"
     },
     {
-     "title": "미·캐나다 84개 도시서 피살 중국계 요리사 추모…트럼프, 소년범 처벌...",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-13T00:10:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010004923"
+     "title": "풀무원 고객 57만 개인정보 유출, 공동현관 비밀번호 포함",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-13T01:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379955?sid=101"
     },
     {
-     "title": "트럼프, 10대 집단 폭행 살해 사건에…\"소년범 처벌 강화해야\"",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-13T00:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001167700?sid=104"
+     "title": "풀무원 고객 57만명 개인정보 유출, 긴급 보안조치",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-13T01:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379950?sid=101"
     }
    ]
   },
   {
    "keyword": "유니세프 80주년 행사",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
@@ -366,10 +302,28 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1312,
-  "matched": 568,
-  "avgLeadMin": 535,
+  "flagged": 1316,
+  "matched": 571,
+  "avgLeadMin": 543,
   "recent": [
+   {
+    "keyword": "6G 시장 점유율 20%",
+    "hitKeyword": "상위 20% 순자산 집중",
+    "hitAt": "2026-12-13T10:30:00+09:00",
+    "leadMin": 5571
+   },
+   {
+    "keyword": "엄지원",
+    "hitKeyword": "엄지원 전참시 출연",
+    "hitAt": "2026-12-13T10:30:00+09:00",
+    "leadMin": 541
+   },
+   {
+    "keyword": "하정우 차정원 결혼",
+    "hitKeyword": "하정우 차정원 결혼",
+    "hitAt": "2026-12-13T10:30:00+09:00",
+    "leadMin": 89
+   },
    {
     "keyword": "심정은 20일 결혼",
     "hitKeyword": "심정은 20일 결혼",
@@ -411,24 +365,6 @@
     "hitKeyword": "하정우 차정원 결혼",
     "hitAt": "2026-12-13T09:00:00+09:00",
     "leadMin": 19
-   },
-   {
-    "keyword": "트럼프 젤렌스키 통화",
-    "hitKeyword": "트럼프 G20 골프 부인",
-    "hitAt": "2026-12-13T09:00:00+09:00",
-    "leadMin": 19
-   },
-   {
-    "keyword": "파타야 한국인 사망",
-    "hitKeyword": "파타야 한국인 여성 사망",
-    "hitAt": "2026-12-13T09:00:00+09:00",
-    "leadMin": 19
-   },
-   {
-    "keyword": "이스라엘 가자지구 공격",
-    "hitKeyword": "이스라엘 가자 공격",
-    "hitAt": "2026-12-13T08:30:00+09:00",
-    "leadMin": 351
    }
   ]
  }
