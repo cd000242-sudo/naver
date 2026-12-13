@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T12:26:01.711Z",
+ "builtAt": "2026-12-13T12:36:04.731Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "삼성전자",
+   "keyword": "푸틴 사르마트 실전배치",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 11,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-13T11:13:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-13T11:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성전자·SK하이닉스, 마이크론과 차별화된 성장 주목…메모리 반도체...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-13T12:18:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851698"
+     "title": "푸틴 “신형 ICBM 사르마트 실전 배치 완료”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-13T12:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211335?sid=104"
     },
     {
-     "title": "삼성전자, 美 차세대 반도체 수출통제…TSMC와 기술 조달 여건 차이",
-     "press": "sateconomy.co.kr",
-     "publishedAt": "2026-12-13T11:40:00.000Z",
-     "link": "https://sateconomy.co.kr/news/view/1065612894261544"
+     "title": "사탄이라 불리는 미사일…푸틴 \"신형 ICBM ‘사르마트’ 실전 배치\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T12:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424633?sid=104"
     },
     {
-     "title": "삼성전자, K-팹리스 리벨리온에 2억달러 지분 투자 검토",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-13T11:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002449363?sid=105"
+     "title": "푸틴 “신형 ICBM 사르마트 실전 배치”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-13T12:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692372?sid=104"
     }
    ]
   },
@@ -75,49 +75,23 @@
    ]
   },
   {
-   "keyword": "세르비아 폭발물 공장 폭발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T10:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "세르비아 폭발 사상자 천 8백 명 규모…고의 폭발 가능성도",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-13T12:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312276?sid=104"
-    },
-    {
-     "title": "세르비아 군수 공장 연쇄폭발…사망자 13명·부상자 1700명",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T11:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342476?sid=104"
-    },
-    {
-     "title": "세르비아 폭약공장서 연쇄 폭발… 부상자 1700명대로 늘어",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-13T11:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211333?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "ai 에이전트",
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 2,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-13T11:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "딥노이드, KMI에 검진 오류 탐지 AI 공급",
+     "press": "bokuennews.com",
+     "publishedAt": "2026-12-13T12:34:00.000Z",
+     "link": "http://www.bokuennews.com/news/article.html?no=288603"
+    },
     {
      "title": "클럼엘, 풀스택 AI 보안 '클럼잇 시큐리티 플랫폼' 출시...\"글로벌 시장...",
      "press": "zdnet.co.kr",
@@ -129,12 +103,70 @@
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-13T12:10:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1182883"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 멕시코 301조 관세",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-13T11:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美, G20 앞두고 멕시코에 ’301조' 압박… 추가 관세 가능성",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-13T12:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211334?sid=104"
     },
     {
-     "title": "AI 종말론에 빠진 사회에 일침…\"막연한 공포 대신 협업 구조 다듬어야...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T12:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014380601?sid=101"
+     "title": "G20 앞두고 미국 '301조' 카드...멕시코 \"동의 않는다\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-13T12:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446183?sid=104"
+    },
+    {
+     "title": "美, 멕시코 산업정책 ‘불공정’ 규정…무역법 301조 꺼내 관세 압박",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-13T11:30:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=2026121320243030d6c92cbcc5_1"
+    }
+   ]
+  },
+  {
+   "keyword": "서울대 시국선언",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-13T11:34:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'조희대 탄핵' 비판 시국선언 잇따라",
+     "press": "gnmaeil.com",
+     "publishedAt": "2026-12-13T12:26:00.000Z",
+     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=600785"
+    },
+    {
+     "title": "시국선언 뜻 뭐길래… 조희대 대법원장 탄핵소추 뒤 벌어진 일",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-13T11:56:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182880"
+    },
+    {
+     "title": "“사법부 독립 침해·삼권분립 훼손” 전국 109개 대학서 시국선언",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-13T11:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488754?sid=102"
     }
    ]
   },
@@ -143,13 +175,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T11:02:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-13T11:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "젠슨황 불륜녀 앨리스 황, 중국 회사서 축출 며칠 뒤 엔비디아 취업 요...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-13T12:30:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300081"
+    },
     {
      "title": "\"앨리스 황, 퇴임 후에도 중국서 메가스피드 실질 지배\"",
      "press": "view.asiae.co.kr",
@@ -161,18 +199,46 @@
      "press": "hankyung.com",
      "publishedAt": "2026-12-13T11:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005365173?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 후폭풍 확산",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T11:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "SBS 앵커 \"탄핵카드 너무쉽게 꺼네 비판\" MBC \"與 내부 공감 불충분\"",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-13T12:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139261?sid=100"
     },
     {
-     "title": "'젠슨 황과 불륜' 앨리스 황, 퇴사 후에도 메가스피드 보스였다",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-13T11:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001167740?sid=101"
+     "title": "‘조희대 탄핵·한준호 논란’ 지지율 급락 속 정면 돌파…여권 속내는...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-13T11:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736344?sid=100"
+    },
+    {
+     "title": "[미리보는 이데일리 신문]슈퍼엔저 후폭풍···日제품에 설곳 잃는 韓 ...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T11:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424627?sid=101"
     }
    ]
   },
   {
    "keyword": "류화영, 결혼 3개월 만 남편 직업 공개",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
@@ -189,90 +255,70 @@
      "link": "http://www.stoo.com/article.php?aid=110349881639"
     },
     {
-     "title": "티아라 출신 류화영, 결혼 3개월 만에 신혼 일상…“요식업 하는 남편 ...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-13T11:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001287410"
-    },
-    {
      "title": "류화영 남편 직업 공개… 결혼 3개월 만에 전해졌다",
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-13T11:22:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1182869"
+    },
+    {
+     "title": "티아라 출신 류화영, 결혼 3개월 만에 신혼 일상…“요식업 하는 남편 ...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-13T11:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001287410"
     }
    ]
   },
   {
-   "keyword": "데이터 센터",
+   "keyword": "트럼프 젤렌스키 통화",
    "sources": [
-    "google"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-13T11:02:00.000Z",
+   "firstArticleAt": "2026-12-13T11:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“美 투자, 데이터센터 정책 내놓기 전까지 관망 필요” [투자 고수]",
-     "press": "segye.com",
-     "publishedAt": "2026-12-13T12:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182737?sid=101"
+     "title": "트럼프, 푸틴은 G20 화상 초대…젤렌스키는 초청 안 해",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-13T12:16:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660213"
     },
     {
-     "title": "엔비디아 사태·AI 해킹 이어 너마저…데이터센터, 줄줄이 건설 중단에...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-13T11:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736342?sid=104"
+     "title": "G20에 젤렌스키 안부르고 푸틴 부른 트럼프…러 \"푸틴 화상 참석\"(종합2...",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T11:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016496471?sid=104"
     },
     {
-     "title": "AI 거품 붕괴론의 함정…엔비디아 비관론 쏟아지는데 실제 데이터는 달...",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-12-13T11:02:00.000Z",
-     "link": "http://coinreaders.com/278361"
-    }
-   ]
-  },
-  {
-   "keyword": "서울대 성명 발표",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T11:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울대 학생회 “민주주의는 절제 위에 선다” 曺탄핵 반대…일부선 “...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-13T11:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769380?sid=102"
-    },
-    {
-     "title": "로스쿨생 공동성명·서울대 시국선언…'조희대 탄핵' 반발(종합)",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-13T11:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219690?sid=102"
-    },
-    {
-     "title": "서울대 총학생회 \"대법원장 첫 직무정지 과정 우려\"",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-13T11:00:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546974"
+     "title": "\"트럼프, 젤렌스키에 '모스크바 가서 합의하라' 압박\"…통화서 고성",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-13T11:28:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889099"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1384,
-  "matched": 599,
-  "avgLeadMin": 547,
+  "flagged": 1388,
+  "matched": 601,
+  "avgLeadMin": 545,
   "recent": [
+   {
+    "keyword": "세르비아 폭발물 공장 폭발",
+    "hitKeyword": "세르비아 공장 폭발",
+    "hitAt": "2026-12-13T21:30:00+09:00",
+    "leadMin": 24
+   },
+   {
+    "keyword": "삼성전자",
+    "hitKeyword": "삼성전자 리벨리온 투자 검토",
+    "hitAt": "2026-12-13T21:30:00+09:00",
+    "leadMin": 4
+   },
    {
     "keyword": "SK KCC 제압",
     "hitKeyword": "가스공사 KCC 격파",
@@ -320,18 +366,6 @@
     "hitKeyword": "로또 1등 5장 당첨",
     "hitAt": "2026-12-13T20:30:00+09:00",
     "leadMin": 407
-   },
-   {
-    "keyword": "아파트",
-    "hitKeyword": "김동현 아파트 매물",
-    "hitAt": "2026-12-13T20:30:00+09:00",
-    "leadMin": 145
-   },
-   {
-    "keyword": "정관장 3연승 선두",
-    "hitKeyword": "정관장 5연패 탈출",
-    "hitAt": "2026-12-13T20:00:00+09:00",
-    "leadMin": 1433
    }
   ]
  }
