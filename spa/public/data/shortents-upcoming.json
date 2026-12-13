@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T00:41:25.740Z",
+ "builtAt": "2026-12-13T00:51:30.406Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,98 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "50대 흉기 살해",
+   "keyword": "하정우 차정원 결혼",
    "sources": [
     "daum"
    ],
-   "articles90": 14,
-   "recent20": 2,
+   "articles90": 15,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-12T23:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "하정우·차정원, 10년 열애 끝 오늘(13일) 결혼…김남길·주지훈 사회",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-13T00:50:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110345962710"
+    },
+    {
+     "title": "하정우·차정원, 오랜 열애 끝 오늘(13일) 결혼",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-13T00:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000525310"
+    },
+    {
+     "title": "하정우♥차정원 오늘 결혼…그런데 '사회자'에 더 관심 쏠린 이유",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-13T00:38:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182774"
+    }
+   ]
+  },
+  {
+   "keyword": "상위 20% 순자산 차지",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 15,
+   "recent20": 1,
    "press": 14,
    "firstArticleAt": "2026-12-12T23:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "광주 아파트서 흉기 참극…50대 여성 2명 사망, 1명 중상",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-13T00:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890833?sid=102"
+     "title": "'부동산 부익부' 심화…상위 20%, 전체 순자산 65.5%",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-13T00:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618189?sid=101"
     },
     {
-     "title": "술자리에서 흉기 휘둘러 여성 2명 살해...50대 현행범 체포",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-13T00:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446008?sid=102"
+     "title": "상위 20% 가구에 순자산 65.5% 집중…부동산이 키운 자산 격차",
+     "press": "srtimes.kr",
+     "publishedAt": "2026-12-13T00:26:00.000Z",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=220166"
     },
     {
-     "title": "[속보] 새벽 아파트서 흉기 참극...50대女 2명 숨지고 1명 중태",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-13T00:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136339?sid=102"
+     "title": "‘역시 부동산이 돈을 벌었네’…상위 20% 순자산만 16억3000만원 , 전체...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-13T00:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736242?sid=101"
     }
    ]
   },
   {
-   "keyword": "날씨",
+   "keyword": "경찰 마약 특별단속",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 6,
+   "articles90": 13,
+   "recent20": 3,
    "press": 13,
-   "firstArticleAt": "2026-12-12T23:12:00.000Z",
+   "firstArticleAt": "2026-12-13T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "맑은 날씨에 고속도로 교통량 증가…부산→서울 4시간50분",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T00:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379909?sid=102"
+     "title": "‘공부 잘하는 약’ 불법 처방 병·의원도 겨눈다… 경찰, 108일간 마약...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-13T00:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708368?sid=102"
     },
     {
-     "title": "[내일날씨] 전국 대체로 흐림…강원 산지 최대 40㎝ 이상 눈",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-13T00:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855544?sid=103"
+     "title": "경찰, 108일간 마약 특별단속‥유흥가·온라인·의료용 집중수사",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-13T00:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541768?sid=102"
     },
     {
-     "title": "[내일 날씨] 전국 대체로 흐려…남부지방 오전까지 비",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-13T00:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549034?sid=101"
+     "title": "\"마약 청정국 회복\"...내일부터 108일간 특별단속",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-13T00:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446013?sid=102"
     }
    ]
   },
@@ -79,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-12-12T23:14:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-12T23:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,49 +139,23 @@
    ]
   },
   {
-   "keyword": "경찰 마약 특별단속",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-13T00:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰, 108일간 마약 특별단속‥유흥가·온라인·의료용 집중수사",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-13T00:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541768?sid=102"
-    },
-    {
-     "title": "\"마약 청정국 회복\"...내일부터 108일간 특별단속",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-13T00:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446013?sid=102"
-    },
-    {
-     "title": "경찰, 내년 3월까지 마약 특별단속… 유흥가·온라인 유통망 집중 수사",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-13T00:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211250?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "서울 초등돌봄 비상벨 설치",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 10,
    "recent20": 2,
-   "press": 9,
+   "press": 10,
    "firstArticleAt": "2026-12-13T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울 공립초 567곳 돌봄교실에 '경찰 연계 비상벨' 설치…11억 3400만 원...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-13T00:44:00.000Z",
+     "link": "https://www.ajunews.com/view/20261213093556034"
+    },
     {
      "title": "서울시교육청, 초등돌봄교실 안전 강화… 경찰 연계 비상벨 설치 지원",
      "press": "biz.chosun.com",
@@ -161,45 +167,6 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-13T00:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004219605?sid=102"
-    },
-    {
-     "title": "서울교육청, 초등돌봄교실 ‘경찰 직통 비상벨’ 설치 지원…11.3억 투입",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-13T00:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424424?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-12T23:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘신의 구슬’ 안보현·이성민, 절벽 아래로 몸 던졌다…최고 5%",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-13T00:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005777026"
-    },
-    {
-     "title": "'신의 구슬' 안보현, 몽골군 피해 절벽 아래로…최고 시청률 5.0%",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-13T00:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000525308"
-    },
-    {
-     "title": "신의 구슬 시청률·OTT·몇부작?",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-13T00:14:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612130021"
     }
    ]
   },
@@ -208,13 +175,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
-   "recent20": 2,
-   "press": 7,
+   "articles90": 23,
+   "recent20": 3,
+   "press": 8,
    "firstArticleAt": "2026-12-12T23:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美와 대화엔 선 긋고…연일 '경제행보' 집중하는 北 김정은",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T00:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424449?sid=100"
+    },
     {
      "title": "북한 김정은, 식료설비종합공장 현지지도",
      "press": "yna.co.kr",
@@ -226,12 +199,103 @@
      "press": "sidae.com",
      "publishedAt": "2026-12-13T00:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/417/0001167701?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T23:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "린, 오늘(13일) JTBC '신의 구슬' OST '하루였고 전부였다' 발매!",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-13T00:48:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635846"
     },
     {
-     "title": "김정은, 연이틀 경제 행보…식료설비공장 찾아 \"국산화 비중 늘려야\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-13T00:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410109?sid=100"
+     "title": "‘신의 구슬’ 안보현·이성민, 절벽 아래로 몸 던졌다…최고 5%",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-13T00:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005777026"
+    },
+    {
+     "title": "'신의 구슬' 안보현, 몽골군 피해 절벽 아래로…최고 시청률 5.0%",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-13T00:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000525308"
+    }
+   ]
+  },
+  {
+   "keyword": "불",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T23:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대구 중구 한 자재상가서 불...34분 만에 진화 · 1명 중상",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-13T00:46:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733467"
+    },
+    {
+     "title": "매출은 느는데 토큰 점유율 '빨간불'…오픈AI·앤트로픽의 딜레마",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-13T00:08:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722252"
+    },
+    {
+     "title": "[울릉도 르네상스] 장작불에서 LPG 배관망까지…울릉도의 에너지 혁명",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-13T00:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561106?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "학교",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재준 “학생·학부모·학교가 함께 하는 청개구리 스펙, 대한민국 대...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-13T00:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708367?sid=102"
+    },
+    {
+     "title": "학교운영위 회의록, 홈페이지부터 정보공개 청구까지",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-12-13T00:28:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=421367"
+    },
+    {
+     "title": "대전 현대직업전문학교, 자동차정비 국가기술자격·실무교육 연계 훈련...",
+     "press": "hinews.co.kr",
+     "publishedAt": "2026-12-13T00:02:00.000Z",
+     "link": "https://www.hinews.co.kr/view.php?ud=202612111417496949284fa285d_48"
     }
    ]
   },
@@ -241,7 +305,7 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 3,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-12T23:42:00.000Z",
    "exclusive": false,
@@ -302,8 +366,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1316,
-  "matched": 576,
+  "flagged": 1318,
+  "matched": 575,
   "avgLeadMin": 530,
   "recent": [
    {
