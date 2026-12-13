@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T17:37:55.606Z",
+ "builtAt": "2026-12-13T17:47:59.204Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "미국 중간선거 하원 의석 확정",
@@ -45,8 +45,7 @@
   {
    "keyword": "이강인 자책골 2-2 비겼다",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
@@ -78,8 +77,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1400,
-  "matched": 620,
+  "flagged": 1399,
+  "matched": 619,
   "avgLeadMin": 556,
   "recent": [
    {
