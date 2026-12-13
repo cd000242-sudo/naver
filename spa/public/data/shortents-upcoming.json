@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T18:08:07.074Z",
+ "builtAt": "2026-12-13T18:18:10.509Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T16:45:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-13T16:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -39,38 +39,6 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-13T16:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003572218?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "이강인 자책골 유도 2-2",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T16:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'韓 축구 에이스' 이강인, 공격 포인트는 없었지만…발렌시아전 '군계일...",
-     "press": "goal.com",
-     "publishedAt": "2026-12-13T16:54:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/216/0000144371"
-    },
-    {
-     "title": "이강인 자책골 유도했지만...AT 마드리드, 4경기 연속 무승",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-13T16:51:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261214000003"
-    },
-    {
-     "title": "골대 강타에 자책골 유도까지 했는데…이강인, 아쉬움 삼켰다 \"우리가 ...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-13T16:45:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000228131"
     }
    ]
   }
