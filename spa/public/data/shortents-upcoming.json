@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T23:30:07.422Z",
+ "builtAt": "2026-12-13T23:40:11.077Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,168 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "트럼프 이재명 대통령 만날 것",
+   "keyword": "이 대통령 마이애미 도착 G20 참석",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 35,
+   "articles90": 42,
    "recent20": 7,
    "press": 34,
-   "firstArticleAt": "2026-12-13T22:04:00.000Z",
+   "firstArticleAt": "2026-12-13T22:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 “이재명 대통령 만날 것”...폭스 “실무방문 예정”",
-     "press": "sedaily.com",
+     "title": "李 지지율 33%·민주 31%…대통령·여당 나란히 취임 후 최저[리얼미터]",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T23:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424730?sid=100"
+    },
+    {
+     "title": "李 대통령, G20 참석차 美 마이매이 도착…첫 일정으로 동포간담회 주재",
+     "press": "m-i.kr",
      "publishedAt": "2026-12-13T23:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692439?sid=104"
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030421"
     },
     {
      "title": "李 대통령, G20 참석차 美 마이애미 도착 … 트럼프 회동 주목",
      "press": "newdaily.co.kr",
      "publishedAt": "2026-12-13T23:26:00.000Z",
      "link": "https://www.newdaily.co.kr/site/data/html/2026/12/14/2026121450027.html"
-    },
-    {
-     "title": "트럼프 “李대통령 만날 것…매우 좋은 관계” 네 번째 한미회담 성사되...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-13T23:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769508?sid=104"
     }
    ]
   },
   {
-   "keyword": "유승민 딸 교수 채용",
+   "keyword": "유승민 딸 채용 청탁 의혹",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 36,
-   "recent20": 9,
-   "press": 32,
-   "firstArticleAt": "2026-12-13T22:01:00.000Z",
+   "articles90": 25,
+   "recent20": 6,
+   "press": 24,
+   "firstArticleAt": "2026-12-13T22:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "유승민 \"기획된 정치보복\"…감사원 '청탁금지법 위반' 정면 반박",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-13T23:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855715?sid=100"
+     "title": "[속보] 유승민 강력 반발 \"기획된 정치보복, 날 모욕주고 탄압하려는 정...",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-13T23:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002470269?sid=100"
     },
     {
-     "title": "감사원 \"유담 교수 임용, 기준대로면 탈락\"…유승민 과태료 통보",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-13T23:26:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=731752"
+     "title": "감사원 \"유승민 딸, 6위→2위...인천대 임용 당시 부정청탁 확인\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-13T23:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618521?sid=100"
     },
     {
-     "title": "감사원이 문제삼은 전화통화…유승민 \"정치인 딸 '불이익 없냐' 물었을...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-13T23:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045658?sid=100"
+     "title": "감사원 \"유승민 딸 류담 교수 채용과정 부정청탁 확인\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-13T23:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219730?sid=100"
     }
    ]
   },
   {
    "keyword": "모두의 ai",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 23,
-   "recent20": 6,
-   "press": 22,
-   "firstArticleAt": "2026-12-13T22:02:00.000Z",
+   "articles90": 26,
+   "recent20": 8,
+   "press": 23,
+   "firstArticleAt": "2026-12-13T22:22:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "'모두의 AI' 오늘 공개…피클 돌풍 속 무료 전략 통할까",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-13T23:26:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449362"
-    },
-    {
-     "title": "3년새 계열사 61곳 줄인 카카오…내년 인적분할로 'AI 승부수'",
+     "title": "빚으로 달리는 AI 열풍…반도체 담보 차입 308조원",
      "press": "newsis.com",
-     "publishedAt": "2026-12-13T23:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014380799?sid=105"
+     "publishedAt": "2026-12-13T23:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014380810?sid=104"
     },
     {
-     "title": "파두·리벨리온 등 K-팹리스, AI 데이터센터 생태계 본격 진입",
-     "press": "asiaa.co.kr",
-     "publishedAt": "2026-12-13T23:26:00.000Z",
-     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275768"
+     "title": "英, 의료AI 업데이트 규제 손질…뷰노·루닛 인증 부담 줄어드나",
+     "press": "medicopharma.co.kr",
+     "publishedAt": "2026-12-13T23:36:00.000Z",
+     "link": "https://www.medicopharma.co.kr/news/articleView.html?idxno=70934"
+    },
+    {
+     "title": "[모닝 리포트] AI 투심 회복에 환율 하락 압력…\"1320원선 주목\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-13T23:33:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261214000068"
+    }
+   ]
+  },
+  {
+   "keyword": "대학 시국선언",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 16,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-13T22:13:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[대학가 시국선언] 강남대 법행정세무학부 학생회 “무너진 대한민국의...",
+     "press": "kor.theasian.asia",
+     "publishedAt": "2026-12-13T23:36:00.000Z",
+     "link": "http://kor.theasian.asia/archives/425540"
+    },
+    {
+     "title": "[대학가 시국선언] 덕성여대 학생들 “권위굴종 정의실종 대한민국 국회...",
+     "press": "kor.theasian.asia",
+     "publishedAt": "2026-12-13T23:34:00.000Z",
+     "link": "http://kor.theasian.asia/archives/425545"
+    },
+    {
+     "title": "[대학가 시국선언] 광주대 재학생 12명 “광주의 오월 정신은 권력의 오...",
+     "press": "kor.theasian.asia",
+     "publishedAt": "2026-12-13T23:34:00.000Z",
+     "link": "http://kor.theasian.asia/archives/425542"
+    }
+   ]
+  },
+  {
+   "keyword": "천천히 강렬하게",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-13T22:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'천천히 강렬하게' 박정연, 공유 누나로 눈물의 열연",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-13T23:38:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96899"
+    },
+    {
+     "title": "'천천히 강렬하게' 박정연, 공유 누나로 눈도장",
+     "press": "newsinside.kr",
+     "publishedAt": "2026-12-13T23:38:00.000Z",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5071291"
+    },
+    {
+     "title": "‘천천히 강렬하게’ 송혜교 ‘절친’ 강민경 콘서트는 못 참지…끈끈한...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-13T23:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546677"
     }
    ]
   },
@@ -112,7 +179,7 @@
     "nate"
    ],
    "articles90": 8,
-   "recent20": 3,
+   "recent20": 1,
    "press": 8,
    "firstArticleAt": "2026-12-13T22:21:00.000Z",
    "exclusive": false,
@@ -143,10 +210,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 2,
+   "articles90": 7,
+   "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-13T22:04:00.000Z",
+   "firstArticleAt": "2026-12-13T22:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,34 +238,34 @@
    ]
   },
   {
-   "keyword": "천천히 강렬하게",
+   "keyword": "조희대 직무정지",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 8,
-   "recent20": 1,
+   "articles90": 6,
+   "recent20": 0,
    "press": 6,
-   "firstArticleAt": "2026-12-13T22:30:00.000Z",
+   "firstArticleAt": "2026-12-13T22:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘천천히 강렬하게’ 송혜교 ‘절친’ 강민경 콘서트는 못 참지…끈끈한...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-13T23:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003546677"
+     "title": "판사들이 움직인다…'조희대 탄핵' 재판관회의에 연쇄 법원 회의",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-13T23:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005365225?sid=100"
     },
     {
-     "title": "'천천히 강렬하게' 아역, 전교회장 됐다…\"또 하나의 기쁜 소식\"",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-13T23:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089729"
+     "title": "얼마나 쏟아졌으면 지도까지…조희대 탄핵에 전국 대학가 '시국선언 지...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-13T22:44:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134261"
     },
     {
-     "title": "‘천천히 강렬하게’ 박정연, 애틋한 가족애 그렸다…동구 누나로 짧지...",
-     "press": "beyondpost.co.kr",
-     "publishedAt": "2026-12-13T23:00:00.000Z",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=20261214075742931d3244b4fed_30"
+     "title": "대학가 '조희대 탄핵 반대' 대자보…밤사이 갈기갈기 찢겼다",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-13T22:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657162?sid=102"
     }
    ]
   },
@@ -211,155 +278,60 @@
    "articles90": 5,
    "recent20": 5,
    "press": 5,
-   "firstArticleAt": "2026-12-13T23:18:00.000Z",
+   "firstArticleAt": "2026-12-13T23:31:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "\"약(藥)과 독(毒) 경계, 신약개발과 DMPK 연구\"",
-     "press": "dailymedi.com",
-     "publishedAt": "2026-12-13T23:24:00.000Z",
-     "link": "https://dailymedi.com/news/news_view.php?wr_id=943385"
+     "title": "릴리 먹는 비만약 ‘파운다요’, 美서 당뇨병 치료제로도 허가",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-13T23:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211378?sid=101"
     },
     {
-     "title": "동화약품, 5대 성장축 육성 2030 중장기 로드맵 발표",
-     "press": "bosa.co.kr",
-     "publishedAt": "2026-12-13T23:22:00.000Z",
-     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018760"
+     "title": "[더벨]한림제약, 5년 공들인 알테오젠 바이오시밀러 상업화 채비",
+     "press": "thebell.co.kr",
+     "publishedAt": "2026-12-13T23:32:00.000Z",
+     "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612090957035200105494"
     },
     {
-     "title": "현대건설, 불가리아 코즐로두이 대형원전 ESC+ 계약 체결",
-     "press": "betanews.net",
-     "publishedAt": "2026-12-13T23:18:00.000Z",
-     "link": "https://www.betanews.net/article/view/beta202612130032"
+     "title": "경기도 수산물 판로 확대…계약 규모 지난해 6배",
+     "press": "discoverynews.kr",
+     "publishedAt": "2026-12-13T23:32:00.000Z",
+     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1109597"
     }
    ]
   },
   {
-   "keyword": "김선근 아나운서",
+   "keyword": "김정은 황주군 양곡가공종합공장",
    "sources": [
-    "daum"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T22:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김선근, KBS 아나운서였는데 퇴사하고 배달 알바까지 “불법도 아닌데”...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-13T23:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001197056"
-    },
-    {
-     "title": "김선근 7억 빚 들은 아내, 취직하고 알바까지 “헤어질 각오도 했는데”...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-13T23:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001197054"
-    },
-    {
-     "title": "김선근 “투자 실패+청약 당첨=빚 7억원, 결국 KBS 퇴사” (인간극장)",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-13T23:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001197051"
-    }
-   ]
-  },
-  {
-   "keyword": "서울 무인 자율주행택시",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T22:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "라이드플럭스, 국내 최초 운전석 비운 자율주행택시 공개 서비스",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-13T23:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855701?sid=103"
-    },
-    {
-     "title": "라이드플럭스, 국내 최초 운전석 비운 자율주행택시 공개 운행…상암서...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-13T23:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855700?sid=101"
-    },
-    {
-     "title": "국내 첫 무인 자율주행택시, 본격 레벨4 검증..현대차 '써클' 탑재",
-     "press": "kpenews.com",
-     "publishedAt": "2026-12-13T22:32:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4356299"
-    }
-   ]
-  },
-  {
-   "keyword": "베트남 무관세 합의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T22:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"베트남, 미국산 공산품·대부분 농산물 무관세\"…G20 계기 무역 합의",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-13T22:54:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092952"
-    },
-    {
-     "title": "\"베트남, 美의 모든 공산품 무관세\"…하노이에 86층 트럼프 타워도",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-13T22:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549105?sid=104"
-    },
-    {
-     "title": "美무역대표 \"베트남, 미국산 모든 공산품에 무관세 적용키로\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T22:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014380743?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "잔 차파크 첫 우승",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
+   "articles90": 14,
    "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-13T22:54:00.000Z",
+   "firstArticleAt": "2026-12-13T22:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘튀르키예 강호’ 잔 차파크, ‘리빙 레전드’ 사이그너 꺾고 PBA 첫 우...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-13T23:18:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612140011?mtm_campaign=naver"
+     "title": "김정은, 황북도 양곡가공공장 현지지도…“보관·가공 과학화”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-13T23:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312447?sid=100"
     },
     {
-     "title": "‘김진아처럼’ 튀르키예 차파크, PBA데뷔 4년5개월만 기적의 첫 우승…...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-13T23:14:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/468/0001287467"
+     "title": "김정은, 양곡 가공공장 시찰...\"보관·가공 과학화\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-13T23:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446295?sid=100"
     },
     {
-     "title": "잔 차파크, 사이그너에 대역전승…PBA 무대 첫 우승 '감격'",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-13T22:54:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110353947739"
+     "title": "황주군 양곡공장 둘러보는 김정은 총비서",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T22:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342636?sid=100"
     }
    ]
   },
@@ -426,78 +398,20 @@
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=889107"
     }
    ]
-  },
-  {
-   "keyword": "신탁",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-13T22:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "HUG, 신탁방식 정비사업 배상 책임 완화…고유재산 제외",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-13T23:28:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306578"
-    },
-    {
-     "title": "신영부동산신탁, 책준사업장 준공에도 1500억 묶여 '발동동'",
-     "press": "dealsite.co.kr",
-     "publishedAt": "2026-12-13T22:04:00.000Z",
-     "link": "https://dealsite.co.kr/articles/174472"
-    },
-    {
-     "title": "[하나자산신탁 민관식號 6년] 책준 소송 충당부채 현실화…차입형 전략...",
-     "press": "dealsite.co.kr",
-     "publishedAt": "2026-12-13T22:02:00.000Z",
-     "link": "https://dealsite.co.kr/articles/174383"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 황주군 양곡가공종합공장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-13T22:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "황주군 양곡가공종합공장 현지지도하는 김정은 총비서",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T22:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342639?sid=100"
-    },
-    {
-     "title": "김정은 \"양곡가공공장, 에너지 절약형으로 건설해야\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T22:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342635?sid=100"
-    },
-    {
-     "title": "김정은, 새로 준공한 양곡공장 공정 점검",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T22:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342634?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1421,
-  "matched": 624,
-  "avgLeadMin": 576,
+  "flagged": 1418,
+  "matched": 622,
+  "avgLeadMin": 563,
   "recent": [
+   {
+    "keyword": "지하철 3호선",
+    "hitKeyword": "서울 3호선 운행 지연",
+    "hitAt": "2026-12-14T08:30:00+09:00",
+    "leadMin": 40
+   },
    {
     "keyword": "고아성 저격",
     "hitKeyword": "김수민 고아성 저격 논란",
@@ -551,12 +465,6 @@
     "hitKeyword": "이강인 자책골 유도",
     "hitAt": "2026-12-14T07:30:00+09:00",
     "leadMin": 61
-   },
-   {
-    "keyword": "이강인, 자책골 유도 2-2",
-    "hitKeyword": "이강인 자책골 유도",
-    "hitAt": "2026-12-14T07:30:00+09:00",
-    "leadMin": 21
    }
   ]
  }
