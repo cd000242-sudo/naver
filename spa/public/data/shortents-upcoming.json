@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T11:35:41.996Z",
+ "builtAt": "2026-12-13T11:45:46.789Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,10 +8,10 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "서승재-김원호 2연패",
+   "keyword": "서승재 김원호 2연패",
    "sources": [
     "daum"
    ],
@@ -43,46 +43,14 @@
    ]
   },
   {
-   "keyword": "조희대 탄핵 반대 확산",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-13T10:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "TK 대학가·법조계, 조희대 탄핵 반발 확산…헌정질서 수호 목소리",
-     "press": "ksmnews.co.kr",
-     "publishedAt": "2026-12-13T11:34:00.000Z",
-     "link": "https://www.ksmnews.co.kr/news/view.php?idx=633365"
-    },
-    {
-     "title": "\"대법원장 의무 위반\"·\"범국민 서명운동\"‥여야 '조희대 탄핵심판' 여론...",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-13T11:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541821?sid=100"
-    },
-    {
-     "title": "영남대 150명 거리로, 경북대·계명대도 합세… 대법원장 탄핵 들끓는 '...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-13T11:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618455?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "ai 에이전트",
    "sources": [
     "google"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T10:10:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-13T10:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,106 +75,9 @@
    ]
   },
   {
-   "keyword": "서울대 시국선언",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T10:26:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[단독] ‘대학 시국선언 지도’ 만든 사람은 이준원 서울대 연구교수",
-     "press": "segye.com",
-     "publishedAt": "2026-12-13T11:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182723?sid=102"
-    },
-    {
-     "title": "로스쿨생 공동성명·서울대 시국선언…'조희대 탄핵' 반발(종합)",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-13T11:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219690?sid=102"
-    },
-    {
-     "title": "서울대도 '탄핵 비판' 시국선언…대학 100여 곳 동참",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-13T11:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410195?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이사배 나빌레라 정체",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T10:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "스키즈 현진·필릭스, 에이티즈 우영 메이크업한 이사배…'복면가왕' 1라...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-13T10:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000498130"
-    },
-    {
-     "title": "이사배, '나빌레라'였다…결국 1R 탈락 \"음악은 제 인생\" ('복면가왕') [...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-13T10:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411635"
-    },
-    {
-     "title": "복면가왕 나빌레라 정체는 이사배",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-13T10:48:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612130069"
-    }
-   ]
-  },
-  {
-   "keyword": "류화영 남편 직업 공개",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T10:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "티아라 출신 류화영, 결혼 3개월 만에 남편 직업 공개…“요식업 하는 ...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-13T11:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001287410"
-    },
-    {
-     "title": "류화영 남편 직업 공개… 결혼 3개월 만에 전해졌다",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-13T11:22:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182869"
-    },
-    {
-     "title": "류화영, '3살 연상' 남편 직업 공개…요식업 사업가였다",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-13T10:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005454636"
-    }
-   ]
-  },
-  {
    "keyword": "한준호 문자 상대는 청와대 관계자 아니다",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 0,
@@ -236,41 +107,41 @@
    ]
   },
   {
-   "keyword": "사랑이 온다",
+   "keyword": "이원주, 구글 입사",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-13T10:30:00.000Z",
+   "firstArticleAt": "2026-12-13T11:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'사랑이 온다' 안희연, 子와 눈물의 재회도 잠시..윤하빈 \"엄마 사진 다...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-13T11:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495111"
+     "title": "이재용 딸 이원주, 퀄컴 거쳐 구글 입사⋯삼성 아닌 실리콘밸리 택한 이...",
+     "press": "autodaily.co.kr",
+     "publishedAt": "2026-12-13T11:16:00.000Z",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=602988"
     },
     {
-     "title": "안희연, 子 윤하빈과 눈물의 재회 끝 다시 이별('사랑이 온다')[셀럽캡처...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-13T11:18:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797160593532535006"
+     "title": "이재용 장녀 이원주, 구글 입사…美 실리콘밸리서 데이터 전문가로 첫발",
+     "press": "biztribune.co.kr",
+     "publishedAt": "2026-12-13T11:10:00.000Z",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364280"
     },
     {
-     "title": "'사랑이 온다' 한결, 친부모 떠나 엄마 한규림 품으로 복귀",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-13T10:30:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780559"
+     "title": "이재용 회장 장녀 이원주씨, 삼성 아닌 구글 입사했다",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-13T11:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488707?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1373,
+  "flagged": 1375,
   "matched": 592,
   "avgLeadMin": 539,
   "recent": [
