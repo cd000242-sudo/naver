@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T10:45:22.609Z",
+ "builtAt": "2026-12-13T10:55:26.638Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,19 +11,90 @@
  "measured": 22,
  "candidates": [
   {
-   "keyword": "한준호 문자 상대",
+   "keyword": "복면가왕",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-13T09:17:00.000Z",
+   "articles90": 7,
+   "recent20": 5,
+   "press": 6,
+   "firstArticleAt": "2026-12-13T09:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "靑 \"한준호 문자 상대방, 靑 관계자 아냐…추측성 보도 자제 당부\"",
+     "title": "이사배, '나빌레라'였다…결국 1R 탈락 \"음악은 제 인생\" ('복면가왕') [...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-13T10:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411635"
+    },
+    {
+     "title": "장원영·이민정까지 소환..복면 가수 정체는 유명 유튜버? [복면가왕][별...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-13T10:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003495106"
+    },
+    {
+     "title": "복면가왕 나빌레라 정체는 이사배",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-13T10:48:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612130069"
+    }
+   ]
+  },
+  {
+   "keyword": "한국가스공사 이주영 23점",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T09:27:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "라건아 KBL 역대 최다 필드골 성공 1위 등극…한국가스공사, KCC 꺾고 4연...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-13T10:48:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110349623764"
+    },
+    {
+     "title": "[화보] 한국가스공사, 부산에서 폭발적인 에너지 과시하며 KCC에 100-79로...",
+     "press": null,
+     "publishedAt": "2026-12-13T10:39:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/065/0000306140"
+    },
+    {
+     "title": "[경기 후] 대승 거둔 한국가스공사 강혁 감독 \"이주영 슛 쏠 때마다 웃음...",
+     "press": "basketkorea.com",
+     "publishedAt": "2026-12-13T10:15:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/351/0000089978"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 문자 상대 청와대 아니다",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T09:27:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한동훈 “한준호 허언증이 청와대로 전염…말이 되는 소릴 하라”",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-13T10:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136448?sid=100"
+    },
+    {
+     "title": "한준호 청문회날 하트 문자 논란에…靑 \"청와대 관계자 아냐\" 공식 부인",
      "press": "mt.co.kr",
      "publishedAt": "2026-12-13T10:29:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005454634?sid=100"
@@ -33,44 +104,6 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-13T10:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001541818?sid=100"
-    },
-    {
-     "title": "한준호 \"청문회 문자 상대, 사적으로 후보자 돕는 인사\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-13T10:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446169?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "복면가왕",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T09:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "나빌레라는 이사배였다…판정단 예측 적중('복면가왕')[셀럽캡처]",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-13T10:44:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797158529532534010"
-    },
-    {
-     "title": "'복면가왕' 나빌레라 정체, 이사배",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-13T10:40:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306620"
-    },
-    {
-     "title": "김구라, 지난주 수모 씻나..복면 가수 등장에 \"손맛 왔다\" [복면가왕]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-13T09:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495102"
     }
    ]
   },
@@ -109,7 +142,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1360,
+  "flagged": 1362,
   "matched": 583,
   "avgLeadMin": 540,
   "recent": [
