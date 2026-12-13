@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T11:25:38.455Z",
+ "builtAt": "2026-12-13T11:35:41.996Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "내일 날씨 비 눈",
+   "keyword": "서승재-김원호 2연패",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-13T10:06:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-13T10:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[내일날씨] 강원 산지 40㎝ '폭설'… 전국 곳곳 비·눈",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-13T11:22:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457145"
+     "title": "배드민턴 남자 복식 세계 1위 서승재·김원호 왕중왕전 2연패, 타이틀 방...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-13T11:14:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/241/0003546643"
     },
     {
-     "title": "[날씨] 내일도 남부·동해안 비·눈…사흘간 강원 산지엔 40cm 폭설",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-13T11:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982497?sid=102"
+     "title": "이용대 넘어선 ‘복식 천재’ 서승재…김원호와 월드투어 파이널스 男복...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-13T11:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769378?sid=104"
     },
     {
-     "title": "[날씨] 아침 출근길 더 춥다…모레까지 강원 산지엔 폭설",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-13T11:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525359?sid=103"
+     "title": "'男복식 세계 1위' 서승재-김원호, 왕중왕전 2연패 달성…결승서 중국 ...",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-13T11:06:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945269"
     }
    ]
   },
@@ -47,18 +47,18 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 8,
+   "articles90": 11,
+   "recent20": 1,
+   "press": 9,
    "firstArticleAt": "2026-12-13T10:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "영남대 150명 거리로, 경북대·계명대도 합세… 대법원장 탄핵 들끓는 '...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-13T11:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618455?sid=102"
+     "title": "TK 대학가·법조계, 조희대 탄핵 반발 확산…헌정질서 수호 목소리",
+     "press": "ksmnews.co.kr",
+     "publishedAt": "2026-12-13T11:34:00.000Z",
+     "link": "https://www.ksmnews.co.kr/news/view.php?idx=633365"
     },
     {
      "title": "\"대법원장 의무 위반\"·\"범국민 서명운동\"‥여야 '조희대 탄핵심판' 여론...",
@@ -67,47 +67,111 @@
      "link": "https://n.news.naver.com/mnews/article/214/0001541821?sid=100"
     },
     {
-     "title": "“사법부 독립 훼손” TK 대학가도 거리로…15일 대법원장 탄핵 규탄 집...",
-     "press": "yeongnam.com",
-     "publishedAt": "2026-12-13T11:00:00.000Z",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261213024006475"
+     "title": "영남대 150명 거리로, 경북대·계명대도 합세… 대법원장 탄핵 들끓는 '...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-13T11:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618455?sid=102"
     }
    ]
   },
   {
-   "keyword": "진안 트리플 더블",
+   "keyword": "ai 에이전트",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 7,
-   "recent20": 2,
+   "articles90": 6,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-13T09:56:00.000Z",
+   "firstArticleAt": "2026-12-13T10:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘진안 트리플 더블’ 꼴찌 하나은행, 선두 KB 격파",
+     "title": "SKT, AI 추천 기술 세계 무대서 잇단 성과…NeurIPS·CIKM 논문 채택",
      "press": "dailian.co.kr",
-     "publishedAt": "2026-12-13T11:07:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/119/0003165891"
+     "publishedAt": "2026-12-13T11:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165892?sid=105"
     },
     {
-     "title": "'진안 트리플더블·이이지마 24점 맹폭' 최하위 하나은행, 공동 선두 KB ...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-13T11:06:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436646"
+     "title": "[분석] 지분 투자 검토…삼성전자·리벨리온, AI 추론 반도체 행보 주목",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-13T11:14:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306550"
     },
     {
-     "title": "최하위 하나은행, KB 7연승 저지-진안 트리플더블 맹활약",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-13T10:28:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96879"
+     "title": "AI 민원 시대… 공직사회 부담 가중",
+     "press": "ccdailynews.com",
+     "publishedAt": "2026-12-13T10:46:00.000Z",
+     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2456282"
     }
    ]
   },
   {
-   "keyword": "류화영 남편 요식업 공개",
+   "keyword": "서울대 시국선언",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-13T10:26:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[단독] ‘대학 시국선언 지도’ 만든 사람은 이준원 서울대 연구교수",
+     "press": "segye.com",
+     "publishedAt": "2026-12-13T11:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182723?sid=102"
+    },
+    {
+     "title": "로스쿨생 공동성명·서울대 시국선언…'조희대 탄핵' 반발(종합)",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-13T11:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219690?sid=102"
+    },
+    {
+     "title": "서울대도 '탄핵 비판' 시국선언…대학 100여 곳 동참",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T11:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410195?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이사배 나빌레라 정체",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-13T10:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "스키즈 현진·필릭스, 에이티즈 우영 메이크업한 이사배…'복면가왕' 1라...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-13T10:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498130"
+    },
+    {
+     "title": "이사배, '나빌레라'였다…결국 1R 탈락 \"음악은 제 인생\" ('복면가왕') [...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-13T10:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411635"
+    },
+    {
+     "title": "복면가왕 나빌레라 정체는 이사배",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-13T10:48:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612130069"
+    }
+   ]
+  },
+  {
+   "keyword": "류화영 남편 직업 공개",
    "sources": [
     "daum"
    ],
@@ -139,41 +203,10 @@
    ]
   },
   {
-   "keyword": "한국가스공사 이주영 23점",
+   "keyword": "한준호 문자 상대는 청와대 관계자 아니다",
    "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T10:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "프로농구 한국가스공사 라건아, 서장훈 넘어 새 역사",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-13T11:19:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/469/0000971150"
-    },
-    {
-     "title": "4연승을 이끈 신구 조화, 이주영 “건아 형이랑 밥 못 먹지만...”",
-     "press": null,
-     "publishedAt": "2026-12-13T10:56:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/065/0000306143"
-    },
-    {
-     "title": "라건아 KBL 역대 최다 필드골 성공 1위 등극…한국가스공사, KCC 꺾고 4연...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-13T10:48:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110349623764"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 문자 상대청와대 아니다",
-   "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 4,
    "recent20": 0,
@@ -203,44 +236,56 @@
    ]
   },
   {
-   "keyword": "하나은행 KB 7연승 저지",
+   "keyword": "사랑이 온다",
    "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-13T09:58:00.000Z",
+   "firstArticleAt": "2026-12-13T10:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'진안 트리플더블·이이지마 24점 맹폭' 최하위 하나은행, 공동 선두 KB ...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-13T11:06:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436646"
+     "title": "'사랑이 온다' 안희연, 子와 눈물의 재회도 잠시..윤하빈 \"엄마 사진 다...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-13T11:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003495111"
     },
     {
-     "title": "최하위 하나은행, KB 7연승 저지-진안 트리플더블 맹활약",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-13T10:28:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96879"
+     "title": "안희연, 子 윤하빈과 눈물의 재회 끝 다시 이별('사랑이 온다')[셀럽캡처...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-13T11:18:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797160593532535006"
     },
     {
-     "title": "'진안 트리플 더블' 최하위 하나은행, 선두 KB 7연승 저지",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-13T09:58:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110349546736"
+     "title": "'사랑이 온다' 한결, 친부모 떠나 엄마 한규림 품으로 복귀",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-13T10:30:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780559"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1367,
-  "matched": 590,
+  "flagged": 1373,
+  "matched": 592,
   "avgLeadMin": 539,
   "recent": [
+   {
+    "keyword": "1254회 로또 당첨 번호",
+    "hitKeyword": "로또 1등 5장 당첨",
+    "hitAt": "2026-12-13T20:30:00+09:00",
+    "leadMin": 407
+   },
+   {
+    "keyword": "아파트",
+    "hitKeyword": "김동현 아파트 매물",
+    "hitAt": "2026-12-13T20:30:00+09:00",
+    "leadMin": 145
+   },
    {
     "keyword": "정관장 3연승 선두",
     "hitKeyword": "정관장 5연패 탈출",
@@ -288,18 +333,6 @@
     "hitKeyword": "양준혁 딸 손녀 오해",
     "hitAt": "2026-12-13T19:00:00+09:00",
     "leadMin": 35
-   },
-   {
-    "keyword": "서승재-김원호 2연패",
-    "hitKeyword": "서승재 김원호 2연패",
-    "hitAt": "2026-12-13T18:30:00+09:00",
-    "leadMin": 35
-   },
-   {
-    "keyword": "서승재 김원호 2연패",
-    "hitKeyword": "서승재 김원호 2연패",
-    "hitAt": "2026-12-13T18:30:00+09:00",
-    "leadMin": 25
    }
   ]
  }
