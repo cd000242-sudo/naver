@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T15:27:05.468Z",
+ "builtAt": "2026-12-13T15:37:08.724Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "일본",
@@ -16,7 +16,7 @@
     "google"
    ],
    "articles90": 9,
-   "recent20": 4,
+   "recent20": 1,
    "press": 8,
    "firstArticleAt": "2026-12-13T14:12:00.000Z",
    "exclusive": false,
@@ -43,14 +43,80 @@
    ]
   },
   {
-   "keyword": "고아성 저격",
+   "keyword": "G20 정상회의 이재명",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-13T14:06:00.000Z",
+   "firstArticleAt": "2026-12-13T14:22:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사설] G20 한·미 정상회담, 안보·통상 현안 돌파구 찾길",
+     "press": "segye.com",
+     "publishedAt": "2026-12-13T15:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182750?sid=110"
+    },
+    {
+     "title": "이재명 대통령, G20 참석·페루 방문…트럼프와 회담 성사 주목",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-13T15:12:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780674"
+    },
+    {
+     "title": "이재명 대통령, G20 참석차 출국",
+     "press": "ksilbo.co.kr",
+     "publishedAt": "2026-12-13T15:04:00.000Z",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075072"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 반대 확산",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T15:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사설] 계엄 규탄에서 이젠 탄핵 성토로…역풍 거센 대법원장 탄핵",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-13T15:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572216?sid=110"
+    },
+    {
+     "title": "[사진] 대학 절반이 조희대 탄핵규탄 시국선언",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-13T15:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572215?sid=102"
+    },
+    {
+     "title": "조희대 탄핵 후폭풍…대학가 시국선언 확산",
+     "press": "ksilbo.co.kr",
+     "publishedAt": "2026-12-13T15:04:00.000Z",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075075"
+    }
+   ]
+  },
+  {
+   "keyword": "고아성 저격",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T14:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,40 +141,9 @@
    ]
   },
   {
-   "keyword": "G20 정상회의 이재명",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T14:22:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재명 대통령, G20 참석·페루 방문…트럼프와 회담 성사 주목",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-13T15:12:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780674"
-    },
-    {
-     "title": "이재명 대통령, G20 참석차 출국",
-     "press": "ksilbo.co.kr",
-     "publishedAt": "2026-12-13T15:04:00.000Z",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075072"
-    },
-    {
-     "title": "이 대통령, G20 참석차 미국 출국...페루도 공식 방문",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-13T14:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446209?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "잔 차파크 첫 우승",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 9,
