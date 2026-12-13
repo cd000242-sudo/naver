@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T20:38:56.939Z",
+ "builtAt": "2026-12-13T20:49:00.316Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "트럼프 이재명 만남",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-13T19:10:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-13T20:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 “韓 이재명 대통령 만날 것…우리는 좋은 관계”[1일1트]",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-13T20:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736376?sid=104"
+    },
+    {
+     "title": "트럼프 “李대통령 좋아한다, 만날 것”…핵잠·전작권 논의할 듯",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-13T20:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572256?sid=100"
+    },
     {
      "title": "트럼프 \"이재명 대통령 만날 것…우리는 좋은 관계\"",
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-13T20:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001410236?sid=104"
-    },
-    {
-     "title": "트럼프 \"이재명 대통령 만날 것…우리는 좋은 관계\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T20:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016496509?sid=104"
-    },
-    {
-     "title": "\"이재명 대통령 만날 것\"…트럼프, G20 계기 한미 정상회담 성사 주목",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-13T20:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855651?sid=104"
     }
    ]
   },
