@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T00:21:18.841Z",
+ "builtAt": "2026-12-13T00:31:21.937Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "날씨",
@@ -16,30 +16,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-12T23:00:00.000Z",
+   "articles90": 15,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-12T23:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전국 맑은 날씨에 고속도로 교통량 증가…서울→부산 4시간 50분",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T00:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341801?sid=102"
+     "title": "[내일(14일) 날씨] 전국 곳곳 비·눈 이어져…강원 산지 최대 40㎝ 이상...",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2026-12-13T00:30:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97450"
     },
     {
-     "title": "전국 곳곳 비·눈…강원 산지 최대 40㎝ 이상 폭설[내일날씨]",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T00:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341791?sid=103"
+     "title": "[날씨] 휴일 남부·제주 겨울비…밤부터 강원 산지 많은 눈",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T00:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935708?sid=103"
     },
     {
-     "title": "[내일날씨] 강원 산지 '눈폭탄' 주의…남부지방엔 비",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T00:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016495774?sid=102"
+     "title": "[오늘 날씨] 전국 흐리고 곳곳 비·눈…강원 산지 최대 30㎝ 이상 폭설",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-13T00:24:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96865"
     }
    ]
   },
@@ -81,7 +81,7 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 10,
    "recent20": 2,
    "press": 7,
    "firstArticleAt": "2026-12-12T23:10:00.000Z",
@@ -89,7 +89,13 @@
    "capped": false,
    "samples": [
     {
-     "title": "'신의 구슬' 추격 피해 입수 엔딩",
+     "title": "'신의 구슬' 안보현, 몽골군 피해 절벽 아래로…최고 시청률 5.0%",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-13T00:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000525308"
+    },
+    {
+     "title": "신의 구슬 시청률·OTT·몇부작?",
      "press": "bntnews.co.kr",
      "publishedAt": "2026-12-13T00:14:00.000Z",
      "link": "https://www.bntnews.co.kr/article/view/bnt202612130021"
@@ -99,12 +105,6 @@
      "press": "newsen.com",
      "publishedAt": "2026-12-13T00:03:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001196824"
-    },
-    {
-     "title": "‘OST 여왕’ 린, ‘신의 구슬’ OST ‘하루였고 전부였다’ 발매",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-12T23:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/021/0002839588"
     }
    ]
   },
@@ -134,19 +134,83 @@
      "link": "https://n.news.naver.com/mnews/article/020/0003769311?sid=100"
     },
     {
-     "title": "김정은, 식료설비종합공장 방문…생산 실태 점검",
+     "title": "김정은, 식료설비종합공장 종합지령실 시찰",
      "press": "news1.kr",
      "publishedAt": "2026-12-12T23:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341729?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/421/0009341742?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "놀면 뭐하니",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-12T23:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김희선, ‘놀면 뭐하니?’ 올해 최고 시청률 견인…‘95 MBC 서울가요제...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-13T00:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001287304"
+    },
+    {
+     "title": "'놀면 뭐하니?' 가요제 소환에 또 터진 시청률…올해 최고 7.0% [종합]",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-13T00:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021671"
+    },
+    {
+     "title": "‘놀면 뭐하니’ 시청률 ‘서울가요제’ 개막에 자체 최고 경신",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-12T23:52:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306594"
+    }
+   ]
+  },
+  {
+   "keyword": "유니세프 80주년 기념행사",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-12T23:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "투바투, 유엔 연단 섰다…유니세프 80주년 연설",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-13T00:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004132865"
+    },
+    {
+     "title": "TXT, 유니세프 창립 80주년 기념행사서 함께의 가치 전해 “오늘도 내일...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T23:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379857?sid=100"
+    },
+    {
+     "title": "TXT, 유니세프 창립 80주년 기념행사서 '함께의 가치' 전해",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-12T23:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014379850"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1315,
-  "matched": 580,
-  "avgLeadMin": 527,
+  "flagged": 1314,
+  "matched": 579,
+  "avgLeadMin": 528,
   "recent": [
    {
     "keyword": "이재성이 결승골 라이프치히",
