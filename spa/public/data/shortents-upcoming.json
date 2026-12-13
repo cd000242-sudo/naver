@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T11:15:33.607Z",
+ "builtAt": "2026-12-13T11:25:38.455Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,49 +11,23 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 반대 운동",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-13T09:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘조희대 대법원장 탄핵 반대’ 서명운동, 하루 만에 10만명 돌파",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-13T11:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136451?sid=100"
-    },
-    {
-     "title": "\"대법원장 의무 위반\"·\"범국민 서명운동\"‥여야 '조희대 탄핵심판' 여론...",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-13T11:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541821?sid=100"
-    },
-    {
-     "title": "휴일에도 '조희대 탄핵' 공방…여론전 본격화",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-13T11:00:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546965"
-    }
-   ]
-  },
-  {
    "keyword": "내일 날씨 비 눈",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 10,
    "recent20": 3,
-   "press": 8,
+   "press": 9,
    "firstArticleAt": "2026-12-13T10:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[내일날씨] 강원 산지 40㎝ '폭설'… 전국 곳곳 비·눈",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-13T11:22:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457145"
+    },
     {
      "title": "[날씨] 내일도 남부·동해안 비·눈…사흘간 강원 산지엔 40cm 폭설",
      "press": "mbn.co.kr",
@@ -65,12 +39,38 @@
      "press": "news.jtbc.co.kr",
      "publishedAt": "2026-12-13T11:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/437/0000525359?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 반대 확산",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-13T10:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "영남대 150명 거리로, 경북대·계명대도 합세… 대법원장 탄핵 들끓는 '...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-13T11:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618455?sid=102"
     },
     {
-     "title": "[날씨] 내일 전국 곳곳 비·눈…강원 산지 최대 40㎝ 폭설",
-     "press": "yna.co.kr",
+     "title": "\"대법원장 의무 위반\"·\"범국민 서명운동\"‥여야 '조희대 탄핵심판' 여론...",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-13T11:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541821?sid=100"
+    },
+    {
+     "title": "“사법부 독립 훼손” TK 대학가도 거리로…15일 대법원장 탄핵 규탄 집...",
+     "press": "yeongnam.com",
      "publishedAt": "2026-12-13T11:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016496455?sid=102"
+     "link": "https://www.yeongnam.com/web/view.php?key=20261213024006475"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 10,
+   "articles90": 7,
    "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-13T09:51:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-13T09:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,17 +107,55 @@
    ]
   },
   {
+   "keyword": "류화영 남편 요식업 공개",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T10:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "티아라 출신 류화영, 결혼 3개월 만에 남편 직업 공개…“요식업 하는 ...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-13T11:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001287410"
+    },
+    {
+     "title": "류화영 남편 직업 공개… 결혼 3개월 만에 전해졌다",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-13T11:22:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182869"
+    },
+    {
+     "title": "류화영, '3살 연상' 남편 직업 공개…요식업 사업가였다",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-13T10:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005454636"
+    }
+   ]
+  },
+  {
    "keyword": "한국가스공사 이주영 23점",
    "sources": [
     "daum"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T09:50:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-13T10:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "프로농구 한국가스공사 라건아, 서장훈 넘어 새 역사",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-13T11:19:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/469/0000971150"
+    },
     {
      "title": "4연승을 이끈 신구 조화, 이주영 “건아 형이랑 밥 못 먹지만...”",
      "press": null,
@@ -129,12 +167,6 @@
      "press": "stoo.com",
      "publishedAt": "2026-12-13T10:48:00.000Z",
      "link": "http://www.stoo.com/article.php?aid=110349623764"
-    },
-    {
-     "title": "[화보] 한국가스공사, 부산에서 폭발적인 에너지 과시하며 KCC에 100-79로...",
-     "press": null,
-     "publishedAt": "2026-12-13T10:39:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/065/0000306140"
     }
    ]
   },
@@ -144,7 +176,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-13T10:28:00.000Z",
    "exclusive": true,
@@ -175,10 +207,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T09:52:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-13T09:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -205,7 +237,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1365,
+  "flagged": 1367,
   "matched": 590,
   "avgLeadMin": 539,
   "recent": [
