@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T03:52:43.595Z",
+ "builtAt": "2026-12-13T04:02:48.006Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "오세훈, 대법원장 탄핵 규탄 시위",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 52,
-   "recent20": 4,
-   "press": 22,
-   "firstArticleAt": "2026-12-13T02:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"탄핵 반대\"·\"반성없는 조희대\"…격화된 여야 여론전",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-13T03:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410139?sid=100"
-    },
-    {
-     "title": "오세훈, 조희대 탄핵 찬성 의원 169명에 \"내란에 부역\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T03:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014380208?sid=102"
-    },
-    {
-     "title": "광화문광장에 나선 오세훈 시장…대법원장 탄핵 규탄 1인 시위",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-13T03:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005365055?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프 푸틴 G20 화상 참석",
+   "keyword": "대법원장 탄핵 반대",
    "sources": [
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 2,
-   "press": 22,
-   "firstArticleAt": "2026-12-13T02:23:00.000Z",
+   "articles90": 62,
+   "recent20": 15,
+   "press": 43,
+   "firstArticleAt": "2026-12-13T02:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"푸틴, G20 정상회의에 화상으로 참석\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-13T03:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446069?sid=104"
+     "title": "범여 5당 \"조희대 탄핵, 사법부 전체 겨냥 아냐…헌법상 책무 이행\"",
+     "press": "hg-times.com",
+     "publishedAt": "2026-12-13T03:58:00.000Z",
+     "link": "https://www.hg-times.com/news/articleView.html?idxno=307860"
     },
     {
-     "title": "트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T03:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016496027?sid=104"
+     "title": "여론 역풍에 맞서 기자간담회 연 범여권 5당 “탄핵, 조희대 책임”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-13T03:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572089?sid=100"
     },
     {
-     "title": "[속보] 트럼프 \"푸틴, G20 정상회의 화상으로 참여\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-13T03:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561140?sid=104"
+     "title": "‘2026헌나1’…국민의힘, ‘조희대 탄핵 반대’ 서명운동 돌입",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-13T03:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736287?sid=100"
     }
    ]
   },
   {
-   "keyword": "이재명 허위사실 선동",
+   "keyword": "오세훈 1인 시위",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 21,
-   "firstArticleAt": "2026-12-13T02:31:00.000Z",
+   "articles90": 53,
+   "recent20": 5,
+   "press": 24,
+   "firstArticleAt": "2026-12-13T02:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 \"허위선동 엄벌\"…26분 뒤 한준호 \"유흥업소 영상·스폰서 책임...",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-13T03:52:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328113/?sc=Naver"
+     "title": "오세훈 “대법원장 탄핵은 독재”",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T03:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424516?sid=102"
     },
     {
-     "title": "李대통령 “허위 선동은 사회악”글 올린지 26분 뒤 한준호 “책임 묻겠...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-13T03:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001237431?sid=100"
+     "title": "광화문서 피켓 든 오세훈 \"대법원장 탄핵 신속 기각해야\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-13T03:54:00.000Z",
+     "link": "https://www.ajunews.com/view/20261213122541153"
     },
     {
-     "title": "李 \"허위 선동 엄벌\"·한준호 \"책임 묻겠다\"…野 \"코미디하냐\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-13T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005365054?sid=100"
+     "title": "오세훈, 광화문서 조희대 탄핵 반대 1인 시위…\"삼권분립 무너뜨리는 독...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-13T03:54:00.000Z",
+     "link": "https://www.ajunews.com/view/20261213123041154"
     }
    ]
   },
@@ -112,30 +80,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-12-13T02:23:00.000Z",
+   "articles90": 22,
+   "recent20": 7,
+   "press": 21,
+   "firstArticleAt": "2026-12-13T02:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 \"허위선동 엄벌\"…26분 뒤 한준호 \"유흥업소 영상·스폰서 책임...",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-13T03:52:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328113/?sc=Naver"
+     "title": "한준호 \"스폰서·유흥업소 의혹 등 사실무근…책임 묻겠다\" 경고",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-13T04:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276020?sid=100"
     },
     {
-     "title": "李대통령 “허위 선동은 사회악”글 올린지 26분 뒤 한준호 “책임 묻겠...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-13T03:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001237431?sid=100"
+     "title": "李·한준호 \"허위사실 책임\" 동시 경고…野 \"방귀 뀐 놈이 성낸다\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T04:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342077?sid=100"
     },
     {
-     "title": "李 \"허위 선동 엄벌\"·한준호 \"책임 묻겠다\"…野 \"코미디하냐\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-13T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005365054?sid=100"
+     "title": "李대통령 \"허위 선동은 사회악\"→한준호 \"피부과·유흥업소 주장 책임 ...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-13T04:00:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789403"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 허위사실 선동",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 21,
+   "recent20": 4,
+   "press": 21,
+   "firstArticleAt": "2026-12-13T02:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령 \"허위 선동은 사회악\"→한준호 \"피부과·유흥업소 주장 책임 ...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-13T04:00:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789403"
+    },
+    {
+     "title": "이 대통령 \"허위사실 선동행위 사회악\"…26분 뒤 한준호 \"책임 물을 것\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-13T03:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014380215?sid=100"
+    },
+    {
+     "title": "[속보] 이 대통령 \"허위사실 엄벌\" 직후 한준호 \"허위사실 책임 물을 것...",
+     "press": "cjb.co.kr",
+     "publishedAt": "2026-12-13T03:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/655/0000033923?sid=100"
     }
    ]
   },
@@ -144,13 +144,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 21,
+   "articles90": 16,
    "recent20": 1,
-   "press": 19,
-   "firstArticleAt": "2026-12-13T02:24:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-13T02:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전남광주, 반도체·데이터센터·냉각장비 연계 AI생태계 육성",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T03:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016496054?sid=105"
+    },
     {
      "title": "삼성전자, 토종 AI반도체 '리벨리온'에 3천억 베팅…몸값 5조원 책정",
      "press": "news.einfomax.co.kr",
@@ -162,19 +168,45 @@
      "press": "jeonmin.co.kr",
      "publishedAt": "2026-12-13T03:26:00.000Z",
      "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452190"
-    },
-    {
-     "title": "英 \"소수 빅테크 AI쏠림, 시스템 리스크 초래\" 경고",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-13T03:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002449349?sid=105"
     }
    ]
   },
   {
-   "keyword": "이상호 9개월 월드컵",
+   "keyword": "굿파트너 2",
    "sources": [
-    "signal.bz"
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-13T02:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘굿파트너2’ 장나라, 한준우 마음 움직였다..최고 18.4% 또 자체 최고",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-13T03:50:00.000Z",
+     "link": "http://www.breaknews.com/1259459"
+    },
+    {
+     "title": "'굿파트너2' 장나라, 부모의 자격을 묻다...지승현에 '아빠 실격' 선고",
+     "press": "nc.press",
+     "publishedAt": "2026-12-13T03:39:00.000Z",
+     "link": "https://www.nc.press/news/articleView.html?idxno=633230"
+    },
+    {
+     "title": "장나라·김혜윤 시너지 터졌다…'굿파트너2' 자체 최고 시청률 16%",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-13T03:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014380187"
+    }
+   ]
+  },
+  {
+   "keyword": "이상호, 9개월 만에 월드컵 우승",
+   "sources": [
+    "nate"
    ],
    "articles90": 5,
    "recent20": 0,
@@ -204,9 +236,41 @@
    ]
   },
   {
+   "keyword": "시진핑 미국행",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T02:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "시진핑, G20 참석차 미국행…무역휴전·북한 문제 주목",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T03:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935786?sid=104"
+    },
+    {
+     "title": "시진핑, G20 정상회의 참석차 미국행…트럼프와 올해 4번째 회동",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-13T03:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312212?sid=104"
+    },
+    {
+     "title": "시진핑, G20 참석차 미국행‥트럼프와 올해 네 번째 회동",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-13T03:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541787?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "남자들아 원더우먼 개사에",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 0,
@@ -222,7 +286,7 @@
      "link": "https://m.entertain.naver.com/article/076/0004474742"
     },
     {
-     "title": "“남자들아 기죽지 마라?” “이 노래가 왜 인기인데” 다비치, 논란 터...",
+     "title": "“남자들아 기죽지 마라?” 다비치, 논란 터졌다…男 시점 원더우먼 개...",
      "press": "heraldmuse.com",
      "publishedAt": "2026-12-13T03:10:00.000Z",
      "link": "https://m.entertain.naver.com/article/112/0003815710"
@@ -238,6 +302,7 @@
   {
    "keyword": "법관",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 4,
@@ -268,41 +333,41 @@
    ]
   },
   {
-   "keyword": "발언하는 양부남",
+   "keyword": "햄지 결혼 김태균 사회 천록담 축가",
    "sources": [
     "nate"
    ],
-   "articles90": 10,
+   "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-13T02:26:00.000Z",
+   "firstArticleAt": "2026-12-13T02:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "기자간담회 발언하는 양부남",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T03:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342028?sid=100"
+     "title": "1420만 유튜버 햄지, 임신 발표 3개월 만 결혼…김태균 사회·천록담 축...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-13T03:12:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110347126823"
     },
     {
-     "title": "양부남 민주당 조희대 대법원장 탄핵소추 추진단장 발언",
+     "title": "'1420만 유튜버' 햄지, 임신 발표 3개월 만에 12년 교제한 연인과 결혼",
      "press": "news1.kr",
-     "publishedAt": "2026-12-13T03:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342026?sid=100"
+     "publishedAt": "2026-12-13T02:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009341999"
     },
     {
-     "title": "조희대 대법원장 탄핵소추 5당 공동 기자간담회 발언하는 양부남 민주당...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T03:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342024?sid=100"
+     "title": "'1420만 유튜버' 햄지, 사회 김태균→축가 천록담·김동하와 해맑은 브이...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-13T02:42:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797128377532528005"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1317,
+  "flagged": 1322,
   "matched": 565,
   "avgLeadMin": 540,
   "recent": [
