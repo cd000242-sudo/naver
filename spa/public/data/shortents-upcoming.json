@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T01:41:48.734Z",
+ "builtAt": "2026-12-13T01:51:52.862Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,62 +15,63 @@
    "sources": [
     "nate"
    ],
-   "articles90": 41,
-   "recent20": 4,
-   "press": 41,
-   "firstArticleAt": "2026-12-13T00:18:00.000Z",
+   "articles90": 43,
+   "recent20": 7,
+   "press": 43,
+   "firstArticleAt": "2026-12-13T00:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李 대통령 “불법 부동산 투기 엄단…전담기구 설치·이익 환수 추진”",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-13T01:40:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261213022582471"
+     "title": "이 대통령 \"모든 불법 부동산 투기 엄벌…전담기구 설치\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T01:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410121?sid=100"
     },
     {
-     "title": "李대통령, 부동산 투기 전담기구 만든다…\"예외 없이 엄벌\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-13T01:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657048?sid=100"
+     "title": "[속보] 이 대통령 “모든 불법 투기 세무조사…이익 환수하고 형사처벌...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-13T01:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064162?sid=100"
     },
     {
-     "title": "이 대통령 \"나라 망치는 부동산 투기 엄벌… 전담기구 설치\"",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-13T01:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370566?sid=100"
+     "title": "이 대통령 \"모든 불법투기 형사처벌 등 엄벌‥전담기구 설치\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-13T01:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541776?sid=100"
     }
    ]
   },
   {
-   "keyword": "대학가 시국선언",
+   "keyword": "김정은 식료설비종합공장 현지지도",
    "sources": [
-    "daum"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 30,
-   "recent20": 9,
-   "press": 14,
-   "firstArticleAt": "2026-12-13T00:13:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-13T00:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[대학가 시국선언] 고려대 동아리연합회 운영위 “견제와 지배는 다르다...",
-     "press": "kor.theasian.asia",
-     "publishedAt": "2026-12-13T01:40:00.000Z",
-     "link": "http://kor.theasian.asia/archives/425157"
+     "title": "김정은, 비핵화 선 긋고 연이틀 경제 행보…연말 성과 부각",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-13T01:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454522?sid=100"
     },
     {
-     "title": "민주당 대전시당 청년위원장, 조희대 탄핵 비판 대학가 시국선언에 “학...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-13T01:40:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L261213103228c3e3"
+     "title": "김정은, 방중 뒤 경제시찰 행보 본격화 “설비생산 국산화 비중 늘려야...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-13T01:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836598?sid=100"
     },
     {
-     "title": "조희대 탄핵에 ‘대학시국선언 지도’ 등장…145건 등록",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-13T01:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424472?sid=102"
+     "title": "김정은, 식료설비종합공장 현지지도…방중 후 연이틀 경제 행보",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-13T01:26:00.000Z",
+     "link": "https://www.ajunews.com/view/20261213100242062"
     }
    ]
   },
@@ -79,13 +80,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-13T00:13:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-13T00:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "태릉CC 개발 속도 내나…유네스코 \"영향평가 긍정적\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T01:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935763?sid=101"
+    },
     {
      "title": "유네스코, 태릉CC 세계유산영향평가에 긍정 의견",
      "press": "fnnews.com",
@@ -97,45 +104,6 @@
      "press": "hani.co.kr",
      "publishedAt": "2026-12-13T01:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002836596?sid=103"
-    },
-    {
-     "title": "국가유산청 “유네스코, 태릉CC 개발 유산영향평가에 긍정검토 의견”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-13T00:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572069?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 식료설비종합공장 현지지도",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-13T00:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "방중 뒤 경제시찰 행보 나선 김정은 “설비생산 국산화 비중 늘려야”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-13T01:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836598?sid=100"
-    },
-    {
-     "title": "김정은, 식료설비종합공장 현지지도…방중 후 연이틀 경제 행보",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-13T01:26:00.000Z",
-     "link": "https://www.ajunews.com/view/20261213100242062"
-    },
-    {
-     "title": "김정은, 연이틀 경제 행보…식료설비공장 현지 지도",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T01:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935740?sid=100"
     }
    ]
   },
@@ -144,45 +112,51 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-13T00:41:00.000Z",
+   "articles90": 8,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-13T01:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대구경찰, 학교 안전 활동 강화…특별 치안 추진",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-13T01:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839617?sid=102"
+     "title": "작은 학교 통폐합의 역설…대학 진학률 오르고 청년인구 줄고",
+     "press": "domin.co.kr",
+     "publishedAt": "2026-12-13T01:50:00.000Z",
+     "link": "https://www.domin.co.kr/news/articleView.html?idxno=1578661"
     },
     {
-     "title": "교원 살해 협박…무술유단자 경호원 학교에 배치",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T01:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935742?sid=102"
+     "title": "의령군 꿈드림 청소년 2명, 우수 학교 밖 청소년 표창 수상",
+     "press": "newsgn.com",
+     "publishedAt": "2026-12-13T01:48:00.000Z",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=591516"
     },
     {
-     "title": "인제문화원 제29기 문화학교 수료식 및 발표회 성황",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-13T01:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001237309?sid=102"
+     "title": "의령군 농촌활성화학교, 주민 주도 지역발전 방안 모색",
+     "press": "newsgn.com",
+     "publishedAt": "2026-12-13T01:48:00.000Z",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=591517"
     }
    ]
   },
   {
-   "keyword": "김수민 아나운서",
+   "keyword": "김수민 고아성 결혼 발언",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-13T01:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김수민 전 아나, 고아성 결혼 발언에 발끈…\"이른 결혼 자격 미달?\"[셀럽...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-13T01:50:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797125042532526005"
+    },
     {
      "title": "\"결혼 목표인 사람과 친구 어려워\", 고아성 발언에 김수민 전 아나운서...",
      "press": "mydaily.co.kr",
@@ -194,12 +168,38 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-12-13T01:13:00.000Z",
      "link": "https://m.entertain.naver.com/article/410/0001150022"
+    }
+   ]
+  },
+  {
+   "keyword": "풀무원 고객 개인정보 유출",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 8,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T00:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "공동현관 비번 등 풀무원 고객 57만명 개인정보 유출",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T01:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341880?sid=102"
     },
     {
-     "title": "김수민 전 아나, 고아성 결혼 발언 반박 \"이른 결혼이 자격 미달?\"",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-13T01:04:00.000Z",
-     "link": "http://www.joynews24.com/view/2036744"
+     "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호 포함",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T01:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341879?sid=102"
+    },
+    {
+     "title": "'공동현관 비밀번호까지' 풀무원 고객 개인정보 유출",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T01:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341881?sid=102"
     }
    ]
   },
@@ -236,34 +236,34 @@
    ]
   },
   {
-   "keyword": "풀무원 고객 개인정보 유출",
+   "keyword": "불",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 8,
-   "recent20": 0,
+   "articles90": 3,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-13T00:56:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-13T00:46:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "풀무원 57만명 개인정보 유출...공동현관 비밀번호까지 노출 우려",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-13T01:18:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322057"
+     "title": "완도소방서, 건조한 날씨에 산불 위험 증가…무단 소각 금지 당부",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-13T01:48:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030284"
     },
     {
-     "title": "풀무원 고객 57만 개인정보 유출, 공동현관 비밀번호 포함",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T01:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379955?sid=101"
+     "title": "[단독]이재용 15조 날릴 때 조정호 ‘2조’ 불렸다…‘메리츠 모델’ 자...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-13T01:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064161?sid=101"
     },
     {
-     "title": "풀무원 고객 57만명 개인정보 유출, 긴급 보안조치",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T01:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379950?sid=101"
+     "title": "대구 중구 한 자재상가서 불...34분 만에 진화 · 1명 중상",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-13T00:46:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733467"
     }
    ]
   },
@@ -302,8 +302,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1316,
-  "matched": 571,
+  "flagged": 1312,
+  "matched": 567,
   "avgLeadMin": 543,
   "recent": [
    {
