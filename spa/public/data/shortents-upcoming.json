@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T20:08:46.272Z",
+ "builtAt": "2026-12-13T20:18:49.485Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
+   "articles90": 5,
+   "recent20": 2,
    "press": 3,
    "firstArticleAt": "2026-12-13T19:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[사설] G20 가는 李, ‘핵잠·우라늄 농축’ 안보 협력 성과 내길",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-13T20:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708548?sid=110"
+    },
     {
      "title": "G20 가는 李… 핵잠·전작권 성과 내나",
      "press": "seoul.co.kr",
@@ -33,12 +39,6 @@
      "press": "donga.com",
      "publishedAt": "2026-12-13T19:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003769496?sid=104"
-    },
-    {
-     "title": "李, 이틀간 G20 회의 참석… 트럼프와 정상회담 여부 주목",
-     "press": "donga.com",
-     "publishedAt": "2026-12-13T19:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769499?sid=100"
     }
    ]
   },
