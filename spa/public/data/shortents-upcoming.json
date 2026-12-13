@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T02:22:04.026Z",
+ "builtAt": "2026-12-13T02:32:08.024Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
+  {
+   "keyword": "한준호 스폰서 의혹",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 43,
+   "recent20": 9,
+   "press": 36,
+   "firstArticleAt": "2026-12-13T01:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 \"스폰서·유흥업소 의혹 등 사실무근…책임 물을 것\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-13T02:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982433?sid=100"
+    },
+    {
+     "title": "[속보] 한준호 \"피부과·스폰서·유흥업소 등 주장, 반드시 책임 묻겠다...",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-13T02:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002470211?sid=100"
+    },
+    {
+     "title": "한준호 \"스폰서 의혹 모두 사실무근…허위사실 유포에 책임 물을 것\"",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-13T02:30:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733480"
+    }
+   ]
+  },
   {
    "keyword": "이재명 허위사실 선동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 40,
-   "recent20": 5,
-   "press": 38,
-   "firstArticleAt": "2026-12-13T00:56:00.000Z",
+   "articles90": 37,
+   "recent20": 4,
+   "press": 36,
+   "firstArticleAt": "2026-12-13T01:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령 \"허위사실 기초한 선동행위, 엄벌할 중대 사회악\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T02:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935770?sid=100"
+    },
     {
      "title": "이 대통령 \"허위사실 기초한 선동, 중대 사회악\"",
      "press": "ohmynews.com",
@@ -33,76 +71,6 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-13T02:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001410131?sid=100"
-    },
-    {
-     "title": "이 대통령 \"허위사실에 기초한 선동은 중대 사회악…반드시 엄벌\"",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-13T02:18:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733479"
-    }
-   ]
-  },
-  {
-   "keyword": "부동산 투기 전담기구 설치",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 35,
-   "recent20": 4,
-   "press": 33,
-   "firstArticleAt": "2026-12-13T00:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재명 대통령, 불법 부동산 투기 엄벌 예고…전담기구 설치 추진",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-13T02:20:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156773"
-    },
-    {
-     "title": "이 대통령 \"불법 부동산 투기 엄벌…전담기구 설치\"",
-     "press": "mbnmoney.mbn.co.kr",
-     "publishedAt": "2026-12-13T02:18:00.000Z",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005982767"
-    },
-    {
-     "title": "李대통령 “나라 망치는 불법 투기, 투기이익 이상 환수”",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-13T02:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064168?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 의혹 사실무근",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 38,
-   "recent20": 9,
-   "press": 32,
-   "firstArticleAt": "2026-12-13T01:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "26분 간격 '허위사실' 경고…이 대통령 \"중대 사회악\"·한준호 \"사실무근...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-13T02:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410131?sid=100"
-    },
-    {
-     "title": "한준호 \"스폰서 의혹·유흥업소 주장 모두 사실무근\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-13T02:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144246?sid=100"
-    },
-    {
-     "title": "한준호 “피부과·스폰서 의혹 모두 사실무근”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-13T02:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708390?sid=100"
     }
    ]
   },
@@ -111,30 +79,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 38,
-   "recent20": 16,
-   "press": 28,
-   "firstArticleAt": "2026-12-13T00:57:00.000Z",
+   "articles90": 44,
+   "recent20": 19,
+   "press": 33,
+   "firstArticleAt": "2026-12-13T01:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "류진 한경협 회장, 美 BRT 서밋 참석…2028년 G20 의장국 지지 요청",
-     "press": "view.asiae.co.kr",
+     "title": "李대통령, 오늘 G20 정상회의 참석차 미국 출국...한미 정상회담 성사 주...",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-13T02:30:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74342"
+    },
+    {
+     "title": "충북도, 2028년 G20 관련 회의 유치 나선다",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-13T02:30:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199022"
+    },
+    {
+     "title": "[속보] 트럼프 “푸틴, G20 정상회의에 화상으로 참여”",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-13T02:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163788?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "부동산 투기 전담기구 설치",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 30,
+   "recent20": 4,
+   "press": 27,
+   "firstArticleAt": "2026-12-13T01:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령 “불법 부동산 투기 이익 이상 환수...전담기구 설치”",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-13T02:22:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74341"
+    },
+    {
+     "title": "이 대통령 “불법적 부동산 투기에 대한 처벌 전담 기구 설치”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-13T02:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708391?sid=100"
+    },
+    {
+     "title": "이재명 대통령, 불법 부동산 투기 엄벌 예고…전담기구 설치 추진",
+     "press": "ziksir.com",
      "publishedAt": "2026-12-13T02:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855577?sid=101"
-    },
-    {
-     "title": "中, G20 앞두고 美 자동차업체 소환..\"미중 관계 훼손 말라\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-13T02:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541779?sid=104"
-    },
-    {
-     "title": "[속보] 트럼프 대통령 \"푸틴, G20 정상회의에 화상 참석\" AFP",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T02:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014380027?sid=104"
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156773"
     }
    ]
   },
@@ -143,10 +143,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 21,
-   "recent20": 3,
-   "press": 21,
-   "firstArticleAt": "2026-12-13T00:55:00.000Z",
+   "articles90": 19,
+   "recent20": 0,
+   "press": 19,
+   "firstArticleAt": "2026-12-13T01:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -175,10 +175,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 6,
-   "press": 17,
-   "firstArticleAt": "2026-12-13T00:55:00.000Z",
+   "articles90": 14,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-13T01:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -203,47 +203,15 @@
    ]
   },
   {
-   "keyword": "태릉 공공주택지구 유네스코",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-13T00:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "태릉CC 지구 세계유산영향평가 1년 만에 끝난다… 주택 공급 계획 탄력",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-13T02:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971058?sid=103"
-    },
-    {
-     "title": "태릉CC 개발 속도 내나…유네스코 \"영향평가 긍정적\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T01:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935763?sid=101"
-    },
-    {
-     "title": "유네스코, 태릉CC 세계유산영향평가에 긍정 의견",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-13T01:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618202?sid=103"
-    }
-   ]
-  },
-  {
    "keyword": "김정은 식료설비종합공장 현지지도",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-13T00:53:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-13T01:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -268,14 +236,46 @@
    ]
   },
   {
+   "keyword": "태릉 공공주택지구 유네스코",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T01:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "태릉CC 지구 세계유산영향평가 1년 만에 끝난다… 주택 공급 계획 탄력",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-13T02:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971058?sid=103"
+    },
+    {
+     "title": "태릉CC 개발 속도 내나…유네스코 \"영향평가 긍정적\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T01:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935763?sid=101"
+    },
+    {
+     "title": "유네스코, 태릉CC 세계유산영향평가에 긍정 의견",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-13T01:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618202?sid=103"
+    }
+   ]
+  },
+  {
    "keyword": "풀무원 고객 개인정보 유출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 14,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T00:56:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-13T01:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -302,9 +302,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1317,
-  "matched": 569,
-  "avgLeadMin": 572,
+  "flagged": 1313,
+  "matched": 565,
+  "avgLeadMin": 568,
   "recent": [
    {
     "keyword": "오픈AI 한국 대표 정기현 선임",
