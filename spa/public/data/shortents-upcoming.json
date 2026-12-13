@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T03:32:33.731Z",
+ "builtAt": "2026-12-13T03:42:38.150Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "오세훈 대법원장 탄핵 비판",
+   "keyword": "조희대 대법원장 탄핵소추",
    "sources": [
     "daum"
    ],
-   "articles90": 37,
-   "recent20": 2,
-   "press": 32,
-   "firstArticleAt": "2026-12-13T02:15:00.000Z",
+   "articles90": 54,
+   "recent20": 7,
+   "press": 34,
+   "firstArticleAt": "2026-12-13T02:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오세훈 \"사법부 수장 탄핵 소추는 헌법 정신 유린…역사 앞에 책임져야...",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-13T03:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144250?sid=100"
+     "title": "윤상현, 조희대 탄핵 반대 범국민 천만인 서명운동 시작",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-13T03:40:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043960"
     },
     {
-     "title": "오세훈, 조희대 탄핵 규탄 1인 시위…\"판결 불만에 법관 겁박은 독재\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-13T03:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855595?sid=100"
+     "title": "[헌정사 초유 대법원장 탄핵]\"제발 좀 원칙과 상식에 따라 정치를 해라...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-13T03:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045512?sid=102"
     },
     {
-     "title": "오세훈, 광화문광장서 탄핵 반대 1인 시위…헌재에 기각 촉구",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-13T03:08:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780403"
+     "title": "오세훈, 대법원장 탄핵 규탄 1인 시위…“삼권분립은 국민 자유·권리 지...",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-13T03:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142614?sid=100"
     }
    ]
   },
@@ -48,13 +48,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 4,
-   "press": 27,
-   "firstArticleAt": "2026-12-13T02:03:00.000Z",
+   "articles90": 25,
+   "recent20": 3,
+   "press": 24,
+   "firstArticleAt": "2026-12-13T02:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 “허위 선동은 사회악”글 올린지 26분 뒤 한준호 “책임 묻겠...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-13T03:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001237431?sid=100"
+    },
     {
      "title": "李 \"허위 선동 엄벌\"·한준호 \"책임 묻겠다\"…野 \"코미디하냐\"",
      "press": "hankyung.com",
@@ -66,12 +72,6 @@
      "press": "pennmike.com",
      "publishedAt": "2026-12-13T03:24:00.000Z",
      "link": "https://www.pennmike.com/news/articleView.html?idxno=134234"
-    },
-    {
-     "title": "李 \"허위사실 엄벌\" 26분 뒤 한준호 \"책임 묻겠다\"…임명 강행하나",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-13T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063824?sid=100"
     }
    ]
   },
@@ -80,13 +80,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 5,
-   "press": 24,
-   "firstArticleAt": "2026-12-13T02:07:00.000Z",
+   "articles90": 23,
+   "recent20": 3,
+   "press": 23,
+   "firstArticleAt": "2026-12-13T02:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 “허위 선동은 사회악”글 올린지 26분 뒤 한준호 “책임 묻겠...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-13T03:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001237431?sid=100"
+    },
     {
      "title": "李 \"허위 선동 엄벌\"·한준호 \"책임 묻겠다\"…野 \"코미디하냐\"",
      "press": "hankyung.com",
@@ -98,12 +104,6 @@
      "press": "pennmike.com",
      "publishedAt": "2026-12-13T03:24:00.000Z",
      "link": "https://www.pennmike.com/news/articleView.html?idxno=134234"
-    },
-    {
-     "title": "李 \"허위사실 엄벌\" 26분 뒤 한준호 \"책임 묻겠다\"…임명 강행하나",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-13T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063824?sid=100"
     }
    ]
   },
@@ -112,13 +112,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 29,
+   "articles90": 28,
    "recent20": 2,
-   "press": 24,
-   "firstArticleAt": "2026-12-13T02:05:00.000Z",
+   "press": 23,
+   "firstArticleAt": "2026-12-13T02:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"푸틴, 美 G20 정상회의에 화상으로 참석\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T03:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016496027?sid=104"
+    },
     {
      "title": "[속보] 트럼프 \"푸틴, G20 정상회의 화상으로 참여\"",
      "press": "news.tf.co.kr",
@@ -130,28 +136,59 @@
      "press": "jemin.com",
      "publishedAt": "2026-12-13T03:18:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=851568"
+    }
+   ]
+  },
+  {
+   "keyword": "ai 데이터센터",
+   "sources": [
+    "google"
+   ],
+   "articles90": 24,
+   "recent20": 5,
+   "press": 22,
+   "firstArticleAt": "2026-12-13T02:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성전자, 토종 AI반도체 '리벨리온'에 3천억 베팅…몸값 5조원 책정",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-13T03:40:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449329"
     },
     {
-     "title": "트럼프-시진핑, G20서 만찬…“푸틴, 화상 참여”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-13T03:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312208?sid=104"
+     "title": "전북 농생명산업에 AI 입힌다...미래 성장동력 모색",
+     "press": "jeonmin.co.kr",
+     "publishedAt": "2026-12-13T03:26:00.000Z",
+     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452190"
+    },
+    {
+     "title": "英 \"소수 빅테크 AI쏠림, 시스템 리스크 초래\" 경고",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-13T03:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002449349?sid=105"
     }
    ]
   },
   {
    "keyword": "이상호 9개월 월드컵",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-13T02:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'배추보이' 이상호, 이탈리아서 금빛 질주…스노보드 월드컵 통산 6승 신...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-13T03:32:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851573"
+    },
     {
      "title": "‘한국 스노보드 간판’ 이상호, 9개월만에 FIS 월드컵 우승으로 건재 ...",
      "press": "sports.donga.com",
@@ -163,86 +200,142 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-13T02:59:00.000Z",
      "link": "https://m.sports.naver.com/general/article/003/0014380128"
-    },
-    {
-     "title": "[스노보드] 이상호, 월드컵 9개월 만에 정상… 한국 선수 최다 통산 6승",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-13T02:50:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457057"
     }
    ]
   },
   {
-   "keyword": "풀무원 57만명 유출",
+   "keyword": "남자들아 원더우먼 개사에",
    "sources": [
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T02:38:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T02:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "풀무원, 고객 57만명 개인정보 유출…공동현관 비밀번호까지",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-12-13T03:26:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5070440"
+     "title": "\"남자들아 기죽지 마라\"…다비치, '원더우먼' 개사에 온라인 '발칵'",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-13T03:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004474742"
     },
     {
-     "title": "풀무원, 고객 57만명 개인정보 유출…공동 현관 비밀번호도 포함",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-13T02:58:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126695"
+     "title": "“남자들아 기죽지 마라?” “이 노래가 왜 인기인데” 다비치, 논란 터...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-13T03:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003815710"
     },
     {
-     "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호 포함",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-13T02:38:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094401"
+     "title": "\"남자들아 기죽지 마\" 다비치, '원더우먼' 개사에",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-13T02:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331058"
     }
    ]
   },
   {
-   "keyword": "대성·허영지, 손잡았다",
+   "keyword": "법관",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T02:34:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T02:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대성, '열애설' 허영지와 몰래 손잡았다…\"축하해주고 싶다\"던 지드래곤...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-13T03:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089539"
+     "title": "부산지법 법관 23명 부산구치소 시찰…과밀수용·이전 현황 살펴",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-13T03:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045491?sid=102"
     },
     {
-     "title": "대성·허영지, 열애설 부인 반년 만에 손잡았다…강지영은 물음표, GD는...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-13T03:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001287347"
+     "title": "오세훈, 조희대 탄핵 규탄 1인 시위…\"판결 불만에 법관 겁박은 독재\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-13T03:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855595?sid=100"
     },
     {
-     "title": "대성·허영지, 열애설 부인한 지 반년 만에…강지영 등 뒤로 손 꼭 잡았...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-13T02:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788720"
+     "title": "내일 조희대 탄핵심판 첫 재판관회의…법관 반발 확산하나",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T02:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935776?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "발언하는 양부남",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T02:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "발언하는 양부남 민주당 조희대 대법원장 탄핵소추 추진단장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T03:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342027?sid=100"
+    },
+    {
+     "title": "기자간담회 발언하는 양부남",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T03:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342028?sid=100"
+    },
+    {
+     "title": "조희대 대법원장 탄핵소추 5당 공동 기자간담회 발언하는 양부남 민주당...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T03:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342024?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1318,
-  "matched": 562,
-  "avgLeadMin": 543,
+  "flagged": 1319,
+  "matched": 565,
+  "avgLeadMin": 540,
   "recent": [
+   {
+    "keyword": "김수민 아나운서",
+    "hitKeyword": "김수민 결혼 발언 반박",
+    "hitAt": "2026-12-13T12:30:00+09:00",
+    "leadMin": 138
+   },
+   {
+    "keyword": "김수민 고아성 결혼 발언",
+    "hitKeyword": "김수민 결혼 발언 반박",
+    "hitAt": "2026-12-13T12:30:00+09:00",
+    "leadMin": 98
+   },
+   {
+    "keyword": "김수민 고아성 결혼 반박",
+    "hitKeyword": "김수민 결혼 발언 반박",
+    "hitAt": "2026-12-13T12:30:00+09:00",
+    "leadMin": 88
+   },
+   {
+    "keyword": "지예은",
+    "hitKeyword": "지예은 바타 결혼식",
+    "hitAt": "2026-12-13T12:30:00+09:00",
+    "leadMin": 48
+   },
+   {
+    "keyword": "김수민",
+    "hitKeyword": "김수민 결혼 발언 반박",
+    "hitAt": "2026-12-13T12:30:00+09:00",
+    "leadMin": 48
+   },
    {
     "keyword": "지예은♥바타 결혼 유재석 사회, 김종국 축가",
     "hitKeyword": "유재석 캠프 재회",
@@ -272,36 +365,6 @@
     "hitKeyword": "윤민수 집 사고",
     "hitAt": "2026-12-13T11:30:00+09:00",
     "leadMin": 652
-   },
-   {
-    "keyword": "오픈AI 한국 대표 정기현 선임",
-    "hitKeyword": "오픈AI 상장 추진",
-    "hitAt": "2026-12-13T11:00:00+09:00",
-    "leadMin": 5842
-   },
-   {
-    "keyword": "오픈AI 정기현 LG전자",
-    "hitKeyword": "오픈AI 상장 추진",
-    "hitAt": "2026-12-13T11:00:00+09:00",
-    "leadMin": 5832
-   },
-   {
-    "keyword": "오픈AI, 정기현 한국 대표 선임",
-    "hitKeyword": "오픈AI 상장 추진",
-    "hitAt": "2026-12-13T11:00:00+09:00",
-    "leadMin": 5752
-   },
-   {
-    "keyword": "상장",
-    "hitKeyword": "오픈AI 상장 추진",
-    "hitAt": "2026-12-13T11:00:00+09:00",
-    "leadMin": 1528
-   },
-   {
-    "keyword": "놀면 뭐하니",
-    "hitKeyword": "놀면 뭐하니 시청률 반등",
-    "hitAt": "2026-12-13T11:00:00+09:00",
-    "leadMin": 129
    }
   ]
  }
