@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T22:29:38.770Z",
+ "builtAt": "2026-12-13T22:39:42.624Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,166 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "트럼프 이재명 대통령",
+   "keyword": "트럼프 이재명 정상회담 가능성",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 29,
+   "recent20": 6,
+   "press": 29,
+   "firstArticleAt": "2026-12-13T21:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "백악관 \"트럼프, G20 각종 행사와 회의로 일정 빽빽… 골프는 없어\"",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-13T22:38:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328139/?sc=Naver"
+    },
+    {
+     "title": "[종합] 트럼프 \"이재명 대통령 만날 것\"…별도 회담 가능성 주목",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-13T22:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000549100?sid=104"
+    },
+    {
+     "title": "트럼프 \"이재명 대통령과 만나기로 돼 있어…우린 좋은 관계\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342626?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "G20 국가",
    "sources": [
     "daum"
    ],
-   "articles90": 51,
-   "recent20": 13,
-   "press": 45,
-   "firstArticleAt": "2026-12-13T21:02:00.000Z",
-   "exclusive": true,
+   "articles90": 32,
+   "recent20": 7,
+   "press": 26,
+   "firstArticleAt": "2026-12-13T21:10:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"이재명 대통령 만날 것\"…美무역대표, 또 한국 거론",
-     "press": "yonhapnewstv.co.kr",
+     "title": "백악관 \"트럼프, G20 각종 행사와 회의로 일정 빽빽… 골프는 없어\"",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-13T22:38:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328139/?sc=Naver"
+    },
+    {
+     "title": "시진핑, 美 마이애미 도착...G20 이어 15일엔 트럼프와 만찬",
+     "press": "opinionnews.co.kr",
+     "publishedAt": "2026-12-13T22:36:00.000Z",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148287"
+    },
+    {
+     "title": "李대통령, 美마이애미 도착…14~15일 G20 정상회의 일정 돌입",
+     "press": "news1.kr",
      "publishedAt": "2026-12-13T22:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935930?sid=104"
-    },
-    {
-     "title": "[속보] 이 대통령, 美마이애미 도착...G20 참석",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-13T22:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971194?sid=100"
-    },
-    {
-     "title": "[속보] 李대통령 마이애미 도착…G20 정상회의 일정 돌입",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-13T22:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736402?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/421/0009342617?sid=100"
     }
    ]
   },
   {
-   "keyword": "이강인, 자책골 유도 2-2",
+   "keyword": "유승민 교수 임용 부정청탁",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 8,
+   "articles90": 21,
    "recent20": 4,
-   "press": 8,
-   "firstArticleAt": "2026-12-13T21:25:00.000Z",
+   "press": 20,
+   "firstArticleAt": "2026-12-13T22:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이강인 상대 자책골 유도했지만…골대 강타 아쉬움 속 아틀레티코는 발...",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-13T22:26:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1144456"
+     "title": "\"유승민 딸, 교수임용 1차심사 6위→2위…劉 청탁금지법 위반\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-13T22:28:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789511"
     },
     {
-     "title": "이강인, 친정팀 상대로 골대 강타+자책골 유도 맹활약… 팀은 4경기 연속...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-13T22:23:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/396/0000763650"
+     "title": "유승민 딸, 교수 임용 ‘6위인데 2위 합격’…감사원 “청탁금지법 위반...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-13T22:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370624?sid=102"
     },
     {
-     "title": "\"골대 강타에 자책골 유도까지… 친정팀 흔든 이강인, AT마드리드는 '4경...",
-     "press": "fnnews.com",
+     "title": "감사원 \"인천대 유담 교수 임용 특혜\"…유승민 전 의원 부정청탁 통보",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-13T22:22:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889105"
+    }
+   ]
+  },
+  {
+   "keyword": "김수민 고아성 저격 사과",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-13T21:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김수민, 고아성 결혼관 반박 논란에 결국 사과…“직접 죄송하다고 전할...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-13T22:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/022/0004182798"
+    },
+    {
+     "title": "김수민, 고아성 저격 논란에 해명 \"겨냥 의도 아냐\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-13T22:20:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789506"
+    },
+    {
+     "title": "김수민, 고아성 저격 논란 사과...\"이른 결혼으로 외로웠다\"",
+     "press": "mt.co.kr",
      "publishedAt": "2026-12-13T22:17:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/014/0005618495"
+     "link": "https://m.entertain.naver.com/article/008/0005454699"
     }
    ]
   },
   {
-   "keyword": "신인감독 김연경",
+   "keyword": "대학 시국선언",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 8,
-   "recent20": 4,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T21:05:00.000Z",
+   "articles90": 15,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-13T21:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘신인감독 김연경’ 부서진 작전판, 부산 간다",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-13T22:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001154803"
+     "title": "대학생들 거리로 나온다...\"삼권분립·사법부 독립 지켜야\" 영남대 총학...",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-13T22:30:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328138/?sc=Naver"
     },
     {
-     "title": "서울 열기 부산으로 잇는다…MBC '신인감독 김연경2' 팝업 스토어 26일 ...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-13T22:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331095"
+     "title": "이 대통령 모교에 이어…대학가 탄핵 찬반 가열",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-13T22:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982506?sid=102"
     },
     {
-     "title": "신인감독 김연경2, 부산 팝업 개최",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-13T22:24:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612140028"
+     "title": "범여권 5당 \"탄핵 안 하면 책임 방기\"…시국선언엔 \"충실한 설명 필요했...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-13T22:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982505?sid=100"
     }
    ]
   },
@@ -112,12 +177,18 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-13T21:02:00.000Z",
+   "firstArticleAt": "2026-12-13T21:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[경산소식] 영남대 앞 버스정류장, 크리스마스 명소로 변신 등",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-13T22:38:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434934"
+    },
     {
      "title": "창원시 내년부터 초등학생 시내버스 요금 무료",
      "press": "newsclaim.co.kr",
@@ -129,12 +200,70 @@
      "press": "newscj.com",
      "publishedAt": "2026-12-13T22:02:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3457180"
+    }
+   ]
+  },
+  {
+   "keyword": "김남준 한준호 임명 촉구",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-13T21:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'임명 촉구' 공개 엄호…\"탄핵 겹쳐 쓰나미\" 우려도",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T22:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410253?sid=100"
     },
     {
-     "title": "[신형범의 포토에세이]...호치민에선 시내버스가 공짜",
-     "press": "beyondpost.co.kr",
-     "publishedAt": "2026-12-13T21:44:00.000Z",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=20261214064203748446a9e4dd7f_30"
+     "title": "각종 논란에도 결국 임명 수순?…민주당, 오늘 한준호 청문보고서 채택...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-13T22:12:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182924"
+    },
+    {
+     "title": "한준호 임명 수순 밟는 與…오늘 청문보고서 채택 추진",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-13T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692415?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "신인감독 김연경",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 4,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T21:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘신인감독 김연경’ 부서진 작전판, 부산 간다",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-13T22:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154803"
+    },
+    {
+     "title": "신인감독 김연경2, 부산 팝업 개최",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-13T22:24:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612140028"
+    },
+    {
+     "title": "서울 열기 부산으로 잇는다…MBC '신인감독 김연경2' 팝업 스토어 26일 ...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-13T22:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331095"
     }
    ]
   },
@@ -143,13 +272,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-13T21:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "황주군 양곡관리소 시찰하는 김정은",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T22:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342628?sid=100"
+    },
     {
      "title": "김정은, 황주군 양곡 공장 현지지도…3일 연속 경제·민생 행보",
      "press": "news1.kr",
@@ -161,12 +296,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-13T22:09:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014380736?sid=100"
-    },
-    {
-     "title": "김정은, 황주군 양곡가공공장 방문...\"식생활 향상 밑천\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-13T21:45:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261214000028"
     }
    ]
   },
@@ -201,14 +330,126 @@
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96885"
     }
    ]
+  },
+  {
+   "keyword": "베트남 무관세 합의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T21:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美무역대표 \"베트남, 미국산 모든 공산품에 무관세 적용키로\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-13T22:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014380743?sid=104"
+    },
+    {
+     "title": "35% 관세 폭탄 피하려 빗장 푼 베트남, 미국산 공산품 관세 0% 승부수",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-13T22:28:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=2026121407175180748c1ed9d56c_1"
+    },
+    {
+     "title": "베트남, 모든 美 공산품에 관세 0% 적용… G20서 무역합의 체결",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-13T21:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211366?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "서울 무인 자율주행택시",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T22:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국내 첫 무인 자율주행택시, 본격 레벨4 검증..현대차 '써클' 탑재",
+     "press": "kpenews.com",
+     "publishedAt": "2026-12-13T22:32:00.000Z",
+     "link": "https://kpenews.com/View.aspx?No=4356299"
+    },
+    {
+     "title": "7년 경력 쌓은 ‘셔클’ 플랫폼이 현대차·기아 레벨 4 자율주행 택시에...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-13T22:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/109/0005653213?sid=103"
+    },
+    {
+     "title": "현대차·기아, 무인택시 상암동서 레벨4 자율주행 '셔클' 투입",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-12-13T22:16:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065592020808471"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1407,
-  "matched": 622,
-  "avgLeadMin": 589,
+  "flagged": 1411,
+  "matched": 628,
+  "avgLeadMin": 585,
   "recent": [
+   {
+    "keyword": "푸틴 사르마트 실전배치",
+    "hitKeyword": "사르마트 실전 배치",
+    "hitAt": "2026-12-14T07:30:00+09:00",
+    "leadMin": 594
+   },
+   {
+    "keyword": "이강인 발렌시아전 선발 출전",
+    "hitKeyword": "이강인 자책골 유도",
+    "hitAt": "2026-12-14T07:30:00+09:00",
+    "leadMin": 574
+   },
+   {
+    "keyword": "푸틴 신형 ICBM 실전 배치",
+    "hitKeyword": "사르마트 실전 배치",
+    "hitAt": "2026-12-14T07:30:00+09:00",
+    "leadMin": 564
+   },
+   {
+    "keyword": "이강인 자책골 유도",
+    "hitKeyword": "이강인 자책골 유도",
+    "hitAt": "2026-12-14T07:30:00+09:00",
+    "leadMin": 393
+   },
+   {
+    "keyword": "이강인 자책골 2-2 비겼다",
+    "hitKeyword": "이강인 자책골 유도",
+    "hitAt": "2026-12-14T07:30:00+09:00",
+    "leadMin": 302
+   },
+   {
+    "keyword": "이강인 자책골 유도 2-2",
+    "hitKeyword": "이강인 자책골 유도",
+    "hitAt": "2026-12-14T07:30:00+09:00",
+    "leadMin": 262
+   },
+   {
+    "keyword": "이강인 자책골 2-2",
+    "hitKeyword": "이강인 자책골 유도",
+    "hitAt": "2026-12-14T07:30:00+09:00",
+    "leadMin": 61
+   },
+   {
+    "keyword": "이강인, 자책골 유도 2-2",
+    "hitKeyword": "이강인 자책골 유도",
+    "hitAt": "2026-12-14T07:30:00+09:00",
+    "leadMin": 21
+   },
    {
     "keyword": "아틀레티코 마드리드",
     "hitKeyword": "AT 마드리드 연속 실점",
@@ -220,54 +461,6 @@
     "hitKeyword": "맨유 강등 위기",
     "hitAt": "2026-12-14T07:00:00+09:00",
     "leadMin": 41
-   },
-   {
-    "keyword": "한준호, 인공위성 알고리즘 거짓말",
-    "hitKeyword": "사랑이 온다 거짓말",
-    "hitAt": "2026-12-14T06:30:00+09:00",
-    "leadMin": 9946
-   },
-   {
-    "keyword": "정치의 거짓말 한준호 논란",
-    "hitKeyword": "사랑이 온다 거짓말",
-    "hitAt": "2026-12-14T06:30:00+09:00",
-    "leadMin": 3664
-   },
-   {
-    "keyword": "민주당 국민의힘 고발",
-    "hitKeyword": "미국 민주당 하원 장악",
-    "hitAt": "2026-12-14T06:00:00+09:00",
-    "leadMin": 3654
-   },
-   {
-    "keyword": "한준호, 민주당 소명 의지 있다",
-    "hitKeyword": "미국 민주당 하원 장악",
-    "hitAt": "2026-12-14T06:00:00+09:00",
-    "leadMin": 3453
-   },
-   {
-    "keyword": "민주당, 14일 한준호 보고서 채택 예정",
-    "hitKeyword": "미국 민주당 하원 장악",
-    "hitAt": "2026-12-14T06:00:00+09:00",
-    "leadMin": 2396
-   },
-   {
-    "keyword": "미국 중간선거 하원 의석 확정",
-    "hitKeyword": "미국 민주당 하원 장악",
-    "hitAt": "2026-12-14T06:00:00+09:00",
-    "leadMin": 715
-   },
-   {
-    "keyword": "직장동료 차도로 밀어 숨지게 한 50대",
-    "hitKeyword": "퇴직 동료 차도로 밀어 살해",
-    "hitAt": "2026-12-14T06:00:00+09:00",
-    "leadMin": 474
-   },
-   {
-    "keyword": "서승재·김원호 왕중왕전 2연패",
-    "hitKeyword": "서승재 김원호 왕중왕전 2연패",
-    "hitAt": "2026-12-14T00:00:00+09:00",
-    "leadMin": 94
    }
   ]
  }
