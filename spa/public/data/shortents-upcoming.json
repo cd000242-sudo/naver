@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T21:39:18.640Z",
+ "builtAt": "2026-12-13T21:49:22.029Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "트럼프 이재명 만남",
+   "keyword": "트럼프 이재명 대통령",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 20,
-   "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-12-13T20:16:00.000Z",
+   "articles90": 36,
+   "recent20": 10,
+   "press": 33,
+   "firstArticleAt": "2026-12-13T20:22:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"이재명 대통령 만날 것‥우리는 좋은 관계\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-13T21:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541858?sid=104"
+     "title": "이 대통령, 美 마이애미 G20 참석차 출국…한미 양자회담 성사 촉각",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-13T21:46:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156789"
     },
     {
-     "title": "트럼프 “이재명 대통령과 만날 것…우리는 좋은 관계”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-13T21:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572258?sid=104"
+     "title": "트럼프 \"이재명 대통령 만날 것… 우리는 좋은 관계\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-13T21:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971191?sid=104"
     },
     {
-     "title": "트럼프 \"이재명 대통령 만날 것\" … G20 계기 한미 정상회담 성사 주목",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-13T21:24:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/14/2026121450007.html"
-    }
-   ]
-  },
-  {
-   "keyword": "이원석 5년 전 이혼 고백",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T20:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "데이브레이크 이원석 이혼, 아내 근처 호흡 곤란-누나 곁으로",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-13T21:36:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96885"
-    },
-    {
-     "title": "데이브레이크 이원석, 이혼 심경…\"집 근처만 가도 숨 못 쉬어\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-13T21:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005454693"
-    },
-    {
-     "title": "52세 돌싱 이원석 “5년 전 이혼 후 숨 안 쉬어져‥누나 근처 이사 후 안...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-13T21:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001197023"
+     "title": "美트럼프 \"이재명 대통령 만날 것…우리는 좋은 관계\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-13T21:40:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789488"
     }
    ]
   },
