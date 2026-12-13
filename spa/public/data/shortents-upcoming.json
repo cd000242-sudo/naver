@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T08:14:24.243Z",
+ "builtAt": "2026-12-13T08:24:28.475Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,67 +11,67 @@
  "measured": 21,
  "candidates": [
   {
-   "keyword": "한준호 임명 촉구",
+   "keyword": "이재명 G20 출국",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 49,
-   "recent20": 4,
-   "press": 37,
-   "firstArticleAt": "2026-12-13T06:46:00.000Z",
+   "articles90": 54,
+   "recent20": 16,
+   "press": 40,
+   "firstArticleAt": "2026-12-13T07:13:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령, 美 G20 정상회의 참석차 출국…한미 별도 회담 성사 주목",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-13T08:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045614?sid=100"
+    },
+    {
+     "title": "李대통령, G20 정상외교 돌입…트럼프와 만남 주목",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-13T08:20:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321870"
+    },
+    {
+     "title": "이 대통령, G20 정상회의 참석차 마이애미로 출국",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-13T08:20:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261213000122"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 임명 촉구",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 39,
+   "recent20": 5,
+   "press": 32,
+   "firstArticleAt": "2026-12-13T06:59:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령과 한준호 후보자 '허위사실 유포 엄벌' 주장에 국민의힘 적반...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-13T08:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045615?sid=100"
+    },
+    {
+     "title": "[단독] 한준호 임명 촉구 동참한 與 초선은 10명…단체방선 “당이 나설...",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-13T08:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001890924?sid=100"
+    },
     {
      "title": "한준호 임명 수순?... '함께하는 민주당 의원 일동' 회견",
      "press": "ohmynews.com",
      "publishedAt": "2026-12-13T08:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/047/0002539347?sid=100"
-    },
-    {
-     "title": "李대통령‧한준호, 26분 간격 '허위선동'에 경고글…임명 강행하나?",
-     "press": "monthly.chosun.com",
-     "publishedAt": "2026-12-13T08:10:00.000Z",
-     "link": "https://monthly.chosun.com/news/articleView.html?idxno=72252"
-    },
-    {
-     "title": "\"모두 사실무근\" 정면 돌파 택한 한준호…야권은 사퇴 총공세",
-     "press": "iusm.co.kr",
-     "publishedAt": "2026-12-13T08:06:00.000Z",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071622"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 G20 출국",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 42,
-   "recent20": 9,
-   "press": 35,
-   "firstArticleAt": "2026-12-13T06:46:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령, G20 참석차 미국·페루 순방길…트럼프와 정상회담 열릴까?",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-13T08:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488679?sid=100"
-    },
-    {
-     "title": "이재명 대통령, 미국-페루 순방…인천 바이오·경기 반도체도 기회 모색",
-     "press": "incheonilbo.com",
-     "publishedAt": "2026-12-13T08:10:00.000Z",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339239"
-    },
-    {
-     "title": "[속보] 李 대통령, G20 참석차 미국 출국…한미 정상회담 주목",
-     "press": "segye.com",
-     "publishedAt": "2026-12-13T08:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182680?sid=100"
     }
    ]
   },
@@ -82,7 +82,7 @@
     "google"
    ],
    "articles90": 16,
-   "recent20": 5,
+   "recent20": 1,
    "press": 14,
    "firstArticleAt": "2026-12-13T07:00:00.000Z",
    "exclusive": false,
@@ -101,42 +101,74 @@
      "link": "https://www.cnbizm.com/news/articleView.html?idxno=324714"
     },
     {
-     "title": "\"8억원 나홀로 아파트라도 지금 사야 할까요?\" [사이다 부동산]",
-     "press": "sisajournal.com",
+     "title": "서울 아파트 상승거래 '절반 밑으로'",
+     "press": "news.bizwatch.co.kr",
      "publishedAt": "2026-12-13T08:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144262?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/648/0000053490?sid=101"
     }
    ]
   },
   {
-   "keyword": "BWF 월드투어 파이널스",
+   "keyword": "SK, 정관장 제압",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T07:27:00.000Z",
+   "articles90": 10,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-13T07:02:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'이우석 22점' 현대모비스, KT 꺾고 5연패 탈출…SK는 정관장 제압",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-13T07:46:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110348712148"
+    },
+    {
+     "title": "[현장리포트] SK 단독 3위 등극. 고찬유 효과 터졌다! 선두 정관장 제압...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-13T07:44:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/076/0004474785"
+    },
+    {
+     "title": "'잠실 워니' 자밀 워니, SK 통산 최다 득점 등극…서울 SK, 선두 정관장...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-13T07:38:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299926"
+    }
+   ]
+  },
+  {
+   "keyword": "유가",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T06:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "배드민턴 남복 최강 서승재·김원호 파이널스 2연패...韓 자존심 지켰다",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-13T08:06:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/023/0004015081"
+     "title": "고유가에 기재 확보 전쟁…LCC, 신형 항공기로 수익성 방어",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-13T08:00:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434856"
     },
     {
-     "title": "BWF 월드투어 파이널스 결승 나선 서승재-김원호",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T08:02:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016496384"
+     "title": "국제유가 하락에도 경유값 강세⋯ 석유제품 시장 ‘온도차’",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-13T07:14:00.000Z",
+     "link": "https://www.viva100.com/article/20261213500475"
     },
     {
-     "title": "'안세영 천적' 中 왕즈이, BWF 월드투어 파이널서 단식 정상…2년 만에 ...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-13T07:55:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261213000106"
+     "title": "네타냐후 퇴진에 국제유가 4개월만 최저…중동 긴장 완화 기대감",
+     "press": "donga.com",
+     "publishedAt": "2026-12-13T07:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769356?sid=101"
     }
    ]
   },
@@ -147,7 +179,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-13T07:04:00.000Z",
    "exclusive": false,
@@ -172,43 +204,11 @@
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568135"
     }
    ]
-  },
-  {
-   "keyword": "다비치 개사에 갑론을박",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T07:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "다비치 콘서트서 ‘원더우먼’ 남성 응원으로 개사하자 온라인 ‘갑론을...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-13T07:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001154723"
-    },
-    {
-     "title": "\"남자들아 기죽지 마라\" 다비치, '원더우먼' 개사했다가 갑론을박",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-13T07:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000971123"
-    },
-    {
-     "title": "다비치, 콘서트서 ‘원더우먼’ 남성 응원가로 개사…“서사 훼손” vs...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-13T07:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763615"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1346,
+  "flagged": 1348,
   "matched": 577,
   "avgLeadMin": 555,
   "recent": [
