@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T10:25:15.841Z",
+ "builtAt": "2026-12-13T10:35:19.246Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,108 +8,108 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
-  {
-   "keyword": "G20 정상회의 이재명",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 26,
-   "recent20": 1,
-   "press": 21,
-   "firstArticleAt": "2026-12-13T08:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李 대통령 G20 참석…트럼프와 정상회담 성사 촉각",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-13T10:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163845?sid=100"
-    },
-    {
-     "title": "이 대통령, 미국 G20 참석차 출국…한미 정상회담 성사 주목",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-13T10:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312261?sid=100"
-    },
-    {
-     "title": "이 대통령, G20 참석차 미국으로 출국…트럼프와 회담할까 관심",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-13T10:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410191?sid=100"
-    }
-   ]
-  },
   {
    "keyword": "한준호 청문회 문자 상대",
    "sources": [
     "daum"
    ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 14,
-   "firstArticleAt": "2026-12-13T08:59:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-13T09:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "靑 \"한준호 문자 상대방, 靑 관계자 아냐…추측성 보도 자제 당부\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-13T10:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454634?sid=100"
+    },
+    {
+     "title": "청와대 \"한준호와 문자 나눈 상대, 청와대 관계자 아냐\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-13T10:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541818?sid=100"
+    },
     {
      "title": "한준호 \"청문회 문자 상대, 사적으로 후보자 돕는 인사\"",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-13T10:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002446169?sid=100"
-    },
-    {
-     "title": "이 대통령·한준호 26분 간격 SNS…야권 \"임명 강행?\" 반발",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-13T09:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525344?sid=100"
-    },
-    {
-     "title": "이 대통령 \"허위사실은 사회악\"... 20여 분 뒤 한준호 \"책임 묻겠다\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-13T09:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446167?sid=100"
     }
    ]
   },
   {
-   "keyword": "내일 날씨 비 눈",
+   "keyword": "하나은행 KB 7연승 저지",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T08:56:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-13T09:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[날씨]강원 산간 최대 40cm 이상 폭설…큰 추위 없어",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-13T10:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370620?sid=103"
+     "title": "최하위 하나은행, KB 7연승 저지-진안 트리플더블 맹활약",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-13T10:28:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96879"
     },
     {
-     "title": "내일, 남부·동해안에 비…강원 산지 모레까지 40cm 눈 [7시 날씨]",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-13T10:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312264?sid=103"
+     "title": "'진안 트리플 더블' 최하위 하나은행, 선두 KB 7연승 저지",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-13T09:58:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110349546736"
     },
     {
-     "title": "[날씨] 내일 오전까지 남부 중심 비…밤부터 강원 산지 또 대설",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T10:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935876?sid=103"
+     "title": "[농구] '꼴찌' 하나은행, 선두 KB 7연승 저지… 진안 트리플 더블",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-13T09:52:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457138"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 반발 여론 확산",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T09:32:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대법원장 탄핵 후폭풍 대학가 확산…시국선언 넘어 공동행동",
+     "press": "newsverse.kr",
+     "publishedAt": "2026-12-13T10:26:00.000Z",
+     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12240"
+    },
+    {
+     "title": "[단독] 與 단체 대화방에 '대학생 시국선언' 공유…\"들불처럼 연쇄 확산...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-13T10:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657129?sid=100"
+    },
+    {
+     "title": "109개 대학서 시국선언…거세지는 '조희대 탄핵' 후폭풍",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-13T09:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144264?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1356,
+  "flagged": 1358,
   "matched": 583,
   "avgLeadMin": 540,
   "recent": [
