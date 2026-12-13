@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T13:36:26.426Z",
+ "builtAt": "2026-12-13T13:46:29.759Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
+  {
+   "keyword": "김장훈 소개팅",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-13T12:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "64세 김장훈, 미모의 '돌싱' 피부샵 원장과 소개팅 도전…\"집 없지만 돈...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-13T13:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004474885"
+    },
+    {
+     "title": "김장훈, 42년 만 소개팅→피부관리실 원장과 '훈훈' 첫 만남 (미우새)",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-13T13:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000056272"
+    },
+    {
+     "title": "64세 김장훈, 기부만 200억인데…\"재산 없어, 국민연금 나온다\" (미우새...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-13T13:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089675"
+    }
+   ]
+  },
   {
    "keyword": "공유",
    "sources": [
     "google"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-13T12:24:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-13T12:26:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
@@ -43,66 +75,34 @@
    ]
   },
   {
-   "keyword": "박은영 베스트 퍼포먼스상",
+   "keyword": "축제",
    "sources": [
-    "daum"
+    "google"
    ],
    "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-13T12:08:00.000Z",
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-13T12:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'냉부' 박은영, '베스트 퍼포먼스상' 수상 \"결혼할 때보다 기뻐\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-13T13:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331091"
+     "title": "음악 축제서 무슨 일이…2명 죽고, 3명 중태·마약 혐의 14명 체포",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-13T13:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005365180?sid=104"
     },
     {
-     "title": "'냉부해' 박은영, 베스트 퍼포먼스상 수상에 \"결혼할 때보다 더 기뻐\" [...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-13T12:50:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110352057605"
+     "title": "논산 양촌곶감축제 사흘간 13만 5,000여 명…33개 농가 판매액 5억 1,000만...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-13T13:08:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851712"
     },
     {
-     "title": "박은영 \"결혼할 때보다 더 기뻐\"…베스트 퍼포먼스 상에 대만족 ('냉부해...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-13T12:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411639"
-    }
-   ]
-  },
-  {
-   "keyword": "서승재·김원호 왕중왕전 2연패",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T12:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서승재-김원호, 배드민턴 왕중왕전 2연패 달성…결승서 중국 조 완파",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-13T13:12:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1144453"
-    },
-    {
-     "title": "'타이틀 방어 성공' 배드민턴 서승재-김원호, 왕중왕전 2연패",
-     "press": "maniareport.com",
-     "publishedAt": "2026-12-13T12:40:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/425/0000216087"
-    },
-    {
-     "title": "서승재·김원호, 배드민턴 왕중왕전 2연패…세계 최강 위용 되찾았다",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-13T12:40:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96880"
+     "title": "‘2026 함평 겨울빛축제’ 18일 개막..오는 31일까지 계속",
+     "press": "mpmbc.co.kr",
+     "publishedAt": "2026-12-13T12:52:00.000Z",
+     "link": "https://mpmbc.co.kr/NewsArticle/1549988"
     }
    ]
   },
@@ -112,7 +112,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 3,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-13T13:14:00.000Z",
    "exclusive": false,
@@ -139,42 +139,41 @@
    ]
   },
   {
-   "keyword": "푸틴 사르마트 실전배치",
+   "keyword": "데이브레이크 이원석 이혼",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T12:14:00.000Z",
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T12:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "푸틴 “신형 ICBM 사르마트 실전 배치…유럽과 전쟁시 격퇴 준비 돼 있다...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-13T13:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488765?sid=104"
+     "title": "이원석, 94명 대가족 공개..이혼 5년 차 아픔 \"당시 숨도 안 쉬어져\"[미...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-13T13:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003495129"
     },
     {
-     "title": "푸틴 \"신형 ICBM 사르마트 실전 배치\" 공개",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-13T13:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410223?sid=104"
+     "title": "\"살면서 그렇게 힘들었던 적 없어\"…데이브레이크 이원석, 이혼 후 찾아...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-13T13:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005653141"
     },
     {
-     "title": "푸틴 “신형 ICBM 사르마트 실전 배치 완료”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-13T12:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211335?sid=104"
+     "title": "'미우새' 이원석, 집 공개→나이 52세 돌싱 6년차",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-13T12:58:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306613"
     }
    ]
   },
   {
    "keyword": "靑 한준호 문자 상대, 청와대 관계자 아냐",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
@@ -204,41 +203,41 @@
    ]
   },
   {
-   "keyword": "미국 멕시코 301조 관세",
+   "keyword": "푸틴 사르마트 실전배치",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-13T12:13:00.000Z",
+   "firstArticleAt": "2026-12-13T12:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미국, G20 앞두고 멕시코에 301조 카드…\"구조적 과잉생산\"",
+     "title": "푸틴 “신형 ICBM 사르마트 실전 배치…유럽과 전쟁시 격퇴 준비 돼 있다...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-13T13:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488765?sid=104"
+    },
+    {
+     "title": "푸틴 \"신형 ICBM 사르마트 실전 배치\" 공개",
      "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-13T13:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410224?sid=104"
+     "publishedAt": "2026-12-13T13:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410223?sid=104"
     },
     {
-     "title": "美, G20 앞두고 멕시코에 ’301조' 압박… 추가 관세 가능성",
+     "title": "푸틴 “신형 ICBM 사르마트 실전 배치 완료”",
      "press": "biz.chosun.com",
-     "publishedAt": "2026-12-13T12:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211334?sid=104"
-    },
-    {
-     "title": "G20 앞두고 미국 '301조' 카드...멕시코 \"동의 않는다\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-13T12:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446183?sid=104"
+     "publishedAt": "2026-12-13T12:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211335?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1399,
+  "flagged": 1400,
   "matched": 609,
   "avgLeadMin": 547,
   "recent": [
