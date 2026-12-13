@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T07:24:05.204Z",
+ "builtAt": "2026-12-13T07:34:08.863Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "조희대 탄핵심판",
+   "keyword": "조희대 탄핵소추",
    "sources": [
     "daum"
    ],
-   "articles90": 40,
+   "articles90": 42,
    "recent20": 8,
-   "press": 30,
-   "firstArticleAt": "2026-12-13T05:57:00.000Z",
-   "exclusive": true,
+   "press": 33,
+   "firstArticleAt": "2026-12-13T06:28:00.000Z",
+   "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "조희대 탄핵에 예비 법조인까지 들썩 … 25개 로스쿨 공동성명",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-13T07:22:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/13/2026121350079.html"
+     "title": "‘조희대 탄핵 반대’ 서울대 총학도 가세⋯“헌정사 최초 대법원장 직...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-13T07:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001237511?sid=100"
     },
     {
-     "title": "조희대 탄핵심판 본격화…'퇴임 전 결론' 관건은 증인수·쟁점정리",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-13T07:20:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124428"
+     "title": "'조희대 탄핵 기각' 촉구 나선 국민의힘…전국 단위 여론전 예고",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-13T07:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144261?sid=100"
     },
     {
-     "title": "대학가 반발에 범여권 5당 여론전…“조희대 탄핵 안 하면 국회 책무 방...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-13T07:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396048?sid=100"
+     "title": "조희대 탄핵소추 가결 뒤 여야 여론 총력전…연말 정국 ‘급랭’",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-13T07:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136405?sid=100"
     }
    ]
   },
@@ -47,127 +47,127 @@
    "sources": [
     "nate"
    ],
-   "articles90": 42,
-   "recent20": 16,
+   "articles90": 43,
+   "recent20": 10,
    "press": 29,
-   "firstArticleAt": "2026-12-13T05:55:00.000Z",
+   "firstArticleAt": "2026-12-13T06:06:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "국힘 \"李·한준호 나란히 '허위사실' 경고? 온갖 거짓말 해놓고 뻔뻔\"",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-13T07:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045607?sid=100"
+     "title": "[속보] 야 \"뻔뻔하다, 국민 협박하나\"…이 대통령·한준호 '허위사실 엄...",
+     "press": "busan.com",
+     "publishedAt": "2026-12-13T07:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411569?sid=100"
     },
     {
-     "title": "“불법 행위·비리 없었다”…민주당 일부 의원들, 한준호 임명 촉구",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-13T07:20:00.000Z",
-     "link": "https://www.viva100.com/article/20261213500518"
+     "title": "청문보고서 시한 D-1…'정면돌파' 택한 한준호, 엄호 나선 與",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-13T07:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454611?sid=100"
     },
     {
-     "title": "민주당 일부 의원, 한준호 공개 엄호…\"중대 불법·비리 없어\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-13T07:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410175?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "대법원장 탄핵 반대 대자보",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 25,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-13T05:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대법원장 탄핵 규탄 시국선언에 반대하는 대자보",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T07:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016496347?sid=102"
-    },
-    {
-     "title": "국민의힘, 대법원장 탄핵 반대 서명전 본격화…장외 여론전 가속",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-13T07:16:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612131612579693d6c92cbcc5_1"
-    },
-    {
-     "title": "“조희대 탄핵 반대” 전국 대학서 시국선언 잇따라…온라인 지도까지...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-13T06:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692271?sid=102"
+     "title": "“여론 최악” 지지율 20% 찍을까…청문회 후 더 나빠진 한준호 여론에...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-13T07:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488670?sid=100"
     }
    ]
   },
   {
    "keyword": "정점식 원내대표 간담회",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 22,
+   "articles90": 23,
    "recent20": 5,
-   "press": 18,
-   "firstArticleAt": "2026-12-13T05:55:00.000Z",
+   "press": 19,
+   "firstArticleAt": "2026-12-13T06:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 정점식 \"한준호 인사청문보고서 채택 협조 없을 것\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-13T07:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195367?sid=100"
+     "title": "정점식 “한준호 청문보고서 채택 협조 안 해…이 대통령, 자신 있으면...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-13T07:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370587?sid=100"
     },
     {
-     "title": "정점식 \"한준호 청문보고서 채택 불협조…임명 강행 땐 국민과 싸우겠다...",
-     "press": "kado.net",
-     "publishedAt": "2026-12-13T07:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000216709?sid=100"
+     "title": "정점식 \"한준호 청문보고서 협조 안 해…자신 있으면 임명하라\"",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-13T07:28:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322068"
     },
     {
-     "title": "정점식 \"한준호 청문보고서 채택에 일절 협조 않을 것\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-13T07:14:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457105"
+     "title": "정점식 \"거짓인생 한준호가 사법수장 탄핵…헌재, 최대한 빨리 기각을\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-13T07:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454610?sid=100"
     }
    ]
   },
   {
-   "keyword": "리벨리온",
+   "keyword": "대법원장 탄핵 반대 대자보",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-13T06:13:00.000Z",
+   "articles90": 21,
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2026-12-13T06:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성전자, 리벨리온에 3000억원 규모 투자 검토",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-13T07:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001083532?sid=105"
+     "title": "‘조희대 탄핵 반대’ 서울대 총학도 가세⋯“헌정사 최초 대법원장 직...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-13T07:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001237511?sid=100"
     },
     {
-     "title": "삼성전자, 국내 AI 반도체 설계기업 '리벨리온'에 3천억 규모 지분투자...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-13T07:14:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454368"
+     "title": "'조희대 탄핵 기각' 촉구 나선 국민의힘…전국 단위 여론전 예고",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-13T07:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144261?sid=100"
     },
     {
-     "title": "삼성전자, 토종 AI칩 팹리스 리벨리온에 3000억원 지분투자 추진",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-13T07:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424585?sid=101"
+     "title": "대법원장 탄핵 규탄 시국선언에 반대하는 대자보",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T07:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016496347?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "SK 정관장 승리",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 17,
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-12-13T06:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "워니 SK '최다 득점' 신기록, SK는 '800승'",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-13T07:28:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/13/2026121350081.html"
+    },
+    {
+     "title": "[AI그래픽] 13일 KBL 서울 SK-안양 정관장전 기록, SK 2점슛 성공률 19% 우...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-13T07:25:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261213000101"
+    },
+    {
+     "title": "[AI상보] '워니 더블더블' SK, 선두 정관장 꺾고 통산 800승 고지",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-13T07:23:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261213000104"
     }
    ]
   },
@@ -176,13 +176,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 10,
+   "articles90": 12,
+   "recent20": 3,
+   "press": 11,
    "firstArticleAt": "2026-12-13T06:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보] 야 \"뻔뻔하다, 국민 협박하나\"…이 대통령·한준호 '허위사실 엄...",
+     "press": "busan.com",
+     "publishedAt": "2026-12-13T07:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411569?sid=100"
+    },
     {
      "title": "국힘 \"李·한준호 나란히 '허위사실' 경고? 온갖 거짓말 해놓고 뻔뻔\"",
      "press": "imaeil.com",
@@ -194,12 +200,6 @@
      "press": "siminilbo.co.kr",
      "publishedAt": "2026-12-13T07:20:00.000Z",
      "link": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160288391724705"
-    },
-    {
-     "title": "李대통령 \"허위사실 선동은 사회악\"…한준호·분당집 동시 반박?",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-13T07:04:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094542"
     }
    ]
   },
@@ -208,13 +208,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 10,
+   "articles90": 11,
    "recent20": 2,
-   "press": 10,
+   "press": 11,
    "firstArticleAt": "2026-12-13T06:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[집心탄회] 투기는 엄벌, 공급은 속도…李의 집값 정상화 원칙",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-13T07:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561170?sid=101"
+    },
     {
      "title": "李 대통령 \"서울 주요지역 내년 종부세 줄 것…투기 집값 정상화\"",
      "press": "etoday.co.kr",
@@ -226,12 +232,6 @@
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-13T07:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002736317?sid=100"
-    },
-    {
-     "title": "이 대통령, 불법 부동산 투기 근절… 전담기구 설치 예고",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-13T06:52:00.000Z",
-     "link": "https://www.viva100.com/article/20261213500482"
     }
    ]
   },
@@ -240,106 +240,43 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 4,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T06:02:00.000Z",
+   "articles90": 13,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-13T06:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "수능 성적표 배부…정시 경쟁 본격 시작",
+     "press": "kado.net",
+     "publishedAt": "2026-12-13T07:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000216712?sid=102"
+    },
+    {
+     "title": "2027학년도 정시, 대구경북 의예과 401점 이상 지원 가능…“국어 하락...",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-13T07:30:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261213500389"
+    },
     {
      "title": "[포토] ‘2027 정시 합격가능선 예측 및 지원전략 설명회’",
      "press": "dt.co.kr",
      "publishedAt": "2026-12-13T07:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/029/0003064235?sid=102"
-    },
-    {
-     "title": "[포토] 종로학원, 정시 합격가능선 예측 및 지원전략 설명회",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-13T07:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064234?sid=102"
-    },
-    {
-     "title": "[포토] 정시지원 전략 설명회 찾은 학생과 학부모",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-13T07:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064233?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "홍익표 9·19 복원 검토",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T06:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "홍익표 “9·19 선제복원 검토 필요…확성기 재개 바람직하지 않아”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-13T07:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312232?sid=100"
-    },
-    {
-     "title": "홍익표도 '평화공존' 방점…대북제재·군사적 대응 놓고 부처 간 조율 과...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T06:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342361?sid=100"
-    },
-    {
-     "title": "홍익표 \"9·19 선제 복원 검토 필요\"…비전향장기수 북송 추진",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-13T06:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195363?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "달러",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T06:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[하드웨어·웨어러블] 퀄컴 7,800만 달러 인수 승인…스마트안경 ‘눈짓...",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-12-13T07:14:00.000Z",
-     "link": "http://coinreaders.com/278354"
-    },
-    {
-     "title": "주말 금시세와 국제 금값 3,720달러, 디지털 금 시장은?",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-13T06:36:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635870"
-    },
-    {
-     "title": "스카라무치 “비트코인 3만달러 초반 하락도 가능”",
-     "press": "decenter.kr",
-     "publishedAt": "2026-12-13T06:08:00.000Z",
-     "link": "https://www.decenter.kr/article/20126022?ref=naverdc"
     }
    ]
   },
   {
    "keyword": "굿파트너 2",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-13T05:56:00.000Z",
+   "firstArticleAt": "2026-12-13T06:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -364,46 +301,15 @@
    ]
   },
   {
-   "keyword": "세르비아 폭발물 공장 폭발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T06:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전쟁터 방불...세르비아 공장 대폭발 1,700여 명 사상",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-13T07:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446127?sid=104"
-    },
-    {
-     "title": "세르비아 폭약 공장 폭발에 11명 사망·1700여 명 부상",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-13T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002539345?sid=104"
-    },
-    {
-     "title": "세르비아 공장 폭발 1천여 명 사상…\"공작도 의심\"",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-13T06:46:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546942"
-    }
-   ]
-  },
-  {
    "keyword": "투수",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T06:04:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-13T06:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -424,38 +330,6 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-12-13T06:08:00.000Z",
      "link": "https://m.entertain.naver.com/article/009/0005777089"
-    }
-   ]
-  },
-  {
-   "keyword": "전지적 참견 시점 윤후",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T06:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'이혼' 윤민수 \"귀여우셔\" 엄지원에 플러팅…아들 윤후 반응은?",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-13T07:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005454608"
-    },
-    {
-     "title": "‘전참시’ 가수 된 윤후…父 윤민수는 매니저로",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-13T06:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001154716"
-    },
-    {
-     "title": "'전지적 참견 시점' 윤후, 美 명문대 휴학→가수 폭풍성장 \"자산 관리 직...",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-13T06:02:00.000Z",
-     "link": "http://www.joynews24.com/view/2036780"
     }
    ]
   },
@@ -490,14 +364,82 @@
      "link": "https://n.news.naver.com/mnews/article/057/0001982450?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "달러",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T06:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[하드웨어·웨어러블] 퀄컴 7,800만 달러 인수 승인…스마트안경 ‘눈짓...",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-12-13T07:14:00.000Z",
+     "link": "http://coinreaders.com/278354"
+    },
+    {
+     "title": "주말 금시세와 국제 금값 3,720달러, 디지털 금 시장은?",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-13T06:36:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635870"
+    },
+    {
+     "title": "스카라무치 “비트코인 3만달러 초반 하락도 가능”",
+     "press": "decenter.kr",
+     "publishedAt": "2026-12-13T06:08:00.000Z",
+     "link": "https://www.decenter.kr/article/20126022?ref=naverdc"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1345,
-  "matched": 571,
-  "avgLeadMin": 565,
+  "flagged": 1346,
+  "matched": 577,
+  "avgLeadMin": 562,
   "recent": [
+   {
+    "keyword": "기프트",
+    "hitKeyword": "기프트 선발 경쟁",
+    "hitAt": "2026-12-13T16:30:00+09:00",
+    "leadMin": 1082
+   },
+   {
+    "keyword": "세르비아",
+    "hitKeyword": "세르비아 공장 폭발",
+    "hitAt": "2026-12-13T16:30:00+09:00",
+    "leadMin": 117
+   },
+   {
+    "keyword": "페레이라 UFC 335",
+    "hitKeyword": "페레이라 역전 KO승",
+    "hitAt": "2026-12-13T16:30:00+09:00",
+    "leadMin": 117
+   },
+   {
+    "keyword": "페레이라 UFC 헤비급",
+    "hitKeyword": "페레이라 역전 KO승",
+    "hitAt": "2026-12-13T16:30:00+09:00",
+    "leadMin": 96
+   },
+   {
+    "keyword": "세르비아 폭발물 공장 폭발",
+    "hitKeyword": "세르비아 공장 폭발",
+    "hitAt": "2026-12-13T16:30:00+09:00",
+    "leadMin": 86
+   },
+   {
+    "keyword": "리벨리온",
+    "hitKeyword": "삼성 리벨리온 투자 추진",
+    "hitAt": "2026-12-13T16:30:00+09:00",
+    "leadMin": 16
+   },
    {
     "keyword": "g20",
     "hitKeyword": "G20 정상회의 개최",
@@ -521,42 +463,6 @@
     "hitKeyword": "김도영 6년차 최고액",
     "hitAt": "2026-12-13T15:30:00+09:00",
     "leadMin": 47
-   },
-   {
-    "keyword": "김도영 역대 최고액 8억원",
-    "hitKeyword": "김도영 6년차 최고액",
-    "hitAt": "2026-12-13T15:30:00+09:00",
-    "leadMin": 26
-   },
-   {
-    "keyword": "약수역 돌진 운전자 영장심사",
-    "hitKeyword": "약수역 돌진 진술 번복",
-    "hitAt": "2026-12-13T15:30:00+09:00",
-    "leadMin": 26
-   },
-   {
-    "keyword": "굿파트너 2",
-    "hitKeyword": "굿파트너2 불륜 반전",
-    "hitAt": "2026-12-13T15:30:00+09:00",
-    "leadMin": 26
-   },
-   {
-    "keyword": "약수역 돌진 60대 운전자",
-    "hitKeyword": "약수역 돌진 진술 번복",
-    "hitAt": "2026-12-13T15:30:00+09:00",
-    "leadMin": 6
-   },
-   {
-    "keyword": "20대 일자리 감소",
-    "hitKeyword": "20대 불법 녹음 집유",
-    "hitAt": "2026-12-13T15:00:00+09:00",
-    "leadMin": 3020
-   },
-   {
-    "keyword": "20대 졸업생 고등학교 침입",
-    "hitKeyword": "20대 불법 녹음 집유",
-    "hitAt": "2026-12-13T15:00:00+09:00",
-    "leadMin": 962
    }
   ]
  }
