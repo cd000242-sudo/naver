@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T14:26:44.132Z",
+ "builtAt": "2026-12-13T14:36:47.504Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,44 +11,68 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "기프트",
+   "keyword": "레오 14세 추기경 임명",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 4,
+   "articles90": 10,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T13:14:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-13T13:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "홈런 타자도, 홈런 맞은 투수도 활짝 웃는 김우빈표 낭만 야구 ('기프트...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-13T13:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000498134"
+     "title": "레오 14세 첫 추기경 인선… 뉴욕·파리대교구장 등 7명",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-12-13T14:06:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=564326"
     },
     {
-     "title": "'C급 투수' 차빈, 홈런 한방에 역전…타자는 'A급'('기프트')[셀럽캡처]",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-13T13:20:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797167860532539006"
+     "title": "레오 14세 교황, 즉위 후 첫 추기경 7명 임명…한국은 미포함",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-13T14:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312343?sid=104"
     },
     {
-     "title": "'기프트' 김우빈, C등급 차빈의 숨은 재능 발견…타자로 장외 홈런",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-13T13:18:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789469"
+     "title": "레오 14세, 교황 즉위 후 첫 추기경 임명…7명에 한국은 미포함",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-13T13:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005365181?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1401,
-  "matched": 615,
-  "avgLeadMin": 546,
+  "flagged": 1402,
+  "matched": 619,
+  "avgLeadMin": 557,
   "recent": [
+   {
+    "keyword": "미노이, 저격 논란 경찰서 안 가려고",
+    "hitKeyword": "김수민 저격 논란 사과",
+    "hitAt": "2026-12-13T23:30:00+09:00",
+    "leadMin": 4488
+   },
+   {
+    "keyword": "현대건설 GS칼텍스 8연승 저지",
+    "hitKeyword": "GS칼텍스 첫 연패",
+    "hitAt": "2026-12-13T23:30:00+09:00",
+    "leadMin": 4267
+   },
+   {
+    "keyword": "김승현 딸 상견례 고민",
+    "hitKeyword": "김승현 딸 결혼 발표",
+    "hitAt": "2026-12-13T23:30:00+09:00",
+    "leadMin": 84
+   },
+   {
+    "keyword": "김장훈 소개팅",
+    "hitKeyword": "미우새 김장훈 소개팅",
+    "hitAt": "2026-12-13T23:30:00+09:00",
+    "leadMin": 84
+   },
    {
     "keyword": "윤문식",
     "hitKeyword": "윤문식 자녀 재산 증여",
@@ -84,30 +108,6 @@
     "hitKeyword": "이원석 이혼 고백",
     "hitAt": "2026-12-13T23:00:00+09:00",
     "leadMin": 3
-   },
-   {
-    "keyword": "박진영 배우",
-    "hitKeyword": "최유리 콘서트 박진영 등장",
-    "hitAt": "2026-12-13T22:30:00+09:00",
-    "leadMin": 4479
-   },
-   {
-    "keyword": "삼성전자",
-    "hitKeyword": "삼성전자 리벨리온 투자 검토",
-    "hitAt": "2026-12-13T22:30:00+09:00",
-    "leadMin": 24
-   },
-   {
-    "keyword": "트럼프 소년범 처벌 강화",
-    "hitKeyword": "트럼프 처벌 강화 촉구",
-    "hitAt": "2026-12-13T22:00:00+09:00",
-    "leadMin": 739
-   },
-   {
-    "keyword": "사랑이 온다",
-    "hitKeyword": "사랑이 온다",
-    "hitAt": "2026-12-13T22:00:00+09:00",
-    "leadMin": 84
    }
   ]
  }
