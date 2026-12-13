@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T16:07:21.502Z",
+ "builtAt": "2026-12-13T16:17:26.234Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -48,7 +48,7 @@
     "google"
    ],
    "articles90": 10,
-   "recent20": 1,
+   "recent20": 0,
    "press": 9,
    "firstArticleAt": "2026-12-13T14:56:00.000Z",
    "exclusive": false,
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
+   "articles90": 5,
+   "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-13T14:38:00.000Z",
+   "firstArticleAt": "2026-12-13T15:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -136,39 +136,6 @@
      "press": "ksilbo.co.kr",
      "publishedAt": "2026-12-13T15:04:00.000Z",
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075072"
-    }
-   ]
-  },
-  {
-   "keyword": "잔 차파크 첫 우승",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-13T14:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'감격의 첫 우승' 차파크 \"아내 응원 덕에 버텼다\"[PBA]",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-13T15:06:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945272"
-    },
-    {
-     "title": "[ST포토] PBA 첫 트로피 들어올린 잔 차파크",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-13T14:40:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110353445154"
-    },
-    {
-     "title": "[ST포토] 잔 차파크, 첫 우승 트로피 세리머니",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-13T14:38:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110353290021"
     }
    ]
   }
