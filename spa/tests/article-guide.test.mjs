@@ -126,3 +126,11 @@ test('편집자 추천 한 줄과 주제별 제안이 함께 있을 때 모든 �
     assert.equal((html.match(/<option /g) || []).length,4);
     assert.ok(html.includes('편집자 제목입니다'));
 });
+
+test('시술 비용 질문은 단위·포함 내역과 동일 조건 비교가 본문과 장면에 이어진다', () => {
+    const { buildArticleGuide, articlePrompt, imagePrompt } = api();
+    const plan = buildArticleGuide({keyword:'올리디아 가격'});
+    assert.match(articlePrompt(plan), /1회.*용량.*총액/);
+    assert.match(imagePrompt(plan), /견적/);
+    assert.doesNotMatch(articlePrompt(plan), /가격」를/);
+});

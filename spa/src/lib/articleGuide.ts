@@ -81,7 +81,7 @@ function visualSubject(topic: string) {
         [/드레스|착장|코디/, '소재의 결이나 옷의 윤곽'], [/결혼|웨딩/, '예식장 통로와 꽃 장식'], [/축제|벚꽃/, '축제장 진입로와 계절 풍경'], [/주차/, '차량 진입로와 주차 구획'],
         [/이벤트|경품/, '포장된 선물과 일정표'], [/레시피|만드는 법/, '완성 요리와 주재료'], [/주가|배당/, '기업 자료철과 계산기'],
         [/축구/, '축구공과 잔디'], [/야구/, '야구공과 글러브'], [/드라마|영화/, '빈 관람석과 스크린 불빛'],
-        [/오류|연결/, '작업 중인 기기와 입력 도구'], [/시술|필러|올리디아/, '용량을 대조하는 무지 용기'],
+        [/오류|연결/, '작업 중인 기기와 입력 도구'],
     ] as const;
     return subject.find(([pattern]) => pattern.test(topic))?.[1];
 }
@@ -126,7 +126,7 @@ export function buildArticleGuide(input: ArticleInput) {
     const question = readerQuestion(keyword, topic, questions, angle.sections[0][0]);
     return {
         keyword, headline, related, autocomplete, questions, comparison, titles, drafts, sections, cover, direction, question,
-        search: '제목에 「' + keyword + '」를 자연스럽게 넣으세요. 우선 확인할 내용은 ‘' + (include[0] || angle.include[0]) + '’입니다. ' +
+        search: '「' + keyword + '」 검색 의도가 제목에 드러나게 쓰세요. 우선 확인할 내용은 ‘' + (include[0] || angle.include[0]) + '’입니다. ' +
             (followUp ? '연관 질문은 「' + followUp + '」에서 하나만 골라 본문에 연결하세요.' : '같은 검색어를 소제목마다 반복하지 마세요.'),
         difference: '비슷한 글의 도입과 소제목을 열어 ‘' + (include[1] || angle.include[1]) + '’까지 답했는지 대조하세요. 설명이 부족할 때만 표나 사례로 보완하세요. 제목만 보고 본문에 없다고 단정하지 마세요.',
         opening: '「' + keyword + '」에 대해 제목에서 약속한 답을 첫 문단에 담으세요. ' + angle.opening,
@@ -174,7 +174,7 @@ export function articlePrompt(g: ArticlePlan, title?: string) {
         '【문장형 소제목과 전개 순서】\n' + g.sections.map((s, i) => numbered(i, s.heading) + '\n' + s.body).join('\n'),
         '마무리 — 확인된 사실과 구분해 내 관점 한 문단을 쓰고 첫 장면으로 돌아오세요. ' + g.close,
         rows('작성 전 확인', g.checks), rows('공식 자료 후보', g.official), rows('원문 확인용 · 발행일과 사건일 구분', g.sources),
-        '【이미지 추천】\n대표 — ' + g.cover + '\n' + g.sections.map((s, i) => numbered(i, s.heading + ' 아래 · ' + s.scene)).join('\n'),
+        '【이미지 추천】\n대표 — ' + g.cover + '\n' + g.sections.map((s, i) => numbered(i, '「' + s.heading + '」 아래 · ' + s.scene)).join('\n'),
         rows('사진 원출처 확인용 · 외부 참고 자료', [g.imageInstruction, ...g.imageReference].filter(Boolean)), imageRights, imageRules,
         '최종 제목과 실제 소제목에 맞춰 대표 1장과 소제목별 1장씩 800×800 독립 이미지 프롬프트를 작성하세요. 각 장의 위치·구도·캡션과 이용 권한 확인 지점을 알려 주세요.',
         '금지 항목과 충돌하는 제안은 버리고 제목과 도입에서 약속한 답이 본문에 있는지 검수하세요. 없는 경험·수치·인용을 만들거나 검색 순위와 홈판 노출을 보장하지 마세요. 출처 링크와 미확인 항목은 원고 밖에 정리하세요.',
