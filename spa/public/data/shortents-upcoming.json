@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T10:55:26.638Z",
+ "builtAt": "2026-12-13T11:05:30.056Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,31 +8,95 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "복면가왕",
+   "keyword": "조희대 탄핵 반대 운동",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 5,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T09:35:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-13T09:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "휴일에도 '조희대 탄핵' 공방…여론전 본격화",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-13T11:00:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546965"
+    },
+    {
+     "title": "[뉴스추적] 조희대 탄핵 치열한 여론전…여는 '설득' 야는 '공감'",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-13T10:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982484?sid=100"
+    },
+    {
+     "title": "대법원장 탄핵 저지 장외 여론전 나선 국민의힘",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-13T10:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982483?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "내일 날씨 비 눈",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-13T09:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[날씨] 내일 전국 곳곳 비·눈…강원 산지 최대 40㎝ 폭설",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T11:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016496455?sid=102"
+    },
+    {
+     "title": "[날씨] 내일 오전까지 비…강원 산지 40㎝ 이상 폭설",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-13T10:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657146?sid=103"
+    },
+    {
+     "title": "[날씨] 강원 산간 폭설...남부, 내일 오전까지 비",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-13T10:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446173?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "이사배 나빌레라 정체",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-13T10:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "스키즈 현진·필릭스, 에이티즈 우영 메이크업한 이사배…'복면가왕' 1라...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-13T10:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498130"
+    },
     {
      "title": "이사배, '나빌레라'였다…결국 1R 탈락 \"음악은 제 인생\" ('복면가왕') [...",
      "press": "tvreport.co.kr",
      "publishedAt": "2026-12-13T10:52:00.000Z",
      "link": "https://m.entertain.naver.com/article/213/0001411635"
-    },
-    {
-     "title": "장원영·이민정까지 소환..복면 가수 정체는 유명 유튜버? [복면가왕][별...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-13T10:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495106"
     },
     {
      "title": "복면가왕 나빌레라 정체는 이사배",
@@ -47,13 +111,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-13T09:27:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-13T09:50:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "4연승을 이끈 신구 조화, 이주영 “건아 형이랑 밥 못 먹지만...”",
+     "press": null,
+     "publishedAt": "2026-12-13T10:56:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/065/0000306143"
+    },
     {
      "title": "라건아 KBL 역대 최다 필드골 성공 1위 등극…한국가스공사, KCC 꺾고 4연...",
      "press": "stoo.com",
@@ -65,28 +135,27 @@
      "press": null,
      "publishedAt": "2026-12-13T10:39:00.000Z",
      "link": "https://m.sports.naver.com/basketball/article/065/0000306140"
-    },
-    {
-     "title": "[경기 후] 대승 거둔 한국가스공사 강혁 감독 \"이주영 슛 쏠 때마다 웃음...",
-     "press": "basketkorea.com",
-     "publishedAt": "2026-12-13T10:15:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/351/0000089978"
     }
    ]
   },
   {
-   "keyword": "한준호 문자 상대 청와대 아니다",
+   "keyword": "한준호 문자 상대청와대 아니다",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T09:27:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T10:28:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "'한준호 논란' 속 임명 가능성에 무게…與, 청문보고서 채택수순(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T10:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016496454?sid=100"
+    },
     {
      "title": "한동훈 “한준호 허언증이 청와대로 전염…말이 되는 소릴 하라”",
      "press": "kyeonggi.com",
@@ -98,54 +167,90 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-13T10:29:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005454634?sid=100"
-    },
-    {
-     "title": "청와대 \"한준호와 문자 나눈 상대, 청와대 관계자 아냐\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-13T10:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541818?sid=100"
     }
    ]
   },
   {
-   "keyword": "국힘 총사퇴 주장",
+   "keyword": "하나은행 KB 7연승 저지",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T09:28:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-13T09:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국힘, ‘조희대 탄핵 반대’ 범국민 서명운동…규탄대회 등 전방위 여론...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-13T10:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836677?sid=100"
+     "title": "최하위 하나은행, KB 7연승 저지-진안 트리플더블 맹활약",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-13T10:28:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96879"
     },
     {
-     "title": "거리로 나간 오세훈 \"신속 기각\"…국힘 '탄핵 반대' 총공세",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-13T09:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525342?sid=100"
+     "title": "'진안 트리플 더블' 최하위 하나은행, 선두 KB 7연승 저지",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-13T09:58:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110349546736"
     },
     {
-     "title": "국힘 “헌재, 사법장악 광기 막아야… 신속 기각을” [대법원장 탄핵소...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-13T09:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182699?sid=100"
+     "title": "[농구] '꼴찌' 하나은행, 선두 KB 7연승 저지… 진안 트리플 더블",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-13T09:52:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457138"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1362,
-  "matched": 583,
-  "avgLeadMin": 540,
+  "flagged": 1364,
+  "matched": 590,
+  "avgLeadMin": 539,
   "recent": [
+   {
+    "keyword": "정관장 3연승 선두",
+    "hitKeyword": "정관장 5연패 탈출",
+    "hitAt": "2026-12-13T20:00:00+09:00",
+    "leadMin": 1433
+   },
+   {
+    "keyword": "광주, K리그1 잔류 확정",
+    "hitKeyword": "광주 K리그1 잔류",
+    "hitAt": "2026-12-13T20:00:00+09:00",
+    "leadMin": 1172
+   },
+   {
+    "keyword": "SK 정관장 승리",
+    "hitKeyword": "정관장 5연패 탈출",
+    "hitAt": "2026-12-13T20:00:00+09:00",
+    "leadMin": 206
+   },
+   {
+    "keyword": "SK, 정관장 제압",
+    "hitKeyword": "정관장 5연패 탈출",
+    "hitAt": "2026-12-13T20:00:00+09:00",
+    "leadMin": 156
+   },
+   {
+    "keyword": "SK 정관장 제압",
+    "hitKeyword": "정관장 5연패 탈출",
+    "hitAt": "2026-12-13T20:00:00+09:00",
+    "leadMin": 135
+   },
+   {
+    "keyword": "복면가왕 황금 마스크",
+    "hitKeyword": "복면가왕 황금마스크 2회",
+    "hitAt": "2026-12-13T20:00:00+09:00",
+    "leadMin": 75
+   },
+   {
+    "keyword": "복면가왕",
+    "hitKeyword": "복면가왕 황금마스크 2회",
+    "hitAt": "2026-12-13T20:00:00+09:00",
+    "leadMin": 15
+   },
    {
     "keyword": "양준혁 최준석",
     "hitKeyword": "양준혁 딸 손녀 오해",
@@ -163,48 +268,6 @@
     "hitKeyword": "서승재 김원호 2연패",
     "hitAt": "2026-12-13T18:30:00+09:00",
     "leadMin": 25
-   },
-   {
-    "keyword": "500만원 3명 중 구조조정",
-    "hitKeyword": "직장인 구조조정 불안",
-    "hitAt": "2026-12-13T18:30:00+09:00",
-    "leadMin": 25
-   },
-   {
-    "keyword": "서승재-김원호 BWF 우승",
-    "hitKeyword": "서승재 김원호 2연패",
-    "hitAt": "2026-12-13T18:30:00+09:00",
-    "leadMin": 5
-   },
-   {
-    "keyword": "강원 산지 폭설",
-    "hitKeyword": "강원 산지 습설 예보",
-    "hitAt": "2026-12-13T18:30:00+09:00",
-    "leadMin": 5
-   },
-   {
-    "keyword": "UFC",
-    "hitKeyword": "페레이라 UFC KO승",
-    "hitAt": "2026-12-13T18:00:00+09:00",
-    "leadMin": 287
-   },
-   {
-    "keyword": "약수역 돌진 운전자 구속",
-    "hitKeyword": "약수역 돌진 운전자 구속",
-    "hitAt": "2026-12-13T18:00:00+09:00",
-    "leadMin": 25
-   },
-   {
-    "keyword": "약수역 돌진 60대 구속",
-    "hitKeyword": "약수역 돌진 운전자 구속",
-    "hitAt": "2026-12-13T18:00:00+09:00",
-    "leadMin": 15
-   },
-   {
-    "keyword": "아이브 앙코르 콘서트 포스터 공개",
-    "hitKeyword": "다비치 콘서트 개사",
-    "hitAt": "2026-12-13T17:30:00+09:00",
-    "leadMin": 3049
    }
   ]
  }
