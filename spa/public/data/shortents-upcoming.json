@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T12:15:57.535Z",
+ "builtAt": "2026-12-13T12:26:01.711Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 28,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 시국선언 확산",
+   "keyword": "삼성전자",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-13T10:46:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-13T11:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대자보에서 거리로 나서는 대학생들…대법원장 탄핵소추 사흘 만에 109개...",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-13T12:10:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=326341"
+     "title": "삼성전자·SK하이닉스, 마이크론과 차별화된 성장 주목…메모리 반도체...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-13T12:18:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851698"
     },
     {
-     "title": "불붙는 ‘탄핵 여론전’…여권, “탄핵은 책무”·야 “범국민 서명운동...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-13T12:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312271?sid=100"
+     "title": "삼성전자, 美 차세대 반도체 수출통제…TSMC와 기술 조달 여건 차이",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-13T11:40:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065612894261544"
     },
     {
-     "title": "중학생까지 시국선언… \"교과서에서 배운 삼권분립 흔들려\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-13T12:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457144"
+     "title": "삼성전자, K-팹리스 리벨리온에 2억달러 지분 투자 검토",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-13T11:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002449363?sid=105"
     }
    ]
   },
   {
-   "keyword": "ai 에이전트",
+   "keyword": "축제",
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T10:46:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-13T11:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "GPT-6.3 아스트라, 크롬 공격 시험 통과율 60%에서 90%로…오픈AI 제한 강...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-13T12:10:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182883"
+     "title": "올해 마산가고파국화축제 95만명 발길",
+     "press": "gnmaeil.com",
+     "publishedAt": "2026-12-13T12:24:00.000Z",
+     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=600843"
     },
     {
-     "title": "AI 종말론에 빠진 사회에 일침…\"막연한 공포 대신 협업 구조 다듬어야...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T12:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014380601?sid=101"
+     "title": "상주 농특산물 활용 '복 한 그릇 축제' 제안",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-13T12:24:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568197"
     },
     {
-     "title": "SKT, AI 추천 기술 세계 무대서 잇단 성과…NeurIPS·CIKM 논문 채택",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-13T11:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165892?sid=105"
+     "title": "‘2026 함평 겨울빛축제’ 18일 개막..오는 31일까지 계속",
+     "press": "ysmbc.co.kr",
+     "publishedAt": "2026-12-13T11:52:00.000Z",
+     "link": "https://ysmbc.co.kr/NewsArticle/1550021"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-13T10:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "세르비아 폭발 사상자 천 8백 명 규모…고의 폭발 가능성도",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-13T12:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312276?sid=104"
+    },
     {
      "title": "세르비아 군수 공장 연쇄폭발…사망자 13명·부상자 1700명",
      "press": "news1.kr",
@@ -97,56 +103,82 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-13T11:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001211333?sid=104"
-    },
-    {
-     "title": "세르비아 폭발 사고 사망자 13명으로 증가···시신 2구 추가 발견",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-13T11:16:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780614"
     }
    ]
   },
   {
-   "keyword": "축제",
+   "keyword": "ai 에이전트",
    "sources": [
     "google"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-13T10:48:00.000Z",
+   "firstArticleAt": "2026-12-13T11:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘2026 함평 겨울빛축제’ 18일 개막..오는 31일까지 계속",
-     "press": "ysmbc.co.kr",
-     "publishedAt": "2026-12-13T11:52:00.000Z",
-     "link": "https://ysmbc.co.kr/NewsArticle/1550021"
+     "title": "클럼엘, 풀스택 AI 보안 '클럼잇 시큐리티 플랫폼' 출시...\"글로벌 시장...",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-13T12:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002449364?sid=105"
     },
     {
-     "title": "올해 마산가고파국화축제 95만 명 방문…방문객 1215억 썼다",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-13T11:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219697?sid=102"
+     "title": "GPT-6.3 아스트라, 크롬 공격 시험 통과율 60%에서 90%로…오픈AI 제한 강...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-13T12:10:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182883"
     },
     {
-     "title": "화천산천어축제 실내 얼음조각 광장 26일 개장",
-     "press": "mbceg.co.kr",
-     "publishedAt": "2026-12-13T11:14:00.000Z",
-     "link": "https://www.mbceg.co.kr/post/142907"
+     "title": "AI 종말론에 빠진 사회에 일침…\"막연한 공포 대신 협업 구조 다듬어야...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-13T12:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014380601?sid=101"
     }
    ]
   },
   {
-   "keyword": "류화영, 결혼 3개월 만에 남편 직업 공개",
+   "keyword": "앨리스 황, 퇴사 후에도 지휘",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T11:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"앨리스 황, 퇴임 후에도 중국서 메가스피드 실질 지배\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-13T12:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855645?sid=104"
+    },
+    {
+     "title": "'스캔들' 후 자취 감춘 앨리스 황 알고보니…\"뒤에서 계속 지휘\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-13T11:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005365173?sid=104"
+    },
+    {
+     "title": "'젠슨 황과 불륜' 앨리스 황, 퇴사 후에도 메가스피드 보스였다",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-13T11:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167740?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "류화영, 결혼 3개월 만 남편 직업 공개",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T10:52:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-13T11:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -157,7 +189,7 @@
      "link": "http://www.stoo.com/article.php?aid=110349881639"
     },
     {
-     "title": "티아라 출신 류화영, 결혼 3개월 만에 남편 직업 공개…“요식업 하는 ...",
+     "title": "티아라 출신 류화영, 결혼 3개월 만에 신혼 일상…“요식업 하는 남편 ...",
      "press": "sportsseoul.com",
      "publishedAt": "2026-12-13T11:22:00.000Z",
      "link": "https://m.entertain.naver.com/article/468/0001287410"
@@ -169,11 +201,75 @@
      "link": "https://www.wikitree.co.kr/articles/1182869"
     }
    ]
+  },
+  {
+   "keyword": "데이터 센터",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T11:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“美 투자, 데이터센터 정책 내놓기 전까지 관망 필요” [투자 고수]",
+     "press": "segye.com",
+     "publishedAt": "2026-12-13T12:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182737?sid=101"
+    },
+    {
+     "title": "엔비디아 사태·AI 해킹 이어 너마저…데이터센터, 줄줄이 건설 중단에...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-13T11:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736342?sid=104"
+    },
+    {
+     "title": "AI 거품 붕괴론의 함정…엔비디아 비관론 쏟아지는데 실제 데이터는 달...",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-12-13T11:02:00.000Z",
+     "link": "http://coinreaders.com/278361"
+    }
+   ]
+  },
+  {
+   "keyword": "서울대 성명 발표",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T11:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울대 학생회 “민주주의는 절제 위에 선다” 曺탄핵 반대…일부선 “...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-13T11:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769380?sid=102"
+    },
+    {
+     "title": "로스쿨생 공동성명·서울대 시국선언…'조희대 탄핵' 반발(종합)",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-13T11:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219690?sid=102"
+    },
+    {
+     "title": "서울대 총학생회 \"대법원장 첫 직무정지 과정 우려\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-13T11:00:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546974"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1379,
+  "flagged": 1384,
   "matched": 599,
   "avgLeadMin": 547,
   "recent": [
