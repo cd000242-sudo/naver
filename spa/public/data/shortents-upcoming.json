@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T20:49:00.316Z",
+ "builtAt": "2026-12-13T20:59:04.300Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 10,
    "recent20": 3,
-   "press": 8,
+   "press": 10,
    "firstArticleAt": "2026-12-13T20:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "트럼프 \"이재명 대통령 만날 것\"…G20 계기 한미 정상회담 주목",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-13T20:56:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467393"
+    },
+    {
+     "title": "트럼프 “李대통령 많이 좋아해…좋은 관계 맺고 있다”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-13T20:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839695?sid=100"
+    },
+    {
      "title": "트럼프 “韓 이재명 대통령 만날 것…우리는 좋은 관계”[1일1트]",
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-13T20:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002736376?sid=104"
-    },
-    {
-     "title": "트럼프 “李대통령 좋아한다, 만날 것”…핵잠·전작권 논의할 듯",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-13T20:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572256?sid=100"
-    },
-    {
-     "title": "트럼프 \"이재명 대통령 만날 것…우리는 좋은 관계\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-13T20:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410236?sid=104"
     }
    ]
   },
@@ -48,12 +48,18 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-13T19:22:00.000Z",
+   "firstArticleAt": "2026-12-13T19:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "운전석 비운 '자율주행택시'…서울 상암서 운행",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T20:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935908?sid=102"
+    },
     {
      "title": "제조 넘어 호출·배차까지… 현대차 ‘무인 로보택시’ 서울 달린다",
      "press": "seoul.co.kr",
@@ -65,12 +71,6 @@
      "press": "donga.com",
      "publishedAt": "2026-12-13T19:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003769490?sid=102"
-    },
-    {
-     "title": "현대차·기아 '셔클', 상암 무인 자율주행택시 호출·관제 맡는다",
-     "press": "electimes.com",
-     "publishedAt": "2026-12-13T19:22:00.000Z",
-     "link": "https://www.electimes.com/news/articleView.html?idxno=376009"
     }
    ]
   }
