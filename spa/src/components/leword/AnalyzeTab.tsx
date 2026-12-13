@@ -21,6 +21,7 @@ import TrendSparkline from './TrendSparkline';
 import DemandChartModal, { pickChartSeries } from './DemandChartModal';
 import { naverSearchUrl } from './preemptionMeta';
 import TrendCsvPanel from './TrendCsvPanel';
+import ArticleGuide from './shared/ArticleGuide';
 
 /**
  * 키워드 분석 — 검색량·문서수·상품수·연관 키워드.
@@ -121,6 +122,7 @@ function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
     /** 그래프 확대(사장님 지시 2026-08-23 "그래프 클릭하면 크게 볼 수 있게"). */
     const [chartOpen, setChartOpen] = useState(false);
     const [expState, setExpState] = useState<'idle' | 'loading' | 'done'>('idle');
+    const [ideas, setIdeas] = useState<{ status: 'idle' | 'loading' | 'done' | 'error'; list?: KinPostIdea[]; message?: string }>({ status: 'idle' });
     /** 파고든 경로 — 어디서 여기까지 왔는지 되짚어 갈 수 있게. */
     const [trail, setTrail] = useState<string[]>([]);
 
@@ -138,6 +140,7 @@ function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
          */
         const ticket = ++runTicket.current;
         setLoading(true);
+        setIdeas({ status: 'idle' });
         setError({});
         const response = await analyzeKeyword(trimmed);
         if (ticket !== runTicket.current) return;
@@ -145,6 +148,10 @@ function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
         if (response.usage) setUsage(response.usage);
         if (response.ok && response.data) {
             setResult(response.data);
+            // 직접 검색·다른 탭·더 파기 모두 이전 주제의 보충 검색어를 새 안내에 섞지 않는다.
+            setExtraExp([]);
+            setWidenedFrom(null);
+            setExtraDone(false);
             setExpDocs({});
             docsAsked.current = new Set();
             setExpState('idle');
@@ -300,27 +307,24 @@ function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
      * '주민세 미납 조회' · '인상주의를 넘어 예매' 둘 다 그랬고, 그래서 표가
      * 통째로 비었다. 자동완성은 같은 주제로 뻗으므로 그걸로 채운다.
      */
-    const expFor = useRef<string>('');
     useEffect(() => {
         if (!result) return;
-        if (expFor.current === result.keyword) return;
         /*
          * **늘 부른다**(2026-08-23 방향 수정). 처음엔 확장어가 얇을 때만 불렀는데,
          * 사장님이 원하는 건 가지 뻗기다 — "조금이라도 연관된 키워드를 알려주면
          * 관련된 걸 가지로 뻗어나가면서 전혀 관련 없는 키워드라도 황금키워드
          * 발굴이 될 거 아냐." 그러니 충분해 보여도 가지를 더 준다.
          */
-        expFor.current = result.keyword;
+        const ticket = runTicket.current;
         let cancelled = false;
-        setExtraDone(false);
         fetchKeywordExpansions(result.keyword).then((res) => {
-            if (!cancelled) setExtraDone(true);
-            if (cancelled || !res.ok || !res.data) return;
+            if (cancelled || ticket !== runTicket.current || !res.ok || !res.data) return;
             setExtraExp(res.data.items.map((item) => ({
                 keyword: item.keyword, searchVolume: item.searchVolume, drifted: item.drifted,
             })));
             setWidenedFrom(res.data.widenedFrom);
-        }).catch(() => { if (!cancelled) setExtraDone(true); /* 보충이 없어도 표는 그대로 */ });
+        }).catch(() => { /* 보충이 없어도 원래의 연관어로 안내한다. */ })
+            .finally(() => { if (!cancelled && ticket === runTicket.current) setExtraDone(true); });
         return () => { cancelled = true; };
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [result]);
@@ -330,13 +334,6 @@ function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
         if (!result || !next.trim()) return;
         setTrail((prev) => [...prev, result.keyword].slice(-6));
         setKeyword(next);
-        // 새 검색어의 문서수를 다시 재도록 잠금을 푼다.
-        docsAsked.current = new Set();
-        expFor.current = '';
-        setExpDocs({});
-        setExtraExp([]);
-        setWidenedFrom(null);
-        setExpState('idle');
         void run(next);
     };
 
@@ -348,9 +345,9 @@ function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
      * SEO 제목·홈판 제목이 같이 온다 — 셋이 한 자리에서 풀린다.
      * 앱(본인 구독)으로만 만든다(사장님 결정 2026-09-16 "브리지 전용") — 사이트에는 구독 토큰이 없다.
      */
-    const [ideas, setIdeas] = useState<{ status: 'idle' | 'loading' | 'done' | 'error'; list?: KinPostIdea[]; message?: string }>({ status: 'idle' });
     const makeIdeas = async () => {
-        if (!result || ideas.status === 'loading') return;
+        if (!result || loading || ideas.status === 'loading') return;
+        const ticket = runTicket.current;
         setIdeas({ status: 'loading' });
         const context = boardRow?.whySearch?.text || '';
         const viaApp = await bridgePostIdeas({
@@ -359,6 +356,7 @@ function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
             context,
             provider: String(loadUserKeys().aiProvider || ''),
         });
+        if (ticket !== runTicket.current) return;
         if (viaApp.status === 'ok') {
             const usable = usablePostIdeas(viaApp.ideas);
             setIdeas(usable.length > 0
@@ -370,6 +368,7 @@ function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
     };
     // 보드 지식인 실측(조회수 포함)이 있으면 그것이 우선이다 — API 는 조회수를 못 준다.
     const kinList = (boardRow?.kinTop?.length ? boardRow.kinTop : result?.kinTop) || [];
+    const guideRelated = expansionRows.filter(row => row.tier === 1 && !row.drifted).slice(0, 8).map(row => row.keyword);
 
     return (
         <>
@@ -573,9 +572,9 @@ function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
                           */}
                         <div className="lw-analyze-ideas">
                             <div className="lw-analyze-ideas-head">
-                                <b>이 키워드로 뭘 쓸까</b>
-                                <span>왜 나오는 말인지 · 누가 왜 누르는지 · 검색용 제목과 홈판 제목까지</span>
-                                <button type="button" onClick={() => { void makeIdeas(); }} disabled={ideas.status === 'loading'}>
+                                <b>내 구독 AI로 글감 더 받기</b>
+                                <span>선택 사항입니다. 만든 검색용·홈판용 제목은 아래 작성 안내에도 반영됩니다.</span>
+                                <button type="button" onClick={() => { void makeIdeas(); }} disabled={loading || ideas.status === 'loading'}>
                                     {ideas.status === 'loading' ? '만드는 중…' : ideas.status === 'done' ? '다시 만들기' : '글감·제목 만들기'}
                                 </button>
                             </div>
@@ -598,6 +597,17 @@ function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
                             {Object.entries(result.sources).map(([, label]) => label).join(' · ')}
                         </p>
                     </section>
+
+                    {!loading && (
+                        <ArticleGuide
+                            key={result.keyword}
+                            keyword={result.keyword}
+                            related={guideRelated}
+                            comparisons={[result.keyword, ...guideRelated].map(query => ({ query, titles: expTitles[query] }))}
+                            questions={kinList.map(q => q.title).filter(title => expansionTier(title, result.keyword) === 1).slice(0, 5)}
+                            titles={ideas.list?.flatMap(idea => [idea.seo, idea.home]) ?? []}
+                        />
+                    )}
 
                     {kinList.length > 0 && (
                         <section className="lw-panel" aria-label="지식인 질문">

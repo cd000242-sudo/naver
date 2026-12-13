@@ -1,6 +1,5 @@
 // Writing-guide frame (2026-11-08, owner: "cards with and without 'must include / must avoid' look inconsistent").
-// Every benchmark card draws the same guide frame; a card whose guide has not been made yet shows an empty
-// frame with one status label. Nothing is invented: no filler sentence stands in for a missing guide.
+// AdSense keeps the original pending frame. Homefeed always has a separate editorial plan, even without stored AI text.
 import fs from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -19,7 +18,7 @@ const READY = {
     mustAvoid: ['확인되지 않은 지급액'],
 };
 const text = (html) => html.replace(/<[^>]+>/g, '|').replace(/\|+/g, '|').replace(/^\||\|$/g, '');
-const headings = (html) => [...html.matchAll(/<h4>([^<]*)<\/h4>/g)].map((m) => m[1]);
+const headings = (html) => [...html.matchAll(/<h4\b[^>]*>([^<]*)<\/h4>/g)].map((m) => m[1]);
 // Wrapper classes only: the status-label class is the one thing allowed to differ between ready and pending cards.
 const classes = (html) => [...html.matchAll(/class="([^"]*)"/g)].map((m) => m[1]).filter((name) => name !== 'hfb-guide-empty').sort();
 
@@ -79,11 +78,11 @@ test('WritingGuideFrame: a ready card shows its own content and no pending label
     assert.ok(!html.includes(GUIDE_PENDING_TEXT));
 });
 
-test('both boards draw the guide through the shared frame and no longer skip the block', () => {
+test('homefeed always uses the article plan and AdSense retains its shared frame', () => {
     const home = read('../src/components/leword/homefeed/HomefeedBenchmarkCard.tsx');
     const ads = read('../src/components/leword/adsense/AdsenseBenchmarkBoard.tsx');
     for (const [name, src] of [['homefeed', home], ['adsense', ads]]) {
-        assert.match(src, /<WritingGuideFrame card=\{c\}\s*\/>/, name);
+        assert.match(src, name === 'homefeed' ? /<GuideContent guide=\{guide\}\s*\/>/ : /<WritingGuideFrame card=\{c\}\s*\/>/, name);
         assert.doesNotMatch(src, /c\.writingDirection\s*&&/, `${name}: the guide block must not be conditional`);
         assert.doesNotMatch(src, /mustInclude\??\.length\??\s*(>|\)\s*>)\s*0\s*\|\|/, `${name}: the include/avoid grid must not be conditional`);
     }
@@ -101,9 +100,11 @@ test('real homefeed card: a card with a guide and a card without one share the s
         const a = renderToStaticMarkup(React.createElement(Card, { candidate: withGuide }));
         const b = renderToStaticMarkup(React.createElement(Card, { candidate: without }));
         assert.ok(a.includes(READY.mustInclude[0]) && !a.includes(GUIDE_PENDING_TEXT));
-        const section = (html) => html.slice(html.indexOf('<div class="hfb-direction'), html.indexOf('<section aria-label="이 카드로 성과 내는 순서"'));
-        // The guide frame itself carries the four labels; the playbook line below it is counted in its own test.
-        assert.equal(section(b).split(GUIDE_PENDING_TEXT).length - 1, 4);
+        const section = (html) => html.slice(html.indexOf('<section aria-label="검색과 홈판 글쓰기 가이드"'), html.indexOf('<section aria-label="이 카드로 성과 내는 순서"'));
+        assert.ok(!section(b).includes(GUIDE_PENDING_TEXT));
+        assert.ok(section(b).includes('주제별 추천 구성'));
+        assert.ok(section(a).includes('네이버 자동완성'));
+        assert.ok(!section(b).includes('네이버 자동완성'));
         assert.deepEqual(headings(section(b)), headings(section(a)));
         assert.deepEqual(headings(section(a)).slice(0, 3), ['이렇게 쓰세요', '반드시 들어갈 내용', '넣지 않을 내용']);
     } finally {
@@ -134,11 +135,12 @@ function homefeedHtml(guide, check = []) {
     return renderToStaticMarkup(React.createElement(Card, { candidate }));
 }
 
-test('homefeed playbook: a card without a guide shows the pending label on "무엇을 쓸지" and no generic sentence', () => {
+test('homefeed playbook: a card without a guide uses its editorial plan', () => {
     fakeBrowser();
     try {
         const html = homefeedHtml(null);
-        assert.equal(stepText(html, '무엇을 쓸지'), GUIDE_PENDING_TEXT);
+        assert.match(stepText(html, '무엇을 쓸지'), /제목 x|키워드 x/);
+        assert.ok(!html.includes(GUIDE_PENDING_TEXT));
         assert.ok(!html.includes(GENERIC_HOMEFEED), 'the generic sentence must be gone from the whole card');
         assert.deepEqual(stepLabels(html), ['지금 쓸지', '무엇을 쓸지', '제목', '언제 올릴지', '발행 후']);
     } finally {
@@ -153,12 +155,12 @@ test('homefeed playbook: a card with a guide keeps the guide text; the line keep
         const html = homefeedHtml(guide, ['지급일 원문 확인']);
         const line = stepText(html, '무엇을 쓸지');
         assert.ok(line.includes(READY.writingDirection), line);
-        assert.ok(line.includes('&quot;반드시 들어갈 내용&quot; 2가지를 소제목으로 쓰세요'), line);
+        for (const item of READY.mustInclude) assert.ok(html.includes(item));
         assert.ok(!line.includes(GUIDE_PENDING_TEXT));
         assert.deepEqual(stepLabels(html), stepLabels(homefeedHtml(null)), 'same lines in the same order with or without a guide');
         // The other lines and the "작성 전 확인" line are not touched.
         assert.ok(stepText(html, '언제 올릴지').includes('저녁 6시~새벽 3시'));
-        assert.ok(stepText(html, '제목').includes('회차가 제목을 짓는 중입니다'));
+        assert.ok(stepText(html, '제목').includes('본문에서 답할 수 있는 제목'));
         assert.ok(stepText(html, '발행 후').includes('노출 추적에 등록'));
         assert.match(html, /<b>작성 전 확인<\/b> 지급일 원문 확인/);
     } finally {

@@ -179,7 +179,7 @@ export default function HomefeedBenchmarkBoard() {
     <div className="hfb-filter-bottom"><div className="hfb-categories" role="group" aria-label="분야">{categories.map(c=><button type="button" key={c} aria-pressed={category===c} onClick={()=>setCategory(c)}>{c} <small>{c==='전체'?view.candidates.length:(categoryCounts.get(c)??0)}</small></button>)}</div><input type="search" aria-label="벤치마크 소재 검색" placeholder="키워드·이야기 검색" value={query} onChange={e=>setQuery(e.target.value)}/></div>
    </div>
    <div className="hfb-shuffle"><button type="button" onClick={()=>{reshuffle();setLimit(12);}}>순서 섞기</button><small>{sort==='beginner'?'매시 정각 새 순서로 섞입니다 · 함께 쓴 채널이 적고 작성 안내가 있는 소재가 먼저':'매시 정각 새 순서로 섞입니다 · 실제 홈판 증거 · ★ 소재가 먼저'}</small></div>
-   <p className="hfb-legend">★는 최근 이틀 안에 벤치마크 채널 두 곳 이상이 함께 다룬 소재입니다. 홈판 노출 확인과는 별개이며, 제목은 작성용 제안입니다. 방금 새로 잡힌 소재는 다음 정기 수집(매시) 때 홈판 제목이 붙습니다.</p>
+   <p className="hfb-legend">★는 최근 이틀 안에 벤치마크 채널 두 곳 이상이 함께 다룬 소재입니다. 정기 AI 제목이 없는 카드에는 주제별 제목 초안 3개를 보여줍니다. 검색 순위와 홈판 노출은 보장되지 않습니다.</p>
    <Reveal stagger key={`${category}|${status}|${seed}`} className="hfb-list">{items.slice(0,limit).map(c=><HomefeedBenchmarkCard key={c.id} candidate={c} evidence={c.evidence} enrich={c.searchTargets[0]?enrich.get(enrichKey(c.searchTargets[0])):undefined} written={isWrittenCard(written.list,c)} onToggleWritten={()=>written.toggle(c)}/>)}</Reveal>
    {items.length===0 && <div className="hfb-empty"><strong>이 조건에 맞는 소재가 없습니다.</strong><button type="button" onClick={()=>{setCategory('전체');setStatus('all');setQuery('');}}>전체 소재 보기</button></div>}
    {items.length>limit&&<button type="button" className="hfb-more" onClick={()=>setLimit(n=>n+12)}>소재 더 보기 · {Math.min(limit,items.length)}/{items.length}</button>}

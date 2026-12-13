@@ -6,8 +6,9 @@ import type { HomefeedEvidence } from '../../../lib/homefeedEvidence.mjs';
 import type { AdsenseCard } from '../../../lib/adsenseBenchmarkModel.mjs';
 import type { KeywordEnrich } from '../../../lib/keywordEnrich.mjs';
 import { DemandBlock } from '../adsense/AdsenseDemand';
-import BenchmarkPlaybook, { DemandStep, guideLine, trackUrl } from '../shared/BenchmarkPlaybook';
-import WritingGuideFrame from '../shared/WritingGuideFrame';
+import BenchmarkPlaybook, { DemandStep, trackUrl } from '../shared/BenchmarkPlaybook';
+import { GuideContent } from '../shared/ArticleGuide';
+import { benchmarkInput, buildArticleGuide, cleanList } from '../../../lib/articleGuide';
 import BenchmarkSources from './BenchmarkSources';
 const monthDay=(day:string)=>{const m=/^\d{4}-(\d{2})-(\d{2})$/.exec(day||'');return m?`${Number(m[1])}/${Number(m[2])}`:day;};
 const LABELS = {'review-now':'지금 검토',verify:'추가 확인',stale:'시점 재검토'};
@@ -25,37 +26,38 @@ function CopyHeadline({text}:{text:string}) {
 // 소재 1개당 홈판 후킹형 제목 20개. 검색형은 없다 — 홈판은 제목이 멈추게 해야 한다.
 /** 앱이 즉석으로 지은 제목은 이 브라우저에만 기억한다 — 새로고침해도 다시 보이게(다음 회차가 붙이면 그쪽이 우선). */
 const MADE_KEY=(id:string)=>`leword.hfb.madeTitles.${id}`;
-function readMade(id:string):string[] {try {const v=JSON.parse(localStorage.getItem(MADE_KEY(id))||'null');return Array.isArray(v)?v.filter((t)=>typeof t==='string'):[];} catch {return [];}}
+function readMade(id:string):string[] {try {return cleanList(JSON.parse(localStorage.getItem(MADE_KEY(id))||'null'),20,120);} catch {return [];}}
 function MakeTitles({c,onMade}:{c:BenchmarkCandidate;onMade:(titles:string[])=>void}) {
  const [state,setState]=useState<'idle'|'loading'>('idle');
  const [note,setNote]=useState('');
  const make=async()=>{
   setState('loading');setNote('');
   const card={id:c.id,keyword:c.keyword,category:c.category||'',title:c.title||'',summary:c.summary||'',sourceTitles:(c.sources||[]).map((s:{title?:string})=>s?.title||'').filter(Boolean).slice(0,6),relatedKeywords:(c.relatedKeywords||[]).slice(0,8)};
-  const r=await bridgeBenchmarkTitles(card);
+  const r=await bridgeBenchmarkTitles(card).catch(()=>null);
   setState('idle');
-  if (r.status==='ok'&&r.result.titles.length) {try {localStorage.setItem(MADE_KEY(c.id),JSON.stringify(r.result.titles));} catch { /* 기억 못 해도 화면엔 보인다 */ } onMade(r.result.titles);return;}
+  if (!r) {setNote('앱 연결을 확인한 뒤 다시 시도해 주세요. 위 초안은 계속 쓸 수 있습니다.');return;}
+  const made=r.status==='ok'?cleanList(r.result.titles,20,120):[];
+  if (made.length) {try {localStorage.setItem(MADE_KEY(c.id),JSON.stringify(made));} catch { /* 기억 못 해도 화면엔 보인다 */ } onMade(made);return;}
   if (r.status==='ok') {setNote('검사를 통과한 제목이 없었습니다 — 한 번 더 눌러 주세요.');return;}
   if (r.status==='offline') {setNote('PC 에서 LEWORD 앱을 켜 두면 내 구독 AI 로 바로 만듭니다 — 앱을 켠 뒤 다시 눌러 주세요.');return;}
   if (r.status==='outdated') {setNote('LEWORD 앱이 구버전이라 이 기능이 없습니다 — 앱을 최신 버전으로 업데이트해 주세요.');return;}
   setNote(r.message||'만들지 못했습니다 — 잠시 뒤 다시 눌러 주세요.');
  };
- return <div className="hfb-title-empty"><p>이 소재는 아직 회차가 제목을 짓지 못했습니다.</p>
+ return <div className="hfb-title-empty"><p>정기 수집 때 일부 소재에만 AI 제목이 붙습니다. 위 초안은 소재에서 뽑은 제안입니다. 다른 제목이 필요하면 PC에서 LEWORD 앱을 켜고 내 구독 AI로 만들어 보세요.</p>
   <button type="button" className="hfb-title-make" disabled={state==='loading'} onClick={()=>void make()}>{state==='loading'?'제목 만드는 중… (약 1~2분)':'지금 제목 만들기 · 내 구독 AI'}</button>
   {note&&<small role="status">{note}</small>}</div>;
 }
-function TitleList({titles:boardTitles,editorTitle,c}:{titles:string[];editorTitle:string;c:BenchmarkCandidate}) {
- const [made,setMade]=useState<string[]>(()=>boardTitles.length?[]:readMade(c.id));
- const titles=boardTitles.length?boardTitles:made;
+function TitleList({titles,drafts,editorTitle,c,setMade}:{titles:string[];drafts:string[];editorTitle:string;c:BenchmarkCandidate;setMade:(titles:string[])=>void}) {
+ const options=titles.length?titles:drafts;
  const [open,setOpen]=useState(false);
  const [notice,setNotice]=useState('');
- const shown=open?titles:titles.slice(0,5);
- const copyAll=async()=>{try {await navigator.clipboard.writeText(titles.join('\n'));setNotice(`${titles.length}개 복사됨`);} catch {setNotice('제목을 선택해 복사해 주세요');}};
+ const shown=open?options:options.slice(0,5);
+ const copyAll=async()=>{try {await navigator.clipboard.writeText(options.join('\n'));setNotice(`${options.length}개 복사됨`);} catch {setNotice('제목을 선택해 복사해 주세요');}};
  return <div className="hfb-title-box">
-  <div className="hfb-title-head"><h4>홈판 후킹형 제목 {titles.length>0?<span>{titles.length}개</span>:null}</h4>{titles.length>0&&<><button type="button" onClick={()=>void copyAll()}>전체 복사</button><small role="status">{notice}</small></>}</div>
+  <div className="hfb-title-head" style={{flexWrap:'wrap'}}><h4>{titles.length?'홈판 후킹형 제목':'검색 · 홈판 제목 초안'} <span>{options.length}개</span></h4><button type="button" onClick={()=>void copyAll()}>제목 전체 복사</button><small role="status">{notice}</small></div>
   {editorTitle&&<TitleRow label="편집자 제목" text={editorTitle} editor/>}
+  {shown.map((text,i)=><TitleRow key={text} label={`${i+1}`} text={text}/>)}
   {titles.length===0&&<MakeTitles c={c} onMade={setMade}/>}
-  {shown.map((text,i)=><TitleRow key={i} label={`${i+1}`} text={text}/>)}
   {titles.length>5&&<button type="button" className="hfb-title-more" onClick={()=>setOpen(v=>!v)} aria-expanded={open}>{open?'접기':`나머지 ${titles.length-5}개 더 보기`}</button>}
   {titles.length>0&&<p className="hfb-caption">따옴표로 시작하는 제목은 독자의 반응·상황을 표현한 초안입니다. 실제 발언 인용 여부는 원문에서 확인해 주세요.</p>}
  </div>;
@@ -72,11 +74,14 @@ export default function HomefeedBenchmarkCard({candidate:c,evidence,enrich,writt
  // 그래프 검색어 = 작성 안내의 노릴 검색어 첫 번째(카드 keyword 는 기사 제목 조각이라 데이터랩 기록이 없다 — 2026-10-22 실측)
  const searchQuery=c.searchTargets[0]||'';
  const demandCard={id:c.id,keyword:searchQuery,metrics:{query:searchQuery},demand:enrich?.demand} as unknown as AdsenseCard;
- const firstTitle=c.homeTitles[0]||c.homeTitle;
+ const [made,setMade]=useState<string[]>(()=>readMade(c.id));
+ const titles=c.homeTitles.length?cleanList(c.homeTitles,20,120):made;
+ const guide=buildArticleGuide(benchmarkInput(c,titles));
+ const firstTitle=guide.titles[0]||guide.drafts[0];
  const steps=[
-  {label:'지금 쓸지',body:<>{proof?<b>같은 소재가 실제 홈판 {proof.rank?`${proof.rank}위`:''}({monthDay(proof.day)})에 올랐습니다 — 이 흐름이 살아 있을 때 쓰세요. </b>:null}<DemandStep demand={enrich?.demand} fallback={`검색 추이 그래프 준비 중 — ${c.freshnessLabel||'작성 시점'}과 원문 반응(공감 · 댓글이 늘어나는지)으로 판단하세요.`}/></>},
-  {label:'무엇을 쓸지',body:guideLine(c.writingDirection?<>{c.writingDirection.split(/(?<=[.다요])\s/)[0]}{c.mustInclude.length>0?` 아래 "반드시 들어갈 내용" ${c.mustInclude.length}가지를 소제목으로 쓰세요.`:''}</>:null)},
-  {label:'제목',body:firstTitle?<>위 후킹형 제목 중 내 글과 맞는 하나를 고르세요(예: 「{firstTitle}」). 따옴표 인용은 원문에 실제로 있는 말인지 확인합니다.</>:<>회차가 제목을 짓는 중입니다 — [지금 제목 만들기]로 바로 받을 수 있습니다.</>},
+  {label:'지금 쓸지',body:<>{proof?<b>관련 소재가 실제 홈판 {proof.rank?`${proof.rank}위`:''}({monthDay(proof.day)})에 올랐습니다. </b>:null}<DemandStep demand={enrich?.demand} fallback="원문 발행일과 사건일을 비교하고 후속 보도나 정정이 있는지 먼저 확인하세요." /></>},
+  {label:'무엇을 쓸지',body:guide.direction||guide.opening},
+  {label:'제목',body:<>「{firstTitle}」처럼 본문에서 답할 수 있는 제목을 고르세요. 인용은 원문과 대조하세요.</>},
   // Two measurements disagree, so neither is stated as a rule (2026-11-15):
   //   2026-10-27 (homefeed top 70 posts): 18~03h publishing 0.45% vs 12~18h 0.11%.
   //   2026-11 operator's sports blog (96 posts): 18% of posts published 06~09h passed 30 homefeed views, 5% or less after 12h.
@@ -90,15 +95,14 @@ export default function HomefeedBenchmarkCard({candidate:c,evidence,enrich,writt
   {/* 키워드 줄 = 노릴 검색어(2026-10-27 비평 3번) — 카드 keyword 는 기사 제목 조각(1,000장 중 975장)이라 검색량을 잴 수 없었다.
       작성 안내의 자동완성 검색어가 있을 때만 그리고, 수치는 검색어 덧붙이기(keyword-enrich)가 잰 실측만 쓴다. */}
   {searchQuery&&<div className="hfb-keyword"><span>노릴 검색어</span><strong>{searchQuery}</strong><span>월 검색량 <b>{metricText(enrich?.measure?.searchVolume)}</b></span><span>블로그 문서 <b>{metricText(enrich?.measure?.documentCount)}</b></span></div>}
-  {enrich?.demand?<><p style={{margin:'8px 0 0',fontSize:13,color:'var(--lw-text-secondary)'}}>「{searchQuery}」 검색 추이</p><DemandBlock c={demandCard}/></>:<p style={{margin:'8px 0 0',fontSize:13,color:'var(--lw-text-muted)'}}>{searchQuery?`「${searchQuery}」 검색 추이 그래프 준비 중 — 데이터랩으로 재서 붙입니다.`:'이 소재는 아직 노릴 검색어(자동완성)가 없어 검색 추이 그래프가 없습니다 — 홈판 반응(공감 · 댓글)으로 판단하세요.'}</p>}
+  {enrich?.demand?<><p style={{margin:'8px 0 0',fontSize:13,color:'var(--lw-text-secondary)'}}>「{searchQuery}」 검색 추이</p><DemandBlock c={demandCard}/></>:<p style={{margin:'8px 0 0',fontSize:13,color:'var(--lw-text-muted)'}}>{searchQuery?`「${searchQuery}」 검색 추이 자료가 없습니다.`:'검색 추이 미측정 · 아래 추천 구성의 주제는 원제에서 뽑은 후보입니다.'}</p>}
   <p className="hfb-summary">{c.summary||'원문을 확인한 뒤 사건 내용을 정리해 주세요.'}</p>
   {c.summaryAttribution&&<p className="hfb-attribution">{c.summaryAttribution}</p>}
   <BenchmarkSources sources={c.sources} />
   {(proof||evidence?.mine)&&<div className="hfb-proof-box">{proof&&<p><b>실제 홈판 {proof.rank?`${proof.rank}위`:''} ({monthDay(proof.day)})</b> {proof.url?<a href={proof.url} target="_blank" rel="noopener noreferrer">{proof.title} ↗</a>:proof.title}</p>}{evidence?.mine&&<p><b>내 글 홈판 유입 {evidence.mine.count.toLocaleString('ko-KR')}회 ({monthDay(evidence.mine.day)})</b> {evidence.mine.title}</p>}<small>어드바이저 실측과 맞댄 결과입니다. 같은 소재라도 이번 글의 홈판 노출을 보장하지는 않습니다.</small></div>}
   {c.why.length>0&&<div className="hfb-why"><span>검토 이유</span><ul>{c.why.map((reason,i)=><li key={i}>{reason}</li>)}</ul></div>}
-  <TitleList titles={c.homeTitles} editorTitle={c.homeTitle} c={c}/>
-  {/* 작성 안내는 모든 카드가 같은 틀로 그린다(2026-11-08 사장님 "있는 카드와 없는 카드가 일관되지 않다") — 안내가 아직 없으면 빈 틀 + '작성 안내 준비 중' 만 보인다 */}
-  <WritingGuideFrame card={c}/>
+  <TitleList key={firstTitle} titles={titles} drafts={guide.drafts} editorTitle={c.homeTitle} c={c} setMade={setMade}/>
+  <GuideContent guide={guide}/>
   {c.verificationNeeded.length>0&&<div className="hfb-verify"><b>작성 전 확인</b> {c.verificationNeeded.join(' · ')}</div>}
   <BenchmarkPlaybook steps={steps}/>
   <details className="hfb-reference"><summary>이미지 캡처 안내 · 공식 자료</summary>

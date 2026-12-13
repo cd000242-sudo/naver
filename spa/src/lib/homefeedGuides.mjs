@@ -14,7 +14,7 @@ export function withGuides(board, store) {
   const byId = new Map(); const byUrl = new Map();
   for (const g of list) {
     const writingDirection = str(g?.guide?.direction, 600);
-    if (typeof g?.id !== 'string' || !writingDirection) continue;
+    if (typeof g?.id !== 'string' || !g.id.trim() || !g.guide) continue;
     const guide = { writingDirection, searchTargets: strs(g.guide.searchTargets, 6, 120), mustInclude: strs(g.guide.mustInclude, 6, 200), mustAvoid: strs(g.guide.mustAvoid, 4, 200), checkBefore: strs(g.guide.checkBefore, 4, 200) };
     // 애드센스 안내 새 칸(2026-10-20): 이 글이 해결할 문제 · 행동 키워드 제목 · 지식인 질문(지식인 주소만 링크로)
     const solves = strs(g.guide.solves, 3, 200);
@@ -26,6 +26,7 @@ export function withGuides(board, store) {
     if (solves.length) guide.solves = solves;
     if (actionTitles.length) guide.actionTitles = actionTitles;
     if (kinQuestions.length) guide.kinQuestions = kinQuestions;
+    if (!Object.values(guide).some(value => value.length)) continue;
     if (!byId.has(g.id)) byId.set(g.id, guide);
     for (const url of Array.isArray(g.urls) ? g.urls : []) if (typeof url === 'string' && url && !byUrl.has(url)) byUrl.set(url, guide);
   }
@@ -36,7 +37,8 @@ export function withGuides(board, store) {
       if (!guide) return c;
       const { checkBefore, ...fields } = guide;
       const warnings = Array.isArray(c.verificationNeeded) ? c.verificationNeeded : [];
-      return { ...c, ...fields, verificationNeeded: [...new Set([...checkBefore, ...warnings])] };
+      const provided = Object.fromEntries(Object.entries(fields).filter(([, value]) => value.length));
+      return { ...c, ...provided, verificationNeeded: [...new Set([...checkBefore, ...warnings])] };
     }),
   };
 }

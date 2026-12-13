@@ -391,10 +391,10 @@ export function mergeLiveBoard(board, feeds, now) {
     if (!titles.length && !c.homeTitle) continue;
     for (const s of c.sources || []) if (s.url && !titlesByUrl.has(s.url)) titlesByUrl.set(s.url, { homeTitles: titles, homeTitle: c.homeTitle || '', homeTitlesAt: c.homeTitlesAt || null });
   }
-  // 작성 안내(2026-10-10) — CI 가 카드 재료로 지은 AI 안내만 같은 원문 주소로 옮긴다. 방향이 없는 카드는 안내가 없는 것.
+  // 부분 안내도 같은 원문 주소에만 옮긴다. 화면용 제목 초안은 이 데이터에 섞지 않는다.
   const guideByUrl = new Map();
   for (const c of board?.candidates || []) {
-    if (!c.writingDirection) continue;
+    if (!c.writingDirection && ![c.mustInclude,c.mustAvoid,c.searchTargets,c.verificationNeeded].some(items => Array.isArray(items) && items.length)) continue;
     const guide = { writingDirection: c.writingDirection, searchTargets: c.searchTargets || [], mustInclude: c.mustInclude || [], mustAvoid: c.mustAvoid || [], verificationNeeded: c.verificationNeeded || [] };
     for (const s of c.sources || []) if (s.url && !guideByUrl.has(s.url)) guideByUrl.set(s.url, guide);
   }
@@ -419,7 +419,9 @@ export function mergeLiveBoard(board, feeds, now) {
     .map((c) => {
       const hit = c.sources.map((s) => titlesByUrl.get(s.url)).find(Boolean);
       const guide = c.sources.map((s) => guideByUrl.get(s.url)).find(Boolean);
-      return { ...c, ...(hit || {}), ...(guide || {}) };
+      if (!guide) return { ...c, ...(hit || {}) };
+      const verificationNeeded = [...new Set([...(c.verificationNeeded || []), ...guide.verificationNeeded])];
+      return { ...c, ...(hit || {}), ...guide, verificationNeeded };
     });
   const boardSources = new Map((board?.sources || []).map((s) => [s.id, s]));
   const liveIds = new Set(live.sources.map((s) => s.id));
