@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T06:53:54.513Z",
+ "builtAt": "2026-12-13T07:03:57.624Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 23,
  "candidates": [
+  {
+   "keyword": "조희대 탄핵소추",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 47,
+   "recent20": 15,
+   "press": 31,
+   "firstArticleAt": "2026-12-13T06:08:00.000Z",
+   "exclusive": true,
+   "capped": true,
+   "samples": [
+    {
+     "title": "탄핵소추 사흘, 시국선언 대학 100곳 넘었다... 실시간 지도까지 등장",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-13T07:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971121?sid=102"
+    },
+    {
+     "title": "[뉴스1 PICK] ‘사법부 독립’ vs ‘사법부 책임’… 조희대 탄핵 놓고 ...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T07:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342366?sid=102"
+    },
+    {
+     "title": "조희대 퇴임, 탄핵심판 기한보다 사흘 빠르다…헌재·법원 내일 동시 회...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-13T07:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261213143125243"
+    }
+   ]
+  },
   {
    "keyword": "대법원장 탄핵 반대 대자보",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 26,
-   "recent20": 8,
-   "press": 19,
-   "firstArticleAt": "2026-12-13T05:31:00.000Z",
+   "articles90": 28,
+   "recent20": 6,
+   "press": 22,
+   "firstArticleAt": "2026-12-13T05:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국힘, 조희대 탄핵 반대 서명운동…여론전 총력",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-13T06:57:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092841"
+    },
+    {
+     "title": "“조희대 탄핵 반대” 전국 대학서 시국선언 잇따라…온라인 지도까지...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-13T06:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692271?sid=102"
+    },
     {
      "title": "국힘, '曺탄핵 반대' 범국민 서명운동...대학가 시국선언에 힘 싣기",
      "press": "slist.kr",
      "publishedAt": "2026-12-13T06:52:00.000Z",
      "link": "https://www.slist.kr/news/articleView.html?idxno=789415"
-    },
-    {
-     "title": "대법원장 탄핵 역풍…미래세대와 싸우는 민주당",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-13T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064228?sid=100"
-    },
-    {
-     "title": "조희대 대법원장 탄핵 반대 시국선언 확산…여야, 청년 여론 놓고 공방",
-     "press": "kyongbuk.co.kr",
-     "publishedAt": "2026-12-13T06:44:00.000Z",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094021"
     }
    ]
   },
@@ -48,10 +80,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 14,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-13T05:26:00.000Z",
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-13T05:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,34 +108,34 @@
    ]
   },
   {
-   "keyword": "김민석 조희대 탄핵 당론",
+   "keyword": "이재명 허위사실 경고",
    "sources": [
     "daum"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-13T05:24:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-13T05:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김민석 \"당론은 당론\"... 당 내부 경고",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-13T06:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002539344?sid=100"
+     "title": "野, 한준호 '허위사실 유포 책임 묻겠다'에 \"기막힌 적반하장\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-13T06:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014380434?sid=100"
     },
     {
-     "title": "[줌 인 여의도] 조희대 대법원장 탄핵…정치권 파장",
-     "press": "idaegu.com",
-     "publishedAt": "2026-12-13T06:20:00.000Z",
-     "link": "https://www.idaegu.com/news/articleView.html?idxno=667683"
+     "title": "이 대통령·한준호 SNS에 나란히 \"허위사실 경고\"...임명 수순?",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-13T06:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446122?sid=100"
     },
     {
-     "title": "김민석 “당론은 당론…자유 의견에는 지켜야 할 선 있어”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-13T06:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312228?sid=100"
+     "title": "한동훈, 李-韓 '허위사실 엄벌'에 \"존재 자체가 '허위사실'이면서 코미...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-13T06:40:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789412"
     }
    ]
   },
@@ -112,10 +144,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-13T05:24:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-13T05:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -140,15 +172,78 @@
    ]
   },
   {
+   "keyword": "세르비아 폭발물 공장 폭발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T05:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "세르비아 폭약 공장 폭발에 11명 사망·1700여 명 부상",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-13T06:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539345?sid=104"
+    },
+    {
+     "title": "세르비아 공장 폭발 1천여 명 사상…\"공작도 의심\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-13T06:46:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546942"
+    },
+    {
+     "title": "[영상] 세르비아 폭발물공장 연쇄 폭발…11명 사망·1천700여명 부상",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T06:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016496275?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "홍익표 9·19 복원 검토",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T05:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "홍익표도 '평화공존' 방점…대북제재·군사적 대응 놓고 부처 간 조율 과...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T06:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342361?sid=100"
+    },
+    {
+     "title": "홍익표 \"9·19 선제 복원 검토 필요\"…비전향장기수 북송 추진",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-13T06:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195363?sid=100"
+    },
+    {
+     "title": "홍익표 \"9·19 선제복원 검토 필요…비전향장기수 송환 추진해야\"",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-13T06:12:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124423"
+    }
+   ]
+  },
+  {
    "keyword": "달러",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T05:32:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T05:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -173,41 +268,41 @@
    ]
   },
   {
-   "keyword": "홍익표 9·19 복원 검토",
+   "keyword": "굿파트너 2",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T05:31:00.000Z",
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T05:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "홍익표 \"9·19 선제 복원 검토 필요\"…비전향장기수 북송 추진",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-13T06:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195363?sid=100"
+     "title": "김혜윤母 내연남=가정법원 판사 권해효… 충격 (굿파트너2)",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-13T06:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001310074"
     },
     {
-     "title": "홍익표 \"9·19 선제복원 검토 필요…비전향장기수 송환 추진해야\"",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-13T06:12:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124423"
+     "title": "'굿파트너2' 이혼의 민낯, 시청률 16%까지 상승",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-13T06:34:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1144441"
     },
     {
-     "title": "홍익표 \"낮고 현실적인 대화부터\"…9·19합의 선제 복원도 검토",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-13T06:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454588?sid=100"
+     "title": "김혜윤, '굿파트너2' 권해효의 두 얼굴에 충격",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-13T06:30:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299884"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1341,
+  "flagged": 1343,
   "matched": 572,
   "avgLeadMin": 564,
   "recent": [
