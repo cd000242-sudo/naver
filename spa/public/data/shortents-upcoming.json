@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T01:11:37.289Z",
+ "builtAt": "2026-12-13T01:21:41.503Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
+  {
+   "keyword": "부동산 전담기구 설치",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 37,
+   "recent20": 10,
+   "press": 36,
+   "firstArticleAt": "2026-12-13T00:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령 \"불법 부동산 투기 엄정 대응…전담기구 설치\"",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-13T01:20:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321701"
+    },
+    {
+     "title": "李대통령 \"모든 불법 부동산 투기, 수사와 형사처벌…전담기구 설치\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-13T01:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618199?sid=100"
+    },
+    {
+     "title": "이재명 대통령 \"부동산 불법투기 전담기구 설치\"…투기이익 이상 환수",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-13T01:16:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612131007207163ea13369bfa_1"
+    }
+   ]
+  },
   {
    "keyword": "하정우 차정원 결혼",
    "sources": [
     "daum"
    ],
-   "articles90": 16,
+   "articles90": 17,
    "recent20": 3,
-   "press": 16,
+   "press": 17,
    "firstArticleAt": "2026-12-12T23:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "하정우-차정원, 오늘 결혼…하객에 \"사진 게시 말라\" 철통보안",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-13T01:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276008?sid=103"
+    },
     {
      "title": "하정우·차정원 오늘 결혼…첫 만남부터 열애 과정·나이·프로필까지",
      "press": "topstarnews.net",
@@ -33,12 +71,6 @@
      "press": "celuvmedia.com",
      "publishedAt": "2026-12-13T01:02:00.000Z",
      "link": "http://www.celuvmedia.com/article.php?aid=1797122152532524006"
-    },
-    {
-     "title": "하정우·차정원, 오늘 비공개 결혼…사회 김남길·주지훈, 축가 성시경...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-13T00:52:00.000Z",
-     "link": "https://www.ajunews.com/view/20261213094837052"
     }
    ]
   },
@@ -48,13 +80,19 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 14,
+   "articles90": 15,
    "recent20": 1,
-   "press": 14,
+   "press": 15,
    "firstArticleAt": "2026-12-13T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경찰, 내년 3월까지 마약 특별단속…유흥가·의료용·온라인 집중수사",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-13T01:11:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092714"
+    },
     {
      "title": "경찰, '마약 전면전' 돌입…유흥가·온라인·의료용 집중수사",
      "press": "yonhapnewstv.co.kr",
@@ -66,12 +104,6 @@
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-13T00:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003708368?sid=102"
-    },
-    {
-     "title": "경찰, 108일간 마약 특별단속‥유흥가·온라인·의료용 집중수사",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-13T00:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541768?sid=102"
     }
    ]
   },
@@ -80,18 +112,18 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 11,
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
    "firstArticleAt": "2026-12-13T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국가유산청 “유네스코, 태릉CC 개발 유산영향평가에 긍정검토 의견”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-13T00:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572069?sid=103"
+     "title": "태릉 공공주택지구 세계유산영향평가 결과에 유네스코 ‘긍정’ 의견 밝...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-13T01:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836596?sid=103"
     },
     {
      "title": "6800가구 공급하는 태릉CC 개발 ‘청신호’… 유네스코, 영향평가 긍정...",
@@ -108,14 +140,46 @@
    ]
   },
   {
+   "keyword": "김정은 식료설비종합공장 현지지도",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 24,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-12T23:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은, 연이틀 경제 행보…식료설비공장 현지 지도",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T01:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935740?sid=100"
+    },
+    {
+     "title": "北 김정은, 식료설비종합공장 현지지도…\"설비 생산 국산화 비중 늘려야...",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-13T01:08:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906493"
+    },
+    {
+     "title": "김정은, 연이틀 경제행보…식료설비공장 찾아 \"국산화비중 늘려야\"",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-13T01:06:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124398"
+    }
+   ]
+  },
+  {
    "keyword": "신의 구슬",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-12T23:44:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-12T23:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -140,98 +204,34 @@
    ]
   },
   {
-   "keyword": "김정은, 식료설비 국산화 강조",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 4,
-   "press": 6,
-   "firstArticleAt": "2026-12-12T23:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "北 김정은, 식료설비종합공장 현지지도…\"설비 생산 국산화 비중 늘려야...",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-13T01:08:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906493"
-    },
-    {
-     "title": "김정은, 연이틀 경제행보…식료설비공장 찾아 \"국산화비중 늘려야\"",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-13T01:06:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124398"
-    },
-    {
-     "title": "김정은, 식료설비공장 찾아 “국산화” 촉구…연이틀 경제행보",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-13T01:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312177?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "학교",
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 4,
-   "press": 6,
+   "articles90": 9,
+   "recent20": 3,
+   "press": 8,
    "firstArticleAt": "2026-12-13T00:28:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "\"잠실까지 25분\"… 초등학교·공원 품은 남양주 다산신도시 둘러보니",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-13T01:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971050?sid=101"
-    },
-    {
-     "title": "둔기 들고 고등학교 무단침입…20대 남성 구속영장",
+     "title": "교원 살해 협박…무술유단자 경호원 학교에 배치",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T00:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935723?sid=102"
+     "publishedAt": "2026-12-13T01:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935742?sid=102"
     },
     {
-     "title": "학교 안전 강화 나선 서울…경찰 직통 비상벨 설치",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-13T00:58:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010004961"
-    }
-   ]
-  },
-  {
-   "keyword": "불",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T23:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대구 중구 한 자재상가서 불...34분 만에 진화 · 1명 중상",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-13T00:46:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733467"
+     "title": "인제문화원 제29기 문화학교 수료식 및 발표회 성황",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-13T01:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001237309?sid=102"
     },
     {
-     "title": "매출은 느는데 토큰 점유율 '빨간불'…오픈AI·앤트로픽의 딜레마",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-13T00:08:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722252"
-    },
-    {
-     "title": "[울릉도 르네상스] 장작불에서 LPG 배관망까지…울릉도의 에너지 혁명",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-13T00:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561106?sid=102"
+     "title": "전남광주시, AI사관학교 실무인재 212명 배출…25명 조기 취업 성과",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-13T01:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003496246?sid=102"
     }
    ]
   },
@@ -240,42 +240,75 @@
    "sources": [
     "google"
    ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
    "firstArticleAt": "2026-12-13T00:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "\"결혼 목표인 사람과 친구 어려워\", 고아성 발언에 김수민 전 아나운서...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-13T01:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004132872"
+    },
+    {
+     "title": "‘검사♥’ 김수민, 고아성 결혼 발언에 “기혼자 향한 시기질투도 많아...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-13T01:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001150022"
+    },
+    {
      "title": "김수민 전 아나, 고아성 결혼 발언 반박 \"이른 결혼이 자격 미달?\"",
      "press": "joynews24.com",
      "publishedAt": "2026-12-13T01:04:00.000Z",
      "link": "http://www.joynews24.com/view/2036744"
+    }
+   ]
+  },
+  {
+   "keyword": "허영지 열애설 뒤에서",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T00:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대성·허영지, 열애설 반년 만에 또 '손깍지'…강지영이 공개한 사진",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-13T01:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005454510"
     },
     {
-     "title": "김수민 前아나, \"결혼 목표인 사람 불편\" 고아성 소신에 \"이른 결혼에 시...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-13T01:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331048"
+     "title": "과거 열애설 부인했던 대성·허영지, 강지영 뒤에서 몰래 손잡았다",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-13T01:12:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182790"
     },
     {
-     "title": "‘SBS 퇴사 후 결혼’ 김수민, 고아성 소신발언에 혼자 긁혔나 “왕따 ...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-13T00:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196825"
+     "title": "열애설 해명 3인방의 여유…대성·허영지 뒤로 손잡고, 강지영은 ‘?’",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-13T00:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001287317"
     }
    ]
   },
   {
    "keyword": "유니세프 80주년 행사",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 7,
+   "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-12T23:42:00.000Z",
+   "firstArticleAt": "2026-12-13T00:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -330,11 +363,43 @@
      "link": "https://n.news.naver.com/mnews/article/022/0004182605?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "불",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T00:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대구 중구 한 자재상가서 불...34분 만에 진화 · 1명 중상",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-13T00:46:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733467"
+    },
+    {
+     "title": "매출은 느는데 토큰 점유율 '빨간불'…오픈AI·앤트로픽의 딜레마",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-13T00:08:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722252"
+    },
+    {
+     "title": "[울릉도 르네상스] 장작불에서 LPG 배관망까지…울릉도의 에너지 혁명",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-13T00:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561106?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1314,
+  "flagged": 1316,
   "matched": 572,
   "avgLeadMin": 531,
   "recent": [
