@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T16:57:41.338Z",
+ "builtAt": "2026-12-13T17:07:44.908Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,8 +8,73 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
- "candidates": [],
+ "measured": 25,
+ "candidates": [
+  {
+   "keyword": "미국 중간선거 하원 의석 확정",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T15:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美민주당 하원 260석 확정…백악관 고위직 줄사임에 트럼프 부담 가중",
+     "press": "segye.com",
+     "publishedAt": "2026-12-13T17:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182754?sid=104"
+    },
+    {
+     "title": "미국 중간선거 마무리…하원 ‘민주 260석·공화 175석’ 확정",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-13T17:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312354?sid=104"
+    },
+    {
+     "title": "美 중간선거 하원 의석 확정…민주 260석·공화 175석",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-13T16:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572218?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이강인 자책골 유도",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T15:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'韓 축구 에이스' 이강인, 공격 포인트는 없었지만…2-2 무승부 속에서...",
+     "press": "goal.com",
+     "publishedAt": "2026-12-13T16:54:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/216/0000144371"
+    },
+    {
+     "title": "이강인 자책골 유도했지만...AT 마드리드, 4경기 연속 무승",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-13T16:51:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261214000003"
+    },
+    {
+     "title": "골대 강타에 자책골 유도까지 했는데…이강인, 아쉬움 삼켰다 \"우리가 ...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-12-13T16:45:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000228131"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
   "flagged": 1399,
