@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T16:37:33.996Z",
+ "builtAt": "2026-12-13T16:47:37.306Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "일본",
    "sources": [
     "google"
    ],
-   "articles90": 6,
+   "articles90": 3,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T15:09:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-13T15:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -39,71 +39,6 @@
      "press": "fourfourtwo.co.kr",
      "publishedAt": "2026-12-13T15:21:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/411/0000091361"
-    }
-   ]
-  },
-  {
-   "keyword": "이강인 자책골 유도",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T15:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'답이 없다' 이강인 독박축구, '평점 7.6' 유일 호평... '우승컵 저 멀리...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-13T15:40:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/108/0003495141"
-    },
-    {
-     "title": "이강인, 레전드 앞 자책골 유도했지만...ATM은 4연속 무승 그쳐",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-13T15:31:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/025/0003572217"
-    },
-    {
-     "title": "이강인 골대 강타·자책골 유도…아틀레티코, 발렌시아와 2-2 무승부로 ...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-13T15:22:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300132"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 반발 확산",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T15:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“계엄 반대” 외쳤던 대학생들 “탄핵 반대”… 로스쿨도 25곳 공동 성...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-13T15:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015160?sid=102"
-    },
-    {
-     "title": "대구과학고 총학생회 SNS ‘조희대 탄핵 비판’ 시국선언 논란…해명 끝...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-13T15:50:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612140035515780"
-    },
-    {
-     "title": "대법원장 탄핵소추에 강원 대학가 번진 시국선언",
-     "press": "kado.net",
-     "publishedAt": "2026-12-13T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000216832?sid=102"
     }
    ]
   }
