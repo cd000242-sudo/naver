@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T08:54:40.770Z",
+ "builtAt": "2026-12-13T09:04:44.190Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "이 대통령 G20 참석",
    "sources": [
     "daum"
    ],
-   "articles90": 67,
-   "recent20": 5,
-   "press": 51,
-   "firstArticleAt": "2026-12-13T07:26:00.000Z",
+   "articles90": 72,
+   "recent20": 9,
+   "press": 54,
+   "firstArticleAt": "2026-12-13T07:40:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, G20 참석차 美 마이애미 출국…트럼프와 양자회담 주목",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-13T08:52:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317597"
+     "title": "[속보]李 대통령, G20 참석차 미국 출국…한미 정상회담 주목",
+     "press": "magazine.hankyung.com",
+     "publishedAt": "2026-12-13T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/050/0000114472?sid=101"
     },
     {
-     "title": "이 대통령, G20 참석차 미국 출국…한미정상 마주할까",
-     "press": "jndn.com",
-     "publishedAt": "2026-12-13T08:48:00.000Z",
-     "link": "http://www.jndn.com/article.php?aid=1797151439444856093"
+     "title": "李대통령, 美·페루 순방길…'한미 안보 협상' 분수령",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-13T09:02:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094545"
     },
     {
-     "title": "이재명 대통령, 미국·페루 순방길 올라…한미 정상회담 성사 여부 주목",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-13T08:38:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156787"
+     "title": "이재명 대통령, 마이애미 G20·페루 정상회담 위해 출국",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-13T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136436?sid=100"
     }
    ]
   },
   {
-   "keyword": "대법원장 탄핵 반대",
+   "keyword": "서승재 김원호 2연패",
    "sources": [
-    "nate"
-   ],
-   "articles90": 65,
-   "recent20": 18,
-   "press": 48,
-   "firstArticleAt": "2026-12-13T07:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 탄핵소추 후폭풍…한동훈 의원, 대구과학고 시국선언 조사 비판",
-     "press": "kyongbuk.co.kr",
-     "publishedAt": "2026-12-13T08:52:00.000Z",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094101"
-    },
-    {
-     "title": "경기지역 중·고생 명의 '대법원장 탄핵 비판' 시국선언 잇따라",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T08:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016496419?sid=102"
-    },
-    {
-     "title": "장동혁 \"曺탄핵, 독재 광란극\"… 장외 여론전 수위 높이는 野",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-13T08:50:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005169"
-    }
-   ]
-  },
-  {
-   "keyword": "약수역 돌진 60대 구속",
-   "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 29,
-   "recent20": 4,
-   "press": 27,
-   "firstArticleAt": "2026-12-13T07:28:00.000Z",
+   "recent20": 8,
+   "press": 26,
+   "firstArticleAt": "2026-12-13T07:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "약수역 사거리 돌진 60대 운전자 구속…“급발진 아닌 것 같다” 진술 ...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-13T08:46:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612131743249353d6c92cbcc5_1"
+     "title": "배드민턴 서승재·김원호, 월드투어 파이널스 2연패",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-13T08:59:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/666/0000136433"
     },
     {
-     "title": "약수역 돌진 사고 60대 구속…“급발진 아닌 것 같다”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-13T08:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692294?sid=102"
+     "title": "배드민턴 남복 1위 김원호-서승재, 왕중왕전 2연패…시즌 5승(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-13T08:58:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014380530"
     },
     {
-     "title": "[속보]서울 약수역 돌진해 ‘3명 사상’ 60대 운전자 구속…“도주 우려...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-13T08:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163814?sid=102"
+     "title": "'배드민턴 남복 세계 1위' 김원호-서승재, 월드투어 파이널스 2연패…시...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-13T08:56:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110349184647"
     }
    ]
   },
@@ -112,13 +80,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 28,
-   "recent20": 5,
-   "press": 26,
-   "firstArticleAt": "2026-12-13T07:26:00.000Z",
+   "articles90": 25,
+   "recent20": 3,
+   "press": 23,
+   "firstArticleAt": "2026-12-13T07:35:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "'친명' 일부, 한준호 임명 요구‥\"중대한 불법·비리 없어\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-13T08:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541811?sid=100"
+    },
     {
      "title": "[속보] 김남준·김문수, 한준호 행안부 장관 임명 촉구...“중대한 불법...",
      "press": "kyeonggi.com",
@@ -130,76 +104,103 @@
      "press": "sedaily.com",
      "publishedAt": "2026-12-13T08:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004692314?sid=100"
-    },
-    {
-     "title": "정점식 “거짓인생 한준호가 대법원장 탄핵하는 세상…헌재, 신속 기각...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-13T08:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769366?sid=100"
     }
    ]
   },
   {
-   "keyword": "서승재-김원호 2연패",
+   "keyword": "내일 날씨 비 눈",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 25,
-   "recent20": 8,
-   "press": 23,
-   "firstArticleAt": "2026-12-13T07:51:00.000Z",
+   "articles90": 17,
+   "recent20": 7,
+   "press": 16,
+   "firstArticleAt": "2026-12-13T07:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서승재-김원호 짝, 별 중의 별 등극…BWF 월드투어 파이널스 남자복식 ...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-13T08:52:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/028/0002836653"
+     "title": "[내일 날씨] 전국 흐린 월요일…강원 산지엔 눈",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-13T09:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454630?sid=102"
     },
     {
-     "title": "‘안세영 탈락’ 한국 배드민턴 체면 세운 김원호·서승재",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-13T08:51:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/119/0003165890"
+     "title": "[날씨] 밤부터 강원 산지 40㎝ 폭설…내일 오전까지 충청 이남 비",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T08:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935858?sid=103"
     },
     {
-     "title": "배드민턴 서승재·김원호, 월드투어 왕중왕전 2년 연속 우승",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-13T08:51:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/214/0001541810"
+     "title": "[내일 날씨] 월요일 출근길 흐림…강원 산지 최대 10㎝ 눈",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-13T08:54:00.000Z",
+     "link": "https://www.ajunews.com/view/20261213175043330"
+    }
+   ]
+  },
+  {
+   "keyword": "아파트",
+   "sources": [
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-13T07:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "불 붙던 경기지역, 아파트값 식는다",
+     "press": "incheonilbo.com",
+     "publishedAt": "2026-12-13T08:56:00.000Z",
+     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339251"
+    },
+    {
+     "title": "교제폭력 신고 8건에도 참극…광주 아파트서 여성 2명 숨지고 1명 중상",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-13T08:50:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092895"
+    },
+    {
+     "title": "[집값 변곡점②] 민간 통계 서울 아파트값 상승세 유지…추세적 하락 국...",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-13T08:08:00.000Z",
+     "link": "https://www.viva100.com/article/20261213500478"
     }
    ]
   },
   {
    "keyword": "BWF 월드투어 파이널스",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 18,
-   "recent20": 4,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T07:27:00.000Z",
+   "recent20": 7,
+   "press": 7,
+   "firstArticleAt": "2026-12-13T07:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "세계배드민턴연맹 월드투어 파이널스 우승한 서승재-김원호 조",
+     "title": "서승재-김원호, BWF 월드투어 파이널스 남자복식 결승",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T08:53:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016496425"
+     "publishedAt": "2026-12-13T09:03:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016496435"
     },
     {
-     "title": "서승재-김원호, 세계배드민턴연맹 월드투어 파이널스 결승전",
+     "title": "세계배드민턴연맹 월드투어 파이널스 남자 복식 결승전",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T08:52:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016496422"
+     "publishedAt": "2026-12-13T09:02:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016496432"
     },
     {
-     "title": "서승재-김원호 짝, 별 중의 별 등극…BWF 월드투어 파이널스 남자복식 ...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-13T08:52:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/028/0002836653"
+     "title": "배드민턴 서승재·김원호, 월드투어 파이널스 2연패",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-13T08:59:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/666/0000136433"
     }
    ]
   },
@@ -208,72 +209,154 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
    "firstArticleAt": "2026-12-13T07:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "오픈AI, GPT-6.3 아스트라 공개...내년 'IPO' 승부수?",
+     "press": "gametoc.co.kr",
+     "publishedAt": "2026-12-13T08:56:00.000Z",
+     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113982"
+    },
+    {
+     "title": "[박래혁의 테크오딧세이] 우리는 AI에 반항하고 있는가...상장에 나서는...",
+     "press": "rightknow.co.kr",
+     "publishedAt": "2026-12-13T08:54:00.000Z",
+     "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35564"
+    },
+    {
      "title": "앤트로픽에 자극?…오픈AI, 적자 불구 내년초 상장 재도전",
      "press": "it.chosun.com",
      "publishedAt": "2026-12-13T08:30:00.000Z",
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003259"
-    },
-    {
-     "title": "앤트로픽 이어 오픈AI도 상장 채비… 내년 상반기 IPO 추진",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-13T08:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211326?sid=105"
-    },
-    {
-     "title": "오픈AI, 매출 부진 속 내년 상반기 상장 추진…관련업계에 통지",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-13T08:04:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890540"
     }
    ]
   },
   {
-   "keyword": "김숙 양밍웨이 핑크빛",
+   "keyword": "미국 중간선거 하원 의석 확정",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 7,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T07:42:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-13T07:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김숙, '두 달 전 이혼' 대만 배우에 거침없는 직진…\"어쨌든 싱글이잖아...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-13T08:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004474795"
+     "title": "미 중간선거 40일 만에 종료…민주당, 하원 260석 확정",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-13T08:48:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323997&inflow=N"
     },
     {
-     "title": "김숙, '대만 변요한' 양밍웨이와 핑크빛?..\"두 달 전 이혼\" 고백에 화색...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-13T08:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652957"
+     "title": "美공화, 남은 하원 2석 확보…최종 공화 175석·민주 260석",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T08:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424610?sid=104"
     },
     {
-     "title": "김숙, '대만의 변요한' 양밍웨이와 글로벌 핑크빛 기류",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-13T07:42:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780543"
+     "title": "미 중간선거 마무리…하원 민주 260석 vs 공화 175석",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T08:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410182?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "시드니 축제 사망",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-13T07:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'축제서 대체 무슨 일이'...관객 2명 사망·3명 중태 [글로벌 Pick]",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-13T08:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276033?sid=104"
+    },
+    {
+     "title": "시드니 축제서 2명 사망·3명 중태…마약 혐의 14명 체포",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-13T08:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657124?sid=104"
+    },
+    {
+     "title": "시드니 음악 축제서 2명 사망·3명 중태…마약 혐의 14명 체포",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-13T08:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982468?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "500만원 3명 중 구조조정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T07:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "직장인 3명 중 1명 \"1년 내 구조조정 대상 될 수도\"",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-13T08:38:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092892"
+    },
+    {
+     "title": "'월급 500만원' 대기업 다녀도…직장인 3명 중 1명 '구조조정 우려'",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-13T07:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855631?sid=102"
+    },
+    {
+     "title": "“나도 잘릴 수 있다”… 직장인 3명 중 1명이 느끼는 고용 불안",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-13T07:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003496349?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1350,
-  "matched": 579,
-  "avgLeadMin": 564,
+  "flagged": 1356,
+  "matched": 582,
+  "avgLeadMin": 561,
   "recent": [
+   {
+    "keyword": "UFC",
+    "hitKeyword": "페레이라 UFC KO승",
+    "hitAt": "2026-12-13T18:00:00+09:00",
+    "leadMin": 287
+   },
+   {
+    "keyword": "약수역 돌진 운전자 구속",
+    "hitKeyword": "약수역 돌진 운전자 구속",
+    "hitAt": "2026-12-13T18:00:00+09:00",
+    "leadMin": 25
+   },
+   {
+    "keyword": "약수역 돌진 60대 구속",
+    "hitKeyword": "약수역 돌진 운전자 구속",
+    "hitAt": "2026-12-13T18:00:00+09:00",
+    "leadMin": 15
+   },
    {
     "keyword": "아이브 앙코르 콘서트 포스터 공개",
     "hitKeyword": "다비치 콘서트 개사",
@@ -315,24 +398,6 @@
     "hitKeyword": "기프트 선발 경쟁",
     "hitAt": "2026-12-13T16:30:00+09:00",
     "leadMin": 1082
-   },
-   {
-    "keyword": "세르비아",
-    "hitKeyword": "세르비아 공장 폭발",
-    "hitAt": "2026-12-13T16:30:00+09:00",
-    "leadMin": 117
-   },
-   {
-    "keyword": "페레이라 UFC 335",
-    "hitKeyword": "페레이라 역전 KO승",
-    "hitAt": "2026-12-13T16:30:00+09:00",
-    "leadMin": 117
-   },
-   {
-    "keyword": "페레이라 UFC 헤비급",
-    "hitKeyword": "페레이라 역전 KO승",
-    "hitAt": "2026-12-13T16:30:00+09:00",
-    "leadMin": 96
    }
   ]
  }
