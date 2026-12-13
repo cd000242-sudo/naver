@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T07:44:12.828Z",
+ "builtAt": "2026-12-13T07:54:17.344Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,62 +15,63 @@
    "sources": [
     "nate"
    ],
-   "articles90": 60,
-   "recent20": 13,
-   "press": 50,
-   "firstArticleAt": "2026-12-13T06:16:00.000Z",
+   "articles90": 57,
+   "recent20": 10,
+   "press": 45,
+   "firstArticleAt": "2026-12-13T06:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "曺탄핵에 국회 사실상 스톱…여야, 대국민 여론전에 연말대치로 정국 급...",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-13T07:52:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=545671"
+    },
+    {
+     "title": "국민의힘, 조희대 탄핵 반대 총력전…헌재 각하 시나리오도 미리 비판",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-13T07:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488674?sid=100"
+    },
     {
      "title": "조희대 탄핵에 대학 시국선언…민주당 \"우려 불식 위해 계속 설명할것\"",
      "press": "mt.co.kr",
      "publishedAt": "2026-12-13T07:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005454619?sid=100"
-    },
-    {
-     "title": "'탄핵반대' 여론전 총력...서명운동은 '확대', 총사퇴엔 '신중'",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-13T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454618?sid=100"
-    },
-    {
-     "title": "[속보]주진우 \"대학생들 불같이 분노…曺 탄핵 반대 범국민 서명운동 시...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-13T07:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045610?sid=100"
     }
    ]
   },
   {
    "keyword": "한준호 임명 촉구",
    "sources": [
-    "nate"
+    "nate",
+    "daum"
    ],
-   "articles90": 45,
-   "recent20": 7,
-   "press": 30,
-   "firstArticleAt": "2026-12-13T06:20:00.000Z",
+   "articles90": 50,
+   "recent20": 9,
+   "press": 35,
+   "firstArticleAt": "2026-12-13T06:28:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 구하기 나선 與 의원들…野는 李 대통령에 화살",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-13T07:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618357?sid=100"
+     "title": "이력 논란’ 한준호 감싼 與…“중대 불법 없어” 임명 촉구",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-13T07:52:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612131650394067d6c92cbcc5_1"
     },
     {
-     "title": "與, 한준호 청문보고서 채택 추진…李대통령 결단에 쏠린 눈",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-13T07:40:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612131615392320077"
+     "title": "민주 일부 의원들 “한준호 후보자, 중대 비리 없어…임명 기회 줘야”",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-13T07:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064239?sid=100"
     },
     {
-     "title": "민주당 일각, 한준호 공개 엄호…“중대한 불법·비리 없어”",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-13T07:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163813?sid=100"
+     "title": "한준호 '임명 강행' 기류에…與 내부서도 갈리는 목소리",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T07:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424594?sid=100"
     }
    ]
   },
@@ -79,10 +80,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-13T06:16:00.000Z",
+   "articles90": 15,
+   "recent20": 1,
+   "press": 15,
+   "firstArticleAt": "2026-12-13T06:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -93,16 +94,16 @@
      "link": "https://www.ajunews.com/view/20261213161035301"
     },
     {
-     "title": "정점식 “한준호 청문보고서 채택 협조 안 해…이 대통령, 자신 있으면...",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-13T07:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370587?sid=100"
-    },
-    {
      "title": "정점식 \"한준호 청문보고서 협조 안 해…자신 있으면 임명하라\"",
      "press": "wolyo.co.kr",
      "publishedAt": "2026-12-13T07:28:00.000Z",
      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322068"
+    },
+    {
+     "title": "정점식 \"거짓인생 한준호가 사법수장 탄핵…헌재, 최대한 빨리 기각을\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-13T07:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454610?sid=100"
     }
    ]
   },
@@ -111,30 +112,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
    "firstArticleAt": "2026-12-13T06:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "李대통령 “불법 부동산 투기 전담기구 설치…투기이익 이상 환수”",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-13T07:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064238?sid=100"
+    },
+    {
+     "title": "이재명 대통령 \"부동산 불법투기 엄벌\"…전담기구 설치·투기이익 환수",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-13T07:50:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893427"
+    },
+    {
      "title": "李대통령 “모든 불법투기 형사처벌 등 엄벌…잔금담보는 정상적 거래”...",
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-13T07:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002736317?sid=100"
-    },
-    {
-     "title": "이 대통령, 불법 부동산 투기 근절… 전담기구 설치 예고",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-13T06:52:00.000Z",
-     "link": "https://www.viva100.com/article/20261213500482"
-    },
-    {
-     "title": "이 대통령, 불법 투기 전담기구 예고…근저당 해명과 집값 정상화 강조",
-     "press": "news.mtn.co.kr",
-     "publishedAt": "2026-12-13T06:42:00.000Z",
-     "link": "https://news.mtn.co.kr/article/2026121315380850244"
     }
    ]
   },
@@ -144,13 +145,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-13T06:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘굿파트너2’ 16% 터졌다…‘아빠 실격’ 문자에 권해효 엔딩, 자체 최...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-13T07:44:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182851"
+    },
     {
      "title": "장나라·김혜윤, '굿파트너2' 16% 돌파",
      "press": "idaegu.co.kr",
@@ -162,21 +169,15 @@
      "press": "sports.donga.com",
      "publishedAt": "2026-12-13T06:36:00.000Z",
      "link": "https://m.entertain.naver.com/article/382/0001310074"
-    },
-    {
-     "title": "'굿파트너2' 이혼의 민낯, 시청률 16%까지 상승",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-13T06:34:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1144441"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1346,
-  "matched": 576,
-  "avgLeadMin": 556,
+  "flagged": 1342,
+  "matched": 575,
+  "avgLeadMin": 557,
   "recent": [
    {
     "keyword": "기프트",
