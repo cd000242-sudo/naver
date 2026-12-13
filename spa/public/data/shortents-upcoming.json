@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T06:13:39.261Z",
+ "builtAt": "2026-12-13T06:23:43.457Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 29,
  "candidates": [
   {
    "keyword": "김도영 연봉 8억원",
    "sources": [
     "daum"
    ],
-   "articles90": 40,
-   "recent20": 7,
-   "press": 40,
+   "articles90": 41,
+   "recent20": 3,
+   "press": 41,
    "firstArticleAt": "2026-12-13T05:04:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[오피셜] 김도영 3년 만에 '몸값 8배' 폭등! 2027시즌 8억 연봉 계약→이...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-13T06:22:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/311/0002089551"
+    },
     {
      "title": "[오피셜] 2025 햄스트링 부상 없었다면 10억 넘었을까? KIA 김도영, 이정...",
      "press": "sportalkorea.com",
@@ -33,76 +39,38 @@
      "press": "asiatoday.co.kr",
      "publishedAt": "2026-12-13T06:04:00.000Z",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005115"
-    },
-    {
-     "title": "'5억→2.5억→8억' 홈런왕 김도영 연봉 220% 인상 놀랍다! 이정후 넘어 ...",
-     "press": "spochoo.com",
-     "publishedAt": "2026-12-13T05:59:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/529/0000079538"
     }
    ]
   },
   {
-   "keyword": "서울대 총학생회 시국선언",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 27,
-   "recent20": 6,
-   "press": 26,
-   "firstArticleAt": "2026-12-13T04:46:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울대 총학생회도 '조희대 탄핵' 우려…\"절제 잃은 견제는 민주주의 위...",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-13T06:10:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733552"
-    },
-    {
-     "title": "서울대생들도 시국선언…\"조희대 대법원장 탄핵 과정에 깊은 우려\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T06:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342306?sid=102"
-    },
-    {
-     "title": "서울대 총학생회도 시국선언…\"대법원장 직무 정지에 깊은 우려\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-13T06:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525330?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "약수역 돌진 운전자 영장심사",
+   "keyword": "약수역 돌진 60대 운전자",
    "sources": [
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-13T04:47:00.000Z",
+   "articles90": 22,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-13T04:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'약수역 돌진' 60대 구속영장 심사...\"죄송합니다\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-13T06:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446113?sid=102"
+     "title": "'약수역 돌진' 60대 운전자 \"급발진 아닌 듯…죄송하다\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T06:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410169?sid=102"
     },
     {
-     "title": "[속보] 승용차로 인도 돌진해 2명 숨지게 한 60대 운전자 “급발진 아닌...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-13T05:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001237492?sid=102"
+     "title": "‘약수역 차량 돌진’ 60대 운전자, 급발진 주장 번복…“아닌 것 같다...",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-13T06:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136379?sid=102"
     },
     {
-     "title": "'2명 사망' 약수역 돌진 운전자 “급발진 아닌 것 같아…죄송하다”",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-13T05:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165856?sid=102"
+     "title": "약수역 돌진 60대운전자 구속심사…\"급발진 아닌 듯\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T06:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935828?sid=102"
     }
    ]
   },
@@ -111,62 +79,94 @@
    "sources": [
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 7,
-   "press": 12,
+   "articles90": 16,
+   "recent20": 2,
+   "press": 13,
    "firstArticleAt": "2026-12-13T05:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "국민의힘, '의원직 총사퇴'로 탄핵 투쟁 나서나…정점식 \"숙고해야 할 문...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-13T06:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165861?sid=100"
+    },
+    {
+     "title": "서울대 총학도 시국선언…고려대선 탄핵 반대 대자보 훼손",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-13T06:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219668?sid=102"
+    },
+    {
      "title": "조희대 탄핵 5당 \"대학가 공론장 열려... 찾아가 설명하겠다\"",
      "press": "ohmynews.com",
      "publishedAt": "2026-12-13T06:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/047/0002539339?sid=100"
-    },
-    {
-     "title": "대법원장 탄핵 후폭풍…심상치 않은 시국선언 확산",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-13T06:00:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030196"
-    },
-    {
-     "title": "고려대 대자보 훼손에…野 \"청년들 양심까지 찢을 순 없다\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-13T05:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005365075?sid=100"
     }
    ]
   },
   {
-   "keyword": "서울 내년 종부세 줄어들 것",
+   "keyword": "조희대 탄핵심판 첫 재판관회의",
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-13T04:47:00.000Z",
-   "exclusive": false,
+   "articles90": 12,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-13T05:10:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령 “서울 주요 지역 내년 종부세 부담 줄어들 것…투기 집값 정...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-13T05:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312223?sid=100"
+     "title": "[단독]탄핵심판 변론 자청한 연수원 동기들…조희대는 사선변호사 선임...",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-13T06:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454594?sid=102"
     },
     {
-     "title": "이 대통령 “서울 주요지역 내년도 종부세 줄어들 것…집값 반드시 정상...",
-     "press": "womennews.co.kr",
-     "publishedAt": "2026-12-13T05:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/310/0000142615?sid=100"
+     "title": "헌재, 14일 조희대 탄핵심판 첫 재판관회의",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T05:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342234?sid=101"
     },
     {
-     "title": "李대통령 \"서울 주요 지역 종부세 내년부터 감소…불법 투기 전담기구 ...",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-13T05:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144255?sid=100"
+     "title": "헌재, 14일 대법원장 탄핵심판 첫 재판관회의",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T05:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342236?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "달러",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-13T04:55:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "스카라무치 “비트코인 3만달러 초반 하락도 가능”",
+     "press": "decenter.kr",
+     "publishedAt": "2026-12-13T06:08:00.000Z",
+     "link": "https://www.decenter.kr/article/20126022?ref=naverdc"
+    },
+    {
+     "title": "[ET시선] 수출 1조 달러 잔치, 초대받은 기업은 단 10곳",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-13T06:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003496315?sid=101"
+    },
+    {
+     "title": "오픈AI, 2027년 상반기 IPO 추진… '1.25조 달러' 기업가치 시험대",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-13T05:36:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005100"
     }
    ]
   },
@@ -175,30 +175,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 25,
-   "recent20": 4,
+   "articles90": 26,
+   "recent20": 5,
    "press": 6,
    "firstArticleAt": "2026-12-13T05:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정점식 국민의힘 원내대표 발언",
+     "title": "현안 기자간담회 참석하는 정점식 원내대표",
      "press": "gukjenews.com",
-     "publishedAt": "2026-12-13T06:12:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780525"
+     "publishedAt": "2026-12-13T06:22:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780529"
     },
     {
-     "title": "기자간담회서 발언하는 정점식 원내대표",
+     "title": "정점식 국민의힘 원내대표, 현안 관련 기자간담회",
      "press": "gukjenews.com",
-     "publishedAt": "2026-12-13T06:10:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780524"
+     "publishedAt": "2026-12-13T06:16:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780527"
     },
     {
-     "title": "정점식 \"대법원장 탄핵, 다툼 여지 없이 기각해야\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-13T05:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410166?sid=100"
+     "title": "정점식 원내대표 가자간담회 발언",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-13T06:14:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780526"
     }
    ]
   },
@@ -207,13 +207,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-13T04:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[영상] 세르비아 폭발물공장 연쇄 폭발…11명 사망·1천700여명 부상",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T06:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016496275?sid=104"
+    },
     {
      "title": "우크라에 탄약 댄 배신의 대가? 세르비아 공장 폭발 러 배후설",
      "press": "joongang.co.kr",
@@ -225,12 +231,38 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-13T05:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002446105?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "서울 일반고 진학률",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T05:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울 일반고 4년제 진학률 5년 연속 '꼴찌'...\"인서울 못 갈 바엔 N수\"",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-13T06:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087966?sid=102"
     },
     {
-     "title": "세르비아 폭발물 공장 연쇄 폭발…11명 사망·1천600명 부상",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-13T05:32:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889080"
+     "title": "서울 일반고생 4년제 진학 45.2%…5년 새 최저",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-13T06:08:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199099"
+    },
+    {
+     "title": "서울 살아도 좁은 '인서울' 문... 일반고 4년제 대학 진학률 전국 최하위",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-13T05:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971095?sid=102"
     }
    ]
   },
@@ -239,10 +271,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T04:46:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T05:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,15 +299,47 @@
    ]
   },
   {
+   "keyword": "비담 문무 반란",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T05:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'문무' 김강우, 목에 칼이 몇 자루야? 표정은 태연",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-13T06:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021677"
+    },
+    {
+     "title": "‘문무’ 이현욱·김강우, 신라 지키기 위한 사투…반란·외세 위협에 맞...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-13T05:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763611"
+    },
+    {
+     "title": "문무 이현욱·김강우, 신라 위한 사투",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-13T05:16:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612130053"
+    }
+   ]
+  },
+  {
    "keyword": "굿파트너 2",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T04:50:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-13T05:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -302,9 +366,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1339,
-  "matched": 571,
-  "avgLeadMin": 570,
+  "flagged": 1343,
+  "matched": 570,
+  "avgLeadMin": 571,
   "recent": [
    {
     "keyword": "20대 일자리 감소",
