@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T21:49:22.029Z",
+ "builtAt": "2026-12-13T21:59:26.221Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,62 @@
    "sources": [
     "daum"
    ],
-   "articles90": 36,
-   "recent20": 10,
-   "press": 33,
-   "firstArticleAt": "2026-12-13T20:22:00.000Z",
+   "articles90": 40,
+   "recent20": 9,
+   "press": 37,
+   "firstArticleAt": "2026-12-13T20:36:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령, 美 마이애미 G20 참석차 출국…한미 양자회담 성사 촉각",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-13T21:46:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156789"
+     "title": "트럼프, G20서 이재명 만남 예고·시진핑과 15일 만찬…푸틴 화상 참석",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-13T21:58:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005201"
     },
     {
-     "title": "트럼프 \"이재명 대통령 만날 것… 우리는 좋은 관계\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-13T21:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971191?sid=104"
+     "title": "트럼프 \"李대통령과 만날 것\"… 한미 현안 돌파구 주목",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-13T21:58:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457183"
     },
     {
-     "title": "美트럼프 \"이재명 대통령 만날 것…우리는 좋은 관계\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-13T21:40:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789488"
+     "title": "트럼프 \"이재명 대통령 만날 것\"…핵잠·전작권 등 논의 가능성",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-13T21:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005365205?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "데이브레이크 이원석 이혼",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-13T20:49:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "데이브레이크 이원석, 이혼 후 심경 고백…“집 근처만 와도 숨 안 쉬어...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-13T21:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763645"
+    },
+    {
+     "title": "'연세대 출신' 이원석, 알고 보니 초엘리트 집안…SKY 수두룩 \"집에서 연...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-13T21:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089718"
+    },
+    {
+     "title": "데이브레이크 이원석 이혼, 아내 근처 호흡 곤란-누나 곁으로",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-13T21:36:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96885"
     }
    ]
   },
@@ -77,7 +109,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1403,
+  "flagged": 1404,
   "matched": 622,
   "avgLeadMin": 592,
   "recent": [
