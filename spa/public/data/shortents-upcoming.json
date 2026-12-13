@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T00:01:11.206Z",
+ "builtAt": "2026-12-13T00:11:14.583Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,27 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "날씨",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 13,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-12T22:33:00.000Z",
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-12T22:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전국 곳곳 비·눈…강원 산지 최대 40㎝ 이상 폭설[내일날씨]",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T00:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341791?sid=103"
+    },
     {
      "title": "[내일날씨] 강원 산지 '눈폭탄' 주의…남부지방엔 비",
      "press": "yna.co.kr",
@@ -33,44 +40,6 @@
      "press": "biz.sbs.co.kr",
      "publishedAt": "2026-12-12T23:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/374/0000549025?sid=101"
-    },
-    {
-     "title": "[오늘날씨] 전국 곳곳 비·눈…강원산지 최대 30cm 폭설",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-12T23:48:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094261"
-    }
-   ]
-  },
-  {
-   "keyword": "하정우 차정원 결혼",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-12T23:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "하정우♥차정원, 오늘(13일) 결혼... 10년 인연 끝 백년가약",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-12T23:58:00.000Z",
-     "link": "https://www.insight.co.kr/news/585933"
-    },
-    {
-     "title": "[오늘결혼] 하정우♥차정원, 10년 열애 결실⋯김남길·주지훈 사회",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-12T23:58:00.000Z",
-     "link": "http://www.joynews24.com/view/2036730"
-    },
-    {
-     "title": "황보라도 통 크게 쏠까…예식비 다 내준 하정우, 오늘 ♥차정원과 결혼",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-12T23:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001150016"
     }
    ]
   },
@@ -80,7 +49,7 @@
     "nate"
    ],
    "articles90": 22,
-   "recent20": 17,
+   "recent20": 16,
    "press": 7,
    "firstArticleAt": "2026-12-12T22:44:00.000Z",
    "exclusive": false,
@@ -93,48 +62,48 @@
      "link": "https://n.news.naver.com/mnews/article/020/0003769311?sid=100"
     },
     {
-     "title": "김정은, 식료설비종합공장 종합지령실 시찰",
+     "title": "김정은, 식료설비종합공장 찾아 국산화 강조",
      "press": "news1.kr",
      "publishedAt": "2026-12-12T23:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341742?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/421/0009341736?sid=100"
     },
     {
-     "title": "김정은이 둘러본 식료설비종합공장 내부",
+     "title": "공장 현대화 수준에 만족감 표시한 김정은",
      "press": "news1.kr",
      "publishedAt": "2026-12-12T23:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341731?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/421/0009341735?sid=100"
     }
    ]
   },
   {
-   "keyword": "트럼프 젤렌스키 통화",
+   "keyword": "은가은 박현호 딸 혈관종 고백",
    "sources": [
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 3,
+   "recent20": 0,
    "press": 7,
-   "firstArticleAt": "2026-12-12T22:36:00.000Z",
+   "firstArticleAt": "2026-12-12T23:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"푸틴 공세 중단할 것…젤렌스키 통화 분위기 좋았다\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-12T23:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549026?sid=101"
+     "title": "'살림남' 박현호·은가은 육아 갈등과 화해…시청률 최고 5.3%",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-12T23:30:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299778"
     },
     {
-     "title": "트럼프 \"푸틴 공세 멈출 것…젤렌스키 통화 분위기 좋았다\"",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-12T23:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370561?sid=104"
+     "title": "'살림하는 남자들2' 박현호, 딸 육아 도와준 母와 티격태격",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-12T23:28:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789366"
     },
     {
-     "title": "트럼프 \"러·우크라 성탄·새해 휴전 합의\"…양국, 휴전 날짜 놓고 이견",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-12T23:46:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010004911"
+     "title": "'은가은♥' 박현호, 딸 혈관종 투병 고백 \"대학병원서 치료, 죄책감 크다...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-12T23:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004474695"
     }
    ]
   },
@@ -144,13 +113,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 5,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-12-12T23:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘정도전’ 작가 쓴 ‘신의 구슬’ 실제 역사 바탕으로 만들었다더니",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-13T00:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196824"
+    },
     {
      "title": "‘OST 여왕’ 린, ‘신의 구슬’ OST ‘하루였고 전부였다’ 발매",
      "press": "munhwa.com",
@@ -162,54 +137,78 @@
      "press": "news.jtbc.co.kr",
      "publishedAt": "2026-12-12T23:48:00.000Z",
      "link": "https://m.entertain.naver.com/article/437/0000525306"
-    },
-    {
-     "title": "'신의 구슬' 안보현·이성민, 절벽으로 몸 던졌다…시청률 하락 4.0% [종...",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-12T23:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021669"
     }
    ]
   },
   {
-   "keyword": "파타야 한국인 사망",
+   "keyword": "심정은 20일 결혼",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-12T22:42:00.000Z",
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-12T23:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "파타야서 한국인 여성 시신…도주했던 20대 체포",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-12T23:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935697?sid=104"
+     "title": "심정은 20일 결혼 \"협박 NO\" 폭소 유발 청첩장",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-13T00:08:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96859"
     },
     {
-     "title": "한국인 추정 여성 태국서 숨진 채 발견…20대 한국 남성 체포",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-12T23:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001167699?sid=104"
+     "title": "코미디언 심정은, 깜짝 결혼 발표… 웨딩드레스 자태 공개하며 “내가 ...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-13T00:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546576"
     },
     {
-     "title": "파타야 고급 콘도서 30대 韓 여성 숨진 채 발견... 20대 한국인 남성 긴...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-12T22:48:00.000Z",
-     "link": "https://www.insight.co.kr/news/585929"
+     "title": "MBC 코미디언 심정은, 20일 결혼한다 “영혼 결혼식 NO, 남자 협박 NO”",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-12T23:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001196821"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1316,
-  "matched": 577,
-  "avgLeadMin": 512,
+  "flagged": 1315,
+  "matched": 580,
+  "avgLeadMin": 527,
   "recent": [
+   {
+    "keyword": "이재성이 결승골 라이프치히",
+    "hitKeyword": "아이데일 결승골",
+    "hitAt": "2026-12-13T09:00:00+09:00",
+    "leadMin": 9910
+   },
+   {
+    "keyword": "트럼프·시진핑 15일 만찬",
+    "hitKeyword": "트럼프 G20 골프 부인",
+    "hitAt": "2026-12-13T09:00:00+09:00",
+    "leadMin": 59
+   },
+   {
+    "keyword": "차정원 주지훈김남길 사회",
+    "hitKeyword": "하정우 차정원 결혼",
+    "hitAt": "2026-12-13T09:00:00+09:00",
+    "leadMin": 19
+   },
+   {
+    "keyword": "트럼프 젤렌스키 통화",
+    "hitKeyword": "트럼프 G20 골프 부인",
+    "hitAt": "2026-12-13T09:00:00+09:00",
+    "leadMin": 19
+   },
+   {
+    "keyword": "파타야 한국인 사망",
+    "hitKeyword": "파타야 한국인 여성 사망",
+    "hitAt": "2026-12-13T09:00:00+09:00",
+    "leadMin": 19
+   },
    {
     "keyword": "이스라엘 가자지구 공격",
     "hitKeyword": "이스라엘 가자 공격",
@@ -239,36 +238,6 @@
     "hitKeyword": "김진아 LPBA 첫 우승",
     "hitAt": "2026-12-13T07:00:00+09:00",
     "leadMin": 392
-   },
-   {
-    "keyword": "김진아 LPBA 첫 우승",
-    "hitKeyword": "김진아 LPBA 첫 우승",
-    "hitAt": "2026-12-13T07:00:00+09:00",
-    "leadMin": 361
-   },
-   {
-    "keyword": "김진아 LPBA 결승",
-    "hitKeyword": "김진아 LPBA 첫 우승",
-    "hitAt": "2026-12-13T07:00:00+09:00",
-    "leadMin": 351
-   },
-   {
-    "keyword": "트럼프·시진핑 15일 만찬",
-    "hitKeyword": "트럼프 시진핑 만찬 예정",
-    "hitAt": "2026-12-13T07:00:00+09:00",
-    "leadMin": 90
-   },
-   {
-    "keyword": "트럼프 시진핑 15일 만찬",
-    "hitKeyword": "트럼프 시진핑 만찬 예정",
-    "hitAt": "2026-12-13T07:00:00+09:00",
-    "leadMin": 70
-   },
-   {
-    "keyword": "파타야서 한국인 체포",
-    "hitKeyword": "파타야 한국인 체포",
-    "hitAt": "2026-12-13T06:30:00+09:00",
-    "leadMin": 664
    }
   ]
  }
