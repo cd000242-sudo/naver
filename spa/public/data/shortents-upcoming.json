@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T14:36:47.504Z",
+ "builtAt": "2026-12-13T14:46:50.740Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,41 +8,8 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
- "candidates": [
-  {
-   "keyword": "레오 14세 추기경 임명",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-13T13:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "레오 14세 첫 추기경 인선… 뉴욕·파리대교구장 등 7명",
-     "press": "dkilbo.com",
-     "publishedAt": "2026-12-13T14:06:00.000Z",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=564326"
-    },
-    {
-     "title": "레오 14세 교황, 즉위 후 첫 추기경 7명 임명…한국은 미포함",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-13T14:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312343?sid=104"
-    },
-    {
-     "title": "레오 14세, 교황 즉위 후 첫 추기경 임명…7명에 한국은 미포함",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-13T13:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005365181?sid=104"
-    }
-   ]
-  }
- ],
+ "measured": 22,
+ "candidates": [],
  "hitRate": {
   "days": 7,
   "flagged": 1402,
