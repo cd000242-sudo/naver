@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T21:09:07.533Z",
+ "builtAt": "2026-12-13T21:19:10.910Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "트럼프 이재명 만남",
+   "keyword": "트럼프 이재명 대통령",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
+   "articles90": 24,
+   "recent20": 15,
+   "press": 24,
    "firstArticleAt": "2026-12-13T20:16:00.000Z",
-   "exclusive": false,
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 “이재명 대통령 만날 것…우리는 좋은 관계”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-13T21:02:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612140002?mtm_campaign=naver"
+     "title": "트럼프 \"이재명 대통령 만날 것...우리는 좋은 관계\"",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-13T21:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142618?sid=104"
     },
     {
-     "title": "트럼프 \"이재명 대통령 만날 것\"…G20 계기 한미 정상회담 주목",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-13T20:56:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467393"
+     "title": "트럼프 \"李 대통령과 좋은 관계, 만날 것\"…G20 한미회담 성사될까",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-13T21:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014380720?sid=104"
     },
     {
-     "title": "트럼프 “李대통령 많이 좋아해…좋은 관계 맺고 있다”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-13T20:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839695?sid=100"
+     "title": "트럼프 “이 대통령 만날 것···나는 그를 좋아한다”",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-13T21:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488778?sid=104"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T19:40:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-13T20:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'G20 참석' 美마이애미 도착한 시진핑…트럼프 \"모시게 돼 영광\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-13T20:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855652?sid=104"
+     "title": "시진핑, G20 참석차 미국 도착…반도체 갈등 속 미·중 무역 휴전 연장 ...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-13T21:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836694?sid=104"
     },
     {
-     "title": "시진핑, 마이애미 도착…G20 이어 트럼프와 만찬",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T20:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935899?sid=104"
+     "title": "'G20 참석' 시진핑 도착‥무역휴전 연장하나",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-13T21:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541850?sid=104"
     },
     {
-     "title": "시진핑, G20 참석차 美마이애미 도착…트럼프와 15일 만찬 주목",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-13T20:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572244?sid=104"
+     "title": "G20 D-1 시진핑 마이애미 도착...한미 정상회담 성사될까?",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-13T20:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446253?sid=104"
     }
    ]
   },
@@ -79,37 +79,69 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T19:44:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T20:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[사찰 날씨] 12월 14일(음 11.6) 내일까지 강원산지 많은 눈, 남부 오후 ...",
+     "press": "bulkyo21.com",
+     "publishedAt": "2026-12-13T21:18:00.000Z",
+     "link": "http://www.bulkyo21.com/news/articleView.html?idxno=65852"
+    },
+    {
+     "title": "[오늘 날씨] 12월 14일 강원 산지 내일까지 눈…많은 곳 30cm 이상",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-12-13T21:16:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=421778"
+    },
     {
      "title": "[날씨] 출근길 전국 곳곳 비…강원 산지 '대설 경보'",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-13T20:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000935910?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "맨유",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T20:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[PL REVIEW] 19위 맨유 사실상 꼴찌! 진짜 강등 위기...20위 팰리스에 1-...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-12-13T21:05:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000228140"
     },
     {
-     "title": "전국 눈비에 강풍까지…강원 산지 40㎝ 폭설[오늘날씨]",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-13T20:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424663?sid=103"
+     "title": "크리스털 팰리스, 맨유에 전반 1-0…마테타가 골킥 실수 놓치지 않았다",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-13T20:56:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851765"
     },
     {
-     "title": "[오늘의 날씨] 강원산지 최고 30cm 이상 폭설…전국 최대 70km/h 강풍에 해...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-13T19:44:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300146"
+     "title": "[pl.review] 맨유 강등행 지옥열차 탔다…'마테타 멀티골' 최하위 팰리스...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2026-12-13T20:54:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000091371"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1401,
+  "flagged": 1403,
   "matched": 622,
   "avgLeadMin": 571,
   "recent": [
