@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T09:44:59.170Z",
+ "builtAt": "2026-12-13T09:55:03.765Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "한준호 청문회 문자",
    "sources": [
     "daum"
    ],
-   "articles90": 51,
-   "recent20": 7,
-   "press": 46,
-   "firstArticleAt": "2026-12-13T08:22:00.000Z",
+   "articles90": 54,
+   "recent20": 6,
+   "press": 49,
+   "firstArticleAt": "2026-12-13T08:28:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 청와대 \"한준호와 문자, 靑 관계자 아니다\"",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-13T09:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002470246?sid=100"
+     "title": "靑 “한준호 청문회 문자 상대방, 청와대 관계자 아냐…추측성 주장 유...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-13T09:54:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612130042?mtm_campaign=naver"
     },
     {
-     "title": "청와대 \"한준호 문자 상대방, 靑 관계자 아니다\"…韓 청문회 답변과 배...",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-13T09:36:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733618"
+     "title": "한준호, ‘스폰서·유흥업소’ 의혹 등에 “허위사실 책임 묻겠다”",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-13T09:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370607?sid=100"
     },
     {
-     "title": "[속보] 靑 \"한준호와 '하트 문자' 상대, 청와대 관계자 아냐\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-13T09:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001083546?sid=100"
+     "title": "청와대, 한준호 ‘청문회 문자’ 선 긋기…“대변인실 등 관계자 아냐”",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-13T09:48:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=20261213184617548d6c92cbcc5_1"
     }
    ]
   },
@@ -48,13 +48,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 50,
-   "recent20": 7,
-   "press": 30,
-   "firstArticleAt": "2026-12-13T08:16:00.000Z",
+   "articles90": 30,
+   "recent20": 2,
+   "press": 26,
+   "firstArticleAt": "2026-12-13T08:26:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "G20 출국 대통령 향해 장동혁 \"아무 말 말고 셀카나 찍고 오라\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-13T09:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539352?sid=100"
+    },
     {
      "title": "이 대통령, G20 참석차 미국 순방…한미정상회담 성사 주목",
      "press": "news.jtbc.co.kr",
@@ -66,12 +72,38 @@
      "press": "segye.com",
      "publishedAt": "2026-12-13T09:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004182705?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "하정우♥차정원 과분한 사랑",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-13T08:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "하정우·차정원 오늘 결혼...\"과분한 사랑, 평생 뜨겁게 돌려 드릴 것\"",
+     "press": "hg-times.com",
+     "publishedAt": "2026-12-13T09:52:00.000Z",
+     "link": "https://www.hg-times.com/news/articleView.html?idxno=307861"
     },
     {
-     "title": "李대통령, G20 참석 위해 美로 출국…트럼프 정상회담 이뤄질까",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-13T09:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003496364?sid=100"
+     "title": "하정우♥차정원, 웨딩화보 공개 •결혼 관련 입 열었다 \"평생 뜨겁게 돌...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-13T09:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000643716"
+    },
+    {
+     "title": "하정우♥차정원 결혼, 박찬욱ㆍ유재석 ㆍ임영웅 시상식 방불케 한 '초호...",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-13T09:40:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62122"
     }
    ]
   },
@@ -108,49 +140,23 @@
    ]
   },
   {
-   "keyword": "하정우♥차정원 과분한 사랑",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-12-13T08:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "하정우♥차정원 결혼, 박찬욱ㆍ유재석 ㆍ임영웅 시상식 방불케 한 '초호...",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-13T09:40:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62122"
-    },
-    {
-     "title": "하정우♥차정원, 철통 보안 속 비공개 결혼식…유재석·임영웅 하객 등...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-13T09:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089589"
-    },
-    {
-     "title": "하정우♥차정원, 오늘(13일) 결혼 소감⋯웨딩 보도 공개",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-13T09:26:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660203"
-    }
-   ]
-  },
-  {
    "keyword": "복면가왕 황금 마스크",
    "sources": [
     "daum"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-13T08:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김구라, 지난주 수모 씻나..복면 가수 등장에 \"손맛 왔다\" [복면가왕]",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-13T09:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003495102"
+    },
     {
      "title": "김현철, 복면 가수 정체 알고 결정적 힌트 투척‥비난 폭주(복면가왕)",
      "press": "newsen.com",
@@ -162,12 +168,6 @@
      "press": "newsen.com",
      "publishedAt": "2026-12-13T09:19:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001196905"
-    },
-    {
-     "title": "복면가왕 로봇, 삽살개, 호랑이 정체는 누구?",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-13T09:08:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612130066"
     }
    ]
   },
@@ -176,13 +176,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-13T08:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "오픈AI, 내년 상반기 IPO 추진…앤트로픽 흥행에 속도",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-13T09:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561187?sid=105"
+    },
     {
      "title": "오픈AI, GPT-6.3 아스트라 공개...내년 'IPO' 승부수?",
      "press": "gametoc.co.kr",
@@ -194,86 +200,15 @@
      "press": "rightknow.co.kr",
      "publishedAt": "2026-12-13T08:54:00.000Z",
      "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35564"
-    },
-    {
-     "title": "앤트로픽에 자극?…오픈AI, 적자 불구 내년초 상장 재도전",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-13T08:30:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003259"
-    }
-   ]
-  },
-  {
-   "keyword": "hd현대중공업",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T08:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "HD현대중공업, 국내 조선업계 최초 美 CMMC 레벨2 인증 획득",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-13T09:32:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513602"
-    },
-    {
-     "title": "HD현대중공업, 美 방산 사이버보안 조선업 첫 인증",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-13T09:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005365150?sid=101"
-    },
-    {
-     "title": "HD현대중공업, 미국 방산 사이버보안 인증 획득…함정 건조 공급망 진입...",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-13T08:24:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156786"
-    }
-   ]
-  },
-  {
-   "keyword": "국힘 총사퇴 거론",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T08:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국힘 “헌재, 사법장악 광기 막아야… 신속 기각을” [대법원장 탄핵소...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-13T09:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182699?sid=100"
-    },
-    {
-     "title": "국힘, 헌재판관 압박 \"김상환·오영준, 결단하라\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-13T08:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002539348?sid=100"
-    },
-    {
-     "title": "국힘, '조희대 탄핵'에 의원직 총사퇴론까지…\"與, 선별 수리 가능성\" 신...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T08:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014380512?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1361,
-  "matched": 586,
-  "avgLeadMin": 553,
+  "flagged": 1360,
+  "matched": 585,
+  "avgLeadMin": 554,
   "recent": [
    {
     "keyword": "서승재-김원호 2연패",
