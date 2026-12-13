@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T15:17:01.423Z",
+ "builtAt": "2026-12-13T15:27:05.468Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,25 +8,25 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "일본",
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 6,
-   "press": 7,
+   "articles90": 9,
+   "recent20": 4,
+   "press": 8,
    "firstArticleAt": "2026-12-13T14:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[부경호의 미래를 묻다] 메모리 반도체 점유율 1위 한국…40년 전 일본처...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-13T15:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572205?sid=110"
+     "title": "일본 1-0 무너뜨렸는데…프랑스 또 침몰했다, U-17 월드컵 3위 결정전서...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2026-12-13T15:21:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000091361"
     },
     {
      "title": "[현대백화점그룹] 현대홈쇼핑 대화형 AI 서비스 도입·한섬 일본 패션 브...",
@@ -35,17 +35,113 @@
      "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2407145"
     },
     {
-     "title": "도·일본 나가노현 우호교류 '새로운 10년' 다짐",
-     "press": "kado.net",
-     "publishedAt": "2026-12-13T15:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000216847?sid=100"
+     "title": "[부경호의 미래를 묻다] 메모리 반도체 점유율 1위 한국…40년 전 일본처...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-13T15:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572205?sid=110"
+    }
+   ]
+  },
+  {
+   "keyword": "고아성 저격",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T14:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'24세에 검사와 결혼' 김수민, 고아성 저격 논란 사과 \"이른 결혼·출산...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-13T15:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089685"
+    },
+    {
+     "title": "김수민 전 아나, 공개 저격 논란 해명…\"누군가 겨냥한 것 아냐\"[셀럽톡...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-13T15:02:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797173287532578005"
+    },
+    {
+     "title": "“저격 의도 전혀 없었다”…김수민 전 아나운서, 고아성 결혼관 논란에...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-13T14:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001287418"
+    }
+   ]
+  },
+  {
+   "keyword": "G20 정상회의 이재명",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T14:22:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재명 대통령, G20 참석·페루 방문…트럼프와 회담 성사 주목",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-13T15:12:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780674"
+    },
+    {
+     "title": "이재명 대통령, G20 참석차 출국",
+     "press": "ksilbo.co.kr",
+     "publishedAt": "2026-12-13T15:04:00.000Z",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075072"
+    },
+    {
+     "title": "이 대통령, G20 참석차 미국 출국...페루도 공식 방문",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-13T14:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446209?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "잔 차파크 첫 우승",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-13T14:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'감격의 첫 우승' 차파크 \"아내 응원 덕에 버텼다\"[PBA]",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-13T15:06:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945272"
+    },
+    {
+     "title": "[ST포토] PBA 첫 트로피 들어올린 잔 차파크",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-13T14:40:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110353445154"
+    },
+    {
+     "title": "[ST포토] 잔 차파크, 첫 우승 트로피 세리머니",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-13T14:38:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110353290021"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1400,
+  "flagged": 1402,
   "matched": 620,
   "avgLeadMin": 556,
   "recent": [
