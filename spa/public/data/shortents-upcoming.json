@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T05:53:32.242Z",
+ "builtAt": "2026-12-13T06:03:35.781Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,121 +8,121 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "김도영 연봉 8억원",
+   "keyword": "조희대 탄핵심판",
    "sources": [
     "daum"
    ],
-   "articles90": 32,
-   "recent20": 15,
-   "press": 32,
-   "firstArticleAt": "2026-12-13T05:04:00.000Z",
+   "articles90": 34,
+   "recent20": 8,
+   "press": 28,
+   "firstArticleAt": "2026-12-13T04:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 탄핵심판 본격…李선거법·내란 재판 어디까지 들여다볼까",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-13T05:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123508?sid=102"
+    },
+    {
+     "title": "[헌정사 초유 대법원장 탄핵]조희대 탄핵심판 본격화…탄핵 사유 곳곳 ...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-13T05:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045583?sid=102"
+    },
+    {
+     "title": "오세훈 서울시장, 조희대 탄핵 반발…\"국회 권한 오남용\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-13T05:52:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546954"
+    }
+   ]
+  },
+  {
+   "keyword": "김도영 역대 최고액 8억원",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 26,
+   "recent20": 11,
+   "press": 26,
+   "firstArticleAt": "2026-12-13T05:05:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "KIA 김도영, 연봉 8억원으로 인상…6년 차 역대 최고액",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-13T05:52:00.000Z",
-     "link": "https://www.ajunews.com/view/20261213144531257"
+     "title": "KIA 김도영, 연봉 8억원에 재계약-KBO 역대 6년 차 최고액 경신",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-13T05:58:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96877"
     },
     {
-     "title": "KIA 김도영, 연봉 8억원 재계약…이정후 넘은 KBO 6년 차 최고액",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-13T05:50:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299872"
+     "title": "김도영, 내년 연봉 8억 원…이정후 넘어 '6년차 최고액'",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-13T05:55:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/469/0000971100"
     },
     {
-     "title": "'홈런왕' 김도영, 연봉 '8억'에 KIA와 재계약 … 역대 6년 차 최고 연봉",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-13T05:50:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/13/2026121350067.html"
+     "title": "[프로야구] 김도영, 연봉 8억원 도장…이정후 넘어 KBO 6년차 최고액",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-13T05:55:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261213000069"
     }
    ]
   },
   {
-   "keyword": "한준호 스폰서 의혹 책임 묻겠다",
+   "keyword": "서울대 총학생회 시국선언",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 16,
-   "recent20": 5,
-   "press": 16,
-   "firstArticleAt": "2026-12-13T04:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 “스폰서 의혹 등 허위사실 유포, 책임 묻겠다”",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-13T05:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163806?sid=100"
-    },
-    {
-     "title": "26분 간격으로 나온 李·한준호의 '허위사실 경고'…野 \"국민 협박하나...",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-13T05:48:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733539"
-    },
-    {
-     "title": "'거짓말 공직자' 질타했던 李…한준호 임명에 부메랑 되나",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-13T05:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005365074?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "지역 종부세 줄어들 것 내후년은",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-13T04:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령 “서울 주요지역 내년도 종부세 줄어들 것…집값 반드시 정상...",
-     "press": "womennews.co.kr",
-     "publishedAt": "2026-12-13T05:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/310/0000142615?sid=100"
-    },
-    {
-     "title": "李대통령 \"서울 주요 지역 종부세 내년부터 감소…불법 투기 전담기구 ...",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-13T05:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144255?sid=100"
-    },
-    {
-     "title": "李대통령 “서울 주요 지역 내년도 종부세 줄어들 것”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-13T05:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708420?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "약수역 운전자 출석",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 18,
+   "articles90": 24,
    "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-13T04:48:00.000Z",
+   "press": 23,
+   "firstArticleAt": "2026-12-13T04:37:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대법원장 탄핵 후폭풍…심상치 않은 시국선언 확산",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-13T06:00:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030196"
+    },
+    {
+     "title": "'온라인 시국선언 지도' 등장…서울대 총학생회도 동참",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-13T05:58:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030369"
+    },
+    {
+     "title": "[속보] 서울대 총학생회도 시국선언…\"민주주의는 절제 위에 선다\"",
+     "press": "kado.net",
+     "publishedAt": "2026-12-13T05:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000216670?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "약수역 돌진 운전자 영장심사",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 23,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-13T04:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'3명 사상' 약수역 차량 돌진사고 운전자 \"급발진 아닌 것 같다\"",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-13T05:52:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546953"
+     "title": "[속보] 승용차로 인도 돌진해 2명 숨지게 한 60대 운전자 “급발진 아닌...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-13T05:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001237492?sid=102"
     },
     {
      "title": "'2명 사망' 약수역 돌진 운전자 “급발진 아닌 것 같아…죄송하다”",
@@ -139,34 +139,66 @@
    ]
   },
   {
-   "keyword": "조 대법원장 탄핵 대자보",
+   "keyword": "대법원장 탄핵 반대 대자보",
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 7,
+   "articles90": 20,
+   "recent20": 8,
+   "press": 14,
+   "firstArticleAt": "2026-12-13T04:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 탄핵 5당 \"대학가 공론장 열려... 찾아가 설명하겠다\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-13T06:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539339?sid=100"
+    },
+    {
+     "title": "대법원장 탄핵 후폭풍…심상치 않은 시국선언 확산",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-13T06:00:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030196"
+    },
+    {
+     "title": "'시국선언 반대 목소리'",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T05:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342287?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "서울 내년 종부세 줄어들 것",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 2,
+   "press": 14,
    "firstArticleAt": "2026-12-13T04:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘조희대 탄핵’ 후폭풍 일파만파…국힘, 장외투쟁 넘어 전 당원 행동",
-     "press": "etoday.co.kr",
+     "title": "이 대통령 “서울 주요 지역 내년 종부세 부담 줄어들 것…투기 집값 정...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-13T05:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312223?sid=100"
+    },
+    {
+     "title": "이 대통령 “서울 주요지역 내년도 종부세 줄어들 것…집값 반드시 정상...",
+     "press": "womennews.co.kr",
      "publishedAt": "2026-12-13T05:46:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660172"
+     "link": "https://n.news.naver.com/mnews/article/310/0000142615?sid=100"
     },
     {
-     "title": "흔들리는 사법·들끓는 캠퍼스, 탄핵 정국 일촉즉발",
-     "press": "newsgn.com",
-     "publishedAt": "2026-12-13T05:40:00.000Z",
-     "link": "https://www.newsgn.com/news/articleView.html?idxno=591709"
-    },
-    {
-     "title": "\"조희대 탄핵이 진정한 삼권분립\"…고대 캠퍼스 내걸린 찬성 대자보",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-13T05:36:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612131429019688"
+     "title": "李대통령 \"서울 주요 지역 종부세 내년부터 감소…불법 투기 전담기구 ...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-13T05:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144255?sid=100"
     }
    ]
   },
@@ -175,13 +207,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 1,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-13T04:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이현중 NBA 꿈 아니다! 3점 쾅쾅쾅쾅+20점 8리바운드→립시티 연장 승리...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-13T06:01:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/117/0004132897"
+    },
     {
      "title": "본스 하일랜드 28점 폭발…NBA 미네소타, 피닉스 원정서 131-119 완승",
      "press": "topstarnews.net",
@@ -193,12 +231,70 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-13T05:28:00.000Z",
      "link": "https://m.sports.naver.com/basketball/article/001/0016496204"
+    }
+   ]
+  },
+  {
+   "keyword": "정점식 원내대표 현안",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 23,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T05:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정점식 \"대법원장 탄핵, 다툼 여지 없이 기각해야\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T05:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410166?sid=100"
     },
     {
-     "title": "이현중, NBA G리그서 20득점·8리바운드 맹활약…립시티 123-119 승리",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-13T05:20:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851591"
+     "title": "정점식 \"한준호가 대법원장 탄핵하는 세상…헌재, 신속 기각해야\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-13T05:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014380354?sid=100"
+    },
+    {
+     "title": "[포토] 정점식 '헌재, 법과 양심에 따라 신속하게 기각시켜 달라'",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-13T05:36:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005103"
+    }
+   ]
+  },
+  {
+   "keyword": "세르비아 폭발물 공장 폭발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T04:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "우크라에 탄약 댄 배신의 대가? 세르비아 공장 폭발 러 배후설",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-13T05:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572105?sid=104"
+    },
+    {
+     "title": "세르비아 폭발물 공장서 대형 폭발...\"최소 11명 사망·천7백여 명 부상...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-13T05:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446105?sid=104"
+    },
+    {
+     "title": "세르비아 폭발물 공장 연쇄 폭발…11명 사망·1천600명 부상",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-13T05:32:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889080"
     }
    ]
   },
@@ -208,12 +304,18 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 2,
    "press": 4,
    "firstArticleAt": "2026-12-13T04:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[부고] 김부겸(전 국무총리)씨 모친상",
+     "press": "kyongbuk.co.kr",
+     "publishedAt": "2026-12-13T06:00:00.000Z",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094008"
+    },
     {
      "title": "[부고] 김부겸(전 국무총리)씨 모친상 외",
      "press": "viva100.com",
@@ -225,54 +327,67 @@
      "press": "it.chosun.com",
      "publishedAt": "2026-12-13T05:20:00.000Z",
      "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003254"
-    },
-    {
-     "title": "[부고]김부겸(전 국무총리)씨 모친상",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-13T05:08:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733517"
     }
    ]
   },
   {
-   "keyword": "페레이라 UFC 헤비급",
+   "keyword": "굿파트너 2",
    "sources": [
-    "daum"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T04:36:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T04:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'샤마' 페레이라, 왼손 훅 한 방으로 따낸 KO승…UFC 헤비급 첫 승",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T05:30:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/421/0009342183"
+     "title": "'굿파트너2' 자체 최고 시청률…김혜윤 가족사 충격",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-13T05:56:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299847"
     },
     {
-     "title": "UFC 헤비급 3위 잠재웠다! 페레이라, 파블로비치에게 역전 KO승→UFC 세 ...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-13T05:24:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/117/0004132894"
+     "title": "“롤모델이 엄마 내연남?”…‘굿파트너2’, 김지상 보내고 ‘핵폭탄’...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-13T05:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736296?sid=103"
     },
     {
-     "title": "[UFC 335] 파블로비치에 펀치 날리는 페레이라",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-13T05:14:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780491"
+     "title": "\"아빠 실격\" 딸 손절 엔딩…'굿파트너2' 시청률 15% 돌파",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-13T04:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276023?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1335,
-  "matched": 569,
-  "avgLeadMin": 564,
+  "flagged": 1343,
+  "matched": 572,
+  "avgLeadMin": 570,
   "recent": [
+   {
+    "keyword": "20대 일자리 감소",
+    "hitKeyword": "20대 불법 녹음 집유",
+    "hitAt": "2026-12-13T15:00:00+09:00",
+    "leadMin": 3020
+   },
+   {
+    "keyword": "20대 졸업생 고등학교 침입",
+    "hitKeyword": "20대 불법 녹음 집유",
+    "hitAt": "2026-12-13T15:00:00+09:00",
+    "leadMin": 962
+   },
+   {
+    "keyword": "20대 고등학교 침입 체포",
+    "hitKeyword": "20대 불법 녹음 집유",
+    "hitAt": "2026-12-13T15:00:00+09:00",
+    "leadMin": 942
+   },
    {
     "keyword": "보안",
     "hitKeyword": "비트코인 양자 보안 위협",
@@ -314,24 +429,6 @@
     "hitKeyword": "손흥민 요리스 작별",
     "hitAt": "2026-12-13T13:30:00+09:00",
     "leadMin": 5992
-   },
-   {
-    "keyword": "OECD 가입 30년 분석",
-    "hitKeyword": "OECD 재산세 비중 1위",
-    "hitAt": "2026-12-13T13:00:00+09:00",
-    "leadMin": 7279
-   },
-   {
-    "keyword": "서울 무인 자율주행택시",
-    "hitKeyword": "상암 자율주행택시 운행",
-    "hitAt": "2026-12-13T13:00:00+09:00",
-    "leadMin": 78
-   },
-   {
-    "keyword": "자율주행택시 운행",
-    "hitKeyword": "상암 자율주행택시 운행",
-    "hitAt": "2026-12-13T13:00:00+09:00",
-    "leadMin": 38
    }
   ]
  }
