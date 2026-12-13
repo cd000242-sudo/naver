@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T19:58:43.118Z",
+ "builtAt": "2026-12-13T20:08:46.272Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "이재명 G20 출국",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
    "firstArticleAt": "2026-12-13T19:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "G20 가는 李… 핵잠·전작권 성과 내나",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-13T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708482?sid=100"
+    },
     {
      "title": "“세계주의 시대 끝났다” 다자협력 G20 흔드는 美",
      "press": "donga.com",
@@ -33,12 +39,38 @@
      "press": "donga.com",
      "publishedAt": "2026-12-13T19:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003769499?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "서울 무인 자율주행택시",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T19:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "제조 넘어 호출·배차까지… 현대차 ‘무인 로보택시’ 서울 달린다",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-13T20:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708537?sid=101"
     },
     {
-     "title": "G20 순방길 오른 李… 트럼프와 정상회담 성사되나",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-13T19:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454669?sid=100"
+     "title": "서울 상암서 운전석 비운 자율주행택시 달린다… 국내 최초",
+     "press": "donga.com",
+     "publishedAt": "2026-12-13T19:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769490?sid=102"
+    },
+    {
+     "title": "현대차·기아 '셔클', 상암 무인 자율주행택시 호출·관제 맡는다",
+     "press": "electimes.com",
+     "publishedAt": "2026-12-13T19:22:00.000Z",
+     "link": "https://www.electimes.com/news/articleView.html?idxno=376009"
     }
    ]
   }
@@ -46,8 +78,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1400,
-  "matched": 619,
-  "avgLeadMin": 556,
+  "matched": 618,
+  "avgLeadMin": 557,
   "recent": [
    {
     "keyword": "서승재·김원호 왕중왕전 2연패",
