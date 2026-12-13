@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T04:02:48.006Z",
+ "builtAt": "2026-12-13T04:12:53.017Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "대법원장 탄핵 반대",
    "sources": [
     "nate"
    ],
-   "articles90": 62,
+   "articles90": 63,
    "recent20": 15,
-   "press": 43,
-   "firstArticleAt": "2026-12-13T02:36:00.000Z",
+   "press": 44,
+   "firstArticleAt": "2026-12-13T02:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "범여 5당 \"조희대 탄핵, 사법부 전체 겨냥 아냐…헌법상 책무 이행\"",
-     "press": "hg-times.com",
-     "publishedAt": "2026-12-13T03:58:00.000Z",
-     "link": "https://www.hg-times.com/news/articleView.html?idxno=307860"
+     "title": "국민의힘, '조희대 탄핵 반대' 여론전에 당력 집중…범국민 서명운동 돌...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T04:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410146?sid=100"
     },
     {
-     "title": "여론 역풍에 맞서 기자간담회 연 범여권 5당 “탄핵, 조희대 책임”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-13T03:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572089?sid=100"
+     "title": "조희대 대법원장 탄핵안 가결에 전국 대학가 '시국선언' 확산…'대학 시...",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-13T04:10:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=406458"
     },
     {
-     "title": "‘2026헌나1’…국민의힘, ‘조희대 탄핵 반대’ 서명운동 돌입",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-13T03:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736287?sid=100"
+     "title": "대학가 이어 고교생도 ‘대법원장 탄핵 반대’ 시국선언",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-13T04:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015049?sid=102"
     }
    ]
   },
   {
-   "keyword": "오세훈 1인 시위",
+   "keyword": "이재명 허위사실 선동",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 53,
-   "recent20": 5,
-   "press": 24,
-   "firstArticleAt": "2026-12-13T02:41:00.000Z",
+   "articles90": 23,
+   "recent20": 8,
+   "press": 23,
+   "firstArticleAt": "2026-12-13T02:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오세훈 “대법원장 탄핵은 독재”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-13T03:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424516?sid=102"
+     "title": "李대통령 \"허위 선동은 사회악\"…한준호도 법적 대응 시사",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-13T04:12:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030348"
     },
     {
-     "title": "광화문서 피켓 든 오세훈 \"대법원장 탄핵 신속 기각해야\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-13T03:54:00.000Z",
-     "link": "https://www.ajunews.com/view/20261213122541153"
+     "title": "한준호 \"스폰서 의혹 등 사실무근…허위사실 책임 묻겠다\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-13T04:08:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094423"
     },
     {
-     "title": "오세훈, 광화문서 조희대 탄핵 반대 1인 시위…\"삼권분립 무너뜨리는 독...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-13T03:54:00.000Z",
-     "link": "https://www.ajunews.com/view/20261213123041154"
+     "title": "李대통령 \"허위 선동은 중대 사회악\"...한준호 \"유흥업소·스폰서 의혹 ...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-13T04:08:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570724"
     }
    ]
   },
@@ -80,62 +80,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 7,
-   "press": 21,
-   "firstArticleAt": "2026-12-13T02:36:00.000Z",
+   "articles90": 23,
+   "recent20": 10,
+   "press": 22,
+   "firstArticleAt": "2026-12-13T02:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 \"스폰서·유흥업소 의혹 등 사실무근…책임 묻겠다\" 경고",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-13T04:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001276020?sid=100"
+     "title": "李대통령 \"허위 선동은 사회악\"…한준호도 법적 대응 시사",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-13T04:12:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030348"
     },
     {
-     "title": "李·한준호 \"허위사실 책임\" 동시 경고…野 \"방귀 뀐 놈이 성낸다\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T04:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342077?sid=100"
+     "title": "한준호 \"스폰서 의혹 등 사실무근…허위사실 책임 묻겠다\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-13T04:08:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094423"
     },
     {
-     "title": "李대통령 \"허위 선동은 사회악\"→한준호 \"피부과·유흥업소 주장 책임 ...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-13T04:00:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789403"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 허위사실 선동",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 21,
-   "recent20": 4,
-   "press": 21,
-   "firstArticleAt": "2026-12-13T02:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 \"허위 선동은 사회악\"→한준호 \"피부과·유흥업소 주장 책임 ...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-13T04:00:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789403"
-    },
-    {
-     "title": "이 대통령 \"허위사실 선동행위 사회악\"…26분 뒤 한준호 \"책임 물을 것\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T03:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014380215?sid=100"
-    },
-    {
-     "title": "[속보] 이 대통령 \"허위사실 엄벌\" 직후 한준호 \"허위사실 책임 물을 것...",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-13T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033923?sid=100"
+     "title": "李대통령 \"허위 선동은 중대 사회악\"...한준호 \"유흥업소·스폰서 의혹 ...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-13T04:08:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570724"
     }
    ]
   },
@@ -144,13 +112,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 16,
+   "articles90": 15,
    "recent20": 1,
    "press": 14,
-   "firstArticleAt": "2026-12-13T02:39:00.000Z",
+   "firstArticleAt": "2026-12-13T02:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "SK하이닉스, GSA 어워즈 2년 연속 수상… AI 메모리 리더십 세계가 인정",
+     "press": "koreaittimes.com",
+     "publishedAt": "2026-12-13T04:10:00.000Z",
+     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160076"
+    },
     {
      "title": "전남광주, 반도체·데이터센터·냉각장비 연계 AI생태계 육성",
      "press": "yna.co.kr",
@@ -162,12 +136,38 @@
      "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-13T03:40:00.000Z",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449329"
+    }
+   ]
+  },
+  {
+   "keyword": "이상호, 9개월 만에 월드컵 우승",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T02:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘배추보이’ 이상호, 9개월 만에 월드컵 정상…통산 6승 달성",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-13T04:03:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/087/0001237435"
     },
     {
-     "title": "전북 농생명산업에 AI 입힌다...미래 성장동력 모색",
-     "press": "jeonmin.co.kr",
-     "publishedAt": "2026-12-13T03:26:00.000Z",
-     "link": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452190"
+     "title": "'배추보이' 이상호, 이탈리아서 금빛 질주…스노보드 월드컵 통산 6승 신...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-13T03:32:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851573"
+    },
+    {
+     "title": "‘한국 스노보드 간판’ 이상호, 9개월만에 FIS 월드컵 우승으로 건재 ...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-13T02:59:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/382/0001310049"
     }
    ]
   },
@@ -176,10 +176,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T02:39:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T03:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -200,102 +200,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-13T03:36:00.000Z",
      "link": "https://m.entertain.naver.com/article/003/0014380187"
-    }
-   ]
-  },
-  {
-   "keyword": "이상호, 9개월 만에 월드컵 우승",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T02:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'배추보이' 이상호, 이탈리아서 금빛 질주…스노보드 월드컵 통산 6승 신...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-13T03:32:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851573"
-    },
-    {
-     "title": "이상호, 9개월 만에 스노보드 월드컵 우승…통산 6번째 정상",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T02:59:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014380128"
-    },
-    {
-     "title": "‘한국 스노보드 간판’ 이상호, 9개월만에 FIS 월드컵 우승으로 건재 ...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-13T02:59:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/382/0001310049"
-    }
-   ]
-  },
-  {
-   "keyword": "시진핑 미국행",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T02:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "시진핑, G20 참석차 미국행…무역휴전·북한 문제 주목",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T03:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935786?sid=104"
-    },
-    {
-     "title": "시진핑, G20 정상회의 참석차 미국행…트럼프와 올해 4번째 회동",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-13T03:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312212?sid=104"
-    },
-    {
-     "title": "시진핑, G20 참석차 미국행‥트럼프와 올해 네 번째 회동",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-13T03:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541787?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "남자들아 원더우먼 개사에",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T02:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"남자들아 기죽지 마라\"…다비치, '원더우먼' 개사에 온라인 '발칵'",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-13T03:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004474742"
-    },
-    {
-     "title": "“남자들아 기죽지 마라?” 다비치, 논란 터졌다…男 시점 원더우먼 개...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-13T03:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003815710"
-    },
-    {
-     "title": "\"남자들아 기죽지 마\" 다비치, '원더우먼' 개사에",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-13T02:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331058"
     }
    ]
   },
@@ -333,44 +237,94 @@
    ]
   },
   {
-   "keyword": "햄지 결혼 김태균 사회 천록담 축가",
+   "keyword": "남자들아 원더우먼 개사에",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-13T02:42:00.000Z",
+   "firstArticleAt": "2026-12-13T02:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "1420만 유튜버 햄지, 임신 발표 3개월 만 결혼…김태균 사회·천록담 축...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-13T03:12:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110347126823"
+     "title": "\"남자들아 기죽지 마라\"…다비치, '원더우먼' 개사에 온라인 '발칵'",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-13T03:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004474742"
     },
     {
-     "title": "'1420만 유튜버' 햄지, 임신 발표 3개월 만에 12년 교제한 연인과 결혼",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T02:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009341999"
+     "title": "“남자들아 기죽지 마라?” 다비치, 논란 터졌다…男 시점 원더우먼 개...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-13T03:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003815710"
     },
     {
-     "title": "'1420만 유튜버' 햄지, 사회 김태균→축가 천록담·김동하와 해맑은 브이...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-13T02:42:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797128377532528005"
+     "title": "\"남자들아 기죽지 마\" 다비치, '원더우먼' 개사에",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-13T02:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331058"
+    }
+   ]
+  },
+  {
+   "keyword": "UFC",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 4,
+   "press": 2,
+   "firstArticleAt": "2026-12-13T03:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "UFC 335",
+     "press": null,
+     "publishedAt": "2026-12-13T04:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/077/0007266894?sid=104"
+    },
+    {
+     "title": "올리베이라, UFC 16년 만에 브라질 동포 로페스와 BMF 첫 방어전 치른다",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-13T04:08:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182819"
+    },
+    {
+     "title": "[UFC 335] 구티에레스 이긴 해든",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-13T04:04:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780441"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1322,
-  "matched": 565,
-  "avgLeadMin": 540,
+  "flagged": 1323,
+  "matched": 568,
+  "avgLeadMin": 550,
   "recent": [
+   {
+    "keyword": "OECD 가입 30년 분석",
+    "hitKeyword": "OECD 재산세 비중 1위",
+    "hitAt": "2026-12-13T13:00:00+09:00",
+    "leadMin": 7279
+   },
+   {
+    "keyword": "서울 무인 자율주행택시",
+    "hitKeyword": "상암 자율주행택시 운행",
+    "hitAt": "2026-12-13T13:00:00+09:00",
+    "leadMin": 78
+   },
+   {
+    "keyword": "자율주행택시 운행",
+    "hitKeyword": "상암 자율주행택시 운행",
+    "hitAt": "2026-12-13T13:00:00+09:00",
+    "leadMin": 38
+   },
    {
     "keyword": "김수민 아나운서",
     "hitKeyword": "김수민 결혼 발언 반박",
@@ -412,24 +366,6 @@
     "hitKeyword": "유재석 캠프 재회",
     "hitAt": "2026-12-13T12:00:00+09:00",
     "leadMin": 1547
-   },
-   {
-    "keyword": "윤민수 전지적 참견 시점",
-    "hitKeyword": "윤민수 집 사고",
-    "hitAt": "2026-12-13T11:30:00+09:00",
-    "leadMin": 672
-   },
-   {
-    "keyword": "윤민수 윤후 매니저 활동",
-    "hitKeyword": "윤민수 집 사고",
-    "hitAt": "2026-12-13T11:30:00+09:00",
-    "leadMin": 662
-   },
-   {
-    "keyword": "윤민수 아들 윤후 매니저",
-    "hitKeyword": "윤민수 집 사고",
-    "hitAt": "2026-12-13T11:30:00+09:00",
-    "leadMin": 652
    }
   ]
  }
