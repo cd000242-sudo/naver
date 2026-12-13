@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T11:45:46.789Z",
+ "builtAt": "2026-12-13T11:55:50.883Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "서승재 김원호 2연패",
@@ -16,12 +16,18 @@
     "daum"
    ],
    "articles90": 11,
-   "recent20": 0,
+   "recent20": 1,
    "press": 11,
-   "firstArticleAt": "2026-12-13T10:24:00.000Z",
+   "firstArticleAt": "2026-12-13T10:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'세계 1위' 자존심 지켰다…왕중왕전 2연패 달성",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T11:52:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/055/0001410212"
+    },
     {
      "title": "배드민턴 남자 복식 세계 1위 서승재·김원호 왕중왕전 2연패, 타이틀 방...",
      "press": "isplus.com",
@@ -33,44 +39,6 @@
      "press": "donga.com",
      "publishedAt": "2026-12-13T11:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003769378?sid=104"
-    },
-    {
-     "title": "'男복식 세계 1위' 서승재-김원호, 왕중왕전 2연패 달성…결승서 중국 ...",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-13T11:06:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945269"
-    }
-   ]
-  },
-  {
-   "keyword": "ai 에이전트",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T10:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "SKT, AI 추천 기술 세계 무대서 잇단 성과…NeurIPS·CIKM 논문 채택",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-13T11:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165892?sid=105"
-    },
-    {
-     "title": "[분석] 지분 투자 검토…삼성전자·리벨리온, AI 추론 반도체 행보 주목",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-13T11:14:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306550"
-    },
-    {
-     "title": "AI 민원 시대… 공직사회 부담 가중",
-     "press": "ccdailynews.com",
-     "publishedAt": "2026-12-13T10:46:00.000Z",
-     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2456282"
     }
    ]
   },
@@ -79,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-13T10:28:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호 '하트 문자' 상대 누구길래…靑 \"청와대 관계자 아냐\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T11:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424631?sid=100"
+    },
     {
      "title": "'한준호 논란' 속 임명 가능성에 무게…與, 청문보고서 채택수순(종합)",
      "press": "yna.co.kr",
@@ -97,12 +71,38 @@
      "press": "kyeonggi.com",
      "publishedAt": "2026-12-13T10:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/666/0000136448?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "류화영 남편 직업 공개",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T10:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "류화영, 남편 요식업 종사자였다…결혼 3개월 만 요리 솜씨 자랑",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-13T11:36:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110349881639"
     },
     {
-     "title": "한준호 청문회날 하트 문자 논란에…靑 \"청와대 관계자 아냐\" 공식 부인",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-13T10:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454634?sid=100"
+     "title": "티아라 출신 류화영, 결혼 3개월 만에 남편 직업 공개…“요식업 하는 ...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-13T11:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001287410"
+    },
+    {
+     "title": "류화영 남편 직업 공개… 결혼 3개월 만에 전해졌다",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-13T11:22:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182869"
     }
    ]
   },
@@ -135,6 +135,38 @@
      "press": "khan.co.kr",
      "publishedAt": "2026-12-13T11:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003488707?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "ai 에이전트",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T10:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "SKT, AI 추천 기술 세계 무대서 잇단 성과…NeurIPS·CIKM 논문 채택",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-13T11:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165892?sid=105"
+    },
+    {
+     "title": "[분석] 지분 투자 검토…삼성전자·리벨리온, AI 추론 반도체 행보 주목",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-13T11:14:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306550"
+    },
+    {
+     "title": "AI 민원 시대… 공직사회 부담 가중",
+     "press": "ccdailynews.com",
+     "publishedAt": "2026-12-13T10:46:00.000Z",
+     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2456282"
     }
    ]
   }
