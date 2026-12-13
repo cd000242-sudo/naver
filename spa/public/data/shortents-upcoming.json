@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T08:44:35.264Z",
+ "builtAt": "2026-12-13T08:54:40.770Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,131 +11,66 @@
  "measured": 23,
  "candidates": [
   {
+   "keyword": "이 대통령 G20 참석",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 67,
+   "recent20": 5,
+   "press": 51,
+   "firstArticleAt": "2026-12-13T07:26:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령, G20 참석차 美 마이애미 출국…트럼프와 양자회담 주목",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-13T08:52:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317597"
+    },
+    {
+     "title": "이 대통령, G20 참석차 미국 출국…한미정상 마주할까",
+     "press": "jndn.com",
+     "publishedAt": "2026-12-13T08:48:00.000Z",
+     "link": "http://www.jndn.com/article.php?aid=1797151439444856093"
+    },
+    {
+     "title": "이재명 대통령, 미국·페루 순방길 올라…한미 정상회담 성사 여부 주목",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-13T08:38:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156787"
+    }
+   ]
+  },
+  {
    "keyword": "대법원장 탄핵 반대",
    "sources": [
     "nate"
    ],
-   "articles90": 64,
-   "recent20": 12,
+   "articles90": 65,
+   "recent20": 18,
    "press": 48,
-   "firstArticleAt": "2026-12-13T07:15:00.000Z",
+   "firstArticleAt": "2026-12-13T07:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울대 총학도 '조희대 탄핵'에 깊은 우려 … \"견제도 권력, 절제 잃으면...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-13T08:44:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/13/2026121350088.html"
+     "title": "조희대 탄핵소추 후폭풍…한동훈 의원, 대구과학고 시국선언 조사 비판",
+     "press": "kyongbuk.co.kr",
+     "publishedAt": "2026-12-13T08:52:00.000Z",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094101"
     },
     {
-     "title": "국힘, '曺 대법원장 탄핵 반대' 범국민 서명 운동 돌입",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-13T08:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195384?sid=100"
+     "title": "경기지역 중·고생 명의 '대법원장 탄핵 비판' 시국선언 잇따라",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T08:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016496419?sid=102"
     },
     {
-     "title": "조희대 대법원장 탄핵 놓고 여야 대립…찬반 여론전 본격화",
-     "press": "srtimes.kr",
-     "publishedAt": "2026-12-13T08:40:00.000Z",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=220185"
-    }
-   ]
-  },
-  {
-   "keyword": "G20 참석 출국 이재명",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 60,
-   "recent20": 7,
-   "press": 44,
-   "firstArticleAt": "2026-12-13T07:18:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령, G20 참석차 미국 출국‥한미정상회담 성사 주목",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-13T08:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541809?sid=100"
-    },
-    {
-     "title": "이재명 대통령, 미국·페루 순방길 올라…한미 정상회담 성사 여부 주목",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-13T08:38:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156787"
-    },
-    {
-     "title": "이 대통령, G20 참석차 미국으로 출국…한미 정상회담 성사될까",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-13T08:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982469?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이 대통령 미국 출국",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 55,
-   "recent20": 7,
-   "press": 44,
-   "firstArticleAt": "2026-12-13T07:18:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재명 대통령, 미국·페루 순방길 올라…한미 정상회담 성사 여부 주목",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-13T08:38:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156787"
-    },
-    {
-     "title": "이 대통령, G20 참석차 미국 출국‥한미정상회담 성사 주목",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-13T08:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541809?sid=100"
-    },
-    {
-     "title": "이 대통령, G20 참석차 미국으로 출국…한미 정상회담 성사될까",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-13T08:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982469?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 임명 촉구",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 33,
-   "recent20": 5,
-   "press": 28,
-   "firstArticleAt": "2026-12-13T07:17:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정점식 “거짓인생 한준호가 대법원장 탄핵하는 세상…헌재, 신속 기각...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-13T08:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769366?sid=100"
-    },
-    {
-     "title": "정점식 \"한준호 임명 강행하면 국민과 한판 싸우겠다는 선언\"",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-13T08:37:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750625"
-    },
-    {
-     "title": "李 \"허위사실 기초한 선동 엄벌\"… 한준호 임명 강행할까",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-13T08:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005777238?sid=100"
+     "title": "장동혁 \"曺탄핵, 독재 광란극\"… 장외 여론전 수위 높이는 野",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-13T08:50:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005169"
     }
    ]
   },
@@ -144,13 +79,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 28,
+   "articles90": 29,
    "recent20": 4,
-   "press": 26,
+   "press": 27,
    "firstArticleAt": "2026-12-13T07:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "약수역 사거리 돌진 60대 운전자 구속…“급발진 아닌 것 같다” 진술 ...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-13T08:46:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612131743249353d6c92cbcc5_1"
+    },
     {
      "title": "약수역 돌진 사고 60대 구속…“급발진 아닌 것 같다”",
      "press": "sedaily.com",
@@ -162,44 +103,103 @@
      "press": "kookje.co.kr",
      "publishedAt": "2026-12-13T08:37:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/658/0000163814?sid=102"
-    },
-    {
-     "title": "'3명 사상' 약수역 돌진 60대 운전자 구속…\"도주 우려\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-13T08:36:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789426"
     }
    ]
   },
   {
-   "keyword": "SK 정관장 제압",
+   "keyword": "한준호 임명 촉구",
    "sources": [
-    "daum"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-13T07:20:00.000Z",
+   "articles90": 28,
+   "recent20": 5,
+   "press": 26,
+   "firstArticleAt": "2026-12-13T07:26:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'이우석 22점' 현대모비스, KT 꺾고 5연패 탈출…SK는 정관장 제압",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-13T07:46:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110348712148"
+     "title": "[속보] 김남준·김문수, 한준호 행안부 장관 임명 촉구...“중대한 불법...",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-13T08:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136429?sid=100"
     },
     {
-     "title": "[현장리포트] SK 단독 3위 등극. 고찬유 효과 터졌다! 선두 정관장 제압...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-13T07:44:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/076/0004474785"
+     "title": "李·한준호, 26분 간격 ‘허위사실 경고’…與 청문보고서 채택 수순",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-13T08:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692314?sid=100"
     },
     {
-     "title": "'잠실 워니' 자밀 워니, SK 통산 최다 득점 등극…서울 SK, 선두 정관장...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-13T07:38:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299926"
+     "title": "정점식 “거짓인생 한준호가 대법원장 탄핵하는 세상…헌재, 신속 기각...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-13T08:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769366?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "서승재-김원호 2연패",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 25,
+   "recent20": 8,
+   "press": 23,
+   "firstArticleAt": "2026-12-13T07:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서승재-김원호 짝, 별 중의 별 등극…BWF 월드투어 파이널스 남자복식 ...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-13T08:52:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/028/0002836653"
+    },
+    {
+     "title": "‘안세영 탈락’ 한국 배드민턴 체면 세운 김원호·서승재",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-13T08:51:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/119/0003165890"
+    },
+    {
+     "title": "배드민턴 서승재·김원호, 월드투어 왕중왕전 2년 연속 우승",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-13T08:51:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/214/0001541810"
+    }
+   ]
+  },
+  {
+   "keyword": "BWF 월드투어 파이널스",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 18,
+   "recent20": 4,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T07:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "세계배드민턴연맹 월드투어 파이널스 우승한 서승재-김원호 조",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T08:53:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016496425"
+    },
+    {
+     "title": "서승재-김원호, 세계배드민턴연맹 월드투어 파이널스 결승전",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T08:52:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016496422"
+    },
+    {
+     "title": "서승재-김원호 짝, 별 중의 별 등극…BWF 월드투어 파이널스 남자복식 ...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-13T08:52:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/028/0002836653"
     }
    ]
   },
@@ -209,7 +209,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-13T07:35:00.000Z",
    "exclusive": false,
@@ -236,41 +236,41 @@
    ]
   },
   {
-   "keyword": "BWF 월드투어 파이널스",
+   "keyword": "김숙 양밍웨이 핑크빛",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T07:27:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T07:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'배드민턴 남자복식 1위' 서승재·김원호조, BWF 월드투어 파이널 2연패...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-13T08:37:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261213000135"
+     "title": "김숙, '두 달 전 이혼' 대만 배우에 거침없는 직진…\"어쨌든 싱글이잖아...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-13T08:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004474795"
     },
     {
-     "title": "세계배드민턴연맹 월드투어 파이널스 우승한 서승재-김원호",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T08:33:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016496407"
+     "title": "김숙, '대만 변요한' 양밍웨이와 핑크빛?..\"두 달 전 이혼\" 고백에 화색...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-13T08:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652957"
     },
     {
-     "title": "서승재-김원호 조, 세계배드민턴연맹 월드투어 파이널스 우승",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T08:33:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016496408"
+     "title": "김숙, '대만의 변요한' 양밍웨이와 글로벌 핑크빛 기류",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-13T07:42:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780543"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1348,
+  "flagged": 1350,
   "matched": 579,
   "avgLeadMin": 564,
   "recent": [
