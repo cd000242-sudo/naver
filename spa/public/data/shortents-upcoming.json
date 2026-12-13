@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T05:23:21.421Z",
+ "builtAt": "2026-12-13T05:33:25.010Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,117 +8,91 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
-  {
-   "keyword": "대법원장 탄핵 규탄 시위",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 23,
-   "recent20": 1,
-   "press": 21,
-   "firstArticleAt": "2026-12-13T03:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "여야 '조희대 탄핵' 여론전…순방 떠나는 李, 한준호 거취 기로",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-13T05:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657103?sid=100"
-    },
-    {
-     "title": "[속보]오세훈, 대법원장 탄핵 규탄 1인 시위…\"대한민국은 李대통령 한...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-13T05:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123506?sid=100"
-    },
-    {
-     "title": "오세훈, 광화문서 1인 시위…\"조희대 탄핵 찬성 169명, 내란 부역 책임 ...",
-     "press": "weekly.hankooki.com",
-     "publishedAt": "2026-12-13T05:00:00.000Z",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198614"
-    }
-   ]
-  },
   {
    "keyword": "지역 종부세 줄어들 것 내후년은",
    "sources": [
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-13T03:54:00.000Z",
+   "articles90": 16,
+   "recent20": 4,
+   "press": 15,
+   "firstArticleAt": "2026-12-13T04:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 “서울 주요지역 내년 종부세 줄어들 것…내후년은 더”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-13T05:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572099?sid=100"
+     "title": "李대통령 \"서울 주요 지역 종부세 내년부터 감소…불법 투기 전담기구 ...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-13T05:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144255?sid=100"
     },
     {
-     "title": "李 “서울 주요지역 내년 종부세 줄어들 것…내후년 더 줄어”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-13T04:54:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612130023?mtm_campaign=naver"
+     "title": "李대통령 “서울 주요 지역 내년도 종부세 줄어들 것”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-13T05:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708420?sid=100"
     },
     {
-     "title": "이 대통령 \"서울 주요지역 내년 종부세 줄 것…투기 집값 정상화\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T04:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935803?sid=100"
+     "title": "李대통령 \"서울 주요지역 종부세 줄 것…불법 투기, 이익 이상 환수(종...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T05:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342179?sid=100"
     }
    ]
   },
   {
    "keyword": "한준호 스폰서 의혹 부인",
    "sources": [
-    "signal.bz",
     "nate"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-13T03:59:00.000Z",
+   "firstArticleAt": "2026-12-13T04:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호 임명 강행 신호? 청문보고서 채택 시한 D-1, 이 대통령 ‘허위사...",
+     "press": "ilyo.co.kr",
+     "publishedAt": "2026-12-13T05:28:00.000Z",
+     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=514061"
+    },
+    {
+     "title": "李대통령·한준호, 26분 간격 '허위사실 엄단' 경고 … 정면돌파 신호인...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-13T05:24:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/13/2026121350048.html"
+    },
     {
      "title": "한준호, 스폰서 등 신상 의혹 전면 부인…“허위사실 유포 책임 묻겠다...",
      "press": "viva100.com",
      "publishedAt": "2026-12-13T05:00:00.000Z",
      "link": "https://www.viva100.com/article/20261213500419"
-    },
-    {
-     "title": "한준호, '스폰서 의혹' 전면 부인…\"허위사실 유포 책임 묻겠다\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T04:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935792?sid=102"
-    },
-    {
-     "title": "李대통령 \"허위 선동은 사회악\"…한준호도 법적 대응 시사",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-13T04:12:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030348"
     }
    ]
   },
   {
    "keyword": "약수역 운전자 출석",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 13,
+   "articles90": 14,
    "recent20": 3,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-13T04:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“급발진 아닌 것 같다”…약수역 돌진 사고 60대 운전자 진술 번복",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-13T05:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005777081?sid=102"
+    },
     {
      "title": "'약수역 3명 사상' 60대 운전자, 급발진 주장 번복…\"정말 죄송\"",
      "press": "news1.kr",
@@ -130,12 +104,102 @@
      "press": "ajunews.com",
      "publishedAt": "2026-12-13T05:16:00.000Z",
      "link": "https://www.ajunews.com/view/20261213141131229"
+    }
+   ]
+  },
+  {
+   "keyword": "세르비아",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T04:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "세르비아 폭발물 공장 연쇄 폭발…11명 사망·1천600명 부상",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-13T05:32:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889080"
     },
     {
-     "title": "'3명 사상' 약수역 돌진 60대 운전자 \"급발진 아닌듯…죄송하다\"",
+     "title": "세르비아 폭발 11명 사망, 1772명 부상…사보타주 가능성 포함해 조사",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-13T05:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488644?sid=104"
+    },
+    {
+     "title": "세르비아 방산 폭약공장 폭발로 11명 숨지고 1700여 명 부상 : 우크라이...",
+     "press": "huffingtonpost.kr",
+     "publishedAt": "2026-12-13T05:26:00.000Z",
+     "link": "https://www.huffingtonpost.kr/article/262877"
+    }
+   ]
+  },
+  {
+   "keyword": "nba",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T04:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "NBA 미네소타, 28점 넣은 하일랜드 앞세워 피닉스 완파",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T05:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016496158?sid=102"
+     "publishedAt": "2026-12-13T05:28:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/001/0016496204"
+    },
+    {
+     "title": "이현중, NBA G리그서 20득점·8리바운드 맹활약…립시티 123-119 승리",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-13T05:20:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851591"
+    },
+    {
+     "title": "와! NBA 리거 앞에서 이현중 공수 대활약... 3점슛 4방 + 환상 더블 클러...",
+     "press": "rookie.co.kr",
+     "publishedAt": "2026-12-13T05:12:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/398/0000106660"
+    }
+   ]
+  },
+  {
+   "keyword": "페레이라 UFC 335",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T04:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'샤마' 페레이라, 왼손 훅 한 방으로 따낸 KO승…UFC 헤비급 첫 승",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T05:30:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/421/0009342183"
+    },
+    {
+     "title": "[UFC 335] 파블로비치에 펀치 날리는 페레이라",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-13T05:14:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780491"
+    },
+    {
+     "title": "먼저 휘청인 페레이라, 왼손 훅 한 방으로 KO...헤비급 첫 승",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T04:36:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/018/0006424525"
     }
    ]
   },
@@ -145,7 +209,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-13T04:46:00.000Z",
    "exclusive": false,
@@ -172,41 +236,9 @@
    ]
   },
   {
-   "keyword": "nba",
+   "keyword": "이재명 엄벌 요구",
    "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T04:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이현중, NBA G리그서 20득점·8리바운드 맹활약…립시티 123-119 승리",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-13T05:20:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851591"
-    },
-    {
-     "title": "와! NBA 리거 앞에서 이현중 공수 대활약... 3점슛 4방 + 환상 더블 클러...",
-     "press": "rookie.co.kr",
-     "publishedAt": "2026-12-13T05:12:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/398/0000106660"
-    },
-    {
-     "title": "NBA 골든스테이트, 커리 복귀 후 3연승 행진…클리블랜드 격파",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T04:43:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/421/0009342114"
-    }
-   ]
-  },
-  {
-   "keyword": "경찰 마약 특별단속",
-   "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 3,
    "recent20": 1,
@@ -216,97 +248,50 @@
    "capped": false,
    "samples": [
     {
-     "title": "경찰, 마약 특별단속…\"공급망·범죄 수익 차단 집중\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T05:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935814?sid=102"
-    },
-    {
-     "title": "경찰, 연말연시 마약범죄 집중 소탕…108일간 전국 특별단속 돌입",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-13T04:46:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851577"
-    },
-    {
-     "title": "경찰, 108일간 마약 특별단속…유흥업소 업주도 수사",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-13T04:04:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780443"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T04:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“롤모델이 엄마 내연남?”…‘굿파트너2’, 김지상 보내고 ‘핵폭탄’...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-13T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736296?sid=103"
-    },
-    {
-     "title": "\"아빠 실격\" 딸 손절 엔딩…'굿파트너2' 시청률 15% 돌파",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-13T04:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001276023?sid=103"
-    },
-    {
-     "title": "'굿파트너2' 장나라X유나, 지승현에 '아빠 실격' 선고",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-13T04:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331063"
-    }
-   ]
-  },
-  {
-   "keyword": "석유 60원 인하",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T03:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "석유 최고가격 60원 인하 이틀째 휘발유 4.66원↓…1700원대 진입 전망",
-     "press": "segye.com",
-     "publishedAt": "2026-12-13T04:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182660?sid=101"
-    },
-    {
-     "title": "전국 주유소 기름값 30주째 하락…석유 최고가격 60원 인하",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T04:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342069?sid=101"
-    },
-    {
-     "title": "석유 최고가, 6개월만에 60원 인하…2주후 추가 조정 검토",
+     "title": "국힘 \"李대통령·한준호 나란히 '허위사실 엄벌' 거론…뻔뻔해\"",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T03:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016496084?sid=101"
+     "publishedAt": "2026-12-13T05:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016496182?sid=100"
+    },
+    {
+     "title": "이재명, ‘허위사실 선동’ 경고…청해부대·한준호 논란 겨냥했나",
+     "press": "news2day.co.kr",
+     "publishedAt": "2026-12-13T04:38:00.000Z",
+     "link": "https://www.news2day.co.kr/article/20261213500069"
+    },
+    {
+     "title": "李대통령 “허위사실 선동, 엄벌” 글 올리자…26분 뒤 한준호도 입 열...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-13T04:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005777059?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1335,
-  "matched": 570,
-  "avgLeadMin": 574,
+  "flagged": 1336,
+  "matched": 572,
+  "avgLeadMin": 567,
   "recent": [
+   {
+    "keyword": "보안",
+    "hitKeyword": "비트코인 양자 보안 위협",
+    "hitAt": "2026-12-13T14:30:00+09:00",
+    "leadMin": 5179
+   },
+   {
+    "keyword": "50대 흉기 살해",
+    "hitKeyword": "광주 술자리 흉기 살해",
+    "hitAt": "2026-12-13T14:30:00+09:00",
+    "leadMin": 289
+   },
+   {
+    "keyword": "굿파트너 2",
+    "hitKeyword": "굿파트너2 불륜 전개",
+    "hitAt": "2026-12-13T14:30:00+09:00",
+    "leadMin": 87
+   },
    {
     "keyword": "원더우먼",
     "hitKeyword": "다비치 원더우먼 개사",
@@ -348,24 +333,6 @@
     "hitKeyword": "상암 자율주행택시 운행",
     "hitAt": "2026-12-13T13:00:00+09:00",
     "leadMin": 38
-   },
-   {
-    "keyword": "김수민 아나운서",
-    "hitKeyword": "김수민 결혼 발언 반박",
-    "hitAt": "2026-12-13T12:30:00+09:00",
-    "leadMin": 138
-   },
-   {
-    "keyword": "김수민 고아성 결혼 발언",
-    "hitKeyword": "김수민 결혼 발언 반박",
-    "hitAt": "2026-12-13T12:30:00+09:00",
-    "leadMin": 98
-   },
-   {
-    "keyword": "김수민 고아성 결혼 반박",
-    "hitKeyword": "김수민 결혼 발언 반박",
-    "hitAt": "2026-12-13T12:30:00+09:00",
-    "leadMin": 88
    }
   ]
  }
