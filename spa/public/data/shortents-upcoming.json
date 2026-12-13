@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T06:43:50.394Z",
+ "builtAt": "2026-12-13T06:53:54.513Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,85 +8,59 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 21,
  "candidates": [
-  {
-   "keyword": "서울대 총학생회 시국선언",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 23,
-   "recent20": 5,
-   "press": 21,
-   "firstArticleAt": "2026-12-13T05:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울대 총학도 나섰다...\"대법원장 직무정지 과정 깊은 우려, 민주주의...",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-13T06:42:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=134240"
-    },
-    {
-     "title": "고교 이어 서울대에 로스쿨까지...탄핵에 성난 청년, 시국선언 확산",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-13T06:41:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261213000084"
-    },
-    {
-     "title": "조희대 탄핵소추에 대학가 시국선언 잇따라…'대학시국선언지도'도 등장",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-13T06:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454597?sid=102"
-    }
-   ]
-  },
   {
    "keyword": "대법원장 탄핵 반대 대자보",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 6,
-   "press": 15,
-   "firstArticleAt": "2026-12-13T05:19:00.000Z",
+   "articles90": 26,
+   "recent20": 8,
+   "press": 19,
+   "firstArticleAt": "2026-12-13T05:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"조희대 탄핵이 삼권분립\"... '내란청산·사법개혁 요구 대학생 모임' 출...",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-13T06:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002539343?sid=102"
+     "title": "국힘, '曺탄핵 반대' 범국민 서명운동...대학가 시국선언에 힘 싣기",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-13T06:52:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789415"
     },
     {
-     "title": "국힘, '조희대 탄핵 반대' 범국민 서명운동 돌입…여론전 총력(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T06:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016496323?sid=100"
-    },
-    {
-     "title": "‘사법독립’ 고대 대자보 찢고, 고1 선언문에 “총살” 글, 학생 실명저...",
+     "title": "대법원장 탄핵 역풍…미래세대와 싸우는 민주당",
      "press": "dt.co.kr",
-     "publishedAt": "2026-12-13T06:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064217?sid=100"
+     "publishedAt": "2026-12-13T06:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064228?sid=100"
+    },
+    {
+     "title": "조희대 대법원장 탄핵 반대 시국선언 확산…여야, 청년 여론 놓고 공방",
+     "press": "kyongbuk.co.kr",
+     "publishedAt": "2026-12-13T06:44:00.000Z",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094021"
     }
    ]
   },
   {
-   "keyword": "이재명 불법투기 전담기구",
+   "keyword": "투기",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-13T05:22:00.000Z",
+   "articles90": 14,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-13T05:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 불법 부동산 투기 근절… 전담기구 설치 예고",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-13T06:52:00.000Z",
+     "link": "https://www.viva100.com/article/20261213500482"
+    },
     {
      "title": "이 대통령, 불법 투기 전담기구 예고…근저당 해명과 집값 정상화 강조",
      "press": "news.mtn.co.kr",
@@ -98,12 +72,38 @@
      "press": "the-today.com",
      "publishedAt": "2026-12-13T06:40:00.000Z",
      "link": "https://www.the-today.com/news/articleView.html?idxno=95029"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 조희대 탄핵 당론",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-13T05:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김민석 \"당론은 당론\"... 당 내부 경고",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-13T06:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539344?sid=100"
     },
     {
-     "title": "李대통령 \"부동산 투기 근절 전담기구 설치...불법이익 이상 환수\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-13T06:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454596?sid=100"
+     "title": "[줌 인 여의도] 조희대 대법원장 탄핵…정치권 파장",
+     "press": "idaegu.com",
+     "publishedAt": "2026-12-13T06:20:00.000Z",
+     "link": "https://www.idaegu.com/news/articleView.html?idxno=667683"
+    },
+    {
+     "title": "김민석 “당론은 당론…자유 의견에는 지켜야 할 선 있어”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-13T06:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312228?sid=100"
     }
    ]
   },
@@ -112,13 +112,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 27,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-13T05:18:00.000Z",
+   "articles90": 24,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-13T05:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "정점식 \"한준호가 대법원장 탄핵하는 세상…청문보고서 협조 없다\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-13T06:50:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449345"
+    },
     {
      "title": "정점식, 민주당 언론관 나치에 비유…\"사실상 보도지침\"",
      "press": "metroseoul.co.kr",
@@ -130,12 +136,6 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-13T06:22:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780529"
-    },
-    {
-     "title": "정점식 국민의힘 원내대표, 현안 관련 기자간담회",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-13T06:16:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780527"
     }
    ]
   },
@@ -203,44 +203,12 @@
      "link": "https://n.news.naver.com/mnews/article/008/0005454588?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "가족 계획",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T05:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경북 가족친화인증기업 347개사 돌파…경북여성정책개발원 지원이 견인",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-13T06:22:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261213500617"
-    },
-    {
-     "title": "포항시가족센터 ‘가족 센터 평가 최고 S등급' 획득",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T06:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014380390?sid=102"
-    },
-    {
-     "title": "박수현 지사, 태안 어선 침몰사고 실종자 가족 위로",
-     "press": "ccdn.co.kr",
-     "publishedAt": "2026-12-13T06:14:00.000Z",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117228"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1340,
-  "matched": 573,
+  "flagged": 1341,
+  "matched": 572,
   "avgLeadMin": 564,
   "recent": [
    {
