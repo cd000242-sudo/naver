@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T07:03:57.624Z",
+ "builtAt": "2026-12-13T07:14:00.711Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,29 +16,29 @@
     "daum"
    ],
    "articles90": 47,
-   "recent20": 15,
-   "press": 31,
-   "firstArticleAt": "2026-12-13T06:08:00.000Z",
+   "recent20": 9,
+   "press": 32,
+   "firstArticleAt": "2026-12-13T06:14:00.000Z",
    "exclusive": true,
    "capped": true,
    "samples": [
+    {
+     "title": "조희대 탄핵 반발 국민의힘…1인 시위부터 서명운동까지",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-13T07:12:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261213500594"
+    },
+    {
+     "title": "조희대 탄핵 여파···전북 대학가도 시국선언",
+     "press": "jjan.kr",
+     "publishedAt": "2026-12-13T07:10:00.000Z",
+     "link": "https://www.jjan.kr/article/20261213500200"
+    },
     {
      "title": "탄핵소추 사흘, 시국선언 대학 100곳 넘었다... 실시간 지도까지 등장",
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-13T07:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000971121?sid=102"
-    },
-    {
-     "title": "[뉴스1 PICK] ‘사법부 독립’ vs ‘사법부 책임’… 조희대 탄핵 놓고 ...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T07:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342366?sid=102"
-    },
-    {
-     "title": "조희대 퇴임, 탄핵심판 기한보다 사흘 빠르다…헌재·법원 내일 동시 회...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-13T07:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261213143125243"
     }
    ]
   },
@@ -48,10 +48,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 28,
-   "recent20": 6,
-   "press": 22,
-   "firstArticleAt": "2026-12-13T05:35:00.000Z",
+   "articles90": 25,
+   "recent20": 2,
+   "press": 19,
+   "firstArticleAt": "2026-12-13T05:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,6 +76,38 @@
    ]
   },
   {
+   "keyword": "리벨리온",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 5,
+   "press": 11,
+   "firstArticleAt": "2026-12-13T06:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성전자, 토종 AI칩 팹리스 리벨리온에 3000억원 지분투자 추진",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T07:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424585?sid=101"
+    },
+    {
+     "title": "삼성전자, ‘5조 몸값’ 리벨리온에 3000억대 지분 투자 검토",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-13T07:04:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660184"
+    },
+    {
+     "title": "삼성전자, 리벨리온에 3000억원 규모 지분 투자 검토",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-13T07:00:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156780"
+    }
+   ]
+  },
+  {
    "keyword": "투기",
    "sources": [
     "google"
@@ -83,10 +115,16 @@
    "articles90": 11,
    "recent20": 1,
    "press": 11,
-   "firstArticleAt": "2026-12-13T05:44:00.000Z",
+   "firstArticleAt": "2026-12-13T05:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 “모든 불법투기 형사처벌 등 엄벌…잔금담보는 정상적 거래”...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-13T07:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736317?sid=100"
+    },
     {
      "title": "이 대통령, 불법 부동산 투기 근절… 전담기구 설치 예고",
      "press": "viva100.com",
@@ -98,12 +136,6 @@
      "press": "news.mtn.co.kr",
      "publishedAt": "2026-12-13T06:42:00.000Z",
      "link": "https://news.mtn.co.kr/article/2026121315380850244"
-    },
-    {
-     "title": "이재명 대통령 \"불법 부동산 투기 전담기구 설치\"",
-     "press": "the-today.com",
-     "publishedAt": "2026-12-13T06:40:00.000Z",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=95029"
     }
    ]
   },
@@ -112,13 +144,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 9,
+   "articles90": 11,
+   "recent20": 1,
+   "press": 10,
    "firstArticleAt": "2026-12-13T05:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 \"허위사실 선동은 사회악\"…한준호·분당집 동시 반박?",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-13T07:04:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094542"
+    },
     {
      "title": "野, 한준호 '허위사실 유포 책임 묻겠다'에 \"기막힌 적반하장\"(종합)",
      "press": "newsis.com",
@@ -130,12 +168,70 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-13T06:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002446122?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "홍익표 9·19 복원 검토",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-13T05:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "홍익표 “9·19 선제복원 검토 필요…확성기 재개 바람직하지 않아”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-13T07:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312232?sid=100"
     },
     {
-     "title": "한동훈, 李-韓 '허위사실 엄벌'에 \"존재 자체가 '허위사실'이면서 코미...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-13T06:40:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789412"
+     "title": "홍익표도 '평화공존' 방점…대북제재·군사적 대응 놓고 부처 간 조율 과...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T06:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342361?sid=100"
+    },
+    {
+     "title": "홍익표 \"9·19 선제 복원 검토 필요\"…비전향장기수 북송 추진",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-13T06:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195363?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "세르비아 폭발물 공장 폭발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T05:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전쟁터 방불...세르비아 공장 대폭발 1,700여 명 사상",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-13T07:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446127?sid=104"
+    },
+    {
+     "title": "세르비아 폭약 공장 폭발에 11명 사망·1700여 명 부상",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-13T06:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539345?sid=104"
+    },
+    {
+     "title": "세르비아 공장 폭발 1천여 명 사상…\"공작도 의심\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-13T06:46:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546942"
     }
    ]
   },
@@ -144,10 +240,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T05:36:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T05:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,66 +268,66 @@
    ]
   },
   {
-   "keyword": "세르비아 폭발물 공장 폭발",
+   "keyword": "굿파트너 2",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T05:40:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T05:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "세르비아 폭약 공장 폭발에 11명 사망·1700여 명 부상",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-13T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002539345?sid=104"
+     "title": "장나라·김혜윤, '굿파트너2' 16% 돌파",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-13T07:04:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568135"
     },
     {
-     "title": "세르비아 공장 폭발 1천여 명 사상…\"공작도 의심\"",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-13T06:46:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546942"
+     "title": "김혜윤母 내연남=가정법원 판사 권해효… 충격 (굿파트너2)",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-13T06:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001310074"
     },
     {
-     "title": "[영상] 세르비아 폭발물공장 연쇄 폭발…11명 사망·1천700여명 부상",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T06:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016496275?sid=104"
+     "title": "'굿파트너2' 이혼의 민낯, 시청률 16%까지 상승",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-13T06:34:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1144441"
     }
    ]
   },
   {
-   "keyword": "홍익표 9·19 복원 검토",
+   "keyword": "투수",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T05:47:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T06:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "홍익표도 '평화공존' 방점…대북제재·군사적 대응 놓고 부처 간 조율 과...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T06:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342361?sid=100"
+     "title": "데뷔 시즌인데 극찬 있었나, 24세 내야수 한국의 자랑 될까? 143승 투수 ...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-13T06:41:00.000Z",
+     "link": "https://m.sports.naver.com/wbaseball/article/117/0004132903"
     },
     {
-     "title": "홍익표 \"9·19 선제 복원 검토 필요\"…비전향장기수 북송 추진",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-13T06:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195363?sid=100"
+     "title": "‘모짜르트 vs 살리에리’ 야구판, tvN ‘기프트’ 선발투수 누구?",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-13T06:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001310071"
     },
     {
-     "title": "홍익표 \"9·19 선제복원 검토 필요…비전향장기수 송환 추진해야\"",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-13T06:12:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124423"
+     "title": "‘기프트’ 차빈·한시현 선발투수 놓고 격돌…김우빈 선택은",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-13T06:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005777089"
     }
    ]
   },
@@ -240,10 +336,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T05:36:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-13T06:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -266,45 +362,13 @@
      "link": "https://n.news.naver.com/mnews/article/030/0003496315?sid=101"
     }
    ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T05:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김혜윤母 내연남=가정법원 판사 권해효… 충격 (굿파트너2)",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-13T06:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001310074"
-    },
-    {
-     "title": "'굿파트너2' 이혼의 민낯, 시청률 16%까지 상승",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-13T06:34:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1144441"
-    },
-    {
-     "title": "김혜윤, '굿파트너2' 권해효의 두 얼굴에 충격",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-13T06:30:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299884"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1343,
-  "matched": 572,
-  "avgLeadMin": 564,
+  "flagged": 1342,
+  "matched": 571,
+  "avgLeadMin": 565,
   "recent": [
    {
     "keyword": "g20",
