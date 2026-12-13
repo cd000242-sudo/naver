@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T14:17:44.220Z",
+  "generatedAt": "2026-12-13T14:47:25.849Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -72,77 +72,6 @@
           "views": 192,
           "answers": 4,
           "askedAt": "2026.11.23"
-        }
-      ]
-    },
-    {
-      "id": "9979ac3f2ab21e1d",
-      "urls": [
-        "https://annas.co.kr/%ec%9b%94%ec%84%b8-%ec%84%b8%ec%95%a1%ea%b3%b5%ec%a0%9c/",
-        "https://notes64193.tistory.com/entry/2026-%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0-%EC%9B%94%EC%84%B8-%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C-%EC%84%9C%EB%A5%98-3%EA%B0%80%EC%A7%80%EF%BD%9C%EA%B3%84%EC%95%BD%EC%84%9C%C2%B7%EB%93%B1%EB%B3%B8%C2%B7%EC%9D%B4%EC%B2%B4%EB%82%B4%EC%97%AD-%EC%A4%80%EB%B9%84%EB%B2%95",
-        "https://refininfo.com/monthly-rent-tax-credit-conditions-examples/",
-        "https://sweetonion1005.tistory.com/entry/%EC%9B%94%EC%84%B8-%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C-%EC%8B%A0%EC%B2%AD-%EC%A1%B0%EA%B1%B4-%ED%95%84%EC%9A%94-%EC%84%9C%EB%A5%98-%EC%8B%A0%EC%B2%AD-%EB%B0%A9%EB%B2%95-%EC%99%84%EB%B2%BD-%EC%A0%95%EB%A6%AC",
-        "https://bangulnote.com/entry/rent-tax-credit-2027/",
-        "https://danielh.tistory.com/entry/%EC%9B%94%EC%84%B8-%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C-%EC%A1%B0%EA%B1%B4-2026-%EC%98%AC%ED%95%B4%EB%B6%80%ED%84%B0-%EB%B6%80%EB%B6%80%EA%B0%80-%EB%94%B0%EB%A1%9C-%EB%B0%9B%EC%9D%84-%EC%88%98-%EC%9E%88%EB%8A%94-%EA%B2%BD%EC%9A%B0"
-      ],
-      "guide": {
-        "direction": "검색자는 계약서 금액과 실제 월세(관리비 포함), 오피스텔 업무용도 표기, 연도 중 주택 취득·전입 시점처럼 조건 경계에 걸려 '내가 되는지 안 되는지'를 묻는다. 고수 블로그들은 일반 조건·한도·계산은 다루지만 관리비 분리·오피스텔 전입·12월31일 기준 무주택 판정 같은 경계 사례는 명확히 안 풀어준다. 이 글은 사례별 체크리스트와 계약서 금액 대비 공제 대상액 계산 예시로 독자가 자기 상황을 바로 판단하고 끝내게 한다.",
-        "searchTargets": [
-          "월세 세액공제 조건",
-          "월세 세액공제 서류",
-          "월세 세액공제 계산",
-          "홈택스 월세 세액공제"
-        ],
-        "mustInclude": [
-          "관리비 포함 월세(32만원 계약서 30만원)는 28만원만 공제되는 분리 기준 예시",
-          "오피스텔 업무시설 표기라도 전입신고·실거주면 주택 월세로 인정되는 조건",
-          "과세연도 중 주택 취득 시 12월31일 기준 무주택 여부로 공제 가부 판단",
-          "가족(직계존비속 등) 간 월세 거래는 세액공제 대상에서 제외",
-          "연세 일괄납부 시 근무 시작월(예: 8월 입사) 이후 분만 공제되는 계산법"
-        ],
-        "mustAvoid": [
-          "오피스텔이면 무조건 된다/안 된다로 일반화 — 기준은 용도가 아니라 전입·실거주 여부",
-          "월세 세액공제와 월세 현금영수증(소득공제)을 같은 제도처럼 혼동"
-        ],
-        "checkBefore": [
-          "국세청 홈택스 연말정산 간소화 서비스에서 2026년 공제 한도·소득 기준 공지 확인",
-          "세법개정안에 월세 세액공제 한도·조건 변경 내용 있는지 국세청 공지로 확인"
-        ],
-        "solves": [
-          "관리비 포함 월세인데 전액 공제되나요? → 계약서 분리 기준으로 공제 대상액 계산해 제시",
-          "오피스텔(업무시설)도 월세 세액공제 되나요? → 전입신고·실거주 기준으로 판단법 제시",
-          "연도 중 집 사면 그 전 월세도 공제되나요? → 12월31일 기준 무주택 요건 판단 기준 제시"
-        ],
-        "actionTitles": [
-          "월세 세액공제 조건 확인하고 서류 준비해 신청하는 법",
-          "월세 세액공제 계산, 관리비 포함 금액 따로 확인하기",
-          "홈택스에서 월세 세액공제 신청 방법과 한도 계산하기"
-        ]
-      },
-      "at": "2026-12-07T23:45:20.116Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "오피스텔 월세 세액공제",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40311&docId=292778426&answerNo=3&qb=7JuU7IS47IS47JWh6rO17KCc",
-          "views": 4531,
-          "answers": 3,
-          "askedAt": "2026.12.02"
-        },
-        {
-          "title": "월세 세액공제 , 월세 관리비?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=4020202&docId=462547740&answerNo=2&qb=7JuU7IS47IS47JWh6rO17KCc",
-          "views": 2332,
-          "answers": 3,
-          "askedAt": "2026.12.02"
-        },
-        {
-          "title": "월세세액공제, 월세소득공제",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40311&docId=471389889&answerNo=3&qb=7JuU7IS47IS47JWh6rO17KCc",
-          "views": 1171,
-          "answers": 3,
-          "askedAt": "2026.12.03"
         }
       ]
     },
