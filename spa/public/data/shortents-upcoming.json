@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T22:19:34.210Z",
+ "builtAt": "2026-12-13T22:29:38.770Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "트럼프 이재명 대통령",
    "sources": [
     "daum"
    ],
-   "articles90": 45,
-   "recent20": 8,
-   "press": 41,
-   "firstArticleAt": "2026-12-13T20:52:00.000Z",
+   "articles90": 51,
+   "recent20": 13,
+   "press": 45,
+   "firstArticleAt": "2026-12-13T21:02:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"이 대통령 만날 것…우리는 좋은 관계\"",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-13T22:18:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324011&inflow=N"
+     "title": "트럼프 \"이재명 대통령 만날 것\"…美무역대표, 또 한국 거론",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T22:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935930?sid=104"
     },
     {
-     "title": "[동북아 정세 브리핑] 시진핑 마이애미 도착·15일 트럼프와 정상회담·...",
-     "press": "kor.theasian.asia",
-     "publishedAt": "2026-12-13T22:14:00.000Z",
-     "link": "http://kor.theasian.asia/archives/425523"
+     "title": "[속보] 이 대통령, 美마이애미 도착...G20 참석",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-13T22:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971194?sid=100"
     },
     {
-     "title": "트럼프 “이 대통령 매우 좋아해, 만날 것”…G20서 양자 회담 열리나",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-13T22:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370623?sid=104"
+     "title": "[속보] 李대통령 마이애미 도착…G20 정상회의 일정 돌입",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-13T22:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736402?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이강인, 자책골 유도 2-2",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 4,
+   "press": 8,
+   "firstArticleAt": "2026-12-13T21:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이강인 상대 자책골 유도했지만…골대 강타 아쉬움 속 아틀레티코는 발...",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-13T22:26:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1144456"
+    },
+    {
+     "title": "이강인, 친정팀 상대로 골대 강타+자책골 유도 맹활약… 팀은 4경기 연속...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-13T22:23:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/396/0000763650"
+    },
+    {
+     "title": "\"골대 강타에 자책골 유도까지… 친정팀 흔든 이강인, AT마드리드는 '4경...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-13T22:17:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/014/0005618495"
+    }
+   ]
+  },
+  {
+   "keyword": "신인감독 김연경",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 4,
+   "press": 6,
+   "firstArticleAt": "2026-12-13T21:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘신인감독 김연경’ 부서진 작전판, 부산 간다",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-13T22:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154803"
+    },
+    {
+     "title": "서울 열기 부산으로 잇는다…MBC '신인감독 김연경2' 팝업 스토어 26일 ...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-13T22:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331095"
+    },
+    {
+     "title": "신인감독 김연경2, 부산 팝업 개최",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-13T22:24:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612140028"
     }
    ]
   },
@@ -47,10 +111,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-13T20:54:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-13T21:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,105 +139,73 @@
    ]
   },
   {
-   "keyword": "이강인, 자책골 유도 2-2",
+   "keyword": "황주군 양곡가공종합공장 시찰",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 6,
-   "recent20": 5,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T21:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"골대 강타에 자책골 유도까지… 친정팀 흔든 이강인, AT마드리드는 '4경...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-13T22:17:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/014/0005618495"
-    },
-    {
-     "title": "이강인 골대 강타·자책골 유도에도…아틀레티코, 발렌시아와 2-2 무승부",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-13T22:12:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436649"
-    },
-    {
-     "title": "이강인, 골대 강타+자책골 유도…아틀레티코는 4경기 연속 무승",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-13T22:05:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/079/0004219725"
-    }
-   ]
-  },
-  {
-   "keyword": "pl",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-13T20:54:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-13T21:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[PL REVIEW] 4경기 연속 무승부 끝...'외데고르 멀티골' 아스널, 본머스 ...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-13T22:00:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000228142"
+     "title": "김정은, 황주군 양곡 공장 현지지도…3일 연속 경제·민생 행보",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T22:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342611?sid=100"
     },
     {
-     "title": "[PL REVIEW] 19위 맨유 사실상 꼴찌! 진짜 강등 위기...20위 팰리스에 1-...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-13T21:05:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000228140"
+     "title": "김정은, 황주군 양곡가공공장 방문…사흘 연속 경제현장 시찰",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-13T22:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014380736?sid=100"
     },
     {
-     "title": "[pl.review] 맨유 강등행 지옥열차 탔다…'마테타 멀티골' 최하위 팰리스...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-13T20:54:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000091371"
+     "title": "김정은, 황주군 양곡가공공장 방문...\"식생활 향상 밑천\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-13T21:45:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261214000028"
     }
    ]
   },
   {
-   "keyword": "신인감독 김연경",
+   "keyword": "이원석 이혼 심경",
    "sources": [
-    "google"
+    "daum"
    ],
    "articles90": 4,
    "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-13T21:05:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-13T21:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김연경, 원더독스 첫 패배에 좌절감+분노 “개판 오분 전”(신인감독2)...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-13T21:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001197028"
+     "title": "데이브레이크 이원석, 이혼 후 심경 고백…\"살면서 그렇게 힘들었던 적...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T22:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009342602"
     },
     {
-     "title": "김연경, 훈련 중 사인 미스에 단체 기합 “우리는 한팀” 연대책임(신인...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-13T21:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001197027"
+     "title": "데이브레이크 이원석, 이혼 후 심경 고백…“집 근처만 와도 숨 안 쉬어...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-13T21:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763645"
     },
     {
-     "title": "“더 무서워” 김연경, 화날 상황에 웃음‥흡사 심리 스릴러 한장면(신...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-13T21:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001197026"
+     "title": "데이브레이크 이원석 이혼, 아내 근처 호흡 곤란-누나 곁으로",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-13T21:36:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96885"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1405,
+  "flagged": 1407,
   "matched": 622,
   "avgLeadMin": 589,
   "recent": [
