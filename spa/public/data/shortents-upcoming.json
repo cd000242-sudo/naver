@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T10:05:07.770Z",
+ "builtAt": "2026-12-13T10:15:11.300Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,50 +11,24 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "한준호 청문회 문자 상대방",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 46,
-   "recent20": 5,
-   "press": 46,
-   "firstArticleAt": "2026-12-13T08:37:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "청 \"어느 누구도 한준호 후보자와 문자 없었다\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-13T10:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002539353?sid=100"
-    },
-    {
-     "title": "한준호 '하트 문자' 논란에…靑 \"청와대 관계자 아니다\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-13T10:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144265?sid=100"
-    },
-    {
-     "title": "靑 “한준호 청문회 문자 상대방, 청와대 관계자 아냐…추측성 주장 유...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-13T09:54:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612130042?mtm_campaign=naver"
-    }
-   ]
-  },
-  {
    "keyword": "G20 정상회의 이재명",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 29,
+   "articles90": 27,
    "recent20": 4,
-   "press": 24,
-   "firstArticleAt": "2026-12-13T08:36:00.000Z",
+   "press": 22,
+   "firstArticleAt": "2026-12-13T08:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 미국 G20 참석차 출국…한미 정상회담 성사 주목",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-13T10:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312261?sid=100"
+    },
     {
      "title": "이 대통령, G20 참석차 미국으로 출국…트럼프와 회담할까 관심",
      "press": "news.sbs.co.kr",
@@ -66,12 +40,38 @@
      "press": "news.jtbc.co.kr",
      "publishedAt": "2026-12-13T10:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/437/0000525345?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 청문회 문자 상대",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 16,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-13T08:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 \"청문회 문자 상대, 사적으로 후보자 돕는 인사\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-13T10:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446169?sid=100"
     },
     {
-     "title": "[사설]G20 계기 한·미 정상회담, 지체된 안보 협상에 전환점돼야",
-     "press": "khan.co.kr",
+     "title": "이 대통령·한준호 26분 간격 SNS…야권 \"임명 강행?\" 반발",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-13T09:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525344?sid=100"
+    },
+    {
+     "title": "이 대통령 \"허위사실은 사회악\"... 20여 분 뒤 한준호 \"책임 묻겠다\"",
+     "press": "ytn.co.kr",
      "publishedAt": "2026-12-13T09:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488689?sid=110"
+     "link": "https://n.news.naver.com/mnews/article/052/0002446167?sid=100"
     }
    ]
   },
@@ -80,13 +80,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-13T08:40:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-13T08:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[날씨] 내일 오전까지 남부 중심 비…밤부터 강원 산지 또 대설",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T10:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935876?sid=103"
+    },
     {
      "title": "[내일 날씨] 12월 14일 강원 산지 눈 이어져…제주·부산·울산 비",
      "press": "vegannews.co.kr",
@@ -98,12 +104,6 @@
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-13T09:22:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2660202"
-    },
-    {
-     "title": "[내일 날씨] 전국 흐린 월요일…강원 산지엔 눈",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-13T09:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454630?sid=102"
     }
    ]
   },
@@ -112,10 +112,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-13T08:37:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-13T08:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -145,7 +145,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-13T08:54:00.000Z",
    "exclusive": false,
@@ -174,9 +174,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1361,
-  "matched": 586,
-  "avgLeadMin": 553,
+  "flagged": 1360,
+  "matched": 584,
+  "avgLeadMin": 540,
   "recent": [
    {
     "keyword": "양준혁 최준석",
