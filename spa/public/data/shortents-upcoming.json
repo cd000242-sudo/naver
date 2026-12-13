@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T12:05:54.173Z",
+ "builtAt": "2026-12-13T12:15:57.535Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "조희대 탄핵 시국선언 확산",
    "sources": [
     "nate"
    ],
-   "articles90": 14,
+   "articles90": 13,
    "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-13T10:37:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-13T10:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대자보에서 거리로 나서는 대학생들…대법원장 탄핵소추 사흘 만에 109개...",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-13T12:10:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326341"
+    },
+    {
+     "title": "불붙는 ‘탄핵 여론전’…여권, “탄핵은 책무”·야 “범국민 서명운동...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-13T12:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312271?sid=100"
+    },
     {
      "title": "중학생까지 시국선언… \"교과서에서 배운 삼권분립 흔들려\"",
      "press": "newscj.com",
      "publishedAt": "2026-12-13T12:00:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3457144"
+    }
+   ]
+  },
+  {
+   "keyword": "ai 에이전트",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T10:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "GPT-6.3 아스트라, 크롬 공격 시험 통과율 60%에서 90%로…오픈AI 제한 강...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-13T12:10:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182883"
     },
     {
-     "title": "“사법부 독립 침해·삼권분립 훼손” 전국 109개 대학서 시국선언",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-13T11:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488754?sid=102"
+     "title": "AI 종말론에 빠진 사회에 일침…\"막연한 공포 대신 협업 구조 다듬어야...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-13T12:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014380601?sid=101"
     },
     {
-     "title": "서울대 학생회 “민주주의는 절제 위에 선다”…일부 “탄핵 찬성” 목...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-13T11:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769380?sid=102"
+     "title": "SKT, AI 추천 기술 세계 무대서 잇단 성과…NeurIPS·CIKM 논문 채택",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-13T11:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165892?sid=105"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T10:44:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T10:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,34 +107,34 @@
    ]
   },
   {
-   "keyword": "ai 에이전트",
+   "keyword": "축제",
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T10:46:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T10:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI 종말론에 빠진 사회에 일침…\"막연한 공포 대신 협업 구조 다듬어야...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T12:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014380601?sid=101"
+     "title": "‘2026 함평 겨울빛축제’ 18일 개막..오는 31일까지 계속",
+     "press": "ysmbc.co.kr",
+     "publishedAt": "2026-12-13T11:52:00.000Z",
+     "link": "https://ysmbc.co.kr/NewsArticle/1550021"
     },
     {
-     "title": "SKT, AI 추천 기술 세계 무대서 잇단 성과…NeurIPS·CIKM 논문 채택",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-13T11:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165892?sid=105"
+     "title": "올해 마산가고파국화축제 95만 명 방문…방문객 1215억 썼다",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-13T11:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219697?sid=102"
     },
     {
-     "title": "[분석] 지분 투자 검토…삼성전자·리벨리온, AI 추론 반도체 행보 주목",
-     "press": "financialpost.co.kr",
+     "title": "화천산천어축제 실내 얼음조각 광장 26일 개장",
+     "press": "mbceg.co.kr",
      "publishedAt": "2026-12-13T11:14:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306550"
+     "link": "https://www.mbceg.co.kr/post/142907"
     }
    ]
   },
@@ -141,7 +173,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1378,
+  "flagged": 1379,
   "matched": 599,
   "avgLeadMin": 547,
   "recent": [
