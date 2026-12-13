@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T02:11:59.652Z",
+ "builtAt": "2026-12-13T02:22:04.026Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 23,
  "candidates": [
-  {
-   "keyword": "삼성 비스포크 AI 냉장고 공개",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 38,
-   "recent20": 3,
-   "press": 38,
-   "firstArticleAt": "2026-12-13T01:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성전자, CES 2027서 '비스포크 AI 키친핏 냉장고' 공개",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-13T02:10:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156772"
-    },
-    {
-     "title": "삼성전자, 702L 최대용량 '비스포크 AI 키친핏 냉장고' CSE서 공개",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-13T02:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618210?sid=101"
-    },
-    {
-     "title": "삼성전자, CES 2027서 최대용량 '비스포크 AI 키친핏 냉장고' 공개",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-12-13T01:58:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043909"
-    }
-   ]
-  },
   {
    "keyword": "이재명 허위사실 선동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 37,
-   "recent20": 10,
-   "press": 36,
-   "firstArticleAt": "2026-12-13T00:44:00.000Z",
+   "articles90": 40,
+   "recent20": 5,
+   "press": 38,
+   "firstArticleAt": "2026-12-13T00:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 “진영·이기심 매달린 허위사실 선동, 반드시 엄벌할 중대 사...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-13T02:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064173?sid=100"
+     "title": "이 대통령 \"허위사실 기초한 선동, 중대 사회악\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-13T02:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539320?sid=100"
     },
     {
-     "title": "李대통령 “허위 사실에 기초한 선동 행위, 엄벌해야 할 중대 사회악”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-13T02:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708387?sid=100"
+     "title": "26분 간격 '허위사실' 경고…이 대통령 \"중대 사회악\"·한준호 \"사실무근...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T02:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410131?sid=100"
     },
     {
-     "title": "이 대통령, 한준호 임명에 무게?...SNS에 \"허위사실 기초한 선동행위는...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-13T02:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971057?sid=100"
+     "title": "이 대통령 \"허위사실에 기초한 선동은 중대 사회악…반드시 엄벌\"",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-13T02:18:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733479"
     }
    ]
   },
@@ -79,94 +47,158 @@
    "sources": [
     "nate"
    ],
-   "articles90": 38,
-   "recent20": 6,
-   "press": 36,
-   "firstArticleAt": "2026-12-13T00:42:00.000Z",
+   "articles90": 35,
+   "recent20": 4,
+   "press": 33,
+   "firstArticleAt": "2026-12-13T00:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이재명 대통령, 불법 부동산 투기 엄벌 예고…전담기구 설치 추진",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-13T02:20:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156773"
+    },
+    {
+     "title": "이 대통령 \"불법 부동산 투기 엄벌…전담기구 설치\"",
+     "press": "mbnmoney.mbn.co.kr",
+     "publishedAt": "2026-12-13T02:18:00.000Z",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005982767"
+    },
     {
      "title": "李대통령 “나라 망치는 불법 투기, 투기이익 이상 환수”",
      "press": "dt.co.kr",
      "publishedAt": "2026-12-13T02:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/029/0003064168?sid=100"
-    },
-    {
-     "title": "“집값 띄워 한몫 잡으려다 패가망신할라”…李대통령, 투기 이익 이상...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-13T02:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005777041?sid=100"
-    },
-    {
-     "title": "[속보] 李대통령 “불법 부동산 투기 전담기구 설치…투기이익 이상 환...",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-13T02:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136345?sid=100"
     }
    ]
   },
   {
-   "keyword": "이 대통령 선동행위 엄벌",
+   "keyword": "한준호 의혹 사실무근",
    "sources": [
     "daum"
    ],
-   "articles90": 34,
-   "recent20": 8,
-   "press": 33,
-   "firstArticleAt": "2026-12-13T00:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 “진영·이기심 매달린 허위사실 선동, 반드시 엄벌할 중대 사...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-13T02:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064173?sid=100"
-    },
-    {
-     "title": "李대통령 “허위 사실에 기초한 선동 행위, 엄벌해야 할 중대 사회악”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-13T02:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708387?sid=100"
-    },
-    {
-     "title": "이 대통령, 한준호 임명에 무게?...SNS에 \"허위사실 기초한 선동행위는...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-13T02:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971057?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 사실무근",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 34,
-   "recent20": 14,
-   "press": 29,
+   "articles90": 38,
+   "recent20": 9,
+   "press": 32,
    "firstArticleAt": "2026-12-13T01:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 “‘피부과’, ‘스폰서 의혹’ 모두 사실무근”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-13T02:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182633?sid=100"
+     "title": "26분 간격 '허위사실' 경고…이 대통령 \"중대 사회악\"·한준호 \"사실무근...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T02:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410131?sid=100"
     },
     {
-     "title": "한준호 \"잘못은 인정 '허위사실'은 책임 묻겠다\"…'자진사퇴'는 없었다",
-     "press": "dailian.co.kr",
+     "title": "한준호 \"스폰서 의혹·유흥업소 주장 모두 사실무근\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-13T02:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144246?sid=100"
+    },
+    {
+     "title": "한준호 “피부과·스폰서 의혹 모두 사실무근”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-13T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708390?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "g20",
+   "sources": [
+    "google"
+   ],
+   "articles90": 38,
+   "recent20": 16,
+   "press": 28,
+   "firstArticleAt": "2026-12-13T00:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "류진 한경협 회장, 美 BRT 서밋 참석…2028년 G20 의장국 지지 요청",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-13T02:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855577?sid=101"
+    },
+    {
+     "title": "中, G20 앞두고 美 자동차업체 소환..\"미중 관계 훼손 말라\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-13T02:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541779?sid=104"
+    },
+    {
+     "title": "[속보] 트럼프 대통령 \"푸틴, G20 정상회의에 화상 참석\" AFP",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-13T02:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014380027?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "SK하이닉스 2년 연속 수상",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 21,
+   "recent20": 3,
+   "press": 21,
+   "firstArticleAt": "2026-12-13T00:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "SK하이닉스, 2년 연속 GSA 우수 아태 반도체 기업상 수상",
+     "press": "mt.co.kr",
      "publishedAt": "2026-12-13T02:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165811?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/008/0005454536?sid=101"
     },
     {
-     "title": "[속보] 한준호 “유흥업소 동영상·스폰서 의혹 사실무근…허위사실 책...",
-     "press": "segye.com",
+     "title": "SK하이닉스, ‘GSA 어워즈’ 2년 연속 수상…AI 메모리 경쟁력 입증",
+     "press": "sportsseoul.com",
      "publishedAt": "2026-12-13T02:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182631?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/468/0001287335?sid=101"
+    },
+    {
+     "title": "SK하이닉스, 우수 아태 반도체 기업상 ‘GSA 어워즈’ 2년 연속 수상",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-13T02:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488615?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "현대차 넥쏘 기네스 기록",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 17,
+   "recent20": 6,
+   "press": 17,
+   "firstArticleAt": "2026-12-13T00:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "1469㎞ 달린 현대차 넥쏘… 기술력과 노력의 시너지",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-13T02:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618217?sid=103"
+    },
+    {
+     "title": "수소 한 번 충전에 1469㎞…현대차 넥쏘, 세계기록 만든 기술은",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-13T02:16:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030320"
+    },
+    {
+     "title": "현대차 넥쏘, 수소 한 번 충전해 1469㎞…세계기록 세운 비결",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T02:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341910?sid=101"
     }
    ]
   },
@@ -175,15 +207,15 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-13T00:46:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-13T00:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "태릉CC 주택지구 세계유산영향평가 1년 만에 끝난다",
+     "title": "태릉CC 지구 세계유산영향평가 1년 만에 끝난다… 주택 공급 계획 탄력",
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-13T02:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000971058?sid=103"
@@ -208,10 +240,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-13T00:50:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-13T00:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -232,38 +264,6 @@
      "press": "ajunews.com",
      "publishedAt": "2026-12-13T01:26:00.000Z",
      "link": "https://www.ajunews.com/view/20261213100242062"
-    }
-   ]
-  },
-  {
-   "keyword": "김수민 고아성 결혼 반박",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T01:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김수민, 고아성 결혼 발언 반박…\"결혼 시기하는 친구 많아\"",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-13T01:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/417/0001167706"
-    },
-    {
-     "title": "\"결혼 목표인 사람과 친구 어려워\", 고아성 발언에 김수민 전 아나운서...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-13T01:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004132872"
-    },
-    {
-     "title": "김수민 전 아나, 고아성 결혼 발언 반박 \"이른 결혼이 자격 미달?\"",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-13T01:04:00.000Z",
-     "link": "http://www.joynews24.com/view/2036744"
     }
    ]
   },
@@ -302,7 +302,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1313,
+  "flagged": 1317,
   "matched": 569,
   "avgLeadMin": 572,
   "recent": [
