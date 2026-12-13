@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T05:13:17.568Z",
+ "builtAt": "2026-12-13T05:23:21.421Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "대법원장 탄핵 규탄",
+   "keyword": "대법원장 탄핵 규탄 시위",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 49,
-   "recent20": 12,
-   "press": 33,
-   "firstArticleAt": "2026-12-13T03:46:00.000Z",
+   "articles90": 23,
+   "recent20": 1,
+   "press": 21,
+   "firstArticleAt": "2026-12-13T03:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대법원장 탄핵 규탄 대자보",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T05:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016496146?sid=102"
+     "title": "여야 '조희대 탄핵' 여론전…순방 떠나는 李, 한준호 거취 기로",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-13T05:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657103?sid=100"
     },
     {
-     "title": "조희대 탄핵 ‘대학 시국선언' 실시간 지도 등장...\"절제 잃은 견제\"",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-13T05:10:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328116/?sc=Naver"
+     "title": "[속보]오세훈, 대법원장 탄핵 규탄 1인 시위…\"대한민국은 李대통령 한...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-13T05:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123506?sid=100"
     },
     {
-     "title": "'曺 탄핵' 후폭풍에 여론전 당력 쏟는 與…\"헌법적 책무 다하는 일\"",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-13T05:10:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005054"
+     "title": "오세훈, 광화문서 1인 시위…\"조희대 탄핵 찬성 169명, 내란 부역 책임 ...",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-13T05:00:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198614"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-13T03:44:00.000Z",
+   "articles90": 14,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-13T03:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,10 +80,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-13T03:52:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-13T03:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,15 +108,143 @@
    ]
   },
   {
+   "keyword": "약수역 운전자 출석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T04:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'약수역 3명 사상' 60대 운전자, 급발진 주장 번복…\"정말 죄송\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342174?sid=102"
+    },
+    {
+     "title": "'약수역 사거리 사망 사고' 60대 운전자 구속 이르면 오늘 결정",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-13T05:16:00.000Z",
+     "link": "https://www.ajunews.com/view/20261213141131229"
+    },
+    {
+     "title": "'3명 사상' 약수역 돌진 60대 운전자 \"급발진 아닌듯…죄송하다\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T05:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016496158?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "김부겸",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T04:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[부음] 김부겸(전 국무총리)씨 모친상",
+     "press": "it.chosun.com",
+     "publishedAt": "2026-12-13T05:20:00.000Z",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003254"
+    },
+    {
+     "title": "[부고]김부겸(전 국무총리)씨 모친상",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-13T05:08:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733517"
+    },
+    {
+     "title": "오늘의부고-김부겸 전 국무총리 모친상",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-13T04:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488635?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "nba",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T04:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이현중, NBA G리그서 20득점·8리바운드 맹활약…립시티 123-119 승리",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-13T05:20:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851591"
+    },
+    {
+     "title": "와! NBA 리거 앞에서 이현중 공수 대활약... 3점슛 4방 + 환상 더블 클러...",
+     "press": "rookie.co.kr",
+     "publishedAt": "2026-12-13T05:12:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/398/0000106660"
+    },
+    {
+     "title": "NBA 골든스테이트, 커리 복귀 후 3연승 행진…클리블랜드 격파",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T04:43:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/421/0009342114"
+    }
+   ]
+  },
+  {
+   "keyword": "경찰 마약 특별단속",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T04:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경찰, 마약 특별단속…\"공급망·범죄 수익 차단 집중\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T05:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935814?sid=102"
+    },
+    {
+     "title": "경찰, 연말연시 마약범죄 집중 소탕…108일간 전국 특별단속 돌입",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-13T04:46:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851577"
+    },
+    {
+     "title": "경찰, 108일간 마약 특별단속…유흥업소 업주도 수사",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-13T04:04:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780443"
+    }
+   ]
+  },
+  {
    "keyword": "굿파트너 2",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T03:50:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T04:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,107 +269,43 @@
    ]
   },
   {
-   "keyword": "대성, 허영지와 열애설",
+   "keyword": "석유 60원 인하",
    "sources": [
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T04:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "빅뱅 대성·카라 허영지, 강지영 뒤에서 두 손 맞잡아…열애설 부인 후...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-13T05:04:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851585"
-    },
-    {
-     "title": "강지영 이용 당했다..'열애설 부인' 대성·허영지, 몰래 잡은 손 '연예계...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-13T04:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005652874"
-    },
-    {
-     "title": "대성·허영지, 열애설 부인 후에도 장난스러운 스킨십에… “그만해라”...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-13T04:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003546600"
-    }
-   ]
-  },
-  {
-   "keyword": "국민의힘 경기도당 결의문 발표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-13T03:46:00.000Z",
+   "firstArticleAt": "2026-12-13T03:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국민의힘 경기도당, 사법파괴 저지 전당원행동 결의문 발표",
+     "title": "석유 최고가격 60원 인하 이틀째 휘발유 4.66원↓…1700원대 진입 전망",
+     "press": "segye.com",
+     "publishedAt": "2026-12-13T04:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182660?sid=101"
+    },
+    {
+     "title": "전국 주유소 기름값 30주째 하락…석유 최고가격 60원 인하",
      "press": "news1.kr",
-     "publishedAt": "2026-12-13T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342110?sid=100"
+     "publishedAt": "2026-12-13T04:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342069?sid=101"
     },
     {
-     "title": "사법파괴 저지 전당원행동 결의문 낭독하는 김은혜 국민의힘 경기도당...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342108?sid=100"
-    },
-    {
-     "title": "사법파괴 저지 전당원행동 결의문 밝히는 국민의힘 경기도당",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342109?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "경찰 마약 특별단속",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T03:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰, 연말연시 마약범죄 집중 소탕…108일간 전국 특별단속 돌입",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-13T04:46:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851577"
-    },
-    {
-     "title": "경찰, 108일간 마약 특별단속…유흥업소 업주도 수사",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-13T04:04:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780443"
-    },
-    {
-     "title": "경찰, '마약제로 특별단속' 시작…108일 간 집중수사",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-13T03:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410142?sid=102"
+     "title": "석유 최고가, 6개월만에 60원 인하…2주후 추가 조정 검토",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T03:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016496084?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1334,
-  "matched": 572,
-  "avgLeadMin": 573,
+  "flagged": 1335,
+  "matched": 570,
+  "avgLeadMin": 574,
   "recent": [
    {
     "keyword": "원더우먼",
