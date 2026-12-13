@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T07:54:17.344Z",
+ "builtAt": "2026-12-13T08:04:20.767Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,50 +11,24 @@
  "measured": 21,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 반대 시국선언",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 57,
-   "recent20": 10,
-   "press": 45,
-   "firstArticleAt": "2026-12-13T06:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "曺탄핵에 국회 사실상 스톱…여야, 대국민 여론전에 연말대치로 정국 급...",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-13T07:52:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=545671"
-    },
-    {
-     "title": "국민의힘, 조희대 탄핵 반대 총력전…헌재 각하 시나리오도 미리 비판",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-13T07:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488674?sid=100"
-    },
-    {
-     "title": "조희대 탄핵에 대학 시국선언…민주당 \"우려 불식 위해 계속 설명할것\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-13T07:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454619?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "한준호 임명 촉구",
    "sources": [
-    "nate",
+    "signal.bz",
     "daum"
    ],
-   "articles90": 50,
-   "recent20": 9,
+   "articles90": 47,
+   "recent20": 6,
    "press": 35,
-   "firstArticleAt": "2026-12-13T06:28:00.000Z",
+   "firstArticleAt": "2026-12-13T06:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호 임명 강행 유력…중수청 독립성 도마",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-13T08:02:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323934&inflow=N"
+    },
     {
      "title": "이력 논란’ 한준호 감싼 與…“중대 불법 없어” 임명 촉구",
      "press": "g-enews.com",
@@ -66,76 +40,71 @@
      "press": "dt.co.kr",
      "publishedAt": "2026-12-13T07:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/029/0003064239?sid=100"
-    },
-    {
-     "title": "한준호 '임명 강행' 기류에…與 내부서도 갈리는 목소리",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-13T07:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424594?sid=100"
     }
    ]
   },
   {
-   "keyword": "정점식 원내대표 간담회",
+   "keyword": "이재명 G20 출국",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 1,
+   "articles90": 38,
+   "recent20": 18,
+   "press": 32,
+   "firstArticleAt": "2026-12-13T06:46:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李, 올해 마지막 다자외교 'G20' 참석차 미국행…한미 정상회담 성사 주...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-13T08:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165881?sid=100"
+    },
+    {
+     "title": "李, G20 참석차 美 마이애미로 출국",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-13T07:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211324?sid=100"
+    },
+    {
+     "title": "이 대통령, 13∼19일 미국·페루 순방길…G20참석, 트럼프 주최 만찬참석",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-13T07:56:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043997"
+    }
+   ]
+  },
+  {
+   "keyword": "아파트",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 17,
+   "recent20": 5,
    "press": 15,
-   "firstArticleAt": "2026-12-13T06:38:00.000Z",
+   "firstArticleAt": "2026-12-13T06:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정점식 \"헌재, 신속한 기각 결정 기대…한준호 청문보고서 채택 않겠다...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-13T07:36:00.000Z",
-     "link": "https://www.ajunews.com/view/20261213161035301"
+     "title": "김경대 용산구청장, 10일 오후 원효로1동 용산이안프리미어아파트 경로...",
+     "press": "cnbizm.com",
+     "publishedAt": "2026-12-13T08:02:00.000Z",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=324714"
     },
     {
-     "title": "정점식 \"한준호 청문보고서 협조 안 해…자신 있으면 임명하라\"",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-13T07:28:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322068"
+     "title": "서울 아파트 상승거래 '절반 밑으로'",
+     "press": "news.bizwatch.co.kr",
+     "publishedAt": "2026-12-13T08:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/648/0000053490?sid=101"
     },
     {
-     "title": "정점식 \"거짓인생 한준호가 사법수장 탄핵…헌재, 최대한 빨리 기각을\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-13T07:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454610?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 불법투기 전담기구",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-13T06:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 “불법 부동산 투기 전담기구 설치…투기이익 이상 환수”",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-13T07:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064238?sid=100"
-    },
-    {
-     "title": "이재명 대통령 \"부동산 불법투기 엄벌\"…전담기구 설치·투기이익 환수",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-13T07:50:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893427"
-    },
-    {
-     "title": "李대통령 “모든 불법투기 형사처벌 등 엄벌…잔금담보는 정상적 거래”...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-13T07:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736317?sid=100"
+     "title": "\"8억원 나홀로 아파트라도 지금 사야 할까요?\" [사이다 부동산]",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-13T08:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144262?sid=101"
     }
    ]
   },
@@ -145,13 +114,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T06:30:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-13T06:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[TV핫스팟] ‘굿파트너2’ 차유진, 실제 로펌 직원인 줄…사무실장으로...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-13T07:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763626"
+    },
     {
      "title": "‘굿파트너2’ 16% 터졌다…‘아빠 실격’ 문자에 권해효 엔딩, 자체 최...",
      "press": "wikitree.co.kr",
@@ -163,22 +138,124 @@
      "press": "idaegu.co.kr",
      "publishedAt": "2026-12-13T07:04:00.000Z",
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568135"
+    }
+   ]
+  },
+  {
+   "keyword": "다비치 개사에 갑론을박",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T06:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "다비치 콘서트서 ‘원더우먼’ 남성 응원으로 개사하자 온라인 ‘갑론을...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-13T07:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154723"
     },
     {
-     "title": "김혜윤母 내연남=가정법원 판사 권해효… 충격 (굿파트너2)",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-13T06:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001310074"
+     "title": "\"남자들아 기죽지 마라\" 다비치, '원더우먼' 개사했다가 갑론을박",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-13T07:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000971123"
+    },
+    {
+     "title": "다비치, 콘서트서 ‘원더우먼’ 남성 응원가로 개사…“서사 훼손” vs...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-13T07:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763615"
+    }
+   ]
+  },
+  {
+   "keyword": "정점식 원내대표 기자회견",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T06:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정점식 \"헌재, 신속 기각해야…한준호 청문보고서 채택 않겠다\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T07:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935848?sid=100"
+    },
+    {
+     "title": "정점식 \"헌재, 신속한 기각 결정 기대…한준호 청문보고서 채택 않겠다...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-13T07:36:00.000Z",
+     "link": "https://www.ajunews.com/view/20261213161035301"
+    },
+    {
+     "title": "정점식, 민주당 언론관 나치에 비유…\"사실상 보도지침\"",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-13T06:42:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261213500553"
+    }
+   ]
+  },
+  {
+   "keyword": "BWF 월드투어 파이널스",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 2,
+   "firstArticleAt": "2026-12-13T07:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "BWF 월드투어 파이널스 결승 나선 서승재-김원호",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T08:02:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016496384"
+    },
+    {
+     "title": "'안세영 천적' 中 왕즈이, BWF 월드투어 파이널서 단식 정상…2년 만에 ...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-13T07:55:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261213000106"
+    },
+    {
+     "title": "BWF 월드투어 파이널스 여자 단식 우승한 왕즈이",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T07:28:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016496356"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1342,
-  "matched": 575,
-  "avgLeadMin": 557,
+  "flagged": 1347,
+  "matched": 577,
+  "avgLeadMin": 555,
   "recent": [
+   {
+    "keyword": "현대차·기아, 서울 자율주행택시 운영",
+    "hitKeyword": "서울 자율주행택시 운행",
+    "hitAt": "2026-12-13T17:00:00+09:00",
+    "leadMin": 197
+   },
+   {
+    "keyword": "택배비 4000원 내려다 결제",
+    "hitKeyword": "택배비 사칭 스미싱 경보",
+    "hitAt": "2026-12-13T17:00:00+09:00",
+    "leadMin": 36
+   },
    {
     "keyword": "기프트",
     "hitKeyword": "기프트 선발 경쟁",
@@ -226,18 +303,6 @@
     "hitKeyword": "G20 정상회의 개최",
     "hitAt": "2026-12-13T15:30:00+09:00",
     "leadMin": 177
-   },
-   {
-    "keyword": "약수역 운전자 출석",
-    "hitKeyword": "약수역 돌진 진술 번복",
-    "hitAt": "2026-12-13T15:30:00+09:00",
-    "leadMin": 67
-   },
-   {
-    "keyword": "김도영 연봉 8억원",
-    "hitKeyword": "김도영 6년차 최고액",
-    "hitAt": "2026-12-13T15:30:00+09:00",
-    "leadMin": 47
    }
   ]
  }
