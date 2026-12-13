@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T00:11:14.583Z",
+ "builtAt": "2026-12-13T00:21:18.841Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "날씨",
@@ -19,10 +19,16 @@
    "articles90": 13,
    "recent20": 2,
    "press": 10,
-   "firstArticleAt": "2026-12-12T22:44:00.000Z",
+   "firstArticleAt": "2026-12-12T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전국 맑은 날씨에 고속도로 교통량 증가…서울→부산 4시간 50분",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T00:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341801?sid=102"
+    },
     {
      "title": "전국 곳곳 비·눈…강원 산지 최대 40㎝ 이상 폭설[내일날씨]",
      "press": "news1.kr",
@@ -34,44 +40,6 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-13T00:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016495774?sid=102"
-    },
-    {
-     "title": "[오늘 날씨] 전국에 강한 바람…강원 산지 눈·비",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-12T23:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549025?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "북한 김정은 식료설비종합공장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 22,
-   "recent20": 16,
-   "press": 7,
-   "firstArticleAt": "2026-12-12T22:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은, 식료설비종합공장 현지지도…“설비 국산화 비중 늘려라”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-12T23:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769311?sid=100"
-    },
-    {
-     "title": "김정은, 식료설비종합공장 찾아 국산화 강조",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T23:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341736?sid=100"
-    },
-    {
-     "title": "공장 현대화 수준에 만족감 표시한 김정은",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T23:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341735?sid=100"
     }
    ]
   },
@@ -80,13 +48,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
    "firstArticleAt": "2026-12-12T23:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“항상 죄책감 크고 미안해”...박현호, 딸 혈관종 고백",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-13T00:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005777021?sid=103"
+    },
     {
      "title": "'살림남' 박현호·은가은 육아 갈등과 화해…시청률 최고 5.3%",
      "press": "topstarnews.net",
@@ -98,12 +72,6 @@
      "press": "slist.kr",
      "publishedAt": "2026-12-12T23:28:00.000Z",
      "link": "https://www.slist.kr/news/articleView.html?idxno=789366"
-    },
-    {
-     "title": "'은가은♥' 박현호, 딸 혈관종 투병 고백 \"대학병원서 치료, 죄책감 크다...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-12T23:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004474695"
     }
    ]
   },
@@ -113,13 +81,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 2,
-   "press": 6,
+   "press": 7,
    "firstArticleAt": "2026-12-12T23:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'신의 구슬' 추격 피해 입수 엔딩",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-13T00:14:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612130021"
+    },
     {
      "title": "‘정도전’ 작가 쓴 ‘신의 구슬’ 실제 역사 바탕으로 만들었다더니",
      "press": "newsen.com",
@@ -131,44 +105,39 @@
      "press": "munhwa.com",
      "publishedAt": "2026-12-12T23:55:00.000Z",
      "link": "https://m.entertain.naver.com/article/021/0002839588"
-    },
-    {
-     "title": "린, OST 퀸 컴백…'신의 구슬' 애틋한 로맨스 노래",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-12T23:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000525306"
     }
    ]
   },
   {
-   "keyword": "심정은 20일 결혼",
+   "keyword": "김정은 식료설비종합공장 현지지도",
    "sources": [
-    "daum"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-12T23:45:00.000Z",
+   "articles90": 21,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-12T23:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "심정은 20일 결혼 \"협박 NO\" 폭소 유발 청첩장",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-13T00:08:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96859"
+     "title": "김정은, 연이틀 경제 행보…식료설비공장 찾아 \"국산화 비중 늘려야\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T00:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410109?sid=100"
     },
     {
-     "title": "코미디언 심정은, 깜짝 결혼 발표… 웨딩드레스 자태 공개하며 “내가 ...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-13T00:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003546576"
+     "title": "김정은, 식료설비종합공장 현지지도…“설비 국산화 비중 늘려라”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-12T23:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769311?sid=100"
     },
     {
-     "title": "MBC 코미디언 심정은, 20일 결혼한다 “영혼 결혼식 NO, 남자 협박 NO”",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-12T23:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196821"
+     "title": "김정은, 식료설비종합공장 방문…생산 실태 점검",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-12T23:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009341729?sid=100"
     }
    ]
   }
