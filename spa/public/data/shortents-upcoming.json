@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T16:47:37.306Z",
+ "builtAt": "2026-12-13T16:57:41.338Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -9,40 +9,7 @@
   "minPress": 2
  },
  "measured": 23,
- "candidates": [
-  {
-   "keyword": "일본",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T15:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "일본은행, 14일 오전 8시 50분 단칸 발표…대기업 제조·서비스업 체감...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-13T15:56:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851731"
-    },
-    {
-     "title": "[가리사니] “왜 한국은 한반도만 보느냐”는 일본에게",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-13T15:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890984?sid=110"
-    },
-    {
-     "title": "일본 1-0 무너뜨렸는데…프랑스 또 침몰했다, U-17 월드컵 3위 결정전서...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-13T15:21:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000091361"
-    }
-   ]
-  }
- ],
+ "candidates": [],
  "hitRate": {
   "days": 7,
   "flagged": 1399,
