@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T22:09:29.812Z",
+ "builtAt": "2026-12-13T22:19:34.210Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,62 +15,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 41,
-   "recent20": 9,
-   "press": 38,
-   "firstArticleAt": "2026-12-13T20:45:00.000Z",
+   "articles90": 45,
+   "recent20": 8,
+   "press": 41,
+   "firstArticleAt": "2026-12-13T20:52:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"이재명 대통령 만날 것…우리는 좋은 관계\"",
-     "press": "busan.com",
-     "publishedAt": "2026-12-13T22:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001411621?sid=104"
+     "title": "트럼프 \"이 대통령 만날 것…우리는 좋은 관계\"",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-13T22:18:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324011&inflow=N"
     },
     {
-     "title": "[밤사이 세계는] \"이재명 대통령 만날 것…그를 매우 좋아해\" 外",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-13T22:04:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306556"
+     "title": "[동북아 정세 브리핑] 시진핑 마이애미 도착·15일 트럼프와 정상회담·...",
+     "press": "kor.theasian.asia",
+     "publishedAt": "2026-12-13T22:14:00.000Z",
+     "link": "http://kor.theasian.asia/archives/425523"
     },
     {
-     "title": "트럼프, 美 임시 예산안에 서명...셧다운 막았다-[굿모닝 글로벌 이슈]",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-13T22:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001276049?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "데이브레이크 이원석 이혼",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-13T20:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "데이브레이크 이원석, 이혼 후 심경 고백…\"살면서 그렇게 힘들었던 적...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T22:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009342602"
-    },
-    {
-     "title": "데이브레이크 이원석, 이혼 후 심경 고백…“집 근처만 와도 숨 안 쉬어...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-13T21:57:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763645"
-    },
-    {
-     "title": "'연세대 출신' 이원석, 알고 보니 초엘리트 집안…SKY 수두룩 \"집에서 연...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-13T21:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089718"
+     "title": "트럼프 “이 대통령 매우 좋아해, 만날 것”…G20서 양자 회담 열리나",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-13T22:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370623?sid=104"
     }
    ]
   },
@@ -111,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-13T21:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "\"골대 강타에 자책골 유도까지… 친정팀 흔든 이강인, AT마드리드는 '4경...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-13T22:17:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/014/0005618495"
+    },
+    {
+     "title": "이강인 골대 강타·자책골 유도에도…아틀레티코, 발렌시아와 2-2 무승부",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-13T22:12:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436649"
+    },
+    {
      "title": "이강인, 골대 강타+자책골 유도…아틀레티코는 4경기 연속 무승",
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-13T22:05:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/079/0004219725"
-    },
-    {
-     "title": "아틀레티코, ‘이강인 자책골 유도 X 수적 우위’ 불구 ‘또 못 이겼다...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-13T22:03:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/382/0001310125"
-    },
-    {
-     "title": "이강인, 풀타임+골대 강타+자책골 유도+평점 2위 … ATM은 '3G' 무승",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-13T22:00:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/14/2026121450013.html"
     }
    ]
   },
@@ -143,10 +111,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
    "press": 2,
-   "firstArticleAt": "2026-12-13T20:45:00.000Z",
+   "firstArticleAt": "2026-12-13T20:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
