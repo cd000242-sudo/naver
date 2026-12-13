@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T15:37:08.724Z",
+ "builtAt": "2026-12-13T15:47:12.682Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "일본",
@@ -18,10 +18,16 @@
    "articles90": 9,
    "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-13T14:12:00.000Z",
+   "firstArticleAt": "2026-12-13T14:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[가리사니] “왜 한국은 한반도만 보느냐”는 일본에게",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-13T15:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001890984?sid=110"
+    },
     {
      "title": "일본 1-0 무너뜨렸는데…프랑스 또 침몰했다, U-17 월드컵 3위 결정전서...",
      "press": "fourfourtwo.co.kr",
@@ -33,12 +39,6 @@
      "press": "webeconomy.co.kr",
      "publishedAt": "2026-12-13T15:14:00.000Z",
      "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2407145"
-    },
-    {
-     "title": "[부경호의 미래를 묻다] 메모리 반도체 점유율 1위 한국…40년 전 일본처...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-13T15:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572205?sid=110"
     }
    ]
   },
@@ -76,67 +76,34 @@
    ]
   },
   {
-   "keyword": "조희대 탄핵 반대 확산",
+   "keyword": "조희대 탄핵 반발 확산",
    "sources": [
-    "signal.bz",
     "nate"
    ],
    "articles90": 4,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T15:02:00.000Z",
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T14:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[사설] 계엄 규탄에서 이젠 탄핵 성토로…역풍 거센 대법원장 탄핵",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-13T15:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572216?sid=110"
-    },
-    {
-     "title": "[사진] 대학 절반이 조희대 탄핵규탄 시국선언",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-13T15:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572215?sid=102"
+     "title": "대법원장 탄핵소추에 강원 대학가 번진 시국선언",
+     "press": "kado.net",
+     "publishedAt": "2026-12-13T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000216832?sid=102"
     },
     {
      "title": "조희대 탄핵 후폭풍…대학가 시국선언 확산",
      "press": "ksilbo.co.kr",
      "publishedAt": "2026-12-13T15:04:00.000Z",
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075075"
-    }
-   ]
-  },
-  {
-   "keyword": "고아성 저격",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T14:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'24세에 검사와 결혼' 김수민, 고아성 저격 논란 사과 \"이른 결혼·출산...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-13T15:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089685"
     },
     {
-     "title": "김수민 전 아나, 공개 저격 논란 해명…\"누군가 겨냥한 것 아냐\"[셀럽톡...",
-     "press": "celuvmedia.com",
+     "title": "[사설] 고교생까지 탄핵 반대… 헌재, 신속 결정해야",
+     "press": "asiatoday.co.kr",
      "publishedAt": "2026-12-13T15:02:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797173287532578005"
-    },
-    {
-     "title": "“저격 의도 전혀 없었다”…김수민 전 아나운서, 고아성 결혼관 논란에...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-13T14:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001287418"
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213001809475"
     }
    ]
   },
@@ -146,10 +113,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 0,
    "press": 2,
-   "firstArticleAt": "2026-12-13T14:10:00.000Z",
+   "firstArticleAt": "2026-12-13T14:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
