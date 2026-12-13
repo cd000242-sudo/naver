@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T00:31:21.937Z",
+ "builtAt": "2026-12-13T00:41:25.740Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,165 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "날씨",
+   "keyword": "50대 흉기 살해",
    "sources": [
-    "signal.bz",
-    "google"
+    "daum"
    ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2026-12-12T23:04:00.000Z",
+   "articles90": 14,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-12T23:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[내일(14일) 날씨] 전국 곳곳 비·눈 이어져…강원 산지 최대 40㎝ 이상...",
-     "press": "thefairnews.co.kr",
+     "title": "광주 아파트서 흉기 참극…50대 여성 2명 사망, 1명 중상",
+     "press": "kmib.co.kr",
      "publishedAt": "2026-12-13T00:30:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97450"
+     "link": "https://n.news.naver.com/mnews/article/005/0001890833?sid=102"
     },
     {
-     "title": "[날씨] 휴일 남부·제주 겨울비…밤부터 강원 산지 많은 눈",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T00:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935708?sid=103"
+     "title": "술자리에서 흉기 휘둘러 여성 2명 살해...50대 현행범 체포",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-13T00:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446008?sid=102"
     },
     {
-     "title": "[오늘 날씨] 전국 흐리고 곳곳 비·눈…강원 산지 최대 30㎝ 이상 폭설",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-13T00:24:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96865"
+     "title": "[속보] 새벽 아파트서 흉기 참극...50대女 2명 숨지고 1명 중태",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-13T00:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136339?sid=102"
     }
    ]
   },
   {
-   "keyword": "은가은 박현호 딸 혈관종 고백",
+   "keyword": "날씨",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-12T23:05:00.000Z",
+   "articles90": 15,
+   "recent20": 6,
+   "press": 13,
+   "firstArticleAt": "2026-12-12T23:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“항상 죄책감 크고 미안해”...박현호, 딸 혈관종 고백",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-13T00:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005777021?sid=103"
+     "title": "맑은 날씨에 고속도로 교통량 증가…부산→서울 4시간50분",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-13T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014379909?sid=102"
     },
     {
-     "title": "'살림남' 박현호·은가은 육아 갈등과 화해…시청률 최고 5.3%",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-12T23:30:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299778"
+     "title": "[내일날씨] 전국 대체로 흐림…강원 산지 최대 40㎝ 이상 눈",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-13T00:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855544?sid=103"
     },
     {
-     "title": "'살림하는 남자들2' 박현호, 딸 육아 도와준 母와 티격태격",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-12T23:28:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789366"
+     "title": "[내일 날씨] 전국 대체로 흐려…남부지방 오전까지 비",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-13T00:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000549034?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 4,
+   "press": 13,
+   "firstArticleAt": "2026-12-12T23:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유나, 지승현에 \"아빠는 실격이야\"…'굿파트너2' 16% 자체 최고[시청률 ...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-13T00:36:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797120884532523006"
+    },
+    {
+     "title": "‘굿파트너2’ 권해효 쇼크…최고 18.4% 경악",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-13T00:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154675"
+    },
+    {
+     "title": "‘사랑이 온다’ 시청률 하락 ‘굿파트너2’에 土 1위 내줘",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-13T00:28:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306597"
+    }
+   ]
+  },
+  {
+   "keyword": "경찰 마약 특별단속",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-13T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경찰, 108일간 마약 특별단속‥유흥가·온라인·의료용 집중수사",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-13T00:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541768?sid=102"
+    },
+    {
+     "title": "\"마약 청정국 회복\"...내일부터 108일간 특별단속",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-13T00:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446013?sid=102"
+    },
+    {
+     "title": "경찰, 내년 3월까지 마약 특별단속… 유흥가·온라인 유통망 집중 수사",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-13T00:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211250?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "서울 초등돌봄 비상벨 설치",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-13T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울시교육청, 초등돌봄교실 안전 강화… 경찰 연계 비상벨 설치 지원",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-13T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211258?sid=102"
+    },
+    {
+     "title": "서울시교육청, 모든 공립초에 '경찰 연계 비상벨' 설치비 지원",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-13T00:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219605?sid=102"
+    },
+    {
+     "title": "서울교육청, 초등돌봄교실 ‘경찰 직통 비상벨’ 설치 지원…11.3억 투입",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T00:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424424?sid=102"
     }
    ]
   },
@@ -82,12 +177,18 @@
     "nate"
    ],
    "articles90": 10,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-12T23:10:00.000Z",
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-12T23:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘신의 구슬’ 안보현·이성민, 절벽 아래로 몸 던졌다…최고 5%",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-13T00:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005777026"
+    },
     {
      "title": "'신의 구슬' 안보현, 몽골군 피해 절벽 아래로…최고 시청률 5.0%",
      "press": "news.jtbc.co.kr",
@@ -99,119 +200,118 @@
      "press": "bntnews.co.kr",
      "publishedAt": "2026-12-13T00:14:00.000Z",
      "link": "https://www.bntnews.co.kr/article/view/bnt202612130021"
-    },
-    {
-     "title": "‘정도전’ 작가 쓴 ‘신의 구슬’ 실제 역사 바탕으로 만들었다더니",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-13T00:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001196824"
     }
    ]
   },
   {
    "keyword": "김정은 식료설비종합공장 현지지도",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-12T23:04:00.000Z",
+   "articles90": 22,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-12T23:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "북한 김정은, 식료설비종합공장 현지지도",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T00:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016495810?sid=100"
+    },
+    {
+     "title": "김정은, 중 방문 후 식료설비 공장 현지 지도…\"국산화 비중 높여야\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-13T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167701?sid=104"
+    },
     {
      "title": "김정은, 연이틀 경제 행보…식료설비공장 찾아 \"국산화 비중 늘려야\"",
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-13T00:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001410109?sid=100"
-    },
-    {
-     "title": "김정은, 식료설비종합공장 현지지도…“설비 국산화 비중 늘려라”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-12T23:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769311?sid=100"
-    },
-    {
-     "title": "김정은, 식료설비종합공장 종합지령실 시찰",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-12T23:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009341742?sid=100"
     }
    ]
   },
   {
-   "keyword": "놀면 뭐하니",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-12T23:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김희선, ‘놀면 뭐하니?’ 올해 최고 시청률 견인…‘95 MBC 서울가요제...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-13T00:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001287304"
-    },
-    {
-     "title": "'놀면 뭐하니?' 가요제 소환에 또 터진 시청률…올해 최고 7.0% [종합]",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-13T00:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021671"
-    },
-    {
-     "title": "‘놀면 뭐하니’ 시청률 ‘서울가요제’ 개막에 자체 최고 경신",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-12T23:52:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306594"
-    }
-   ]
-  },
-  {
-   "keyword": "유니세프 80주년 기념행사",
+   "keyword": "유니세프 80주년 행사",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 2,
+   "articles90": 7,
+   "recent20": 3,
+   "press": 3,
    "firstArticleAt": "2026-12-12T23:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "TXT, 유니세프 창립 80주년 기념행사서 함께의 가치 전해 “오늘도 내일...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-13T00:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014379908"
+    },
+    {
+     "title": "TXT, 유니세프 80주년 맞아 유엔 연단에... \"도움 요청은 용기 있는 행동...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-13T00:28:00.000Z",
+     "link": "https://www.insight.co.kr/news/585934"
+    },
+    {
      "title": "투바투, 유엔 연단 섰다…유니세프 80주년 연설",
      "press": "mydaily.co.kr",
      "publishedAt": "2026-12-13T00:26:00.000Z",
      "link": "https://m.entertain.naver.com/article/117/0004132865"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 소년범 처벌 강화",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T00:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미·캐나다 84개 도시서 피살 중국계 요리사 추모…트럼프, 소년범 처벌...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-13T00:10:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010004923"
     },
     {
-     "title": "TXT, 유니세프 창립 80주년 기념행사서 함께의 가치 전해 “오늘도 내일...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T23:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379857?sid=100"
+     "title": "트럼프, 10대 집단 폭행 살해 사건에…\"소년범 처벌 강화해야\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-13T00:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167700?sid=104"
     },
     {
-     "title": "TXT, 유니세프 창립 80주년 기념행사서 '함께의 가치' 전해",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-12T23:42:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014379850"
+     "title": "트럼프 대통령 ‘’12세라 살인해도 18개월? 전 세계가 비웃어”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-13T00:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182605?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1314,
-  "matched": 579,
-  "avgLeadMin": 528,
+  "flagged": 1316,
+  "matched": 576,
+  "avgLeadMin": 530,
   "recent": [
+   {
+    "keyword": "은가은 박현호 딸 혈관종 고백",
+    "hitKeyword": "박현호 딸 혈관종 고백",
+    "hitAt": "2026-12-13T09:30:00+09:00",
+    "leadMin": 49
+   },
    {
     "keyword": "이재성이 결승골 라이프치히",
     "hitKeyword": "아이데일 결승골",
@@ -265,12 +365,6 @@
     "hitKeyword": "굿파트너2 아빠 실격",
     "hitAt": "2026-12-13T07:30:00+09:00",
     "leadMin": 19
-   },
-   {
-    "keyword": "김진아 LPBA 챔피언십",
-    "hitKeyword": "김진아 LPBA 첫 우승",
-    "hitAt": "2026-12-13T07:00:00+09:00",
-    "leadMin": 392
    }
   ]
  }
