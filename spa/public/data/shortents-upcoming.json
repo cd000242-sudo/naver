@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T15:06:58.063Z",
+ "builtAt": "2026-12-13T15:17:01.423Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,69 +15,37 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 3,
+   "articles90": 8,
+   "recent20": 6,
+   "press": 7,
    "firstArticleAt": "2026-12-13T14:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "무디스, 일본 보험산업 성장전략·리스크 관리 과제 조명",
-     "press": "insnews.co.kr",
-     "publishedAt": "2026-12-13T15:02:00.000Z",
-     "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94284"
+     "title": "[부경호의 미래를 묻다] 메모리 반도체 점유율 1위 한국…40년 전 일본처...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-13T15:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572205?sid=110"
     },
     {
-     "title": "일본 개인보험 신계약 금액 1.6% 감소… 해약환급금은 29.2% 급증",
-     "press": "insnews.co.kr",
-     "publishedAt": "2026-12-13T15:02:00.000Z",
-     "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94291"
+     "title": "[현대백화점그룹] 현대홈쇼핑 대화형 AI 서비스 도입·한섬 일본 패션 브...",
+     "press": "webeconomy.co.kr",
+     "publishedAt": "2026-12-13T15:14:00.000Z",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2407145"
     },
     {
-     "title": "일본 마트 매대 분석부터 바이어 발굴까지…중소기업 해외진출 돕는 AI",
-     "press": "byline.network",
-     "publishedAt": "2026-12-13T14:56:00.000Z",
-     "link": "https://byline.network/?p=9004111222631764"
-    }
-   ]
-  },
-  {
-   "keyword": "아틀레티코 마드리드",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T13:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'통한의 골대 강타' 이강인, 끝내 무득점 침묵→아틀레티코 '무려' 3경기...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-13T14:56:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/108/0003495134"
-    },
-    {
-     "title": "이강인, 친정 발렌시아에 골대 강타·자책골 유도…아틀레티코 전반전 ...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-13T14:02:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851718"
-    },
-    {
-     "title": "11골 난타전 재현하나…'이강인 1골대 1자책골 유도' 아틀레티코, 전반...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-13T13:56:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000091359"
+     "title": "도·일본 나가노현 우호교류 '새로운 10년' 다짐",
+     "press": "kado.net",
+     "publishedAt": "2026-12-13T15:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000216847?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1402,
+  "flagged": 1400,
   "matched": 620,
   "avgLeadMin": 556,
   "recent": [
