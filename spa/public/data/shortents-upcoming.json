@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T04:22:57.966Z",
+ "builtAt": "2026-12-13T04:33:02.112Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,181 +8,91 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
-  {
-   "keyword": "조희대 대법원장 탄핵",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 60,
-   "recent20": 26,
-   "press": 37,
-   "firstArticleAt": "2026-12-13T03:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국힘 \"曺 탄핵, K-입법독재로 추락시켜\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T04:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935793?sid=100"
-    },
-    {
-     "title": "범여권 5당, 대학가 시국선언에 \"탄핵 반대 아닌 우려 성명\"",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-13T04:22:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231031"
-    },
-    {
-     "title": "曺 탄핵절차 본격화… \"李 깡패두목\" vs \"조희대 뻔뻔\", 여야 여론전 사...",
-     "press": "m.skyedaily.com",
-     "publishedAt": "2026-12-13T04:22:00.000Z",
-     "link": "https://m.skyedaily.com/news_view.html?ID=316134"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 허위사실 선동",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 23,
-   "recent20": 6,
-   "press": 23,
-   "firstArticleAt": "2026-12-13T02:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령, \"허위사실 기초한 선동행위는 반드시 엄벌\"",
-     "press": "tongilnews.com",
-     "publishedAt": "2026-12-13T04:22:00.000Z",
-     "link": "http://www.tongilnews.com/news/articleView.html?idxno=218556"
-    },
-    {
-     "title": "李대통령 \"허위사실 기초 선동행위, 엄벌해야 할 사회악\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-13T04:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219658?sid=100"
-    },
-    {
-     "title": "李대통령 \"허위 선동은 사회악\"…한준호도 법적 대응 시사",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-13T04:12:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030348"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 책임 묻겠다",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 21,
-   "recent20": 5,
-   "press": 20,
-   "firstArticleAt": "2026-12-13T02:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호, '스폰서 의혹' 전면 부인…\"허위사실 유포 책임 묻겠다\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T04:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935792?sid=102"
-    },
-    {
-     "title": "李대통령 \"허위 선동은 사회악\"…한준호도 법적 대응 시사",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-13T04:12:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030348"
-    },
-    {
-     "title": "한준호 \"스폰서 의혹 등 사실무근…허위사실 책임 묻겠다\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-13T04:08:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094423"
-    }
-   ]
-  },
   {
    "keyword": "ai 데이터센터",
    "sources": [
     "google"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-13T02:57:00.000Z",
+   "articles90": 14,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-13T03:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "AI가 빨아들인 메모리…화웨이 \"스마트폰 침체 2028년까지\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T04:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424524?sid=105"
+    },
+    {
+     "title": "전남광주, 반도체 팹 4기 구상에 AI·냉각산업 연계 추진",
+     "press": "thepowernews.co.kr",
+     "publishedAt": "2026-12-13T04:26:00.000Z",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=20261213104314584caa2b7671d_7"
+    },
     {
      "title": "'AI 시대' 건설, 새 먹거리 데이터센터…전력이 변수",
      "press": "asiatoday.co.kr",
      "publishedAt": "2026-12-13T04:20:00.000Z",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005011"
-    },
-    {
-     "title": "AI 전력난 풀 ‘인공 태양’ 언제 뜨나… 美 핵융합 연구의 심장부를 가...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-13T04:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015053?sid=101"
-    },
-    {
-     "title": "SK하이닉스, GSA 어워즈 2년 연속 수상… AI 메모리 리더십 세계가 인정",
-     "press": "koreaittimes.com",
-     "publishedAt": "2026-12-13T04:10:00.000Z",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160076"
     }
    ]
   },
   {
-   "keyword": "굿파트너 2",
+   "keyword": "대법원장 탄핵 반대 시위",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T03:01:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-13T03:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘굿파트너2’ 장나라, 한준우 마음 움직였다..최고 18.4% 또 자체 최고",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-13T03:50:00.000Z",
-     "link": "http://www.breaknews.com/1259459"
+     "title": "오세훈, 조희대 탄핵 규탄…“법관이 보복 두려워하면 독재”",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-13T04:14:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261213500302"
     },
     {
-     "title": "'굿파트너2' 장나라, 부모의 자격을 묻다...지승현에 '아빠 실격' 선고",
-     "press": "nc.press",
-     "publishedAt": "2026-12-13T03:39:00.000Z",
-     "link": "https://www.nc.press/news/articleView.html?idxno=633230"
+     "title": "오세훈, 대법원장 탄핵 규탄 1인 시위...\"법치주의 지키는 모든 이들과...",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-13T04:06:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124418"
     },
     {
-     "title": "장나라·김혜윤 시너지 터졌다…'굿파트너2' 자체 최고 시청률 16%",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T03:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014380187"
+     "title": "오세훈, 광화문서 대법원장 탄핵 규탄 1인 시위…“헌재, 신속히 기각해...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-13T04:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839633?sid=102"
     }
    ]
   },
   {
    "keyword": "법관",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
    "firstArticleAt": "2026-12-13T03:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "내일 조희대 탄핵심판 첫 재판관회의…법관 반발 확산하나",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T04:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935797?sid=102"
+    },
     {
      "title": "오세훈, 조희대 탄핵 규탄…“법관이 보복 두려워하면 독재”",
      "press": "metroseoul.co.kr",
@@ -194,19 +104,78 @@
      "press": "imaeil.com",
      "publishedAt": "2026-12-13T03:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/088/0001045491?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T03:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'굿파트너2' 장나라X유나, 지승현에 '아빠 실격' 선고",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-13T04:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331063"
     },
     {
-     "title": "오세훈, 조희대 탄핵 규탄 1인 시위…\"판결 불만에 법관 겁박은 독재\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-13T03:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855595?sid=100"
+     "title": "‘굿파트너2’ 장나라, 한준우 마음 움직였다..최고 18.4% 또 자체 최고",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-13T03:50:00.000Z",
+     "link": "http://www.breaknews.com/1259459"
+    },
+    {
+     "title": "'굿파트너2' 장나라, 부모의 자격을 묻다...지승현에 '아빠 실격' 선고",
+     "press": "nc.press",
+     "publishedAt": "2026-12-13T03:39:00.000Z",
+     "link": "https://www.nc.press/news/articleView.html?idxno=633230"
+    }
+   ]
+  },
+  {
+   "keyword": "어벤져스 둠스데이",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T03:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'어벤져스' vs '듄' 세기의 맞대결…개봉 전 예매 150만장에 연말 극장가...",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-13T04:04:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733498"
+    },
+    {
+     "title": "‘어벤져스: 둠스데이’, 사전 예매량 113만장 돌파..‘겨울왕국 2’ 넘...",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-13T03:50:00.000Z",
+     "link": "http://www.breaknews.com/1259465"
+    },
+    {
+     "title": "점점 다가오는 그날…'어벤져스: 둠스데이' 예매량 113만장 돌파",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-13T03:31:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9516"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1323,
+  "flagged": 1325,
   "matched": 568,
   "avgLeadMin": 550,
   "recent": [
