@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T06:33:46.945Z",
+ "builtAt": "2026-12-13T06:43:50.394Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "서울대 총학생회 시국선언",
    "sources": [
     "daum"
    ],
-   "articles90": 25,
+   "articles90": 23,
    "recent20": 5,
-   "press": 23,
-   "firstArticleAt": "2026-12-13T05:04:00.000Z",
-   "exclusive": true,
+   "press": 21,
+   "firstArticleAt": "2026-12-13T05:16:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대법원장 탄핵소추에 105개 대학서 시국선언…서울대도 \"깊은 우려\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-13T06:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618339?sid=100"
+     "title": "서울대 총학도 나섰다...\"대법원장 직무정지 과정 깊은 우려, 민주주의...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-13T06:42:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134240"
     },
     {
-     "title": "대법원장 탄핵소추에 서울대도 비판 시국선언...“절제 잃은 견제, 민주...",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-13T06:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136384?sid=102"
+     "title": "고교 이어 서울대에 로스쿨까지...탄핵에 성난 청년, 시국선언 확산",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-13T06:41:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261213000084"
     },
     {
-     "title": "‘대법원장 탄핵 반대’ 대학가 시국선언 확산…로스쿨생들도 합류",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-13T06:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572113?sid=102"
+     "title": "조희대 탄핵소추에 대학가 시국선언 잇따라…'대학시국선언지도'도 등장",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-13T06:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454597?sid=102"
     }
    ]
   },
@@ -48,62 +48,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 20,
+   "articles90": 23,
    "recent20": 6,
-   "press": 14,
+   "press": 15,
    "firstArticleAt": "2026-12-13T05:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘대법원장 탄핵 반대’ 대학가 시국선언 확산…로스쿨생들도 합류",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-13T06:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572113?sid=102"
+     "title": "\"조희대 탄핵이 삼권분립\"... '내란청산·사법개혁 요구 대학생 모임' 출...",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-13T06:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539343?sid=102"
     },
     {
-     "title": "조희대 대법원장 탄핵 규탄과 시국선언 반대 대자보",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T06:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014380407?sid=102"
+     "title": "국힘, '조희대 탄핵 반대' 범국민 서명운동 돌입…여론전 총력(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T06:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016496323?sid=100"
     },
     {
-     "title": "조희대 대법관 탄핵 규탄과 시국선언 반대 대자보",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T06:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014380401?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵심판 첫 재판관회의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-13T05:10:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "헌재, 조희대 탄핵심판 14일 본격 논의…\"조기 기각으로 신뢰 회복해야...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-13T06:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045595?sid=102"
-    },
-    {
-     "title": "[단독]탄핵심판 변론 자청한 연수원 동기들…조희대는 사선변호사 선임...",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-13T06:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454594?sid=102"
-    },
-    {
-     "title": "헌재, 14일 대법원장 탄핵심판 첫 재판관회의",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T05:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342236?sid=101"
+     "title": "‘사법독립’ 고대 대자보 찢고, 고1 선언문에 “총살” 글, 학생 실명저...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-13T06:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064217?sid=100"
     }
    ]
   },
@@ -112,30 +80,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-13T05:06:00.000Z",
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-13T05:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 불법 투기 전담기구 예고…근저당 해명과 집값 정상화 강조",
+     "press": "news.mtn.co.kr",
+     "publishedAt": "2026-12-13T06:42:00.000Z",
+     "link": "https://news.mtn.co.kr/article/2026121315380850244"
+    },
+    {
+     "title": "이재명 대통령 \"불법 부동산 투기 전담기구 설치\"",
+     "press": "the-today.com",
+     "publishedAt": "2026-12-13T06:40:00.000Z",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=95029"
+    },
     {
      "title": "李대통령 \"부동산 투기 근절 전담기구 설치...불법이익 이상 환수\"",
      "press": "mt.co.kr",
      "publishedAt": "2026-12-13T06:29:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005454596?sid=100"
-    },
-    {
-     "title": "李 대통령 \"모든 불법투기 형사처벌 등 엄벌… 전담기구 설치\"",
-     "press": "biztribune.co.kr",
-     "publishedAt": "2026-12-13T06:14:00.000Z",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364271"
-    },
-    {
-     "title": "李대통령 \"모든 불법투기 형사처벌 등 엄벌…전담기구 설치\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T06:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016496272?sid=100"
     }
    ]
   },
@@ -144,13 +112,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 26,
-   "recent20": 3,
-   "press": 6,
+   "articles90": 27,
+   "recent20": 1,
+   "press": 7,
    "firstArticleAt": "2026-12-13T05:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "정점식, 민주당 언론관 나치에 비유…\"사실상 보도지침\"",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-13T06:42:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261213500553"
+    },
     {
      "title": "현안 기자간담회 참석하는 정점식 원내대표",
      "press": "gukjenews.com",
@@ -162,12 +136,6 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-13T06:16:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780527"
-    },
-    {
-     "title": "정점식 원내대표 가자간담회 발언",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-13T06:14:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780526"
     }
    ]
   },
@@ -178,12 +146,18 @@
     "google"
    ],
    "articles90": 7,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-13T05:10:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-13T05:32:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "주말 금시세와 국제 금값 3,720달러, 디지털 금 시장은?",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-13T06:36:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635870"
+    },
     {
      "title": "스카라무치 “비트코인 3만달러 초반 하락도 가능”",
      "press": "decenter.kr",
@@ -195,12 +169,6 @@
      "press": "etnews.com",
      "publishedAt": "2026-12-13T06:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/030/0003496315?sid=101"
-    },
-    {
-     "title": "오픈AI, 2027년 상반기 IPO 추진… '1.25조 달러' 기업가치 시험대",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-13T05:36:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005100"
     }
    ]
   },
@@ -209,13 +177,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-13T05:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "홍익표 \"9·19 선제 복원 검토 필요\"…비전향장기수 북송 추진",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-13T06:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195363?sid=100"
+    },
     {
      "title": "홍익표 \"9·19 선제복원 검토 필요…비전향장기수 송환 추진해야\"",
      "press": "news.bbsi.co.kr",
@@ -227,53 +201,47 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-13T06:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005454588?sid=100"
-    },
-    {
-     "title": "홍익표 \"9·19 선제복원 검토 필요…비전향장기수 송환 추진해야\"(종합...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T05:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016496234?sid=100"
     }
    ]
   },
   {
-   "keyword": "비담 문무 반란",
+   "keyword": "가족 계획",
    "sources": [
     "daum"
    ],
-   "articles90": 3,
+   "articles90": 5,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T05:16:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-13T05:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'문무' 김강우, 목에 칼이 몇 자루야? 표정은 태연",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-13T06:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021677"
+     "title": "경북 가족친화인증기업 347개사 돌파…경북여성정책개발원 지원이 견인",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-13T06:22:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261213500617"
     },
     {
-     "title": "‘문무’ 이현욱·김강우, 신라 지키기 위한 사투…반란·외세 위협에 맞...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-13T05:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763611"
+     "title": "포항시가족센터 ‘가족 센터 평가 최고 S등급' 획득",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-13T06:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014380390?sid=102"
     },
     {
-     "title": "문무 이현욱·김강우, 신라 위한 사투",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-13T05:16:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612130053"
+     "title": "박수현 지사, 태안 어선 침몰사고 실종자 가족 위로",
+     "press": "ccdn.co.kr",
+     "publishedAt": "2026-12-13T06:14:00.000Z",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117228"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1344,
-  "matched": 578,
-  "avgLeadMin": 565,
+  "flagged": 1340,
+  "matched": 573,
+  "avgLeadMin": 564,
   "recent": [
    {
     "keyword": "g20",
