@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T09:04:44.190Z",
+ "builtAt": "2026-12-13T09:14:47.951Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 72,
-   "recent20": 9,
-   "press": 54,
-   "firstArticleAt": "2026-12-13T07:40:00.000Z",
+   "articles90": 62,
+   "recent20": 10,
+   "press": 51,
+   "firstArticleAt": "2026-12-13T07:45:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[속보]李 대통령, G20 참석차 미국 출국…한미 정상회담 주목",
-     "press": "magazine.hankyung.com",
-     "publishedAt": "2026-12-13T09:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/050/0000114472?sid=101"
+     "title": "한준호 ‘부적합 54%’에도 與 보고서 채택 추진… 이 대통령, 순방 중 ...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-13T09:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000087972?sid=100"
     },
     {
-     "title": "李대통령, 美·페루 순방길…'한미 안보 협상' 분수령",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-13T09:02:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094545"
+     "title": "이재명 대통령, G20 정상회의 개최지 마이애미로 출국 [뉴시스Pic]",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-13T09:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014380537?sid=100"
     },
     {
-     "title": "이재명 대통령, 마이애미 G20·페루 정상회담 위해 출국",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-13T09:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136436?sid=100"
+     "title": "李, G20 순방길…美 핵잠·대미투자 현안 대응 주목",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-13T09:06:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030151"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 29,
-   "recent20": 8,
-   "press": 26,
+   "articles90": 30,
+   "recent20": 4,
+   "press": 27,
    "firstArticleAt": "2026-12-13T07:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "배드민턴 남자 복식 서승재·김원호, 왕중왕전 2연패",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-13T09:10:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/052/0002446159"
+    },
     {
      "title": "배드민턴 서승재·김원호, 월드투어 파이널스 2연패",
      "press": "kyeonggi.com",
@@ -65,12 +71,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-13T08:58:00.000Z",
      "link": "https://m.sports.naver.com/general/article/003/0014380530"
-    },
-    {
-     "title": "'배드민턴 남복 세계 1위' 김원호-서승재, 월드투어 파이널스 2연패…시...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-13T08:56:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110349184647"
     }
    ]
   },
@@ -80,13 +80,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 25,
-   "recent20": 3,
-   "press": 23,
-   "firstArticleAt": "2026-12-13T07:35:00.000Z",
+   "articles90": 22,
+   "recent20": 1,
+   "press": 20,
+   "firstArticleAt": "2026-12-13T07:48:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "李 엑스→한준호 응답→與 임명 요청→靑 문자 부인... ‘한준호 지키기...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-13T09:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211330?sid=100"
+    },
     {
      "title": "'친명' 일부, 한준호 임명 요구‥\"중대한 불법·비리 없어\"",
      "press": "imnews.imbc.com",
@@ -98,12 +104,6 @@
      "press": "kyeonggi.com",
      "publishedAt": "2026-12-13T08:53:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/666/0000136429?sid=100"
-    },
-    {
-     "title": "李·한준호, 26분 간격 ‘허위사실 경고’…與 청문보고서 채택 수순",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-13T08:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692314?sid=100"
     }
    ]
   },
@@ -112,10 +112,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 7,
-   "press": 16,
-   "firstArticleAt": "2026-12-13T07:36:00.000Z",
+   "articles90": 16,
+   "recent20": 2,
+   "press": 15,
+   "firstArticleAt": "2026-12-13T07:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -144,13 +144,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-13T07:38:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-13T07:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울 아파트 전세 매물 늘었지만… 입주장 빼면 갈증 여전",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-13T09:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618371?sid=101"
+    },
     {
      "title": "불 붙던 경기지역, 아파트값 식는다",
      "press": "incheonilbo.com",
@@ -162,12 +168,6 @@
      "press": "jnilbo.com",
      "publishedAt": "2026-12-13T08:50:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092895"
-    },
-    {
-     "title": "[집값 변곡점②] 민간 통계 서울 아파트값 상승세 유지…추세적 하락 국...",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-13T08:08:00.000Z",
-     "link": "https://www.viva100.com/article/20261213500478"
     }
    ]
   },
@@ -178,7 +178,7 @@
     "nate"
    ],
    "articles90": 18,
-   "recent20": 7,
+   "recent20": 4,
    "press": 7,
    "firstArticleAt": "2026-12-13T07:55:00.000Z",
    "exclusive": false,
@@ -205,44 +205,12 @@
    ]
   },
   {
-   "keyword": "오픈AI 상장 추진",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-13T07:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "오픈AI, GPT-6.3 아스트라 공개...내년 'IPO' 승부수?",
-     "press": "gametoc.co.kr",
-     "publishedAt": "2026-12-13T08:56:00.000Z",
-     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113982"
-    },
-    {
-     "title": "[박래혁의 테크오딧세이] 우리는 AI에 반항하고 있는가...상장에 나서는...",
-     "press": "rightknow.co.kr",
-     "publishedAt": "2026-12-13T08:54:00.000Z",
-     "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35564"
-    },
-    {
-     "title": "앤트로픽에 자극?…오픈AI, 적자 불구 내년초 상장 재도전",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-13T08:30:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003259"
-    }
-   ]
-  },
-  {
    "keyword": "미국 중간선거 하원 의석 확정",
    "sources": [
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-13T07:47:00.000Z",
    "exclusive": false,
@@ -265,6 +233,38 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-13T08:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001410182?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "오픈AI 상장 추진",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-13T08:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "오픈AI, GPT-6.3 아스트라 공개...내년 'IPO' 승부수?",
+     "press": "gametoc.co.kr",
+     "publishedAt": "2026-12-13T08:56:00.000Z",
+     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=113982"
+    },
+    {
+     "title": "[박래혁의 테크오딧세이] 우리는 AI에 반항하고 있는가...상장에 나서는...",
+     "press": "rightknow.co.kr",
+     "publishedAt": "2026-12-13T08:54:00.000Z",
+     "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35564"
+    },
+    {
+     "title": "앤트로픽에 자극?…오픈AI, 적자 불구 내년초 상장 재도전",
+     "press": "it.chosun.com",
+     "publishedAt": "2026-12-13T08:30:00.000Z",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003259"
     }
    ]
   },
@@ -335,9 +335,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1356,
-  "matched": 582,
-  "avgLeadMin": 561,
+  "flagged": 1355,
+  "matched": 581,
+  "avgLeadMin": 557,
   "recent": [
    {
     "keyword": "UFC",
