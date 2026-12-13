@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T12:56:11.830Z",
+ "builtAt": "2026-12-13T13:06:15.140Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,81 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
+  {
+   "keyword": "직장동료 차도로 밀어 숨지게 한 50대",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-13T11:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정년 앞둔 동료 차도로 밀어 숨지게 한 50대…“기억 안 나”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-13T12:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001890959?sid=102"
+    },
+    {
+     "title": "\"기억 안 나\" 부인했지만 CCTV 추가 확보…퇴직 앞둔 60대 동료 차도로 ...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-13T12:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618461?sid=102"
+    },
+    {
+     "title": "마지막 출근날, 정년퇴직자의 허망한 죽음… 차도로 민 범인은 동료였다",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-13T12:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971153?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "푸틴 사르마트 실전배치",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-13T11:35:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-13T11:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "푸틴 “신형 ICBM 사르마트 실전 배치 완료”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-13T12:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211335?sid=104"
+    },
+    {
+     "title": "사탄이라 불리는 미사일…푸틴 \"신형 ICBM ‘사르마트’ 실전 배치\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T12:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424633?sid=104"
+    },
+    {
+     "title": "푸틴 “신형 ICBM 사르마트 실전 배치”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-13T12:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692372?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "푸틴 신형 ICBM 실전 배치",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-13T11:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -45,15 +109,22 @@
   {
    "keyword": "공유",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 11,
-   "recent20": 5,
-   "press": 8,
+   "articles90": 12,
+   "recent20": 3,
+   "press": 9,
    "firstArticleAt": "2026-12-13T11:57:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
+    {
+     "title": "“고마워, 예쁘게 찍어줘서” 송혜교, 잠든 모습 찍은 사람이 공유?…현...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-13T13:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001287415"
+    },
     {
      "title": "공유, 송혜교 대기실 모습 남몰래 찍었나? 꾸벅꾸벅 조는 모습도 예뻐",
      "press": "spotvnews.co.kr",
@@ -65,12 +136,6 @@
      "press": "tenasia.co.kr",
      "publishedAt": "2026-12-13T12:47:00.000Z",
      "link": "https://m.entertain.naver.com/article/312/0000788762"
-    },
-    {
-     "title": "울산 북구 2026 평생학습 성과 공유회",
-     "press": "ulsanpress.net",
-     "publishedAt": "2026-12-13T12:42:00.000Z",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588891"
     }
    ]
   },
@@ -80,7 +145,7 @@
     "google"
    ],
    "articles90": 7,
-   "recent20": 4,
+   "recent20": 2,
    "press": 6,
    "firstArticleAt": "2026-12-13T11:40:00.000Z",
    "exclusive": false,
@@ -107,66 +172,66 @@
    ]
   },
   {
-   "keyword": "미국 멕시코 301조 관세",
+   "keyword": "김승현 딸 상견례 고민",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 4,
+   "articles90": 6,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T11:28:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-13T11:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美, G20 앞두고 멕시코에 ’301조' 압박… 추가 관세 가능성",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-13T12:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211334?sid=104"
+     "title": "김승현, 딸 결혼 앞두고 전처 언급…\"상견례에 불러야 하나\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-13T12:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005454641"
     },
     {
-     "title": "G20 앞두고 미국 '301조' 카드...멕시코 \"동의 않는다\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-13T12:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446183?sid=104"
+     "title": "김승현, 딸 결혼 앞둔 고민 “상견례, 친모와 아내 누굴 초대해야”",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-13T12:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/437/0000525361"
     },
     {
-     "title": "美, 멕시코 산업정책 ‘불공정’ 규정…무역법 301조 꺼내 관세 압박",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-13T11:30:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=2026121320243030d6c92cbcc5_1"
+     "title": "김승현, 첫째 딸 내년 12월 결혼 발표…생모 초대 고민에 “왔으면 좋겠...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-13T12:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546649"
     }
    ]
   },
   {
-   "keyword": "트럼프 젤렌스키 통화",
+   "keyword": "김장훈 소개팅",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T11:28:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T12:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, 푸틴은 G20 화상 초대…젤렌스키는 초청 안 해",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-13T12:16:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660213"
+     "title": "김장훈, 미모의 소개팅녀에 \"월세 살지만 거지 아냐\" 어필.. 이혼 과거엔...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-13T12:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411640"
     },
     {
-     "title": "G20에 젤렌스키 안부르고 푸틴 부른 트럼프…러 \"푸틴 화상 참석\"(종합2...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T11:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016496471?sid=104"
+     "title": "'64세' 김장훈, 무려 42년 만의 소개팅…미모의 '피부샵 원장님♥' 등장...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-13T12:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005653131"
     },
     {
-     "title": "\"트럼프, 젤렌스키에 '모스크바 가서 합의하라' 압박\"…통화서 고성",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-13T11:28:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889099"
+     "title": "'미우새' 김장훈, 소개팅녀 김수정과 성수동 고기집서 만남",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-13T12:40:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306612"
     }
    ]
   },
@@ -201,14 +266,83 @@
      "link": "https://m.sports.naver.com/wfootball/article/108/0003495115"
     }
    ]
+  },
+  {
+   "keyword": "삼성전자",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-13T11:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성전자·SK하이닉스, D램과 HBM 1·2위 엇갈려…3분기 격차는 각각 9%p",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-13T13:04:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851710"
+    },
+    {
+     "title": "삼성전자·SK하이닉스, 마이크론과 차별화된 성장 주목…메모리 반도체...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-13T12:18:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851698"
+    },
+    {
+     "title": "삼성전자, 美 차세대 반도체 수출통제…TSMC와 기술 조달 여건 차이",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-13T11:40:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065612894261544"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1390,
-  "matched": 601,
-  "avgLeadMin": 545,
+  "flagged": 1395,
+  "matched": 607,
+  "avgLeadMin": 541,
   "recent": [
+   {
+    "keyword": "트럼프 소년범 처벌 강화",
+    "hitKeyword": "트럼프 처벌 강화 촉구",
+    "hitAt": "2026-12-13T22:00:00+09:00",
+    "leadMin": 739
+   },
+   {
+    "keyword": "사랑이 온다",
+    "hitKeyword": "사랑이 온다",
+    "hitAt": "2026-12-13T22:00:00+09:00",
+    "leadMin": 84
+   },
+   {
+    "keyword": "류화영, 결혼 3개월 만에 남편 직업 공개",
+    "hitKeyword": "하정우 결혼 화보 공개",
+    "hitAt": "2026-12-13T22:00:00+09:00",
+    "leadMin": 54
+   },
+   {
+    "keyword": "앨리스 황, 퇴사 후에도 지휘",
+    "hitKeyword": "앨리스 황 퇴사 후 지휘",
+    "hitAt": "2026-12-13T22:00:00+09:00",
+    "leadMin": 34
+   },
+   {
+    "keyword": "류화영, 결혼 3개월 만 남편 직업 공개",
+    "hitKeyword": "하정우 결혼 화보 공개",
+    "hitAt": "2026-12-13T22:00:00+09:00",
+    "leadMin": 34
+   },
+   {
+    "keyword": "트럼프 젤렌스키 통화",
+    "hitKeyword": "트럼프 처벌 강화 촉구",
+    "hitAt": "2026-12-13T22:00:00+09:00",
+    "leadMin": 24
+   },
    {
     "keyword": "세르비아 폭발물 공장 폭발",
     "hitKeyword": "세르비아 공장 폭발",
@@ -232,42 +366,6 @@
     "hitKeyword": "가스공사 KCC 격파",
     "hitAt": "2026-12-13T21:00:00+09:00",
     "leadMin": 2832
-   },
-   {
-    "keyword": "SK, KCC 꺾고 단독 3위!",
-    "hitKeyword": "가스공사 KCC 격파",
-    "hitAt": "2026-12-13T21:00:00+09:00",
-    "leadMin": 2802
-   },
-   {
-    "keyword": "하나은행 KB 7연승 저지",
-    "hitKeyword": "하나은행 KB 연승 저지",
-    "hitAt": "2026-12-13T21:00:00+09:00",
-    "leadMin": 85
-   },
-   {
-    "keyword": "한국가스공사 이주영 23점",
-    "hitKeyword": "이주영 23점 활약",
-    "hitAt": "2026-12-13T21:00:00+09:00",
-    "leadMin": 65
-   },
-   {
-    "keyword": "서승재-김원호 2연패",
-    "hitKeyword": "서승재 김원호 2연패",
-    "hitAt": "2026-12-13T21:00:00+09:00",
-    "leadMin": 24
-   },
-   {
-    "keyword": "서승재 김원호 2연패",
-    "hitKeyword": "서승재 김원호 2연패",
-    "hitAt": "2026-12-13T21:00:00+09:00",
-    "leadMin": 14
-   },
-   {
-    "keyword": "1254회 로또 당첨 번호",
-    "hitKeyword": "로또 1등 5장 당첨",
-    "hitAt": "2026-12-13T20:30:00+09:00",
-    "leadMin": 407
    }
   ]
  }
