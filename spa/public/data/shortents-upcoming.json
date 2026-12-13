@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T12:36:04.731Z",
+ "builtAt": "2026-12-13T12:46:07.850Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "푸틴 사르마트 실전배치",
@@ -43,66 +43,66 @@
    ]
   },
   {
+   "keyword": "공유",
+   "sources": [
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 4,
+   "press": 7,
+   "firstArticleAt": "2026-12-13T11:42:00.000Z",
+   "exclusive": true,
+   "capped": true,
+   "samples": [
+    {
+     "title": "2026 울주군 청년센터 활동공유회",
+     "press": "ulsanpress.net",
+     "publishedAt": "2026-12-13T12:42:00.000Z",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588852"
+    },
+    {
+     "title": "울산 북구 2026 평생학습 성과 공유회",
+     "press": "ulsanpress.net",
+     "publishedAt": "2026-12-13T12:42:00.000Z",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588891"
+    },
+    {
+     "title": "울산 중구 청년정책협의체 제안공유회",
+     "press": "ulsanpress.net",
+     "publishedAt": "2026-12-13T12:42:00.000Z",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588887"
+    }
+   ]
+  },
+  {
    "keyword": "축제",
    "sources": [
     "google"
    ],
    "articles90": 6,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T11:08:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-13T11:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "올해 마산가고파국화축제 95만명 발길",
-     "press": "gnmaeil.com",
-     "publishedAt": "2026-12-13T12:24:00.000Z",
-     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=600843"
+     "title": "한화솔루션 울산공장 후원 통합 e스포츠 축제 성료",
+     "press": "ulsanpress.net",
+     "publishedAt": "2026-12-13T12:43:00.000Z",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588920"
+    },
+    {
+     "title": "\"상권 활성화 위해 릴레이 골목축제 지원 늘려야\"",
+     "press": "ulsanpress.net",
+     "publishedAt": "2026-12-13T12:42:00.000Z",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588875"
     },
     {
      "title": "상주 농특산물 활용 '복 한 그릇 축제' 제안",
      "press": "idaegu.co.kr",
      "publishedAt": "2026-12-13T12:24:00.000Z",
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568197"
-    },
-    {
-     "title": "‘2026 함평 겨울빛축제’ 18일 개막..오는 31일까지 계속",
-     "press": "ysmbc.co.kr",
-     "publishedAt": "2026-12-13T11:52:00.000Z",
-     "link": "https://ysmbc.co.kr/NewsArticle/1550021"
-    }
-   ]
-  },
-  {
-   "keyword": "ai 에이전트",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T11:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "딥노이드, KMI에 검진 오류 탐지 AI 공급",
-     "press": "bokuennews.com",
-     "publishedAt": "2026-12-13T12:34:00.000Z",
-     "link": "http://www.bokuennews.com/news/article.html?no=288603"
-    },
-    {
-     "title": "클럼엘, 풀스택 AI 보안 '클럼잇 시큐리티 플랫폼' 출시...\"글로벌 시장...",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-13T12:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002449364?sid=105"
-    },
-    {
-     "title": "GPT-6.3 아스트라, 크롬 공격 시험 통과율 60%에서 90%로…오픈AI 제한 강...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-13T12:10:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182883"
     }
    ]
   },
@@ -111,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T11:11:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T11:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,107 +139,9 @@
    ]
   },
   {
-   "keyword": "서울대 시국선언",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T11:34:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'조희대 탄핵' 비판 시국선언 잇따라",
-     "press": "gnmaeil.com",
-     "publishedAt": "2026-12-13T12:26:00.000Z",
-     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=600785"
-    },
-    {
-     "title": "시국선언 뜻 뭐길래… 조희대 대법원장 탄핵소추 뒤 벌어진 일",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-13T11:56:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182880"
-    },
-    {
-     "title": "“사법부 독립 침해·삼권분립 훼손” 전국 109개 대학서 시국선언",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-13T11:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488754?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "앨리스 황, 퇴사 후에도 지휘",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T11:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨황 불륜녀 앨리스 황, 중국 회사서 축출 며칠 뒤 엔비디아 취업 요...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-13T12:30:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300081"
-    },
-    {
-     "title": "\"앨리스 황, 퇴임 후에도 중국서 메가스피드 실질 지배\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-13T12:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855645?sid=104"
-    },
-    {
-     "title": "'스캔들' 후 자취 감춘 앨리스 황 알고보니…\"뒤에서 계속 지휘\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-13T11:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005365173?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 후폭풍 확산",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T11:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "SBS 앵커 \"탄핵카드 너무쉽게 꺼네 비판\" MBC \"與 내부 공감 불충분\"",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-13T12:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139261?sid=100"
-    },
-    {
-     "title": "‘조희대 탄핵·한준호 논란’ 지지율 급락 속 정면 돌파…여권 속내는...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-13T11:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736344?sid=100"
-    },
-    {
-     "title": "[미리보는 이데일리 신문]슈퍼엔저 후폭풍···日제품에 설곳 잃는 韓 ...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-13T11:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424627?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "류화영, 결혼 3개월 만 남편 직업 공개",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
@@ -255,16 +157,16 @@
      "link": "http://www.stoo.com/article.php?aid=110349881639"
     },
     {
-     "title": "류화영 남편 직업 공개… 결혼 3개월 만에 전해졌다",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-13T11:22:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1182869"
-    },
-    {
      "title": "티아라 출신 류화영, 결혼 3개월 만에 신혼 일상…“요식업 하는 남편 ...",
      "press": "sportsseoul.com",
      "publishedAt": "2026-12-13T11:22:00.000Z",
      "link": "https://m.entertain.naver.com/article/468/0001287410"
+    },
+    {
+     "title": "류화영 남편 직업 공개… 결혼 3개월 만에 전해졌다",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-13T11:22:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182869"
     }
    ]
   },
@@ -303,7 +205,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1388,
+  "flagged": 1389,
   "matched": 601,
   "avgLeadMin": 545,
   "recent": [
