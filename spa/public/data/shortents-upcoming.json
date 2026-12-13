@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T09:14:47.951Z",
+ "builtAt": "2026-12-13T09:24:52.257Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,82 +8,114 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "이 대통령 G20 참석",
+   "keyword": "G20 정상회의 이재명",
    "sources": [
-    "daum"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 62,
-   "recent20": 10,
-   "press": 51,
-   "firstArticleAt": "2026-12-13T07:45:00.000Z",
+   "articles90": 63,
+   "recent20": 7,
+   "press": 38,
+   "firstArticleAt": "2026-12-13T07:56:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 ‘부적합 54%’에도 與 보고서 채택 추진… 이 대통령, 순방 중 ...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-13T09:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087972?sid=100"
+     "title": "이 대통령, G20 참석차 미국·페루 순방",
+     "press": "busan.com",
+     "publishedAt": "2026-12-13T09:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411605?sid=100"
     },
     {
-     "title": "이재명 대통령, G20 정상회의 개최지 마이애미로 출국 [뉴시스Pic]",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T09:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014380537?sid=100"
+     "title": "이 대통령, G20 참석차 마이애미 출국…트럼프와 회담 주목",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-13T09:18:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612131807406078"
     },
     {
-     "title": "李, G20 순방길…美 핵잠·대미투자 현안 대응 주목",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-13T09:06:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030151"
+     "title": "이재명 대통령, 미·페루 순방 출국…G20 계기 한미 양자회담 주목",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-13T09:18:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612131800076903d6c92cbcc5_1"
     }
    ]
   },
   {
-   "keyword": "서승재 김원호 2연패",
+   "keyword": "서승재-김원호 BWF 우승",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 30,
-   "recent20": 4,
-   "press": 27,
-   "firstArticleAt": "2026-12-13T07:51:00.000Z",
+   "articles90": 42,
+   "recent20": 5,
+   "press": 28,
+   "firstArticleAt": "2026-12-13T08:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "배드민턴 남자 복식 서승재·김원호, 왕중왕전 2연패",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-13T09:10:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/052/0002446159"
+     "title": "중국전 23연승! '中 킬러' 서승재-김원호, 왕중왕전에서도 빛났다…월드...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-13T09:22:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/311/0002089578"
     },
     {
-     "title": "배드민턴 서승재·김원호, 월드투어 파이널스 2연패",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-13T08:59:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/666/0000136433"
+     "title": "\"우여곡절 많았지만\"…돌아온 배드민턴 '최강' 서승재·김원호",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T09:22:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/001/0016496442"
     },
     {
-     "title": "배드민턴 남복 1위 김원호-서승재, 왕중왕전 2연패…시즌 5승(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T08:58:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014380530"
+     "title": "[배드민턴] '세계 최강' 서승재·김원호, '왕중왕전' 2연패",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-13T09:22:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457135"
+    }
+   ]
+  },
+  {
+   "keyword": "강원 산지 폭설",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 19,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-13T07:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[날씨] 강원 산지 또 폭설…15일까지 최대 40㎝ 더 쌓인다",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-13T09:20:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103135"
+    },
+    {
+     "title": "강원 산지 또 40㎝ 폭설…무거운 '습설' 주의",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T09:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935870?sid=161"
+    },
+    {
+     "title": "강원 산지에 또 '폭설'...밤부터 전국 곳곳에 비 소식",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-13T09:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276035?sid=103"
     }
    ]
   },
   {
    "keyword": "한준호 임명 촉구",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 22,
+   "articles90": 17,
    "recent20": 1,
-   "press": 20,
-   "firstArticleAt": "2026-12-13T07:48:00.000Z",
+   "press": 16,
+   "firstArticleAt": "2026-12-13T08:02:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -113,12 +145,18 @@
     "signal.bz"
    ],
    "articles90": 16,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-13T07:48:00.000Z",
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-13T07:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[내일 날씨] 전국 흐린 월요일…강원산지엔 많은 눈",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-13T09:22:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660202"
+    },
     {
      "title": "[내일 날씨] 전국 흐린 월요일…강원 산지엔 눈",
      "press": "mt.co.kr",
@@ -130,12 +168,38 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-13T08:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000935858?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "하정우♥차정원 과분한 사랑",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 15,
+   "firstArticleAt": "2026-12-13T07:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "배우 하정우·차정원 결혼… \"과분한 사랑, 평생 뜨겁게 돌려드릴 것\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-13T09:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971147?sid=103"
     },
     {
-     "title": "[내일 날씨] 월요일 출근길 흐림…강원 산지 최대 10㎝ 눈",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-13T08:54:00.000Z",
-     "link": "https://www.ajunews.com/view/20261213175043330"
+     "title": "부부 된 하정우·차정원, 웨딩화보 공개…“과분한 사랑, 평생 뜨겁게 돌...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-13T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839662?sid=103"
+    },
+    {
+     "title": "하정우♥차정원, 웨딩 화보 공개…\"과분한 사랑 뜨겁게 돌려드릴 것\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-13T09:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005454631"
     }
    ]
   },
@@ -144,95 +208,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
-   "recent20": 2,
+   "articles90": 10,
+   "recent20": 3,
    "press": 9,
-   "firstArticleAt": "2026-12-13T07:53:00.000Z",
+   "firstArticleAt": "2026-12-13T07:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울 아파트 한채 값이면 도쿄선 건물주?… 섣부른 투자는 금물['역대급...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-13T09:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618377?sid=101"
+    },
+    {
+     "title": "이 대통령, 분당 아파트 사금융 논란 첫 반박...\"조작 비난, 명예훼손\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-13T09:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446161?sid=100"
+    },
     {
      "title": "서울 아파트 전세 매물 늘었지만… 입주장 빼면 갈증 여전",
      "press": "fnnews.com",
      "publishedAt": "2026-12-13T09:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005618371?sid=101"
-    },
-    {
-     "title": "불 붙던 경기지역, 아파트값 식는다",
-     "press": "incheonilbo.com",
-     "publishedAt": "2026-12-13T08:56:00.000Z",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339251"
-    },
-    {
-     "title": "교제폭력 신고 8건에도 참극…광주 아파트서 여성 2명 숨지고 1명 중상",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-13T08:50:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092895"
-    }
-   ]
-  },
-  {
-   "keyword": "BWF 월드투어 파이널스",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 7,
-   "firstArticleAt": "2026-12-13T07:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서승재-김원호, BWF 월드투어 파이널스 남자복식 결승",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T09:03:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016496435"
-    },
-    {
-     "title": "세계배드민턴연맹 월드투어 파이널스 남자 복식 결승전",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T09:02:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/001/0016496432"
-    },
-    {
-     "title": "배드민턴 서승재·김원호, 월드투어 파이널스 2연패",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-13T08:59:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/666/0000136433"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 중간선거 하원 의석 확정",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-13T07:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미 중간선거 40일 만에 종료…민주당, 하원 260석 확정",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-13T08:48:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323997&inflow=N"
-    },
-    {
-     "title": "美공화, 남은 하원 2석 확보…최종 공화 175석·민주 260석",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-13T08:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424610?sid=104"
-    },
-    {
-     "title": "미 중간선거 마무리…하원 민주 260석 vs 공화 175석",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-13T08:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410182?sid=104"
     }
    ]
   },
@@ -242,7 +241,7 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-13T08:03:00.000Z",
    "exclusive": false,
@@ -301,41 +300,73 @@
    ]
   },
   {
-   "keyword": "500만원 3명 중 구조조정",
+   "keyword": "미국 중간선거 하원 의석 확정",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 6,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T07:56:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-13T08:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "직장인 3명 중 1명 \"1년 내 구조조정 대상 될 수도\"",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-13T08:38:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092892"
+     "title": "미 중간선거 40일 만에 종료…민주당, 하원 260석 확정",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-13T08:48:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323997&inflow=N"
     },
     {
-     "title": "'월급 500만원' 대기업 다녀도…직장인 3명 중 1명 '구조조정 우려'",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-13T07:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855631?sid=102"
+     "title": "美공화, 남은 하원 2석 확보…최종 공화 175석·민주 260석",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T08:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424610?sid=104"
     },
     {
-     "title": "“나도 잘릴 수 있다”… 직장인 3명 중 1명이 느끼는 고용 불안",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-13T07:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003496349?sid=102"
+     "title": "미 중간선거 마무리…하원 민주 260석 vs 공화 175석",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T08:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410182?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "양준혁 최준석",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T08:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "양준혁, 딸 보고 손주 아니냐는 말에 울컥…\"이종범 손주보다 어려\" ('사...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-13T09:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411626"
+    },
+    {
+     "title": "양준혁, 축구 캐스터했던 전현무 저격 \"야구 중계는 안 돼\" (사당귀)[종...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-13T09:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089573"
+    },
+    {
+     "title": "이종범 손자보다 어려..양준혁, 23개월 딸 손녀 오해에 '발끈' ('사당귀...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-13T08:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652963"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1355,
+  "flagged": 1360,
   "matched": 581,
   "avgLeadMin": 557,
   "recent": [
