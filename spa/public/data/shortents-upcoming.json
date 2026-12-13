@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T13:06:15.140Z",
+ "builtAt": "2026-12-13T13:16:19.182Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "직장동료 차도로 밀어 숨지게 한 50대",
@@ -16,12 +16,18 @@
     "nate"
    ],
    "articles90": 12,
-   "recent20": 2,
+   "recent20": 1,
    "press": 12,
-   "firstArticleAt": "2026-12-13T11:40:00.000Z",
+   "firstArticleAt": "2026-12-13T12:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "술자리 후 직장동료 차도로 밀어 살해한 50대 체포",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-13T13:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312325?sid=102"
+    },
     {
      "title": "정년 앞둔 동료 차도로 밀어 숨지게 한 50대…“기억 안 나”",
      "press": "kmib.co.kr",
@@ -33,76 +39,6 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-13T12:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005618461?sid=102"
-    },
-    {
-     "title": "마지막 출근날, 정년퇴직자의 허망한 죽음… 차도로 민 범인은 동료였다",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-13T12:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971153?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "푸틴 사르마트 실전배치",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-13T11:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "푸틴 “신형 ICBM 사르마트 실전 배치 완료”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-13T12:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211335?sid=104"
-    },
-    {
-     "title": "사탄이라 불리는 미사일…푸틴 \"신형 ICBM ‘사르마트’ 실전 배치\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-13T12:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424633?sid=104"
-    },
-    {
-     "title": "푸틴 “신형 ICBM 사르마트 실전 배치”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-13T12:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692372?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "푸틴 신형 ICBM 실전 배치",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-13T11:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "푸틴 “신형 ICBM 사르마트 실전 배치 완료”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-13T12:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211335?sid=104"
-    },
-    {
-     "title": "사탄이라 불리는 미사일…푸틴 \"신형 ICBM ‘사르마트’ 실전 배치\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-13T12:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424633?sid=104"
-    },
-    {
-     "title": "푸틴 “신형 ICBM 사르마트 실전 배치”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-13T12:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692372?sid=104"
     }
    ]
   },
@@ -113,12 +49,18 @@
     "google"
    ],
    "articles90": 12,
-   "recent20": 3,
+   "recent20": 2,
    "press": 9,
-   "firstArticleAt": "2026-12-13T11:57:00.000Z",
+   "firstArticleAt": "2026-12-13T12:14:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "밴스 \"세계화 시대 끝났다\"…기업에 이익 공유 촉구",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T13:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410221?sid=104"
+    },
     {
      "title": "“고마워, 예쁘게 찍어줘서” 송혜교, 잠든 모습 찍은 사람이 공유?…현...",
      "press": "sportsseoul.com",
@@ -130,12 +72,102 @@
      "press": "spotvnews.co.kr",
      "publishedAt": "2026-12-13T12:55:00.000Z",
      "link": "https://m.entertain.naver.com/article/477/0000643729"
+    }
+   ]
+  },
+  {
+   "keyword": "푸틴 사르마트 실전배치",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-13T11:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "푸틴 \"신형 ICBM 사르마트 실전 배치\" 공개",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T13:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410223?sid=104"
     },
     {
-     "title": "'천천히 강렬하게' 송혜교·공유, 정해진 대사 없이 찍었다…\"우리 둘이...",
+     "title": "푸틴 “신형 ICBM 사르마트 실전 배치 완료”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-13T12:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211335?sid=104"
+    },
+    {
+     "title": "사탄이라 불리는 미사일…푸틴 \"신형 ICBM ‘사르마트’ 실전 배치\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T12:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424633?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "푸틴 신형 ICBM 실전 배치",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-13T11:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "푸틴 \"신형 ICBM 사르마트 실전 배치\" 공개",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T13:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410223?sid=104"
+    },
+    {
+     "title": "푸틴 “신형 ICBM 사르마트 실전 배치 완료”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-13T12:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211335?sid=104"
+    },
+    {
+     "title": "사탄이라 불리는 미사일…푸틴 \"신형 ICBM ‘사르마트’ 실전 배치\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T12:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424633?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김장훈 소개팅",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 5,
+   "press": 7,
+   "firstArticleAt": "2026-12-13T12:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미운우리새끼 김장훈, 소개팅녀 김수정 직업 #미우새",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-13T13:12:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612130072"
+    },
+    {
+     "title": "\"저 돈 잘 써요\"..64세 김장훈 42년 만에 소개팅 위해 플렉스[미우새]",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-13T13:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003495126"
+    },
+    {
+     "title": "김장훈, 42년만 소개팅서…\"사람들이 월세 살고 거지라고\" ('미우새')",
      "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-13T12:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788762"
+     "publishedAt": "2026-12-13T13:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788764"
     }
    ]
   },
@@ -145,12 +177,18 @@
     "google"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-13T11:40:00.000Z",
+   "firstArticleAt": "2026-12-13T12:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "논산 양촌곶감축제 사흘간 13만 5,000여 명…33개 농가 판매액 5억 1,000만...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-13T13:08:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851712"
+    },
     {
      "title": "‘2026 함평 겨울빛축제’ 18일 개막..오는 31일까지 계속",
      "press": "mpmbc.co.kr",
@@ -162,12 +200,6 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-13T12:52:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005454642?sid=102"
-    },
-    {
-     "title": "한화솔루션 울산공장 후원 통합 e스포츠 축제 성료",
-     "press": "ulsanpress.net",
-     "publishedAt": "2026-12-13T12:43:00.000Z",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588920"
     }
    ]
   },
@@ -204,34 +236,34 @@
    ]
   },
   {
-   "keyword": "김장훈 소개팅",
+   "keyword": "미국 멕시코 301조 관세",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T12:35:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-13T12:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김장훈, 미모의 소개팅녀에 \"월세 살지만 거지 아냐\" 어필.. 이혼 과거엔...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-13T12:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411640"
+     "title": "미국, G20 앞두고 멕시코에 301조 카드…\"구조적 과잉생산\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T13:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410224?sid=104"
     },
     {
-     "title": "'64세' 김장훈, 무려 42년 만의 소개팅…미모의 '피부샵 원장님♥' 등장...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-13T12:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005653131"
+     "title": "美, G20 앞두고 멕시코에 ’301조' 압박… 추가 관세 가능성",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-13T12:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211334?sid=104"
     },
     {
-     "title": "'미우새' 김장훈, 소개팅녀 김수정과 성수동 고기집서 만남",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-13T12:40:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306612"
+     "title": "G20 앞두고 미국 '301조' 카드...멕시코 \"동의 않는다\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-13T12:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446183?sid=104"
     }
    ]
   },
@@ -264,39 +296,6 @@
      "press": "starnewskorea.com",
      "publishedAt": "2026-12-13T11:54:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/108/0003495115"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성전자",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-13T11:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성전자·SK하이닉스, D램과 HBM 1·2위 엇갈려…3분기 격차는 각각 9%p",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-13T13:04:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851710"
-    },
-    {
-     "title": "삼성전자·SK하이닉스, 마이크론과 차별화된 성장 주목…메모리 반도체...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-13T12:18:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851698"
-    },
-    {
-     "title": "삼성전자, 美 차세대 반도체 수출통제…TSMC와 기술 조달 여건 차이",
-     "press": "sateconomy.co.kr",
-     "publishedAt": "2026-12-13T11:40:00.000Z",
-     "link": "https://sateconomy.co.kr/news/view/1065612894261544"
     }
    ]
   }
