@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T05:33:25.010Z",
+ "builtAt": "2026-12-13T05:43:28.304Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,110 @@
  "measured": 23,
  "candidates": [
   {
+   "keyword": "조희대 탄핵심판",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 38,
+   "recent20": 13,
+   "press": 33,
+   "firstArticleAt": "2026-12-13T04:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 탄핵심판 관건은 증인수·쟁점정리",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-13T05:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736306?sid=102"
+    },
+    {
+     "title": "조희대 탄핵심판 본격화…'퇴임 전 결론' 관건은 증인·쟁점",
+     "press": "newsgn.com",
+     "publishedAt": "2026-12-13T05:40:00.000Z",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=591708"
+    },
+    {
+     "title": "'조희대 탄핵심판' 절차 돌입하는 헌재…향후 변수는",
+     "press": "ilyo.co.kr",
+     "publishedAt": "2026-12-13T05:38:00.000Z",
+     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=514062"
+    }
+   ]
+  },
+  {
+   "keyword": "김도영 연봉 8억원",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 25,
+   "recent20": 12,
+   "press": 25,
+   "firstArticleAt": "2026-12-13T05:04:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "슈퍼스타의 화려한 귀환… ‘8억’ 도장 찍은 김도영, 이정후 넘고 6년...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-13T05:42:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/396/0000763612"
+    },
+    {
+     "title": "‘이정후 넘었다!’ KIA 김도영, 연봉 8억 원에 재계약＆역대 6년 차 최...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-13T05:40:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/410/0001150030"
+    },
+    {
+     "title": "KIA 김도영 '연봉 8억원'…이정후 넘은 역대 6년차 최고",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-13T05:40:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/417/0001167726"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 스폰서 의혹 책임 묻겠다",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 5,
+   "press": 14,
+   "firstArticleAt": "2026-12-13T04:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령 \"허위 선동은 사회악\"…한준호 \"의혹 사실무근, 책임묻겠다\"",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-13T05:40:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893421"
+    },
+    {
+     "title": "'유흥업소 동영상·스폰서 의혹' 관련해 한준호가 직접 입장을 밝혔다",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-13T05:38:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1182831"
+    },
+    {
+     "title": "한준호 \"허위사실 유포에 반드시 책임 묻겠다\"",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-13T05:32:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240333"
+    }
+   ]
+  },
+  {
    "keyword": "지역 종부세 줄어들 것 내후년은",
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-13T04:08:00.000Z",
+   "articles90": 14,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-13T04:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,99 +139,66 @@
    ]
   },
   {
-   "keyword": "한준호 스폰서 의혹 부인",
+   "keyword": "조 대법원장 탄핵 대자보",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 11,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T04:04:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-13T04:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 임명 강행 신호? 청문보고서 채택 시한 D-1, 이 대통령 ‘허위사...",
-     "press": "ilyo.co.kr",
-     "publishedAt": "2026-12-13T05:28:00.000Z",
-     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=514061"
+     "title": "흔들리는 사법·들끓는 캠퍼스, 탄핵 정국 일촉즉발",
+     "press": "newsgn.com",
+     "publishedAt": "2026-12-13T05:40:00.000Z",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=591709"
     },
     {
-     "title": "李대통령·한준호, 26분 간격 '허위사실 엄단' 경고 … 정면돌파 신호인...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-13T05:24:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/13/2026121350048.html"
+     "title": "\"조희대 탄핵이 진정한 삼권분립\"…고대 캠퍼스 내걸린 찬성 대자보",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-13T05:36:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612131429019688"
     },
     {
-     "title": "한준호, 스폰서 등 신상 의혹 전면 부인…“허위사실 유포 책임 묻겠다...",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-13T05:00:00.000Z",
-     "link": "https://www.viva100.com/article/20261213500419"
+     "title": "[속보]조희대 탄핵에 대학생들 거리로…영남대, 대학가 첫 가두집회 예...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-13T05:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839640?sid=102"
     }
    ]
   },
   {
    "keyword": "약수역 운전자 출석",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 14,
+   "articles90": 15,
    "recent20": 3,
-   "press": 5,
+   "press": 7,
    "firstArticleAt": "2026-12-13T04:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "[속보] ‘3명 사상’ 약수역 돌진 60대 운전자 “급발진 아닌 것 같다…...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-13T05:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182672?sid=102"
+    },
+    {
+     "title": "'3명 사상' 약수역 돌진 60대 운전자 \"급발진 아닌듯…죄송하다\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T05:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410160?sid=102"
+    },
+    {
      "title": "“급발진 아닌 것 같다”…약수역 돌진 사고 60대 운전자 진술 번복",
      "press": "mk.co.kr",
      "publishedAt": "2026-12-13T05:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005777081?sid=102"
-    },
-    {
-     "title": "'약수역 3명 사상' 60대 운전자, 급발진 주장 번복…\"정말 죄송\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T05:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342174?sid=102"
-    },
-    {
-     "title": "'약수역 사거리 사망 사고' 60대 운전자 구속 이르면 오늘 결정",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-13T05:16:00.000Z",
-     "link": "https://www.ajunews.com/view/20261213141131229"
-    }
-   ]
-  },
-  {
-   "keyword": "세르비아",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T04:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "세르비아 폭발물 공장 연쇄 폭발…11명 사망·1천600명 부상",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-13T05:32:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889080"
-    },
-    {
-     "title": "세르비아 폭발 11명 사망, 1772명 부상…사보타주 가능성 포함해 조사",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-13T05:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488644?sid=104"
-    },
-    {
-     "title": "세르비아 방산 폭약공장 폭발로 11명 숨지고 1700여 명 부상 : 우크라이...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-12-13T05:26:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/262877"
     }
    ]
   },
@@ -144,13 +207,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 2,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-13T04:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "본스 하일랜드 28점 폭발…NBA 미네소타, 피닉스 원정서 131-119 완승",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-13T05:38:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299868"
+    },
     {
      "title": "NBA 미네소타, 28점 넣은 하일랜드 앞세워 피닉스 완파",
      "press": "yna.co.kr",
@@ -162,44 +231,6 @@
      "press": "jemin.com",
      "publishedAt": "2026-12-13T05:20:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=851591"
-    },
-    {
-     "title": "와! NBA 리거 앞에서 이현중 공수 대활약... 3점슛 4방 + 환상 더블 클러...",
-     "press": "rookie.co.kr",
-     "publishedAt": "2026-12-13T05:12:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/398/0000106660"
-    }
-   ]
-  },
-  {
-   "keyword": "페레이라 UFC 335",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T04:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'샤마' 페레이라, 왼손 훅 한 방으로 따낸 KO승…UFC 헤비급 첫 승",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T05:30:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/421/0009342183"
-    },
-    {
-     "title": "[UFC 335] 파블로비치에 펀치 날리는 페레이라",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-13T05:14:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780491"
-    },
-    {
-     "title": "먼저 휘청인 페레이라, 왼손 훅 한 방으로 KO...헤비급 첫 승",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-13T04:36:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/018/0006424525"
     }
    ]
   },
@@ -209,7 +240,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-13T04:46:00.000Z",
    "exclusive": false,
@@ -234,45 +265,13 @@
      "link": "https://n.news.naver.com/mnews/article/032/0003488635?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "이재명 엄벌 요구",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T04:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국힘 \"李대통령·한준호 나란히 '허위사실 엄벌' 거론…뻔뻔해\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T05:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016496182?sid=100"
-    },
-    {
-     "title": "이재명, ‘허위사실 선동’ 경고…청해부대·한준호 논란 겨냥했나",
-     "press": "news2day.co.kr",
-     "publishedAt": "2026-12-13T04:38:00.000Z",
-     "link": "https://www.news2day.co.kr/article/20261213500069"
-    },
-    {
-     "title": "李대통령 “허위사실 선동, 엄벌” 글 올리자…26분 뒤 한준호도 입 열...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-13T04:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005777059?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1336,
-  "matched": 572,
-  "avgLeadMin": 567,
+  "flagged": 1337,
+  "matched": 571,
+  "avgLeadMin": 568,
   "recent": [
    {
     "keyword": "보안",
