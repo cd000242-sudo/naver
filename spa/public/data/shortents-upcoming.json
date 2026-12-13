@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T15:47:12.682Z",
+ "builtAt": "2026-12-13T15:57:16.818Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
+  {
+   "keyword": "이강인 자책골 유도",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 14,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-13T14:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'답이 없다' 이강인 독박축구, '평점 7.6' 유일 호평... '우승컵 저 멀리...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-13T15:40:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/108/0003495141"
+    },
+    {
+     "title": "이강인, 레전드 앞 자책골 유도했지만...ATM은 4연속 무승 그쳐",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-13T15:31:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/025/0003572217"
+    },
+    {
+     "title": "이강인 골대 강타·자책골 유도…아틀레티코, 발렌시아와 2-2 무승부로 ...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-13T15:22:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300132"
+    }
+   ]
+  },
   {
    "keyword": "일본",
    "sources": [
     "google"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 8,
+   "articles90": 10,
+   "recent20": 2,
+   "press": 9,
    "firstArticleAt": "2026-12-13T14:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "일본은행, 14일 오전 8시 50분 단칸 발표…대기업 제조·서비스업 체감...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-13T15:56:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851731"
+    },
     {
      "title": "[가리사니] “왜 한국은 한반도만 보느냐”는 일본에게",
      "press": "kmib.co.kr",
@@ -33,12 +71,38 @@
      "press": "fourfourtwo.co.kr",
      "publishedAt": "2026-12-13T15:21:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/411/0000091361"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 반발 확산",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T14:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“계엄 반대” 외쳤던 대학생들 “탄핵 반대”… 로스쿨도 25곳 공동 성...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-13T15:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015160?sid=102"
     },
     {
-     "title": "[현대백화점그룹] 현대홈쇼핑 대화형 AI 서비스 도입·한섬 일본 패션 브...",
-     "press": "webeconomy.co.kr",
-     "publishedAt": "2026-12-13T15:14:00.000Z",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2407145"
+     "title": "대구과학고 총학생회 SNS ‘조희대 탄핵 비판’ 시국선언 논란…해명 끝...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-13T15:50:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612140035515780"
+    },
+    {
+     "title": "대법원장 탄핵소추에 강원 대학가 번진 시국선언",
+     "press": "kado.net",
+     "publishedAt": "2026-12-13T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000216832?sid=102"
     }
    ]
   },
@@ -48,11 +112,11 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T14:22:00.000Z",
-   "exclusive": true,
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T15:04:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -72,38 +136,6 @@
      "press": "ksilbo.co.kr",
      "publishedAt": "2026-12-13T15:04:00.000Z",
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075072"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 반발 확산",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T14:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대법원장 탄핵소추에 강원 대학가 번진 시국선언",
-     "press": "kado.net",
-     "publishedAt": "2026-12-13T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000216832?sid=102"
-    },
-    {
-     "title": "조희대 탄핵 후폭풍…대학가 시국선언 확산",
-     "press": "ksilbo.co.kr",
-     "publishedAt": "2026-12-13T15:04:00.000Z",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075075"
-    },
-    {
-     "title": "[사설] 고교생까지 탄핵 반대… 헌재, 신속 결정해야",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-13T15:02:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213001809475"
     }
    ]
   },
@@ -143,7 +175,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1402,
+  "flagged": 1403,
   "matched": 620,
   "avgLeadMin": 556,
   "recent": [
