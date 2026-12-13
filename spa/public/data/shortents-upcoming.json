@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T01:21:41.503Z",
+ "builtAt": "2026-12-13T01:31:45.153Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "부동산 전담기구 설치",
+   "keyword": "이 대통령 전담기구 설치",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 37,
-   "recent20": 10,
-   "press": 36,
+   "articles90": 40,
+   "recent20": 9,
+   "press": 39,
    "firstArticleAt": "2026-12-13T00:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "李대통령 \"불법 부동산 투기 예외 없이 엄벌…전담기구 설치\"",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-13T01:30:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570718"
+    },
+    {
+     "title": "이 대통령 “허위 사실 기초한 선동, 엄벌해야 할 중대 사회악”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-13T01:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312188?sid=100"
+    },
+    {
      "title": "李대통령 \"불법 부동산 투기 엄정 대응…전담기구 설치\"",
      "press": "jeonmae.co.kr",
      "publishedAt": "2026-12-13T01:20:00.000Z",
      "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321701"
-    },
-    {
-     "title": "李대통령 \"모든 불법 부동산 투기, 수사와 형사처벌…전담기구 설치\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-13T01:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618199?sid=100"
-    },
-    {
-     "title": "이재명 대통령 \"부동산 불법투기 전담기구 설치\"…투기이익 이상 환수",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-13T01:16:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612131007207163ea13369bfa_1"
     }
    ]
   },
@@ -48,62 +48,29 @@
     "daum"
    ],
    "articles90": 17,
-   "recent20": 3,
+   "recent20": 2,
    "press": 17,
-   "firstArticleAt": "2026-12-12T23:58:00.000Z",
+   "firstArticleAt": "2026-12-13T00:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "하정우·차정원 결혼식…나이 11세 차",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-13T01:26:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612130032"
+    },
+    {
+     "title": "하정우♥차정원, 오늘(13일) 신라호텔서 비공개 결혼…사회 김남길·주...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-13T01:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763589"
+    },
     {
      "title": "하정우-차정원, 오늘 결혼…하객에 \"사진 게시 말라\" 철통보안",
      "press": "wowtv.co.kr",
      "publishedAt": "2026-12-13T01:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/215/0001276008?sid=103"
-    },
-    {
-     "title": "하정우·차정원 오늘 결혼…첫 만남부터 열애 과정·나이·프로필까지",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-13T01:06:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299811"
-    },
-    {
-     "title": "하정우♥차정원, 오늘(13일) 신라호텔서 백년가약…사회는 김남길·주지...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-13T01:02:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797122152532524006"
-    }
-   ]
-  },
-  {
-   "keyword": "경찰 마약 특별단속",
-   "sources": [
-    "signal.bz",
-    "daum"
-   ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-13T00:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰, 내년 3월까지 마약 특별단속…유흥가·의료용·온라인 집중수사",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-13T01:11:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092714"
-    },
-    {
-     "title": "경찰, '마약 전면전' 돌입…유흥가·온라인·의료용 집중수사",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T00:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935719?sid=102"
-    },
-    {
-     "title": "‘공부 잘하는 약’ 불법 처방 병·의원도 겨눈다… 경찰, 108일간 마약...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-13T00:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708368?sid=102"
     }
    ]
   },
@@ -112,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-13T00:00:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-13T00:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "태릉 공공주택지구 세계유산영향평가 결과에 유네스코 ‘긍정’ 의견 밝...",
+     "title": "유네스코, 태릉 공공주택지구 세계유산영향평가 결과에 ‘긍정’ 의견",
      "press": "hani.co.kr",
      "publishedAt": "2026-12-13T01:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002836596?sid=103"
+    },
+    {
+     "title": "국가유산청 “유네스코, 태릉CC 개발 유산영향평가에 긍정검토 의견”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-13T00:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572069?sid=103"
     },
     {
      "title": "6800가구 공급하는 태릉CC 개발 ‘청신호’… 유네스코, 영향평가 긍정...",
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-13T00:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001211265?sid=101"
-    },
-    {
-     "title": "태릉CC 개발 청신호…유네스코 영향평가 긍정 회신",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T00:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014379929?sid=103"
     }
    ]
   },
@@ -144,13 +111,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-12T23:55:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-13T00:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정은, 식료설비종합공장 현지지도…방중 후 연이틀 경제 행보",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-13T01:26:00.000Z",
+     "link": "https://www.ajunews.com/view/20261213100242062"
+    },
     {
      "title": "김정은, 연이틀 경제 행보…식료설비공장 현지 지도",
      "press": "yonhapnewstv.co.kr",
@@ -162,44 +135,6 @@
      "press": "newsworks.co.kr",
      "publishedAt": "2026-12-13T01:08:00.000Z",
      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906493"
-    },
-    {
-     "title": "김정은, 연이틀 경제행보…식료설비공장 찾아 \"국산화비중 늘려야\"",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-13T01:06:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124398"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-12T23:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "린, '신의 구슬' OST '하루였고 전부였다' 13일 발매",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-13T01:10:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457029"
-    },
-    {
-     "title": "‘신의 구슬’ 안보현, 몽골군 포위망에 절벽 추락…긴장감 고조",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-13T01:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763586"
-    },
-    {
-     "title": "'신의 구슬' 안보현·이성민 호송대 위기…시청률 4.0%",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-13T00:58:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299808"
     }
    ]
   },
@@ -236,12 +171,76 @@
    ]
   },
   {
+   "keyword": "경찰 마약 특별단속",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-13T00:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경찰, 내년 3월까지 마약 특별단속…유흥가·의료용·온라인 집중수사",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-13T01:11:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092714"
+    },
+    {
+     "title": "경찰, '마약 전면전' 돌입…유흥가·온라인·의료용 집중수사",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T00:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935719?sid=102"
+    },
+    {
+     "title": "‘공부 잘하는 약’ 불법 처방 병·의원도 겨눈다… 경찰, 108일간 마약...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-13T00:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708368?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-13T00:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "린, '신의 구슬' OST '하루였고 전부였다' 13일 발매",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-13T01:10:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457029"
+    },
+    {
+     "title": "‘신의 구슬’ 안보현, 몽골군 포위망에 절벽 추락…긴장감 고조",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-13T01:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763586"
+    },
+    {
+     "title": "'신의 구슬' 안보현·이성민 호송대 위기…시청률 4.0%",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-13T00:58:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16299808"
+    }
+   ]
+  },
+  {
    "keyword": "김수민 아나운서",
    "sources": [
     "google"
    ],
    "articles90": 5,
-   "recent20": 3,
+   "recent20": 2,
    "press": 5,
    "firstArticleAt": "2026-12-13T00:09:00.000Z",
    "exclusive": false,
@@ -300,6 +299,38 @@
    ]
   },
   {
+   "keyword": "트럼프 소년범 처벌 강화",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T00:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 \"소년범 처벌 강화해야…전 세계가 비웃어\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T01:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935752?sid=104"
+    },
+    {
+     "title": "미·캐나다 84개 도시서 피살 중국계 요리사 추모…트럼프, 소년범 처벌...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-13T00:10:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010004923"
+    },
+    {
+     "title": "트럼프, 10대 집단 폭행 살해 사건에…\"소년범 처벌 강화해야\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-13T00:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167700?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "유니세프 80주년 행사",
    "sources": [
     "signal.bz",
@@ -331,77 +362,13 @@
      "link": "https://m.entertain.naver.com/article/117/0004132865"
     }
    ]
-  },
-  {
-   "keyword": "트럼프 소년범 처벌 강화",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T00:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미·캐나다 84개 도시서 피살 중국계 요리사 추모…트럼프, 소년범 처벌...",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-13T00:10:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010004923"
-    },
-    {
-     "title": "트럼프, 10대 집단 폭행 살해 사건에…\"소년범 처벌 강화해야\"",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-13T00:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001167700?sid=104"
-    },
-    {
-     "title": "트럼프 대통령 ‘’12세라 살인해도 18개월? 전 세계가 비웃어”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-13T00:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182605?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "불",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T00:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대구 중구 한 자재상가서 불...34분 만에 진화 · 1명 중상",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-13T00:46:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733467"
-    },
-    {
-     "title": "매출은 느는데 토큰 점유율 '빨간불'…오픈AI·앤트로픽의 딜레마",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-13T00:08:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722252"
-    },
-    {
-     "title": "[울릉도 르네상스] 장작불에서 LPG 배관망까지…울릉도의 에너지 혁명",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-13T00:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561106?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1316,
-  "matched": 572,
-  "avgLeadMin": 531,
+  "flagged": 1312,
+  "matched": 568,
+  "avgLeadMin": 535,
   "recent": [
    {
     "keyword": "심정은 20일 결혼",
