@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T13:16:19.182Z",
+ "builtAt": "2026-12-13T13:26:23.002Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,47 +11,15 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "직장동료 차도로 밀어 숨지게 한 50대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-13T12:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "술자리 후 직장동료 차도로 밀어 살해한 50대 체포",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-13T13:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312325?sid=102"
-    },
-    {
-     "title": "정년 앞둔 동료 차도로 밀어 숨지게 한 50대…“기억 안 나”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-13T12:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001890959?sid=102"
-    },
-    {
-     "title": "\"기억 안 나\" 부인했지만 CCTV 추가 확보…퇴직 앞둔 60대 동료 차도로 ...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-13T12:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618461?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "공유",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-13T12:14:00.000Z",
+   "articles90": 11,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-13T12:24:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
@@ -76,98 +44,34 @@
    ]
   },
   {
-   "keyword": "푸틴 사르마트 실전배치",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-13T11:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "푸틴 \"신형 ICBM 사르마트 실전 배치\" 공개",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-13T13:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410223?sid=104"
-    },
-    {
-     "title": "푸틴 “신형 ICBM 사르마트 실전 배치 완료”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-13T12:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211335?sid=104"
-    },
-    {
-     "title": "사탄이라 불리는 미사일…푸틴 \"신형 ICBM ‘사르마트’ 실전 배치\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-13T12:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424633?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "푸틴 신형 ICBM 실전 배치",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-13T11:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "푸틴 \"신형 ICBM 사르마트 실전 배치\" 공개",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-13T13:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410223?sid=104"
-    },
-    {
-     "title": "푸틴 “신형 ICBM 사르마트 실전 배치 완료”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-13T12:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211335?sid=104"
-    },
-    {
-     "title": "사탄이라 불리는 미사일…푸틴 \"신형 ICBM ‘사르마트’ 실전 배치\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-13T12:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424633?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "김장훈 소개팅",
+   "keyword": "박은영 베스트 퍼포먼스상",
    "sources": [
     "daum"
    ],
    "articles90": 8,
-   "recent20": 5,
-   "press": 7,
-   "firstArticleAt": "2026-12-13T12:35:00.000Z",
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-13T12:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미운우리새끼 김장훈, 소개팅녀 김수정 직업 #미우새",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-13T13:12:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612130072"
+     "title": "'냉부' 박은영, '베스트 퍼포먼스상' 수상 \"결혼할 때보다 기뻐\"",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-13T13:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331091"
     },
     {
-     "title": "\"저 돈 잘 써요\"..64세 김장훈 42년 만에 소개팅 위해 플렉스[미우새]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-13T13:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495126"
+     "title": "'냉부해' 박은영, 베스트 퍼포먼스상 수상에 \"결혼할 때보다 더 기뻐\" [...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-13T12:50:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110352057605"
     },
     {
-     "title": "김장훈, 42년만 소개팅서…\"사람들이 월세 살고 거지라고\" ('미우새')",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-13T13:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000788764"
+     "title": "박은영 \"결혼할 때보다 더 기뻐\"…베스트 퍼포먼스 상에 대만족 ('냉부해...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-13T12:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411639"
     }
    ]
   },
@@ -204,34 +108,99 @@
    ]
   },
   {
-   "keyword": "김승현 딸 상견례 고민",
+   "keyword": "푸틴 사르마트 실전배치",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-13T11:49:00.000Z",
+   "firstArticleAt": "2026-12-13T11:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김승현, 딸 결혼 앞두고 전처 언급…\"상견례에 불러야 하나\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-13T12:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005454641"
+     "title": "푸틴 \"신형 ICBM 사르마트 실전 배치\" 공개",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T13:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410223?sid=104"
     },
     {
-     "title": "김승현, 딸 결혼 앞둔 고민 “상견례, 친모와 아내 누굴 초대해야”",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-13T12:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000525361"
+     "title": "푸틴 “신형 ICBM 사르마트 실전 배치 완료”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-13T12:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211335?sid=104"
     },
     {
-     "title": "김승현, 첫째 딸 내년 12월 결혼 발표…생모 초대 고민에 “왔으면 좋겠...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-13T12:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003546649"
+     "title": "사탄이라 불리는 미사일…푸틴 \"신형 ICBM ‘사르마트’ 실전 배치\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T12:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424633?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "서승재·김원호 왕중왕전 2연패",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-13T12:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서승재-김원호, 배드민턴 왕중왕전 2연패 달성…결승서 중국 조 완파",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-13T13:12:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1144453"
+    },
+    {
+     "title": "서승재·김원호, 배드민턴 왕중왕전 2연패…세계 최강 위용 되찾았다",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-13T12:40:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96880"
+    },
+    {
+     "title": "'타이틀 방어 성공' 배드민턴 서승재-김원호, 왕중왕전 2연패",
+     "press": "maniareport.com",
+     "publishedAt": "2026-12-13T12:40:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/425/0000216087"
+    }
+   ]
+  },
+  {
+   "keyword": "삼성전자",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T12:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성전자, CES 2027서 702L '비스포크 AI 키친핏 냉장고' 공개",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-13T13:24:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513612"
+    },
+    {
+     "title": "삼성전자, SK하이닉스와 HBM 점유율 격차 1년새 33→9%p",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-13T13:18:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240342"
+    },
+    {
+     "title": "삼성전자·SK하이닉스, D램과 HBM 1·2위 엇갈려…3분기 격차는 각각 9%p",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-13T13:04:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851710"
     }
    ]
   },
@@ -268,41 +237,41 @@
    ]
   },
   {
-   "keyword": "이강인 발렌시아전 선발 출전",
+   "keyword": "靑 한준호 문자 상대, 청와대 관계자 아냐",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-13T11:54:00.000Z",
+   "firstArticleAt": "2026-12-13T12:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'친정팀+옛 스승' 만난다! 이강인, 발렌시아전 선발 출전…시즌 4호 골 ...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-13T12:07:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/117/0004132938"
+     "title": "靑 \"한준호 문자, 대변인실 관계자 아냐\"→韓 \"사적으로 돕는 인사\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-13T13:14:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789470"
     },
     {
-     "title": "[라리가 LINE UP] 이강인 어깨가 무겁다…바에나-알바레스 부상 이탈 속...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-13T11:57:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000228125"
+     "title": "靑 \"한준호 문자 상대, 청와대 관계자 아냐\"…韓측 \"사적으로 돕는 인사...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-13T13:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855646?sid=100"
     },
     {
-     "title": "'16경기 단 3골' 득점 너무 절실한 이강인, '핵심 줄부상' 아틀레티코 구...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-13T11:54:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/108/0003495115"
+     "title": "한준호 \"청문회 문자 상대, 사적으로 돕는 인사…오해 불러 사과\"(종합...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T12:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342479?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1395,
+  "flagged": 1398,
   "matched": 607,
   "avgLeadMin": 541,
   "recent": [
