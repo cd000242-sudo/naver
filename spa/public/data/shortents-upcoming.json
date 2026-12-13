@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T20:59:04.300Z",
+ "builtAt": "2026-12-13T21:09:07.533Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "트럼프 이재명 만남",
@@ -18,10 +18,16 @@
    "articles90": 10,
    "recent20": 3,
    "press": 10,
-   "firstArticleAt": "2026-12-13T20:07:00.000Z",
+   "firstArticleAt": "2026-12-13T20:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 “이재명 대통령 만날 것…우리는 좋은 관계”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-13T21:02:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612140002?mtm_campaign=naver"
+    },
     {
      "title": "트럼프 \"이재명 대통령 만날 것\"…G20 계기 한미 정상회담 주목",
      "press": "goodnews1.com",
@@ -33,44 +39,70 @@
      "press": "munhwa.com",
      "publishedAt": "2026-12-13T20:52:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002839695?sid=100"
-    },
-    {
-     "title": "트럼프 “韓 이재명 대통령 만날 것…우리는 좋은 관계”[1일1트]",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-13T20:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736376?sid=104"
     }
    ]
   },
   {
-   "keyword": "서울 무인 자율주행택시",
+   "keyword": "시진핑, 마이애미 도착 트럼프와 만찬",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-13T19:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'G20 참석' 美마이애미 도착한 시진핑…트럼프 \"모시게 돼 영광\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-13T20:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855652?sid=104"
+    },
+    {
+     "title": "시진핑, 마이애미 도착…G20 이어 트럼프와 만찬",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T20:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935899?sid=104"
+    },
+    {
+     "title": "시진핑, G20 참석차 美마이애미 도착…트럼프와 15일 만찬 주목",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-13T20:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572244?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "내일 날씨 비 눈",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-13T19:33:00.000Z",
+   "firstArticleAt": "2026-12-13T19:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "운전석 비운 '자율주행택시'…서울 상암서 운행",
+     "title": "[날씨] 출근길 전국 곳곳 비…강원 산지 '대설 경보'",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T20:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935908?sid=102"
+     "publishedAt": "2026-12-13T20:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935910?sid=103"
     },
     {
-     "title": "제조 넘어 호출·배차까지… 현대차 ‘무인 로보택시’ 서울 달린다",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-13T20:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708537?sid=101"
+     "title": "전국 눈비에 강풍까지…강원 산지 40㎝ 폭설[오늘날씨]",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T20:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424663?sid=103"
     },
     {
-     "title": "서울 상암서 운전석 비운 자율주행택시 달린다… 국내 최초",
-     "press": "donga.com",
-     "publishedAt": "2026-12-13T19:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769490?sid=102"
+     "title": "[오늘의 날씨] 강원산지 최고 30cm 이상 폭설…전국 최대 70km/h 강풍에 해...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-13T19:44:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300146"
     }
    ]
   }
@@ -78,9 +110,39 @@
  "hitRate": {
   "days": 7,
   "flagged": 1401,
-  "matched": 618,
-  "avgLeadMin": 557,
+  "matched": 622,
+  "avgLeadMin": 571,
   "recent": [
+   {
+    "keyword": "민주당 국민의힘 고발",
+    "hitKeyword": "미국 민주당 하원 장악",
+    "hitAt": "2026-12-14T06:00:00+09:00",
+    "leadMin": 3654
+   },
+   {
+    "keyword": "한준호, 민주당 소명 의지 있다",
+    "hitKeyword": "미국 민주당 하원 장악",
+    "hitAt": "2026-12-14T06:00:00+09:00",
+    "leadMin": 3453
+   },
+   {
+    "keyword": "민주당, 14일 한준호 보고서 채택 예정",
+    "hitKeyword": "미국 민주당 하원 장악",
+    "hitAt": "2026-12-14T06:00:00+09:00",
+    "leadMin": 2396
+   },
+   {
+    "keyword": "미국 중간선거 하원 의석 확정",
+    "hitKeyword": "미국 민주당 하원 장악",
+    "hitAt": "2026-12-14T06:00:00+09:00",
+    "leadMin": 715
+   },
+   {
+    "keyword": "직장동료 차도로 밀어 숨지게 한 50대",
+    "hitKeyword": "퇴직 동료 차도로 밀어 살해",
+    "hitAt": "2026-12-14T06:00:00+09:00",
+    "leadMin": 474
+   },
    {
     "keyword": "서승재·김원호 왕중왕전 2연패",
     "hitKeyword": "서승재 김원호 왕중왕전 2연패",
@@ -110,36 +172,6 @@
     "hitKeyword": "미우새 김장훈 소개팅",
     "hitAt": "2026-12-13T23:30:00+09:00",
     "leadMin": 84
-   },
-   {
-    "keyword": "윤문식",
-    "hitKeyword": "윤문식 자녀 재산 증여",
-    "hitAt": "2026-12-13T23:00:00+09:00",
-    "leadMin": 1352
-   },
-   {
-    "keyword": "윤문식 동치미 집 증여",
-    "hitKeyword": "윤문식 자녀 재산 증여",
-    "hitAt": "2026-12-13T23:00:00+09:00",
-    "leadMin": 949
-   },
-   {
-    "keyword": "류화영 남편 요식업 공개",
-    "hitKeyword": "류화영 신혼 공개",
-    "hitAt": "2026-12-13T23:00:00+09:00",
-    "leadMin": 154
-   },
-   {
-    "keyword": "류화영 남편 직업 공개",
-    "hitKeyword": "류화영 신혼 공개",
-    "hitAt": "2026-12-13T23:00:00+09:00",
-    "leadMin": 144
-   },
-   {
-    "keyword": "데이브레이크 이원석 이혼",
-    "hitKeyword": "이원석 이혼 고백",
-    "hitAt": "2026-12-13T23:00:00+09:00",
-    "leadMin": 14
    }
   ]
  }
