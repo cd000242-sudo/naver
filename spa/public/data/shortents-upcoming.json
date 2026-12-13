@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T05:03:14.043Z",
+ "builtAt": "2026-12-13T05:13:17.568Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "대법원장 탄핵 규탄",
    "sources": [
     "nate"
    ],
-   "articles90": 45,
-   "recent20": 7,
-   "press": 31,
-   "firstArticleAt": "2026-12-13T03:38:00.000Z",
+   "articles90": 49,
+   "recent20": 12,
+   "press": 33,
+   "firstArticleAt": "2026-12-13T03:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오세훈, 광화문서 1인 시위…\"조희대 탄핵 찬성 169명, 내란 부역 책임 ...",
-     "press": "weekly.hankooki.com",
-     "publishedAt": "2026-12-13T05:00:00.000Z",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198614"
-    },
-    {
-     "title": "대법원장 탄핵 규탄 시국선언에 반대하는 대자보",
+     "title": "대법원장 탄핵 규탄 대자보",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T04:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016496124?sid=102"
+     "publishedAt": "2026-12-13T05:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016496146?sid=102"
     },
     {
-     "title": "\"사실상의 내란\"...오세훈, 대법원장 탄핵 소추 작심 비판",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-13T04:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446093?sid=102"
+     "title": "조희대 탄핵 ‘대학 시국선언' 실시간 지도 등장...\"절제 잃은 견제\"",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-13T05:10:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328116/?sc=Naver"
+    },
+    {
+     "title": "'曺 탄핵' 후폭풍에 여론전 당력 쏟는 與…\"헌법적 책무 다하는 일\"",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-13T05:10:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261213010005054"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 14,
+   "articles90": 15,
    "recent20": 2,
-   "press": 14,
+   "press": 15,
    "firstArticleAt": "2026-12-13T03:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 “서울 주요지역 내년 종부세 줄어들 것…내후년은 더”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-13T05:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572099?sid=100"
+    },
     {
      "title": "李 “서울 주요지역 내년 종부세 줄어들 것…내후년 더 줄어”",
      "press": "kukinews.com",
@@ -65,44 +71,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-13T04:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000935803?sid=100"
-    },
-    {
-     "title": "李대통령 \"무슨 힘 써서라도 투기 집값 정상화\"…종부세·분당집 논란 정...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-13T04:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855610?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "ai 데이터센터",
-   "sources": [
-    "google"
-   ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-13T03:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "반도체·데이터센터·냉각설비 잇는다…호남 AI 산업 기반 확충",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-13T05:00:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124059"
-    },
-    {
-     "title": "[주간 증시 전망] AI 투자 불안에 흔들린 증시…마이크론·오라클 실적 ...",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-13T05:00:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906455"
-    },
-    {
-     "title": "전남광주, 반도체·데이터센터·냉각설비 집적… ‘AI 풀 패키지’ 핵심...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-13T04:48:00.000Z",
-     "link": "http://www.breaknews.com/1259435"
     }
    ]
   },
@@ -145,10 +113,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T03:36:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T03:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -173,12 +141,76 @@
    ]
   },
   {
+   "keyword": "대성, 허영지와 열애설",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T04:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "빅뱅 대성·카라 허영지, 강지영 뒤에서 두 손 맞잡아…열애설 부인 후...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-13T05:04:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851585"
+    },
+    {
+     "title": "강지영 이용 당했다..'열애설 부인' 대성·허영지, 몰래 잡은 손 '연예계...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-13T04:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005652874"
+    },
+    {
+     "title": "대성·허영지, 열애설 부인 후에도 장난스러운 스킨십에… “그만해라”...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-13T04:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546600"
+    }
+   ]
+  },
+  {
+   "keyword": "국민의힘 경기도당 결의문 발표",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T03:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국민의힘 경기도당, 사법파괴 저지 전당원행동 결의문 발표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T04:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342110?sid=100"
+    },
+    {
+     "title": "사법파괴 저지 전당원행동 결의문 낭독하는 김은혜 국민의힘 경기도당...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T04:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342108?sid=100"
+    },
+    {
+     "title": "사법파괴 저지 전당원행동 결의문 밝히는 국민의힘 경기도당",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-13T04:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342109?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "경찰 마약 특별단속",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-13T03:52:00.000Z",
    "exclusive": false,
@@ -203,75 +235,11 @@
      "link": "https://n.news.naver.com/mnews/article/055/0001410142?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "국민의힘 경기도당 결의문 발표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T03:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "사법파괴 저지 전당원행동 결의문 낭독하는 김은혜 국민의힘 경기도당...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342108?sid=100"
-    },
-    {
-     "title": "사법파괴 저지 전당원행동 결의문 밝히는 국민의힘 경기도당",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342109?sid=100"
-    },
-    {
-     "title": "국민의힘 경기도당, 사법파괴 저지 전당원행동 결의문 발표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342110?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "UFC",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 10,
-   "recent20": 4,
-   "press": 2,
-   "firstArticleAt": "2026-12-13T03:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[UFC 335] 그래플링하는 킹 그린",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-13T05:02:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780474"
-    },
-    {
-     "title": "[UFC 335] 왼손 펀치 날리는 재러드 고든",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-13T04:54:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780472"
-    },
-    {
-     "title": "UFC 335",
-     "press": null,
-     "publishedAt": "2026-12-13T04:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/077/0007266911?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1333,
+  "flagged": 1334,
   "matched": 572,
   "avgLeadMin": 573,
   "recent": [
