@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T03:22:29.666Z",
+ "builtAt": "2026-12-13T03:32:33.731Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,123 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "g20",
+   "keyword": "오세훈 대법원장 탄핵 비판",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 64,
-   "recent20": 9,
-   "press": 39,
-   "firstArticleAt": "2026-12-13T02:00:00.000Z",
+   "articles90": 37,
+   "recent20": 2,
+   "press": 32,
+   "firstArticleAt": "2026-12-13T02:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "오세훈 \"사법부 수장 탄핵 소추는 헌법 정신 유린…역사 앞에 책임져야...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-13T03:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144250?sid=100"
+    },
+    {
+     "title": "오세훈, 조희대 탄핵 규탄 1인 시위…\"판결 불만에 법관 겁박은 독재\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-13T03:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005855595?sid=100"
+    },
+    {
+     "title": "오세훈, 광화문광장서 탄핵 반대 1인 시위…헌재에 기각 촉구",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-13T03:08:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780403"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 책임 묻겠다",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 29,
+   "recent20": 4,
+   "press": 27,
+   "firstArticleAt": "2026-12-13T02:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李 \"허위 선동 엄벌\"·한준호 \"책임 묻겠다\"…野 \"코미디하냐\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-13T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005365054?sid=100"
+    },
+    {
+     "title": "기어이 임명 밀어붙이나...이재명·한준호, 동시에 '허위사실' 유포 경고",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-13T03:24:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134234"
+    },
+    {
+     "title": "李 \"허위사실 엄벌\" 26분 뒤 한준호 \"책임 묻겠다\"…임명 강행하나",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-13T03:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063824?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 허위사실 선동",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 24,
+   "recent20": 5,
+   "press": 24,
+   "firstArticleAt": "2026-12-13T02:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李 \"허위 선동 엄벌\"·한준호 \"책임 묻겠다\"…野 \"코미디하냐\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-13T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005365054?sid=100"
+    },
+    {
+     "title": "기어이 임명 밀어붙이나...이재명·한준호, 동시에 '허위사실' 유포 경고",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-13T03:24:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134234"
+    },
+    {
+     "title": "李 \"허위사실 엄벌\" 26분 뒤 한준호 \"책임 묻겠다\"…임명 강행하나",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-13T03:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063824?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 푸틴 G20 화상 참석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 29,
+   "recent20": 2,
+   "press": 24,
+   "firstArticleAt": "2026-12-13T02:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 트럼프 \"푸틴, G20 정상회의 화상으로 참여\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-13T03:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561140?sid=104"
+    },
     {
      "title": "이재명 대통령 G20 순방, 13일 시작…마이애미 거쳐 17일 페루 정상회담",
      "press": "jemin.com",
@@ -29,156 +132,23 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=851568"
     },
     {
-     "title": "시진핑, G20 정상회의 참석차 미국행…트럼프와 올해 4번째 회동",
+     "title": "트럼프-시진핑, G20서 만찬…“푸틴, 화상 참여”",
      "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-13T03:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312212?sid=104"
-    },
-    {
-     "title": "시진핑, G20 참석차 미국행‥트럼프와 올해 네 번째 회동",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-13T03:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541787?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 허위사실 책임",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 40,
-   "recent20": 4,
-   "press": 33,
-   "firstArticleAt": "2026-12-13T01:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李 \"허위사실 엄벌\" 26분 뒤 한준호 \"책임 묻겠다\"…임명 강행하나",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-13T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063824?sid=100"
-    },
-    {
-     "title": "국힘, 한준호 임명 추진에 \"국민은 낙제 매겼는데, 권력만 합격 외쳐\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-13T03:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014380158?sid=100"
-    },
-    {
-     "title": "與, 내일 한준호 청문보고서 채택 추진…한준호 '허위사실' 경고",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-13T03:16:00.000Z",
-     "link": "https://www.ajunews.com/view/20261213115551143"
-    }
-   ]
-  },
-  {
-   "keyword": "자율주행택시 운행",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 29,
-   "recent20": 5,
-   "press": 26,
-   "firstArticleAt": "2026-12-13T02:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "현대차·기아 ‘셔클’, 상암 무인 자율주행 택시 운영 맡는다",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-13T03:20:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1323945&inflow=N"
-    },
-    {
-     "title": "국내 최초 무인 자율주행택시 운행, 15일부터 서울 상암서 무료 이용",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-13T03:10:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96875"
-    },
-    {
-     "title": "현대차·기아 '셔클', 레벨4 자율주행 택시 호출·배차 맡는다",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-13T03:10:00.000Z",
-     "link": "https://www.ajunews.com/view/20261213115942146"
-    }
-   ]
-  },
-  {
-   "keyword": "오세훈, 대법원장 탄핵 규탄 시위",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 51,
-   "recent20": 12,
-   "press": 22,
-   "firstArticleAt": "2026-12-13T02:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "시민과 악수하는 오세훈 서울시장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-13T03:19:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261213000040"
-    },
-    {
-     "title": "오세훈 시장 1인 시위 바라보는 시민들",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-13T03:19:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261213000039"
-    },
-    {
-     "title": "독재 타도 피켓 들어보이는 오세훈 서울시장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-13T03:18:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261213000034"
-    }
-   ]
-  },
-  {
-   "keyword": "지예은",
-   "sources": [
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-13T01:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"유쾌한 지예은 어디 가고…\" 결혼식 입장부터 '펑펑' 오열한 사연 [MD이...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-13T03:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004132881"
-    },
-    {
-     "title": "변우석 축의금 봉투 포착…지예은·바타 결혼식 하객 인증 [종합]",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-13T02:40:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110346882126"
-    },
-    {
-     "title": "조혜련, 지예은♥바타 결혼식 '아나까나' 축가 인증 \"신랑과 댄스 배틀...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-13T02:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495038"
+     "publishedAt": "2026-12-13T03:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312208?sid=104"
     }
    ]
   },
   {
    "keyword": "이상호 9개월 월드컵",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-13T01:55:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-13T02:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -203,12 +173,44 @@
    ]
   },
   {
+   "keyword": "풀무원 57만명 유출",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T02:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "풀무원, 고객 57만명 개인정보 유출…공동현관 비밀번호까지",
+     "press": "newsinside.kr",
+     "publishedAt": "2026-12-13T03:26:00.000Z",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5070440"
+    },
+    {
+     "title": "풀무원, 고객 57만명 개인정보 유출…공동 현관 비밀번호도 포함",
+     "press": "delighti.co.kr",
+     "publishedAt": "2026-12-13T02:58:00.000Z",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126695"
+    },
+    {
+     "title": "풀무원 고객 57만명 개인정보 유출…공동현관 비밀번호 포함",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-13T02:38:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094401"
+    }
+   ]
+  },
+  {
    "keyword": "대성·허영지, 손잡았다",
    "sources": [
     "nate"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-13T02:34:00.000Z",
    "exclusive": false,
@@ -233,45 +235,13 @@
      "link": "https://m.entertain.naver.com/article/312/0000788720"
     }
    ]
-  },
-  {
-   "keyword": "여군",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T02:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"유격의 묘미\" 여군 상관 신체 품평한 20대, 항소심서 유죄",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-13T02:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971066?sid=102"
-    },
-    {
-     "title": "'여군 성희롱' 공군 준위…대법 \"원사로 강등 못해\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-13T02:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657064?sid=102"
-    },
-    {
-     "title": "여군 성희롱한 공군 준위…대법 \"강등 징계는 못 해\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-13T02:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561121?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1319,
-  "matched": 564,
-  "avgLeadMin": 544,
+  "flagged": 1318,
+  "matched": 562,
+  "avgLeadMin": 543,
   "recent": [
    {
     "keyword": "지예은♥바타 결혼 유재석 사회, 김종국 축가",
