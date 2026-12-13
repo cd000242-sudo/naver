@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T19:28:32.719Z",
+ "builtAt": "2026-12-13T19:38:35.841Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,8 +8,41 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
- "candidates": [],
+ "measured": 27,
+ "candidates": [
+  {
+   "keyword": "이재명 G20 출국",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 2,
+   "firstArticleAt": "2026-12-13T19:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“세계주의 시대 끝났다” 다자협력 G20 흔드는 美",
+     "press": "donga.com",
+     "publishedAt": "2026-12-13T19:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769496?sid=104"
+    },
+    {
+     "title": "李, 이틀간 G20 회의 참석… 트럼프와 정상회담 여부 주목",
+     "press": "donga.com",
+     "publishedAt": "2026-12-13T19:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769499?sid=100"
+    },
+    {
+     "title": "G20 순방길 오른 李… 트럼프와 정상회담 성사되나",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-13T19:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454669?sid=100"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
   "flagged": 1400,
