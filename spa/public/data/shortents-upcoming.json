@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T13:26:23.002Z",
+ "builtAt": "2026-12-13T13:36:26.426Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,21 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "공유",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 11,
+   "articles90": 12,
    "recent20": 1,
-   "press": 8,
+   "press": 9,
    "firstArticleAt": "2026-12-13T12:24:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "공유가 찍어줬나?.. 송혜교, 잠든 모습도 굴욕無 “고마워 예쁘게 찍어...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-13T13:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005653140"
+    },
     {
      "title": "밴스 \"세계화 시대 끝났다\"…기업에 이익 공유 촉구",
      "press": "news.sbs.co.kr",
@@ -34,12 +39,6 @@
      "press": "sportsseoul.com",
      "publishedAt": "2026-12-13T13:02:00.000Z",
      "link": "https://m.entertain.naver.com/article/468/0001287415"
-    },
-    {
-     "title": "공유, 송혜교 대기실 모습 남몰래 찍었나? 꾸벅꾸벅 조는 모습도 예뻐",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-13T12:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000643729"
     }
    ]
   },
@@ -49,7 +48,7 @@
     "daum"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-13T12:08:00.000Z",
    "exclusive": false,
@@ -76,76 +75,12 @@
    ]
   },
   {
-   "keyword": "축제",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T12:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "논산 양촌곶감축제 사흘간 13만 5,000여 명…33개 농가 판매액 5억 1,000만...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-13T13:08:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851712"
-    },
-    {
-     "title": "‘2026 함평 겨울빛축제’ 18일 개막..오는 31일까지 계속",
-     "press": "mpmbc.co.kr",
-     "publishedAt": "2026-12-13T12:52:00.000Z",
-     "link": "https://mpmbc.co.kr/NewsArticle/1549988"
-    },
-    {
-     "title": "시드니 음악 축제서 2명 사망·3명 중태...마약 과다복용 가능성",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-13T12:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454642?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "푸틴 사르마트 실전배치",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T11:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "푸틴 \"신형 ICBM 사르마트 실전 배치\" 공개",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-13T13:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410223?sid=104"
-    },
-    {
-     "title": "푸틴 “신형 ICBM 사르마트 실전 배치 완료”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-13T12:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211335?sid=104"
-    },
-    {
-     "title": "사탄이라 불리는 미사일…푸틴 \"신형 ICBM ‘사르마트’ 실전 배치\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-13T12:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424633?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "서승재·김원호 왕중왕전 2연패",
    "sources": [
     "nate"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-13T12:25:00.000Z",
    "exclusive": false,
@@ -158,91 +93,91 @@
      "link": "https://www.mediapen.com/news/view/1144453"
     },
     {
-     "title": "서승재·김원호, 배드민턴 왕중왕전 2연패…세계 최강 위용 되찾았다",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-13T12:40:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96880"
-    },
-    {
      "title": "'타이틀 방어 성공' 배드민턴 서승재-김원호, 왕중왕전 2연패",
      "press": "maniareport.com",
      "publishedAt": "2026-12-13T12:40:00.000Z",
      "link": "https://m.sports.naver.com/general/article/425/0000216087"
+    },
+    {
+     "title": "서승재·김원호, 배드민턴 왕중왕전 2연패…세계 최강 위용 되찾았다",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-13T12:40:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96880"
     }
    ]
   },
   {
-   "keyword": "삼성전자",
+   "keyword": "기프트",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 4,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T12:18:00.000Z",
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T13:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성전자, CES 2027서 702L '비스포크 AI 키친핏 냉장고' 공개",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-13T13:24:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513612"
+     "title": "홈런 타자도, 홈런 맞은 투수도 활짝 웃는 김우빈표 낭만 야구 ('기프트...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-13T13:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498134"
     },
     {
-     "title": "삼성전자, SK하이닉스와 HBM 점유율 격차 1년새 33→9%p",
-     "press": "viewsnnews.com",
+     "title": "'C급 투수' 차빈, 홈런 한방에 역전…타자는 'A급'('기프트')[셀럽캡처]",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-13T13:20:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797167860532539006"
+    },
+    {
+     "title": "'기프트' 김우빈, C등급 차빈의 숨은 재능 발견…타자로 장외 홈런",
+     "press": "slist.kr",
      "publishedAt": "2026-12-13T13:18:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240342"
-    },
-    {
-     "title": "삼성전자·SK하이닉스, D램과 HBM 1·2위 엇갈려…3분기 격차는 각각 9%p",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-13T13:04:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=851710"
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789469"
     }
    ]
   },
   {
-   "keyword": "미국 멕시코 301조 관세",
+   "keyword": "푸틴 사르마트 실전배치",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T12:13:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-13T12:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미국, G20 앞두고 멕시코에 301조 카드…\"구조적 과잉생산\"",
+     "title": "푸틴 “신형 ICBM 사르마트 실전 배치…유럽과 전쟁시 격퇴 준비 돼 있다...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-13T13:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488765?sid=104"
+    },
+    {
+     "title": "푸틴 \"신형 ICBM 사르마트 실전 배치\" 공개",
      "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-13T13:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410224?sid=104"
+     "publishedAt": "2026-12-13T13:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410223?sid=104"
     },
     {
-     "title": "美, G20 앞두고 멕시코에 ’301조' 압박… 추가 관세 가능성",
+     "title": "푸틴 “신형 ICBM 사르마트 실전 배치 완료”",
      "press": "biz.chosun.com",
-     "publishedAt": "2026-12-13T12:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211334?sid=104"
-    },
-    {
-     "title": "G20 앞두고 미국 '301조' 카드...멕시코 \"동의 않는다\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-13T12:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446183?sid=104"
+     "publishedAt": "2026-12-13T12:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211335?sid=104"
     }
    ]
   },
   {
    "keyword": "靑 한준호 문자 상대, 청와대 관계자 아냐",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-13T12:18:00.000Z",
    "exclusive": false,
@@ -267,14 +202,58 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009342479?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "미국 멕시코 301조 관세",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T12:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미국, G20 앞두고 멕시코에 301조 카드…\"구조적 과잉생산\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-13T13:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410224?sid=104"
+    },
+    {
+     "title": "美, G20 앞두고 멕시코에 ’301조' 압박… 추가 관세 가능성",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-13T12:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211334?sid=104"
+    },
+    {
+     "title": "G20 앞두고 미국 '301조' 카드...멕시코 \"동의 않는다\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-13T12:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446183?sid=104"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1398,
-  "matched": 607,
-  "avgLeadMin": 541,
+  "flagged": 1399,
+  "matched": 609,
+  "avgLeadMin": 547,
   "recent": [
+   {
+    "keyword": "박진영 배우",
+    "hitKeyword": "최유리 콘서트 박진영 등장",
+    "hitAt": "2026-12-13T22:30:00+09:00",
+    "leadMin": 4479
+   },
+   {
+    "keyword": "삼성전자",
+    "hitKeyword": "삼성전자 리벨리온 투자 검토",
+    "hitAt": "2026-12-13T22:30:00+09:00",
+    "leadMin": 24
+   },
    {
     "keyword": "트럼프 소년범 처벌 강화",
     "hitKeyword": "트럼프 처벌 강화 촉구",
@@ -322,18 +301,6 @@
     "hitKeyword": "삼성전자 리벨리온 투자 검토",
     "hitAt": "2026-12-13T21:30:00+09:00",
     "leadMin": 4
-   },
-   {
-    "keyword": "SK KCC 제압",
-    "hitKeyword": "가스공사 KCC 격파",
-    "hitAt": "2026-12-13T21:00:00+09:00",
-    "leadMin": 2842
-   },
-   {
-    "keyword": "SK KCC 단독 3위",
-    "hitKeyword": "가스공사 KCC 격파",
-    "hitAt": "2026-12-13T21:00:00+09:00",
-    "leadMin": 2832
    }
   ]
  }
