@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T22:39:22.189Z",
+ "builtAt": "2026-12-14T22:49:25.661Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,98 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "G20 AI 규제 논의",
+   "keyword": "뉴욕증시 하락",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 20,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-14T21:12:00.000Z",
+   "articles90": 59,
+   "recent20": 13,
+   "press": 48,
+   "firstArticleAt": "2026-12-14T21:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[마이애미 G20]트럼프 \"中과 정유 협력 기대…이란·우크라戰 끝나야\"(종...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T22:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014383124?sid=104"
+     "title": "AI 투자·고금리 우려에 뉴욕증시 일제히 하락...엔비디아 시총 3조달러...",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-14T22:48:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74404"
     },
     {
-     "title": "\"재앙을 초래하는 길\"...G20서 'AI 안전' 문제 부상",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-14T22:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001083948?sid=104"
+     "title": "AI 투자 불안에 고금리까지···뉴욕증시 3대 지수 일제히 1%대 하락",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-14T22:48:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162451"
     },
     {
-     "title": "李대통령 \"G20을 다시 위대하게\"…트럼프 \"베리 나이스\" 화답 (종합)",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-14T22:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005856265?sid=100"
+     "title": "[글로벌 마켓시황] 3대 지수 일제히 하락…AI 반도체 수요 둔화 우려 지...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-14T22:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410570?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "ai 에이전트",
+   "sources": [
+    "google"
+   ],
+   "articles90": 39,
+   "recent20": 12,
+   "press": 33,
+   "firstArticleAt": "2026-12-14T21:22:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "하나증권 \"삼성SDS, AI발 보안 우려 수혜…목표가↑\"",
+     "press": "popcornnews.net",
+     "publishedAt": "2026-12-14T22:46:00.000Z",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=144096"
+    },
+    {
+     "title": "안방까지 들어온 글로벌 AI 비서..구글, 국내서 ‘제미나이 에이전트’...",
+     "press": "kpenews.com",
+     "publishedAt": "2026-12-14T22:46:00.000Z",
+     "link": "https://kpenews.com/View.aspx?No=4358366"
+    },
+    {
+     "title": "G20 정상들, AI 통제 필요성 한목소리…영국 \"내년 국제협약 추진\"",
+     "press": "delighti.co.kr",
+     "publishedAt": "2026-12-14T22:46:00.000Z",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126770"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 G20 정상회의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 33,
+   "recent20": 7,
+   "press": 27,
+   "firstArticleAt": "2026-12-14T21:23:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "12월 15일 오늘의뉴스 아침 브리핑 - G20 관세 충돌에서 기업 자금난까지",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-14T22:48:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300996"
+    },
+    {
+     "title": "G20 정상들, AI 통제 필요성 한목소리…영국 \"내년 국제협약 추진\"",
+     "press": "delighti.co.kr",
+     "publishedAt": "2026-12-14T22:46:00.000Z",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126770"
+    },
+    {
+     "title": "G20 정상들, AI 위험성 경고...미·중은 보호무역 놓고 신경전",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-14T22:44:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74403"
     }
    ]
   },
@@ -47,30 +111,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 17,
+   "articles90": 19,
    "recent20": 7,
-   "press": 13,
+   "press": 15,
    "firstArticleAt": "2026-12-14T21:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "법원 판사·법학 교수들, 조희대 탄핵에 우려·반대…사법 독립 강조",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-14T22:48:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3782035"
+    },
+    {
+     "title": "김민석, 대학생 시국선언에 \"조희대 위법 명료히 알려야\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T22:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009344886?sid=100"
+    },
+    {
      "title": "조희대 탄핵심판 주심에 정계선…'주심재판관'과 '수명재판관' 차이는?",
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-14T22:36:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1183254"
-    },
-    {
-     "title": "민주, 오늘 의총서 정국 현안 논의…조희대 탄핵 여론전 강화",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-14T22:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005856266?sid=100"
-    },
-    {
-     "title": "정계선 헌법재판관 누구? 조희대 탄핵 주심…한덕수 탄핵 홀로 인용 의...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T22:34:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300985"
     }
    ]
   },
@@ -79,15 +143,15 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
+   "articles90": 12,
+   "recent20": 0,
+   "press": 12,
    "firstArticleAt": "2026-12-14T21:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 北, 한미 NCG 반발하며 \"핵 강화 추가 조치\" 예고",
+     "title": "[속보] 北, \"핵 강화 추가 조치\" 예고… 한미 핵협의그룹 회의에 반발",
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-14T22:26:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000971433?sid=100"
@@ -112,62 +176,95 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 12,
    "recent20": 4,
    "press": 10,
-   "firstArticleAt": "2026-12-14T21:15:00.000Z",
+   "firstArticleAt": "2026-12-14T21:41:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "순방 중 한준호 임명... 이 대통령 외교 성과, 또 덮일라",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-14T22:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002539522?sid=100"
+     "title": "'민심 언제나 옳다'던 이재명 대통령, 찬성 17% 한준호 임명 밀어붙인 속...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-14T22:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005619171?sid=100"
+    },
+    {
+     "title": "한준호 장관 오늘 공식 업무 돌입...첫 메시지 주목",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-14T22:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446811?sid=100"
     },
     {
      "title": "이 대통령, 순방 중 한준호 임명…오늘 공식 업무 시작",
      "press": "mbn.co.kr",
      "publishedAt": "2026-12-14T22:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001982683?sid=100"
-    },
-    {
-     "title": "한준호 임명에 조선 \"거짓 인생 살아도 장관\" 경향 \"대통령 '오기' 국정...",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-14T22:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139280?sid=102"
     }
    ]
   },
   {
-   "keyword": "이상민 징역 9년 확정",
+   "keyword": "김혜경·멜라니아 재회",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T21:12:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-14T22:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'단전·단수' 이상민 징역 9년 확정…내란 혐의 첫 확정 판결",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-14T22:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982684?sid=102"
+     "title": "멜라니아 주최 오찬 참석한 김혜경 여사 \"미래세대 위해 힘 모으자\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-14T22:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005856267?sid=100"
     },
     {
-     "title": "서정욱 \"이상민 내란혐의 유죄 확정?…尹 재판 보이콧 논의 중\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T22:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344867?sid=100"
+     "title": "김혜경 여사, 영부인 외교 열중…멜라니아 여사와 미래세대 교육에 '한...",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-14T22:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005455309?sid=100"
     },
     {
-     "title": "대법, '단전·단수 지시' 이상민 징역 9년 확정…내란 혐의 첫 확정판결",
-     "press": "rightknow.co.kr",
-     "publishedAt": "2026-12-14T21:46:00.000Z",
-     "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35580"
+     "title": "멜라니아 재회한 김혜경 여사…“미래세대를 위해 함께 힘을 모아야”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-14T22:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708948?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "신민아",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T21:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박진영 1위·신민아 2위·김현주 3위…배우 브랜드평판",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-14T22:44:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612150027"
+    },
+    {
+     "title": "박진영, 12월 드라마 배우 브랜드평판 1위…신민아·김현주 뒤이어",
+     "press": "gpkorea.com",
+     "publishedAt": "2026-12-14T22:30:00.000Z",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149628"
+    },
+    {
+     "title": "박진영, 신민아·김현주 제치고 드라마 배우 브랜드평판 1위",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-14T22:06:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789763"
     }
    ]
   },
@@ -204,35 +301,34 @@
    ]
   },
   {
-   "keyword": "신민아",
+   "keyword": "이상민 징역 9년 확정",
    "sources": [
-    "signal.bz",
-    "google"
+    "daum"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T21:48:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-14T21:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "박진영, 12월 드라마 배우 브랜드평판 1위…신민아·김현주 뒤이어",
-     "press": "gpkorea.com",
-     "publishedAt": "2026-12-14T22:30:00.000Z",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149628"
+     "title": "'단전·단수' 이상민 징역 9년 확정…내란 혐의 첫 확정 판결",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-14T22:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982684?sid=102"
     },
     {
-     "title": "박진영, 신민아·김현주 제치고 드라마 배우 브랜드평판 1위",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-14T22:06:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789763"
+     "title": "서정욱 \"이상민 내란혐의 유죄 확정?…尹 재판 보이콧 논의 중\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T22:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009344867?sid=100"
     },
     {
-     "title": "박진영, 12월 드라마 배우 브랜드평판 1위…신민아·김현주 제쳤다",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-14T21:48:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514072"
+     "title": "대법, '단전·단수 지시' 이상민 징역 9년 확정…내란 혐의 첫 확정판결",
+     "press": "rightknow.co.kr",
+     "publishedAt": "2026-12-14T21:46:00.000Z",
+     "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35580"
     }
    ]
   },
@@ -272,9 +368,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1623,
-  "matched": 720,
-  "avgLeadMin": 658,
+  "flagged": 1624,
+  "matched": 719,
+  "avgLeadMin": 659,
   "recent": [
    {
     "keyword": "SK하이닉스 2년 연속 수상",
