@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T16:37:03.279Z",
+ "builtAt": "2026-12-14T16:47:06.680Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 48,
-   "recent20": 17,
-   "press": 14,
-   "firstArticleAt": "2026-12-14T15:12:00.000Z",
+   "articles90": 51,
+   "recent20": 23,
+   "press": 16,
+   "firstArticleAt": "2026-12-14T15:18:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "마이애미 G20 정상 기념 촬영",
+     "title": "G20 기념사진도 회의장도 트럼프 오른쪽은 늘 시진핑",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-14T16:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015384?sid=104"
+    },
+    {
+     "title": "G20 정상회의",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-14T16:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016498801?sid=100"
+     "publishedAt": "2026-12-14T16:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016498808?sid=100"
     },
     {
-     "title": "이 대통령, G20 정상회의장 도착 시진핑과 악수…성장·규제완화 주제 ...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T16:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012313158?sid=100"
-    },
-    {
-     "title": "이재명 대통령, G20 정상회의 제1세션 참석",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T16:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382933?sid=100"
+     "title": "G20 정상회의 트럼프 미국 대통령 발언",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-14T16:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016498804?sid=100"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 14,
+   "articles90": 13,
    "recent20": 0,
    "press": 11,
-   "firstArticleAt": "2026-12-14T15:12:00.000Z",
+   "firstArticleAt": "2026-12-14T15:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,14 +75,78 @@
    ]
   },
   {
-   "keyword": "이상민 전 장관 징역 9년",
+   "keyword": "조희대 탄핵 사건",
    "sources": [
-    "daum"
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T15:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "탄핵심판 본격 시동‥오는 29일 첫 준비기일",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-14T16:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542101?sid=102"
+    },
+    {
+     "title": "첫 준비기일 29일…조희대 대리인에 전 헌재소장",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-14T16:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410512?sid=102"
+    },
+    {
+     "title": "헌재, 29일 첫 변론준비기일 지정… 曺 탄핵심판 尹 때보다 6일 늦어",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-14T15:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015381?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 임명 강행",
+   "sources": [
+    "nate"
    ],
    "articles90": 5,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-14T15:10:00.000Z",
+   "firstArticleAt": "2026-12-14T15:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사설] 한준호 임명 강행… 후폭풍 우려된다",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-14T16:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001891254?sid=110"
+    },
+    {
+     "title": "“李대통령 한준호 임명 재가는 국민 선전포고” 국힘 반발",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-14T16:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002840000?sid=100"
+    },
+    {
+     "title": "청문보고서 채택 4시간만에 임명… “더 밀리면 레임덕” 판단한 듯",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-14T15:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015376?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이상민 전 장관 징역 9년",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T15:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -105,78 +169,13 @@
      "link": "https://n.news.naver.com/mnews/article/023/0004015365?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "뉴스",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T15:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[뉴스이슈&비즈] 화장품 입점 막았나…무신사·올리브영, 뷰티 판로 놓고...",
-     "press": "issuenbiz.com",
-     "publishedAt": "2026-12-14T16:30:00.000Z",
-     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82626"
-    },
-    {
-     "title": "[포토] 이뉴스투데이 신지원 기자, '소상공인연합회 보도대상' 수상",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-14T15:14:00.000Z",
-     "link": "https://www.ajunews.com/view/20261215000953431"
-    },
-    {
-     "title": "[포토뉴스]홍천군 여성친화도시 지정 현판식",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-14T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001237918?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "12·3 내란",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T15:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'12·3 내란' 첫 확정…'단전·단수' 이상민 징역 9년",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-14T16:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410514?sid=102"
-    },
-    {
-     "title": "‘언론사 단전·단수’ 이상민 징역 9년…내란 첫 유죄 확정",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T15:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572490?sid=102"
-    },
-    {
-     "title": "[사설] 언론 ‘입틀막’ 시도 전 행안장관 첫 12·3 내란 단죄",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-14T15:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971402?sid=110"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1623,
-  "matched": 705,
-  "avgLeadMin": 602,
+  "flagged": 1622,
+  "matched": 702,
+  "avgLeadMin": 604,
   "recent": [
    {
     "keyword": "간쑤성 지진",
