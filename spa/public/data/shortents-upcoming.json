@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T13:15:48.149Z",
+ "builtAt": "2026-12-14T13:25:51.429Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "배성재 김다영 득남 산모 건강",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 25,
+   "articles90": 24,
    "recent20": 4,
-   "press": 24,
-   "firstArticleAt": "2026-12-14T11:48:00.000Z",
+   "press": 23,
+   "firstArticleAt": "2026-12-14T12:14:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "\"육아휴직은 없다\"…배성재, 생방송 중 깜짝 소식",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-14T13:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005365665?sid=102"
+    },
+    {
+     "title": "아빠 된 배성재…\"육아휴직은 없다, 더 열심히 일해야\"",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-14T13:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276193?sid=103"
+    },
     {
      "title": "'득남' 배성재, 기저귀값 열심히 번다 \"육아휴직 NO\" 열일 예고 [Oh!쎈 이...",
      "press": "osen.co.kr",
      "publishedAt": "2026-12-14T13:06:00.000Z",
      "link": "https://m.entertain.naver.com/article/109/0005653493"
-    },
-    {
-     "title": "배성재♥김다영, 12일 득남 \"산모와 아이 모두 건강\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-14T13:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331189"
-    },
-    {
-     "title": "'♥김다영 득남' 배성재, 아빠 된 소감 \"육아휴직 없어..더 열심히 일할...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-14T12:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004475147"
     }
    ]
   },
   {
-   "keyword": "조희대 탄핵심판 29일 준비기일",
+   "keyword": "헌재 조희대 탄핵심판 준비기일",
    "sources": [
     "nate"
    ],
-   "articles90": 15,
+   "articles90": 17,
    "recent20": 0,
-   "press": 13,
+   "press": 15,
    "firstArticleAt": "2026-12-14T11:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[김종석의 리포트]‘탄핵 방패’ 직접 나선 前 헌재소장",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-14T13:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370741?sid=102"
+    },
     {
      "title": "[아주경제 오늘의 뉴스 종합] 헌재 '조희대 탄핵' 29일 첫 변준기일...정...",
      "press": "ajunews.com",
@@ -61,49 +67,106 @@
      "link": "https://www.ajunews.com/view/20261214213014281"
     },
     {
-     "title": "'조희대 탄핵' 주심에 정계선...29일 첫 변론준비기일",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-14T12:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446721?sid=102"
-    },
-    {
-     "title": "[뉴스하이킥] 김기표 \"조희대 탄핵 소추로 지지율 하락? 탄핵 심판 과정...",
-     "press": null,
-     "publishedAt": "2026-12-14T12:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542092?sid=100"
+     "title": "헌재, 曺탄핵 신속심리 위해 매주 평의, 필요땐 수시로 재판관 소집한다",
+     "press": "donga.com",
+     "publishedAt": "2026-12-14T12:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769695?sid=102"
     }
    ]
   },
   {
-   "keyword": "도심",
+   "keyword": "마레이 3연승 질주",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 4,
+   "articles90": 8,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T11:48:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-14T12:01:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "마레이 더블더블+양홍석 19점 폭발…LG 삼성 꺾고 3연승→단독 5위 [SD 창...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-14T12:50:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/382/0001310357"
+    },
+    {
+     "title": "[승리뷰] ‘3연승’ LG 조상현 감독의 고민 “마레이가 쉴 때 템포 푸시...",
+     "press": "basketkorea.com",
+     "publishedAt": "2026-12-14T12:47:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/351/0000090004"
+    },
+    {
+     "title": "마레이 26점…창원 LG, 서울 삼성 83-69 제압하며 단독 5위 도약",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-14T12:28:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300871"
+    }
+   ]
+  },
+  {
+   "keyword": "이상민 징역 9년 확정",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-14T11:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대구평화공원 15일 시민 품으로… 미군 반환 부지 도심 휴식처 개방",
-     "press": "ksmnews.co.kr",
-     "publishedAt": "2026-12-14T12:46:00.000Z",
-     "link": "https://www.ksmnews.co.kr/news/view.php?idx=633427"
+     "title": "대법, 이상민 '언론사 단전·단수' 징역 9년...내란 첫 확정판결",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-14T12:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446729?sid=102"
     },
     {
-     "title": "150년 철도 기지가 도심 명소로…도쿄서 찾은 서울 대개조 해법",
+     "title": "대법원, 이상민 징역 9년…'계엄은 내란' 첫 확정판결",
      "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-14T12:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657382?sid=102"
+     "publishedAt": "2026-12-14T12:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657376?sid=102"
     },
     {
-     "title": "애 안 낳는 中, 도심 유치원 → 요양원으로 속속 변신 [차이나픽]",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-14T12:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736892?sid=104"
+     "title": "이상민 前 장관 징역 9년 확정…'12·3 내란' 첫 대법원 유죄 판결",
+     "press": "newsbrite.net",
+     "publishedAt": "2026-12-14T12:30:00.000Z",
+     "link": "http://www.newsbrite.net/news/articleView.html?idxno=202129"
+    }
+   ]
+  },
+  {
+   "keyword": "현금",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T12:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "직속상관에게 현금 100만원 건넨 공무원이 처한 상황",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-14T13:22:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1183193"
+    },
+    {
+     "title": "사라지는 버스 ‘현금 결제’…다음 달 전면 확대",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-14T12:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012313064?sid=101"
+    },
+    {
+     "title": "하숙집·놀이방도 이용료 10만원 넘으면 현금영수증 '의무'",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-14T12:24:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568338"
     }
    ]
   },
@@ -136,6 +199,71 @@
      "press": "kbmaeil.com",
      "publishedAt": "2026-12-14T12:14:00.000Z",
      "link": "https://www.kbmaeil.com/article/20261214500698"
+    }
+   ]
+  },
+  {
+   "keyword": "도심",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T12:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대구평화공원 15일 시민 품으로… 미군 반환 부지 도심 휴식처 개방",
+     "press": "ksmnews.co.kr",
+     "publishedAt": "2026-12-14T12:46:00.000Z",
+     "link": "https://www.ksmnews.co.kr/news/view.php?idx=633427"
+    },
+    {
+     "title": "150년 철도 기지가 도심 명소로…도쿄서 찾은 서울 대개조 해법",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-14T12:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657382?sid=102"
+    },
+    {
+     "title": "애 안 낳는 中, 도심 유치원 → 요양원으로 속속 변신 [차이나픽]",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-14T12:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736892?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김종현♥이현주, 동거설 부인",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T12:11:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "또 아이돌 출신 커플 탄생…김종현♥이현주 열애 인정, 동거설은 부인 ...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-14T12:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003815762"
+    },
+    {
+     "title": "김종현♥이현주 열애 인정→동거설 부인",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-14T12:24:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300868"
+    },
+    {
+     "title": "[공식] 김종현♥이현주, 열애 인정…동거설은 부인",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-14T12:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004133188"
     }
    ]
   },
@@ -174,7 +302,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1606,
+  "flagged": 1610,
   "matched": 710,
   "avgLeadMin": 617,
   "recent": [
