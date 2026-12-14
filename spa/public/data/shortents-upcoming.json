@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T21:49:03.610Z",
+ "builtAt": "2026-12-14T21:59:07.135Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "수입물가 하락",
@@ -35,10 +35,10 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002446799?sid=101"
     },
     {
-     "title": "국제유가 급락에 수입물가 4.1%↓…수출물량은 역대 최대 45%↑",
-     "press": "segyebiz.com",
+     "title": "국제유가 급락에…11월 수출입물가 동반 하락",
+     "press": "dailian.co.kr",
      "publishedAt": "2026-12-14T21:04:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261214516423?OutUrl=naver"
+     "link": "https://n.news.naver.com/mnews/article/119/0003166352?sid=101"
     }
    ]
   },
@@ -47,127 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-14T20:28:00.000Z",
+   "articles90": 24,
+   "recent20": 6,
+   "press": 20,
+   "firstArticleAt": "2026-12-14T20:42:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 \"G20을 다시 위대하게\"…반도체·AI 투자 확대 제시",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-14T21:48:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317690"
+     "title": "G20 저성장 해법으로 AI·SI 꺼낸 이 대통령…투자·규제혁신 강조",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-14T21:56:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103217"
     },
     {
-     "title": "이 대통령 \"2028년 의장국으로 'G20 다시 위대하게'\"…AI 규제 완화 기조...",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-14T21:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002252076?sid=105"
+     "title": "이 대통령 \"저성장 해법은 혁신·도전·기회\"…G20서 성장 전략 제시",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-14T21:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525559?sid=100"
     },
     {
-     "title": "이대통령 \"AI 넘어 SI가 저성장 돌파구\"… G20서 투자·규제혁신 강조",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-14T21:44:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457521"
-    }
-   ]
-  },
-  {
-   "keyword": "기업 3곳 중 1곳 자금 부족",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-14T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "기업 3곳 중 1곳 \"자금 충당 어렵다\"...고금리·매출부진 이중고",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T21:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425333?sid=101"
-    },
-    {
-     "title": "기업 3곳 중 2곳, 자금사정 개선 안돼…\"금융기관 차입 우선 고려\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-14T21:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004220151?sid=101"
-    },
-    {
-     "title": "기업 3곳 중 1곳 “추가 조달 없인 자금 부족”…최대 애로는 고금리",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-14T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736918?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "경제",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 5,
-   "press": 8,
-   "firstArticleAt": "2026-12-14T21:17:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "[AI 프리즘] \"미국 AI 거품 꺼지면 중국 경제도 흔들린다\"··· 'AI 속도조...",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-12-14T21:34:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196247"
-    },
-    {
-     "title": "트럼프 “관세로 역사적 경제 호황”…시진핑 “보호주의로 경쟁력 못 ...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-14T21:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836873?sid=104"
-    },
-    {
-     "title": "AI 거품에 에너지 공급 위기 겹쳐…\"증시 넘어 세계 경제로 확산\"",
-     "press": "tokenpost.kr",
-     "publishedAt": "2026-12-14T21:34:00.000Z",
-     "link": "https://www.tokenpost.kr/news/cryptocurrency/455109"
-    }
-   ]
-  },
-  {
-   "keyword": "무역",
-   "sources": [
-    "google"
-   ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-14T20:34:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "G20 정상회의 개막, AI 안전·투자 과열 논의…미중은 무역 놓고 엇갈려",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-14T21:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002252075?sid=105"
-    },
-    {
-     "title": "G20 정상회의 美 마이애미서 개막… 트럼프·시진핑 무역휴전 연장 담판",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-14T21:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211622?sid=104"
-    },
-    {
-     "title": "[G20 정상회의] 트럼프 \"관세는 인센티브\"…시진핑·룰라, 보호무역주의...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-14T21:36:00.000Z",
-     "link": "https://www.ajunews.com/view/20261215063240600"
+     "title": "[AM-PM] 한준호 행안부 장관 첫 공식 일정…이 대통령 G20 정상회의 外",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-14T21:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936316?sid=102"
     }
    ]
   },
@@ -177,30 +80,95 @@
     "google",
     "daum"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 8,
+   "articles90": 13,
+   "recent20": 7,
+   "press": 12,
    "firstArticleAt": "2026-12-14T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI 투자 불확실성에 뉴욕증시 하락…오라클 실적은 반등 신호",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-14T21:48:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103216"
+     "title": "오라클 실적 발표, 매출 38% 증가…클라우드 인프라 성장에도 현금흐름...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-14T21:58:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636227"
     },
     {
-     "title": "[글로벌 마켓 뷰] 오라클 '깜짝 실적'에 AI 투자 우려 진정되나…뉴욕증...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-14T21:43:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9576"
+     "title": "오라클, 클라우드 매출 146% 폭증 '깜짝 실적'…시간외 주가 상승",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-14T21:58:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612150652367429e250e8e188_1"
     },
     {
-     "title": "뉴욕증시, AI 투자·반도체 수출규제 우려에 하락…오라클은 실적 호조...",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-14T21:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002252074?sid=105"
+     "title": "AI 정점론 일축한 오라클...클라우드 매출 80% 성장 전망[마켓무버]",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-14T21:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692807?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "기업 3곳 중 1곳 자금 부족",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-14T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“기업 3곳 중 1곳, 돈줄 막혔다”⋯차입 의존에 이자 부담까지",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-14T21:54:00.000Z",
+     "link": "https://www.viva100.com/article/20261215500011"
+    },
+    {
+     "title": "기업 3곳 중 2곳, 자금사정 개선 안돼…\"금융기관 차입 우선 고려\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-14T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004220151?sid=101"
+    },
+    {
+     "title": "기업 3곳 중 1곳 \"자금 충당 어렵다\"...고금리·매출부진 이중고",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-14T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425333?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "경제",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-14T21:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "푸틴, G20 화상연설서 서방 제재 비판… “경제전쟁에는 승자 없어”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-14T21:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211624?sid=104"
+    },
+    {
+     "title": "대만 GDP 대반 반도체 비중 10%로 한국(2.5%)의 4배에 달해...한국경제연...",
+     "press": "beyondpost.co.kr",
+     "publishedAt": "2026-12-14T21:52:00.000Z",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=202612150645147032aaae0046f_30"
+    },
+    {
+     "title": "다카이치, 시진핑 면전서 견제…\"핵심광물 규제, 세계 경제 위협\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T21:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009344840?sid=104"
     }
    ]
   },
@@ -210,13 +178,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 8,
+   "articles90": 12,
+   "recent20": 3,
+   "press": 9,
    "firstArticleAt": "2026-12-14T21:00:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[YTN 실시간뉴스] 한준호 임명 강행…국힘 \"의사일정 보이콧\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-14T21:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446806?sid=100"
+    },
     {
      "title": "한준호 행안장관 후보 인사청문보고서 與주도 채택…국힘 퇴장",
      "press": "kbsm.net",
@@ -228,19 +202,45 @@
      "press": "sedaily.com",
      "publishedAt": "2026-12-14T21:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004692804?sid=100"
-    },
-    {
-     "title": "국민 여론 거스른 한준호 임명 강행…국민의힘은 '꽃놀이패'?",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-14T21:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003166357?sid=100"
     }
    ]
   },
   {
-   "keyword": "김연근 GC녹십자MS 대표 폭언",
+   "keyword": "무역",
    "sources": [
-    "daum"
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-14T21:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미국·베트남 무역협정 서명…베트남, 미국산 제품 관세 대폭 철폐",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-14T21:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425353?sid=104"
+    },
+    {
+     "title": "시진핑 \"무역 불균형, 호혜적 협력 확대로 풀어야\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-14T21:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657396?sid=104"
+    },
+    {
+     "title": "G20 정상회의 개막, AI 안전·투자 과열 논의…미중은 무역 놓고 엇갈려",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-14T21:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002252075?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "녹십자MS 폭언 대표 직무정지",
+   "sources": [
+    "nate"
    ],
    "articles90": 5,
    "recent20": 2,
@@ -306,13 +306,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-14T20:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美서 MS 소프트웨어 취약점 악용한 AI 해킹 … NASA 등 정부기관 80곳 피...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-14T21:58:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550005.html"
+    },
     {
      "title": "나사부터 핵시설까지…미 정부 AI 해킹 비상",
      "press": "yonhapnewstv.co.kr",
@@ -324,44 +330,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-14T21:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014383053?sid=105"
-    },
-    {
-     "title": "미국 정부기관 80여곳 AI 해킹당했다…NASA·핵 연구시설도 표적",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-14T20:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064489?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "서울가정법원 대법원장 탄핵 반대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T20:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "탄핵소추 후에도 판사회의…오늘 서울회생·특허·제주지법",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T21:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425334?sid=102"
-    },
-    {
-     "title": "서울가정법원도 \"대법원장 탄핵에 단호히 반대\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T20:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936278?sid=102"
-    },
-    {
-     "title": "헌재, 조희대 탄핵심판 속도… 29일 첫 변론준비기일",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-14T20:20:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612150506375660270"
     }
    ]
   }
