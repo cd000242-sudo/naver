@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T05:32:36.836Z",
+ "builtAt": "2026-12-14T05:42:40.577Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 29,
  "candidates": [
   {
    "keyword": "한준호 강유정 장관 임명",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 43,
+   "articles90": 63,
    "recent20": 36,
-   "press": 41,
-   "firstArticleAt": "2026-12-14T04:10:00.000Z",
+   "press": 57,
+   "firstArticleAt": "2026-12-14T04:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 방미 중 한준호 장관 임명안 재가",
-     "press": "kmaeil.com",
-     "publishedAt": "2026-12-14T05:30:00.000Z",
-     "link": "https://www.kmaeil.com/news/articleView.html?idxno=662110"
+     "title": "대법원장 탄핵 정국 속 한준호·강유정 임명…향후 여론 주목",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-14T05:38:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107248"
     },
     {
-     "title": "이 대통령, 한준호·강유정 장관 임명…해외 순방 중 재가",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-14T05:30:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547034"
+     "title": "李대통령, 한준호·강유정 임명안 재가…청문보고서 채택 4시간 만",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-14T05:38:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906637"
     },
     {
-     "title": "순방중 李, '거짓말 논란' 한준호 행안장관 임명 재가...강유정 문체장...",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-14T05:30:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328191/?sc=Naver"
+     "title": "이 대통령, 한준호 행안부·강유정 문체부 장관 임명",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-14T05:38:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467419"
+    }
+   ]
+  },
+  {
+   "keyword": "모두의 AI 출시",
+   "sources": [
+    "nate",
+    "daum"
+   ],
+   "articles90": 88,
+   "recent20": 29,
+   "press": 57,
+   "firstArticleAt": "2026-12-14T05:01:00.000Z",
+   "exclusive": true,
+   "capped": true,
+   "samples": [
+    {
+     "title": "SK텔레콤, 전화·문자만으로 AI가 일상 업무 처리하는 '에이닷올' 출시",
+     "press": "eroun.net",
+     "publishedAt": "2026-12-14T05:40:00.000Z",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=98923"
+    },
+    {
+     "title": "국민 누구나 무료로 쓰는 AI 서비스 ‘모두의 AI’ 출시",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-14T05:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/144/0001154905?sid=105"
+    },
+    {
+     "title": "SKT·KT·카카오, 국민 AI 비서 시장 격돌…전화 대행·TV·카톡으로 차...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-14T05:38:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570971"
     }
    ]
   },
@@ -47,45 +80,51 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 42,
-   "recent20": 4,
-   "press": 37,
-   "firstArticleAt": "2026-12-14T04:04:00.000Z",
+   "articles90": 43,
+   "recent20": 6,
+   "press": 38,
+   "firstArticleAt": "2026-12-14T04:13:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "대구지법 판사들, 대법원장 탄핵소추에 “깊은 유감”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T05:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312669?sid=102"
+     "title": "대구지법 판사들, 조희대 대법원장 탄핵에 깊은 유감…\"사법 독립 수호...",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-14T05:39:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326468"
     },
     {
-     "title": "대구지법 판사들, 조희대 대법원장 탄핵에 \"깊은 유감\"…사법권 독립 강...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-14T05:24:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=245994"
+     "title": "서울중앙지법 부장판사들 다시 모였다…'조희대 탄핵' 대응 논의",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-14T05:38:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326478"
     },
     {
-     "title": "대구지법 판사들 \"曺 대법원장 탄핵소추 깊은 유감\"",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-14T05:18:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231061"
+     "title": "대구지법 판사들 \"유례없는 대법원장 탄핵 깊은 유감\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-14T05:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219942?sid=102"
     }
    ]
   },
   {
-   "keyword": "이상민 징역 9년 확정",
+   "keyword": "이상민 내란 징역 9년 확정",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 36,
-   "recent20": 3,
-   "press": 35,
-   "firstArticleAt": "2026-12-14T04:04:00.000Z",
+   "articles90": 29,
+   "recent20": 2,
+   "press": 28,
+   "firstArticleAt": "2026-12-14T04:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이상민 징역 9년 확정…12·3 비상계엄 741일 만에 첫 내란 유죄 확정",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-14T05:40:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322105"
+    },
     {
      "title": "대법, 특검·이 전 장관 상고 모두 기각…징역 9년 확정",
      "press": "industrynews.co.kr",
@@ -97,12 +136,6 @@
      "press": "kukinews.com",
      "publishedAt": "2026-12-14T05:22:00.000Z",
      "link": "https://www.kukinews.com/article/view/kuk202612140134?mtm_campaign=naver"
-    },
-    {
-     "title": "'이상민 징역 9년 확정'에 범여권 \"한덕수만 봐줬나.. 법리 일관성 없어...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-14T05:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000088013?sid=100"
     }
    ]
   },
@@ -112,30 +145,30 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 28,
-   "recent20": 4,
+   "articles90": 24,
+   "recent20": 6,
    "press": 23,
-   "firstArticleAt": "2026-12-14T04:04:00.000Z",
+   "firstArticleAt": "2026-12-14T04:16:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "홍익표 “9·19 군사합의 복원 가장 중요…평화적 두 국가론, 정부 공식...",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-14T05:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003496666?sid=100"
+     "title": "“예의 지켜라” “당신이나 지켜”…홍익표 청문회서 또 고성 오간 여...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-14T05:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005777526?sid=100"
     },
     {
-     "title": "[LIVE] 국회, 홍익표 통일부 장관 후보자 인사청문회 개최",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T05:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312671?sid=100"
+     "title": "홍익표 청문회…평화적 두 국가론 등 李정부 대북정책 검증",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-14T05:34:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030685"
     },
     {
-     "title": "박충권 \"현지픽이면 통과되나\"…홍익표 \"전혀 사실 아냐\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-14T05:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005365415?sid=100"
+     "title": "홍익표 \"화해협력정책 일관되게 추진\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-14T05:32:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781269"
     }
    ]
   },
@@ -145,29 +178,61 @@
     "google"
    ],
    "articles90": 22,
-   "recent20": 4,
+   "recent20": 5,
    "press": 20,
-   "firstArticleAt": "2026-12-14T04:10:00.000Z",
+   "firstArticleAt": "2026-12-14T04:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "스타벅스, 고객 추천으로 커피 나눔 확대…100개 사연 선정",
-     "press": "industrynews.co.kr",
-     "publishedAt": "2026-12-14T05:28:00.000Z",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91455"
+     "title": "스타벅스, 감사의 커피 전한다…'마이 스타 커피' 사연 공모",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-14T05:40:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=731840"
     },
     {
-     "title": "스타벅스, 고객 추천 사연 100건에 커피 나눔…사이즈업 혜택 연장",
-     "press": "newslock.co.kr",
-     "publishedAt": "2026-12-14T05:26:00.000Z",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142460"
+     "title": "커피자루 새활용 원단, 500g당 탄소배출량 58.3g",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-12-14T05:34:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=422058"
     },
     {
-     "title": "'1세대 커피' 엔제리너스 건대역점, 22년만에 폐점",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-14T05:18:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789704"
+     "title": "부산여대, ‘커피도시 부산 전문가 과정 2기’ 운영",
+     "press": "busan.com",
+     "publishedAt": "2026-12-14T05:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411698?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "리트 만점자 시험지 확보",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 20,
+   "recent20": 1,
+   "press": 18,
+   "firstArticleAt": "2026-12-14T04:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경찰 \"리트 만점자 2024년 수능 시험지 확보\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-14T05:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936076?sid=102"
+    },
+    {
+     "title": "'리트 만점자' 고대 합격한 2024수능 시험지⋯\"폐기돼야 하는데 있길래...",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-14T05:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001083744?sid=102"
+    },
+    {
+     "title": "경찰, ‘리트 만점자’ 이모씨 2023년 수능 시험지 확보",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-14T05:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015232?sid=102"
     }
    ]
   },
@@ -179,10 +244,16 @@
    "articles90": 15,
    "recent20": 4,
    "press": 15,
-   "firstArticleAt": "2026-12-14T04:06:00.000Z",
+   "firstArticleAt": "2026-12-14T04:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "셀트리온-충남 예산, 투자 헙약 규모 5천억 확대",
+     "press": "livebiz.today",
+     "publishedAt": "2026-12-14T05:32:00.000Z",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207588"
+    },
     {
      "title": "셀트리온, 충남 예산 바이오의약품 공장 설립 해명 공시",
      "press": "topstarnews.net",
@@ -194,28 +265,27 @@
      "press": "cstimes.com",
      "publishedAt": "2026-12-14T05:30:00.000Z",
      "link": "https://www.cstimes.com/news/articleView.html?idxno=731806"
-    },
-    {
-     "title": "셀트리온 유방암 치료제 '허쥬마' 피하주사 제형, 유럽서 승인 권고",
-     "press": "industrynews.co.kr",
-     "publishedAt": "2026-12-14T05:26:00.000Z",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91459"
     }
    ]
   },
   {
-   "keyword": "이다해",
+   "keyword": "이다해 세븐 딸 해븐 공개",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 13,
-   "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-12-14T04:22:00.000Z",
+   "articles90": 16,
+   "recent20": 1,
+   "press": 15,
+   "firstArticleAt": "2026-12-14T04:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "아빠 세븐 닮아 이름도 '해븐'... 이다해, 생후 14일 된 꼬마 공주님 첫...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-14T05:36:00.000Z",
+     "link": "https://www.insight.co.kr/news/586055"
+    },
     {
      "title": "이다해♥세븐 딸, 이름도 파격적…태명=본명 됐다 \"해븐이 정식 소개\"",
      "press": "spotvnews.co.kr",
@@ -227,44 +297,6 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-14T05:17:00.000Z",
      "link": "https://m.entertain.naver.com/article/421/0009343793"
-    },
-    {
-     "title": "\"생후 12일 해븐이와 생후 42년 세븐이\" 이다해가 최초 공개한 딸 사진",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-14T05:16:00.000Z",
-     "link": "https://www.insight.co.kr/news/586057"
-    }
-   ]
-  },
-  {
-   "keyword": "배드민턴 왕중왕전 서승재-김원호",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-14T04:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'왕중왕전' 아쉬움 안고 귀국한 안세영…서승재-김원호는 2연패 금의환...",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-14T05:10:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=326475"
-    },
-    {
-     "title": "'왕중왕전 조기 탈락' 안세영 \"다음 시즌 더 단단하게 잘 헤쳐나가고 싶...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T04:40:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014381732"
-    },
-    {
-     "title": "'왕중왕전 조기 탈락' 눈물 삼킨 안세영 \"새롭게 다시 시작할 것\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T04:14:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014381679"
     }
    ]
   },
@@ -273,30 +305,94 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 5,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T05:16:00.000Z",
+   "articles90": 7,
+   "recent20": 7,
+   "press": 7,
+   "firstArticleAt": "2026-12-14T05:30:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "[연합뉴스 이 시각 헤드라인] - 14:30",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-14T05:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016497813?sid=100"
+     "title": "이상민 징역 9년 확정…12·3 비상계엄 741일 만에 첫 내란 유죄 확정",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-14T05:40:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322105"
     },
     {
-     "title": "전력거래소, '예비율 23.5~29.5% 안정 유지'... 12월 3주 전력수급 전망 ...",
-     "press": "newsworker.co.kr",
-     "publishedAt": "2026-12-14T05:30:00.000Z",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=519536"
+     "title": "계룡건설 '엘리프 논산 디에디션', 14일부터 4일간 정당계약 진행",
+     "press": "apnews.kr",
+     "publishedAt": "2026-12-14T05:40:00.000Z",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054144"
     },
     {
-     "title": "고창군, 농어촌 기본소득 선정 후 인구 반등…12월 들어 336명 늘어",
+     "title": "삼성운용, 만기 기대수익률 4.18% 'KODEX 29-12 회사채 액티브' ETF 상장",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T05:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014381928?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "사기",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-14T04:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"임직원·투자전문가 사칭 금융사기 예방\" 유진증권 ''소비자중심경영'...",
+     "press": "catchnews.kr",
+     "publishedAt": "2026-12-14T05:32:00.000Z",
+     "link": "https://www.catchnews.kr/news/articleView.html?idxno=131664"
+    },
+    {
+     "title": "'징역 13년' 전청조 \"나 좀 사기꾼같은데\" 투자 강의→울부짖던 체포 현...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-14T05:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000643813"
+    },
+    {
+     "title": "임실군 신덕면 사기마을 이진수 씨, 20년째 이웃돕기성금 기부",
+     "press": "jeollailbo.com",
+     "publishedAt": "2026-12-14T05:06:00.000Z",
+     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=819682"
+    }
+   ]
+  },
+  {
+   "keyword": "2000만 관람객 돌파",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T04:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "4대 궁·종묘·조선왕릉, 연간 관람객 2000만 명 눈앞",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-14T05:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005777515?sid=103"
+    },
+    {
+     "title": "올해 4대궁·종묘·조선왕릉 관람객, 첫 2000만명 돌파 눈앞",
      "press": "news1.kr",
-     "publishedAt": "2026-12-14T05:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009343816?sid=102"
+     "publishedAt": "2026-12-14T05:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009343756?sid=102"
+    },
+    {
+     "title": "4대궁·종묘·왕릉 관람객, 연간 첫 2000만 명 돌파 전망",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T05:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009343736?sid=102"
     }
    ]
   },
@@ -306,7 +402,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-14T04:26:00.000Z",
    "exclusive": false,
@@ -331,11 +427,75 @@
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2030714"
     }
    ]
+  },
+  {
+   "keyword": "연금 개혁",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T04:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정년 60세·연금 65세…공무원 정년 연장 4법 발의",
+     "press": "newswhoplus.com",
+     "publishedAt": "2026-12-14T05:36:00.000Z",
+     "link": "https://www.newswhoplus.com/news/articleView.html?idxno=76983"
+    },
+    {
+     "title": "평균 300개월 이상 국민연금 수급자 15만명 육박…세대 간 수익비 격차...",
+     "press": "widedaily.com",
+     "publishedAt": "2026-12-14T05:30:00.000Z",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=306355"
+    },
+    {
+     "title": "누군가는 26배 받는데…청년층이 마주할 국민연금",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-14T04:44:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261214500605"
+    }
+   ]
+  },
+  {
+   "keyword": "배드민턴 왕중왕전 서승재-김원호",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T04:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“우여곡절 있었지만 우승해서 좋다”… ‘왕중왕전 2연패’ 미소 지은...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-14T05:38:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/396/0000763678"
+    },
+    {
+     "title": "'왕중왕전' 아쉬움 안고 귀국한 안세영…서승재-김원호는 2연패 금의환...",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-14T05:10:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326475"
+    },
+    {
+     "title": "'왕중왕전 조기 탈락' 안세영 \"다음 시즌 더 단단하게 잘 헤쳐나가고 싶...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T04:40:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014381732"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1462,
+  "flagged": 1468,
   "matched": 620,
   "avgLeadMin": 545,
   "recent": [
