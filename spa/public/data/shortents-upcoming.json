@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T08:43:57.626Z",
+ "builtAt": "2026-12-14T08:54:01.485Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,34 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "이재명 대통령 한준호 임명 재가",
+   "keyword": "한준호 장관 임명 재가",
    "sources": [
     "daum"
    ],
-   "articles90": 97,
-   "recent20": 21,
-   "press": 71,
-   "firstArticleAt": "2026-12-14T07:40:00.000Z",
-   "exclusive": true,
+   "articles90": 95,
+   "recent20": 24,
+   "press": 67,
+   "firstArticleAt": "2026-12-14T07:55:00.000Z",
+   "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "국힘, 이 대통령 한준호 임명 강행에 “국민에 대한 선전포고”",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-14T08:42:00.000Z",
-     "link": "https://www.viva100.com/article/20261214501334"
+     "title": "“공소취소 위한 연성내란” 한준호 임명 후폭풍…野 청문회 보이콧 선...",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-14T08:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001891170?sid=100"
     },
     {
-     "title": "李대통령, 한준호 초고속 임명",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-14T08:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005777736?sid=100"
+     "title": "국민의힘, 홍익표 청문회 도중 퇴장…한준호 임명에 반발",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-14T08:52:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612140207?mtm_campaign=naver"
     },
     {
-     "title": "李, 지지율 떨어져도 '한준호 지키기'… 野 \"민심과 전쟁 선포\"",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-14T08:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005777726?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "모두의 AI 출시",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 81,
-   "recent20": 31,
-   "press": 60,
-   "firstArticleAt": "2026-12-14T07:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[모두의 AI]피클에도 API 개방?…'아직은 신중'",
-     "press": "news.bizwatch.co.kr",
-     "publishedAt": "2026-12-14T08:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/648/0000053517?sid=105"
-    },
-    {
-     "title": "전 국민 무료로 쓰는 'AI비서' 출격",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-14T08:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005365521?sid=105"
-    },
-    {
-     "title": "[현장] SKT·KT·카카오, '모두의 AI' 출격…'피클'과 주도권 경쟁",
-     "press": "newswatch.kr",
-     "publishedAt": "2026-12-14T08:42:00.000Z",
-     "link": "http://www.newswatch.kr/news/articleView.html?idxno=82348"
+     "title": "한준호 장관 임명되자 디시인사이드 허언증 갤러리도 '들썩'",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-14T08:52:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1183160"
     }
    ]
   },
@@ -79,30 +47,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 54,
-   "recent20": 42,
-   "press": 34,
-   "firstArticleAt": "2026-12-14T08:16:00.000Z",
+   "articles90": 63,
+   "recent20": 47,
+   "press": 38,
+   "firstArticleAt": "2026-12-14T08:24:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "헌재, '曺탄핵' 재판관회의 본격 착수…법조계 반발 '확산'",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-14T08:42:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231196"
+     "title": "법조·학계·교육계까지 번진 '曺 탄핵' 후폭풍…헌재, 첫 정식 회의 착...",
+     "press": "newsgn.com",
+     "publishedAt": "2026-12-14T08:52:00.000Z",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=592028"
     },
     {
-     "title": "서울가정법원도 \"사법 독립 침해하는 대법원장 탄핵 반대\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-14T08:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004220090?sid=102"
+     "title": "서울가정법원 판사회의 \"대법원장 탄핵 반대\"...31명 중 29명 찬성",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-14T08:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446642?sid=102"
     },
     {
-     "title": "국힘 충북도의원 \"조희대 탄핵소추, 헌정질서 위협 중대한 사태\" 규탄",
-     "press": "inews365.com",
-     "publishedAt": "2026-12-14T08:42:00.000Z",
-     "link": "https://www.inews365.com/news/article.html?no=947935"
+     "title": "野, 조희대 탄핵 반대 서명운동·국회 보이콧 등 대여투쟁 진행",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-14T08:50:00.000Z",
+     "link": "https://www.ajunews.com/view/20261214174434967"
     }
    ]
   },
@@ -111,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 15,
+   "articles90": 18,
+   "recent20": 3,
+   "press": 18,
    "firstArticleAt": "2026-12-14T07:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한미약품, 퇴직 임직원 개인정보 유출…주민번호·계좌번호 등",
-     "press": "hitnews.co.kr",
-     "publishedAt": "2026-12-14T08:32:00.000Z",
-     "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81675"
+     "title": "한미사이언스·한미약품 개인정보 유출⋯주민번호·의료정보 포함 가능...",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-14T08:50:00.000Z",
+     "link": "https://www.viva100.com/article/20261214501349"
     },
     {
-     "title": "한미사이언스, 고객정보 유출···의사면허번호 포함 가능성",
-     "press": "koreastocknews.com",
-     "publishedAt": "2026-12-14T08:22:00.000Z",
-     "link": "http://www.koreastocknews.com/news/articleView.html?idxno=122853"
+     "title": "학력·경력·자소서 다 털렸다…한미약품, 입사지원자 개인정보 유출",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-14T08:48:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261214001257"
     },
     {
-     "title": "한미사이언스, 개인정보 유출 사고…주민번호·의료정보 포함",
-     "press": "dealsite.co.kr",
-     "publishedAt": "2026-12-14T08:18:00.000Z",
-     "link": "https://dealsite.co.kr/articles/174639"
+     "title": "한미사이언스 개인정보 유출…의사면허번호 포함",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T08:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014382641?sid=102"
     }
    ]
   },
@@ -144,12 +112,18 @@
     "nate"
    ],
    "articles90": 11,
-   "recent20": 1,
+   "recent20": 2,
    "press": 11,
-   "firstArticleAt": "2026-12-14T07:18:00.000Z",
+   "firstArticleAt": "2026-12-14T07:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "손흥민, 10년 연속 한국을 빛낸 스포츠 스타 1위",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-14T08:50:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467432"
+    },
     {
      "title": "손흥민, 10년 연속 한국을 빛낸 스포츠 스타 1위...이강인·안세영 뒤이...",
      "press": "ppss.kr",
@@ -161,44 +135,6 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-14T08:22:00.000Z",
      "link": "https://m.sports.naver.com/general/article/079/0004220073"
-    },
-    {
-     "title": "손흥민, 10년 연속 올해의 스포츠 선수 1위…안세영 3위·김도영 4위",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T08:11:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014382565"
-    }
-   ]
-  },
-  {
-   "keyword": "석유",
-   "sources": [
-    "google"
-   ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-14T07:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"석유 최고가격 6개월 만에 인하… 국민이 체감할 수 있도록 한다\"",
-     "press": "energydaily.co.kr",
-     "publishedAt": "2026-12-14T08:38:00.000Z",
-     "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206135"
-    },
-    {
-     "title": "'석유 최고가격' 인하.. 울산 기름값 소폭 하락",
-     "press": "ubc.co.kr",
-     "publishedAt": "2026-12-14T08:26:00.000Z",
-     "link": "https://www.ubc.co.kr/news/28798/"
-    },
-    {
-     "title": "금호석유화학, 장애인 자립 지원에 19억6000만원…임직원 나눔도 지속",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-14T08:26:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660699"
     }
    ]
   },
@@ -207,10 +143,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-14T07:18:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-14T07:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,14 +171,46 @@
    ]
   },
   {
+   "keyword": "석유",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-14T07:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유인태 전 국회사무총장, '최고가격 협상 주축' 대한석유협회 회장으로",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-14T08:48:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449499"
+    },
+    {
+     "title": "휘발유·경유·등유 리터당 60원 인하…정부, 석유 유통시장 점검",
+     "press": "factin.co.kr",
+     "publishedAt": "2026-12-14T08:46:00.000Z",
+     "link": "https://www.factin.co.kr/news/articleView.html?idxno=7550"
+    },
+    {
+     "title": "\"석유 최고가격 6개월 만에 인하… 국민이 체감할 수 있도록 한다\"",
+     "press": "energydaily.co.kr",
+     "publishedAt": "2026-12-14T08:38:00.000Z",
+     "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206135"
+    }
+   ]
+  },
+  {
    "keyword": "한성숙 총리 서울보호관찰소 방문",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T07:16:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T07:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -263,71 +231,6 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-14T08:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005455128?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "현대엘리베이터",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T07:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "현장 불편이 AI 도구로, 현대엘리베이터 '임팩트 CoP' 성과 공개",
-     "press": "cc.newdaily.co.kr",
-     "publishedAt": "2026-12-14T08:24:00.000Z",
-     "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/14/2026121450320.html"
-    },
-    {
-     "title": "[위클리오늘] 산업일반 소식_효성, 현대엘리베이터(12.14)",
-     "press": "weeklytoday.com",
-     "publishedAt": "2026-12-14T08:22:00.000Z",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805391"
-    },
-    {
-     "title": "충주공고, 현대엘리베이터 지역연계교육과정 수료식",
-     "press": "dynews.co.kr",
-     "publishedAt": "2026-12-14T07:38:00.000Z",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878454"
-    }
-   ]
-  },
-  {
-   "keyword": "김어준",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T07:20:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[단독] 김어준 '딴지그룹', 아현동 땅 145억 원에 매입…신사옥 올리나",
-     "press": "bizhankook.com",
-     "publishedAt": "2026-12-14T08:30:00.000Z",
-     "link": "https://bizhankook.com/articles/ddanzi-group-buys-ahyeon-land.html"
-    },
-    {
-     "title": "김어준 '이순채 열풍'에 \"아무것도 아니잖아?…노동 안 해봐서 그런가?...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-14T07:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525478?sid=102"
-    },
-    {
-     "title": "[속보] 김어준의 ‘꽃’도 李지지율 석달 만 최저치…조희대 탄핵반대 ...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-14T07:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064409?sid=100"
     }
    ]
   },
@@ -362,11 +265,43 @@
      "link": "https://m.entertain.naver.com/article/408/0000331171"
     }
    ]
+  },
+  {
+   "keyword": "현대엘리베이터",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T07:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현장 불편이 AI 도구로, 현대엘리베이터 '임팩트 CoP' 성과 공개",
+     "press": "cc.newdaily.co.kr",
+     "publishedAt": "2026-12-14T08:24:00.000Z",
+     "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/14/2026121450320.html"
+    },
+    {
+     "title": "[위클리오늘] 산업일반 소식_효성, 현대엘리베이터(12.14)",
+     "press": "weeklytoday.com",
+     "publishedAt": "2026-12-14T08:22:00.000Z",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805391"
+    },
+    {
+     "title": "충주공고, 현대엘리베이터 지역연계교육과정 수료식",
+     "press": "dynews.co.kr",
+     "publishedAt": "2026-12-14T07:38:00.000Z",
+     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878454"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1531,
+  "flagged": 1532,
   "matched": 647,
   "avgLeadMin": 557,
   "recent": [
