@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T13:35:55.701Z",
+ "builtAt": "2026-12-14T13:45:59.815Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,17 +13,18 @@
   {
    "keyword": "배성재 김다영 득남",
    "sources": [
+    "nate",
     "daum"
    ],
-   "articles90": 24,
-   "recent20": 2,
-   "press": 23,
-   "firstArticleAt": "2026-12-14T12:14:00.000Z",
+   "articles90": 21,
+   "recent20": 0,
+   "press": 20,
+   "firstArticleAt": "2026-12-14T12:16:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "\"육아휴직은 없다\"…배성재, 생방송 중 깜짝 소식",
+     "title": "\"저를 안 닮아서 다행\"…'48세' 배성재가 전한 '득남 소식'",
      "press": "hankyung.com",
      "publishedAt": "2026-12-14T13:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005365665?sid=102"
@@ -43,47 +44,46 @@
    ]
   },
   {
-   "keyword": "배성재♥김다영, 득남 모두 건강",
+   "keyword": "법무부 K-ETA 개인정보 유출",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 0,
-   "press": 18,
-   "firstArticleAt": "2026-12-14T12:14:00.000Z",
-   "exclusive": true,
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-14T12:16:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'득남' 배성재, 기저귀값 열심히 번다 \"육아휴직 NO\" 열일 예고 [Oh!쎈 이...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-14T13:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005653493"
+     "title": "법무부 'K-ETA 해킹'에 외국인 1.2만명 개인정보 유출",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-14T13:42:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457504"
     },
     {
-     "title": "배성재♥김다영, 12일 득남 \"산모와 아이 모두 건강\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-14T13:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331189"
+     "title": "법무부 홈페이지도 해킹…외국인 1.2만명 정보 유출",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-14T13:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005365667?sid=102"
     },
     {
-     "title": "'♥김다영 득남' 배성재, 아빠 된 소감 \"육아휴직 없어..더 열심히 일할...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-14T12:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004475147"
+     "title": "K-ETA 개인정보 유출…수집 항목?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-14T12:58:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300875"
     }
    ]
   },
   {
    "keyword": "헌재 조희대 탄핵심판 준비기일",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 14,
+   "articles90": 10,
    "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-14T12:08:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-14T12:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,138 +108,74 @@
    ]
   },
   {
-   "keyword": "법무부 K-ETA 개인정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-14T12:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "K-ETA 개인정보 유출…수집 항목?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T12:58:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300875"
-    },
-    {
-     "title": "‘이번엔 외국인’…법무부 ‘전자여행허가’ 홈페이지서 개인정보 유...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-14T12:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708832?sid=102"
-    },
-    {
-     "title": "개인정보 또 털렸다…이번엔 법무부 ‘전자여행허가’ 사이트",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-14T12:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003489031?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "마레이 3연승 질주",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-14T12:09:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "마레이 더블더블+양홍석 19점 폭발…LG 삼성 꺾고 3연승→단독 5위 [SD 창...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-14T12:50:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/382/0001310357"
-    },
-    {
-     "title": "[승리뷰] ‘3연승’ LG 조상현 감독의 고민 “마레이가 쉴 때 템포 푸시...",
-     "press": "basketkorea.com",
-     "publishedAt": "2026-12-14T12:47:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/351/0000090004"
-    },
-    {
-     "title": "마레이 26점…창원 LG, 서울 삼성 83-69 제압하며 단독 5위 도약",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T12:28:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300871"
-    }
-   ]
-  },
-  {
    "keyword": "김종현♥이현주, 동거설 부인",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T12:11:00.000Z",
-   "exclusive": true,
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T12:24:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "가수 김종현, 배우 이현주와 열애 인정…동거설은 부인",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-14T13:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/025/0003572444"
+    },
+    {
+     "title": "김종현♥이현주, 열애는 맞고 동거는 틀리다..'첫키스' 호흡까지[스타이...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-14T13:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003495350"
+    },
     {
      "title": "또 아이돌 출신 커플 탄생…김종현♥이현주 열애 인정, 동거설은 부인 ...",
      "press": "heraldmuse.com",
      "publishedAt": "2026-12-14T12:40:00.000Z",
      "link": "https://m.entertain.naver.com/article/112/0003815762"
-    },
-    {
-     "title": "김종현♥이현주 열애 인정→동거설 부인",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T12:24:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300868"
-    },
-    {
-     "title": "[공식] 김종현♥이현주, 열애 인정…동거설은 부인",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-14T12:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004133188"
     }
    ]
   },
   {
-   "keyword": "오은영 결혼 지옥",
+   "keyword": "mbc",
    "sources": [
-    "daum"
+    "google"
    ],
    "articles90": 3,
    "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-14T12:32:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-14T12:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'결혼지옥' 멍투성이 아내 \"남편, 발로 차고 목 졸라..경찰만 4번 출동\"...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-14T13:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495349"
+     "title": "MBC, 구글 제미나이 엔터프라이즈 도입…전사 에이전틱 AI 업무 환경 구...",
+     "press": "aitimes.kr",
+     "publishedAt": "2026-12-14T13:26:00.000Z",
+     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43221"
     },
     {
-     "title": "'결혼지옥' 남편, 아픈 아내에 \"너 죽으라고 난폭 운전한다\"..장화까지 ...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-14T13:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495348"
+     "title": "목포MBC 희망 2027 나눔캠페인(데스크) 12/14",
+     "press": "mpmbc.co.kr",
+     "publishedAt": "2026-12-14T12:38:00.000Z",
+     "link": "https://mpmbc.co.kr/NewsArticle/1550160"
     },
     {
-     "title": "달리는 차에서 폭언·욕설…\"폭행에 고막 파열\"vs\"오해\"(결혼 지옥) [TV캡...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-14T12:32:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110363840497"
+     "title": "MBC, 구글 클라우드 기업용 AI 도입..현업이 AI 에이전트 직접 만든다",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-14T12:16:00.000Z",
+     "link": "http://www.breaknews.com/1259956"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1613,
+  "flagged": 1614,
   "matched": 712,
   "avgLeadMin": 615,
   "recent": [
