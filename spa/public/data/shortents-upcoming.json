@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T08:54:01.485Z",
+ "builtAt": "2026-12-14T09:04:07.285Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,98 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "한준호 장관 임명 재가",
+   "keyword": "재가 한준호 장관 임명",
    "sources": [
     "daum"
    ],
-   "articles90": 95,
-   "recent20": 24,
-   "press": 67,
-   "firstArticleAt": "2026-12-14T07:55:00.000Z",
+   "articles90": 92,
+   "recent20": 21,
+   "press": 65,
+   "firstArticleAt": "2026-12-14T07:58:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "“공소취소 위한 연성내란” 한준호 임명 후폭풍…野 청문회 보이콧 선...",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-14T08:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001891170?sid=100"
+     "title": "임명 4시간 만에 '속전속결' 재가…여야·진보야당·노동계 파장 확산",
+     "press": "newsgn.com",
+     "publishedAt": "2026-12-14T09:02:00.000Z",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=592029"
     },
     {
-     "title": "국민의힘, 홍익표 청문회 도중 퇴장…한준호 임명에 반발",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-14T08:52:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612140207?mtm_campaign=naver"
+     "title": "[사설] 한준호 부정 여론 높았지만…'명픽' 관철로 끝났다",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-14T09:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167875?sid=110"
     },
     {
-     "title": "한준호 장관 임명되자 디시인사이드 허언증 갤러리도 '들썩'",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-14T08:52:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1183160"
+     "title": "국힘 \"李, 한준호 임명 꼼수 재가…민심과 전쟁 선포\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T09:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014382678?sid=100"
     }
    ]
   },
   {
    "keyword": "조희대 대법원장 탄핵",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 63,
-   "recent20": 47,
-   "press": 38,
-   "firstArticleAt": "2026-12-14T08:24:00.000Z",
+   "articles90": 65,
+   "recent20": 45,
+   "press": 41,
+   "firstArticleAt": "2026-12-14T08:39:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "법조·학계·교육계까지 번진 '曺 탄핵' 후폭풍…헌재, 첫 정식 회의 착...",
-     "press": "newsgn.com",
-     "publishedAt": "2026-12-14T08:52:00.000Z",
-     "link": "https://www.newsgn.com/news/articleView.html?idxno=592028"
+     "title": "[집중분석] 李, 서울 집값 꺾였는데 지지율은 최저…탄핵·인사 정국에...",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-14T09:02:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1435316"
     },
     {
-     "title": "서울가정법원 판사회의 \"대법원장 탄핵 반대\"...31명 중 29명 찬성",
+     "title": "국힘, 조희대 탄핵 규탄 '범국민 서명 운동' 나선다",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-14T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004220101?sid=100"
+    },
+    {
+     "title": "대구고등법원 판사들 \"대법원장 탄핵, 깊은 유감\"",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-14T08:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446642?sid=102"
+     "publishedAt": "2026-12-14T09:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446650?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이상민 내란 징역 9년 확정",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 19,
+   "recent20": 4,
+   "press": 19,
+   "firstArticleAt": "2026-12-14T07:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "언론통제, 폭동의 핵심 임무였다…이상민 징역 9년 확정 근거는",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-14T09:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139275?sid=102"
     },
     {
-     "title": "野, 조희대 탄핵 반대 서명운동·국회 보이콧 등 대여투쟁 진행",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-14T08:50:00.000Z",
-     "link": "https://www.ajunews.com/view/20261214174434967"
+     "title": "신정훈 의원 \"'이상민 징역 9년 확정' 법과 역사의 준엄한 판결\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-14T08:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561596?sid=102"
+    },
+    {
+     "title": "'언론사 단전·단수 지시' 이상민 징역 9년 확정···대법 \"내란 중요임...",
+     "press": "todaykorea.co.kr",
+     "publishedAt": "2026-12-14T08:46:00.000Z",
+     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410233"
     }
    ]
   },
@@ -79,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-14T07:26:00.000Z",
+   "articles90": 16,
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2026-12-14T07:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한미약품·한미사이언스 뚫렸다…해킹 피해자 수는 '깜깜'",
+     "press": "1conomynews.co.kr",
+     "publishedAt": "2026-12-14T09:02:00.000Z",
+     "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52094"
+    },
     {
      "title": "한미사이언스·한미약품 개인정보 유출⋯주민번호·의료정보 포함 가능...",
      "press": "viva100.com",
@@ -97,24 +135,51 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-14T08:48:00.000Z",
      "link": "https://www.newspim.com/news/view/20261214001257"
+    }
+   ]
+  },
+  {
+   "keyword": "전남 호샤 감독 선임",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 0,
+   "press": 16,
+   "firstArticleAt": "2026-12-14T07:43:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[K리그2]전남드래곤즈, 제19대 사령탑에 주니오르 호샤 공식 선임",
+     "press": "namdonews.com",
+     "publishedAt": "2026-12-14T08:34:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=932293"
     },
     {
-     "title": "한미사이언스 개인정보 유출…의사면허번호 포함",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T08:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382641?sid=102"
+     "title": "브라질서 두 차례나 승격 이끈 호샤, 전남 지휘봉 잡았다",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-14T08:28:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/018/0006425171"
+    },
+    {
+     "title": "전남드래곤즈, 새 사령탑 주니오르 호샤 선임…\"항상 승리 추구\"",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-14T08:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002470404?sid=102"
     }
    ]
   },
   {
    "keyword": "손흥민 10년 연속 1위",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-14T07:29:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-14T07:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,34 +204,34 @@
    ]
   },
   {
-   "keyword": "특검, 전 사무총장 금품수수 의혹",
+   "keyword": "이성훈 LH 사장 기자간담회 진행",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 10,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-14T07:25:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-14T07:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "특검, 선관위 前사무총장 자택 압수수색…\"업체에 10억 이상 수수 의심...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T08:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382578?sid=102"
+     "title": "\"이사철 어렵다\"…LH, 매입임대 또 꺼낸 이유",
+     "press": "news.bizwatch.co.kr",
+     "publishedAt": "2026-12-14T08:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/648/0000053516?sid=101"
     },
     {
-     "title": "선관위특검, 前사무총장 자택 압수수색…금품수수·특혜제공 의혹",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-14T08:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005777656?sid=102"
+     "title": "LH 사장 \"빚내서 집 사라고 할 상황 아직 아니다\"…대출 규제 유지",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-14T08:38:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=406934"
     },
     {
-     "title": "특검, 前 중앙선관위 사무총장 자택 압색…10억대 금품수수 의혹(종합2...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T08:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344408?sid=102"
+     "title": "LH 사장 “올해 부동산 규제, 긍정적 효과…연말까지 착공 목표치 달성...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-14T08:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312775?sid=101"
     }
    ]
   },
@@ -175,37 +240,166 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 7,
+   "articles90": 10,
+   "recent20": 4,
+   "press": 9,
    "firstArticleAt": "2026-12-14T07:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "금호석유화학, 19년째 장애인 보장구 사업…30년째 기부도",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-14T08:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004220098?sid=101"
+    },
+    {
+     "title": "금호석유화학, 장애인 지원에 누적 20억 후원…박찬구 회장 \"꾸준한 관...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T08:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014382663?sid=101"
+    },
+    {
      "title": "유인태 전 국회사무총장, '최고가격 협상 주축' 대한석유협회 회장으로",
      "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-14T08:48:00.000Z",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449499"
+    }
+   ]
+  },
+  {
+   "keyword": "코스피 상승 마감",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-14T07:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "코스피, 외국인 순매도 뚫고 1%대 반등...코스닥은 3.71% 상승",
+     "press": "futurechosun.com",
+     "publishedAt": "2026-12-14T08:42:00.000Z",
+     "link": "https://futurechosun.com/?p=169614"
     },
     {
-     "title": "휘발유·경유·등유 리터당 60원 인하…정부, 석유 유통시장 점검",
-     "press": "factin.co.kr",
-     "publishedAt": "2026-12-14T08:46:00.000Z",
-     "link": "https://www.factin.co.kr/news/articleView.html?idxno=7550"
+     "title": "코스피, 외인 매도에도 1.3% 상승…코스닥은 3.71% 올라",
+     "press": "news.mtn.co.kr",
+     "publishedAt": "2026-12-14T08:34:00.000Z",
+     "link": "https://news.mtn.co.kr/article/2026121416054541482"
     },
     {
-     "title": "\"석유 최고가격 6개월 만에 인하… 국민이 체감할 수 있도록 한다\"",
-     "press": "energydaily.co.kr",
-     "publishedAt": "2026-12-14T08:38:00.000Z",
-     "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206135"
+     "title": "중동 긴장 완화 기대에 코스피 5130선 회복…외국인 '팔자' 여전",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-14T08:32:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906677"
+    }
+   ]
+  },
+  {
+   "keyword": "김종현♥이현주 열애 동거 확인 중",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T08:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴이스트 출신 김종현X에이프릴 출신 이현주, 열애설 이어 동거설까지…...",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-14T09:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000328679"
+    },
+    {
+     "title": "\"접시·잠옷 같은 거 아냐?\"…김종현·이현주, 열애설 이어 동거 의혹까...",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-14T08:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005455161"
+    },
+    {
+     "title": "드라마서 만난 김종현·이현주, 열애설 이어 동거 의혹…같은 잠옷에 식...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-14T08:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001197267"
+    }
+   ]
+  },
+  {
+   "keyword": "재가 뜻",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T07:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국힘 \"李, 한준호 임명 꼼수 재가…민심과 전쟁 선포\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T09:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014382678?sid=100"
+    },
+    {
+     "title": "李, 추가 낙마 부담에 속전속결 재가…국힘 “민심과의 전쟁”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-14T08:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692689?sid=100"
+    },
+    {
+     "title": "정점식 \"李, 한준호 임명안 재가… 민심과 전쟁 선포한 것\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-14T07:56:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457429"
+    }
+   ]
+  },
+  {
+   "keyword": "우지원",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T07:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "우지원, 두 딸 연이은 경사…첫째는 미스코리아 진·둘째는 한예종 합격",
+     "press": "segye.com",
+     "publishedAt": "2026-12-14T08:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/022/0004182931"
+    },
+    {
+     "title": "\"눈물겹구나\"…우지원 딸 우나윤, 한예종 합격",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-14T08:00:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300687"
+    },
+    {
+     "title": "'이혼 7년 차' 우지원, 두 딸 모두 엘리트였다…첫째는 美 명문대 출신...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-14T07:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788907"
     }
    ]
   },
   {
    "keyword": "한성숙 총리 서울보호관찰소 방문",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 0,
@@ -233,137 +427,73 @@
      "link": "https://n.news.naver.com/mnews/article/008/0005455128?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "킥플립 데뷔 투어 개최",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T07:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "킥플립, 데뷔 첫 투어 돌입…1월 서울서 포문",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-14T08:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000561589"
-    },
-    {
-     "title": "킥플립, 데뷔 첫 투어 개최 확정…내년 1월 서울서 포문",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-14T07:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004133142"
-    },
-    {
-     "title": "킥플립, 데뷔 첫 투어 나선다 \"서울→싱가포르 등 6개 지역 순회\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-14T07:32:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331171"
-    }
-   ]
-  },
-  {
-   "keyword": "현대엘리베이터",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T07:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "현장 불편이 AI 도구로, 현대엘리베이터 '임팩트 CoP' 성과 공개",
-     "press": "cc.newdaily.co.kr",
-     "publishedAt": "2026-12-14T08:24:00.000Z",
-     "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/14/2026121450320.html"
-    },
-    {
-     "title": "[위클리오늘] 산업일반 소식_효성, 현대엘리베이터(12.14)",
-     "press": "weeklytoday.com",
-     "publishedAt": "2026-12-14T08:22:00.000Z",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805391"
-    },
-    {
-     "title": "충주공고, 현대엘리베이터 지역연계교육과정 수료식",
-     "press": "dynews.co.kr",
-     "publishedAt": "2026-12-14T07:38:00.000Z",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878454"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1532,
-  "matched": 647,
-  "avgLeadMin": 557,
+  "flagged": 1538,
+  "matched": 658,
+  "avgLeadMin": 570,
   "recent": [
    {
-    "keyword": "차주영 유연석 로맨스",
-    "hitKeyword": "차주영 올블랙 하객룩",
-    "hitAt": "2026-12-14T17:30:00+09:00",
-    "leadMin": 6092
+    "keyword": "경제",
+    "hitKeyword": "경제 6단체 정년연장 반대",
+    "hitAt": "2026-12-14T18:00:00+09:00",
+    "leadMin": 6132
    },
    {
-    "keyword": "코스피 1% 상승 마감",
-    "hitKeyword": "코스피 1.3% 상승",
-    "hitAt": "2026-12-14T17:30:00+09:00",
-    "leadMin": 26
+    "keyword": "류현진 비서진 배지현",
+    "hitKeyword": "류현진 런닝맨 출격",
+    "hitAt": "2026-12-14T18:00:00+09:00",
+    "leadMin": 3971
    },
    {
-    "keyword": "코스피 반등 5100선 회복",
-    "hitKeyword": "코스피 1.3% 상승",
-    "hitAt": "2026-12-14T17:30:00+09:00",
-    "leadMin": 6
+    "keyword": "류현진",
+    "hitKeyword": "류현진 런닝맨 출격",
+    "hitAt": "2026-12-14T18:00:00+09:00",
+    "leadMin": 3931
    },
    {
-    "keyword": "모두의 AI 함께 키우자",
-    "hitKeyword": "모두의 AI 공개",
-    "hitAt": "2026-12-14T17:00:00+09:00",
-    "leadMin": 2653
+    "keyword": "정년연장 입법 반대",
+    "hitKeyword": "경제 6단체 정년연장 반대",
+    "hitAt": "2026-12-14T18:00:00+09:00",
+    "leadMin": 117
    },
    {
-    "keyword": "모두의 AI 함께 키워가자",
-    "hitKeyword": "모두의 AI 공개",
-    "hitAt": "2026-12-14T17:00:00+09:00",
-    "leadMin": 2593
+    "keyword": "유성우",
+    "hitKeyword": "쌍둥이자리 유성우 관측",
+    "hitAt": "2026-12-14T18:00:00+09:00",
+    "leadMin": 117
    },
    {
-    "keyword": "삼성 비스포크 AI 냉장고 공개",
-    "hitKeyword": "모두의 AI 공개",
-    "hitAt": "2026-12-14T17:00:00+09:00",
-    "leadMin": 1798
+    "keyword": "경제6단체 정년연장 반대",
+    "hitKeyword": "경제 6단체 정년연장 반대",
+    "hitAt": "2026-12-14T18:00:00+09:00",
+    "leadMin": 97
    },
    {
-    "keyword": "모두의 ai",
-    "hitKeyword": "모두의 AI 공개",
-    "hitAt": "2026-12-14T17:00:00+09:00",
-    "leadMin": 510
+    "keyword": "이성훈 LH 사장 대출규제",
+    "hitKeyword": "LH 대출규제 유지",
+    "hitAt": "2026-12-14T18:00:00+09:00",
+    "leadMin": 56
+   },
+   {
+    "keyword": "경제6단체 정년연장 입법",
+    "hitKeyword": "경제 6단체 정년연장 반대",
+    "hitAt": "2026-12-14T18:00:00+09:00",
+    "leadMin": 56
+   },
+   {
+    "keyword": "정년연장 반대단체 기자회견",
+    "hitKeyword": "경제 6단체 정년연장 반대",
+    "hitAt": "2026-12-14T18:00:00+09:00",
+    "leadMin": 36
    },
    {
     "keyword": "모두의 AI 출시",
     "hitKeyword": "모두의 AI 공개",
-    "hitAt": "2026-12-14T17:00:00+09:00",
-    "leadMin": 137
-   },
-   {
-    "keyword": "차정원 배우",
-    "hitKeyword": "하정우 차정원 결혼식",
-    "hitAt": "2026-12-14T17:00:00+09:00",
-    "leadMin": 87
-   },
-   {
-    "keyword": "모두의 AI 무료 출시",
-    "hitKeyword": "모두의 AI 공개",
-    "hitAt": "2026-12-14T17:00:00+09:00",
-    "leadMin": 77
+    "hitAt": "2026-12-14T18:00:00+09:00",
+    "leadMin": 26
    }
   ]
  }
