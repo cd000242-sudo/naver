@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T20:58:44.022Z",
+ "builtAt": "2026-12-14T21:08:48.332Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "이재명 G20 정상회의",
+   "keyword": "한준호 장관 임명",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-14T19:32:00.000Z",
-   "exclusive": false,
+   "articles90": 22,
+   "recent20": 11,
+   "press": 15,
+   "firstArticleAt": "2026-12-14T20:00:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "관세·전쟁·AI 놓고 엇갈린 G20 첫날…李는 '트럼프 코드'로 공감대",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T20:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425330?sid=104"
+     "title": "순방 중 한준호 전격 임명…오늘 공식 업무 시작",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-14T21:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410540?sid=100"
     },
     {
-     "title": "G20 정상들, 트럼프 면전서 \"보호주의 안 돼\"…25명 중 17명 무역 거론",
+     "title": "한동훈, '조희대 탄핵·한준호 임명 철회' 서명운동",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-14T21:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936300?sid=100"
+    },
+    {
+     "title": "'조희대·한준호' 쌍끌이 공세…野, 35일 낙마 '조국 전례' 노린다",
      "press": "news1.kr",
-     "publishedAt": "2026-12-14T20:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344774?sid=104"
-    },
-    {
-     "title": "G20서 'AI 재앙' 경고음…미중러는 국제규제에 '3인3색' 셈법",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-14T20:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016498848?sid=104"
+     "publishedAt": "2026-12-14T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009344811?sid=100"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T19:31:00.000Z",
+   "articles90": 6,
+   "recent20": 4,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T20:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대법 “이상민 징역 9년”… 계엄 741일 만에 ‘내란’ 첫 유죄 확정",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-14T20:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708856?sid=102"
+     "title": "한덕수 '내란' 혐의 파기환송심 오늘 시작…대법서 일부 무죄 취지 파기",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014383048?sid=102"
     },
     {
-     "title": "[매일칼럼-조두진] 내란 세력이라는 허깨비",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-14T20:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045864?sid=110"
+     "title": "'내란중요임무' 한덕수 전 국무총리, 오늘 파기환송심 시작",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009344792?sid=102"
     },
     {
-     "title": "‘내란 우두머리’ 尹 내달 항소심 선고… 김용현-노상원 함께 진행",
-     "press": "donga.com",
-     "publishedAt": "2026-12-14T19:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769836?sid=102"
+     "title": "[출근길 브리핑-12월 15일] 이상민 징역 9년 확정·조희대 대리인단에 전...",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-14T21:00:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906698"
     }
    ]
   },
@@ -80,12 +80,18 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-14T19:36:00.000Z",
+   "firstArticleAt": "2026-12-14T20:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "탄핵소추 후에도 판사회의…오늘 서울회생·특허·제주지법",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-14T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425334?sid=102"
+    },
     {
      "title": "서울가정법원도 \"대법원장 탄핵에 단호히 반대\"",
      "press": "yonhapnewstv.co.kr",
@@ -97,81 +103,107 @@
      "press": "dnews.co.kr",
      "publishedAt": "2026-12-14T20:20:00.000Z",
      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612150506375660270"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 정부 AI 해킹",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T19:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인스타 먹통·하늘길 마비에 AI 해킹 공습까지…지구촌 덮친 '디지털 스...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014383053?sid=105"
     },
     {
-     "title": "'曺탄핵반대' 앞장선 서울중앙 부장판사들, 왜 한발 '후퇴'했나",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-14T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004220147?sid=102"
+     "title": "미국 정부기관 80여곳 AI 해킹당했다…NASA·핵 연구시설도 표적",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-14T20:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064489?sid=105"
+    },
+    {
+     "title": "나사까지 노린 AI 해킹…미 정부기관 80곳 당해",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-14T19:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936276?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1615,
-  "matched": 693,
-  "avgLeadMin": 602,
+  "flagged": 1617,
+  "matched": 714,
+  "avgLeadMin": 627,
   "recent": [
    {
-    "keyword": "간쑤성 지진",
-    "hitKeyword": "간쑤성 지진 사망",
-    "hitAt": "2026-12-15T00:00:00+09:00",
-    "leadMin": 54
+    "keyword": "조희대 직무정지 효력 정지 신청",
+    "hitKeyword": "녹십자MS 대표 직무정지",
+    "hitAt": "2026-12-15T06:00:00+09:00",
+    "leadMin": 4822
    },
    {
-    "keyword": "평창 초등학교 차량 돌진 사고",
-    "hitKeyword": "초등학교 차량 돌진",
-    "hitAt": "2026-12-14T23:30:00+09:00",
-    "leadMin": 114
+    "keyword": "조희대 직무정지 가처분 신청",
+    "hitKeyword": "녹십자MS 대표 직무정지",
+    "hitAt": "2026-12-15T06:00:00+09:00",
+    "leadMin": 4812
    },
    {
-    "keyword": "배성재 김다영 득남",
-    "hitKeyword": "배성재 김다영 득남",
-    "hitAt": "2026-12-14T23:00:00+09:00",
-    "leadMin": 95
+    "keyword": "이재명 G20 출국",
+    "hitKeyword": "트럼프 G20 사익 논란",
+    "hitAt": "2026-12-15T06:00:00+09:00",
+    "leadMin": 2216
    },
    {
-    "keyword": "배성재 김다영 득남 산모 건강",
-    "hitKeyword": "배성재 김다영 득남",
-    "hitAt": "2026-12-14T23:00:00+09:00",
-    "leadMin": 74
+    "keyword": "G20 참석 출국 이재명",
+    "hitKeyword": "트럼프 G20 사익 논란",
+    "hitAt": "2026-12-15T06:00:00+09:00",
+    "leadMin": 2185
    },
    {
-    "keyword": "남유정 우울 지수 고백",
-    "hitKeyword": "남유정 우울 지수 고백",
-    "hitAt": "2026-12-14T22:30:00+09:00",
-    "leadMin": 14
+    "keyword": "이 대통령 G20 참석",
+    "hitKeyword": "트럼프 G20 사익 논란",
+    "hitAt": "2026-12-15T06:00:00+09:00",
+    "leadMin": 2165
    },
    {
-    "keyword": "현금",
-    "hitKeyword": "무인 옷가게 현금 화제",
-    "hitAt": "2026-12-14T22:30:00+09:00",
-    "leadMin": 4
+    "keyword": "G20 정상회의 이재명",
+    "hitKeyword": "트럼프 G20 사익 논란",
+    "hitAt": "2026-12-15T06:00:00+09:00",
+    "leadMin": 2135
    },
    {
-    "keyword": "이용철 법무부 장관 답변",
-    "hitKeyword": "법무부 홈페이지 해킹",
-    "hitAt": "2026-12-14T22:00:00+09:00",
-    "leadMin": 9169
+    "keyword": "트럼프 이재명 만남",
+    "hitKeyword": "트럼프 G20 사익 논란",
+    "hitAt": "2026-12-15T06:00:00+09:00",
+    "leadMin": 1461
    },
    {
-    "keyword": "어벤져스: 둠스데이 사전 예매 100만 돌파",
-    "hitKeyword": "LH 100만 가구 공급",
-    "hitAt": "2026-12-14T22:00:00+09:00",
-    "leadMin": 3577
+    "keyword": "트럼프 이재명 대통령",
+    "hitKeyword": "트럼프 G20 사익 논란",
+    "hitAt": "2026-12-15T06:00:00+09:00",
+    "leadMin": 1421
    },
    {
-    "keyword": "둠스데이 사전 예매 100만 돌파",
-    "hitKeyword": "LH 100만 가구 공급",
-    "hitAt": "2026-12-14T22:00:00+09:00",
-    "leadMin": 3557
+    "keyword": "G20 국가",
+    "hitKeyword": "트럼프 G20 사익 논란",
+    "hitAt": "2026-12-15T06:00:00+09:00",
+    "leadMin": 1340
    },
    {
-    "keyword": "어벤져스 예매 100만 돌파",
-    "hitKeyword": "LH 100만 가구 공급",
-    "hitAt": "2026-12-14T22:00:00+09:00",
-    "leadMin": 3476
+    "keyword": "트럼프 이재명 대통령 만날 것",
+    "hitKeyword": "트럼프 G20 사익 논란",
+    "hitAt": "2026-12-15T06:00:00+09:00",
+    "leadMin": 1320
    }
   ]
  }
