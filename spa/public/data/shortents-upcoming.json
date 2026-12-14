@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T20:28:32.703Z",
+ "builtAt": "2026-12-14T20:38:36.920Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "이재명 G20 정상회의",
@@ -16,30 +16,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T19:29:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-14T19:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "G20서 'AI 재앙' 경고음…미중러는 국제규제에 '3인3색' 셈법",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-14T20:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016498848?sid=104"
+    },
+    {
+     "title": "李대통령 “G20 구조적 저성장 극복 과제 안아…SI 기술혁신이 열쇠”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-14T20:28:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612150002?mtm_campaign=naver"
+    },
     {
      "title": "李대통령, 트럼프 앞 “G20 다시 위대하게”",
      "press": "dt.co.kr",
      "publishedAt": "2026-12-14T20:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/029/0003064486?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "서울가정법원 대법원장 탄핵 반대",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T19:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울가정법원도 \"대법원장 탄핵에 단호히 반대\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-14T20:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936278?sid=102"
     },
     {
-     "title": "李 대통령, 마이애미 G20 정상회의 제1세션 참석",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-14T19:40:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467458"
+     "title": "헌재, 조희대 탄핵심판 속도… 29일 첫 변론준비기일",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-14T20:20:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612150506375660270"
     },
     {
-     "title": "李대통령 “G20 구조적 저성장 극복이 과제…열쇠는 SI 기술혁신”",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-14T19:34:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261215028563261"
+     "title": "'曺탄핵반대' 앞장선 서울중앙 부장판사들, 왜 한발 '후퇴'했나",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-14T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004220147?sid=102"
     }
    ]
   },
@@ -78,7 +110,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1615,
+  "flagged": 1616,
   "matched": 694,
   "avgLeadMin": 601,
   "recent": [
