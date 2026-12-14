@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T15:36:40.379Z",
+ "builtAt": "2026-12-14T15:46:44.131Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,133 +8,133 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
+  {
+   "keyword": "한준호 임명 논란",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 25,
+   "recent20": 0,
+   "press": 21,
+   "firstArticleAt": "2026-12-14T14:19:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사설] “국민은 언제나 옳다”더니…민심 거스른 한준호 임명 강행",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-14T15:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572513?sid=110"
+    },
+    {
+     "title": "[사설] 기어코 한준호 임명한 李, 민심이 무섭지 않은가",
+     "press": "segye.com",
+     "publishedAt": "2026-12-14T15:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183039?sid=110"
+    },
+    {
+     "title": "한준호, 장관 임명 전날 원광보건대 찾아 “송구”…동문들 “임명 축하...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-14T15:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572499?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "이재명 G20 정상회의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 30,
-   "recent20": 11,
-   "press": 11,
+   "articles90": 34,
+   "recent20": 6,
+   "press": 14,
    "firstArticleAt": "2026-12-14T14:30:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이틀간 '트럼프 쇼'…G20 정상회의 美마이애미서 개막",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-14T15:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016498780?sid=104"
+     "title": "李대통령, 美 마이애미서 G20 정상회의 공식 일정 돌입",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-14T15:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572522?sid=100"
     },
     {
-     "title": "입장하는 이재명 대통령",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T15:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382914?sid=100"
+     "title": "G20 정상회의 개막… 미중 무역전쟁 휴전 연장 주목",
+     "press": "segye.com",
+     "publishedAt": "2026-12-14T15:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183042?sid=104"
     },
     {
-     "title": "이재명 대통령, G20 정상회의 참석",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T15:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382913?sid=100"
+     "title": "이 대통령, G20 제1세션 참석…성장·규제완화 주제 발언",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-14T15:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410509?sid=100"
     }
    ]
   },
   {
-   "keyword": "우리들의 발라드2 김소연",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-14T14:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "우리들의 발라드 2, 결승 사전 투표 결과…1위 김소연·2위 박진서",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-14T15:22:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612150002"
-    },
-    {
-     "title": "김소연, 여주의 자랑 현수막 걸렸다 “마을 어르신들이 해주셔” (우발...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-14T15:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001197322"
-    },
-    {
-     "title": "\"당연히 잘하겠지\" 로이킴, 김소연 향한 '무한 신뢰'(우발라2) [TV캡처]",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-14T15:14:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110364677518"
-    }
-   ]
-  },
-  {
-   "keyword": "문근영 코로나19 확진",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-14T14:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'정평♥' 문근영, 어쩌다 '생방송' 불참했나...알고보니 '코로나 확진' ...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-14T15:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005653529"
-    },
-    {
-     "title": "문근영, '우발라2' 생방송 당일 코로나19 확진 아쉬움..\"연습 많이 했는...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-14T14:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495355"
-    },
-    {
-     "title": "문근영, 코로나19 확진으로 '우발라2' 파이널 생방송 불참",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-14T14:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000643871"
-    }
-   ]
-  },
-  {
-   "keyword": "헌재 조희대 탄핵심판 준비기일",
+   "keyword": "조희대 탄핵 시국선언",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T14:24:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-14T14:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌재, 조희대 탄핵 심판 속도 낸다…29일 첫 심리",
+     "title": "[사진] 변호사들도 시국선언 “국회, 헌법 위 군림 말라”",
      "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T15:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572515?sid=102"
+     "publishedAt": "2026-12-14T15:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572519?sid=102"
     },
     {
-     "title": "[사설] 첫 회의 연 헌재, 눈치보지 말고 신속·엄정하게 결론내야",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T15:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572509?sid=110"
+     "title": "[사설] 들불처럼 번지는 탄핵 반대, 국민들도 “잘 모른다” 가르칠 건...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-14T15:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015315?sid=110"
     },
     {
      "title": "[뉴미디어 민심] 조희대 탄핵 가결 그 뒤, 유튜브·커뮤니티 민심은",
      "press": "ppss.kr",
      "publishedAt": "2026-12-14T15:15:00.000Z",
      "link": "https://www.ppss.kr/news/articleView.html?idxno=326593"
+    }
+   ]
+  },
+  {
+   "keyword": "우리들의 발라드2",
+   "sources": [
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 5,
+   "press": 6,
+   "firstArticleAt": "2026-12-14T14:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "우리들의 발라드2 우승자 김소연",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-14T15:44:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612150001"
+    },
+    {
+     "title": "[속보] '우리들의 발라드 시즌2' 최종 우승자 김소연 탄생…준우승 박예...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-14T15:44:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781906"
+    },
+    {
+     "title": "'우리들의 발라드2' 김소연 우승, 최종 톱3 순위 박예승·임바다",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-14T15:42:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306695"
     }
    ]
   },
@@ -171,17 +171,23 @@
    ]
   },
   {
-   "keyword": "배성재 김다영 득남 소식",
+   "keyword": "배성재 김다영 득남",
    "sources": [
     "nate"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-14T14:10:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-14T14:27:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "배성재♥김다영 첫 득남, \"와이프 닮아\" [공식]",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-14T15:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000056326"
+    },
     {
      "title": "배성재♥김다영 득남",
      "press": "topstarnews.net",
@@ -193,53 +199,15 @@
      "press": "isplus.com",
      "publishedAt": "2026-12-14T14:27:00.000Z",
      "link": "https://m.entertain.naver.com/article/241/0003546794"
-    },
-    {
-     "title": "배성재, \"안 닮아서 다행\"이라더니…♥김다영, 아들 공개 \"최애랑 만든...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-14T14:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089948"
-    }
-   ]
-  },
-  {
-   "keyword": "이상민 징역 9년 확정",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T14:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘언론사 단전·단수’ 이상민 징역 9년…내란 첫 유죄 확정",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T15:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572490?sid=102"
-    },
-    {
-     "title": "[사설]대법, 이상민 징역 9년… ‘12·3’ 2년 만의 첫 ‘내란죄’ 확정...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-14T14:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769714?sid=110"
-    },
-    {
-     "title": "이상민 징역 9년 확정…741일 만에 내란 사건 첫 결론",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T14:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012313138?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1624,
-  "matched": 708,
-  "avgLeadMin": 602,
+  "flagged": 1621,
+  "matched": 706,
+  "avgLeadMin": 603,
   "recent": [
    {
     "keyword": "간쑤성 지진",
