@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T11:45:12.817Z",
+ "builtAt": "2026-12-14T11:55:16.379Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,23 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "외국인 정보 유출",
+   "keyword": "법무부 K-ETA 개인정보 유출",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 7,
+   "articles90": 27,
+   "recent20": 4,
    "press": 26,
-   "firstArticleAt": "2026-12-14T10:42:00.000Z",
+   "firstArticleAt": "2026-12-14T10:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "법무부 전자여행허가 홈페이지 해킹…외국인 1.2만 명 개인정보 유출",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-14T11:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561619?sid=102"
+    },
     {
      "title": "법무부 전자여행허가 시스템 해킹…외국인 1만2000명 정보 유출",
      "press": "news-s.kr",
@@ -33,12 +39,38 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-12-14T11:40:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300816"
+    }
+   ]
+  },
+  {
+   "keyword": "김종현 이현주 열애",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 31,
+   "recent20": 6,
+   "press": 23,
+   "firstArticleAt": "2026-12-14T10:48:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴이스트 출신 김종현·에이프릴 출신 이현주 교제 인정...\"그외 의혹은...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-14T11:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971388?sid=103"
     },
     {
-     "title": "법무부 '전자여행허가' 홈페이지도 털려…외국인 1.2만명 정보 유출",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-14T11:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005455211?sid=102"
+     "title": "[전문] 김종현♥이현주, 열애 인정 “좋은 만남을 이어가고 있어”···...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-14T11:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154964"
+    },
+    {
+     "title": "김종현♥이현주, 열애설에 입 열었다..동거설은? 적극 '부인' 해명 [Oh!쎈...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-14T11:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005653467"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 3,
-   "press": 26,
-   "firstArticleAt": "2026-12-14T10:16:00.000Z",
+   "articles90": 22,
+   "recent20": 0,
+   "press": 22,
+   "firstArticleAt": "2026-12-14T10:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -61,80 +93,16 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3457484"
     },
     {
-     "title": "헌재, ‘조희대 탄핵’ 신속심리 위해 필요시 수시로 재판관 소집한다",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-14T11:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836856?sid=102"
-    },
-    {
      "title": "헌재, 재판관회의 시작… 29일 첫 변론준비기일",
      "press": "kwangju.co.kr",
      "publishedAt": "2026-12-14T11:30:00.000Z",
      "link": "http://www.kwangju.co.kr/article.php?aid=1797247500806331004"
-    }
-   ]
-  },
-  {
-   "keyword": "법무부 K-ETA 개인정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 26,
-   "recent20": 7,
-   "press": 25,
-   "firstArticleAt": "2026-12-14T10:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "법무부 전자여행허가 시스템 해킹…외국인 1만2000명 정보 유출",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-14T11:42:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L261214202535b963"
     },
     {
-     "title": "전자여행허가 1만2000명 정보 유출…법무부는 어떻게 배상할까",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T11:40:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300816"
-    },
-    {
-     "title": "법무부 '전자여행허가' 홈페이지도 털려…외국인 1.2만명 정보 유출",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-14T11:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005455211?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김종현 이현주 열애 인정",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 25,
-   "recent20": 5,
-   "press": 21,
-   "firstArticleAt": "2026-12-14T10:55:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김종현, 이현주와 열애 인정…\"교제 외 의혹은 사실과 달라\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-14T11:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000561616"
-    },
-    {
-     "title": "[속보] 김종현♥에이프릴 출신 이현주, 열애 인정",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-14T11:36:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781771"
-    },
-    {
-     "title": "김종현, 에이프릴 출신 이현주와 열애 인정…동거설에는 \"사실무근\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T11:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009344603"
+     "title": "헌재, ‘조희대 탄핵’ 신속심리 위해 필요시 수시로 재판관 소집한다",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-14T11:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836856?sid=102"
     }
    ]
   },
@@ -145,28 +113,28 @@
    ],
    "articles90": 17,
    "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-14T10:20:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-14T10:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "中 간쑤 후이닝 규모 5.8 지진 발생",
+     "press": "the-today.com",
+     "publishedAt": "2026-12-14T11:50:00.000Z",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=95088"
+    },
+    {
+     "title": "중국 간쑤성 규모 5.8 지진…39명 사망·88명 부상",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-14T11:48:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547110"
+    },
     {
      "title": "\"문이 열리지 않아\"…'얕은 지진' 피해 커진 이유",
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-14T11:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001410483?sid=104"
-    },
-    {
-     "title": "中 간쑤성 규모 5.8 지진에 61명 사망…수색 총력(종합3보)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T11:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344602?sid=104"
-    },
-    {
-     "title": "새벽 마을 덮친 5.8 지진에 속수무책…최소 62명 사망 [글로벌 Pick]",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-14T11:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001276183?sid=104"
     }
    ]
   },
@@ -175,10 +143,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-14T10:23:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-14T10:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -207,30 +175,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-14T10:17:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-14T10:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
      "title": "직장 동료 차도로 밀어 숨지게 한 50대 구속",
-     "press": "kjmbc.co.kr",
-     "publishedAt": "2026-12-14T11:40:00.000Z",
-     "link": "https://kjmbc.co.kr/NewsArticle/1550186"
+     "press": "kwangju.co.kr",
+     "publishedAt": "2026-12-14T11:50:00.000Z",
+     "link": "http://www.kwangju.co.kr/article.php?aid=1797248700806341006"
+    },
+    {
+     "title": "함께 술 마신 직장동료 차도로 밀어 숨지게 한 혐의…50대 “기억 안 난...",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-14T11:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136645?sid=102"
     },
     {
      "title": "정년퇴직 마지막 출근 동료 차도로 밀어 숨지게 한 50대 구속 \"도망 우려...",
      "press": "imaeil.com",
      "publishedAt": "2026-12-14T11:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/088/0001045853?sid=102"
-    },
-    {
-     "title": "정년퇴직 마지막 날인 동료, 차도로 밀어 숨지게 한 50대 구속",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T11:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572431?sid=102"
     }
    ]
   },
@@ -242,11 +210,17 @@
    ],
    "articles90": 9,
    "recent20": 4,
-   "press": 8,
-   "firstArticleAt": "2026-12-14T10:17:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-14T10:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "위기의 전기차 산업 돌파구 찾는다",
+     "press": "ujeil.com",
+     "publishedAt": "2026-12-14T11:44:00.000Z",
+     "link": "http://www.ujeil.com/news/articleView.html?idxno=396942"
+    },
     {
      "title": "울산시, 정부 지역별 전기요금제 우대 적용 적극대처",
      "press": "ujeil.com",
@@ -258,44 +232,6 @@
      "press": "ujeil.com",
      "publishedAt": "2026-12-14T11:44:00.000Z",
      "link": "http://www.ujeil.com/news/articleView.html?idxno=396959"
-    },
-    {
-     "title": "현대차·기아 “전기차 혜택 나눌 것”…시점·규모 미정",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-14T11:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488985?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "특검, 금품수수 의혹 압수수색",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-14T10:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "특검, 김용희 전 선관위 사무총장 등 10억 이상 금품수수 정황 포착",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-14T11:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836854?sid=102"
-    },
-    {
-     "title": "특검, ‘금품수수 의혹’ 중앙선관위 前사무총장 자택 등 압수수색",
-     "press": "donga.com",
-     "publishedAt": "2026-12-14T10:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769683?sid=102"
-    },
-    {
-     "title": "특검, 선관위 전 사무총장 압수수색… “업체한테 10억 이상 수수”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-14T10:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182976?sid=102"
     }
    ]
   },
@@ -304,13 +240,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 0,
+   "articles90": 8,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-14T10:19:00.000Z",
+   "firstArticleAt": "2026-12-14T10:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“사법부 독립은 법치주의 기본”… 구미 4개 대학 학생 시국선언",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-14T11:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015294?sid=102"
+    },
     {
      "title": "구미 4개 대학 학생 대표들, '조희대 탄핵' 우려…공동 시국선언",
      "press": "hidomin.com",
@@ -322,12 +264,6 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-14T10:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009344561?sid=102"
-    },
-    {
-     "title": "\"민주주의 원칙을 지켜라\"…구미 4개 대학 학생대표 시국선언",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-14T10:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016498605?sid=102"
     }
    ]
   },
@@ -360,6 +296,38 @@
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-14T10:48:00.000Z",
      "link": "https://m.sports.naver.com/general/article/016/0002736875"
+    }
+   ]
+  },
+  {
+   "keyword": "특검, 금품수수 의혹 압수수색",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T10:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "특검, 김용희 전 선관위 사무총장 등 10억 이상 금품수수 정황 포착",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-14T11:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836854?sid=102"
+    },
+    {
+     "title": "특검, ‘금품수수 의혹’ 중앙선관위 前사무총장 자택 등 압수수색",
+     "press": "donga.com",
+     "publishedAt": "2026-12-14T10:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769683?sid=102"
+    },
+    {
+     "title": "특검, 선관위 전 사무총장 압수수색… “업체한테 10억 이상 수수”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-14T10:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182976?sid=102"
     }
    ]
   }
