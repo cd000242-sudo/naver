@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T07:43:29.175Z",
+ "builtAt": "2026-12-14T07:53:32.991Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 94,
-   "recent20": 19,
-   "press": 73,
-   "firstArticleAt": "2026-12-14T06:15:00.000Z",
+   "articles90": 87,
+   "recent20": 16,
+   "press": 69,
+   "firstArticleAt": "2026-12-14T06:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 임명 강행에 野 맹폭…\"대국민 선전포고\" \"뉴 하나회 독재 내각...",
-     "press": "ilyoseoul.co.kr",
-     "publishedAt": "2026-12-14T07:42:00.000Z",
-     "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526441"
+     "title": "한준호·강유정 임명 강행한 李대통령…'국민 눈높이' 논란 불가피",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-14T07:50:00.000Z",
+     "link": "https://www.ajunews.com/view/20261214162156621"
     },
     {
-     "title": "[OBS뉴스 오늘1] 한준호 임명 강행…'조희대 탄핵' 거센 후폭풍",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-14T07:40:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547030"
+     "title": "한준호·강유정 '속전속결' 임명에 與 \"역량 충분\"…野 \"민심과의 전쟁...",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-14T07:50:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733765"
     },
     {
-     "title": "한준호·강유정 입각…인천·경기 행정·문화정책 변화 주목",
-     "press": "incheonilbo.com",
-     "publishedAt": "2026-12-14T07:40:00.000Z",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339325"
+     "title": "한준호·강유정 임명…야 \"선전포고\" 여 \"책무 막중\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-14T07:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936136?sid=100"
     }
    ]
   },
@@ -48,29 +48,29 @@
     "signal.bz"
    ],
    "articles90": 49,
-   "recent20": 12,
-   "press": 44,
-   "firstArticleAt": "2026-12-14T06:16:00.000Z",
+   "recent20": 9,
+   "press": 43,
+   "firstArticleAt": "2026-12-14T06:24:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[통신 레이더] SKT·KT, 일상 속 AI·신제품 출시…파이리 키즈폰·이음...",
+     "press": "thevaluenews.co.kr",
+     "publishedAt": "2026-12-14T07:50:00.000Z",
+     "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204363"
+    },
+    {
+     "title": "전화·TV·카톡 활용 … SKT·KT·카카오, 국민 AI 비서 시장 놓고 ‘3색...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-14T07:46:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450304.html"
+    },
     {
      "title": "첫발 뗀 '모두의 AI'…내년 프런티어급 '독자 AI' 개발에 4.6조 배팅",
      "press": "newspim.com",
      "publishedAt": "2026-12-14T07:40:00.000Z",
      "link": "https://www.newspim.com/news/view/20261214001139"
-    },
-    {
-     "title": "모두의 AI 첫 공개…전화·문자·카톡으로 AI 비서 무료 이용",
-     "press": "kado.net",
-     "publishedAt": "2026-12-14T07:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000216945?sid=101"
-    },
-    {
-     "title": "네이버 최수연 클로버X·큐 잇단 'AI 사업 좌초' 만회할까, 에이전트 '버...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-14T07:36:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454418"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 41,
-   "recent20": 11,
-   "press": 28,
-   "firstArticleAt": "2026-12-14T06:14:00.000Z",
+   "articles90": 36,
+   "recent20": 6,
+   "press": 24,
+   "firstArticleAt": "2026-12-14T06:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“청년 취업 절벽” vs “소비 개선”…정년연장 엇갈린 연구에 노사 공...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-14T07:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572394?sid=101"
+    },
     {
      "title": "기자회견하는 나경원 의원과 경제 6단체",
      "press": "gukjenews.com",
@@ -93,16 +99,10 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781555"
     },
     {
-     "title": "65세 정년연장 추진하는 민주당…경제계 \"고령자 일자리 늘리다 청년 일...",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-14T07:40:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331411"
-    },
-    {
-     "title": "나경원 의원, 경제6단체와 정년연장 입법 반대 공동 기자회견",
+     "title": "정년연장 입법 반대 공동 기자회견하는 나경원 국민의힘 의원과 경제6단...",
      "press": "gukjenews.com",
      "publishedAt": "2026-12-14T07:40:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781553"
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781535"
     }
    ]
   },
@@ -111,10 +111,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 2,
-   "press": 22,
-   "firstArticleAt": "2026-12-14T06:16:00.000Z",
+   "articles90": 19,
+   "recent20": 1,
+   "press": 18,
+   "firstArticleAt": "2026-12-14T06:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -143,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 4,
-   "press": 21,
-   "firstArticleAt": "2026-12-14T06:14:00.000Z",
+   "articles90": 17,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-14T06:30:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "공정위, 대형 건설사 9곳 현장 조사…담합·리베이트 의혹",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-14T07:52:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612140184?mtm_campaign=naver"
+    },
     {
      "title": "현대건설 등 대형 건설사 9곳 '담합·리베이트' 의혹 조사",
      "press": "safetimes.co.kr",
@@ -161,12 +167,6 @@
      "press": "sisajournal.com",
      "publishedAt": "2026-12-14T07:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/586/0000144341?sid=101"
-    },
-    {
-     "title": "공정위, 대형 건설사 9곳 동시 현장조사…정비사업 입찰 담합 의혹",
-     "press": "thetracker.co.kr",
-     "publishedAt": "2026-12-14T07:33:00.000Z",
-     "link": "https://thetracker.co.kr/View.aspx?No=4357472"
     }
    ]
   },
@@ -175,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
+   "articles90": 15,
    "recent20": 1,
-   "press": 18,
-   "firstArticleAt": "2026-12-14T06:16:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-14T06:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -203,34 +203,34 @@
    ]
   },
   {
-   "keyword": "간쑤성 지진",
+   "keyword": "석유",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-14T06:17:00.000Z",
+   "articles90": 12,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-14T06:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "시진핑, G20 현장서 간쑤 지진 \"총력 구조\" 지시",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T07:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425123?sid=104"
+     "title": "창문 안 열어도 알아서 환기…금호석유화학 휴그린, 스마트 창호 알리기...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-14T07:50:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660673"
     },
     {
-     "title": "中 간쑤성 규모 5.8 지진에 61명 사망...시진핑 방미 중 인명 피해 최소...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-14T07:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971338?sid=104"
+     "title": "석유 최고가격 ℓ당 60원 인하…주유소 판매가격 신속 반영 점검",
+     "press": "korea.kr",
+     "publishedAt": "2026-12-14T07:45:00.000Z",
+     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977924&call_from=naver_news"
     },
     {
-     "title": "중국 간쑤성서 규모 5.8 지진…100여명 사상",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T07:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936124?sid=104"
+     "title": "장애인 후원 19년·끝전성금 36년…금호석유화학 그룹사까지 번진 '나눔...",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-14T07:38:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306750"
     }
    ]
   },
@@ -240,7 +240,7 @@
     "nate"
    ],
    "articles90": 17,
-   "recent20": 3,
+   "recent20": 2,
    "press": 11,
    "firstArticleAt": "2026-12-14T06:24:00.000Z",
    "exclusive": false,
@@ -267,14 +267,46 @@
    ]
   },
   {
+   "keyword": "간쑤성 지진",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-14T06:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중국 간쑤성 5.8 지진에도 61명 사망·121명 부상",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-14T07:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446609?sid=104"
+    },
+    {
+     "title": "시진핑, G20 현장서 간쑤 지진 \"총력 구조\" 지시",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-14T07:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425123?sid=104"
+    },
+    {
+     "title": "中 간쑤성 규모 5.8 지진에 61명 사망...시진핑 방미 중 인명 피해 최소...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-14T07:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971338?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "KCC 허훈 2라운드 MVP",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-14T06:16:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-14T06:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -304,10 +336,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T06:16:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-14T06:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -332,106 +364,41 @@
    ]
   },
   {
-   "keyword": "농작물",
+   "keyword": "한성숙 총리 현장점검",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T06:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "위성곤 제주지사 \"겨울장마.농작물 우박 피해는 재난...전담팀 구성·대...",
-     "press": "headlinejeju.co.kr",
-     "publishedAt": "2026-12-14T07:36:00.000Z",
-     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603831"
-    },
-    {
-     "title": "비 그친 뒤 영하권 추위·강원 산지 대설…농업시설물 붕괴·농작물 언...",
-     "press": "newsam.co.kr",
-     "publishedAt": "2026-12-14T07:00:00.000Z",
-     "link": "https://www.newsam.co.kr/news/article.html?no=44703"
-    },
-    {
-     "title": "제천시농업기술센터, 겨울철 한파·대설 대비 농작물 관리 당부",
-     "press": "dynews.co.kr",
-     "publishedAt": "2026-12-14T06:15:00.000Z",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878330"
-    }
-   ]
-  },
-  {
-   "keyword": "포스코그룹",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T06:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "포스코그룹, 지주사에 핵심 전략통 전진 배치…'중국·에너지' 전담 조...",
-     "press": "widedaily.com",
-     "publishedAt": "2026-12-14T07:12:00.000Z",
-     "link": "https://www.widedaily.com/news/articleView.html?idxno=306398"
-    },
-    {
-     "title": "포스코그룹, 2027년 조직개편·임원인사…AI·탈탄소 전환 강화",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-14T06:36:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094956"
-    },
-    {
-     "title": "포스코그룹, 차기 회장 선임 절차 돌입 예정…노조도 현장 의견 수렴 나...",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-14T06:16:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317660"
-    }
-   ]
-  },
-  {
-   "keyword": "현대엘리베이터",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
+   "articles90": 12,
    "recent20": 1,
    "press": 2,
-   "firstArticleAt": "2026-12-14T06:14:00.000Z",
+   "firstArticleAt": "2026-12-14T06:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "충주공고, 현대엘리베이터 지역연계교육과정 수료식",
-     "press": "dynews.co.kr",
-     "publishedAt": "2026-12-14T07:38:00.000Z",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878454"
+     "title": "안전망 무너진 충청…한성숙 총리 \"반사회적 강력범죄 제재 강화\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-14T07:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195439?sid=102"
     },
     {
-     "title": "충주공고 현대엘리베이터 지역연계교육과정 수료식",
-     "press": "ccreview.co.kr",
+     "title": "한성숙 총리 \"고위험·가정폭력·아동학대 범죄 대응 강화\"",
+     "press": "newspim.com",
      "publishedAt": "2026-12-14T07:14:00.000Z",
-     "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=365175"
+     "link": "https://www.newspim.com/news/view/20261214001070"
     },
     {
-     "title": "현대엘리베이터, AI 활용 업무혁신 성과 공유",
-     "press": "dynews.co.kr",
-     "publishedAt": "2026-12-14T06:14:00.000Z",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878398"
+     "title": "반사회적 강력범죄 대응 현장점검 나선 한성숙 국무총리",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-14T06:43:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261214001047"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1507,
+  "flagged": 1509,
   "matched": 634,
   "avgLeadMin": 546,
   "recent": [
