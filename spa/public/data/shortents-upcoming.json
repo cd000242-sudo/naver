@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T21:38:59.718Z",
+ "builtAt": "2026-12-14T21:49:03.610Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "수입물가 하락",
@@ -47,63 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 6,
-   "press": 17,
-   "firstArticleAt": "2026-12-14T20:13:00.000Z",
+   "articles90": 23,
+   "recent20": 5,
+   "press": 19,
+   "firstArticleAt": "2026-12-14T20:28:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "G20 정상회의 美 마이애미서 개막… 트럼프·시진핑 무역휴전 연장 담판",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-14T21:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211622?sid=104"
+     "title": "李대통령 \"G20을 다시 위대하게\"…반도체·AI 투자 확대 제시",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-14T21:48:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317690"
     },
     {
-     "title": "G20서 AI 규제 온도차…영국, 내년 국제협약 추진",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-14T21:32:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261215500022"
+     "title": "이 대통령 \"2028년 의장국으로 'G20 다시 위대하게'\"…AI 규제 완화 기조...",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-14T21:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002252076?sid=105"
     },
     {
-     "title": "G20 정상들, AI 위험성 경고…트럼프 ‘SI’ 구상과 온도차",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T21:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425347?sid=104"
+     "title": "이대통령 \"AI 넘어 SI가 저성장 돌파구\"… G20서 투자·규제혁신 강조",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-14T21:44:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457521"
     }
    ]
   },
   {
-   "keyword": "한준호 임명 강행",
+   "keyword": "기업 3곳 중 1곳 자금 부족",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-14T20:10:00.000Z",
-   "exclusive": true,
+   "press": 10,
+   "firstArticleAt": "2026-12-14T21:00:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국민 여론 거스른 한준호 임명 강행…국민의힘은 '꽃놀이패'?",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-14T21:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003166357?sid=100"
+     "title": "기업 3곳 중 1곳 \"자금 충당 어렵다\"...고금리·매출부진 이중고",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-14T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425333?sid=101"
     },
     {
-     "title": "순방 중 한준호 임명 강행‥오늘부터 공식업무",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-14T21:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542119?sid=100"
+     "title": "기업 3곳 중 2곳, 자금사정 개선 안돼…\"금융기관 차입 우선 고려\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-14T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004220151?sid=101"
     },
     {
-     "title": "당원·범여권도 등 돌린 한준호 임명에 당정 지지율 '흔들'…민주당의 ...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-14T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003166353?sid=100"
+     "title": "기업 3곳 중 1곳 “추가 조달 없인 자금 부족”…최대 애로는 고금리",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-14T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736918?sid=101"
     }
    ]
   },
@@ -114,7 +113,7 @@
     "google"
    ],
    "articles90": 8,
-   "recent20": 7,
+   "recent20": 5,
    "press": 8,
    "firstArticleAt": "2026-12-14T21:17:00.000Z",
    "exclusive": false,
@@ -141,66 +140,132 @@
    ]
   },
   {
-   "keyword": "12·3 내란",
+   "keyword": "무역",
    "sources": [
     "google"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-14T21:00:00.000Z",
+   "articles90": 10,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-14T20:34:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "741일 만에 '내란' 확정판결‥남은 재판 잣대는?",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-14T21:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542124?sid=102"
+     "title": "G20 정상회의 개막, AI 안전·투자 과열 논의…미중은 무역 놓고 엇갈려",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-14T21:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002252075?sid=105"
     },
     {
-     "title": "‘내란’ 첫 확정 판결…이상민 징역 9년 확정",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T21:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012313201?sid=102"
+     "title": "G20 정상회의 美 마이애미서 개막… 트럼프·시진핑 무역휴전 연장 담판",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-14T21:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211622?sid=104"
     },
     {
-     "title": "'내란' 첫 확정…'단전·단수' 이상민 징역 9년",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-14T21:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410542?sid=102"
+     "title": "[G20 정상회의] 트럼프 \"관세는 인센티브\"…시진핑·룰라, 보호무역주의...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-14T21:36:00.000Z",
+     "link": "https://www.ajunews.com/view/20261215063240600"
     }
    ]
   },
   {
    "keyword": "오라클 실적 발표",
    "sources": [
+    "google",
     "daum"
    ],
-   "articles90": 6,
+   "articles90": 9,
    "recent20": 3,
-   "press": 5,
+   "press": 8,
    "firstArticleAt": "2026-12-14T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[美증시 특징주] 오라클 '어닝서프' 시간외 강세…클라우드 매출 폭발",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-14T21:28:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1144731"
+     "title": "AI 투자 불확실성에 뉴욕증시 하락…오라클 실적은 반등 신호",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-14T21:48:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103216"
     },
     {
-     "title": "오라클, 클라우드 매출 80%↑…AI 수요 우려 덜며 시간외 강세",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T21:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425348?sid=101"
+     "title": "[글로벌 마켓 뷰] 오라클 '깜짝 실적'에 AI 투자 우려 진정되나…뉴욕증...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-14T21:43:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9576"
     },
     {
-     "title": "[뉴욕증시] 오라클 실적 앞두고 짙어진 경계감…3대 지수 동반 하락",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-14T21:26:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449534"
+     "title": "뉴욕증시, AI 투자·반도체 수출규제 우려에 하락…오라클은 실적 호조...",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-14T21:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002252074?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 임명 강행",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-14T21:00:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 행안장관 후보 인사청문보고서 與주도 채택…국힘 퇴장",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-14T21:44:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=545872"
+    },
+    {
+     "title": "등 돌린 민심에도 李, 한준호 임명 강행...野 “이제 전쟁이다”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-14T21:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692804?sid=100"
+    },
+    {
+     "title": "국민 여론 거스른 한준호 임명 강행…국민의힘은 '꽃놀이패'?",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-14T21:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003166357?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "김연근 GC녹십자MS 대표 폭언",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T20:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "GC녹십자, '직원 폭언 의혹' 계열사 대표 직무정지…조직문화 전면 점검",
+     "press": "newsinside.kr",
+     "publishedAt": "2026-12-14T21:48:00.000Z",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5071592"
+    },
+    {
+     "title": "'직원 폭언' GC계열사 대표 직무정지…후속조치는?",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T21:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014383092?sid=102"
+    },
+    {
+     "title": "녹십자MS 대표, 직원에 폭언·욕설 논란",
+     "press": "segye.com",
+     "publishedAt": "2026-12-14T21:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183091?sid=102"
     }
    ]
   },
@@ -209,13 +274,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-14T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대법, '단전·단수 지시' 이상민 징역 9년 확정…내란 혐의 첫 확정판결",
+     "press": "rightknow.co.kr",
+     "publishedAt": "2026-12-14T21:46:00.000Z",
+     "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35580"
+    },
     {
      "title": "‘내란’ 첫 확정 판결…이상민 징역 9년 확정",
      "press": "news.kbs.co.kr",
@@ -227,12 +298,6 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-14T21:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001410542?sid=102"
-    },
-    {
-     "title": "이상민 징역 9년 확정‥\"계엄 이어가려 지시\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-14T21:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542118?sid=102"
     }
    ]
   },
@@ -299,77 +364,13 @@
      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612150506375660270"
     }
    ]
-  },
-  {
-   "keyword": "李대통령 구조적 저성장 극복",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T20:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 “반도체·AI·피지컬AI에 과감히 투자…규제혁신으로 성장”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-14T21:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005777833?sid=100"
-    },
-    {
-     "title": "모디와 대화하고 시진핑에 악수 청한 李대통령…G20 다자외교 본격 돌입",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-14T20:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736912?sid=100"
-    },
-    {
-     "title": "李대통령 \"G20을 다시 위대하게\"…구조적 저성장 돌파 3대 해법 제시",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-14T20:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005856237?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김연근 GC녹십자MS 대표 폭언",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T20:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "녹십자MS 대표, 직원에 폭언·욕설 논란",
-     "press": "segye.com",
-     "publishedAt": "2026-12-14T21:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004183091?sid=102"
-    },
-    {
-     "title": "GC녹십자MS 대표 직무정지",
-     "press": "smedaily.co.kr",
-     "publishedAt": "2026-12-14T21:00:00.000Z",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367506"
-    },
-    {
-     "title": "GC녹십자MS 대표 '직무정지'…직무대행 김원기",
-     "press": "dailymedi.com",
-     "publishedAt": "2026-12-14T20:46:00.000Z",
-     "link": "https://dailymedi.com/news/news_view.php?wr_id=943675"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1620,
-  "matched": 713,
-  "avgLeadMin": 627,
+  "matched": 712,
+  "avgLeadMin": 628,
   "recent": [
    {
     "keyword": "김어준",
