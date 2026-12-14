@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T10:34:46.693Z",
+ "builtAt": "2026-12-14T10:44:50.292Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,50 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "조희대 탄핵심판 준비기일 29일",
+   "keyword": "조희대 탄핵심판 준비기일",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 71,
-   "recent20": 8,
-   "press": 52,
-   "firstArticleAt": "2026-12-14T09:05:00.000Z",
+   "articles90": 58,
+   "recent20": 7,
+   "press": 51,
+   "firstArticleAt": "2026-12-14T09:15:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'조희대 탄핵' 29일 첫 변론준비기일…정계선·정형식 수명재판관 지정",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-14T10:32:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103203"
+     "title": "[청년내일] 천하람 \"與, 시국선언에 '멘붕' 온 듯…조희대, 국민에게 '선...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-14T10:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657354?sid=100"
     },
     {
-     "title": "조희대 탄핵심판 29일 오후 3시 시작",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-14T10:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370709?sid=102"
+     "title": "헌재, 29일 첫 변론준비기일…주심 재판관은 정계선",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-14T10:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005365646?sid=102"
     },
     {
-     "title": "曺탄핵심판 29일 첫 변론준비기일…수명재판관 정형식·정계선",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-14T10:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016498584?sid=102"
+     "title": "헌재, 조희대 대법원장 탄핵심판 29일 첫 준비기일…정형식·정계선 지...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-14T10:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005856212?sid=102"
     }
    ]
   },
   {
-   "keyword": "대법원장 탄핵 깊은 우려",
+   "keyword": "대법원장 탄핵소추 깊은",
    "sources": [
     "nate"
    ],
-   "articles90": 64,
-   "recent20": 8,
-   "press": 41,
-   "firstArticleAt": "2026-12-14T09:05:00.000Z",
+   "articles90": 50,
+   "recent20": 2,
+   "press": 34,
+   "firstArticleAt": "2026-12-14T09:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,35 +75,34 @@
    ]
   },
   {
-   "keyword": "한준호 임명 강행 논란",
+   "keyword": "한준호 임명 논란",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-14T09:07:00.000Z",
+   "articles90": 25,
+   "recent20": 2,
+   "press": 20,
+   "firstArticleAt": "2026-12-14T09:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "野 “李, 대국민 선전포고”… 與 “역량은 충분” [한준호 행안장관 임...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-14T10:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182971?sid=100"
+     "title": "한준호 임명에…국힘 \"막가파 정권\", 조국혁신당도 \"국민 눈높이 못미쳐...",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-14T10:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002470451?sid=100"
     },
     {
-     "title": "탄핵 소추 속 한준호 전격 임명…연말 정국 '시계 제로'",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-14T10:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195504?sid=100"
+     "title": "한준호 장관 임명 후폭풍…국민의힘, 홍익표 통일부 장관 후보자 청문회...",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-14T10:33:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326591"
     },
     {
-     "title": "대학가 시국선언에 한준호 임명 논란까지…딜레마 빠진 與",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-14T10:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195499?sid=100"
+     "title": "李 대통령, 한준호 행안·강유정 문체장관 임명안 재가",
+     "press": "jndn.com",
+     "publishedAt": "2026-12-14T10:22:00.000Z",
+     "link": "http://www.jndn.com/article.php?aid=1797243515444978001"
     }
    ]
   },
@@ -113,94 +111,126 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 16,
    "recent20": 4,
-   "press": 13,
+   "press": 16,
    "firstArticleAt": "2026-12-14T09:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "술자리 후 직장 동료 차도로 밀어 숨지게 한 50대 구속",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-14T10:27:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093389"
+     "title": "정년퇴직 앞둔 동료 차도로 밀어 숨지게 한 50대 구속",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-14T10:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163964?sid=102"
     },
     {
-     "title": "정년 앞둔 동료 차도로 밀어 숨지게 한 50대 구속",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-14T10:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015291?sid=102"
+     "title": "직장동료 차도로 밀어 숨지게 한 50대男, 구속⋯\"기억 안나\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-14T10:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001083924?sid=102"
     },
     {
-     "title": "회식 후 직장 동료 차도로 밀어 숨지게 한 50대 구속",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T10:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936194?sid=102"
+     "title": "정년퇴직 앞둔 직장 동료 차도로 밀어 숨지게 한 50대 구속",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-14T10:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488950?sid=101"
     }
    ]
   },
   {
-   "keyword": "이상민 징역 9년 확정",
+   "keyword": "전기",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 15,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-14T09:10:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-14T09:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[이슈5] '단전단수' 이상민 징역 9년 확정…내란 재판 첫 결론 外",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T10:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936204?sid=102"
+     "title": "진시스템, 자회사 경보전기에 55억 대여…전력기기 사업 투자",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-14T10:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425259?sid=101"
     },
     {
-     "title": "민주당, ‘이상민 9년’ 확정에 “‘비상계엄은 내란’ 첫 확정…사법부...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T10:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312865?sid=100"
+     "title": "'언론사 입부터 막으려 했다'…JTBC 전기·물 끊으려 한 이유",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-14T10:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525512?sid=102"
     },
     {
-     "title": "'단전·단수 이상민 징역 9년 확정…내란 혐의 첫 확정 판결",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-14T10:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982646?sid=102"
+     "title": "전기산업연합회, 전기설비 안전성 강화 '앞장'…기술기준 총 71건 심의",
+     "press": "e-platform.net",
+     "publishedAt": "2026-12-14T10:00:00.000Z",
+     "link": "http://www.e-platform.net/news/articleView.html?idxno=107885"
     }
    ]
   },
   {
-   "keyword": "홍익표 인사청문회",
+   "keyword": "방학역",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-14T09:05:00.000Z",
-   "exclusive": true,
+   "articles90": 8,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-14T09:22:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "홍익표 “9·19 합의 복원 중요…‘두 국가’·‘조선’ 신중 접근”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T10:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312845?sid=100"
+     "title": "방학역 사다리차 전도…열차 중단·인근 아파트 정전",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-14T10:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936203?sid=102"
     },
     {
-     "title": "홍익표, '두 국가론' 수용 가능성 열어둬…\"정부 공식 정책은 아냐\"",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-14T10:00:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322129"
-    },
-    {
-     "title": "與외통위, '홍익표 청문회 거부' 국힘 규탄…\"국가 중대사를 볼모로\"",
+     "title": "방학역 선로 위로 사다리차 '쿵'",
      "press": "news1.kr",
-     "publishedAt": "2026-12-14T09:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344524?sid=100"
+     "publishedAt": "2026-12-14T10:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009344554?sid=102"
+    },
+    {
+     "title": "방학역 선로 위로 넘어진 사다리차",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T10:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009344552?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "조명우",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T09:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조명우, UMB 월드컵 시즌 챔피언 2연패…아시아 선수 최초로 3쿠션 정상...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-14T10:36:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1183170"
+    },
+    {
+     "title": "조명우, 亞 최초 3쿠션 월드컵 2연속 ‘시즌 우승’ 위업… 올해 18년 만...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-14T09:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015285?sid=102"
+    },
+    {
+     "title": "조명우, 3쿠션 UMB 월드컵 시즌 챔피언 2연패…아시아 최초 기록",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-14T09:20:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300758"
     }
    ]
   },
@@ -237,106 +267,73 @@
    ]
   },
   {
-   "keyword": "조명우",
+   "keyword": "우리은행 신용대출 1000만원으로 축소",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T09:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조명우, 亞 최초 3쿠션 월드컵 2연속 ‘시즌 우승’ 위업… 올해 18년 만...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-14T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015285?sid=102"
-    },
-    {
-     "title": "조명우, 3쿠션 UMB 월드컵 시즌 챔피언 2연패…아시아 최초 기록",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T09:20:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300758"
-    },
-    {
-     "title": "조명우, UMB 월드컵 시즌 챔피언 2연패…아시아 당구 새 역사 썼다",
-     "press": "thebilliards.kr",
-     "publishedAt": "2026-12-14T09:18:00.000Z",
-     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32777"
-    }
-   ]
-  },
-  {
-   "keyword": "유담 교수 부정청탁 확인",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T09:09:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-14T09:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "감사원 \"유담 인천대 교수 임용에 부정청탁\"…유승민 \"기획된 정치보복...",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-14T10:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982648?sid=100"
+     "title": "우리은행, 연말까지 신용대출 한도 1000만원으로 축소…가계대출 관리 ...",
+     "press": "newsway.co.kr",
+     "publishedAt": "2026-12-14T10:40:00.000Z",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026121419383363835"
     },
     {
-     "title": "유승민 딸 유담, 교수임용 청탁금지법 위반에도 '임용'은 그대로…왜?[...",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-14T09:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001083919?sid=102"
+     "title": "우리은행, 신용대출 한도 1억→1000만원…연말까지 대출 조이기",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-14T09:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003166313?sid=101"
     },
     {
-     "title": "\"아무 문제 없다\"던 유승민, 감사원 판단은 달랐다…\"딸 교수 채용 과정...",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-14T09:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982634?sid=100"
+     "title": "우리은행, 신규 신용대출 한도 1000만원으로...\"연말 총량 관리 고삐\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-14T09:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618988?sid=101"
     }
    ]
   },
   {
-   "keyword": "황보라 성동일 결혼식춤",
+   "keyword": "영숙에 37만 사과",
    "sources": [
-    "signal.bz",
     "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-14T09:08:00.000Z",
+   "firstArticleAt": "2026-12-14T09:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"환상의 콤비\"…황보라·성동일, 하정우 결혼식서 흥 폭발",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-14T09:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004133171"
+     "title": "\"34기 영숙, 술집서 알바했나\"…37만 유튜버, 결국 사과",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-14T10:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005455193"
     },
     {
-     "title": "'아주버님' 하정우 장가가니 '제수' 황보라 흥 폭발…성동일과 \"환상의...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-14T09:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000643852"
+     "title": "악플 풀려 다행이라던 모친상 영숙…37만 유튜버, 유흥업소 억측 끝 사...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-14T10:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001150232"
     },
     {
-     "title": "황보라·성동일, 하정우♥차정원 결혼식서 제대로 美쳤다..\"환상의 콤비...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-14T09:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495305"
+     "title": "‘나솔’ 34기 영숙 비하 논란…37만 유튜버 차희연 사과 “명백한 내 잘...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-14T09:50:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797240402532603006"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1573,
+  "flagged": 1579,
   "matched": 681,
   "avgLeadMin": 593,
   "recent": [
