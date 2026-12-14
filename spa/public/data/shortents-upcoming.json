@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T12:55:40.269Z",
+ "builtAt": "2026-12-14T13:05:44.592Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,145 +8,82 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 19,
  "candidates": [
   {
    "keyword": "배성재 김다영 득남 산모 건강",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 4,
-   "press": 21,
-   "firstArticleAt": "2026-12-14T11:28:00.000Z",
+   "articles90": 25,
+   "recent20": 7,
+   "press": 23,
+   "firstArticleAt": "2026-12-14T11:39:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "배성재♥김다영, 첫아들 품에 안았다..\"산모와 아이 모두 건강\" [공식]",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-14T12:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005653489"
+     "title": "'♥김다영 득남' 배성재, 아빠 된 소감 \"육아휴직 없어..더 열심히 일할...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-14T12:59:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004475147"
     },
     {
-     "title": "배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-14T12:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495346"
+     "title": "배성재·김다영, 득남 소식 알렸다… \"다행히 저를 안 닮아\"",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-14T12:58:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199462"
     },
     {
-     "title": "'♥김다영' 배성재, 득남 소식 직접 알렸다 \"같이 밤 샜다..육아휴직은...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-14T12:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000643867"
+     "title": "‘14세 차’ 배성재♥김다영 득남…SBS 선후배→부부→아빠·엄마",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-14T12:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001287683"
     }
    ]
   },
   {
-   "keyword": "법무부 K-ETA 개인정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-14T11:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘이번엔 외국인’…법무부 ‘전자여행허가’ 홈페이지서 개인정보 유...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-14T12:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708832?sid=102"
-    },
-    {
-     "title": "개인정보 또 털렸다…이번엔 법무부 ‘전자여행허가’ 사이트",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-14T12:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003489031?sid=102"
-    },
-    {
-     "title": "법무부 전자여행허가 시스템 공격…외국인 1만 2000명 정보 유출",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-14T12:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692759?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "직원 폭언 직무정지",
+   "keyword": "조희대 탄핵심판 29일 준비기일",
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-14T11:40:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'폭언 녹취' 논란 김연근 GC녹십자MS 대표 직무정지",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-14T12:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003166332?sid=101"
-    },
-    {
-     "title": "폭언 논란 김연근 녹십자MS 대표 직무정지...외부 법무법인에 의혹 조사...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-14T12:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005619111?sid=103"
-    },
-    {
-     "title": "\"내 별명은 영혼 탈곡기\"… 녹십자MS 대표, 폭언·욕설에 직무정지",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-14T12:40:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003337"
-    }
-   ]
-  },
-  {
-   "keyword": "평창 초등학교 차량 돌진 사고",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
+   "articles90": 15,
    "recent20": 1,
    "press": 13,
-   "firstArticleAt": "2026-12-14T11:46:00.000Z",
+   "firstArticleAt": "2026-12-14T11:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "초등학교로 차량 돌진…70대 운전자 숨지고 초등생 2명 중경상",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T12:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572443?sid=102"
+     "title": "[아주경제 오늘의 뉴스 종합] 헌재 '조희대 탄핵' 29일 첫 변준기일...정...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-14T12:52:00.000Z",
+     "link": "https://www.ajunews.com/view/20261214213014281"
     },
     {
-     "title": "평창 초등학교 안으로 승용차 돌진...초등생 2명 부상·70대 사망",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-14T12:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136647?sid=100"
+     "title": "'조희대 탄핵' 주심에 정계선...29일 첫 변론준비기일",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-14T12:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446721?sid=102"
     },
     {
-     "title": "70대가 몰던 승용차가 초등학교로 돌진…초등생 2명 부상·운전자 사망",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-14T12:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005455220?sid=102"
+     "title": "[뉴스하이킥] 김기표 \"조희대 탄핵 소추로 지지율 하락? 탄핵 심판 과정...",
+     "press": null,
+     "publishedAt": "2026-12-14T12:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542092?sid=100"
     }
    ]
   },
   {
    "keyword": "도심",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T11:26:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T11:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -175,10 +112,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T11:34:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T11:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -207,10 +144,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T11:32:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-14T12:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -233,46 +170,62 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014382811?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "구미 4개 대학 시국선언",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T11:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대학가 ‘탄핵 규탄’ 목소리 계속 커져…집회·행진 움직임도",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-14T12:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003489012?sid=102"
-    },
-    {
-     "title": "금오공대 등 구미 4개 대학 총학생회 시국선언, \"헌법·삼권분립 존중돼...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-14T11:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182998?sid=102"
-    },
-    {
-     "title": "“사법부 독립은 법치주의 기본”… 구미 4개 대학 학생 시국선언",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-14T11:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015294?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1604,
-  "matched": 702,
-  "avgLeadMin": 590,
+  "flagged": 1605,
+  "matched": 710,
+  "avgLeadMin": 617,
   "recent": [
+   {
+    "keyword": "이용철 법무부 장관 답변",
+    "hitKeyword": "법무부 홈페이지 해킹",
+    "hitAt": "2026-12-14T22:00:00+09:00",
+    "leadMin": 9169
+   },
+   {
+    "keyword": "어벤져스: 둠스데이 사전 예매 100만 돌파",
+    "hitKeyword": "LH 100만 가구 공급",
+    "hitAt": "2026-12-14T22:00:00+09:00",
+    "leadMin": 3577
+   },
+   {
+    "keyword": "둠스데이 사전 예매 100만 돌파",
+    "hitKeyword": "LH 100만 가구 공급",
+    "hitAt": "2026-12-14T22:00:00+09:00",
+    "leadMin": 3557
+   },
+   {
+    "keyword": "어벤져스 예매 100만 돌파",
+    "hitKeyword": "LH 100만 가구 공급",
+    "hitAt": "2026-12-14T22:00:00+09:00",
+    "leadMin": 3476
+   },
+   {
+    "keyword": "어벤져스 둠스데이 예매 100만 돌파",
+    "hitKeyword": "LH 100만 가구 공급",
+    "hitAt": "2026-12-14T22:00:00+09:00",
+    "leadMin": 3456
+   },
+   {
+    "keyword": "법무부 온라인 성범죄 예방",
+    "hitKeyword": "법무부 홈페이지 해킹",
+    "hitAt": "2026-12-14T22:00:00+09:00",
+    "leadMin": 417
+   },
+   {
+    "keyword": "법무부 K-ETA 개인정보 유출",
+    "hitKeyword": "법무부 홈페이지 해킹",
+    "hitAt": "2026-12-14T22:00:00+09:00",
+    "leadMin": 85
+   },
+   {
+    "keyword": "쌍둥이자리 유성우 절정",
+    "hitKeyword": "쌍둥이자리 별똥별 관측",
+    "hitAt": "2026-12-14T22:00:00+09:00",
+    "leadMin": 24
+   },
    {
     "keyword": "왕중왕전 우승 서승재-김원호 귀국",
     "hitKeyword": "안세영 왕중왕전 탈락",
@@ -284,54 +237,6 @@
     "hitKeyword": "안세영 왕중왕전 탈락",
     "hitAt": "2026-12-14T21:30:00+09:00",
     "leadMin": 448
-   },
-   {
-    "keyword": "배드민턴 왕중왕전 서승재-김원호",
-    "hitKeyword": "안세영 왕중왕전 탈락",
-    "hitAt": "2026-12-14T21:30:00+09:00",
-    "leadMin": 417
-   },
-   {
-    "keyword": "배드민턴 왕중왕전 우승한 서승재-김원호",
-    "hitKeyword": "안세영 왕중왕전 탈락",
-    "hitAt": "2026-12-14T21:30:00+09:00",
-    "leadMin": 387
-   },
-   {
-    "keyword": "서승재-김원호 왕중왕전 우승 귀국",
-    "hitKeyword": "안세영 왕중왕전 탈락",
-    "hitAt": "2026-12-14T21:30:00+09:00",
-    "leadMin": 367
-   },
-   {
-    "keyword": "우리은행 신용대출 한도 축소",
-    "hitKeyword": "우리은행 대출 한도 축소",
-    "hitAt": "2026-12-14T21:30:00+09:00",
-    "leadMin": 176
-   },
-   {
-    "keyword": "광주 동료 살인 구속",
-    "hitKeyword": "정년 동료 살해 구속",
-    "hitAt": "2026-12-14T21:30:00+09:00",
-    "leadMin": 115
-   },
-   {
-    "keyword": "우리은행 신용대출 1000만원으로 축소",
-    "hitKeyword": "우리은행 대출 한도 축소",
-    "hitAt": "2026-12-14T21:30:00+09:00",
-    "leadMin": 105
-   },
-   {
-    "keyword": "직장 동료 차도로 숨지게 한 50대 구속",
-    "hitKeyword": "정년 동료 살해 구속",
-    "hitAt": "2026-12-14T21:30:00+09:00",
-    "leadMin": 45
-   },
-   {
-    "keyword": "이재명, CNBC 인터뷰",
-    "hitKeyword": "수능 만점 인터뷰",
-    "hitAt": "2026-12-14T21:00:00+09:00",
-    "leadMin": 579
    }
   ]
  }
