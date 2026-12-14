@@ -34,6 +34,14 @@ const sentence='신청 기간은 10월 1일부터 10월 10일까지입니다.';
 const item=(id,supported=true)=>({id,title:`지원 공고 ${id}`,coreKeyword:`지원 공고 ${id}`,field:'정책',timing:'NOW',primaryIntent:'언제 신청하나요?',searchVolume:400,serpFacing:1,star:true,facts:[{id:'f1',title:'공식 공고',snippet:sentence,link:'https://example.com/notice'}],editorial:{version:2,status:supported?'supported':'needs_research',review:{passed:supported,issues:supported?[]:['대상 확인 필요']},summary:sentence,audience:'신청 예정자',answers:[{question:'언제 신청하나요?',answer:sentence,factIds:['f1'],excerpts:[{factId:'f1',text:sentence}]}],missing:supported?[]:['대상 확인 필요'],outline:['기간 확인'],angle:'신청 일정 확인'},recommendation:{keyword:`지원 공고 ${id}`,reason:'일정 확인'}});
 function render(briefs,props={}){return renderToStaticMarkup(React.createElement(TopicBriefsContent,{data:{builtAt:new Date().toISOString(),briefs},...props}));}
 test('compact cards show reviewed and research states without promoting research',()=>{unlocked=true;const html=render([item(1),item(2,false)]);assert.match(html,/오늘의 글감/);assert.match(html,/무슨 일이 있었나요/);assert.match(html,/근거 검토 완료/);assert.match(html,/추가 확인 필요/);});
+test('확인 전 카드에는 작성 권유나 검증에서 빠진 주장을 표시하지 않는다',()=>{
+ unlocked=true;
+ const b=item(9,false);
+ b.title='999만원 지급 확정';b.writingGuide={version:1,seoTitles:[b.title],direction:b.title};
+ const html=render([b]);
+ assert.doesNotMatch(html,/지금 작성|999만원|경쟁 여유 높음/);
+ assert.match(html,/발행 보류/);assert.match(html,/대상 확인 필요/);
+});
 test('three free briefs remain the only rendered cards and license gate remains',()=>{unlocked=false;const html=render([1,2,3,4,5].map(id=>item(id)));assert.equal((html.match(/class="tb-card /g)||[]).length,3);assert.match(html,/LICENSE_REQUIRED/);assert.doesNotMatch(html,/<h3>지원 공고 4<\/h3>/);});
 test('source notice stays visible and source URLs remain safe through normalization',()=>{unlocked=true;const unsafe=item(1);unsafe.facts[0].link='javascript:alert(1)';const html=render([unsafe],{sourceNotice:React.createElement('p',null,'앱에서 가져온 글감')});assert.match(html,/앱에서 가져온 글감/);assert.doesNotMatch(html,/href="javascript:/);assert.match(html,/선택 제목 복사/);assert.match(html,/작성안 전체 복사/);});
 test('supported but nonrecommended briefs have no recommendation badge',()=>{unlocked=true;const value=item(1);value.serpFacing=8;const html=render([value]);assert.match(html,/근거 검토 완료/);assert.doesNotMatch(html,/tb-recommended-badge/);assert.match(html,/상위노출 가능성/);});
@@ -47,11 +55,15 @@ function harness(component, path='../src/components/leword/TopicBriefsBoard.tsx'
 function nodes(tree,predicate) { const result=[];function visit(node){if(!node||typeof node!=='object')return;if(Array.isArray(node)){node.forEach(visit);return;}if(predicate(node))result.push(node);visit(node.props?.children);}visit(tree);return result;}
 const byText=(tree,text)=>nodes(tree,node=>node.type==='button'&&node.props.children===text)[0];
 
-test('main field preference reorders without hiding briefs and defaults to financial topics',()=>{
+test('main field preference is opt-in and cannot put unverified material first',()=>{
  unlocked=true;const view=harness('TopicBriefsContent');const props={data:{builtAt:new Date().toISOString(),briefs:[{...item(1),field:'스포츠'},{...item(2),field:'지원금·복지'},{...item(3),field:'경제·금융'}]}};
- let tree=view(props);let cards=nodes(tree,n=>n.type?.name==='BriefCard');assert.equal(cards.length,3);assert.ok(['지원금·복지','경제·금융'].includes(cards[0].props.brief.field),'금융 분야가 먼저');assert.equal(cards[2].props.brief.field,'스포츠','금융 아닌 분야는 뒤 — 같은 묶음 안 순서는 매시 섞인다(2026-10-10)');
- const select=nodes(tree,n=>n.type==='select'&&n.props['aria-label']==='먼저 볼 분야')[0];assert.ok(select);select.props.onChange({target:{value:'스포츠'}});tree=view(props);cards=nodes(tree,n=>n.type?.name==='BriefCard');assert.equal(cards[0].props.brief.field,'스포츠');assert.equal(cards.length,3);
- assert.match(render(props.data.briefs),/공개된 글감의 표시 순서만 바뀝니다/);
+ props.data.briefs.push({...item(4,false),field:'스포츠',searchVolume:1000000});
+ const select=nodes(view(props),n=>n.type==='select'&&n.props['aria-label']==='먼저 볼 분야')[0];
+ assert.equal(select.props.value,'__all__');select.props.onChange({target:{value:'스포츠'}});
+ const tree=view(props);const cards=nodes(tree,n=>n.type?.name==='BriefCard');assert.equal(cards[0].props.brief.field,'스포츠');assert.equal(cards.length,4);
+ assert.equal(cards[3].props.brief.status,'needs_research');
+ nodes(tree,n=>n.type==='select'&&n.props['aria-label']==='검토 상태')[0].props.onChange({target:{value:'supported'}});
+ assert.equal(nodes(view(props),n=>n.type?.name==='BriefCard').length,3);
 });
 
 test('volume details visibly identify source, device ranges and retrieval time',()=>{
@@ -61,7 +73,7 @@ test('volume details visibly identify source, device ranges and retrieval time',
 test('title choice, full brief copy and keyword analysis preserve the selected content',async()=>{
  let copied='',analyzed='';const previous=Object.getOwnPropertyDescriptor(globalThis,'navigator');Object.defineProperty(globalThis,'navigator',{configurable:true,value:{clipboard:{writeText:async value=>{copied=value;}}}});
  try{const view=harness('BriefCard');const raw=item(1);raw.titles=[{text:'지원 공고 1 신청 안내'},{text:'지원 공고 1 언제 신청하나요?'}];const model=load('../src/lib/topicBriefsModel.ts');const props={brief:model.normalizeTopicBrief(raw),onAnalyze:value=>{analyzed=value;}};
- let tree=view(props);const radios=nodes(tree,n=>n.type==='input');assert.equal(radios.length,2);radios[1].props.onChange();tree=view(props);byText(tree,'선택 제목 복사').props.onClick();await new Promise(resolve=>setImmediate(resolve));assert.equal(copied,'지원 공고 1 언제 신청하나요?');byText(tree,'작성안 전체 복사').props.onClick();await new Promise(resolve=>setImmediate(resolve));assert.match(copied,/지원 공고 1 언제 신청하나요/);assert.match(copied,/https:\/\/example.com\/notice/);byText(tree,'검색어 분석').props.onClick();assert.equal(analyzed,'지원 공고 1');
+ let tree=view(props);const radios=nodes(tree,n=>n.type==='input');assert.ok(radios.length>=3);radios[1].props.onChange();tree=view(props);byText(tree,'선택 제목 복사').props.onClick();await new Promise(resolve=>setImmediate(resolve));assert.equal(copied,'지원 공고 1 언제 신청하나요?');byText(tree,'작성안 전체 복사').props.onClick();await new Promise(resolve=>setImmediate(resolve));assert.match(copied,/지원 공고 1 언제 신청하나요/);assert.match(copied,/https:\/\/example.com\/notice/);assert.match(copied,/첫 문단/);byText(tree,'이미지 프롬프트 복사').props.onClick();await flush();assert.match(copied,/제목: 지원 공고 1 언제 신청하나요/);assert.match(copied,/800×800/);byText(tree,'검색어 분석').props.onClick();assert.equal(analyzed,'지원 공고 1');
  }finally{if(previous)Object.defineProperty(globalThis,'navigator',previous);else delete globalThis.navigator;}
 });
 test('denied clipboard offers selectable complete text and announces recovery',async()=>{
@@ -73,22 +85,52 @@ test('changing edition resets the field filter and selects only the chosen round
  unlocked=true;const view=harness('TopicBriefsContent');const day=new Date().toISOString();const first=item(1);const second={...item(2),field:'건강'};const props={data:{builtAt:day,rounds:[{slot:'아침',builtAt:day,briefs:[first]},{slot:'저녁',builtAt:day,briefs:[second]}]}};
  let tree=view(props);const fieldButtons=nodes(tree,n=>n.type==='button'&&n.props.className?.includes('tb-field'));fieldButtons.find(n=>n.props.children[0]==='건강').props.onClick();tree=view(props);const roundButtons=nodes(tree,n=>n.type==='button'&&n.props.className?.includes('tb-round'));roundButtons.find(n=>n.props.children[0].props.children==='아침').props.onClick();tree=view(props);const cards=nodes(tree,n=>n.type?.name==='BriefCard');assert.equal(cards.length,1);assert.equal(cards[0].props.brief.field,'정책');assert.ok(nodes(tree,n=>n.type==='button'&&n.props['aria-pressed']&&n.props.children?.[0]==='전체').length);
 });
-// 7일 창고(2026-09-29): 파일이 최근 7일 회차를 쌓고, 기본 보기는 전체 누적. 같은 검색어는 최신 회차 것만.
 const shelfRound=(day,slot,briefs)=>({day,slot,builtAt:`${day}T03:00:00.000Z`,briefs});
-test('default view is the seven-day shelf: all rounds merged, newest copy of a repeated keyword, round tabs only for the latest day',()=>{
+test('latest KST editions open together, aggregate counts actual days and repeated keywords once',()=>{
  unlocked=true;const view=harness('TopicBriefsContent');
  const props={data:{builtAt:'2026-09-13T03:00:00.000Z',day:'2026-09-13',slot:'아침',shelfDays:7,rounds:[shelfRound('2026-09-11','오후',[{...item(1),field:'스포츠'},{...item(2),summary:'옛 요약'}]),shelfRound('2026-09-13','아침',[{...item(2),field:'경제·금융'},{...item(3),field:'건강'}])]}};
  let tree=view(props);let cards=nodes(tree,n=>n.type?.name==='BriefCard');
- assert.equal(cards.length,3);
+ assert.equal(cards.length,2);
  assert.equal(cards.find(c=>c.props.brief.core.keyword==='지원 공고 2').props.brief.field,'경제·금융');
  const roundButtons=nodes(tree,n=>n.type==='button'&&n.props.className?.includes('tb-round'));
- assert.equal(roundButtons[0].props.children[0].props.children,'전체 누적');assert.equal(roundButtons[0].props['aria-pressed'],true);
+ assert.match(roundButtons[0].props.children[0].props.children,/9월 13일/);assert.equal(roundButtons[0].props['aria-pressed'],true);
  assert.equal(roundButtons.find(n=>n.props.children[0].props.children==='아침').props.disabled,false);
  assert.equal(roundButtons.find(n=>n.props.children[0].props.children==='오후').props.disabled,true,'옛 날짜의 오후 회차는 오늘 탭으로 열리지 않는다');
  const html=render(props.data.rounds.flatMap(r=>r.briefs),{data:props.data});
- assert.match(html,/최근 7일/);assert.match(html,/<b>3<\/b>/);
+ assert.match(html,/2일치/);assert.doesNotMatch(html,/최근 7일/);assert.match(html,/<b>2<\/b>/);
+ roundButtons.find(n=>n.props.children[0].props.children==='전체 누적').props.onClick();tree=view(props);cards=nodes(tree,n=>n.type?.name==='BriefCard');
+ assert.equal(cards.length,3);assert.equal(cards.find(c=>c.props.brief.core.keyword==='지원 공고 2').props.brief.field,'경제·금융');
  roundButtons.find(n=>n.props.children[0].props.children==='아침').props.onClick();tree=view(props);cards=nodes(tree,n=>n.type?.name==='BriefCard');
  assert.equal(cards.length,2);assert.ok(cards.every(c=>c.props.brief.field!=='스포츠'));
+});
+test('rounds without day use KST and guests cannot rotate their three samples through views or filters',()=>{
+ const props={data:{builtAt:'2026-01-11T04:00:00.000Z',rounds:[
+  {slot:'저녁',builtAt:'2026-01-10T14:59:59Z',briefs:[item(0)]},
+  {slot:'아침',builtAt:'2026-01-10T15:00:00Z',briefs:[item(1),item(2)]},
+  {slot:'오후',builtAt:'2026-01-11T04:00:00Z',briefs:[item(3),item(4),{...item(5,false),field:'여행'}]},
+ ]}};
+ const keywords=view=>nodes(view(props),n=>n.type?.name==='BriefCard').map(c=>c.props.brief.core.keyword);
+ unlocked=true;assert.deepEqual(keywords(harness('TopicBriefsContent')).sort(),[1,2,3,4,5].map(n=>'지원 공고 '+n));
+ unlocked=false;const view=harness('TopicBriefsContent');const sample=keywords(view);assert.equal(sample.length,3);
+ for(const button of nodes(view(props),n=>n.type==='button'&&n.props.className?.includes('tb-round')&&!n.props.disabled)){
+  button.props.onClick();assert.ok(keywords(view).every(k=>sample.includes(k)));
+ }
+ nodes(view(props),n=>n.type==='button'&&n.props.children?.[0]==='여행')[0].props.onClick();
+ assert.deepEqual(keywords(view),[]);
+ assert.equal(nodes(view(props),n=>n.props?.boardLabel==='오늘의 글감')[0].props.freeRows,3);
+});
+test('a small latest edition cannot disappear from the guest preview when the archive has stronger cards',()=>{
+ unlocked=false;
+ const data={builtAt:'2026-01-11T04:00:00Z',rounds:[
+  shelfRound('2026-01-10','아침',[item(1),item(2),item(3),item(4)]),
+  shelfRound('2026-01-11','아침',[item(5,false)]),
+ ]};
+ const view=harness('TopicBriefsContent');
+ const cards=()=>nodes(view({data}),node=>node.type?.name==='BriefCard');
+ assert.deepEqual(cards().map(c=>c.props.brief.core.keyword),['지원 공고 5']);
+ nodes(view({data}),node=>node.type==='button'&&node.props.children?.[0]?.props?.children==='전체 누적')[0].props.onClick();
+ assert.equal(cards().length,3);
+ assert.ok(cards().some(c=>c.props.brief.core.keyword==='지원 공고 5'));
 });
 test('shelf lists thirty cards at a time and reveals more on demand',()=>{
  unlocked=true;const view=harness('TopicBriefsContent');
@@ -227,5 +269,7 @@ test('unreviewed package cannot expose an editor or upgrade a research card to a
 
 test('new writing guide is visible for research cards with honest document and SERP counts',()=>{
  unlocked=true;const raw=item(31,false);raw.documentCount=6543;raw.documentCountMeasuredAt="2026-09-28T00:00:00Z";raw.alternative={keyword:'지원 공고 31 신청 조건'};raw.writingGuide={version:1,direction:'접수 대상과 제출 서류를 먼저 비교한다.',mustInclude:['신청 대상과 제외 조건'],avoid:['자동 지급 단정'],seoTitles:['지원 공고 31 대상 및 신청 방법'],homeTitles:['"접수 전 확인" 지원 공고 31 빠뜨릴 조건'],relatedTerms:['제출 서류'],images:[{sourceId:'f1',url:'https://example.com/notice',kind:'capture',description:'지원 대상 표',captureArea:'본문 지원 대상 표의 제외 조건 행'}]};
- const html=render([raw]);for(const value of ['6,543','핵심어를 포함한 제목 1개','지원 공고 31 신청 조건','제출 서류','접수 전 확인','본문 지원 대상 표의 제외 조건 행','자동 지급 단정'])assert.ok(html.includes(value),value);assert.doesNotMatch(html,/tb-recommended-badge/);assert.match(html,/추가 확인 필요/);
+ const html=render([raw]);for(const value of ['6,543','핵심어를 포함한 제목 <b>1개','지원 공고 31 신청 조건','조사용 가제','대상 확인 필요'])assert.ok(html.includes(value),value);
+ assert.doesNotMatch(html,/tb-recommended-badge|접수 전 확인|본문 지원 대상 표의 제외 조건 행/);assert.match(html,/추가 확인 필요/);
+ const verified=render([{...raw,editorial:item(31).editorial}]);for(const value of ['제출 서류','본문 지원 대상 표의 제외 조건 행','자동 지급 단정'])assert.ok(verified.includes(value),value);
 });

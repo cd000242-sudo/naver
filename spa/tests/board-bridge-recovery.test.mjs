@@ -52,6 +52,82 @@ test('깨진 공개 JSON이어도 정상 앱 저장본을 읽으며 AI 경로는
   assert.deepEqual(calls,[['/v1/bridge/boards/topic-briefs',undefined]]);
  });
 });
+const briefsBridge = (bridgeCall=async()=>({status:'offline'})) => load('lib/boardBridge.ts',{'./bridge':{bridgeCall}});
+test('삭제되거나 접근이 거부된 공개판은 이전 성공본도 다시 표시하지 않는다', async()=>{
+ for(const status of [401,403,404,410]){
+  const bridge=briefsBridge();let times=0;
+  await withFetch(async()=>++times===1?{ok:true,json:async()=>board('이전 공개판')}:{ok:false,status},async()=>{
+   assert.equal((await bridge.loadSavedBoard('topic-briefs')).source,'site');
+   assert.equal((await bridge.loadSavedBoard('topic-briefs')).board,null);assert.equal(times,2);
+  });
+ }
+});
+test('같은 글감 동시 요청은 한 번만 조회하고 앱이 잘못 응답해도 공개 자료를 보존한다', async()=>{
+ let downloads=0, calls=0;
+ const bridge=briefsBridge(async()=>{calls++;if(calls===1)throw new Error('unavailable');return {status:'ok',result:null};});
+ await withFetch(async(path,options)=>{
+  downloads++;
+  return {ok:true,json:async()=>board('공개판')};
+ },async()=>{
+  const results=await Promise.all([bridge.loadSavedBoard('topic-briefs'),bridge.loadSavedBoard('topic-briefs')]);
+  assert.deepEqual(results.map(x=>x.source),['site','site']);
+  assert.equal(downloads,1);assert.equal(calls,1);
+  assert.equal((await bridge.loadSavedBoard('topic-briefs')).source,'site');
+  assert.equal(downloads,2);assert.equal(calls,2);
+ });
+});
+test('일시적인 서버·전송·JSON 오류만 한 번 더 요청하고 정상 앱 판이 있으면 지체하지 않는다',async()=>{
+ for(const bad of [()=>({ok:false,status:503}),()=>{throw new Error('connection reset');},()=>({ok:true,json:async()=>{throw new SyntaxError('truncated');}}),()=>({ok:true,json:async()=>({builtAt:now(),briefs:[]})})]){
+  const calls=[];
+  await withFetch(async(path,options)=>{calls.push([path,options]);return calls.length===1?bad():{ok:true,json:async()=>board()};},async()=>{
+   const result=await briefsBridge().loadSavedBoard('topic-briefs');
+   assert.equal(result.source,'site');assert.equal(calls.length,2);
+   for(const [path,options] of calls){
+    assert.equal(path,'/data/topic-briefs.json');assert.equal(options.mode,'same-origin');
+    assert.equal(options.credentials,'omit');assert.equal(options.cache,'no-cache');assert.ok(options.signal);
+   }
+  });
+ }
+ let calls=0;
+ await withFetch(async()=>{calls++;return {ok:false,status:502};},async()=>{
+  const result=await briefsBridge(async()=>ok(board())).loadSavedBoard('topic-briefs');
+  assert.equal(result.source,'app');assert.equal(calls,1);
+ });
+});
+test('통신 중단 시 공개 자료의 브라우저 캐시만 확인하고 출처와 생성 시각을 안내한다',async()=>{
+ const bridge=briefsBridge();
+ const recent=board('최근 공개판',new Date(Date.now()-3600000).toISOString());
+ const stale=board('오래된 공개판',new Date(Date.now()-8*86400000).toISOString());
+ let cached=recent;
+ const calls=[];
+ await withFetch(async(path,options)=>{
+  calls.push(options.cache);
+  if(options.cache==='only-if-cached')return {ok:true,json:async()=>cached};
+  throw new Error('offline');
+ },async()=>{
+  const result=await bridge.loadSavedBoard('topic-briefs');
+  assert.deepEqual(calls,['no-cache','no-cache','only-if-cached']);
+  assert.equal(result.board,recent);assert.equal(result.source,'site');
+  assert.match(bridge.boardSourceNote(result),/공개 저장본.*생성/);
+  calls.length=0;
+  const again=await bridge.loadSavedBoard('topic-briefs');
+  assert.equal(again.board,recent);assert.match(bridge.boardSourceNote(again),/마지막 정상/);
+  assert.deepEqual(calls,['no-cache']);
+  for(cached of [stale,{},null]){
+   const missing=await briefsBridge().loadSavedBoard('topic-briefs');
+   assert.equal(missing.board,null);assert.doesNotMatch(bridge.boardSourceNote(missing),/앱을 켠 뒤/);
+  }
+ });
+});
+test('접근 거부 또는 삭제된 공개 자료는 재시도나 브라우저 캐시로 우회하지 않는다', async()=>{
+ for(const status of [401,403,404,410,429]){
+  let calls=0;
+  await withFetch(async()=>{calls++;return {ok:false,status};},async()=>{
+   assert.equal((await briefsBridge().loadSavedBoard('topic-briefs')).board,null);
+   assert.equal(calls,1);
+  });
+ }
+});
 test('최신 정상 저장본을 읽은 뒤 서버·앱 실패 또는 낡은 공개본을 만나도 유지한다', async()=>{
  let app=ok(board()),site=null;
  const bridge=load('lib/boardBridge.ts',{'./bridge':{bridgeCall:async()=>app}});
