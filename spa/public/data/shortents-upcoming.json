@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T23:19:36.503Z",
+ "builtAt": "2026-12-14T23:29:40.077Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 19,
  "candidates": [
   {
-   "keyword": "SK하이닉스 후공정 공장",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 39,
-   "recent20": 13,
-   "press": 37,
-   "firstArticleAt": "2026-12-14T21:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "SK하이닉스, 日 미야기현 후공정 거점 확보 추진",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-14T23:18:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031007"
-    },
-    {
-     "title": "닛케이 \"SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획\"",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-14T23:18:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890700"
-    },
-    {
-     "title": "[속보] SK하이닉스, 일본에 첫 반도체 생산기지 추진…수천억엔 투자전...",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-14T23:16:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894011"
-    }
-   ]
-  },
-  {
-   "keyword": "ai 에이전트",
-   "sources": [
-    "google"
-   ],
-   "articles90": 44,
-   "recent20": 11,
-   "press": 35,
-   "firstArticleAt": "2026-12-14T21:54:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[모닝 리포트] \"SGA솔루션즈, 금융권 망분리 완화·AI 데이터센터 확대 ...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-14T23:16:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261215000042"
-    },
-    {
-     "title": "[모닝 리포트] \"노타, 모두의 AI로 알려질 경쟁력\"…목표가 2만2000원 상...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-14T23:16:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261215000045"
-    },
-    {
-     "title": "\"말하면 AI가 클릭\" 오픈AI 스카이다이브로 컴퓨터 조작 방식 바꾼다",
-     "press": "econovill.com",
-     "publishedAt": "2026-12-14T23:12:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=760814"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 G20 정상회의",
+   "keyword": "AI 투자 우려로 하락",
    "sources": [
     "nate"
    ],
-   "articles90": 34,
-   "recent20": 5,
-   "press": 27,
-   "firstArticleAt": "2026-12-14T21:55:00.000Z",
+   "articles90": 64,
+   "recent20": 16,
+   "press": 53,
+   "firstArticleAt": "2026-12-14T22:00:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "오라클 깜짝 실적에도 AI 투자 불안…코스피 촉각",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-14T23:28:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261215500041"
+    },
+    {
+     "title": "코스피, 美 반도체주 하락 영향 받을까?",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-14T23:26:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317694"
+    },
+    {
+     "title": "[굿모닝 美 증시] AI 투자 우려에 뉴욕증시 일제히 하락…나스닥 1.18%↓...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-14T23:22:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010005766"
+    }
+   ]
+  },
+  {
+   "keyword": "G20 AI 규제 논의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 30,
+   "recent20": 6,
+   "press": 28,
+   "firstArticleAt": "2026-12-14T22:00:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "李 대통령 \"G20 다시 위대하게\"…트럼프 \"아주 좋았다\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-14T23:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657415?sid=100"
+     "title": "이 대통령 \"기술혁신이 구조적 저성장 반전 열쇠…G20과 새 성장의 길 열...",
+     "press": "korea.kr",
+     "publishedAt": "2026-12-14T23:26:00.000Z",
+     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977963&call_from=naver_news"
     },
     {
-     "title": "이재명 대통령, G20서 'AI 넘어 SI 시대' 선언…\"규제 혁파·3대 메가프로...",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-14T23:12:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261215502982?OutUrl=naver"
+     "title": "G20 국제정상들 AI 위협 경고...트럼프의 'SI' 용어 거의 안 써",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-14T23:22:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031008"
     },
     {
-     "title": "李 \"미래 투자와 혁신이 저성장 돌파구…G20을 다시 위대하게\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-14T23:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005365729?sid=100"
+     "title": "트럼프, G20서 인도·베트남과 무역협정…시진핑과 무역휴전 연장 추진",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-14T23:22:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010005763"
     }
    ]
   },
@@ -111,30 +79,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-14T21:59:00.000Z",
+   "articles90": 21,
+   "recent20": 5,
+   "press": 18,
+   "firstArticleAt": "2026-12-14T22:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 엔비디아 中 수출통제 논란에 美반도체 3% 급락 … 삼전닉스 프...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-14T23:10:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550026.html"
+     "title": "[뉴욕증시] AI 규제 우려에 반도체주 급락…나스닥 1.18%↓",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-14T23:20:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095082"
     },
     {
-     "title": "엔비디아 주가 19개월 만에 최저치···반도체주도 부진",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-14T23:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003489045?sid=101"
+     "title": "프리마켓서 삼전·SK하닉 1%대 하락…美 반도체 급락에 오라클도 ‘역부...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-14T23:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064500?sid=105"
     },
     {
-     "title": "뉴욕증시 3대 지수 1%대 하락…엔비디아 3.07%·SK하이닉스 ADR 3.66%↓",
-     "press": "kjdaily.com",
-     "publishedAt": "2026-12-14T23:08:00.000Z",
-     "link": "http://www.kjdaily.com/article.php?aid=1797289529695456276"
+     "title": "삼성전자·SK하이닉스, 프리마켓서 1%대 약세…美 반도체주 급락 여파",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T23:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014383162?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 임명 강행",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 16,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-14T22:01:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "청문보고서 채택 4시간 만에…이 대통령, '순방 중' 임명 강행",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-14T23:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525574?sid=100"
+    },
+    {
+     "title": "[오늘의 사설] \"민심 거스른 '불통 오기'...한준호 임명 강행\"",
+     "press": "nongaek.com",
+     "publishedAt": "2026-12-14T23:22:00.000Z",
+     "link": "http://www.nongaek.com/news/articleView.html?idxno=97853"
+    },
+    {
+     "title": "한준호 신임 행안장관 취임…국무회의 참석 후 현장 행보",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-14T23:22:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095083"
     }
    ]
   },
@@ -143,10 +143,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-14T21:57:00.000Z",
+   "articles90": 13,
+   "recent20": 0,
+   "press": 13,
+   "firstArticleAt": "2026-12-14T22:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -157,49 +157,16 @@
      "link": "https://n.news.naver.com/mnews/article/057/0001982698?sid=100"
     },
     {
-     "title": "北, 한미 NCG 겨냥 “핵활동 가속력”…연말 전원회의 핵 추가조치 예고",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-14T23:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736956?sid=100"
-    },
-    {
      "title": "북 \"한미 NCG가 핵증강 가속\"… 연말 전원회의서 추가 조치 예고",
      "press": "newscj.com",
      "publishedAt": "2026-12-14T23:04:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3457528"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 임명 강행",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-14T21:51:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박지원 “한준호 비판할 수 있지만 대통령 인사권 보호해야” [김은지의...",
-     "press": "sisain.co.kr",
-     "publishedAt": "2026-12-14T23:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/308/0000039105?sid=100"
     },
     {
-     "title": "[아침에 PICK] '한준호 임명' 이해충돌 논란",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-14T23:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657408?sid=100"
-    },
-    {
-     "title": "김재원 \"한준호 강행 李, 행안부로 수사 통제할 듯\"[한판승부]",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-14T23:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004220163?sid=100"
+     "title": "北, 한미 NCG 겨냥 “핵활동 가속력”…연말 전원회의 핵 추가조치 예고",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-14T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736956?sid=100"
     }
    ]
   },
@@ -208,30 +175,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 12,
    "recent20": 3,
-   "press": 9,
+   "press": 12,
    "firstArticleAt": "2026-12-14T22:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김혜경 여사, 멜라니아와 석 달 만에 재회…옆자리서 나란히 오찬",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-14T23:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005619180?sid=100"
+     "title": "김혜경 여사, 이번에도 멜라니아 옆자리…뉴욕 이어 마이애미서도 '나란...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-14T23:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045875?sid=100"
     },
     {
-     "title": "김혜경 여사, G20 정상회의 멜라니아 주최 오찬 행사 참여",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T23:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936329?sid=100"
+     "title": "뉴욕 이어 마이애미서도 멜라니아 옆에 선 김혜경 여사",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-14T23:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692826?sid=100"
     },
     {
-     "title": "김혜경 여사, 멜라니아와 미래세대 교육·기술 협력 논의",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-14T23:00:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3782051"
+     "title": "김혜경 여사, 멜라니아 주최 오찬 참석…석 달 만에 또 ‘센터 옆자리’",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-14T23:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064501?sid=100"
     }
    ]
   },
@@ -242,7 +209,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 3,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-14T22:03:00.000Z",
    "exclusive": false,
@@ -265,38 +232,6 @@
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-14T23:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005856278?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "폭언한 대표 직무정지",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T21:51:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "GC녹십자엠에스, '직원 폭언' 김연근 대표 직무정지…그룹 공식 사과",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-14T22:46:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612150007"
-    },
-    {
-     "title": "김연근 대표 폭언 의혹…GC녹십자MS 직무정지, 피해 직원 보호 의무는",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T22:26:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300980"
-    },
-    {
-     "title": "[뉴스픽] 직원에게 \"죽을래?\" 폭언‥GC녹십자MS 김연근 대표 직무정지",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-14T21:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542138?sid=102"
     }
    ]
   },
@@ -336,7 +271,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1627,
+  "flagged": 1628,
   "matched": 723,
   "avgLeadMin": 660,
   "recent": [
