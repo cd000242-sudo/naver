@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T09:24:16.539Z",
+ "builtAt": "2026-12-14T09:34:22.207Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,63 +8,96 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "조희대 대법원장 탄핵",
+   "keyword": "조희대 대법원장 탄핵소추",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 69,
-   "recent20": 50,
-   "press": 44,
-   "firstArticleAt": "2026-12-14T09:00:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "서명운동에 대학가 릴레이 시위까지…국힘, 曺 탄핵 반대 여론전 확대",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-14T09:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211589?sid=100"
-    },
-    {
-     "title": "서울고법 판사들도 曺 탄핵에 \"깊은 우려와 유감\"…대구고법·대구지법...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-14T09:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045836?sid=102"
-    },
-    {
-     "title": "탄핵반대 집회하는 6.3 청년연대",
-     "press": "ilyo.co.kr",
-     "publishedAt": "2026-12-14T09:22:00.000Z",
-     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=514072"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 임명에 홍익표 보이콧",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 51,
-   "recent20": 6,
-   "press": 37,
-   "firstArticleAt": "2026-12-14T07:55:00.000Z",
+   "articles90": 68,
+   "recent20": 32,
+   "press": 48,
+   "firstArticleAt": "2026-12-14T08:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "민주당, ‘홍익표 청문회’ 파행에 “국민의힘이 국회 인사청문권 무력...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T09:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312814?sid=100"
+     "title": "서울고법 “대법원장 탄핵소추에 깊은 우려와 유감”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-14T09:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839974?sid=100"
     },
     {
-     "title": "“내란·탈옥” “뉴하나회 독재”…한준호 임명에 들끓는 국힘",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T09:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572421?sid=100"
+     "title": "서울고법 판사회의 “대법원장 탄핵소추에 깊은 우려”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-14T09:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312822?sid=102"
+    },
+    {
+     "title": "대구고법 판사들 “대법원장 탄핵소추 의결 깊은 우려”…20명 전원 동...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-14T09:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425239?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한은 국내 생산 금 매입",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 38,
+   "recent20": 9,
+   "press": 35,
+   "firstArticleAt": "2026-12-14T09:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "13년 만에 금테크 재개…한은 550억 어치 샀다",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-14T09:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000549309?sid=101"
+    },
+    {
+     "title": "한은, 국내 생산 금 350㎏ 매입…'실물 금' 13년 만에 매입",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-14T09:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936176?sid=101"
+    },
+    {
+     "title": "한국은행, 13년 만에 실물 금 매입…국내 생산 금 350㎏ 첫 확보",
+     "press": "kado.net",
+     "publishedAt": "2026-12-14T09:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000216988?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 임명 강행에 보이콧",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 38,
+   "recent20": 2,
+   "press": 29,
+   "firstArticleAt": "2026-12-14T08:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국민의힘, 국회 의사일정 전면 보이콧…서명운동·장외투쟁 돌입",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-14T09:30:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612140221?mtm_campaign=naver"
+    },
+    {
+     "title": "국힘, '조희대 탄핵 반대' 서명운동·거리투쟁 전개...국회 전면 보이콧",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-14T09:26:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1144711"
     },
     {
      "title": "李대통령 순방중 한준호 임명강행… 여야 대치 속 정국 시계제로(종합2...",
@@ -75,49 +108,89 @@
    ]
   },
   {
-   "keyword": "방학역 사다리차 전도",
+   "keyword": "서울대 시국선언",
    "sources": [
     "daum"
    ],
-   "articles90": 35,
-   "recent20": 9,
-   "press": 30,
-   "firstArticleAt": "2026-12-14T08:25:00.000Z",
+   "articles90": 36,
+   "recent20": 4,
+   "press": 21,
+   "firstArticleAt": "2026-12-14T08:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 의정부∼창동역 지하철 운행중지…방학역 선로에 사다리차 전도",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-12-14T09:22:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1322393"
+     "title": "“시대적 요구” “빨갱이 나가라”…서울대 ‘조희대 탄핵’ 둘러싸고...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-14T09:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836827?sid=102"
     },
     {
-     "title": "방학역 인근 고가 사디라차 전도…전철 1호선 의정부~창동 양방향 운행...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-14T09:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003166304?sid=102"
+     "title": "'밀쳐 넘어뜨리고, 판넬 부수고'…서울대, 조희대 탄핵 찬반 갈려 '아수...",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-14T09:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002470436?sid=102"
     },
     {
-     "title": "'사다리차 전도' 1호선 의정부∼창동역 운행 중단",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-14T09:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005856200?sid=102"
+     "title": "거리로 나서는 학생들… 3개 대학 공동 시국선언 [대법원장 탄핵소추 후...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-14T09:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182951?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "우리은행 신용대출 한도 축소",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 21,
+   "recent20": 1,
+   "press": 20,
+   "firstArticleAt": "2026-12-14T08:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "우리은행, 신규 신용대출 한도 1000만원으로...\"연말 총량 관리 고삐\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-14T09:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618988?sid=101"
+    },
+    {
+     "title": "우리은행, 신용대출 한도 1억→1000만 원으로 대폭 축소",
+     "press": "busan.com",
+     "publishedAt": "2026-12-14T09:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411783?sid=101"
+    },
+    {
+     "title": "우리은행, 신용대출 한도 1억→1000만원으로 축소… 연말까지 시행",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-14T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211586?sid=101"
     }
    ]
   },
   {
    "keyword": "이상민 징역 9년 확정",
    "sources": [
-    "nate"
+    "signal.bz",
+    "nate",
+    "daum"
    ],
-   "articles90": 20,
+   "articles90": 19,
    "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-14T08:00:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-12-14T08:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "민주 \"이상민, 741일 만의 첫 확정판결...단죄 지체 말라\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-14T09:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446661?sid=100"
+    },
     {
      "title": "비상계엄 선포 이후 741일 만에 내란 유죄 첫 확정…이상민 측 \"매우 부...",
      "press": "mbn.co.kr",
@@ -129,24 +202,180 @@
      "press": "khan.co.kr",
      "publishedAt": "2026-12-14T09:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003488937?sid=110"
+    }
+   ]
+  },
+  {
+   "keyword": "대구고법 사법독립 우려",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 20,
+   "recent20": 7,
+   "press": 16,
+   "firstArticleAt": "2026-12-14T08:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울고법 “대법원장 탄핵소추에 깊은 우려와 유감”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-14T09:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839974?sid=100"
     },
     {
-     "title": "與, 이상민 유죄에 \"확정판결까지 741일…내란 신속 청산해야\"",
+     "title": "대구고법 판사들 “대법원장 탄핵소추 의결 깊은 우려”…20명 전원 동...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-14T09:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425239?sid=102"
+    },
+    {
+     "title": "대구고법·지법 판사들, 조희대 대법원장 탄핵소추에 사법 독립 강조",
+     "press": "kyongbuk.co.kr",
+     "publishedAt": "2026-12-14T09:30:00.000Z",
+     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094295"
+    }
+   ]
+  },
+  {
+   "keyword": "유승민 딸 부정청탁",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-14T08:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유승민 딸 유담, 교수임용 청탁금지법 위반에도 '임용'은 그대로…왜?[...",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-14T09:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001083919?sid=102"
+    },
+    {
+     "title": "\"아무 문제 없다\"던 유승민, 감사원 판단은 달랐다…\"딸 교수 채용 과정...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-14T09:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982634?sid=100"
+    },
+    {
+     "title": "\"유승민 딸, 교수임용 1차심사 6위→2위로…劉 청탁금지법 위반\"(종합)",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-14T09:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016498544?sid=100"
+     "publishedAt": "2026-12-14T09:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016498553?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "차정원 배우",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-14T08:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유독 신비주의 고수…하정우♥차정원, SNS에 결혼 흔적 없는 이유",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-14T09:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788921"
+    },
+    {
+     "title": "황보라·성동일, 하정우♥차정원 결혼식서 제대로 美쳤다..\"환상의 콤비...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-14T09:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003495305"
+    },
+    {
+     "title": "황보라 아들, '큰아빠' 하정우♥차정원 결혼식서 제대로 멋냈네…핑크 ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-14T09:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089908"
+    }
+   ]
+  },
+  {
+   "keyword": "손흥민 10년 1위",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-14T08:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "손흥민, 10년 연속 올해 한국 빛낸 스포츠 스타 1위…지지율 59.2% 압도",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-14T09:28:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436694"
+    },
+    {
+     "title": "손흥민, '올해의 선수' 10년째 1위... 이강인·안세영은 0.3%p 차",
+     "press": "stnsports.co.kr",
+     "publishedAt": "2026-12-14T09:23:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/450/0000155955"
+    },
+    {
+     "title": "'무려 57연승' 역대급 기록 안세영도 제쳤다... 손흥민, 10년 연속 한국...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-14T09:13:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/108/0003495306"
+    }
+   ]
+  },
+  {
+   "keyword": "조명우",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 4,
+   "press": 6,
+   "firstArticleAt": "2026-12-14T08:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조명우, 亞 최초 3쿠션 월드컵 2연속 ‘시즌 우승’ 위업… 올해 18년 만...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-14T09:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015285?sid=102"
+    },
+    {
+     "title": "조명우, 3쿠션 UMB 월드컵 시즌 챔피언 2연패…아시아 최초 기록",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-14T09:20:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300758"
+    },
+    {
+     "title": "조명우, 아시아 선수 첫 2년 연속 UMB 월드컵 시즌 챔피언",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-14T09:18:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/055/0001410457"
     }
    ]
   },
   {
    "keyword": "전남 호샤 감독 선임",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-14T07:56:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-14T08:13:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -171,98 +400,34 @@
    ]
   },
   {
-   "keyword": "한미사이언스 개인정보 유출",
+   "keyword": "한수아 카리나 사진 삭제",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 10,
+   "articles90": 6,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-14T07:59:00.000Z",
-   "exclusive": false,
+   "press": 6,
+   "firstArticleAt": "2026-12-14T08:08:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "한미약품·한미사이언스 뚫렸다…해킹 피해자 수는 '깜깜'",
-     "press": "1conomynews.co.kr",
-     "publishedAt": "2026-12-14T09:02:00.000Z",
-     "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52094"
+     "title": "친구인 게 죄?…한수아, 카리나와 투샷→댓글창까지 닫았다…쏟아지는...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-14T09:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498367"
     },
     {
-     "title": "한미사이언스·한미약품 개인정보 유출⋯주민번호·의료정보 포함 가능...",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-14T08:50:00.000Z",
-     "link": "https://www.viva100.com/article/20261214501349"
+     "title": "[단독] 카리나·한수아, 우리 그냥 친구하게 해주세요..도 넘은 사생활...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-14T09:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005653396"
     },
     {
-     "title": "학력·경력·자소서 다 털렸다…한미약품, 입사지원자 개인정보 유출",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-14T08:48:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261214001257"
-    }
-   ]
-  },
-  {
-   "keyword": "손흥민 10년 연속 1위",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-14T07:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "손흥민, '올해의 선수' 10년째 1위... 이강인·안세영은 0.3%p 차",
-     "press": "stnsports.co.kr",
-     "publishedAt": "2026-12-14T09:23:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/450/0000155955"
-    },
-    {
-     "title": "'무려 57연승' 역대급 기록 안세영도 제쳤다... 손흥민, 10년 연속 한국...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-14T09:13:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/108/0003495306"
-    },
-    {
-     "title": "손흥민, 10년 연속 한국을 빛낸 스포츠 스타 1위",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-14T08:50:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467432"
-    }
-   ]
-  },
-  {
-   "keyword": "조명우",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 4,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T08:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조명우, 3쿠션 UMB 월드컵 시즌 챔피언 2연패…아시아 최초 기록",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T09:20:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300758"
-    },
-    {
-     "title": "조명우, UMB 월드컵 시즌 챔피언 2연패…아시아 당구 새 역사 썼다",
-     "press": "thebilliards.kr",
-     "publishedAt": "2026-12-14T09:18:00.000Z",
-     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32777"
-    },
-    {
-     "title": "조명우, 아시아 선수 첫 2년 연속 UMB 월드컵 시즌 챔피언",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-14T09:18:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/055/0001410457"
+     "title": "'카리나 친구' 한수아, 생일 사진 올렸다가 악플→사진 삭제·댓글창 폐...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-14T08:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000056316"
     }
    ]
   },
@@ -272,12 +437,18 @@
     "nate"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-14T08:02:00.000Z",
+   "firstArticleAt": "2026-12-14T08:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "특검, 김용희 前선관위 사무총장 압수수색…10억 이상 수수 의혹(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-14T09:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016498558?sid=102"
+    },
     {
      "title": "특검, 선관위 前사무총장 자택 압수수색…\"업체에 10억 이상 수수 의심...",
      "press": "newsis.com",
@@ -289,59 +460,28 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-12-14T08:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005777656?sid=102"
-    },
-    {
-     "title": "특검, 前 중앙선관위 사무총장 자택 압색…10억대 금품수수 의혹(종합2...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T08:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344408?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "재가 뜻",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T07:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "천하람 \"한준호 재가, 조희대 탄핵...李 오만 오판, 尹처럼 결국, 일장춘...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-14T09:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123595?sid=100"
-    },
-    {
-     "title": "국힘 \"李, 한준호 임명 꼼수 재가…민심과 전쟁 선포\"(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T09:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382678?sid=100"
-    },
-    {
-     "title": "李, 추가 낙마 부담에 속전속결 재가…국힘 “민심과의 전쟁”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-14T08:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692689?sid=100"
     }
    ]
   },
   {
    "keyword": "문형배",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-14T08:00:00.000Z",
+   "firstArticleAt": "2026-12-14T08:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "문형배 “尹 파면, 설득해 ‘8대0’ 만들어..文 임명해놓고 날 못 믿었나...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-14T09:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572424?sid=100"
+    },
     {
      "title": "문재인 만난 문형배 \"나 못 믿었나\"…뒤늦게 알려진 발언",
      "press": "hankyung.com",
@@ -353,45 +493,6 @@
      "press": "newdaily.co.kr",
      "publishedAt": "2026-12-14T08:26:00.000Z",
      "link": "https://www.newdaily.co.kr/site/data/html/2026/12/14/2026121450332.html"
-    },
-    {
-     "title": "문형배, 문재인에 \"임명해놓고 못믿나…내가 윤석열 파면 8대0 설득\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-14T08:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657326?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "우지원",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T08:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "우지원 둘째 딸, 한예종 무용원 합격…첫째 딸 '미스코리아' 당선 이어...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-14T09:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331182"
-    },
-    {
-     "title": "우지원, 두 딸 연이은 경사…첫째는 미스코리아 진·둘째는 한예종 합격",
-     "press": "segye.com",
-     "publishedAt": "2026-12-14T08:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/022/0004182931"
-    },
-    {
-     "title": "\"눈물겹구나\"…우지원 딸 우나윤, 한예종 합격",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T08:00:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300687"
     }
    ]
   },
@@ -401,7 +502,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-14T08:30:00.000Z",
    "exclusive": true,
@@ -428,73 +529,41 @@
    ]
   },
   {
-   "keyword": "코스피 반등 5100선 회복",
+   "keyword": "재가 뜻",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-14T08:22:00.000Z",
+   "firstArticleAt": "2026-12-14T08:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[증시 인싸잇] 코스피, 저가 매수에 5100선 회복… 코스닥 3%대 급등",
-     "press": "mediawatch.kr",
-     "publishedAt": "2026-12-14T08:54:00.000Z",
-     "link": "https://www.mediawatch.kr/news/article.html?no=262131"
+     "title": "천하람 \"한준호 재가, 조희대 탄핵...李 오만 오판, 尹처럼 결국, 일장춘...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-14T09:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123595?sid=100"
     },
     {
-     "title": "코스피, 5%대 급락 딛고 5100선 회복…외인 매도세에 추세 반등은 '안갯...",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-14T08:52:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733780"
+     "title": "국힘 \"李, 한준호 임명 꼼수 재가…민심과 전쟁 선포\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T09:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014382678?sid=100"
     },
     {
-     "title": "코스피, 중동 긴장 완화에 1.32% 반등…5100선 회복",
-     "press": "industrynews.co.kr",
-     "publishedAt": "2026-12-14T08:22:00.000Z",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91478"
-    }
-   ]
-  },
-  {
-   "keyword": "한성숙 총리 서울보호관찰소 방문",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T08:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "韓총리 \"가정폭력·아동학대범도 전자장치 부착…고강도 대책 추진\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T08:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344456?sid=100"
-    },
-    {
-     "title": "韓총리 \"범죄 대응 획기적 전환해야\"…가정폭력범 전자발찌 추진",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-14T08:26:00.000Z",
-     "link": "https://www.ajunews.com/view/20261214172013877"
-    },
-    {
-     "title": "한성숙 총리 \"가정폭력·아동학대 가해자도 전자장치 부착…격리 추진\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-14T08:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005455128?sid=100"
+     "title": "李, 추가 낙마 부담에 속전속결 재가…국힘 “민심과의 전쟁”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-14T08:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692689?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1545,
+  "flagged": 1553,
   "matched": 658,
   "avgLeadMin": 570,
   "recent": [
