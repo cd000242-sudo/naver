@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T06:53:06.890Z",
+ "builtAt": "2026-12-14T07:03:11.186Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "한준호 강유정 임명 재가",
@@ -16,30 +16,63 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 97,
-   "recent20": 19,
-   "press": 76,
-   "firstArticleAt": "2026-12-14T05:44:00.000Z",
-   "exclusive": true,
+   "articles90": 95,
+   "recent20": 15,
+   "press": 74,
+   "firstArticleAt": "2026-12-14T05:50:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국힘 \"李, 한준호 임명 꼼수 재가…민심과 전쟁 선포·오만의 극치\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T06:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382254?sid=100"
+     "title": "이 대통령, 한준호 행안부 장관 임명…레임덕 위기 속 ‘마이웨이’ 인...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-14T07:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488894?sid=100"
     },
     {
-     "title": "언론 비판 속에 한준호 임명…조희대 탄핵과 대학가 여론",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-14T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139271?sid=100"
+     "title": "범여권도 사퇴 요구했는데 한준호 임명…국민의힘 “정권 치명타” 반발",
+     "press": "busan.com",
+     "publishedAt": "2026-12-14T07:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411736?sid=100"
     },
     {
-     "title": "한준호 재가에 장동혁 \"국민에 대한 선전포고\"",
-     "press": "mhj21.com",
-     "publishedAt": "2026-12-14T06:50:00.000Z",
-     "link": "https://www.mhj21.com/news/articleView.html?idxno=255281"
+     "title": "“한준호 장관 임명 찬성하나?” 국민 1006명에게 물었더니…",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-14T07:00:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1183073"
+    }
+   ]
+  },
+  {
+   "keyword": "모두의 AI 출시",
+   "sources": [
+    "nate",
+    "daum"
+   ],
+   "articles90": 85,
+   "recent20": 33,
+   "press": 54,
+   "firstArticleAt": "2026-12-14T06:27:00.000Z",
+   "exclusive": true,
+   "capped": true,
+   "samples": [
+    {
+     "title": "SKT·KT·카카오 '모두의 AI' 출격···접근성 확대·실생활 사용 중점",
+     "press": "whitepaper.co.kr",
+     "publishedAt": "2026-12-14T07:02:00.000Z",
+     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269730"
+    },
+    {
+     "title": "'모두아이' 띄우는 통신사...'생활 밀착형' AI 에이전트 전면전",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-14T07:02:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005558"
+    },
+    {
+     "title": "‘모두의 AI’ 정식 출시…민·관 합심 통한 에이전틱AI 시대 첫걸음",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-14T07:02:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261214509347?OutUrl=naver"
     }
    ]
   },
@@ -48,13 +81,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 41,
-   "recent20": 6,
-   "press": 34,
-   "firstArticleAt": "2026-12-14T05:25:00.000Z",
+   "articles90": 34,
+   "recent20": 5,
+   "press": 31,
+   "firstArticleAt": "2026-12-14T05:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "선관위 특검, '선거장비 특혜·금품수수' 전 사무총장 압수수색",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-14T06:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561506?sid=102"
+    },
     {
      "title": "특검, ‘금품수수 의혹’ 중앙선관위 전 사무총장 압수수색",
      "press": "kukinews.com",
@@ -66,44 +105,38 @@
      "press": "mbn.mk.co.kr",
      "publishedAt": "2026-12-14T06:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001982599?sid=102"
-    },
-    {
-     "title": "특검, 중앙선관위 前사무총장 압수수색...금품수수 포착",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-14T06:48:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124673"
     }
    ]
   },
   {
-   "keyword": "모두의 AI 무료 출시",
+   "keyword": "정년연장 입법 반대",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 40,
-   "recent20": 15,
-   "press": 29,
-   "firstArticleAt": "2026-12-14T05:24:00.000Z",
-   "exclusive": true,
+   "articles90": 42,
+   "recent20": 2,
+   "press": 30,
+   "firstArticleAt": "2026-12-14T05:40:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전 국민 AI '모두의 AI' 공개…\"모두아이 함께 키우자\"",
-     "press": "getnews.co.kr",
+     "title": "경제6단체 “정년연장 입법 반대… 청년 취업절벽 부른다”",
+     "press": "biz.chosun.com",
      "publishedAt": "2026-12-14T06:52:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890656"
+     "link": "https://n.news.naver.com/mnews/article/366/0001211543?sid=101"
     },
     {
-     "title": "어도비, 메타 AI 에이전트 ‘뮤즈’에 편집 도구 연동…접점 확대",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-14T06:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002252029?sid=105"
+     "title": "경제계 \"12% 위한 정년연장 바람직한가\"…일본식 재고용 대안 제시",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-14T06:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005455056?sid=101"
     },
     {
-     "title": "'모두의 AI' 15일 오전 10시 출시···국민 누구나 AI 사용",
-     "press": "whitepaper.co.kr",
-     "publishedAt": "2026-12-14T06:50:00.000Z",
-     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269729"
+     "title": "경제6단체, 65세 정년연장 반대 성명…“사회적 합의 없이 입법 추진”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-14T06:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769614?sid=102"
     }
    ]
   },
@@ -113,141 +146,114 @@
     "google"
    ],
    "articles90": 30,
-   "recent20": 15,
+   "recent20": 11,
    "press": 28,
-   "firstArticleAt": "2026-12-14T05:27:00.000Z",
+   "firstArticleAt": "2026-12-14T05:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "인스타그램·페이스북·뮤즈, 오류로 먹통…메타 “복구 중”",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-14T06:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003496757?sid=101"
+     "title": "인스타그램·페이스북 동시 장애…메타 5개 서비스서 오류 신고",
+     "press": "kado.net",
+     "publishedAt": "2026-12-14T06:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000216931?sid=102"
     },
     {
-     "title": "인스타·페북에 AI 에이전트 '뮤즈'까지…메타, 글로벌 접속 장애",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T06:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382249?sid=104"
+     "title": "인스타그램·페이스북·왓츠앱 동시 먹통…메타, 대규모 서비스 장애",
+     "press": "smarttoday.co.kr",
+     "publishedAt": "2026-12-14T06:56:00.000Z",
+     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114597"
     },
     {
-     "title": "인스타그램·페이스북 오후 한때 '접속 장애'… 메타 AI 뮤즈까지 오류",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-14T06:48:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612141541128691"
+     "title": "인스타·페북·왓츠앱 접속 차질 및 오류…메타 플랫폼 장애 추정",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-14T06:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657315?sid=101"
     }
    ]
   },
   {
-   "keyword": "홍익표 인사청문회",
+   "keyword": "조희대 탄핵 촉구 대학생들",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 41,
+   "articles90": 26,
    "recent20": 5,
-   "press": 25,
-   "firstArticleAt": "2026-12-14T05:25:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "홍익표 청문회, '한준호 임명 재가'에 파행…野 \"청문회 요식행위 아냐...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T06:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382248?sid=100"
-    },
-    {
-     "title": "홍익표 청문회서 여야 설전…조희대 탄핵·한준호 채택 공방",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-14T06:46:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174067"
-    },
-    {
-     "title": "홍익표 \"北 '조선' 호칭, 사회적 논의·합의 과정 필요\"",
-     "press": "todaykorea.co.kr",
-     "publishedAt": "2026-12-14T06:44:00.000Z",
-     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410252"
-    }
-   ]
-  },
-  {
-   "keyword": "서울중앙지법 부장판사회의 정족수",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 31,
-   "recent20": 0,
-   "press": 25,
-   "firstArticleAt": "2026-12-14T05:24:00.000Z",
+   "press": 21,
+   "firstArticleAt": "2026-12-14T05:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울중앙지법 2차 부장판사회의, 정족수 미달로 산회 … '조희대 탄핵' ...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-14T06:32:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/14/2026121450220.html"
-    },
-    {
-     "title": "서울고법 전체판사회의 시작…중앙지법 부장판사회의는 '정족수 미달' ...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T06:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382131?sid=102"
-    },
-    {
-     "title": "다시 모인 서울중앙지법 부장판사들, \"부당한 탄핵 반대' 원안 유지",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-14T06:20:00.000Z",
-     "link": "https://www.ajunews.com/view/20261214144322123"
-    }
-   ]
-  },
-  {
-   "keyword": "이상민 징역 9년 확정",
-   "sources": [
-    "nate",
-    "daum"
-   ],
-   "articles90": 20,
-   "recent20": 5,
-   "press": 18,
-   "firstArticleAt": "2026-12-14T05:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘언론사 단전·단수 지시’ 이상민 징역 9년 확정… 741일만에 12·3 내...",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-14T06:52:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261214500995"
-    },
-    {
-     "title": "참여연대 \"이상민 내란죄 확정 의미 있지만 재판 지연·형량 문제\"",
+     "title": "찢겨 나간 대자보, 엇갈린 시국선언…曺 탄핵소추에 달아오른 대학가",
      "press": "news1.kr",
-     "publishedAt": "2026-12-14T06:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344082?sid=102"
+     "publishedAt": "2026-12-14T07:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009344172?sid=102"
     },
     {
-     "title": "민주당 \"이상민 징역 9년, 741일 만에 첫 내란죄 확정…사법적 단죄\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-14T06:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005455051?sid=100"
+     "title": "거리로 나선 野, 대학생 설득 나선 與…'조희대 탄핵' 여론전 격화",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-14T06:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618913?sid=100"
+    },
+    {
+     "title": "대구 고교생까지 나섰다…'조희대 탄핵 반대' 깃발 들고 서울 행진(종합...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T06:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009344157?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이상민 징역 9년 확정!",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 23,
+   "recent20": 5,
+   "press": 21,
+   "firstArticleAt": "2026-12-14T05:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'12·3 계엄=내란' 첫 확정판결…尹 우두머리 재판 등 영향줄 듯",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-14T07:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016498187?sid=102"
+    },
+    {
+     "title": "‘언론사 단전·단수’ 이상민 징역 9년…내란혐의 첫 확정 판결",
+     "press": "donga.com",
+     "publishedAt": "2026-12-14T06:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769620?sid=102"
+    },
+    {
+     "title": "大法 '언론사 단전·단수' 이상민 징역 9년 확정 … 李 측 \"尹 사건 전 판...",
+     "press": "queen.co.kr",
+     "publishedAt": "2026-12-14T06:56:00.000Z",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467910"
     }
    ]
   },
   {
    "keyword": "허훈 2라운드 MVP 수상",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-14T05:25:00.000Z",
+   "articles90": 16,
+   "recent20": 5,
+   "press": 16,
+   "firstArticleAt": "2026-12-14T05:35:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "KCC 허훈, 6시즌 만에 프로농구 라운드 MVP",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-14T06:58:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/448/0000657316"
+    },
     {
      "title": "부산 KCC 허훈, 6시즌 만에 프로농구 라운드 MVP",
      "press": "yonhapnewstv.co.kr",
@@ -259,118 +265,17 @@
      "press": "mbn.mk.co.kr",
      "publishedAt": "2026-12-14T06:49:00.000Z",
      "link": "https://m.sports.naver.com/basketball/article/057/0001982596"
-    },
-    {
-     "title": "허훈, 6시즌 만에 라운드 MVP 탈환…부산 KCC 반등 이끈 ‘코트 사령관’",
-     "press": "segye.com",
-     "publishedAt": "2026-12-14T06:48:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/022/0004182911"
-    }
-   ]
-  },
-  {
-   "keyword": "대구지법 대법원장 탄핵 유감",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-14T05:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울고법 전체판사회의 개의…'曺 탄핵 대응' 논의 주목",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T06:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344074?sid=102"
-    },
-    {
-     "title": "서울중앙지법 2차 부장판사회의, 정족수 미달로 산회 … '조희대 탄핵' ...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-14T06:32:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/14/2026121450220.html"
-    },
-    {
-     "title": "다시 모인 서울중앙지법 부장판사들, \"부당한 탄핵 반대' 원안 유지",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-14T06:20:00.000Z",
-     "link": "https://www.ajunews.com/view/20261214144322123"
-    }
-   ]
-  },
-  {
-   "keyword": "김종현 이현주 동거 의혹",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-14T05:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김종현, 이현주와 무슨 사이? 열애설 이어 동거 의혹",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-14T06:36:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612140248"
-    },
-    {
-     "title": "김종현-이현주, 열애설 불거진 이유",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T06:22:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300595"
-    },
-    {
-     "title": "김종현·이현주, 열애설 이어 동거 의혹까지 확산…\"확인 중\"",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-14T06:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089867"
-    }
-   ]
-  },
-  {
-   "keyword": "사기",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-14T05:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유진투자증권, 소비자중심경영 사업자 지정…금융사기 예방 성과 인정",
-     "press": "issuenbiz.com",
-     "publishedAt": "2026-12-14T06:44:00.000Z",
-     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82621"
-    },
-    {
-     "title": "전국 한의원 돌며 사기 행각 벌인 70대 구속",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-14T06:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195427?sid=102"
-    },
-    {
-     "title": "포항시 안전총괄과 사칭한 납품 사기 시도···위조 계약서 주의보",
-     "press": "tk.newdaily.co.kr",
-     "publishedAt": "2026-12-14T06:38:00.000Z",
-     "link": "https://tk.newdaily.co.kr/site/data/html/2026/12/14/2026121450273.html"
     }
    ]
   },
   {
    "keyword": "서울고법 전체판사회의",
    "sources": [
+    "signal.bz",
     "daum"
    ],
    "articles90": 14,
-   "recent20": 2,
+   "recent20": 1,
    "press": 9,
    "firstArticleAt": "2026-12-14T05:59:00.000Z",
    "exclusive": false,
@@ -395,11 +300,172 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014382131?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "이다해 세븐 딸 공개",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-14T05:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이다해·세븐, 생후 14일 차 첫딸 공개 \"본명도 해븐이로\" [스타엿보기]",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-14T06:26:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110359148729"
+    },
+    {
+     "title": "결혼 '3년' 만에 드디어 품에 안았다… 딸 사진 전격 공개한 연예인 부...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-14T06:18:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1183083"
+    },
+    {
+     "title": "‘세븐♥’ 이다해, 생후 14일 딸 공개…“태명도 본명도 해븐” [IS하이...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-14T06:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546748"
+    }
+   ]
+  },
+  {
+   "keyword": "메타 플랫폼 장애 추정",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-14T06:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인스타·페북·왓츠앱 접속 차질 및 오류…메타 플랫폼 장애 추정",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-14T06:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657315?sid=101"
+    },
+    {
+     "title": "[속보] 인스타그램·페이스북 접속 차질…메타 플랫폼 장애 추정",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-14T06:50:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1322332"
+    },
+    {
+     "title": "인스타그램·페이스북 오후 한때 '접속 장애'… 메타 AI 뮤즈까지 오류",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-14T06:48:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612141541128691"
+    }
+   ]
+  },
+  {
+   "keyword": "유성우",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T05:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "밤하늘 수놓는 ‘별똥별 쇼’… 오늘 밤 11시 쌍둥이자리 유성우 절정",
+     "press": "segye.com",
+     "publishedAt": "2026-12-14T06:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182914?sid=103"
+    },
+    {
+     "title": "‘오늘밤 9시부터 소원비세요’…시간당 최대 150개 유성우 쏟아진다",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-14T06:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839930?sid=102"
+    },
+    {
+     "title": "오늘 밤하늘 수놓을 별똥별 쌍둥이 유성우 생중계",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-14T06:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618904?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 대표 활동",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T06:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김민석 “민주파출소 1년간 제보 24만건...허위·조작정보 대응 중요”",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-14T07:00:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74390"
+    },
+    {
+     "title": "김민석, 曺 탄핵 '온라인 여론전' 채비…\"정보 잘 걸러내는 것 중요\"",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-14T06:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003166208?sid=100"
+    },
+    {
+     "title": "김민석 \"曺 탄핵에 온라인서 공방·정보 유통… 잘 걸러야 하는 국면\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T06:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009344025?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "평화의 소녀상 건립 8주년",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T06:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "남종섭 의장, 도의회 평화의소녀상 건립 8주년 맞아 '추모식'",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-14T06:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005856107?sid=102"
+    },
+    {
+     "title": "남종섭 의장, \"인권과 평화적 가치 지키겠다\"⋯'평화의 소녀상' 건립 8주...",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-14T06:30:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044078"
+    },
+    {
+     "title": "남종섭 경기도의회 의장, 평화의 소녀상 건립 8주년 맞아 피해자 추모",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-14T06:14:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030812"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1485,
+  "flagged": 1492,
   "matched": 629,
   "avgLeadMin": 545,
   "recent": [
