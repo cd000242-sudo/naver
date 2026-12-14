@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T13:25:51.429Z",
+ "builtAt": "2026-12-14T13:35:55.701Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,15 +8,15 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "배성재 김다영 득남 산모 건강",
+   "keyword": "배성재 김다영 득남",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 24,
-   "recent20": 4,
+   "recent20": 2,
    "press": 23,
    "firstArticleAt": "2026-12-14T12:14:00.000Z",
    "exclusive": true,
@@ -35,22 +35,55 @@
      "link": "https://n.news.naver.com/mnews/article/215/0001276193?sid=103"
     },
     {
+     "title": "배성재♥김다영, 12일 득남 \"산모와 아이 모두 건강\"",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-14T13:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331189"
+    }
+   ]
+  },
+  {
+   "keyword": "배성재♥김다영, 득남 모두 건강",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 19,
+   "recent20": 0,
+   "press": 18,
+   "firstArticleAt": "2026-12-14T12:14:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
      "title": "'득남' 배성재, 기저귀값 열심히 번다 \"육아휴직 NO\" 열일 예고 [Oh!쎈 이...",
      "press": "osen.co.kr",
      "publishedAt": "2026-12-14T13:06:00.000Z",
      "link": "https://m.entertain.naver.com/article/109/0005653493"
+    },
+    {
+     "title": "배성재♥김다영, 12일 득남 \"산모와 아이 모두 건강\"",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-14T13:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331189"
+    },
+    {
+     "title": "'♥김다영 득남' 배성재, 아빠 된 소감 \"육아휴직 없어..더 열심히 일할...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-14T12:59:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004475147"
     }
    ]
   },
   {
    "keyword": "헌재 조희대 탄핵심판 준비기일",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 17,
+   "articles90": 14,
    "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-14T11:57:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-14T12:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,14 +108,46 @@
    ]
   },
   {
+   "keyword": "법무부 K-ETA 개인정보 유출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-14T12:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "K-ETA 개인정보 유출…수집 항목?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-14T12:58:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300875"
+    },
+    {
+     "title": "‘이번엔 외국인’…법무부 ‘전자여행허가’ 홈페이지서 개인정보 유...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-14T12:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708832?sid=102"
+    },
+    {
+     "title": "개인정보 또 털렸다…이번엔 법무부 ‘전자여행허가’ 사이트",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-14T12:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003489031?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "마레이 3연승 질주",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-14T12:01:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-14T12:09:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -107,137 +172,9 @@
    ]
   },
   {
-   "keyword": "이상민 징역 9년 확정",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-14T11:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대법, 이상민 '언론사 단전·단수' 징역 9년...내란 첫 확정판결",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-14T12:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446729?sid=102"
-    },
-    {
-     "title": "대법원, 이상민 징역 9년…'계엄은 내란' 첫 확정판결",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-14T12:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657376?sid=102"
-    },
-    {
-     "title": "이상민 前 장관 징역 9년 확정…'12·3 내란' 첫 대법원 유죄 판결",
-     "press": "newsbrite.net",
-     "publishedAt": "2026-12-14T12:30:00.000Z",
-     "link": "http://www.newsbrite.net/news/articleView.html?idxno=202129"
-    }
-   ]
-  },
-  {
-   "keyword": "현금",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T12:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "직속상관에게 현금 100만원 건넨 공무원이 처한 상황",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-14T13:22:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1183193"
-    },
-    {
-     "title": "사라지는 버스 ‘현금 결제’…다음 달 전면 확대",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T12:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012313064?sid=101"
-    },
-    {
-     "title": "하숙집·놀이방도 이용료 10만원 넘으면 현금영수증 '의무'",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-14T12:24:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568338"
-    }
-   ]
-  },
-  {
-   "keyword": "MS 장애 인도 항공편 차질",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T12:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "MS 클라우드 '애저' 장애로 인도 인디고항공 1000편 운행차질",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-14T12:36:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893967"
-    },
-    {
-     "title": "MS 클라우드 먹통에 인도 최대 항공사 900여편 운항 차질",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-14T12:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971391?sid=104"
-    },
-    {
-     "title": "MS 애저 장애에 인도 인디고항공 986편 차질",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-14T12:14:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261214500698"
-    }
-   ]
-  },
-  {
-   "keyword": "도심",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T12:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대구평화공원 15일 시민 품으로… 미군 반환 부지 도심 휴식처 개방",
-     "press": "ksmnews.co.kr",
-     "publishedAt": "2026-12-14T12:46:00.000Z",
-     "link": "https://www.ksmnews.co.kr/news/view.php?idx=633427"
-    },
-    {
-     "title": "150년 철도 기지가 도심 명소로…도쿄서 찾은 서울 대개조 해법",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-14T12:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657382?sid=102"
-    },
-    {
-     "title": "애 안 낳는 中, 도심 유치원 → 요양원으로 속속 변신 [차이나픽]",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-14T12:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736892?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "김종현♥이현주, 동거설 부인",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
@@ -268,44 +205,56 @@
    ]
   },
   {
-   "keyword": "남유정 우울 지수 고백",
+   "keyword": "오은영 결혼 지옥",
    "sources": [
     "daum"
    ],
    "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T12:44:00.000Z",
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-14T12:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘그룹 탈퇴·공개 연애 결별’ 남유정, 높은 우울 지수 고백 “혼자 있...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-14T12:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005653491"
-    },
-    {
-     "title": "남유정, '롤린' 역주행이 독 됐나…\"4년 전 스트레스·우울 지수 높았다...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-14T12:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004475146"
-    },
-    {
-     "title": "'이규한과 결별' 남유정 \"우울 지수 높게 나왔다\"..혼자가 편해진 이유...",
+     "title": "'결혼지옥' 멍투성이 아내 \"남편, 발로 차고 목 졸라..경찰만 4번 출동\"...",
      "press": "starnewskorea.com",
-     "publishedAt": "2026-12-14T12:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495345"
+     "publishedAt": "2026-12-14T13:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003495349"
+    },
+    {
+     "title": "'결혼지옥' 남편, 아픈 아내에 \"너 죽으라고 난폭 운전한다\"..장화까지 ...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-14T13:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003495348"
+    },
+    {
+     "title": "달리는 차에서 폭언·욕설…\"폭행에 고막 파열\"vs\"오해\"(결혼 지옥) [TV캡...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-14T12:32:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110363840497"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1610,
-  "matched": 710,
-  "avgLeadMin": 617,
+  "flagged": 1613,
+  "matched": 712,
+  "avgLeadMin": 615,
   "recent": [
+   {
+    "keyword": "남유정 우울 지수 고백",
+    "hitKeyword": "남유정 우울 지수 고백",
+    "hitAt": "2026-12-14T22:30:00+09:00",
+    "leadMin": 14
+   },
+   {
+    "keyword": "현금",
+    "hitKeyword": "무인 옷가게 현금 화제",
+    "hitAt": "2026-12-14T22:30:00+09:00",
+    "leadMin": 4
+   },
    {
     "keyword": "이용철 법무부 장관 답변",
     "hitKeyword": "법무부 홈페이지 해킹",
@@ -353,18 +302,6 @@
     "hitKeyword": "쌍둥이자리 별똥별 관측",
     "hitAt": "2026-12-14T22:00:00+09:00",
     "leadMin": 24
-   },
-   {
-    "keyword": "왕중왕전 우승 서승재-김원호 귀국",
-    "hitKeyword": "안세영 왕중왕전 탈락",
-    "hitAt": "2026-12-14T21:30:00+09:00",
-    "leadMin": 468
-   },
-   {
-    "keyword": "배드민턴 왕중왕전 우승 귀국한 서승재-김원호",
-    "hitKeyword": "안세영 왕중왕전 탈락",
-    "hitAt": "2026-12-14T21:30:00+09:00",
-    "leadMin": 448
    }
   ]
  }
