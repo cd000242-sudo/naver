@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T15:26:36.211Z",
+ "builtAt": "2026-12-14T15:36:40.379Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "문근영 코로나19 확진",
+   "keyword": "이재명 G20 정상회의",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-14T13:58:00.000Z",
-   "exclusive": false,
+   "articles90": 30,
+   "recent20": 11,
+   "press": 11,
+   "firstArticleAt": "2026-12-14T14:30:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'정평♥' 문근영, 어쩌다 '생방송' 불참했나...알고보니 '코로나 확진' ...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-14T15:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005653529"
+     "title": "이틀간 '트럼프 쇼'…G20 정상회의 美마이애미서 개막",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-14T15:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016498780?sid=104"
     },
     {
-     "title": "문근영, '우발라2' 생방송 당일 코로나19 확진 아쉬움..\"연습 많이 했는...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-14T14:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495355"
+     "title": "입장하는 이재명 대통령",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T15:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014382914?sid=100"
     },
     {
-     "title": "문근영, 코로나19 확진으로 '우발라2' 파이널 생방송 불참",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-14T14:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000643871"
+     "title": "이재명 대통령, G20 정상회의 참석",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T15:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014382913?sid=100"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "daum"
    ],
    "articles90": 8,
-   "recent20": 4,
+   "recent20": 2,
    "press": 8,
    "firstArticleAt": "2026-12-14T14:12:00.000Z",
    "exclusive": false,
@@ -75,17 +75,55 @@
    ]
   },
   {
+   "keyword": "문근영 코로나19 확진",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-14T14:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'정평♥' 문근영, 어쩌다 '생방송' 불참했나...알고보니 '코로나 확진' ...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-14T15:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005653529"
+    },
+    {
+     "title": "문근영, '우발라2' 생방송 당일 코로나19 확진 아쉬움..\"연습 많이 했는...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-14T14:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003495355"
+    },
+    {
+     "title": "문근영, 코로나19 확진으로 '우발라2' 파이널 생방송 불참",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-14T14:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000643871"
+    }
+   ]
+  },
+  {
    "keyword": "헌재 조희대 탄핵심판 준비기일",
    "sources": [
     "nate"
    ],
    "articles90": 6,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-14T14:02:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-14T14:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "헌재, 조희대 탄핵 심판 속도 낸다…29일 첫 심리",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-14T15:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572515?sid=102"
+    },
     {
      "title": "[사설] 첫 회의 연 헌재, 눈치보지 말고 신속·엄정하게 결론내야",
      "press": "joongang.co.kr",
@@ -97,12 +135,6 @@
      "press": "ppss.kr",
      "publishedAt": "2026-12-14T15:15:00.000Z",
      "link": "https://www.ppss.kr/news/articleView.html?idxno=326593"
-    },
-    {
-     "title": "헌재, 조희대 탄핵심판 시동…'재판관 회피' 변수 등장",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-14T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561635?sid=102"
     }
    ]
   },
@@ -112,7 +144,7 @@
     "google"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-14T15:00:00.000Z",
    "exclusive": false,
@@ -144,7 +176,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-14T14:10:00.000Z",
    "exclusive": false,
@@ -169,11 +201,43 @@
      "link": "https://m.entertain.naver.com/article/311/0002089948"
     }
    ]
+  },
+  {
+   "keyword": "이상민 징역 9년 확정",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T14:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘언론사 단전·단수’ 이상민 징역 9년…내란 첫 유죄 확정",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-14T15:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572490?sid=102"
+    },
+    {
+     "title": "[사설]대법, 이상민 징역 9년… ‘12·3’ 2년 만의 첫 ‘내란죄’ 확정...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-14T14:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769714?sid=110"
+    },
+    {
+     "title": "이상민 징역 9년 확정…741일 만에 내란 사건 첫 결론",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-14T14:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012313138?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1623,
+  "flagged": 1624,
   "matched": 708,
   "avgLeadMin": 602,
   "recent": [
