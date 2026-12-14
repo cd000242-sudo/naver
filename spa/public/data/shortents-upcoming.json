@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T21:28:55.424Z",
+ "builtAt": "2026-12-14T21:38:59.718Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,79 @@
  "measured": 25,
  "candidates": [
   {
+   "keyword": "수입물가 하락",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 26,
+   "recent20": 0,
+   "press": 26,
+   "firstArticleAt": "2026-12-14T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국제유가 급락에 11월 수입물가 4.1%↓…두 달 연속 하락",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-14T21:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000549338?sid=101"
+    },
+    {
+     "title": "국제유가 하락세에 11월 수출 물가 전월 대비 약세",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-14T21:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446799?sid=101"
+    },
+    {
+     "title": "국제유가 급락에 수입물가 4.1%↓…수출물량은 역대 최대 45%↑",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-14T21:04:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261214516423?OutUrl=naver"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 G20 정상회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 21,
+   "recent20": 6,
+   "press": 17,
+   "firstArticleAt": "2026-12-14T20:13:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "G20 정상회의 美 마이애미서 개막… 트럼프·시진핑 무역휴전 연장 담판",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-14T21:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211622?sid=104"
+    },
+    {
+     "title": "G20서 AI 규제 온도차…영국, 내년 국제협약 추진",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-14T21:32:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261215500022"
+    },
+    {
+     "title": "G20 정상들, AI 위험성 경고…트럼프 ‘SI’ 구상과 온도차",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-14T21:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425347?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "한준호 임명 강행",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-14T20:00:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-14T20:10:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -43,34 +108,67 @@
    ]
   },
   {
+   "keyword": "경제",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 7,
+   "press": 8,
+   "firstArticleAt": "2026-12-14T21:17:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[AI 프리즘] \"미국 AI 거품 꺼지면 중국 경제도 흔들린다\"··· 'AI 속도조...",
+     "press": "wikileaks-kr.org",
+     "publishedAt": "2026-12-14T21:34:00.000Z",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196247"
+    },
+    {
+     "title": "트럼프 “관세로 역사적 경제 호황”…시진핑 “보호주의로 경쟁력 못 ...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-14T21:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836873?sid=104"
+    },
+    {
+     "title": "AI 거품에 에너지 공급 위기 겹쳐…\"증시 넘어 세계 경제로 확산\"",
+     "press": "tokenpost.kr",
+     "publishedAt": "2026-12-14T21:34:00.000Z",
+     "link": "https://www.tokenpost.kr/news/cryptocurrency/455109"
+    }
+   ]
+  },
+  {
    "keyword": "12·3 내란",
    "sources": [
     "google"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-14T20:01:00.000Z",
+   "firstArticleAt": "2026-12-14T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "741일 만에 '내란' 확정판결‥남은 재판 잣대는?",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-14T21:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542124?sid=102"
+    },
+    {
+     "title": "‘내란’ 첫 확정 판결…이상민 징역 9년 확정",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-14T21:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012313201?sid=102"
+    },
     {
      "title": "'내란' 첫 확정…'단전·단수' 이상민 징역 9년",
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-14T21:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001410542?sid=102"
-    },
-    {
-     "title": "한덕수 '내란' 혐의 파기환송심 오늘 시작…대법서 일부 무죄 취지 파기",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014383048?sid=102"
-    },
-    {
-     "title": "'내란중요임무' 한덕수 전 국무총리, 오늘 파기환송심 시작",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344792?sid=102"
     }
    ]
   },
@@ -80,7 +178,7 @@
     "daum"
    ],
    "articles90": 6,
-   "recent20": 5,
+   "recent20": 3,
    "press": 5,
    "firstArticleAt": "2026-12-14T21:00:00.000Z",
    "exclusive": false,
@@ -107,34 +205,66 @@
    ]
   },
   {
-   "keyword": "경제",
+   "keyword": "이상민 징역 9년 확정",
    "sources": [
-    "google"
+    "daum"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-14T21:04:00.000Z",
+   "firstArticleAt": "2026-12-14T21:00:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "트럼프 “관세로 경제 호황” 시진핑 “무역 자유화해야” 신경전",
-     "press": "sedaily.com",
+     "title": "‘내란’ 첫 확정 판결…이상민 징역 9년 확정",
+     "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-14T21:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692797?sid=104"
+     "link": "https://n.news.naver.com/mnews/article/056/0012313201?sid=102"
     },
     {
-     "title": "G20 회의 참석…\"트럼프 개혁으로 미 경제성장\"",
+     "title": "'내란' 첫 확정…'단전·단수' 이상민 징역 9년",
      "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-14T21:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410544?sid=100"
+     "publishedAt": "2026-12-14T21:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410542?sid=102"
     },
     {
-     "title": "경제6단체 \"정년 연장 입법 추진 중단해야\"",
+     "title": "이상민 징역 9년 확정‥\"계엄 이어가려 지시\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-14T21:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542118?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 정부 AI 해킹",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T20:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "나사부터 핵시설까지…미 정부 AI 해킹 비상",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T21:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936299?sid=101"
+     "publishedAt": "2026-12-14T21:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936314?sid=104"
+    },
+    {
+     "title": "인스타 먹통·하늘길 마비에 AI 해킹 공습까지…지구촌 덮친 '디지털 스...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014383053?sid=105"
+    },
+    {
+     "title": "미국 정부기관 80여곳 AI 해킹당했다…NASA·핵 연구시설도 표적",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-14T20:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064489?sid=105"
     }
    ]
   },
@@ -143,10 +273,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T20:02:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-14T20:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -176,7 +306,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-14T20:58:00.000Z",
    "exclusive": false,
@@ -201,14 +331,52 @@
      "link": "https://n.news.naver.com/mnews/article/277/0005856237?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "김연근 GC녹십자MS 대표 폭언",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T20:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "녹십자MS 대표, 직원에 폭언·욕설 논란",
+     "press": "segye.com",
+     "publishedAt": "2026-12-14T21:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183091?sid=102"
+    },
+    {
+     "title": "GC녹십자MS 대표 직무정지",
+     "press": "smedaily.co.kr",
+     "publishedAt": "2026-12-14T21:00:00.000Z",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367506"
+    },
+    {
+     "title": "GC녹십자MS 대표 '직무정지'…직무대행 김원기",
+     "press": "dailymedi.com",
+     "publishedAt": "2026-12-14T20:46:00.000Z",
+     "link": "https://dailymedi.com/news/news_view.php?wr_id=943675"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1619,
+  "flagged": 1620,
   "matched": 713,
   "avgLeadMin": 627,
   "recent": [
+   {
+    "keyword": "김어준",
+    "hitKeyword": "김어준 이순채 발언",
+    "hitAt": "2026-12-15T06:30:00+09:00",
+    "leadMin": 796
+   },
    {
     "keyword": "조희대 직무정지 효력 정지 신청",
     "hitKeyword": "녹십자MS 대표 직무정지",
@@ -262,12 +430,6 @@
     "hitKeyword": "트럼프 G20 사익 논란",
     "hitAt": "2026-12-15T06:00:00+09:00",
     "leadMin": 1340
-   },
-   {
-    "keyword": "트럼프 이재명 대통령 만날 것",
-    "hitKeyword": "트럼프 G20 사익 논란",
-    "hitAt": "2026-12-15T06:00:00+09:00",
-    "leadMin": 1320
    }
   ]
  }
