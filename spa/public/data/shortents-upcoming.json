@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-13T23:50:14.723Z",
+ "builtAt": "2026-12-14T00:00:19.201Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "이 대통령 마이애미 도착 G20 참석",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 42,
-   "recent20": 3,
-   "press": 35,
-   "firstArticleAt": "2026-12-13T22:21:00.000Z",
+   "articles90": 33,
+   "recent20": 2,
+   "press": 30,
+   "firstArticleAt": "2026-12-13T22:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 “알래스카 LNG, 한미 검토 착수한 것…상업적 합리성 확인돼...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-13T23:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424739?sid=100"
+    },
     {
      "title": "李대통령, 美 마이애미 도착...트럼프와 양자회담 성사되나",
      "press": "joongangenews.com",
@@ -33,12 +39,6 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-13T23:39:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001541895?sid=100"
-    },
-    {
-     "title": "李 지지율 33%·민주 31%…대통령·여당 나란히 취임 후 최저[리얼미터]",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-13T23:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424730?sid=100"
     }
    ]
   },
@@ -51,27 +51,27 @@
    "articles90": 29,
    "recent20": 8,
    "press": 26,
-   "firstArticleAt": "2026-12-13T22:30:00.000Z",
+   "firstArticleAt": "2026-12-13T22:45:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "“AI확산으로, 기업의 장기적 가치 높일 ‘브랜드 마케팅’ 부활중”",
-     "press": "datanews.co.kr",
-     "publishedAt": "2026-12-13T23:48:00.000Z",
-     "link": "http://www.datanews.co.kr/news/article.html?no=148115"
+     "title": "이스트소프트, PC 설치형 AI 에이전트 '알비서' 출시…에이전트 경쟁 가...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-13T23:58:00.000Z",
+     "link": "https://www.ajunews.com/view/20261214084111461"
     },
     {
-     "title": "[AI 모닝브리핑] 애플 15종 이상 쏟아낸다…‘시리 안경’ 내년 6월 첫선",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-12-13T23:44:00.000Z",
-     "link": "http://coinreaders.com/278416"
+     "title": "AI 반도체 슈퍼사이클 끝났나...'5천피' 이번 주 안착 시험대 올라",
+     "press": "job-post.co.kr",
+     "publishedAt": "2026-12-13T23:56:00.000Z",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=244829"
     },
     {
-     "title": "카시카리 연은총재 \"AI, 닷컴 때와 달라\"…'거품론' 반박",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-13T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454717?sid=104"
+     "title": "행정기관 들쑤시는 'AI 선무당'… 공무원들 '죽을맛'",
+     "press": "dynews.co.kr",
+     "publishedAt": "2026-12-13T23:56:00.000Z",
+     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878282"
     }
    ]
   },
@@ -80,30 +80,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 5,
-   "press": 26,
-   "firstArticleAt": "2026-12-13T22:21:00.000Z",
+   "articles90": 26,
+   "recent20": 6,
+   "press": 24,
+   "firstArticleAt": "2026-12-13T22:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "유승민, 딸 교수 채용 감사 결과에 \"부정청탁 한 적 없다\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-13T23:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424737?sid=100"
+     "title": "감사원 “유승민, 딸 교수 채용과정서 부정청탁”...위법·부당 사항 7건...",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-13T23:54:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328146/?sc=Naver"
+    },
+    {
+     "title": "2위 합격 유승민 딸 유담, '제대로 채점하니' 6위...감사원 '부정청탁' ...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-13T23:52:00.000Z",
+     "link": "https://www.insight.co.kr/news/585982"
     },
     {
      "title": "유승민 “기획된 정치보복”…감사원 ‘딸 교수 임용 부정청탁’ 결론...",
      "press": "donga.com",
      "publishedAt": "2026-12-13T23:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003769510?sid=100"
-    },
-    {
-     "title": "유승민, ‘딸 임용 부정청탁’ 감사원 결과에 “기획된 정치보복…무죄...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-13T23:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488789?sid=100"
     }
    ]
   },
@@ -140,131 +140,99 @@
    ]
   },
   {
-   "keyword": "차정원 배우",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 17,
-   "recent20": 6,
-   "press": 11,
-   "firstArticleAt": "2026-12-13T22:29:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"SNS 업로드 삼가달라\" 했는데..하정우♥차정원 결혼식, 현장 공개됐다...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-13T23:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495193"
-    },
-    {
-     "title": "고현정, 하정우♥차정원 결혼식서 민폐 하객 등극…이렇게 예쁘게 하고...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-13T23:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089738"
-    },
-    {
-     "title": "고현정, 앙상한 발목 가렸나…하정우♥차정원 결혼식 '노출 제로' 롱드...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-13T23:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004474939"
-    }
-   ]
-  },
-  {
    "keyword": "약",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 8,
-   "recent20": 8,
-   "press": 7,
-   "firstArticleAt": "2026-12-13T23:44:00.000Z",
-   "exclusive": true,
-   "capped": true,
+   "articles90": 4,
+   "recent20": 4,
+   "press": 4,
+   "firstArticleAt": "2026-12-13T23:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
    "samples": [
     {
-     "title": "현대건설, 불가리아 원전 추가 설계 계약…유럽 공략 가속",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-13T23:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736440?sid=101"
+     "title": "[인터뷰]가이아비티 강윤경 대표 \"AI 신약개발, 출발점도 목적도 환자\"",
+     "press": "press9.kr",
+     "publishedAt": "2026-12-13T23:58:00.000Z",
+     "link": "http://www.press9.kr/news/articleView.html?idxno=88235"
     },
     {
-     "title": "경기도농수산진흥원 지원 업체, 부산국제수산엑스포서 12억7000만원 계약",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-13T23:46:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030405"
+     "title": "현대건설, 불가리아 코즐로두이 원전 7·8호기 추가 설계 계약 체결",
+     "press": "inthenews.co.kr",
+     "publishedAt": "2026-12-13T23:58:00.000Z",
+     "link": "https://www.inthenews.co.kr/news/article.html?no=95856"
     },
     {
-     "title": "샵풀무원 고객 약 57만명 개인정보 유출…공동현관 비밀번호도 포함",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-13T23:46:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231157"
+     "title": "스틱인베·미리캐피탈, 유수홀딩스 인수 본계약… 2867억 들여 상폐 추진",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-13T23:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211384?sid=101"
     }
    ]
   },
   {
-   "keyword": "김선근 인간극장 7억 빚",
+   "keyword": "미국 중간선거 하원 의석 확정",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
+   "articles90": 4,
+   "recent20": 2,
    "press": 4,
    "firstArticleAt": "2026-12-13T22:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김선근 7억 빚 들은 아내, 취직하고 알바까지 “헤어질 각오도 했는데”...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-13T23:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001197054"
+     "title": "[그래픽] 미국 중간선거 결과",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-13T23:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016496656?sid=104"
     },
     {
-     "title": "김선근 “투자 실패+청약 당첨=빚 7억원, 결국 KBS 퇴사” (인간극장)",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-13T23:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001197051"
+     "title": "美 중간선거 하원 의석 최종 확정…민주당 260석 vs 공화당 175석",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-13T23:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064286?sid=104"
     },
     {
-     "title": "'인간극장' 42세 아나운서 출신 김선근, 소속사 공중분해+7억 빚",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-13T22:56:00.000Z",
-     "link": "http://www.joynews24.com/view/2036828"
+     "title": "미국 중간선거 39일 만에 마무리…공화 175석·민주 260석",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-13T23:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982526?sid=104"
     }
    ]
   },
   {
-   "keyword": "정년 65세 연장 이득",
+   "keyword": "우리들의 발라드",
    "sources": [
-    "nate"
+    "google"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-12-13T22:28:00.000Z",
+   "firstArticleAt": "2026-12-13T23:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"정년 65세 연장, 근로자·은퇴자 모두 이득\"…한은 보고서",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-13T22:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123537?sid=101"
+     "title": "'우리들의 발라드 2' 오늘(14일) 파이널 생방송, 최종 우승자 탄생",
+     "press": "stardailynews.co.kr",
+     "publishedAt": "2026-12-13T23:48:00.000Z",
+     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604447"
     },
     {
-     "title": "한은 “정년 65세로 늘리면 근로자·은퇴자 모두 이득”···한은·학계...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-13T22:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003488781?sid=101"
+     "title": "[오늘종영] '우리들의 발라드2' TOP6, 최종 우승 겨룬다…파이널 생방송",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-13T23:42:00.000Z",
+     "link": "http://www.joynews24.com/view/2036840"
     },
     {
-     "title": "[속보] 한은 \"정년 65세로 늘리면 근로자·은퇴자 모두 이득\"",
-     "press": "busan.com",
-     "publishedAt": "2026-12-13T22:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001411623?sid=102"
+     "title": "우리들의발라드2, 톱6 우승자 공개",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-13T23:36:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612140102"
     }
    ]
   },
@@ -274,13 +242,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 3,
+   "articles90": 14,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-13T22:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "사흘 연속 경제현장 찾은 김정은…양곡공장서 '가공 현대화' 강조",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-13T23:50:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094564"
+    },
     {
      "title": "김정은, 황북도 양곡가공공장 현지지도…“보관·가공 과학화”",
      "press": "news.kbs.co.kr",
@@ -292,19 +266,13 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-13T23:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002446295?sid=100"
-    },
-    {
-     "title": "김정은 \"우리식 양곡 관리 및 가공조종체계 확립\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-13T22:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342638?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1418,
+  "flagged": 1419,
   "matched": 620,
   "avgLeadMin": 549,
   "recent": [
