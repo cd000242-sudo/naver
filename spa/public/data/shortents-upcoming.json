@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T09:44:26.526Z",
+ "builtAt": "2026-12-14T09:54:29.937Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,28 +11,156 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "조희대 대법원장 탄핵소추",
+   "keyword": "조희대 탄핵심판",
    "sources": [
     "daum"
    ],
-   "articles90": 69,
-   "recent20": 35,
-   "press": 53,
-   "firstArticleAt": "2026-12-14T09:05:00.000Z",
-   "exclusive": false,
-   "capped": true,
+   "articles90": 56,
+   "recent20": 17,
+   "press": 48,
+   "firstArticleAt": "2026-12-14T09:09:00.000Z",
+   "exclusive": true,
+   "capped": false,
    "samples": [
     {
-     "title": "‘조희대 탄핵’ 두고 소동 빚어진 서울대…찬반 몸싸움까지",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-14T09:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003166310?sid=102"
+     "title": "헌재 “조희대 탄핵심판 29일 오후 3시 첫 변론준비기일” [세상&]",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-14T09:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736864?sid=102"
     },
     {
-     "title": "전국 대학 총학생회 연대체 \"헌재, 조희대 탄핵 독립·공정하게 심판해...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-14T09:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005856206?sid=102"
+     "title": "일선 판사들 “조희대 탄핵소추 우려·유감·반대”…잇단 입장 표명",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-14T09:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488945?sid=102"
+    },
+    {
+     "title": "전국총학생회協 \"曺탄핵심판 독립적·공정하게...헌재 결정 존중해야\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-14T09:52:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789735"
+    }
+   ]
+  },
+  {
+   "keyword": "1호선",
+   "sources": [
+    "google"
+   ],
+   "articles90": 51,
+   "recent20": 3,
+   "press": 38,
+   "firstArticleAt": "2026-12-14T08:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "철로 덮친 사다리차…의정부~창동역 지하철 1호선 운행중지(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014382726?sid=101"
+    },
+    {
+     "title": "[속보]1호선 의정부~창동 운행 중단…이삿짐 사다리차 선로로 넘어져",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-14T09:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370689?sid=102"
+    },
+    {
+     "title": "퇴근길 1호선 의정부~창동 운행 중단… 사다리차 전도",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-14T09:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708812?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "방학역 사다리차 전도",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 38,
+   "recent20": 2,
+   "press": 31,
+   "firstArticleAt": "2026-12-14T08:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "방학역 인근 사다리차 전도...지하철 일부 구간 통제",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-14T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446674?sid=102"
+    },
+    {
+     "title": "퇴근길 1호선 의정부~창동 운행 중단… 사다리차 전도",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-14T09:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708812?sid=102"
+    },
+    {
+     "title": "방학역 선로 사다리차 전도…의정부~창동역 운행중단",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-14T09:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936177?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한은, 국내 금 350㎏ 매입",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 30,
+   "recent20": 5,
+   "press": 29,
+   "firstArticleAt": "2026-12-14T09:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한은, 13년 만에 실물 金 샀다…국내산 350㎏ 확보",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-14T09:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276172?sid=101"
+    },
+    {
+     "title": "한은, 국내 생산 금 350㎏ 첫 매입…13년 만에 실물 금 매입",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-14T09:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410460?sid=101"
+    },
+    {
+     "title": "한은, 13년 만에 실물 金 매입…국내산 550억 원 어치",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-14T09:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657350?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "서울고법 재판독립 위협 시도",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 24,
+   "recent20": 7,
+   "press": 22,
+   "firstArticleAt": "2026-12-14T08:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울고법도 '曺탄핵' 유감 표명…\"재판독립 위협 결코 용인못해\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-14T09:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016498565?sid=102"
+    },
+    {
+     "title": "서울고법 등 판사들 '대법원장 탄핵' 우려·유감‥중앙지법 '정족수 미...",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-14T09:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542048?sid=102"
     },
     {
      "title": "서울고법 판사들 \"대법원장 탄핵소추 깊은 우려와 유감\"",
@@ -43,98 +171,34 @@
    ]
   },
   {
-   "keyword": "방학역 사다리차 전도",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 37,
-   "recent20": 2,
-   "press": 30,
-   "firstArticleAt": "2026-12-14T08:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "방학역 선로 사다리차 전도…의정부~창동역 운행중단",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936177?sid=102"
-    },
-    {
-     "title": "서울 도봉구서 사다리차 전도… 전철 1호선 일부 운행 중단",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-12-14T09:26:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1322397"
-    },
-    {
-     "title": "[속보] 의정부∼창동역 지하철 운행중지…방학역 선로에 사다리차 전도",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-12-14T09:22:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1322393"
-    }
-   ]
-  },
-  {
-   "keyword": "한은, 국내 금 350㎏ 매입",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 28,
-   "recent20": 4,
-   "press": 27,
-   "firstArticleAt": "2026-12-14T09:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한은, 국내 생산 금 350㎏ 첫 매입‥13년 만에 실물 금 매입",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-14T09:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542047?sid=101"
-    },
-    {
-     "title": "한은, 13년만 金 350㎏ 다시 샀다…단순 시세로 553.8억원 상당(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T09:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382706?sid=101"
-    },
-    {
-     "title": "한은, 13년 만에 실물 금 매입…국내 생산 350㎏ 확보",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-14T09:34:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324180&inflow=N"
-    }
-   ]
-  },
-  {
    "keyword": "한준호 임명 강행에 보이콧",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
+   "articles90": 29,
    "recent20": 4,
-   "press": 24,
-   "firstArticleAt": "2026-12-14T08:15:00.000Z",
+   "press": 22,
+   "firstArticleAt": "2026-12-14T08:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국민의힘 “국회 의사일정 전면 보이콧…거리에서 국민과 투쟁”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-14T09:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312827?sid=100"
+    },
+    {
+     "title": "국힘, '조희대 탄핵' 현장 투쟁…국회 일정 전면 보이콧 의지 재확인",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-14T09:50:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467446"
+    },
     {
      "title": "“공소취소 위한 연성내란 탈옥 절차”… 野, 韓 임명에 향후 청문회 보...",
      "press": "kmib.co.kr",
      "publishedAt": "2026-12-14T09:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/005/0001891176?sid=100"
-    },
-    {
-     "title": "한준호 임명 강행으로 홍익표 인사청문회 파행",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-14T09:36:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781663"
-    },
-    {
-     "title": "국민의힘, 국회 의사일정 전면 보이콧…서명운동·장외투쟁 돌입",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-14T09:30:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612140221?mtm_campaign=naver"
     }
    ]
   },
@@ -143,30 +207,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 5,
-   "press": 17,
+   "articles90": 26,
+   "recent20": 6,
+   "press": 21,
    "firstArticleAt": "2026-12-14T08:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울·대구 법원 판사들, ‘조희대 탄핵’ 잇단 우려…“재판독립 위협...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-14T09:38:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612140223?mtm_campaign=naver"
+     "title": "대구고법 판사 전원, 조희대 대법원장 탄핵소추에 ‘깊은 우려’ 결의",
+     "press": "segye.com",
+     "publishedAt": "2026-12-14T09:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004182963?sid=102"
     },
     {
-     "title": "서울고법 “대법원장 탄핵소추에 깊은 우려와 유감”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-14T09:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839974?sid=100"
+     "title": "일선 판사들 “조희대 탄핵소추 우려·유감·반대”…잇단 입장 표명",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-14T09:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488945?sid=102"
     },
     {
-     "title": "대구고법 판사들 “대법원장 탄핵소추 의결 깊은 우려”…20명 전원 동...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T09:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425239?sid=102"
+     "title": "대구고법 판사들 만장일치로 \"대법원장 탄핵소추 깊은 우려\"",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-14T09:44:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231134"
     }
    ]
   },
@@ -176,30 +240,30 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 17,
-   "recent20": 2,
+   "articles90": 18,
+   "recent20": 3,
    "press": 16,
-   "firstArticleAt": "2026-12-14T08:20:00.000Z",
+   "firstArticleAt": "2026-12-14T08:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[뉴스룸 오프닝] '내란' 첫 확정 판결 / 순방 중 전자결재 / \"좋은 관계\"...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-14T09:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525507?sid=100"
+    },
+    {
+     "title": "[사설] ‘내란 유죄 첫 확정’ 이상민, 다른 재판도 서둘러야",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-14T09:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836839?sid=110"
+    },
     {
      "title": "'언론사 단전·단수' 이상민 9년형 확정",
      "press": "hankyung.com",
      "publishedAt": "2026-12-14T09:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005365618?sid=102"
-    },
-    {
-     "title": "민주 \"이상민, 741일 만의 첫 확정판결...단죄 지체 말라\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-14T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446661?sid=100"
-    },
-    {
-     "title": "비상계엄 선포 이후 741일 만에 내란 유죄 첫 확정…이상민 측 \"매우 부...",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-14T09:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982631?sid=100"
     }
    ]
   },
@@ -210,7 +274,7 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-14T08:46:00.000Z",
    "exclusive": false,
@@ -229,10 +293,10 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300758"
     },
     {
-     "title": "조명우, 아시아 선수 첫 2년 연속 UMB 월드컵 시즌 챔피언",
-     "press": "news.sbs.co.kr",
+     "title": "조명우, UMB 월드컵 시즌 챔피언 2연패…아시아 당구 새 역사 썼다",
+     "press": "thebilliards.kr",
      "publishedAt": "2026-12-14T09:18:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/055/0001410457"
+     "link": "https://www.thebilliards.kr/news/articleView.html?idxno=32777"
     }
    ]
   },
@@ -241,10 +305,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-14T08:22:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T08:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -269,34 +333,35 @@
    ]
   },
   {
-   "keyword": "전남 호샤 감독 선임",
+   "keyword": "문형배",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T08:18:00.000Z",
-   "exclusive": true,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T08:26:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[오피셜] 브라질서 두 번 성공한 승격 미션, 이번엔 전남이다… 호샤 감...",
-     "press": "besteleven.com",
-     "publishedAt": "2026-12-14T09:09:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/343/0000149793"
+     "title": "[펜앤인터뷰] 최재형 \"이쯤이면 대법관들이 입장 내야\"...문형배에 쓴소...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-14T09:44:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134352"
     },
     {
-     "title": "[K리그2]전남드래곤즈, 제19대 사령탑에 주니오르 호샤 공식 선임",
-     "press": "namdonews.com",
-     "publishedAt": "2026-12-14T08:34:00.000Z",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=932293"
+     "title": "문형배 “내가 尹 파면 ‘8대0’ 설득…文, 임명해놓고 날 못 믿었나”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-14T09:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572424?sid=100"
     },
     {
-     "title": "브라질서 두 차례나 승격 이끈 호샤, 전남 지휘봉 잡았다",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T08:28:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/018/0006425171"
+     "title": "문재인 만난 문형배 \"나 못 믿었나\"…뒤늦게 알려진 발언",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-14T08:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005365507?sid=102"
     }
    ]
   },
@@ -305,10 +370,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T08:20:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-14T08:37:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -333,106 +398,41 @@
    ]
   },
   {
-   "keyword": "문형배",
+   "keyword": "전남 호샤 감독 선임",
    "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T08:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "문형배 “내가 尹 파면 ‘8대0’ 설득…文, 임명해놓고 날 못 믿었나”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572424?sid=100"
-    },
-    {
-     "title": "문재인 만난 문형배 \"나 못 믿었나\"…뒤늦게 알려진 발언",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-14T08:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005365507?sid=102"
-    },
-    {
-     "title": "문형배 '尹 파면 발언' 파문 … 문재인 앞 \"8대0 위해 재판관 설득 … '...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-14T08:26:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/14/2026121450332.html"
-    }
-   ]
-  },
-  {
-   "keyword": "김어준",
-   "sources": [
-    "google"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-14T08:30:00.000Z",
+   "firstArticleAt": "2026-12-14T08:28:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "‘조희대 탄핵’ 압박하던 김어준…李 지지율 하락엔 “한준호 후폭풍...",
+     "title": "[오피셜] 브라질서 두 번 성공한 승격 미션, 이번엔 전남이다… 호샤 감...",
+     "press": "besteleven.com",
+     "publishedAt": "2026-12-14T09:09:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/343/0000149793"
+    },
+    {
+     "title": "[K리그2]전남드래곤즈, 제19대 사령탑에 주니오르 호샤 공식 선임",
+     "press": "namdonews.com",
+     "publishedAt": "2026-12-14T08:34:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=932293"
+    },
+    {
+     "title": "브라질서 두 차례나 승격 이끈 호샤, 전남 지휘봉 잡았다",
      "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T09:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425214?sid=100"
-    },
-    {
-     "title": "김어준 '딴지그룹', 이대역·아현역 대로변 145억원 부지 매입…\"현금 매...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T08:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382647?sid=101"
-    },
-    {
-     "title": "[단독] 김어준 '딴지그룹', 아현동 땅 145억 원에 매입…신사옥 올리나",
-     "press": "bizhankook.com",
-     "publishedAt": "2026-12-14T08:30:00.000Z",
-     "link": "https://bizhankook.com/articles/ddanzi-group-buys-ahyeon-land.html"
-    }
-   ]
-  },
-  {
-   "keyword": "재가 뜻",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T08:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "천하람 \"한준호 재가, 조희대 탄핵...李 오만 오판, 尹처럼 결국, 일장춘...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-14T09:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123595?sid=100"
-    },
-    {
-     "title": "국힘 \"李, 한준호 임명 꼼수 재가…민심과 전쟁 선포\"(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T09:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382678?sid=100"
-    },
-    {
-     "title": "李, 추가 낙마 부담에 속전속결 재가…국힘 “민심과의 전쟁”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-14T08:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692689?sid=100"
+     "publishedAt": "2026-12-14T08:28:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/018/0006425171"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1554,
+  "flagged": 1556,
   "matched": 658,
   "avgLeadMin": 570,
   "recent": [
