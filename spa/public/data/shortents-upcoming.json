@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T16:06:51.592Z",
+ "builtAt": "2026-12-14T16:16:55.224Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 38,
-   "recent20": 5,
-   "press": 16,
-   "firstArticleAt": "2026-12-14T14:37:00.000Z",
+   "articles90": 40,
+   "recent20": 8,
+   "press": 17,
+   "firstArticleAt": "2026-12-14T14:49:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "단체 기념 촬영하는 G20 정상들",
+     "title": "이재명 대통령, G20 정상 기념 촬영",
      "press": "news1.kr",
-     "publishedAt": "2026-12-14T16:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344683?sid=104"
+     "publishedAt": "2026-12-14T16:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009344686?sid=104"
     },
     {
-     "title": "이 대통령, 오늘부터 G20 공식일정 돌입…트럼프 주최 만찬 참석",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T16:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012313155?sid=100"
+     "title": "李대통령, G20 일정 스타트…기념 촬영장서 시진핑과 '악수'",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-14T16:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005455232?sid=100"
     },
     {
-     "title": "李, 마이애미 G20 정상회의 일정 돌입… 한미 정상회담 주목",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-14T16:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457517"
+     "title": "李대통령, G20 제1세션 참석…시진핑과 악수도(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-14T16:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016498785?sid=100"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 5,
-   "press": 16,
-   "firstArticleAt": "2026-12-14T14:38:00.000Z",
+   "articles90": 23,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-14T14:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "첫 준비기일 29일…조희대 대리인에 전 헌재소장",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-14T16:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410512?sid=102"
+    },
     {
      "title": "국민의힘, ‘대법원장 탄핵 반대’ 본격 장외 투쟁…“출근길 선전전·...",
      "press": "news.kbs.co.kr",
@@ -65,12 +71,6 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-14T16:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012313156?sid=100"
-    },
-    {
-     "title": "헌재, 29일 첫 변론준비기일 지정… 曺 탄핵심판 尹 때보다 6일 늦어",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-14T15:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015381?sid=102"
     }
    ]
   },
@@ -80,10 +80,10 @@
     "nate",
     "google"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-14T14:44:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-14T15:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -113,7 +113,7 @@
     "daum"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-14T15:10:00.000Z",
    "exclusive": false,
@@ -170,13 +170,45 @@
      "link": "https://n.news.naver.com/mnews/article/087/0001237877?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "12·3 내란",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T15:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘언론사 단전·단수’ 이상민 징역 9년…내란 첫 유죄 확정",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-14T15:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572490?sid=102"
+    },
+    {
+     "title": "[사설] 언론 ‘입틀막’ 시도 전 행안장관 첫 12·3 내란 단죄",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-14T15:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971402?sid=110"
+    },
+    {
+     "title": "'내란 혐의' 한덕수 전 총리 파기환송심 오늘 첫 재판",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-14T15:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446754?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1622,
-  "matched": 706,
-  "avgLeadMin": 603,
+  "matched": 705,
+  "avgLeadMin": 602,
   "recent": [
    {
     "keyword": "간쑤성 지진",
