@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T18:07:41.351Z",
+ "builtAt": "2026-12-14T18:17:44.835Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 53,
-   "recent20": 8,
-   "press": 23,
-   "firstArticleAt": "2026-12-14T16:39:00.000Z",
+   "articles90": 45,
+   "recent20": 2,
+   "press": 21,
+   "firstArticleAt": "2026-12-14T16:49:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 리조트에 모인 G20 정상들…\"성과 기대 낮아\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-14T18:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425308?sid=104"
+    },
     {
      "title": "李대통령 “G20 다시 위대하게”…트럼프 “베리 나이스” [종합]",
      "press": "etoday.co.kr",
@@ -33,12 +39,6 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-14T17:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006425306?sid=104"
-    },
-    {
-     "title": "[전문] 李대통령 \"기술 혁신으로 구조적 저성장 반전\"…G20 정상회의 1세...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-14T17:52:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261215000004"
     }
    ]
   },
