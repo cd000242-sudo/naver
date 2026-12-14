@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T16:26:58.575Z",
+ "builtAt": "2026-12-14T16:37:03.279Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,53 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "이재명 G20 정상회의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 40,
-   "recent20": 6,
-   "press": 17,
-   "firstArticleAt": "2026-12-14T14:59:00.000Z",
+   "articles90": 48,
+   "recent20": 17,
+   "press": 14,
+   "firstArticleAt": "2026-12-14T15:12:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령, 美 마이애미서 G20 정상회의 공식 일정 돌입(종합)",
+     "title": "마이애미 G20 정상 기념 촬영",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-14T16:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016498801?sid=100"
+    },
+    {
+     "title": "이 대통령, G20 정상회의장 도착 시진핑과 악수…성장·규제완화 주제 ...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-14T16:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012313158?sid=100"
+    },
+    {
+     "title": "이재명 대통령, G20 정상회의 제1세션 참석",
      "press": "newsis.com",
-     "publishedAt": "2026-12-14T16:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382923?sid=100"
-    },
-    {
-     "title": "마이애미 G20 일정 돌입한 李…기념촬영 뒤 시진핑과 악수",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-14T16:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692771?sid=100"
-    },
-    {
-     "title": "李대통령, G20 일정 스타트…기념 촬영장서 시진핑과 '악수'",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-14T16:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005455232?sid=100"
+     "publishedAt": "2026-12-14T16:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014382933?sid=100"
     }
    ]
   },
   {
-   "keyword": "우리들의 발라드2",
+   "keyword": "김소연 우리들의 발라드2 우승",
    "sources": [
-    "nate",
-    "google"
+    "daum"
    ],
-   "articles90": 12,
+   "articles90": 14,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-14T15:05:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-14T15:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'코로나19 확진' 문근영 불참 속…'철학 소녀' 김소연, '우발라2' 최종 ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-14T15:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089960"
+    },
     {
      "title": "우리들의 발라드 시즌2, 김소연 우승",
      "press": "bntnews.co.kr",
@@ -62,48 +67,10 @@
      "link": "https://www.bntnews.co.kr/article/view/bnt202612150003"
     },
     {
-     "title": "김소연, 박예승 251점 차로 꺾었다..'우리들의 발라드2' 최종 우승 [★밤...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-14T15:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495361"
-    },
-    {
-     "title": "김소연, 최종 우승…박예승 2위·임바다 3위 (‘우리들의 발라드2’)[종...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-14T15:46:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797263035532613010"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 시국선언",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-14T15:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "민주당 ‘조희대 탄핵추진단’, 오늘 외신기자 간담회…‘탄핵 정당성...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T16:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012313156?sid=100"
-    },
-    {
-     "title": "법원 6곳 판사 회의… 변호사 895명은 시국선언",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-14T15:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015374?sid=102"
-    },
-    {
-     "title": "‘탄핵 돈벌이’ 나선 양부남… 김어준 유튜브 나가 후원계좌 올려",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-14T15:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015373?sid=100"
+     "title": "\"잘했다\"…‘우발라2’ 우승자 김소연-준우승자 박예승, 아름다운 박빙...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-14T15:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000056327"
     }
    ]
   },
@@ -113,7 +80,7 @@
     "daum"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-14T15:10:00.000Z",
    "exclusive": false,
@@ -140,14 +107,47 @@
    ]
   },
   {
-   "keyword": "12·3 내란",
+   "keyword": "뉴스",
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T15:00:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-14T15:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[뉴스이슈&비즈] 화장품 입점 막았나…무신사·올리브영, 뷰티 판로 놓고...",
+     "press": "issuenbiz.com",
+     "publishedAt": "2026-12-14T16:30:00.000Z",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82626"
+    },
+    {
+     "title": "[포토] 이뉴스투데이 신지원 기자, '소상공인연합회 보도대상' 수상",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-14T15:14:00.000Z",
+     "link": "https://www.ajunews.com/view/20261215000953431"
+    },
+    {
+     "title": "[포토뉴스]홍천군 여성친화도시 지정 현판식",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-14T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001237918?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "12·3 내란",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T15:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -170,43 +170,11 @@
      "link": "https://n.news.naver.com/mnews/article/469/0000971402?sid=110"
     }
    ]
-  },
-  {
-   "keyword": "뉴스",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-14T15:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 이뉴스투데이 신지원 기자, '소상공인연합회 보도대상' 수상",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-14T15:14:00.000Z",
-     "link": "https://www.ajunews.com/view/20261215000953431"
-    },
-    {
-     "title": "[포토뉴스]홍천군 여성친화도시 지정 현판식",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-14T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001237918?sid=102"
-    },
-    {
-     "title": "[포토뉴스]인제 북면다함께돌봄센터 이웃돕기 쌀 전달",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-14T15:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001237877?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1622,
+  "flagged": 1623,
   "matched": 705,
   "avgLeadMin": 602,
   "recent": [
