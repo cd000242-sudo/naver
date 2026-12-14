@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T18:27:48.385Z",
+ "builtAt": "2026-12-14T18:37:52.412Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "이재명 G20 정상회의",
@@ -16,37 +16,69 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 41,
-   "recent20": 2,
-   "press": 21,
-   "firstArticleAt": "2026-12-14T17:05:00.000Z",
+   "articles90": 42,
+   "recent20": 3,
+   "press": 23,
+   "firstArticleAt": "2026-12-14T17:12:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "G20 정상회의 미국 마이애미서 개막…올해 4번째 미중 정상회담 주목",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-14T18:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012313160?sid=104"
+    },
+    {
+     "title": "李대통령, G20서 \"'슈퍼 AI' 혁신은 세계 경제 반전시킬 열쇠\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-14T18:36:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095067"
+    },
     {
      "title": "李 “슈퍼 AI가 저성장 반전의 열쇠”…G20서 ‘3대 메가프로젝트’ 소...",
      "press": "donga.com",
      "publishedAt": "2026-12-14T18:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003769744?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "페루 뎅기열 비상사태",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T17:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'엘니뇨발' 뎅기열 확산…페루, 석달간 비상사태",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-14T18:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936270?sid=104"
     },
     {
-     "title": "트럼프 리조트에 모인 G20 정상들…\"성과 기대 낮아\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T18:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425308?sid=104"
-    },
-    {
-     "title": "李대통령 “G20 다시 위대하게”…트럼프 “베리 나이스” [종합]",
-     "press": "etoday.co.kr",
+     "title": "'엘니뇨발' 뎅기열 확산·악천후...페루·에콰도르, 3달간 비상사태",
+     "press": "ytn.co.kr",
      "publishedAt": "2026-12-14T18:04:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660753"
+     "link": "https://n.news.naver.com/mnews/article/052/0002446771?sid=104"
+    },
+    {
+     "title": "'슈퍼 엘니뇨발' 뎅기열 확산…페루, 석달간 비상사태",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-14T17:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410526?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1617,
+  "flagged": 1618,
   "matched": 697,
   "avgLeadMin": 606,
   "recent": [
