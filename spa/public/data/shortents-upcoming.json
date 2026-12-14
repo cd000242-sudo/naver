@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T23:09:33.235Z",
+ "builtAt": "2026-12-14T23:19:36.503Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 21,
  "candidates": [
+  {
+   "keyword": "SK하이닉스 후공정 공장",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 39,
+   "recent20": 13,
+   "press": 37,
+   "firstArticleAt": "2026-12-14T21:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "SK하이닉스, 日 미야기현 후공정 거점 확보 추진",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-14T23:18:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031007"
+    },
+    {
+     "title": "닛케이 \"SK하이닉스, 日미야기현에 반도체 후공정 공장 신설계획\"",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-14T23:18:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890700"
+    },
+    {
+     "title": "[속보] SK하이닉스, 일본에 첫 반도체 생산기지 추진…수천억엔 투자전...",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-14T23:16:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894011"
+    }
+   ]
+  },
   {
    "keyword": "ai 에이전트",
    "sources": [
     "google"
    ],
-   "articles90": 43,
-   "recent20": 15,
-   "press": 36,
-   "firstArticleAt": "2026-12-14T21:48:00.000Z",
+   "articles90": 44,
+   "recent20": 11,
+   "press": 35,
+   "firstArticleAt": "2026-12-14T21:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "엔비디아 19개월 만에 최저…오라클 실적이 AI주 살릴까[뉴스새벽배송]",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T23:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425382?sid=101"
+     "title": "[모닝 리포트] \"SGA솔루션즈, 금융권 망분리 완화·AI 데이터센터 확대 ...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-14T23:16:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261215000042"
     },
     {
-     "title": "AI 대리 상담 급증…은행권, 금융정보 보호에 제동",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-14T23:04:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=731866"
+     "title": "[모닝 리포트] \"노타, 모두의 AI로 알려질 경쟁력\"…목표가 2만2000원 상...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-14T23:16:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261215000045"
     },
     {
-     "title": "[키-리포트] NH \"노타, 모두의 AI로 알려질 경쟁력\"",
-     "press": "newsdream.kr",
-     "publishedAt": "2026-12-14T23:04:00.000Z",
-     "link": "http://www.newsdream.kr/news/articleView.html?idxno=124358"
+     "title": "\"말하면 AI가 클릭\" 오픈AI 스카이다이브로 컴퓨터 조작 방식 바꾼다",
+     "press": "econovill.com",
+     "publishedAt": "2026-12-14T23:12:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=760814"
     }
    ]
   },
   {
-   "keyword": "G20 AI 규제 논의",
+   "keyword": "이재명 G20 정상회의",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 28,
-   "recent20": 11,
+   "articles90": 34,
+   "recent20": 5,
    "press": 27,
-   "firstArticleAt": "2026-12-14T21:42:00.000Z",
+   "firstArticleAt": "2026-12-14T21:55:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "엔비디아 19개월 만에 최저…오라클 실적이 AI주 살릴까[뉴스새벽배송]",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T23:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425382?sid=101"
+     "title": "李 대통령 \"G20 다시 위대하게\"…트럼프 \"아주 좋았다\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-14T23:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657415?sid=100"
     },
     {
-     "title": "[오늘의 투자전략] 코스피, 美 AI주 약세에 상단 제한 전망⋯비반도체 ...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-14T23:04:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660793"
+     "title": "이재명 대통령, G20서 'AI 넘어 SI 시대' 선언…\"규제 혁파·3대 메가프로...",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-14T23:12:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261215502982?OutUrl=naver"
     },
     {
-     "title": "[뉴욕증시] 장초반 반등 물거품…AI 수익성·긴축 우려 3대 지수 하락",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-14T23:02:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306793"
+     "title": "李 \"미래 투자와 혁신이 저성장 돌파구…G20을 다시 위대하게\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-14T23:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005365729?sid=100"
     }
    ]
   },
@@ -79,30 +111,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
+   "articles90": 19,
    "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-14T21:41:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-12-14T21:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보] 엔비디아 中 수출통제 논란에 美반도체 3% 급락 … 삼전닉스 프...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-14T23:10:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550026.html"
+    },
+    {
+     "title": "엔비디아 주가 19개월 만에 최저치···반도체주도 부진",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-14T23:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003489045?sid=101"
+    },
     {
      "title": "뉴욕증시 3대 지수 1%대 하락…엔비디아 3.07%·SK하이닉스 ADR 3.66%↓",
      "press": "kjdaily.com",
      "publishedAt": "2026-12-14T23:08:00.000Z",
      "link": "http://www.kjdaily.com/article.php?aid=1797289529695456276"
-    },
-    {
-     "title": "AI·고금리 공포에 뉴욕증시 3대 지수 1% 넘게 급락",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-14T23:04:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69524"
-    },
-    {
-     "title": "뉴욕증시 다우지수 '뚝'...MSFT·엔비디아·보잉·은행주 '급락'",
-     "press": "choicenews.co.kr",
-     "publishedAt": "2026-12-14T22:54:00.000Z",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174026"
     }
    ]
   },
@@ -125,16 +157,16 @@
      "link": "https://n.news.naver.com/mnews/article/057/0001982698?sid=100"
     },
     {
-     "title": "북 \"한미 NCG가 핵증강 가속\"… 연말 전원회의서 추가 조치 예고",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-14T23:04:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457528"
-    },
-    {
      "title": "北, 한미 NCG 겨냥 “핵활동 가속력”…연말 전원회의 핵 추가조치 예고",
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-14T23:04:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002736956?sid=100"
+    },
+    {
+     "title": "북 \"한미 NCG가 핵증강 가속\"… 연말 전원회의서 추가 조치 예고",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-14T23:04:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457528"
     }
    ]
   },
@@ -144,13 +176,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 2,
+   "articles90": 14,
+   "recent20": 3,
    "press": 11,
-   "firstArticleAt": "2026-12-14T21:41:00.000Z",
+   "firstArticleAt": "2026-12-14T21:51:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "박지원 “한준호 비판할 수 있지만 대통령 인사권 보호해야” [김은지의...",
+     "press": "sisain.co.kr",
+     "publishedAt": "2026-12-14T23:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/308/0000039105?sid=100"
+    },
     {
      "title": "[아침에 PICK] '한준호 임명' 이해충돌 논란",
      "press": "news.tvchosun.com",
@@ -162,12 +200,6 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-14T23:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004220163?sid=100"
-    },
-    {
-     "title": "한준호, 오늘 첫 출근…'경찰·중수청이 장관 고발 사건 수사' 이해충돌...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-14T22:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657403?sid=100"
     }
    ]
   },
@@ -204,34 +236,35 @@
    ]
   },
   {
-   "keyword": "신민아",
+   "keyword": "삼전 닉스",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T21:48:00.000Z",
+   "articles90": 4,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T22:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "신민아, 결혼 후 생활 안정-위치 안전-미모 완전 최고",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-14T22:50:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96958"
+     "title": "[속보] 엔비디아 中 수출통제 논란에 美반도체 3% 급락 … 삼전닉스 프...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-14T23:10:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550026.html"
     },
     {
-     "title": "박진영 1위·신민아 2위·김현주 3위…배우 브랜드평판",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-14T22:44:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612150027"
+     "title": "[속보] 삼전닉스 프리장 1%↓ … 엔비디아 수출통제 논란에 美반도체 3%...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-14T23:02:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550023.html"
     },
     {
-     "title": "박진영, 12월 드라마 배우 브랜드평판 1위…신민아·김현주 뒤이어",
-     "press": "gpkorea.com",
-     "publishedAt": "2026-12-14T22:30:00.000Z",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149628"
+     "title": "삼전닉스가 쏘아 올린 자사주 매입 열풍…상장사 매입액 역대 최대 [1분...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-14T23:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005856278?sid=101"
     }
    ]
   },
@@ -240,10 +273,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T21:47:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-14T21:51:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -264,71 +297,6 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-14T21:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001542138?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "삼전 닉스",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T22:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 삼전닉스 프리장 1%↓ … 엔비디아 수출통제 논란에 美반도체 3%...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-14T23:02:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550023.html"
-    },
-    {
-     "title": "삼전닉스가 쏘아 올린 자사주 매입 열풍…상장사 매입액 역대 최대 [1분...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-14T23:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005856278?sid=101"
-    },
-    {
-     "title": "삼전닉스 내년 물량 완판이라더니…AI 투자 '돈줄' 괜찮나",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-14T22:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003166369?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "주식",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T22:10:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "iM증권 \"메리츠금융지주, 메리츠증권 해외주식 수수료 연 2000억 늘어날...",
-     "press": "popcornnews.net",
-     "publishedAt": "2026-12-14T23:00:00.000Z",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=144105"
-    },
-    {
-     "title": "美주식 전략가 \"투자심리 회복이 핵심\" [부자들의 투자노트]",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-14T22:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549360?sid=101"
-    },
-    {
-     "title": "증시 오늘 '핫이슈'…\"국고채 '장단기 금리역전', 주식 투자전략은?\"",
-     "press": "mbnmoney.mbn.co.kr",
-     "publishedAt": "2026-12-14T22:10:00.000Z",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005984006"
     }
    ]
   },
@@ -368,7 +336,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1628,
+  "flagged": 1627,
   "matched": 723,
   "avgLeadMin": 660,
   "recent": [
