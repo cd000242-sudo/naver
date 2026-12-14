@@ -8,11 +8,32 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "조희대 탄핵 29일 준비기일",
-          "title": "조희대 탄핵 29일 준비기일",
-          "rawKeyword": "조희대 탄핵 29일 준비기일",
+          "keyword": "모두의 AI 발표하는 부총리",
+          "title": "모두의 AI 발표하는 부총리",
+          "rawKeyword": "모두의 AI 발표하는 부총리",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
+          "source": "naver",
+          "expansions": [
+            "모두의카드",
+            "모두의 ai",
+            "모두의요금제",
+            "모두의창업",
+            "모두의풋살",
+            "모두의주차장",
+            "대한민국 부총리",
+            "체코 부총리"
+          ],
+          "expansionSeed": "모두"
+        },
+        {
+          "id": "naver-2",
+          "rank": 2,
+          "keyword": "조희대 탄핵 시국선언",
+          "title": "조희대 탄핵 시국선언",
+          "rawKeyword": "조희대 탄핵 시국선언",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 99,
           "source": "naver",
           "expansions": [
             "조희대 탄핵",
@@ -27,34 +48,153 @@
           "expansionSeed": "조희대"
         },
         {
-          "id": "naver-2",
-          "rank": 2,
-          "keyword": "사다리차 사고로 1호선 운행 중단",
-          "title": "사다리차 사고로 1호선 운행 중단",
-          "rawKeyword": "사다리차 사고로 1호선 운행 중단",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "naver",
-          "expansions": [
-            "사다리차비용",
-            "춘천사다리차",
-            "1톤사다리차",
-            "인천사다리차",
-            "사다리차요금표",
-            "사다리차매매",
-            "사다리차가격",
-            "중단발 레이어드"
-          ],
-          "expansionSeed": "사다리차"
-        },
-        {
           "id": "naver-3",
           "rank": 3,
+          "keyword": "법무부 K-ETA 개인정보 유출",
+          "title": "법무부 K-ETA 개인정보 유출",
+          "rawKeyword": "법무부 K-ETA 개인정보 유출",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "naver",
+          "expansions": [
+            "개인정보유출",
+            "법무부온라인민원",
+            "법무부장관",
+            "법무부 접견예약",
+            "법무부 교정본부",
+            "법무부 홈페이지",
+            "법무부 채용",
+            "법무부차관"
+          ],
+          "expansionSeed": "법무부"
+        },
+        {
+          "id": "naver-4",
+          "rank": 4,
+          "keyword": "사다리차로 1호선 운행 중단",
+          "title": "사다리차로 1호선 운행 중단",
+          "rawKeyword": "사다리차로 1호선 운행 중단",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "naver",
+          "expansions": [
+            "중단발 레이어드",
+            "중단발",
+            "중단발 펌",
+            "중단발 허쉬컷",
+            "중단발 C컬펌",
+            "중단발 s컬",
+            "여자 중단발",
+            "남자 중단발"
+          ],
+          "expansionSeed": "중단"
+        },
+        {
+          "id": "naver-5",
+          "rank": 5,
+          "keyword": "이재명 G20 정상회의",
+          "title": "이재명 G20 정상회의",
+          "rawKeyword": "이재명 G20 정상회의",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "naver",
+          "expansions": [
+            "G20 정상회의",
+            "G20 정상회의 참가국",
+            "G20 정상회의 인천",
+            "G20 정상회의 일정",
+            "이재명 지지율",
+            "이재명 탄핵",
+            "이재명 임기",
+            "이재명 재판"
+          ],
+          "expansionSeed": "이재명"
+        },
+        {
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "기예르모 에레디 아",
+          "title": "기예르모 에레디 아",
+          "rawKeyword": "기예르모 에레디 아",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "기예르모 에레디아"
+          ],
+          "expansionSeed": "기예르모 에레디 아"
+        },
+        {
+          "id": "naver-7",
+          "rank": 7,
+          "keyword": "호르무즈 유조선 화재",
+          "title": "호르무즈 유조선 화재",
+          "rawKeyword": "호르무즈 유조선 화재",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "naver",
+          "expansions": [
+            "호르무즈 유조선",
+            "유조선 피격",
+            "이란 유조선",
+            "태안 유조선",
+            "유조선 가격",
+            "유조선 뜻",
+            "유조선 크기",
+            "유조선 용량"
+          ],
+          "expansionSeed": "유조선"
+        },
+        {
+          "id": "naver-8",
+          "rank": 8,
+          "keyword": "효연 눈물 계약결혼 시애틀 부부 이별",
+          "title": "효연 눈물 계약결혼 시애틀 부부 이별",
+          "rawKeyword": "효연 눈물 계약결혼 시애틀 부부 이별",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 93,
+          "source": "naver",
+          "expansions": [
+            "소녀시대 효연",
+            "효연 데뷔초",
+            "효연 나무위키",
+            "효연 칼국수집",
+            "효연 옷",
+            "효연 샐러드젤리",
+            "효연 목걸이",
+            "효연당"
+          ],
+          "expansionSeed": "효연"
+        },
+        {
+          "id": "naver-9",
+          "rank": 9,
+          "keyword": "이상민 징역 9년 확정",
+          "title": "이상민 징역 9년 확정",
+          "rawKeyword": "이상민 징역 9년 확정",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 92,
+          "source": "naver",
+          "expansions": [
+            "이상민 와이프",
+            "이상민 장관",
+            "이상민 농구선수",
+            "이상민 감독",
+            "이상민 배우",
+            "이상민 나무위키",
+            "이상민 가수",
+            "이상민의원"
+          ],
+          "expansionSeed": "이상민"
+        },
+        {
+          "id": "naver-10",
+          "rank": 10,
           "keyword": "간쑤성 지진",
           "title": "간쑤성 지진",
           "rawKeyword": "간쑤성 지진",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
+          "priority": 91,
           "source": "naver",
           "expansions": [
             "간쑤성 여행",
@@ -67,153 +207,6 @@
             "간쑤성 나무위키"
           ],
           "expansionSeed": "간쑤성"
-        },
-        {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "MS 장애 인도 항공편 차질",
-          "title": "MS 장애 인도 항공편 차질",
-          "rawKeyword": "MS 장애 인도 항공편 차질",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "MSN",
-            "MSM",
-            "차질 뜻",
-            "차질없이",
-            "멜로에차질",
-            "연극 멜로에 차질",
-            "차질을 빚다",
-            "멜로의 차질"
-          ],
-          "expansionSeed": "MS"
-        },
-        {
-          "id": "naver-5",
-          "rank": 5,
-          "keyword": "한수아 카리나 사진 삭제",
-          "title": "한수아 카리나 사진 삭제",
-          "rawKeyword": "한수아 카리나 사진 삭제",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "한수아 카리나",
-            "카리나 한수아",
-            "한수아 나무위키",
-            "한수아 주종혁",
-            "한수아 배우",
-            "한수아 단발",
-            "한수아 펜트하우스",
-            "펜트하우스 한수아"
-          ],
-          "expansionSeed": "한수아"
-        },
-        {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "벌금조회",
-          "title": "벌금",
-          "rawKeyword": "벌금",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "벌금조회",
-            "벌금 분할납부",
-            "자동차 벌금 조회",
-            "벌금 전과",
-            "벌금 미납",
-            "음주운전 벌금",
-            "무면허벌금",
-            "뺑소니벌금"
-          ],
-          "expansionSeed": "벌금"
-        },
-        {
-          "id": "naver-7",
-          "rank": 7,
-          "keyword": "김종현 이현주 열애 인정",
-          "title": "김종현 이현주 열애 인정",
-          "rawKeyword": "김종현 이현주 열애 인정",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "naver",
-          "expansions": [
-            "김종현 이현주",
-            "뉴이스트 김종현",
-            "샤이니 김종현",
-            "김종현내과",
-            "김종현 행복지수",
-            "더쿠 김종현",
-            "김종현내과의원",
-            "김종현내과 내시경"
-          ],
-          "expansionSeed": "김종현"
-        },
-        {
-          "id": "naver-8",
-          "rank": 8,
-          "keyword": "법무부 여행허가 정보 유출",
-          "title": "법무부 여행허가 정보 유출",
-          "rawKeyword": "법무부 여행허가 정보 유출",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 93,
-          "source": "naver",
-          "expansions": [
-            "개인정보유출",
-            "정보유출",
-            "페이코 정보유출",
-            "법무부온라인민원",
-            "법무부장관",
-            "법무부 접견예약",
-            "법무부 교정본부",
-            "법무부 홈페이지"
-          ],
-          "expansionSeed": "법무부"
-        },
-        {
-          "id": "naver-9",
-          "rank": 9,
-          "keyword": "조현아",
-          "title": "조현아",
-          "rawKeyword": "조현아",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 92,
-          "source": "naver",
-          "expansions": [
-            "조현아 대한항공",
-            "조현아 다이어트약",
-            "어반자카파 조현아",
-            "조현아 다이어트",
-            "조현아 나무위키",
-            "조현아 땅콩",
-            "조현아국어",
-            "조현아 성시경"
-          ],
-          "expansionSeed": "조현아"
-        },
-        {
-          "id": "naver-10",
-          "rank": 10,
-          "keyword": "시진핑 EU 정상회담",
-          "title": "시진핑 EU 정상회담",
-          "rawKeyword": "시진핑 EU 정상회담",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 91,
-          "source": "naver",
-          "expansions": [
-            "시진핑 나무위키",
-            "시진핑 중국집",
-            "시진핑 임기",
-            "시진핑 짤",
-            "시진핑 자녀",
-            "시진핑 점자",
-            "중국 시진핑",
-            "시진핑 김정은"
-          ],
-          "expansionSeed": "시진핑"
         }
       ]
     },
@@ -224,95 +217,11 @@
         {
           "id": "daum-1",
           "rank": 1,
-          "keyword": "남유정 솔로라서2",
-          "title": "남유정 솔로라서2",
-          "rawKeyword": "남유정 솔로라서2",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 100,
-          "source": "daum",
-          "expansions": [
-            "솔로라서2 남유정",
-            "이규한 남유정",
-            "남유정 이규한",
-            "남유정 성우",
-            "브브걸 남유정",
-            "성우 남유정",
-            "남유정 나무위키",
-            "남유정 자기소개서"
-          ],
-          "expansionSeed": "남유정"
-        },
-        {
-          "id": "daum-2",
-          "rank": 2,
-          "keyword": "문근영 코로나19 확진",
-          "title": "문근영 코로나19 확진",
-          "rawKeyword": "문근영 코로나19 확진",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "daum",
-          "expansions": [
-            "문근영 희귀병",
-            "문근영 결혼식",
-            "문근영 나무위키",
-            "문근영 정평",
-            "문근영 살",
-            "문근영 리즈",
-            "문근영 프로필",
-            "문근영 다이어트"
-          ],
-          "expansionSeed": "문근영"
-        },
-        {
-          "id": "daum-3",
-          "rank": 3,
-          "keyword": "김지수 여행사 운영",
-          "title": "김지수 여행사 운영",
-          "rawKeyword": "김지수 여행사 운영",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "daum",
-          "expansions": [
-            "김지수 배우",
-            "김지수 나무위키",
-            "김지수 가수",
-            "김지수 축구",
-            "김지수 야구",
-            "배우 김지수",
-            "김지수 프라하",
-            "운영 뜻"
-          ],
-          "expansionSeed": "김지수"
-        },
-        {
-          "id": "daum-4",
-          "rank": 4,
-          "keyword": "이혜영 이상민 사과 요구",
-          "title": "이혜영 이상민 사과 요구",
-          "rawKeyword": "이혜영 이상민 사과 요구",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "daum",
-          "expansions": [
-            "이혜영 배우",
-            "이혜영 나무위키",
-            "이혜영 부재훈",
-            "이혜영 리즈",
-            "이혜영피부과",
-            "배우 이혜영",
-            "이혜영 자녀",
-            "이혜영소아과"
-          ],
-          "expansionSeed": "이혜영"
-        },
-        {
-          "id": "daum-5",
-          "rank": 5,
           "keyword": "이상민 전 장관 징역 9년",
           "title": "이상민 전 장관 징역 9년",
           "rawKeyword": "이상민 전 장관 징역 9년",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 96,
+          "priority": 100,
           "source": "daum",
           "expansions": [
             "이상민 장관",
@@ -327,34 +236,13 @@
           "expansionSeed": "이상민"
         },
         {
-          "id": "daum-6",
-          "rank": 6,
-          "keyword": "모두의 AI",
-          "title": "모두의 AI",
-          "rawKeyword": "모두의 AI",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "daum",
-          "expansions": [
-            "모두의 ai",
-            "모두의 ai 출시일",
-            "모두의 ai 관련주",
-            "모두의 ai 실험실",
-            "모두의 ai 공모전",
-            "모두의 ai 공모전 결과",
-            "카카오 모두의 ai",
-            "KT 모두의 AI"
-          ],
-          "expansionSeed": "모두의 AI"
-        },
-        {
-          "id": "daum-7",
-          "rank": 7,
+          "id": "daum-2",
+          "rank": 2,
           "keyword": "김종현 이현주 열애 인정",
           "title": "김종현 이현주 열애 인정",
           "rawKeyword": "김종현 이현주 열애 인정",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 94,
+          "priority": 99,
           "source": "daum",
           "expansions": [
             "김종현 이현주",
@@ -369,118 +257,138 @@
           "expansionSeed": "김종현"
         },
         {
-          "id": "daum-8",
-          "rank": 8,
-          "keyword": "범죄도시 5",
-          "title": "범죄도시 5",
-          "rawKeyword": "범죄도시 5",
+          "id": "daum-3",
+          "rank": 3,
+          "keyword": "모두의 AI",
+          "title": "모두의 AI",
+          "rawKeyword": "모두의 AI",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 93,
+          "priority": 98,
           "source": "daum",
           "expansions": [
-            "범죄도시5"
+            "모두의 ai",
+            "모두의 ai 출시일",
+            "모두의 ai 관련주",
+            "모두의 ai 실험실",
+            "모두의 ai 공모전",
+            "모두의 ai 공모전 결과",
+            "카카오 모두의 ai",
+            "KT 모두의 AI"
           ],
-          "expansionSeed": "범죄도시 5"
+          "expansionSeed": "모두의 AI"
         },
         {
-          "id": "daum-9",
-          "rank": 9,
-          "keyword": "별똥별",
-          "title": "별똥별",
-          "rawKeyword": "별똥별",
+          "id": "daum-4",
+          "rank": 4,
+          "keyword": "범죄도시5 김재영",
+          "title": "범죄도시5 김재영",
+          "rawKeyword": "범죄도시5 김재영",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 92,
+          "priority": 97,
           "source": "daum",
           "expansions": [
-            "별똥별 드라마",
-            "별똥별 꿈",
-            "치이카와 별똥별",
-            "12월 별똥별",
-            "먼작귀 별똥별",
-            "모동숲 별똥별",
-            "동숲 별똥별",
-            "별똥별 영어로"
+            "김재영 배우",
+            "김재영 남지현",
+            "배우 김재영",
+            "김재영 나무위키",
+            "남지현 김재영",
+            "김재영 약사",
+            "김재영 파이트랩",
+            "김재영 김영광"
           ],
-          "expansionSeed": "별똥별"
+          "expansionSeed": "김재영"
         },
         {
-          "id": "daum-10",
-          "rank": 10,
-          "keyword": "우리들의 발라드2 박진서",
-          "title": "우리들의 발라드2 박진서",
-          "rawKeyword": "우리들의 발라드2 박진서",
+          "id": "daum-5",
+          "rank": 5,
+          "keyword": "문형배 8대0 파면 설득",
+          "title": "문형배 8대0 파면 설득",
+          "rawKeyword": "문형배 8대0 파면 설득",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 91,
+          "priority": 96,
+          "source": "daum",
+          "expansions": [
+            "문형배 판사",
+            "문형배 교수",
+            "문형배 책",
+            "문형배 블로그",
+            "문형배 스승",
+            "문형배 나무위키",
+            "문형배 탄핵",
+            "문형배 대법원장"
+          ],
+          "expansionSeed": "문형배"
+        },
+        {
+          "id": "daum-6",
+          "rank": 6,
+          "keyword": "김소연 우리들의 발라드2 우승",
+          "title": "김소연 우리들의 발라드2 우승",
+          "rawKeyword": "김소연 우리들의 발라드2 우승",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 95,
           "source": "daum",
           "expansions": [
             "우리들의 발라드2",
             "우리들의 발라드2 ott",
             "우리들의 발라드2 갤",
-            "우리들의 블루스",
-            "우리들의 발라드1",
-            "우리들의 발라드",
-            "발라드2 TOP6 결정전",
-            "우리들발라드2"
+            "우발 김소연",
+            "김소연 배우",
+            "김소연 가수",
+            "김소연 이상우",
+            "김소연 우발"
           ],
-          "expansionSeed": "우리들"
-        }
-      ]
-    },
-    {
-      "id": "nate",
-      "label": "네이트",
-      "items": [
-        {
-          "id": "nate-1",
-          "rank": 1,
-          "keyword": "법무부 전자여행허가 유출",
-          "title": "법무부 전자여행허가 유출",
-          "rawKeyword": "법무부 전자여행허가 유출",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 100,
-          "source": "nate",
-          "expansions": [
-            "법무부온라인민원",
-            "법무부장관",
-            "법무부 접견예약",
-            "법무부 교정본부",
-            "법무부 홈페이지",
-            "법무부 채용",
-            "법무부차관",
-            "온라인법무부"
-          ],
-          "expansionSeed": "법무부"
+          "expansionSeed": "김소연"
         },
         {
-          "id": "nate-2",
-          "rank": 2,
-          "keyword": "수술 5시간 만에",
-          "title": "수술 5시간 만에",
-          "rawKeyword": "수술 5시간 만에",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "nate",
+          "id": "daum-7",
+          "rank": 7,
+          "keyword": "이혜영 이상민 사과 요구",
+          "title": "이혜영 이상민 사과 요구",
+          "rawKeyword": "이혜영 이상민 사과 요구",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "daum",
           "expansions": [
-            "5시간 수면",
-            "5월에5시간",
-            "하루 5시간 수면",
-            "수유텀 5시간",
-            "식후 5시간 혈당",
-            "5시간 휴게시간",
-            "클로드 5시간 한도",
-            "토익 파트5 시간"
+            "이혜영 배우",
+            "이혜영 나무위키",
+            "이혜영 부재훈",
+            "이혜영 리즈",
+            "이혜영피부과",
+            "배우 이혜영",
+            "이혜영 자녀",
+            "이혜영소아과"
           ],
-          "expansionSeed": "5시간"
+          "expansionSeed": "이혜영"
         },
         {
-          "id": "nate-3",
-          "rank": 3,
+          "id": "daum-8",
+          "rank": 8,
+          "keyword": "별똥별 관측",
+          "title": "별똥별 관측",
+          "rawKeyword": "별똥별 관측",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 93,
+          "source": "daum",
+          "expansions": [
+            "별똥별 관측 장소",
+            "별똥별 관측 서울",
+            "별똥별 관측 시간",
+            "별똥별 관측 방법",
+            "별똥별 관측주기",
+            "별똥별 관측 제보방법"
+          ],
+          "expansionSeed": "별똥별 관측"
+        },
+        {
+          "id": "daum-9",
+          "rank": 9,
           "keyword": "배성재 김다영 득남",
           "title": "배성재 김다영 득남",
           "rawKeyword": "배성재 김다영 득남",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "nate",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 92,
+          "source": "daum",
           "expansions": [
             "김다영 배성재",
             "배성재의 텐",
@@ -494,46 +402,129 @@
           "expansionSeed": "배성재"
         },
         {
+          "id": "daum-10",
+          "rank": 10,
+          "keyword": "지창욱 72개국 톱10",
+          "title": "지창욱 72개국 톱10",
+          "rawKeyword": "지창욱 72개국 톱10",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 91,
+          "source": "daum",
+          "expansions": [
+            "지창욱 김지원",
+            "지창욱 일본드라마",
+            "지창욱 나무위키",
+            "지창욱 김애린",
+            "지창욱 드라마",
+            "지창욱 남지현",
+            "김지원 지창욱",
+            "지창욱 김유정"
+          ],
+          "expansionSeed": "지창욱"
+        }
+      ]
+    },
+    {
+      "id": "nate",
+      "label": "네이트",
+      "items": [
+        {
+          "id": "nate-1",
+          "rank": 1,
+          "keyword": "사다리차 1호선 운행",
+          "title": "사다리차 1호선 운행",
+          "rawKeyword": "사다리차 1호선 운행",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 100,
+          "source": "nate",
+          "expansions": [
+            "사다리차비용",
+            "춘천사다리차",
+            "1톤사다리차",
+            "인천사다리차",
+            "사다리차요금표",
+            "사다리차매매",
+            "사다리차가격",
+            "운행 뜻"
+          ],
+          "expansionSeed": "사다리차"
+        },
+        {
+          "id": "nate-2",
+          "rank": 2,
+          "keyword": "우리들의 발라드2",
+          "title": "우리들의 발라드2",
+          "rawKeyword": "우리들의 발라드2",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "nate",
+          "expansions": [
+            "우리들의 발라드 2",
+            "우리들의 발라드2 탑6",
+            "우리들의 발라드2 재방송",
+            "우리들의 발라드2 방청",
+            "우리들의 발라드2 김소연",
+            "우리들의 발라드2 박진서",
+            "우리들의 발라드2 출연진",
+            "우리들의 발라드2 박예승"
+          ],
+          "expansionSeed": "우리들의 발라드2"
+        },
+        {
+          "id": "nate-3",
+          "rank": 3,
+          "keyword": "조희대 대법원장 탄핵",
+          "title": "조희대 대법원장 탄핵",
+          "rawKeyword": "조희대 대법원장 탄핵",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "nate",
+          "expansions": [
+            "조희대 대법원장 탄핵이유"
+          ],
+          "expansionSeed": "조희대 대법원장 탄핵"
+        },
+        {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "청년 취업 절벽",
-          "title": "청년 취업 절벽",
-          "rawKeyword": "청년 취업 절벽",
+          "keyword": "계약결혼",
+          "title": "계약결혼",
+          "rawKeyword": "계약결혼",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "청년미래적금",
-            "청년다방",
-            "청년지원금",
-            "청년주택",
-            "청년 전세대출",
-            "청년도약계좌",
-            "청년 버팀목 대출",
-            "청년월세지원"
+            "계약결혼 출연진",
+            "계약결혼 상철",
+            "계약결혼 여자",
+            "계약결혼 편성표",
+            "계약결혼 영철",
+            "계약결혼 상철 직업",
+            "계약결혼 ott",
+            "계약결혼 출연진 직업"
           ],
-          "expansionSeed": "청년"
+          "expansionSeed": "계약결혼"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "초등학교에 돌진 초등생",
-          "title": "초등학교에 돌진 초등생",
-          "rawKeyword": "초등학교에 돌진 초등생",
+          "keyword": "김종현 이현주 열애",
+          "title": "김종현 이현주 열애",
+          "rawKeyword": "김종현 이현주 열애",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "초등생 운전",
-            "초등생활 그림일기",
-            "책상 초등생",
-            "초등생 가방",
-            "대전 초등생 살인",
-            "초등생 책상",
-            "약수역 돌진",
-            "국회 차량돌진"
+            "김종현 이현주",
+            "뉴이스트 김종현",
+            "샤이니 김종현",
+            "김종현내과",
+            "김종현 행복지수",
+            "더쿠 김종현",
+            "김종현내과의원",
+            "김종현내과 내시경"
           ],
-          "expansionSeed": "초등학교"
+          "expansionSeed": "김종현"
         }
       ]
     },
@@ -2050,11 +2041,69 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "김소연, 박예승 251점 차로 꺾었다..'우리들의 발라드2' 최종 우승",
+          "title": "김소연, 박예승 251점 차로 꺾었다..'우리들의 발라드2' 최종 우승",
+          "rawKeyword": "김소연, 박예승 251점 차로 꺾었다..'우리들의 발라드2' 최종 우승",
+          "description": "스타뉴스 최신 기사 · 김소연, 박예승 251점 차로 꺾었다..'우리들의 발라드2' 최종 우승",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/15/2026121423551613009",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "박예승 학교",
+            "우발2 박예승",
+            "박예승 탈락",
+            "우발 박예승 학교",
+            "박예승 하모니",
+            "우발 박예승",
+            "박예승 노래",
+            "박예승 나를외치다"
+          ],
+          "expansionSeed": "김소연",
+          "ago": "22분 전",
+          "agoMinutes": 22,
+          "publishedLabel": "2026-12-14T15:46:15.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121423551613009_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "김소연, 박예승 251점 차로 꺾었다..'우리들의 발라드2' 최종 우승 최신 이슈와 핵심 내용 정리",
+              "home": "김소연, 박예승 251점 차로 꺾었다..'우리들의 발라드2' 최종 우승, 김소연, 박예승 251점 차로 꺾었다..'우리들의 발라드2' 최종 우승 관련 확인할 점",
+              "topic": "김소연, 박예승 251점 차로 꺾었다..'우리들의 발라드2' 최종 우승",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 김소연, 박예승 251점 차로 꺾었다..'우리들의 발라드2' 최종 우승",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/15/2026121423551613009",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121423551613009_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "김소연, 박예승 251점 차로 꺾었다..'우리들의 발라드2' 최종 우승"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-14T16:09:41.310Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
           "keyword": "박예승, 3000점 만점에 무려 2932점..허채민 꺾고 현장 1위 등극",
           "title": "박예승, 3000점 만점에 무려 2932점..허채민 꺾고 현장 1위 등극",
           "rawKeyword": "박예승, 3000점 만점에 무려 2932점..허채민 꺾고 현장 1위 등극",
           "description": "스타뉴스 최신 기사 · 박예승, 3000점 만점에 무려 2932점..허채민 꺾고 현장 1위 등극",
-          "priority": 100,
+          "priority": 99,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121422020176891",
           "sourceLabel": "스타뉴스",
@@ -2101,17 +2150,17 @@
               "박예승, 3000점 만점에 무려 2932점..허채민 꺾고 현장 1위 등극"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-14T15:09:25.637Z"
+            "collectedAt": "2026-12-14T16:09:41.310Z"
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-3",
+          "rank": 3,
           "keyword": "문근영, '우발라2' 생방송 당일 코로나19 확진 아쉬움..\"연습 많이 했는데\"",
           "title": "문근영, '우발라2' 생방송 당일 코로나19 확진 아쉬움..\"연습 많이 했는데\"",
           "rawKeyword": "문근영, '우발라2' 생방송 당일 코로나19 확진 아쉬움..\"연습 많이 했는데\"",
           "description": "스타뉴스 최신 기사 · 문근영, '우발라2' 생방송 당일 코로나19 확진 아쉬움..\"연습 많이 했는데\"",
-          "priority": 99,
+          "priority": 98,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/14/2026121423284921069",
           "sourceLabel": "스타뉴스",
@@ -2158,17 +2207,17 @@
               "문근영, '우발라2' 생방송 당일 코로나19 확진 아쉬움..\"연습 많이 했는데\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-14T15:09:25.637Z"
+            "collectedAt": "2026-12-14T16:09:41.310Z"
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-4",
+          "rank": 4,
           "keyword": "'결혼지옥' 오은영, 남편 외도 의심·연락 수백 통 아내에 \"치매 초기\"",
           "title": "'결혼지옥' 오은영, 남편 외도 의심·연락 수백 통 아내에 \"치매 초기\"",
           "rawKeyword": "'결혼지옥' 오은영, 남편 외도 의심·연락 수백 통 아내에 \"치매 초기\"",
           "description": "스타뉴스 최신 기사 · '결혼지옥' 오은영, 남편 외도 의심·연락 수백 통 아내에 \"치매 초기\"",
-          "priority": 98,
+          "priority": 97,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121422271421424",
           "sourceLabel": "스타뉴스",
@@ -2215,17 +2264,17 @@
               "'결혼지옥' 오은영, 남편 외도 의심·연락 수백 통 아내에 \"치매 초기\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-14T15:09:25.637Z"
+            "collectedAt": "2026-12-14T16:09:41.310Z"
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
+          "id": "issue-5",
+          "rank": 5,
           "keyword": "문근영, 코로나19 확진으로 '우발라2' 생방송 불참 \"방송 보고 있을 것\"",
           "title": "문근영, 코로나19 확진으로 '우발라2' 생방송 불참 \"방송 보고 있을 것\"",
           "rawKeyword": "문근영, 코로나19 확진으로 '우발라2' 생방송 불참 \"방송 보고 있을 것\"",
           "description": "스타뉴스 최신 기사 · 문근영, 코로나19 확진으로 '우발라2' 생방송 불참 \"방송 보고 있을 것\"",
-          "priority": 97,
+          "priority": 96,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121423083256510",
           "sourceLabel": "스타뉴스",
@@ -2272,17 +2321,17 @@
               "문근영, 코로나19 확진으로 '우발라2' 생방송 불참 \"방송 보고 있을 것\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-14T15:09:25.637Z"
+            "collectedAt": "2026-12-14T16:09:41.310Z"
           }
         },
         {
-          "id": "issue-5",
-          "rank": 5,
+          "id": "issue-6",
+          "rank": 6,
           "keyword": "'계약결혼' 32기 영수, 국화에 영상 편지 전해..\"마음 생겼지만 각자의 길\"",
           "title": "'계약결혼' 32기 영수, 국화에 영상 편지 전해..\"마음 생겼지만 각자의 길\"",
           "rawKeyword": "'계약결혼' 32기 영수, 국화에 영상 편지 전해..\"마음 생겼지만 각자의 길\"",
           "description": "스타뉴스 최신 기사 · '계약결혼' 32기 영수, 국화에 영상 편지 전해..\"마음 생겼지만 각자의 길\"",
-          "priority": 96,
+          "priority": 95,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/14/2026121422534939153",
           "sourceLabel": "스타뉴스",
@@ -2329,17 +2378,17 @@
               "'계약결혼' 32기 영수, 국화에 영상 편지 전해..\"마음 생겼지만 각자의 길\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-14T14:09:54.677Z"
+            "collectedAt": "2026-12-14T16:09:41.310Z"
           }
         },
         {
-          "id": "issue-6",
-          "rank": 6,
+          "id": "issue-7",
+          "rank": 7,
           "keyword": "허채민, 사전 투표 6위의 반란..박진서 꺾고 현장 투표 실시간 1위",
           "title": "허채민, 사전 투표 6위의 반란..박진서 꺾고 현장 투표 실시간 1위",
           "rawKeyword": "허채민, 사전 투표 6위의 반란..박진서 꺾고 현장 투표 실시간 1위",
           "description": "스타뉴스 최신 기사 · 허채민, 사전 투표 6위의 반란..박진서 꺾고 현장 투표 실시간 1위",
-          "priority": 95,
+          "priority": 94,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121422013060587",
           "sourceLabel": "스타뉴스",
@@ -2386,17 +2435,17 @@
               "허채민, 사전 투표 6위의 반란..박진서 꺾고 현장 투표 실시간 1위"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-14T14:09:54.677Z"
+            "collectedAt": "2026-12-14T16:09:41.310Z"
           }
         },
         {
-          "id": "issue-7",
-          "rank": 7,
+          "id": "issue-8",
+          "rank": 8,
           "keyword": "김종현♥이현주, 열애는 맞고 동거는 틀리다..'첫키스' 호흡까지",
           "title": "김종현♥이현주, 열애는 맞고 동거는 틀리다..'첫키스' 호흡까지",
           "rawKeyword": "김종현♥이현주, 열애는 맞고 동거는 틀리다..'첫키스' 호흡까지",
           "description": "스타뉴스 최신 기사 · 김종현♥이현주, 열애는 맞고 동거는 틀리다..'첫키스' 호흡까지",
-          "priority": 94,
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/14/2026121422120623298",
           "sourceLabel": "스타뉴스",
@@ -2443,17 +2492,17 @@
               "김종현♥이현주, 열애는 맞고 동거는 틀리다..'첫키스' 호흡까지"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-14T14:09:54.677Z"
+            "collectedAt": "2026-12-14T16:09:41.310Z"
           }
         },
         {
-          "id": "issue-8",
-          "rank": 8,
+          "id": "issue-9",
+          "rank": 9,
           "keyword": "'결혼지옥' 멍투성이 아내 \"남편, 발로 차고 목 졸라..경찰만 4번 출동\"",
           "title": "'결혼지옥' 멍투성이 아내 \"남편, 발로 차고 목 졸라..경찰만 4번 출동\"",
           "rawKeyword": "'결혼지옥' 멍투성이 아내 \"남편, 발로 차고 목 졸라..경찰만 4번 출동\"",
           "description": "스타뉴스 최신 기사 · '결혼지옥' 멍투성이 아내 \"남편, 발로 차고 목 졸라..경찰만 4번 출동\"",
-          "priority": 93,
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121422073617602",
           "sourceLabel": "스타뉴스",
@@ -2500,17 +2549,17 @@
               "'결혼지옥' 멍투성이 아내 \"남편, 발로 차고 목 졸라..경찰만 4번 출동\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-14T14:09:54.677Z"
+            "collectedAt": "2026-12-14T16:09:41.310Z"
           }
         },
         {
-          "id": "issue-9",
-          "rank": 9,
+          "id": "issue-10",
+          "rank": 10,
           "keyword": "'결혼지옥' 남편, 아픈 아내에 \"너 죽으라고 난폭 운전한다\"..장화까지 던져 '충격'",
           "title": "'결혼지옥' 남편, 아픈 아내에 \"너 죽으라고 난폭 운전한다\"..장화까지 던져 '충격'",
           "rawKeyword": "'결혼지옥' 남편, 아픈 아내에 \"너 죽으라고 난폭 운전한다\"..장화까지 던져 '충격'",
           "description": "스타뉴스 최신 기사 · '결혼지옥' 남편, 아픈 아내에 \"너 죽으라고 난폭 운전한다\"..장화까지 던져 '충격'",
-          "priority": 92,
+          "priority": 91,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121421413491102",
           "sourceLabel": "스타뉴스",
@@ -2557,68 +2606,11 @@
               "'결혼지옥' 남편, 아픈 아내에 \"너 죽으라고 난폭 운전한다\"..장화까지 던져 '충격'"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-14T14:09:54.677Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\"",
-          "title": "배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\"",
-          "rawKeyword": "배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\"",
-          "description": "스타뉴스 최신 기사 · 배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\"",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/14/2026121421283517282",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "결혼에대하여",
-            "결혼이란",
-            "결혼영어로",
-            "결혼가사",
-            "김승현결혼",
-            "김동현결혼",
-            "권상우결혼",
-            "1년 몇주"
-          ],
-          "expansionSeed": "결혼",
-          "ago": "2026.12.14 ・ 21:52",
-          "publishedLabel": "2026-12-14T12:52:14.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121421283517282_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\" 최신 이슈와 핵심 내용 정리",
-              "home": "배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\", 배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\" 관련 확인할 점",
-              "topic": "배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/14/2026121421283517282",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121421283517282_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-14T14:09:54.677Z"
+            "collectedAt": "2026-12-14T16:09:41.310Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-14T15:11:22.807Z"
+  "updatedAt": "2026-12-14T16:11:53.532Z"
 }
