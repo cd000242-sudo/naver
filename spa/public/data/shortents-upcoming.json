@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T12:05:21.132Z",
+ "builtAt": "2026-12-14T12:15:24.358Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "외국인 정보 유출",
@@ -16,29 +16,29 @@
     "nate"
    ],
    "articles90": 29,
-   "recent20": 0,
+   "recent20": 2,
    "press": 27,
-   "firstArticleAt": "2026-12-14T10:42:00.000Z",
+   "firstArticleAt": "2026-12-14T10:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "법무부 '전자여행허가' 신청 외국인 1만2,000명 개인정보 유출",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-14T12:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971390?sid=102"
+    },
+    {
+     "title": "법무부 '전자여행허가' 신청 외국인 1만2000명 개인정보 유출",
+     "press": "busan.com",
+     "publishedAt": "2026-12-14T12:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411808?sid=102"
+    },
     {
      "title": "법무부 전자여행허가 홈페이지 해킹…외국인 1.2만 명 개인정보 유출",
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-14T11:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000561619?sid=102"
-    },
-    {
-     "title": "법무부 전자여행허가 시스템 해킹…외국인 1만2000명 정보 유출",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-14T11:42:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L261214202535b963"
-    },
-    {
-     "title": "전자여행허가 1만2000명 정보 유출…법무부는 어떻게 배상할까",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T11:40:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300816"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 0,
-   "press": 26,
+   "articles90": 28,
+   "recent20": 2,
+   "press": 27,
    "firstArticleAt": "2026-12-14T10:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "법무부 '전자여행허가' 신청 외국인 1만2,000명 개인정보 유출",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-14T12:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971390?sid=102"
+    },
+    {
+     "title": "법무부 '전자여행허가' 신청 외국인 1만2000명 개인정보 유출",
+     "press": "busan.com",
+     "publishedAt": "2026-12-14T12:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411808?sid=102"
+    },
+    {
      "title": "법무부 전자여행허가 홈페이지 해킹…외국인 1.2만 명 개인정보 유출",
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-14T11:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000561619?sid=102"
-    },
-    {
-     "title": "법무부 전자여행허가 시스템 해킹…외국인 1만2000명 정보 유출",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-14T11:42:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L261214202535b963"
-    },
-    {
-     "title": "전자여행허가 1만2000명 정보 유출…법무부는 어떻게 배상할까",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T11:40:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300816"
     }
    ]
   },
@@ -79,63 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 17,
+   "articles90": 21,
+   "recent20": 6,
+   "press": 21,
    "firstArticleAt": "2026-12-14T10:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌재, 29일 ‘曺 탄핵심판’ 첫 변론준비기일",
-     "press": "segye.com",
-     "publishedAt": "2026-12-14T12:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004183002?sid=102"
+     "title": "'조희대 탄핵' 29일 변론 절차 돌입…수명재판관 정계선·정형식(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T12:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014382811?sid=102"
     },
     {
-     "title": "'조희대 탄핵심판' 29일 첫 준비기일…전담팀 꾸려",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T11:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936227?sid=102"
+     "title": "헌재, 29일 첫 변론준비기일 연다",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-14T12:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005619108?sid=102"
     },
     {
-     "title": "曺 탄핵심판 29일 첫 변론준비기일… 수명재판관 정형식·정계선",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-14T11:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457484"
-    }
-   ]
-  },
-  {
-   "keyword": "이상민 내란 징역 9년 확정",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-14T10:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대법 “언론사 봉쇄, 단전·단수 지시는 내란 지속의 중요 임무”",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-14T12:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003489011?sid=102"
-    },
-    {
-     "title": "'단전단수' 이상민 징역 9년 확정…내란 재판 첫 결론",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T11:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936228?sid=161"
-    },
-    {
-     "title": "참여연대 \"이상민 내란죄 징역 9년 확정, 늦어도 너무 늦었다\"",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-14T11:26:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246030"
+     "title": "曺 탄핵 반대 시국선언 확산…김유정 \"비판 경청, 헌재 신속 심리 시급...",
+     "press": "natv.go.kr",
+     "publishedAt": "2026-12-14T12:08:00.000Z",
+     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514809"
     }
    ]
   },
@@ -172,15 +139,113 @@
    ]
   },
   {
+   "keyword": "이상민 내란 징역 9년 확정",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-14T10:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대법 “언론사 봉쇄, 단전·단수 지시는 내란 지속의 중요 임무”",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-14T12:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003489011?sid=102"
+    },
+    {
+     "title": "'단전단수' 이상민 징역 9년 확정…내란 재판 첫 결론",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-14T11:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936228?sid=161"
+    },
+    {
+     "title": "참여연대 \"이상민 내란죄 징역 9년 확정, 늦어도 너무 늦었다\"",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-14T11:26:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246030"
+    }
+   ]
+  },
+  {
+   "keyword": "MS 장애 인도 항공편 차질",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T11:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "MS 애저 장애에 인도 인디고항공 986편 차질",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-14T12:14:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261214500698"
+    },
+    {
+     "title": "비행기 멈춰 세운 MS 클라우드…인도서 항공기 900여편 운항 차질",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-14T11:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005777800?sid=105"
+    },
+    {
+     "title": "MS '애저' 장애에 발칵…항공편 900편 취소·지연 '대혼란'",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-14T11:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276185?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "정계선",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T10:49:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'조희대 탄핵' 29일 변론 절차 돌입…수명재판관 정계선·정형식(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T12:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014382811?sid=102"
+    },
+    {
+     "title": "曺 탄핵심판 29일 첫 변론준비기일… 수명재판관 정형식·정계선",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-14T11:32:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457484"
+    },
+    {
+     "title": "曺 탄핵 첫 변론준비기일 29일…수명재판관 정형식·정계선(종합2보)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T11:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009344590?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "구미 4대학 시국선언",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T10:36:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-14T11:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -201,71 +266,6 @@
      "press": "hidomin.com",
      "publishedAt": "2026-12-14T11:14:00.000Z",
      "link": "https://www.hidomin.com/news/articleView.html?idxno=733818"
-    }
-   ]
-  },
-  {
-   "keyword": "MS 장애 인도 항공편 차질",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T11:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "비행기 멈춰 세운 MS 클라우드…인도서 항공기 900여편 운항 차질",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-14T11:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005777800?sid=105"
-    },
-    {
-     "title": "MS '애저' 장애에 발칵…항공편 900편 취소·지연 '대혼란'",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-14T11:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001276185?sid=104"
-    },
-    {
-     "title": "MS 클라우드 애저 장애에 인도 최대항공사 287편 결항·699편 지연",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-14T11:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163979?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "정계선",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T10:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "曺 탄핵심판 29일 첫 변론준비기일… 수명재판관 정형식·정계선",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-14T11:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457484"
-    },
-    {
-     "title": "曺 탄핵 첫 변론준비기일 29일…수명재판관 정형식·정계선(종합2보)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T11:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344590?sid=102"
-    },
-    {
-     "title": "曺 탄핵심판 29일 첫 변론준비기일...수명재판관은 정형식·정계선",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-12-14T10:52:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=923779"
     }
    ]
   }
