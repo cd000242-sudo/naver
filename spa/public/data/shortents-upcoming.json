@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T07:33:25.185Z",
+ "builtAt": "2026-12-14T07:43:29.175Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,97 +8,191 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "이 대통령 한준호 강유정 임명 재가",
+   "keyword": "한준호 강유정 임명",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 88,
-   "recent20": 18,
-   "press": 71,
-   "firstArticleAt": "2026-12-14T06:04:00.000Z",
+   "articles90": 94,
+   "recent20": 19,
+   "press": 73,
+   "firstArticleAt": "2026-12-14T06:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국힘 \"李, 순방 중 한준호·강유정 기습 임명…도피성 꼼수 재가\"",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-14T07:32:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906670"
+     "title": "한준호 임명 강행에 野 맹폭…\"대국민 선전포고\" \"뉴 하나회 독재 내각...",
+     "press": "ilyoseoul.co.kr",
+     "publishedAt": "2026-12-14T07:42:00.000Z",
+     "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526441"
     },
     {
-     "title": "적합 여론 17%…한준호 임명이 던지는 질문",
-     "press": "newsverse.kr",
-     "publishedAt": "2026-12-14T07:30:00.000Z",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12250"
+     "title": "[OBS뉴스 오늘1] 한준호 임명 강행…'조희대 탄핵' 거센 후폭풍",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-14T07:40:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547030"
     },
     {
-     "title": "이재명 대통령, 순방 중 한준호 행안부 장관 임명 재가",
-     "press": "thereport.co.kr",
-     "publishedAt": "2026-12-14T07:28:00.000Z",
-     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94378"
+     "title": "한준호·강유정 입각…인천·경기 행정·문화정책 변화 주목",
+     "press": "incheonilbo.com",
+     "publishedAt": "2026-12-14T07:40:00.000Z",
+     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339325"
     }
    ]
   },
   {
    "keyword": "모두의 AI 정식 출시",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 49,
-   "recent20": 10,
+   "recent20": 12,
    "press": 44,
-   "firstArticleAt": "2026-12-14T06:04:00.000Z",
+   "firstArticleAt": "2026-12-14T06:16:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "KT 컨소시엄, '모두의 AI' 이음큐브 15일 정식 출시···TV, 전화로 생활...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-14T07:32:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246008"
+     "title": "첫발 뗀 '모두의 AI'…내년 프런티어급 '독자 AI' 개발에 4.6조 배팅",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-14T07:40:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261214001139"
     },
     {
-     "title": "이 대통령 \"모두의 AI, 담대한 도전…인공지능 강국의 이정표\"",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-14T07:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001167861?sid=105"
+     "title": "모두의 AI 첫 공개…전화·문자·카톡으로 AI 비서 무료 이용",
+     "press": "kado.net",
+     "publishedAt": "2026-12-14T07:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000216945?sid=101"
     },
     {
-     "title": "전국민 무료 AI 서비스 '모두의 AI' 공개‥내일 정식 출시",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-14T07:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542012?sid=101"
+     "title": "네이버 최수연 클로버X·큐 잇단 'AI 사업 좌초' 만회할까, 에이전트 '버...",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-14T07:36:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454418"
     }
    ]
   },
   {
-   "keyword": "조희대 탄핵심판 재판관회의",
+   "keyword": "경제6단체 정년연장 반대",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 43,
-   "recent20": 2,
-   "press": 36,
-   "firstArticleAt": "2026-12-14T06:05:00.000Z",
+   "articles90": 41,
+   "recent20": 11,
+   "press": 28,
+   "firstArticleAt": "2026-12-14T06:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "변호사 895명 \"조희대 탄핵은 권력 남용\"…시국선언 발표",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T07:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425108?sid=102"
+     "title": "기자회견하는 나경원 의원과 경제 6단체",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-14T07:42:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781555"
     },
     {
-     "title": "헌재, 曺 탄핵심판 첫 재판관회의…심판 일정·재판관 제척 여부 논의",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-14T07:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045799?sid=102"
+     "title": "65세 정년연장 추진하는 민주당…경제계 \"고령자 일자리 늘리다 청년 일...",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-14T07:40:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331411"
+    },
+    {
+     "title": "나경원 의원, 경제6단체와 정년연장 입법 반대 공동 기자회견",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-14T07:40:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781553"
+    }
+   ]
+  },
+  {
+   "keyword": "특검, 중앙선관위 금품수수 의혹",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 23,
+   "recent20": 2,
+   "press": 22,
+   "firstArticleAt": "2026-12-14T06:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "선관위 특검, '금품수수 의혹' 전 선관위 사무총장 압수수색",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-14T07:40:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231087"
+    },
+    {
+     "title": "선관위 특검, 중앙선관위 前사무총장 ‘금품수수 의혹’ 자택 압수수색",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-14T07:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572389?sid=102"
+    },
+    {
+     "title": "선관위 특검, 중앙선관위 전 사무총장 압수수색… 업체 특혜 후 금품수...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-14T07:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971332?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "공정위 건설사 담합 조사",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 21,
+   "recent20": 4,
+   "press": 21,
+   "firstArticleAt": "2026-12-14T06:14:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대건설 등 대형 건설사 9곳 '담합·리베이트' 의혹 조사",
+     "press": "safetimes.co.kr",
+     "publishedAt": "2026-12-14T07:42:00.000Z",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248567"
+    },
+    {
+     "title": "공정위, 건설사 9곳 현장조사…수도권 정비사업 담합 의혹",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-14T07:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144341?sid=101"
+    },
+    {
+     "title": "공정위, 대형 건설사 9곳 동시 현장조사…정비사업 입찰 담합 의혹",
+     "press": "thetracker.co.kr",
+     "publishedAt": "2026-12-14T07:33:00.000Z",
+     "link": "https://thetracker.co.kr/View.aspx?No=4357472"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 첫 회의 시작",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 19,
+   "recent20": 1,
+   "press": 18,
+   "firstArticleAt": "2026-12-14T06:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대, 전직 헌재소장·재판관 등 대리인단 꾸려…탄핵심판 대응 본격...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-14T07:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488909?sid=102"
+    },
+    {
+     "title": "중앙지법 부장판사회의, 정족수 미달로 27분 만에 종료",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-14T07:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211550?sid=102"
     },
     {
      "title": "李, 범여권 반대에도 한준호 임명… 헌재 ‘조희대 탄핵’ 심판 본격화...",
@@ -109,113 +203,23 @@
    ]
   },
   {
-   "keyword": "경제6단체 정년연장 반대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 42,
-   "recent20": 9,
-   "press": 30,
-   "firstArticleAt": "2026-12-14T06:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 정년연장 입법 반대 공동 기자회견하는 나경원-경제6단체",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-14T07:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457419"
-    },
-    {
-     "title": "경제6단체 “정년연장 입법 추진 즉각 중단하라”",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-14T07:32:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261214501053"
-    },
-    {
-     "title": "[포토] 나경원-경제6단체, 정년연장 입법 반대 공동 기자회견",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-14T07:30:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457417"
-    }
-   ]
-  },
-  {
-   "keyword": "이상민 징역 9년 확정",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 23,
-   "recent20": 3,
-   "press": 22,
-   "firstArticleAt": "2026-12-14T06:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘내란 첫 유죄 확정’에 민주 “741일만에…너무 오랜 시간 걸려”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-14T07:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836788?sid=100"
-    },
-    {
-     "title": "12·3 내란 첫 확정판결…與 \"이상민은 명확하게 내란범\"",
-     "press": "gobalnews.com",
-     "publishedAt": "2026-12-14T07:26:00.000Z",
-     "link": "https://www.gobalnews.com/news/articleView.html?idxno=203264"
-    },
-    {
-     "title": "[논평] 이상민 내란죄, 2년만의 확정판결 …지연된 정의다",
-     "press": "nongaek.com",
-     "publishedAt": "2026-12-14T07:26:00.000Z",
-     "link": "http://www.nongaek.com/news/articleView.html?idxno=97850"
-    }
-   ]
-  },
-  {
-   "keyword": "공정위 건설사 담합 조사",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 19,
-   "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-14T06:07:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "공정위, 담합·리베이트 의혹 대형 건설사 현장조사... '갑질 논란' DL이...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-14T07:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971336?sid=101"
-    },
-    {
-     "title": "공정위, 대형 건설사 9곳 현장조사…담합·리베이트 의혹",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-14T07:22:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030871"
-    },
-    {
-     "title": "공정위, 대형 건설사 9곳 현장조사…정비사업 담합·리베이트 의혹",
-     "press": "srtimes.kr",
-     "publishedAt": "2026-12-14T07:18:00.000Z",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=220301"
-    }
-   ]
-  },
-  {
    "keyword": "간쑤성 지진",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-14T06:06:00.000Z",
+   "articles90": 17,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-14T06:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "시진핑, G20 현장서 간쑤 지진 \"총력 구조\" 지시",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-14T07:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425123?sid=104"
+    },
     {
      "title": "中 간쑤성 규모 5.8 지진에 61명 사망...시진핑 방미 중 인명 피해 최소...",
      "press": "hankookilbo.com",
@@ -227,44 +231,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-14T07:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000936124?sid=104"
-    },
-    {
-     "title": "“집 흔들리자 마자 뛰쳐나와”…中 간쑤성서 규모 5.8 지진에 최소 61명...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-14T07:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769634?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "대학 AI 커닝 적발",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-14T06:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대학입학시험에도 'AI 커닝'…스마트안경 3건·초소형카메라 1건 적발",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-14T07:32:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124708"
-    },
-    {
-     "title": "연세대·한양대 등 대학별고사서 스마트안경 등 AI커닝 4건 적발",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-14T07:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195431?sid=102"
-    },
-    {
-     "title": "대학별 논술고사까지 파고든 ‘AI 커닝’…스마트안경 등 부정행위 4건...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T06:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572381?sid=102"
     }
    ]
   },
@@ -273,70 +239,37 @@
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 2,
+   "articles90": 17,
+   "recent20": 3,
    "press": 11,
-   "firstArticleAt": "2026-12-14T06:04:00.000Z",
+   "firstArticleAt": "2026-12-14T06:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "사퇴 압박받던 장동혁, 대여투쟁으로 당내 주도권 잡을까",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-14T07:42:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174085"
+    },
+    {
+     "title": "민주당, '대법원장 탄핵 규탄대회' 참석한 울산시체육회장에 \"사퇴하라...",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-14T07:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539494?sid=100"
+    },
     {
      "title": "의원총회 참석하는 장동혁 대표",
      "press": "gukjenews.com",
      "publishedAt": "2026-12-14T07:24:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781530"
-    },
-    {
-     "title": "[포토] 의원총회 참석한 장동혁 대표",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-14T07:16:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457413"
-    },
-    {
-     "title": "[포토] 의원총회 참석하는 장동혁-정점식",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-14T07:06:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457405"
-    }
-   ]
-  },
-  {
-   "keyword": "세종시 특별교부세 확보",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-14T06:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "세종시, 올해 정기 특별교부세 155억 원 확보… 시 출범 이후 역대 최대...",
-     "press": "newsworker.co.kr",
-     "publishedAt": "2026-12-14T07:30:00.000Z",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=519595"
-    },
-    {
-     "title": "세종시 정기 특별교부세 155억 원, 역대 최대",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-14T07:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004220038?sid=102"
-    },
-    {
-     "title": "[패트롤] 세종시",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-14T07:08:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261214028122983"
     }
    ]
   },
   {
    "keyword": "KCC 허훈 2라운드 MVP",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 9,
    "recent20": 0,
@@ -399,6 +332,38 @@
    ]
   },
   {
+   "keyword": "농작물",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T06:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "위성곤 제주지사 \"겨울장마.농작물 우박 피해는 재난...전담팀 구성·대...",
+     "press": "headlinejeju.co.kr",
+     "publishedAt": "2026-12-14T07:36:00.000Z",
+     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603831"
+    },
+    {
+     "title": "비 그친 뒤 영하권 추위·강원 산지 대설…농업시설물 붕괴·농작물 언...",
+     "press": "newsam.co.kr",
+     "publishedAt": "2026-12-14T07:00:00.000Z",
+     "link": "https://www.newsam.co.kr/news/article.html?no=44703"
+    },
+    {
+     "title": "제천시농업기술센터, 겨울철 한파·대설 대비 농작물 관리 당부",
+     "press": "dynews.co.kr",
+     "publishedAt": "2026-12-14T06:15:00.000Z",
+     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878330"
+    }
+   ]
+  },
+  {
    "keyword": "포스코그룹",
    "sources": [
     "signal.bz",
@@ -430,11 +395,43 @@
      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317660"
     }
    ]
+  },
+  {
+   "keyword": "현대엘리베이터",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-14T06:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "충주공고, 현대엘리베이터 지역연계교육과정 수료식",
+     "press": "dynews.co.kr",
+     "publishedAt": "2026-12-14T07:38:00.000Z",
+     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878454"
+    },
+    {
+     "title": "충주공고 현대엘리베이터 지역연계교육과정 수료식",
+     "press": "ccreview.co.kr",
+     "publishedAt": "2026-12-14T07:14:00.000Z",
+     "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=365175"
+    },
+    {
+     "title": "현대엘리베이터, AI 활용 업무혁신 성과 공유",
+     "press": "dynews.co.kr",
+     "publishedAt": "2026-12-14T06:14:00.000Z",
+     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878398"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1503,
+  "flagged": 1507,
   "matched": 634,
   "avgLeadMin": 546,
   "recent": [
