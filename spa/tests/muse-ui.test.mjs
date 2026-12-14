@@ -144,3 +144,52 @@ test('a paused own code remains first even with no other cards and accurately sa
   assert.match(html, /회원 추천코드 <span[^>]*>1<\/span>/);
   assert.match(html, /다른 회원의 코드가 등록되면 내 코드 옆에/);
 });
+
+const mockCards = n => Array.from({length:n}, (_,i) => code('other-' + i));
+const cardIds = html => [...html.matchAll(/data-muse-code="([^"]+)"/g)].map(match => match[1]);
+
+test('first nine shared slots include own card, while personal history stays separate', () => {
+  const items = mockCards(10);
+  const usedCodes = [code('used', { usedAt:'2026-12-14T00:00:00Z' })];
+  const ownCode = code('own', { isMine:true, status:'paused' });
+  const html = show({ member:true, board:{ items, ownCode, usedCodes } });
+  assert.deepEqual(cardIds(html), ['own', ...items.slice(0,8).map(item => item.id), 'used']);
+  assert.match(html, /회원 추천코드 <span[^>]*>11<\/span>/);
+  assert.match(html, /2개 더 보기/);
+  assert.match(html, /aria-controls="muse-shared-grid"/);
+  const guest = show({board:{ items, ownCode:null, usedCodes:[] }});
+  assert.deepEqual(cardIds(guest), items.slice(0,9).map(item => item.id));
+  assert.match(guest, /1개 더 보기/);
+  const exact = show({member:true, board:{items:items.slice(0,8), ownCode, usedCodes}});
+  assert.doesNotMatch(exact, /개 더 보기|aria-controls="muse-shared-grid"/);
+});
+
+test('expand nine at a time, keep the limit during shuffling and collapse to the current first nine', () => {
+  let limit;
+  const View = createLoader({ useState(initial) {
+    limit ??= initial;
+    return [limit, value => { limit = typeof value === 'function' ? value(limit) : value; }];
+  } })('../../src/components/muse/MuseBoardView.tsx').default;
+  const items = mockCards(19);
+  const render = list => {
+    const tree = View({ member:true, ready:true, board:{items:list, ownCode:code('own',{isMine:true}), usedCodes:[]} });
+    const find = node => Array.isArray(node) ? node.flatMap(find) : node?.props ? [node, ...find(node.props.children)] : [];
+    const nodes = find(tree);
+    const buttons = nodes.filter(n => n.type === 'button' && n.props['aria-controls'] === 'muse-shared-grid');
+    const cards = nodes.filter(n => n.props.item).map(n => n.props.item.id);
+    return {cards, buttons};
+  };
+  const first = render(items);
+  assert.equal(first.cards.length,9);
+  first.buttons[0].props.onClick();
+  assert.equal(render(items).cards.length,18);
+  const shuffled = [...items].reverse();
+  const second = render(shuffled);
+  assert.deepEqual(second.cards, ['own', ...shuffled.slice(0,17).map(item=>item.id)]);
+  second.buttons[0].props.onClick();
+  const last = render(shuffled);
+  assert.equal(last.cards.length,20);
+  assert.equal(last.buttons.length,1);
+  last.buttons[0].props.onClick();
+  assert.deepEqual(render(shuffled).cards,['own', ...shuffled.slice(0,8).map(item=>item.id)]);
+});
