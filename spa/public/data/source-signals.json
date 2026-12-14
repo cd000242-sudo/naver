@@ -29,9 +29,9 @@
         {
           "id": "naver-2",
           "rank": 2,
-          "keyword": "사다리차 전도 1호선 운행 중단",
-          "title": "사다리차 전도 1호선 운행 중단",
-          "rawKeyword": "사다리차 전도 1호선 운행 중단",
+          "keyword": "사다리차 사고로 1호선 운행 중단",
+          "title": "사다리차 사고로 1호선 운행 중단",
+          "rawKeyword": "사다리차 사고로 1호선 운행 중단",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "naver",
@@ -50,95 +50,53 @@
         {
           "id": "naver-3",
           "rank": 3,
-          "keyword": "헌재 조희대 탄핵 29일",
-          "title": "헌재 조희대 탄핵 29일",
-          "rawKeyword": "헌재 조희대 탄핵 29일",
+          "keyword": "모두의 AI 국민과 함께하는 똑똑한 이웃",
+          "title": "모두의 AI 국민과 함께하는 똑똑한 이웃",
+          "rawKeyword": "모두의 AI 국민과 함께하는 똑똑한 이웃",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "naver",
           "expansions": [
-            "조희대 탄핵",
-            "조희대 탄핵 이유",
-            "조희대 탄핵안",
-            "헌재 탄핵",
-            "조희대 대법원장",
-            "조희대 나무위키",
-            "조희대 임기",
-            "조희대 윤석열"
+            "모두의카드",
+            "모두의 ai",
+            "모두의요금제",
+            "모두의창업",
+            "모두의풋살",
+            "모두의주차장",
+            "이웃집 백만장자",
+            "이웃 영어로"
           ],
-          "expansionSeed": "조희대"
+          "expansionSeed": "모두"
         },
         {
           "id": "naver-4",
           "rank": 4,
-          "keyword": "구미 4대학 시국선언",
-          "title": "구미 4대학 시국선언",
-          "rawKeyword": "구미 4대학 시국선언",
+          "keyword": "세율",
+          "title": "세율",
+          "rawKeyword": "세율",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "naver",
           "expansions": [
-            "구미 날씨",
-            "구미 가볼만한곳",
-            "구미 맛집",
-            "구미 cgv",
-            "구미cc",
-            "구미 선산곱창",
-            "구미 쿠우쿠우",
-            "구미대학교"
+            "세율 뜻",
+            "소득세율 구간",
+            "법인세율",
+            "상속세 세율",
+            "종합소득세 세율",
+            "증여세 세율",
+            "소득세율",
+            "소득세율표"
           ],
-          "expansionSeed": "구미"
+          "expansionSeed": "세율"
         },
         {
           "id": "naver-5",
           "rank": 5,
-          "keyword": "이상민 내란 징역 9년 확정",
-          "title": "이상민 내란 징역 9년 확정",
-          "rawKeyword": "이상민 내란 징역 9년 확정",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "이상민 와이프",
-            "이상민 장관",
-            "이상민 농구선수",
-            "이상민 감독",
-            "이상민 배우",
-            "이상민 나무위키",
-            "이상민 가수",
-            "이상민의원"
-          ],
-          "expansionSeed": "이상민"
-        },
-        {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "기예르모 에레디아",
-          "title": "기예르모 에레디아",
-          "rawKeyword": "기예르모 에레디아",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "기예르모 에레디아",
-            "기예르모 델 토로",
-            "기예르모델",
-            "기예르모 뜻",
-            "에레디아 재계약",
-            "ssg 에레디아",
-            "에레디아 성적",
-            "에레디아 나무위키"
-          ],
-          "expansionSeed": "기예르모"
-        },
-        {
-          "id": "naver-7",
-          "rank": 7,
           "keyword": "MS 장애 인도 항공편 차질",
           "title": "MS 장애 인도 항공편 차질",
           "rawKeyword": "MS 장애 인도 항공편 차질",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
+          "priority": 96,
           "source": "naver",
           "expansions": [
             "MSN",
@@ -153,18 +111,81 @@
           "expansionSeed": "MS"
         },
         {
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "도심속바다",
+          "title": "도심",
+          "rawKeyword": "도심",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "도심속바다",
+            "도심역",
+            "도심공항터미널",
+            "도심산장",
+            "연산 도심속바다",
+            "도시맥주",
+            "도시미관갤",
+            "한국도심공항"
+          ],
+          "expansionSeed": "도심"
+        },
+        {
+          "id": "naver-7",
+          "rank": 7,
+          "keyword": "김종현",
+          "title": "김종현",
+          "rawKeyword": "김종현",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "naver",
+          "expansions": [
+            "뉴이스트 김종현",
+            "샤이니 김종현",
+            "김종현 이현주",
+            "김종현내과",
+            "김종현 행복지수",
+            "더쿠 김종현",
+            "김종현내과의원",
+            "김종현내과 내시경"
+          ],
+          "expansionSeed": "김종현"
+        },
+        {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "LG 손유찬이 돌파",
-          "title": "LG 손유찬이 돌파",
-          "rawKeyword": "LG 손유찬이 돌파",
+          "keyword": "시진핑 EU 정상회담",
+          "title": "시진핑 EU 정상회담",
+          "rawKeyword": "시진핑 EU 정상회담",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "LG 트윈스",
-            "돌파수학",
+            "시진핑 나무위키",
+            "시진핑 중국집",
+            "시진핑 임기",
+            "시진핑 짤",
+            "시진핑 자녀",
+            "시진핑 점자",
+            "중국 시진핑",
+            "시진핑 김정은"
+          ],
+          "expansionSeed": "시진핑"
+        },
+        {
+          "id": "naver-9",
+          "rank": 9,
+          "keyword": "LG 손유찬 통과",
+          "title": "LG 손유찬 통과",
+          "rawKeyword": "LG 손유찬 통과",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 92,
+          "source": "naver",
+          "expansions": [
             "한양대 손유찬",
+            "LG 트윈스",
+            "통과 1타",
             "lg전자",
             "lg u플러스",
             "lg u+",
@@ -174,36 +195,25 @@
           "expansionSeed": "손유찬"
         },
         {
-          "id": "naver-9",
-          "rank": 9,
-          "keyword": "정계선",
-          "title": "정계선",
-          "rawKeyword": "정계선",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 92,
-          "source": "naver",
-          "expansions": []
-        },
-        {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "간쑤성 지진",
-          "title": "간쑤성 지진",
-          "rawKeyword": "간쑤성 지진",
+          "keyword": "배성재 김다영 득남 산모 건강",
+          "title": "배성재 김다영 득남 산모 건강",
+          "rawKeyword": "배성재 김다영 득남 산모 건강",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "간쑤성 여행",
-            "간쑤성 위치",
-            "간쑤성 둔황",
-            "간쑤성 시간",
-            "간쑤성 란저우",
-            "간쑤성 지도",
-            "간쑤성 수도",
-            "간쑤성 나무위키"
+            "김다영 배성재",
+            "배성재의 텐",
+            "배성재 와이프",
+            "배성재 형",
+            "배성재 김보름",
+            "배성재 아나운서",
+            "배성재 나무위키",
+            "배성재 감독"
           ],
-          "expansionSeed": "간쑤성"
+          "expansionSeed": "배성재"
         }
       ]
     },
@@ -235,134 +245,74 @@
         {
           "id": "daum-2",
           "rank": 2,
-          "keyword": "대법원장 탄핵소추",
-          "title": "대법원장 탄핵소추",
-          "rawKeyword": "대법원장 탄핵소추",
+          "keyword": "남유정 우울 지수 고백",
+          "title": "남유정 우울 지수 고백",
+          "rawKeyword": "남유정 우울 지수 고백",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "daum",
           "expansions": [
-            "대법원장 탄핵소추안",
-            "대법원장 탄핵소추 정족수",
-            "대법원장 탄핵소추 절차",
-            "대법원장 탄핵소추 의결 정족수",
-            "대법원장 탄핵 소추 요건"
+            "이규한 남유정",
+            "남유정 이규한",
+            "남유정 성우",
+            "브브걸 남유정",
+            "성우 남유정",
+            "남유정 나무위키",
+            "솔로라서2 남유정",
+            "남유정 자기소개서"
           ],
-          "expansionSeed": "대법원장 탄핵소추"
+          "expansionSeed": "남유정"
         },
         {
           "id": "daum-3",
           "rank": 3,
-          "keyword": "이상민 징역 9년 확정",
-          "title": "이상민 징역 9년 확정",
-          "rawKeyword": "이상민 징역 9년 확정",
+          "keyword": "이승윤 콘서트 0",
+          "title": "이승윤 콘서트 0",
+          "rawKeyword": "이승윤 콘서트 0",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "daum",
           "expansions": [
-            "이상민 와이프",
-            "이상민 장관",
-            "이상민 농구선수",
-            "이상민 감독",
-            "이상민 배우",
-            "이상민 나무위키",
-            "이상민 가수",
-            "이상민의원"
+            "이승윤 콘서트",
+            "이승윤 개그맨",
+            "이승윤 가수",
+            "이승윤갤러리",
+            "이승윤 나무위키",
+            "이승윤 짤",
+            "이승윤갤",
+            "개그맨 이승윤"
           ],
-          "expansionSeed": "이상민"
+          "expansionSeed": "이승윤"
         },
         {
           "id": "daum-4",
           "rank": 4,
-          "keyword": "한수아 카리나 사진 삭제",
-          "title": "한수아 카리나 사진 삭제",
-          "rawKeyword": "한수아 카리나 사진 삭제",
+          "keyword": "배성재 김다영 득남",
+          "title": "배성재 김다영 득남",
+          "rawKeyword": "배성재 김다영 득남",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "daum",
           "expansions": [
-            "한수아 카리나",
-            "카리나 한수아",
-            "한수아 나무위키",
-            "한수아 주종혁",
-            "한수아 배우",
-            "한수아 단발",
-            "한수아 펜트하우스",
-            "펜트하우스 한수아"
+            "김다영 배성재",
+            "배성재의 텐",
+            "배성재 와이프",
+            "배성재 형",
+            "배성재 김보름",
+            "배성재 아나운서",
+            "배성재 나무위키",
+            "배성재 감독"
           ],
-          "expansionSeed": "한수아"
+          "expansionSeed": "배성재"
         },
         {
           "id": "daum-5",
           "rank": 5,
-          "keyword": "1호선",
-          "title": "1호선",
-          "rawKeyword": "1호선",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "daum",
-          "expansions": [
-            "1호선 노선도",
-            "1호선 파업",
-            "1호선 시간표",
-            "1호선 지연",
-            "1호선 급행",
-            "1호선 실시간",
-            "1호선 준법투쟁",
-            "1호선 급행 정차역"
-          ],
-          "expansionSeed": "1호선"
-        },
-        {
-          "id": "daum-6",
-          "rank": 6,
-          "keyword": "이종석 전 헌재소장 대리인",
-          "title": "이종석 전 헌재소장 대리인",
-          "rawKeyword": "이종석 전 헌재소장 대리인",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "daum",
-          "expansions": [
-            "이종석 아이유",
-            "이종석 나무위키",
-            "이종석 드라마",
-            "이종석 국정원장",
-            "아이유 이종석",
-            "배우 이종석",
-            "이종석배우",
-            "대리인 위임장"
-          ],
-          "expansionSeed": "이종석"
-        },
-        {
-          "id": "daum-7",
-          "rank": 7,
-          "keyword": "한준호 임명 재가",
-          "title": "한준호 임명 재가",
-          "rawKeyword": "한준호 임명 재가",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "daum",
-          "expansions": [
-            "한준호 임명",
-            "한준호 나무위키",
-            "한준호 아나운서",
-            "행안부장관 한준호",
-            "한준호의원",
-            "한준호 학력",
-            "한준호 국회의원",
-            "한준호 프로필"
-          ],
-          "expansionSeed": "한준호"
-        },
-        {
-          "id": "daum-8",
-          "rank": 8,
           "keyword": "쌍둥이자리 유성우 절정",
           "title": "쌍둥이자리 유성우 절정",
           "rawKeyword": "쌍둥이자리 유성우 절정",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 93,
+          "priority": 96,
           "source": "daum",
           "expansions": [
             "쌍둥이자리 유성우",
@@ -375,6 +325,69 @@
             "쌍둥이자리 운세"
           ],
           "expansionSeed": "유성우"
+        },
+        {
+          "id": "daum-6",
+          "rank": 6,
+          "keyword": "김지수 프라하 여행사",
+          "title": "김지수 프라하 여행사",
+          "rawKeyword": "김지수 프라하 여행사",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "daum",
+          "expansions": [
+            "김지수 프라하",
+            "김지수 배우",
+            "김지수 나무위키",
+            "김지수 가수",
+            "김지수 축구",
+            "김지수 야구",
+            "배우 김지수",
+            "여행사창업"
+          ],
+          "expansionSeed": "김지수"
+        },
+        {
+          "id": "daum-7",
+          "rank": 7,
+          "keyword": "BNK 삼성생명전 승리",
+          "title": "BNK 삼성생명전 승리",
+          "rawKeyword": "BNK 삼성생명전 승리",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "daum",
+          "expansions": [
+            "BNK 썸",
+            "BNK금융지주",
+            "BNK투자증권",
+            "승리 와이프",
+            "승리 와이프 얼굴",
+            "빅뱅 승리",
+            "승리 나무위키",
+            "승리 버닝썬"
+          ],
+          "expansionSeed": "BNK"
+        },
+        {
+          "id": "daum-8",
+          "rank": 8,
+          "keyword": "김종현 이현주 열애 인정",
+          "title": "김종현 이현주 열애 인정",
+          "rawKeyword": "김종현 이현주 열애 인정",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 93,
+          "source": "daum",
+          "expansions": [
+            "김종현 이현주",
+            "뉴이스트 김종현",
+            "샤이니 김종현",
+            "김종현내과",
+            "김종현 행복지수",
+            "더쿠 김종현",
+            "김종현내과의원",
+            "김종현내과 내시경"
+          ],
+          "expansionSeed": "김종현"
         },
         {
           "id": "daum-9",
@@ -400,23 +413,23 @@
         {
           "id": "daum-10",
           "rank": 10,
-          "keyword": "솔로라서 2",
-          "title": "솔로라서 2",
-          "rawKeyword": "솔로라서 2",
+          "keyword": "이상민 징역 9년 확정",
+          "title": "이상민 징역 9년 확정",
+          "rawKeyword": "이상민 징역 9년 확정",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "daum",
           "expansions": [
-            "솔로라서2",
-            "솔로라서 2 재방송",
-            "솔로라서 2 방송채널",
-            "솔로라서 2 재방",
-            "솔로라서 2 ott 다시보기",
-            "솔로라서 2 재방송 ott",
-            "솔로라서2 심이영",
-            "솔로라서2 출연진"
+            "이상민 와이프",
+            "이상민 장관",
+            "이상민 농구선수",
+            "이상민 감독",
+            "이상민 배우",
+            "이상민 나무위키",
+            "이상민 가수",
+            "이상민의원"
           ],
-          "expansionSeed": "솔로라서 2"
+          "expansionSeed": "이상민"
         }
       ]
     },
@@ -448,16 +461,37 @@
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "김종현 이현주 열애",
-          "title": "김종현 이현주 열애",
-          "rawKeyword": "김종현 이현주 열애",
+          "keyword": "배성재 김다영 득남",
+          "title": "배성재 김다영 득남",
+          "rawKeyword": "배성재 김다영 득남",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "김종현 이현주",
+            "김다영 배성재",
+            "배성재의 텐",
+            "배성재 와이프",
+            "배성재 형",
+            "배성재 김보름",
+            "배성재 아나운서",
+            "배성재 나무위키",
+            "배성재 감독"
+          ],
+          "expansionSeed": "배성재"
+        },
+        {
+          "id": "nate-3",
+          "rank": 3,
+          "keyword": "김종현 열애 인정",
+          "title": "김종현 열애 인정",
+          "rawKeyword": "김종현 열애 인정",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "nate",
+          "expansions": [
             "뉴이스트 김종현",
             "샤이니 김종현",
+            "김종현 이현주",
             "김종현내과",
             "김종현 행복지수",
             "더쿠 김종현",
@@ -467,46 +501,25 @@
           "expansionSeed": "김종현"
         },
         {
-          "id": "nate-3",
-          "rank": 3,
-          "keyword": "LG 손유찬 돌파",
-          "title": "LG 손유찬 돌파",
-          "rawKeyword": "LG 손유찬 돌파",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "nate",
-          "expansions": [
-            "한양대 손유찬",
-            "LG 트윈스",
-            "돌파수학",
-            "lg전자",
-            "lg u플러스",
-            "lg u+",
-            "lg서비스센터",
-            "lg cns"
-          ],
-          "expansionSeed": "손유찬"
-        },
-        {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "구미 4개 대학",
-          "title": "구미 4개 대학",
-          "rawKeyword": "구미 4개 대학",
+          "keyword": "법무부 전자여행허가 유출",
+          "title": "법무부 전자여행허가 유출",
+          "rawKeyword": "법무부 전자여행허가 유출",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "구미대학교",
-            "구미 날씨",
-            "구미 가볼만한곳",
-            "구미 맛집",
-            "구미 cgv",
-            "구미cc",
-            "구미 선산곱창",
-            "구미 쿠우쿠우"
+            "법무부온라인민원",
+            "법무부장관",
+            "법무부 접견예약",
+            "법무부 교정본부",
+            "법무부 홈페이지",
+            "법무부 채용",
+            "법무부차관",
+            "온라인법무부"
           ],
-          "expansionSeed": "구미"
+          "expansionSeed": "법무부"
         },
         {
           "id": "nate-5",
@@ -2044,11 +2057,301 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\"",
+          "title": "배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\"",
+          "rawKeyword": "배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\"",
+          "description": "스타뉴스 최신 기사 · 배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\"",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/14/2026121421283517282",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "결혼에대하여",
+            "결혼이란",
+            "결혼영어로",
+            "결혼가사",
+            "김승현결혼",
+            "김동현결혼",
+            "권상우결혼",
+            "1년 몇주"
+          ],
+          "expansionSeed": "결혼",
+          "ago": "16분 전",
+          "agoMinutes": 16,
+          "publishedLabel": "2026-12-14T12:52:14.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121421283517282_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\" 최신 이슈와 핵심 내용 정리",
+              "home": "배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\", 배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\" 관련 확인할 점",
+              "topic": "배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/14/2026121421283517282",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121421283517282_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-14T13:09:47.281Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
+          "keyword": "'이규한과 결별' 남유정 \"우울 지수 높게 나왔다\"..혼자가 편해진 이유",
+          "title": "'이규한과 결별' 남유정 \"우울 지수 높게 나왔다\"..혼자가 편해진 이유",
+          "rawKeyword": "'이규한과 결별' 남유정 \"우울 지수 높게 나왔다\"..혼자가 편해진 이유",
+          "description": "스타뉴스 최신 기사 · '이규한과 결별' 남유정 \"우울 지수 높게 나왔다\"..혼자가 편해진 이유",
+          "priority": 99,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121421191799392",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "이규한 남유정",
+            "남유정 이규한",
+            "남유정 성우",
+            "브브걸 남유정",
+            "성우 남유정",
+            "남유정 나무위키",
+            "솔로라서2 남유정",
+            "남유정 자기소개서"
+          ],
+          "expansionSeed": "남유정",
+          "ago": "24분 전",
+          "agoMinutes": 24,
+          "publishedLabel": "2026-12-14T12:44:26.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121421191799392_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'이규한과 결별' 남유정 \"우울 지수 높게 나왔다\"..혼자가 편해진 이유 최신 이슈와 핵심 내용 정리",
+              "home": "'이규한과 결별' 남유정 \"우울 지수 높게 나왔다\"..혼자가 편해진 이유, '이규한과 결별' 남유정 \"우울 지수 높게 나왔다\"..혼자가 편해진 이유 관련 확인할 점",
+              "topic": "'이규한과 결별' 남유정 \"우울 지수 높게 나왔다\"..혼자가 편해진 이유",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '이규한과 결별' 남유정 \"우울 지수 높게 나왔다\"..혼자가 편해진 이유",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121421191799392",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121421191799392_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'이규한과 결별' 남유정 \"우울 지수 높게 나왔다\"..혼자가 편해진 이유"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-14T13:09:47.281Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
+          "keyword": "이혜영, 이상민 빚 40억 갚았다..\"사과 받고 싶어, 기다릴게\" 영상 편지",
+          "title": "이혜영, 이상민 빚 40억 갚았다..\"사과 받고 싶어, 기다릴게\" 영상 편지",
+          "rawKeyword": "이혜영, 이상민 빚 40억 갚았다..\"사과 받고 싶어, 기다릴게\" 영상 편지",
+          "description": "스타뉴스 최신 기사 · 이혜영, 이상민 빚 40억 갚았다..\"사과 받고 싶어, 기다릴게\" 영상 편지",
+          "priority": 98,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121421013366052",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "이상민 와이프",
+            "이상민 장관",
+            "이상민 농구선수",
+            "이상민 감독",
+            "이상민 배우",
+            "이상민 나무위키",
+            "이상민 가수",
+            "이상민의원"
+          ],
+          "expansionSeed": "이혜영",
+          "ago": "25분 전",
+          "agoMinutes": 25,
+          "publishedLabel": "2026-12-14T12:42:47.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121421013366052_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "이혜영, 이상민 빚 40억 갚았다..\"사과 받고 싶어, 기다릴게\" 영상 편지 최신 이슈와 핵심 내용 정리",
+              "home": "이혜영, 이상민 빚 40억 갚았다..\"사과 받고 싶어, 기다릴게\" 영상 편지, 이혜영, 이상민 빚 40억 갚았다..\"사과 받고 싶어, 기다릴게\" 영상 편지 관련 확인할 점",
+              "topic": "이혜영, 이상민 빚 40억 갚았다..\"사과 받고 싶어, 기다릴게\" 영상 편지",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 이혜영, 이상민 빚 40억 갚았다..\"사과 받고 싶어, 기다릴게\" 영상 편지",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121421013366052",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121421013366052_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "이혜영, 이상민 빚 40억 갚았다..\"사과 받고 싶어, 기다릴게\" 영상 편지"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-14T13:09:47.281Z"
+          }
+        },
+        {
+          "id": "issue-4",
+          "rank": 4,
+          "keyword": "소녀시대 태연, 속내 고백 \"연애도 결혼도 해야..사람답게 살고 싶어\"",
+          "title": "소녀시대 태연, 속내 고백 \"연애도 결혼도 해야..사람답게 살고 싶어\"",
+          "rawKeyword": "소녀시대 태연, 속내 고백 \"연애도 결혼도 해야..사람답게 살고 싶어\"",
+          "description": "스타뉴스 최신 기사 · 소녀시대 태연, 속내 고백 \"연애도 결혼도 해야..사람답게 살고 싶어\"",
+          "priority": 97,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/14/2026121420314089212",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "소녀시대 유리",
+            "소녀시대 수영",
+            "소녀시대 서현",
+            "소녀시대 효연",
+            "소녀시대 윤아",
+            "소녀시대 나무위키",
+            "소녀시대 멤버",
+            "소녀시대 제시카"
+          ],
+          "expansionSeed": "소녀시대",
+          "ago": "46분 전",
+          "agoMinutes": 46,
+          "publishedLabel": "2026-12-14T12:22:22.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121420314089212_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "소녀시대 태연, 속내 고백 \"연애도 결혼도 해야..사람답게 살고 싶어\" 최신 이슈와 핵심 내용 정리",
+              "home": "소녀시대 태연, 속내 고백 \"연애도 결혼도 해야..사람답게 살고 싶어\", 소녀시대 태연, 속내 고백 \"연애도 결혼도 해야..사람답게 살고 싶어\" 관련 확인할 점",
+              "topic": "소녀시대 태연, 속내 고백 \"연애도 결혼도 해야..사람답게 살고 싶어\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 소녀시대 태연, 속내 고백 \"연애도 결혼도 해야..사람답게 살고 싶어\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/14/2026121420314089212",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121420314089212_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "소녀시대 태연, 속내 고백 \"연애도 결혼도 해야..사람답게 살고 싶어\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-14T13:09:47.281Z"
+          }
+        },
+        {
+          "id": "issue-5",
+          "rank": 5,
+          "keyword": "'체코서 CEO 변신' 김지수, 서울 집 공개..방마다 가득 찬 옷→거실에 침대",
+          "title": "'체코서 CEO 변신' 김지수, 서울 집 공개..방마다 가득 찬 옷→거실에 침대",
+          "rawKeyword": "'체코서 CEO 변신' 김지수, 서울 집 공개..방마다 가득 찬 옷→거실에 침대",
+          "description": "스타뉴스 최신 기사 · '체코서 CEO 변신' 김지수, 서울 집 공개..방마다 가득 찬 옷→거실에 침대",
+          "priority": 96,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121420414638251",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "CEO CFO CIO 뜻",
+            "CEO 약자",
+            "미니침대",
+            "3층침대",
+            "침대사이즈",
+            "퀸침대",
+            "침대렌탈",
+            "침대매트리스"
+          ],
+          "expansionSeed": "김지수",
+          "ago": "49분 전",
+          "agoMinutes": 49,
+          "publishedLabel": "2026-12-14T12:19:11.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121420414638251_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'체코서 CEO 변신' 김지수, 서울 집 공개..방마다 가득 찬 옷→거실에 침대 최신 이슈와 핵심 내용 정리",
+              "home": "'체코서 CEO 변신' 김지수, 서울 집 공개..방마다 가득 찬 옷→거실에 침대, '체코서 CEO 변신' 김지수, 서울 집 공개..방마다 가득 찬 옷→거실에 침대 관련 확인할 점",
+              "topic": "'체코서 CEO 변신' 김지수, 서울 집 공개..방마다 가득 찬 옷→거실에 침대",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '체코서 CEO 변신' 김지수, 서울 집 공개..방마다 가득 찬 옷→거실에 침대",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121420414638251",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121420414638251_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'체코서 CEO 변신' 김지수, 서울 집 공개..방마다 가득 찬 옷→거실에 침대"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-14T13:09:47.281Z"
+          }
+        },
+        {
+          "id": "issue-6",
+          "rank": 6,
           "keyword": "이혜영, 전 남편 이상민 빚 30~40억 갚아..\"안 좋은 생각도\"",
           "title": "이혜영, 전 남편 이상민 빚 30~40억 갚아..\"안 좋은 생각도\"",
           "rawKeyword": "이혜영, 전 남편 이상민 빚 30~40억 갚아..\"안 좋은 생각도\"",
           "description": "스타뉴스 최신 기사 · 이혜영, 전 남편 이상민 빚 30~40억 갚아..\"안 좋은 생각도\"",
-          "priority": 100,
+          "priority": 95,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121420365351988",
           "sourceLabel": "스타뉴스",
@@ -2063,8 +2366,8 @@
             "이상민의원"
           ],
           "expansionSeed": "이혜영",
-          "ago": "3분 전",
-          "agoMinutes": 3,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-14T12:05:05.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121420365351988_1.jpg",
           "insight": {
@@ -2100,13 +2403,13 @@
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-7",
+          "rank": 7,
           "keyword": "김지수, 체코서 CEO 변신..사업 얼마나 잘되길래 \"한국 올 시간도 없다고\"",
           "title": "김지수, 체코서 CEO 변신..사업 얼마나 잘되길래 \"한국 올 시간도 없다고\"",
           "rawKeyword": "김지수, 체코서 CEO 변신..사업 얼마나 잘되길래 \"한국 올 시간도 없다고\"",
           "description": "스타뉴스 최신 기사 · 김지수, 체코서 CEO 변신..사업 얼마나 잘되길래 \"한국 올 시간도 없다고\"",
-          "priority": 99,
+          "priority": 94,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121420244516220",
           "sourceLabel": "스타뉴스",
@@ -2121,8 +2424,8 @@
             "김지숙"
           ],
           "expansionSeed": "김지수",
-          "ago": "8분 전",
-          "agoMinutes": 8,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-14T12:00:25.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121420244516220_1.jpg",
           "insight": {
@@ -2158,13 +2461,13 @@
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
-          "keyword": "배성재♥김다영, 아들 아빠 됐다..주말 득남 \"밤새 아내 곁 지켜\"",
-          "title": "배성재♥김다영, 아들 아빠 됐다..주말 득남 \"밤새 아내 곁 지켜\"",
-          "rawKeyword": "배성재♥김다영, 아들 아빠 됐다..주말 득남 \"밤새 아내 곁 지켜\"",
-          "description": "스타뉴스 최신 기사 · 배성재♥김다영, 아들 아빠 됐다..주말 득남 \"밤새 아내 곁 지켜\"",
-          "priority": 98,
+          "id": "issue-8",
+          "rank": 8,
+          "keyword": "배성재, 아들 아빠 됐다..♥김다영 주말 득남 \"밤새 곁 지켜\"",
+          "title": "배성재, 아들 아빠 됐다..♥김다영 주말 득남 \"밤새 곁 지켜\"",
+          "rawKeyword": "배성재, 아들 아빠 됐다..♥김다영 주말 득남 \"밤새 곁 지켜\"",
+          "description": "스타뉴스 최신 기사 · 배성재, 아들 아빠 됐다..♥김다영 주말 득남 \"밤새 곁 지켜\"",
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/14/2026121420385638585",
           "sourceLabel": "스타뉴스",
@@ -2176,23 +2479,23 @@
             "엄마친구아들",
             "아들 낳는 방법",
             "양계장집아들",
-            "아빠어디가"
+            "배성재의 텐"
           ],
-          "expansionSeed": "아들",
-          "ago": "23분 전",
-          "agoMinutes": 23,
+          "expansionSeed": "배성재",
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-14T11:44:53.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121420385638585_1.jpg",
           "insight": {
             "titles": {
-              "seo": "배성재♥김다영, 아들 아빠 됐다..주말 득남 \"밤새 아내 곁 지켜\" 최신 이슈와 핵심 내용 정리",
-              "home": "배성재♥김다영, 아들 아빠 됐다..주말 득남 \"밤새 아내 곁 지켜\", 배성재♥김다영, 아들 아빠 됐다..주말 득남 \"밤새 아내 곁 지켜\" 관련 확인할 점",
-              "topic": "배성재♥김다영, 아들 아빠 됐다..주말 득남 \"밤새 아내 곁 지켜\"",
+              "seo": "배성재, 아들 아빠 됐다..♥김다영 주말 득남 \"밤새 곁 지켜\" 최신 이슈와 핵심 내용 정리",
+              "home": "배성재, 아들 아빠 됐다..♥김다영 주말 득남 \"밤새 곁 지켜\", 배성재, 아들 아빠 됐다..♥김다영 주말 득남 \"밤새 곁 지켜\" 관련 확인할 점",
+              "topic": "배성재, 아들 아빠 됐다..♥김다영 주말 득남 \"밤새 곁 지켜\"",
               "topicGroup": "이슈 실시간 검색어"
             },
             "facts": [
               {
-                "text": "스타뉴스 최신 기사 · 배성재♥김다영, 아들 아빠 됐다..주말 득남 \"밤새 아내 곁 지켜\"",
+                "text": "스타뉴스 최신 기사 · 배성재, 아들 아빠 됐다..♥김다영 주말 득남 \"밤새 곁 지켜\"",
                 "sourceIndex": 0
               }
             ],
@@ -2209,20 +2512,20 @@
               "스타뉴스"
             ],
             "headlines": [
-              "배성재♥김다영, 아들 아빠 됐다..주말 득남 \"밤새 아내 곁 지켜\""
+              "배성재, 아들 아빠 됐다..♥김다영 주말 득남 \"밤새 곁 지켜\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-14T12:10:09.107Z"
+            "collectedAt": "2026-12-14T13:09:47.281Z"
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
+          "id": "issue-9",
+          "rank": 9,
           "keyword": "'하얀 겨울' 이민규 근황 보니..\"활동 중단→中서 사업하다 30억 손실\"",
           "title": "'하얀 겨울' 이민규 근황 보니..\"활동 중단→中서 사업하다 30억 손실\"",
           "rawKeyword": "'하얀 겨울' 이민규 근황 보니..\"활동 중단→中서 사업하다 30억 손실\"",
           "description": "스타뉴스 최신 기사 · '하얀 겨울' 이민규 근황 보니..\"활동 중단→中서 사업하다 30억 손실\"",
-          "priority": 97,
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121419540491426",
           "sourceLabel": "스타뉴스",
@@ -2237,8 +2540,8 @@
             "하얀아"
           ],
           "expansionSeed": "이민규",
-          "ago": "30분 전",
-          "agoMinutes": 30,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-14T11:38:27.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121419540491426_1.jpg",
           "insight": {
@@ -2274,13 +2577,13 @@
           }
         },
         {
-          "id": "issue-5",
-          "rank": 5,
+          "id": "issue-10",
+          "rank": 10,
           "keyword": "이혜영 \"결혼 10주년에 폐암 진단..母도 하루 전 암 판정\"",
           "title": "이혜영 \"결혼 10주년에 폐암 진단..母도 하루 전 암 판정\"",
           "rawKeyword": "이혜영 \"결혼 10주년에 폐암 진단..母도 하루 전 암 판정\"",
           "description": "스타뉴스 최신 기사 · 이혜영 \"결혼 10주년에 폐암 진단..母도 하루 전 암 판정\"",
-          "priority": 96,
+          "priority": 91,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121420025258577",
           "sourceLabel": "스타뉴스",
@@ -2295,8 +2598,8 @@
             "이혜영소아과"
           ],
           "expansionSeed": "이혜영",
-          "ago": "32분 전",
-          "agoMinutes": 32,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-14T11:36:21.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121420025258577_1.jpg",
           "insight": {
@@ -2330,299 +2633,9 @@
             "extraction": "playwright",
             "collectedAt": "2026-12-14T12:10:09.107Z"
           }
-        },
-        {
-          "id": "issue-6",
-          "rank": 6,
-          "keyword": "월 2천만원씩 벌었는데..\"네가 쓴 돈 갚아\" 남친과 결별한 41세 女에 서장훈 '황당'",
-          "title": "월 2천만원씩 벌었는데..\"네가 쓴 돈 갚아\" 남친과 결별한 41세 女에 서장훈 '황당'",
-          "rawKeyword": "월 2천만원씩 벌었는데..\"네가 쓴 돈 갚아\" 남친과 결별한 41세 女에 서장훈 '황당'",
-          "description": "스타뉴스 최신 기사 · 월 2천만원씩 벌었는데..\"네가 쓴 돈 갚아\" 남친과 결별한 41세 女에 서장훈 '황당'",
-          "priority": 95,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121419535088786",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "남친과 헤어지는 꿈",
-            "남친과 싸우는 꿈",
-            "남친과 결혼하는 꿈",
-            "남친과 사별하는 꿈",
-            "남친과 말다툼꿈",
-            "남친과 남사친 비교",
-            "남친과 헤어짐",
-            "남친과 화내는 꿈"
-          ],
-          "expansionSeed": "남친과",
-          "ago": "44분 전",
-          "agoMinutes": 44,
-          "publishedLabel": "2026-12-14T11:24:18.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121419535088786_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "월 2천만원씩 벌었는데..\"네가 쓴 돈 갚아\" 남친과 결별한 41세 女에 서장훈 '황당' 최신 이슈와 핵심 내용 정리",
-              "home": "월 2천만원씩 벌었는데..\"네가 쓴 돈 갚아\" 남친과 결별한 41세 女에 서장훈 '황당', 월 2천만원씩 벌었는데..\"네가 쓴 돈 갚아\" 남친과 결별한 41세 女에 서장훈 '황당' 관련 확인할 점",
-              "topic": "월 2천만원씩 벌었는데..\"네가 쓴 돈 갚아\" 남친과 결별한 41세 女에 서장훈 '황당'",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 월 2천만원씩 벌었는데..\"네가 쓴 돈 갚아\" 남친과 결별한 41세 女에 서장훈 '황당'",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/14/2026121419535088786",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121419535088786_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "월 2천만원씩 벌었는데..\"네가 쓴 돈 갚아\" 남친과 결별한 41세 女에 서장훈 '황당'"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-14T12:10:09.107Z"
-          }
-        },
-        {
-          "id": "issue-7",
-          "rank": 7,
-          "keyword": "김종현♥이현주, 아이돌 출신 커플 탄생..동거설은 부인 \"법적 조치\"",
-          "title": "김종현♥이현주, 아이돌 출신 커플 탄생..동거설은 부인 \"법적 조치\"",
-          "rawKeyword": "김종현♥이현주, 아이돌 출신 커플 탄생..동거설은 부인 \"법적 조치\"",
-          "description": "스타뉴스 최신 기사 · 김종현♥이현주, 아이돌 출신 커플 탄생..동거설은 부인 \"법적 조치\"",
-          "priority": 94,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/14/2026121420053787461",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "아이돌봄서비스",
-            "여자아이돌 순위",
-            "아이돌봄사",
-            "아이돌 뜻",
-            "여자아이돌",
-            "아이돌네이션",
-            "sm 아이돌",
-            "하이브 아이돌"
-          ],
-          "expansionSeed": "아이돌",
-          "ago": "49분 전",
-          "agoMinutes": 49,
-          "publishedLabel": "2026-12-14T11:19:00.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121420053787461_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "김종현♥이현주, 아이돌 출신 커플 탄생..동거설은 부인 \"법적 조치\" 최신 이슈와 핵심 내용 정리",
-              "home": "김종현♥이현주, 아이돌 출신 커플 탄생..동거설은 부인 \"법적 조치\", 김종현♥이현주, 아이돌 출신 커플 탄생..동거설은 부인 \"법적 조치\" 관련 확인할 점",
-              "topic": "김종현♥이현주, 아이돌 출신 커플 탄생..동거설은 부인 \"법적 조치\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 김종현♥이현주, 아이돌 출신 커플 탄생..동거설은 부인 \"법적 조치\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/14/2026121420053787461",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121420053787461_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "김종현♥이현주, 아이돌 출신 커플 탄생..동거설은 부인 \"법적 조치\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-14T12:10:09.107Z"
-          }
-        },
-        {
-          "id": "issue-8",
-          "rank": 8,
-          "keyword": "베이비몬스터 '호주 잘 다녀왔어요!'",
-          "title": "베이비몬스터 '호주 잘 다녀왔어요!'",
-          "rawKeyword": "베이비몬스터 '호주 잘 다녀왔어요!'",
-          "description": "스타뉴스 최신 기사 · 베이비몬스터 '호주 잘 다녀왔어요!'",
-          "priority": 93,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/14/2026121420040479666",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "베이비몬스터 아사",
-            "베이비몬스터 아현",
-            "베이비몬스터 나무위키",
-            "베이비몬스터 로라",
-            "베이비몬스터 라미",
-            "베이비몬스터 루카",
-            "베이비몬스터 치키타",
-            "베이비몬스터 deserve"
-          ],
-          "expansionSeed": "베이비몬스터",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-14T11:05:10.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121420040479666_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "베이비몬스터 '호주 잘 다녀왔어요!' 최신 이슈와 핵심 내용 정리",
-              "home": "베이비몬스터 '호주 잘 다녀왔어요!', 베이비몬스터 '호주 잘 다녀왔어요!' 관련 확인할 점",
-              "topic": "베이비몬스터 '호주 잘 다녀왔어요!'",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 베이비몬스터 '호주 잘 다녀왔어요!'",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/music/2026/12/14/2026121420040479666",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121420040479666_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "베이비몬스터 '호주 잘 다녀왔어요!'"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-14T12:10:09.107Z"
-          }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "'영철♥' 29기 정숙 \"父 섬망 증세..인공호흡기 빼버렸다\" 걱정 가득",
-          "title": "'영철♥' 29기 정숙 \"父 섬망 증세..인공호흡기 빼버렸다\" 걱정 가득",
-          "rawKeyword": "'영철♥' 29기 정숙 \"父 섬망 증세..인공호흡기 빼버렸다\" 걱정 가득",
-          "description": "스타뉴스 최신 기사 · '영철♥' 29기 정숙 \"父 섬망 증세..인공호흡기 빼버렸다\" 걱정 가득",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/14/2026121419554647126",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "29기 정숙",
-            "가득피자",
-            "전주 가득",
-            "정성가득한집",
-            "사랑가득의원",
-            "태양은 가득히",
-            "가득염",
-            "한상가득"
-          ],
-          "expansionSeed": "영철",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-14T11:04:24.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121419554647126_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'영철♥' 29기 정숙 \"父 섬망 증세..인공호흡기 빼버렸다\" 걱정 가득 최신 이슈와 핵심 내용 정리",
-              "home": "'영철♥' 29기 정숙 \"父 섬망 증세..인공호흡기 빼버렸다\" 걱정 가득, '영철♥' 29기 정숙 \"父 섬망 증세..인공호흡기 빼버렸다\" 걱정 가득 관련 확인할 점",
-              "topic": "'영철♥' 29기 정숙 \"父 섬망 증세..인공호흡기 빼버렸다\" 걱정 가득",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '영철♥' 29기 정숙 \"父 섬망 증세..인공호흡기 빼버렸다\" 걱정 가득",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/14/2026121419554647126",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121419554647126_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'영철♥' 29기 정숙 \"父 섬망 증세..인공호흡기 빼버렸다\" 걱정 가득"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-14T12:10:09.107Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "뉴이스트 출신 김종현, 이현주와 열애 인정 \"동거설은 사실 아냐\"",
-          "title": "뉴이스트 출신 김종현, 이현주와 열애 인정 \"동거설은 사실 아냐\"",
-          "rawKeyword": "뉴이스트 출신 김종현, 이현주와 열애 인정 \"동거설은 사실 아냐\"",
-          "description": "스타뉴스 최신 기사 · 뉴이스트 출신 김종현, 이현주와 열애 인정 \"동거설은 사실 아냐\"",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/14/2026121419555311033",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "뉴이스트 김종현",
-            "뉴이스트 종현",
-            "뉴이스트 face",
-            "뉴이스트 백호",
-            "뉴이스트 렌",
-            "뉴이스트 나무위키",
-            "뉴이스트수학전문",
-            "백호 뉴이스트"
-          ],
-          "expansionSeed": "김종현",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-14T11:03:33.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121419555311033_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "뉴이스트 출신 김종현, 이현주와 열애 인정 \"동거설은 사실 아냐\" 최신 이슈와 핵심 내용 정리",
-              "home": "뉴이스트 출신 김종현, 이현주와 열애 인정 \"동거설은 사실 아냐\", 뉴이스트 출신 김종현, 이현주와 열애 인정 \"동거설은 사실 아냐\" 관련 확인할 점",
-              "topic": "뉴이스트 출신 김종현, 이현주와 열애 인정 \"동거설은 사실 아냐\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 뉴이스트 출신 김종현, 이현주와 열애 인정 \"동거설은 사실 아냐\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/14/2026121419555311033",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121419555311033_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "뉴이스트 출신 김종현, 이현주와 열애 인정 \"동거설은 사실 아냐\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-14T12:10:09.107Z"
-          }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-14T12:12:14.995Z"
+  "updatedAt": "2026-12-14T13:11:53.996Z"
 }
