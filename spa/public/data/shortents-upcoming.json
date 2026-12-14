@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T19:58:21.563Z",
+ "builtAt": "2026-12-14T20:08:25.584Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,81 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
+  {
+   "keyword": "한준호 임명 강행",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T19:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 임명 강행에 여당도, 청 참모도 ‘직언’은 없었다",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-14T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836865?sid=100"
+    },
+    {
+     "title": "[뉴스분석] \"더 밀려선 안 돼\"...與, 성난 청년 민심에도 조희대·한준호...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-14T20:00:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261214000920"
+    },
+    {
+     "title": "끝내 민심 저버렸다…李대통령, 한준호 놓지 못한 이유",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-14T20:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572546?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "12·3 내란",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T18:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대법 “이상민 징역 9년”… 계엄 741일 만에 ‘내란’ 첫 유죄 확정",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-14T20:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708856?sid=102"
+    },
+    {
+     "title": "[매일칼럼-조두진] 내란 세력이라는 허깨비",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-14T20:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045864?sid=110"
+    },
+    {
+     "title": "‘내란 우두머리’ 尹 내달 항소심 선고… 김용현-노상원 함께 진행",
+     "press": "donga.com",
+     "publishedAt": "2026-12-14T19:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769836?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "이재명 G20 정상회의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-14T18:36:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T18:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,34 +107,34 @@
    ]
   },
   {
-   "keyword": "12·3 내란",
+   "keyword": "이상민 전 장관 징역 9년",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 4,
-   "recent20": 0,
+   "articles90": 3,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-14T18:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘내란 우두머리’ 尹 내달 항소심 선고… 김용현-노상원 함께 진행",
-     "press": "donga.com",
-     "publishedAt": "2026-12-14T19:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769836?sid=102"
-    },
-    {
-     "title": "대법 “12·3 비상계엄은 내란” 741일만에 첫 확정 판결",
-     "press": "donga.com",
-     "publishedAt": "2026-12-14T19:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769822?sid=102"
+     "title": "대법 “이상민 징역 9년”… 계엄 741일 만에 ‘내란’ 첫 유죄 확정",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-14T20:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708856?sid=102"
     },
     {
      "title": "이상민 유죄로 본 '내란 기준'… 윤석열·한덕수 재판에 어떻게 작용할...",
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-14T19:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000971412?sid=102"
+    },
+    {
+     "title": "한덕수 판결과 달랐던 이상민 판결...대법, 내란중요임무 판단 기준 제...",
+     "press": "newsverse.kr",
+     "publishedAt": "2026-12-14T18:50:00.000Z",
+     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12257"
     }
    ]
   }
