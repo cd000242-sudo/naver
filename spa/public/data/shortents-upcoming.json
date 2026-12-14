@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T00:20:29.843Z",
+ "builtAt": "2026-12-14T00:30:33.721Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,78 @@
  "measured": 24,
  "candidates": [
   {
-   "keyword": "유승민 딸 교수 채용 청탁",
+   "keyword": "이 대통령 지지율 최저 33.2%",
    "sources": [
     "nate"
    ],
-   "articles90": 47,
-   "recent20": 16,
-   "press": 40,
-   "firstArticleAt": "2026-12-13T22:51:00.000Z",
+   "articles90": 57,
+   "recent20": 11,
+   "press": 55,
+   "firstArticleAt": "2026-12-13T23:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령 지지율 33.2%, 취임후 최저…일간집계 20%대 첫 기록도[리얼미...",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-14T00:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016496784?sid=100"
+    },
+    {
+     "title": "이 대통령 지지율 33.2%…'한준호 논란' 속 취임 후 최저 [리얼미터]",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-14T00:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982532?sid=100"
+    },
+    {
+     "title": "李대통령 지지율 33.2% '취임 후 최저'…'일간 집계' 첫 20%대 기록 [리얼...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-14T00:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144271?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "모두의 ai",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 33,
+   "recent20": 13,
+   "press": 27,
+   "firstArticleAt": "2026-12-13T23:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "오픈AI, 中 본토에 첫 자회사 설립…챗GPT 아닌 '하드웨어' 노린다",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-14T00:26:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722305"
+    },
+    {
+     "title": "AIA생명, 임직원 820명 송년회…2027년 경영전략 공유",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-14T00:22:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570818"
+    },
+    {
+     "title": "영남이공대 소프트웨어융합과, 실무 교육으로 ‘AI 대세’ 입증",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-14T00:22:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612140023?mtm_campaign=naver"
+    }
+   ]
+  },
+  {
+   "keyword": "유승민 딸 교수 임용 논란",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 20,
+   "recent20": 3,
+   "press": 20,
+   "firstArticleAt": "2026-12-13T23:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -35,74 +99,10 @@
      "link": "https://n.news.naver.com/mnews/article/119/0003165962?sid=100"
     },
     {
-     "title": "유승민 “딸 교수채용 청탁 자체 없었다…기획된 정치 보복”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T00:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572272?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "모두의 ai",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 34,
-   "recent20": 14,
-   "press": 28,
-   "firstArticleAt": "2026-12-13T23:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"AI 챗봇부터 대리점 상생까지\"…롯데글로벌로지스, CCM 재인증",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-14T00:16:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893506"
-    },
-    {
-     "title": "[AI 비즈부동산] 26년 12월 2주차 서울 부동산 실거래 동향",
-     "press": "bizhankook.com",
-     "publishedAt": "2026-12-14T00:16:00.000Z",
-     "link": "https://bizhankook.com/articles/seoul-real-estate-trends-dec-2026.html"
-    },
-    {
-     "title": "유통·물류업계, 소비자중심경영 잇단 지정…AI로 고객 신뢰 높인다",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-14T00:16:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261214500040"
-    }
-   ]
-  },
-  {
-   "keyword": "이 대통령 마이애미 도착",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 29,
-   "recent20": 7,
-   "press": 26,
-   "firstArticleAt": "2026-12-13T22:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재명 대통령, 美 마이애미 도착…G20 정상회의 참석 [현장영상]",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-14T00:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370630?sid=100"
-    },
-    {
-     "title": "李대통령 \"트럼프·김정은 서로 만날 필요성 느끼고 있어…한반도 비핵...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-14T00:12:00.000Z",
-     "link": "https://www.ajunews.com/view/20261214090908503"
-    },
-    {
-     "title": "[리얼미터] 李대통령 국정평가 \"집권 후 최저치\"...일간 30%대도 무너져",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-14T00:10:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231166"
+     "title": "감사원 “유승민 딸 유담, 정상 심사 땐 1차 탈락”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-14T00:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692455?sid=100"
     }
    ]
   },
@@ -111,13 +111,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 19,
+   "articles90": 18,
    "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-13T22:54:00.000Z",
+   "press": 18,
+   "firstArticleAt": "2026-12-13T23:04:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "BTS, 일본 국립경기장 역사도 바꿨다…사상 최초 7회 공연",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-14T00:24:00.000Z",
+     "link": "https://www.viva100.com/article/20261214500168"
+    },
     {
      "title": "방탄소년단, 日 국립경기장 사상 최초 7회 공연",
      "press": "news.tf.co.kr",
@@ -129,76 +135,38 @@
      "press": "sportsseoul.com",
      "publishedAt": "2026-12-14T00:16:00.000Z",
      "link": "https://m.entertain.naver.com/article/468/0001287488"
-    },
-    {
-     "title": "BTS, 일본 국립경기장 사상 첫 7회 단독 콘서트",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-14T00:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410288?sid=103"
     }
    ]
   },
   {
-   "keyword": "김민수 레인저스 결승 활약",
+   "keyword": "환율",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-13T22:55:00.000Z",
+   "articles90": 9,
+   "recent20": 5,
+   "press": 8,
+   "firstArticleAt": "2026-12-13T23:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김민수 1골 1도움…레인저스, 하이버니언 꺾고 리그컵 우승",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-14T00:17:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/055/0001410293"
+     "title": "원·달러 환율, 1원 내린 1326.7원",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-14T00:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211400?sid=101"
     },
     {
-     "title": "‘1골 1도움’ 김민수, 레인저스 리그컵 우승 견인",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-14T00:11:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/119/0003165955"
+     "title": "환율, 1320원대 등락…국제유가 급락에 달러 약세",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-14T00:26:00.000Z",
+     "link": "https://www.ajunews.com/view/20261214091747522"
     },
     {
-     "title": "'결승골 폭발' 레인저스 김민수, 유럽 무대 첫 우승 성공…레인저스, 스...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-14T00:10:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/117/0004133011"
-    }
-   ]
-  },
-  {
-   "keyword": "李대통령 지지율 최저",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 15,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-13T23:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "지지율 20%대 찍은 李…TK선 서울보다 높았다, 왜? [리얼미터]",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-14T00:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045665?sid=100"
-    },
-    {
-     "title": "李 지지율 취임 후 최저…조희대 탄핵안 가결 다음 날엔 첫 20%대",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-14T00:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063841?sid=100"
-    },
-    {
-     "title": "李대통령 지지율 33.2% 취임 후 최저…\"조희대 탄핵·한준호 논란 겹쳐\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-14T00:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219738?sid=100"
+     "title": "상승하는 달러/원 환율",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-14T00:23:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261214000241"
     }
    ]
   },
@@ -208,101 +176,69 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 3,
    "press": 6,
-   "firstArticleAt": "2026-12-13T22:54:00.000Z",
+   "firstArticleAt": "2026-12-13T23:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울 지하철 3호선 서버 장애로 한때 지연…39분 만에 정상화",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-14T00:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005365271?sid=102"
+    },
+    {
+     "title": "[속보] 여전히 서울 지하철 3호선 운행지연...\"가다 서다 반복\"",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-14T00:24:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134270"
+    },
     {
      "title": "출근길 지하철 3호선 서버 장애로 운행 지연…39분 만에 정상화",
      "press": "news1.kr",
      "publishedAt": "2026-12-14T00:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009342807?sid=102"
-    },
-    {
-     "title": "서울 지하철 3호선 서버 장애로 출근길 지연",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-13T23:54:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660299"
-    },
-    {
-     "title": "출근길 서울 지하철 3호선 한때 지연…제어장치 서버 장애",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-13T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136470?sid=102"
     }
    ]
   },
   {
-   "keyword": "김정은 황주군 양곡가공종합공장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T23:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은, 황주군 양곡가공공장 시찰…식량관리 현대화 강조",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T00:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424758?sid=100"
-    },
-    {
-     "title": "사흘 연속 경제현장 찾은 김정은…양곡공장서 '가공 현대화' 강조",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-13T23:50:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094564"
-    },
-    {
-     "title": "김정은, 황북도 양곡가공공장 현지지도…“보관·가공 과학화”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-13T23:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312447?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너 2",
+   "keyword": "강원 30㎝ 눈, 강풍 주의",
    "sources": [
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-13T23:12:00.000Z",
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-13T23:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "장나라가 풀어가는 다양한 이혼 이야기 '굿파트너2' 15% 돌파.",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-14T00:18:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328153/?sc=Naver"
+     "title": "강원산간 30㎝ 대설특보…수요일 또 겨울비",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T23:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935936?sid=103"
     },
     {
-     "title": "'굿파트너2' 이도윤, 해맑은 얼굴 뒤 강렬한 부성애",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-13T23:14:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96892"
-    },
-    {
-     "title": "오해 오열까지…'굿파트너2' 이도윤이 이끈 '반전 서사'",
-     "press": "etnews.com",
+     "title": "강원 산지, 내일까지 눈 30㎝ 넘는 곳도…전국 대부분 강풍",
+     "press": "hani.co.kr",
      "publishedAt": "2026-12-13T23:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/030/0003496377"
+     "link": "https://n.news.naver.com/mnews/article/028/0002836702?sid=102"
+    },
+    {
+     "title": "[날씨] 강원 산지 '대설 경보' 발령…30㎝ 무거운 습설",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-13T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935934?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1421,
-  "matched": 620,
+  "flagged": 1424,
+  "matched": 619,
   "avgLeadMin": 549,
   "recent": [
    {
