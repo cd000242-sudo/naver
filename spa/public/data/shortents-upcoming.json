@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T12:15:24.358Z",
+ "builtAt": "2026-12-14T12:25:27.737Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 22,
  "candidates": [
-  {
-   "keyword": "외국인 정보 유출",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 29,
-   "recent20": 2,
-   "press": 27,
-   "firstArticleAt": "2026-12-14T10:51:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "법무부 '전자여행허가' 신청 외국인 1만2,000명 개인정보 유출",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-14T12:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971390?sid=102"
-    },
-    {
-     "title": "법무부 '전자여행허가' 신청 외국인 1만2000명 개인정보 유출",
-     "press": "busan.com",
-     "publishedAt": "2026-12-14T12:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001411808?sid=102"
-    },
-    {
-     "title": "법무부 전자여행허가 홈페이지 해킹…외국인 1.2만 명 개인정보 유출",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-14T11:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561619?sid=102"
-    }
-   ]
-  },
   {
    "keyword": "법무부 K-ETA 개인정보 유출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 2,
-   "press": 27,
-   "firstArticleAt": "2026-12-14T10:52:00.000Z",
+   "articles90": 30,
+   "recent20": 5,
+   "press": 30,
+   "firstArticleAt": "2026-12-14T10:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "법무부 '전자여행허가' 신청 외국인 1만2,000명 개인정보 유출",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-14T12:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971390?sid=102"
+     "title": "법무부 전자여행허가 홈페이지 해킹...외국인 1만2000명 정보 유출 추정",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-14T12:22:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722462"
     },
     {
-     "title": "법무부 '전자여행허가' 신청 외국인 1만2000명 개인정보 유출",
-     "press": "busan.com",
-     "publishedAt": "2026-12-14T12:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001411808?sid=102"
+     "title": "법무부 '전자여행허가'서 외국인 1만2천명 개인정보 유출…경찰 수사 의...",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-14T12:18:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889254"
     },
     {
-     "title": "법무부 전자여행허가 홈페이지 해킹…외국인 1.2만 명 개인정보 유출",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-14T11:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561619?sid=102"
+     "title": "법무부 ‘전자여행허가’ 신청 외국인 1.2만명 개인정보 유출… 유관 홈...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-14T12:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211597?sid=102"
     }
    ]
   },
@@ -79,30 +47,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
+   "articles90": 20,
    "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-12-14T10:48:00.000Z",
+   "press": 19,
+   "firstArticleAt": "2026-12-14T10:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'조희대 탄핵' 29일 변론 절차 돌입…수명재판관 정계선·정형식(종합)",
+     "title": "헌재, 조희대 탄핵심판 29일 첫 변론준비기일…수명재판관 정형식·정계...",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-14T12:16:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889253"
+    },
+    {
+     "title": "헌재 ‘조희대 탄핵심판’ 수명재판관에 진보·보수 재판관 1명씩",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-14T12:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836860?sid=102"
+    },
+    {
+     "title": "조희대 탄핵 첫 변론준비기일 29일…헌재 “신속·공정하게 심리할 계획...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-14T12:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003489024?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "배성재 김다영 득남",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 19,
+   "recent20": 9,
+   "press": 17,
+   "firstArticleAt": "2026-12-14T10:57:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[공식] 배성재♥김다영, 12일 득남…“산모 아이 모두 건강”",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-14T12:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004133190"
+    },
+    {
+     "title": "배성재·김다영 부부 득남…“아빠 됐으니 더 열심히 일할 것”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-14T12:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005777808?sid=103"
+    },
+    {
+     "title": "배성재·김다영 부부 득남…\"산모와 아이 모두 건강\"",
      "press": "newsis.com",
-     "publishedAt": "2026-12-14T12:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382811?sid=102"
+     "publishedAt": "2026-12-14T12:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014382815"
+    }
+   ]
+  },
+  {
+   "keyword": "폭언 논란 직무정지",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 6,
+   "press": 16,
+   "firstArticleAt": "2026-12-14T10:58:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "GC녹십자, ‘직원 폭언 논란’ 계열사 대표 직무정지…“깊이 사과”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-14T12:18:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612140234?mtm_campaign=naver"
     },
     {
-     "title": "헌재, 29일 첫 변론준비기일 연다",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-14T12:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005619108?sid=102"
+     "title": "GC녹십자엠에스 김연근 대표 직무정지, 김원기 이사 직무대행",
+     "press": "kpanews.co.kr",
+     "publishedAt": "2026-12-14T12:14:00.000Z",
+     "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551381"
     },
     {
-     "title": "曺 탄핵 반대 시국선언 확산…김유정 \"비판 경청, 헌재 신속 심리 시급...",
-     "press": "natv.go.kr",
-     "publishedAt": "2026-12-14T12:08:00.000Z",
-     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514809"
+     "title": "GC녹십자, '임직원에 폭언' 계열사 대표 직무정지",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-14T12:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936237?sid=102"
     }
    ]
   },
@@ -112,62 +144,93 @@
     "google"
    ],
    "articles90": 11,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-14T10:46:00.000Z",
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-14T11:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "옥천군, 우진전기 관내 초·중·고교생 학업 환경 지원 지정 기탁",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-14T12:19:00.000Z",
+     "link": "http://www.breaknews.com/1259848"
+    },
+    {
+     "title": "현대차·기아, 산업부·KAMA와 '전기차 생태계 경쟁력 강화' MOU",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-14T12:18:00.000Z",
+     "link": "http://www.breaknews.com/1259863"
+    },
     {
      "title": "50대 여성 운전하던 전기차 건물로 돌진...다친 사람 없어",
      "press": "jibs.co.kr",
      "publishedAt": "2026-12-14T12:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/661/0000088033?sid=102"
-    },
-    {
-     "title": "[LG] LG화학, 국내외 고객사와 전기차 분해·분석…LG전자, 국내외 로봇...",
-     "press": "webeconomy.co.kr",
-     "publishedAt": "2026-12-14T12:02:00.000Z",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2415063"
-    },
-    {
-     "title": "현대차·기아, '전기차 세액공제 혜택' 소비자·협력사로 확대 추진",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-14T12:00:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368962"
     }
    ]
   },
   {
    "keyword": "이상민 내란 징역 9년 확정",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 8,
    "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-14T10:48:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-14T11:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이상민 내란 사건 유죄 확정…대법원 ‘비상계엄은 내란’ 첫 결론",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-14T12:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002836861?sid=102"
+    },
+    {
+     "title": "‘언론사 단전·단수 지시’ 이상민 징역 9년 확정",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-14T12:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003489026?sid=102"
+    },
     {
      "title": "대법 “언론사 봉쇄, 단전·단수 지시는 내란 지속의 중요 임무”",
      "press": "khan.co.kr",
      "publishedAt": "2026-12-14T12:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003489011?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "김지수 프라하 여행사",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 9,
+   "recent20": 6,
+   "press": 6,
+   "firstArticleAt": "2026-12-14T11:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"아직 영세한 회사다\"…'솔로라서' 김지수, 프라하 CEO 되더니 서울 집 ...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-14T12:20:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300859"
     },
     {
-     "title": "'단전단수' 이상민 징역 9년 확정…내란 재판 첫 결론",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T11:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936228?sid=161"
+     "title": "'체코서 CEO 변신' 김지수, 서울 집 공개..방마다 가득 찬 옷→거실에 침...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-14T12:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003495341"
     },
     {
-     "title": "참여연대 \"이상민 내란죄 징역 9년 확정, 늦어도 너무 늦었다\"",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-14T11:26:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246030"
+     "title": "\"현장 나가서 같이 뛰어다닌다\"…'솔로라서' 김지수, 프라하 CEO 근황 공...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-14T12:16:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300857"
     }
    ]
   },
@@ -209,10 +272,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T10:49:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-14T11:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -243,7 +306,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-14T11:14:00.000Z",
    "exclusive": false,
@@ -272,7 +335,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1594,
+  "flagged": 1597,
   "matched": 693,
   "avgLeadMin": 594,
   "recent": [
