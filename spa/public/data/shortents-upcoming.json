@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T21:08:48.332Z",
+ "builtAt": "2026-12-14T21:18:51.841Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 11,
-   "press": 15,
+   "articles90": 25,
+   "recent20": 14,
+   "press": 17,
    "firstArticleAt": "2026-12-14T20:00:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "순방 중 한준호 전격 임명…오늘 공식 업무 시작",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-14T21:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410540?sid=100"
+     "title": "국민 여론 거스른 한준호 임명 강행…국민의힘은 '꽃놀이패'?",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-14T21:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003166357?sid=100"
     },
     {
-     "title": "한동훈, '조희대 탄핵·한준호 임명 철회' 서명운동",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T21:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936300?sid=100"
+     "title": "YS아들 “희대의 사기꾼을 행안부장관에? 독재자 적격”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-14T21:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002840004?sid=100"
     },
     {
-     "title": "'조희대·한준호' 쌍끌이 공세…野, 35일 낙마 '조국 전례' 노린다",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344811?sid=100"
+     "title": "순방 중 한준호 임명 강행‥오늘부터 공식업무",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-14T21:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542119?sid=100"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 4,
-   "press": 5,
+   "articles90": 7,
+   "recent20": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-14T20:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한덕수 '내란' 혐의 파기환송심 오늘 시작…대법서 일부 무죄 취지 파기",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014383048?sid=102"
-    },
-    {
-     "title": "'내란중요임무' 한덕수 전 국무총리, 오늘 파기환송심 시작",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344792?sid=102"
+     "title": "'내란' 첫 확정…'단전·단수' 이상민 징역 9년",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-14T21:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410542?sid=102"
     },
     {
      "title": "[출근길 브리핑-12월 15일] 이상민 징역 9년 확정·조희대 대리인단에 전...",
      "press": "newsworks.co.kr",
      "publishedAt": "2026-12-14T21:00:00.000Z",
      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906698"
+    },
+    {
+     "title": "한덕수 '내란' 혐의 파기환송심 오늘 시작…대법서 일부 무죄 취지 파기",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014383048?sid=102"
     }
    ]
   },
@@ -107,6 +107,38 @@
    ]
   },
   {
+   "keyword": "오라클 실적 발표",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴욕증시, AI주 약세·오라클 실적 경계에 하락…나스닥 1.18%↓",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-14T21:13:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261215000016"
+    },
+    {
+     "title": "[뉴욕증시-1보] 오라클 실적 앞두고 짙어진 경계감…3대 지수 동반 하락",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-14T21:12:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449533"
+    },
+    {
+     "title": "산타랠리 올까? 오라클·마이크론에 달렸다…실적 관전 포인트는",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014383065?sid=101"
+    }
+   ]
+  },
+  {
    "keyword": "미국 정부 AI 해킹",
    "sources": [
     "signal.bz"
@@ -137,12 +169,44 @@
      "link": "https://n.news.naver.com/mnews/article/422/0000936276?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "구조적 저성장 극복 과제",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T20:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령 “세계경제 구조적 저성장 위기…미래에 대한 투자·혁신 돌...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-14T21:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012313188?sid=100"
+    },
+    {
+     "title": "李대통령 \"G20을 다시 위대하게\"…구조적 저성장 돌파 3대 해법 제시",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-14T20:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005856237?sid=100"
+    },
+    {
+     "title": "李대통령 “G20 구조적 저성장 극복 과제 안아…SI 기술혁신이 열쇠”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-14T20:28:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612150002?mtm_campaign=naver"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1617,
-  "matched": 714,
+  "flagged": 1618,
+  "matched": 713,
   "avgLeadMin": 627,
   "recent": [
    {
