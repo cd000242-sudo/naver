@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T06:02:48.319Z",
+ "builtAt": "2026-12-14T06:12:52.239Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "한준호 강유정 임명 재가",
@@ -16,29 +16,61 @@
     "daum"
    ],
    "articles90": 92,
-   "recent20": 34,
-   "press": 79,
-   "firstArticleAt": "2026-12-14T05:17:00.000Z",
+   "recent20": 39,
+   "press": 77,
+   "firstArticleAt": "2026-12-14T05:24:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "한준호·강유정 청문보고서 민주당 주도 채택…국민의힘 퇴장",
-     "press": "natv.go.kr",
-     "publishedAt": "2026-12-14T06:02:00.000Z",
-     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514797"
+     "title": "李대통령 ‘반대 54%’ 한준호 장관 임명",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-14T06:12:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261214024522986"
     },
     {
-     "title": "李대통령, 한준호 행안부·강유정 문체부 장관 임명 재가...청문회 후 각...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-14T06:02:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789711"
+     "title": "이 대통령, 각종 논란에도 한준호 행안장관 임명 강행...강유정도 임명",
+     "press": "wikileaks-kr.org",
+     "publishedAt": "2026-12-14T06:12:00.000Z",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196291"
     },
     {
-     "title": "지지율 최저치에도…李 대통령, 한준호·강유정 임명 강행",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-14T06:00:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261214500434"
+     "title": "장동혁, 李 한준호 임명에 \"국민과 싸우겠다는 소리\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T06:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014382069?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "서울중앙지법 부장판사회의 정족수",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 49,
+   "recent20": 8,
+   "press": 34,
+   "firstArticleAt": "2026-12-14T04:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "최대 법원 서울중앙지법 2차 부장판사회의 정족수 미달 폐회…曺탄핵 대...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-14T06:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123570?sid=102"
+    },
+    {
+     "title": "서울중앙지법 부장판사회의, 정족수 미달 산회",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-14T06:04:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231060"
+    },
+    {
+     "title": "중앙지법 부장판사회의 정족수 미달 27분만 폐회...조희대 탄핵 논의 못...",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-14T06:02:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328198/?sc=Naver"
     }
    ]
   },
@@ -49,62 +81,62 @@
     "nate",
     "daum"
    ],
-   "articles90": 61,
-   "recent20": 44,
-   "press": 32,
-   "firstArticleAt": "2026-12-14T05:32:00.000Z",
+   "articles90": 52,
+   "recent20": 32,
+   "press": 30,
+   "firstArticleAt": "2026-12-14T05:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "카톡에서 AI로 KTX 예매부터 전자증명서 발급까지…'톡톡박사' 출시",
-     "press": "mediajeju.com",
-     "publishedAt": "2026-12-14T06:00:00.000Z",
-     "link": "https://www.mediajeju.com/news/articleView.html?idxno=367932"
+     "title": "\"매일 아침 부모님께 안부 전화 걸어줘\"...'모두의 AI' 출시 초읽기",
+     "press": "techm.kr",
+     "publishedAt": "2026-12-14T06:10:00.000Z",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158332"
     },
     {
-     "title": "SKT·KT, 대국민 AI 서비스 출격… 통신 인프라 기반 AI 경쟁 본격화",
-     "press": "biztribune.co.kr",
-     "publishedAt": "2026-12-14T06:00:00.000Z",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364319"
+     "title": "전화·TV·카톡으로 쓰는 '모두의 AI'···SKT·KT·카카오 동시 출격",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-14T06:07:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645741"
     },
     {
-     "title": "KT, 대국민 AI '이음큐브' 15일 출시…TV·전화·포털서 국산 AI 쓴다",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-14T06:00:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570849"
+     "title": "SKT AI 에이전트 서비스 '에이닷올' 설명 청취",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-14T06:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016497949?sid=105"
     }
    ]
   },
   {
-   "keyword": "서울중앙지법 부장판사회의 정족수",
+   "keyword": "홍익표 인사청문회",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 48,
-   "recent20": 9,
-   "press": 31,
-   "firstArticleAt": "2026-12-14T04:36:00.000Z",
-   "exclusive": false,
+   "articles90": 35,
+   "recent20": 10,
+   "press": 23,
+   "firstArticleAt": "2026-12-14T04:44:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 서울중앙지법 ‘조희대 탄핵’ 부장판사회의 정족수 미달로 폐회",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-14T06:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708702?sid=102"
+     "title": "답변하는 홍익표 통일부 장관 후보자",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-14T06:10:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781367"
     },
     {
-     "title": "서울중앙지법 부장판사회의, 정족수 미달로 추가 입장 논의 못하고 폐회",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-14T06:00:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251603"
+     "title": "질의 답변하는 홍익표 통일부 장관 후보자",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-14T06:08:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781359"
     },
     {
-     "title": "정족수 못 채운 서울중앙지법 부장판사회의…'탄핵 대응·자성 논의' 무...",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-14T05:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002470347?sid=102"
+     "title": "홍익표 통일부 장관 후보자 모두발언",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-14T06:08:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781353"
     }
    ]
   },
@@ -113,10 +145,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 2,
-   "press": 26,
-   "firstArticleAt": "2026-12-14T04:35:00.000Z",
+   "articles90": 23,
+   "recent20": 1,
+   "press": 23,
+   "firstArticleAt": "2026-12-14T04:43:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -141,50 +173,23 @@
    ]
   },
   {
-   "keyword": "홍익표 인사청문회",
-   "sources": [
-    "signal.bz",
-    "daum"
-   ],
-   "articles90": 30,
-   "recent20": 12,
-   "press": 23,
-   "firstArticleAt": "2026-12-14T04:40:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "선서하는 홍익표 후보자",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-14T06:00:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781330"
-    },
-    {
-     "title": "홍익표 청문회서 ‘평화적 두 국가론’ 격돌…與 “현실 고려” 野 “헌...",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-14T06:00:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261214500788"
-    },
-    {
-     "title": "홍익표 통일부 장관 후보자 인사청문회",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-14T05:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708700?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "이상민 내란 징역 9년 확정",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
-   "recent20": 4,
-   "press": 21,
-   "firstArticleAt": "2026-12-14T04:38:00.000Z",
+   "articles90": 21,
+   "recent20": 3,
+   "press": 19,
+   "firstArticleAt": "2026-12-14T04:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "범여권, 이상민 유죄 확정에 \"조희대 탄핵 필요성 보여준 판결\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-14T06:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541977?sid=100"
+    },
     {
      "title": "이상민 징역 9년 확정…與 \"741일 만의 첫 확정판결…단죄 지체말라\"",
      "press": "news1.kr",
@@ -196,77 +201,6 @@
      "press": "newsgn.com",
      "publishedAt": "2026-12-14T05:54:00.000Z",
      "link": "https://www.newsgn.com/news/articleView.html?idxno=591900"
-    },
-    {
-     "title": "[사건현장] 이상민 징역 9년 확정…내란 첫 유죄 확정",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T05:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936082?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이다해 세븐 딸 해븐 공개",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-14T04:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이다해·세븐, 첫딸 얼굴 공개…본명은 태명 '해븐'이 그대로",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-14T05:54:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62155"
-    },
-    {
-     "title": "이다해·세븐, 생후 14일 딸 공개…“태명도 본명도 해븐”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-14T05:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/016/0002736772"
-    },
-    {
-     "title": "이다해, 세븐과 얻은 첫 딸 공개…태명 그대로 이름도 '해븐'",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T05:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936081?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "인스타그램",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 13,
-   "recent20": 5,
-   "press": 11,
-   "firstArticleAt": "2026-12-14T05:11:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "인스타그램 스토리 먹통…메타 서비스 곳곳서 장애",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-14T05:58:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107249"
-    },
-    {
-     "title": "[1보] 인스타그램·페이스북·뮤즈 AI 동시 먹통...오류 해결 방법 있나...",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-14T05:56:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781316"
-    },
-    {
-     "title": "인스타그램, 스토리·릴스 업로드 무한 로딩 오류…메타 \"확인 중\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-14T05:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454993?sid=105"
     }
    ]
   },
@@ -275,13 +209,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 2,
-   "press": 8,
+   "press": 9,
    "firstArticleAt": "2026-12-14T04:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "가짜 체인 사기 조심하세요…빗썸, 사기 예방 가이드 공개",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-14T06:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657285?sid=101"
+    },
     {
      "title": "포항시 안전총괄과 사칭 물품 납품 사기 시도…위조 계약서 주의",
      "press": "ajunews.com",
@@ -293,12 +233,6 @@
      "press": "news.bbsi.co.kr",
      "publishedAt": "2026-12-14T05:46:00.000Z",
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124586"
-    },
-    {
-     "title": "\"임직원·투자전문가 사칭 금융사기 예방\" 유진증권 ''소비자중심경영'...",
-     "press": "catchnews.kr",
-     "publishedAt": "2026-12-14T05:32:00.000Z",
-     "link": "https://www.catchnews.kr/news/articleView.html?idxno=131664"
     }
    ]
   },
@@ -359,10 +293,10 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009343756?sid=102"
     },
     {
-     "title": "4대궁·종묘·왕릉 관람객, 연간 첫 2000만 명 돌파 전망",
+     "title": "4대궁·종묘·조선왕릉 연간 관람객 2천만 명 돌파 눈앞",
      "press": "news1.kr",
      "publishedAt": "2026-12-14T05:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009343735?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009343739?sid=102"
     }
    ]
   },
@@ -372,7 +306,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-14T04:54:00.000Z",
    "exclusive": false,
@@ -397,46 +331,50 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009343653?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "배드민턴 왕중왕전 우승한 서승재-김원호",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T04:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“우여곡절 있었지만 우승해서 좋다”… ‘왕중왕전 2연패’ 미소 지은...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-14T05:38:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/396/0000763678"
-    },
-    {
-     "title": "'왕중왕전' 아쉬움 안고 귀국한 안세영…서승재-김원호는 2연패 금의환...",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-14T05:10:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=326475"
-    },
-    {
-     "title": "'왕중왕전 조기 탈락' 안세영 \"다음 시즌 더 단단하게 잘 헤쳐나가고 싶...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T04:40:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/003/0014381732"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1474,
-  "matched": 620,
-  "avgLeadMin": 545,
+  "matched": 626,
+  "avgLeadMin": 547,
   "recent": [
+   {
+    "keyword": "제레미 비슬리",
+    "hitKeyword": "비슬리 MLB 도전 가능성",
+    "hitAt": "2026-12-14T15:00:00+09:00",
+    "leadMin": 4134
+   },
+   {
+    "keyword": "트럼프 이재명 정상회담 가능성",
+    "hitKeyword": "비슬리 MLB 도전 가능성",
+    "hitAt": "2026-12-14T15:00:00+09:00",
+    "leadMin": 440
+   },
+   {
+    "keyword": "세븐 딸 해븐 공개",
+    "hitKeyword": "이다해 딸 해븐 공개",
+    "hitAt": "2026-12-14T15:00:00+09:00",
+    "leadMin": 68
+   },
+   {
+    "keyword": "이다해",
+    "hitKeyword": "이다해 딸 해븐 공개",
+    "hitAt": "2026-12-14T15:00:00+09:00",
+    "leadMin": 27
+   },
+   {
+    "keyword": "리트 만점자 시험지 확보",
+    "hitKeyword": "리트 만점자 수능지 확보",
+    "hitAt": "2026-12-14T15:00:00+09:00",
+    "leadMin": 17
+   },
+   {
+    "keyword": "이다해 세븐 딸 해븐 공개",
+    "hitKeyword": "이다해 딸 해븐 공개",
+    "hitAt": "2026-12-14T15:00:00+09:00",
+    "leadMin": 17
+   },
    {
     "keyword": "한준호 청와대 문자 논란",
     "hitKeyword": "윤택 청와대 방문 악플",
@@ -460,42 +398,6 @@
     "hitKeyword": "윤택 청와대 방문 악플",
     "hitAt": "2026-12-14T14:00:00+09:00",
     "leadMin": 1044
-   },
-   {
-    "keyword": "靑 한준호 문자 상대, 청와대 관계자 아냐",
-    "hitKeyword": "윤택 청와대 방문 악플",
-    "hitAt": "2026-12-14T14:00:00+09:00",
-    "leadMin": 934
-   },
-   {
-    "keyword": "이원석 이혼 심경",
-    "hitKeyword": "이원석 이혼 후 어려움",
-    "hitAt": "2026-12-14T14:00:00+09:00",
-    "leadMin": 199
-   },
-   {
-    "keyword": "윤택",
-    "hitKeyword": "윤택 청와대 방문 악플",
-    "hitAt": "2026-12-14T14:00:00+09:00",
-    "leadMin": 98
-   },
-   {
-    "keyword": "미운 우리 새끼 이원석",
-    "hitKeyword": "이원석 이혼 후 어려움",
-    "hitAt": "2026-12-14T14:00:00+09:00",
-    "leadMin": 58
-   },
-   {
-    "keyword": "신혼부부 무자녀",
-    "hitKeyword": "신혼부부 유주택 비중 최고",
-    "hitAt": "2026-12-14T13:30:00+09:00",
-    "leadMin": 28
-   },
-   {
-    "keyword": "학교",
-    "hitKeyword": "고등학교 둔기 침입",
-    "hitAt": "2026-12-14T13:00:00+09:00",
-    "leadMin": 1628
    }
   ]
  }
