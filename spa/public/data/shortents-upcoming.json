@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T00:30:33.721Z",
+ "builtAt": "2026-12-14T00:40:37.488Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,239 +8,316 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "이 대통령 지지율 최저 33.2%",
+   "keyword": "이재명 지지율 최저",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 57,
-   "recent20": 11,
-   "press": 55,
-   "firstArticleAt": "2026-12-13T23:02:00.000Z",
+   "articles90": 52,
+   "recent20": 12,
+   "press": 52,
+   "firstArticleAt": "2026-12-13T23:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 지지율 33.2%, 취임후 최저…일간집계 20%대 첫 기록도[리얼미...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-14T00:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016496784?sid=100"
+     "title": "李 지지율 33.2%로 취임 후 최저…한준호 청문회 이튿날 29.6%[리얼미터]",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-14T00:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618597?sid=100"
     },
     {
-     "title": "이 대통령 지지율 33.2%…'한준호 논란' 속 취임 후 최저 [리얼미터]",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-14T00:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982532?sid=100"
+     "title": "[리얼미터] 李 대통령 지지율 33.2%…민주31.5% 국힘 45%",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-14T00:34:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174030"
     },
     {
-     "title": "李대통령 지지율 33.2% '취임 후 최저'…'일간 집계' 첫 20%대 기록 [리얼...",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-14T00:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144271?sid=100"
+     "title": "[그래픽] 이재명 대통령 지지율 33.2%…취임 후 최저",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T00:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014380942?sid=100"
     }
    ]
   },
   {
-   "keyword": "모두의 ai",
+   "keyword": "셀트리온 허쥬마 유럽 승인",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 33,
-   "recent20": 13,
-   "press": 27,
-   "firstArticleAt": "2026-12-13T23:48:00.000Z",
+   "articles90": 34,
+   "recent20": 9,
+   "press": 33,
+   "firstArticleAt": "2026-12-13T23:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오픈AI, 中 본토에 첫 자회사 설립…챗GPT 아닌 '하드웨어' 노린다",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-14T00:26:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722305"
+     "title": "셀트리온, ‘허쥬마SC’ 유럽 승인 권고…SC 제품군 확대 속도",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-14T00:38:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660288"
     },
     {
-     "title": "AIA생명, 임직원 820명 송년회…2027년 경영전략 공유",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-14T00:22:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570818"
+     "title": "셀트리온, 유방암 치료제 '허쥬마SC' 유럽 승인 권고…투여 시간 5분 이...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-14T00:37:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9523"
     },
     {
-     "title": "영남이공대 소프트웨어융합과, 실무 교육으로 ‘AI 대세’ 입증",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-14T00:22:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612140023?mtm_campaign=naver"
+     "title": "셀트리온 '허쥬마', 유럽 승인 권고… 투여 시간 90분→5분",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-14T00:36:00.000Z",
+     "link": "https://www.ajunews.com/view/20261214092850554"
     }
    ]
   },
   {
    "keyword": "유승민 딸 교수 임용 논란",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 20,
+   "articles90": 21,
    "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-13T23:02:00.000Z",
+   "press": 21,
+   "firstArticleAt": "2026-12-13T23:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"유승민 딸, 교수임용 1차 심사 6위→2위로…유승민 청탁금지법 위반\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-14T00:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410294?sid=100"
+     "title": "“딸 교수 채용 때 전화” 감사원 VS 유승민 “기획된 정치 보복”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-14T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001891048?sid=100"
     },
     {
-     "title": "감사원 \"'유승민 딸' 유담 교수 채용 과정서 부정 청탁 확인\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-14T00:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165962?sid=100"
+     "title": "감사원, 유담 인천대 임용 심사 비위 확인…임용 취소는 요구 안 해",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-12-14T00:30:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251549"
     },
     {
-     "title": "감사원 “유승민 딸 유담, 정상 심사 땐 1차 탈락”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-14T00:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692455?sid=100"
+     "title": "감사원 \"유승민 딸, 6위→2위로 교수 합격\"…劉 \"정치보복\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-14T00:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657195?sid=100"
     }
    ]
   },
   {
-   "keyword": "방탄소년단 일본 7회 공연",
+   "keyword": "서울변회 대법원장 탄핵",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-13T23:04:00.000Z",
+   "articles90": 15,
+   "recent20": 5,
+   "press": 15,
+   "firstArticleAt": "2026-12-13T23:38:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "BTS, 일본 국립경기장 역사도 바꿨다…사상 최초 7회 공연",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-14T00:24:00.000Z",
-     "link": "https://www.viva100.com/article/20261214500168"
+     "title": "서울변회 \"대법원장 탄핵 가결 유감… 헌재, 조속히 결론 내야\"",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-14T00:34:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231037"
     },
     {
-     "title": "방탄소년단, 日 국립경기장 사상 최초 7회 공연",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-14T00:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000561223"
+     "title": "서울변회 \"조희대 탄핵 가결 유감…헌재 신속히 결정해야\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-14T00:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657198?sid=102"
     },
     {
-     "title": "방탄소년단, 월드투어 ‘아리랑’ 피날레…日 국립경기장 사상 최초 7회...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-14T00:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001287488"
+     "title": "서울변회, 두 번째 성명…\"대법원장 탄핵 유감…헌재, 조속히 결정하라...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-14T00:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144270?sid=102"
     }
    ]
   },
   {
    "keyword": "환율",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 9,
-   "recent20": 5,
-   "press": 8,
-   "firstArticleAt": "2026-12-13T23:08:00.000Z",
+   "articles90": 10,
+   "recent20": 6,
+   "press": 9,
+   "firstArticleAt": "2026-12-13T23:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "원·달러 환율, 1원 내린 1326.7원",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-14T00:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211400?sid=101"
+     "title": "원·달러 환율, 오전 9시 기준 1326.7원",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-14T00:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165983?sid=101"
     },
     {
-     "title": "환율, 1320원대 등락…국제유가 급락에 달러 약세",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-14T00:26:00.000Z",
-     "link": "https://www.ajunews.com/view/20261214091747522"
+     "title": "달러·원 환율, 1320원대 중반 하락…국제유가 급락에 달러 약세",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T00:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342899?sid=101"
     },
     {
-     "title": "상승하는 달러/원 환율",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-14T00:23:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261214000241"
+     "title": "원·달러 환율, 1320원대 중반 등락",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T00:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014380951?sid=101"
     }
    ]
   },
   {
-   "keyword": "3호선",
+   "keyword": "변호사",
    "sources": [
     "google"
    ],
-   "articles90": 6,
+   "articles90": 8,
    "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T23:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
+   "press": 8,
+   "firstArticleAt": "2026-12-13T23:30:00.000Z",
+   "exclusive": true,
+   "capped": true,
    "samples": [
     {
-     "title": "서울 지하철 3호선 서버 장애로 한때 지연…39분 만에 정상화",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-14T00:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005365271?sid=102"
+     "title": "김지훈♥박주현, 변호사와 정육점 사장의 로맨스 (시고르 아모르)",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-14T00:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001310171"
     },
     {
-     "title": "[속보] 여전히 서울 지하철 3호선 운행지연...\"가다 서다 반복\"",
-     "press": "pennmike.com",
+     "title": "조희대 직무정지 나흘… 전국 법원 잇단 회의, 변호사·로스쿨생까지 나...",
+     "press": "jibs.co.kr",
      "publishedAt": "2026-12-14T00:24:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=134270"
+     "link": "https://n.news.naver.com/mnews/article/661/0000087990?sid=100"
     },
     {
-     "title": "출근길 지하철 3호선 서버 장애로 운행 지연…39분 만에 정상화",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T00:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342807?sid=102"
+     "title": "서울변회·청년변호사들도 曺탄핵 우려...\"불리한 판결마다 탄핵할 건가...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-14T00:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618579?sid=102"
     }
    ]
   },
   {
-   "keyword": "강원 30㎝ 눈, 강풍 주의",
+   "keyword": "류화영 남편 요식업 사업가",
    "sources": [
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-13T23:04:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-13T23:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강원산간 30㎝ 대설특보…수요일 또 겨울비",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T23:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935936?sid=103"
+     "title": "류화영 '3살 연상 사업가' 남편=요식업 종사자였다…결혼 3개월 만에 공...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-14T00:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498159"
     },
     {
-     "title": "강원 산지, 내일까지 눈 30㎝ 넘는 곳도…전국 대부분 강풍",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-13T23:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836702?sid=102"
+     "title": "\"요식업 하는 남편\"… 류화영, 결혼 3개월 만에 남편 직업 공개",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-14T00:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000971207"
     },
     {
-     "title": "[날씨] 강원 산지 '대설 경보' 발령…30㎝ 무거운 습설",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-13T23:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000935934?sid=103"
+     "title": "류화영, 결혼 3개월 만에 남편 직업 공개 \"요식업 하는 남편 두길 잘했...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-14T00:02:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789589"
+    }
+   ]
+  },
+  {
+   "keyword": "김선근 아나운서",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-13T23:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김선근, 대출받아 투자했다가 빚더미…KBS 퇴사→아파트 처분→이혼 제...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-14T00:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001411658"
+    },
+    {
+     "title": "김선근 아나운서, 배달 알바 근황 공개…\"투자 실패해 빚 7억\"(인간극장...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-14T00:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000763655"
+    },
+    {
+     "title": "인간극장, 김선근 전 아나운서 근황",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-14T00:20:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612140148"
+    }
+   ]
+  },
+  {
+   "keyword": "최고위원회의 발언하는 장동혁",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 7,
+   "press": 6,
+   "firstArticleAt": "2026-12-14T00:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "장동혁 \"민주당 본인들 학생 운동만 영원한 훈장인가?\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-14T00:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410301?sid=100"
+    },
+    {
+     "title": "발언하는 장동혁 대표",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-14T00:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016496796?sid=100"
+    },
+    {
+     "title": "국민의힘 최고위원회의",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-14T00:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219752?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1424,
-  "matched": 619,
-  "avgLeadMin": 549,
+  "flagged": 1422,
+  "matched": 615,
+  "avgLeadMin": 539,
   "recent": [
+   {
+    "keyword": "김민수 레인저스 결승 활약",
+    "hitKeyword": "김민수 리그컵 우승",
+    "hitAt": "2026-12-14T09:30:00+09:00",
+    "leadMin": 20
+   },
+   {
+    "keyword": "3호선",
+    "hitKeyword": "서울 3호선 운행 지연",
+    "hitAt": "2026-12-14T09:30:00+09:00",
+    "leadMin": 20
+   },
    {
     "keyword": "신인감독 김연경",
     "hitKeyword": "김연경 원더독스 경기",
@@ -288,18 +365,6 @@
     "hitKeyword": "사르마트 실전 배치",
     "hitAt": "2026-12-14T07:30:00+09:00",
     "leadMin": 564
-   },
-   {
-    "keyword": "이강인 자책골 유도",
-    "hitKeyword": "이강인 자책골 유도",
-    "hitAt": "2026-12-14T07:30:00+09:00",
-    "leadMin": 393
-   },
-   {
-    "keyword": "이강인 자책골 2-2 비겼다",
-    "hitKeyword": "이강인 자책골 유도",
-    "hitAt": "2026-12-14T07:30:00+09:00",
-    "leadMin": 302
    }
   ]
  }
