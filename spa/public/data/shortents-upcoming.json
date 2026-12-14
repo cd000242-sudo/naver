@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T23:29:40.077Z",
+ "builtAt": "2026-12-14T23:39:44.069Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,90 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 19,
+ "measured": 17,
  "candidates": [
   {
    "keyword": "AI 투자 우려로 하락",
    "sources": [
     "nate"
    ],
-   "articles90": 64,
+   "articles90": 65,
    "recent20": 16,
-   "press": 53,
-   "firstArticleAt": "2026-12-14T22:00:00.000Z",
+   "press": 50,
+   "firstArticleAt": "2026-12-14T22:10:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "AI 투자 우려 지속…뉴욕증시 3대 지수 1%대 하락",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-14T23:38:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322131"
+    },
+    {
+     "title": "AI발 사이버 위협에 보안주 주목 [기업이슈]",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-14T23:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000549370?sid=101"
+    },
+    {
+     "title": "뉴욕증시, 은행주·기술주 약세에 하락 마감 [굿모닝 마켓]",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-14T23:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000549369?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "G20 국가",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 55,
+   "recent20": 15,
+   "press": 39,
+   "firstArticleAt": "2026-12-14T22:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "젠슨 황, 트럼프 주재 G20 만찬 불참...스캔들·청문회 여파",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-14T23:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446830?sid=104"
+    },
+    {
+     "title": "[마이애미 G20]젠슨 황은 정상 만찬에 불참",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T23:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014383184?sid=104"
+    },
+    {
+     "title": "푸틴 5년 만의 G20 복귀…트럼프 경제외교에 찬물",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-14T23:34:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=20261215083024439a1f309431_1"
+    }
+   ]
+  },
+  {
+   "keyword": "오라클 실적 발표",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 23,
+   "recent20": 4,
+   "press": 20,
+   "firstArticleAt": "2026-12-14T22:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "오라클, 클라우드 매출 80%↑…AI 인프라 수요에 실적 예상 상회",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-14T23:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002252078?sid=101"
+    },
     {
      "title": "오라클 깜짝 실적에도 AI 투자 불안…코스피 촉각",
      "press": "kbmaeil.com",
@@ -29,189 +99,119 @@
      "link": "https://www.kbmaeil.com/article/20261215500041"
     },
     {
-     "title": "코스피, 美 반도체주 하락 영향 받을까?",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-14T23:26:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317694"
-    },
-    {
-     "title": "[굿모닝 美 증시] AI 투자 우려에 뉴욕증시 일제히 하락…나스닥 1.18%↓...",
-     "press": "asiatoday.co.kr",
+     "title": "[증시전망대] 오라클 '깜짝 실적'에도 AI 투자 불안…코스피, 반등 이어...",
+     "press": "newsroad.co.kr",
      "publishedAt": "2026-12-14T23:22:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010005766"
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69531"
     }
    ]
   },
   {
-   "keyword": "G20 AI 규제 논의",
+   "keyword": "참석한 김혜경 여사",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 30,
-   "recent20": 6,
-   "press": 28,
-   "firstArticleAt": "2026-12-14T22:00:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령 \"기술혁신이 구조적 저성장 반전 열쇠…G20과 새 성장의 길 열...",
-     "press": "korea.kr",
-     "publishedAt": "2026-12-14T23:26:00.000Z",
-     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977963&call_from=naver_news"
-    },
-    {
-     "title": "G20 국제정상들 AI 위협 경고...트럼프의 'SI' 용어 거의 안 써",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-14T23:22:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031008"
-    },
-    {
-     "title": "트럼프, G20서 인도·베트남과 무역협정…시진핑과 무역휴전 연장 추진",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-14T23:22:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010005763"
-    }
-   ]
-  },
-  {
-   "keyword": "엔비디아 주가 급락",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 21,
-   "recent20": 5,
-   "press": 18,
-   "firstArticleAt": "2026-12-14T22:02:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-14T22:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[뉴욕증시] AI 규제 우려에 반도체주 급락…나스닥 1.18%↓",
+     "title": "김혜경 여사, 멜라니아 주최 오찬 참석…\"미래세대 위한 협력 의지 다져...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-14T23:28:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261215000074"
+    },
+    {
+     "title": "김혜경 여사, 멜라니아 주최 오찬 참석…\"함께 힘 모아나가자\"",
      "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-14T23:20:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095082"
+     "publishedAt": "2026-12-14T22:42:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095078"
     },
     {
-     "title": "프리마켓서 삼전·SK하닉 1%대 하락…美 반도체 급락에 오라클도 ‘역부...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-14T23:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064500?sid=105"
-    },
-    {
-     "title": "삼성전자·SK하이닉스, 프리마켓서 1%대 약세…美 반도체주 급락 여파",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T23:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014383162?sid=101"
+     "title": "김혜경 여사, 멜라니아 주최 오찬 참석 … 미래세대 교육·성장 협력 논...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-14T22:40:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550018.html"
     }
    ]
   },
   {
-   "keyword": "한준호 임명 강행",
+   "keyword": "안 닮아 다행 배성재 득남",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 16,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-14T22:01:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "청문보고서 채택 4시간 만에…이 대통령, '순방 중' 임명 강행",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-14T23:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525574?sid=100"
-    },
-    {
-     "title": "[오늘의 사설] \"민심 거스른 '불통 오기'...한준호 임명 강행\"",
-     "press": "nongaek.com",
-     "publishedAt": "2026-12-14T23:22:00.000Z",
-     "link": "http://www.nongaek.com/news/articleView.html?idxno=97853"
-    },
-    {
-     "title": "한준호 신임 행안장관 취임…국무회의 참석 후 현장 행보",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-14T23:22:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095083"
-    }
-   ]
-  },
-  {
-   "keyword": "북한 한미 NCG 핵활동 가속",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-14T22:02:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T22:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "북한, 한미 NCG 언급하며 경고 \"우리 핵활동에 가속력 부가\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-14T23:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982698?sid=100"
+     "title": "\"나 안 닮아 다행\"… 배성재·김다영, 지난 주말 득남",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-14T23:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000971438"
     },
     {
-     "title": "북 \"한미 NCG가 핵증강 가속\"… 연말 전원회의서 추가 조치 예고",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-14T23:04:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457528"
+     "title": "'김다영 子 공개' 배성재, 직접 전한 득남 소식 \"절 안 닮아 다행…육아...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-14T22:56:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110364935865"
     },
     {
-     "title": "北, 한미 NCG 겨냥 “핵활동 가속력”…연말 전원회의 핵 추가조치 예고",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-14T23:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736956?sid=100"
+     "title": "“아들, 나 안 닮아 다행”…아빠 된 배성재, 셀프 디스 터졌다",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-14T22:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001150250"
     }
    ]
   },
   {
-   "keyword": "김혜경·멜라니아 재회",
+   "keyword": "대한항공",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-14T22:14:00.000Z",
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T22:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김혜경 여사, 이번에도 멜라니아 옆자리…뉴욕 이어 마이애미서도 '나란...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-14T23:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045875?sid=100"
-    },
-    {
-     "title": "뉴욕 이어 마이애미서도 멜라니아 옆에 선 김혜경 여사",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-14T23:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692826?sid=100"
-    },
-    {
-     "title": "김혜경 여사, 멜라니아 주최 오찬 참석…석 달 만에 또 ‘센터 옆자리’",
-     "press": "dt.co.kr",
+     "title": "[대한항공, 더 큰 하늘로/②]18조원 순차입금 넘어…3000억원 시너지로...",
+     "press": "businessplus.kr",
      "publishedAt": "2026-12-14T23:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064501?sid=100"
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121460"
+    },
+    {
+     "title": "[대한항공·아시아나 합병(上)] 통합 대한항공 17일 출범...매출 23조원 ...",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-14T23:22:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513825"
+    },
+    {
+     "title": "대한항공, 美 아처와 차세대 무인기·자율비행 '미래 동맹'…韓 미래 항...",
+     "press": "theguru.co.kr",
+     "publishedAt": "2026-12-14T22:54:00.000Z",
+     "link": "https://www.theguru.co.kr/news/article.html?no=111040"
     }
    ]
   },
   {
    "keyword": "삼전 닉스",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T22:03:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-14T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -234,47 +234,32 @@
      "link": "https://n.news.naver.com/mnews/article/277/0005856278?sid=101"
     }
    ]
-  },
-  {
-   "keyword": "수비수",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-14T22:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“내년엔 20경기 출전 목표” 대구FC, 중앙 수비수 홍재석 완전 영입…...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-14T22:28:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/396/0000763733"
-    },
-    {
-     "title": "중앙 수비수 홍재석 완전 영입한 대구FC…K리그1 대비, 젊고 경쟁력 있...",
-     "press": "dgmbc.com",
-     "publishedAt": "2026-12-14T22:19:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/657/0000058525"
-    },
-    {
-     "title": "‘K리그2 베스트11 수비수’ 서재민, 수원FC와 재계약",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-14T22:02:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/396/0000763731"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1628,
-  "matched": 723,
+  "flagged": 1633,
+  "matched": 726,
   "avgLeadMin": 660,
   "recent": [
+   {
+    "keyword": "일본",
+    "hitKeyword": "SK하이닉스 일본 공장 계획",
+    "hitAt": "2026-12-15T08:30:00+09:00",
+    "leadMin": 1943
+   },
+   {
+    "keyword": "폭언한 대표 직무정지",
+    "hitKeyword": "녹십자MS 대표 직무정지",
+    "hitAt": "2026-12-15T08:30:00+09:00",
+    "leadMin": 20
+   },
+   {
+    "keyword": "SK하이닉스 후공정 공장",
+    "hitKeyword": "SK하이닉스 일본 공장 계획",
+    "hitAt": "2026-12-15T08:30:00+09:00",
+    "leadMin": 10
+   },
    {
     "keyword": "우리들의 발라드",
     "hitKeyword": "우리들의 발라드2 우승",
@@ -316,24 +301,6 @@
     "hitKeyword": "SK하이닉스 주가 전망",
     "hitAt": "2026-12-15T07:30:00+09:00",
     "leadMin": 2648
-   },
-   {
-    "keyword": "오라클 실적 발표",
-    "hitKeyword": "오라클 시간외 주가 상승",
-    "hitAt": "2026-12-15T07:30:00+09:00",
-    "leadMin": 71
-   },
-   {
-    "keyword": "조희대 탄핵안 생중계",
-    "hitKeyword": "G20 생중계 분열 노출",
-    "hitAt": "2026-12-15T07:00:00+09:00",
-    "leadMin": 9799
-   },
-   {
-    "keyword": "이상민 상고심 생중계",
-    "hitKeyword": "G20 생중계 분열 노출",
-    "hitAt": "2026-12-15T07:00:00+09:00",
-    "leadMin": 5053
    }
   ]
  }
