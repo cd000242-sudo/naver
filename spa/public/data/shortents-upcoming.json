@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T22:49:25.661Z",
+ "builtAt": "2026-12-14T22:59:29.211Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "뉴욕증시 하락",
    "sources": [
     "nate"
    ],
-   "articles90": 59,
-   "recent20": 13,
-   "press": 48,
-   "firstArticleAt": "2026-12-14T21:20:00.000Z",
+   "articles90": 61,
+   "recent20": 14,
+   "press": 49,
+   "firstArticleAt": "2026-12-14T21:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "AI 투자·고금리 우려에 뉴욕증시 일제히 하락...엔비디아 시총 3조달러...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-14T22:48:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74404"
+     "title": "뉴욕증시, 기술주 부진에 하락⋯유가, 공급차질 불안에 상승 [글로벌마...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-14T22:58:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660786"
     },
     {
-     "title": "AI 투자 불안에 고금리까지···뉴욕증시 3대 지수 일제히 1%대 하락",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-14T22:48:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162451"
+     "title": "뉴욕증시, AI 투자·고금리 우려에 하락 마감...오라클 '호실적' 시간외...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-14T22:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396156?sid=101"
     },
     {
-     "title": "[글로벌 마켓시황] 3대 지수 일제히 하락…AI 반도체 수요 둔화 우려 지...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-14T22:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410570?sid=101"
+     "title": "뉴욕증시 다우지수 '뚝'...MSFT·엔비디아·보잉·은행주 '급락'",
+     "press": "choicenews.co.kr",
+     "publishedAt": "2026-12-14T22:54:00.000Z",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174026"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 39,
+   "articles90": 36,
    "recent20": 12,
-   "press": 33,
-   "firstArticleAt": "2026-12-14T21:22:00.000Z",
+   "press": 31,
+   "firstArticleAt": "2026-12-14T21:36:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "하나증권 \"삼성SDS, AI발 보안 우려 수혜…목표가↑\"",
+     "title": "월가 덮친 ‘AI 해킹 공포’…은행·연금 뚫리자 보안 비용 ‘눈덩이’",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-14T22:56:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612150744498822e250e8e188_1"
+    },
+    {
+     "title": "AI가 못하는 일",
+     "press": "pckworld.com",
+     "publishedAt": "2026-12-14T22:54:00.000Z",
+     "link": "http://www.pckworld.com/article.php?aid=11324966410"
+    },
+    {
+     "title": "NH투자증권 \"노타, '모두의 AI' 출시로 수주 기대감 확대…목표가↑\"",
      "press": "popcornnews.net",
-     "publishedAt": "2026-12-14T22:46:00.000Z",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=144096"
-    },
-    {
-     "title": "안방까지 들어온 글로벌 AI 비서..구글, 국내서 ‘제미나이 에이전트’...",
-     "press": "kpenews.com",
-     "publishedAt": "2026-12-14T22:46:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4358366"
-    },
-    {
-     "title": "G20 정상들, AI 통제 필요성 한목소리…영국 \"내년 국제협약 추진\"",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-14T22:46:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126770"
+     "publishedAt": "2026-12-14T22:52:00.000Z",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=144099"
     }
    ]
   },
@@ -82,59 +82,60 @@
    "articles90": 33,
    "recent20": 7,
    "press": 27,
-   "firstArticleAt": "2026-12-14T21:23:00.000Z",
+   "firstArticleAt": "2026-12-14T21:32:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "12월 15일 오늘의뉴스 아침 브리핑 - G20 관세 충돌에서 기업 자금난까지",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T22:48:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300996"
+     "title": "李 대통령, G20 공식세션 참석…모두의 성장·메가프로젝트 소개",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-14T22:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561647?sid=100"
     },
     {
-     "title": "G20 정상들, AI 통제 필요성 한목소리…영국 \"내년 국제협약 추진\"",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-14T22:46:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126770"
+     "title": "G20 첫날 트럼프 \"관세 덕분\" 시진핑 \"보호주의 안 돼\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-14T22:56:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3782049"
     },
     {
-     "title": "G20 정상들, AI 위험성 경고...미·중은 보호무역 놓고 신경전",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-14T22:44:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74403"
+     "title": "李 대통령, G20서 \"투자와 혁신 추진, 도전 문턱 낮춰야\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-14T22:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195518?sid=100"
     }
    ]
   },
   {
-   "keyword": "조희대",
+   "keyword": "한준호 임명 강행",
    "sources": [
-    "google"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 19,
-   "recent20": 7,
-   "press": 15,
-   "firstArticleAt": "2026-12-14T21:22:00.000Z",
-   "exclusive": false,
+   "articles90": 13,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-14T21:41:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "법원 판사·법학 교수들, 조희대 탄핵에 우려·반대…사법 독립 강조",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-14T22:48:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3782035"
-    },
-    {
-     "title": "김민석, 대학생 시국선언에 \"조희대 위법 명료히 알려야\"",
-     "press": "news1.kr",
+     "title": "한준호, 오늘 첫 출근…'경찰·중수청이 장관 고발 사건 수사' 이해충돌...",
+     "press": "news.tvchosun.com",
      "publishedAt": "2026-12-14T22:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344886?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/448/0000657403?sid=100"
     },
     {
-     "title": "조희대 탄핵심판 주심에 정계선…'주심재판관'과 '수명재판관' 차이는?",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-14T22:36:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1183254"
+     "title": "'민심 언제나 옳다'던 이재명 대통령, 찬성 17% 한준호 임명 밀어붙인 속...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-14T22:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005619171?sid=100"
+    },
+    {
+     "title": "한준호 장관 오늘 공식 업무 돌입...첫 메시지 주목",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-14T22:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446811?sid=100"
     }
    ]
   },
@@ -143,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-14T21:22:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-14T21:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,35 +172,34 @@
    ]
   },
   {
-   "keyword": "한준호 임명 강행",
+   "keyword": "푸틴 우크라 침공",
    "sources": [
-    "signal.bz",
-    "nate"
+    "daum"
    ],
-   "articles90": 12,
-   "recent20": 4,
+   "articles90": 13,
+   "recent20": 2,
    "press": 10,
-   "firstArticleAt": "2026-12-14T21:41:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-14T21:34:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'민심 언제나 옳다'던 이재명 대통령, 찬성 17% 한준호 임명 밀어붙인 속...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-14T22:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005619171?sid=100"
+     "title": "트럼프 맘대로 안되는 G20…시진핑은 보호주의 반박, 유럽은 우크라 전...",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-14T22:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001891287?sid=104"
     },
     {
-     "title": "한준호 장관 오늘 공식 업무 돌입...첫 메시지 주목",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-14T22:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446811?sid=100"
+     "title": "젤렌스키, G20서 우크라 지지 정상에 감사…종전위한 압박 호소",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-14T22:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016498933?sid=104"
     },
     {
-     "title": "이 대통령, 순방 중 한준호 임명…오늘 공식 업무 시작",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-14T22:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982683?sid=100"
+     "title": "트럼프 “탱고는 2명이 춘다, 푸틴·젤렌스키 둘 다 노력해야” 우크라...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-14T22:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736949?sid=104"
     }
    ]
   },
@@ -209,7 +209,7 @@
     "nate"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-14T22:14:00.000Z",
    "exclusive": false,
@@ -241,13 +241,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 2,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-14T21:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "신민아, 결혼 후 생활 안정-위치 안전-미모 완전 최고",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-14T22:50:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96958"
+    },
     {
      "title": "박진영 1위·신민아 2위·김현주 3위…배우 브랜드평판",
      "press": "bntnews.co.kr",
@@ -259,76 +265,6 @@
      "press": "gpkorea.com",
      "publishedAt": "2026-12-14T22:30:00.000Z",
      "link": "https://www.gpkorea.com/news/articleView.html?idxno=149628"
-    },
-    {
-     "title": "박진영, 신민아·김현주 제치고 드라마 배우 브랜드평판 1위",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-14T22:06:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789763"
-    }
-   ]
-  },
-  {
-   "keyword": "이자",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T21:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"이자 부담 줄고 배당 매력 쑥\"... 금리 인하 기대감에 롯데리츠·SK리츠...",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-14T22:30:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514086"
-    },
-    {
-     "title": "주식은 마이너스, 이자는 눈덩이…7% 뚫은 마통 금리, 빚투족 ‘절규’",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-14T22:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003166368?sid=101"
-    },
-    {
-     "title": "[하나자산신탁 민관식號 6년] 커지는 차입 부담…자금회수 지연 속 이자...",
-     "press": "dealsite.co.kr",
-     "publishedAt": "2026-12-14T22:02:00.000Z",
-     "link": "https://dealsite.co.kr/articles/174541"
-    }
-   ]
-  },
-  {
-   "keyword": "이상민 징역 9년 확정",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T21:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'단전·단수' 이상민 징역 9년 확정…내란 혐의 첫 확정 판결",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-14T22:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982684?sid=102"
-    },
-    {
-     "title": "서정욱 \"이상민 내란혐의 유죄 확정?…尹 재판 보이콧 논의 중\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T22:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344867?sid=100"
-    },
-    {
-     "title": "대법, '단전·단수 지시' 이상민 징역 9년 확정…내란 혐의 첫 확정판결",
-     "press": "rightknow.co.kr",
-     "publishedAt": "2026-12-14T21:46:00.000Z",
-     "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35580"
     }
    ]
   },
@@ -338,13 +274,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-14T22:02:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "美주식 전략가 \"투자심리 회복이 핵심\" [부자들의 투자노트]",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-14T22:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000549360?sid=101"
+    },
     {
      "title": "증시 오늘 '핫이슈'…\"국고채 '장단기 금리역전', 주식 투자전략은?\"",
      "press": "mbnmoney.mbn.co.kr",
@@ -356,21 +298,79 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-14T22:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003166368?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "문근영 코로나19 확진 불참",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T21:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "문근영, 코로나 확진에 '우발라2' 결승 불참..\"김소연 안아주기로 했는...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-14T22:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003495391"
     },
     {
-     "title": "[더벨][Company Watch] CJ대한통운, FCF 2000억 적자…현금 대신 주식 배당",
-     "press": "thebell.co.kr",
+     "title": "문근영, 코로나 확진에 생방송 불참…‘철학 소녀’ 김소연 ‘우발라2’...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-14T22:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005777839"
+    },
+    {
+     "title": "문근영, 코로나19 확진→생방송 불참…로이킴·주우재·정승환 오프닝(...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-14T21:42:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110364157785"
+    }
+   ]
+  },
+  {
+   "keyword": "수비수",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-14T22:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“내년엔 20경기 출전 목표” 대구FC, 중앙 수비수 홍재석 완전 영입…...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-14T22:28:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/396/0000763733"
+    },
+    {
+     "title": "중앙 수비수 홍재석 완전 영입한 대구FC…K리그1 대비, 젊고 경쟁력 있...",
+     "press": "dgmbc.com",
+     "publishedAt": "2026-12-14T22:19:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/657/0000058525"
+    },
+    {
+     "title": "‘K리그2 베스트11 수비수’ 서재민, 수원FC와 재계약",
+     "press": "sportsworldi.com",
      "publishedAt": "2026-12-14T22:02:00.000Z",
-     "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612101548228640105764"
+     "link": "https://m.sports.naver.com/kfootball/article/396/0000763731"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1624,
-  "matched": 719,
-  "avgLeadMin": 659,
+  "flagged": 1625,
+  "matched": 717,
+  "avgLeadMin": 661,
   "recent": [
    {
     "keyword": "SK하이닉스 2년 연속 수상",
