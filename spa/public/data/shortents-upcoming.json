@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T00:00:19.201Z",
+ "builtAt": "2026-12-14T00:10:23.054Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "이 대통령 마이애미 도착 G20 참석",
+   "keyword": "유승민 딸 교수 채용 청탁",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 33,
-   "recent20": 2,
-   "press": 30,
-   "firstArticleAt": "2026-12-13T22:32:00.000Z",
+   "articles90": 42,
+   "recent20": 13,
+   "press": 36,
+   "firstArticleAt": "2026-12-13T22:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 “알래스카 LNG, 한미 검토 착수한 것…상업적 합리성 확인돼...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-13T23:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424739?sid=100"
+     "title": "유승민, 감사원에 반박 ”딸 교수채용 청탁 자체가 없었다…기획된 정치...",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-14T00:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001891046?sid=102"
     },
     {
-     "title": "李대통령, 美 마이애미 도착...트럼프와 양자회담 성사되나",
+     "title": "[속보]감사원 “유승민 딸, 6위였어야 했는데 2위로 교수 합격”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-14T00:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002839740?sid=100"
+    },
+    {
+     "title": "\"유승민 딸, 인천대 교수 채용 2위→6위\"...劉 \"기획된 정치보복\"",
      "press": "joongangenews.com",
-     "publishedAt": "2026-12-13T23:44:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570810"
-    },
-    {
-     "title": "이 대통령, G20 참석차 美마이애미 도착‥첫 일정 동포간담회",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-13T23:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541895?sid=100"
+     "publishedAt": "2026-12-14T00:06:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=570814"
     }
    ]
   },
@@ -48,207 +48,211 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 29,
-   "recent20": 8,
-   "press": 26,
-   "firstArticleAt": "2026-12-13T22:45:00.000Z",
+   "articles90": 33,
+   "recent20": 18,
+   "press": 27,
+   "firstArticleAt": "2026-12-13T23:18:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "이스트소프트, PC 설치형 AI 에이전트 '알비서' 출시…에이전트 경쟁 가...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-13T23:58:00.000Z",
-     "link": "https://www.ajunews.com/view/20261214084111461"
+     "title": "금융 업무에 AI·데이터 입힌다…KB금융, 스타트업 협업 성과 공개",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-14T00:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064293?sid=101"
     },
     {
-     "title": "AI 반도체 슈퍼사이클 끝났나...'5천피' 이번 주 안착 시험대 올라",
-     "press": "job-post.co.kr",
-     "publishedAt": "2026-12-13T23:56:00.000Z",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=244829"
+     "title": "오픈AI GPT-5.2, 1년 만에 몸집 줄였다…'인스턴트' 빠지고 두 모델만 생...",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-14T00:06:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722297"
     },
     {
-     "title": "행정기관 들쑤시는 'AI 선무당'… 공무원들 '죽을맛'",
-     "press": "dynews.co.kr",
-     "publishedAt": "2026-12-13T23:56:00.000Z",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878282"
+     "title": "‘AI 에이전트의 병목은 데이터…마이크로소프트의 해법은",
+     "press": "byline.network",
+     "publishedAt": "2026-12-14T00:04:00.000Z",
+     "link": "https://byline.network/?p=9004111222631735"
     }
    ]
   },
   {
-   "keyword": "유승민 딸 채용 청탁 의혹",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 26,
-   "recent20": 6,
-   "press": 24,
-   "firstArticleAt": "2026-12-13T22:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "감사원 “유승민, 딸 교수 채용과정서 부정청탁”...위법·부당 사항 7건...",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-13T23:54:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328146/?sc=Naver"
-    },
-    {
-     "title": "2위 합격 유승민 딸 유담, '제대로 채점하니' 6위...감사원 '부정청탁' ...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-13T23:52:00.000Z",
-     "link": "https://www.insight.co.kr/news/585982"
-    },
-    {
-     "title": "유승민 “기획된 정치보복”…감사원 ‘딸 교수 임용 부정청탁’ 결론...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-13T23:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769510?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "방탄소년단, 日 최초 7회 공연",
+   "keyword": "이 대통령 마이애미 도착",
    "sources": [
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-13T22:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "방탄소년단, '아리랑' 투어 최종 일정 공개…日 국립경기장 최초 7회 공...",
-     "press": "nc.press",
-     "publishedAt": "2026-12-13T23:42:00.000Z",
-     "link": "https://www.nc.press/news/articleView.html?idxno=633260"
-    },
-    {
-     "title": "방탄소년단, 사상 최초 日 국립경기장 7회 공연…총 95회 월드투어 피날...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-13T23:30:00.000Z",
-     "link": "https://www.ajunews.com/view/20261214082516442"
-    },
-    {
-     "title": "BTS, 日 국립경기장 최초 7회 공연…월드투어 95회로 확대",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-13T23:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855720?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "약",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 4,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T23:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[인터뷰]가이아비티 강윤경 대표 \"AI 신약개발, 출발점도 목적도 환자\"",
-     "press": "press9.kr",
-     "publishedAt": "2026-12-13T23:58:00.000Z",
-     "link": "http://www.press9.kr/news/articleView.html?idxno=88235"
-    },
-    {
-     "title": "현대건설, 불가리아 코즐로두이 원전 7·8호기 추가 설계 계약 체결",
-     "press": "inthenews.co.kr",
-     "publishedAt": "2026-12-13T23:58:00.000Z",
-     "link": "https://www.inthenews.co.kr/news/article.html?no=95856"
-    },
-    {
-     "title": "스틱인베·미리캐피탈, 유수홀딩스 인수 본계약… 2867억 들여 상폐 추진",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-13T23:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211384?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 중간선거 하원 의석 확정",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
+   "articles90": 30,
+   "recent20": 7,
+   "press": 25,
    "firstArticleAt": "2026-12-13T22:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[그래픽] 미국 중간선거 결과",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-13T23:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016496656?sid=104"
+     "title": "이 대통령 “트럼프-김정은 서로 만날 필요성 느껴…현실적 협상 필요”",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-14T00:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488791?sid=100"
     },
     {
-     "title": "美 중간선거 하원 의석 최종 확정…민주당 260석 vs 공화당 175석",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-13T23:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064286?sid=104"
+     "title": "李대통령, 북미회담 가능성에 \"트럼프·김정은 서로 만날 필요성 느껴\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-14T00:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454741?sid=100"
     },
     {
-     "title": "미국 중간선거 39일 만에 마무리…공화 175석·민주 260석",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-13T23:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982526?sid=104"
+     "title": "[G20] 트럼프 “이 대통령과 만날 것…매우 좋은 관계” 한미 정상회담...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-14T00:04:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L261214085837109e"
     }
    ]
   },
   {
-   "keyword": "우리들의 발라드",
+   "keyword": "방탄소년단 일본 7회 공연",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 4,
+   "articles90": 19,
    "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-13T23:36:00.000Z",
+   "press": 19,
+   "firstArticleAt": "2026-12-13T22:48:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "BTS, 일본 국립경기장 사상 첫 7회 단독 콘서트",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-14T00:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410288?sid=103"
+    },
+    {
+     "title": "BTS, 도쿄 국립경기장서 7회 공연…日 투어 77만명 동원",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-14T00:00:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231165"
+    },
+    {
+     "title": "방탄소년단, VIP 위에 ‘VVIP’···일본 공연 최고가 44% 뛰었다 [가요...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-13T23:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001154831"
+    }
+   ]
+  },
+  {
+   "keyword": "김민수 레인저스 결승 활약",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-13T22:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'우리들의 발라드 2' 오늘(14일) 파이널 생방송, 최종 우승자 탄생",
-     "press": "stardailynews.co.kr",
-     "publishedAt": "2026-12-13T23:48:00.000Z",
-     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604447"
+     "title": "차세대 미드필더 김민수 1골 1도움…레인저스, 스코틀랜드 리그컵 우승",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-14T00:08:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/028/0002836707"
     },
     {
-     "title": "[오늘종영] '우리들의 발라드2' TOP6, 최종 우승 겨룬다…파이널 생방송",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-13T23:42:00.000Z",
-     "link": "http://www.joynews24.com/view/2036840"
+     "title": "‘결승골 포함 1골 1도움’ 김민수, 레인저스에 3년 만의 우승 안겼다",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-13T23:56:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612140018?mtm_campaign=naver"
     },
     {
-     "title": "우리들의발라드2, 톱6 우승자 공개",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-13T23:36:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612140102"
+     "title": "\"결승전서 1골 1도움 원맨쇼\" 20세 김민수, 레인저스 우승 1등 공신… 유...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-13T23:54:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/014/0005618536"
+    }
+   ]
+  },
+  {
+   "keyword": "李대통령 지지율 최저",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 14,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-13T22:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李 지지율 취임 후 최저…조희대 탄핵안 가결 다음 날엔 첫 20%대",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-14T00:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063841?sid=100"
+    },
+    {
+     "title": "李대통령 지지율 33.2% 취임 후 최저…\"조희대 탄핵·한준호 논란 겹쳐\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-14T00:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219738?sid=100"
+    },
+    {
+     "title": "[속보] 李 지지율 33.2% 취임 후 최저… ‘조희대 탄핵’ 다음날엔 29.6%",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-14T00:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708565?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "3호선",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-13T22:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울 지하철 3호선 서버 장애로 출근길 지연",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-13T23:54:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660299"
+    },
+    {
+     "title": "출근길 서울 지하철 3호선 한때 지연…제어장치 서버 장애",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-13T23:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136470?sid=102"
+    },
+    {
+     "title": "서울 지하철 3호선 서버 장애로 한때 운행 차질",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-13T23:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312446?sid=102"
     }
    ]
   },
   {
    "keyword": "김정은 황주군 양곡가공종합공장",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 14,
+   "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-13T22:37:00.000Z",
+   "firstArticleAt": "2026-12-13T23:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정은, 황주군 양곡가공공장 시찰…식량관리 현대화 강조",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-14T00:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424758?sid=100"
+    },
     {
      "title": "사흘 연속 경제현장 찾은 김정은…양곡공장서 '가공 현대화' 강조",
      "press": "shinailbo.co.kr",
@@ -260,22 +264,60 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-13T23:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012312447?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-13T22:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'굿파트너2' 이도윤, 해맑은 얼굴 뒤 강렬한 부성애",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-13T23:14:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96892"
     },
     {
-     "title": "김정은, 양곡 가공공장 시찰...\"보관·가공 과학화\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-13T23:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446295?sid=100"
+     "title": "오해 오열까지…'굿파트너2' 이도윤이 이끈 '반전 서사'",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-13T23:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/030/0003496377"
+    },
+    {
+     "title": "‘굿파트너2’ 이도윤, 반전 열연으로 각인시킨 강렬한 존재감",
+     "press": "swtvnews.com",
+     "publishedAt": "2026-12-13T22:50:00.000Z",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065565483151616"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1419,
+  "flagged": 1421,
   "matched": 620,
   "avgLeadMin": 549,
   "recent": [
+   {
+    "keyword": "신인감독 김연경",
+    "hitKeyword": "김연경 원더독스 경기",
+    "hitAt": "2026-12-14T09:00:00+09:00",
+    "leadMin": 111
+   },
+   {
+    "keyword": "정년 65세 연장 이득",
+    "hitKeyword": "한은 정년 연장 효과",
+    "hitAt": "2026-12-14T09:00:00+09:00",
+    "leadMin": 10
+   },
    {
     "keyword": "지하철 3호선",
     "hitKeyword": "서울 3호선 운행 지연",
@@ -323,18 +365,6 @@
     "hitKeyword": "이강인 자책골 유도",
     "hitAt": "2026-12-14T07:30:00+09:00",
     "leadMin": 302
-   },
-   {
-    "keyword": "이강인 자책골 유도 2-2",
-    "hitKeyword": "이강인 자책골 유도",
-    "hitAt": "2026-12-14T07:30:00+09:00",
-    "leadMin": 262
-   },
-   {
-    "keyword": "이강인 자책골 2-2",
-    "hitKeyword": "이강인 자책골 유도",
-    "hitAt": "2026-12-14T07:30:00+09:00",
-    "leadMin": 61
    }
   ]
  }
