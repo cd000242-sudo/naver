@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T05:12:29.409Z",
+ "builtAt": "2026-12-14T05:22:32.674Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,32 +8,64 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
+  {
+   "keyword": "대구지법 대법원장 탄핵 유감",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 45,
+   "recent20": 7,
+   "press": 38,
+   "firstArticleAt": "2026-12-14T03:53:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대구지법 판사들 \"曺 대법원장 탄핵소추 깊은 유감\"",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-14T05:18:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231061"
+    },
+    {
+     "title": "대구지법 판사회의 \"대법원장 탄핵소추·직무정지 깊은 유감\"…중앙지법...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-14T05:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005856032?sid=102"
+    },
+    {
+     "title": "대구지법 \"대법원장 탄핵소추, 깊은 유감\"…공식 입장 표명",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-14T05:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454963?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "이상민 징역 9년 확정",
    "sources": [
     "signal.bz",
     "daum"
    ],
-   "articles90": 42,
-   "recent20": 6,
-   "press": 41,
-   "firstArticleAt": "2026-12-14T03:48:00.000Z",
+   "articles90": 37,
+   "recent20": 4,
+   "press": 36,
+   "firstArticleAt": "2026-12-14T03:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'이상민 징역 9년 확정'에 범여권 \"한덕수만 봐줬나.. 법리 일관성 없어...",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-14T05:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000088013?sid=100"
+    },
     {
      "title": "대법원, ‘12·3 내란’ 첫 단죄… 이상민 징역 9년 확정",
      "press": "busan.com",
      "publishedAt": "2026-12-14T05:09:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/082/0001411687?sid=102"
-    },
-    {
-     "title": "'단전·단수' 이상민 징역 9년 확정‥\"국헌문란 목적\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-14T05:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001541966?sid=102"
     },
     {
      "title": "'언론사 단전·단수' 이상민 징역 9년 확정···내란 혐의 첫 확정 판결",
@@ -44,67 +76,34 @@
    ]
   },
   {
-   "keyword": "대구지법 대법원장 탄핵 유감",
+   "keyword": "커피",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 44,
-   "recent20": 4,
-   "press": 37,
-   "firstArticleAt": "2026-12-14T03:50:00.000Z",
+   "articles90": 20,
+   "recent20": 5,
+   "press": 18,
+   "firstArticleAt": "2026-12-14T04:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "탄핵소추 뒤 판사회의 잇따라…대구지법 \"깊은 유감\"",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-14T05:10:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74379"
+     "title": "'1세대 커피' 엔제리너스 건대역점, 22년만에 폐점",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-14T05:18:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789704"
     },
     {
-     "title": "대구지법 판사 56명 “헌정사상 유례없는 대법원장 탄핵소추…깊은 유감...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-14T05:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769574?sid=102"
-    },
-    {
-     "title": "대구지법 판사들 \"대법원장 탄핵소추 깊은 유감\"",
-     "press": "dkilbo.com",
-     "publishedAt": "2026-12-14T05:06:00.000Z",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=564340"
-    }
-   ]
-  },
-  {
-   "keyword": "12 월 14 일",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 13,
-   "recent20": 13,
-   "press": 12,
-   "firstArticleAt": "2026-12-14T05:00:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "대법원, ‘12·3 내란’ 첫 단죄… 이상민 징역 9년 확정",
-     "press": "busan.com",
-     "publishedAt": "2026-12-14T05:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001411687?sid=102"
-    },
-    {
-     "title": "[14일 안성시] 동절기 급수공사 신청 접수 마감 등",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-14T05:08:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261214500243"
-    },
-    {
-     "title": "12월 14일 카카오페이 퀴즈타임 정답, 산타 문항은 ‘썰매’",
+     "title": "하노이 요구르트 커피, 얼린 요거트에 식힌 핀 커피 더한다",
      "press": "vegannews.co.kr",
-     "publishedAt": "2026-12-14T05:06:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=422043"
+     "publishedAt": "2026-12-14T05:16:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=422049"
+    },
+    {
+     "title": "저가에 밀린 1세대 커피…엔제리너스 건대역점, 22년 만에 폐점",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-14T05:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410380?sid=101"
     }
    ]
   },
@@ -114,62 +113,63 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
+   "articles90": 13,
+   "recent20": 3,
+   "press": 13,
    "firstArticleAt": "2026-12-14T03:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "충남도, 셀트리온 투자 5000억으로 확대…내포 바이오산업 탄력",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-14T05:18:00.000Z",
+     "link": "https://www.ajunews.com/view/20261214094146595"
+    },
+    {
+     "title": "셀트리온, 충남 예산공장 투자 규모 3천억→5천억원 확대",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-14T05:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016497722?sid=101"
+    },
+    {
      "title": "셀트리온, 유럽서 유방암 치료제 '허쥬마' 피하주사(SC) 제형 추가 승인...",
      "press": "ftoday.co.kr",
      "publishedAt": "2026-12-14T05:08:00.000Z",
      "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=371979"
-    },
-    {
-     "title": "충남도, 셀트리온 5천억 규모 예산 공장 건립···당초보다 2천억 증액...",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-14T05:02:00.000Z",
-     "link": "https://www.viva100.com/article/20261214500142"
-    },
-    {
-     "title": "셀트리온 '허쥬마' 피하주사 제형, 유럽 EMA 승인 권고 획득",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-14T04:52:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156857"
     }
    ]
   },
   {
-   "keyword": "백화점",
+   "keyword": "12 월 14 일",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-14T04:02:00.000Z",
+   "articles90": 7,
+   "recent20": 7,
+   "press": 7,
+   "firstArticleAt": "2026-12-14T05:08:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "'삼사삼색(三社三色)' 크리스마스 백화점 열전",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-14T04:56:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306691"
+     "title": "괴산군, 유소년 축구 동계전지훈련 열기…12월 중 40여 개 팀 방문",
+     "press": "ccdn.co.kr",
+     "publishedAt": "2026-12-14T05:18:00.000Z",
+     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117350"
     },
     {
-     "title": "신세계 강남점, 매출 4조원 눈앞…백화점도 '부익부 빈익빈'",
-     "press": "dailypop.kr",
-     "publishedAt": "2026-12-14T04:30:00.000Z",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105695"
+     "title": "제주항공, 11월까지 수송객 1245만명..지난해 실적 넘었다",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-14T05:16:00.000Z",
+     "link": "http://www.breaknews.com/1259723"
     },
     {
-     "title": "연말 ‘팝업’에 사활 건 백화점 3사...'김연경·푸빌라·치이카와' 등판...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-14T04:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/117/0004133086?sid=103"
+     "title": "경의선숲길과 한강 잇는 신수동 신통기획 확정…1220가구 조성",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-14T05:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692588?sid=101"
     }
    ]
   },
@@ -211,12 +211,18 @@
     "nate"
    ],
    "articles90": 10,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-14T03:51:00.000Z",
+   "firstArticleAt": "2026-12-14T03:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'왕중왕전' 아쉬움 안고 귀국한 안세영…서승재-김원호는 2연패 금의환...",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-14T05:10:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326475"
+    },
     {
      "title": "'왕중왕전 조기 탈락' 안세영 \"다음 시즌 더 단단하게 잘 헤쳐나가고 싶...",
      "press": "newsis.com",
@@ -228,12 +234,38 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-14T04:14:00.000Z",
      "link": "https://m.sports.naver.com/general/article/003/0014381679"
+    }
+   ]
+  },
+  {
+   "keyword": "시진핑 EU 정상회담",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T03:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "시진핑, G20 개막 전날 EU·독일과 연쇄회담…대서양 균열 공략",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-14T05:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572348?sid=104"
     },
     {
-     "title": "BWF 월드투어 파이널스 탈락 안세영 귀국…서승재-김원호는 남자복식 2...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T04:10:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300499"
+     "title": "中, 시진핑·메르츠 회동 직후 ASML 독일 협력사 수출통제 해제",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T04:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009343645?sid=104"
+    },
+    {
+     "title": "G20 집결하는 세계 정상들…\"美中정상회담, 돌파구 마련 어려울 듯\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-14T04:40:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030714"
     }
    ]
   },
@@ -243,7 +275,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-14T04:31:00.000Z",
    "exclusive": false,
@@ -270,41 +302,41 @@
    ]
   },
   {
-   "keyword": "시진핑 EU 정상회담",
+   "keyword": "방탄소년단",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T03:54:00.000Z",
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T05:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "中, 시진핑·메르츠 회동 직후 ASML 독일 협력사 수출통제 해제",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T04:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009343645?sid=104"
+     "title": "방탄소년단, 日 국립경기장 사상 최초 7회 공연…월드투어 ‘아리랑’ ...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-14T05:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546738"
     },
     {
-     "title": "G20 집결하는 세계 정상들…\"美中정상회담, 돌파구 마련 어려울 듯\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-14T04:40:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030714"
+     "title": "방탄소년단, 도쿄서 월드투어 피날레...日 국립경기장 최초 7회 공연",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-14T05:08:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326483"
     },
     {
-     "title": "中, 정상회담 직후 'ASML 협력' 독일기업 수출통제 대상 제외",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-14T04:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549208?sid=101"
+     "title": "방탄소년단, 월드투어 '아리랑' 마지막 일정 공개… 日 국립경기장 최초...",
+     "press": "stardailynews.co.kr",
+     "publishedAt": "2026-12-14T05:08:00.000Z",
+     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604472"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1457,
+  "flagged": 1459,
   "matched": 620,
   "avgLeadMin": 545,
   "recent": [
