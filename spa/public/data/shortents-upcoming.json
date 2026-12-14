@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T14:26:13.870Z",
+ "builtAt": "2026-12-14T14:36:17.956Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,50 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 23,
  "candidates": [
+  {
+   "keyword": "우리들의 발라드2 김수아",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T13:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김수아, 쉼터서 사랑 받고 '나비효과' 열창…현재 2위(우발라2) [TV캡처]",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-14T14:22:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110364377854"
+    },
+    {
+     "title": "‘우리들의 발라드2’ 파이널, 문근영 어디 갔나 했더니…코로나19 확진",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-14T14:12:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797257430532611010"
+    },
+    {
+     "title": "문근영, 코로나 확진 판정 ‘우리들의 발라드2’ 생방송 파이널 불참",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-14T13:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001197319"
+    }
+   ]
+  },
   {
    "keyword": "폭언한 대표 직무정지",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T13:06:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-14T13:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,76 +76,12 @@
    ]
   },
   {
-   "keyword": "우리들의 발라드2",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T13:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘우리들의 발라드2’ 파이널, 문근영 어디 갔나 했더니…코로나19 확진",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-14T14:12:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797257430532611010"
-    },
-    {
-     "title": "문근영 '우리들의 발라드2' 결승 생방송 불참 이유는?",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-14T13:54:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781884"
-    },
-    {
-     "title": "문근영, 코로나 확진 판정 ‘우리들의 발라드2’ 생방송 파이널 불참",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-14T13:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001197319"
-    }
-   ]
-  },
-  {
-   "keyword": "평창 초등학교 차량 돌진 사고",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T13:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강원 평창 초등학교 인근 차량 돌진 사고‥70대 운전자 숨져",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-14T13:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542096?sid=102"
-    },
-    {
-     "title": "[속보] 70대 운전 차량이 초등학교로 돌진…운전자 숨지고, 초등생 2명 ...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-14T13:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064482?sid=102"
-    },
-    {
-     "title": "평창서 승용차가 초등학교로 돌진…70대 운전자 숨지고 학생 2명 부상",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-14T13:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003489033?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "간쑤성 지진",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-14T13:30:00.000Z",
    "exclusive": false,
@@ -144,7 +113,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-14T13:30:00.000Z",
    "exclusive": false,
@@ -169,78 +138,20 @@
      "link": "https://n.news.naver.com/mnews/article/008/0005455227?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "김종현♥이현주, 동거설 부인",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T13:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김종현·이현주, 아이돌 커플 탄생…동거설은 부인",
-     "press": "donga.com",
-     "publishedAt": "2026-12-14T13:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769699?sid=102"
-    },
-    {
-     "title": "김종현·이현주, 아이돌 출신 커플 탄생…동거설엔 “법적 대응”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T13:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572444?sid=103"
-    },
-    {
-     "title": "김종현♥이현주, 열애는 맞고 동거는 틀리다..'첫키스' 호흡까지[스타이...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-14T13:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495350"
-    }
-   ]
-  },
-  {
-   "keyword": "법무부 전자여행허가 정보 유출",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T12:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "법무부 'K-ETA 해킹'에 외국인 1.2만명 개인정보 유출",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-14T13:42:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457504"
-    },
-    {
-     "title": "법무부 홈페이지도 해킹…외국인 1.2만명 정보 유출",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-14T13:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005365667?sid=102"
-    },
-    {
-     "title": "K-ETA 개인정보 유출…수집 항목?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T12:58:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300875"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1621,
-  "matched": 714,
+  "flagged": 1622,
+  "matched": 715,
   "avgLeadMin": 613,
   "recent": [
+   {
+    "keyword": "평창 초등학교 차량 돌진 사고",
+    "hitKeyword": "초등학교 차량 돌진",
+    "hitAt": "2026-12-14T23:30:00+09:00",
+    "leadMin": 114
+   },
    {
     "keyword": "배성재 김다영 득남",
     "hitKeyword": "배성재 김다영 득남",
@@ -294,12 +205,6 @@
     "hitKeyword": "LH 100만 가구 공급",
     "hitAt": "2026-12-14T22:00:00+09:00",
     "leadMin": 3456
-   },
-   {
-    "keyword": "법무부 온라인 성범죄 예방",
-    "hitKeyword": "법무부 홈페이지 해킹",
-    "hitAt": "2026-12-14T22:00:00+09:00",
-    "leadMin": 417
    }
   ]
  }
