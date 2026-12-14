@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T14:16:09.957Z",
+ "builtAt": "2026-12-14T14:26:13.870Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 22,
  "candidates": [
   {
    "keyword": "폭언한 대표 직무정지",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-14T12:47:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T13:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,14 +43,46 @@
    ]
   },
   {
+   "keyword": "우리들의 발라드2",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T13:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘우리들의 발라드2’ 파이널, 문근영 어디 갔나 했더니…코로나19 확진",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-14T14:12:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797257430532611010"
+    },
+    {
+     "title": "문근영 '우리들의 발라드2' 결승 생방송 불참 이유는?",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-14T13:54:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781884"
+    },
+    {
+     "title": "문근영, 코로나 확진 판정 ‘우리들의 발라드2’ 생방송 파이널 불참",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-14T13:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001197319"
+    }
+   ]
+  },
+  {
    "keyword": "평창 초등학교 차량 돌진 사고",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T12:49:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-14T13:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -79,10 +111,42 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T12:47:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-14T13:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "최소 62명 사망한 지진 中 간쑤성에서 발생",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-14T14:12:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005736"
+    },
+    {
+     "title": "새벽 지진에 낡은 흙벽돌집 붕괴… 中 간쑤성서 최소 62명 사망",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-14T13:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015299?sid=104"
+    },
+    {
+     "title": "중국 간쑤성 규모 5.8 지진 피해 확대…사망자 62명·부상자 121명",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-14T13:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005455227?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "5.8 지진 구조 작업 중입니다.",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T13:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -125,10 +189,10 @@
      "link": "https://n.news.naver.com/mnews/article/020/0003769699?sid=102"
     },
     {
-     "title": "가수 김종현, 배우 이현주와 열애 인정…동거설은 부인",
+     "title": "김종현·이현주, 아이돌 출신 커플 탄생…동거설엔 “법적 대응”",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-14T13:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/025/0003572444"
+     "link": "https://n.news.naver.com/mnews/article/025/0003572444?sid=103"
     },
     {
      "title": "김종현♥이현주, 열애는 맞고 동거는 틀리다..'첫키스' 호흡까지[스타이...",
@@ -137,11 +201,43 @@
      "link": "https://m.entertain.naver.com/article/108/0003495350"
     }
    ]
+  },
+  {
+   "keyword": "법무부 전자여행허가 정보 유출",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T12:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "법무부 'K-ETA 해킹'에 외국인 1.2만명 개인정보 유출",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-14T13:42:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457504"
+    },
+    {
+     "title": "법무부 홈페이지도 해킹…외국인 1.2만명 정보 유출",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-14T13:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005365667?sid=102"
+    },
+    {
+     "title": "K-ETA 개인정보 유출…수집 항목?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-14T12:58:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300875"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1618,
+  "flagged": 1621,
   "matched": 714,
   "avgLeadMin": 613,
   "recent": [
