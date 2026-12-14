@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T01:10:49.841Z",
+ "builtAt": "2026-12-14T01:20:53.710Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,130 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "지지율 취임 후 최저",
+   "keyword": "이 대통령 지지율 최저 기록",
    "sources": [
     "nate"
    ],
-   "articles90": 37,
-   "recent20": 6,
-   "press": 37,
-   "firstArticleAt": "2026-12-13T23:48:00.000Z",
+   "articles90": 43,
+   "recent20": 7,
+   "press": 42,
+   "firstArticleAt": "2026-12-13T23:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 지지율 33.2%, 취임후 최저···일간집계 20%대 첫 기록도[리...",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-14T01:08:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162336"
+     "title": "李대통령 지지율 취임 후 최저…'3주 연속 하락' 33.2% [리얼미터]",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-14T01:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003166015?sid=100"
     },
     {
-     "title": "[리얼미터] 탄핵 역풍? 李대통령·민주당 최저치, 국힘 최고치 경신[여...",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-14T01:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002470273?sid=100"
+     "title": "대학가 넘어 중학생까지 시국선언...이재명 지지율 어디까지 내려갈까",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-14T01:10:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134277"
     },
     {
-     "title": "대학가 '탄핵 반대' 확산 속…李 지지율 학생층서 17%대로 급락",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-14T01:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005365292?sid=100"
+     "title": "李 지지율 33.2% 최저치…曺 탄핵 다음날 29.6%로 하락",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-14T01:10:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261214023582766"
     }
    ]
   },
   {
-   "keyword": "유담 인천대 부정청탁",
+   "keyword": "유승민 딸 교수 청탁 확인",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 28,
-   "recent20": 5,
-   "press": 26,
-   "firstArticleAt": "2026-12-13T23:45:00.000Z",
+   "articles90": 31,
+   "recent20": 4,
+   "press": 27,
+   "firstArticleAt": "2026-12-13T23:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "유승민, 딸 교수 채용 청탁 감사 결과에 \"기획된 정치보복\"…정면 반박",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-14T01:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618642?sid=100"
+    },
+    {
+     "title": "감사원 \"유승민, 딸 교수 임용 과정서 청탁금지법 위반\"…劉 \"기획된 정...",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-14T01:14:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=733646"
+    },
     {
      "title": "감사원, 유담 교수 임용 심사 기준 어긋나…유승민 \"기획된 정치 보복\"",
      "press": "theopiniontimes.news",
      "publishedAt": "2026-12-14T01:05:00.000Z",
      "link": "https://theopiniontimes.news/%ec%9c%a0%eb%8b%b4-%ea%b5%90%ec%88%98-%ec%9e%84%ec%9a%a9-%ea%b0%90%ec%82%ac-%ea%b2%b0%ea%b3%bc-%ec%9c%a0%ec%8a%b9%eb%af%bc-%ec%a0%95%ec%b9%98-%eb%b3%b4%eb%b3%b5-%eb%b0%98%eb%b0%95/"
+    }
+   ]
+  },
+  {
+   "keyword": "렉서스 전기 SUV 뉴 RZ 500E 출시",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 26,
+   "recent20": 6,
+   "press": 26,
+   "firstArticleAt": "2026-12-13T23:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "순수 전기차 힘주는 렉서스코리아…신형 'RZ 500e' 출시",
+     "press": "lcnews.co.kr",
+     "publishedAt": "2026-12-14T01:20:00.000Z",
+     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213018"
     },
     {
-     "title": "감사원 \"유승민 딸 인천대 교수 임용 과정서 부정청탁 확인\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-14T00:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618617?sid=100"
+     "title": "[주목!신차] \"충전 한 번에 415㎞ 간다\"…렉서스코리아, 전기 SUV '뉴 RZ ...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T01:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014381095?sid=101"
     },
     {
-     "title": "감사원 \"유승민 자녀 교수 임용 과정서 부정청탁\"…유승민 \"정치감사\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-14T00:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454779?sid=100"
+     "title": "“한번 충전해 415km 주행”…렉서스, 뉴 RZ 500e 출시",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-14T01:14:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612140083"
+    }
+   ]
+  },
+  {
+   "keyword": "범죄도시5 2027년 개봉",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 23,
+   "recent20": 1,
+   "press": 23,
+   "firstArticleAt": "2026-12-13T23:51:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'범죄도시5' 3년 만에 컴백…마동석 \"사람 하나만 살리고 죽읍시다\"",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-14T01:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000643764"
+    },
+    {
+     "title": "마동석·김재영 ‘범죄도시5’, 2027년 개봉 확정..런칭 예고편 2종 공개",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-14T01:00:00.000Z",
+     "link": "http://www.breaknews.com/1259539"
+    },
+    {
+     "title": "'마석도' 마동석 3년만에 돌아온다…'범죄도시5' 내년 개봉 확정, 예고편...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T01:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009342975"
     }
    ]
   },
@@ -79,10 +143,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-13T23:44:00.000Z",
+   "articles90": 17,
+   "recent20": 0,
+   "press": 17,
+   "firstArticleAt": "2026-12-13T23:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -99,54 +163,119 @@
      "link": "https://www.lawissue.co.kr/view.php?ud=202612140952362643b3279dfb36_12"
     },
     {
-     "title": "李대통령 \"한국 증시 여전히 저평가…지금이 매수 적기일 수 있어\"",
-     "press": "jeonmae.co.kr",
+     "title": "李 “지금이 한국 주식 가장 싼 시기일 수도”",
+     "press": "kukinews.com",
      "publishedAt": "2026-12-14T00:48:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321956"
+     "link": "https://www.kukinews.com/article/view/kuk202612140032?mtm_campaign=naver"
     }
    ]
   },
   {
-   "keyword": "최고위원회의 장동혁 대표",
+   "keyword": "변호사",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 42,
-   "recent20": 12,
-   "press": 16,
-   "firstArticleAt": "2026-12-14T00:07:00.000Z",
+   "articles90": 15,
+   "recent20": 4,
+   "press": 15,
+   "firstArticleAt": "2026-12-14T00:16:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "'변호사 3만 명' 서울변회도 조희대 탄핵에 유감 … \"피해는 결국 국민...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-14T01:18:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/14/2026121450081.html"
+    },
+    {
+     "title": "법무법인 화우, ‘국제 원전·인프라 전문가’ 남기돈 외국변호사 영입",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-14T01:08:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660402"
+    },
+    {
+     "title": "TV→무대, 흥행 조짐...'이상한 변호사 우영우' 연말 뮤지컬 시장서 존재...",
+     "press": "nc.press",
+     "publishedAt": "2026-12-14T01:05:00.000Z",
+     "link": "https://www.nc.press/news/articleView.html?idxno=633273"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명, 마이애미 도착",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-14T00:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "장동혁 \"중학생까지 대법원장 탄핵 규탄⋯민주당, 안 부끄럽나\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-14T01:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001083602?sid=100"
+     "title": "이 대통령, G20 참석 위해 미국 마이애미 도착",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-14T01:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410303?sid=100"
     },
     {
-     "title": "장동혁 \"與, 본인들 학생운동만 영원한 훈장인가…민심 화약고에 불\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-14T01:04:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449403"
+     "title": "李 대통령, 美 마이애미 도착…G20 정상회의 참석",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-14T00:54:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174031"
     },
     {
-     "title": "장동혁 \"대법원장 탄핵안 즉각 기각해야\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-14T01:02:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780883"
+     "title": "李대통령, G20 참석차 美 마이애미 도착…“국익 극대화”",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-14T00:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136477?sid=100"
     }
    ]
   },
   {
-   "keyword": "유승민 딸 교수 임용 논란",
+   "keyword": "환율",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-13T23:45:00.000Z",
+   "articles90": 11,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-14T00:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[위클리오늘] 코스피 5100선 상승 출발···환율 1320원대",
+     "press": "weeklytoday.com",
+     "publishedAt": "2026-12-14T01:16:00.000Z",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805370"
+    },
+    {
+     "title": "환율, 1320원대 후반으로 소폭 하락…국제유가 급락에 달러 숨고르기",
+     "press": "news2day.co.kr",
+     "publishedAt": "2026-12-14T00:58:00.000Z",
+     "link": "https://www.news2day.co.kr/article/20261214500076"
+    },
+    {
+     "title": "원·달러 환율, 달러 약세에 1326.7원…1원↓",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-14T00:40:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156818"
+    }
+   ]
+  },
+  {
+   "keyword": "유담",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-13T23:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -163,106 +292,10 @@
      "link": "https://n.news.naver.com/mnews/article/033/0000054033?sid=100"
     },
     {
-     "title": "“딸 교수 채용 때 전화” 감사원 VS 유승민 “기획된 정치 보복”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-14T00:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001891048?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "변호사",
-   "sources": [
-    "google"
-   ],
-   "articles90": 15,
-   "recent20": 7,
-   "press": 14,
-   "firstArticleAt": "2026-12-14T00:00:00.000Z",
-   "exclusive": true,
-   "capped": true,
-   "samples": [
-    {
-     "title": "법무법인 화우, ‘국제 원전·인프라 전문가’ 남기돈 외국변호사 영입",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-14T01:08:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660402"
-    },
-    {
-     "title": "TV→무대, 흥행 조짐...'이상한 변호사 우영우' 연말 뮤지컬 시장서 존재...",
-     "press": "nc.press",
-     "publishedAt": "2026-12-14T01:05:00.000Z",
-     "link": "https://www.nc.press/news/articleView.html?idxno=633273"
-    },
-    {
-     "title": "뮤지컬 '이상한 변호사 우영우' 영상 200만 뷰…예매 랭킹 1위",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-14T01:04:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780878"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명, 마이애미 도착",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-13T23:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李 대통령, 美 마이애미 도착…G20 정상회의 참석",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-14T00:54:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174031"
-    },
-    {
-     "title": "李대통령, G20 참석차 美 마이애미 도착…“국익 극대화”",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-14T00:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136477?sid=100"
-    },
-    {
-     "title": "미중 정상, 15일 만찬…“이재명과 만날 것, 좋은 관계”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T00:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312527?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "환율",
-   "sources": [
-    "google"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-14T00:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "환율, 1320원대 후반으로 소폭 하락…국제유가 급락에 달러 숨고르기",
-     "press": "news2day.co.kr",
-     "publishedAt": "2026-12-14T00:58:00.000Z",
-     "link": "https://www.news2day.co.kr/article/20261214500076"
-    },
-    {
-     "title": "원·달러 환율, 달러 약세에 1326.7원…1원↑",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-14T00:40:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156818"
-    },
-    {
-     "title": "원·달러 환율, 오전 9시 기준 1326.7원",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-14T00:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165983?sid=101"
+     "title": "감사원 \"인천대 유담 교수 채용 과정서 공정성 훼손\"",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-14T00:34:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044017"
     }
    ]
   },
@@ -271,10 +304,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 3,
+   "articles90": 21,
+   "recent20": 2,
    "press": 8,
-   "firstArticleAt": "2026-12-13T23:47:00.000Z",
+   "firstArticleAt": "2026-12-14T00:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -332,14 +365,78 @@
    ]
   },
   {
+   "keyword": "김수민 고아성 저격 사과",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-13T23:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김수민 전 아나운서, 고아성 저격 논란에 해명 및 사과... \"절대 겨냥한...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-14T01:18:00.000Z",
+     "link": "https://www.insight.co.kr/news/586006"
+    },
+    {
+     "title": "\"이른 결혼에 외로웠다\"…고아성 저격 논란에 입 연 김수민",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-14T01:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005365294?sid=102"
+    },
+    {
+     "title": "김수민, 고아성 결혼관 공개 저격 논란 사과 \"겨냥 의도 없어\"",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-14T00:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331122"
+    }
+   ]
+  },
+  {
+   "keyword": "김우빈 기프트 최고 시청률",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T00:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "4회만 시청률 7% 찍었다…김우빈 '기프트', 자체 최고 경신",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-14T00:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004133016"
+    },
+    {
+     "title": "김우빈표 흥행 구속 150km/h..'기프트' 제대로 터졌다",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-14T00:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004474946"
+    },
+    {
+     "title": "‘기프트’ 서은수, 김우빈과 제대로 맞붙었다…팽팽한 연기 합에 ‘몰...",
+     "press": "swtvnews.com",
+     "publishedAt": "2026-12-14T00:10:00.000Z",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065570135345447"
+    }
+   ]
+  },
+  {
    "keyword": "류화영 남편 요식업 사업가",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-13T23:42:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-13T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -360,70 +457,6 @@
      "press": "slist.kr",
      "publishedAt": "2026-12-14T00:02:00.000Z",
      "link": "https://www.slist.kr/news/articleView.html?idxno=789589"
-    }
-   ]
-  },
-  {
-   "keyword": "김남준 한준호 임명 촉구",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T00:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "더민초 71명 중 회견장엔 2명...'한준호 임명 촉구' 동참 10명뿐?",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-14T00:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525402?sid=100"
-    },
-    {
-     "title": "\"결정적 한 방 없었다\" \"낙마 사유 못 찾아\"…한준호 엄호 나선 친명",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-14T00:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144274?sid=100"
-    },
-    {
-     "title": "[전격시사] ‘논란의 한준호’, 대통령 임명 강행? (김형주) “안고 가겠...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T00:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312530?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "방탄소년단, 日 7회 공연",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-13T23:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "방탄소년단, 내년 4월 日서 '아리랑' 투어 마무리…총 66만 명 동원 예고",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T00:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009342950"
-    },
-    {
-     "title": "방탄소년단, 日 국립경기장 사상 최초 7회 공연",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-14T00:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000561223"
-    },
-    {
-     "title": "방탄소년단, 월드투어 ‘아리랑’ 피날레…日 국립경기장 사상 최초 7회...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-14T00:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001287488"
     }
    ]
   },
@@ -462,7 +495,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1426,
+  "flagged": 1431,
   "matched": 619,
   "avgLeadMin": 535,
   "recent": [
