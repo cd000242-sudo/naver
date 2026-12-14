@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T22:19:14.810Z",
+ "builtAt": "2026-12-14T22:29:18.226Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "오라클 실적 발표",
    "sources": [
     "daum"
    ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 17,
+   "articles90": 19,
+   "recent20": 2,
+   "press": 18,
    "firstArticleAt": "2026-12-14T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "오라클, 클라우드 매출 80% 급증 … AI 데이터센터 투자 성과 가시화",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-14T22:28:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550015.html"
+    },
     {
      "title": "오라클 실적양호 시간외 반등…은행주, 기술주 하락",
      "press": "koreareport.co.kr",
@@ -33,44 +39,103 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-12-14T22:06:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300962"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대",
+   "sources": [
+    "google"
+   ],
+   "articles90": 16,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-14T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김민석, 밖으론 '여론전' 안으론 '집안 단속'…조희대 탄핵 '강공'",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-14T22:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982680?sid=100"
     },
     {
-     "title": "오라클 실적 발표, 146% 폭증-클라우드 인프라 사업 신탁?",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-14T22:04:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96952"
+     "title": "한동훈, ‘조희대 탄핵·한준호 임명 철회’ 온라인 서명운동 ···4만1...",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-12-14T22:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000054056?sid=100"
+    },
+    {
+     "title": "조희대, 탄핵 심판 대리인에 경북고 후배 이종석 전 헌재소장 등 4명 선...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-14T22:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982678?sid=100"
     }
    ]
   },
   {
    "keyword": "한준호 임명 강행",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 10,
+   "articles90": 16,
+   "recent20": 2,
+   "press": 12,
    "firstArticleAt": "2026-12-14T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "한준호 임명에 조선 \"거짓 인생 살아도 장관\" 경향 \"대통령 '오기' 국정...",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-14T22:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139280?sid=102"
+    },
+    {
+     "title": "한준호 행안장관 오늘 취임…첫 행보는 현충원 참배",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-14T22:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370750?sid=100"
+    },
+    {
      "title": "‘반대 68%’에도 한준호 임명 강행…野 “민심과 전쟁” 보이콧",
      "press": "sedaily.com",
      "publishedAt": "2026-12-14T22:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004692808?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 정부 AI 해킹",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 4,
+   "press": 8,
+   "firstArticleAt": "2026-12-14T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미국 정부 AI 해킹…13시간도 안 돼 서버 81대 침해",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-14T22:26:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300981"
     },
     {
-     "title": "[뉴스레터K] 한준호 행안부 장관 임명안 재가…검증 제대로 됐나",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012313219?sid=100"
+     "title": "NASA·에너지부 등 80여곳 'AI 해킹'…\"MS 취약점 악용에 인증정보 탈취...",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-14T22:18:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889260"
     },
     {
-     "title": "김정철 \"'장관냥이' 한준호 임명에 경악…공정·공직 기준 붕괴\"[한판승...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-14T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004220157?sid=100"
+     "title": "美 정부기관 80여곳 무더기 해킹…핵 연구시설도 공격 대상",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-14T22:18:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124167"
     }
    ]
   },
@@ -80,7 +145,7 @@
     "google"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-14T21:00:00.000Z",
    "exclusive": false,
@@ -107,34 +172,66 @@
    ]
   },
   {
-   "keyword": "미국 정부 AI 해킹",
+   "keyword": "주식",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T21:08:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "증시 오늘 '핫이슈'…\"국고채 '장단기 금리역전', 주식 투자전략은?\"",
+     "press": "mbnmoney.mbn.co.kr",
+     "publishedAt": "2026-12-14T22:10:00.000Z",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005984006"
+    },
+    {
+     "title": "주식은 마이너스, 이자는 눈덩이…7% 뚫은 마통 금리, 빚투족 ‘절규’",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-14T22:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003166368?sid=101"
+    },
+    {
+     "title": "[더벨][Company Watch] CJ대한통운, FCF 2000억 적자…현금 대신 주식 배당",
+     "press": "thebell.co.kr",
+     "publishedAt": "2026-12-14T22:02:00.000Z",
+     "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612101548228640105764"
+    }
+   ]
+  },
+  {
+   "keyword": "인스타 서비스 장애",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
    "firstArticleAt": "2026-12-14T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 정부기관 80여곳 무더기 해킹…핵 연구시설도 공격 대상",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-14T22:18:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124167"
+     "title": "[美증시 특징주] 잘 나가던 메타 돌연 급락…페이스북·인스타 접속장애",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-14T21:12:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1144729"
     },
     {
-     "title": "NASA·에너지부 등 80여곳 'AI 해킹'…\"MS 취약점 악용에 인증정보 탈취...",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-14T22:18:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889260"
+     "title": "MS·메타 서비스 잇단 장애… 인스타 먹통에 항공편 결항",
+     "press": "segye.com",
+     "publishedAt": "2026-12-14T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183062?sid=101"
     },
     {
-     "title": "美 核 연구시설·연방법원까지 뚫렸다… MS 보안 구멍 노린 무더기 AI 공...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-14T22:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211626?sid=104"
+     "title": "인스타 먹통·하늘길 마비에 AI 해킹 공습까지…지구촌 덮친 '디지털 스...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014383053?sid=105"
     }
    ]
   },
@@ -144,7 +241,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-14T21:00:00.000Z",
    "exclusive": false,
@@ -173,7 +270,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1619,
+  "flagged": 1621,
   "matched": 719,
   "avgLeadMin": 660,
   "recent": [
