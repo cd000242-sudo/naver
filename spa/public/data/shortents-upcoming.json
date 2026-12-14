@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T14:56:24.705Z",
+ "builtAt": "2026-12-14T15:06:29.257Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "문근영 코로나19 확진",
@@ -16,14 +16,14 @@
     "daum"
    ],
    "articles90": 11,
-   "recent20": 3,
+   "recent20": 2,
    "press": 9,
    "firstArticleAt": "2026-12-14T13:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "문근영, '우발라2' 생방송 당일 코로나19 확진..\"연습 많이 했는데\"",
+     "title": "문근영, '우발라2' 생방송 당일 코로나19 확진 아쉬움..\"연습 많이 했는...",
      "press": "starnewskorea.com",
      "publishedAt": "2026-12-14T14:54:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003495355"
@@ -43,17 +43,55 @@
    ]
   },
   {
-   "keyword": "조희대 탄핵심판 29일 첫 기일",
+   "keyword": "뉴스",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 4,
+   "press": 6,
+   "firstArticleAt": "2026-12-14T14:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[허진의 뉴스터치] K의 남발",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-14T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572476?sid=110"
+    },
+    {
+     "title": "[포토뉴스] 조웅희 화천군의장 AI기반 어르신 건강관리 현장 방문 격려",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-14T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001237850?sid=102"
+    },
+    {
+     "title": "해남 배추 \"중국산 둔갑\" 가짜뉴스 철퇴를",
+     "press": "gjdream.com",
+     "publishedAt": "2026-12-14T15:00:00.000Z",
+     "link": "http://www.gjdream.com/news/articleView.html?idxno=675136"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 29일 준비기일",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-14T13:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "헌재, 조희대 탄핵심판 시동…'재판관 회피' 변수 등장",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-14T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561635?sid=102"
+    },
     {
      "title": "曺 탄핵심판 29일 첫 준비기일…증인 채택·재판관 회피가 변수",
      "press": "sedaily.com",
@@ -65,92 +103,59 @@
      "press": "news-s.kr",
      "publishedAt": "2026-12-14T14:24:00.000Z",
      "link": "https://news-s.kr/view.html?id=L2612142304283b8b"
-    },
-    {
-     "title": "조희대 탄핵심판 29일 첫 준비기일… 전담연구팀 구성",
-     "press": "dkilbo.com",
-     "publishedAt": "2026-12-14T14:02:00.000Z",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=564487"
     }
    ]
   },
   {
-   "keyword": "간쑤성 지진",
+   "keyword": "청년 취업 문제",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T13:30:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-14T14:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "중국 간쑤성 지진 최소 62명 사망…폭설로 구조 난항",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T14:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012313147?sid=104"
+     "title": "[사설] 청년 고용 빼고 정년 연장 효과만…1년 만에 뒤집힌 한은 보고서",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-14T15:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692769?sid=110"
     },
     {
-     "title": "최소 62명 사망한 지진 中 간쑤성에서 발생",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-14T14:12:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005736"
-    },
-    {
-     "title": "새벽 지진에 낡은 흙벽돌집 붕괴… 中 간쑤성서 최소 62명 사망",
+     "title": "[기고] 정년 연장 서두르기 전에 청년 채용 계획부터 내놔야",
      "press": "chosun.com",
-     "publishedAt": "2026-12-14T13:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015299?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "폭언한 대표 직무정지",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T13:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "GC녹십자MS, '직원 폭언' 김연근 대표 직무정지",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-14T14:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003496866?sid=105"
+     "publishedAt": "2026-12-14T14:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015307?sid=110"
     },
     {
-     "title": "GC녹십자, '임직원에 폭언' 계열사 대표 직무정지",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T14:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936251?sid=101"
-    },
-    {
-     "title": "'인간존중' 기업 맞아?...기업 이념 의심받는 GC녹십자, 계열사 대표 직...",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-14T13:44:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207615"
+     "title": "GIST, 카카오임팩트와 협력해 AI 활용 사회문제 해결 교육 모델 도입",
+     "press": "webeconomy.co.kr",
+     "publishedAt": "2026-12-14T14:32:00.000Z",
+     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2414815"
     }
    ]
   },
   {
    "keyword": "우리들의 발라드2",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-14T13:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'우리들의 발라드2' 온라인 사전 투표 1위는 김소연, 6위는 허채민···...",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-14T15:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000328680"
+    },
     {
      "title": "문근영, 코로나19 확진에 '우리들의 발라드2' 결승 생방송 불참",
      "press": "mdtoday.co.kr",
@@ -162,44 +167,72 @@
      "press": "celuvmedia.com",
      "publishedAt": "2026-12-14T14:12:00.000Z",
      "link": "http://www.celuvmedia.com/article.php?aid=1797257430532611010"
-    },
-    {
-     "title": "문근영 '우리들의 발라드2' 결승 생방송 불참 이유는?",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-14T13:54:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781884"
     }
    ]
   },
   {
-   "keyword": "남유정 솔로라서2",
+   "keyword": "김종현 이현주 열애 인정",
    "sources": [
+    "signal.bz",
+    "nate",
     "daum"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T13:33:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-14T13:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "남유정, 이규한과 결별 2년 만에 밝힌 결혼관 \"비혼주의는 아냐\"",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-14T13:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004475153"
+     "title": "김종현·이현주, 아이돌 커플 탄생…동거설은 부인",
+     "press": "donga.com",
+     "publishedAt": "2026-12-14T13:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769699?sid=102"
     },
     {
-     "title": "\"비혼주의 아니다\"…'공개 열애 후 결별' 남유정, 결혼관 오해 해명 (솔...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-14T13:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089947"
+     "title": "김종현♥이현주, 열애 인정…“좋은 만남, 응원해주세요“",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-14T13:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000133233"
     },
     {
-     "title": "김지수, 서울 떠나 프라하 살이…\"작은 집 구해\" [솔로라서2]",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-14T13:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004133195"
+     "title": "잠옷까지 닮았다더니…뉴이스트 김종현♥에이프릴 이현주, 연인 맞지만...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-14T13:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001150241"
+    }
+   ]
+  },
+  {
+   "keyword": "폭언한 대표 직무정지",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T13:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "녹취 유출 당일, 대표 직무정지…GC녹십자 조직문화·내부관리 '시험대...",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-14T15:04:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306782"
+    },
+    {
+     "title": "GC녹십자MS, '직원 폭언' 김연근 대표 직무정지",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-14T14:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003496866?sid=105"
+    },
+    {
+     "title": "GC녹십자, '임직원에 폭언' 계열사 대표 직무정지",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-14T14:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936251?sid=101"
     }
    ]
   },
@@ -211,10 +244,16 @@
    "articles90": 3,
    "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-14T13:34:00.000Z",
+   "firstArticleAt": "2026-12-14T14:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김지수, 프라하서 여행사 대표 변신 \"말만 대표, 현장서 직접 뛰어\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T15:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014382896"
+    },
     {
      "title": "김지수, 프라하 여행사 얼마나 잘되길래…한국 올 시간도 없다? \"영세한...",
      "press": "xportsnews.com",
@@ -226,55 +265,54 @@
      "press": "mdtoday.co.kr",
      "publishedAt": "2026-12-14T14:38:00.000Z",
      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631512"
-    },
-    {
-     "title": "김지수, 서울 떠나 프라하 살이…\"작은 집 구해\" [솔로라서2]",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-14T13:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004133195"
     }
    ]
   },
   {
-   "keyword": "뉴스",
+   "keyword": "초등학교 차량 돌진 사고",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-14T14:01:00.000Z",
+   "firstArticleAt": "2026-12-14T13:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "12월14일 모닝뉴스 헤드라인",
-     "press": "radiokorea.com",
-     "publishedAt": "2026-12-14T14:46:00.000Z",
-     "link": "https://www.radiokorea.com/news/article.php?uid=512511"
+     "title": "강원 평창 초등학교 인근 차량 돌진 사고‥70대 운전자 숨져",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-14T13:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542096?sid=102"
     },
     {
-     "title": "[포인트뉴스] LH 사장 \"빚내서 집 살 상황 아냐…주택공급 속도\" 外",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T14:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936257?sid=101"
+     "title": "[속보] 70대 운전 차량이 초등학교로 돌진…운전자 숨지고, 초등생 2명 ...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-14T13:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064482?sid=102"
     },
     {
-     "title": "[신문과 놀자!/피플 in 뉴스]재앙의 징조라던 혜성, 수학으로 비밀 푼 핼...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-14T14:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769705?sid=110"
+     "title": "평창서 승용차가 초등학교로 돌진…70대 운전자 숨지고 학생 2명 부상",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-14T13:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003489033?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1625,
-  "matched": 715,
-  "avgLeadMin": 613,
+  "flagged": 1629,
+  "matched": 716,
+  "avgLeadMin": 612,
   "recent": [
+   {
+    "keyword": "간쑤성 지진",
+    "hitKeyword": "간쑤성 지진 사망",
+    "hitAt": "2026-12-15T00:00:00+09:00",
+    "leadMin": 54
+   },
    {
     "keyword": "평창 초등학교 차량 돌진 사고",
     "hitKeyword": "초등학교 차량 돌진",
@@ -328,12 +366,6 @@
     "hitKeyword": "LH 100만 가구 공급",
     "hitAt": "2026-12-14T22:00:00+09:00",
     "leadMin": 3476
-   },
-   {
-    "keyword": "어벤져스 둠스데이 예매 100만 돌파",
-    "hitKeyword": "LH 100만 가구 공급",
-    "hitAt": "2026-12-14T22:00:00+09:00",
-    "leadMin": 3456
    }
   ]
  }
