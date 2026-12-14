@@ -9,7 +9,7 @@ import { normalizeTopicBrief, searchVolumeLabel, briefVolumeLabel, briefVolumeDe
 import { planBrief, copyBriefPlan, copyBriefImages } from '../../lib/topicBriefPlan';
 import './TopicBriefsBoard.css';
 // 검색어 덧붙이기(2026-10-20 사장님 "오늘의 글감도 마찬가지") — 그래프 · 지식인 · 해결할 문제 · 행동 제목 · 벤치마킹, 지금 뜨는 글감 먼저
-import { enrichKey, loadKeywordEnrich, type KeywordEnrich } from '../../lib/keywordEnrich.mjs';
+import { enrichKey, isHotEnrich, loadKeywordEnrich, type KeywordEnrich } from '../../lib/keywordEnrich.mjs';
 import KeywordAids from './shared/KeywordAids';
 import Reveal from '../motion/Reveal';
 
@@ -82,6 +82,9 @@ export function BriefCard({ brief, featured = false, onAnalyze, enrich, day }: {
             {brief.alternative && <a className="tb-alternative" href={naverSearchUrl(brief.alternative.keyword)} target="_blank" rel="noreferrer">대안 · {brief.alternative.keyword}</a>}
         </div>
         <p className="tb-volume-note">{briefVolumeDetail(brief.core)}</p>
+        {isHotEnrich(enrich) && enrich?.demand?.fact && <p className="tb-measurement-note">
+            <strong>검색 추이{enrich.demand.asOf ? ' · ' + enrich.demand.asOf + ' 기준' : ''}</strong> · {enrich.demand.fact}
+        </p>}
         {ready ? <section className="tb-summary"><h4>무슨 일이 있었나요</h4><p>{brief.summary}</p></section>
             : <section className="tb-check-first"><h4>먼저 확인할 내용</h4>{list(plan.checks)}</section>}
         <section className="tb-routes" aria-label="검색과 홈판 작성 전략">

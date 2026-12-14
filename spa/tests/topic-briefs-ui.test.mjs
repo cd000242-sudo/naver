@@ -42,6 +42,12 @@ test('확인 전 카드에는 작성 권유나 검증에서 빠진 주장을 표
  assert.doesNotMatch(html,/지금 작성|999만원|경쟁 여유 높음/);
  assert.match(html,/발행 보류/);assert.match(html,/대상 확인 필요/);
 });
+test('상승 근거와 기준일은 추가 자료를 펼치기 전에도 표시한다',()=>{
+ unlocked=true;
+ const enrich = new Map([['지원공고1',{query:'지원 공고 1',demand:{verdict:'rising',label:'상승',asOf:'2026-12-07',fact:'직전 기간 대비 상승',series:[]},kinQuestions:[],solves:[],actionTitles:[]}]]);
+ const html=render([item(1)],{enrich});
+ assert.match(html.split('<fieldset')[0],/검색 추이.*2026-12-07.*직전 기간 대비 상승/);
+});
 test('three free briefs remain the only rendered cards and license gate remains',()=>{unlocked=false;const html=render([1,2,3,4,5].map(id=>item(id)));assert.equal((html.match(/class="tb-card /g)||[]).length,3);assert.match(html,/LICENSE_REQUIRED/);assert.doesNotMatch(html,/<h3>지원 공고 4<\/h3>/);});
 test('source notice stays visible and source URLs remain safe through normalization',()=>{unlocked=true;const unsafe=item(1);unsafe.facts[0].link='javascript:alert(1)';const html=render([unsafe],{sourceNotice:React.createElement('p',null,'앱에서 가져온 글감')});assert.match(html,/앱에서 가져온 글감/);assert.doesNotMatch(html,/href="javascript:/);assert.match(html,/선택 제목 복사/);assert.match(html,/작성안 전체 복사/);});
 test('supported but nonrecommended briefs have no recommendation badge',()=>{unlocked=true;const value=item(1);value.serpFacing=8;const html=render([value]);assert.match(html,/근거 검토 완료/);assert.doesNotMatch(html,/tb-recommended-badge/);assert.match(html,/상위노출 가능성/);});
