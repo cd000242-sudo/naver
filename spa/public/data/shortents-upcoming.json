@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T13:45:59.815Z",
+ "builtAt": "2026-12-14T13:56:03.320Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,10 +16,10 @@
     "nate",
     "daum"
    ],
-   "articles90": 21,
+   "articles90": 15,
    "recent20": 0,
-   "press": 20,
-   "firstArticleAt": "2026-12-14T12:16:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-14T12:27:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -48,10 +48,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-14T12:16:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-14T12:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,10 +80,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-14T12:16:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-14T12:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -114,12 +114,18 @@
     "nate"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 3,
    "press": 4,
-   "firstArticleAt": "2026-12-14T12:24:00.000Z",
+   "firstArticleAt": "2026-12-14T12:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김종현·이현주, 아이돌 커플 탄생…동거설은 부인",
+     "press": "donga.com",
+     "publishedAt": "2026-12-14T13:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769699?sid=102"
+    },
     {
      "title": "가수 김종현, 배우 이현주와 열애 인정…동거설은 부인",
      "press": "joongang.co.kr",
@@ -131,51 +137,45 @@
      "press": "starnewskorea.com",
      "publishedAt": "2026-12-14T13:37:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003495350"
-    },
-    {
-     "title": "또 아이돌 출신 커플 탄생…김종현♥이현주 열애 인정, 동거설은 부인 ...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-14T12:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003815762"
     }
    ]
   },
   {
-   "keyword": "mbc",
+   "keyword": "뉴스",
    "sources": [
     "google"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T12:16:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T12:52:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "MBC, 구글 제미나이 엔터프라이즈 도입…전사 에이전틱 AI 업무 환경 구...",
-     "press": "aitimes.kr",
-     "publishedAt": "2026-12-14T13:26:00.000Z",
-     "link": "https://www.aitimes.kr/news/articleView.html?idxno=43221"
+     "title": "의령군, 올해 10대 뉴스 온라인 투표",
+     "press": "gnmaeil.com",
+     "publishedAt": "2026-12-14T12:58:00.000Z",
+     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=600938"
     },
     {
-     "title": "목포MBC 희망 2027 나눔캠페인(데스크) 12/14",
-     "press": "mpmbc.co.kr",
-     "publishedAt": "2026-12-14T12:38:00.000Z",
-     "link": "https://mpmbc.co.kr/NewsArticle/1550160"
+     "title": "[뉴스9 날씨] 강원 산지 내일까지 최대 20cm 폭설…수요일엔 전국에 비·...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-14T12:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012313112?sid=103"
     },
     {
-     "title": "MBC, 구글 클라우드 기업용 AI 도입..현업이 AI 에이전트 직접 만든다",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-14T12:16:00.000Z",
-     "link": "http://www.breaknews.com/1259956"
+     "title": "12월 14일 '뉴스 9' 클로징",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-14T12:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657389?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1614,
+  "flagged": 1615,
   "matched": 712,
   "avgLeadMin": 615,
   "recent": [
