@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T15:16:32.819Z",
+ "builtAt": "2026-12-14T15:26:36.211Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "문근영 코로나19 확진",
    "sources": [
     "daum"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-14T13:54:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-14T13:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -47,30 +47,62 @@
    "sources": [
     "daum"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 4,
-   "press": 7,
-   "firstArticleAt": "2026-12-14T13:48:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-14T14:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "우리들의 발라드 2, 결승 사전 투표 결과…1위 김소연·2위 박진서",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-14T15:22:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612150002"
+    },
+    {
+     "title": "김소연, 여주의 자랑 현수막 걸렸다 “마을 어르신들이 해주셔” (우발...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-14T15:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001197322"
+    },
     {
      "title": "\"당연히 잘하겠지\" 로이킴, 김소연 향한 '무한 신뢰'(우발라2) [TV캡처]",
      "press": "stoo.com",
      "publishedAt": "2026-12-14T15:14:00.000Z",
      "link": "http://www.stoo.com/article.php?aid=110364677518"
+    }
+   ]
+  },
+  {
+   "keyword": "헌재 조희대 탄핵심판 준비기일",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-14T14:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사설] 첫 회의 연 헌재, 눈치보지 말고 신속·엄정하게 결론내야",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-14T15:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572509?sid=110"
     },
     {
-     "title": "'우리들의 발라드 시즌2' 결승 우승 투표 1위 김소연·2위 박진서",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-14T15:12:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781899"
+     "title": "[뉴미디어 민심] 조희대 탄핵 가결 그 뒤, 유튜브·커뮤니티 민심은",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-14T15:15:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326593"
     },
     {
-     "title": "'우리들의 발라드2' 온라인 사전 투표 1위는 김소연, 6위는 허채민···...",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-14T15:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000328680"
+     "title": "헌재, 조희대 탄핵심판 시동…'재판관 회피' 변수 등장",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-14T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561635?sid=102"
     }
    ]
   },
@@ -79,10 +111,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 7,
-   "press": 6,
-   "firstArticleAt": "2026-12-14T14:46:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T15:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,107 +139,43 @@
    ]
   },
   {
-   "keyword": "조희대 탄핵 29일 준비기일",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T13:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "헌재, 조희대 탄핵심판 시동…'재판관 회피' 변수 등장",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-14T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561635?sid=102"
-    },
-    {
-     "title": "曺 탄핵심판 29일 첫 준비기일…증인 채택·재판관 회피가 변수",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-14T14:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692763?sid=102"
-    },
-    {
-     "title": "조희대 대법원장 탄핵심판 29일 첫 변론준비기일…수명재판관 정계선·...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-14T14:24:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612142304283b8b"
-    }
-   ]
-  },
-  {
-   "keyword": "청년 취업 문제",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T14:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[사설] 청년 고용 빼고 정년 연장 효과만…1년 만에 뒤집힌 한은 보고서",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-14T15:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692769?sid=110"
-    },
-    {
-     "title": "[기고] 정년 연장 서두르기 전에 청년 채용 계획부터 내놔야",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-14T14:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015307?sid=110"
-    },
-    {
-     "title": "GIST, 카카오임팩트와 협력해 AI 활용 사회문제 해결 교육 모델 도입",
-     "press": "webeconomy.co.kr",
-     "publishedAt": "2026-12-14T14:32:00.000Z",
-     "link": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2414815"
-    }
-   ]
-  },
-  {
-   "keyword": "폭언한 대표 직무정지",
+   "keyword": "배성재 김다영 득남 소식",
    "sources": [
     "nate"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-14T14:03:00.000Z",
+   "firstArticleAt": "2026-12-14T14:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "녹취 유출 당일, 대표 직무정지…GC녹십자 조직문화·내부관리 '시험대...",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-14T15:04:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306782"
+     "title": "배성재♥김다영 득남",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-14T15:16:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300914"
     },
     {
-     "title": "GC녹십자MS, '직원 폭언' 김연근 대표 직무정지",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-14T14:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003496866?sid=105"
+     "title": "“아빠 됐다” 배성재, 오프닝 ‘베이비’ 선곡→♥김다영, 子 사진 최...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-14T14:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546794"
     },
     {
-     "title": "GC녹십자, '임직원에 폭언' 계열사 대표 직무정지",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T14:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936251?sid=101"
+     "title": "배성재, \"안 닮아서 다행\"이라더니…♥김다영, 아들 공개 \"최애랑 만든...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-14T14:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089948"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1625,
-  "matched": 711,
-  "avgLeadMin": 601,
+  "flagged": 1623,
+  "matched": 708,
+  "avgLeadMin": 602,
   "recent": [
    {
     "keyword": "간쑤성 지진",
