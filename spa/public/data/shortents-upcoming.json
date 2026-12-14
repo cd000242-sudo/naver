@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T17:07:14.926Z",
+ "builtAt": "2026-12-14T17:17:18.985Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,64 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 45,
-   "recent20": 6,
-   "press": 17,
-   "firstArticleAt": "2026-12-14T15:38:00.000Z",
+   "articles90": 41,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-14T15:56:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령, G20 정상회의 공식 일정 돌입…시진핑과 악수·모디와 대화",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-14T17:16:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449522"
+    },
+    {
+     "title": "푸틴 러시아 대통령 화상 연설 듣는 이재명 대통령",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T17:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014382959?sid=100"
+    },
     {
      "title": "푸틴 대통령 발언 듣는 이재명 대통령",
      "press": "news1.kr",
      "publishedAt": "2026-12-14T17:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009344710?sid=100"
-    },
-    {
-     "title": "이재명 대통령, G2O 각국 정상들과 함께",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T16:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382955?sid=100"
-    },
-    {
-     "title": "이재명 대통령, G20 기념촬영",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T16:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344709?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "우리들의 발라드2",
-   "sources": [
-    "signal.bz",
-    "nate",
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-14T15:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'우리들의 발라드2' 우승자 김소연→콘서트 일정?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T16:50:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300931"
-    },
-    {
-     "title": "우리들의 발라드 시즌2, 김소연 우승",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-14T15:52:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612150003"
-    },
-    {
-     "title": "김소연, 박예승 251점 차로 꺾었다..'우리들의 발라드2' 최종 우승 [★밤...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-14T15:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495361"
     }
    ]
   },
@@ -81,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-14T15:43:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-14T15:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -114,12 +80,18 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-14T15:40:00.000Z",
+   "firstArticleAt": "2026-12-14T15:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조희대 탄핵심판 29일 첫 변론준비기일...주심재판관은 정계선",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-14T17:10:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457727"
+    },
     {
      "title": "탄핵심판 본격 시동‥오는 29일 첫 준비기일",
      "press": "imnews.imbc.com",
@@ -131,12 +103,6 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-14T16:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001410512?sid=102"
-    },
-    {
-     "title": "헌재, 29일 첫 변론준비기일 지정… 曺 탄핵심판 尹 때보다 6일 늦어",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-14T15:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015381?sid=102"
     }
    ]
   },
@@ -175,9 +141,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1622,
-  "matched": 702,
-  "avgLeadMin": 604,
+  "flagged": 1618,
+  "matched": 698,
+  "avgLeadMin": 606,
   "recent": [
    {
     "keyword": "간쑤성 지진",
