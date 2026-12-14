@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T19:38:14.455Z",
+ "builtAt": "2026-12-14T19:48:17.954Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "이재명 G20 정상회의",
@@ -16,12 +16,18 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 3,
+   "recent20": 4,
    "press": 8,
-   "firstArticleAt": "2026-12-14T18:16:00.000Z",
+   "firstArticleAt": "2026-12-14T18:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李 대통령, 마이애미 G20 정상회의 제1세션 참석",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-14T19:40:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467458"
+    },
     {
      "title": "李대통령 “G20 구조적 저성장 극복이 과제…열쇠는 SI 기술혁신”",
      "press": "ekn.kr",
@@ -33,12 +39,6 @@
      "press": "newdaily.co.kr",
      "publishedAt": "2026-12-14T19:32:00.000Z",
      "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550001.html"
-    },
-    {
-     "title": "트럼프, G20서 “관세 성과” 자랑하자…習 “보호주의 반대” 맞대응",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T19:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572529?sid=104"
     }
    ]
   },
@@ -77,7 +77,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1618,
+  "flagged": 1617,
   "matched": 696,
   "avgLeadMin": 607,
   "recent": [
