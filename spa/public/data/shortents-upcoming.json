@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T00:40:37.488Z",
+ "builtAt": "2026-12-14T00:50:41.639Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 52,
-   "recent20": 12,
-   "press": 52,
-   "firstArticleAt": "2026-12-13T23:16:00.000Z",
+   "articles90": 51,
+   "recent20": 7,
+   "press": 51,
+   "firstArticleAt": "2026-12-13T23:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李 지지율 33.2%로 취임 후 최저…한준호 청문회 이튿날 29.6%[리얼미터]",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-14T00:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618597?sid=100"
+     "title": "李대통령 지지율 33.2% '취임 후 최저'...민주 31.5%, 국힘 45.0%",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2026-12-14T00:48:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=923575"
     },
     {
-     "title": "[리얼미터] 李 대통령 지지율 33.2%…민주31.5% 국힘 45%",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-14T00:34:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174030"
+     "title": "이 대통령 지지율 33.2% 취임 후 최저",
+     "press": "mhj21.com",
+     "publishedAt": "2026-12-14T00:40:00.000Z",
+     "link": "https://www.mhj21.com/news/articleView.html?idxno=255261"
     },
     {
-     "title": "[그래픽] 이재명 대통령 지지율 33.2%…취임 후 최저",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T00:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014380942?sid=100"
+     "title": "리얼미터 \"이 대통령 지지율 33.2%…3개월 만에 최저치 경신\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-14T00:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000935955?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "유승민 딸 교수 부정청탁",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 49,
+   "recent20": 11,
+   "press": 42,
+   "firstArticleAt": "2026-12-13T23:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유승민, 감사원에 반발 “청탁 없었다…기획된 정치보복” [자막뉴스]",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-14T00:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370632?sid=100"
+    },
+    {
+     "title": "감사원 \"유승민 딸, 교수임용 1차심사 6위→2위로\"…유승민 \"모욕주기용...",
+     "press": "busan.com",
+     "publishedAt": "2026-12-14T00:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411633?sid=100"
+    },
+    {
+     "title": "감사원 \"유승민 딸, 6위여야 했는데 2위로 합격\"…유승민 \"정치 보복\"",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-14T00:44:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324021&inflow=N"
     }
    ]
   },
@@ -47,62 +79,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 34,
-   "recent20": 9,
-   "press": 33,
-   "firstArticleAt": "2026-12-13T23:16:00.000Z",
+   "articles90": 32,
+   "recent20": 8,
+   "press": 31,
+   "firstArticleAt": "2026-12-13T23:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "셀트리온, ‘허쥬마SC’ 유럽 승인 권고…SC 제품군 확대 속도",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-14T00:38:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660288"
+     "title": "셀트리온, 자체 히알루로니다제 첫 적용 ‘허쥬마 SC’ 유럽 승인 권고",
+     "press": "digitalchosun.dizzo.com",
+     "publishedAt": "2026-12-14T00:48:00.000Z",
+     "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/14/2026121480035.html"
     },
     {
-     "title": "셀트리온, 유방암 치료제 '허쥬마SC' 유럽 승인 권고…투여 시간 5분 이...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-14T00:37:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9523"
+     "title": "셀트리온, 허셉틴 시밀러 'SC제형' EU 승인권고",
+     "press": "biospectator.com",
+     "publishedAt": "2026-12-14T00:44:00.000Z",
+     "link": "https://www.biospectator.com/view/news_view.php?varAtcId=30709"
     },
     {
-     "title": "셀트리온 '허쥬마', 유럽 승인 권고… 투여 시간 90분→5분",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-14T00:36:00.000Z",
-     "link": "https://www.ajunews.com/view/20261214092850554"
-    }
-   ]
-  },
-  {
-   "keyword": "유승민 딸 교수 임용 논란",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 21,
-   "recent20": 3,
-   "press": 21,
-   "firstArticleAt": "2026-12-13T23:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“딸 교수 채용 때 전화” 감사원 VS 유승민 “기획된 정치 보복”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-14T00:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001891048?sid=100"
-    },
-    {
-     "title": "감사원, 유담 인천대 임용 심사 비위 확인…임용 취소는 요구 안 해",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-14T00:30:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251549"
-    },
-    {
-     "title": "감사원 \"유승민 딸, 6위→2위로 교수 합격\"…劉 \"정치보복\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-14T00:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657195?sid=100"
+     "title": "셀트리온 유방암 치료제 허쥬마 SC 제형, 유럽 CHMP 승인 권고 획득",
+     "press": "pointe.co.kr",
+     "publishedAt": "2026-12-14T00:42:00.000Z",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89249"
     }
    ]
   },
@@ -112,7 +112,7 @@
     "signal.bz"
    ],
    "articles90": 15,
-   "recent20": 5,
+   "recent20": 1,
    "press": 15,
    "firstArticleAt": "2026-12-13T23:38:00.000Z",
    "exclusive": true,
@@ -139,35 +139,34 @@
    ]
   },
   {
-   "keyword": "환율",
+   "keyword": "유담",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 10,
-   "recent20": 6,
-   "press": 9,
-   "firstArticleAt": "2026-12-13T23:18:00.000Z",
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-13T23:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "원·달러 환율, 오전 9시 기준 1326.7원",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-14T00:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003165983?sid=101"
+     "title": "감사원 \"인천대 유담 교수 채용 과정서 공정성 훼손\"",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-14T00:34:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044017"
     },
     {
-     "title": "달러·원 환율, 1320원대 중반 하락…국제유가 급락에 달러 약세",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T00:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009342899?sid=101"
+     "title": "유승민, 딸 유담 인천대 교수 채용 의혹에 \"부정 청탁 없었다…정치 감...",
+     "press": "kizmom.com",
+     "publishedAt": "2026-12-14T00:30:00.000Z",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114603"
     },
     {
-     "title": "원·달러 환율, 1320원대 중반 등락",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T00:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014380951?sid=101"
+     "title": "감사원, 유담 인천대 임용 심사 비위 확인…임용 취소는 요구 안 해",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-12-14T00:30:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251549"
     }
    ]
   },
@@ -176,30 +175,63 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
    "firstArticleAt": "2026-12-13T23:30:00.000Z",
    "exclusive": true,
    "capped": true,
    "samples": [
     {
+     "title": "변호사 이메일서 정보 빼내 주식투자…로펌 광장 前직원들 실형 확정",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-14T00:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219771?sid=102"
+    },
+    {
+     "title": "변호사 870명, 조희대 탄핵 규탄 시국선언…\"탄핵권 남용해 권력분립 훼...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-14T00:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657200?sid=102"
+    },
+    {
      "title": "김지훈♥박주현, 변호사와 정육점 사장의 로맨스 (시고르 아모르)",
      "press": "sports.donga.com",
      "publishedAt": "2026-12-14T00:27:00.000Z",
      "link": "https://m.entertain.naver.com/article/382/0001310171"
+    }
+   ]
+  },
+  {
+   "keyword": "환율",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2026-12-13T23:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "원·달러 환율, 달러 약세에 1326.7원…1원↑",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-14T00:40:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=156818"
     },
     {
-     "title": "조희대 직무정지 나흘… 전국 법원 잇단 회의, 변호사·로스쿨생까지 나...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-14T00:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000087990?sid=100"
+     "title": "달러·원 환율, 1320원대 중반 하락…국제유가 급락에 달러 약세",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T00:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009342899?sid=101"
     },
     {
-     "title": "서울변회·청년변호사들도 曺탄핵 우려...\"불리한 판결마다 탄핵할 건가...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-14T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005618579?sid=102"
+     "title": "원·달러 환율, 오전 9시 기준 1326.7원",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-14T00:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003165983?sid=101"
     }
    ]
   },
@@ -240,13 +272,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-13T23:12:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-13T23:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"내가 전현무 못 될 게 뭐냐\"…KBS 떠났다가 7억 빚진 아나운서",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-14T00:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618600?sid=103"
+    },
     {
      "title": "김선근, 대출받아 투자했다가 빚더미…KBS 퇴사→아파트 처분→이혼 제...",
      "press": "tvreport.co.kr",
@@ -258,12 +296,6 @@
      "press": "sportsworldi.com",
      "publishedAt": "2026-12-14T00:23:00.000Z",
      "link": "https://m.entertain.naver.com/article/396/0000763655"
-    },
-    {
-     "title": "인간극장, 김선근 전 아나운서 근황",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-14T00:20:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612140148"
     }
    ]
   },
@@ -273,7 +305,7 @@
     "nate"
    ],
    "articles90": 11,
-   "recent20": 7,
+   "recent20": 2,
    "press": 6,
    "firstArticleAt": "2026-12-14T00:12:00.000Z",
    "exclusive": false,
@@ -292,18 +324,18 @@
      "link": "https://n.news.naver.com/mnews/article/001/0016496796?sid=100"
     },
     {
-     "title": "국민의힘 최고위원회의",
-     "press": "nocutnews.co.kr",
+     "title": "최고위 주재하는 장동혁 대표",
+     "press": "newspim.com",
      "publishedAt": "2026-12-14T00:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004219752?sid=100"
+     "link": "https://www.newspim.com/news/view/20261214000250"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1422,
-  "matched": 615,
+  "flagged": 1423,
+  "matched": 614,
   "avgLeadMin": 539,
   "recent": [
    {
