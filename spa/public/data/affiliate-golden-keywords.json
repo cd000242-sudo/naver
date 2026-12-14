@@ -1,9 +1,30 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-13T09:53:09.965Z",
+  "builtAt": "2026-12-14T10:13:18.061Z",
   "source": "naver-searchad+blog-search",
   "minVolume": 100,
   "categories": {
+    "패션": {
+      "seeds": [
+        "티셔츠",
+        "양말",
+        "스니커즈",
+        "슈리오 스니커즈",
+        "팬티"
+      ],
+      "measured": 150,
+      "keywords": [
+        {
+          "keyword": "치키팬티",
+          "volume": 1440,
+          "docs": 1430,
+          "docRatio": 0.9931,
+          "grade": "B",
+          "seed": "팬티",
+          "measuredAt": "2026-12-14T10:13:18.061Z"
+        }
+      ]
+    },
     "식품": {
       "seeds": [
         "한판",
@@ -16,30 +37,30 @@
       "keywords": [
         {
           "keyword": "새우젖육젖",
-          "volume": 2140,
+          "volume": 2060,
           "docs": 424,
-          "docRatio": 0.1981,
+          "docRatio": 0.2058,
           "grade": "S",
           "seed": "새우",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         },
         {
           "keyword": "북새우젓",
-          "volume": 6770,
-          "docs": 1362,
-          "docRatio": 0.2012,
+          "volume": 6540,
+          "docs": 1363,
+          "docRatio": 0.2084,
           "grade": "S",
           "seed": "새우",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         },
         {
           "keyword": "김장용생새우",
-          "volume": 21160,
-          "docs": 9595,
-          "docRatio": 0.4534,
+          "volume": 20430,
+          "docs": 9605,
+          "docRatio": 0.4701,
           "grade": "A",
           "seed": "새우",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         }
       ]
     },
@@ -55,84 +76,84 @@
       "keywords": [
         {
           "keyword": "루메나가습기",
-          "volume": 40150,
-          "docs": 9543,
-          "docRatio": 0.2377,
+          "volume": 39610,
+          "docs": 9557,
+          "docRatio": 0.2413,
           "grade": "S",
           "seed": "가습기",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         },
         {
           "keyword": "조지루시가습기",
-          "volume": 58480,
-          "docs": 15285,
-          "docRatio": 0.2614,
+          "volume": 57690,
+          "docs": 15339,
+          "docRatio": 0.2659,
           "grade": "S",
           "seed": "가습기",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         },
         {
           "keyword": "신일가열식가습기",
-          "volume": 17380,
-          "docs": 6003,
-          "docRatio": 0.3454,
+          "volume": 16690,
+          "docs": 6040,
+          "docRatio": 0.3619,
           "grade": "A",
           "seed": "가습기",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         },
         {
           "keyword": "아이닉가습기",
-          "volume": 5170,
-          "docs": 2552,
-          "docRatio": 0.4936,
+          "volume": 5070,
+          "docs": 2561,
+          "docRatio": 0.5051,
           "grade": "A",
           "seed": "가습기",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
-        },
-        {
-          "keyword": "쿠쿠가열식가습기",
-          "volume": 6100,
-          "docs": 3974,
-          "docRatio": 0.6515,
-          "grade": "A",
-          "seed": "가습기",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         },
         {
           "keyword": "벤타가습기",
-          "volume": 16380,
-          "docs": 10798,
-          "docRatio": 0.6592,
+          "volume": 16190,
+          "docs": 10811,
+          "docRatio": 0.6678,
           "grade": "A",
           "seed": "가습기",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
+        },
+        {
+          "keyword": "쿠쿠가열식가습기",
+          "volume": 6000,
+          "docs": 4019,
+          "docRatio": 0.6698,
+          "grade": "A",
+          "seed": "가습기",
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         },
         {
           "keyword": "스탠딩드라이기",
-          "volume": 15120,
-          "docs": 10236,
-          "docRatio": 0.677,
+          "volume": 14910,
+          "docs": 10235,
+          "docRatio": 0.6865,
           "grade": "A",
           "seed": "드라이기",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         },
         {
           "keyword": "에어메이드가습기",
-          "volume": 32060,
-          "docs": 26927,
-          "docRatio": 0.8399,
+          "volume": 31630,
+          "docs": 27026,
+          "docRatio": 0.8544,
           "grade": "B",
           "seed": "가습기",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         },
         {
           "keyword": "JMW드라이기",
-          "volume": 48430,
-          "docs": 44966,
-          "docRatio": 0.9285,
+          "volume": 50420,
+          "docs": 45042,
+          "docRatio": 0.8933,
           "grade": "B",
           "seed": "드라이기",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         }
       ]
     },
@@ -144,34 +165,34 @@
         "양면도마",
         "다이닝"
       ],
-      "measured": 68,
+      "measured": 69,
       "keywords": [
         {
           "keyword": "저압냄비",
-          "volume": 28500,
-          "docs": 6832,
-          "docRatio": 0.2397,
+          "volume": 29120,
+          "docs": 6847,
+          "docRatio": 0.2351,
           "grade": "S",
           "seed": "냄비",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         },
         {
           "keyword": "핀일로냄비",
-          "volume": 2610,
-          "docs": 1854,
-          "docRatio": 0.7103,
-          "grade": "B",
+          "volume": 2660,
+          "docs": 1855,
+          "docRatio": 0.6974,
+          "grade": "A",
           "seed": "냄비",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         },
         {
           "keyword": "AMT냄비",
-          "volume": 12510,
-          "docs": 11340,
-          "docRatio": 0.9065,
+          "volume": 12700,
+          "docs": 11342,
+          "docRatio": 0.8931,
           "grade": "B",
           "seed": "냄비",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         }
       ]
     },
@@ -187,39 +208,39 @@
       "keywords": [
         {
           "keyword": "홍현희샴푸",
-          "volume": 7830,
-          "docs": 1521,
-          "docRatio": 0.1943,
+          "volume": 7650,
+          "docs": 1518,
+          "docRatio": 0.1984,
           "grade": "S",
           "seed": "샴푸",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         },
         {
           "keyword": "베타인살리실레이트바디워시",
-          "volume": 2210,
-          "docs": 1299,
-          "docRatio": 0.5878,
+          "volume": 2160,
+          "docs": 1300,
+          "docRatio": 0.6019,
           "grade": "A",
           "seed": "바디워시",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         },
         {
           "keyword": "멜라논크림",
-          "volume": 22060,
-          "docs": 19144,
-          "docRatio": 0.8678,
+          "volume": 22190,
+          "docs": 19143,
+          "docRatio": 0.8627,
           "grade": "B",
           "seed": "크림",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         },
         {
           "keyword": "멜라토닝크림",
-          "volume": 19850,
-          "docs": 18200,
-          "docRatio": 0.9169,
+          "volume": 19830,
+          "docs": 18205,
+          "docRatio": 0.9181,
           "grade": "B",
           "seed": "크림",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         }
       ]
     },
@@ -231,16 +252,16 @@
         "바스툴",
         "수납선반"
       ],
-      "measured": 63,
+      "measured": 64,
       "keywords": [
         {
           "keyword": "보웰발매트",
-          "volume": 690,
+          "volume": 700,
           "docs": 484,
-          "docRatio": 0.7014,
-          "grade": "B",
+          "docRatio": 0.6914,
+          "grade": "A",
           "seed": "발매트",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         }
       ]
     },
@@ -252,12 +273,12 @@
       "keywords": [
         {
           "keyword": "보온무릅보호대",
-          "volume": 1100,
-          "docs": 825,
-          "docRatio": 0.75,
+          "volume": 1090,
+          "docs": 827,
+          "docRatio": 0.7587,
           "grade": "B",
           "seed": "보호대",
-          "measuredAt": "2026-12-13T09:53:09.965Z"
+          "measuredAt": "2026-12-14T10:13:18.061Z"
         }
       ]
     }
