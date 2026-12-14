@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T21:59:07.135Z",
+ "builtAt": "2026-12-14T22:09:11.310Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,264 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 23,
  "candidates": [
-  {
-   "keyword": "수입물가 하락",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 26,
-   "recent20": 0,
-   "press": 26,
-   "firstArticleAt": "2026-12-14T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국제유가 급락에 11월 수입물가 4.1%↓…두 달 연속 하락",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-14T21:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549338?sid=101"
-    },
-    {
-     "title": "국제유가 하락세에 11월 수출 물가 전월 대비 약세",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-14T21:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446799?sid=101"
-    },
-    {
-     "title": "국제유가 급락에…11월 수출입물가 동반 하락",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-14T21:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003166352?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 G20 정상회의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 24,
-   "recent20": 6,
-   "press": 20,
-   "firstArticleAt": "2026-12-14T20:42:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "G20 저성장 해법으로 AI·SI 꺼낸 이 대통령…투자·규제혁신 강조",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-14T21:56:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103217"
-    },
-    {
-     "title": "이 대통령 \"저성장 해법은 혁신·도전·기회\"…G20서 성장 전략 제시",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-14T21:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525559?sid=100"
-    },
-    {
-     "title": "[AM-PM] 한준호 행안부 장관 첫 공식 일정…이 대통령 G20 정상회의 外",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T21:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936316?sid=102"
-    }
-   ]
-  },
   {
    "keyword": "오라클 실적 발표",
    "sources": [
-    "google",
     "daum"
    ],
-   "articles90": 13,
-   "recent20": 7,
-   "press": 12,
+   "articles90": 17,
+   "recent20": 8,
+   "press": 16,
    "firstArticleAt": "2026-12-14T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오라클 실적 발표, 매출 38% 증가…클라우드 인프라 성장에도 현금흐름...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-14T21:58:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636227"
+     "title": "미국증시, AI 자금난 우려에 하락…엔비디아 3%↓·오라클 시간외 반등",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-14T22:06:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300962"
     },
     {
-     "title": "오라클, 클라우드 매출 146% 폭증 '깜짝 실적'…시간외 주가 상승",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-14T21:58:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612150652367429e250e8e188_1"
+     "title": "오라클 실적 발표, 146% 폭증-클라우드 인프라 사업 신탁?",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-14T22:04:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96952"
     },
     {
-     "title": "AI 정점론 일축한 오라클...클라우드 매출 80% 성장 전망[마켓무버]",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-14T21:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692807?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "기업 3곳 중 1곳 자금 부족",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-14T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“기업 3곳 중 1곳, 돈줄 막혔다”⋯차입 의존에 이자 부담까지",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-14T21:54:00.000Z",
-     "link": "https://www.viva100.com/article/20261215500011"
-    },
-    {
-     "title": "기업 3곳 중 2곳, 자금사정 개선 안돼…\"금융기관 차입 우선 고려\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-14T21:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004220151?sid=101"
-    },
-    {
-     "title": "기업 3곳 중 1곳 \"자금 충당 어렵다\"...고금리·매출부진 이중고",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T21:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425333?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "경제",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-14T21:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "푸틴, G20 화상연설서 서방 제재 비판… “경제전쟁에는 승자 없어”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-14T21:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211624?sid=104"
-    },
-    {
-     "title": "대만 GDP 대반 반도체 비중 10%로 한국(2.5%)의 4배에 달해...한국경제연...",
-     "press": "beyondpost.co.kr",
-     "publishedAt": "2026-12-14T21:52:00.000Z",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=202612150645147032aaae0046f_30"
-    },
-    {
-     "title": "다카이치, 시진핑 면전서 견제…\"핵심광물 규제, 세계 경제 위협\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T21:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344840?sid=104"
+     "title": "오라클, 'AI 과잉투자론' 넘었다...AIDC 투자 성과 가시화",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-14T22:00:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124164"
     }
    ]
   },
   {
    "keyword": "한준호 임명 강행",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 9,
+   "articles90": 14,
+   "recent20": 4,
+   "press": 10,
    "firstArticleAt": "2026-12-14T21:00:00.000Z",
-   "exclusive": true,
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[YTN 실시간뉴스] 한준호 임명 강행…국힘 \"의사일정 보이콧\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-14T21:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446806?sid=100"
+     "title": "[뉴스레터K] 한준호 행안부 장관 임명안 재가…검증 제대로 됐나",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-14T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012313219?sid=100"
     },
     {
-     "title": "한준호 행안장관 후보 인사청문보고서 與주도 채택…국힘 퇴장",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-14T21:44:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=545872"
-    },
-    {
-     "title": "등 돌린 민심에도 李, 한준호 임명 강행...野 “이제 전쟁이다”",
+     "title": "‘반대 68%’에도 한준호 임명 강행…野 “민심과 전쟁” 보이콧",
      "press": "sedaily.com",
-     "publishedAt": "2026-12-14T21:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692804?sid=100"
+     "publishedAt": "2026-12-14T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692808?sid=100"
+    },
+    {
+     "title": "김정철 \"'장관냥이' 한준호 임명에 경악…공정·공직 기준 붕괴\"[한판승...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-14T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004220157?sid=100"
     }
    ]
   },
   {
-   "keyword": "무역",
+   "keyword": "경제",
    "sources": [
     "google"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-14T21:02:00.000Z",
+   "articles90": 9,
+   "recent20": 8,
+   "press": 9,
+   "firstArticleAt": "2026-12-14T21:49:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "미국·베트남 무역협정 서명…베트남, 미국산 제품 관세 대폭 철폐",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T21:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425353?sid=104"
+     "title": "트럼프·시진핑 관세 신경전...“관세로 경제 호황” vs “보호주의로 ...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-14T22:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003166373?sid=104"
     },
     {
-     "title": "시진핑 \"무역 불균형, 호혜적 협력 확대로 풀어야\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-14T21:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657396?sid=104"
+     "title": "日다카이치, 시진핑 면전에서 中 군사·경제 정책 비판",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-14T22:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971432?sid=104"
     },
     {
-     "title": "G20 정상회의 개막, AI 안전·투자 과열 논의…미중은 무역 놓고 엇갈려",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-14T21:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002252075?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "녹십자MS 폭언 대표 직무정지",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T20:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "GC녹십자, '직원 폭언 의혹' 계열사 대표 직무정지…조직문화 전면 점검",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-12-14T21:48:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5071592"
-    },
-    {
-     "title": "'직원 폭언' GC계열사 대표 직무정지…후속조치는?",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T21:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014383092?sid=102"
-    },
-    {
-     "title": "녹십자MS 대표, 직원에 폭언·욕설 논란",
-     "press": "segye.com",
-     "publishedAt": "2026-12-14T21:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004183091?sid=102"
+     "title": "[오늘 재경부 등 경제부처 일정]",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-14T22:02:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449537"
     }
    ]
   },
@@ -275,7 +112,7 @@
     "daum"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-14T21:00:00.000Z",
    "exclusive": false,
@@ -307,9 +144,9 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-12-14T20:36:00.000Z",
+   "firstArticleAt": "2026-12-14T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -320,16 +157,16 @@
      "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550005.html"
     },
     {
+     "title": "NASA·에너지부 등 美 정부기관 80여 곳 AI 해킹 표적",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-14T21:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657397?sid=104"
+    },
+    {
      "title": "나사부터 핵시설까지…미 정부 AI 해킹 비상",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-14T21:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000936314?sid=104"
-    },
-    {
-     "title": "인스타 먹통·하늘길 마비에 AI 해킹 공습까지…지구촌 덮친 '디지털 스...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014383053?sid=105"
     }
    ]
   }
@@ -337,68 +174,68 @@
  "hitRate": {
   "days": 7,
   "flagged": 1620,
-  "matched": 712,
-  "avgLeadMin": 628,
+  "matched": 721,
+  "avgLeadMin": 663,
   "recent": [
+   {
+    "keyword": "조희대 탄핵안 생중계",
+    "hitKeyword": "G20 생중계 분열 노출",
+    "hitAt": "2026-12-15T07:00:00+09:00",
+    "leadMin": 9799
+   },
+   {
+    "keyword": "이상민 상고심 생중계",
+    "hitKeyword": "G20 생중계 분열 노출",
+    "hitAt": "2026-12-15T07:00:00+09:00",
+    "leadMin": 5053
+   },
+   {
+    "keyword": "이상민 대법 생중계",
+    "hitKeyword": "G20 생중계 분열 노출",
+    "hitAt": "2026-12-15T07:00:00+09:00",
+    "leadMin": 5013
+   },
+   {
+    "keyword": "이상민 생중계 결정",
+    "hitKeyword": "G20 생중계 분열 노출",
+    "hitAt": "2026-12-15T07:00:00+09:00",
+    "leadMin": 5003
+   },
+   {
+    "keyword": "이상민 내란 사건 생중계 결정",
+    "hitKeyword": "G20 생중계 분열 노출",
+    "hitAt": "2026-12-15T07:00:00+09:00",
+    "leadMin": 4993
+   },
+   {
+    "keyword": "배성재 김다영 득남 소식",
+    "hitKeyword": "배성재 득남",
+    "hitAt": "2026-12-15T07:00:00+09:00",
+    "leadMin": 393
+   },
+   {
+    "keyword": "배성재 김다영 득남",
+    "hitKeyword": "배성재 득남",
+    "hitAt": "2026-12-15T07:00:00+09:00",
+    "leadMin": 373
+   },
+   {
+    "keyword": "이재명 G20 정상회의",
+    "hitKeyword": "G20 생중계 분열 노출",
+    "hitAt": "2026-12-15T07:00:00+09:00",
+    "leadMin": 21
+   },
+   {
+    "keyword": "녹십자MS 폭언 대표 직무정지",
+    "hitKeyword": "녹십자MS 대표 직무정지",
+    "hitAt": "2026-12-15T07:00:00+09:00",
+    "leadMin": 1
+   },
    {
     "keyword": "김어준",
     "hitKeyword": "김어준 이순채 발언",
     "hitAt": "2026-12-15T06:30:00+09:00",
     "leadMin": 796
-   },
-   {
-    "keyword": "조희대 직무정지 효력 정지 신청",
-    "hitKeyword": "녹십자MS 대표 직무정지",
-    "hitAt": "2026-12-15T06:00:00+09:00",
-    "leadMin": 4822
-   },
-   {
-    "keyword": "조희대 직무정지 가처분 신청",
-    "hitKeyword": "녹십자MS 대표 직무정지",
-    "hitAt": "2026-12-15T06:00:00+09:00",
-    "leadMin": 4812
-   },
-   {
-    "keyword": "이재명 G20 출국",
-    "hitKeyword": "트럼프 G20 사익 논란",
-    "hitAt": "2026-12-15T06:00:00+09:00",
-    "leadMin": 2216
-   },
-   {
-    "keyword": "G20 참석 출국 이재명",
-    "hitKeyword": "트럼프 G20 사익 논란",
-    "hitAt": "2026-12-15T06:00:00+09:00",
-    "leadMin": 2185
-   },
-   {
-    "keyword": "이 대통령 G20 참석",
-    "hitKeyword": "트럼프 G20 사익 논란",
-    "hitAt": "2026-12-15T06:00:00+09:00",
-    "leadMin": 2165
-   },
-   {
-    "keyword": "G20 정상회의 이재명",
-    "hitKeyword": "트럼프 G20 사익 논란",
-    "hitAt": "2026-12-15T06:00:00+09:00",
-    "leadMin": 2135
-   },
-   {
-    "keyword": "트럼프 이재명 만남",
-    "hitKeyword": "트럼프 G20 사익 논란",
-    "hitAt": "2026-12-15T06:00:00+09:00",
-    "leadMin": 1461
-   },
-   {
-    "keyword": "트럼프 이재명 대통령",
-    "hitKeyword": "트럼프 G20 사익 논란",
-    "hitAt": "2026-12-15T06:00:00+09:00",
-    "leadMin": 1421
-   },
-   {
-    "keyword": "G20 국가",
-    "hitKeyword": "트럼프 G20 사익 논란",
-    "hitAt": "2026-12-15T06:00:00+09:00",
-    "leadMin": 1340
    }
   ]
  }
