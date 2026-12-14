@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T17:37:26.853Z",
+ "builtAt": "2026-12-14T17:47:33.113Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,38 +15,38 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 50,
+   "articles90": 48,
    "recent20": 15,
-   "press": 21,
-   "firstArticleAt": "2026-12-14T16:27:00.000Z",
+   "press": 22,
+   "firstArticleAt": "2026-12-14T16:33:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "李 “G20을 다시 위대하게” 발언에…美 트럼프 “매우 멋지다”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T17:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572528?sid=100"
+     "title": "李대통령, 트럼프 'MAGA' 빗대어 \"G20을 다시 위대하게\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-14T17:45:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261215000003"
     },
     {
-     "title": "\"슈퍼지능\" \"G20 다시 위대하게\"...李, 트럼프 맞춤형 표현 눈길",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-14T17:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971404?sid=100"
+     "title": "이재명 대통령, G20 정상회의 제1세션",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T17:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014382976?sid=100"
     },
     {
-     "title": "[속보] 李대통령 “G20을 다시 위대하게 만드는데 韓이 앞장서겠다”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-14T17:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736904?sid=100"
+     "title": "이재명 대통령, G2O 정상회의 참석",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T17:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014382975?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1618,
-  "matched": 698,
+  "flagged": 1617,
+  "matched": 697,
   "avgLeadMin": 606,
   "recent": [
    {
