@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T18:17:44.835Z",
+ "builtAt": "2026-12-14T18:27:48.385Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,15 +13,22 @@
   {
    "keyword": "이재명 G20 정상회의",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 45,
+   "articles90": 41,
    "recent20": 2,
    "press": 21,
-   "firstArticleAt": "2026-12-14T16:49:00.000Z",
+   "firstArticleAt": "2026-12-14T17:05:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "李 “슈퍼 AI가 저성장 반전의 열쇠”…G20서 ‘3대 메가프로젝트’ 소...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-14T18:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769744?sid=100"
+    },
     {
      "title": "트럼프 리조트에 모인 G20 정상들…\"성과 기대 낮아\"",
      "press": "edaily.co.kr",
@@ -33,45 +40,6 @@
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-14T18:04:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2660753"
-    },
-    {
-     "title": "이재명도 시진핑도 G20서 ‘MAGA’ 띄우기…속내는 달랐다",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T17:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425306?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "우리들의 발라드2",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-14T16:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[스브스夜] '우리들의 발라드2' 김소연, 9818점으로 '최종 우승'···\"첫...",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-14T18:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000328683"
-    },
-    {
-     "title": "'우리들의 발라드2' 로이킴, 김소연에 \"우발 최고의 아웃풋\"···현장 1위...",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-14T17:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000328682"
-    },
-    {
-     "title": "'우리들의 발라드2' 우승자 김소연→콘서트 일정?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T16:50:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300931"
     }
    ]
   }
