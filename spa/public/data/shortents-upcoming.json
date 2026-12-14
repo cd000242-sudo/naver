@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T20:18:29.050Z",
+ "builtAt": "2026-12-14T20:28:32.703Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,46 +11,15 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "한준호 임명 강행",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 5,
-   "press": 7,
-   "firstArticleAt": "2026-12-14T19:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[사설] 지지율 최저에도 한준호 임명… 민심에 더 귀 기울여야",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-14T20:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708938?sid=110"
-    },
-    {
-     "title": "[사설] 국민적 우려 아랑곳없이 한준호 임명 강행한 청와대",
-     "press": "busan.com",
-     "publishedAt": "2026-12-14T20:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001411816?sid=110"
-    },
-    {
-     "title": "한준호 임명 강행에 여당도, 청 참모도 ‘직언’은 없었다",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-14T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836865?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "이재명 G20 정상회의",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-14T18:51:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-14T19:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,14 +44,14 @@
    ]
   },
   {
-   "keyword": "이상민 전 장관 징역 9년",
+   "keyword": "12·3 내란",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T18:50:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T19:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -93,25 +62,25 @@
      "link": "https://n.news.naver.com/mnews/article/081/0003708856?sid=102"
     },
     {
-     "title": "이상민 유죄로 본 '내란 기준'… 윤석열·한덕수 재판에 어떻게 작용할...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-14T19:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971412?sid=102"
+     "title": "[매일칼럼-조두진] 내란 세력이라는 허깨비",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-14T20:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045864?sid=110"
     },
     {
-     "title": "한덕수 판결과 달랐던 이상민 판결...대법, 내란중요임무 판단 기준 제...",
-     "press": "newsverse.kr",
-     "publishedAt": "2026-12-14T18:50:00.000Z",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12257"
+     "title": "‘내란 우두머리’ 尹 내달 항소심 선고… 김용현-노상원 함께 진행",
+     "press": "donga.com",
+     "publishedAt": "2026-12-14T19:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769836?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1616,
-  "matched": 695,
-  "avgLeadMin": 604,
+  "flagged": 1615,
+  "matched": 694,
+  "avgLeadMin": 601,
   "recent": [
    {
     "keyword": "간쑤성 지진",
