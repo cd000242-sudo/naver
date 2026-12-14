@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T12:35:32.178Z",
+ "builtAt": "2026-12-14T12:45:35.876Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 5,
-   "press": 26,
-   "firstArticleAt": "2026-12-14T11:10:00.000Z",
+   "articles90": 23,
+   "recent20": 2,
+   "press": 23,
+   "firstArticleAt": "2026-12-14T11:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "법무부 전자여행허가 시스템 공격…외국인 1만 2000명 정보 유출",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-14T12:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692759?sid=102"
+    },
     {
      "title": "K-ETA 홈페이지 해킹... 외국인 개인정보 1만2000건 유출",
      "press": "hansbiz.co.kr",
@@ -33,24 +39,18 @@
      "press": "digitaltoday.co.kr",
      "publishedAt": "2026-12-14T12:22:00.000Z",
      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722462"
-    },
-    {
-     "title": "법무부 '전자여행허가'서 외국인 1만2천명 개인정보 유출…경찰 수사 의...",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-14T12:18:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889254"
     }
    ]
   },
   {
-   "keyword": "배성재 김다영 득남",
+   "keyword": "배성재 김다영 득남 산모 건강",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 22,
-   "recent20": 10,
-   "press": 21,
-   "firstArticleAt": "2026-12-14T11:10:00.000Z",
+   "articles90": 21,
+   "recent20": 4,
+   "press": 20,
+   "firstArticleAt": "2026-12-14T11:23:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -64,7 +64,7 @@
      "title": "배성재·김다영 부부 득남…“더 열심히 일할 예정, 육아휴직 없다”",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-14T12:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/025/0003572440"
+     "link": "https://n.news.naver.com/mnews/article/025/0003572440?sid=103"
     },
     {
      "title": "'아나 커플' 배성재·김다영 득남…\"육아휴직 없이 열심히 일할 것\"",
@@ -75,34 +75,34 @@
    ]
   },
   {
-   "keyword": "폭언 논란 직무정지",
+   "keyword": "직원 폭언 직무정지",
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 4,
-   "press": 16,
+   "articles90": 19,
+   "recent20": 5,
+   "press": 19,
    "firstArticleAt": "2026-12-14T11:19:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
+     "title": "취재/\"내 별명은 영혼 탈곡기\"… 녹십자MS 대표, 폭언·욕설에 직무정지",
+     "press": "it.chosun.com",
+     "publishedAt": "2026-12-14T12:40:00.000Z",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003337"
+    },
+    {
+     "title": "폭언 논란 김연근 녹십자MS 대표 직무정지...외부 법무법인에 의혹 조사...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-14T12:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005619111?sid=103"
+    },
+    {
      "title": "\"XX 새끼\" 폭언 쏟아낸 GC녹십자 계열사 대표, 결국 '직무정지'",
      "press": "hankyung.com",
      "publishedAt": "2026-12-14T12:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005365661?sid=102"
-    },
-    {
-     "title": "GC녹십자MS, 폭언 의혹 대표 직무정지…\"조사 거쳐 엄정 조치\"",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-14T12:26:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612142122357084139bf6e4b2_1"
-    },
-    {
-     "title": "GC녹십자, '임직원 폭언 논란' 계열사 대표 직무정지…공식 사과",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-14T12:26:00.000Z",
-     "link": "https://www.ajunews.com/view/20261214211528257"
     }
    ]
   },
@@ -112,7 +112,7 @@
     "signal.bz"
    ],
    "articles90": 13,
-   "recent20": 4,
+   "recent20": 3,
    "press": 13,
    "firstArticleAt": "2026-12-14T11:24:00.000Z",
    "exclusive": false,
@@ -143,45 +143,51 @@
    "sources": [
     "google"
    ],
-   "articles90": 13,
+   "articles90": 15,
    "recent20": 4,
-   "press": 10,
+   "press": 12,
    "firstArticleAt": "2026-12-14T11:20:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "LG화학, 전기차 통째로 뜯었다…고객과 차세대 소재 개발 맞손",
-     "press": "megaeconomy.co.kr",
-     "publishedAt": "2026-12-14T12:34:00.000Z",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065616230562410"
+     "title": "현대차, 생산세액공제 마중물 전기차 경쟁력 UP",
+     "press": "ulsanpress.net",
+     "publishedAt": "2026-12-14T12:42:00.000Z",
+     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588956"
+    },
+    {
+     "title": "[車산업 HOT 뉴스] 정부·현대차·車협회, '전기차 국내생산세액공제' 시...",
+     "press": "bizwnews.com",
+     "publishedAt": "2026-12-14T12:38:00.000Z",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=155162"
     },
     {
      "title": "'조선전기 언해불서' 세계기록유산 등재 추진 선포식",
      "press": "andongmbc.co.kr",
      "publishedAt": "2026-12-14T12:34:00.000Z",
      "link": "http://andongmbc.co.kr/adboard/NewsView86232"
-    },
-    {
-     "title": "옥천군, 우진전기 관내 초·중·고교생 학업 환경 지원 지정 기탁",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-14T12:19:00.000Z",
-     "link": "http://www.breaknews.com/1259848"
     }
    ]
   },
   {
-   "keyword": "김지수 프라하 여행사",
+   "keyword": "김지수 여행사 운영",
    "sources": [
     "daum"
    ],
-   "articles90": 9,
-   "recent20": 3,
+   "articles90": 10,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-14T11:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김지수 \"프라하 여행사 대표, 망해도 후회 없어\" (종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T12:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009344630"
+    },
     {
      "title": "\"아직 영세한 회사다\"…'솔로라서' 김지수, 프라하 CEO 되더니 서울 집 ...",
      "press": "topstarnews.net",
@@ -193,12 +199,6 @@
      "press": "starnewskorea.com",
      "publishedAt": "2026-12-14T12:19:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003495341"
-    },
-    {
-     "title": "\"현장 나가서 같이 뛰어다닌다\"…'솔로라서' 김지수, 프라하 CEO 근황 공...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T12:16:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300857"
     }
    ]
   },
@@ -210,10 +210,16 @@
    "articles90": 6,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-14T11:06:00.000Z",
+   "firstArticleAt": "2026-12-14T11:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "MS 클라우드 '애저' 장애로 인도 인디고항공 1000편 운행차질",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-14T12:36:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893967"
+    },
     {
      "title": "MS 클라우드 먹통에 인도 최대 항공사 900여편 운항 차질",
      "press": "hankookilbo.com",
@@ -225,12 +231,6 @@
      "press": "kbmaeil.com",
      "publishedAt": "2026-12-14T12:14:00.000Z",
      "link": "https://www.kbmaeil.com/article/20261214500698"
-    },
-    {
-     "title": "비행기 멈춰 세운 MS 클라우드…인도서 항공기 900여편 운항 차질",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-14T11:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005777800?sid=105"
     }
    ]
   },
@@ -240,12 +240,18 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T11:11:00.000Z",
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T11:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'조희대 탄핵' 주심에 정계선...29일 첫 변론준비기일",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-14T12:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446721?sid=102"
+    },
     {
      "title": "'조희대 탄핵심판' 주심 정계선...29일 첫 준비기일",
      "press": "ytn.co.kr",
@@ -257,60 +263,27 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-14T12:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014382811?sid=102"
-    },
-    {
-     "title": "曺 탄핵심판 29일 첫 변론준비기일… 수명재판관 정형식·정계선",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-14T11:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457484"
     }
    ]
   },
   {
-   "keyword": "쌍둥이자리 유성우 절정",
+   "keyword": "구미 4개 대학 시국선언",
    "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T11:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "中 간쑤, 쌍둥이자리 유성우 절정",
-     "press": "the-today.com",
-     "publishedAt": "2026-12-14T11:50:00.000Z",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=95089"
-    },
-    {
-     "title": "오늘 밤 쌍둥이자리 유성우 절정…시간당 최대 150개 관측 기대",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-14T11:42:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96946"
-    },
-    {
-     "title": "쌍둥이자리 유성우 중계 어디서? 밤 9시 유튜브로 본다",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T11:34:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300813"
-    }
-   ]
-  },
-  {
-   "keyword": "구미 4대학 시국선언",
-   "sources": [
-    "signal.bz",
     "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-14T11:14:00.000Z",
+   "firstArticleAt": "2026-12-14T11:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대학가 ‘탄핵 규탄’ 목소리 계속 커져…집회·행진 움직임도",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-14T12:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003489012?sid=102"
+    },
     {
      "title": "금오공대 등 구미 4개 대학 총학생회 시국선언, \"헌법·삼권분립 존중돼...",
      "press": "segye.com",
@@ -322,19 +295,13 @@
      "press": "chosun.com",
      "publishedAt": "2026-12-14T11:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004015294?sid=102"
-    },
-    {
-     "title": "구미 4개 대학 학생 대표들, '조희대 탄핵' 우려…공동 시국선언",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-14T11:14:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733818"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1599,
+  "flagged": 1603,
   "matched": 702,
   "avgLeadMin": 590,
   "recent": [
