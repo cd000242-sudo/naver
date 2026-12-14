@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T18:37:52.412Z",
+ "builtAt": "2026-12-14T18:47:55.676Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,19 +8,18 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "이재명 G20 정상회의",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 42,
-   "recent20": 3,
-   "press": 23,
-   "firstArticleAt": "2026-12-14T17:12:00.000Z",
-   "exclusive": true,
+   "articles90": 36,
+   "recent20": 2,
+   "press": 20,
+   "firstArticleAt": "2026-12-14T17:18:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
