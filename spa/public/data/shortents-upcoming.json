@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T22:29:18.226Z",
+ "builtAt": "2026-12-14T22:39:22.189Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "오라클 실적 발표",
+   "keyword": "G20 AI 규제 논의",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-14T21:00:00.000Z",
+   "articles90": 20,
+   "recent20": 5,
+   "press": 19,
+   "firstArticleAt": "2026-12-14T21:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오라클, 클라우드 매출 80% 급증 … AI 데이터센터 투자 성과 가시화",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-14T22:28:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550015.html"
+     "title": "[마이애미 G20]트럼프 \"中과 정유 협력 기대…이란·우크라戰 끝나야\"(종...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T22:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014383124?sid=104"
     },
     {
-     "title": "오라클 실적양호 시간외 반등…은행주, 기술주 하락",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-14T22:12:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=55939"
+     "title": "\"재앙을 초래하는 길\"...G20서 'AI 안전' 문제 부상",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-14T22:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001083948?sid=104"
     },
     {
-     "title": "미국증시, AI 자금난 우려에 하락…엔비디아 3%↓·오라클 시간외 반등",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T22:06:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300962"
+     "title": "李대통령 \"G20을 다시 위대하게\"…트럼프 \"베리 나이스\" 화답 (종합)",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-14T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005856265?sid=100"
     }
    ]
   },
@@ -47,30 +47,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 16,
-   "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2026-12-14T21:00:00.000Z",
+   "articles90": 17,
+   "recent20": 7,
+   "press": 13,
+   "firstArticleAt": "2026-12-14T21:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김민석, 밖으론 '여론전' 안으론 '집안 단속'…조희대 탄핵 '강공'",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-14T22:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982680?sid=100"
+     "title": "조희대 탄핵심판 주심에 정계선…'주심재판관'과 '수명재판관' 차이는?",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-14T22:36:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1183254"
     },
     {
-     "title": "한동훈, ‘조희대 탄핵·한준호 임명 철회’ 온라인 서명운동 ···4만1...",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-12-14T22:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000054056?sid=100"
+     "title": "민주, 오늘 의총서 정국 현안 논의…조희대 탄핵 여론전 강화",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-14T22:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005856266?sid=100"
     },
     {
-     "title": "조희대, 탄핵 심판 대리인에 경북고 후배 이종석 전 헌재소장 등 4명 선...",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-14T22:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982678?sid=100"
+     "title": "정계선 헌법재판관 누구? 조희대 탄핵 주심…한덕수 탄핵 홀로 인용 의...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-14T22:34:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300985"
+    }
+   ]
+  },
+  {
+   "keyword": "북한 한미 NCG 핵활동 가속",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-14T21:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 北, 한미 NCG 반발하며 \"핵 강화 추가 조치\" 예고",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-14T22:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971433?sid=100"
+    },
+    {
+     "title": "北, 한미NCG회의 거론…“핵활동에 가속력 부가·필요성 부각”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-14T22:20:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612150005?mtm_campaign=naver"
+    },
+    {
+     "title": "北 \"핵활동에 가속력 부가할 것…연말 전원회의 중요 의제\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T22:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009344864?sid=100"
     }
    ]
   },
@@ -80,62 +112,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-14T21:00:00.000Z",
-   "exclusive": false,
+   "articles90": 11,
+   "recent20": 4,
+   "press": 10,
+   "firstArticleAt": "2026-12-14T21:15:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "순방 중 한준호 임명... 이 대통령 외교 성과, 또 덮일라",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-14T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539522?sid=100"
+    },
+    {
+     "title": "이 대통령, 순방 중 한준호 임명…오늘 공식 업무 시작",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-14T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982683?sid=100"
+    },
     {
      "title": "한준호 임명에 조선 \"거짓 인생 살아도 장관\" 경향 \"대통령 '오기' 국정...",
      "press": "mediatoday.co.kr",
      "publishedAt": "2026-12-14T22:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/006/0000139280?sid=102"
-    },
-    {
-     "title": "한준호 행안장관 오늘 취임…첫 행보는 현충원 참배",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-14T22:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370750?sid=100"
-    },
-    {
-     "title": "‘반대 68%’에도 한준호 임명 강행…野 “민심과 전쟁” 보이콧",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-14T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692808?sid=100"
     }
    ]
   },
   {
-   "keyword": "미국 정부 AI 해킹",
+   "keyword": "이상민 징역 9년 확정",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 8,
-   "recent20": 4,
-   "press": 8,
-   "firstArticleAt": "2026-12-14T21:00:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T21:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미국 정부 AI 해킹…13시간도 안 돼 서버 81대 침해",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T22:26:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300981"
+     "title": "'단전·단수' 이상민 징역 9년 확정…내란 혐의 첫 확정 판결",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-14T22:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982684?sid=102"
     },
     {
-     "title": "NASA·에너지부 등 80여곳 'AI 해킹'…\"MS 취약점 악용에 인증정보 탈취...",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-14T22:18:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889260"
+     "title": "서정욱 \"이상민 내란혐의 유죄 확정?…尹 재판 보이콧 논의 중\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T22:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009344867?sid=100"
     },
     {
-     "title": "美 정부기관 80여곳 무더기 해킹…핵 연구시설도 공격 대상",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-14T22:18:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124167"
+     "title": "대법, '단전·단수 지시' 이상민 징역 9년 확정…내란 혐의 첫 확정판결",
+     "press": "rightknow.co.kr",
+     "publishedAt": "2026-12-14T21:46:00.000Z",
+     "link": "http://www.rightknow.co.kr/news/articleView.html?idxno=35580"
     }
    ]
   },
@@ -144,13 +176,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-14T21:00:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T21:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"이자 부담 줄고 배당 매력 쑥\"... 금리 인하 기대감에 롯데리츠·SK리츠...",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-14T22:30:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514086"
+    },
     {
      "title": "주식은 마이너스, 이자는 눈덩이…7% 뚫은 마통 금리, 빚투족 ‘절규’",
      "press": "dailian.co.kr",
@@ -162,24 +200,52 @@
      "press": "dealsite.co.kr",
      "publishedAt": "2026-12-14T22:02:00.000Z",
      "link": "https://dealsite.co.kr/articles/174541"
+    }
+   ]
+  },
+  {
+   "keyword": "신민아",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T21:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박진영, 12월 드라마 배우 브랜드평판 1위…신민아·김현주 뒤이어",
+     "press": "gpkorea.com",
+     "publishedAt": "2026-12-14T22:30:00.000Z",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149628"
     },
     {
-     "title": "“기업 3곳 중 1곳, 돈줄 막혔다”⋯차입 의존에 이자 부담까지",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-14T21:54:00.000Z",
-     "link": "https://www.viva100.com/article/20261215500011"
+     "title": "박진영, 신민아·김현주 제치고 드라마 배우 브랜드평판 1위",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-14T22:06:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789763"
+    },
+    {
+     "title": "박진영, 12월 드라마 배우 브랜드평판 1위…신민아·김현주 제쳤다",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-14T21:48:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514072"
     }
    ]
   },
   {
    "keyword": "주식",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T21:08:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T22:02:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
@@ -202,78 +268,26 @@
      "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612101548228640105764"
     }
    ]
-  },
-  {
-   "keyword": "인스타 서비스 장애",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[美증시 특징주] 잘 나가던 메타 돌연 급락…페이스북·인스타 접속장애",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-14T21:12:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1144729"
-    },
-    {
-     "title": "MS·메타 서비스 잇단 장애… 인스타 먹통에 항공편 결항",
-     "press": "segye.com",
-     "publishedAt": "2026-12-14T21:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004183062?sid=101"
-    },
-    {
-     "title": "인스타 먹통·하늘길 마비에 AI 해킹 공습까지…지구촌 덮친 '디지털 스...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014383053?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "택배",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "택배차 출입 막고 \"손수레 써\"…광교 아파트에 기사들 '분통'",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-14T22:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005455304?sid=102"
-    },
-    {
-     "title": "휴머노이드 로봇이 현관 앞까지 택배 배송",
-     "press": "segye.com",
-     "publishedAt": "2026-12-14T21:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004183079?sid=101"
-    },
-    {
-     "title": "해병대, 서북도서에 '드론 택배' 띄운다…식량·의약품 무인 수송",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344801?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1621,
-  "matched": 719,
-  "avgLeadMin": 660,
+  "flagged": 1623,
+  "matched": 720,
+  "avgLeadMin": 658,
   "recent": [
+   {
+    "keyword": "SK하이닉스 2년 연속 수상",
+    "hitKeyword": "SK하이닉스 주가 전망",
+    "hitAt": "2026-12-15T07:30:00+09:00",
+    "leadMin": 2648
+   },
+   {
+    "keyword": "오라클 실적 발표",
+    "hitKeyword": "오라클 시간외 주가 상승",
+    "hitAt": "2026-12-15T07:30:00+09:00",
+    "leadMin": 71
+   },
    {
     "keyword": "조희대 탄핵안 생중계",
     "hitKeyword": "G20 생중계 분열 노출",
@@ -321,18 +335,6 @@
     "hitKeyword": "G20 생중계 분열 노출",
     "hitAt": "2026-12-15T07:00:00+09:00",
     "leadMin": 21
-   },
-   {
-    "keyword": "녹십자MS 폭언 대표 직무정지",
-    "hitKeyword": "녹십자MS 대표 직무정지",
-    "hitAt": "2026-12-15T07:00:00+09:00",
-    "leadMin": 1
-   },
-   {
-    "keyword": "김어준",
-    "hitKeyword": "김어준 이순채 발언",
-    "hitAt": "2026-12-15T06:30:00+09:00",
-    "leadMin": 796
    }
   ]
  }
