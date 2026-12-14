@@ -1,20 +1,558 @@
 {
-  "publishedAt": "2026-12-14T09:41:13.111Z",
+  "publishedAt": "2026-12-14T21:27:19.647Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
     "issues": 18,
     "candidates": 240,
     "niche": 0,
-    "preemption": 16,
+    "preemption": 6,
     "pending": 0
   },
   "freeSample": {
-    "day": "2026-12-14",
+    "day": "2026-12-15",
     "keywords": []
   },
   "rows": [],
   "observations": [
+    {
+      "keyword": "솔트룩스 잡플래닛",
+      "issue": "솔트룩스",
+      "topic": "솔트룩스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 51,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "rising",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 51",
+        "선점 후보 — 경쟁 문서 51건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "솔트룩스가 오픈AI·MS 주도 AI 컨텍스트 표준 협력체에 국내 유일로 합류했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "솔트룩스 잡플래닛 평점·연봉, 국내 유일 AI 표준 합류 기업",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "솔트룩스 잡플래닛 연봉 리뷰는 작성자 직군부터 보면 얘기가 달라지네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "솔트룩스 주가",
+          "searchVolume": 19120,
+          "frame": "generic"
+        },
+        {
+          "keyword": "솔트룩스 채용",
+          "searchVolume": 110,
+          "frame": "generic"
+        },
+        {
+          "keyword": "솔트룩스 연봉",
+          "searchVolume": 100,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "솔트룩스 주가",
+          "searchVolume": 19120,
+          "documentCount": 26119,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "솔트룩스 채용",
+          "searchVolume": 110,
+          "documentCount": 1668,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "솔트룩스 연봉",
+          "searchVolume": 100,
+          "documentCount": 558,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 2,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-14T21:25:39.773Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "이혜영 (1962년)",
+      "issue": "이혜영",
+      "topic": "이혜영",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 8,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 8",
+        "선점 후보 — 경쟁 문서 8건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "이혜영이 전 남편 이상민의 빚을 모르고 이혼한 뒤 30~40억을 대신 갚았다고 밝혔다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "이혜영 (1962년) 배우와 이상민 전처 이혜영 차이 정리",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "이혜영 (1962년) 찾다가 이상민 빚 40억 기사로 넘어오셨다면 사람이 달라요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "이혜영 남편",
+          "searchVolume": 9920,
+          "frame": "generic"
+        },
+        {
+          "keyword": "이혜영 배우 나이",
+          "searchVolume": 340,
+          "frame": "generic"
+        },
+        {
+          "keyword": "이혜영 전남편 이상민",
+          "searchVolume": 220,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "이혜영 남편",
+          "searchVolume": 9920,
+          "documentCount": 10703,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "이혜영 배우 나이",
+          "searchVolume": 340,
+          "documentCount": 6258,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "이혜영 전남편 이상민",
+          "searchVolume": 220,
+          "documentCount": 2264,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "이혜영 이상민 빚",
+          "searchVolume": 120,
+          "documentCount": 1410,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "이혜영 이상민 이혼",
+          "searchVolume": 110,
+          "documentCount": 3905,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 1,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-14T21:25:39.773Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "김미소 치어리더 키",
+      "issue": "김미소 치어리더",
+      "topic": "김미소 치어리더",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 10,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 3,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 10",
+        "선점 후보 — 경쟁 문서 10건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 3건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "김미소 치어리더의 응원 현장 사진이 잇따라 보도됐다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "김미소 치어리더 키 나이 프로필 인스타까지 확인",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "김미소 치어리더 키 댄스 사진만 보고 짐작하면 많이들 헷갈리더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-14T21:25:39.773Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "김미소 치어리더 소속팀",
+      "issue": "김미소 치어리더",
+      "topic": "김미소 치어리더",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 12,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 12",
+        "선점 후보 — 경쟁 문서 12건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "김미소 치어리더의 응원 현장 사진이 잇따라 보도됐다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "김미소 치어리더 소속팀과 프로필, 최근 응원 사진까지 정리",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "김미소 치어리더 소속팀 찾다 보면 사진 기사만 잔뜩 나와서 한참 헤매요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "김미소 치어리더",
+          "searchVolume": 70,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "김미소 치어리더",
+          "searchVolume": 70,
+          "documentCount": 77,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-14T21:25:39.773Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "솔트룩스 블라인드",
+      "issue": "솔트룩스",
+      "topic": "솔트룩스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 110,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "rising",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 110",
+        "선점 후보 — 경쟁 문서 110건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "솔트룩스가 오픈AI·MS 주도 AI 컨텍스트 표준 협력체에 국내 유일로 합류했다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "솔트룩스 블라인드 평판과 연봉, 잡플래닛 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "솔트룩스 블라인드 연봉 글만 보고 지원하면 처우 협의 때 숫자를 다시 보게 돼요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "솔트룩스 주가",
+          "searchVolume": 19120,
+          "frame": "generic"
+        },
+        {
+          "keyword": "솔트룩스 채용",
+          "searchVolume": 110,
+          "frame": "generic"
+        },
+        {
+          "keyword": "솔트룩스 연봉",
+          "searchVolume": 100,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "솔트룩스 주가",
+          "searchVolume": 19120,
+          "documentCount": 26119,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "솔트룩스 채용",
+          "searchVolume": 110,
+          "documentCount": 1668,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "솔트룩스 연봉",
+          "searchVolume": 100,
+          "documentCount": 558,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-14T21:25:39.773Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "김미소 치어리더 나이",
+      "issue": "김미소 치어리더",
+      "topic": "김미소 치어리더",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 25,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 25",
+        "선점 후보 — 경쟁 문서 25건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "김미소 치어리더의 응원 현장 사진이 잇따라 보도됐다",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "김미소 치어리더 나이 키 소속팀 인스타 프로필 정리",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "김미소 치어리더 나이 찾다 보면 인스타 프로필에서 한 번 더 멈추게 돼요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-14T21:25:39.773Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
     {
       "keyword": "래미안원베일리 우편번호",
       "issue": "래미안원베일리",
@@ -70,7 +608,8 @@
       "monetize": null,
       "measuredAt": "2026-12-14T09:40:11.431Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "인티큐브 조형석",
@@ -126,7 +665,8 @@
       "monetize": null,
       "measuredAt": "2026-12-14T09:40:11.431Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "인티큐브 디노티시아",
@@ -182,7 +722,8 @@
       "monetize": null,
       "measuredAt": "2026-12-14T09:40:11.431Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "인티큐브 초봉",
@@ -238,7 +779,8 @@
       "monetize": null,
       "measuredAt": "2026-12-14T09:40:11.431Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "래미안원베일리 비상대피소",
@@ -294,63 +836,8 @@
       "monetize": null,
       "measuredAt": "2026-12-14T09:40:11.431Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "솔트룩스 잡플래닛",
-      "issue": "솔트룩스",
-      "topic": "솔트룩스",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 51,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "rising",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 51",
-        "선점 후보 — 경쟁 문서 51건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 2,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-14T09:40:11.431Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "지식재산처 청년인턴",
@@ -403,7 +890,8 @@
       "monetize": null,
       "measuredAt": "2026-12-14T09:40:11.431Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "인티큐브 상장일자",
@@ -459,63 +947,8 @@
       "monetize": null,
       "measuredAt": "2026-12-14T09:40:11.431Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "솔트룩스 블라인드",
-      "issue": "솔트룩스",
-      "topic": "솔트룩스",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 109,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "rising",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 109",
-        "선점 후보 — 경쟁 문서 109건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-14T09:40:11.431Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "문형배 현재 근황",
@@ -571,7 +1004,8 @@
       "monetize": null,
       "measuredAt": "2026-12-14T09:40:11.431Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "인티큐브 연봉",
@@ -627,7 +1061,8 @@
       "monetize": null,
       "measuredAt": "2026-12-14T09:40:11.431Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "조명우 재산",
@@ -683,7 +1118,8 @@
       "monetize": null,
       "measuredAt": "2026-12-14T09:40:11.431Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "지식재산처 초봉",
@@ -735,7 +1171,8 @@
       "monetize": null,
       "measuredAt": "2026-12-14T09:40:11.431Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "전남 호샤 감독",
@@ -787,7 +1224,8 @@
       "monetize": null,
       "measuredAt": "2026-12-14T09:40:11.431Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "인티큐브 사업자 번호",
@@ -856,7 +1294,8 @@
       "monetize": null,
       "measuredAt": "2026-12-14T09:40:11.431Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "gist 융합신경생리학과",
@@ -908,7 +1347,8 @@
       "monetize": null,
       "measuredAt": "2026-12-14T09:40:11.431Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "우지원 친구 한상수",
@@ -1895,119 +2335,1150 @@
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified",
       "carried": true
-    },
-    {
-      "keyword": "김세진 내과",
-      "issue": "김세진",
-      "topic": "김세진",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 195,
-      "documentCountMeasured": true,
-      "searchVolume": 10,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "검색량 10",
-        "문서수 195",
-        "선점 후보 — 경쟁 문서 195건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 14,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-12T21:24:05.056Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "미니맥스 h3 로컬",
-      "issue": "미니맥스",
-      "topic": "미니맥스",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 98,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 2,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 98",
-        "선점 후보 — 경쟁 문서 98건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 2건 (최근 0건)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 1,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-12T21:24:05.056Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
     }
   ],
   "rejectedCount": 0,
-  "issues": []
+  "issues": [
+    {
+      "issue": "우리들의 발라드2",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "김소연이 파이널에서 최종 우승, 박예승 2위·임바다 3위를 기록했다",
+      "headlines": [
+        {
+          "title": "김소연, '우리들의 발라드2' 최종 우승",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-14T20:00:00.000Z",
+          "link": "https://m.entertain.naver.com/article/003/0014383013"
+        },
+        {
+          "title": "우리들의 발라드 시즌2, 김소연 우승",
+          "press": "bntnews.co.kr",
+          "publishedAt": "2026-12-14T15:52:00.000Z",
+          "link": "https://www.bntnews.co.kr/article/view/bnt202612150003"
+        },
+        {
+          "title": "'우리들의 발라드2' 문근영, 코로나 확진…결승전 불참",
+          "press": "enter.etoday.co.kr",
+          "publishedAt": "2026-12-14T13:14:00.000Z",
+          "link": "https://enter.etoday.co.kr/news/view/306687"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "우리들의 발라드2 탑6",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "우리들의 발라드2 재방송",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "우리들의 발라드2 방청",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "우리들의 발라드2 김소연",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "우리들의 발라드2 박진서",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "우리들의 발라드2 출연진",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "우리들의 발라드2 박예승",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "우리들의 발라드2 콘서트",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "이재명 G20",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "李대통령이 'G20을 다시 위대하게'라고 발언하자 트럼프가 '베리 나이스'로 화답했다",
+      "headlines": [
+        {
+          "title": "李 “북핵 추가 생산 중단도 충분히 협상할 가치 있다”",
+          "press": "segye.com",
+          "publishedAt": "2026-12-14T09:02:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/022/0004182941?sid=100"
+        },
+        {
+          "title": "[전문]李대통령 “G20을 다시 위대하게”…트럼프 “베리 나이스”",
+          "press": "sedaily.com",
+          "publishedAt": "2026-12-14T17:18:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/011/0004692774?sid=100"
+        },
+        {
+          "title": "\"도전 문턱 낮춰야 성장의 길\" 李대통령 G20 발언…트럼프 \"베리 나이스...",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-14T17:17:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005455238?sid=100"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "서울가정법원 대법원장 탄핵",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "서울가정법원 판사들이 대법원장 탄핵에 반대하며 판사회의 유감 표명이 확산됐다",
+      "headlines": [
+        {
+          "title": "서울고법 “대법원장 탄핵소추에 깊은 우려와 유감”",
+          "press": "munhwa.com",
+          "publishedAt": "2026-12-14T09:33:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/021/0002839974?sid=100"
+        },
+        {
+          "title": "서울고법 판사들 “대법원장 탄핵소추에 깊은 우려”(종합)",
+          "press": "biz.chosun.com",
+          "publishedAt": "2026-12-14T09:21:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/366/0001211588?sid=102"
+        },
+        {
+          "title": "성찰론은 빠졌다…'曺 탄핵소추' 판사회의서 유감 표명 확산",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-14T12:49:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014382843?sid=102"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "효연",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "'계약결혼' 시애틀 부부 정환·유진의 마지막 작별 인사에 효연이 울컥했다",
+      "headlines": [
+        {
+          "title": "'계약결혼' 시애틀 부부 정환·유진, 마지막 작별 인사…효연도 울컥",
+          "press": "enews.imbc.com",
+          "publishedAt": "2026-12-14T04:20:00.000Z",
+          "link": "https://m.entertain.naver.com/article/408/0000331156"
+        },
+        {
+          "title": "'계약결혼' 정환·유진, 마지막 인사에 효연 울컥…\"칫솔조차 다 버렸다...",
+          "press": "etoday.co.kr",
+          "publishedAt": "2026-12-14T06:30:00.000Z",
+          "link": "https://www.etoday.co.kr/news/view/2660616"
+        },
+        {
+          "title": "소녀시대 효연, 베트남서 뽐낸 비키니 자태…허리가 한줌",
+          "press": "newsen.com",
+          "publishedAt": "2026-12-13T07:40:00.000Z",
+          "link": "https://m.entertain.naver.com/article/609/0001196881"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "소녀시대 효연",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "효연 데뷔초",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "효연 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "효연 칼국수집",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "효연 옷",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "효연 샐러드젤리",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "효연 목걸이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "효연 니트",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "효연 베트남 여행",
+          "reason": "비키니 사진 장소·일정 궁금증",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "1호선 창동 운행",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "사다리차 전도로 1호선 창동~의정부역 운행이 중단됐다가 재개됐다",
+      "headlines": [
+        {
+          "title": "의정부∼창동역 지하철 1호선 운행중지…사다리차 전도",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-14T08:49:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016498520?sid=102"
+        },
+        {
+          "title": "사다리차 전도…1호선 창동~의정부역 양방향 운행 중단",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-14T08:43:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014382638?sid=102"
+        },
+        {
+          "title": "코레일, 사다리차 전도로 1호선 창동~의정부역 운행 중단",
+          "press": "imnews.imbc.com",
+          "publishedAt": "2026-12-14T09:14:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/214/0001542044?sid=101"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "오현규",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "오현규가 후반 교체 투입돼 2골 1도움으로 베식타시 6-2 대승을 이끌었다",
+      "headlines": [
+        {
+          "title": "[오피셜]베식타스 깜짝 '공식발표', '韓 국가대표 공격수' 오현규 날벼락...",
+          "press": "sportschosun.com",
+          "publishedAt": "2026-12-14T06:45:00.000Z",
+          "link": "https://m.sports.naver.com/wfootball/article/076/0004475055"
+        },
+        {
+          "title": "'韓 국가대표' 오현규가 또 해냈다!…2G 연속 교체 출전해 멀티골 폭발...",
+          "press": "interfootball.co.kr",
+          "publishedAt": "2026-12-14T19:35:00.000Z",
+          "link": "https://m.sports.naver.com/wfootball/article/413/0000228188"
+        },
+        {
+          "title": "[오피셜] ‘韓 축구 초대박’ 오현규·양현준 이어 역대 세 번째 리그컵...",
+          "press": "goal.com",
+          "publishedAt": "2026-12-13T23:23:00.000Z",
+          "link": "https://m.sports.naver.com/wfootball/article/216/0000144374"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "오현규 연봉",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오현규 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오현규 데블스플랜",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "축구선수 오현규",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오현규 이적",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오현규 토트넘",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오현규 추어탕",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오현규 키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "오현규 선발 출전",
+          "reason": "연속 교체 멀티골 후 선발 기용 여부",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "오현규 득점 순위",
+          "reason": "멀티골로 리그 순위 변동 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "오현규 대표팀 발탁",
+          "reason": "활약에 따른 대표팀 입지 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "오현규 리그컵 일정",
+          "reason": "리그컵 기록 이후 다음 라운드 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "미국 정부 AI",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "미국 정부기관 80여곳이 AI 해킹을 당했고 NASA·핵 연구시설도 표적이 됐다",
+      "headlines": [
+        {
+          "title": "李 G20서 \"AI 넘어 SI가 저성장 반전 열쇠\"…트럼프 규제 개혁도 호평",
+          "press": "imaeil.com",
+          "publishedAt": "2026-12-14T17:21:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/088/0001045860?sid=100"
+        },
+        {
+          "title": "미중 정상회담 코앞…中, 美 양자컴퓨팅 수출통제 등에 반발",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-14T14:13:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016498751?sid=104"
+        },
+        {
+          "title": "MS 사장 \"AI, 통제 능력보다 빠르게 진화…새 의회 규제 속도 내야\"",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-13T22:13:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005454698?sid=104"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "송혜교의 강렬한 비하인드컷",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "송혜교가 공주풍 드레스부터 란제리룩까지 소화한 B컷을 공개했다",
+      "headlines": [
+        {
+          "title": "한소희, 가죽 재킷+스타킹으로 퇴폐미 폭발…송혜교도 반한 비주얼 [RE:...",
+          "press": "tvreport.co.kr",
+          "publishedAt": "2026-07-19T02:31:00.000Z",
+          "link": "https://m.entertain.naver.com/article/213/0001394739"
+        },
+        {
+          "title": "송혜교, ‘소라게’는 돌아오는 거야",
+          "press": "heraldmuse.com",
+          "publishedAt": "2026-06-17T07:11:00.000Z",
+          "link": "https://m.entertain.naver.com/article/112/0003798817"
+        },
+        {
+          "title": "송혜교, 지저분한 거울 셀카 얼빡샷→잔디 드러누워도 굴욕 제로네",
+          "press": "sportschosun.com",
+          "publishedAt": "2026-05-16T13:31:00.000Z",
+          "link": "https://m.entertain.naver.com/article/076/0004406063"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "김미소 치어리더",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "김미소 치어리더의 응원 현장 사진이 잇따라 보도됐다",
+      "headlines": [
+        {
+          "title": "[사진] 김미소 치어리더, 상큼 발랄",
+          "press": "osen.co.kr",
+          "publishedAt": "2026-12-14T14:05:00.000Z",
+          "link": "https://m.sports.naver.com/basketball/article/109/0005653511"
+        },
+        {
+          "title": "[포토] 김미소 치어리더 '사랑스러워'",
+          "press": "rookie.co.kr",
+          "publishedAt": "2026-11-29T08:04:00.000Z",
+          "link": "https://m.sports.naver.com/basketball/article/398/0000105972"
+        },
+        {
+          "title": "[사진] 김미소 치어리더, 신나게",
+          "press": "osen.co.kr",
+          "publishedAt": "2026-12-14T14:05:00.000Z",
+          "link": "https://m.sports.naver.com/basketball/article/109/0005653513"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "김미소",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "김미소 치어리더 유튜브",
+          "reason": "개인 채널 활동 여부 궁금증",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "김미소 치어리더 경력",
+          "reason": "주목도 상승에 이력 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "이혜영",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "이혜영이 전 남편 이상민의 빚을 모르고 이혼한 뒤 30~40억을 대신 갚았다고 밝혔다",
+      "headlines": [
+        {
+          "title": "“김밥으로 끼니 때웠다”…이혜영, 전 남편 빚 40억원 대신 갚아준 이...",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-14T06:03:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005777543?sid=103"
+        },
+        {
+          "title": "이혜영, 30~40억 갚은 사연…\"나도 빚 있는지도 모르고 이혼했다\"",
+          "press": "fnnews.com",
+          "publishedAt": "2026-12-14T06:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/014/0005618861?sid=103"
+        },
+        {
+          "title": "이혜영 \"이상민 빚 모르고 이혼…30~40억 대신 갚아\"",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-14T06:17:00.000Z",
+          "link": "https://m.entertain.naver.com/article/003/0014382085"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "이혜영 배우",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이혜영 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이혜영 부재훈",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이혜영 리즈",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "배우 이혜영",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이혜영 자녀",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이혜영 사주",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이혜영 가수",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "이혜영 건강",
+          "reason": "빚 갚느라 아픈 듯 발언에 걱정",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "이혜영 출연 프로그램",
+          "reason": "발언이 나온 방송 다시보기 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "제미나이 에이전트",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "rising",
+      "isHot": true,
+      "why": "구글이 개인용 AI 에이전트를 한국 등 4개국에 우선 무료 공개했다",
+      "headlines": [
+        {
+          "title": "구글, 개인용 AI 에이전트 무료 공개…한국 등 4개국 우선 출시",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-14T17:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016498812?sid=104"
+        },
+        {
+          "title": "구글도 AI 비서 출격…글로벌 빅4, 韓서 진검승부",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-14T19:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005365689?sid=105"
+        },
+        {
+          "title": "“이 직원은 시키지않아도 알아서 일합니다”…구글의 AI비서 무료공개",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-14T17:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005777823?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "제미나이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "제미나이 에이전트 한도",
+          "reason": "무료 공개 후 사용 제한 궁금증",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "제미나이 에이전트 유료",
+          "reason": "무료 이후 유료 전환 여부",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "구글",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "구글이 개인용 AI 에이전트를 무료 공개하고 AI 안경에 카카오톡이 탑재됐다",
+      "headlines": [
+        {
+          "title": "구글, 개인용 AI 에이전트 무료 공개…한국 등 4개국 우선 출시",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-14T17:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016498812?sid=104"
+        },
+        {
+          "title": "폰도 안 꺼냈는데 카톡 답장까지 척척…삼성·구글의 '야심작'",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-14T02:10:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005365346?sid=105"
+        },
+        {
+          "title": "구글, 한국 등 4개국서 개인용 AI 에이전트 무료 공개",
+          "press": "news.kbs.co.kr",
+          "publishedAt": "2026-12-14T18:58:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/056/0012313167?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "구글 제미나이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 번역기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 영국",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 클래스룸",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 원",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 폼",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 홈",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "구글 주가 전망",
+          "reason": "AI 신제품 발표 후 투자 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "스카이다이브",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "dead",
+      "isHot": false,
+      "why": "오픈AI가 음성으로 마우스·키보드를 조종하는 '스카이다이브'를 공개했다",
+      "headlines": [
+        {
+          "title": "\"말만 하면 마우스·키보드 조종\"…오픈AI, '스카이다이브' 공개",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-14T19:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016498839?sid=104"
+        },
+        {
+          "title": "말로 시키면 챗GPT가 컴퓨터 조작…메일 쓰고 영상 편집까지",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-14T19:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005777825?sid=105"
+        },
+        {
+          "title": "“음성으로 마우스·키보드 조종”…오픈AI, ‘스카이다이브’ 공개",
+          "press": "news.kbs.co.kr",
+          "publishedAt": "2026-12-14T19:09:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/056/0012313175?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "스카이다이브 하와이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "스카이다이브 호주",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "스카이다이브 트랜스포머",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "스카이다이브 출시일",
+          "reason": "공개 후 실제 사용 가능 시점",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "스카이다이브 요금제",
+          "reason": "무료·유료 이용 조건 궁금증",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "스카이다이브 보안",
+          "reason": "PC 직접 조작에 따른 우려",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "스카이다이브 맥",
+          "reason": "지원 운영체제 확인 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "오픈AI",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "AI 지시대로 경찰에 신고한 초등생 사례와 구글 AI 에이전트 공개가 화제다",
+      "headlines": [
+        {
+          "title": "[단독]“엄마가 김치 강요”… AI가 하라는대로 경찰에 신고한 초등생",
+          "press": "donga.com",
+          "publishedAt": "2026-12-14T19:34:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/020/0003769799?sid=102"
+        },
+        {
+          "title": "구글, 개인용 AI 에이전트 무료 공개…한국 등 4개국 우선 출시",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-14T17:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016498812?sid=104"
+        },
+        {
+          "title": "구글도 AI 비서 출격…글로벌 빅4, 韓서 진검승부",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-14T19:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005365689?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "오픈ai 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 상장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 대표",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 종류",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 실적",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai ceo",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 매출",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "오픈AI 상장일",
+          "reason": "증시 입성 전망 보도에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "오픈AI 신모델",
+          "reason": "잇단 공개 후 다음 발표 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "GPT-6.3 아스트라",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "dead",
+      "isHot": false,
+      "why": "오픈AI가 하루 이상 자율 작업하는 'GPT-6.3 아스트라'를 공개했다",
+      "headlines": [
+        {
+          "title": "24시간 자율작업·최강 가성비…3주만에 내놓은 GPT-6.3 ‘충격성능’",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-12T22:14:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005777001?sid=105"
+        },
+        {
+          "title": "챗GPT, 내년 증시 입성 성공할까",
+          "press": "magazine.hankyung.com",
+          "publishedAt": "2026-12-13T00:17:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/050/0000114460?sid=101"
+        },
+        {
+          "title": "오픈AI, 새 AI 'GPT-6.3 아스트라' 공개…\"하루 이상 자율 작업\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-11T20:40:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016495019?sid=104"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "LG CNS",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "rising",
+      "isHot": true,
+      "why": "클라우드 운영 LG CNS에서 임직원 정보 유출 가능성이 제기됐다",
+      "headlines": [
+        {
+          "title": "[LG CNS 보안 현주소]㊤ 매출 6.6% 늘 때 보안 30% 늘었다",
+          "press": "bloter.net",
+          "publishedAt": "2026-12-14T07:06:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/293/0000094745?sid=105"
+        },
+        {
+          "title": "[단독]‘클라우드 운영’ LG CNS, 임직원 정보 유출 가능성",
+          "press": "donga.com",
+          "publishedAt": "2026-12-13T19:34:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/020/0003769500?sid=101"
+        },
+        {
+          "title": "LG CNS, 대법원 전자결제 사업 2년 더 맡는다",
+          "press": "newspim.com",
+          "publishedAt": "2026-12-14T02:20:00.000Z",
+          "link": "https://www.newspim.com/news/view/20261214000536"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "lg cns 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg cns 해킹",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg cns 채용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg cns 연봉",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg cns 본사",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg cns 보안",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg cns vdi",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg cns 클라우드",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "LG CNS 공식사과",
+          "reason": "유출 의혹 후 회사 대응 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "LG CNS 과징금",
+          "reason": "개인정보 유출 제재 수위 궁금증",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "솔트룩스",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "rising",
+      "isHot": true,
+      "why": "솔트룩스가 오픈AI·MS 주도 AI 컨텍스트 표준 협력체에 국내 유일로 합류했다",
+      "headlines": [
+        {
+          "title": "솔트룩스, 글로벌 AI 에이전트 데이터 호환 컨소시엄 합류",
+          "press": "digitaltoday.co.kr",
+          "publishedAt": "2026-12-14T06:56:00.000Z",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722440"
+        },
+        {
+          "title": "솔트룩스, 오픈AI·MS 주도 'AI 컨텍스트 표준' 협력체 합류",
+          "press": "economist.co.kr",
+          "publishedAt": "2026-12-14T06:57:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/243/0000107163?sid=105"
+        },
+        {
+          "title": "솔트룩스, 글로벌 AI 표준화 동참…기업용 AI 시장 정조준",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-14T07:40:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006425124?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "솔트룩스 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "솔트룩스 기업정보",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "솔트룩스 주가 전망",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "솔트룩스 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "솔트룩스 양자",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "솔트룩스 관련주",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "솔트룩스 목표주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "솔트룩스 연봉",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "솔트룩스 수혜",
+          "reason": "표준 합류에 따른 사업 효과 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "솔트룩스 실적발표",
+          "reason": "기업용 AI 시장 성과 확인 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "솔트룩스 신사업",
+          "reason": "글로벌 협력 후 사업 확장 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "솔트룩스 외국인 매수",
+          "reason": "호재 이후 수급 변화 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "앤트로픽",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "declining",
+      "isHot": false,
+      "why": "앤트로픽 CEO가 AI로 인한 인류 멸종 가능성이 10%보다 훨씬 낮다고 밝혔다",
+      "headlines": [
+        {
+          "title": "국내 4개사가 '클로드' 재판매…한글 계약에 원화 결제도 가능",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-14T21:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016498868?sid=105"
+        },
+        {
+          "title": "\"10년 안에 인류 멸망?\"…'클로드 아버지'가 내놓은 답변",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-14T12:04:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005365657?sid=105"
+        },
+        {
+          "title": "AI가 인류 멸종 시킨다?…앤트로픽 창업자 “가능성 10% 미만”",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-14T12:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005777803?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "앤트로픽 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 ceo",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 클로드",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 상장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 대표",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 etf",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 공모가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "앤트로픽 상장일",
+          "reason": "IPO 기대감 지속",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    }
+  ]
 }
