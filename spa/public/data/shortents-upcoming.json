@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T02:31:24.188Z",
+ "builtAt": "2026-12-14T02:41:27.656Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,135 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 29,
  "candidates": [
   {
-   "keyword": "행안위 한준호 청문보고서 채택",
+   "keyword": "소비자중심경영 연속 인증",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 95,
-   "recent20": 28,
-   "press": 62,
-   "firstArticleAt": "2026-12-14T01:19:00.000Z",
+   "articles90": 83,
+   "recent20": 13,
+   "press": 61,
+   "firstArticleAt": "2026-12-14T01:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "민심 귀닫은 與…‘韓 청문보고서’ 결국 강행",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-14T02:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736672?sid=100"
+     "title": "종근당, 소비자중심경영 7회 연속 인증…명예의전당 등재",
+     "press": "newslock.co.kr",
+     "publishedAt": "2026-12-14T02:38:00.000Z",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142446"
     },
     {
-     "title": "장동혁, 한준호 청문보고서 채택에 \"與, 이제 국민 눈치도 안 살펴\"",
+     "title": "고객 불만 커지기 전에 잡는다…코웨이 CCM 3회 연속 지정",
      "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-14T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561365?sid=100"
+     "publishedAt": "2026-12-14T02:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561373?sid=101"
     },
     {
-     "title": "한준호 행안부 장관 후보자 청문보고서 채택",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-14T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549169?sid=101"
+     "title": "종근당, 소비자중심경영(CCM) 명예의전당 선정",
+     "press": "medicaltimes.com",
+     "publishedAt": "2026-12-14T02:36:00.000Z",
+     "link": "https://www.medicaltimes.com/Main/News/InformView.html?ID=11724&ref=naverpc"
     }
    ]
   },
   {
-   "keyword": "소비자중심경영 지정",
+   "keyword": "한준호 청문보고서 채택",
    "sources": [
-    "nate"
+    "signal.bz",
+    "nate",
+    "daum"
    ],
-   "articles90": 81,
-   "recent20": 30,
-   "press": 61,
-   "firstArticleAt": "2026-12-14T01:39:00.000Z",
+   "articles90": 65,
+   "recent20": 27,
+   "press": 44,
+   "firstArticleAt": "2026-12-14T02:02:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "野 \"국민은 한준호 부적격…권력자가 찍으면 장관 되나\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-14T02:40:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781079"
+    },
+    {
+     "title": "靑 '하트 문자 관계자설' 부인…\"한준호 임명 위해 사전조치 취한 적 없...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-14T02:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003166092?sid=100"
+    },
+    {
+     "title": "국힘, 민주당 '한준호 보고서 채택'에 \"국민 눈치도 안봐\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-14T02:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219883?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이상민 상고심 선고",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 40,
+   "recent20": 25,
+   "press": 37,
+   "firstArticleAt": "2026-12-14T01:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "신한라이프·미래에셋생명·흥국화재, '소비자중심경영' 연속 지정",
-     "press": "sateconomy.co.kr",
-     "publishedAt": "2026-12-14T02:30:00.000Z",
-     "link": "https://sateconomy.co.kr/news/view/1065578277851890"
+     "title": "‘단전·단수 지시’ 이상민 전 장관 징역 9년 확정…내란 사건 첫 대법...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-14T02:40:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612141133526473"
     },
     {
-     "title": "[뉴스워커_코웨이] 렌탈 명의 이전 4일에서 1일로…소비자중심경영 3회...",
-     "press": "newsworker.co.kr",
-     "publishedAt": "2026-12-14T02:30:00.000Z",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=519449"
+     "title": "[속보]‘언론사 단전·단수’ 이상민 前장관, 대법서 징역 9년 확정",
+     "press": "donga.com",
+     "publishedAt": "2026-12-14T02:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769557?sid=102"
     },
     {
-     "title": "종근당, 소비자중심경영 명예의 전당 선정…CCM 7회 연속 인증",
-     "press": "1conomynews.co.kr",
-     "publishedAt": "2026-12-14T02:30:00.000Z",
-     "link": "https://www.1conomynews.co.kr/news/articleView.html?idxno=52076"
+     "title": "이상민 전 행안장관 징역 9년 확정…내란 재판 첫 대법원 결론",
+     "press": "hg-times.com",
+     "publishedAt": "2026-12-14T02:40:00.000Z",
+     "link": "https://www.hg-times.com/news/articleView.html?idxno=307881"
+    }
+   ]
+  },
+  {
+   "keyword": "현대차 전기차 생태계 강화",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 46,
+   "recent20": 7,
+   "press": 37,
+   "firstArticleAt": "2026-12-14T02:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대차·기아, 산업부·KAMA와 전기차 생태계 경쟁력 강화 협약 체결",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-12-14T02:40:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448608"
+    },
+    {
+     "title": "현대차·기아, 전기차 생태계 경쟁력 강화…정부·업계와 맞손",
+     "press": "ezyeconomy.com",
+     "publishedAt": "2026-12-14T02:40:00.000Z",
+     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242817"
+    },
+    {
+     "title": "현대차·기아, 전기차 구매 부담 낮춘다…정부·현대차 자율주행 생태계...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-14T02:38:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9547"
     }
    ]
   },
@@ -80,62 +146,94 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 47,
+   "articles90": 36,
    "recent20": 8,
-   "press": 47,
-   "firstArticleAt": "2026-12-14T01:02:00.000Z",
+   "press": 36,
+   "firstArticleAt": "2026-12-14T01:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[뉴스워커_LG전자] 피지컬 AI 로봇 상용화 속도…글로벌 AI 안전 인증 획...",
-     "press": "newsworker.co.kr",
-     "publishedAt": "2026-12-14T02:30:00.000Z",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=519431"
+     "title": "LG전자, '클로이드' 상용화 성큼...피지컬 AI 기술 글로벌 안전 인증 획...",
+     "press": "womentimes.co.kr",
+     "publishedAt": "2026-12-14T02:36:00.000Z",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108789"
     },
     {
-     "title": "LG전자, 로봇 AI 안전성 세계 첫 인증…송시용, 로봇 상용화 선봉에",
-     "press": "peoplewatch.co.kr",
-     "publishedAt": "2026-12-14T02:24:00.000Z",
-     "link": "https://www.peoplewatch.co.kr/article/view/ppw202612140012"
+     "title": "LG전자, '피지컬 AI' 글로벌 안전 인증 획득…로봇 사업 가속",
+     "press": "it-b.co.kr",
+     "publishedAt": "2026-12-14T02:34:00.000Z",
+     "link": "https://www.it-b.co.kr/news/articleView.html?idxno=91116"
     },
     {
-     "title": "LG전자, 로봇 피지컬 AI 안전 인증 첫 획득..클로이드 美 공장 실증 데이...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-14T02:24:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636014"
+     "title": "LG전자, '시각·언어 이해' 피지컬 AI 안전 인증 획득",
+     "press": "koreastocknews.com",
+     "publishedAt": "2026-12-14T02:32:00.000Z",
+     "link": "http://www.koreastocknews.com/news/articleView.html?idxno=122837"
     }
    ]
   },
   {
-   "keyword": "이상민 전 장관 선고",
+   "keyword": "유승민 딸 교수채용 청탁",
    "sources": [
     "daum"
    ],
-   "articles90": 44,
-   "recent20": 40,
-   "press": 37,
-   "firstArticleAt": "2026-12-14T01:09:00.000Z",
+   "articles90": 29,
+   "recent20": 4,
+   "press": 25,
+   "firstArticleAt": "2026-12-14T01:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'언론사 단전·단수 지시' 이상민, 상고심도 징역 9년…내란 사건 첫 확...",
-     "press": "ajunews.com",
+     "title": "감사원 \"유승민 딸, 교수 임용 1차 심사에서 6위→2위로\"",
+     "press": "ytn.co.kr",
      "publishedAt": "2026-12-14T02:30:00.000Z",
-     "link": "https://www.ajunews.com/view/20261214112221766"
+     "link": "https://n.news.naver.com/mnews/article/052/0002446395?sid=100"
     },
     {
-     "title": "[속보]'언론사 단전·단수' 이상민 징역 9년 확정…내란 혐의 첫 확정판...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-14T02:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123558?sid=102"
+     "title": "“유승민 딸 인천대 채용…청탁금지법 위반”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-14T02:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736674?sid=100"
     },
     {
-     "title": "'내란 중요임무 종사' 이상민 전 행안부 장관 징역 9년 확정",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-14T02:30:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030625"
+     "title": "유승민 \"감사원, 앞뒤 안 맞아...기획된 정치 보복\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-14T02:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446393?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "홍익표 통일부 장관 청문회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 81,
+   "recent20": 38,
+   "press": 22,
+   "firstArticleAt": "2026-12-14T02:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 인사청문회 출석한 홍익표 장관 후보자",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-14T02:40:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457269"
+    },
+    {
+     "title": "홍익표 \"북한은 적국, DMZ 폭발사고는 도발\"..남북연합 통일 필요",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-14T02:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005618728?sid=100"
+    },
+    {
+     "title": "\"김정은 만세 외쳐도 통과냐\"…홍익표 청문회서 여야 고성 충돌",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-14T02:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016497352?sid=100"
     }
    ]
   },
@@ -144,10 +242,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 31,
-   "recent20": 6,
-   "press": 26,
-   "firstArticleAt": "2026-12-14T01:02:00.000Z",
+   "articles90": 25,
+   "recent20": 4,
+   "press": 21,
+   "firstArticleAt": "2026-12-14T01:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,177 +270,88 @@
    ]
   },
   {
-   "keyword": "홍익표 인사청문회",
+   "keyword": "함덕주 키움 2년 계약",
    "sources": [
     "daum"
    ],
-   "articles90": 70,
-   "recent20": 33,
-   "press": 25,
-   "firstArticleAt": "2026-12-14T01:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "생각에 잠긴 홍익표 통일부 장관 후보자",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-14T02:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003166078?sid=100"
-    },
-    {
-     "title": "답변하는 홍익표 통일부 장관 후보자",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-14T02:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003166079?sid=100"
-    },
-    {
-     "title": "여야 ‘홍익표 인사청문회’서도 탄핵 공방",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-14T02:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736675?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한미 국방장관 회담",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 27,
-   "recent20": 3,
-   "press": 25,
-   "firstArticleAt": "2026-12-14T01:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강신철 취임 후 첫 방미…15일 헤그세스 美국방장관과 회담",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-14T02:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454884?sid=100"
-    },
-    {
-     "title": "강신철 국방장관, 미국 헤그세스와 전작권·핵잠 조율",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-14T02:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001167801?sid=100"
-    },
-    {
-     "title": "‘전작권 담판’ 강신철, 헤그세스와 미 펜타곤서 한ㆍ미 국방장관 회담",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T02:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572298?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "강신철 미국 방문",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 24,
-   "recent20": 3,
-   "press": 24,
-   "firstArticleAt": "2026-12-14T01:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강신철 취임 후 첫 방미…15일 헤그세스 美국방장관과 회담",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-14T02:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454884?sid=100"
-    },
-    {
-     "title": "강신철 국방장관, 미국 헤그세스와 전작권·핵잠 조율",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-14T02:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001167801?sid=100"
-    },
-    {
-     "title": "‘전작권 담판’ 강신철, 헤그세스와 미 펜타곤서 한ㆍ미 국방장관 회담",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T02:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572298?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "최고위원회의 장동혁 대표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 42,
-   "recent20": 4,
-   "press": 23,
-   "firstArticleAt": "2026-12-14T01:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장동혁 \"중학생까지 규탄 대열…쓰레기 탄핵안 '즉각' 기각해야\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-14T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454892?sid=100"
-    },
-    {
-     "title": "장동혁, 헌재에 \"李정권 폭주 바로잡을 1차 책임… 탄핵안 기각해야\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-14T02:24:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457255"
-    },
-    {
-     "title": "장동혁, 중·고교까지 번진 시국선언에 “민심 화약고에 불 질러”",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-14T02:16:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261214500301"
-    }
-   ]
-  },
-  {
-   "keyword": "유승민 딸 교수 청탁 의혹",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 19,
-   "recent20": 4,
+   "articles90": 20,
+   "recent20": 10,
    "press": 18,
-   "firstArticleAt": "2026-12-14T01:05:00.000Z",
+   "firstArticleAt": "2026-12-14T02:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“유승민 딸 인천대 채용…청탁금지법 위반”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-14T02:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736674?sid=100"
+     "title": "함덕주, LG 떠나 키움 히어로즈 입단…2년 총액 12억원",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-14T02:36:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789671"
     },
     {
-     "title": "감사원 “유승민 딸 교수 채용 점수 재산정하면 2위→6위”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-14T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211471?sid=102"
+     "title": "키움, '옵트아웃' 좌완 불펜 함덕주 영입…2년 총액 12억원에 계약",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T02:35:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/003/0014381442"
     },
     {
-     "title": "유승민 딸 유담 인천대 교수임용 청탁금지법 위반...감사원 감사",
-     "press": "hbnpress.com",
-     "publishedAt": "2026-12-14T02:18:00.000Z",
-     "link": "https://hbnpress.com/news/view/1065578986668617"
+     "title": "'샐러리캡 하한선 위반 위기' 키움, 좌완 함덕주 영입…2년 최대 12억",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-14T02:32:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945299"
+    }
+   ]
+  },
+  {
+   "keyword": "가덕도신공항 안전관리 강화",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 15,
+   "firstArticleAt": "2026-12-14T02:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "가덕도신공항, 설계부터 안전 관리…국토부ㆍ공단ㆍ국토안전관리원 맞...",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-14T02:22:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612140931122710124"
+    },
+    {
+     "title": "가덕도신공항, 설계 단계부터 국토안전관리원 기술지원 받는다",
+     "press": "busan.com",
+     "publishedAt": "2026-12-14T02:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411656?sid=101"
+    },
+    {
+     "title": "국토부, “가덕도신공항 설계 단계부터 안전 확보에 최선”",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-14T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163889?sid=101"
     }
    ]
   },
   {
    "keyword": "이재명, CNBC 인터뷰",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 14,
-   "recent20": 2,
+   "recent20": 3,
    "press": 12,
-   "firstArticleAt": "2026-12-14T01:06:00.000Z",
+   "firstArticleAt": "2026-12-14T01:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령, 美 CNBC 인터뷰서 \"한국 증시 저평가, 지금 가장 저렴\"",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-12-14T02:38:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=564330"
+    },
     {
      "title": "이재명 대통령 \"한반도 비핵화는 포기 못할 장기 과제…단기적으론 핵 ...",
      "press": "widedaily.com",
@@ -354,12 +363,38 @@
      "press": "widedaily.com",
      "publishedAt": "2026-12-14T02:24:00.000Z",
      "link": "https://www.widedaily.com/news/articleView.html?idxno=306329"
+    }
+   ]
+  },
+  {
+   "keyword": "주우재 첫 EP 발매!",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-14T01:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "주우재, 본업 하나 더 추가요…18일 ‘마이 시트’로 가수 데뷔",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-14T02:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546718"
     },
     {
-     "title": "이재명 대통령 “지금이 한국 주식 가장 싸게 살 때일 수도”",
-     "press": "ddaily.co.kr",
-     "publishedAt": "2026-12-14T01:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/138/0002251972?sid=101"
+     "title": "주우재, 진짜 가수 된다…18일 첫 EP '마이 시트' 발매",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T02:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009343241"
+    },
+    {
+     "title": "장난처럼 시작했는데 진짜 가수 됐다…주우재, 18일 첫 EP 발매",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-14T02:02:00.000Z",
+     "link": "https://www.viva100.com/article/20261214500503"
     }
    ]
   },
@@ -368,13 +403,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-14T01:08:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-14T01:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[오늘 트럼프는] \"이란전 끝내려 추가 공격할 수도…민주당은 비애국적...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T02:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009343367?sid=104"
+    },
     {
      "title": "주요국 정상들 트럼프 리조트 집결…미중 무역휴전 연장 주목",
      "press": "biz.heraldcorp.com",
@@ -386,86 +427,105 @@
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-14T02:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005855927?sid=104"
-    },
-    {
-     "title": "엔비디아 사태가 복병 될까… 관세 휴전 만료 앞두고 만나는 트럼프·시...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-14T01:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211456?sid=104"
     }
    ]
   },
   {
-   "keyword": "김상환 소장 출근",
+   "keyword": "대구지법 전체 판사회의",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-14T01:02:00.000Z",
+   "articles90": 16,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-14T01:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김상환 헌재소장, '曺탄핵' 질문에 침묵…재판관회의서 전담팀 논의",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-14T02:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195406?sid=100"
+     "title": "'조희대 탄핵' 판사들 반발 확산…춘천지법도 16일 판사회의",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-14T02:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004219867?sid=102"
     },
     {
-     "title": "[헤럴드pic] 출근하는 김상환 헌법재판소장",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-14T02:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736640?sid=102"
+     "title": "대구지법 판사회의 개최",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-14T02:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016497284?sid=102"
     },
     {
-     "title": "‘조희대 탄핵안 발의’ 與의원 친동생 김상환 헌재소장, 출근길 묵묵부...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-14T02:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211463?sid=102"
+     "title": "대구지법 탄핵 가결 후 첫 전체 판사회의…논의 결과 주목",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-14T02:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001891069?sid=102"
     }
    ]
   },
   {
    "keyword": "12월 14일",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 5,
-   "recent20": 5,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T02:22:00.000Z",
+   "articles90": 4,
+   "recent20": 4,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T02:28:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "[더존비즈온 사태] 12월14일 현황... 대성건설·한국나가세·대우에스티...",
-     "press": "boannews.com",
-     "publishedAt": "2026-12-14T02:28:00.000Z",
-     "link": "https://www.boannews.com/news/articleView.html?idxno=147979"
+     "title": "[이시각헤드라인] 12월 14일 뉴스센터",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-14T02:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936017?sid=102"
     },
     {
-     "title": "현대글로비스, 12월 항공화물운송 브랜드평판 1위",
-     "press": "klnews.co.kr",
-     "publishedAt": "2026-12-14T02:26:00.000Z",
-     "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323990"
+     "title": "한시련 제작 화면해설방송 주간 편성안내(12월 14일~20일)",
+     "press": "ablenews.co.kr",
+     "publishedAt": "2026-12-14T02:38:00.000Z",
+     "link": "https://www.ablenews.co.kr/news/articleView.html?idxno=235273"
     },
     {
-     "title": "[단신] 캐시워크 돈버는 퀴즈 12월14일 11시 정답 확인",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T02:26:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300444"
+     "title": "[표] 조달청 방출 가격(12월 14일)",
+     "press": "snmnews.com",
+     "publishedAt": "2026-12-14T02:38:00.000Z",
+     "link": "http://www.snmnews.com/news/articleView.html?idxno=578682"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1449,
-  "matched": 623,
-  "avgLeadMin": 573,
+  "flagged": 1455,
+  "matched": 626,
+  "avgLeadMin": 568,
   "recent": [
+   {
+    "keyword": "김선근 아나운서",
+    "hitKeyword": "김선근 배달 알바",
+    "hitAt": "2026-12-14T11:30:00+09:00",
+    "leadMin": 180
+   },
+   {
+    "keyword": "정년 65세 늘리면 이득",
+    "hitKeyword": "한은 65세 정년 연구",
+    "hitAt": "2026-12-14T11:30:00+09:00",
+    "leadMin": 180
+   },
+   {
+    "keyword": "김선근 인간극장 7억 빚",
+    "hitKeyword": "김선근 배달 알바",
+    "hitAt": "2026-12-14T11:30:00+09:00",
+    "leadMin": 160
+   },
+   {
+    "keyword": "김상수 18억 계약",
+    "hitKeyword": "KT 김상수 FA 계약",
+    "hitAt": "2026-12-14T11:30:00+09:00",
+    "leadMin": 29
+   },
    {
     "keyword": "김민수, 레인저스 리그컵 우승",
     "hitKeyword": "김민수 리그컵 우승",
@@ -501,30 +561,6 @@
     "hitKeyword": "범죄도시5 2027년 개봉",
     "hitAt": "2026-12-14T10:30:00+09:00",
     "leadMin": 9
-   },
-   {
-    "keyword": "김수민 고아성 저격 사과",
-    "hitKeyword": "김수민 고아성 저격 사과",
-    "hitAt": "2026-12-14T10:30:00+09:00",
-    "leadMin": 9
-   },
-   {
-    "keyword": "이원석 5년 전 이혼 고백",
-    "hitKeyword": "이원석 동안 비결",
-    "hitAt": "2026-12-14T10:00:00+09:00",
-    "leadMin": 201
-   },
-   {
-    "keyword": "데이브레이크 이원석 이혼",
-    "hitKeyword": "이원석 동안 비결",
-    "hitAt": "2026-12-14T10:00:00+09:00",
-    "leadMin": 181
-   },
-   {
-    "keyword": "이원석 이혼 심경",
-    "hitKeyword": "이원석 동안 비결",
-    "hitAt": "2026-12-14T10:00:00+09:00",
-    "leadMin": 150
    }
   ]
  }
