@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T08:13:45.276Z",
+ "builtAt": "2026-12-14T08:23:49.484Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,34 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "한준호 강유정 임명",
+   "keyword": "한준호 임명 재가",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 86,
-   "recent20": 23,
+   "articles90": 95,
+   "recent20": 31,
    "press": 70,
-   "firstArticleAt": "2026-12-14T06:48:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-14T07:31:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 임명에 여야 극한 대치…與 \"국정 활력\" 野 \"국민에 선전포고\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-14T08:12:00.000Z",
-     "link": "https://www.ajunews.com/view/20261214144001114"
+     "title": "국힘, 홍익표 청문회 보이콧 선언... 한준호 임명에 반발",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-14T08:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539501?sid=100"
     },
     {
-     "title": "이 대통령, 지지율 첫 20%대 떨어진 날 한준호 임명안 재가",
-     "press": "newsverse.kr",
-     "publishedAt": "2026-12-14T08:12:00.000Z",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12254"
+     "title": "여당 내부, 이 대통령 한준호 ‘속전속결’ 임명에 우려…당내 “오만의...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-14T08:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488921?sid=100"
     },
     {
-     "title": "국힘, 한준호 장관 임명 강행에 맹공…\"민심과의 전쟁 선포\"",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-14T08:12:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246018"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵심판",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 48,
-   "recent20": 9,
-   "press": 38,
-   "firstArticleAt": "2026-12-14T06:50:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "'조희대 탄핵 반대' 시국선언 '확산'…대학생, 길거리 집회·시위 나서나",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-14T08:06:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261214000987"
-    },
-    {
-     "title": "민주당 한준호·조희대·정청래·삼중고",
-     "press": "m.skyedaily.com",
-     "publishedAt": "2026-12-14T08:04:00.000Z",
-     "link": "https://m.skyedaily.com/news_view.html?ID=316173"
-    },
-    {
-     "title": "교총, '조희대 탄핵소추'에 \"사법부 독립 약화 우려…헌재는 신속히 결...",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-14T08:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144347?sid=102"
+     "title": "한준호 임명에 혁신당 “국민 눈높이 못 미쳐…깊은 우려”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-14T08:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769663?sid=100"
     }
    ]
   },
@@ -79,94 +47,126 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 42,
-   "recent20": 17,
-   "press": 36,
-   "firstArticleAt": "2026-12-14T06:50:00.000Z",
+   "articles90": 50,
+   "recent20": 15,
+   "press": 44,
+   "firstArticleAt": "2026-12-14T06:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 임명 강행에 야당 홍익표 청문회 '보이콧'‥\"요식 행위 전락\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-14T08:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542025?sid=100"
+     "title": "국힘, 홍익표 청문회 보이콧 선언... 한준호 임명에 반발",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-14T08:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539501?sid=100"
     },
     {
-     "title": "\"이제 전쟁이다\" 국민의힘, 지지율 45% 속 대여투쟁 전선 확대",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-14T08:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005455122?sid=100"
+     "title": "한준호 임명 강행 후폭풍…국힘, 홍익표 청문회 보이콧",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-14T08:20:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322125"
     },
     {
-     "title": "홍익표 “9·19군사합의 복원 최우선”…‘조선’ 호칭·두 국가론엔 신...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-14T08:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769659?sid=100"
+     "title": "한준호 임명 강행에 파행 빚은 홍익표 청문회…국민의힘 보이콧",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-14T08:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045820?sid=100"
     }
    ]
   },
   {
-   "keyword": "경제6단체 정년연장 입법",
+   "keyword": "조희대 탄핵 논의 시작",
    "sources": [
     "nate"
    ],
-   "articles90": 28,
-   "recent20": 4,
-   "press": 23,
-   "firstArticleAt": "2026-12-14T06:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"정년 늘리면 청년 채용 문 닫혀\"…경제6단체, 65세 연장법 강력 반발",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T08:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382553?sid=101"
-    },
-    {
-     "title": "정년연장 입법에 재계 반발 최고조…“청년 취업 절벽 온다”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-14T08:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002736834?sid=101"
-    },
-    {
-     "title": "경제6단체 \"65세 정년연장, 청년 취업 절벽 불러…입법 중단해야\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-14T08:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001083865?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "코스피 1% 상승 마감",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 17,
+   "articles90": 16,
    "recent20": 0,
-   "press": 17,
-   "firstArticleAt": "2026-12-14T06:48:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-14T06:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[위클리오늘] 코스피 5131 마감···외국인 7거래일째 매도에 고점 대비...",
-     "press": "weeklytoday.com",
-     "publishedAt": "2026-12-14T07:50:00.000Z",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805460"
+     "title": "국민의힘, ‘조희대 탄핵’ 역공…청문회 보이콧 등 대여 투쟁 본격화",
+     "press": "busan.com",
+     "publishedAt": "2026-12-14T08:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001411751?sid=100"
     },
     {
-     "title": "[오늘증시] 코스피 하루 만에 반등 1.3% 올라…반도체 힘 빠지고 바이오...",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-14T07:30:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467922"
+     "title": "교총, 대법원장 탄핵에 우려… “학생들에게 삼권분립 어떻게 설명해야...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-14T08:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211564?sid=102"
     },
     {
-     "title": "[업앤다운]게임주 상승…시프트업↑·네오리진↓",
-     "press": "nspna.com",
-     "publishedAt": "2026-12-14T07:26:00.000Z",
-     "link": "https://www.nspna.com/news/?mode=view&newsid=840503"
+     "title": "曺탄핵 반사이익 못 보는 국힘…장동혁호, 중도 포섭 지상과제",
+     "press": "m.skyedaily.com",
+     "publishedAt": "2026-12-14T07:56:00.000Z",
+     "link": "https://m.skyedaily.com/news_view.html?ID=316187"
+    }
+   ]
+  },
+  {
+   "keyword": "코스피 반등 5100선 회복",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-14T06:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "코스피, 중동 긴장 완화에 1.32% 반등…5100선 회복",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-14T08:22:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91478"
+    },
+    {
+     "title": "코스피 5100선 회복…반등세 이어가게 할 모멘텀은? [증시 인사이트]",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-14T07:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000549276?sid=101"
+    },
+    {
+     "title": "코스피, 1.32% 올라 5100선 회복 마감",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-14T07:36:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306740"
+    }
+   ]
+  },
+  {
+   "keyword": "손흥민 10년 한국 1위",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-14T06:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이강인·안세영도 아직 못 넘는다…손흥민 '10년 연속 1위'",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-14T08:22:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/079/0004220073"
+    },
+    {
+     "title": "손흥민, 10년 연속 올해의 스포츠 선수 1위…안세영 3위·김도영 4위",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T08:11:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014382565"
+    },
+    {
+     "title": "[오피셜]'국가대표 캡틴' 손흥민, 10년 연속 韓 빛낸 스포츠 스타 1위 영...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-14T08:00:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/076/0004475099"
     }
    ]
   },
@@ -175,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 14,
-   "firstArticleAt": "2026-12-14T06:44:00.000Z",
+   "articles90": 12,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-14T06:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -203,66 +203,34 @@
    ]
   },
   {
-   "keyword": "장동혁 대표 참석",
+   "keyword": "정년연장 반대단체 기자회견",
    "sources": [
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-14T06:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "민주당 울산 \"조희대 탄핵 반대 집회 참석 시체육회장 사퇴하라\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T08:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344410?sid=102"
-    },
-    {
-     "title": "曺탄핵 반사이익 못 보는 국힘…장동혁호, 중도 포섭 지상과제",
-     "press": "m.skyedaily.com",
-     "publishedAt": "2026-12-14T07:56:00.000Z",
-     "link": "https://m.skyedaily.com/news_view.html?ID=316187"
-    },
-    {
-     "title": "'한준호 임명' 李에 장동혁 \"어차피 감옥 갈 판이니 하고 싶은 것 다 하...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-14T07:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971345?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "간쑤성 지진",
-   "sources": [
-    "signal.bz"
-   ],
    "articles90": 13,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-14T06:44:00.000Z",
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-14T07:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“놀이기구 타는 듯 흔들려”…‘구리의 도시’ 中 간쑤성 지진으로 최...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-14T08:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692671?sid=104"
+     "title": "정년연장 입법에 재계 반발 최고조…“청년 취업 절벽 온다”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-14T08:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736834?sid=101"
     },
     {
-     "title": "중국 간쑤성 5.8 지진에도 61명 사망·121명 부상",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-14T07:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446609?sid=104"
+     "title": "경제6단체 \"65세 정년연장, 청년 취업 절벽 불러…입법 중단해야\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-14T08:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001083865?sid=101"
     },
     {
-     "title": "시진핑, G20 현장서 간쑤 지진 \"총력 구조\" 지시",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T07:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425123?sid=104"
+     "title": "기자회견하는 나경원 의원과 경제 6단체",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-14T07:42:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781555"
     }
    ]
   },
@@ -271,10 +239,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-14T06:44:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-14T07:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -299,34 +267,66 @@
    ]
   },
   {
-   "keyword": "홍명보장학재단 장학금 수여식",
+   "keyword": "간쑤성 지진",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-14T06:49:00.000Z",
+   "firstArticleAt": "2026-12-14T06:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "2002년부터 25회째…홍명보재단, 축구 꿈나무 20명에 장학금 전달",
+     "title": "“놀이기구 타는 듯 흔들려”…‘구리의 도시’ 中 간쑤성 지진으로 최...",
      "press": "sedaily.com",
-     "publishedAt": "2026-12-14T08:01:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/011/0004692665"
+     "publishedAt": "2026-12-14T08:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692671?sid=104"
     },
     {
-     "title": "홍명보장학재단, 제25회 장학금 수여식…유망주 20명 지원",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T07:50:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/003/0014382491"
+     "title": "중국 간쑤성 5.8 지진에도 61명 사망·121명 부상",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-14T07:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446609?sid=104"
     },
     {
-     "title": "어느덧 25년… 제25회 홍명보장학재단 장학금 수여식 '20명에게 심어준...",
-     "press": "footballist.co.kr",
+     "title": "시진핑, G20 현장서 간쑤 지진 \"총력 구조\" 지시",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-14T07:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425123?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "재가 뜻",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-14T07:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정점식 \"李, 한준호 임명안 재가… 민심과 전쟁 선포한 것\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-14T07:56:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457429"
+    },
+    {
+     "title": "결국 임명 재가된 한준호 행안부 장관...정점식 \"여러분 이제 전쟁입니...",
+     "press": "thepublic.kr",
      "publishedAt": "2026-12-14T07:40:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/436/0000115854"
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331391"
+    },
+    {
+     "title": "국민의힘, 李대통령 ‘한준호 임명 재가’에 “이제 전쟁”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-14T07:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736823?sid=100"
     }
    ]
   },
@@ -336,29 +336,61 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-12-14T06:49:00.000Z",
+   "firstArticleAt": "2026-12-14T06:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "오늘 밤 ‘쌍둥이자리 유성우’ 절정…국립과천과학관 유튜브 생중계 [...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-14T08:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370685?sid=102"
+    },
+    {
+     "title": "14일 밤 9시 '비처럼 쏟아지는' 유성우 보러가지 않을래",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-14T08:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163915?sid=105"
+    },
     {
      "title": "오늘 밤 11시 별똥별 쏟아진다…올해 마지막 우주쇼 '쌍둥이자리 유성우...",
      "press": "newsis.com",
      "publishedAt": "2026-12-14T08:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014382523?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "현대엘리베이터",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T07:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[위클리오늘] 산업일반 소식_효성, 현대엘리베이터(12.14)",
+     "press": "weeklytoday.com",
+     "publishedAt": "2026-12-14T08:22:00.000Z",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805391"
     },
     {
-     "title": "밤하늘 수놓는 ‘별똥별 쇼’… 오늘 밤 11시 쌍둥이자리 유성우 절정",
-     "press": "segye.com",
-     "publishedAt": "2026-12-14T06:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004182914?sid=103"
+     "title": "충주공고, 현대엘리베이터 지역연계교육과정 수료식",
+     "press": "dynews.co.kr",
+     "publishedAt": "2026-12-14T07:38:00.000Z",
+     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878454"
     },
     {
-     "title": "‘오늘밤 9시부터 소원비세요’…시간당 최대 150개 유성우 쏟아진다",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-14T06:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002839930?sid=102"
+     "title": "충주공고 현대엘리베이터 지역연계교육과정 수료식",
+     "press": "ccreview.co.kr",
+     "publishedAt": "2026-12-14T07:14:00.000Z",
+     "link": "https://www.ccreview.co.kr/news/articleView.html?idxno=365175"
     }
    ]
   },
@@ -367,10 +399,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T06:53:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-14T07:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -397,7 +429,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1516,
+  "flagged": 1521,
   "matched": 644,
   "avgLeadMin": 550,
   "recent": [
