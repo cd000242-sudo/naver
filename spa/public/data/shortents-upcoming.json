@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T17:47:33.113Z",
+ "builtAt": "2026-12-14T17:57:37.196Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 48,
-   "recent20": 15,
-   "press": 22,
-   "firstArticleAt": "2026-12-14T16:33:00.000Z",
+   "articles90": 52,
+   "recent20": 18,
+   "press": 24,
+   "firstArticleAt": "2026-12-14T16:35:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 트럼프 'MAGA' 빗대어 \"G20을 다시 위대하게\"",
+     "title": "[전문] 李대통령 \"기술 혁신으로 구조적 저성장 반전\"…G20 정상회의 1세...",
      "press": "newspim.com",
-     "publishedAt": "2026-12-14T17:45:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261215000003"
+     "publishedAt": "2026-12-14T17:52:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261215000004"
     },
     {
-     "title": "이재명 대통령, G20 정상회의 제1세션",
+     "title": "이 대통령, \"G20 구조적 저성장 극복 과제 안아…AI 넘어 SI 기술혁신이...",
      "press": "newsis.com",
-     "publishedAt": "2026-12-14T17:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382976?sid=100"
+     "publishedAt": "2026-12-14T17:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014382980?sid=100"
     },
     {
-     "title": "이재명 대통령, G2O 정상회의 참석",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T17:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014382975?sid=100"
+     "title": "트럼프 MAGA 빌린 李대통령 “G20을 다시 위대하게”…기술혁신으로 저...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-14T17:48:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660751"
+    }
+   ]
+  },
+  {
+   "keyword": "뉴스",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T16:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[뉴스1 PICK] 李대통령, 트럼프 MAGA 빗대 \"혁신·성장으로 G20을 다시 위...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T17:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009344726?sid=100"
+    },
+    {
+     "title": "[카드뉴스로 읽는 오늘의 운세] 12월 15일(화요일) 춘강 구박사가 알려...",
+     "press": "joongdo.co.kr",
+     "publishedAt": "2026-12-14T16:44:00.000Z",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261215010003974"
+    },
+    {
+     "title": "[뉴스이슈&비즈] 화장품 입점 막았나…무신사·올리브영, 뷰티 판로 놓고...",
+     "press": "issuenbiz.com",
+     "publishedAt": "2026-12-14T16:30:00.000Z",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82626"
     }
    ]
   }
