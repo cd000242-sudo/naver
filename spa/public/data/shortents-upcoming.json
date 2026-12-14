@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T23:39:44.069Z",
+ "builtAt": "2026-12-14T23:49:47.346Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 17,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "AI 투자 우려로 하락",
    "sources": [
     "nate"
    ],
-   "articles90": 65,
-   "recent20": 16,
-   "press": 50,
-   "firstArticleAt": "2026-12-14T22:10:00.000Z",
+   "articles90": 64,
+   "recent20": 13,
+   "press": 49,
+   "firstArticleAt": "2026-12-14T22:22:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "뉴욕증시, AI 투자·고금리 우려 지속…3대지수 1%대 하락",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-14T23:48:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547120"
+    },
+    {
+     "title": "AI 투자·고금리 장기화 우려에 뉴욕증시 3대 지수 1%대 하락",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-14T23:46:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96963"
+    },
+    {
+     "title": "AI 투자 우려에 美 기술주 약세…삼전닉스도 1%대 하락 [마켓시그널]",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-14T23:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692833?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "G20 AI 규제 논의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 27,
+   "recent20": 1,
+   "press": 27,
+   "firstArticleAt": "2026-12-14T22:20:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 싱크탱크 \"G20 스테이블코인 상호인정\"…韓 의장국 때도 논의",
+     "press": "raonnews.com",
+     "publishedAt": "2026-12-14T23:30:00.000Z",
+     "link": "https://www.raonnews.com/news/article.html?no=63628"
+    },
+    {
+     "title": "이 대통령 \"기술혁신이 구조적 저성장 반전 열쇠…G20과 새 성장의 길 열...",
+     "press": "korea.kr",
+     "publishedAt": "2026-12-14T23:26:00.000Z",
+     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148977963&call_from=naver_news"
+    },
+    {
+     "title": "G20 국제정상들 AI 위협 경고...트럼프의 'SI' 용어 거의 안 써",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-14T23:22:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031008"
+    }
+   ]
+  },
+  {
+   "keyword": "필라델피아 반도체 지수",
+   "sources": [
+    "google"
+   ],
+   "articles90": 27,
+   "recent20": 3,
+   "press": 25,
+   "firstArticleAt": "2026-12-14T22:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "AI 투자·고금리 장기화 우려에 뉴욕증시 3대 지수 1%대 하락",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-14T23:46:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=96963"
+    },
+    {
+     "title": "[특징주] 美 반도체주 급락에 '삼전닉스' 프리마켓 동반 약세",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-14T23:45:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261215000136"
+    },
     {
      "title": "AI 투자 우려 지속…뉴욕증시 3대 지수 1%대 하락",
      "press": "wolyo.co.kr",
      "publishedAt": "2026-12-14T23:38:00.000Z",
      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322131"
-    },
-    {
-     "title": "AI발 사이버 위협에 보안주 주목 [기업이슈]",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-14T23:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549370?sid=101"
-    },
-    {
-     "title": "뉴욕증시, 은행주·기술주 약세에 하락 마감 [굿모닝 마켓]",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-14T23:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549369?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "G20 국가",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 55,
-   "recent20": 15,
-   "press": 39,
-   "firstArticleAt": "2026-12-14T22:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨 황, 트럼프 주재 G20 만찬 불참...스캔들·청문회 여파",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-14T23:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446830?sid=104"
-    },
-    {
-     "title": "[마이애미 G20]젠슨 황은 정상 만찬에 불참",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T23:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014383184?sid=104"
-    },
-    {
-     "title": "푸틴 5년 만의 G20 복귀…트럼프 경제외교에 찬물",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-14T23:34:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=20261215083024439a1f309431_1"
     }
    ]
   },
@@ -79,30 +111,126 @@
    "sources": [
     "daum"
    ],
-   "articles90": 23,
-   "recent20": 4,
-   "press": 20,
-   "firstArticleAt": "2026-12-14T22:12:00.000Z",
-   "exclusive": false,
+   "articles90": 25,
+   "recent20": 3,
+   "press": 22,
+   "firstArticleAt": "2026-12-14T22:28:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "AI 수요 꺾였다더니…오라클 실적 발표에 주가 오른 진짜 이유",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-14T23:48:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1183267"
+    },
+    {
+     "title": "[뉴욕마켓워치] 오라클 실적 경계에 위험회피…주식↓채권·달러↑",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-14T23:42:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449559"
+    },
     {
      "title": "오라클, 클라우드 매출 80%↑…AI 인프라 수요에 실적 예상 상회",
      "press": "ddaily.co.kr",
      "publishedAt": "2026-12-14T23:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/138/0002252078?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 임명 강행",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-14T22:26:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국힘, 한준호 임명에 \"국민보다 '금쪽이' 측근이 더 귀한 대통령\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-14T23:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005619194?sid=100"
     },
     {
-     "title": "오라클 깜짝 실적에도 AI 투자 불안…코스피 촉각",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-14T23:28:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261215500041"
+     "title": "[공정] 77.7% \"한준호 임명 강행 부적절\"",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-14T23:32:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240373"
     },
     {
-     "title": "[증시전망대] 오라클 '깜짝 실적'에도 AI 투자 불안…코스피, 반등 이어...",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-14T23:22:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69531"
+     "title": "청문보고서 채택 4시간 만에…이 대통령, '순방 중' 임명 강행",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-14T23:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525574?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "송은이 CCTV 제출",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 12,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-14T23:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“법원 명령으로 CCTV 제출”…송은이, 불륜 이혼 소송 연루된 사연 (옥...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-14T23:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005777872"
+    },
+    {
+     "title": "송은이, 불륜 소송 연루됐다 \"법원 명령에 CCTV 영상 제출\" ('옥문아')",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-14T23:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004475202"
+    },
+    {
+     "title": "송은이, 불륜 사건 조사 협조 요청 받은 사연…\"법원 명령으로 CCTV 영상...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T23:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009344935"
+    }
+   ]
+  },
+  {
+   "keyword": "대한항공",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-14T22:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대한항공, '제6회 대한민국 착한 기부대상' 대통령 표창 수상",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-14T23:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016498999?sid=102"
+    },
+    {
+     "title": "대한항공, ‘대한민국 착한 기부대상’ 대통룡 표창 수상…“사회적 책...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-14T23:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736976?sid=101"
+    },
+    {
+     "title": "25년간 집짓기 후원… 대한항공, '착한 기부대상' 대통령 표창",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-14T23:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005856317?sid=101"
     }
    ]
   },
@@ -115,10 +243,16 @@
    "articles90": 6,
    "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-14T22:19:00.000Z",
+   "firstArticleAt": "2026-12-14T22:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'멜라니아 짝꿍' 김혜경 여사…오찬·기념촬영 내내 옆자리(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T23:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009344948?sid=100"
+    },
     {
      "title": "김혜경 여사, 멜라니아 주최 오찬 참석…\"미래세대 위한 협력 의지 다져...",
      "press": "newspim.com",
@@ -130,117 +264,47 @@
      "press": "shinailbo.co.kr",
      "publishedAt": "2026-12-14T22:42:00.000Z",
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095078"
-    },
-    {
-     "title": "김혜경 여사, 멜라니아 주최 오찬 참석 … 미래세대 교육·성장 협력 논...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-14T22:40:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550018.html"
     }
    ]
   },
   {
-   "keyword": "안 닮아 다행 배성재 득남",
+   "keyword": "딴지그룹 아현동 145억 매입",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T22:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"나 안 닮아 다행\"… 배성재·김다영, 지난 주말 득남",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-14T23:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000971438"
-    },
-    {
-     "title": "'김다영 子 공개' 배성재, 직접 전한 득남 소식 \"절 안 닮아 다행…육아...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-14T22:56:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110364935865"
-    },
-    {
-     "title": "“아들, 나 안 닮아 다행”…아빠 된 배성재, 셀프 디스 터졌다",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-14T22:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001150250"
-    }
-   ]
-  },
-  {
-   "keyword": "대한항공",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T22:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[대한항공, 더 큰 하늘로/②]18조원 순차입금 넘어…3000억원 시너지로...",
-     "press": "businessplus.kr",
-     "publishedAt": "2026-12-14T23:22:00.000Z",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121460"
-    },
-    {
-     "title": "[대한항공·아시아나 합병(上)] 통합 대한항공 17일 출범...매출 23조원 ...",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-14T23:22:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513825"
-    },
-    {
-     "title": "대한항공, 美 아처와 차세대 무인기·자율비행 '미래 동맹'…韓 미래 항...",
-     "press": "theguru.co.kr",
-     "publishedAt": "2026-12-14T22:54:00.000Z",
-     "link": "https://www.theguru.co.kr/news/article.html?no=111040"
-    }
-   ]
-  },
-  {
-   "keyword": "삼전 닉스",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
+   "articles90": 5,
    "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-14T23:00:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-14T22:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 엔비디아 中 수출통제 논란에 美반도체 3% 급락 … 삼전닉스 프...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-14T23:10:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550026.html"
+     "title": "김어준 딴지그룹, 마포 아현동 땅 145억 매입…‘전액 현금’ 가능성",
+     "press": "donga.com",
+     "publishedAt": "2026-12-14T23:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769852?sid=100"
     },
     {
-     "title": "[속보] 삼전닉스 프리장 1%↓ … 엔비디아 수출통제 논란에 美반도체 3%...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-14T23:02:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550023.html"
+     "title": "매출 455억으로 뛴 김어준의 딴지그룹...마포 땅 145억원에 사들였다",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-14T23:12:00.000Z",
+     "link": "https://www.insight.co.kr/news/586135"
     },
     {
-     "title": "삼전닉스가 쏘아 올린 자사주 매입 열풍…상장사 매입액 역대 최대 [1분...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-14T23:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005856278?sid=101"
+     "title": "사옥 마련한 지 3년 만에 또…김어준 회사, 145억짜리 땅 샀다",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-14T23:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005365726?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1633,
-  "matched": 726,
-  "avgLeadMin": 660,
+  "flagged": 1630,
+  "matched": 721,
+  "avgLeadMin": 651,
   "recent": [
    {
     "keyword": "일본",
