@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T19:18:07.077Z",
+ "builtAt": "2026-12-14T19:28:10.296Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
-  {
-   "keyword": "트럼프 대통령",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 34,
-   "recent20": 9,
-   "press": 19,
-   "firstArticleAt": "2026-12-14T17:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 \"3대메가 과감히 투자…규제혁신으로 도전문턱 낮춰야\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-14T19:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549321?sid=101"
-    },
-    {
-     "title": "트럼프 \"이란·우크라戰 끝내고 싶다‥시진핑 \"무역 불균형 해법은 협력...",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-14T19:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542110?sid=104"
-    },
-    {
-     "title": "트럼프 \"관세로 호황\" 시진핑 \"보호주의 안돼\"…G20 첫날 신경전",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-14T19:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016498840?sid=104"
-    }
-   ]
-  },
   {
    "keyword": "이재명 G20 정상회의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 6,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-14T17:51:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-14T18:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -61,16 +29,16 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009344733?sid=100"
     },
     {
-     "title": "G20 정상회의 미국 마이애미서 개막…올해 4번째 미중 정상회담 주목",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T18:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012313160?sid=104"
-    },
-    {
      "title": "李대통령, G20서 \"'슈퍼 AI' 혁신은 세계 경제 반전시킬 열쇠\"",
      "press": "shinailbo.co.kr",
      "publishedAt": "2026-12-14T18:36:00.000Z",
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095067"
+    },
+    {
+     "title": "G20 정상회의 미국 마이애미서 개막…올해 4번째 미중 정상회담 주목",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-14T18:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012313160?sid=104"
     }
    ]
   },
