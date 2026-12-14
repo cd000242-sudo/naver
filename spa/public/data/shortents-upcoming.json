@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T01:20:53.710Z",
+ "builtAt": "2026-12-14T01:30:57.641Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "이 대통령 지지율 최저 기록",
+   "keyword": "LG전자 피지컬 AI 인증",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 43,
-   "recent20": 7,
-   "press": 42,
-   "firstArticleAt": "2026-12-13T23:51:00.000Z",
+   "articles90": 68,
+   "recent20": 10,
+   "press": 66,
+   "firstArticleAt": "2026-12-14T00:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 지지율 취임 후 최저…'3주 연속 하락' 33.2% [리얼미터]",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-14T01:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003166015?sid=100"
+     "title": "LG전자, 피지컬 AI 기술 글로벌 안전 인증 획득",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-14T01:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276076?sid=101"
     },
     {
-     "title": "대학가 넘어 중학생까지 시국선언...이재명 지지율 어디까지 내려갈까",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-14T01:10:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=134277"
+     "title": "LG전자, 로봇 AI 판단부터 동작까지 안전 검증…UL 글로벌 인증 획득",
+     "press": "e-science.co.kr",
+     "publishedAt": "2026-12-14T01:24:00.000Z",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142167"
     },
     {
-     "title": "李 지지율 33.2% 최저치…曺 탄핵 다음날 29.6%로 하락",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-14T01:10:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261214023582766"
+     "title": "LG전자, 피지컬 AI 기술 글로벌 안전 인증 획득…로봇 상용화 속도",
+     "press": "businessplus.kr",
+     "publishedAt": "2026-12-14T01:24:00.000Z",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121404"
+    }
+   ]
+  },
+  {
+   "keyword": "이 대통령 한국 주식 저평가",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 57,
+   "recent20": 15,
+   "press": 55,
+   "firstArticleAt": "2026-12-14T00:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령 \"한국 주식시장 지금이 가장 저렴한 매수 시점일 수도\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-14T01:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144279?sid=100"
+    },
+    {
+     "title": "李 대통령 \"한국 주가, 어디까지 오를지 상상에 맡기겠다\"",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-14T01:26:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306642"
+    },
+    {
+     "title": "코스피 전망치 하향 속 李대통령 \"韓 주식시장 지금이 가장 저렴...시장...",
+     "press": "livebiz.today",
+     "publishedAt": "2026-12-14T01:26:00.000Z",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207566"
     }
    ]
   },
@@ -47,13 +79,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 31,
-   "recent20": 4,
-   "press": 27,
-   "firstArticleAt": "2026-12-13T23:52:00.000Z",
+   "articles90": 30,
+   "recent20": 3,
+   "press": 26,
+   "firstArticleAt": "2026-12-14T00:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "유승민 전 의원 딸 인천대 교수 임용 특혜 사실로 확인",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-14T01:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000163885?sid=100"
+    },
     {
      "title": "유승민, 딸 교수 채용 청탁 감사 결과에 \"기획된 정치보복\"…정면 반박",
      "press": "fnnews.com",
@@ -65,12 +103,6 @@
      "press": "hidomin.com",
      "publishedAt": "2026-12-14T01:14:00.000Z",
      "link": "https://www.hidomin.com/news/articleView.html?idxno=733646"
-    },
-    {
-     "title": "감사원, 유담 교수 임용 심사 기준 어긋나…유승민 \"기획된 정치 보복\"",
-     "press": "theopiniontimes.news",
-     "publishedAt": "2026-12-14T01:05:00.000Z",
-     "link": "https://theopiniontimes.news/%ec%9c%a0%eb%8b%b4-%ea%b5%90%ec%88%98-%ec%9e%84%ec%9a%a9-%ea%b0%90%ec%82%ac-%ea%b2%b0%ea%b3%bc-%ec%9c%a0%ec%8a%b9%eb%af%bc-%ec%a0%95%ec%b9%98-%eb%b3%b4%eb%b3%b5-%eb%b0%98%eb%b0%95/"
     }
    ]
   },
@@ -79,13 +111,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 26,
-   "recent20": 6,
-   "press": 26,
-   "firstArticleAt": "2026-12-13T23:58:00.000Z",
+   "articles90": 25,
+   "recent20": 4,
+   "press": 25,
+   "firstArticleAt": "2026-12-14T00:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "하이브리드 강자 렉서스, 전기차 공략 속도…가격 낮춘 ‘뉴 RZ 500e’ 출...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-14T01:26:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612140043?mtm_campaign=naver"
+    },
     {
      "title": "순수 전기차 힘주는 렉서스코리아…신형 'RZ 500e' 출시",
      "press": "lcnews.co.kr",
@@ -97,12 +135,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-14T01:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014381095?sid=101"
-    },
-    {
-     "title": "“한번 충전해 415km 주행”…렉서스, 뉴 RZ 500e 출시",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-14T01:14:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612140083"
     }
    ]
   },
@@ -111,10 +143,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 1,
-   "press": 23,
-   "firstArticleAt": "2026-12-13T23:51:00.000Z",
+   "articles90": 20,
+   "recent20": 0,
+   "press": 20,
+   "firstArticleAt": "2026-12-14T00:01:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -139,44 +171,12 @@
    ]
   },
   {
-   "keyword": "李대통령 한국 주식 저평가",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 17,
-   "recent20": 0,
-   "press": 17,
-   "firstArticleAt": "2026-12-13T23:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 외신 인터뷰서 '코스피 세일즈'...\"韓주식 지금이 가장 쌀수도...",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-14T00:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454783?sid=100"
-    },
-    {
-     "title": "李대통령, 美 현지 언론 인터뷰서 국내 증시 저평가 진단… “앞으로는...",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-14T00:54:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612140952362643b3279dfb36_12"
-    },
-    {
-     "title": "李 “지금이 한국 주식 가장 싼 시기일 수도”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-14T00:48:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612140032?mtm_campaign=naver"
-    }
-   ]
-  },
-  {
    "keyword": "변호사",
    "sources": [
     "google"
    ],
    "articles90": 15,
-   "recent20": 4,
+   "recent20": 1,
    "press": 15,
    "firstArticleAt": "2026-12-14T00:16:00.000Z",
    "exclusive": false,
@@ -207,13 +207,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 11,
+   "articles90": 13,
+   "recent20": 2,
+   "press": 12,
    "firstArticleAt": "2026-12-14T00:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[마이애미 북핵 담판, 트럼프는 어디까지 받나(2부)] 트럼프, 시진핑에...",
+     "press": "the-today.com",
+     "publishedAt": "2026-12-14T01:28:00.000Z",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=95055"
+    },
     {
      "title": "이 대통령, G20 참석 위해 미국 마이애미 도착",
      "press": "news.sbs.co.kr",
@@ -225,77 +231,6 @@
      "press": "iminju.net",
      "publishedAt": "2026-12-14T00:54:00.000Z",
      "link": "http://www.iminju.net/news/articleView.html?idxno=174031"
-    },
-    {
-     "title": "李대통령, G20 참석차 美 마이애미 도착…“국익 극대화”",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-14T00:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136477?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "환율",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-14T00:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[위클리오늘] 코스피 5100선 상승 출발···환율 1320원대",
-     "press": "weeklytoday.com",
-     "publishedAt": "2026-12-14T01:16:00.000Z",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805370"
-    },
-    {
-     "title": "환율, 1320원대 후반으로 소폭 하락…국제유가 급락에 달러 숨고르기",
-     "press": "news2day.co.kr",
-     "publishedAt": "2026-12-14T00:58:00.000Z",
-     "link": "https://www.news2day.co.kr/article/20261214500076"
-    },
-    {
-     "title": "원·달러 환율, 달러 약세에 1326.7원…1원↓",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-14T00:40:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=156818"
-    }
-   ]
-  },
-  {
-   "keyword": "유담",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-13T23:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "감사원, 유담 교수 임용 심사 기준 어긋나…유승민 \"기획된 정치 보복\"",
-     "press": "theopiniontimes.news",
-     "publishedAt": "2026-12-14T01:05:00.000Z",
-     "link": "https://theopiniontimes.news/%ec%9c%a0%eb%8b%b4-%ea%b5%90%ec%88%98-%ec%9e%84%ec%9a%a9-%ea%b0%90%ec%82%ac-%ea%b2%b0%ea%b3%bc-%ec%9c%a0%ec%8a%b9%eb%af%bc-%ec%a0%95%ec%b9%98-%eb%b3%b4%eb%b3%b5-%eb%b0%98%eb%b0%95/"
-    },
-    {
-     "title": "“2위로 합격할 수 있어 1점 줬다”…유담 교수 임용 감사보고서 전문 ...",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-12-14T00:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000054033?sid=100"
-    },
-    {
-     "title": "감사원 \"인천대 유담 교수 채용 과정서 공정성 훼손\"",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-12-14T00:34:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044017"
     }
    ]
   },
@@ -305,7 +240,7 @@
     "nate"
    ],
    "articles90": 21,
-   "recent20": 2,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-14T00:08:00.000Z",
    "exclusive": false,
@@ -338,7 +273,7 @@
     "nate"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-14T00:09:00.000Z",
    "exclusive": false,
@@ -365,34 +300,35 @@
    ]
   },
   {
-   "keyword": "김수민 고아성 저격 사과",
+   "keyword": "유담",
    "sources": [
-    "daum"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-13T23:53:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-14T00:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김수민 전 아나운서, 고아성 저격 논란에 해명 및 사과... \"절대 겨냥한...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-14T01:18:00.000Z",
-     "link": "https://www.insight.co.kr/news/586006"
+     "title": "감사원, 유담 교수 임용 심사 기준 어긋나…유승민 \"기획된 정치 보복\"",
+     "press": "theopiniontimes.news",
+     "publishedAt": "2026-12-14T01:05:00.000Z",
+     "link": "https://theopiniontimes.news/%ec%9c%a0%eb%8b%b4-%ea%b5%90%ec%88%98-%ec%9e%84%ec%9a%a9-%ea%b0%90%ec%82%ac-%ea%b2%b0%ea%b3%bc-%ec%9c%a0%ec%8a%b9%eb%af%bc-%ec%a0%95%ec%b9%98-%eb%b3%b4%eb%b3%b5-%eb%b0%98%eb%b0%95/"
     },
     {
-     "title": "\"이른 결혼에 외로웠다\"…고아성 저격 논란에 입 연 김수민",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-14T01:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005365294?sid=102"
+     "title": "“2위로 합격할 수 있어 1점 줬다”…유담 교수 임용 감사보고서 전문 ...",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-12-14T00:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000054033?sid=100"
     },
     {
-     "title": "김수민, 고아성 결혼관 공개 저격 논란 사과 \"겨냥 의도 없어\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-14T00:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331122"
+     "title": "감사원 \"인천대 유담 교수 채용 과정서 공정성 훼손\"",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-14T00:34:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044017"
     }
    ]
   },
@@ -434,12 +370,18 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-13T23:56:00.000Z",
+   "firstArticleAt": "2026-12-14T00:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "류화영, 결혼 3개월 만에 남편 직업 공개",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-14T01:26:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612140185"
+    },
     {
      "title": "류화영 '3살 연상 사업가' 남편=요식업 종사자였다…결혼 3개월 만에 공...",
      "press": "mhnse.com",
@@ -451,12 +393,6 @@
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-14T00:33:00.000Z",
      "link": "https://m.entertain.naver.com/article/469/0000971207"
-    },
-    {
-     "title": "류화영, 결혼 3개월 만에 남편 직업 공개 \"요식업 하는 남편 두길 잘했...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-14T00:02:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789589"
     }
    ]
   },
@@ -495,7 +431,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1431,
+  "flagged": 1433,
   "matched": 619,
   "avgLeadMin": 535,
   "recent": [
