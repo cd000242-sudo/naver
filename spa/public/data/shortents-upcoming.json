@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T19:28:10.296Z",
+ "builtAt": "2026-12-14T19:38:14.455Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,71 +15,71 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-14T18:04:00.000Z",
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-14T18:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, MAGA 차용해 \"G20을 다시 위대하게\"…트럼프 \"베리 나이스\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T18:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344733?sid=100"
+     "title": "李대통령 “G20 구조적 저성장 극복이 과제…열쇠는 SI 기술혁신”",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-14T19:34:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261215028563261"
     },
     {
-     "title": "李대통령, G20서 \"'슈퍼 AI' 혁신은 세계 경제 반전시킬 열쇠\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-14T18:36:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095067"
+     "title": "李 대통령 \"G20 다시 위대하게\" … 트럼프 \"매우 멋지다\" 화답",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-14T19:32:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550001.html"
     },
     {
-     "title": "G20 정상회의 미국 마이애미서 개막…올해 4번째 미중 정상회담 주목",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T18:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012313160?sid=104"
+     "title": "트럼프, G20서 “관세 성과” 자랑하자…習 “보호주의 반대” 맞대응",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-14T19:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572529?sid=104"
     }
    ]
   },
   {
-   "keyword": "페루 뎅기열 비상사태",
+   "keyword": "12·3 내란",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
+   "articles90": 4,
+   "recent20": 3,
    "press": 3,
-   "firstArticleAt": "2026-12-14T18:04:00.000Z",
+   "firstArticleAt": "2026-12-14T18:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘엘니뇨발’ 뎅기열 확산…페루·에콰도르, 석 달간 비상사태 선포",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T18:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012313166?sid=104"
+     "title": "‘내란 우두머리’ 尹 내달 항소심 선고… 김용현-노상원 함께 진행",
+     "press": "donga.com",
+     "publishedAt": "2026-12-14T19:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769836?sid=102"
     },
     {
-     "title": "'엘니뇨발' 뎅기열 확산…페루, 석달간 비상사태",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T18:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936270?sid=104"
+     "title": "대법 “12·3 비상계엄은 내란” 741일만에 첫 확정 판결",
+     "press": "donga.com",
+     "publishedAt": "2026-12-14T19:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769822?sid=102"
     },
     {
-     "title": "'엘니뇨발' 뎅기열 확산·악천후...페루·에콰도르, 3달간 비상사태",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-14T18:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446771?sid=104"
+     "title": "이상민 유죄로 본 '내란 기준'… 윤석열·한덕수 재판에 어떻게 작용할...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-14T19:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971412?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1619,
-  "matched": 697,
-  "avgLeadMin": 606,
+  "flagged": 1618,
+  "matched": 696,
+  "avgLeadMin": 607,
   "recent": [
    {
     "keyword": "간쑤성 지진",
