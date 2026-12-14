@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T20:48:40.671Z",
+ "builtAt": "2026-12-14T20:58:44.022Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,24 +15,24 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
    "firstArticleAt": "2026-12-14T19:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "관세·전쟁·AI 놓고 엇갈린 G20 첫날…李는 '트럼프 코드'로 공감대",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-14T20:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425330?sid=104"
+    },
+    {
      "title": "G20 정상들, 트럼프 면전서 \"보호주의 안 돼\"…25명 중 17명 무역 거론",
      "press": "news1.kr",
      "publishedAt": "2026-12-14T20:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009344774?sid=104"
-    },
-    {
-     "title": "李대통령 “G20 구조적 저성장 극복 과제 안아…SI 기술혁신이 열쇠”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-14T20:28:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612150002?mtm_campaign=naver"
     },
     {
      "title": "G20서 'AI 재앙' 경고음…미중러는 국제규제에 '3인3색' 셈법",
