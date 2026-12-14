@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T12:45:35.876Z",
+ "builtAt": "2026-12-14T12:55:40.269Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
-  {
-   "keyword": "법무부 K-ETA 개인정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 23,
-   "recent20": 2,
-   "press": 23,
-   "firstArticleAt": "2026-12-14T11:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "법무부 전자여행허가 시스템 공격…외국인 1만 2000명 정보 유출",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-14T12:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692759?sid=102"
-    },
-    {
-     "title": "K-ETA 홈페이지 해킹... 외국인 개인정보 1만2000건 유출",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-14T12:28:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893965"
-    },
-    {
-     "title": "법무부 전자여행허가 홈페이지 해킹...외국인 1만2000명 정보 유출 추정",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-14T12:22:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722462"
-    }
-   ]
-  },
   {
    "keyword": "배성재 김다영 득남 산모 건강",
    "sources": [
     "nate"
    ],
-   "articles90": 21,
+   "articles90": 24,
    "recent20": 4,
-   "press": 20,
-   "firstArticleAt": "2026-12-14T11:23:00.000Z",
+   "press": 21,
+   "firstArticleAt": "2026-12-14T11:28:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "“나 안 닮아 다행, 육아휴직 NO” 배성재가 직접 밝힌 득남 소식…“♥...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-14T12:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003815761"
+     "title": "배성재♥김다영, 첫아들 품에 안았다..\"산모와 아이 모두 건강\" [공식]",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-14T12:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005653489"
     },
     {
-     "title": "배성재·김다영 부부 득남…“더 열심히 일할 예정, 육아휴직 없다”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T12:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572440?sid=103"
+     "title": "배성재♥김다영, 결혼 1년 7개월 만 득남 \"더 열심히..육아 휴직은 없다...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-14T12:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003495346"
     },
     {
-     "title": "'아나 커플' 배성재·김다영 득남…\"육아휴직 없이 열심히 일할 것\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-14T12:30:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=789737"
+     "title": "'♥김다영' 배성재, 득남 소식 직접 알렸다 \"같이 밤 샜다..육아휴직은...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-14T12:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000643867"
+    }
+   ]
+  },
+  {
+   "keyword": "법무부 K-ETA 개인정보 유출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 18,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-14T11:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘이번엔 외국인’…법무부 ‘전자여행허가’ 홈페이지서 개인정보 유...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-14T12:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708832?sid=102"
+    },
+    {
+     "title": "개인정보 또 털렸다…이번엔 법무부 ‘전자여행허가’ 사이트",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-14T12:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003489031?sid=102"
+    },
+    {
+     "title": "법무부 전자여행허가 시스템 공격…외국인 1만 2000명 정보 유출",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-14T12:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692759?sid=102"
     }
    ]
   },
@@ -79,18 +79,18 @@
    "sources": [
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-14T11:19:00.000Z",
+   "articles90": 16,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-14T11:40:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "취재/\"내 별명은 영혼 탈곡기\"… 녹십자MS 대표, 폭언·욕설에 직무정지",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-14T12:40:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003337"
+     "title": "'폭언 녹취' 논란 김연근 GC녹십자MS 대표 직무정지",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-14T12:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003166332?sid=101"
     },
     {
      "title": "폭언 논란 김연근 녹십자MS 대표 직무정지...외부 법무법인에 의혹 조사...",
@@ -99,10 +99,10 @@
      "link": "https://n.news.naver.com/mnews/article/014/0005619111?sid=103"
     },
     {
-     "title": "\"XX 새끼\" 폭언 쏟아낸 GC녹십자 계열사 대표, 결국 '직무정지'",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-14T12:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005365661?sid=102"
+     "title": "\"내 별명은 영혼 탈곡기\"… 녹십자MS 대표, 폭언·욕설에 직무정지",
+     "press": "it.chosun.com",
+     "publishedAt": "2026-12-14T12:40:00.000Z",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003337"
     }
    ]
   },
@@ -112,12 +112,18 @@
     "signal.bz"
    ],
    "articles90": 13,
-   "recent20": 3,
+   "recent20": 1,
    "press": 13,
-   "firstArticleAt": "2026-12-14T11:24:00.000Z",
+   "firstArticleAt": "2026-12-14T11:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "초등학교로 차량 돌진…70대 운전자 숨지고 초등생 2명 중경상",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-14T12:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572443?sid=102"
+    },
     {
      "title": "평창 초등학교 안으로 승용차 돌진...초등생 2명 부상·70대 사망",
      "press": "kyeonggi.com",
@@ -129,76 +135,38 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-14T12:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005455220?sid=102"
-    },
-    {
-     "title": "평창 초등학교에 승용차 돌진…초등생 2명 부상·70대 운전자 사망",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-14T12:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163981?sid=102"
     }
    ]
   },
   {
-   "keyword": "전기",
+   "keyword": "도심",
    "sources": [
     "google"
    ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2026-12-14T11:20:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "현대차, 생산세액공제 마중물 전기차 경쟁력 UP",
-     "press": "ulsanpress.net",
-     "publishedAt": "2026-12-14T12:42:00.000Z",
-     "link": "https://www.ulsanpress.net/news/articleView.html?idxno=588956"
-    },
-    {
-     "title": "[車산업 HOT 뉴스] 정부·현대차·車협회, '전기차 국내생산세액공제' 시...",
-     "press": "bizwnews.com",
-     "publishedAt": "2026-12-14T12:38:00.000Z",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=155162"
-    },
-    {
-     "title": "'조선전기 언해불서' 세계기록유산 등재 추진 선포식",
-     "press": "andongmbc.co.kr",
-     "publishedAt": "2026-12-14T12:34:00.000Z",
-     "link": "http://andongmbc.co.kr/adboard/NewsView86232"
-    }
-   ]
-  },
-  {
-   "keyword": "김지수 여행사 운영",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-14T11:58:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T11:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김지수 \"프라하 여행사 대표, 망해도 후회 없어\" (종합)",
-     "press": "news1.kr",
+     "title": "대구평화공원 15일 시민 품으로… 미군 반환 부지 도심 휴식처 개방",
+     "press": "ksmnews.co.kr",
+     "publishedAt": "2026-12-14T12:46:00.000Z",
+     "link": "https://www.ksmnews.co.kr/news/view.php?idx=633427"
+    },
+    {
+     "title": "150년 철도 기지가 도심 명소로…도쿄서 찾은 서울 대개조 해법",
+     "press": "news.tvchosun.com",
      "publishedAt": "2026-12-14T12:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009344630"
+     "link": "https://n.news.naver.com/mnews/article/448/0000657382?sid=102"
     },
     {
-     "title": "\"아직 영세한 회사다\"…'솔로라서' 김지수, 프라하 CEO 되더니 서울 집 ...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-14T12:20:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300859"
-    },
-    {
-     "title": "'체코서 CEO 변신' 김지수, 서울 집 공개..방마다 가득 찬 옷→거실에 침...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-14T12:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495341"
+     "title": "애 안 낳는 中, 도심 유치원 → 요양원으로 속속 변신 [차이나픽]",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-14T12:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002736892?sid=104"
     }
    ]
   },
@@ -207,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-14T11:25:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-14T11:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -240,7 +208,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-14T11:32:00.000Z",
    "exclusive": false,
@@ -301,7 +269,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1603,
+  "flagged": 1604,
   "matched": 702,
   "avgLeadMin": 590,
   "recent": [
