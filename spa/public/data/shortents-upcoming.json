@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T04:32:10.240Z",
+ "builtAt": "2026-12-14T04:42:14.698Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "이상민 징역 9년 확정",
@@ -17,13 +17,19 @@
     "nate",
     "daum"
    ],
-   "articles90": 59,
-   "recent20": 11,
-   "press": 47,
-   "firstArticleAt": "2026-12-14T03:05:00.000Z",
+   "articles90": 43,
+   "recent20": 8,
+   "press": 41,
+   "firstArticleAt": "2026-12-14T03:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이상민 징역 9년 확정…\"단전·단수 실행 안됐어도 내란 가담\"",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-14T04:38:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95637"
+    },
     {
      "title": "이상민 전 행안부 장관 징역 9년 확정…12·3 내란 사건 첫 유죄 확정",
      "press": "newstnt.com",
@@ -35,44 +41,70 @@
      "press": "lawtimes.co.kr",
      "publishedAt": "2026-12-14T04:28:00.000Z",
      "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231052"
+    }
+   ]
+  },
+  {
+   "keyword": "대법원장 탄핵 유감 표명",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 40,
+   "recent20": 12,
+   "press": 33,
+   "firstArticleAt": "2026-12-14T03:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중앙지법 부장판사 2차 회의 개의…조희대 탄핵 대응, 법원별 표결 온도...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-14T04:38:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300514"
     },
     {
-     "title": "이상민 징역 9년 확정…대법 \"언론 통제해 계엄 정당화하려 했다\"",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-14T04:26:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103177"
+     "title": "중앙지법 부장판사들 '조희대 탄핵 대응' 2차 회의…규탄 성명 주목",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-14T04:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657260?sid=102"
+    },
+    {
+     "title": "대구지법 판사들 \"대법원장 탄핵소추·직무 정지 깊은 유감\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-14T04:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446459?sid=102"
     }
    ]
   },
   {
    "keyword": "한준호 보고서 채택",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 32,
+   "articles90": 31,
    "recent20": 7,
-   "press": 30,
-   "firstArticleAt": "2026-12-14T03:03:00.000Z",
+   "press": 29,
+   "firstArticleAt": "2026-12-14T03:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "민주, 한준호 청문보고서 채택 강행…국힘 집단 퇴장 속 의결",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-12-14T04:26:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=923621"
+     "title": "한준호, 학력·경력 논란 속 청문보고서 與 주도 채택...국민의힘 반발...",
+     "press": "kmaeil.com",
+     "publishedAt": "2026-12-14T04:40:00.000Z",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=662058"
     },
     {
-     "title": "與, 한준호 '거짓말 논란'에도 인사청문보고서 채택 [뉴시스Pic]",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T04:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014381694?sid=100"
+     "title": "靑 \"한준호 임명 여부, 지금으로선 알지 못해‥시점도 몰라\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-14T04:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001541959?sid=100"
     },
     {
-     "title": "한준호 지분 33% 업체, MBC 산하 재단 후원사?… '윤리강령 위반' 의혹",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-14T04:24:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331334"
+     "title": "국민의힘, ‘한준호 청문보고서 채택’에 “정권 종말” “국민신뢰 사...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-14T04:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003488844?sid=100"
     }
    ]
   },
@@ -81,62 +113,62 @@
    "sources": [
     "daum"
    ],
-   "articles90": 28,
-   "recent20": 2,
-   "press": 25,
-   "firstArticleAt": "2026-12-14T03:06:00.000Z",
+   "articles90": 24,
+   "recent20": 5,
+   "press": 23,
+   "firstArticleAt": "2026-12-14T03:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌재 9인 첫 회의…조희대 탄핵심판에 ‘시동’",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-14T04:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370666?sid=115"
+     "title": "[브릿지 칼럼] 조희대 탄핵으로 바닥 추락하는 2030 민심",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-14T04:40:00.000Z",
+     "link": "https://www.viva100.com/article/20261214500124"
     },
     {
-     "title": "“일단 직진” 與, 중도이탈 위기에도 조희대·한준호 강경돌파",
-     "press": "m.skyedaily.com",
-     "publishedAt": "2026-12-14T04:22:00.000Z",
-     "link": "https://m.skyedaily.com/news_view.html?ID=316197"
+     "title": "조희대, 탄핵심판 대리인에 이종석 전 헌재소장 등 4명 선임",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-14T04:40:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328181/?sc=Naver"
     },
     {
-     "title": "'탄핵심판 경험' 헌재 출신 채운 조희대 대리인단…정면 돌파 예고",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T04:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424950?sid=102"
+     "title": "조희대 탄핵심판 첫 재판관 회의…전 헌재소장 등 대리인단 구성",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-14T04:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936055?sid=102"
     }
    ]
   },
   {
-   "keyword": "대법원장 탄핵 반대 목소리",
+   "keyword": "이종석",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 19,
-   "recent20": 5,
-   "press": 17,
-   "firstArticleAt": "2026-12-14T03:03:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-14T03:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국민의힘 \"학생들 목소리 깎아내리기 바쁜 민주당, 기가 찬다\"",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-14T04:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002470312?sid=100"
+     "title": "조희대, 탄핵심판 대리인에 이종석 전 헌재소장 등 4명 선임",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-14T04:40:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328181/?sc=Naver"
     },
     {
-     "title": "[이슈&트렌드] 초유의 대법원장 탄핵… 헌법재판소에 대한민국 운명이",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-14T04:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064351?sid=100"
+     "title": "조희대 탄핵심판 대리인에 이종석 前헌재소장·이은애 前재판관",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-14T04:34:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890616"
     },
     {
-     "title": "중앙지법 부장판사들 '曺탄핵 대응' 2차 회의…규탄 성명 주목",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-14T04:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016497548?sid=102"
+     "title": "4년 열애 끝낸 이종석, 무려 11년만에 지킨 약속‥“너무 오래 걸렸네요...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-14T04:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001197158"
     }
    ]
   },
@@ -145,24 +177,24 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-14T03:05:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-14T03:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "중국 간쑤성 지진, 39명 사망…41명 고립돼 구조 작업 중",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-14T04:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001167810?sid=104"
-    },
     {
      "title": "中 간쑤성서 규모 5.8 지진…최소 39명 사망·88명 부상",
      "press": "mt.co.kr",
      "publishedAt": "2026-12-14T04:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005454930?sid=104"
+    },
+    {
+     "title": "중국 간쑤성 지진, 39명 사망…41명 고립돼 구조 작업 중",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-14T04:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001167810?sid=104"
     },
     {
      "title": "중국 간쑤성 규모 5.8 지진…최소 39명 사망·88명 부상",
@@ -173,34 +205,66 @@
    ]
   },
   {
-   "keyword": "홍익표 후보자 질의 답변",
+   "keyword": "시진핑 EU 정상회담",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 6,
    "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-14T03:21:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-14T03:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "홍익표 \"남북, 우발적 충돌 방지 위해 9·19 군사합의 복원 중요\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-14T04:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016497540?sid=100"
+     "title": "G20 집결하는 세계 정상들…\"美中정상회담, 돌파구 마련 어려울 듯\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-14T04:40:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2030714"
     },
     {
-     "title": "홍익표 청문회서 대북관·안보관 도마... 曺 탄핵 공방도",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-14T04:16:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261214500187"
+     "title": "中, 정상회담 직후 'ASML 협력' 독일기업 수출통제 대상 제외",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-14T04:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000549208?sid=101"
     },
     {
-     "title": "홍익표 \"북·중 회담으로 긍정적 변화 기대\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-14T04:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002539430?sid=104"
+     "title": "美·中 담판 앞두고 유럽부터 만난 시진핑…“다변화가 탈중국화로 이어...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-14T03:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003166129?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "왕중왕전 우승 서승재-김원호 귀국",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-14T03:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'왕중왕전 조기 탈락' 안세영 \"다음 시즌 더 단단하게 잘 헤쳐나가고 싶...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T04:40:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014381732"
+    },
+    {
+     "title": "'왕중왕전 조기 탈락' 눈물 삼킨 안세영 \"새롭게 다시 시작할 것\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T04:14:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/003/0014381679"
+    },
+    {
+     "title": "BWF 월드투어 파이널스 탈락 안세영 귀국…서승재-김원호는 남자복식 2...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-14T04:10:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300499"
     }
    ]
   },
@@ -210,7 +274,7 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-14T03:31:00.000Z",
    "exclusive": false,
@@ -237,81 +301,23 @@
    ]
   },
   {
-   "keyword": "시진핑 EU 정상회담",
+   "keyword": "셀트리온",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T03:22:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T03:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "中, 정상회담 직후 'ASML 협력' 독일기업 수출통제 대상 제외",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-14T04:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549208?sid=101"
+     "title": "셀트리온 허쥬마 피하주사, 유럽 승인 권고…주가 22만4,500원",
+     "press": "job-post.co.kr",
+     "publishedAt": "2026-12-14T04:34:00.000Z",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=244994"
     },
-    {
-     "title": "美·中 담판 앞두고 유럽부터 만난 시진핑…“다변화가 탈중국화로 이어...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-14T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003166129?sid=104"
-    },
-    {
-     "title": "트럼프, G20서 이재명 만남 예고·시진핑과 15일 만찬...푸틴 화상 참석...",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-14T03:38:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005428"
-    }
-   ]
-  },
-  {
-   "keyword": "이재욱, 훈련 중 어깨 부상 재활 중",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T03:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "배우 이재욱, 군 복무 중 어깨 부상…“재활 받으며 성실히 복무”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-14T04:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/016/0002736722"
-    },
-    {
-     "title": "이재욱, 입대 한 달 만에 어깨 부상…수술받고 군 복무 이어가",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-14T04:12:00.000Z",
-     "link": "https://www.viva100.com/article/20261214500684"
-    },
-    {
-     "title": "이재욱, 군 훈련 중 어깨 연골 파열에 위팔뼈 머리 함몰…뒤늦게 알려진...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-14T03:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001287567"
-    }
-   ]
-  },
-  {
-   "keyword": "유방암",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T03:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
     {
      "title": "셀트리온 유방암 치료제 ‘허쥬마’ 피하주사 유럽 허가 눈앞⋯투약 시...",
      "press": "kormedi.com",
@@ -319,26 +325,26 @@
      "link": "https://n.news.naver.com/mnews/article/296/0000108567?sid=101"
     },
     {
-     "title": "유방암 병리 판독하는 AI, 정확도 높아도 놓치는 암 있다",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-14T03:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708644?sid=102"
-    },
-    {
-     "title": "인천성모병원 강영준 교수, AI 유방암 병리 판독 한계 확인",
-     "press": "medipana.com",
-     "publishedAt": "2026-12-14T03:16:00.000Z",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424070"
+     "title": "셀트리온, 유럽서 ‘허쥬마’ 피하주사 제형 승인 권고 획득",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-14T04:06:00.000Z",
+     "link": "https://www.naeil.com/news/read/612234?ref=naver"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1463,
-  "matched": 619,
-  "avgLeadMin": 540,
+  "flagged": 1460,
+  "matched": 617,
+  "avgLeadMin": 530,
   "recent": [
+   {
+    "keyword": "신혼부부 무자녀",
+    "hitKeyword": "신혼부부 유주택 비중 최고",
+    "hitAt": "2026-12-14T13:30:00+09:00",
+    "leadMin": 28
+   },
    {
     "keyword": "학교",
     "hitKeyword": "고등학교 둔기 침입",
@@ -392,12 +398,6 @@
     "hitKeyword": "한은 65세 정년 연구",
     "hitAt": "2026-12-14T11:30:00+09:00",
     "leadMin": 180
-   },
-   {
-    "keyword": "김선근 인간극장 7억 빚",
-    "hitKeyword": "김선근 배달 알바",
-    "hitAt": "2026-12-14T11:30:00+09:00",
-    "leadMin": 160
    }
   ]
  }
