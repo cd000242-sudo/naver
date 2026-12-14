@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T15:06:29.257Z",
+ "builtAt": "2026-12-14T15:16:32.819Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "문근영 코로나19 확진",
    "sources": [
     "daum"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 9,
+   "articles90": 12,
+   "recent20": 1,
+   "press": 10,
    "firstArticleAt": "2026-12-14T13:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'정평♥' 문근영, 어쩌다 '생방송' 불참했나...알고보니 '코로나 확진' ...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-14T15:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005653529"
+    },
     {
      "title": "문근영, '우발라2' 생방송 당일 코로나19 확진 아쉬움..\"연습 많이 했는...",
      "press": "starnewskorea.com",
@@ -33,12 +39,38 @@
      "press": "spotvnews.co.kr",
      "publishedAt": "2026-12-14T14:51:00.000Z",
      "link": "https://m.entertain.naver.com/article/477/0000643871"
+    }
+   ]
+  },
+  {
+   "keyword": "우리들의 발라드2 김소연",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 4,
+   "press": 7,
+   "firstArticleAt": "2026-12-14T13:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"당연히 잘하겠지\" 로이킴, 김소연 향한 '무한 신뢰'(우발라2) [TV캡처]",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-14T15:14:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110364677518"
     },
     {
-     "title": "문근영, 코로나19 확진에 '우리들의 발라드2' 결승 생방송 불참",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-14T14:44:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631514"
+     "title": "'우리들의 발라드 시즌2' 결승 우승 투표 1위 김소연·2위 박진서",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-14T15:12:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781899"
+    },
+    {
+     "title": "'우리들의 발라드2' 온라인 사전 투표 1위는 김소연, 6위는 허채민···...",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-14T15:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000328680"
     }
    ]
   },
@@ -47,30 +79,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 6,
-   "recent20": 4,
+   "articles90": 8,
+   "recent20": 7,
    "press": 6,
-   "firstArticleAt": "2026-12-14T14:25:00.000Z",
+   "firstArticleAt": "2026-12-14T14:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[허진의 뉴스터치] K의 남발",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572476?sid=110"
+     "title": "[포토] 이뉴스투데이 신지원 기자, '소상공인연합회 보도대상' 수상",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-14T15:14:00.000Z",
+     "link": "https://www.ajunews.com/view/20261215000953431"
     },
     {
-     "title": "[포토뉴스] 조웅희 화천군의장 AI기반 어르신 건강관리 현장 방문 격려",
+     "title": "[포토뉴스]홍천군 여성친화도시 지정 현판식",
      "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-14T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001237850?sid=102"
+     "publishedAt": "2026-12-14T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001237918?sid=102"
     },
     {
-     "title": "해남 배추 \"중국산 둔갑\" 가짜뉴스 철퇴를",
-     "press": "gjdream.com",
-     "publishedAt": "2026-12-14T15:00:00.000Z",
-     "link": "http://www.gjdream.com/news/articleView.html?idxno=675136"
+     "title": "[포토뉴스]인제 북면다함께돌봄센터 이웃돕기 쌀 전달",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-14T15:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001237877?sid=102"
     }
    ]
   },
@@ -139,80 +171,14 @@
    ]
   },
   {
-   "keyword": "우리들의 발라드2",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T13:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'우리들의 발라드2' 온라인 사전 투표 1위는 김소연, 6위는 허채민···...",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-14T15:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000328680"
-    },
-    {
-     "title": "문근영, 코로나19 확진에 '우리들의 발라드2' 결승 생방송 불참",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-14T14:44:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631514"
-    },
-    {
-     "title": "‘우리들의 발라드2’ 파이널, 문근영 어디 갔나 했더니…코로나19 확진",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-14T14:12:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797257430532611010"
-    }
-   ]
-  },
-  {
-   "keyword": "김종현 이현주 열애 인정",
-   "sources": [
-    "signal.bz",
-    "nate",
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T13:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김종현·이현주, 아이돌 커플 탄생…동거설은 부인",
-     "press": "donga.com",
-     "publishedAt": "2026-12-14T13:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769699?sid=102"
-    },
-    {
-     "title": "김종현♥이현주, 열애 인정…“좋은 만남, 응원해주세요“",
-     "press": "dispatch.co.kr",
-     "publishedAt": "2026-12-14T13:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/433/0000133233"
-    },
-    {
-     "title": "잠옷까지 닮았다더니…뉴이스트 김종현♥에이프릴 이현주, 연인 맞지만...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-14T13:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001150241"
-    }
-   ]
-  },
-  {
    "keyword": "폭언한 대표 직무정지",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T13:44:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T14:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,77 +201,13 @@
      "link": "https://n.news.naver.com/mnews/article/422/0000936251?sid=101"
     }
    ]
-  },
-  {
-   "keyword": "김지수 여행사 운영",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T14:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김지수, 프라하서 여행사 대표 변신 \"말만 대표, 현장서 직접 뛰어\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-14T15:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014382896"
-    },
-    {
-     "title": "김지수, 프라하 여행사 얼마나 잘되길래…한국 올 시간도 없다? \"영세한...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-14T14:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002089951"
-    },
-    {
-     "title": "김지수, 프라하서 여행사 운영…\"아직 작은 회사\"",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-14T14:38:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631512"
-    }
-   ]
-  },
-  {
-   "keyword": "초등학교 차량 돌진 사고",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T13:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강원 평창 초등학교 인근 차량 돌진 사고‥70대 운전자 숨져",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-14T13:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542096?sid=102"
-    },
-    {
-     "title": "[속보] 70대 운전 차량이 초등학교로 돌진…운전자 숨지고, 초등생 2명 ...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-14T13:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064482?sid=102"
-    },
-    {
-     "title": "평창서 승용차가 초등학교로 돌진…70대 운전자 숨지고 학생 2명 부상",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-14T13:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003489033?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1629,
-  "matched": 716,
-  "avgLeadMin": 612,
+  "flagged": 1625,
+  "matched": 711,
+  "avgLeadMin": 601,
   "recent": [
    {
     "keyword": "간쑤성 지진",
