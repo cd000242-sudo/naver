@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T14:36:17.956Z",
+ "builtAt": "2026-12-14T14:46:21.286Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,25 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 22,
  "candidates": [
   {
-   "keyword": "우리들의 발라드2 김수아",
+   "keyword": "문근영 코로나19 확진",
    "sources": [
     "daum"
    ],
-   "articles90": 4,
+   "articles90": 10,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T13:14:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-14T13:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김수아, 쉼터서 사랑 받고 '나비효과' 열창…현재 2위(우발라2) [TV캡처]",
-     "press": "stoo.com",
+     "title": "문근영, 코로나19 확진에 '우리들의 발라드2' 결승 생방송 불참",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-14T14:44:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631514"
+    },
+    {
+     "title": "문근영, 생방송 당일 코로나 확진..'우발라2' 파이널 불참에 아쉬움",
+     "press": "sportschosun.com",
      "publishedAt": "2026-12-14T14:22:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110364377854"
+     "link": "https://m.entertain.naver.com/article/076/0004475155"
+    },
+    {
+     "title": "문근영, 코로나19 확진으로 '우발라2' 생방송 불참 \"방송 보고 있을 것\"",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-14T14:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003495353"
+    }
+   ]
+  },
+  {
+   "keyword": "우리들의 발라드2",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T13:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "문근영, 코로나19 확진에 '우리들의 발라드2' 결승 생방송 불참",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-14T14:44:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631514"
     },
     {
      "title": "‘우리들의 발라드2’ 파이널, 문근영 어디 갔나 했더니…코로나19 확진",
@@ -35,43 +68,42 @@
      "link": "http://www.celuvmedia.com/article.php?aid=1797257430532611010"
     },
     {
-     "title": "문근영, 코로나 확진 판정 ‘우리들의 발라드2’ 생방송 파이널 불참",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-14T13:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001197319"
+     "title": "문근영 '우리들의 발라드2' 결승 생방송 불참 이유는?",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-14T13:54:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781884"
     }
    ]
   },
   {
-   "keyword": "폭언한 대표 직무정지",
+   "keyword": "조희대 탄핵심판 29일 첫 기일",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-14T13:10:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T14:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "GC녹십자, '임직원에 폭언' 계열사 대표 직무정지",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T14:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936251?sid=101"
+     "title": "曺 탄핵심판 29일 첫 준비기일…증인 채택·재판관 회피가 변수",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-14T14:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692763?sid=102"
     },
     {
-     "title": "'인간존중' 기업 맞아?...기업 이념 의심받는 GC녹십자, 계열사 대표 직...",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-14T13:44:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207615"
+     "title": "조희대 대법원장 탄핵심판 29일 첫 변론준비기일…수명재판관 정계선·...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-14T14:24:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612142304283b8b"
     },
     {
-     "title": "직원에 “XXX” 욕설 파문 속 GC녹십자엠에스 대표 직무정지",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-14T13:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136651?sid=102"
+     "title": "조희대 탄핵심판 29일 첫 준비기일… 전담연구팀 구성",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-12-14T14:02:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=564487"
     }
    ]
   },
@@ -108,41 +140,41 @@
    ]
   },
   {
-   "keyword": "5.8 지진 구조 작업 중입니다.",
+   "keyword": "폭언한 대표 직무정지",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-14T13:30:00.000Z",
+   "firstArticleAt": "2026-12-14T13:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "최소 62명 사망한 지진 中 간쑤성에서 발생",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-14T14:12:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261214010005736"
+     "title": "GC녹십자, '임직원에 폭언' 계열사 대표 직무정지",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-14T14:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936251?sid=101"
     },
     {
-     "title": "새벽 지진에 낡은 흙벽돌집 붕괴… 中 간쑤성서 최소 62명 사망",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-14T13:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015299?sid=104"
+     "title": "'인간존중' 기업 맞아?...기업 이념 의심받는 GC녹십자, 계열사 대표 직...",
+     "press": "livebiz.today",
+     "publishedAt": "2026-12-14T13:44:00.000Z",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207615"
     },
     {
-     "title": "중국 간쑤성 규모 5.8 지진 피해 확대…사망자 62명·부상자 121명",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-14T13:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005455227?sid=104"
+     "title": "직원에 “XXX” 욕설 파문 속 GC녹십자엠에스 대표 직무정지",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-14T13:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136651?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1622,
+  "flagged": 1624,
   "matched": 715,
   "avgLeadMin": 613,
   "recent": [
