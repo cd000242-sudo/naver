@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T01:00:45.752Z",
+ "builtAt": "2026-12-14T01:10:49.841Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,49 +11,55 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "이재명 지지율 최저",
+   "keyword": "지지율 취임 후 최저",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 47,
-   "recent20": 4,
-   "press": 46,
-   "firstArticleAt": "2026-12-13T23:33:00.000Z",
+   "articles90": 37,
+   "recent20": 6,
+   "press": 37,
+   "firstArticleAt": "2026-12-13T23:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 조희대 탄핵·한준호 파장…李대통령 지지율 33.2% 역대 최저",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-14T00:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139263?sid=100"
+     "title": "李대통령 지지율 33.2%, 취임후 최저···일간집계 20%대 첫 기록도[리...",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-14T01:08:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162336"
     },
     {
-     "title": "李 지지율 33.2% '취임 후 최저'…조희대 탄핵 전후 일간 지지율도 첫 2...",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-14T00:54:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=733641"
+     "title": "[리얼미터] 탄핵 역풍? 李대통령·민주당 최저치, 국힘 최고치 경신[여...",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-14T01:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002470273?sid=100"
     },
     {
-     "title": "[여론조사] 이재명 지지율 첫 20%대 추락...대학가 시국선언·한준호 여...",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-14T00:54:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=134276"
+     "title": "대학가 '탄핵 반대' 확산 속…李 지지율 학생층서 17%대로 급락",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-14T01:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005365292?sid=100"
     }
    ]
   },
   {
-   "keyword": "유승민 딸 교수 부정청탁",
+   "keyword": "유담 인천대 부정청탁",
    "sources": [
     "daum"
    ],
-   "articles90": 48,
-   "recent20": 10,
-   "press": 41,
-   "firstArticleAt": "2026-12-13T23:31:00.000Z",
+   "articles90": 28,
+   "recent20": 5,
+   "press": 26,
+   "firstArticleAt": "2026-12-13T23:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "감사원, 유담 교수 임용 심사 기준 어긋나…유승민 \"기획된 정치 보복\"",
+     "press": "theopiniontimes.news",
+     "publishedAt": "2026-12-14T01:05:00.000Z",
+     "link": "https://theopiniontimes.news/%ec%9c%a0%eb%8b%b4-%ea%b5%90%ec%88%98-%ec%9e%84%ec%9a%a9-%ea%b0%90%ec%82%ac-%ea%b2%b0%ea%b3%bc-%ec%9c%a0%ec%8a%b9%eb%af%bc-%ec%a0%95%ec%b9%98-%eb%b3%b4%eb%b3%b5-%eb%b0%98%eb%b0%95/"
+    },
     {
      "title": "감사원 \"유승민 딸 인천대 교수 임용 과정서 부정청탁 확인\"",
      "press": "fnnews.com",
@@ -65,44 +71,38 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-14T00:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005454779?sid=100"
-    },
-    {
-     "title": "“2위로 합격할 수 있어 1점 줬다”…유담 교수 임용 감사보고서 전문 ...",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-12-14T00:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000054033?sid=100"
     }
    ]
   },
   {
-   "keyword": "서울변회 대법원장 탄핵",
+   "keyword": "李대통령 한국 주식 저평가",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-13T23:38:00.000Z",
-   "exclusive": true,
+   "articles90": 18,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-13T23:44:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울변회 \"대법원장 탄핵 가결 유감… 헌재, 조속히 결론 내야\"",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-14T00:34:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231037"
+     "title": "李대통령 외신 인터뷰서 '코스피 세일즈'...\"韓주식 지금이 가장 쌀수도...",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-14T00:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005454783?sid=100"
     },
     {
-     "title": "서울변회 \"조희대 탄핵 가결 유감…헌재 신속히 결정해야\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-14T00:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657198?sid=102"
+     "title": "李대통령, 美 현지 언론 인터뷰서 국내 증시 저평가 진단… “앞으로는...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-14T00:54:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612140952362643b3279dfb36_12"
     },
     {
-     "title": "서울변회 \"대법원장 탄핵소추 깊은 유감…헌재 신속히 결정해야\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-14T00:23:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261214000232"
+     "title": "李대통령 \"한국 증시 여전히 저평가…지금이 매수 적기일 수 있어\"",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-14T00:48:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321956"
     }
    ]
   },
@@ -111,30 +111,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 39,
-   "recent20": 14,
-   "press": 13,
+   "articles90": 42,
+   "recent20": 12,
+   "press": 16,
    "firstArticleAt": "2026-12-14T00:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'대법원장 탄핵 규탄' 대학가 시국선언문 바라보는 장동혁-정점식 [포토...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-14T00:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561258?sid=100"
+     "title": "장동혁 \"중학생까지 대법원장 탄핵 규탄⋯민주당, 안 부끄럽나\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-14T01:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001083602?sid=100"
     },
     {
-     "title": "장동혁 \"정권 폭주막을 일차책임 헌재에…쓰레기 탄핵 기각해야\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-14T00:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016496927?sid=100"
+     "title": "장동혁 \"與, 본인들 학생운동만 영원한 훈장인가…민심 화약고에 불\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-14T01:04:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449403"
     },
     {
-     "title": "장동혁 \"대학가·청소년 분노 들끓어…헌재, 曺 탄핵 즉각 기각해야\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-14T00:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561256?sid=100"
+     "title": "장동혁 \"대법원장 탄핵안 즉각 기각해야\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-14T01:02:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780883"
+    }
+   ]
+  },
+  {
+   "keyword": "유승민 딸 교수 임용 논란",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 2,
+   "press": 15,
+   "firstArticleAt": "2026-12-13T23:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "감사원, 유담 교수 임용 심사 기준 어긋나…유승민 \"기획된 정치 보복\"",
+     "press": "theopiniontimes.news",
+     "publishedAt": "2026-12-14T01:05:00.000Z",
+     "link": "https://theopiniontimes.news/%ec%9c%a0%eb%8b%b4-%ea%b5%90%ec%88%98-%ec%9e%84%ec%9a%a9-%ea%b0%90%ec%82%ac-%ea%b2%b0%ea%b3%bc-%ec%9c%a0%ec%8a%b9%eb%af%bc-%ec%a0%95%ec%b9%98-%eb%b3%b4%eb%b3%b5-%eb%b0%98%eb%b0%95/"
+    },
+    {
+     "title": "“2위로 합격할 수 있어 1점 줬다”…유담 교수 임용 감사보고서 전문 ...",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-12-14T00:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000054033?sid=100"
+    },
+    {
+     "title": "“딸 교수 채용 때 전화” 감사원 VS 유승민 “기획된 정치 보복”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-14T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001891048?sid=100"
     }
    ]
   },
@@ -143,75 +175,74 @@
    "sources": [
     "google"
    ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-13T23:49:00.000Z",
+   "articles90": 15,
+   "recent20": 7,
+   "press": 14,
+   "firstArticleAt": "2026-12-14T00:00:00.000Z",
    "exclusive": true,
    "capped": true,
    "samples": [
     {
-     "title": "법무법인 화우, '국제 원전·인프라 전문가' 남기돈 선임외국변호사 영...",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-14T00:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005454781?sid=102"
+     "title": "법무법인 화우, ‘국제 원전·인프라 전문가’ 남기돈 외국변호사 영입",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-14T01:08:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660402"
     },
     {
-     "title": "[안귀옥 변호사의 부부의 진실 Ⅱ] 14화 미지급 퇴직금 2억 4천만 원도 ...",
-     "press": "fntoday.co.kr",
-     "publishedAt": "2026-12-14T00:54:00.000Z",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=405014"
+     "title": "TV→무대, 흥행 조짐...'이상한 변호사 우영우' 연말 뮤지컬 시장서 존재...",
+     "press": "nc.press",
+     "publishedAt": "2026-12-14T01:05:00.000Z",
+     "link": "https://www.nc.press/news/articleView.html?idxno=633273"
     },
     {
-     "title": "화우, 원전·에너지 전문가 남기돈 외국변호사 영입",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-14T00:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855830?sid=102"
+     "title": "뮤지컬 '이상한 변호사 우영우' 영상 200만 뷰…예매 랭킹 1위",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-14T01:04:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3780878"
     }
    ]
   },
   {
-   "keyword": "유담",
+   "keyword": "이재명, 마이애미 도착",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 13,
    "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-13T23:45:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-13T23:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“2위로 합격할 수 있어 1점 줬다”…유담 교수 임용 감사보고서 전문 ...",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-12-14T00:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000054033?sid=100"
+     "title": "李 대통령, 美 마이애미 도착…G20 정상회의 참석",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-14T00:54:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174031"
     },
     {
-     "title": "감사원 \"인천대 유담 교수 채용 과정서 공정성 훼손\"",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-12-14T00:34:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044017"
+     "title": "李대통령, G20 참석차 美 마이애미 도착…“국익 극대화”",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-14T00:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136477?sid=100"
     },
     {
-     "title": "유승민, 딸 유담 인천대 교수 채용 의혹에 \"부정 청탁 없었다…정치 감...",
-     "press": "kizmom.com",
-     "publishedAt": "2026-12-14T00:30:00.000Z",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114603"
+     "title": "미중 정상, 15일 만찬…“이재명과 만날 것, 좋은 관계”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-14T00:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312527?sid=104"
     }
    ]
   },
   {
    "keyword": "환율",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 1,
    "press": 9,
-   "firstArticleAt": "2026-12-13T23:33:00.000Z",
+   "firstArticleAt": "2026-12-14T00:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,17 +267,56 @@
    ]
   },
   {
-   "keyword": "김선근 아나운서",
+   "keyword": "출근하는 김상환 헌법재판소장",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 22,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-13T23:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "입 꾹 닫은 김상환 헌법재판소장…첫 재판관 회의 열고 조희대 탄핵 심...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-14T01:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370638?sid=102"
+    },
+    {
+     "title": "탄핵심판 재판관회의 앞둔 김상환 헌재소장",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-14T01:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001891052?sid=102"
+    },
+    {
+     "title": "김상환 헌재소장, '조희대 탄핵' 말아껴...재판관 회피 등 논의",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-14T00:54:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328158/?sc=Naver"
+    }
+   ]
+  },
+  {
+   "keyword": "김선근 아나운서",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 8,
    "recent20": 1,
-   "press": 7,
+   "press": 8,
    "firstArticleAt": "2026-12-14T00:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'빚 7억원' 김선근, KBS 아나운서 퇴사…\"배달하며 번 3만원, 일주일 식...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-14T01:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000788830"
+    },
     {
      "title": "\"내가 전현무 못 될 게 뭐냐\"…KBS 떠났다가 7억 빚진 아나운서",
      "press": "fnnews.com",
@@ -258,44 +328,70 @@
      "press": "tvreport.co.kr",
      "publishedAt": "2026-12-14T00:25:00.000Z",
      "link": "https://m.entertain.naver.com/article/213/0001411658"
-    },
-    {
-     "title": "김선근 아나운서, 배달 알바 근황 공개…\"투자 실패해 빚 7억\"(인간극장...",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-14T00:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763655"
     }
    ]
   },
   {
-   "keyword": "출근하는 김상환 헌법재판소장",
+   "keyword": "류화영 남편 요식업 사업가",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 4,
+   "articles90": 6,
+   "recent20": 0,
    "press": 6,
-   "firstArticleAt": "2026-12-13T23:47:00.000Z",
+   "firstArticleAt": "2026-12-13T23:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김상환 헌재소장, '조희대 탄핵' 말아껴...재판관 회피 등 논의",
-     "press": "jasm.co.kr",
+     "title": "류화영 '3살 연상 사업가' 남편=요식업 종사자였다…결혼 3개월 만에 공...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-14T00:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498159"
+    },
+    {
+     "title": "\"요식업 하는 남편\"… 류화영, 결혼 3개월 만에 남편 직업 공개",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-14T00:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000971207"
+    },
+    {
+     "title": "류화영, 결혼 3개월 만에 남편 직업 공개 \"요식업 하는 남편 두길 잘했...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-14T00:02:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=789589"
+    }
+   ]
+  },
+  {
+   "keyword": "김남준 한준호 임명 촉구",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T00:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "더민초 71명 중 회견장엔 2명...'한준호 임명 촉구' 동참 10명뿐?",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-14T00:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525402?sid=100"
+    },
+    {
+     "title": "\"결정적 한 방 없었다\" \"낙마 사유 못 찾아\"…한준호 엄호 나선 친명",
+     "press": "sisajournal.com",
      "publishedAt": "2026-12-14T00:54:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328158/?sc=Naver"
+     "link": "https://n.news.naver.com/mnews/article/586/0000144274?sid=100"
     },
     {
-     "title": "[포토] 헌법재판소 들어서는 김상환 헌재소장",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-14T00:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855813?sid=102"
-    },
-    {
-     "title": "[포토] 조희대 대법원장 탄핵심판 재판관회의 앞둔 김상환 헌재소장",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-14T00:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005855814?sid=102"
+     "title": "[전격시사] ‘논란의 한준호’, 대통령 임명 강행? (김형주) “안고 가겠...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-14T00:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012312530?sid=100"
     }
    ]
   },
@@ -330,14 +426,82 @@
      "link": "https://m.entertain.naver.com/article/468/0001287488"
     }
    ]
+  },
+  {
+   "keyword": "상속세",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T00:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'세금 지옥' 한국...재산세·상속세 OECD 3년째 1위",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-14T00:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006424800?sid=101"
+    },
+    {
+     "title": "한국 재산 세수 비중 11.5%, 3년 연속 OECD 1위…거래·상속세 영향 커",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-14T00:34:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L261214092442099f"
+    },
+    {
+     "title": "[2027 경제전망 포럼] 불어나는 상속세 부담…\"자산 10~15% 현금 보유해...",
+     "press": "dealsite.co.kr",
+     "publishedAt": "2026-12-14T00:02:00.000Z",
+     "link": "https://dealsite.co.kr/articles/174450"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1425,
-  "matched": 614,
-  "avgLeadMin": 539,
+  "flagged": 1426,
+  "matched": 619,
+  "avgLeadMin": 535,
   "recent": [
+   {
+    "keyword": "이원석 5년 전 이혼 고백",
+    "hitKeyword": "이원석 동안 비결",
+    "hitAt": "2026-12-14T10:00:00+09:00",
+    "leadMin": 201
+   },
+   {
+    "keyword": "데이브레이크 이원석 이혼",
+    "hitKeyword": "이원석 동안 비결",
+    "hitAt": "2026-12-14T10:00:00+09:00",
+    "leadMin": 181
+   },
+   {
+    "keyword": "이원석 이혼 심경",
+    "hitKeyword": "이원석 동안 비결",
+    "hitAt": "2026-12-14T10:00:00+09:00",
+    "leadMin": 150
+   },
+   {
+    "keyword": "이원석 이혼 심경 고백",
+    "hitKeyword": "이원석 동안 비결",
+    "hitAt": "2026-12-14T10:00:00+09:00",
+    "leadMin": 120
+   },
+   {
+    "keyword": "이원석 안정 이사",
+    "hitKeyword": "이원석 동안 비결",
+    "hitAt": "2026-12-14T10:00:00+09:00",
+    "leadMin": 110
+   },
+   {
+    "keyword": "천천히 강렬하게",
+    "hitKeyword": "천천히 강렬하게 아역 연기",
+    "hitAt": "2026-12-14T10:00:00+09:00",
+    "leadMin": 90
+   },
    {
     "keyword": "김민수 레인저스 결승 활약",
     "hitKeyword": "김민수 리그컵 우승",
@@ -361,42 +525,6 @@
     "hitKeyword": "한은 정년 연장 효과",
     "hitAt": "2026-12-14T09:00:00+09:00",
     "leadMin": 10
-   },
-   {
-    "keyword": "지하철 3호선",
-    "hitKeyword": "서울 3호선 운행 지연",
-    "hitAt": "2026-12-14T08:30:00+09:00",
-    "leadMin": 40
-   },
-   {
-    "keyword": "고아성 저격",
-    "hitKeyword": "김수민 고아성 저격 논란",
-    "hitAt": "2026-12-14T08:00:00+09:00",
-    "leadMin": 453
-   },
-   {
-    "keyword": "김수민 고아성 저격 사과",
-    "hitKeyword": "김수민 고아성 저격 논란",
-    "hitAt": "2026-12-14T08:00:00+09:00",
-    "leadMin": 20
-   },
-   {
-    "keyword": "푸틴 사르마트 실전배치",
-    "hitKeyword": "사르마트 실전 배치",
-    "hitAt": "2026-12-14T07:30:00+09:00",
-    "leadMin": 594
-   },
-   {
-    "keyword": "이강인 발렌시아전 선발 출전",
-    "hitKeyword": "이강인 자책골 유도",
-    "hitAt": "2026-12-14T07:30:00+09:00",
-    "leadMin": 574
-   },
-   {
-    "keyword": "푸틴 신형 ICBM 실전 배치",
-    "hitKeyword": "사르마트 실전 배치",
-    "hitAt": "2026-12-14T07:30:00+09:00",
-    "leadMin": 564
    }
   ]
  }
