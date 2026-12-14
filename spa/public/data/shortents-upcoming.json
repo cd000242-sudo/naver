@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T15:46:44.131Z",
+ "builtAt": "2026-12-14T15:56:47.539Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "한준호 임명 논란",
    "sources": [
     "nate"
    ],
-   "articles90": 25,
-   "recent20": 0,
-   "press": 21,
-   "firstArticleAt": "2026-12-14T14:19:00.000Z",
+   "articles90": 24,
+   "recent20": 1,
+   "press": 20,
+   "firstArticleAt": "2026-12-14T14:28:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "청문보고서 채택 4시간만에 임명… “더 밀리면 레임덕” 판단한 듯",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-14T15:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015376?sid=100"
+    },
     {
      "title": "[사설] “국민은 언제나 옳다”더니…민심 거스른 한준호 임명 강행",
      "press": "joongang.co.kr",
@@ -33,12 +39,6 @@
      "press": "segye.com",
      "publishedAt": "2026-12-14T15:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004183039?sid=110"
-    },
-    {
-     "title": "한준호, 장관 임명 전날 원광보건대 찾아 “송구”…동문들 “임명 축하...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T15:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572499?sid=102"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 34,
-   "recent20": 6,
+   "recent20": 4,
    "press": 14,
    "firstArticleAt": "2026-12-14T14:30:00.000Z",
    "exclusive": true,
@@ -67,42 +67,10 @@
      "link": "https://n.news.naver.com/mnews/article/022/0004183042?sid=104"
     },
     {
-     "title": "이 대통령, G20 제1세션 참석…성장·규제완화 주제 발언",
-     "press": "news.sbs.co.kr",
+     "title": "G20 정상회의 마이애미서 개막…미·중 무역 휴전 연장 최대 관심",
+     "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-14T15:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410509?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 시국선언",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-14T14:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[사진] 변호사들도 시국선언 “국회, 헌법 위 군림 말라”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-14T15:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572519?sid=102"
-    },
-    {
-     "title": "[사설] 들불처럼 번지는 탄핵 반대, 국민들도 “잘 모른다” 가르칠 건...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-14T15:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015315?sid=110"
-    },
-    {
-     "title": "[뉴미디어 민심] 조희대 탄핵 가결 그 뒤, 유튜브·커뮤니티 민심은",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-14T15:15:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=326593"
+     "link": "https://n.news.naver.com/mnews/article/277/0005856232?sid=101"
     }
    ]
   },
@@ -111,30 +79,94 @@
    "sources": [
     "google"
    ],
-   "articles90": 10,
-   "recent20": 5,
+   "articles90": 13,
+   "recent20": 6,
+   "press": 8,
+   "firstArticleAt": "2026-12-14T14:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "우리들의 발라드 시즌2, 김소연 우승",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-14T15:52:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612150003"
+    },
+    {
+     "title": "김소연, 박예승 251점 차로 꺾었다..'우리들의 발라드2' 최종 우승 [★밤...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-14T15:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003495361"
+    },
+    {
+     "title": "김소연, 최종 우승…박예승 2위·임바다 3위 (‘우리들의 발라드2’)[종...",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-14T15:46:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797263035532613010"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 시국선언",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-14T14:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "법원 6곳 판사 회의… 변호사 895명은 시국선언",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-14T15:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015374?sid=102"
+    },
+    {
+     "title": "‘탄핵 돈벌이’ 나선 양부남… 김어준 유튜브 나가 후원계좌 올려",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-14T15:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015373?sid=100"
+    },
+    {
+     "title": "[사진] 변호사들도 시국선언 “국회, 헌법 위 군림 말라”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-14T15:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572519?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "문근영 코로나19 확진",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-14T14:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "우리들의 발라드2 우승자 김소연",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-14T15:44:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612150001"
+     "title": "'코로나19 확진' 문근영 불참 속…'철학 소녀' 김소연, '우발라2' 최종 ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-14T15:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002089960"
     },
     {
-     "title": "[속보] '우리들의 발라드 시즌2' 최종 우승자 김소연 탄생…준우승 박예...",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-14T15:44:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781906"
+     "title": "'우리들의 발라드2' 파이널, 문근영 불참",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-14T15:36:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16300927"
     },
     {
-     "title": "'우리들의 발라드2' 김소연 우승, 최종 톱3 순위 박예승·임바다",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-14T15:42:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306695"
+     "title": "'정평♥' 문근영, 어쩌다 '생방송' 불참했나...알고보니 '코로나 확진' ...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-14T15:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005653529"
     }
    ]
   },
