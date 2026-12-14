@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-14T03:41:50.971Z",
+ "builtAt": "2026-12-14T03:51:54.466Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "이상민 징역 9년 확정",
@@ -18,29 +18,29 @@
     "daum"
    ],
    "articles90": 80,
-   "recent20": 10,
+   "recent20": 5,
    "press": 59,
-   "firstArticleAt": "2026-12-14T02:32:00.000Z",
+   "firstArticleAt": "2026-12-14T02:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'언론사 단전·단수' 이상민 전 장관, 징역 9년 확정",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-14T03:40:00.000Z",
-     "link": "http://www.breaknews.com/1259641"
+     "title": "이상민, '언론사 단전·단수' 징역 9년…내란 혐의 첫 실형 확정",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-14T03:50:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174052"
     },
     {
-     "title": "대법, ‘언론사 단전·단수’ 이상민 징역 9년 확정",
-     "press": "kyeongin.com",
-     "publishedAt": "2026-12-14T03:40:00.000Z",
-     "link": "https://www.kyeongin.com/article/1776629"
+     "title": "[종합] '단전·단수 지시' 이상민, 상고심도 징역 9년…특검 \"'12·3 내란...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-14T03:48:00.000Z",
+     "link": "https://www.ajunews.com/view/20261214123736803"
     },
     {
-     "title": "이상민 징역 9년... 12·3 내란 주요 피고인 첫 실형 확정",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-14T03:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002539426?sid=102"
+     "title": "이상민 징역 9년 확정…12·3 계엄 741일만에 내란사건 첫 결론(종합2보...",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-14T03:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016497483?sid=102"
     }
    ]
   },
@@ -50,29 +50,61 @@
     "signal.bz"
    ],
    "articles90": 70,
-   "recent20": 9,
-   "press": 51,
-   "firstArticleAt": "2026-12-14T02:20:00.000Z",
+   "recent20": 7,
+   "press": 52,
+   "firstArticleAt": "2026-12-14T02:22:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "한준호·강유정 장관 후보자, 국회 인청보고서 채택",
-     "press": "incheonilbo.com",
-     "publishedAt": "2026-12-14T03:36:00.000Z",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339292"
+     "title": "靑 \"한준호 임명 위한 사전 조치 없었다…당청 조율설은 추측\"",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-14T03:50:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906607"
     },
     {
-     "title": "한준호 청문보고서 與주도 채택…野 \"정권 치명타\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-14T03:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936029?sid=100"
+     "title": "'한준호'라는 거울: 사다리 치운 386과 각자도생 70년대생 [와이파일]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-14T03:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446429?sid=102"
     },
     {
-     "title": "청와대 \"한준호 인청보고서 채택 당·청 조율 아냐\"",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-14T03:34:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324053&inflow=N"
+     "title": "[포토] 한준호 행안부 장관 후보 청문보고서, 국회 행안위 여당 주도로...",
+     "press": "ilyosisa.co.kr",
+     "publishedAt": "2026-12-14T03:44:00.000Z",
+     "link": "https://www.ilyosisa.co.kr/news/article.html?no=259570"
+    }
+   ]
+  },
+  {
+   "keyword": "대학 시국선언",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 46,
+   "recent20": 3,
+   "press": 35,
+   "firstArticleAt": "2026-12-14T02:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대법원장 탄핵소추에 대학가 시국선언…고교생까지",
+     "press": "news.ebs.co.kr",
+     "publishedAt": "2026-12-14T03:44:00.000Z",
+     "link": "http://news.ebs.co.kr/ebsnews/allView/60799960/N"
+    },
+    {
+     "title": "[포토] 국회 복도에 붙은 '대법원장 탄핵 규탄' 대학가 시국선언문",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-14T03:44:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368930"
+    },
+    {
+     "title": "대학생들 잇단 시국선언에 민주당 \"오해 풀겠다\"…대대적 여론전 착수",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-14T03:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657251?sid=100"
     }
    ]
   },
@@ -81,30 +113,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 45,
-   "recent20": 1,
-   "press": 37,
-   "firstArticleAt": "2026-12-14T02:12:00.000Z",
+   "articles90": 32,
+   "recent20": 2,
+   "press": 30,
+   "firstArticleAt": "2026-12-14T02:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조희대, 탄핵심판 대리인단 구성…이종석 前헌재소장 등 4명 선임",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-14T03:48:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5094785"
+    },
+    {
+     "title": "조희대 탄핵심판 대리인단 구성… 이종석 전 헌재소장 합류",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-14T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211489?sid=102"
+    },
     {
      "title": "조희대, 탄핵심판 대리인단 선임…'경북고 후배' 이종석 前헌재소장 등...",
      "press": "newsis.com",
      "publishedAt": "2026-12-14T03:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014381590?sid=102"
-    },
-    {
-     "title": "조희대, 탄핵심판 대리인에 이종석 전 헌재소장 등 4명 선임",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-14T03:20:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660488"
-    },
-    {
-     "title": "조희대 탄핵심판 대리인에 이종석 전 헌재소장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T03:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009343520?sid=102"
     }
    ]
   },
@@ -113,15 +145,21 @@
    "sources": [
     "google"
    ],
-   "articles90": 65,
-   "recent20": 4,
+   "articles90": 66,
+   "recent20": 3,
    "press": 29,
    "firstArticleAt": "2026-12-14T02:23:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "홍익표 \"9·19 군사합의 복원이 제일 중요\"…남북·유엔사 3자 대화 제안",
+     "title": "홍익표 \"'韓 패싱' 없을 것…'평화적 두 국가론=분단 고착화' 아냐\"(종합...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T03:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009343566?sid=100"
+    },
+    {
+     "title": "홍익표 \"9·19 군사합의 복원이 제일 중요\"",
      "press": "wolyo.co.kr",
      "publishedAt": "2026-12-14T03:40:00.000Z",
      "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322095"
@@ -131,12 +169,6 @@
      "press": "hidomin.com",
      "publishedAt": "2026-12-14T03:38:00.000Z",
      "link": "https://www.hidomin.com/news/articleView.html?idxno=733677"
-    },
-    {
-     "title": "홍익표 청문회서도 ‘조희대 탄핵’ 공방… 與 “쓸데없는 소리”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-14T03:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769566?sid=100"
     }
    ]
   },
@@ -145,13 +177,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 21,
+   "articles90": 22,
    "recent20": 1,
-   "press": 21,
+   "press": 22,
    "firstArticleAt": "2026-12-14T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[MTN NOW] 고용노동부, '노동자 5명 사망' HD현대중공업에 과태료 5.8억원...",
+     "press": "news.mtn.co.kr",
+     "publishedAt": "2026-12-14T03:42:00.000Z",
+     "link": "https://news.mtn.co.kr/article/2026121410433314300"
+    },
     {
      "title": "‘올해만 5명 사망’ HD현대중공업, 특별감독서 798건 적발… 과태료 5....",
      "press": "biz.chosun.com",
@@ -163,44 +201,39 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-14T03:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012312627?sid=101"
-    },
-    {
-     "title": "5달 새 5명 숨진 HD현대중공업에 ‘특별감독’…493건 사법처리",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-14T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002836746?sid=102"
     }
    ]
   },
   {
    "keyword": "간쑤성 지진",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
    "articles90": 22,
-   "recent20": 2,
+   "recent20": 3,
    "press": 19,
-   "firstArticleAt": "2026-12-14T02:13:00.000Z",
+   "firstArticleAt": "2026-12-14T02:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "中 간쑤성 규모 5.8 지진 사망자 39명으로 늘어…91명 부상(종합2보)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-14T03:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009343552?sid=104"
+    },
+    {
+     "title": "中간쑤성 5.8 지진에 최소 39명 사망…시진핑, 전력구조 지시",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-14T03:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000549200?sid=104"
+    },
     {
      "title": "中 간쑤성 덮친 새벽 지진에 최소 39명 사망…폭설 속 필사의 구조작업",
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-14T03:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003166125?sid=104"
-    },
-    {
-     "title": "中 간쑤성 5.8 지진발생, 최소 39명 사망…시진핑, 구조에 전력 지시",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-14T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000163894?sid=104"
-    },
-    {
-     "title": "중국 간쑤성 지진으로 최소 39명 사망…눈 계속 내려 구조 난항",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-14T03:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410352?sid=104"
     }
    ]
   },
@@ -209,10 +242,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
+   "articles90": 14,
    "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-14T02:12:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-14T02:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -229,267 +262,42 @@
      "link": "https://www.gpkorea.com/news/articleView.html?idxno=149606"
     },
     {
-     "title": "LG전자, 로봇용 피지컬 AI 글로벌 안전 인증 획득",
-     "press": "itdaily.kr",
+     "title": "LG전자 ‘안전한 로봇’ 시대 연다… 피지컬 AI ‘UL인증’ 세계 첫 획득",
+     "press": "munhwa.com",
      "publishedAt": "2026-12-14T02:58:00.000Z",
-     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243647"
+     "link": "https://n.news.naver.com/mnews/article/021/0002839842?sid=101"
     }
    ]
   },
   {
-   "keyword": "GS건설 한진 로봇 배송",
+   "keyword": "유방암",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-14T02:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[민주 부동산] GS건설·대보건설·IPARK현대산업개발",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-14T03:36:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174049"
-    },
-    {
-     "title": "GS건설, 자이 설계부터 로봇 배송 고려...한진과 내년 시범사업 추진",
-     "press": "asiaa.co.kr",
-     "publishedAt": "2026-12-14T03:28:00.000Z",
-     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=275869"
-    },
-    {
-     "title": "GS건설, 한진과 아파트 로봇 배송 추진…세대 현관까지 택배 전달",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-14T03:22:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368931"
-    }
-   ]
-  },
-  {
-   "keyword": "유승민 딸 교수 부정청탁",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 16,
+   "articles90": 7,
    "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-14T02:13:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-14T02:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[이슈] 감사원 \"유승민, 딸 인천대 교수 임용 과정서 부정청탁\"…과태료...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-14T03:36:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750672"
-    },
-    {
-     "title": "감사원 “유승민 딸 유담 인천대 교수 채용 과정 부정 청탁 확인”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-14T03:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012312626?sid=100"
-    },
-    {
-     "title": "[속보] 감사원 “유승민 딸 유담 인천대 교수 임용 심사 채용 기준 어긋...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-14T03:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001237675?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "마이스터건설 시정명령",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-14T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“자금난” 핑계로 공사대금 미지급…마이스터건설 제재",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-14T03:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064336?sid=101"
-    },
-    {
-     "title": "하도급대금 2년 넘게 미지급한 마이스터건설…공정위 시정명령",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-14T03:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261214093034558"
-    },
-    {
-     "title": "마이스터건설, 하도급대금 1억5천만 미지급…공정위 제재",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-14T03:02:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449439"
-    }
-   ]
-  },
-  {
-   "keyword": "12월 14일",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2026-12-14T03:10:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "[초박빙 열전] 라포엠 VS 포레스텔라, 12월 네티즌 어워즈 최고그룹상 4...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-14T03:40:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636025"
-    },
-    {
-     "title": "[중국 뉴스 브리핑] 2026년 12월 14일",
-     "press": "kr.people.com.cn",
-     "publishedAt": "2026-12-14T03:34:00.000Z",
-     "link": "http://kr.people.com.cn/n3/2026/1214/c203201-20528915.html"
-    },
-    {
-     "title": "대전 동구, 12월 정기분 자동차세 72억500만 원 부과",
-     "press": "chungnamilbo.co.kr",
-     "publishedAt": "2026-12-14T03:32:00.000Z",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926641"
-    }
-   ]
-  },
-  {
-   "keyword": "윤택",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-14T02:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'자연인' 윤택, 양복 입고 청와대 갔다가 시끌…\"봉사에 좌우가 어딨나...",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-14T03:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063850?sid=102"
-    },
-    {
-     "title": "윤택, 청와대 방문했다가→'정치색 논란'…\"봉사에 좌우가 어디 있나\" [...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-14T03:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000498278"
-    },
-    {
-     "title": "정장 입고 청와대 간 ‘자연인’ 윤택, “너 좌파였냐” 악플에 “답답...",
+     "title": "유방암 병리 판독하는 AI, 정확도 높아도 놓치는 암 있다",
      "press": "seoul.co.kr",
+     "publishedAt": "2026-12-14T03:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708644?sid=102"
+    },
+    {
+     "title": "인천성모병원 강영준 교수, AI 유방암 병리 판독 한계 확인",
+     "press": "medipana.com",
+     "publishedAt": "2026-12-14T03:16:00.000Z",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424070"
+    },
+    {
+     "title": "셀트리온, 유럽서 유방암 치료제 '허쥬마' SC 제형 추가 승인 권고 획득",
+     "press": "businesspost.co.kr",
      "publishedAt": "2026-12-14T03:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003708634?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "이재욱, 훈련 중 어깨 부상 재활 중",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-14T02:17:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재욱, 군 훈련 중 어깨 부상으로 수술 \"재활 치료 중\"",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-14T03:18:00.000Z",
-     "link": "http://www.joynews24.com/view/2036990"
-    },
-    {
-     "title": "뒤늦게 전해진 소식… 이재욱, 군 복무 중 걱정스러운 근황 전해졌다",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-14T03:10:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1183031"
-    },
-    {
-     "title": "이재욱, 군 복무 중 어깨 부상…\"수술 받고 재활치료\"",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-14T03:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001276090?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "소비자중심 6회 연속",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-14T02:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "동승통상(요넥스코리아), 소비자중심경영 6회 연속 지정…동종업계 최초",
-     "press": "intn.co.kr",
-     "publishedAt": "2026-12-14T02:54:00.000Z",
-     "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000943"
-    },
-    {
-     "title": "신한라이프, 소비자중심경영 '6회 연속' 지정사업자로 뽑혔다",
-     "press": "newsbrite.net",
-     "publishedAt": "2026-12-14T02:52:00.000Z",
-     "link": "http://www.newsbrite.net/news/articleView.html?idxno=202123"
-    },
-    {
-     "title": "신한라이프, 소비자중심경영 지정사업자 6회 연속 선정",
-     "press": "efnews.co.kr",
-     "publishedAt": "2026-12-14T02:46:00.000Z",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134766"
-    }
-   ]
-  },
-  {
-   "keyword": "정부",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 4,
-   "press": 6,
-   "firstArticleAt": "2026-12-14T03:14:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "[속보] “소득 제한 없이 급전 100만원”…내년 정부 지원 대출, 누가 받...",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-14T03:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136510?sid=101"
-    },
-    {
-     "title": "\"日정부, 안보 문서에 '비핵 3원칙' 예외 명기 보류\" <교도>",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-14T03:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016497467?sid=104"
-    },
-    {
-     "title": "정부, 엘리엇에 지급할 법률비용 이자 58억 늘어",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-14T03:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006424941?sid=102"
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454401"
     }
    ]
   },
@@ -499,7 +307,7 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 3,
+   "recent20": 2,
    "press": 6,
    "firstArticleAt": "2026-12-14T02:29:00.000Z",
    "exclusive": false,
@@ -526,9 +334,9 @@
    ]
   },
   {
-   "keyword": "유방암",
+   "keyword": "소비자중심 6회 연속",
    "sources": [
-    "google"
+    "nate"
    ],
    "articles90": 6,
    "recent20": 0,
@@ -538,22 +346,87 @@
    "capped": false,
    "samples": [
     {
-     "title": "인천성모병원 강영준 교수, AI 유방암 병리 판독 한계 확인",
-     "press": "medipana.com",
-     "publishedAt": "2026-12-14T03:16:00.000Z",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424070"
+     "title": "동승통상(요넥스코리아), 소비자중심경영 6회 연속 지정…동종업계 최초",
+     "press": "intn.co.kr",
+     "publishedAt": "2026-12-14T02:54:00.000Z",
+     "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000943"
     },
     {
-     "title": "셀트리온, 유럽서 유방암 치료제 '허쥬마' SC 제형 추가 승인 권고 획득",
-     "press": "businesspost.co.kr",
+     "title": "신한라이프, 소비자중심경영 '6회 연속' 지정사업자로 뽑혔다",
+     "press": "newsbrite.net",
+     "publishedAt": "2026-12-14T02:52:00.000Z",
+     "link": "http://www.newsbrite.net/news/articleView.html?idxno=202123"
+    },
+    {
+     "title": "신한라이프, 공정위 '소비자중심경영' 6회 연속 지정사업자 뽑혀",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-14T02:46:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306668"
+    }
+   ]
+  },
+  {
+   "keyword": "이재욱, 훈련 중 어깨 부상 재활 중",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T02:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재욱, 군 훈련 중 어깨 연골 파열에 위팔뼈 머리 함몰…뒤늦게 알려진...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-14T03:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001287567"
+    },
+    {
+     "title": "이재욱, 군 훈련 중 어깨 부상으로 수술 \"재활 치료 중\"",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-14T03:18:00.000Z",
+     "link": "http://www.joynews24.com/view/2036990"
+    },
+    {
+     "title": "뒤늦게 전해진 소식… 이재욱, 군 복무 중 걱정스러운 근황 전해졌다",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-14T03:10:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1183031"
+    }
+   ]
+  },
+  {
+   "keyword": "윤택",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-14T02:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'자연인' 윤택, 양복 입고 청와대 갔다가 시끌…\"봉사에 좌우가 어딨나...",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-14T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063850?sid=102"
+    },
+    {
+     "title": "윤택, 청와대 방문했다가→'정치색 논란'…\"봉사에 좌우가 어디 있나\" [...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-14T03:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498278"
+    },
+    {
+     "title": "정장 입고 청와대 간 ‘자연인’ 윤택, “너 좌파였냐” 악플에 “답답...",
+     "press": "seoul.co.kr",
      "publishedAt": "2026-12-14T03:00:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454401"
-    },
-    {
-     "title": "비만치료제, 유방암 위험도 낮출까⋯체중 10% 넘게 줄인 여성 살펴보니",
-     "press": "kormedi.com",
-     "publishedAt": "2026-12-14T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/296/0000108562?sid=103"
+     "link": "https://n.news.naver.com/mnews/article/081/0003708634?sid=103"
     }
    ]
   },
@@ -588,13 +461,45 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3781106"
     }
    ]
+  },
+  {
+   "keyword": "인사청문회",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-14T02:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인사청문회 참석한 홍익표 통일부 장관 후보자",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-14T02:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014381508?sid=100"
+    },
+    {
+     "title": "국회 외통위, 홍익표 통일부 장관 후보자 인사청문회",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-14T02:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016497391?sid=100"
+    },
+    {
+     "title": "張 “헌재, 曺탄핵안 즉각 기각해야…인사청문회는 ‘삼류 코미디’”",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-14T02:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064325?sid=100"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1462,
-  "matched": 623,
-  "avgLeadMin": 537,
+  "flagged": 1461,
+  "matched": 622,
+  "avgLeadMin": 538,
   "recent": [
    {
     "keyword": "차정원 배우",
