@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T17:29:09.151Z",
+ "builtAt": "2026-12-15T17:39:12.969Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,43 +8,12 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 12,
  "candidates": [
-  {
-   "keyword": "김정관 미국 투자금 요구",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-15T16:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정관 장관 방미, 76억 달러 추가 투자 요구에 \"타당성 따져볼 것\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-15T17:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971642?sid=104"
-    },
-    {
-     "title": "김정관, 美 76억불 추가 투자금 요구에 \"타당성 있는지 논의\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-15T17:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004220650?sid=104"
-    },
-    {
-     "title": "방미 김정관 “美 76억달러 추가 투자 요구 타당성 논의…15% 관세 유지...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-15T16:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004183356?sid=100"
-    }
-   ]
-  },
   {
    "keyword": "이재명 듣는 트럼프 발언",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 4,
@@ -58,13 +27,13 @@
      "title": "트럼프 미 대통령 발언 듣는 이재명 대통령",
      "press": "newsis.com",
      "publishedAt": "2026-12-15T16:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014385628?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/003/0014385625?sid=100"
     },
     {
      "title": "트럼프 발언 듣는 이재명 대통령",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-15T16:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016501302?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/001/0016501301?sid=100"
     },
     {
      "title": "트럼프 대통령 발언 듣는 이재명 대통령",
