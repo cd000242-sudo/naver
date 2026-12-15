@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T07:47:04.844Z",
+ "builtAt": "2026-12-15T07:57:09.266Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "문재인 뇌물 재판 취소",
    "sources": [
     "nate"
    ],
-   "articles90": 30,
-   "recent20": 3,
-   "press": 30,
-   "firstArticleAt": "2026-12-15T06:18:00.000Z",
+   "articles90": 27,
+   "recent20": 6,
+   "press": 26,
+   "firstArticleAt": "2026-12-15T06:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "법원, 문재인 국민참여재판 한 달 앞두고 취소…\"배심원 판단 어려워\"",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-15T07:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063881?sid=102"
+     "title": "'뇌물 혐의' 문재인 전 대통령 국민참여재판 취소",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-15T07:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936532?sid=102"
     },
     {
-     "title": "'뇌물 혐의' 문재인 전 대통령 국민참여재판 취소…이상직 신청 철회",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-15T07:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005455710?sid=102"
-    },
-    {
-     "title": "‘뇌물 혐의’ 文 국민참여재판 취소…내년 3월 첫 공판",
+     "title": "판사 “하네, 마네 20개월” 文 국민참여재판 취소…‘뇌물혐의’ 3월 ...",
      "press": "dt.co.kr",
-     "publishedAt": "2026-12-15T07:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064636?sid=100"
+     "publishedAt": "2026-12-15T07:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064642?sid=100"
+    },
+    {
+     "title": "문재인 전 대통령, 국민참여재판 무산…내년 3월 첫 정식 재판",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-15T07:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003166739?sid=102"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 39,
-   "recent20": 4,
-   "press": 22,
-   "firstArticleAt": "2026-12-15T06:18:00.000Z",
+   "articles90": 36,
+   "recent20": 5,
+   "press": 20,
+   "firstArticleAt": "2026-12-15T06:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[영상] \"어, 어, 어!\" 속도 줄이지 않고 사거리 진입한 버스...8중 추돌",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-15T07:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003166744?sid=102"
+    },
+    {
+     "title": "영등포서 시내버스 8중 추돌사고…오토바이 운전자 사망",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-15T07:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016500900?sid=101"
+    },
     {
      "title": "차량 7대 ‘쾅쾅…’ 영등포 버스 추돌사고 미스테리",
      "press": "newstree.kr",
      "publishedAt": "2026-12-15T07:44:00.000Z",
      "link": "https://www.newstree.kr/article/view/ntr202612150015"
-    },
-    {
-     "title": "“버스가 차들을 줄줄이 밀고 갔다”…영등포서 8중 추돌, 1명 사망",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-15T07:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005778200?sid=102"
-    },
-    {
-     "title": "영등포청과시장 시내버스 8중 추돌 사고로 1명 사망·2명 부상…브레이...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-15T07:40:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636400"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 15,
+   "articles90": 16,
+   "recent20": 2,
+   "press": 16,
    "firstArticleAt": "2026-12-15T06:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "외국인 8거래일 연속 ‘팔자’…코스피 장중 5000선 붕괴",
+     "press": "donga.com",
+     "publishedAt": "2026-12-15T07:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769983?sid=101"
+    },
     {
      "title": "코스피, 외인 2.8조 매물 폭탄에 2.36% 급락…장중 5000선 붕괴 후 ‘턱...",
      "press": "dt.co.kr",
@@ -97,12 +103,6 @@
      "press": "ajunews.com",
      "publishedAt": "2026-12-15T07:22:00.000Z",
      "link": "https://www.ajunews.com/view/20261215155456715"
-    },
-    {
-     "title": "코스피, 2%대 급락에 5000선 턱걸이...삼성전자 장중 시총 1000조 붕괴",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-15T07:20:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514377"
     }
    ]
   },
@@ -112,10 +112,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 12,
+   "articles90": 9,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-15T06:19:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-15T06:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -144,10 +144,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-15T06:18:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-15T06:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -176,10 +176,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 21,
+   "articles90": 19,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-15T06:22:00.000Z",
+   "firstArticleAt": "2026-12-15T06:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -208,30 +208,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 0,
+   "articles90": 8,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-12-15T06:18:00.000Z",
+   "firstArticleAt": "2026-12-15T06:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "새 옷 입은 이스타항공 [한강로사진관]",
+     "press": "segye.com",
+     "publishedAt": "2026-12-15T07:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183262?sid=101"
+    },
+    {
+     "title": "이스타항공 신규 '리버리 1호기' 공개 [TF사진관]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-15T07:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561996?sid=101"
+    },
     {
      "title": "[포토]새 단장한 이스타항공 신규 유니폼 공개",
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-15T06:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006425770?sid=101"
-    },
-    {
-     "title": "[포토]이것이 이스타항공 새 유니폼",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-15T06:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425768?sid=101"
-    },
-    {
-     "title": "[포토]엔믹스, 새단장한 이스타항공을 소개합니다",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-15T06:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425767?sid=101"
     }
    ]
   }
