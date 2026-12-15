@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T03:54:48.347Z",
+ "builtAt": "2026-12-15T04:04:50.933Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 8,
  "candidates": [
-  {
-   "keyword": "한준호 행안부 장관",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 39,
-   "recent20": 5,
-   "press": 34,
-   "firstArticleAt": "2026-12-15T02:25:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] \"무거운 책임감\"…한준호 신임 행안부 장관 첫 출근",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-15T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005365863?sid=100"
-    },
-    {
-     "title": "논란 속 출발한 한준호·강유정…첫 국무회의서 '책임·체감' 강조",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-15T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003166576?sid=100"
-    },
-    {
-     "title": "한준호 행안부 장관 공식업무 시작... 인사 논란 속 험로 예고",
-     "press": "bbc.com",
-     "publishedAt": "2026-12-15T03:41:00.000Z",
-     "link": "https://www.bbc.com/korean/articles/cw5y1nk7d2yko?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D"
-    }
-   ]
-  },
   {
    "keyword": "조희대 탄핵심판 대리인",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 29,
-   "recent20": 4,
-   "press": 24,
-   "firstArticleAt": "2026-12-15T02:25:00.000Z",
+   "articles90": 24,
+   "recent20": 3,
+   "press": 19,
+   "firstArticleAt": "2026-12-15T02:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'조희대 대리' 이종석 前 헌재소장 \"탄핵, 선 넘었다\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-15T04:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001084084?sid=102"
+    },
     {
      "title": "'조희대 탄핵' 찬성한 건국대 학생…\"내란 세력의 보루 역할\"",
      "press": "sisajournal.com",
@@ -65,151 +39,157 @@
      "press": "mhj21.com",
      "publishedAt": "2026-12-15T03:52:00.000Z",
      "link": "https://www.mhj21.com/news/articleView.html?idxno=255319"
-    },
-    {
-     "title": "與탄핵소추추진단 \"조희대 임기 얼마 안 남아…탄핵에 정치적 의도 없어...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T03:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014384137?sid=100"
     }
    ]
   },
   {
-   "keyword": "국무회의 한성숙 총리",
+   "keyword": "국무회의 주재 한성숙",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 4,
-   "press": 21,
-   "firstArticleAt": "2026-12-15T02:26:00.000Z",
-   "exclusive": true,
+   "articles90": 14,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-15T02:39:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[헤럴드pic] 한준호 신임 행안장관, 국무회의 참석",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-15T03:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002737234?sid=100"
-    },
-    {
-     "title": "'모두의AI' 홍보대사 나선 대통령·총리·부총리…\"함께 키우자\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-15T03:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009345861?sid=105"
+     "title": "국무회의 '첫 참석' 한준호…“국민 모두의 성장 시대 만들기에 최선”",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-15T03:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003497074?sid=100"
     },
     {
      "title": "한준호, 장관 배지 달고 국무회의 데뷔 “함께하게 돼 영광”",
      "press": "chosun.com",
      "publishedAt": "2026-12-15T03:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004015457?sid=100"
+    },
+    {
+     "title": "논란 속 출발한 한준호·강유정…첫 국무회의서 '책임·체감' 강조",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-15T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003166576?sid=100"
     }
    ]
   },
   {
-   "keyword": "47세 윤경호 고딩 연기 가능?",
+   "keyword": "하이닉스",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
    "articles90": 14,
    "recent20": 1,
-   "press": 10,
+   "press": 14,
+   "firstArticleAt": "2026-12-15T02:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "SK하이닉스, 반도체 협력사 인재 채용·육성 지원 강화…상생 생태계 경...",
+     "press": "koreaittimes.com",
+     "publishedAt": "2026-12-15T04:00:00.000Z",
+     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160149"
+    },
+    {
+     "title": "하루 8000억 '수급 버팀목' 사라진다…코스피, 하이닉스 없는 장세 시험...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-15T03:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561833?sid=101"
+    },
+    {
+     "title": "SK하이닉스·삼성전자 3조1천705억원 거래…금융지주株 급락",
+     "press": "kjdaily.com",
+     "publishedAt": "2026-12-15T03:38:00.000Z",
+     "link": "http://www.kjdaily.com/article.php?aid=1797305767695462276"
+    }
+   ]
+  },
+  {
+   "keyword": "고딩형사 윤경호, 김혜윤의 감동 케미",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
    "firstArticleAt": "2026-12-15T02:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "47세 윤경호=제2의 변우석 등극? 교복 입고 김혜윤 옆자리 꿰찼다 ‘고...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-15T03:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001197437"
+     "title": "［현장］‘고딩형사’ 윤경호X김혜윤, 나이 뒤바뀐 공조..“새해 선물 ...",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-15T03:54:00.000Z",
+     "link": "http://www.breaknews.com/1260163"
     },
     {
-     "title": "\"새해 선물 같은 영화\"…윤경호·김혜윤의 역발상 코미디 '고딩형사'(종...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-15T03:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000561830"
+     "title": "[Y현장] '고딩형사' 윤경호 \"김혜윤과 호흡? 천군만마를 얻은 기분\"",
+     "press": "star.ytn.co.kr",
+     "publishedAt": "2026-12-15T03:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/052/0002446982"
     },
     {
-     "title": "'47세 고딩' 윤경호·'동안 형사' 김혜윤...역발상 코믹 액션 '고딩형사...",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-15T03:24:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62208"
+     "title": "'고딩형사' 김혜윤, '코믹액션퀸' 노린다⋯윤경호와 유쾌상쾌 케미 [종...",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-15T03:32:00.000Z",
+     "link": "http://www.joynews24.com/view/2037514"
     }
    ]
   },
   {
-   "keyword": "모두의 AI 오늘 서비스 시작",
+   "keyword": "2040 온실가스 감축 계획",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-15T02:26:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-15T02:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'모두의 AI' 오늘 출시…전화·카톡으로 누구나 무료 이용",
-     "press": "news.ebs.co.kr",
-     "publishedAt": "2026-12-15T03:46:00.000Z",
-     "link": "http://news.ebs.co.kr/ebsnews/allView/60800652/N"
+     "title": "한미약품, 팔탄·평택 재생에너지 공급…2040년 RE100 추진",
+     "press": "lcnews.co.kr",
+     "publishedAt": "2026-12-15T04:02:00.000Z",
+     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213104"
     },
     {
-     "title": "데이터 기반 AI 전환과 ESG 본업 내재화 결실…SK증권, '기업혁신대상' ...",
-     "press": "thefairnews.co.kr",
-     "publishedAt": "2026-12-15T03:44:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97693"
+     "title": "2040년 온실가스 최대 80% 감축…산업·에너지 구조 대전환",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-15T02:48:00.000Z",
+     "link": "https://www.ajunews.com/view/20261215104956460"
     },
     {
-     "title": "정식 출시 '모두의 AI' 써보니‥KTX 예매도 가능",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-15T03:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542231?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "안병훈",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-15T02:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'돈으로 흥해 돈으로 망한' LIV 골프... 미지급금이 존슨 568억-안병훈도...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-15T03:31:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/108/0003495490"
-    },
-    {
-     "title": "LIV 골프 선수들 2652억 소송…안병훈, 260억원 받을 수 있을까?",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-15T03:10:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/079/0004220335"
-    },
-    {
-     "title": "안병훈, LIV서 못 받은 돈 260억원···선수들, 총 2660억원 이상 달라며...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-15T02:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003489086?sid=102"
+     "title": "2040년까지 온실가스 최대 80% 줄인다…순환경제·녹색대전환 추진",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-15T02:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005455471?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1629,
-  "matched": 716,
-  "avgLeadMin": 674,
+  "flagged": 1631,
+  "matched": 718,
+  "avgLeadMin": 672,
   "recent": [
+   {
+    "keyword": "모두의 AI 오늘 서비스 시작",
+    "hitKeyword": "모두의 AI 첫날 오류",
+    "hitAt": "2026-12-15T13:00:00+09:00",
+    "leadMin": 25
+   },
+   {
+    "keyword": "모두의 AI",
+    "hitKeyword": "모두의 AI 첫날 오류",
+    "hitAt": "2026-12-15T13:00:00+09:00",
+    "leadMin": 15
+   },
    {
     "keyword": "외국인 정보 유출",
     "hitKeyword": "코스피 외국인 매도",
@@ -257,18 +237,6 @@
     "hitKeyword": "청담동 배달 감시 논란",
     "hitAt": "2026-12-15T11:30:00+09:00",
     "leadMin": 76
-   },
-   {
-    "keyword": "우리들의 발라드2",
-    "hitKeyword": "우리들의 발라드2 우승",
-    "hitAt": "2026-12-15T11:30:00+09:00",
-    "leadMin": 56
-   },
-   {
-    "keyword": "코스피 약세 출발",
-    "hitKeyword": "코스피 5000선 붕괴",
-    "hitAt": "2026-12-15T11:30:00+09:00",
-    "leadMin": 26
    }
   ]
  }
