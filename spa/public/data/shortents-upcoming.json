@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T23:31:25.356Z",
+ "builtAt": "2026-12-15T23:41:28.573Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,78 +11,111 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "서대문 빌라 화재",
+   "keyword": "다우 존스 산업평균지수",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 53,
-   "recent20": 12,
-   "press": 31,
-   "firstArticleAt": "2026-12-15T22:02:00.000Z",
+   "articles90": 12,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-15T22:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "검게 그을린 서대문구 화재 빌라 외벽",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-15T23:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009347393?sid=102"
+     "title": "[뉴욕마켓워치] 다우·나스닥 올해 상승분 다 토해내…주식·달러↓채권...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-15T23:36:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449782"
     },
     {
-     "title": "서울 남가좌동 주탁 화재 잔해",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-15T23:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009347394?sid=102"
+     "title": "엔비디아 두 달 새 반토막…다우·나스닥 올해 상승분 반납",
+     "press": "newstopkorea.com",
+     "publishedAt": "2026-12-15T23:36:00.000Z",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49743"
     },
     {
-     "title": "한성숙 총리, '2명 심정지' 서대문 화재에 \"인명구조 최선\" 긴급지시",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-15T23:29:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261216000126"
+     "title": "다우·나스닥 올해 상승분 반납…긴축 부담까지",
+     "press": "issuenbiz.com",
+     "publishedAt": "2026-12-15T23:30:00.000Z",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82697"
     }
    ]
   },
   {
-   "keyword": "날씨",
+   "keyword": "한미 국방장관 회담",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 7,
-   "press": 19,
-   "firstArticleAt": "2026-12-15T22:16:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-15T22:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[날씨] 내일까지 전국에 비…강원 산지 또 '눈 폭탄'",
-     "press": "mbn.co.kr",
+     "title": "한미 국방수장 '굳건한 혈맹' 공감대…동맹 현대화 노력 '한뜻'",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-15T23:30:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095582"
+    },
+    {
+     "title": "한미 국방장관 회담",
+     "press": "yna.co.kr",
      "publishedAt": "2026-12-15T23:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982873?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/001/0016501579?sid=104"
     },
     {
-     "title": "[굿모닝날씨]다시 겨울비...내일 오전까지 최대 20mm",
-     "press": "tbc.co.kr",
-     "publishedAt": "2026-12-15T23:26:00.000Z",
-     "link": "https://www.tbc.co.kr/news/view?pno=20261216074054AE00210&id=214617"
-    },
-    {
-     "title": "[오늘날씨] 전국 흐리고 비… 강원 산지 최대 10㎝ 이상 눈",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-15T23:26:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457890"
+     "title": "한미 국방장관 회담…강신철 \"한미동맹 새롭게 출발해야\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-15T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006426055?sid=100"
     }
    ]
   },
   {
-   "keyword": "김정은 신의주시 시찰",
+   "keyword": "김혜경 여사, 호주 차담회",
    "sources": [
     "nate"
    ],
    "articles90": 8,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-15T22:02:00.000Z",
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-15T22:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김혜경, 호주 총리 부인과 차담회…\"K팝 인기, 한국어 관심으로\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-15T23:37:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261216000101"
+    },
+    {
+     "title": "김혜경 여사, 로제·필릭스 언급하자…호주 총리 부인 \"6살 조카부터 60...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-15T23:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005857006?sid=100"
+    },
+    {
+     "title": "김혜경 여사, 호주 총리 부인과 차담 … \"양국 국민 간 교류 더욱 활발...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-15T23:16:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/16/2026121650056.html"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 신의주시 남새종합가공공장과",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-15T22:12:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -99,85 +132,38 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014385875?sid=100"
     },
     {
-     "title": "김정은, 신의주시 남새종합가공공장과 하단종합봉사소 시찰",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T22:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016501509?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "운전석 비운 자율주행택시 운행",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-15T22:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울시, 레벨 4 자율주행택시 첫 운행…상암 DMC 일대",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-15T23:30:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732119"
-    },
-    {
-     "title": "운전자 없는 '자율주행 택시'…'레벨4' 서울서 첫 운행",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-15T22:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410841?sid=102"
-    },
-    {
-     "title": "[포토] 미래 모빌리티의 시작…운전석 비운 택시",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-15T22:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003497371?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "김정관 추가 투자 타당성 논의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-15T22:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정관 산업장관, 美 76억달러 캐피털콜 \"타당성 논의\"…관세 15% 유지 전...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-15T23:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005856976?sid=101"
-    },
-    {
-     "title": "미 \"10조 원 더 보내라\"‥김정관 긴급 방미",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-15T22:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542437?sid=100"
-    },
-    {
-     "title": "김정관 “15% 관세 유지가 대미 투자 전제”…추가 납입 요구 근거 따진...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-15T22:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002837065?sid=104"
+     "title": "김정은, 신의주 채소가공공장 준공식 참석…지방경제 자립 강조",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-15T22:50:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261216000051"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1659,
+  "flagged": 1658,
   "matched": 761,
   "avgLeadMin": 758,
   "recent": [
+   {
+    "keyword": "한준호, 서대문 화재 진압 지시",
+    "hitKeyword": "서대문 화재 심정지 회복",
+    "hitAt": "2026-12-16T08:30:00+09:00",
+    "leadMin": 69
+   },
+   {
+    "keyword": "서대문 화재 2명 심정지",
+    "hitKeyword": "서대문 화재 심정지 회복",
+    "hitAt": "2026-12-16T08:30:00+09:00",
+    "leadMin": 29
+   },
+   {
+    "keyword": "서대문 빌라 화재",
+    "hitKeyword": "서대문 화재 심정지 회복",
+    "hitAt": "2026-12-16T08:30:00+09:00",
+    "leadMin": 9
+   },
    {
     "keyword": "아이유 1월 4일 정규 6집 발매",
     "hitKeyword": "아이유 허남준 입맞춤",
@@ -219,24 +205,6 @@
     "hitKeyword": "시진핑 트럼프 반격",
     "hitAt": "2026-12-16T07:30:00+09:00",
     "leadMin": 49
-   },
-   {
-    "keyword": "전국 강원 15㎝ 눈.",
-    "hitKeyword": "전국 겨울비 강원 눈",
-    "hitAt": "2026-12-16T07:30:00+09:00",
-    "leadMin": 49
-   },
-   {
-    "keyword": "겨울비 강원 15㎝",
-    "hitKeyword": "전국 겨울비 강원 눈",
-    "hitAt": "2026-12-16T07:30:00+09:00",
-    "leadMin": 29
-   },
-   {
-    "keyword": "12월 14일",
-    "hitKeyword": "12월 16일 운세",
-    "hitAt": "2026-12-16T06:30:00+09:00",
-    "leadMin": 2579
    }
   ]
  }
