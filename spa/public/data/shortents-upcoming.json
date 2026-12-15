@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T03:04:34.025Z",
+ "builtAt": "2026-12-15T03:14:36.787Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "조희대 탄핵소추단 서영교",
@@ -16,30 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 45,
-   "recent20": 5,
-   "press": 35,
-   "firstArticleAt": "2026-12-15T01:36:00.000Z",
+   "articles90": 40,
+   "recent20": 4,
+   "press": 32,
+   "firstArticleAt": "2026-12-15T01:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 탄핵심판 본궤도...여야 장내외 총력전",
-     "press": "00news.co.kr",
-     "publishedAt": "2026-12-15T03:02:00.000Z",
-     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108857"
+     "title": "범여권 '탄핵소추단' 구성…국민의힘 \"연성 내란\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-15T03:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410640?sid=100"
+    },
+    {
+     "title": "범여권 탄핵소추단 구성‥국힘은 연일 장외투쟁",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-15T03:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542225?sid=100"
     },
     {
      "title": "범여권 5당 조희대 대법원장 탄핵소추단 10명 구성, 단장 서영교 간사 박...",
      "press": "businesspost.co.kr",
      "publishedAt": "2026-12-15T03:02:00.000Z",
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454494"
-    },
-    {
-     "title": "조희대 탄핵소추단 10명 구성…국민의힘 불참",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-15T02:52:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547148"
     }
    ]
   },
@@ -48,10 +48,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
+   "articles90": 24,
    "recent20": 0,
-   "press": 18,
-   "firstArticleAt": "2026-12-15T01:38:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-15T01:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,82 +76,24 @@
    ]
   },
   {
-   "keyword": "한성숙 총리 국무회의 주재",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 25,
-   "recent20": 6,
-   "press": 17,
-   "firstArticleAt": "2026-12-15T01:42:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호, 국무회의 첫 참석해 \"영광…매우 무거운 책임감 느낀다\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016499733?sid=100"
-    },
-    {
-     "title": "한성숙 총리 \"모두의 AI 출시…AI 주권 확보 위한 첫 걸음\"",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-15T02:56:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906756"
-    },
-    {
-     "title": "미래대응기금 신설·종부세 공제 14억 법안 등 국무회의 의결",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-15T02:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542221?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 G20 만찬 참석",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 20,
-   "recent20": 4,
-   "press": 16,
-   "firstArticleAt": "2026-12-15T01:41:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령, 金여사와 트럼프 주최 만찬 참석…\"G20 다시 위대하게\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-15T02:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005619380?sid=100"
-    },
-    {
-     "title": "\"도전 문턱 낮춰야 성장\"…G20 무대서 투자·혁신 외친 李대통령",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-15T02:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005455473?sid=100"
-    },
-    {
-     "title": "이 대통령 \"G20을 다시 위대하게\"...트럼프 주최 만찬 진행 중",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-15T02:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446961?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "소송",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 14,
+   "articles90": 10,
    "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-15T02:06:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-15T02:20:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
+    {
+     "title": "LIV 골프 선수들 2652억 소송…안병훈, 260억원 받을 수 있을까?",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-15T03:10:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/079/0004220335"
+    },
     {
      "title": "자녀 이름 내새워 부동산 빼돌린 고액체납자…국세청, 말소소송 통해 공...",
      "press": "tfmedia.co.kr",
@@ -163,12 +105,6 @@
      "press": "realty.chosun.com",
      "publishedAt": "2026-12-15T02:56:00.000Z",
      "link": "https://realty.chosun.com/site/data/html_dir/2026/12/15/2026121500909.html"
-    },
-    {
-     "title": "[롯데이노베이트 리스크] 김경엽 체제 2년… 198억 소송 1심 패소에 신사...",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-15T02:52:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086944"
     }
    ]
   },
@@ -178,7 +114,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-15T01:48:00.000Z",
    "exclusive": false,
@@ -205,66 +141,34 @@
    ]
   },
   {
-   "keyword": "특별시",
+   "keyword": "다카이치 G20 중국 비판",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-15T01:54:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-15T02:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "광산구, 전남광주통합특별시 암관리사업 평가 '최우수'…4년 연속 쾌거",
-     "press": "jeollailbo.com",
-     "publishedAt": "2026-12-15T02:30:00.000Z",
-     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=819808"
-    },
-    {
-     "title": "전남광주특별시 34개 기금 계좌·운영실태 점검",
+     "title": "[마이애미 G20] 푸틴, 화상 연설 존재감…트럼프 성장 의제 가려",
      "press": "newsis.com",
-     "publishedAt": "2026-12-15T02:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014383907?sid=102"
+     "publishedAt": "2026-12-15T02:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014384035?sid=104"
     },
     {
-     "title": "전남광주통합특별시, 올해 특별교부세 706억 확보…전년 대비 29% 증가",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-15T02:22:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010005837"
-    }
-   ]
-  },
-  {
-   "keyword": "여친 지인 살해 50대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-15T01:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "여친 지인 2명 살해 50대 \"우발적 범행, 죽을 죄 지어\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-15T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002539561?sid=102"
+     "title": "다카이치, 시진핑 면전서 쓴소리…\"핵심광물 규제, 세계경제 위협\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-15T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005455469?sid=104"
     },
     {
-     "title": "여친 지인 2명 흉기 살해한 50대 \"흥분해서…죽을죄 지었다\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-15T02:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525633?sid=102"
-    },
-    {
-     "title": "광주 여친 친구 2명 살해한 50대 \"죽을 죄 지었다…술 핑계 안 돼\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-15T02:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009345619?sid=102"
+     "title": "美와는 중국 견제, 시진핑엔 악수…다카이치의 줄타기 외교",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-15T02:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004220308?sid=104"
     }
    ]
   },
@@ -273,10 +177,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-15T01:36:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-15T01:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -303,7 +207,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1629,
+  "flagged": 1630,
   "matched": 713,
   "avgLeadMin": 689,
   "recent": [
