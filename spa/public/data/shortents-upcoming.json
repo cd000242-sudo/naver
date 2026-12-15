@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T05:25:18.713Z",
+ "builtAt": "2026-12-15T05:35:23.046Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,60 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "윤경호 김혜윤 고딩형사",
+   "keyword": "백화점",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 35,
-   "recent20": 3,
-   "press": 23,
-   "firstArticleAt": "2026-12-15T03:56:00.000Z",
+   "articles90": 22,
+   "recent20": 10,
+   "press": 21,
+   "firstArticleAt": "2026-12-15T04:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "백화점서 전 연인에 흉기 휘둘러 '살인미수' 40대, 항소심도 실형",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T05:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014384514?sid=102"
+    },
+    {
+     "title": "신세계백화점, 한국유통대상 '안전 유공' 부문 초대 수상",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-15T05:30:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095397"
+    },
+    {
+     "title": "[유통소식] 신세계백화점, 한국유통대상 안전 유공 장관상",
+     "press": "4th.kr",
+     "publishedAt": "2026-12-15T05:30:00.000Z",
+     "link": "http://www.4th.kr/news/articleView.html?idxno=2124201"
+    }
+   ]
+  },
+  {
+   "keyword": "윤경호 김혜윤 고딩형사",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 29,
+   "recent20": 3,
+   "press": 21,
+   "firstArticleAt": "2026-12-15T04:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'고딩형사' 윤경호, 평생의 콤플렉스가 선물로…\"47살에 2007년생 연기…...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-15T05:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005619466?sid=103"
+    },
     {
      "title": "햇살고딩 윤경호·형사누나 김혜윤 '고딩형사' 기세 넘치는 새해 선물(...",
      "press": "news.jtbc.co.kr",
@@ -33,12 +73,6 @@
      "press": "enews.imbc.com",
      "publishedAt": "2026-12-15T05:18:00.000Z",
      "link": "https://m.entertain.naver.com/article/408/0000331266"
-    },
-    {
-     "title": "'47세' 윤경호, 19살 고등학생 역할 도전... '고딩형사'로 데뷔 20년만의...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-15T05:10:00.000Z",
-     "link": "https://www.insight.co.kr/news/586219"
     }
    ]
   },
@@ -48,10 +82,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 37,
-   "recent20": 5,
+   "articles90": 35,
+   "recent20": 1,
    "press": 19,
-   "firstArticleAt": "2026-12-15T03:56:00.000Z",
+   "firstArticleAt": "2026-12-15T04:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,98 +110,98 @@
    ]
   },
   {
-   "keyword": "백화점",
-   "sources": [
-    "google"
-   ],
-   "articles90": 18,
-   "recent20": 10,
-   "press": 17,
-   "firstArticleAt": "2026-12-15T04:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신세계백화점, 안전관리 경쟁력 인정…한국유통대상 장관 표창",
-     "press": "datanews.co.kr",
-     "publishedAt": "2026-12-15T05:24:00.000Z",
-     "link": "http://www.datanews.co.kr/news/article.html?no=148191"
-    },
-    {
-     "title": "신세계백화점, 대규모점포 안전관리로 산업부 장관 표창",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-15T05:24:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306939"
-    },
-    {
-     "title": "한화갤러리아 제임스펄스, 롯데백화점 입점···주요 4사로 유통망 확...",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-15T05:22:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157057"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵심판 대리인",
+   "keyword": "한은 고물가 장기화 분석",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
+   "articles90": 19,
    "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-15T04:01:00.000Z",
+   "press": 16,
+   "firstArticleAt": "2026-12-15T05:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 측 거물급 변호인 \"선 넘었다\" 직격탄",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-15T05:24:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1183427"
+     "title": "기름값 내려도 물가는 안 잡힌다… 한은 ‘고물가 장기화’ 경고",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-15T05:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000088081?sid=101"
     },
     {
-     "title": "조희대 대리인 이종석 前 헌재소장, 국회 비판… “탄핵은 선 넘었다”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-15T05:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211785?sid=102"
+     "title": "한은 \"물가상승률 상당 기간 2% 웃돌 것\"",
+     "press": "press9.kr",
+     "publishedAt": "2026-12-15T05:22:00.000Z",
+     "link": "https://www.press9.kr/news/articleView.html?idxno=90187"
     },
     {
-     "title": "국회, '조희대 탄핵소추단' 10명 공개…서영교 단장·국민의힘 불참",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-15T05:00:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124885"
+     "title": "반도체 호황의 역설…한은 \"소비 살아나면 고물가 더 오래 간다\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-15T05:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657506?sid=101"
     }
    ]
   },
   {
-   "keyword": "쌍둥이 판다 관람객들",
+   "keyword": "조작기소 특검 기록 요청",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-15T04:28:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조작기소 특검, 檢미래위 진상조사단에 기록 송부 요청",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-15T05:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003166636?sid=102"
+    },
+    {
+     "title": "조작기소 특검, 검찰미래위 진상조사단에 사건 기록 송부 요청",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-15T05:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211778?sid=102"
+    },
+    {
+     "title": "조작기소 특검, 검찰미래위 진상조사단에 기록 요청",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-15T05:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447021?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이동형 TV 품질 발표",
    "sources": [
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 4,
    "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-15T03:59:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-15T04:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "쌍둥이 판다 루이바오·후이바오, 1258일간의 한국 생활 마치고 중국으...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-15T05:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211787?sid=102"
+     "title": "이동형 TV 가격 최대 3.7배 차이⋯ 영상·음향 품질도 제각각",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-15T05:28:00.000Z",
+     "link": "https://www.viva100.com/article/20261215500861"
     },
     {
-     "title": "“새로운 판생을 응원해~” 쌍둥이 판다 루이·후이바오 환송식",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-15T05:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003489110?sid=102"
+     "title": "이동형TV 5종 배터리 최대 2.3배 차이…안전성은 모두 '합격'",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-15T05:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045970?sid=101"
     },
     {
-     "title": "에버랜드 쌍둥이 판다 '루이·후이바오' 환송식… 곧 중국으로",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-15T05:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971498?sid=101"
+     "title": "이동형TV 5종 비교해보니...\"화질은 삼성·LG, 가성비·배터리는 와이드...",
+     "press": "pointe.co.kr",
+     "publishedAt": "2026-12-15T05:16:00.000Z",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89358"
     }
    ]
   },
@@ -177,10 +211,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 16,
+   "articles90": 7,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-15T03:56:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-15T04:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -205,140 +239,68 @@
    ]
   },
   {
-   "keyword": "시진핑 G20 무역불균형 발언",
+   "keyword": "가상자산 해킹 피해",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-15T04:00:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-15T04:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프에 반기 든 시진핑, 코드 맞춘 李…G20서 갈린 한중 외교",
-     "press": "edaily.co.kr",
+     "title": "AI에 날개 단 해커들⋯올해 가상자산 탈취 90억달러 ‘역대 최대’",
+     "press": "etoday.co.kr",
      "publishedAt": "2026-12-15T04:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425673?sid=100"
+     "link": "https://www.etoday.co.kr/news/view/2661096"
     },
     {
-     "title": "'오른쪽 상석·첫 발언권' 환대 속 관세 정면충돌…美中, G20서 팽팽한 신...",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-15T04:44:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331570"
+     "title": "고팍스, 중단된 가상자산 입출금 정상화 착수…21일부터 지갑 교체",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T04:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014384286?sid=101"
     },
     {
-     "title": "G20 개막식서 엇갈린 美·中 정상…관세·무역 아슬아슬한 신경전",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-15T04:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005455500?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "이동형 TV 품질 발표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-15T03:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이동형TV 5종 배터리 최대 2.3배 차이…안전성은 모두 '합격'",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-15T05:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045970?sid=101"
-    },
-    {
-     "title": "이동형TV 5종 비교해보니...\"화질은 삼성·LG, 가성비·배터리는 와이드...",
-     "press": "pointe.co.kr",
-     "publishedAt": "2026-12-15T05:16:00.000Z",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89358"
-    },
-    {
-     "title": "이동형TV 배터리 2.3배 차이…6시간 27분 가는 제품은?",
-     "press": "ibabynews.com",
-     "publishedAt": "2026-12-15T04:40:00.000Z",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158289"
-    }
-   ]
-  },
-  {
-   "keyword": "어벤져스 둠스데이 내일 개봉",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-15T04:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "듄3-둠스데이 내일 동시개봉",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T04:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/001/0016500048"
-    },
-    {
-     "title": "어벤져스 둠스데이 내일 개봉",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T04:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/001/0016500047"
-    },
-    {
-     "title": "듄3 내일 둠스데이와 동시 개봉",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T04:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/001/0016500045"
-    }
-   ]
-  },
-  {
-   "keyword": "듄3",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-15T04:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "듄3-둠스데이 내일 동시개봉",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T04:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/001/0016500048"
-    },
-    {
-     "title": "듄 3부작 마지막 작품 내일 개봉",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T04:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/001/0016500044"
-    },
-    {
-     "title": "듄3 내일 둠스데이와 동시 개봉",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T04:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/001/0016500045"
+     "title": "금감원, 잇단 금융권 해킹에 보안 전담국 신설 추진…금융보안원도 인력...",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-15T04:20:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7198921"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1629,
-  "matched": 716,
-  "avgLeadMin": 665,
+  "flagged": 1631,
+  "matched": 720,
+  "avgLeadMin": 663,
   "recent": [
+   {
+    "keyword": "문근영 코로나19 확진",
+    "hitKeyword": "문근영 생방송 불참",
+    "hitAt": "2026-12-15T14:30:00+09:00",
+    "leadMin": 884
+   },
+   {
+    "keyword": "문근영 코로나19 확진 불참",
+    "hitKeyword": "문근영 생방송 불참",
+    "hitAt": "2026-12-15T14:30:00+09:00",
+    "leadMin": 391
+   },
+   {
+    "keyword": "장윤기 케이블타이 공방",
+    "hitKeyword": "장윤기 항소심 첫 공판",
+    "hitAt": "2026-12-15T14:30:00+09:00",
+    "leadMin": 55
+   },
+   {
+    "keyword": "시진핑 G20 무역불균형 발언",
+    "hitKeyword": "G20 기념촬영 배치",
+    "hitAt": "2026-12-15T14:30:00+09:00",
+    "leadMin": 25
+   },
    {
     "keyword": "쌍둥이 판다 루이 후이바오",
     "hitKeyword": "루이바오 후이바오 반환",
@@ -374,30 +336,6 @@
     "hitKeyword": "서울 이랜드 감독 결별",
     "hitAt": "2026-12-15T13:30:00+09:00",
     "leadMin": 85
-   },
-   {
-    "keyword": "모두의 AI 오늘 서비스 시작",
-    "hitKeyword": "모두의 AI 첫날 오류",
-    "hitAt": "2026-12-15T13:00:00+09:00",
-    "leadMin": 25
-   },
-   {
-    "keyword": "모두의 AI",
-    "hitKeyword": "모두의 AI 첫날 오류",
-    "hitAt": "2026-12-15T13:00:00+09:00",
-    "leadMin": 15
-   },
-   {
-    "keyword": "외국인 정보 유출",
-    "hitKeyword": "코스피 외국인 매도",
-    "hitAt": "2026-12-15T12:30:00+09:00",
-    "leadMin": 955
-   },
-   {
-    "keyword": "G20 만찬 참석 이재명 부부",
-    "hitKeyword": "G20 서방 균열",
-    "hitAt": "2026-12-15T12:30:00+09:00",
-    "leadMin": 86
    }
   ]
  }
