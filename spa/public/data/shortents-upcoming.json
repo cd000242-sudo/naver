@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T15:08:12.907Z",
+ "builtAt": "2026-12-15T15:18:17.473Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,40 +8,8 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 9,
  "candidates": [
-  {
-   "keyword": "SK하이닉스 반도체 클러스터 정전",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-15T14:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "용인 SK하이닉스 반도체 건설 현장 정전, 11시간 만에 복구",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-15T14:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211900?sid=102"
-    },
-    {
-     "title": "SK하이닉스 용인 반도체클러스터 건설 현장 정전 후 정상 복구",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-15T14:50:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207657"
-    },
-    {
-     "title": "SK하이닉스 용인 반도체 클러스터 공사장 11시간 정전",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-15T14:46:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457857"
-    }
-   ]
-  },
   {
    "keyword": "재판",
    "sources": [
@@ -76,66 +44,34 @@
    ]
   },
   {
-   "keyword": "전국 겨울비와 폭설",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-15T13:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오늘날씨] 전국 곳곳 겨울비 최대 80㎜ , 강원산지는 또 폭설…밤부터...",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-15T15:06:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467969"
-    },
-    {
-     "title": "[오늘(16일) 날씨] 평년 웃도는 포근함속 전국 겨울비 확대…1m 폭설 쌓...",
-     "press": "thefairnews.co.kr",
-     "publishedAt": "2026-12-15T15:00:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97703"
-    },
-    {
-     "title": "[날씨] 전국 또다시 겨울비…금요일 아침 영하권 추위",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-15T14:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936641?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "이화영 가석방 제외",
+   "keyword": "SK하이닉스 반도체 클러스터 정전",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 5,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-15T13:40:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-15T14:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "법무부, 성탄절 가석방 '837명' 적격 판단… 심사 대상 못 오른 이화영",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-15T14:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971634?sid=102"
+     "title": "용인 SK하이닉스 반도체 건설 현장 정전, 11시간 만에 복구",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-15T14:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211900?sid=102"
     },
     {
-     "title": "'쌍방울 대북송금' 이화영, 성탄절 가석방 심사 제외… 형기 요건 미충...",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-15T13:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195652?sid=100"
+     "title": "SK하이닉스 용인 반도체클러스터 건설 현장 정전 후 정상 복구",
+     "press": "livebiz.today",
+     "publishedAt": "2026-12-15T14:50:00.000Z",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207657"
     },
     {
-     "title": "이화영, 성탄절 가석방 심사 대상서 제외…법무부에 가석방 촉구서 제출",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-15T13:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525752?sid=102"
+     "title": "SK하이닉스 용인 반도체 클러스터 공사장 11시간 정전",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-15T14:46:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457857"
     }
    ]
   }
