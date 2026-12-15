@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T04:45:04.671Z",
+ "builtAt": "2026-12-15T04:55:08.338Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "조희대 탄핵심판 대리인",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-15T03:18:00.000Z",
+   "articles90": 18,
+   "recent20": 8,
+   "press": 17,
+   "firstArticleAt": "2026-12-15T03:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[이슈] 헌재, '조희대 탄핵심판' 29일 첫 변론준비기일 '속도전'… '신속...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-15T04:42:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750767"
+     "title": "조희대 탄핵 이유, 대체 뭘까… 6가지 사유 총정리",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-15T04:54:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1183382"
     },
     {
-     "title": "29일 '조희대 탄핵' 첫 변론준비기일...이해충돌 논란 '변수'",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-15T04:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002447002?sid=102"
+     "title": "'조희대 방어' 나선 前 헌재소장 이종석 \"이번 탄핵은 선 넘었다\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-15T04:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144390?sid=102"
     },
     {
-     "title": "‘헌재 소장급’ 조희대 대리인단 “이건 선 넘었다”",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-15T04:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370786?sid=115"
+     "title": "조희대 대법원장 법률대리인 “탄핵, 선 넘은 것”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-15T04:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692972?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "에버랜드 쌍둥이 판다",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 6,
+   "press": 13,
+   "firstArticleAt": "2026-12-15T03:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 에버랜드 쌍둥이 판다 배웅하는 관람객들",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-15T04:54:00.000Z",
+     "link": "https://www.ajunews.com/view/20261215135151982"
+    },
+    {
+     "title": "“루이·후이 잘가!” 쌍둥이 판다, 1258일 추억 남기고 中으로 떠나",
+     "press": "donga.com",
+     "publishedAt": "2026-12-15T04:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769911?sid=102"
+    },
+    {
+     "title": "“중국 가서도 잘 살아야 한다” …에버랜드 쌍둥이 판다 마지막 배웅",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-15T04:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005778063?sid=102"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-12-15T03:24:00.000Z",
+   "articles90": 11,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-15T03:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,98 +107,34 @@
    ]
   },
   {
-   "keyword": "에버랜드 쌍둥이 판다",
+   "keyword": "조작기소 특검 기록 요청",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-15T03:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"푸바오에 안부 전해줘\"…쌍둥이 판다들도 중국행",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-15T04:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982754?sid=102"
-    },
-    {
-     "title": "삼성물산 에버랜드, 쌍둥이 판다와 작별…1258일간의 행복한 동행",
-     "press": "sateconomy.co.kr",
-     "publishedAt": "2026-12-15T04:36:00.000Z",
-     "link": "https://sateconomy.co.kr/news/view/1065586273982843"
-    },
-    {
-     "title": "“1258일간 고마웠어”…에버랜드 쌍둥이 판다 ‘루이·후이바오’ 눈물...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-15T04:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/468/0001287848?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "윤호중 행정안전부 장관",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 20,
-   "recent20": 1,
+   "articles90": 7,
+   "recent20": 4,
    "press": 7,
-   "firstArticleAt": "2026-12-15T03:18:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-15T03:47:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'국정 경험' 쌓고 여의도 복귀 윤호중…\"지난 1년 가장 보람되고 빛나는...",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-15T04:36:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124870"
+     "title": "조작기소 특검, 검찰미래위 진상조사단에 사건 기록 송부 요청",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-15T04:46:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261215000662"
     },
     {
-     "title": "이임사 하는 윤호중 장관",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T04:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014384206?sid=100"
+     "title": "조작기소 특검, 檢미래위 진상조사단에 기록 송부 요청",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-15T04:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004220359?sid=102"
     },
     {
-     "title": "'이임' 윤호중, 직원들과 마지막 인사",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T04:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014384200?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이동형 TV 품질 비교",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-15T03:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이동형TV 배터리 2.3배 차이…6시간 27분 가는 제품은?",
-     "press": "ibabynews.com",
-     "publishedAt": "2026-12-15T04:40:00.000Z",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158289"
-    },
-    {
-     "title": "39만원대 이동형 TV의 반전…배터리 사용시간 삼성의 2.3배",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-15T04:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003166594?sid=101"
-    },
-    {
-     "title": "이동형TV 5종 비교해보니…안전성 '합격', 화질·배터리는 '천차만별'",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-15T03:56:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69560"
+     "title": "조작기소 특검, 검찰미래위 진상조사단 기록 송부 요청",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-15T04:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005455515?sid=102"
     }
    ]
   },
@@ -175,39 +143,39 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 4,
+   "articles90": 9,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-15T03:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "강유정 문체부 장관 취임…K콘텐츠·관광객 3천만명 과제",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-15T04:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000549454?sid=101"
+    },
+    {
      "title": "강유정 장관, 백범 김구 선생 묘역 참배",
      "press": "newsis.com",
      "publishedAt": "2026-12-15T04:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014384239?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/003/0014384242?sid=100"
     },
     {
      "title": "방명록 작성하는 강유정 장관",
      "press": "newsis.com",
      "publishedAt": "2026-12-15T04:29:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014384240?sid=100"
-    },
-    {
-     "title": "김미 백범김구기념관장과 이동하는 강유정 문체부 장관",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T04:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014384238?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1635,
-  "matched": 721,
-  "avgLeadMin": 659,
+  "flagged": 1634,
+  "matched": 720,
+  "avgLeadMin": 654,
   "recent": [
    {
     "keyword": "황보라 성동일 결혼식춤",
