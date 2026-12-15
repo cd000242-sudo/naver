@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T15:48:31.143Z",
+ "builtAt": "2026-12-15T15:58:34.926Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 13,
+ "measured": 8,
  "candidates": [
   {
    "keyword": "영남대 탄핵 반대 집회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-15T14:28:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-15T14:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -39,103 +39,6 @@
      "press": "hidomin.com",
      "publishedAt": "2026-12-15T14:56:00.000Z",
      "link": "https://www.hidomin.com/news/articleView.html?idxno=734029"
-    }
-   ]
-  },
-  {
-   "keyword": "재판",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-15T14:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "文 ‘뇌물수수’ 국민참여재판 한달 앞두고 돌연 취소 결정",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-15T15:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015615?sid=102"
-    },
-    {
-     "title": "조희대 탄핵심판 신속 심리 방침…증거조사·재판관 기피 변수",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-15T15:28:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783228"
-    },
-    {
-     "title": "[사설] 한법재판소 중립성에 흠집 낸 문형배 발언",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-15T15:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572827?sid=110"
-    }
-   ]
-  },
-  {
-   "keyword": "내일 날씨",
-   "sources": [
-    "google"
-   ],
-   "articles90": 20,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-15T14:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[날씨] 수도권, 곳곳에 5~20mm 비 또는 눈· · ·높은 산지 1~3cm 눈",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-15T15:10:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783216"
-    },
-    {
-     "title": "[날씨] 경남권, 오늘 5~30mm 많은 비· · ·전해상 풍랑특보 발효",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-15T15:10:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783214"
-    },
-    {
-     "title": "[날씨] 충청북도, 오늘 5~20mm 산지폭우· · ·빙판길과 도로 살얼음",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-15T15:08:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783213"
-    }
-   ]
-  },
-  {
-   "keyword": "제이블랙 이상형 남자",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-15T14:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "역시 'NEON' 안무 창시자...제이블랙 \"학원 오픈 5개월만에 수강생 300명...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-15T15:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002090275"
-    },
-    {
-     "title": "제이블랙, 혼혈 오해에 결국…집안 내력 공개 \"父 까맣고, 母 이국적\" (...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-15T15:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000789129"
-    },
-    {
-     "title": "마리 “♥제이블랙 반인반수 느낌 이상형‥저 남자가 내 남자다” (동상...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-15T14:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001197531"
     }
    ]
   },
@@ -170,11 +73,43 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3457857"
     }
    ]
+  },
+  {
+   "keyword": "제이블랙 이상형 남자",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-15T14:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "역시 'NEON' 안무 창시자...제이블랙 \"학원 오픈 5개월만에 수강생 300명...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-15T15:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002090275"
+    },
+    {
+     "title": "제이블랙, 혼혈 오해에 결국…집안 내력 공개 \"父 까맣고, 母 이국적\" (...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-15T15:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000789129"
+    },
+    {
+     "title": "마리 “♥제이블랙 반인반수 느낌 이상형‥저 남자가 내 남자다” (동상...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-15T14:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001197531"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1662,
+  "flagged": 1660,
   "matched": 754,
   "avgLeadMin": 741,
   "recent": [
