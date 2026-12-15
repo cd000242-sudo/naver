@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T21:10:34.496Z",
+ "builtAt": "2026-12-15T21:20:38.482Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-15T20:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정관 \"추가 투자 타당성 논의\"‥국방도 한미 회담",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-15T21:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542404?sid=100"
+    },
     {
      "title": "김정관, 美 76억불 추가 납입 요구에 \"타당성 논의\"",
      "press": "yonhapnewstv.co.kr",
@@ -33,21 +39,15 @@
      "press": "moneystorm.kr",
      "publishedAt": "2026-12-15T20:26:00.000Z",
      "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9625"
-    },
-    {
-     "title": "김정관 “美 76억달러 추가 투자금 요구, 타당성 논의할 것”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-15T20:18:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612160001?mtm_campaign=naver"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1661,
-  "matched": 760,
-  "avgLeadMin": 767,
+  "flagged": 1657,
+  "matched": 757,
+  "avgLeadMin": 765,
   "recent": [
    {
     "keyword": "경주한수원 WK리그 MVP",
