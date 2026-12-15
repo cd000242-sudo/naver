@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T16:48:54.166Z",
+ "builtAt": "2026-12-15T16:58:57.684Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
-  {
-   "keyword": "유럽",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-15T15:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'자율주행' 테슬라, 유럽 전역 달린다",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-15T16:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005366168?sid=104"
-    },
-    {
-     "title": "에이다(카르다노)ADA 고래 2.8억개 매집에 163원 반등…유럽 은행·로빈...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-15T16:20:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852156"
-    },
-    {
-     "title": "트럼프가 열어준 G20 무대 돌아온 푸틴…유럽엔 귀닫았다",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T15:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016501283?sid=104"
-    }
-   ]
-  },
   {
    "keyword": "대법원장 탄핵 반대 집회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-15T15:21:00.000Z",
+   "firstArticleAt": "2026-12-15T15:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -71,70 +39,6 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-15T15:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001410778?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "ppi",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-15T15:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 11월 PPI 전월 대비 0.1% ↓…근원 PPI는 예상치 두 배 상승",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-15T16:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005856910?sid=101"
-    },
-    {
-     "title": "美 11월 PPI, 에너지 급락에 전달비 0.1%↓…전망치는 상회(종합)",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-15T15:58:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449744"
-    },
-    {
-     "title": "U.S. Stocks Diverge as Core PPI Comes in Hotter and Oracle Gains",
-     "press": "econotimes.com",
-     "publishedAt": "2026-12-15T15:52:00.000Z",
-     "link": "https://econotimes.com/U-S-Stocks-Diverge-as-Core-PPI-Comes-in-Hotter-and-Oracle-Gains-1786920"
-    }
-   ]
-  },
-  {
-   "keyword": "재판",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-15T15:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "文 ‘뇌물수수’ 국민참여재판 한달 앞두고 돌연 취소 결정",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-15T15:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015615?sid=102"
-    },
-    {
-     "title": "조희대 탄핵심판 신속 심리 방침…증거조사·재판관 기피 변수",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-15T15:28:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783228"
-    },
-    {
-     "title": "[사설] 한법재판소 중립성에 흠집 낸 문형배 발언",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-15T15:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572827?sid=110"
     }
    ]
   }
