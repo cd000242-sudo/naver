@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T21:20:38.482Z",
+ "builtAt": "2026-12-15T21:30:41.951Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 17,
  "candidates": [
   {
    "keyword": "김정관 76억 추가 투자 타당성 논의",
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-15T20:11:00.000Z",
    "exclusive": false,
@@ -45,7 +45,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1657,
+  "flagged": 1656,
   "matched": 757,
   "avgLeadMin": 765,
   "recent": [
