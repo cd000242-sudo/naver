@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T05:55:32.634Z",
+ "builtAt": "2026-12-15T06:05:36.260Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,102 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "백화점",
+   "keyword": "11월 서울 주택가격 상승률",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 6,
-   "press": 26,
-   "firstArticleAt": "2026-12-15T04:30:00.000Z",
-   "exclusive": false,
+   "articles90": 34,
+   "recent20": 4,
+   "press": 30,
+   "firstArticleAt": "2026-12-15T04:54:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "“눈 높아진 2030”…현대백화점 식품관 매출 21.8% 늘었다",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-15T05:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005778117?sid=103"
+     "title": "11월 서울 주택 매매가 0.45%↑…강남3구 약세에 4개월 연속 둔화",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-15T05:58:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031320"
     },
     {
-     "title": "[포토뉴스] 롯데백화점 대구점·상인점 '롯데 와인 위크'",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-15T05:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045995?sid=101"
+     "title": "경기 아파트값 상승률, 서울의 3.6배 ... 서울 집값은 4개월째 상승 둔화",
+     "press": "queen.co.kr",
+     "publishedAt": "2026-12-15T05:56:00.000Z",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467986"
     },
-    {
-     "title": "한화갤러리아 직영 '제임스펄스', 백화점 4사 접점 확보",
-     "press": "econovill.com",
-     "publishedAt": "2026-12-15T05:44:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=760914"
-    }
-   ]
-  },
-  {
-   "keyword": "11월 서울 상승률 0.45%",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 27,
-   "recent20": 5,
-   "press": 25,
-   "firstArticleAt": "2026-12-15T05:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
     {
      "title": "서울 주택값 0.45% 올라…넉 달째 상승 폭 둔화",
      "press": "gukjenews.com",
      "publishedAt": "2026-12-15T05:54:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3782635"
-    },
-    {
-     "title": "11월 서울 주택가격 상승률 0.45%⋯4개월째 둔화",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-15T05:48:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2661141"
-    },
-    {
-     "title": "11월 서울 주택 가격 0.45% 상승‥4개월 연속 오름폭 둔화",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-15T05:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542258?sid=101"
     }
    ]
   },
   {
-   "keyword": "한은 고물가 장기화 분석",
+   "keyword": "모두의 AI 이음큐브 사용하기",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 27,
+   "recent20": 6,
+   "press": 26,
+   "firstArticleAt": "2026-12-15T04:40:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "KT, '이음큐브' 정식 출시…\"TV·전화로 '누구나 AI 이용가능\"",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-12-15T06:04:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065592945899504"
+    },
+    {
+     "title": "'모두의AI ' 나도 써보자…관심 폭발에 서비스 차질도",
+     "press": "smedaily.co.kr",
+     "publishedAt": "2026-12-15T05:58:00.000Z",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367541"
+    },
+    {
+     "title": "'모두의 AI' 3종 써보니…접근성 높였지만 기존 AI 대체엔 아쉬워",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-15T05:54:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612141258371173d7a510102_1"
+    }
+   ]
+  },
+  {
+   "keyword": "1인 가구 824만",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 2,
+   "articles90": 18,
+   "recent20": 1,
    "press": 18,
-   "firstArticleAt": "2026-12-15T05:00:00.000Z",
+   "firstArticleAt": "2026-12-15T04:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한국은행, 고물가 장기화 경고…기준금리 3.25%에도 긴축 유지 가능성",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-15T05:52:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852006"
+     "title": "늘어난 ‘나홀로 가구’ 10명 중 8명은 노인…기초수급 1인가구 150만 시...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-15T05:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692996?sid=101"
     },
     {
-     "title": "한은, 물가안정목표 2% 유지…\"상당 기간 목표치 웃돌 전망\"",
-     "press": "pointe.co.kr",
-     "publishedAt": "2026-12-15T05:36:00.000Z",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89359"
+     "title": "1인 세대 824만 시대... 5명 중 1명은 70세 이상",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-15T05:44:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890771"
     },
     {
-     "title": "기름값 내려도 물가는 안 잡힌다… 한은 ‘고물가 장기화’ 경고",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-15T05:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000088081?sid=101"
+     "title": "1인 가구 824만 시대, 고령화 속 팍팍한 살림살이",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-15T05:44:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457672"
     }
    ]
   },
@@ -113,233 +112,148 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 25,
-   "recent20": 10,
-   "press": 15,
-   "firstArticleAt": "2026-12-15T04:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"3년 내 항공업계 판가름\"…간판 바꾼 이스타항공, 승부처는 중국",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-15T05:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005455573?sid=101"
-    },
-    {
-     "title": "[포토] 이스타항공 신규 유니폼 공개하는 엔믹스",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-15T05:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005856681?sid=101"
-    },
-    {
-     "title": "[포토] 사업계획 발표하는 조중석 이스타항공 대표",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-15T05:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005856682?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "이상민, 이혜영에 40억 빚 고백",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 25,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-15T04:26:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“이래서 양쪽 말 다 들어봐야” 이상민, 이혜영 ‘40억 빚 대신 갚았다...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-15T05:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001287882"
-    },
-    {
-     "title": "\"네 빚 대신 갚아\" 이혜영vs\"내 빚은 내가 변제\" 이상민, 40억은 누구 빚...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-15T05:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000643938"
-    },
-    {
-     "title": "이상민, \"40억 대신 갚아\" 전처 이혜영 고백→악플 세례에 \"내 채무는 내...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-15T05:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000643937"
-    }
-   ]
-  },
-  {
-   "keyword": "윤경호 김혜윤 고딩형사",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-15T04:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'고딩' 윤경호·'형사' 김혜윤, 편견 깬 유쾌한 도전… '고딩형사'",
-     "press": "sisaweek.com",
-     "publishedAt": "2026-12-15T05:54:00.000Z",
-     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239534"
-    },
-    {
-     "title": "'고딩형사' 윤경호, 평생의 콤플렉스가 선물로…\"47살에 2007년생 연기…...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-15T05:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005619466?sid=103"
-    },
-    {
-     "title": "햇살고딩 윤경호·형사누나 김혜윤 '고딩형사' 기세 넘치는 새해 선물(...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-15T05:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/437/0000525657"
-    }
-   ]
-  },
-  {
-   "keyword": "조작기소 특검 기록 요청",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-15T04:28:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "법무부, '조작기소 특검' 파견 검사 공개 모집",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-15T05:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971514?sid=102"
-    },
-    {
-     "title": "조작기소 특검, 검찰미래위 진상조사단에 사건 기록 송부 요청(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-15T05:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009346161?sid=102"
-    },
-    {
-     "title": "조작기소 특검, 檢미래위 진상조사단에 기록 송부 요청",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-15T05:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003166636?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "사쿠라 올스타 1위",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 4,
-   "press": 8,
-   "firstArticleAt": "2026-12-15T04:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신한은행 노구치, WKBL 올스타 팬 투표 중간 1위…이소희 2위",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T05:50:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/001/0016500368"
-    },
-    {
-     "title": "'초월적 인기' 여자농구 신한은행 日 아시아쿼터 노구치 사쿠라, 올스타...",
-     "press": "sportalkorea.com",
-     "publishedAt": "2026-12-15T05:47:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/139/0002257461"
-    },
-    {
-     "title": "[WKBL] 신한은행 노구치 사쿠라, 올스타 팬 투표 중간 집계 선두…BNK썸...",
-     "press": "swtvnews.com",
-     "publishedAt": "2026-12-15T05:42:00.000Z",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065591095036106"
-    }
-   ]
-  },
-  {
-   "keyword": "윤호중 행정안전부 장관",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
+   "articles90": 28,
+   "recent20": 7,
+   "press": 17,
    "firstArticleAt": "2026-12-15T04:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "윤호중, 1년5개월 만에 행안부 떠나…\"다시 정치로\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-15T05:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561904?sid=102"
+     "title": "통합 LCC에 맞서는 이스타항공···조중석 대표 \"3년 내 판가름 날 것\"",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-15T06:04:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162523"
     },
     {
-     "title": "AIA생명, 착한 기부대상 행안부 장관상…22년 나눔 결실",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-15T05:46:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571202"
+     "title": "신규 유니폼 입은 이스타항공 승무원",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-15T05:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009346282?sid=101"
     },
     {
-     "title": "\"팝업 수익이 장학금으로\" 롯데백화점, 고객참여형 기부로 행안부장관상",
-     "press": "catchnews.kr",
-     "publishedAt": "2026-12-15T05:00:00.000Z",
-     "link": "https://www.catchnews.kr/news/articleView.html?idxno=131713"
+     "title": "이스타항공의 신규 리버리 1호기 공개합니다",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-15T05:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009346271?sid=101"
     }
    ]
   },
   {
-   "keyword": "듄3",
+   "keyword": "영등포 시내버스 추돌 사고",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-15T04:35:00.000Z",
+   "articles90": 16,
+   "recent20": 5,
+   "press": 16,
+   "firstArticleAt": "2026-12-15T05:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울 영등포서 시내버스 등 8중 추돌사고‥1명 심정지·2명 부상",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-15T05:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542265?sid=102"
+    },
+    {
+     "title": "영등포서 시내버스 8중 추돌사고…오토바이 운전자 심정지",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-15T05:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004693001?sid=102"
+    },
+    {
+     "title": "영등포 시내버스 8중 추돌 … 1명 심정지",
+     "press": "safetimes.co.kr",
+     "publishedAt": "2026-12-15T05:54:00.000Z",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248606"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 대법원장 탄핵 본격화",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-15T04:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 '탄핵 규탄' 시국선언 확산…거리 행진에 찬반 갈등도 外 [오늘...",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-12-15T06:02:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251709"
+    },
+    {
+     "title": "[포토] 조희대 대법원장 탄핵심판 심리 본격화… 헌재, 전담팀 구성",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-15T05:44:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457679"
+    },
+    {
+     "title": "탄핵 반대 여론 확산에 민주당, 외신 기자들까지 불러 설명회",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-15T05:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657503?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "어벤져스 둠스데이 내일 개봉",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-15T04:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'어벤져스 둠스데이', 내일 개봉…예매량 150만 돌파",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-15T05:48:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301336"
+    },
+    {
+     "title": "'듄스데이' 전쟁 내일 막 오른다…개봉도 전에 예매 184만 명, 매출 220억...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-15T05:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525660?sid=103"
+    },
     {
      "title": "듄3-둠스데이 내일 동시개봉",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-15T04:49:00.000Z",
      "link": "https://m.entertain.naver.com/article/001/0016500048"
-    },
-    {
-     "title": "듄 3부작 마지막 작품 내일 개봉",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T04:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/001/0016500044"
-    },
-    {
-     "title": "듄3 내일 둠스데이와 동시 개봉",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T04:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/001/0016500045"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1635,
-  "matched": 720,
-  "avgLeadMin": 663,
+  "flagged": 1639,
+  "matched": 722,
+  "avgLeadMin": 661,
   "recent": [
+   {
+    "keyword": "이혜영에게 40억 빚 고백",
+    "hitKeyword": "이혜영 40억 빚 대납",
+    "hitAt": "2026-12-15T15:00:00+09:00",
+    "leadMin": 145
+   },
+   {
+    "keyword": "이상민, 이혜영에 40억 빚 고백",
+    "hitKeyword": "이혜영 40억 빚 대납",
+    "hitAt": "2026-12-15T15:00:00+09:00",
+    "leadMin": 15
+   },
    {
     "keyword": "문근영 코로나19 확진",
     "hitKeyword": "문근영 생방송 불참",
@@ -387,18 +301,6 @@
     "hitKeyword": "송은이 카페 CCTV 제출",
     "hitAt": "2026-12-15T13:30:00+09:00",
     "leadMin": 280
-   },
-   {
-    "keyword": "서울 이랜드, 김도균 감독과 결별",
-    "hitKeyword": "서울 이랜드 감독 결별",
-    "hitAt": "2026-12-15T13:30:00+09:00",
-    "leadMin": 116
-   },
-   {
-    "keyword": "이랜드, 김도균 감독과 결별",
-    "hitKeyword": "서울 이랜드 감독 결별",
-    "hitAt": "2026-12-15T13:30:00+09:00",
-    "leadMin": 85
    }
   ]
  }
