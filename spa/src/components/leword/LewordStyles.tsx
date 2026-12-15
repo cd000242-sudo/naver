@@ -209,6 +209,12 @@ function LewordStyles() {
             .lw-spark-open { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; text-align: inherit; color: inherit; font: inherit; }
             .lw-spark-open:hover .lw-spark { border-color: var(--lw-line); }
             .lw-spark-open:focus-visible { outline: 2px solid var(--lw-accent-line); outline-offset: 2px; border-radius: 10px; }
+            /* "Register your key" note (shared/KeySetupNote). */
+            .lw-keynote-miss { margin-top: 4px !important; color: var(--lw-accent-ink); font-size: 13px; font-weight: 600; }
+            .lw-keynote-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+            .lw-keynote-actions a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--lw-line); border-radius: 10px; background: var(--lw-surface); color: var(--lw-text); font-size: 15px; font-weight: 600; text-decoration: none; }
+            .lw-keynote-actions a:hover { border-color: var(--lw-line-strong); }
+            .lw-keynote-actions a.primary { border-color: var(--lw-btn); background: var(--lw-btn); color: var(--lw-on-btn); }
 
             /* ── 수요 그래프 모달 — 중립 격자·정점 한 점 강조·글로우 없음 ── */
             .lw-chart-backdrop { position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; padding: 4vh 3vw; background: var(--lw-scrim); }

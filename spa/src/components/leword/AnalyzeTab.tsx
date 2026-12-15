@@ -22,6 +22,7 @@ import DemandChartModal, { pickChartSeries } from './DemandChartModal';
 import { naverSearchUrl } from './preemptionMeta';
 import TrendCsvPanel from './TrendCsvPanel';
 import ArticleGuide from './shared/ArticleGuide';
+import KeySetupNote from './shared/KeySetupNote';
 
 /**
  * 키워드 분석 — 검색량·문서수·상품수·연관 키워드.
@@ -413,12 +414,15 @@ function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
             </form>
 
             <UsageBar usage={usage} />
+            {/* No key registered: say which key to register and where, never "service is being prepared" (owner 2026-12-15). */}
+            {error.code === 'needs-setup' ? <KeySetupNote purpose="analyze" /> : (
             <ErrorNote
                 error={error.code}
                 message={error.message}
                 missing={error.missing}
                 onLicense={() => setLicenseOpen(true)}
             />
+            )}
 
             {licenseOpen && (
                 <div className="lw-license">
