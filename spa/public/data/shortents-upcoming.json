@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T00:09:54.519Z",
+ "builtAt": "2026-12-15T00:19:57.784Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 19,
  "candidates": [
   {
    "keyword": "AI 투자 우려로 약세",
    "sources": [
     "nate"
    ],
-   "articles90": 45,
-   "recent20": 7,
-   "press": 36,
-   "firstArticleAt": "2026-12-14T22:46:00.000Z",
+   "articles90": 48,
+   "recent20": 11,
+   "press": 40,
+   "firstArticleAt": "2026-12-14T22:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 3대 지수 1%대 동반 하락…긴축 장기화·AI 우려 [뉴욕증시]",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-15T00:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/024/0000110317?sid=101"
+     "title": "코스피, 美 기술주 약세에 하락 출발…외국인 3200억원 순매도",
+     "press": "ebn.co.kr",
+     "publishedAt": "2026-12-15T00:18:00.000Z",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734554"
     },
     {
-     "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 약세에 동반 하락",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-15T00:06:00.000Z",
-     "link": "https://www.viva100.com/article/20261215500146"
+     "title": "AI 규제·긴축 우려에 반등 무산...S&P500 7000선 내줘 [뉴욕증시]",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-15T00:16:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031050"
     },
     {
-     "title": "미국 AI 투자 ‘빚 경고등’⋯한국 반도체ㆍ금융시장 파장 우려",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-15T00:06:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660863"
+     "title": "비트코인 6185만 원대 하락, 미국 증시 약세와 금리 인상 우려에 투심 위...",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-15T00:16:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454463"
     }
    ]
   },
@@ -47,62 +47,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 28,
-   "recent20": 5,
-   "press": 26,
-   "firstArticleAt": "2026-12-14T22:46:00.000Z",
+   "articles90": 30,
+   "recent20": 7,
+   "press": 28,
+   "firstArticleAt": "2026-12-14T22:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 3대 지수 1%대 동반 하락…긴축 장기화·AI 우려 [뉴욕증시]",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-15T00:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/024/0000110317?sid=101"
+     "title": "[서울데이터랩]코스피, 외국인 매도에 5078.11로 하락 마감…반도체 대...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-15T00:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003708959?sid=101"
     },
     {
-     "title": "[특징주] 삼성전자·SK하이닉스, 美 반도체주 약세에 동반 하락",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-15T00:06:00.000Z",
-     "link": "https://www.viva100.com/article/20261215500146"
+     "title": "美반도체지수 3% 하락…코스피도 1% 내림세, 5000선 후퇴[개장시황]",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-15T00:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009345093?sid=101"
     },
     {
-     "title": "[특징주] 美 반도체주 약세에 '삼전닉스' 1% 하락",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-15T00:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001083971?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "G20 AI 규제 논의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 27,
-   "recent20": 5,
-   "press": 25,
-   "firstArticleAt": "2026-12-14T22:40:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "G20 정상회의서 AI 규제론 확산…李 대통령, 반도체·피지컬 AI 투자 강조",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-15T00:06:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571113"
-    },
-    {
-     "title": "“코스피, AI 투자 경계심리에 상단 제한…비반도체 업종 순환매 전망”...",
-     "press": "news2day.co.kr",
-     "publishedAt": "2026-12-14T23:58:00.000Z",
-     "link": "https://www.news2day.co.kr/article/20261215500021"
-    },
-    {
-     "title": "트럼프, G20서 ‘AI 패권’ 강조⋯세계 정상들은 ‘AI 위협’ 경고",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-14T23:58:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660826"
+     "title": "[개장시황]美 반도체 한파에 코스피 1%대 밀려…'삼전닉스' 동반 약세",
+     "press": "namdonews.com",
+     "publishedAt": "2026-12-15T00:14:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=932331"
     }
    ]
   },
@@ -112,7 +80,7 @@
     "nate"
    ],
    "articles90": 27,
-   "recent20": 7,
+   "recent20": 3,
    "press": 24,
    "firstArticleAt": "2026-12-14T22:57:00.000Z",
    "exclusive": true,
@@ -139,34 +107,66 @@
    ]
   },
   {
-   "keyword": "한준호 임명 논란",
+   "keyword": "G20 AI 규제 논의",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 26,
    "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-14T22:45:00.000Z",
+   "press": 23,
+   "firstArticleAt": "2026-12-14T22:50:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 행안부 장관, 첫 일정은 현충원 참배…“국민 생명과 안전 지킬...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-15T00:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425438?sid=100"
+     "title": "AI 규제·긴축 우려에 반등 무산...S&P500 7000선 내줘 [뉴욕증시]",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-15T00:16:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031050"
     },
     {
-     "title": "한준호 장관, 임명 전날 모교 방문…“송구하다, 앞으로 잘하겠다”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-15T00:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001891295?sid=102"
+     "title": "이재명 대통령 \"구조적 저성장 극복해야\"···G20서 혁신·도전·기회 강...",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-15T00:14:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162456"
     },
     {
-     "title": "김어준 \"한준호 최대 성과 내길…임명 반발 지지층 '반명' 딱지 안 돼\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-14T23:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005455325?sid=100"
+     "title": "러, 성탄절 앞 '6일 휴전' 발표…AI 해킹에 뚫린 NASA·핵 연구시설",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-15T00:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936350?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 임명 논란",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 17,
+   "recent20": 5,
+   "press": 16,
+   "firstArticleAt": "2026-12-14T22:57:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 임명에 '허언증 갤러리'까지 들썩…\"허언증도 스펙으로 쳐주는 ...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-15T00:18:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134372"
+    },
+    {
+     "title": "한준호 임명 강행한 날, 또 '국민 배당' 띄운 김민석…野 \"돈으로 지지율...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-15T00:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045879?sid=100"
+    },
+    {
+     "title": "한준호, '고발 또 고발'...녹십자MS 대표, 폭언·욕설 파문 [뉴스UP]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-15T00:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446841?sid=102"
     }
    ]
   },
@@ -175,63 +175,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 14,
-   "recent20": 8,
-   "press": 13,
+   "articles90": 17,
+   "recent20": 7,
+   "press": 15,
    "firstArticleAt": "2026-12-14T22:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "영종구 대한항공 정비센터 공사장 화재",
-     "press": "news.skbroadband.com",
-     "publishedAt": "2026-12-15T00:08:00.000Z",
-     "link": "https://news.skbroadband.com/news/articleView.html?idxno=245961"
+     "title": "대한항공·아시아나 합병 앞두고 인천공항 T2 수속 개편…17일부터 노선...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-15T00:14:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=851943"
     },
     {
-     "title": "대한항공, 임직원 참여 나눔 공로 인정..착한 기부대상 대통령 표창",
-     "press": "kpenews.com",
-     "publishedAt": "2026-12-15T00:06:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4358450"
+     "title": "대한항공, '2026 대한민국 착한 기부대상' 대통령 표창 수상…임직원 참...",
+     "press": "ttlnews.com",
+     "publishedAt": "2026-12-15T00:12:00.000Z",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3172428"
     },
     {
-     "title": "대한항공, 대한민국 착한 기부대상서 대통령 표창 수상",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-15T00:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009345040?sid=101"
+     "title": "대한항공, '2026 대한민국 착한 기부대상' 대통령 표창 수상…25년간 사...",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-15T00:10:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514143"
     }
    ]
   },
   {
-   "keyword": "참석한 김혜경 여사",
+   "keyword": "국민의힘 대법원장 탄핵기각 현장투쟁",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 20,
    "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-14T22:40:00.000Z",
+   "firstArticleAt": "2026-12-14T22:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김혜경, 멜라니아와 FTFT 오찬 동행…'미래세대 협력' 의지 강조",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-15T00:05:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=326620"
+     "title": "국민의힘, 출근길 여론전 돌입…정점식 \"헌재, 김상환·오영준 회피해야...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-15T00:15:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261215000198"
     },
     {
-     "title": "김혜경 여사, 멜라니아 주최 오찬 참석…미래세대 위한 국제협력 논의",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-15T00:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136666?sid=100"
+     "title": "국힘, 강남역서 출근길 여론전…조희대 탄핵 기각·한준호 사퇴 촉구",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-15T00:12:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322134"
     },
     {
-     "title": "'멜라니아 짝꿍' 김혜경 여사…오찬·기념촬영 내내 옆자리(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T23:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344948?sid=100"
+     "title": "국민의힘, 거리투쟁 돌입...\"국민 무시·국회 능멸\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-14T23:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446838?sid=100"
     }
    ]
   },
@@ -241,7 +240,7 @@
     "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-14T22:50:00.000Z",
    "exclusive": false,
@@ -268,75 +267,44 @@
    ]
   },
   {
-   "keyword": "국민의힘 대법원장 탄핵기각 현장투쟁",
+   "keyword": "참석한 김혜경 여사",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 18,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T22:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국민의힘, 거리투쟁 돌입...\"국민 무시·국회 능멸\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-14T23:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446838?sid=100"
-    },
-    {
-     "title": "국힘, 강남역 현장 투쟁",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-14T23:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009344951?sid=100"
-    },
-    {
-     "title": "정점식 등 국민의힘 의원들, 강남역 출근길서 대법원장 탄핵 반대 피켓...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-14T23:27:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261215000106"
-    }
-   ]
-  },
-  {
-   "keyword": "아들 나 안 닮아 다행",
-   "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-14T22:44:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-14T23:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'득남' 배성재, 아기 공개 \"나 안 닮아 다행, 육아 휴직은 없다\"",
-     "press": "tvdaily.co.kr",
+     "title": "김혜경, 멜라니아와 FTFT 오찬 동행…'미래세대 협력' 의지 강조",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-15T00:05:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326620"
+    },
+    {
+     "title": "김혜경 여사, 멜라니아 주최 오찬 참석…미래세대 위한 국제협력 논의",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-15T00:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136666?sid=100"
+    },
+    {
+     "title": "'멜라니아 짝꿍' 김혜경 여사…오찬·기념촬영 내내 옆자리(종합)",
+     "press": "news1.kr",
      "publishedAt": "2026-12-14T23:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056332"
-    },
-    {
-     "title": "\"나 안 닮아 다행\"… 배성재·김다영, 지난 주말 득남",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-14T23:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000971438"
-    },
-    {
-     "title": "“아들, 나 안 닮아 다행”…아빠 된 배성재, 셀프 디스 터졌다",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-14T22:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001150250"
+     "link": "https://n.news.naver.com/mnews/article/421/0009344948?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1631,
-  "matched": 729,
-  "avgLeadMin": 711,
+  "flagged": 1624,
+  "matched": 724,
+  "avgLeadMin": 707,
   "recent": [
    {
     "keyword": "KDI AI 인프라 경기 확장",
