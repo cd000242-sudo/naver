@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T04:14:54.365Z",
+ "builtAt": "2026-12-15T04:24:58.973Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 6,
  "candidates": [
   {
    "keyword": "조희대 탄핵심판 대리인",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-15T02:47:00.000Z",
+   "articles90": 20,
+   "recent20": 4,
+   "press": 15,
+   "firstArticleAt": "2026-12-15T03:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘헌재 소장급’ 조희대 대리인단 “이건 선 넘었다”",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-15T04:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370786?sid=115"
+    },
+    {
+     "title": "이종석 전 헌재소장 “탄핵, 선 넘었다”…조희대 직접 출석 여부 주목",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-15T04:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003489096?sid=102"
+    },
     {
      "title": "이종석 前헌재소장 \"조희대 탄핵소추, 선 넘어…정치 사건과 달라\"",
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-15T04:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003166590?sid=102"
-    },
-    {
-     "title": "'조희대 대리인' 이종석 전 헌재소장 \"탄핵소추, 선 넘었다\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-15T04:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410652?sid=102"
-    },
-    {
-     "title": "'조희대 대리' 이종석 前 헌재소장 \"탄핵, 선 넘었다\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-15T04:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001084084?sid=102"
     }
    ]
   },
@@ -48,62 +48,29 @@
     "signal.bz"
    ],
    "articles90": 15,
-   "recent20": 3,
+   "recent20": 4,
    "press": 15,
-   "firstArticleAt": "2026-12-15T02:49:00.000Z",
+   "firstArticleAt": "2026-12-15T02:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘경력 과장 논란’ 한준호, 첫 국무회의 참석 “무거운 책임감”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-15T04:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001891338?sid=100"
+    },
+    {
+     "title": "한준호, 국무회의 첫 참석…“국민 모두의 성장 시대 만들 것”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-15T04:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211759?sid=102"
+    },
     {
      "title": "한준호, 첫 국무회의 참석…\"국민 성장 시대 만드는 데 최선 다할 것\"",
      "press": "shinailbo.co.kr",
      "publishedAt": "2026-12-15T04:08:00.000Z",
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095312"
-    },
-    {
-     "title": "한준호 첫 국무회의 참석…인사 논란 언급 없이 \"혼신 다할 것\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-15T04:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425642?sid=100"
-    },
-    {
-     "title": "국무회의 '첫 참석' 한준호…“국민 모두의 성장 시대 만들기에 최선”",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-15T03:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003497074?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "하이닉스",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-15T02:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "SK하이닉스, 반도체 협력사 인재 채용·육성 지원 강화…상생 생태계 경...",
-     "press": "koreaittimes.com",
-     "publishedAt": "2026-12-15T04:00:00.000Z",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160149"
-    },
-    {
-     "title": "하루 8000억 '수급 버팀목' 사라진다…코스피, 하이닉스 없는 장세 시험...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-15T03:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561833?sid=101"
-    },
-    {
-     "title": "SK하이닉스·삼성전자 3조1천705억원 거래…금융지주株 급락",
-     "press": "kjdaily.com",
-     "publishedAt": "2026-12-15T03:38:00.000Z",
-     "link": "http://www.kjdaily.com/article.php?aid=1797305767695462276"
     }
    ]
   },
@@ -112,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-15T02:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "19살 연기한 윤경호 \"콤플렉스였던 노안, 선물로 돌아왔죠\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-15T04:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016499964?sid=103"
+    },
     {
      "title": "［현장］‘고딩형사’ 윤경호X김혜윤, 나이 뒤바뀐 공조..“새해 선물 ...",
      "press": "breaknews.com",
@@ -130,12 +103,6 @@
      "press": "star.ytn.co.kr",
      "publishedAt": "2026-12-15T03:41:00.000Z",
      "link": "https://m.entertain.naver.com/article/052/0002446982"
-    },
-    {
-     "title": "'고딩형사' 김혜윤, '코믹액션퀸' 노린다⋯윤경호와 유쾌상쾌 케미 [종...",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-15T03:32:00.000Z",
-     "link": "http://www.joynews24.com/view/2037514"
     }
    ]
   }
