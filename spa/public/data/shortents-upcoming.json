@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T21:40:46.081Z",
+ "builtAt": "2026-12-15T21:50:50.246Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "李대통령, 시진핑 회동 16분",
    "sources": [
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 1,
    "press": 10,
-   "firstArticleAt": "2026-12-15T20:20:00.000Z",
+   "firstArticleAt": "2026-12-15T20:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -39,38 +39,6 @@
      "press": "mk.co.kr",
      "publishedAt": "2026-12-15T21:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/009/0005778396?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "전국 강원 15㎝ 눈.",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2026-12-15T20:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "오후부터 전국 비…내일까지",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-15T21:40:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612160005"
-    },
-    {
-     "title": "전국에 겨울비…강원 북부 산지 15㎝ 이상 폭설(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-15T21:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009347233?sid=103"
-    },
-    {
-     "title": "강원 산지 최대 15㎝ 폭설 쏟아진다…전국 대부분 흐리고 비",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-15T21:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005366188?sid=103"
     }
    ]
   }
