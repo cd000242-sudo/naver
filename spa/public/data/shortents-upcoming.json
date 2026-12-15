@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T18:39:33.242Z",
+ "builtAt": "2026-12-15T18:49:37.785Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,11 +8,44 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
- "candidates": [],
+ "measured": 10,
+ "candidates": [
+  {
+   "keyword": "발언 이재명 대통령",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-15T17:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李 발언 끝나자… 트럼프 \"Very nice\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-15T18:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005455842?sid=100"
+    },
+    {
+     "title": "이탈리아 총리 영애 “대한민국 사랑한다”며 李대통령에게 직접 손편지...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-15T17:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003709173?sid=100"
+    },
+    {
+     "title": "李대통령 \"잘 키운 모두아이, 열 끌로드 안부럽다\"",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-15T17:20:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449748"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
-  "flagged": 1663,
+  "flagged": 1664,
   "matched": 753,
   "avgLeadMin": 741,
   "recent": [
