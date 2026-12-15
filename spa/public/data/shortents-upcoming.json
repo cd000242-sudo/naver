@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T22:41:08.016Z",
+ "builtAt": "2026-12-15T22:51:12.268Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "G20 정상회의 참석",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 38,
-   "recent20": 10,
-   "press": 25,
-   "firstArticleAt": "2026-12-15T21:38:00.000Z",
+   "articles90": 36,
+   "recent20": 11,
+   "press": 23,
+   "firstArticleAt": "2026-12-15T21:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김혜경 여사 G20 오찬 패션 화제…구두 5만원·시계 10만원대",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-15T22:38:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246148"
+     "title": "이 대통령·시진핑, G20서 16분 회동…\"한중관계 발전·한반도 평화 협력...",
+     "press": "kado.net",
+     "publishedAt": "2026-12-15T22:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000217370?sid=100"
     },
     {
-     "title": "G20서 드러난 서방 균열…'레임덕 트럼프'에 각국 정상 목소리 높여",
+     "title": "李대통령, G20 계기 믹타 정상 회동...“다자주의 강화·AI 격차 해소 협...",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-15T22:48:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74457"
+    },
+    {
+     "title": "'외교' 대신 '비즈니스' 장터 된 마이애미 G20",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-15T22:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005619831?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "한미 국방장관 회담",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-15T21:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강신철 “한미동맹, 새롭게 도약” 헤그세스 “동맹 현대화”…한미국...",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-15T22:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001891549?sid=104"
+    },
+    {
+     "title": "한미 국방장관 회담…\"혈맹 넘어 동맹 현대화·새 출발\"",
      "press": "jnilbo.com",
-     "publishedAt": "2026-12-15T22:37:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093885"
+     "publishedAt": "2026-12-15T22:31:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093878"
     },
     {
-     "title": "G20 폐막일까지 우크라 전쟁 설전…러 \"나치 정권\" 英 \"모욕적 선전\"",
+     "title": "강신철 \"한미동맹 새로운 도약\"…헤그세스 \"한국군 역량 높이 평가\"",
      "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-15T22:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004220678?sid=104"
+     "publishedAt": "2026-12-15T22:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004220674?sid=104"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 13,
    "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-15T21:16:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-15T21:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -67,42 +99,10 @@
      "link": "https://www.econovill.com/news/articleView.html?idxno=760983"
     },
     {
-     "title": "정재헌 '에이닷올'vs박윤영 '이음큐브'vs정신아 '톡톡박사'…국민AI 승부",
-     "press": "shinailbo.co.kr",
+     "title": "[Why&Next]G마켓은 손잡고, 쿠팡·네이버는 '차단'…AI 에이전트 커머스...",
+     "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-15T22:10:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095544"
-    }
-   ]
-  },
-  {
-   "keyword": "한미 국방장관 회담",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-15T21:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한미 국방장관 회담…\"혈맹 넘어 동맹 현대화·새 출발\"",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-15T22:31:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093878"
-    },
-    {
-     "title": "강신철 \"한미동맹 새로운 도약\"…헤그세스 \"한국군 역량 높이 평가\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-15T22:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004220674?sid=104"
-    },
-    {
-     "title": "강신철 “한미동맹 새 도약 역사적 시점” 헤그세스 “동맹 현대화”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-15T22:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004693262?sid=104"
+     "link": "https://n.news.naver.com/mnews/article/277/0005856934?sid=101"
     }
    ]
   },
@@ -112,12 +112,18 @@
     "signal.bz"
    ],
    "articles90": 11,
-   "recent20": 4,
+   "recent20": 3,
    "press": 8,
-   "firstArticleAt": "2026-12-15T21:18:00.000Z",
+   "firstArticleAt": "2026-12-15T21:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이혜영·이상민 40억원대 채무 공방, 방송가는 책임 없나? [홍동희 시선...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-15T22:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001150323"
+    },
     {
      "title": "“누나 고생 많았네”…전 남편 이상민과 ‘채무공방’ 이혜영 편든 고...",
      "press": "mk.co.kr",
@@ -129,44 +135,6 @@
      "press": "slist.kr",
      "publishedAt": "2026-12-15T22:34:00.000Z",
      "link": "https://www.slist.kr/news/articleView.html?idxno=790087"
-    },
-    {
-     "title": "이혜영vs이상민 뭐야? 역대급 '40억 빚 미스터리'에 여론도 팽팽…\"둘 다...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-15T22:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002090310"
-    }
-   ]
-  },
-  {
-   "keyword": "李대통령, 시진핑과 16분 회동",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-15T21:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령, 시진핑과 16분 회동…‘한반도 평화’ 당부",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-15T22:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064720?sid=100"
-    },
-    {
-     "title": "李대통령, 시진핑과 16분 회동…\"지금이 한반도 정세 진전 이끌 적기\"(종...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-15T21:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005856925?sid=100"
-    },
-    {
-     "title": "李대통령, 시진핑과 16분 회동…\"한중관계 전면 복원의 가장 값진 성과...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-15T21:15:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261216000047"
     }
    ]
   },
@@ -176,12 +144,18 @@
     "nate"
    ],
    "articles90": 9,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-15T21:12:00.000Z",
+   "firstArticleAt": "2026-12-15T21:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "운전자 없는 '자율주행 택시'…'레벨4' 서울서 첫 운행",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-15T22:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410841?sid=102"
+    },
     {
      "title": "[포토] 미래 모빌리티의 시작…운전석 비운 택시",
      "press": "etnews.com",
@@ -193,44 +167,6 @@
      "press": "etnews.com",
      "publishedAt": "2026-12-15T22:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/030/0003497369?sid=103"
-    },
-    {
-     "title": "[포토] 사람 대신 AI가 운전하는 자율주행택시",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-15T22:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003497370?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "김정관 추가 투자 타당성 논의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-15T21:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미 \"10조 원 더 보내라\"‥김정관 긴급 방미",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-15T22:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542437?sid=100"
-    },
-    {
-     "title": "김정관 “관세율 15% 유지가 대미 투자의 전제”…추가 납입 요구 근거...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-15T22:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002837065?sid=104"
-    },
-    {
-     "title": "美 76억불 추가 송금 요구에...김정관 “근거·타당성 논의”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-15T21:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004693255?sid=104"
     }
    ]
   }
