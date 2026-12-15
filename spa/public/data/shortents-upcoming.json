@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T02:04:16.079Z",
+ "builtAt": "2026-12-15T02:14:19.873Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "조희대 탄핵소추단 구성",
+   "keyword": "조희대 탄핵소추단 서영교",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 70,
-   "recent20": 16,
-   "press": 60,
-   "firstArticleAt": "2026-12-15T00:35:00.000Z",
+   "articles90": 88,
+   "recent20": 12,
+   "press": 58,
+   "firstArticleAt": "2026-12-15T00:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국회, 범여 의원 10명으로 曺탄핵소추단 구성…국힘 불참",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-15T02:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136682?sid=100"
-    },
-    {
-     "title": "범여권, 조희대 탄핵소추단 구성…野 출퇴근길 거리 시위",
+     "title": "범여 의원 10명으로 曺탄핵소추단 구성…단장 서영교·간사 박주민",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-15T02:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936399?sid=100"
+     "publishedAt": "2026-12-15T02:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936401?sid=100"
     },
     {
-     "title": "[포토] 조희대 탄핵소추단 발표 앞둔 서영교",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-15T02:02:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550137.html"
+     "title": "[속보]국회 조희대 탄핵소추단, 범여 의원 10명으로 구성…29일 첫 준비...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-15T02:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123641?sid=100"
+    },
+    {
+     "title": "범여권 5당 '조희대 탄핵소추단' 10명 구성… 서영교 \"함께 하는 게 좋겠...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T02:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014383822?sid=100"
     }
    ]
   },
@@ -47,62 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 51,
-   "recent20": 11,
-   "press": 47,
-   "firstArticleAt": "2026-12-15T00:36:00.000Z",
+   "articles90": 46,
+   "recent20": 9,
+   "press": 44,
+   "firstArticleAt": "2026-12-15T00:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "외국인 1조 매도에 코스피,다시 하락...장중 5000선 이탈",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-15T02:02:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306872"
+     "title": "미국發 AI 투자 불안에 코스피 장중 3% 넘게 급락…5000선 붕괴",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-15T02:06:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095250"
     },
     {
-     "title": "코스피, 외국인 매도에 5000선 또 하회...SK하닉 -4% 급락",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-15T02:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064532?sid=101"
+     "title": "코스피, AI·반도체 약세에 하락 출발…환율 1320원대",
+     "press": "pointdaily.co.kr",
+     "publishedAt": "2026-12-15T02:06:00.000Z",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330034"
     },
     {
-     "title": "[위클리오늘] 코스피 5100선 하락 출발···환율 1320원대",
-     "press": "weeklytoday.com",
-     "publishedAt": "2026-12-15T02:00:00.000Z",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805510"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 신임 장관 첫 참석",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 41,
-   "recent20": 1,
-   "press": 31,
-   "firstArticleAt": "2026-12-15T00:35:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호, 임명 전날 모교 찾아 “송구하다”…학력 누락 논란 수습 행보",
-     "press": "segye.com",
-     "publishedAt": "2026-12-15T01:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004183143?sid=102"
-    },
-    {
-     "title": "한준호 “직책에 대한 무거운 책임감 느껴”",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-15T01:42:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261215027163347"
-    },
-    {
-     "title": "국무회의 첫 참석한 한준호 신임 행안부 장관",
+     "title": "코스피, 外人 1조원대 매도에 5000선 붕괴…장중 2.8%↓",
      "press": "newsis.com",
-     "publishedAt": "2026-12-15T01:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014383676?sid=100"
+     "publishedAt": "2026-12-15T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014383818?sid=101"
     }
    ]
   },
@@ -111,62 +79,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 29,
-   "recent20": 8,
-   "press": 28,
-   "firstArticleAt": "2026-12-15T00:41:00.000Z",
+   "articles90": 30,
+   "recent20": 6,
+   "press": 29,
+   "firstArticleAt": "2026-12-15T00:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "제주 무사증 악용 불법체류·취업 외국인 708명 적발…중국 국적 81%",
+     "press": "thepowernews.co.kr",
+     "publishedAt": "2026-12-15T02:12:00.000Z",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612151110237602de3f0aa1be_7"
+    },
+    {
+     "title": "“10명 중 8명이 중국인”…제주 불법체류 외국인 잡고 보니",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-15T02:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005777971?sid=102"
+    },
     {
      "title": "제주 무비자 불법체류 외국인·고용주 850명 적발",
      "press": "jejudomin.co.kr",
      "publishedAt": "2026-12-15T02:02:00.000Z",
      "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403422"
-    },
-    {
-     "title": "두 달간 제주 불법체류·취업 외국인 708명 적발…85%가 무비자 입국",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-15T01:58:00.000Z",
-     "link": "https://www.ajunews.com/view/20261215101658267"
-    },
-    {
-     "title": "제주 무비자 악용 불법체류 외국인 708명 적발… 고용주 142명도",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-15T01:58:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571162"
     }
    ]
   },
   {
-   "keyword": "원내대책회의 한병도 원내대표",
+   "keyword": "한준호 신임 장관 첫 참석",
    "sources": [
     "nate"
    ],
-   "articles90": 49,
-   "recent20": 12,
-   "press": 26,
-   "firstArticleAt": "2026-12-15T00:44:00.000Z",
-   "exclusive": false,
+   "articles90": 37,
+   "recent20": 4,
+   "press": 27,
+   "firstArticleAt": "2026-12-15T00:46:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 원내대책회의 발언하는 한병도",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-15T02:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457603"
+     "title": "국무회의 첫 참석한 한준호 신임 행안부 장관",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-15T02:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009345614?sid=100"
     },
     {
-     "title": "발언하는 한병도 더불어민주당 원내대표",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-15T02:02:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3782343"
+     "title": "국무회의 첫 참석하는 한준호 장관",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-15T02:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009345593?sid=100"
     },
     {
-     "title": "[포토] 발언하는 한병도 원내대표",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-15T02:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457600"
+     "title": "‘학력 누락’ 논란에도 장관 된 한준호…임명 전날 포착된 곳은",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-15T02:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425573?sid=100"
     }
    ]
   },
@@ -176,29 +144,29 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 2,
    "press": 8,
-   "firstArticleAt": "2026-12-15T00:42:00.000Z",
+   "firstArticleAt": "2026-12-15T00:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미 국무 \"북 대화는 '양보' 아냐…완전비핵화 달성할 것\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-15T02:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982741?sid=104"
+    },
+    {
+     "title": "미국·인도 무역협정 타결…인도, 향후 5년간 5000억달러 규모 미국산 제...",
+     "press": "newsworker.co.kr",
+     "publishedAt": "2026-12-15T02:12:00.000Z",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=519694"
+    },
     {
      "title": "美 G20서 잇따라 무역협정…베트남 관세 0%·튀르키예 F-35 승인",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-15T01:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016499493?sid=104"
-    },
-    {
-     "title": "미국 \"트럼프, 북한과 대화 양보로 보지 않아…북한 비핵화 유지\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-15T01:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410615?sid=104"
-    },
-    {
-     "title": "G20서 美, 베트남·인도와 무역협정 체결… \"역대 최대 규모 거래\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-15T01:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005619324?sid=101"
     }
    ]
   },
@@ -211,10 +179,16 @@
    "articles90": 10,
    "recent20": 3,
    "press": 7,
-   "firstArticleAt": "2026-12-15T00:36:00.000Z",
+   "firstArticleAt": "2026-12-15T00:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "단양군 영춘면지사협, 강릉시서 지역복지 역량 강화 선진지 견학",
+     "press": "dynews.co.kr",
+     "publishedAt": "2026-12-15T02:04:00.000Z",
+     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878542"
+    },
     {
      "title": "[위클리오늘] 강릉시, 하반기 특별교부세 39억 확보",
      "press": "weeklytoday.com",
@@ -226,85 +200,15 @@
      "press": "sisajournal.com",
      "publishedAt": "2026-12-15T01:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/586/0000144372?sid=102"
-    },
-    {
-     "title": "강릉시, 반도체·세라믹 인재 협약…실습부터 채용까지 연계",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-15T01:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005619351?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "G20 만찬 참석 이재명 부부",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-15T00:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재명 대통령, 트럼프 주재 만찬 참석…G20 정상들과 다자외교 시동",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-15T02:00:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157019"
-    },
-    {
-     "title": "李대통령 부부, 트럼프 주최 만찬 참석…팔짱 끼고 레드카펫 입장",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-15T01:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692913?sid=100"
-    },
-    {
-     "title": "李 대통령 부부, 트럼프 주최 G20 만찬 참석",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-15T01:48:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174116"
-    }
-   ]
-  },
-  {
-   "keyword": "출근하는 김상환 헌재소장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-15T00:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국민의힘 “민주당 의원 동생 헌재소장, ‘조희대 탄핵심판’ 회피해야...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-15T01:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012313398?sid=100"
-    },
-    {
-     "title": "[포토] 출근하는 김상환 헌재소장",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-15T01:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457558"
-    },
-    {
-     "title": "[포토] 헌법재판소 출근하는 김상환 헌재소장",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-15T00:58:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457556"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1630,
-  "matched": 721,
-  "avgLeadMin": 711,
+  "flagged": 1626,
+  "matched": 718,
+  "avgLeadMin": 714,
   "recent": [
    {
     "keyword": "신민아",
