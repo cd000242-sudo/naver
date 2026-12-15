@@ -23,6 +23,7 @@ import { naverSearchUrl } from './preemptionMeta';
 import TrendCsvPanel from './TrendCsvPanel';
 import ArticleGuide from './shared/ArticleGuide';
 import KeySetupNote from './shared/KeySetupNote';
+import KeywordGraph from './shared/KeywordGraph';
 
 /**
  * 키워드 분석 — 검색량·문서수·상품수·연관 키워드.
@@ -537,7 +538,7 @@ function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
                                 )}
                             </div>
                             {/* 30일 추이 자동 표시 — "그래프가 보여야 이 키워드로 글을 써도 될지 안다". */}
-                            {result.trend && result.trend.series.length >= 2 && (
+                            {result.trend && result.trend.series.length >= 2 ? (
     <button
                                     type="button"
                                     className="lw-analyze-spark lw-analyze-spark-btn"
@@ -551,7 +552,7 @@ function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
                                     />
                                     <span className="lw-spark-more">크게 보기 ⤢</span>
                                 </button>
-                            )}
+                            ) : <div><KeywordGraph keyword={result.keyword} /></div>}
 
                         </div>
                         {boardRow?.whySearch?.text && (
@@ -588,6 +589,7 @@ function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
                                     {ideas.list.map((idea) => (
                                         <li key={idea.keyword}>
                                             <b>{idea.keyword}</b>
+                                            <KeywordGraph keyword={idea.keyword} />
                                             {idea.why && <em>{idea.why}</em>}
                                             {idea.clickWhy && <em className="lw-idea-click">누가 왜 누르나 · {idea.clickWhy}</em>}
                                             <p><span>검색용</span>{idea.seo}</p>
@@ -742,7 +744,7 @@ function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
                                                     </tr>,
                                                     ...rows.map((row) => (
                                                         <tr key={row.keyword}>
-                                                            <td>{row.keyword}</td>
+                                                            <td>{row.keyword} <KeywordGraph keyword={row.keyword} /></td>
                                                             <td>{typeof row.searchVolume === 'number' ? formatCount(row.searchVolume) : '—'}</td>
                                                             <td>{typeof row.docs === 'number' ? formatCount(row.docs) : (expState === 'loading' ? '재는 중' : '—')}</td>
                                                             <td>{row.ratio === null ? '—' : row.ratio.toFixed(2)}</td>
@@ -824,7 +826,7 @@ function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
                                                 const saturated = typeof frontal === 'number' && frontal >= FRONTAL_SATURATION;
                                                 return (
                                                     <tr key={row.keyword}>
-                                                        <th scope="row" title={`PC ${formatCount(row.searchVolumePc)} · 모바일 ${formatCount(row.searchVolumeMobile)}${row.competition ? ` · 광고 경쟁도 ${row.competition}` : ''}`}>{row.keyword}</th>
+                                                        <th scope="row" title={`PC ${formatCount(row.searchVolumePc)} · 모바일 ${formatCount(row.searchVolumeMobile)}${row.competition ? ` · 광고 경쟁도 ${row.competition}` : ''}`}>{row.keyword} <KeywordGraph keyword={row.keyword} /></th>
                                                         <td>{formatCount(row.searchVolume)}</td>
                                                         <td>{typeof docs === 'number' ? formatCount(docs) : (expState === 'loading' ? '재는 중' : '—')}</td>
                                                         <td>{ratio === null ? '—' : ratio.toFixed(2)}</td>

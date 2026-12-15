@@ -7,6 +7,7 @@ import { moneyTitle, won, type MoneyBid } from './moneyBid';
 import { FREE_PICK_ROWS, pickCountText, pickFreshnessLabel, summarizePickTopic, visiblePickRows } from '../../lib/todayPicksModel';
 import { archiveDays } from '../../lib/todayPicksArchive.mjs';
 import Reveal from '../motion/Reveal';
+import KeywordGraph from './shared/KeywordGraph';
 
 /**
  * 오늘의 네이버 추천키워드 — 사이드 메뉴에서 실검 틈새키워드와 키워드 분석 **사이의 서브탭**,
@@ -220,6 +221,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
                                             {row.money?.tier === 'high' && <span className="lw-picks-chip lw-picks-money">고단가</span>}
                                             {row.seasonPeakMonth && <span className="lw-picks-chip lw-picks-season">{row.seasonPeakMonth}월 시즌 앞</span>}
                                             {pickFreshnessLabel(row) && <span className="lw-picks-chip" title="최근 추천 이력에 포함된 키워드입니다">{pickFreshnessLabel(row)}</span>}
+                                            {' '}<KeywordGraph keyword={row.keyword} />
                                             {unlocked && (row.related?.length ?? 0) > 0 && (
                                                 <details className="lw-picks-related">
                                                     <summary>연관 황금 {row.related!.length}</summary>
@@ -228,6 +230,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
                                                             <li key={r.keyword}>
                                                                 <a href={naverSearchUrl(r.keyword)} target="_blank" rel="noreferrer">{r.keyword}</a>
                                                                 {r.ultra && <span className="lw-picks-chip lw-picks-ultra">초황금</span>}
+                                                                <KeywordGraph keyword={r.keyword} />
                                                                 <span className="lw-picks-related-num">월 {num(r.searchVolume)} · 문서 {num(r.documentCount)} · 황금비 {ratioText(r.ratio)}</span>
                                                                 {onAnalyze && <button type="button" className="lw-picks-btn" style={{ minHeight: 44 }} onClick={() => onAnalyze(r.keyword)}>분석</button>}
                                                             </li>

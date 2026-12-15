@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { normalizeUpcoming, upcomingView, whenLabel, type UpcomingBoard, type UpcomingCard, type UpcomingWatch } from '../../../lib/upcomingTopicsModel.mjs';
+import KeywordGraph from '../shared/KeywordGraph';
 
 /*
  * 미리 써 둘 소재(2026-10-11 사장님 "지금 홈판도 미리 쓰면 뜰 소재가 있으면 — A매치 우루과이전에 처음 나온 김민수 선수 글이 그날만 43만").
@@ -18,7 +19,7 @@ function Watch({ w }: { w: UpcomingWatch }) {
   const [open, setOpen] = useState(false);
   const titles = open ? w.homeTitles : w.homeTitles.slice(0, 3);
   return <li className="hfu-watch">
-   <div className="hfu-watch-head"><strong>{w.name}</strong><span className="hfu-signal">{w.signal}</span><Copy text={w.name} label="이름 복사"/></div>
+   <div className="hfu-watch-head"><strong>{w.name}</strong><KeywordGraph keyword={w.name} /><span className="hfu-signal">{w.signal}</span><Copy text={w.name} label="이름 복사"/></div>
    <p className="hfu-metrics">블로그 문서 <b>{num(w.documentCount)}</b>개 · 월 검색량 <b>{num(w.searchVolume)}</b>{w.documentCount !== null && w.documentCount < 1000 && <em> · 아직 글이 적어 먼저 쓰면 첫 글이 됩니다</em>}</p>
    <blockquote>{w.quote} {w.url && <a href={w.url} target="_blank" rel="noopener noreferrer">기사 ↗</a>}</blockquote>
    {w.angles.length > 0 && <div className="hfu-angles"><span>미리 써 둘 글</span><ul>{w.angles.map((a, i) => <li key={i}>{a}</li>)}</ul></div>}

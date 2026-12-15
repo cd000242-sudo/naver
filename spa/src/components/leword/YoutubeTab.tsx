@@ -4,6 +4,7 @@ import { bridgeFailureNote, bridgeGapTopics, bridgePostIdeas, usablePostIdeas } 
 import { loadUserKeys } from '../../lib/userKeys';
 import { cleanYoutubeSnapshot } from '../../lib/youtubeTopicQuality.mjs';
 import { TabIntro } from './LewordShared';
+import KeywordGraph from './shared/KeywordGraph';
 
 /**
  * 유튜브 급상승 → 네이버 빈자리.
@@ -401,6 +402,7 @@ function YoutubeTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
 
                             <div className="lw-yt-body">
                                 <h3>{row.keyword}</h3>
+                                <KeywordGraph keyword={row.keyword} />
                                 <div className="lw-yt-metrics">
                                     <span>검색량 <strong>{formatCount(row.searchVolume)}</strong></span>
                                     <span>문서수 <strong>{formatCount(row.documentCount)}</strong></span>
@@ -486,6 +488,7 @@ function YoutubeTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
                                                 <button type="button" className="lw-yt-ideakey" onClick={() => onAnalyze(item.keyword)}>
                                                     {item.keyword}
                                                 </button>
+                                                <KeywordGraph keyword={item.keyword} />
                                                 {item.recommended && <span className="lw-pick">추천 · 메인+서브+후킹</span>}
                                                 <p><em>SEO</em> {item.seo}</p>
                                                 <p><em>홈판</em> {item.home}</p>

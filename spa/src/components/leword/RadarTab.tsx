@@ -7,6 +7,7 @@ import { loadUserKeys } from '../../lib/userKeys';
 import { BRIDGE_OFFLINE_NOTE, BRIDGE_OUTDATED_NOTE, bridgeFailureNote, bridgeKinAnswer, bridgeRadarAnalyze, bridgeRadarEvaluate } from '../../lib/bridge';
 import { TabIntro } from './LewordShared';
 import { radarAgeLabel } from '../../lib/radarFreshness.mjs';
+import KeywordGraph from './shared/KeywordGraph';
 
 /*
  * 앱 경유 평가의 종합점수 — **정본은 워커의 RADAR_CONFIG** 다.
@@ -314,6 +315,7 @@ function RadarTab({ initialUrl }: { initialUrl?: string } = {}) {
                                 */}
                                 <b>{k.searchVolume == null ? '검색량 미집계' : `월 ${formatCount(k.searchVolume)}`}</b>
                                 {k.documentCount != null && <b className="doc">문서 {formatCount(k.documentCount)}</b>}
+                                <KeywordGraph keyword={k.keyword} />
                             </span>
                         ))}
                     </div>

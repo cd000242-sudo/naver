@@ -26,11 +26,13 @@ export type DemandPoint = { period: string; ratio: number };
  *
  * 30일 배열에는 월 라벨이 없으므로 "N일 전"을 계산한다 — 실측 순서 그대로다.
  */
-export type ChartRange = { points: DemandPoint[]; caption: string; id: 'monthly' | 'daily'; label: string };
+export type ChartRange = { points: DemandPoint[]; caption: string; id: 'monthly' | 'daily' | 'weekly'; label: string };
 
 export function pickChartSeries(row: {
     demandSeries?: DemandPoint[] | null;
     trend?: { series: number[] } | null;
+    /** Weekly relative series baked by the keyword-enrich run (oldest first). */
+    weekly?: number[] | null;
 }): { ranges: ChartRange[] } | null {
     const ranges: ChartRange[] = [];
     const monthly = (row.demandSeries || []).filter((pt) => Number.isFinite(pt.ratio));
@@ -54,6 +56,18 @@ export function pickChartSeries(row: {
             caption: `최근 ${daily.length}일 상대 검색량 — 카드의 작은 선과 같은 자료`,
         });
     }
+    const weekly = (row.weekly || []).filter((value) => Number.isFinite(value));
+    if (weekly.length >= 2) {
+        ranges.push({
+            id: 'weekly',
+            label: `${weekly.length}주`,
+            points: weekly.map((ratio, index) => ({
+                period: index === weekly.length - 1 ? '지난주' : `${weekly.length - index}주 전`,
+                ratio,
+            })),
+            caption: `최근 ${weekly.length}주 상대 검색량 — 카드의 작은 선과 같은 자료`,
+        });
+    }
     return ranges.length > 0 ? { ranges } : null;
 }
 
@@ -66,7 +80,7 @@ function shortPeriod(period: string): string {
     const m = String(period).match(/^(\d{2})(\d{2})-(\d{2})/);
     if (m) return `${m[2]}.${Number(m[3])}`;
     // 월 형식이 아니면(30일 폴백의 'N일 전'/'오늘') 그대로 쓴다.
-    return /일 전|오늘/.test(period) ? period : String(period).slice(0, 7);
+    return /일 전|오늘|주 전|지난주/.test(period) ? period : String(period).slice(0, 7);
 }
 
 function DemandChartModal({ keyword, ranges, asOf, onClose }: {

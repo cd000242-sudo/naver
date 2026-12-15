@@ -4,6 +4,7 @@ import { fetchKinQuestion, formatCount, searchKinQuestions, type KinPostIdea } f
 import { BRIDGE_OFFLINE_NOTE, bridgeFailureNote, bridgeKinAnswer, bridgePostIdeas, probeBridge, usablePostIdeas, type BridgeStatus } from '../../lib/bridge';
 import { loadUserKeys } from '../../lib/userKeys';
 import { TabIntro } from './LewordShared';
+import KeywordGraph from './shared/KeywordGraph';
 
 /**
  * 지식인 황금질문 — 좌측 메뉴의 독립 탭(사장님 설계 2026-08-20).
@@ -573,6 +574,7 @@ function KinGoldenTab({ onAnalyze }: { onAnalyze?: (keyword: string) => void }) 
                                                 </button>
                                                 {openIdea === idea.keyword && (
                                                     <div className="lw-idea-body">
+                                                        <KeywordGraph keyword={idea.keyword} />
                                                         {idea.why && <p className="lw-idea-why">{idea.why}</p>}
                                                         {/* 왜 클릭하는가 — 제목을 짓기 전 세운 동기. 제목이 이걸 지키는지 눈으로 검증한다. */}
                                                         {idea.clickWhy && <p className="lw-idea-click">왜 클릭하나 · {idea.clickWhy}</p>}

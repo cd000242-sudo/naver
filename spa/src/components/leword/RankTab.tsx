@@ -17,6 +17,7 @@ import {
 import { bridgeFailureNote, bridgePostAnalyze } from '../../lib/bridge';
 import { loadUserKeys } from '../../lib/userKeys';
 import { ErrorNote, TabIntro, UsageBar } from './LewordShared';
+import KeywordGraph from './shared/KeywordGraph';
 
 /**
  * 노출 추적 — 블로그 주소 하나로 발행 글 전체의 노출·누락·순위를 실측한다
@@ -703,6 +704,7 @@ function RankTab({ initialKeyword, onAnalyze }: { initialKeyword: string; onAnal
                                                         <td><span className={`lw-audit-badge ${band.cls}`} title={band.hint}>{band.label}</span></td>
                                                         <td className="lw-rank-title">
                                                             <a href={naverSearchUrl(slot.query)} target="_blank" rel="noreferrer">{slot.query} ↗</a>
+                                                            {' '}<KeywordGraph keyword={slot.query} />
                                                             <small className="lw-audit-q">{slot.via} 검색</small>
                                                         </td>
                                                         <td className="lw-rank-in">{slot.rank}위</td>
@@ -1042,6 +1044,7 @@ function RankTab({ initialKeyword, onAnalyze }: { initialKeyword: string; onAnal
                                                     <a href={naverSearchUrl(cand.keyword)} target="_blank" rel="noreferrer">
                                                         {cand.keyword}
                                                     </a>
+                                                    {' '}<KeywordGraph keyword={cand.keyword} />
                                                 </td>
                                                 <td>{typeof cand.volume === 'number' ? cand.volume.toLocaleString() : '—'}</td>
                                                 {TAB_META.map((tab) => {

@@ -1,4 +1,5 @@
 import type { RealtimeSource, RealtimeSourceId } from '../../lib/realtimeSources.mjs';
+import KeywordGraph from './shared/KeywordGraph';
 
 const agoText = (at: number | null | undefined, nowMs: number): string => {
     if (!at || !Number.isFinite(at)) return '시각 미확인';
@@ -50,8 +51,8 @@ export default function RealtimeStrip({ measuredKeys, onPick, sources, selected,
                         const delta = item.rankDelta;
                         const Row = onPick ? 'button' : 'div';
                         return (
-                            <li key={`${item.rank}-${item.keyword}`}>
-                                <Row type={onPick ? 'button' : undefined} className={`lw-realtime-item${measured ? ' measured' : ''}`}
+                            <li key={`${item.rank}-${item.keyword}`} style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                                <Row type={onPick ? 'button' : undefined} className={`lw-realtime-item${measured ? ' measured' : ''}`} style={{ flex: 1, minWidth: 0 }}
                                     title={`${source.label} ${item.rank}위${item.firstSeenAt ? ` · 우리가 처음 본 때 ${agoText(item.firstSeenAt, nowMs)}` : ''}${item.prevRank ? ` · 직전 ${item.prevRank}위` : ''}`}
                                     onClick={() => onPick?.(item.keyword)}>
                                     <span className="lw-realtime-rank">{item.rank}</span>
@@ -64,6 +65,7 @@ export default function RealtimeStrip({ measuredKeys, onPick, sources, selected,
                                         {measured && <span className="lw-realtime-measured">판정 있음</span>}
                                     </span>
                                 </Row>
+                                <KeywordGraph keyword={item.keyword} />
                             </li>
                         );
                     })}

@@ -209,6 +209,14 @@ function LewordStyles() {
             .lw-spark-open { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; text-align: inherit; color: inherit; font: inherit; }
             .lw-spark-open:hover .lw-spark { border-color: var(--lw-line); }
             .lw-spark-open:focus-visible { outline: 2px solid var(--lw-accent-line); outline-offset: 2px; border-radius: 10px; }
+            /* One graph mark per keyword (shared/KeywordGraph): a small line when the board measured it, else a [그래프] button in the same spot. */
+            .lw-kwgraph { width: 100%; max-width: 320px; min-width: 0; }
+            .lw-card-spark .lw-kwgraph { max-width: none; }
+            .lw-kwgraph-slot { display: inline-flex; align-items: center; vertical-align: middle; }
+            .lw-kwgraph-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border: 1px solid var(--lw-line); border-radius: 10px; background: var(--lw-surface); color: var(--lw-text-secondary); font: inherit; font-size: 13px; font-weight: 500; white-space: nowrap; cursor: pointer; }
+            .lw-kwgraph-btn:hover { border-color: var(--lw-line-strong); color: var(--lw-text); }
+            .lw-kwgraph-btn:focus-visible { outline: 2px solid var(--lw-accent-line); outline-offset: 2px; }
+            .lw-chart-modal .lw-note { margin-bottom: 4px; }
             /* "Register your key" note (shared/KeySetupNote). */
             .lw-keynote-miss { margin-top: 4px !important; color: var(--lw-accent-ink); font-size: 13px; font-weight: 600; }
             .lw-keynote-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }

@@ -6,6 +6,7 @@ import { affiliateCandidates, expansionRetryQueries, matchAppPlan, questionCheck
 import { loadAppPlans, type AppPlan, type AppPlansLoad } from '../../lib/postPlanSync';
 import CountUp from '../motion/CountUp';
 import Reveal from '../motion/Reveal';
+import KeywordGraph from './shared/KeywordGraph';
 
 /*
  * 글 한 편 유입 설계실 — 사이트판(2026-10-06 4차, 사장님 "사이트판 설계실 + 앱 결과 동기화").
@@ -214,6 +215,7 @@ export default function PostPlanTab({ initialKeyword = '' }: { initialKeyword?: 
                                 note={result.frontal != null && result.frontal >= FRONTAL_SATURATION ? '정면 글이 많음 — 같은 제목으로는 들어가기 어렵습니다' : '실제 블로그탭 상위 제목 기준'} />
                             {result.board && <Stat label="선점 보드" value={result.board.tierLabel || '실림'} note={result.board.openSlot ? `빈자리 ${result.board.openSlot}위` : ''} />}
                         </div>
+                        <div style={{ marginTop: 8 }}><KeywordGraph keyword={result.keyword} /></div>
                     </Box>
                     <Box title="② 제목 · 검색용(1페이지에 없는 틀부터)">
                         {result.titles.length ? result.titles.map((t) => <TitleRow key={t.text} tag={t.kind === '검색용' ? '검색용' : '끌리는'} text={t.text} sub={`${t.frameLabel} · ${t.basis}`} />)
@@ -228,6 +230,7 @@ export default function PostPlanTab({ initialKeyword = '' }: { initialKeyword?: 
                             <div key={s.keyword} style={{ display: 'flex', gap: 8, alignItems: 'baseline', padding: '8px 0', borderTop: '1px solid var(--lw-line)' }}>
                                 <span style={{ color: 'var(--lw-text-muted)' }}>□</span>
                                 <span style={{ flex: 1, color: 'var(--lw-text)', fontSize: 15 }}>{s.keyword}</span>
+                                <KeywordGraph keyword={s.keyword} />
                                 <span style={{ fontSize: 13, color: 'var(--lw-text-secondary)', fontVariantNumeric: 'tabular-nums' }}>{s.searchVolume == null ? '미측정' : num(s.searchVolume)}</span>
                             </div>
                         ))}

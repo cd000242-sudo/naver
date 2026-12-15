@@ -2,6 +2,7 @@ import { useMemo, useRef, useState } from 'react';
 import { fetchKeywordDocs, fetchKeywordFrontal, fetchKeywordVolumes } from '../../lib/keywordApi';
 import { countFacing, parseTrendCsv, seatFromFacing, volumeKey, type TrendCsvRow, type TrendSeat } from '../../lib/trendCsv';
 import CountUp from '../motion/CountUp';
+import KeywordGraph from './shared/KeywordGraph';
 
 /**
  * 트렌드 CSV 들이기 — 분석기 탭 안.
@@ -303,7 +304,7 @@ export default function TrendCsvPanel() {
                                         const seat = seatFromFacing(row.facing);
                                         return (
                                             <tr key={`${row.category}-${row.keyword}`}>
-                                                <td><b>{row.keyword}</b></td>
+                                                <td><b>{row.keyword}</b> <KeywordGraph keyword={row.keyword} /></td>
                                                 <td className="sub">{row.category}</td>
                                                 <td className="r sub">
                                                     {row.rank || '—'}

@@ -13,6 +13,7 @@ import { affiliateCategory, compareGolden, goldenOf, summarizeCategories } from 
 import { enrichKey, loadKeywordEnrich, type KeywordEnrich } from '../../lib/keywordEnrich.mjs';
 import { AffiliateGoldenAids, CategoryChips, CategoryGoldenKeywords, GoldenRatioBadge, NonGoldenList, RankedAffiliateProducts, RevealOl, assessmentForGolden, displayGolden } from './AffiliateGoldenParts';
 import { loadCategoryGolden, mergeCategorySummary, type CategoryGolden } from '../../lib/affiliateCategoryGolden.mjs';
+import KeywordGraph from './shared/KeywordGraph';
 
 /**
  * 쿠팡 상품 보드 — 상품에서 출발한다.
@@ -163,6 +164,7 @@ function CoupangBoard({ onAnalyze, member, lane = 'coupang' }: { member: string;
                                     </span>
                                 ) : null}
                                 <span>검색어 <strong>{row.keyword}</strong></span>
+                                {row.keyword && <KeywordGraph keyword={row.keyword} />}
                                 <span>월 검색량 <strong>{row.searchVolume === null ? '—' : row.searchVolume.toLocaleString('ko-KR')}</strong></span>
                                 <span>문서수 <strong>{row.documentCount === null ? '—' : row.documentCount.toLocaleString('ko-KR')}</strong></span>
                                 {row.serpTop && row.serpTop.sampled > 0 && (

@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { loadShortentsUpcoming, upcomingFreshness, type ShortentsUpcoming, type UpcomingCandidate } from '../../lib/shortentsUpcoming.mjs';
 import { isUnlocked } from './LicenseGate';
+import KeywordGraph from './shared/KeywordGraph';
 
 /**
  * 곧 뜰 숏텐츠 후보(2026-10-30 사장님 "곧 뜰 숏텐츠를 우리 숏텐츠에 접목" · "로그인 회원만").
@@ -69,6 +70,7 @@ export default function ShortentsUpcomingPanel({ onAnalyze }: { onAnalyze?: (key
             <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8 }}>
                 <span style={{ color: 'var(--lw-text-muted)', minWidth: 20, fontSize: 13, fontVariantNumeric: 'tabular-nums' }}>{i + 1}</span>
                 <strong style={{ color: 'var(--lw-text)', fontWeight: 600 }}>{c.keyword}</strong>
+                <KeywordGraph keyword={c.keyword} />
                 {c.exclusive && <span style={pill('var(--lw-negative)', 'var(--lw-negative-soft)')}>단독·공식</span>}
                 {(c.recent20 ?? 0) >= SURGE_RECENT && <span style={pill('var(--lw-accent-ink)', 'var(--lw-accent-soft)')}>급증</span>}
                 <span style={{ fontSize: 13, color: 'var(--lw-text-secondary)', fontVariantNumeric: 'tabular-nums' }}>{factsText(c, windowMin, recentMin)}</span>

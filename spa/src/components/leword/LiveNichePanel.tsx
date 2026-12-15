@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { fetchKeywordDocs, fetchKeywordFrontal, fetchKeywordVolumes } from '../../lib/keywordApi';
 import { countFacing, seatFromFacing, volumeKey, type TrendSeat } from '../../lib/trendCsv';
+import KeywordGraph from './shared/KeywordGraph';
 
 /**
  * 지금 실시간 바로 재기 — 실검 틈새 탭.
@@ -165,7 +166,7 @@ export default function LiveNichePanel({ items }: { items: Array<{ rank: number;
                             return (
                                 <tr key={row.keyword}>
                                     <td className="r dim">{row.rank}</td>
-                                    <td><b>{row.keyword}</b></td>
+                                    <td><b>{row.keyword}</b> <KeywordGraph keyword={row.keyword} /></td>
                                     <td className="r">{num(row.searchVolume)}</td>
                                     <td className="r">{num(row.documentCount)}</td>
                                     <td>

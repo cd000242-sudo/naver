@@ -6,6 +6,7 @@ import type { HomefeedEvidence } from '../../../lib/homefeedEvidence.mjs';
 import type { AdsenseCard } from '../../../lib/adsenseBenchmarkModel.mjs';
 import type { KeywordEnrich } from '../../../lib/keywordEnrich.mjs';
 import { DemandBlock } from '../adsense/AdsenseDemand';
+import KeywordGraph from '../shared/KeywordGraph';
 import BenchmarkPlaybook, { DemandStep, trackUrl } from '../shared/BenchmarkPlaybook';
 import { GuideContent } from '../shared/ArticleGuide';
 import { benchmarkInput, buildArticleGuide, cleanList } from '../../../lib/articleGuide';
@@ -95,7 +96,7 @@ export default function HomefeedBenchmarkCard({candidate:c,evidence,enrich,writt
   {/* 키워드 줄 = 노릴 검색어(2026-10-27 비평 3번) — 카드 keyword 는 기사 제목 조각(1,000장 중 975장)이라 검색량을 잴 수 없었다.
       작성 안내의 자동완성 검색어가 있을 때만 그리고, 수치는 검색어 덧붙이기(keyword-enrich)가 잰 실측만 쓴다. */}
   {searchQuery&&<div className="hfb-keyword"><span>노릴 검색어</span><strong>{searchQuery}</strong><span>월 검색량 <b>{metricText(enrich?.measure?.searchVolume)}</b></span><span>블로그 문서 <b>{metricText(enrich?.measure?.documentCount)}</b></span></div>}
-  {enrich?.demand?<><p style={{margin:'8px 0 0',fontSize:13,color:'var(--lw-text-secondary)'}}>「{searchQuery}」 검색 추이</p><DemandBlock c={demandCard}/></>:<p style={{margin:'8px 0 0',fontSize:13,color:'var(--lw-text-muted)'}}>{searchQuery?`「${searchQuery}」 검색 추이 자료가 없습니다.`:'검색 추이 미측정 · 아래 추천 구성의 주제는 원제에서 뽑은 후보입니다.'}</p>}
+  {enrich?.demand||searchQuery?<><p style={{margin:'8px 0 0',fontSize:13,color:'var(--lw-text-secondary)'}}>「{searchQuery}」 검색 추이</p>{enrich?.demand?<DemandBlock c={demandCard}/>:<div style={{margin:'2px 0 12px'}}><KeywordGraph keyword={searchQuery}/></div>}</>:<p style={{margin:'8px 0 0',fontSize:13,color:'var(--lw-text-muted)'}}>검색 추이 미측정 · 아래 추천 구성의 주제는 원제에서 뽑은 후보입니다.</p>}
   <p className="hfb-summary">{c.summary||'원문을 확인한 뒤 사건 내용을 정리해 주세요.'}</p>
   {c.summaryAttribution&&<p className="hfb-attribution">{c.summaryAttribution}</p>}
   <BenchmarkSources sources={c.sources} />

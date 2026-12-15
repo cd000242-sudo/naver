@@ -8,6 +8,7 @@
 import { useState } from 'react';
 import { callWorkerRaw } from '../../../lib/keywordApi';
 import type { AdsenseCard } from '../../../lib/adsenseBenchmarkModel.mjs';
+import KeywordGraph from '../shared/KeywordGraph';
 
 const box: React.CSSProperties = { marginTop: 12, padding: '12px 12px', border: '1px solid var(--lw-line)', borderRadius: 10, background: 'var(--lw-surface)' };
 const head: React.CSSProperties = { margin: '0 0 8px', fontSize: 13, fontWeight: 600, letterSpacing: '.2px' };
@@ -91,13 +92,8 @@ export function BenchmarkBlock({ c }: { c: AdsenseCard }) {
     );
 }
 
-/** 그래프가 아직 없을 때 — 왜 없는지와 언제 붙는지(지어낸 선을 그리지 않는다). */
+/** 그래프가 아직 없을 때 — 같은 자리에 [그래프] 단추(누를 때만 조회 · 지어낸 선을 그리지 않는다). */
 export function DemandPending({ c }: { c: AdsenseCard }) {
     if (c.demand) return null;
-    const measured = Boolean(c.metrics?.query);
-    return (
-        <p style={{ margin: '2px 0 12px', fontSize: 13, color: 'var(--lw-text-secondary)' }}>
-            {measured ? '검색 추이 그래프 준비 중 — 3시간마다 도는 회차가 데이터랩으로 재서 붙입니다.' : '대표 검색어를 아직 실측하지 않아 그래프가 없습니다 — 실측되면 다음 회차에 붙습니다.'}
-        </p>
-    );
+    return <div style={{ margin: '2px 0 12px' }}><KeywordGraph keyword={c.metrics?.query || c.keyword} /></div>;
 }

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { freshness, groupByCategory, loadShortentsRising, type ShortentsRising, type ShortentsTopic } from '../../lib/shortentsRising.mjs';
+import KeywordGraph from './shared/KeywordGraph';
 
 /**
  * 숏텐츠 급상승(2026-10-29 사장님 "숏텐츠 중에서 가장 빠르게 뜨는 키워드").
@@ -69,6 +70,7 @@ export default function ShortentsRisingPanel({ onAnalyze }: { onAnalyze?: (keywo
             <li key={`${t.keyword}-${i}`} style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8, padding: '8px 0', borderTop: i ? '1px solid var(--lw-line)' : 'none', fontSize: 15, color: 'var(--lw-text)' }}>
                 <span style={{ padding: '4px 8px', borderRadius: 999, fontSize: 13, whiteSpace: 'nowrap', color: b.color, background: b.bg }}>{badgeText(t, nowMs)}</span>
                 <strong style={{ color: 'var(--lw-text)', fontWeight: 600 }}>{t.keyword}</strong>
+                <KeywordGraph keyword={t.keyword} />
                 {t.summary && <span style={{ flex: '1 1 220px', minWidth: 0, fontSize: 13, color: 'var(--lw-text-secondary)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }} title={t.summary}>{t.summary}</span>}
                 {t.docs != null && <span style={{ fontSize: 13, color: 'var(--lw-text-secondary)', whiteSpace: 'nowrap', fontVariantNumeric: 'tabular-nums' }}>블로그 문서 {t.docs.toLocaleString('ko-KR')}개</span>}
                 <span style={{ display: 'inline-flex', gap: 6, marginLeft: 'auto' }}>

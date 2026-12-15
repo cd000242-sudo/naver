@@ -14,6 +14,7 @@ import { categoryGoldenTop, matchOwnProduct, type CategoryGoldenKeyword } from '
 import KeywordAids from './shared/KeywordAids';
 import { useRef, useState, type ReactNode, type RefObject } from 'react';
 import { useReveal } from '../motion/Reveal';
+import KeywordGraph from './shared/KeywordGraph';
 
 const fmt = (n: number | null) => (n === null ? '—' : n.toLocaleString('ko-KR'));
 const ratioText = (r: number) => r.toLocaleString('ko-KR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -189,7 +190,7 @@ export function CategoryGoldenKeywords({ category, byCategory, builtAt, onAnalyz
                             <tr key={`${k.category}:${k.keyword}`}>
                                 <td style={{ ...cell, textAlign: 'left', color: k.grade ? GRADE_COLOR[k.grade] : 'var(--lw-text-secondary)', fontWeight: 600 }}>{k.grade}</td>
                                 <td style={{ ...cell, textAlign: 'left', whiteSpace: 'normal' }}>
-                                    <strong>{k.keyword}</strong>
+                                    <strong>{k.keyword}</strong> <KeywordGraph keyword={k.keyword} />
                                     {category === '전체' && <span style={{ marginLeft: 8, fontSize: 13, color: 'var(--lw-text-muted)' }}>{k.category}</span>}
                                     {(() => {
                                         const own = matchOwnProduct(k.keyword, k.seed, productNames);

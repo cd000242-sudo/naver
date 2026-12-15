@@ -2,7 +2,7 @@ import { safeGoldenTitle } from '../../lib/goldenEditorialModel.mjs';
 import type { ReactNode } from 'react';
 import type { ShortTermTrend } from '../../lib/goldenFocusModel';
 import BoardCardHead from './BoardCardHead';
-import TrendSparkline from './TrendSparkline';
+import KeywordGraph from './shared/KeywordGraph';
 import { naverSearchUrl } from './preemptionMeta';
 import type { DemandPoint } from './DemandChartModal';
 import { BRIDGE_OFFLINE_NOTE, BRIDGE_OUTDATED_NOTE, type BridgeMindmap } from '../../lib/bridge';
@@ -223,15 +223,12 @@ function PreemptionCard({
                              * 없으면 이 30일 실측 그대로). 축·정점·기간이 붙은 큰
                              * 그래프는 모달이 그린다 — 카드 안에서는 흐름만 본다.
                              */
-                            <button
-                                type="button"
-                                className="lw-spark-open"
-                                onClick={onOpenChart}
-                                aria-label={`${row.keyword} 수요 그래프 크게 보기`}
-                            >
-                                <TrendSparkline series={row.trend.series!} label={row.trend.label} />
-                            </button>
-                        ) : variant === 'issue' ? (
+                            <KeywordGraph keyword={row.keyword} series={row.trend.series} label={row.trend.label} onOpen={onOpenChart} />
+                        ) : !locked ? (
+                            /* No baked line: the same slot holds the [그래프] button, looked up only on click. */
+                            <KeywordGraph keyword={row.keyword} />
+                        ) : null}
+                        {!(row.trend && (row.trend.series || []).length >= 2) && variant === 'issue' ? (
                             /*
                              * 이슈 행에 그래프가 없는 이유를 적는다(사장님 2026-09-03: "그래프는
                              * 안 되는 거니?"). 데이터랩은 검색이 잡힌 날만 주는데 선점 후보는

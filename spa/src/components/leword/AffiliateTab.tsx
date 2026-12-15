@@ -16,6 +16,7 @@ import { affiliateCategory, compareGolden, goldenOf, summarizeCategories } from 
 import { enrichKey, loadKeywordEnrich, type KeywordEnrich } from '../../lib/keywordEnrich.mjs';
 import { AffiliateGoldenAids, CategoryChips, CategoryGoldenKeywords, GoldenRatioBadge, NonGoldenList, RankedAffiliateProducts, assessmentForGolden, displayGolden } from './AffiliateGoldenParts';
 import { loadCategoryGolden, mergeCategorySummary, type CategoryGolden } from '../../lib/affiliateCategoryGolden.mjs';
+import KeywordGraph from './shared/KeywordGraph';
 
 /**
  * 제휴 황금키워드 — 플랫폼별 서브탭.
@@ -377,6 +378,7 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
                                                 <span className="lw-product-persale" title="판매가 × 수수료율 단순 계산">건당 <strong>{item.perSaleWon.toLocaleString('ko-KR')}원</strong></span>
                                             )}
                                             <span>상품명 검색어 <strong>{item.keyword || '—'}</strong></span>
+                                            {item.keyword && <KeywordGraph keyword={item.keyword} />}
                                             <span>상품명 월 검색량 <strong>{item.searchVolume == null ? '—' : item.searchVolume.toLocaleString('ko-KR')}</strong></span>
                                             <span>상품명 문서수 <strong>{item.documentCount == null ? '—' : item.documentCount.toLocaleString('ko-KR')}</strong></span>
                                             {item.serpTop && item.serpTop.sampled > 0 && (

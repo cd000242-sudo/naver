@@ -4,6 +4,7 @@ import { naverSearchUrl } from './preemptionMeta';
 import { moneyAmountText } from './moneyBid';
 import { formatCount } from '../../lib/keywordApi';
 import { goldenMeasurementLabel, goldenTrendLabel } from '../../lib/goldenFocusModel';
+import KeywordGraph from './shared/KeywordGraph';
 
 export type GoldenTrendCandidate = PreemptionRow & {
     facingPosts?: number | null;
@@ -52,6 +53,7 @@ export default function GoldenTrendCandidates({ rows, unlocked, onUnlock, onAnal
                         <span>{goldenMeasurementLabel(row, now)}</span>
                     </div>
                     <h4 style={{ margin: '8px 0', color: 'var(--lw-text)', fontSize: 17 }}>{row.keyword}</h4>
+                    <KeywordGraph keyword={row.keyword} series={row.trend?.series} label={row.trend?.label} monthly={row.demandSeries} />
                     <p style={{ margin: '8px 0', color: 'var(--lw-text)', lineHeight: 1.8 }}>
                         월 검색량 <strong>{formatCount(row.searchVolume)}</strong> · 문서수 <strong>{formatCount(row.documentCount)}</strong>
                         <br />{row.money ? moneyAmountText(row.money) : '네이버 광고 입찰가 미측정'}

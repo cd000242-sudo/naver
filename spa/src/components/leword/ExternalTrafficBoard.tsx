@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { preemptionIndex, TIER_ORDER } from '../../lib/preemptionIndex';
 import PreemptionPlan from './PreemptionPlan';
+import KeywordGraph from './shared/KeywordGraph';
 
 /** 1군과 같은 곳으로 보낸다 — 우리가 그리는 그림이 아니라 네이버가 그린 것이다. */
 const dataLabUrl = (keyword: string) =>
@@ -122,6 +123,7 @@ function ExternalTrafficBoard({
                                     )}
                                 </div>
                                 <h3 className="lw-card-keyword">{row.keyword}</h3>
+                                {!locked && <KeywordGraph keyword={row.keyword} />}
                                 <ul className="lw-evidence">
                                     {/* 이유는 검색결과에서 센 사실 그대로다. */}
                                     <li><span aria-hidden="true">◎</span>{row.note}</li>

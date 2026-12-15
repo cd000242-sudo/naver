@@ -19,8 +19,10 @@ function buildCoords(series: number[], width: number, height: number, pad: numbe
     ]);
 }
 
-function TrendSparkline({ series, label, height = 56, monthlyVolume = null }: {
+function TrendSparkline({ series, label, height = 56, monthlyVolume = null, unit = 'day' }: {
     series: number[];
+    /** Unit of one point. Board data baked by the weekly DataLab run passes 'week'; the 30-day lookup is 'day'. */
+    unit?: 'day' | 'week';
     /** 실측 유형 라벨(에버그린·시즌성…) — 있으면 같이 보여 준다. */
     label?: string;
     height?: number;
@@ -63,15 +65,18 @@ function TrendSparkline({ series, label, height = 56, monthlyVolume = null }: {
         setHover(Math.max(0, Math.min(series.length - 1, index)));
     };
     const daysAgo = series.length - 1 - hover;
+    const weekly = unit === 'week';
+    const span = weekly ? `최근 ${series.length}주` : '최근 30일';
+    const hoverWhen = weekly ? (daysAgo === 0 ? '지난주' : `${daysAgo + 1}주 전`) : (daysAgo === 0 ? '오늘' : `${daysAgo}일 전`);
 
     return (
-        <div className="lw-spark" title="네이버 데이터랩 최근 30일 상대 검색 추이(실측)">
+        <div className="lw-spark" title={`네이버 데이터랩 ${span} 상대 검색 추이(실측)`}>
             <svg
                 ref={svgRef}
                 viewBox={`0 0 ${width} ${height}`}
                 preserveAspectRatio="none"
                 role="img"
-                aria-label="최근 30일 검색 추이"
+                aria-label={`${span} 검색 추이`}
                 onMouseMove={onMove}
                 onMouseLeave={() => setHover(-1)}
             >
@@ -96,7 +101,7 @@ function TrendSparkline({ series, label, height = 56, monthlyVolume = null }: {
                 {hover >= 0 ? (
                     // 호버 중에는 그 날의 실측값이 라벨을 대신한다 — 자리가 좁아 같이는 못 선다.
                     <span className="lw-spark-hover">
-                        {daysAgo === 0 ? '오늘' : `${daysAgo}일 전`}
+                        {hoverWhen}
                         {' · '}
                         {dailyOf(hover) !== null
                             ? `약 ${dailyOf(hover)!.toLocaleString('ko-KR')}회`
@@ -104,7 +109,7 @@ function TrendSparkline({ series, label, height = 56, monthlyVolume = null }: {
                     </span>
                 ) : (
                     <>
-                        <span>{monthlyVolume ? `최근 30일 · 월 ${monthlyVolume.toLocaleString('ko-KR')}회` : '최근 30일'}</span>
+                        <span>{monthlyVolume ? `${span} · 월 ${monthlyVolume.toLocaleString('ko-KR')}회` : span}</span>
                         {label ? <em>{label}</em> : null}
                         <span className={last >= peak * 0.8 ? 'lw-spark-hot' : ''}>
                             {last >= peak * 0.8 ? '지금 정점권' : `정점 대비 ${Math.round((last / Math.max(peak, 1)) * 100)}%`}
