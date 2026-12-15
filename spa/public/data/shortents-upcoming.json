@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T16:18:42.654Z",
+ "builtAt": "2026-12-15T16:28:46.117Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,13 +13,12 @@
   {
    "keyword": "박상용 검사 면직",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-15T14:49:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-15T15:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -40,38 +39,6 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-15T15:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001410781?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "영남대 대법원장 탄핵 반대 집회",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-15T14:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'탄핵 비판' 대학생 거리로…일부선 '지지' 시위",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-15T15:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410778?sid=102"
-    },
-    {
-     "title": "[사설] ‘탄핵 반대’ 민심에 음모론과 홍보로 맞선다는 말기적 징후",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-15T15:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015560?sid=110"
-    },
-    {
-     "title": "영남대 총학생회, '한동훈 봉변'에 \"특정 정치인 초청한 적 없다\"",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-15T14:56:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=734029"
     }
    ]
   }
