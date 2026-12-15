@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T02:44:28.367Z",
+ "builtAt": "2026-12-15T02:54:31.628Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,62 +15,63 @@
    "sources": [
     "nate"
    ],
-   "articles90": 56,
-   "recent20": 8,
-   "press": 43,
-   "firstArticleAt": "2026-12-15T01:15:00.000Z",
+   "articles90": 47,
+   "recent20": 9,
+   "press": 37,
+   "firstArticleAt": "2026-12-15T01:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 서영교 법사위원장, 조희대 탄핵소추단 명단 발표",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-15T02:42:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457619"
+     "title": "조희대 탄핵소추단 10명 구성…국민의힘 불참",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-15T02:52:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547148"
     },
     {
-     "title": "[포토] 조희대 탄핵소추단 명단 발표하는 서영교 법사위원장",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-15T02:40:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457618"
+     "title": "원내 열세에 장외로…조희대 탄핵 반대 전선 넓히는 보수 야권",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-15T02:48:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261215500174"
     },
     {
-     "title": "범여권, 10인 탄핵소추단 확정...국민의힘, 강남역서 \"보복 탄핵\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-15T02:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446956?sid=100"
+     "title": "범여 5당, 10명 규모 '曺 탄핵소추단' 구성…단장에 서영교",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-15T02:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003497048?sid=100"
     }
    ]
   },
   {
-   "keyword": "원내대책회의 한병도 원내대표",
+   "keyword": "의약품",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 31,
-   "recent20": 2,
-   "press": 22,
-   "firstArticleAt": "2026-12-15T01:17:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-15T01:58:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "한병도 “국민의힘 대상 회의방해죄·의장모욕죄 등 위반 여부 검토” ...",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-15T02:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370779?sid=100"
+     "title": "동물용의약품 인허가 신속 심사 추진…검역본부, 전문심사관 15명 채용",
+     "press": "idsn.co.kr",
+     "publishedAt": "2026-12-15T02:44:00.000Z",
+     "link": "https://idsn.co.kr/news/view/1065580765588693"
     },
     {
-     "title": "한병도 “무분별한 인신공격 청문제도 개선할 것”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-15T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003709004?sid=100"
+     "title": "동물용의약품 전문심사관 15명 채용…인허가 패스트트랙 가동",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-15T02:26:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1144815"
     },
     {
-     "title": "한병도 \"무분별한 인신공격으로 청문회 취지 훼손…제도 점검\"",
-     "press": "news.cpbc.co.kr",
-     "publishedAt": "2026-12-15T02:22:00.000Z",
-     "link": "https://news.cpbc.co.kr/article/1177684?division=NAVER"
+     "title": "동물용의약품 전문 심사관 도입…인허가 패스트트랙 지원",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-15T02:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195540?sid=101"
     }
    ]
   },
@@ -80,10 +81,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-15T01:20:00.000Z",
+   "articles90": 10,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-15T01:34:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
@@ -108,47 +109,14 @@
    ]
   },
   {
-   "keyword": "의약품",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-15T01:46:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "동물용의약품 전문심사관 15명 채용…인허가 패스트트랙 가동",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-15T02:26:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1144815"
-    },
-    {
-     "title": "동물용의약품 전문 심사관 도입…인허가 패스트트랙 지원",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-15T02:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195540?sid=101"
-    },
-    {
-     "title": "검역본부, 동물용의약품 전문심사관 15명 채용…신약 심사 120일 단축 기...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-15T02:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261215100021191"
-    }
-   ]
-  },
-  {
    "keyword": "서울 이랜드, 김도균 감독과 결별",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-15T01:22:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-15T01:36:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -177,13 +145,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-15T01:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "신민아, 美 KALH 여우주연상…“새로운 도전에 주저하지 않을 것”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-15T02:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/021/0002840142"
+    },
     {
      "title": "신민아, 美 할리우드서 여우주연상…\"도전 주저하지 않겠다\"",
      "press": "mt.co.kr",
@@ -195,19 +169,13 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-15T02:10:00.000Z",
      "link": "https://m.entertain.naver.com/article/421/0009345602"
-    },
-    {
-     "title": "신민아, 美 할리우드서 여우주연상…“새로운 도전에 주저하지 않겠다...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-15T01:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769880?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1626,
+  "flagged": 1624,
   "matched": 713,
   "avgLeadMin": 689,
   "recent": [
