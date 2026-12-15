@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T01:34:07.133Z",
+ "builtAt": "2026-12-15T01:44:09.779Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 12,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "조희대 탄핵소추단 구성",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 52,
-   "recent20": 17,
-   "press": 45,
+   "articles90": 56,
+   "recent20": 9,
+   "press": 49,
    "firstArticleAt": "2026-12-15T00:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "범여권 5당, 조희대 대법원장 탄핵소추단 구성",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-15T01:32:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124790"
+     "title": "曺 대법원장 탄핵소추단 구성… 단장 서영교·간사 박주민",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-15T01:42:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231153"
     },
     {
-     "title": "범여 5당, 曺 탄핵소추단 구성…단장·간사에 서영교·박주민",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-15T01:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002470479?sid=100"
+     "title": "曺 탄핵소추단 구성⋯與·진보 5당 10명 참여⋯'국힘 불참'",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-15T01:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001084030?sid=100"
     },
     {
-     "title": "曺 국회 탄핵소추단 구성…범여권 의원 10명·野 불참",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-15T01:28:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031126"
+     "title": "범여권, 대법원장 탄핵소추단 구성",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-15T01:40:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3782286"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 장관 첫 출근",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 47,
+   "recent20": 8,
+   "press": 22,
+   "firstArticleAt": "2026-12-15T00:16:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 “직책에 대한 무거운 책임감 느껴”",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-15T01:42:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261215027163347"
+    },
+    {
+     "title": "한준호 첫출근…“하루하루 실적으로 국민께 입증” [현장영상]",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-15T01:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370766?sid=100"
+    },
+    {
+     "title": "[SHOT+]논란 속 첫 출근한 한준호 신임 행안부 장관",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-15T01:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425542?sid=102"
     }
    ]
   },
@@ -47,24 +80,24 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 10,
-   "press": 17,
-   "firstArticleAt": "2026-12-15T00:56:00.000Z",
+   "articles90": 20,
+   "recent20": 5,
+   "press": 19,
+   "firstArticleAt": "2026-12-15T00:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "법무부, 제주 무비자 불법취업 외국인·고용주 등 850명 적발",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-15T01:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542194?sid=102"
-    },
     {
      "title": "제주 무비자 불법체류 무더기 적발…중국인 압도적",
      "press": "wowtv.co.kr",
      "publishedAt": "2026-12-15T01:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/215/0001276241?sid=102"
+    },
+    {
+     "title": "법무부, 제주 무비자 불법취업 외국인·고용주 등 850명 적발",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-15T01:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542194?sid=102"
     },
     {
      "title": "‘무비자’ 제주, 불법체류 두달 단속에 708명 적발…중국인 81%",
@@ -79,43 +112,74 @@
    "sources": [
     "nate"
    ],
-   "articles90": 37,
-   "recent20": 4,
-   "press": 15,
+   "articles90": 40,
+   "recent20": 3,
+   "press": 18,
    "firstArticleAt": "2026-12-15T00:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한병도 \"인사청문제도 개선안 마련할 것…선진화법 정비도 곧 착수\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-15T01:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009345354?sid=100"
+     "title": "한병도 “이상민 시작으로 윤석열·한덕수·김용현·국힘까지 단죄할 것...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-15T01:42:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612150044?mtm_campaign=naver"
     },
     {
-     "title": "한병도 \"무차별 인신공격 인사청문회 바꾸겠다\"",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-15T01:18:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240381"
+     "title": "한병도 \"이상민 시작으로 윤석열·한덕수·김용현·국힘까지 단죄\"",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-15T01:40:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906735"
     },
     {
-     "title": "한병도 \"이상민 '징역 9년' 시작으로 윤석열·국힘까지 단죄할 것\" [TF사...",
+     "title": "한병도, 국힘에 외교·통일장관 청문보고서 채택 촉구",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-15T01:38:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124786"
+    }
+   ]
+  },
+  {
+   "keyword": "장윤기 항소심 사형 촉구",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-15T00:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"한 가정의 우주 파괴한 가해자 장윤기에 사형을\" 유가족 호소",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-15T01:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525609?sid=102"
+    },
+    {
+     "title": "‘여고생 살해범’ 장윤기 항소심서 유족 “법정 최고형 선고해 달라”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-15T01:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183134?sid=102"
+    },
+    {
+     "title": "장윤기 항소심 오늘 첫 공판…유족 \"법정 최고형 선고해 달라\"",
      "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-15T01:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561725?sid=100"
+     "publishedAt": "2026-12-15T01:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561744?sid=102"
     }
    ]
   },
   {
    "keyword": "신민아 KALH 여우주연상 도전",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-15T00:06:00.000Z",
+   "articles90": 11,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-15T00:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -140,164 +204,35 @@
    ]
   },
   {
-   "keyword": "장윤기 항소심 사형 촉구",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-15T00:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장윤기 항소심 오늘 첫 공판…유족 \"법정 최고형 선고해 달라\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-15T01:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561744?sid=102"
-    },
-    {
-     "title": "여고생 살해 장윤기 오늘 항소심 첫 공판…유족은 사형 촉구",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-15T01:16:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124779"
-    },
-    {
-     "title": "고(故) 이채원 양 유족, 장윤기 사형 선고 촉구···온라인 탄원 서명 ...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-15T01:02:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246078"
-    }
-   ]
-  },
-  {
    "keyword": "우리들의 발라드2",
    "sources": [
     "signal.bz",
     "nate"
    ],
    "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-15T00:05:00.000Z",
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-15T00:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'우리들의 발라드2' 김소연 우승…시청자 반응?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-15T01:42:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301122"
+    },
+    {
+     "title": "전현무, '우리들의 발라드2' 파이널 완주",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-15T01:42:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301178"
+    },
     {
      "title": "'철학소녀' 김소연, '우리들의 발라드2' 최종 우승…끝까지 동시간대 1위...",
      "press": "ent.sbs.co.kr",
      "publishedAt": "2026-12-15T01:09:00.000Z",
      "link": "https://m.entertain.naver.com/article/416/0000328690"
-    },
-    {
-     "title": "김소연 ‘우리들의 발라드2’ 최종 우승…로이킴 “최고 아웃풋”",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-15T00:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001310442"
-    },
-    {
-     "title": "김소연, '우리들의 발라드2' 최종 우승…月 예능 1위 최고 6.8%",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-15T00:44:00.000Z",
-     "link": "http://www.joynews24.com/view/2037380"
-    }
-   ]
-  },
-  {
-   "keyword": "아이유 1월 4일 정규 6집 발매",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-15T00:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아이유(IU), 6년만 정규 6집 내년 1월 4일 발매..월드투어명 ‘A Known Per...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-15T01:32:00.000Z",
-     "link": "http://www.breaknews.com/1260112"
-    },
-    {
-     "title": "아이유, 내년 1월 6집 발매…6년 만 정규앨범",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T01:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016499391?sid=103"
-    },
-    {
-     "title": "아이유, 내년 1월 4일 정규 6집 발매 확정",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-15T00:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021716"
-    }
-   ]
-  },
-  {
-   "keyword": "출근하는 김상환 헌재소장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-15T00:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국민의힘 “민주당 의원 동생 헌재소장, ‘조희대 탄핵심판’ 회피해야...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-15T01:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012313398?sid=100"
-    },
-    {
-     "title": "[포토] 출근하는 김상환 헌재소장",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-15T01:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457558"
-    },
-    {
-     "title": "[포토] 헌법재판소 출근하는 김상환 헌재소장",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-15T00:58:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457556"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 행안부 장관 활동",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-15T00:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김준일 \"한준호 임명 강행, 서울 의석 수 20석 아래로 떨어질 수도\"[뉴스...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-15T01:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004220222?sid=100"
-    },
-    {
-     "title": "\"李, 국민 버리고 한준호 지켜\" … 국힘, 강남역 앞에서 출근길 현장 투...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-15T00:58:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550072.html"
-    },
-    {
-     "title": "경찰·중수청 지휘할 한준호 행안장관…본인 의혹 수사 공정성 시험대?",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-15T00:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005777894?sid=102"
     }
    ]
   },
@@ -337,9 +272,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1631,
-  "matched": 719,
-  "avgLeadMin": 713,
+  "flagged": 1628,
+  "matched": 716,
+  "avgLeadMin": 715,
   "recent": [
    {
     "keyword": "G20 AI 규제 논의",
