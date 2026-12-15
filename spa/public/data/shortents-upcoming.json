@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T01:44:09.779Z",
+ "builtAt": "2026-12-15T01:54:13.752Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,62 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 56,
-   "recent20": 9,
-   "press": 49,
+   "articles90": 63,
+   "recent20": 12,
+   "press": 56,
    "firstArticleAt": "2026-12-15T00:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "曺 대법원장 탄핵소추단 구성… 단장 서영교·간사 박주민",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-15T01:42:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231153"
+     "title": "조희대 탄핵소추단장에 서영교·간사 박주민…범여권, 소추단 10명 확정",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-15T01:52:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368976"
     },
     {
-     "title": "曺 탄핵소추단 구성⋯與·진보 5당 10명 참여⋯'국힘 불참'",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-15T01:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001084030?sid=100"
+     "title": "보수야당 불참한 채…범여권 주도로 '조희대 탄핵소추단' 구성",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-15T01:52:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324196&inflow=N"
     },
     {
-     "title": "범여권, 대법원장 탄핵소추단 구성",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-15T01:40:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3782286"
+     "title": "범여권 5당 '조희대 탄핵소추단' 발표...단장 서영교·간사 박주민",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-15T01:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396178?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "제주 무비자 불법체류 단속",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 24,
+   "recent20": 4,
+   "press": 23,
+   "firstArticleAt": "2026-12-15T00:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "법무부, 제주 불법체류 집중단속…외국인·고용주 850명 적발",
+     "press": "segye.com",
+     "publishedAt": "2026-12-15T01:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183141?sid=102"
+    },
+    {
+     "title": "법무부, 제주 지역 불법체류·취업 외국인 708명 적발",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-15T01:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015429?sid=102"
+    },
+    {
+     "title": "제주 무비자 불법체류 외국인 708명 무더기 적발 [자막뉴스]",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-15T01:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370768?sid=102"
     }
    ]
   },
@@ -48,13 +80,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 47,
-   "recent20": 8,
+   "articles90": 46,
+   "recent20": 4,
    "press": 22,
-   "firstArticleAt": "2026-12-15T00:16:00.000Z",
+   "firstArticleAt": "2026-12-15T00:34:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호 취임 첫 국무회의 '오늘따라 돋보이는 李대통령 시계' [TF사진관...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-15T01:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561755?sid=102"
+    },
     {
      "title": "한준호 “직책에 대한 무거운 책임감 느껴”",
      "press": "ekn.kr",
@@ -66,76 +104,6 @@
      "press": "ichannela.com",
      "publishedAt": "2026-12-15T01:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/449/0000370766?sid=100"
-    },
-    {
-     "title": "[SHOT+]논란 속 첫 출근한 한준호 신임 행안부 장관",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-15T01:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425542?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "제주 무비자 불법체류 단속",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 20,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-15T00:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "제주 무비자 불법체류 무더기 적발…중국인 압도적",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-15T01:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001276241?sid=102"
-    },
-    {
-     "title": "법무부, 제주 무비자 불법취업 외국인·고용주 등 850명 적발",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-15T01:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542194?sid=102"
-    },
-    {
-     "title": "‘무비자’ 제주, 불법체류 두달 단속에 708명 적발…중국인 81%",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-15T01:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001891312?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "원내대책회의 한병도 원내대표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 40,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-15T00:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한병도 “이상민 시작으로 윤석열·한덕수·김용현·국힘까지 단죄할 것...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-15T01:42:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612150044?mtm_campaign=naver"
-    },
-    {
-     "title": "한병도 \"이상민 시작으로 윤석열·한덕수·김용현·국힘까지 단죄\"",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-15T01:40:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906735"
-    },
-    {
-     "title": "한병도, 국힘에 외교·통일장관 청문보고서 채택 촉구",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-15T01:38:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124786"
     }
    ]
   },
@@ -144,13 +112,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-15T00:21:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-15T00:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "여고생 살해 장윤기 항소심 시작…유족, 사형 선고 촉구",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-15T01:48:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3782329"
+    },
     {
      "title": "\"한 가정의 우주 파괴한 가해자 장윤기에 사형을\" 유가족 호소",
      "press": "news.jtbc.co.kr",
@@ -162,12 +136,6 @@
      "press": "segye.com",
      "publishedAt": "2026-12-15T01:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004183134?sid=102"
-    },
-    {
-     "title": "장윤기 항소심 오늘 첫 공판…유족 \"법정 최고형 선고해 달라\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-15T01:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561744?sid=102"
     }
    ]
   },
@@ -176,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-15T00:19:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-15T00:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -209,10 +177,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-15T00:18:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-15T00:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -272,9 +240,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1628,
-  "matched": 716,
-  "avgLeadMin": 715,
+  "flagged": 1627,
+  "matched": 715,
+  "avgLeadMin": 716,
   "recent": [
    {
     "keyword": "G20 AI 규제 논의",
