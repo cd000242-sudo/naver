@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T06:25:42.989Z",
+ "builtAt": "2026-12-15T06:35:45.994Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,114 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 5,
+ "measured": 10,
  "candidates": [
+  {
+   "keyword": "2026 공공기관 청렴도 평가",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 93,
+   "recent20": 33,
+   "press": 57,
+   "firstArticleAt": "2026-12-15T05:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "제주도교육청, 공공기관 종합청렴도 '4등급'...2년 연속 하락세",
+     "press": "headlinejeju.co.kr",
+     "publishedAt": "2026-12-15T06:34:00.000Z",
+     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603910"
+    },
+    {
+     "title": "코레일, 2026 공공기관 종합청렴도 '2등급' 달성···전년比 한 단계 도...",
+     "press": "paxetv.com",
+     "publishedAt": "2026-12-15T06:34:00.000Z",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=289488"
+    },
+    {
+     "title": "충북도의회, 종합청렴도 전국 지방의회 유일 1등급…전년보다 2단계 상...",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-15T06:34:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=759319"
+    }
+   ]
+  },
+  {
+   "keyword": "이재준 NC 대표이사 선임",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 19,
+   "recent20": 2,
+   "press": 19,
+   "firstArticleAt": "2026-12-15T05:14:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[공식발표] NC 발표 떴다! 새 수장에 ‘AI 전문가’ 이재준 대표이사 선...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-15T06:22:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005653695"
+    },
+    {
+     "title": "NC 다이노스 이재준 신임 대표 이사 선임 “선수단·프런트 전문성 발휘...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-15T06:21:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/144/0001155099"
+    },
+    {
+     "title": "프로야구 NC, 신임 대표이사에 ‘AI 전문가’ 이재준 부사장 선임",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-15T06:14:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/469/0000971528"
+    }
+   ]
+  },
+  {
+   "keyword": "1인 가구 824만",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 18,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-15T05:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "1인가구 824만 시대…67%는 집 없고 절반은 연소득 3000만원 미만",
+     "press": "thepowernews.co.kr",
+     "publishedAt": "2026-12-15T06:26:00.000Z",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=202612151518216796de3f0aa1be_7"
+    },
+    {
+     "title": "1인가구 824만명 '역대 최대'···10명 중 2명 '70세 이상'",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-15T06:21:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645860"
+    },
+    {
+     "title": "1인 가구 824만 시대…70세 이상 비중 첫 20% 돌파",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-15T06:20:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1322806"
+    }
+   ]
+  },
   {
    "keyword": "11월 서울 주택가격 상승률",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 36,
-   "recent20": 3,
-   "press": 31,
-   "firstArticleAt": "2026-12-15T05:00:00.000Z",
+   "articles90": 21,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-15T05:08:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -41,169 +138,73 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002447070?sid=101"
     }
    ]
-  },
-  {
-   "keyword": "영등포 시내버스 추돌 사고",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 26,
-   "recent20": 8,
-   "press": 24,
-   "firstArticleAt": "2026-12-15T05:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "영등포동 사거리 '버스 8중 추돌'…1명 사망·2명 경상",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-15T06:24:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231232"
-    },
-    {
-     "title": "영등포 사거리서 8중 추돌사고... 1명 심정지",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-15T06:22:00.000Z",
-     "link": "https://www.insight.co.kr/news/586272"
-    },
-    {
-     "title": "영등포 버스 사고, 8중 추돌로 1명 사망…오목교 방향 우회 권고",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-15T06:18:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301382"
-    }
-   ]
-  },
-  {
-   "keyword": "이스타항공 유니폼 공개",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 37,
-   "recent20": 13,
-   "press": 16,
-   "firstArticleAt": "2026-12-15T04:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조중석 이스타항공 대표 “항공업계 3년 내 판가름… 혼돈 속 성장 기회...",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-15T06:20:00.000Z",
-     "link": "https://www.viva100.com/article/20261215500831"
-    },
-    {
-     "title": "엔믹스, '이스타항공 신규 유니폼 어때요?'",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T06:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014384712?sid=101"
-    },
-    {
-     "title": "발표하는 조중석 이스타항공 대표이사",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T06:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014384713?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 대법원장 탄핵 본격화",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-15T05:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 '탄핵 규탄' 시국선언 확산…거리 행진에 찬반 갈등도 外 [오늘...",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-15T06:02:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251709"
-    },
-    {
-     "title": "[포토] 조희대 대법원장 탄핵심판 심리 본격화… 헌재, 전담팀 구성",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-15T05:44:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457679"
-    },
-    {
-     "title": "탄핵 반대 여론 확산에 민주당, 외신 기자들까지 불러 설명회",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-15T05:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657503?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1639,
-  "matched": 722,
-  "avgLeadMin": 661,
+  "flagged": 1641,
+  "matched": 732,
+  "avgLeadMin": 695,
   "recent": [
    {
-    "keyword": "이혜영에게 40억 빚 고백",
-    "hitKeyword": "이혜영 40억 빚 대납",
-    "hitAt": "2026-12-15T15:00:00+09:00",
-    "leadMin": 145
+    "keyword": "이상민 14일 선고",
+    "hitKeyword": "이상민 이혜영 빚 공방",
+    "hitAt": "2026-12-15T15:30:00+09:00",
+    "leadMin": 7412
    },
    {
-    "keyword": "이상민, 이혜영에 40억 빚 고백",
-    "hitKeyword": "이혜영 40억 빚 대납",
-    "hitAt": "2026-12-15T15:00:00+09:00",
-    "leadMin": 15
+    "keyword": "이상민 내란 사건 선고",
+    "hitKeyword": "이상민 이혜영 빚 공방",
+    "hitAt": "2026-12-15T15:30:00+09:00",
+    "leadMin": 7392
    },
    {
-    "keyword": "문근영 코로나19 확진",
-    "hitKeyword": "문근영 생방송 불참",
-    "hitAt": "2026-12-15T14:30:00+09:00",
-    "leadMin": 884
+    "keyword": "이상민",
+    "hitKeyword": "이상민 이혜영 빚 공방",
+    "hitAt": "2026-12-15T15:30:00+09:00",
+    "leadMin": 7361
    },
    {
-    "keyword": "문근영 코로나19 확진 불참",
-    "hitKeyword": "문근영 생방송 불참",
-    "hitAt": "2026-12-15T14:30:00+09:00",
-    "leadMin": 391
+    "keyword": "이상민 전 장관 선고",
+    "hitKeyword": "이상민 이혜영 빚 공방",
+    "hitAt": "2026-12-15T15:30:00+09:00",
+    "leadMin": 1689
    },
    {
-    "keyword": "장윤기 케이블타이 공방",
-    "hitKeyword": "장윤기 항소심 첫 공판",
-    "hitAt": "2026-12-15T14:30:00+09:00",
-    "leadMin": 55
+    "keyword": "이상민 상고심 선고",
+    "hitKeyword": "이상민 이혜영 빚 공방",
+    "hitAt": "2026-12-15T15:30:00+09:00",
+    "leadMin": 1669
    },
    {
-    "keyword": "시진핑 G20 무역불균형 발언",
-    "hitKeyword": "G20 기념촬영 배치",
-    "hitAt": "2026-12-15T14:30:00+09:00",
-    "leadMin": 25
+    "keyword": "이상민 징역 9년 확정",
+    "hitKeyword": "이상민 이혜영 빚 공방",
+    "hitAt": "2026-12-15T15:30:00+09:00",
+    "leadMin": 1658
    },
    {
-    "keyword": "쌍둥이 판다 루이 후이바오",
-    "hitKeyword": "루이바오 후이바오 반환",
-    "hitAt": "2026-12-15T14:00:00+09:00",
-    "leadMin": 5850
+    "keyword": "이상민 내란 징역 9년 확정",
+    "hitKeyword": "이상민 이혜영 빚 공방",
+    "hitAt": "2026-12-15T15:30:00+09:00",
+    "leadMin": 1487
    },
    {
-    "keyword": "삼전 닉스",
-    "hitKeyword": "삼전닉스 투자 전망",
-    "hitAt": "2026-12-15T14:00:00+09:00",
-    "leadMin": 350
+    "keyword": "이상민 징역 9년 확정!",
+    "hitKeyword": "이상민 이혜영 빚 공방",
+    "hitAt": "2026-12-15T15:30:00+09:00",
+    "leadMin": 1407
    },
    {
-    "keyword": "황보라 성동일 결혼식춤",
-    "hitKeyword": "황보라 결혼식 사진",
-    "hitAt": "2026-12-15T13:30:00+09:00",
-    "leadMin": 1085
+    "keyword": "이상민 전 장관 징역 9년",
+    "hitKeyword": "이상민 이혜영 빚 공방",
+    "hitAt": "2026-12-15T15:30:00+09:00",
+    "leadMin": 863
    },
    {
-    "keyword": "송은이 CCTV 제출",
-    "hitKeyword": "송은이 카페 CCTV 제출",
-    "hitAt": "2026-12-15T13:30:00+09:00",
-    "leadMin": 280
+    "keyword": "모두의 AI 이음큐브 사용하기",
+    "hitKeyword": "이음큐브 챗GPT 비교",
+    "hitAt": "2026-12-15T15:30:00+09:00",
+    "leadMin": 24
    }
   ]
  }
