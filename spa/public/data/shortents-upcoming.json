@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T02:24:22.984Z",
+ "builtAt": "2026-12-15T02:34:25.771Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,400 +8,198 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "조희대 탄핵소추단 서영교 단장",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 68,
+   "articles90": 60,
    "recent20": 2,
-   "press": 56,
-   "firstArticleAt": "2026-12-15T00:55:00.000Z",
+   "press": 50,
+   "firstArticleAt": "2026-12-15T01:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "범여권5당, 조희대 탄핵소추단 출범…단장에 서영교",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-15T02:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064546?sid=100"
+    },
+    {
+     "title": "범여권 5당, ‘조희대 탄핵소추단’ 10명 구성…단장 서영교·간사 박주...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-15T02:24:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612151117272edb"
+    },
     {
      "title": "범여 의원 10명으로 曺탄핵소추단 구성…단장 서영교·간사 박주민",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-15T02:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000936401?sid=100"
-    },
-    {
-     "title": "[속보]국회 조희대 탄핵소추단, 범여 의원 10명으로 구성…29일 첫 준비...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-15T02:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123641?sid=100"
-    },
-    {
-     "title": "범여권 5당 '조희대 탄핵소추단' 10명 구성… 서영교 \"함께 하는 게 좋겠...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T02:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014383822?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "코스피 약세 출발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 42,
-   "recent20": 5,
-   "press": 40,
-   "firstArticleAt": "2026-12-15T00:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[개장 시황] 코스피, 하락 출발…미국 반도체 급락 여파",
-     "press": "fieldnews.kr",
-     "publishedAt": "2026-12-15T02:22:00.000Z",
-     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33907"
-    },
-    {
-     "title": "코스피, 외국인 매도 폭탄에 5000선 붕괴",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-15T02:20:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612150078?mtm_campaign=naver"
-    },
-    {
-     "title": "12거래일 만에 코스피 5000선 붕괴…외국인 8거래일 연속 ‘팔자’",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-15T02:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211720?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "제주 무비자 불법체류 단속",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 30,
-   "recent20": 3,
-   "press": 29,
-   "firstArticleAt": "2026-12-15T00:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "제주 무비자 불법체류 외국인, 두 달간 708명·고용주 142명 적발",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-15T02:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410631?sid=102"
-    },
-    {
-     "title": "제주 무사증 악용 불법체류·취업 외국인 708명 적발…중국 국적 81%",
-     "press": "thepowernews.co.kr",
-     "publishedAt": "2026-12-15T02:12:00.000Z",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612151110237602de3f0aa1be_7"
-    },
-    {
-     "title": "“10명 중 8명이 중국인”…제주 불법체류 외국인 잡고 보니",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-15T02:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005777971?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "원내대책회의 한병도 원내대표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 41,
-   "recent20": 7,
-   "press": 25,
-   "firstArticleAt": "2026-12-15T00:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한병도 \"무분별한 인신공격으로 청문회 취지 훼손…제도 점검\"",
-     "press": "news.cpbc.co.kr",
-     "publishedAt": "2026-12-15T02:22:00.000Z",
-     "link": "https://news.cpbc.co.kr/article/1177684?division=NAVER"
-    },
-    {
-     "title": "한병도 \"인사청문제도 개선 방안 마련...선진화법 정비도 착수\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-15T02:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002446935?sid=100"
-    },
-    {
-     "title": "한병도 \"국힘 인청 일방 보이콧...제도 개선 방안 마련할 것\"",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-15T02:14:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1144809"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 장관 첫 출근",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 35,
-   "recent20": 5,
-   "press": 22,
-   "firstArticleAt": "2026-12-15T00:58:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"국민의 생명과 안전 담당 장관으로서\"…한준호 첫 일성 [현장영상]",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-15T02:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982743?sid=100"
-    },
-    {
-     "title": "한준호 행안·강유정 문체장관 공식 취임…현충원 참배로 임기 개시",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-15T02:20:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568394"
-    },
-    {
-     "title": "[뉴스포커스] 한준호, 공식 업무 돌입…여야 곳곳서 충돌",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-15T02:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936402?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 인도 무역협정",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-15T00:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미국, G20서 잇따라 무역협정…베트남 관세 0%·튀르키예 F-35 승인",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-15T02:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410629?sid=104"
-    },
-    {
-     "title": "미 국무 \"북 대화는 '양보' 아냐…완전비핵화 달성할 것\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-15T02:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982741?sid=104"
-    },
-    {
-     "title": "미국·인도 무역협정 타결…인도, 향후 5년간 5000억달러 규모 미국산 제...",
-     "press": "newsworker.co.kr",
-     "publishedAt": "2026-12-15T02:12:00.000Z",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=519694"
-    }
-   ]
-  },
-  {
-   "keyword": "카트라이더",
-   "sources": [
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-15T01:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "드디어 부활하는 카트라이더, 비공개 테스트 모집한다",
-     "press": "gamemeca.com",
-     "publishedAt": "2026-12-15T01:52:00.000Z",
-     "link": "https://m.sports.naver.com/esports/article/356/0000089169"
-    },
-    {
-     "title": "'카트라이더' 3년 만에 다시 시동…티저 영상 2종 공개",
-     "press": "kado.net",
-     "publishedAt": "2026-12-15T01:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000217132?sid=103"
-    },
-    {
-     "title": "넥슨 '카트라이더' 부활 시동…17일부터 CBT 참가자 모집",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-15T01:26:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722552"
     }
    ]
   },
   {
    "keyword": "특별시",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 12,
+   "articles90": 14,
    "recent20": 4,
-   "press": 7,
+   "press": 9,
    "firstArticleAt": "2026-12-15T01:20:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
+     "title": "광산구, 전남광주통합특별시 암관리사업 평가 '최우수'…4년 연속 쾌거",
+     "press": "jeollailbo.com",
+     "publishedAt": "2026-12-15T02:30:00.000Z",
+     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=819808"
+    },
+    {
+     "title": "전남광주특별시 34개 기금 계좌·운영실태 점검",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T02:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014383907?sid=102"
+    },
+    {
      "title": "전남광주통합특별시, 올해 특별교부세 706억 확보…전년 대비 29% 증가",
      "press": "asiatoday.co.kr",
      "publishedAt": "2026-12-15T02:22:00.000Z",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261215010005837"
-    },
-    {
-     "title": "광주특별시, '2조 5천억 원' 전체 기금 실태 조사",
-     "press": "kjmbc.co.kr",
-     "publishedAt": "2026-12-15T02:17:00.000Z",
-     "link": "https://kjmbc.co.kr/NewsArticle/1550288"
-    },
-    {
-     "title": "전남광주통합특별시, 공무원이 주도하는 'AI행정 대전환' 본격화",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-15T02:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004220295?sid=102"
     }
    ]
   },
   {
-   "keyword": "강릉시",
+   "keyword": "의약품",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-15T00:58:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-15T01:46:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "강릉시, 하반기 특별교부세 39억 확보",
+     "title": "동물용의약품 전문심사관 15명 채용…인허가 패스트트랙 가동",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-15T02:26:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1144815"
+    },
+    {
+     "title": "동물용의약품 전문 심사관 도입…인허가 패스트트랙 지원",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-15T02:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195540?sid=101"
+    },
+    {
+     "title": "검역본부, 동물용의약품 전문심사관 15명 채용…신약 심사 120일 단축 기...",
      "press": "ajunews.com",
-     "publishedAt": "2026-12-15T02:18:00.000Z",
-     "link": "https://www.ajunews.com/view/20261215111438614"
-    },
-    {
-     "title": "강릉시 펫파크 동절기 임시 휴장…내년 3월 재개장",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-15T02:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001237972?sid=102"
-    },
-    {
-     "title": "강릉시, 올 하반기 특별교부세 39억원 확보",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-15T02:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001237971?sid=102"
+     "publishedAt": "2026-12-15T02:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261215100021191"
     }
    ]
   },
   {
-   "keyword": "ATRP 1월 걸그룹 론칭",
+   "keyword": "서울 이랜드, 김도균 감독과 결별",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 8,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-15T01:01:00.000Z",
-   "exclusive": false,
+   "press": 8,
+   "firstArticleAt": "2026-12-15T01:13:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'츄·아린 소속사' ATRP, 아이돌 제작 나선다…\"내년 1월 걸그룹 론칭\"",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-15T01:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000789005"
-    },
-    {
-     "title": "ATRP, ‘중소돌의 기적’ 김진미 대표 2027년 1월 신인 걸그룹 론칭",
-     "press": "swtvnews.com",
-     "publishedAt": "2026-12-15T01:30:00.000Z",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065573352108615"
-    },
-    {
-     "title": "‘중소돌의 기적’ 다시 쓴다… ATRP, 1월 첫 걸그룹 론칭",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-15T01:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006425512"
-    }
-   ]
-  },
-  {
-   "keyword": "패딩",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-15T01:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "포근한 올겨울, 롱패딩은 넣어두고 '이렇게' 입어보세요",
-     "press": "wkorea.com",
+     "title": "[오피셜] 끝내 승격의 꿈 이루지 못했다…서울 이랜드, 김도균 감독과 ...",
+     "press": "sportalkorea.com",
      "publishedAt": "2026-12-15T02:12:00.000Z",
-     "link": "https://www.wkorea.com/2026/12/15/%ed%8f%ac%ea%b7%bc%ed%95%9c-%ec%98%ac%ea%b2%a8%ec%9a%b8-%eb%a1%b1%ed%8c%a8%eb%94%a9%ec%9d%80-%eb%84%a3%ec%96%b4%eb%91%90%ea%b3%a0-%ec%9d%b4%eb%a0%87%ea%b2%8c-%ec%9e%85%ec%96%b4%eb%b3%b4%ec%84%b8/?utm_source=naver&utm_medium=partnership"
+     "link": "https://m.sports.naver.com/kfootball/article/139/0002257454"
     },
     {
-     "title": "디스커버리 익스페디션, 올겨울 '미드패딩' 수요 4배로 급증…신세계몰...",
-     "press": "dailypop.kr",
+     "title": "[단독]승격 실패한 서울E, '광양 예수' 발디비아 영입...에울레르와 MVP...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-15T02:06:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/076/0004475250"
+    },
+    {
+     "title": "'1부 승격 실패' K리그2 이랜드, 김도균 감독과 결별",
+     "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-15T01:56:00.000Z",
-     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105821"
-    },
-    {
-     "title": "버려진 거위 털 1kg 모아 1년 손질 끝에 자녀 패딩 만든 중국 어머니의...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-15T01:24:00.000Z",
-     "link": "https://www.insight.co.kr/news/586179"
+     "link": "https://m.sports.naver.com/kfootball/article/055/0001410623"
     }
    ]
   },
   {
-   "keyword": "출근하는 김상환 헌재소장",
+   "keyword": "신민아, 美 여우주연상 수상",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 4,
    "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-15T00:58:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-15T01:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘조희대 변호’ 이종석 전 헌재소장 “평생 사법부에 몸담아…이번 탄...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-15T02:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012313433?sid=102"
+     "title": "신민아, 美 할리우드서 여우주연상…\"도전 주저하지 않겠다\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-15T02:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005455458"
     },
     {
-     "title": "국민의힘 “민주당 의원 동생 헌재소장, ‘조희대 탄핵심판’ 회피해야...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-15T01:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012313398?sid=100"
+     "title": "'재혼황후' 신민아, 美 'KALH 아너스' 여우주연상…\"새 도전 주저하지 않...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-15T02:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009345602"
     },
     {
-     "title": "[포토] 출근하는 김상환 헌재소장",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-15T01:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457558"
+     "title": "신민아, 美 할리우드서 여우주연상…“새로운 도전에 주저하지 않겠다...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-15T01:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769880?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1630,
-  "matched": 717,
-  "avgLeadMin": 715,
+  "flagged": 1633,
+  "matched": 720,
+  "avgLeadMin": 712,
   "recent": [
+   {
+    "keyword": "청담동",
+    "hitKeyword": "청담동 배달 감시 논란",
+    "hitAt": "2026-12-15T11:30:00+09:00",
+    "leadMin": 76
+   },
+   {
+    "keyword": "우리들의 발라드2",
+    "hitKeyword": "우리들의 발라드2 우승",
+    "hitAt": "2026-12-15T11:30:00+09:00",
+    "leadMin": 56
+   },
+   {
+    "keyword": "코스피 약세 출발",
+    "hitKeyword": "코스피 5000선 붕괴",
+    "hitAt": "2026-12-15T11:30:00+09:00",
+    "leadMin": 26
+   },
    {
     "keyword": "신민아",
     "hitKeyword": "신민아 여우주연상 수상",
@@ -443,24 +241,6 @@
     "hitKeyword": "G20 미중 관세 충돌",
     "hitAt": "2026-12-15T10:30:00+09:00",
     "leadMin": 171
-   },
-   {
-    "keyword": "이재명 G20 정상회의",
-    "hitKeyword": "G20 미중 관세 충돌",
-    "hitAt": "2026-12-15T10:30:00+09:00",
-    "leadMin": 161
-   },
-   {
-    "keyword": "G20 국가",
-    "hitKeyword": "G20 미중 관세 충돌",
-    "hitAt": "2026-12-15T10:30:00+09:00",
-    "leadMin": 110
-   },
-   {
-    "keyword": "코스피 하락 시작",
-    "hitKeyword": "코스피 장초반 하락",
-    "hitAt": "2026-12-15T10:30:00+09:00",
-    "leadMin": 16
    }
   ]
  }
