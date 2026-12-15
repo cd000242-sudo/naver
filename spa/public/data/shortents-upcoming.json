@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T05:05:11.102Z",
+ "builtAt": "2026-12-15T05:15:14.382Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,47 @@
  "measured": 10,
  "candidates": [
   {
+   "keyword": "이스타항공 유니폼 공개",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 39,
+   "recent20": 7,
+   "press": 21,
+   "firstArticleAt": "2026-12-15T03:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이스타항공, 20주년 새 얼굴…'푸른별' 달고 매출 1조 시대 연다",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-15T05:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005619449?sid=101"
+    },
+    {
+     "title": "\"내년은 중국\"…새 옷 입은 이스타항공, 매출 1조원 시대 연다 [KDF 현장...",
+     "press": "kdfnews.com",
+     "publishedAt": "2026-12-15T05:10:00.000Z",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192278"
+    },
+    {
+     "title": "이스타항공, 20년 만에 CI·유니폼 교체...기내 와이파이도 도입",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-15T05:06:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=326735"
+    }
+   ]
+  },
+  {
    "keyword": "조희대 탄핵심판 대리인",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 8,
-   "press": 19,
-   "firstArticleAt": "2026-12-15T03:42:00.000Z",
+   "articles90": 18,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-15T03:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -35,43 +68,10 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009345993?sid=102"
     },
     {
-     "title": "조희대 탄핵 이유, 대체 뭘까… 6가지 사유 총정리",
+     "title": "조희대 탄핵 이유 6가지 뭐길래",
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-15T04:54:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1183382"
-    }
-   ]
-  },
-  {
-   "keyword": "이스타항공 유니폼 공개",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 35,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-15T03:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[현장] 이스타항공, 경영 정상화 넘어 성장 승부수…2029년 매출 1.4조 목...",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-15T05:04:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945360"
-    },
-    {
-     "title": "조중석 이스타항공 대표 \"내년은 중국 노선 집중 공략\" [TF현장]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-15T04:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561852?sid=101"
-    },
-    {
-     "title": "“안무도 할 수 있을 정도” 엔믹스가 입어본 이스타항공 새 유니폼은?",
-     "press": "smarttoday.co.kr",
-     "publishedAt": "2026-12-15T04:42:00.000Z",
-     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114632"
     }
    ]
   },
@@ -81,24 +81,24 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 20,
+   "articles90": 16,
    "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-15T03:43:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-15T03:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "롯데백화점, '착한 기부대상' 행안부 장관 표창…10년간 100억원 기부",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-15T05:00:00.000Z",
-     "link": "https://www.ajunews.com/view/20261215101612259"
-    },
     {
      "title": "\"팝업 수익이 장학금으로\" 롯데백화점, 고객참여형 기부로 행안부장관상",
      "press": "catchnews.kr",
      "publishedAt": "2026-12-15T05:00:00.000Z",
      "link": "https://www.catchnews.kr/news/articleView.html?idxno=131713"
+    },
+    {
+     "title": "롯데백화점, '착한 기부대상' 행안부 장관 표창…10년간 100억원 기부",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-15T05:00:00.000Z",
+     "link": "https://www.ajunews.com/view/20261215101612259"
     },
     {
      "title": "'국정 경험' 쌓고 여의도 복귀 윤호중…\"지난 1년 가장 보람되고 빛나는...",
@@ -146,12 +146,18 @@
     "nate"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-15T03:36:00.000Z",
+   "firstArticleAt": "2026-12-15T03:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'47세' 윤경호, 19살 고등학생 역할 도전... '고딩형사'로 데뷔 20년만의...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-15T05:10:00.000Z",
+     "link": "https://www.insight.co.kr/news/586219"
+    },
     {
      "title": "윤경호, '김혜윤 코인' 탑승할까...47세에 첫 영화 주연 도전",
      "press": "raonnews.com",
@@ -163,20 +169,14 @@
      "press": "sportsseoul.com",
      "publishedAt": "2026-12-15T04:28:00.000Z",
      "link": "https://m.entertain.naver.com/article/468/0001287847"
-    },
-    {
-     "title": "노안으로 주연 꿰찬 윤경호·동안으로 잠입한 김혜윤…콤플렉스의 재발...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-15T04:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001155073"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1635,
-  "matched": 722,
+  "flagged": 1630,
+  "matched": 720,
   "avgLeadMin": 661,
   "recent": [
    {
