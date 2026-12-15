@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T07:37:00.151Z",
+ "builtAt": "2026-12-15T07:47:04.844Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,34 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "공공기관 청렴도 평가 결과",
+   "keyword": "문재인 뇌물 재판 취소",
    "sources": [
     "nate"
    ],
-   "articles90": 70,
-   "recent20": 10,
-   "press": 47,
-   "firstArticleAt": "2026-12-15T06:10:00.000Z",
+   "articles90": 30,
+   "recent20": 3,
+   "press": 30,
+   "firstArticleAt": "2026-12-15T06:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전남광주시 종합청렴도 4등급…체감도는 전국 최하위",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T07:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016500841?sid=100"
+     "title": "법원, 문재인 국민참여재판 한 달 앞두고 취소…\"배심원 판단 어려워\"",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-15T07:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063881?sid=102"
     },
     {
-     "title": "포천시 종합청렴도 4등급→2등급…1년 만에 우수등급 회복",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-15T07:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136762?sid=102"
+     "title": "'뇌물 혐의' 문재인 전 대통령 국민참여재판 취소…이상직 신청 철회",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-15T07:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005455710?sid=102"
     },
     {
-     "title": "장흥군, 종합청렴도 2년 연속 3등급",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-15T07:30:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3782853"
-    }
-   ]
-  },
-  {
-   "keyword": "한은 총재 물가 목표 2% 유지",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 43,
-   "recent20": 11,
-   "press": 41,
-   "firstArticleAt": "2026-12-15T06:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신현송, 반도체 호황 온기 확산 안 된다면서도 … '물가 잡힐 때까지 긴...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-15T07:30:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550303.html"
-    },
-    {
-     "title": "[이슈PICK+] 한은 \"물가 상당기간 목표 수준 상회···2% 수렴까지 대응...",
-     "press": "todaykorea.co.kr",
-     "publishedAt": "2026-12-15T07:30:00.000Z",
-     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410376"
-    },
-    {
-     "title": "신현송 한은 총재 \"물가 목표 수준에 수렴한다는 확신 들 때까지 대응\"",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-15T07:28:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174145"
+     "title": "‘뇌물 혐의’ 文 국민참여재판 취소…내년 3월 첫 공판",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-15T07:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064636?sid=100"
     }
    ]
   },
@@ -79,62 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 40,
-   "recent20": 2,
+   "articles90": 39,
+   "recent20": 4,
    "press": 22,
-   "firstArticleAt": "2026-12-15T06:08:00.000Z",
+   "firstArticleAt": "2026-12-15T06:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "버스가 갑자기 ‘쾅’…영등포 8중 추돌로 1명 사망 [현장영상]",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-15T07:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370816?sid=102"
+     "title": "차량 7대 ‘쾅쾅…’ 영등포 버스 추돌사고 미스테리",
+     "press": "newstree.kr",
+     "publishedAt": "2026-12-15T07:44:00.000Z",
+     "link": "https://www.newstree.kr/article/view/ntr202612150015"
     },
     {
-     "title": "영등포서 시내버스 8중 추돌사고…오토바이 운전자 사망",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T07:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016500803?sid=102"
+     "title": "“버스가 차들을 줄줄이 밀고 갔다”…영등포서 8중 추돌, 1명 사망",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-15T07:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005778200?sid=102"
     },
     {
-     "title": "서울 영등포서 시내버스 등 8중 추돌 … 70대 오토바이 운전자 사망",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-15T07:16:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550306.html"
-    }
-   ]
-  },
-  {
-   "keyword": "2026 스포츠영웅 헌액식",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 35,
-   "recent20": 6,
-   "press": 19,
-   "firstArticleAt": "2026-12-15T06:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'투혼의 상징' 고 최동원, 2026 대한민국 스포츠영웅 헌액",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-15T07:34:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/055/0001410697"
-    },
-    {
-     "title": "[프로야구] '무쇠팔' 故 최동원, 스포츠영웅 헌액...\"후배들 위해 목소리...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-15T07:27:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261215001106"
-    },
-    {
-     "title": "'무쇠팔' 최동원, 스포츠영웅 헌액",
-     "press": "busan.com",
-     "publishedAt": "2026-12-15T07:25:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/082/0001411944"
+     "title": "영등포청과시장 시내버스 8중 추돌 사고로 1명 사망·2명 부상…브레이...",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-15T07:40:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636400"
     }
    ]
   },
@@ -143,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 14,
+   "articles90": 15,
+   "recent20": 1,
+   "press": 15,
    "firstArticleAt": "2026-12-15T06:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "코스피, 외인 2.8조 매물 폭탄에 2.36% 급락…장중 5000선 붕괴 후 ‘턱...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-15T07:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064637?sid=105"
+    },
     {
      "title": "외국인 8거래일간 10.5조 팔았다…코스피 짓누르는 '셀 코리아'",
      "press": "ajunews.com",
@@ -161,12 +103,6 @@
      "press": "pinpointnews.co.kr",
      "publishedAt": "2026-12-15T07:20:00.000Z",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514377"
-    },
-    {
-     "title": "외인 3조 '매도 폭탄' 증시 '쇼크'⋯코스피 5010선 턱걸이 마감",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-15T07:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001084221?sid=101"
     }
    ]
   },
@@ -204,79 +140,78 @@
    ]
   },
   {
-   "keyword": "문재인 뇌물 국민재판 무산",
+   "keyword": "조희대 탄핵 논란 확산",
    "sources": [
     "nate"
    ],
    "articles90": 11,
    "recent20": 0,
    "press": 10,
-   "firstArticleAt": "2026-12-15T06:12:00.000Z",
+   "firstArticleAt": "2026-12-15T06:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "법원, 문재인 '뇌물 혐의' 국민참여재판 취소…이상직 희망 의사 철회",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-15T06:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561961?sid=102"
+     "title": "‘제2의 조국’된 한준호…꺼지지 않는 ‘인생조작’ 논란",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-15T07:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064627?sid=100"
     },
     {
-     "title": "법원, '뇌물 혐의' 문재인 국민참여재판 취소 … 일반재판으로 진행",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-15T06:52:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550284.html"
+     "title": "與, 비공개 의총서 '조희대 탄핵' 대응 원칙 제시…\"개별 법관 공격 금지...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T07:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014385052?sid=100"
     },
     {
-     "title": "文 ‘뇌물 혐의’ 국민참여재판 무산…법원 “난해한 법리쟁점 많아”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-15T06:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769955?sid=102"
+     "title": "민주당, 탄핵 국민소통위원장에 탄핵 주도 양부남 임명",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-15T07:18:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240392"
     }
    ]
   },
   {
-   "keyword": "대한민국 국무총리",
+   "keyword": "한성숙 총리, 국제개발협력위원회 주재",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-15T06:30:00.000Z",
+   "articles90": 21,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-15T06:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한국전력, 착한기부대상 국무총리 표창…공공기관 첫 수상",
-     "press": "thepowernews.co.kr",
-     "publishedAt": "2026-12-15T07:22:00.000Z",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=20261215161213206d16d784a7_7"
+     "title": "한 총리 \"내년 ODA 주요사업 첫 심층 중간평가…문제 상황 적기 파악·개...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T07:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014385044?sid=100"
     },
     {
-     "title": "한전, 22년간 1250억원 기부…공공기관 최초 착한기부대상 국무총리 표...",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-15T06:44:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261215500864"
+     "title": "韓총리 \"ODA, 우리 기업 해외 진출의 마중물로\"…민관협력 강화",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-15T07:12:00.000Z",
+     "link": "https://www.ajunews.com/view/20261215155706747"
     },
     {
-     "title": "한 총리 \"'모두의 AI', 대한민국 주권 확보·AI 기본사회로 가는 첫걸음...",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-12-15T06:40:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044223"
+     "title": "韓총리 \"ODA 기여 규모 세계 13위…영향력·해외 진출 실적은 못 미쳐\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-15T07:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009346569?sid=100"
     }
    ]
   },
   {
    "keyword": "이스타항공 신규 리버리",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 19,
+   "articles90": 15,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-15T06:10:00.000Z",
+   "firstArticleAt": "2026-12-15T06:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -303,7 +238,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1650,
+  "flagged": 1653,
   "matched": 734,
   "avgLeadMin": 693,
   "recent": [
