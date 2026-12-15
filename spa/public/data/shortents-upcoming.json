@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T03:24:40.057Z",
+ "builtAt": "2026-12-15T03:34:42.475Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,47 +8,280 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 1,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "윤경호 고등학생 연기",
+   "keyword": "한준호 행안부 장관",
    "sources": [
-    "daum"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 70,
-   "recent20": 12,
+   "articles90": 54,
+   "recent20": 0,
+   "press": 39,
+   "firstArticleAt": "2026-12-15T02:07:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호, '김병기 보도무마 청탁' 의혹 등 잇단 피고발...이해충돌 논란",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-15T03:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396200?sid=100"
+    },
+    {
+     "title": "공수처 “조작기소 특검, 한 자릿수 파견 요청…한준호 수사 대상 여부...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-15T03:10:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612150090?mtm_campaign=naver"
+    },
+    {
+     "title": "국힘, 한준호 임명에 “‘성공한 거짓말은 문제없다’ 가르치나”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-15T03:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015450?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵심판 대리인",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 33,
+   "recent20": 3,
    "press": 27,
-   "firstArticleAt": "2026-12-15T02:11:00.000Z",
+   "firstArticleAt": "2026-12-15T02:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'고딩형사' 김혜윤 \"윤경호 선배가 출연한다고 해서 대본도 안 보고 결...",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-15T03:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000328701"
-    },
-    {
-     "title": "'고딩형사' 윤경호 \"47살에 19살 연기, 나도 이게 말이 되나 싶었다\"",
-     "press": "ent.sbs.co.kr",
+     "title": "\"정치 사건 안 하려 했는데\"…前헌재소장, 조희대 탄핵 방어 나선 이유",
+     "press": "imaeil.com",
      "publishedAt": "2026-12-15T03:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000328700"
+     "link": "https://n.news.naver.com/mnews/article/088/0001045921?sid=102"
     },
     {
-     "title": "'고딩형사' 윤경호 \"데뷔 24년 만에 타이틀롤…노안이 선물됐다\"",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-15T03:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000328699"
+     "title": "曺탄핵심판 수명재판관 정계선·정형식 누구?…MB 징역 15년, 이재용 집...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T03:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014384119?sid=102"
+    },
+    {
+     "title": "'조희대 탄핵심판' 본격화...중학생도 반대 시국선언 [뉴스나우]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-15T03:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446970?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "국무회의 한성숙 총리",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 35,
+   "recent20": 2,
+   "press": 21,
+   "firstArticleAt": "2026-12-15T02:05:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호, 장관 배지 달고 국무회의 데뷔…\"혼신의 노력 다할 것\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-15T03:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009345851?sid=100"
+    },
+    {
+     "title": "한 총리 \"기상이변 일상화, 농작물 피해지원 역량 집중…재난 대응 만전...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T03:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014384118?sid=100"
+    },
+    {
+     "title": "국무회의 첫 참석한 한준호 \"영광…매우 무거운 책임감 느껴\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-15T03:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982750?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "47세 윤경호 고딩 연기 가능?",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-15T02:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'고딩형사' 윤경호, 첫 주연 \"47세에 19세 연기, 처음엔 당혹..이젠 선물...",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-15T03:24:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62206"
+    },
+    {
+     "title": "'47세 고딩' 윤경호·'동안 형사' 김혜윤...역발상 코믹 액션 '고딩형사...",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-15T03:24:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62208"
+    },
+    {
+     "title": "'고딩' 된 윤경호·'형사' 된 김혜윤…\"영화 보면 캐스팅 이해할 것\"(종...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-15T03:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009345840"
+    }
+   ]
+  },
+  {
+   "keyword": "이혜영에게 40억 빚 고백",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-15T02:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"사과하고 입금해라\"…전처 이혜영 '40억 빚' 폭로 후 이상민에 쏟아진...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-15T03:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498542"
+    },
+    {
+     "title": "“이혜영에게 사과하라”…이상민 SNS 비판 쇄도 [왓IS]",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-15T03:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546854"
+    },
+    {
+     "title": "이상민 '69억'·김구라 '17억'…연예인 '빚 청산' 고백에 '술렁' [이슈&톡...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-15T03:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000056359"
+    }
+   ]
+  },
+  {
+   "keyword": "모두의 AI 오늘 서비스 시작",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-15T02:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정식 출시 '모두의 AI' 써보니‥KTX 예매도 가능",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-15T03:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542231?sid=101"
+    },
+    {
+     "title": "[12뉴스] 오늘의 주요뉴스",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-15T03:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410638?sid=102"
+    },
+    {
+     "title": "전화·카톡·TV로 무료 AI…'모두의 AI' 오늘 출시",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-15T03:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000549435?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "안병훈",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-15T02:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'돈으로 흥해 돈으로 망한' LIV 골프... 미지급금이 존슨 568억-안병훈도...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-15T03:31:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/108/0003495490"
+    },
+    {
+     "title": "LIV 골프 선수들 2652억 소송…안병훈, 260억원 받을 수 있을까?",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-15T03:10:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/079/0004220335"
+    },
+    {
+     "title": "안병훈, LIV서 못 받은 돈 260억원···선수들, 총 2660억원 이상 달라며...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-15T02:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003489086?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1631,
-  "matched": 713,
-  "avgLeadMin": 689,
+  "flagged": 1635,
+  "matched": 718,
+  "avgLeadMin": 686,
   "recent": [
+   {
+    "keyword": "외국인 정보 유출",
+    "hitKeyword": "코스피 외국인 매도",
+    "hitAt": "2026-12-15T12:30:00+09:00",
+    "leadMin": 955
+   },
+   {
+    "keyword": "G20 만찬 참석 이재명 부부",
+    "hitKeyword": "G20 서방 균열",
+    "hitAt": "2026-12-15T12:30:00+09:00",
+    "leadMin": 86
+   },
+   {
+    "keyword": "신민아, 美 여우주연상 수상",
+    "hitKeyword": "신민아 KALH 여우주연상",
+    "hitAt": "2026-12-15T12:30:00+09:00",
+    "leadMin": 56
+   },
+   {
+    "keyword": "이재명 G20 만찬 참석",
+    "hitKeyword": "G20 서방 균열",
+    "hitAt": "2026-12-15T12:30:00+09:00",
+    "leadMin": 25
+   },
+   {
+    "keyword": "여친 지인 살해 50대",
+    "hitKeyword": "50대 여성 2명 살해",
+    "hitAt": "2026-12-15T12:30:00+09:00",
+    "leadMin": 25
+   },
+   {
+    "keyword": "다카이치 G20 중국 비판",
+    "hitKeyword": "G20 서방 균열",
+    "hitAt": "2026-12-15T12:30:00+09:00",
+    "leadMin": 15
+   },
    {
     "keyword": "카트라이더",
     "hitKeyword": "카트라이더 테스트 모집",
@@ -71,42 +304,6 @@
     "keyword": "코스피 약세 출발",
     "hitKeyword": "코스피 5000선 붕괴",
     "hitAt": "2026-12-15T11:30:00+09:00",
-    "leadMin": 26
-   },
-   {
-    "keyword": "신민아",
-    "hitKeyword": "신민아 여우주연상 수상",
-    "hitAt": "2026-12-15T11:00:00+09:00",
-    "leadMin": 201
-   },
-   {
-    "keyword": "신민아 여우주연상",
-    "hitKeyword": "신민아 여우주연상 수상",
-    "hitAt": "2026-12-15T11:00:00+09:00",
-    "leadMin": 120
-   },
-   {
-    "keyword": "신민아 여우주연상 수상",
-    "hitKeyword": "신민아 여우주연상 수상",
-    "hitAt": "2026-12-15T11:00:00+09:00",
-    "leadMin": 90
-   },
-   {
-    "keyword": "신민아 KALH 여우주연상 수상",
-    "hitKeyword": "신민아 여우주연상 수상",
-    "hitAt": "2026-12-15T11:00:00+09:00",
-    "leadMin": 46
-   },
-   {
-    "keyword": "신민아 KALH 여우주연상 도전",
-    "hitKeyword": "신민아 여우주연상 수상",
-    "hitAt": "2026-12-15T11:00:00+09:00",
-    "leadMin": 26
-   },
-   {
-    "keyword": "장윤기 항소심 사형 촉구",
-    "hitKeyword": "장윤기 사형 촉구 시위",
-    "hitAt": "2026-12-15T11:00:00+09:00",
     "leadMin": 26
    }
   ]
