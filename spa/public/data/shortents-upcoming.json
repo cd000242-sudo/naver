@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T23:41:28.573Z",
+ "builtAt": "2026-12-15T23:51:32.223Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,32 +8,128 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
+  {
+   "keyword": "11월 취업자 증가",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 60,
+   "recent20": 18,
+   "press": 44,
+   "firstArticleAt": "2026-12-15T23:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "11월 취업자 9.4만명↑…5개월 만에 10만명 하회",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-15T23:50:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906859"
+    },
+    {
+     "title": "고용시장 다시 냉각…11월 일자리 9만 4,000개 늘었지만 청년 취업 49개...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-15T23:50:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852197"
+    },
+    {
+     "title": "[종합] 11월 취업자 증가폭 5개월 만에 10만명 하회…청년 고용 한파",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-15T23:48:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261216000185"
+    }
+   ]
+  },
+  {
+   "keyword": "어벤져스 둠스데이",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 55,
+   "recent20": 7,
+   "press": 41,
+   "firstArticleAt": "2026-12-15T22:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'어벤져스: 둠스데이'·'듄 3' 동시 출격…예매율 97.1%",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-15T23:50:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231253"
+    },
+    {
+     "title": "'어벤져스: 둠스데이' 더 재밌게 보려면? 디즈니+ 추천작 7선",
+     "press": "econovill.com",
+     "publishedAt": "2026-12-15T23:46:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=760998"
+    },
+    {
+     "title": "사전 예매량 150만 '어벤져스: 둠스데이', 오늘(16일) 개봉…스페셜 그리...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-15T23:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004475546"
+    }
+   ]
+  },
+  {
+   "keyword": "kt",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-15T22:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "AI 도입 다음 숙제는 ‘토큰 값’..KT, 토큰팩토리로 비용 절감 해법 제...",
+     "press": "kpenews.com",
+     "publishedAt": "2026-12-15T23:50:00.000Z",
+     "link": "https://kpenews.com/View.aspx?No=4360341"
+    },
+    {
+     "title": "KT스카이라이프, HCN 합병에 복병…반대 지분 20% 모일까",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-15T23:40:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449786"
+    },
+    {
+     "title": "[이슈+]'심부름은 되는데 믿고 다 맡기기엔 아직 좀'…SKT·KT·카카오 '모...",
+     "press": "businessplus.kr",
+     "publishedAt": "2026-12-15T23:38:00.000Z",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121520"
+    }
+   ]
+  },
   {
    "keyword": "다우 존스 산업평균지수",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-15T22:12:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-15T22:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "[뉴욕마켓워치] 다우·나스닥 올해 상승분 다 토해내…주식·달러↓채권...",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-15T23:36:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449782"
-    },
     {
      "title": "엔비디아 두 달 새 반토막…다우·나스닥 올해 상승분 반납",
      "press": "newstopkorea.com",
      "publishedAt": "2026-12-15T23:36:00.000Z",
      "link": "https://www.newstopkorea.com/ko-kr/articles/49743"
+    },
+    {
+     "title": "[뉴욕마켓워치] 다우·나스닥 올해 상승분 다 토해내…주식·달러↓채권...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-15T23:36:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449782"
     },
     {
      "title": "다우·나스닥 올해 상승분 반납…긴축 부담까지",
@@ -48,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-15T22:12:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-15T22:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,49 +172,23 @@
    ]
   },
   {
-   "keyword": "김혜경 여사, 호주 차담회",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-15T22:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김혜경, 호주 총리 부인과 차담회…\"K팝 인기, 한국어 관심으로\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-15T23:37:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261216000101"
-    },
-    {
-     "title": "김혜경 여사, 로제·필릭스 언급하자…호주 총리 부인 \"6살 조카부터 60...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-15T23:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005857006?sid=100"
-    },
-    {
-     "title": "김혜경 여사, 호주 총리 부인과 차담 … \"양국 국민 간 교류 더욱 활발...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-15T23:16:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/16/2026121650056.html"
-    }
-   ]
-  },
-  {
    "keyword": "김정은 신의주시 남새종합가공공장과",
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-15T22:12:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-15T22:22:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "신의주 채소공장 찾은 北김정은…전원회의 앞두고 지방경제 행보",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-15T23:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005857012?sid=100"
+    },
     {
      "title": "김정은, 신의주 채소공장 준공식 참석…지방경제 행보 계속",
      "press": "news.kbs.co.kr",
@@ -130,21 +200,47 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-15T22:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014385875?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "동상이몽2 제이블랙 출연",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-15T22:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "제이블랙, 댄스학원 차린 이유",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-15T23:12:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301886"
     },
     {
-     "title": "김정은, 신의주 채소가공공장 준공식 참석…지방경제 자립 강조",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-15T22:50:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261216000051"
+     "title": "“혼혈이신 거죠?” 제이블랙, 알고 보니 미국 한 번 안 가본 성남 출신...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-15T22:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001150327"
+    },
+    {
+     "title": "'동상이몽2' 제이블랙, 마이클 잭슨 닮은 혼혈설 \"성남 토종\"",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-15T22:46:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97010"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1658,
-  "matched": 761,
-  "avgLeadMin": 758,
+  "flagged": 1660,
+  "matched": 760,
+  "avgLeadMin": 759,
   "recent": [
    {
     "keyword": "한준호, 서대문 화재 진압 지시",
