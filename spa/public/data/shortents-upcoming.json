@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T16:08:38.444Z",
+ "builtAt": "2026-12-15T16:18:42.654Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "박상용 검사 면직",
@@ -17,7 +17,7 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-15T14:49:00.000Z",
    "exclusive": false,
@@ -72,38 +72,6 @@
      "press": "hidomin.com",
      "publishedAt": "2026-12-15T14:56:00.000Z",
      "link": "https://www.hidomin.com/news/articleView.html?idxno=734029"
-    }
-   ]
-  },
-  {
-   "keyword": "SK하이닉스 반도체 클러스터 정전",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-15T14:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "용인 SK하이닉스 반도체 건설 현장 정전, 11시간 만에 복구",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-15T14:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211900?sid=102"
-    },
-    {
-     "title": "SK하이닉스 용인 반도체클러스터 건설 현장 정전 후 정상 복구",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-15T14:50:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207657"
-    },
-    {
-     "title": "SK하이닉스 용인 반도체 클러스터 공사장 11시간 정전",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-15T14:46:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457857"
     }
    ]
   }
