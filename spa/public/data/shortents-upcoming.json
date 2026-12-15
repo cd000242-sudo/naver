@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T01:54:13.752Z",
+ "builtAt": "2026-12-15T02:04:16.079Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,90 +8,89 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "조희대 탄핵소추단 구성",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 63,
-   "recent20": 12,
-   "press": 56,
-   "firstArticleAt": "2026-12-15T00:27:00.000Z",
+   "articles90": 70,
+   "recent20": 16,
+   "press": 60,
+   "firstArticleAt": "2026-12-15T00:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 탄핵소추단장에 서영교·간사 박주민…범여권, 소추단 10명 확정",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-15T01:52:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368976"
+     "title": "국회, 범여 의원 10명으로 曺탄핵소추단 구성…국힘 불참",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-15T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136682?sid=100"
     },
     {
-     "title": "보수야당 불참한 채…범여권 주도로 '조희대 탄핵소추단' 구성",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-15T01:52:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324196&inflow=N"
+     "title": "범여권, 조희대 탄핵소추단 구성…野 출퇴근길 거리 시위",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-15T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936399?sid=100"
     },
     {
-     "title": "범여권 5당 '조희대 탄핵소추단' 발표...단장 서영교·간사 박주민",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-15T01:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396178?sid=100"
+     "title": "[포토] 조희대 탄핵소추단 발표 앞둔 서영교",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-15T02:02:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550137.html"
     }
    ]
   },
   {
-   "keyword": "제주 무비자 불법체류 단속",
+   "keyword": "코스피 약세 출발",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 4,
-   "press": 23,
-   "firstArticleAt": "2026-12-15T00:41:00.000Z",
+   "articles90": 51,
+   "recent20": 11,
+   "press": 47,
+   "firstArticleAt": "2026-12-15T00:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "법무부, 제주 불법체류 집중단속…외국인·고용주 850명 적발",
-     "press": "segye.com",
-     "publishedAt": "2026-12-15T01:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004183141?sid=102"
+     "title": "외국인 1조 매도에 코스피,다시 하락...장중 5000선 이탈",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-15T02:02:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=306872"
     },
     {
-     "title": "법무부, 제주 지역 불법체류·취업 외국인 708명 적발",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-15T01:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015429?sid=102"
+     "title": "코스피, 외국인 매도에 5000선 또 하회...SK하닉 -4% 급락",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-15T02:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064532?sid=101"
     },
     {
-     "title": "제주 무비자 불법체류 외국인 708명 무더기 적발 [자막뉴스]",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-15T01:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370768?sid=102"
+     "title": "[위클리오늘] 코스피 5100선 하락 출발···환율 1320원대",
+     "press": "weeklytoday.com",
+     "publishedAt": "2026-12-15T02:00:00.000Z",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805510"
     }
    ]
   },
   {
-   "keyword": "한준호 장관 첫 출근",
+   "keyword": "한준호 신임 장관 첫 참석",
    "sources": [
     "nate"
    ],
-   "articles90": 46,
-   "recent20": 4,
-   "press": 22,
-   "firstArticleAt": "2026-12-15T00:34:00.000Z",
+   "articles90": 41,
+   "recent20": 1,
+   "press": 31,
+   "firstArticleAt": "2026-12-15T00:35:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 취임 첫 국무회의 '오늘따라 돋보이는 李대통령 시계' [TF사진관...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-15T01:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561755?sid=102"
+     "title": "한준호, 임명 전날 모교 찾아 “송구하다”…학력 누락 논란 수습 행보",
+     "press": "segye.com",
+     "publishedAt": "2026-12-15T01:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183143?sid=102"
     },
     {
      "title": "한준호 “직책에 대한 무거운 책임감 느껴”",
@@ -100,150 +99,249 @@
      "link": "https://www.ekn.kr/web/view.php?key=20261215027163347"
     },
     {
-     "title": "한준호 첫출근…“하루하루 실적으로 국민께 입증” [현장영상]",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-15T01:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370766?sid=100"
+     "title": "국무회의 첫 참석한 한준호 신임 행안부 장관",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T01:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014383676?sid=100"
     }
    ]
   },
   {
-   "keyword": "장윤기 항소심 사형 촉구",
+   "keyword": "제주 무비자 불법체류 단속",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-15T00:43:00.000Z",
+   "articles90": 29,
+   "recent20": 8,
+   "press": 28,
+   "firstArticleAt": "2026-12-15T00:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "여고생 살해 장윤기 항소심 시작…유족, 사형 선고 촉구",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-15T01:48:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3782329"
+     "title": "제주 무비자 불법체류 외국인·고용주 850명 적발",
+     "press": "jejudomin.co.kr",
+     "publishedAt": "2026-12-15T02:02:00.000Z",
+     "link": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403422"
     },
     {
-     "title": "\"한 가정의 우주 파괴한 가해자 장윤기에 사형을\" 유가족 호소",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-15T01:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525609?sid=102"
+     "title": "두 달간 제주 불법체류·취업 외국인 708명 적발…85%가 무비자 입국",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-15T01:58:00.000Z",
+     "link": "https://www.ajunews.com/view/20261215101658267"
     },
     {
-     "title": "‘여고생 살해범’ 장윤기 항소심서 유족 “법정 최고형 선고해 달라”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-15T01:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004183134?sid=102"
+     "title": "제주 무비자 악용 불법체류 외국인 708명 적발… 고용주 142명도",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-15T01:58:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571162"
     }
    ]
   },
   {
-   "keyword": "신민아 KALH 여우주연상 도전",
+   "keyword": "원내대책회의 한병도 원내대표",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-15T00:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신민아, 미국 KALH 여우주연상 낭보…“도전 주저하지 않을 것”",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-15T01:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003546833"
-    },
-    {
-     "title": "'김우빈♥' 신민아, 결혼 1주년 앞두고 큰 경사…美 'KALF Honors' 여우주...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-15T01:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000498479"
-    },
-    {
-     "title": "신민아, 美 할리우드서 여우주연상…매기 강 감독이 직접 시상",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-15T01:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763763"
-    }
-   ]
-  },
-  {
-   "keyword": "우리들의 발라드2",
-   "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-15T00:28:00.000Z",
+   "articles90": 49,
+   "recent20": 12,
+   "press": 26,
+   "firstArticleAt": "2026-12-15T00:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'우리들의 발라드2' 김소연 우승…시청자 반응?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-15T01:42:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301122"
+     "title": "[포토] 원내대책회의 발언하는 한병도",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-15T02:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457603"
     },
     {
-     "title": "전현무, '우리들의 발라드2' 파이널 완주",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-15T01:42:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301178"
+     "title": "발언하는 한병도 더불어민주당 원내대표",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-15T02:02:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3782343"
     },
     {
-     "title": "'철학소녀' 김소연, '우리들의 발라드2' 최종 우승…끝까지 동시간대 1위...",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-15T01:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000328690"
+     "title": "[포토] 발언하는 한병도 원내대표",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-15T02:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457600"
     }
    ]
   },
   {
-   "keyword": "윤태화",
+   "keyword": "미국 인도 무역협정",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-15T00:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 G20서 잇따라 무역협정…베트남 관세 0%·튀르키예 F-35 승인",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-15T01:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016499493?sid=104"
+    },
+    {
+     "title": "미국 \"트럼프, 북한과 대화 양보로 보지 않아…북한 비핵화 유지\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-15T01:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410615?sid=104"
+    },
+    {
+     "title": "G20서 美, 베트남·인도와 무역협정 체결… \"역대 최대 규모 거래\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-15T01:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005619324?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "강릉시",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-15T00:34:00.000Z",
+   "articles90": 10,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-15T00:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "윤태화, 결혼 1년만 파경→첫인상 투표서 2표..\"아직 조심스러워\"[아침...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-15T00:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495430"
+     "title": "[위클리오늘] 강릉시, 하반기 특별교부세 39억 확보",
+     "press": "weeklytoday.com",
+     "publishedAt": "2026-12-15T02:00:00.000Z",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805528"
     },
     {
-     "title": "아침마당 윤태화, 이혼 후 근황",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-15T00:48:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612150142"
+     "title": "[강릉 24시] 강릉시, 역대 최대 예산 1조6112억원…균형발전 중점",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-15T01:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144372?sid=102"
     },
     {
-     "title": "'아침마당' 윤태화, 이혼 후 근황",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-15T00:34:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301099"
+     "title": "강릉시, 반도체·세라믹 인재 협약…실습부터 채용까지 연계",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-15T01:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005619351?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "G20 만찬 참석 이재명 부부",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-15T00:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재명 대통령, 트럼프 주재 만찬 참석…G20 정상들과 다자외교 시동",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-15T02:00:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157019"
+    },
+    {
+     "title": "李대통령 부부, 트럼프 주최 만찬 참석…팔짱 끼고 레드카펫 입장",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-15T01:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004692913?sid=100"
+    },
+    {
+     "title": "李 대통령 부부, 트럼프 주최 G20 만찬 참석",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-15T01:48:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174116"
+    }
+   ]
+  },
+  {
+   "keyword": "출근하는 김상환 헌재소장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-15T00:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국민의힘 “민주당 의원 동생 헌재소장, ‘조희대 탄핵심판’ 회피해야...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-15T01:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012313398?sid=100"
+    },
+    {
+     "title": "[포토] 출근하는 김상환 헌재소장",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-15T01:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457558"
+    },
+    {
+     "title": "[포토] 헌법재판소 출근하는 김상환 헌재소장",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-15T00:58:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457556"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1627,
-  "matched": 715,
-  "avgLeadMin": 716,
+  "flagged": 1630,
+  "matched": 721,
+  "avgLeadMin": 711,
   "recent": [
+   {
+    "keyword": "신민아",
+    "hitKeyword": "신민아 여우주연상 수상",
+    "hitAt": "2026-12-15T11:00:00+09:00",
+    "leadMin": 201
+   },
+   {
+    "keyword": "신민아 여우주연상",
+    "hitKeyword": "신민아 여우주연상 수상",
+    "hitAt": "2026-12-15T11:00:00+09:00",
+    "leadMin": 120
+   },
+   {
+    "keyword": "신민아 여우주연상 수상",
+    "hitKeyword": "신민아 여우주연상 수상",
+    "hitAt": "2026-12-15T11:00:00+09:00",
+    "leadMin": 90
+   },
+   {
+    "keyword": "신민아 KALH 여우주연상 수상",
+    "hitKeyword": "신민아 여우주연상 수상",
+    "hitAt": "2026-12-15T11:00:00+09:00",
+    "leadMin": 46
+   },
+   {
+    "keyword": "신민아 KALH 여우주연상 도전",
+    "hitKeyword": "신민아 여우주연상 수상",
+    "hitAt": "2026-12-15T11:00:00+09:00",
+    "leadMin": 26
+   },
+   {
+    "keyword": "장윤기 항소심 사형 촉구",
+    "hitKeyword": "장윤기 사형 촉구 시위",
+    "hitAt": "2026-12-15T11:00:00+09:00",
+    "leadMin": 26
+   },
    {
     "keyword": "G20 AI 규제 논의",
     "hitKeyword": "G20 미중 관세 충돌",
@@ -267,42 +365,6 @@
     "hitKeyword": "코스피 장초반 하락",
     "hitAt": "2026-12-15T10:30:00+09:00",
     "leadMin": 16
-   },
-   {
-    "keyword": "전기",
-    "hitKeyword": "MS 식량 전기 마비 경고",
-    "hitAt": "2026-12-15T10:00:00+09:00",
-    "leadMin": 855
-   },
-   {
-    "keyword": "안 닮아 다행 배성재 득남",
-    "hitKeyword": "배성재 김다영 득남",
-    "hitAt": "2026-12-15T10:00:00+09:00",
-    "leadMin": 80
-   },
-   {
-    "keyword": "딴지그룹 아현동 145억 매입",
-    "hitKeyword": "딴지그룹 145억 토지",
-    "hitAt": "2026-12-15T10:00:00+09:00",
-    "leadMin": 70
-   },
-   {
-    "keyword": "아침마당 천명훈",
-    "hitKeyword": "김대호 아침마당 출연",
-    "hitAt": "2026-12-15T10:00:00+09:00",
-    "leadMin": 30
-   },
-   {
-    "keyword": "KDI AI 인프라 경기 확장",
-    "hitKeyword": "MS 인프라 마비 경고",
-    "hitAt": "2026-12-15T09:00:00+09:00",
-    "leadMin": 9859
-   },
-   {
-    "keyword": "수능 영어 1등급 9.76% 증가",
-    "hitKeyword": "수능 영어 강사 성형 해명",
-    "hitAt": "2026-12-15T09:00:00+09:00",
-    "leadMin": 6851
    }
   ]
  }
