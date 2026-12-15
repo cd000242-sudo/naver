@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T15:28:22.171Z",
+ "builtAt": "2026-12-15T15:38:26.360Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,15 +8,82 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "제이블랙 이상형 남자",
+   "keyword": "영남대 탄핵 반대 집회",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-15T14:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'탄핵 비판' 대학생 거리로…일부선 '지지' 시위",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-15T15:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410778?sid=102"
+    },
+    {
+     "title": "[사설] ‘탄핵 반대’ 민심에 음모론과 홍보로 맞선다는 말기적 징후",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-15T15:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015560?sid=110"
+    },
+    {
+     "title": "영남대 총학생회, '한동훈 봉변'에 \"특정 정치인 초청한 적 없다\"",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-15T14:56:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=734029"
+    }
+   ]
+  },
+  {
+   "keyword": "재판",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-15T14:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 탄핵심판 신속 심리 방침…증거조사·재판관 기피 변수",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-15T15:28:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783228"
+    },
+    {
+     "title": "[사설] 한법재판소 중립성에 흠집 낸 문형배 발언",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-15T15:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572827?sid=110"
+    },
+    {
+     "title": "촉법소년 연령 낮춘다는데 보호시설 태부족⋯“재판 두 달 전부터 예약...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-15T15:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001238166?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "제이블랙 이상형 남자",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-15T14:25:00.000Z",
    "exclusive": false,
@@ -39,71 +106,6 @@
      "press": "newsen.com",
      "publishedAt": "2026-12-15T14:58:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001197531"
-    }
-   ]
-  },
-  {
-   "keyword": "재판",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-15T14:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[사설] 한법재판소 중립성에 흠집 낸 문형배 발언",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-15T15:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572827?sid=110"
-    },
-    {
-     "title": "촉법소년 연령 낮춘다는데 보호시설 태부족⋯“재판 두 달 전부터 예약...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-15T15:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001238166?sid=102"
-    },
-    {
-     "title": "'크루세이더 킹즈'에 '진삼국무쌍', '역전재판'까지! 역사 액션 RPG '위청...",
-     "press": "gamechosun.co.kr",
-     "publishedAt": "2026-12-15T14:44:00.000Z",
-     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229092"
-    }
-   ]
-  },
-  {
-   "keyword": "영남대 탄핵 반대 집회",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-15T14:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[사설] ‘탄핵 반대’ 민심에 음모론과 홍보로 맞선다는 말기적 징후",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-15T15:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015560?sid=110"
-    },
-    {
-     "title": "영남대 총학생회, '한동훈 봉변'에 \"특정 정치인 초청한 적 없다\"",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-15T14:56:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=734029"
-    },
-    {
-     "title": "영남대 총학 \"정치인 초청 안 해\" vs 한동훈 측 \"사전 동의 얻어 참석\"…...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-15T14:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005619782?sid=102"
     }
    ]
   },
@@ -142,8 +144,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1665,
-  "matched": 755,
+  "flagged": 1662,
+  "matched": 754,
   "avgLeadMin": 741,
   "recent": [
    {
