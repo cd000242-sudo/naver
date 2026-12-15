@@ -8,32 +8,137 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "한동훈에 물체 던진 70대 여성 조사",
-          "title": "한동훈에 물체 던진 70대 여성 조사",
-          "rawKeyword": "한동훈에 물체 던진 70대 여성 조사",
+          "keyword": "대북송금 수사 박상용 면직",
+          "title": "대북송금 수사 박상용 면직",
+          "rawKeyword": "대북송금 수사 박상용 면직",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
           "expansions": [
-            "조사 뜻",
-            "조사 예시",
-            "여론조사",
-            "마도조사",
-            "물체 뜻",
-            "물체주머니",
-            "비행물체",
-            "드림흐물체"
+            "박상용 검사",
+            "박상용징계",
+            "박상용 검사 징계",
+            "박상용 기자",
+            "박상용치과",
+            "쌍방울 대북송금",
+            "대북송금 재판",
+            "대북송금 뜻"
           ],
-          "expansionSeed": "한동훈"
+          "expansionSeed": "박상용"
         },
         {
           "id": "naver-2",
           "rank": 2,
+          "keyword": "여론조사 24일 선고",
+          "title": "여론조사 24일 선고",
+          "rawKeyword": "여론조사 24일 선고",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "naver",
+          "expansions": [
+            "여론조사 꽃",
+            "여론조사 지지율",
+            "여론조사 차단",
+            "갤럽 여론조사",
+            "여론조사 전화",
+            "리얼미터 여론조사",
+            "한준호 여론조사",
+            "조희대 탄핵 여론조사"
+          ],
+          "expansionSeed": "여론조사"
+        },
+        {
+          "id": "naver-3",
+          "rank": 3,
+          "keyword": "이화영 가석방 제외",
+          "title": "이화영 가석방 제외",
+          "rawKeyword": "이화영 가석방 제외",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "naver",
+          "expansions": [
+            "이화영 아나운서",
+            "이화영 녹취록",
+            "이화영어",
+            "라이어 이화영",
+            "이화영아원",
+            "이화영어학원",
+            "배우 이화영",
+            "나주 이화영아원"
+          ],
+          "expansionSeed": "이화영"
+        },
+        {
+          "id": "naver-4",
+          "rank": 4,
+          "keyword": "인천공항 보안 랜섬웨어",
+          "title": "인천공항 보안 랜섬웨어",
+          "rawKeyword": "인천공항 보안 랜섬웨어",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "naver",
+          "expansions": [
+            "인천공항 2터미널",
+            "인천공항 1터미널",
+            "인천공항 주차예약",
+            "인천공항 주차장",
+            "인천공항 혼잡도",
+            "인천공항 면세점",
+            "인천공항 맛집",
+            "인천공항 라운지"
+          ],
+          "expansionSeed": "인천공항"
+        },
+        {
+          "id": "naver-5",
+          "rank": 5,
+          "keyword": "강유정 장관 김구 묘역 방문",
+          "title": "강유정 장관 김구 묘역 방문",
+          "rawKeyword": "강유정 장관 김구 묘역 방문",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "naver",
+          "expansions": [
+            "강유정 장관",
+            "강유정 대변인",
+            "강유정 프로필",
+            "강유정 스쿨존",
+            "강유정 청문회",
+            "강유정학력",
+            "강유정 재산",
+            "강유정 배우자"
+          ],
+          "expansionSeed": "강유정"
+        },
+        {
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "영남대 대법원장 탄핵 반대 집회",
+          "title": "영남대 대법원장 탄핵 반대 집회",
+          "rawKeyword": "영남대 대법원장 탄핵 반대 집회",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "탄핵 반대 집회",
+            "이재명 탄핵 집회",
+            "탄핵 집회",
+            "대법원장 탄핵",
+            "대법원장 탄핵 이유",
+            "대법원장 탄핵 요건",
+            "대법원장 탄핵 절차",
+            "영남대학교"
+          ],
+          "expansionSeed": "영남대"
+        },
+        {
+          "id": "naver-7",
+          "rank": 7,
           "keyword": "중국 대만 미중 정상",
           "title": "중국 대만 미중 정상",
           "rawKeyword": "중국 대만 미중 정상",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
+          "priority": 94,
           "source": "naver",
           "expansions": [
             "중국 환율",
@@ -48,172 +153,67 @@
           "expansionSeed": "중국"
         },
         {
-          "id": "naver-3",
-          "rank": 3,
-          "keyword": "문경은 감독 맞이하는 이동근 배스 김선형",
-          "title": "문경은 감독 맞이하는 이동근 배스 김선형",
-          "rawKeyword": "문경은 감독 맞이하는 이동근 배스 김선형",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "naver",
-          "expansions": [
-            "이동근 아나운서",
-            "이동근 농구",
-            "kt 이동근",
-            "이동근 나무위키",
-            "농구 이동근",
-            "이동근선산곱창",
-            "이동근선산뒷고기",
-            "이동근치과"
-          ],
-          "expansionSeed": "이동근"
-        },
-        {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "우리들의 발라드2",
-          "title": "우리들의 발라드2",
-          "rawKeyword": "우리들의 발라드2",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "우리들의 발라드 2",
-            "우리들의 발라드2 탑6",
-            "우리들의 발라드2 재방송",
-            "우리들의 발라드2 김소연",
-            "우리들의 발라드2 박진서",
-            "우리들의 발라드2 방청",
-            "우리들의 발라드2 콘서트",
-            "우리들의 발라드2 박예승"
-          ],
-          "expansionSeed": "우리들의 발라드2"
-        },
-        {
-          "id": "naver-5",
-          "rank": 5,
-          "keyword": "KT SK 원정 연패 탈출",
-          "title": "KT SK 원정 연패 탈출",
-          "rawKeyword": "KT SK 원정 연패 탈출",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "방탈출",
-            "방탈출카페",
-            "두시탈출 컬투쇼",
-            "지구별방탈출",
-            "혹성탈출",
-            "쇼생크 탈출",
-            "셜록홈즈 방탈출",
-            "홍대 방탈출"
-          ],
-          "expansionSeed": "KT"
-        },
-        {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "내일 날씨",
-          "title": "내일 날씨",
-          "rawKeyword": "내일 날씨",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "서울 내일 날씨",
-            "부산 내일 날씨",
-            "인천 내일 날씨",
-            "대전 내일 날씨",
-            "대구 내일 날씨",
-            "제주 내일 날씨",
-            "전주 내일 날씨",
-            "춘천 내일 날씨"
-          ],
-          "expansionSeed": "내일 날씨"
-        },
-        {
-          "id": "naver-7",
-          "rank": 7,
-          "keyword": "나영희 오늘 모친상 슬픔 속",
-          "title": "나영희 오늘 모친상 슬픔 속",
-          "rawKeyword": "나영희 오늘 모친상 슬픔 속",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "naver",
-          "expansions": [
-            "슬픔이",
-            "슬픔의심로",
-            "슬픔의 삼각형",
-            "악뮤 기쁨 슬픔",
-            "나만의슬픔",
-            "슬픔이 기쁨에게",
-            "슬픔활용법",
-            "나의 슬픔을"
-          ],
-          "expansionSeed": "슬픔"
-        },
-        {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "한준호 생명 안전 지켜야",
-          "title": "한준호 생명 안전 지켜야",
-          "rawKeyword": "한준호 생명 안전 지켜야",
+          "keyword": "유럽 지도",
+          "title": "유럽",
+          "rawKeyword": "유럽",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "한준호 나무위키",
-            "행안부장관 한준호",
-            "한준호 아나운서",
-            "한준호의원",
-            "한준호 학력",
-            "한준호 국회의원",
-            "한준호 프로필",
-            "한준호 가족"
+            "유럽 지도",
+            "유럽 여행",
+            "유럽 나라",
+            "유럽증시",
+            "유럽 패키지",
+            "유럽 환율",
+            "유럽 시위",
+            "유럽 esim"
           ],
-          "expansionSeed": "한준호"
+          "expansionSeed": "유럽"
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "강제 징수",
-          "title": "강제 징수",
-          "rawKeyword": "강제 징수",
+          "keyword": "트럼프 시진핑 관세 신경전",
+          "title": "트럼프 시진핑 관세 신경전",
+          "rawKeyword": "트럼프 시진핑 관세 신경전",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "강제징수",
-            "리볼빙으로 강제징수",
-            "강제징수 뜻",
-            "강제징수절차",
-            "강제징수비 뜻",
-            "강제징수월급",
-            "강제징수 순서",
-            "강제징수금뜻"
+            "신경전도검사",
+            "신경전달물질",
+            "신경전도검사 비용",
+            "신경전달물질 종류",
+            "신경전형인",
+            "신경전도검사 결과",
+            "신경전도검사 후기",
+            "신경전 뜻"
           ],
-          "expansionSeed": "강제 징수"
+          "expansionSeed": "신경전"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "최영중 아동 성매매 구형",
-          "title": "최영중 아동 성매매 구형",
-          "rawKeyword": "최영중 아동 성매매 구형",
+          "keyword": "문경은 감독 이제 쉬어볼까",
+          "title": "문경은 감독 이제 쉬어볼까",
+          "rawKeyword": "문경은 감독 이제 쉬어볼까",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "최영중 시의원",
-            "성매매 피해자 지원금",
-            "성매매 피해자",
-            "구형 뜻",
-            "구형모",
-            "구형파",
-            "구형진",
-            "투싼 구형"
+            "이제훈",
+            "이제 곧 죽습니다",
+            "이제 만나러 갑니다",
+            "이제 남해",
+            "이제 가수",
+            "이제규",
+            "문경 가볼만한곳",
+            "문경날씨"
           ],
-          "expansionSeed": "최영중"
+          "expansionSeed": "문경"
         }
       ]
     },
@@ -440,11 +440,95 @@
         {
           "id": "nate-1",
           "rank": 1,
+          "keyword": "대북송금 수사 면직",
+          "title": "대북송금 수사 면직",
+          "rawKeyword": "대북송금 수사 면직",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 100,
+          "source": "nate",
+          "expansions": [
+            "쌍방울 대북송금",
+            "대북송금 재판",
+            "대북송금 뜻",
+            "김성태 대북송금",
+            "대북송금 검사",
+            "텐하흐 대북송금",
+            "대북송금 금액",
+            "대북송금 하는이유"
+          ],
+          "expansionSeed": "대북송금"
+        },
+        {
+          "id": "nate-2",
+          "rank": 2,
+          "keyword": "한동훈 70대 여성",
+          "title": "한동훈 70대 여성",
+          "rawKeyword": "한동훈 70대 여성",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "nate",
+          "expansions": [
+            "70대 여성 선물",
+            "70대 여성 옷",
+            "한동훈 복당",
+            "한동훈 토론",
+            "한동훈 가처분",
+            "한동훈 관련주",
+            "한동훈팬카페",
+            "한동훈 김형연"
+          ],
+          "expansionSeed": "한동훈"
+        },
+        {
+          "id": "nate-3",
+          "rank": 3,
+          "keyword": "명태균 무상 선고",
+          "title": "명태균 무상 선고",
+          "rawKeyword": "명태균 무상 선고",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "nate",
+          "expansions": [
+            "명태균 게이트",
+            "명태균 여론조사",
+            "명태균 전자레인지",
+            "명태균 2심",
+            "무상 뜻",
+            "폐가전무상수거",
+            "무상증자",
+            "인생무상"
+          ],
+          "expansionSeed": "명태균"
+        },
+        {
+          "id": "nate-4",
+          "rank": 4,
+          "keyword": "강유정 장관 취임",
+          "title": "강유정 장관 취임",
+          "rawKeyword": "강유정 장관 취임",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "nate",
+          "expansions": [
+            "강유정 장관",
+            "강유정 대변인",
+            "강유정 프로필",
+            "강유정 스쿨존",
+            "강유정 청문회",
+            "강유정학력",
+            "강유정 재산",
+            "강유정 배우자"
+          ],
+          "expansionSeed": "강유정"
+        },
+        {
+          "id": "nate-5",
+          "rank": 5,
           "keyword": "문경은 감독",
           "title": "문경은 감독",
           "rawKeyword": "문경은 감독",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 100,
+          "priority": 96,
           "source": "nate",
           "expansions": [
             "문경 가볼만한곳",
@@ -457,90 +541,6 @@
             "문경시청"
           ],
           "expansionSeed": "문경"
-        },
-        {
-          "id": "nate-2",
-          "rank": 2,
-          "keyword": "유재석 올해의 연속",
-          "title": "유재석 올해의 연속",
-          "rawKeyword": "유재석 올해의 연속",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "nate",
-          "expansions": [
-            "유재석 나무위키",
-            "유재석 프로그램",
-            "유재석 집",
-            "유재석 mbti",
-            "유재석 프로필",
-            "유재석캠프",
-            "유재석 갤러리",
-            "유재석 건물"
-          ],
-          "expansionSeed": "유재석"
-        },
-        {
-          "id": "nate-3",
-          "rank": 3,
-          "keyword": "전국 강원산지 폭설",
-          "title": "전국 강원산지 폭설",
-          "rawKeyword": "전국 강원산지 폭설",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "nate",
-          "expansions": [
-            "강원산지 뜻",
-            "강원 산지 폭설",
-            "강원산지 눈비 지속",
-            "강원 산지 폭설 지역",
-            "폭설 영화",
-            "폭설 쿠키",
-            "영화 폭설 결말",
-            "폭설 평점"
-          ],
-          "expansionSeed": "강원산지"
-        },
-        {
-          "id": "nate-4",
-          "rank": 4,
-          "keyword": "모친상 슬픔 속",
-          "title": "모친상 슬픔 속",
-          "rawKeyword": "모친상 슬픔 속",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "nate",
-          "expansions": [
-            "모친상 위로말",
-            "모친상 뜻",
-            "김부겸 모친상",
-            "손나은 모친상",
-            "영숙 모친상",
-            "손나은 모친상 이유",
-            "34기 영숙 모친상",
-            "원태인 모친상"
-          ],
-          "expansionSeed": "모친상"
-        },
-        {
-          "id": "nate-5",
-          "rank": 5,
-          "keyword": "앞 분신 소동",
-          "title": "앞 분신 소동",
-          "rawKeyword": "앞 분신 소동",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "nate",
-          "expansions": [
-            "분신 뜻",
-            "국회 분신",
-            "국회 분신자살",
-            "국회앞 분신",
-            "분신자살 뜻",
-            "분신 웹툰",
-            "국회 분신 사망",
-            "분신술"
-          ],
-          "expansionSeed": "분신"
         }
       ]
     },
@@ -2056,11 +2056,243 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "제이블랙♥마리, 첫 만남부터 운명이었다..\"반인반수 느낌 좋아\"",
+          "title": "제이블랙♥마리, 첫 만남부터 운명이었다..\"반인반수 느낌 좋아\"",
+          "rawKeyword": "제이블랙♥마리, 첫 만남부터 운명이었다..\"반인반수 느낌 좋아\"",
+          "description": "스타뉴스 최신 기사 · 제이블랙♥마리, 첫 만남부터 운명이었다..\"반인반수 느낌 좋아\"",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/15/2026121520135231593",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "느낌표",
+            "좋은느낌",
+            "목에 가래낀 느낌",
+            "처음 느낌 그대로",
+            "새집느낌",
+            "가진통 느낌",
+            "좋은느낌 생리대",
+            "그런느낌"
+          ],
+          "expansionSeed": "만남",
+          "ago": "1분 전",
+          "agoMinutes": 1,
+          "publishedLabel": "2026-12-15T14:07:52.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121520135231593_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "제이블랙♥마리, 첫 만남부터 운명이었다..\"반인반수 느낌 좋아\" 최신 이슈와 핵심 내용 정리",
+              "home": "제이블랙♥마리, 첫 만남부터 운명이었다..\"반인반수 느낌 좋아\", 제이블랙♥마리, 첫 만남부터 운명이었다..\"반인반수 느낌 좋아\" 관련 확인할 점",
+              "topic": "제이블랙♥마리, 첫 만남부터 운명이었다..\"반인반수 느낌 좋아\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 제이블랙♥마리, 첫 만남부터 운명이었다..\"반인반수 느낌 좋아\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/15/2026121520135231593",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121520135231593_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "제이블랙♥마리, 첫 만남부터 운명이었다..\"반인반수 느낌 좋아\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-15T14:10:03.296Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
+          "keyword": "유재석 황금손→공명 명 투수 활약에도..마지막 도전 아쉬운 실패",
+          "title": "유재석 황금손→공명 명 투수 활약에도..마지막 도전 아쉬운 실패",
+          "rawKeyword": "유재석 황금손→공명 명 투수 활약에도..마지막 도전 아쉬운 실패",
+          "description": "스타뉴스 최신 기사 · 유재석 황금손→공명 명 투수 활약에도..마지막 도전 아쉬운 실패",
+          "priority": 99,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/15/2026121520123526387",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "유재석 나무위키",
+            "유재석 프로그램",
+            "유재석 집",
+            "유재석 mbti",
+            "유재석 프로필",
+            "유재석캠프",
+            "유재석 갤러리",
+            "유재석 건물"
+          ],
+          "expansionSeed": "유재석",
+          "ago": "11분 전",
+          "agoMinutes": 11,
+          "publishedLabel": "2026-12-15T13:57:29.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121520123526387_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "유재석 황금손→공명 명 투수 활약에도..마지막 도전 아쉬운 실패 최신 이슈와 핵심 내용 정리",
+              "home": "유재석 황금손→공명 명 투수 활약에도..마지막 도전 아쉬운 실패, 유재석 황금손→공명 명 투수 활약에도..마지막 도전 아쉬운 실패 관련 확인할 점",
+              "topic": "유재석 황금손→공명 명 투수 활약에도..마지막 도전 아쉬운 실패",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 유재석 황금손→공명 명 투수 활약에도..마지막 도전 아쉬운 실패",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/15/2026121520123526387",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121520123526387_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "유재석 황금손→공명 명 투수 활약에도..마지막 도전 아쉬운 실패"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-15T14:10:03.296Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
+          "keyword": "20여년간 8억 기부..이적, 착한 기부대상 대통령표창",
+          "title": "20여년간 8억 기부..이적, 착한 기부대상 대통령표창",
+          "rawKeyword": "20여년간 8억 기부..이적, 착한 기부대상 대통령표창",
+          "description": "스타뉴스 최신 기사 · 20여년간 8억 기부..이적, 착한 기부대상 대통령표창",
+          "priority": 98,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/15/2026121522332368274",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "20여년간의 뜻",
+            "20여년간과 20년간 차이",
+            "8억달러",
+            "친오빠 8억",
+            "김도영 8억",
+            "8억엔",
+            "8억불",
+            "연봉8억"
+          ],
+          "expansionSeed": "20여년간",
+          "ago": "13분 전",
+          "agoMinutes": 13,
+          "publishedLabel": "2026-12-15T13:55:42.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121522332368274_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "20여년간 8억 기부..이적, 착한 기부대상 대통령표창 최신 이슈와 핵심 내용 정리",
+              "home": "20여년간 8억 기부..이적, 착한 기부대상 대통령표창, 20여년간 8억 기부..이적, 착한 기부대상 대통령표창 관련 확인할 점",
+              "topic": "20여년간 8억 기부..이적, 착한 기부대상 대통령표창",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 20여년간 8억 기부..이적, 착한 기부대상 대통령표창",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/15/2026121522332368274",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121522332368274_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "20여년간 8억 기부..이적, 착한 기부대상 대통령표창"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-15T14:10:03.296Z"
+          }
+        },
+        {
+          "id": "issue-4",
+          "rank": 4,
+          "keyword": "유재석 \"이제야 내 주종목 찾았는데\"..사장님은 단호히 도전 중단",
+          "title": "유재석 \"이제야 내 주종목 찾았는데\"..사장님은 단호히 도전 중단",
+          "rawKeyword": "유재석 \"이제야 내 주종목 찾았는데\"..사장님은 단호히 도전 중단",
+          "description": "스타뉴스 최신 기사 · 유재석 \"이제야 내 주종목 찾았는데\"..사장님은 단호히 도전 중단",
+          "priority": 97,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/15/2026121520120379427",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "유재석 나무위키",
+            "유재석 프로그램",
+            "유재석 집",
+            "유재석 mbti",
+            "유재석 프로필",
+            "유재석캠프",
+            "유재석 갤러리",
+            "유재석 건물"
+          ],
+          "expansionSeed": "유재석",
+          "ago": "36분 전",
+          "agoMinutes": 36,
+          "publishedLabel": "2026-12-15T13:32:35.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121520120379427_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "유재석 \"이제야 내 주종목 찾았는데\"..사장님은 단호히 도전 중단 최신 이슈와 핵심 내용 정리",
+              "home": "유재석 \"이제야 내 주종목 찾았는데\"..사장님은 단호히 도전 중단, 유재석 \"이제야 내 주종목 찾았는데\"..사장님은 단호히 도전 중단 관련 확인할 점",
+              "topic": "유재석 \"이제야 내 주종목 찾았는데\"..사장님은 단호히 도전 중단",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 유재석 \"이제야 내 주종목 찾았는데\"..사장님은 단호히 도전 중단",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/15/2026121520120379427",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121520120379427_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "유재석 \"이제야 내 주종목 찾았는데\"..사장님은 단호히 도전 중단"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-15T14:10:03.296Z"
+          }
+        },
+        {
+          "id": "issue-5",
+          "rank": 5,
           "keyword": "'장동건♥' 고소영, 뺑소니 피해 고백",
           "title": "'장동건♥' 고소영, 뺑소니 피해 고백",
           "rawKeyword": "'장동건♥' 고소영, 뺑소니 피해 고백",
           "description": "스타뉴스 최신 기사 · '장동건♥' 고소영, 뺑소니 피해 고백",
-          "priority": 100,
+          "priority": 96,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/15/2026121521484045785",
           "sourceLabel": "스타뉴스",
@@ -2075,8 +2307,8 @@
             "음주뺑소니"
           ],
           "expansionSeed": "장동건",
-          "ago": "24분 전",
-          "agoMinutes": 24,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-15T13:01:31.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121521484045785_1.jpg",
           "insight": {
@@ -2112,13 +2344,13 @@
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-6",
+          "rank": 6,
           "keyword": "유재석·유연석·한효주·공명, 25년 전통 찻집 방문..사장님 우쿨렐레 연주에 폭소",
           "title": "유재석·유연석·한효주·공명, 25년 전통 찻집 방문..사장님 우쿨렐레 연주에 폭소",
           "rawKeyword": "유재석·유연석·한효주·공명, 25년 전통 찻집 방문..사장님 우쿨렐레 연주에 폭소",
           "description": "스타뉴스 최신 기사 · 유재석·유연석·한효주·공명, 25년 전통 찻집 방문..사장님 우쿨렐레 연주에 폭소",
-          "priority": 99,
+          "priority": 95,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/15/2026121519595170598",
           "sourceLabel": "스타뉴스",
@@ -2133,8 +2365,8 @@
             "발베니 25년"
           ],
           "expansionSeed": "25년",
-          "ago": "38분 전",
-          "agoMinutes": 38,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-15T12:47:20.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121519595170598_1.jpg",
           "insight": {
@@ -2170,13 +2402,13 @@
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-7",
+          "rank": 7,
           "keyword": "가족까지 성희롱 지속적 유포..블랙핑크 리사 \"이미 고소\" 칼 빼들었다",
           "title": "가족까지 성희롱 지속적 유포..블랙핑크 리사 \"이미 고소\" 칼 빼들었다",
           "rawKeyword": "가족까지 성희롱 지속적 유포..블랙핑크 리사 \"이미 고소\" 칼 빼들었다",
           "description": "스타뉴스 최신 기사 · 가족까지 성희롱 지속적 유포..블랙핑크 리사 \"이미 고소\" 칼 빼들었다",
-          "priority": 98,
+          "priority": 94,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/15/2026121520210426606",
           "sourceLabel": "스타뉴스",
@@ -2191,8 +2423,8 @@
             "직장내 성희롱 신고"
           ],
           "expansionSeed": "성희롱",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-15T12:04:08.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121520210426606_1.jpg",
           "insight": {
@@ -2228,13 +2460,13 @@
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
+          "id": "issue-8",
+          "rank": 8,
           "keyword": "마마무 휘인, 마이크 잡고 \"커밍순\" 깜짝 예고..솔로 이어 완전체 활동까지 관심",
           "title": "마마무 휘인, 마이크 잡고 \"커밍순\" 깜짝 예고..솔로 이어 완전체 활동까지 관심",
           "rawKeyword": "마마무 휘인, 마이크 잡고 \"커밍순\" 깜짝 예고..솔로 이어 완전체 활동까지 관심",
           "description": "스타뉴스 최신 기사 · 마마무 휘인, 마이크 잡고 \"커밍순\" 깜짝 예고..솔로 이어 완전체 활동까지 관심",
-          "priority": 97,
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/15/2026121520194836994",
           "sourceLabel": "스타뉴스",
@@ -2249,8 +2481,8 @@
             "마마무갤"
           ],
           "expansionSeed": "마마무",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-15T11:51:50.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121520194836994_1.jpg",
           "insight": {
@@ -2286,13 +2518,13 @@
           }
         },
         {
-          "id": "issue-5",
-          "rank": 5,
+          "id": "issue-9",
+          "rank": 9,
           "keyword": "'환연4' 곽민경, 무용 전공자다운 발레 바 자세..\"벌써 한 달 차\"",
           "title": "'환연4' 곽민경, 무용 전공자다운 발레 바 자세..\"벌써 한 달 차\"",
           "rawKeyword": "'환연4' 곽민경, 무용 전공자다운 발레 바 자세..\"벌써 한 달 차\"",
           "description": "스타뉴스 최신 기사 · '환연4' 곽민경, 무용 전공자다운 발레 바 자세..\"벌써 한 달 차\"",
-          "priority": 96,
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/15/2026121519131271288",
           "sourceLabel": "스타뉴스",
@@ -2307,8 +2539,8 @@
             "신승용 곽민경"
           ],
           "expansionSeed": "곽민경",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "3시간 전",
+          "agoMinutes": 180,
           "publishedLabel": "2026-12-15T10:56:27.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121519131271288_1.jpg",
           "insight": {
@@ -2344,13 +2576,13 @@
           }
         },
         {
-          "id": "issue-6",
-          "rank": 6,
+          "id": "issue-10",
+          "rank": 10,
           "keyword": "김혜수, '피 범벅' 이제훈과 살벌 투샷..'두번째 시그널' 현장 비하인드 대방출",
           "title": "김혜수, '피 범벅' 이제훈과 살벌 투샷..'두번째 시그널' 현장 비하인드 대방출",
           "rawKeyword": "김혜수, '피 범벅' 이제훈과 살벌 투샷..'두번째 시그널' 현장 비하인드 대방출",
           "description": "스타뉴스 최신 기사 · 김혜수, '피 범벅' 이제훈과 살벌 투샷..'두번째 시그널' 현장 비하인드 대방출",
-          "priority": 95,
+          "priority": 91,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/15/2026121518481486984",
           "sourceLabel": "스타뉴스",
@@ -2365,8 +2597,8 @@
             "김혜수 마마"
           ],
           "expansionSeed": "김혜수",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "3시간 전",
+          "agoMinutes": 180,
           "publishedLabel": "2026-12-15T10:48:51.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121518481486984_1.jpg",
           "insight": {
@@ -2400,241 +2632,9 @@
             "extraction": "playwright",
             "collectedAt": "2026-12-15T13:27:08.666Z"
           }
-        },
-        {
-          "id": "issue-7",
-          "rank": 7,
-          "keyword": "'눈물의 여왕' 나영희, 오늘(15일) 모친상",
-          "title": "'눈물의 여왕' 나영희, 오늘(15일) 모친상",
-          "rawKeyword": "'눈물의 여왕' 나영희, 오늘(15일) 모친상",
-          "description": "스타뉴스 최신 기사 · '눈물의 여왕' 나영희, 오늘(15일) 모친상",
-          "priority": 94,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/15/2026121519283667100",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "모친상 위로말",
-            "모친상 뜻",
-            "김부겸 모친상",
-            "손나은 모친상",
-            "영숙 모친상",
-            "손나은 모친상 이유",
-            "34기 영숙 모친상",
-            "원태인 모친상"
-          ],
-          "expansionSeed": "모친상",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
-          "publishedLabel": "2026-12-15T10:46:28.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121519283667100_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'눈물의 여왕' 나영희, 오늘(15일) 모친상 최신 이슈와 핵심 내용 정리",
-              "home": "'눈물의 여왕' 나영희, 오늘(15일) 모친상, '눈물의 여왕' 나영희, 오늘(15일) 모친상 관련 확인할 점",
-              "topic": "'눈물의 여왕' 나영희, 오늘(15일) 모친상",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '눈물의 여왕' 나영희, 오늘(15일) 모친상",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/15/2026121519283667100",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121519283667100_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'눈물의 여왕' 나영희, 오늘(15일) 모친상"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-15T13:27:08.666Z"
-          }
-        },
-        {
-          "id": "issue-8",
-          "rank": 8,
-          "keyword": "턱살도 사랑스럽게..송혜교, '천천히 강렬하게' 촬영장 비하인드 컷 공개",
-          "title": "턱살도 사랑스럽게..송혜교, '천천히 강렬하게' 촬영장 비하인드 컷 공개",
-          "rawKeyword": "턱살도 사랑스럽게..송혜교, '천천히 강렬하게' 촬영장 비하인드 컷 공개",
-          "description": "스타뉴스 최신 기사 · 턱살도 사랑스럽게..송혜교, '천천히 강렬하게' 촬영장 비하인드 컷 공개",
-          "priority": 93,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/15/2026121518360930305",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "턱살 빼는법",
-            "이중턱살 시술",
-            "턱살 리프팅",
-            "이중턱살 주사",
-            "이중턱살 지흡",
-            "이중턱살 보톡스",
-            "이중턱살 묶기",
-            "턱살 시술"
-          ],
-          "expansionSeed": "턱살",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
-          "publishedLabel": "2026-12-15T10:34:53.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121518360930305_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "턱살도 사랑스럽게..송혜교, '천천히 강렬하게' 촬영장 비하인드 컷 공개 최신 이슈와 핵심 내용 정리",
-              "home": "턱살도 사랑스럽게..송혜교, '천천히 강렬하게' 촬영장 비하인드 컷 공개, 턱살도 사랑스럽게..송혜교, '천천히 강렬하게' 촬영장 비하인드 컷 공개 관련 확인할 점",
-              "topic": "턱살도 사랑스럽게..송혜교, '천천히 강렬하게' 촬영장 비하인드 컷 공개",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 턱살도 사랑스럽게..송혜교, '천천히 강렬하게' 촬영장 비하인드 컷 공개",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/15/2026121518360930305",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121518360930305_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "턱살도 사랑스럽게..송혜교, '천천히 강렬하게' 촬영장 비하인드 컷 공개"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-15T13:27:08.666Z"
-          }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "김종현♥이현주, 동거는 틀렸고..'군백기' 견뎌낸 '4년' 장기 커플",
-          "title": "김종현♥이현주, 동거는 틀렸고..'군백기' 견뎌낸 '4년' 장기 커플",
-          "rawKeyword": "김종현♥이현주, 동거는 틀렸고..'군백기' 견뎌낸 '4년' 장기 커플",
-          "description": "스타뉴스 최신 기사 · 김종현♥이현주, 동거는 틀렸고..'군백기' 견뎌낸 '4년' 장기 커플",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/15/2026121518462633832",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "커플링",
-            "커플 아이템",
-            "커플 팔찌",
-            "커플 밸런스게임",
-            "커플잠옷",
-            "커플룩",
-            "장꾸커플",
-            "커플 사우나"
-          ],
-          "expansionSeed": "동거",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
-          "publishedLabel": "2026-12-15T10:25:08.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121518462633832_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "김종현♥이현주, 동거는 틀렸고..'군백기' 견뎌낸 '4년' 장기 커플 최신 이슈와 핵심 내용 정리",
-              "home": "김종현♥이현주, 동거는 틀렸고..'군백기' 견뎌낸 '4년' 장기 커플, 김종현♥이현주, 동거는 틀렸고..'군백기' 견뎌낸 '4년' 장기 커플 관련 확인할 점",
-              "topic": "김종현♥이현주, 동거는 틀렸고..'군백기' 견뎌낸 '4년' 장기 커플",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 김종현♥이현주, 동거는 틀렸고..'군백기' 견뎌낸 '4년' 장기 커플",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/15/2026121518462633832",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121518462633832_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "김종현♥이현주, 동거는 틀렸고..'군백기' 견뎌낸 '4년' 장기 커플"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-15T13:27:08.666Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "'34세' 박은빈, 데뷔 '30주년' 팬 콘서트..日 오사카 전석 매진 \"팬들에 감사\"",
-          "title": "'34세' 박은빈, 데뷔 '30주년' 팬 콘서트..日 오사카 전석 매진 \"팬들에 감사\"",
-          "rawKeyword": "'34세' 박은빈, 데뷔 '30주년' 팬 콘서트..日 오사카 전석 매진 \"팬들에 감사\"",
-          "description": "스타뉴스 최신 기사 · '34세' 박은빈, 데뷔 '30주년' 팬 콘서트..日 오사카 전석 매진 \"팬들에 감사\"",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/15/2026121518004574999",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "오사카 날씨",
-            "오사카 항공권",
-            "오사카 가볼만한곳",
-            "오사카 여행",
-            "오사카 유니버셜",
-            "오사카 도톤보리",
-            "오사카 쇼핑",
-            "오사카 맛집"
-          ],
-          "expansionSeed": "박은빈",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
-          "publishedLabel": "2026-12-15T10:14:38.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121518004574999_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'34세' 박은빈, 데뷔 '30주년' 팬 콘서트..日 오사카 전석 매진 \"팬들에 감사\" 최신 이슈와 핵심 내용 정리",
-              "home": "'34세' 박은빈, 데뷔 '30주년' 팬 콘서트..日 오사카 전석 매진 \"팬들에 감사\", '34세' 박은빈, 데뷔 '30주년' 팬 콘서트..日 오사카 전석 매진 \"팬들에 감사\" 관련 확인할 점",
-              "topic": "'34세' 박은빈, 데뷔 '30주년' 팬 콘서트..日 오사카 전석 매진 \"팬들에 감사\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '34세' 박은빈, 데뷔 '30주년' 팬 콘서트..日 오사카 전석 매진 \"팬들에 감사\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/15/2026121518004574999",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121518004574999_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'34세' 박은빈, 데뷔 '30주년' 팬 콘서트..日 오사카 전석 매진 \"팬들에 감사\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-15T13:27:08.666Z"
-          }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-15T13:29:12.336Z"
+  "updatedAt": "2026-12-15T14:11:55.630Z"
 }
