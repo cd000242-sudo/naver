@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T04:55:08.338Z",
+ "builtAt": "2026-12-15T05:05:11.102Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,83 +15,143 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
+   "articles90": 20,
    "recent20": 8,
-   "press": 17,
+   "press": 19,
    "firstArticleAt": "2026-12-15T03:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "국회, '조희대 탄핵소추단' 10명 공개…서영교 단장·국민의힘 불참",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-15T05:00:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124885"
+    },
+    {
+     "title": "첫 기일 잡은 헌재, 대리인 선임한 曺…국회 대리인단은 '감감'",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-15T04:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009345993?sid=102"
+    },
+    {
      "title": "조희대 탄핵 이유, 대체 뭘까… 6가지 사유 총정리",
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-15T04:54:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1183382"
-    },
-    {
-     "title": "'조희대 방어' 나선 前 헌재소장 이종석 \"이번 탄핵은 선 넘었다\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-15T04:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144390?sid=102"
-    },
-    {
-     "title": "조희대 대법원장 법률대리인 “탄핵, 선 넘은 것”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-15T04:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692972?sid=102"
     }
    ]
   },
   {
-   "keyword": "에버랜드 쌍둥이 판다",
+   "keyword": "이스타항공 유니폼 공개",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 14,
-   "recent20": 6,
-   "press": 13,
-   "firstArticleAt": "2026-12-15T03:32:00.000Z",
+   "articles90": 35,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-15T03:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 에버랜드 쌍둥이 판다 배웅하는 관람객들",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-15T04:54:00.000Z",
-     "link": "https://www.ajunews.com/view/20261215135151982"
+     "title": "[현장] 이스타항공, 경영 정상화 넘어 성장 승부수…2029년 매출 1.4조 목...",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-15T05:04:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945360"
     },
     {
-     "title": "“루이·후이 잘가!” 쌍둥이 판다, 1258일 추억 남기고 中으로 떠나",
-     "press": "donga.com",
-     "publishedAt": "2026-12-15T04:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003769911?sid=102"
+     "title": "조중석 이스타항공 대표 \"내년은 중국 노선 집중 공략\" [TF현장]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-15T04:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561852?sid=101"
     },
     {
-     "title": "“중국 가서도 잘 살아야 한다” …에버랜드 쌍둥이 판다 마지막 배웅",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-15T04:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005778063?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "고딩형사 윤경호, 47세에 19세 연기",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-15T03:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "47세 아역배우 윤경호+케미 요정 김혜윤의 '고딩형사' [SQ현장]",
-     "press": "newsq.co.kr",
+     "title": "“안무도 할 수 있을 정도” 엔믹스가 입어본 이스타항공 새 유니폼은?",
+     "press": "smarttoday.co.kr",
      "publishedAt": "2026-12-15T04:42:00.000Z",
-     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501336"
+     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114632"
+    }
+   ]
+  },
+  {
+   "keyword": "윤호중 행정안전부 장관",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 20,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-15T03:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "롯데백화점, '착한 기부대상' 행안부 장관 표창…10년간 100억원 기부",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-15T05:00:00.000Z",
+     "link": "https://www.ajunews.com/view/20261215101612259"
     },
+    {
+     "title": "\"팝업 수익이 장학금으로\" 롯데백화점, 고객참여형 기부로 행안부장관상",
+     "press": "catchnews.kr",
+     "publishedAt": "2026-12-15T05:00:00.000Z",
+     "link": "https://www.catchnews.kr/news/articleView.html?idxno=131713"
+    },
+    {
+     "title": "'국정 경험' 쌓고 여의도 복귀 윤호중…\"지난 1년 가장 보람되고 빛나는...",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-15T04:36:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124870"
+    }
+   ]
+  },
+  {
+   "keyword": "시진핑 G20 무역불균형 발언",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-15T03:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프에 반기 든 시진핑, 코드 맞춘 李…G20서 갈린 한중 외교",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-15T04:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425673?sid=100"
+    },
+    {
+     "title": "'오른쪽 상석·첫 발언권' 환대 속 관세 정면충돌…美中, G20서 팽팽한 신...",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-15T04:44:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331570"
+    },
+    {
+     "title": "G20 개막식서 엇갈린 美·中 정상…관세·무역 아슬아슬한 신경전",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-15T04:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005455500?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "윤경호, 47세 고딩 연기 도전",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-15T03:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
     {
      "title": "윤경호, '김혜윤 코인' 탑승할까...47세에 첫 영화 주연 도전",
      "press": "raonnews.com",
@@ -99,84 +159,38 @@
      "link": "https://www.raonnews.com/news/article.html?no=63642"
     },
     {
-     "title": "윤경호, 47세에 19세 고교생 역…\"선물로 돌아온 것 같다\"",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-15T04:37:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093643"
-    }
-   ]
-  },
-  {
-   "keyword": "조작기소 특검 기록 요청",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 4,
-   "press": 7,
-   "firstArticleAt": "2026-12-15T03:47:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조작기소 특검, 검찰미래위 진상조사단에 사건 기록 송부 요청",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-15T04:46:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261215000662"
+     "title": "‘47세’ 윤경호, ‘19세’ 아역배우 됐다…‘고딩형사’로 데뷔 20년 만...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-15T04:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001287847"
     },
     {
-     "title": "조작기소 특검, 檢미래위 진상조사단에 기록 송부 요청",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-15T04:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004220359?sid=102"
-    },
-    {
-     "title": "조작기소 특검, 검찰미래위 진상조사단 기록 송부 요청",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-15T04:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005455515?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "강유정 문체부 장관",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-15T03:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강유정 문체부 장관 취임…K콘텐츠·관광객 3천만명 과제",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-15T04:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549454?sid=101"
-    },
-    {
-     "title": "강유정 장관, 백범 김구 선생 묘역 참배",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T04:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014384242?sid=100"
-    },
-    {
-     "title": "방명록 작성하는 강유정 장관",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T04:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014384240?sid=100"
+     "title": "노안으로 주연 꿰찬 윤경호·동안으로 잠입한 김혜윤…콤플렉스의 재발...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-15T04:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001155073"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1634,
-  "matched": 720,
-  "avgLeadMin": 654,
+  "flagged": 1635,
+  "matched": 722,
+  "avgLeadMin": 661,
   "recent": [
+   {
+    "keyword": "쌍둥이 판다 루이 후이바오",
+    "hitKeyword": "루이바오 후이바오 반환",
+    "hitAt": "2026-12-15T14:00:00+09:00",
+    "leadMin": 5850
+   },
+   {
+    "keyword": "삼전 닉스",
+    "hitKeyword": "삼전닉스 투자 전망",
+    "hitAt": "2026-12-15T14:00:00+09:00",
+    "leadMin": 350
+   },
    {
     "keyword": "황보라 성동일 결혼식춤",
     "hitKeyword": "황보라 결혼식 사진",
@@ -224,18 +238,6 @@
     "hitKeyword": "G20 서방 균열",
     "hitAt": "2026-12-15T12:30:00+09:00",
     "leadMin": 86
-   },
-   {
-    "keyword": "신민아, 美 여우주연상 수상",
-    "hitKeyword": "신민아 KALH 여우주연상",
-    "hitAt": "2026-12-15T12:30:00+09:00",
-    "leadMin": 56
-   },
-   {
-    "keyword": "이재명 G20 만찬 참석",
-    "hitKeyword": "G20 서방 균열",
-    "hitAt": "2026-12-15T12:30:00+09:00",
-    "leadMin": 25
    }
   ]
  }
