@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T06:35:45.994Z",
+ "builtAt": "2026-12-15T06:45:49.396Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,67 +11,98 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "2026 공공기관 청렴도 평가",
+   "keyword": "아파트서 배달기사 분신",
    "sources": [
     "nate"
    ],
-   "articles90": 93,
-   "recent20": 33,
-   "press": 57,
-   "firstArticleAt": "2026-12-15T05:48:00.000Z",
+   "articles90": 37,
+   "recent20": 8,
+   "press": 36,
+   "firstArticleAt": "2026-12-15T05:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "제주도교육청, 공공기관 종합청렴도 '4등급'...2년 연속 하락세",
-     "press": "headlinejeju.co.kr",
-     "publishedAt": "2026-12-15T06:34:00.000Z",
-     "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603910"
+     "title": "청담동 아파트 앞 배달기사 분신 소동…오토바이 출입제한에 항의",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-15T06:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005778153?sid=102"
     },
     {
-     "title": "코레일, 2026 공공기관 종합청렴도 '2등급' 달성···전년比 한 단계 도...",
-     "press": "paxetv.com",
-     "publishedAt": "2026-12-15T06:34:00.000Z",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=289488"
+     "title": "'오토바이 출입금지' 청담동 아파트서 배달기사 분신 시도…\"주차장 개...",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-15T06:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936495?sid=102"
     },
     {
-     "title": "충북도의회, 종합청렴도 전국 지방의회 유일 1등급…전년보다 2단계 상...",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-15T06:34:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=759319"
+     "title": "청담 아파트 앞에서 배달기사 분신 시도…'오토바이 출입통제' 항의 추...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-15T06:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144406?sid=102"
     }
    ]
   },
   {
    "keyword": "이재준 NC 대표이사 선임",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 19,
-   "recent20": 2,
+   "recent20": 3,
    "press": 19,
-   "firstArticleAt": "2026-12-15T05:14:00.000Z",
+   "firstArticleAt": "2026-12-15T05:19:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[공식발표] NC 발표 떴다! 새 수장에 ‘AI 전문가’ 이재준 대표이사 선...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-15T06:22:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/109/0005653695"
+     "title": "이재준 NC 다이노스 신임 대표이사 선임",
+     "press": "idomin.com",
+     "publishedAt": "2026-12-15T06:42:00.000Z",
+     "link": "https://www.idomin.com/news/articleView.html?idxno=2022289"
     },
     {
-     "title": "NC 다이노스 이재준 신임 대표 이사 선임 “선수단·프런트 전문성 발휘...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-15T06:21:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/144/0001155099"
+     "title": "프로야구 NC, 5년 만에 대표이사 교체…이재준 NC 부사장 선임",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T06:38:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/003/0014384829"
     },
     {
-     "title": "프로야구 NC, 신임 대표이사에 ‘AI 전문가’ 이재준 부사장 선임",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-15T06:14:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/469/0000971528"
+     "title": "프로야구 NC, 이재준 신임 대표이사 선임",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-15T06:37:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/052/0002447096"
+    }
+   ]
+  },
+  {
+   "keyword": "11월 서울 주택가격 상승률",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 20,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-15T05:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "공시지가 평균 넘은 곳, 서울 하나뿐",
+     "press": "newskr.kr",
+     "publishedAt": "2026-12-15T06:42:00.000Z",
+     "link": "http://www.newskr.kr/news/articleView.html?idxno=108904"
+    },
+    {
+     "title": "서울 아파트값, 작년 상승률 넘었다…전월세도 '껑충'",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-15T06:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000549491?sid=101"
+    },
+    {
+     "title": "11월 서울 주택값 상승률 0.45%로 둔화…서울·수도권 전월세는 강세",
+     "press": "whitepaper.co.kr",
+     "publishedAt": "2026-12-15T06:36:00.000Z",
+     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269755"
     }
    ]
   },
@@ -80,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-15T05:06:00.000Z",
+   "articles90": 16,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-15T05:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "1인 가구 824만 역대 최고…70세 이상 비중 첫 20% 돌파",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-15T06:35:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093732"
+    },
     {
      "title": "1인가구 824만 시대…67%는 집 없고 절반은 연소득 3000만원 미만",
      "press": "thepowernews.co.kr",
@@ -98,51 +135,45 @@
      "press": "seoulfn.com",
      "publishedAt": "2026-12-15T06:21:00.000Z",
      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645860"
-    },
-    {
-     "title": "1인 가구 824만 시대…70세 이상 비중 첫 20% 돌파",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-12-15T06:20:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1322806"
     }
    ]
   },
   {
-   "keyword": "11월 서울 주택가격 상승률",
+   "keyword": "한은 총재 물가안정 설명회 참석",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-15T05:08:00.000Z",
-   "exclusive": true,
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-15T05:30:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울 집값 상승폭 넉 달째 축소…강남3구 나란히 하락",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-15T06:20:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151456506140400"
+     "title": "신현송 한은 총재 \"소비자물가 상승률 2% 목표 유지\" [TF사진관]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-15T06:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561949?sid=101"
     },
     {
-     "title": "서울 아파트 매매가격 11월까지 9.16%↑…작년 연간수준 넘어(종합)",
+     "title": "물가안정 목표 운영상황 점검 설명회 입장하는 신현송 한은 총재 [포토...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-15T06:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561931?sid=101"
+    },
+    {
+     "title": "물가안정목표 운영상황 점검 설명회 참석하는 신현송 한은 총재",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T06:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016500494?sid=101"
-    },
-    {
-     "title": "1월 서울 주택가격 상승률 0.45%...넉 달째 둔화",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-15T06:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002447070?sid=101"
+     "publishedAt": "2026-12-15T05:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016500264?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1641,
+  "flagged": 1643,
   "matched": 732,
   "avgLeadMin": 695,
   "recent": [
