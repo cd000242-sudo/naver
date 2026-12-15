@@ -61,7 +61,7 @@ export function currentGoldenBriefRows(payload: unknown, now = Date.now()): Curr
                 },
                 brief: { timing: view.timing, builtAt: round.builtAt, primaryIntent: view.question,
                     value: view.summary, experience: '', differentiation: view.angle,
-                    angle: view.guide.direction || view.angle, basis: '오늘의 글감 출처와 측정값 재사용',
+                    angle: view.guide.direction || view.angle, basis: '오늘의 뉴스 글감 출처와 측정값 재사용',
                     facts: facts.map(({ id, title, press, link, publishedAt }) => ({ id, title, press, link, publishedAt })),
                 },
                 ...(seatFresh ? { serp: { sampledTitles: sampled!, exactTitleHits: facing!, measuredAt: raw.serpMeasuredAt } } : {}),

@@ -27,13 +27,13 @@ function load(path, reactMock) {
 }
 const {TopicBriefsContent}=load('../src/components/leword/TopicBriefsBoard.tsx');
 test('main board is a dense list without hero or trial editor and page keeps login gate',()=>{
- unlocked=true;const html=render([item(1)]);assert.doesNotMatch(html,/tb-hero|체험 원고|WritingWorkbench/);assert.match(html,/오늘의 글감/);assert.match(html,/네이버 SEO 제목/);assert.match(html,/네이버 홈판 제목/);assert.match(html,/문서량/);assert.match(html,/상위노출 가능성/);assert.match(html,/반드시 넣을 내용/);assert.match(html,/넣지 말아야 할 내용/);assert.match(html,/이미지 · 캡처 가이드/);
+ unlocked=true;const html=render([item(1)]);assert.doesNotMatch(html,/tb-hero|체험 원고|WritingWorkbench/);assert.match(html,/오늘의 뉴스 글감/);assert.match(html,/네이버 SEO 제목/);assert.match(html,/네이버 홈판 제목/);assert.match(html,/문서량/);assert.match(html,/상위노출 가능성/);assert.match(html,/반드시 넣을 내용/);assert.match(html,/넣지 말아야 할 내용/);assert.match(html,/이미지 · 캡처 가이드/);
  const page=fs.readFileSync(new URL('../src/pages/LewordPage.tsx',import.meta.url),'utf8');assert.doesNotMatch(page,/WritingTrialPreview/);assert.match(page,/!lockedTab && activeTab === 'briefs'/);
 });
 const sentence='신청 기간은 10월 1일부터 10월 10일까지입니다.';
 const item=(id,supported=true)=>({id,title:`지원 공고 ${id}`,coreKeyword:`지원 공고 ${id}`,field:'정책',timing:'NOW',primaryIntent:'언제 신청하나요?',searchVolume:400,serpFacing:1,star:true,facts:[{id:'f1',title:'공식 공고',snippet:sentence,link:'https://example.com/notice'}],editorial:{version:2,status:supported?'supported':'needs_research',review:{passed:supported,issues:supported?[]:['대상 확인 필요']},summary:sentence,audience:'신청 예정자',answers:[{question:'언제 신청하나요?',answer:sentence,factIds:['f1'],excerpts:[{factId:'f1',text:sentence}]}],missing:supported?[]:['대상 확인 필요'],outline:['기간 확인'],angle:'신청 일정 확인'},recommendation:{keyword:`지원 공고 ${id}`,reason:'일정 확인'}});
 function render(briefs,props={}){return renderToStaticMarkup(React.createElement(TopicBriefsContent,{data:{builtAt:new Date().toISOString(),briefs},...props}));}
-test('compact cards show reviewed and research states without promoting research',()=>{unlocked=true;const html=render([item(1),item(2,false)]);assert.match(html,/오늘의 글감/);assert.match(html,/무슨 일이 있었나요/);assert.match(html,/근거 검토 완료/);assert.match(html,/추가 확인 필요/);});
+test('compact cards show reviewed and research states without promoting research',()=>{unlocked=true;const html=render([item(1),item(2,false)]);assert.match(html,/오늘의 뉴스 글감/);assert.match(html,/무슨 일이 있었나요/);assert.match(html,/근거 검토 완료/);assert.match(html,/추가 확인 필요/);});
 test('확인 전 카드에는 작성 권유나 검증에서 빠진 주장을 표시하지 않는다',()=>{
  unlocked=true;
  const b=item(9,false);
@@ -123,7 +123,7 @@ test('rounds without day use KST and guests cannot rotate their three samples th
  }
  nodes(view(props),n=>n.type==='button'&&n.props.children?.[0]==='여행')[0].props.onClick();
  assert.deepEqual(keywords(view),[]);
- assert.equal(nodes(view(props),n=>n.props?.boardLabel==='오늘의 글감')[0].props.freeRows,3);
+ assert.equal(nodes(view(props),n=>n.props?.boardLabel==='오늘의 뉴스 글감')[0].props.freeRows,3);
 });
 test('a small latest edition cannot disappear from the guest preview when the archive has stronger cards',()=>{
  unlocked=false;

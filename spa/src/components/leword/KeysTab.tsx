@@ -405,7 +405,7 @@ function MemberKeysForm({ owner }: { owner: string }) {
                         <b>쓸 엔진에서 [사용].</b>{' '}
                         {activeProvider
                             ? <span className="lw-step-ok">{AGENT_CHAIN.find((item) => item.id === activeProvider)?.label} 사용 중</span>
-                            : '오늘의 글감은 고른 엔진을 우선 시도하고, 실패하면 사용 가능한 다른 엔진으로 이어갑니다.'}
+                            : '오늘의 뉴스 글감은 고른 엔진을 우선 시도하고, 실패하면 사용 가능한 다른 엔진으로 이어갑니다.'}
                     </li>
                 </ol>
                 <p className="lw-card-note" style={{ marginBottom: 12 }}>
@@ -453,7 +453,7 @@ function MemberKeysForm({ owner }: { owner: string }) {
                                             const next = { ...keys, aiProvider: item.id };
                                             setKeys(next);
                                             saveUserKeys(next, { owner });
-                                            setLoginNote(`${item.label} 선택을 브라우저에 저장했습니다. 오늘의 글감 앱 적용 상태는 위 안내를 확인하세요.`);
+                                            setLoginNote(`${item.label} 선택을 브라우저에 저장했습니다. 오늘의 뉴스 글감 앱 적용 상태는 위 안내를 확인하세요.`);
                                         }}
                                     >{active ? '사용 중' : '사용'}</button>
                                 </div>

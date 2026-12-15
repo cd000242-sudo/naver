@@ -204,8 +204,8 @@ export function TopicBriefsContent({ data, error = '', onAnalyze, sourceNotice, 
     });
     const visible = ordered.slice(0, shown);
     const remaining = ordered.length - visible.length;
-    return <section className="lw-picks lw-picks-tab lw-briefs tb-board" aria-label="오늘의 글감">
-        <header className="tb-toolbar"><div><span className="tb-brand">LEWORD BRIEF</span><h2>오늘의 글감 <b>{data ? items.length : '—'}</b></h2></div><p>키워드부터 제목·작성 방향·이미지 출처까지</p></header>
+    return <section className="lw-picks lw-picks-tab lw-briefs tb-board" aria-label="오늘의 뉴스 글감">
+        <header className="tb-toolbar"><div><span className="tb-brand">LEWORD BRIEF</span><h2>오늘의 뉴스 글감 <b>{data ? items.length : '—'}</b></h2></div><p>키워드부터 제목·작성 방향·이미지 출처까지</p></header>
         {sourceNotice && <div className="tb-source-notice" role="status">{sourceNotice}</div>}
         <details className="tb-freshness"><summary>{latestBuiltAt ? `최근 공개 · ${kst(latestBuiltAt)}` : '갱신 일정 확인'} · 갱신 일정·상태</summary><BoardFreshness cadence="매일 아침·낮·저녁 세 번" rounds={[{hour:4,minute:23,label:'아침'},{hour:10,minute:23,label:'오후'},{hour:16,minute:23,label:'저녁'}]} lastBuiltAt={latestBuiltAt} /></details>
         {error && <p className="lw-note lw-note-error">{error}</p>}{!error && !data && <><p className="lw-note">불러오는 중…</p><div className="lw-skel" aria-hidden="true"><i /><i /><i /></div></>}
@@ -256,7 +256,7 @@ export function TopicBriefsContent({ data, error = '', onAnalyze, sourceNotice, 
         {data && !error && !filtered.length && <p className="tb-empty">{items.length ? '선택한 분야와 검토 상태에 맞는 글감이 없습니다.' : '이 회차에 공개된 글감이 없습니다.'}</p>}
         {data && !unlocked && filtered.length > visible.length && <>
             {!visible.length && <p className="tb-empty">이 조건에는 무료 미리보기 글감이 없습니다. 다른 조건을 선택하거나 로그인하세요.</p>}
-            <LicenseGate onUnlock={() => setUnlocked(isUnlocked())} remaining={filtered.length - visible.length} freeRows={sample.size} boardLabel="오늘의 글감" />
+            <LicenseGate onUnlock={() => setUnlocked(isUnlocked())} remaining={filtered.length - visible.length} freeRows={sample.size} boardLabel="오늘의 뉴스 글감" />
         </>}
     </section>;
 }

@@ -52,7 +52,7 @@ const TABS = [
     { id: 'adsense', label: '애드센스 고수 벤치마크', short: '애드센스', icon: '◈' },
     { id: 'seasonal', label: '시즌별 키워드 모음', short: '시즌 키워드', icon: '◷' },
     { id: 'picks', label: '오늘의 네이버 추천키워드', short: '추천키워드', icon: 'N' },
-    { id: 'briefs', label: '오늘의 글감', short: '글감', icon: '✎' },
+    { id: 'briefs', label: '오늘의 뉴스 글감', short: '뉴스 글감', icon: '✎' },
     { id: 'analyze', label: '키워드 분석', short: '키워드 분석', icon: '◎' },
     // 글 한 편 유입 설계실(2026-10-06 4차) — 사이트만으로 ①~④, 앱 설계가 있으면 덧붙인다.
     { id: 'plan', label: '글 한 편 유입 설계실', short: '설계실', icon: '✚' },

@@ -30,7 +30,7 @@ const LEWORD_SHOTS: BandShot[] = [
     { label: '홈판 소재 · 제목', src: '/images/leword/product/homefeed.webp', mobileSrc: '/images/leword/product/m/homefeed.webp', alt: 'LEWORD 리더남 홈판 추천 소재 · 제목 화면', caption: '리더남 홈판 추천 소재 · 제목 · 실제 화면' },
     { label: '키워드 분석', src: '/images/leword/product/analyzer.webp', mobileSrc: '/images/leword/product/m/analyzer.webp', alt: 'LEWORD 키워드 분석 화면 — 검색량 · 블로그 문서수', caption: '키워드 분석 · 실제 화면' },
     { label: '글 한 편 설계', src: '/images/leword/product/post-plan.webp', mobileSrc: '/images/leword/product/m/post-plan.webp', alt: 'LEWORD 글 한 편 유입 설계실 화면', caption: '글 한 편 유입 설계실 · 실제 화면' },
-    { label: '오늘의 글감', src: '/images/leword/product/briefs.webp', mobileSrc: '/images/leword/product/m/briefs.webp', alt: 'LEWORD 오늘의 글감 화면', caption: '오늘의 글감 · 실제 화면' },
+    { label: '오늘의 뉴스 글감', src: '/images/leword/product/briefs.webp', mobileSrc: '/images/leword/product/m/briefs.webp', alt: 'LEWORD 오늘의 뉴스 글감 화면', caption: '오늘의 뉴스 글감 · 실제 화면' },
 ];
 
 const NAVER_SHOTS: BandShot[] = [

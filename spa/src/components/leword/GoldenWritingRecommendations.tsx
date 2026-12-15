@@ -46,7 +46,7 @@ export default function GoldenWritingRecommendations({ rows, currentRows, freeNa
         </div>
         {lockedRecommendations > 0 && <p style={{ padding: 16, borderRadius: 14, background: 'var(--lw-surface)' }}>★ 작성 추천 {lockedRecommendations}개는 라이선스 등록 후 확인할 수 있습니다.</p>}
         {currentRows.length > 0 && <label style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: 12, marginTop: 24 }}>조사 후보의 우선 분야 <select value={preferred} onChange={event => setPreferred(event.target.value)} style={{ color: 'var(--lw-text)', background: 'var(--lw-surface)', border: '1px solid var(--lw-line)', padding: '8px 16px', borderRadius: 10 }}><option value="경제·지원금">경제·지원금 (기본)</option>{categories.filter(topic => topic !== '경제·지원금').map(topic => <option key={topic} value={topic}>{topic}</option>)}</select><span style={{ fontSize: 13, color: 'var(--lw-text-secondary)' }}>선택 분야를 약 70% 우선 배치 · 후보가 있는 만큼 표시</span></label>}
-        {candidates.length > 0 && <div style={{ marginTop: 24 }}><h3 style={{ fontSize: 17, marginBottom: 8 }}>최신 조사 후보 · {candidates.length}개</h3><p style={{ color: 'var(--lw-text-secondary)', fontSize: 13 }}>오늘의 글감에서 가져온 후보입니다. 추가 확인 항목을 해결하기 전에는 작성 추천으로 표시하지 않습니다.</p>
+        {candidates.length > 0 && <div style={{ marginTop: 24 }}><h3 style={{ fontSize: 17, marginBottom: 8 }}>최신 조사 후보 · {candidates.length}개</h3><p style={{ color: 'var(--lw-text-secondary)', fontSize: 13 }}>오늘의 뉴스 글감에서 가져온 후보입니다. 추가 확인 항목을 해결하기 전에는 작성 추천으로 표시하지 않습니다.</p>
             <div style={{ display: 'grid', gap: 12 }}>{candidates.filter(row => canReadGoldenWriting(row, unlocked, freeNames)).map(row => {
 
                 const assessment = assessGoldenEditorial(row, now);
