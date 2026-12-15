@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T06:05:36.260Z",
+ "builtAt": "2026-12-15T06:15:39.471Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 7,
  "candidates": [
   {
    "keyword": "11월 서울 주택가격 상승률",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 34,
-   "recent20": 4,
-   "press": 30,
+   "articles90": 35,
+   "recent20": 3,
+   "press": 31,
    "firstArticleAt": "2026-12-15T04:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "1월 서울 주택가격 상승률 0.45%...넉 달째 둔화",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-15T06:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447070?sid=101"
+    },
     {
      "title": "11월 서울 주택 매매가 0.45%↑…강남3구 약세에 4개월 연속 둔화",
      "press": "m-i.kr",
@@ -33,44 +39,6 @@
      "press": "queen.co.kr",
      "publishedAt": "2026-12-15T05:56:00.000Z",
      "link": "http://www.queen.co.kr/news/articleView.html?idxno=467986"
-    },
-    {
-     "title": "서울 주택값 0.45% 올라…넉 달째 상승 폭 둔화",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-15T05:54:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3782635"
-    }
-   ]
-  },
-  {
-   "keyword": "모두의 AI 이음큐브 사용하기",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 27,
-   "recent20": 6,
-   "press": 26,
-   "firstArticleAt": "2026-12-15T04:40:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "KT, '이음큐브' 정식 출시…\"TV·전화로 '누구나 AI 이용가능\"",
-     "press": "megaeconomy.co.kr",
-     "publishedAt": "2026-12-15T06:04:00.000Z",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065592945899504"
-    },
-    {
-     "title": "'모두의AI ' 나도 써보자…관심 폭발에 서비스 차질도",
-     "press": "smedaily.co.kr",
-     "publishedAt": "2026-12-15T05:58:00.000Z",
-     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367541"
-    },
-    {
-     "title": "'모두의 AI' 3종 써보니…접근성 높였지만 기존 AI 대체엔 아쉬워",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-15T05:54:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612141258371173d7a510102_1"
     }
    ]
   },
@@ -79,30 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 1,
-   "press": 18,
-   "firstArticleAt": "2026-12-15T04:40:00.000Z",
+   "articles90": 20,
+   "recent20": 5,
+   "press": 20,
+   "firstArticleAt": "2026-12-15T04:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "늘어난 ‘나홀로 가구’ 10명 중 8명은 노인…기초수급 1인가구 150만 시...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-15T05:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692996?sid=101"
+     "title": "1인 가구 824만…70세 이상 비중 첫 20% 돌파",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-15T06:14:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124941"
     },
     {
-     "title": "1인 세대 824만 시대... 5명 중 1명은 70세 이상",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-15T05:44:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890771"
+     "title": "1인 가구 824만 돌파… '나 홀로' 70세 이상 첫 20% 넘겼다",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-15T06:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195562?sid=101"
     },
     {
-     "title": "1인 가구 824만 시대, 고령화 속 팍팍한 살림살이",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-15T05:44:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457672"
+     "title": "1인가구 824만가구·전체의 36.6% 역대 최고...남성은 30대·여성은 70세...",
+     "press": "wikileaks-kr.org",
+     "publishedAt": "2026-12-15T06:10:00.000Z",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196344"
+    }
+   ]
+  },
+  {
+   "keyword": "영등포 시내버스 추돌 사고",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 21,
+   "recent20": 6,
+   "press": 19,
+   "firstArticleAt": "2026-12-15T05:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "영등포서 시내버스 8중 추돌사고…오토바이 운전자 사망(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-15T06:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016500461?sid=102"
+    },
+    {
+     "title": "[속보]영등포청과시장 사거리서 8중 추돌…60대 오토바이 운전자 심정지",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-15T06:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005619531?sid=102"
+    },
+    {
+     "title": "영등포 사거리서 버스 다중 추돌…오토바이 운전자 중태",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-15T06:08:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261215512772?OutUrl=naver"
     }
    ]
   },
@@ -113,61 +113,29 @@
     "nate"
    ],
    "articles90": 28,
-   "recent20": 7,
-   "press": 17,
-   "firstArticleAt": "2026-12-15T04:36:00.000Z",
+   "recent20": 8,
+   "press": 14,
+   "firstArticleAt": "2026-12-15T04:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "통합 LCC에 맞서는 이스타항공···조중석 대표 \"3년 내 판가름 날 것\"",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-15T06:04:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162523"
-    },
-    {
-     "title": "신규 유니폼 입은 이스타항공 승무원",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-15T05:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009346282?sid=101"
-    },
-    {
-     "title": "이스타항공의 신규 리버리 1호기 공개합니다",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-15T05:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009346271?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "영등포 시내버스 추돌 사고",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 16,
-   "recent20": 5,
-   "press": 16,
-   "firstArticleAt": "2026-12-15T05:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울 영등포서 시내버스 등 8중 추돌사고‥1명 심정지·2명 부상",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-15T05:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542265?sid=102"
-    },
-    {
-     "title": "영등포서 시내버스 8중 추돌사고…오토바이 운전자 심정지",
+     "title": "이것이 이스타항공 신규 유니폼",
      "press": "sedaily.com",
-     "publishedAt": "2026-12-15T05:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004693001?sid=102"
+     "publishedAt": "2026-12-15T06:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004693016?sid=102"
     },
     {
-     "title": "영등포 시내버스 8중 추돌 … 1명 심정지",
-     "press": "safetimes.co.kr",
-     "publishedAt": "2026-12-15T05:54:00.000Z",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248606"
+     "title": "이스타항공 신규 리버리 1호기와 신규 유니폼 공개",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-15T06:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004693015?sid=102"
+    },
+    {
+     "title": "이스타항공 신규 유니폼과 리버리 1호기 내부 공개",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-15T06:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004693013?sid=102"
     }
    ]
   },
@@ -176,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-15T04:42:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-15T04:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -209,7 +177,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-15T04:46:00.000Z",
    "exclusive": false,
@@ -228,10 +196,10 @@
      "link": "https://n.news.naver.com/mnews/article/437/0000525660?sid=103"
     },
     {
-     "title": "듄3-둠스데이 내일 동시개봉",
+     "title": "어벤져스 둠스데이 내일 개봉",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-15T04:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/001/0016500048"
+     "link": "https://m.entertain.naver.com/article/001/0016500047"
     }
    ]
   }
