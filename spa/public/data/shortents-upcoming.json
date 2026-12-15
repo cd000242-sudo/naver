@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T04:24:58.973Z",
+ "builtAt": "2026-12-15T04:35:01.651Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 6,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "조희대 탄핵심판 대리인",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-15T03:01:00.000Z",
+   "articles90": 16,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-15T03:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -29,7 +29,7 @@
      "link": "https://n.news.naver.com/mnews/article/449/0000370786?sid=115"
     },
     {
-     "title": "이종석 전 헌재소장 “탄핵, 선 넘었다”…조희대 직접 출석 여부 주목",
+     "title": "‘조희대 대리인’ 이종석 전 헌재소장 “탄핵, 선 넘었다”…조 대법원...",
      "press": "khan.co.kr",
      "publishedAt": "2026-12-15T04:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003489096?sid=102"
@@ -43,76 +43,263 @@
    ]
   },
   {
-   "keyword": "국무회의 주재 한성숙",
+   "keyword": "하이닉스",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-15T02:56:00.000Z",
+   "articles90": 12,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-15T03:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘경력 과장 논란’ 한준호, 첫 국무회의 참석 “무거운 책임감”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-15T04:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001891338?sid=100"
+     "title": "코스피, 4%대 하락에 5000선 아래로...삼성전자 3%, SK하이닉스 5.5% 급락",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-15T04:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015464?sid=101"
     },
     {
-     "title": "한준호, 국무회의 첫 참석…“국민 모두의 성장 시대 만들 것”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-15T04:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211759?sid=102"
+     "title": "SK하이닉스, 일본 반도체 공장 신설 검토…글로벌 AI 메모리 생산망 확...",
+     "press": "koreaittimes.com",
+     "publishedAt": "2026-12-15T04:26:00.000Z",
+     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160153"
     },
     {
-     "title": "한준호, 첫 국무회의 참석…\"국민 성장 시대 만드는 데 최선 다할 것\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-15T04:08:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095312"
+     "title": "[속보]\"개미 다죽겠네\"…삼성전자 시총 장중 1천조원 붕괴, SK하이닉스도...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-15T04:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001045946?sid=101"
     }
    ]
   },
   {
-   "keyword": "고딩형사 윤경호, 김혜윤의 감동 케미",
+   "keyword": "고딩형사 윤경호, 47세에 19세 연기",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-15T02:58:00.000Z",
+   "articles90": 12,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-15T03:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "19살 연기한 윤경호 \"콤플렉스였던 노안, 선물로 돌아왔죠\"",
-     "press": "yna.co.kr",
+     "title": "‘47세’ 윤경호, ‘19세’ 아역배우 됐다…‘고딩형사’로 데뷔 20년 만...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-15T04:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001287847"
+    },
+    {
+     "title": "노안으로 주연 꿰찬 윤경호·동안으로 잠입한 김혜윤…콤플렉스의 재발...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-15T04:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001155073"
+    },
+    {
+     "title": "\"아역 윤경호, 액션배우 김혜윤\"…'고딩형사', 반전 코미디 (보고회)",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-15T04:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000133247"
+    }
+   ]
+  },
+  {
+   "keyword": "강유정 문체부 장관",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-15T03:06:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강유정 장관, 백범 김구 선생 묘역 참배",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T04:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014384239?sid=100"
+    },
+    {
+     "title": "김미 백범김구기념관장과 이동하는 강유정 문체부 장관",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T04:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014384238?sid=100"
+    },
+    {
+     "title": "방명록 작성하는 강유정 장관",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T04:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014384240?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "에버랜드 쌍둥이 판다",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-15T03:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“1258일간 고마웠어”…에버랜드 쌍둥이 판다 ‘루이·후이바오’ 눈물...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-15T04:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/468/0001287848?sid=103"
+    },
+    {
+     "title": "[속보] “루이, 후이 잘가렴”…언니 푸바오 이어 중국 가는 쌍둥이 판...",
+     "press": "kookje.co.kr",
      "publishedAt": "2026-12-15T04:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016499964?sid=103"
+     "link": "https://n.news.naver.com/mnews/article/658/0000164002?sid=104"
     },
     {
-     "title": "［현장］‘고딩형사’ 윤경호X김혜윤, 나이 뒤바뀐 공조..“새해 선물 ...",
-     "press": "breaknews.com",
+     "title": "에버랜드, 쌍둥이 판다 ‘루이·후이바오’ 환송식",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-15T04:02:00.000Z",
+     "link": "https://www.naeil.com/news/read/612385?ref=naver"
+    }
+   ]
+  },
+  {
+   "keyword": "조작기소 특검 기록 요청",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-15T03:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조작기소 특검, 檢미래위 진상조사단에 사건 기록 요청",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-15T04:28:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261215509789?OutUrl=naver"
+    },
+    {
+     "title": "조작기소 특검, 검찰미래위 진상조사단에 기록 송부 요청",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-15T04:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410653?sid=102"
+    },
+    {
+     "title": "조작기소 특검, 검찰미래위 진상조사단에 사건 기록 송부 요청",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-15T03:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015460?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "장윤기 케이블타이 공방",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-15T03:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"형량 무겁다\" 반성문 내겠다는 장윤기… 유족은 사형 선고 호소",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-15T04:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971491?sid=102"
+    },
+    {
+     "title": "'여고생 살해' 장윤기 항소심…케이블타이 '공방'(종합)",
+     "press": "newsis.com",
      "publishedAt": "2026-12-15T03:54:00.000Z",
-     "link": "http://www.breaknews.com/1260163"
+     "link": "https://n.news.naver.com/mnews/article/003/0014384148?sid=102"
     },
     {
-     "title": "[Y현장] '고딩형사' 윤경호 \"김혜윤과 호흡? 천군만마를 얻은 기분\"",
-     "press": "star.ytn.co.kr",
-     "publishedAt": "2026-12-15T03:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/052/0002446982"
+     "title": "\"납치·결박용 도구\" vs \"쓸 생각 없었다\"…여고생 살해 장윤기, 항소심...",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-15T03:53:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093624"
+    }
+   ]
+  },
+  {
+   "keyword": "파리의 한국 미술가들",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-15T03:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "파리로 간 한국 미술가들, 낯선 도시에서 찾은 예술의 길",
+     "press": "nc.press",
+     "publishedAt": "2026-12-15T04:07:00.000Z",
+     "link": "https://www.nc.press/news/articleView.html?idxno=633366"
+    },
+    {
+     "title": "파리로 건너간 한국 미술가들의 삶과 예술",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-15T03:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016499850?sid=103"
+    },
+    {
+     "title": "파리로 간 한국 미술가들의 작품들",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-15T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016499843?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1630,
-  "matched": 717,
-  "avgLeadMin": 660,
+  "flagged": 1635,
+  "matched": 721,
+  "avgLeadMin": 659,
   "recent": [
+   {
+    "keyword": "황보라 성동일 결혼식춤",
+    "hitKeyword": "황보라 결혼식 사진",
+    "hitAt": "2026-12-15T13:30:00+09:00",
+    "leadMin": 1085
+   },
+   {
+    "keyword": "송은이 CCTV 제출",
+    "hitKeyword": "송은이 카페 CCTV 제출",
+    "hitAt": "2026-12-15T13:30:00+09:00",
+    "leadMin": 280
+   },
+   {
+    "keyword": "서울 이랜드, 김도균 감독과 결별",
+    "hitKeyword": "서울 이랜드 감독 결별",
+    "hitAt": "2026-12-15T13:30:00+09:00",
+    "leadMin": 116
+   },
+   {
+    "keyword": "이랜드, 김도균 감독과 결별",
+    "hitKeyword": "서울 이랜드 감독 결별",
+    "hitAt": "2026-12-15T13:30:00+09:00",
+    "leadMin": 85
+   },
    {
     "keyword": "모두의 AI 오늘 서비스 시작",
     "hitKeyword": "모두의 AI 첫날 오류",
@@ -148,30 +335,6 @@
     "hitKeyword": "G20 서방 균열",
     "hitAt": "2026-12-15T12:30:00+09:00",
     "leadMin": 25
-   },
-   {
-    "keyword": "여친 지인 살해 50대",
-    "hitKeyword": "50대 여성 2명 살해",
-    "hitAt": "2026-12-15T12:30:00+09:00",
-    "leadMin": 25
-   },
-   {
-    "keyword": "다카이치 G20 중국 비판",
-    "hitKeyword": "G20 서방 균열",
-    "hitAt": "2026-12-15T12:30:00+09:00",
-    "leadMin": 15
-   },
-   {
-    "keyword": "카트라이더",
-    "hitKeyword": "카트라이더 테스트 모집",
-    "hitAt": "2026-12-15T12:00:00+09:00",
-    "leadMin": 36
-   },
-   {
-    "keyword": "청담동",
-    "hitKeyword": "청담동 배달 감시 논란",
-    "hitAt": "2026-12-15T11:30:00+09:00",
-    "leadMin": 76
    }
   ]
  }
