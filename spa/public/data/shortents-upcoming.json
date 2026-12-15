@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T23:01:15.665Z",
+ "builtAt": "2026-12-15T23:11:18.748Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,174 +15,84 @@
    "sources": [
     "nate"
    ],
-   "articles90": 63,
-   "recent20": 14,
-   "press": 42,
-   "firstArticleAt": "2026-12-15T21:33:00.000Z",
+   "articles90": 62,
+   "recent20": 11,
+   "press": 40,
+   "firstArticleAt": "2026-12-15T21:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[서대문 빌라 화재] 심정지 20대 여성 2명 맥박 회복",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-15T23:00:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1183599"
+     "title": "새벽 서울 남가좌동 빌라서 화재...20대 여성 2명 심정지 상태로 이송",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-15T23:10:00.000Z",
+     "link": "https://www.insight.co.kr/news/586310"
     },
     {
-     "title": "[속보]서대문구 주택서 불…20대 여성 2명 심정지 상태로 병원에 옮겨졌...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-15T22:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001238249?sid=102"
-    },
-    {
-     "title": "서대문구 빌라 화재로 20대 7명 부상…심정지 2명 자발순환 회복",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-15T22:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006426046?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "G20 정상회의 참석",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 31,
-   "recent20": 9,
-   "press": 22,
-   "firstArticleAt": "2026-12-15T22:03:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "G20 '도럴 선언' 채택…李대통령, 시진핑에 한반도 평화 역할 당부",
+     "title": "서울 서대문 빌라 화재로 9명 구조…심정지 20대 여성 2명 맥박 회복",
      "press": "newsian.co.kr",
-     "publishedAt": "2026-12-15T22:56:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103292"
+     "publishedAt": "2026-12-15T23:10:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103294"
     },
     {
-     "title": "G20 정상회의서 포착된 美·러 '화기애애 만찬'… 유럽 분노 속 외교적 ...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-15T22:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005619834?sid=104"
-    },
-    {
-     "title": "G20 선언문 서명 거부한 룰라, 시진핑과는 경제협력 논의",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-15T22:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006426039?sid=104"
+     "title": "서대문구 주택 화재로 2명 심정지…韓총리 \"인명구조 최선\" 긴급지시",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-15T23:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005856973?sid=100"
     }
    ]
   },
   {
-   "keyword": "한미 국방장관 회담",
+   "keyword": "날씨",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-15T21:57:00.000Z",
+   "articles90": 20,
+   "recent20": 8,
+   "press": 17,
+   "firstArticleAt": "2026-12-15T21:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강신철 “한미동맹 새롭게 도약”…헤그세스 “동맹 현대화로 어느 때보...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-15T23:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003770143?sid=104"
+     "title": "[날씨] 오늘 전국 대부분 비… 제주 최대 60㎜ 강원산지엔 눈",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-15T23:10:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087146"
     },
     {
-     "title": "강신철 \"한미동맹 새 출발해야\"…헤그세스 \"동맹 현대화 노력\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-15T22:52:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031526"
+     "title": "[오늘 날씨] 오후부터 전국 비⋯강원 산지 15㎝ 이상 눈",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-15T23:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001084362?sid=103"
     },
     {
-     "title": "강신철 “한미동맹, 새롭게 도약” 헤그세스 “동맹 현대화”…한미국...",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-15T22:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001891549?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "모두의 AI 출시",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-15T21:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'모두의 AI' 직접 써 보니···전화 한 통 거는데 15분 걸렸다",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-15T23:00:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504627"
-    },
-    {
-     "title": "카톡 AI '톡톡박사' 써 보니…서류 발급은 간편, 환각은 한계",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-15T22:58:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732044"
-    },
-    {
-     "title": "[모두의 AI]'똑똑한 비서' 되려면…공공 연결 관건",
-     "press": "news.bizwatch.co.kr",
-     "publishedAt": "2026-12-15T22:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/648/0000053559?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "이상민 이혜영 40억 공방",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-15T21:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "고영욱, '이상민 전처' 이혜영 공개 응원..40억 빚 공방에 \"고생 많았네...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-15T22:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495655"
-    },
-    {
-     "title": "\"40억 빚?\" 반박한 이상민...신동엽 \"이혜영 오니 숨던데?\" 과거 대기실...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-15T22:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005619833?sid=103"
-    },
-    {
-     "title": "이혜영·이상민 40억원대 채무 공방, 방송가는 책임 없나? [홍동희 시선...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-15T22:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001150323"
+     "title": "[날씨] 전국 다시 겨울비, 강원 산지도 폭설…주말 영하권 추위",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-15T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936708?sid=103"
     }
    ]
   },
   {
    "keyword": "운전석 비운 자율주행택시",
    "sources": [
-    "signal.bz",
     "nate"
    ],
    "articles90": 8,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-15T21:38:00.000Z",
+   "firstArticleAt": "2026-12-15T21:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[포토] 국내 최초 '운전석 비운 자율주행택시'",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-15T23:02:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328336/?sc=Naver"
+    },
     {
      "title": "운전자 없는 '자율주행 택시'…'레벨4' 서울서 첫 운행",
      "press": "news.sbs.co.kr",
@@ -194,22 +104,78 @@
      "press": "etnews.com",
      "publishedAt": "2026-12-15T22:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/030/0003497371?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "김정관 추가 투자 타당성 논의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-15T21:49:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미 \"10조 원 더 보내라\"‥김정관 긴급 방미",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-15T22:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542437?sid=100"
     },
     {
-     "title": "[포토] 국내 첫 레벨4 무인 자율주행택시 시동",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-15T22:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003497369?sid=103"
+     "title": "김정관 “15% 관세 유지가 대미 투자 전제”…추가 납입 요구 근거 따진...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-15T22:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002837065?sid=104"
+    },
+    {
+     "title": "美 76억불 추가 송금 요구에...김정관 “근거·타당성 논의”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-15T21:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004693255?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1660,
-  "matched": 759,
-  "avgLeadMin": 764,
+  "flagged": 1657,
+  "matched": 761,
+  "avgLeadMin": 758,
   "recent": [
+   {
+    "keyword": "아이유 1월 4일 정규 6집 발매",
+    "hitKeyword": "아이유 허남준 입맞춤",
+    "hitAt": "2026-12-16T08:00:00+09:00",
+    "leadMin": 1370
+   },
+   {
+    "keyword": "아이유 정규 6집 발매",
+    "hitKeyword": "아이유 허남준 입맞춤",
+    "hitAt": "2026-12-16T08:00:00+09:00",
+    "leadMin": 1350
+   },
+   {
+    "keyword": "G20 정상회의 참석",
+    "hitKeyword": "G20 정상회의 분열",
+    "hitAt": "2026-12-16T08:00:00+09:00",
+    "leadMin": 19
+   },
+   {
+    "keyword": "모두의 AI 출시",
+    "hitKeyword": "모두의 AI 첫날 반응",
+    "hitAt": "2026-12-16T08:00:00+09:00",
+    "leadMin": 19
+   },
+   {
+    "keyword": "이상민 이혜영 40억 공방",
+    "hitKeyword": "이상민 이혜영 빚 공방",
+    "hitAt": "2026-12-16T08:00:00+09:00",
+    "leadMin": 19
+   },
    {
     "keyword": "이재명 듣는 트럼프 발언",
     "hitKeyword": "시진핑 트럼프 반격",
@@ -239,36 +205,6 @@
     "hitKeyword": "12월 16일 운세",
     "hitAt": "2026-12-16T06:30:00+09:00",
     "leadMin": 2579
-   },
-   {
-    "keyword": "경주한수원 WK리그 MVP",
-    "hitKeyword": "메시 3연속 MVP",
-    "hitAt": "2026-12-16T06:00:00+09:00",
-    "leadMin": 7859
-   },
-   {
-    "keyword": "어벤져스: 둠스데이",
-    "hitKeyword": "어벤져스 둠스데이 개봉",
-    "hitAt": "2026-12-16T06:00:00+09:00",
-    "leadMin": 5487
-   },
-   {
-    "keyword": "어벤져스 둠스데이",
-    "hitKeyword": "어벤져스 둠스데이 개봉",
-    "hitAt": "2026-12-16T06:00:00+09:00",
-    "leadMin": 3867
-   },
-   {
-    "keyword": "허훈 2라운드 MVP",
-    "hitKeyword": "메시 3연속 MVP",
-    "hitAt": "2026-12-16T06:00:00+09:00",
-    "leadMin": 2317
-   },
-   {
-    "keyword": "허훈 2라운드 MVP 수상",
-    "hitKeyword": "메시 3연속 MVP",
-    "hitAt": "2026-12-16T06:00:00+09:00",
-    "leadMin": 2297
    }
   ]
  }
