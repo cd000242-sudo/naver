@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T22:00:53.570Z",
+ "builtAt": "2026-12-15T22:10:57.103Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,12 +8,44 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "李대통령, 시진핑과 16분 회동",
+   "keyword": "운전석 비운 자율주행택시",
    "sources": [
     "nate"
+   ],
+   "articles90": 26,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-15T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "무인 자율주행택시 운행 시작...차보험 시험대",
+     "press": "fins.co.kr",
+     "publishedAt": "2026-12-15T21:56:00.000Z",
+     "link": "http://www.fins.co.kr/news/articleView.html?idxno=110985"
+    },
+    {
+     "title": "‘운전석 비운’ 자율주행 택시 국내 첫 운행",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-15T21:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012314074?sid=102"
+    },
+    {
+     "title": "[르포] 텅 빈 운전석, 혼자 움직이는 핸들…국내최초 자율주행택시 타보...",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-15T21:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001891543?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "李대통령, 시진핑 회동 16분",
+   "sources": [
+    "signal.bz"
    ],
    "articles90": 10,
    "recent20": 0,
@@ -43,49 +75,23 @@
    ]
   },
   {
-   "keyword": "운전석 비운 자율주행택시",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 25,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-15T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘운전석 비운’ 자율주행 택시 국내 첫 운행",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-15T21:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012314074?sid=102"
-    },
-    {
-     "title": "[르포] 텅 빈 운전석, 혼자 움직이는 핸들…국내최초 자율주행택시 타보...",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-15T21:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001891543?sid=102"
-    },
-    {
-     "title": "[르포] \"운전기사가 없네?\"…운전석 비운 '레벨4 자율주행택시' 타보니",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-15T21:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261215093404086"
-    }
-   ]
-  },
-  {
    "keyword": "겨울비 강원 15㎝",
    "sources": [
     "nate"
    ],
    "articles90": 6,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-15T20:35:00.000Z",
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-15T20:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "오늘 수도권에 또 겨울비…내일은 눈으로 바뀌어 최대 3㎝ 쌓이는 곳도",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-15T22:10:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1183586"
+    },
     {
      "title": "전국에 겨울비…강원 북부 산지 15㎝ 이상 폭설(종합)",
      "press": "news1.kr",
@@ -97,21 +103,47 @@
      "press": "news.tvchosun.com",
      "publishedAt": "2026-12-15T21:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000657646?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "천천히 강렬하게",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-15T21:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'천천히 강렬하게' 노희경, 공유 연기 처음엔 만족 못 했나…\"처음 그린...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-15T22:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002090307"
     },
     {
-     "title": "[날씨클릭] 전국 다시 겨울비…강원 산간 15㎝ 무거운 습설",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-15T21:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936688?sid=103"
+     "title": "'천천히 강렬하게'에만 있나…어른들 몰입시킨 아역 배우, 지상파 3사에...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-15T22:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000789139"
+    },
+    {
+     "title": "‘폭싹’에 염혜란 있었다면…‘천천히 강렬하게’엔 이하늬가 있다 [줌...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-15T21:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546947"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1658,
-  "matched": 757,
-  "avgLeadMin": 765,
+  "flagged": 1656,
+  "matched": 756,
+  "avgLeadMin": 766,
   "recent": [
    {
     "keyword": "12월 14일",
