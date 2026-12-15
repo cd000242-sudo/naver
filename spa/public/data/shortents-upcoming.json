@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T16:28:46.117Z",
+ "builtAt": "2026-12-15T16:38:49.791Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,41 +11,74 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "박상용 검사 면직",
+   "keyword": "LG이노텍, 반도체 3조 투자",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 6,
+   "articles90": 3,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-15T15:01:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-15T15:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "법무부, 박상용 검사직 박탈… 李 공소취소 수순",
+     "title": "[종목 브리핑] LG이노텍, FC-BGA 국내 증설에 1조492억원",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-12-15T16:16:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=423053"
+    },
+    {
+     "title": "LG이노텍, AI 반도체 기판에 3조 투자… 국내와 베트남에 신규 생산 시설...",
      "press": "chosun.com",
-     "publishedAt": "2026-12-15T15:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015629?sid=102"
+     "publishedAt": "2026-12-15T15:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015574?sid=105"
     },
     {
-     "title": "‘면직’ 박상용 검사, “대통령 범죄 면죄부 시도, 절대 굴하지 않을 ...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-15T15:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064706?sid=102"
+     "title": "LG이노텍, 반도체 기판 생산에 3조 투자… “AI수요 급증에 발맞춰 중장...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-15T15:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003770066?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "대법원장 탄핵 반대 집회",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-15T15:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘탄핵 찬성’ 서울대 회견… 15학번 좌파단체 활동가·79학번 졸업생이...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-15T15:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015626?sid=102"
     },
     {
-     "title": "'대북송금 수사' 박상용 검사 면직…\"법치 짓밟아\"",
+     "title": "'탄핵 비판' 대학생 거리로…일부선 '지지' 시위",
      "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-15T15:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410781?sid=102"
+     "publishedAt": "2026-12-15T15:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410778?sid=102"
+    },
+    {
+     "title": "[사설] ‘탄핵 반대’ 민심에 음모론과 홍보로 맞선다는 말기적 징후",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-15T15:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015560?sid=110"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1659,
+  "flagged": 1661,
   "matched": 753,
   "avgLeadMin": 741,
   "recent": [
