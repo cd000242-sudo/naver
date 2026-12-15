@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T03:14:36.787Z",
+ "builtAt": "2026-12-15T03:24:40.057Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,206 +8,44 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 1,
  "candidates": [
   {
-   "keyword": "조희대 탄핵소추단 서영교",
+   "keyword": "윤경호 고등학생 연기",
    "sources": [
-    "signal.bz",
-    "nate"
+    "daum"
    ],
-   "articles90": 40,
-   "recent20": 4,
-   "press": 32,
-   "firstArticleAt": "2026-12-15T01:48:00.000Z",
+   "articles90": 70,
+   "recent20": 12,
+   "press": 27,
+   "firstArticleAt": "2026-12-15T02:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "범여권 '탄핵소추단' 구성…국민의힘 \"연성 내란\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-15T03:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410640?sid=100"
+     "title": "'고딩형사' 김혜윤 \"윤경호 선배가 출연한다고 해서 대본도 안 보고 결...",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-15T03:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000328701"
     },
     {
-     "title": "범여권 탄핵소추단 구성‥국힘은 연일 장외투쟁",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-15T03:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542225?sid=100"
+     "title": "'고딩형사' 윤경호 \"47살에 19살 연기, 나도 이게 말이 되나 싶었다\"",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-15T03:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000328700"
     },
     {
-     "title": "범여권 5당 조희대 대법원장 탄핵소추단 10명 구성, 단장 서영교 간사 박...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-15T03:02:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454494"
-    }
-   ]
-  },
-  {
-   "keyword": "원내대책회의 한병도 원내대표",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 24,
-   "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-15T01:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한병도 “국민의힘 대상 회의방해죄·의장모욕죄 등 위반 여부 검토” ...",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-15T02:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370779?sid=100"
-    },
-    {
-     "title": "한병도 “무분별한 인신공격 청문제도 개선할 것”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-15T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003709004?sid=100"
-    },
-    {
-     "title": "한병도 \"무분별한 인신공격으로 청문회 취지 훼손…제도 점검\"",
-     "press": "news.cpbc.co.kr",
-     "publishedAt": "2026-12-15T02:22:00.000Z",
-     "link": "https://news.cpbc.co.kr/article/1177684?division=NAVER"
-    }
-   ]
-  },
-  {
-   "keyword": "소송",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-15T02:20:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "LIV 골프 선수들 2652억 소송…안병훈, 260억원 받을 수 있을까?",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-15T03:10:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/079/0004220335"
-    },
-    {
-     "title": "자녀 이름 내새워 부동산 빼돌린 고액체납자…국세청, 말소소송 통해 공...",
-     "press": "tfmedia.co.kr",
-     "publishedAt": "2026-12-15T03:00:00.000Z",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209769"
-    },
-    {
-     "title": "\"70억 배상\" 믿고 소송했더니 꼴랑 '24만원'…아파트 하자 소송의 민낯",
-     "press": "realty.chosun.com",
-     "publishedAt": "2026-12-15T02:56:00.000Z",
-     "link": "https://realty.chosun.com/site/data/html_dir/2026/12/15/2026121500909.html"
-    }
-   ]
-  },
-  {
-   "keyword": "2040 온실가스 감축 계획",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-15T01:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "2040년 온실가스 최대 80% 감축…산업·에너지 구조 대전환",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-15T02:48:00.000Z",
-     "link": "https://www.ajunews.com/view/20261215104956460"
-    },
-    {
-     "title": "2040년까지 온실가스 최대 80% 줄인다…순환경제·녹색대전환 추진",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-15T02:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005455471?sid=101"
-    },
-    {
-     "title": "2040년 온실가스 최대 80% 감축…탈탄소 전환 가속",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-15T02:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064555?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "다카이치 G20 중국 비판",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-15T02:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[마이애미 G20] 푸틴, 화상 연설 존재감…트럼프 성장 의제 가려",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014384035?sid=104"
-    },
-    {
-     "title": "다카이치, 시진핑 면전서 쓴소리…\"핵심광물 규제, 세계경제 위협\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-15T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005455469?sid=104"
-    },
-    {
-     "title": "美와는 중국 견제, 시진핑엔 악수…다카이치의 줄타기 외교",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-15T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004220308?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "이랜드, 김도균 감독과 결별",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-15T01:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오피셜] 끝내 승격의 꿈 이루지 못했다…서울 이랜드, 김도균 감독과 ...",
-     "press": "sportalkorea.com",
-     "publishedAt": "2026-12-15T02:12:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/139/0002257454"
-    },
-    {
-     "title": "'1부 승격 실패' K리그2 이랜드, 김도균 감독과 결별",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-15T01:56:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/055/0001410623"
-    },
-    {
-     "title": "‘1부 승격 실패’ 서울 이랜드, 김도균 감독과 3년 만에 결별",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-15T01:46:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660998"
+     "title": "'고딩형사' 윤경호 \"데뷔 24년 만에 타이틀롤…노안이 선물됐다\"",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-15T03:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000328699"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1630,
+  "flagged": 1631,
   "matched": 713,
   "avgLeadMin": 689,
   "recent": [
