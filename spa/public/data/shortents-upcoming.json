@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T18:49:37.785Z",
+ "builtAt": "2026-12-15T18:59:41.279Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "발언 이재명 대통령",
@@ -16,12 +16,18 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-15T17:20:00.000Z",
+   "firstArticleAt": "2026-12-15T17:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“상업적 타당성 우선” 李대통령 발언에도…트럼프, 알래스카 LNG 또 띄...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-15T18:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425969?sid=100"
+    },
     {
      "title": "李 발언 끝나자… 트럼프 \"Very nice\"",
      "press": "mt.co.kr",
@@ -33,12 +39,6 @@
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-15T17:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003709173?sid=100"
-    },
-    {
-     "title": "李대통령 \"잘 키운 모두아이, 열 끌로드 안부럽다\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-15T17:20:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449748"
     }
    ]
   }
