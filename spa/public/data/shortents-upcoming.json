@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T22:21:01.178Z",
+ "builtAt": "2026-12-15T22:31:04.794Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "한준호, 서대문 화재 진압 지시",
    "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 6,
-   "press": 16,
+   "articles90": 19,
+   "recent20": 4,
+   "press": 18,
    "firstArticleAt": "2026-12-15T21:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호 행안장관, 서대문구 주택 화재에 “인명구조·화재진압 총력”",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-15T22:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006426027?sid=102"
+    },
     {
      "title": "서울 서대문구 빌라서 새벽 화재20대 여성 2명 심정지",
      "press": "kmib.co.kr",
@@ -29,16 +35,10 @@
      "link": "https://n.news.naver.com/mnews/article/005/0001891547?sid=102"
     },
     {
-     "title": "서대문구 빌라서 불‥2명 심정지·3명 의식장애",
+     "title": "[속보] 서대문구 빌라서 불‥2명 심정지·3명 의식장애",
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-15T22:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001542440?sid=102"
-    },
-    {
-     "title": "서대문 빌라 화재 2명 심정지 … 한준호 장관 첫 '긴급 지시'",
-     "press": "safetimes.co.kr",
-     "publishedAt": "2026-12-15T22:14:00.000Z",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248636"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 31,
-   "recent20": 5,
-   "press": 10,
-   "firstArticleAt": "2026-12-15T21:00:00.000Z",
+   "articles90": 10,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-15T21:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-15T20:58:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-15T21:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
