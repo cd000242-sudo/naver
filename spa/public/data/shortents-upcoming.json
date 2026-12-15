@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T06:45:49.396Z",
+ "builtAt": "2026-12-15T07:37:00.151Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,172 +11,314 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "아파트서 배달기사 분신",
+   "keyword": "공공기관 청렴도 평가 결과",
    "sources": [
     "nate"
    ],
-   "articles90": 37,
-   "recent20": 8,
-   "press": 36,
-   "firstArticleAt": "2026-12-15T05:16:00.000Z",
+   "articles90": 70,
+   "recent20": 10,
+   "press": 47,
+   "firstArticleAt": "2026-12-15T06:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "청담동 아파트 앞 배달기사 분신 소동…오토바이 출입제한에 항의",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-15T06:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005778153?sid=102"
+     "title": "전남광주시 종합청렴도 4등급…체감도는 전국 최하위",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-15T07:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016500841?sid=100"
     },
     {
-     "title": "'오토바이 출입금지' 청담동 아파트서 배달기사 분신 시도…\"주차장 개...",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-15T06:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936495?sid=102"
+     "title": "포천시 종합청렴도 4등급→2등급…1년 만에 우수등급 회복",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-15T07:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136762?sid=102"
     },
     {
-     "title": "청담 아파트 앞에서 배달기사 분신 시도…'오토바이 출입통제' 항의 추...",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-15T06:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144406?sid=102"
+     "title": "장흥군, 종합청렴도 2년 연속 3등급",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-15T07:30:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3782853"
     }
    ]
   },
   {
-   "keyword": "이재준 NC 대표이사 선임",
+   "keyword": "한은 총재 물가 목표 2% 유지",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 43,
+   "recent20": 11,
+   "press": 41,
+   "firstArticleAt": "2026-12-15T06:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "신현송, 반도체 호황 온기 확산 안 된다면서도 … '물가 잡힐 때까지 긴...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-15T07:30:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550303.html"
+    },
+    {
+     "title": "[이슈PICK+] 한은 \"물가 상당기간 목표 수준 상회···2% 수렴까지 대응...",
+     "press": "todaykorea.co.kr",
+     "publishedAt": "2026-12-15T07:30:00.000Z",
+     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410376"
+    },
+    {
+     "title": "신현송 한은 총재 \"물가 목표 수준에 수렴한다는 확신 들 때까지 대응\"",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-15T07:28:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174145"
+    }
+   ]
+  },
+  {
+   "keyword": "영등포 시내버스 추돌 사고",
    "sources": [
     "signal.bz"
+   ],
+   "articles90": 40,
+   "recent20": 2,
+   "press": 22,
+   "firstArticleAt": "2026-12-15T06:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "버스가 갑자기 ‘쾅’…영등포 8중 추돌로 1명 사망 [현장영상]",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-15T07:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370816?sid=102"
+    },
+    {
+     "title": "영등포서 시내버스 8중 추돌사고…오토바이 운전자 사망",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-15T07:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016500803?sid=102"
+    },
+    {
+     "title": "서울 영등포서 시내버스 등 8중 추돌 … 70대 오토바이 운전자 사망",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-15T07:16:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550306.html"
+    }
+   ]
+  },
+  {
+   "keyword": "2026 스포츠영웅 헌액식",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 35,
+   "recent20": 6,
+   "press": 19,
+   "firstArticleAt": "2026-12-15T06:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'투혼의 상징' 고 최동원, 2026 대한민국 스포츠영웅 헌액",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-15T07:34:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/055/0001410697"
+    },
+    {
+     "title": "[프로야구] '무쇠팔' 故 최동원, 스포츠영웅 헌액...\"후배들 위해 목소리...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-15T07:27:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261215001106"
+    },
+    {
+     "title": "'무쇠팔' 최동원, 스포츠영웅 헌액",
+     "press": "busan.com",
+     "publishedAt": "2026-12-15T07:25:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/082/0001411944"
+    }
+   ]
+  },
+  {
+   "keyword": "코스피 5000선 붕괴",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-15T06:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "외국인 8거래일간 10.5조 팔았다…코스피 짓누르는 '셀 코리아'",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-15T07:22:00.000Z",
+     "link": "https://www.ajunews.com/view/20261215155456715"
+    },
+    {
+     "title": "코스피, 2%대 급락에 5000선 턱걸이...삼성전자 장중 시총 1000조 붕괴",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-15T07:20:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=514377"
+    },
+    {
+     "title": "외인 3조 '매도 폭탄' 증시 '쇼크'⋯코스피 5010선 턱걸이 마감",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-15T07:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001084221?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "노동자",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 12,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-15T06:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "노동자 사망사고 반복···HD현대중공업 '특별감독'",
+     "press": "mhj21.com",
+     "publishedAt": "2026-12-15T07:12:00.000Z",
+     "link": "https://www.mhj21.com/news/articleView.html?idxno=255325"
+    },
+    {
+     "title": "여성 노동자의 몸에 새겨진 경험을 의학의 언어로 기록하다",
+     "press": "kyosu.net",
+     "publishedAt": "2026-12-15T07:12:00.000Z",
+     "link": "https://www.kyosu.net/news/articleView.html?idxno=213822"
+    },
+    {
+     "title": "광진구, 한파 대비 이동노동자 쉼터 주말·공휴일도 상시 개방",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-15T07:03:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261215001053"
+    }
+   ]
+  },
+  {
+   "keyword": "문재인 뇌물 국민재판 무산",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-15T06:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "법원, 문재인 '뇌물 혐의' 국민참여재판 취소…이상직 희망 의사 철회",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-15T06:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000561961?sid=102"
+    },
+    {
+     "title": "법원, '뇌물 혐의' 문재인 국민참여재판 취소 … 일반재판으로 진행",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-15T06:52:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/15/2026121550284.html"
+    },
+    {
+     "title": "文 ‘뇌물 혐의’ 국민참여재판 무산…법원 “난해한 법리쟁점 많아”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-15T06:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003769955?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "대한민국 국무총리",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-15T06:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한국전력, 착한기부대상 국무총리 표창…공공기관 첫 수상",
+     "press": "thepowernews.co.kr",
+     "publishedAt": "2026-12-15T07:22:00.000Z",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=20261215161213206d16d784a7_7"
+    },
+    {
+     "title": "한전, 22년간 1250억원 기부…공공기관 최초 착한기부대상 국무총리 표...",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-15T06:44:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261215500864"
+    },
+    {
+     "title": "한 총리 \"'모두의 AI', 대한민국 주권 확보·AI 기본사회로 가는 첫걸음...",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-15T06:40:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044223"
+    }
+   ]
+  },
+  {
+   "keyword": "이스타항공 신규 리버리",
+   "sources": [
+    "signal.bz",
+    "nate"
    ],
    "articles90": 19,
-   "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-15T05:19:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재준 NC 다이노스 신임 대표이사 선임",
-     "press": "idomin.com",
-     "publishedAt": "2026-12-15T06:42:00.000Z",
-     "link": "https://www.idomin.com/news/articleView.html?idxno=2022289"
-    },
-    {
-     "title": "프로야구 NC, 5년 만에 대표이사 교체…이재준 NC 부사장 선임",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T06:38:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/003/0014384829"
-    },
-    {
-     "title": "프로야구 NC, 이재준 신임 대표이사 선임",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-15T06:37:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/052/0002447096"
-    }
-   ]
-  },
-  {
-   "keyword": "11월 서울 주택가격 상승률",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-15T05:20:00.000Z",
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-15T06:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "공시지가 평균 넘은 곳, 서울 하나뿐",
-     "press": "newskr.kr",
-     "publishedAt": "2026-12-15T06:42:00.000Z",
-     "link": "http://www.newskr.kr/news/articleView.html?idxno=108904"
+     "title": "[포토]새 단장한 이스타항공 신규 유니폼 공개",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-15T06:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425770?sid=101"
     },
     {
-     "title": "서울 아파트값, 작년 상승률 넘었다…전월세도 '껑충'",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-15T06:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549491?sid=101"
+     "title": "[포토]이것이 이스타항공 새 유니폼",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-15T06:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425768?sid=101"
     },
     {
-     "title": "11월 서울 주택값 상승률 0.45%로 둔화…서울·수도권 전월세는 강세",
-     "press": "whitepaper.co.kr",
-     "publishedAt": "2026-12-15T06:36:00.000Z",
-     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269755"
-    }
-   ]
-  },
-  {
-   "keyword": "1인 가구 824만",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-15T05:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "1인 가구 824만 역대 최고…70세 이상 비중 첫 20% 돌파",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-15T06:35:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093732"
-    },
-    {
-     "title": "1인가구 824만 시대…67%는 집 없고 절반은 연소득 3000만원 미만",
-     "press": "thepowernews.co.kr",
-     "publishedAt": "2026-12-15T06:26:00.000Z",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612151518216796de3f0aa1be_7"
-    },
-    {
-     "title": "1인가구 824만명 '역대 최대'···10명 중 2명 '70세 이상'",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-12-15T06:21:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645860"
-    }
-   ]
-  },
-  {
-   "keyword": "한은 총재 물가안정 설명회 참석",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-15T05:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신현송 한은 총재 \"소비자물가 상승률 2% 목표 유지\" [TF사진관]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-15T06:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561949?sid=101"
-    },
-    {
-     "title": "물가안정 목표 운영상황 점검 설명회 입장하는 신현송 한은 총재 [포토...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-15T06:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561931?sid=101"
-    },
-    {
-     "title": "물가안정목표 운영상황 점검 설명회 참석하는 신현송 한은 총재",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T05:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016500264?sid=101"
+     "title": "[포토]엔믹스, 새단장한 이스타항공을 소개합니다",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-15T06:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006425767?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1643,
-  "matched": 732,
-  "avgLeadMin": 695,
+  "flagged": 1650,
+  "matched": 734,
+  "avgLeadMin": 693,
   "recent": [
+   {
+    "keyword": "이재준 NC 대표이사 선임",
+    "hitKeyword": "NC 이재준 대표 선임",
+    "hitAt": "2026-12-15T16:30:00+09:00",
+    "leadMin": 54
+   },
+   {
+    "keyword": "아파트서 배달기사 분신",
+    "hitKeyword": "청담동 배달기사 분신",
+    "hitAt": "2026-12-15T16:30:00+09:00",
+    "leadMin": 44
+   },
    {
     "keyword": "이상민 14일 선고",
     "hitKeyword": "이상민 이혜영 빚 공방",
@@ -224,18 +366,6 @@
     "hitKeyword": "이상민 이혜영 빚 공방",
     "hitAt": "2026-12-15T15:30:00+09:00",
     "leadMin": 1407
-   },
-   {
-    "keyword": "이상민 전 장관 징역 9년",
-    "hitKeyword": "이상민 이혜영 빚 공방",
-    "hitAt": "2026-12-15T15:30:00+09:00",
-    "leadMin": 863
-   },
-   {
-    "keyword": "모두의 AI 이음큐브 사용하기",
-    "hitKeyword": "이음큐브 챗GPT 비교",
-    "hitAt": "2026-12-15T15:30:00+09:00",
-    "leadMin": 24
    }
   ]
  }
