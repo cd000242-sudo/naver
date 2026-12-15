@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T15:38:26.360Z",
+ "builtAt": "2026-12-15T15:48:31.143Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,16 +8,15 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 13,
  "candidates": [
   {
    "keyword": "영남대 탄핵 반대 집회",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-15T14:28:00.000Z",
    "exclusive": false,
@@ -50,12 +49,18 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-15T14:16:00.000Z",
+   "firstArticleAt": "2026-12-15T14:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "文 ‘뇌물수수’ 국민참여재판 한달 앞두고 돌연 취소 결정",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-15T15:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015615?sid=102"
+    },
     {
      "title": "조희대 탄핵심판 신속 심리 방침…증거조사·재판관 기피 변수",
      "press": "gukjenews.com",
@@ -67,20 +72,45 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-15T15:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003572827?sid=110"
+    }
+   ]
+  },
+  {
+   "keyword": "내일 날씨",
+   "sources": [
+    "google"
+   ],
+   "articles90": 20,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-15T14:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[날씨] 수도권, 곳곳에 5~20mm 비 또는 눈· · ·높은 산지 1~3cm 눈",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-15T15:10:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783216"
     },
     {
-     "title": "촉법소년 연령 낮춘다는데 보호시설 태부족⋯“재판 두 달 전부터 예약...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-15T15:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001238166?sid=102"
+     "title": "[날씨] 경남권, 오늘 5~30mm 많은 비· · ·전해상 풍랑특보 발효",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-15T15:10:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783214"
+    },
+    {
+     "title": "[날씨] 충청북도, 오늘 5~20mm 산지폭우· · ·빙판길과 도로 살얼음",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-15T15:08:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783213"
     }
    ]
   },
   {
    "keyword": "제이블랙 이상형 남자",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 6,
    "recent20": 0,
@@ -114,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-15T14:18:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-15T14:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
