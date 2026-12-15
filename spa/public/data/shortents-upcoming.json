@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T03:44:44.905Z",
+ "builtAt": "2026-12-15T03:54:48.347Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
-  {
-   "keyword": "모두의 AI",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 48,
-   "recent20": 14,
-   "press": 38,
-   "firstArticleAt": "2026-12-15T02:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대학별 고사도 AI 부정행위…4건 적발",
-     "press": "news.ebs.co.kr",
-     "publishedAt": "2026-12-15T03:44:00.000Z",
-     "link": "http://news.ebs.co.kr/ebsnews/allView/60800654/N"
-    },
-    {
-     "title": "데이터 기반 AI 전환과 ESG 본업 내재화 결실…SK증권, '기업혁신대상' ...",
-     "press": "thefairnews.co.kr",
-     "publishedAt": "2026-12-15T03:44:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97693"
-    },
-    {
-     "title": "오픈AI, 비상장 거래 찬밥…앤트로픽 IPO후 매수 사라져",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-15T03:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549440?sid=101"
-    }
-   ]
-  },
   {
    "keyword": "한준호 행안부 장관",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 45,
-   "recent20": 2,
-   "press": 37,
-   "firstArticleAt": "2026-12-15T02:15:00.000Z",
-   "exclusive": false,
+   "articles90": 39,
+   "recent20": 5,
+   "press": 34,
+   "firstArticleAt": "2026-12-15T02:25:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "MBC 앵커 \"한준호, 반박못한 것 많아\" 김어준 \"2라운드 시작될 수도\"",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-15T03:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139283?sid=100"
+     "title": "[포토] \"무거운 책임감\"…한준호 신임 행안부 장관 첫 출근",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-15T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005365863?sid=100"
     },
     {
-     "title": "한준호 장관 임명 후 급속히 퍼지는 '노무현 영상'... 한준호 들으면 낯...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-15T03:38:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1183388"
+     "title": "논란 속 출발한 한준호·강유정…첫 국무회의서 '책임·체감' 강조",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-15T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003166576?sid=100"
     },
     {
-     "title": "한준호, '김병기 보도무마 청탁' 의혹 등 잇단 피고발...이해충돌 논란",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-15T03:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396200?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "윤경호 고등학생 연기",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 82,
-   "recent20": 11,
-   "press": 32,
-   "firstArticleAt": "2026-12-15T02:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[Y현장] '고딩형사' 윤경호 \"김혜윤과 호흡? 천군만마를 얻은 기분\"",
-     "press": "star.ytn.co.kr",
+     "title": "한준호 행안부 장관 공식업무 시작... 인사 논란 속 험로 예고",
+     "press": "bbc.com",
      "publishedAt": "2026-12-15T03:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/052/0002446982"
-    },
-    {
-     "title": "[Y현장] '고딩형사' 윤경호 \"47살에 19살 연기? 스태프 덕분에 완성\"",
-     "press": "star.ytn.co.kr",
-     "publishedAt": "2026-12-15T03:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/052/0002446981"
-    },
-    {
-     "title": "‘고딩형사’ 윤경호 “김혜윤, 나 때문에 대본도 안 보고 출연 결정”",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-15T03:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001155068"
+     "link": "https://www.bbc.com/korean/articles/cw5y1nk7d2yko?xtor=AL-73-%5Bpartner%5D-%5Bnaver%5D-%5Bheadline%5D-%5Bkorean%5D-%5Bbizdev%5D-%5Bisapi%5D"
     }
    ]
   },
@@ -111,62 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 31,
-   "recent20": 1,
-   "press": 25,
-   "firstArticleAt": "2026-12-15T02:15:00.000Z",
+   "articles90": 29,
+   "recent20": 4,
+   "press": 24,
+   "firstArticleAt": "2026-12-15T02:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "범여권 5당, 조희대 대법원장 탄핵소추단 구성···법률대리인단도 구...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-15T03:42:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246100"
+     "title": "'조희대 탄핵' 찬성한 건국대 학생…\"내란 세력의 보루 역할\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-15T03:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144383?sid=102"
     },
     {
-     "title": "\"정치 사건 안 하려 했는데\"…前헌재소장, 조희대 탄핵 방어 나선 이유",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-15T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045921?sid=102"
+     "title": "[3가지 시나리오] 막 오른 조희대 탄핵심판",
+     "press": "mhj21.com",
+     "publishedAt": "2026-12-15T03:52:00.000Z",
+     "link": "https://www.mhj21.com/news/articleView.html?idxno=255319"
     },
     {
-     "title": "曺탄핵심판 수명재판관 정계선·정형식 누구?…MB 징역 15년, 이재용 집...",
+     "title": "與탄핵소추추진단 \"조희대 임기 얼마 안 남아…탄핵에 정치적 의도 없어...",
      "press": "newsis.com",
-     "publishedAt": "2026-12-15T03:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014384119?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "하이닉스",
-   "sources": [
-    "google"
-   ],
-   "articles90": 22,
-   "recent20": 2,
-   "press": 21,
-   "firstArticleAt": "2026-12-15T02:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "하루 8000억 '수급 버팀목' 사라진다…코스피, 하이닉스 없는 장세 시험...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-15T03:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000561833?sid=101"
-    },
-    {
-     "title": "SK하이닉스·삼성전자 3조1천705억원 거래…금융지주株 급락",
-     "press": "kjdaily.com",
-     "publishedAt": "2026-12-15T03:38:00.000Z",
-     "link": "http://www.kjdaily.com/article.php?aid=1797305767695462276"
-    },
-    {
-     "title": "하루 9000억 사던 '큰손' 빠졌다…SK하이닉스 자사주 매입 종료, 코스피...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-15T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005619393?sid=101"
+     "publishedAt": "2026-12-15T03:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014384137?sid=100"
     }
    ]
   },
@@ -176,93 +80,93 @@
     "signal.bz"
    ],
    "articles90": 26,
-   "recent20": 0,
-   "press": 20,
-   "firstArticleAt": "2026-12-15T02:15:00.000Z",
+   "recent20": 4,
+   "press": 21,
+   "firstArticleAt": "2026-12-15T02:26:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "한준호, 장관 배지 달고 국무회의 데뷔…\"혼신의 노력 다할 것\"",
+     "title": "[헤럴드pic] 한준호 신임 행안장관, 국무회의 참석",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-15T03:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002737234?sid=100"
+    },
+    {
+     "title": "'모두의AI' 홍보대사 나선 대통령·총리·부총리…\"함께 키우자\"",
      "press": "news1.kr",
-     "publishedAt": "2026-12-15T03:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009345851?sid=100"
+     "publishedAt": "2026-12-15T03:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009345861?sid=105"
     },
     {
-     "title": "한 총리 \"기상이변 일상화, 농작물 피해지원 역량 집중…재난 대응 만전...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T03:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014384118?sid=100"
-    },
-    {
-     "title": "국무회의 첫 참석한 한준호 \"영광…매우 무거운 책임감 느껴\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-15T03:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001982750?sid=100"
+     "title": "한준호, 장관 배지 달고 국무회의 데뷔 “함께하게 돼 영광”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-15T03:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015457?sid=100"
     }
    ]
   },
   {
-   "keyword": "이동형 TV 품질 비교",
+   "keyword": "47세 윤경호 고딩 연기 가능?",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 21,
+   "articles90": 14,
    "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-15T03:00:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-15T02:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "150만원 삼성 이동형TV, 배터리 2시간45분…40만원 제품의 절반도 안 돼",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-15T03:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001084082?sid=101"
+     "title": "47세 윤경호=제2의 변우석 등극? 교복 입고 김혜윤 옆자리 꿰찼다 ‘고...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-15T03:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001197437"
     },
     {
-     "title": "이동형TV, 최대 149만원 차이…품질·배터리 성능도 제각각",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-15T03:14:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612150041?mtm_campaign=naver"
+     "title": "\"새해 선물 같은 영화\"…윤경호·김혜윤의 역발상 코미디 '고딩형사'(종...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-15T03:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000561830"
     },
     {
-     "title": "이동형TV 비교해보니…화질 삼성·LG 우수, 배터리는 와이드뷰 최장",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-15T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006425623?sid=101"
+     "title": "'47세 고딩' 윤경호·'동안 형사' 김혜윤...역발상 코믹 액션 '고딩형사...",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-15T03:24:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62208"
     }
    ]
   },
   {
-   "keyword": "소송",
+   "keyword": "모두의 AI 오늘 서비스 시작",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-15T02:27:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-15T02:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "LIV 골프 선수들 2652억 소송…안병훈, 260억원 받을 수 있을까?",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-15T03:10:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/079/0004220335"
+     "title": "'모두의 AI' 오늘 출시…전화·카톡으로 누구나 무료 이용",
+     "press": "news.ebs.co.kr",
+     "publishedAt": "2026-12-15T03:46:00.000Z",
+     "link": "http://news.ebs.co.kr/ebsnews/allView/60800652/N"
     },
     {
-     "title": "자녀 이름 내새워 부동산 빼돌린 고액체납자…국세청, 말소소송 통해 공...",
-     "press": "tfmedia.co.kr",
-     "publishedAt": "2026-12-15T03:00:00.000Z",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209769"
+     "title": "데이터 기반 AI 전환과 ESG 본업 내재화 결실…SK증권, '기업혁신대상' ...",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2026-12-15T03:44:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97693"
     },
     {
-     "title": "\"70억 배상\" 믿고 소송했더니 꼴랑 '24만원'…아파트 하자 소송의 민낯",
-     "press": "realty.chosun.com",
-     "publishedAt": "2026-12-15T02:56:00.000Z",
-     "link": "https://realty.chosun.com/site/data/html_dir/2026/12/15/2026121500909.html"
+     "title": "정식 출시 '모두의 AI' 써보니‥KTX 예매도 가능",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-15T03:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542231?sid=101"
     }
    ]
   },
@@ -273,7 +177,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-15T02:29:00.000Z",
    "exclusive": false,
@@ -302,7 +206,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1633,
+  "flagged": 1629,
   "matched": 716,
   "avgLeadMin": 674,
   "recent": [
