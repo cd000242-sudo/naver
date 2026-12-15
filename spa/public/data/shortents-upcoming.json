@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T06:15:39.471Z",
+ "builtAt": "2026-12-15T06:25:42.989Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 7,
+ "measured": 5,
  "candidates": [
   {
    "keyword": "11월 서울 주택가격 상승률",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 35,
+   "articles90": 36,
    "recent20": 3,
    "press": 31,
-   "firstArticleAt": "2026-12-15T04:54:00.000Z",
+   "firstArticleAt": "2026-12-15T05:00:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "서울 집값 상승폭 넉 달째 축소…강남3구 나란히 하락",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-15T06:20:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151456506140400"
+    },
+    {
+     "title": "서울 아파트 매매가격 11월까지 9.16%↑…작년 연간수준 넘어(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-15T06:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016500494?sid=101"
+    },
     {
      "title": "1월 서울 주택가격 상승률 0.45%...넉 달째 둔화",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-15T06:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002447070?sid=101"
-    },
-    {
-     "title": "11월 서울 주택 매매가 0.45%↑…강남3구 약세에 4개월 연속 둔화",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-15T05:58:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031320"
-    },
-    {
-     "title": "경기 아파트값 상승률, 서울의 3.6배 ... 서울 집값은 4개월째 상승 둔화",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-15T05:56:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=467986"
-    }
-   ]
-  },
-  {
-   "keyword": "1인 가구 824만",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 20,
-   "recent20": 5,
-   "press": 20,
-   "firstArticleAt": "2026-12-15T04:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "1인 가구 824만…70세 이상 비중 첫 20% 돌파",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-15T06:14:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124941"
-    },
-    {
-     "title": "1인 가구 824만 돌파… '나 홀로' 70세 이상 첫 20% 넘겼다",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-15T06:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195562?sid=101"
-    },
-    {
-     "title": "1인가구 824만가구·전체의 36.6% 역대 최고...남성은 30대·여성은 70세...",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-12-15T06:10:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196344"
     }
    ]
   },
@@ -79,63 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 6,
-   "press": 19,
+   "articles90": 26,
+   "recent20": 8,
+   "press": 24,
    "firstArticleAt": "2026-12-15T05:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "영등포서 시내버스 8중 추돌사고…오토바이 운전자 사망(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T06:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016500461?sid=102"
+     "title": "영등포동 사거리 '버스 8중 추돌'…1명 사망·2명 경상",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-15T06:24:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231232"
     },
     {
-     "title": "[속보]영등포청과시장 사거리서 8중 추돌…60대 오토바이 운전자 심정지",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-15T06:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005619531?sid=102"
+     "title": "영등포 사거리서 8중 추돌사고... 1명 심정지",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-15T06:22:00.000Z",
+     "link": "https://www.insight.co.kr/news/586272"
     },
     {
-     "title": "영등포 사거리서 버스 다중 추돌…오토바이 운전자 중태",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-15T06:08:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261215512772?OutUrl=naver"
+     "title": "영등포 버스 사고, 8중 추돌로 1명 사망…오목교 방향 우회 권고",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-15T06:18:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301382"
     }
    ]
   },
   {
    "keyword": "이스타항공 유니폼 공개",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 8,
-   "press": 14,
+   "articles90": 37,
+   "recent20": 13,
+   "press": 16,
    "firstArticleAt": "2026-12-15T04:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이것이 이스타항공 신규 유니폼",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-15T06:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004693016?sid=102"
+     "title": "조중석 이스타항공 대표 “항공업계 3년 내 판가름… 혼돈 속 성장 기회...",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-15T06:20:00.000Z",
+     "link": "https://www.viva100.com/article/20261215500831"
     },
     {
-     "title": "이스타항공 신규 리버리 1호기와 신규 유니폼 공개",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-15T06:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004693015?sid=102"
+     "title": "엔믹스, '이스타항공 신규 유니폼 어때요?'",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T06:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014384712?sid=101"
     },
     {
-     "title": "이스타항공 신규 유니폼과 리버리 1호기 내부 공개",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-15T06:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004693013?sid=102"
+     "title": "발표하는 조중석 이스타항공 대표이사",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T06:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014384713?sid=101"
     }
    ]
   },
@@ -144,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-15T04:52:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-15T05:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -168,38 +135,6 @@
      "press": "news.tvchosun.com",
      "publishedAt": "2026-12-15T05:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000657503?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "어벤져스 둠스데이 내일 개봉",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-15T04:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'어벤져스 둠스데이', 내일 개봉…예매량 150만 돌파",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-15T05:48:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301336"
-    },
-    {
-     "title": "'듄스데이' 전쟁 내일 막 오른다…개봉도 전에 예매 184만 명, 매출 220억...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-15T05:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000525660?sid=103"
-    },
-    {
-     "title": "어벤져스 둠스데이 내일 개봉",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T04:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/001/0016500047"
     }
    ]
   }
