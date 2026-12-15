@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T01:13:54.158Z",
+ "builtAt": "2026-12-15T01:24:04.503Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,85 +8,122 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
-  {
-   "keyword": "AI 사업 확대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 44,
-   "recent20": 44,
-   "press": 40,
-   "firstArticleAt": "2026-12-15T00:54:00.000Z",
-   "exclusive": true,
-   "capped": true,
-   "samples": [
-    {
-     "title": "페르소나AI, 정부 ‘모두의 AI’ 참여…국민 체감형 AI 에이전트 보급 확...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-15T01:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211691?sid=101"
-    },
-    {
-     "title": "AI 패권 경쟁 속 커지는 ‘재앙’ 경고음…각국 정상·빅테크도 통제 필...",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-15T01:12:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261215026303328"
-    },
-    {
-     "title": "[상승주] 엠비디·웹케시·유수홀딩스 상한가…AI·핀테크주 강세",
-     "press": "newstnt.com",
-     "publishedAt": "2026-12-15T01:12:00.000Z",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=734052"
-    }
-   ]
-  },
   {
    "keyword": "조희대 탄핵소추단 구성",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 19,
-   "press": 28,
+   "articles90": 47,
+   "recent20": 24,
+   "press": 41,
    "firstArticleAt": "2026-12-15T00:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "범여 5당, 曺탄핵소추단 구성…“직권남용·직무유기 헌재 판단 받을 것...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-15T01:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004692894?sid=100"
+     "title": "曺탄핵소추단 출범…서영교 단장에 범여 10명, 보수野는 '불참'",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-15T01:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004220245?sid=100"
     },
     {
-     "title": "범여 5당, 조희대 탄핵소추단 구성…단장 서영교",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-15T01:12:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894109"
+     "title": "범여권 5당, '조희대 탄핵소추단' 구성…단장 서영교·간사 박주민",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-15T01:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003166480?sid=100"
     },
     {
-     "title": "범여권 5당, 조희대 탄핵소추단 구성…서영교 단장·박주민 간사",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-15T01:12:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103236"
+     "title": "범여권, ‘조희대 탄핵소추단’ 구성…단장 서영교·간사 박주민",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-15T01:22:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660972"
+    }
+   ]
+  },
+  {
+   "keyword": "AI 투자 불안 하락",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 24,
+   "recent20": 4,
+   "press": 23,
+   "firstArticleAt": "2026-12-15T00:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "오라클 깜짝 실적에도 수주잔고 감소…AI 수요 어떻게 봐야 하나? [증시...",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-15T01:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000549395?sid=101"
+    },
+    {
+     "title": "코스피, 외국인 8거래일째 매도에 5,100선 붕괴...AI 에이전트주는 급등",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-15T01:22:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74412"
+    },
+    {
+     "title": "[뉴욕 증시] AI 투자·사이버 공격 불안감↑… 3대 지수 일제히 하락 마...",
+     "press": "hanyangeconomy.com",
+     "publishedAt": "2026-12-15T01:20:00.000Z",
+     "link": "https://www.hanyangeconomy.com/news/articleView.html?idxno=80209"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 행안장관 현충원 참배",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 30,
+   "recent20": 5,
+   "press": 22,
+   "firstArticleAt": "2026-12-14T23:56:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 행안장관 첫 출근…‘현충원 참배’ 뭐라 썼나",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-15T01:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002737075?sid=101"
+    },
+    {
+     "title": "한준호 신임 행안장관 \"무거운 책임감…실적으로 국민께 입증하고 보답...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-15T01:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003166471?sid=102"
+    },
+    {
+     "title": "한준호 행안장관 \"성과와 실적으로 국민께 보답할 것\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T01:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014383528?sid=100"
     }
    ]
   },
   {
    "keyword": "신민아 KALH 여우주연상 수상",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 3,
-   "press": 23,
-   "firstArticleAt": "2026-12-14T23:44:00.000Z",
+   "articles90": 22,
+   "recent20": 1,
+   "press": 22,
+   "firstArticleAt": "2026-12-14T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "신민아, 미국 KALH 여우주연상 낭보…“도전 주저하지 않을 것”",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-15T01:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546833"
+    },
     {
      "title": "'김우빈♥' 신민아, 결혼 1주년 앞두고 큰 경사…美 'KALF Honors' 여우주...",
      "press": "mhnse.com",
@@ -98,140 +135,6 @@
      "press": "sportsworldi.com",
      "publishedAt": "2026-12-15T01:03:00.000Z",
      "link": "https://m.entertain.naver.com/article/396/0000763763"
-    },
-    {
-     "title": "'김우빈♥' 신민아, 결혼기념일 일주일 전 낭보…美 KALH 여우주연상 수...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-15T01:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411818"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 행안장관 현충원 참배",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 29,
-   "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-12-14T23:56:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 행안장관, 임기 첫 공식 일정은 현충원 참배…\"더 겸허하게 최선...",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-15T01:12:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906727"
-    },
-    {
-     "title": "한준호 행안장관 \"성과와 실적으로 국민께 보답할 것\"(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T01:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014383528?sid=100"
-    },
-    {
-     "title": "임명 논란 속 업무 개시한 한준호 행안장관… 현충원 참배 후 \"실적으로...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-15T01:08:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/15/2026121550085.html"
-    }
-   ]
-  },
-  {
-   "keyword": "AI 투자 불안 하락",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 21,
-   "recent20": 3,
-   "press": 21,
-   "firstArticleAt": "2026-12-14T23:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "코스피, 美 AI 투자 불안·외국인 매도에 약세…5100선 하회",
-     "press": "greened.kr",
-     "publishedAt": "2026-12-15T00:56:00.000Z",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=357463"
-    },
-    {
-     "title": "코스피, AI 투자 불안에 하락 출발",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-15T00:55:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261215000311"
-    },
-    {
-     "title": "美 AI 투자 불안에 증시 휘청…코스피 5100선 붕괴",
-     "press": "mstoday.co.kr",
-     "publishedAt": "2026-12-15T00:54:00.000Z",
-     "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200786"
-    }
-   ]
-  },
-  {
-   "keyword": "아이유 1월 4일 정규 6집 발매",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 16,
-   "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-14T23:44:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아이유, 내년 1월 4일 정규 6집 발매 확정",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-15T00:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021716"
-    },
-    {
-     "title": "아이유, 1월 4일 정규 6집 발매…\"월드투어 10개 도시 순회\"",
-     "press": "dispatch.co.kr",
-     "publishedAt": "2026-12-15T00:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/433/0000133238"
-    },
-    {
-     "title": "아이유, 정규 6집 앞두고 2억 스트리밍",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-15T00:32:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301042"
-    }
-   ]
-  },
-  {
-   "keyword": "코스피 하락 시작",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 19,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-15T00:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "코스피, 하락 출발",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-15T00:56:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261215000325"
-    },
-    {
-     "title": "코스피 하락 출발",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-15T00:55:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261215000316"
-    },
-    {
-     "title": "코스피, AI 투자 불안에 하락 출발",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-15T00:55:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261215000311"
     }
    ]
   },
@@ -240,10 +143,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-14T23:44:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-15T00:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -273,10 +176,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-14T23:51:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-15T00:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -297,70 +200,6 @@
      "press": "sportschosun.com",
      "publishedAt": "2026-12-15T00:54:00.000Z",
      "link": "https://m.sports.naver.com/wbaseball/article/076/0004475231"
-    }
-   ]
-  },
-  {
-   "keyword": "출근하는 헌재소장 김상환",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-15T00:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 출근하는 김상환 헌재소장",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-15T01:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457558"
-    },
-    {
-     "title": "[포토] 헌법재판소 출근하는 김상환 헌재소장",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-15T00:58:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457556"
-    },
-    {
-     "title": "출근하는 김상환 헌재소장",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T00:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014383307?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "인플루엔자",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-15T00:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대구시, 인플루엔자 A형 유행 확산…대상자 예방접종 당부",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-15T00:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002737016?sid=102"
-    },
-    {
-     "title": "대구광역시, 인플루엔자 환자 2.6배 증가...\"예방접종 서둘러야\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-15T00:30:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3782154"
-    },
-    {
-     "title": "대구시, 인플루엔자 의사환자 49주차 55.3명...10월말 대비 약 2.6배 증가",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-15T00:26:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660901"
     }
    ]
   },
@@ -400,9 +239,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1627,
-  "matched": 717,
-  "avgLeadMin": 714,
+  "flagged": 1626,
+  "matched": 716,
+  "avgLeadMin": 715,
   "recent": [
    {
     "keyword": "전기",
