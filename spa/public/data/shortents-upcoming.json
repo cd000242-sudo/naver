@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T21:30:41.951Z",
+ "builtAt": "2026-12-15T21:40:46.081Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 17,
+ "measured": 20,
  "candidates": [
   {
-   "keyword": "김정관 76억 추가 투자 타당성 논의",
+   "keyword": "李대통령, 시진핑 회동 16분",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-15T20:11:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-15T20:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정관 \"추가 투자 타당성 논의\"‥국방도 한미 회담",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-15T21:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542404?sid=100"
+     "title": "李대통령, 시진핑과 16분 회동…\"지금이 한반도 정세 진전 이끌 적기\"(종...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-15T21:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005856925?sid=100"
     },
     {
-     "title": "김정관, 美 76억불 추가 납입 요구에 \"타당성 논의\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-15T20:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936675?sid=101"
+     "title": "李대통령, 시진핑과 16분 회동…\"한중관계 전면 복원의 가장 값진 성과...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-15T21:15:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261216000047"
     },
     {
-     "title": "멈추지 않는 트럼프의 투자 압박 , 한일 정상 앞에서 또 '알래스카 LNG' ...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-15T20:26:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9625"
+     "title": "李대통령 “한반도 평화 위해 中 역할을”…시진핑 “긴밀히 협력”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-15T21:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005778396?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "전국 강원 15㎝ 눈.",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2026-12-15T20:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "오후부터 전국 비…내일까지",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-15T21:40:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612160005"
+    },
+    {
+     "title": "전국에 겨울비…강원 북부 산지 15㎝ 이상 폭설(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-15T21:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009347233?sid=103"
+    },
+    {
+     "title": "강원 산지 최대 15㎝ 폭설 쏟아진다…전국 대부분 흐리고 비",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-15T21:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005366188?sid=103"
     }
    ]
   }
@@ -49,6 +81,12 @@
   "matched": 757,
   "avgLeadMin": 765,
   "recent": [
+   {
+    "keyword": "12월 14일",
+    "hitKeyword": "12월 16일 운세",
+    "hitAt": "2026-12-16T06:30:00+09:00",
+    "leadMin": 2579
+   },
    {
     "keyword": "경주한수원 WK리그 MVP",
     "hitKeyword": "메시 3연속 MVP",
@@ -102,12 +140,6 @@
     "hitKeyword": "전국 겨울비 강원 폭설",
     "hitAt": "2026-12-16T06:00:00+09:00",
     "leadMin": 352
-   },
-   {
-    "keyword": "LG이노텍, 반도체 3조 투자",
-    "hitKeyword": "LG이노텍 기판 투자",
-    "hitAt": "2026-12-16T06:00:00+09:00",
-    "leadMin": 261
    }
   ]
  }
