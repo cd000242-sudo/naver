@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T21:00:30.975Z",
+ "builtAt": "2026-12-15T21:10:34.496Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -9,72 +9,105 @@
   "minPress": 2
  },
  "measured": 10,
- "candidates": [],
+ "candidates": [
+  {
+   "keyword": "김정관 76억 추가 투자 타당성 논의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-15T20:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정관, 美 76억불 추가 납입 요구에 \"타당성 논의\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-15T20:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936675?sid=101"
+    },
+    {
+     "title": "멈추지 않는 트럼프의 투자 압박 , 한일 정상 앞에서 또 '알래스카 LNG' ...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-15T20:26:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9625"
+    },
+    {
+     "title": "김정관 “美 76억달러 추가 투자금 요구, 타당성 논의할 것”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-15T20:18:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612160001?mtm_campaign=naver"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
   "flagged": 1661,
-  "matched": 749,
-  "avgLeadMin": 743,
+  "matched": 760,
+  "avgLeadMin": 767,
   "recent": [
    {
-    "keyword": "현대캐피탈 3연승",
-    "hitKeyword": "현대캐피탈 연승 마감",
-    "hitAt": "2026-12-15T23:00:00+09:00",
-    "leadMin": 5782
+    "keyword": "경주한수원 WK리그 MVP",
+    "hitKeyword": "메시 3연속 MVP",
+    "hitAt": "2026-12-16T06:00:00+09:00",
+    "leadMin": 7859
    },
    {
-    "keyword": "현대캐피탈 꺾고 3연승",
-    "hitKeyword": "현대캐피탈 연승 마감",
-    "hitAt": "2026-12-15T23:00:00+09:00",
-    "leadMin": 5752
+    "keyword": "어벤져스: 둠스데이",
+    "hitKeyword": "어벤져스 둠스데이 개봉",
+    "hitAt": "2026-12-16T06:00:00+09:00",
+    "leadMin": 5487
    },
    {
-    "keyword": "강유정 스쿨존 위반 사과",
-    "hitKeyword": "서산 스쿨존 초등생 사망",
-    "hitAt": "2026-12-15T22:30:00+09:00",
-    "leadMin": 6390
+    "keyword": "어벤져스 둠스데이",
+    "hitKeyword": "어벤져스 둠스데이 개봉",
+    "hitAt": "2026-12-16T06:00:00+09:00",
+    "leadMin": 3867
    },
    {
-    "keyword": "김지수 프라하 여행사",
-    "hitKeyword": "김지수 나이 고민",
-    "hitAt": "2026-12-15T22:00:00+09:00",
-    "leadMin": 1475
+    "keyword": "허훈 2라운드 MVP",
+    "hitKeyword": "메시 3연속 MVP",
+    "hitAt": "2026-12-16T06:00:00+09:00",
+    "leadMin": 2317
    },
    {
-    "keyword": "김지수 여행사 운영",
-    "hitKeyword": "김지수 나이 고민",
-    "hitAt": "2026-12-15T22:00:00+09:00",
-    "leadMin": 1454
+    "keyword": "허훈 2라운드 MVP 수상",
+    "hitKeyword": "메시 3연속 MVP",
+    "hitAt": "2026-12-16T06:00:00+09:00",
+    "leadMin": 2297
    },
    {
-    "keyword": "공유",
-    "hitKeyword": "공유 장도연 연락처 교환",
-    "hitAt": "2026-12-15T21:30:00+09:00",
-    "leadMin": 2864
+    "keyword": "KCC 허훈 2라운드 MVP",
+    "hitKeyword": "메시 3연속 MVP",
+    "hitAt": "2026-12-16T06:00:00+09:00",
+    "leadMin": 2247
    },
    {
-    "keyword": "코픽스 3.74% 상승",
-    "hitKeyword": "코픽스 석달 연속 상승",
-    "hitAt": "2026-12-15T19:30:00+09:00",
-    "leadMin": 143
+    "keyword": "어벤져스 둠스데이 내일 개봉",
+    "hitKeyword": "어벤져스 둠스데이 개봉",
+    "hitAt": "2026-12-16T06:00:00+09:00",
+    "leadMin": 935
    },
    {
-    "keyword": "김연근 GC녹십자MS 대표 폭언",
-    "hitKeyword": "김연근 폭언 논란",
-    "hitAt": "2026-12-15T19:00:00+09:00",
-    "leadMin": 741
+    "keyword": "SK하이닉스 반도체 클러스터 정전",
+    "hitKeyword": "SK하이닉스 자사주 매입 종료",
+    "hitAt": "2026-12-16T06:00:00+09:00",
+    "leadMin": 352
    },
    {
-    "keyword": "루이바오",
-    "hitKeyword": "루이바오 후이바오 중국행",
-    "hitAt": "2026-12-15T19:00:00+09:00",
-    "leadMin": 113
+    "keyword": "전국 겨울비와 폭설",
+    "hitKeyword": "전국 겨울비 강원 폭설",
+    "hitAt": "2026-12-16T06:00:00+09:00",
+    "leadMin": 352
    },
    {
-    "keyword": "전국 겨울비 강원 눈",
-    "hitKeyword": "전국 겨울비 예보",
-    "hitAt": "2026-12-15T18:30:00+09:00",
-    "leadMin": 7763
+    "keyword": "LG이노텍, 반도체 3조 투자",
+    "hitKeyword": "LG이노텍 기판 투자",
+    "hitAt": "2026-12-16T06:00:00+09:00",
+    "leadMin": 261
    }
   ]
  }
