@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T02:34:25.771Z",
+ "builtAt": "2026-12-15T02:44:28.367Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,35 +11,66 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "조희대 탄핵소추단 서영교 단장",
+   "keyword": "조희대 탄핵소추단 서영교",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 60,
-   "recent20": 2,
-   "press": 50,
-   "firstArticleAt": "2026-12-15T01:05:00.000Z",
+   "articles90": 56,
+   "recent20": 8,
+   "press": 43,
+   "firstArticleAt": "2026-12-15T01:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "범여권5당, 조희대 탄핵소추단 출범…단장에 서영교",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-15T02:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064546?sid=100"
+     "title": "[포토] 서영교 법사위원장, 조희대 탄핵소추단 명단 발표",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-15T02:42:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457619"
     },
     {
-     "title": "범여권 5당, ‘조희대 탄핵소추단’ 10명 구성…단장 서영교·간사 박주...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-15T02:24:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612151117272edb"
+     "title": "[포토] 조희대 탄핵소추단 명단 발표하는 서영교 법사위원장",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-15T02:40:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457618"
     },
     {
-     "title": "범여 의원 10명으로 曺탄핵소추단 구성…단장 서영교·간사 박주민",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-15T02:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936401?sid=100"
+     "title": "범여권, 10인 탄핵소추단 확정...국민의힘, 강남역서 \"보복 탄핵\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-15T02:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002446956?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "원내대책회의 한병도 원내대표",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 31,
+   "recent20": 2,
+   "press": 22,
+   "firstArticleAt": "2026-12-15T01:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한병도 “국민의힘 대상 회의방해죄·의장모욕죄 등 위반 여부 검토” ...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-15T02:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000370779?sid=100"
+    },
+    {
+     "title": "한병도 “무분별한 인신공격 청문제도 개선할 것”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-15T02:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003709004?sid=100"
+    },
+    {
+     "title": "한병도 \"무분별한 인신공격으로 청문회 취지 훼손…제도 점검\"",
+     "press": "news.cpbc.co.kr",
+     "publishedAt": "2026-12-15T02:22:00.000Z",
+     "link": "https://news.cpbc.co.kr/article/1177684?division=NAVER"
     }
    ]
   },
@@ -49,8 +80,8 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 14,
-   "recent20": 4,
+   "articles90": 11,
+   "recent20": 1,
    "press": 9,
    "firstArticleAt": "2026-12-15T01:20:00.000Z",
    "exclusive": false,
@@ -112,13 +143,12 @@
   {
    "keyword": "서울 이랜드, 김도균 감독과 결별",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-15T01:13:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-15T01:22:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -145,8 +175,7 @@
   {
    "keyword": "신민아, 美 여우주연상 수상",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 1,
@@ -178,9 +207,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1633,
-  "matched": 720,
-  "avgLeadMin": 712,
+  "flagged": 1626,
+  "matched": 713,
+  "avgLeadMin": 689,
   "recent": [
    {
     "keyword": "청담동",
