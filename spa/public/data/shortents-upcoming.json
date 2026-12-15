@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T16:58:57.684Z",
+ "builtAt": "2026-12-15T17:09:01.068Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 12,
  "candidates": [
   {
-   "keyword": "대법원장 탄핵 반대 집회",
+   "keyword": "김정관 미국 투자금 요구",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-15T15:33:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-15T15:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 탄핵에 지역언론도 비판 \"대구 학생들 불의에 침묵하지 않는 전...",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-15T16:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139292?sid=102"
+     "title": "김정관, 美 76억불 추가 투자금 요구에 \"타당성 있는지 논의\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-15T17:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004220650?sid=104"
     },
     {
-     "title": "‘탄핵 찬성’ 서울대 회견… 15학번 좌파단체 활동가·79학번 졸업생이...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-15T15:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015626?sid=102"
+     "title": "방미 김정관 “美 76억달러 추가 투자 요구 타당성 논의…15% 관세 유지...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-15T16:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183356?sid=100"
     },
     {
-     "title": "'탄핵 비판' 대학생 거리로…일부선 '지지' 시위",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-15T15:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410778?sid=102"
+     "title": "김정관, 미 76억불 추가 투자금 납입 요구에 \"타당성 논의\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-15T16:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447326?sid=104"
     }
    ]
   }
