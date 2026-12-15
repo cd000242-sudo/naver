@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T21:50:50.246Z",
+ "builtAt": "2026-12-15T22:00:53.570Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,14 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "李대통령, 시진핑 회동 16분",
+   "keyword": "李대통령, 시진핑과 16분 회동",
    "sources": [
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-15T20:29:00.000Z",
+   "articles90": 10,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-15T20:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -41,11 +41,75 @@
      "link": "https://n.news.naver.com/mnews/article/009/0005778396?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "운전석 비운 자율주행택시",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 25,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-15T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘운전석 비운’ 자율주행 택시 국내 첫 운행",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-15T21:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012314074?sid=102"
+    },
+    {
+     "title": "[르포] 텅 빈 운전석, 혼자 움직이는 핸들…국내최초 자율주행택시 타보...",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-15T21:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001891543?sid=102"
+    },
+    {
+     "title": "[르포] \"운전기사가 없네?\"…운전석 비운 '레벨4 자율주행택시' 타보니",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-15T21:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261215093404086"
+    }
+   ]
+  },
+  {
+   "keyword": "겨울비 강원 15㎝",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-15T20:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국에 겨울비…강원 북부 산지 15㎝ 이상 폭설(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-15T21:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009347233?sid=103"
+    },
+    {
+     "title": "오후부터 전국 겨울비…강원 산지 15㎝ 이상 폭설",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-15T21:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657646?sid=102"
+    },
+    {
+     "title": "[날씨클릭] 전국 다시 겨울비…강원 산간 15㎝ 무거운 습설",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-15T21:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936688?sid=103"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1656,
+  "flagged": 1658,
   "matched": 757,
   "avgLeadMin": 765,
   "recent": [
