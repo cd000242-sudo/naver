@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T23:11:18.748Z",
+ "builtAt": "2026-12-15T23:21:22.416Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,23 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "서대문 화재 2명 심정지",
+   "keyword": "서대문 빌라 화재",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 62,
-   "recent20": 11,
-   "press": 40,
-   "firstArticleAt": "2026-12-15T21:44:00.000Z",
+   "articles90": 47,
+   "recent20": 5,
+   "press": 30,
+   "firstArticleAt": "2026-12-15T21:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "새벽 화재 발생한 남가좌동 빌라",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-15T23:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016501561?sid=102"
+    },
     {
      "title": "새벽 서울 남가좌동 빌라서 화재...20대 여성 2명 심정지 상태로 이송",
      "press": "insight.co.kr",
@@ -29,16 +35,10 @@
      "link": "https://www.insight.co.kr/news/586310"
     },
     {
-     "title": "서울 서대문 빌라 화재로 9명 구조…심정지 20대 여성 2명 맥박 회복",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-15T23:10:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103294"
-    },
-    {
-     "title": "서대문구 주택 화재로 2명 심정지…韓총리 \"인명구조 최선\" 긴급지시",
-     "press": "view.asiae.co.kr",
+     "title": "서울 서대문 빌라 화재...\"창문 깨지며 불 확산\" [뉴스UP]",
+     "press": "ytn.co.kr",
      "publishedAt": "2026-12-15T23:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005856973?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/052/0002447396?sid=102"
     }
    ]
   },
@@ -48,62 +48,62 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 20,
+   "articles90": 23,
    "recent20": 8,
    "press": 17,
-   "firstArticleAt": "2026-12-15T21:42:00.000Z",
+   "firstArticleAt": "2026-12-15T21:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[날씨] 오늘 전국 대부분 비… 제주 최대 60㎜ 강원산지엔 눈",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-15T23:10:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087146"
+     "title": "[공항날씨] 제주공항 최대 60㎜ 더 온다…전국 공항 17일까지 비·강풍",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-15T23:20:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889384"
     },
     {
-     "title": "[오늘 날씨] 오후부터 전국 비⋯강원 산지 15㎝ 이상 눈",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-15T23:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001084362?sid=103"
+     "title": "[전국 지역별 오늘의 날씨 및 내일날씨]오늘과 내일 전국 비 또는 눈, 강...",
+     "press": "economytalk.kr",
+     "publishedAt": "2026-12-15T23:18:00.000Z",
+     "link": "https://www.economytalk.kr/news/articleView.html?idxno=425917"
     },
     {
-     "title": "[날씨] 전국 다시 겨울비, 강원 산지도 폭설…주말 영하권 추위",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-15T23:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936708?sid=103"
+     "title": "[오늘날씨] 강원북부산지 15㎝ 이상 눈…17일까지 전국 비·눈에 강풍",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-15T23:16:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889383"
     }
    ]
   },
   {
-   "keyword": "운전석 비운 자율주행택시",
+   "keyword": "김정은 신의주시 시찰",
    "sources": [
     "nate"
    ],
    "articles90": 8,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-15T21:56:00.000Z",
-   "exclusive": false,
+   "press": 5,
+   "firstArticleAt": "2026-12-15T22:02:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 국내 최초 '운전석 비운 자율주행택시'",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-15T23:02:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328336/?sc=Naver"
+     "title": "김정은, 신의주 채소공장 준공식 참석…지방경제 행보 계속",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-15T23:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012314127?sid=100"
     },
     {
-     "title": "운전자 없는 '자율주행 택시'…'레벨4' 서울서 첫 운행",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-15T22:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410841?sid=102"
+     "title": "김정은, 신의주 채소공장 준공식 참석…\"살기 좋은 낙원으로 전변\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T22:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014385875?sid=100"
     },
     {
-     "title": "[포토] 미래 모빌리티의 시작…운전석 비운 택시",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-15T22:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003497371?sid=103"
+     "title": "김정은, 신의주시 남새종합가공공장과 하단종합봉사소 시찰",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-15T22:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016501510?sid=100"
     }
    ]
   },
@@ -113,12 +113,18 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-15T21:49:00.000Z",
+   "firstArticleAt": "2026-12-15T22:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정관 산업장관, 美 76억달러 캐피털콜 \"타당성 논의\"…관세 15% 유지 전...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-15T23:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005856976?sid=101"
+    },
     {
      "title": "미 \"10조 원 더 보내라\"‥김정관 긴급 방미",
      "press": "imnews.imbc.com",
@@ -130,19 +136,46 @@
      "press": "hani.co.kr",
      "publishedAt": "2026-12-15T22:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002837065?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "운전석 비운 자율주행택시 운행",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-15T21:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "운전자 없는 '자율주행 택시'…'레벨4' 서울서 첫 운행",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-15T22:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410841?sid=102"
     },
     {
-     "title": "美 76억불 추가 송금 요구에...김정관 “근거·타당성 논의”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-15T21:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004693255?sid=104"
+     "title": "[포토] 미래 모빌리티의 시작…운전석 비운 택시",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-15T22:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003497371?sid=103"
+    },
+    {
+     "title": "[포토] 국내 첫 레벨4 무인 자율주행택시 시동",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-15T22:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003497369?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1657,
+  "flagged": 1659,
   "matched": 761,
   "avgLeadMin": 758,
   "recent": [
