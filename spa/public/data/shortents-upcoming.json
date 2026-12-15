@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-15T04:35:01.651Z",
+ "builtAt": "2026-12-15T04:45:04.671Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,109 +15,171 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-15T03:06:00.000Z",
+   "articles90": 13,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-15T03:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[이슈] 헌재, '조희대 탄핵심판' 29일 첫 변론준비기일 '속도전'… '신속...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-15T04:42:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750767"
+    },
+    {
+     "title": "29일 '조희대 탄핵' 첫 변론준비기일...이해충돌 논란 '변수'",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-15T04:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447002?sid=102"
+    },
     {
      "title": "‘헌재 소장급’ 조희대 대리인단 “이건 선 넘었다”",
      "press": "ichannela.com",
      "publishedAt": "2026-12-15T04:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/449/0000370786?sid=115"
-    },
-    {
-     "title": "‘조희대 대리인’ 이종석 전 헌재소장 “탄핵, 선 넘었다”…조 대법원...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-15T04:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003489096?sid=102"
-    },
-    {
-     "title": "이종석 前헌재소장 \"조희대 탄핵소추, 선 넘어…정치 사건과 달라\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-15T04:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003166590?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "하이닉스",
-   "sources": [
-    "google"
-   ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-15T03:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "코스피, 4%대 하락에 5000선 아래로...삼성전자 3%, SK하이닉스 5.5% 급락",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-15T04:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015464?sid=101"
-    },
-    {
-     "title": "SK하이닉스, 일본 반도체 공장 신설 검토…글로벌 AI 메모리 생산망 확...",
-     "press": "koreaittimes.com",
-     "publishedAt": "2026-12-15T04:26:00.000Z",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160153"
-    },
-    {
-     "title": "[속보]\"개미 다죽겠네\"…삼성전자 시총 장중 1천조원 붕괴, SK하이닉스도...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-15T04:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001045946?sid=101"
     }
    ]
   },
   {
    "keyword": "고딩형사 윤경호, 47세에 19세 연기",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-15T03:09:00.000Z",
+   "articles90": 13,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2026-12-15T03:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘47세’ 윤경호, ‘19세’ 아역배우 됐다…‘고딩형사’로 데뷔 20년 만...",
+     "title": "47세 아역배우 윤경호+케미 요정 김혜윤의 '고딩형사' [SQ현장]",
+     "press": "newsq.co.kr",
+     "publishedAt": "2026-12-15T04:42:00.000Z",
+     "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501336"
+    },
+    {
+     "title": "윤경호, '김혜윤 코인' 탑승할까...47세에 첫 영화 주연 도전",
+     "press": "raonnews.com",
+     "publishedAt": "2026-12-15T04:38:00.000Z",
+     "link": "https://www.raonnews.com/news/article.html?no=63642"
+    },
+    {
+     "title": "윤경호, 47세에 19세 고교생 역…\"선물로 돌아온 것 같다\"",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-15T04:37:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093643"
+    }
+   ]
+  },
+  {
+   "keyword": "에버랜드 쌍둥이 판다",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-15T03:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"푸바오에 안부 전해줘\"…쌍둥이 판다들도 중국행",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-15T04:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982754?sid=102"
+    },
+    {
+     "title": "삼성물산 에버랜드, 쌍둥이 판다와 작별…1258일간의 행복한 동행",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-15T04:36:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065586273982843"
+    },
+    {
+     "title": "“1258일간 고마웠어”…에버랜드 쌍둥이 판다 ‘루이·후이바오’ 눈물...",
      "press": "sportsseoul.com",
      "publishedAt": "2026-12-15T04:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001287847"
+     "link": "https://n.news.naver.com/mnews/article/468/0001287848?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "윤호중 행정안전부 장관",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 20,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-15T03:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'국정 경험' 쌓고 여의도 복귀 윤호중…\"지난 1년 가장 보람되고 빛나는...",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-15T04:36:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124870"
     },
     {
-     "title": "노안으로 주연 꿰찬 윤경호·동안으로 잠입한 김혜윤…콤플렉스의 재발...",
-     "press": "sports.khan.co.kr",
+     "title": "이임사 하는 윤호중 장관",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T04:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014384206?sid=100"
+    },
+    {
+     "title": "'이임' 윤호중, 직원들과 마지막 인사",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-15T04:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014384200?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이동형 TV 품질 비교",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-15T03:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이동형TV 배터리 2.3배 차이…6시간 27분 가는 제품은?",
+     "press": "ibabynews.com",
+     "publishedAt": "2026-12-15T04:40:00.000Z",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158289"
+    },
+    {
+     "title": "39만원대 이동형 TV의 반전…배터리 사용시간 삼성의 2.3배",
+     "press": "dailian.co.kr",
      "publishedAt": "2026-12-15T04:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001155073"
+     "link": "https://n.news.naver.com/mnews/article/119/0003166594?sid=101"
     },
     {
-     "title": "\"아역 윤경호, 액션배우 김혜윤\"…'고딩형사', 반전 코미디 (보고회)",
-     "press": "dispatch.co.kr",
-     "publishedAt": "2026-12-15T04:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/433/0000133247"
+     "title": "이동형TV 5종 비교해보니…안전성 '합격', 화질·배터리는 '천차만별'",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-15T03:56:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69560"
     }
    ]
   },
   {
    "keyword": "강유정 문체부 장관",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 8,
    "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-15T03:06:00.000Z",
-   "exclusive": true,
+   "press": 4,
+   "firstArticleAt": "2026-12-15T03:36:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -127,145 +189,16 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014384239?sid=100"
     },
     {
-     "title": "김미 백범김구기념관장과 이동하는 강유정 문체부 장관",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T04:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014384238?sid=100"
-    },
-    {
      "title": "방명록 작성하는 강유정 장관",
      "press": "newsis.com",
      "publishedAt": "2026-12-15T04:29:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014384240?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "에버랜드 쌍둥이 판다",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-15T03:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“1258일간 고마웠어”…에버랜드 쌍둥이 판다 ‘루이·후이바오’ 눈물...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-15T04:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/468/0001287848?sid=103"
     },
     {
-     "title": "[속보] “루이, 후이 잘가렴”…언니 푸바오 이어 중국 가는 쌍둥이 판...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-15T04:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000164002?sid=104"
-    },
-    {
-     "title": "에버랜드, 쌍둥이 판다 ‘루이·후이바오’ 환송식",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-15T04:02:00.000Z",
-     "link": "https://www.naeil.com/news/read/612385?ref=naver"
-    }
-   ]
-  },
-  {
-   "keyword": "조작기소 특검 기록 요청",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-15T03:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조작기소 특검, 檢미래위 진상조사단에 사건 기록 요청",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-15T04:28:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261215509789?OutUrl=naver"
-    },
-    {
-     "title": "조작기소 특검, 검찰미래위 진상조사단에 기록 송부 요청",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-15T04:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410653?sid=102"
-    },
-    {
-     "title": "조작기소 특검, 검찰미래위 진상조사단에 사건 기록 송부 요청",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-15T03:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015460?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "장윤기 케이블타이 공방",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-15T03:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"형량 무겁다\" 반성문 내겠다는 장윤기… 유족은 사형 선고 호소",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-15T04:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971491?sid=102"
-    },
-    {
-     "title": "'여고생 살해' 장윤기 항소심…케이블타이 '공방'(종합)",
+     "title": "김미 백범김구기념관장과 이동하는 강유정 문체부 장관",
      "press": "newsis.com",
-     "publishedAt": "2026-12-15T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014384148?sid=102"
-    },
-    {
-     "title": "\"납치·결박용 도구\" vs \"쓸 생각 없었다\"…여고생 살해 장윤기, 항소심...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-15T03:53:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000093624"
-    }
-   ]
-  },
-  {
-   "keyword": "파리의 한국 미술가들",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-15T03:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "파리로 간 한국 미술가들, 낯선 도시에서 찾은 예술의 길",
-     "press": "nc.press",
-     "publishedAt": "2026-12-15T04:07:00.000Z",
-     "link": "https://www.nc.press/news/articleView.html?idxno=633366"
-    },
-    {
-     "title": "파리로 건너간 한국 미술가들의 삶과 예술",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016499850?sid=103"
-    },
-    {
-     "title": "파리로 간 한국 미술가들의 작품들",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016499843?sid=103"
+     "publishedAt": "2026-12-15T04:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014384238?sid=100"
     }
    ]
   }
