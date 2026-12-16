@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T21:27:04.747Z",
+ "builtAt": "2026-12-16T21:37:07.988Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,27 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "이재명 G20 페루 방문",
+   "keyword": "페루 도착 이재명 김혜경",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 21,
-   "recent20": 4,
-   "press": 18,
-   "firstArticleAt": "2026-12-16T20:00:00.000Z",
+   "articles90": 15,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-16T20:10:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 리마 도착…페루와 방산·AI 협력 논의",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-16T21:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411114?sid=100"
+    },
     {
      "title": "李대통령, 페루 리마 도착…新정부와 방산·AI 협력으로 중남미 공략",
      "press": "mk.co.kr",
@@ -33,24 +40,52 @@
      "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-16T21:18:00.000Z",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449978"
-    },
-    {
-     "title": "이재명 대통령, 페루 신정부와 방산·AI 협력 논의…기업 진출 지원",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-16T21:18:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784542"
     }
    ]
   },
   {
-   "keyword": "한미 전작권 전환 기대",
+   "keyword": "러트닉 삼성 지분 요구 부인",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-16T20:02:00.000Z",
+   "articles90": 10,
+   "recent20": 4,
+   "press": 10,
+   "firstArticleAt": "2026-12-16T20:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "러트닉, \"삼성 지분 15% 요구는 가짜뉴스\" … FT에 기사 철회·사과 요구",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-16T21:36:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/17/2026121750010.html"
+    },
+    {
+     "title": "‘삼성 지분 15% 요구’ FT 보도에…한·미 장관 “가짜뉴스”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-16T21:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001891799?sid=104"
+    },
+    {
+     "title": "'삼성 지분 15% 요구설'에 발칵…한미 통상장관 입모아 \"가짜뉴스\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-16T21:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005456471?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "한미 전작권 전환 발표 기대",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-16T20:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -73,43 +108,11 @@
      "link": "http://www.kgnews.co.kr/news/article.html?no=924008"
     }
    ]
-  },
-  {
-   "keyword": "북한인권결의안 채택",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-16T20:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유엔, 북한인권결의안 11년 만에 표결 채택‥미국은 기권",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-16T21:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542674?sid=104"
-    },
-    {
-     "title": "유엔총회, 미국 기권 속 ‘북 인권결의안’ 11년 만에 표결 채택",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-16T21:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012314898?sid=104"
-    },
-    {
-     "title": "유엔총회, 북한인권결의안 22년 연속 채택",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-16T20:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004221129?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1670,
+  "flagged": 1673,
   "matched": 786,
   "avgLeadMin": 819,
   "recent": [
