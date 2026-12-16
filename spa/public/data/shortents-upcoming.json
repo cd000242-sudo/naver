@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T20:16:42.306Z",
+ "builtAt": "2026-12-16T20:26:46.290Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,85 +8,90 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 6,
  "candidates": [
+  {
+   "keyword": "이재명 G20 페루 방문",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 8,
+   "press": 11,
+   "firstArticleAt": "2026-12-16T19:44:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李, 페루 1박2일 공식방문 일정 돌입…‘방산 협력’ 성과 주목",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-16T20:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573201?sid=100"
+    },
+    {
+     "title": "李대통령, 페루 도착…동포 만찬간담회로 일정 시작",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-16T20:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005456453?sid=100"
+    },
+    {
+     "title": "李대통령, 페루 리마 도착…핵심광물·K방산 협력",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-16T20:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004693642?sid=100"
+    }
+   ]
+  },
   {
    "keyword": "북한인권결의안 채택",
    "sources": [
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 0,
+   "recent20": 2,
    "press": 10,
-   "firstArticleAt": "2026-12-16T18:49:00.000Z",
+   "firstArticleAt": "2026-12-16T19:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "유엔총회 북한인권결의안 11년만에 표결 채택",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-16T19:38:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261217024364419"
+     "title": "유엔총회, 북한인권결의안 11년 만에 표결 채택…미국은 기권",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-16T20:22:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612170003?mtm_campaign=naver"
     },
     {
-     "title": "유엔, 북한인권결의안 22년 연속 채택…美 기권에 10년 합의 관행 깨져",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-16T19:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005857478?sid=104"
+     "title": "유엔 총회, 북한인권결의안 22년 연속 채택…11년 만에 표결",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-16T20:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009349461?sid=104"
     },
     {
-     "title": "유엔 총회, 22년 연속 북한인권결의 채택…미국은 기권",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-16T19:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014388373?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 G20 페루 방문",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 7,
-   "press": 7,
-   "firstArticleAt": "2026-12-16T19:44:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령, 페루 공식 방문 돌입…방산·AI 협력 논의",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-16T20:16:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2661903"
-    },
-    {
-     "title": "李대통령, 페루 리마 도착…정상회담서 방산·AI 등 협력 논의",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-16T20:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005620492?sid=100"
-    },
-    {
-     "title": "李대통령, 페루 리마 도착…동포 간담회로 공식 일정 돌입",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-16T20:10:00.000Z",
-     "link": "https://www.ajunews.com/view/20261217050509679"
+     "title": "유엔 총회, 미국 기권 속에 22년 연속 북한인권결의안 채택",
+     "press": "voakorea.com",
+     "publishedAt": "2026-12-16T19:56:00.000Z",
+     "link": "https://www.voakorea.com/a/8236799.html"
     }
    ]
   },
   {
    "keyword": "한미 전작권 전환 기대",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-16T19:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한미, 전작권 원론 입장만 확인…18일 정상회담 '분수령'",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-16T20:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000549842?sid=101"
+    },
     {
      "title": "강신철 “한미 동맹 새롭게 출발” 헤그세스 “동맹 현대화에 노력”",
      "press": "seoul.co.kr",
@@ -98,12 +103,6 @@
      "press": "donga.com",
      "publishedAt": "2026-12-16T19:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003770424?sid=100"
-    },
-    {
-     "title": "한미 국방 \"전작권 전환연도 논의 진전 포함 내년초 SCM 기대\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-16T19:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542657?sid=104"
     }
    ]
   }
