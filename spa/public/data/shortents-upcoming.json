@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T01:12:00.644Z",
+ "builtAt": "2026-12-16T01:22:04.482Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 7,
  "candidates": [
-  {
-   "keyword": "삼성전자 가전 독점 공급",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 55,
-   "recent20": 3,
-   "press": 55,
-   "firstArticleAt": "2026-12-15T23:43:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "가전업계, 美 주택 건설사 '메리티지 홈즈'에 가전 공급·'LG 쿼드 컬러 ...",
-     "press": "wsobi.com",
-     "publishedAt": "2026-12-16T01:08:00.000Z",
-     "link": "https://www.wsobi.com/news/articleView.html?idxno=400546"
-    },
-    {
-     "title": "삼성전자, B2B 사업 확대…美 메리티지 홈즈에 가전 독점 공급",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-16T01:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004220744?sid=101"
-    },
-    {
-     "title": "삼성전자, 美 5위 건설사 뚫었다… 2029년까지 가전 독점 공급",
-     "press": "koreaittimes.com",
-     "publishedAt": "2026-12-16T00:54:00.000Z",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160176"
-    }
-   ]
-  },
   {
    "keyword": "네이버 버드",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 50,
-   "recent20": 13,
-   "press": 49,
-   "firstArticleAt": "2026-12-15T23:44:00.000Z",
+   "articles90": 51,
+   "recent20": 7,
+   "press": 50,
+   "firstArticleAt": "2026-12-15T23:56:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "네이버 버드 \"검색·예약·결제 묶어 생활 밀착형 AI 비서로 승부\"",
-     "press": "econovill.com",
-     "publishedAt": "2026-12-16T01:10:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=761025"
+     "title": "네이버, AI 비서 '버드' 출격…검색 넘어 쇼핑·결제까지 대신한다",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-16T01:18:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852211"
     },
     {
-     "title": "모두의 AI 출시 다음 날…네이버 ‘버드’로 맞불",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-16T01:02:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612160928034220494"
+     "title": "\"말하지 않아도 알아서 척척\"...네이버, 개인형 AI 에이전트 '버드' 출격",
+     "press": "techm.kr",
+     "publishedAt": "2026-12-16T01:16:00.000Z",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158388"
     },
     {
-     "title": "네이버, AI 비서 ‘버드’ 출시…‘손안의 비서’ 선점 경쟁 본격화",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-16T01:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004693323?sid=105"
+     "title": "플랫폼 연동으로 승부…네이버, AI 에이전트 '버드' 출시",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-16T01:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276389?sid=101"
     }
    ]
   },
@@ -80,43 +48,42 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 29,
-   "recent20": 20,
-   "press": 23,
-   "firstArticleAt": "2026-12-16T00:41:00.000Z",
+   "articles90": 26,
+   "recent20": 12,
+   "press": 19,
+   "firstArticleAt": "2026-12-16T00:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령, G20서 경제안보 외교 가속…AI·통상·공급망 협력 확대",
-     "press": "newswhoplus.com",
-     "publishedAt": "2026-12-16T01:10:00.000Z",
-     "link": "https://www.newswhoplus.com/news/articleView.html?idxno=77200"
+     "title": "EU 집행위원장과 회담 갖는 이재명 대통령",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-16T01:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009347793?sid=100"
     },
     {
-     "title": "시진핑, G20서 트럼프 \"좋은 친구\" 예우…휴전·엔비디아는 숙제",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-16T01:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006426171?sid=104"
+     "title": "EU 집행위원장과 기념촬영 하는 이재명 대통령",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-16T01:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009347794?sid=100"
     },
     {
-     "title": "이재명·트럼프, 19일 마러라고서 정상회담…한미 경제·안보 협력 확대...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-16T01:10:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852209"
+     "title": "위성락 안보실장, G20 정상회의 성과 관련 브리핑",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-16T01:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014386370?sid=100"
     }
    ]
   },
   {
    "keyword": "서대문구 빌라 화재 현장",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-15T23:50:00.000Z",
+   "articles90": 19,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-15T23:53:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -141,80 +108,47 @@
    ]
   },
   {
-   "keyword": "헌재 평의 개최",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-16T00:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "헌재, 17일 전원재판부 평의 개최 예정",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-16T00:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014386260?sid=102"
-    },
-    {
-     "title": "헌재, 17일 대법원장 탄핵심판 관련 전원재판부 평의 개최 예정",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-16T00:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014386250?sid=102"
-    },
-    {
-     "title": "헌재, 내일 전원재판부 평의 열어 조희대 탄핵심판 진행 논의",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-16T00:38:00.000Z",
-     "link": "https://www.ajunews.com/view/20261216091851148"
-    }
-   ]
-  },
-  {
    "keyword": "규제",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 8,
-   "recent20": 4,
-   "press": 8,
-   "firstArticleAt": "2026-12-16T00:49:00.000Z",
-   "exclusive": false,
+   "articles90": 10,
+   "recent20": 8,
+   "press": 9,
+   "firstArticleAt": "2026-12-16T00:52:00.000Z",
+   "exclusive": true,
    "capped": true,
    "samples": [
     {
-     "title": "[이슈 직썰] 오픈AI, AI 규제 전담기관 신설 제안…개발 단계부터 안전...",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-16T01:10:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157154"
+     "title": "저축은행 포용·생산적 금융 참여 확대…대출 규제 완화",
+     "press": "popcornnews.net",
+     "publishedAt": "2026-12-16T01:20:00.000Z",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=144335"
     },
     {
-     "title": "G20, AI 규제 각국 자율에 맡긴다",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-16T01:08:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003472"
+     "title": "트럼프·시진핑, 만찬 회담 시작…무역 휴전 연장·AI 규제 논의 주목",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-16T01:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410892?sid=102"
     },
     {
-     "title": "저축은행 레버리지 투자 규제 강화…대형사 주식 보유 한도 2배 확대",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-16T01:04:00.000Z",
-     "link": "https://www.viva100.com/article/20261216500370"
+     "title": "G20 공식일정 마무리…\"AI 규제, '각국 주권'에 맡겨\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-16T01:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410891?sid=104"
     }
    ]
   },
   {
    "keyword": "11월 취업자 증가 9.4만명",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-15T23:50:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-16T00:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -237,11 +171,43 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009347566?sid=101"
     }
    ]
+  },
+  {
+   "keyword": "조희대 탄핵심판 착수",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-16T00:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헌재, 조희대 탄핵심판 증거 확보 착수...17일 첫 전원재판부 평의",
+     "press": "wikileaks-kr.org",
+     "publishedAt": "2026-12-16T01:12:00.000Z",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196389"
+    },
+    {
+     "title": "‘조희대 탄핵 대리인’ 이은애 전 헌법재판관 “소추권 남용 살필 것”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-16T00:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002837078?sid=102"
+    },
+    {
+     "title": "헌재, 17일 曺 탄핵심판 첫 평의…진행 상황 논의",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-16T00:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015655?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1662,
+  "flagged": 1663,
   "matched": 769,
   "avgLeadMin": 782,
   "recent": [
