@@ -166,7 +166,9 @@ test('real login preload and IPC require explicit consent before moving the fixt
       env: { ...process.env, ...profile.env, LICENSE_SERVER_URL: serverUrl },
     });
     await waitForMainWindow(app);
-    expect(await app.evaluate(({ app }) => app.getPath('userData'))).toBe(userData);
+    // V8 can reject the first main-process evaluate ("Promise was collected") when a startup GC
+    // runs before the inspector reply; poll so only a wrong or never-readable path fails.
+    await expect.poll(() => app!.evaluate(({ app }) => app.getPath('userData')).catch(() => null), { timeout: 15_000 }).toBe(userData);
     await fs.mkdir(path.dirname(licenseFile), { recursive: true });
     await fs.writeFile(licenseFile, JSON.stringify({
       isValid: true, licenseType: 'premium', authMethod: 'credentials', userId: FIXTURE_USER,
