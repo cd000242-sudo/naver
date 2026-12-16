@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T04:23:25.365Z",
+ "builtAt": "2026-12-16T04:33:32.584Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "벤츠 에어포트 스튜디오",
+   "keyword": "이재명 트럼프 마러라고 회담",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 4,
-   "press": 27,
-   "firstArticleAt": "2026-12-16T03:00:00.000Z",
+   "articles90": 15,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-16T03:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "벤츠코리아, 인천공항 2터미널에 브랜드 체험 공간 개관",
-     "press": "autotimes.co.kr",
+     "title": "이대통령, 시진핑과 16분 회동… 19일엔 트럼프와 정상회담",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-16T04:32:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3458024"
+    },
+    {
+     "title": "이 대통령, 19일 '트럼프와 정상회담'…전작권·핵잠 합의 결과 주목",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-16T04:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396298?sid=100"
+    },
+    {
+     "title": "19일 이재명-트럼프 4번째 정상회담… ‘알래스카 LNG’ 담판 지을까",
+     "press": "segyebiz.com",
      "publishedAt": "2026-12-16T04:22:00.000Z",
-     "link": "http://autotimes.co.kr/detail.php?number=690413&thread=27"
-    },
-    {
-     "title": "벤츠, 인천공항에 '에어포트 스튜디오' 개관…“고객 서비스 차별화”",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-16T04:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003497575?sid=103"
-    },
-    {
-     "title": "공항까지 들어간 메르세데스-벤츠…전시장 밖 고객 잡기",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-16T04:16:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=759485"
+     "link": "http://www.segyebiz.com/newsView/20261216510407?OutUrl=naver"
     }
    ]
   },
@@ -48,10 +48,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-16T02:58:00.000Z",
+   "articles90": 13,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-16T03:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,194 +76,66 @@
    ]
   },
   {
-   "keyword": "교육부 AI 윤리원칙 개정",
+   "keyword": "온통대전 카드정보 유출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-16T03:00:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-16T03:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "교육부, AI 교육 윤리 강화…알고리즘 편향 방지",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-16T03:52:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006673"
+     "title": "지역화폐 '온통대전' 카드 정보 유출 가능성… 320여 명에 재발급 권고",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-16T04:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971750?sid=102"
     },
     {
-     "title": "교육 AI 활용, 교원의 전문적 판단 우선",
-     "press": "hangyo.com",
-     "publishedAt": "2026-12-16T03:16:00.000Z",
-     "link": "https://www.hangyo.com/news/article.html?no=110441"
-    },
-    {
-     "title": "“과제·연구물에 AI 활용 밝혀야”…교육부, AI 윤리원칙 개정 시안 공...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-16T03:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002837121?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 트럼프 마러라고 회담",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 17,
-   "recent20": 5,
-   "press": 14,
-   "firstArticleAt": "2026-12-16T02:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "19일 이재명-트럼프 4번째 정상회담… ‘알래스카 LNG’ 담판 지을까",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-16T04:22:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261216510407?OutUrl=naver"
-    },
-    {
-     "title": "李, 19일 한·미 회담…트럼프, ‘겨울 백악관’ 마러라고로 초대",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-16T04:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003572979?sid=100"
-    },
-    {
-     "title": "마러라고에서 쓰는 '마스가 2라운드'…관세협상 카드서 성장동력으로",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-16T04:06:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449890"
-    }
-   ]
-  },
-  {
-   "keyword": "이종욱 박남춘 점검",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-16T03:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토]탐지견이 찾아낸 탐지물 살펴보는 이종욱 관세청장-박남춘 인천국...",
+     "title": "\"온통대전도 뚫렸다\"…정보 유출 가능성↑",
      "press": "edaily.co.kr",
-     "publishedAt": "2026-12-16T04:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006426309?sid=100"
+     "publishedAt": "2026-12-16T04:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006426318?sid=100"
     },
     {
-     "title": "위해물품 단속 현장 찾은 이종욱 청장과 박남춘 사장",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-16T03:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016502611?sid=102"
-    },
-    {
-     "title": "마약탐지견 탐지시연 지켜보는 이종욱 청장과 박남춘 사장",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-16T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016502609?sid=102"
+     "title": "[네트] 대전시, 온통대전 카드정보 유출 가능성 확인...외부 전송 흔적...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-16T03:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447573?sid=102"
     }
    ]
   },
   {
-   "keyword": "윤상도",
+   "keyword": "프로포폴 ADHD치료제 기준 강화",
    "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-16T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 탄핵 후폭풍…윤상도 서울북부지법원장 사의 표명",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-16T04:10:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261216510172?OutUrl=naver"
-    },
-    {
-     "title": "윤상도 서울북부지법원장 사의 표명…조희대 탄핵국면 첫 법원장 사의",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-16T03:24:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612160102?mtm_campaign=naver"
-    },
-    {
-     "title": "윤상도 서울북부지법원장 사의 표명…조희대 탄핵안 가결 후 처음",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-16T03:04:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369048"
-    }
-   ]
-  },
-  {
-   "keyword": "박규리 외사시 후유증 고백",
-   "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-16T02:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박규리, 34세에 겪은 급성 뇌출혈…\"외사시 후유증 남아\" (기분 좋은 날...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-16T04:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331372"
-    },
-    {
-     "title": "박규리, 34세에 뇌출혈로 죽을 뻔했다…14년째 외사시 후유증",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-16T03:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001310766"
-    },
-    {
-     "title": "가수 박규리, 34세에 겪은 뇌출혈… \"외사시 후유증 남아\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-16T02:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000971744"
-    }
-   ]
-  },
-  {
-   "keyword": "기계체조 여성스포츠대상 수상",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
    "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-16T02:54:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-16T03:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[사진]대상 수상하는 김길리",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-16T03:11:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/109/0005654127"
+     "title": "프로포폴·ADHD치료제 오남용 막는다···안전사용기준 강화",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-16T04:13:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505067"
     },
     {
-     "title": "[사진]대상 수상 소감 말하는 김길리",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-16T03:11:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/109/0005654129"
+     "title": "식약처, 프로포폴·ADHD 치료제 안전사용기준 강화...의료용 마약류 오남...",
+     "press": "idsn.co.kr",
+     "publishedAt": "2026-12-16T04:06:00.000Z",
+     "link": "https://idsn.co.kr/news/view/1065585943658997"
     },
     {
-     "title": "[사진]여자농구 국가대표팀 'MBN 여성스포츠대상 최우수상'",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-16T02:58:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/109/0005654123"
+     "title": "식약처 '프로포폴·ADHD약' 안전기준 강화",
+     "press": "safetimes.co.kr",
+     "publishedAt": "2026-12-16T03:48:00.000Z",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248651"
     }
    ]
   },
@@ -303,10 +175,28 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1665,
-  "matched": 767,
-  "avgLeadMin": 789,
+  "flagged": 1667,
+  "matched": 770,
+  "avgLeadMin": 793,
   "recent": [
+   {
+    "keyword": "nba",
+    "hitKeyword": "이현중 NBA 진출 가능성",
+    "hitAt": "2026-12-16T13:30:00+09:00",
+    "leadMin": 4267
+   },
+   {
+    "keyword": "갈등",
+    "hitKeyword": "청담 아파트 배달 갈등",
+    "hitAt": "2026-12-16T13:30:00+09:00",
+    "leadMin": 1223
+   },
+   {
+    "keyword": "아파트",
+    "hitKeyword": "청담 아파트 배달 갈등",
+    "hitAt": "2026-12-16T13:30:00+09:00",
+    "leadMin": 128
+   },
    {
     "keyword": "하루",
     "hitKeyword": "삼성 직장인 하루 지출",
@@ -348,24 +238,6 @@
     "hitKeyword": "메시 MLS MVP 수상",
     "hitAt": "2026-12-16T11:30:00+09:00",
     "leadMin": 8
-   },
-   {
-    "keyword": "네이버 버드",
-    "hitKeyword": "네이버 버드 출시",
-    "hitAt": "2026-12-16T11:00:00+09:00",
-    "leadMin": 58
-   },
-   {
-    "keyword": "삼성전자, 美 가전 독점 공급",
-    "hitKeyword": "삼성전자 배당 전망",
-    "hitAt": "2026-12-16T11:00:00+09:00",
-    "leadMin": 28
-   },
-   {
-    "keyword": "서초소방관 2명 성폭행 혐의",
-    "hitKeyword": "서초 소방관 성폭행 입건",
-    "hitAt": "2026-12-16T11:00:00+09:00",
-    "leadMin": 28
    }
   ]
  }
