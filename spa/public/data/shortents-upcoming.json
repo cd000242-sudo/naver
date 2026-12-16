@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T04:43:35.721Z",
+ "builtAt": "2026-12-16T04:53:39.555Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -18,60 +18,27 @@
    "articles90": 14,
    "recent20": 3,
    "press": 13,
-   "firstArticleAt": "2026-12-16T03:15:00.000Z",
+   "firstArticleAt": "2026-12-16T03:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한미, 19일 정상회담…전작권·조선·대미투자 논의",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-16T04:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001168129?sid=100"
+    },
+    {
+     "title": "한미 정상회담 19일 개최...靑 “관세 15% 틀 안에서 협의 중”",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-16T04:46:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1145103"
+    },
     {
      "title": "트럼프·시진핑, 한반도 문제 논의…李, 북미 대화 물꼬 트나",
      "press": "ajunews.com",
      "publishedAt": "2026-12-16T04:36:00.000Z",
      "link": "https://www.ajunews.com/view/20261216101647456"
-    },
-    {
-     "title": "이대통령, 시진핑과 16분 회동… 19일엔 트럼프와 정상회담",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-16T04:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3458024"
-    },
-    {
-     "title": "이 대통령, 19일 '트럼프와 정상회담'…전작권·핵잠 합의 결과 주목",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-16T04:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396298?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "임웅순 재송부 요청",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-16T03:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청",
-     "press": "kado.net",
-     "publishedAt": "2026-12-16T04:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000217426?sid=100"
-    },
-    {
-     "title": "李, 임웅순·강금실·홍익표 청문보고서 재송부 요청",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-16T04:10:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031778"
-    },
-    {
-     "title": "이 대통령, 강금실 등 청문보고서 재송부 요청",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-16T03:56:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547305"
     }
    ]
   },
@@ -83,10 +50,16 @@
    "articles90": 7,
    "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-16T03:18:00.000Z",
+   "firstArticleAt": "2026-12-16T03:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "온통대전 카드정보 1만2259건 유출 가능성…대전시, 긴급 대응체계 가동",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-16T04:42:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246202"
+    },
     {
      "title": "온통대전 카드정보 '1만 2천여 건' 유출 가능성…내 카드는 안전할까?",
      "press": "tjb.co.kr",
@@ -98,12 +71,39 @@
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-16T04:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000971750?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "임웅순 재송부 요청",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-16T03:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李 대통령, 임웅순 등 3명 청문보고서 재송부 요청",
+     "press": "jbnews.com",
+     "publishedAt": "2026-12-16T04:52:00.000Z",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1518451"
     },
     {
-     "title": "\"온통대전도 뚫렸다\"…정보 유출 가능성↑",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-16T04:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006426318?sid=100"
+     "title": "이 대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청",
+     "press": "kado.net",
+     "publishedAt": "2026-12-16T04:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000217426?sid=100"
+    },
+    {
+     "title": "李, 임웅순·강금실·홍익표 청문보고서 재송부 요청",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-16T04:10:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031778"
     }
    ]
   },
@@ -112,13 +112,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
    "firstArticleAt": "2026-12-16T03:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "식약처, 프로포폴 월 3회·연 12회 제한…ADHD 약 규제 강화",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-16T04:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005778614?sid=103"
+    },
     {
      "title": "프로포폴 연 12회·월 3회 제한…360㎎ 초과 처방 사유 기록",
      "press": "etnews.com",
@@ -130,12 +136,6 @@
      "press": "enewstoday.co.kr",
      "publishedAt": "2026-12-16T04:13:00.000Z",
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505067"
-    },
-    {
-     "title": "식약처, 프로포폴·ADHD 치료제 안전사용기준 강화...의료용 마약류 오남...",
-     "press": "idsn.co.kr",
-     "publishedAt": "2026-12-16T04:06:00.000Z",
-     "link": "https://idsn.co.kr/news/view/1065585943658997"
     }
    ]
   },
@@ -164,19 +164,19 @@
      "link": "https://n.news.naver.com/mnews/article/629/0000562264?sid=100"
     },
     {
-     "title": "'조희대 대법원장 탄핵 정국' 물 마시는 장동혁 대표 [포토]",
+     "title": "국힘, 曺 탄핵 6대 사유 반박...장동혁 \"정권 끌어내릴 기폭제\" [TF사진관...",
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-16T03:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000562260?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/629/0000562259?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1664,
-  "matched": 769,
-  "avgLeadMin": 787,
+  "flagged": 1662,
+  "matched": 768,
+  "avgLeadMin": 788,
   "recent": [
    {
     "keyword": "nba",
