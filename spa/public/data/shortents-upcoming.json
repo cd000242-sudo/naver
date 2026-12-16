@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T02:02:18.622Z",
+ "builtAt": "2026-12-16T02:12:21.885Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,133 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 16,
  "candidates": [
   {
-   "keyword": "19일 트럼프와 정상회담",
+   "keyword": "11월 취업자 증가",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 82,
-   "recent20": 10,
-   "press": 65,
+   "articles90": 48,
+   "recent20": 7,
+   "press": 39,
    "firstArticleAt": "2026-12-16T00:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "19일 한미정상회담…靑 “대미투자·안보 다 진전시킬 여건”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-16T01:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004693360?sid=100"
+     "title": "취업자 증가 폭 5개월 만에 최저…정부, 연내 '국민일자리 프로젝트' 발...",
+     "press": "kado.net",
+     "publishedAt": "2026-12-16T02:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000217408?sid=100"
     },
     {
-     "title": "李대통령, 19일 美 마러라고서 트럼프와 네 번째 정상회담",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-16T01:58:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612161036460a45"
+     "title": "11월 취업자 증가폭 5개월 만에 10만 명 밑으로 떨어졌다 : 청년 취업자...",
+     "press": "huffingtonpost.kr",
+     "publishedAt": "2026-12-16T02:10:00.000Z",
+     "link": "https://www.huffingtonpost.kr/article/262963"
     },
     {
-     "title": "19일 마러라고서 트럼프 초청 韓美 정상회담...李대통령 취임 후 네번째",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-16T01:58:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107329"
+     "title": "반도체·기계 수출 호조 힘입어 제조업 고용 한 달 만에 증가 전환",
+     "press": "mtnews.net",
+     "publishedAt": "2026-12-16T02:06:00.000Z",
+     "link": "https://www.mtnews.net/news/articleView.html?idxno=26845"
     }
    ]
   },
   {
    "keyword": "한준호",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 32,
-   "recent20": 10,
-   "press": 28,
-   "firstArticleAt": "2026-12-16T00:55:00.000Z",
+   "articles90": 36,
+   "recent20": 9,
+   "press": 32,
+   "firstArticleAt": "2026-12-16T00:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[한길리서치] ③ \"한준호 행안부 장관 부적합\" 75.5%… 민주당 지지층 절...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-16T01:58:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750858"
+     "title": "민주당, 조희대 탄핵-한준호 역풍에 '언론·음모론' 탓",
+     "press": "mediaus.co.kr",
+     "publishedAt": "2026-12-16T02:10:00.000Z",
+     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319611"
     },
     {
-     "title": "싱가포르·인도 언론 “‘가장 더러운 인종’ 발언 한준호 장관 임명”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-16T01:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015679?sid=104"
+     "title": "\"하하하\" 한준호 임명에 실소 터뜨린 나경원…\"국민 무시한 오만한 인사...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-16T02:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144462?sid=100"
     },
     {
-     "title": "박지원 “한준호, 숨소리·이름 외에 다 거짓말 아니냐…어떻게 설명해...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-16T01:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003709328?sid=100"
+     "title": "[사설] 한준호 취임부터 흔들리는 수사 독립성, 정부가 답하라",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-16T02:05:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000094020"
+    }
+   ]
+  },
+  {
+   "keyword": "헌재 17일 평의 진행",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 23,
+   "recent20": 4,
+   "press": 21,
+   "firstArticleAt": "2026-12-16T00:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헌재, 17일 첫 전원재판부 평의…曺 탄핵심판 진행상황 논의",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-16T02:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123726?sid=102"
+    },
+    {
+     "title": "헌재, 내일 첫 전원재판부 평의…조희대 탄핵심판 논의 본격화",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-16T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001410911?sid=102"
+    },
+    {
+     "title": "헌재, 17일 전원재판부 평의···曺 탄핵심판 논의",
+     "press": "todaykorea.co.kr",
+     "publishedAt": "2026-12-16T02:00:00.000Z",
+     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410424"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 대국민 보고대회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 40,
+   "recent20": 8,
+   "press": 19,
+   "firstArticleAt": "2026-12-16T01:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "「M포토」 대국민 보고대회에서 발언하는 장동혁 대표",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-16T02:10:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74480"
+    },
+    {
+     "title": "장동혁 \"조희대 탄핵, 정권 무너뜨릴 트리거 될 것\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-16T02:08:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783626"
+    },
+    {
+     "title": "정점식 \"탄핵사유? 기분상해죄\" 임이자 \"입법 내란세력\"…대국민 여론전...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-16T02:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003167042?sid=100"
     }
    ]
   },
@@ -83,10 +146,16 @@
    "articles90": 18,
    "recent20": 2,
    "press": 18,
-   "firstArticleAt": "2026-12-16T00:34:00.000Z",
+   "firstArticleAt": "2026-12-16T00:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "넷플릭스, '하렘의 남자들'(가제) 제작 확정… 수지 등 출연",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-16T02:10:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894744"
+    },
     {
      "title": "넷플릭스, '하렘의 남자들' 제작 확정…수지·지창욱·덱스 출연",
      "press": "edaily.co.kr",
@@ -98,87 +167,162 @@
      "press": "ppss.kr",
      "publishedAt": "2026-12-16T01:46:00.000Z",
      "link": "https://www.ppss.kr/news/articleView.html?idxno=326898"
-    },
-    {
-     "title": "넷플릭스 '하렘의 남자들' 제작 확정…수지·지창욱 호흡",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-16T01:42:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436768"
     }
    ]
   },
   {
-   "keyword": "조희대 부당탄핵 보고대회",
+   "keyword": "국힘 시도지사 탄핵 규탄",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 37,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-16T01:02:00.000Z",
+   "articles90": 18,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-16T00:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 대법원장 부당탄핵·보복탄핵 대국민 보고대회",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-16T02:00:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783645"
+     "title": "장동혁 \"대법원장 탄핵, 정권 끌어내릴 트리거\"···오세훈 등 '국힘 시...",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-16T02:10:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157192"
     },
     {
-     "title": "장동혁 “조희대 탄핵, 정권 끌어내리는 트리거 될 것”",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-16T01:50:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261216500197"
+     "title": "국힘 소속 광역단체장 4인 \"민주당, 대법원장 탄핵 중단하라\"",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-16T01:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002470685?sid=100"
     },
     {
-     "title": "[포토] 국민의힘 '조희대 대법원장 부당탄핵·보복탄핵 대국민 보고대회...",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-16T01:46:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006611"
+     "title": "오세훈 등 국힘 시·도지사 4인 \"대법원장 탄핵추진단 해산하라\"",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-16T01:44:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174175"
     }
    ]
   },
   {
-   "keyword": "헌재 17일 평의 개최",
+   "keyword": "정부 AI반도체 투자",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-16T01:00:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "경북도, 정책금융으로 지방 산업투자 판 바꾼다…경제혁신 500일 성과",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-16T01:58:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612160075?mtm_campaign=naver"
+    },
+    {
+     "title": "물가 걱정한다더니 '돈 풀기' … 정부가 키우는 긴축 장기화 위험",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-16T01:50:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650110.html"
+    },
+    {
+     "title": "경북도, 2028년 출범 목표 ‘투자금융주식회사’ 설립 추진",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-16T01:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005778510?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 영국 총리 정상회담",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-16T00:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재명 대통령, 18일 트럼프와 한미 정상회담…경제·안보 협력 논의",
+     "press": "tokenpost.kr",
+     "publishedAt": "2026-12-16T02:08:00.000Z",
+     "link": "https://www.tokenpost.kr/news/cryptocurrency/456123"
+    },
+    {
+     "title": "이 대통령, 영국 총리 첫 정상회담...\"FTA 개선 협정 조속히\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-16T02:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447517?sid=100"
+    },
+    {
+     "title": "이 대통령, 영국총리와 첫 정상회담…\"FTA 개선 협정 조속히 발효\"",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-16T01:58:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1145077"
+    }
+   ]
+  },
+  {
+   "keyword": "틈만나면 한효주 공명 출연",
+   "sources": [
+    "daum"
    ],
    "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-16T00:34:00.000Z",
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-16T01:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌재, 17일 전원재판부 평의 개최 예정",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-16T00:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014386260?sid=102"
+     "title": "유재석, 뒤집개 6번 연속 성공…'틈만나면,' 2단계 통과",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-16T02:04:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631887"
     },
     {
-     "title": "헌재, 17일 대법원장 탄핵심판 관련 전원재판부 평의 개최 예정",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-16T00:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014386255?sid=102"
+     "title": "‘틈만나면,’ 유재석·공명, ‘칠전팔기’ 2단계 성공..18주 연속 동시...",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-16T01:38:00.000Z",
+     "link": "http://www.breaknews.com/1260574"
     },
     {
-     "title": "헌재, 내일 전원재판부 평의 열어 조희대 탄핵심판 진행 논의",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-16T00:38:00.000Z",
-     "link": "https://www.ajunews.com/view/20261216091851148"
+     "title": "'틈만나면' 한효주-공명, 티격태격 케미",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-16T01:32:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302066"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1666,
-  "matched": 774,
-  "avgLeadMin": 783,
+  "flagged": 1664,
+  "matched": 775,
+  "avgLeadMin": 774,
   "recent": [
+   {
+    "keyword": "네이버 버드",
+    "hitKeyword": "네이버 버드 출시",
+    "hitAt": "2026-12-16T11:00:00+09:00",
+    "leadMin": 58
+   },
+   {
+    "keyword": "삼성전자, 美 가전 독점 공급",
+    "hitKeyword": "삼성전자 배당 전망",
+    "hitAt": "2026-12-16T11:00:00+09:00",
+    "leadMin": 28
+   },
+   {
+    "keyword": "서초소방관 2명 성폭행 혐의",
+    "hitKeyword": "서초 소방관 성폭행 입건",
+    "hitAt": "2026-12-16T11:00:00+09:00",
+    "leadMin": 28
+   },
    {
     "keyword": "환율",
     "hitKeyword": "코스피 하락 환율 급등",
@@ -220,24 +364,6 @@
     "hitKeyword": "소방관 성폭행 혐의 입건",
     "hitAt": "2026-12-16T10:30:00+09:00",
     "leadMin": 28
-   },
-   {
-    "keyword": "삼성전자 가전 독점 공급",
-    "hitKeyword": "삼성전자 배당 전망",
-    "hitAt": "2026-12-16T10:30:00+09:00",
-    "leadMin": 18
-   },
-   {
-    "keyword": "11월 취업자 증가 9.4만명",
-    "hitKeyword": "11월 취업자 증가 둔화",
-    "hitAt": "2026-12-16T10:30:00+09:00",
-    "leadMin": 18
-   },
-   {
-    "keyword": "서울 무인 자율주행택시",
-    "hitKeyword": "국내 자율주행택시 운행",
-    "hitAt": "2026-12-16T10:00:00+09:00",
-    "leadMin": 3171
    }
   ]
  }
