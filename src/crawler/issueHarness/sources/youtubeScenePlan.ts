@@ -6,6 +6,7 @@ import type { IssueHeadingInput, IssueQueryPlan } from '../types.js';
 import type { SceneHeading } from './youtubeSceneMomentPick.js';
 import { sceneMomentsAt } from './youtubeScenePick.js';
 import type { YoutubeSearchVideo } from './youtubeSceneSearch.js';
+import { postTopicWords } from './youtubeSceneTopical.js';
 
 export interface PlannedShot {
   readonly video: YoutubeSearchVideo;
@@ -70,14 +71,21 @@ export function createShotPlanner(): ShotPlanner {
   };
 }
 
-/** What the collector hands the scene source from its plan: subject, program and every heading with its query. */
-export function sceneSourcePlan(plan: IssueQueryPlan, headings: readonly IssueHeadingInput[]): {
-  mainSubject: string; programName: string; headings: SceneHeading[];
-} {
+/**
+ * What the collector hands the scene source from its plan: subject, program and every heading with its query.
+ * [2026-12-16] Topical clips (other channels' recent, widely watched clips matching the post) are allowed for everyone
+ * but a private person: a search on a private person's name brings up namesakes, so only broadcasters' clips are kept.
+ */
+export function sceneSourcePlan(
+  plan: IssueQueryPlan, headings: readonly IssueHeadingInput[], post?: { title?: string; mainKeyword?: string },
+): { mainSubject: string; programName: string; allowTopical: boolean; topicWords: string[]; headings: SceneHeading[] } {
   return {
     mainSubject: plan.mainSubject,
     programName: plan.programName,
+    allowTopical: plan.subjectType !== 'private',
+    topicWords: postTopicWords(post, plan.mainSubject),
     headings: plan.querySets.map((set) => ({ heading: set.heading, query: set.koreanQuery,
-      body: headings.find(heading => heading.title.trim() === set.heading.trim())?.body })),
+      body: headings.find(heading => heading.title.trim() === set.heading.trim())?.body,
+      ...(set.sceneNeed ? { sceneNeed: set.sceneNeed } : {}) })),
   };
 }

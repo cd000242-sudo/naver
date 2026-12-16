@@ -11,6 +11,7 @@ import type { IssuePlanCaller } from './textRoute.js';
 import { buildAnalysisBlocks } from './analysisInput.js';
 import { shortenIssueQuery } from './queryLength.js';
 import { parseEditorialRoles, requiredEditorialRoles } from './editorialRoles.js';
+import { SCENE_NEED_PLAN_RULE, sceneNeedField } from './sceneNeed.js';
 
 const LOG = '[IssueQueryFanout]';
 
@@ -99,6 +100,8 @@ ${sections}
 ${articleBlock ? `\n# 본문 전체(발췌)\n${articleBlock}\n` : ''}
 # 1단계: 사건 파악 (가장 중요)
 - mainSubject: 핵심 인물/팀 한글명 (동명이인은 본문 문맥으로 구분)
+  이름 하나만 씁니다. 인물이면 소속 그룹·팀·직함을 앞에 붙이지 않습니다
+  (✗ "소녀시대 태연", "배우 한다감" → ○ "태연", "한다감"). 방송 영상 제목에는 이름만 나옵니다.
 - romanizedSubject: 그 로마자 표기
 - programName: 사건의 무대가 된 방송 프로그램·행사 고유명사. 본문에 있으면 반드시 정확히
   (예: "미운 우리 새끼", "나 혼자 산다", "골든디스크"). 없으면 빈 문자열
@@ -144,6 +147,7 @@ mainSubject 뒤에는 그 소제목에서 가장 눈에 보이는 핵심어 한�
 - eventQuery: 해당 문단에 관련된 실제 영상·행사 검색어. 본문에 근거가 없으면 빈 문자열.
 - imageCount: 이 소제목에 필요한 이미지 수 (기본 1). 본문이 여러 장면·단계·비교를
   다뤄 1장으로 부족할 때만 2~3. 확신 없으면 1.
+${SCENE_NEED_PLAN_RULE}
 
 # 응답 형식 (JSON만 출력, 설명 금지)
 {
@@ -153,7 +157,7 @@ mainSubject 뒤에는 그 소제목에서 가장 눈에 보이는 핵심어 한�
   "contextSummary": "...",
   "subjectType": "celebrity|public-figure|private",
   "sets": [
-    {"index": 1, "koreanQuery": "...", "englishQuery": "...", "fandomQuery": "...", "eventQuery": "...", "imageCount": 1, "preferredRoles": ["portrait"], "requiredRoles": [], "focusedQuery": "..."}
+    {"index": 1, "koreanQuery": "...", "englishQuery": "...", "fandomQuery": "...", "eventQuery": "...", "imageCount": 1, "sceneNeed": "...", "preferredRoles": ["portrait"], "requiredRoles": [], "focusedQuery": "..."}
   ]
 }`;
 }
@@ -231,6 +235,7 @@ export async function buildIssueQueryPlan(
         preferredRoles: parseEditorialRoles(match?.preferredRoles),
         requiredRoles: requiredEditorialRoles(match?.requiredRoles, h.body),
         focusedQuery: typeof match?.focusedQuery === 'string' ? anchor(match.focusedQuery) || undefined : undefined,
+        ...sceneNeedField(match, meta), // [2026-12-16] the scene this paragraph needs; left out when the model gave none
       };
     });
 

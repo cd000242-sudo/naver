@@ -5,6 +5,7 @@
 // the progress modal, the caller's log and the stats all say so.
 
 import { buildIssueQueryPlan } from './queryFanout.js';
+import { sceneNeedLines } from './sceneNeed.js';
 import type { IssueCollectPayload, IssueHarnessOptions, IssueQueryPlan } from './types.js';
 
 const LOG = '[IssueHarness]';
@@ -24,6 +25,11 @@ export async function runPlanStage(
   const plan = await buildIssueQueryPlan(payload.title, payload.headings, options.planCaller, payload.intro, payload.articleBody);
   if (plan.aiGenerated) {
     emit(8, `🧠 사건 파악: ${plan.mainSubject}${plan.programName ? ` · ${plan.programName}` : ''}${plan.contextSummary ? ` — ${plan.contextSummary.slice(0, 60)}` : ''}`);
+    // [2026-12-16] Show the owner which scene is being looked for under each heading (only where the model named one).
+    for (const line of sceneNeedLines(plan.querySets)) {
+      emit(8, line);
+      console.log(`${LOG} ${line}`);
+    }
   } else {
     const notice = formatPlanFallbackNotice(plan.fallbackReason);
     emit(8, notice);

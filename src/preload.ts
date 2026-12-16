@@ -330,6 +330,7 @@ contextBridge.exposeInMainWorld('api', {
     ipcRenderer.on('issue:collectProgress', handler);
     return () => { ipcRenderer.removeListener('issue:collectProgress', handler); };
   },
+  cancelIssueCollect: (): Promise<{ cancelled: boolean }> => ipcRenderer.invoke('issue:cancelCollect'), // [2026-12-16] progress window cancel → stops the running collection
   // [포커스 가드] 네이티브 팝업 닫힘 후 입력 라우팅 리셋 (dialogFocusGuard와 한 쌍)
   refocusWindow: (): Promise<{ success: boolean }> => ipcRenderer.invoke('window:refocus'),
   // [공식문서 캡처] 경제·지원금 글 공식 페이지 캡처 (옵트인)

@@ -681,6 +681,7 @@ try {
     'issueCollectArticle.js',   // [2026-11-03] intro + whole article body for the plan model (before issueCollectMode)
     'imageOnlyReset.js',        // [2026-12-02 v2.11.422] "이미지만 초기화" button + one-picture-replaces-the-slot helper (headingImageGen uses it)
     'issueCollectPlacement.js', // [2026-12-02 v2.11.421] slot decision (AI picture gives way to a real photo) + summary line (before issueCollectMode)
+    'issueCollectGallery.js',   // [2026-12-16] progress window "가져온 사진" row (issueCollectMode calls it — before issueCollectMode)
     'issueCollectMode.js',
     // ✅ [공식문서 캡처] 경제·지원금 글 공식 페이지 캡처 모드
     'docCaptureMode.js',

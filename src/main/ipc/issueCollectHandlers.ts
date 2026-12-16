@@ -18,6 +18,9 @@ import { resolveSelectedEngineRoute } from './paraphraseAnalysisHandlers.js';
 import { COLLECT_PHOTOS_SCOPE } from '../services/collectPhotosEngine.js';
 import { buildIssueCollectSources } from '../services/issueCollectSources.js';
 import { collectWithAutoWiden } from '../services/issueCollectWiden.js';
+import { createIssueCollectLive, readSceneScreen } from '../services/issueCollectLive.js';
+import { createCoverBriefPlan } from '../services/issueCoverStage.js';
+import { cancelIssueCollect, trackIssueCollect } from '../services/issueCollectCancel.js';
 import { createInstagramLoginRecovery } from '../../social/instagram/instagramLoginRecovery.js';
 
 /**
@@ -44,6 +47,10 @@ export function resolveIssueCollectRoutes(config: Awaited<ReturnType<typeof load
 }
 
 export function registerIssueCollectHandlers(): void {
+  // [2026-12-16] The progress window's cancel button: stops the collection that window started. What was already
+  //   found comes back through the running issue:collectImages call as a normal result marked `cancelled`.
+  ipcMain.handle('issue:cancelCollect', async (event) => ({ cancelled: cancelIssueCollect(event.sender) > 0 }));
+
   ipcMain.handle('issue:collectImages', async (_event, payload: unknown) => {
     try {
       const v = validateIssueCollectPayload(payload);
@@ -59,11 +66,16 @@ export function registerIssueCollectHandlers(): void {
       let planEngineLabel: string | undefined;
       let youtubeSceneCapture = true;
       let instagramPhotoCapture = true;
+      // [2026-12-16 사장님 "창을 열고 어느 부분을 캡처하는지 보여줘야"] The scene capture browser opens as a small window unless turned off.
+      let sceneCaptureWindowVisible = true;
+      let ownBlogId: string | undefined; // the owner's posts are left out of the cover references (issueCoverStage)
       try {
         const config = await loadConfig();
         applyConfigToEnv(config);
         youtubeSceneCapture = config.youtubeSceneCapture !== false;
         instagramPhotoCapture = config.instagramPhotoCapture !== false;
+        sceneCaptureWindowVisible = config.sceneCaptureWindowVisible !== false;
+        ownBlogId = String(config.savedNaverId || '').trim() || undefined;
         /*
          * 검색어 플랜(텍스트)도 고른 엔진으로 간다 — 예전엔 Gemini 로 박혀 있었다.
          * 에이전트를 골랐으면 구독 CLI라 추가 과금이 없다. 고른 엔진을 쓸 수 없으면
@@ -124,12 +136,14 @@ export function registerIssueCollectHandlers(): void {
       //   still empty are searched again with every source (collectWithAutoWiden). No "넓게 찾기" switch any more.
       console.log('[Main] issue:collectImages — 범위: 뉴스·공식 사진 먼저, 빈 소제목만 전체 소스로 넓혀 찾기');
       const controller = new AbortController();
-      let lastCollectionPercent = 1;
       const cancel = (): void => controller.abort();
       _event.sender.once?.('destroyed', cancel);
-      const onInstagramLoginRequired = createInstagramLoginRecovery({ signal: controller.signal, notify: message => {
-        try { _event.sender.send('issue:collectProgress', { percent: lastCollectionPercent, message }); } catch { /* window may be gone */ }
-      } });
+      const release = trackIssueCollect(_event.sender, controller);
+      // Progress, the collector's log lines and one small picture per captured / placed photo, all on issue:collectProgress.
+      const live = createIssueCollectLive(info => _event.sender.send('issue:collectProgress', info));
+      const onInstagramLoginRequired = createInstagramLoginRecovery({ signal: controller.signal, notify: live.log });
+      const sceneCaptureView = { visible: sceneCaptureWindowVisible, screen: sceneCaptureWindowVisible ? await readSceneScreen() : undefined,
+        onScene: live.onScene, notify: live.log };
       const result = await collectWithAutoWiden(v.value, {
         scope: COLLECT_PHOTOS_SCOPE,
         planCaller,
@@ -139,20 +153,25 @@ export function registerIssueCollectHandlers(): void {
         instagramPhotoCapture,
         onInstagramLoginRequired,
         signal: controller.signal,
+        sceneCaptureView,
+        log: live.log,
+        onPhotosPlaced: live.onPhotosPlaced,
         // 진행 상황을 렌더러 진행 모달로 실시간 중계
-        onProgress: (info) => {
-          lastCollectionPercent = info.percent;
-          try { _event.sender.send('issue:collectProgress', info); } catch { /* window may be gone */ }
-        },
-      }, { collect: collectIssueImages, plan: runPlanStage, newRegistry: createPhashRegistry })
-        .finally(() => { _event.sender.removeListener?.('destroyed', cancel); });
+        onProgress: live.onProgress,
+        // [2026-12-16] The plan stage also looks at other blogs' covers once and names the cover scene (issueCoverStage).
+      }, { collect: collectIssueImages, plan: createCoverBriefPlan(runPlanStage, { onReference: live.onReference, ownBlogId }), newRegistry: createPhashRegistry })
+        .finally(() => { release(); _event.sender.removeListener?.('destroyed', cancel); });
+      // Every picture is sent before the answer, so none arrives after the progress window has closed its listener.
+      await live.settle();
+      const cancelled = controller.signal.aborted;
+      if (cancelled) live.log('⏹️ 수집을 취소했습니다 — 찾은 사진은 그대로 둡니다.');
 
       console.log(
         `[Main] ✅ issue:collectImages 완료: 후보 ${result.stats.totalCandidates} → 필터 ${result.stats.afterFilter}, 소스별 ${JSON.stringify(result.stats.perSource)}`,
       );
       // Publisher name + article page per placed photo (same source line as the 관련 사진 찾기 engine).
       const sources = await buildIssueCollectSources(result.images, result.candidates).catch(() => ({}));
-      return { success: true, ...result, sources };
+      return { success: true, ...result, sources, ...(cancelled ? { cancelled: true } : {}) };
     } catch (error: any) {
       // [2026-11-15] The picture check could not run (usage limit / login). Report a failure with the reason —
       //   never a "0 photos" success. The renderer shows `message` as the failure log.

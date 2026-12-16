@@ -9498,7 +9498,7 @@ const PRESERVE_FIELDS = [
   // [2026-12-02 measured] Missing here, the photo-collection consent was wiped by every update (12 in two weeks):
   // collection asked again each time and unattended collection stopped. The two "do not capture" switches were
   // lost the same way, which turned capturing back on against the user's choice.
-  'imageCollectConsent', 'youtubeSceneCapture', 'instagramPhotoCapture',
+  'imageCollectConsent', 'youtubeSceneCapture', 'instagramPhotoCapture', 'sceneCaptureWindowVisible',
   // ===== 플랜/예산 정보 =====
   'geminiPlanType', 'geminiCreditBudget',
   // ===== 사용자가 고른 작성 엔진 =====

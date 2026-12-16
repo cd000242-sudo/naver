@@ -8,6 +8,7 @@ import { ensureIssueCopyrightConsent, ensureIssueVisionChoice } from './issueCol
 import { photoCheckRetryLoop } from './photoCheckChoice.js';
 import { ISSUE_COLLECT_TITLE_ONLY_HINT, issueCollectReadArticleBody, issueCollectReadIntro } from './issueCollectArticle.js';
 import { issueCollectMissingRequired, issueCollectReplacedLine, issueCollectSaveSlotImages, issueCollectSlotAction, issueCollectSummaryLine } from './issueCollectPlacement.js';
+import { issueCollectGalleryReset, issueCollectGalleryShow } from './issueCollectGallery.js';
 
 // Globals provided by other inlined modules (single-scope bundle).
 declare function getCurrentImageHeadings(): any[];
@@ -112,8 +113,11 @@ export async function runIssueEndgameCollect(
             initialLog: `${headingTitles.length}개 소제목 · 뉴스·공식 사진부터 검수하고, 빈 칸과 부족한 원자료를 자동으로 보강합니다.`,
         });
         progressModal?.update?.(2, '🚀 수집 파이프라인 시동 중...');
+        issueCollectGalleryReset();
         unsubscribeProgress = (window as any).api?.onIssueCollectProgress?.((info: any) => {
             try {
+                // [2026-12-16] A picture just captured or placed: one more thumbnail in the "가져온 사진" row.
+                if (info?.preview) issueCollectGalleryShow(info.preview);
                 if (typeof info?.percent === 'number' && info?.message) {
                     progressModal?.update?.(info.percent, info.message);
                     progressModal?.addLog?.(info.message);
@@ -184,6 +188,8 @@ export async function runIssueEndgameCollect(
         appendLogFn(`${lead} — 워터마크·로고는 무료 픽셀 검사로 걸렀지만(의심 ${wmSkipped}장 제외) 옅은 워터마크는 놓칠 수 있고 구도는 미검사입니다.`);
     }
 
+    // [2026-12-16] Cancelled from the progress window: what was found before the stop is still placed below.
+    if (result.cancelled) appendLogFn('⏹️ 수집을 취소했습니다 — 그때까지 찾은 사진은 그대로 넣습니다.');
     // Only a run that widened sends these lines (the notice and what it filled, or why it stopped); otherwise nothing is added.
     for (const line of Array.isArray(result.widen?.lines) ? result.widen.lines : []) appendLogFn(String(line));
 
@@ -240,6 +246,8 @@ export async function runIssueEndgameCollect(
         else entries.forEach((entry) => ImageManager?.addImage?.(heading, entry));
         placedForUI.push(...entries.map((entry) => ({ ...entry })));
         if (slotAction === 'replace') { replacedCount++; appendLogFn(issueCollectReplacedLine(heading)); } else placedCount++;
+        // [2026-12-16] A captured broadcast scene: which clip and which moment ("2분 13초"). Screen only — the caption is not changed.
+        for (const photo of saved.images) if (photo.sourceDetail) appendLogFn(`🎬 "${heading}" ← ${photo.sourceDetail}`);
     }
 
     if (placedForUI.length > 0) {
@@ -264,7 +272,7 @@ export async function runIssueEndgameCollect(
     if (savedToDisk > 0) appendLogFn(`📁 저장 위치: Downloads/naver-blog-images/${postTitle}/`);
     try {
         progressModal?.complete?.(!(missingImages > 0 && placedCount + replacedCount === 0), {
-            successTitle: missingImages > 0 ? '사진 일부만 배치됨' : requiredMissing > 0 ? '수집 완료 · 자료 일부 미확보' : '이슈 수집 완료',
+            successTitle: result.cancelled ? '수집 취소됨' : missingImages > 0 ? '사진 일부만 배치됨' : requiredMissing > 0 ? '수집 완료 · 자료 일부 미확보' : '이슈 수집 완료',
             successIcon: '🏆',
             failureTitle: '사진을 저장하지 못했습니다', failureIcon: '⚠️', failureLog: `기존 이미지를 유지했습니다. 연결 상태를 확인한 뒤 다시 수집해 주세요.${coverageNote}`,
             successLog: `${placedCount + replacedCount}칸 배치 · ${savedToDisk}장 저장${missingImages ? ` · 사진 ${missingImages}장 저장 실패` : ''}${coverageNote}${savedToDisk > 0 ? ` (Downloads/naver-blog-images/${postTitle}/)` : ''}`,

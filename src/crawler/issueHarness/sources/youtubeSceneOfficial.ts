@@ -79,9 +79,11 @@ export function extractProgramName(title: string): string | null {
 /**
  * "사진 : {방송사} {프로그램}" when both are known, otherwise "사진 : {채널 이름}".
  * The plan's program name wins when the clip title carries it (spaces ignored).
+ * [2026-12-16] A clip that is not a broadcaster's own (taken as a topical clip): "사진 : {채널 이름} 유튜브".
  */
 export function buildSceneCredit(video: YoutubeSearchVideo, programHint?: string): string {
   const channel = String(video.channelName || '').trim();
+  if (!isOfficialBroadcastVideo(video)) return ['사진 :', channel, '유튜브'].filter(Boolean).join(' ');
   const broadcaster = detectBroadcaster(channel) ?? airingBroadcaster(video.title);
   const hint = String(programHint || '').trim();
   const program = hint && normalize(video.title).includes(normalize(hint)) ? hint : extractProgramName(video.title);

@@ -7,11 +7,15 @@
 //   - Wait until the video plays past the moment, pause, hide the player chrome, screenshot the <video> element only:
 //     the broadcast frame with its burned-in subtitles (1112x626 on a 1600x1000 window).
 //   - 1 of 8 frames was a mid-roll ad, so the ad check also compares the playing length (youtubeSceneFrame).
-// The browser is a fresh headless instance with its own new context: no user profile, cookies or session.
+// The browser is a fresh instance with its own new context: no user profile, cookies or session.
+// [2026-12-16 사장님 "창을 열고 어느 부분을 캡처하는지 보여줘야"] With a view that asks for it the same browser opens
+//   as a small window (sceneCaptureView.ts): same page layout, same frame, and the captured tab stays until the
+//   next moment's tab is open so the window does not blink shut between moments.
 
 import type { Browser, BrowserContext, Page } from 'playwright';
-import { launchAdaptedBrowser } from '../../../automation/browserAdapter.js';
+import { launchAdaptedBrowser, type AdaptedBrowser } from '../../../automation/browserAdapter.js';
 import { sceneWatchUrl } from '../sceneCaptureFiles.js';
+import { SCENE_PAGE, SCENE_WINDOW_FALLBACK_NOTICE, sceneWindowLayout, type SceneCaptureView } from '../sceneCaptureView.js';
 import { isAdPlayback, type ScenePlayerState } from './youtubeSceneFrame.js';
 
 export type SceneCaptureStatus = 'ok' | 'ad' | 'error' | 'timeout' | 'aborted';
@@ -34,7 +38,9 @@ const POLL_MS = 400;
 const AD_GIVE_UP_MS = 20_000;
 /** The frame must be this far past the moment so the player really decoded it. */
 const PAST_MOMENT_SEC = 0.8;
-const WINDOW = { width: 1600, height: 1000 };
+
+/** Visible window only: the tab of the last captured moment, kept open until the next one replaces it. */
+interface ShownTab { page: Page | null }
 
 /* Runs inside the watch page — must stay self-contained (serialized by Playwright). */
 function readPlayerState(): ScenePlayerState {
@@ -104,9 +110,14 @@ async function waitForMoment(page: Page, second: number, expected: number | null
   return adState ? { status: 'ad', state: adState } : { status: 'timeout' };
 }
 
-async function captureMoment(context: BrowserContext, videoId: string, second: number, expected: number | null, signal?: AbortSignal): Promise<SceneCaptureResult> {
+async function captureMoment(context: BrowserContext, videoId: string, second: number, expected: number | null, signal?: AbortSignal, shown?: ShownTab): Promise<SceneCaptureResult> {
   if (signal?.aborted) return { status: 'aborted' };
   const page = await context.newPage();
+  if (shown) {
+    const previous = shown.page;
+    shown.page = page;
+    await previous?.close().catch(() => undefined);
+  }
   try {
     await page.goto(sceneWatchUrl(videoId, second), { waitUntil: 'domcontentloaded', timeout: GOTO_TIMEOUT_MS });
     const ready = await waitForMoment(page, second, expected, signal);
@@ -123,23 +134,35 @@ async function captureMoment(context: BrowserContext, videoId: string, second: n
   } catch {
     return { status: 'error' };
   } finally {
-    await page.close().catch(() => undefined);
+    if (!shown) await page.close().catch(() => undefined);
   }
 }
 
-/** A headless browser with a brand-new isolated context; close() must always be called. */
-export async function openSceneBrowser(): Promise<SceneBrowser> {
-  const adapted = await launchAdaptedBrowser({ headless: true });
+/** Visible when the view asks for it. A window that cannot open is reported to the owner before the hidden browser starts. */
+async function launchSceneBrowser(view?: SceneCaptureView): Promise<{ adapted: AdaptedBrowser; visible: boolean }> {
+  if (!view?.visible) return { adapted: await launchAdaptedBrowser({ headless: true }), visible: false };
+  try {
+    return { adapted: await launchAdaptedBrowser({ headless: false, args: sceneWindowLayout(view.screen).args }), visible: true };
+  } catch {
+    try { view.notify?.(SCENE_WINDOW_FALLBACK_NOTICE); } catch { /* display only */ }
+    return { adapted: await launchAdaptedBrowser({ headless: true }), visible: false };
+  }
+}
+
+/** A browser with a brand-new isolated context (hidden unless the view asks for a window); close() must always be called. */
+export async function openSceneBrowser(view?: SceneCaptureView): Promise<SceneBrowser> {
+  const { adapted, visible } = await launchSceneBrowser(view);
   const browser: Browser = adapted.raw;
   let context: BrowserContext;
   try {
-    context = await browser.newContext({ viewport: WINDOW, locale: 'ko-KR' });
+    context = await browser.newContext({ viewport: { ...SCENE_PAGE }, locale: 'ko-KR' });
   } catch (error) {
     await adapted.close().catch(() => undefined);
     throw error;
   }
+  const shown: ShownTab | undefined = visible ? { page: null } : undefined;
   return {
-    capture: (videoId, second, expected, signal) => captureMoment(context, videoId, second, expected, signal),
+    capture: (videoId, second, expected, signal) => captureMoment(context, videoId, second, expected, signal, shown),
     async close() {
       await context.close().catch(() => undefined);
       await adapted.close();

@@ -19,6 +19,8 @@ export interface SceneHeading {
   readonly heading: string;
   readonly query: string;
   readonly body?: string;
+  /** [2026-12-16] The one scene this heading's paragraph needs (plan); absent → the prompt is the one asked before. */
+  readonly sceneNeed?: string;
 }
 
 export interface MomentPickInput {
@@ -48,8 +50,10 @@ export function buildMomentPickPrompt(input: Omit<MomentPickInput, 'signal'>): s
   const about = [input.subject && `주제: ${input.subject}`, input.programName && `프로그램: ${input.programName}`].filter(Boolean).join(' · ');
   const list = input.headings.map((h, i) => {
     const body = String(h.body || '').replace(/\s+/g, ' ').trim().slice(0, BODY_CHARS);
-    return `${i + 1}. ${h.heading}${body ? ` — ${body}` : ''}`;
-  }).join('\n');
+    const scene = String(h.sceneNeed || '').replace(/\s+/g, ' ').trim();
+    return `${i + 1}. ${h.heading}${body ? ` — ${body}` : ''}${scene ? ` (찾는 장면: ${scene})` : ''}`;
+  }).join('\n') + (input.headings.some((h) => String(h.sceneNeed || '').trim())
+    ? '\n괄호 안에 「찾는 장면」이 적힌 소제목은 그 장면이 실제로 보이는 칸을 가장 먼저 고르고, 그런 칸이 없으면 위 기준대로 고르세요.' : '');
   return `아래 그림은 방송 영상 한 편("${input.video.title}")을 시간 순서대로 찍은 작은 장면들입니다.
 각 칸 왼쪽 위 노란 숫자가 장면 번호입니다.${about ? `\n${about}` : ''}
 블로그 글의 소제목마다, 그 소제목 내용이 화면에 직접 보이는 장면 번호를 최대 ${PICKS_PER_HEADING}개 고르세요.

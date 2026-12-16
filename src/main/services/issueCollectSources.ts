@@ -1,4 +1,5 @@
 import { createSiteNameResolver } from './collectPhotosSiteName.js';
+import { sceneSourceDetail, type SceneOrigin } from '../../crawler/issueHarness/sceneCaptureView.js';
 
 /**
  * Source line for photos the image tab's "AI 자동 수집" places: the same wording and lookup as the "관련 사진 찾기"
@@ -8,6 +9,8 @@ import { createSiteNameResolver } from './collectPhotosSiteName.js';
 export interface IssueCollectSource {
   readonly sourceUrl: string;
   readonly caption: string;
+  /** [2026-12-16] Screen-only line of a captured broadcast scene: the caption plus the clip and the moment ("2분 13초"). Never published. */
+  readonly detail?: string;
 }
 
 interface PlacedCandidate {
@@ -15,6 +18,7 @@ interface PlacedCandidate {
   readonly pageUrl?: string;
   /** Ready-made line of a captured broadcast scene ("사진 : JTBC 아는 형님"); used as it is. */
   readonly credit?: string;
+  readonly sceneOrigin?: SceneOrigin;
 }
 
 function hostOf(url: string): string {
@@ -28,11 +32,13 @@ export async function buildIssueCollectSources(
 ): Promise<Record<string, IssueCollectSource>> {
   const pageByImage = new Map<string, string>();
   const creditByImage = new Map<string, string>();
+  const originByImage = new Map<string, SceneOrigin>();
   for (const list of Object.values(candidates || {})) {
     for (const candidate of list || []) {
       if (candidate?.url && candidate.pageUrl && /^https?:\/\//i.test(candidate.pageUrl) && !pageByImage.has(candidate.url)) {
         pageByImage.set(candidate.url, candidate.pageUrl);
         if (candidate.credit) creditByImage.set(candidate.url, candidate.credit);
+        if (candidate.sceneOrigin) originByImage.set(candidate.url, candidate.sceneOrigin);
       }
     }
   }
@@ -43,7 +49,8 @@ export async function buildIssueCollectSources(
       if (!pageUrl || sources[url]) continue;
       const credit = creditByImage.get(url);
       if (credit) {
-        sources[url] = { sourceUrl: pageUrl, caption: credit };
+        const origin = originByImage.get(url);
+        sources[url] = { sourceUrl: pageUrl, caption: credit, ...(origin ? { detail: sceneSourceDetail(credit, origin) } : {}) };
         continue;
       }
       const name = (await resolveSiteName(pageUrl).catch(() => undefined)) || hostOf(pageUrl);

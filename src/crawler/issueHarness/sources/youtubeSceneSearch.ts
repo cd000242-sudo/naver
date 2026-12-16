@@ -1,6 +1,6 @@
 // src/crawler/issueHarness/sources/youtubeSceneSearch.ts
 // Reads the public YouTube search results page (no API key) into plain video records for the youtube-scene source:
-// id, title, channel name, verified badge and length. The page embeds its results as `ytInitialData` JSON.
+// id, title, channel name, verified badge, length, upload time and view count. The page embeds its results as `ytInitialData` JSON.
 
 export interface YoutubeSearchVideo {
   readonly videoId: string;
@@ -10,6 +10,10 @@ export interface YoutubeSearchVideo {
   readonly verified: boolean;
   /** Clip length in seconds; null for live streams and anything without a length. */
   readonly durationSec: number | null;
+  /** Relative upload time as the page shows it ("2주 전"); absent when the page has none (auto-generated clips). */
+  readonly publishedText?: string;
+  /** View count as the page shows it ("조회수 1,295,952회"); absent when the page has none. */
+  readonly viewText?: string;
 }
 
 const SEARCH_TIMEOUT_MS = 10_000;
@@ -45,12 +49,17 @@ function toVideo(renderer: Json): YoutubeSearchVideo | null {
   const videoId = String(renderer.videoId || '');
   if (!VIDEO_ID_RE.test(videoId)) return null;
   const length = renderer.lengthText as { simpleText?: string } | undefined;
+  const publishedText = runsText(renderer.publishedTimeText).trim();
+  const viewText = runsText(renderer.viewCountText).trim();
   return {
     videoId,
     title: runsText(renderer.title).trim(),
     channelName: runsText(renderer.ownerText || renderer.longBylineText).trim(),
     verified: isVerified(renderer.ownerBadges),
     durationSec: parseDurationText(length?.simpleText),
+    // Only when the page carries them: a record without them stays exactly as before.
+    ...(publishedText ? { publishedText } : {}),
+    ...(viewText ? { viewText } : {}),
   };
 }
 

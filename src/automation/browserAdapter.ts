@@ -78,11 +78,13 @@ const COMMON_ARGS = [
  */
 export async function launchAdaptedBrowser(opts?: {
   headless?: boolean;
+  /** Extra Chromium arguments for this launch only (the scene capture window's size and place). */
+  args?: readonly string[];
 }): Promise<AdaptedBrowser> {
   const executablePath = await getChromiumExecutablePath();
   const proxyUrl = await getProxyUrl();
 
-  const args = [...COMMON_ARGS];
+  const args = [...COMMON_ARGS, ...(opts?.args ?? [])];
   if (proxyUrl) {
     args.push(`--proxy-server=${proxyUrl}`);
     console.log(`[BrowserAdapter] 🌐 프록시 적용: ${proxyUrl}`);

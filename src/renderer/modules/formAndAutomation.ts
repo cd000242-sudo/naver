@@ -524,7 +524,7 @@ const aiProgressModal = {
             cancelAutomation();
           }
           // Photo mode: the modal wraps a blocking vision inference IPC — abort it too.
-          void cancelActiveVisionInfer('AI progress modal cancel button');
+          void cancelActiveVisionInfer('AI progress modal cancel button'); void (window as any).api?.cancelIssueCollect?.(); // [2026-12-16] also stops a running photo collection
           try { appendLog?.('⏹️ 글 생성 취소 요청 — 해당 생성 작업만 중단합니다.'); } catch { /* ignore */ }
         }
       } else {
@@ -553,7 +553,7 @@ const aiProgressModal = {
               reason: 'AI progress modal close button',
             });
           }
-          void cancelActiveVisionInfer('AI progress modal close button');
+          void cancelActiveVisionInfer('AI progress modal close button'); void (window as any).api?.cancelIssueCollect?.();
           try { appendLog?.('⏹️ 글 생성 취소 요청 — 해당 생성 작업만 중단합니다.'); } catch { /* ignore */ }
         }
       } else {
@@ -685,7 +685,7 @@ const aiProgressModal = {
     this.isWorking = true; // ✅ 작업 시작 플래그
     if (this.modal) {
       this.modal.style.display = 'flex';
-      this.hideFab(); // ✅ 모달 표시 시 FAB 숨김
+      this.hideFab(); document.getElementById('ai-progress-photos')?.remove(); // ✅ 모달 표시 시 FAB 숨김 · [2026-12-16] 앞선 수집의 "가져온 사진" 줄 비우기
       if (this.progressTitle) this.progressTitle.textContent = title;
       if (this.progressIcon && opts?.icon) this.progressIcon.textContent = String(opts.icon);
       if (this.progressLog) {

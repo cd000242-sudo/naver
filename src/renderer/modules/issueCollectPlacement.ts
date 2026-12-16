@@ -42,6 +42,8 @@ export function issueCollectSummaryLine(counts: IssueCollectCounts): string {
 
 interface IssueCollectSavedPhoto {
   url: string; filePath: string; previewDataUrl?: string; sourceUrl?: string; caption?: string;
+  /** [2026-12-16] Screen-only line of a captured broadcast scene (caption + clip + "2분 13초"); the published caption is `caption`. */
+  sourceDetail?: string;
   verifiedRoles?: EditorialImageRole[]; evidenceLevel?: EditorialEvidenceLevel;
 }
 
@@ -69,7 +71,7 @@ export function issueCollectMissingRequired(coverage: any, getImages: (heading: 
 /** Download first; a failed remote URL must never replace a usable image in the manager. */
 export async function issueCollectSaveSlotImages(options: {
   selectedUrls: readonly string[]; candidates: readonly any[];
-  download: (url: string) => Promise<any>; sources?: Record<string, { sourceUrl?: string; caption?: string }>;
+  download: (url: string) => Promise<any>; sources?: Record<string, { sourceUrl?: string; caption?: string; detail?: string }>;
   blockedFallbackUrls?: readonly string[]; reserveCap: number;
 }): Promise<{ images: IssueCollectSavedPhoto[]; savedToDisk: number; failedDownloads: number; replacements: number; missing: number }> {
   const selected = [...new Set(options.selectedUrls.filter(url => typeof url === 'string' && url.trim()))];
@@ -83,11 +85,12 @@ export async function issueCollectSaveSlotImages(options: {
       const result = await options.download(url);
       if (result?.success && typeof result.filePath === 'string' && result.filePath.trim()) {
         const candidate = candidates.find(item => item.url === url);
-        const source = options.sources?.[url] || issueCollectCandidateSource(candidate);
+        const source: { sourceUrl?: string; caption?: string; detail?: string } = options.sources?.[url] || issueCollectCandidateSource(candidate);
         photo = { url, filePath: result.filePath.trim(),
           ...(typeof result.previewDataUrl === 'string' ? { previewDataUrl: result.previewDataUrl } : {}),
           ...(typeof source.sourceUrl === 'string' ? { sourceUrl: source.sourceUrl } : {}),
           ...(typeof source.caption === 'string' ? { caption: source.caption } : {}),
+          ...(typeof source.detail === 'string' && source.detail.trim() ? { sourceDetail: source.detail.trim() } : {}),
           ...issueCollectVerifiedMetadata(candidate) };
       }
     } catch { /* Report the failed save below; never promote an unusable URL. */ }

@@ -26,6 +26,8 @@ export interface HeadingQuerySet {
   preferredRoles?: EditorialImageRole[];
   requiredRoles?: EditorialImageRole[];
   focusedQuery?: string;
+  /** [2026-12-16] The one scene this paragraph needs ("who · doing what · where"), from the body's facts only. Unset when the model gave none (never made up). */
+  sceneNeed?: string;
 }
 
 /** Result of the AI body analysis + query fanout. */
@@ -88,6 +90,8 @@ export interface IssueCandidateImage {
   evidenceLevel?: EditorialEvidenceLevel;
   /** Placed although it carries a watermark / text overlay, because the heading had no clean photo (the source line names where it came from). */
   creditedFallback?: boolean;
+  /** [2026-12-16] Placed as a plain portrait because no photo showed the heading's needed scene (sceneNeed). Display only. */
+  portraitSubstitute?: boolean;
   /** Explicit source publication metadata, never an inferred photo capture date. */
   sourcePublishedAt?: string;
   publicationDateSource?: 'news-api' | 'article-meta' | 'instagram-post';
@@ -180,8 +184,12 @@ export interface IssueHarnessOptions {
   instagramPhotoCapture?: boolean;
   instagramSourceSession?: import('./sources/instagramSource.js').InstagramSourceSession;
   onInstagramLoginRequired?: () => Promise<boolean>;
-  /** Stops the scene captures between moments when the run is cancelled. */
+  /** Stops the run when it is cancelled: scene captures between moments, the collector before the next source and heading. */
   signal?: AbortSignal;
+  /** [2026-12-16] What the owner watches of the scene captures: a visible browser window and each kept scene. Left out: hidden. */
+  sceneCaptureView?: import('./sceneCaptureView.js').SceneCaptureView;
+  /** [2026-12-16] The photos just placed under a heading, with their bytes (display only: the progress window's "가져온 사진"). */
+  onPhotosPlaced?: (heading: string, photos: readonly import('./candidateFetcher.js').FetchedCandidate[]) => void;
   /** [2026-12-01] A search plan made earlier (the second, widened run reuses the first run's plan instead of asking the model again). */
   plan?: IssueQueryPlan;
   /** [2026-12-01] Post-wide list of placed photos, shared across runs so a widened run cannot place the same photo twice. */

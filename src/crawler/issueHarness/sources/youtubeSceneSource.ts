@@ -13,6 +13,7 @@
 
 import { hammingDistance } from '../candidateFetcher.js';
 import { saveSceneCapture, sceneWatchUrl, YOUTUBE_SCENE_SOURCE, pruneOldSceneCaptures } from '../sceneCaptureFiles.js';
+import { announceScene, type SceneCaptureView } from '../sceneCaptureView.js';
 import type { IssueCandidateImage, IssueSourceAdapter } from '../types.js';
 import type { IssueVisionRoute } from '../visionRoute.js';
 import { isBlankFrame, measureFrame, type MeasuredFrame } from './youtubeSceneFrame.js';
@@ -46,8 +47,8 @@ export interface SceneSourceDeps {
 }
 
 export interface SceneSourceOptions {
-  mainSubject?: string;
-  programName?: string;
+  mainSubject?: string; programName?: string;
+  allowTopical?: boolean; topicWords?: readonly string[]; // [2026-12-16] other channels' recent, widely watched clips matching the post (never for a private person)
   /** Every heading of the post with its search query: lets one storyboard check serve all headings. */
   headings?: readonly SceneHeading[];
   /** The owner's picture-check route. The storyboard check runs only on a subscription route (no API charge). */
@@ -55,6 +56,7 @@ export interface SceneSourceOptions {
   signal?: AbortSignal;
   /** One short line per heading for the owner's progress log. */
   notify?: (message: string) => void;
+  view?: SceneCaptureView; // [2026-12-16] what the owner watches: a visible capture window and every kept scene
   maxShots?: number;
   maxMs?: number;
   deps?: Partial<SceneSourceDeps>;
@@ -65,13 +67,11 @@ function defaultDeps(options: SceneSourceOptions): SceneSourceDeps {
     search: searchYoutubeVideos,
     async openBrowser() {
       const { openSceneBrowser } = await import('./youtubeSceneCapture.js');
-      return openSceneBrowser();
+      return openSceneBrowser({ notify: options.notify, ...options.view });
     },
     measure: measureFrame,
     save: (buffer, videoId, second) => saveSceneCapture(buffer, videoId, second),
-    log: (message) => {
-      void import('../../../main/utils/logger.js').then(({ Logger }) => Logger.info(message), () => undefined);
-    },
+    log: (message) => { void import('../../../main/utils/logger.js').then(({ Logger }) => Logger.info(message), () => undefined); },
     now: () => Date.now(),
     pickMoments: async (video, headings, signal) => (options.visionRoute
       ? pickSceneMoments({ video, headings, subject: options.mainSubject, programName: options.programName, signal },
@@ -131,7 +131,7 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Yout
 
   function updateContext(next: SceneSourceOptions): void {
     if (next.signal && !signalCleanup.has(next.signal)) {
-      const signal = next.signal; const cancel = () => controller.abort();
+      const signal = next.signal; const cancel = () => { controller.abort(); void closeBrowser(); }; // a cancelled run closes its capture window at once
       signal.addEventListener('abort', cancel, { once: true });
       signalCleanup.set(signal, () => signal.removeEventListener('abort', cancel));
       if (signal.aborted) cancel();
@@ -214,7 +214,7 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Yout
     keptHashes.push(measured.dhash);
     tally.kept += 1;
     if (shot.picked) tally.picked += 1;
-    return {
+    return announceScene(options.view, result.buffer, {
       url,
       sourceName: YOUTUBE_SCENE_SOURCE,
       query,
@@ -225,7 +225,7 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Yout
       credit: buildSceneCredit(shot.video, options.programName),
       sceneOrigin: { videoId: shot.video.videoId, videoUrl: sceneWatchUrl(shot.video.videoId, shot.second),
         second: shot.second, channelName: shot.video.channelName, videoTitle: shot.video.title },
-    };
+    });
   }
 
   async function capturePlan(plan: readonly PlannedShot[], query: string, tally: Tally): Promise<IssueCandidateImage[]> {
@@ -265,7 +265,7 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Yout
       const own = await searchVideos(trimmed);
       const seen = new Set(own.map((video) => video.videoId));
       const extra = (await searchProgramClips()).filter((video) => !seen.has(video.videoId));
-      videos = pickSceneVideos([...own, ...extra], { subject: options.mainSubject, query: trimmed, limit: VIDEOS_PER_HEADING });
+      videos = pickSceneVideos([...own, ...extra], { subject: options.mainSubject, query: trimmed, limit: VIDEOS_PER_HEADING, allowTopical: options.allowTopical === true, topicWords: options.topicWords });
     } catch (error) {
       deps.log(`${LOG} 검색 실패 "${trimmed}": ${(error as Error).message}`);
       return [];

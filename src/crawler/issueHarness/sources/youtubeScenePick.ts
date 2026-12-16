@@ -3,6 +3,7 @@
 
 import { isOfficialBroadcastVideo } from './youtubeSceneOfficial.js';
 import type { YoutubeSearchVideo } from './youtubeSceneSearch.js';
+import { isRecentUpload, isTopicalSceneVideo, matchWords, normalize, subjectWords, titleHoldsSubject } from './youtubeSceneTopical.js';
 
 export interface ScenePickOptions {
   /**
@@ -15,6 +16,13 @@ export interface ScenePickOptions {
   readonly limit: number;
   /** Clips shorter than this are skipped (teasers, shorts). */
   readonly minDurationSec?: number;
+  /**
+   * [2026-12-16] Also take clips from other channels that are recent, widely watched and match the post
+   * (youtubeSceneTopical). Off by default; the caller keeps it off for a private person.
+   */
+  readonly allowTopical?: boolean;
+  /** The post's topic words (postTopicWords): used with allowTopical, they match and rank like query words. */
+  readonly topicWords?: readonly string[];
 }
 
 const DEFAULT_MIN_DURATION_SEC = 30;
@@ -34,52 +42,37 @@ const LONG_CLIP_SPAN_SEC = 900;
 const BORDER_ORDER: readonly number[] = [4, 1, 7, 2, 6, 3, 5, 8];
 export const SCENE_LONG_CLIP_MOMENTS = GRID_ORDER.length + BORDER_ORDER.length;
 
-const normalize = (text: string): string =>
-  String(text || '').toLowerCase().replace(/[\s'"“”‘’·|｜\-_,.!?()[\]【】「」『』#@~]+/g, '');
-
-function queryWords(query: string, subject: string): string[] {
-  const subjectKey = normalize(subject);
-  const words = String(query || '').split(/\s+/).map(normalize).filter((word) => word.length >= 2 && word !== subjectKey);
-  return [...new Set(words)];
-}
-
-/** Subject words of two or more characters, e.g. "대학로 백골 28구" → [대학로, 백골, 28구]. */
-function subjectWords(subject: string): string[] {
-  return [...new Set(String(subject || '').split(/\s+/).map(normalize).filter((word) => word.length >= 2))];
-}
-
 /**
- * How many of the subject's words a title must hold: both of two, two of three, three of four.
- * [2026-12-02 v2.11.423] A title used to need the whole subject string. Measured on the owner's post: of 15 official
- * clips found for "대학로 백골 28구", none held that string, while SBS's own clip of the episode ("서울에서 발견된 28구의
- * 백골 사체…") holds two of its three words. One shared word is not enough — another episode of the same program
- * ("관광지에서 발견된 백골…") shares exactly one.
+ * Official (or, when allowed, topical), long enough, not live, about the subject; most subject words first, then best
+ * query match, then search order. A topical clip counts as about the subject with full marks: its title often leaves
+ * the name out (the subject's own channel), and it would otherwise always rank last.
  */
-function subjectWordsNeeded(count: number): number {
-  return count <= 2 ? count : Math.ceil((count * 2) / 3);
-}
-
-/** Official, long enough, not live, about the subject; most subject words first, then best query match, then search order. */
 export function pickSceneVideos(videos: readonly YoutubeSearchVideo[], options: ScenePickOptions): YoutubeSearchVideo[] {
   const minDuration = options.minDurationSec ?? DEFAULT_MIN_DURATION_SEC;
   const subjectKey = normalize(options.subject || '');
   const subjectParts = subjectWords(options.subject || '');
-  const needed = subjectWordsNeeded(subjectParts.length);
-  const words = queryWords(options.query, options.subject || '');
+  const topicWords = options.allowTopical === true ? options.topicWords : undefined;
+  const words = matchWords(options.query, options.subject || '', topicWords);
   const scored = videos
     .map((video, index) => {
       const title = normalize(video.title);
       const wordHits = words.filter((word) => title.includes(word)).length;
       const subjectHits = subjectParts.filter((word) => title.includes(word)).length;
-      const aboutSubject = !subjectKey ? wordHits > 0
-        : title.includes(subjectKey) || (subjectParts.length > 1 && subjectHits >= needed);
-      return { video, index, wordHits, subjectHits: title.includes(subjectKey) ? subjectParts.length : subjectHits, aboutSubject };
+      const official = isOfficialBroadcastVideo(video);
+      const topical = !official && options.allowTopical === true
+        && isTopicalSceneVideo(video, { subject: options.subject, query: options.query, topicWords });
+      const aboutSubject = topical || (!subjectKey ? wordHits > 0 : titleHoldsSubject(title, options.subject || ''));
+      // [2026-12-16] On an equal match a recent clip goes first (measured: a 7-year-old broadcast clip took the slot of
+      // the episode the post is about). Only with topical clips on, so the default order is unchanged.
+      const recent = options.allowTopical === true && isRecentUpload(video);
+      return { video, index, wordHits, aboutSubject, recent, allowed: official || topical,
+        subjectHits: topical || title.includes(subjectKey) ? subjectParts.length : subjectHits };
     })
-    .filter(({ video, aboutSubject }) => aboutSubject
+    .filter(({ video, aboutSubject, allowed }) => aboutSubject
       && video.durationSec !== null && video.durationSec >= minDuration
-      && isOfficialBroadcastVideo(video));
+      && allowed);
   return scored
-    .sort((a, b) => b.subjectHits - a.subjectHits || b.wordHits - a.wordHits || a.index - b.index)
+    .sort((a, b) => b.subjectHits - a.subjectHits || b.wordHits - a.wordHits || Number(b.recent) - Number(a.recent) || a.index - b.index)
     .slice(0, Math.max(0, options.limit))
     .map(({ video }) => video);
 }

@@ -26,9 +26,9 @@ import { createYoutubeSceneSource } from './sources/youtubeSceneSource.js';
 import { sceneSourcePlan } from './sources/youtubeScenePlan.js';
 import { createInstagramSource } from './sources/instagramSource.js';
 import { instagramPersonNames } from '../../social/instagram/instagramPick.js';
+import { markPortraitSubstitutes } from './sceneNeed.js';
 import type {
-  HeadingQuerySet,
-  IssueCandidateImage,
+  HeadingQuerySet, IssueCandidateImage,
   IssueCollectPayload,
   IssueHarnessOptions,
   IssueHarnessResult, IssueHarnessScope,
@@ -83,12 +83,12 @@ function pause(minMs: number, maxMs: number): Promise<void> {
 async function runTier(
   tier: SourceStep[],
   qs: HeadingQuerySet,
-  seenQueries: Set<string>,
+  seenQueries: Set<string>, signal?: AbortSignal,
 ): Promise<IssueCandidateImage[]> {
   const pool: IssueCandidateImage[] = [];
   for (const step of tier) {
     const query = (step.pickQuery(qs) || '').trim();
-    if (!query) continue;
+    if (!query || signal?.aborted) continue;
     // The same adapter+query pair never runs twice per heading.
     const key = `${step.adapter.name}::${query}`;
     if (seenQueries.has(key)) continue;
@@ -117,7 +117,7 @@ async function collectCleanForHeading(
   qs: HeadingQuerySet,
   cap: number,
   target: number,
-  funnelOptions: Omit<FunnelOptions, 'cleanTarget'>, scope?: IssueHarnessScope, leadSteps: SourceStep[] = [],
+  funnelOptions: Omit<FunnelOptions, 'cleanTarget'>, scope?: IssueHarnessScope, leadSteps: SourceStep[] = [], signal?: AbortSignal,
 ): Promise<{ clean: FetchedCandidate[]; poolSize: number; duplicates: number; visionUsed: boolean; watermarkRejected: number }> {
   const seenQueries = new Set<string>();
   const attempted = funnelOptions.attemptedUrls ?? new Set<string>();
@@ -139,11 +139,11 @@ async function collectCleanForHeading(
   ];
 
   for (const tier of tiers) {
-    if (funnelOptions.visionRoute && funnelOptions.visionBudget.inspected >= inspectionCeiling) break;
-    pool.push(...(await runTier(tier.steps, qs, seenQueries)));
+    if (signal?.aborted || (funnelOptions.visionRoute && funnelOptions.visionBudget.inspected >= inspectionCeiling)) break;
+    pool.push(...(await runTier(tier.steps, qs, seenQueries, signal)));
     const fresh = admitSourceDiverseCandidates(pool.filter((c) => !attempted.has(c.url) && passesScope(c, scope)), cap, Boolean(funnelOptions.visionRoute));
     console.log(`${LOG} "${qs.heading}" ${tier.label}: 신규 후보 ${fresh.length}장 → 깔때기 투입`);
-    if (fresh.length > 0) {
+    if (fresh.length > 0 && !signal?.aborted) {
       const refined = await refineHeadingCandidates(fresh, {
         ...funnelOptions,
         subjectContext: { ...funnelOptions.subjectContext, requiredRoles: missingRequiredRoles(clean, requiredRoles) },
@@ -163,7 +163,7 @@ async function collectCleanForHeading(
 
   // 전 티어를 돌고도 비면 광역 폴백(주체만 검색) 한 번 더. 일반 주체 사진이 구체적 소제목에
   // 들어가지 않도록 엄격 캡션 게이트(주제어+장면 근거)를 통과한 것만 올린다(Vision 모드 포함).
-  if ((clean.length === 0 || missingRequiredRoles(clean, requiredRoles).length > 0) && qs.broaderQuery && (!funnelOptions.visionRoute || funnelOptions.visionBudget.inspected < inspectionCeiling)) {
+  if (!signal?.aborted && (clean.length === 0 || missingRequiredRoles(clean, requiredRoles).length > 0) && qs.broaderQuery && (!funnelOptions.visionRoute || funnelOptions.visionBudget.inspected < inspectionCeiling)) {
     const found = filterIssueCandidates((await naverApiSource.search(qs.broaderQuery, 30))
       .filter((c) => !attempted.has(c.url) && passesScope(c, scope)), cap);
     const wide = filterByCaptionEvidence(found, funnelOptions.subjectContext, funnelOptions.sceneTerms);
@@ -200,7 +200,7 @@ export async function collectIssueImages(
   };
 
   const plan = options.plan ?? await runPlanStage(payload, options, emit);
-  const sceneOptions = { ...sceneSourcePlan(plan, payload.headings), visionRoute: options.visionRoute, signal: options.signal, notify: options.log };
+  const sceneOptions = { ...sceneSourcePlan(plan, payload.headings, payload), visionRoute: options.visionRoute, signal: options.signal, notify: options.log, view: options.sceneCaptureView };
   const sceneStep: SourceStep | undefined = options.youtubeSceneCapture ? { adapter: options.youtubeSceneSession?.get(sceneOptions) ?? createYoutubeSceneSource(sceneOptions), pickQuery: (q) => q.koreanQuery, maxImages: 3 } : undefined;
   // [2026-12-01] The people's own Instagram posts come right after the broadcast scenes (one source per run: one budget).
   const instagramOptions = { persons: instagramPersonNames(plan.mainSubject, payload.mainKeyword || '', plan.subjectType), signal: options.signal, notify: options.log,
@@ -231,7 +231,7 @@ export async function collectIssueImages(
   // browser tiers launch real Chromium instances (parallel would stack them).
   const totalHeadings = plan.querySets.length || 1;
   try {
-    for (let hi = 0; hi < plan.querySets.length; hi++) {
+    for (let hi = 0; hi < plan.querySets.length && !options.signal?.aborted; hi++) { // [2026-12-16] a cancelled run keeps what it placed and stops here
       const qs = plan.querySets[hi];
       // Each heading owns an equal slice of the 10~92% band: first half for
       // source collection, second half for the download/vision funnel.
@@ -265,13 +265,10 @@ export async function collectIssueImages(
           subjectType: plan.subjectType,
           headingBody: payload.headings.find((heading) => heading.title.trim() === qs.heading.trim())?.body,
           preferredRoles: qs.preferredRoles,
-          requiredRoles: qs.requiredRoles,
+          requiredRoles: qs.requiredRoles, sceneNeed: qs.sceneNeed,
         },
-      }, options.scope, leadSteps);
-      emit(
-        base + slice * 0.6,
-        `📥 [${hi + 1}/${totalHeadings}] 후보 ${refined.poolSize}장 검토 → 검증 통과 ${refined.clean.length}장`,
-      );
+      }, options.scope, leadSteps, options.signal);
+      emit(base + slice * 0.6, `📥 [${hi + 1}/${totalHeadings}] 후보 ${refined.poolSize}장 검토 → 검증 통과 ${refined.clean.length}장`);
       totalCandidates += refined.poolSize;
       afterFilter += refined.poolSize;
       for (const item of refined.clean) {
@@ -294,11 +291,12 @@ export async function collectIssueImages(
       });
       const cleanCandidates = unused.map(toCandidate);
       // AI 권장 수(기본 1)만큼 배치 — 상한은 perHeadingTarget (위에서 계산된 targetForHeading).
-      const placedItems = unused.slice(0, targetForHeading);
+      const placedItems = markPortraitSubstitutes(qs, unused.slice(0, targetForHeading), unused, options.log); // marks + logs a portrait placed for an unfound scene
       const placed = placedItems.map(toCandidate);
       const judged = placed.filter((candidate) => candidate.relevanceScore !== undefined);
       if (judged.length > 0) options.log?.(`📷 "${qs.heading}" — 문단 적합도 ${judged.map((candidate) => `${candidate.relevanceScore}점`).join(', ')} 후보 선택`);
       placedItems.forEach((item) => globallyUsed.add(item.candidate.url));
+      try { options.onPhotosPlaced?.(qs.heading, placedItems); } catch { /* display only */ }
       // [2026-11-15] Only photos really placed block later headings; downloaded-but-unused ones stay available.
       registerPlacedPhotos(phashRegistry, placedItems);
 

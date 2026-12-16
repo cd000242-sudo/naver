@@ -19,6 +19,7 @@ import type { IssueVisionRoute } from './visionRoute.js';
 import type { EditorialImageRole, IssueCandidateImage, IssueHarnessScope } from './types.js';
 import { prefersRecentSources, sourcePublicationTime } from './sourceRecency.js';
 import { missingRequiredRoles } from './editorialRoles.js';
+import { compareSceneEvidence } from './sceneNeed.js';
 
 const LOG = '[IssueFunnel]';
 const MAX_FETCHES_PER_HEADING = 30;
@@ -95,6 +96,7 @@ export function rankCleanCandidates(items: FetchedCandidate[], preferRecent = tr
     return resolutionScore * sourceWeight(item.candidate.sourceName);
   };
   return [...items].sort((a, b) => {
+    const evidenceDiff = compareSceneEvidence(a, b); if (evidenceDiff !== 0) return evidenceDiff; // [2026-12-16] a photo showing the scene (direct/context) always precedes a plain portrait
     const validScore = (value: number | undefined): number => typeof value === 'number' && Number.isFinite(value) && value >= 0 && value <= 100 ? value : -1;
     const relevanceDiff = validScore(b.relevanceScore) - validScore(a.relevanceScore);
     if (relevanceDiff !== 0) return relevanceDiff;
