@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T17:15:45.555Z",
+ "builtAt": "2026-12-16T17:35:51.345Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -9,7 +9,41 @@
   "minPress": 2
  },
  "measured": 10,
- "candidates": [],
+ "candidates": [
+  {
+   "keyword": "한미 국방장관 전작권 전환",
+   "sources": [
+    "signal.bz",
+    "daum"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-16T16:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한미 국방 “전작권 전환연도 논의 진전 포함 내년초 SCM 기대”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-16T17:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004693634?sid=100"
+    },
+    {
+     "title": "美국방수권법 연내처리 불투명…주한미군·전작권조항 파장 주목",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-16T17:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016503849?sid=104"
+    },
+    {
+     "title": "한미 정상회담 앞두고 국방장관 회동… 전작권 전환 논의",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-16T16:56:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3458212"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
   "flagged": 1665,
