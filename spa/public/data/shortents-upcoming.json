@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T04:33:32.584Z",
+ "builtAt": "2026-12-16T04:43:35.721Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 14,
    "recent20": 3,
    "press": 13,
-   "firstArticleAt": "2026-12-16T03:04:00.000Z",
+   "firstArticleAt": "2026-12-16T03:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프·시진핑, 한반도 문제 논의…李, 북미 대화 물꼬 트나",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-16T04:36:00.000Z",
+     "link": "https://www.ajunews.com/view/20261216101647456"
+    },
     {
      "title": "이대통령, 시진핑과 16분 회동… 19일엔 트럼프와 정상회담",
      "press": "newscj.com",
@@ -33,12 +39,6 @@
      "press": "joseilbo.com",
      "publishedAt": "2026-12-16T04:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/123/0002396298?sid=100"
-    },
-    {
-     "title": "19일 이재명-트럼프 4번째 정상회담… ‘알래스카 LNG’ 담판 지을까",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-16T04:22:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261216510407?OutUrl=naver"
     }
    ]
   },
@@ -48,10 +48,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-16T03:05:00.000Z",
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-16T03:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,13 +80,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 2,
-   "press": 6,
+   "press": 7,
    "firstArticleAt": "2026-12-16T03:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "온통대전 카드정보 '1만 2천여 건' 유출 가능성…내 카드는 안전할까?",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-16T04:34:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107331"
+    },
     {
      "title": "지역화폐 '온통대전' 카드 정보 유출 가능성… 320여 명에 재발급 권고",
      "press": "hankookilbo.com",
@@ -98,12 +104,6 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-16T04:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006426318?sid=100"
-    },
-    {
-     "title": "[네트] 대전시, 온통대전 카드정보 유출 가능성 확인...외부 전송 흔적...",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-16T03:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002447573?sid=102"
     }
    ]
   },
@@ -112,13 +112,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-16T03:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "프로포폴 연 12회·월 3회 제한…360㎎ 초과 처방 사유 기록",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-16T04:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003497587?sid=105"
+    },
     {
      "title": "프로포폴·ADHD치료제 오남용 막는다···안전사용기준 강화",
      "press": "enewstoday.co.kr",
@@ -130,20 +136,13 @@
      "press": "idsn.co.kr",
      "publishedAt": "2026-12-16T04:06:00.000Z",
      "link": "https://idsn.co.kr/news/view/1065585943658997"
-    },
-    {
-     "title": "식약처 '프로포폴·ADHD약' 안전기준 강화",
-     "press": "safetimes.co.kr",
-     "publishedAt": "2026-12-16T03:48:00.000Z",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248651"
     }
    ]
   },
   {
    "keyword": "장동혁 대표 참석",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 0,
@@ -175,9 +174,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1667,
-  "matched": 770,
-  "avgLeadMin": 793,
+  "flagged": 1664,
+  "matched": 769,
+  "avgLeadMin": 787,
   "recent": [
    {
     "keyword": "nba",
