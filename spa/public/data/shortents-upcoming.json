@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T18:06:00.436Z",
+ "builtAt": "2026-12-16T18:26:06.130Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,30 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-16T16:49:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-16T17:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미 국방수권법 연내처리 불투명...주한미군·전작권조항 파장 주목",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-16T18:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447915?sid=104"
+    },
+    {
+     "title": "미·한 국방수장 “내년 초 SCM서 전작권 전환 목표연도 발표 논의 진전...",
+     "press": "voakorea.com",
+     "publishedAt": "2026-12-16T17:54:00.000Z",
+     "link": "https://www.voakorea.com/a/8236766.html"
+    },
     {
      "title": "한미 국방 “전작권 전환연도 논의 진전 포함 내년초 SCM 기대”",
      "press": "sedaily.com",
      "publishedAt": "2026-12-16T17:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004693634?sid=100"
-    },
-    {
-     "title": "美국방수권법 연내처리 불투명…주한미군·전작권조항 파장 주목",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-16T17:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016503849?sid=104"
-    },
-    {
-     "title": "한미 정상회담 앞두고 국방장관 회동… 전작권 전환 논의",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-16T16:56:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3458212"
     }
    ]
   }
