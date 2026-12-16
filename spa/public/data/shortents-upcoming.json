@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T01:01:57.291Z",
+ "builtAt": "2026-12-16T01:12:00.644Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,85 +8,124 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 9,
  "candidates": [
+  {
+   "keyword": "삼성전자 가전 독점 공급",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 55,
+   "recent20": 3,
+   "press": 55,
+   "firstArticleAt": "2026-12-15T23:43:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "가전업계, 美 주택 건설사 '메리티지 홈즈'에 가전 공급·'LG 쿼드 컬러 ...",
+     "press": "wsobi.com",
+     "publishedAt": "2026-12-16T01:08:00.000Z",
+     "link": "https://www.wsobi.com/news/articleView.html?idxno=400546"
+    },
+    {
+     "title": "삼성전자, B2B 사업 확대…美 메리티지 홈즈에 가전 독점 공급",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-16T01:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004220744?sid=101"
+    },
+    {
+     "title": "삼성전자, 美 5위 건설사 뚫었다… 2029년까지 가전 독점 공급",
+     "press": "koreaittimes.com",
+     "publishedAt": "2026-12-16T00:54:00.000Z",
+     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160176"
+    }
+   ]
+  },
   {
    "keyword": "네이버 버드",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 48,
-   "recent20": 14,
-   "press": 47,
+   "articles90": 50,
+   "recent20": 13,
+   "press": 49,
    "firstArticleAt": "2026-12-15T23:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
+     "title": "네이버 버드 \"검색·예약·결제 묶어 생활 밀착형 AI 비서로 승부\"",
+     "press": "econovill.com",
+     "publishedAt": "2026-12-16T01:10:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=761025"
+    },
+    {
+     "title": "모두의 AI 출시 다음 날…네이버 ‘버드’로 맞불",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-16T01:02:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612160928034220494"
+    },
+    {
      "title": "네이버, AI 비서 ‘버드’ 출시…‘손안의 비서’ 선점 경쟁 본격화",
      "press": "sedaily.com",
      "publishedAt": "2026-12-16T01:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004693323?sid=105"
-    },
-    {
-     "title": "네이버도 'AI 비서' 경쟁 가세…쇼핑·예약 대신하는 '버드' 출시",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-16T01:00:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449826"
-    },
-    {
-     "title": "네이버, 개인형 AI 에이전트 ‘버드’ 출시…검색부터 예약·구매까지 ...",
-     "press": "byline.network",
-     "publishedAt": "2026-12-16T01:00:00.000Z",
-     "link": "https://byline.network/?p=9004111222632228"
     }
    ]
   },
   {
-   "keyword": "더 뉴 싼타페 공개",
+   "keyword": "이재명 G20 정상회의",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 50,
-   "recent20": 2,
-   "press": 46,
-   "firstArticleAt": "2026-12-15T23:32:00.000Z",
+   "articles90": 29,
+   "recent20": 20,
+   "press": 23,
+   "firstArticleAt": "2026-12-16T00:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현대차, '더 뉴 싼타페' 공개…3년여 만에 풀체인지급 변신",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-16T00:47:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9632"
+     "title": "이 대통령, G20서 경제안보 외교 가속…AI·통상·공급망 협력 확대",
+     "press": "newswhoplus.com",
+     "publishedAt": "2026-12-16T01:10:00.000Z",
+     "link": "https://www.newswhoplus.com/news/articleView.html?idxno=77200"
     },
     {
-     "title": "[위클리오늘] 현대차, '더 뉴 싼타페' 공개···3년 만의 신차급 부분변...",
-     "press": "weeklytoday.com",
-     "publishedAt": "2026-12-16T00:42:00.000Z",
-     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805684"
+     "title": "시진핑, G20서 트럼프 \"좋은 친구\" 예우…휴전·엔비디아는 숙제",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-16T01:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006426171?sid=104"
     },
     {
-     "title": "현대차, 부분변경 '더 뉴 싼타페' 공개…하이브리드·디지털 상품성 강...",
-     "press": "businessplus.kr",
-     "publishedAt": "2026-12-16T00:40:00.000Z",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121522"
+     "title": "이재명·트럼프, 19일 마러라고서 정상회담…한미 경제·안보 협력 확대...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-16T01:10:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852209"
     }
    ]
   },
   {
    "keyword": "서대문구 빌라 화재 현장",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-15T23:38:00.000Z",
+   "articles90": 20,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-15T23:50:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "'7명 부상' 서대문 빌라 새벽 화재…20대 여성 중실화 혐의 조사",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-16T01:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006426162?sid=102"
+    },
     {
      "title": "서대문구 빌라 화재로 7명 부상…목격자 \"담뱃불 가능성\"",
      "press": "yonhapnewstv.co.kr",
@@ -98,76 +137,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-16T00:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014386284?sid=102"
-    },
-    {
-     "title": "명지대 인근 대학가 빌라 화재…20대 남녀 7명 다쳐",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-16T00:52:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261216505471?OutUrl=naver"
-    }
-   ]
-  },
-  {
-   "keyword": "서초소방관 2명, 미성년자 성폭행",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-15T23:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "20대 소방관 2명, 미성년자 성폭행 혐의로 직위해제 \"술 마시길래… 나...",
-     "press": "busan.com",
-     "publishedAt": "2026-12-16T00:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001412031?sid=102"
-    },
-    {
-     "title": "“거부하지 않았다” 현직 소방관 2명 미성년 성폭행 혐의로 입건",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-16T00:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002737611?sid=102"
-    },
-    {
-     "title": "서초소방서 20대 소방관 2명, 미성년자 성폭행 혐의 입건",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-16T00:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016501818?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "시진핑 AI 대화 협력",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-15T23:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프·시진핑도 AI 안전장치 논의…패권 경쟁 속 통제 모색",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-16T00:58:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261216024583953"
-    },
-    {
-     "title": "李대통령, G20서 中·캐나다·英과 정상외교…경제·안보 협력 논의",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-16T00:46:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=734032"
-    },
-    {
-     "title": "李대통령, G20 정상외교 광폭 행보…中·加와 협력 확대, 멕시코 관세장...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-16T00:27:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9633"
     }
    ]
   },
@@ -177,7 +146,7 @@
     "nate"
    ],
    "articles90": 11,
-   "recent20": 2,
+   "recent20": 0,
    "press": 10,
    "firstArticleAt": "2026-12-16T00:01:00.000Z",
    "exclusive": false,
@@ -187,13 +156,13 @@
      "title": "헌재, 17일 전원재판부 평의 개최 예정",
      "press": "newsis.com",
      "publishedAt": "2026-12-16T00:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014386259?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/003/0014386260?sid=102"
     },
     {
      "title": "헌재, 17일 대법원장 탄핵심판 관련 전원재판부 평의 개최 예정",
      "press": "newsis.com",
      "publishedAt": "2026-12-16T00:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014386255?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/003/0014386250?sid=102"
     },
     {
      "title": "헌재, 내일 전원재판부 평의 열어 조희대 탄핵심판 진행 논의",
@@ -206,64 +175,66 @@
   {
    "keyword": "규제",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 8,
-   "recent20": 6,
+   "recent20": 4,
    "press": 8,
-   "firstArticleAt": "2026-12-16T00:36:00.000Z",
+   "firstArticleAt": "2026-12-16T00:49:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "IPTV업계 “낡은 규제 개선 시급…시청데이터 기반 AI 플랫폼 도약해야...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-16T01:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003166949?sid=105"
+     "title": "[이슈 직썰] 오픈AI, AI 규제 전담기관 신설 제안…개발 단계부터 안전...",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-16T01:10:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157154"
     },
     {
-     "title": "엔비디아, 사상 최저 PER의 함정?…월가는 규제 위험 없는 브로드컴 주...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-16T00:52:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612160942501470e250e8e188_1"
+     "title": "G20, AI 규제 각국 자율에 맡긴다",
+     "press": "it.chosun.com",
+     "publishedAt": "2026-12-16T01:08:00.000Z",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003472"
     },
     {
-     "title": "식약처, 시술·검사 시 프로포폴 월 3회·연 12회 제한…ADHD 약 규제 강...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-16T00:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211983?sid=105"
+     "title": "저축은행 레버리지 투자 규제 강화…대형사 주식 보유 한도 2배 확대",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-16T01:04:00.000Z",
+     "link": "https://www.viva100.com/article/20261216500370"
     }
    ]
   },
   {
-   "keyword": "농산물",
+   "keyword": "11월 취업자 증가 9.4만명",
    "sources": [
-    "google"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-16T00:28:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-15T23:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "제주의 모든 농산물이 자연재해",
-     "press": "newsjeju.net",
-     "publishedAt": "2026-12-16T01:00:00.000Z",
-     "link": "https://www.newsjeju.net/news/articleView.html?idxno=429912"
+     "title": "11월 취업자수 9.4만명 증가 ... 5개월 만에 최소폭 증가",
+     "press": "efnews.co.kr",
+     "publishedAt": "2026-12-16T01:08:00.000Z",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134826"
     },
     {
-     "title": "고창식품산업연구원, 고구마 조청·음료 제조기술 이전…지역농산물 고...",
-     "press": "eroun.net",
-     "publishedAt": "2026-12-16T00:50:00.000Z",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=99185"
+     "title": "11월 취업자 수 9.4만명 증가…청년 취업자 49개월 연속 감소",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-16T00:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003709287?sid=101"
     },
     {
-     "title": "부여군, 출하 전 농산물 안전성 검사 2041건…부적합 154건 사전 차단",
-     "press": "aflnews.co.kr",
-     "publishedAt": "2026-12-16T00:28:00.000Z",
-     "link": "https://www.aflnews.co.kr/news/articleView.html?idxno=333810"
+     "title": "11월 취업자 9.4만명↑, 5개월 만에 최소…청년 고용률 6년만에 최저(종...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-16T00:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009347566?sid=101"
     }
    ]
   }
@@ -271,9 +242,45 @@
  "hitRate": {
   "days": 7,
   "flagged": 1662,
-  "matched": 765,
+  "matched": 769,
   "avgLeadMin": 782,
   "recent": [
+   {
+    "keyword": "서울 무인 자율주행택시",
+    "hitKeyword": "국내 자율주행택시 운행",
+    "hitAt": "2026-12-16T10:00:00+09:00",
+    "leadMin": 3171
+   },
+   {
+    "keyword": "운전석 비운 자율주행택시",
+    "hitKeyword": "국내 자율주행택시 운행",
+    "hitAt": "2026-12-16T10:00:00+09:00",
+    "leadMin": 179
+   },
+   {
+    "keyword": "운전석 비운 자율주행택시 운행",
+    "hitKeyword": "국내 자율주행택시 운행",
+    "hitAt": "2026-12-16T10:00:00+09:00",
+    "leadMin": 139
+   },
+   {
+    "keyword": "하이브리드 더 뉴 싼타페 소개",
+    "hitKeyword": "더 뉴 싼타페 공개",
+    "hitAt": "2026-12-16T10:00:00+09:00",
+    "leadMin": 58
+   },
+   {
+    "keyword": "더 뉴 싼타페 공개",
+    "hitKeyword": "더 뉴 싼타페 공개",
+    "hitAt": "2026-12-16T10:00:00+09:00",
+    "leadMin": 38
+   },
+   {
+    "keyword": "아이유 허남준 재회",
+    "hitKeyword": "아이유 허남준 키스신",
+    "hitAt": "2026-12-16T10:00:00+09:00",
+    "leadMin": 28
+   },
    {
     "keyword": "11월 가계대출 5.8조 상승",
     "hitKeyword": "11월 취업자 증가",
@@ -297,42 +304,6 @@
     "hitKeyword": "11월 취업자 증가",
     "hitAt": "2026-12-16T09:30:00+09:00",
     "leadMin": 7343
-   },
-   {
-    "keyword": "11월 노동시장 동향",
-    "hitKeyword": "11월 취업자 증가",
-    "hitAt": "2026-12-16T09:30:00+09:00",
-    "leadMin": 2648
-   },
-   {
-    "keyword": "11월 서울 상승률 0.45%",
-    "hitKeyword": "11월 취업자 증가",
-    "hitAt": "2026-12-16T09:30:00+09:00",
-    "leadMin": 1125
-   },
-   {
-    "keyword": "11월 서울 주택가격 상승률",
-    "hitKeyword": "11월 취업자 증가",
-    "hitAt": "2026-12-16T09:30:00+09:00",
-    "leadMin": 1104
-   },
-   {
-    "keyword": "11월 취업자 증가",
-    "hitKeyword": "11월 취업자 증가",
-    "hitAt": "2026-12-16T09:30:00+09:00",
-    "leadMin": 38
-   },
-   {
-    "keyword": "메시, MLS 3연속 MVP 수상",
-    "hitKeyword": "메시 3연속 MVP",
-    "hitAt": "2026-12-16T09:30:00+09:00",
-    "leadMin": 28
-   },
-   {
-    "keyword": "어벤져스 둠스데이 귀환 로다주",
-    "hitKeyword": "어벤져스 둠스데이 개봉",
-    "hitAt": "2026-12-16T09:30:00+09:00",
-    "leadMin": 28
    }
   ]
  }
