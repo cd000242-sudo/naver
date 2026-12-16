@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T04:03:13.530Z",
+ "builtAt": "2026-12-16T04:13:21.703Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 23,
-   "recent20": 1,
-   "press": 23,
-   "firstArticleAt": "2026-12-16T02:34:00.000Z",
+   "articles90": 18,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-16T02:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李, 임웅순·강금실·홍익표 청문보고서 재송부 요청",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-16T04:10:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031778"
+    },
+    {
+     "title": "이 대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-16T04:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000164107?sid=100"
+    },
     {
      "title": "이 대통령, 강금실 등 청문보고서 재송부 요청",
      "press": "obsnews.co.kr",
      "publishedAt": "2026-12-16T03:56:00.000Z",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547305"
-    },
-    {
-     "title": "[속보]李대통령, 강금실·임웅순·홍익표 청문보고서 재송부 요청…외교...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-16T03:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123736?sid=100"
-    },
-    {
-     "title": "李대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청",
-     "press": "dkilbo.com",
-     "publishedAt": "2026-12-16T03:26:00.000Z",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=564680"
     }
    ]
   },
@@ -49,7 +49,7 @@
     "signal.bz"
    ],
    "articles90": 15,
-   "recent20": 1,
+   "recent20": 0,
    "press": 15,
    "firstArticleAt": "2026-12-16T03:00:00.000Z",
    "exclusive": false,
@@ -76,14 +76,79 @@
    ]
   },
   {
+   "keyword": "이재명 트럼프 마러라고 회담",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 16,
+   "recent20": 5,
+   "press": 13,
+   "firstArticleAt": "2026-12-16T02:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李, 19일 한·미 회담…트럼프, ‘겨울 백악관’ 마러라고로 초대",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-16T04:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003572979?sid=100"
+    },
+    {
+     "title": "19일, 한미정상회담 예정...트럼프 'G20 사익추구' 논란 [뉴스나우]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-16T04:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447581?sid=104"
+    },
+    {
+     "title": "마러라고에서 쓰는 '마스가 2라운드'…관세협상 카드서 성장동력으로",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-16T04:06:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449890"
+    }
+   ]
+  },
+  {
+   "keyword": "6·25 전사자 발굴유해",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-16T02:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "韓총리 \"6·25전사자 유해 이름 찾는 일 계속…헌신에 합당한 보상·예우...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-16T04:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014387028?sid=100"
+    },
+    {
+     "title": "韓총리, 6·25 전사자 213위 봉안…\"이름을 찾는 일 계속해 나갈 것\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-16T02:48:00.000Z",
+     "link": "https://www.ajunews.com/view/20261216112618794"
+    },
+    {
+     "title": "6·25전사자 발굴유해 합동봉안식",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-16T02:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016502394?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "장동혁 대표 참석",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-16T02:43:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-16T02:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -100,53 +165,26 @@
      "link": "https://n.news.naver.com/mnews/article/629/0000562264?sid=100"
     },
     {
-     "title": "국힘, 曺 탄핵 6대 사유 반박...장동혁 \"정권 끌어내릴 기폭제\" [TF사진관...",
+     "title": "'조희대 대법원장 탄핵 정국' 물 마시는 장동혁 대표 [포토]",
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-16T03:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000562259?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "6·25 전사자 발굴유해",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-16T02:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "韓총리, 6·25 전사자 213위 봉안…\"이름을 찾는 일 계속해 나갈 것\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-16T02:48:00.000Z",
-     "link": "https://www.ajunews.com/view/20261216112618794"
-    },
-    {
-     "title": "전사자에 대한 경례하는 한성숙 총리",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-16T02:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016502393?sid=100"
-    },
-    {
-     "title": "전사자에 경례하는 한성숙 총리",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-16T02:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016502390?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/629/0000562260?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1665,
-  "matched": 766,
-  "avgLeadMin": 783,
+  "flagged": 1663,
+  "matched": 767,
+  "avgLeadMin": 789,
   "recent": [
+   {
+    "keyword": "하루",
+    "hitKeyword": "삼성 직장인 하루 지출",
+    "hitAt": "2026-12-16T13:00:00+09:00",
+    "leadMin": 5293
+   },
    {
     "keyword": "시진핑 AI 대화 협력",
     "hitKeyword": "시진핑 다카이치 대화",
@@ -200,12 +238,6 @@
     "hitKeyword": "서초 소방관 성폭행 입건",
     "hitAt": "2026-12-16T11:00:00+09:00",
     "leadMin": 28
-   },
-   {
-    "keyword": "환율",
-    "hitKeyword": "코스피 하락 환율 급등",
-    "hitAt": "2026-12-16T10:30:00+09:00",
-    "leadMin": 2939
    }
   ]
  }
