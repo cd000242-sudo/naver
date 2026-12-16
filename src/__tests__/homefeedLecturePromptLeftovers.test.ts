@@ -27,12 +27,14 @@ describe('T11 — 홈판 제목은 질문형으로 만들지 않는다', () => {
 
   it('본문 안의 독자 질문 · 끝 질문 규칙은 그대로다', () => {
     expect(base).toContain('[질문 하한 — 필수]');
-    expect(base).toContain('한 줄로 답할 수 있는 질문 하나로 닫는다');
+    // [2026-12-09 R16] 끝 질문은 여전히 하나이고, 이제는 둘 중 하나를 고르게 하는 질문이다(요약·교훈 없이).
+    expect(base).toContain('둘 중 하나를 고르게 하는 질문 하나로 닫는다');
   });
 
   // [2026-12-08] 2,500 -> 3,000 with homefeedGuideV52Alignment (title "strongest hook" rule; no body rule was removed for it).
-  it('길이 예산(기준 15,727 + 3,000바이트) 안이다', () => {
-    expect(Buffer.byteLength(base, 'utf8')).toBeLessThanOrEqual(15727 + 3000);
+  // [2026-12-09] 3,000 -> 4,600: the R16 opening / structure / closing rules replaced the old ones in place (a net +1.5 KB).
+  it('길이 예산(기준 15,727 + 4,600바이트) 안이다', () => {
+    expect(Buffer.byteLength(base, 'utf8')).toBeLessThanOrEqual(15727 + 4600);
   });
 });
 
@@ -46,9 +48,10 @@ describe('B2 — 이슈형 본문: 자료에 지금 상태가 있으면 따로 �
     expect(line).toContain('만들지 않는다');
   });
 
-  it('없는 모순을 만들지 말라는 줄과 기본 전개 순서는 그대로다', () => {
+  it('없는 모순을 만들지 말라는 줄은 그대로고 기본 전개 순서는 없다', () => {
     expect(issue).toContain('없는 모순을 만들어내지는 않는다');
-    expect(issue).toContain('기본 전개 순서: 배경(인물·맥락) → 사건(무슨 일이)');
+    // [2026-12-09 R16] 기본 전개 순서 줄은 없앴다(기사 순서로 채우지 않는다).
+    expect(issue).not.toContain('기본 전개 순서');
   });
 });
 

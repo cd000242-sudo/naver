@@ -35,15 +35,20 @@ describe('P3 첫 문장 — "최근 ○○가 화제입니다"로 열지 않는�
     expect(findIntroOpeningIssues(intro).some((issue) => issue.includes('진행 안내'))).toBe(true);
   });
 
-  it('독자 상황 · 곧 나올 답 · 읽을 이유로 연 도입은 통과한다', () => {
-    const intro = '처음 이 장면을 보면 누가 먼저 말을 바꿨는지 헷갈리기 쉽습니다. 이 글은 말이 바뀐 시점 하나만 짚습니다. 읽고 나면 두 발언이 갈린 이유가 보입니다.';
-    expect(findIntroOpeningIssues(intro)).toEqual([]);
-    expect(computeHomefeedIntroCriticalIssues(intro)).toEqual([]);
+  // [2026-12-09 R16] The old fixture opened on "…헷갈리기 쉽습니다" and was expected to pass ("독자 상황 + 곧 나올 답 + 읽을 이유").
+  //   That is the reader-state opening R16 forbids, so it is a defect now; an intro that opens on the scene passes.
+  it('독자의 기분으로 연 도입은 결함이고, 제목의 장면으로 연 도입은 통과한다', () => {
+    const mood = '처음 이 장면을 보면 누가 먼저 말을 바꿨는지 헷갈리기 쉽습니다. 이 글은 말이 바뀐 시점 하나만 짚습니다. 읽고 나면 두 발언이 갈린 이유가 보입니다.';
+    expect(findIntroOpeningIssues(mood).some((issue) => issue.includes('독자의 상태'))).toBe(true);
+    expect(computeHomefeedIntroCriticalIssues(mood).some((issue) => issue.includes('독자의 상태'))).toBe(true);
+    const scene = '지난 3일 방송에서 두 사람은 같은 장면을 서로 다르게 기억한다고 말했습니다. 먼저 말을 바꾼 쪽은 누구였을까요? 두 발언이 갈린 시점이 하나 있습니다.';
+    expect(findIntroOpeningIssues(scene)).toEqual([]);
+    expect(computeHomefeedIntroCriticalIssues(scene)).toEqual([]);
   });
 
   it('"끝까지 읽으면 …"처럼 읽을 이유를 주는 문장은 결함이 아니다 (금지는 "끝까지 보세요" 명령형)', () => {
-    expect(findIntroOpeningIssues('처음 보면 헷갈립니다. 끝까지 읽으면 두 발언이 갈린 이유가 보입니다.')).toEqual([]);
-    expect(findIntroOpeningIssues('처음 보면 헷갈립니다. 끝까지 보세요.').length).toBeGreaterThan(0);
+    expect(findIntroOpeningIssues('두 발언은 처음부터 달랐습니다. 끝까지 읽으면 두 발언이 갈린 이유가 보입니다.')).toEqual([]);
+    expect(findIntroOpeningIssues('두 발언은 처음부터 달랐습니다. 끝까지 보세요.').length).toBeGreaterThan(0);
   });
 
   it('시간 표지만 있고 화제 · 소식이 아닌 도입은 건드리지 않는다', () => {
@@ -129,10 +134,13 @@ describe('P3 · B11 프롬프트 — 도입 규칙은 한 가지다', () => {
   const base = read('prompts/homefeed/base.prompt');
   const issue = read('prompts/homefeed/issue-story.prompt');
 
-  it('base 는 "곧 나올 답의 예고"를 요구하고 답은 갚는 자리에 둔다 (첫 3문장 답 vs 8~20% 충돌 해소)', () => {
-    expect(base).toContain('곧 나올 답의 예고');
+  // [2026-12-09 R16] 도입은 "독자 상황 + 곧 나올 답의 예고 + 읽을 이유"가 아니라 "제목의 장면 + 도입 끝에서 숨긴 것 하나 풀기 + 다음 궁금증"이다.
+  it('base 는 제목의 장면으로 열고 숨긴 것 하나를 도입 끝에서 풀며 답은 갚는 자리에 둔다 (도입 vs 8~20% 충돌 해소)', () => {
+    expect(base).toContain('첫 문장은 제목이 앞세운 장면');
+    expect(base).toContain('도입 끝에서 풀고');
+    expect(base).not.toContain('곧 나올 답의 예고');
     expect(base).not.toContain('이 글에서 바로 얻을 답 또는 판단 기준');
-    expect(base).toMatch(/첫 문단에서 답을 전부 쏟지 않는다/);
+    expect(base).toMatch(/답을 전부 쏟지 않는다/);
     expect(base).toContain('8~20%');
     expect(base).toContain('10~36%');
   });
@@ -153,7 +161,7 @@ describe('P3 · B11 프롬프트 — 도입 규칙은 한 가지다', () => {
   it('JSON 계약의 홈판 도입 줄이 "답부터 준다"로 base 를 거스르지 않는다', () => {
     const json = read('contentJsonPromptFormat.ts');
     expect(json).not.toContain('정본대로 답부터 준다');
-    expect(json).toMatch(/introduction: 2~4개의 짧은 문장 — \[GAMMA-7\] 정본대로/);
+    expect(json).toMatch(/introduction: 2~3개의 짧은 문장 — \[GAMMA-7\] 정본대로 첫 문장은 제목의 장면/);
   });
 
   it('도입 패치 · 검사 배선 — 검증기와 도입 이슈에 연결되어 있다', () => {

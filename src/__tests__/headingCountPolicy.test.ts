@@ -15,15 +15,16 @@ describe('소제목 개수 단일 출처 (2026-08-26 하네스 충돌 정리)', 
   it('모드마다 프롬프트가 요구하는 범위를 그대로 쓴다', () => {
     expect(resolveHeadingCountRange('mate')).toMatchObject({ min: 5, max: 7 });
     expect(resolveHeadingCountRange('affiliate')).toMatchObject({ min: 4, max: 7 });
-    expect(resolveHeadingCountRange('homefeed')).toMatchObject({ min: 4, max: 6 });
+    // [2026-12-09] R16: 홈판 소제목은 3~5개 (그 전에는 4~6)
+    expect(resolveHeadingCountRange('homefeed')).toMatchObject({ min: 3, max: 5 });
   });
 
-  it('홈판 이슈 서사도 4~6개다 (issue-story.prompt, 2026-11-16 지침 v5.2 — 예전 0~3)', () => {
+  it('홈판 이슈 서사도 3~5개다 (issue-story.prompt, 2026-12-09 R16 — 그 전에는 4~6, 예전 0~3)', () => {
     const range = resolveHeadingCountRange('homefeed', { issueStory: true });
-    expect(range).toMatchObject({ min: 4, max: 6 });
+    expect(range).toMatchObject({ min: 3, max: 5 });
     expect(judgeHeadingCount(2, range)).toBe('too-few');
     expect(judgeHeadingCount(4, range)).toBe('ok');
-    expect(judgeHeadingCount(7, range)).toBe('too-many');
+    expect(judgeHeadingCount(6, range)).toBe('too-many');
   });
 
   it('홈판 패션·뷰티는 3~4개이고, 다른 모드에는 영향이 없다 (fashion.prompt)', () => {

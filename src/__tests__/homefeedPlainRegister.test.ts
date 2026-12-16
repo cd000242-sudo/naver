@@ -1,20 +1,20 @@
 import { describe, expect, it } from 'vitest';
 import { buildFullPrompt, resolveHomefeedPlainRegister } from '../promptLoader';
-import { resolveHomefeedPlainKind } from '../content/homefeedPlainRegister';
+import { HOMEFEED_PLAIN_REGISTER_ENABLED, resolveHomefeedPlainKind } from '../content/homefeedPlainRegister';
 import { buildVoiceProfileBlock, sampleVoiceProfile } from '../contentVoiceProfile';
 import { assessQuality90Gate, toPlainRegisterDirective } from '../content/quality90Gate';
 import { ENDING_VARIETY_SUGGESTION } from '../content/evaluators/humanlikeEval';
 
-// [2026-11-16] Homefeed guide v5.2: broadcast / celebrity / sports / IT·car posts use plain endings ("~다"),
-// polite endings banned. Health / fashion / living keep the polite register. Other modes are untouched.
-describe('homefeed plain register - which posts', () => {
-  it.each([
-    ['연예', 'broadcast'], ['드라마', 'broadcast'], ['스포츠', 'sports'], ['IT', 'tech'], ['자동차', 'tech'],
-  ])('homefeed %s -> %s', (hint, kind) => {
-    expect(resolveHomefeedPlainRegister('homefeed', hint)).toBe(kind);
+// [2026-11-16] Homefeed guide v5.2 wrote broadcast / celebrity / sports / IT·car posts in plain endings ("~다").
+// [2026-12-09] Switched off for the owner's R16 prompt: every homefeed topic is a friendly polite blog voice. The module stays
+// behind HOMEFEED_PLAIN_REGISTER_ENABLED so every caller keeps working; the helpers below are tested with the option passed
+// in directly (plainRegister: true), which does not depend on the switch.
+describe('homefeed plain register - switched off', () => {
+  it('is disabled', () => {
+    expect(HOMEFEED_PLAIN_REGISTER_ENABLED).toBe(false);
   });
 
-  it.each(['건강', '패션', '리빙', '인테리어', '사회', '경제', '', undefined])('homefeed %s stays polite', (hint) => {
+  it.each(['연예', '드라마', '스포츠', 'IT', '자동차', '건강', '패션', '리빙', '사회', '경제', '', undefined])('homefeed %s is never plain', (hint) => {
     expect(resolveHomefeedPlainRegister('homefeed', hint)).toBeNull();
   });
 
@@ -23,51 +23,34 @@ describe('homefeed plain register - which posts', () => {
     expect(resolveHomefeedPlainRegister(mode, '자동차')).toBeNull();
   });
 
-  it('reads the raw hint for cars because they resolve to the life category', () => {
-    expect(resolveHomefeedPlainKind('homefeed', 'life', '자동차')).toBe('tech');
-    expect(resolveHomefeedPlainKind('homefeed', 'life', '리빙')).toBeNull();
+  it('cars (which resolve to the life category) are not plain either', () => {
+    expect(resolveHomefeedPlainKind('homefeed', 'life', '자동차')).toBeNull();
+    expect(resolveHomefeedPlainKind('homefeed', 'entertainment', '연예')).toBeNull();
   });
 });
 
 describe('homefeed plain register - prompt', () => {
-  const plain = buildFullPrompt('homefeed', '연예', false, 'community_fan');
-  const polite = buildFullPrompt('homefeed', '건강', false, 'friendly');
-
-  it('ends the plain prompt with the final plain-register rule', () => {
-    const at = plain.lastIndexOf('[말투 최종 규칙 — 평서체');
-    expect(at).toBeGreaterThan(plain.length * 0.5);
-    expect(plain).toContain('존댓말(~요/~습니다/~입니다/~죠/~네요/~거든요/~더라고요) 종결은 한 문장도 쓰지 않는다');
-    expect(plain).toContain('평서체는 기사체가 아니다');
+  it.each(['연예', '스포츠', 'IT', '자동차'])('the %s prompt keeps the polite register and carries no plain-register block', (hint) => {
+    const prompt = buildFullPrompt('homefeed', hint, false, 'community_fan');
+    expect(prompt).not.toContain('[말투 최종 규칙 — 평서체');
+    expect(prompt).not.toContain('평서체 주제');
+    expect(prompt).not.toContain('카톡으로 썰 풀듯');
+    expect(prompt).toContain('모든 글톤은 존댓말 기반이다');
+    expect(prompt).toContain('기본은 낮은 존댓말');
+    expect(prompt).not.toMatch(/자주 쓰는 어미 후보: [^\n]*~했다/);
   });
 
-  it('swaps the dynamic polite-register rules instead of leaving both', () => {
-    expect(plain).not.toContain('모든 글톤은 존댓말 기반이다');
-    expect(plain).not.toContain('기본은 낮은 존댓말. ~해요/~네요/~죠/~입니다를 자연스럽게 섞는다');
-    expect(plain).not.toContain('홈판은 자동으로 낮은 존댓말과 모바일 피드 리듬으로 완화한다');
-    expect(plain).toContain('■ 사람 말투 리듬 (평서체 주제):');
-    expect(plain).toContain('■ 홈판에 유리한 말투 (평서체 주제):');
-    expect(plain).not.toMatch(/자주 쓰는 어미 후보: [^\n]*~해요/);
-    expect(plain).toMatch(/자주 쓰는 어미 후보: [^\n]*~했다/);
-  });
-
-  it('uses the voice of the topic', () => {
-    expect(plain).toContain('카톡으로 썰 풀듯');
-    expect(buildFullPrompt('homefeed', '스포츠', false, 'friendly')).toContain('친구에게 중계하듯');
-    expect(buildFullPrompt('homefeed', 'IT', false, 'friendly')).toContain('쉽게 말하면 ~이다');
-    expect(buildFullPrompt('homefeed', '자동차', false, 'friendly')).toContain('[말투 최종 규칙 — 평서체');
-  });
-
-  it('applies without a tone style too (intro rewrite path)', () => {
+  it('applies the same way without a tone style (intro rewrite path)', () => {
     const noTone = buildFullPrompt('homefeed', '연예');
-    expect(noTone).toContain('[말투 최종 규칙 — 평서체');
-    expect(noTone).toContain('■ 홈판에 유리한 말투 (평서체 주제):');
+    expect(noTone).not.toContain('[말투 최종 규칙 — 평서체');
+    expect(noTone).toContain('기본은 낮은 존댓말');
   });
 
-  it('leaves polite homefeed topics and other modes exactly as before', () => {
-    expect(polite).not.toContain('평서체 주제');
-    expect(polite).not.toContain('[말투 최종 규칙 — 평서체');
-    expect(polite).toContain('모든 글톤은 존댓말 기반이다');
-    expect(polite).toContain('기본은 낮은 존댓말');
+  it('closes with the R16 body rules instead', () => {
+    expect(buildFullPrompt('homefeed', '스포츠', false, 'friendly')).toContain('[홈판 본문 최종 규칙');
+  });
+
+  it('other modes are untouched', () => {
     const seo = buildFullPrompt('seo', '연예', false, 'friendly');
     expect(seo).not.toContain('평서체 주제');
     expect(seo).not.toContain('[말투 최종 규칙 — 평서체');
