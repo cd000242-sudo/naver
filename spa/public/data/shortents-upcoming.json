@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T15:04:58.592Z",
+ "builtAt": "2026-12-16T15:15:01.952Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "이재명 G20 페루 방문",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 16,
    "recent20": 5,
-   "press": 12,
+   "press": 14,
    "firstArticleAt": "2026-12-16T14:02:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 트럼프와 19일 정상회담…페루 갔다 다시 미국으로",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-16T15:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573156?sid=100"
+    },
     {
      "title": "李대통령, G20 방미 마치고 두번째 순방지 페루 향발",
      "press": "shinailbo.co.kr",
@@ -29,16 +35,10 @@
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096080"
     },
     {
-     "title": "李대통령, G20서 시진핑과 한달 만에 대좌…19일엔 한미 정상회담도 성...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-16T15:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009349399?sid=100"
-    },
-    {
-     "title": "이 대통령, G20 정상회의 마치고 페루로…1박 2일 공식 방문",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-16T14:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937050?sid=100"
+     "title": "李대통령, G20 정상회의 마치고 페루 출발…후지모리와 정상회담",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-16T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573147?sid=100"
     }
    ]
   },
@@ -48,12 +48,18 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 3,
+   "recent20": 2,
    "press": 8,
-   "firstArticleAt": "2026-12-16T13:36:00.000Z",
+   "firstArticleAt": "2026-12-16T13:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "FT “러트닉, 작년 이 대통령에 삼성 지분 15% 요구”…청와대 “사실무...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-16T15:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573164?sid=104"
+    },
     {
      "title": "\"美상무, 李 대통령에 삼성 지분 15% 요구\"",
      "press": "yonhapnewstv.co.kr",
@@ -65,12 +71,6 @@
      "press": "weekly.chosun.com",
      "publishedAt": "2026-12-16T14:53:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/053/0000063910?sid=100"
-    },
-    {
-     "title": "FT “러트닉, 작년 회담 전 李대통령에 삼성 지분 15% 요구”… 靑 “사...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-16T14:48:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L261216233444871b"
     }
    ]
   },
@@ -79,24 +79,24 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 1,
-   "press": 7,
+   "press": 8,
    "firstArticleAt": "2026-12-16T13:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "공공기관 이전 계획 23일 발표",
+     "press": "kado.net",
+     "publishedAt": "2026-12-16T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000217628?sid=100"
+    },
+    {
      "title": "한은·국책은행, 지방이전하나…한 총리, 23일 제2차 계획 발표",
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-16T14:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002738052?sid=100"
-    },
-    {
-     "title": "정부, 23일 제2차 공공기관 지방이전 계획 발표…국책은행 포함 주목",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-16T14:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005366643?sid=100"
     },
     {
      "title": "기업은행 본점 지방행 23일 판가름",
@@ -105,13 +105,45 @@
      "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367633"
     }
    ]
+  },
+  {
+   "keyword": "금융감독원",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 3,
+   "press": 2,
+   "firstArticleAt": "2026-12-16T15:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[프로필] 이민규 금융감독원 강원지원장",
+     "press": "kado.net",
+     "publishedAt": "2026-12-16T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000217639?sid=101"
+    },
+    {
+     "title": "[프로필] 김국년 금융감독원 강릉지원장",
+     "press": "kado.net",
+     "publishedAt": "2026-12-16T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000217640?sid=101"
+    },
+    {
+     "title": "신임 금융감독원 강원지원장에 이민규, 강릉지원장 김국년",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-16T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001238502?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1667,
-  "matched": 788,
-  "avgLeadMin": 824,
+  "flagged": 1664,
+  "matched": 787,
+  "avgLeadMin": 818,
   "recent": [
    {
     "keyword": "2026 한국협의 결과브리핑",
