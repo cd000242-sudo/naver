@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T16:35:32.970Z",
+ "builtAt": "2026-12-16T16:45:36.786Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,109 +8,12 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
-  {
-   "keyword": "한미 국방장관 전작권 전환",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 24,
-   "recent20": 2,
-   "press": 21,
-   "firstArticleAt": "2026-12-16T15:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한미 국방 “전작권 전환연도 논의 진전 포함 2027년초 SCM 기대”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-16T16:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004183696?sid=100"
-    },
-    {
-     "title": "한미국방 \"내년초 美서 SCM 개최…전작권 전환 목표연도 발표 기대\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-16T16:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009349411?sid=104"
-    },
-    {
-     "title": "한·미 국방장관 “전작권 전환 목표연도 발표 논의 진전 등 내년 초 SC...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-16T16:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003489541?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "대학",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-16T15:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "러브비트, 대학생 창작자와 음악으로 18주년 잇는다",
-     "press": "gametoc.co.kr",
-     "publishedAt": "2026-12-16T16:16:00.000Z",
-     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114079"
-    },
-    {
-     "title": "영남이공대, 대학일자리플러스센터 공모전 대상 수상",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-16T16:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002738056?sid=102"
-    },
-    {
-     "title": "엔씨 '러브비트' 대학생 아티스트 협업 오리지널 음원 10곡 발매",
-     "press": "gamefocus.co.kr",
-     "publishedAt": "2026-12-16T15:58:00.000Z",
-     "link": "https://gamefocus.co.kr/detail.php?number=181361"
-    }
-   ]
-  },
-  {
-   "keyword": "국가계획 반영 도로사업",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-16T15:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "20년 넘은 김해 숙원 비음산터널, 국가도로망 종합계획 반영",
-     "press": "gimhaenews.co.kr",
-     "publishedAt": "2026-12-16T15:24:00.000Z",
-     "link": "http://www.gimhaenews.co.kr/news/articleView.html?idxno=54646"
-    },
-    {
-     "title": "대구권 고속도로·국도 6개 사업 국가계획 반영…2조 2364억 투입",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-16T15:12:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612160217?mtm_campaign=naver"
-    },
-    {
-     "title": "원주~가평 고속도로 국가계획 반영⋯수도권 동부 연결길 열린다",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-16T15:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001238590?sid=102"
-    }
-   ]
-  },
   {
    "keyword": "삼성 지분 15% 요구는 가짜",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
@@ -136,38 +39,6 @@
      "press": "viva100.com",
      "publishedAt": "2026-12-16T15:18:00.000Z",
      "link": "https://www.viva100.com/article/20261217500005"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 G20 페루 방문",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-16T15:07:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령, G20 계기 방미 마치고 페루로 출발…1박 2일 공식 방문",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-16T16:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411087?sid=100"
-    },
-    {
-     "title": "오는 19일 한미 정상회담...페루 일정 이후 재방미",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-16T15:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002447892?sid=100"
-    },
-    {
-     "title": "이 대통령, 트럼프와 19일 정상회담…페루 갔다 다시 미국으로",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-16T15:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573156?sid=100"
     }
    ]
   },
@@ -202,43 +73,11 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014388357?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "라스 윤석민 특집",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-16T15:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "류현진 \"LA다저스 계약 당시, 20초만에 65억 벌었다\" (라스)",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-16T16:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002090615"
-    },
-    {
-     "title": "류현진 \"♥배지현, 하루 만나려고 미국으로 와\"...장거리 연애 회상(라스...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-16T15:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002090607"
-    },
-    {
-     "title": "류현진 \"'라스'에 윤석민 직접 섭외, 말 잘해서\"",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-16T15:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056639"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1667,
+  "flagged": 1665,
   "matched": 786,
   "avgLeadMin": 819,
   "recent": [
