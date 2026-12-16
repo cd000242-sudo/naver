@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T01:52:15.620Z",
+ "builtAt": "2026-12-16T02:02:18.622Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,82 +11,88 @@
  "measured": 10,
  "candidates": [
   {
+   "keyword": "19일 트럼프와 정상회담",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 82,
+   "recent20": 10,
+   "press": 65,
+   "firstArticleAt": "2026-12-16T00:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "19일 한미정상회담…靑 “대미투자·안보 다 진전시킬 여건”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-16T01:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004693360?sid=100"
+    },
+    {
+     "title": "李대통령, 19일 美 마러라고서 트럼프와 네 번째 정상회담",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-16T01:58:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L2612161036460a45"
+    },
+    {
+     "title": "19일 마러라고서 트럼프 초청 韓美 정상회담...李대통령 취임 후 네번째",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-16T01:58:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107329"
+    }
+   ]
+  },
+  {
    "keyword": "한준호",
    "sources": [
     "signal.bz",
     "google"
    ],
    "articles90": 32,
-   "recent20": 6,
+   "recent20": 10,
    "press": 28,
-   "firstArticleAt": "2026-12-16T00:40:00.000Z",
+   "firstArticleAt": "2026-12-16T00:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[칼럼] 한준호 임명으로 본 이 대통령 인사의 치명적 결함",
-     "press": "newstapa.org",
-     "publishedAt": "2026-12-16T01:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/607/0000003644?sid=102"
+     "title": "[한길리서치] ③ \"한준호 행안부 장관 부적합\" 75.5%… 민주당 지지층 절...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-16T01:58:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750858"
     },
     {
-     "title": "이진숙 “한준호 임명은 임기 말 현상…재난 취재로 장관이면 난 총리감...",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-16T01:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000370908?sid=100"
+     "title": "싱가포르·인도 언론 “‘가장 더러운 인종’ 발언 한준호 장관 임명”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-16T01:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015679?sid=104"
     },
     {
-     "title": "박지원 \"한준호, 이름 빼고 다 거짓말 아니냐\"…與 잇단 쓴소리",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-16T01:46:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006612"
+     "title": "박지원 “한준호, 숨소리·이름 외에 다 거짓말 아니냐…어떻게 설명해...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-16T01:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003709328?sid=100"
     }
    ]
   },
   {
-   "keyword": "헌재 17일 평의 진행",
+   "keyword": "하렘의 남자들 확정",
    "sources": [
     "nate"
    ],
-   "articles90": 30,
-   "recent20": 3,
-   "press": 26,
-   "firstArticleAt": "2026-12-16T00:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 탄핵심판, 내일 첫 평의…'수사기록 공백'에 심리 속도 변수",
-     "press": "theopiniontimes.news",
-     "publishedAt": "2026-12-16T01:50:00.000Z",
-     "link": "https://theopiniontimes.news/%ec%a1%b0%ed%9d%ac%eb%8c%80-%ed%83%84%ed%95%b5%ec%8b%ac%ed%8c%90-%ec%b2%ab-%ec%a0%84%ec%9b%90%ec%9e%ac%ed%8c%90%eb%b6%80-%ed%8f%89%ec%9d%98-17%ec%9d%bc-%ec%a6%9d%ea%b1%b0-%ed%99%95%eb%b3%b4/"
-    },
-    {
-     "title": "헌재, 내일 전원재판부 평의…'조희대 탄핵심판' 논의",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-16T01:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657725?sid=102"
-    },
-    {
-     "title": "헌재, 17일 전원재판부 평의…조희대 탄핵심판 논의",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-16T01:36:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095683"
-    }
-   ]
-  },
-  {
-   "keyword": "수지, 하렘에 남자들 확정",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 25,
-   "recent20": 3,
-   "press": 24,
-   "firstArticleAt": "2026-12-16T00:23:00.000Z",
+   "articles90": 18,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-16T00:34:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "넷플릭스, '하렘의 남자들' 제작 확정…수지·지창욱·덱스 출연",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-16T01:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006426228"
+    },
     {
      "title": "수지, 다섯 후궁 거느린 황제 된다...넷플릭스 '하렘의 남자들'",
      "press": "ppss.kr",
@@ -98,70 +104,32 @@
      "press": "dailysportshankook.co.kr",
      "publishedAt": "2026-12-16T01:42:00.000Z",
      "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436768"
-    },
-    {
-     "title": "신승호, 수지의 '후궁' 된다…넷플릭스 '하렘의 남자들' 출연 확정 [공식...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-16T01:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005654060"
     }
    ]
   },
   {
-   "keyword": "李대통령 트럼프와 정상회담",
+   "keyword": "조희대 부당탄핵 보고대회",
    "sources": [
     "nate"
    ],
-   "articles90": 28,
-   "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-12-16T00:26:00.000Z",
+   "articles90": 37,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-16T01:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령·트럼프, 네 번째 정상회담...핵잠수함·전작권·대미투자 논의...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-16T01:42:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74478"
+     "title": "조희대 대법원장 부당탄핵·보복탄핵 대국민 보고대회",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-16T02:00:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783645"
     },
-    {
-     "title": "李대통령, 19일 美 마러라고서 트럼프와 네 번째 정상회담…조선 협력에...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-16T01:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005857163?sid=100"
-    },
-    {
-     "title": "李대통령, 트럼프와 네 번째 정상회담 일정 확정… 19일 한반도 평화·경...",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-16T01:32:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612161028205378b3279dfb36_12"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 대국민 보고대회",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 39,
-   "recent20": 5,
-   "press": 18,
-   "firstArticleAt": "2026-12-16T01:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
     {
      "title": "장동혁 “조희대 탄핵, 정권 끌어내리는 트리거 될 것”",
      "press": "metroseoul.co.kr",
      "publishedAt": "2026-12-16T01:50:00.000Z",
      "link": "https://www.metroseoul.co.kr/article/20261216500197"
-    },
-    {
-     "title": "국힘, 대국민보고서로 曺탄핵 반격…\"정권 끌어내릴 트리거\"(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-16T01:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009347884?sid=100"
     },
     {
      "title": "[포토] 국민의힘 '조희대 대법원장 부당탄핵·보복탄핵 대국민 보고대회...",
@@ -170,11 +138,44 @@
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261216010006611"
     }
    ]
+  },
+  {
+   "keyword": "헌재 17일 평의 개최",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-16T00:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헌재, 17일 전원재판부 평의 개최 예정",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-16T00:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014386260?sid=102"
+    },
+    {
+     "title": "헌재, 17일 대법원장 탄핵심판 관련 전원재판부 평의 개최 예정",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-16T00:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014386255?sid=102"
+    },
+    {
+     "title": "헌재, 내일 전원재판부 평의 열어 조희대 탄핵심판 진행 논의",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-16T00:38:00.000Z",
+     "link": "https://www.ajunews.com/view/20261216091851148"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1664,
+  "flagged": 1666,
   "matched": 774,
   "avgLeadMin": 783,
   "recent": [
