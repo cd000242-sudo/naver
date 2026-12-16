@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T02:12:21.885Z",
+ "builtAt": "2026-12-16T02:22:26.043Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 16,
+ "measured": 18,
  "candidates": [
+  {
+   "keyword": "19일 트럼프와 정상회담",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 76,
+   "recent20": 7,
+   "press": 66,
+   "firstArticleAt": "2026-12-16T00:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령, 19일 미국 마이애미서 트럼프와 정상회담",
+     "press": "vop.co.kr",
+     "publishedAt": "2026-12-16T02:18:00.000Z",
+     "link": "https://vop.co.kr/A00001698088.html"
+    },
+    {
+     "title": "이재명 대통령, 19일 마이애미서 트럼프와 정상회담",
+     "press": "newstown.co.kr",
+     "publishedAt": "2026-12-16T02:07:00.000Z",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=725771"
+    },
+    {
+     "title": "이 대통령, 19일 트럼프 만난다…취임 후 4번째 한미 정상회담",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-16T02:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001982906?sid=100"
+    }
+   ]
+  },
   {
    "keyword": "11월 취업자 증가",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 48,
+   "articles90": 44,
    "recent20": 7,
-   "press": 39,
-   "firstArticleAt": "2026-12-16T00:46:00.000Z",
+   "press": 37,
+   "firstArticleAt": "2026-12-16T00:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "취업자 증가 폭 5개월 만에 최저…정부, 연내 '국민일자리 프로젝트' 발...",
-     "press": "kado.net",
-     "publishedAt": "2026-12-16T02:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000217408?sid=100"
+     "title": "취업자 증가폭 9.4만 명 축소…정부, 연내 '국민일자리 프로젝트' 발표",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-16T02:18:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1145079"
     },
     {
-     "title": "11월 취업자 증가폭 5개월 만에 10만 명 밑으로 떨어졌다 : 청년 취업자...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-12-16T02:10:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/262963"
+     "title": "11월 취업자 9만4천명 늘어…청년층 취업자 49개월째 감소",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-16T02:14:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547296"
     },
     {
-     "title": "반도체·기계 수출 호조 힘입어 제조업 고용 한 달 만에 증가 전환",
-     "press": "mtnews.net",
-     "publishedAt": "2026-12-16T02:06:00.000Z",
-     "link": "https://www.mtnews.net/news/articleView.html?idxno=26845"
+     "title": "취업자 증가 폭 5개월 만에 최소…청년 고용률 2020년 이후 최저",
+     "press": "tbs.seoul.kr",
+     "publishedAt": "2026-12-16T02:13:00.000Z",
+     "link": "http://tbs.seoul.kr/news/newsView.do?typ_800=1&idx_800=3538994&seq_800=20531886"
+    }
+   ]
+  },
+  {
+   "keyword": "저축은행",
+   "sources": [
+    "google"
+   ],
+   "articles90": 42,
+   "recent20": 4,
+   "press": 37,
+   "firstArticleAt": "2026-12-16T00:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "저축은행 포용금융 넓힌다…소상공인 대출 위험평가 손질·자체 채무조...",
+     "press": "srtimes.kr",
+     "publishedAt": "2026-12-16T02:14:00.000Z",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=220509"
+    },
+    {
+     "title": "OK저축은행, 정보 유출 고객 전원에 금융 명의 보호 1년 이용권",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-16T02:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009348005?sid=101"
+    },
+    {
+     "title": "OK저축은행, 정보 유출 후속 대책 마련⋯고객 전원에 명의보호 서비스",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-16T02:12:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2661589"
     }
    ]
   },
@@ -47,30 +111,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 36,
+   "articles90": 35,
    "recent20": 9,
-   "press": 32,
-   "firstArticleAt": "2026-12-16T00:58:00.000Z",
+   "press": 33,
+   "firstArticleAt": "2026-12-16T01:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "민주당, 조희대 탄핵-한준호 역풍에 '언론·음모론' 탓",
-     "press": "mediaus.co.kr",
+     "title": "[그래픽 뉴스] \"한준호 행안부 장관 부적합 75.8%\"…임명 직전 조사, 민...",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-16T02:18:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317837"
+    },
+    {
+     "title": "임문영 의원 \"'한준호 장관 임명' 보도 사실관계 왜곡 유감…대통령 고...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-16T02:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000562229?sid=102"
+    },
+    {
+     "title": "성동구 일상속 한파 안전망 '주목'... 한준호 행안부 장관 현장 방문",
+     "press": "hg-times.com",
+     "publishedAt": "2026-12-16T02:16:00.000Z",
+     "link": "https://www.hg-times.com/news/articleView.html?idxno=307964"
+    }
+   ]
+  },
+  {
+   "keyword": "아파트",
+   "sources": [
+    "google"
+   ],
+   "articles90": 29,
+   "recent20": 7,
+   "press": 26,
+   "firstArticleAt": "2026-12-16T01:26:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "북구 연제2차 대주피오레아파트, 광주온도낮추기 사업 '대상'",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-16T02:16:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1323075"
+    },
+    {
+     "title": "혁신당 \"아파트의 가치가 사람보다 우선할 수 없다\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-16T02:12:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783672"
+    },
+    {
+     "title": "아파트 못 사니 빌라라도 … 서울 연립·다세대 매매가 4억 돌파",
+     "press": "biz.newdaily.co.kr",
      "publishedAt": "2026-12-16T02:10:00.000Z",
-     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319611"
-    },
-    {
-     "title": "\"하하하\" 한준호 임명에 실소 터뜨린 나경원…\"국민 무시한 오만한 인사...",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-16T02:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144462?sid=100"
-    },
-    {
-     "title": "[사설] 한준호 취임부터 흔들리는 수사 독립성, 정부가 답하라",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-16T02:05:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000094020"
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650140.html"
     }
    ]
   },
@@ -79,13 +175,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 4,
-   "press": 21,
-   "firstArticleAt": "2026-12-16T00:46:00.000Z",
+   "articles90": 21,
+   "recent20": 3,
+   "press": 20,
+   "firstArticleAt": "2026-12-16T00:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "헌재, 17일 조희대 탄핵심판 첫 평의…심리 방향 논의",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-16T02:12:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261216508017?OutUrl=naver"
+    },
     {
      "title": "헌재, 17일 첫 전원재판부 평의…曺 탄핵심판 진행상황 논의",
      "press": "ikbc.co.kr",
@@ -97,59 +199,60 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-16T02:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001410911?sid=102"
-    },
-    {
-     "title": "헌재, 17일 전원재판부 평의···曺 탄핵심판 논의",
-     "press": "todaykorea.co.kr",
-     "publishedAt": "2026-12-16T02:00:00.000Z",
-     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410424"
     }
    ]
   },
   {
    "keyword": "조희대 대국민 보고대회",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 40,
-   "recent20": 8,
+   "articles90": 45,
+   "recent20": 17,
    "press": 19,
-   "firstArticleAt": "2026-12-16T01:15:00.000Z",
+   "firstArticleAt": "2026-12-16T01:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "「M포토」 대국민 보고대회에서 발언하는 장동혁 대표",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-16T02:10:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74480"
+     "title": "[포토] 국민의힘, 조희대 대법원장 부당탄핵·보복탄핵 대국민보고대회",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-16T02:20:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457968"
     },
     {
-     "title": "장동혁 \"조희대 탄핵, 정권 무너뜨릴 트리거 될 것\"",
+     "title": "보고대회 참석하는 장동혁 대표",
      "press": "gukjenews.com",
-     "publishedAt": "2026-12-16T02:08:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783626"
+     "publishedAt": "2026-12-16T02:18:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783687"
     },
     {
-     "title": "정점식 \"탄핵사유? 기분상해죄\" 임이자 \"입법 내란세력\"…대국민 여론전...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-16T02:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003167042?sid=100"
+     "title": "[포토] 대국민보고대회 발언하는 정점식",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-16T02:18:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457967"
     }
    ]
   },
   {
-   "keyword": "하렘의 남자들 확정",
+   "keyword": "수지, 하렘 남자들과 확정",
    "sources": [
     "nate"
    ],
    "articles90": 18,
    "recent20": 2,
    "press": 18,
-   "firstArticleAt": "2026-12-16T00:44:00.000Z",
+   "firstArticleAt": "2026-12-16T00:59:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "수지·지창욱 넷플릭스서 만난다…'하렘의 남자들' 제작 확정",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-16T02:17:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000094060"
+    },
     {
      "title": "넷플릭스, '하렘의 남자들'(가제) 제작 확정… 수지 등 출연",
      "press": "hansbiz.co.kr",
@@ -161,44 +264,70 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-16T01:57:00.000Z",
      "link": "https://m.entertain.naver.com/article/018/0006426228"
-    },
-    {
-     "title": "수지, 다섯 후궁 거느린 황제 된다...넷플릭스 '하렘의 남자들'",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-16T01:46:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=326898"
     }
    ]
   },
   {
-   "keyword": "국힘 시도지사 탄핵 규탄",
+   "keyword": "메시, MLS 최초 3연속 MVP",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 18,
+   "articles90": 17,
    "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-16T00:48:00.000Z",
-   "exclusive": false,
+   "press": 16,
+   "firstArticleAt": "2026-12-16T00:56:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "장동혁 \"대법원장 탄핵, 정권 끌어내릴 트리거\"···오세훈 등 '국힘 시...",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-16T02:10:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157192"
+     "title": "리오넬 메시 MLS MVP, 리그 사상 최초 3시즌 연속 수상…득점왕도 2연패",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-16T02:18:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97025"
     },
     {
-     "title": "국힘 소속 광역단체장 4인 \"민주당, 대법원장 탄핵 중단하라\"",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-16T01:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002470685?sid=100"
+     "title": "메시, 미국프로축구 3년 연속 MVP '새 역사'",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-16T02:12:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/088/0001046168"
     },
     {
-     "title": "오세훈 등 국힘 시·도지사 4인 \"대법원장 탄핵추진단 해산하라\"",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-16T01:44:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174175"
+     "title": "메시, 미국프로축구 ‘3시즌 연속 MVP’…리그 사상 처음",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-16T01:56:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/028/0002837100"
+    }
+   ]
+  },
+  {
+   "keyword": "이마트",
+   "sources": [
+    "google"
+   ],
+   "articles90": 17,
+   "recent20": 6,
+   "press": 15,
+   "firstArticleAt": "2026-12-16T01:08:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "보니버스, 이마트 트레이더스 전국 24개 점 입점...‘7in1 멀티체육관’...",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-16T02:20:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612161117285260550"
+    },
+    {
+     "title": "이마트, 방어회 반값 등 창립 33주년 행사·설 선물 사전예약 돌입",
+     "press": "dailypop.kr",
+     "publishedAt": "2026-12-16T02:20:00.000Z",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=105859"
+    },
+    {
+     "title": "[오늘의 유통가] 이마트, 창립 33주년 맞아 ‘삼삼초월 고객감사제’ 진...",
+     "press": "dealsite.co.kr",
+     "publishedAt": "2026-12-16T02:18:00.000Z",
+     "link": "https://dealsite.co.kr/articles/174756"
     }
    ]
   },
@@ -207,13 +336,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 13,
    "recent20": 1,
    "press": 12,
    "firstArticleAt": "2026-12-16T01:00:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "배경훈 \"GPU 없었다면 '모두의AI' 가능했겠나…선제 투자 중요\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-16T02:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009348020?sid=105"
+    },
     {
      "title": "경북도, 정책금융으로 지방 산업투자 판 바꾼다…경제혁신 500일 성과",
      "press": "kukinews.com",
@@ -225,83 +360,109 @@
      "press": "biz.newdaily.co.kr",
      "publishedAt": "2026-12-16T01:50:00.000Z",
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650110.html"
-    },
-    {
-     "title": "경북도, 2028년 출범 목표 ‘투자금융주식회사’ 설립 추진",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-16T01:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005778510?sid=102"
     }
    ]
   },
   {
-   "keyword": "이재명 영국 총리 정상회담",
+   "keyword": "청년 고용률 최소 증가",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-16T00:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재명 대통령, 18일 트럼프와 한미 정상회담…경제·안보 협력 논의",
-     "press": "tokenpost.kr",
-     "publishedAt": "2026-12-16T02:08:00.000Z",
-     "link": "https://www.tokenpost.kr/news/cryptocurrency/456123"
-    },
-    {
-     "title": "이 대통령, 영국 총리 첫 정상회담...\"FTA 개선 협정 조속히\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-16T02:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002447517?sid=100"
-    },
-    {
-     "title": "이 대통령, 영국총리와 첫 정상회담…\"FTA 개선 협정 조속히 발효\"",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-16T01:58:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1145077"
-    }
-   ]
-  },
-  {
-   "keyword": "틈만나면 한효주 공명 출연",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
+   "articles90": 8,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-16T01:14:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-16T00:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "유재석, 뒤집개 6번 연속 성공…'틈만나면,' 2단계 통과",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-16T02:04:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631887"
+     "title": "취업자 증가 폭 5개월 만에 최소…청년 고용률 2020년 이후 최저",
+     "press": "tbs.seoul.kr",
+     "publishedAt": "2026-12-16T02:13:00.000Z",
+     "link": "http://tbs.seoul.kr/news/newsView.do?typ_800=1&idx_800=3538994&seq_800=20531886"
     },
     {
-     "title": "‘틈만나면,’ 유재석·공명, ‘칠전팔기’ 2단계 성공..18주 연속 동시...",
-     "press": "breaknews.com",
+     "title": "취업자 5개월 만에 최소 폭 증가… 청년·40대 고용 한파 지속(종합)",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-16T02:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457923"
+    },
+    {
+     "title": "11월 취업자 9.4만명↑, 5개월 만에 최소…청년 고용률 6년만에 최저(종...",
+     "press": "news1.kr",
      "publishedAt": "2026-12-16T01:38:00.000Z",
-     "link": "http://www.breaknews.com/1260574"
+     "link": "https://n.news.naver.com/mnews/article/421/0009347867?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "김혜경",
+   "sources": [
+    "google"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-16T00:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김혜경 여사, 호주 헤이든 여사 만나 \"로제·방찬·필릭스, 세계적 K팝 ...",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-16T02:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005456065?sid=100"
     },
     {
-     "title": "'틈만나면' 한효주-공명, 티격태격 케미",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-16T01:32:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302066"
+     "title": "김혜경 여사, 호주 총리 부인과 차담...\"교류 활발해지길\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-16T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447516?sid=100"
+    },
+    {
+     "title": "김혜경 여사 G20 오찬 패션 '국산·시장 제품'...팔찌 남대문시장서 산 ...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-16T01:50:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571450"
+    }
+   ]
+  },
+  {
+   "keyword": "김영희",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-16T01:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'말자할매' 김영희, '하의실종'으로 뽐낸 늘씬 각선미…\"남친도 없을 때...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-16T01:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009347860"
+    },
+    {
+     "title": "김영희, '말자 할매'의 진심 담은 첫 에세이 '끝내 삶이 그 질문에 답하...",
+     "press": "enetnews.co.kr",
+     "publishedAt": "2026-12-16T01:30:00.000Z",
+     "link": "https://www.enetnews.co.kr/news/articleView.html?idxno=57536"
+    },
+    {
+     "title": "‘말자할매’ 김영희, 결혼 전 뼈말라 비주얼 소환…“옷은 그대로인데...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-16T01:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001288094"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1664,
+  "flagged": 1672,
   "matched": 775,
   "avgLeadMin": 774,
   "recent": [
