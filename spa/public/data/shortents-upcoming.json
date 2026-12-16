@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T16:55:40.660Z",
+ "builtAt": "2026-12-16T17:15:45.555Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -9,40 +9,7 @@
   "minPress": 2
  },
  "measured": 10,
- "candidates": [
-  {
-   "keyword": "미국 11월 소매판매",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-16T15:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미국 11월 소매판매, 유가 하락에 보합...소비는 탄탄",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-16T15:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002447900?sid=104"
-    },
-    {
-     "title": "美 11월 소매판매 보합…핵심 소매판매는 0.7% 늘어(상보)",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-16T15:50:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449967"
-    },
-    {
-     "title": "美 11월 소매판매 제자리…휘발유 가격 하락 영향, 소비는 견조",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-16T15:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014388357?sid=104"
-    }
-   ]
-  }
- ],
+ "candidates": [],
  "hitRate": {
   "days": 7,
   "flagged": 1665,
