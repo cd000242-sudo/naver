@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T04:53:39.555Z",
+ "builtAt": "2026-12-16T05:03:42.642Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,67 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "이재명 트럼프 마러라고 회담",
+   "keyword": "서대문 빌라 화재",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-16T03:24:00.000Z",
+   "articles90": 18,
+   "recent20": 5,
+   "press": 16,
+   "firstArticleAt": "2026-12-16T03:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한미, 19일 정상회담…전작권·조선·대미투자 논의",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-16T04:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001168129?sid=100"
+     "title": "서대문 화재 담배꽁초 추정…중실화 처벌과 손해배상 책임은",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-16T05:02:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302170"
     },
     {
-     "title": "한미 정상회담 19일 개최...靑 “관세 15% 틀 안에서 협의 중”",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-16T04:46:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1145103"
+     "title": "20대 2명 심정지 서대문구 빌라 화재…'담배 중실화 혐의' 20대 女 입주민...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-16T04:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001046209?sid=102"
     },
     {
-     "title": "트럼프·시진핑, 한반도 문제 논의…李, 북미 대화 물꼬 트나",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-16T04:36:00.000Z",
-     "link": "https://www.ajunews.com/view/20261216101647456"
+     "title": "\"담배 옆에 뒀다가 불 번져\" 서대문 빌라 화재 20대 체포",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-16T04:50:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000094178"
+    }
+   ]
+  },
+  {
+   "keyword": "버스",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 15,
+   "recent20": 5,
+   "press": 15,
+   "firstArticleAt": "2026-12-16T03:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "초강력 희망버스 1월 국회 앞으로 \"개발 폭주 멈춰 세우자\"",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-16T05:02:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087235"
+    },
+    {
+     "title": "초광역특구법 막아라… 내년 1월 16일 전국서 '초강력희망버스' 출발",
+     "press": "worknworld.kctu.org",
+     "publishedAt": "2026-12-16T05:02:00.000Z",
+     "link": "http://worknworld.kctu.org/news/articleView.html?idxno=510482"
+    },
+    {
+     "title": "태안군, 실시간 버스정보시스템 도입하고 공영주차장 367면 확충",
+     "press": "newsfreezone.co.kr",
+     "publishedAt": "2026-12-16T04:54:00.000Z",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724744"
     }
    ]
   },
@@ -47,46 +80,51 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-16T03:24:00.000Z",
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-16T03:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "온통대전 카드정보 1만2259건 유출 가능성…대전시, 긴급 대응체계 가동",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-16T04:42:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246202"
+     "title": "‘온통대전’ 카드 정보 해킹 가능성…현재 금융 피해 없어",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-16T05:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003709396?sid=102"
     },
     {
-     "title": "온통대전 카드정보 '1만 2천여 건' 유출 가능성…내 카드는 안전할까?",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-16T04:34:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107331"
+     "title": "'온통대전' 카드정보 1만 2259건 유출 가능성…대전시, 긴급 대응 나서",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-16T04:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000562281?sid=102"
     },
     {
-     "title": "지역화폐 '온통대전' 카드 정보 유출 가능성… 320여 명에 재발급 권고",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-16T04:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971750?sid=102"
+     "title": "'온통대전' 카드정보 유출 의심…지역화폐 보안관리 '비상'",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-16T04:54:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=759489"
     }
    ]
   },
   {
    "keyword": "임웅순 재송부 요청",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-16T03:24:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-16T03:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령, 강금실·임웅순·홍익표 청문보고서 재송부 요청",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-16T04:56:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571500"
+    },
     {
      "title": "李 대통령, 임웅순 등 3명 청문보고서 재송부 요청",
      "press": "jbnews.com",
@@ -98,86 +136,61 @@
      "press": "kado.net",
      "publishedAt": "2026-12-16T04:19:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/654/0000217426?sid=100"
-    },
-    {
-     "title": "李, 임웅순·강금실·홍익표 청문보고서 재송부 요청",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-16T04:10:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031778"
     }
    ]
   },
   {
-   "keyword": "프로포폴 ADHD치료제 기준 강화",
+   "keyword": "은마아파트",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-16T03:48:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-16T04:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "식약처, 프로포폴 월 3회·연 12회 제한…ADHD 약 규제 강화",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-16T04:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005778614?sid=103"
+     "title": "강남구 \"은마아파트 이주기간 10개월…내년 5월부터 시작\"",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-16T05:02:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95695"
     },
     {
-     "title": "프로포폴 연 12회·월 3회 제한…360㎎ 초과 처방 사유 기록",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-16T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003497587?sid=105"
+     "title": "은마아파트 내년 5월부터 이주 추…전세난 우려에 이주 기간 두 배로",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-16T05:00:00.000Z",
+     "link": "https://www.ajunews.com/view/20261216133504044"
     },
     {
-     "title": "프로포폴·ADHD치료제 오남용 막는다···안전사용기준 강화",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-16T04:13:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505067"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁 대표 참석",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-16T03:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토]장동혁, '조희대 대법원장 부당탄핵' 대국민 보고대회 참석",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-16T03:38:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369061"
-    },
-    {
-     "title": "장동혁, 전력수급계획 지연에 \"李, 국민의 삶에 관심이 없다\" [TF사진관...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-16T03:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000562264?sid=100"
-    },
-    {
-     "title": "국힘, 曺 탄핵 6대 사유 반박...장동혁 \"정권 끌어내릴 기폭제\" [TF사진관...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-16T03:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000562259?sid=100"
+     "title": "은마아파트 내년 5월 짐 싼다… ‘10개월 분산 이주’",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-16T04:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064808?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1662,
-  "matched": 768,
+  "flagged": 1665,
+  "matched": 770,
   "avgLeadMin": 788,
   "recent": [
+   {
+    "keyword": "필라델피아 반도체 지수",
+    "hitKeyword": "3분기 반도체 호황",
+    "hitAt": "2026-12-16T14:00:00+09:00",
+    "leadMin": 1750
+   },
+   {
+    "keyword": "한준호 숨소리 다 거짓말",
+    "hitKeyword": "중국 100일의 거짓말 불법시청",
+    "hitAt": "2026-12-16T14:00:00+09:00",
+    "leadMin": 258
+   },
    {
     "keyword": "nba",
     "hitKeyword": "이현중 NBA 진출 가능성",
@@ -225,18 +238,6 @@
     "hitKeyword": "청년 고용률 최저",
     "hitAt": "2026-12-16T12:00:00+09:00",
     "leadMin": 38
-   },
-   {
-    "keyword": "틈만나면 한효주 공명 출연",
-    "hitKeyword": "틈만나면 시청률",
-    "hitAt": "2026-12-16T11:30:00+09:00",
-    "leadMin": 18
-   },
-   {
-    "keyword": "메시, MLS 최초 3연속 MVP",
-    "hitKeyword": "메시 MLS MVP 수상",
-    "hitAt": "2026-12-16T11:30:00+09:00",
-    "leadMin": 8
    }
   ]
  }
