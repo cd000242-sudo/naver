@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T15:15:01.952Z",
+ "builtAt": "2026-12-16T15:25:06.336Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "이재명 G20 페루 방문",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 5,
-   "press": 14,
+   "articles90": 17,
+   "recent20": 2,
+   "press": 15,
    "firstArticleAt": "2026-12-16T14:02:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "오는 19일 한미 정상회담...페루 일정 이후 재방미",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-16T15:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447892?sid=100"
+    },
     {
      "title": "이 대통령, 트럼프와 19일 정상회담…페루 갔다 다시 미국으로",
      "press": "joongang.co.kr",
@@ -33,12 +39,6 @@
      "press": "shinailbo.co.kr",
      "publishedAt": "2026-12-16T15:04:00.000Z",
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096080"
-    },
-    {
-     "title": "李대통령, G20 정상회의 마치고 페루 출발…후지모리와 정상회담",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-16T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573147?sid=100"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-16T13:51:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-16T14:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정관, 러트닉 삼전 지분 15% 요구 FT 보도에 “가짜뉴스” 메시지 보내",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-16T15:18:00.000Z",
+     "link": "https://www.viva100.com/article/20261217500005"
+    },
     {
      "title": "FT “러트닉, 작년 이 대통령에 삼성 지분 15% 요구”…청와대 “사실무...",
      "press": "joongang.co.kr",
@@ -65,12 +71,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-16T15:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000937052?sid=104"
-    },
-    {
-     "title": "FT \"삼성 지분 15% 요구한 러트닉에 李 강하게 반발\"…靑 \"사실 아냐\"",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-16T14:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063910?sid=100"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-16T13:54:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-16T14:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -103,38 +103,6 @@
      "press": "smedaily.co.kr",
      "publishedAt": "2026-12-16T14:28:00.000Z",
      "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367633"
-    }
-   ]
-  },
-  {
-   "keyword": "금융감독원",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 3,
-   "press": 2,
-   "firstArticleAt": "2026-12-16T15:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[프로필] 이민규 금융감독원 강원지원장",
-     "press": "kado.net",
-     "publishedAt": "2026-12-16T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000217639?sid=101"
-    },
-    {
-     "title": "[프로필] 김국년 금융감독원 강릉지원장",
-     "press": "kado.net",
-     "publishedAt": "2026-12-16T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000217640?sid=101"
-    },
-    {
-     "title": "신임 금융감독원 강원지원장에 이민규, 강릉지원장 김국년",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-16T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001238502?sid=102"
     }
    ]
   }
