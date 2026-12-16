@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T22:57:33.981Z",
+ "builtAt": "2026-12-16T23:07:36.820Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 12,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "이강인 도움 아틀레티코",
+   "keyword": "임웅순 임명안 재가",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 28,
-   "recent20": 5,
-   "press": 25,
-   "firstArticleAt": "2026-12-16T21:32:00.000Z",
+   "articles90": 69,
+   "recent20": 9,
+   "press": 56,
+   "firstArticleAt": "2026-12-16T22:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'이강인 첫 멀티 도움' 아틀레티코, 국왕컵 32강전 4부리그 팀에 5-0 대승...",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-16T22:56:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1145291"
+     "title": "李대통령, 임웅순 외교장관 임명안 재가…한미회담 참석할 듯",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-16T23:06:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612170016?mtm_campaign=naver"
     },
     {
-     "title": "이강인, 이적 후 첫 멀티 도움…아틀레티코 마드리드 국왕컵 16강행",
+     "title": "이 대통령, 임웅순 외교장관 임명 재가…한·미 회담 배석",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-16T23:00:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324541&inflow=N"
+    },
+    {
+     "title": "이 대통령, 임웅순 외교장관 임명안 재가…한미정상회담 참석 전망",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-16T22:58:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246299"
+    }
+   ]
+  },
+  {
+   "keyword": "한미 전작권 논의 기대",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-12-16T21:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한미 \"내년초 SCM서 전작권 전환연도 발표 기대\"…정상회담서 조율 주목",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-16T23:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004221141?sid=100"
+    },
+    {
+     "title": "한미, 전작권 원론 입장만 확인…정상회담서 톱다운 돌파구 찾나",
      "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-16T22:47:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/055/0001411139"
+     "publishedAt": "2026-12-16T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411146?sid=100"
     },
     {
-     "title": "이강인, 국왕컵 멀티 도움...팀은 16강 진출",
+     "title": "한미 국방 \"전작권 전환 목표 연도 내년 초 발표 기대\"",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-16T22:46:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/052/0002447961"
+     "publishedAt": "2026-12-16T23:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447963?sid=104"
     }
    ]
   },
@@ -48,30 +80,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-16T21:34:00.000Z",
+   "articles90": 12,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-16T21:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "뉴욕 증시, AI 실수요·규제 안도감에 반도체 5.99% 급등",
-     "press": "globale.co.kr",
-     "publishedAt": "2026-12-16T22:42:00.000Z",
-     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42306"
+     "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승...국제유가, 급등",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-16T23:04:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895178"
     },
     {
-     "title": "국제유가, 美 원유재고 감소·중동 유조선 피격에 3% 안팎 급등",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-16T22:32:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891012"
+     "title": "[속보] 美반도체·AI주 폭등 … 삼전 프리장 동적VI, 하닉 5%대 급등",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-16T23:02:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750027.html"
     },
     {
-     "title": "유조선 연쇄 피격에 유엔 시설까지…중동 긴장 고조에 유가 급등[오늘아...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-16T22:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004221136?sid=104"
+     "title": "뉴욕증시, 반도체주 반등에 일제히 상승···국제유가도 3%대 급등",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-16T22:58:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162692"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 G20 페루 방문",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-16T21:46:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재명 대통령, 트럼프와 19일 회담…대미 투자·핵추진잠수함 논의",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-16T23:00:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784625"
+    },
+    {
+     "title": "李대통령, 페루서 임웅순 외교장관 임명 재가...19일 한미정상회담 참석...",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-16T22:52:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74503"
+    },
+    {
+     "title": "李, 페루서 임웅순 외교장관도 임명 강행…'순방 중 전자결재 인사' 뉴...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-16T22:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657893?sid=100"
     }
    ]
   },
@@ -80,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-16T21:31:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-16T21:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,14 +172,47 @@
    ]
   },
   {
-   "keyword": "페루 도착한 이재명과 김혜경",
+   "keyword": "김정은 군수공장 시찰",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 4,
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-16T21:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은, 군수공장 시찰…\"무기체계 생산계획 차질 없이 수행\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-16T22:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006426695?sid=100"
+    },
+    {
+     "title": "김정은, 중요군수공업기업소 방문…\"내년 중요 과업 지시\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-16T22:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411117?sid=100"
+    },
+    {
+     "title": "北 김정은, 중요 군수공장 시찰…엿새 연속 공개활동",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-16T22:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009349542?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명과 김혜경, 페루 도착",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-16T21:34:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-16T21:46:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -138,78 +235,56 @@
      "link": "https://n.news.naver.com/mnews/article/018/0006426689?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "북한인권결의안 채택",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-16T22:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "UN, 북한인권결의 22년 연속 채택 … 美 기권으로 11년 만에 표결",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-16T22:48:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/17/2026121750025.html"
-    },
-    {
-     "title": "유엔총회, 미국 기권 속 북한인권결의안 표결 채택…11년 만에",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-16T22:18:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889528"
-    },
-    {
-     "title": "유엔, 22년 연속으로 北 인권결의안 채택...11년 만에 투표",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-16T22:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005620524?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "두산에너빌리티",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-16T21:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "기계 상장기업 브랜드평판 1위 두산에너빌리티…레인보우로보틱스 2위",
-     "press": "pointdaily.co.kr",
-     "publishedAt": "2026-12-16T22:56:00.000Z",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330307"
-    },
-    {
-     "title": "두산에너빌리티, 체코 원전 5.6조원 계약 유지…신규 시공사 선정 변수",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-16T22:16:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302728"
-    },
-    {
-     "title": "두산에너빌리티, 기계 브랜드평판 1위 지켰다…레인보우로보틱스 39% 급...",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-16T21:56:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515001"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1679,
-  "matched": 786,
-  "avgLeadMin": 824,
+  "flagged": 1680,
+  "matched": 792,
+  "avgLeadMin": 825,
   "recent": [
+   {
+    "keyword": "전국 강풍 주의",
+    "hitKeyword": "전국 비 눈 후 강풍",
+    "hitAt": "2026-12-17T08:00:00+09:00",
+    "leadMin": 4290
+   },
+   {
+    "keyword": "삼성 지분 15% 요구",
+    "hitKeyword": "러트닉 삼성 지분 반박",
+    "hitAt": "2026-12-17T08:00:00+09:00",
+    "leadMin": 475
+   },
+   {
+    "keyword": "삼성 지분 15% 요구는 가짜",
+    "hitKeyword": "러트닉 삼성 지분 반박",
+    "hitAt": "2026-12-17T08:00:00+09:00",
+    "leadMin": 384
+   },
+   {
+    "keyword": "러트닉 삼성 지분 요구 부인",
+    "hitKeyword": "러트닉 삼성 지분 반박",
+    "hitAt": "2026-12-17T08:00:00+09:00",
+    "leadMin": 83
+   },
+   {
+    "keyword": "러트닉 삼성 지분 요구",
+    "hitKeyword": "러트닉 삼성 지분 반박",
+    "hitAt": "2026-12-17T08:00:00+09:00",
+    "leadMin": 53
+   },
+   {
+    "keyword": "이강인 도움 아틀레티코",
+    "hitKeyword": "이강인 멀티 도움",
+    "hitAt": "2026-12-17T08:00:00+09:00",
+    "leadMin": 23
+   },
+   {
+    "keyword": "이상민·이혜영 40억 공방",
+    "hitKeyword": "이상민 이혜영 채무 공방",
+    "hitAt": "2026-12-17T08:00:00+09:00",
+    "leadMin": 12
+   },
    {
     "keyword": "피클",
     "hitKeyword": "피클 150만 돌파",
@@ -227,48 +302,6 @@
     "hitKeyword": "아시아나 대한항공 통합",
     "hitAt": "2026-12-17T07:30:00+09:00",
     "leadMin": 43
-   },
-   {
-    "keyword": "이재명 G20 페루 방문",
-    "hitKeyword": "G20 분열 속 폐막",
-    "hitAt": "2026-12-17T07:00:00+09:00",
-    "leadMin": 415
-   },
-   {
-    "keyword": "2026 한국협의 결과브리핑",
-    "hitKeyword": "2026 LCK 어워드 현장",
-    "hitAt": "2026-12-16T21:00:00+09:00",
-    "leadMin": 8910
-   },
-   {
-    "keyword": "2026 공공기관 청렴도 평가",
-    "hitKeyword": "2026 LCK 어워드 현장",
-    "hitAt": "2026-12-16T21:00:00+09:00",
-    "leadMin": 1764
-   },
-   {
-    "keyword": "정부",
-    "hitKeyword": "정부 2차 지방 이전 계획",
-    "hitAt": "2026-12-16T20:30:00+09:00",
-    "leadMin": 3378
-   },
-   {
-    "keyword": "제주 실종 허위종결 사건",
-    "hitKeyword": "제주 실종 여성 사망",
-    "hitAt": "2026-12-16T19:30:00+09:00",
-    "leadMin": 8488
-   },
-   {
-    "keyword": "버스",
-    "hitKeyword": "영등포 버스 영장 검토",
-    "hitAt": "2026-12-16T19:00:00+09:00",
-    "leadMin": 296
-   },
-   {
-    "keyword": "삼전닉스",
-    "hitKeyword": "삼전닉스 ETF 손실",
-    "hitAt": "2026-12-16T19:00:00+09:00",
-    "leadMin": 286
    }
   ]
  }
