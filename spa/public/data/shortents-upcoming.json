@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T15:55:16.342Z",
+ "builtAt": "2026-12-16T16:05:19.822Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 13,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "한미 국방장관 전작권 전환",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 5,
-   "press": 18,
+   "articles90": 24,
+   "recent20": 4,
+   "press": 20,
    "firstArticleAt": "2026-12-16T14:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한미 정상, 18일 회담… 원잠·핵연료 농축 등 논의",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-16T15:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015860?sid=100"
+     "title": "한미 국방 \"내년 초 SCM서 전작권 전환 목표연도 발표 등 논의 진전 기대...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-16T16:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411086?sid=100"
     },
     {
-     "title": "한미 국방장관 \"전작권 전환 목표연도 포함해 내년 초 SCM 개최\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-16T15:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004221119?sid=104"
+     "title": "한미 \"내년 초 전작권 전환 목표 연도 발표 기대\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-16T16:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971901?sid=100"
     },
     {
-     "title": "[속보]한미 국방 “전작권 전환연도 발표 포함 내년 초 SCM 논의 기대”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-16T15:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003770347?sid=100"
+     "title": "한미, 전작권 원론적 입장만 확인...공은 정상회담으로",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-16T15:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447901?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "대학",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-16T14:50:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "엔씨 '러브비트' 대학생 아티스트 협업 오리지널 음원 10곡 발매",
+     "press": "gamefocus.co.kr",
+     "publishedAt": "2026-12-16T15:58:00.000Z",
+     "link": "https://gamefocus.co.kr/detail.php?number=181361"
+    },
+    {
+     "title": "세종시의회, 2027년 '상권 회생'과 '세계대학경기' 시동",
+     "press": "ccnnews.co.kr",
+     "publishedAt": "2026-12-16T15:34:00.000Z",
+     "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419623"
+    },
+    {
+     "title": "광운대학교 캠퍼스타운, LEAD:Design 기술 플리마켓 개최",
+     "press": "magazine.hankyung.com",
+     "publishedAt": "2026-12-16T15:18:00.000Z",
+     "link": "https://magazine.hankyung.com/job-joy/article/202612174943d"
     }
    ]
   },
@@ -47,13 +80,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 0,
-   "press": 14,
-   "firstArticleAt": "2026-12-16T14:30:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-16T14:37:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, G20 계기 방미 마치고 페루로 출발…1박 2일 공식 방문",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-16T16:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411087?sid=100"
+    },
     {
      "title": "오는 19일 한미 정상회담...페루 일정 이후 재방미",
      "press": "ytn.co.kr",
@@ -65,19 +104,13 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-16T15:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003573156?sid=100"
-    },
-    {
-     "title": "李대통령, G20 방미 마치고 두번째 순방지 페루 향발",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-16T15:04:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096080"
     }
    ]
   },
   {
    "keyword": "삼성 지분 15% 요구",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 6,
    "recent20": 0,
@@ -105,43 +138,11 @@
      "link": "https://n.news.naver.com/mnews/article/422/0000937052?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "공공기관 2차 지방이전",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-16T14:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신현송 총재 “한은 지방 이전, 국가 대외신인도에 부정적”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-16T15:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001891743?sid=101"
-    },
-    {
-     "title": "공공기관 2차 이전 발표 앞두고 한은 \"본점 지방 이전 반대\"",
-     "press": "kado.net",
-     "publishedAt": "2026-12-16T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000217634?sid=101"
-    },
-    {
-     "title": "공공기관 이전 계획 23일 발표",
-     "press": "kado.net",
-     "publishedAt": "2026-12-16T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000217628?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1665,
+  "flagged": 1666,
   "matched": 786,
   "avgLeadMin": 819,
   "recent": [
