@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T23:27:43.361Z",
+ "builtAt": "2026-12-16T23:37:46.109Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,58 +8,91 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "임웅순 임명안 재가",
    "sources": [
     "signal.bz",
-    "nate"
+    "nate",
+    "daum"
    ],
-   "articles90": 75,
-   "recent20": 4,
-   "press": 60,
-   "firstArticleAt": "2026-12-16T22:00:00.000Z",
+   "articles90": 59,
+   "recent20": 6,
+   "press": 49,
+   "firstArticleAt": "2026-12-16T22:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령, 임웅순 외교장관 임명…한미회담 전열 정비",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-16T23:24:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261217500023"
+     "title": "‘한미정상회담 D-3’ 李대통령, 임웅순 외교장관 임명…任 곧바로 출국...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-16T23:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005779008?sid=100"
     },
     {
-     "title": "李대통령, 페루서 임웅순 외교부 장관 임명안 재가",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-16T23:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003709682?sid=100"
+     "title": "李대통령, 순방 중 임웅순 외교장관 임명안 재가…한미회담 참석할 듯",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-16T23:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005620549?sid=100"
     },
     {
-     "title": "李대통령, 임웅순 임명안 재가…한미회담 앞두고 전열 정비(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-16T23:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016504049?sid=100"
+     "title": "李 대통령, 임웅순 외교장관 임명…靑 “한·미 정상회담 배석 예상”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-16T23:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002840647?sid=100"
     }
    ]
   },
   {
-   "keyword": "트럼프 시진핑 북한 논의",
+   "keyword": "필라델피아 반도체 지수",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 40,
+   "articles90": 47,
    "recent20": 9,
-   "press": 37,
-   "firstArticleAt": "2026-12-16T22:07:00.000Z",
+   "press": 43,
+   "firstArticleAt": "2026-12-16T22:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"시진핑과 北 문제 간략히 논의…AI 안전장치 의향\"(종합)",
-     "press": "news1.kr",
+     "title": "뉴욕증시, 반도체주 급등에 일제히 반등…나스닥 1.48%↑",
+     "press": "issuenbiz.com",
+     "publishedAt": "2026-12-16T23:36:00.000Z",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82760"
+    },
+    {
+     "title": "메리츠證 “외국인 11.5조 매도보다 美 반도체가 문제…반등 기대 일러...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-16T23:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001212213?sid=101"
+    },
+    {
+     "title": "코스피, 美 반도체 급등에 반등 기대",
+     "press": "straightnews.co.kr",
      "publishedAt": "2026-12-16T23:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009349626?sid=104"
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317889"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 시진핑 만찬 논의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 40,
+   "recent20": 6,
+   "press": 38,
+   "firstArticleAt": "2026-12-16T22:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보]트럼프 \"시진핑과 북한 문제 논의…큰 주제는 아니었다\"",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-16T23:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123795?sid=104"
     },
     {
      "title": "트럼프 \"시진핑과 만찬서 북한 간략 논의\"",
@@ -68,10 +101,75 @@
      "link": "https://n.news.naver.com/mnews/article/057/0001983043?sid=104"
     },
     {
-     "title": "[속보]트럼프 “시진핑과 북 문제 논의…중국과 첨단 아닌 반도체 협력...",
-     "press": "munhwa.com",
+     "title": "트럼프 \"시진핑과 北 문제 간략히 논의…AI 안전장치 의향\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-16T23:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009349626?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "통합 대한항공 출범",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 30,
+   "recent20": 6,
+   "press": 26,
+   "firstArticleAt": "2026-12-16T22:10:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "항공기 230대·아태 1위 '통합 대한항공' 오늘 날갯짓...조원태 \"새 기준...",
+     "press": "livebiz.today",
+     "publishedAt": "2026-12-16T23:34:00.000Z",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207730"
+    },
+    {
+     "title": "통합 대한항공 공식 출범…아시아나 38년 만에 역사 속으로",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-16T23:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/382/0001310938?sid=101"
+    },
+    {
+     "title": "비행기 230대·직원 2만8천명 '초대형 항공사' 탄생…대한항공·아시아나...",
+     "press": "news.jtbc.co.kr",
      "publishedAt": "2026-12-16T23:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002840646?sid=104"
+     "link": "https://n.news.naver.com/mnews/article/437/0000525974?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "5년 연속 올해의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 6,
+   "press": 16,
+   "firstArticleAt": "2026-12-16T22:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "셰플러, 5년 연속 PGA 올해의 선수…우즈 통산 상금 제쳤다",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-16T23:36:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/422/0000937133"
+    },
+    {
+     "title": "셰플러, 이젠 '골프황제'와 동급…5년 연속 PGA '올해의 선수'",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-16T23:36:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007031"
+    },
+    {
+     "title": "우즈 이후 23년 만에 나왔다…셰플러, PGA 투어 5년 연속 올해의 선수",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-16T23:35:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/241/0003547144"
     }
    ]
   },
@@ -80,24 +178,24 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 5,
-   "press": 14,
+   "articles90": 15,
+   "recent20": 4,
+   "press": 15,
    "firstArticleAt": "2026-12-16T22:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "국제유가, 중동 유조선 잇단 피격·美 원유 재고 감소에 급등...브렌트유...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-16T23:34:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571618"
+    },
+    {
      "title": "코스피, 美 반도체 급등에 반등 기대",
      "press": "straightnews.co.kr",
      "publishedAt": "2026-12-16T23:26:00.000Z",
      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317889"
-    },
-    {
-     "title": "국제유가, 미 원유재고 감소·중동 유조선 피격에 3% 안팎 급등",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-16T23:20:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547408"
     },
     {
      "title": "국제유가, 중동발 공급 불안에 3%대 급반등",
@@ -108,78 +206,14 @@
    ]
   },
   {
-   "keyword": "5년 연속 올해의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-16T22:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "셰플러, 5년 연속 PGA 올해의 선수… '골프황제' 우즈와 타이",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-16T23:24:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032051"
-    },
-    {
-     "title": "‘하자 판정 0건’ GS건설, 5년 만에 시평 3위 복귀",
-     "press": "segye.com",
-     "publishedAt": "2026-12-16T23:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004183755?sid=101"
-    },
-    {
-     "title": "셰플러, 우즈와 어깨 나란히…'5년 연속 올해의 선수'",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-16T23:07:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/277/0005857543"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 G20 페루 방문",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-16T21:58:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재명 대통령, G20 이어 페루 공식방문…방산·핵심광물 협력 고도화",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-16T23:18:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157302"
-    },
-    {
-     "title": "이 대통령, 페루 방문…첫 일정으로 동포 간담회",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-16T23:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002447967?sid=100"
-    },
-    {
-     "title": "이재명 대통령, 트럼프와 19일 회담…대미 투자·핵추진잠수함 논의",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-16T23:00:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784625"
-    }
-   ]
-  },
-  {
    "keyword": "김정은 군수공장 방문",
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-16T22:01:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-16T22:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -202,46 +236,20 @@
      "link": "https://n.news.naver.com/mnews/article/079/0004221143?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "한국산 자동차 부품 EU산 인정",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-16T22:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[뉴스+]EU '역내 부품' 기준 강화…현대모비스·한온시스템 등 韓 부품사...",
-     "press": "businessplus.kr",
-     "publishedAt": "2026-12-16T22:28:00.000Z",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121588"
-    },
-    {
-     "title": "EU 내부 이견에 韓 車부품 ‘유럽산’ 인정 제동…업계 ‘촉각’",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-16T22:26:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612170005"
-    },
-    {
-     "title": "EU산 '저탄소강 우대'에 K철강 비상⋯현대제철·포스코 유럽 판로 '새 변...",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-16T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001084734?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1678,
-  "matched": 790,
-  "avgLeadMin": 827,
+  "flagged": 1679,
+  "matched": 789,
+  "avgLeadMin": 830,
   "recent": [
+   {
+    "keyword": "사쿠라 올스타 1위",
+    "hitKeyword": "노구치 사쿠라 투표 1위",
+    "hitAt": "2026-12-17T08:30:00+09:00",
+    "leadMin": 2505
+   },
    {
     "keyword": "전국 강풍 주의",
     "hitKeyword": "전국 비 눈 후 강풍",
@@ -295,12 +303,6 @@
     "hitKeyword": "모레노 감독 입국",
     "hitAt": "2026-12-17T07:30:00+09:00",
     "leadMin": 103
-   },
-   {
-    "keyword": "통합 대한항공 출범",
-    "hitKeyword": "아시아나 대한항공 통합",
-    "hitAt": "2026-12-17T07:30:00+09:00",
-    "leadMin": 43
    }
   ]
  }
