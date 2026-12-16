@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T20:46:52.215Z",
+ "builtAt": "2026-12-16T20:56:55.812Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 8,
  "candidates": [
   {
    "keyword": "이재명 G20 페루 방문",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 16,
    "recent20": 2,
    "press": 12,
    "firstArticleAt": "2026-12-16T19:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, G20 이어 페루 공식방문…방산·핵심광물 협력 강화",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-16T20:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937086?sid=100"
+    },
     {
      "title": "이 대통령, 리마 도착…페루 새 정부와 방산·AI 협력 논의",
      "press": "news.sbs.co.kr",
@@ -33,12 +39,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-16T20:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000937077?sid=100"
-    },
-    {
-     "title": "李, 페루 1박2일 공식방문 일정 돌입…‘방산 협력’ 성과 주목",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-16T20:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573201?sid=100"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-16T19:22:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-16T19:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-16T19:35:00.000Z",
    "exclusive": false,
