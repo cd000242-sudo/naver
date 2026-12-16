@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T16:25:27.050Z",
+ "builtAt": "2026-12-16T16:35:32.970Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,21 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "한미 국방장관 전작권 전환",
    "sources": [
-    "signal.bz",
     "daum"
    ],
-   "articles90": 25,
-   "recent20": 1,
-   "press": 22,
-   "firstArticleAt": "2026-12-16T15:00:00.000Z",
+   "articles90": 24,
+   "recent20": 2,
+   "press": 21,
+   "firstArticleAt": "2026-12-16T15:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한미 국방 “전작권 전환연도 논의 진전 포함 2027년초 SCM 기대”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-16T16:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183696?sid=100"
+    },
     {
      "title": "한미국방 \"내년초 美서 SCM 개최…전작권 전환 목표연도 발표 기대\"",
      "press": "news1.kr",
@@ -34,25 +39,18 @@
      "press": "khan.co.kr",
      "publishedAt": "2026-12-16T16:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/032/0003489541?sid=100"
-    },
-    {
-     "title": "한미 \"내년 초 전작권 전환 목표 연도 발표 기대\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-16T16:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971901?sid=100"
     }
    ]
   },
   {
    "keyword": "대학",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-16T15:00:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-16T15:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -77,46 +75,14 @@
    ]
   },
   {
-   "keyword": "이재명 G20 페루 방문",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-16T14:56:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령, G20 계기 방미 마치고 페루로 출발…1박 2일 공식 방문",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-16T16:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411087?sid=100"
-    },
-    {
-     "title": "오는 19일 한미 정상회담...페루 일정 이후 재방미",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-16T15:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002447892?sid=100"
-    },
-    {
-     "title": "이 대통령, 트럼프와 19일 정상회담…페루 갔다 다시 미국으로",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-16T15:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573156?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "국가계획 반영 도로사업",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-16T15:02:00.000Z",
+   "firstArticleAt": "2026-12-16T15:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,14 +107,15 @@
    ]
   },
   {
-   "keyword": "삼성 지분 15% 요구",
+   "keyword": "삼성 지분 15% 요구는 가짜",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-16T15:02:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-16T15:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -159,23 +126,119 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014388362?sid=104"
     },
     {
+     "title": "러트닉, 김정관 메시지까지 공개하며 FT 반박 “끔찍한 가짜뉴스”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-16T15:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004693632?sid=104"
+    },
+    {
      "title": "김정관, 러트닉 삼전 지분 15% 요구 FT 보도에 “가짜뉴스” 메시지 보내",
      "press": "viva100.com",
      "publishedAt": "2026-12-16T15:18:00.000Z",
      "link": "https://www.viva100.com/article/20261217500005"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 G20 페루 방문",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-16T15:07:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령, G20 계기 방미 마치고 페루로 출발…1박 2일 공식 방문",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-16T16:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411087?sid=100"
     },
     {
-     "title": "FT “러트닉, 작년 이 대통령에 삼성 지분 15% 요구”…청와대 “사실무...",
+     "title": "오는 19일 한미 정상회담...페루 일정 이후 재방미",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-16T15:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447892?sid=100"
+    },
+    {
+     "title": "이 대통령, 트럼프와 19일 정상회담…페루 갔다 다시 미국으로",
      "press": "joongang.co.kr",
-     "publishedAt": "2026-12-16T15:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573164?sid=104"
+     "publishedAt": "2026-12-16T15:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573156?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 11월 소매판매",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-16T15:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미국 11월 소매판매, 유가 하락에 보합...소비는 탄탄",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-16T15:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447900?sid=104"
+    },
+    {
+     "title": "美 11월 소매판매 보합…핵심 소매판매는 0.7% 늘어(상보)",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-16T15:50:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449967"
+    },
+    {
+     "title": "美 11월 소매판매 제자리…휘발유 가격 하락 영향, 소비는 견조",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-16T15:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014388357?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "라스 윤석민 특집",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-16T15:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "류현진 \"LA다저스 계약 당시, 20초만에 65억 벌었다\" (라스)",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-16T16:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002090615"
+    },
+    {
+     "title": "류현진 \"♥배지현, 하루 만나려고 미국으로 와\"...장거리 연애 회상(라스...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-16T15:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002090607"
+    },
+    {
+     "title": "류현진 \"'라스'에 윤석민 직접 섭외, 말 잘해서\"",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-16T15:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000056639"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1665,
+  "flagged": 1667,
   "matched": 786,
   "avgLeadMin": 819,
   "recent": [
