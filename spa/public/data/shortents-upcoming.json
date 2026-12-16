@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T23:47:49.124Z",
+ "builtAt": "2026-12-16T23:57:52.725Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,19 +8,50 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 9,
  "candidates": [
+  {
+   "keyword": "트럼프 시진핑 만찬 논의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 48,
+   "recent20": 9,
+   "press": 45,
+   "firstArticleAt": "2026-12-16T22:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 \"시진핑과 만찬서 북한 간략 논의…큰 주제는 아니었다\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-16T23:54:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032095"
+    },
+    {
+     "title": "트럼프 “시진핑과 만찬서 북한 문제 간략히 논의…큰 주제 아니었다”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-16T23:54:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612170019?mtm_campaign=naver"
+    },
+    {
+     "title": "트럼프 \"첨단 칩 아니라면 중국과 협력...북한 문제도 논의\"",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-16T23:52:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571631"
+    }
+   ]
+  },
   {
    "keyword": "임웅순 임명안 재가",
    "sources": [
     "signal.bz",
-    "nate",
-    "daum"
+    "nate"
    ],
-   "articles90": 44,
-   "recent20": 7,
-   "press": 41,
-   "firstArticleAt": "2026-12-16T22:18:00.000Z",
+   "articles90": 37,
+   "recent20": 3,
+   "press": 36,
+   "firstArticleAt": "2026-12-16T22:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -45,66 +76,34 @@
    ]
   },
   {
-   "keyword": "트럼프 시진핑 만찬 논의",
+   "keyword": "통합 대한항공 출범",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 43,
+   "articles90": 30,
    "recent20": 4,
-   "press": 40,
-   "firstArticleAt": "2026-12-16T22:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프 \"첨단칩 아니면 中과 협력 의향…시진핑과 북한 논의\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-16T23:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016504093?sid=104"
-    },
-    {
-     "title": "트럼프 “시진핑과 북한 논의…고성능 칩 아니라면 中과 협력할 수도”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-16T23:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002738115?sid=104"
-    },
-    {
-     "title": "트럼프·시진핑, 北 문제 논의…반도체 분야 협력 합의",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-16T23:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005857568?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "아시아나 항공 통합 출범",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 34,
-   "recent20": 6,
-   "press": 30,
-   "firstArticleAt": "2026-12-16T22:18:00.000Z",
+   "press": 27,
+   "firstArticleAt": "2026-12-16T22:28:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "‘전진♥’ 류이서, 16년 몸담은 아시아나 사라지자…“잊지 말아주세요...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-16T23:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001155424"
+     "title": "[그래픽] [일지] 통합 대한항공 출범",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-16T23:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014388614?sid=101"
+    },
+    {
+     "title": "'통합 대한항공' 17일 새 날개… 조원태 회장 \"퍼스트 무버로 거듭날 것...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-16T23:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000164194?sid=101"
     },
     {
      "title": "[경제일보] 항공정비 사업 키우는 통합 대한항공…MRO 수익성 높이기 전...",
      "press": "ajunews.com",
      "publishedAt": "2026-12-16T23:46:00.000Z",
      "link": "https://www.ajunews.com/view/20261217082202900"
-    },
-    {
-     "title": "아시아나 품은 '통합 대한항공' 새출발…'퍼스트 무버'로 하늘길 재편",
-     "press": "srtimes.kr",
-     "publishedAt": "2026-12-16T23:44:00.000Z",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=220581"
     }
    ]
   },
@@ -116,10 +115,16 @@
    "articles90": 15,
    "recent20": 3,
    "press": 15,
-   "firstArticleAt": "2026-12-16T22:27:00.000Z",
+   "firstArticleAt": "2026-12-16T22:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "중동 유조선 피격에 국제유가 '급등'…브렌트유 3.6%↑",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-16T23:50:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231321"
+    },
     {
      "title": "[국제유가] 중동 유조선 피격·美 재고 감소에 3%대 급등…브렌트 86.18달...",
      "press": "financialpost.co.kr",
@@ -131,12 +136,6 @@
      "press": "segyebiz.com",
      "publishedAt": "2026-12-16T23:38:00.000Z",
      "link": "http://www.segyebiz.com/newsView/20261217503568?OutUrl=naver"
-    },
-    {
-     "title": "국제유가, 중동 유조선 잇단 피격·美 원유 재고 감소에 급등...브렌트유...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-16T23:34:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571618"
     }
    ]
   },
@@ -153,16 +152,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "김정은 6일 연속 공개 행보… 군수 공장 현지 지도",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-16T23:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015879?sid=100"
-    },
-    {
      "title": "김정은, 이번엔 군수공장 현지지도…“생산능력 부단히 확대”",
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-16T23:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012314959?sid=100"
+    },
+    {
+     "title": "김정은 6일 연속 공개 행보… 군수 공장 현지 지도",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-16T23:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015879?sid=100"
     },
     {
      "title": "김정은, 주요 군수공장 시찰...생산 능력 확대 지시",
