@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T00:41:49.924Z",
+ "builtAt": "2026-12-16T00:51:54.299Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -17,29 +17,29 @@
     "nate"
    ],
    "articles90": 87,
-   "recent20": 15,
+   "recent20": 10,
    "press": 74,
    "firstArticleAt": "2026-12-15T23:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "현대차, '더 뉴 싼타페' 공개…3년여 만에 풀체인지급 변신",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-16T00:47:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9632"
+    },
+    {
+     "title": "[위클리오늘] 현대차, '더 뉴 싼타페' 공개···3년 만의 신차급 부분변...",
+     "press": "weeklytoday.com",
+     "publishedAt": "2026-12-16T00:42:00.000Z",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=805684"
+    },
+    {
      "title": "현대차, 부분변경 '더 뉴 싼타페' 공개…하이브리드·디지털 사양 강화",
      "press": "thebigdata.co.kr",
      "publishedAt": "2026-12-16T00:40:00.000Z",
      "link": "https://www.thebigdata.co.kr/view.php?ud=2026121609253497640ecbf9426b_23"
-    },
-    {
-     "title": "현대차, 부분변경 '더 뉴 싼타페' 공개…하이브리드·디지털 상품성 강...",
-     "press": "businessplus.kr",
-     "publishedAt": "2026-12-16T00:40:00.000Z",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121522"
-    },
-    {
-     "title": "현대차, '더 뉴 싼타페' 최초 공개…차세대 하이브리드·플레오스 커넥...",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-16T00:38:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157150"
     }
    ]
   },
@@ -49,7 +49,7 @@
     "nate"
    ],
    "articles90": 29,
-   "recent20": 6,
+   "recent20": 4,
    "press": 16,
    "firstArticleAt": "2026-12-15T23:25:00.000Z",
    "exclusive": true,
@@ -62,16 +62,16 @@
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=889398"
     },
     {
-     "title": "서울 서대문구 빌라서 화재…심정지 2명 맥박 회복",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-16T00:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005366255?sid=102"
-    },
-    {
      "title": "서울 서대문구 주택 화재...2명 한때 심정지 [뉴스퀘어10]",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-16T00:37:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002447441?sid=102"
+    },
+    {
+     "title": "서울 서대문구 빌라서 화재…심정지 2명 맥박 회복",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-16T00:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005366255?sid=102"
     }
    ]
   },
@@ -80,13 +80,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 12,
    "recent20": 1,
    "press": 12,
-   "firstArticleAt": "2026-12-15T23:16:00.000Z",
+   "firstArticleAt": "2026-12-15T23:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령, G20서 中·캐나다·英과 정상외교…경제·안보 협력 논의",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-16T00:46:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=734032"
+    },
     {
      "title": "李대통령, G20 정상외교 광폭 행보…中·加와 협력 확대, 멕시코 관세장...",
      "press": "moneystorm.kr",
@@ -98,44 +104,6 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-16T00:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009347548?sid=104"
-    },
-    {
-     "title": "李대통령 \"한반도 정세 진전 적기\"…시진핑 \"역내 평화 노력 지속\"",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-15T23:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002470670?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "규제",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 7,
-   "press": 11,
-   "firstArticleAt": "2026-12-16T00:03:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "엔비디아發 규제 불똥 튀나…\"삼성전자·SK하이닉스도 사정권\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-16T00:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005366256?sid=101"
-    },
-    {
-     "title": "\"규제정보 한눈에\"…혁신제품 사전상담 시범운영",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-16T00:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014386173?sid=102"
-    },
-    {
-     "title": "저축은행 레버리지 투자 규제 강화…대형사 주식 한도는 2배",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-16T00:36:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732148"
     }
    ]
   },
@@ -145,12 +113,18 @@
     "nate"
    ],
    "articles90": 11,
-   "recent20": 2,
+   "recent20": 1,
    "press": 10,
    "firstArticleAt": "2026-12-15T23:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "박지원 \"한준호, 숨소리·이름 외에 다 거짓말 아니냐\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-16T00:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000525791?sid=100"
+    },
     {
      "title": "\"한준호는 천재\"라던 박지원도…\"숨소리·이름 빼고 다 거짓말 아니냐\"",
      "press": "imaeil.com",
@@ -162,21 +136,47 @@
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-16T00:24:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1183612"
+    }
+   ]
+  },
+  {
+   "keyword": "규제",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 6,
+   "press": 9,
+   "firstArticleAt": "2026-12-16T00:22:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "오픈AI, 美 의회에 AI 전담 규제기구 신설 촉구···개발 단계부터 감독",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-16T00:49:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=645935"
     },
     {
-     "title": "박지원 “한준호, 숨소리·이름 외에는 다 거짓말 아니냐”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-16T00:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002737569?sid=100"
+     "title": "중복상장 규제에 FI 엑시트 비상…삼일PwC \"투자 단계부터 대비\" [fn마켓...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-16T00:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005619944?sid=101"
+    },
+    {
+     "title": "대형 저축은행 주식 보유 한도 2배 확대, 레버리지 ETF 투자는 규제 강화",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-16T00:42:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454563"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1660,
-  "matched": 766,
-  "avgLeadMin": 788,
+  "flagged": 1658,
+  "matched": 765,
+  "avgLeadMin": 782,
   "recent": [
    {
     "keyword": "11월 가계대출 5.8조 상승",
