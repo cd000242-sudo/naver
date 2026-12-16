@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T22:37:27.133Z",
+ "builtAt": "2026-12-16T22:47:30.195Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 14,
  "candidates": [
+  {
+   "keyword": "임웅순 임명안 재가",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 59,
+   "recent20": 14,
+   "press": 48,
+   "firstArticleAt": "2026-12-16T22:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재명 대통령, 임웅순 외교부 장관 임명안 재가",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-16T22:46:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784604"
+    },
+    {
+     "title": "이 대통령, 임웅순 외교부 장관 임명 재가…한미정상회담 참석 전망",
+     "press": "kado.net",
+     "publishedAt": "2026-12-16T22:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000217651?sid=100"
+    },
+    {
+     "title": "이 대통령, 페루 순방 중 임웅순 외교부 장관 임명안 재가",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-16T22:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396346?sid=100"
+    }
+   ]
+  },
   {
    "keyword": "이강인 도움 아틀레티코",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 27,
-   "recent20": 8,
-   "press": 20,
-   "firstArticleAt": "2026-12-16T21:12:00.000Z",
+   "articles90": 28,
+   "recent20": 6,
+   "press": 22,
+   "firstArticleAt": "2026-12-16T21:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이강인 이적 후 첫 '멀티 도움' 작렬, 평점 8.4점 … ATM 5-0 대승",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-16T22:42:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/17/2026121750023.html"
+    },
+    {
+     "title": "이강인, 아틀레티코 이적 후 첫 멀티 도움‥국왕컵 16강행 기여",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-16T22:40:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/214/0001542708"
+    },
     {
      "title": "'첫 멀티 도움' 이강인, 국왕컵 5-0 완승 선봉…시즌 3골 4도움",
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-16T22:36:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/079/0004221139"
-    },
-    {
-     "title": "환상 코너킥에 킬패스까지...이강인, ATM 이적 후 첫 멀티 도움",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-16T22:33:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261217000057"
-    },
-    {
-     "title": "이강인, 국왕컵서 제대로 폭발…이적 후 첫 ‘2도움’ 올리며 평점 9.0 ...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-16T22:32:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/011/0004693696"
     }
    ]
   },
@@ -48,13 +80,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 13,
+   "articles90": 12,
    "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-16T21:11:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-16T21:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한미, 전작권 전환 원론만 확인…정상회담서 돌파구 찾나",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-16T22:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937112?sid=104"
+    },
     {
      "title": "한미 국방 \"내년초 美서 SCM 개최…전작권 논의 진전 기대\"",
      "press": "edaily.co.kr",
@@ -66,12 +104,6 @@
      "press": "mbn.co.kr",
      "publishedAt": "2026-12-16T22:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001983021?sid=100"
-    },
-    {
-     "title": "한미, 전작권 목표연도 논의 이어간다…2027년 초 SCM 기대",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-16T22:24:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784575"
     }
    ]
   },
@@ -80,13 +112,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 11,
    "recent20": 2,
-   "press": 10,
+   "press": 11,
    "firstArticleAt": "2026-12-16T21:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "뉴욕 증시, AI 실수요·규제 안도감에 반도체 5.99% 급등",
+     "press": "globale.co.kr",
+     "publishedAt": "2026-12-16T22:42:00.000Z",
+     "link": "https://www.globale.co.kr/news/articleView.html?idxno=42306"
+    },
     {
      "title": "국제유가, 美 원유재고 감소·중동 유조선 피격에 3% 안팎 급등",
      "press": "getnews.co.kr",
@@ -98,12 +136,6 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-16T22:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004221136?sid=104"
-    },
-    {
-     "title": "호르무즈서 아덴만까지, 번지는 유조선 피격…국제유가 급등",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-16T22:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012314935?sid=104"
     }
    ]
   },
@@ -112,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-16T21:14:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-16T21:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -140,9 +172,72 @@
    ]
   },
   {
+   "keyword": "이상민·이혜영 40억 공방",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-16T21:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"40억 변제 내역은?\"…이혜영, 이상민 사과 받으며 '핵심'엔 침묵",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-16T22:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004475876"
+    },
+    {
+     "title": "이혜영·이상민, 누드화보 때도 '40억 변제'도 흐지부지…20년 만의 진실...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-16T22:25:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002090635"
+    },
+    {
+     "title": "이상민은 사과했고 이혜영은 받아들였다…여전히 남은 ‘40억’의 행방",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-16T22:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001150431"
+    }
+   ]
+  },
+  {
    "keyword": "페루 도착한 이재명과 김혜경",
    "sources": [
-    "signal.bz",
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-16T21:18:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "페루 공식 방문한 李 대통령… 후지모리 신정부와 첫 회담 갖고 방산·A...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-16T22:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183751?sid=100"
+    },
+    {
+     "title": "페루서 K방산 세일즈 나선 李…잠수함 건조 본계약 따낼까",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-16T21:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006426689?sid=100"
+    },
+    {
+     "title": "이 대통령, 리마 도착…페루와 방산·AI 협력 논의",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-16T21:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411114?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 여사 페루 도착",
+   "sources": [
     "nate"
    ],
    "articles90": 5,
@@ -178,7 +273,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-16T21:19:00.000Z",
    "exclusive": false,
@@ -207,9 +302,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1678,
-  "matched": 787,
-  "avgLeadMin": 823,
+  "flagged": 1679,
+  "matched": 786,
+  "avgLeadMin": 824,
   "recent": [
    {
     "keyword": "피클",
