@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T00:39:02.843Z",
+  "generatedAt": "2026-12-16T00:51:33.602Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -60242,75 +60242,6 @@
       ]
     },
     {
-      "id": "12d08e0822f8cdfa",
-      "urls": [
-        "https://chamchi37.tistory.com/entry/%EB%8F%85%EA%B0%90-%EA%B5%AD%EA%B0%80%EC%98%88%EB%B0%A9%EC%A0%91%EC%A2%85-%EC%A7%80%EC%A0%95%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B4%80-%EC%B0%BE%EB%8A%94-%EB%B2%95-2026-2027%EC%A0%88%EA%B8%B0-%EB%8C%80%EC%83%81-%EC%B4%9D%EC%A0%95%EB%A6%AC",
-        "https://daonjoyful.com/free-flu-vaccination-eligibility-hospital-lookup/",
-        "https://wellsy.tistory.com/entry/%EB%8F%85%EA%B0%90-%EC%98%88%EB%B0%A9%EC%A0%91%EC%A2%85-%EC%8B%9C%EA%B8%B0-2026%EB%85%84-%EB%8C%80%EC%83%81%EB%B3%84-%EB%AC%B4%EB%A3%8C-%EC%9D%BC%EC%A0%95%EA%B3%BC-%EC%A0%91%EC%A2%85-%ED%9B%84-%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD"
-      ],
-      "guide": {
-        "direction": "검색자는 '어디서 무료로 맞나'보다 '내가 대상인지, 병원은 어디고, 맞은 뒤 열·붓기·샤워가 정상인가'에서 막힌다. 고수 글은 대상·조회 방법 위주라 접종 후 증상 판단 기준이 얕다. 대상별 무료·유료 표, 지정병원 조회 순서, 접종 후 증상별 정상·병원 문의 기준 체크리스트로 한 글에서 끝내게 한다.",
-        "searchTargets": [
-          "독감예방접종 무료",
-          "독감예방접종 병원",
-          "독감 예방접종 시기",
-          "독감예방접종 비용"
-        ],
-        "mustInclude": [
-          "2026-2027절기 무료 접종 대상 연령·집단별 표 (확인 필요: 질병관리청 공지)",
-          "대상별 접종 시작일·기간 일정표 (확인 필요: 질병관리청 · 보건소 공지)",
-          "지정의료기관 조회 순서와 방문 전 전화 확인 항목 (확인 필요: 질병관리청 · 보건소)",
-          "비대상자 비용 범위와 병원별 차이 비교 (확인 필요: 근처 병원 · 건강보험 공단)",
-          "접종 후 열·팔 붓기·샤워 가능 여부, 병원 가야 하는 신호 (확인 필요: 질병관리청 안내)"
-        ],
-        "mustAvoid": [
-          "접종 후 열·붓기를 '무조건 정상' 또는 '위험'으로 단정하는 의료 조언",
-          "작년 절기 대상·일정을 올해 것처럼 쓰는 것, 코로나·폐렴구균 등 다른 백신과 혼동",
-          "특정 병원·백신 제품을 근거 없이 추천하거나 효과를 보장하는 표현"
-        ],
-        "checkBefore": [
-          "올해 절기 무료 대상·일정·지정기관 조회 경로: 질병관리청 · 보건소 공식 공지",
-          "접종 후 이상반응 대처와 감기 증상 중 접종 가능 여부: 질병관리청 예방접종도우미 · 의료진 안내"
-        ],
-        "solves": [
-          "독감예방접종 열이 나는데 정상인가 → 증상별 정상 범위와 병원 문의 신호 체크리스트",
-          "독감예방접종 무료인지 비용인지 모르겠다 → 대상 여부 판별표와 비용 비교",
-          "접종 후 샤워·팔 붓기가 궁금하다 → 당일 행동 가능·주의 목록"
-        ],
-        "actionTitles": [
-          "독감예방접종 무료 대상 확인하고 지정 병원 찾는 법, 접종 후 주의사항까지",
-          "독감예방접종 병원 조회 방법, 무료 대상과 비용 차이 한 번에 확인",
-          "독감 예방접종 시기 확인과 접종 후 열·샤워·붓기 대처 체크리스트"
-        ]
-      },
-      "at": "2026-12-16T00:17:28.452Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "독감예방접종",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=70122&docId=496189321&answerNo=2&qb=64+F6rCQ7JiI67Cp7KCR7KKF",
-          "views": 237,
-          "answers": 4,
-          "askedAt": "2026.12.03"
-        },
-        {
-          "title": "독감 예방접종 후 열이 나는데 정상적인 반응....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=70117&docId=496178331&answerNo=4&qb=64+F6rCQ7JiI67Cp7KCR7KKF",
-          "views": 148,
-          "answers": 4,
-          "askedAt": "2026.12.09"
-        },
-        {
-          "title": "독감 예방접종 후 샤워",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=70115&docId=496219439&answerNo=2&qb=64+F6rCQ7JiI67Cp7KCR7KKF",
-          "views": 132,
-          "answers": 4,
-          "askedAt": "2026.12.05"
-        }
-      ]
-    },
-    {
       "id": "24bc8bac55d033e0",
       "urls": [
         "https://money-phd.com/2354",
@@ -64108,73 +64039,6 @@
       ]
     },
     {
-      "id": "517b177644876fbc",
-      "urls": [
-        "https://solang.co.kr/nhis-voluntary-continuation-after-retirement/",
-        "https://asit.kr/health-insurance-voluntary-continuation-conditions/"
-      ],
-      "guide": {
-        "direction": "검색자는 퇴직 후 첫 고지서를 받고 '임의계속가입을 해야 하나, 언제까지 신청하나, 중간에 취업하면 어떻게 되나'에서 막힌다. 고수 글은 신청 순서 위주라 재취업·국민연금 납부예외와의 혼동, 매달 1일 기준 자격 변동에 따른 보험료 시점을 놓치기 쉽다. 고지서 수령일 기준 기한 계산, 지역가입 vs 임의계속 비교, 취업 시 해지 시점 체크리스트로 끝내게 한다.",
-        "searchTargets": [
-          "건강보험 임의계속가입 신청",
-          "건강보험 임의계속가입 조건",
-          "건강보험 임의계속가입 피부양자",
-          "건강보험 임의계속가입 해지"
-        ],
-        "mustInclude": [
-          "신청기한 계산: 첫 지역보험료 고지서 수령일 기준 날짜 예시 (확인 필요: 국민건강보험공단 규정)",
-          "가입 조건: 퇴직 전 직장가입 기간 요건과 가입 가능 기간 (확인 필요: 국민건강보험공단)",
-          "지역가입 vs 임의계속 보험료 비교와 피부양자 자격 유지 여부",
-          "취업 시 자격 변동: 매달 1일 기준, 입사일에 따라 직장·임의계속 보험료가 갈리는 사례표",
-          "신청 창구는 국민연금공단이 아닌 건강보험공단이라는 점과 신청 순서"
-        ],
-        "mustAvoid": [
-          "국민연금 납부예외·임의가입과 건강보험 임의계속가입을 혼동하는 것",
-          "보험료 금액을 확인 없이 단정하거나 개인별 산정 결과처럼 쓰는 것"
-        ],
-        "checkBefore": [
-          "신청기한·가입 요건·최대 가입 기간: 국민건강보험공단 공식 안내 또는 1577-1000 문의",
-          "재취업 시 자격 전환일과 보험료 부과 시점: 건강보험공단 지사 확인"
-        ],
-        "solves": [
-          "언제까지 신청해야 할지 모름 → 첫 고지서 수령일 기준 기한 계산 예시 제공",
-          "중간에 취업하면 보험료가 어떻게 되는지 헷갈림 → 매달 1일 기준 입사일별 사례표 제공",
-          "피부양자 유지·국민연금 신청과 혼동 → 공단별 신청처와 비교표 정리"
-        ],
-        "actionTitles": [
-          "건강보험 임의계속가입 신청 기한, 첫 고지서 받은 날부터 확인하는 법",
-          "건강보험 임의계속가입 조건과 해지, 취업 후 보험료 이중 납부 확인",
-          "건강보험 임의계속가입 신청 순서, 피부양자 유지와 보험료 비교"
-        ]
-      },
-      "at": "2026-12-16T00:17:28.452Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "국민연금 납부예외신청 vs 임의가입",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100402&docId=443143621&answerNo=2&qb=6rG06rCV67O07ZeYIOyehOydmOqzhOyGjeqwgOyehSDth7Tsp4Eg6rOg7KeA7IScIOuwm+yVmA==",
-          "views": 1813,
-          "answers": 2,
-          "askedAt": "2023.04.06"
-        },
-        {
-          "title": "회사 입사 후 건강 보험 임의계속 가입자 고....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100401&docId=438040749&answerNo=1&qb=6rG06rCV67O07ZeYIOyehOydmOqzhOyGjeqwgOyehSDth7Tsp4Eg6rOg7KeA7IScIOuwm+yVmA==",
-          "views": 565,
-          "answers": 1,
-          "askedAt": "2023.01.28"
-        },
-        {
-          "title": "건강보험 임의계속가입자에서 취업했을때 그....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100401&docId=431104831&answerNo=2&qb=6rG06rCV67O07ZeYIOyehOydmOqzhOyGjeqwgOyehSDth7Tsp4Eg6rOg7KeA7IScIOuwm+yVmA==",
-          "views": 498,
-          "answers": 2,
-          "askedAt": "2022.10.23"
-        }
-      ]
-    },
-    {
       "id": "0bf9950280a39662",
       "urls": [
         "https://tak78.tistory.com/344",
@@ -67493,70 +67357,6 @@
           "views": 258380,
           "answers": 20,
           "askedAt": "2026.06.24"
-        }
-      ]
-    },
-    {
-      "id": "6def243bc730931e",
-      "urls": [
-        "https://life.sano.co.kr/%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d-%ec%97%ac%ec%9e%90%ec%95%84%ec%9d%b4-%ed%81%ac%eb%a6%ac%ec%8a%a4%eb%a7%88%ec%8a%a4-%ec%84%a0%eb%ac%bc-%ea%b3%a0%eb%af%bc-%eb%81%9d-%ec%9d%b8%ea%b8%b0-%ec%95%84/",
-        "https://life.sano.co.kr/%ec%b4%88%eb%93%b1%ed%95%99%ea%b5%90%ec%97%ac%ed%95%99%ec%83%9d%ec%84%a0%eb%ac%bc-%ea%b3%a0%eb%af%bc-%eb%81%9d-%ec%b6%94%ec%b2%9c-%ec%9d%b8%ea%b8%b0-%ec%95%84%ec%9d%b4%ed%85%9c/",
-        "https://life.sano.co.kr/%ec%8b%9c%ed%81%ac%eb%a6%bf-%ec%a5%ac%ec%a5%ac-%ec%9d%b8%ed%98%95%ec%9c%bc%eb%a1%9c-%ed%81%ac%eb%a6%ac%ec%8a%a4%eb%a7%88%ec%8a%a4-%ec%84%a0%eb%ac%bc-%ea%b3%a0%eb%af%bc-%eb%81%9d/"
-      ],
-      "guide": {
-        "direction": "지식인 질문은 6살(만원 이하), 8세, 초5, 초6(중학교 진학 전)처럼 나이와 예산이 구체적인데, 고수 글은 나이 구분 없이 인기 아이템 나열이거나 인형 한 가지입니다. 이 글은 학년별·예산별 선물표로 풀고, 오늘(12/16) 기준 크리스마스 전 배송 가능한 선택지를 따로 묶습니다. 독자는 자기 아이 학년과 예산 칸만 보고 고르게 됩니다.",
-        "searchTargets": [
-          "초등학생 여자아이 선물 추천",
-          "초등학생 여자아이",
-          "초등학생 여자아이 목둘레"
-        ],
-        "mustInclude": [
-          "저학년(1~3)·중학년(4~5)·6학년 진학 전 3구간 선물표: 품목·가격대 (확인 필요: 쇼핑몰 현재가)",
-          "만원 이하 예산 선물 목록 (지식인에 실제 질문 있음)",
-          "경험 선물(체험·공연 등) 예시와 예약 필요 여부 (확인 필요: 각 예매처)",
-          "크리스마스 전 배송 마감 확인 안내 (확인 필요: 판매처 공지)",
-          "목둘레가 필요한 품목이라면 사이즈 측정법 (확인 필요: 제조사 사이즈표)"
-        ],
-        "mustAvoid": [
-          "아이 나이를 구분하지 않고 같은 선물을 추천하는 것",
-          "화장품 등 연령 부적합 가능성이 있는 제품을 안전 확인 없이 권하는 것"
-        ],
-        "checkBefore": [
-          "추천 제품의 현재 가격·재고·배송일은 쇼핑몰 상품 페이지에서 확인",
-          "화장품·완구는 KC 인증 등 연령 표기를 제조사·판매처 상세페이지에서 확인"
-        ],
-        "solves": [
-          "초5·초6 여아에게 뭘 줄지 막막함 → 학년별 선물표로 연령에 맞는 선택지 제시",
-          "6살 만원 이하 선물을 찾음 → 예산별 칸에 만원 이하 후보 정리"
-        ],
-        "actionTitles": [
-          "초등학생 여자아이 선물 추천 비교, 만원 이하부터 경험 선물까지 확인"
-        ]
-      },
-      "at": "2026-12-16T00:17:28.452Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "크리스마스 선물 추천해주세요!",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6130202&docId=490894630&answerNo=3&qb=7LSI65Ox7ZWZ7IOdIOyXrOyekOyVhCDtgazrpqzsiqTrp4jsiqQg7ISg66y8IOqzoOuvvA==",
-          "views": 4344,
-          "answers": 35,
-          "askedAt": "2025.12.20"
-        },
-        {
-          "title": "8세 여자 어린이 크리스마스 선물로 어린이화....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6130202&docId=341968259&answerNo=2&qb=7LSI65Ox7ZWZ7IOdIOyXrOyekOyVhCDtgazrpqzsiqTrp4jsiqQg7ISg66y8IOqzoOuvvA==",
-          "views": 2415,
-          "answers": 2,
-          "askedAt": "2026.12.15"
-        },
-        {
-          "title": "초 5 여아 크리스마스 선물 뭐를 줄까요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=6010104&docId=490477294&answerNo=2&qb=7LSI65Ox7ZWZ7IOdIOyXrOyekOyVhCDtgazrpqzsiqTrp4jsiqQg7ISg66y8IOqzoOuvvA==",
-          "views": 1764,
-          "answers": 8,
-          "askedAt": "2025.11.29"
         }
       ]
     },
@@ -90695,6 +90495,2084 @@
           "askedAt": "2019.11.22"
         }
       ]
+    },
+    {
+      "id": "e32f6bf303762f9a",
+      "urls": [
+        "https://silk1105.tistory.com/581",
+        "https://blog.kwt.co.kr/muse-invite-code-1-billion-tokens/"
+      ],
+      "guide": {
+        "direction": "검색자는 '한국에서 쓸 수 있나, 얼마인가, 어떻게 설치하나'에서 막혀 있고 지식인 답변도 한국 이용 가능 여부가 엇갈린다. 고수 글은 Cue 비교와 초대 코드만 앞세워 지역 제한·가격·설치 경로를 못 풀었다. 지역별 이용 가능 표와 설치 순서 체크리스트로 '내가 지금 쓸 수 있나'를 끝내 준다.",
+        "searchTargets": [
+          "메타 muse 한국",
+          "메타 muse 가격",
+          "메타 muse 설치",
+          "메타 muse 사용법"
+        ],
+        "mustInclude": [
+          "지역별 이용 가능 여부 표: 미국·캐나다 등 vs 한국 (확인 필요: Meta 공식 발표)",
+          "앱·웹 설치·다운로드 경로와 한국 계정 가입 가능 여부 (확인 필요: 앱스토어·Meta 공지)",
+          "가격·비용: 무료 범위와 유료 요금 구분 (확인 필요: Meta 공식 요금 안내)",
+          "'뮤즈' 뜻과 Muse Spark 등 모델·앱 이름 구분 (확인 필요: Meta 공식 블로그)",
+          "Cue와 비교표: 기능·가격·이용 가능 지역 (확인 필요: 각 공식 사이트)"
+        ],
+        "mustAvoid": [
+          "초대 코드 나열·'토큰 10억 개' 같은 수치를 확인 없이 단정하고 가입을 유도하는 것",
+          "한국에서 정식 이용 가능한 것처럼 쓰거나 다른 Meta AI 서비스와 혼동하는 것",
+          "실사용 후기를 지어내는 것(지식인 후기 요약을 내 경험처럼 쓰기 포함)"
+        ],
+        "checkBefore": [
+          "한국 이용 가능 여부와 요금: Meta 공식 블로그·뉴스룸·고객센터",
+          "한국 앱스토어·구글플레이에서 실제 노출·설치되는지: 각 스토어 검색",
+          "Cue 기능·요금: Cue 공식 사이트"
+        ],
+        "solves": [
+          "한국에서 되는지 모름 → 지역별 이용 가능 표와 확인 방법을 한 장으로 정리",
+          "얼마인지 모름 → 무료·유료 범위를 가격 표로 구분",
+          "어디서 설치하나 → 다운로드·설치 순서 체크리스트"
+        ],
+        "actionTitles": [
+          "메타 Muse 한국 사용 가능할까? 설치·사용법과 가격 확인하는 법",
+          "메타 Muse 다운로드·설치 순서, 한국에서 되는지 먼저 확인하세요",
+          "메타 Muse 가격·비용 정리, 무료 범위와 Cue 비교로 고르는 법"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "메타의 AI 비서 뮤즈, 실제로 일상에서 얼마나....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=90201&docId=495335932&answerNo=4&qb=66mU7YOAbXVzZQ==",
+          "views": 294,
+          "answers": 6,
+          "askedAt": "2026.10.07"
+        },
+        {
+          "title": "메타의 AI 비서, 뮤즈 사용해보니 정말 편리할....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=2020704&docId=495330921&answerNo=5&qb=66mU7YOAbXVzZQ==",
+          "views": 229,
+          "answers": 5,
+          "askedAt": "2026.12.11"
+        },
+        {
+          "title": "제미나이 3.8 플래시와 메타의 뮤즈 스파크, ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=3010104&docId=495061165&answerNo=1&qb=66mU7YOAbXVzZQ==",
+          "views": 158,
+          "answers": 2,
+          "askedAt": "2026.10.08"
+        }
+      ]
+    },
+    {
+      "id": "b03e8be480b77e37",
+      "urls": [
+        "https://sweetonion1005.tistory.com/entry/2026%EB%85%84-%EA%B5%AD%EA%B0%80%EC%9E%A5%ED%95%99%EA%B8%88-%EC%8B%A0%EC%B2%AD-%EC%9D%BC%EC%A0%95-%EC%84%B1%EC%A0%81-%EA%B8%B0%EC%A4%80-%EC%86%8C%EB%93%9D-%EA%B8%B0%EC%A4%80-%EC%99%84%EB%B2%BD-%EC%A0%95%EB%A6%AC",
+        "https://flameleaf.tistory.com/entry/%EA%B5%AD%EA%B0%80%EC%9E%A5%ED%95%99%EA%B8%88-%EC%8B%A0%EC%B2%AD-%EC%84%B1%EC%A0%81-%EA%B8%B0%EC%A4%80%EA%B3%BC-%EC%86%8C%EB%93%9D%EB%B6%84%EC%9C%84%EB%B3%84-%EC%A7%80%EC%9B%90%EC%95%A1-%EC%B4%9D%EC%A0%95%EB%A6%AC"
+      ],
+      "guide": {
+        "direction": "검색자는 '내 평점이 백분위 80점을 넘나, F가 있으면 어떻게 되나, 미달이면 구제되나'에서 막혀 있다. 고수 글은 일정·소득 기준까지 한 글에 묶어 성적 계산과 미달 구제가 얕다. 직전 학기 백분위·12학점 조건표와 내 성적 대입 계산 예시로 통과 여부를 바로 판정하게 한다.",
+        "searchTargets": [
+          "국가장학금 성적 기준",
+          "국가장학금 성적 미달 구제",
+          "국가장학금 성적 F",
+          "국가장학금 성적장학금 중복"
+        ],
+        "mustInclude": [
+          "직전 학기 백분위 80점 이상 + 12학점 이상 이수 조건표 (확인 필요: 한국장학재단 공고)",
+          "평점 만점(4.5·4.3·4.0)별 80점 환산표 (확인 필요: 한국장학재단 환산 기준)",
+          "F학점을 0점으로 넣은 백분위 계산 예시와 12학점 미달 사례",
+          "성적 미달 시 구제 조건·횟수 (확인 필요: 한국장학재단 규정)",
+          "성적장학금과 중복 수혜 가능 여부 (확인 필요: 재단·학교 장학팀 안내)"
+        ],
+        "mustAvoid": [
+          "누적 총 백분위와 직전 학기 백분위를 혼동해 쓰는 것",
+          "재료 없는 소득분위별 지원 금액을 사실처럼 적는 것",
+          "지난 학기 기준을 2026년 기준처럼 쓰는 것"
+        ],
+        "checkBefore": [
+          "해당 학기 성적 기준·구제 규정: 한국장학재단(kosaf.go.kr) 공고",
+          "학교별 성적 산정(F·재수강·신입·편입 예외): 소속 대학 장학팀 안내"
+        ],
+        "solves": [
+          "80점이 내 평점으로 몇 점인지 모름 → 만점별 환산표와 대입 계산 예시",
+          "F가 있으면 받을 수 있나 → F 0점 반영 계산과 12학점 확인 순서",
+          "성적 미달이면 끝인가 → 구제 조건 체크리스트"
+        ],
+        "actionTitles": [
+          "국가장학금 성적 기준 계산법, 백분위 80점과 12학점 확인하기",
+          "국가장학금 성적 미달 구제 받는 법, F학점 있을 때 체크리스트",
+          "국가장학금 성적장학금 중복 되나? 신청 전 확인할 성적 기준"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "국가장학금 성적 기준",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=110503&docId=490836077&answerNo=5&qb=6rWt6rCA7J6l7ZWZ6riI7ISx7KCB",
+          "views": 3473,
+          "answers": 7,
+          "askedAt": "2025.12.20"
+        },
+        {
+          "title": "국가장학금 성적 받을수있을까요",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=110503&docId=491238015&answerNo=2&qb=6rWt6rCA7J6l7ZWZ6riI7ISx7KCB",
+          "views": 1617,
+          "answers": 5,
+          "askedAt": "2026.01.08"
+        },
+        {
+          "title": "국가장학금 성적 기준",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=110503&docId=491204818&answerNo=2&qb=6rWt6rCA7J6l7ZWZ6riI7ISx7KCB",
+          "views": 1609,
+          "answers": 4,
+          "askedAt": "2026.01.07"
+        }
+      ]
+    },
+    {
+      "id": "12d08e0822f8cdfa",
+      "urls": [
+        "https://chamchi37.tistory.com/entry/%EB%8F%85%EA%B0%90-%EA%B5%AD%EA%B0%80%EC%98%88%EB%B0%A9%EC%A0%91%EC%A2%85-%EC%A7%80%EC%A0%95%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B4%80-%EC%B0%BE%EB%8A%94-%EB%B2%95-2026-2027%EC%A0%88%EA%B8%B0-%EB%8C%80%EC%83%81-%EC%B4%9D%EC%A0%95%EB%A6%AC",
+        "https://daonjoyful.com/free-flu-vaccination-eligibility-hospital-lookup/"
+      ],
+      "guide": {
+        "direction": "검색자는 '내가 무료 대상인가, 어느 병원이 무료 접종 되나, 오늘 가도 되나'에서 막혀 있다. 고수 글은 대상자 나열과 누리집 안내에서 멈춰 접종 시작일·지자체별 차이·방문 전 확인을 한 장으로 못 묶었다. 대상 판정표와 지정의료기관 조회 순서, 방문 전 전화 체크리스트로 헛걸음을 막는다.",
+        "searchTargets": [
+          "독감 국가예방접종"
+        ],
+        "mustInclude": [
+          "무료 대상 판정표: 어린이·임신부·어르신 등 연령·대상별 (확인 필요: 질병관리청 2026-2027 계획)",
+          "대상별 접종 시작일·기간과 1·2회 접종 구분 (확인 필요: 질병관리청 보도자료)",
+          "예방접종도우미 누리집(nip.kdca.go.kr)에서 지정의료기관 조회하는 단계",
+          "지자체별 무료 대상 차이와 보건소 문의 방법 (확인 필요: 거주지 시·군·구 공지)",
+          "방문 전 체크: 신분증·백신 재고·지정 위탁의료기관 여부 전화 확인"
+        ],
+        "mustAvoid": [
+          "2025-2026절기 일정·대상을 올해 기준처럼 쓰는 것",
+          "내과·가정의학과 아무 병원이나 무료라고 단정하는 것(지정 위탁의료기관만 가능)",
+          "특정 병원 이름·전화번호를 확인 없이 적거나, 기저질환자의 접종 가부를 단정하는 것"
+        ],
+        "checkBefore": [
+          "2026-2027절기 대상·일정: 질병관리청 인플루엔자 국가예방접종 지원 계획",
+          "지정의료기관 조회 화면과 절차: nip.kdca.go.kr 실제 화면",
+          "지자체 추가 지원 여부: 거주지 보건소 공지"
+        ],
+        "solves": [
+          "무료 대상이 누구인지 헷갈림 → 연령·대상별 판정표",
+          "어느 병원이 무료인지 모름 → 지정의료기관 조회 순서",
+          "지자체마다 달라 헛걸음 우려 → 방문 전 전화 체크리스트"
+        ],
+        "actionTitles": [
+          "독감 국가예방접종 지정의료기관 조회하는 법, 무료 대상 확인까지",
+          "2026-2027 독감 국가예방접종 대상 확인, 내 동네 병원 찾기",
+          "독감 국가예방접종 병원 방문 전 확인할 것, 무료 접종 체크리스트"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "독감 예방접종 무료 대상자는 누구인가요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=70117&docId=492620319&answerNo=8&qb=64+F6rCQIOq1reqwgOyYiOuwqeygkeyihSDsp4DsoJXsnZjro4zquLDqtIAg7LC+64qU",
+          "views": 1768,
+          "answers": 46,
+          "askedAt": "2026.09.10"
+        },
+        {
+          "title": "A형 독감 백신 무료 접종 대상자는 누구인가....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=70117&docId=493398243&answerNo=7&qb=64+F6rCQIOq1reqwgOyYiOuwqeygkeyihSDsp4DsoJXsnZjro4zquLDqtIAg7LC+64qU",
+          "views": 787,
+          "answers": 9,
+          "askedAt": "2026.09.21"
+        },
+        {
+          "title": "독감 예방접종은 어느 병원에서 맞아도 괜찮....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=70117&docId=495322641&answerNo=10&qb=64+F6rCQIOq1reqwgOyYiOuwqeygkeyihSDsp4DsoJXsnZjro4zquLDqtIAg7LC+64qU",
+          "views": 292,
+          "answers": 12,
+          "askedAt": "2026.10.15"
+        }
+      ]
+    },
+    {
+      "id": "c81487f2c0fa33a5",
+      "urls": [
+        "https://kimboarm92.tistory.com/251",
+        "https://asit.kr/health-insurance-voluntary-continuation-conditions/"
+      ],
+      "guide": {
+        "direction": "검색자는 퇴직 후 첫 지역보험료 고지서를 받고 '2개월'이 언제부터인지, 임의계속가입이 지역보험료보다 나은지 몰라 막혀 있다. 고수 글은 '5가지'와 '확인 순서'를 말하지만 납부기한 기준 날짜 계산과 보험료 비교 방법은 비어 있다. 글 하나로 날짜 계산, 1577-1000 비교 문의, 신청 여부 판단까지 끝나는 체크리스트로 쓴다.",
+        "searchTargets": [
+          "건강보험 임의계속가입 신청",
+          "건강보험 임의계속가입 조건",
+          "건강보험 임의계속가입 기간",
+          "건강보험 임의계속가입 해지"
+        ],
+        "mustInclude": [
+          "신청 기한: 첫 지역보험료 고지서의 납부기한부터 2개월, 날짜 계산 예시표",
+          "임의계속가입 vs 지역가입 보험료 비교 순서: 공단 1577-1000 문의 시 말할 항목",
+          "가입 조건과 직장가입 기간 요건 (확인 필요: 국민건강보험공단 안내·국민건강보험법)",
+          "최대 3년 유지 기간과 만료 후 처리, 중도 해지 가능 여부 (확인 필요: 공단)",
+          "피부양자 자격과 임의계속가입의 관계 (확인 필요: 공단 공지)"
+        ],
+        "mustAvoid": [
+          "'고지서 받은 날'과 '납부기한' 기준을 섞어 신청 기한을 틀리게 쓰는 것",
+          "임의계속가입이 무조건 유리하다고 단정하는 것 (소득·재산에 따라 지역보험료가 더 낮을 수 있음)",
+          "5가지라고 제목에 쓰고 근거 없는 항목을 채우는 것"
+        ],
+        "checkBefore": [
+          "신청 기한 기준과 가입 요건 최신 내용: 국민건강보험공단 공식 안내, 국민건강보험법 조문",
+          "보험료 산정 방식과 해지 가능 조건: 공단 고객센터 1577-1000 또는 공단 홈페이지"
+        ],
+        "solves": [
+          "2개월이 언제까지인지 모른다 → 납부기한 기준 날짜 계산표와 예시 제공",
+          "임의계속가입과 지역보험료 중 뭐가 덜 나오는지 모른다 → 공단 문의 순서와 비교 체크리스트",
+          "아직 고지서 전인데 신청해도 되는지 묻는다 → 신청 가능 시점 정리 (확인 필요: 공단)"
+        ],
+        "actionTitles": [
+          "건강보험 임의계속가입 신청 방법, 첫 고지서 납부기한 2개월 계산법",
+          "건강보험 임의계속가입 조건 확인하고 지역보험료와 비교하는 순서",
+          "건강보험 임의계속가입 기간·해지·피부양자 확인하는 법 정리"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "건강보험 임의계속가입 신청",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100401&docId=493851380&answerNo=2&qb=6rG06rCV67O07ZeY7J6E7J2Y6rOE7IaN6rCA7J6F",
+          "views": 1117,
+          "answers": 9,
+          "askedAt": "2026.06.14"
+        },
+        {
+          "title": "건강보험 임의계속 가입자 조정 가능한지.",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100401&docId=495302222&answerNo=4&qb=6rG06rCV67O07ZeY7J6E7J2Y6rOE7IaN6rCA7J6F",
+          "views": 410,
+          "answers": 7,
+          "askedAt": "2026.10.05"
+        },
+        {
+          "title": "건강보험 임의계속가입 문의",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6100401&docId=496140676&answerNo=3&qb=6rG06rCV67O07ZeY7J6E7J2Y6rOE7IaN6rCA7J6F",
+          "views": 389,
+          "answers": 6,
+          "askedAt": "2026.11.28"
+        }
+      ]
+    },
+    {
+      "id": "d793544ee9886550",
+      "urls": [
+        "https://mozzi-devlog.tistory.com/629"
+      ],
+      "guide": {
+        "direction": "검색자는 DB 이름에 하이픈(-)이 있어 psql 접속이나 SQL 실행에서 구문 오류가 나는 지점에서 막혀 있다. 고수 글은 psql 예제만 보여 주고, 셸 인자로 넘길 때와 SQL 안에서 쓸 때 따옴표 규칙이 다른 점은 안 나눈다. 접속 명령, \\c, CREATE DATABASE 따옴표 처리, 오류 메시지별 원인 표로 끝낸다. 분야가 금융·재테크인데 주제는 개발이니 맞는 카테고리에 게시한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "psql -h 엔드포인트 -U 사용자 -d \"db-name\" 접속 예제 (확인 필요: PostgreSQL 공식 문서)",
+          "접속 후 \\c \"db-name\" 전환과 SQL 안 식별자 큰따옴표 규칙 비교표",
+          "CREATE DATABASE \"my-db\" 처럼 따옴표가 필요한 경우와 불필요한 경우",
+          "RDS 보안그룹·엔드포인트·포트 5432 점검 항목"
+        ],
+        "mustAvoid": [
+          "접속 문제의 원인이 DB 이름이 아니라 보안그룹이나 인증인 경우를 무시하는 것",
+          "비밀번호·엔드포인트 같은 실제 접속 정보를 예제에 노출하는 것"
+        ],
+        "checkBefore": [
+          "하이픈 DB 이름의 인용 규칙: PostgreSQL 공식 문서 식별자 항목과 psql 문서",
+          "RDS 접속 요건: AWS RDS 공식 문서 (보안그룹, 퍼블릭 액세스)"
+        ],
+        "solves": [
+          "하이픈 DB 이름으로 접속이 안 된다 → 셸과 SQL 각각의 따옴표 처리 예제 (자동완성·지식인 근거 없음, 제목 기반)"
+        ],
+        "actionTitles": [
+          "RDS PostgreSQL 접속 시 DB 이름에 대시가 있을 때 psql 접속 방법",
+          "psql 접속 예제: DB 이름 대시(-) 오류 해결하는 따옴표 규칙 정리",
+          "RDS PostgreSQL DB 이름 대시 접속 오류, psql 명령어로 확인하는 법"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "a78a028300367e6c",
+      "urls": [
+        "https://heyjoyworld.com/entry/%EC%9B%94%EA%B8%89%EB%82%A0-%EC%95%88%EB%8F%84%EC%99%80-%EC%84%B1%EA%B3%BC%EA%B8%89-%EB%89%B4%EC%8A%A4-%EC%9A%B8%EC%BB%A5%ED%95%A8-%EC%A4%84%EC%9D%B4%EB%8A%94-%EA%B8%B0%EC%A4%80-%EC%A0%95%EB%A6%AC"
+      ],
+      "guide": {
+        "direction": "자동완성과 관련 지식인 질문이 없어(혈액형 질문은 무관해서 제외) 실제 검색 문제는 확인되지 않는다. 제목으로 보면 성과급 뉴스를 보고 내 월급과 비교해 박탈감을 느끼는 독자가 대상이다. 고수 글은 감정 공감에 머물 가능성이 커서, 내 실수령액·성과급 세전세후·비교 대상 기준을 체크리스트로 정리해 감정 대신 기준을 남기게 쓴다. 쓰기 전 실제 검색어부터 확인한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "내 월급·성과급 점검표: 세전, 세후 실수령, 비교 대상 회사·직급 (확인 필요: 본인 급여명세서)",
+          "성과급 뉴스 수치를 볼 때 확인할 항목: 평균인지 최고인지, 세전인지, 대상 직군 (확인 필요: 원문 기사)",
+          "성과급이 월 실수령에 미치는 세금·4대보험 영향 설명 (확인 필요: 국세청·공단 기준)"
+        ],
+        "mustAvoid": [
+          "특정 기업·직원의 성과급 수치를 출처 없이 인용하는 것",
+          "혈액형·성격 같은 무관한 키워드로 유입을 노리는 것"
+        ],
+        "checkBefore": [
+          "인용할 성과급 뉴스의 수치·대상·날짜: 원문 기사와 해당 기업 공시",
+          "성과급 과세·보험료 반영 방식: 국세청 안내, 국민건강보험공단 공지"
+        ],
+        "solves": [
+          "성과급이 실수령에 얼마나 반영되는지 모른다 → 세전·세후 계산 흐름 설명 (제목 기반, 확인 필요)"
+        ],
+        "actionTitles": [
+          "성과급 뉴스 보고 월급 비교로 힘들 때, 내 기준 확인하는 법",
+          "성과급 기준 정리: 월급날 내 실수령 계산하고 뉴스 숫자 읽는 법"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "혈액형 별로 연애하는 방법등...",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=80101&docId=129361527&answerNo=1&qb=7JuU6riJ64KgIOyViOuPhCDshLHqs7zquIkg7Jq47Lul7ZWoIOykhOydtA==",
+          "views": 4387,
+          "answers": 1,
+          "askedAt": "2011.04.29"
+        }
+      ]
+    },
+    {
+      "id": "e0f8028be73c3420",
+      "urls": [
+        "https://moneyinftong.tistory.com/entry/%EB%8B%A4%EC%9D%8C-%EC%A4%91-KBO-%EA%B3%A8%EB%93%A0%EA%B8%80%EB%9F%AC%EB%B8%8C%EB%A5%BC-%ED%86%B5%EC%82%B0-10%ED%9A%8C-%EC%88%98%EC%83%81%ED%95%B4-%EC%97%AD%EB%8C%80-%EC%B5%9C%EB%8B%A4-%EC%88%98%EC%83%81-%EA%B3%B5%EB%8F%99-1%EC%9C%84%EC%97%90-%EC%98%AC%EB%9D%BC-%EC%9E%88%EB%8A%94-%EC%84%A0%EC%88%98%EB%8A%94"
+      ],
+      "guide": {
+        "direction": "검색자는 퀴즈 보기 중 정답 선수 한 명을 바로 확인하려 하고, 지식인에서도 '최다 보유 선수'를 묻는다. 고수 글은 문제문을 제목으로 복사해 정답·공동 1위 선수·포지션이 한눈에 안 보인다. 첫 문단에 정답을 쓰고 최다 수상 순위표(선수·횟수·포지션·수상 연도)로 끝내게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "정답 선수 이름과 통산 10회 수상 포지션·연도별 내역 (확인 필요: KBO 공식 홈페이지 수상 기록)",
+          "공동 1위 선수 전원 표기와 2위 현역 선수 횟수 비교 (확인 필요: KBO 기록실)",
+          "골든글러브 후보 자격 기준(투수 10승 또는 30세이브 등) 요약 (확인 필요: KBO 규정)",
+          "같은 포지션 연속 수상과 통산 최다를 구분한 정리표",
+          "최신 시즌 수상 반영 여부와 기준 날짜 표기 (확인 필요: 최근 시상식 결과)"
+        ],
+        "mustAvoid": [
+          "메이저리그 골드글러브·사이영상 기록과 KBO 골든글러브 혼동",
+          "현역 선수의 다음 시즌 수상 예측을 사실처럼 단정",
+          "보기 선수 중 오답을 정답처럼 섞어 쓰는 것"
+        ],
+        "checkBefore": [
+          "KBO 공식 홈페이지 골든글러브 역대 수상자 기록에서 횟수와 공동 1위 선수 확인",
+          "최근 시상식 결과로 순위가 바뀌었는지 KBO 공지·기사 확인"
+        ],
+        "solves": [
+          "퀴즈 정답 선수가 누군지 모름 → 첫 문단 정답과 공동 1위 전원 표 제공",
+          "최다 보유 선수와 2위 현역 횟수가 헷갈림 → 횟수·포지션별 순위표로 비교",
+          "후보 기준을 몰라 수상 가능성 판단 불가 → 포지션별 자격 기준 요약"
+        ],
+        "actionTitles": [
+          "KBO 골든글러브 최다 수상 공동 1위 선수 정답과 통산 10회 순위표 확인",
+          "골든글러브 통산 10회 선수는? 역대 최다 수상 순위 비교와 정답 정리",
+          "야구 골든글러브 최다보유선수 확인: 공동 1위 정답과 포지션별 수상 횟수"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "메이져리그 투수중에..",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=10010202&docId=60637604&answerNo=1&qb=64uk7J2MIGtibyDqs6jrk6DquIDrn6zruIwg7Ya17IKwIOyImOyDge2VtA==",
+          "views": 17148,
+          "answers": 2,
+          "askedAt": "2008.05.05"
+        },
+        {
+          "title": "이종범 업적 및 삶",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=1001020208&docId=248748423&answerNo=1&qb=64uk7J2MIGtibyDqs6jrk6DquIDrn6zruIwg7Ya17IKwIOyImOyDge2VtA==",
+          "views": 16437,
+          "answers": 1,
+          "askedAt": "2016.03.25"
+        },
+        {
+          "title": "유격수vs마무리투수",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=10010204&docId=46303208&answerNo=4&qb=64uk7J2MIGtibyDqs6jrk6DquIDrn6zruIwg7Ya17IKwIOyImOyDge2VtA==",
+          "views": 4237,
+          "answers": 4,
+          "askedAt": "2008.09.10"
+        }
+      ]
+    },
+    {
+      "id": "5573220906294cce",
+      "urls": [
+        "https://mingyu2100.tistory.com/873"
+      ],
+      "guide": {
+        "direction": "검색자는 퇴사 후 시간이 지나 '지금도 신고되나, 처벌·이자는 어떻게 되나'에 막혀 있다(퇴사 1년 후 질문 등). 고수 글은 '시효 3년'만 말해 기산일 계산과 신고 순서가 없다. 퇴사일 기준 시효 계산, 진정서 제출 순서, 처벌·이자 정리 체크리스트로 끝내게 한다.",
+        "searchTargets": [
+          "퇴직금 미지급 신고 기간",
+          "퇴직금 미지급 신고",
+          "퇴직금 미지급 처벌",
+          "퇴직금 미지급 이자"
+        ],
+        "mustInclude": [
+          "퇴사일 기준 3년 시효 계산 예시와 근로자퇴직급여 보장법 제10조 근거",
+          "노동청 진정서 제출 순서와 준비 서류(임금대장·근로계약서·통장 내역 등) (확인 필요: 고용노동부)",
+          "형사처벌 수위와 공소시효 5년 구분 (확인 필요: 법령 원문·국가법령정보센터)",
+          "퇴직금 지연이자 적용 조건과 이율 (확인 필요: 근로기준법·시행령)",
+          "주휴수당 미지급 동시 신고 여부와 시효 비교표 (확인 필요: 고용노동부)"
+        ],
+        "mustAvoid": [
+          "민사 소멸시효 3년과 형사 공소시효 5년을 하나로 섞어 단정",
+          "사업주 개인을 특정하거나 신고 후기·결과를 지어내는 것",
+          "개별 사건에 대한 승소·처벌 확정 표현"
+        ],
+        "checkBefore": [
+          "국가법령정보센터에서 근로자퇴직급여 보장법 제10조와 근로기준법 처벌·이자 조항 확인",
+          "고용노동부 민원마당 임금체불 진정 절차와 서류 안내 확인"
+        ],
+        "solves": [
+          "퇴사 1년 지났는데 신고 가능한지 모름 → 퇴사일 기준 시효 계산 예시 제공",
+          "퇴직금 미지급 시 처벌·이자가 궁금함 → 형사처벌·지연이자 조건 정리",
+          "신고 방법을 몰라 막막함 → 진정서 작성부터 제출까지 순서와 서류 목록"
+        ],
+        "actionTitles": [
+          "퇴직금 미지급 신고 기간 확인: 퇴사일 기준 3년 시효 계산하는 법",
+          "퇴직금 미지급 신고하는 법, 노동청 진정서 순서와 처벌·이자 정리",
+          "퇴직금 미지급 처벌과 이자, 신고 기간 안에 확인할 체크리스트"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "주휴,퇴직금 미지급 신고 시효",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60802&docId=489812821&answerNo=1&qb=7Ye07KeB6riIIOuvuOyngOq4iSDsi6Dqs6DquLDqsIQg6raM66asIOyLnO2aqA==",
+          "views": 441,
+          "answers": 3,
+          "askedAt": "2025.10.28"
+        },
+        {
+          "title": "퇴직금 체불 사장님, 노동청에 신고하면 형사....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60802&docId=495732495&answerNo=1&qb=7Ye07KeB6riIIOuvuOyngOq4iSDsi6Dqs6DquLDqsIQg6raM66asIOyLnO2aqA==",
+          "views": 83,
+          "answers": 1,
+          "askedAt": "2026.10.28"
+        },
+        {
+          "title": "불법체류자 퇴직금 미지급시 처벌과 어떻게 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6080401&docId=493202305&answerNo=1&qb=7Ye07KeB6riIIOuvuOyngOq4iSDsi6Dqs6DquLDqsIQg6raM66asIOyLnO2aqA==",
+          "views": 1739,
+          "answers": 6,
+          "askedAt": "2026.04.30"
+        }
+      ]
+    },
+    {
+      "id": "314d4f9bfcecd0f4",
+      "urls": [
+        "https://moduuri1004.tistory.com/11843871"
+      ],
+      "guide": {
+        "direction": "검색자는 공무원이나 기간제 교사가 상금·기부금을 받아도 되는지, 자발적이어도 안 되는지에 막혀 있다. 고수 글은 판례 문장을 제목에 그대로 붙여 누가 무엇을 받을 수 있는지 안 보인다. 받아도 되는 경우와 안 되는 경우를 비교하는 판단표와 확인처 순서로 끝내게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "기부금품 모집 금지와 자발적 기탁 접수 금지의 차이 설명 (확인 필요: 기부금품법 원문)",
+          "받아도 되는 경우·안 되는 경우 판단표: 공개 대회 상금 vs 직무 관련 기부",
+          "인·허가를 조건으로 한 기부금이 문제된 판례 취지 요약 (확인 필요: 대법원 판결 원문)",
+          "기간제 교사 상금 수령 사례에서 소속 기관 확인 절차 (확인 필요: 청탁금지법 유권해석)",
+          "공무원 행동강령상 외부 금품 수수 신고·반환 절차 (확인 필요: 국민권익위원회)"
+        ],
+        "mustAvoid": [
+          "특정 공무원·교사 개인의 위반 여부 추측",
+          "청탁금지법 수수 금지와 기부금품법 모집 금지 혼동",
+          "판례 한 문장을 모든 사례에 적용되는 결론처럼 단정"
+        ],
+        "checkBefore": [
+          "국가법령정보센터에서 기부금품의 모집 및 사용에 관한 법률과 청탁금지법 조문 확인",
+          "국민권익위원회 청탁금지법 유권해석·Q&A에서 상금 수령 사례 확인"
+        ],
+        "solves": [
+          "기간제 교사가 대회 상금을 받아도 되는지 모름 → 공개 대회 상금 판단표와 확인 절차",
+          "자발적 기탁도 금지되는 이유가 이해 안 됨 → 공무 순수성·염결성 취지로 쉽게 풀이",
+          "판례 설명이 어려움 → 인·허가 조건 기부금 사례를 요약 정리"
+        ],
+        "actionTitles": [
+          "공무원 기부금품 모집 금지 기준 확인: 기간제 교사 상금 수령 가능 여부",
+          "공무원 기부금품 접수 금지 판례 쉽게 보기: 받아도 되는지 체크리스트"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "기간제 교사가 노래대회에 나가서 상금 수령 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40601&docId=320277855&answerNo=1&qb=6rO166y07JuQIOq4sOu2gOq4iO2SiCDrqqjsp5HquIjsp4Ag67mE66GdIOyekOuwnOyggQ==",
+          "views": 7005,
+          "answers": 1,
+          "askedAt": "2019.02.02"
+        },
+        {
+          "title": "헌법소원심판",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60218&docId=430647226&answerNo=1&qb=6rO166y07JuQIOq4sOu2gOq4iO2SiCDrqqjsp5HquIjsp4Ag67mE66GdIOyekOuwnOyggQ==",
+          "views": 6360,
+          "answers": 1,
+          "askedAt": "2022.10.18"
+        },
+        {
+          "title": "제권판결 관련 이해가 안됩니다.",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60215&docId=358525506&answerNo=1&qb=6rO166y07JuQIOq4sOu2gOq4iO2SiCDrqqjsp5HquIjsp4Ag67mE66GdIOyekOuwnOyggQ==",
+          "views": 95,
+          "answers": 1,
+          "askedAt": "2020.06.03"
+        }
+      ]
+    },
+    {
+      "id": "95591468cee95e24",
+      "urls": [
+        "https://maruara-story.tistory.com/entry/%EC%9D%B4%EB%A7%88%ED%8A%B8-%EC%A0%9C%EC%A3%BC%EB%AC%BC%EC%82%B0%EC%A0%84-%EC%98%A4%EB%8A%98-12%EC%9B%94-16%EC%9D%BC-%EB%A7%88%EA%B0%90-%EA%B0%90%EA%B7%A4-25kg-9980%EC%9B%90"
+      ],
+      "guide": {
+        "direction": "검색자는 '오늘 마감인지, 얼마에 무엇을 살 수 있는지'를 한 번에 알고 싶어 한다. 고수 글은 제목 한 줄과 같은 정보라 행사 기간, 대상 점포, 결제 조건이 비어 있다. 마감 시각·할인 조건·대상 품목을 표로 묶고 '오늘 가야 하나' 체크리스트로 끝낸다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "행사 기간과 마감일(12월 16일 마감, 점포별 종료 시각은 확인 필요: 이마트 공식 앱·전단)",
+          "감귤 2.5kg 9,980원 가격 조건(카드·회원 할인 적용 여부는 확인 필요: 이마트 행사 안내)",
+          "감귤 외 제주 품목별 가격 비교표(품목·가격은 확인 필요: 이마트 전단)",
+          "온라인(SSG닷컴·이마트몰) 구매 가능 여부와 오프라인 차이(확인 필요: 이마트 앱)"
+        ],
+        "mustAvoid": [
+          "이마트 외 다른 마트의 제주 행사나 지난 행사 가격과 혼동하기",
+          "마감이 지난 뒤에도 '오늘 마감'이라고 둔 채 방치하기"
+        ],
+        "checkBefore": [
+          "행사 기간·가격·한도: 이마트 공식 앱·홈페이지 전단과 행사 공지",
+          "점포별 운영 시간과 재고: 방문할 점포의 이마트 점포 안내"
+        ],
+        "solves": [
+          "오늘 끝나는지 모르겠다 → 마감일과 확인 방법을 글 맨 위에 정리",
+          "감귤 가격이 조건부인지 모르겠다 → 적용 조건과 구매 한도를 표로 정리"
+        ],
+        "actionTitles": [
+          "이마트 제주물산전 12월 16일 마감, 감귤 2.5kg 9,980원 확인",
+          "이마트 제주물산전 오늘 마감 전 감귤 가격 확인하는 법"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "0339197046d62a67",
+      "urls": [
+        "https://jjyiu.tistory.com/entry/%EC%9E%90%EA%B8%B0%EC%A3%BC%EC%8B%9D-%EC%B7%A8%EB%93%9D%ED%95%9C%EB%8F%84-%ED%99%95%EB%8C%80-%EC%A3%BC%EA%B0%80-%ED%9A%A8%EA%B3%BC%EB%8A%94-%EC%96%B4%EB%94%94%EA%B9%8C%EC%A7%80-%ED%99%95%EC%9D%B8%EB%90%90%EB%82%98"
+      ],
+      "guide": {
+        "direction": "검색자는 '자기주식 취득한도'가 무엇이고 늘면 내 주식에 어떤 영향이 있는지 막혀 있다. 지식인에서는 자사주 매입 이유와 주가관리·경영권 방어 개념을 묻는데, 고수 글은 효과 근거를 구분하지 않는다. 한도 규정, 매입·소각 차이, 확인된 효과와 아닌 것을 표로 나눠 판단 기준으로 끝낸다.",
+        "searchTargets": [
+          "자기주식 취득한도"
+        ],
+        "mustInclude": [
+          "자기주식 취득한도 확대 내용과 시행 시점(확인 필요: 금융위원회·법제처 국가법령정보센터)",
+          "취득 후 보유·처분·소각 비교표(소각 시 주식 수 감소 여부)",
+          "주식회사가 자기주식을 사는 이유: 주가관리와 경영권 방어를 나눠 설명",
+          "주가 효과 근거 구분표(확인된 것/불확실한 것, 연구 출처는 확인 필요: 자본시장연구원 등 보고서)",
+          "공시 확인법: 자기주식 취득 결정 공시 위치(DART)"
+        ],
+        "mustAvoid": [
+          "특정 종목의 주가 상승을 보장하는 식의 서술",
+          "자사주 매입과 소각을 같은 효과로 뭉뚱그리기"
+        ],
+        "checkBefore": [
+          "한도 확대 내용과 시행일: 금융위원회 보도자료·국가법령정보센터 상법·자본시장법",
+          "주가 효과 연구 결과: 원문 보고서와 DART 공시"
+        ],
+        "solves": [
+          "자사주 매입을 왜 하는지 모르겠다 → 주가관리·경영권 방어 목적을 구분해 설명",
+          "한도가 늘면 주가가 오르는지 → 확인된 효과와 불확실한 부분을 구분해 정리"
+        ],
+        "actionTitles": [
+          "자기주식 취득한도 확대, 주가 효과 확인된 것과 아닌 것 정리",
+          "자기주식 취득한도 확대 내용 확인하고 공시 조회하는 법",
+          "자기주식 취득한도 확대와 자사주 소각 차이 비교"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "초기본 주식 용어 다알려주세요 ㅠ 아니면 용....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=35712651&answerNo=2&qb=7J6Q6riw7KO87IudIOy3qOuTne2VnCDtmZXrjIAg7KO86rCAIOyWtOuUlA==",
+          "views": 37739,
+          "answers": 4,
+          "askedAt": "2009.09.17"
+        },
+        {
+          "title": "장래직업증권주식",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=248288807&answerNo=1&qb=7J6Q6riw7KO87IudIOy3qOuTne2VnCDtmZXrjIAg7KO86rCAIOyWtOuUlA==",
+          "views": 6222,
+          "answers": 1,
+          "askedAt": "2016.03.19"
+        },
+        {
+          "title": "펀드매니저에대하여",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=241411008&answerNo=1&qb=7J6Q6riw7KO87IudIOy3qOuTne2VnCDtmZXrjIAg7KO86rCAIOyWtOuUlA==",
+          "views": 3991,
+          "answers": 1,
+          "askedAt": "2015.12.26"
+        }
+      ]
+    },
+    {
+      "id": "554fe77215536f0a",
+      "urls": [
+        "https://moneyinftong.tistory.com/entry/%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD-%EC%99%B8%ED%99%94-ATM%EC%97%90%EC%84%9C-%EC%88%98%EB%A0%B9%ED%95%A0-%EC%88%98-%EC%9E%87%EB%8A%94-%ED%86%B5%ED%99%94%EA%B0%80-%EC%95%84%EB%8B%8C-%EA%B2%83%EC%9D%80-%EB%AC%B4%EC%97%87%EC%9D%BC%EA%B9%8C%EC%9A%94"
+      ],
+      "guide": {
+        "direction": "검색자는 인천공항에 외화 ATM이 어디 있고 어떤 통화를 받을 수 있는지, 수수료는 얼마인지에서 막혀 있다. 고수 글은 퀴즈 정답 한 줄이라 터미널별 위치와 수수료가 없다. 정답과 함께 통화·위치·수수료를 표로 정리하고 환전 전 체크리스트로 끝낸다.",
+        "searchTargets": [
+          "인천국제공항 외화atm수수료"
+        ],
+        "mustInclude": [
+          "퀴즈 정답: 수령 가능 통화 목록과 '아닌 통화'(확인 필요: 운영 은행 공식 안내)",
+          "1터미널·2터미널 외화 ATM 위치(확인 필요: 인천국제공항공사·운영 은행 안내)",
+          "외화 ATM 수수료 구조와 일반 해외 인출 1~3% 수수료 비교",
+          "KB국민은행 ATM·37개 통화 안내의 현재 유효 여부(확인 필요: KB국민은행 공지)",
+          "공항 현금 환전은 수수료 우대가 제한되며, 앱 환전 신청 후 수령하는 방법 비교"
+        ],
+        "mustAvoid": [
+          "퀴즈 정답을 은행 확인 없이 단정하기",
+          "공항 외 해외 현지 ATM 수수료와 섞어 설명하기",
+          "토스 등 특정 서비스 조건을 일반 사실처럼 쓰기"
+        ],
+        "checkBefore": [
+          "수령 가능 통화와 수수료: 운영 은행 공식 홈페이지·앱",
+          "터미널별 ATM 위치: 인천국제공항공사 공식 안내"
+        ],
+        "solves": [
+          "외화 ATM에서 어떤 통화가 나오는지 모르겠다 → 통화 목록과 정답을 표로 정리",
+          "공항 환전 수수료를 아끼고 싶다 → 앱 환전·ATM 수수료 비교와 선택 기준 제시"
+        ],
+        "actionTitles": [
+          "인천국제공항 외화 ATM 수령 통화와 수수료 확인하는 법",
+          "인천공항 외화ATM 수수료 비교, 환전 전 확인할 것"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "인천공항에 국민은행ATM기기가 있나요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=9020104&docId=74760328&answerNo=3&qb=7J247LKc6rWt7KCc6rO17ZWtIOyZuO2ZlCBhdG0g7J6H64qUIO2Gte2ZlA==",
+          "views": 35875,
+          "answers": 3,
+          "askedAt": "2008.01.17"
+        },
+        {
+          "title": "토스 외화통장 인천공항 or 현지atm",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=51003&docId=491419116&answerNo=1&qb=7J247LKc6rWt7KCc6rO17ZWtIOyZuO2ZlCBhdG0g7J6H64qUIO2Gte2ZlA==",
+          "views": 1362,
+          "answers": 2,
+          "askedAt": "2026.01.18"
+        },
+        {
+          "title": "인천공항에서 환전할 때, 수수료 아끼는 법 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40107&docId=491189734&answerNo=2&qb=7J247LKc6rWt7KCc6rO17ZWtIOyZuO2ZlCBhdG0g7J6H64qUIO2Gte2ZlA==",
+          "views": 894,
+          "answers": 4,
+          "askedAt": "2026.01.06"
+        }
+      ]
+    },
+    {
+      "id": "c4e7b0b8de0a83ce",
+      "urls": [
+        "https://life.sano.co.kr/%ea%b2%a8%ec%9a%b8-%eb%9d%bc%ec%9a%b4%eb%94%a9-%ed%95%84%ec%88%98-%eb%82%a8%ec%84%b1-%eb%b0%a9%ed%95%9c%eb%aa%a8%ec%9e%90-%ea%b3%a0%eb%a5%b4%eb%8a%94-%eb%b2%95%ea%b3%bc-%eb%82%b4-%eb%8f%88-%ec%a3%bc/"
+      ],
+      "guide": {
+        "direction": "검색자는 겨울 라운딩 때 귀·이마가 시리고 스윙이 불편해질까 걱정하며 모자를 찾는다. 고수 글은 '고르는 법과 추천'이 제목뿐이라 모자 하나에 그치고, 같이 검색되는 장갑·마스크·준비물과 연결하지 못한다. 모자 유형별(귀덮개형·비니·바라클라바) 장단점 비교표와 '라운딩 전 준비물 체크리스트'로 한 글에서 끝내게 한다.",
+        "searchTargets": [
+          "겨울 라운딩 모자",
+          "겨울 라운딩 복장 남성",
+          "겨울 라운딩 준비물",
+          "겨울 라운딩 마스크"
+        ],
+        "mustInclude": [
+          "모자 유형별 비교표: 귀덮개형·비니·바라클라바의 보온, 스윙 방해, 시야 차이",
+          "골프장 착용 규정과 모자 착용 시 스윙 시 주의점 (확인 필요: 이용할 골프장 공지)",
+          "모자·장갑·마스크를 합친 남성 겨울 라운딩 복장 체크리스트",
+          "추천 제품은 소재·가격·구매처를 표로 정리 (확인 필요: 판매처 현재 가격)"
+        ],
+        "mustAvoid": [
+          "'내 돈 주고 샀다' 같은 지어낸 착용 체험담",
+          "여성 복장·간식 등 남성 모자와 무관한 내용으로 글이 흩어지는 것"
+        ],
+        "checkBefore": [
+          "추천할 제품의 소재·사이즈·가격: 판매처 상품 페이지에서 확인",
+          "골프장별 모자·복장 규정: 해당 골프장 공식 공지"
+        ],
+        "solves": [
+          "겨울 라운딩 모자를 뭘 써야 할지 모름 → 유형별 비교표로 선택 기준 제시",
+          "겨울 라운딩 준비물이 막막함 → 모자·장갑·마스크 포함 체크리스트 제공",
+          "남성 겨울 라운딩 복장 조합이 궁금함 → 기온 구간별 조합 예시 제공"
+        ],
+        "actionTitles": [
+          "겨울 라운딩 모자 남성 고르는 법, 귀·이마 체크리스트로 확인하기",
+          "겨울 라운딩 복장 남성 준비물, 모자·장갑·마스크 한 번에 비교",
+          "겨울 라운딩 준비물 확인표: 남성 모자부터 장갑·마스크까지 고르기"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "5eccaaf2c8eff1a8",
+      "urls": [
+        "https://kyunalid.tankyuro.com/entry/%EA%B4%80%EC%A0%88%EC%97%BC-%EC%B4%88%EA%B8%B0%EC%A6%9D%EC%83%81-%EC%95%8C%EC%95%84%EB%B3%B4%EA%B8%B0"
+      ],
+      "guide": {
+        "direction": "검색자는 손가락 마디가 붓고 아팠다 말았다 반복되는데 이게 관절염인지, 어느 병원에 가야 할지 막혀 있다. 고수 글은 '초기증상 알아보기' 수준으로 증상을 나열만 해서 류마티스·퇴행성·외상성이 어떻게 다른지 못 가려 준다. 종류별 증상 비교표와 '이런 경우 진료 받기' 체크리스트로 독자가 자기 증상을 대조하게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "류마티스·퇴행성·외상성 관절염의 초기 증상 비교표 (통증 양상, 붓기, 뻣뻣함, 호발 부위)",
+          "손가락 마디 통증·붓기가 생겼다 없어졌다 반복될 때의 확인 포인트",
+          "증상이 좋아져도 류마티스는 만성질환이라 관리를 멈추면 안 된다는 설명 (확인 필요: 류마티스 학회·병원 자료)",
+          "진료과 안내: 경미하고 특정 관절만 아프면 정형외과, 의심 시 류마티스내과 (확인 필요: 대학병원 안내)",
+          "50대 여성 관절통의 폐경 관련 가능성 언급 여부 (확인 필요: 의료인 답변·학회 자료)"
+        ],
+        "mustAvoid": [
+          "증상만 보고 '관절염이 확실하다'고 진단하는 표현",
+          "특정 영양제·민간요법으로 낫는다는 암시",
+          "류마티스·퇴행성·외상성 관절염을 섞어 하나의 증상으로 서술"
+        ],
+        "checkBefore": [
+          "종류별 초기 증상 설명: 대한류마티스학회·대학병원 건강정보"
+        ],
+        "solves": [
+          "손가락 마디가 붓고 아팠다 말았다 함 → 반복 패턴 체크리스트와 진료 시점 안내",
+          "류마티스·퇴행성·외상성 초기증상이 헷갈림 → 종류별 비교표 제공",
+          "통증이 줄면 병원에 안 가도 되는지 궁금함 → 만성질환 관리 관점의 설명"
+        ],
+        "actionTitles": [
+          "관절염 초기증상 확인하는 법, 류마티스·퇴행성·외상성 구분 비교표",
+          "손가락 마디 붓고 아플 때 관절염 초기증상 체크, 병원 가야 할 기준",
+          "관절염 초기증상 체크리스트: 붓기·뻣뻣함 확인하고 진료과 고르기"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "류마티스 관절염 초기증상이 어떻게 되나요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=7010108&docId=492526181&answerNo=2&qb=6rSA7KCI7Je8IOy0iOq4sOymneyDgQ==",
+          "views": 688,
+          "answers": 2,
+          "askedAt": "2026.03.23"
+        },
+        {
+          "title": "손가락 뼈 통증이 생겼다 없어졌다 하는데 관....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=7010108&docId=491654812&answerNo=2&qb=6rSA7KCI7Je8IOy0iOq4sOymneyDgQ==",
+          "views": 541,
+          "answers": 4,
+          "askedAt": "2026.01.29"
+        },
+        {
+          "title": "외상성 관절염 초기 증상은 무엇인가요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=70106&docId=492636218&answerNo=1&qb=6rSA7KCI7Je8IOy0iOq4sOymneyDgQ==",
+          "views": 426,
+          "answers": 2,
+          "askedAt": "2026.03.24"
+        }
+      ]
+    },
+    {
+      "id": "73f53fe9b02f7a0c",
+      "urls": [
+        "https://moneyinftong.tistory.com/entry/%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90-%EC%8B%9C%EC%84%A4-%EC%98%88%EC%95%BD-%EC%84%9C%EB%B9%84%EC%8A%A4%EC%97%90%EC%84%9C-%EC%98%88%EC%95%BD-%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8A%94-%EB%8C%80%ED%94%BC%EC%86%8C-%EC%A4%91-%EC%A7%80%EB%A6%AC%EC%82%B0-%EB%8C%80%ED%94%BC%EC%86%8C-%EC%8B%9C%EC%84%A4%EC%9D%B4-%EC%95%84%EB%8B%8C-%EA%B3%B3%EC%9D%80"
+      ],
+      "guide": {
+        "direction": "이 제목은 퀴즈 문제 그대로라 검색자는 보기 중 지리산 대피소가 아닌 곳의 정답을 빠르게 찾으려 한다. 고수 글은 질문만 제목에 두고 정답 근거와 예약 방법이 없다. 지리산 대피소 목록과 다른 산 대피소를 표로 대조해 정답을 확정하고, 국립공원 시설 예약 순서까지 붙여 끝내게 한다.",
+        "searchTargets": [
+          "국립공원 시설 예약",
+          "국립공원 시설좋은곳"
+        ],
+        "mustInclude": [
+          "지리산 국립공원 대피소 전체 목록 표 (확인 필요: 국립공원공단 예약 시스템)",
+          "설악산·한라산·덕유산 등 다른 산 대피소와 소속 산을 대조한 표 (확인 필요: 국립공원공단)",
+          "퀴즈 정답과 근거: 보기 중 지리산 소속이 아닌 곳 (확인 필요: 문제 보기 원문과 공단 목록)",
+          "국립공원 시설 예약 신청 순서와 예약 오픈 시점 (확인 필요: 공단 예약 안내)",
+          "대피소 이용 시 샤워시설·식당이 없고 자판기는 카드 결제 가능하다는 안내 (확인 필요: 공단 공지)"
+        ],
+        "mustAvoid": [
+          "제주도 자전거 여행과 한라산 대피소 정보를 지리산 정보와 섞는 것",
+          "예약 오픈일·요금을 옛 기준으로 쓰는 것"
+        ],
+        "checkBefore": [
+          "대피소 소속 산과 운영 현황: 국립공원공단 예약 시스템 공식 페이지"
+        ],
+        "solves": [
+          "지리산 대피소가 아닌 곳이 어딘지 모름 → 목록 대조표와 정답 근거 제시",
+          "국립공원 시설 예약을 어떻게 하는지 모름 → 신청 순서 단계별 정리",
+          "대피소에 샤워·식당이 있는지, 카드 결제가 되는지 궁금함 → 이용 시설 안내 정리"
+        ],
+        "actionTitles": [
+          "국립공원 시설 예약 하는 법, 지리산 대피소 목록과 아닌 곳 확인",
+          "국립공원 시설 예약 가능 대피소 조회, 지리산 대피소 아닌 곳 정리",
+          "지리산 대피소 아닌 곳 찾기: 국립공원 시설 예약 대피소 비교 정리"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "제주도 자전거 여행 질문",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=90112&docId=221755689&answerNo=3&qb=6rWt66a96rO17JuQIOyLnOyEpCDshJzruYTsiqQg64yA7ZS87IaMIOyngOumrOyCsA==",
+          "views": 15625,
+          "answers": 4,
+          "askedAt": "2015.03.30"
+        },
+        {
+          "title": "제주도 자전거여행",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=90112&docId=174943285&answerNo=1&qb=6rWt66a96rO17JuQIOyLnOyEpCDshJzruYTsiqQg64yA7ZS87IaMIOyngOumrOyCsA==",
+          "views": 10948,
+          "answers": 5,
+          "askedAt": "2013.06.19"
+        },
+        {
+          "title": "제주도 올레길 자전거 주행",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=90112&docId=174565319&answerNo=1&qb=6rWt66a96rO17JuQIOyLnOyEpCDshJzruYTsiqQg64yA7ZS87IaMIOyngOumrOyCsA==",
+          "views": 7274,
+          "answers": 3,
+          "askedAt": "2013.06.13"
+        }
+      ]
+    },
+    {
+      "id": "06e0a31eb9f580cd",
+      "urls": [
+        "https://showmethetime.tistory.com/410"
+      ],
+      "guide": {
+        "direction": "검색자는 잔금일에 매도인에게 선수관리비를 줬는데 관리사무소가 또 내라 해서 이중 부담인지 막혀 있다. 고수 제목은 상황만 던지고, 돌려받을 곳이 매도인인지 관리사무소인지를 가르지 못한다. 잔금일 정산 흐름표와 관리사무소에 물을 질문 순서로 끝내 준다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "잔금일 흐름표: 매수인→매도인 지급분과 관리사무소 예치금의 환급·승계 주체 구분 (확인 필요: 관리규약)",
+          "이중 청구 유형 비교: 매도인 정산 완료인데 관리사무소가 매수인에게 1개월분 재예치를 요구하는 경우",
+          "일할 정산 예시: 매도인 7.24까지, 매수인 7.25부터로 나누는 계산 (지식인 질문 사례 기반)",
+          "관리사무소 확인 질문 체크리스트: 예치금 명의, 환급 대상자, 영수증 발급",
+          "장기수선충당금과 선수관리비는 별개 항목으로 나눠 표시 (확인 필요: 관리사무소 고지서)"
+        ],
+        "mustAvoid": [
+          "단지마다 다른 관리규약을 무시하고 '무조건 매도인 몫' 식으로 단정하는 것",
+          "선수관리비와 장기수선충당금, 임대차 보증금 반환을 한 덩어리로 섞는 것"
+        ],
+        "checkBefore": [
+          "해당 단지 관리규약과 예치금 처리 방식: 관리사무소에 문의",
+          "관리비예치금 관련 법령 조항: 국가법령정보센터(공동주택관리법령)"
+        ],
+        "solves": [
+          "매도인에게 냈는데 또 청구됨 → 돈이 오가는 주체를 표로 구분해 누가 누구에게 받는지 정리",
+          "매수인이 관리비 1개월분을 다시 내는 게 맞는지 → 일할 정산 예시와 관리사무소 질문 순서",
+          "장기수선충당금도 같이 정산하는지 → 항목별 구분표"
+        ],
+        "actionTitles": [
+          "선수관리비 정산 매도인에게 냈는데 또 청구될 때 확인하는 순서",
+          "선수관리비 이중 청구 환급받는 법, 관리사무소에 물을 것 정리",
+          "잔금일 선수관리비 정산 계산, 매도인 매수인 몫 나누는 법"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "매매 잔금일에 선수관리비 및 장기수선 충당....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=51002&docId=463151906&answerNo=1&qb=7ISg7IiY6rSA66as67mEIOygleyCsCDrp6Trj4Tsnbgg7LKt6rWs65CQ64uk66m0",
+          "views": 1111,
+          "answers": 1,
+          "askedAt": "2024.01.29"
+        },
+        {
+          "title": "구축 아파트 선수관리비 질문",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40201&docId=475523213&answerNo=2&qb=7ISg7IiY6rSA66as67mEIOygleyCsCDrp6Trj4Tsnbgg7LKt6rWs65CQ64uk66m0",
+          "views": 1058,
+          "answers": 2,
+          "askedAt": "2024.09.21"
+        },
+        {
+          "title": "아파트 관리비에 대해서",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=402&docId=35644350&answerNo=1&qb=7ISg7IiY6rSA66as67mEIOygleyCsCDrp6Trj4Tsnbgg7LKt6rWs65CQ64uk66m0",
+          "views": 742,
+          "answers": 1,
+          "askedAt": "2009.08.25"
+        }
+      ]
+    },
+    {
+      "id": "3d991398d6f6706f",
+      "urls": [
+        "https://beyond-the-story.tistory.com/entry/%EB%A1%9C%EB%B8%94%EB%A1%9D%EC%8A%A4-%EC%98%A4%EB%A5%98-%EC%BD%94%EB%93%9C-266-%EC%97%B0%EA%B2%B0-%EC%8B%9C%EA%B0%84-%EC%B4%88%EA%B3%BC-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95%EF%BD%9C%EC%9D%B8%ED%84%B0%EB%84%B7-%ED%99%95%EC%9D%B8-%EC%88%9C%EC%84%9C"
+      ],
+      "guide": {
+        "direction": "검색자는 인터넷은 되는데 266이 뜨는 이유를 모르고, 자동완성에서 262·267·277·279 등 인접 코드를 연달아 찾아본다. 고수 제목은 266의 인터넷 확인만 다뤄 다른 코드와 구분이 안 된다. 코드별 구분표와 VPN 끄기·폴더 삭제 단계 체크리스트로 끝내 준다.",
+        "searchTargets": [
+          "로블록스 오류코드 267",
+          "로블록스 오류코드 277",
+          "로블록스 오류 279",
+          "로블록스 오류코드 262"
+        ],
+        "mustInclude": [
+          "266 점검 순서: 공유기 재시작, VPN 끄기, 방화벽·백신 예외, 재설치 (확인 필요: Roblox 고객지원)",
+          "인접 코드 비교표: 262·267·277·279·280·288·529·1029 한 줄 뜻 (확인 필요: Roblox 지원센터 오류코드 문서)",
+          "로블록스 폴더 삭제 단계: Windows+R로 %localappdata% 진입 (지식인 답변 사례)",
+          "PC와 모바일 해결법 구분",
+          "서버 점검·장애 여부를 먼저 보는 곳 (확인 필요: Roblox 공식 상태 페이지)"
+        ],
+        "mustAvoid": [
+          "266(시간 초과)과 267 등 다른 코드의 원인을 같은 것으로 섞어 설명하는 것",
+          "비공식 프로그램·계정 정보 입력 사이트 권유",
+          "폴더 삭제 시 경로를 틀리게 안내해 다른 파일을 지우게 하는 것"
+        ],
+        "checkBefore": [
+          "각 코드의 공식 의미와 해결법: Roblox 고객지원 오류코드 문서",
+          "현재 클라이언트 메뉴·설치 경로: 실제 PC 앱에서 확인"
+        ],
+        "solves": [
+          "267·277·279가 뭐가 다른지 모름 → 코드별 구분표로 내 코드 찾기",
+          "로그인 오류 어떡하죠 → VPN 끄기, 폴더 삭제, 재설치 순서 제공",
+          "같은 코드인데 어떤 방법이 먹히는지 모름 → 단계마다 성공 여부 확인법"
+        ],
+        "actionTitles": [
+          "로블록스 오류코드 266 연결 시간 초과 해결, 단계별 확인 순서",
+          "로블록스 오류코드 267 277 279 비교, 내 오류 코드 확인하는 법",
+          "로블록스 접속 오류 VPN 끄고 폴더 삭제하는 법, 266 해결 순서"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "로블록스 로그인 오류 어떡하죠?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=10303&docId=495783939&answerNo=1&qb=66Gc67iU66Gd7Iqk7Jik66WY",
+          "views": 728,
+          "answers": 4,
+          "askedAt": "2026.11.01"
+        },
+        {
+          "title": "로블록스 한국어 채팅 오류",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=208&docId=495506275&answerNo=1&qb=66Gc67iU66Gd7Iqk7Jik66WY",
+          "views": 465,
+          "answers": 3,
+          "askedAt": "2026.10.11"
+        },
+        {
+          "title": "로블록스결제오류",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=213&docId=495490722&answerNo=1&qb=66Gc67iU66Gd7Iqk7Jik66WY",
+          "views": 226,
+          "answers": 2,
+          "askedAt": "2026.10.10"
+        }
+      ]
+    },
+    {
+      "id": "da69afb3a8557ea3",
+      "urls": [
+        "https://wealti.tistory.com/entry/%EC%97%91%EC%85%80-NAME-%EC%98%A4%EB%A5%98%EA%B0%80-%EB%82%A0-%EB%95%8C-%ED%95%A8%EC%88%98%EB%AA%85%C2%B7%EC%A0%95%EC%9D%98%EB%90%9C-%EC%9D%B4%EB%A6%84-%ED%99%95%EC%9D%B8-%EB%B0%A9%EB%B2%95"
+      ],
+      "guide": {
+        "direction": "검색자는 잘 쓰던 IFS가 갑자기 #NAME?으로 바뀌었거나 그 뜻 자체를 모른다. 지식인 답변은 colorcount처럼 엑셀에 없는 함수명이 원인이라 짚는데, 고수 제목은 함수명 확인에 그치고 버전·매크로·이름 정의 분기가 없다. 원인별 체크리스트와 오류 없애는 방법의 구분으로 끝내 준다.",
+        "searchTargets": [
+          "엑셀 name 오류",
+          "엑셀 Name 오류 해결방법",
+          "엑셀 name? 뜻",
+          "엑셀 Name 없애는 법"
+        ],
+        "mustInclude": [
+          "#NAME? 뜻과 원인표: 함수명 오타, 존재하지 않는 함수, 정의되지 않은 이름, 따옴표 누락",
+          "IFS 사례: 구버전 엑셀 미지원 여부 (확인 필요: Microsoft 지원 문서의 지원 버전)",
+          "colorcount 같은 사용자 정의 함수는 내장 함수가 아니며 매크로 파일 열기와 관련 (지식인 답변 사례)",
+          "이름 관리자에서 정의된 이름 확인·삭제 경로 (확인 필요: 실제 엑셀 메뉴)"
+        ],
+        "mustAvoid": [
+          "#REF!, #VALUE! 등 다른 오류와 원인을 섞는 것",
+          "엑셀 버전별 메뉴 위치를 확인 없이 단정하는 것"
+        ],
+        "checkBefore": [
+          "IFS 등 함수의 지원 버전: Microsoft 공식 지원 문서",
+          "이름 관리자 메뉴 위치와 매크로 사용 설정 화면: 실제 엑셀에서 직접 확인"
+        ],
+        "solves": [
+          "IFS가 갑자기 #NAME?으로 뜸 → 버전, 파일 열기 방식, 오타 순으로 분기 체크",
+          "colorcount 같은 함수가 안 먹힘 → 내장 함수와 사용자 정의 함수 구분법",
+          "엑셀 Name 없애는 법 → 정의된 이름 삭제와 오류 표시 숨기기를 나눠 안내"
+        ],
+        "actionTitles": [
+          "엑셀 name 오류 해결방법, #NAME? 뜻과 원인별 확인 순서",
+          "엑셀 IFS 함수 #NAME? 오류 갑자기 뜰 때 확인하는 방법",
+          "엑셀 Name 없애는 법, 정의된 이름 삭제와 오류 숨기기 비교"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "갑자기 IFS 함수가 #NAME? 으로 뜹니다. (여태 잘....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=102020101&docId=407319162&answerNo=1&qb=7JeR7IWAIG5hbWUg7Jik66WYIO2VqOyImOuqhSDsoJXsnZjrkJw=",
+          "views": 327,
+          "answers": 1,
+          "askedAt": "2021.12.15"
+        }
+      ]
+    },
+    {
+      "id": "65f0439ba7d7ae9f",
+      "urls": [
+        "https://comitube.tistory.com/1865"
+      ],
+      "guide": {
+        "direction": "지식인에는 이 주제 질문이 거의 없고(일본 파친코 글 등 무관한 노출이 대부분) 유가 상승이 운송비·가공식품 원가로 번진다는 질문만 맞닿아 있다. 검색자는 '통계는 0.3%인데 마트에선 왜 비싸지?'에서 막힌다. 고수 제목은 이유만 말하므로, 지수 품목 구성과 자주 사는 품목 가격을 표로 비교해 독자가 자기 장바구니 체감을 직접 계산하게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "0.3%가 어느 기관·어느 달 지표인지와 식품 전체인지 가공식품·신선식품인지 구분 (확인 필요: 통계청 소비자물가 보도자료)",
+          "통계 지수와 체감이 갈리는 이유: 품목 가중치, 자주 사는 품목의 가격 변동, 전년 대비 누적 효과",
+          "자주 사는 품목(계란·채소·과일·라면 등) 가격 변동 비교표 (확인 필요: 참가격·KAMIS)",
+          "유가 상승이 운송비·가공식품 제조비에 미치는 경로 요약",
+          "독자 가구 식비로 체감 상승률을 계산하는 단계별 예시"
+        ],
+        "mustAvoid": [
+          "일본 파친코·표현의 자유 등 무관한 지식인 글에 끌려가 주제를 벗어나는 것",
+          "0.3%를 전체 소비자물가 상승률과 혼동해 쓰는 것"
+        ],
+        "checkBefore": [
+          "0.3% 수치의 기준월·대상 범위: 통계청 국가데이터처 소비자물가동향 원문",
+          "품목별 실제 가격: 한국소비자원 참가격, aT KAMIS"
+        ],
+        "solves": [
+          "통계는 낮은데 장바구니는 비싸다 → 품목별 비교표와 가중치 설명으로 차이 이유 제시",
+          "유가 상승이 장바구니에 미치는 영향이 궁금하다 → 운송비·가공식품 원가 경로를 단계별로 정리"
+        ],
+        "actionTitles": [
+          "장바구니 물가 체감물가 차이, 내 식비로 직접 계산해 확인하는 법",
+          "식품물가 상승률 0.3%인데 장바구니는 비싼 이유, 품목별 비교표",
+          "체감물가 계산하는 법: 식품물가 상승률 0.3%와 내 장바구니 비교"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "일본이란 나라.....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=61302&docId=47496770&answerNo=3&qb=7ZWc6rWtIOyLne2SiOusvCDsg4HsirnrpaAg7J6l67CU6rWs64uIIOusvOqwgA==",
+          "views": 109405,
+          "answers": 11,
+          "askedAt": "2004.02.17"
+        },
+        {
+          "title": "일본문화에 대하여....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=61302&docId=53541907&answerNo=2&qb=7ZWc6rWtIOyLne2SiOusvCDsg4HsirnrpaAg7J6l67CU6rWs64uIIOusvOqwgA==",
+          "views": 86727,
+          "answers": 3,
+          "askedAt": "2004.01.26"
+        },
+        {
+          "title": "표현의 자유",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=80101&docId=495646170&answerNo=22&qb=7ZWc6rWtIOyLne2SiOusvCDsg4HsirnrpaAg7J6l67CU6rWs64uIIOusvOqwgA==",
+          "views": 45860,
+          "answers": 22,
+          "askedAt": "2026.12.06"
+        }
+      ]
+    },
+    {
+      "id": "f1262e0f6f55d311",
+      "urls": [
+        "https://life.sano.co.kr/%ed%81%ac%eb%a6%ac%ec%8a%a4%eb%a7%88%ec%8a%a4%ec%84%a0%eb%ac%bc%ec%9d%b8%ed%98%95-%ea%b3%a0%eb%af%bc-%eb%81%9d-%ec%95%84%ec%9d%b4%ea%b0%80-%ec%a7%81%ec%a0%91-%ea%b3%a0%eb%a5%b8-%ed%97%ac%eb%a1%9c/",
+        "https://life.sano.co.kr/%ec%8b%9c%ed%81%ac%eb%a6%bf-%ec%a5%ac%ec%a5%ac-%ec%9d%b8%ed%98%95%ec%9c%bc%eb%a1%9c-%ed%81%ac%eb%a6%ac%ec%8a%a4%eb%a7%88%ec%8a%a4-%ec%84%a0%eb%ac%bc-%ea%b3%a0%eb%af%bc-%eb%81%9d/"
+      ],
+      "guide": {
+        "direction": "지식인 질문은 '초5 여아', '6살 여아 1만원 이하', '8살 인형 브랜드'처럼 나이·예산이 붙어 있어, 검색자는 인형 후기보다 우리 아이에게 맞는 제품 선택에서 막힌다. 고수 글은 한 제품 후기에 그쳐 나이·예산별 비교가 없다. 연령·예산별 비교표와 주문 마감 체크리스트로 독자가 오늘 안에 고르게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "나이별(5~6세·7~8세·초5) 인형 선택 기준 표",
+          "헬로키티·시크릿 쥬쥬·젤리캣 비교: 크기·소재·세탁 가능 여부",
+          "인형과 함께 줄 역할놀이 소품 조합 제안"
+        ],
+        "mustAvoid": [
+          "직접 써 본 것처럼 꾸민 후기나 아이 반응 지어내기"
+        ],
+        "checkBefore": [],
+        "solves": [
+          "초5 여아에게 인형이 괜찮은지 모르겠다 → 나이별 적합도와 대안 선택지 표 제공",
+          "1만원 이하로 뭘 사줄지 고민이다 → 예산 구간별 후보와 고르는 기준 제시"
+        ],
+        "actionTitles": [
+          "크리스마스선물인형 고르는 법, 아이 나이별 인형 비교와 주문 마감 확인",
+          "어린이 크리스마스 선물 인형 추천, 헬로키티·쥬쥬 나이별 비교하기",
+          "헬로키티 인형 크리스마스 선물 고르기, 예산별 체크리스트로 확인"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "어린이크리스마스선물 추천 [순위 알아보기]",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=61303&docId=141799933&answerNo=8&qb=7YGs66as7Iqk66eI7Iqk7ISg66y87J247ZiVIOqzoOuvvCDslYTsnbQg7KeB7KCRIOqzoOuluA==",
+          "views": 39261,
+          "answers": 6,
+          "askedAt": "2026.12.15"
+        },
+        {
+          "title": "크리스마스 선물 ♡",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=13&docId=37416804&answerNo=4&qb=7YGs66as7Iqk66eI7Iqk7ISg66y87J247ZiVIOqzoOuvvCDslYTsnbQg7KeB7KCRIOqzoOuluA==",
+          "views": 1802,
+          "answers": 4,
+          "askedAt": "2006.12.07"
+        },
+        {
+          "title": "초 5 여아 크리스마스 선물 뭐를 줄까요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6010104&docId=490477294&answerNo=2&qb=7YGs66as7Iqk66eI7Iqk7ISg66y87J247ZiVIOqzoOuvvCDslYTsnbQg7KeB7KCRIOqzoOuluA==",
+          "views": 1765,
+          "answers": 8,
+          "askedAt": "2025.11.29"
+        }
+      ]
+    },
+    {
+      "id": "9215f664a6bac194",
+      "urls": [
+        "https://economicslearner-h.tistory.com/287"
+      ],
+      "guide": {
+        "direction": "자동완성은 가격·도수 넣기·후기·삼성/샤오미 비교에 몰려 있고, 지식인은 '실제로 쓸 만한가'와 무게·배터리·발열을 묻는다. 고수 제목은 4가지 기준만 나열하고 실제 모델 수치와 안경 착용자의 도수 문제는 풀지 않는다. 모델별 무게·배터리·가격·도수 지원 비교표와 구매 전 체크리스트로 끝낸다.",
+        "searchTargets": [
+          "삼성 ai 스마트 안경 가격",
+          "ai 스마트 안경 도수 넣기",
+          "ai 스마트 안경 후기",
+          "ai 스마트 안경 추천"
+        ],
+        "mustInclude": [
+          "삼성·샤오미·메타 모델별 무게·배터리 시간·가격 비교표 (확인 필요: 각 사 공식 스펙 페이지)",
+          "도수 렌즈 가능 여부와 비용·절차 (확인 필요: 제조사·안경원 안내)",
+          "카메라 유무에 따른 프라이버시 이슈와 촬영 표시등",
+          "한국 정식 출시 여부와 AS 센터·보증 기간 (확인 필요: 공식 사이트)",
+          "실시간 통역 등 주요 기능의 한국어 지원 범위"
+        ],
+        "mustAvoid": [
+          "공식 사양과 실사용 시간을 혼동해 배터리 시간을 단정하는 것",
+          "출시 전·미확정 모델의 가격을 확정처럼 쓰는 것",
+          "직접 착용한 것처럼 쓰는 1인칭 후기"
+        ],
+        "checkBefore": [
+          "모델별 무게·배터리·가격: 삼성·샤오미·메타 공식 스펙 페이지",
+          "한국 출시 여부와 AS 정책: 공식 사이트·고객센터 공지"
+        ],
+        "solves": [
+          "안경 쓰는데 도수 넣을 수 있는지 모르겠다 → 도수 지원 여부와 절차를 모델별로 표로 정리",
+          "실제로 쓸 만한지 불안하다 → 무게·배터리·발열 기준의 구매 전 체크리스트 제공",
+          "삼성과 샤오미 중 고민된다 → 가격·스펙·AS 비교표 제공"
+        ],
+        "actionTitles": [
+          "삼성 ai 스마트 안경 가격 비교, 구매 전 무게·배터리·AS 확인하는 법",
+          "ai 스마트 안경 도수 넣기 가능한지 확인하고 후기 전 체크할 4가지",
+          "ai 스마트 안경 추천 전 확인: 삼성·샤오미 무게·배터리 비교표"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "스마트 안경의 미래 전망: AI 통합 기술의 발....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=113108&docId=489673875&answerNo=4&qb=YWkg7Iqk66eI7Yq4IOyViOqyvSDqtazrp6Qg66y06rKM",
+          "views": 1266,
+          "answers": 4,
+          "askedAt": "2026.09.21"
+        },
+        {
+          "title": "카메라 없는 메타 AI 안경, 실용적일까요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40703&docId=495361329&answerNo=3&qb=YWkg7Iqk66eI7Yq4IOyViOqyvSDqtazrp6Qg66y06rKM",
+          "views": 631,
+          "answers": 5,
+          "askedAt": "2026.10.02"
+        },
+        {
+          "title": "삼성 스마트안경, 일상에서 얼마나 유용할까....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=113108&docId=492397979&answerNo=1&qb=YWkg7Iqk66eI7Yq4IOyViOqyvSDqtazrp6Qg66y06rKM",
+          "views": 395,
+          "answers": 1,
+          "askedAt": "2026.03.11"
+        }
+      ]
+    },
+    {
+      "id": "a0170f66f7360bb2",
+      "urls": [
+        "https://dailyloglab-369.com/entry/%EC%82%AC%ED%9A%8C%EB%B3%B5%EC%A7%80%EC%82%AC-%EA%B3%BC%EC%A0%9C-%EC%9E%90%EB%A3%8C-%EA%B2%80%EC%83%89-%EC%B6%9C%EC%B2%98%EB%A5%BC-%ED%99%95%EC%9D%B8%ED%95%98%EB%A9%B0-%EC%B0%B8%EA%B3%A0%EB%AC%B8%ED%97%8C-%EB%AA%A8%EC%9C%BC%EA%B8%B0"
+      ],
+      "guide": {
+        "direction": "검색자는 자료를 어디서 구하고 어떻게 써서 어디에 내는지에서 막혀, 지식인에는 대행·카톡 상담 유도 답변만 쌓여 있다. 고수 글은 출처 확인과 참고문헌 모으기까지만 다뤄 작성 순서, AI 사용 한계, 제출 점검이 비어 있다. 주제 정하기→자료 검색→출처 확인→참고문헌 정리→AI 활용 범위→제출 전 체크리스트 순서로 끝내게 하라.",
+        "searchTargets": [
+          "사회복지사 과제 작성방법",
+          "사회복지사 과제 쓰는법",
+          "사회복지사 과제 ai쓰는법",
+          "사회복지사 과제 제출"
+        ],
+        "mustInclude": [
+          "과목별(인간행동과 사회환경 등) 과제 주제 잡는 예시와 소제목 뼈대 표",
+          "출처 신뢰도 비교표: 학술DB·정부기관 통계·복지관 자료 vs 블로그·카페 자료",
+          "참고문헌 표기 예시(도서·논문·웹자료 각 1건씩) (확인 필요: 소속 교육기관 양식)",
+          "제출 전 점검표: 분량·표절 검사·파일 형식·마감 (확인 필요: 소속 교육기관 공지)"
+        ],
+        "mustAvoid": [
+          "과제 대행·자료 판매·카톡 상담으로 유도하는 식의 서술",
+          "AI가 쓴 글이나 타인 자료를 그대로 제출해도 된다는 암시",
+          "학점은행제와 사이버대·학교 과제의 제출 규정을 하나로 뭉뚱그리는 것"
+        ],
+        "checkBefore": [
+          "소속 교육훈련기관의 과제 작성 지침·표절 기준·AI 사용 규정 (해당 기관 학습 공지)",
+          "인용할 통계·법령의 최신 수치와 출처 (통계청·보건복지부 등 원문 사이트)"
+        ],
+        "solves": [
+          "자료는 검색한다고 다 구해지지 않는다 → 신뢰 출처 구분표와 검색 순서 제공",
+          "과제 쓰는법을 모르겠다 → 소제목 뼈대와 단계별 작성 순서 제공"
+        ],
+        "actionTitles": [
+          "사회복지사 과제 작성방법, 참고문헌 출처 확인하고 제출 전 체크하는 법",
+          "사회복지사 과제 ai쓰는법, 초안 활용 후 출처 검증하고 제출하는 방법"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "사회복지사2급 인간행동과 사회환경 과제",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=110311&docId=387845738&answerNo=10&qb=7IKs7ZqM67O17KeA7IKsIOqzvOygnCDsnpDro4wg6rKA7IOJIOy2nOyymA==",
+          "views": 5584,
+          "answers": 10,
+          "askedAt": "2022.03.24"
+        },
+        {
+          "title": "학점은행제 과제 레포트 작성",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=110703&docId=340493322&answerNo=6&qb=7IKs7ZqM67O17KeA7IKsIOqzvOygnCDsnpDro4wg6rKA7IOJIOy2nOyymA==",
+          "views": 2657,
+          "answers": 9,
+          "askedAt": "2020.02.08"
+        },
+        {
+          "title": "학점은행제 과제 레포트 작성관련",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=1107&docId=340336436&answerNo=15&qb=7IKs7ZqM67O17KeA7IKsIOqzvOygnCDsnpDro4wg6rKA7IOJIOy2nOyymA==",
+          "views": 919,
+          "answers": 15,
+          "askedAt": "2020.02.08"
+        }
+      ]
+    },
+    {
+      "id": "68b561dc19c745fc",
+      "urls": [
+        "https://wellsy.tistory.com/entry/%EB%8F%85%EA%B0%90-%EB%B0%B1%EC%8B%A0-%EC%A0%91%EC%A2%85-%EC%8B%9C%EA%B8%B0-%EB%B0%8F-%EB%B6%80%EC%9E%91%EC%9A%A9-%EC%99%84%ED%99%94%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%A0%91%EC%A2%85-%ED%9B%84-%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD-%EA%B8%B0%EC%A4%80",
+        "https://wellsy.tistory.com/entry/%EB%8F%85%EA%B0%90-%EC%98%88%EB%B0%A9%EC%A0%91%EC%A2%85-%EC%8B%9C%EA%B8%B0-2026%EB%85%84-%EB%8C%80%EC%83%81%EB%B3%84-%EB%AC%B4%EB%A3%8C-%EC%9D%BC%EC%A0%95%EA%B3%BC-%EC%A0%91%EC%A2%85-%ED%9B%84-%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD"
+      ],
+      "guide": {
+        "direction": "검색자는 접종 시기, 맞은 날 샤워·해열제 가능 여부, 맞았는데도 걸리는 경우, 가격을 묻는다. 고수 글은 시기와 주의사항을 한 제목에 묶었지만 접종 당일 행동의 가능·불가 구분과 무료 대상·유료 비용 구분이 흐릿하다. 대상별 일정표, 당일·다음날 체크리스트, 병원 문의 기준을 한 글에 담아라.",
+        "searchTargets": [
+          "독감백신접종시기",
+          "독감 백신 접종 후 주의사항",
+          "독감 백신 접종 후 샤워",
+          "독감백신접종가격"
+        ],
+        "mustInclude": [
+          "대상별(어르신·어린이·임신부 등) 무료 접종 대상과 기간 표 (확인 필요: 질병관리청 올해 공지)",
+          "접종 당일·다음날 가능/불가 표: 샤워, 음주, 운동, 해열제 복용",
+          "접종 후 대기시간과 이상반응 시 병원 가야 하는 증상 목록 (확인 필요: 질병관리청)",
+          "접종비·가격이 의료기관마다 다른 이유와 비교 확인 방법 (확인 필요: 해당 병원 문의)",
+          "접종해도 걸릴 수 있는 이유와 중증 예방 효과 설명 (확인 필요: 질병관리청 근거)"
+        ],
+        "mustAvoid": [
+          "접종 후 사망률을 단정하거나 공포를 키우는 서술",
+          "특정 약 복용·병원 방문 여부를 개인에게 단정해 처방처럼 말하기",
+          "예방 효과를 100%처럼 쓰거나 작년 일정을 올해 일정으로 쓰기"
+        ],
+        "checkBefore": [
+          "올해 무료 접종 대상·시작일·종료일 (질병관리청·보건소 공지)",
+          "접종 후 주의사항과 이상반응 기준 (질병관리청 예방접종 안내, 백신 허가사항)",
+          "올해 접종 가격 범위 (지역 병·의원 또는 보건소 공지)"
+        ],
+        "solves": [
+          "독감 접종 후 샤워나 해열제가 되는지 모르겠다 → 당일·다음날 가능/불가 표 제공",
+          "A형 독감 예방접종을 했는데도 걸릴 수 있나 → 예방 효과 범위와 중증 예방 설명 제공",
+          "독감백신 접종 시기와 가격이 헷갈린다 → 대상별 일정·비용 확인 순서 제공"
+        ],
+        "actionTitles": [
+          "독감 백신 접종 후 샤워, 주의사항 시간대별로 확인하는 법",
+          "독감백신접종시기 대상별 무료 일정 확인하고 접종 후 대기시간까지 체크",
+          "독감백신접종가격 비교, 무료 대상 아닌 경우 접종비 확인하는 순서"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "독감예방접종, a형간염2차, b형간염3차 하루에....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=7010107&docId=495608587&answerNo=1&qb=64+F6rCQIOuwseyLoCDsoJHsooUg7JmE7ZmUIOychO2VnA==",
+          "views": 311,
+          "answers": 2,
+          "askedAt": "2026.10.19"
+        },
+        {
+          "title": "A형 독감 예방접종을 했는데도 걸릴 수 있을....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=7010107&docId=490648672&answerNo=2&qb=64+F6rCQIOuwseyLoCDsoJHsooUg7JmE7ZmUIOychO2VnA==",
+          "views": 1200,
+          "answers": 2,
+          "askedAt": "2025.12.08"
+        },
+        {
+          "title": "독감예방접종 후 열, 몸살에 해열제 먹어도 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=70117&docId=493741950&answerNo=2&qb=64+F6rCQIOuwseyLoCDsoJHsooUg7JmE7ZmUIOychO2VnA==",
+          "views": 1163,
+          "answers": 2,
+          "askedAt": "2026.06.09"
+        }
+      ]
+    },
+    {
+      "id": "e8bfa5149b847797",
+      "urls": [
+        "https://lsy7651.tistory.com/entry/rime-ice-sanggodae-formation"
+      ],
+      "guide": {
+        "direction": "자동완성은 원리와 온도뿐이고, 지식인에 나온 '상고대'는 신화 속 상고대(上古代)라 검색 의도와 무관하다. 고수 글은 이유만 풀고 어떤 기온·날씨에 생기는지의 기준이 약하다. 생성 조건 단계별 도식, 눈꽃·서리와 구분하는 표, 산행 전 확인 체크리스트로 마무리하라.",
+        "searchTargets": [
+          "상고대 생기는 원리",
+          "상고대생기는 온도"
+        ],
+        "mustInclude": [
+          "상고대 생성 단계: 수증기·과냉각 물방울이 나뭇가지에 닿아 어는 과정 도식 (확인 필요: 기상청 용어)",
+          "상고대가 생기는 기온·습도·바람 조건 표 (확인 필요: 기상청·국립공원 자료)",
+          "눈꽃·서리·상고대 차이 비교표와 눈이 안 와도 생기는 이유",
+          "겨울 산행 전 기온·안개·바람 확인 체크리스트와 안전 주의점",
+          "상고대를 볼 수 있는 대표 산·시간대 (확인 필요: 국립공원공단·지자체)"
+        ],
+        "mustAvoid": [
+          "신화·역사의 '상고대(上古代)'와 기상 현상 상고대를 혼동하는 서술"
+        ],
+        "checkBefore": [
+          "상고대 정의와 생성 조건 (기상청 기상용어사전·기상학 자료)"
+        ],
+        "solves": [
+          "상고대 생기는 원리가 궁금하다 → 단계별 도식으로 눈 없이 생기는 이유 설명",
+          "상고대생기는 온도를 모르겠다 → 기온·습도·바람 조건표와 산행 전 체크리스트 제공"
+        ],
+        "actionTitles": [
+          "상고대 생기는 온도 확인하는 법, 산행 전 기온·습도·바람 체크표",
+          "상고대 눈꽃 서리 차이 비교, 상고대 생기는 원리로 구분하는 법"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "부산문화재 유형과 무형 내공 20.",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6130104&docId=47808635&answerNo=5&qb=7IOB6rOg64yAIOyDneq4sCDsm5Drpqwg64iI7J20IOyZgOuPhA==",
+          "views": 29854,
+          "answers": 20,
+          "askedAt": "2007.04.06"
+        },
+        {
+          "title": "고구려,백제,신라의건국신화[내공많음]",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6130106&docId=49642948&answerNo=1&qb=7IOB6rOg64yAIOyDneq4sCDsm5Drpqwg64iI7J20IOyZgOuPhA==",
+          "views": 8913,
+          "answers": 5,
+          "askedAt": "2004.03.08"
+        },
+        {
+          "title": "고구려, 백제, 신라의 개국에 얽힌 신화의 내....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6130106&docId=103474790&answerNo=1&qb=7IOB6rOg64yAIOyDneq4sCDsm5Drpqwg64iI7J20IOyZgOuPhA==",
+          "views": 4028,
+          "answers": 1,
+          "askedAt": "2004.09.22"
+        }
+      ]
+    },
+    {
+      "id": "6def243bc730931e",
+      "urls": [
+        "https://life.sano.co.kr/%ec%b4%88%eb%93%b1%ed%95%99%ec%83%9d-%ec%97%ac%ec%9e%90%ec%95%84%ec%9d%b4-%ed%81%ac%eb%a6%ac%ec%8a%a4%eb%a7%88%ec%8a%a4-%ec%84%a0%eb%ac%bc-%ea%b3%a0%eb%af%bc-%eb%81%9d-%ec%9d%b8%ea%b8%b0-%ec%95%84/",
+        "https://life.sano.co.kr/%ec%b4%88%eb%93%b1%ed%95%99%ea%b5%90%ec%97%ac%ed%95%99%ec%83%9d%ec%84%a0%eb%ac%bc-%ea%b3%a0%eb%af%bc-%eb%81%9d-%ec%b6%94%ec%b2%9c-%ec%9d%b8%ea%b8%b0-%ec%95%84%ec%9d%b4%ed%85%9c/"
+      ],
+      "guide": {
+        "direction": "검색자는 초4·초5·초6 여아 선물을 두고 '뭘 사야 할지'와 '예산(4~6만 원 문의)' 사이에서 막혀 있다. 고수 글은 제목만 '고민 끝'이고 학년·예산별 구분이 없어 고르다 이탈한다. 학년×예산 표와 취향 확인 질문 체크리스트로 한 번에 정하게 하라.",
+        "searchTargets": [
+          "초등학생 여자아이 선물 추천",
+          "초등학생 여자아이",
+          "초등학생 여자아이 목둘레"
+        ],
+        "mustInclude": [
+          "학년별(4·5·6학년) 선물 추천 표: 아이템·예산대·고르는 이유",
+          "예산 구간별 비교: 1만 원 이하 / 4~6만 원 (지식인 문의 구간)",
+          "6학년(중학교 진학 전) 전용 선물 칸과 블록·캐릭터류 같은 취향별 칸",
+          "목둘레 관련 검색 대응: 목도리·목폴라 등 사이즈 확인법 (확인 필요: 실제 검색 의도는 검색 결과 상위글에서)"
+        ],
+        "mustAvoid": [
+          "나이·학년 구분 없이 '초등학생 여아' 한 묶음으로 같은 상품 나열",
+          "유치원 6살 선물 질문과 초등 고학년 선물을 섞어 추천하기"
+        ],
+        "checkBefore": [
+          "'초등학생 여자아이 목둘레' 검색 의도: 네이버·구글 상위 결과에서 확인",
+          "추천 상품의 현재 판매가·재고: 쇼핑몰 상품 페이지에서 확인"
+        ],
+        "solves": [
+          "초5 여아에게 뭘 줄지 모름 → 학년별 표와 취향 질문으로 후보를 좁혀 줌",
+          "6살·저학년 선물과 헷갈림 → 학년별로 나눠 고학년 기준을 명확히 제시"
+        ],
+        "actionTitles": [
+          "초등학생 여자아이 선물 추천, 예산별로 고르는 크리스마스 선물 체크리스트",
+          "초등학생 여자아이 선물 추천 학년별 비교, 고르는 순서까지 정리",
+          "초등학생 여자아이 선물 추천 4~6학년별 고르는 법과 예산 비교"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "초등 4학년 여아 크리스마스 선물 추천좀 해....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=50601&docId=407003813&answerNo=2&qb=7LSI65Ox7ZWZ7IOdIOyXrOyekOyVhCDtgazrpqzsiqTrp4jsiqQg7ISg66y8IOqzoOuvvA==",
+          "views": 6659,
+          "answers": 4,
+          "askedAt": "2021.12.11"
+        },
+        {
+          "title": "크리스마스 선물 추천해주세요!",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6130202&docId=490894630&answerNo=3&qb=7LSI65Ox7ZWZ7IOdIOyXrOyekOyVhCDtgazrpqzsiqTrp4jsiqQg7ISg66y8IOqzoOuvvA==",
+          "views": 4345,
+          "answers": 35,
+          "askedAt": "2025.12.20"
+        },
+        {
+          "title": "초 5 여아 크리스마스 선물 뭐를 줄까요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6010104&docId=490477294&answerNo=2&qb=7LSI65Ox7ZWZ7IOdIOyXrOyekOyVhCDtgazrpqzsiqTrp4jsiqQg7ISg66y8IOqzoOuvvA==",
+          "views": 1766,
+          "answers": 8,
+          "askedAt": "2025.11.29"
+        }
+      ]
+    },
+    {
+      "id": "5c0884f257964db7",
+      "urls": [
+        "https://ire-estate.com/%eb%94%94%eb%94%a4%eb%8f%8c%eb%8c%80%ec%b6%9c-%ec%98%a4%ed%94%bc%ec%8a%a4%ed%85%94-%ec%99%9c-%ec%95%88-%eb%90%a0%ea%b9%8c-%ea%b5%ac%ec%9e%85%ec%9e%90%ea%b8%88%c2%b7%eb%8b%b4%eb%b3%b4%eb%8c%80/"
+      ],
+      "guide": {
+        "direction": "검색자는 오피스텔을 사거나 살 예정인데 디딤돌이 되는지, 주택수에 잡히는지 몰라 막혀 있다. 고수 글은 '안 된다'는 결론만 있고 대안 경로가 약하다. 가능 대출을 조건표(오피스텔구입자금, 은행 담보대출)로 비교하고 신청 순서까지 정리하라.",
+        "searchTargets": [
+          "디딤돌대출 오피스텔 주택수",
+          "디딤돌 대출 오피스텔 주거용",
+          "디딤돌 대출 오피스텔 주거용 자산"
+        ],
+        "mustInclude": [
+          "디딤돌 vs 주택기금 오피스텔구입자금 vs 은행 오피스텔담보대출 비교표",
+          "오피스텔 구입자금 신청 가능 시점: 소유권등기접수일로부터 3개월 이내 (확인 필요: 주택도시기금 공식)",
+          "1.5억 이하 오피스텔 기준과 은행 담보대출 LTV 70% 언급 (확인 필요: 기금e든든·은행 공지)",
+          "주거용 오피스텔이 주택수에 포함되는 경우와 아닌 경우 정리 (확인 필요: 국토부·국세청 기준)",
+          "오피스텔 구매 후 디딤돌 전세대출 가능 여부 Q&A (확인 필요: 주택도시기금)"
+        ],
+        "mustAvoid": [
+          "주택 기준·한도·금리를 출처 없이 단정하기",
+          "디딤돌, 보금자리론, 오피스텔구입자금을 같은 상품처럼 섞어 쓰기",
+          "주택수 판단을 세금(양도·취득세)과 대출 심사에서 같은 것처럼 쓰기"
+        ],
+        "checkBefore": [
+          "디딤돌·오피스텔구입자금 대상 주택 정의와 한도: 주택도시기금(nhf.molit.go.kr) 공식 안내",
+          "주택수 포함 기준: 해당 연도 대출 규정·은행 상담, 세금은 국세청 안내"
+        ],
+        "solves": [
+          "오피스텔에 디딤돌이 되는지 모름 → 안 되는 이유와 대안 대출을 표로 정리",
+          "1.5억 미만 오피스텔은 뭘 쓰는지 모름 → 오피스텔구입자금 조건과 신청 시점 안내",
+          "주거용 오피스텔이 주택수에 잡히는지 헷갈림 → 경우별 판단 기준 정리"
+        ],
+        "actionTitles": [
+          "디딤돌대출 오피스텔 안 되는 이유, 오피스텔구입자금 신청 조건 확인",
+          "디딤돌 대출 오피스텔 주택수 포함 여부 확인하는 법과 대안 비교",
+          "오피스텔 구입자금 vs 은행 담보대출 비교, 1.5억 이하 신청 순서"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "오피스텔 구매에 디딤돌대출이 가능한가요?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=4010501&docId=411941945&answerNo=2&qb=65SU65Sk64+M64yA7LacIOyYpO2UvOyKpO2FlCDrkKDquYwg6rWs7J6F7J6Q6riIIOuLtOuztOuMgOy2nA==",
+          "views": 2604,
+          "answers": 6,
+          "askedAt": "2022.02.11"
+        },
+        {
+          "title": "오피스텔 구매 후 디딤돌 전세대출 가능여부",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=4010501&docId=477864847&answerNo=5&qb=65SU65Sk64+M64yA7LacIOyYpO2UvOyKpO2FlCDrkKDquYwg6rWs7J6F7J6Q6riIIOuLtOuztOuMgOy2nA==",
+          "views": 1868,
+          "answers": 6,
+          "askedAt": "2024.11.14"
+        },
+        {
+          "title": "1억5천 미만 오피스텔 디딤돌대출 되나요??",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40105&docId=442013300&answerNo=4&qb=65SU65Sk64+M64yA7LacIOyYpO2UvOyKpO2FlCDrkKDquYwg6rWs7J6F7J6Q6riIIOuLtOuztOuMgOy2nA==",
+          "views": 1539,
+          "answers": 4,
+          "askedAt": "2023.03.20"
+        }
+      ]
+    },
+    {
+      "id": "09249530d4bf9a72",
+      "urls": [
+        "https://www.pchardwarepro.com/guia-completa-para-configurar-el-raton-y-el-panel-tactil-en-windows-11/"
+      ],
+      "guide": {
+        "direction": "스페인어권 사용자는 Windows 11에서 마우스 속도·스크롤·터치패드 제스처 설정 위치를 못 찾거나 터치패드가 작동하지 않아 막힌다. 고수 글은 '완전 가이드'만 내세워 증상별 진입이 약하다. 증상→설정 경로→해결의 체크리스트로 쓰라.",
+        "searchTargets": [],
+        "mustInclude": [
+          "설정 경로 표: Configuración > Bluetooth y dispositivos > Mouse / Panel táctil (확인 필요: Windows 11 스페인어 UI 직접 확인)",
+          "Windows 11 버전별 메뉴 차이 (확인 필요: Microsoft 지원 문서)"
+        ],
+        "mustAvoid": [
+          "Windows 10 메뉴 경로를 Windows 11처럼 쓰기",
+          "스페인·중남미 용어 차이(ratón/mouse, panel táctil/touchpad)를 무시하기"
+        ],
+        "checkBefore": [
+          "메뉴 이름과 경로: Microsoft 공식 지원 문서 스페인어판 및 실제 Windows 11 화면"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "109d54529e4253ed",
+      "urls": [
+        "https://thecheck.co.kr/gyeongnam-kyrgyzstan-medexpo-2027/"
+      ],
+      "guide": {
+        "direction": "참가기업이 막히는 지점은 '2명 가면 항공료가 몇 명분 나오나'와 '나머지 한 명 비용은 누가 내나'다. 고수 글은 제목에서 질문만 던지고 공고문 기준(인원 한도·항목·증빙)을 표로 풀지 않았다. 공고문의 지원 대상·인원·정산 조건을 표로 옮기고, 1인과 2인 출장의 자부담을 비교하는 계산 틀을 주면 이 글에서 끝낼 수 있다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "공고문 속 항공료 지원 인원 기준(기업당 1명인지 여부) 원문 문구 인용 (확인 필요: 경남 지역 주관기관 모집공고)",
+          "항공료 외 지원 항목(부스·통역 등)과 제외 항목 구분 (확인 필요: 공고문)"
+        ],
+        "mustAvoid": [],
+        "checkBefore": [
+          "올해 모집공고문의 지원 인원·항공료 한도·접수 기간 (주관기관 홈페이지 공지)"
+        ],
+        "solves": [
+          "두 명이 가면 항공료가 어떻게 되나 → 공고 기준 인원 한도와 1인·2인 자부담 비교표 제공"
+        ],
+        "actionTitles": [
+          "경남 키르키즈스탄 메디엑스포 항공료 지원 신청 전 확인할 인원 기준"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "f900566d33ed7a08",
+      "urls": [
+        "https://landgumi.com/family-keepsake-inventory/"
+      ],
+      "guide": {
+        "direction": "검색자는 유품을 정리하다 같은 물건 사진이 단톡방에 여러 번 올라와 무엇이 어느 물건인지, 누가 가져가기로 했는지 헷갈리는 상태다. 고수 글은 상황만 제시하고 목록 양식은 주지 않았다. 사진마다 번호를 붙이는 목록표(물건·위치·사진번호·상태·희망자·합의)를 주고 중복 사진을 한 줄로 합치는 방법으로 끝낼 수 있다. (지식인 결과는 코난·영단어라 무관해 근거에서 제외)",
+        "searchTargets": [],
+        "mustInclude": [
+          "복사해 쓸 수 있는 유품 목록표 항목: 번호·물건명·보관 장소·사진 번호·상태·희망자·합의 여부",
+          "단톡방 중복 사진을 한 물건으로 합치는 절차 (사진 번호·촬영 날짜·각도 기록)",
+          "시계·귀금속 등 고가 물건 별도 표기와 감정 필요 여부 표시 칸"
+        ],
+        "mustAvoid": [
+          "특정 유품의 가치 추정이나 가족 구성원 간 소유 다툼을 단정하는 서술",
+          "법적 효력이 있다고 단정하는 표현 (목록은 합의 정리용이지 유언이 아님)",
+          "명탐정 코난 등 동명 키워드와 혼동한 시계 콘텐츠"
+        ],
+        "checkBefore": [
+          "유품 중 금융자산·부동산은 목록과 별도 절차인지 (정부24 안심상속 안내)"
+        ],
+        "solves": [
+          "같은 사진이 여러 번 올라와 헷갈림 → 사진 번호와 물건 번호를 분리한 목록표로 중복 정리"
+        ],
+        "actionTitles": [
+          "유품 목록 양식 만들기, 같은 물건 사진 중복 확인하고 정리하는 법",
+          "유품 정리 목록 작성 체크리스트, 가족 분쟁 줄이는 기록 방법"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "명탐정 코난에 대해서 알려주세요.(내공 100겁....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=130405&docId=179116775&answerNo=2&qb=7Jyg7ZKIIOuqqeuhnSDsnpHshLHrspUg7IaQ66qp7Iuc6rOEIOyCrOynhA==",
+          "views": 114255,
+          "answers": 8,
+          "askedAt": "2013.08.22"
+        },
+        {
+          "title": "중등영단어 공부할수 있는 방법좀 알려주세....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=11080507&docId=155332917&answerNo=2&qb=7Jyg7ZKIIOuqqeuhnSDsnpHshLHrspUg7IaQ66qp7Iuc6rOEIOyCrOynhA==",
+          "views": 37717,
+          "answers": 5,
+          "askedAt": "2012.07.25"
+        }
+      ]
+    },
+    {
+      "id": "1e9c8add095398cd",
+      "urls": [
+        "https://thecheck.co.kr/shanghai-east-china-fair-consumer-export-2027/"
+      ],
+      "guide": {
+        "direction": "신청 기업이 막히는 지점은 '한 곳(한 기관)에만 내면 접수가 완료되는지, 추가 접수처나 별도 절차가 있는지'다. 고수 글은 제목에서 질문만 던지고 접수 경로와 완료 확인법을 짚지 않았다. 공고문의 주관·접수·확정 단계를 순서도로 정리하고 접수 완료 확인 체크리스트를 주면 이 글에서 끝낼 수 있다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "공고문의 접수처와 중복 신청 여부 원문 문구 (확인 필요: 주관기관 모집공고)",
+          "신청 단계 순서: 접수 → 서류 확인 → 선정 → 참가 확정 (확인 필요: 공고문)",
+          "접수 마감일과 제출 서류 목록 표 (확인 필요: 공고문)",
+          "접수 완료를 확인하는 방법과 문의처 (확인 필요: 주관기관 담당 부서)"
+        ],
+        "mustAvoid": [
+          "공고에 없는 '한 곳만 신청하면 끝난다'는 단정"
+        ],
+        "checkBefore": [
+          "올해 모집공고의 접수처·마감일·제출 서류 (주관기관 홈페이지 공지)",
+          "중복 접수 필요 여부와 접수 확인 방식 (주관기관 담당자 문의)"
+        ],
+        "solves": [
+          "한 곳만 신청해도 되는지 모름 → 공고 기준 접수처와 추가 절차 여부를 순서도로 정리",
+          "접수가 됐는지 확인이 안 됨 → 접수 완료 확인 체크리스트와 문의 방법 제공"
+        ],
+        "actionTitles": [
+          "상하이 화동교역회 수출컨소시엄 신청 방법, 중복 접수 여부 확인",
+          "상하이 화동교역회 수출컨소시엄 접수 확인하는 법과 신청 순서",
+          "화동교역회 수출컨소시엄 신청 전 체크리스트, 접수 완료 조회 방법"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "2582769ea86ad1de",
+      "urls": [
+        "https://muhanloop.tistory.com/3120"
+      ],
+      "guide": {
+        "direction": "검색자는 명소 목록보다 '몇 시에 도착해 어디에 주차하고 어디서 잘지'에서 막힌다(간절곶 주차·사진 시간대·숙소 질문). 고수 글은 명소 나열뿐이라 일출 시각·이동·숙소가 빠져 있고, 제목도 2026년 기준이라 올해 연말엔 2027년 새해 기준으로 새로 써야 한다. 지역(서울·인천·강릉·울산)별 일출 시각, 도착 권장 시각, 주차, 숙소를 한 표로 묶어 끝내게 하라.",
+        "searchTargets": [
+          "새해 해돋이 시간",
+          "새해 해돋이 명소",
+          "새해 해돋이 숙소",
+          "새해 해돋이 서울"
+        ],
+        "mustInclude": [
+          "지역별 새해 첫날 일출 시각 비교표: 간절곶·정동진·서울·인천 (확인 필요: 한국천문연구원 월별 일출·일몰 정보)",
+          "간절곶 해맞이 광장 인근 주차장 위치와 혼잡 대비 도착 권장 시각 (확인 필요: 울주군청 공지)",
+          "정동진·강릉 방면 숙소·호텔 예약 시기와 대안 (확인 필요: 강릉시 공지, 예약 플랫폼)",
+          "서울·인천에서 갈 수 있는 해돋이 명소와 등산형 코스 구분",
+          "해돋이 행사 개최 여부·통제 구간 (확인 필요: 각 지자체 공식 공지)"
+        ],
+        "mustAvoid": [
+          "작년(2026년 새해) 일출 시각과 행사 정보를 올해 것처럼 쓰는 것",
+          "간절곶 등 지역별 일출 시각을 근거 없이 단정하거나 다른 지역과 혼동",
+          "지식인 후기에 나온 숙소 체험 내용을 내가 다녀온 것처럼 쓰는 것"
+        ],
+        "checkBefore": [
+          "새해 첫날 지역별 일출 시각: 한국천문연구원 천문우주지식정보",
+          "해맞이 행사 개최·주차 통제·진입로 안내: 울주군·강릉시 등 해당 지자체 공식 공지"
+        ],
+        "solves": [
+          "간절곶 주차·교통이 막막함 → 주차장 위치와 도착 권장 시각을 체크리스트로 제공",
+          "일출 사진 찍기 좋은 시간대를 모름 → 일출 시각 기준 전후 시간 계획표 제공",
+          "해돋이 숙소·호텔 선택이 어려움 → 지역별 숙소 예약 체크표 제공"
+        ],
+        "actionTitles": [
+          "새해 해돋이 시간 확인, 간절곶·정동진 일출 시각 비교표",
+          "새해 해돋이 숙소 예약 전 확인할 것, 강릉·울산 비교",
+          "새해 해돋이 서울 근교 명소 고르는 법, 등산·차량 비교"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "해돋이 보러가기 좋은곳",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=80107&docId=164017312&answerNo=5&qb=7IOI7ZW0IO2VtOuPiyDrqoXshowgdG9wIOqwhOygiOqztg==",
+          "views": 7730,
+          "answers": 6,
+          "askedAt": "2012.12.30"
+        },
+        {
+          "title": "울주 간절곶 해돋이 명소에서 꼭 알아야 할 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=90105&docId=490551454&answerNo=2&qb=7IOI7ZW0IO2VtOuPiyDrqoXshowgdG9wIOqwhOygiOqztg==",
+          "views": 279,
+          "answers": 9,
+          "askedAt": "2025.12.04"
+        },
+        {
+          "title": "간절곶 일출 명소에서 사진 찍기 좋은 시간대....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=31402&docId=490728419&answerNo=1&qb=7IOI7ZW0IO2VtOuPiyDrqoXshowgdG9wIOqwhOygiOqztg==",
+          "views": 122,
+          "answers": 5,
+          "askedAt": "2025.12.13"
+        }
+      ]
+    },
+    {
+      "id": "87c052685f06092b",
+      "urls": [
+        "https://sungwook100djr.tistory.com/625"
+      ],
+      "guide": {
+        "direction": "서울 집값을 검색하는 사람은 '지금 서울이 오르는지 내리는지, 대안이 어디인지'에서 막히고, 지식인에는 남양주 아파트 vs 서울 빌라(중랑구) 비교 질문이 실제로 있다. 고수 글은 79.6% 급증 수치만 반복하고 어느 시점·어느 기준인지, 그래서 얼마 차이인지를 풀지 못했다. 서울 대비 남양주의 가격·교통·경매 낙찰 기준을 비교표로 만들고 판단 순서를 체크리스트로 주어라.",
+        "searchTargets": [
+          "서울 집값",
+          "서울 집값 싼 곳 순위",
+          "서울 집값 전망",
+          "서울 집값 상승률"
+        ],
+        "mustInclude": [
+          "79.6% 증가의 출처·집계 기간·기준(서울 거주자의 남양주 매입 건수인지) (확인 필요: 원문 기사, 한국부동산원·법원 통계)",
+          "서울 구별 vs 남양주 평균 매매가 비교표 (확인 필요: 한국부동산원 R-ONE, 국토부 실거래가)",
+          "남양주 아파트 vs 서울 외곽(중랑구) 빌라 선택 기준: 가격·교통·환금성",
+          "남양주 경매 낙찰가율·응찰자 수 추이 (확인 필요: 법원경매정보, 원문 기사)",
+          "서울 집값 싼 곳 순위를 볼 때 기준 시점과 면적 기준 명시"
+        ],
+        "mustAvoid": [
+          "특정 단지·지역을 오른다고 단정하는 투자 권유",
+          "지식인에 섞인 사주·운세 답변을 근거로 남양주를 추천하는 것",
+          "한 달 통계를 장기 추세처럼 쓰거나 서울·경기 통계 기준을 혼동"
+        ],
+        "checkBefore": [
+          "79.6% 수치의 원문 기사와 인용 통계 기관·기간: 기사 본문, 한국부동산원 통계",
+          "남양주·서울 실거래가와 경매 낙찰가율: 국토부 실거래가 공개시스템, 법원경매정보"
+        ],
+        "solves": [
+          "남양주 아파트와 서울 빌라(중랑구) 중 무엇이 나은지 모름 → 가격·교통·환금성 비교표 제공",
+          "서울 집값 싼 곳 순위가 궁금함 → 기준 시점을 명시한 구별 비교와 대안 지역 정리",
+          "서울 집값이 오를지 내릴지 불안함 → 상승·하락 지표를 보는 순서 체크리스트 제공"
+        ],
+        "actionTitles": [
+          "서울 집값 싼 곳 순위 확인, 남양주와 가격 비교하는 법",
+          "서울 집값 전망 볼 때 확인할 지표, 남양주 이동 판단 순서",
+          "남양주 vs 서울 빌라 비교, 서울 집값 부담 줄이는 선택법"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "간절히 부탁드립니다 80 8. 11 양력 여자 9시생",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=31501&docId=248736654&answerNo=1&qb=7ISc7Jq4IOynkeqwkiDsp4DsuZwg7IKs656M65OkIOuCqOyWkeyjvA==",
+          "views": 12929,
+          "answers": 1,
+          "askedAt": "2016.03.25"
+        },
+        {
+          "title": "풀이 부탁드려요ㅎㅎ 1985년 음력",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=31501&docId=304721632&answerNo=1&qb=7ISc7Jq4IOynkeqwkiDsp4DsuZwg7IKs656M65OkIOuCqOyWkeyjvA==",
+          "views": 11980,
+          "answers": 1,
+          "askedAt": "2018.07.02"
+        },
+        {
+          "title": "남양주 아파트 vs 서울 빌라(중랑구)",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=402&docId=254356094&answerNo=1&qb=7ISc7Jq4IOynkeqwkiDsp4DsuZwg7IKs656M65OkIOuCqOyWkeyjvA==",
+          "views": 7952,
+          "answers": 6,
+          "askedAt": "2016.06.13"
+        }
+      ]
+    },
+    {
+      "id": "4918f4915aa90696",
+      "urls": [
+        "https://living-master.tistory.com/entry/window-frame-mold-dust-cleaning-20min-guide-2026"
+      ],
+      "guide": {
+        "direction": "검색자는 곰팡이를 지웠는데 다시 생기는 것, 레일 틈새 먼지가 안 닦이는 것, 락스를 어디까지 써도 되는지에서 막힌다. 고수 글은 20분 순서만 있고 곰팡이 종류(실리콘·고무패킹·레일)별 제거제 선택과 재발 방지(결로·완전 건조)가 빠져 있다. 청소 전 준비, 부위별 도구, 락스 사용 주의, 건조·방지 단계를 시간순 체크리스트로 줘라.",
+        "searchTargets": [
+          "창틀 곰팡이 제거",
+          "창틀 곰팡이 락스",
+          "창틀 곰팡이 방지",
+          "창틀 곰팡이 테이프"
+        ],
+        "mustInclude": [
+          "20분 순서표: 먼지 제거 → 곰팡이 제거 → 닦기 → 완전 건조, 단계별 소요 시간",
+          "부위별 도구: 레일 틈새는 틈새솔·나무젓가락+물티슈, 실리콘 곰팡이는 락스",
+          "락스 사용 주의: 장갑·환기·산성 세제 혼합 금지·창틀 소재 변색 가능성 (확인 필요: 제품 라벨, 제조사 안내)",
+          "창틀 곰팡이 테이프와 다이소 제품 비교: 용도, 효과 한계 (확인 필요: 제품 설명서)",
+          "재발 방지: 결로 원인과 청소 후 완전 건조, 환기 습관"
+        ],
+        "mustAvoid": [
+          "락스와 산성 세제를 함께 쓰라는 식의 위험한 조합 안내",
+          "모든 창틀 소재에 락스를 쓰라고 단정(소재 변색·부식 가능성 무시)"
+        ],
+        "checkBefore": [
+          "락스·곰팡이 제거제 혼합 금지와 사용 방법: 제품 라벨, 제조사 안전 안내",
+          "다이소 곰팡이 제거 테이프·제거제 실제 판매 여부와 용도: 다이소몰·제품 설명서"
+        ],
+        "solves": [
+          "곰팡이를 지워도 다시 생김 → 결로 원인과 완전 건조·방지 단계 제공",
+          "레일 틈새 먼지가 안 닦임 → 틈새솔·나무젓가락+물티슈 부위별 순서 제공",
+          "실리콘 곰팡이에 락스를 어떻게 쓰는지 모름 → 장갑·환기 포함 사용 순서 제공"
+        ],
+        "actionTitles": [
+          "창틀 곰팡이 방지하는 법, 청소 후 건조·결로 확인 순서",
+          "창틀 곰팡이 테이프·다이소 제거제 비교, 레일 청소 순서"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "입주 청소!!",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=80901&docId=491429576&answerNo=3&qb=7LC97YuAIOqzsO2MoSDrqLzsp4Ag7LKt7IaMIOugiOydvA==",
+          "views": 2646,
+          "answers": 15,
+          "askedAt": "2026.01.18"
+        },
+        {
+          "title": "창틀 및 방충망 청소?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=80901&docId=493447860&answerNo=2&qb=7LC97YuAIOqzsO2MoSDrqLzsp4Ag7LKt7IaMIOugiOydvA==",
+          "views": 488,
+          "answers": 5,
+          "askedAt": "2026.06.09"
+        },
+        {
+          "title": "아파트 방충망, 안 떼고 청소하는 효과적인 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=111603&docId=494179755&answerNo=1&qb=7LC97YuAIOqzsO2MoSDrqLzsp4Ag7LKt7IaMIOugiOydvA==",
+          "views": 374,
+          "answers": 2,
+          "askedAt": "2026.07.06"
+        }
+      ]
+    },
+    {
+      "id": "3840a3b6db68d2d4",
+      "urls": [
+        "https://www.bluerev.co.kr/reckless-driving-road-rage-penalty/"
+      ],
+      "guide": {
+        "direction": "지식인 질문은 '내 행동이 난폭운전인지 보복운전(특수협박)인지', '신고 연락을 받았는데 어떤 혐의가 적용되나'에 몰려 있다. 고수 글은 형량(1년 이하 vs 7년 이하)만 나열해 어떤 행동이 어느 쪽인지는 못 가른다. 행동 → 적용 혐의 → 형량 → 신고 연락을 받았을 때의 순서를 한 표와 체크리스트로 끝내라.",
+        "searchTargets": [],
+        "mustInclude": [
+          "난폭운전 vs 보복운전 비교표: 대상 특정 여부·고의성·적용 법(도로교통법/형법 제284조)·형량",
+          "난폭운전 성립 요건: 둘 이상 위반을 연달아 하거나 반복해 위협·위해를 준 경우 (조문 확인 필요: 도로교통법 제46조의3)",
+          "특수협박 법정형: 7년 이하 징역, 10년 이하 자격정지 또는 벌금형 (벌금 상한 확인 필요: 법제처)",
+          "신고 연락을 받았을 때 순서: 사실관계 정리·블랙박스 보존·변호사 상담 (확인 필요: 경찰 안내)"
+        ],
+        "mustAvoid": [
+          "단순 협박(3년 이하 징역, 500만원 이하 벌금)과 특수협박 형량 혼동"
+        ],
+        "checkBefore": [
+          "도로교통법 제46조의3 및 형법 제284조 조문·형량: 국가법령정보센터(law.go.kr)",
+          "난폭운전·보복운전 구분 기준과 최근 판례: 경찰청 안내, 대법원 판례"
+        ],
+        "solves": [
+          "내 행동이 난폭운전인지 보복운전인지 모름 → 행동별 적용 혐의 비교표로 구분",
+          "보복운전(특수협박) 신고 연락을 받음 → 연락 후 확인·준비 순서 체크리스트 제공",
+          "난폭 1년 이하 vs 특수협박 7년 이하 헷갈림 → 법·형량 나란히 정리"
+        ],
+        "actionTitles": [
+          "난폭운전 보복운전 차이, 특수협박 적용 기준 확인하는 법 총정리",
+          "난폭운전 1년 이하 징역 vs 보복운전 7년 이하, 비교표로 구분하기",
+          "보복운전 특수협박 신고 연락 받았을 때 대처 순서 확인하기"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "보복운전 및 특수협박 성립",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=602060204&docId=495044710&answerNo=7&qb=64Kc7Y+t7Jq07KCEIOydtO2VmCDsp5Xsl60g67O067O17Jq07KCEIO2KueyImO2YkeuwlQ==",
+          "views": 489,
+          "answers": 8,
+          "askedAt": "2026.09.06"
+        },
+        {
+          "title": "위협운전, 보복운전, 난폭운전 신고 및 고소 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6020602&docId=488179594&answerNo=5&qb=64Kc7Y+t7Jq07KCEIOydtO2VmCDsp5Xsl60g67O067O17Jq07KCEIO2KueyImO2YkeuwlQ==",
+          "views": 2453,
+          "answers": 5,
+          "askedAt": "2026.02.26"
+        },
+        {
+          "title": "보복운전(특수협박) 신고 연락을 받았습니다.....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=6020602&docId=496166876&answerNo=15&qb=64Kc7Y+t7Jq07KCEIOydtO2VmCDsp5Xsl60g67O067O17Jq07KCEIO2KueyImO2YkeuwlQ==",
+          "views": 1146,
+          "answers": 16,
+          "askedAt": "2026.12.09"
+        }
+      ]
+    },
+    {
+      "id": "b048cf7935c707f0",
+      "urls": [
+        "https://esim.holafly.com/reviews/bytesim-vs-holafly/",
+        "https://esim.holafly.com/reviews/jetpac-vs-holafly/",
+        "https://esim.holafly.com/reviews/holafly-vs-esimy/",
+        "https://esim.holafly.com/reviews/holafly-vs-saily-vs-airalo/"
+      ],
+      "guide": {
+        "direction": "고수 글들은 'A vs Holafly' 제목만 바꿔 쓴 같은 틀이라 어느 상황에 어느 쪽이 맞는지 결론이 흐리다. 검색자는 ByteSIM·Holafly 중 내 여행(국가·기간·데이터량)에 무엇이 맞는지 정하려 한다. 여행 유형별 선택표와 설치 전 체크리스트로 '이 경우엔 이쪽'을 확정해 줘라.",
+        "searchTargets": [],
+        "mustInclude": [
+          "ByteSIM·Holafly 요금제 비교표: 데이터 방식(무제한/용량제)·기간·가격 (확인 필요: 각 공식 사이트)",
+          "설치 전 체크리스트: eSIM 지원 기기, 잠금 해제 여부, 출국 전 설치 시점"
+        ],
+        "mustAvoid": [],
+        "checkBefore": [
+          "ByteSIM·Holafly 최신 요금·약관·지원국: 각 공식 사이트",
+          "내 기기의 eSIM 지원 여부: 제조사 공식 안내"
+        ],
+        "solves": [
+          "ByteSIM과 Holafly 중 무엇을 살지 모름 → 여행 유형별 선택표로 결정"
+        ],
+        "actionTitles": [
+          "ByteSIM vs Holafly 여행 eSIM 비교, 내 여행에 맞는 쪽 고르는 법",
+          "여행 eSIM 비교 2026: ByteSIM·Holafly 요금과 설치 전 확인할 것",
+          "Holafly eSIM 비교 2026 — 일정·데이터별로 고르는 체크리스트"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "ab70030c5fe6b247",
+      "urls": [
+        "https://www.bluerev.co.kr/assault-on-driver-in-operation/"
+      ],
+      "guide": {
+        "direction": "검색자는 버스·택시에서 기사를 건드리면 어떤 처벌을 받는지, 정차 중에도 해당되는지에서 막힌다. 고수 제목은 형량만 나열해 '운행 중'의 범위(정차·승객 승하차 중)와 일반 폭행과의 차이가 비어 있다. 주행·정차·상해 상황별 표 하나로 적용 여부를 바로 확인하게 한다.",
+        "searchTargets": [
+          "운행중인 버스",
+          "운행중인기차보는법"
+        ],
+        "mustInclude": [
+          "상황별 처벌 표: 폭행·협박 5년 이하 징역, 상해 3년 이상 (사망 시 형량은 확인 필요: 법제처 국가법령정보센터)",
+          "정차 중 택시·버스도 포함된다는 개정 내용과 시행일 (확인 필요: 법제처·국회 의안정보)",
+          "근거 조문 번호와 일반 폭행죄와의 형량 차이 비교 (확인 필요: 특정범죄 가중처벌법 원문)",
+          "'운행중인기차보는법' 검색자를 위한 한 줄 구분: 열차 실시간 조회는 이 글 주제가 아님을 안내"
+        ],
+        "mustAvoid": [
+          "기차 실시간 운행 조회 검색어에 낚여 법 내용과 무관한 열차 정보로 본문을 채우는 것",
+          "'정차 중도 무조건 처벌'처럼 적용 조건을 생략한 단정 표현",
+          "실제 폭행 사건 당사자를 특정하거나 사건을 추측하는 서술"
+        ],
+        "checkBefore": [
+          "정차 중 포함 및 형량 수치: 입법 보도자료 또는 원문 기사"
+        ],
+        "solves": [
+          "버스가 서 있을 때 때려도 되는지 헷갈림 → 주행·정차·승하차 상황별 적용 여부 표로 정리",
+          "폭행과 상해의 형량 차이를 모름 → 5년 이하·3년 이상 기준을 한 표에서 비교"
+        ],
+        "actionTitles": [
+          "운행중인 버스 운전자 폭행 처벌, 정차 중도 해당? 형량 상황별 표로 확인",
+          "운행중인 버스 기사 폭행·협박 처벌 기준 확인하는 법, 정차 중 적용까지",
+          "택시·버스 운전자 폭행 신고하는 법과 5년 이하 징역 적용 조건 정리"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "d61cb944f0308945",
+      "urls": [
+        "https://yeon0720.tistory.com/entry/2027-%EC%A0%95%EC%8B%9C-%EA%B0%80%C2%B7%EB%82%98%C2%B7%EB%8B%A4%EA%B5%B0-%EB%8C%80%ED%95%99%EB%B3%84-%EB%AA%A8%EC%A7%91%EA%B5%B0-%EC%B4%9D%EC%A0%95%EB%A6%AC%EF%BD%9C%EC%A7%80%EA%B1%B0%EA%B5%AD-%EC%9B%90%EC%84%9C-3%EC%9E%A5-%EC%A7%80%EC%9B%90%EC%A0%84%EB%9E%B5",
+        "https://yeon0720.tistory.com/entry/2027-%EC%A0%95%EC%8B%9C-%EA%B0%80%C2%B7%EB%82%98%C2%B7%EB%8B%A4%EA%B5%B0-%EB%8C%80%ED%95%99%EB%B3%84-%EB%AA%A8%EC%A7%91%EA%B5%B0-%EC%B4%9D%EC%A0%95%EB%A6%AC%EF%BD%9C%EC%84%9C%EC%97%B0%EA%B3%A0%C2%B7%EC%84%9C%EC%84%B1%ED%95%9C%C2%B7%EC%A4%91%EA%B2%BD%EC%99%B8%EC%8B%9C-%EC%9B%90%EC%84%9C-3%EC%9E%A5-%EC%A7%80%EC%9B%90%EC%A0%84%EB%9E%B5"
+      ],
+      "guide": {
+        "direction": "검색자는 다군에 어떤 대학이 있는지, 그중 내 성적·계열(문과·미대·메디컬)로 쓸 곳이 어딘지에서 막힌다. 고수 글은 가·나·다군 전체 나열이나 지거국·서연고 같은 묶음 위주라, 다군 의대·치대·체대·미대 같은 계열별 조회가 빈다. 계열별 다군 표와 '가·나·다 한 곳씩' 조합 체크리스트로 원서 3장을 끝내게 한다.",
+        "searchTargets": [
+          "정시 다군 대학 리스트",
+          "정시 다군 의대",
+          "정시 다군 미대"
+        ],
+        "mustInclude": [
+          "계열별 다군 모집 대학 표: 일반·미대·체대·메디컬로 구분 (확인 필요: 대교협 2027학년도 정시 모집요강)",
+          "문과 기준 지거국 모집군 표: 경북대·부산대 등 군 배치 (확인 필요: 각 대학 모집요강)",
+          "가·나·다군 한 곳씩 지원하는 규칙과 군별 중복 지원 불가 설명",
+          "2027학년도 정시 원서접수 기간과 합격자 발표일 (확인 필요: 대교협·각 대학 입학처)",
+          "상향·적정·안정 조합 예시 표와 대학별 환산점수 계산이 필요하다는 안내"
+        ],
+        "mustAvoid": [
+          "확인되지 않은 합격선·컷 수치를 단정해 적는 것",
+          "전년도 모집군을 2027학년도 것처럼 쓰는 것 (군 이동 가능)",
+          "다군 의대·치대·메디컬 모집 여부를 근거 없이 확정하는 것"
+        ],
+        "checkBefore": [
+          "대학별 2027학년도 모집군·모집인원: 각 대학 입학처 모집요강과 대교협 대입정보포털 어디가",
+          "원서접수 일정과 변경 사항: 대교협 및 대학 입학처 공지"
+        ],
+        "solves": [
+          "다군에 어떤 대학이 있는지 모름 → 계열별(일반·미대·체대·메디컬) 다군 표로 정리",
+          "문과 정시 다군 지거국을 고르기 어려움 → 지거국 모집군 표와 가·나·다 조합 예시 제공"
+        ],
+        "actionTitles": [
+          "정시 다군 대학 리스트 확인하는 법, 가·나·다군 원서 3장 조합 비교",
+          "정시 다군 의대·치대·메디컬 모집 대학 조회, 2027 모집군 변경 체크",
+          "문과 정시 다군 지거국 선택 기준과 원서 3장 조합 계산하는 법"
+        ]
+      },
+      "at": "2026-12-16T00:49:59.489Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "문과 정시 다군 지거국 추천",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=110408&docId=459324952&answerNo=1&qb=7KCV7IucIOuLpOq1sCDrjIDtlZnrs4Qg66qo7KeR6rWwIOy0neygleumrOyngOqxsOq1rQ==",
+          "views": 925,
+          "answers": 2,
+          "askedAt": "2023.11.27"
+        },
+        {
+          "title": "미대입시 27대입 기준 수능 망했을 때 가나다....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=11050405&docId=495788996&answerNo=3&qb=7KCV7IucIOuLpOq1sCDrjIDtlZnrs4Qg66qo7KeR6rWwIOy0neygleumrOyngOqxsOq1rQ==",
+          "views": 893,
+          "answers": 4,
+          "askedAt": "2026.11.03"
+        },
+        {
+          "title": "농어촌 정시 대학라인",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=110408&docId=496318744&answerNo=1&qb=7KCV7IucIOuLpOq1sCDrjIDtlZnrs4Qg66qo7KeR6rWwIOy0neygleumrOyngOqxsOq1rQ==",
+          "views": 192,
+          "answers": 2,
+          "askedAt": "2026.12.13"
+        }
+      ]
     }
   ],
   "misses": [
@@ -90769,6 +92647,10 @@
     {
       "id": "68d4f2777e5fba27",
       "at": "2026-12-16T00:17:27.726Z"
+    },
+    {
+      "id": "06342d4610ded738",
+      "at": "2026-12-16T00:49:58.749Z"
     }
   ]
 }
