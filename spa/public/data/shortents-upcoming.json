@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T20:06:38.838Z",
+ "builtAt": "2026-12-16T20:16:42.306Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "북한인권결의안 채택",
@@ -47,62 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 3,
-   "press": 4,
+   "articles90": 9,
+   "recent20": 7,
+   "press": 7,
    "firstArticleAt": "2026-12-16T19:44:00.000Z",
-   "exclusive": false,
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 리마 도착…페루 新정부와 방산·AI 협력 논의",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-16T20:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016503866?sid=100"
+     "title": "李대통령, 페루 공식 방문 돌입…방산·AI 협력 논의",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-16T20:16:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2661903"
     },
     {
-     "title": "이 대통령, 페루 리마 도착…동포 간담회로 일정 시작",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-16T20:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012314890?sid=100"
+     "title": "李대통령, 페루 리마 도착…정상회담서 방산·AI 등 협력 논의",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-16T20:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005620492?sid=100"
     },
     {
-     "title": "이 대통령, G20 마치고 페루 리마 도착…방산 협력 주목",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-16T19:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014388374?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "대학",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-16T19:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "與, 오늘 '曺탄핵소추와 청년 민심' 간담회…대학생 의견 청취",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-16T20:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016503863?sid=100"
-    },
-    {
-     "title": "전북 9개 대학 민주동문회 \"조희대 대법원장 탄핵소추 지지...헌법재판...",
-     "press": "jbsori.com",
-     "publishedAt": "2026-12-16T19:36:00.000Z",
-     "link": "http://www.jbsori.com/news/articleView.html?idxno=18375"
-    },
-    {
-     "title": "“대학가 복붙 시국선언” 폄하 역풍에… 뒤늦게 고개숙인 與",
-     "press": "donga.com",
-     "publishedAt": "2026-12-16T19:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003770385?sid=100"
+     "title": "李대통령, 페루 리마 도착…동포 간담회로 공식 일정 돌입",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-16T20:10:00.000Z",
+     "link": "https://www.ajunews.com/view/20261217050509679"
     }
    ]
   },
