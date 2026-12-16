@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T15:45:12.666Z",
+ "builtAt": "2026-12-16T15:55:16.342Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 13,
  "candidates": [
   {
    "keyword": "한미 국방장관 전작권 전환",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 6,
+   "articles90": 21,
+   "recent20": 5,
    "press": 18,
    "firstArticleAt": "2026-12-16T14:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한미 정상, 18일 회담… 원잠·핵연료 농축 등 논의",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-16T15:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015860?sid=100"
+    },
     {
      "title": "한미 국방장관 \"전작권 전환 목표연도 포함해 내년 초 SCM 개최\"",
      "press": "nocutnews.co.kr",
@@ -29,16 +35,10 @@
      "link": "https://n.news.naver.com/mnews/article/079/0004221119?sid=104"
     },
     {
-     "title": "한미 국방장관 \"내년 초 SCM 기대\"…전작권 전환 논의",
-     "press": "yonhapnewstv.co.kr",
+     "title": "[속보]한미 국방 “전작권 전환연도 발표 포함 내년 초 SCM 논의 기대”",
+     "press": "donga.com",
      "publishedAt": "2026-12-16T15:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937054?sid=104"
-    },
-    {
-     "title": "한미, 전작권 전환연도 논의 내년 초 SCM으로…北은 탄도미사일 발사",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-16T15:36:00.000Z",
-     "link": "https://www.ajunews.com/view/20261217002724646"
+     "link": "https://n.news.naver.com/mnews/article/020/0003770347?sid=100"
     }
    ]
   },
@@ -75,14 +75,46 @@
    ]
   },
   {
+   "keyword": "삼성 지분 15% 요구",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-16T14:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정관, 러트닉 삼전 지분 15% 요구 FT 보도에 “가짜뉴스” 메시지 보내",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-16T15:18:00.000Z",
+     "link": "https://www.viva100.com/article/20261217500005"
+    },
+    {
+     "title": "FT “러트닉, 작년 이 대통령에 삼성 지분 15% 요구”…청와대 “사실무...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-16T15:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573164?sid=104"
+    },
+    {
+     "title": "\"美상무, 李 대통령에 삼성 지분 15% 요구\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-16T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937052?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "공공기관 2차 지방이전",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-16T14:24:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-16T14:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -93,48 +125,16 @@
      "link": "https://n.news.naver.com/mnews/article/005/0001891743?sid=101"
     },
     {
-     "title": "공공기관 이전 계획 23일 발표",
-     "press": "kado.net",
-     "publishedAt": "2026-12-16T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000217628?sid=100"
-    },
-    {
      "title": "공공기관 2차 이전 발표 앞두고 한은 \"본점 지방 이전 반대\"",
      "press": "kado.net",
      "publishedAt": "2026-12-16T15:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/654/0000217634?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "삼성 15% 요구는 가짜뉴스",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-16T14:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "러트닉, 김정관 메시지까지 공개하며 FT 반박 “끔찍한 가짜뉴스”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-16T15:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004693632?sid=104"
     },
     {
-     "title": "김정관, 러트닉 삼전 지분 15% 요구 FT 보도에 “가짜뉴스” 메시지 보내",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-16T15:18:00.000Z",
-     "link": "https://www.viva100.com/article/20261217500005"
-    },
-    {
-     "title": "김정관, 러트닉에 “FT 기사 큰 충격… 용납할 수 없는 가짜 뉴스”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-16T14:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015780?sid=104"
+     "title": "공공기관 이전 계획 23일 발표",
+     "press": "kado.net",
+     "publishedAt": "2026-12-16T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000217628?sid=100"
     }
    ]
   }
