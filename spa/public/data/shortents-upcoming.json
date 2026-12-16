@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T20:56:55.812Z",
+ "builtAt": "2026-12-16T21:06:58.735Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 7,
  "candidates": [
   {
    "keyword": "이재명 G20 페루 방문",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 12,
+   "articles90": 19,
+   "recent20": 4,
+   "press": 15,
    "firstArticleAt": "2026-12-16T19:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령, G20 이어 페루 공식방문…방산·핵심광물 협력 강화",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-16T20:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937086?sid=100"
+     "title": "[청와대 24시] 李, 페루 갔다가 다시 美 향한다… 트럼프와 정상회담 성...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-16T21:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183729?sid=100"
     },
     {
-     "title": "이 대통령, 리마 도착…페루 새 정부와 방산·AI 협력 논의",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-16T20:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411099?sid=100"
+     "title": "李 대통령, 페루 리마 도착…신정부와 방산·AI 협력 모색",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-16T20:58:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467593"
     },
     {
-     "title": "[현장영상] 이 대통령, 페루 도착…공식방문 일정 돌입",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-16T20:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937077?sid=100"
+     "title": "李대통령, 페루 리마 도착…방산·AI 협력 논의",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-16T20:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123790?sid=100"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 6,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-16T19:31:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-16T19:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,17 +75,24 @@
    ]
   },
   {
-   "keyword": "전작권 전환 기대",
+   "keyword": "한미 전작권 전환 기대",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 5,
    "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-16T19:35:00.000Z",
+   "firstArticleAt": "2026-12-16T20:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[서주석의 평화안보] 전작권 환수와 한국 안보",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2026-12-16T21:02:00.000Z",
+     "link": "http://www.kgnews.co.kr/news/article.html?no=924008"
+    },
     {
      "title": "한미간 전작권 전환 논의 결국 제자리",
      "press": "view.asiae.co.kr",
@@ -97,12 +104,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-16T20:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000937074?sid=100"
-    },
-    {
-     "title": "한미, 전작권 원론 입장만 확인…18일 정상회담 '분수령'",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-16T20:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549842?sid=101"
     }
    ]
   },
@@ -112,7 +113,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-16T19:55:00.000Z",
    "exclusive": false,
