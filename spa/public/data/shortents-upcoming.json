@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T20:36:49.261Z",
+ "builtAt": "2026-12-16T20:46:52.215Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "이재명 G20 페루 방문",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 11,
+   "articles90": 15,
+   "recent20": 2,
+   "press": 12,
    "firstArticleAt": "2026-12-16T19:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
+     "title": "이 대통령, 리마 도착…페루 새 정부와 방산·AI 협력 논의",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-16T20:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411099?sid=100"
+    },
+    {
+     "title": "[현장영상] 이 대통령, 페루 도착…공식방문 일정 돌입",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-16T20:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937077?sid=100"
+    },
+    {
      "title": "李, 페루 1박2일 공식방문 일정 돌입…‘방산 협력’ 성과 주목",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-16T20:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003573201?sid=100"
-    },
-    {
-     "title": "李대통령, 페루 도착…동포 만찬간담회로 일정 시작",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-16T20:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005456453?sid=100"
-    },
-    {
-     "title": "李대통령, 페루 리마 도착…핵심광물·K방산 협력",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-16T20:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004693642?sid=100"
     }
    ]
   },
@@ -48,12 +48,18 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 3,
+   "recent20": 1,
    "press": 10,
-   "firstArticleAt": "2026-12-16T19:15:00.000Z",
+   "firstArticleAt": "2026-12-16T19:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "유엔총회, 북한인권결의안 22년 연속 채택",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-16T20:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004221129?sid=104"
+    },
     {
      "title": "유엔총회, 북한인권결의안 11년 만에 표결 채택...미국은 기권",
      "press": "ytn.co.kr",
@@ -65,28 +71,27 @@
      "press": "kukinews.com",
      "publishedAt": "2026-12-16T20:22:00.000Z",
      "link": "https://www.kukinews.com/article/view/kuk202612170003?mtm_campaign=naver"
-    },
-    {
-     "title": "유엔 총회, 북한인권결의안 22년 연속 채택…11년 만에 표결",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-16T20:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009349461?sid=104"
     }
    ]
   },
   {
    "keyword": "전작권 전환 기대",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 5,
    "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-16T19:10:00.000Z",
+   "firstArticleAt": "2026-12-16T19:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한미간 전작권 전환 논의 결국 제자리",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-16T20:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005857482?sid=100"
+    },
     {
      "title": "한미 국방 \"내년초 전작권 전환연도 논의 진전 기대\"",
      "press": "yonhapnewstv.co.kr",
@@ -98,19 +103,45 @@
      "press": "biz.sbs.co.kr",
      "publishedAt": "2026-12-16T20:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/374/0000549842?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "모레노 감독 입국",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-16T19:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'임시 사령탑 꼬리표 뗀' 대표팀 모레노 감독 입국…18일 취임 기자회견...",
+     "press": "thesportstimes.co.kr",
+     "publishedAt": "2026-12-16T20:45:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/472/0000042879"
     },
     {
-     "title": "한·미 국방장관 “전작권 전환 연도 내년 초 발표 기대” [view]",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-16T20:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573198?sid=100"
+     "title": "모레노 축구대표팀 감독 입국…내일 취임 기자회견",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-16T20:18:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/422/0000937069"
+    },
+    {
+     "title": "'이제는 정식 감독' 모레노, 한국 돌아왔다...국내 거처 마련→김민재·...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-16T19:55:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/109/0005654468"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1668,
+  "flagged": 1669,
   "matched": 786,
   "avgLeadMin": 819,
   "recent": [
