@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T15:35:09.463Z",
+ "builtAt": "2026-12-16T15:45:12.666Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 7,
-   "press": 14,
+   "articles90": 20,
+   "recent20": 6,
+   "press": 18,
    "firstArticleAt": "2026-12-16T14:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보]韓美, 전작권 원론 입장만 확인…목표연도 내년 SCM으로 공 넘겨·...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-16T15:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002840609?sid=100"
+     "title": "한미 국방장관 \"전작권 전환 목표연도 포함해 내년 초 SCM 개최\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-16T15:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004221119?sid=104"
     },
     {
-     "title": "한미 국방 \"전작권 전환연도 논의 진전 포함 내년초 SCM 기대\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-16T15:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002447896?sid=104"
+     "title": "한미 국방장관 \"내년 초 SCM 기대\"…전작권 전환 논의",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-16T15:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937054?sid=104"
     },
     {
-     "title": "韓美 국방장관, 전작권 전환 원론적 입장 재확인 … \"내년 초 SCM서 논의...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-16T15:24:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/17/2026121750001.html"
+     "title": "한미, 전작권 전환연도 논의 내년 초 SCM으로…北은 탄도미사일 발사",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-16T15:36:00.000Z",
+     "link": "https://www.ajunews.com/view/20261217002724646"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-16T14:10:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-16T14:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -93,27 +93,26 @@
      "link": "https://n.news.naver.com/mnews/article/005/0001891743?sid=101"
     },
     {
-     "title": "공공기관 2차 이전 발표 앞두고 한은 \"본점 지방 이전 반대\"",
-     "press": "kado.net",
-     "publishedAt": "2026-12-16T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000217634?sid=101"
-    },
-    {
      "title": "공공기관 이전 계획 23일 발표",
      "press": "kado.net",
      "publishedAt": "2026-12-16T15:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/654/0000217628?sid=100"
+    },
+    {
+     "title": "공공기관 2차 이전 발표 앞두고 한은 \"본점 지방 이전 반대\"",
+     "press": "kado.net",
+     "publishedAt": "2026-12-16T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000217634?sid=101"
     }
    ]
   },
   {
    "keyword": "삼성 15% 요구는 가짜뉴스",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-16T14:40:00.000Z",
    "exclusive": false,
@@ -138,45 +137,13 @@
      "link": "https://n.news.naver.com/mnews/article/023/0004015780?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "장인화 연임 도전",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-16T14:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장인화 포스코그룹 회장, 연임 도전하기로",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-16T15:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015793?sid=101"
-    },
-    {
-     "title": "포스코홀딩스, 차기 회장 선임 착수…장인화 회장 연임 도전",
-     "press": "paxetv.com",
-     "publishedAt": "2026-12-16T14:14:00.000Z",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=289635"
-    },
-    {
-     "title": "포스코홀딩스, 차기 회장 인선 착수…장인화 회장 '동일 조건' 연임 도전",
-     "press": "fntimes.com",
-     "publishedAt": "2026-12-16T14:08:00.000Z",
-     "link": "https://www.fntimes.com/html/view.php?ud=20261216230324123fa6b69a559_18"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1667,
-  "matched": 787,
-  "avgLeadMin": 818,
+  "flagged": 1665,
+  "matched": 786,
+  "avgLeadMin": 819,
   "recent": [
    {
     "keyword": "2026 한국협의 결과브리핑",
