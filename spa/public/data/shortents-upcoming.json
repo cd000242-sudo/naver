@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T00:01:35.047Z",
+ "builtAt": "2026-12-16T00:11:38.323Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,131 +11,67 @@
  "measured": 14,
  "candidates": [
   {
-   "keyword": "서대문구 빌라 화재",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 42,
-   "recent20": 8,
-   "press": 27,
-   "firstArticleAt": "2026-12-15T22:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "출입 통제되는 서대문구 빌라 화재 현장",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T23:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014386041?sid=102"
-    },
-    {
-     "title": "서대문구 빌라 화재",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T23:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014386043?sid=102"
-    },
-    {
-     "title": "서대문구 주택 화재 …한 총리 \"인명 구조 최선 다하라\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-15T23:58:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2031582"
-    }
-   ]
-  },
-  {
-   "keyword": "메시, MLS 3연속 MVP 수상",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 18,
-   "recent20": 6,
-   "press": 18,
-   "firstArticleAt": "2026-12-15T22:41:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "메시, 불혹 앞두고 또 대기록 달성... MLS 최초 3시즌 연속 MVP 등극",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-16T00:00:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/469/0000971692"
-    },
-    {
-     "title": "메시, MLS 사상 첫 3년 연속 MVP 수상…득점왕도 2연패",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-15T23:52:00.000Z",
-     "link": "https://www.ajunews.com/view/20261216084808009"
-    },
-    {
-     "title": "리오넬 메시, MLS 사상 첫 3년 연속 MVP 수상",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-15T23:50:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894636"
-    }
-   ]
-  },
-  {
-   "keyword": "kt",
-   "sources": [
-    "google"
-   ],
-   "articles90": 12,
-   "recent20": 5,
-   "press": 12,
-   "firstArticleAt": "2026-12-15T22:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "솔트룩스, '모두의 AI' KT 이음큐브 공공 AI 개발·운영…\"공공 AX 사업 ...",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-16T00:00:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=759401"
-    },
-    {
-     "title": "[디깅노트] SKT·KT·카카오 '모두의 AI', 모두가 알아야 쓴다",
-     "press": "bloter.net",
-     "publishedAt": "2026-12-16T00:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/293/0000094847?sid=110"
-    },
-    {
-     "title": "KT, 'AX 인사이트' 세미나 개최…기업 AI 비용·운영 효율화 제시",
-     "press": "newsdream.kr",
-     "publishedAt": "2026-12-15T23:58:00.000Z",
-     "link": "http://www.newsdream.kr/news/articleView.html?idxno=124484"
-    }
-   ]
-  },
-  {
-   "keyword": "다우 존스 산업평균지수",
+   "keyword": "11월 취업자 증가",
    "sources": [
     "signal.bz",
-    "google"
+    "daum"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-15T22:32:00.000Z",
+   "articles90": 73,
+   "recent20": 12,
+   "press": 52,
+   "firstArticleAt": "2026-12-15T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "엔비디아 두 달여 만에 반토막… 다우지수, 올해 상승분 모두 반납",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-15T23:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015653?sid=101"
+     "title": "11월 취업자 9만4000명 증가…5개월 만에 최소폭",
+     "press": "issuenbiz.com",
+     "publishedAt": "2026-12-16T00:10:00.000Z",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82704"
     },
     {
-     "title": "뉴욕증시, 이틀째 하락...다우·나스닥 올해 상승분 반납",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-15T23:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549624?sid=104"
+     "title": "11월 취업자 9만명 증가 그쳐… 청년 14만명 감소",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-16T00:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064732?sid=102"
     },
     {
-     "title": "[뉴욕마켓워치] 다우·나스닥 올해 상승분 다 토해내…주식·달러↓채권...",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-15T23:36:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449782"
+     "title": "[종합] 취업자 증가폭 5개월 만에 10만명 하회…청년 고용률 31개월째 하...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-16T00:04:00.000Z",
+     "link": "https://www.ajunews.com/view/20261216084952021"
+    }
+   ]
+  },
+  {
+   "keyword": "허남준과 이동진 출연한 아이유 신곡 티저",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-15T23:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "아이유, 허남준과 또 로맨스…빨간 안경 쓴 이동진도 깜짝 등장",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-15T23:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546969"
+    },
+    {
+     "title": "아이유-허남준, 키스 포착?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-15T23:50:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301936"
+    },
+    {
+     "title": "아이유ㆍ허남준 돌발 키스에 이동진도 깜짝⋯무슨 일?",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-15T23:46:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2661411"
     }
    ]
   },
@@ -158,95 +94,101 @@
      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450238.html"
     },
     {
-     "title": "트렁크 열다 '쿵' 막는다…싼타페에 들어간 '세계 최초' 기술 뭐길래",
-     "press": "mt.co.kr",
+     "title": "[현장] 3년 만에 확 바뀐 싼타페… 일상 속 '유용함' 높였다",
+     "press": "newscj.com",
      "publishedAt": "2026-12-15T23:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005455919?sid=101"
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3457887"
     },
     {
-     "title": "[현장] 정통 SUV 틀 지킨 '더 뉴 싼타페'…XRT·AI로 승부",
-     "press": "hansbiz.co.kr",
+     "title": "[현장] \"뒷모습 대수술에 새 하이브리드 심장까지\"…현대차, 신차급 부...",
+     "press": "newsis.com",
      "publishedAt": "2026-12-15T23:30:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893498"
+     "link": "https://n.news.naver.com/mnews/article/003/0014385930?sid=101"
     }
    ]
   },
   {
-   "keyword": "어벤져스 둠스데이 귀환 로다주",
+   "keyword": "뉴욕 지하철 살인",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-15T22:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“무임승차에서 시작된 살인”…재키 량 사건에 뉴욕 4700억 투입",
+     "press": "segye.com",
+     "publishedAt": "2026-12-15T23:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183420?sid=104"
+    },
+    {
+     "title": "뉴욕 뒤흔든 ‘지하철 살인 사건’에…5000억원 들여 개찰구 교체",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-15T23:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005778423?sid=104"
+    },
+    {
+     "title": "비상구로 들어가고 개찰구 밑으로 기고…뉴욕 지하철 폭행범, 모두 무임...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-15T23:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005856983?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김혜경 여사, 호주 총리 부인과 차담",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-15T23:00:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-15T22:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[리뷰] '어벤져스: 둠스데이' MCU 살릴 황제 로다주가 돌아왔다…놀라운...",
-     "press": "maxmovie.com",
-     "publishedAt": "2026-12-15T23:06:00.000Z",
-     "link": "https://www.maxmovie.com/news/articleView.html?idxno=503485"
+     "title": "김혜경 여사, 호주 총리 부인과 차담…김치부터 블랙핑크 로제까지",
+     "press": "kizmom.com",
+     "publishedAt": "2026-12-15T23:31:00.000Z",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114664"
     },
     {
-     "title": "[리뷰] '어벤져스: 둠스데이' 팬들 의리에 화답한 마블, 멀티버스의 끝...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-15T23:02:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=790062"
+     "title": "김혜경 여사, 호주 총리 부인과 차담…\"국민 교류 확대\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-15T23:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000936711?sid=100"
     },
     {
-     "title": "[리뷰] '어벤져스: 둠스데이' 웰컴 백, 로다주",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-15T23:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003495656"
+     "title": "김혜경 여사, 호주 총리 부인과 차담 … \"양국 국민 간 교류 더욱 활발...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-15T23:16:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/16/2026121650056.html"
     }
    ]
   },
   {
-   "keyword": "한미 국방장관 회담",
+   "keyword": "김정은, 신의주 시찰",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-15T22:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한미 국방수장 '굳건한 혈맹' 공감대…동맹 현대화 노력 '한뜻'",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-15T23:30:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095582"
-    },
-    {
-     "title": "한미 국방장관 회담",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-15T23:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016501579?sid=104"
-    },
-    {
-     "title": "한미 국방장관 회담…강신철 \"한미동맹 새롭게 출발해야\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-15T23:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006426055?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 신의주시 시찰",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-15T22:57:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "김정은, 신의주 공장 준공식 참석‥지방 발전성과 부각",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-16T00:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542459?sid=100"
+    },
     {
      "title": "신의주 채소공장 찾은 北김정은…전원회의 앞두고 지방경제 행보",
      "press": "view.asiae.co.kr",
@@ -258,22 +200,28 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-15T23:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012314127?sid=100"
-    },
-    {
-     "title": "김정은, 신의주 채소공장 준공식 참석…\"살기 좋은 낙원으로 전변\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T22:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014385875?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1664,
+  "flagged": 1663,
   "matched": 760,
-  "avgLeadMin": 759,
+  "avgLeadMin": 761,
   "recent": [
+   {
+    "keyword": "엔비디아 주가 급락",
+    "hitKeyword": "뉴욕증시 엔비디아 하락",
+    "hitAt": "2026-12-16T09:00:00+09:00",
+    "leadMin": 1490
+   },
+   {
+    "keyword": "어벤져스 둠스데이",
+    "hitKeyword": "어벤져스 듄 동시 개봉",
+    "hitAt": "2026-12-16T09:00:00+09:00",
+    "leadMin": 8
+   },
    {
     "keyword": "한준호, 서대문 화재 진압 지시",
     "hitKeyword": "서대문 화재 심정지 회복",
@@ -321,18 +269,6 @@
     "hitKeyword": "이상민 이혜영 빚 공방",
     "hitAt": "2026-12-16T08:00:00+09:00",
     "leadMin": 19
-   },
-   {
-    "keyword": "이재명 듣는 트럼프 발언",
-    "hitKeyword": "시진핑 트럼프 반격",
-    "hitAt": "2026-12-16T07:30:00+09:00",
-    "leadMin": 301
-   },
-   {
-    "keyword": "李대통령, 시진핑 회동 16분",
-    "hitKeyword": "시진핑 트럼프 반격",
-    "hitAt": "2026-12-16T07:30:00+09:00",
-    "leadMin": 49
    }
   ]
  }
