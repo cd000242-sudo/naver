@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T19:26:25.143Z",
+ "builtAt": "2026-12-16T19:36:28.416Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "한미 국방장관 전작권 전환",
@@ -16,13 +16,19 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-16T18:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "韓 “2028년 전작권 전환” 美 “추가 논의 필요”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-16T19:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003770424?sid=100"
+    },
     {
      "title": "한미 국방 \"전작권 전환연도 논의 진전 포함 내년초 SCM 기대\"",
      "press": "imnews.imbc.com",
@@ -34,12 +40,6 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-16T18:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001411094?sid=104"
-    },
-    {
-     "title": "미국 국방수권법 연내처리 불투명…주한미군·전작권조항 파장 주목",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-16T18:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012314887?sid=104"
     }
    ]
   }
