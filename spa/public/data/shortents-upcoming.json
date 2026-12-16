@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T00:31:46.865Z",
+ "builtAt": "2026-12-16T00:41:49.924Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,236 +8,235 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "더 뉴 싼타페 공개",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 85,
-   "recent20": 9,
-   "press": 66,
+   "articles90": 87,
+   "recent20": 15,
+   "press": 74,
    "firstArticleAt": "2026-12-15T23:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현대차, 싼타페 부분변경 모델 발표…3년 만의 '대변신'",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-16T00:30:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906864"
+     "title": "현대차, 부분변경 '더 뉴 싼타페' 공개…하이브리드·디지털 사양 강화",
+     "press": "thebigdata.co.kr",
+     "publishedAt": "2026-12-16T00:40:00.000Z",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=2026121609253497640ecbf9426b_23"
     },
     {
-     "title": "현대차 '더 뉴 싼타페' 공개…차세대 HEV 적용 연비 15.6km/ℓ 출력242ps",
-     "press": "nextdaily.co.kr",
-     "publishedAt": "2026-12-16T00:30:00.000Z",
-     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256050"
+     "title": "현대차, 부분변경 '더 뉴 싼타페' 공개…하이브리드·디지털 상품성 강...",
+     "press": "businessplus.kr",
+     "publishedAt": "2026-12-16T00:40:00.000Z",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121522"
     },
     {
-     "title": "현대차, 차세대 하이브리드·플레오스 커넥트 탑재한 '더 뉴 싼타페' 공...",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-16T00:30:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890870"
+     "title": "현대차, '더 뉴 싼타페' 최초 공개…차세대 하이브리드·플레오스 커넥...",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-16T00:38:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157150"
     }
    ]
   },
   {
-   "keyword": "11월 취업자 증가",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 67,
-   "recent20": 10,
-   "press": 53,
-   "firstArticleAt": "2026-12-15T23:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "11월 취업자 증가율 0.3%...청년층은 14만6천명 감소",
-     "press": "nextdaily.co.kr",
-     "publishedAt": "2026-12-16T00:28:00.000Z",
-     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256051"
-    },
-    {
-     "title": "11월 취업자 9만4,000명 증가…5개월 만에 최소 폭",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-16T00:24:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74463"
-    },
-    {
-     "title": "11월 취업자 수 9.4만명 증가…청년 취업자 49개월 연속 감소",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-16T00:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003709287?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "아이유 허남준 재회",
+   "keyword": "서대문구 빌라 화재 현장",
    "sources": [
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-15T23:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "허남준 재회에 이동진 깜짝 등장…아이유, 정규 6집 컴백 예열",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-16T00:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000763863"
-    },
-    {
-     "title": "아이유, '1년 만 재회' 허남준에 '기습 뽀뽀'…티저부터 파격→지켜보던...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-16T00:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001411939"
-    },
-    {
-     "title": "아이유, 'B-movie' 뮤비 티저 공개... 허남준과 재회",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-12-16T00:16:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5072850"
-    }
-   ]
-  },
-  {
-   "keyword": "뉴욕 지하철 살인",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-15T23:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "답 없는 뉴욕지하철…5000억원 들여 개찰구 뜯어고친다",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-16T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005366247?sid=104"
-    },
-    {
-     "title": "“무임승차에서 시작된 살인”…재키 량 사건에 뉴욕 4700억 투입",
-     "press": "segye.com",
-     "publishedAt": "2026-12-15T23:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004183420?sid=104"
-    },
-    {
-     "title": "뉴욕 뒤흔든 ‘지하철 살인 사건’에…5000억원 들여 개찰구 교체",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-15T23:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005778423?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 신의주시 남새종합가공공장과",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-15T23:15:00.000Z",
+   "articles90": 29,
+   "recent20": 6,
+   "press": 16,
+   "firstArticleAt": "2026-12-15T23:25:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "김정은, 신의주 공장 준공식 참석… “살기 좋은 낙원으로 전변”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-16T00:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001211960?sid=104"
+     "title": "서대문구 주택화재 20대 여성 2명 심정지…총리 긴급지시",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-16T00:38:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889398"
     },
     {
-     "title": "신의주 채소공장 찾은 北김정은…전원회의 앞두고 지방경제 행보",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-15T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005857012?sid=100"
+     "title": "서울 서대문구 빌라서 화재…심정지 2명 맥박 회복",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-16T00:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005366255?sid=102"
     },
     {
-     "title": "김정은, 신의주 채소공장 준공식 참석…지방경제 행보 계속",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-15T23:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012314127?sid=100"
+     "title": "서울 서대문구 주택 화재...2명 한때 심정지 [뉴스퀘어10]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-16T00:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447441?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "시진핑 AI 대화 협력",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-15T23:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령, G20 정상외교 광폭 행보…中·加와 협력 확대, 멕시코 관세장...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-16T00:27:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9633"
+    },
+    {
+     "title": "시진핑 \"AI, 부국과 부자들 전유물 막아야…미중 AI 채널 구축\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-16T00:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009347548?sid=104"
+    },
+    {
+     "title": "李대통령 \"한반도 정세 진전 적기\"…시진핑 \"역내 평화 노력 지속\"",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-15T23:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002470670?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "규제",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 7,
+   "press": 11,
+   "firstArticleAt": "2026-12-16T00:03:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "엔비디아發 규제 불똥 튀나…\"삼성전자·SK하이닉스도 사정권\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-16T00:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005366256?sid=101"
+    },
+    {
+     "title": "\"규제정보 한눈에\"…혁신제품 사전상담 시범운영",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-16T00:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014386173?sid=102"
+    },
+    {
+     "title": "저축은행 레버리지 투자 규제 강화…대형사 주식 한도는 2배",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-16T00:36:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=732148"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 숨소리 다 거짓말",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-15T23:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"한준호는 천재\"라던 박지원도…\"숨소리·이름 빼고 다 거짓말 아니냐\"",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-16T00:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001046138?sid=100"
+    },
+    {
+     "title": "한준호 감싸던 박지원도 “숨소리·이름 빼고 다 거짓말 아니냐“",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-16T00:24:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1183612"
+    },
+    {
+     "title": "박지원 “한준호, 숨소리·이름 외에는 다 거짓말 아니냐”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-16T00:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002737569?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1663,
-  "matched": 759,
-  "avgLeadMin": 762,
+  "flagged": 1660,
+  "matched": 766,
+  "avgLeadMin": 788,
   "recent": [
    {
-    "keyword": "엔비디아 주가 급락",
-    "hitKeyword": "뉴욕증시 엔비디아 하락",
-    "hitAt": "2026-12-16T09:00:00+09:00",
-    "leadMin": 1490
+    "keyword": "11월 가계대출 5.8조 상승",
+    "hitKeyword": "11월 취업자 증가",
+    "hitAt": "2026-12-16T09:30:00+09:00",
+    "leadMin": 8401
    },
    {
-    "keyword": "어벤져스 둠스데이",
-    "hitKeyword": "어벤져스 듄 동시 개봉",
-    "hitAt": "2026-12-16T09:00:00+09:00",
-    "leadMin": 8
+    "keyword": "11월 가계대출 5.8조 증가",
+    "hitKeyword": "11월 취업자 증가",
+    "hitAt": "2026-12-16T09:30:00+09:00",
+    "leadMin": 8351
    },
    {
-    "keyword": "한준호, 서대문 화재 진압 지시",
-    "hitKeyword": "서대문 화재 심정지 회복",
-    "hitAt": "2026-12-16T08:30:00+09:00",
-    "leadMin": 69
+    "keyword": "11월 가계대출 증가",
+    "hitKeyword": "11월 취업자 증가",
+    "hitAt": "2026-12-16T09:30:00+09:00",
+    "leadMin": 8341
    },
    {
-    "keyword": "서대문 화재 2명 심정지",
-    "hitKeyword": "서대문 화재 심정지 회복",
-    "hitAt": "2026-12-16T08:30:00+09:00",
-    "leadMin": 29
+    "keyword": "美 11월 물가 3.7% 상승",
+    "hitKeyword": "11월 취업자 증가",
+    "hitAt": "2026-12-16T09:30:00+09:00",
+    "leadMin": 7343
    },
    {
-    "keyword": "서대문 빌라 화재",
-    "hitKeyword": "서대문 화재 심정지 회복",
-    "hitAt": "2026-12-16T08:30:00+09:00",
-    "leadMin": 9
+    "keyword": "11월 노동시장 동향",
+    "hitKeyword": "11월 취업자 증가",
+    "hitAt": "2026-12-16T09:30:00+09:00",
+    "leadMin": 2648
    },
    {
-    "keyword": "아이유 1월 4일 정규 6집 발매",
-    "hitKeyword": "아이유 허남준 입맞춤",
-    "hitAt": "2026-12-16T08:00:00+09:00",
-    "leadMin": 1370
+    "keyword": "11월 서울 상승률 0.45%",
+    "hitKeyword": "11월 취업자 증가",
+    "hitAt": "2026-12-16T09:30:00+09:00",
+    "leadMin": 1125
    },
    {
-    "keyword": "아이유 정규 6집 발매",
-    "hitKeyword": "아이유 허남준 입맞춤",
-    "hitAt": "2026-12-16T08:00:00+09:00",
-    "leadMin": 1350
+    "keyword": "11월 서울 주택가격 상승률",
+    "hitKeyword": "11월 취업자 증가",
+    "hitAt": "2026-12-16T09:30:00+09:00",
+    "leadMin": 1104
    },
    {
-    "keyword": "G20 정상회의 참석",
-    "hitKeyword": "G20 정상회의 분열",
-    "hitAt": "2026-12-16T08:00:00+09:00",
-    "leadMin": 19
+    "keyword": "11월 취업자 증가",
+    "hitKeyword": "11월 취업자 증가",
+    "hitAt": "2026-12-16T09:30:00+09:00",
+    "leadMin": 38
    },
    {
-    "keyword": "모두의 AI 출시",
-    "hitKeyword": "모두의 AI 첫날 반응",
-    "hitAt": "2026-12-16T08:00:00+09:00",
-    "leadMin": 19
+    "keyword": "메시, MLS 3연속 MVP 수상",
+    "hitKeyword": "메시 3연속 MVP",
+    "hitAt": "2026-12-16T09:30:00+09:00",
+    "leadMin": 28
    },
    {
-    "keyword": "이상민 이혜영 40억 공방",
-    "hitKeyword": "이상민 이혜영 빚 공방",
-    "hitAt": "2026-12-16T08:00:00+09:00",
-    "leadMin": 19
+    "keyword": "어벤져스 둠스데이 귀환 로다주",
+    "hitKeyword": "어벤져스 둠스데이 개봉",
+    "hitAt": "2026-12-16T09:30:00+09:00",
+    "leadMin": 28
    }
   ]
  }
