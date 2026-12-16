@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T05:13:45.854Z",
+ "builtAt": "2026-12-16T15:04:58.592Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,300 +8,170 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 17,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "버스",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 18,
-   "recent20": 6,
-   "press": 17,
-   "firstArticleAt": "2026-12-16T03:50:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "인제군 첫 7000억 예산 시대…내년부터 관광객까지 버스비 '0원'",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-16T05:10:00.000Z",
-     "link": "https://www.ajunews.com/view/20261216140258166"
-    },
-    {
-     "title": "경찰, '영등포청과시장 8중 추돌' 30대 버스 기사 입건",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-16T05:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000562288?sid=102"
-    },
-    {
-     "title": "수소버스 보급 확대한다더니…충전인프라 투자 발목 잡는 기후부",
-     "press": "gasnews.com",
-     "publishedAt": "2026-12-16T05:04:00.000Z",
-     "link": "https://www.gasnews.com/news/articleView.html?idxno=128220"
-    }
-   ]
-  },
-  {
-   "keyword": "서대문 빌라 화재",
+   "keyword": "이재명 G20 페루 방문",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-16T03:48:00.000Z",
-   "exclusive": false,
+   "articles90": 13,
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-12-16T14:02:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "담배 피우다 불 낸 20대 긴급체포…서대문구 빌라 화재로 7명 중경상",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-16T05:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001891615?sid=102"
+     "title": "李대통령, G20 방미 마치고 두번째 순방지 페루 향발",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-16T15:04:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096080"
     },
     {
-     "title": "서대문 화재 담배꽁초 추정…중실화 처벌과 손해배상 책임은",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-16T05:02:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302170"
+     "title": "李대통령, G20서 시진핑과 한달 만에 대좌…19일엔 한미 정상회담도 성...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-16T15:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009349399?sid=100"
     },
     {
-     "title": "20대 2명 심정지 서대문구 빌라 화재…'담배 중실화 혐의' 20대 女 입주민...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-16T04:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001046209?sid=102"
+     "title": "이 대통령, G20 정상회의 마치고 페루로…1박 2일 공식 방문",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-16T14:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937050?sid=100"
     }
    ]
   },
   {
-   "keyword": "온통대전 카드정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 4,
-   "press": 10,
-   "firstArticleAt": "2026-12-16T03:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대전 ‘온통대전’ 카드정보 유출 의심…대전시 “금융피해 확인 안돼”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-16T05:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001891616?sid=102"
-    },
-    {
-     "title": "‘온통대전’ 카드 정보 해킹 가능성…현재 금융 피해 없어",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-16T05:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003709396?sid=102"
-    },
-    {
-     "title": "'온통대전' 카드정보 1만 2259건 유출 가능성…대전시, 긴급 대응 나서",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-16T04:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000562281?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "윤상도 서울북부지법원장 사의",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-16T04:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울북부지법원장 사의 표명…曺 대법원장 탄핵 국면 첫 사례",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-16T05:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064830?sid=100"
-    },
-    {
-     "title": "조희대 탄핵 가결 나흘 만에…현직 법원장 첫 사의 표명, 법원 반발 움직...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-16T05:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001046211?sid=102"
-    },
-    {
-     "title": "조희대가 뭐길래? 서울북부지법원장 사의...계속되는 법란",
-     "press": "goodmorningcc.com",
-     "publishedAt": "2026-12-16T05:00:00.000Z",
-     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457851"
-    }
-   ]
-  },
-  {
-   "keyword": "임웅순 재송부 요청",
+   "keyword": "삼성 지분 15% 요구",
    "sources": [
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 4,
+   "recent20": 3,
    "press": 8,
-   "firstArticleAt": "2026-12-16T03:56:00.000Z",
+   "firstArticleAt": "2026-12-16T13:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령, 국회에 장관 후보 청문보고서 송부 재요청",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-16T05:10:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732211"
+     "title": "\"美상무, 李 대통령에 삼성 지분 15% 요구\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-16T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937052?sid=104"
     },
     {
-     "title": "李대통령, 강금실·임웅순·홍익표 임명 수순…청문보고서 재송부 요청",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-16T05:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144480?sid=100"
+     "title": "FT \"삼성 지분 15% 요구한 러트닉에 李 강하게 반발\"…靑 \"사실 아냐\"",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-16T14:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063910?sid=100"
     },
     {
-     "title": "李대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-16T05:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000136925?sid=100"
+     "title": "FT “러트닉, 작년 회담 전 李대통령에 삼성 지분 15% 요구”… 靑 “사...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-16T14:48:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L261216233444871b"
     }
    ]
   },
   {
-   "keyword": "은마아파트",
+   "keyword": "2차 이전 계획 23일 발표",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-16T04:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강남구 \"은마아파트 이주기간 10개월…내년 5월부터 시작\"",
-     "press": "seouleconews.com",
-     "publishedAt": "2026-12-16T05:02:00.000Z",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95695"
-    },
-    {
-     "title": "은마아파트 내년 5월부터 이주 추…전세난 우려에 이주 기간 두 배로",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-16T05:00:00.000Z",
-     "link": "https://www.ajunews.com/view/20261216133504044"
-    },
-    {
-     "title": "은마아파트 내년 5월 짐 싼다… ‘10개월 분산 이주’",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-16T04:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064808?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "삼전닉스",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
+   "articles90": 7,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-16T04:24:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-16T13:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼전닉스 이익집중 심화...삼성전자·SK하이닉스에 몰린 코스피 실적, 반...",
-     "press": "christiantoday.co.kr",
-     "publishedAt": "2026-12-16T05:00:00.000Z",
-     "link": "https://www.christiantoday.co.kr/news/379355"
+     "title": "한은·국책은행, 지방이전하나…한 총리, 23일 제2차 계획 발표",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-16T14:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002738052?sid=100"
     },
     {
-     "title": "코스피, 4800선 밀렸다 5000선 회복 … 저가매수세에 삼전닉스 반등",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-16T04:48:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650205.html"
+     "title": "정부, 23일 제2차 공공기관 지방이전 계획 발표…국책은행 포함 주목",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-16T14:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005366643?sid=100"
     },
     {
-     "title": "'삼전닉스' 저가매수세에 코스피 반등, 5000선 회복[장중시황]",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-16T04:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009348347?sid=101"
+     "title": "기업은행 본점 지방행 23일 판가름",
+     "press": "smedaily.co.kr",
+     "publishedAt": "2026-12-16T14:28:00.000Z",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367633"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1666,
-  "matched": 770,
-  "avgLeadMin": 788,
+  "flagged": 1667,
+  "matched": 788,
+  "avgLeadMin": 824,
   "recent": [
    {
-    "keyword": "필라델피아 반도체 지수",
-    "hitKeyword": "3분기 반도체 호황",
-    "hitAt": "2026-12-16T14:00:00+09:00",
-    "leadMin": 1750
+    "keyword": "2026 한국협의 결과브리핑",
+    "hitKeyword": "2026 LCK 어워드 현장",
+    "hitAt": "2026-12-16T21:00:00+09:00",
+    "leadMin": 8910
    },
    {
-    "keyword": "한준호 숨소리 다 거짓말",
-    "hitKeyword": "중국 100일의 거짓말 불법시청",
-    "hitAt": "2026-12-16T14:00:00+09:00",
-    "leadMin": 258
+    "keyword": "2026 공공기관 청렴도 평가",
+    "hitKeyword": "2026 LCK 어워드 현장",
+    "hitAt": "2026-12-16T21:00:00+09:00",
+    "leadMin": 1764
    },
    {
-    "keyword": "nba",
-    "hitKeyword": "이현중 NBA 진출 가능성",
-    "hitAt": "2026-12-16T13:30:00+09:00",
-    "leadMin": 4267
+    "keyword": "정부",
+    "hitKeyword": "정부 2차 지방 이전 계획",
+    "hitAt": "2026-12-16T20:30:00+09:00",
+    "leadMin": 3378
    },
    {
-    "keyword": "갈등",
-    "hitKeyword": "청담 아파트 배달 갈등",
-    "hitAt": "2026-12-16T13:30:00+09:00",
-    "leadMin": 1223
+    "keyword": "제주 실종 허위종결 사건",
+    "hitKeyword": "제주 실종 여성 사망",
+    "hitAt": "2026-12-16T19:30:00+09:00",
+    "leadMin": 8488
    },
    {
-    "keyword": "아파트",
-    "hitKeyword": "청담 아파트 배달 갈등",
-    "hitAt": "2026-12-16T13:30:00+09:00",
-    "leadMin": 128
+    "keyword": "버스",
+    "hitKeyword": "영등포 버스 영장 검토",
+    "hitAt": "2026-12-16T19:00:00+09:00",
+    "leadMin": 296
    },
    {
-    "keyword": "하루",
-    "hitKeyword": "삼성 직장인 하루 지출",
-    "hitAt": "2026-12-16T13:00:00+09:00",
-    "leadMin": 5293
+    "keyword": "삼전닉스",
+    "hitKeyword": "삼전닉스 ETF 손실",
+    "hitAt": "2026-12-16T19:00:00+09:00",
+    "leadMin": 286
    },
    {
-    "keyword": "시진핑 AI 대화 협력",
-    "hitKeyword": "시진핑 다카이치 대화",
-    "hitAt": "2026-12-16T12:30:00+09:00",
-    "leadMin": 168
+    "keyword": "커피",
+    "hitKeyword": "커피 쏟은 알바생 위로",
+    "hitAt": "2026-12-16T17:30:00+09:00",
+    "leadMin": 3067
    },
    {
-    "keyword": "광주대표도서관 1주기",
-    "hitKeyword": "다또아 별세 1주기",
-    "hitAt": "2026-12-16T12:00:00+09:00",
-    "leadMin": 7070
+    "keyword": "이재명 트럼프 마러라고 회담",
+    "hitKeyword": "트럼프 시진핑 만찬회담",
+    "hitAt": "2026-12-16T17:30:00+09:00",
+    "leadMin": 297
    },
    {
-    "keyword": "광주대표도서관 1주기 추모",
-    "hitKeyword": "다또아 별세 1주기",
-    "hitAt": "2026-12-16T12:00:00+09:00",
-    "leadMin": 7019
+    "keyword": "베트남 무관세 합의",
+    "hitKeyword": "김태엽호 베트남 역전승",
+    "hitAt": "2026-12-16T16:30:00+09:00",
+    "leadMin": 3410
    },
    {
-    "keyword": "청년 고용률 최소 증가",
-    "hitKeyword": "청년 고용률 최저",
-    "hitAt": "2026-12-16T12:00:00+09:00",
-    "leadMin": 38
+    "keyword": "듄3",
+    "hitKeyword": "듄3 아이맥스 개봉",
+    "hitAt": "2026-12-16T16:30:00+09:00",
+    "leadMin": 1565
    }
   ]
  }
