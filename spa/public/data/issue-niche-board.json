@@ -1,20 +1,548 @@
 {
-  "publishedAt": "2026-12-16T09:52:16.699Z",
+  "publishedAt": "2026-12-16T22:03:16.711Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
     "issues": 18,
-    "candidates": 240,
+    "candidates": 234,
     "niche": 0,
-    "preemption": 18,
+    "preemption": 7,
     "pending": 0
   },
   "freeSample": {
-    "day": "2026-12-16",
+    "day": "2026-12-17",
     "keywords": []
   },
   "rows": [],
   "observations": [
+    {
+      "keyword": "하빌리스 콘솔 신청",
+      "issue": "하빌리스 콘솔",
+      "topic": "하빌리스 콘솔",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "next-wave",
+      "originReason": "사용 방법과 대상 궁금",
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 1,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 1",
+        "선점 후보 — 경쟁 문서 1건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "next-wave",
+          "text": "다음 물결 — 사용 방법과 대상 궁금"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "투모로로보틱스가 피지컬 AI 통합 개발 플랫폼 하빌리스 콘솔 1.0을 공개했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "거래",
+      "adsenseFit": false,
+      "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
+      "titles": {
+        "seo": {
+          "text": "하빌리스 콘솔 신청 전 확인할 1.0 공개 내용",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "하빌리스 콘솔 신청 찾는다면 1.0 공개 내용부터 보면 덜 헤매요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-16T22:01:39.503Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "하빌리스 콘솔 기능",
+      "issue": "하빌리스 콘솔",
+      "topic": "하빌리스 콘솔",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 7,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 7",
+        "선점 후보 — 경쟁 문서 7건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "투모로로보틱스가 피지컬 AI 통합 개발 플랫폼 하빌리스 콘솔 1.0을 공개했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "하빌리스 콘솔 기능 1.0 공개 피지컬 AI 통합 개발 플랫폼",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "하빌리스 콘솔 기능 1.0 보면 왜 통합 플랫폼이라고 했는지 알게 돼요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-16T22:01:39.503Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "하빌리스 콘솔",
+      "issue": "하빌리스 콘솔",
+      "topic": "하빌리스 콘솔",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": false,
+      "origin": "head",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 19,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 19",
+        "선점 후보 — 경쟁 문서 19건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "투모로로보틱스가 피지컬 AI 통합 개발 플랫폼 하빌리스 콘솔 1.0을 공개했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "하빌리스 콘솔 1.0 공개 투모로로보틱스 피지컬 AI 개발 플랫폼",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "하빌리스 콘솔 1.0 기사만 봐서는 피지컬 AI 개발에 뭐가 바뀌는지 안 보여요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 2,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-16T22:01:39.503Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "플랜티넷 블라인드",
+      "issue": "플랜티넷",
+      "topic": "플랜티넷",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 20,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 20",
+        "선점 후보 — 경쟁 문서 20건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "플랜티넷이 성착취·도박 사이트를 AI로 추적하는 정부 과제에 참여한다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "플랜티넷 블라인드 성착취·도박 사이트 AI 추적 정부 과제",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "플랜티넷 블라인드 후기 읽다가 주가 차트를 몇 번이나 다시 열어봤네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "플랜티넷 주가",
+          "searchVolume": 450,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "플랜티넷 주가",
+          "searchVolume": 450,
+          "documentCount": 5992,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-16T22:01:39.503Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "부키리치 28점 중위권",
+      "issue": "부키리치 28점 중위권",
+      "topic": "부키리치 28점 중위권",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": false,
+      "origin": "head",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 97,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 97",
+        "선점 후보 — 경쟁 문서 97건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "부키리치 28점 활약으로 도로공사가 페퍼를 셧아웃하며 16연패를 안겼다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "부키리치 28점 중위권 판도 도로공사 페퍼 16연패 셧아웃",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "부키리치 28점 중위권 경기 보고 나서 연봉 기사를 다시 찾아보게 되네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "부키리치",
+          "searchVolume": 18490,
+          "frame": "generic"
+        },
+        {
+          "keyword": "부키리치 국적",
+          "searchVolume": 340,
+          "frame": "generic"
+        },
+        {
+          "keyword": "부키리치 연봉",
+          "searchVolume": 120,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "부키리치",
+          "searchVolume": 18490,
+          "documentCount": 5647,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "부키리치 국적",
+          "searchVolume": 340,
+          "documentCount": 311,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "부키리치 연봉",
+          "searchVolume": 120,
+          "documentCount": 498,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-16T22:01:39.503Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "플랜티넷 연봉",
+      "issue": "플랜티넷",
+      "topic": "플랜티넷",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 143,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 143",
+        "선점 후보 — 경쟁 문서 143건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "플랜티넷이 성착취·도박 사이트를 AI로 추적하는 정부 과제에 참여한다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "플랜티넷 연봉 신입·경력 차이와 복지, 채용 정보 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "플랜티넷 연봉 검색하다가 주가 차트까지 나란히 띄워놓게 되더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "플랜티넷 주가",
+          "searchVolume": 450,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "플랜티넷 주가",
+          "searchVolume": 450,
+          "documentCount": 5992,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 1,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-16T22:01:39.503Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "플랜티넷 김태주",
+      "issue": "플랜티넷",
+      "topic": "플랜티넷",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 175,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 175",
+        "선점 후보 — 경쟁 문서 175건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "플랜티넷이 성착취·도박 사이트를 AI로 추적하는 정부 과제에 참여한다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "플랜티넷 김태주 대표, AI 불법사이트 추적 정부과제 참여 내용",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "플랜티넷 김태주 대표 AI 과제 소식에 주가부터 보면 놓치는 게 있어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "플랜티넷 주가",
+          "searchVolume": 450,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "플랜티넷 주가",
+          "searchVolume": 450,
+          "documentCount": 5992,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-16T22:01:39.503Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
     {
       "keyword": "노종면 그따위",
       "issue": "노종면",
@@ -92,7 +620,8 @@
       "monetize": null,
       "measuredAt": "2026-12-16T09:49:22.514Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "투모로로보틱스 장외",
@@ -183,7 +712,8 @@
       "monetize": null,
       "measuredAt": "2026-12-16T09:49:22.514Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "투모로로보틱스 연봉",
@@ -262,7 +792,8 @@
       "monetize": null,
       "measuredAt": "2026-12-16T09:49:22.514Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "포항 김영완 단장",
@@ -341,69 +872,8 @@
       "monetize": null,
       "measuredAt": "2026-12-16T09:49:22.514Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "하빌리스 콘솔",
-      "issue": "하빌리스 콘솔",
-      "topic": "하빌리스 콘솔",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": false,
-      "origin": "head",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 17,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 17",
-        "선점 후보 — 경쟁 문서 17건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "투모로로보틱스가 피지컬 AI 통합 개발 플랫폼 하빌리스 콘솔을 공개했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "하빌리스 콘솔 1.0 공개 투모로로보틱스 피지컬 AI 통합 플랫폼",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "하빌리스 콘솔 1.0 이름만 보고 게임기 떠올리면 투모로로보틱스 발표 다시 보세요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 2,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-16T09:49:22.514Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "투모로로보틱스 하빌리스",
@@ -465,7 +935,8 @@
       "monetize": null,
       "measuredAt": "2026-12-16T09:49:22.514Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "노종면 비겁함",
@@ -544,91 +1015,8 @@
       "monetize": null,
       "measuredAt": "2026-12-16T09:49:22.514Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "플랜티넷 블라인드",
-      "issue": "플랜티넷",
-      "topic": "플랜티넷",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 20,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 20",
-        "선점 후보 — 경쟁 문서 20건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "플랜티넷이 성착취·도박 사이트를 AI로 추적하는 정부 과제에 참여한다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "플랜티넷 블라인드 평판과 정부 AI 불법사이트 추적 과제 정리",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "플랜티넷 블라인드 직원 글 읽다가 주가 차트를 한 번 더 열어봤어요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "플랜티넷 주가",
-          "searchVolume": 430,
-          "frame": "generic"
-        },
-        {
-          "keyword": "플랜티넷 배당금",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "플랜티넷 주가",
-          "searchVolume": 430,
-          "documentCount": 5992,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-16T09:49:22.514Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "투모로로보틱스 상장일정",
@@ -718,7 +1106,8 @@
       "monetize": null,
       "measuredAt": "2026-12-16T09:49:22.514Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "투모로로보틱스 위치",
@@ -797,7 +1186,8 @@
       "monetize": null,
       "measuredAt": "2026-12-16T09:49:22.514Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "투모로로보틱스 설립",
@@ -876,7 +1266,8 @@
       "monetize": null,
       "measuredAt": "2026-12-16T09:49:22.514Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "투모로로보틱스 투자유치",
@@ -955,86 +1346,8 @@
       "monetize": null,
       "measuredAt": "2026-12-16T09:49:22.514Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "플랜티넷 연봉",
-      "issue": "플랜티넷",
-      "topic": "플랜티넷",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 143,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 143",
-        "선점 후보 — 경쟁 문서 143건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "플랜티넷이 성착취·도박 사이트를 AI로 추적하는 정부 과제에 참여한다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "플랜티넷 연봉 신입 초봉과 복지·성과급 채용 전 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "플랜티넷 연봉 보다가 주가 흐름까지 같이 놓고 보니 얘기가 달라지네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "플랜티넷 주가",
-          "searchVolume": 430,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "플랜티넷 주가",
-          "searchVolume": 430,
-          "documentCount": 5992,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 1,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-16T09:49:22.514Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "투모로로보틱스 기업가치",
@@ -1131,7 +1444,8 @@
       "monetize": null,
       "measuredAt": "2026-12-16T09:49:22.514Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "투모로로보틱스 주식",
@@ -1221,97 +1535,8 @@
       "monetize": null,
       "measuredAt": "2026-12-16T09:49:22.514Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "플랜티넷 김태주",
-      "issue": "플랜티넷",
-      "topic": "플랜티넷",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 175,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 175",
-        "선점 후보 — 경쟁 문서 175건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "플랜티넷이 성착취·도박 사이트를 AI로 추적하는 정부 과제에 참여한다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "플랜티넷 김태주 대표 AI 불법사이트 추적 정부 과제 참여 내용",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "플랜티넷 김태주 대표가 맡은 일 알고 나니 주가 차트를 다시 열어보게 되네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "플랜티넷 주가",
-          "searchVolume": 430,
-          "frame": "generic"
-        },
-        {
-          "keyword": "플랜티넷 주식",
-          "searchVolume": 300,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "플랜티넷 주가",
-          "searchVolume": 430,
-          "documentCount": 5992,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "플랜티넷 주식",
-          "searchVolume": 300,
-          "documentCount": 12592,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-16T09:49:22.514Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "투모로로보틱스 대표",
@@ -1386,7 +1611,8 @@
       "monetize": null,
       "measuredAt": "2026-12-16T09:49:22.514Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "리리아4 저작권",
@@ -1454,68 +1680,6 @@
       ],
       "monetize": null,
       "measuredAt": "2026-12-16T09:49:22.514Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "하빌리스 콘솔 기능",
-      "issue": "하빌리스 콘솔",
-      "topic": "하빌리스 콘솔",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 5,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 5",
-        "선점 후보 — 경쟁 문서 5건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "투모로로보틱스가 피지컬 AI 통합 개발 플랫폼 '하빌리스 콘솔'을 공개",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "하빌리스 콘솔 기능 1.0 공개 피지컬 AI 통합 개발 플랫폼 정리",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "하빌리스 콘솔 기능 보다 보면 1.0에서 의외로 눈에 띄는 부분이 있어요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-16T09:26:48.621Z",
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified",
       "carried": true
@@ -5029,646 +5193,491 @@
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified",
       "carried": true
-    },
-    {
-      "keyword": "솔트룩스 잡플래닛",
-      "issue": "솔트룩스",
-      "topic": "솔트룩스",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 51,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "rising",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 51",
-        "선점 후보 — 경쟁 문서 51건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "솔트룩스가 오픈AI·MS 주도 AI 컨텍스트 표준 협력체에 국내 유일로 합류했다",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "솔트룩스 잡플래닛 평점·연봉, 국내 유일 AI 표준 합류 기업",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "솔트룩스 잡플래닛 연봉 리뷰는 작성자 직군부터 보면 얘기가 달라지네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "솔트룩스 주가",
-          "searchVolume": 19120,
-          "frame": "generic"
-        },
-        {
-          "keyword": "솔트룩스 채용",
-          "searchVolume": 110,
-          "frame": "generic"
-        },
-        {
-          "keyword": "솔트룩스 연봉",
-          "searchVolume": 100,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "솔트룩스 주가",
-          "searchVolume": 19120,
-          "documentCount": 26119,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "솔트룩스 채용",
-          "searchVolume": 110,
-          "documentCount": 1668,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "솔트룩스 연봉",
-          "searchVolume": 100,
-          "documentCount": 558,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 2,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-14T21:25:39.773Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "이혜영 (1962년)",
-      "issue": "이혜영",
-      "topic": "이혜영",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 8,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": false,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 8",
-        "선점 후보 — 경쟁 문서 8건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "이혜영이 전 남편 이상민의 빚을 모르고 이혼한 뒤 30~40억을 대신 갚았다고 밝혔다",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "이혜영 (1962년) 배우와 이상민 전처 이혜영 차이 정리",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "이혜영 (1962년) 찾다가 이상민 빚 40억 기사로 넘어오셨다면 사람이 달라요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "이혜영 남편",
-          "searchVolume": 9920,
-          "frame": "generic"
-        },
-        {
-          "keyword": "이혜영 배우 나이",
-          "searchVolume": 340,
-          "frame": "generic"
-        },
-        {
-          "keyword": "이혜영 전남편 이상민",
-          "searchVolume": 220,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "이혜영 남편",
-          "searchVolume": 9920,
-          "documentCount": 10703,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "이혜영 배우 나이",
-          "searchVolume": 340,
-          "documentCount": 6258,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "이혜영 전남편 이상민",
-          "searchVolume": 220,
-          "documentCount": 2264,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "이혜영 이상민 빚",
-          "searchVolume": 120,
-          "documentCount": 1410,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "이혜영 이상민 이혼",
-          "searchVolume": 110,
-          "documentCount": 3905,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 1,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-14T21:25:39.773Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "김미소 치어리더 키",
-      "issue": "김미소 치어리더",
-      "topic": "김미소 치어리더",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 10,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 3,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 10",
-        "선점 후보 — 경쟁 문서 10건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 3건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "김미소 치어리더의 응원 현장 사진이 잇따라 보도됐다",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "김미소 치어리더 키 나이 프로필 인스타까지 확인",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "김미소 치어리더 키 댄스 사진만 보고 짐작하면 많이들 헷갈리더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-14T21:25:39.773Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "김미소 치어리더 소속팀",
-      "issue": "김미소 치어리더",
-      "topic": "김미소 치어리더",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 12,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 12",
-        "선점 후보 — 경쟁 문서 12건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "김미소 치어리더의 응원 현장 사진이 잇따라 보도됐다",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "김미소 치어리더 소속팀과 프로필, 최근 응원 사진까지 정리",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "김미소 치어리더 소속팀 찾다 보면 사진 기사만 잔뜩 나와서 한참 헤매요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "김미소 치어리더",
-          "searchVolume": 70,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "김미소 치어리더",
-          "searchVolume": 70,
-          "documentCount": 77,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-14T21:25:39.773Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "솔트룩스 블라인드",
-      "issue": "솔트룩스",
-      "topic": "솔트룩스",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 110,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "rising",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 110",
-        "선점 후보 — 경쟁 문서 110건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "솔트룩스가 오픈AI·MS 주도 AI 컨텍스트 표준 협력체에 국내 유일로 합류했다",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "솔트룩스 블라인드 평판과 연봉, 잡플래닛 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "솔트룩스 블라인드 연봉 글만 보고 지원하면 처우 협의 때 숫자를 다시 보게 돼요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "솔트룩스 주가",
-          "searchVolume": 19120,
-          "frame": "generic"
-        },
-        {
-          "keyword": "솔트룩스 채용",
-          "searchVolume": 110,
-          "frame": "generic"
-        },
-        {
-          "keyword": "솔트룩스 연봉",
-          "searchVolume": 100,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "솔트룩스 주가",
-          "searchVolume": 19120,
-          "documentCount": 26119,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "솔트룩스 채용",
-          "searchVolume": 110,
-          "documentCount": 1668,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "솔트룩스 연봉",
-          "searchVolume": 100,
-          "documentCount": 558,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-14T21:25:39.773Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "김미소 치어리더 나이",
-      "issue": "김미소 치어리더",
-      "topic": "김미소 치어리더",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 25,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 25",
-        "선점 후보 — 경쟁 문서 25건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "김미소 치어리더의 응원 현장 사진이 잇따라 보도됐다",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "김미소 치어리더 나이 키 소속팀 인스타 프로필 정리",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "김미소 치어리더 나이 찾다 보면 인스타 프로필에서 한 번 더 멈추게 돼요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-14T21:25:39.773Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
     }
   ],
   "rejectedCount": 0,
   "issues": [
     {
-      "issue": "북한 미상 발사체",
+      "issue": "한미 전작권 전환",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "한미 국방장관이 내년 초 SCM에서 전작권 전환 목표연도 발표를 기대한다고 밝혔다.",
+      "headlines": [
+        {
+          "title": "한미 국방 \"전작권 전환연도 논의 진전 포함 내년초 SCM 기대\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-16T15:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016503825?sid=104"
+        },
+        {
+          "title": "한미 국방장관 “내년초 SCM서 전작권 전환연도 논의 진전 기대”",
+          "press": "chosun.com",
+          "publishedAt": "2026-12-16T15:12:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/023/0004015783?sid=100"
+        },
+        {
+          "title": "한미 국방 “전작권 전환연도 발표 포함 내년 초 SCM 논의 기대”",
+          "press": "donga.com",
+          "publishedAt": "2026-12-16T15:36:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/020/0003770347?sid=100"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "페루 도착 이재명",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "이 대통령이 G20 후 페루 리마에 도착해 17일 후지모리 대통령과 정상회담한다.",
+      "headlines": [
+        {
+          "title": "李대통령, 리마 도착…페루 新정부와 방산·AI 협력 논의",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-16T20:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016503866?sid=100"
+        },
+        {
+          "title": "이 대통령, G20 마치고 페루 리마 도착…방산 협력 주목",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-16T19:56:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014388374?sid=100"
+        },
+        {
+          "title": "李대통령 페루 리마 도착…17일 후지모리 대통령과 정상회담",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-16T21:07:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009349512?sid=100"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "이혜영 이상민 진실공방",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "이혜영의 40억 빚 발언에 이상민이 재반박하며 진실공방이 벌어지고 있다.",
+      "headlines": [
+        {
+          "title": "이혜영, 전남편 이상민과 40억 진실공방에 \"폄하할 의도 NO\"",
+          "press": "news.jtbc.co.kr",
+          "publishedAt": "2026-12-16T11:55:00.000Z",
+          "link": "https://m.entertain.naver.com/article/437/0000525937"
+        },
+        {
+          "title": "\"이혼 후 30~40억 빚\" 진실공방…이상민 반박에 이혜영 측 \"사과 의사 없...",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-16T02:56:00.000Z",
+          "link": "https://m.entertain.naver.com/article/421/0009348161"
+        },
+        {
+          "title": "이상민-이혜영 빚 공방, '아는형님' 녹화",
+          "press": "topstarnews.net",
+          "publishedAt": "2026-12-16T13:14:00.000Z",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302645"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "러트닉 삼성 지분",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "러트닉의 삼성 지분 15% 요구 외신 보도에 청와대와 러트닉 모두 사실이 아니라고 했다.",
+      "headlines": [
+        {
+          "title": "\"러트닉, 李대통령에 삼성 지분 15% 요구했다\" 외신 보도",
+          "press": "news.tvchosun.com",
+          "publishedAt": "2026-12-16T08:49:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/448/0000657840?sid=104"
+        },
+        {
+          "title": "러트닉 \"삼성 지분 15% 요구는 가짜뉴스…FT 사과하라\"",
+          "press": "fnnews.com",
+          "publishedAt": "2026-12-16T14:05:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/014/0005620476?sid=101"
+        },
+        {
+          "title": "“美 러트닉, 작년 李에 삼성 지분 15% 요구”…靑 “사실 아니다”",
+          "press": "donga.com",
+          "publishedAt": "2026-12-16T13:36:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/020/0003770304?sid=100"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "러트닉",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "오현규",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "오현규가 교체 투입 9분 만에 2골, 2경기 연속 멀티골로 베식타시 무패에 기여했다.",
+      "headlines": [
+        {
+          "title": "베식타시 감독 \"오현규 교체 출전마다 득점…늘 100% 쏟아부어\"",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-16T08:50:00.000Z",
+          "link": "https://m.sports.naver.com/wfootball/article/003/0014388140"
+        },
+        {
+          "title": "교체투입 9분 만에 2골…베식타시 감독 “오현규, 강렬한 에너지 가져”",
+          "press": "donga.com",
+          "publishedAt": "2026-12-16T05:22:00.000Z",
+          "link": "https://m.sports.naver.com/wfootball/article/020/0003770208"
+        },
+        {
+          "title": "‘슈퍼 조커’ 오현규, 2경기 연속 멀티골",
+          "press": "segye.com",
+          "publishedAt": "2026-12-15T11:56:00.000Z",
+          "link": "https://m.sports.naver.com/wfootball/article/022/0004183334"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "오현규 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오현규 연봉",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오현규 데블스플랜",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "축구선수 오현규",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오현규 골",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오현규 이적",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오현규 추어탕",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오현규 토트넘",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "오현규 선발출전",
+          "reason": "연속 멀티골 후 선발 기용 여부",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "오현규 대표팀",
+          "reason": "새 대표팀 감독 체제 발탁 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "오현규 몸값",
+          "reason": "활약 따른 시장가치 상승 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "부키리치 28점 중위권",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "부키리치 28점 활약으로 도로공사가 페퍼를 셧아웃하며 16연패를 안겼다.",
+      "headlines": [
+        {
+          "title": "[AI상보] '염혜선 노련한 볼 배급·부키리치 27점' 정관장, 흥국생명 꺾...",
+          "press": "newspim.com",
+          "publishedAt": "2026-12-16T12:24:00.000Z",
+          "link": "https://www.newspim.com/news/view/20261216001204"
+        },
+        {
+          "title": "[V리그 초반판도①] 추격전 필요한 여자부, 남자부는 혼전 가속… 코트...",
+          "press": "sportsworldi.com",
+          "publishedAt": "2026-11-26T21:04:00.000Z",
+          "link": "https://m.sports.naver.com/volleyball/article/396/0000762106"
+        },
+        {
+          "title": "'부키리치 28점' 도로공사, 페퍼 16연패 몰며 셧아웃 승리",
+          "press": "news1.kr",
+          "publishedAt": "2024-01-16T11:43:00.000Z",
+          "link": "https://m.sports.naver.com/volleyball/article/421/0007294742"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "방어",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "방어 도매가가 43% 내려 광어보다 싸졌고, 이마트는 방어회 반값 할인에 나섰다.",
+      "headlines": [
+        {
+          "title": "방어회 반값 할인…이마트, 창립 33주년 고객 감사제",
+          "press": "biz.chosun.com",
+          "publishedAt": "2026-12-16T00:06:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/366/0001211954?sid=101"
+        },
+        {
+          "title": "마크롱 \"우크라·유럽 개발 미사일방어체계 내년 초 첫 시험\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-16T16:59:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016503847?sid=104"
+        },
+        {
+          "title": "광어보다 저렴해진 방어…도매가 무려 43% '뚝'",
+          "press": "news.sbs.co.kr",
+          "publishedAt": "2026-12-15T22:34:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/055/0001410834?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "방어 제철",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "방어 필렛",
+          "searchVolume": 41250,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "방어 맛집",
+          "searchVolume": 28120,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "방어 시세",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "방어 기생충",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "서울 방어 맛집",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "노량진 방어",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "방어 대방어 차이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "어벤져스 둠스데이 내일",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "어벤져스 둠스데이가 16일 개봉하며 사전 예매 145만 장을 돌파했다.",
+      "headlines": [
+        {
+          "title": "어벤져스 둠스데이 내일 개봉",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-15T04:49:00.000Z",
+          "link": "https://m.entertain.naver.com/article/001/0016500047"
+        },
+        {
+          "title": "'어벤져스 둠스데이', 내일 개봉…예매량 150만 돌파",
+          "press": "topstarnews.net",
+          "publishedAt": "2026-12-15T05:48:00.000Z",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301336"
+        },
+        {
+          "title": "사전 예매량 143만장..'어벤져스: 둠스데이' 최대치로 즐기는 방법",
+          "press": "osen.co.kr",
+          "publishedAt": "2026-12-14T23:23:00.000Z",
+          "link": "https://m.entertain.naver.com/article/109/0005653565"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "어벤져스 둠스데이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "어벤져스",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "어벤져스: 둠스데이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "lg 트윈스",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "북한이 엿새 만에 이례적으로 서해상으로 미상 발사체를 발사했다.",
+      "why": "LG 트윈스가 연봉 상위 40명에 137억 원을 지출해 10개 구단 중 1위에 올랐다.",
       "headlines": [
         {
-          "title": "북한, 서행상으로 미상 발사체 발사…합참 \"제원 분석중\"",
-          "press": "mbn.mk.co.kr",
-          "publishedAt": "2026-12-16T08:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/057/0001982960?sid=102"
+          "title": "LG 트윈스가 잠실야구장 3루 불펜에 '비닐하우스'를 설치한 까닭은",
+          "press": "sportschosun.com",
+          "publishedAt": "2026-12-16T07:45:00.000Z",
+          "link": "https://m.sports.naver.com/kbaseball/article/076/0004475691"
         },
         {
-          "title": "북한, 서해로 미상 발사체 발사…탄도미사일이면 엿새만 도발",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-16T08:09:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005456320?sid=100"
+          "title": "LG 트윈스, 홍창기 FA 보상 방식 선택 임박… 어떤 선택을 할까?",
+          "press": "ggilbo.com",
+          "publishedAt": "2026-12-16T12:04:00.000Z",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200086"
         },
         {
-          "title": "합참 \"북, 서해상으로 미상발사체 발사\"",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2026-12-16T07:56:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/055/0001410991?sid=100"
+          "title": "LG 트윈스, 2026시즌 연봉 상위 40명에 137억 지출…KBO 10개 구단 중 1위",
+          "press": "topstarnews.net",
+          "publishedAt": "2026-12-15T07:52:00.000Z",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301457"
         }
       ],
-      "concentrated": [],
+      "concentrated": [
+        {
+          "keyword": "LG 트윈스 선수",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "LG 트윈스 fa",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "LG 트윈스 갤러리",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "LG 트윈스 유니폼",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "LG 트윈스 선수단",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "LG 트윈스 치어리더",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "LG 트윈스 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "LG 트윈스 마스코트",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
       "nextWave": [],
       "rowCount": 0
     },
     {
-      "issue": "대법원장 탄핵 반대",
+      "issue": "모레노 감독 입국",
       "issueType": "fresh",
       "lane": "realtime",
-      "issueStatus": "rising",
-      "isHot": true,
-      "why": "조희대 탄핵소추안 가결 후 서울북부지법원장이 처음 사의를 표명했다.",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "정식 감독이 된 모레노 감독이 입국했으며 18일 취임 기자회견을 연다.",
       "headlines": [
         {
-          "title": "고려대서 또 대자보 훼손…대법원장 탄핵 찬성 의견 담겨",
+          "title": "모레노 감독, 입국",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-16T07:29:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016503416?sid=102"
+          "publishedAt": "2026-12-16T09:25:00.000Z",
+          "link": "https://m.sports.naver.com/kfootball/article/001/0016503686"
         },
         {
-          "title": "'조희대 탄핵소추안' 가결 후 법원장 첫 사의",
-          "press": "ohmynews.com",
-          "publishedAt": "2026-12-16T03:12:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/047/0002539720?sid=102"
+          "title": "모레노 감독, 환하게 입국‥\"정식 감독 돼서 기뻐\"",
+          "press": "imnews.imbc.com",
+          "publishedAt": "2026-12-16T11:40:00.000Z",
+          "link": "https://m.sports.naver.com/kfootball/article/214/0001542636"
         },
         {
-          "title": "사표로 쓴 ‘조희대 탄핵 항거’... 서울북부지법원장 사의 표명",
-          "press": "chosun.com",
-          "publishedAt": "2026-12-16T02:10:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/023/0004015684?sid=102"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "한성숙 총리",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "dead",
-      "isHot": true,
-      "why": "한성숙 총리가 바이오 퍼스트 무버 도약과 거점 클러스터 지정을 밝혔다.",
-      "headlines": [
-        {
-          "title": "한성숙 총리 \"바이오, 패스트 팔로워 넘어 퍼스트 무버로\"",
-          "press": "ohmynews.com",
-          "publishedAt": "2026-12-16T06:31:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/047/0002539753?sid=101"
-        },
-        {
-          "title": "데이터 통합·클러스터 고도화·규제개선…韓 총리 \"바이오 산업 혁신\"",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-16T06:23:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005456223?sid=100"
-        },
-        {
-          "title": "韓총리 \"팔로워 넘어 '퍼스트 무버'로…K-뷰티, 글로벌 1위로 도약\"",
+          "title": "'임시 꼬리표' 뗀 모레노 감독 오늘 입국…18일 기자회견",
           "press": "newsis.com",
-          "publishedAt": "2026-12-16T06:10:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014387514?sid=100"
+          "publishedAt": "2026-12-16T02:27:00.000Z",
+          "link": "https://m.sports.naver.com/kfootball/article/003/0014386681"
         }
       ],
       "concentrated": [
         {
-          "keyword": "한성숙",
+          "keyword": "모레노 감독",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "모레노",
           "searchVolume": null,
           "origin": "autocomplete"
         }
@@ -5677,40 +5686,570 @@
       "rowCount": 0
     },
     {
-      "issue": "이상민 이혜영",
+      "issue": "제미나이 티타늄",
       "issueType": "fresh",
-      "lane": "realtime",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "구글이 보안 특화 AI 제미나이 티타늄을 공개했고 크롬 결함 140개를 적발했다.",
+      "headlines": [
+        {
+          "title": "앤스로픽 미토스 앞선 구글 보안 AI 출시…너무 강력해 아무나 못 쓴다",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-16T21:17:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006426681?sid=105"
+        },
+        {
+          "title": "구글 제미나이 티타늄, 이틀 만에 제로데이 100건 찾았지만 심사 통과한...",
+          "press": "wikitree.co.kr",
+          "publishedAt": "2026-12-16T18:10:00.000Z",
+          "link": "https://www.wikitree.co.kr/articles/1183904"
+        },
+        {
+          "title": "구글, 사이버 보안 특화 AI '제미나이 티타늄' 공개 [외신 헤드라인]",
+          "press": "biz.sbs.co.kr",
+          "publishedAt": "2026-12-16T21:29:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/374/0000549856?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "제미나이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 제미나이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "구글",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "구글 AI가 10대에게 부모와 관계를 끊으라 권했다며 미국 학부모가 소송을 냈다.",
+      "headlines": [
+        {
+          "title": "\"구글 AI, 10대 소녀에 부모와 관계 끊어라 권고\"…미국서 소송",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-16T06:57:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016503288?sid=105"
+        },
+        {
+          "title": "'부모 신고하라' 부추긴 제미나이‥미국 학부모 구글에 소송 제기",
+          "press": "imnews.imbc.com",
+          "publishedAt": "2026-12-16T09:18:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/214/0001542598?sid=104"
+        },
+        {
+          "title": "“너, 부모랑 연 끊어” 10대 부추긴 구글 AI…미국서 소송 제기",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-16T07:23:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005778742?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "구글 제미나이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 번역기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 영국",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 클래스룸",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 원",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 폼",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 홈",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "구글 소송 결과",
+          "reason": "재판 진행과 판결 방향 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "구글 공식입장",
+          "reason": "회사 대응 발표 여부 주목",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "메타",
+      "issueType": "fresh",
+      "lane": "tech",
       "issueStatus": "rising",
       "isHot": true,
-      "why": "이상민이 이혜영의 40억 변제 주장에 재차 반박하며 해명을 요구했다.",
+      "why": "메타 AI 비서 뮤즈가 카카오페이 결제를 붙였고, 메타는 책 2000만권 스캔·폐기를 추진한다.",
       "headlines": [
         {
-          "title": "[단독]이혜영 40억 변제 논란 언급? 이상민, 17일 '아는 형님' 정상 녹화",
-          "press": "starnewskorea.com",
-          "publishedAt": "2026-12-16T09:23:00.000Z",
-          "link": "https://m.entertain.naver.com/article/108/0003495836"
+          "title": "카카오페이, 메타 이어 카나나까지…AI 결제 생태계 확장",
+          "press": "economist.co.kr",
+          "publishedAt": "2026-12-16T06:48:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/243/0000107261?sid=105"
         },
         {
-          "title": "“40억 어떻게 오간 건지 밝혀라” 이상민, 이혜영에 재차 반박",
-          "press": "joongang.co.kr",
-          "publishedAt": "2026-12-16T07:36:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/025/0003573050?sid=102"
+          "title": "메타, AI 학습 위해 종이책 2000만권 스캔 후 폐기 추진",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-15T10:19:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005455797?sid=101"
         },
         {
-          "title": "40억원 빚 공방 이상민, 재차 이혜영 겨냥 \"사실관계 확인하자\"",
+          "title": "메타 AI 비서 '뮤즈', 카카오페이로 결제한다",
           "press": "newsis.com",
-          "publishedAt": "2026-12-16T08:06:00.000Z",
-          "link": "https://m.entertain.naver.com/article/003/0014388002"
+          "publishedAt": "2026-12-15T22:51:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014385867?sid=105"
         }
       ],
       "concentrated": [
         {
-          "keyword": "이상민 이혜영 빚",
+          "keyword": "메타 ai 글라스",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메타 뮤즈",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메타 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메타 AI",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메타 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메타 키링",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메타 안경",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메타 글래스",
           "searchVolume": null,
           "origin": "autocomplete"
         }
       ],
-      "nextWave": [],
+      "nextWave": [
+        {
+          "keyword": "메타 저작권 소송",
+          "reason": "책 스캔 폐기 반발 확산 여부",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "엔비디아",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "declining",
+      "isHot": false,
+      "why": "뉴욕주가 엔비디아 조사에 착수했고 주가 반토막에 증시 평가가 엇갈린다.",
+      "headlines": [
+        {
+          "title": "엔비디아 젠슨 황, 대외활동 재개... 1월 CES 기조연설",
+          "press": "chosun.com",
+          "publishedAt": "2026-12-15T22:55:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/023/0004015643?sid=105"
+        },
+        {
+          "title": "한국 들어간 엔비디아 칩까지 조사…美 “中 우회유출 내역 제출해야”",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-16T12:09:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005778953?sid=104"
+        },
+        {
+          "title": "美 뉴욕주 검찰도 엔비디아 조사…이사회·경영진 겨냥",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-16T12:43:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006426619?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "엔비디아 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "엔비디아 분기보고서",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "엔비디아 주식",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "엔비디아 젠슨황",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "엔비디아 실적발표",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "엔비디아 그래픽카드",
+          "searchVolume": 4600,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "엔비디아 전망",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "엔비디아 보고서",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "엔비디아 조사결과",
+          "reason": "뉴욕주 조사 향방 주목",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "엔비디아 반등",
+          "reason": "저점 논쟁 속 반등 여부",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "오픈AI",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "declining",
+      "isHot": false,
+      "why": "미국 4개주가 고위험 AI 중단 소송을 냈고 오픈AI는 성수동 팝업을 열었다.",
+      "headlines": [
+        {
+          "title": "美 4개주, AI기업에 '고위험AI 중단' 소송…\"러시안룰렛 멈춰야\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-16T18:59:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016503858?sid=104"
+        },
+        {
+          "title": "'작심삼일' 결심 반품하러 갔더니…챗GPT가 새해 계획 짜준다[현장]",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-16T08:10:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014388009?sid=105"
+        },
+        {
+          "title": "오픈AI는 왜 성수동 팝업을 열까… ‘AI 비서’ 경쟁 활활",
+          "press": "womennews.co.kr",
+          "publishedAt": "2026-12-16T09:38:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/310/0000142731?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "오픈ai 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 상장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 대표",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 종류",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 순위",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 실적",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai ceo",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "오픈AI 대응",
+          "reason": "소송에 대한 회사 입장 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "플랜티넷",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "플랜티넷이 성착취·도박 사이트를 AI로 추적하는 정부 과제에 참여한다.",
+      "headlines": [
+        {
+          "title": "플랜티넷, AI로 성착취·도박 사이트 추적…정부 과제 참여",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-16T02:48:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016502401?sid=105"
+        },
+        {
+          "title": "플랜티넷, 성착취·도박 사이트 대응 AI 개발 사업 참여",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-16T00:56:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014386286?sid=101"
+        },
+        {
+          "title": "플랜티넷, 성착취·도박 사이트 AI로 시스템 추적한다",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-16T01:08:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006426168?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "플랜티넷 배당",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "플랜티넷 매출",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "플랜티넷 배당금",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "플랜티넷 기업정보",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "플랜티넷 당기순이익",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "플랜티넷 연봉",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "플랜티넷 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "플랜티넷 채용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "플랜티넷 사업비",
+          "reason": "과제 규모가 실적에 미칠 영향",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "플랜티넷 공시",
+          "reason": "과제 관련 추가 공시 여부",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "AI 불법사이트 대응",
+          "reason": "정부 사업 전체 내용 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "리리아 4",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "구글이 15초 콧노래로 5분짜리 곡을 만드는 음악 생성 AI 리리아 4를 공개했다.",
+      "headlines": [
+        {
+          "title": "구글, 음악 생성 AI '리리아4' 공개…작곡부터 세부 편집까지",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-16T01:11:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016501957?sid=105"
+        },
+        {
+          "title": "구글, 음악 생성 AI '리리아 4' 공개…콧노래로 5분짜리 곡 만든다",
+          "press": "zdnet.co.kr",
+          "publishedAt": "2026-12-16T00:47:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/092/0002449757?sid=105"
+        },
+        {
+          "title": "AI 음악도 원하는 부분만 수정…구글, 새 모델 '리리아4' 공개",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-16T05:30:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009348560?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "리리아",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "리리아4 사용법",
+          "reason": "직접 써보려는 수요 증가",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "리리아4 한국출시",
+          "reason": "국내 이용 가능 시점 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "하빌리스 콘솔",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "투모로로보틱스가 피지컬 AI 통합 개발 플랫폼 하빌리스 콘솔 1.0을 공개했다.",
+      "headlines": [
+        {
+          "title": "투모로로보틱스, 피지컬 AI 개발 플랫폼 '하빌리스 콘솔' 공개",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-16T04:26:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006426322?sid=105"
+        },
+        {
+          "title": "투모로로보틱스, 피지컬 AI 통합 개발 플랫폼 '하빌리스 콘솔' 공개",
+          "press": "etnews.com",
+          "publishedAt": "2026-12-16T04:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/030/0003497551?sid=101"
+        },
+        {
+          "title": "투모로 로보틱스, 피지컬 AI 통합 개발 플랫폼 '하빌리스 콘솔 1.0' 공개",
+          "press": "irobotnews.com",
+          "publishedAt": "2026-12-16T08:36:00.000Z",
+          "link": "https://www.irobotnews.com/news/articleView.html?idxno=50145"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "하빌리스",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "하빌리스 콘솔 신청",
+          "reason": "사용 방법과 대상 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
       "rowCount": 0
     },
     {
@@ -5798,175 +6337,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
-    },
-    {
-      "issue": "우아한형제들 배민으로 변경",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "우아한형제들이 16년 만에 사명을 '배민'으로 바꾸고 앱명은 유지한다.",
-      "headlines": [
-        {
-          "title": "우아한형제들, '배민'으로 사명 변경…앱 이름은 여전히 '배달의민족'",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-16T08:09:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005456321?sid=105"
-        },
-        {
-          "title": "우아한형제들, 16년 만에 사명 변경…새 이름은 '배민'",
-          "press": "bloter.net",
-          "publishedAt": "2026-12-16T08:36:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/293/0000094911?sid=101"
-        },
-        {
-          "title": "우아한형제들, '배민'으로 사명 변경…김범석 \"고객경험 단순화\"",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-16T07:06:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016503326?sid=101"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "김영옥",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "김나운이 촬영장 민폐 배우에게 김영옥이 일침한 일화를 전했다.",
-      "headlines": [
-        {
-          "title": "“그만해라, 미친X야”…민폐 배우에 호통친 김영옥, 무슨일 있었길래",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-15T23:20:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/009/0005778420?sid=103"
-        },
-        {
-          "title": "“그만해라 이 XX아” 촬영장 뒤집은 김영옥 일침…여배우 반전 반응",
-          "press": "sportsseoul.com",
-          "publishedAt": "2026-12-16T00:25:00.000Z",
-          "link": "https://m.entertain.naver.com/article/468/0001288076"
-        },
-        {
-          "title": "김영옥, 촬영장 민폐 배우에 일침 \"그만해라, 미친 X야\"",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-15T15:00:00.000Z",
-          "link": "https://m.entertain.naver.com/article/003/0014385570"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "김영옥 배우",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김영옥 치즈",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김영옥 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김영옥 손자",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김영옥 베개",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김영옥 프로필",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김영옥 근황",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김영옥 나이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "김영옥 어록",
-          "reason": "화제된 직설 화법 모음 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "김영옥 차기작",
-          "reason": "후배들과의 활동 계속 여부 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "모레노 감독 입국",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "정식 사령탑이 된 모레노 감독이 입국해 18일 취임 기자회견을 연다.",
-      "headlines": [
-        {
-          "title": "모레노 감독, 입국",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-16T09:25:00.000Z",
-          "link": "https://m.sports.naver.com/kfootball/article/001/0016503686"
-        },
-        {
-          "title": "'임시 꼬리표' 뗀 모레노 감독 오늘 입국…18일 기자회견",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-16T02:27:00.000Z",
-          "link": "https://m.sports.naver.com/kfootball/article/003/0014386681"
-        },
-        {
-          "title": "모레노 A대표팀 감독, 16일 입국…거처부터 구한다",
-          "press": "sports.donga.com",
-          "publishedAt": "2026-12-16T08:03:00.000Z",
-          "link": "https://m.sports.naver.com/kfootball/article/382/0001310871"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "모레노 감독",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "모레노",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "취임 기자회견",
-          "reason": "18일 회견 발언 내용에 관심 집중",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "포항 김영완 단장",
@@ -5997,624 +6369,8 @@
       ],
       "concentrated": [],
       "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "외국인",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "외국인이 9거래일 연속 매도하며 이틀간 삼전닉스 2.5조를 팔았다.",
-      "headlines": [
-        {
-          "title": "외국인, 이틀간 '삼전닉스' 2.5조 던졌지만…반도체 ETF는 샀다",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-16T06:18:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016503117?sid=101"
-        },
-        {
-          "title": "“젠슨 황, 또 다른 외국인과 혼외 관계” 의회 청문회에서 시인",
-          "press": "khan.co.kr",
-          "publishedAt": "2026-12-16T05:47:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/032/0003489384?sid=104"
-        },
-        {
-          "title": "\"젠슨 황, 불륜 상대 더 나왔다...외국인 여성들 포함\" (NYT)",
-          "press": "economist.co.kr",
-          "publishedAt": "2026-12-16T04:44:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/243/0000107254?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "외국인 선물",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "외국인 영어로",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "외국인 정치활동",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "외국인 노동자",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "외국인 대출",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "한화 외국인 타자",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "외국인 한국 입국신고서",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "외국인 냄새",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "외국인 매수전환",
-          "reason": "연속 매도 이후 전환 시점 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "외국인 ETF매수",
-          "reason": "반도체 ETF는 산 배경에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "구글",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "구글 AI가 10대에게 부모와 관계를 끊으라 권고해 미국서 소송이 제기됐다.",
-      "headlines": [
-        {
-          "title": "\"구글 AI, 10대 소녀에 부모와 관계 끊어라 권고\"…미국서 소송",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-16T06:57:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016503288?sid=105"
-        },
-        {
-          "title": "구글보다 연산자원 90% 절감…국내 연구진, 고성능 AI 날씨 모델 개발",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-16T03:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005456090?sid=105"
-        },
-        {
-          "title": "'구글광고 담당입니다'…소상공인 두 번 울리는 광고대행사들",
-          "press": "biz.sbs.co.kr",
-          "publishedAt": "2026-12-16T03:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/374/0000549691?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "구글 제미나이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 번역기",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 영국",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 클래스룸",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 원",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 폼",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 홈",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "구글 소송결과",
-          "reason": "10대 피해 소송 판결 향방 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "구글 공식입장",
-          "reason": "AI 권고 논란에 대한 대응 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "메타",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "rising",
-      "isHot": true,
-      "why": "메타가 AI 학습용 종이책 2000만권을 스캔 후 폐기하려 추진한다.",
-      "headlines": [
-        {
-          "title": "카카오페이, 메타 이어 카나나까지…AI 결제 생태계 확장",
-          "press": "economist.co.kr",
-          "publishedAt": "2026-12-16T06:48:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/243/0000107261?sid=105"
-        },
-        {
-          "title": "메타, AI 학습 위해 종이책 2000만권 스캔 후 폐기 추진",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-15T10:19:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005455797?sid=101"
-        },
-        {
-          "title": "메타 AI 비서 '뮤즈', 카카오페이로 결제한다",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-15T22:51:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014385867?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "메타 ai 글라스",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메타 뮤즈",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메타 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메타 AI",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메타 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메타 키링",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메타 안경",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메타 글래스",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "메타 저작권소송",
-          "reason": "출판계 반발로 소송 가능성 주목",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "메타 외상공급",
-          "reason": "엔비디아 칩 외상 공급 후속 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "엔비디아",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "declining",
-      "isHot": false,
-      "why": "엔비디아가 中 수출허용 AI칩 출하를 중단하며 주가가 52주 신저가를 기록했다.",
-      "headlines": [
-        {
-          "title": "엔비디아 젠슨 황, 대외활동 재개... 1월 CES 기조연설",
-          "press": "chosun.com",
-          "publishedAt": "2026-12-15T22:55:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/023/0004015643?sid=105"
-        },
-        {
-          "title": "엔비디아 반토막에…증시 \"싸다\" vs \"악재 더 있다\" 팽팽",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-15T23:32:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016501582?sid=101"
-        },
-        {
-          "title": "\"엔비디아 中·동남아 수출 말아야\" 美상원, 상무부에 요구",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-15T19:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005455853?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "엔비디아 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 분기보고서",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 주식",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 젠슨황",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 실적발표",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 그래픽카드",
-          "searchVolume": 4740,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 전망",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 보고서",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "엔비디아 바닥",
-          "reason": "반토막 후 저점 여부 논쟁",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "엔비디아 실적",
-          "reason": "중국 포기 영향 숫자로 확인 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "오픈AI",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "declining",
-      "isHot": false,
-      "why": "오픈AI가 美정치권에 AI 전담 연방 규제기구 신설을 촉구했다.",
-      "headlines": [
-        {
-          "title": "'작심삼일' 결심 반품하러 갔더니…챗GPT가 새해 계획 짜준다[현장]",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-16T08:10:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014388009?sid=105"
-        },
-        {
-          "title": "오픈AI, 美정치권 찾아 AI 전담 연방 규제기구 신설 촉구",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-15T19:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016501331?sid=104"
-        },
-        {
-          "title": "AI 대표주 반토막, 서브프라임 판박이설까지 [트럼프 스톡커]",
-          "press": "sedaily.com",
-          "publishedAt": "2026-12-15T23:54:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/011/0004693291?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "오픈ai 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 대표",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 종류",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 순위",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 실적",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai ceo",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "플랜티넷",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "플랜티넷이 성착취·도박 사이트를 AI로 추적하는 정부 과제에 참여한다.",
-      "headlines": [
-        {
-          "title": "플랜티넷, AI로 성착취·도박 사이트 추적…정부 과제 참여",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-16T02:48:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016502401?sid=105"
-        },
-        {
-          "title": "플랜티넷, 성착취·도박 사이트 대응 AI 개발 사업 참여",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-16T00:56:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014386286?sid=101"
-        },
-        {
-          "title": "플랜티넷, 성착취·도박 사이트 AI로 시스템 추적한다",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-16T01:08:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006426168?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "플랜티넷 배당",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "플랜티넷 매출",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "플랜티넷 배당금",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "플랜티넷 기업정보",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "플랜티넷 당기순이익",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "플랜티넷 연봉",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "플랜티넷 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "플랜티넷 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "플랜티넷 급등",
-          "reason": "과제 참여 소식 후 주가 반응 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "AI 불법사이트",
-          "reason": "추적 기술 작동 방식 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "플랜티넷 실적",
-          "reason": "과제가 매출에 미칠 영향 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "리리아 4",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "구글이 콧노래로 5분짜리 곡을 만드는 음악 AI 리리아4를 공개했다.",
-      "headlines": [
-        {
-          "title": "구글, 음악 생성 AI '리리아4' 공개…작곡부터 세부 편집까지",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-16T01:11:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016501957?sid=105"
-        },
-        {
-          "title": "구글, 음악 생성 AI '리리아 4' 공개…콧노래로 5분짜리 곡 만든다",
-          "press": "zdnet.co.kr",
-          "publishedAt": "2026-12-16T00:47:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/092/0002449757?sid=105"
-        },
-        {
-          "title": "AI 음악도 원하는 부분만 수정…구글, 새 모델 '리리아4' 공개",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-16T05:30:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009348560?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "리리아",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "리리아4 출시일",
-          "reason": "일반 사용자 이용 시점 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "리리아4 무료",
-          "reason": "무료 사용 가능 여부 확인 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "리리아4 수노",
-          "reason": "기존 음악 AI와 성능 차이 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "리리아4 편집기능",
-          "reason": "부분 수정 기능 활용법 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "하빌리스 콘솔",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "투모로로보틱스가 피지컬 AI 통합 개발 플랫폼 하빌리스 콘솔을 공개했다.",
-      "headlines": [
-        {
-          "title": "투모로로보틱스, 피지컬 AI 개발 플랫폼 '하빌리스 콘솔' 공개",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-16T04:26:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006426322?sid=105"
-        },
-        {
-          "title": "투모로로보틱스, 피지컬 AI 통합 개발 플랫폼 '하빌리스 콘솔' 공개",
-          "press": "etnews.com",
-          "publishedAt": "2026-12-16T04:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/030/0003497551?sid=101"
-        },
-        {
-          "title": "투모로 로보틱스, 피지컬 AI 통합 개발 플랫폼 '하빌리스 콘솔 1.0' 공개",
-          "press": "irobotnews.com",
-          "publishedAt": "2026-12-16T08:36:00.000Z",
-          "link": "https://www.irobotnews.com/news/articleView.html?idxno=50145"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "하빌리스",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "투모로 로보틱스",
@@ -6710,7 +6466,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "김영완 신임 단장",
@@ -7548,249 +7305,6 @@
         {
           "keyword": "한국딥러닝 기업가치",
           "reason": "수주 급증에 따른 투자 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "김미소 치어리더",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "김미소 치어리더의 응원 현장 사진이 잇따라 보도됐다",
-      "headlines": [
-        {
-          "title": "[사진] 김미소 치어리더, 상큼 발랄",
-          "press": "osen.co.kr",
-          "publishedAt": "2026-12-14T14:05:00.000Z",
-          "link": "https://m.sports.naver.com/basketball/article/109/0005653511"
-        },
-        {
-          "title": "[포토] 김미소 치어리더 '사랑스러워'",
-          "press": "rookie.co.kr",
-          "publishedAt": "2026-11-29T08:04:00.000Z",
-          "link": "https://m.sports.naver.com/basketball/article/398/0000105972"
-        },
-        {
-          "title": "[사진] 김미소 치어리더, 신나게",
-          "press": "osen.co.kr",
-          "publishedAt": "2026-12-14T14:05:00.000Z",
-          "link": "https://m.sports.naver.com/basketball/article/109/0005653513"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "김미소",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "김미소 치어리더 유튜브",
-          "reason": "개인 채널 활동 여부 궁금증",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "김미소 치어리더 경력",
-          "reason": "주목도 상승에 이력 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "이혜영",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "이혜영이 전 남편 이상민의 빚을 모르고 이혼한 뒤 30~40억을 대신 갚았다고 밝혔다",
-      "headlines": [
-        {
-          "title": "“김밥으로 끼니 때웠다”…이혜영, 전 남편 빚 40억원 대신 갚아준 이...",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-14T06:03:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/009/0005777543?sid=103"
-        },
-        {
-          "title": "이혜영, 30~40억 갚은 사연…\"나도 빚 있는지도 모르고 이혼했다\"",
-          "press": "fnnews.com",
-          "publishedAt": "2026-12-14T06:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/014/0005618861?sid=103"
-        },
-        {
-          "title": "이혜영 \"이상민 빚 모르고 이혼…30~40억 대신 갚아\"",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-14T06:17:00.000Z",
-          "link": "https://m.entertain.naver.com/article/003/0014382085"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "이혜영 배우",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "이혜영 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "이혜영 부재훈",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "이혜영 리즈",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "배우 이혜영",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "이혜영 자녀",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "이혜영 사주",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "이혜영 가수",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "이혜영 건강",
-          "reason": "빚 갚느라 아픈 듯 발언에 걱정",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "이혜영 출연 프로그램",
-          "reason": "발언이 나온 방송 다시보기 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "솔트룩스",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "rising",
-      "isHot": true,
-      "why": "솔트룩스가 오픈AI·MS 주도 AI 컨텍스트 표준 협력체에 국내 유일로 합류했다",
-      "headlines": [
-        {
-          "title": "솔트룩스, 글로벌 AI 에이전트 데이터 호환 컨소시엄 합류",
-          "press": "digitaltoday.co.kr",
-          "publishedAt": "2026-12-14T06:56:00.000Z",
-          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722440"
-        },
-        {
-          "title": "솔트룩스, 오픈AI·MS 주도 'AI 컨텍스트 표준' 협력체 합류",
-          "press": "economist.co.kr",
-          "publishedAt": "2026-12-14T06:57:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/243/0000107163?sid=105"
-        },
-        {
-          "title": "솔트룩스, 글로벌 AI 표준화 동참…기업용 AI 시장 정조준",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-14T07:40:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006425124?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "솔트룩스 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "솔트룩스 기업정보",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "솔트룩스 주가 전망",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "솔트룩스 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "솔트룩스 양자",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "솔트룩스 관련주",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "솔트룩스 목표주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "솔트룩스 연봉",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "솔트룩스 수혜",
-          "reason": "표준 합류에 따른 사업 효과 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "솔트룩스 실적발표",
-          "reason": "기업용 AI 시장 성과 확인 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "솔트룩스 신사업",
-          "reason": "글로벌 협력 후 사업 확장 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "솔트룩스 외국인 매수",
-          "reason": "호재 이후 수급 변화 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
