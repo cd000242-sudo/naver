@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T03:02:39.433Z",
+ "builtAt": "2026-12-16T03:12:42.530Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,67 +11,67 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "19일 트럼프와 정상회담",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 38,
-   "recent20": 3,
-   "press": 34,
-   "firstArticleAt": "2026-12-16T01:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령, 19일 트럼프와 정상회담…안보는 '핵잠', 경제는 '조선'",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-16T02:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005620094?sid=100"
-    },
-    {
-     "title": "靑 \"관세 15% 틀 안서 협의\"…19일 한미 정상회담서 핵잠 논의 가속화",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-16T02:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003167066?sid=100"
-    },
-    {
-     "title": "李대통령-트럼프 정상회담 성사…핵잠·통상 해법 찾을까",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-16T02:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549678?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "이재명 대통령 장관 후보자 청문보고서",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 30,
-   "recent20": 9,
-   "press": 26,
+   "articles90": 33,
+   "recent20": 6,
+   "press": 30,
    "firstArticleAt": "2026-12-16T01:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李 대통령, 임웅순·강금실·홍익표 청문보고서 송부 요청",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-16T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001891594?sid=100"
+     "title": "李대통령, 임웅순 청문보고서 오늘까지 재송부 요청…강금실·홍익표는...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-16T03:08:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449879"
     },
     {
-     "title": "李대통령, 순방 중 임웅순 외교장관 청문보고서 요청…시한은 오늘",
+     "title": "李, 임웅순 외교장관 청문보고서 '당일' 재송부 요청…강금실·홍익표는...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-16T03:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003167081?sid=100"
+    },
+    {
+     "title": "李대통령, 임웅순·강금실·홍익표 청문보고서 재송부 요청",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-16T03:02:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612160099?mtm_campaign=naver"
+    }
+   ]
+  },
+  {
+   "keyword": "19일 트럼프와 정상회담",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 33,
+   "recent20": 3,
+   "press": 30,
+   "firstArticleAt": "2026-12-16T01:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[WIKI 이슈] 美日 정상, 北 완전한 비핵화 재확인…韓美 정상회담 앞두...",
+     "press": "wikileaks-kr.org",
+     "publishedAt": "2026-12-16T03:08:00.000Z",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196402"
+    },
+    {
+     "title": "19일 마러라고서 한미 정상회담‥\"경제·안보 논의\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-16T03:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542511?sid=100"
+    },
+    {
+     "title": "李대통령, 19일 트럼프와 정상회담…안보는 '핵잠', 경제는 '조선'",
      "press": "fnnews.com",
-     "publishedAt": "2026-12-16T03:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005620095?sid=100"
-    },
-    {
-     "title": "李대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-16T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016502417?sid=100"
+     "publishedAt": "2026-12-16T02:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005620094?sid=100"
     }
    ]
   },
@@ -80,13 +80,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 31,
-   "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-12-16T01:34:00.000Z",
+   "articles90": 30,
+   "recent20": 1,
+   "press": 19,
+   "firstArticleAt": "2026-12-16T01:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국민의힘, 조희대 탄핵 사유 6가지 반박 \"법 위반 인정 어려워\"",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-16T03:08:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000094144"
+    },
     {
      "title": "조희대 대법원장 부당탄핵·보복탄핵 대국민 보고대회",
      "press": "mk.co.kr",
@@ -98,12 +104,6 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-16T02:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016502397?sid=100"
-    },
-    {
-     "title": "국힘, '조희대 탄핵' 규탄 보고대회…\"與 소추안은 268쪽 궤변\"",
-     "press": "hg-times.com",
-     "publishedAt": "2026-12-16T02:30:00.000Z",
-     "link": "https://www.hg-times.com/news/articleView.html?idxno=307966"
     }
    ]
   },
@@ -112,10 +112,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-12-16T01:33:00.000Z",
+   "articles90": 17,
+   "recent20": 0,
+   "press": 17,
+   "firstArticleAt": "2026-12-16T01:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -140,99 +140,66 @@
    ]
   },
   {
-   "keyword": "장동혁 국민의힘 대표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 42,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-16T01:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국민의힘 “曺 탄핵은 李 재판 막기 위한 보복”…탄핵 반박 보고서 발...",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-16T02:56:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261216500109"
-    },
-    {
-     "title": "거리 민심 전한 장동혁 \"국민 분노 더 커…曺탄핵, 정권 끌어내릴 트리...",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-16T02:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144469?sid=100"
-    },
-    {
-     "title": "장동혁 \"曺탄핵, 정권 끌어내리는 트리거 될 것\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-16T02:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195672?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "시장",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 11,
-   "press": 10,
-   "firstArticleAt": "2026-12-16T02:56:00.000Z",
+   "articles90": 9,
+   "recent20": 9,
+   "press": 9,
+   "firstArticleAt": "2026-12-16T03:04:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "㈜한화 건설부문, 전력·냉각 기술 앞세워 데이터센터 시장 공략",
-     "press": "datanews.co.kr",
-     "publishedAt": "2026-12-16T03:00:00.000Z",
-     "link": "http://www.datanews.co.kr/news/article.html?no=148214"
+     "title": "김보라 안성시장, 시민이 직접 선택하는 기부문화 조성...취약계층 지원...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-16T03:10:00.000Z",
+     "link": "https://www.ajunews.com/view/20261216120117860"
     },
     {
-     "title": "홈앤쇼핑, 전통시장 판로 지원사업으로 2억3600만원 판매 실적",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-16T03:00:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612161158577520204ead0791_12"
+     "title": "박준면, 시장 노점상 대장으로 변신…'시고르 아모르' 합류",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-16T03:10:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=631917"
     },
     {
-     "title": "얽히고설킨 부동산 PF⋯한은 \"한 곳 부실 나면 시장 전체로 번져\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-16T03:00:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2661611"
+     "title": "창원시, 내서농산물도매시장 노후 지붕 정비 청신호",
+     "press": "newsgn.com",
+     "publishedAt": "2026-12-16T03:10:00.000Z",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=592497"
     }
    ]
   },
   {
-   "keyword": "전사자 발굴 유해 봉안식",
+   "keyword": "K푸드 수출거점 확대",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 4,
-   "press": 8,
-   "firstArticleAt": "2026-12-16T02:16:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-16T02:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "韓총리, 6·25 전사자 213위 봉안…\"이름을 찾는 일 계속해 나갈 것\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-16T02:48:00.000Z",
-     "link": "https://www.ajunews.com/view/20261216112618794"
+     "title": "K푸드, 2030년 미주 수출 40억 달러 도전…해외 공관 40곳·美 물류거점...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-16T02:56:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852223"
     },
     {
-     "title": "전사자에 대한 경례하는 한성숙 총리",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-16T02:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016502393?sid=100"
+     "title": "K푸드 수출거점 공관 40곳으로 확대…유엔 조달시장도 공략",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-16T02:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003497501?sid=101"
     },
     {
-     "title": "전사자에 경례하는 한성숙 총리",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-16T02:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016502390?sid=100"
+     "title": "K-푸드 수출거점 재외공관 40곳으로 확대…콘텐츠·관광 묶어 글로벌 판...",
+     "press": "foodnews.co.kr",
+     "publishedAt": "2026-12-16T02:08:00.000Z",
+     "link": "http://www.foodnews.co.kr/news/articleView.html?idxno=121442"
     }
    ]
   },
@@ -241,10 +208,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-16T01:42:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-16T01:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,14 +234,64 @@
      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894744"
     }
    ]
+  },
+  {
+   "keyword": "영현 봉송 한성숙 총리",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-16T01:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전사자에 경례하는 한성숙 총리",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-16T02:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016502389?sid=100"
+    },
+    {
+     "title": "영현 봉송 행렬 뒤따르는 한성숙 총리",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-16T02:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009348057?sid=100"
+    },
+    {
+     "title": "6.25 전사자 영현 봉송하는 한성숙 국무총리",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-16T02:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009348054?sid=100"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1672,
-  "matched": 773,
-  "avgLeadMin": 769,
+  "flagged": 1667,
+  "matched": 775,
+  "avgLeadMin": 785,
   "recent": [
+   {
+    "keyword": "광주대표도서관 1주기",
+    "hitKeyword": "다또아 별세 1주기",
+    "hitAt": "2026-12-16T12:00:00+09:00",
+    "leadMin": 7070
+   },
+   {
+    "keyword": "광주대표도서관 1주기 추모",
+    "hitKeyword": "다또아 별세 1주기",
+    "hitAt": "2026-12-16T12:00:00+09:00",
+    "leadMin": 7019
+   },
+   {
+    "keyword": "청년 고용률 최소 증가",
+    "hitKeyword": "청년 고용률 최저",
+    "hitAt": "2026-12-16T12:00:00+09:00",
+    "leadMin": 38
+   },
    {
     "keyword": "틈만나면 한효주 공명 출연",
     "hitKeyword": "틈만나면 시청률",
@@ -316,24 +333,6 @@
     "hitKeyword": "챗GPT 보험 소송 승소",
     "hitAt": "2026-12-16T10:30:00+09:00",
     "leadMin": 1345
-   },
-   {
-    "keyword": "제이블랙 이상형 남자",
-    "hitKeyword": "제이블랙 부부 방송 출연",
-    "hitAt": "2026-12-16T10:30:00+09:00",
-    "leadMin": 602
-   },
-   {
-    "keyword": "동상이몽2 제이블랙 출연",
-    "hitKeyword": "제이블랙 부부 방송 출연",
-    "hitAt": "2026-12-16T10:30:00+09:00",
-    "leadMin": 98
-   },
-   {
-    "keyword": "서대문구 빌라 화재",
-    "hitKeyword": "서대문구 화재 수사",
-    "hitAt": "2026-12-16T10:30:00+09:00",
-    "leadMin": 88
    }
   ]
  }
