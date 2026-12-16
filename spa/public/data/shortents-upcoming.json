@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T22:27:24.251Z",
+ "builtAt": "2026-12-16T22:37:27.133Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "러트닉 삼성 지분 요구",
+   "keyword": "이강인 도움 아틀레티코",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 19,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-16T21:14:00.000Z",
+   "articles90": 27,
+   "recent20": 8,
+   "press": 20,
+   "firstArticleAt": "2026-12-16T21:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[비즈 인사이트] 삼성전자, 美 텍사스 투자 181조로 확대…러트닉 '삼성...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-16T22:25:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9689"
+     "title": "'첫 멀티 도움' 이강인, 국왕컵 5-0 완승 선봉…시즌 3골 4도움",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-16T22:36:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/079/0004221139"
     },
     {
-     "title": "러트닉 美 상무장관, ‘삼성 지분 15% 요구’ 보도 전면 부인… 기사 철...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-16T22:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001212202?sid=104"
+     "title": "환상 코너킥에 킬패스까지...이강인, ATM 이적 후 첫 멀티 도움",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-16T22:33:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261217000057"
     },
     {
-     "title": "\"러트닉, 삼성 지분 15% 요구에…李, 방미 취소까지 거론\"",
-     "press": "newsverse.kr",
-     "publishedAt": "2026-12-16T22:16:00.000Z",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12278"
+     "title": "이강인, 국왕컵서 제대로 폭발…이적 후 첫 ‘2도움’ 올리며 평점 9.0 ...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-16T22:32:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/011/0004693696"
     }
    ]
   },
@@ -47,30 +48,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 13,
    "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-16T21:02:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-16T21:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한미 국방 \"내년초 美서 SCM 개최…전작권 논의 진전 기대\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-16T22:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006426699?sid=100"
+    },
+    {
+     "title": "한미 국방장관, 전작권 원론적 입장 재확인…미묘한 온도 차",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-16T22:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983021?sid=100"
+    },
     {
      "title": "한미, 전작권 목표연도 논의 이어간다…2027년 초 SCM 기대",
      "press": "gukjenews.com",
      "publishedAt": "2026-12-16T22:24:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784575"
-    },
-    {
-     "title": "[2026결산] 쿠팡부터 정보사안까지…난기류 휩싸인 한미관계",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-16T22:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016503990?sid=100"
-    },
-    {
-     "title": "한미, 내년 초 전작권 전환 목표연도 발표 예고",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-16T22:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012314934?sid=100"
     }
    ]
   },
@@ -79,42 +80,75 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 10,
    "recent20": 2,
-   "press": 8,
+   "press": 10,
    "firstArticleAt": "2026-12-16T21:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "국제유가, 美 원유재고 감소·중동 유조선 피격에 3% 안팎 급등",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-16T22:32:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891012"
+    },
+    {
+     "title": "유조선 연쇄 피격에 유엔 시설까지…중동 긴장 고조에 유가 급등[오늘아...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-16T22:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004221136?sid=104"
+    },
+    {
      "title": "호르무즈서 아덴만까지, 번지는 유조선 피격…국제유가 급등",
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-16T22:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012314935?sid=104"
-    },
-    {
-     "title": "필라델피아 반도체 6% 급등‥국제유가는 3% 안팎 올라",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-16T22:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542696?sid=104"
-    },
-    {
-     "title": "[뉴욕증시]기술주 급등에 일제히 상승 마감…나스닥 1.48% ↑",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-16T21:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005857500?sid=101"
     }
    ]
   },
   {
-   "keyword": "이재명 김혜경 페루 도착",
+   "keyword": "한국산 자동차 부품 EU산 인정",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-16T21:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[뉴스+]EU '역내 부품' 기준 강화…현대모비스·한온시스템 등 韓 부품사...",
+     "press": "businessplus.kr",
+     "publishedAt": "2026-12-16T22:28:00.000Z",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121588"
+    },
+    {
+     "title": "EU 내부 이견에 韓 車부품 ‘유럽산’ 인정 제동…업계 ‘촉각’",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-16T22:26:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612170005"
+    },
+    {
+     "title": "EU산 '저탄소강 우대'에 K철강 비상⋯현대제철·포스코 유럽 판로 '새 변...",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-16T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001084734?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "페루 도착한 이재명과 김혜경",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-16T20:58:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-16T21:18:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -139,77 +173,62 @@
    ]
   },
   {
-   "keyword": "두산에너빌리티",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-16T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "두산에너빌리티, 체코 원전 5.6조원 계약 유지…신규 시공사 선정 변수",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-16T22:16:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302728"
-    },
-    {
-     "title": "두산에너빌리티, 기계 브랜드평판 1위 지켰다…레인보우로보틱스 39% 급...",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-16T21:56:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515001"
-    },
-    {
-     "title": "한전기술 3%대 상승…원전주 대체로 올라, 두산에너빌리티 1%대",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-16T21:00:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=636843"
-    }
-   ]
-  },
-  {
-   "keyword": "황재균, 김구라 언급",
+   "keyword": "북한인권결의안 채택",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-16T20:58:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-16T21:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'이혼' 황재균 \"부부상담 잘해줬는데...실전은 많이 달라\"(라스)[전일야...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-16T21:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002090630"
+     "title": "유엔총회, 미국 기권 속 북한인권결의안 표결 채택…11년 만에",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-16T22:18:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889528"
     },
     {
-     "title": "“한때 유명 연예인 사로잡아” 황재균, 전처 지연+이혼 언급에 숙연(라...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-16T20:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001197887"
+     "title": "유엔, 22년 연속으로 北 인권결의안 채택...11년 만에 투표",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-16T22:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005620524?sid=104"
     },
     {
-     "title": "류현진, ♥배지현 정색 포착된 야구장 사건 언급 “5살 아들과 목욕탕도...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-16T20:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001197884"
+     "title": "유엔, 北 인권결의안 22년 연속 채택… 11년 만에 표결 거쳐 통과",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-16T22:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001212201?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1679,
-  "matched": 785,
-  "avgLeadMin": 820,
+  "flagged": 1678,
+  "matched": 787,
+  "avgLeadMin": 823,
   "recent": [
+   {
+    "keyword": "피클",
+    "hitKeyword": "피클 150만 돌파",
+    "hitAt": "2026-12-17T07:30:00+09:00",
+    "leadMin": 4099
+   },
+   {
+    "keyword": "모레노 감독 입국",
+    "hitKeyword": "모레노 감독 입국",
+    "hitAt": "2026-12-17T07:30:00+09:00",
+    "leadMin": 103
+   },
+   {
+    "keyword": "통합 대한항공 출범",
+    "hitKeyword": "아시아나 대한항공 통합",
+    "hitAt": "2026-12-17T07:30:00+09:00",
+    "leadMin": 43
+   },
    {
     "keyword": "이재명 G20 페루 방문",
     "hitKeyword": "G20 분열 속 폐막",
@@ -251,24 +270,6 @@
     "hitKeyword": "삼전닉스 ETF 손실",
     "hitAt": "2026-12-16T19:00:00+09:00",
     "leadMin": 286
-   },
-   {
-    "keyword": "커피",
-    "hitKeyword": "커피 쏟은 알바생 위로",
-    "hitAt": "2026-12-16T17:30:00+09:00",
-    "leadMin": 3067
-   },
-   {
-    "keyword": "이재명 트럼프 마러라고 회담",
-    "hitKeyword": "트럼프 시진핑 만찬회담",
-    "hitAt": "2026-12-16T17:30:00+09:00",
-    "leadMin": 297
-   },
-   {
-    "keyword": "베트남 무관세 합의",
-    "hitKeyword": "김태엽호 베트남 역전승",
-    "hitAt": "2026-12-16T16:30:00+09:00",
-    "leadMin": 3410
    }
   ]
  }
