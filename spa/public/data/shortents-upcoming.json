@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T23:17:39.771Z",
+ "builtAt": "2026-12-16T23:27:43.361Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,13 +16,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 73,
-   "recent20": 7,
-   "press": 59,
+   "articles90": 75,
+   "recent20": 4,
+   "press": 60,
    "firstArticleAt": "2026-12-16T22:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 임웅순 외교장관 임명…한미회담 전열 정비",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-16T23:24:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261217500023"
+    },
     {
      "title": "李대통령, 페루서 임웅순 외교부 장관 임명안 재가",
      "press": "seoul.co.kr",
@@ -34,44 +40,38 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-16T23:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016504049?sid=100"
-    },
-    {
-     "title": "李대통령, 임웅순 외교장관 임명안 재가...한미 정상회담 참석할 듯",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-12-16T23:10:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=924179"
     }
    ]
   },
   {
-   "keyword": "한미 전작권 논의 기대",
+   "keyword": "트럼프 시진핑 북한 논의",
    "sources": [
     "nate"
    ],
-   "articles90": 14,
-   "recent20": 6,
-   "press": 14,
-   "firstArticleAt": "2026-12-16T21:56:00.000Z",
+   "articles90": 40,
+   "recent20": 9,
+   "press": 37,
+   "firstArticleAt": "2026-12-16T22:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "19일 마러라고 한미 정상회담…관건은 '동맹의 실익'",
-     "press": "newsfreezone.co.kr",
-     "publishedAt": "2026-12-16T23:12:00.000Z",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724860"
+     "title": "트럼프 \"시진핑과 北 문제 간략히 논의…AI 안전장치 의향\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-16T23:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009349626?sid=104"
     },
     {
-     "title": "한·미 국방장관, 공동발표문에 '전작권 전환 목표연도 발표' 명시",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-16T23:08:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324540&inflow=N"
+     "title": "트럼프 \"시진핑과 만찬서 북한 간략 논의\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-16T23:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983043?sid=104"
     },
     {
-     "title": "한미 \"내년초 SCM서 전작권 전환연도 발표 기대\"…정상회담서 조율 주목",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-16T23:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004221141?sid=100"
+     "title": "[속보]트럼프 “시진핑과 북 문제 논의…중국과 첨단 아닌 반도체 협력...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-16T23:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002840646?sid=104"
     }
    ]
   },
@@ -80,30 +80,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 14,
    "recent20": 5,
-   "press": 12,
-   "firstArticleAt": "2026-12-16T21:49:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-16T22:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국제유가 3%대 급등…중동 유조선 피격·美 재고 감소 영향",
-     "press": "issuenbiz.com",
-     "publishedAt": "2026-12-16T23:08:00.000Z",
-     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82754"
+     "title": "코스피, 美 반도체 급등에 반등 기대",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-16T23:26:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317889"
     },
     {
-     "title": "반도체 훈풍에 프리마켓부터 들썩…SK하이닉스 5%·삼성전자 4% 급등",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-16T23:08:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784624"
+     "title": "국제유가, 미 원유재고 감소·중동 유조선 피격에 3% 안팎 급등",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-16T23:20:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547408"
     },
     {
-     "title": "뉴욕증시, AI 반도체주 강세에 일제히 상승...국제유가, 급등",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-16T23:04:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895178"
+     "title": "국제유가, 중동발 공급 불안에 3%대 급반등",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-16T23:20:00.000Z",
+     "link": "https://www.viva100.com/article/20261217500083"
+    }
+   ]
+  },
+  {
+   "keyword": "5년 연속 올해의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-16T22:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "셰플러, 5년 연속 PGA 올해의 선수… '골프황제' 우즈와 타이",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-16T23:24:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032051"
+    },
+    {
+     "title": "‘하자 판정 0건’ GS건설, 5년 만에 시평 3위 복귀",
+     "press": "segye.com",
+     "publishedAt": "2026-12-16T23:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183755?sid=101"
+    },
+    {
+     "title": "셰플러, 우즈와 어깨 나란히…'5년 연속 올해의 선수'",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-16T23:07:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/277/0005857543"
     }
    ]
   },
@@ -113,42 +145,41 @@
     "signal.bz"
    ],
    "articles90": 11,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-16T21:48:00.000Z",
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-16T21:58:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "이재명 대통령, G20 이어 페루 공식방문…방산·핵심광물 협력 고도화",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-16T23:18:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157302"
+    },
+    {
+     "title": "이 대통령, 페루 방문…첫 일정으로 동포 간담회",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-16T23:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447967?sid=100"
+    },
     {
      "title": "이재명 대통령, 트럼프와 19일 회담…대미 투자·핵추진잠수함 논의",
      "press": "gukjenews.com",
      "publishedAt": "2026-12-16T23:00:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784625"
-    },
-    {
-     "title": "李대통령, 페루서 임웅순 외교장관 임명 재가...19일 한미정상회담 참석...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-16T22:52:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74503"
-    },
-    {
-     "title": "李, 페루서 임웅순 외교장관도 임명 강행…'순방 중 전자결재 인사' 뉴...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-16T22:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000657893?sid=100"
     }
    ]
   },
   {
-   "keyword": "김정은 군수공장 시찰",
+   "keyword": "김정은 군수공장 방문",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-16T21:54:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-16T22:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -165,42 +196,10 @@
      "link": "https://n.news.naver.com/mnews/article/056/0012314959?sid=100"
     },
     {
-     "title": "김정은, 주요 군수공장 시찰...생산 능력 확대 지시",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-16T23:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002447965?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "변호사",
-   "sources": [
-    "google"
-   ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-16T22:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "텍사스주 법원서 발언한 이민 변호사…베네수엘라 이민자 선고 공판 예...",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-16T23:14:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784646"
-    },
-    {
-     "title": "[변호사 칼럼] 상표법위반 압수수색, 재고와 거래자료를 압수당했다면",
-     "press": "idsn.co.kr",
-     "publishedAt": "2026-12-16T23:06:00.000Z",
-     "link": "https://idsn.co.kr/news/view/1065579710908227"
-    },
-    {
-     "title": "변호사 대신 챗GPT로…대형 보험사에 '승소'",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-16T23:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411147?sid=102"
+     "title": "김정은, 핵 기지 이어 군수공장도 방문 \"생산능력 부단히 확대\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-16T23:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004221143?sid=100"
     }
    ]
   },
@@ -209,10 +208,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-16T21:56:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-16T22:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -239,9 +238,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1680,
-  "matched": 792,
-  "avgLeadMin": 825,
+  "flagged": 1678,
+  "matched": 790,
+  "avgLeadMin": 827,
   "recent": [
    {
     "keyword": "전국 강풍 주의",
