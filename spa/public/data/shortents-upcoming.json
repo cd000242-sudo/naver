@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T04:13:21.703Z",
+ "builtAt": "2026-12-16T04:23:25.365Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,32 +8,64 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 20,
  "candidates": [
+  {
+   "keyword": "벤츠 에어포트 스튜디오",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 28,
+   "recent20": 4,
+   "press": 27,
+   "firstArticleAt": "2026-12-16T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "벤츠코리아, 인천공항 2터미널에 브랜드 체험 공간 개관",
+     "press": "autotimes.co.kr",
+     "publishedAt": "2026-12-16T04:22:00.000Z",
+     "link": "http://autotimes.co.kr/detail.php?number=690413&thread=27"
+    },
+    {
+     "title": "벤츠, 인천공항에 '에어포트 스튜디오' 개관…“고객 서비스 차별화”",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-16T04:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003497575?sid=103"
+    },
+    {
+     "title": "공항까지 들어간 메르세데스-벤츠…전시장 밖 고객 잡기",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-16T04:16:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=759485"
+    }
+   ]
+  },
   {
    "keyword": "임웅순 재송부 요청",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-16T02:44:00.000Z",
+   "articles90": 16,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-16T02:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청",
+     "press": "kado.net",
+     "publishedAt": "2026-12-16T04:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000217426?sid=100"
+    },
     {
      "title": "李, 임웅순·강금실·홍익표 청문보고서 재송부 요청",
      "press": "m-i.kr",
      "publishedAt": "2026-12-16T04:10:00.000Z",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2031778"
-    },
-    {
-     "title": "이 대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-16T04:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000164107?sid=100"
     },
     {
      "title": "이 대통령, 강금실 등 청문보고서 재송부 요청",
@@ -80,24 +112,24 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
+   "articles90": 17,
    "recent20": 5,
-   "press": 13,
+   "press": 14,
    "firstArticleAt": "2026-12-16T02:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "19일 이재명-트럼프 4번째 정상회담… ‘알래스카 LNG’ 담판 지을까",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-16T04:22:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261216510407?OutUrl=naver"
+    },
+    {
      "title": "李, 19일 한·미 회담…트럼프, ‘겨울 백악관’ 마러라고로 초대",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-16T04:09:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003572979?sid=100"
-    },
-    {
-     "title": "19일, 한미정상회담 예정...트럼프 'G20 사익추구' 논란 [뉴스나우]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-16T04:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002447581?sid=104"
     },
     {
      "title": "마러라고에서 쓰는 '마스가 2라운드'…관세협상 카드서 성장동력으로",
@@ -108,47 +140,143 @@
    ]
   },
   {
-   "keyword": "6·25 전사자 발굴유해",
+   "keyword": "이종욱 박남춘 점검",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-16T02:45:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-16T03:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "韓총리 \"6·25전사자 유해 이름 찾는 일 계속…헌신에 합당한 보상·예우...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-16T04:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014387028?sid=100"
+     "title": "[포토]탐지견이 찾아낸 탐지물 살펴보는 이종욱 관세청장-박남춘 인천국...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-16T04:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006426309?sid=100"
     },
     {
-     "title": "韓총리, 6·25 전사자 213위 봉안…\"이름을 찾는 일 계속해 나갈 것\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-16T02:48:00.000Z",
-     "link": "https://www.ajunews.com/view/20261216112618794"
-    },
-    {
-     "title": "6·25전사자 발굴유해 합동봉안식",
+     "title": "위해물품 단속 현장 찾은 이종욱 청장과 박남춘 사장",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-16T02:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016502394?sid=100"
+     "publishedAt": "2026-12-16T03:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016502611?sid=102"
+    },
+    {
+     "title": "마약탐지견 탐지시연 지켜보는 이종욱 청장과 박남춘 사장",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-16T03:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016502609?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "윤상도",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-16T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 탄핵 후폭풍…윤상도 서울북부지법원장 사의 표명",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-16T04:10:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261216510172?OutUrl=naver"
+    },
+    {
+     "title": "윤상도 서울북부지법원장 사의 표명…조희대 탄핵국면 첫 법원장 사의",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-16T03:24:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612160102?mtm_campaign=naver"
+    },
+    {
+     "title": "윤상도 서울북부지법원장 사의 표명…조희대 탄핵안 가결 후 처음",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-16T03:04:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369048"
+    }
+   ]
+  },
+  {
+   "keyword": "박규리 외사시 후유증 고백",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-16T02:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박규리, 34세에 겪은 급성 뇌출혈…\"외사시 후유증 남아\" (기분 좋은 날...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-16T04:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331372"
+    },
+    {
+     "title": "박규리, 34세에 뇌출혈로 죽을 뻔했다…14년째 외사시 후유증",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-16T03:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001310766"
+    },
+    {
+     "title": "가수 박규리, 34세에 겪은 뇌출혈… \"외사시 후유증 남아\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-16T02:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000971744"
+    }
+   ]
+  },
+  {
+   "keyword": "기계체조 여성스포츠대상 수상",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-16T02:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사진]대상 수상하는 김길리",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-16T03:11:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/109/0005654127"
+    },
+    {
+     "title": "[사진]대상 수상 소감 말하는 김길리",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-16T03:11:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/109/0005654129"
+    },
+    {
+     "title": "[사진]여자농구 국가대표팀 'MBN 여성스포츠대상 최우수상'",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-16T02:58:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/109/0005654123"
     }
    ]
   },
   {
    "keyword": "장동혁 대표 참석",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-16T02:46:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-16T03:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -175,7 +303,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1663,
+  "flagged": 1665,
   "matched": 767,
   "avgLeadMin": 789,
   "recent": [
