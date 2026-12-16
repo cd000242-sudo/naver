@@ -8,11 +8,32 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "조정식 의장 서울함 방문",
-          "title": "조정식 의장 서울함 방문",
-          "rawKeyword": "조정식 의장 서울함 방문",
+          "keyword": "조희대 탄핵소추단 규탄",
+          "title": "조희대 탄핵소추단 규탄",
+          "rawKeyword": "조희대 탄핵소추단 규탄",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
+          "source": "naver",
+          "expansions": [
+            "조희대 탄핵",
+            "조희대 탄핵 이유",
+            "조희대 대법원장",
+            "조희대 나무위키",
+            "조희대 윤석열",
+            "조희대 임기",
+            "조희대 탄핵안",
+            "조희대고향"
+          ],
+          "expansionSeed": "조희대"
+        },
+        {
+          "id": "naver-2",
+          "rank": 2,
+          "keyword": "조정식 국회의장 해군 방문",
+          "title": "조정식 국회의장 해군 방문",
+          "rawKeyword": "조정식 국회의장 해군 방문",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 99,
           "source": "naver",
           "expansions": [
             "조정식 국회의장",
@@ -27,13 +48,34 @@
           "expansionSeed": "조정식"
         },
         {
-          "id": "naver-2",
-          "rank": 2,
+          "id": "naver-3",
+          "rank": 3,
+          "keyword": "쿠팡 퇴직금 미지급 무죄",
+          "title": "쿠팡 퇴직금 미지급 무죄",
+          "rawKeyword": "쿠팡 퇴직금 미지급 무죄",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "naver",
+          "expansions": [
+            "쿠팡 고객센터",
+            "쿠팡 알바",
+            "쿠팡 로켓배송",
+            "쿠팡파트너스",
+            "쿠팡 물류센터",
+            "쿠팡플레이",
+            "쿠팡이츠",
+            "쿠팡 채용"
+          ],
+          "expansionSeed": "쿠팡"
+        },
+        {
+          "id": "naver-4",
+          "rank": 4,
           "keyword": "미중 정상 반도체 협력",
           "title": "미중 정상 반도체 협력",
           "rawKeyword": "미중 정상 반도체 협력",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
+          "priority": 97,
           "source": "naver",
           "expansions": [
             "미중정상회담",
@@ -48,55 +90,34 @@
           "expansionSeed": "미중"
         },
         {
-          "id": "naver-3",
-          "rank": 3,
-          "keyword": "올해 관람객 2000만 돌파",
-          "title": "올해 관람객 2000만 돌파",
-          "rawKeyword": "올해 관람객 2000만 돌파",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "naver",
-          "expansions": [
-            "올해 무슨해",
-            "올해 띠",
-            "올해 무슨띠",
-            "올해 삼재띠",
-            "올해년도",
-            "올해의 사자성어",
-            "올해 눈",
-            "올해 첫눈"
-          ],
-          "expansionSeed": "올해"
-        },
-        {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "조희대 대법원장 파면 촉구",
-          "title": "조희대 대법원장 파면 촉구",
-          "rawKeyword": "조희대 대법원장 파면 촉구",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "조희대 대법원장",
-            "조희대 탄핵",
-            "조희대 탄핵 이유",
-            "조희대 나무위키",
-            "조희대 윤석열",
-            "조희대 임기",
-            "조희대 탄핵안",
-            "조희대고향"
-          ],
-          "expansionSeed": "조희대"
-        },
-        {
           "id": "naver-5",
           "rank": 5,
+          "keyword": "고속도로 국가계획 반영",
+          "title": "고속도로 국가계획 반영",
+          "rawKeyword": "고속도로 국가계획 반영",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "naver",
+          "expansions": [
+            "고속도로 교통상황",
+            "고속도로 cctv",
+            "고속도로 통행료",
+            "고속도로 통행료 미납",
+            "고속도로 다자녀 할인",
+            "경부고속도로",
+            "영동고속도로",
+            "고속도로 가족"
+          ],
+          "expansionSeed": "고속도로"
+        },
+        {
+          "id": "naver-6",
+          "rank": 6,
           "keyword": "어벤져스 둠스데이 오늘 개봉",
           "title": "어벤져스 둠스데이 오늘 개봉",
           "rawKeyword": "어벤져스 둠스데이 오늘 개봉",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
+          "priority": 95,
           "source": "naver",
           "expansions": [
             "어벤져스 둠스데이",
@@ -111,55 +132,55 @@
           "expansionSeed": "어벤져스"
         },
         {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "금값시세",
-          "title": "금",
-          "rawKeyword": "금",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "금값시세",
-            "금시세",
-            "금 1돈 시세",
-            "한국금거래소",
-            "금 1돈",
-            "금 한돈 시세",
-            "금값",
-            "금 팔때 시세"
-          ],
-          "expansionSeed": "금"
-        },
-        {
           "id": "naver-7",
           "rank": 7,
-          "keyword": "충청권 고속도로 국가계획 반영",
-          "title": "충청권 고속도로 국가계획 반영",
-          "rawKeyword": "충청권 고속도로 국가계획 반영",
+          "keyword": "창원시",
+          "title": "창원시",
+          "rawKeyword": "창원시",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "naver",
           "expansions": [
-            "충청권 광역철도",
-            "충청권 대학",
-            "충청권 대학 순위",
-            "충청권 투어패스",
-            "충청권 온천",
-            "충청권 통일센터",
-            "충청권 지도",
-            "충청권 대학교"
+            "창원시청",
+            "창원시 홈페이지",
+            "창원시설공단",
+            "창원시 인구",
+            "창원실내수영장",
+            "창원 시티세븐",
+            "창원시장",
+            "창원신월고"
           ],
-          "expansionSeed": "충청권"
+          "expansionSeed": "창원시"
         },
         {
           "id": "naver-8",
           "rank": 8,
+          "keyword": "러우 최대 포로 교환",
+          "title": "러우 최대 포로 교환",
+          "rawKeyword": "러우 최대 포로 교환",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 93,
+          "source": "naver",
+          "expansions": [
+            "러우전쟁",
+            "러우 종전",
+            "러우전쟁 현황",
+            "러우휴전",
+            "러우란",
+            "러우전쟁 사망자",
+            "교환학생",
+            "전열교환기"
+          ],
+          "expansionSeed": "러우"
+        },
+        {
+          "id": "naver-9",
+          "rank": 9,
           "keyword": "임원 연봉 동결",
           "title": "임원 연봉 동결",
           "rawKeyword": "임원 연봉 동결",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 93,
+          "priority": 92,
           "source": "naver",
           "expansions": [
             "임원희",
@@ -174,46 +195,25 @@
           "expansionSeed": "임원"
         },
         {
-          "id": "naver-9",
-          "rank": 9,
-          "keyword": "직원기둥",
-          "title": "직원",
-          "rawKeyword": "직원",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 92,
-          "source": "naver",
-          "expansions": [
-            "직원 영어로",
-            "직원뿔",
-            "대학교직원신문",
-            "선관위 직원",
-            "직원기둥",
-            "선관위 직원 사망",
-            "금호타이어 직원",
-            "정지선 직원"
-          ],
-          "expansionSeed": "직원"
-        },
-        {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "내년 경제정책 민생",
-          "title": "내년 경제정책 민생",
-          "rawKeyword": "내년 경제정책 민생",
+          "keyword": "마비노기 모바일",
+          "title": "마비노기 모바일",
+          "rawKeyword": "마비노기 모바일",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "내년 띠",
-            "내년 무슨해",
-            "내년 최저임금",
-            "내년 무슨띠",
-            "내년 운세",
-            "내년 달력",
-            "내년 삼재띠",
-            "내년시급"
+            "마비노기 모바일 에반갤",
+            "마비노기 모바일 아카라이브",
+            "마비노기 모바일 시즌3",
+            "마비노기 모바일 직업",
+            "마비노기 모바일 사전등록",
+            "마비노기 모바일 갤",
+            "마비노기 모바일 쿠폰",
+            "마비노기 모바일 사전예약"
           ],
-          "expansionSeed": "내년"
+          "expansionSeed": "마비노기 모바일"
         }
       ]
     },
@@ -224,32 +224,53 @@
         {
           "id": "daum-1",
           "rank": 1,
-          "keyword": "제이블랙 네온 저작권료 0원",
-          "title": "제이블랙 네온 저작권료 0원",
-          "rawKeyword": "제이블랙 네온 저작권료 0원",
+          "keyword": "신현송 한은 지방 이전",
+          "title": "신현송 한은 지방 이전",
+          "rawKeyword": "신현송 한은 지방 이전",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "daum",
           "expansions": [
-            "제이블랙 학원",
-            "제이블랙 마리",
-            "제이블랙 나무위키",
-            "제이블랙 와이프",
-            "제이블랙 자녀",
-            "제이블랙 안무",
-            "제이블랙 혼혈",
-            "제이블랙 대학"
+            "지방이전",
+            "농협 지방이전",
+            "이전 뜻",
+            "주소이전",
+            "농협 이전",
+            "공공기관 이전",
+            "세종 이전",
+            "주소지 이전"
           ],
-          "expansionSeed": "제이블랙"
+          "expansionSeed": "이전"
         },
         {
           "id": "daum-2",
           "rank": 2,
+          "keyword": "어벤져스 둠스데이",
+          "title": "어벤져스 둠스데이",
+          "rawKeyword": "어벤져스 둠스데이",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "daum",
+          "expansions": [
+            "어벤져스 둠스데이 예매",
+            "어벤져스 둠스데이 보기전",
+            "어벤져스 둠스데이 개봉일",
+            "어벤져스 둠스데이 등장인물",
+            "어벤져스 둠스데이 스파이더맨",
+            "어벤져스 둠스데이 러닝타임",
+            "어벤져스 둠스데이 나무위키",
+            "어벤져스 둠스데이 예고편"
+          ],
+          "expansionSeed": "어벤져스 둠스데이"
+        },
+        {
+          "id": "daum-3",
+          "rank": 3,
           "keyword": "에코백",
           "title": "에코백",
           "rawKeyword": "에코백",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 99,
+          "priority": 98,
           "source": "daum",
           "expansions": [
             "연예인에코백",
@@ -261,17 +282,6 @@
             "에코백제작"
           ],
           "expansionSeed": "에코백"
-        },
-        {
-          "id": "daum-3",
-          "rank": 3,
-          "keyword": "면직이란",
-          "title": "면직이란",
-          "rawKeyword": "면직이란",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "daum",
-          "expansions": []
         },
         {
           "id": "daum-4",
@@ -297,53 +307,74 @@
         {
           "id": "daum-5",
           "rank": 5,
-          "keyword": "다또아 별세 1주기",
-          "title": "다또아 별세 1주기",
-          "rawKeyword": "다또아 별세 1주기",
+          "keyword": "송파구 종합청렴도 1등급",
+          "title": "송파구 종합청렴도 1등급",
+          "rawKeyword": "송파구 종합청렴도 1등급",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "daum",
           "expansions": [
-            "다또아 나무위키",
-            "1주기 뜻",
-            "1주기 제사",
-            "1주기 꽃",
-            "1주기 제사상",
-            "1주기 추도예배",
-            "1주기 제사 날짜",
-            "이순재 1주기"
+            "송파구 날씨",
+            "송파구청",
+            "송파구 맛집",
+            "송파구 아파트",
+            "송파구 보건소",
+            "송파구술집",
+            "송파구도서관",
+            "송파구청장"
           ],
-          "expansionSeed": "다또아"
+          "expansionSeed": "송파구"
         },
         {
           "id": "daum-6",
           "rank": 6,
-          "keyword": "쿠팡 CFS 대표 1심 무죄",
-          "title": "쿠팡 CFS 대표 1심 무죄",
-          "rawKeyword": "쿠팡 CFS 대표 1심 무죄",
+          "keyword": "장성원 도로변 화재 진화",
+          "title": "장성원 도로변 화재 진화",
+          "rawKeyword": "장성원 도로변 화재 진화",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "daum",
           "expansions": [
-            "쿠팡 CFS",
-            "쿠팡 고객센터",
-            "쿠팡 알바",
-            "쿠팡 로켓배송",
-            "쿠팡파트너스",
-            "쿠팡 물류센터",
-            "쿠팡플레이",
-            "쿠팡이츠"
+            "장성원시계",
+            "장성원부대찌개",
+            "장성원치과",
+            "장성원내과",
+            "장성원시계 정품",
+            "장성원시계 배터리",
+            "장성원시계 주차",
+            "진화 함소원"
           ],
-          "expansionSeed": "쿠팡"
+          "expansionSeed": "장성원"
         },
         {
           "id": "daum-7",
           "rank": 7,
+          "keyword": "최태원 최태원의 질문 출간",
+          "title": "최태원 최태원의 질문 출간",
+          "rawKeyword": "최태원 최태원의 질문 출간",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "daum",
+          "expansions": [
+            "sk 최태원 김희영",
+            "최태원 노소영",
+            "최태원 김희영 자녀",
+            "최태원 자녀",
+            "최태원 동거인",
+            "최태원 나무위키",
+            "최태원 김사랑",
+            "최태원 위자료"
+          ],
+          "expansionSeed": "최태원"
+        },
+        {
+          "id": "daum-8",
+          "rank": 8,
           "keyword": "복붙 뜻",
           "title": "복붙 뜻",
           "rawKeyword": "복붙 뜻",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 94,
+          "priority": 93,
           "source": "daum",
           "expansions": [
             "복붙 뜻",
@@ -358,55 +389,13 @@
           "expansionSeed": "복붙"
         },
         {
-          "id": "daum-8",
-          "rank": 8,
-          "keyword": "석탄발전 60기 폐지",
-          "title": "석탄발전 60기 폐지",
-          "rawKeyword": "석탄발전 60기 폐지",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 93,
-          "source": "daum",
-          "expansions": [
-            "석탄발전소 폐지",
-            "석탄발전소",
-            "석탄발전소 위치",
-            "석탄발전 비중",
-            "석탄발전소 원리",
-            "석탄발전 관련 기념일",
-            "폐지가격",
-            "검찰청 폐지"
-          ],
-          "expansionSeed": "석탄발전"
-        },
-        {
           "id": "daum-9",
           "rank": 9,
-          "keyword": "미중 정상 한반도 문제 논의",
-          "title": "미중 정상 한반도 문제 논의",
-          "rawKeyword": "미중 정상 한반도 문제 논의",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 92,
-          "source": "daum",
-          "expansions": [
-            "미중정상회담",
-            "미중년",
-            "문제적남자",
-            "옥탑방의 문제아들",
-            "문제 영어로",
-            "기출문제",
-            "cbt 기출문제",
-            "수학 문제"
-          ],
-          "expansionSeed": "미중"
-        },
-        {
-          "id": "daum-10",
-          "rank": 10,
           "keyword": "듄 파트3",
           "title": "듄 파트3",
           "rawKeyword": "듄 파트3",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 91,
+          "priority": 92,
           "source": "daum",
           "expansions": [
             "듄 파트3 예매",
@@ -419,6 +408,27 @@
             "듄 파트3 특전"
           ],
           "expansionSeed": "듄 파트3"
+        },
+        {
+          "id": "daum-10",
+          "rank": 10,
+          "keyword": "현대자동차",
+          "title": "현대자동차",
+          "rawKeyword": "현대자동차",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 91,
+          "source": "daum",
+          "expansions": [
+            "현대자동차 채용",
+            "현대자동차 주가",
+            "현대자동차서비스센터",
+            "현대자동차 대리점",
+            "현대자동차 블루핸즈",
+            "현대자동차 견적",
+            "현대자동차 종류",
+            "현대자동차 사고"
+          ],
+          "expansionSeed": "현대자동차"
         }
       ]
     },
@@ -429,74 +439,32 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "조정식 국회의장",
-          "title": "조정식 국회의장",
-          "rawKeyword": "조정식 국회의장",
+          "keyword": "고속도로 국가계획 반영",
+          "title": "고속도로 국가계획 반영",
+          "rawKeyword": "고속도로 국가계획 반영",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "조정식 국회의장",
-            "조정식 강사",
-            "조정식의 FM대행진",
-            "조정식아나운서",
-            "조정식 나무위키",
-            "조정식 라디오",
-            "전 국회의장",
-            "역대 국회의장"
+            "고속도로 교통상황",
+            "고속도로 cctv",
+            "고속도로 통행료",
+            "고속도로 통행료 미납",
+            "고속도로 다자녀 할인",
+            "경부고속도로",
+            "영동고속도로",
+            "고속도로 가족"
           ],
-          "expansionSeed": "조정식"
+          "expansionSeed": "고속도로"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "퇴직금 미지급 무죄",
-          "title": "퇴직금 미지급 무죄",
-          "rawKeyword": "퇴직금 미지급 무죄",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "nate",
-          "expansions": [
-            "퇴직금 미지급 신고",
-            "퇴직금 미지급",
-            "퇴직금계산기",
-            "퇴직금 지급기준",
-            "퇴직금 계산",
-            "퇴직금 지급일",
-            "퇴직금 수령방법",
-            "퇴직금 중간정산"
-          ],
-          "expansionSeed": "퇴직금"
-        },
-        {
-          "id": "nate-3",
-          "rank": 3,
-          "keyword": "어벤져스 둠스데이 오늘 개봉",
-          "title": "어벤져스 둠스데이 오늘 개봉",
-          "rawKeyword": "어벤져스 둠스데이 오늘 개봉",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "nate",
-          "expansions": [
-            "어벤져스 둠스데이",
-            "둠스데이 개봉일",
-            "중독자들 어벤져스",
-            "어벤져스 엔드게임",
-            "어벤져스 시리즈 순서",
-            "어벤져스 인피니티 워",
-            "어벤져스 등장인물",
-            "어벤져스5"
-          ],
-          "expansionSeed": "어벤져스"
-        },
-        {
-          "id": "nate-4",
-          "rank": 4,
           "keyword": "임원 연봉 동결",
           "title": "임원 연봉 동결",
           "rawKeyword": "임원 연봉 동결",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 97,
+          "priority": 99,
           "source": "nate",
           "expansions": [
             "임원희",
@@ -511,25 +479,67 @@
           "expansionSeed": "임원"
         },
         {
+          "id": "nate-3",
+          "rank": 3,
+          "keyword": "KIA 역량 교육",
+          "title": "KIA 역량 교육",
+          "rawKeyword": "KIA 역량 교육",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "nate",
+          "expansions": [
+            "KIA 타이거즈",
+            "KIA 김호령",
+            "KIAT",
+            "교육공무직",
+            "교육청",
+            "교육대기획 대한민국, 교육이 희망이다 - 클래스 UP! 교실을 깨워라 시즌4",
+            "교육부",
+            "교육부장관"
+          ],
+          "expansionSeed": "KIA"
+        },
+        {
+          "id": "nate-4",
+          "rank": 4,
+          "keyword": "한준호 장관 점검",
+          "title": "한준호 장관 점검",
+          "rawKeyword": "한준호 장관 점검",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "nate",
+          "expansions": [
+            "행안부장관 한준호",
+            "한준호 장관",
+            "한준호 나무위키",
+            "한준호 아나운서",
+            "한준호의원",
+            "한준호 학력",
+            "한준호 국회의원",
+            "한준호 프로필"
+          ],
+          "expansionSeed": "한준호"
+        },
+        {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "고속도로 국가계획 반영",
-          "title": "고속도로 국가계획 반영",
-          "rawKeyword": "고속도로 국가계획 반영",
+          "keyword": "석탄발전 폐지 지원",
+          "title": "석탄발전 폐지 지원",
+          "rawKeyword": "석탄발전 폐지 지원",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "고속도로 교통상황",
-            "고속도로 cctv",
-            "고속도로 통행료",
-            "고속도로 통행료 미납",
-            "고속도로 다자녀 할인",
-            "경부고속도로",
-            "영동고속도로",
-            "고속도로 가족"
+            "석탄발전소 폐지",
+            "석탄발전소",
+            "석탄발전소 위치",
+            "석탄발전 비중",
+            "석탄발전소 원리",
+            "석탄발전 관련 기념일",
+            "2026 민생지원금",
+            "지원이"
           ],
-          "expansionSeed": "고속도로"
+          "expansionSeed": "석탄발전"
         }
       ]
     },
@@ -1616,11 +1626,243 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "\"아동학대, 제발 멈춰주세요\"..2살 子 가둬버린 황보라, '깜깜이' 훈육 비판 폭주",
+          "title": "\"아동학대, 제발 멈춰주세요\"..2살 子 가둬버린 황보라, '깜깜이' 훈육 비판 폭주",
+          "rawKeyword": "\"아동학대, 제발 멈춰주세요\"..2살 子 가둬버린 황보라, '깜깜이' 훈육 비판 폭주",
+          "description": "스타뉴스 최신 기사 · \"아동학대, 제발 멈춰주세요\"..2살 子 가둬버린 황보라, '깜깜이' 훈육 비판 폭주",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/16/2026121615253492807",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "폭주족",
+            "폭주기관차",
+            "황보라 차현우",
+            "김용건 황보라",
+            "황보라 나무위키",
+            "황보라 하정우",
+            "하정우 황보라",
+            "황보라 아기"
+          ],
+          "expansionSeed": "황보라",
+          "ago": "1분 전",
+          "agoMinutes": 1,
+          "publishedLabel": "2026-12-16T07:07:46.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121615253492807_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "\"아동학대, 제발 멈춰주세요\"..2살 子 가둬버린 황보라, '깜깜이' 훈육 비판 폭주 최신 이슈와 핵심 내용 정리",
+              "home": "\"아동학대, 제발 멈춰주세요\"..2살 子 가둬버린 황보라, '깜깜이' 훈육 비판 폭주, \"아동학대, 제발 멈춰주세요\"..2살 子 가둬버린 황보라, '깜깜이' 훈육 비판 폭주 관련 확인할 점",
+              "topic": "\"아동학대, 제발 멈춰주세요\"..2살 子 가둬버린 황보라, '깜깜이' 훈육 비판 폭주",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · \"아동학대, 제발 멈춰주세요\"..2살 子 가둬버린 황보라, '깜깜이' 훈육 비판 폭주",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/16/2026121615253492807",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121615253492807_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "\"아동학대, 제발 멈춰주세요\"..2살 子 가둬버린 황보라, '깜깜이' 훈육 비판 폭주"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-16T07:10:06.811Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
+          "keyword": "'셋째 임신' 박슬기, 만삭 몸에 수영복 입고 막춤 \"스트레스 풀고 싶을 때\"",
+          "title": "'셋째 임신' 박슬기, 만삭 몸에 수영복 입고 막춤 \"스트레스 풀고 싶을 때\"",
+          "rawKeyword": "'셋째 임신' 박슬기, 만삭 몸에 수영복 입고 막춤 \"스트레스 풀고 싶을 때\"",
+          "description": "스타뉴스 최신 기사 · '셋째 임신' 박슬기, 만삭 몸에 수영복 입고 막춤 \"스트레스 풀고 싶을 때\"",
+          "priority": 99,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/16/2026121615360341568",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "박슬기 영어",
+            "박슬기 발레리나",
+            "셋째 출산 혜택",
+            "셋째주",
+            "셋째 대학등록금",
+            "셋째 고민",
+            "장윤정셋째",
+            "연안부두 셋째네"
+          ],
+          "expansionSeed": "박슬기",
+          "ago": "18분 전",
+          "agoMinutes": 18,
+          "publishedLabel": "2026-12-16T06:50:36.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121615360341568_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'셋째 임신' 박슬기, 만삭 몸에 수영복 입고 막춤 \"스트레스 풀고 싶을 때\" 최신 이슈와 핵심 내용 정리",
+              "home": "'셋째 임신' 박슬기, 만삭 몸에 수영복 입고 막춤 \"스트레스 풀고 싶을 때\", '셋째 임신' 박슬기, 만삭 몸에 수영복 입고 막춤 \"스트레스 풀고 싶을 때\" 관련 확인할 점",
+              "topic": "'셋째 임신' 박슬기, 만삭 몸에 수영복 입고 막춤 \"스트레스 풀고 싶을 때\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '셋째 임신' 박슬기, 만삭 몸에 수영복 입고 막춤 \"스트레스 풀고 싶을 때\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/16/2026121615360341568",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121615360341568_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'셋째 임신' 박슬기, 만삭 몸에 수영복 입고 막춤 \"스트레스 풀고 싶을 때\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-16T07:10:06.811Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
+          "keyword": "'싱글맘' 서유정, 홀로 딸 키우는 고충 \"매일 아침 전쟁..차안에서 눈물콧물\"",
+          "title": "'싱글맘' 서유정, 홀로 딸 키우는 고충 \"매일 아침 전쟁..차안에서 눈물콧물\"",
+          "rawKeyword": "'싱글맘' 서유정, 홀로 딸 키우는 고충 \"매일 아침 전쟁..차안에서 눈물콧물\"",
+          "description": "스타뉴스 최신 기사 · '싱글맘' 서유정, 홀로 딸 키우는 고충 \"매일 아침 전쟁..차안에서 눈물콧물\"",
+          "priority": 98,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/16/2026121615122947724",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "배우 서유정",
+            "썸필름 서유정",
+            "싱글맘 뜻",
+            "싱글맘경매",
+            "싱글맘 연애",
+            "싱글맘 육아",
+            "싱글맘 지원금",
+            "싱글맘 직업"
+          ],
+          "expansionSeed": "서유정",
+          "ago": "18분 전",
+          "agoMinutes": 18,
+          "publishedLabel": "2026-12-16T06:50:32.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121615122947724_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'싱글맘' 서유정, 홀로 딸 키우는 고충 \"매일 아침 전쟁..차안에서 눈물콧물\" 최신 이슈와 핵심 내용 정리",
+              "home": "'싱글맘' 서유정, 홀로 딸 키우는 고충 \"매일 아침 전쟁..차안에서 눈물콧물\", '싱글맘' 서유정, 홀로 딸 키우는 고충 \"매일 아침 전쟁..차안에서 눈물콧물\" 관련 확인할 점",
+              "topic": "'싱글맘' 서유정, 홀로 딸 키우는 고충 \"매일 아침 전쟁..차안에서 눈물콧물\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '싱글맘' 서유정, 홀로 딸 키우는 고충 \"매일 아침 전쟁..차안에서 눈물콧물\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/16/2026121615122947724",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121615122947724_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'싱글맘' 서유정, 홀로 딸 키우는 고충 \"매일 아침 전쟁..차안에서 눈물콧물\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-16T07:10:06.811Z"
+          }
+        },
+        {
+          "id": "issue-4",
+          "rank": 4,
+          "keyword": "\"클럽 강제추행 NO\" 이센스 오늘(16일) 3차 공판..추가 증인신문",
+          "title": "\"클럽 강제추행 NO\" 이센스 오늘(16일) 3차 공판..추가 증인신문",
+          "rawKeyword": "\"클럽 강제추행 NO\" 이센스 오늘(16일) 3차 공판..추가 증인신문",
+          "description": "스타뉴스 최신 기사 · \"클럽 강제추행 NO\" 이센스 오늘(16일) 3차 공판..추가 증인신문",
+          "priority": 97,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/music/2026/12/16/2026121615395725085",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "이센스 나무위키",
+            "쌈디 이센스",
+            "이센스 감옥",
+            "이센스 독",
+            "이센스치과",
+            "이센스 쌈디",
+            "이센스 비행",
+            "이센스 저금통"
+          ],
+          "expansionSeed": "이센스",
+          "ago": "23분 전",
+          "agoMinutes": 23,
+          "publishedLabel": "2026-12-16T06:45:48.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121615395725085_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "\"클럽 강제추행 NO\" 이센스 오늘(16일) 3차 공판..추가 증인신문 최신 이슈와 핵심 내용 정리",
+              "home": "\"클럽 강제추행 NO\" 이센스 오늘(16일) 3차 공판..추가 증인신문, \"클럽 강제추행 NO\" 이센스 오늘(16일) 3차 공판..추가 증인신문 관련 확인할 점",
+              "topic": "\"클럽 강제추행 NO\" 이센스 오늘(16일) 3차 공판..추가 증인신문",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · \"클럽 강제추행 NO\" 이센스 오늘(16일) 3차 공판..추가 증인신문",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/music/2026/12/16/2026121615395725085",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121615395725085_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "\"클럽 강제추행 NO\" 이센스 오늘(16일) 3차 공판..추가 증인신문"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-16T07:10:06.811Z"
+          }
+        },
+        {
+          "id": "issue-5",
+          "rank": 5,
           "keyword": "'72세' 이홍렬 \"전신마취 안 되나?\"..백내장 수술 앞두고 걱정 한가득",
           "title": "'72세' 이홍렬 \"전신마취 안 되나?\"..백내장 수술 앞두고 걱정 한가득",
           "rawKeyword": "'72세' 이홍렬 \"전신마취 안 되나?\"..백내장 수술 앞두고 걱정 한가득",
           "description": "스타뉴스 최신 기사 · '72세' 이홍렬 \"전신마취 안 되나?\"..백내장 수술 앞두고 걱정 한가득",
-          "priority": 100,
+          "priority": 96,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/16/2026121615265989714",
           "sourceLabel": "스타뉴스",
@@ -1635,8 +1877,8 @@
             "빵한가득"
           ],
           "expansionSeed": "이홍렬",
-          "ago": "1분 전",
-          "agoMinutes": 1,
+          "ago": "25분 전",
+          "agoMinutes": 25,
           "publishedLabel": "2026-12-16T06:43:48.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121615265989714_1.jpg",
           "insight": {
@@ -1672,13 +1914,13 @@
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-6",
+          "rank": 6,
           "keyword": "김창열, 신곡 '별빛 아래 구름 따라' 발표..따뜻한 진심 담아",
           "title": "김창열, 신곡 '별빛 아래 구름 따라' 발표..따뜻한 진심 담아",
           "rawKeyword": "김창열, 신곡 '별빛 아래 구름 따라' 발표..따뜻한 진심 담아",
           "description": "스타뉴스 최신 기사 · 김창열, 신곡 '별빛 아래 구름 따라' 발표..따뜻한 진심 담아",
-          "priority": 99,
+          "priority": 95,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/music/2026/12/16/2026121615252967113",
           "sourceLabel": "스타뉴스",
@@ -1693,8 +1935,8 @@
             "사랑을 담아 미셸"
           ],
           "expansionSeed": "김창열",
-          "ago": "8분 전",
-          "agoMinutes": 8,
+          "ago": "33분 전",
+          "agoMinutes": 33,
           "publishedLabel": "2026-12-16T06:35:40.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121615252967113_1.jpg",
           "insight": {
@@ -1730,13 +1972,13 @@
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-7",
+          "rank": 7,
           "keyword": "오재일, 장혁 아들 된다..'문무'로 첫 사극 도전",
           "title": "오재일, 장혁 아들 된다..'문무'로 첫 사극 도전",
           "rawKeyword": "오재일, 장혁 아들 된다..'문무'로 첫 사극 도전",
           "description": "스타뉴스 최신 기사 · 오재일, 장혁 아들 된다..'문무'로 첫 사극 도전",
-          "priority": 98,
+          "priority": 94,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/12/16/2026121615135073306",
           "sourceLabel": "스타뉴스",
@@ -1751,8 +1993,8 @@
             "도전골든벨"
           ],
           "expansionSeed": "오재일",
-          "ago": "17분 전",
-          "agoMinutes": 17,
+          "ago": "42분 전",
+          "agoMinutes": 42,
           "publishedLabel": "2026-12-16T06:27:11.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121615135073306_1.jpg",
           "insight": {
@@ -1788,13 +2030,13 @@
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
+          "id": "issue-8",
+          "rank": 8,
           "keyword": "단독 이혜영 '40억 변제' 발언 후폭풍..이상민 항의에 '남겨서 뭐하게' 댓글 차단",
           "title": "단독 이혜영 '40억 변제' 발언 후폭풍..이상민 항의에 '남겨서 뭐하게' 댓글 차단",
           "rawKeyword": "단독 이혜영 '40억 변제' 발언 후폭풍..이상민 항의에 '남겨서 뭐하게' 댓글 차단",
           "description": "스타뉴스 최신 기사 · 단독 이혜영 '40억 변제' 발언 후폭풍..이상민 항의에 '남겨서 뭐하게' 댓글 차단",
-          "priority": 97,
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/16/2026121614560872150",
           "sourceLabel": "스타뉴스",
@@ -1809,8 +2051,8 @@
             "이혜영 얼굴"
           ],
           "expansionSeed": "이혜영",
-          "ago": "24분 전",
-          "agoMinutes": 24,
+          "ago": "49분 전",
+          "agoMinutes": 49,
           "publishedLabel": "2026-12-16T06:20:03.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121614560872150_1.jpg",
           "insight": {
@@ -1846,13 +2088,13 @@
           }
         },
         {
-          "id": "issue-5",
-          "rank": 5,
+          "id": "issue-9",
+          "rank": 9,
           "keyword": "\"거지X들, 왕따는 내 후배들이 시켰다\"..박은지, 美서 10억 도둑 맞고 루머 고통 \"법적 대응\"",
           "title": "\"거지X들, 왕따는 내 후배들이 시켰다\"..박은지, 美서 10억 도둑 맞고 루머 고통 \"법적 대응\"",
           "rawKeyword": "\"거지X들, 왕따는 내 후배들이 시켰다\"..박은지, 美서 10억 도둑 맞고 루머 고통 \"법적 대응\"",
           "description": "스타뉴스 최신 기사 · \"거지X들, 왕따는 내 후배들이 시켰다\"..박은지, 美서 10억 도둑 맞고 루머 고통 \"법적 대응\"",
-          "priority": 96,
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/16/2026121614202822663",
           "sourceLabel": "스타뉴스",
@@ -1867,8 +2109,8 @@
             "201신속대응여단"
           ],
           "expansionSeed": "대응",
-          "ago": "26분 전",
-          "agoMinutes": 26,
+          "ago": "51분 전",
+          "agoMinutes": 51,
           "publishedLabel": "2026-12-16T06:17:26.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121614202822663_1.jpg",
           "insight": {
@@ -1904,13 +2146,13 @@
           }
         },
         {
-          "id": "issue-6",
-          "rank": 6,
+          "id": "issue-10",
+          "rank": 10,
           "keyword": "정유미측 \"강타 결혼? 정해진 바 없다..왼손 반지도 평소 착용\"",
           "title": "정유미측 \"강타 결혼? 정해진 바 없다..왼손 반지도 평소 착용\"",
           "rawKeyword": "정유미측 \"강타 결혼? 정해진 바 없다..왼손 반지도 평소 착용\"",
           "description": "스타뉴스 최신 기사 · 정유미측 \"강타 결혼? 정해진 바 없다..왼손 반지도 평소 착용\"",
-          "priority": 95,
+          "priority": 91,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/16/2026121615093755793",
           "sourceLabel": "스타뉴스",
@@ -1925,8 +2167,8 @@
             "정해지는"
           ],
           "expansionSeed": "정해진",
-          "ago": "30분 전",
-          "agoMinutes": 30,
+          "ago": "55분 전",
+          "agoMinutes": 55,
           "publishedLabel": "2026-12-16T06:13:47.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121615093755793_1.jpg",
           "insight": {
@@ -1960,241 +2202,9 @@
             "extraction": "playwright",
             "collectedAt": "2026-12-16T06:45:45.508Z"
           }
-        },
-        {
-          "id": "issue-7",
-          "rank": 7,
-          "keyword": "민희진 오케이레코즈, 美벤처캐피털 투자 검토? \"확인 불가\"",
-          "title": "민희진 오케이레코즈, 美벤처캐피털 투자 검토? \"확인 불가\"",
-          "rawKeyword": "민희진 오케이레코즈, 美벤처캐피털 투자 검토? \"확인 불가\"",
-          "description": "스타뉴스 최신 기사 · 민희진 오케이레코즈, 美벤처캐피털 투자 검토? \"확인 불가\"",
-          "priority": 94,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/16/2026121614522088329",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "민희진 나무위키",
-            "민희진 승소",
-            "민희진 남돌",
-            "뉴진스 민희진",
-            "민희진 사주",
-            "민희진 모자",
-            "김간지 민희진",
-            "민희진 뉴진스"
-          ],
-          "expansionSeed": "민희진",
-          "ago": "39분 전",
-          "agoMinutes": 39,
-          "publishedLabel": "2026-12-16T06:04:33.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121614522088329_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "민희진 오케이레코즈, 美벤처캐피털 투자 검토? \"확인 불가\" 최신 이슈와 핵심 내용 정리",
-              "home": "민희진 오케이레코즈, 美벤처캐피털 투자 검토? \"확인 불가\", 민희진 오케이레코즈, 美벤처캐피털 투자 검토? \"확인 불가\" 관련 확인할 점",
-              "topic": "민희진 오케이레코즈, 美벤처캐피털 투자 검토? \"확인 불가\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 민희진 오케이레코즈, 美벤처캐피털 투자 검토? \"확인 불가\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/music/2026/12/16/2026121614522088329",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121614522088329_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "민희진 오케이레코즈, 美벤처캐피털 투자 검토? \"확인 불가\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-16T06:09:27.904Z"
-          }
-        },
-        {
-          "id": "issue-8",
-          "rank": 8,
-          "keyword": "'계약결혼' 13기 옥순, 자연 미인 인증 \"성형 아무데도 안 함\"",
-          "title": "'계약결혼' 13기 옥순, 자연 미인 인증 \"성형 아무데도 안 함\"",
-          "rawKeyword": "'계약결혼' 13기 옥순, 자연 미인 인증 \"성형 아무데도 안 함\"",
-          "description": "스타뉴스 최신 기사 · '계약결혼' 13기 옥순, 자연 미인 인증 \"성형 아무데도 안 함\"",
-          "priority": 93,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/16/2026121614232778728",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "아무데도",
-            "아무데도 띄어쓰기",
-            "13기 옥순",
-            "나는솔로 13기",
-            "13기 상철",
-            "13기 현숙",
-            "13기 영숙",
-            "13기 영철"
-          ],
-          "expansionSeed": "계약결혼",
-          "ago": "40분 전",
-          "agoMinutes": 40,
-          "publishedLabel": "2026-12-16T06:04:06.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121614232778728_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'계약결혼' 13기 옥순, 자연 미인 인증 \"성형 아무데도 안 함\" 최신 이슈와 핵심 내용 정리",
-              "home": "'계약결혼' 13기 옥순, 자연 미인 인증 \"성형 아무데도 안 함\", '계약결혼' 13기 옥순, 자연 미인 인증 \"성형 아무데도 안 함\" 관련 확인할 점",
-              "topic": "'계약결혼' 13기 옥순, 자연 미인 인증 \"성형 아무데도 안 함\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '계약결혼' 13기 옥순, 자연 미인 인증 \"성형 아무데도 안 함\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/16/2026121614232778728",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121614232778728_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'계약결혼' 13기 옥순, 자연 미인 인증 \"성형 아무데도 안 함\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-16T06:09:27.904Z"
-          }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "남편과 사별 9년..송선미, 홀로 키운 딸 사춘기 됐다 \"'솔로라서2' 합류\"",
-          "title": "남편과 사별 9년..송선미, 홀로 키운 딸 사춘기 됐다 \"'솔로라서2' 합류\"",
-          "rawKeyword": "남편과 사별 9년..송선미, 홀로 키운 딸 사춘기 됐다 \"'솔로라서2' 합류\"",
-          "description": "스타뉴스 최신 기사 · 남편과 사별 9년..송선미, 홀로 키운 딸 사춘기 됐다 \"'솔로라서2' 합류\"",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/16/2026121614131655522",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "내남편과결혼해줘",
-            "내남편과결혼",
-            "남편과 관계 꿈해몽",
-            "남편과 이혼하는 꿈",
-            "남편과 헤어지는 꿈",
-            "남편과 이혼할 결심",
-            "남편과 싸웠을때",
-            "남편과싸운꿈"
-          ],
-          "expansionSeed": "남편과",
-          "ago": "50분 전",
-          "agoMinutes": 50,
-          "publishedLabel": "2026-12-16T05:54:10.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121614131655522_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "남편과 사별 9년..송선미, 홀로 키운 딸 사춘기 됐다 \"'솔로라서2' 합류\" 최신 이슈와 핵심 내용 정리",
-              "home": "남편과 사별 9년..송선미, 홀로 키운 딸 사춘기 됐다 \"'솔로라서2' 합류\", 남편과 사별 9년..송선미, 홀로 키운 딸 사춘기 됐다 \"'솔로라서2' 합류\" 관련 확인할 점",
-              "topic": "남편과 사별 9년..송선미, 홀로 키운 딸 사춘기 됐다 \"'솔로라서2' 합류\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 남편과 사별 9년..송선미, 홀로 키운 딸 사춘기 됐다 \"'솔로라서2' 합류\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/16/2026121614131655522",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121614131655522_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "남편과 사별 9년..송선미, 홀로 키운 딸 사춘기 됐다 \"'솔로라서2' 합류\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-16T06:09:27.904Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "'굿파트너2' 지승현, 재혼 패밀리 미공개 스틸..분노 유발",
-          "title": "'굿파트너2' 지승현, 재혼 패밀리 미공개 스틸..분노 유발",
-          "rawKeyword": "'굿파트너2' 지승현, 재혼 패밀리 미공개 스틸..분노 유발",
-          "description": "스타뉴스 최신 기사 · '굿파트너2' 지승현, 재혼 패밀리 미공개 스틸..분노 유발",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-drama/2026/12/16/2026121614394199297",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "유발 하라리",
-            "유발 뜻",
-            "구타유발자들",
-            "유발이",
-            "자외선차단 유발",
-            "굿파트너2 나무위키",
-            "굿파트너2 재방송",
-            "굿파트너2 등장인물"
-          ],
-          "expansionSeed": "굿파트너2",
-          "ago": "50분 전",
-          "agoMinutes": 50,
-          "publishedLabel": "2026-12-16T05:53:43.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121614394199297_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'굿파트너2' 지승현, 재혼 패밀리 미공개 스틸..분노 유발 최신 이슈와 핵심 내용 정리",
-              "home": "'굿파트너2' 지승현, 재혼 패밀리 미공개 스틸..분노 유발, '굿파트너2' 지승현, 재혼 패밀리 미공개 스틸..분노 유발 관련 확인할 점",
-              "topic": "'굿파트너2' 지승현, 재혼 패밀리 미공개 스틸..분노 유발",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '굿파트너2' 지승현, 재혼 패밀리 미공개 스틸..분노 유발",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-drama/2026/12/16/2026121614394199297",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121614394199297_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'굿파트너2' 지승현, 재혼 패밀리 미공개 스틸..분노 유발"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-16T06:09:27.904Z"
-          }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-16T06:47:43.826Z"
+  "updatedAt": "2026-12-16T07:12:02.550Z"
 }
