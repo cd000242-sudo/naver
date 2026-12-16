@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T16:15:23.151Z",
+ "builtAt": "2026-12-16T16:25:27.050Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "한미 국방장관 전작권 전환",
@@ -17,12 +17,18 @@
     "daum"
    ],
    "articles90": 25,
-   "recent20": 4,
-   "press": 21,
-   "firstArticleAt": "2026-12-16T14:51:00.000Z",
+   "recent20": 1,
+   "press": 22,
+   "firstArticleAt": "2026-12-16T15:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한미국방 \"내년초 美서 SCM 개최…전작권 전환 목표연도 발표 기대\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-16T16:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009349411?sid=104"
+    },
     {
      "title": "한·미 국방장관 “전작권 전환 목표연도 발표 논의 진전 등 내년 초 SC...",
      "press": "khan.co.kr",
@@ -34,12 +40,6 @@
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-16T16:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000971901?sid=100"
-    },
-    {
-     "title": "한미 국방 \"내년 초 SCM서 전작권 전환 목표연도 발표 등 논의 진전 기대...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-16T16:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411086?sid=100"
     }
    ]
   },
@@ -49,13 +49,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 12,
+   "articles90": 11,
    "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-16T14:50:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-16T15:00:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
+    {
+     "title": "러브비트, 대학생 창작자와 음악으로 18주년 잇는다",
+     "press": "gametoc.co.kr",
+     "publishedAt": "2026-12-16T16:16:00.000Z",
+     "link": "https://www.gametoc.co.kr/news/articleView.html?idxno=114079"
+    },
     {
      "title": "영남이공대, 대학일자리플러스센터 공모전 대상 수상",
      "press": "biz.heraldcorp.com",
@@ -67,12 +73,6 @@
      "press": "gamefocus.co.kr",
      "publishedAt": "2026-12-16T15:58:00.000Z",
      "link": "https://gamefocus.co.kr/detail.php?number=181361"
-    },
-    {
-     "title": "세종시의회, 2027년 '상권 회생'과 '세계대학경기' 시동",
-     "press": "ccnnews.co.kr",
-     "publishedAt": "2026-12-16T15:34:00.000Z",
-     "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419623"
     }
    ]
   },
@@ -81,10 +81,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-16T14:50:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-16T14:56:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -109,14 +109,46 @@
    ]
   },
   {
+   "keyword": "국가계획 반영 도로사업",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-16T15:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "20년 넘은 김해 숙원 비음산터널, 국가도로망 종합계획 반영",
+     "press": "gimhaenews.co.kr",
+     "publishedAt": "2026-12-16T15:24:00.000Z",
+     "link": "http://www.gimhaenews.co.kr/news/articleView.html?idxno=54646"
+    },
+    {
+     "title": "대구권 고속도로·국도 6개 사업 국가계획 반영…2조 2364억 투입",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-16T15:12:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612160217?mtm_campaign=naver"
+    },
+    {
+     "title": "원주~가평 고속도로 국가계획 반영⋯수도권 동부 연결길 열린다",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-16T15:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001238590?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "삼성 지분 15% 요구",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-16T14:48:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-16T15:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -143,7 +175,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1664,
+  "flagged": 1665,
   "matched": 786,
   "avgLeadMin": 819,
   "recent": [
