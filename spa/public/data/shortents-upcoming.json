@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T21:47:10.885Z",
+ "builtAt": "2026-12-16T21:57:14.644Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,71 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 9,
  "candidates": [
-  {
-   "keyword": "통합 대한항공 출범",
-   "sources": [
-    "nate",
-    "daum"
-   ],
-   "articles90": 91,
-   "recent20": 10,
-   "press": 71,
-   "firstArticleAt": "2026-12-16T21:00:00.000Z",
-   "exclusive": true,
-   "capped": true,
-   "samples": [
-    {
-     "title": "오늘부터 하나, ‘OZ’는 없다… 38년 아시아나 품은 대한항공, 항공기...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-16T21:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000088181?sid=101"
-    },
-    {
-     "title": "통합 대한항공 17일 출범…조원태 “대한민국 항공산업 새 시대”",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-16T21:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003497783?sid=103"
-    },
-    {
-     "title": "[KE 2.0 이륙] ⑥조원태 “통합 대한항공, 패스트 팔로워 아닌 퍼스트 무...",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-16T21:42:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612161234550680570"
-    }
-   ]
-  },
   {
    "keyword": "러트닉 삼성 지분 요구 부인",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 14,
+   "articles90": 17,
    "recent20": 8,
-   "press": 14,
+   "press": 17,
    "firstArticleAt": "2026-12-16T20:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성전자, 미 텍사스 투자 최대 180조원…TSMC·애플-마이크론 반도체 경...",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-16T21:44:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007000"
+     "title": "김정관 '삼성 지분 요구' 보도 격분에...러트닉 \"FT 기사 내려야\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-16T21:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447945?sid=104"
     },
     {
-     "title": "러트닉 “삼성 지분 15% 요구? 가짜뉴스”…김정관 격분 문자 공개",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-16T21:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000137065?sid=104"
+     "title": "김정관, '삼성 지분요구' 보도 격분에…러트닉 \"FT 기사 내려야\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-16T21:50:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=790382"
     },
     {
-     "title": "김정관 '삼성 지분요구' 보도 \"터무니없는 가짜뉴스\"…러트닉 \"FT 기사 ...",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-16T21:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549858?sid=101"
+     "title": "한미 산업·상무장관, '美 삼성전자 지분 15% 요구' 보도에 \"가짜뉴스\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-16T21:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000657885?sid=104"
     }
    ]
   },
@@ -81,11 +48,11 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-16T20:19:00.000Z",
-   "exclusive": true,
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-16T20:36:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -113,10 +80,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-16T20:23:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-16T20:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
