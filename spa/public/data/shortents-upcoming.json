@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T03:32:50.177Z",
+ "builtAt": "2026-12-16T03:42:53.512Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "임웅순 재송부 요청",
@@ -16,7 +16,7 @@
     "nate"
    ],
    "articles90": 34,
-   "recent20": 8,
+   "recent20": 3,
    "press": 32,
    "firstArticleAt": "2026-12-16T02:21:00.000Z",
    "exclusive": false,
@@ -43,164 +43,35 @@
    ]
   },
   {
-   "keyword": "이재명 트럼프 마러라고 회담",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 29,
-   "recent20": 3,
-   "press": 26,
-   "firstArticleAt": "2026-12-16T02:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령, 19일 트럼프와 마러라고 정상회담…\"북미 대화 거론될 수도\"",
-     "press": "newsfc.co.kr",
-     "publishedAt": "2026-12-16T03:30:00.000Z",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83220"
-    },
-    {
-     "title": "청와대 \"한·미 정상, 18일 미 마이애미 트럼프 사저 마러라고에서 정상...",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-16T03:24:00.000Z",
-     "link": "http://www.breaknews.com/1260623"
-    },
-    {
-     "title": "李대통령 19일 美서 한미정상회담…\"한미동맹 발전의지\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-16T03:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004220845?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "집",
    "sources": [
     "signal.bz",
     "google"
    ],
    "articles90": 19,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-16T02:45:00.000Z",
+   "recent20": 3,
+   "press": 19,
+   "firstArticleAt": "2026-12-16T02:50:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "'62억 집 현금 매입' 김종국, '9세 연하' 아내에 재산 공개했다 ('옥문아...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-16T03:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000498796"
+    },
+    {
+     "title": "기은세, 이혼 3년 만에 '워너비 아이콘'…평창동 집에서 화려한 솔로",
+     "press": "atstar1.com",
+     "publishedAt": "2026-12-16T03:34:00.000Z",
+     "link": "https://m.entertain.naver.com/article/415/0000054952"
+    },
     {
      "title": "서울 집주인 세 부담 정말 클까…다른 나라와 비교해보니",
      "press": "wowtv.co.kr",
      "publishedAt": "2026-12-16T03:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/215/0001276408?sid=101"
-    },
-    {
-     "title": "춘천시립 우두나무어린이집, 조직문화 우수사례 공모전 대상",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-16T03:20:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095796"
-    },
-    {
-     "title": "'장애인 결박 사망' 집행유예…장애계 \"결박 자체가 학대\" 항소 촉구",
-     "press": "ntoday.co.kr",
-     "publishedAt": "2026-12-16T03:10:00.000Z",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131715"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁 국민의힘 대표",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 43,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-16T02:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장동혁, 전력수급계획 지연에 \"李, 국민의 삶에 관심이 없다\" [TF사진관...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-16T03:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000562264?sid=100"
-    },
-    {
-     "title": "국힘, 曺 탄핵 6대 사유 반박...장동혁 \"정권 끌어내릴 기폭제\" [TF사진관...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-16T03:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000562259?sid=100"
-    },
-    {
-     "title": "'조희대 대법원장 탄핵 정국' 물 마시는 장동혁 대표 [포토]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-16T03:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000562260?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이마트",
-   "sources": [
-    "google"
-   ],
-   "articles90": 27,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-16T02:14:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"일주일만 엽니다\"…이마트 33주년 기념 '삼삼초월 감사제'",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-16T03:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005366352?sid=103"
-    },
-    {
-     "title": "이마트, 창립 33주년 할인…'방어회 반값 판매'",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-16T03:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016502522?sid=101"
-    },
-    {
-     "title": "이마트 창립 33주년 기념 '삼삼초월 고객 감사제'",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-16T03:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016502517?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "LG전자 4색 TV 공개",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 0,
-   "press": 14,
-   "firstArticleAt": "2026-12-16T02:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "LG전자, 4색 광원 결합한 116형 ‘쿼드 컬러 마이크로 RGB AI’ 공개",
-     "press": "todayeconomic.com",
-     "publishedAt": "2026-12-16T03:12:00.000Z",
-     "link": "https://www.todayeconomic.com/news/article.html?no=33292"
-    },
-    {
-     "title": "LG전자, 4색 광원·필터 결합 '쿼드 컬러 마이크로RGB AI' 공개",
-     "press": "itbiznews.com",
-     "publishedAt": "2026-12-16T02:40:00.000Z",
-     "link": "https://www.itbiznews.com/news/articleView.html?idxno=234934"
-    },
-    {
-     "title": "LG전자, 세계 최초 4색 광원 116형 TV '쿼드 컬러 마이크로 RGB AI' 공개",
-     "press": "opinionnews.co.kr",
-     "publishedAt": "2026-12-16T02:38:00.000Z",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148425"
     }
    ]
   },
@@ -210,7 +81,7 @@
     "signal.bz"
    ],
    "articles90": 18,
-   "recent20": 2,
+   "recent20": 1,
    "press": 13,
    "firstArticleAt": "2026-12-16T03:00:00.000Z",
    "exclusive": false,
@@ -237,7 +108,39 @@
    ]
   },
   {
-   "keyword": "박규리 뇌출혈 후유증 외사시 남아",
+   "keyword": "장동혁 국민의힘 대표",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 24,
+   "recent20": 5,
+   "press": 11,
+   "firstArticleAt": "2026-12-16T02:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국민의힘, ‘대법원장 보복탄핵 즉시기각’",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-16T03:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005778594?sid=100"
+    },
+    {
+     "title": "[포토]장동혁, '조희대 대법원장 부당탄핵' 대국민 보고대회 참석",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-16T03:38:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369061"
+    },
+    {
+     "title": "장동혁, 전력수급계획 지연에 \"李, 국민의 삶에 관심이 없다\" [TF사진관...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-16T03:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000562264?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "박규리 뇌출혈 후유증 남아",
    "sources": [
     "nate"
    ],
@@ -269,42 +172,9 @@
    ]
   },
   {
-   "keyword": "YTN 매각 의혹 이관섭 조사",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-16T02:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "내란 특수본, 'YTN 민영화 의혹' 이관섭 전 수석 재조사",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-16T02:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000562249?sid=102"
-    },
-    {
-     "title": "내란 특수본, 'YTN 매각 개입 의혹' 이관섭 전 수석 일주일 만에 재소환",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-16T02:45:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261216000563"
-    },
-    {
-     "title": "내란특수본, 'YTN 매각 개입 의혹' 이관섭 2차 소환",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-16T02:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002447538?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "6·25 전사자 유해 봉안식",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 24,
    "recent20": 0,
@@ -336,11 +206,10 @@
   {
    "keyword": "여성스포츠대상 수상",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 59,
-   "recent20": 7,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-16T02:28:00.000Z",
    "exclusive": false,
@@ -367,47 +236,46 @@
    ]
   },
   {
-   "keyword": "오세훈 시장의 정책 발표",
+   "keyword": "YTN 매각 의혹 이관섭 조사",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 5,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-16T02:03:00.000Z",
+   "firstArticleAt": "2026-12-16T02:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "퍼포먼스하는 오세훈 서울시장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-16T02:16:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261216000520"
+     "title": "내란 특수본, 'YTN 민영화 의혹' 이관섭 전 수석 재조사",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-16T02:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000562249?sid=102"
     },
     {
-     "title": "오세훈 서울시장, '연결도시 서울’ 정책 발표",
+     "title": "내란 특수본, 'YTN 매각 개입 의혹' 이관섭 전 수석 일주일 만에 재소환",
      "press": "newspim.com",
-     "publishedAt": "2026-12-16T02:16:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261216000519"
+     "publishedAt": "2026-12-16T02:45:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261216000563"
     },
     {
-     "title": "'연결도시 서울' 정책에 쏠린 관심",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-16T02:15:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261216000513"
+     "title": "내란특수본, 'YTN 매각 개입 의혹' 이관섭 2차 소환",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-16T02:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447538?sid=102"
     }
    ]
   },
   {
    "keyword": "영현 봉송하는 한성숙 총리",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-16T02:08:00.000Z",
+   "firstArticleAt": "2026-12-16T02:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -434,10 +302,16 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1671,
-  "matched": 770,
-  "avgLeadMin": 783,
+  "flagged": 1668,
+  "matched": 768,
+  "avgLeadMin": 785,
   "recent": [
+   {
+    "keyword": "시진핑 AI 대화 협력",
+    "hitKeyword": "시진핑 다카이치 대화",
+    "hitAt": "2026-12-16T12:30:00+09:00",
+    "leadMin": 168
+   },
    {
     "keyword": "광주대표도서관 1주기",
     "hitKeyword": "다또아 별세 1주기",
@@ -491,12 +365,6 @@
     "hitKeyword": "코스피 하락 환율 급등",
     "hitAt": "2026-12-16T10:30:00+09:00",
     "leadMin": 2939
-   },
-   {
-    "keyword": "소송",
-    "hitKeyword": "챗GPT 보험 소송 승소",
-    "hitAt": "2026-12-16T10:30:00+09:00",
-    "leadMin": 1345
    }
   ]
  }
