@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T00:11:38.323Z",
+ "builtAt": "2026-12-16T00:21:42.255Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,71 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
+  {
+   "keyword": "더 뉴 싼타페 공개",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 82,
+   "recent20": 8,
+   "press": 62,
+   "firstArticleAt": "2026-12-15T23:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대차, 더 뉴 싼타페 최초 공개…“3년 만에 신차급 변신”",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-16T00:16:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612160034"
+    },
+    {
+     "title": "현대차, 3년여 만에 부분변경 '더 뉴 싼타페' 첫 공개",
+     "press": "seoultimes.news",
+     "publishedAt": "2026-12-16T00:16:00.000Z",
+     "link": "https://www.seoultimes.news/news/article.html?no=2000103575"
+    },
+    {
+     "title": "말 많았던 디자인 이슈 그 이상을 쏟아부은 현대차 '더 뉴 싼타페'",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-16T00:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/109/0005654031?sid=103"
+    }
+   ]
+  },
   {
    "keyword": "11월 취업자 증가",
    "sources": [
     "signal.bz",
+    "nate",
     "daum"
    ],
-   "articles90": 73,
-   "recent20": 12,
-   "press": 52,
+   "articles90": 79,
+   "recent20": 10,
+   "press": 55,
    "firstArticleAt": "2026-12-15T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "11월 취업자 9만4000명 증가…5개월 만에 최소폭",
-     "press": "issuenbiz.com",
-     "publishedAt": "2026-12-16T00:10:00.000Z",
-     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82704"
+     "title": "11월 취업자 5개월 만에 최소폭 증가",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-16T00:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016501718?sid=101"
     },
     {
-     "title": "11월 취업자 9만명 증가 그쳐… 청년 14만명 감소",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-16T00:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003064732?sid=102"
+     "title": "취업자 증가 폭 10만명 밑으로…청년 고용률, 코로나 이후 최저",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-16T00:18:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157142"
     },
     {
-     "title": "[종합] 취업자 증가폭 5개월 만에 10만명 하회…청년 고용률 31개월째 하...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-16T00:04:00.000Z",
-     "link": "https://www.ajunews.com/view/20261216084952021"
+     "title": "11월 취업증가 다시 '만명 단위로', 청년고용률 6년래 최저",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-16T00:18:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240405"
     }
    ]
   },
@@ -48,18 +81,18 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
    "firstArticleAt": "2026-12-15T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "아이유, 허남준과 또 로맨스…빨간 안경 쓴 이동진도 깜짝 등장",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-15T23:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003546969"
+     "title": "아이유 뮤비에 이동진이?…발코니 키스에 놀란 표정 열연",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-16T00:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014386104"
     },
     {
      "title": "아이유-허남준, 키스 포착?",
@@ -68,42 +101,43 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16301936"
     },
     {
-     "title": "아이유ㆍ허남준 돌발 키스에 이동진도 깜짝⋯무슨 일?",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-15T23:46:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2661411"
+     "title": "아이유, 허남준과 또 로맨스…빨간 안경 쓴 이동진도 깜짝 등장",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-15T23:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003546969"
     }
    ]
   },
   {
-   "keyword": "하이브리드 더 뉴 싼타페 소개",
+   "keyword": "김정은 신의주시 남새종합가공공장과",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-15T23:30:00.000Z",
-   "exclusive": false,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-15T22:57:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "H는 남기고 호불호는 지웠다 … 싼타페, 새 얼굴로 패밀리카 탈환전",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-15T23:32:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450238.html"
+     "title": "김정은, 신의주 공장 준공식 참석… “살기 좋은 낙원으로 전변”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-16T00:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001211960?sid=104"
     },
     {
-     "title": "[현장] 3년 만에 확 바뀐 싼타페… 일상 속 '유용함' 높였다",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-15T23:30:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3457887"
+     "title": "신의주 채소공장 찾은 北김정은…전원회의 앞두고 지방경제 행보",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-15T23:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005857012?sid=100"
     },
     {
-     "title": "[현장] \"뒷모습 대수술에 새 하이브리드 심장까지\"…현대차, 신차급 부...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-15T23:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014385930?sid=101"
+     "title": "김정은, 신의주 채소공장 준공식 참석…지방경제 행보 계속",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-15T23:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012314127?sid=100"
     }
    ]
   },
@@ -112,10 +146,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-15T22:44:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-15T23:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -138,75 +172,11 @@
      "link": "https://n.news.naver.com/mnews/article/277/0005856983?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "김혜경 여사, 호주 총리 부인과 차담",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-15T22:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김혜경 여사, 호주 총리 부인과 차담…김치부터 블랙핑크 로제까지",
-     "press": "kizmom.com",
-     "publishedAt": "2026-12-15T23:31:00.000Z",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114664"
-    },
-    {
-     "title": "김혜경 여사, 호주 총리 부인과 차담…\"국민 교류 확대\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-15T23:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936711?sid=100"
-    },
-    {
-     "title": "김혜경 여사, 호주 총리 부인과 차담 … \"양국 국민 간 교류 더욱 활발...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-15T23:16:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/16/2026121650056.html"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은, 신의주 시찰",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-15T22:57:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은, 신의주 공장 준공식 참석‥지방 발전성과 부각",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-16T00:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542459?sid=100"
-    },
-    {
-     "title": "신의주 채소공장 찾은 北김정은…전원회의 앞두고 지방경제 행보",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-15T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005857012?sid=100"
-    },
-    {
-     "title": "김정은, 신의주 채소공장 준공식 참석…지방경제 행보 계속",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-15T23:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012314127?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1663,
+  "flagged": 1664,
   "matched": 760,
   "avgLeadMin": 761,
   "recent": [
