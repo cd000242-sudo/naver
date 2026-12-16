@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T20:26:46.290Z",
+ "builtAt": "2026-12-16T20:36:49.261Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 6,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "이재명 G20 페루 방문",
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 13,
-   "recent20": 8,
+   "recent20": 3,
    "press": 11,
    "firstArticleAt": "2026-12-16T19:44:00.000Z",
    "exclusive": true,
@@ -48,12 +48,18 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 2,
+   "recent20": 3,
    "press": 10,
-   "firstArticleAt": "2026-12-16T19:02:00.000Z",
+   "firstArticleAt": "2026-12-16T19:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "유엔총회, 북한인권결의안 11년 만에 표결 채택...미국은 기권",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-16T20:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002447931?sid=104"
+    },
     {
      "title": "유엔총회, 북한인권결의안 11년 만에 표결 채택…미국은 기권",
      "press": "kukinews.com",
@@ -65,27 +71,28 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-16T20:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009349461?sid=104"
-    },
-    {
-     "title": "유엔 총회, 미국 기권 속에 22년 연속 북한인권결의안 채택",
-     "press": "voakorea.com",
-     "publishedAt": "2026-12-16T19:56:00.000Z",
-     "link": "https://www.voakorea.com/a/8236799.html"
     }
    ]
   },
   {
-   "keyword": "한미 전작권 전환 기대",
+   "keyword": "전작권 전환 기대",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
    "firstArticleAt": "2026-12-16T19:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한미 국방 \"내년초 전작권 전환연도 논의 진전 기대\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-16T20:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937074?sid=100"
+    },
     {
      "title": "한미, 전작권 원론 입장만 확인…18일 정상회담 '분수령'",
      "press": "biz.sbs.co.kr",
@@ -93,23 +100,17 @@
      "link": "https://n.news.naver.com/mnews/article/374/0000549842?sid=101"
     },
     {
-     "title": "강신철 “한미 동맹 새롭게 출발” 헤그세스 “동맹 현대화에 노력”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-16T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003709591?sid=100"
-    },
-    {
-     "title": "韓 “2028년 전작권 전환” 美 “추가 논의 필요”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-16T19:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003770424?sid=100"
+     "title": "한·미 국방장관 “전작권 전환 연도 내년 초 발표 기대” [view]",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-16T20:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573198?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1667,
+  "flagged": 1668,
   "matched": 786,
   "avgLeadMin": 819,
   "recent": [
