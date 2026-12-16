@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T02:52:36.490Z",
+ "builtAt": "2026-12-16T03:02:39.433Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,13 +16,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 47,
-   "recent20": 5,
-   "press": 39,
-   "firstArticleAt": "2026-12-16T01:23:00.000Z",
+   "articles90": 38,
+   "recent20": 3,
+   "press": 34,
+   "firstArticleAt": "2026-12-16T01:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령, 19일 트럼프와 정상회담…안보는 '핵잠', 경제는 '조선'",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-16T02:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005620094?sid=100"
+    },
     {
      "title": "靑 \"관세 15% 틀 안서 협의\"…19일 한미 정상회담서 핵잠 논의 가속화",
      "press": "dailian.co.kr",
@@ -34,25 +40,50 @@
      "press": "biz.sbs.co.kr",
      "publishedAt": "2026-12-16T02:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/374/0000549678?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 대통령 장관 후보자 청문보고서",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 30,
+   "recent20": 9,
+   "press": 26,
+   "firstArticleAt": "2026-12-16T01:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李 대통령, 임웅순·강금실·홍익표 청문보고서 송부 요청",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-16T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001891594?sid=100"
     },
     {
-     "title": "한미 정상회담 19일 개최…안보·한반도 현안 논의",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-16T02:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000936792?sid=100"
+     "title": "李대통령, 순방 중 임웅순 외교장관 청문보고서 요청…시한은 오늘",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-16T03:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005620095?sid=100"
+    },
+    {
+     "title": "李대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-16T02:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016502417?sid=100"
     }
    ]
   },
   {
    "keyword": "조희대 대국민 보고대회",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 38,
+   "articles90": 31,
    "recent20": 2,
-   "press": 21,
-   "firstArticleAt": "2026-12-16T01:26:00.000Z",
+   "press": 20,
+   "firstArticleAt": "2026-12-16T01:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -82,12 +113,18 @@
     "signal.bz"
    ],
    "articles90": 20,
-   "recent20": 1,
+   "recent20": 2,
    "press": 20,
-   "firstArticleAt": "2026-12-16T01:30:00.000Z",
+   "firstArticleAt": "2026-12-16T01:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "내란 특수본, 'YTN 민영화 의혹' 이관섭 전 수석 재조사",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-16T02:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000562249?sid=102"
+    },
     {
      "title": "내란 특수본, 'YTN 매각 개입 의혹' 이관섭 전 수석 일주일 만에 재소환",
      "press": "newspim.com",
@@ -99,121 +136,115 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-16T02:19:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002447538?sid=102"
-    },
-    {
-     "title": "내란특수본, 'YTN 매각 개입 의혹' 이관섭 일주일 만에 재조사",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-16T02:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001410914?sid=102"
     }
    ]
   },
   {
-   "keyword": "이마트",
+   "keyword": "장동혁 국민의힘 대표",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 25,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-16T01:30:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이마트 23일까지 창립 33주년 기념 할인행사, 방어회 '반값' 판매",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-16T02:44:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454583"
-    },
-    {
-     "title": "이마트 창립 33주년 할인전… 7㎏ 이상 국산 방어회 '반값'",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-16T02:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000971742?sid=101"
-    },
-    {
-     "title": "이마트24, 프리미엄 증류식 소주 ‘소주한잔 26도’ 단독 판매",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-16T02:32:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=20261216112903252204ead0791_12"
-    }
-   ]
-  },
-  {
-   "keyword": "헌재, 17일 평의 진행",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-16T01:27:00.000Z",
+   "articles90": 42,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-16T01:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 탄핵심판 17일 첫 평의…대리인단 \"소추권 남용 심도 있게 검토...",
-     "press": "newsgn.com",
-     "publishedAt": "2026-12-16T02:42:00.000Z",
-     "link": "https://www.newsgn.com/news/articleView.html?idxno=592480"
+     "title": "국민의힘 “曺 탄핵은 李 재판 막기 위한 보복”…탄핵 반박 보고서 발...",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-16T02:56:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261216500109"
     },
     {
-     "title": "헌재, 17일 조희대 탄핵심판 첫 평의…사건 진행상황 논의",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-16T02:34:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3783717"
-    },
-    {
-     "title": "'수사 기록 부족' 조희대 탄핵심판 속도 낼까…헌재, 17일 첫 평의",
+     "title": "거리 민심 전한 장동혁 \"국민 분노 더 커…曺탄핵, 정권 끌어내릴 트리...",
      "press": "sisajournal.com",
-     "publishedAt": "2026-12-16T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144465?sid=102"
+     "publishedAt": "2026-12-16T02:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144469?sid=100"
+    },
+    {
+     "title": "장동혁 \"曺탄핵, 정권 끌어내리는 트리거 될 것\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-16T02:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195672?sid=100"
     }
    ]
   },
   {
-   "keyword": "수지, 하렘 남자들과 확정",
+   "keyword": "시장",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-16T01:26:00.000Z",
-   "exclusive": true,
+   "articles90": 11,
+   "recent20": 11,
+   "press": 10,
+   "firstArticleAt": "2026-12-16T02:56:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "㈜한화 건설부문, 전력·냉각 기술 앞세워 데이터센터 시장 공략",
+     "press": "datanews.co.kr",
+     "publishedAt": "2026-12-16T03:00:00.000Z",
+     "link": "http://www.datanews.co.kr/news/article.html?no=148214"
+    },
+    {
+     "title": "홈앤쇼핑, 전통시장 판로 지원사업으로 2억3600만원 판매 실적",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-16T03:00:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612161158577520204ead0791_12"
+    },
+    {
+     "title": "얽히고설킨 부동산 PF⋯한은 \"한 곳 부실 나면 시장 전체로 번져\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-16T03:00:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2661611"
+    }
+   ]
+  },
+  {
+   "keyword": "전사자 발굴 유해 봉안식",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 23,
+   "recent20": 4,
+   "press": 8,
+   "firstArticleAt": "2026-12-16T02:16:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "수지 ‘하렘의 남자들’ 황제 된다..이종원·덱스 등 후궁 5인 라인업",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-16T02:46:00.000Z",
-     "link": "http://www.breaknews.com/1260613"
+     "title": "韓총리, 6·25 전사자 213위 봉안…\"이름을 찾는 일 계속해 나갈 것\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-16T02:48:00.000Z",
+     "link": "https://www.ajunews.com/view/20261216112618794"
     },
     {
-     "title": "수지, 다섯 후궁과 궁중 암투…'하렘의 남자들'",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-16T02:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014386744"
+     "title": "전사자에 대한 경례하는 한성숙 총리",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-16T02:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016502393?sid=100"
     },
     {
-     "title": "수지·지창욱·이종원·신승호·덱스 뭉쳤다…'하렘의 남자들' 캐스팅 공...",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-16T02:26:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468050"
+     "title": "전사자에 경례하는 한성숙 총리",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-16T02:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016502390?sid=100"
     }
    ]
   },
   {
    "keyword": "수지와 다섯 남자 확정",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-16T01:28:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-16T01:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -240,7 +271,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1669,
+  "flagged": 1672,
   "matched": 773,
   "avgLeadMin": 769,
   "recent": [
