@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-16T05:03:42.642Z",
+ "builtAt": "2026-12-16T05:13:45.854Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,59 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 17,
  "candidates": [
+  {
+   "keyword": "버스",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 18,
+   "recent20": 6,
+   "press": 17,
+   "firstArticleAt": "2026-12-16T03:50:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "인제군 첫 7000억 예산 시대…내년부터 관광객까지 버스비 '0원'",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-16T05:10:00.000Z",
+     "link": "https://www.ajunews.com/view/20261216140258166"
+    },
+    {
+     "title": "경찰, '영등포청과시장 8중 추돌' 30대 버스 기사 입건",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-16T05:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000562288?sid=102"
+    },
+    {
+     "title": "수소버스 보급 확대한다더니…충전인프라 투자 발목 잡는 기후부",
+     "press": "gasnews.com",
+     "publishedAt": "2026-12-16T05:04:00.000Z",
+     "link": "https://www.gasnews.com/news/articleView.html?idxno=128220"
+    }
+   ]
+  },
   {
    "keyword": "서대문 빌라 화재",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 5,
+   "articles90": 17,
+   "recent20": 3,
    "press": 16,
-   "firstArticleAt": "2026-12-16T03:40:00.000Z",
+   "firstArticleAt": "2026-12-16T03:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "담배 피우다 불 낸 20대 긴급체포…서대문구 빌라 화재로 7명 중경상",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-16T05:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001891615?sid=102"
+    },
     {
      "title": "서대문 화재 담배꽁초 추정…중실화 처벌과 손해배상 책임은",
      "press": "topstarnews.net",
@@ -33,45 +72,6 @@
      "press": "imaeil.com",
      "publishedAt": "2026-12-16T04:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/088/0001046209?sid=102"
-    },
-    {
-     "title": "\"담배 옆에 뒀다가 불 번져\" 서대문 빌라 화재 20대 체포",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-16T04:50:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000094178"
-    }
-   ]
-  },
-  {
-   "keyword": "버스",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 15,
-   "firstArticleAt": "2026-12-16T03:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "초강력 희망버스 1월 국회 앞으로 \"개발 폭주 멈춰 세우자\"",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-16T05:02:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087235"
-    },
-    {
-     "title": "초광역특구법 막아라… 내년 1월 16일 전국서 '초강력희망버스' 출발",
-     "press": "worknworld.kctu.org",
-     "publishedAt": "2026-12-16T05:02:00.000Z",
-     "link": "http://worknworld.kctu.org/news/articleView.html?idxno=510482"
-    },
-    {
-     "title": "태안군, 실시간 버스정보시스템 도입하고 공영주차장 367면 확충",
-     "press": "newsfreezone.co.kr",
-     "publishedAt": "2026-12-16T04:54:00.000Z",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724744"
     }
    ]
   },
@@ -80,13 +80,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
+   "articles90": 10,
+   "recent20": 4,
+   "press": 10,
    "firstArticleAt": "2026-12-16T03:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대전 ‘온통대전’ 카드정보 유출 의심…대전시 “금융피해 확인 안돼”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-16T05:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001891616?sid=102"
+    },
     {
      "title": "‘온통대전’ 카드 정보 해킹 가능성…현재 금융 피해 없어",
      "press": "seoul.co.kr",
@@ -98,12 +104,38 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-16T04:58:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000562281?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "윤상도 서울북부지법원장 사의",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-16T04:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울북부지법원장 사의 표명…曺 대법원장 탄핵 국면 첫 사례",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-16T05:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064830?sid=100"
     },
     {
-     "title": "'온통대전' 카드정보 유출 의심…지역화폐 보안관리 '비상'",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-16T04:54:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=759489"
+     "title": "조희대 탄핵 가결 나흘 만에…현직 법원장 첫 사의 표명, 법원 반발 움직...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-16T05:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001046211?sid=102"
+    },
+    {
+     "title": "조희대가 뭐길래? 서울북부지법원장 사의...계속되는 법란",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-16T05:00:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457851"
     }
    ]
   },
@@ -112,30 +144,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
+   "articles90": 8,
+   "recent20": 4,
+   "press": 8,
    "firstArticleAt": "2026-12-16T03:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 강금실·임웅순·홍익표 청문보고서 재송부 요청",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-16T04:56:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571500"
+     "title": "이 대통령, 국회에 장관 후보 청문보고서 송부 재요청",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-16T05:10:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=732211"
     },
     {
-     "title": "李 대통령, 임웅순 등 3명 청문보고서 재송부 요청",
-     "press": "jbnews.com",
-     "publishedAt": "2026-12-16T04:52:00.000Z",
-     "link": "https://www.jbnews.com/news/articleView.html?idxno=1518451"
+     "title": "李대통령, 강금실·임웅순·홍익표 임명 수순…청문보고서 재송부 요청",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-16T05:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144480?sid=100"
     },
     {
-     "title": "이 대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청",
-     "press": "kado.net",
-     "publishedAt": "2026-12-16T04:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000217426?sid=100"
+     "title": "李대통령, 강금실·임웅순·홍익표 인사청문보고서 재송부 요청",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-16T05:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000136925?sid=100"
     }
    ]
   },
@@ -171,11 +203,43 @@
      "link": "https://n.news.naver.com/mnews/article/029/0003064808?sid=101"
     }
    ]
+  },
+  {
+   "keyword": "삼전닉스",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-16T04:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼전닉스 이익집중 심화...삼성전자·SK하이닉스에 몰린 코스피 실적, 반...",
+     "press": "christiantoday.co.kr",
+     "publishedAt": "2026-12-16T05:00:00.000Z",
+     "link": "https://www.christiantoday.co.kr/news/379355"
+    },
+    {
+     "title": "코스피, 4800선 밀렸다 5000선 회복 … 저가매수세에 삼전닉스 반등",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-16T04:48:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650205.html"
+    },
+    {
+     "title": "'삼전닉스' 저가매수세에 코스피 반등, 5000선 회복[장중시황]",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-16T04:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009348347?sid=101"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1665,
+  "flagged": 1666,
   "matched": 770,
   "avgLeadMin": 788,
   "recent": [
