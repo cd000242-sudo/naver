@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T23:42:07.689Z",
+ "builtAt": "2026-12-17T23:52:10.911Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 36,
-   "recent20": 9,
-   "press": 32,
-   "firstArticleAt": "2026-12-17T22:18:00.000Z",
+   "articles90": 40,
+   "recent20": 13,
+   "press": 37,
+   "firstArticleAt": "2026-12-17T22:24:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "고려대 학생총회 밤샘 토론 끝 '조희대 탄핵소추 규탄안' 가결",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-17T23:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005457164?sid=102"
+     "title": "고려대, 조희대 탄핵 소추 규탄 '결의'…찬성 2천166표·반대 9표",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-17T23:50:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231378"
     },
     {
-     "title": "고려대 학생총회, '대법원장 탄핵 규탄' 결의... 대학가 탄핵 반발 확산...",
-     "press": "lawtv.kr",
-     "publishedAt": "2026-12-17T23:36:00.000Z",
-     "link": "https://www.lawtv.kr/news/articleView.html?idxno=61757"
+     "title": "고려대생 2166명 \"대법원장 탄핵 규탄\", 대학가로 번진 탄핵 논쟁",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-17T23:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621216?sid=100"
     },
     {
-     "title": "한동훈 “계엄과 조희대 탄핵, 민주공화정 파괴라는 고려대 학생들에 적...",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-12-17T23:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000054132?sid=100"
+     "title": "[대학가 시국선언] 고려대 학생 2,201명 철야총회…98.4% 대법원장 탄핵...",
+     "press": "kor.theasian.asia",
+     "publishedAt": "2026-12-17T23:46:00.000Z",
+     "link": "http://kor.theasian.asia/archives/426156"
     }
    ]
   },
@@ -48,29 +48,29 @@
     "signal.bz"
    ],
    "articles90": 20,
-   "recent20": 2,
+   "recent20": 4,
    "press": 20,
-   "firstArticleAt": "2026-12-17T22:16:00.000Z",
+   "firstArticleAt": "2026-12-17T22:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "페루 해군기지 찾은 李대통령 \"잠수함 공동 건조 지원 아끼지 않겠다\"",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-17T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123884?sid=100"
+     "title": "이 대통령 \"페루 잠수함 사업 지원 아끼지 않을 것\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-17T23:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542980?sid=100"
     },
     {
-     "title": "李대통령, 페루 해군기지서 K-방산 세일즈…2조원 잠수함 수주 힘 실어",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-17T23:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002738711?sid=100"
+     "title": "李 대통령, 페루 정상외교서 K방산에 힘 실었다...HD현대·현대로템 수주...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-17T23:44:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571998"
     },
     {
-     "title": "李대통령 \"해군력은 배 만드는 힘에서…K-조선, 페루 경쟁력 기여\"(종합...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-17T23:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009352278?sid=100"
+     "title": "李, 페루 해군기지서 “잠수함 공동건조 지원…페루 곁 지키겠다”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-17T23:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001892074?sid=100"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 5,
+   "articles90": 7,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-12-17T22:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李 대통령, 페루 정상외교서 K방산에 힘 실었다...HD현대·현대로템 수주...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-17T23:44:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571998"
+    },
     {
      "title": "HD현대, 페루서 잠수함·상선까지 확장…미·중 격전지서 커진 ‘K-조선...",
      "press": "dt.co.kr",
@@ -97,12 +103,6 @@
      "press": "beyondpost.co.kr",
      "publishedAt": "2026-12-17T23:20:00.000Z",
      "link": "http://www.beyondpost.co.kr/view.php?ud=20261218081702948046a9e4dd7f_30"
-    },
-    {
-     "title": "이 대통령 \"HD현대-페루 해군조선소 공동건조 상륙지원함 인도…양국 우...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-17T23:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014391628?sid=100"
     }
    ]
   },
@@ -174,9 +174,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1490,
-  "matched": 735,
-  "avgLeadMin": 917,
+  "flagged": 1488,
+  "matched": 733,
+  "avgLeadMin": 918,
   "recent": [
    {
     "keyword": "샤이니 종현 9주기",
