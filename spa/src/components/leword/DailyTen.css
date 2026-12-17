@@ -46,6 +46,32 @@
 .dt-hook dt{color:var(--lw-accent-ink);font-size:14px;font-weight:650}
 .dt-hook dd{margin:0}
 .dt-hook div:last-child{border:0}
+.dt-review,.dt-images{margin-top:16px;font-size:14px}
+.dt-review{padding:13px 16px;border-left:3px solid var(--lw-accent-ink);background:var(--lw-raised);border-radius:0 10px 10px 0}
+.dt-board .dt-review h5{margin:0 0 4px}
+.dt-review a{display:block;color:var(--lw-text);font-weight:650;font-size:15px}
+.dt-review p{margin-top:6px}
+.dt-detail .dt-images a{color:var(--lw-accent-ink);text-underline-offset:3px}
+.dt-studio{display:grid;grid-template-columns:minmax(160px,36%) 1fr;gap:18px;align-items:center;margin:10px 0}
+.dt-cover{position:relative;width:100%;aspect-ratio:1;display:grid;place-items:center;border-radius:12px;background:var(--lw-raised);overflow:hidden}
+.dt-cover span{padding:10px;text-align:center}
+.dt-cover canvas{position:absolute;width:100%;height:100%}
+.dt-cover canvas[hidden]{display:none}
+.dt-board .dt-studio .dt-actions{margin:9px 0 2px}
+.dt-board .dt-save{background:var(--lw-accent-soft);color:var(--lw-accent-ink);border-color:var(--lw-accent-line)}
+.dt-board .dt-studio button:disabled{opacity:.55;cursor:wait}
+.dt-samples{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.dt-samples img{display:block;width:54px;height:54px;border-radius:6px;object-fit:cover}
+.dt-board .dt-samples button[aria-pressed]{padding:2px;border:2px solid transparent}
+.dt-board .dt-samples button[aria-pressed=true]{border-color:var(--lw-accent-ink)}
+.dt-board .dt-samples button:last-child{margin-left:auto;font-size:13px}
+.dt-clip{border-top:1px solid var(--lw-line);margin-top:12px;padding-top:12px}
+.dt-clip>a,.dt-clip b{font-weight:650}
+.dt-clip p{margin:3px 0}
+@container (max-width:480px){
+.dt-studio{grid-template-columns:1fr;gap:12px}
+.dt-cover{max-width:320px;margin:auto}
+}
 @container (max-width:860px){
 .dt-hook dl div{grid-template-columns:1fr;gap:2px}
 }

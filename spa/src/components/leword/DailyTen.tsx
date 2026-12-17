@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { kstStamp, selectTen, type DailyStory } from '../../lib/dailyTen';
+import {DailyImages,HeadlineReview} from './DailyImages';
 import './DailyTen.css';
 
 type Props = {
@@ -38,11 +39,13 @@ function Brief({s,index,onAnalyze}:{s:DailyStory;index:number;onAnalyze?:Props['
         <div role="status">{copied==='ok'?'지시문을 복사했습니다. 글쓰기 프롬프트에 붙여 넣으세요.':copied==='title'?'추천 제목을 복사했습니다.':copied==='manualTitle'?'아래 제목을 선택해 직접 복사하세요.':copied==='manual'&&preview?'아래 지시문을 선택해 직접 복사하세요.':''}</div>
         {copied==='manualTitle'&&<textarea rows={2} readOnly aria-label="복사할 제목" value={plan.hook.title} onFocus={e=>e.target.select()}/>}
         {preview&&<textarea readOnly rows={10} onFocus={e=>e.target.select()} value={plan.text} aria-label="작성 지시문"/>}
+        <HeadlineReview s={s}/>
+        <DailyImages s={s}/>
         <section className="dt-hook" aria-label="홈판 작성 방향">
             <h5>스크롤을 멈추고 읽게 하려면</h5>
             <dl>
                 <div><dt>눈길을 끌 사진</dt><dd>{plan.hook.stop}</dd></div>
-                <div><dt>클릭할 이유</dt><dd>{plan.hook.reason}</dd></div>
+                {s.media.weak&&<div><dt>클릭할 이유</dt><dd>{plan.hook.reason}</dd></div>}
                 <div><dt>첫 문단에서 줄 답</dt><dd>{plan.hook.payoff}</dd></div>
             </dl>
             <p className="dt-note">제목과 사진은 편집 제안입니다. 실제 클릭률은 확인되지 않았습니다.</p>

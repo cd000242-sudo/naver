@@ -229,11 +229,16 @@ const profiles:Profile[]=[
      '방문 날짜와 회차를 정하고 온라인 좌석과 현장 접수가 분리되는지 먼저 답하세요.',
      '예약 마감·판매 전·매진을 구분하고 아동 연령과 보호자 동반 조건 비교하기', '출발 직전 운영 중단 공지와 대여 가능한 장비 확인하기',
      '운영 기관과 공식 예매처에서 이번 시즌의 운영표·기상 공지·대여료를 대조하세요.', '장갑과 입장권 옆에 방문일과 회차만 표시한 달력을 둔 직접 촬영 컷', '지난 시즌의 가격 전용, 매진이나 당일 입장 단정'],
+    [/나솔사계|그\s*후\s*사랑은\s*계속된다/, '나솔사계', '짧은 방송 장면을 본 시청자',
+     '영상에 함께 나온 두 사람은 어느 회차에 처음 만났을까?', '공개된 만남과 대화 순서 다시 보기',
+     '공식 회차 소개에서 이름과 만남의 순서를 먼저 확인하고 실제 대화와 예고 자막을 분리하세요.',
+     '짧은 예고와 앞 회차의 대화를 이어 볼 지점', '본방을 볼 수 있는 공식 채널과 회차',
+     '방송사 공식 영상과 해당 회차의 발언자·대화 순서를 대조하세요.', '공개된 장면의 회차만 표시한 직접 만든 순서도', '외모 평가, 방송 밖 관계와 감정 추측'],
     [/나는\s*솔로|나솔\s*\d+기|나는\s*SOLO/i, '나는솔로', '방송을 놓쳐 출연자의 첫인상과 선택이 궁금한 시청자',
-     '자기소개 전후로 첫 선택이 달라졌을까?', '첫인상 선택과 자기소개 순서 다시 보기',
-     '자기소개 전후에 실제 방송된 선택을 먼저 보여 주세요. 선택 이유는 당사자가 말한 범위까지만 쓰세요.',
+     '첫인상 선택에서 누가 누구를 골랐을까?', '첫인상 선택과 방송에서 공개한 자기소개',
+     '출연자가 선택한 사람과 선택받은 사람을 나누세요. 이유는 당사자가 말한 범위까지만 쓰세요.',
      '공식 소개와 방송 장면의 순서를 맞추고 편집으로 빠진 대목 구분하기', '다음 회차에서 답이 남은 질문 하나',
-     '방송사 공식 영상과 해당 기수의 본방송에서 회차·발언자·선택 순서를 확인하세요.', '사용 허가를 받은 같은 회차의 첫 선택과 후속 선택 장면, 없으면 익명 순서도', '방송 밖 직장·연락처 추적, 실제 교제나 감정 단정'],
+     '방송사 공식 영상과 해당 기수의 본방송에서 회차·발언자·선택 순서를 확인하세요.', '첫인상 선택의 방향이 보이는 자체 순서도', '방송 밖 직장·연락처 추적, 실제 교제나 감정 단정'],
     [/보상선수|보상\s*명단|(?:KBO|프로야구|야구|선수|구단).*\bFA\b|\bFA\s*(?:영입|계약|이적)/i, 'FA 보상선수', '다음 시즌 우리 팀 선수 구성이 궁금한 야구 팬',
      '새 선수가 오면 어느 포지션부터 빈자리를 따져야 할까?', '보호 명단과 지명 절차 확인법',
      '공식 영입 발표와 보상 절차가 어디까지 진행됐는지 먼저 보여 주세요. 발표 전 명단은 비워 두세요.',
@@ -381,6 +386,54 @@ type Sketch = {
     middle:string; end:string; check:string; visual:string; exclude:string; generic?:boolean;
 };
 
+// Narrow, source-bound briefs. A search match or a neighbouring post cannot identify a person.
+function storyBrief(source:string):Sketch|undefined {
+    if(/코스트코.*카트.*(?:\b4가지|네 가지)/.test(source)) return {
+        topic:'코스트코',reader:'대용량을 사면 남을까 걱정하는 2인 가구',
+        question:'카트에 담긴 네 품목 중 두 사람이 다 쓰기 어려운 건 뭘까?',search:'2인 가구 대용량 네 품목의 단위 가격과 보관 기간',
+        lead:'가장 많이 남을 물건부터 말하고, 두 사람이 일주일에 쓰는 양을 얼마로 가정했는지 밝히세요.',
+        middle:'네 품목별 포장 단위와 보관 가능 기간, 실제 쓸 분량 나란히 놓기',end:'소포장으로 바꾸는 편이 나은 조건',
+        check:'원문에서 네 품목을 확인하고 매장·조사일·용량·가격과 보관 표시를 별도로 대조하세요.',
+        visual:'직접 촬영한 카트와 네 품목별 남는 분량을 표시한 비교표',exclude:'실제로 사지 않은 구매 후기, 다른 매장의 가격이나 일괄 할인 단정',
+    };
+    if(/(?:결혼식에 워커를.*김태리 하객룩|김태리.*민트.*양말.*워커.*하객룩)/.test(source)&&!/대신|아닌|아니라/.test(source)) return {
+        topic:'김태리 하객룩',reader:'검은 신발에 작은 색 포인트를 주고 싶은 하객',
+        question:'워커 위로 양말을 얼마나 보이게 할까?',search:'검은 워커와 민트색 양말을 함께 신는 법',
+        lead:'당일 사진에서 신발과 양말의 경계를 짚고, 직접 재현한 코디에서는 양말 높이만 바꿔 보세요.',
+        middle:'같은 워커에 양말 색이 살짝 보일 때와 가려질 때 비교하기',end:'앉고 걸을 때 달라지는 양말 길이',
+        check:'2026년 12월 14일 OSEN 보도와 예식 당일 사진에서 색과 신발 형태를 대조하세요.',
+        visual:'직접 준비한 검은 워커와 민트색 양말을 발목 높이에서 찍은 두 컷',exclude:'하객의 예의 평가, 근거 없는 제품명이나 가격',
+    };
+    if(/(?=.*18기\s*영식)(?=.*20기\s*영호).*(?:사계민박|나솔사계)/.test(source)) return {
+        topic:'나솔사계 재출연',reader:'사계민박 예고에서 낯익은 두 사람을 발견한 시청자',
+        question:'두 사람이 처음 나온 방송은 각각 몇 기였을까?',search:'18기 영식과 20기 영호의 이전 출연 장면',
+        lead:'두 사람의 원래 기수와 이번 입소 장면을 나란히 놓고 다시 볼 공식 회차부터 알려 주세요.',
+        middle:'각 기수 첫 등장과 사계민박 입소 장면에서 달라진 자기소개 비교하기',end:'예고와 본편을 나눠 다시 볼 방송 순서',
+        check:'SBS Plus·ENA 원본에서 기수별 출연자 이름과 입소 장면 공개 여부를 대조하세요.',
+        visual:'기수와 이름을 붙여 만든 두 줄짜리 출연 순서표',exclude:'방송 밖 연애·결별 사유나 재출연 동기 추측',
+    };
+    if(/하정우\s*결혼식.*고현정\s*하객룩/.test(source)&&!/아닌|아니라|대신/.test(source)) return {
+        topic:'고현정 하객룩', reader:'집에 있는 원피스를 겨울 예식에 입고 싶은 하객',
+        question:'갈색 원피스에 검은 벨트를 더하면 허리선이 어떻게 보일까?',
+        search:'하정우 결혼식 원피스와 벨트 조합',
+        lead:'당일 공개 사진의 갈색 롱 원피스와 검은 벨트·클러치백을 먼저 짚고, 집에 있는 옷으로 비교할 부분을 안내하세요.',
+        middle:'같은 원피스에서 벨트 유무에 따른 허리선과 색 대비 보기',end:'앉아서 단체 사진을 찍을 때 다시 볼 벨트 위치',
+        check:'고현정이 공개한 당일 사진과 스타투데이 보도에서 색과 액세서리를 대조하세요.',
+        visual:'갈색 원피스와 검은 벨트를 허리 높이에서 직접 촬영한 비교 사진',
+        exclude:'명품 가격이나 협찬 여부 추정, 하객 간 외모 순위 매기기',
+    };
+    if(/(?:나는\s*솔로|나는\s*SOLO|나솔)\s*35\s*기.*정숙(?:에게|이|의|은)?[\s,·…]*첫인상\s*3표(?!가?\s*아니)/i.test(source)) return {
+        topic:'나는솔로 35기 정숙', reader:'첫 방송을 놓쳐 누가 누구를 골랐는지 궁금한 시청자',
+        question:'정숙을 고른 세 사람과 정숙이 고른 사람은 누구였을까?',
+        search:'첫인상 선택 순서와 방송에서 확인된 장면',
+        lead:'첫인상 선택에서 정숙에게 향한 세 표와 정숙의 선택을 나누고, 공개된 장면에 한해 답하세요.',
+        middle:'284회 본방의 선택 장면과 285회 예고 화면 나누기',end:'공개된 다음 회차에서 다시 확인할 질문',
+        check:'방송사의 284회 본편과 285회 예고에서 회차와 선택 방향을 대조하세요.',
+        visual:'방송에서 확인된 선택 방향만 그린 자체 관계도',
+        exclude:'예고 화면으로 다음 선택이나 감정 추정, 닮은꼴 비교와 사적 신상 공개',
+    };
+}
+
 function sketch(raw:string, hint:string, category:string):Sketch {
     for(const [pattern,topic,reader,question,search,lead,middle,end,check,visual,exclude] of profiles) {
         if(topic==='요금제'&&!/티빙|넷플릭스|디즈니|웨이브|쿠팡플레이|OTT|동영상|스트리밍/i.test(raw))continue;
@@ -436,7 +489,7 @@ function makeText(p:Omit<DailyPlan,'text'>, day:string, why:string[], terms:stri
         '【왜 오늘 검토할까 · '+(day || '회차 날짜 미확인')+'】\n'+(why.join('\n')||'최근 관측 근거를 먼저 확보하세요.')+
             '\n관측 시각과 사건·운영일을 구분하세요. 위 수치와 추천 근거는 편집용입니다. 원고에 넣거나 실시간 인기의 증거로 단정하지 마세요.',
         '【예상 독자】 '+p.reader+'\n【첫 문단에서 답할 질문】 '+p.question,
-        '【홈판 추천 제목】 '+p.hook.title+'\n【대표 사진에서 눈에 띌 장면】 '+p.hook.stop+
+        '【홈판 추천 제목】 '+p.hook.title+'\n【썸네일 문구】 '+p.hook.thumb+'\n【대표 사진에서 눈에 띌 장면】 '+p.hook.stop+
             '\n【클릭할 이유 · 편집용 가설】 '+p.hook.reason+'\n【첫 문단에서 줄 답】 '+p.hook.payoff+
             '\n제목과 대표 사진은 같은 질문을 가리켜야 합니다. 첫 두 문장에서 확인한 답부터 주고, 근거가 없으면 제목을 고치거나 발행을 보류하세요.',
         '【검색 제목】 '+p.seoTitle+'\n【홈판 제목】 대안 · '+p.feedTitle+
@@ -461,21 +514,23 @@ export function dailyPrompt(input:DailyInput):DailyPlan {
     const title=clean(input.title,240);
     const keyword=clean(input.keyword,80);
     const raw=title||keyword;
-    const restricted=(!title && !!input.title)||sensitive.test(raw)||sensitive.test(keyword);
+    const rankingPeople=/땅바닥녀|(?:워스트.*베스트|베스트.*워스트).*(?:연예인|하객룩|외모)/.test(raw);
+    const restricted=rankingPeople||(!title && !!input.title)||sensitive.test(raw)||sensitive.test(keyword);
     const flat=raw.replace(/\s/g,'').toLowerCase();
     const terms=restricted ? [] : [...new Set(strings(input.searchTerms).map(phrase).filter(term=>term &&
         term.split(' ').some(word=>word.length>=2 && flat.includes(word.toLowerCase()))))].slice(0,4);
     const why=strings(input.why).filter(line=>!sensitive.test(line)&&!/클릭률|\bctr\b|노출\s*보장/i.test(line)).slice(0,5);
     const urls=[...new Set((Array.isArray(input.urls)?input.urls.slice(0,10):[]).map(publicSource).filter(Boolean))].slice(0,5);
     const hint=terms.find(t=>flat.includes(t.replace(/\s/g,'').toLowerCase()))||phrase(keyword)||phrase(title);
-    const spec=restricted||!raw ? caution : sketch(raw,hint,clean(input.category,28));
+    const source=!restricted && input.needsCheck===false && urls.length && day ? title : '';
+    const spec=restricted||!raw ? caution : storyBrief(source)??sketch(raw,hint,clean(input.category,28));
     const sources=strings(input.sourceTitles);
     const key=(s:string)=>s.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
     const original=(s:string)=>[...sources,raw].some(t=>key(t)===key(s));
     const seo=spec.topic+', '+spec.search;
     const hook=spec.question.includes(spec.topic)||spec.topic.length+spec.question.length>60 ? spec.question : spec.topic+', '+spec.question;
     const feedTitle=original(hook) ? spec.topic+', '+spec.middle : hook;
-    const editorial=homeHook(spec,line=>original(line)||key(line)===key(seo),feedTitle);
+    const editorial=homeHook(spec,line=>original(line)||key(line)===key(seo),feedTitle,source);
     const p={
         hook:editorial,
         generic:!editorial.title || spec===caution || spec.topic==='주제 확인' || !!spec.generic,reader:spec.reader,question:spec.question,

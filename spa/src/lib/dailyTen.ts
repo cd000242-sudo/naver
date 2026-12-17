@@ -1,3 +1,4 @@
+import {articleMedia,exampleFor,mediaBrief,type ArticleMedia} from './dailyMedia';
 import { canonicalPostUrl, dailyProofs, type DailyProof } from './dailyProof';
 import { dailyPrompt, type DailyPlan } from './dailyPrompt';
 import { benchmarkTopic } from './homefeedTopic.mjs';
@@ -7,6 +8,7 @@ type Measure = {keyword:string; volume:number; documents:number|null; asOf:strin
 type Rise = Source & {fromAt:number; toAt:number; from:number; to:number; change:number; label:string};
 export type DailyStory = Source & {
     keyword:string; category:string; proof:DailyProof|null; rise:Rise|null; measure:Measure|null;
+    media:ArticleMedia; example:DailyProof|null;
     why:string[]; plan:DailyPlan; score:number; sources:Source[];
 };
 const hour=3600000;
@@ -120,6 +122,7 @@ export function selectTen(index:unknown,advisor:unknown,now:number):DailyStory[]
         candidates.set(r.url,r);
     }
     const pool:DailyStory[]=[];
+    const rankedSources=[...proofs.values()].sort((a,b)=>b.day.localeCompare(a.day)||(a.rank??21)-(b.rank??21));
     for(const {url,title} of candidates.values()){
         const proof=proofs.get(url)??null,rise=rises.get(url)??null;
         const sources=groups.get(url)??[{url,title}];
@@ -137,7 +140,9 @@ export function selectTen(index:unknown,advisor:unknown,now:number):DailyStory[]
         const hook=timing+' '+draft.reader+'에게 필요한 답은 ‘'+draft.outline[2]+'’입니다.';
         why.unshift(hook);
         const plan=dailyPrompt({...input,why});
-        pool.push({title,url,keyword,category,measure,proof,rise,why,plan,sources,
+        const media=articleMedia(keyword,title);
+        const example=exampleFor(proof,media,rankedSources);
+        pool.push({title,url,keyword,category,measure,proof,rise,why,plan,sources,media,example,
             score:priority(plan,proof,rise,measure,sources.length,now)});
     }
     pool.sort((a,b)=>b.score-a.score||(b.rise?.toAt??0)-(a.rise?.toAt??0)||a.url.localeCompare(b.url));
@@ -153,5 +158,6 @@ export function selectTen(index:unknown,advisor:unknown,now:number):DailyStory[]
     for(const s of pool)if(s.proof&&picked.length<2)take(s,1);
     for(const cap of [2,4,10])for(const s of pool)if(s.proof||s.rise)take(s,cap);
     for(const s of pool)take(s,10);
-    return picked.sort((a,b)=>Number(!!b.proof&&!!b.rise)-Number(!!a.proof&&!!a.rise)||b.score-a.score);
+    return picked.sort((a,b)=>Number(!!b.proof&&!!b.rise)-Number(!!a.proof&&!!a.rise)||b.score-a.score)
+        .map(s=>({...s,plan:{...s.plan,text:s.plan.text+mediaBrief(s.media)}}));
 }
