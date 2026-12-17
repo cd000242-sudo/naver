@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T15:39:08.559Z",
+ "builtAt": "2026-12-17T15:49:12.013Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "ECB 금리 인상",
@@ -18,10 +18,16 @@
    "articles90": 13,
    "recent20": 1,
    "press": 13,
-   "firstArticleAt": "2026-12-17T14:13:00.000Z",
+   "firstArticleAt": "2026-12-17T14:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "연준 이어 ECB도 금리 인상…예금금리 0.25%포인트 올려",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-17T15:42:00.000Z",
+     "link": "https://www.ajunews.com/view/20261218000630684"
+    },
     {
      "title": "ECB, 금리 25bp 인상…올해 세 번째 긴축(상보)",
      "press": "news.einfomax.co.kr",
@@ -33,44 +39,6 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-17T15:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003573461?sid=101"
-    },
-    {
-     "title": "라가르드 ECB 총재 \"유로존 인플레이션 2029년 돼야 2.0%로 떨어질 전망...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-17T14:59:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261217001407"
-    }
-   ]
-  },
-  {
-   "keyword": "특종세상 박웅 장미자",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 5,
-   "press": 7,
-   "firstArticleAt": "2026-12-17T14:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "배우 박웅 아내 장미자 사별 후 근황",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-17T15:36:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612180001"
-    },
-    {
-     "title": "‘사별’ 박웅, 故 장미자 죽음에 죄책감 “치명적인 원인이 됐다” (특...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-17T15:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331577"
-    },
-    {
-     "title": "아내 손 잠깐 놓은게 ‘평생의 한’…배우 박웅, 50년 반려자 떠나자 갈...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-17T15:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001288560"
     }
    ]
   },
@@ -80,10 +48,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-17T15:02:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-17T15:04:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
@@ -108,46 +76,12 @@
    ]
   },
   {
-   "keyword": "평택 위험물 창고 붕괴 2명 고립",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-17T14:14:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "물류센터 20m 선반 '와르르'…작업자 2명 고립",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-17T15:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411354?sid=102"
-    },
-    {
-     "title": "[단독] 평택 붕괴 위험물창고, 안전거리 미달…'핑퐁' 소방행정 논란",
-     "press": "newskr.kr",
-     "publishedAt": "2026-12-17T14:50:00.000Z",
-     "link": "http://www.newskr.kr/news/articleView.html?idxno=109016"
-    },
-    {
-     "title": "평택 위험물 보관창고 ‘와르르’ 2명 고립…이 시각 구조 상황",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-17T14:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012315729?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "박웅, 아내 사별 후 배회",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 3,
+   "recent20": 2,
    "press": 3,
    "firstArticleAt": "2026-12-17T15:22:00.000Z",
    "exclusive": false,
@@ -170,6 +104,38 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-12-17T15:22:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303510"
+    }
+   ]
+  },
+  {
+   "keyword": "평택 위험물 창고 붕괴 2명 고립",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-17T14:28:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "물류센터 20m 선반 '와르르'…작업자 2명 고립",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-17T15:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411354?sid=102"
+    },
+    {
+     "title": "[단독] 평택 붕괴 위험물창고, 안전거리 미달…'핑퐁' 소방행정 논란",
+     "press": "newskr.kr",
+     "publishedAt": "2026-12-17T14:50:00.000Z",
+     "link": "http://www.newskr.kr/news/articleView.html?idxno=109016"
+    },
+    {
+     "title": "평택 위험물 보관창고 ‘와르르’ 2명 고립…이 시각 구조 상황",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-17T14:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012315729?sid=102"
     }
    ]
   },
@@ -208,9 +174,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1481,
-  "matched": 719,
-  "avgLeadMin": 777,
+  "flagged": 1480,
+  "matched": 718,
+  "avgLeadMin": 778,
   "recent": [
    {
     "keyword": "오픈AI 상장 추진",
