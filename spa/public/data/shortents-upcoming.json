@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T15:19:00.622Z",
+ "builtAt": "2026-12-17T15:29:03.953Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-17T14:00:00.000Z",
    "exclusive": false,
@@ -47,94 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-17T13:53:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-17T14:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "공소청 사건심의위, '홈플러스 전단채 사기 의혹' 김병주 MBK 회장 기소...",
+     "press": "delighti.co.kr",
+     "publishedAt": "2026-12-17T15:28:00.000Z",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=127014"
+    },
+    {
+     "title": "공소청 사건심의위, '홈플러스 사태' 김병주 기소 권고",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-17T15:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937462?sid=102"
+    },
     {
      "title": "공소청사건심의위, MBK 김병주 기소 권고",
      "press": "kmib.co.kr",
      "publishedAt": "2026-12-17T14:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/005/0001891999?sid=102"
-    },
-    {
-     "title": "공소청 사건심의위, '홈플러스 사태' 김병주 MBK 회장 기소 권고",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-17T14:26:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231349"
-    },
-    {
-     "title": "공소청 사건심의위, ‘홈플러스 사태’ 김병주 MBK 회장 기소 권고",
-     "press": "donga.com",
-     "publishedAt": "2026-12-17T14:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003770638?sid=102"
     }
    ]
   },
   {
-   "keyword": "연구",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 4,
-   "press": 4,
-   "firstArticleAt": "2026-12-17T15:00:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "“AI 시대, 대학은 사회적 부 창출해야…연구 넘어 창업 키울 것”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-17T15:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573486?sid=101"
-    },
-    {
-     "title": "박상진 의사의 독립정신, 판소리로 되살리다...엄영진 국악연구회 '만리...",
-     "press": "ksilbo.co.kr",
-     "publishedAt": "2026-12-17T15:04:00.000Z",
-     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075534"
-    },
-    {
-     "title": "경북도, 한국로봇융합연구원 본원 이전·신축…포항 로봇산업 거점 조성",
-     "press": "eroun.net",
-     "publishedAt": "2026-12-17T15:02:00.000Z",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=99392"
-    }
-   ]
-  },
-  {
-   "keyword": "고려대 총회 무산 위기",
+   "keyword": "평택 위험물 창고 붕괴 2명 고립",
    "sources": [
     "nate"
    ],
    "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-17T13:58:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-17T14:02:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'조희대 탄핵 규탄' 고려대 학생총회, 정족수 미달로 무산 가닥",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-17T14:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004221590?sid=102"
+     "title": "[단독] 평택 붕괴 위험물창고, 안전거리 미달…'핑퐁' 소방행정 논란",
+     "press": "newskr.kr",
+     "publishedAt": "2026-12-17T14:50:00.000Z",
+     "link": "http://www.newskr.kr/news/articleView.html?idxno=109016"
     },
     {
-     "title": "[속보]고려대 학생총회 2천명 미달 계속…자정까지 더 대기",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-17T14:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000526144?sid=102"
+     "title": "평택 위험물 보관창고 ‘와르르’ 2명 고립…이 시각 구조 상황",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-17T14:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012315729?sid=102"
     },
     {
-     "title": "고려대 학생총회, 인원 부족 무산 위기‥자정까지 대기",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-17T14:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542913?sid=102"
+     "title": "영하 추위 속 '잔해'와 사투… 평택 위험물 창고 붕괴 아수라장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-17T14:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009351883?sid=102"
     }
    ]
   },
@@ -169,13 +137,45 @@
      "link": "https://www.livebiz.today/news/articleView.html?idxno=207777"
     }
    ]
+  },
+  {
+   "keyword": "연구",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-17T15:02:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "“AI 시대, 대학은 사회적 부 창출해야…연구 넘어 창업 키울 것”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-17T15:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573486?sid=101"
+    },
+    {
+     "title": "박상진 의사의 독립정신, 판소리로 되살리다...엄영진 국악연구회 '만리...",
+     "press": "ksilbo.co.kr",
+     "publishedAt": "2026-12-17T15:04:00.000Z",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075534"
+    },
+    {
+     "title": "경북도, 한국로봇융합연구원 본원 이전·신축…포항 로봇산업 거점 조성",
+     "press": "eroun.net",
+     "publishedAt": "2026-12-17T15:02:00.000Z",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=99392"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1479,
-  "matched": 722,
-  "avgLeadMin": 781,
+  "flagged": 1478,
+  "matched": 720,
+  "avgLeadMin": 777,
   "recent": [
    {
     "keyword": "오픈AI 상장 추진",
