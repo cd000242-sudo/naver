@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T19:10:28.654Z",
+ "builtAt": "2026-12-17T19:20:31.895Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -44,41 +44,41 @@
    ]
   },
   {
-   "keyword": "이재명, 페루 대통령과 악수",
+   "keyword": "발언하는 이재명 대통령",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-17T18:39:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-17T18:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "악수하는 한-페루 정상",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-17T19:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014391372?sid=100"
+     "title": "李대통령 \"페루, 아시아와 남미 잇는 전략적 중심지…조선·항공 협력 확...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-17T19:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858049?sid=100"
     },
     {
-     "title": "악수하는 이재명 대통령과 게이코 후지모리 페루 대통령",
+     "title": "발언하는 게이코 후지모리 페루 대통령",
      "press": "newsis.com",
-     "publishedAt": "2026-12-17T19:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014391369?sid=100"
-    },
-    {
-     "title": "韓·페루, 방산 넘어 조선·핵심광물 협력 확대…FTA 고위급 채널 재가동...",
-     "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-17T19:00:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450206"
+     "link": "https://n.news.naver.com/mnews/article/003/0014391366?sid=100"
+    },
+    {
+     "title": "발언하는 이재명 대통령",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T18:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014391361?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1482,
+  "flagged": 1483,
   "matched": 713,
   "avgLeadMin": 780,
   "recent": [
