@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T18:20:08.945Z",
+ "builtAt": "2026-12-17T18:30:12.931Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "고려대 학생총회 개의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 3,
+   "articles90": 9,
+   "recent20": 5,
    "press": 7,
-   "firstArticleAt": "2026-12-17T16:54:00.000Z",
+   "firstArticleAt": "2026-12-17T17:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "고려대 학생총회 밤샘 토론 끝 '조희대 탄핵안 통과 규탄 결의안' 가결",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-17T18:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009351961?sid=102"
+     "title": "고려대 학생총회, ‘조희대 탄핵소추 규탄안’ 가결",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-17T18:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012315751?sid=102"
     },
     {
-     "title": "고려대 학생총회 2년 만 개최…'曺탄핵 규탄 결의' 새벽 채택(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-17T18:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016506564?sid=102"
+     "title": "[속보] 고려대 학생총회, ‘조희대 탄핵 규탄 결의안’ 가결…찬성 98.4...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-17T18:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002837433?sid=102"
     },
     {
-     "title": "[속보] 고려대 학생총회, '조희대 탄핵소추 규탄안' 가결",
+     "title": "고려대 학생총회, '조희대 탄핵소추 규탄안' 가결",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-17T18:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002448470?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "연구",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-17T17:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"불 만나면 물 터뜨려 산불 막는다\"… 13개월 연구로 '자가소화 씨앗캡...",
-     "press": "woodkorea.co.kr",
-     "publishedAt": "2026-12-17T18:12:00.000Z",
-     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93270"
-    },
-    {
-     "title": "대우건설, 기장 연구용원자로 건물 축조 완료",
-     "press": "issuenbiz.com",
-     "publishedAt": "2026-12-17T17:50:00.000Z",
-     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82794"
-    },
-    {
-     "title": "\"해외 말고 국내에서 안전한 치료한다\"…복지부 '정부주도 임상연구' 현...",
-     "press": "medigatenews.com",
-     "publishedAt": "2026-12-17T17:31:00.000Z",
-     "link": "https://www.medigatenews.com/news/2745328250"
+     "publishedAt": "2026-12-17T18:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002448471?sid=102"
     }
    ]
   }
