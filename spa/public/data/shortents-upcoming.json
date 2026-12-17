@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T21:01:07.422Z",
+ "builtAt": "2026-12-17T21:11:11.724Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "한·페루 정상 회담",
@@ -16,62 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-12-17T19:34:00.000Z",
+   "articles90": 19,
+   "recent20": 6,
+   "press": 14,
+   "firstArticleAt": "2026-12-17T19:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[출근길 브리핑-12월 18일] 19일 한미 정상회담·미래대응기금 출범·금...",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-17T21:00:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907196"
+     "title": "한·페루, 공동선언·15건 문건 채택…“내년 동반자 강화 로드맵 마련...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-17T21:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003065161?sid=100"
     },
     {
-     "title": "[발행인 칼럼] 마러라고 회담, 핵잠·조선·관세… '검토 착수'를 넘어 ...",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-17T21:00:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889570"
+     "title": "韓·페루 ‘육해공 방산협력’ 강화… K조선 진출 상선까지 확대",
+     "press": "segye.com",
+     "publishedAt": "2026-12-17T21:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183996?sid=100"
     },
     {
-     "title": "한-페루 정상회담...\"방산·핵심광물 협력 확대\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-17T20:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002448485?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "고려대 학생총회 개의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-17T19:48:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "고려대 학생총회 2년 만에 개최…'曺탄핵 규탄' 새벽 채택(종합2보)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-17T20:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016506637?sid=102"
-    },
-    {
-     "title": "고려대 학생총회 2년만 개의…'대법원장 탄핵 규탄' 논의",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-17T20:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937497?sid=102"
-    },
-    {
-     "title": "\"대법원장 탄핵 규탄\" 고대, 학생총회서 공식 결의[초유의 대법원장 탄...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-17T20:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621169?sid=102"
+     "title": "이 대통령 \"페루와의 방산협력 성공, 조선산업 등으로 확대\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-17T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539928?sid=100"
     }
    ]
   },
@@ -81,29 +49,61 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-17T19:37:00.000Z",
+   "firstArticleAt": "2026-12-17T19:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미 의회, 트럼프에 반기…'엡스타인 법' 거부권 무력화",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-17T21:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005457141?sid=104"
+    },
+    {
+     "title": "트럼프 '레임덕' 서막…'엡스타인 추가공개법' 민주·공화 압도적 재의...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-17T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004221610?sid=104"
+    },
     {
      "title": "미 의회, '엡스타인 파일 공개법' 트럼프 거부권 무력화",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-17T20:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002448479?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "ECB 금리 인상",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-17T20:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유럽중앙은행, 올해 세 번째 금리 인상…예금금리 2.75%로",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-17T21:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621173?sid=101"
     },
     {
-     "title": "트럼프 2기 첫 거부권 무력화…엡스타인 문건 공개법 통과",
-     "press": "radiokorea.com",
-     "publishedAt": "2026-12-17T19:50:00.000Z",
-     "link": "https://www.radiokorea.com/news/article.php?uid=512949"
+     "title": "ECB, 금리 2.75%로 인상…\"물가 목표, 2029년에야 도달\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-17T20:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858053?sid=101"
     },
     {
-     "title": "美의회, '엡스타인 파일 공개법' 재가결…트럼프 거부권 무력화(종합2보...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-17T19:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009352021?sid=104"
+     "title": "ECB 올해 세 번째 금리 인상…예금금리 연 2.75%",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-17T20:22:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612180006?mtm_campaign=naver"
     }
    ]
   }
@@ -111,9 +111,39 @@
  "hitRate": {
   "days": 7,
   "flagged": 1485,
-  "matched": 713,
-  "avgLeadMin": 780,
+  "matched": 718,
+  "avgLeadMin": 783,
   "recent": [
+   {
+    "keyword": "천천히 강렬하게",
+    "hitKeyword": "천천히 강렬하게 파트2",
+    "hitAt": "2026-12-18T06:00:00+09:00",
+    "leadMin": 2809
+   },
+   {
+    "keyword": "김정관 러트닉 관세합의",
+    "hitKeyword": "러트닉 젠슨 황 옹호",
+    "hitAt": "2026-12-18T06:00:00+09:00",
+    "leadMin": 1162
+   },
+   {
+    "keyword": "원전 공론화위 권고안",
+    "hitKeyword": "공론화위 원전 확대 권고",
+    "hitAt": "2026-12-18T06:00:00+09:00",
+    "leadMin": 1050
+   },
+   {
+    "keyword": "평택 위험물 창고 붕괴 2명 고립",
+    "hitKeyword": "평택 물류창고 붕괴",
+    "hitAt": "2026-12-18T06:00:00+09:00",
+    "leadMin": 331
+   },
+   {
+    "keyword": "평택 위험물 창고 붕괴 고립 2명",
+    "hitKeyword": "평택 물류창고 붕괴",
+    "hitAt": "2026-12-18T06:00:00+09:00",
+    "leadMin": 291
+   },
    {
     "keyword": "오픈AI 상장 추진",
     "hitKeyword": "버드 오픈AI 구글",
@@ -143,36 +173,6 @@
     "hitKeyword": "남희석 딸 서울대 합격",
     "hitAt": "2026-12-17T22:30:00+09:00",
     "leadMin": 5824
-   },
-   {
-    "keyword": "부부",
-    "hitKeyword": "인간극장 김선근 부부",
-    "hitAt": "2026-12-17T22:00:00+09:00",
-    "leadMin": 520
-   },
-   {
-    "keyword": "미국 중간선거 하원 의석 확정",
-    "hitKeyword": "삼성전자 미국 투자 확정",
-    "hitAt": "2026-12-17T21:30:00+09:00",
-    "leadMin": 5100
-   },
-   {
-    "keyword": "법무부 전자여행허가 정보 유출",
-    "hitKeyword": "삼성 인수 정보 유출 기소",
-    "hitAt": "2026-12-17T21:00:00+09:00",
-    "leadMin": 4174
-   },
-   {
-    "keyword": "한국은행 지방이전 반대",
-    "hitKeyword": "한국은행 이전 반발",
-    "hitAt": "2026-12-17T21:00:00+09:00",
-    "leadMin": 652
-   },
-   {
-    "keyword": "한은 총재 물가안정 설명회 참석",
-    "hitKeyword": "한은 이전 총재 반대",
-    "hitAt": "2026-12-17T18:00:00+09:00",
-    "leadMin": 3014
    }
   ]
  }
