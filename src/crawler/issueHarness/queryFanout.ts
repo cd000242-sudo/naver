@@ -12,6 +12,7 @@ import { buildAnalysisBlocks } from './analysisInput.js';
 import { shortenIssueQuery } from './queryLength.js';
 import { parseEditorialRoles, requiredEditorialRoles } from './editorialRoles.js';
 import { SCENE_NEED_PLAN_RULE, sceneNeedField } from './sceneNeed.js';
+import { anchorSectionQuery, ENTITY_SUBJECT_PLAN_RULE, ENTITY_SUBJECT_TYPE, SECTION_SUBJECT_PLAN_RULE, sectionSubjectField } from './entitySubject.js';
 
 const LOG = '[IssueQueryFanout]';
 
@@ -112,6 +113,7 @@ ${articleBlock ? `\n# 본문 전체(발췌)\n${articleBlock}\n` : ''}
 - subjectType: 주체가 누구인가. "celebrity"(연예인·아이돌·방송인·운동선수 등 얼굴이 알려진 공인),
   "public-figure"(정치인·기업인 등 공적 인물), "private"(사건 당사자·일반인 — 얼굴이 공개적으로
   알려지지 않음). 본문이 그 사람을 직업·소속으로 소개하지 않으면 private 로 본다.
+${ENTITY_SUBJECT_PLAN_RULE}
 
 # 2단계: 소제목별 검색어 (사건 맥락 기준)
 검색어보다 먼저 각 문단에서 사진이 할 역할을 판단하세요.
@@ -148,6 +150,7 @@ mainSubject 뒤에는 그 소제목에서 가장 눈에 보이는 핵심어 한�
 - imageCount: 이 소제목에 필요한 이미지 수 (기본 1). 본문이 여러 장면·단계·비교를
   다뤄 1장으로 부족할 때만 2~3. 확신 없으면 1.
 ${SCENE_NEED_PLAN_RULE}
+${SECTION_SUBJECT_PLAN_RULE}
 
 # 응답 형식 (JSON만 출력, 설명 금지)
 {
@@ -155,9 +158,9 @@ ${SCENE_NEED_PLAN_RULE}
   "romanizedSubject": "...",
   "programName": "...",
   "contextSummary": "...",
-  "subjectType": "celebrity|public-figure|private",
+  "subjectType": "celebrity|public-figure|private|${ENTITY_SUBJECT_TYPE}",
   "sets": [
-    {"index": 1, "koreanQuery": "...", "englishQuery": "...", "fandomQuery": "...", "eventQuery": "...", "imageCount": 1, "sceneNeed": "...", "preferredRoles": ["portrait"], "requiredRoles": [], "focusedQuery": "..."}
+    {"index": 1, "koreanQuery": "...", "englishQuery": "...", "fandomQuery": "...", "eventQuery": "...", "imageCount": 1, "sceneNeed": "...", "sectionSubject": "", "preferredRoles": ["portrait"], "requiredRoles": [], "focusedQuery": "..."}
   ]
 }`;
 }
@@ -197,7 +200,7 @@ export async function buildIssueQueryPlan(
     const subject = String(parsed.mainSubject || '').trim() || fallback.mainSubject;
     const programName = String(parsed.programName || '').trim();
     const subjectTypeRaw = String(parsed.subjectType || '').trim().toLowerCase();
-    const subjectType: IssueSubjectType = (['celebrity', 'public-figure', 'private'] as const).includes(subjectTypeRaw as any)
+    const subjectType: IssueSubjectType = (['celebrity', 'public-figure', 'private', ENTITY_SUBJECT_TYPE] as const).includes(subjectTypeRaw as any)
       ? (subjectTypeRaw as IssueSubjectType)
       : 'unknown';
     // 일반인(private)은 직찍 검색을 끈다 — 이름만 같은 연예인·치어리더가 온다(양수진 실측).
@@ -211,10 +214,12 @@ export async function buildIssueQueryPlan(
       // 한글/직찍/행사 쿼리는 반드시 주체를 포함시킨다 (영문은 로마자 주체가 따로 있음).
       // [2026-12-02] ...and cut to five words (queryLength.ts): the anchor used to put the whole subject in front of
       // seven model keywords, and a ten-word query finds almost nothing.
+      // [2026-12-17] Entity subject only: a heading about another place / body is searched by that name; none given → the main subject, as before.
+      const section = sectionSubjectField(match, subject, isMetaHeading(h.title) || subjectType !== ENTITY_SUBJECT_TYPE);
       const anchor = (q: string): string => {
         const query = stripMetaWords(q);
         if (!query) return '';
-        return shortenIssueQuery(query, subject);
+        return section.sectionSubject ? anchorSectionQuery(query, section.sectionSubject, subject) : shortenIssueQuery(query, subject);
       };
       // Preserve a meaningful model cover query (for example "가인 셀카"); strip slot
       // labels and keep the same subject/length guards as every other query.
@@ -236,6 +241,7 @@ export async function buildIssueQueryPlan(
         requiredRoles: requiredEditorialRoles(match?.requiredRoles, h.body),
         focusedQuery: typeof match?.focusedQuery === 'string' ? anchor(match.focusedQuery) || undefined : undefined,
         ...sceneNeedField(match, meta), // [2026-12-16] the scene this paragraph needs; left out when the model gave none
+        ...section,
       };
     });
 

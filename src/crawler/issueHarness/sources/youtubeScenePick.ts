@@ -3,7 +3,7 @@
 
 import { isOfficialBroadcastVideo } from './youtubeSceneOfficial.js';
 import type { YoutubeSearchVideo } from './youtubeSceneSearch.js';
-import { isRecentUpload, isTopicalSceneVideo, matchWords, normalize, subjectWords, titleHoldsSubject } from './youtubeSceneTopical.js';
+import { isRecentUpload, isTopicalSceneVideo, matchWords, normalize, parseAgeDays, queryWords, subjectWords, titleHoldsSubject } from './youtubeSceneTopical.js';
 
 export interface ScenePickOptions {
   /**
@@ -23,6 +23,13 @@ export interface ScenePickOptions {
   readonly allowTopical?: boolean;
   /** The post's topic words (postTopicWords): used with allowTopical, they match and rank like query words. */
   readonly topicWords?: readonly string[];
+  /**
+   * [2026-12-17] The subject is a place, a public body or a policy, not a person (plan subjectType "entity"). A
+   * broadcaster's clip then also needs one of the query's own words in its title and, when its upload time can be
+   * read, a recent one (isRecentUpload). Measured on a subsidy post: the county's name alone let in a years-old clip
+   * of another subsidy and a clip about an airport. Off by default — nothing changes for a person or a team.
+   */
+  readonly entitySubject?: boolean;
 }
 
 const DEFAULT_MIN_DURATION_SEC = 30;
@@ -53,6 +60,7 @@ export function pickSceneVideos(videos: readonly YoutubeSearchVideo[], options: 
   const subjectParts = subjectWords(options.subject || '');
   const topicWords = options.allowTopical === true ? options.topicWords : undefined;
   const words = matchWords(options.query, options.subject || '', topicWords);
+  const eventWords = queryWords(options.query, options.subject || '').filter((word) => !subjectParts.includes(word));
   const scored = videos
     .map((video, index) => {
       const title = normalize(video.title);
@@ -65,7 +73,10 @@ export function pickSceneVideos(videos: readonly YoutubeSearchVideo[], options: 
       // [2026-12-16] On an equal match a recent clip goes first (measured: a 7-year-old broadcast clip took the slot of
       // the episode the post is about). Only with topical clips on, so the default order is unchanged.
       const recent = options.allowTopical === true && isRecentUpload(video);
-      return { video, index, wordHits, aboutSubject, recent, allowed: official || topical,
+      // [2026-12-17] Entity subject only: an official clip must be about this event and not known to be old.
+      const onEvent = options.entitySubject !== true || !official
+        || (eventWords.some((word) => title.includes(word)) && (parseAgeDays(video.publishedText) === null || isRecentUpload(video)));
+      return { video, index, wordHits, aboutSubject: aboutSubject && onEvent, recent, allowed: official || topical,
         subjectHits: topical || title.includes(subjectKey) ? subjectParts.length : subjectHits };
     })
     .filter(({ video, aboutSubject, allowed }) => aboutSubject

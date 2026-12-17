@@ -2,6 +2,7 @@
 // Which (clip, second) pairs to capture for one heading. Moments picked from the storyboard for this heading go first;
 // a clip without picks for it continues its even grid (sceneMomentsAt). No moment is captured twice in a post.
 
+import { isEntitySubject } from '../entitySubject.js';
 import type { IssueHeadingInput, IssueQueryPlan } from '../types.js';
 import type { SceneHeading } from './youtubeSceneMomentPick.js';
 import { sceneMomentsAt } from './youtubeScenePick.js';
@@ -75,10 +76,12 @@ export function createShotPlanner(): ShotPlanner {
  * What the collector hands the scene source from its plan: subject, program and every heading with its query.
  * [2026-12-16] Topical clips (other channels' recent, widely watched clips matching the post) are allowed for everyone
  * but a private person: a search on a private person's name brings up namesakes, so only broadcasters' clips are kept.
+ * [2026-12-17] `entitySubject` is present only for a subject that is not a person (stricter clip choice, youtubeScenePick),
+ * and a heading carries `subject` only when the plan named another subject for it (sectionSubject).
  */
 export function sceneSourcePlan(
   plan: IssueQueryPlan, headings: readonly IssueHeadingInput[], post?: { title?: string; mainKeyword?: string },
-): { mainSubject: string; programName: string; allowTopical: boolean; topicWords: string[]; headings: SceneHeading[] } {
+): { mainSubject: string; programName: string; allowTopical: boolean; topicWords: string[]; headings: SceneHeading[]; entitySubject?: boolean } {
   return {
     mainSubject: plan.mainSubject,
     programName: plan.programName,
@@ -86,6 +89,7 @@ export function sceneSourcePlan(
     topicWords: postTopicWords(post, plan.mainSubject),
     headings: plan.querySets.map((set) => ({ heading: set.heading, query: set.koreanQuery,
       body: headings.find(heading => heading.title.trim() === set.heading.trim())?.body,
-      ...(set.sceneNeed ? { sceneNeed: set.sceneNeed } : {}) })),
+      ...(set.sceneNeed ? { sceneNeed: set.sceneNeed } : {}), ...(set.sectionSubject ? { subject: set.sectionSubject } : {}) })),
+    ...(isEntitySubject(plan.subjectType) ? { entitySubject: true } : {}),
   };
 }

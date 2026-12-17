@@ -28,6 +28,8 @@ export interface HeadingQuerySet {
   focusedQuery?: string;
   /** [2026-12-16] The one scene this paragraph needs ("who · doing what · where"), from the body's facts only. Unset when the model gave none (never made up). */
   sceneNeed?: string;
+  /** [2026-12-17] Entity subject only. Set when this heading is about ANOTHER subject than the post's (another place / body): its queries, repair queries and clip-title check use this name. Unset → the main subject, as before. */
+  sectionSubject?: string;
 }
 
 /** Result of the AI body analysis + query fanout. */
@@ -35,8 +37,10 @@ export interface HeadingQuerySet {
  * [2026-09-17 사장님 라이브] 양수진(마담 논란) 글에 치어리더·아이돌 사진이 붙었다. 주체가 얼굴이
  * 알려진 공인이 아니면 "이름 + 직찍" 검색은 동명이인 연예인을 데려오고, 비전 판정도 그 사람을
  * 본인으로 오인한다. 주체 유형을 플랜에서 받아 검색어와 판정 규칙을 갈아 끼운다.
+ * [2026-12-17] 'entity' = the subject is not a person or a team (a place, a public body, a company, a policy):
+ * stricter clip choice, no Instagram account search, earlier give-up on repairs (entitySubject.ts).
  */
-export type IssueSubjectType = 'celebrity' | 'public-figure' | 'private' | 'unknown';
+export type IssueSubjectType = 'celebrity' | 'public-figure' | 'private' | 'entity' | 'unknown';
 
 export interface IssueQueryPlan {
   /** 주체 유형 — AI 플랜이 채운다. 휴리스틱 폴백은 'unknown'. */

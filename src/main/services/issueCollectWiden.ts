@@ -10,7 +10,7 @@ import type {
 import type { PhashRegistry } from '../../crawler/issueHarness/funnel.js';
 import { COLLECT_PHOTOS_SOURCES, isCollectablePhoto } from './collectPhotosEngine.js';
 import { isVisionEngineUnavailableError } from '../../crawler/issueHarness/visionEngineError.js';
-import { attemptedCount, buildRepairPlan, initialQueryHistory, REPAIR_PHASE_LIMITS, REPAIR_STRATEGIES } from './issueRepairQueries.js';
+import { attemptedCount, buildRepairPlan, headingsToGiveUp, initialQueryHistory, repairGiveUpLine, REPAIR_PHASE_LIMITS, REPAIR_STRATEGIES } from './issueRepairQueries.js';
 import { createYoutubeSceneSourceSession } from '../../crawler/issueHarness/sources/youtubeSceneSource.js';
 import { createInstagramSourceSession } from '../../crawler/issueHarness/sources/instagramSource.js';
 import { coverageWarning, mergeRequiredRepairs, requiredCoverage, type IssueRequiredCoverage } from './issueRequiredCoverage.js';
@@ -159,10 +159,12 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
   const lines = [notice];
   let stagnant = 0;
   let stoppedEarly = false;
+  // [2026-12-17] Entity subject only: headings whose first repair round verified no photo (headingsToGiveUp); always empty otherwise.
+  const givenUp = new Set<string>();
   for (let round = 0; round < REPAIR_PHASE_LIMITS.length; round++) {
     const currentEmpty = pickEmptyHeadings(payload.headings, current.images);
     const currentGaps = requiredCoverage(plan, current)?.missing || [];
-    const pending = new Set([...currentEmpty.map(heading => heading.title), ...currentGaps.map(gap => gap.heading)]);
+    const pending = new Set([...currentEmpty.map(heading => heading.title), ...currentGaps.map(gap => gap.heading)].filter(title => !givenUp.has(title)));
     if (!pending.size) break;
     if (options.signal?.aborted || (options.visionRoute && shared.visionBudget.inspected >= shared.visionBudget.maxImages)) {
       const stopped = widenStoppedLine(options.signal?.aborted ? '사용자가 취소했습니다' : '이번 수집의 이미지 검사 한도를 모두 사용했습니다');
@@ -190,6 +192,10 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
       const fresh = [...returned].some(url => !seenCandidates.has(url)) || attemptedCount(shared.attemptedUrlsByHeading) > attemptsBefore;
       returned.forEach(url => seenCandidates.add(url));
       current = mergeRequiredRepairs(current, second, mergeWidenedResult(current, second, currentEmpty.map(heading => heading.title)), plan, currentGaps);
+      for (const title of headingsToGiveUp(plan, round, selected, second)) {
+        const line = repairGiveUpLine(title);
+        givenUp.add(title); lines.push(line); emit(phaseHigh, line);
+      }
       stagnant = fresh ? 0 : stagnant + 1;
       if (stagnant >= 2) break;
     } catch (error) {

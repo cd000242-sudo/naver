@@ -21,6 +21,8 @@ export interface SceneHeading {
   readonly body?: string;
   /** [2026-12-16] The one scene this heading's paragraph needs (plan); absent → the prompt is the one asked before. */
   readonly sceneNeed?: string;
+  /** [2026-12-17] This heading's own subject when it is about another one than the post's (plan sectionSubject); absent → the post's subject. */
+  readonly subject?: string;
 }
 
 export interface MomentPickInput {

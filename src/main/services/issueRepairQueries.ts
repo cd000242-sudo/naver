@@ -1,5 +1,6 @@
-import type { IssueQueryPlan } from '../../crawler/issueHarness/types.js';
+import type { IssueHarnessResult, IssueQueryPlan } from '../../crawler/issueHarness/types.js';
 import { shortenIssueQuery } from '../../crawler/issueHarness/queryLength.js';
+import { isEntitySubject } from '../../crawler/issueHarness/entitySubject.js';
 
 export const REPAIR_PHASE_LIMITS = [25, 20, 15] as const;
 export const REPAIR_STRATEGIES = ['원자료 집중', '공식 출처·원문', 'SNS·영상 맥락'] as const;
@@ -11,7 +12,7 @@ export function initialQueryHistory(plan: IssueQueryPlan): Map<string, Set<strin
 export function buildRepairPlan(plan: IssueQueryPlan, titles: ReadonlySet<string>, round: number, history: Map<string, Set<string>>): IssueQueryPlan {
   const querySets = plan.querySets.filter(set => titles.has(set.heading)).flatMap(set => {
     const seen = history.get(set.heading) || new Set<string>();
-    const subject = plan.mainSubject;
+    const subject = set.sectionSubject || plan.mainSubject; // [2026-12-17] a heading about another subject is pursued by that name
     const subjectWords = subject.split(/\s+/).filter(Boolean);
     const semantic = set.focusedQuery || (set.requiredRoles?.includes('group') ? '완전체 단체' : set.heading);
     const core = semantic.split(/\s+/).filter(word => word && !subjectWords.includes(word));
@@ -29,6 +30,19 @@ export function buildRepairPlan(plan: IssueQueryPlan, titles: ReadonlySet<string
       eventQuery: '', englishQuery: '', broaderQuery: '' }];
   });
   return { ...plan, querySets };
+}
+
+export const repairGiveUpLine = (heading: string): string => `⏭️ "${heading}" — 첫 추적에서 통과한 사진이 없어 남은 추적은 건너뜁니다`;
+
+/**
+ * [2026-12-17] Headings searched in the first repair round that got no verified photo at all; the caller skips their
+ * remaining rounds. Only for a subject that is not a person (plan subjectType "entity"): measured on a subsidy post, a
+ * heading about another county stayed empty through all three rounds and they took over two minutes.
+ * Always [] for every other subject type and after the first round, so those run every round as before.
+ */
+export function headingsToGiveUp(plan: IssueQueryPlan, round: number, searched: ReadonlySet<string>, found: Pick<IssueHarnessResult, 'images' | 'candidates'>): string[] {
+  if (round !== 0 || !isEntitySubject(plan.subjectType)) return [];
+  return [...searched].filter(title => !found.images[title]?.length && !found.candidates[title]?.length);
 }
 
 export function attemptedCount(attempts: ReadonlyMap<string, ReadonlySet<string>>): number {

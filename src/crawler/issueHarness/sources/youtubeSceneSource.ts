@@ -47,7 +47,7 @@ export interface SceneSourceDeps {
 }
 
 export interface SceneSourceOptions {
-  mainSubject?: string; programName?: string;
+  mainSubject?: string; programName?: string; entitySubject?: boolean; // [2026-12-17] entitySubject: the subject is not a person (stricter clip choice)
   allowTopical?: boolean; topicWords?: readonly string[]; // [2026-12-16] other channels' recent, widely watched clips matching the post (never for a private person)
   /** Every heading of the post with its search query: lets one storyboard check serve all headings. */
   headings?: readonly SceneHeading[];
@@ -265,7 +265,7 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Yout
       const own = await searchVideos(trimmed);
       const seen = new Set(own.map((video) => video.videoId));
       const extra = (await searchProgramClips()).filter((video) => !seen.has(video.videoId));
-      videos = pickSceneVideos([...own, ...extra], { subject: options.mainSubject, query: trimmed, limit: VIDEOS_PER_HEADING, allowTopical: options.allowTopical === true, topicWords: options.topicWords });
+      videos = pickSceneVideos([...own, ...extra], { subject: headings[headingIndex]?.subject || options.mainSubject, query: trimmed, limit: VIDEOS_PER_HEADING, allowTopical: options.allowTopical === true, topicWords: options.topicWords, entitySubject: options.entitySubject === true });
     } catch (error) {
       deps.log(`${LOG} 검색 실패 "${trimmed}": ${(error as Error).message}`);
       return [];

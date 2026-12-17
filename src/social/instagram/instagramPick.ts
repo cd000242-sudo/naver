@@ -98,9 +98,9 @@ export function instagramCredit(account: InstagramAccount, personName: string): 
   return `사진 : ${String(name).trim()} 인스타그램`;
 }
 
-/** Up to two names from the plan's subject (or the main keyword); none for a private person. */
+/** Up to two names from the plan's subject (or the main keyword); none for a private person or (2026-12-17) a subject that is not a person ('entity'). */
 export function instagramPersonNames(mainSubject: string, mainKeyword: string, subjectType?: string): string[] {
-  if (subjectType === 'private') return [];
+  if (subjectType === 'private' || subjectType === 'entity') return [];
   const source = String(mainSubject || '').trim() || String(mainKeyword || '').trim();
   return source.split(/\s*(?:[,·/&]|\s와\s|\s그리고\s)\s*/).map((name) => name.trim())
     .filter((name) => name.length >= 2 && name.length <= 20).slice(0, 2);

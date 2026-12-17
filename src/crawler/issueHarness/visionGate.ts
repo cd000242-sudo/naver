@@ -15,6 +15,7 @@ import { missingRequiredRoles, parseEditorialEvidence, parseEditorialRoles } fro
 import type { EditorialEvidenceLevel, EditorialImageRole } from './types.js';
 import { normalizeSourcePublishedAt } from './sourceRecency.js';
 import { visionSceneNeedBlock } from './sceneNeed.js';
+import { keepsLookingAfterPass } from './entitySubject.js';
 
 const LOG = '[IssueVisionGate]';
 export const VISION_BATCH_SIZE = 8;
@@ -255,7 +256,8 @@ export async function runVisionGate(
   const queue = [...scenes, ...items.filter((item) => !isBroadcastSceneCandidate(item.candidate))];
 
   for (let i = 0; i < queue.length; ) {
-    if (earlyExitAt !== undefined && survivors.length >= earlyExitAt && missingRequiredRoles(survivors, ctx.requiredRoles).length === 0) break;
+    // [2026-12-17] Entity subject only: a pass under 70 points does not end the check (the first batch is the broadcast scenes).
+    if (earlyExitAt !== undefined && survivors.length >= earlyExitAt && missingRequiredRoles(survivors, ctx.requiredRoles).length === 0 && !keepsLookingAfterPass(ctx.subjectType, survivors)) break;
     const remainingBudget = Math.min(budget.maxImages, inspectionCeiling ?? Infinity) - budget.inspected;
     if (remainingBudget <= 0) {
       console.log(`${LOG} 💸 이번 비전 검사 한도 도달 (누적 ${budget.inspected}/${budget.maxImages}장) — 잔여 후보 미검사`);
