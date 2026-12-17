@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T04:29:57.383Z",
+ "builtAt": "2026-12-17T15:08:57.369Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,396 +8,202 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 17,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "통합 대한항공 출범",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 38,
-   "recent20": 10,
-   "press": 33,
-   "firstArticleAt": "2026-12-17T03:00:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대한항공과 아시아나가 하나로... 통합 대한항공",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-17T04:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005620808?sid=101"
-    },
-    {
-     "title": "한솥밥 먹게 됐는데…통합 대한항공 첫날부터 '찐댄'·'망시' 갈라치기",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-17T04:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005366831?sid=102"
-    },
-    {
-     "title": "통합 대한항공 6년 만에 공식 출범…홍지선 “안전관리 강화·서비스 수...",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-17T04:22:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261217022244714"
-    }
-   ]
-  },
-  {
-   "keyword": "건설업 매출 감소",
-   "sources": [
-    "signal.bz",
-    "daum"
-   ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-17T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "건설업 매출 49조원 급감…외환위기 이후 최악, 종사자 16만명 감소",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-17T04:24:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303024"
-    },
-    {
-     "title": "'경기침체 직격탄' 건설업, 작년 매출 49조↓…IMF 이후 최대 감소율",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-17T04:14:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328497/?sc=Naver"
-    },
-    {
-     "title": "지난해 건설업 매출 49조 줄고 종사자 16만명 감소…26년 만에 최대 감소...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-17T03:52:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261217000699"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 행안부 장관",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 16,
-   "firstArticleAt": "2026-12-17T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "행안부, 경남은행에 전입세대 정보 온라인 조회 서비스 확대",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-17T04:26:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895407"
-    },
-    {
-     "title": "한준호 행안부 장관, 취임식서 \"국민 생명과 안전 최우선\" 강조",
-     "press": "safetynews.co.kr",
-     "publishedAt": "2026-12-17T04:14:00.000Z",
-     "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=252184"
-    },
-    {
-     "title": "[속보] 한준호 출근길 '중수청고발 이해충돌' 질문에 묵묵부답…취임식...",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-17T04:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139308?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김우석 강나언, 2년 만에 결별",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 16,
-   "firstArticleAt": "2026-12-17T03:01:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김우석ㆍ강나언, 2년 공개 열애 마침표⋯\"좋은 동료로 남기로\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-17T04:22:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2662180"
-    },
-    {
-     "title": "김우석 강나언 2년 만에 결별...“좋은 동료로” [공식]",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-17T04:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005779166"
-    },
-    {
-     "title": "김우석·강나언, 최근 결별… 공개 열애 2년 만",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-17T04:18:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000972007"
-    }
-   ]
-  },
-  {
-   "keyword": "조작기소 특검법 헌법소원",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-17T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "송경호 전 검사장 등 '조작기소 특검법' 헌법소원",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-17T04:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002448123?sid=102"
-    },
-    {
-     "title": "‘李 사건’ 수사 검사 5명, 조작기소 특검법 헌법소원… “유례없는 위...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-17T04:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001212315?sid=102"
-    },
-    {
-     "title": "'조작기소 특검법' 검사들 연이어 헌법소원…\"유례없는 위헌법\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-17T03:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411222?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "임웅순 외교장관 출국",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 42,
-   "recent20": 5,
-   "press": 13,
-   "firstArticleAt": "2026-12-17T03:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "임웅순 외교장관. 취임날 곧바로 방미길…'트럼프 리조트' 한미정상회담...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-17T04:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005620809?sid=100"
-    },
-    {
-     "title": "[현장연결] 임웅순 신임 외교장관 출국길…한미정상회담 배석",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-17T04:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937213?sid=100"
-    },
-    {
-     "title": "임웅순 신임 외교장관, 곧바로 美 출국…\"안보협의 새 동력 확보 기대\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-17T04:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937211?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "대법관회의 권한대행 논의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-17T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대법관 회의, 대행 권한 범위 논의...\"금명간 확정\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-17T04:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002448124?sid=102"
-    },
-    {
-     "title": "‘조희대 탄핵심판’ 논의 본격화",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-17T04:06:00.000Z",
-     "link": "https://www.naeil.com/news/read/612790?ref=naver"
-    },
-    {
-     "title": "조희대 직무정지 후 첫 대법관 회의…'인사·전합' 권한 조만간 결론",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-17T03:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000562732?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "원전 공론화 결과",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-17T03:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "원전 공론화 결과 나왔지만…수요 예측부터 '안갯속'",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-17T04:16:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324581&inflow=N"
-    },
-    {
-     "title": "공론화위 \"2040년 원전 비중 30~50%로\" 권고…확대에 무게",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-17T04:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001046410?sid=101"
-    },
-    {
-     "title": "원전 공론화위, 원전비중 30~50% 권고",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-17T04:06:00.000Z",
-     "link": "https://www.naeil.com/news/read/612765?ref=naver"
-    }
-   ]
-  },
-  {
-   "keyword": "수능 부정행위 처분",
+   "keyword": "영국 기준금리 동결",
    "sources": [
     "signal.bz"
    ],
    "articles90": 8,
    "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-17T03:14:00.000Z",
+   "firstArticleAt": "2026-12-17T14:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘수능 스마트기기 부정행위’ 6명, 10년간 대입 응시자격 박탈한다",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-17T04:16:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612170097?mtm_campaign=naver"
+     "title": "영국 기준금리 4% 깜짝 동결…시장 예상 뒤엎었다",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-17T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573461?sid=101"
     },
     {
-     "title": "'수능 부정행위 적발 6명' 10년간 수능 응시자격 박탈···대학별고사도...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-17T04:04:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246344"
+     "title": "같은 물가 충격인데…영국은 멈추고 유럽은 올렸다",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-12-17T14:48:00.000Z",
+     "link": "http://coinreaders.com/279523"
     },
     {
-     "title": "수능 스마트기기 부정행위 6명, 10년간 응시 자격 박탈",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-17T03:58:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97072"
+     "title": "영국 기준금리 연 4%로 예상외 동결…\"내년 초 인상 가능성\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-17T14:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550051?sid=104"
     }
    ]
   },
   {
-   "keyword": "한은 지방 이전 반발 격화",
+   "keyword": "김병주 회장 기소 권고",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-17T03:08:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-17T13:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "권칠승, 한은 지방 이전 반발에 “정치적 언사로 압박…선 넘어”",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-17T04:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003065039?sid=100"
+     "title": "공소청사건심의위, MBK 김병주 기소 권고",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-17T14:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001891999?sid=102"
     },
     {
-     "title": "한은 지방 이전 놓고 민주당·노조 정면충돌...“선 넘었다” vs “선을...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-17T04:14:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74524"
+     "title": "공소청 사건심의위, '홈플러스 사태' 김병주 MBK 회장 기소 권고",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-17T14:26:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231349"
     },
     {
-     "title": "한은 지방 이전 갈등 격화…노조, 민주당 지도부에 면담요청(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-17T03:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016505232?sid=101"
+     "title": "공소청 사건심의위, ‘홈플러스 사태’ 김병주 MBK 회장 기소 권고",
+     "press": "donga.com",
+     "publishedAt": "2026-12-17T14:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003770638?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "고려대 총회 무산 위기",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-17T13:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'조희대 탄핵 규탄' 고려대 학생총회, 정족수 미달로 무산 가닥",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-17T14:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004221590?sid=102"
+    },
+    {
+     "title": "[속보]고려대 학생총회 2천명 미달 계속…자정까지 더 대기",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-17T14:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000526144?sid=102"
+    },
+    {
+     "title": "고려대 학생총회, 인원 부족 무산 위기‥자정까지 대기",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-17T14:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542913?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "우리 SC제일은행도 은행",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-17T13:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"4대 시중은행 모두 털렸다\"… 금융위, '해킹 비상'에 5대 지주·은행 소...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-17T14:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123878?sid=101"
+    },
+    {
+     "title": "금융위, 은행권 해킹 비상에 5대 지주·은행 소집한다",
+     "press": "livebiz.today",
+     "publishedAt": "2026-12-17T14:16:00.000Z",
+     "link": "https://www.livebiz.today/news/articleView.html?idxno=207777"
+    },
+    {
+     "title": "금융위, 잇따른 은행권 해킹에 5대 금융지주·은행 소집…보안 대책 재...",
+     "press": "dailysecu.com",
+     "publishedAt": "2026-12-17T13:40:00.000Z",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210322"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1669,
-  "matched": 779,
-  "avgLeadMin": 821,
+  "flagged": 1478,
+  "matched": 722,
+  "avgLeadMin": 781,
   "recent": [
    {
-    "keyword": "이상호 월드컵 6승",
-    "hitKeyword": "2030 월드컵 자동출전",
-    "hitAt": "2026-12-17T13:00:00+09:00",
-    "leadMin": 5818
+    "keyword": "오픈AI 상장 추진",
+    "hitKeyword": "버드 오픈AI 구글",
+    "hitAt": "2026-12-18T00:00:00+09:00",
+    "leadMin": 6145
    },
    {
-    "keyword": "이상호 9개월 월드컵",
-    "hitKeyword": "2030 월드컵 자동출전",
-    "hitAt": "2026-12-17T13:00:00+09:00",
-    "leadMin": 5798
+    "keyword": "5년 연속 올해의",
+    "hitKeyword": "유해진 올해의 배우 1위",
+    "hitAt": "2026-12-17T23:30:00+09:00",
+    "leadMin": 902
    },
    {
-    "keyword": "이상호, 9개월 만에 월드컵 우승",
-    "hitKeyword": "2030 월드컵 자동출전",
-    "hitAt": "2026-12-17T13:00:00+09:00",
-    "leadMin": 5757
+    "keyword": "서울대 총학생회 시국선언",
+    "hitKeyword": "남희석 딸 서울대 합격",
+    "hitAt": "2026-12-17T22:30:00+09:00",
+    "leadMin": 6206
    },
    {
-    "keyword": "포스코그룹 임원 인사",
-    "hitKeyword": "현대차그룹 임원 인사",
-    "hitAt": "2026-12-17T12:30:00+09:00",
-    "leadMin": 8283
+    "keyword": "서울대 시국선언",
+    "hitKeyword": "남희석 딸 서울대 합격",
+    "hitAt": "2026-12-17T22:30:00+09:00",
+    "leadMin": 5874
    },
    {
-    "keyword": "수지, 하렘에 남자들 확정",
-    "hitKeyword": "하렘의 남자들 캐스팅",
-    "hitAt": "2026-12-17T12:30:00+09:00",
-    "leadMin": 1538
+    "keyword": "서울대 성명 발표",
+    "hitKeyword": "남희석 딸 서울대 합격",
+    "hitAt": "2026-12-17T22:30:00+09:00",
+    "leadMin": 5824
    },
    {
-    "keyword": "하렘의 남자들 확정",
-    "hitKeyword": "하렘의 남자들 캐스팅",
-    "hitAt": "2026-12-17T12:30:00+09:00",
-    "leadMin": 1528
+    "keyword": "부부",
+    "hitKeyword": "인간극장 김선근 부부",
+    "hitAt": "2026-12-17T22:00:00+09:00",
+    "leadMin": 520
    },
    {
-    "keyword": "지방 이전 반대 화환",
-    "hitKeyword": "한은 지방 이전 반발",
-    "hitAt": "2026-12-17T12:30:00+09:00",
-    "leadMin": 112
+    "keyword": "미국 중간선거 하원 의석 확정",
+    "hitKeyword": "삼성전자 미국 투자 확정",
+    "hitAt": "2026-12-17T21:30:00+09:00",
+    "leadMin": 5100
    },
    {
-    "keyword": "지방 이전 반대",
-    "hitKeyword": "한은 지방 이전 반발",
-    "hitAt": "2026-12-17T12:30:00+09:00",
-    "leadMin": 81
+    "keyword": "법무부 전자여행허가 정보 유출",
+    "hitKeyword": "삼성 인수 정보 유출 기소",
+    "hitAt": "2026-12-17T21:00:00+09:00",
+    "leadMin": 4174
    },
    {
-    "keyword": "통합 항공 출범 기념식",
-    "hitKeyword": "통합 대한항공 출범",
-    "hitAt": "2026-12-17T12:30:00+09:00",
-    "leadMin": 51
+    "keyword": "한국은행 지방이전 반대",
+    "hitKeyword": "한국은행 이전 반발",
+    "hitAt": "2026-12-17T21:00:00+09:00",
+    "leadMin": 652
    },
    {
-    "keyword": "통합 대한항공 출범식",
-    "hitKeyword": "통합 대한항공 출범",
-    "hitAt": "2026-12-17T12:30:00+09:00",
-    "leadMin": 41
+    "keyword": "한은 총재 물가안정 설명회 참석",
+    "hitKeyword": "한은 이전 총재 반대",
+    "hitAt": "2026-12-17T18:00:00+09:00",
+    "leadMin": 3014
    }
   ]
  }
