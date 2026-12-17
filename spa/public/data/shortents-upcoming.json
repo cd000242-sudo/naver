@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T16:09:22.247Z",
+ "builtAt": "2026-12-17T16:19:26.038Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 6,
    "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-17T14:40:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-17T14:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 4,
-   "press": 5,
-   "firstArticleAt": "2026-12-17T14:45:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-17T15:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,7 +80,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-17T14:50:00.000Z",
    "exclusive": true,
@@ -109,9 +109,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1479,
-  "matched": 716,
-  "avgLeadMin": 778,
+  "flagged": 1478,
+  "matched": 715,
+  "avgLeadMin": 779,
   "recent": [
    {
     "keyword": "오픈AI 상장 추진",
