@@ -14,7 +14,8 @@ import type { InstagramPhotoBrowser } from '../../../social/instagram/instagramP
 import type { InstagramSessionRecord } from '../../../social/instagram/instagramSessionStore.js';
 import { normalizeSourcePublishedAt } from '../sourceRecency.js';
 import {
-  instagramCredit, parseInstagramPostLinks, pickInstagramAccount, pickInstagramPost, type InstagramAccount, type InstagramPostLink,
+  instagramCredit, instagramLatinNames, parseInstagramPostLinks, pickInstagramAccount, pickInstagramAccountByLatinName, pickInstagramPost,
+  type InstagramAccount, type InstagramPostLink,
 } from '../../../social/instagram/instagramPick.js';
 
 const LOG = '[IssueSource:instagram]';
@@ -37,6 +38,8 @@ export interface InstagramSourceDeps {
 
 export interface InstagramSourceOptions {
   persons: readonly string[];
+  /** [2026-12-17] The plan's romanized subject, searched when the Korean name finds no verified account. */
+  latinNames?: readonly string[];
   signal?: AbortSignal;
   /** One short line for the owner's progress log. */
   notify?: (message: string) => void;
@@ -118,9 +121,12 @@ export function createInstagramSource(options: InstagramSourceOptions): IssueSou
     const life = await browser.cookieLife();
     await deps.writeRecord({ state, checkedAt: deps.now(), ...(life.expiresAt ? { expiresAt: life.expiresAt } : {}) }).catch(() => undefined);
     feeds = [];
-    for (const name of persons) {
+    const latinNames = instagramLatinNames((options.latinNames || []).join(', '), persons.length);
+    for (const [index, name] of persons.entries()) {
       if (!usable()) break;
-      const account = pickInstagramAccount(await browser.searchAccounts(name), name);
+      const latin = latinNames[index];
+      const account = pickInstagramAccount(await browser.searchAccounts(name), name)
+        ?? (latin && usable() ? pickInstagramAccountByLatinName(await browser.searchAccounts(latin), latin) : null);
       if (!account) { deps.log(`${LOG} "${name}" 인증 계정 없음 — 건너뜀`); continue; }
       const posts = parseInstagramPostLinks(await browser.listPosts(account.handle), account.handle);
       feeds.push({ name, account, posts, fetched: 0 });

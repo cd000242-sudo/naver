@@ -204,7 +204,7 @@ export async function collectIssueImages(
   const sceneStep: SourceStep | undefined = options.youtubeSceneCapture ? { adapter: options.youtubeSceneSession?.get(sceneOptions) ?? createYoutubeSceneSource(sceneOptions), pickQuery: (q) => q.koreanQuery, maxImages: 3 } : undefined;
   // [2026-12-01] The people's own Instagram posts come right after the broadcast scenes (one source per run: one budget).
   const instagramOptions = { persons: instagramPersonNames(plan.mainSubject, payload.mainKeyword || '', plan.subjectType), signal: options.signal, notify: options.log,
-    onInstagramLoginRequired: options.onInstagramLoginRequired };
+    onInstagramLoginRequired: options.onInstagramLoginRequired, latinNames: plan.romanizedSubject ? [plan.romanizedSubject] : [] };
   const instaStep: SourceStep | undefined = options.instagramPhotoCapture ? { adapter: options.instagramSourceSession?.get(instagramOptions) ?? createInstagramSource(instagramOptions),
     pickQuery: (q) => q.focusedQuery || q.koreanQuery || q.heading, maxImages: 1 } : undefined;
   const leadSteps = [sceneStep, instaStep].filter((step): step is SourceStep => !!step);

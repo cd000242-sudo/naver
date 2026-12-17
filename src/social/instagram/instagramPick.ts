@@ -33,6 +33,31 @@ export function pickInstagramAccount(results: readonly InstagramSearchResult[], 
   return null;
 }
 
+/**
+ * [2026-12-17] A foreign star's own account carries a Latin name ("테일러 스위프트" → taylorswift | Taylor Swift), and a
+ * search on the Korean spelling does not bring it up. On the romanized search only a verified account whose display
+ * name or handle holds that whole name is taken: "Taylor Nation" (verified, same search) is someone else.
+ */
+export function pickInstagramAccountByLatinName(results: readonly InstagramSearchResult[], latinName: string): InstagramAccount | null {
+  const key = compact(latinName).replace(/[^a-z0-9]/g, '');
+  if (key.length < 4) return null;
+  for (const result of results || []) {
+    const handle = /^\/([\w.]+)\/$/.exec(String(result?.href || ''))?.[1];
+    if (!handle || !result.verified) continue;
+    const displayName = displayNameOf(result.text);
+    const names = [displayName, handle].map((value) => compact(value).replace(/[^a-z0-9]/g, ''));
+    if (names.some((value) => value.includes(key))) return { handle, displayName };
+  }
+  return null;
+}
+
+/** The plan's romanized subject split like the Korean names; [] when the two lists do not pair up one to one. */
+export function instagramLatinNames(romanizedSubject: string, personCount: number): string[] {
+  const names = String(romanizedSubject || '').split(/\s*(?:[,·/&]|\sand\s)\s*/i).map((name) => name.trim())
+    .filter((name) => /[A-Za-z]/.test(name) && !HANGUL.test(name));
+  return names.length === personCount ? names : [];
+}
+
 export function parseInstagramAltDate(alt: string): number | undefined {
   const match = /\bon ([A-Z][a-z]+) (\d{1,2}), (\d{4})/.exec(String(alt || ''));
   if (!match) return undefined;
