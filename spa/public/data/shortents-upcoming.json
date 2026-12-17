@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T22:21:36.768Z",
+ "builtAt": "2026-12-17T22:31:40.149Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 9,
  "candidates": [
+  {
+   "keyword": "고려대 총회 조희대 규탄",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 31,
+   "recent20": 6,
+   "press": 29,
+   "firstArticleAt": "2026-12-17T21:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "고려대 학생총회... '조희대 대법원장 탄핵 규탄안' 가결",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-17T22:30:00.000Z",
+     "link": "https://www.insight.co.kr/news/586606"
+    },
+    {
+     "title": "고려대 학생총회 소집 6시간 만에 성사…탄핵 규탄안 가결",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-17T22:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858073?sid=102"
+    },
+    {
+     "title": "고려대 학생총회서 조희대 탄핵소추 규탄 결의…2년 만에 정치 현안 표...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-17T22:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003489803?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "이재명 대통령 페루 방문",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 49,
+   "articles90": 51,
    "recent20": 12,
-   "press": 25,
-   "firstArticleAt": "2026-12-17T21:10:00.000Z",
+   "press": 28,
+   "firstArticleAt": "2026-12-17T21:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 페루 산사태에 애도…“실종자 무사 귀환·부상자 쾌유 기도...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-17T22:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006427371?sid=100"
+     "title": "한-페루 방산·조선 동맹 강화…15년 된 FTA 손질, 공급망 묶는다",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-17T22:30:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157478"
     },
     {
-     "title": "李대통령 “바다를 지키는 힘…배 만드는 힘에서 나와”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-17T22:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004694156?sid=100"
+     "title": "페루서 한국어 말하기 대회 간 김혜경 “문화는 국경 초월하는 큰 힘”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-17T22:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002738680?sid=100"
     },
     {
-     "title": "한·페루, 잠수함 공동생산 의향서 연장…퇴역 잠수함 1척 양도 협의",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-17T22:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983180?sid=100"
+     "title": "페루 해군기지 찾은 李대통령 “韓 조선 기술, 페루 해군력 발전에 기여...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-17T22:28:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2662464"
     }
    ]
   },
@@ -51,10 +83,16 @@
    "articles90": 5,
    "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-17T21:01:00.000Z",
+   "firstArticleAt": "2026-12-17T21:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "故 샤이니 종현 오늘 9주기",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-17T22:22:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2662461"
+    },
     {
      "title": "벌써 9년 흘렀구나…샤이니 종현 9주기 \"늘 당신 사랑해\"",
      "press": "newsis.com",
@@ -66,12 +104,38 @@
      "press": "isplus.com",
      "publishedAt": "2026-12-17T22:08:00.000Z",
      "link": "https://m.entertain.naver.com/article/241/0003547355"
+    }
+   ]
+  },
+  {
+   "keyword": "올해 세 번째 금리 인상",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-17T21:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "ECB 올해 3번째 금리 인상...\"에너지 충격 장기화·인플레 압력\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-17T22:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002448499?sid=104"
     },
     {
-     "title": "27세에 멈춘 청춘…샤이니 故 종현, 오늘(18일) 9주기→여전한 그리움 [...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-17T21:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001412170"
+     "title": "주요국 금리인상 ‘도미노’…韓 경제 덮치는 긴축 여파",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-17T22:02:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261217520742?OutUrl=naver"
+    },
+    {
+     "title": "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\"",
+     "press": "tfmedia.co.kr",
+     "publishedAt": "2026-12-17T21:52:00.000Z",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209852"
     }
    ]
   },
@@ -81,7 +145,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-17T21:04:00.000Z",
    "exclusive": false,
@@ -104,38 +168,6 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-17T21:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012315776?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "올해 세 번째 금리 인상",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-17T21:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "주요국 금리인상 ‘도미노’…韓 경제 덮치는 긴축 여파",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-17T22:02:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261217520742?OutUrl=naver"
-    },
-    {
-     "title": "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\"",
-     "press": "tfmedia.co.kr",
-     "publishedAt": "2026-12-17T21:52:00.000Z",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209852"
-    },
-    {
-     "title": "목표 웃돈 인플레에 美 이어 EU도 금리 인상",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-17T21:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550081?sid=101"
     }
    ]
   }
