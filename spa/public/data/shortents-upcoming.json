@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T02:59:21.735Z",
+ "builtAt": "2026-12-17T03:09:25.858Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,96 +8,127 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 11,
+ "measured": 20,
  "candidates": [
-  {
-   "keyword": "아시아나 항공",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 90,
-   "recent20": 24,
-   "press": 59,
-   "firstArticleAt": "2026-12-17T01:57:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"아시아나 잊지 말아주세요\"… 한가인·류이서가 전한 작별 인사",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-17T02:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000971997"
-    },
-    {
-     "title": "별 수놓은 항공기 날아올랐다…통합 대한항공 시대 개막",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-17T02:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001276546?sid=101"
-    },
-    {
-     "title": "[포토] '오늘부터 대한항공'",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-17T02:54:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750165.html"
-    }
-   ]
-  },
   {
    "keyword": "한국은행 지방이전 반대",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 71,
-   "recent20": 12,
-   "press": 47,
+   "articles90": 72,
+   "recent20": 8,
+   "press": 49,
    "firstArticleAt": "2026-12-17T01:46:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
+     "title": "'한국은행 지방이전 갈등 격화'… 민주 \"선 넘었다\" 경고 vs 한은, 부서장...",
+     "press": "m.skyedaily.com",
+     "publishedAt": "2026-12-17T03:08:00.000Z",
+     "link": "https://m.skyedaily.com/news_view.html?ID=316401"
+    },
+    {
+     "title": "[현장] 한은 노조 \"졸속 지방 이전 추진한 정부·여당이 선 넘어\"",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-17T03:04:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505501"
+    },
+    {
      "title": "권칠승, 한은 '지방 이전' 반발에 질타…\"선 넘었다\"",
      "press": "shinailbo.co.kr",
      "publishedAt": "2026-12-17T02:58:00.000Z",
      "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096344"
-    },
-    {
-     "title": "'한국은행 지방 이전' 움직임에 임직원 반발",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-17T02:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002448088?sid=101"
-    },
-    {
-     "title": "한은 노조 “지방 이전 안돼” 파업투표 추진",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-17T02:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002840743?sid=101"
     }
    ]
   },
   {
-   "keyword": "통합 항공 출범 기념식",
+   "keyword": "조작기소 특검법 헌법소원",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 69,
-   "recent20": 14,
+   "articles90": 43,
+   "recent20": 12,
+   "press": 30,
+   "firstArticleAt": "2026-12-17T01:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박상용, 면직 첫날 헌법재판소로...\"조작기소 특검법에 李 공소취소 뒷...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-17T03:04:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134617"
+    },
+    {
+     "title": "박상용, 면직 당일 ‘조작기소특검법’ 헌법소원 제기",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-17T03:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002840785?sid=102"
+    },
+    {
+     "title": "'대장동·대북송금 수사' 전·현직 검사 5명, 조작기소 특검법 헌법소원",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-17T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005857798?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 장관 취임식",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 70,
+   "recent20": 7,
    "press": 28,
-   "firstArticleAt": "2026-12-17T02:07:00.000Z",
+   "firstArticleAt": "2026-12-17T02:01:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보]한준호 “시급한 과제 100일 내 해결⋯성과는 직원들이, 책임은 제...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-17T03:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001238651?sid=100"
+    },
+    {
+     "title": "[단독]“청문회 위증하면 고발”… 한준호의 ‘내로남불’",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-17T03:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002840782?sid=100"
+    },
+    {
+     "title": "한준호 “필요한 일 제때 해내는 실용행정 펼칠 것”",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-17T02:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000164210?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "통합 대한항공 출범 행사",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 30,
+   "recent20": 5,
+   "press": 28,
+   "firstArticleAt": "2026-12-17T01:40:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'하나 된 대한항공' 출발 알렸다…인천공항서 통합 기념식",
+     "press": "econovill.com",
+     "publishedAt": "2026-12-17T03:00:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=761246"
+    },
     {
      "title": "별 수놓은 항공기 날아올랐다…통합 대한항공 시대 개막",
      "press": "wowtv.co.kr",
      "publishedAt": "2026-12-17T02:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/215/0001276546?sid=101"
-    },
-    {
-     "title": "명실상부 'KOREAN AIR'... '통합 대한항공' 오늘 이륙",
-     "press": "ilovepc.co.kr",
-     "publishedAt": "2026-12-17T02:54:00.000Z",
-     "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61704"
     },
     {
      "title": "조원태 \"절대 안전으로 미래 열 것\"..통합 대한항공 출범 기념식 개최",
@@ -108,34 +139,34 @@
    ]
   },
   {
-   "keyword": "한준호 장관 취임식",
+   "keyword": "펄어비스",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 71,
-   "recent20": 9,
-   "press": 27,
-   "firstArticleAt": "2026-12-17T01:58:00.000Z",
+   "articles90": 21,
+   "recent20": 2,
+   "press": 21,
+   "firstArticleAt": "2026-12-17T01:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 취임식…\"100일 내 시급 과제 해결\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-17T02:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937204?sid=102"
+     "title": "펄어비스, 신작 '도깨비' 개발 현황 공개에도 15%대 낙폭",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-12-17T03:02:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448807"
     },
     {
-     "title": "한준호 행안부 장관 취임 \"100일 내 체감 성과 낼 것\" [TF사진관]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-17T02:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000562705?sid=102"
+     "title": "펄어비스, 신작 '도깨비' 게임플레이 영상 공개…2028년 출시 목표",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-17T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002449994?sid=105"
     },
     {
-     "title": "한준호 장관 \"무거운 책임감...시작한 일은 끝까지 책임지겠다\"",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-17T02:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001276545?sid=102"
+     "title": "[오늘의 겜업] 넥슨·엔씨·크래프톤·스마일게이트·펄어비스...\"한국의...",
+     "press": "kdfnews.com",
+     "publishedAt": "2026-12-17T02:46:00.000Z",
+     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192406"
     }
    ]
   },
@@ -144,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 58,
-   "recent20": 6,
+   "articles90": 57,
+   "recent20": 1,
    "press": 19,
-   "firstArticleAt": "2026-12-17T01:31:00.000Z",
+   "firstArticleAt": "2026-12-17T01:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -164,43 +195,138 @@
      "link": "https://n.news.naver.com/mnews/article/214/0001542764?sid=100"
     },
     {
-     "title": "[헤럴드pic] 인사청문회 정회 후 이석하는 김규하 합참의장 후보자",
+     "title": "[헤럴드pic] 합참의장 인사청문회 불참한 국민의힘",
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-17T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002738362?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/016/0002738361?sid=100"
     }
    ]
   },
   {
-   "keyword": "택시",
+   "keyword": "원전 공론화 브리핑",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-17T01:30:00.000Z",
+   "articles90": 23,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-17T02:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "로보택시와 무인배송, 광산 운송까지, 중국 자율주행 기술 상용화 잰걸...",
-     "press": "dream.kotra.or.kr",
-     "publishedAt": "2026-12-17T02:38:00.000Z",
-     "link": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=80&CONTENTS_NO=2&bbsGbn=242&bbsSn=242&pNttSn=245848"
+     "title": "원전공론화위 \"2040년 원전 비중 30~50%\" 권고",
+     "press": "smedaily.co.kr",
+     "publishedAt": "2026-12-17T03:02:00.000Z",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367661"
     },
     {
-     "title": "'무주사랑카드'로 택시요금 결제…지역화폐 사용처 확대",
-     "press": "tournews21.com",
-     "publishedAt": "2026-12-17T02:38:00.000Z",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=150644"
+     "title": "2040년 원전 최대 12기 건설 권고⋯“AI·반도체 수요 대응\"[종합-원전 공...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-17T02:54:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2662158"
     },
     {
-     "title": "무주군 택시요금도 무주사랑카드로 결제…군민 교통 편의 확대",
-     "press": "jeollailbo.com",
-     "publishedAt": "2026-12-17T02:32:00.000Z",
-     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820113"
+     "title": "“전기 많이 쓸 거라 본 사람일수록 원전 찬성”…원전 공론화 가른 건...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-17T02:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183802?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "텍사스",
+   "sources": [
+    "google"
+   ],
+   "articles90": 12,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-17T01:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성전자, 미국 텍사스 투자 최대 180조원으로 확대... 테일러에 공장 3...",
+     "press": "lawtv.kr",
+     "publishedAt": "2026-12-17T03:00:00.000Z",
+     "link": "https://www.lawtv.kr/news/articleView.html?idxno=61747"
+    },
+    {
+     "title": "삼성, TSMC와 ‘텍사스 大戰’… AI 칩 주도권 ‘승부수’",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-17T02:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002840758?sid=101"
+    },
+    {
+     "title": "삼성전자, 텍사스 투자 최대 181조원…테일러 공장 5곳으로 확대",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-17T02:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144536?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "mbk 파트너스",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-17T01:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "영풍·MBK \"고려아연의 아시아·이그니오 투자, 금융범죄 여부 철저히 규...",
+     "press": "efnews.co.kr",
+     "publishedAt": "2026-12-17T02:42:00.000Z",
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134868"
+    },
+    {
+     "title": "영풍·MBK, 고려아연 1조원대 투자 의혹…수사 촉구",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-17T02:38:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895370"
+    },
+    {
+     "title": "홈플러스 노조, 공소청 첫 사건심의위 앞두고 김병주 MBK 회장 기소 촉구",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-17T02:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000137116?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "허철훈 전 중앙선관위 사무총장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-17T01:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "직접 ‘공추비 지급’ 문건 작성…특검, 허철훈 전 사무총장 소환",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-17T03:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573285?sid=102"
+    },
+    {
+     "title": "피의자 출석한 허철훈… 노태악 개입여부 묻자 ‘침묵’",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-17T02:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002840735?sid=102"
+    },
+    {
+     "title": "'활동비 부당지급' 허철훈 전 중앙선관위 사무총장 피의자 조사 출석",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-17T02:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000164205?sid=102"
     }
    ]
   },
@@ -243,7 +369,7 @@
     "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-17T01:57:00.000Z",
    "exclusive": false,
@@ -268,14 +394,52 @@
      "link": "https://www.ziksir.com/news/articleView.html?idxno=157357"
     }
    ]
+  },
+  {
+   "keyword": "삼성 후라도·디아즈 재계약 완료!",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-17T02:34:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "해냈다, 후라도·디아즈 재계약! 브라이언 마타도 계약 임박…삼성 외국...",
+     "press": "spochoo.com",
+     "publishedAt": "2026-12-17T03:05:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/529/0000079571"
+    },
+    {
+     "title": "삼성 팬들 한시름 놨다…오늘 발표된 삼성 외국인 선수 재계약",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-17T02:50:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1184052"
+    },
+    {
+     "title": "[공식] 후라도 170만 ‘동결’-디아즈 140만 ‘삭감’…삼성, 핵심 외인...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-17T02:35:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/468/0001288357"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1672,
+  "flagged": 1674,
   "matched": 776,
   "avgLeadMin": 817,
   "recent": [
+   {
+    "keyword": "아시아나 항공",
+    "hitKeyword": "아시아나 고별식",
+    "hitAt": "2026-12-17T12:00:00+09:00",
+    "leadMin": 1
+   },
    {
     "keyword": "굿파트너 2",
     "hitKeyword": "굿파트너2 팀워크",
@@ -329,12 +493,6 @@
     "hitKeyword": "대한항공 아시아나 통합",
     "hitAt": "2026-12-17T09:00:00+09:00",
     "leadMin": 12
-   },
-   {
-    "keyword": "사쿠라 올스타 1위",
-    "hitKeyword": "노구치 사쿠라 투표 1위",
-    "hitAt": "2026-12-17T08:30:00+09:00",
-    "leadMin": 2505
    }
   ]
  }
