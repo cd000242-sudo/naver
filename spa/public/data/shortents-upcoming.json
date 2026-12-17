@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T03:19:29.811Z",
+ "builtAt": "2026-12-17T03:29:33.702Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 19,
  "candidates": [
   {
    "keyword": "한국은행 지방이전 반대",
@@ -16,29 +16,29 @@
     "signal.bz"
    ],
    "articles90": 70,
-   "recent20": 4,
+   "recent20": 14,
    "press": 50,
-   "firstArticleAt": "2026-12-17T01:50:00.000Z",
+   "firstArticleAt": "2026-12-17T02:00:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "한국은행 부서장들도 지방 이전 반대…\"논의 중단해야\"",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-17T03:12:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=126973"
+     "title": "\"한은 지방이전 결사반대\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014389708?sid=101"
     },
     {
-     "title": "한은 본점 지방 이전 반발 확산…부서장·지역본부장도 반대 성명",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-17T03:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000562724?sid=101"
+     "title": "한은 노조, 지방이전 반대 집회 개최",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014389707?sid=101"
     },
     {
-     "title": "'한국은행 지방이전 갈등 격화'… 민주 \"선 넘었다\" 경고 vs 한은, 부서장...",
-     "press": "m.skyedaily.com",
-     "publishedAt": "2026-12-17T03:08:00.000Z",
-     "link": "https://m.skyedaily.com/news_view.html?ID=316401"
+     "title": "\"한국은행 지방이전 반대\" 목소리 내는 노동조합",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014389706?sid=101"
     }
    ]
   },
@@ -47,45 +47,84 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 72,
-   "recent20": 7,
-   "press": 32,
-   "firstArticleAt": "2026-12-17T02:03:00.000Z",
+   "articles90": 73,
+   "recent20": 4,
+   "press": 34,
+   "firstArticleAt": "2026-12-17T02:04:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호 행안장관 취임…\"100일 내 시급한 민생과제 해결\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-17T03:26:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096353"
+    },
+    {
+     "title": "한준호 \"무거운 책임감…국민 일상 속 시급한 과제 100일 내 해결\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-17T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144537?sid=102"
+    },
     {
      "title": "‘그의 취임식엔 경찰관도 소방관도 없었다’…14분만에 끝난 한준호 취...",
      "press": "munhwa.com",
      "publishedAt": "2026-12-17T03:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002840790?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "원전 공론화위 권고안",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 26,
+   "recent20": 2,
+   "press": 25,
+   "firstArticleAt": "2026-12-17T02:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "원전 공론화위, 2040년 비중 30~50% 권고…몇 기 더 짓나",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-17T03:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003167579?sid=101"
     },
     {
-     "title": "한준호 \"중추부처 장관, 무거운 책임감… 민생 과제 100일 내 해결\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-17T03:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195809?sid=102"
+     "title": "원전 공론화위, 2040년 전력수요 750TWh 이상 땐 원전 비중 '30~50%' 권고",
+     "press": "energydaily.co.kr",
+     "publishedAt": "2026-12-17T03:18:00.000Z",
+     "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206273"
     },
     {
-     "title": "한준호, 취임식서 \"소신껏 일해달라…부담·책임은 장관인 제가\" [현장영...",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-17T03:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983086?sid=102"
+     "title": "원전공론화위 \"2040년 원전 비중 30~50%\" 권고",
+     "press": "smedaily.co.kr",
+     "publishedAt": "2026-12-17T03:02:00.000Z",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367661"
     }
    ]
   },
   {
    "keyword": "조작기소 특검법 헌법소원",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 37,
-   "recent20": 8,
-   "press": 27,
-   "firstArticleAt": "2026-12-17T01:52:00.000Z",
+   "articles90": 32,
+   "recent20": 1,
+   "press": 23,
+   "firstArticleAt": "2026-12-17T02:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "박상용 전 검사, 조작기소 특검법 헌법소원",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-17T03:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542781?sid=102"
+    },
     {
      "title": "박상용, 면직 첫날 헌법재판소로...\"조작기소 특검법에 李 공소취소 뒷...",
      "press": "pennmike.com",
@@ -97,12 +136,6 @@
      "press": "munhwa.com",
      "publishedAt": "2026-12-17T03:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002840785?sid=102"
-    },
-    {
-     "title": "조작기소 특검 제동걸리나…'효력정지 가처분' 헌재로 간다",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-17T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004221300?sid=102"
     }
    ]
   },
@@ -111,30 +144,94 @@
    "sources": [
     "google"
    ],
-   "articles90": 26,
-   "recent20": 11,
-   "press": 23,
-   "firstArticleAt": "2026-12-17T02:49:00.000Z",
+   "articles90": 23,
+   "recent20": 7,
+   "press": 21,
+   "firstArticleAt": "2026-12-17T02:52:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "김규하 합참의장 후보자 청문회, 국힘 불참에 오후로 연기",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-17T03:16:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74523"
+     "title": "폭언 논란에 칼 빼든 GC그룹...김연근 대표 해임하고 인사 검증 강화",
+     "press": "womentimes.co.kr",
+     "publishedAt": "2026-12-17T03:26:00.000Z",
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108919"
     },
     {
-     "title": "양산부산대병원 김휘곤 교수, 부울경 첫 로봇수술 1,500례 금자탑",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-17T03:12:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895354"
+     "title": "GC그룹, 폭언 논란 김연근 GC녹십자MS 대표 해임…“모든 분께 사과”",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-17T03:24:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2662164"
     },
     {
-     "title": "북, 김정일 사망 15주기 추모 분위기 조성…김정은 참배 보도 없어",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-17T03:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014389652?sid=100"
+     "title": "'단결의 카드'가 '분열의 불씨'로…탄핵 역풍에 다시 맞붙은 김민석·정...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-17T03:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144538?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "통합 대한항공 출범 시작",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 22,
+   "recent20": 1,
+   "press": 19,
+   "firstArticleAt": "2026-12-17T02:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "통합 대한항공 오늘 출범…아시아나항공, 역사 속으로",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-17T03:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012315198?sid=101"
+    },
+    {
+     "title": "통합 대한항공 비상...'스페셜 리버리' 공개",
+     "press": "raonnews.com",
+     "publishedAt": "2026-12-17T03:04:00.000Z",
+     "link": "https://www.raonnews.com/news/article.html?no=63722"
+    },
+    {
+     "title": "연매출 27조 ‘통합 대한항공’ 이륙… ‘더 넓은 세상을 향해’ 첫 비...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-17T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002840777?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "펄어비스",
+   "sources": [
+    "google"
+   ],
+   "articles90": 18,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-17T02:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "문방구부터 산수화풍 세계까지…펄어비스 '도깨비' 신규 영상에 담긴 한...",
+     "press": "game.dailyesports.com",
+     "publishedAt": "2026-12-17T03:25:00.000Z",
+     "link": "https://m.sports.naver.com/esports/article/347/0000197099"
+    },
+    {
+     "title": "경복궁부터 골목길, 윷놀이까지! 펄어비스 '도깨비', 살아 숨 쉬는 한국...",
+     "press": "gamechosun.co.kr",
+     "publishedAt": "2026-12-17T03:24:00.000Z",
+     "link": "https://www.gamechosun.co.kr/webzine/article/view.php?no=229162"
+    },
+    {
+     "title": "펄어비스, 신작 '도깨비' 개발 현황 공개에도 15%대 낙폭",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-12-17T03:02:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448807"
     }
    ]
   },
@@ -143,10 +240,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 52,
+   "articles90": 39,
    "recent20": 1,
-   "press": 20,
-   "firstArticleAt": "2026-12-17T01:50:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-17T02:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,46 +268,46 @@
    ]
   },
   {
-   "keyword": "펄어비스",
+   "keyword": "건설업",
    "sources": [
     "google"
    ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-17T01:56:00.000Z",
+   "articles90": 15,
+   "recent20": 0,
+   "press": 14,
+   "firstArticleAt": "2026-12-17T02:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "펄어비스, 신작 '도깨비' 개발 현황 공개에도 15%대 낙폭",
-     "press": "econonews.co.kr",
+     "title": "건설업 일자리 16만개 사라졌다…종사자·매출 26년 만에 최대 감소",
+     "press": "edaily.co.kr",
      "publishedAt": "2026-12-17T03:02:00.000Z",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448807"
+     "link": "https://n.news.naver.com/mnews/article/018/0006426945?sid=101"
     },
     {
-     "title": "펄어비스, 신작 '도깨비' 게임플레이 영상 공개…2028년 출시 목표",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-17T02:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002449994?sid=105"
+     "title": "작년 건설업 매출액 10% '뚝'…2년 연속 뒷걸음질",
+     "press": "taxtimes.co.kr",
+     "publishedAt": "2026-12-17T03:02:00.000Z",
+     "link": "https://www.taxtimes.co.kr/news/article.html?no=278306"
     },
     {
-     "title": "[오늘의 겜업] 넥슨·엔씨·크래프톤·스마일게이트·펄어비스...\"한국의...",
-     "press": "kdfnews.com",
-     "publishedAt": "2026-12-17T02:46:00.000Z",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192406"
+     "title": "건설업 불황 심화…매출·고용 외환위기 이후 최대폭 감소",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-17T03:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261217110744726"
     }
    ]
   },
   {
-   "keyword": "임웅순 임명안 재가",
+   "keyword": "임웅순 외교부 장관 임명안 재가",
    "sources": [
     "daum"
    ],
-   "articles90": 15,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-17T01:52:00.000Z",
+   "articles90": 13,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-17T02:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,34 +332,34 @@
    ]
   },
   {
-   "keyword": "건설업",
+   "keyword": "남편",
    "sources": [
     "google"
    ],
-   "articles90": 15,
-   "recent20": 11,
-   "press": 14,
-   "firstArticleAt": "2026-12-17T02:00:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-17T02:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "건설업 불황 심화…매출·고용 외환위기 이후 최대폭 감소",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-17T03:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261217110744726"
+     "title": "'인간극장' 김선근 아내 윤미 씨, 남편과 두 아이가 준비한 깜짝 영상편...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-17T03:12:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302993"
     },
     {
-     "title": "건설업 일자리 16만개 사라졌다…종사자·매출 26년 만에 최대 감소",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-17T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006426945?sid=101"
+     "title": "中 인플루언서 차오황룽, 폭력 전남편에 25만 위안 주고 이혼…방송 바...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-17T03:06:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1184068"
     },
     {
-     "title": "작년 건설업 매출액 10% '뚝'…2년 연속 뒷걸음질",
-     "press": "taxtimes.co.kr",
-     "publishedAt": "2026-12-17T03:02:00.000Z",
-     "link": "https://www.taxtimes.co.kr/news/article.html?no=278306"
+     "title": "서인영, 예비 남편과 신혼집 비용 반반…\"혼인신고도 마쳤다\"",
+     "press": "gpkorea.com",
+     "publishedAt": "2026-12-17T02:48:00.000Z",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149744"
     }
    ]
   },
@@ -274,10 +371,16 @@
    "articles90": 10,
    "recent20": 2,
    "press": 10,
-   "firstArticleAt": "2026-12-17T01:54:00.000Z",
+   "firstArticleAt": "2026-12-17T02:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "삼성·TSMC, 美 텍사스서 2나노 격돌… 211조원 '투자 전쟁'",
+     "press": "the-biz.co.kr",
+     "publishedAt": "2026-12-17T03:22:00.000Z",
+     "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733625"
+    },
     {
      "title": "삼성전자, 미 텍사스에 최대 180조원 투자…반도체 팹 3곳 추가 건설",
      "press": "delighti.co.kr",
@@ -289,57 +392,50 @@
      "press": "lawtv.kr",
      "publishedAt": "2026-12-17T03:00:00.000Z",
      "link": "https://www.lawtv.kr/news/articleView.html?idxno=61747"
-    },
-    {
-     "title": "삼성, TSMC와 ‘텍사스 大戰’… AI 칩 주도권 ‘승부수’",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-17T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002840758?sid=101"
     }
    ]
   },
   {
-   "keyword": "mbk 파트너스",
+   "keyword": "동남권 협력 간담회",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-17T01:54:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-17T02:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "영풍·MBK \"고려아연의 아시아·이그니오 투자, 금융범죄 여부 철저히 규...",
-     "press": "efnews.co.kr",
-     "publishedAt": "2026-12-17T02:42:00.000Z",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134868"
+     "title": "부울경, 동남권 6개년 발전전략 공개…수도권 맞서는 성장축 육성",
+     "press": "thefairnews.co.kr",
+     "publishedAt": "2026-12-17T03:24:00.000Z",
+     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97996"
     },
     {
-     "title": "영풍·MBK, 고려아연 1조원대 투자 의혹…수사 촉구",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-17T02:38:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895370"
+     "title": "한 총리 \"동남권, 수도권 버금가는 성장축으로\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-17T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937200?sid=100"
     },
     {
-     "title": "홈플러스 노조, 공소청 첫 사건심의위 앞두고 김병주 MBK 회장 기소 촉구",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-17T02:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000137116?sid=102"
+     "title": "韓총리 \"부·울·경 동남권, 서울 버금가는 성장축으로…패키지로 지원...",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-17T02:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000549923?sid=101"
     }
    ]
   },
   {
    "keyword": "발언하는 한병도 원내대표",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-17T01:57:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-17T02:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -362,77 +458,13 @@
      "link": "https://www.ziksir.com/news/articleView.html?idxno=157357"
     }
    ]
-  },
-  {
-   "keyword": "삼성 후라도·디아즈 재계약 완료!",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-17T02:34:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "해냈다, 후라도·디아즈 재계약! 브라이언 마타도 계약 임박…삼성 외국...",
-     "press": "spochoo.com",
-     "publishedAt": "2026-12-17T03:05:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/529/0000079571"
-    },
-    {
-     "title": "삼성 팬들 한시름 놨다…오늘 발표된 삼성 외국인 선수 재계약",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-17T02:50:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1184052"
-    },
-    {
-     "title": "[공식] 후라도 170만 ‘동결’-디아즈 140만 ‘삭감’…삼성, 핵심 외인...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-17T02:35:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/468/0001288357"
-    }
-   ]
-  },
-  {
-   "keyword": "통합 대한항공 출범식",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-17T01:56:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아시아나 품은 통합 대한항공 ‘비상’",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-17T02:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002738348?sid=101"
-    },
-    {
-     "title": "통합 대한항공 출범식",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-17T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014389536?sid=101"
-    },
-    {
-     "title": "통합 대한항공 출범식 참석하는 조원태 회장",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-17T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014389528?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1669,
-  "matched": 772,
-  "avgLeadMin": 811,
+  "flagged": 1671,
+  "matched": 771,
+  "avgLeadMin": 812,
   "recent": [
    {
     "keyword": "아시아나 항공",
