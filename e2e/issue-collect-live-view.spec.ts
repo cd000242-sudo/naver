@@ -53,6 +53,9 @@ test('진행 창에 가져온 사진과 참고한 표지가 뜨고, 취소가 �
     { percent: 45, message: '📰 기사 사진', preview: { id: 'photo-1', kind: 'photo', label: '기사 사진 · 확인용 신문', thumb: await thumb('#b45309'), heading: '소제목 나', placed: true } },
   ];
 
+  // V8 can reject the first main-process evaluate ("Promise was collected", shown as "Execution context was destroyed")
+  // when a startup GC runs before the inspector reply. Ask a harmless question until the main process answers first.
+  await expect.poll(() => app.evaluate(() => 1).catch(() => 0), { timeout: 15_000 }).toBe(1);
   // The scripted collector registers itself with the app's own cancel registry, so the real issue:cancelCollect stops it.
   await app.evaluate(({ ipcMain }, scripted) => {
     const cache = (globalThis as any).__e2eModuleCache as Record<string, { exports: any }>;
