@@ -111,6 +111,13 @@ jobs:
         with:
           path: _site
 
+      # Pages can report "No artifacts named github-pages" immediately after a successful upload.
+      # Run the daily checks during the indexing window and leave a short propagation delay.
+      - name: Verify daily recommendations before publishing
+        run: |
+          node --test spa/tests/daily-*.test.mjs scripts/tests/homefeed-reactions.test.mjs
+          sleep 12
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
