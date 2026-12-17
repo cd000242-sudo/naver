@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T22:31:40.149Z",
+ "builtAt": "2026-12-17T22:41:44.458Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,82 +8,242 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "고려대 총회 조희대 규탄",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 31,
-   "recent20": 6,
-   "press": 29,
-   "firstArticleAt": "2026-12-17T21:04:00.000Z",
-   "exclusive": false,
+   "articles90": 34,
+   "recent20": 8,
+   "press": 31,
+   "firstArticleAt": "2026-12-17T21:12:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "고려대 학생총회... '조희대 대법원장 탄핵 규탄안' 가결",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-17T22:30:00.000Z",
-     "link": "https://www.insight.co.kr/news/586606"
+     "title": "계엄 후 2년 만에 열린 고려대 학생총회…'조희대 탄핵 규탄' 새벽 채택",
+     "press": "busan.com",
+     "publishedAt": "2026-12-17T22:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001412393?sid=102"
     },
     {
-     "title": "고려대 학생총회 소집 6시간 만에 성사…탄핵 규탄안 가결",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-17T22:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858073?sid=102"
+     "title": "중앙신문이 본 12월 18일 주요 아침뉴스...고려대 탄핵규탄 가결",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-17T22:36:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328539/?sc=Naver"
     },
     {
-     "title": "고려대 학생총회서 조희대 탄핵소추 규탄 결의…2년 만에 정치 현안 표...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-17T22:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003489803?sid=102"
+     "title": "고려대 '曺탄핵 규탄' 가결…대학가서 첫 공식 입장",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-17T22:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937526?sid=102"
     }
    ]
   },
   {
-   "keyword": "이재명 대통령 페루 방문",
+   "keyword": "국제유가 급등",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 51,
-   "recent20": 12,
-   "press": 28,
-   "firstArticleAt": "2026-12-17T21:18:00.000Z",
+   "articles90": 24,
+   "recent20": 6,
+   "press": 22,
+   "firstArticleAt": "2026-12-17T21:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한-페루 방산·조선 동맹 강화…15년 된 FTA 손질, 공급망 묶는다",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-17T22:30:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157478"
+     "title": "뉴욕증시, AI 반도체주 폭등에 나스닥 4.14%↑···국제유가도 급등",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-17T22:36:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162823"
     },
     {
-     "title": "페루서 한국어 말하기 대회 간 김혜경 “문화는 국경 초월하는 큰 힘”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-17T22:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002738680?sid=100"
+     "title": "국제유가, 잇따른 중동 유조선 피격에 4% 급등",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-17T22:32:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891171"
     },
     {
-     "title": "페루 해군기지 찾은 李대통령 “韓 조선 기술, 페루 해군력 발전에 기여...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-17T22:28:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2662464"
+     "title": "[뉴욕증시] AI 반도체 랠리에 급등세…나스닥 4%↑",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-17T22:30:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307530"
     }
    ]
   },
   {
-   "keyword": "샤이니 종현 9주기",
+   "keyword": "페루 해군기지 방문한 이재명",
    "sources": [
-    "signal.bz",
+    "signal.bz"
+   ],
+   "articles90": 31,
+   "recent20": 6,
+   "press": 10,
+   "firstArticleAt": "2026-12-17T21:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "페루 해군기지 방문한 李 “韓 기술·경험이 페루 방산 경쟁력 향상에도...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-17T22:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004184023?sid=100"
+    },
+    {
+     "title": "박수치는 한-페루 정상",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T22:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014391579?sid=100"
+    },
+    {
+     "title": "페루 해군기지 찾은 이 대통령 \"K-조선, 페루 해군력 발전 기여\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-17T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937525?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 거부권 무력화",
+   "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 10,
+   "recent20": 5,
+   "press": 10,
+   "firstArticleAt": "2026-12-17T21:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 엡스틴법안 거부권, 하원 415대 5 재의결로 집권 2기 처음 뒤집혔...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-17T22:40:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1184263"
+    },
+    {
+     "title": "美 의회, ‘엡스타인 문건 공개법’ 재가결…트럼프 거부권 무력화",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-17T22:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000371164?sid=104"
+    },
+    {
+     "title": "트럼프 엡스틴 파일 공개법 거부권 무산 … 공화당도 등 돌렸다",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-17T22:30:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/18/2026121850017.html"
+    }
+   ]
+  },
+  {
+   "keyword": "앨리스 황 곧 기소",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-17T21:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "러트닉 \"젠슨 황 기소 안 돼‥트럼프 엔비디아 주주인지 몰랐다\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-17T22:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542968?sid=104"
+    },
+    {
+     "title": "러트닉 \"앨리스 황, 매우 조만간 기소될 것\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-17T21:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658129?sid=104"
+    },
+    {
+     "title": "러트닉 \"앨리스 황 곧 기소…'상무부 책임' 베선트 주장 틀려\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-17T21:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005367163?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "경찰",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 4,
+   "press": 6,
+   "firstArticleAt": "2026-12-17T21:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "법원도 신빙성 인정한 대북송금 진술...경찰, 증언한 사람을 위증 혐의...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-17T22:36:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1184261"
+    },
+    {
+     "title": "'고딩형사' 윤경호·김혜윤, 교복 입은 산타? 크리스마스 이브에 경찰청...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-17T22:36:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=790706"
+    },
+    {
+     "title": "트럭째 사라진 2700억 원어치 엔비디아 칩…경찰 추적 끝에 회수 [잇슈 ...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-17T22:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012315801?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "축구",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
    "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-17T21:04:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-17T21:18:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오피셜] 아틀레티코 최악의 공식발표…이강인 독박축구 확정인가→570...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-17T22:36:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/311/0002090939"
+    },
+    {
+     "title": "한국 U-18 축구대표팀 한일전 승리, SBS컵 첫 경기서 일본 3-1 꺾어",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-17T22:30:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1145634"
+    },
+    {
+     "title": "‘韓 축구 캡틴’ 손흥민, ‘또 선정!’ 그 누구도 미워하지 않는다→英...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-17T22:07:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/144/0001155614"
+    }
+   ]
+  },
+  {
+   "keyword": "샤이니 종현 9주기 추모해",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-17T21:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,76 +268,62 @@
    ]
   },
   {
-   "keyword": "올해 세 번째 금리 인상",
+   "keyword": "차정원 하정우 결혼 후 이야기",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-17T21:04:00.000Z",
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-17T21:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "ECB 올해 3번째 금리 인상...\"에너지 충격 장기화·인플레 압력\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-17T22:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002448499?sid=104"
+     "title": "\"속상해\"…하정우 아내 차정원, 결혼 후 입 열었다 [전문]",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-17T22:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331581"
     },
     {
-     "title": "주요국 금리인상 ‘도미노’…韓 경제 덮치는 긴축 여파",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-17T22:02:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261217520742?OutUrl=naver"
+     "title": "“기회가 닿지 않아 속상해”…차정원, 결혼 후 장문의 글 남겨[전문]",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-17T22:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000789463"
     },
     {
-     "title": "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\"",
-     "press": "tfmedia.co.kr",
+     "title": "차정원, 하정우와 결혼 후 자필 편지 공개…\"직접 전하고 싶었는데 속상...",
+     "press": "mt.co.kr",
      "publishedAt": "2026-12-17T21:52:00.000Z",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209852"
-    }
-   ]
-  },
-  {
-   "keyword": "미 상원 중국차 판매 금지",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-17T21:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미 의회, 중국산 자동차 2042년까지 판매 금지법 통과…대통령 행정명령...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-17T22:08:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1184254"
-    },
-    {
-     "title": "중국車 미국 판매 금지법 가결…트럼프 서명 여부 주목",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-17T21:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002738662?sid=104"
-    },
-    {
-     "title": "‘중국차 미 판매 금지’ 하원도 통과…중국 강력 반발",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-17T21:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012315776?sid=104"
+     "link": "https://m.entertain.naver.com/article/008/0005457148"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1484,
-  "matched": 731,
-  "avgLeadMin": 927,
+  "flagged": 1490,
+  "matched": 734,
+  "avgLeadMin": 924,
   "recent": [
+   {
+    "keyword": "ECB 금리 인상",
+    "hitKeyword": "ECB 세 번째 금리 인상",
+    "hitAt": "2026-12-18T07:30:00+09:00",
+    "leadMin": 411
+   },
+   {
+    "keyword": "올해 세 번째 금리 인상",
+    "hitKeyword": "ECB 세 번째 금리 인상",
+    "hitAt": "2026-12-18T07:30:00+09:00",
+    "leadMin": 49
+   },
+   {
+    "keyword": "올해 금리 인상",
+    "hitKeyword": "ECB 세 번째 금리 인상",
+    "hitAt": "2026-12-18T07:30:00+09:00",
+    "leadMin": 29
+   },
    {
     "keyword": "외국인 주식 순매도",
     "hitKeyword": "삼성 외국인 선수 재계약",
@@ -219,24 +365,6 @@
     "hitKeyword": "러트닉 청문회 질타",
     "hitAt": "2026-12-18T06:30:00+09:00",
     "leadMin": 9202
-   },
-   {
-    "keyword": "강금실 국정원장 후보 청문회",
-    "hitKeyword": "러트닉 청문회 질타",
-    "hitAt": "2026-12-18T06:30:00+09:00",
-    "leadMin": 9172
-   },
-   {
-    "keyword": "한준호 청문회 의원 사과",
-    "hitKeyword": "러트닉 청문회 질타",
-    "hitAt": "2026-12-18T06:30:00+09:00",
-    "leadMin": 8598
-   },
-   {
-    "keyword": "한준호 청문회 사과",
-    "hitKeyword": "러트닉 청문회 질타",
-    "hitAt": "2026-12-18T06:30:00+09:00",
-    "leadMin": 8538
    }
   ]
  }
