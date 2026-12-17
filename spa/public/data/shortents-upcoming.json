@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T20:41:00.820Z",
+ "builtAt": "2026-12-17T20:51:04.222Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,13 +16,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 23,
+   "articles90": 21,
    "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-17T19:12:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-17T19:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한-페루 정상회담, 경제·방산·AI 협력 대폭 확대",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-17T20:44:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467661"
+    },
     {
      "title": "李 “페루와 경제협력 한층 발전시키기로”…후지모리 “양국 모두에 도...",
      "press": "kmib.co.kr",
@@ -34,12 +40,6 @@
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-17T20:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005858054?sid=100"
-    },
-    {
-     "title": "한·페루 정상회담…\"방산·조선 중장기 협력\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-17T20:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937490?sid=100"
     }
    ]
   },
@@ -48,10 +48,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-17T19:12:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-17T19:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -72,38 +72,6 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-17T19:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009352021?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "고려대 학생총회 개의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-17T19:48:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"대법원장 탄핵 규탄\" 고대, 학생총회서 공식 결의[초유의 대법원장 탄...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-17T20:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621169?sid=102"
-    },
-    {
-     "title": "고려대 학생총회, 대법원장 탄핵소추 규탄 결의 가결",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-17T20:34:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467660"
-    },
-    {
-     "title": "[속보] 고려대 학생총회 극적 개의… ‘탄핵 규탄 결의’ 새벽 채택",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-17T20:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892064?sid=102"
     }
    ]
   }
