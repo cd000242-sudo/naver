@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T18:00:01.731Z",
+ "builtAt": "2026-12-17T18:10:05.790Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "고려대 학생총회 개의 2년 만에",
+   "keyword": "페루 이재명 대통령",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 28,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-17T16:48:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "페루 대통령 만난 李대통령",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-17T17:56:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3785813"
+    },
+    {
+     "title": "한·페루 회담…이 대통령 \"K방산, 페루 안보에 기여하길\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-17T17:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411365?sid=100"
+    },
+    {
+     "title": "李대통령 \"K방산, 페루 방위산업 발전 기여 기대…조선·항공 협력 확대...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-17T17:36:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450196"
+    }
+   ]
+  },
+  {
+   "keyword": "고려대 학생총회 개의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 9,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-17T16:36:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-17T16:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -41,45 +73,13 @@
      "link": "https://n.news.naver.com/mnews/article/020/0003770676?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "이재명, 페루 대통령과 악수",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-17T16:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령 “K-방산, 페루 안보·방위산업 기여 기대…조선·항공 호혜적...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-17T17:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012315750?sid=100"
-    },
-    {
-     "title": "악수하는 이재명 대통령과 게이코 후지모리 페루 대통령",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-17T17:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014391323?sid=100"
-    },
-    {
-     "title": "페루 대통령 만난 이재명 대통령",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-17T17:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016506555?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1481,
-  "matched": 714,
-  "avgLeadMin": 779,
+  "matched": 713,
+  "avgLeadMin": 780,
   "recent": [
    {
     "keyword": "오픈AI 상장 추진",
