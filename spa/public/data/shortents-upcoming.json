@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T21:31:18.324Z",
+ "builtAt": "2026-12-17T21:41:22.448Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,18 +8,113 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 17,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "한·페루 정상 회담",
+   "keyword": "외국인 주식 순매도",
    "sources": [
-    "signal.bz",
+    "signal.bz"
+   ],
+   "articles90": 32,
+   "recent20": 2,
+   "press": 30,
+   "firstArticleAt": "2026-12-17T20:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "외국인, 11월 국내 주식 20조원 순매도…3개월 연속 '팔자'",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-17T21:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550084?sid=101"
+    },
+    {
+     "title": "외국인, 11월 국내주식 19.9조원 순매도…3개월 연속 '팔자'",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-17T21:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937511?sid=101"
+    },
+    {
+     "title": "韓 증시에 등 돌린 외국인…20조 팔고 보유액 206조 증발",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-17T21:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396447?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "고려대 총회 탄핵 규탄",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 21,
+   "recent20": 7,
+   "press": 19,
+   "firstArticleAt": "2026-12-17T20:21:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "새벽 1시, 2000명 채웠다…고려대 학생총회 ‘조희대 탄핵 규탄’ 가결",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-17T21:38:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2662455"
+    },
+    {
+     "title": "고려대 학생총회, ‘조희대 탄핵안 통과 규탄 결의안’ 가결",
+     "press": "donga.com",
+     "publishedAt": "2026-12-17T21:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003770747?sid=100"
+    },
+    {
+     "title": "고려대 '탄핵 규탄' 결의에…조갑제 \"헌법의 칼로 극우·극좌 심판\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-17T21:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006427355?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 대통령 페루 방문",
+   "sources": [
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-17T20:03:00.000Z",
+   "articles90": 33,
+   "recent20": 11,
+   "press": 15,
+   "firstArticleAt": "2026-12-17T20:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "연설하는 게이코 후지모리 페루 대통령",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-17T21:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016506708?sid=100"
+    },
+    {
+     "title": "\"페루와 방산 협력…잠수함 공동 건조\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-17T21:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411386?sid=100"
+    },
+    {
+     "title": "정기선 \"조선산업 한-페루 공동 번영 핵심동력…든든한 동반자 될 것\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T21:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014391515?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "한·페루 정상회담",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 16,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-17T20:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -28,38 +123,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-17T21:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014391500?sid=103"
-    },
-    {
-     "title": "李대통령, 트럼프와 골프 회동 성사될까...'겨울백악관'서 회담",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-17T21:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001276645?sid=100"
-    },
-    {
-     "title": "李 \"페루와 방산협력, 잠수함 건조 성과로 이어지도록\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-17T21:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004221611?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "조선·페루 협력 확대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-17T20:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "페루서 세일즈 외교‥\"방산·조선 협력 확대\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-17T21:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542940?sid=100"
     },
     {
      "title": "李 \"페루와 방산협력, 잠수함 건조 성과로 이어지도록\"",
@@ -76,41 +139,10 @@
    ]
   },
   {
-   "keyword": "트럼프 엡스타인 거부권",
+   "keyword": "올해 세 번째 금리 인상",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-17T20:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美의회, 트럼프 거부권 무효화… 엡스타인 자료 추가 공개법 확정",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-17T21:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972187?sid=104"
-    },
-    {
-     "title": "'엡스타인 공개법' 통과‥트럼프 거부권 무력화",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-17T21:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542939?sid=104"
-    },
-    {
-     "title": "트럼프에 반기 든 공화당…美의회 '엡스타인 추가 문건 공개법' 확정",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-17T21:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858062?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "ECB 금리 인상",
-   "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 4,
    "recent20": 1,
@@ -138,73 +170,169 @@
      "link": "https://n.news.naver.com/mnews/article/277/0005858053?sid=101"
     }
    ]
+  },
+  {
+   "keyword": "샤이니 종현 9주기",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-17T20:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "27세에 멈춘 청춘…샤이니 故 종현, 오늘(18일) 9주기→여전한 그리움 [...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-17T21:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001412170"
+    },
+    {
+     "title": "“고생했다고 해 줘” 샤이니 종현, 영원한 스물 일곱으로 잠들다…오늘...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-17T21:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001198189"
+    },
+    {
+     "title": "27세에 떠난 ★…샤이니 종현, 거짓말 같은 비보→오늘(18일) 9주기 [MHN:...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-17T21:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000499245"
+    }
+   ]
+  },
+  {
+   "keyword": "정기선 HD현대 회장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 5,
+   "press": 3,
+   "firstArticleAt": "2026-12-17T20:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정기선 \"조선산업 한-페루 공동 번영 핵심동력…든든한 동반자 될 것\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T21:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014391515?sid=100"
+    },
+    {
+     "title": "발언하는 정기선 HD현대 회장",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T21:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014391506?sid=100"
+    },
+    {
+     "title": "발언하는 정기선 회장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-17T21:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009352148?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "드라마",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-17T20:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "드디어 오늘 공개…1위 휩쓸더니 '시즌2'로 돌아온 19금 한국 드라마",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-17T21:00:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1184014"
+    },
+    {
+     "title": "'정치귀신' 김윤석X ‘정치 초보’ 김선호... 드라마 '의원님이 보우하...",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2026-12-17T20:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082709"
+    },
+    {
+     "title": "SBS 이 갈았네…첫방 하기도 전에 벌써 난리 난 ‘한국 드라마’",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-17T20:30:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1184170"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1486,
-  "matched": 718,
-  "avgLeadMin": 783,
+  "flagged": 1493,
+  "matched": 739,
+  "avgLeadMin": 930,
   "recent": [
    {
-    "keyword": "천천히 강렬하게",
-    "hitKeyword": "천천히 강렬하게 파트2",
-    "hitAt": "2026-12-18T06:00:00+09:00",
-    "leadMin": 2809
+    "keyword": "한준호 청문회 문자 인정",
+    "hitKeyword": "러트닉 청문회 질타",
+    "hitAt": "2026-12-18T06:30:00+09:00",
+    "leadMin": 9922
    },
    {
-    "keyword": "김정관 러트닉 관세합의",
-    "hitKeyword": "러트닉 젠슨 황 옹호",
-    "hitAt": "2026-12-18T06:00:00+09:00",
-    "leadMin": 1162
+    "keyword": "한준호, 청문회 날 제주 명예도민 수여",
+    "hitKeyword": "러트닉 청문회 질타",
+    "hitAt": "2026-12-18T06:30:00+09:00",
+    "leadMin": 9852
    },
    {
-    "keyword": "원전 공론화위 권고안",
-    "hitKeyword": "공론화위 원전 확대 권고",
-    "hitAt": "2026-12-18T06:00:00+09:00",
-    "leadMin": 1050
+    "keyword": "강금실 후보자 청문회 참석",
+    "hitKeyword": "러트닉 청문회 질타",
+    "hitAt": "2026-12-18T06:30:00+09:00",
+    "leadMin": 9650
    },
    {
-    "keyword": "평택 위험물 창고 붕괴 2명 고립",
-    "hitKeyword": "평택 물류창고 붕괴",
-    "hitAt": "2026-12-18T06:00:00+09:00",
-    "leadMin": 331
+    "keyword": "강유정 후보자 청문회",
+    "hitKeyword": "러트닉 청문회 질타",
+    "hitAt": "2026-12-18T06:30:00+09:00",
+    "leadMin": 9620
    },
    {
-    "keyword": "평택 위험물 창고 붕괴 고립 2명",
-    "hitKeyword": "평택 물류창고 붕괴",
-    "hitAt": "2026-12-18T06:00:00+09:00",
-    "leadMin": 291
+    "keyword": "강금실 국정원장 청문회",
+    "hitKeyword": "러트닉 청문회 질타",
+    "hitAt": "2026-12-18T06:30:00+09:00",
+    "leadMin": 9293
    },
    {
-    "keyword": "오픈AI 상장 추진",
-    "hitKeyword": "버드 오픈AI 구글",
-    "hitAt": "2026-12-18T00:00:00+09:00",
-    "leadMin": 6145
+    "keyword": "한준호입니다 청문회 사과",
+    "hitKeyword": "러트닉 청문회 질타",
+    "hitAt": "2026-12-18T06:30:00+09:00",
+    "leadMin": 9202
    },
    {
-    "keyword": "5년 연속 올해의",
-    "hitKeyword": "유해진 올해의 배우 1위",
-    "hitAt": "2026-12-17T23:30:00+09:00",
-    "leadMin": 902
+    "keyword": "강금실 국정원장 후보 청문회",
+    "hitKeyword": "러트닉 청문회 질타",
+    "hitAt": "2026-12-18T06:30:00+09:00",
+    "leadMin": 9172
    },
    {
-    "keyword": "서울대 총학생회 시국선언",
-    "hitKeyword": "남희석 딸 서울대 합격",
-    "hitAt": "2026-12-17T22:30:00+09:00",
-    "leadMin": 6206
+    "keyword": "한준호 청문회 의원 사과",
+    "hitKeyword": "러트닉 청문회 질타",
+    "hitAt": "2026-12-18T06:30:00+09:00",
+    "leadMin": 8598
    },
    {
-    "keyword": "서울대 시국선언",
-    "hitKeyword": "남희석 딸 서울대 합격",
-    "hitAt": "2026-12-17T22:30:00+09:00",
-    "leadMin": 5874
+    "keyword": "한준호 청문회 사과",
+    "hitKeyword": "러트닉 청문회 질타",
+    "hitAt": "2026-12-18T06:30:00+09:00",
+    "leadMin": 8538
    },
    {
-    "keyword": "서울대 성명 발표",
-    "hitKeyword": "남희석 딸 서울대 합격",
-    "hitAt": "2026-12-17T22:30:00+09:00",
-    "leadMin": 5824
+    "keyword": "한준호 청문회 문자",
+    "hitKeyword": "러트닉 청문회 질타",
+    "hitAt": "2026-12-18T06:30:00+09:00",
+    "leadMin": 6465
    }
   ]
  }
