@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T16:49:37.170Z",
+ "builtAt": "2026-12-17T16:59:40.440Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 17,
  "candidates": [
   {
    "keyword": "고려대 총회 정족수 대기",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 8,
+   "articles90": 13,
+   "recent20": 2,
+   "press": 10,
    "firstArticleAt": "2026-12-17T15:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "고려대 학생총회 2년만에 성사… ‘대법원장 탄핵 규탄’ 표결 부친다",
+     "press": "segye.com",
+     "publishedAt": "2026-12-17T16:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183967?sid=102"
+    },
+    {
+     "title": "[속보] 고려대 ‘조희대 탄핵 규탄’ 학생총회 성사…‘새벽 1시’ 2000명...",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-12-17T16:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000054130?sid=100"
+    },
+    {
      "title": "고려대 학생총회 2년 만에 개의…조희대 탄핵소추 규탄 논의",
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-17T16:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001212457?sid=102"
-    },
-    {
-     "title": "고려대 학생총회, 2년 만에 개의…대법원장 탄핵 규탄 본격 논의",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-17T16:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937470?sid=102"
-    },
-    {
-     "title": "고려대 학생총회, 6시간반만에 개의…조희대 탄핵 규탄 본격 논의",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-17T16:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009351925?sid=102"
     }
    ]
   },
