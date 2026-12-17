@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T00:17:58.968Z",
+ "builtAt": "2026-12-17T00:28:02.959Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 10,
  "candidates": [
+  {
+   "keyword": "이재명 대통령, 페루 간담회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 45,
+   "recent20": 8,
+   "press": 23,
+   "firstArticleAt": "2026-12-16T23:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령, 페루 동포 만나 \"어디에 있든 존중받고 필요할 때 보호받도록...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-17T00:25:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750966"
+    },
+    {
+     "title": "李대통령 \"다음 선거까지 재외선거제 개선\"…동포 권익 보호 약속",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-17T00:24:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317902"
+    },
+    {
+     "title": "李대통령, 페루 동포 만나 “다음 선거까지 주권 행사하도록 최선”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-17T00:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002738158?sid=100"
+    }
+   ]
+  },
   {
    "keyword": "임웅순 임명안 재가",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 28,
+   "articles90": 24,
    "recent20": 6,
-   "press": 26,
-   "firstArticleAt": "2026-12-16T22:48:00.000Z",
+   "press": 22,
+   "firstArticleAt": "2026-12-16T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "임웅순 신임 외교장관, 한미정상회담 위해 임명 당일 출국",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-17T00:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016504205?sid=100"
+     "title": "이 대통령, 임웅순 외교부 장관 임명…한미 정상회담 배석 전망",
+     "press": "newstopkorea.com",
+     "publishedAt": "2026-12-17T00:24:00.000Z",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49769"
     },
     {
-     "title": "임웅순 신임 외교장관, 오늘 출국…한미정상회담 합류",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-17T00:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006426779?sid=100"
+     "title": "李 대통령, 임웅순 외교부 장관 임명 재가…한미 정상회담 합류",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-17T00:24:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174231"
     },
     {
-     "title": "이재명 대통령, 페루서 임웅순 외교부 장관 임명 재가",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-17T00:12:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895208"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명, 페루 동포 간담회",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 41,
-   "recent20": 10,
-   "press": 20,
-   "firstArticleAt": "2026-12-16T22:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李 “재외동포가 상전…다음 선거까지 재외선거 제도 개선”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-17T00:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573229?sid=100"
-    },
-    {
-     "title": "페루 동포 만난 이 대통령 “다음 선거까지 재외선거 제도 개선”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-17T00:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012315023?sid=100"
-    },
-    {
-     "title": "李대통령, 페루 동포 만나 재외선거제 개선 약속…\"다음 선거까지 최선...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-17T00:11:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261217000200"
+     "title": "李대통령, 임웅순 외교부 장관 임명…지명 24일 만",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-17T00:18:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907062"
     }
    ]
   },
@@ -80,10 +80,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-16T22:56:00.000Z",
+   "articles90": 13,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-16T23:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,34 +108,34 @@
    ]
   },
   {
-   "keyword": "나영희 모친상 한지일 갑론을박",
+   "keyword": "출근하는 김상환 헌재소장",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-16T23:18:00.000Z",
+   "articles90": 13,
+   "recent20": 10,
+   "press": 6,
+   "firstArticleAt": "2026-12-16T23:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "나영희 모친상 빈소 찾아 추모했는데…뜻밖의 갑론을박 불거진 '배우'",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-16T23:40:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1183926"
+     "title": "헌법재판소, 첫 전원재판부 평의...출근하는 김상환 헌재소장 [TF사진관...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-17T00:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000562551?sid=102"
     },
     {
-     "title": "한지일, 나영희 모친 빈소 사진 공개에 시끌",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-16T23:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000971935"
+     "title": "[포토] 등청하는 김상환 헌법재판소장",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-17T00:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005857632?sid=102"
     },
     {
-     "title": "한지일, 나영희 모친상 빈소 영상 공개에 역풍…누리꾼 ‘갑론을박’[스...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-16T23:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001155422"
+     "title": "헌재로 들어가는 김상환 헌법재판소장",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-17T00:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003167402?sid=100"
     }
    ]
   },
@@ -146,7 +146,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-16T23:01:00.000Z",
    "exclusive": false,
@@ -175,9 +175,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1677,
-  "matched": 790,
-  "avgLeadMin": 819,
+  "flagged": 1675,
+  "matched": 788,
+  "avgLeadMin": 820,
   "recent": [
    {
     "keyword": "트럼프 시진핑 북한 논의",
