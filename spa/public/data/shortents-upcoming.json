@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T04:09:50.344Z",
+ "builtAt": "2026-12-17T04:19:53.834Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "통합 대한항공 출범",
@@ -16,30 +16,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 55,
-   "recent20": 6,
-   "press": 38,
-   "firstArticleAt": "2026-12-17T02:40:00.000Z",
+   "articles90": 44,
+   "recent20": 9,
+   "press": 37,
+   "firstArticleAt": "2026-12-17T02:50:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'통합 대한항공' 출범…항공산업 새 시대 열었다",
-     "press": "dynews.co.kr",
-     "publishedAt": "2026-12-17T04:08:00.000Z",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=879012"
+     "title": "아시아나 품은 대한항공, 6년 만에 통합···내년 매출 27조 전망",
+     "press": "pointdaily.co.kr",
+     "publishedAt": "2026-12-17T04:18:00.000Z",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330392"
     },
     {
-     "title": "‘통합 대한항공’ 오늘 공식 출범",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-17T04:02:00.000Z",
-     "link": "https://www.naeil.com/news/read/612724?ref=naver"
+     "title": "조원태 한진그룹 회장 “통합 대한항공 출범..세계 연결하는 큰 네트워...",
+     "press": "dailycar.co.kr",
+     "publishedAt": "2026-12-17T04:14:00.000Z",
+     "link": "https://www.dailycar.co.kr/content/news.html?type=view&autoId=63481"
     },
     {
-     "title": "대한항공·아시아나 통합 완료…17일 0시부터 단일 운항체계 가동",
-     "press": "sateconomy.co.kr",
-     "publishedAt": "2026-12-17T04:00:00.000Z",
-     "link": "https://sateconomy.co.kr/news/view/1065583957321854"
+     "title": "조원태, 통합 대한항공 출범에 \"韓항공산업 발전에 책임 다할 것\"...스페...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-17T04:14:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=790556"
+    }
+   ]
+  },
+  {
+   "keyword": "지방 이전 반대",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 41,
+   "recent20": 9,
+   "press": 23,
+   "firstArticleAt": "2026-12-17T02:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한은 지방 이전 놓고 민주당·노조 정면충돌...“선 넘었다” vs “선을...",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-17T04:14:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74524"
+    },
+    {
+     "title": "한은 부서장, '지방 이전 반대' 성명 발표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-17T04:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009350814?sid=102"
+    },
+    {
+     "title": "한국은행 부서장 일동, 지방 이전 반대 단체 성명",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-17T04:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009350815?sid=102"
     }
    ]
   },
@@ -48,45 +80,52 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 25,
-   "recent20": 1,
-   "press": 23,
-   "firstArticleAt": "2026-12-17T02:42:00.000Z",
+   "articles90": 23,
+   "recent20": 4,
+   "press": 20,
+   "firstArticleAt": "2026-12-17T02:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "與 김영진 행안위원장 “한준호 장관, 이해충돌 회피 필요”",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-12-17T04:06:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=924282"
+     "title": "한준호 행안부 장관, 취임식서 \"국민 생명과 안전 최우선\" 강조",
+     "press": "safetynews.co.kr",
+     "publishedAt": "2026-12-17T04:14:00.000Z",
+     "link": "https://www.safetynews.co.kr/news/articleView.html?idxno=252184"
     },
     {
-     "title": "한준호 행안부 장관, 민생 과제 100일 내 해결…실용행정 추진",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-17T03:48:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3785014"
+     "title": "[속보] 한준호 출근길 '중수청고발 이해충돌' 질문에 묵묵부답…취임식...",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-17T04:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139308?sid=100"
     },
     {
-     "title": "[엠빅뉴스] “유능하고 믿음직한 정부 만들겠다” 한준호 행안부 장관 ...",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-17T03:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542785?sid=115"
+     "title": "'취임' 한준호 행안부 장관 \"부담과 책임은 제가 짊어질 것\" [뉴시스Pic]",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T04:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014389823?sid=100"
     }
    ]
   },
   {
    "keyword": "건설업 매출 감소",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 18,
+   "articles90": 19,
    "recent20": 1,
-   "press": 16,
+   "press": 17,
    "firstArticleAt": "2026-12-17T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'경기침체 직격탄' 건설업, 작년 매출 49조↓…IMF 이후 최대 감소율",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-17T04:14:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328497/?sc=Naver"
+    },
     {
      "title": "지난해 건설업 매출 49조 줄고 종사자 16만명 감소…26년 만에 최대 감소...",
      "press": "newspim.com",
@@ -98,12 +137,6 @@
      "press": "jemin.com",
      "publishedAt": "2026-12-17T03:48:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=852486"
-    },
-    {
-     "title": "[속보]외환위기 이후 최악...작년 건설업 매출 49조 급감",
-     "press": "magazine.hankyung.com",
-     "publishedAt": "2026-12-17T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/050/0000114636?sid=101"
     }
    ]
   },
@@ -115,10 +148,16 @@
    "articles90": 17,
    "recent20": 1,
    "press": 16,
-   "firstArticleAt": "2026-12-17T02:46:00.000Z",
+   "firstArticleAt": "2026-12-17T02:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘李 사건’ 수사 검사 5명, 조작기소 특검법 헌법소원… “유례없는 위...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-17T04:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001212315?sid=102"
+    },
     {
      "title": "'조작기소 특검법' 검사들 연이어 헌법소원…\"유례없는 위헌법\"",
      "press": "news.sbs.co.kr",
@@ -130,12 +169,38 @@
      "press": "thepublic.kr",
      "publishedAt": "2026-12-17T03:48:00.000Z",
      "link": "https://www.thepublic.kr/news/articleView.html?idxno=331981"
+    }
+   ]
+  },
+  {
+   "keyword": "임웅순 외교장관 출국",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 42,
+   "recent20": 12,
+   "press": 13,
+   "firstArticleAt": "2026-12-17T02:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "임웅순 신임 외교장관, 곧바로 美 출국…\"안보협의 새 동력 확보 기대\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-17T04:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937211?sid=100"
     },
     {
-     "title": "'李 사건 수사' 등 전현직 검사 5명 헌법소원…\"조작기소 특검법 위헌\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-17T03:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009350736?sid=102"
+     "title": "임웅순 외교장관 \"한미 안보협의 속도 낼 것\"...정상회담 참석차 출국",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-17T04:16:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571770"
+    },
+    {
+     "title": "임웅순, 한미회담 배석 위해 미국행...\"안보 협의 속도낼 것\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-17T04:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002448118?sid=100"
     }
    ]
   },
@@ -146,8 +211,8 @@
    ],
    "articles90": 18,
    "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-17T02:47:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-17T02:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,41 +237,137 @@
    ]
   },
   {
-   "keyword": "한은 지방 이전 반발 격화",
+   "keyword": "수능 부정행위 처분",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-17T02:40:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-17T02:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한은 지방 이전 갈등 격화…노조, 민주당 지도부에 면담요청(종합)",
+     "title": "‘수능 스마트기기 부정행위’ 6명, 10년간 대입 응시자격 박탈한다",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-17T04:16:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612170097?mtm_campaign=naver"
+    },
+    {
+     "title": "'수능 부정행위 적발 6명' 10년간 수능 응시자격 박탈···대학별고사도...",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-17T04:04:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246344"
+    },
+    {
+     "title": "수능 스마트기기 부정행위 6명, 10년간 응시 자격 박탈",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-17T03:58:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97072"
+    }
+   ]
+  },
+  {
+   "keyword": "부부",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-17T02:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"15살에 처음 만나\"…'동갑내기' 배우·감독 부부 탄생→연예계 축하 물...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-17T04:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001412097"
+    },
+    {
+     "title": "무주택 맞벌이 주말부부, 월세 각각 세액공제",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-17T04:02:00.000Z",
+     "link": "https://www.naeil.com/news/read/612687?ref=naver"
+    },
+    {
+     "title": "맞벌이부부 근로장려금 늘어난다…상반기 5천억 오늘 조기 지급",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-17T03:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000549939?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "1030 청년정책단 세미나",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-17T02:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] '1030 청년정책단 대학-도시 세미나' 발언하는 한병도",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-17T04:02:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/17/2026121750195.html"
+    },
+    {
+     "title": "'청년 지지 고심' 與, 세미나서 \"캠퍼스안에 기업 들어오게 하자\"",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-17T03:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016505232?sid=101"
+     "publishedAt": "2026-12-17T03:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016505136?sid=100"
     },
     {
-     "title": "'한국은행 지방이전 갈등 격화'… 민주 \"선 넘었다\" 경고 vs 한은, 부서장...",
-     "press": "m.skyedaily.com",
-     "publishedAt": "2026-12-17T03:08:00.000Z",
-     "link": "https://m.skyedaily.com/news_view.html?ID=316401"
+     "title": "「M포토」 민주당 ‘1030 청년정책단 <대학-도시> 세미나’",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-17T02:58:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74520"
+    }
+   ]
+  },
+  {
+   "keyword": "원전 공론화 발표",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-17T02:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[기자수첩] 공론화와 주민투표, 결정은 외주를 줄 수 없다",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-17T04:18:00.000Z",
+     "link": "https://www.viva100.com/article/20261217500217"
     },
     {
-     "title": "한은 로비엔 근조화환, 간부진은 집단성명 … 세종 이전 갈등 일파만파",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-17T02:40:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750155.html"
+     "title": "[초점] '전력수급기본계획을 위한 원전 공론화위원회' 권고 내용 발표",
+     "press": "energydaily.co.kr",
+     "publishedAt": "2026-12-17T03:20:00.000Z",
+     "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206274"
+    },
+    {
+     "title": "‘메가’ 속도전에 ‘脫석탄’ 까지… “전력 수요 폭증, 원전비중 확대...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-17T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002840749?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1668,
+  "flagged": 1670,
   "matched": 780,
   "avgLeadMin": 830,
   "recent": [
