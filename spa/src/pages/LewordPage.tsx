@@ -13,6 +13,7 @@ import AnalyzeTab from '../components/leword/AnalyzeTab';
 import PostPlanTab from '../components/leword/PostPlanTab';
 import { GoldenTabWithEnrich } from '../components/leword/GoldenTab';
 import IssueNicheTab from '../components/leword/IssueNicheTab';
+import { loadAdvisorDaily } from '../lib/homefeedEvidenceLoad';
 import HomefeedTab from '../components/leword/homefeed/HomefeedTab';
 import AdsenseBenchmarkBoard from '../components/leword/adsense/AdsenseBenchmarkBoard';
 import SeasonalKeywordsBoard from '../components/leword/seasonal/SeasonalKeywordsBoard';
@@ -434,11 +435,11 @@ function LewordPage() {
                 )}
                 {!lockedTab && activeTab === 'golden' && <GoldenTabWithEnrich key={session ? session.userId : 'guest'} onAnalyze={sendToAnalyze} onPlan={sendToPlan} />}
                 {!lockedTab && activeTab === 'issue' && <IssueNicheTab key={session ? session.userId : 'guest'} onAnalyze={sendToAnalyze} onPlan={sendToPlan} />}
-                {!lockedTab && activeTab === 'homefeed' && <HomefeedTab />}
+                {!lockedTab && activeTab === 'homefeed' && <HomefeedTab key={session?.userId} onAnalyze={sendToAnalyze} />}
                 {!lockedTab && activeTab === 'adsense' && <AdsenseBenchmarkBoard />}
                 {!lockedTab && activeTab === 'seasonal' && <SeasonalKeywordsBoard onAnalyze={sendToAnalyze} />}
                 {/* 실검 틈새키워드와 키워드 분석 사이의 서브탭 — 오늘의 네이버 추천키워드(사장님 2026-09-08). */}
-                {!lockedTab && activeTab === 'picks' && <TodayPicksBoard key={session ? session.userId : 'guest'} onAnalyze={sendToAnalyze} topic={currentPicksTopic} onTopics={setPicksTopics} onTopicChange={choosePicksTopic} />}
+                {!lockedTab && activeTab === 'picks' && <TodayPicksBoard loadAdvisor={loadAdvisorDaily} key={session ? session.userId : 'guest'} onAnalyze={sendToAnalyze} topic={currentPicksTopic} onTopics={setPicksTopics} onTopicChange={choosePicksTopic} />}
                 {/* 오늘의 글감 — NOW/NEXT/ALWAYS 브리프(사장님 예시 형식 2026-09-09). */}
                 {!lockedTab && activeTab === 'briefs' && <TopicBriefsBoard key={session ? session.userId : 'guest'} onAnalyze={sendToAnalyze} />}
                 {!lockedTab && activeTab === 'kin' && <KinGoldenTab onAnalyze={sendToAnalyze} />}

@@ -8,6 +8,6 @@ import HomefeedBenchmarkBoard from './HomefeedBenchmarkBoard';
  * 이제 벤치마크 채널에서 모은 추천 소재와 소재별 홈판 제목만 보여 준다. 예전 화면의 부품 파일
  * (HomefeedCard · HomefeedDetail · HomefeedTitlesDraft …)은 지우지 않고 남겨 뒀다 — 되살릴 때 입구만 다시 달면 된다.
  */
-export default function HomefeedTab() {
-    return <HomefeedBenchmarkBoard />;
+export default function HomefeedTab({onAnalyze}:{onAnalyze?:(keyword:string)=>void}) {
+    return <HomefeedBenchmarkBoard onAnalyze={onAnalyze} />;
 }

@@ -40,7 +40,13 @@ test('배선 — 홈판 · 애드센스 · 오늘의 글감이 매시 섞기와 
   for (const file of ['../src/components/leword/homefeed/HomefeedBenchmarkBoard.tsx', '../src/components/leword/adsense/AdsenseBenchmarkBoard.tsx', '../src/components/leword/TopicBriefsBoard.tsx']) {
     const src = readFileSync(new URL(file, import.meta.url), 'utf8');
     assert.match(src, /useShuffleSeed\(\)/, file);
-    assert.match(src, /shuffleWithinTiers\(/, file);
+    // Two boards delegate the ordering to their own model.
+    const helper = file.includes('adsense/') ? ['shuffleAdsenseCards','adsenseBenchmarkModel.mjs'] :
+      file.endsWith('TopicBriefsBoard.tsx') ? ['rankBriefs','topicBriefRanking.ts'] : null;
+    if (helper) {
+      assert.ok(src.includes(helper[0]+'('), file);
+      assert.match(readFileSync(new URL('../src/lib/'+helper[1],import.meta.url),'utf8'), /shuffleWithinTiers\(/, helper[1]);
+    } else assert.match(src, /shuffleWithinTiers\(/, file);
     assert.match(src, /순서 섞기/, file);
   }
 });

@@ -1,0 +1,131 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { kstStamp, selectTen, type DailyStory } from '../../lib/dailyTen';
+import './DailyTen.css';
+
+type Props = {
+    mode:'search'|'feed'; onAnalyze?:(keyword:string)=>void;
+    advisor?:unknown; loadAdvisor?:()=>Promise<{daily:unknown}|null>;
+};
+type ListProps = Pick<Props,'mode'|'onAnalyze'> & {items:DailyStory[]};
+type Index = {generatedAt:string};
+
+function Brief({s,index,onAnalyze}:{s:DailyStory;index:number;onAnalyze?:Props['onAnalyze']}){
+    const [copied,setCopied]=useState<'ok'|'manual'|null>(null);
+    const [preview,setPreview]=useState(false);
+    const plan=s.plan;
+    async function copy(){
+        try{await navigator.clipboard.writeText(plan.text);setCopied('ok');}
+        catch{setCopied('manual');setPreview(true);}
+    }
+    return <>
+        <div className="dt-kicker">{index<0?'선택한 글':String(index+1).padStart(2,'0')}　{s.category}　/　{s.keyword}</div>
+        <h4>{plan.question}</h4>
+        <p className="dt-note">{plan.reader}</p>
+        <div className="dt-actions">
+            <button type="button" className="dt-main" onClick={copy}>작성 지시문 복사</button>
+            <button type="button" onClick={()=>setPreview(v=>!v)} aria-expanded={preview}>{preview?'지시문 접기':'미리보기'}</button>
+            {onAnalyze&&<button type="button" onClick={()=>onAnalyze(s.measure?.keyword||s.keyword)}>검색어 분석</button>}
+        </div>
+        <div role="status">{copied==='ok'?'복사했습니다. 글쓰기 프롬프트에 붙여 넣으세요.':copied==='manual'?'아래 지시문을 선택해 직접 복사하세요.':''}</div>
+        {preview&&<textarea readOnly rows={10} onFocus={e=>e.target.select()} value={plan.text} aria-label="작성 지시문"/>}
+        <div className="dt-why">
+            <b>왜 오늘 쓸까</b>
+            <p>{s.why[0]}</p>
+            <ul>{s.why.slice(1).map(line=><li key={line}>{line}</li>)}</ul>
+            <p className="dt-note">{[!s.proof?'홈판 노출 미확인':'',!s.rise?'반응 증가 미확인':'',!s.measure?'검색량 미측정':''].filter(Boolean).join(' · ')}</p>
+            {s.sources.map((src,i)=><a key={src.url} href={src.url} rel="noreferrer" target="_blank">{i?'관련 글':'원문'} ↗　{src.title}</a>)}
+        </div>
+        <div className="dt-titles"><p><b>검색 제목</b>{plan.seoTitle}</p><p><b>홈판 제목</b>{plan.feedTitle}</p></div>
+        <h5>이렇게 쓰세요</h5><p>{plan.lead}</p>
+        <ol>{plan.outline.map(line=><li key={line}>{line}</li>)}</ol>
+        <div className="dt-checks">
+            <div><h5>확인하고 넣을 내용</h5>{plan.verify.map(v=><p key={v}>{v}</p>)}</div>
+            <div><h5>뺄 내용</h5>{plan.avoid.map(v=><p key={v}>{v}</p>)}</div>
+        </div>
+        <h5>대표 이미지</h5><p>{plan.visual}</p>
+    </>;
+}
+
+export function DailyList({items,mode,onAnalyze}:ListProps){
+    const [view,setView]=useState(mode);
+    const [selected,setSelected]=useState<DailyStory|null>(null);
+    const detail=useRef<HTMLDivElement>(null);
+    const list=useRef<HTMLOListElement>(null);
+    // Never change the chosen post or clipboard text on a background refresh.
+    const index=selected?items.findIndex(item=>item.url===selected.url):0;
+    const chosen=selected||items[0];
+    function open(s:DailyStory){
+        setSelected(s);
+        if(list.current&&detail.current&&list.current.getBoundingClientRect().bottom<=detail.current.getBoundingClientRect().top+4){
+            detail.current.focus({preventScroll:true});
+            detail.current.scrollIntoView({block:'start'});
+        }
+    }
+    return <>
+        <div className="dt-controls">
+            <div className="dt-tabs">{(['search','feed'] as const).map(v=><button type="button" key={v} aria-pressed={view===v} onClick={()=>setView(v)}>{v==='search'?'검색어로 보기':'독자 질문으로 보기'}</button>)}</div>
+            <span className="dt-note">홈판 원문 일치 {items.filter(s=>s.proof).length} · 반응 증가 {items.filter(s=>s.rise).length} · 검색량 확인 {items.filter(s=>s.measure).length}</span>
+        </div>
+        <div className="dt-grid">
+            <ol className="dt-list" ref={list} aria-label="오늘 쓸 글 목록">
+                {items.map((s,i)=><li key={s.url}><button type="button" aria-pressed={index===i} onClick={()=>open(s)}>
+                    <span className="dt-num">{String(i+1).padStart(2,'0')}</span>
+                    <span><strong>{view==='search'?s.keyword:s.plan.question}</strong>
+                    <small>{[view==='feed'?s.keyword:'',s.proof?'홈판 '+(s.proof.rank?s.proof.rank+'위':'기록'):'',s.rise?s.rise.label+' +'+s.rise.change.toLocaleString('ko-KR'):'',
+                        !s.rise&&!s.proof?'관련 글 '+s.sources.length+'곳':'',view==='search'&&s.measure?'「'+s.measure.keyword+'」 월 '+s.measure.volume.toLocaleString('ko-KR')+'회':''].filter(Boolean).join(' · ')}</small></span>
+                </button></li>)}
+            </ol>
+            <div ref={detail} className="dt-detail" tabIndex={-1}>
+                {selected&&items[index]?.plan.text!==selected.plan.text&&<button type="button" onClick={()=>setSelected(items[index]||null)}>선택 당시 자료입니다 · 최신 추천 보기</button>}
+                {chosen&&<Brief key={chosen.plan.text} s={chosen} index={index} onAnalyze={onAnalyze}/>}
+                <button type="button" className="dt-return" onClick={()=>{list.current?.scrollIntoView({block:'start'});list.current?.querySelector<HTMLButtonElement>('[aria-pressed=true]')?.focus({preventScroll:true});}}>↑ 목록으로</button>
+            </div>
+        </div>
+    </>;
+}
+
+export default function DailyTen({mode,advisor,loadAdvisor,onAnalyze}:Props){
+    const [index,setIndex]=useState<Index|null>(null);
+    const [local,setLocal]=useState<unknown>(null);
+    const [now,setNow]=useState(Date.now);
+    const [round,reload]=useState(0);
+    const [state,setState]=useState<'loading'|'ok'|'error'>('loading');
+    useEffect(()=>{
+        const timer=window.setInterval(()=>{
+            const t=Date.now();
+            if(document.visibilityState==='visible'||kstStamp(t).slice(11)==='00:00')reload(n=>n+1);
+        },600000);
+        const onVisible=()=>{if(document.visibilityState==='visible')reload(n=>n+1);};
+        document.addEventListener('visibilitychange',onVisible);
+        return ()=>{window.clearInterval(timer);document.removeEventListener('visibilitychange',onVisible);};
+    },[]);
+    useEffect(()=>{
+        const controller=new AbortController();
+        let alive=true;
+        const timeout=window.setTimeout(()=>controller.abort(),12000);
+        setNow(Date.now());
+        void loadAdvisor?.().then(result=>{if(alive)setLocal(result?.daily??null);}).catch(()=>{if(alive)setLocal(null);});
+        fetch('/data/reader-daily.json',{cache:'no-store',signal:controller.signal})
+            .then(r=>r.ok?r.json():Promise.reject())
+            .then(data=>{
+                if(!alive)return;
+                if(!Number.isFinite(Date.parse(data?.generatedAt)))throw new Error();
+                setIndex(data);setState('ok');setNow(Date.now());
+            }).catch(()=>{if(alive)setState('error');}).finally(()=>window.clearTimeout(timeout));
+        return ()=>{alive=false;controller.abort();window.clearTimeout(timeout);};
+    },[round,loadAdvisor]);
+    const items=useMemo(()=>selectTen(index,advisor??local,now),[index,advisor,local,now]);
+    const day=kstStamp(now).slice(0,10);
+    return <section className="dt-board" aria-label="오늘 쓸 글">
+        <div className="dt-top"><div><div className="dt-kicker">{day.replace(/-/g,'.')}　/　{mode==='feed'?'홈판 추천 소재':'네이버 추천 키워드'}</div>
+            <h3>오늘 쓸 글{items.length?' '+items.length+'개':''}</h3></div>
+            <div className="dt-note">{index&&'자료 기준 '+kstStamp(Date.parse(index.generatedAt)).slice(5)+' KST'} <button type="button" onClick={()=>reload(n=>n+1)}>새로고침</button></div>
+        </div>
+        {state==='error'&&<p role="alert">최신 공개 자료를 읽지 못했습니다. 남은 근거로만 추렸습니다. 새로고침으로 다시 시도하세요.</p>}
+        {!items.length?<p role="status">{state==='loading'?'홈판 원문과 시간대별 반응을 대조하고 있습니다…':'지금 추천할 근거가 부족합니다. 아래 분야별 자료도 살펴보세요.'}</p>:<>
+            {items.length<10&&<p>근거가 확인된 {items.length}개만 표시합니다. 최대 10개까지 선정합니다.</p>}
+            <DailyList key={day} mode={mode} items={items} onAnalyze={onAnalyze}/>
+            <p className="dt-note">홈판은 어드바이저 상위 글과 주소가 일치한 경우, 반응은 같은 원문의 두 시점에서 증가한 수치입니다. 두 항목은 겹칠 수 있습니다. 검색량은 표시된 측정어 기준이며 제안한 글의 노출을 보장하지 않습니다.</p>
+        </>}
+    </section>;
+}

@@ -21,15 +21,15 @@ import { enrichKey, loadKeywordEnrich, type KeywordEnrich } from '../../../lib/k
 import { BenchmarkHowTo } from '../shared/BenchmarkPlaybook';
 // Beginner order · today's 3 · written marks (2026-11-15) — rules are in beginnerRank.ts / writtenTopics.ts
 import { sortForBeginner, useBoardSort } from './beginnerRank';
-import { findFollowUp, isWrittenCard, pickToday, useWrittenTopics } from './writtenTopics';
-import HomefeedTodayPicks from './HomefeedTodayPicks';
+import { findFollowUp, isWrittenCard, useWrittenTopics } from './writtenTopics';
+import DailyTen from '../DailyTen';
 
 const FILTERS = [['all','전체'],['recommended','★ 우선 검토'],['review-now','지금 검토'],['verify','추가 확인'],['stale','시점 재검토']];
 const SOURCE_STATUS = {ok:'수집 확인',failed:'수집 실패',unavailable:'확인 못함'};
 /** 실측 홈판 증거로 거르기(2026-10-01) — 어드바이저 기록이 있을 때만 보인다. */
 const PROOF_FILTERS = [['homefeed','실제 홈판 소재'],['mine','내 홈판 소재']];
 
-export default function HomefeedBenchmarkBoard() {
+export default function HomefeedBenchmarkBoard({onAnalyze}:{onAnalyze?:(keyword:string)=>void}) {
  const [data,setData] = useState<BenchmarkBoard|null>(null);
  const [loading,setLoading] = useState(true);
  const [error,setError] = useState('');
@@ -123,7 +123,6 @@ export default function HomefeedBenchmarkBoard() {
  const scoped=useMemo(()=>category==='전체'?annotated:annotated.filter(card=>card.category===category),[annotated,category]);
  const beginnerOrder=useMemo(()=>sortForBeginner(scoped),[scoped]);
  const ordered=sort==='beginner'?beginnerOrder:scoped;
- const picks=useMemo(()=>pickToday(beginnerOrder,written.list),[beginnerOrder,written.list]);
  const followUp=useMemo(()=>view?findFollowUp(written.list,beginnerOrder,now):null,[view,written.list,beginnerOrder,now]);
  const [pendingId,setPendingId]=useState<string|null>(null);
  const proofSummary=useMemo(()=>evidenceSummary(advisor?.daily??null),[advisor]);
@@ -149,13 +148,13 @@ export default function HomefeedBenchmarkBoard() {
  const healthy=view?.sources.filter(s=>s.status==='ok').length??0;
  return <section className="hf-benchmark" aria-label="리더남 홈판 추천 소재 · 제목">
   <HomefeedBenchmarkStyles />
+  <DailyTen mode="feed" advisor={advisor?.daily} onAnalyze={onAnalyze}/>
   <header className="hfb-header">
-   <div><span className="hfb-eyebrow">BENCHMARK RADAR · 리더남의 채널 리스트</span><h2>리더남 홈판 추천 <span>소재 · 제목</span></h2><p>벤치마크 채널에서 최근 48시간 안에 나온 소재를 전부 모았습니다. {sort==='beginner'?'초보용 순서: 경쟁이 적고 작성 안내가 있는 소재가 먼저 나옵니다.':'여러 채널이 함께 다룬 소재가 먼저 나옵니다.'}</p></div>
+   <div><span className="hfb-eyebrow">BENCHMARK RADAR · 리더남의 채널 리스트</span><h2>분야별 <span>원문과 제목</span></h2><p>최근 48시간 안에 수집한 후보를 별도로 살펴보세요. {sort==='beginner'?'초보용 순서: 경쟁이 적고 작성 안내가 있는 소재가 먼저 나옵니다.':'여러 채널이 함께 다룬 소재가 먼저 나옵니다.'}</p></div>
    <div className="hfb-count"><strong>{view ? <CountUp value={view.candidates.length} format={String} /> : '—'}</strong><span>검토할 소재</span></div>
   </header>
   <div className="hfb-meta"><span>{view ? (livePending ? `정기 수집 ${benchmarkTime(view.generatedAt)} KST 판을 먼저 보여 드립니다 · 실시간 수집 중…` : liveAt && !liveFailed ? `실시간 수집 ${benchmarkTime(liveAt)} KST · 5분마다 다시 긁습니다` : `정기 수집 ${benchmarkTime(view.generatedAt)} KST · 실시간 수집에 실패해 마지막 정기 판을 보여 드립니다`) : '벤치마크 자료 연결 중'}</span><button type="button" onClick={()=>{void load(); loadAdvisor();}} disabled={loading || livePending}>{loading || livePending?'새로 긁는 중…':'지금 새로 긁기'}</button></div>
-  {/* 오늘 쓸 3개(2026-11-15) — 초보용 순서 상위 3장 · 어제 쓴 소재 이어 쓰기 · 갱신 시각. 판이 없으면 그리지 않는다 */}
-  {view && <HomefeedTodayPicks picks={picks} followUp={followUp} generatedAt={view.generatedAt} now={now} onShow={showCard} />}
+  {view && followUp && <div className="hfb-meta"><span><b>{followUp.dayLabel} 쓴 소재 이어 쓰기</b>　{followUp.card.homeTitles[0] || followUp.card.title}</span><button type="button" onClick={()=>showCard(followUp.card.id)}>안내 보기</button></div>}
   {/* 미리 써 둘 소재(2026-10-11) — 경기 · 방송 일정의 '처음' 주목 인물. 판이 없으면 칸을 그리지 않는다 */}
   <UpcomingTopicsPanel />
   {/* 속도 실측(2026-11-02) — 앱 공개본의 newsBuckets · lead · 성적표. 새 필드가 없으면 칸을 그리지 않는다 */}

@@ -1,6 +1,7 @@
 import { Fragment, useEffect, useMemo, useState } from 'react';
 import { enrichKey, loadKeywordEnrich, type KeywordEnrich } from '../../lib/keywordEnrich.mjs';
 import { rankPicks, shortlist, koreaDay } from '../../lib/readerNeeds';
+import DailyTen from './DailyTen';
 import { PickHighlights, PickPlan } from './ReaderQuestions';
 import LicenseGate, { isUnlocked } from './LicenseGate';
 import { naverSearchUrl } from './preemptionMeta';
@@ -85,7 +86,8 @@ const kst = (iso: string) => new Date(iso).toLocaleString('ko-KR', {
 
 export interface PicksTopicMeta { topic: string; golden: number; rowCount: number }
 
-export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicChange, nowMs }: {
+export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicChange, nowMs, loadAdvisor }: {
+    loadAdvisor?: () => Promise<{daily:unknown}|null>;
     onAnalyze?: (keyword: string) => void;
     /** 시험용 — 회차가 늦었는지 가를 '지금'. 비우면 실제 시각. */
     nowMs?: number;
@@ -175,7 +177,8 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
     return (
         <section className="lw-picks lw-picks-tab" aria-labelledby="lw-picks-title">
             <h2 id="lw-picks-title" hidden>오늘의 네이버 추천키워드</h2>
-            <TabIntro title="오늘의 네이버 추천키워드" desc={summary} source={SOURCE_LINE} />
+            {unlocked && !day && <DailyTen mode="search" onAnalyze={onAnalyze} loadAdvisor={loadAdvisor} />}
+            <TabIntro title={unlocked && !day ? '분야별 검색 자료' : '오늘의 네이버 추천키워드'} desc={summary} source={SOURCE_LINE} />
 
             {pastDays.length > 0 && (
                 <div className="lw-picks-topics" role="tablist" aria-label="날짜">
@@ -196,7 +199,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
             {error && <p className="lw-note lw-note-error">추천키워드를 못 읽었습니다 — {error}</p>}
             {!error && !data && <><p className="lw-note">불러오는 중…</p><div className="lw-skel" aria-hidden="true"><i /><i /><i /></div></>}
 
-            {!error && <PickHighlights key={editionDay+String(unlocked)} items={highlights} dated={dated} onAnalyze={onAnalyze} />}
+            {!error && (!unlocked || day) && <PickHighlights key={editionDay+String(unlocked)} items={highlights} dated={dated} onAnalyze={onAnalyze} />}
 
             {/* 모바일 전용 주제 칩 — PC 에서는 사이드 메뉴 하위 항목이 같은 역할이라 CSS 로 숨긴다. */}
             {onTopicChange && topics.length > 0 && (
