@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T22:11:33.430Z",
+ "builtAt": "2026-12-17T22:21:36.768Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,133 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
-  {
-   "keyword": "고려대 총회 조희대 탄핵 규탄",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 30,
-   "recent20": 10,
-   "press": 26,
-   "firstArticleAt": "2026-12-17T20:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "겨울밤 꼬박 새운 고려대생 2166명 “대법원장 탄핵 규탄”… ‘반대’...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-17T22:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710135?sid=102"
-    },
-    {
-     "title": "조희대 탄핵에 학생 2200여 명 모였다… 오늘 새벽 고려대에서 벌어진 ...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-17T22:08:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1184253"
-    },
-    {
-     "title": "고려대 학생총회 2년 만에 개최…조희대 탄핵 규탄 안건 논의",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-17T22:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005367166?sid=102"
-    }
-   ]
-  },
   {
    "keyword": "이재명 대통령 페루 방문",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 44,
-   "recent20": 22,
-   "press": 22,
-   "firstArticleAt": "2026-12-17T21:05:00.000Z",
+   "articles90": 49,
+   "recent20": 12,
+   "press": 25,
+   "firstArticleAt": "2026-12-17T21:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김혜경 여사, 페루 '한국어 말하기 대회' 찾아 격려…\"감동과 위로 받아...",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-17T22:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937519?sid=100"
+     "title": "李대통령, 페루 산사태에 애도…“실종자 무사 귀환·부상자 쾌유 기도...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-17T22:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006427371?sid=100"
     },
     {
-     "title": "김혜경 여사, 한국어 배우는 페루 청년들에 \"그 귀한 노력에 감사\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-17T22:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621186?sid=100"
+     "title": "李대통령 “바다를 지키는 힘…배 만드는 힘에서 나와”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-17T22:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004694156?sid=100"
     },
     {
-     "title": "김혜경 여사 “페루에서 한국어 사랑하는 여러분 만나니 무척 설레”",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-17T22:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000371163?sid=100"
+     "title": "한·페루, 잠수함 공동생산 의향서 연장…퇴역 잠수함 1척 양도 협의",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-17T22:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983180?sid=100"
     }
    ]
   },
   {
-   "keyword": "올해 금리 인상",
+   "keyword": "샤이니 종현 9주기",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 5,
-   "press": 10,
-   "firstArticleAt": "2026-12-17T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "금리 뛰는데 하반기 은행채 순발행 3배…자금 확보 '분주'",
-     "press": "fetv.co.kr",
-     "publishedAt": "2026-12-17T22:06:00.000Z",
-     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315582"
-    },
-    {
-     "title": "나스닥 4%대 급등 마감…엔비디아 12% 폭등, S&P500 올해 두 번째 큰 폭 ...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-17T22:04:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852683"
-    },
-    {
-     "title": "주요국 금리인상 ‘도미노’…韓 경제 덮치는 긴축 여파",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-17T22:02:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261217520742?OutUrl=naver"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프 거부권 무력화",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
    "firstArticleAt": "2026-12-17T21:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 상·하원 의원 519명 중 6명만 트럼프 편… 의회, ‘엡스타인법’ 거...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-17T21:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001212474?sid=104"
+     "title": "벌써 9년 흘렀구나…샤이니 종현 9주기 \"늘 당신 사랑해\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T22:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014391547"
     },
     {
-     "title": "미 의회, 트럼프 ‘엡스틴 법안 거부권’ 무력화…트럼프 2기 첫 사례",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-17T21:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002837449?sid=104"
+     "title": "故종현, 오늘(18일) 벌써 9주기…샤이니 “늘 당신을 사랑합니다”",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-17T22:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003547355"
     },
     {
-     "title": "'엡스타인 공개법' 통과‥트럼프 거부권 무력화",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-17T21:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542939?sid=104"
+     "title": "27세에 멈춘 청춘…샤이니 故 종현, 오늘(18일) 9주기→여전한 그리움 [...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-17T21:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001412170"
     }
    ]
   },
@@ -171,75 +108,43 @@
    ]
   },
   {
-   "keyword": "정기선 HD현대 회장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-17T20:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "페루 대통령과 인사하는 정기선 회장",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-17T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016506747?sid=100"
-    },
-    {
-     "title": "한-페루 방산·조선 협력 확대…HD현대, 잠수함·상선 공동건조 추진",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-17T21:56:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103448"
-    },
-    {
-     "title": "대화하는 후지모리 페루 대통령·정기선 회장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-17T21:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009352172?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "샤이니 종현 9주기",
+   "keyword": "올해 세 번째 금리 인상",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-17T21:01:00.000Z",
+   "firstArticleAt": "2026-12-17T21:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "故종현, 오늘(18일) 벌써 9주기…샤이니 “늘 당신을 사랑합니다”",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-17T22:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003547355"
+     "title": "주요국 금리인상 ‘도미노’…韓 경제 덮치는 긴축 여파",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-17T22:02:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261217520742?OutUrl=naver"
     },
     {
-     "title": "27세에 멈춘 청춘…샤이니 故 종현, 오늘(18일) 9주기→여전한 그리움 [...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-17T21:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001412170"
+     "title": "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\"",
+     "press": "tfmedia.co.kr",
+     "publishedAt": "2026-12-17T21:52:00.000Z",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209852"
     },
     {
-     "title": "“고생했다고 해 줘” 샤이니 종현, 영원한 스물 일곱으로 잠들다…오늘...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-17T21:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001198189"
+     "title": "목표 웃돈 인플레에 美 이어 EU도 금리 인상",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-17T21:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550081?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1488,
-  "matched": 734,
-  "avgLeadMin": 925,
+  "flagged": 1484,
+  "matched": 731,
+  "avgLeadMin": 927,
   "recent": [
    {
     "keyword": "외국인 주식 순매도",
