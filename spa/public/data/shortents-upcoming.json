@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T18:30:12.931Z",
+ "builtAt": "2026-12-17T18:40:17.436Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,25 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "고려대 학생총회 개의",
+   "keyword": "고려대 학생총회 개의 탄핵 논의",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 9,
-   "recent20": 5,
-   "press": 7,
-   "firstArticleAt": "2026-12-17T17:08:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-17T17:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "고려대 학생총회, ‘조희대 탄핵소추 규탄안’ 가결",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-17T18:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012315751?sid=102"
+     "title": "고려대 학생총회서 '曺 탄핵 규탄' 의결…계엄 후 2년 만 개최",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-17T18:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937472?sid=102"
     },
     {
      "title": "[속보] 고려대 학생총회, ‘조희대 탄핵 규탄 결의안’ 가결…찬성 98.4...",
@@ -35,17 +36,17 @@
      "link": "https://n.news.naver.com/mnews/article/028/0002837433?sid=102"
     },
     {
-     "title": "고려대 학생총회, '조희대 탄핵소추 규탄안' 가결",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-17T18:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002448471?sid=102"
+     "title": "고려대 학생총회 밤샘 토론 끝 '조희대 탄핵안 통과 규탄 결의안' 가결",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-17T18:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009351961?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1481,
+  "flagged": 1482,
   "matched": 713,
   "avgLeadMin": 780,
   "recent": [
