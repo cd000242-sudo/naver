@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T02:49:16.542Z",
+ "builtAt": "2026-12-17T02:59:21.735Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 11,
  "candidates": [
+  {
+   "keyword": "아시아나 항공",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 90,
+   "recent20": 24,
+   "press": 59,
+   "firstArticleAt": "2026-12-17T01:57:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"아시아나 잊지 말아주세요\"… 한가인·류이서가 전한 작별 인사",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-17T02:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000971997"
+    },
+    {
+     "title": "별 수놓은 항공기 날아올랐다…통합 대한항공 시대 개막",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-17T02:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276546?sid=101"
+    },
+    {
+     "title": "[포토] '오늘부터 대한항공'",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-17T02:54:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/17/2026121750165.html"
+    }
+   ]
+  },
   {
    "keyword": "한국은행 지방이전 반대",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 70,
-   "recent20": 13,
+   "articles90": 71,
+   "recent20": 12,
    "press": 47,
-   "firstArticleAt": "2026-12-17T01:43:00.000Z",
+   "firstArticleAt": "2026-12-17T01:46:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[한은 지방이전 반발] 신현송 총재·노조 이어 부서장들도 “즉각 중단...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-17T02:48:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=20261217110833914bb91c46fcd_1"
+     "title": "권칠승, 한은 '지방 이전' 반발에 질타…\"선 넘었다\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-17T02:58:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096344"
     },
     {
-     "title": "'지방 이전설' 한은 반발에 與 공개 비판…\"완전히 선 넘어\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-17T02:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144534?sid=100"
+     "title": "'한국은행 지방 이전' 움직임에 임직원 반발",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-17T02:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002448088?sid=101"
     },
     {
-     "title": "‘지방 이전설’에 한은 노조, 파업 카드까지",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-17T02:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002738373?sid=101"
+     "title": "한은 노조 “지방 이전 안돼” 파업투표 추진",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-17T02:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002840743?sid=101"
     }
    ]
   },
@@ -48,30 +80,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 68,
-   "recent20": 30,
-   "press": 26,
-   "firstArticleAt": "2026-12-17T02:06:00.000Z",
+   "articles90": 69,
+   "recent20": 14,
+   "press": 28,
+   "firstArticleAt": "2026-12-17T02:07:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "새롭게 열린 통합 대한항공 시대",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-17T02:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016505063?sid=102"
+     "title": "별 수놓은 항공기 날아올랐다…통합 대한항공 시대 개막",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-17T02:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276546?sid=101"
     },
     {
-     "title": "통합 대한항공, 부스트 온!",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-17T02:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016505061?sid=102"
+     "title": "명실상부 'KOREAN AIR'... '통합 대한항공' 오늘 이륙",
+     "press": "ilovepc.co.kr",
+     "publishedAt": "2026-12-17T02:54:00.000Z",
+     "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61704"
     },
     {
-     "title": "대한항공·아시아나 통합 출범…\"글로벌 네트워크 항공사 도약\"",
-     "press": "cnbizm.com",
-     "publishedAt": "2026-12-17T02:44:00.000Z",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=325159"
+     "title": "조원태 \"절대 안전으로 미래 열 것\"..통합 대한항공 출범 기념식 개최",
+     "press": "kpenews.com",
+     "publishedAt": "2026-12-17T02:54:00.000Z",
+     "link": "https://kpenews.com/View.aspx?No=4362683"
     }
    ]
   },
@@ -80,30 +112,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 70,
-   "recent20": 7,
-   "press": 26,
-   "firstArticleAt": "2026-12-17T01:55:00.000Z",
+   "articles90": 71,
+   "recent20": 9,
+   "press": 27,
+   "firstArticleAt": "2026-12-17T01:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 \"국민 일상 밀접한 과제 100일 이내 해결\"",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-17T02:48:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107369"
+     "title": "한준호 취임식…\"100일 내 시급 과제 해결\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-17T02:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937204?sid=102"
     },
     {
-     "title": "한준호 행안장관, '100일의 약속' 내놔...국민불신 털어낼까",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-17T02:46:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=790539"
+     "title": "한준호 행안부 장관 취임 \"100일 내 체감 성과 낼 것\" [TF사진관]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-17T02:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000562705?sid=102"
     },
     {
-     "title": "한준호, 장관 취임 일성 “100일 내 민생과제 집중 해결”…2차 세종 이...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-17T02:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003709778?sid=101"
+     "title": "한준호 장관 \"무거운 책임감...시작한 일은 끝까지 책임지겠다\"",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-17T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276545?sid=102"
     }
    ]
   },
@@ -112,13 +144,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 57,
-   "recent20": 7,
-   "press": 18,
+   "articles90": 58,
+   "recent20": 6,
+   "press": 19,
    "firstArticleAt": "2026-12-17T01:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국민의힘, 김규하 합참의장 인사청문회도 '불참'",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-17T02:58:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=457924"
+    },
     {
      "title": "'국민의힘 보이콧'에 합참의장 청문회 차질‥진성준 \"매우 유감\"",
      "press": "imnews.imbc.com",
@@ -130,44 +168,6 @@
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-17T02:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002738362?sid=100"
-    },
-    {
-     "title": "[헤럴드pic] 합참의장 인사청문회 불참한 국민의힘",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-17T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002738361?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "국민의힘 헌법재판소 최고위",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-17T01:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국민의힘, '조희대 탄핵' 민주당에 '정치 보복' 맞불",
-     "press": "sisaweek.com",
-     "publishedAt": "2026-12-17T02:28:00.000Z",
-     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239592"
-    },
-    {
-     "title": "국힘, 헌재 앞에서 최고위…\"탄핵이 민주당 단합대회냐\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-17T02:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004221281?sid=100"
-    },
-    {
-     "title": "국힘, 헌재 앞 최고위…“보복성 대법원장 탄핵, 하루빨리 기각해야”",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-17T02:10:00.000Z",
-     "link": "https://www.viva100.com/article/20261217500577"
     }
    ]
   },
@@ -177,10 +177,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-17T01:23:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-17T01:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -201,6 +201,38 @@
      "press": "jeollailbo.com",
      "publishedAt": "2026-12-17T02:32:00.000Z",
      "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820113"
+    }
+   ]
+  },
+  {
+   "keyword": "국민의힘 헌법재판소 최고위",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-17T01:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국민의힘, '조희대 탄핵' 민주당에 '정치 보복' 맞불",
+     "press": "sisaweek.com",
+     "publishedAt": "2026-12-17T02:28:00.000Z",
+     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239592"
+    },
+    {
+     "title": "국힘, 헌재 앞에서 최고위…\"탄핵이 민주당 단합대회냐\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-17T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004221281?sid=100"
+    },
+    {
+     "title": "국힘, 헌재 앞 최고위…“보복성 대법원장 탄핵, 하루빨리 기각해야”",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-17T02:10:00.000Z",
+     "link": "https://www.viva100.com/article/20261217500577"
     }
    ]
   },
@@ -236,45 +268,13 @@
      "link": "https://www.ziksir.com/news/articleView.html?idxno=157357"
     }
    ]
-  },
-  {
-   "keyword": "통합 대한항공 출범식",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 4,
-   "press": 5,
-   "firstArticleAt": "2026-12-17T01:56:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아시아나 품은 통합 대한항공 ‘비상’",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-17T02:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002738348?sid=101"
-    },
-    {
-     "title": "통합 대한항공 출범식 참석하는 조원태 회장",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-17T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014389528?sid=101"
-    },
-    {
-     "title": "통합 대한항공 출범식, 기념사하는 조원태 회장",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-17T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014389527?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1673,
-  "matched": 778,
-  "avgLeadMin": 832,
+  "flagged": 1672,
+  "matched": 776,
+  "avgLeadMin": 817,
   "recent": [
    {
     "keyword": "굿파트너 2",
