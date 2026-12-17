@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T21:21:14.846Z",
+ "builtAt": "2026-12-17T21:31:18.324Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 17,
  "candidates": [
   {
    "keyword": "한·페루 정상 회담",
@@ -16,18 +16,18 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 18,
+   "articles90": 19,
    "recent20": 4,
-   "press": 16,
-   "firstArticleAt": "2026-12-17T20:00:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-12-17T20:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李 \"페루와 방산협력, 잠수함 건조 성과로 이어지도록\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-17T21:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004221611?sid=100"
+     "title": "李 대통령 찾은 페루, 어떤 곳?…잉카 문명 잇는 태양제",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T21:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014391500?sid=103"
     },
     {
      "title": "李대통령, 트럼프와 골프 회동 성사될까...'겨울백악관'서 회담",
@@ -36,10 +36,42 @@
      "link": "https://n.news.naver.com/mnews/article/215/0001276645?sid=100"
     },
     {
-     "title": "한·페루, 공동선언·15건 문건 채택…“내년 동반자 강화 로드맵 마련...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-17T21:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003065161?sid=100"
+     "title": "李 \"페루와 방산협력, 잠수함 건조 성과로 이어지도록\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-17T21:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004221611?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "조선·페루 협력 확대",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-17T20:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "페루서 세일즈 외교‥\"방산·조선 협력 확대\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-17T21:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542940?sid=100"
+    },
+    {
+     "title": "李 \"페루와 방산협력, 잠수함 건조 성과로 이어지도록\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-17T21:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004221611?sid=100"
+    },
+    {
+     "title": "이 대통령 “페루, K-방산 남미 최대 파트너…FTA 성과 바탕 투자 확대”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-17T21:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012315774?sid=100"
     }
    ]
   },
@@ -48,13 +80,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 3,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-17T20:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美의회, 트럼프 거부권 무효화… 엡스타인 자료 추가 공개법 확정",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-17T21:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972187?sid=104"
+    },
     {
      "title": "'엡스타인 공개법' 통과‥트럼프 거부권 무력화",
      "press": "imnews.imbc.com",
@@ -66,12 +104,6 @@
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-17T21:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005858062?sid=104"
-    },
-    {
-     "title": "미 의회, 트럼프에 반기…'엡스타인 법' 거부권 무력화",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-17T21:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005457141?sid=104"
     }
    ]
   },
@@ -80,13 +112,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-17T20:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "목표 웃돈 인플레에 美 이어 EU도 금리 인상",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-17T21:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550081?sid=101"
+    },
     {
      "title": "유럽중앙은행, 올해 세 번째 금리 인상…예금금리 2.75%로",
      "press": "fnnews.com",
@@ -98,19 +136,13 @@
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-17T20:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005858053?sid=101"
-    },
-    {
-     "title": "ECB 올해 세 번째 금리 인상…예금금리 연 2.75%",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-17T20:22:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612180006?mtm_campaign=naver"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1485,
+  "flagged": 1486,
   "matched": 718,
   "avgLeadMin": 783,
   "recent": [
