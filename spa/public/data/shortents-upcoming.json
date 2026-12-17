@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T00:28:02.959Z",
+ "builtAt": "2026-12-17T00:38:05.843Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,15 +13,22 @@
   {
    "keyword": "이재명 대통령, 페루 간담회",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 45,
-   "recent20": 8,
+   "articles90": 46,
+   "recent20": 4,
    "press": 23,
    "firstArticleAt": "2026-12-16T23:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이재명 대통령, \"재외선거제 개선도 적극 추진\" [뉴시스Pic]",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T00:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014388771?sid=100"
+    },
     {
      "title": "李대통령, 페루 동포 만나 \"어디에 있든 존중받고 필요할 때 보호받도록...",
      "press": "polinews.co.kr",
@@ -33,12 +40,6 @@
      "press": "straightnews.co.kr",
      "publishedAt": "2026-12-17T00:24:00.000Z",
      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317902"
-    },
-    {
-     "title": "李대통령, 페루 동포 만나 “다음 선거까지 주권 행사하도록 최선”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-17T00:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002738158?sid=100"
     }
    ]
   },
@@ -49,29 +50,62 @@
     "nate"
    ],
    "articles90": 24,
-   "recent20": 6,
+   "recent20": 5,
    "press": 22,
-   "firstArticleAt": "2026-12-16T23:00:00.000Z",
+   "firstArticleAt": "2026-12-16T23:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령, 임웅순 외교부 장관 임명…한미 정상회담 배석 전망",
-     "press": "newstopkorea.com",
-     "publishedAt": "2026-12-17T00:24:00.000Z",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49769"
+     "title": "이 대통령, 임웅순 외교장관 임명안 재가…한미 정상회담 참석할 듯",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-17T00:36:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547423"
     },
     {
-     "title": "李 대통령, 임웅순 외교부 장관 임명 재가…한미 정상회담 합류",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-17T00:24:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174231"
+     "title": "李대통령, 임웅순 외교부장관 임명안 재가…한미 정상회담 참석 전망",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-17T00:34:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125406"
     },
     {
-     "title": "李대통령, 임웅순 외교부 장관 임명…지명 24일 만",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-17T00:18:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907062"
+     "title": "[속보] 임웅순 신임 외교부 장관, 임명 당일 미국행…한미정상회담 합류",
+     "press": "kado.net",
+     "publishedAt": "2026-12-17T00:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000217662?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 시진핑 북한 간략 논의",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-16T23:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프 \"첨단칩 아니면 中과 협력 의향…시진핑과 북한 논의\"",
+     "press": "konas.net",
+     "publishedAt": "2026-12-17T00:34:00.000Z",
+     "link": "https://www.konas.net/article/article.asp?idx=64872"
+    },
+    {
+     "title": "트럼프 \"시진핑과 北 문제 짧게 논의…반도체·AI 협력도 모색\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T00:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014388745?sid=104"
+    },
+    {
+     "title": "[월드앤이슈] 한미 정상, 마러라고서 만난다…시진핑 존재감 과시",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-17T00:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937141?sid=104"
     }
    ]
   },
@@ -80,10 +114,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-16T23:02:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-16T23:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,77 +142,50 @@
    ]
   },
   {
-   "keyword": "출근하는 김상환 헌재소장",
+   "keyword": "프랑스 15세 미만 SNS 금지",
    "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 10,
-   "press": 6,
-   "firstArticleAt": "2026-12-16T23:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "헌법재판소, 첫 전원재판부 평의...출근하는 김상환 헌재소장 [TF사진관...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-17T00:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000562551?sid=102"
-    },
-    {
-     "title": "[포토] 등청하는 김상환 헌법재판소장",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-17T00:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005857632?sid=102"
-    },
-    {
-     "title": "헌재로 들어가는 김상환 헌법재판소장",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-17T00:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003167402?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이현중",
-   "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-16T23:01:00.000Z",
+   "firstArticleAt": "2026-12-16T23:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"3점 성공률 45.6% 실화냐\" 이현중, NBA 30개 구단 단장 앞 선다… 하승...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-17T00:01:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/014/0005620578"
+     "title": "프랑스, 15세 미만 SNS 제한 추진…메타는 美서 하루 2시간 제한",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-17T00:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003497805?sid=101"
     },
     {
-     "title": "이현중, NBA 입성 마지막 수능…20일 'G리그 윈터 쇼케이스' 출격",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-16T23:09:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261217000086"
+     "title": "13세 미만은 ‘전면 금지’, 13~15세는 ‘부모 허락’…佛, 내년 4월 SNS ...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-16T23:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003709691?sid=104"
     },
     {
-     "title": "日도 감탄한 이현중의 한 마디 \"모든 일에는 이유가 있다\"→단단한 멘탈...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-16T23:01:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/108/0003495917"
+     "title": "프랑스 \"'15세 미만 SNS 제한 내년 4월 시행 목표\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-16T23:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983044?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1675,
-  "matched": 788,
-  "avgLeadMin": 820,
+  "flagged": 1666,
+  "matched": 784,
+  "avgLeadMin": 829,
   "recent": [
+   {
+    "keyword": "현대차 기아 세액공제 혜택",
+    "hitKeyword": "예체능 학원비 세액공제",
+    "hitAt": "2026-12-17T09:30:00+09:00",
+    "leadMin": 4178
+   },
    {
     "keyword": "트럼프 시진핑 북한 논의",
     "hitKeyword": "트럼프 시진핑 북한 논의",
@@ -232,12 +239,6 @@
     "hitKeyword": "러트닉 삼성 지분 반박",
     "hitAt": "2026-12-17T08:00:00+09:00",
     "leadMin": 83
-   },
-   {
-    "keyword": "러트닉 삼성 지분 요구",
-    "hitKeyword": "러트닉 삼성 지분 반박",
-    "hitAt": "2026-12-17T08:00:00+09:00",
-    "leadMin": 53
    }
   ]
  }
