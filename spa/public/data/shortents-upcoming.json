@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T21:51:26.031Z",
+ "builtAt": "2026-12-17T22:01:29.335Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "외국인 주식 순매도",
@@ -43,66 +43,34 @@
    ]
   },
   {
-   "keyword": "고려대 총회 탄핵 규탄",
+   "keyword": "고려대 총회 조희대 탄핵 규탄",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 23,
-   "recent20": 6,
-   "press": 20,
-   "firstArticleAt": "2026-12-17T20:25:00.000Z",
+   "articles90": 25,
+   "recent20": 5,
+   "press": 23,
+   "firstArticleAt": "2026-12-17T20:34:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "고려대 학생총회 2년만 개최…'曺탄핵 규탄' 새벽 채택",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-17T21:50:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=790684"
+     "title": "새벽을 깨운 고대 총학 2151명, 조희대 대법원장 탄핵소추 규탄 결의안...",
+     "press": "tournews21.com",
+     "publishedAt": "2026-12-17T21:58:00.000Z",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=150720"
     },
     {
-     "title": "민주당 \"설명 부족했다\" 대학생 달래기 나섰지만.. 고려대, 새벽 탄핵 규...",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-17T21:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000088247?sid=100"
+     "title": "고려대생 '탄핵 반대' 2166명, '찬성' 9명…새벽 학생총회서 ‘탄핵 규탄...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-17T21:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658130?sid=100"
     },
     {
-     "title": "2년 만에 열린 고려대 학생총회, \"조희대 탄핵소추 규탄\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-17T21:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009352169?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 대통령 페루 방문",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 35,
-   "recent20": 10,
-   "press": 16,
-   "firstArticleAt": "2026-12-17T20:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "金여사, 페루 한국어 말하기 대회서 “존댓말 고쳐가며 준비한 노력에 ...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-17T21:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003770748?sid=100"
-    },
-    {
-     "title": "연설하는 이재명 대통령",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-17T21:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016506719?sid=100"
-    },
-    {
-     "title": "페루 해군기지 방문한 이재명 대통령",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-17T21:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016506715?sid=100"
+     "title": "[YTN 실시간뉴스] 헌재 첫 평의…조희대 측, 소추권 남용검토",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-17T21:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002448493?sid=100"
     }
    ]
   },
@@ -111,72 +79,103 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-17T20:30:00.000Z",
+   "articles90": 16,
+   "recent20": 5,
+   "press": 15,
+   "firstArticleAt": "2026-12-17T20:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한·페루 \"함정 이어 상선 건조도 협력\"‥잠수함 공동생산 의향서 연장",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-17T21:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542948?sid=100"
+     "title": "한-페루 정상, 공동선언 채택...무역·광물 등 경제협력 확대",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-17T21:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142771?sid=100"
     },
     {
-     "title": "李 “페루 ‘아이니’와 韓 ‘품앗이’ 정신 바탕으로 협력”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-17T21:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184015?sid=100"
+     "title": "한-페루 방산·조선 협력 확대…HD현대, 잠수함·상선 공동건조 추진",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-17T21:56:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103448"
     },
     {
-     "title": "李 대통령 찾은 페루, 어떤 곳?…잉카 문명 잇는 태양제",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-17T21:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014391500?sid=103"
+     "title": "이 대통령 \"페루는 K-방산 남미 최대 파트너\"…양국 협력 전방위 확대",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-17T21:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000526155?sid=100"
     }
    ]
   },
   {
-   "keyword": "올해 세 번째 금리 인상",
+   "keyword": "올해 금리 인상",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-17T20:22:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-17T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "목표 웃돈 인플레에 美 이어 EU도 금리 인상",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-17T21:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550081?sid=101"
+     "title": "대출·세금 규제에 고금리까지…내년 서울 집값 상승세 꺾이나",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-17T21:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009352189?sid=101"
     },
     {
-     "title": "유럽중앙은행, 올해 세 번째 금리 인상…예금금리 2.75%로",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-17T21:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621173?sid=101"
+     "title": "ECB 올해 세번째 금리 인상…\"2029년에야 물가 목표 도달\"",
+     "press": "tfmedia.co.kr",
+     "publishedAt": "2026-12-17T21:52:00.000Z",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209852"
     },
     {
-     "title": "ECB, 금리 2.75%로 인상…\"물가 목표, 2029년에야 도달\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-17T20:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858053?sid=101"
+     "title": "40% 폭락한 금값…저가 매수 속 변수는 금리",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-17T21:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012315781?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 거부권 무력화",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-17T21:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 상·하원 의원 519명 중 6명만 트럼프 편… 의회, ‘엡스타인법’ 거...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-17T21:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001212474?sid=104"
+    },
+    {
+     "title": "미 의회, 트럼프 ‘엡스틴 법안 거부권’ 무력화…트럼프 2기 첫 사례",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-17T21:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002837449?sid=104"
+    },
+    {
+     "title": "'엡스타인 공개법' 통과‥트럼프 거부권 무력화",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-17T21:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542939?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1493,
-  "matched": 739,
-  "avgLeadMin": 930,
+  "flagged": 1490,
+  "matched": 735,
+  "avgLeadMin": 934,
   "recent": [
    {
     "keyword": "한준호 청문회 문자 인정",
