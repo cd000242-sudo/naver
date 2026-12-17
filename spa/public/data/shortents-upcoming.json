@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T19:00:24.334Z",
+ "builtAt": "2026-12-17T19:10:28.654Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "연구",
+   "keyword": "고려대 학생총회 개의",
    "sources": [
-    "google"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-17T17:31:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-17T18:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "차바이오텍 윤석환 상무, 클래리베이트 '세계 상위 1% 연구자' 선정",
-     "press": "thefirstmedia.net",
-     "publishedAt": "2026-12-17T18:56:00.000Z",
-     "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216813"
+     "title": "고려대 학생총회 2년 만에 개의...'조희대 탄핵 규탄' 결의",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-17T19:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002448473?sid=102"
     },
     {
-     "title": "차바이오텍 윤석환, '세계 상위 1%' 연구자 선정…AI 바이오 키운다",
-     "press": "apnews.kr",
-     "publishedAt": "2026-12-17T18:30:00.000Z",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054306"
+     "title": "고려대, 대학가 첫 학생총회…'조희대 대법원장 탄핵 규탄안' 가결(종합...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-17T19:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009351996?sid=102"
     },
     {
-     "title": "\"불 만나면 물 터뜨려 산불 막는다\"… 13개월 연구로 '자가소화 씨앗캡...",
-     "press": "woodkorea.co.kr",
-     "publishedAt": "2026-12-17T18:12:00.000Z",
-     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93270"
+     "title": "고려대 학생총회서 밤샘 토론 끝 '대법원장 탄핵 규탄안' 가결(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T18:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014391343?sid=102"
     }
    ]
   },
   {
-   "keyword": "고려대 학생총회 개의 탄핵 논의",
+   "keyword": "이재명, 페루 대통령과 악수",
    "sources": [
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-17T17:31:00.000Z",
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-17T18:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "고려대 학생총회서 '曺 탄핵 규탄' 의결…계엄 후 2년 만 개최",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-17T18:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937472?sid=102"
+     "title": "악수하는 한-페루 정상",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T19:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014391372?sid=100"
     },
     {
-     "title": "[속보] 고려대 학생총회, ‘조희대 탄핵 규탄 결의안’ 가결…찬성 98.4...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-17T18:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002837433?sid=102"
+     "title": "악수하는 이재명 대통령과 게이코 후지모리 페루 대통령",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T19:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014391369?sid=100"
     },
     {
-     "title": "고려대 학생총회 밤샘 토론 끝 '조희대 탄핵안 통과 규탄 결의안' 가결",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-17T18:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009351961?sid=102"
+     "title": "韓·페루, 방산 넘어 조선·핵심광물 협력 확대…FTA 고위급 채널 재가동...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-17T19:00:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450206"
     }
    ]
   }
