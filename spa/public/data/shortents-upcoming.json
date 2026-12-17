@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T19:50:42.802Z",
+ "builtAt": "2026-12-17T20:00:46.003Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 69,
-   "recent20": 9,
-   "press": 28,
-   "firstArticleAt": "2026-12-17T18:21:00.000Z",
+   "articles90": 65,
+   "recent20": 4,
+   "press": 26,
+   "firstArticleAt": "2026-12-17T18:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "페루 육해공 누비는 K방산… 광물·철도 등 경제협력 확대",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-17T20:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621164?sid=100"
+    },
     {
      "title": "李대통령 \"페루, K방산 남미 최대 파트너…잠수함 공동건조 관심·지원...",
      "press": "view.asiae.co.kr",
@@ -33,33 +39,26 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-17T19:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000937475?sid=104"
-    },
-    {
-     "title": "이 대통령 \"한·페루 교역 확대…방산·조선 협력도 강화\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-17T19:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937476?sid=104"
     }
    ]
   },
   {
    "keyword": "고려대 학생총회 개의",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-17T18:24:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-17T18:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
      "title": "고려대 학생총회 2년 만에 개의...'조희대 탄핵 규탄' 결의",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-17T19:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002448473?sid=102"
+     "publishedAt": "2026-12-17T19:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002448476?sid=102"
     },
     {
      "title": "고려대, 대학가 첫 학생총회…'조희대 대법원장 탄핵 규탄안' 가결(종합...",
