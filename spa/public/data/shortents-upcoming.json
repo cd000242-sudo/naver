@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T03:49:43.371Z",
+ "builtAt": "2026-12-17T03:59:46.521Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,47 +11,15 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "폭언 계열사 대표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 40,
-   "recent20": 2,
-   "press": 39,
-   "firstArticleAt": "2026-12-17T02:21:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "GC녹십자, 계열사 대표 해임…그룹 차원 조직문화 개선 속도",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-17T03:36:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317932"
-    },
-    {
-     "title": "[단독] '직원 폭언 의혹' GC녹십자MS 대표, 직무정지 이어 경찰 고발",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-17T03:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005620784?sid=102"
-    },
-    {
-     "title": "GC녹십자MS 김연근 대표 '직원 폭언 논란' 사흘 만에 해임",
-     "press": "medigatenews.com",
-     "publishedAt": "2026-12-17T03:29:00.000Z",
-     "link": "https://www.medigatenews.com/news/2864287730"
-    }
-   ]
-  },
-  {
    "keyword": "한준호 행안부 장관",
    "sources": [
     "nate"
    ],
-   "articles90": 36,
-   "recent20": 3,
-   "press": 31,
-   "firstArticleAt": "2026-12-17T02:22:00.000Z",
-   "exclusive": true,
+   "articles90": 28,
+   "recent20": 1,
+   "press": 26,
+   "firstArticleAt": "2026-12-17T02:31:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -80,30 +48,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 24,
-   "recent20": 7,
-   "press": 23,
-   "firstArticleAt": "2026-12-17T02:58:00.000Z",
+   "articles90": 25,
+   "recent20": 8,
+   "press": 25,
+   "firstArticleAt": "2026-12-17T03:03:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "원광대병원 김학렬 교수, 폐암 세포 사멸 복합 조절 기전 규명",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-17T03:44:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096429"
+     "title": "김기재 당진시장, 지방정부회의서 당진전통시장 아케이드 조성사업 지원...",
+     "press": "newstown.co.kr",
+     "publishedAt": "2026-12-17T03:53:00.000Z",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=725939"
     },
     {
-     "title": "'임직원 폭언 논란' 김연근 대표 결국 해임…GC그룹, 조직문화 전면 점...",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-17T03:42:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632273"
+     "title": "김정관, 美러트닉 만나…\"기존 합의에 따른 관세 수준 존중해야\"",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-17T03:52:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907127"
     },
     {
-     "title": "남양주시, 도시재생 전문가 김정후 교수 정책자문관으로 위촉",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-17T03:42:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261217000338"
+     "title": "이재명은 '이지용', 김혜경은 '김희영'…美 G20 만찬서 또 의전 논란",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-17T03:50:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331966"
     }
    ]
   },
@@ -113,13 +81,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 26,
+   "articles90": 19,
    "recent20": 3,
-   "press": 21,
-   "firstArticleAt": "2026-12-17T02:20:00.000Z",
+   "press": 18,
+   "firstArticleAt": "2026-12-17T02:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'조작기소 특검법' 검사들 연이어 헌법소원…\"유례없는 위헌법\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-17T03:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411222?sid=102"
+    },
     {
      "title": "박상용, 면직 첫날 '조작기소 특검법' 헌법소원…최재형 전 감사원장이...",
      "press": "thepublic.kr",
@@ -131,12 +105,38 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-17T03:43:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009350736?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "건설업 매출 감소",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 18,
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2026-12-17T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "지난해 건설업 매출 49조 줄고 종사자 16만명 감소…26년 만에 최대 감소...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-17T03:52:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261217000699"
     },
     {
-     "title": "박상용 전 검사, '조작기소 특검법' 헌법소원 청구",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-17T03:38:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231282"
+     "title": "건설산업 49조원 증발·일자리 16만개 감소…외환위기 여파 이후 최악의...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-17T03:48:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852486"
+    },
+    {
+     "title": "[속보]외환위기 이후 최악...작년 건설업 매출 49조 급감",
+     "press": "magazine.hankyung.com",
+     "publishedAt": "2026-12-17T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/050/0000114636?sid=101"
     }
    ]
   },
@@ -145,10 +145,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-17T02:20:00.000Z",
+   "articles90": 19,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-17T02:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -173,66 +173,34 @@
    ]
   },
   {
-   "keyword": "건설업 매출 감소",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-17T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "건설산업 49조원 증발·일자리 16만개 감소…외환위기 여파 이후 최악의...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-17T03:48:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852486"
-    },
-    {
-     "title": "[속보]외환위기 이후 최악...작년 건설업 매출 49조 급감",
-     "press": "magazine.hankyung.com",
-     "publishedAt": "2026-12-17T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/050/0000114636?sid=101"
-    },
-    {
-     "title": "작년 건설업 매출 49조원 급감…외환위기 이후 최대 폭 감소",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-17T03:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003167582?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "수능 부정행위 처분",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-17T02:20:00.000Z",
+   "articles90": 13,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-17T02:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "수능 스마트기기 부정행위 6명, 10년간 응시 자격 박탈",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-17T03:58:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97072"
+    },
+    {
+     "title": "올해 수능 중대 부정행위자 6명…수능·대학별 고사 '10년 응시 제한'",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-17T03:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144540?sid=102"
+    },
     {
      "title": "수능 스마트기기 부정행위 6명 향후 10년 응시 제한",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-17T03:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002448103?sid=102"
-    },
-    {
-     "title": "'스마트기기' 수능 부정행위 6명, 10년간 응시 박탈",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-17T03:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542779?sid=102"
-    },
-    {
-     "title": "'스마트기기' 쓴 수험생 6명, 10년간 수능 못 본다…응시 자격 박탈",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-17T03:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000526022?sid=102"
     }
    ]
   },
@@ -241,10 +209,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-17T02:26:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-17T02:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -274,37 +242,37 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-17T02:20:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-17T02:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김남지, 암 투병 남편에게 바치는 노래 '당신이 나의 행복'",
+     "press": "thereport.co.kr",
+     "publishedAt": "2026-12-17T03:54:00.000Z",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94452"
+    },
+    {
+     "title": "“천생연분”이 따로 없네…차정원, 남편 하정우 따라 “출근” 근황",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-17T03:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004133963"
+    },
     {
      "title": "'인간극장' 김선근 아내 윤미 씨, 남편과 두 아이가 준비한 깜짝 영상편...",
      "press": "topstarnews.net",
      "publishedAt": "2026-12-17T03:12:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16302993"
-    },
-    {
-     "title": "中 인플루언서 차오황룽, 폭력 전남편에 25만 위안 주고 이혼…방송 바...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-17T03:06:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1184068"
-    },
-    {
-     "title": "서인영, 예비 남편과 신혼집 비용 반반…\"혼인신고도 마쳤다\"",
-     "press": "gpkorea.com",
-     "publishedAt": "2026-12-17T02:48:00.000Z",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149744"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1670,
+  "flagged": 1669,
   "matched": 777,
   "avgLeadMin": 811,
   "recent": [
