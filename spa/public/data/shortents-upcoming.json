@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T17:19:48.301Z",
+ "builtAt": "2026-12-17T17:29:51.392Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,16 +8,16 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "고려대 학생총회 개의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 2,
-   "press": 20,
+   "articles90": 22,
+   "recent20": 1,
+   "press": 19,
    "firstArticleAt": "2026-12-17T16:06:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -43,14 +43,46 @@
    ]
   },
   {
+   "keyword": "이재명, 페루 대통령과 악수",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-17T16:05:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령 “K-방산, 페루 안보·방위산업 기여 기대…조선·항공 호혜적...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-17T17:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012315750?sid=100"
+    },
+    {
+     "title": "악수하는 이재명 대통령과 게이코 후지모리 페루 대통령",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T17:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014391323?sid=100"
+    },
+    {
+     "title": "페루 대통령 만난 이재명 대통령",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-17T17:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016506555?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "트럼프 엡스타인 거부권",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-17T15:50:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-17T16:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -77,7 +109,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1479,
+  "flagged": 1480,
   "matched": 714,
   "avgLeadMin": 779,
   "recent": [
