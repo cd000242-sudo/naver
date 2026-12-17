@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T20:20:53.434Z",
+ "builtAt": "2026-12-17T20:30:56.668Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "한·페루 정상 회담",
@@ -16,13 +16,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 38,
+   "articles90": 34,
    "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-17T18:51:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-17T19:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한·페루 정상회담…\"방산·조선 중장기 협력\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-17T20:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937490?sid=100"
+    },
     {
      "title": "후지모리 \"2027년 목표 한-페루 포괄적전략동반관계 강화 로드맵\"",
      "press": "news.sbs.co.kr",
@@ -34,45 +40,38 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-17T20:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001411372?sid=100"
-    },
-    {
-     "title": "한국-페루, 잠수함 공동개발·아연 공급…방산·핵심광물 협력확대",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-17T20:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411371?sid=100"
     }
    ]
   },
   {
-   "keyword": "발언하는 이재명 대통령",
+   "keyword": "고려대 학생총회 개의",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-17T18:59:00.000Z",
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-17T19:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 \"페루, 아시아와 남미 잇는 전략적 중심지…조선·항공 협력 확...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-17T19:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858049?sid=100"
+     "title": "[속보] 고려대 학생총회 극적 개의… ‘탄핵 규탄 결의’ 새벽 채택",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-17T20:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001892064?sid=102"
     },
     {
-     "title": "발언하는 게이코 후지모리 페루 대통령",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-17T19:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014391366?sid=100"
+     "title": "고려대 학생총회 2년 만에 개의...'조희대 탄핵 규탄' 결의",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-17T19:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002448476?sid=102"
     },
     {
-     "title": "발언하는 이재명 대통령",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-17T18:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014391364?sid=100"
+     "title": "고려대, 대학가 첫 학생총회…'조희대 대법원장 탄핵 규탄안' 가결(종합...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-17T19:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009351996?sid=102"
     }
    ]
   }
