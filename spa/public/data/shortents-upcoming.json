@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T15:08:57.369Z",
+ "builtAt": "2026-12-17T15:19:00.622Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "영국 기준금리 동결",
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-17T13:45:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-17T13:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -71,6 +71,38 @@
      "press": "donga.com",
      "publishedAt": "2026-12-17T14:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003770638?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "연구",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 4,
+   "press": 4,
+   "firstArticleAt": "2026-12-17T15:00:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "“AI 시대, 대학은 사회적 부 창출해야…연구 넘어 창업 키울 것”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-17T15:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573486?sid=101"
+    },
+    {
+     "title": "박상진 의사의 독립정신, 판소리로 되살리다...엄영진 국악연구회 '만리...",
+     "press": "ksilbo.co.kr",
+     "publishedAt": "2026-12-17T15:04:00.000Z",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075534"
+    },
+    {
+     "title": "경북도, 한국로봇융합연구원 본원 이전·신축…포항 로봇산업 거점 조성",
+     "press": "eroun.net",
+     "publishedAt": "2026-12-17T15:02:00.000Z",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=99392"
     }
    ]
   },
@@ -112,12 +144,18 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-17T13:40:00.000Z",
+   "firstArticleAt": "2026-12-17T14:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "금융위, 22일 5대 금융지주·은행 소집…잇단 해킹 사고 점검",
+     "press": "delighti.co.kr",
+     "publishedAt": "2026-12-17T15:16:00.000Z",
+     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=127012"
+    },
     {
      "title": "\"4대 시중은행 모두 털렸다\"… 금융위, '해킹 비상'에 5대 지주·은행 소...",
      "press": "ikbc.co.kr",
@@ -129,19 +167,13 @@
      "press": "livebiz.today",
      "publishedAt": "2026-12-17T14:16:00.000Z",
      "link": "https://www.livebiz.today/news/articleView.html?idxno=207777"
-    },
-    {
-     "title": "금융위, 잇따른 은행권 해킹에 5대 금융지주·은행 소집…보안 대책 재...",
-     "press": "dailysecu.com",
-     "publishedAt": "2026-12-17T13:40:00.000Z",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210322"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1478,
+  "flagged": 1479,
   "matched": 722,
   "avgLeadMin": 781,
   "recent": [
