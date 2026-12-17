@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T02:39:13.465Z",
+ "builtAt": "2026-12-17T02:49:16.542Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,131 +13,97 @@
   {
    "keyword": "한국은행 지방이전 반대",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 68,
-   "recent20": 18,
+   "articles90": 70,
+   "recent20": 13,
    "press": 47,
-   "firstArticleAt": "2026-12-17T01:34:00.000Z",
+   "firstArticleAt": "2026-12-17T01:43:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "한은 지방 이전 갈등 격화…노조, 파업 찬반 투표 추진",
-     "press": "newsfc.co.kr",
-     "publishedAt": "2026-12-17T02:36:00.000Z",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83249"
+     "title": "[한은 지방이전 반발] 신현송 총재·노조 이어 부서장들도 “즉각 중단...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-17T02:48:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=20261217110833914bb91c46fcd_1"
     },
     {
-     "title": "한은 부서장들도 '지방 이전' 집단 반발…\"선 넘었다 생각 안해\"",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-17T02:34:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324569&inflow=N"
+     "title": "'지방 이전설' 한은 반발에 與 공개 비판…\"완전히 선 넘어\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-17T02:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144534?sid=100"
     },
     {
-     "title": "한은 지방 이전 놓고 정부와 대립 격화…노조는 파업 카드 꺼냈다",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-17T02:34:00.000Z",
-     "link": "https://www.viva100.com/article/20261217500637"
-    }
-   ]
-  },
-  {
-   "keyword": "박상용, 조작기소 헌법소원",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 75,
-   "recent20": 10,
-   "press": 27,
-   "firstArticleAt": "2026-12-17T01:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박상용 전 검사, 면직 첫날 헌법소원…조작기소 특검법 위헌 논쟁으로",
-     "press": "newswhoplus.com",
-     "publishedAt": "2026-12-17T02:38:00.000Z",
-     "link": "https://www.newswhoplus.com/news/articleView.html?idxno=77357"
-    },
-    {
-     "title": "박상용, 조작기소 특검법 헌법소원…“끝까지 싸울 것”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-17T02:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015922?sid=102"
-    },
-    {
-     "title": "박상용, ‘조작기소 특검법’ 헌법소원…“집권세력 몽둥이”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-17T02:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001891852?sid=102"
+     "title": "‘지방 이전설’에 한은 노조, 파업 카드까지",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-17T02:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002738373?sid=101"
     }
    ]
   },
   {
    "keyword": "통합 항공 출범 기념식",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 67,
-   "recent20": 36,
-   "press": 24,
-   "firstArticleAt": "2026-12-17T02:00:00.000Z",
+   "articles90": 68,
+   "recent20": 30,
+   "press": 26,
+   "firstArticleAt": "2026-12-17T02:06:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "통합 대한항공 출범을 기념하며",
+     "title": "새롭게 열린 통합 대한항공 시대",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-17T02:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016505030?sid=102"
+     "publishedAt": "2026-12-17T02:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016505063?sid=102"
     },
     {
-     "title": "통합 대한항공 출범 기념식장 향하는 조원태 회장",
+     "title": "통합 대한항공, 부스트 온!",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-17T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016505028?sid=102"
+     "publishedAt": "2026-12-17T02:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016505061?sid=102"
     },
     {
-     "title": "'통합 대한항공' 출범, 조원태 \"대한민국 항공산업 발전에 책임 다할 것...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-17T02:36:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454702"
+     "title": "대한항공·아시아나 통합 출범…\"글로벌 네트워크 항공사 도약\"",
+     "press": "cnbizm.com",
+     "publishedAt": "2026-12-17T02:44:00.000Z",
+     "link": "https://www.cnbizm.com/news/articleView.html?idxno=325159"
     }
    ]
   },
   {
-   "keyword": "한준호 장관 취임사",
+   "keyword": "한준호 장관 취임식",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 32,
-   "recent20": 5,
-   "press": 24,
-   "firstArticleAt": "2026-12-17T01:10:00.000Z",
+   "articles90": 70,
+   "recent20": 7,
+   "press": 26,
+   "firstArticleAt": "2026-12-17T01:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 \"국민 일상 속 시급한 과제 100일 내 해결\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-17T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016505025?sid=100"
+     "title": "한준호 \"국민 일상 밀접한 과제 100일 이내 해결\"",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-17T02:48:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107369"
     },
     {
-     "title": "임명 재가 사흘 만에 열린 행안장관 취임식… ‘믿음’ ‘책임’ 강조한...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-17T02:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001212295?sid=102"
+     "title": "한준호 행안장관, '100일의 약속' 내놔...국민불신 털어낼까",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-17T02:46:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=790539"
     },
     {
-     "title": "'100일의 약속' 내놓은 한준호 행안장관…성과로 신뢰 회복할까",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-17T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016504989?sid=100"
+     "title": "한준호, 장관 취임 일성 “100일 내 민생과제 집중 해결”…2차 세종 이...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-17T02:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003709778?sid=101"
     }
    ]
   },
@@ -146,30 +112,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 52,
-   "recent20": 20,
-   "press": 16,
+   "articles90": 57,
+   "recent20": 7,
+   "press": 18,
    "firstArticleAt": "2026-12-17T01:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"국민의힘 참석하라\"…합참의장 인사청문회 오후로 연기",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-17T02:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000562689?sid=100"
+     "title": "'국민의힘 보이콧'에 합참의장 청문회 차질‥진성준 \"매우 유감\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-17T02:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542764?sid=100"
     },
     {
-     "title": "국힘 보이콧에 중단된 합참의장 후보자 인사청문회···與 \"내란 정당 ...",
-     "press": "todaykorea.co.kr",
-     "publishedAt": "2026-12-17T02:30:00.000Z",
-     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410512"
+     "title": "[헤럴드pic] 인사청문회 정회 후 이석하는 김규하 합참의장 후보자",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-17T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002738362?sid=100"
     },
     {
-     "title": "국힘 불참 속 합참의장 인사청문회 정회...오후로 연기",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-17T02:27:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261217000672"
+     "title": "[헤럴드pic] 합참의장 인사청문회 불참한 국민의힘",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-17T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002738361?sid=100"
     }
    ]
   },
@@ -178,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-17T01:11:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-17T01:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -206,50 +172,24 @@
    ]
   },
   {
-   "keyword": "허철훈 전 중앙선관위 사무총장",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-17T01:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'활동비 부당지급' 허철훈 전 중앙선관위 사무총장 피의자 조사 출석",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-17T02:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000164205?sid=102"
-    },
-    {
-     "title": "선관위 특검, '활동비 부당 지급 의혹' 허철훈 前사무총장 피의자 소환",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-17T02:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005857763?sid=102"
-    },
-    {
-     "title": "허철훈 전 선관위 사무총장 피의자 조사…취재진 질문엔 침묵",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-17T02:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937191?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "택시",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 7,
+   "articles90": 9,
+   "recent20": 3,
+   "press": 8,
    "firstArticleAt": "2026-12-17T01:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "로보택시와 무인배송, 광산 운송까지, 중국 자율주행 기술 상용화 잰걸...",
+     "press": "dream.kotra.or.kr",
+     "publishedAt": "2026-12-17T02:38:00.000Z",
+     "link": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=80&CONTENTS_NO=2&bbsGbn=242&bbsSn=242&pNttSn=245848"
+    },
     {
      "title": "'무주사랑카드'로 택시요금 결제…지역화폐 사용처 확대",
      "press": "tournews21.com",
@@ -261,12 +201,6 @@
      "press": "jeollailbo.com",
      "publishedAt": "2026-12-17T02:32:00.000Z",
      "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820113"
-    },
-    {
-     "title": "남원 청소년들 \"원서비 바우처·안전귀가 택시비 지원을\"",
-     "press": "jeollailbo.com",
-     "publishedAt": "2026-12-17T02:10:00.000Z",
-     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820108"
     }
    ]
   },
@@ -276,13 +210,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 1,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-17T01:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "「M포토」 발언하는 한병도 더불어민주당 원내대표",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-17T02:44:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74518"
+    },
     {
      "title": "대학-도시 발언하는 한병도 원내대표",
      "press": "news1.kr",
@@ -294,21 +234,47 @@
      "press": "ziksir.com",
      "publishedAt": "2026-12-17T02:16:00.000Z",
      "link": "https://www.ziksir.com/news/articleView.html?idxno=157357"
+    }
+   ]
+  },
+  {
+   "keyword": "통합 대한항공 출범식",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 4,
+   "press": 5,
+   "firstArticleAt": "2026-12-17T01:56:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "아시아나 품은 통합 대한항공 ‘비상’",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-17T02:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002738348?sid=101"
     },
     {
-     "title": "한병도 더불어민주당 원내대표, 1030 청년정책단 '대학-도시' 세미나 발...",
+     "title": "통합 대한항공 출범식 참석하는 조원태 회장",
      "press": "newsis.com",
-     "publishedAt": "2026-12-17T02:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014389381?sid=100"
+     "publishedAt": "2026-12-17T02:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014389528?sid=101"
+    },
+    {
+     "title": "통합 대한항공 출범식, 기념사하는 조원태 회장",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T02:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014389527?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1676,
-  "matched": 781,
-  "avgLeadMin": 837,
+  "flagged": 1673,
+  "matched": 778,
+  "avgLeadMin": 832,
   "recent": [
    {
     "keyword": "굿파트너 2",
