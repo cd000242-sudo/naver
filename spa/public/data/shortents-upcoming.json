@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T23:11:55.663Z",
+ "builtAt": "2026-12-17T23:21:59.867Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,23 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "고려대 총회, 조희대 탄핵 규탄",
+   "keyword": "고려대 학생총회 규탄",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 40,
-   "recent20": 8,
-   "press": 34,
-   "firstArticleAt": "2026-12-17T21:43:00.000Z",
+   "articles90": 37,
+   "recent20": 4,
+   "press": 33,
+   "firstArticleAt": "2026-12-17T21:58:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "고려대 학생총회, 대법원장 탄핵소추 규탄 결의…98.4% 찬성",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-17T23:20:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125686"
+    },
     {
      "title": "고려대 새벽까지 이어진 학생총회...찬성 98%로 대법원장 탄핵소추 규탄...",
      "press": "tjb.co.kr",
@@ -33,76 +39,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-17T23:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014391618?sid=100"
-    },
-    {
-     "title": "고려대 학생총회, 조희대 대법원장 탄핵 규탄 결의",
-     "press": "newsfreezone.co.kr",
-     "publishedAt": "2026-12-17T23:04:00.000Z",
-     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725070"
-    }
-   ]
-  },
-  {
-   "keyword": "후지모리 페루 대통령",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 53,
-   "recent20": 12,
-   "press": 30,
-   "firstArticleAt": "2026-12-17T21:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령, 페루 해군기지 방문...HD현대 잠수함 수출 지원사격",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-17T23:10:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74557"
-    },
-    {
-     "title": "정기선 \"페루, 중남미 조선·방산 거점으로\"…HD현대 글로벌 영토 확장",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-17T23:10:00.000Z",
-     "link": "https://www.ajunews.com/view/20261218075453843"
-    },
-    {
-     "title": "李 “바다 지키는 힘은 배 만드는 힘”…페루서 K조선 세일즈",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-17T23:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004694168?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "국제유가 급등",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 26,
-   "recent20": 3,
-   "press": 23,
-   "firstArticleAt": "2026-12-17T21:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국제유가 4% 급등…이란 유조선 공격 확대에 공급 우려",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-17T23:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000563000?sid=104"
-    },
-    {
-     "title": "[마켓무버]뉴욕증시, 엔비디아 대중 수출 기대에 일제히 급등…나스닥 ...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-17T23:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006427396?sid=101"
-    },
-    {
-     "title": "AI 반도체주 급등에 뉴욕증시 랠리…나스닥 4.14%↑",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-17T22:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658156?sid=104"
     }
    ]
   },
@@ -111,78 +47,115 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 35,
-   "recent20": 10,
-   "press": 22,
-   "firstArticleAt": "2026-12-17T21:44:00.000Z",
+   "articles90": 40,
+   "recent20": 14,
+   "press": 25,
+   "firstArticleAt": "2026-12-17T21:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 페루 해군기지 방문...HD현대 잠수함 수출 지원사격",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-17T23:10:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74557"
+     "title": "이 대통령 \"HD현대-페루 해군조선소 공동건조 상륙지원함 인도…양국 우...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T23:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014391628?sid=100"
     },
     {
-     "title": "정기선 \"페루, 중남미 조선·방산 거점으로\"…HD현대 글로벌 영토 확장",
+     "title": "[종합] 李대통령, 페루서 韓잠수함 세일즈…\"바다 지키는 힘, 배 만드는...",
      "press": "ajunews.com",
-     "publishedAt": "2026-12-17T23:10:00.000Z",
-     "link": "https://www.ajunews.com/view/20261218075453843"
+     "publishedAt": "2026-12-17T23:14:00.000Z",
+     "link": "https://www.ajunews.com/view/20261218081047878"
     },
     {
-     "title": "페루 해군기지 찾은 李대통령 \"잠수함 공동건조 지원할 것\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-17T23:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550104?sid=101"
+     "title": "방산 수주를 조선 진출로…한·페루, 협력 실무그룹 만든다",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T23:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014391624?sid=101"
     }
    ]
   },
   {
-   "keyword": "한·페루 정상 회담",
+   "keyword": "국제유가 급등",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 6,
-   "press": 21,
-   "firstArticleAt": "2026-12-17T21:42:00.000Z",
+   "articles90": 20,
+   "recent20": 4,
+   "press": 19,
+   "firstArticleAt": "2026-12-17T21:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李 “바다 지키는 힘은 배 만드는 힘”…페루서 K조선 세일즈",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-17T23:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004694168?sid=100"
+     "title": "러트닉 옹호에 엔비디아 급등...나스닥 4.14%↑ [뉴욕증시]",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-17T23:20:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032653"
     },
     {
-     "title": "李 “한국 조선기술이 페루 해군 발전시킬 것”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-17T23:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016130?sid=100"
+     "title": "[뉴욕증시] AI 투자 불안 완화에 반도체주 급등…나스닥 4.14%↑",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-17T23:14:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096579"
     },
     {
-     "title": "한-페루 정상회담 \"방산-조선-핵심광물 협력 강화\"",
-     "press": "viewsnnews.com",
+     "title": "국제유가 4% 급등…이란 유조선 공격 확대에 공급 우려",
+     "press": "news.tf.co.kr",
      "publishedAt": "2026-12-17T23:02:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240453"
+     "link": "https://n.news.naver.com/mnews/article/629/0000563000?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "뉴욕증시 나스닥 4.1%",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 17,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-17T21:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴욕증시, AI 반도체주 급등에 2일 연속 ' 랠리'...나스닥 4.1% 상승",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-17T23:18:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328543/?sc=Naver"
+    },
+    {
+     "title": "뉴욕증시, AI 반도체주 상승에 이틀 연속 급등",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-17T23:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004221624?sid=104"
+    },
+    {
+     "title": "[굿모닝! 글로벌 뉴욕증시] 삼성·마이크론·TSMC '초대형 투자'…반도체...",
+     "press": "newsquest.co.kr",
+     "publishedAt": "2026-12-17T22:56:00.000Z",
+     "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307375"
     }
    ]
   },
   {
    "keyword": "트럼프 거부권 무력화",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-17T21:44:00.000Z",
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-17T21:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 '엡스타인 법안' 거부권…공화당 장악 하원 반나절 만에 무력화",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-17T23:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658164?sid=104"
+    },
     {
      "title": "미국인 75% \"정부가 엡스타인 사건 은폐\"…트럼프 대응 지지 21%",
      "press": "news1.kr",
@@ -194,44 +167,38 @@
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-17T22:40:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1184263"
-    },
-    {
-     "title": "美 의회, ‘엡스타인 문건 공개법’ 재가결…트럼프 거부권 무력화",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-17T22:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000371164?sid=104"
     }
    ]
   },
   {
-   "keyword": "앨리스 황 곧 기소",
+   "keyword": "정기선 HD현대 회장",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-17T21:50:00.000Z",
+   "articles90": 7,
+   "recent20": 4,
+   "press": 6,
+   "firstArticleAt": "2026-12-17T21:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미 상무장관 \"삼성 지분 요구는 가짜뉴스…젠슨 황 기소 안 돼\"",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-17T22:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983198?sid=104"
+     "title": "이재용 삼성전자 회장, 구직자·직장인이 꼽은 올해의 리더 1위",
+     "press": "beyondpost.co.kr",
+     "publishedAt": "2026-12-17T23:20:00.000Z",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=20261218081702948046a9e4dd7f_30"
     },
     {
-     "title": "러트닉 \"젠슨 황 기소 안 돼‥트럼프 엔비디아 주주인지 몰랐다\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-17T22:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542968?sid=104"
+     "title": "이 대통령 \"HD현대-페루 해군조선소 공동건조 상륙지원함 인도…양국 우...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T23:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014391628?sid=100"
     },
     {
-     "title": "러트닉 \"앨리스 황, 매우 조만간 기소될 것\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-17T21:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658129?sid=104"
+     "title": "李대통령, 페루 해군기지 방문...HD현대 잠수함 수출 지원사격",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-17T23:10:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74557"
     }
    ]
   },
@@ -271,9 +238,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1490,
-  "matched": 733,
-  "avgLeadMin": 922,
+  "flagged": 1491,
+  "matched": 732,
+  "avgLeadMin": 920,
   "recent": [
    {
     "keyword": "차정원 하정우 결혼 후 이야기",
