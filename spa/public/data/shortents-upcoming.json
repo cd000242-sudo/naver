@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T23:32:03.648Z",
+ "builtAt": "2026-12-17T23:42:07.689Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,60 +11,60 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "고려대 학생총회 규탄",
+   "keyword": "고려대 총회 탄핵 규탄",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 35,
-   "recent20": 4,
-   "press": 31,
-   "firstArticleAt": "2026-12-17T22:04:00.000Z",
+   "articles90": 36,
+   "recent20": 9,
+   "press": 32,
+   "firstArticleAt": "2026-12-17T22:18:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "野, 고대 학생총회 '조희대 탄핵 규탄' 가결에 \"들불로 번질 것\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-17T23:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009352291?sid=100"
+     "title": "고려대 학생총회 밤샘 토론 끝 '조희대 탄핵소추 규탄안' 가결",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-17T23:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005457164?sid=102"
     },
     {
-     "title": "고려대, 2년만에 학생총회…'曺탄핵 규탄' 채택",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-17T23:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937540?sid=102"
+     "title": "고려대 학생총회, '대법원장 탄핵 규탄' 결의... 대학가 탄핵 반발 확산...",
+     "press": "lawtv.kr",
+     "publishedAt": "2026-12-17T23:36:00.000Z",
+     "link": "https://www.lawtv.kr/news/articleView.html?idxno=61757"
     },
     {
-     "title": "고려대, '대법원장 탄핵 규탄' 2,166표 압도적 가결… 대학가 파장 주목",
-     "press": "fntoday.co.kr",
-     "publishedAt": "2026-12-17T23:24:00.000Z",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=408870"
+     "title": "한동훈 “계엄과 조희대 탄핵, 민주공화정 파괴라는 고려대 학생들에 적...",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-12-17T23:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000054132?sid=100"
     }
    ]
   },
   {
-   "keyword": "이재명, 페루 해군기지 방문",
+   "keyword": "해군기지 방문 이재명 대통령",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 32,
-   "recent20": 8,
-   "press": 26,
-   "firstArticleAt": "2026-12-17T22:13:00.000Z",
+   "articles90": 20,
+   "recent20": 2,
+   "press": 20,
+   "firstArticleAt": "2026-12-17T22:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "페루 해군기지 찾은 李대통령 \"잠수함 공동 건조 지원 아끼지 않겠다\"",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-17T23:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123884?sid=100"
+    },
     {
      "title": "李대통령, 페루 해군기지서 K-방산 세일즈…2조원 잠수함 수주 힘 실어",
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-17T23:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002738711?sid=100"
-    },
-    {
-     "title": "한-페루, 조선산업 협력 강화… 중남미 시장 진출 거점 마련",
-     "press": "e-platform.net",
-     "publishedAt": "2026-12-17T23:22:00.000Z",
-     "link": "http://www.e-platform.net/news/articleView.html?idxno=108036"
     },
     {
      "title": "李대통령 \"해군력은 배 만드는 힘에서…K-조선, 페루 경쟁력 기여\"(종합...",
@@ -75,113 +75,23 @@
    ]
   },
   {
-   "keyword": "국제유가 급등",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 21,
-   "recent20": 6,
-   "press": 20,
-   "firstArticleAt": "2026-12-17T22:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "뉴욕증시, 반도체 랠리에 급등 마감…나스닥 4.1% ↑",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-17T23:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550106?sid=104"
-    },
-    {
-     "title": "중동 유조선 피격에 국제유가 이틀째 급등...브렌트유 90달러 눈앞",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-17T23:30:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571997"
-    },
-    {
-     "title": "뉴욕증시 급등…나스닥 4.14% 상승",
-     "press": "kjdaily.com",
-     "publishedAt": "2026-12-17T23:26:00.000Z",
-     "link": "http://www.kjdaily.com/article.php?aid=1797549820695806276"
-    }
-   ]
-  },
-  {
-   "keyword": "뉴욕증시 나스닥 4.1%",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-17T22:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "뉴욕증시, 반도체 랠리에 급등 마감…나스닥 4.1% ↑",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-17T23:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550106?sid=104"
-    },
-    {
-     "title": "뉴욕증시, AI 반도체주 급등에 2일 연속 ' 랠리'...나스닥 4.1% 상승",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-17T23:18:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328543/?sc=Naver"
-    },
-    {
-     "title": "뉴욕증시, AI 반도체주 상승에 이틀 연속 급등",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-17T23:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004221624?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프 거부권 무력화",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-17T22:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엡스타인 문건 비공개에 '반기'…공화당 하원, 트럼프 거부권 무력화 표...",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-17T23:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005367184?sid=104"
-    },
-    {
-     "title": "트럼프 '엡스타인 법안' 거부권…공화당 장악 하원 반나절 만에 무력화",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-17T23:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658164?sid=104"
-    },
-    {
-     "title": "미국인 75% \"정부가 엡스타인 사건 은폐\"…트럼프 대응 지지 21%",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-17T23:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009352261?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "정기선 HD현대 회장",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-17T22:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "HD현대, 페루서 잠수함·상선까지 확장…미·중 격전지서 커진 ‘K-조선...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-17T23:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003065163?sid=100"
+    },
     {
      "title": "이재용 삼성전자 회장, 구직자·직장인이 꼽은 올해의 리더 1위",
      "press": "beyondpost.co.kr",
@@ -193,54 +103,105 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-17T23:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014391628?sid=100"
-    },
-    {
-     "title": "李대통령, 페루 해군기지 방문...HD현대 잠수함 수출 지원사격",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-17T23:10:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74557"
     }
    ]
   },
   {
-   "keyword": "축구",
+   "keyword": "성남시 예산 삭감 반발",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-17T22:07:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-17T22:25:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한국 U18 축구, SBS컵 1차전서 일본 3-1 완파",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-17T23:21:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/421/0009352276"
+     "title": "성남시 “민생사업 예산 삭감 재검토해야”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-17T23:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004694172?sid=102"
     },
     {
-     "title": "[오피셜] 아틀레티코 최악의 공식발표…이강인 독박축구 확정인가→570...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-17T22:36:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/311/0002090939"
+     "title": "성남시 “민생예산 317억 삭감 유감…청년기본소득과 연계해선 안 돼”",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-17T22:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858083?sid=102"
     },
     {
-     "title": "한국 U-18 축구대표팀 한일전 승리, SBS컵 첫 경기서 일본 3-1 꺾어",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-17T22:30:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1145634"
+     "title": "성남시, 민생예산 317억 삭감에 강력 반발…“시민 이익이 최우선”",
+     "press": "beyondpost.co.kr",
+     "publishedAt": "2026-12-17T22:26:00.000Z",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=2026121807155886824c878f8fa1_30"
+    }
+   ]
+  },
+  {
+   "keyword": "비서",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-17T23:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "작은 글씨·복잡한 화면 사라진다…부산 AI 시민비서 시범 운영",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-17T23:22:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=515527"
+    },
+    {
+     "title": "메타, 내년 상반기 기업용 AI 비서 '뮤즈' 출시…대기업 공략 본격화",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-17T23:20:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852723"
+    },
+    {
+     "title": "LG 게이밍 모니터 AI 비서는 PC 앱…윈도 11·API 키 필요, 추가 요금 발...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-17T23:10:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1184268"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1488,
-  "matched": 731,
-  "avgLeadMin": 921,
+  "flagged": 1490,
+  "matched": 735,
+  "avgLeadMin": 917,
   "recent": [
+   {
+    "keyword": "샤이니 종현 9주기",
+    "hitKeyword": "샤이니 종현 9주기",
+    "hitAt": "2026-12-18T08:30:00+09:00",
+    "leadMin": 109
+   },
+   {
+    "keyword": "미 상원 중국차 판매 금지",
+    "hitKeyword": "미국 중국차 금지법 가결",
+    "hitAt": "2026-12-18T08:30:00+09:00",
+    "leadMin": 78
+   },
+   {
+    "keyword": "샤이니 종현 9주기 추모해",
+    "hitKeyword": "샤이니 종현 9주기",
+    "hitAt": "2026-12-18T08:30:00+09:00",
+    "leadMin": 48
+   },
+   {
+    "keyword": "뉴욕증시 나스닥 4.1%",
+    "hitKeyword": "나스닥 반도체주 급등",
+    "hitAt": "2026-12-18T08:30:00+09:00",
+    "leadMin": 8
+   },
    {
     "keyword": "차정원 하정우 결혼 후 이야기",
     "hitKeyword": "차정원 결혼 편지",
@@ -276,30 +237,6 @@
     "hitKeyword": "러트닉 청문회 질타",
     "hitAt": "2026-12-18T06:30:00+09:00",
     "leadMin": 9922
-   },
-   {
-    "keyword": "한준호, 청문회 날 제주 명예도민 수여",
-    "hitKeyword": "러트닉 청문회 질타",
-    "hitAt": "2026-12-18T06:30:00+09:00",
-    "leadMin": 9852
-   },
-   {
-    "keyword": "강금실 후보자 청문회 참석",
-    "hitKeyword": "러트닉 청문회 질타",
-    "hitAt": "2026-12-18T06:30:00+09:00",
-    "leadMin": 9650
-   },
-   {
-    "keyword": "강유정 후보자 청문회",
-    "hitKeyword": "러트닉 청문회 질타",
-    "hitAt": "2026-12-18T06:30:00+09:00",
-    "leadMin": 9620
-   },
-   {
-    "keyword": "강금실 국정원장 청문회",
-    "hitKeyword": "러트닉 청문회 질타",
-    "hitAt": "2026-12-18T06:30:00+09:00",
-    "leadMin": 9293
    }
   ]
  }
