@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T19:30:35.152Z",
+ "builtAt": "2026-12-17T19:40:39.627Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,18 +8,50 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 14,
  "candidates": [
+  {
+   "keyword": "이재명, 페루 대통령과 회담",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 66,
+   "recent20": 8,
+   "press": 28,
+   "firstArticleAt": "2026-12-17T18:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "韓-페루 정상 “잠수함-핵심광물 등 협력 강화”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-17T19:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003770728?sid=100"
+    },
+    {
+     "title": "“마러라고 회담 핵심은 전작권-핵잠”… 李, 가시적 진전 당부할듯",
+     "press": "donga.com",
+     "publishedAt": "2026-12-17T19:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003770684?sid=100"
+    },
+    {
+     "title": "페루와 손잡는 'K 조선·방산' 차세대 잠수함 공동건조 추진",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-17T19:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005779580?sid=100"
+    }
+   ]
+  },
   {
    "keyword": "고려대 학생총회 개의",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 0,
    "press": 8,
-   "firstArticleAt": "2026-12-17T18:08:00.000Z",
+   "firstArticleAt": "2026-12-17T18:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -42,43 +74,11 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014391343?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "이재명, 페루 대통령과 악수",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-17T18:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "악수하는 한-페루 정상",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-17T19:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014391372?sid=100"
-    },
-    {
-     "title": "악수하는 이재명 대통령과 게이코 후지모리 페루 대통령",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-17T19:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014391369?sid=100"
-    },
-    {
-     "title": "韓·페루, 방산 넘어 조선·핵심광물 협력 확대…FTA 고위급 채널 재가동...",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-17T19:00:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450206"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1483,
+  "flagged": 1484,
   "matched": 713,
   "avgLeadMin": 780,
   "recent": [
