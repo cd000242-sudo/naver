@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T01:28:24.284Z",
+ "builtAt": "2026-12-17T01:38:27.090Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,133 +8,199 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "한국은행 지방이전 반대",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 63,
-   "recent20": 13,
-   "press": 49,
-   "firstArticleAt": "2026-12-17T00:08:00.000Z",
+   "articles90": 67,
+   "recent20": 14,
+   "press": 51,
+   "firstArticleAt": "2026-12-17T00:12:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "與, 한은 세종 이전 반대한 노조에 \"선 넘었다\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-17T01:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005620678?sid=100"
+     "title": "한은 지방 이전 반발 격화…노조 파업 총투표·부서장 집단성명",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-17T01:36:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103394"
     },
     {
-     "title": "[현장스케치] \"한국은행은 행정기관이 아니다\"…피켓 든 한은 노조, '지...",
-     "press": "fntimes.com",
-     "publishedAt": "2026-12-17T01:26:00.000Z",
-     "link": "https://www.fntimes.com/html/view.php?ud=202612171004074089179ad43907_18"
+     "title": "한은 부서장 일동 \"지방 이전 논의 즉각 중단하라\"",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-17T01:34:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505441"
     },
     {
-     "title": "與 “한국은행 이전 우려 존중…반대 의사 표현 지켜야 할 선 있다”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-17T01:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003709739?sid=100"
+     "title": "한은 부서장들 '긴급 성명'⋯\"대외신인도 훼손 우려, 지방이전 논의 중...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-17T01:34:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2662107"
     }
    ]
   },
   {
    "keyword": "이재명 대통령 페루",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 51,
-   "recent20": 9,
-   "press": 44,
-   "firstArticleAt": "2026-12-17T00:01:00.000Z",
+   "articles90": 47,
+   "recent20": 7,
+   "press": 40,
+   "firstArticleAt": "2026-12-17T00:10:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[뉴스초점] 마러라고 가는 이 대통령…안보·통상 해법 모색",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-17T01:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937180?sid=100"
+     "title": "이 대통령, 페루 리마 도착…후지모리와 방산·AI 협력 논의",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-17T01:36:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889554"
     },
     {
-     "title": "李대통령, 임웅순 외교부 장관 임명안 재가…국회 청문보고서 채택 없이...",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-17T01:26:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568658"
+     "title": "병아리 감별사 10명으로 시작…이 대통령 \"한류 확산의 교두보\"",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-17T01:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276535?sid=100"
     },
     {
-     "title": "한병도 “국힘, 대통령 깎아내리지 못해 안달…싸워도 국회서 할 일 해...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-17T01:26:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2662095"
+     "title": "페루 거쳐 다시 마러라고 가는 이 대통령…'삼성 지분 15% 요구설'에 靑...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-17T01:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983071?sid=101"
     }
    ]
   },
   {
-   "keyword": "트럼프와 시진핑 북한 논의",
+   "keyword": "정청래",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 21,
-   "recent20": 0,
-   "press": 20,
-   "firstArticleAt": "2026-12-17T00:00:00.000Z",
+   "articles90": 40,
+   "recent20": 6,
+   "press": 34,
+   "firstArticleAt": "2026-12-17T00:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, 시진핑과 회담 내용 공개...반도체·AI 협력 추진, 북한 문제도...",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-12-17T01:04:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196456"
+     "title": "\"曺 탄핵, 분위기 형성 차원 아냐\"…정청래 발언 우회 비판한 김민석",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-17T01:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144529?sid=100"
     },
     {
-     "title": "트럼프 “시진핑과 북한 문제 논의했다”",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-17T00:58:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612170155"
+     "title": "與, 여론 악화에 자세 낮췄는데…정청래 \"조희대 탄핵 인용 안 돼도 당...",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-17T01:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983072?sid=100"
     },
     {
-     "title": "트럼프 \"시진핑과 만찬서 북한 문제 짧게 논의\"...북미 회담 조율했나?",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-17T00:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002448009?sid=104"
+     "title": "나경원 \"정청래 '탄핵이 당 분위기 일신'?…정권, 진짜 망조 들어\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-17T01:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009350200?sid=100"
     }
    ]
   },
   {
-   "keyword": "발언하는 장동혁 대표",
+   "keyword": "지방 이전 반대 화환",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 44,
+   "recent20": 3,
+   "press": 34,
+   "firstArticleAt": "2026-12-17T00:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한은 지방 이전 반발 격화…노조 파업 총투표·부서장 집단성명",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-17T01:36:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103394"
+    },
+    {
+     "title": "[포토] 한은 지방 이전설에 노조 출근길 집회…\"결사 반대\"",
+     "press": "news2day.co.kr",
+     "publishedAt": "2026-12-17T01:28:00.000Z",
+     "link": "https://www.news2day.co.kr/article/20261217500072"
+    },
+    {
+     "title": "한은 노조, 지방 이전 저지 집단행동…파업 찬반 총투표 추진",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-17T01:20:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174244"
+    }
+   ]
+  },
+  {
+   "keyword": "김정관 러트닉 관세합의",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 6,
-   "press": 17,
+   "articles90": 22,
+   "recent20": 2,
+   "press": 22,
    "firstArticleAt": "2026-12-17T00:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌재 방문한 장동혁 '민주, 대법원장 탄핵 내부 단속용 자인' [TF사진관...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-17T01:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000562607?sid=100"
+     "title": "美 러트닉 만난 김정관 \"기존 관세합의 존중해야\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-17T01:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000549906?sid=101"
     },
     {
-     "title": "장동혁 \"헌법·양심 따라 조희대 탄핵안 즉시 기각\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-17T01:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937177?sid=100"
+     "title": "김정관 '삼성 지분요구' 보도 격분에…美러트닉 \"FT 기사 내려야\"",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-17T01:20:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95720"
     },
     {
-     "title": "장동혁, 헌재 앞서 \"조희대 탄핵 즉시 기각\" 촉구···국민의힘 장외투...",
-     "press": "todaykorea.co.kr",
-     "publishedAt": "2026-12-17T01:24:00.000Z",
-     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410492"
+     "title": "김정관, 美 러트닉 만나 대미 투자 점검…관세합의 준수 재차 강조",
+     "press": "segye.com",
+     "publishedAt": "2026-12-17T01:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004183771?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵심판 첫 평의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 27,
+   "recent20": 9,
+   "press": 21,
+   "firstArticleAt": "2026-12-17T00:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헌재, '조희대 탄핵심판' 전체 평의",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T01:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014389145?sid=102"
+    },
+    {
+     "title": "헌법재판소, 오늘 첫 전원재판부 평의",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T01:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014389142?sid=102"
+    },
+    {
+     "title": "헌재, 조희대 탄핵 심판 첫 전원재판부 평의…쟁점 검토 본격화",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-17T01:34:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1323503"
     }
    ]
   },
@@ -143,13 +209,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 4,
-   "press": 15,
+   "articles90": 26,
+   "recent20": 1,
+   "press": 17,
    "firstArticleAt": "2026-12-17T00:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "특검, '활동비 부당 지급' 허철훈 전 선관위 사무총장 피의자 조사",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-17T01:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542745?sid=102"
+    },
     {
      "title": "'공추비 부당 지급' 허철훈 전 선관위 사무총장, 피의자 조사 출석",
      "press": "news.tf.co.kr",
@@ -161,86 +233,119 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-17T01:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002448022?sid=102"
-    },
-    {
-     "title": "‘활동비 부당 지급 의혹’ 허철훈 前 중앙선관위 사무총장 특검 피의자...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-17T01:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004015897?sid=102"
     }
    ]
   },
   {
-   "keyword": "대법관회의 개최",
+   "keyword": "한지일, 나영희 모친상 빈소 공개 논란",
    "sources": [
-    "signal.bz"
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 4,
+   "press": 13,
+   "firstArticleAt": "2026-12-17T00:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "상주 모습까지 SNS에…한지일, 나영희 모친상 빈소 공개 사과",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-17T01:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937181?sid=102"
+    },
+    {
+     "title": "한지일, 나영희 모친상 빈소 촬영 논란에 결국 사과..\"물의 일으켜 죄송...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-17T01:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003495952"
+    },
+    {
+     "title": "'모친상' 나영희 빈소 영상 공개한 한지일, 하루 만에 고개 숙였다",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-17T01:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004133915"
+    }
+   ]
+  },
+  {
+   "keyword": "출근하는 김상환 헌재소장",
+   "sources": [
+    "nate"
    ],
    "articles90": 16,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-17T00:34:00.000Z",
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-17T00:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌재, 전원재판부 평의 개최… 조희대 탄핵심판 진행상황 논의",
-     "press": "biz.chosun.com",
+     "title": "이종석 前헌재소장 \"조희대 탄핵소추, '다른 목적' 있는지 판단해야\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T01:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014389136?sid=102"
+    },
+    {
+     "title": "[포토]조희대 탄핵 첫 평의, 출근하는 김상환 헌재소장",
+     "press": "asiatoday.co.kr",
      "publishedAt": "2026-12-17T01:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001212264?sid=102"
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261217010007143"
     },
     {
-     "title": "'대행 체제' 대법원, 대법관회의 개최… '조희대 공백' 논의",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-17T01:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983068?sid=102"
-    },
-    {
-     "title": "대법, 대법관회의 개최...'대법원장 공백' 대응 논의 전망",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-17T01:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002448018?sid=102"
+     "title": "출근하는 헌재소장",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-17T01:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004221220?sid=102"
     }
    ]
   },
   {
-   "keyword": "국민의힘 헌법재판소 최고위",
+   "keyword": "발언하는 한병도 원내대표",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2026-12-17T00:05:00.000Z",
+   "articles90": 14,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-17T00:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국힘, 헌재 앞서 현장 최고위…張 인천서 규탄대회",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-17T01:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005366773?sid=100"
+     "title": "한병도 더불어민주당 원내대표 정책조정회의 발언",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T01:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014388960?sid=100"
     },
     {
-     "title": "국힘, 헌재 앞 현장 최고위…\"헌재 존재 이유 보여달라\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-17T01:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000562605?sid=100"
+     "title": "정책조정회의 발언하는 한병도 더불어민주당 원내대표",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T01:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014388956?sid=100"
     },
     {
-     "title": "헌재 앞에서 최고위 연 국민의힘 … \"조희대 보복탄핵 기각하라\"",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-17T01:14:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/17/2026121750087.html"
+     "title": "발언하는 한병도 더불어민주당 원내대표",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T01:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014388951?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1673,
-  "matched": 782,
-  "avgLeadMin": 830,
+  "flagged": 1671,
+  "matched": 781,
+  "avgLeadMin": 831,
   "recent": [
+   {
+    "keyword": "코스피 2%대 상승",
+    "hitKeyword": "코스피 반도체주 상승",
+    "hitAt": "2026-12-17T10:30:00+09:00",
+    "leadMin": 12
+   },
    {
     "keyword": "현대차 기아 세액공제 혜택",
     "hitKeyword": "예체능 학원비 세액공제",
@@ -294,12 +399,6 @@
     "hitKeyword": "러트닉 삼성 지분 반박",
     "hitAt": "2026-12-17T08:00:00+09:00",
     "leadMin": 384
-   },
-   {
-    "keyword": "러트닉 삼성 지분 요구 부인",
-    "hitKeyword": "러트닉 삼성 지분 반박",
-    "hitAt": "2026-12-17T08:00:00+09:00",
-    "leadMin": 83
    }
   ]
  }
