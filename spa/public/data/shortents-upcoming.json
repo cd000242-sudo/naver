@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T01:08:17.244Z",
+ "builtAt": "2026-12-17T01:18:20.098Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "한국은행 지방이전 반대",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 49,
-   "recent20": 15,
-   "press": 38,
+   "articles90": 57,
+   "recent20": 12,
+   "press": 44,
    "firstArticleAt": "2026-12-16T23:54:00.000Z",
-   "exclusive": false,
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "민주당, 한은 '지방이전 반발'에 경고…\"선 완전히 넘어\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-17T01:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006426834?sid=100"
+     "title": "與권칠승, 한은 노조 향해 \"반대 의사 표현에 지킬 선 있어…정치적 언...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-17T01:16:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450062"
     },
     {
-     "title": "공공기관 350곳 지방이전 검토, 23일 윤곽… 한국은행까지 옮기나",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-17T01:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000088196?sid=101"
+     "title": "2차 공공기관 지방이전 23일 발표…수도권 기관 350여 곳 대상",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-17T01:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000971961?sid=101"
     },
     {
-     "title": "한국은행 지방 이전 반발 확산…노조, 파업 투표 추진·부서장들도 집단...",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-17T01:00:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468095"
+     "title": "[현장] 한은 노조, 지방이전설에 '결사항전' 선포…출근길 집회 열어",
+     "press": "news2day.co.kr",
+     "publishedAt": "2026-12-17T01:12:00.000Z",
+     "link": "https://www.news2day.co.kr/article/20261217500129"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 대통령 페루",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 51,
+   "recent20": 9,
+   "press": 44,
+   "firstArticleAt": "2026-12-16T23:49:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "페루 동포 만난 이 대통령 \"중남미 한류 확산, 여러분 덕분\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-17T01:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539823?sid=100"
+    },
+    {
+     "title": "이 대통령, 임웅순 외교장관 임명 재가...한미 정상회담 참석 전망",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-17T01:12:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1145374"
+    },
+    {
+     "title": "李 대통령 \"재외동포 지원 확대…재외선거 제도 개선 추진\"",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-17T01:10:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174240"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 35,
-   "recent20": 3,
+   "articles90": 33,
+   "recent20": 1,
    "press": 31,
-   "firstArticleAt": "2026-12-16T23:40:00.000Z",
+   "firstArticleAt": "2026-12-16T23:49:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -75,66 +107,66 @@
    ]
   },
   {
-   "keyword": "이재명 페루 간담회",
+   "keyword": "코스피 2%대 상승",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 37,
+   "articles90": 28,
    "recent20": 4,
-   "press": 25,
-   "firstArticleAt": "2026-12-16T23:39:00.000Z",
-   "exclusive": true,
+   "press": 26,
+   "firstArticleAt": "2026-12-17T00:03:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 페루 동포 만나 \"재외선거제도 개선 적극 추진\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-17T01:04:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096257"
+     "title": "코스피 美 반도체 훈풍에 3% 급등 출발…5100선 회복",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-17T01:14:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612170065"
     },
     {
-     "title": "이 대통령, 페루 공식 방문...순방지에서 외교장관 임명",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-17T00:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002448012?sid=100"
+     "title": "코스피, 2%대 올라 5,100대 회복…삼전·닉스 2∼3%대 상승",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-17T01:06:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95718"
     },
     {
-     "title": "이재명 대통령 \"재외국민이 상전\"…공관 문턱 낮춘다",
-     "press": "the-today.com",
-     "publishedAt": "2026-12-17T00:50:00.000Z",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=95262"
+     "title": "코스피, 美반도체 훈풍에 장중 2%대 상승",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-17T01:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005857676?sid=101"
     }
    ]
   },
   {
-   "keyword": "발언하는 장동혁 대표",
+   "keyword": "헌재 앞 장동혁 발언",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 11,
+   "articles90": 20,
+   "recent20": 7,
+   "press": 16,
    "firstArticleAt": "2026-12-17T00:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌재 앞에서 최고위 주재하는 장동혁 대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-17T01:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009350076?sid=100"
+     "title": "장동혁 “정청래 자인한 ‘내부 단속용 탄핵’…민심은 이미 기울어”",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-17T01:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003064987?sid=100"
     },
     {
-     "title": "모두발언하는 장동혁 대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-17T01:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009350075?sid=100"
+     "title": "국민의힘, 헌재 앞서 조희대 탄핵 규탄…\"보복 탄핵 즉시 기각해야\"",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-17T01:16:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=734242"
     },
     {
-     "title": "모두발언하는 장동혁 국민의힘 대표",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-17T00:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003167431?sid=100"
+     "title": "정청래 ‘탄핵 발언’ 일파만파...野 “단합 필요하면 워크숍 갈 것이지...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-17T01:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015898?sid=100"
     }
    ]
   },
@@ -143,30 +175,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 6,
-   "press": 10,
+   "articles90": 16,
+   "recent20": 7,
+   "press": 15,
    "firstArticleAt": "2026-12-16T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'권한대행 체제' 대법원, 대법관회의 개최",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-17T00:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014388919?sid=102"
+     "title": "'대행 체제' 대법원, 대법관회의 개최… '조희대 공백' 논의",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-17T01:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983068?sid=102"
     },
     {
-     "title": "대법원 정기 대법관회의 개최",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-17T00:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014388920?sid=102"
+     "title": "대법, 대법관회의 개최...'대법원장 공백' 대응 논의 전망",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-17T01:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002448018?sid=102"
     },
     {
-     "title": "대법원, 정기 대법관회의 개최…‘대법원장 공백’ 대응 등 논의 전망",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-17T00:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012315084?sid=102"
+     "title": "대법원, 조희대 탄핵 후 첫 정기 대법관회의…권한대행 범위 논의 주목",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-17T01:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005857679?sid=102"
     }
    ]
   },
@@ -175,37 +207,37 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 8,
+   "articles90": 15,
+   "recent20": 7,
+   "press": 10,
    "firstArticleAt": "2026-12-17T00:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국힘, 헌재 앞 현장 최고위⋯청년 변호사들과 \"탄핵 신속기각\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-17T01:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001084794?sid=100"
+     "title": "헌재 앞에서 최고위 연 국민의힘 … \"조희대 보복탄핵 기각하라\"",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-17T01:14:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/17/2026121750087.html"
     },
     {
-     "title": "헌재 앞에서 최고위 주재하는 장동혁 대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-17T01:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009350071?sid=100"
+     "title": "국힘, 헌재 앞 최고위·1인 시위하며 '曺탄핵 신속기각' 압박",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-17T01:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016504462?sid=100"
     },
     {
-     "title": "최고위 발언하는 정점식 원내대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-17T01:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009350067?sid=100"
+     "title": "[포토] 국민의힘, 헌법재판소 앞 현장 최고위",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-17T01:08:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3458272"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1668,
+  "flagged": 1671,
   "matched": 782,
   "avgLeadMin": 830,
   "recent": [
