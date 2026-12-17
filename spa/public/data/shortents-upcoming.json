@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T20:30:56.668Z",
+ "builtAt": "2026-12-17T20:41:00.820Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "한·페루 정상 회담",
@@ -16,62 +16,94 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 34,
-   "recent20": 5,
+   "articles90": 23,
+   "recent20": 3,
    "press": 14,
-   "firstArticleAt": "2026-12-17T19:02:00.000Z",
+   "firstArticleAt": "2026-12-17T19:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李 “페루와 경제협력 한층 발전시키기로”…후지모리 “양국 모두에 도...",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-17T20:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001892065?sid=100"
+    },
+    {
+     "title": "韓·페루, 퇴역 예정 잠수함 1척 페루 양도 협의…SMR 협력도 모색",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-17T20:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858054?sid=100"
+    },
     {
      "title": "한·페루 정상회담…\"방산·조선 중장기 협력\"",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-17T20:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000937490?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 엡스타인 거부권",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-17T19:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미 의회, '엡스타인 파일 공개법' 트럼프 거부권 무력화",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-17T20:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002448479?sid=104"
     },
     {
-     "title": "후지모리 \"2027년 목표 한-페루 포괄적전략동반관계 강화 로드맵\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-17T20:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411374?sid=100"
+     "title": "트럼프 2기 첫 거부권 무력화…엡스타인 문건 공개법 통과",
+     "press": "radiokorea.com",
+     "publishedAt": "2026-12-17T19:50:00.000Z",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512949"
     },
     {
-     "title": "이 대통령 \"한-페루 FTA 성과 바탕 교역확대…방산 지속협력\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-17T20:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411372?sid=100"
+     "title": "美의회, '엡스타인 파일 공개법' 재가결…트럼프 거부권 무력화(종합2보...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-17T19:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009352021?sid=104"
     }
    ]
   },
   {
    "keyword": "고려대 학생총회 개의",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-17T19:01:00.000Z",
-   "exclusive": false,
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-17T19:48:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "\"대법원장 탄핵 규탄\" 고대, 학생총회서 공식 결의[초유의 대법원장 탄...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-17T20:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621169?sid=102"
+    },
+    {
+     "title": "고려대 학생총회, 대법원장 탄핵소추 규탄 결의 가결",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-17T20:34:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467660"
+    },
     {
      "title": "[속보] 고려대 학생총회 극적 개의… ‘탄핵 규탄 결의’ 새벽 채택",
      "press": "kmib.co.kr",
      "publishedAt": "2026-12-17T20:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/005/0001892064?sid=102"
-    },
-    {
-     "title": "고려대 학생총회 2년 만에 개의...'조희대 탄핵 규탄' 결의",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-17T19:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002448476?sid=102"
-    },
-    {
-     "title": "고려대, 대학가 첫 학생총회…'조희대 대법원장 탄핵 규탄안' 가결(종합...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-17T19:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009351996?sid=102"
     }
    ]
   }
