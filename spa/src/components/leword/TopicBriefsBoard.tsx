@@ -8,6 +8,8 @@ import { BoardFreshness } from './BoardFreshness';
 import { normalizeTopicBrief, searchVolumeLabel, briefVolumeLabel, briefVolumeDetail, type TopicBriefView } from '../../lib/topicBriefsModel';
 import { planBrief, copyBriefPlan, copyBriefImages } from '../../lib/topicBriefPlan';
 import './TopicBriefsBoard.css';
+import { ReaderQuestions } from './ReaderQuestions';
+import { briefNeed, koreaDay } from '../../lib/readerNeeds';
 // 검색어 덧붙이기(2026-10-20 사장님 "오늘의 글감도 마찬가지") — 그래프 · 지식인 · 해결할 문제 · 행동 제목 · 벤치마킹, 지금 뜨는 글감 먼저
 import { enrichKey, isHotEnrich, loadKeywordEnrich, type KeywordEnrich } from '../../lib/keywordEnrich.mjs';
 import KeywordAids from './shared/KeywordAids';
@@ -42,12 +44,13 @@ function CopyTitle({ text }: { text: string }) {
     return <button type="button" className="tb-title-copy" onClick={(event) => void copy(event)} aria-label={`제목 복사: ${text}`}>{done || '복사'}</button>;
 }
 
-export function BriefCard({ brief, featured = false, onAnalyze, enrich, day }: { brief: TopicBriefView; featured?: boolean; onAnalyze?: (keyword: string) => void; enrich?: KeywordEnrich; day?: string }) {
+export function BriefCard({ brief, featured = false, onAnalyze, enrich, day, cardId }: { cardId?: string; brief: TopicBriefView; featured?: boolean; onAnalyze?: (keyword: string) => void; enrich?: KeywordEnrich; day?: string }) {
     const groupId = useId();
     const [choice, setChoice] = useState('');
     const plan = useMemo(() => planBrief(brief, choice), [brief, choice]);
     const ready = brief.status === 'supported';
-    const stale = day && day !== kstDay(new Date().toISOString());
+    const need = briefNeed(brief, koreaDay(Date.now()));
+    const stale = (day && day !== kstDay(new Date().toISOString())) || (brief.timing === 'NOW' && !need.recent);
     const { seoTitles, homeTitles } = plan;
     const selectedTitle = [...seoTitles, ...homeTitles].includes(choice) ? choice : seoTitles[0];
     const [feedback, setFeedback] = useState('');
@@ -65,16 +68,20 @@ export function BriefCard({ brief, featured = false, onAnalyze, enrich, day }: {
     };
     const list = (items: string[]) => <ul>{items.map((item, i) => <li key={i}>{item}</li>)}</ul>;
     const terms = [...new Set([...plan.related, ...brief.related.map(item => item.keyword)])];
-    return <article className={`tb-card ${featured ? 'tb-card-featured' : ''} ${brief.recommended ? 'tb-card-recommended' : ''}`}>
+    return <article id={cardId} tabIndex={-1} className={`tb-card ${featured ? 'tb-card-featured' : ''} ${brief.recommended ? 'tb-card-recommended' : ''}`}>
         <div className="tb-card-top">
             <span className={`tb-timing tb-timing-${ready && !stale ? brief.timing : 'check'}`}>
                 {!ready ? '발행 보류' : stale ? '시점 재확인' : TIMING_LABEL[brief.timing]}
             </span>
-            {brief.recommended && <span className="tb-recommended-badge"><span aria-hidden="true">★</span> 추천 글감</span>}
+            {brief.recommended && <span className="tb-recommended-badge" title="검색 조건과 근거 검토 기준입니다. 발행 시점은 별도로 확인하세요."><span aria-hidden="true">★</span> 추천 글감</span>}
             <span className="tb-category">{brief.field}{day && ' · ' + day.slice(5).replace('-', '.')}</span>
             <span className="tb-state">{ready ? '근거 검토 완료' : '추가 확인 필요'} · 원문 {brief.sources.length}곳</span>
         </div>
         <div className="tb-card-heading"><h3>{ready ? selectedTitle : brief.core.keyword}</h3><CopyTitle text={ready ? selectedTitle : brief.core.keyword} /></div>
+        <div className="rq-reader">
+            <strong>{ready && brief.audience ? brief.audience : need.angle.reader}</strong> · {need.why}
+            <small>다시 찾을 정보 · {need.angle.revisit}</small>
+        </div>
         <div className="tb-metrics">
             <a className="tb-keyword" href={naverSearchUrl(brief.core.keyword)} target="_blank" rel="noreferrer">{brief.core.keyword} ↗</a>
             <span title={briefVolumeDetail(brief.core)}>월 검색량 <b>{briefVolumeLabel(brief.core)}</b></span>
@@ -204,8 +211,23 @@ export function TopicBriefsContent({ data, error = '', onAnalyze, sourceNotice, 
     });
     const visible = ordered.slice(0, shown);
     const remaining = ordered.length - visible.length;
+    const targetId = (index:number) => fieldId+'-brief-'+index;
+    const leadingStatus = visible[0]?.brief.status;
+    const seen = new Set<string>();
+    const questions = visible.flatMap(({brief,key}, index) => {
+        const need = briefNeed(brief, koreaDay(Date.now()));
+        if (seen.size >= 3 || !need.priority || brief.status !== leadingStatus || seen.has(need.angle.kind)) return [];
+        seen.add(need.angle.kind);
+        const inquiry = planBrief(brief).question.replace(/^검증할 질문 · /,'').replace('「'+brief.core.keyword+'」 ','');
+        return [{ key, keyword:brief.core.keyword, label:brief.field+' · '+(brief.status==='supported'?'근거 검토 완료':'발행 보류'),
+            question:inquiry, reason:need.why, onSelect:()=> {
+                const card = document.getElementById(targetId(index));
+                card?.focus({ preventScroll:true });
+                card?.scrollIntoView({ block:'start' });
+            } }];
+    });
     return <section className="lw-picks lw-picks-tab lw-briefs tb-board" aria-label="오늘의 뉴스 글감">
-        <header className="tb-toolbar"><div><span className="tb-brand">LEWORD BRIEF</span><h2>오늘의 뉴스 글감 <b>{data ? items.length : '—'}</b></h2></div><p>키워드부터 제목·작성 방향·이미지 출처까지</p></header>
+        <header className="tb-toolbar"><div><span className="tb-brand">LEWORD BRIEF</span><h2>오늘의 뉴스 글감 <b>{data ? items.length : '—'}</b></h2></div><p>누가 왜 지금 읽을지, 어떤 근거가 필요한지 확인하세요.</p></header>
         {sourceNotice && <div className="tb-source-notice" role="status">{sourceNotice}</div>}
         <details className="tb-freshness"><summary>{latestBuiltAt ? `최근 공개 · ${kst(latestBuiltAt)}` : '갱신 일정 확인'} · 갱신 일정·상태</summary><BoardFreshness cadence="매일 아침·낮·저녁 세 번" rounds={[{hour:4,minute:23,label:'아침'},{hour:10,minute:23,label:'오후'},{hour:16,minute:23,label:'저녁'}]} lastBuiltAt={latestBuiltAt} /></details>
         {error && <p className="lw-note lw-note-error">{error}</p>}{!error && !data && <><p className="lw-note">불러오는 중…</p><div className="lw-skel" aria-hidden="true"><i /><i /><i /></div></>}
@@ -238,7 +260,7 @@ export function TopicBriefsContent({ data, error = '', onAnalyze, sourceNotice, 
                 </select></label>
                 {unlocked && <button type="button" className="tb-shuffle" onClick={() => { reshuffle(); setShown(PAGE_SIZE); }}>순서 섞기</button>}
             </div>
-            <p className="tb-ranking-note">근거 검토 완료 글감을 먼저 보여드립니다. 검색량·제목 겹침·추이·원문 시점·홈판 자료를 함께 봅니다. 상위노출 가능성이나 홈판 노출을 보장하지 않습니다. {unlocked ? '조건이 같은 글감은 매시 정각에 섞입니다.' : '무료 미리보기는 같은 글감 3건까지 제공됩니다.'}</p>
+            <p className="tb-ranking-note">근거 검토 완료 글감을 먼저 보여드립니다. 최근 원문과 독자의 선택, 검색 수요와 제목 겹침을 함께 봅니다. 상위노출 가능성이나 홈판 노출을 보장하지 않습니다. {unlocked ? '조건이 같은 글감은 매시 정각에 섞입니다.' : '무료 미리보기는 같은 글감 3건까지 제공됩니다.'}</p>
             <button type="button" className="tb-mobile-filter" aria-expanded={showFields} aria-controls={fieldId} onClick={() => setShowFields(value => !value)}>
                 <span>{activeField} · {filtered.length}건</span>{showFields ? '분야 접기' : '분야 선택'}
             </button>
@@ -249,8 +271,9 @@ export function TopicBriefsContent({ data, error = '', onAnalyze, sourceNotice, 
                 </button>)}
             </div>
         </>}
+        {isToday && activeSlot !== 'shelf' && <ReaderQuestions title={leadingStatus==='supported' ? '오늘 먼저 볼 질문' : '먼저 확인할 질문 · 원문 조사용'} questions={questions}/>}
         <Reveal stagger key={`${activeSlot}|${status}|${activeField}|${activePreference}`} className="tb-list">
-            {visible.map(({ brief, key, day }) => <BriefCard key={key} day={day} brief={brief} onAnalyze={onAnalyze} enrich={enrichOf(brief)} />)}
+            {visible.map(({ brief, key, day }, index) => <BriefCard key={key} cardId={targetId(index)} day={day} brief={brief} onAnalyze={onAnalyze} enrich={enrichOf(brief)} />)}
         </Reveal>
         {remaining > 0 && <button type="button" className="lw-picks-btn tb-more" onClick={() => setShown(value => value + PAGE_SIZE)}>더 보기 · 남은 {remaining}개</button>}
         {data && !error && !filtered.length && <p className="tb-empty">{items.length ? '선택한 분야와 검토 상태에 맞는 글감이 없습니다.' : '이 회차에 공개된 글감이 없습니다.'}</p>}

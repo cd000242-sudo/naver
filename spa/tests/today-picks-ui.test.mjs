@@ -12,6 +12,7 @@ function load(path, hooks, unlocked) {
  const output={exports:{}};
  new Function('require','module','exports',code)((id)=>{
   if(id === 'react' && hooks)return hooks;
+  if(id.endsWith('.css'))return {};
   if(id==='./LicenseGate')return {default:()=>React.createElement('aside',null,'LICENSE_REQUIRED'),isUnlocked:()=>unlocked};
   if(id==='./BoardFreshness')return {BoardFreshness:()=>null};
   if(id==='./LewordShared')return {TabIntro:props=>React.createElement('p',null,props.desc)};
@@ -57,6 +58,14 @@ test('100-row edition renders all measured keywords and preserves the three-row 
  const locked=render(false,edition);
  assert.equal((locked.match(/href="https:\/\/search.naver.com/g)||[]).length,3);
  assert.match(locked,/97건 더/);
+});
+test('the top questions and writing prompts come from the same three preview rows',()=>{
+ const keywords=['777손톱깎이','학자금대출 신청','학자금대출이자','연말정산 세액공제','학자금대출 상환'];
+ const sample={...data,topics:[{topic:'비즈니스·경제',rows:keywords.map((keyword,i)=>({...rows[i],keyword}))}]};
+ const html=render(false,sample);
+ assert.match(html,/먼저 볼 질문/);assert.match(html,/글 방향/);assert.match(html,/작성 지시문 복사/);
+ assert.match(html,/다시 찾을 정보/);assert.match(html,/https:\/\/kin\.naver\.com\/search\/list\.naver\?query=/);assert.match(html,/등록금|증빙/);assert.doesNotMatch(html,/777손톱깎이/);
+ assert.equal((html.match(/href="https:\/\/search.naver.com/g)||[]).length,3);
 });
 test('legacy edition has no invented freshness report and shows a real shortfall',()=>{
  const html=render(true,{...data,novelty:undefined,topics:[{topic:'경제',rows:rows.slice(0,10).map(({freshness,...row})=>row)}]});

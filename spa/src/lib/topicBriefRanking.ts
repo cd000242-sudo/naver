@@ -1,6 +1,7 @@
 import { shuffleWithinTiers } from './hourlyShuffle.mjs';
 import { enrichKey, isHotEnrich, type KeywordEnrich } from './keywordEnrich.mjs';
 import type { BriefMetric, TopicBriefView } from './topicBriefsModel';
+import { briefNeed } from './readerNeeds';
 
 export type BriefRow = { key: string; day: string; brief: TopicBriefView };
 type OrderOptions = {
@@ -81,10 +82,12 @@ export function rankBriefs(rows: BriefRow[], { day, seed, enrich, preferred }: O
     for (const row of rows) {
         const { brief } = row;
         const demand = enrich?.get(enrichKey(brief.core.keyword));
+        const need = briefNeed(brief, day);
         const key = [
             brief.status === 'supported' ? 0 : 1,
             preferred?.(brief.field) ? 0 : 1,
             row.day === day ? 0 : 1,
+            4 - need.priority,
             searchGroup(brief.recommendation?.metric ?? brief.core),
             brief.recommended ? 0 : 1,
             isHotEnrich(demand) ? 0 : 1,

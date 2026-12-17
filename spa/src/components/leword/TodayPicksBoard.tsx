@@ -1,4 +1,7 @@
-import { useEffect, useMemo, useState } from 'react';
+import { Fragment, useEffect, useMemo, useState } from 'react';
+import { enrichKey, loadKeywordEnrich, type KeywordEnrich } from '../../lib/keywordEnrich.mjs';
+import { rankPicks, shortlist, koreaDay } from '../../lib/readerNeeds';
+import { PickHighlights, PickPlan } from './ReaderQuestions';
 import LicenseGate, { isUnlocked } from './LicenseGate';
 import { naverSearchUrl } from './preemptionMeta';
 import { TabIntro } from './LewordShared';
@@ -39,6 +42,7 @@ interface PickRow {
     source: string | null;
     /** 계절 씨앗 예외 — 이번 달·다음 달 피크라 황금비가 1 미만이어도 실린 행 */
     seasonPeakMonth?: number;
+    volumeTrend?: { fromDay:string; toDay:string; fromVolume:number; toVolume:number };
     /** 네이버 광고 3위 입찰가 실측(2026-09-24) — 옛 회차 행엔 없다. */
     money?: MoneyBid | null;
     freshness?: { status: 'new' | 'repeated'; lastShownAt?: string };
@@ -101,6 +105,15 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
      */
     const [day, setDay] = useState<string | null>(null);
     const [archiveIndex, setArchiveIndex] = useState<unknown>(null);
+    const [expanded, setExpanded] = useState('');
+    const [enrich, setEnrich] = useState<Map<string,KeywordEnrich>>(() => new Map());
+
+    useEffect(() => {
+        if (day || !unlocked) return;
+        let alive = true;
+        void loadKeywordEnrich().then(entries => { if (alive) setEnrich(entries); });
+        return () => { alive = false; };
+    }, [day, unlocked]);
 
     useEffect(() => {
         let alive = true;
@@ -114,6 +127,8 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
     useEffect(() => {
         let alive = true;
         setError('');
+        setExpanded('');
+        setData(null);
         fetch(day ? `/data/today-picks-archive/${day}.json` : '/data/today-picks.json', { cache: 'no-cache' })
             .then((response) => (response.ok ? response.json() : Promise.reject(new Error(`HTTP ${response.status}`))))
             .then((json) => { if (alive) setData(json as TodayPicks); })
@@ -129,7 +144,16 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
     const total = topics.reduce((sum, topic) => sum + topic.rows.length, 0);
     const golden = topics.reduce((sum, topic) => sum + goldenOf(topic), 0);
     const active = topics.find((item) => item.topic === topic) ?? topics[0] ?? null;
-    const rows = active ? visiblePickRows(active.rows, unlocked) : [];
+    const today = koreaDay(nowMs ?? Date.now());
+    const built = Date.parse(data?.builtAt ?? '');
+    const editionDay = day ?? (Number.isFinite(built) ? koreaDay(built) : today);
+    const dated = editionDay !== today || day !== null;
+    const trends = !dated && unlocked ? enrich : undefined;
+    // Never broaden the guest preview when weekly signals arrive or a different row is opened.
+    const ranked = useMemo(() => topics.map(item =>
+        visiblePickRows(rankPicks(item, editionDay, trends),unlocked)),[topics,editionDay,trends,unlocked]);
+    const highlights = useMemo(() => shortlist(ranked), [ranked]);
+    const rows = active ? ranked[topics.indexOf(active)] : [];
     const activeSummary = active ? summarizePickTopic(active, minRatio, data?.keep) : null;
     const shown = unlocked ? total : topics.reduce((sum, topic) => sum + Math.min(topic.rows.length, FREE_PICK_ROWS), 0);
     const summary = data
@@ -140,7 +164,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
             data.novelty ? `새 추천 ${num(data.novelty.newCount)} · 재추천 ${num(data.novelty.repeatedCount)}` : '',
             `주제별 ${data.keep ?? 100}개 목표`,
         ].filter(Boolean).join(' · ')
-        : `주제별 100개 목표 · 황금 비율을 앞에 두고 추천`;
+        : `주제별 100개 목표 · 분야에 맞는 독자 질문 우선`;
     const freshness = judgeFreshness(ROUNDS, data?.builtAt ?? null, nowMs ?? Date.now());
 
     useEffect(() => {
@@ -172,6 +196,8 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
             {error && <p className="lw-note lw-note-error">추천키워드를 못 읽었습니다 — {error}</p>}
             {!error && !data && <><p className="lw-note">불러오는 중…</p><div className="lw-skel" aria-hidden="true"><i /><i /><i /></div></>}
 
+            {!error && <PickHighlights key={editionDay+String(unlocked)} items={highlights} dated={dated} onAnalyze={onAnalyze} />}
+
             {/* 모바일 전용 주제 칩 — PC 에서는 사이드 메뉴 하위 항목이 같은 역할이라 CSS 로 숨긴다. */}
             {onTopicChange && topics.length > 0 && (
                 <div className="lw-picks-topics lw-picks-topics-mobile" role="tablist" aria-label="주제">
@@ -196,6 +222,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
                         <strong>{active.topic}</strong>
                         <span>{activeSummary && `${pickCountText(activeSummary)}${activeSummary.shortfall > 0 ? ` · 목표보다 ${activeSummary.shortfall}개 적습니다` : ''}`}</span>
                     </div>
+                    <p className="rq-caption">분야와 맞고 독자가 결정할 일이 뚜렷한 검색어부터 보여드려요. ‘글 방향’에서 첫 문단과 확인할 자료를 보세요.</p>
                     <Reveal key={`${day ?? 'today'}|${active.topic}`} className="lw-picks-scroll">
                         <table className="lw-picks-table">
                             <thead>
@@ -211,8 +238,12 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
                                 </tr>
                             </thead>
                             <tbody>
-                                {rows.map((row) => (
-                                    <tr key={row.keyword}>
+                                {rows.map(item => {
+                                    const { row } = item;
+                                    const demand = trends?.get(enrichKey(row.keyword))?.demand;
+                                    const rowId = active.topic + '|' + row.keyword;
+                                    return <Fragment key={rowId}>
+                                    <tr>
                                         <td>
                                             <a href={naverSearchUrl(row.keyword)} target="_blank" rel="noreferrer">{row.keyword}</a>
                                             {row.ultra
@@ -221,7 +252,11 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
                                             {row.money?.tier === 'high' && <span className="lw-picks-chip lw-picks-money">고단가</span>}
                                             {row.seasonPeakMonth && <span className="lw-picks-chip lw-picks-season">{row.seasonPeakMonth}월 시즌 앞</span>}
                                             {pickFreshnessLabel(row) && <span className="lw-picks-chip" title="최근 추천 이력에 포함된 키워드입니다">{pickFreshnessLabel(row)}</span>}
-                                            {' '}<KeywordGraph keyword={row.keyword} />
+                                            {' '}<KeywordGraph keyword={row.keyword} series={demand?.series} unit="week" asOf={demand?.asOf} />
+                                            <button type="button" className="rq-open" aria-expanded={expanded === rowId}
+                                                aria-label={row.keyword+' 글 방향'} onClick={()=>setExpanded(expanded === rowId ? '' : rowId)}>
+                                                {expanded === rowId ? '접기' : '글 방향'}
+                                            </button>
                                             {unlocked && (row.related?.length ?? 0) > 0 && (
                                                 <details className="lw-picks-related">
                                                     <summary>연관 황금 {row.related!.length}</summary>
@@ -256,7 +291,11 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
                                             </td>
                                         )}
                                     </tr>
-                                ))}
+                                    {expanded === rowId && <tr><td colSpan={onAnalyze ? 8 : 7}>
+                                        <PickPlan item={item} onAnalyze={onAnalyze}/>
+                                    </td></tr>}
+                                    </Fragment>;
+                                })}
                             </tbody>
                         </table>
                         {!unlocked && active.rows.length > FREE_PICK_ROWS && (

@@ -42,6 +42,14 @@ test('확인 전 카드에는 작성 권유나 검증에서 빠진 주장을 표
  assert.doesNotMatch(html,/지금 작성|999만원|경쟁 여유 높음/);
  assert.match(html,/발행 보류/);assert.match(html,/대상 확인 필요/);
 });
+test('research-only editions explain the next question, its deadline checks and lack of approval',()=>{
+ unlocked=true;
+ const raw={...item(1,false),coreKeyword:'구미 24시 마을돌봄터',primaryIntent:'방학에 아이를 맡기려는 가정'};
+ raw.facts[0].publishedAt=new Date().toISOString();
+ const html=render([raw]);
+ assert.match(html,/먼저 확인할 질문/);assert.match(html,/보호자/);assert.match(html,/퇴근/);
+ assert.match(html,/다시 찾을 정보/);assert.match(html,/발행 보류/);assert.doesNotMatch(html,/추천 글감/);
+});
 test('상승 근거와 기준일은 추가 자료를 펼치기 전에도 표시한다',()=>{
  unlocked=true;
  const enrich = new Map([['지원공고1',{query:'지원 공고 1',demand:{verdict:'rising',label:'상승',asOf:'2026-12-07',fact:'직전 기간 대비 상승',series:[]},kinQuestions:[],solves:[],actionTitles:[]}]]);
