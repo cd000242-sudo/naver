@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T00:48:08.820Z",
+ "builtAt": "2026-12-17T00:58:12.368Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "이재명 대통령, 페루 간담회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 50,
-   "recent20": 6,
-   "press": 27,
-   "firstArticleAt": "2026-12-16T23:19:00.000Z",
+   "articles90": 48,
+   "recent20": 8,
+   "press": 31,
+   "firstArticleAt": "2026-12-16T23:30:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령, 페루 동포 간담회서 \"다음 선거까지 재외선거 개선\"",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-17T00:44:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547426"
+     "title": "李대통령, G20 일정 마치고 페루 공식방문 돌입… 동포간담회 이어 방산...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-17T00:50:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612170947337446b3279dfb36_12"
     },
     {
-     "title": "李대통령, 페루 동포 만나 \"다음 선거까지 최소한 주권 행사 최선\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-17T00:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005620622?sid=100"
+     "title": "이재명 대통령 \"재외국민이 상전\"…공관 문턱 낮춘다",
+     "press": "the-today.com",
+     "publishedAt": "2026-12-17T00:50:00.000Z",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=95262"
     },
     {
-     "title": "李대통령 \"재외공관, 문화·경제 진출 등 교두보...편하게 찾는 주민센...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-17T00:40:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571670"
+     "title": "李대통령 \"K컬처가 동포에 새로운 길 열어\"…재외선거제도 개선도 속도",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-17T00:50:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450049"
     }
    ]
   },
@@ -46,15 +46,22 @@
    "keyword": "임웅순 임명안 재가",
    "sources": [
     "signal.bz",
-    "nate"
+    "nate",
+    "daum"
    ],
-   "articles90": 25,
-   "recent20": 7,
-   "press": 24,
-   "firstArticleAt": "2026-12-16T23:24:00.000Z",
+   "articles90": 24,
+   "recent20": 3,
+   "press": 23,
+   "firstArticleAt": "2026-12-16T23:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령, 한미 정상회담 앞두고 임웅순 임명…任, 취임 첫날 美로",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-17T00:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144526?sid=100"
+    },
     {
      "title": "이 대통령, 페루 순방 중 임웅순 외교장관 임명",
      "press": "yonhapnewstv.co.kr",
@@ -66,12 +73,6 @@
      "press": "news-s.kr",
      "publishedAt": "2026-12-17T00:40:00.000Z",
      "link": "https://news-s.kr/view.html?id=L26121709333776f6"
-    },
-    {
-     "title": "이 대통령, 임웅순 외교장관 임명안 재가…한미 정상회담 참석할 듯",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-17T00:36:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547423"
     }
    ]
   },
@@ -80,13 +81,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 5,
-   "press": 13,
-   "firstArticleAt": "2026-12-16T23:21:00.000Z",
+   "articles90": 14,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-16T23:35:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"시진핑과 AI 안전장치 마련 모색…北 문제는 간략히 논의\"",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-17T00:48:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907077"
+    },
     {
      "title": "트럼프 \"시진핑과 만찬서 북한 간략 논의…큰 주제는 아냐\"",
      "press": "yonhapnewstv.co.kr",
@@ -98,12 +105,6 @@
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-17T00:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001542735?sid=104"
-    },
-    {
-     "title": "트럼프, 시진핑과 만찬 후 \"첨단 칩 아니라면 기꺼이 반도체 협력\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-17T00:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983057?sid=104"
     }
    ]
   },
@@ -112,10 +113,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-16T23:20:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-16T23:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -174,7 +175,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1664,
+  "flagged": 1663,
   "matched": 782,
   "avgLeadMin": 830,
   "recent": [
