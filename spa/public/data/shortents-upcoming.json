@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T00:58:12.368Z",
+ "builtAt": "2026-12-17T01:08:17.244Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,174 +8,204 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "이재명 대통령, 페루 간담회",
+   "keyword": "한국은행 지방이전 반대",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 48,
-   "recent20": 8,
+   "articles90": 49,
+   "recent20": 15,
+   "press": 38,
+   "firstArticleAt": "2026-12-16T23:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "민주당, 한은 '지방이전 반발'에 경고…\"선 완전히 넘어\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-17T01:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006426834?sid=100"
+    },
+    {
+     "title": "공공기관 350곳 지방이전 검토, 23일 윤곽… 한국은행까지 옮기나",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-17T01:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000088196?sid=101"
+    },
+    {
+     "title": "한국은행 지방 이전 반발 확산…노조, 파업 투표 추진·부서장들도 집단...",
+     "press": "queen.co.kr",
+     "publishedAt": "2026-12-17T01:00:00.000Z",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468095"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 시진핑 북한 논의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 35,
+   "recent20": 3,
    "press": 31,
-   "firstArticleAt": "2026-12-16T23:30:00.000Z",
+   "firstArticleAt": "2026-12-16T23:40:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, G20 일정 마치고 페루 공식방문 돌입… 동포간담회 이어 방산...",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-17T00:50:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612170947337446b3279dfb36_12"
+     "title": "트럼프, 시진핑과 회담 내용 공개...반도체·AI 협력 추진, 북한 문제도...",
+     "press": "wikileaks-kr.org",
+     "publishedAt": "2026-12-17T01:04:00.000Z",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196456"
+    },
+    {
+     "title": "트럼프 “시진핑과 북한 문제 논의했다”",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-17T00:58:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612170155"
+    },
+    {
+     "title": "트럼프 \"시진핑과 만찬서 북한 문제 짧게 논의\"...북미 회담 조율했나?",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-17T00:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002448009?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 페루 간담회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 37,
+   "recent20": 4,
+   "press": 25,
+   "firstArticleAt": "2026-12-16T23:39:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령, 페루 동포 만나 \"재외선거제도 개선 적극 추진\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-17T01:04:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096257"
+    },
+    {
+     "title": "이 대통령, 페루 공식 방문...순방지에서 외교장관 임명",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-17T00:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002448012?sid=100"
     },
     {
      "title": "이재명 대통령 \"재외국민이 상전\"…공관 문턱 낮춘다",
      "press": "the-today.com",
      "publishedAt": "2026-12-17T00:50:00.000Z",
      "link": "https://www.the-today.com/news/articleView.html?idxno=95262"
-    },
-    {
-     "title": "李대통령 \"K컬처가 동포에 새로운 길 열어\"…재외선거제도 개선도 속도",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-17T00:50:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450049"
     }
    ]
   },
   {
-   "keyword": "임웅순 임명안 재가",
+   "keyword": "발언하는 장동혁 대표",
    "sources": [
-    "signal.bz",
-    "nate",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 3,
-   "press": 23,
-   "firstArticleAt": "2026-12-16T23:30:00.000Z",
+   "articles90": 17,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2026-12-17T00:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 한미 정상회담 앞두고 임웅순 임명…任, 취임 첫날 美로",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-17T00:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144526?sid=100"
+     "title": "헌재 앞에서 최고위 주재하는 장동혁 대표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-17T01:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009350076?sid=100"
     },
     {
-     "title": "이 대통령, 페루 순방 중 임웅순 외교장관 임명",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-17T00:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937154?sid=100"
+     "title": "모두발언하는 장동혁 대표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-17T01:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009350075?sid=100"
     },
     {
-     "title": "李 대통령, 페루 순방 중 임웅순 외교장관 임명 재가… 한미 정상회담 ...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-17T00:40:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L26121709333776f6"
+     "title": "모두발언하는 장동혁 국민의힘 대표",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-17T00:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003167431?sid=100"
     }
    ]
   },
   {
-   "keyword": "트럼프 시진핑 북한 간략 논의",
+   "keyword": "대법관회의 개최",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-16T23:35:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프 \"시진핑과 AI 안전장치 마련 모색…北 문제는 간략히 논의\"",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-17T00:48:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907077"
-    },
-    {
-     "title": "트럼프 \"시진핑과 만찬서 북한 간략 논의…큰 주제는 아냐\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-17T00:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937155?sid=104"
-    },
-    {
-     "title": "트럼프 \"시진핑과 만찬서 북한 문제 간략 논의\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-17T00:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542735?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "국제유가 유조선 피격 급등",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-16T23:34:00.000Z",
+   "articles90": 11,
+   "recent20": 6,
+   "press": 10,
+   "firstArticleAt": "2026-12-16T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "호르무즈서 아덴만까지, 번지는 유조선 피격…국제유가 급등",
+     "title": "'권한대행 체제' 대법원, 대법관회의 개최",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T00:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014388919?sid=102"
+    },
+    {
+     "title": "대법원 정기 대법관회의 개최",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T00:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014388920?sid=102"
+    },
+    {
+     "title": "대법원, 정기 대법관회의 개최…‘대법원장 공백’ 대응 등 논의 전망",
      "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-17T00:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012315061?sid=104"
-    },
-    {
-     "title": "뉴욕증시, 반도체주 급등에 일제히 강세",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-17T00:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549884?sid=104"
-    },
-    {
-     "title": "뉴욕증시, 마이크론·AMD 급등…나스닥 1.48%↑",
-     "press": "newstopkorea.com",
-     "publishedAt": "2026-12-17T00:04:00.000Z",
-     "link": "https://www.newstopkorea.com/ko-kr/articles/49770"
+     "publishedAt": "2026-12-17T00:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012315084?sid=102"
     }
    ]
   },
   {
-   "keyword": "프랑스 15세 미만 SNS 금지",
+   "keyword": "국민의힘 헌법재판소 최고위",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-16T23:32:00.000Z",
+   "articles90": 11,
+   "recent20": 4,
+   "press": 8,
+   "firstArticleAt": "2026-12-17T00:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "프랑스, 15세 미만 SNS 제한 추진…메타는 美서 하루 2시간 제한",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-17T00:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003497805?sid=101"
+     "title": "국힘, 헌재 앞 현장 최고위⋯청년 변호사들과 \"탄핵 신속기각\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-17T01:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001084794?sid=100"
     },
     {
-     "title": "13세 미만은 ‘전면 금지’, 13~15세는 ‘부모 허락’…佛, 내년 4월 SNS ...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-16T23:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003709691?sid=104"
+     "title": "헌재 앞에서 최고위 주재하는 장동혁 대표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-17T01:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009350071?sid=100"
     },
     {
-     "title": "프랑스 \"'15세 미만 SNS 제한 내년 4월 시행 목표\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-16T23:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983044?sid=104"
+     "title": "최고위 발언하는 정점식 원내대표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-17T01:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009350067?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1663,
+  "flagged": 1668,
   "matched": 782,
   "avgLeadMin": 830,
   "recent": [
