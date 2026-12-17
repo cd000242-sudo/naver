@@ -73,7 +73,17 @@ test('volume snapshots, dated search trend, season and repeats cannot be mistake
  assert.equal(shortlist([rankPicks(board('국내여행',pick('이시가키 항공권')),day)]).length,0);
  for(const asOf of [null,'2026-11-05','2026-12-19']) assert.doesNotMatch(evidenceFor(row,day,{demand:{...demand,asOf}}).label,/30%|급상승/);
  assert.doesNotMatch(evidenceFor(row,day).label,/지속|인기|급상승/);
- assert.match(evidenceFor({...row,seasonPeakMonth:1},day).label,/1월/);
+ assert.match(evidenceFor({...row,seasonPeakMonth:1},day).label,/2027년 1월/);
+ assert.match(evidenceFor({...row,seasonPeakMonth:12},day).label,/2026년 12월/);
+});
+
+test('season and recurring tasks lead to different practical advice',()=>{
+ const festival=angleFor('국내겨울축제','국내여행');
+ assert.match(festival.question,/날씨|아이|주말/);
+ assert.match(festival.revisit,/취소|기상|변경/);
+ const reply=angleFor('부고문자 답장','좋은글·이미지');
+ assert.match(reply.question,/조문/);
+ assert.match(reply.check,/개인|실명/);
 });
 
 test('shortlist balances observed growth, a seasonal task and recurring demand when available',()=>{

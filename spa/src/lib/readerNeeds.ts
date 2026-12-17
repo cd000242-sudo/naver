@@ -96,10 +96,11 @@ function weekly(day: string, enrich?: KeywordEnrich): Evidence | undefined {
 export function evidenceFor(row: Candidate, day: string, enrich?: KeywordEnrich): Evidence {
     const month = Number(day.slice(5,7));
     const next = month % 12 + 1;
+    const peakYear = Number(day.slice(0,4)) + (month === 12 && row.seasonPeakMonth === 1 ? 1 : 0);
     const seasonal = row.seasonPeakMonth === month || row.seasonPeakMonth === next
-        ? row.seasonPeakMonth + '월 계절 키워드' : seasonOf(row.keyword,month);
+        ? peakYear + '년 ' + row.seasonPeakMonth + '월 계절 키워드' : seasonOf(row.keyword,month);
     return weekly(day,enrich) ?? snapshot(row,day) ?? (seasonal
-        ? {signal:1, caption:'시즌 준비', label:seasonal+' · 올해 일정과 조건 확인'}
+        ? {signal:1, caption:'시즌 준비', label:seasonal+' · 실제 일정과 조건 확인'}
         : {signal:0, caption:'검색 의도', label:'월간 수치 기준 · 최근 추세는 별도 확인'});
 }
 
