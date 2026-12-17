@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T22:51:47.768Z",
+ "builtAt": "2026-12-17T23:01:51.469Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "고려대 총회 조희대 규탄",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 39,
-   "recent20": 10,
+   "articles90": 41,
+   "recent20": 11,
    "press": 35,
-   "firstArticleAt": "2026-12-17T21:22:00.000Z",
+   "firstArticleAt": "2026-12-17T21:34:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "고려대 학생총회, 2000명 달성해 개의…대법원장 탄핵 규탄 결의 가결",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-17T22:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005779597?sid=102"
+     "title": "고려대 학생 2201명 모였다…98.4%가 탄핵 규탄 찬성",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-17T23:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004694167?sid=102"
     },
     {
-     "title": "학생운동으로 출세한 세력, 타도 대상으로 … 민주당, 대학가 학생총회...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-17T22:48:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/18/2026121850016.html"
+     "title": "조희대 탄핵, 여당 청년 당원마저 “나도 잘 모르겠다”",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-17T22:58:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1184262"
     },
     {
-     "title": "대법원장 탄핵에 목소리 낸 고려대생…대학사회가 움직인다",
-     "press": "peoplewatch.co.kr",
-     "publishedAt": "2026-12-17T22:46:00.000Z",
-     "link": "https://www.peoplewatch.co.kr/article/view/ppw202612180001"
+     "title": "새벽 3시, 2166명 뜻 모았다…고대 학생총회 '규탄' 결의",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-17T22:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000526158?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "후지모리 페루 대통령",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 49,
+   "recent20": 10,
+   "press": 26,
+   "firstArticleAt": "2026-12-17T21:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한·페루 정상회담…\"잠수함 등 방산협력 대폭 강화\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-17T22:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937531?sid=100"
+    },
+    {
+     "title": "李대통령, 페루 해군조선소 방문…\"잠수함 협력 모색\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-17T22:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005367177?sid=100"
+    },
+    {
+     "title": "이 대통령, 페루 해군기지 방문해 한국산 잠수함 '세일즈'",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-17T22:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972191?sid=100"
     }
    ]
   },
@@ -47,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 26,
-   "recent20": 4,
-   "press": 23,
-   "firstArticleAt": "2026-12-17T21:30:00.000Z",
+   "articles90": 25,
+   "recent20": 3,
+   "press": 22,
+   "firstArticleAt": "2026-12-17T21:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "AI 반도체주 급등에 뉴욕증시 랠리…나스닥 4.14%↑",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-17T22:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658156?sid=104"
+    },
     {
      "title": "[3분증시] 뉴욕증시, 반도체 급등 속 이틀 연속 상승",
      "press": "yonhapnewstv.co.kr",
@@ -65,12 +103,38 @@
      "press": "m-economynews.com",
      "publishedAt": "2026-12-17T22:42:00.000Z",
      "link": "https://www.m-economynews.com/news/article.html?no=74554"
+    }
+   ]
+  },
+  {
+   "keyword": "한·페루 정상 회담",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 21,
+   "recent20": 7,
+   "press": 19,
+   "firstArticleAt": "2026-12-17T21:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "내일 '겨울 백악관'서 한미 정상회담…'골프 회동'으로 이어질까",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-17T23:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983199?sid=104"
     },
     {
-     "title": "뉴욕증시, AI 반도체주 폭등에 나스닥 4.14%↑···국제유가도 급등",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-17T22:36:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162823"
+     "title": "한·페루 정상회담…\"잠수함 등 방산협력 대폭 강화\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-17T22:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937531?sid=100"
+    },
+    {
+     "title": "페루 해군기지 찾은 이 대통령 “대한민국과 페루 간 우정의 상징”",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-17T22:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000371166?sid=100"
     }
    ]
   },
@@ -79,30 +143,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 34,
-   "recent20": 6,
-   "press": 13,
-   "firstArticleAt": "2026-12-17T21:28:00.000Z",
+   "articles90": 32,
+   "recent20": 7,
+   "press": 16,
+   "firstArticleAt": "2026-12-17T21:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 만나기 전 페루 조선소 찾은 李…“바다 지키는 힘은 배 만드는...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-17T22:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006427379?sid=100"
+     "title": "李대통령, 페루 해군조선소 방문…\"잠수함 협력 모색\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-17T22:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005367177?sid=100"
     },
     {
-     "title": "한-페루, 잠수함 공동개발·아연 공급...협력 확대",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-17T22:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002448507?sid=100"
+     "title": "이 대통령, 페루 해군기지 방문해 한국산 잠수함 '세일즈'",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-17T22:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972191?sid=100"
     },
     {
-     "title": "한·페루, 방산 넘어 조선·핵심광물 협력 확대...FTA 현대화 추진",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-17T22:44:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74552"
+     "title": "페루 해군기지 찾은 이 대통령 “대한민국과 페루 간 우정의 상징”",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-17T22:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000371166?sid=100"
     }
    ]
   },
@@ -112,7 +176,7 @@
     "nate"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-17T21:44:00.000Z",
    "exclusive": false,
@@ -145,11 +209,11 @@
     "google"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-17T21:54:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
      "title": "법원도 신빙성 인정한 대북송금 진술...경찰, 증언한 사람을 위증 혐의...",
@@ -164,49 +228,81 @@
      "link": "https://www.slist.kr/news/articleView.html?idxno=790706"
     },
     {
-     "title": "트럭째 사라진 2700억 원어치 엔비디아 칩…경찰 추적 끝에 회수 [잇슈 ...",
-     "press": "news.kbs.co.kr",
+     "title": "서정욱 \"한준호 '100일의 약속'? 경찰 계급도 못 외울 것\"[한판승부]",
+     "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-17T22:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012315801?sid=104"
+     "link": "https://n.news.naver.com/mnews/article/079/0004221619?sid=100"
     }
    ]
   },
   {
-   "keyword": "차정원 하정우 결혼 후 이야기",
+   "keyword": "앨리스 황 곧 기소",
    "sources": [
     "nate"
    ],
    "articles90": 4,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-17T21:52:00.000Z",
+   "firstArticleAt": "2026-12-17T21:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'하정우♥' 차정원, 결혼 후 팬들에게 전한 속내…\"많이 속상하고 아쉬...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-17T22:42:00.000Z",
-     "link": "https://www.ajunews.com/view/20261218073840835"
+     "title": "미 상무장관 \"삼성 지분 요구는 가짜뉴스…젠슨 황 기소 안 돼\"",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-17T22:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983198?sid=104"
     },
     {
-     "title": "\"속상해\"…하정우 아내 차정원, 결혼 후 입 열었다 [전문]",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-17T22:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331581"
+     "title": "러트닉 \"젠슨 황 기소 안 돼‥트럼프 엔비디아 주주인지 몰랐다\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-17T22:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542968?sid=104"
     },
     {
-     "title": "“기회가 닿지 않아 속상해”…차정원, 결혼 후 장문의 글 남겨[전문]",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-17T22:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000789463"
+     "title": "러트닉 \"앨리스 황, 매우 조만간 기소될 것\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-17T21:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658129?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "축구",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-17T22:07:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오피셜] 아틀레티코 최악의 공식발표…이강인 독박축구 확정인가→570...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-17T22:36:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/311/0002090939"
+    },
+    {
+     "title": "한국 U-18 축구대표팀 한일전 승리, SBS컵 첫 경기서 일본 3-1 꺾어",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-17T22:30:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1145634"
+    },
+    {
+     "title": "‘韓 축구 캡틴’ 손흥민, ‘또 선정!’ 그 누구도 미워하지 않는다→英...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-17T22:07:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/144/0001155614"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1489,
+  "flagged": 1490,
   "matched": 734,
   "avgLeadMin": 924,
   "recent": [
