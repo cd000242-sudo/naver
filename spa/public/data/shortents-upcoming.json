@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T17:39:55.149Z",
+ "builtAt": "2026-12-17T17:49:58.272Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,13 +13,12 @@
   {
    "keyword": "고려대 학생총회 개의 2년 만에",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 19,
+   "articles90": 15,
    "recent20": 1,
-   "press": 19,
-   "firstArticleAt": "2026-12-17T16:10:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-17T16:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -46,14 +45,13 @@
   {
    "keyword": "이재명, 페루 대통령과 악수",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-17T16:10:00.000Z",
-   "exclusive": true,
+   "press": 4,
+   "firstArticleAt": "2026-12-17T16:30:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
