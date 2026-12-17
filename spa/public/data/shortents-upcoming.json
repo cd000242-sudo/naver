@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T20:00:46.003Z",
+ "builtAt": "2026-12-17T20:10:50.151Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,24 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "이재명, 페루 대통령과 회담",
+   "keyword": "한·페루 정상 회담",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 65,
-   "recent20": 4,
-   "press": 26,
-   "firstArticleAt": "2026-12-17T18:31:00.000Z",
+   "articles90": 44,
+   "recent20": 3,
+   "press": 22,
+   "firstArticleAt": "2026-12-17T18:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "페루 잠수함 공동생산… ‘방산 동맹’ 확대한 李",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-17T20:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003710016?sid=100"
+    },
     {
      "title": "페루 육해공 누비는 K방산… 광물·철도 등 경제협력 확대",
      "press": "fnnews.com",
@@ -29,55 +36,50 @@
      "link": "https://n.news.naver.com/mnews/article/014/0005621164?sid=100"
     },
     {
-     "title": "李대통령 \"페루, K방산 남미 최대 파트너…잠수함 공동건조 관심·지원...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-17T19:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858052?sid=100"
-    },
-    {
-     "title": "후지모리 \"한·페루 전략동반자 관계 강화 로드맵…내년 완성 목표\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-17T19:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937475?sid=104"
+     "title": "한-페루 정상회담...\"방산·핵심광물 협력 확대\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-17T19:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002448477?sid=100"
     }
    ]
   },
   {
-   "keyword": "고려대 학생총회 개의",
+   "keyword": "발언하는 이재명 대통령",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-17T18:32:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-17T18:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "고려대 학생총회 2년 만에 개의...'조희대 탄핵 규탄' 결의",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-17T19:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002448476?sid=102"
+     "title": "李대통령 \"페루, 아시아와 남미 잇는 전략적 중심지…조선·항공 협력 확...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-17T19:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858049?sid=100"
     },
     {
-     "title": "고려대, 대학가 첫 학생총회…'조희대 대법원장 탄핵 규탄안' 가결(종합...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-17T19:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009351996?sid=102"
-    },
-    {
-     "title": "고려대 학생총회서 밤샘 토론 끝 '대법원장 탄핵 규탄안' 가결(종합)",
+     "title": "발언하는 게이코 후지모리 페루 대통령",
      "press": "newsis.com",
-     "publishedAt": "2026-12-17T18:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014391343?sid=102"
+     "publishedAt": "2026-12-17T19:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014391367?sid=100"
+    },
+    {
+     "title": "발언하는 이재명 대통령",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T18:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014391360?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1484,
+  "flagged": 1485,
   "matched": 713,
   "avgLeadMin": 780,
   "recent": [
