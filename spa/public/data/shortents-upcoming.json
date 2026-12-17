@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T00:38:05.843Z",
+ "builtAt": "2026-12-17T00:48:08.820Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,33 +13,32 @@
   {
    "keyword": "이재명 대통령, 페루 간담회",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 46,
-   "recent20": 4,
-   "press": 23,
-   "firstArticleAt": "2026-12-16T23:11:00.000Z",
-   "exclusive": false,
+   "articles90": 50,
+   "recent20": 6,
+   "press": 27,
+   "firstArticleAt": "2026-12-16T23:19:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이재명 대통령, \"재외선거제 개선도 적극 추진\" [뉴시스Pic]",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-17T00:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014388771?sid=100"
+     "title": "이 대통령, 페루 동포 간담회서 \"다음 선거까지 재외선거 개선\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-17T00:44:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547426"
     },
     {
-     "title": "李대통령, 페루 동포 만나 \"어디에 있든 존중받고 필요할 때 보호받도록...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-17T00:25:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750966"
+     "title": "李대통령, 페루 동포 만나 \"다음 선거까지 최소한 주권 행사 최선\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-17T00:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005620622?sid=100"
     },
     {
-     "title": "李대통령 \"다음 선거까지 재외선거제 개선\"…동포 권익 보호 약속",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-17T00:24:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317902"
+     "title": "李대통령 \"재외공관, 문화·경제 진출 등 교두보...편하게 찾는 주민센...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-17T00:40:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571670"
     }
    ]
   },
@@ -49,63 +48,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 5,
-   "press": 22,
-   "firstArticleAt": "2026-12-16T23:10:00.000Z",
+   "articles90": 25,
+   "recent20": 7,
+   "press": 24,
+   "firstArticleAt": "2026-12-16T23:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 페루 순방 중 임웅순 외교장관 임명",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-17T00:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937154?sid=100"
+    },
+    {
+     "title": "李 대통령, 페루 순방 중 임웅순 외교장관 임명 재가… 한미 정상회담 ...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-17T00:40:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L26121709333776f6"
+    },
     {
      "title": "이 대통령, 임웅순 외교장관 임명안 재가…한미 정상회담 참석할 듯",
      "press": "obsnews.co.kr",
      "publishedAt": "2026-12-17T00:36:00.000Z",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547423"
-    },
-    {
-     "title": "李대통령, 임웅순 외교부장관 임명안 재가…한미 정상회담 참석 전망",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-17T00:34:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125406"
-    },
-    {
-     "title": "[속보] 임웅순 신임 외교부 장관, 임명 당일 미국행…한미정상회담 합류",
-     "press": "kado.net",
-     "publishedAt": "2026-12-17T00:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000217662?sid=100"
     }
    ]
   },
   {
    "keyword": "트럼프 시진핑 북한 간략 논의",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 2,
+   "articles90": 16,
+   "recent20": 5,
    "press": 13,
-   "firstArticleAt": "2026-12-16T23:15:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-16T23:21:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"첨단칩 아니면 中과 협력 의향…시진핑과 북한 논의\"",
-     "press": "konas.net",
-     "publishedAt": "2026-12-17T00:34:00.000Z",
-     "link": "https://www.konas.net/article/article.asp?idx=64872"
-    },
-    {
-     "title": "트럼프 \"시진핑과 北 문제 짧게 논의…반도체·AI 협력도 모색\"(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-17T00:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014388745?sid=104"
-    },
-    {
-     "title": "[월드앤이슈] 한미 정상, 마러라고서 만난다…시진핑 존재감 과시",
+     "title": "트럼프 \"시진핑과 만찬서 북한 간략 논의…큰 주제는 아냐\"",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-17T00:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937141?sid=104"
+     "publishedAt": "2026-12-17T00:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937155?sid=104"
+    },
+    {
+     "title": "트럼프 \"시진핑과 만찬서 북한 문제 간략 논의\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-17T00:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542735?sid=104"
+    },
+    {
+     "title": "트럼프, 시진핑과 만찬 후 \"첨단 칩 아니라면 기꺼이 반도체 협력\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-17T00:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983057?sid=104"
     }
    ]
   },
@@ -114,13 +112,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
    "firstArticleAt": "2026-12-16T23:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "호르무즈서 아덴만까지, 번지는 유조선 피격…국제유가 급등",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-17T00:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012315061?sid=104"
+    },
     {
      "title": "뉴욕증시, 반도체주 급등에 일제히 강세",
      "press": "biz.sbs.co.kr",
@@ -132,12 +136,6 @@
      "press": "newstopkorea.com",
      "publishedAt": "2026-12-17T00:04:00.000Z",
      "link": "https://www.newstopkorea.com/ko-kr/articles/49770"
-    },
-    {
-     "title": "중동 유조선 피격에 국제유가 '급등'…브렌트유 3.6%↑",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-16T23:50:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231321"
     }
    ]
   },
@@ -176,9 +174,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1666,
-  "matched": 784,
-  "avgLeadMin": 829,
+  "flagged": 1664,
+  "matched": 782,
+  "avgLeadMin": 830,
   "recent": [
    {
     "keyword": "현대차 기아 세액공제 혜택",
