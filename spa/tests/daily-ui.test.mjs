@@ -20,6 +20,12 @@ test('both entry points show the same writing plan with a different lead and rea
    assert.doesNotMatch(html,/오늘 쓸 글 10개|작성 안내 준비 중/);
  }
 });
+test('feed shows the recommended headline in the list and detail with its own copy action',()=>{
+ const data={rows:[row]},html=render('feed',data);
+ const hook=selectTen(data,null,now)[0].plan.hook;
+ assert.ok(hook && html.split(hook.title).length>=3);
+ for(const value of [hook.reason,hook.stop,hook.payoff,'제목만 복사','홈판 제목으로 보기','첫 문단에서 줄 답'])assert.ok(html.includes(value),value);
+});
 test('do not label reaction-only posts as exposure and keep the source measurement separate',()=>{
  const html=render('search',{rows:[row],terms:[{asOf:row.toAt,keyword:'티빙 요금제',volume:3400,documents:null}]});
  assert.match(html,/3,400회/);

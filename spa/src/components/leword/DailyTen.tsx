@@ -10,24 +10,43 @@ type ListProps = Pick<Props,'mode'|'onAnalyze'> & {items:DailyStory[]};
 type Index = {generatedAt:string};
 
 function Brief({s,index,onAnalyze}:{s:DailyStory;index:number;onAnalyze?:Props['onAnalyze']}){
-    const [copied,setCopied]=useState<'ok'|'manual'|null>(null);
+    const [copied,setCopied]=useState<'ok'|'manual'|'title'|'manualTitle'|null>(null);
+    const attempt=useRef(0);
     const [preview,setPreview]=useState(false);
     const plan=s.plan;
-    async function copy(){
-        try{await navigator.clipboard.writeText(plan.text);setCopied('ok');}
-        catch{setCopied('manual');setPreview(true);}
+    async function copy(titleOnly=false){
+        const n=++attempt.current;
+        try{
+            await navigator.clipboard.writeText(titleOnly?plan.hook.title:plan.text);
+            if(n===attempt.current)setCopied(titleOnly?'title':'ok');
+        }catch{
+            if(n!==attempt.current)return;
+            setCopied(titleOnly?'manualTitle':'manual');
+            if(!titleOnly)setPreview(true);
+        }
     }
     return <>
-        <div className="dt-kicker">{index<0?'선택한 글':String(index+1).padStart(2,'0')}　{s.category}　/　{s.keyword}</div>
-        <h4>{plan.question}</h4>
-        <p className="dt-note">{plan.reader}</p>
+        <div className="dt-kicker">{index<0?'선택한 글':String(index+1).padStart(2,'0')}　홈판 추천 제목　/　{s.keyword}</div>
+        <h4>{plan.hook.title}</h4>
+        <p className="dt-note">예상 독자　{plan.reader}</p>
         <div className="dt-actions">
-            <button type="button" className="dt-main" onClick={copy}>작성 지시문 복사</button>
+            <button type="button" className="dt-main" onClick={()=>copy()}>작성 지시문 복사</button>
+            <button type="button" onClick={()=>copy(true)}>제목만 복사</button>
             <button type="button" onClick={()=>setPreview(v=>!v)} aria-expanded={preview}>{preview?'지시문 접기':'미리보기'}</button>
             {onAnalyze&&<button type="button" onClick={()=>onAnalyze(s.measure?.keyword||s.keyword)}>검색어 분석</button>}
         </div>
-        <div role="status">{copied==='ok'?'복사했습니다. 글쓰기 프롬프트에 붙여 넣으세요.':copied==='manual'?'아래 지시문을 선택해 직접 복사하세요.':''}</div>
+        <div role="status">{copied==='ok'?'지시문을 복사했습니다. 글쓰기 프롬프트에 붙여 넣으세요.':copied==='title'?'추천 제목을 복사했습니다.':copied==='manualTitle'?'아래 제목을 선택해 직접 복사하세요.':copied==='manual'&&preview?'아래 지시문을 선택해 직접 복사하세요.':''}</div>
+        {copied==='manualTitle'&&<textarea rows={2} readOnly aria-label="복사할 제목" value={plan.hook.title} onFocus={e=>e.target.select()}/>}
         {preview&&<textarea readOnly rows={10} onFocus={e=>e.target.select()} value={plan.text} aria-label="작성 지시문"/>}
+        <section className="dt-hook" aria-label="홈판 작성 방향">
+            <h5>스크롤을 멈추고 읽게 하려면</h5>
+            <dl>
+                <div><dt>눈길을 끌 사진</dt><dd>{plan.hook.stop}</dd></div>
+                <div><dt>클릭할 이유</dt><dd>{plan.hook.reason}</dd></div>
+                <div><dt>첫 문단에서 줄 답</dt><dd>{plan.hook.payoff}</dd></div>
+            </dl>
+            <p className="dt-note">제목과 사진은 편집 제안입니다. 실제 클릭률은 확인되지 않았습니다.</p>
+        </section>
         <div className="dt-why">
             <b>왜 오늘 쓸까</b>
             <p>{s.why[0]}</p>
@@ -35,19 +54,19 @@ function Brief({s,index,onAnalyze}:{s:DailyStory;index:number;onAnalyze?:Props['
             <p className="dt-note">{[!s.proof?'홈판 노출 미확인':'',!s.rise?'반응 증가 미확인':'',!s.measure?'검색량 미측정':''].filter(Boolean).join(' · ')}</p>
             {s.sources.map((src,i)=><a key={src.url} href={src.url} rel="noreferrer" target="_blank">{i?'관련 글':'원문'} ↗　{src.title}</a>)}
         </div>
-        <div className="dt-titles"><p><b>검색 제목</b>{plan.seoTitle}</p><p><b>홈판 제목</b>{plan.feedTitle}</p></div>
-        <h5>이렇게 쓰세요</h5><p>{plan.lead}</p>
+        <div className="dt-titles"><p><b>검색 제목</b>{plan.seoTitle}</p><p><b>홈판 제목 대안</b>{plan.feedTitle}</p></div>
+        <h5>이렇게 쓰세요</h5>{plan.lead!==plan.hook.payoff&&<p>{plan.lead}</p>}
         <ol>{plan.outline.map(line=><li key={line}>{line}</li>)}</ol>
         <div className="dt-checks">
             <div><h5>확인하고 넣을 내용</h5>{plan.verify.map(v=><p key={v}>{v}</p>)}</div>
             <div><h5>뺄 내용</h5>{plan.avoid.map(v=><p key={v}>{v}</p>)}</div>
         </div>
-        <h5>대표 이미지</h5><p>{plan.visual}</p>
+        {plan.visual!==plan.hook.stop&&<><h5>대표 이미지 대안</h5><p>{plan.visual}</p></>}
     </>;
 }
 
 export function DailyList({items,mode,onAnalyze}:ListProps){
-    const [view,setView]=useState(mode);
+    const [view,setView]=useState<'feed'|'search'|'question'>(mode);
     const [selected,setSelected]=useState<DailyStory|null>(null);
     const detail=useRef<HTMLDivElement>(null);
     const list=useRef<HTMLOListElement>(null);
@@ -56,22 +75,25 @@ export function DailyList({items,mode,onAnalyze}:ListProps){
     const chosen=selected||items[0];
     function open(s:DailyStory){
         setSelected(s);
-        if(list.current&&detail.current&&list.current.getBoundingClientRect().bottom<=detail.current.getBoundingClientRect().top+4){
+        if(!list.current||!detail.current)return;
+        const top=detail.current.getBoundingClientRect().top;
+        if(top<60||list.current.getBoundingClientRect().bottom<=top+4){
             detail.current.focus({preventScroll:true});
             detail.current.scrollIntoView({block:'start'});
         }
     }
     return <>
         <div className="dt-controls">
-            <div className="dt-tabs">{(['search','feed'] as const).map(v=><button type="button" key={v} aria-pressed={view===v} onClick={()=>setView(v)}>{v==='search'?'검색어로 보기':'독자 질문으로 보기'}</button>)}</div>
+            <div className="dt-tabs">{(['feed','search','question'] as const).map(v=><button type="button" key={v} aria-pressed={view===v} onClick={()=>setView(v)}>{v==='feed'?'홈판 제목으로 보기':v==='search'?'검색어로 보기':'독자 질문으로 보기'}</button>)}</div>
             <span className="dt-note">홈판 원문 일치 {items.filter(s=>s.proof).length} · 반응 증가 {items.filter(s=>s.rise).length} · 검색량 확인 {items.filter(s=>s.measure).length}</span>
         </div>
         <div className="dt-grid">
             <ol className="dt-list" ref={list} aria-label="오늘 쓸 글 목록">
                 {items.map((s,i)=><li key={s.url}><button type="button" aria-pressed={index===i} onClick={()=>open(s)}>
                     <span className="dt-num">{String(i+1).padStart(2,'0')}</span>
-                    <span><strong>{view==='search'?s.keyword:s.plan.question}</strong>
-                    <small>{[view==='feed'?s.keyword:'',s.proof?'홈판 '+(s.proof.rank?s.proof.rank+'위':'기록'):'',s.rise?s.rise.label+' +'+s.rise.change.toLocaleString('ko-KR'):'',
+                    <span>{view==='feed'&&<span className="dt-subject">{s.keyword}</span>}
+                    <strong>{view==='search'?s.keyword:view==='question'?s.plan.question:s.plan.hook.title}</strong>
+                    <small>{[view==='question'?s.keyword:'',s.proof?'홈판 '+(s.proof.rank?s.proof.rank+'위':'기록'):'',s.rise?s.rise.label+' +'+s.rise.change.toLocaleString('ko-KR'):'',
                         !s.rise&&!s.proof?'관련 글 '+s.sources.length+'곳':'',view==='search'&&s.measure?'「'+s.measure.keyword+'」 월 '+s.measure.volume.toLocaleString('ko-KR')+'회':''].filter(Boolean).join(' · ')}</small></span>
                 </button></li>)}
             </ol>
@@ -117,7 +139,7 @@ export default function DailyTen({mode,advisor,loadAdvisor,onAnalyze}:Props){
     const items=useMemo(()=>selectTen(index,advisor??local,now),[index,advisor,local,now]);
     const day=kstStamp(now).slice(0,10);
     return <section className="dt-board" aria-label="오늘 쓸 글">
-        <div className="dt-top"><div><div className="dt-kicker">{day.replace(/-/g,'.')}　/　{mode==='feed'?'홈판 추천 소재':'네이버 추천 키워드'}</div>
+        <div className="dt-top"><div><div className="dt-kicker">{day.replace(/-/g,'.')}　/　{mode==='feed'?'홈판 추천 소재와 제목':'네이버 추천 키워드'}</div>
             <h3>오늘 쓸 글{items.length?' '+items.length+'개':''}</h3></div>
             <div className="dt-note">{index&&'자료 기준 '+kstStamp(Date.parse(index.generatedAt)).slice(5)+' KST'} <button type="button" onClick={()=>reload(n=>n+1)}>새로고침</button></div>
         </div>

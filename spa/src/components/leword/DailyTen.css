@@ -31,18 +31,36 @@
 .dt-why b,.dt-titles b,.dt-checks h5{color:var(--lw-accent-ink)}
 .dt-why ul{font-size:14px;font-variant-numeric:tabular-nums}
 .dt-why a{color:var(--lw-text-secondary);font-size:13px;text-decoration:underline;text-underline-offset:3px;display:block;margin-top:6px}
-.dt-titles p{display:grid;grid-template-columns:72px 1fr;margin:5px 0;font-weight:550}
+.dt-titles p{display:grid;grid-template-columns:106px 1fr;margin:5px 0;font-weight:550}
 .dt-checks{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .dt-checks div+div h5{color:#be5746}
 .dt-checks p{font-size:14px;margin-bottom:5px}
 .dt-board .dt-return{display:none}
+.dt-list .dt-subject{display:block;font-size:12px;color:var(--lw-accent-ink);margin-bottom:4px;letter-spacing:.01em}
+.dt-list button>span:last-child{min-width:0}
+.dt-list .dt-num{flex:none;white-space:nowrap}
+.dt-board .dt-hook{padding:14px 0 0}
+.dt-board .dt-hook h5{font-size:17px;margin:0}
+.dt-board .dt-hook dl{margin:6px 0}
+.dt-hook dl div{display:grid;grid-template-columns:116px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--lw-line)}
+.dt-hook dt{color:var(--lw-accent-ink);font-size:14px;font-weight:650}
+.dt-hook dd{margin:0}
+.dt-hook div:last-child{border:0}
+@container (max-width:860px){
+.dt-hook dl div{grid-template-columns:1fr;gap:2px}
+}
 @container (max-width:720px){
 .dt-grid{grid-template-columns:minmax(0,1fr)}
-.dt-board .dt-list{max-height:310px;overflow:auto;border-bottom:1px solid var(--lw-line);padding:3px}
+.dt-board .dt-list{max-height:275px;overflow:auto;border-bottom:1px solid var(--lw-line);padding:3px}
 .dt-board .dt-return{display:block;margin-top:12px}
 .dt-checks{grid-template-columns:1fr;gap:0}
 .dt-list button{padding:10px}
 .dt-tabs button,.dt-actions button{padding:8px 10px;font-size:13px}
+.dt-tabs{width:100%;gap:4px}
+.dt-board .dt-tabs button{flex:1;min-height:54px;padding:6px 4px}
+.dt-board .dt-actions{gap:6px}
+.dt-board .dt-actions button{flex:auto}
+.dt-board .dt-hook dl{margin:0}
 .dt-why{padding:12px}
 .dt-titles p{display:block}
 .dt-titles b{display:block}

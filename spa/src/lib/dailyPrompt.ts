@@ -1,3 +1,4 @@
+import {homeHook,type HomeHook} from './dailyHook';
 import { angleFor } from './readerAngles';
 
 export type DailyInput = {
@@ -6,6 +7,7 @@ export type DailyInput = {
 };
 
 export type DailyPlan = {
+    hook:HomeHook;
     reader:string; question:string; seoTitle:string; feedTitle:string; lead:string;
     outline:string[]; visual:string; verify:string[]; avoid:string[]; text:string; generic:boolean;
 };
@@ -67,6 +69,51 @@ type Profile = [match:RegExp, topic:string, reader:string, question:string, sear
     lead:string, middle:string, followUp:string, check:string, visual:string, avoid:string];
 const outfit=/가디건|패딩|스커트|셔츠|재킷|자켓|스웨터|데님|청바지|블라우스|바지\s*정장|니트|코디|정장|원피스|겨울\s*패션|드레스|패션|옷차림/;
 const profiles:Profile[]=[
+    [/자동차세.*(?:연납|납부|고지서)|(?:연납|납부).*자동차세/,'자동차세 납부','이미 자동차세를 낸 것 같아 고지서를 다시 확인하는 차주',
+     '연납한 차도 이번에 다시 내야 할까?', '연납 내역과 정기분 고지서 대조법',
+     '이번 고지서의 부과 기간과 이미 납부한 기간이 겹치는지부터 비교하세요.',
+     '차량 변경이나 소유권 이전이 있었는지 확인하고 납부 내역과 부과 기간 대조하기','중복이 의심될 때 관할 지자체에 확인할 항목',
+     '관할 지자체의 해당 연도 안내와 공식 조회 화면을 확인하세요. 차량 번호와 이름은 가리세요.', '직접 만든 달력에 납부한 기간과 고지 기간을 나란히 표시한 한 컷', '누구나 면제된다는 주장, 납부를 미루거나 무시하라는 조언'],
+    [/금값|금시세|금\s*1돈|순금\s*한\s*돈/,'금 시세','같은 날 금 가격표가 달라 보여 비교하려는 사람',
+     '같은 무게인데 살 때와 팔 때 가격이 왜 다를까?', '같은 순도와 무게로 가격표 읽는 법',
+     '같은 시각과 순도를 기준으로 매입·판매 중 어느 쪽에서 본 가격인지 먼저 구분하세요.',
+     '가격표마다 단위와 비용 포함 여부를 맞춰 비교하기','다시 확인할 기준 시각과 거래 조건',
+     '공개 가격표의 기준일·단위·순도와 별도 비용을 확인하세요.', '숫자를 창작하지 않고 동일 순도 표의 살 때·팔 때 열을 강조한 도식','시세 예측, 매수·매도 권유, 어제 가격을 오늘 가격으로 제시하기'],
+    [/유튜브.*자막|자막.*유튜브/,'유튜브 자막','영상마다 자막이 다시 보여 설정을 찾는 시청자',
+     '영상에서 자막을 껐는데 다음 영상에도 뜬다면?', '자동 자막과 영상별 자막 설정 구분하기',
+     '영상에 포함된 글자와 플레이어가 보여 주는 자막부터 구별해 주세요.',
+     '운영체제와 앱 버전을 적고 영상별 버튼과 기본 설정 경로 구분하기', '설정을 바꾼 뒤 다른 영상에서 확인할 항목',
+     '유튜브 공식 도움말과 해당 기기의 최신 앱 화면을 대조하세요.', '직접 만든 예시 영상에서 자막 버튼 하나만 크게 보이도록 화면을 잘라 보여 주세요.', '기기마다 메뉴가 동일하다는 단정, 계정 이름이나 시청 기록 노출'],
+    [/(?:알뜰폰|휴대폰|통신사|5G|LTE|데이터).*요금제|요금제.*(?:알뜰폰|통신사|휴대폰)/i,'휴대폰 요금제','통신비를 줄이려고 요금제를 바꾸려는 사람',
+     '할인 기간이 끝나도 같은 월 요금일까?', '할인 기간과 이후 기본료 비교',
+     '할인 적용 개월 수와 다음 달 청구될 기본료를 나란히 보여 주세요.',
+     '데이터 제공량을 맞추고 같은 기간 동안 낼 총액 비교하기','변경 전에 볼 약정과 할인 종료 조건',
+     '통신사의 공식 요금표와 유의 사항에서 부가세·결합 조건을 확인하세요.', '직접 만든 월별 청구 예시에서 할인 종료 시점을 표시한 표', '특정 통신사가 모두에게 저렴하다는 주장'],
+    [/무수분\s*수육|수육.*(?:레시피|삶는\s*법)/,'수육','집에서 수육을 삶으려는 사람',
+     '냄비 바닥에 무엇을 먼저 깔아야 할까?', '고기와 채소 넣는 순서',
+     '레시피에서 확인한 바닥 재료와 고기의 위치를 먼저 보여 주세요.',
+     '냄비 크기와 재료 분량을 맞추고 수분을 보태는 시점 확인하기','다음 조리 때 확인할 재료 배치와 익힘 기준',
+     '원 레시피에서 물의 양과 불 조절, 익힘 확인 방법을 대조하세요.', '고기를 넣기 직전 냄비 바닥의 재료가 보이게 위에서 찍은 한 컷', '조리하지 않은 후기, 시간만 보고 익었다고 단정하기'],
+    [/천룡인\s*아파트/,'천룡인 아파트','온라인에서 처음 이 표현을 접한 독자',
+     '작품 속 호칭이 왜 아파트를 가리키는 말로 쓰일까?', '표현의 유래와 비유로 쓰이는 맥락',
+     '작품에 나온 뜻과 실제 대화에서 비유로 쓰인 맥락을 한 문장씩 구분하세요.',
+     '작품 공식 소개와 공개된 용례에서 뜻이 달라지는 부분 짚기', '비유를 실제 단지 이름으로 오해하지 않는 법',
+     '작품 공식 자료와 공개 용례의 날짜를 확인하고 최초 사용자는 추정하지 마세요.', '주소와 로고가 보이지 않는 아파트 모형 옆에 뜻풀이 카드를 세운 한 컷', '실제 단지 특정, 주민에 대한 평가, 허가 없는 만화 컷 사용'],
+    [/노트북.*(?:성능|사양|가격|비교)|(?:성능|사양|가격).*노트북/,'노트북','문서 작업과 영상 시청용 노트북을 고르는 구매자',
+     '화면 크기가 같아도 어떤 사양을 따로 봐야 할까?', '메모리와 저장 공간 비교 기준',
+     '비교할 두 모델의 정확한 이름과 사용 목적부터 제시하세요.',
+     '같은 가격 기준으로 메모리·저장 공간과 확장 가능 여부 비교하기', '결제 직전 확인할 운영체제와 기본 구성',
+     '제조사 모델 번호와 판매 옵션이 같은지 확인하고 가격 확인일을 적으세요.', '노트북 옆에 두 모델의 메모리와 저장 공간을 비교한 표 한 장', '가격만으로 성능 단정, 다른 옵션의 최저가 인용'],
+    [/^(?=.*차승원)(?=.*함박(?!웃음))(?=.*돼지)(?=.*(?:소고기|쇠고기))(?!.*두부)/,'차승원 함박스테이크','한 끼 분량만 준비하고 싶은 사람',
+     '한 장만 구우려면 두 종류의 고기를 얼마나 살까?', '한 장 분량과 돼지고기·소고기 비율',
+     '방송에서 사용한 총 분량과 한 장 기준으로 환산한 분량을 구분하세요.',
+     '고기 무게를 같은 단위로 바꾸고 한 장에 쓸 양 계산하기', '다음에 재료를 살 때 다시 볼 계량표',
+     '공식 레시피에서 두 고기 분량과 완성 개수를 확인하세요. 불명확하면 한 장 무게를 단정하지 마세요.', '접시 위에 따로 계량한 두 고기를 담은 조리 전 사진', '먹어 보지 않은 맛·식감 묘사, 임의로 만든 배합 비율'],
+    [/미스터트롯\s*\d+.*(?:참가자|무대|첫방송)/,'미스터트롯','짧은 영상으로 첫 무대를 접한 시청자',
+     '짧은 클립의 무대와 심사평은 본편 어디서 볼까?', '참가자별 첫 무대와 공식 다시보기',
+     '참가자 한 명을 정해 곡명과 무대가 나온 회차부터 밝히세요.',
+     '공식 클립의 범위와 본편에서 추가로 확인되는 구간 나누기', '다시 볼 때 필요한 회차와 무대 시작 시각',
+     '방송사 편성표와 공식 무대 영상의 날짜·가수·곡명을 대조하세요.', '마이크 옆에 곡명과 재생 시작 위치만 표시한 직접 만든 재생 카드', '우승 가능성 단정, 허가 없는 방송 캡처나 가사 복제'],
     [/자동차세/, '자동차세','고지서 금액을 미리 확인하려는 차주',
      '개정안이 나오면 이번 고지서부터 달라질까?', '개정 논의와 현재 적용 기준 확인법',
      '현행 법령과 제안된 변경 내용을 나누고 내 차량에 적용되는 기준부터 확인하세요.',
@@ -275,6 +322,10 @@ const profiles:Profile[]=[
 ];
 
 function focus(topic:string, matched:string, raw:string, hint:string) {
+    if(topic==='금 시세') return /1돈|한\s*돈/.test(raw)?'금값 1돈':'금 시세';
+    if(topic==='수육') return /무수분/.test(raw)?'무수분 수육':'수육';
+    if(topic==='노트북') return [raw.match(/\d{1,2}(?:\.\d)?\s*인치/)?.[0],topic].filter(Boolean).join(' ');
+    if(topic==='미스터트롯') return raw.match(/미스터트롯\s*\d+/)?.[0] || topic;
     if(topic==='하객룩') return [raw.match(/여름|봄|야외/)?.[0],topic].filter(Boolean).join(' ');
     if(topic==='반려동물 먹거리') return matched+' 간식';
     if(topic==='마트 적립 행사') return [raw.match(/이마트|홈플러스|롯데마트/)?.[0],'적립 행사'].filter(Boolean).join(' ');
@@ -312,6 +363,8 @@ function focus(topic:string, matched:string, raw:string, hint:string) {
         return [site,matched].filter(Boolean).join(' ');
     }
     if(/드라마|회차|화|첫방송|공개|출연|예고|시청률|정주행|영화|편성|^\d|시즌|파트|등장인물|주연|넷플릭스|티빙|예능|다시보기|오디션/.test(matched)) {
+        const workName=raw.match(/천천히\s*강렬하게(?:\s*파트\s*\d+)?|나솔사계(?:\s*\d+기)?/);
+        if(workName)return workName[0];
         const series=phrase(raw.match(/(?:^|\s)([가-힣A-Za-z0-9 ]{2,18}?)\s*(?:파트\s*\d+|\d+\s*[회화]|시즌\s*\d+)/)?.[1]||'');
         const work=raw.match(/(?:드라마|영화|예능)\s+([가-힣A-Za-z0-9 ]{2,14})$/)?.[1];
         return series || phrase(work||'') || hint.split(' ').slice(0,2).join(' ') || '방송 다시보기';
@@ -330,6 +383,9 @@ type Sketch = {
 
 function sketch(raw:string, hint:string, category:string):Sketch {
     for(const [pattern,topic,reader,question,search,lead,middle,end,check,visual,exclude] of profiles) {
+        if(topic==='요금제'&&!/티빙|넷플릭스|디즈니|웨이브|쿠팡플레이|OTT|동영상|스트리밍/i.test(raw))continue;
+        if(topic==='국내 출시'&&/아이폰|갤럭시|스마트폰|태블릿|카메라|게임/.test(raw))continue;
+        if(pattern===outfit && /원피스/.test(raw) && /애니|만화|극장판|천룡인|줄거리|해적|스포일러|[0-9]+\s*화/.test(raw))continue;
         if(topic==='반려동물 먹거리'&&!/간식|먹어|음식|식품|사료|급여/.test(raw)) continue;
         if(topic==='FA 보상선수'&&/비\s*FA/.test(raw)) continue;
         const match=pattern.exec(raw);
@@ -340,7 +396,7 @@ function sketch(raw:string, hint:string, category:string):Sketch {
         }
     }
     // A broad substring in a headline is weak evidence of a task. "신고선수" and "신고 서류" are distinct.
-    const angle=angleFor(raw.replace(/신고선수|항공\s*(?:광고|모델)|항공을|아이콘\s*만드는\s*법|인상주의|중단발/g,''),category);
+    const angle=angleFor(raw.replace(/막차\s*(?:기회|타자|타기|타세요)|신고선수|항공\s*(?:광고|모델)|항공을|아이콘\s*만드는\s*법|인상주의|중단발/g,''),category);
     const topic=hint || '주제 확인';
     if(angle.strength) return {
         topic, reader:angle.reader, generic:angle.strength<2 || !hint, question:angle.question, search:angle.revisit,
@@ -380,13 +436,16 @@ function makeText(p:Omit<DailyPlan,'text'>, day:string, why:string[], terms:stri
         '【왜 오늘 검토할까 · '+(day || '회차 날짜 미확인')+'】\n'+(why.join('\n')||'최근 관측 근거를 먼저 확보하세요.')+
             '\n관측 시각과 사건·운영일을 구분하세요. 위 수치와 추천 근거는 편집용입니다. 원고에 넣거나 실시간 인기의 증거로 단정하지 마세요.',
         '【예상 독자】 '+p.reader+'\n【첫 문단에서 답할 질문】 '+p.question,
-        '【검색 제목】 '+p.seoTitle+'\n【홈판 제목】 '+p.feedTitle+
-            '\n첫 제목의 핵심어와 두 번째 제목의 구체적인 장면을 한 줄로 묶어 최종 제목 하나를 고르세요. 제목의 질문에 직접 답하고 핵심어를 반복하지 마세요.',
+        '【홈판 추천 제목】 '+p.hook.title+'\n【대표 사진에서 눈에 띌 장면】 '+p.hook.stop+
+            '\n【클릭할 이유 · 편집용 가설】 '+p.hook.reason+'\n【첫 문단에서 줄 답】 '+p.hook.payoff+
+            '\n제목과 대표 사진은 같은 질문을 가리켜야 합니다. 첫 두 문장에서 확인한 답부터 주고, 근거가 없으면 제목을 고치거나 발행을 보류하세요.',
+        '【검색 제목】 '+p.seoTitle+'\n【홈판 제목】 대안 · '+p.feedTitle+
+            '\n추천 제목을 우선하고 검색어는 자연스럽게 한 번만 쓰세요. 본문과 맞지 않으면 대안을 참고해 한 개만 고르세요. 제목을 이어 붙이거나 핵심어를 반복하지 마세요.',
         terms.length ? '검색 후보 · '+terms.join(' / ')+' (원문에서 관련성이 확인될 때만 본문에 쓰세요. 검색량이나 자동완성 여부를 추정하지 마세요.)' : '',
         '【도입】 '+p.lead+'\n【본문 순서】\n'+p.outline.map((s,i)=>(i+1)+'. '+s).join('\n'),
         '【반드시 확인하고 넣을 내용】\n'+p.verify.join('\n')+'\n확인된 근거의 출처와 날짜를 가까이 적고, 해석은 사실과 구분하세요.',
         '【빼야 할 내용】\n'+p.avoid.join('\n'),
-        '【이미지 기획】 대표 · '+p.visual+'\n'+p.outline.map((s,i)=>'본문 '+(i+1)+' · '+s+' — '+[
+        '【이미지 기획】 대표 · '+p.hook.stop+(p.visual===p.hook.stop?'':'\n대체 구도 · '+p.visual)+'\n'+p.outline.map((s,i)=>'본문 '+(i+1)+' · '+s+' — '+[
             '답을 뒷받침하는 대상이나 자료 한 지점을 가까이 보여 주세요.',
             '같은 기준으로 차이를 확인할 수 있는 두 장면을 나란히 배치하세요.',
             '독자가 다시 볼 경로와 시점을 직접 만든 체크리스트 한 장에 담으세요.',
@@ -406,24 +465,28 @@ export function dailyPrompt(input:DailyInput):DailyPlan {
     const flat=raw.replace(/\s/g,'').toLowerCase();
     const terms=restricted ? [] : [...new Set(strings(input.searchTerms).map(phrase).filter(term=>term &&
         term.split(' ').some(word=>word.length>=2 && flat.includes(word.toLowerCase()))))].slice(0,4);
-    const why=strings(input.why).filter(line=>!sensitive.test(line)).slice(0,5);
+    const why=strings(input.why).filter(line=>!sensitive.test(line)&&!/클릭률|\bctr\b|노출\s*보장/i.test(line)).slice(0,5);
     const urls=[...new Set((Array.isArray(input.urls)?input.urls.slice(0,10):[]).map(publicSource).filter(Boolean))].slice(0,5);
     const hint=terms.find(t=>flat.includes(t.replace(/\s/g,'').toLowerCase()))||phrase(keyword)||phrase(title);
     const spec=restricted||!raw ? caution : sketch(raw,hint,clean(input.category,28));
     const sources=strings(input.sourceTitles);
-    const original=(s:string)=>[...sources,raw].some(t=>t.replace(/[^\p{L}\p{N}]/gu,'')===s.replace(/[^\p{L}\p{N}]/gu,''));
+    const key=(s:string)=>s.toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+    const original=(s:string)=>[...sources,raw].some(t=>key(t)===key(s));
     const seo=spec.topic+', '+spec.search;
     const hook=spec.question.includes(spec.topic)||spec.topic.length+spec.question.length>60 ? spec.question : spec.topic+', '+spec.question;
+    const feedTitle=original(hook) ? spec.topic+', '+spec.middle : hook;
+    const editorial=homeHook(spec,line=>original(line)||key(line)===key(seo),feedTitle);
     const p={
-        generic:spec===caution || spec.topic==='주제 확인' || !!spec.generic,reader:spec.reader,question:spec.question,
+        hook:editorial,
+        generic:!editorial.title || spec===caution || spec.topic==='주제 확인' || !!spec.generic,reader:spec.reader,question:spec.question,
         seoTitle:original(seo) ? spec.topic+', '+spec.end : seo,
-        feedTitle:original(hook) ? spec.topic+', '+spec.middle : hook,
+        feedTitle,
         lead:spec.lead,
         outline:[spec.topic+' · '+spec.question,spec.middle,spec.end],
         visual:spec.visual,
         verify:[spec.check,findGap(spec,sources)],
         avoid:[spec.exclude,'원문 제목·문장 복제, 가짜 인용, 지어낸 체험담과 날짜·가격, 검색 순위나 홈판 노출 약속'],
     };
-    const research=input.needsCheck!==false || !urls.length || !day || !why.length || spec===caution || spec.topic==='주제 확인';
+    const research=input.needsCheck!==false || !p.hook.title || !urls.length || !day || !why.length || spec===caution || spec.topic==='주제 확인';
     return {...p,text:makeText(p,day,why,terms,urls,research)};
 }
