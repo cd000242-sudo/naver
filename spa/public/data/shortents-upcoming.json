@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T18:40:17.436Z",
+ "builtAt": "2026-12-17T18:50:20.812Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,18 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "고려대 학생총회 개의 탄핵 논의",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-17T17:14:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-17T17:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -40,6 +39,38 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-17T18:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009351961?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명, 페루 대통령과 악수",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 3,
+   "press": 2,
+   "firstArticleAt": "2026-12-17T18:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "공동 언론발표 마친 한-페루 정상",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-17T18:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016506586?sid=100"
+    },
+    {
+     "title": "악수하는 이재명 대통령과 게이코 후지모리 페루 대통령",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T18:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014391346?sid=100"
+    },
+    {
+     "title": "공동언론발표 마친 뒤 악수하는 한-페루 정상",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-17T18:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014391344?sid=100"
     }
    ]
   }
