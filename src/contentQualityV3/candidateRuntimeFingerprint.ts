@@ -130,6 +130,7 @@ export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SOURCE_PATHS: readonly string[
   'src/automation/imageUploadPreflight.ts',
   'src/automation/immediatePublishCommitPolicy.ts',
   'src/automation/initialEditorReadiness.ts',
+  'src/automation/labelValueLines.ts',
   'src/automation/loginPageNavigationPolicy.ts',
   'src/automation/loginStatusUrlPolicy.ts',
   'src/automation/manualLoginRecoveryPolicy.ts',

@@ -12,6 +12,7 @@ import type { ModernRichFormat } from './articleBodyStyle.js';
 // Type-only on purpose: this file is inlined into the renderer bundle (copy-static), where a value import would be missing.
 import type { BodyTextColor } from './recommendedFormatProfile.js';
 import { renderModernParagraph, type ModernParagraphTools } from './modernInlineFormat.js';
+import { mergeLabelValueRuns, tightenLabelValueRuns } from './labelValueLines.js';
 
 export interface MobileRichHtmlOptions {
   maxChunkChars?: number;
@@ -1709,7 +1710,7 @@ export function buildPastePreviewText(
   text: string,
   options: { maxChunkChars?: number } = {},
 ): string {
-  const source = String(text ?? '');
+  const source = tightenLabelValueRuns(String(text ?? ''));
   if (!source.trim()) return '';
   const maxChunkChars = options.maxChunkChars ?? DEFAULT_MAX_CHUNK_CHARS;
 
@@ -1863,7 +1864,7 @@ export function buildMobileRichHtml(text: string, options: MobileRichHtmlOptions
     return out.join('\n');
   })();
 
-  const blocks = stitched.split(/\n{2,}/).map(block => block.trim()).filter(Boolean);
+  const blocks = tightenLabelValueRuns(stitched).split(/\n{2,}/).map(block => block.trim()).filter(Boolean);
   const nodes: RenderNode[] = [];
   const headings: HeadingEntry[] = [];
   let currentSectionIndex = 0;
@@ -1900,7 +1901,13 @@ export function buildMobileRichHtml(text: string, options: MobileRichHtmlOptions
       continue;
     }
 
-    for (const line of lines) {
+    for (const line of mergeLabelValueRuns(lines)) {
+      // [2026-12-17] A run of "label : value" lines is one summary: one paragraph with <br> breaks, no spacer inside.
+      if (line.includes('\n')) {
+        pendingAnswerNumber = null;
+        nodes.push({ type: 'paragraph', text: line, plain: stripInlineMarkdown(line), score: 0, priority: 0, sectionIndex: currentSectionIndex, endsSourceLine: true });
+        continue;
+      }
       if (isReadableStandaloneAnswerLabel(line)) {
         pendingAnswerNumber = pendingAnswerNumber ?? (qaSequence > 0 ? qaSequence : null);
         continue;
