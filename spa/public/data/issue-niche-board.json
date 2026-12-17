@@ -1,20 +1,643 @@
 {
-  "publishedAt": "2026-12-17T08:59:41.685Z",
+  "publishedAt": "2026-12-17T22:19:47.810Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
     "issues": 18,
     "candidates": 240,
     "niche": 0,
-    "preemption": 2,
+    "preemption": 7,
     "pending": 0
   },
   "freeSample": {
-    "day": "2026-12-17",
+    "day": "2026-12-18",
     "keywords": []
   },
   "rows": [],
   "observations": [
+    {
+      "keyword": "시댄스 2.6 출시",
+      "issue": "시댄스 2.6",
+      "topic": "시댄스 2.6",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 27,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 27",
+        "선점 후보 — 경쟁 문서 27건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "사진·음성·명령어 넣자 5분 만에 영상 만드는 AI 보도",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "시댄스 2.6 출시, 사진·음성·명령어로 5분 영상 만들기",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "시댄스 2.6 출시 소식에 무료 범위랑 가격표부터 다시 열어보게 되네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "시댄스 가격",
+          "searchVolume": 240,
+          "frame": "price"
+        },
+        {
+          "keyword": "시댄스 무료",
+          "searchVolume": 40,
+          "frame": "generic"
+        },
+        {
+          "keyword": "시댄스 2.6",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "시댄스 가격",
+          "searchVolume": 240,
+          "documentCount": 958,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "시댄스 무료",
+          "searchVolume": 40,
+          "documentCount": 1008,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-17T22:17:52.848Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "시댄스 2.6 성능",
+      "issue": "시댄스 2.6",
+      "topic": "시댄스 2.6",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 26,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 26",
+        "선점 후보 — 경쟁 문서 26건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "사진·음성·명령어 넣자 5분 만에 영상 만드는 AI 보도",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "시댄스 2.6 성능 사진·음성·명령어로 5분 영상 될까",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "시댄스 2.6 성능 2.0이랑 같은 프롬프트로 돌려보면 갈리는 데가 있네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "시댄스 가격",
+          "searchVolume": 240,
+          "frame": "price"
+        },
+        {
+          "keyword": "시댄스 무료",
+          "searchVolume": 40,
+          "frame": "generic"
+        },
+        {
+          "keyword": "시댄스 2.0",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "시댄스 가격",
+          "searchVolume": 240,
+          "documentCount": 958,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "시댄스 무료",
+          "searchVolume": 40,
+          "documentCount": 1008,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-17T22:17:52.848Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "김규리 치어리더 매력",
+      "issue": "김규리 치어리더 매력",
+      "topic": "김규리 치어리더 매력",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": false,
+      "origin": "head",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 57,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 57",
+        "선점 후보 — 경쟁 문서 57건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "김규리 치어리더의 춤선과 매력을 담은 사진 기사 보도",
+        "basis": "뉴스 헤드라인 5건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "김규리 치어리더 매력 사진 기사 속 춤선과 쭉 뻗은 라인",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "김규리 치어리더 매력 사진만 보면 의외로 놓치는 춤선 포인트가 있어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "김규리 치어리더",
+          "searchVolume": 110,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "김규리 치어리더",
+          "searchVolume": 110,
+          "documentCount": 153,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-17T22:17:52.848Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "시댄스 2.6 사용법",
+      "issue": "시댄스 2.6",
+      "topic": "시댄스 2.6",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 64,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 1,
+      "reasons": [
+        "문서수 64",
+        "선점 후보 — 경쟁 문서 64건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 1건)"
+        }
+      ],
+      "whySearch": {
+        "text": "사진·음성·명령어 넣자 5분 만에 영상 만드는 AI 보도",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "시댄스 2.6 사용법 사진·음성·명령어 넣고 5분 만에 영상 만들기",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "시댄스 2.6 사용법 무료 크레딧 다 쓰기 전에 이것부터 보셔야 해요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "시댄스 가격",
+          "searchVolume": 240,
+          "frame": "price"
+        },
+        {
+          "keyword": "시댄스 AI",
+          "searchVolume": 90,
+          "frame": "generic"
+        },
+        {
+          "keyword": "시댄스 무료",
+          "searchVolume": 40,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "시댄스 가격",
+          "searchVolume": 240,
+          "documentCount": 958,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "시댄스 AI",
+          "searchVolume": 90,
+          "documentCount": 2780,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "시댄스 무료",
+          "searchVolume": 40,
+          "documentCount": 1008,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-17T22:17:52.848Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "시댄스 2.6 기능",
+      "issue": "시댄스 2.6",
+      "topic": "시댄스 2.6",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 58,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 58",
+        "선점 후보 — 경쟁 문서 58건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "사진·음성·명령어 넣자 5분 만에 영상 만드는 AI 보도",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "시댄스 2.6 기능 사진·음성·명령어로 5분 영상 만들기",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "시댄스 2.6 기능 무료로 다 되는 줄 알았다면 가격표부터 다시 보세요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "시댄스 가격",
+          "searchVolume": 240,
+          "frame": "price"
+        },
+        {
+          "keyword": "시댄스 무료",
+          "searchVolume": 40,
+          "frame": "generic"
+        },
+        {
+          "keyword": "시댄스 2.0",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "시댄스 가격",
+          "searchVolume": 240,
+          "documentCount": 958,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "시댄스 무료",
+          "searchVolume": 40,
+          "documentCount": 1008,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-17T22:17:52.848Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "더우바오 워크",
+      "issue": "바이트댄스",
+      "topic": "바이트댄스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 93,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 2,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 93",
+        "선점 후보 — 경쟁 문서 93건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 2건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "바이트댄스 업무용 AI 에이전트 '더우바오 워크' DAU 1200만 돌파",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "더우바오 워크 DAU 1200만 바이트댄스 업무용 AI 에이전트",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "더우바오 워크 하루 1200만 명 쓰는 AI 에이전트 보니 챗봇이랑 결이 다르네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "더우바오",
+          "searchVolume": 140,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "더우바오",
+          "searchVolume": 140,
+          "documentCount": 2090,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-17T22:17:52.848Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "바이트댄스 인턴 기간",
+      "issue": "바이트댄스",
+      "topic": "바이트댄스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 132,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 132",
+        "선점 후보 — 경쟁 문서 132건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "바이트댄스 업무용 AI 에이전트 '더우바오 워크' DAU 1200만 돌파",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "바이트댄스 인턴 기간과 전환 조건, 틱톡 인턴과 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "바이트댄스 인턴 기간 보고 채용 공고 넘기면 연봉 얘기에서 다시 멈추게 되네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "바이트댄스 채용",
+          "searchVolume": 50,
+          "frame": "generic"
+        },
+        {
+          "keyword": "바이트댄스 연봉",
+          "searchVolume": 10,
+          "frame": "generic"
+        },
+        {
+          "keyword": "바이트댄스 인턴",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "바이트댄스 채용",
+          "searchVolume": 50,
+          "documentCount": 2178,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "바이트댄스 연봉",
+          "searchVolume": 10,
+          "documentCount": 736,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-17T22:17:52.848Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
     {
       "keyword": "AI 권리장전 10개항",
       "issue": "AI 권리장전",
@@ -75,7 +698,8 @@
       "monetize": null,
       "measuredAt": "2026-12-17T08:58:34.807Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "장윤정母 징역 10개월",
@@ -141,7 +765,8 @@
       "monetize": null,
       "measuredAt": "2026-12-17T08:58:34.807Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "플랜티넷 블라인드",
@@ -2766,1049 +3391,164 @@
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified",
       "carried": true
-    },
-    {
-      "keyword": "샐러리 플로어 뜻",
-      "issue": "샐러리",
-      "topic": "샐러리",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 180,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 2,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 180",
-        "선점 후보 — 경쟁 문서 180건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 2건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "KBO 전 구단 샐러리캡 준수, 키움 48억 최하위로 하한선 주목",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "정보",
-      "adsenseFit": true,
-      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
-      "titles": {
-        "seo": {
-          "text": "샐러리 플로어 뜻 KBO 2027년 하한선 도입과 키움 48억 상황",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "샐러리 플로어 뜻 찾아보니 키움 48억이 왜 문제인지 이제야 보이네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 4,
-      "kinTop": null,
-      "monetize": {
-        "verdict": "bad",
-        "points": [
-          {
-            "text": "1) 만족 조건: '샐러리 플로어 뜻'은 끝에 '뜻'이 붙은 정의 검색이다. 검색자가 원하는 것은 도구 URL, 구매처, 절차가 아니다. '팀 연봉 총액의 최저 하한선'이라는 정보 한 줄이면 끝난다. 스포츠 기사에서 이 용어를 보고 들어온 야구나 농구 팬이 주 검색자로 보인다."
-          },
-          {
-            "text": "2) 광고 클릭 상태: '샐러리 플로어 뜻'에는 구매, 비교, 신청 의도가 섞여 있지 않다. 용어 확인이 목적이라 광고를 누를 동기가 거의 없다. 광고가 붙는다면 스포츠 중계나 굿즈, 일반 리마케팅 정도이고, 고단가 업종(금융, 보험, 법률)과 이어질 고리가 없다. '샐러리'라는 단어 때문에 연봉이나 이직 광고가 매칭될 수는 있다. 하지만 검색 맥락이 구단 연봉 제도라서 클릭으로 이어지지 않는다."
-          },
-          {
-            "text": "3) 체류 시간: '샐러리 플로어 뜻'은 한 줄 얻고 나가는 검색이다. 구글 강조 스니펫이나 네이버 지식백과, 기사 본문 설명이 검색 결과에서 바로 답을 준다. 클릭 자체가 일어나지 않을 가능성이 크다. 들어와도 첫 문단을 읽으면 이탈한다."
-          },
-          {
-            "text": "4) 확장성: 같이 검색되는 확인된 검색어가 '(없음)'이다. '샐러리 플로어 뜻'을 중심으로 이어지는 하위 질문(제도 비교, 위반 시 제재, 구단별 현황 등)이 실측으로 확인되지 않는다는 뜻이다. 글 하나로 여러 검색어를 묶어 받을 근거가 없다. 단독 정의 검색이라 수요가 뉴스 이슈 시점에만 잠깐 생겼다가 사라지는 형태일 가능성이 높다."
-          }
-        ],
-        "angle": "단독 글로는 쓰지 않는다. 굳이 다룬다면 '샐러리캡(상한) vs 샐러리 플로어(하한) vs 사치세' 비교 해설 글을 쓰고, 그 안의 한 섹션으로 정의를 넣는다. 리그별(KBO, NBA, MLS 등) 제도 차이를 표로 정리해 '읽어야 풀리는' 구조로 만든다. 구체 금액이나 기준은 반드시 공식 발표를 확인하고 출처를 단다. 이 경우에도 메인 키워드는 '샐러리"
-      },
-      "measuredAt": "2026-12-15T21:26:31.563Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "퍼플렉시티 근황",
-      "issue": "퍼플렉시티",
-      "topic": "퍼플렉시티",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 282,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 282",
-        "선점 후보 — 경쟁 문서 282건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "퍼플렉시티, 기업가치 47조원으로 투자 유치…엔비디아 참여",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "퍼플렉시티 근황 기업가치 47조 투자 유치, 엔비디아 참여",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "퍼플렉시티 근황 따라 코멧까지 깔아봤는데 사용법이 검색할 때랑 생각보다 달라요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "퍼플렉시티 코멧",
-          "searchVolume": 40,
-          "frame": "generic"
-        },
-        {
-          "keyword": "퍼플렉시티 프로 무료",
-          "searchVolume": 20,
-          "frame": "generic"
-        },
-        {
-          "keyword": "퍼플렉시티 사용법",
-          "searchVolume": 20,
-          "frame": "howto"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "퍼플렉시티 코멧",
-          "searchVolume": 40,
-          "documentCount": 1430,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "퍼플렉시티 프로 무료",
-          "searchVolume": 20,
-          "documentCount": 7948,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "퍼플렉시티 사용법",
-          "searchVolume": 20,
-          "documentCount": 31748,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "퍼플렉시티 주식",
-          "searchVolume": 10,
-          "documentCount": 7953,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-15T21:26:31.563Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "이스타항공 리버리 1호기",
-      "issue": "이스타항공 리버리 1호기",
-      "topic": "이스타항공 리버리 1호기",
-      "lane": "realtime",
-      "issueType": "entertainment",
-      "isDerived": false,
-      "origin": "head",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 10,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 10",
-        "선점 후보 — 경쟁 문서 10건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "이스타항공이 신규 리버리를 입힌 1호기를 공개했다",
-        "basis": "뉴스 헤드라인 3건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "이스타항공 리버리 1호기 공개 신규 리버리 달라진 점 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "이스타항공 리버리 1호기 새 옷 입은 모습 예전 도장이랑 나란히 보면 달라요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "이스타항공 신규 도장",
-          "searchVolume": 40,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "이스타항공 신규 도장",
-          "searchVolume": 40,
-          "documentCount": 281,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-15T09:27:34.573Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "메리엄웹스터 에이전시",
-      "issue": "메리엄-웹스터",
-      "topic": "메리엄-웹스터",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 13,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 13",
-        "선점 후보 — 경쟁 문서 13건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메리엄-웹스터가 AI 시대 인간 주체성 뜻하는 '에이전시'를 올해의 단어로 꼽았다",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메리엄웹스터 에이전시 뜻과 올해의 단어 3개, AI 불안감 배경",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메리엄웹스터 에이전시 뜻 사전 항목을 다시 읽어보니 생각보다 결이 다르네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메리엄웹스터 사전",
-          "searchVolume": 10,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메리엄웹스터 사전",
-          "searchVolume": 10,
-          "documentCount": 4209,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-15T09:27:34.573Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
     }
   ],
   "rejectedCount": 0,
   "issues": [
     {
-      "issue": "김규하 합참의장 후보자",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "청문회에서 군 정치중립을 강조하고 12·3 계엄을 내란이라 밝혀서",
-      "headlines": [
-        {
-          "title": "김규하 합참의장 후보자 \"어떤 경우에도 軍의 정치적 중립 지키겠다\"",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-17T05:39:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005366873?sid=100"
-        },
-        {
-          "title": "김규하 합참의장 후보 \"전작권 전환 후 지휘 일원화 필요\"",
-          "press": "sidae.com",
-          "publishedAt": "2026-12-17T07:24:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/417/0001168328?sid=100"
-        },
-        {
-          "title": "김규하 합참의장 후보자 \"어떤 경우에도 軍의 정치중립 지킬 것\"",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-17T05:19:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016505476?sid=100"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "김규하",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김규하 합참의장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "한준호 장관 이해충돌",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "권익위가 한준호에게 중수청 이해충돌 시 2주 내 직무회피를 요구해서",
-      "headlines": [
-        {
-          "title": "권익위 \"한준호, 중수청 이해충돌시 2주내 직무회피해야\"",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-17T07:22:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016506048?sid=100"
-        },
-        {
-          "title": "[속보]권익위 “한준호, 중수청 이해충돌시 2주내 직무회피해야”",
-          "press": "munhwa.com",
-          "publishedAt": "2026-12-17T08:35:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/021/0002840848?sid=100"
-        },
-        {
-          "title": "행안부, ‘피고발 한준호’ 직무회피 대상인지 검토",
-          "press": "donga.com",
-          "publishedAt": "2026-12-16T19:35:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/020/0003770428?sid=102"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "미중 무역휴전 연장",
+      "issue": "이재명 대통령 페루",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "stable",
       "isHot": true,
-      "why": "중국 상무부가 내년 1월 만료될 미중 무역휴전을 추가 연장한다고 밝혀서",
+      "why": "취임 후 첫 한-페루 정상회담에서 FTA 성과 바탕 교역확대·방산협력 확대 논의",
       "headlines": [
         {
-          "title": "中 \"미중 무역휴전 연장할 것…양국 기업에 양호한 환경 제공\"",
+          "title": "李대통령 \"한-페루 FTA 성과 바탕 교역확대…방산 지속협력\"",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-17T07:45:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016506139?sid=104"
+          "publishedAt": "2026-12-17T18:52:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016506590?sid=100"
         },
         {
-          "title": "[속보] 中상무부 \"미중, 무역 휴전 합의 연장할 것\"",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-17T07:22:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005366946?sid=104"
+          "title": "이 대통령 “페루, K-방산 남미 최대 파트너…FTA 성과 바탕 투자 확대”",
+          "press": "news.kbs.co.kr",
+          "publishedAt": "2026-12-17T21:17:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/056/0012315774?sid=100"
         },
         {
-          "title": "중 \"미중 무역 휴전 연장할 것…양국 기업에 양호한 환경 제공\"",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2026-12-17T07:23:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/055/0001411270?sid=104"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "코스피 회복",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "반도체 강세와 기관 매수로 코스피가 2%대 올라 5100선을 회복해서",
-      "headlines": [
-        {
-          "title": "코스피, 2%대 상승 5,100대 회복…코스닥 1.5%↑(종합)",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-17T06:57:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016505939?sid=101"
-        },
-        {
-          "title": "코스피 상승 출발 5,100 회복...반도체주 중심 강세",
-          "press": "ytn.co.kr",
-          "publishedAt": "2026-12-17T05:41:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/052/0002448175?sid=101"
-        },
-        {
-          "title": "코스피, 2%대 상승 5,100대 회복…코스닥 1.5%↑",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2026-12-17T06:43:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/055/0001411260?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "코스피 회복 전망",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "코스피 회복 이유",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "코스피 회복 언제쯤",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "올해의 선수 수상자들",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "셰플러가 5년 연속 PGA 투어 올해의 선수로 뽑혀 우즈와 나란히 해서",
-      "headlines": [
-        {
-          "title": "셰플러, PGA 투어 5연속 '올해의 선수'",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-17T08:39:00.000Z",
-          "link": "https://m.sports.naver.com/golf/article/009/0005779484"
-        },
-        {
-          "title": "셰플러, 5년 연속 PGA 투어 올해의 선수…우즈와 어깨 나란히",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-16T21:49:00.000Z",
-          "link": "https://m.sports.naver.com/golf/article/001/0016503957"
-        },
-        {
-          "title": "셰플러, 5년 연속 PGA 투어 올해의 선수 선정",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2026-12-16T22:41:00.000Z",
-          "link": "https://m.sports.naver.com/golf/article/055/0001411137"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "장윤정母 징역 10개월",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "장윤정 모친이 딸 이름을 내세운 사기로 항소심도 징역 10개월을 받아서",
-      "headlines": [
-        {
-          "title": "[속보] “정말 잘못했습니다” 장윤정母 눈물 흘렸지만… 또 징역 10개월...",
-          "press": "seoul.co.kr",
-          "publishedAt": "2026-12-17T08:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/081/0003709958?sid=102"
-        },
-        {
-          "title": "'딸 내세워 3천만원 사기 혐의'…장윤정母 2심도 징역 10개월",
-          "press": "nocutnews.co.kr",
-          "publishedAt": "2026-12-17T06:34:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/079/0004221436?sid=102"
-        },
-        {
-          "title": "장윤정 母, 징역 10개월 선고…딸 이름 내세워 3100만원 사기",
-          "press": "sportsseoul.com",
-          "publishedAt": "2026-12-17T07:31:00.000Z",
-          "link": "https://m.entertain.naver.com/article/468/0001288484"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "김지민",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "내년 2월 출산을 앞둔 만삭 김지민과 남편 김준호 근황이 연이어 전해져서",
-      "headlines": [
-        {
-          "title": "김지민, 내년 2월 출산 앞두고 “배가 4개월 같아”…괜찮나?",
-          "press": "kormedi.com",
-          "publishedAt": "2026-12-17T04:12:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/296/0000108717?sid=103"
-        },
-        {
-          "title": "김준호 “♥김지민, 내 뱃살 보고 바람 못 피우겠다고”",
-          "press": "sports.donga.com",
-          "publishedAt": "2026-12-16T23:47:00.000Z",
-          "link": "https://m.entertain.naver.com/article/382/0001310946"
-        },
-        {
-          "title": "\"♥김준호, 바람은 못 피워\"…출산 두 달 앞둔 김지민, 남편 향한 거침...",
-          "press": "tenasia.co.kr",
-          "publishedAt": "2026-12-17T06:32:00.000Z",
-          "link": "https://m.entertain.naver.com/article/312/0000789390"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "김준호 김지민 2세",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김지민 출산일",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김지민 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김지민 김준호",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김지민 팩트",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김지민 재생크림",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김준호 김지민",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "유상무 김지민",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "김지민 출산",
-          "reason": "2월 출산 예정이라 출산 소식 대기",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "김지민 아기 성별",
-          "reason": "출산 앞두고 성별 공개 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "김지민 출산휴가",
-          "reason": "방송 활동 공백 여부 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "김지민 산후조리원",
-          "reason": "출산 후 조리 근황 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "티머니모빌리티 개인정보 유출",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "티머니모빌리티 PG결제 시스템 해킹으로 결제내역 8만6천여건이 유출돼서",
-      "headlines": [
-        {
-          "title": "[단독]티머니모빌리티 해킹으로 개인정보 유출…결제내역 8만6000여건 털...",
-          "press": "fnnews.com",
-          "publishedAt": "2026-12-17T04:49:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/014/0005620828?sid=105"
-        },
-        {
-          "title": "티머니모빌리티 PG결제서 개인정보 유출…결제내역 8만6천여건",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-17T06:29:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016505797?sid=105"
-        },
-        {
-          "title": "티머니모빌리티 업무 시스템 해킹 당해…결제 내역 8.6만건 유출",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-17T07:02:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014390551?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "티머니모빌리티",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "노원구",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "노원구 기원 지인 살해범 1심 징역 17년과 상계주공1단지 재건축 소식이 나와서",
-      "headlines": [
-        {
-          "title": "불법 도박 끝 칼부림…'노원구 기원 살인' 60대 1심서 징역 17년",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-17T02:16:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005456665?sid=102"
-        },
-        {
-          "title": "노원구 기원서 지인 살해한 60대 1심서 징역 17년",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-17T02:06:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016504838?sid=102"
-        },
-        {
-          "title": "노원구 기원서 도박하다 지인 살해한 60대, 징역 17년",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-17T02:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006426893?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "노원구 날씨",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "노원구 맛집",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "노원구 아파트",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "노원구 점프",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "노원구 위치",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "노원구 대학교",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "노원구 상계동",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "서울특별시 노원구",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "노원구 재건축 일정",
-          "reason": "재건축 속도전 단지별 일정 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "현대차",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "현대차그룹 임원 인사로 삼성 출신 AI 전문가를 영입하고 중국 사업 체제를 바꿔서",
-      "headlines": [
-        {
-          "title": "[단독]현대차 중국 사업, 장재훈 부회장이 직접 이끈다",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-17T07:19:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005456860?sid=101"
-        },
-        {
-          "title": "현대차그룹, 임원 인사 단행…삼성 출신 AI 전문가 영입",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-17T01:31:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005366776?sid=103"
-        },
-        {
-          "title": "삼성에서 AI 인재 데려온 정의선… 현대차, 기술·품질에 힘 실었다",
+          "title": "이 대통령 \"페루와의 방산협력 성공, 조선산업 등으로 확대\"",
           "press": "ohmynews.com",
-          "publishedAt": "2026-12-17T05:51:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/047/0002539879?sid=101"
+          "publishedAt": "2026-12-17T21:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/047/0002539928?sid=100"
         }
       ],
-      "concentrated": [
-        {
-          "keyword": "현대차 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "현대차 종류",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "현대차 배당금",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "현대차 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "현대차 견적내기",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "현대차 주가전망",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "현대차 임원인사",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "현대차 출고조회",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "현대차 조직개편",
-          "reason": "임원 인사 뒤 조직 개편 발표",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "현대차 중국 전략",
-          "reason": "부회장 직할 체제 후 전략 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "현대차 주가 영향",
-          "reason": "인사·AI 강화의 주가 반영",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
+      "concentrated": [],
+      "nextWave": [],
       "rowCount": 0
     },
     {
-      "issue": "피지컬 인텔리전스",
-      "issueType": "fresh",
-      "lane": "tech",
+      "issue": "트럼프 엡스타인 거부권",
+      "issueType": "entertainment",
+      "lane": "realtime",
       "issueStatus": "unknown",
-      "isHot": false,
-      "why": "피지컬 인텔리전스가 15억 달러 투자를 유치하고 로봇 AI 'π1'을 공개해서",
+      "isHot": true,
+      "why": "美의회가 엡스타인 파일 공개법 재가결로 트럼프 거부권 무력화",
       "headlines": [
         {
-          "title": "美 피지컬 인텔리전스, 15억 달러 투자 유치...범용 인공지능 모델 ''π1...",
-          "press": "irobotnews.com",
-          "publishedAt": "2026-12-17T05:50:00.000Z",
-          "link": "https://www.irobotnews.com/news/articleView.html?idxno=50161"
+          "title": "美의회, 트럼프 거부권 무효화…엡스타인 자료공개 강제(종합)",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-17T19:37:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014391383?sid=104"
         },
         {
-          "title": "피지컬 인텔리전스, 장시간 작업 겨냥한 로봇 AI 'π1' 공개…멀티모달...",
-          "press": "digitaltoday.co.kr",
-          "publishedAt": "2026-12-17T00:22:00.000Z",
-          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723306"
-        },
-        {
-          "title": "피지컬 인텔리전스 π1, 로봇 작업 지속 시간 39초에서 6분 53초로 10배 ...",
-          "press": "wikitree.co.kr",
-          "publishedAt": "2026-12-16T16:40:00.000Z",
-          "link": "https://www.wikitree.co.kr/articles/1183901"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "피지컬 인텔리전스 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "피지컬",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "피지컬 인텔리전스 상장",
-          "reason": "대형 투자 후 상장 가능성",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "AI 권리장전",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "미 민주당이 AI 출시 전 안전성 심사 등 10개항 AI 권리장전을 발표해서",
-      "headlines": [
-        {
-          "title": "美 민주당, 'AI 권리장전' 발표…트럼프에 제동",
-          "press": "view.asiae.co.kr",
-          "publishedAt": "2026-12-17T01:59:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/277/0005857730?sid=104"
-        },
-        {
-          "title": "\"AI 출시 전 안전성 심사 의무화\"…美민주당, AI 권리장전 공개",
+          "title": "미 의회, 트럼프에 반기…'엡스타인 법' 거부권 무력화",
           "press": "mt.co.kr",
-          "publishedAt": "2026-12-17T06:13:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005456800?sid=104"
+          "publishedAt": "2026-12-17T21:06:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005457141?sid=104"
         },
         {
-          "title": "美민주, 10개항 'AI 권리장전' 발표…트럼프와 충돌 예고",
+          "title": "美 하원, 트럼프에 반기…엡스타인 법안 거부권 무효화",
           "press": "fnnews.com",
-          "publishedAt": "2026-12-17T03:08:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/014/0005620775?sid=104"
+          "publishedAt": "2026-12-17T16:03:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/014/0005621151?sid=104"
         }
       ],
-      "concentrated": [
-        {
-          "keyword": "ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "AI 권리장전 법안",
-          "reason": "실제 입법 추진 여부 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "GPT-6.3 아스트라",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "dead",
-      "isHot": false,
-      "why": "GPT-6.3 아스트라가 손짓으로 비밀번호를 간파하고 파쇄 문서를 20분 만에 복원해서",
-      "headlines": [
-        {
-          "title": "손짓 읽고 비밀번호 뚫었다…'아스트라'에 보안 비상 [소셜픽]",
-          "press": "news.jtbc.co.kr",
-          "publishedAt": "2026-12-16T23:23:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/437/0000525976?sid=104"
-        },
-        {
-          "title": "中 수학자, 美GPT 최신 모델로 10시간 만에 암호해독 새 해법 찾았다",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-17T01:48:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006426881?sid=104"
-        },
-        {
-          "title": "\"3D 게임에 포털까지 뚝딱\", GPT-6.3 아스트라 써보니",
-          "press": "game.donga.com",
-          "publishedAt": "2026-12-17T03:20:00.000Z",
-          "link": "https://game.donga.com/125649/"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "GPT-6.3 아스트라 공개",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
+      "concentrated": [],
       "nextWave": [],
       "rowCount": 0
     },
     {
-      "issue": "제미나이 디시전 2",
+      "issue": "외국인 주식 순매도",
       "issueType": "fresh",
-      "lane": "tech",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "외국인이 11월 국내 주식 약 20조원 순매도, 3개월 연속 팔자",
+      "headlines": [
+        {
+          "title": "외국인, 11월 주식 19兆 순매도…채권은 2개월 연속 순투자",
+          "press": "biz.chosun.com",
+          "publishedAt": "2026-12-17T21:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/366/0001212464?sid=101"
+        },
+        {
+          "title": "외국인, 11월 국내 주식 20조원 순매도…석 달째 '팔자'",
+          "press": "fnnews.com",
+          "publishedAt": "2026-12-17T21:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/014/0005621170?sid=101"
+        },
+        {
+          "title": "외국인, 11월 韓 주식 20조 가까이 순매도…3개월 연속 매도세",
+          "press": "view.asiae.co.kr",
+          "publishedAt": "2026-12-17T21:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/277/0005858057?sid=101"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "김규리 치어리더 매력",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "김규리 치어리더의 춤선과 매력을 담은 사진 기사 보도",
+      "headlines": [
+        {
+          "title": "[사진] 김규리 치어리더, 쭉 뻗은 매력",
+          "press": "osen.co.kr",
+          "publishedAt": "2026-12-17T14:17:00.000Z",
+          "link": "https://m.sports.naver.com/basketball/article/109/0005654882"
+        },
+        {
+          "title": "[사진] 김규리 치어리더, 춤선 예쁜 매력 덩어리",
+          "press": "osen.co.kr",
+          "publishedAt": "2026-12-17T14:17:00.000Z",
+          "link": "https://m.sports.naver.com/basketball/article/109/0005654885"
+        },
+        {
+          "title": "'골때리는그녀들' 오디션(골때녀)",
+          "press": "bntnews.co.kr",
+          "publishedAt": "2025-11-20T22:48:00.000Z",
+          "link": "https://www.bntnews.co.kr/article/view/bnt202511210006"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "올해 세 번째",
+      "issueType": "fresh",
+      "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": false,
-      "why": "구글이 판단 전용 AI '제미나이 디시전 2'를 성능 높이고 가격 유지해 공개해서",
+      "why": "ECB가 올해 세 번째 금리 인상으로 예금금리 연 2.75% 상향",
       "headlines": [
         {
-          "title": "구글, 판단 전용 AI '제미나이 디시전 2' 공개...성능 높이고 가격 유지",
-          "press": "aitimes.com",
-          "publishedAt": "2026-12-17T06:58:00.000Z",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218570"
+          "title": "[2보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-17T13:35:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016506495?sid=104"
         },
         {
-          "title": "\"답변 생성 넘어 밀리초 단위로 판단하는 AI\"…구글 딥마인드, '제미나이...",
-          "press": "aitimes.kr",
-          "publishedAt": "2026-12-16T00:08:00.000Z",
-          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43243"
+          "title": "ECB, 올해 세 번째 금리 인상…예금금리 연 2.75%",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-17T13:46:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014391217?sid=104"
         },
         {
-          "title": "전화·문자부터 OS 제어까지…한·미 AI ‘에이전트 전쟁’ 막 올랐다",
-          "press": "g-enews.com",
-          "publishedAt": "2026-12-16T06:14:00.000Z",
-          "link": "https://www.g-enews.com/view.php?ud=202612161445037315fbbec65dfb_1"
+          "title": "ECB 올해 세 번째 금리 인상…예금금리 연 2.75％",
+          "press": "news.sbs.co.kr",
+          "publishedAt": "2026-12-17T14:11:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/055/0001411346?sid=104"
         }
       ],
       "concentrated": [
         {
-          "keyword": "제미나이",
+          "keyword": "올해",
           "searchVolume": null,
           "origin": "autocomplete"
         }
@@ -3817,85 +3557,78 @@
       "rowCount": 0
     },
     {
-      "issue": "구글",
-      "issueType": "fresh",
-      "lane": "tech",
+      "issue": "드라마",
+      "issueType": "entertainment",
+      "lane": "realtime",
       "issueStatus": "stable",
-      "isHot": false,
-      "why": "구글이 아동 계정에 AI를 강제 적용해 역대 최대 1.4조원 벌금을 물게 돼서",
+      "isHot": true,
+      "why": "KT스튜디오지니, 구글 AI 기술로 영화·드라마 제작 고도화 발표",
       "headlines": [
         {
-          "title": "구글, 학교·가정서 ‘AI 챗봇’ 끌 수 있게 바꾼다",
-          "press": "hani.co.kr",
-          "publishedAt": "2026-12-17T06:24:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/028/0002837332?sid=104"
+          "title": "KT 스튜디오지니, 구글 AI 기술로 영화·드라마 제작",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-17T01:56:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016504764?sid=105"
         },
         {
-          "title": "\"학부모 몰래 챗봇 켰다가\"…구글 1조4000억 물어낸다",
+          "title": "김우빈 드라마 터지자 '27배' 껑충…카카오 웹툰도 '홈런'",
           "press": "hankyung.com",
-          "publishedAt": "2026-12-17T07:12:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005366941?sid=104"
+          "publishedAt": "2026-12-16T05:10:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005366373?sid=103"
         },
         {
-          "title": "구글, 아동 AI 강제 적용 1.4조 원 벌금...역대 최대",
-          "press": "ytn.co.kr",
-          "publishedAt": "2026-12-16T22:37:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/052/0002447956?sid=104"
+          "title": "교육부, 교육공동체협력과 신설…교권 보호 강화",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-17T09:13:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014391011?sid=102"
         }
       ],
       "concentrated": [
         {
-          "keyword": "구글 제미나이",
+          "keyword": "드라마 시청률 순위",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "구글 주가",
+          "keyword": "드라마 추천",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "구글 번역기",
+          "keyword": "드라마 순위",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "구글 영국",
+          "keyword": "문무 드라마",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "구글 클래스룸",
+          "keyword": "드라마 대리수능",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "구글 원",
+          "keyword": "드라마 신의구슬",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "구글 폼",
+          "keyword": "기프트 드라마",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "구글 홈",
+          "keyword": "드라마 로키",
           "searchVolume": null,
           "origin": "autocomplete"
         }
       ],
       "nextWave": [
         {
-          "keyword": "구글 항소",
-          "reason": "역대 최대 벌금 불복 여부",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "구글 소송 결과",
-          "reason": "10대 관련 소송 진행 관심",
+          "keyword": "AI 드라마 공개일",
+          "reason": "구글 AI 활용 첫 작품 시점 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -3904,78 +3637,377 @@
       "rowCount": 0
     },
     {
-      "issue": "현대차그룹",
+      "issue": "EU 틱톡 벌금",
       "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "현대차그룹이 삼성 출신 AI 전문가 영입 인사를 단행하고 아틀라스가 더 똑똑해져서",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "EU가 중독성 설계 이유로 DSA 위반 틱톡에 약 2.8조원 과징금",
       "headlines": [
         {
-          "title": "[단독]현대차 중국 사업, 장재훈 부회장이 직접 이끈다",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-17T07:19:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005456860?sid=101"
-        },
-        {
-          "title": "현대차그룹, 임원 인사 단행…삼성 출신 AI 전문가 영입",
+          "title": "\"틱톡은 24시간 슬롯머신\"…EU '중독성 기능'에 2.8조원 과징금",
           "press": "hankyung.com",
-          "publishedAt": "2026-12-17T01:31:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005366776?sid=103"
+          "publishedAt": "2026-12-17T11:47:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005367112?sid=101"
         },
         {
-          "title": "[인사] 현대차그룹",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-17T01:25:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016504551?sid=101"
+          "title": "EU '중독 유발' 틱톡에 사상 최대 과징금 부과",
+          "press": "ytn.co.kr",
+          "publishedAt": "2026-12-17T19:20:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/052/0002448474?sid=104"
+        },
+        {
+          "title": "EU, DSA 위반 틱톡에 2조7361억원 기록적 벌금 부과(종합)",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-17T11:55:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014391174?sid=104"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "샤이니 종현 9주기",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "샤이니 故종현 9주기, 공식 계정 '늘 당신을 사랑합니다' 추모",
+      "headlines": [
+        {
+          "title": "故 샤이니 종현 9주기 추모…빛이나 경매",
+          "press": "topstarnews.net",
+          "publishedAt": "2026-12-17T17:22:00.000Z",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303523"
+        },
+        {
+          "title": "샤이니 공식 계정, 故 종현 9주기 추모 “늘 당신을 사랑합니다”",
+          "press": "sports.khan.co.kr",
+          "publishedAt": "2026-12-17T15:14:00.000Z",
+          "link": "https://m.entertain.naver.com/article/144/0001155583"
+        },
+        {
+          "title": "故 종현, 어느덧 9주기…샤이니 SNS \"늘 당신을 사랑합니다\"",
+          "press": "mydaily.co.kr",
+          "publishedAt": "2026-12-17T16:02:00.000Z",
+          "link": "https://m.entertain.naver.com/article/117/0004134136"
         }
       ],
       "concentrated": [
         {
-          "keyword": "현대차그룹 임원인사",
+          "keyword": "샤이니",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "현대차그룹 채용",
+          "keyword": "샤이니 종현",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "이준영",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "군 복무 중인 이준영, 펀덱스어워드서 '포핸즈'로 대상 2관왕",
+      "headlines": [
+        {
+          "title": "군대 간 이준영, 대상 받았다…“초라한 제가 대신” 시상대 오른 아버...",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-17T08:32:00.000Z",
+          "link": "https://m.entertain.naver.com/article/009/0005779438"
+        },
+        {
+          "title": "이준영, 군대 가 있는 사이 일냈다…6주 연속 1위 찍고 대상까지",
+          "press": "tenasia.co.kr",
+          "publishedAt": "2026-12-17T06:30:00.000Z",
+          "link": "https://m.entertain.naver.com/article/312/0000789383"
+        },
+        {
+          "title": "'참교육'·이준영 펀덱스어워드 대상…올해 최고 콘텐츠, 데이터로 선정",
+          "press": "mediatoday.co.kr",
+          "publishedAt": "2026-12-17T05:16:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/006/0000139310?sid=103"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "이준영 나무위키",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "현대차그룹 계열사",
+          "keyword": "이준영 군대",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "현대차그룹 인사",
+          "keyword": "이준영 유키스",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "현대차그룹 주가",
+          "keyword": "이준영 배우",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "현대차그룹 개편",
+          "keyword": "이준영 드라마",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "현대차그룹 회장",
+          "keyword": "이준영 약한영웅",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "현대차그룹 현대차 차이",
+          "keyword": "유키스 이준영",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "이준영 아버지",
           "searchVolume": null,
           "origin": "autocomplete"
         }
       ],
       "nextWave": [
         {
-          "keyword": "현대차그룹 조직개편",
-          "reason": "임원 인사 후속 개편 관심",
+          "keyword": "이준영 차기작",
+          "reason": "전역 후 복귀작 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "이준영 전역 날짜",
+          "reason": "복귀 시점 확인 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "미 상원 중국차",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "美 상원이 2042년까지 중국차 판매 금지법 만장일치 가결",
+      "headlines": [
+        {
+          "title": "'중국차 美 판매금지' 법안 상원 가결…中 \"권익 수호할 것\"(종합)",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-17T07:44:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016506133?sid=104"
+        },
+        {
+          "title": "美상원 ‘2042년까지 중국車 퇴출’ 법안 통과…벤츠도 막힐뻔",
+          "press": "donga.com",
+          "publishedAt": "2026-12-17T02:42:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/020/0003770500?sid=104"
+        },
+        {
+          "title": "美상원, 중국車 판매금지법 가결…中 \"무역 무기화 말라\"(종합)",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-17T09:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009351725?sid=104"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "클로드",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "앤트로픽 클로드 받아쓰기 60개 언어 확대, 中 계정 암거래 보도",
+      "headlines": [
+        {
+          "title": "구글, 최고수준 보안AI 제미나이 티타늄 출시…GPT·클로드 제쳐",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-17T01:27:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016504576?sid=104"
+        },
+        {
+          "title": "앤트로픽 클로드, 음성 받아쓰기 60개 언어로 확대…실시간 번역 베타 ...",
+          "press": "ddaily.co.kr",
+          "publishedAt": "2026-12-17T21:14:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/138/0002252539?sid=105"
+        },
+        {
+          "title": "테크타카, 챗GPT·클로드 연동…대화만으로 물류 업무 처리",
+          "press": "zdnet.co.kr",
+          "publishedAt": "2026-12-17T00:56:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/092/0002449940?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "클로드 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 요금제",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 무료",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 듀엣",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 모네",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 코워크",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 디자인",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "클로드 번역 사용법",
+          "reason": "실시간 번역 베타 이용 방법 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "클로드 계정 단속",
+          "reason": "암거래 보도 후 조치 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "클로드 신모델",
+          "reason": "경쟁 모델 출시 후 대응 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "앤트로픽",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "declining",
+      "isHot": false,
+      "why": "앤트로픽, IPO 한 달도 안 돼 엔비디아 칩 구매 위해 23조원 조달",
+      "headlines": [
+        {
+          "title": "IPO로도 부족했나…앤트로픽, 엔비디아칩 사려고 23조원 조달",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-16T23:27:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016504068?sid=104"
+        },
+        {
+          "title": "앤트로픽, 엔비디아 칩 매입에 170억달러 조달 협상",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-16T21:49:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005456475?sid=104"
+        },
+        {
+          "title": "IPO로도 부족했나… 앤트로픽, 엔비디아 칩 구매 위해 23조원 추가 조달",
+          "press": "biz.chosun.com",
+          "publishedAt": "2026-12-17T01:29:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/366/0001212270?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "앤트로픽 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 ceo",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 클로드",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 상장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 etf",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 대표",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 공모가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "앤트로픽 신용등급",
+          "reason": "대규모 조달 후 신용 평가 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "앤트로픽 실적발표",
+          "reason": "상장 후 첫 실적 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "앤트로픽 락업해제",
+          "reason": "상장 초기 물량 출회 우려",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -3989,14 +4021,8 @@
       "lane": "tech",
       "issueStatus": "rising",
       "isHot": true,
-      "why": "메타가 한국에서만 뮤즈 상위 AI 모델 사용을 막고 메타비아 임상 결과도 나와서",
+      "why": "메타, 내년부터 AI 토큰 예산제 도입·한국서 뮤즈 상위모델 제한",
       "headlines": [
-        {
-          "title": "[단독] 메타, 한국에서만 '뮤즈' 상위 AI 모델 사용 막았다",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-17T01:53:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009350315?sid=105"
-        },
         {
           "title": "메타비아 \"대사치료제 임상 1상 추가 결과 발표\"",
           "press": "newsis.com",
@@ -4008,6 +4034,12 @@
           "press": "etoday.co.kr",
           "publishedAt": "2026-12-17T04:52:00.000Z",
           "link": "https://www.etoday.co.kr/news/view/2662193"
+        },
+        {
+          "title": "AI 비용이 직원 연봉 맞먹을 판…메타, 내년부터 '토큰 예산제'",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-17T18:50:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006427320?sid=105"
         }
       ],
       "concentrated": [
@@ -4052,80 +4084,449 @@
           "origin": "autocomplete"
         }
       ],
-      "nextWave": [],
+      "nextWave": [
+        {
+          "keyword": "메타 해명",
+          "reason": "한국만 제한한 이유 궁금증",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "메타 실적발표",
+          "reason": "AI 비용 부담 영향 확인",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
       "rowCount": 0
     },
     {
-      "issue": "머스크",
+      "issue": "구글",
       "issueType": "fresh",
       "lane": "tech",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "머스크가 스페이스X·브로드컴 AI칩 개발설을 부인하고 테슬라 유럽 자율주행이 임박해서",
+      "why": "구글, 아동 계정에 AI 강제 적용해 1.4조원 역대 최대 벌금",
       "headlines": [
         {
-          "title": "머스크, 스페이스X·브로드컴 AI 칩 공동 개발 보도 부인",
-          "press": "view.asiae.co.kr",
-          "publishedAt": "2026-12-17T05:30:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/277/0005857867?sid=101"
+          "title": "\"학부모 몰래 챗봇 켰다가\"…구글 1조4000억 물어낸다",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-17T07:12:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005366941?sid=104"
         },
         {
-          "title": "내년부터 유럽서 테슬라 ‘자율주행’ 달린다…머스크 “감사”",
-          "press": "news.kbs.co.kr",
-          "publishedAt": "2026-12-16T12:16:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/056/0012314689?sid=104"
+          "title": "구글, 학교·가정서 ‘AI 챗봇’ 끌 수 있게 바꾼다",
+          "press": "hani.co.kr",
+          "publishedAt": "2026-12-17T06:24:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/028/0002837332?sid=104"
         },
         {
-          "title": "TSMC·머스크에 美 안방 내줄라…삼성전자, 텍사스 투자 3배 확대",
-          "press": "joseilbo.com",
-          "publishedAt": "2026-12-17T06:59:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/123/0002396417?sid=101"
+          "title": "구글, 아동 AI 강제 적용 1.4조 원 벌금...역대 최대",
+          "press": "ytn.co.kr",
+          "publishedAt": "2026-12-16T22:37:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/052/0002447956?sid=104"
         }
       ],
       "concentrated": [
         {
-          "keyword": "머스크 뜻",
+          "keyword": "구글 제미나이",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "머스크 향수",
-          "searchVolume": 770,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "머스크 나이",
+          "keyword": "구글 주가",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "머스크 재산",
+          "keyword": "구글 번역기",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "머스크 차",
+          "keyword": "구글 영국",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "머스크 과일",
+          "keyword": "구글 클래스룸",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "머스크 냄새",
+          "keyword": "구글 주식",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "머스크 메론",
+          "keyword": "구글 원",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 폼",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "구글 소송 결과",
+          "reason": "10대 관련 미국 소송 향방 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "구글 항소",
+          "reason": "역대 최대 벌금 불복 여부 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "국내 구글 제재",
+          "reason": "한국 적용 가능성 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "알리바바",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "알리바바 임원 업체가 엔비디아 칩 밀수 대형고객으로 포착",
+      "headlines": [
+        {
+          "title": "\"중국 알리바바 임원 업체가 엔비디아 밀수 대형고객\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-16T00:56:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016501885?sid=101"
+        },
+        {
+          "title": "엔비디아 칩 밀수 조사, 알리바바 임원 기업 포착",
+          "press": "kado.net",
+          "publishedAt": "2026-12-16T01:26:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/654/0000217396?sid=104"
+        },
+        {
+          "title": "美4개주, 오픈AI·알리바바 등 제소…\"고위험 AI 모델 출시 멈춰라\"",
+          "press": "view.asiae.co.kr",
+          "publishedAt": "2026-12-16T21:20:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/277/0005857495?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "알리바바 회장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "알리바바 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "알리바바 마윈",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "중국 알리바바",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "알리바바 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "알리바바 구매대행",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "알리바바 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "알리바바 마윈 근황",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "알리바바 해명",
+          "reason": "밀수 연루 보도 대응 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "알리바바 제재",
+          "reason": "미국 추가 제재 가능성 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "시댄스 2.6",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "사진·음성·명령어 넣자 5분 만에 영상 만드는 AI 보도",
+      "headlines": [
+        {
+          "title": "\"공룡에 쫓기는 영상 만들어줘\"…사진·음성·명령어 넣자 5분만에 뚝딱",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-02-23T09:28:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006223027?sid=101"
+        },
+        {
+          "title": "[손병관의 뉴스프레소] '소송지옥' 우려 속에 민주당 4심제 속도전",
+          "press": "ohmynews.com",
+          "publishedAt": "2026-02-11T22:31:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/047/0002504717?sid=102"
+        },
+        {
+          "title": "챗GPT 한마디에 포토샵이 움직인다…‘딸깍’ AI에 문 활짝 연 어도비",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-11-11T22:21:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005762487?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "시댄스 2.6 출시",
           "searchVolume": null,
           "origin": "autocomplete"
         }
       ],
       "nextWave": [],
       "rowCount": 0
+    },
+    {
+      "issue": "바이트댄스",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "바이트댄스 업무용 AI 에이전트 '더우바오 워크' DAU 1200만 돌파",
+      "headlines": [
+        {
+          "title": "中 업무용 AI 에이전트 격전...바이트댄스, 하루 사용자 1200만명 돌파",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-17T01:33:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005779078?sid=101"
+        },
+        {
+          "title": "'돈 먹는 하마'에서 수익 엔진으로…中 바이트댄스 AI 사업 급성장",
+          "press": "ajunews.com",
+          "publishedAt": "2026-12-17T05:00:00.000Z",
+          "link": "https://www.ajunews.com/view/20261217134529123"
+        },
+        {
+          "title": "中 때리다 '날벼락' 맞을 판…'반도체 규제' 후폭풍에 초비상 [박신영의...",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-16T01:53:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005366322?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "바이트댄스 채용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "바이트댄스 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "바이트댄스 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "바이트댄스 본사",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "바이트댄스 연봉",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "바이트댄스 주식",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "바이트댄스 시댄스",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "바이트댄스 상장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "바이트댄스 상장",
+          "reason": "AI 수익화 후 IPO 기대감",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "피지컬 인텔리전스",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "피지컬 인텔리전스, 15억달러 투자 유치하고 로봇 AI 'π1' 공개",
+      "headlines": [
+        {
+          "title": "[위클리_피지컬AI] 로봇 안전과 행동 기술 구축에 집중하는 로봇 산업 외",
+          "press": "it.donga.com",
+          "publishedAt": "2026-12-17T11:58:00.000Z",
+          "link": "https://it.donga.com/110182/"
+        },
+        {
+          "title": "美 피지컬 인텔리전스, 15억달러 투자 유치...범용 인공지능 모델 ''π1'...",
+          "press": "irobotnews.com",
+          "publishedAt": "2026-12-17T05:50:00.000Z",
+          "link": "https://www.irobotnews.com/news/articleView.html?idxno=50161"
+        },
+        {
+          "title": "피지컬 인텔리전스, 장시간 작업 겨냥한 로봇 AI 'π1' 공개…멀티모달...",
+          "press": "digitaltoday.co.kr",
+          "publishedAt": "2026-12-17T00:22:00.000Z",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723306"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "피지컬 인텔리전스 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "피지컬",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "피지컬 인텔리전스 상장",
+          "reason": "투자 유치 후 IPO 가능성 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "장윤정母 징역 10개월",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "장윤정 모친이 딸 이름을 내세운 사기로 항소심도 징역 10개월을 받아서",
+      "headlines": [
+        {
+          "title": "[속보] “정말 잘못했습니다” 장윤정母 눈물 흘렸지만… 또 징역 10개월...",
+          "press": "seoul.co.kr",
+          "publishedAt": "2026-12-17T08:17:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/081/0003709958?sid=102"
+        },
+        {
+          "title": "'딸 내세워 3천만원 사기 혐의'…장윤정母 2심도 징역 10개월",
+          "press": "nocutnews.co.kr",
+          "publishedAt": "2026-12-17T06:34:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/079/0004221436?sid=102"
+        },
+        {
+          "title": "장윤정 母, 징역 10개월 선고…딸 이름 내세워 3100만원 사기",
+          "press": "sportsseoul.com",
+          "publishedAt": "2026-12-17T07:31:00.000Z",
+          "link": "https://m.entertain.naver.com/article/468/0001288484"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0,
+      "carried": true
+    },
+    {
+      "issue": "AI 권리장전",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "미 민주당이 AI 출시 전 안전성 심사 등 10개항 AI 권리장전을 발표해서",
+      "headlines": [
+        {
+          "title": "美 민주당, 'AI 권리장전' 발표…트럼프에 제동",
+          "press": "view.asiae.co.kr",
+          "publishedAt": "2026-12-17T01:59:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/277/0005857730?sid=104"
+        },
+        {
+          "title": "\"AI 출시 전 안전성 심사 의무화\"…美민주당, AI 권리장전 공개",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-17T06:13:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005456800?sid=104"
+        },
+        {
+          "title": "美민주, 10개항 'AI 권리장전' 발표…트럼프와 충돌 예고",
+          "press": "fnnews.com",
+          "publishedAt": "2026-12-17T03:08:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/014/0005620775?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "AI 권리장전 법안",
+          "reason": "실제 입법 추진 여부 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "플랜티넷",
@@ -4907,259 +5308,6 @@
           "origin": "autocomplete"
         }
       ],
-      "nextWave": [],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "메리엄-웹스터",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "메리엄-웹스터가 올해의 단어로 '에이전시'를 선정했다.",
-      "headlines": [
-        {
-          "title": "AI와 인간, 올해의 단어 휩쓸다…웹스터·옥스퍼드 선택은",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-16T02:13:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005456054?sid=104"
-        },
-        {
-          "title": "AI 불안감 엄습한 올해의 단어…에이전시·휴먼·슬로파간다",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-15T01:07:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016499335?sid=105"
-        },
-        {
-          "title": "메리엄-웹스터, 올해의 단어는 '에이전시'...\"AI 시대 인간의 주체성\"",
-          "press": "aitimes.com",
-          "publishedAt": "2026-12-15T08:42:00.000Z",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218491"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "메리엄-웹스터 사전",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메리엄 웹스터 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메리엄 웹스터 영영사전",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메리엄 웹스터(Merriam-Webster)",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "샐러리",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "KBO 전 구단 샐러리캡 준수, 키움 48억 최하위로 하한선 주목",
-      "headlines": [
-        {
-          "title": "프로야구 전 구단 ‘샐러리캡’ 준수…키움은 48억으로 최하위",
-          "press": "news.kbs.co.kr",
-          "publishedAt": "2026-12-15T08:18:00.000Z",
-          "link": "https://m.sports.naver.com/kbaseball/article/056/0012313651"
-        },
-        {
-          "title": "2026년 샐러리캡 상한선 아슬아슬하게 지켰다...하한선 도입하는 내년부...",
-          "press": "seoul.co.kr",
-          "publishedAt": "2026-12-15T07:49:00.000Z",
-          "link": "https://m.sports.naver.com/kbaseball/article/081/0003709111"
-        },
-        {
-          "title": "[오피셜] 함덕주·고종욱 외 영입 더 필요해…키움, 샐러리캡 하한액 총...",
-          "press": "sportschosun.com",
-          "publishedAt": "2026-12-15T08:19:00.000Z",
-          "link": "https://m.sports.naver.com/kbaseball/article/076/0004475357"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "샐러리 효능",
-          "searchVolume": 5540,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "샐러리 먹는법",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "샐러리 요리",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "샐러리 장아찌",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "샐러리 손질",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "샐러리 플로어 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "샐러리 볶음",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "샐러리 영어로",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "퍼플렉시티",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "퍼플렉시티, 기업가치 47조원으로 투자 유치…엔비디아 참여",
-      "headlines": [
-        {
-          "title": "퍼플렉시티, 기업가치 46조6000억원으로 투자 유치…엔비디아 참여",
-          "press": "ddaily.co.kr",
-          "publishedAt": "2026-12-15T02:22:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/138/0002252124?sid=105"
-        },
-        {
-          "title": "퍼플렉시티, 기업가치 47조로 투자 유치...엔비디아 참여",
-          "press": "aitimes.com",
-          "publishedAt": "2026-12-15T07:54:00.000Z",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218484"
-        },
-        {
-          "title": "브랜딥, 물티슈 AI 추천 1위 베베숲… 엔진별 순위 차이",
-          "press": "hansbiz.co.kr",
-          "publishedAt": "2026-12-15T05:30:00.000Z",
-          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=894316"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "퍼플렉시티 1년 무료",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "퍼플렉시티 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "퍼플렉시티 무료",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "퍼플렉시티 프로",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "퍼플렉시티 구독 취소",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "퍼플렉시티 요금",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "퍼플렉시티 장점",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "퍼플렉시티 유료",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "퍼플렉시티 상장",
-          "reason": "47조 가치 평가 후 IPO 여부",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "퍼플렉시티 주식",
-          "reason": "비상장 투자 방법 궁금증",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "퍼플렉시티 인수설",
-          "reason": "몸값 상승 속 인수 가능성",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "이스타항공 리버리 1호기",
-      "issueType": "entertainment",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "이스타항공이 신규 리버리를 입힌 1호기를 공개했다",
-      "headlines": [
-        {
-          "title": "새 옷 입은 이스타항공 [한강로사진관]",
-          "press": "segye.com",
-          "publishedAt": "2026-12-15T07:52:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/022/0004183262?sid=101"
-        },
-        {
-          "title": "이스타항공 신규 리버리 1호기",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-15T06:22:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016500508?sid=102"
-        },
-        {
-          "title": "이스타항공 신규 리버리 1호기 공개",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-15T06:27:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016500545?sid=102"
-        }
-      ],
-      "concentrated": [],
       "nextWave": [],
       "rowCount": 0,
       "carried": true
