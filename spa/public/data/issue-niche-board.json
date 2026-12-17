@@ -1,12 +1,12 @@
 {
-  "publishedAt": "2026-12-17T22:19:47.810Z",
+  "publishedAt": "2026-12-17T22:41:19.943Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
     "issues": 18,
     "candidates": 240,
     "niche": 0,
-    "preemption": 7,
+    "preemption": 8,
     "pending": 0
   },
   "freeSample": {
@@ -53,7 +53,7 @@
         }
       ],
       "whySearch": {
-        "text": "사진·음성·명령어 넣자 5분 만에 영상 만드는 AI 보도",
+        "text": "사진·음성·명령어를 넣으면 5분 만에 영상을 만드는 AI가 화제라서",
         "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
       },
       "intentLabel": "분류 안 됨",
@@ -61,12 +61,12 @@
       "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
       "titles": {
         "seo": {
-          "text": "시댄스 2.6 출시, 사진·음성·명령어로 5분 영상 만들기",
+          "text": "시댄스 2.6 출시 사진·음성·명령어로 5분 영상 제작 흐름",
           "frame": "ai",
           "basis": "실측 풀 근거 AI 작성"
         },
         "home": {
-          "text": "시댄스 2.6 출시 소식에 무료 범위랑 가격표부터 다시 열어보게 되네요",
+          "text": "시댄스 2.6 출시 소식에 2.0이랑 가격표부터 나란히 놓고 보게 되네요",
           "frame": "ai",
           "basis": "메인+서브+후킹 (실측 근거)"
         }
@@ -83,7 +83,7 @@
           "frame": "generic"
         },
         {
-          "keyword": "시댄스 2.6",
+          "keyword": "시댄스 2.0",
           "searchVolume": null,
           "frame": "generic"
         }
@@ -106,7 +106,611 @@
       "kinCount": 0,
       "kinTop": null,
       "monetize": null,
-      "measuredAt": "2026-12-17T22:17:52.848Z",
+      "measuredAt": "2026-12-17T22:39:16.312Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "시댄스 2.6 무료",
+      "issue": "시댄스 2.6",
+      "topic": "시댄스 2.6",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "next-wave",
+      "originReason": "출시 직후 무료 사용 가능 여부 궁금",
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 40,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 40",
+        "선점 후보 — 경쟁 문서 40건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "next-wave",
+          "text": "다음 물결 — 출시 직후 무료 사용 가능 여부 궁금"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "사진·음성·명령어를 넣으면 5분 만에 영상을 만드는 AI가 화제라서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "거래",
+      "adsenseFit": false,
+      "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
+      "titles": {
+        "seo": {
+          "text": "시댄스 2.6 무료 사용법, 사진·음성 넣고 5분 영상",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "시댄스 2.6 무료로 되는 줄 알았는데 가격 페이지에서 다시 멈추게 되네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "시댄스 가격",
+          "searchVolume": 240,
+          "frame": "price"
+        },
+        {
+          "keyword": "시댄스 AI",
+          "searchVolume": 90,
+          "frame": "generic"
+        },
+        {
+          "keyword": "시댄스 무료",
+          "searchVolume": 40,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "시댄스 가격",
+          "searchVolume": 240,
+          "documentCount": 958,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "시댄스 AI",
+          "searchVolume": 90,
+          "documentCount": 2780,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "시댄스 무료",
+          "searchVolume": 40,
+          "documentCount": 1008,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-17T22:39:16.312Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "김규리 치어리더 매력",
+      "issue": "김규리 치어리더 매력",
+      "topic": "김규리 치어리더 매력",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": false,
+      "origin": "head",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 57,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 57",
+        "선점 후보 — 경쟁 문서 57건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "OSEN 사진기사로 김규리 치어리더의 춤선과 매력이 소개돼서",
+        "basis": "뉴스 헤드라인 5건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "김규리 치어리더 매력 춤선 예쁜 사진 기사 모아보기",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "김규리 치어리더 매력은 사진보다 직캠에서 의외로 다르게 보이더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "김규리 치어리더",
+          "searchVolume": 110,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "김규리 치어리더",
+          "searchVolume": 110,
+          "documentCount": 153,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-17T22:39:16.312Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "시댄스 2.6 사용법",
+      "issue": "시댄스 2.6",
+      "topic": "시댄스 2.6",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 64,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 1,
+      "reasons": [
+        "문서수 64",
+        "선점 후보 — 경쟁 문서 64건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 1건)"
+        }
+      ],
+      "whySearch": {
+        "text": "사진·음성·명령어를 넣으면 5분 만에 영상을 만드는 AI가 화제라서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "시댄스 2.6 사용법 사진·음성·명령어로 5분 영상 만들기",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "시댄스 2.6 사용법 무료로 시작할 때 가격표부터 다시 보게 되더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "시댄스 가격",
+          "searchVolume": 240,
+          "frame": "price"
+        },
+        {
+          "keyword": "시댄스 무료",
+          "searchVolume": 40,
+          "frame": "generic"
+        },
+        {
+          "keyword": "시댄스 2.0",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "시댄스 가격",
+          "searchVolume": 240,
+          "documentCount": 958,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "시댄스 무료",
+          "searchVolume": 40,
+          "documentCount": 1008,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-17T22:39:16.312Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "시댄스 2.6 기능",
+      "issue": "시댄스 2.6",
+      "topic": "시댄스 2.6",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 58,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 58",
+        "선점 후보 — 경쟁 문서 58건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "사진·음성·명령어를 넣으면 5분 만에 영상을 만드는 AI가 화제라서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "시댄스 2.6 기능 사진·음성·명령어로 5분 영상 만들기",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "시댄스 2.6 기능 무료로 돌려보면 결제 화면부터 다시 보게 되네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "시댄스 가격",
+          "searchVolume": 240,
+          "frame": "price"
+        },
+        {
+          "keyword": "시댄스 AI",
+          "searchVolume": 90,
+          "frame": "generic"
+        },
+        {
+          "keyword": "시댄스 무료",
+          "searchVolume": 40,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "시댄스 가격",
+          "searchVolume": 240,
+          "documentCount": 958,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "시댄스 AI",
+          "searchVolume": 90,
+          "documentCount": 2780,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "시댄스 무료",
+          "searchVolume": 40,
+          "documentCount": 1008,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-17T22:39:16.312Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "더우바오 워크",
+      "issue": "바이트댄스",
+      "topic": "바이트댄스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 93,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 2,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 93",
+        "선점 후보 — 경쟁 문서 93건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 2건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "기업용 AI 에이전트 '더우바오 워크' 하루 사용자가 1200만명을 넘어서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "더우바오 워크 하루 사용자 1200만, 바이트댄스 AI 에이전트 정리",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "더우바오 워크 하루 사용자 1200만 명 숫자 뒤에 많이들 놓치는 부분이 있어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-17T22:39:16.312Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "바이트댄스 인턴 기간",
+      "issue": "바이트댄스",
+      "topic": "바이트댄스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 132,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 132",
+        "선점 후보 — 경쟁 문서 132건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "기업용 AI 에이전트 '더우바오 워크' 하루 사용자가 1200만명을 넘어서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "바이트댄스 인턴 기간과 정규직 전환, 지원 전 체크할 점",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "바이트댄스 인턴 기간만 보고 채용 공고 넘기면 나중에 다시 찾게 돼요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "바이트댄스 채용",
+          "searchVolume": 50,
+          "frame": "generic"
+        },
+        {
+          "keyword": "바이트댄스 인턴",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "바이트댄스 채용",
+          "searchVolume": 50,
+          "documentCount": 2178,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-17T22:39:16.312Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "종현 9주기 추모",
+      "issue": "샤이니 종현 9주기",
+      "topic": "샤이니 종현 9주기",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 293,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 293",
+        "선점 후보 — 경쟁 문서 293건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "샤이니 공식 계정이 故 종현 9주기를 추모하고 빛이나 경매가 전해져",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "종현 9주기 추모 18일 샤이니 메시지와 빛이나 경매",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "종현 9주기 추모 기일 앞두고 팬들이 다시 꺼내 듣는 노래가 있더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "종현 기일",
+          "searchVolume": 140,
+          "frame": "generic"
+        },
+        {
+          "keyword": "종현 9주기",
+          "searchVolume": 30,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "종현 기일",
+          "searchVolume": 140,
+          "documentCount": 618,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "종현 9주기",
+          "searchVolume": 30,
+          "documentCount": 2852,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 1,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-17T22:39:16.312Z",
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified"
     },
@@ -199,444 +803,8 @@
       "monetize": null,
       "measuredAt": "2026-12-17T22:17:52.848Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "김규리 치어리더 매력",
-      "issue": "김규리 치어리더 매력",
-      "topic": "김규리 치어리더 매력",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": false,
-      "origin": "head",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 57,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 57",
-        "선점 후보 — 경쟁 문서 57건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "김규리 치어리더의 춤선과 매력을 담은 사진 기사 보도",
-        "basis": "뉴스 헤드라인 5건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "김규리 치어리더 매력 사진 기사 속 춤선과 쭉 뻗은 라인",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "김규리 치어리더 매력 사진만 보면 의외로 놓치는 춤선 포인트가 있어요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "김규리 치어리더",
-          "searchVolume": 110,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "김규리 치어리더",
-          "searchVolume": 110,
-          "documentCount": 153,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-17T22:17:52.848Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "시댄스 2.6 사용법",
-      "issue": "시댄스 2.6",
-      "topic": "시댄스 2.6",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 64,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": false,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 1,
-      "reasons": [
-        "문서수 64",
-        "선점 후보 — 경쟁 문서 64건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 1건)"
-        }
-      ],
-      "whySearch": {
-        "text": "사진·음성·명령어 넣자 5분 만에 영상 만드는 AI 보도",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "시댄스 2.6 사용법 사진·음성·명령어 넣고 5분 만에 영상 만들기",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "시댄스 2.6 사용법 무료 크레딧 다 쓰기 전에 이것부터 보셔야 해요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "시댄스 가격",
-          "searchVolume": 240,
-          "frame": "price"
-        },
-        {
-          "keyword": "시댄스 AI",
-          "searchVolume": 90,
-          "frame": "generic"
-        },
-        {
-          "keyword": "시댄스 무료",
-          "searchVolume": 40,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "시댄스 가격",
-          "searchVolume": 240,
-          "documentCount": 958,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "시댄스 AI",
-          "searchVolume": 90,
-          "documentCount": 2780,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "시댄스 무료",
-          "searchVolume": 40,
-          "documentCount": 1008,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-17T22:17:52.848Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "시댄스 2.6 기능",
-      "issue": "시댄스 2.6",
-      "topic": "시댄스 2.6",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 58,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": false,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 58",
-        "선점 후보 — 경쟁 문서 58건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "사진·음성·명령어 넣자 5분 만에 영상 만드는 AI 보도",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "시댄스 2.6 기능 사진·음성·명령어로 5분 영상 만들기",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "시댄스 2.6 기능 무료로 다 되는 줄 알았다면 가격표부터 다시 보세요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "시댄스 가격",
-          "searchVolume": 240,
-          "frame": "price"
-        },
-        {
-          "keyword": "시댄스 무료",
-          "searchVolume": 40,
-          "frame": "generic"
-        },
-        {
-          "keyword": "시댄스 2.0",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "시댄스 가격",
-          "searchVolume": 240,
-          "documentCount": 958,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "시댄스 무료",
-          "searchVolume": 40,
-          "documentCount": 1008,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-17T22:17:52.848Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "더우바오 워크",
-      "issue": "바이트댄스",
-      "topic": "바이트댄스",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 93,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 2,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 93",
-        "선점 후보 — 경쟁 문서 93건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 2건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "바이트댄스 업무용 AI 에이전트 '더우바오 워크' DAU 1200만 돌파",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "더우바오 워크 DAU 1200만 바이트댄스 업무용 AI 에이전트",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "더우바오 워크 하루 1200만 명 쓰는 AI 에이전트 보니 챗봇이랑 결이 다르네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "더우바오",
-          "searchVolume": 140,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "더우바오",
-          "searchVolume": 140,
-          "documentCount": 2090,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-17T22:17:52.848Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "바이트댄스 인턴 기간",
-      "issue": "바이트댄스",
-      "topic": "바이트댄스",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 132,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 132",
-        "선점 후보 — 경쟁 문서 132건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "바이트댄스 업무용 AI 에이전트 '더우바오 워크' DAU 1200만 돌파",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "바이트댄스 인턴 기간과 전환 조건, 틱톡 인턴과 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "바이트댄스 인턴 기간 보고 채용 공고 넘기면 연봉 얘기에서 다시 멈추게 되네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "바이트댄스 채용",
-          "searchVolume": 50,
-          "frame": "generic"
-        },
-        {
-          "keyword": "바이트댄스 연봉",
-          "searchVolume": 10,
-          "frame": "generic"
-        },
-        {
-          "keyword": "바이트댄스 인턴",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "바이트댄스 채용",
-          "searchVolume": 50,
-          "documentCount": 2178,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "바이트댄스 연봉",
-          "searchVolume": 10,
-          "documentCount": 736,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-17T22:17:52.848Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "AI 권리장전 10개항",
@@ -3401,7 +3569,7 @@
       "lane": "realtime",
       "issueStatus": "stable",
       "isHot": true,
-      "why": "취임 후 첫 한-페루 정상회담에서 FTA 성과 바탕 교역확대·방산협력 확대 논의",
+      "why": "한-페루 FTA 성과 바탕 교역확대와 방산협력의 조선산업 확대를 밝혀서",
       "headlines": [
         {
           "title": "李대통령 \"한-페루 FTA 성과 바탕 교역확대…방산 지속협력\"",
@@ -3410,16 +3578,16 @@
           "link": "https://n.news.naver.com/mnews/article/001/0016506590?sid=100"
         },
         {
-          "title": "이 대통령 “페루, K-방산 남미 최대 파트너…FTA 성과 바탕 투자 확대”",
-          "press": "news.kbs.co.kr",
-          "publishedAt": "2026-12-17T21:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/056/0012315774?sid=100"
-        },
-        {
           "title": "이 대통령 \"페루와의 방산협력 성공, 조선산업 등으로 확대\"",
           "press": "ohmynews.com",
           "publishedAt": "2026-12-17T21:01:00.000Z",
           "link": "https://n.news.naver.com/mnews/article/047/0002539928?sid=100"
+        },
+        {
+          "title": "이 대통령 “페루, K-방산 남미 최대 파트너…FTA 성과 바탕 투자 확대”",
+          "press": "news.kbs.co.kr",
+          "publishedAt": "2026-12-17T21:17:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/056/0012315774?sid=100"
         }
       ],
       "concentrated": [],
@@ -3432,7 +3600,7 @@
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": true,
-      "why": "美의회가 엡스타인 파일 공개법 재가결로 트럼프 거부권 무력화",
+      "why": "미 의회가 트럼프 거부권을 무효화해 엡스타인 자료공개를 강제해서",
       "headlines": [
         {
           "title": "美의회, 트럼프 거부권 무효화…엡스타인 자료공개 강제(종합)",
@@ -3463,7 +3631,7 @@
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": true,
-      "why": "외국인이 11월 국내 주식 약 20조원 순매도, 3개월 연속 팔자",
+      "why": "외국인이 11월 국내 주식 20조원 가까이 순매도하며 석 달째 팔아서",
       "headlines": [
         {
           "title": "외국인, 11월 주식 19兆 순매도…채권은 2개월 연속 순투자",
@@ -3494,7 +3662,7 @@
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": true,
-      "why": "김규리 치어리더의 춤선과 매력을 담은 사진 기사 보도",
+      "why": "OSEN 사진기사로 김규리 치어리더의 춤선과 매력이 소개돼서",
       "headlines": [
         {
           "title": "[사진] 김규리 치어리더, 쭉 뻗은 매력",
@@ -3525,7 +3693,7 @@
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": false,
-      "why": "ECB가 올해 세 번째 금리 인상으로 예금금리 연 2.75% 상향",
+      "why": "ECB가 올해 세 번째 금리 인상으로 예금금리를 연 2.75%로 올려서",
       "headlines": [
         {
           "title": "[2보] ECB 올해 세번째 금리 인상…예금금리 연 2.75％",
@@ -3562,7 +3730,7 @@
       "lane": "realtime",
       "issueStatus": "stable",
       "isHot": true,
-      "why": "KT스튜디오지니, 구글 AI 기술로 영화·드라마 제작 고도화 발표",
+      "why": "김우빈 드라마 흥행에 웹툰이 27배 뛰고 '참교육' 현실화가 화제라서",
       "headlines": [
         {
           "title": "KT 스튜디오지니, 구글 AI 기술로 영화·드라마 제작",
@@ -3627,8 +3795,15 @@
       ],
       "nextWave": [
         {
-          "keyword": "AI 드라마 공개일",
-          "reason": "구글 AI 활용 첫 작품 시점 관심",
+          "keyword": "교권보호국 신설",
+          "reason": "정책 실제 내용과 시행 시점 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "AI 제작 드라마",
+          "reason": "구글 AI 활용 첫 작품 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -3642,19 +3817,19 @@
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": true,
-      "why": "EU가 중독성 설계 이유로 DSA 위반 틱톡에 약 2.8조원 과징금",
+      "why": "EU가 중독성 설계를 이유로 틱톡에 사상 최대 과징금을 부과해서",
       "headlines": [
-        {
-          "title": "\"틱톡은 24시간 슬롯머신\"…EU '중독성 기능'에 2.8조원 과징금",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-17T11:47:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005367112?sid=101"
-        },
         {
           "title": "EU '중독 유발' 틱톡에 사상 최대 과징금 부과",
           "press": "ytn.co.kr",
           "publishedAt": "2026-12-17T19:20:00.000Z",
           "link": "https://n.news.naver.com/mnews/article/052/0002448474?sid=104"
+        },
+        {
+          "title": "\"틱톡은 24시간 슬롯머신\"…EU '중독성 기능'에 2.8조원 과징금",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-17T11:47:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005367112?sid=101"
         },
         {
           "title": "EU, DSA 위반 틱톡에 2조7361억원 기록적 벌금 부과(종합)",
@@ -3673,8 +3848,14 @@
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": true,
-      "why": "샤이니 故종현 9주기, 공식 계정 '늘 당신을 사랑합니다' 추모",
+      "why": "샤이니 공식 계정이 故 종현 9주기를 추모하고 빛이나 경매가 전해져",
       "headlines": [
+        {
+          "title": "벌써 9년 흘렀구나…샤이니 종현 9주기 \"늘 당신 사랑해\"",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-17T22:19:00.000Z",
+          "link": "https://m.entertain.naver.com/article/003/0014391547"
+        },
         {
           "title": "故 샤이니 종현 9주기 추모…빛이나 경매",
           "press": "topstarnews.net",
@@ -3682,16 +3863,10 @@
           "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303523"
         },
         {
-          "title": "샤이니 공식 계정, 故 종현 9주기 추모 “늘 당신을 사랑합니다”",
-          "press": "sports.khan.co.kr",
-          "publishedAt": "2026-12-17T15:14:00.000Z",
-          "link": "https://m.entertain.naver.com/article/144/0001155583"
-        },
-        {
-          "title": "故 종현, 어느덧 9주기…샤이니 SNS \"늘 당신을 사랑합니다\"",
-          "press": "mydaily.co.kr",
-          "publishedAt": "2026-12-17T16:02:00.000Z",
-          "link": "https://m.entertain.naver.com/article/117/0004134136"
+          "title": "故 샤이니 종현 오늘 9주기",
+          "press": "etoday.co.kr",
+          "publishedAt": "2026-12-17T22:22:00.000Z",
+          "link": "https://www.etoday.co.kr/news/view/2662461"
         }
       ],
       "concentrated": [
@@ -3715,7 +3890,7 @@
       "lane": "realtime",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "군 복무 중인 이준영, 펀덱스어워드서 '포핸즈'로 대상 2관왕",
+      "why": "군 복무 중인 이준영이 '포핸즈'로 펀덱스어워드 대상 2관왕에 올라서",
       "headlines": [
         {
           "title": "군대 간 이준영, 대상 받았다…“초라한 제가 대신” 시상대 오른 아버...",
@@ -3780,15 +3955,22 @@
       ],
       "nextWave": [
         {
-          "keyword": "이준영 차기작",
-          "reason": "전역 후 복귀작 관심",
+          "keyword": "이준영 전역일",
+          "reason": "군 복무 중 수상으로 복귀 시점 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
-          "keyword": "이준영 전역 날짜",
-          "reason": "복귀 시점 확인 수요",
+          "keyword": "이준영 복귀작",
+          "reason": "전역 후 차기작 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "이준영 군악대",
+          "reason": "복무 중 근황 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -3802,7 +3984,7 @@
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": true,
-      "why": "美 상원이 2042년까지 중국차 판매 금지법 만장일치 가결",
+      "why": "미 상원이 2042년까지 중국차 판매를 금지하는 법안을 만장일치 통과시켜서",
       "headlines": [
         {
           "title": "'중국차 美 판매금지' 법안 상원 가결…中 \"권익 수호할 것\"(종합)",
@@ -3833,7 +4015,7 @@
       "lane": "tech",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "앤트로픽 클로드 받아쓰기 60개 언어 확대, 中 계정 암거래 보도",
+      "why": "클로드 음성 받아쓰기 60개 언어 확대와 中 계정 암거래가 보도돼서",
       "headlines": [
         {
           "title": "구글, 최고수준 보안AI 제미나이 티타늄 출시…GPT·클로드 제쳐",
@@ -3898,22 +4080,8 @@
       ],
       "nextWave": [
         {
-          "keyword": "클로드 번역 사용법",
-          "reason": "실시간 번역 베타 이용 방법 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "클로드 계정 단속",
-          "reason": "암거래 보도 후 조치 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
           "keyword": "클로드 신모델",
-          "reason": "경쟁 모델 출시 후 대응 관심",
+          "reason": "경쟁 심화로 다음 출시 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -3927,7 +4095,7 @@
       "lane": "tech",
       "issueStatus": "declining",
       "isHot": false,
-      "why": "앤트로픽, IPO 한 달도 안 돼 엔비디아 칩 구매 위해 23조원 조달",
+      "why": "IPO 한 달도 안 돼 엔비디아 칩 구매용 23조원 추가 조달에 나서서",
       "headlines": [
         {
           "title": "IPO로도 부족했나…앤트로픽, 엔비디아칩 사려고 23조원 조달",
@@ -3992,8 +4160,8 @@
       ],
       "nextWave": [
         {
-          "keyword": "앤트로픽 신용등급",
-          "reason": "대규모 조달 후 신용 평가 관심",
+          "keyword": "앤트로픽 데이터센터",
+          "reason": "조달 자금 사용처 궁금",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -4001,13 +4169,6 @@
         {
           "keyword": "앤트로픽 실적발표",
           "reason": "상장 후 첫 실적 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "앤트로픽 락업해제",
-          "reason": "상장 초기 물량 출회 우려",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -4021,7 +4182,7 @@
       "lane": "tech",
       "issueStatus": "rising",
       "isHot": true,
-      "why": "메타, 내년부터 AI 토큰 예산제 도입·한국서 뮤즈 상위모델 제한",
+      "why": "메타가 한국에서만 '뮤즈' 상위 AI 모델 사용을 막고 토큰 예산제를 도입해서",
       "headlines": [
         {
           "title": "메타비아 \"대사치료제 임상 1상 추가 결과 발표\"",
@@ -4087,14 +4248,14 @@
       "nextWave": [
         {
           "keyword": "메타 해명",
-          "reason": "한국만 제한한 이유 궁금증",
+          "reason": "단독 보도 이후 공식 입장 주목",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
-          "keyword": "메타 실적발표",
-          "reason": "AI 비용 부담 영향 확인",
+          "keyword": "메타 인력 감축",
+          "reason": "AI 비용 부담의 후속 조치 궁금",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -4108,7 +4269,7 @@
       "lane": "tech",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "구글, 아동 계정에 AI 강제 적용해 1.4조원 역대 최대 벌금",
+      "why": "구글이 아동 계정에 AI를 강제 적용해 1.4조원대 벌금을 물게 돼서",
       "headlines": [
         {
           "title": "\"학부모 몰래 챗봇 켰다가\"…구글 1조4000억 물어낸다",
@@ -4156,11 +4317,6 @@
           "origin": "autocomplete"
         },
         {
-          "keyword": "구글 주식",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
           "keyword": "구글 원",
           "searchVolume": null,
           "origin": "autocomplete"
@@ -4169,26 +4325,17 @@
           "keyword": "구글 폼",
           "searchVolume": null,
           "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 홈",
+          "searchVolume": null,
+          "origin": "autocomplete"
         }
       ],
       "nextWave": [
         {
-          "keyword": "구글 소송 결과",
-          "reason": "10대 관련 미국 소송 향방 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
           "keyword": "구글 항소",
-          "reason": "역대 최대 벌금 불복 여부 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "국내 구글 제재",
-          "reason": "한국 적용 가능성 관심",
+          "reason": "역대 최대 벌금 불복 여부 궁금",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -4202,7 +4349,7 @@
       "lane": "tech",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "알리바바 임원 업체가 엔비디아 칩 밀수 대형고객으로 포착",
+      "why": "알리바바 임원 업체가 엔비디아 칩 밀수 대형고객으로 지목돼서",
       "headlines": [
         {
           "title": "\"중국 알리바바 임원 업체가 엔비디아 밀수 대형고객\"",
@@ -4267,15 +4414,15 @@
       ],
       "nextWave": [
         {
-          "keyword": "알리바바 해명",
-          "reason": "밀수 연루 보도 대응 관심",
+          "keyword": "알리바바 제재",
+          "reason": "밀수 연루 시 제재 여부 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
-          "keyword": "알리바바 제재",
-          "reason": "미국 추가 제재 가능성 관심",
+          "keyword": "알리바바 해명",
+          "reason": "공식 입장 궁금",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -4289,7 +4436,7 @@
       "lane": "tech",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "사진·음성·명령어 넣자 5분 만에 영상 만드는 AI 보도",
+      "why": "사진·음성·명령어를 넣으면 5분 만에 영상을 만드는 AI가 화제라서",
       "headlines": [
         {
           "title": "\"공룡에 쫓기는 영상 만들어줘\"…사진·음성·명령어 넣자 5분만에 뚝딱",
@@ -4317,7 +4464,15 @@
           "origin": "autocomplete"
         }
       ],
-      "nextWave": [],
+      "nextWave": [
+        {
+          "keyword": "시댄스 2.6 무료",
+          "reason": "출시 직후 무료 사용 가능 여부 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
       "rowCount": 0
     },
     {
@@ -4326,7 +4481,7 @@
       "lane": "tech",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "바이트댄스 업무용 AI 에이전트 '더우바오 워크' DAU 1200만 돌파",
+      "why": "기업용 AI 에이전트 '더우바오 워크' 하루 사용자가 1200만명을 넘어서",
       "headlines": [
         {
           "title": "中 업무용 AI 에이전트 격전...바이트댄스, 하루 사용자 1200만명 돌파",
@@ -4392,7 +4547,7 @@
       "nextWave": [
         {
           "keyword": "바이트댄스 상장",
-          "reason": "AI 수익화 후 IPO 기대감",
+          "reason": "AI 수익화로 상장 기대 확산",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -4406,7 +4561,7 @@
       "lane": "tech",
       "issueStatus": "unknown",
       "isHot": false,
-      "why": "피지컬 인텔리전스, 15억달러 투자 유치하고 로봇 AI 'π1' 공개",
+      "why": "피지컬 인텔리전스가 15억달러 투자 유치와 로봇 AI 'π1'을 공개해서",
       "headlines": [
         {
           "title": "[위클리_피지컬AI] 로봇 안전과 행동 기술 구축에 집중하는 로봇 산업 외",
@@ -4442,7 +4597,7 @@
       "nextWave": [
         {
           "keyword": "피지컬 인텔리전스 상장",
-          "reason": "투자 유치 후 IPO 가능성 관심",
+          "reason": "투자 유치 후 상장 가능성 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
