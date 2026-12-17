@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T20:51:04.222Z",
+ "builtAt": "2026-12-17T21:01:07.422Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "한·페루 정상 회담",
@@ -16,30 +16,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 21,
-   "recent20": 3,
+   "articles90": 18,
+   "recent20": 4,
    "press": 13,
-   "firstArticleAt": "2026-12-17T19:24:00.000Z",
+   "firstArticleAt": "2026-12-17T19:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한-페루 정상회담, 경제·방산·AI 협력 대폭 확대",
-     "press": "goodnews1.com",
-     "publishedAt": "2026-12-17T20:44:00.000Z",
-     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467661"
+     "title": "[출근길 브리핑-12월 18일] 19일 한미 정상회담·미래대응기금 출범·금...",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-17T21:00:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907196"
     },
     {
-     "title": "李 “페루와 경제협력 한층 발전시키기로”…후지모리 “양국 모두에 도...",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-17T20:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892065?sid=100"
+     "title": "[발행인 칼럼] 마러라고 회담, 핵잠·조선·관세… '검토 착수'를 넘어 ...",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-17T21:00:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889570"
     },
     {
-     "title": "韓·페루, 퇴역 예정 잠수함 1척 페루 양도 협의…SMR 협력도 모색",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-17T20:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858054?sid=100"
+     "title": "한-페루 정상회담...\"방산·핵심광물 협력 확대\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-17T20:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002448485?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "고려대 학생총회 개의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-17T19:48:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "고려대 학생총회 2년 만에 개최…'曺탄핵 규탄' 새벽 채택(종합2보)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-17T20:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016506637?sid=102"
+    },
+    {
+     "title": "고려대 학생총회 2년만 개의…'대법원장 탄핵 규탄' 논의",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-17T20:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937497?sid=102"
+    },
+    {
+     "title": "\"대법원장 탄핵 규탄\" 고대, 학생총회서 공식 결의[초유의 대법원장 탄...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-17T20:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621169?sid=102"
     }
    ]
   },
@@ -48,10 +80,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-17T19:26:00.000Z",
+   "firstArticleAt": "2026-12-17T19:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
