@@ -432,6 +432,12 @@ try {
       filePath: path.join(projectRoot, 'dist', 'automation', 'modernInlineFormat.js'),
     },
     {
+      // [2026-12-17] richTextPaste(렌더러 번들)가 "항목 : 값" 줄 묶기(mergeLabelValueRuns · tightenLabelValueRuns)를 import 한다.
+      //   import 0 인 순수 파일, 최상위 이름은 labelValue/LABEL_VALUE_ 로 유일.
+      label: 'automation/labelValueLines.js',
+      filePath: path.join(projectRoot, 'dist', 'automation', 'labelValueLines.js'),
+    },
+    {
       // [2026-08-26] 붙여넣기 줄바꿈 미리보기 — fullAutoFlow 가 값으로 가져온다.
       //   미리보기와 발행 결과가 갈리지 않도록 같은 함수를 쓴다.
       label: 'automation/richTextPaste.js',

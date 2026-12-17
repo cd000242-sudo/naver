@@ -8,22 +8,23 @@
  * or more such lines is one summary: the lines stay together and only the run as a whole is set apart.
  */
 
-const MAX_LABEL_CHARS = 18;
-const MAX_LINE_CHARS = 140;
+// Inlined into the renderer bundle (copy-static): one shared scope, so every top-level name carries the labelValue prefix.
+const LABEL_VALUE_MAX_LABEL_CHARS = 18;
+const LABEL_VALUE_MAX_LINE_CHARS = 140;
 // Block syntax handled elsewhere: headings, quotes, tables, bullets, numbered items, [photo n: ...] slots.
-const BLOCK_SYNTAX = /^(?:[#>|\[]|[-*+•]\s|\d+[.)]\s)/u;
-const QA_LABEL = /^(?:Q\s*\d*|A\s*\d*|질문\s*\d*|답변\s*\d*)$/i;
-const SENTENCE_MARK = /[.?!。？！…]/u;
+const LABEL_VALUE_BLOCK_SYNTAX = /^(?:[#>|\[]|[-*+•]\s|\d+[.)]\s)/u;
+const LABEL_VALUE_QA_LABEL = /^(?:Q\s*\d*|A\s*\d*|질문\s*\d*|답변\s*\d*)$/i;
+const LABEL_VALUE_SENTENCE_MARK = /[.?!。？！…]/u;
 
 /** True for a short "label : value" line. The colon must be followed by a space, so times and links never match. */
 export function isLabelValueLine(line: string): boolean {
   const text = String(line ?? '').trim();
-  if (!text || text.length > MAX_LINE_CHARS || BLOCK_SYNTAX.test(text)) return false;
+  if (!text || text.length > LABEL_VALUE_MAX_LINE_CHARS || LABEL_VALUE_BLOCK_SYNTAX.test(text)) return false;
   const match = text.match(/^([^:：∶]+?)\s?[:：∶]\s+\S/u);
   if (!match) return false;
   const label = match[1].trim();
-  if (!label || label.length > MAX_LABEL_CHARS) return false;
-  return !SENTENCE_MARK.test(label) && !QA_LABEL.test(label);
+  if (!label || label.length > LABEL_VALUE_MAX_LABEL_CHARS) return false;
+  return !LABEL_VALUE_SENTENCE_MARK.test(label) && !LABEL_VALUE_QA_LABEL.test(label);
 }
 
 /** Removes the blank lines that sit between two consecutive fact lines. Everything else is returned unchanged. */
