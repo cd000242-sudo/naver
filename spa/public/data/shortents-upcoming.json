@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T03:39:38.167Z",
+ "builtAt": "2026-12-17T03:49:43.371Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,8 +8,72 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
+  {
+   "keyword": "폭언 계열사 대표",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 40,
+   "recent20": 2,
+   "press": 39,
+   "firstArticleAt": "2026-12-17T02:21:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "GC녹십자, 계열사 대표 해임…그룹 차원 조직문화 개선 속도",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-17T03:36:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317932"
+    },
+    {
+     "title": "[단독] '직원 폭언 의혹' GC녹십자MS 대표, 직무정지 이어 경찰 고발",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-17T03:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005620784?sid=102"
+    },
+    {
+     "title": "GC녹십자MS 김연근 대표 '직원 폭언 논란' 사흘 만에 해임",
+     "press": "medigatenews.com",
+     "publishedAt": "2026-12-17T03:29:00.000Z",
+     "link": "https://www.medigatenews.com/news/2864287730"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 행안부 장관",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 36,
+   "recent20": 3,
+   "press": 31,
+   "firstArticleAt": "2026-12-17T02:22:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 행안부 장관, 민생 과제 100일 내 해결…실용행정 추진",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-17T03:48:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3785014"
+    },
+    {
+     "title": "[엠빅뉴스] “유능하고 믿음직한 정부 만들겠다” 한준호 행안부 장관 ...",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-17T03:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001542785?sid=115"
+    },
+    {
+     "title": "[김능구·서용주의 직언직썰 12월①][전문] 한준호 임명 강행에 지지율...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-17T03:32:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=750994"
+    }
+   ]
+  },
   {
    "keyword": "김",
    "sources": [
@@ -17,29 +81,29 @@
     "google"
    ],
    "articles90": 24,
-   "recent20": 8,
-   "press": 21,
-   "firstArticleAt": "2026-12-17T02:55:00.000Z",
+   "recent20": 7,
+   "press": 23,
+   "firstArticleAt": "2026-12-17T02:58:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "문경한지의 힘… 김학홍 문경시장, 국가 기념행사 주역으로",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-17T03:36:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261217500240"
+     "title": "원광대병원 김학렬 교수, 폐암 세포 사멸 복합 조절 기전 규명",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-17T03:44:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096429"
     },
     {
-     "title": "김영범 충남도체육회장 재선 성공…민선3기도 이끈다",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-17T03:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002470931?sid=102"
+     "title": "'임직원 폭언 논란' 김연근 대표 결국 해임…GC그룹, 조직문화 전면 점...",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-17T03:42:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632273"
     },
     {
-     "title": "김민수 \"대한민국 99도 임계점\"…조희대 탄핵 반대",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-17T03:34:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3784986"
+     "title": "남양주시, 도시재생 전문가 김정후 교수 정책자문관으로 위촉",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-17T03:42:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261217000338"
     }
    ]
   },
@@ -49,30 +113,94 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 28,
-   "recent20": 1,
-   "press": 20,
-   "firstArticleAt": "2026-12-17T02:10:00.000Z",
+   "articles90": 26,
+   "recent20": 3,
+   "press": 21,
+   "firstArticleAt": "2026-12-17T02:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "박상용, 면직 첫날 '조작기소 특검법' 헌법소원…최재형 전 감사원장이...",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-17T03:48:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331981"
+    },
+    {
+     "title": "'李 사건 수사' 등 전현직 검사 5명 헌법소원…\"조작기소 특검법 위헌\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-17T03:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009350736?sid=102"
+    },
     {
      "title": "박상용 전 검사, '조작기소 특검법' 헌법소원 청구",
      "press": "lawtimes.co.kr",
      "publishedAt": "2026-12-17T03:38:00.000Z",
      "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231282"
+    }
+   ]
+  },
+  {
+   "keyword": "대법관회의 권한대행 논의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 23,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-17T02:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 직무정지 후 첫 대법관 회의…'인사·전합' 권한 조만간 결론",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-17T03:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000562732?sid=102"
     },
     {
-     "title": "박상용 전 검사, 조작기소 특검법 헌법소원",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-17T03:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542781?sid=102"
+     "title": "천대엽 대법원장 권한대행, 이르면 오늘 중 '대행 권한행사 범위' 결정",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-17T03:38:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261217000758"
     },
     {
-     "title": "박상용, 면직 첫날 헌법재판소로...\"조작기소 특검법에 李 공소취소 뒷...",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-17T03:04:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=134617"
+     "title": "대법관회의, 법관인사·전합 등 '권한대행 범위' 논의…조만간 발표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-17T03:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009350725?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "건설업 매출 감소",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 17,
+   "recent20": 4,
+   "press": 15,
+   "firstArticleAt": "2026-12-17T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "건설산업 49조원 증발·일자리 16만개 감소…외환위기 여파 이후 최악의...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-17T03:48:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852486"
+    },
+    {
+     "title": "[속보]외환위기 이후 최악...작년 건설업 매출 49조 급감",
+     "press": "magazine.hankyung.com",
+     "publishedAt": "2026-12-17T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/050/0000114636?sid=101"
+    },
+    {
+     "title": "작년 건설업 매출 49조원 급감…외환위기 이후 최대 폭 감소",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-17T03:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003167582?sid=101"
     }
    ]
   },
@@ -81,10 +209,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 1,
-   "press": 19,
-   "firstArticleAt": "2026-12-17T02:10:00.000Z",
+   "articles90": 16,
+   "recent20": 0,
+   "press": 15,
+   "firstArticleAt": "2026-12-17T02:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -95,177 +223,48 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002448103?sid=102"
     },
     {
-     "title": "10년간 수능 못 본다…'스마트기기' 쓴 수험생 6명 응시 자격 박탈",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-17T03:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000526022?sid=102"
-    },
-    {
      "title": "'스마트기기' 수능 부정행위 6명, 10년간 응시 박탈",
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-17T03:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001542779?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "대법관회의 권한대행 논의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 22,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-17T02:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대법관회의, 법관인사·전합 등 '권한대행 범위' 논의…조만간 발표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-17T03:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009350725?sid=102"
     },
     {
-     "title": "헌재, '曺 탄핵심판' 첫 평의 시작 … 대법원도 권한대행 체제 대법관 회...",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-17T03:20:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468114"
-    },
-    {
-     "title": "'曺 공석' 후속 논의한 대법관들…금명간 권한대행 범위 결정",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-17T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016505164?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "펄어비스",
-   "sources": [
-    "google"
-   ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-17T02:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이게 바로 K-오픈월드, 펄어비스 '도깨비' 영상 분석",
-     "press": "gamemeca.com",
-     "publishedAt": "2026-12-17T03:37:00.000Z",
-     "link": "https://m.sports.naver.com/esports/article/356/0000089321"
-    },
-    {
-     "title": "펄어비스가 공개한 신작 '도깨비' 게임플레이 영상…경복궁·한옥마을 ...",
-     "press": "thedailypost.kr",
-     "publishedAt": "2026-12-17T03:34:00.000Z",
-     "link": "https://www.thedailypost.kr/news/articleView.html?idxno=118045"
-    },
-    {
-     "title": "문방구부터 산수화풍 세계까지…펄어비스 '도깨비' 신규 영상에 담긴 한...",
-     "press": "game.dailyesports.com",
-     "publishedAt": "2026-12-17T03:25:00.000Z",
-     "link": "https://m.sports.naver.com/esports/article/347/0000197099"
-    }
-   ]
-  },
-  {
-   "keyword": "건설업",
-   "sources": [
-    "google"
-   ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-17T02:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "건설업 매출 49조 급감…종사자 16만명 감소",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-17T03:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003065032?sid=102"
-    },
-    {
-     "title": "건설업 불황 심화…매출·고용 외환위기 이후 최대폭 감소",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-17T03:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261217110744726"
-    },
-    {
-     "title": "건설업 일자리 16만개 사라졌다…종사자·매출 26년 만에 최대 감소",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-17T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006426945?sid=101"
+     "title": "'스마트기기' 쓴 수험생 6명, 10년간 수능 못 본다…응시 자격 박탈",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-17T03:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000526022?sid=102"
     }
    ]
   },
   {
    "keyword": "조희대 탄핵 기각 가능성",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-17T02:10:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-17T02:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조희대 탄핵 후폭풍 확산…현직 법원장 사의에 21개국 148개 대학 유학생...",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-17T03:48:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=331982"
+    },
+    {
+     "title": "조희대 대리인단, 소추권 남용 부각해 탄핵 기각 노린다",
+     "press": "mhj21.com",
+     "publishedAt": "2026-12-17T03:44:00.000Z",
+     "link": "https://www.mhj21.com/news/articleView.html?idxno=255361"
+    },
     {
      "title": "헌재, 탄핵심판 첫 평의...조희대 측 \"소추권 남용 살필 것\" [뉴스나우]",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-17T03:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002448101?sid=100"
-    },
-    {
-     "title": "'단결의 카드'가 '분열의 불씨'로…탄핵 역풍에 다시 맞붙은 김민석·정...",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-17T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144538?sid=100"
-    },
-    {
-     "title": "이언주 \"조희대 탄핵 기각 가능성 높아…국정 마지막 경고등\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-17T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000526021?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "원전 공론화 결과 발표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-17T02:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[초점] '전력수급기본계획을 위한 원전 공론화위원회' 권고 내용 발표",
-     "press": "energydaily.co.kr",
-     "publishedAt": "2026-12-17T03:20:00.000Z",
-     "link": "https://www.energydaily.co.kr/news/articleView.html?idxno=206274"
-    },
-    {
-     "title": "‘메가’ 속도전에 ‘脫석탄’ 까지… “전력 수요 폭증, 원전비중 확대...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-17T02:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002840749?sid=101"
-    },
-    {
-     "title": "“전기 많이 쓸 거라 본 사람일수록 원전 찬성”…원전 공론화 가른 건...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-17T02:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004183802?sid=102"
     }
    ]
   },
@@ -275,10 +274,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 9,
+   "articles90": 7,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-17T02:12:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-17T02:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -301,77 +300,13 @@
      "link": "https://www.gpkorea.com/news/articleView.html?idxno=149744"
     }
    ]
-  },
-  {
-   "keyword": "동남권 협력 간담회",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-17T02:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "부울경, 동남권 6개년 발전전략 공개…수도권 맞서는 성장축 육성",
-     "press": "thefairnews.co.kr",
-     "publishedAt": "2026-12-17T03:24:00.000Z",
-     "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97996"
-    },
-    {
-     "title": "한 총리 \"동남권, 수도권 버금가는 성장축으로\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-17T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937200?sid=100"
-    },
-    {
-     "title": "韓총리 \"부·울·경 동남권, 서울 버금가는 성장축으로…패키지로 지원...",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-17T02:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000549923?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "1030 청년정책단 세미나",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 18,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-17T02:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'청년 지지 고심' 與, 세미나서 \"캠퍼스안에 기업 들어오게 하자\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-17T03:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016505136?sid=100"
-    },
-    {
-     "title": "「M포토」 민주당 ‘1030 청년정책단 <대학-도시> 세미나’",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-17T02:58:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74520"
-    },
-    {
-     "title": "민주당, 1030 청년정책단 '대학-도시' 세미나",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-17T02:53:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261217000725"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1673,
-  "matched": 779,
-  "avgLeadMin": 819,
+  "flagged": 1670,
+  "matched": 777,
+  "avgLeadMin": 811,
   "recent": [
    {
     "keyword": "포스코그룹 임원 인사",
