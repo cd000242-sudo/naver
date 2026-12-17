@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T02:29:10.039Z",
+ "builtAt": "2026-12-17T02:39:13.465Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,113 +8,212 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "조희대 탄핵심판 첫 평의",
+   "keyword": "한국은행 지방이전 반대",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 5,
-   "press": 22,
-   "firstArticleAt": "2026-12-17T01:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "헌재, 첫 전원재판부 평의 돌입…조희대 탄핵심판논의 본격화",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-17T02:28:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612170081?mtm_campaign=naver"
-    },
-    {
-     "title": "헌재, '조희대 탄핵' 첫 전원재판부 평의…본격 심리 착수",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-17T02:24:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=734250"
-    },
-    {
-     "title": "헌재, 첫 전원재판부 평의 돌입…조희대 탄핵심판 논의",
-     "press": "tbs.seoul.kr",
-     "publishedAt": "2026-12-17T02:20:00.000Z",
-     "link": "http://tbs.seoul.kr/news/newsView.do?typ_800=6&idx_800=3539002&seq_800=20531894"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명, 페루 동포 간담회",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-17T01:04:00.000Z",
+   "articles90": 68,
+   "recent20": 18,
+   "press": 47,
+   "firstArticleAt": "2026-12-17T01:34:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "K잠수함 남미 뱃길 열리나…李대통령, 페루 '방산 외교' 돌입",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-17T02:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005857772?sid=100"
+     "title": "한은 지방 이전 갈등 격화…노조, 파업 찬반 투표 추진",
+     "press": "newsfc.co.kr",
+     "publishedAt": "2026-12-17T02:36:00.000Z",
+     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83249"
     },
     {
-     "title": "이 대통령, 페루 리마 도착…방산·AI 협력 논의",
-     "press": "tbs.seoul.kr",
-     "publishedAt": "2026-12-17T02:24:00.000Z",
-     "link": "http://tbs.seoul.kr/news/newsView.do?typ_800=9&idx_800=3539003&seq_800=20531895"
+     "title": "한은 부서장들도 '지방 이전' 집단 반발…\"선 넘었다 생각 안해\"",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-17T02:34:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324569&inflow=N"
     },
     {
-     "title": "이 대통령, 페루 리마 도착… 잠수함 수출·AI 협력 논의",
-     "press": "s-journal.co.kr",
-     "publishedAt": "2026-12-17T02:22:00.000Z",
-     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46452"
+     "title": "한은 지방 이전 놓고 정부와 대립 격화…노조는 파업 카드 꺼냈다",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-17T02:34:00.000Z",
+     "link": "https://www.viva100.com/article/20261217500637"
     }
    ]
   },
   {
-   "keyword": "인천 손목치기 60대 구속",
+   "keyword": "박상용, 조작기소 헌법소원",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-17T01:03:00.000Z",
+   "articles90": 75,
+   "recent20": 10,
+   "press": 27,
+   "firstArticleAt": "2026-12-17T01:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'손목치기' 범행 60대, 구속 송치",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-17T02:20:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547442"
+     "title": "박상용 전 검사, 면직 첫날 헌법소원…조작기소 특검법 위헌 논쟁으로",
+     "press": "newswhoplus.com",
+     "publishedAt": "2026-12-17T02:38:00.000Z",
+     "link": "https://www.newswhoplus.com/news/articleView.html?idxno=77357"
     },
     {
-     "title": "'손목치기'로 현금 가로챈 60대 남성 구속 송치",
-     "press": "news.ifm.kr",
-     "publishedAt": "2026-12-17T02:18:00.000Z",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=487559"
+     "title": "박상용, 조작기소 특검법 헌법소원…“끝까지 싸울 것”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-17T02:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004015922?sid=102"
     },
     {
-     "title": "사이드미러에 팔 갖다 대고 합의금 요구…‘손목치기’ 60대 구속 송치",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-17T02:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000137108?sid=102"
+     "title": "박상용, ‘조작기소 특검법’ 헌법소원…“집권세력 몽둥이”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-17T02:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001891852?sid=102"
     }
    ]
   },
   {
-   "keyword": "허철훈 전 사무총장 특검 출석",
+   "keyword": "통합 항공 출범 기념식",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 67,
+   "recent20": 36,
+   "press": 24,
+   "firstArticleAt": "2026-12-17T02:00:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "통합 대한항공 출범을 기념하며",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-17T02:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016505030?sid=102"
+    },
+    {
+     "title": "통합 대한항공 출범 기념식장 향하는 조원태 회장",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-17T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016505028?sid=102"
+    },
+    {
+     "title": "'통합 대한항공' 출범, 조원태 \"대한민국 항공산업 발전에 책임 다할 것...",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-17T02:36:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454702"
+    }
+   ]
+  },
+  {
+   "keyword": "한준호 장관 취임사",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 32,
+   "recent20": 5,
+   "press": 24,
+   "firstArticleAt": "2026-12-17T01:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 \"국민 일상 속 시급한 과제 100일 내 해결\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-17T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016505025?sid=100"
+    },
+    {
+     "title": "임명 재가 사흘 만에 열린 행안장관 취임식… ‘믿음’ ‘책임’ 강조한...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-17T02:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001212295?sid=102"
+    },
+    {
+     "title": "'100일의 약속' 내놓은 한준호 행안장관…성과로 신뢰 회복할까",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-17T02:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016504989?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "합참의장 인사청문회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-17T01:00:00.000Z",
+   "articles90": 52,
+   "recent20": 20,
+   "press": 16,
+   "firstArticleAt": "2026-12-17T01:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"국민의힘 참석하라\"…합참의장 인사청문회 오후로 연기",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-17T02:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000562689?sid=100"
+    },
+    {
+     "title": "국힘 보이콧에 중단된 합참의장 후보자 인사청문회···與 \"내란 정당 ...",
+     "press": "todaykorea.co.kr",
+     "publishedAt": "2026-12-17T02:30:00.000Z",
+     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410512"
+    },
+    {
+     "title": "국힘 불참 속 합참의장 인사청문회 정회...오후로 연기",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-17T02:27:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261217000672"
+    }
+   ]
+  },
+  {
+   "keyword": "국민의힘 헌법재판소 최고위",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-17T01:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국민의힘, '조희대 탄핵' 민주당에 '정치 보복' 맞불",
+     "press": "sisaweek.com",
+     "publishedAt": "2026-12-17T02:28:00.000Z",
+     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239592"
+    },
+    {
+     "title": "국힘, 헌재 앞에서 최고위…\"탄핵이 민주당 단합대회냐\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-17T02:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004221281?sid=100"
+    },
+    {
+     "title": "국힘, 헌재 앞 최고위…“보복성 대법원장 탄핵, 하루빨리 기각해야”",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-17T02:10:00.000Z",
+     "link": "https://www.viva100.com/article/20261217500577"
+    }
+   ]
+  },
+  {
+   "keyword": "허철훈 전 중앙선관위 사무총장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-17T01:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,34 +238,35 @@
    ]
   },
   {
-   "keyword": "대법관회의 개최",
+   "keyword": "택시",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 7,
-   "recent20": 0,
+   "articles90": 8,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-17T01:07:00.000Z",
+   "firstArticleAt": "2026-12-17T01:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "천대엽 권한대행, 정기 대법관회의 개최‥'조희대 공백' 대응 논의 전망",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-17T01:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542744?sid=102"
+     "title": "'무주사랑카드'로 택시요금 결제…지역화폐 사용처 확대",
+     "press": "tournews21.com",
+     "publishedAt": "2026-12-17T02:38:00.000Z",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=150644"
     },
     {
-     "title": "헌재, 전원재판부 평의 개최… 조희대 탄핵심판 진행상황 논의",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-17T01:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001212264?sid=102"
+     "title": "무주군 택시요금도 무주사랑카드로 결제…군민 교통 편의 확대",
+     "press": "jeollailbo.com",
+     "publishedAt": "2026-12-17T02:32:00.000Z",
+     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820113"
     },
     {
-     "title": "'대행 체제' 대법원, 대법관회의 개최… '조희대 공백' 논의",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-17T01:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983068?sid=102"
+     "title": "남원 청소년들 \"원서비 바우처·안전귀가 택시비 지원을\"",
+     "press": "jeollailbo.com",
+     "publishedAt": "2026-12-17T02:10:00.000Z",
+     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820108"
     }
    ]
   },
@@ -176,10 +276,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-17T01:00:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-17T01:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -199,17 +299,23 @@
      "title": "한병도 더불어민주당 원내대표, 1030 청년정책단 '대학-도시' 세미나 발...",
      "press": "newsis.com",
      "publishedAt": "2026-12-17T02:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014389382?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/003/0014389381?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1672,
+  "flagged": 1676,
   "matched": 781,
-  "avgLeadMin": 831,
+  "avgLeadMin": 837,
   "recent": [
+   {
+    "keyword": "굿파트너 2",
+    "hitKeyword": "굿파트너2 팀워크",
+    "hitAt": "2026-12-17T11:30:00+09:00",
+    "leadMin": 5486
+   },
    {
     "keyword": "나영희 모친상 한지일 갑론을박",
     "hitKeyword": "한지일 조문 촬영 논란",
@@ -263,12 +369,6 @@
     "hitKeyword": "노구치 사쿠라 투표 1위",
     "hitAt": "2026-12-17T08:30:00+09:00",
     "leadMin": 2505
-   },
-   {
-    "keyword": "전국 강풍 주의",
-    "hitKeyword": "전국 비 눈 후 강풍",
-    "hitAt": "2026-12-17T08:00:00+09:00",
-    "leadMin": 4290
    }
   ]
  }
