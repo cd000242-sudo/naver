@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T18:43:39.270Z",
+ "builtAt": "2026-12-18T18:53:42.739Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-18T17:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "엔비디아 수출통제 강화…AI 클라우드 '고객의 고객'까지 심사·출하 지...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-18T18:50:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853053"
+    },
     {
      "title": "엔비디아, AI 클라우드 고객사 검증 강화…中 우회 접근 차단",
      "press": "newsis.com",
@@ -33,12 +39,6 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-18T17:37:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002448992?sid=104"
-    },
-    {
-     "title": "엔비디아, AI 클라우드 하위 고객 대상 수출통제 강화",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-18T17:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012316512?sid=104"
     }
    ]
   }
