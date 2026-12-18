@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T22:55:00.172Z",
+ "builtAt": "2026-12-18T23:05:03.324Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,47 @@
  "measured": 10,
  "candidates": [
   {
+   "keyword": "골프",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 16,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-18T21:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "골프 관련 질문에 답하는 한·미 정상",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-18T23:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016508772?sid=100"
+    },
+    {
+     "title": "\"골프보다 비즈니스\"…악수와 미소 뒤 '미군 철수'까지 거론된 마러라고...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-18T22:58:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450438"
+    },
+    {
+     "title": "트럼프, 李대통령과 골프회동 질문에 \"모르겠다…그의 부인이 잘쳐\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-18T22:54:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=790978"
+    }
+   ]
+  },
+  {
    "keyword": "한은 지방이전 반발",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-18T21:31:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-18T21:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -35,7 +68,7 @@
      "link": "https://www.slist.kr/news/articleView.html?idxno=790976"
     },
     {
-     "title": "한은 ‘지방 이전’ 반발 격화…금융권도 ‘술렁’",
+     "title": "한은, ‘지방 이전’ 반발 격화…금융권도 ‘술렁’",
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-18T22:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012316540?sid=101"
@@ -43,42 +76,74 @@
    ]
   },
   {
-   "keyword": "임찬규",
+   "keyword": "북한 노동당 전원회의",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-18T21:45:00.000Z",
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-18T21:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "LG 다승왕 임찬규, '손나은 동생'과 오늘 결혼…5년 열애 결실",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-18T22:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005457586"
+     "title": "北, 김정은 주재 연말 전원회의 개최…내년도 정책 방향 논의",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-18T22:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006427893?sid=100"
     },
     {
-     "title": "손나은, 야구선수 제부 맞는다…임찬규♥손새은 오늘 결혼",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-18T22:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005780034"
+     "title": "北, 김정은 주재로 연말 전원회의 개회…내년 정책·예산 논의",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-18T22:38:00.000Z",
+     "link": "https://www.ajunews.com/view/20261219073115060"
     },
     {
-     "title": "손나은, 오늘(19일) 제부 맞이한다..손새은♥임찬규 5년 열애 끝 결혼[스...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-18T22:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003496378"
+     "title": "北, 노동당 전원회의 확대회의 18일 평양서 소집…김정은 사회",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-18T22:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014393594?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "하정우",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-18T22:01:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "子 하정우 장가보내더니…김용건, 통 큰 씀씀이 \"민폐 끼치면 안 돼\" ('...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-18T22:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000789609"
+    },
+    {
+     "title": "[단독] 하정우♥차정원 결혼한 날, 모델 부부 탄생..게바라♥홍보현, 연...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-18T22:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005655174"
+    },
+    {
+     "title": "하정우 장가보낸 김용건, 남의 결혼식에도 ‘흥’ 폭발..즉석 축하 댄스...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-18T22:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005655169"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1320,
+  "flagged": 1323,
   "matched": 677,
   "avgLeadMin": 987,
   "recent": [
