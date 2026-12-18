@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T15:02:20.463Z",
+ "builtAt": "2026-12-18T15:12:24.649Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,71 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 8,
  "candidates": [
   {
    "keyword": "조희대 탄핵 반대 총회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-18T13:40:00.000Z",
+   "articles90": 13,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-18T13:50:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[사설] 어른들을 부끄럽게 만든 고려대 학생총회",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-18T15:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016249?sid=110"
+    },
+    {
+     "title": "[사설] 새벽 3시 '曺 탄핵 규탄' 고대생들, 與 엄중함 직시해야",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-18T15:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972373?sid=110"
+    },
     {
      "title": "불붙은 대학가 '조희대 탄핵 규탄'…계엄 2년 만에 다시 광장으로",
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-18T15:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000563371?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "일본 지진",
+   "sources": [
+    "signal.bz",
+    "google",
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-18T13:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "일본 홋카이도 동쪽 바다서 규모 7.2 지진 발생",
+     "press": "safetimes.co.kr",
+     "publishedAt": "2026-12-18T14:38:00.000Z",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248765"
     },
     {
-     "title": "김어준, 고려대 '탄핵 규탄' 98.4% 찬성에 \"이 숫자에 속으면 안 된다\"",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-18T14:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063958?sid=100"
+     "title": "日 홋카이도 동쪽 해역서 규모 7.2 지진…\"쓰나미 피해 우려 없어\"(종합...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-18T14:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009353840?sid=104"
     },
     {
-     "title": "고려대 이어 서울대도 총회 추진… 대학가 조희대 탄핵 규탄 확산",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-18T14:34:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3458737"
+     "title": "일본 홋카이도 지진7.2 규모 \"쓰나미 영향있나\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-18T14:16:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786823"
     }
    ]
   },
@@ -47,10 +81,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-18T13:33:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-18T13:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -77,12 +111,13 @@
   {
    "keyword": "굿파트너 2",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 1,
+   "articles90": 6,
+   "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-18T13:36:00.000Z",
+   "firstArticleAt": "2026-12-18T13:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -109,10 +144,22 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1328,
-  "matched": 686,
-  "avgLeadMin": 849,
+  "flagged": 1325,
+  "matched": 684,
+  "avgLeadMin": 851,
   "recent": [
+   {
+    "keyword": "다비오 공모주",
+    "hitKeyword": "다비오 상장 첫날 급등",
+    "hitAt": "2026-12-19T00:00:00+09:00",
+    "leadMin": 696
+   },
+   {
+    "keyword": "다비오",
+    "hitKeyword": "다비오 상장 첫날 급등",
+    "hitAt": "2026-12-19T00:00:00+09:00",
+    "leadMin": 562
+   },
    {
     "keyword": "SK하이닉스 용인 클러스터 방류수 관리",
     "hitKeyword": "삼성 SK하이닉스 주가 전망",
@@ -160,18 +207,6 @@
     "hitKeyword": "새만금 AI 투자",
     "hitAt": "2026-12-18T19:30:00+09:00",
     "leadMin": 4920
-   },
-   {
-    "keyword": "AI 투자 불안 하락",
-    "hitKeyword": "새만금 AI 투자",
-    "hitAt": "2026-12-18T19:30:00+09:00",
-    "leadMin": 4876
-   },
-   {
-    "keyword": "트럼프 시진핑 북한 간략 논의",
-    "hitKeyword": "공화당 트럼프 반기",
-    "hitAt": "2026-12-18T19:30:00+09:00",
-    "leadMin": 2032
    }
   ]
  }
