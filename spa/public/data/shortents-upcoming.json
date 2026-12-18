@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T03:03:48.624Z",
+ "builtAt": "2026-12-18T03:13:58.627Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 43,
-   "recent20": 13,
-   "press": 38,
-   "firstArticleAt": "2026-12-18T01:40:00.000Z",
+   "articles90": 45,
+   "recent20": 8,
+   "press": 37,
+   "firstArticleAt": "2026-12-18T02:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "평택 창고 붕괴 20시간 만에 30대 작업자 사망…40대 지게차 운전자 수색...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-18T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006427591?sid=102"
+     "title": "'평택 위험물 창고' 붕괴 이틀째…작업자 1명 숨진 채 발견",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-18T03:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411467?sid=102"
     },
     {
-     "title": "평택 위험물 창고 붕괴 사고 20시간 만에…고립 작업자 1명 숨진 채 발견",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-18T03:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001085256?sid=102"
-    },
-    {
-     "title": "평택 위험물창고 선반 붕괴 사고, 작업자 1명 숨진 채 발견…다른 1명도...",
+     "title": "[속보]평택 ‘창고 선반 붕괴사고’ 고립자 1명 숨진채 발견",
      "press": "munhwa.com",
-     "publishedAt": "2026-12-18T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841066?sid=102"
+     "publishedAt": "2026-12-18T03:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841102?sid=102"
+    },
+    {
+     "title": "'평택 창고 붕괴' 고립 직원 2명 숨진 채 발견",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-18T03:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543031?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 대법원장 탄핵",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 50,
+   "recent20": 50,
+   "press": 26,
+   "firstArticleAt": "2026-12-18T02:54:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 측, 탄핵심판 답변서 제출 임박… “소추권 남용에 초점을 맞췄...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-18T03:12:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612181211036731b3279dfb36_12"
+    },
+    {
+     "title": "[단독] 조희대 연수원 동기도 '국민대리인단' 합류 … 曺 측에 대리 참여...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-18T03:08:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/18/2026121850158.html"
+    },
+    {
+     "title": "조희대 탄핵 놓고 여야 정면충돌",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-18T03:08:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261218500132"
+    }
+   ]
+  },
+  {
+   "keyword": "5호선 굽은다리역 이산화탄소",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 36,
+   "recent20": 3,
+   "press": 26,
+   "firstArticleAt": "2026-12-18T01:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'이산화탄소 방출' 5호선 굽은다리역 한때 열차 무정차 통과",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-18T03:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002448645?sid=102"
+    },
+    {
+     "title": "5호선 굽은다리역, 이산화탄소 방출 의심에 한때 무정차 통과…“정상 ...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-18T03:02:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612180083?mtm_campaign=naver"
+    },
+    {
+     "title": "서울 지하철 5호선 굽은다리역서 이산화탄소 방출…28분 만에 정상 운행",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-18T02:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841076?sid=102"
     }
    ]
   },
@@ -47,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 39,
+   "articles90": 27,
    "recent20": 0,
-   "press": 35,
-   "firstArticleAt": "2026-12-18T01:34:00.000Z",
+   "press": 24,
+   "firstArticleAt": "2026-12-18T01:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,66 +139,35 @@
    ]
   },
   {
-   "keyword": "5호선 굽은다리역 이산화탄소",
+   "keyword": "모레노 감독 기자회견",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 35,
-   "recent20": 6,
-   "press": 26,
-   "firstArticleAt": "2026-12-18T01:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "5호선 굽은다리역, 이산화탄소 방출 의심에 한때 무정차 통과…“정상 ...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-18T03:02:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612180083?mtm_campaign=naver"
-    },
-    {
-     "title": "서울 지하철 5호선 굽은다리역서 이산화탄소 방출…28분 만에 정상 운행",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-18T02:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841076?sid=102"
-    },
-    {
-     "title": "서울 지하철 5호선 굽은다리역, 16분 만에 정상 운행 [종합]",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-12-18T02:48:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1323998"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 대법원장 탄핵",
-   "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 48,
-   "recent20": 48,
-   "press": 22,
-   "firstArticleAt": "2026-12-18T02:46:00.000Z",
-   "exclusive": false,
+   "articles90": 63,
+   "recent20": 18,
+   "press": 10,
+   "firstArticleAt": "2026-12-18T02:20:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'조희대 탄핵 반대' 대학 간 연대 움직임…민주, 청년층 설득에 총력",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-18T03:02:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318040"
+     "title": "[442.live] '정식 감독' 모레노의 자신감, \"아시안컵 목표?, 모든 경기에...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2026-12-18T03:12:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/411/0000091562"
     },
     {
-     "title": "민주당, '청년 소통 간담회' 개최…曺 탄핵 정당성·사후 책임 '질타'",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-18T03:02:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231401"
+     "title": "[포토] 모레노 감독 '기자회견 하루로 모자라'",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-18T03:12:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/108/0003496241"
     },
     {
-     "title": "野, 고려대 '曺 탄핵 규탄결의'에 \"4·19와 다름없는 역사\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-18T03:02:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032832"
+     "title": "모레노 취임 일성 \"아시안컵 최우선 목표…압도하는 축구 지향\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-18T03:11:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/422/0000937617"
     }
    ]
   },
@@ -143,15 +176,21 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-18T01:40:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-18T01:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "고려대 대자보 훼손범 잡고보니… 재학생 아닌 30대 남성",
+     "title": "고려대 '조희대 탄핵' 대자보 훼손한 30대 검거...\"술 취해 찢었다\"",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-18T03:05:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=327326"
+    },
+    {
+     "title": "고려대 대자보 훼손범 잡고보니…재학생 아닌 30대 남성",
      "press": "munhwa.com",
      "publishedAt": "2026-12-18T02:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002841047?sid=102"
@@ -161,45 +200,6 @@
      "press": "kado.net",
      "publishedAt": "2026-12-18T02:45:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/654/0000217930?sid=102"
-    },
-    {
-     "title": "고려대 '조희대 탄핵' 대자보 훼손 30대 검거…\"내용도 몰라\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-18T02:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168016?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "모레노 감독 기자회견",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 61,
-   "recent20": 18,
-   "press": 8,
-   "firstArticleAt": "2026-12-18T02:14:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "기자회견하는 모레노 감독",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-18T03:01:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/421/0009352973"
-    },
-    {
-     "title": "모레노 축구 대표팀 감독 기자회견",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-18T03:01:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/421/0009352972"
-    },
-    {
-     "title": "[포토] 모레노 감독, 4-4-2에 대한 단상",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-18T03:00:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/108/0003496237"
     }
    ]
   },
@@ -238,9 +238,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1489,
-  "matched": 747,
-  "avgLeadMin": 923,
+  "flagged": 1484,
+  "matched": 745,
+  "avgLeadMin": 919,
   "recent": [
    {
     "keyword": "현대차 넥쏘 기네스 기록",
