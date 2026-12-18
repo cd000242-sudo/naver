@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { kstStamp, selectTen, type DailyStory } from '../../lib/dailyTen';
 import {DailyImages,HeadlineReview} from './DailyImages';
+import {DailySectionImages} from './DailySectionImages';
 import './DailyTen.css';
 
 type Props = {
@@ -60,6 +61,7 @@ function Brief({s,index,onAnalyze}:{s:DailyStory;index:number;onAnalyze?:Props['
         <div className="dt-titles"><p><b>검색 제목</b>{plan.seoTitle}</p><p><b>홈판 제목 대안</b>{plan.feedTitle}</p></div>
         <h5>이렇게 쓰세요</h5>{plan.lead!==plan.hook.payoff&&<p>{plan.lead}</p>}
         <ol>{plan.outline.map(line=><li key={line}>{line}</li>)}</ol>
+        <DailySectionImages s={s}/>
         <div className="dt-checks">
             <div><h5>확인하고 넣을 내용</h5>{plan.verify.map(v=><p key={v}>{v}</p>)}</div>
             <div><h5>뺄 내용</h5>{plan.avoid.map(v=><p key={v}>{v}</p>)}</div>

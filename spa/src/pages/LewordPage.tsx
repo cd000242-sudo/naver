@@ -15,6 +15,7 @@ import { GoldenTabWithEnrich } from '../components/leword/GoldenTab';
 import IssueNicheTab from '../components/leword/IssueNicheTab';
 import { loadAdvisorDaily } from '../lib/homefeedEvidenceLoad';
 import HomefeedTab from '../components/leword/homefeed/HomefeedTab';
+import AiBriefingTab from '../components/leword/AiBriefingTab';
 import AdsenseBenchmarkBoard from '../components/leword/adsense/AdsenseBenchmarkBoard';
 import SeasonalKeywordsBoard from '../components/leword/seasonal/SeasonalKeywordsBoard';
 import KeysTab from '../components/leword/KeysTab';
@@ -49,6 +50,7 @@ const TABS = [
     { id: 'issue', label: '실검 틈새 및 숏텐츠', short: '실검·숏텐츠', icon: '↯' },
     // 홈판 신호(사장님 명령서 STORY RADAR v2.0, 2026-09-16) — 실검 틈새 바로 옆. 이용권 탭(맛보기 목록에 넣지 않는다).
     { id: 'homefeed', label: '리더남 홈판 추천 소재 · 제목', short: '홈판 추천', icon: '◉' },
+    { id: 'ai-briefing', label: 'AI 브리핑 인용 키워드', short: 'AI 브리핑', icon: '✧' },
     // 애드센스 고수 벤치마크(2026-10-07 사장님 "홈판 아래에") — 엑셀 고수 블로그 786곳 최근 7일 소재. 이용권 탭.
     { id: 'adsense', label: '애드센스 고수 벤치마크', short: '애드센스', icon: '◈' },
     { id: 'seasonal', label: '시즌별 키워드 모음', short: '시즌 키워드', icon: '◷' },
@@ -436,6 +438,7 @@ function LewordPage() {
                 {!lockedTab && activeTab === 'golden' && <GoldenTabWithEnrich key={session ? session.userId : 'guest'} onAnalyze={sendToAnalyze} onPlan={sendToPlan} />}
                 {!lockedTab && activeTab === 'issue' && <IssueNicheTab key={session ? session.userId : 'guest'} onAnalyze={sendToAnalyze} onPlan={sendToPlan} />}
                 {!lockedTab && activeTab === 'homefeed' && <HomefeedTab key={session?.userId} onAnalyze={sendToAnalyze} />}
+                {!lockedTab && activeTab === 'ai-briefing' && <AiBriefingTab key={session?.userId} onAnalyze={sendToAnalyze} onPlan={sendToPlan} />}
                 {!lockedTab && activeTab === 'adsense' && <AdsenseBenchmarkBoard />}
                 {!lockedTab && activeTab === 'seasonal' && <SeasonalKeywordsBoard onAnalyze={sendToAnalyze} />}
                 {/* 실검 틈새키워드와 키워드 분석 사이의 서브탭 — 오늘의 네이버 추천키워드(사장님 2026-09-08). */}

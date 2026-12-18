@@ -45,14 +45,6 @@ function paint(canvas:HTMLCanvasElement,img:HTMLImageElement,s:DailyStory,top:bo
     ctx.fillStyle='#fff';
     ctx.font='600 24'+font;
     ctx.fillText('자료사진',658,top?749:69);
-    // Colour samples are an editorial aid, separate from the illustrative stock photograph.
-    const palette=s.keyword==='김태리 하객룩'?['#252225','#acf0d9']:s.keyword==='고현정 하객룩'?['#8a583f','#16171a']:null;
-    palette?.forEach((tone,i)=>{
-        ctx.beginPath();
-        ctx.arc(74+i*62,top?732:68,26,0,2*Math.PI);
-        ctx.fillStyle=tone;ctx.fill();
-        ctx.strokeStyle='#fff';ctx.lineWidth=4;ctx.stroke();
-    });
     return true;
 }
 
@@ -114,8 +106,47 @@ function Studio({s}:{s:DailyStory}){
     </div>;
 }
 
+function timecode(seconds:number){
+    return [Math.floor(seconds/60),seconds%60].map(v=>String(v).padStart(2,'0')).join(':');
+}
+
+type Scene=NonNullable<DailyStory['media']['scene']>;
+
+function SceneSources({s,scene}:{s:DailyStory;scene:Scene}){
+    const clips=scene.clips.filter(c=>Number.isSafeInteger(c.seconds)&&c.seconds>=0);
+    const watch=s.media.watch.filter(w=>![...scene.photos,...clips].some(item=>item.link===w.link));
+    return <section className="dt-images dt-scene" aria-label="실제 사진과 영상 출처">
+        <header>
+            <span className="dt-kicker">사진·영상 원문</span>
+            <h5>{scene.subject}</h5>
+            <p><span>썸네일 문구</span> <strong>{s.plan.hook.thumb}</strong></p>
+        </header>
+        <div className="dt-scene-links">
+            {scene.photos.map(p=><a key={p.link} href={p.link} {...external}>
+                <span><strong>{p.label}</strong><span>{p.detail}</span></span>
+                <b>사진 원문 보기 <span aria-hidden="true">↗</span></b>
+            </a>)}
+            {clips.map(c=><a key={c.link} href={c.link} {...external}>
+                <span><strong>{c.label}</strong><span>{c.detail}</span></span>
+                <b>{timecode(c.seconds)} 재생 <span aria-hidden="true">↗</span></b>
+            </a>)}
+        </div>
+        <p className="dt-note">{clips.length?'영상이 처음부터 재생되면 표시된 시각으로 직접 이동하세요.':'정확한 영상 재생 시점은 아직 확인되지 않았습니다.'}</p>
+        {watch.length>0&&<div className="dt-scene-watch">
+            <span className="dt-note">추가 자료 · 재생 시점 미확인</span>
+            {watch.map(w=><a key={w.link} href={w.link} {...external}>{w.label} ↗</a>)}
+        </div>}
+        <footer>
+            {scene.note&&<p>{scene.note}</p>}
+            <strong>참고용 · 캡처 게시 허락 미확인</strong>
+            <p className="dt-note">게시할 때는 직접 촬영했거나 사용 허락을 받은 이미지만 쓰세요.</p>
+        </footer>
+    </section>;
+}
+
 export function DailyImages({s}:{s:DailyStory}){
-    const {photos,clip,use,watch}=s.media;
+    const {photos,clip,use,watch,scene}=s.media;
+    if(scene)return <SceneSources s={s} scene={scene}/>;
     return <section className="dt-images" aria-label="썸네일과 사진">
         <h5>추천 썸네일과 자료사진</h5>
         {photos.length?<><Studio s={s}/><p>{use}</p></>:<p>이 소재에 맞는 무료 사진은 아직 확인하지 못했습니다. 직접 촬영할 때는 ‘{s.plan.hook.thumb}’를 문구로 써 보세요.</p>}

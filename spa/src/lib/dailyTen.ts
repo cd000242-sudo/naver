@@ -1,4 +1,5 @@
 import {articleMedia,exampleFor,mediaBrief,type ArticleMedia} from './dailyMedia';
+import {sectionBrief} from './dailySectionImages';
 import { canonicalPostUrl, dailyProofs, type DailyProof } from './dailyProof';
 import { dailyPrompt, type DailyPlan } from './dailyPrompt';
 import { benchmarkTopic } from './homefeedTopic.mjs';
@@ -140,7 +141,10 @@ export function selectTen(index:unknown,advisor:unknown,now:number):DailyStory[]
         const hook=timing+' '+draft.reader+'에게 필요한 답은 ‘'+draft.outline[2]+'’입니다.';
         why.unshift(hook);
         const plan=dailyPrompt({...input,why});
-        const media=articleMedia(keyword,title);
+        const candidate=articleMedia(keyword,title);
+        const media=!candidate.scene&&/스포츠|연예/.test(category)
+            ? {...candidate,photos:[],watch:[],clip:null,use:''}
+            : candidate;
         const example=exampleFor(proof,media,rankedSources);
         pool.push({title,url,keyword,category,measure,proof,rise,why,plan,sources,media,example,
             score:priority(plan,proof,rise,measure,sources.length,now)});
@@ -159,5 +163,5 @@ export function selectTen(index:unknown,advisor:unknown,now:number):DailyStory[]
     for(const cap of [2,4,10])for(const s of pool)if(s.proof||s.rise)take(s,cap);
     for(const s of pool)take(s,10);
     return picked.sort((a,b)=>Number(!!b.proof&&!!b.rise)-Number(!!a.proof&&!!a.rise)||b.score-a.score)
-        .map(s=>({...s,plan:{...s.plan,text:s.plan.text+mediaBrief(s.media)}}));
+        .map(s=>({...s,plan:{...s.plan,text:s.plan.text+mediaBrief(s.media)+sectionBrief(s)}}));
 }

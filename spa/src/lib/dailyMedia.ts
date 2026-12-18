@@ -1,4 +1,5 @@
 import type {DailyProof} from './dailyProof';
+import {sceneFor,sceneBrief,needsActualScene} from './dailyScenes';
 
 // Curated public detail pages and CDN identifiers, checked 2026-12-18.
 // Do not fetch URLs taken from post titles or advisor reports.
@@ -51,19 +52,14 @@ type Pair=[keyof typeof photos,keyof typeof photos];
 type Watch={label:string;link:string};
 const watch=(label:string,id:string):Watch=>({label,link:'https://www.youtube.com/watch?v='+id});
 type Direction={
-    topic:RegExp; pair:Pair; use:string; clip?:keyof typeof clips;
+    topic:RegExp; pair?:Pair; use?:string; clip?:keyof typeof clips;
     previous?:string; weak?:string; related?:RegExp; watch?:Watch[];
 };
 const directions:Direction[]=[
-    {topic:/김태리.*하객룩/,pair:['boots','bag'],related:/김태리.*하객|하객.*김태리/,
-     use:'워커의 발목과 밑창이 보이게 두세요. 민트색 양말은 색상 예시로만 표시합니다. 실제 착장과 직접 연출한 컷은 구분하세요.',
-     watch:[{label:'OSEN · 워커와 민트색 양말 확인',link:'https://www.osen.co.kr/article/G1112923142'}]},
-    {topic:/고현정.*하객룩/,pair:['bag','buckle'],related:/고현정.*하객|하객.*고현정/,
+    {topic:/김태리.*하객룩/,related:/김태리.*하객|하객.*김태리/},
+    {topic:/고현정.*하객룩/,related:/고현정.*하객|하객.*고현정/,
      previous:'코트 벗는 순간, 겨울 하객룩은 어디서 달라질까?',
-     weak:'겨울 하객룩만으로는 누가 누구의 결혼식에 갔는지 알 수 없습니다. 두 이름을 되살리고 사진에서 볼 벨트 한 줄을 짚습니다.',
-     use:'검은 가방과 색상표로 벨트와 가방에 반복된 색을 보여 주세요. 두 번째 사진은 갈색 가죽의 질감 예시입니다. 두 소품 모두 실제 착용 제품은 아닙니다. 본문에는 허락받은 착장 사진이나 직접 찍은 갈색 옷과 검은 벨트가 더 정확합니다.',
-     watch:[watch('뉴스인스타 · 하정우 결혼식에 참석한 고현정','1KHpnsrrc4Q'),
-        {label:'스타투데이 · 브라운 원피스와 검은 벨트 사진 확인',link:'https://www.mk.co.kr/news/hot-issues/12233251'}]},
+     weak:'겨울 하객룩만으로는 누가 누구의 결혼식에 갔는지 알 수 없습니다. 두 이름을 되살리고 사진에서 볼 벨트 한 줄을 짚습니다.'},
     {topic:/코스트코|트레이더스|창고형/,pair:['cart','bowl'],clip:'cart',related:/코스트코|트레이더스/,
      previous:'코스트코 대용량, 반만 쓰고 남겨도 더 쌀까?',
      weak:'기존 제안은 남의 카트를 따라 담고 싶은 마음을 빼고 가격만 남겼습니다. 카트 속 물건을 보여 주고 두 식구라면 무엇을 뺄지 고르게 하세요.',
@@ -116,16 +112,14 @@ const directions:Direction[]=[
 
 export function articleMedia(keyword:string,title:string){
     const dir=directions.find(x=>x.topic.test(keyword));
-    const links:Watch[]=[...(dir?.watch??[])];
-    if(/나는\s*솔로\s*35기/.test(keyword)&&/35기/.test(title)){
-        links.push(watch('SBS Plus · 35기 남성 첫인상 선택','uN9KlDop3uo'),watch('SBS Plus · 35기 여성 첫인상 선택','vjtOQl3LQsg'));
-    }
-    if(/천천히 강렬하게/.test(keyword)&&/파트\s*2/.test(title))links.push(watch('Netflix Korea · 파트 2 공식 예고편','Xd3euvJgCPU'));
+    const scene=sceneFor(keyword,title);
+    const stock=scene||needsActualScene(keyword,title)?undefined:dir;
+    const links:Watch[]=[...(stock?.watch??[])];
     const previous=dir?.previous||'';
     const match=previous.match(/코스트코|35기|소상공인|국민연금|KIA|파트2|1돈|연납/);
     const same=previous&&(!match||(keyword+' '+title).includes(match[0]))&&
         (!/코스트코/.test(keyword)||/카트/.test(title));
-    return {photos:dir?.pair.map(key=>photos[key])??[],use:dir?.use||'',clip:dir?.clip?clips[dir.clip]:null,
+    return {scene,photos:stock?.pair?.map(key=>photos[key])??[],use:stock?.use||'',clip:stock?.clip?clips[stock.clip]:null,
         watch:links,previous:same?previous:'',weak:same?dir?.weak||'':'',related:dir?.related};
 }
 export type ArticleMedia=ReturnType<typeof articleMedia>;
@@ -145,6 +139,7 @@ export function headlinePattern(ref:DailyProof){
 }
 
 export function mediaBrief(m:ArticleMedia){
+    if(m.scene)return sceneBrief(m.scene);
     if(!m.photos.length)return '';
     const lines=['【사진과 영상 · 편집자 확인용】','다음은 일반 자료사진입니다. 방송·취재 현장이나 실제 상품 사진으로 설명하지 마세요. '+m.use,
         ...m.photos.map(p=>p.alt+' · '+p.by+' / Unsplash '+p.link),'사용 조건 '+photoTerms];

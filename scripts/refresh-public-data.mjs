@@ -1520,6 +1520,13 @@ async function main() {
 
   await refreshSourceSignals();
   await refreshHomeNotices();
+  // A small rotation of public searches, independent of the general snapshot.
+  try {
+    const {refreshBriefing}=await import('./ai-briefing.mjs');
+    await refreshBriefing();
+  } catch (error) {
+    console.warn('AI 브리핑 이전 자료 유지', error?.name || 'refresh error');
+  }
 
   console.log(report.join('\n'));
   console.log('-'.repeat(66));
