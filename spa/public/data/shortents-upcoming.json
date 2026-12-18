@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T02:33:22.239Z",
+ "builtAt": "2026-12-18T02:43:30.421Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "이재명 대통령 지지율 최저",
@@ -16,62 +16,61 @@
     "signal.bz"
    ],
    "articles90": 83,
-   "recent20": 10,
+   "recent20": 14,
    "press": 71,
-   "firstArticleAt": "2026-12-18T01:05:00.000Z",
+   "firstArticleAt": "2026-12-18T01:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[한국갤럽] 李 대통령 지지율 연일 최저치…민주 32% 국힘 33% 첫 역전",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-18T02:28:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174324"
+     "title": "李 대통령 지지율 31%, 취임 후 최저치…국힘 33%·민주 32%",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-18T02:42:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L261218112359a39f"
     },
     {
-     "title": "정점식, 지지율 역전에 \"자만 말고 늘 겸손하게 민생 속으로\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-18T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009352839?sid=100"
+     "title": "이 대통령 지지율 '취임 후 최저치' 31%...민주당 32%·국민의힘 33%",
+     "press": "redian.org",
+     "publishedAt": "2026-12-18T02:40:00.000Z",
+     "link": "https://www.redian.org/news/articleView.html?idxno=257862"
     },
     {
-     "title": "李대통령 지지율 31% '최저치 경신'…3주새 10%p 급락[갤럽]",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-18T02:26:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=790843"
+     "title": "李 지지율 31% 취임 후 최저…한준호·조희대 논란 여파 [한국갤럽]",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-18T02:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168015?sid=100"
     }
    ]
   },
   {
-   "keyword": "공정거래 자율준수 4년 연속",
+   "keyword": "공정거래 평가 연속 AA",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 46,
-   "recent20": 9,
-   "press": 37,
-   "firstArticleAt": "2026-12-18T01:04:00.000Z",
+   "articles90": 54,
+   "recent20": 8,
+   "press": 45,
+   "firstArticleAt": "2026-12-18T01:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "IPARK현대산업개발, 공정위 CP 평가 4년 연속 '우수'",
+     "title": "공정거래 중요성 커지는 건설업계…GS건설, CP 우수등급 4년 연속",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-18T02:42:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307624"
+    },
+    {
+     "title": "GS건설, 공정거래 자율준수 프로그램 4년 연속 ‘우수’",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-18T02:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002738909?sid=101"
+    },
+    {
+     "title": "SK에코플랜트, 공정위 CP 평가 4년 연속 최고등급",
      "press": "cnbnews.com",
-     "publishedAt": "2026-12-18T02:30:00.000Z",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1029096"
-    },
-    {
-     "title": "SK에코플랜트, 공정거래 자율준수 평가 4년 연속 ‘AAA’",
-     "press": "smarttoday.co.kr",
-     "publishedAt": "2026-12-18T02:26:00.000Z",
-     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114745"
-    },
-    {
-     "title": "SK에코플랜트, 공정거래 자율준수 평가 4년 연속 'AAA'",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-18T02:22:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572083"
+     "publishedAt": "2026-12-18T02:34:00.000Z",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1029128"
     }
    ]
   },
@@ -80,30 +79,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 35,
-   "recent20": 11,
-   "press": 32,
+   "articles90": 41,
+   "recent20": 7,
+   "press": 38,
    "firstArticleAt": "2026-12-18T01:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대법, '생후 4개월 해든이 학대살해' 친모 징역 35년 확정…친부 4년6개...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-18T02:28:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261218000602"
+     "title": "생후 133일 만에 학대 끝 숨진 '해든이'…친모 징역 35년 확정",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-18T02:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144628?sid=102"
     },
     {
-     "title": "'여수 해든이 사건' 학대 살해 친모, 징역 35년 확정…친부는 4년 6개월",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-18T02:26:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=790844"
+     "title": "무기징역서 감형된 '해든이' 친모, 대법서 징역 35년 확정",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-18T02:38:00.000Z",
+     "link": "https://www.ajunews.com/view/20261218112545615"
     },
     {
-     "title": "4개월 '해든이' 학대살해 친모 징역 35년 확정…친부 4년6개월",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-18T02:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000563144?sid=102"
+     "title": "생후 4개월 아들 숨지게 한 '해든이 사건' 친모, 징역 35년 확정",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-18T02:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005457287?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "5호선 굽은다리역 이산화탄소",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 29,
+   "recent20": 10,
+   "press": 22,
+   "firstArticleAt": "2026-12-18T01:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 굽은다리역 이산화탄소 방출…한때 무정차 통과",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-18T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937609?sid=102"
+    },
+    {
+     "title": "5호선 굽은다리역 이산화탄소 방출…무정차 해제·정상 운행(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-18T02:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014392352?sid=102"
+    },
+    {
+     "title": "'이산화탄소 방출' 5호선 굽은다리역 한때 무정차 통과",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-18T02:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002448619?sid=102"
     }
    ]
   },
@@ -113,13 +144,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 27,
-   "recent20": 3,
-   "press": 25,
-   "firstArticleAt": "2026-12-18T01:05:00.000Z",
+   "articles90": 22,
+   "recent20": 4,
+   "press": 22,
+   "firstArticleAt": "2026-12-18T01:14:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "NC, 톰슨 떠난 자리에 MLB 통산 7승 알렉산더를 90만 달러에 영입했다",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-18T02:38:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1184372"
+    },
     {
      "title": "[오피셜]특급 에이스 떠난 NC, 최고 152km 알렉산더 영입…보장액 70만 달...",
      "press": "mhnse.com",
@@ -131,44 +168,6 @@
      "press": "newscj.com",
      "publishedAt": "2026-12-18T02:28:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3458637"
-    },
-    {
-     "title": "NC, 새 외국인 투수 제이슨 알렉산더 영입…총액 90만달러",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-18T02:24:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97104"
-    }
-   ]
-  },
-  {
-   "keyword": "5호선 굽은다리역 이산화탄소",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 26,
-   "recent20": 11,
-   "press": 22,
-   "firstArticleAt": "2026-12-18T01:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "지하철 5호선 굽은다리역서 CO₂ 방출…열차 무정차 통과",
-     "press": "delighti.co.kr",
-     "publishedAt": "2026-12-18T02:32:00.000Z",
-     "link": "https://www.delighti.co.kr/news/articleView.html?idxno=127051"
-    },
-    {
-     "title": "5호선 굽은다리역 '이산화탄소 방출'…한때 무정차 통과",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-18T02:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004221737?sid=102"
-    },
-    {
-     "title": "5호선 굽은다리역 이산화탄소 방출…무정차 통과는 해제",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-18T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000563146?sid=102"
     }
    ]
   },
@@ -178,94 +177,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 33,
-   "recent20": 2,
-   "press": 12,
+   "articles90": 35,
+   "recent20": 3,
+   "press": 13,
    "firstArticleAt": "2026-12-18T01:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "서울역 찾은 국힘…조희대 탄핵 기각·李대통령 재판 재개 촉구",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-18T02:36:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612180067?mtm_campaign=naver"
+    },
+    {
+     "title": "국힘, 서울역서 '조희대 탄핵 기각' 여론전…\"李 침묵은 비겁\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-18T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014392337?sid=100"
+    },
+    {
      "title": "국힘, 서울역서 나흘째 '탄핵 기각' 장외투쟁···\"李대통령 침묵은 비...",
      "press": "ziksir.com",
      "publishedAt": "2026-12-18T02:28:00.000Z",
      "link": "https://www.ziksir.com/news/articleView.html?idxno=157541"
-    },
-    {
-     "title": "국민의힘, 서울역서 대법원장 탄핵 규탄…정점식 \"李대통령 비겁한 침묵...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-18T02:23:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261218000553"
-    },
-    {
-     "title": "천안시의회 국민의힘 “조희대 대법원장 탄핵은 판결에 대한 보복”",
-     "press": "sisanews24.co.kr",
-     "publishedAt": "2026-12-18T02:12:00.000Z",
-     "link": "http://www.sisanews24.co.kr/20185"
-    }
-   ]
-  },
-  {
-   "keyword": "감사",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 9,
-   "press": 7,
-   "firstArticleAt": "2026-12-18T02:18:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "임창열 경기도의원 ‘2026년 행정사무감사 우수의원’ 의장 표창 수상",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-18T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710239?sid=102"
-    },
-    {
-     "title": "김미경 경기도의원, 행정사무감사 우수의원상 수상...“도민 안전과 쾌...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-18T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710242?sid=102"
-    },
-    {
-     "title": "경기도의회 의회운영위원회, 2026년 행정사무감사 ‘특별감사패’ 수상",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-18T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710241?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "통합심의 통과 8곳 재건축",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-18T01:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울 압구정·목동 재건축 속도…신촌·신이문 포함 1만3000세대 공급 추...",
-     "press": "news.ifm.kr",
-     "publishedAt": "2026-12-18T02:00:00.000Z",
-     "link": "https://news.ifm.kr/news/articleView.html?idxno=487708"
-    },
-    {
-     "title": "통합심의 통과한 압구정3구역…목동신시가지 재건축도 ‘박차’",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-18T01:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573567?sid=102"
-    },
-    {
-     "title": "압구정3구역, 통합심의 통과… 최고 65층 5229가구 대단지로",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-18T01:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001212554?sid=101"
     }
    ]
   },
@@ -275,12 +210,18 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-18T01:06:00.000Z",
+   "firstArticleAt": "2026-12-18T01:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한은·국책은행·농수협 싸잡아 지방으로?... 금융노조 '혹독한 대가' 경...",
+     "press": "ilovepc.co.kr",
+     "publishedAt": "2026-12-18T02:40:00.000Z",
+     "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61725"
+    },
     {
      "title": "한은 세종 이전론...수천억 비용에 실익은 물음표",
      "press": "00news.co.kr",
@@ -292,51 +233,13 @@
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-18T02:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005858285?sid=101"
-    },
-    {
-     "title": "번지는 반발의 불길…한은 팀·부장 “졸속 이전 추진 즉각 철회하라”",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-18T01:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396487?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "개인정보보호 종합대책 발표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T01:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "사이버보안·개인정보 보호체계, 상시 예방·능동 방어 중심으로",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-18T02:22:00.000Z",
-     "link": "https://www.viva100.com/article/20261218500335"
-    },
-    {
-     "title": "\"AI 공격에 AI로 맞선다\"…정부, 사이버보안·개인정보 보호체계 전면 개...",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-18T02:02:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231397"
-    },
-    {
-     "title": "양청삼 개인정보위 사무처장, 정보보호·개인정보보호 종합대책 발표",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-18T01:17:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261218000393"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1498,
+  "flagged": 1499,
   "matched": 745,
   "avgLeadMin": 919,
   "recent": [
