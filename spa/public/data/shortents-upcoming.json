@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T21:04:23.434Z",
+ "builtAt": "2026-12-18T21:24:29.033Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,13 +8,46 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
- "candidates": [],
+ "measured": 14,
+ "candidates": [
+  {
+   "keyword": "김민 아버지 마지막 눈물",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-18T20:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'나혼산' 김민, 10년 전 세상 떠난 父 산소에 만두…\"사다 주고 다음날 ...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-18T21:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000789599"
+    },
+    {
+     "title": "김민, 10년 전 세상 떠난 부친 찾아가 눈물 “유품 오토바이 간직, 내 마...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-18T21:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001198425"
+    },
+    {
+     "title": "김민 \"父 오토바이는 마지막 반항\"…아버지 생각에 눈물 [RE:TV]",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-18T20:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009353900"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
-  "flagged": 1324,
-  "matched": 674,
-  "avgLeadMin": 853,
+  "flagged": 1323,
+  "matched": 672,
+  "avgLeadMin": 855,
   "recent": [
    {
     "keyword": "굿파트너 2",
