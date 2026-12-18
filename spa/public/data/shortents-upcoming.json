@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T00:12:28.667Z",
+ "builtAt": "2026-12-18T00:22:31.712Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "고려대 총회 탄핵 규탄",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 41,
-   "recent20": 10,
-   "press": 38,
-   "firstArticleAt": "2026-12-17T22:43:00.000Z",
-   "exclusive": false,
+   "articles90": 42,
+   "recent20": 8,
+   "press": 36,
+   "firstArticleAt": "2026-12-17T22:53:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "대법원장 탄핵 정국에 전국 대학가 공동행동 본격화…고려대 규탄 결의...",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-18T00:09:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=327271"
-    },
-    {
-     "title": "고려대 학생 2200명 새벽까지 토론…曺탄핵 규탄 결의안 가결(종합) [초...",
+     "title": "고려대 대자보 훼손한 30대 남성 검거…\"술 취해 우발적 범행\" [초유의 ...",
      "press": "fnnews.com",
-     "publishedAt": "2026-12-18T00:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621232?sid=102"
+     "publishedAt": "2026-12-18T00:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621242?sid=102"
     },
     {
-     "title": "고려대, 2년 만에 학생총회 개최… ‘조희대 탄핵 규탄’ 결의안 가결",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-18T00:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001212497?sid=102"
+     "title": "고대 학생총회 소식에 야권 “대한민국 가슴 뛰게한다”",
+     "press": "kyeongin.com",
+     "publishedAt": "2026-12-18T00:18:00.000Z",
+     "link": "https://www.kyeongin.com/article/1777052"
+    },
+    {
+     "title": "[단독] 與시의원, '탄핵 규탄' 고대 학생총회에 \"고무신·막걸리 선거\"…...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-18T00:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658190?sid=100"
     }
    ]
   },
   {
    "keyword": "한-페루 정상 해군기지 방문",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 27,
    "recent20": 4,
-   "press": 23,
-   "firstArticleAt": "2026-12-17T22:44:00.000Z",
+   "press": 25,
+   "firstArticleAt": "2026-12-17T22:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령 “한·페루 FTA 넘어 조선·방산까지”…전략산업 협력 확대",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-18T00:16:00.000Z",
+     "link": "https://www.viva100.com/article/20261218500052"
+    },
+    {
+     "title": "韓-페루, 잠수함 공동개발·아연 공급…방산·핵심광물 협력확대",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-18T00:16:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891183"
+    },
     {
      "title": "한-페루 '경제협력 2.0' 가동⋯조선·광물·디지털 협력 확대",
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-18T00:04:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2662514"
-    },
-    {
-     "title": "[속보] 이 대통령 \"바다를 지키는 힘\"…한·페루 잠수함 공동건조 추진",
-     "press": "kado.net",
-     "publishedAt": "2026-12-18T00:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000217912?sid=100"
-    },
-    {
-     "title": "韓-페루, FTA 현대화·핵심광물 협력 확대…방산·조선 협력도 강화",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-17T23:58:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231381"
     }
    ]
   },
@@ -80,62 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 11,
    "recent20": 3,
    "press": 10,
-   "firstArticleAt": "2026-12-17T23:18:00.000Z",
+   "firstArticleAt": "2026-12-17T23:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "4대 은행 모두 해킹에 뚫렸다…금융위, 5대 금융지주·은행 소집",
+     "press": "cjb.co.kr",
+     "publishedAt": "2026-12-18T00:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/655/0000033982?sid=101"
+    },
+    {
+     "title": "4대 시중은행 해킹에 금융위 5대 지주 소집",
+     "press": "safetimes.co.kr",
+     "publishedAt": "2026-12-18T00:14:00.000Z",
+     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248728"
+    },
     {
      "title": "해킹에 뚫린 ‘4대 은행’...금융위, 5대 금융지주·은행 소집",
      "press": "cjb.co.kr",
      "publishedAt": "2026-12-18T00:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/655/0000033981?sid=101"
-    },
-    {
-     "title": "직원 정보 다털린 우리은행..금융위, 5대 금융지주·은행 소집",
-     "press": "smarttoday.co.kr",
-     "publishedAt": "2026-12-17T23:58:00.000Z",
-     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114734"
-    },
-    {
-     "title": "4대 은행 모두 해킹 피해 … 금융위, 22일 5대 금융지주 소집",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-17T23:58:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850043.html"
-    }
-   ]
-  },
-  {
-   "keyword": "성남시 예산 삭감 반발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-17T22:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "성남시 역점사업 줄줄이 중단 위기…시의회 예결위 317억 삭감",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-18T00:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016506877?sid=100"
-    },
-    {
-     "title": "성남시 “민생사업 예산 삭감 재검토해야”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-17T23:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004694172?sid=102"
-    },
-    {
-     "title": "성남시 “민생예산 317억 삭감 유감…청년기본소득과 연계해선 안 돼”",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-17T22:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858083?sid=102"
     }
    ]
   },
@@ -175,9 +142,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1486,
-  "matched": 730,
-  "avgLeadMin": 908,
+  "flagged": 1484,
+  "matched": 729,
+  "avgLeadMin": 909,
   "recent": [
    {
     "keyword": "샤이니 종현 9주기",
