@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T01:12:50.394Z",
+ "builtAt": "2026-12-18T01:22:53.502Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 17,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "고려대 대자보 훼손",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 66,
-   "recent20": 8,
-   "press": 55,
-   "firstArticleAt": "2026-12-17T23:50:00.000Z",
+   "articles90": 65,
+   "recent20": 3,
+   "press": 54,
+   "firstArticleAt": "2026-12-17T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,98 +43,98 @@
    ]
   },
   {
-   "keyword": "한-페루 협력 확대",
+   "keyword": "현대차 싼타페 계약 시작",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 50,
-   "recent20": 15,
-   "press": 38,
-   "firstArticleAt": "2026-12-17T23:44:00.000Z",
+   "articles90": 43,
+   "recent20": 5,
+   "press": 41,
+   "firstArticleAt": "2026-12-17T23:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "중남미 5대 핵심시장, 한-페루 경제협력 2.0 본격 가동",
-     "press": "efnews.co.kr",
-     "publishedAt": "2026-12-18T01:12:00.000Z",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134896"
+     "title": "현대차, 부분변경 '더 뉴 싼타페' 계약 시작…글레오 AI·차세대 하이브...",
+     "press": "widedaily.com",
+     "publishedAt": "2026-12-18T01:16:00.000Z",
+     "link": "https://www.widedaily.com/news/articleView.html?idxno=306649"
     },
     {
-     "title": "李대통령·후지모리 정상회담...韓-페루 FTA 현대화·방산 협력 확대",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-18T01:08:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572050"
+     "title": "현대차, '더 뉴 싼타페' 계약 시작…가솔린 3856만원부터",
+     "press": "lcnews.co.kr",
+     "publishedAt": "2026-12-18T01:10:00.000Z",
+     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213321"
     },
     {
-     "title": "[특징주] 조선주, 한·페루 잠수함 건조 협력.. 동반 '강세'",
-     "press": "g-enews.com",
+     "title": "현대자동차, '더 뉴 싼타페' 계약 개시...가솔린 3856만원·하이브리드 ...",
+     "press": "womentimes.co.kr",
      "publishedAt": "2026-12-18T01:08:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=20261218095820484844093b5d4e_1"
+     "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108946"
     }
    ]
   },
   {
-   "keyword": "규탄",
+   "keyword": "공정거래 자율준수 4년 연속",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 42,
-   "recent20": 10,
-   "press": 35,
-   "firstArticleAt": "2026-12-17T23:48:00.000Z",
-   "exclusive": true,
+   "articles90": 36,
+   "recent20": 17,
+   "press": 27,
+   "firstArticleAt": "2026-12-18T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "IPARK현대산업개발, 공정거래 CP 등급평가 4년 연속 AA등급 획득",
+     "press": "news2day.co.kr",
+     "publishedAt": "2026-12-18T01:22:00.000Z",
+     "link": "https://www.news2day.co.kr/article/20261218500072"
+    },
+    {
+     "title": "GS건설, 공정거래 자율준수 평가 4년 연속 AA등급",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-18T01:18:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=20261218101630765567191f6c6e_12"
+    },
+    {
+     "title": "건설·제조업계, 공정거래 자율준수 역량 강화",
+     "press": "pressman.kr",
+     "publishedAt": "2026-12-18T01:18:00.000Z",
+     "link": "https://www.pressman.kr/news/articleView.html?idxno=105027"
+    }
+   ]
+  },
+  {
+   "keyword": "협력 강화",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 25,
+   "recent20": 25,
+   "press": 20,
+   "firstArticleAt": "2026-12-18T01:10:00.000Z",
+   "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "고려대 학생총회, 2년 만에 성사…‘조희대 탄핵 규탄’ 새벽 결의",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-18T01:08:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261218500076"
+     "title": "남부산림청, 소나무재선충병 확산 차단 역량 강화",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-18T01:22:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1436871"
     },
     {
-     "title": "한국은행 로비에서 규탄 집회 여는 노조원",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-18T01:04:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261218000346"
+     "title": "하나은행·현대차·기아, 무역보험공사와 협력사 해외법인에 금융지원 ...",
+     "press": "newsmap.co.kr",
+     "publishedAt": "2026-12-18T01:22:00.000Z",
+     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=7038"
     },
     {
-     "title": "고려대 학생총회, 조희대 탄핵소추 규탄 결의...2년 만에 정치 현안 논의",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-18T01:04:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572047"
-    }
-   ]
-  },
-  {
-   "keyword": "다비오 코스닥 상장",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 22,
-   "recent20": 6,
-   "press": 20,
-   "firstArticleAt": "2026-12-18T00:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "다비오, 코스닥 상장 첫날 강세…공모가 대비 76% 상승",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-18T01:12:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97096"
-    },
-    {
-     "title": "[투데이's 특징주] 다비오, 코스닥 상장 첫날 120%대 급등",
-     "press": "todaykorea.co.kr",
-     "publishedAt": "2026-12-18T01:10:00.000Z",
-     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410598"
-    },
-    {
-     "title": "AI 위성영상 기업 다비오, 코스닥 상장 첫날 ‘따블’[마켓시그널]",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-18T01:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004694214?sid=101"
+     "title": "경상국립대, 치유농업 산학협력 강화…경남형 사업모델 개발 나서",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-18T01:20:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1436860"
     }
    ]
   },
@@ -144,7 +144,7 @@
     "signal.bz"
    ],
    "articles90": 21,
-   "recent20": 8,
+   "recent20": 4,
    "press": 19,
    "firstArticleAt": "2026-12-18T00:05:00.000Z",
    "exclusive": false,
@@ -171,9 +171,42 @@
    ]
   },
   {
+   "keyword": "정은채 김충재 3년 만에 결별",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 20,
+   "recent20": 3,
+   "press": 19,
+   "firstArticleAt": "2026-12-18T00:02:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정은채·김충재, 공개 열애 3년 만에 결별…\"서로 응원하는 관계로\"",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-18T01:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000328765"
+    },
+    {
+     "title": "정은채·김충재, 3년 만에 결별…\"서로의 앞날, 응원한다\"",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-18T01:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000133291"
+    },
+    {
+     "title": "김우석·강나언 2년, 정은채·김충재 3년…연말 잇단 결별 소식 [왓IS]",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-18T01:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003547376"
+    }
+   ]
+  },
+  {
    "keyword": "비상경제장관회의 이형일 부총리",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 21,
    "recent20": 0,
@@ -203,80 +236,15 @@
    ]
   },
   {
-   "keyword": "김병주",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-17T23:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "공소청 사건심의위, 김병주 MBK 회장 기소 권고",
-     "press": "fntimes.com",
-     "publishedAt": "2026-12-18T01:00:00.000Z",
-     "link": "https://www.fntimes.com/html/view.php?ud=2026121809584627837de3572ddd_18"
-    },
-    {
-     "title": "피해자들 요구대로 '기소 권고'...점점 궁지 몰리는 MBK 김병주",
-     "press": "nongaek.com",
-     "publishedAt": "2026-12-18T00:52:00.000Z",
-     "link": "http://www.nongaek.com/news/articleView.html?idxno=97924"
-    },
-    {
-     "title": "홈플러스 노조, 김병주 MBK 회장 기소 촉구…사건심의위도 기소 권고",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-18T00:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003498412?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "김연경",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-17T23:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'신인감독 김연경2' 필승 원더독스, 신생팀 'SOOP'와 마지막 맞대결",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-18T01:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331597"
-    },
-    {
-     "title": "신인감독김연경2, 수퍼스와 마지막 대결",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-17T23:50:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612180131"
-    },
-    {
-     "title": "\"누구 비위 맞춰주려고 하는 거 아니니까\"…김연경 팀 향해 거침없는 발...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-17T23:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000789480"
-    }
-   ]
-  },
-  {
    "keyword": "출근하는 김형두 헌법재판관",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 17,
+   "articles90": 16,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-17T23:51:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-18T00:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -303,9 +271,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1490,
-  "matched": 728,
-  "avgLeadMin": 918,
+  "flagged": 1492,
+  "matched": 727,
+  "avgLeadMin": 906,
   "recent": [
    {
     "keyword": "mbc",
