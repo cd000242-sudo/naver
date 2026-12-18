@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T17:13:07.952Z",
+ "builtAt": "2026-12-18T17:23:12.077Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,73 +8,8 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
- "candidates": [
-  {
-   "keyword": "서울남부지법 대법원장 탄핵 유감",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T15:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "曺측 “헌재 답변서, 탄핵소추권 남용 초점 맞춰 작성”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-18T16:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003770918?sid=102"
-    },
-    {
-     "title": "서울남부지법 판사회의, 대법원장 탄핵소추에 유감…재판 독립 강조",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-18T16:18:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786878"
-    },
-    {
-     "title": "절차 진행부터 꼬이는 국회, 탄핵 대리인 선임 ‘구인난’",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-18T15:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/353/0000057689?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "아들",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T15:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "반백살에 20대 변신..강수정에 \"AI야?\" 금융권 남편x아들 반응 폭소",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-18T16:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005655157"
-    },
-    {
-     "title": "김민, 10년 전 세상 떠난 아버지 생각…\"아들의 마지막 반항\" 눈물 (나혼...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-18T15:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002091216"
-    },
-    {
-     "title": "‘성북 10대 살인범’ 아들, 1980만원 시계 절도…징역 1년 구형",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-18T15:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573692?sid=102"
-    }
-   ]
-  }
- ],
+ "measured": 14,
+ "candidates": [],
  "hitRate": {
   "days": 7,
   "flagged": 1325,
