@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T15:12:24.649Z",
+ "builtAt": "2026-12-18T15:22:27.984Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 4,
  "candidates": [
   {
    "keyword": "조희대 탄핵 반대 총회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 12,
    "recent20": 3,
    "press": 11,
-   "firstArticleAt": "2026-12-18T13:50:00.000Z",
+   "firstArticleAt": "2026-12-18T13:55:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "고려대 이어 서울대도 '대법원장 탄핵 규탄' 학생총회 초읽기...연세대...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-18T15:16:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134767"
+    },
     {
      "title": "[사설] 어른들을 부끄럽게 만든 고려대 학생총회",
      "press": "chosun.com",
@@ -33,12 +39,39 @@
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-18T15:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000972373?sid=110"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-18T13:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘굿파트너2’ 김혜윤, 불륜 엄마 ‘사색’ 만든 한마디… “판사 만나...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-18T15:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001155734"
     },
     {
-     "title": "불붙은 대학가 '조희대 탄핵 규탄'…계엄 2년 만에 다시 광장으로",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-18T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000563371?sid=102"
+     "title": "‘굿파트너2’ 권해효, ‘천사판사’의 민낯… “집안일 돕는 분” 박해...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-18T14:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001155732"
+    },
+    {
+     "title": "\"그냥 XX 파트너\"...'굿파트너2' 분노 유발 혼인 무효 소송 사건 [종합]",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-18T14:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002091210"
     }
    ]
   },
@@ -49,10 +82,10 @@
     "google",
     "daum"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-18T13:47:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-18T13:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -73,71 +106,6 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-18T14:16:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786823"
-    }
-   ]
-  },
-  {
-   "keyword": "경희대 개인정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-18T13:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경희대 개인정보 유출 … 졸업생·외국인 유학생도 피해",
-     "press": "safetimes.co.kr",
-     "publishedAt": "2026-12-18T14:56:00.000Z",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248766"
-    },
-    {
-     "title": "[속보] 경희대 개인정보 대량 유출… 주민번호까지, 졸업생·유학생도 ...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-18T14:24:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612182321512b3d"
-    },
-    {
-     "title": "경희대 개인정보 유출…대상 조회 방법?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-18T14:18:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304308"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-18T13:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘굿파트너2’ 권해효, ‘천사판사’의 민낯… “집안일 돕는 분” 박해...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-18T14:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001155732"
-    },
-    {
-     "title": "\"그냥 XX 파트너\"...'굿파트너2' 분노 유발 혼인 무효 소송 사건 [종합]",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-18T14:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002091210"
-    },
-    {
-     "title": "'굿파트너2' 김혜윤, 이항나에 \"판사랑 연애하더니 법 좀 배웠나봐?\"",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-18T14:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002091209"
     }
    ]
   }
