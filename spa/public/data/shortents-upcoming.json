@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T15:42:34.670Z",
+ "builtAt": "2026-12-18T15:52:38.004Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,18 +8,18 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "대학가 조희대 탄핵 규탄",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-18T14:18:00.000Z",
-   "exclusive": true,
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-18T14:26:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 4,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-18T14:16:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-18T14:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -81,12 +81,18 @@
     "nate"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-18T14:17:00.000Z",
+   "firstArticleAt": "2026-12-18T14:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'굿파트너2' 9회 '가면', 김혜윤 충격·권해효 두 얼굴…장나라 15년 악...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-18T15:50:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852994"
+    },
     {
      "title": "‘굿파트너2’ 김혜윤, 불륜 엄마 ‘사색’ 만든 한마디… “판사 만나...",
      "press": "sports.khan.co.kr",
@@ -98,20 +104,14 @@
      "press": "sports.khan.co.kr",
      "publishedAt": "2026-12-18T14:49:00.000Z",
      "link": "https://m.entertain.naver.com/article/144/0001155732"
-    },
-    {
-     "title": "\"그냥 XX 파트너\"...'굿파트너2' 분노 유발 혼인 무효 소송 사건 [종합]",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-18T14:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002091210"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1324,
-  "matched": 682,
+  "flagged": 1323,
+  "matched": 681,
   "avgLeadMin": 847,
   "recent": [
    {
