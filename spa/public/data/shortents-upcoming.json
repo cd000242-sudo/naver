@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T02:03:11.918Z",
+ "builtAt": "2026-12-18T02:13:15.637Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "산타",
@@ -16,30 +16,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 47,
-   "recent20": 4,
-   "press": 38,
-   "firstArticleAt": "2026-12-18T00:35:00.000Z",
+   "articles90": 42,
+   "recent20": 6,
+   "press": 34,
+   "firstArticleAt": "2026-12-18T00:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "성탄절 앞두고 공모주 4곳 상장…산타 랠리 주인공은",
-     "press": "economist.co.kr",
-     "publishedAt": "2026-12-18T02:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/243/0000107334?sid=101"
+     "title": "트리니티항공, '트리니티 산타' 출동…아동 150명에 선물 전달",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-18T02:10:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=895908"
     },
     {
-     "title": "'트리니티 산타' 변신한 항공사 임직원들…아동복지시설에 마음 전한다",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-18T01:56:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032796"
+     "title": "“산타 할아버지도 쉬어 가세요”…까사미아, AI로 크리스마스 영상 제...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-18T02:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002738840?sid=101"
     },
     {
-     "title": "현대차증권, 산타 '레오' 인증 사진 이벤트···발달장애인 예술가 지원",
-     "press": "finomy.com",
-     "publishedAt": "2026-12-18T01:56:00.000Z",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=270421"
+     "title": "벤츠 사회공헌위, 전국 아동복지시설서 연말 '산타데이' 나눔",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-18T02:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003498501?sid=103"
     }
    ]
   },
@@ -49,62 +49,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 48,
-   "recent20": 8,
-   "press": 34,
-   "firstArticleAt": "2026-12-18T00:34:00.000Z",
+   "articles90": 44,
+   "recent20": 7,
+   "press": 33,
+   "firstArticleAt": "2026-12-18T00:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "SK에코플랜트, 공정거래 자율준수 평가 4년 연속 'AAA'",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-18T02:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003167989?sid=101"
+     "title": "허윤홍의 GS건설, 공정거래 자율준수 프로그램 우수 등급…4년 연속 획...",
+     "press": "paxetv.com",
+     "publishedAt": "2026-12-18T02:12:00.000Z",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=289778"
+    },
+    {
+     "title": "GS건설, 4년 연속 공정거래 자율준수 프로그램 '우수' 등급",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-18T02:09:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261218000314"
     },
     {
      "title": "IPARK현대산업개발, 공정거래 자율준수 평가 4년 연속 AA",
      "press": "bizwork.co.kr",
      "publishedAt": "2026-12-18T02:00:00.000Z",
      "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=421906"
-    },
-    {
-     "title": "GS건설, CP 4년 연속 우수 등급 획득",
-     "press": "arunews.com",
-     "publishedAt": "2026-12-18T01:58:00.000Z",
-     "link": "https://www.arunews.com/news/articleView.html?idxno=70971"
-    }
-   ]
-  },
-  {
-   "keyword": "NC, 알렉산더 영입",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 24,
-   "recent20": 8,
-   "press": 22,
-   "firstArticleAt": "2026-12-18T01:05:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "프로야구 NC, 우완 투수 알렉산더 영입…MLB 통산 7승 경력",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-18T01:57:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/055/0001411442"
-    },
-    {
-     "title": "NC, 90만달러에 알렉산더 영입⋯\"KBO 응원 문화 경험하고 싶었다\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-18T01:56:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2662638"
-    },
-    {
-     "title": "라일리 떠난 NC, 새 외국인 투수 알렉산더 영입…총액 90만 달러",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-18T01:54:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/003/0014392136"
     }
    ]
   },
@@ -113,62 +81,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-18T00:42:00.000Z",
+   "articles90": 14,
+   "recent20": 3,
+   "press": 13,
+   "firstArticleAt": "2026-12-18T00:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "황인범, 2개월 만에 선발 출전해 2도움... 포르투갈컵 8강 진출 견인",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-18T02:04:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/469/0000972227"
+    },
+    {
+     "title": "‘중원 사령관’ 황인범, 도움 2개로 포르투의 컵대회 8강 진출 진두지...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-18T02:04:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/022/0004184073"
+    },
     {
      "title": "황인범 2도움, 시즌 첫 멀티 도움…포르투 컵대회 8강 진출 견인",
      "press": "mediafine.co.kr",
      "publishedAt": "2026-12-18T01:58:00.000Z",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97101"
-    },
-    {
-     "title": "황인범, 50일 만의 선발 복귀서 멀티 도움…FC포르투 컵대회 8강 견인",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-18T01:42:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852754"
-    },
-    {
-     "title": "\"황인범 축구를 정말 잘하는 선수\" 50일 만에 선발 출전→'멀티 도움' 폭...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-18T01:41:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/477/0000644289"
-    }
-   ]
-  },
-  {
-   "keyword": "개인정보보호 종합대책 발표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 20,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-18T00:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"AI 공격에 AI로 맞선다\"…정부, 사이버보안·개인정보 보호체계 전면 개...",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-18T02:02:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231397"
-    },
-    {
-     "title": "선제적·회복력 중심 사이버보안·개인정보보호 종합대책 발표",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-18T01:17:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261218000397"
-    },
-    {
-     "title": "정부, 선제적·회복력 중심 사이버보안·개인정보보호 종합대책 브리핑",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-18T01:17:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261218000395"
     }
    ]
   },
@@ -178,30 +114,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 5,
-   "recent20": 5,
-   "press": 5,
-   "firstArticleAt": "2026-12-18T01:52:00.000Z",
+   "articles90": 6,
+   "recent20": 6,
+   "press": 6,
+   "firstArticleAt": "2026-12-18T02:02:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "한난, AI 전환 대비 감사 역량 강화한다",
-     "press": "ikld.kr",
-     "publishedAt": "2026-12-18T02:02:00.000Z",
-     "link": "http://www.ikld.kr/news/articleView.html?idxno=346166"
+     "title": "문희, '뜨거운 안녕'과 작별 \"보내주신 응원 감사\"",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-18T02:10:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306861"
     },
     {
-     "title": "인천 미추홀구, 21개 동 주민자치회 감사 역량 강화 교육 실시",
-     "press": "kmaeil.com",
-     "publishedAt": "2026-12-18T02:02:00.000Z",
-     "link": "https://www.kmaeil.com/news/articleView.html?idxno=662749"
+     "title": "한국지역난방공사, ‘AI감사위원회’ 본격 운영…AX 전환 리스크 선제 ...",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-12-18T02:06:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578562865618"
     },
     {
-     "title": "인천유나이티드, ‘인턴 특혜 채용’ 의혹 추가 감사…필요 시 수사 의...",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-18T02:02:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/666/0000137272"
+     "title": "지역난방公, AI 활용해 감사 전문성 강화",
+     "press": "todayenergy.kr",
+     "publishedAt": "2026-12-18T02:04:00.000Z",
+     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307191"
     }
    ]
   },
@@ -210,13 +146,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 5,
+   "articles90": 7,
+   "recent20": 3,
+   "press": 6,
    "firstArticleAt": "2026-12-18T00:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한은 세종 이전론...수천억 비용에 실익은 물음표",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-18T02:12:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108949"
+    },
     {
      "title": "이례적 목소리 높인 전·현직 3代 총재…한은 지방 이전, 뭐가 문제길래",
      "press": "view.asiae.co.kr",
@@ -228,21 +170,15 @@
      "press": "joseilbo.com",
      "publishedAt": "2026-12-18T01:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/123/0002396487?sid=101"
-    },
-    {
-     "title": "한은 중간관리자들 \"밀실서 논의되는 이전 추진 멈춰라\"…반발 확산",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-18T01:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858242?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1498,
-  "matched": 744,
-  "avgLeadMin": 920,
+  "flagged": 1493,
+  "matched": 743,
+  "avgLeadMin": 921,
   "recent": [
    {
     "keyword": "조 대법원장 탄핵 대자보",
