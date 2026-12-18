@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T22:04:42.771Z",
+ "builtAt": "2026-12-18T22:14:46.724Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "한은 지방이전 반발",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 18,
+   "articles90": 20,
+   "recent20": 3,
+   "press": 20,
    "firstArticleAt": "2026-12-18T20:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "이 대통령, 한은 반발에 \"지방 이전, 국가 백년지대계 위해 불가피\"",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-18T22:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123947?sid=100"
+    },
+    {
+     "title": "\"누가 지방 가고 싶나?\"...李대통령 한은 갈등 한복판으로",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-18T22:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276770?sid=101"
+    },
+    {
      "title": "이 대통령, 한은 이전 반발에 선 긋기…\"독립성은 보장, 이전은 불가피...",
      "press": "newsian.co.kr",
      "publishedAt": "2026-12-18T21:56:00.000Z",
      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103511"
-    },
-    {
-     "title": "이 대통령, 한은에 \"정책 독립성, 지방이전 예외근거 아냐\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-18T21:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540054?sid=100"
-    },
-    {
-     "title": "李대통령 “한은 지방이전, 균형발전 위해 불가피…정책독립 예외 안 돼...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-18T21:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005780019?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "통상본부장 비관세장벽 논의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-18T20:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박정성 통상본부장 \"美와 디지털 등 비관세장벽 합의이행 논의\"",
-     "press": "tfmedia.co.kr",
-     "publishedAt": "2026-12-18T21:58:00.000Z",
-     "link": "https://www.tfmedia.co.kr/news/article.html?no=209882"
-    },
-    {
-     "title": "방미 통상본부장 \"美와 비관세장벽 합의이행 논의\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-18T21:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937834?sid=100"
-    },
-    {
-     "title": "통상본부장 첫 워싱턴行...“美 디지털 규제 오해 풀겠다”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-18T21:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004694492?sid=104"
     }
    ]
   },
@@ -80,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-18T21:06:00.000Z",
    "exclusive": false,
@@ -107,76 +75,44 @@
    ]
   },
   {
-   "keyword": "마우리시오 포체티노",
+   "keyword": "굿파트너 2",
    "sources": [
     "signal.bz",
-    "google"
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T20:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "손흥민 있던 토트넘 시절 언급했다…19위 포체티노 \"그땐 18개월간 한 푼...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-18T21:57:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000091595"
-    },
-    {
-     "title": "\"강등권? 맨유는 맨유! 우리 구단 진짜 매력적\" 포체티노의 '근자감'...\"...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-18T20:48:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/109/0005655163"
-    },
-    {
-     "title": "포체티노가 맨유로 떠난 자리, 호날두의 옛 스승이 채운다? 마르티네스...",
-     "press": "besteleven.com",
-     "publishedAt": "2026-12-18T20:42:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/343/0000149908"
-    }
-   ]
-  },
-  {
-   "keyword": "아들",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
+   "recent20": 2,
+   "press": 2,
    "firstArticleAt": "2026-12-18T20:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "아버지의 노후 지키려다 아들의 미래 막을라…'65세 정년'의 역설",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-18T22:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144702?sid=101"
+     "title": "[스브스夜] '굿파트너2' 장나라, 권해효와 과거 악연 드러나···장나라...",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-18T22:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000328782"
     },
     {
-     "title": "김성은 아들, 고1에 '186cm' 정조국인 줄…\"사진 올리면 다 ♥남편으로 ...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-18T20:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004476370"
+     "title": "불륜 저지르더니 딸에게 절연 통보받았다…지승현, '굿파트너2' 퇴장 \"나...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-18T22:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000789604"
     },
     {
-     "title": "강수정, \"화장 15년 전 스타일\" 악플에 20년 만의 대변신…아들 \"AI 같아...",
-     "press": "newsis.com",
+     "title": "'굿파트너2' 장나라, 권해효와 15년 악연…임산부 외면 장면 목격",
+     "press": "tenasia.co.kr",
      "publishedAt": "2026-12-18T20:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014393515"
+     "link": "https://m.entertain.naver.com/article/312/0000789596"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1322,
-  "matched": 667,
-  "avgLeadMin": 860,
+  "flagged": 1320,
+  "matched": 664,
+  "avgLeadMin": 851,
   "recent": [
    {
     "keyword": "이재명 트럼프 정상회담",
