@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T04:45:43.581Z",
+ "builtAt": "2026-12-18T04:55:58.160Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 15,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "모레노 감독 기자회견",
@@ -16,30 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 61,
-   "recent20": 7,
-   "press": 35,
-   "firstArticleAt": "2026-12-18T03:17:00.000Z",
+   "articles90": 58,
+   "recent20": 9,
+   "press": 37,
+   "firstArticleAt": "2026-12-18T03:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'정식 지휘봉' 모레노 감독 \"한국에 살면서 경기 보고 소통하겠다…주장...",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-18T04:44:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1145770"
+     "title": "모레노 감독 \"상대 압도하는 축구 할 것…손흥민 계속 주장\"",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-18T04:54:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125799"
     },
     {
-     "title": "‘임시’ 뗀 모레노 “대표팀 주장은 손흥민, 일본도 우리 신경 쓸 것”",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-18T04:40:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/119/0003168055"
-    },
-    {
-     "title": "'정식 감독' 모레노 \"급진적 세대교체 없다…손흥민이 계속 주장\"(종합...",
+     "title": "모레노 \"손흥민이 계속 주장\"…불화설에도 변함없는 신뢰",
      "press": "newsis.com",
-     "publishedAt": "2026-12-18T04:39:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/003/0014392562"
+     "publishedAt": "2026-12-18T04:53:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/003/0014392585"
+    },
+    {
+     "title": "임시 감독 꼬리표 뗀 모레노 \"가을엔 팀 완성…아시안컵 우승 목표\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-18T04:52:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/469/0000972264"
     }
    ]
   },
@@ -48,30 +48,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 14,
-   "press": 25,
+   "articles90": 37,
+   "recent20": 11,
+   "press": 29,
    "firstArticleAt": "2026-12-18T03:30:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 페루 방문 일정 마치고 다시 미국으로...\"올해 정상외교 여정...",
+     "title": "李대통령, 페루 일정 마치고 다시 미국行…트럼프와 4차 정상회담",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-18T04:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000137295?sid=100"
+    },
+    {
+     "title": "李 대통령, 페루 일정 마치고 미국행…트럼프와 JFS 후속 협의 주목",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-18T04:46:00.000Z",
+     "link": "https://www.ajunews.com/view/20261218105426482"
+    },
+    {
+     "title": "페루 방문 마친 이 대통령, 마러라고행…내일 새벽 한미 정상회담",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-18T04:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411490?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "위험물 창고 고립 2명 수색 중",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 21,
+   "recent20": 6,
+   "press": 20,
+   "firstArticleAt": "2026-12-18T03:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "평택 위험물 창고 선반 붕괴…작업자 2명 21시간 만에 숨진 채 발견",
+     "press": "kado.net",
+     "publishedAt": "2026-12-18T04:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000217941?sid=102"
+    },
+    {
+     "title": "평택 위험물 보관 창고 선반 붕괴…2명 모두 숨진 채 발견",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-18T04:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983257?sid=102"
+    },
+    {
+     "title": "평택 위험물 창고 선반 붕괴...고립 작업자 2명 모두 숨져",
      "press": "joongangenews.com",
-     "publishedAt": "2026-12-18T04:44:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572105"
-    },
-    {
-     "title": "李 대통령, 페루 공식방문 마무리…한미정상회담 위해 다시 미국行",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-18T04:44:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032851"
-    },
-    {
-     "title": "李대통령, 트럼프와 정상회담 위해 다시 미국 향해 출국",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-18T04:40:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181330294720952"
+     "publishedAt": "2026-12-18T04:48:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572106"
     }
    ]
   },
@@ -80,13 +112,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-18T03:18:00.000Z",
+   "articles90": 20,
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2026-12-18T03:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[탄핵 시국] 고려대 학생총회 규탄 결의 이어 타 대학 확산 조짐…총학...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-18T04:46:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=20261218134057656120ae620e86_1"
+    },
     {
      "title": "조희대 대법원장 측 \"답변서 거의 마무리… 소추권 남용에 초점\"",
      "press": "newscj.com",
@@ -98,44 +136,6 @@
      "press": "mbn.co.kr",
      "publishedAt": "2026-12-18T04:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001983255?sid=102"
-    },
-    {
-     "title": "서울 남부·북부·서부지법도 판사회의 … '조희대 탄핵' 우려 전국 법원...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-18T04:40:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/18/2026121850180.html"
-    }
-   ]
-  },
-  {
-   "keyword": "위험물 창고 고립 2명 수색 중",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 19,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-18T03:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "평택 위험물 창고 선반 붕괴…고립 작업자 2명 모두 숨진 채 발견",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-18T04:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892118?sid=102"
-    },
-    {
-     "title": "평택 위험물 창고 붕괴 참사…고립 작업자 2명 모두 사망",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-18T04:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001276698?sid=102"
-    },
-    {
-     "title": "평택 위험물 창고 고립 작업자 2명 숨진 채 발견",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-18T04:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937645?sid=102"
     }
    ]
   },
@@ -144,30 +144,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-12-18T03:18:00.000Z",
+   "articles90": 12,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-18T03:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "SK하이닉스, 기획예산처와 탄소제거산업 육성 업무협약",
+     "press": "newslock.co.kr",
+     "publishedAt": "2026-12-18T04:48:00.000Z",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142954"
+    },
+    {
+     "title": "SK하이닉스-기획예산처 '탄소제거 산업 육성' 협력 나서",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-18T04:46:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907302"
+    },
     {
      "title": "SK하이닉스 ‘탄소제거 기술’ 선구매 나선다…최태원 EPC 첫 민관 실행",
      "press": "ekn.kr",
      "publishedAt": "2026-12-18T04:44:00.000Z",
      "link": "https://www.ekn.kr/web/view.php?key=20261218023235261"
-    },
-    {
-     "title": "SK하이닉스, 정부와 기후테크 키운다…탄소제거 시장 선점 지원",
-     "press": "dizzotv.com",
-     "publishedAt": "2026-12-18T04:34:00.000Z",
-     "link": "https://www.dizzotv.com/site/data/html_dir/2026/12/18/2026121880100.html"
-    },
-    {
-     "title": "SK하이닉스, 기획예산처와 탄소제거 산업 육성…기후테크 기업 성장 지...",
-     "press": "pointdaily.co.kr",
-     "publishedAt": "2026-12-18T04:30:00.000Z",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330567"
     }
    ]
   },
@@ -176,30 +176,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-18T03:23:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-18T03:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대법, ‘국회 위증’ 임성근 무죄 취지 파기환송… “답변 회피는 위증...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-18T04:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016179?sid=102"
+     "title": "대법서 뒤집힌 임성근 '국회 위증' 유죄",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-18T04:52:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108962"
+    },
+    {
+     "title": "대법, '국회 위증' 임성근 무죄 취지 파기환송…\"구체적 진술 없어\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-18T04:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658264?sid=102"
     },
     {
      "title": "대법, 임성근 '국회 위증 혐의' 무죄 취지 파기환송",
      "press": "newscj.com",
      "publishedAt": "2026-12-18T04:14:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3458672"
-    },
-    {
-     "title": "대법, '위증 혐의' 임성근 무죄 취지 파기환송…남은 유죄도 뒤집혔다",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-18T04:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144636?sid=102"
     }
    ]
   },
@@ -208,13 +208,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 4,
+   "press": 8,
    "firstArticleAt": "2026-12-18T03:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "현대차, 새만금 AI데이터센터·태양광 발전 투자협약 체결",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-18T04:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014392574?sid=101"
+    },
     {
      "title": "현대차, 새만금 AI 데이터센터 5.8조→10조…내년 3월 착공",
      "press": "ichannela.com",
@@ -226,21 +232,79 @@
      "press": "newsprime.co.kr",
      "publishedAt": "2026-12-18T04:40:00.000Z",
      "link": "http://www.newsprime.co.kr/news/article.html?no=759835"
+    }
+   ]
+  },
+  {
+   "keyword": "남경주 논란 송승환 유튜브 종영",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-18T04:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'남경주 탄원서 논란' 송승환, 유튜브 채널 종료 소식 전해",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-18T04:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000563213"
     },
     {
-     "title": "현대차, 새만금 투자 협약식...데이터센터에 10조 원",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-18T04:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002448690?sid=101"
+     "title": "남경주 여파?… 배우 송승환, 6년 운영한 유튜브 채널 종영",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-18T04:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000972262"
+    },
+    {
+     "title": "송승환, '남경주 탄원서' 사과문 모두 사라졌다…유튜브 종영 공지 후 포...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-18T04:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002090991"
+    }
+   ]
+  },
+  {
+   "keyword": "대미 송금 중단 촉구",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-18T04:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[현장] 대미 투자 13조원 송금 논란…시민사회 \"2차 송금 멈추고 검증부...",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-18T04:32:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246495"
+    },
+    {
+     "title": "'대미 전략투자 2차 송금 중단 촉구' 기자회견",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-18T04:03:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261218000741"
+    },
+    {
+     "title": "대미 투자 송금 중단 요구하는 시민사회",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-18T04:03:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261218000738"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1484,
-  "matched": 738,
-  "avgLeadMin": 892,
+  "flagged": 1480,
+  "matched": 736,
+  "avgLeadMin": 894,
   "recent": [
    {
     "keyword": "일본은행 금리 인상",
