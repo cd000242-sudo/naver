@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T21:24:29.033Z",
+ "builtAt": "2026-12-18T21:34:32.250Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,15 +8,113 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
+  {
+   "keyword": "이재명 트럼프 정상회담",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 49,
+   "recent20": 39,
+   "press": 26,
+   "firstArticleAt": "2026-12-18T20:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 네번째 한미 정상회담 시작…트럼프 “내년 김정은과 회담 잡힐...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-18T21:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002837587?sid=104"
+    },
+    {
+     "title": "한미 정상회담 앞서 발언하는 이재명 대통령",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-18T21:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009353952?sid=100"
+    },
+    {
+     "title": "정상회담 앞서 발언하는 트럼프 대통령",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-18T21:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009353954?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "한은 지방이전 반발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 20,
+   "recent20": 7,
+   "press": 20,
+   "firstArticleAt": "2026-12-18T20:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령 “한은 지방이전, 균형발전 위해 불가피…정책독립 예외 안 돼...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-18T21:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005780019?sid=101"
+    },
+    {
+     "title": "이 대통령, '지방 이전 반대' 한은에 \"불편하겠지만 국가 정책 협조하길...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-18T21:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411618?sid=100"
+    },
+    {
+     "title": "李대통령, 지방 이전 반발하는 한은에 “백년지대계 위해 불가피”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-18T21:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002739142?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "통상본부장 비관세장벽 논의",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-18T20:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "통상본부장 첫 워싱턴行...“美 디지털 규제 오해 풀겠다”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-18T21:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004694492?sid=104"
+    },
+    {
+     "title": "박정성 통상본부장 방미…한미 비관세 장벽 집중 협의",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-18T20:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621610?sid=104"
+    },
+    {
+     "title": "방미 통상본부장 \"美와 비관세장벽 합의이행 논의에 집중\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-18T20:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006427866?sid=101"
+    }
+   ]
+  },
   {
    "keyword": "김민 아버지 마지막 눈물",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-18T20:10:00.000Z",
    "exclusive": false,
@@ -45,9 +143,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1323,
-  "matched": 672,
-  "avgLeadMin": 855,
+  "flagged": 1324,
+  "matched": 670,
+  "avgLeadMin": 857,
   "recent": [
    {
     "keyword": "굿파트너 2",
