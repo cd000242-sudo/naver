@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T22:44:57.032Z",
+ "builtAt": "2026-12-18T22:55:00.172Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "한은 지방이전 반발",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 0,
-   "press": 14,
-   "firstArticleAt": "2026-12-18T21:15:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-18T21:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령 \"한은 지방이전 협조해야…정책 독립, 예외 근거 아냐\"",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-18T22:48:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889814"
+    },
+    {
+     "title": "李대통령, '반발' 한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-18T22:48:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=790976"
+    },
     {
      "title": "한은 ‘지방 이전’ 반발 격화…금융권도 ‘술렁’",
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-18T22:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012316540?sid=101"
-    },
-    {
-     "title": "이 대통령, 한은 지방 이전 반발에 “국가정책에 협조해야”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-18T22:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841165?sid=100"
-    },
-    {
-     "title": "이 대통령, 한은 지방 이전 반발에 “균형발전 위해 불가피…협조하시...",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-18T22:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000371278?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "노동당 전원회의 확대회의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-18T21:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "北, 김정은 주재 연말 전원회의 개최…내년도 정책 방향 논의",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-18T22:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006427893?sid=100"
-    },
-    {
-     "title": "北, 김정은 주재로 연말 전원회의 개회…내년 정책·예산 논의",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-18T22:38:00.000Z",
-     "link": "https://www.ajunews.com/view/20261219073115060"
-    },
-    {
-     "title": "北, 노동당 전원회의 확대회의 18일 평양서 소집…김정은 사회",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-18T22:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014393594?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "통상본부장 비관세장벽 논의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-18T21:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한미 정상회담 맞춰 통상 수장 방미...\"비관세 장벽 논의\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-18T22:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449023?sid=104"
-    },
-    {
-     "title": "통상교섭본부장 방미‥\"비관세장벽 합의이행 논의\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-18T22:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543186?sid=104"
-    },
-    {
-     "title": "방미 통상본부장 “미국과 비관세 장벽 집중 논의”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-18T22:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002837597?sid=104"
     }
    ]
   },
@@ -112,94 +48,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-12-18T21:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "LG 다승왕 임찬규, '손나은 동생'과 오늘 결혼…5년 열애 결실",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-18T22:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005457586"
+    },
+    {
+     "title": "손나은, 야구선수 제부 맞는다…임찬규♥손새은 오늘 결혼",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-18T22:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005780034"
+    },
+    {
      "title": "손나은, 오늘(19일) 제부 맞이한다..손새은♥임찬규 5년 열애 끝 결혼[스...",
      "press": "starnewskorea.com",
      "publishedAt": "2026-12-18T22:01:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003496378"
-    },
-    {
-     "title": "‘손나은 동생’ 손새은, 품절녀 대열 합류…‘♥LG 임찬규’와 5년 열...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-18T22:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003816117"
-    },
-    {
-     "title": "[전문] ‘손나은 동생’ 손새은, ♥임찬규와 오늘 부부 된다…“안 올 ...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-18T21:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001288761"
-    }
-   ]
-  },
-  {
-   "keyword": "김민, 아버지와의 마지막 눈물",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T21:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김민, 10년 전 세상 떠난 父 생각에 결국 눈물..\"생각날 때마다 보러 와...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-18T21:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003496375"
-    },
-    {
-     "title": "'나 혼자 산다' 김민, 10주기 맞은 아버지 산소서 눈물…\"유품 오토바이...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-18T21:50:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853105"
-    },
-    {
-     "title": "'나혼산' 김민, 10년 전 세상 떠난 父 산소에 만두…\"사다 주고 다음날 ...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-18T21:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000789599"
-    }
-   ]
-  },
-  {
-   "keyword": "프로축구연맹 파주 융자",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T21:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "프로축구연맹, 파주 선수단 체불 임금 전액 융자…시의회는 내년 보조금...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-18T22:08:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1184578"
-    },
-    {
-     "title": "프로축구연맹, '임금체불' 2개월 이상 길어지는 K리그2 파주FC에 전액 융...",
-     "press": "thesportstimes.co.kr",
-     "publishedAt": "2026-12-18T22:05:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/472/0000042910"
-    },
-    {
-     "title": "[오피셜] 한국프로축구연맹, '황보관 단장 사임' 파주 임금체불 해결 위...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-18T21:32:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/413/0000228400"
     }
    ]
   }
