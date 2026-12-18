@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T23:35:13.670Z",
+ "builtAt": "2026-12-18T23:45:17.442Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,35 +11,98 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "이재명과 트럼프 악수",
+   "keyword": "이재명 트럼프 대통령",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-18T22:10:00.000Z",
+   "articles90": 66,
+   "recent20": 18,
+   "press": 37,
+   "firstArticleAt": "2026-12-18T23:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"내년 김정은과 회동 잡힐듯…남북정상 대화하면 좋아\"",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-18T23:44:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891309"
+    },
+    {
+     "title": "트럼프 \"韓에 공짜 군사 지원…대미 무역적자 해결 못 하면 주한미군 철...",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-18T23:42:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572257"
+    },
+    {
+     "title": "美언론 \"이처럼 노골적인 철수 위협은 처음\"…트럼프 '청구서' 논란",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-18T23:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009354092?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "한미 정상 대화",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 33,
+   "recent20": 4,
+   "press": 22,
+   "firstArticleAt": "2026-12-18T22:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[한미정상회담]李대통령-트럼프, 시작부터 무역·방위비·전작권 '신경전...",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-18T23:38:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096948"
+    },
+    {
+     "title": "트럼프 '900억 달러 적자' 압박…전작권·핵잠·남북대화 한미 정상 온도...",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-18T23:36:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307749"
+    },
     {
      "title": "[동북아 정세 브리핑] 트럼프, 내년 김정은 회동 거론·주한미군 철수 ...",
      "press": "kor.theasian.asia",
      "publishedAt": "2026-12-18T23:30:00.000Z",
      "link": "http://kor.theasian.asia/archives/426437"
+    }
+   ]
+  },
+  {
+   "keyword": "한은 지방이전 반발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-18T22:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령 한은 이전 반발에 \"국가 백년대계 위해 불가피..협조하길\"",
+     "press": "gobalnews.com",
+     "publishedAt": "2026-12-18T23:42:00.000Z",
+     "link": "https://www.gobalnews.com/news/articleView.html?idxno=203301"
     },
     {
-     "title": "트럼프 \"무역적자·안보 부담 불공정\"...李대통령 \"국방비 GDP 3.5% 목표\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-18T23:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005457594?sid=100"
+     "title": "李대통령, 한은 반발에 \"균형발전 위해 불가피…이전 협조해야\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-18T23:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195961?sid=100"
     },
     {
-     "title": "트럼프 , 회담 초반 주한미군·무역적자 압박…\"합의 못하면 떠날 것\"(종...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-18T23:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006427905?sid=100"
+     "title": "한국은행 지방 이전 반발에 이재명 \"예외 불가, 협조해야\"",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-18T23:30:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095138"
     }
    ]
   },
@@ -48,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-18T22:08:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-18T22:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,45 +139,13 @@
    ]
   },
   {
-   "keyword": "한은 지방이전 반발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-18T22:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한국은행 지방 이전 반발에 이재명 \"예외 불가, 협조해야\"",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-18T23:30:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095138"
-    },
-    {
-     "title": "이주희 민주당 원내대변인, 청문회·미래대응기금·한은이전 논평",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-18T23:20:00.000Z",
-     "link": "http://www.breaknews.com/1261875"
-    },
-    {
-     "title": "李대통령, '반발' 한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-18T22:48:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=790976"
-    }
-   ]
-  },
-  {
    "keyword": "임찬규 오늘 결혼",
    "sources": [
     "signal.bz",
     "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-18T22:30:00.000Z",
    "exclusive": false,
@@ -143,16 +174,10 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1317,
-  "matched": 670,
-  "avgLeadMin": 958,
+  "flagged": 1316,
+  "matched": 667,
+  "avgLeadMin": 947,
   "recent": [
-   {
-    "keyword": "김정은 공장 준공식",
-    "hitKeyword": "트럼프 김정은 회담 가능성",
-    "hitAt": "2026-12-19T07:30:00+09:00",
-    "leadMin": 10008
-   },
    {
     "keyword": "김정은 강남군 봉사소 참석",
     "hitKeyword": "트럼프 김정은 회담 가능성",
@@ -206,6 +231,12 @@
     "hitKeyword": "트럼프 김정은 회담 가능성",
     "hitAt": "2026-12-19T07:30:00+09:00",
     "leadMin": 4269
+   },
+   {
+    "keyword": "김정은 신의주시 남새종합가공공장과",
+    "hitKeyword": "트럼프 김정은 회담 가능성",
+    "hitAt": "2026-12-19T07:30:00+09:00",
+    "leadMin": 4249
    }
   ]
  }
