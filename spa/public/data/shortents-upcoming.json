@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T00:32:34.594Z",
+ "builtAt": "2026-12-18T00:42:38.501Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,166 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 18,
  "candidates": [
-  {
-   "keyword": "한-페루 정상 방문",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 39,
-   "recent20": 11,
-   "press": 34,
-   "firstArticleAt": "2026-12-17T23:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "韓·페루 정상회담…방산·핵심광물·인프라·AI 협력 확대, MOU·계약 15...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-18T00:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396461?sid=100"
-    },
-    {
-     "title": "KOTRA, 페루와 조선산업 협력 확대…K-조선 중남미 진출 지원",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-18T00:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004694192?sid=101"
-    },
-    {
-     "title": "인사하는 한-페루 정상",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-18T00:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014391787?sid=100"
-    }
-   ]
-  },
   {
    "keyword": "규탄",
    "sources": [
     "google"
    ],
-   "articles90": 38,
-   "recent20": 5,
-   "press": 32,
-   "firstArticleAt": "2026-12-17T23:04:00.000Z",
+   "articles90": 42,
+   "recent20": 10,
+   "press": 35,
+   "firstArticleAt": "2026-12-17T23:20:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "잠들지 않은 고려대 광장, 대법원장 탄핵 규탄 택했다",
-     "press": "00news.co.kr",
-     "publishedAt": "2026-12-18T00:28:00.000Z",
-     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108945"
+     "title": "LA한인회, 경비원 폭행 사망 사건 강력 규탄",
+     "press": "radiokorea.com",
+     "publishedAt": "2026-12-18T00:40:00.000Z",
+     "link": "https://www.radiokorea.com/news/article.php?uid=512979"
     },
     {
-     "title": "국민의힘, 고대 '조희대 탄핵 규탄' 가결에 일제히 환영…\"지성의 용기...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-18T00:28:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261218000247"
+     "title": "새벽 뒤흔든 고려대생 2000명…탄핵 규탄",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-18T00:36:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261218500034"
     },
     {
-     "title": "기말고사 끝낸 학생들, 광장 메웠다…고려대 총회, '曺 탄핵 규탄' 새벽...",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-18T00:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144605?sid=102"
+     "title": "고려대, 학생총회서 '曺 탄핵' 규탄 결의안 가결…여권 '경고등'",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-18T00:34:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174305"
     }
    ]
   },
   {
-   "keyword": "어벤져스 100만 돌파",
+   "keyword": "어벤져스 둠스데이 100만 돌파",
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 15,
+   "articles90": 18,
+   "recent20": 4,
+   "press": 17,
    "firstArticleAt": "2026-12-17T23:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'어벤져스: 둠스데이', 1위 질주-관객 수 절반 감소",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-18T00:34:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97091"
+    },
+    {
+     "title": "'어벤져스: 둠스데이' 개봉 이틀째 100만 돌파하며 흥행…관람평은 엇갈...",
+     "press": "rapportian.com",
+     "publishedAt": "2026-12-18T00:34:00.000Z",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243819"
+    },
+    {
      "title": "혹평 뚫고 100만 돌파 '어벤져스' 주말 300만 갈까",
      "press": "newsis.com",
      "publishedAt": "2026-12-18T00:29:00.000Z",
      "link": "https://m.entertain.naver.com/article/003/0014391786"
-    },
-    {
-     "title": "하루 만에 관객 30만명 줄어든 '어벤져스: 둠스데이'...주말 반등 가능성...",
-     "press": "newsworker.co.kr",
-     "publishedAt": "2026-12-18T00:24:00.000Z",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520453"
-    },
-    {
-     "title": "'어벤져스: 둠스데이', 이틀 만에 100만 돌파...흥행 속 엇갈린 평가",
-     "press": "mhns.co.kr",
-     "publishedAt": "2026-12-18T00:20:00.000Z",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=773095"
     }
    ]
   },
   {
-   "keyword": "황인범 2도움 8강 진출",
+   "keyword": "LS일렉트릭 반도체 특허 확보",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-17T23:06:00.000Z",
+   "articles90": 16,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-17T23:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "황인범, 스페인 국대 공격수와 '환상 호흡' 2도움으로 포르투 8강행 견인",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-18T00:29:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/241/0003547370"
+     "title": "LS일렉트릭, AI 데이터센터용 '반도체 변압기' 美 특허 획득",
+     "press": "newscape.co.kr",
+     "publishedAt": "2026-12-18T00:40:00.000Z",
+     "link": "http://www.newscape.co.kr/news/articleView.html?idxno=126649"
     },
     {
-     "title": "황인범, 모처럼 잡은 선발 기회서 맹활약…2도움 폭발",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-18T00:26:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=327281"
+     "title": "LS일렉트릭, 반도체 변압기 美 특허 확보…북미 직류 배전 공략",
+     "press": "fetv.co.kr",
+     "publishedAt": "2026-12-18T00:34:00.000Z",
+     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315594"
     },
     {
-     "title": "황인범, 풀타임 뛰며 2도움…포르투, 포르투갈컵 8강 진출",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-18T00:26:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=790794"
-    }
-   ]
-  },
-  {
-   "keyword": "금융위 5대 금융지주 소집",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-17T23:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "은행권 해킹 피해 비상···금융위, 22일 5대 금융지주·은행 소집",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-18T00:26:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162833"
-    },
-    {
-     "title": "금융위, 22일 5대 지주·은행 소집…잇단 해킹 대책 점검",
-     "press": "pointdaily.co.kr",
-     "publishedAt": "2026-12-18T00:24:00.000Z",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330521"
-    },
-    {
-     "title": "4대 시중은행 해킹에 금융위 5대 지주 소집",
-     "press": "safetimes.co.kr",
-     "publishedAt": "2026-12-18T00:14:00.000Z",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248728"
+     "title": "LS일렉트릭, 美 반도체 변압기 특허 확보",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-18T00:17:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505915"
     }
    ]
   },
@@ -196,42 +131,42 @@
      "link": "https://n.news.naver.com/mnews/article/018/0006427440?sid=102"
     },
     {
-     "title": "장애인 300명 고용해야 하는데 ‘0명’…직원 1만명 둔 21개 기업 어디?",
-     "press": "biz.heraldcorp.com",
+     "title": "장애인 고용의무 불이행 명단 267곳…10년 새 가장 적어",
+     "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-18T00:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002738731?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/079/0004221627?sid=102"
     }
    ]
   },
   {
-   "keyword": "발언하는 이재명 대통령",
+   "keyword": "비상경제장관회의 이형일 부총리",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-17T23:14:00.000Z",
+   "articles90": 21,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-17T23:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령 \"페루와 방산·조선 협력 확대…남미 최대 파트너\"",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-18T00:12:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324703&inflow=N"
+     "title": "양극화 정책제안 공모…이형일 \"현장 목소리 적극 반영\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-18T00:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005457193?sid=101"
     },
     {
-     "title": "이럴 수가…폭삭 주저앉은 이재명 대통령 지지율, 충격적인 결과",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-17T23:52:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1184269"
+     "title": "이형일 부총리 \"양극화 대응에 현장 목소리 반영…실효성 있는 과제 발...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-18T00:22:00.000Z",
+     "link": "https://www.ajunews.com/view/20261218090123018"
     },
     {
-     "title": "이 대통령 \"페루와 조선·항공 호혜적 협력…K방산 기여 기대\"",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-17T23:34:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328546/?sc=Naver"
+     "title": "이형일 부총리 “양극화 대응 정책에 현장 목소리 적극 반영”",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-18T00:14:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2662528"
     }
    ]
   },
@@ -240,30 +175,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
    "firstArticleAt": "2026-12-17T23:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "성남시 “청년·저출생 지원사업 중단 위기” 복원 촉구",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-18T00:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003710167?sid=100"
+    },
+    {
+     "title": "성남시, 민생사업 68건·317억원 삭감에 반발",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-18T00:38:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261218500047"
+    },
+    {
      "title": "성남시, 민생사업 예산 317억 원 삭감에 반발... \"시민 위한 예산 복원해...",
      "press": "pointdaily.co.kr",
      "publishedAt": "2026-12-18T00:30:00.000Z",
      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330503"
-    },
-    {
-     "title": "성남시의회 국민의힘, 민주당 예산 삭감 반발...\"민생예산 원상 복원하...",
-     "press": "kmaeil.com",
-     "publishedAt": "2026-12-18T00:22:00.000Z",
-     "link": "https://www.kmaeil.com/news/articleView.html?idxno=662680"
-    },
-    {
-     "title": "성남시 역점사업 줄줄이 중단 위기…시의회 예결위 317억 삭감",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-18T00:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016506877?sid=100"
     }
    ]
   },
@@ -272,13 +207,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-17T23:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "홈플러스 노조, 김병주 MBK 회장 기소 촉구…사건심의위도 기소 권고",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-18T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003498412?sid=101"
+    },
     {
      "title": "공소청 사건심의위, MBK 김병주 회장 기소 권고…홈플러스 노조 “즉각...",
      "press": "ekn.kr",
@@ -290,22 +231,92 @@
      "press": "newsroad.co.kr",
      "publishedAt": "2026-12-17T23:56:00.000Z",
      "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69793"
+    }
+   ]
+  },
+  {
+   "keyword": "임현주 MBC 퇴사 창업 준비",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-17T23:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "임현주, MBC 퇴사 이유 밝혔다 \"14년 근무…현재 창업 준비 중\"",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-18T00:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000056830"
     },
     {
-     "title": "공소청 사건심의위, ‘홈플러스 사태’ MBK 김병주 회장 기소 권고",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-17T23:36:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74558"
+     "title": "임현주, 육아휴직 논란에도 MBC 퇴사한 이유…\"창업 준비 중\" [★해시태...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-18T00:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002090956"
+    },
+    {
+     "title": "'MBC 퇴사' 임현주, 현재 창업 준비 중..\"기회 구간에 베팅\"[스타이슈]",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-17T23:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003496179"
+    }
+   ]
+  },
+  {
+   "keyword": "출근하는 김형두 헌법재판관",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 17,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-17T23:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헌법재판소 도착한 김형두 재판관",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-18T00:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009352433?sid=102"
+    },
+    {
+     "title": "취재진 앞에 선 김형두 헌법재판관",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-18T00:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009352428?sid=102"
+    },
+    {
+     "title": "김형두 헌법재판관의 출근길",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-18T00:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009352427?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1489,
+  "flagged": 1488,
   "matched": 728,
-  "avgLeadMin": 910,
+  "avgLeadMin": 912,
   "recent": [
+   {
+    "keyword": "재판",
+    "hitKeyword": "논술 AI 부정행위 재판",
+    "hitAt": "2026-12-18T09:30:00+09:00",
+    "leadMin": 3442
+   },
+   {
+    "keyword": "금융위 5대 금융지주 소집",
+    "hitKeyword": "은행 해킹 금융위 소집",
+    "hitAt": "2026-12-18T09:30:00+09:00",
+    "leadMin": 18
+   },
    {
     "keyword": "샤이니 종현 9주기",
     "hitKeyword": "샤이니 종현 9주기",
@@ -353,18 +364,6 @@
     "hitKeyword": "ECB 세 번째 금리 인상",
     "hitAt": "2026-12-18T07:30:00+09:00",
     "leadMin": 29
-   },
-   {
-    "keyword": "외국인 주식 순매도",
-    "hitKeyword": "삼성 외국인 선수 재계약",
-    "hitAt": "2026-12-18T07:00:00+09:00",
-    "leadMin": 19
-   },
-   {
-    "keyword": "한준호, 청문회 날 제주 명예도민 수여",
-    "hitKeyword": "러트닉 청문회 질타",
-    "hitAt": "2026-12-18T06:30:00+09:00",
-    "leadMin": 9852
    }
   ]
  }
