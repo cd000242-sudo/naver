@@ -24,6 +24,14 @@ test('unavailable first URL does not starve later references and valid measureme
  assert.equal(refreshed[0].sources[0].body.images,7);
  assert.equal(refreshed[0].sources[1].body.images,3);
 });
+test('measurements are projected to public fields on new and reused references',async()=>{
+ const unsafe={...body,signals:['steps','private'],private:'extra text'};
+ const rows=[row(1)];
+ const result=await attachBodies(rows,[{...row(1),sources:[{url:url+1,body:{...unsafe,measuredAt:new Date(at).toISOString()}}]}],async()=>unsafe,at+42,1);
+ assert.equal(result[0].sources.length,2);
+ for(const s of result[0].sources)assert.deepEqual(s.body.signals,['steps']);
+ assert.doesNotMatch(JSON.stringify(result),/private|extra text/);
+});
 test('rate limits stop without turning unobserved pages into evidence',async()=>{
  let n=0;
  const result=await attachBodies([row(1),row(2)],[],async()=>{n++;throw Object.assign(Error(),{code:'BLOCKED'})},at,4);

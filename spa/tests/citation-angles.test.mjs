@@ -160,6 +160,59 @@ test('similar words produce a decision at the right stage, not an unrelated aid'
     }
 });
 
+test('cited queries use the actual decision rather than a generic category scenario',()=>{
+    for(const [topic,q,authority,aid] of [
+        ['드라마','선재 업고 튀어 수원 촬영지',/제작|방송/,/장면|회차/],
+        ['만화·애니','명탐정 코난 극장판 순서',/제작|배급/,/공개|개봉/],
+        ['스타·연예인','임영웅 팬카페 등업 방법',/운영|소속/,/등업/],
+        ['스타·연예인','아이브 응원봉 연결 방법',/앱|제조/,/연동|연결/],
+        ['스타·연예인','위버스 멤버십 가입 방법',/팬클럽|소속/,/가입/],
+        ['취미','배스 낚시 채비',/낚시|지자체/,/채비/],
+        ['스포츠','야구 인필드플라이 규칙',/연맹|협회|규칙/,/판정/],
+        ['방송','개그콘서트 방청 신청',/방송사/,/입장/],
+        ['패션·미용','미국 신발 사이즈표',/브랜드/,/발길이.*남성/],
+        ['패션·미용','퍼스널컬러 봄웜 가을웜 차이',/색채/,/명도|채도/],
+        ['게임','스팀 게임 환불 조건',/Steam|스팀/,/플레이/],
+        ['육아·결혼','첫돌 돌잡이 물건 의미',/민속/,/상징/],
+        ['요리·레시피','백설기 전자렌지 데우기',/제조사/,/출력/],
+        ['요리·레시피','밥 한공기 쌀 몇그램',/계량/,/생쌀/],
+        ['요리·레시피','수육 삶을때 된장 이유',/조리/,/향/],
+        ['요리·레시피','칼국수 면 전분 제거',/제품/,/전분/],
+        ['반려동물','강아지 기차 탑승 규정',/코레일|철도/,/이동장/],
+        ['영화','용산 아이맥스 명당',/영화관|극장/,/시야/],
+        ['IT·컴퓨터','엑셀 중복값 찾기',/Microsoft/,/중복/],
+        ['건강·의학','건강검진 결과 조회 방법',/기관|건강보험/,/검진|결과/],
+        ['사회·정치','주민등록등본 초본 차이',/정부24|기관/,/제출/],
+        ['미술·디자인','피그마 오토레이아웃 사용법',/도움말|개발사/,/설정/],
+        ['육아·결혼','결혼식 축의금 봉투 쓰는법',/예식|양가/,/봉투/],
+        ['음악','유튜브뮤직 오프라인 저장 방법',/도움말|공식/,/저장/],
+        ['사진','RAW JPG 차이',/카메라|제조사/,/원본/],
+        ['일상·생각','보조배터리 버리는법',/지자체|환경/,/배출/],
+        ['비즈니스·경제','사업자등록증명원 발급 방법',/국세청|기관/,/발급/],
+    ]){
+        const p=citationAngle(q,topic);
+        assert.match(p.verify,authority,q);assert.match(p.extra,aid,q);
+        assert.ok(p.title.includes(q)&&p.title.length<=60,q);
+        assert.ok(p.extra.length>=24&&p.verify.length>=25,q);
+        assert.match(p.question,/\?$/,q); assert.equal(new Set(p.focus).size,p.focus.length);
+        assert.match(p.next,/기록하세요\.$/);assert.match(p.watch,/확인하세요\.$/);
+    }
+});
+
+test('new factual requests do not inherit unrelated category defaults',()=>{
+    for(const [q,t,avoid] of [
+        ['검정고시 합격증명서 발급','교육·학문',/첫 단원/],
+        ['일본 이심 유심 차이','세계여행',/숙소|도착일/],
+        ['야구장 주차장 요금','스포츠',/경기 기록/],
+        ['미술용품 소재 차이','미술·디자인',/완성 크기/],
+        ['아이폰 사진 jpg 변환','사진',/인화/],
+        ['오사카 교통패스 사용법','세계여행',/숙소|도착일/],
+    ]){
+        const p=citationAngle(q,t);
+        assert.doesNotMatch(JSON.stringify(p),avoid,q);
+    }
+});
+
 test('rotating labels have a first-party check even when a term is too new to carry an intent',()=>{
     const byTopic=rotation.map(([topic])=>citationAngle('신규 후보',topic));
     for(const field of ['title','extra','verify'])assert.equal(new Set(byTopic.map(p=>p[field])).size,32);

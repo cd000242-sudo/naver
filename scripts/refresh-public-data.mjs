@@ -1518,7 +1518,7 @@ async function main() {
     : 'direct collection only (Bright Data recovery disabled)');
   console.log('='.repeat(66));
 
-  // The independent hourly sample shares the existing scheduler, not its other collectors' time budget.
+  // Run citation checks alongside the other scheduled collectors with an independent deadline.
   const briefing = import('./ai-briefing.mjs').then(m=>m.refreshBriefing()).catch(error=>{
     console.warn('AI 브리핑 이전 자료 유지', error?.name || 'refresh error');
   });

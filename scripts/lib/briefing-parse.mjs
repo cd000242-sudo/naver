@@ -1,7 +1,10 @@
 // Naver desktop integrated search. Read only the rendered AI answer and the
 // public references corroborated by that answer's own numbered copy text.
 // No network, DOM execution, profile fields, or ordinary SERP links.
-const BLOCK = 'ai-briefing/prs_template_aib_answer_desk.ts';
+const templates = new Map([
+  ['ai-briefing/prs_template_aib_answer_desk.ts','aibAnswer'],
+  ['ai-briefing/prs_template_aib_shopping_desk.ts','aibShopping'],
+]);
 const empty = status => ({status, sources: []});
 
 function cleanTitle(value) {
@@ -65,9 +68,9 @@ function readObject(script, start) {
 }
 
 // Only short section headings and exact footnote references, never answer text.
-function sectionMap(body) {
+function sectionMap(body,shopping) {
   const result=new Map();
-  if (!/^#{2,4}\s/m.test(body)) return result;
+  if (!shopping && !/^#{2,4}\s/m.test(body)) return result;
   let label='첫 답변';
   for(const line of body.split('\n').slice(0,350)){
     const heading=/^#{2,4}\s+(.+)/.exec(line);
@@ -86,13 +89,13 @@ function sectionMap(body) {
   return result;
 }
 
-function citations(props) {
+function citations(props,shopping) {
   const copy = props?.summary?.copy;
   if (typeof copy !== 'string' || !Array.isArray(props.sources)) return [];
   const sections = copy.replace(/\r\n/g,'\n').split('\n정보출처\n');
   if (sections.length !== 2) return [];
   const lines = sections[1].split('\n\n',1)[0].split('\n');
-  const areas=sectionMap(sections[0]);
+  const areas=sectionMap(sections[0],shopping);
   const listed = new Map();
   for (const line of lines) {
     const ref = /^\[([1-9]\d?)\]\s+.{1,200},\s*(https?:\/\/\S+)\s*$/i.exec(line);
@@ -109,6 +112,8 @@ function citations(props) {
     const url = publicDocument(row.url);
     const title = cleanTitle(row.title);
     const labels=areas.get(row.order);
+    // Merchandise and ads may share a block. Require an inline answer marker for this format.
+    if (shopping && !labels?.length) continue;
     if (title && url && !found.has(url)) found.set(url, labels?{title,url,sections:labels}:{title,url});
     if (found.size === 10) break;
   }
@@ -130,7 +135,7 @@ function splitPage(html) {
       const close = end.exec(html);
       if (!close) return null;
       const script = html.slice(open.lastIndex,close.index);
-      if (script.includes(BLOCK)) scripts.push(script);
+      if ([...templates.keys()].some(block=>script.includes(block))) scripts.push(script);
       from = end.lastIndex;
     }
     open.lastIndex = from;
@@ -148,7 +153,8 @@ export function parseBriefing(html) {
       !/\bid=["']main_pack["']/.test(page.markup) || !/\bid=["']nx_search_form["']/.test(page.markup)) return empty('unknown');
   const widgets = [...page.markup.matchAll(/<div\b[^>]{0,2000}\bdata-block-id=["'](ai-briefing\/[^"']{1,180})["'][^>]{0,2000}>/gi)];
   if (!widgets.length) return empty(page.scripts.length || /fender_renderer-ai_brief|data-block-id=["']ai-brief/i.test(page.markup) ? 'unknown' : 'absent');
-  if (widgets.length !== 1 || widgets[0][1] !== BLOCK) return empty('unknown');
+  const block = widgets[0]?.[1], template = templates.get(block);
+  if (widgets.length !== 1 || !template) return empty('unknown');
   if (/\shidden(?:\s|=|>)|\saria-hidden=["']true|display\s*:\s*none|visibility\s*:\s*hidden/i.test(widgets[0][0]))
     return empty('unknown');
   const id = /\sid=["']([a-z0-9_-]{1,160})["']/i.exec(widgets[0][0])?.[1];
@@ -158,7 +164,7 @@ export function parseBriefing(html) {
     .filter(m => m[1] === id);
   if (records.length !== 1) return empty('present');
   const answer = readObject(script,records[0].index+records[0][0].length);
-  if (answer?.refs?.blockId !== BLOCK || answer?.body?.templateId !== 'aibAnswer') return empty('present');
-  const sources = citations(answer.body.props);
+  if (answer?.refs?.blockId !== block || answer?.body?.templateId !== template) return empty('present');
+  const sources = citations(answer.body.props,template==='aibShopping');
   return sources.length ? {status:'sources',sources} : empty('present');
 }

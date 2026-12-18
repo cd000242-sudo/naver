@@ -1,3 +1,5 @@
+import { citationIntent, commonIntent } from './citationIntents';
+
 /** Writing plans. A proposed test, tool or follow-up metric is not an observed result. */
 export type CitationAngle = {
     question: string;
@@ -588,7 +590,8 @@ function followThrough(key: string, focus: string[], example: string) {
 
 function contextual(keyword: string, key: string, topic: string | undefined): CitationAngle | undefined {
     const category = typeof topic === 'string' ? topic.trim() : '';
-    const lens = byIntent.find(item => item.pattern.test(key))?.lens ?? byTopic.get(category);
+    const lens = citationIntent(key, category) ?? byIntent.find(item => item.pattern.test(key))?.lens
+        ?? (byTopic.has(category) ? commonIntent(key) : undefined) ?? byTopic.get(category);
     if (!lens) return undefined;
     const [headline, question, source, terms, extra] = lens;
     const focus = terms.split(' ');

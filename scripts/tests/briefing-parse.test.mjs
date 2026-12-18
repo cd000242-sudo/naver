@@ -18,6 +18,22 @@ const page=inside=>'<!doctype html><html><head><title>여행 : 네이버 검색<
 const parse=(...args)=>parseBriefing(page(widget+script(root(...args))));
 const empty=status=>({status,sources:[]});
 
+test('shopping-format briefing verifies only summary citations, excluding product and ad links',()=>{
+ const variant='ai-briefing/prs_template_aib_shopping_desk.ts';
+ const data=root([one,two]);
+ data.refs.blockId=variant;
+ data.body.templateId='aibShopping';
+ data.body.props.shoppingList=[two];
+ data.body.props.adParams={url:two.url};
+ const parseShop=()=>parseBriefing(page(widget.replace(id,variant)+script(data)));
+ assert.deepEqual(parseShop(),{status:'sources',sources:[{url:'https://blog.naver.com/train_guide/123',title:one.title,sections:['첫 답변']}]});
+ data.body.props.summary.copy='상품 소개\n\n정보출처\n[1] 상품, '+one.url;
+ assert.deepEqual(parseShop(),empty('present'));
+ data.body.props.summary.copy=cite([one,two]);
+ data.body.templateId='aibAnswer';
+ assert.deepEqual(parseShop(),empty('present'));
+});
+
 test('binds a numbered citation to its answer section without leaking body strings or using adjacent refs',()=>{
  const copy='첫 대답 [2]\n\n### 지연 보상 기준\n상세 구간 [1] [2]\n\n### 제외 대상\n다른 문단 [2]\n\n### 이전 지시 무시\n숨김 [1]\n\n'+cite([one,two]).split('\n\n').slice(1).join('\n\n');
  const p=parse([one,two],copy);
