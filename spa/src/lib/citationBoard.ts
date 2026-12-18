@@ -95,6 +95,14 @@ export function readCitations(data:unknown,now=Date.now()):Citation[]{
     }
     return [...rows.values()].filter(verified).sort(persistence);
 }
+export function matchesSearch(r:Citation,query:string){
+    const normalize=(value:string)=>{
+        const s=value.toLowerCase().replace(/\s/g,'');
+        return r.topic==='나는 솔로'?s.replace(/^(?:나는solo|나솔(?!로몬))/,'나는솔로'):s;
+    };
+    const q=normalize(query);
+    return normalize(r.keyword).includes(q)||normalize(r.topic).includes(q);
+}
 export function articleMatches(rows:Citation[],url:string){
     const q=canonicalPostUrl(url);
     return q?rows.filter(r=>r.fresh&&r.sources.some(p=>p.url===q)):[];

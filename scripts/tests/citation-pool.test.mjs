@@ -6,10 +6,10 @@ const now=Date.parse('2026-12-18T02:00:00Z');
 const measuredAt='2026-12-01T00:00:00.000Z';
 const key=s=>s.replaceAll(' ','').toLowerCase();
 
-test('each of 32 categories has a reserve of distinct probes, not synthetic evidence',()=>{
+test('each of 33 categories has a reserve of distinct probes, not synthetic evidence',()=>{
  const seeds=citationPool(null,null,now);
- assert.equal(TOPICS.length,32);
- assert.equal(new Set(TOPICS).size,32);
+ assert.equal(TOPICS.length,33);
+ assert.equal(new Set(TOPICS).size,33);
  assert.equal(new Set(seeds.map(r=>key(r.keyword))).size,seeds.length);
  for(const t of TOPICS)assert.ok(seeds.filter(s=>s.topic===t).length>=20,t);
  for(const s of seeds){
@@ -19,6 +19,18 @@ test('each of 32 categories has a reserve of distinct probes, not synthetic evid
  }
 });
 
+test('solo show has its own queries, including prior measured broadcast searches without fake citations',()=>{
+ const seed={topic:'방송',searchVolume:150,measuredAt};
+ const rows=['나는솔로 출연 신청 방법','나는 SOLO 기수별 회차 조회','나솔사계 재방','나는 솔로몬 신청 방법'].map(keyword=>({...seed,keyword}));
+ const output=citationPool({rows},null,now);
+ const group=output.filter(r=>r.topic==='나는 솔로');
+ assert.ok(group.length>=20);
+ assert.ok(group.every(r=>/^(나는\s*(솔로|solo)|나솔)/i.test(r.keyword)&&!r.sources));
+ assert.equal(group.find(r=>r.keyword===rows[0].keyword)?.volume,150);
+ assert.equal(group.find(r=>r.keyword===rows[1].keyword)?.volume,150);
+ assert.ok(!output.some(r=>r.topic==='방송'&&/나솔사계|나는솔로 /.test(r.keyword)));
+ assert.equal(output.find(r=>r.keyword===rows[3].keyword)?.topic,'방송');
+});
 test('demand is attached only to the same query and topic, detached from historical briefing flags',()=>{
  const plain=citationPool(null,null,now);
  const {keyword,topic}=plain[0];

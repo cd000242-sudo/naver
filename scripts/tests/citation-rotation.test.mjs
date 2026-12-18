@@ -13,6 +13,20 @@ const prior=(seeds,at)=>({version:1,attemptedAt:new Date(at).toISOString(),topic
  rows:seeds.map(s=>({...s,...observe(null,hit,at)}))});
 const frequencies=board=>topics.map(t=>board.rows.filter(row=>row.topic===t).length);
 
+test('migrate only solo show queries, retaining exact evidence and prior absences',async()=>{
+ const base=prior(['나는 솔로 16기 몇화','인기가요 방청 신청','나는 솔로몬','나솔로몬'].map(keyword=>({keyword,topic:'방송'})),now-hour);
+ const old={keyword:'나솔사계 재방',topic:'방송',...observe(null,{status:'absent'},now-hour)};
+ const seeds=['나는SOLO 16기 몇화','나솔 16기 몇화'].map(keyword=>({keyword,topic:'나는 솔로'}));
+ const board=await rotateCitations(seeds,{...base,archive:[old]},now,async()=>hit,{topics:['방송','나는 솔로']});
+ const solo=board.rows.filter(r=>r.topic==='나는 솔로');
+ assert.deepEqual(solo.map(r=>r.keyword),['나는 솔로 16기 몇화']);
+ assert.deepEqual(solo[0].history,base.rows[0].history);
+ assert.equal(solo[0].checkedAt,base.rows[0].checkedAt);
+ assert.equal(board.rows.filter(r=>r.topic==='방송').length,3);
+ assert.equal(board.archive[0].topic,'나는 솔로');
+ assert.deepEqual(board.archive[0].history,old.history);
+});
+
 test('common spelling aliases cannot occupy two topic slots or transfer a citation to a new query',async()=>{
  const q=['고척스카이돔 4층 시야','고척돔 4층 시야','나이스 학부모서비스 자녀등록','나이스 학부모서비스 자녀 등록 방법',
   '아크릴화 유화 차이','아크릴 물감 유화 물감 차이','색연필 수성 유성 차이','색연필 유성 수성 차이'];

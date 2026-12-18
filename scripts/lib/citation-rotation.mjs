@@ -1,12 +1,13 @@
 import {observe} from './briefing-board.mjs';
 import {publicBody} from './citation-enrich.mjs';
+import {queryKey,topicFor} from './citation-topic.mjs';
 
 const HOUR=3600000;
 const MINIMUM=10, BUFFER=2;
 const MAX_BATCH=32;
 const list=x=>Array.isArray(x)?x:[];
 // Use aliases only for queue deduplication. Preserve the exact query for its observation and URL.
-const key=k=>k.replace(/ /g,'').toLowerCase()
+const key=k=>queryKey(k)
  .replace(/^고척돔/,'고척스카이돔').replace(/^아크릴물감유화물감차이$/,'아크릴화유화차이')
  .replace(/^색연필유성수성차이$/,'색연필수성유성차이')
  .replace(/^ktx자유석입석차이$/,'ktx입석자유석차이')
@@ -70,7 +71,8 @@ function candidates(seeds,prior,topics,now){
   if(!allowed.has(item?.topic)||!label(item.keyword))return;
   const id=key(item.keyword);
   const old=all.get(id);
-  const seed=seedOf(item,now);
+  const topic=topicFor(item.keyword,item.topic);
+  const seed=seedOf(allowed.has(topic)?{...item,topic}:item,now);
   if(!old){
    all.set(id,{...seed,...(measured?oldResult(item,now):{})});
   }else if(old.keyword===seed.keyword&&time(seed.measuredAt)>time(old.measuredAt)){

@@ -213,6 +213,44 @@ test('new factual requests do not inherit unrelated category defaults',()=>{
     }
 });
 
+test('나는 솔로 separates the programme, public evidence and the viewer’s actual question',()=>{
+    for(const [keyword,source,aid] of [
+        ['나는 솔로 방송시간',/편성표/,/본방.*결방/],
+        ['나솔사계 재방',/편성표/,/본편.*외전/],
+        ['나는 SOLO 다시보기 OTT',/플랫폼/,/회차.*이용권/],
+        ['나는 솔로 출연 신청 방법',/제작진/,/신청.*개인정보/],
+        ['나는솔로 22기 촬영지',/방송사/,/장면.*사유지/],
+        ['나는 솔로 숙소 예약 가격',/숙소/,/숙박.*인원/],
+        ['나는솔로 기수별 회차',/방송사/,/첫.*마지막/],
+        ['나는 SOLO 최종 선택',/방송사/,/최종 선택.*현재/],
+        ['나는 솔로 현커 근황',/당사자/,/공개.*추측/],
+        ['나는솔로 자기소개 직업',/방송사/,/자기소개.*개인정보/],
+        ['나는솔로 플러팅 유행어 뜻',/공식/,/장면.*맥락/],
+        ['나는 솔로 MC',/방송사/,/고정.*게스트/],
+        ['나솔사계 출연진',/방송사/,/본편.*외전/],
+        ['나는솔로 실시간 보는법',/공식/,/실시간.*본방/],
+        ['나는솔로 입소곡',/공식/,/곡명.*가수/],
+        ['나는솔로 데이트 선택 방식',/방송사/,/규칙.*선택/],
+        ['나는솔로 최종선택 방식',/방송사/,/규칙.*선택/],
+        ['나는솔로 자기소개 순서',/방송사/,/순서.*편집/],
+        ['나는솔로 촬영 기간',/제작진/,/촬영.*방송/],
+        ['나는솔로 결혼 커플 정리',/당사자/,/공개.*추측/],
+        ['나는솔로 레전드 기수',/공식/,/추천.*스포일러/],
+        ['나는솔로 이름 의미',/제작진/,/가명.*성격/],
+        ['나는솔로 라이브 방송 보는 법',/제작진/,/생방송.*다시보기/],
+        ['나는솔로 16기 몇화',/방송사/,/첫.*마지막/],
+        ['나는 솔로',/방송사/,/기수.*회차/],
+    ]){
+        const angle=citationAngle(keyword,'나는 솔로');
+        assert.match(angle.verify,source,keyword);
+        assert.match(angle.extra,aid,keyword);
+        assert.ok(angle.title.includes(keyword)&&angle.title.length<=60,keyword);
+        assert.match(angle.question,/\?$/,keyword);
+        angle.focus.forEach(term=>assert.match(term,/^[가-힣]{2,8}$/,keyword));
+    }
+    assert.notDeepEqual(citationAngle('나솔사계 재방','나는 솔로'),citationAngle('나솔사계 재방','방송'));
+});
+
 test('rotating labels have a first-party check even when a term is too new to carry an intent',()=>{
     const byTopic=rotation.map(([topic])=>citationAngle('신규 후보',topic));
     for(const field of ['title','extra','verify'])assert.equal(new Set(byTopic.map(p=>p[field])).size,32);

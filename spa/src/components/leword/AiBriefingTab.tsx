@@ -1,5 +1,5 @@
 import {useEffect,useMemo,useRef,useState} from 'react';
-import {articleMatches,categoryProfile,citationPlan,evidence,localStamp,naverSearch,readCitations,readTopics,verified,type Citation} from '../../lib/citationBoard';
+import {articleMatches,categoryProfile,citationPlan,evidence,localStamp,matchesSearch,naverSearch,readCitations,readTopics,verified,type Citation} from '../../lib/citationBoard';
 import {canonicalPostUrl} from '../../lib/dailyProof';
 import {bodySummary,insightsFor} from '../../lib/citationInsights';
 import './AiBriefingTab.css';
@@ -123,8 +123,7 @@ export function BriefingView({rows:input,topics:names=noTopics,now,onAnalyze,onP
     function changeTopic(t:string){setCategory(t);setQuery('');pick(0);select('');}
     const scope=rows.filter(r=>!profile||r.topic===profile.topic);
     const counts=filters.map(([, ,test])=>scope.filter(test).length);
-    const normalized=(s:string)=>s.toLowerCase().replace(/\s/g,'');
-    const visible=scope.filter(filters[group][2]).filter(r=>normalized(r.keyword+' '+r.topic).includes(normalized(query)));
+    const visible=scope.filter(filters[group][2]).filter(r=>matchesSearch(r,query));
     const active=visible.find(r=>r.keyword===selection)||visible[0];
     function choose(r:Citation,reset=false){
         if(reset){pick(0);setQuery('');setCategory('');}

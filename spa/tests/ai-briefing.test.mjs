@@ -11,6 +11,14 @@ const link={title:'기차 첫 제목',url:'https://blog.naver.com/demo/1234'};
 const row={keyword:'기차 지연 보상 기준',topic:'국내여행',volume:2100,measuredAt:at(30),checkedAt:at(0),status:'sources',sources:[link]};
 const get=(rs,t=now)=>readCitations({version:1,attemptedAt:at(0),rows:rs},t);
 const sample=n=>({day:at(n).slice(0,10),count:1,blogs:1,status:'sources'});
+test('solo searches find the same verified keywords across common show spellings',()=>{
+ const {matchesSearch}=load('../../src/lib/citationBoard.ts');
+ const solo={...row,topic:'나는 솔로',keyword:'나는솔로 35기 촬영지'};
+ for(const q of ['나솔','나는 솔로','나는 SOLO 35기','나솔 35기','촬영지'])assert.equal(matchesSearch(solo,q),true,q);
+ assert.equal(matchesSearch(solo,'나솔사계'),false);
+ assert.equal(matchesSearch(row,'나솔'),false);
+ assert.equal(matchesSearch({...row,topic:'방송',keyword:'뮤직뱅크 방청 신청'},'방송'),true);
+});
 test('exact Naver blog post match only, deduplicated and separate from a briefing presence signal',()=>{
  const rows=get([{...row,sources:[link,link,{...link,url:'https://blog.naver.com.invalid/demo/1234'}]},
     {...row,keyword:'기타',status:'present'}, {...row,keyword:'검색',status:'absent'}]);
