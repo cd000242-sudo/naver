@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T18:03:24.325Z",
+ "builtAt": "2026-12-18T18:13:28.425Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,41 +8,8 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
- "candidates": [
-  {
-   "keyword": "조희대 탄핵 규탄 총회",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-18T16:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "연세대도 '대법원장 탄핵 규탄' 학생총회 연다‥\"22일 0시 개최\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-18T18:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543175?sid=102"
-    },
-    {
-     "title": "연세대, 오는 22일 자정에 '대법원장 탄핵규탄' 학생총회 소집",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-18T17:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411613?sid=102"
-    },
-    {
-     "title": "與시의원, 고려대 총회에 “고무신-막걸리 선거” 논란",
-     "press": "donga.com",
-     "publishedAt": "2026-12-18T16:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003770946?sid=100"
-    }
-   ]
-  }
- ],
+ "measured": 9,
+ "candidates": [],
  "hitRate": {
   "days": 7,
   "flagged": 1327,
