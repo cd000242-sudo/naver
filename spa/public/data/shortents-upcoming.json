@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T00:42:38.501Z",
+ "builtAt": "2026-12-18T00:52:41.612Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 19,
  "candidates": [
   {
-   "keyword": "규탄",
+   "keyword": "HD현대 함정 인도",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 42,
+   "articles90": 29,
    "recent20": 10,
-   "press": 35,
-   "firstArticleAt": "2026-12-17T23:20:00.000Z",
-   "exclusive": true,
+   "press": 29,
+   "firstArticleAt": "2026-12-17T23:44:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "LA한인회, 경비원 폭행 사망 사건 강력 규탄",
-     "press": "radiokorea.com",
-     "publishedAt": "2026-12-18T00:40:00.000Z",
-     "link": "https://www.radiokorea.com/news/article.php?uid=512979"
+     "title": "이재명 대통령, 페루 잠수함 공동건조 지원…HD현대 중남미 공략 속도",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-18T00:50:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=732515"
     },
     {
-     "title": "새벽 뒤흔든 고려대생 2000명…탄핵 규탄",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-18T00:36:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261218500034"
+     "title": "정기선 HD현대 회장 \"페루 현지서 해외 함정 공동 건조 새 역사 만들어...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-18T00:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858200?sid=101"
     },
     {
-     "title": "고려대, 학생총회서 '曺 탄핵' 규탄 결의안 가결…여권 '경고등'",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-18T00:34:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174305"
+     "title": "HD현대重, 페루와 잠수함·상선까지 협력 확대",
+     "press": "seoulfn.com",
+     "publishedAt": "2026-12-18T00:48:00.000Z",
+     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646183"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-17T23:17:00.000Z",
+   "articles90": 16,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-17T23:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'둠스데이', 개봉 이틀 만에 100만 돌파…혹평에도 뜨거운 예매 열기",
+     "press": "star.ytn.co.kr",
+     "publishedAt": "2026-12-18T00:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/052/0002448550"
+    },
     {
      "title": "'어벤져스: 둠스데이', 1위 질주-관객 수 절반 감소",
      "press": "mediafine.co.kr",
@@ -65,12 +71,6 @@
      "press": "rapportian.com",
      "publishedAt": "2026-12-18T00:34:00.000Z",
      "link": "https://www.rapportian.com/news/articleView.html?idxno=243819"
-    },
-    {
-     "title": "혹평 뚫고 100만 돌파 '어벤져스' 주말 300만 갈까",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-18T00:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014391786"
     }
    ]
   },
@@ -79,13 +79,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-17T23:14:00.000Z",
+   "articles90": 15,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-17T23:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "LS일렉트릭, 美 반도체 변압기 특허 확보…AIDC 직류 시장 공략",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-18T00:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002252568?sid=101"
+    },
     {
      "title": "LS일렉트릭, AI 데이터센터용 '반도체 변압기' 美 특허 획득",
      "press": "newscape.co.kr",
@@ -97,12 +103,6 @@
      "press": "fetv.co.kr",
      "publishedAt": "2026-12-18T00:34:00.000Z",
      "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315594"
-    },
-    {
-     "title": "LS일렉트릭, 美 반도체 변압기 특허 확보",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-18T00:17:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2505915"
     }
    ]
   },
@@ -139,12 +139,44 @@
    ]
   },
   {
+   "keyword": "임현주 MBC 퇴사 창업 준비",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-17T23:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "임현주 전 아나운서, 직접 밝힌 MBC 퇴사 이유… \"현재 창업 준비 중\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-18T00:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000972204"
+    },
+    {
+     "title": "‘육휴 퇴사 논란’ 임현주, MBC 떠나 창업 준비…“AI에 베팅”",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-18T00:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001155636"
+    },
+    {
+     "title": "임현주, MBC 퇴사 이유 밝혔다 \"14년 근무…현재 창업 준비 중\"",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-18T00:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000056830"
+    }
+   ]
+  },
+  {
    "keyword": "비상경제장관회의 이형일 부총리",
    "sources": [
     "nate"
    ],
    "articles90": 21,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-17T23:59:00.000Z",
    "exclusive": false,
@@ -176,7 +208,7 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 3,
+   "recent20": 2,
    "press": 6,
    "firstArticleAt": "2026-12-17T23:38:00.000Z",
    "exclusive": false,
@@ -203,66 +235,34 @@
    ]
   },
   {
-   "keyword": "김병주",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-17T23:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "홈플러스 노조, 김병주 MBK 회장 기소 촉구…사건심의위도 기소 권고",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-18T00:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003498412?sid=101"
-    },
-    {
-     "title": "공소청 사건심의위, MBK 김병주 회장 기소 권고…홈플러스 노조 “즉각...",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-18T00:12:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261218025325142"
-    },
-    {
-     "title": "공소청 사건심의위, '홈플러스 사태' MBK 김병주 회장 기소 권고",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-17T23:56:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69793"
-    }
-   ]
-  },
-  {
-   "keyword": "임현주 MBC 퇴사 창업 준비",
+   "keyword": "고려대 曺탄핵 규탄 결의",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-17T23:31:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-17T23:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "임현주, MBC 퇴사 이유 밝혔다 \"14년 근무…현재 창업 준비 중\"",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-18T00:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056830"
+     "title": "[속보] 경찰, 고려대 대자보 훼손한 30대 남성 검거…고려대 학생총회 ...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-18T00:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001238947?sid=102"
     },
     {
-     "title": "임현주, 육아휴직 논란에도 MBC 퇴사한 이유…\"창업 준비 중\" [★해시태...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-18T00:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002090956"
+     "title": "기말고사 끝낸 학생들, 광장 메웠다…고려대 총회, '曺 탄핵 규탄' 새벽...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-18T00:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144605?sid=102"
     },
     {
-     "title": "'MBC 퇴사' 임현주, 현재 창업 준비 중..\"기회 구간에 베팅\"[스타이슈]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-17T23:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003496179"
+     "title": "고려대 학생 2200명 새벽까지 토론…曺탄핵 규탄 결의안 가결(종합) [초...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-18T00:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621232?sid=102"
     }
    ]
   },
@@ -272,7 +272,7 @@
     "nate"
    ],
    "articles90": 17,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-17T23:51:00.000Z",
    "exclusive": false,
@@ -302,8 +302,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1488,
-  "matched": 728,
-  "avgLeadMin": 912,
+  "matched": 726,
+  "avgLeadMin": 914,
   "recent": [
    {
     "keyword": "재판",
