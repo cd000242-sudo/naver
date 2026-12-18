@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T01:43:05.030Z",
+ "builtAt": "2026-12-18T01:53:08.294Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
+  {
+   "keyword": "현대차",
+   "sources": [
+    "google"
+   ],
+   "articles90": 66,
+   "recent20": 32,
+   "press": 58,
+   "firstArticleAt": "2026-12-18T00:58:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[카드] 하나은행, 현대차·기아 협력사 '해외 진출 금융지원' 협약",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-18T01:52:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=759810"
+    },
+    {
+     "title": "현대차그룹, 새만금 AI 데이터센터 '10兆'로 판 커졌다",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-18T01:48:00.000Z",
+     "link": "https://www.ajunews.com/view/20261218104441452"
+    },
+    {
+     "title": "현대차 신형 싼타페 계약 돌입, 3856만원부터",
+     "press": "econovill.com",
+     "publishedAt": "2026-12-18T01:48:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=761452"
+    }
+   ]
+  },
   {
    "keyword": "고려대 대자보 훼손",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 68,
+   "articles90": 65,
    "recent20": 10,
-   "press": 57,
-   "firstArticleAt": "2026-12-18T00:14:00.000Z",
+   "press": 55,
+   "firstArticleAt": "2026-12-18T00:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경찰, 고려대 대자보 훼손한 30대 남성 검거…외부인 소행",
-     "press": "segye.com",
-     "publishedAt": "2026-12-18T01:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184064?sid=102"
+     "title": "고려대 대자보 훼손 30대 검거…정치적 동기 논쟁, 재물손괴 처벌은",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-18T01:52:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303855"
     },
     {
-     "title": "탄핵 대자보 찢은 30대 붙잡았다…“술 취해 읽지도 않아” [지금뉴스]",
-     "press": "news.kbs.co.kr",
+     "title": "경찰, 고려대 대자보 훼손 남성 조사",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-18T01:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016157?sid=102"
+    },
+    {
+     "title": "\"술 취해 홧김에\"...고려대 '조희대 탄핵' 대자보 찢은 30대 검거",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-18T01:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123900?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "산타",
+   "sources": [
+    "google"
+   ],
+   "articles90": 45,
+   "recent20": 10,
+   "press": 37,
+   "firstArticleAt": "2026-12-18T00:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대차증권, '산타 레오' 인증샷 이벤트…발달장애인 예술가 창작 지원",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-18T01:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621312?sid=101"
+    },
+    {
+     "title": "“산타도 쉬어 가세요”…까사미아, AI로 만든 크리스마스 영상 공개",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-18T01:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005367257?sid=101"
+    },
+    {
+     "title": "'고딩형사' 윤경호·김혜윤, 교복 입고 일일 산타 변신…크리스마스 특...",
+     "press": "enews.imbc.com",
      "publishedAt": "2026-12-18T01:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012315982?sid=121"
-    },
-    {
-     "title": "고려대 학생총회서 조희대 대법원장 탄핵소추 규탄 결의…2166명 찬성",
-     "press": "kado.net",
-     "publishedAt": "2026-12-18T01:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000217925?sid=102"
+     "link": "https://m.entertain.naver.com/article/408/0000331606"
     }
    ]
   },
@@ -48,30 +112,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 44,
-   "recent20": 12,
-   "press": 32,
-   "firstArticleAt": "2026-12-18T00:19:00.000Z",
+   "articles90": 46,
+   "recent20": 10,
+   "press": 34,
+   "firstArticleAt": "2026-12-18T00:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "IPARK현대산업개발, 공정거래 CP 평가 4년 연속 AA등급",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-18T01:42:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157530"
+     "title": "IPARK현대산업개발, CP 평가 4년 연속 AA…현장 준법경영 강화",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-18T01:50:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1145726"
     },
     {
-     "title": "IPARK현대산업개발, 4년 연속 공정거래평가 AA등급",
-     "press": "newslock.co.kr",
-     "publishedAt": "2026-12-18T01:42:00.000Z",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142924"
+     "title": "GS건설, 공정거래 자율준수 4년 연속 우수 등급",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-18T01:50:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318029"
     },
     {
-     "title": "SK에코플랜트, CP 평가 4년 연속 최고등급…제도 도입 후 첫 사례",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-18T01:38:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157528"
+     "title": "GS건설, 공정거래 자율준수 평가 4년 연속 우수등급 획득",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-12-18T01:44:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577294477910"
+    }
+   ]
+  },
+  {
+   "keyword": "협력 규모 확대",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 36,
+   "recent20": 35,
+   "press": 32,
+   "firstArticleAt": "2026-12-18T01:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "HD현대중공업, 페루와 잠수함·상선 공동건조 협력 확대…양국 정상 참...",
+     "press": "srtimes.kr",
+     "publishedAt": "2026-12-18T01:52:00.000Z",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=220768"
+    },
+    {
+     "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 착공",
+     "press": "press9.kr",
+     "publishedAt": "2026-12-18T01:50:00.000Z",
+     "link": "https://www.press9.kr/news/articleView.html?idxno=90488"
+    },
+    {
+     "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…내년 3월 착공",
+     "press": "thepowernews.co.kr",
+     "publishedAt": "2026-12-18T01:50:00.000Z",
+     "link": "https://www.thepowernews.co.kr/view.php?ud=20261218104634719de3f0aa1be_7"
     }
    ]
   },
@@ -88,16 +184,16 @@
    "capped": false,
    "samples": [
     {
-     "title": "양청삼 개인정보위 사무처장, 정보보호·개인정보보호 종합대책 발표",
+     "title": "선제적·회복력 중심 사이버보안·개인정보보호 종합대책 발표",
      "press": "newspim.com",
      "publishedAt": "2026-12-18T01:17:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261218000393"
+     "link": "https://www.newspim.com/news/view/20261218000397"
     },
     {
-     "title": "정보보호·개인정보보호 종합대책 브리핑",
+     "title": "정부, 선제적·회복력 중심 사이버보안·개인정보보호 종합대책 브리핑",
      "press": "newspim.com",
      "publishedAt": "2026-12-18T01:17:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261218000396"
+     "link": "https://www.newspim.com/news/view/20261218000395"
     },
     {
      "title": "정보보호·개인정보보호 종합대책 브리핑하는 양청삼 개인정보위 사무...",
@@ -108,43 +204,43 @@
    ]
   },
   {
-   "keyword": "비상경제장관회의 이형일 부총리",
+   "keyword": "감사",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T00:14:00.000Z",
+   "articles90": 7,
+   "recent20": 7,
+   "press": 7,
+   "firstArticleAt": "2026-12-18T01:36:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "양극화 정책제안 공모…이형일 \"현장 목소리 적극 반영\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-18T00:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005457193?sid=101"
+     "title": "김주영 의원, 민주당 국정감사 우수의원 6년 연속 선정",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-18T01:52:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096669"
     },
     {
-     "title": "이형일 부총리 \"양극화 대응에 현장 목소리 반영…실효성 있는 과제 발...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-18T00:22:00.000Z",
-     "link": "https://www.ajunews.com/view/20261218090123018"
+     "title": "서울 영등포구, 구민소통폰 우수 사례 10건에 감사장…성과보고회 개최",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-18T01:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003167982?sid=102"
     },
     {
-     "title": "이형일 부총리 “양극화 대응 정책에 현장 목소리 적극 반영”",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-18T00:14:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2662528"
+     "title": "특별감사 이어 업무 중지, 갈등 장기화 조짐",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-18T01:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012315995?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1492,
-  "matched": 729,
-  "avgLeadMin": 905,
+  "flagged": 1495,
+  "matched": 728,
+  "avgLeadMin": 906,
   "recent": [
    {
     "keyword": "필라델피아 반도체 지수",
