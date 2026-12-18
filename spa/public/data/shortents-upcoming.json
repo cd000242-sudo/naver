@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T03:54:38.608Z",
+ "builtAt": "2026-12-18T04:04:44.340Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "모레노 감독 기자회견",
@@ -16,30 +16,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 68,
-   "recent20": 10,
-   "press": 22,
-   "firstArticleAt": "2026-12-18T02:33:00.000Z",
+   "articles90": 72,
+   "recent20": 12,
+   "press": 26,
+   "firstArticleAt": "2026-12-18T02:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "모레노 “압도하는 축구가 철학…A매치로 전율 느끼게 하겠다”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-18T03:50:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/025/0003573590"
+     "title": "모레노 정식 감독 취임 기자회견…“손흥민 주장 체제 유지”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-18T04:02:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612180093?mtm_campaign=naver"
     },
     {
-     "title": "‘임시’ 뗀 모레노호, 변화 대신 안정…“캡틴은 여전히 손흥민”",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-18T03:48:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/144/0001155661"
+     "title": "우승 공약 대신 매 경기 승리… 모레노 감독 “세대교체, 급진적으로 안...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-18T04:01:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/396/0000764079"
     },
     {
-     "title": "'정식 사령탑' 모레노 \"아시안컵 우승 목표…압도하는 축구 지향\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-18T03:47:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/003/0014392470"
+     "title": "\"대표팀 주장은 손흥민\"…모레노 감독, 불화설 속 신뢰 재확인",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-18T04:01:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/660/0000123906"
+    }
+   ]
+  },
+  {
+   "keyword": "평택 작업자 숨진 채 발견",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 37,
+   "recent20": 8,
+   "press": 26,
+   "firstArticleAt": "2026-12-18T02:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[뉴스초점] 평택 위험물창고 붕괴 이틀째…고립 2명 중 1명 사망",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-18T04:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937623?sid=102"
+    },
+    {
+     "title": "평택 위험물창고 붕괴 사고…고립 작업자 2명 모두 숨져(종합)",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-18T04:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006427609?sid=102"
+    },
+    {
+     "title": "[소방브리핑] 평택창고 붕괴 고립자 2명 모두 숨진 채 발견",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-18T04:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937621?sid=102"
     }
    ]
   },
@@ -48,94 +80,95 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 8,
-   "press": 22,
+   "articles90": 28,
+   "recent20": 9,
+   "press": 25,
    "firstArticleAt": "2026-12-18T02:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "일본은행, 기준금리 '1.5% 수준'으로 인상...31년 만에 최고치",
-     "press": "opinionnews.co.kr",
-     "publishedAt": "2026-12-18T03:52:00.000Z",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148570"
+     "title": "일본은행, 기준금리 1.5%로 상향… 통화정책 정상화 속도",
+     "press": "mediawatch.kr",
+     "publishedAt": "2026-12-18T04:02:00.000Z",
+     "link": "https://www.mediawatch.kr/news/article.html?no=262182"
     },
     {
-     "title": "일본은행 기준금리 1.5%로 인상…37년 만에 연 3회 올려",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-18T03:52:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907290"
+     "title": "日, 기준금리 1.5%로 인상…31년 만에 최고",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-18T04:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261218121626718"
     },
     {
      "title": "일본은행, 기준금리 1.5%로 인상…31년 만에 최고",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-18T03:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621372?sid=104"
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-18T04:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841109?sid=101"
     }
    ]
   },
   {
-   "keyword": "조희대 대법원장 탄핵 요구",
+   "keyword": "임성근",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 25,
-   "recent20": 2,
-   "press": 22,
-   "firstArticleAt": "2026-12-18T02:28:00.000Z",
+   "articles90": 24,
+   "recent20": 3,
+   "press": 24,
+   "firstArticleAt": "2026-12-18T02:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대법, '위증 혐의' 임성근 무죄 취지 파기환송…남은 유죄도 뒤집혔다",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-18T04:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144636?sid=102"
+    },
+    {
+     "title": "징역형 집행유예 받았던 임성근... 대법 \"위증 무죄 취지\" 파기환송",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-18T03:52:00.000Z",
+     "link": "https://www.insight.co.kr/news/586691"
+    },
+    {
+     "title": "대법원, '국회 위증' 임성근 전 해병 사단장, 무죄 취지 파기환송",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-18T03:50:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125780"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 대법원장 탄핵 촉구",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 25,
+   "recent20": 4,
+   "press": 18,
+   "firstArticleAt": "2026-12-18T02:35:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "與野, '탄핵 정국' 민심 잡기 총력전",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-18T04:00:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786237"
+    },
+    {
+     "title": "352개 시민사회단체 \"사법개혁과 완전 내란청산\" 촉구",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-18T03:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002539986?sid=102"
+    },
     {
      "title": "대학생들, 與 면전에 \"조희대 탄핵할 만큼 중대 사유인가…기각되면 누...",
      "press": "news1.kr",
      "publishedAt": "2026-12-18T03:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009353004?sid=100"
-    },
-    {
-     "title": "민주당 앞에서 曺 탄핵 부당 쏟아낸 대학생들 “40년 전 민주주의 외쳤...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-18T03:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016174?sid=100"
-    },
-    {
-     "title": "고려대 학생총회 2년 만에 개최...조희대 탄핵 규탄 [시사정각]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-18T03:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002448655?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "엔씨 김택진 단독체제 전환",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 20,
-   "recent20": 4,
-   "press": 20,
-   "firstArticleAt": "2026-12-18T02:26:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엔씨, 김택진 단독 대표 체제로 전환 [쿠키 게임]",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-18T03:52:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612180090?mtm_campaign=naver"
-    },
-    {
-     "title": "엔씨, 비상경영 3년만에 김택진 단독대표 체제로 전환",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-18T03:40:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181233320090937"
-    },
-    {
-     "title": "엔씨, 내년 김택진 단독대표 체제 전환…\"새로운 단계 돌입\"",
-     "press": "businessplus.kr",
-     "publishedAt": "2026-12-18T03:40:00.000Z",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121707"
     }
    ]
   },
@@ -144,10 +177,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 1,
-   "press": 18,
-   "firstArticleAt": "2026-12-18T02:25:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-18T02:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,50 +205,23 @@
    ]
   },
   {
-   "keyword": "자산",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-18T02:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[금융계 동향] 토스증권·KB증권·미래에셋자산운용",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-18T03:52:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174338"
-    },
-    {
-     "title": "[부고] 정순녕(한화자산운용 커뮤니케이션팀 차장)씨 모친상",
-     "press": "betanews.net",
-     "publishedAt": "2026-12-18T03:42:00.000Z",
-     "link": "https://www.betanews.net/article/view/beta202612180090"
-    },
-    {
-     "title": "이지스자산운용, 센터필드 오피스 로비를 무대로 예원학교 학생 겨울 음...",
-     "press": "newstnt.com",
-     "publishedAt": "2026-12-18T03:32:00.000Z",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=734864"
-    }
-   ]
-  },
-  {
-   "keyword": "남경주 논란 송승환 유튜브 종영",
+   "keyword": "남경주 송승환 유튜브 종영",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 0,
+   "articles90": 9,
+   "recent20": 1,
    "press": 8,
    "firstArticleAt": "2026-12-18T02:43:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "송승환, '남경주 탄원서' 사과문 모두 사라졌다…유튜브 종영 공지 후 포...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-18T04:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002090991"
+    },
     {
      "title": "[공식] '남경주 탄원서 논란' 송승환, 6년 만 유튜브 종영…이유는 밝히...",
      "press": "xportsnews.com",
@@ -227,55 +233,22 @@
      "press": "tvdaily.co.kr",
      "publishedAt": "2026-12-18T02:55:00.000Z",
      "link": "https://m.entertain.naver.com/article/440/0000056850"
-    },
-    {
-     "title": "'남경주 탄원서' 송승환, 돌연 유튜브 채널 종료…사과문도 삭제",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-18T02:54:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797560916532840006"
-    }
-   ]
-  },
-  {
-   "keyword": "빅테크",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-18T02:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중국 빅테크 3사, 삼성·SK하이닉스 메모리 장기계약 물량 축소 추진",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-18T03:44:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852800"
-    },
-    {
-     "title": "中 빅테크 메모리 구매 축소 추진…삼성·SK 긴장",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-18T03:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001085269?sid=105"
-    },
-    {
-     "title": "아동 붙잡은 빅테크 설계 잇따라 철퇴...다음은 AI 공룡 겨눈다",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-18T02:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972249?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1481,
-  "matched": 740,
-  "avgLeadMin": 900,
+  "flagged": 1485,
+  "matched": 741,
+  "avgLeadMin": 902,
   "recent": [
+   {
+    "keyword": "대학",
+    "hitKeyword": "남희석 딸 대학 합격",
+    "hitAt": "2026-12-18T13:00:00+09:00",
+    "leadMin": 2155
+   },
    {
     "keyword": "비서",
     "hitKeyword": "비서진 장한나 출연",
@@ -329,12 +302,6 @@
     "hitKeyword": "현대모비스 램프 분할",
     "hitAt": "2026-12-18T11:30:00+09:00",
     "leadMin": 87
-   },
-   {
-    "keyword": "황인범 2도움으로 포르투 8강 진출",
-    "hitKeyword": "황인범 2도움",
-    "hitAt": "2026-12-18T11:30:00+09:00",
-    "leadMin": 27
    }
   ]
  }
