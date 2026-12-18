@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T22:14:46.724Z",
+ "builtAt": "2026-12-18T22:24:49.761Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 16,
  "candidates": [
   {
    "keyword": "한은 지방이전 반발",
@@ -18,37 +18,103 @@
    "articles90": 20,
    "recent20": 3,
    "press": 20,
-   "firstArticleAt": "2026-12-18T20:47:00.000Z",
+   "firstArticleAt": "2026-12-18T21:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 한은 지방 이전 반발에 “국가정책에 협조해야”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-18T22:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841165?sid=100"
+    },
+    {
+     "title": "이 대통령, 한은 지방 이전 반발에 “균형발전 위해 불가피…협조하시...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-18T22:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000371278?sid=100"
+    },
     {
      "title": "이 대통령, 한은 반발에 \"지방 이전, 국가 백년지대계 위해 불가피\"",
      "press": "ikbc.co.kr",
      "publishedAt": "2026-12-18T22:09:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/660/0000123947?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "비서진 장한나 사장",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 10,
+   "recent20": 4,
+   "press": 6,
+   "firstArticleAt": "2026-12-18T21:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'비서진' 국가기관 수장의 풀타임 일정 수행에 \"무슨 소린지 하나도 모...",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-18T22:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000328784"
     },
     {
-     "title": "\"누가 지방 가고 싶나?\"...李대통령 한은 갈등 한복판으로",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-18T22:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001276770?sid=101"
+     "title": "장한나 \"연애 해본적 없어요\"…음악가와 교제는 싫다는 이유",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-18T22:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005457581"
     },
     {
-     "title": "이 대통령, 한은 이전 반발에 선 긋기…\"독립성은 보장, 이전은 불가피...",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-18T21:56:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103511"
+     "title": "'비서진' 이서진, 김광규의 격식 차린 의상에 \"스타일리스트 고용했어?...",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-18T22:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000328783"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-18T22:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'굿파트너2' 장나라, 합병 제안 박해진에 철벽...\"잡상인 출입금지\" [전...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-18T22:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002091266"
+    },
+    {
+     "title": "굿파트너2 몇부작? 시청률 14.2%",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-18T22:16:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612190024"
+    },
+    {
+     "title": "[스브스夜] '굿파트너2' 장나라, 권해효와 과거 악연 드러나···장나라...",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-18T22:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000328782"
     }
    ]
   },
   {
    "keyword": "김민, 아버지 생각에 눈물",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-18T21:06:00.000Z",
    "exclusive": false,
@@ -73,46 +139,13 @@
      "link": "https://m.entertain.naver.com/article/609/0001198425"
     }
    ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 2,
-   "firstArticleAt": "2026-12-18T20:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[스브스夜] '굿파트너2' 장나라, 권해효와 과거 악연 드러나···장나라...",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-18T22:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000328782"
-    },
-    {
-     "title": "불륜 저지르더니 딸에게 절연 통보받았다…지승현, '굿파트너2' 퇴장 \"나...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-18T22:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000789604"
-    },
-    {
-     "title": "'굿파트너2' 장나라, 권해효와 15년 악연…임산부 외면 장면 목격",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-18T20:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000789596"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1320,
-  "matched": 664,
-  "avgLeadMin": 851,
+  "flagged": 1319,
+  "matched": 663,
+  "avgLeadMin": 838,
   "recent": [
    {
     "keyword": "이재명 트럼프 정상회담",
@@ -169,10 +202,10 @@
     "leadMin": 492
    },
    {
-    "keyword": "류효영과 이태성 가족 반대",
-    "hitKeyword": "류효영 이태성 고백",
+    "keyword": "최예나",
+    "hitKeyword": "최예나 가요대축제 출연",
     "hitAt": "2026-12-18T22:30:00+09:00",
-    "leadMin": 9548
+    "leadMin": 8713
    }
   ]
  }
