@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T00:22:31.712Z",
+ "builtAt": "2026-12-18T00:32:34.594Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,134 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 14,
  "candidates": [
   {
-   "keyword": "고려대 총회 탄핵 규탄",
+   "keyword": "한-페루 정상 방문",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 42,
-   "recent20": 8,
-   "press": 36,
-   "firstArticleAt": "2026-12-17T22:53:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "고려대 대자보 훼손한 30대 남성 검거…\"술 취해 우발적 범행\" [초유의 ...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-18T00:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621242?sid=102"
-    },
-    {
-     "title": "고대 학생총회 소식에 야권 “대한민국 가슴 뛰게한다”",
-     "press": "kyeongin.com",
-     "publishedAt": "2026-12-18T00:18:00.000Z",
-     "link": "https://www.kyeongin.com/article/1777052"
-    },
-    {
-     "title": "[단독] 與시의원, '탄핵 규탄' 고대 학생총회에 \"고무신·막걸리 선거\"…...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-18T00:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658190?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한-페루 정상 해군기지 방문",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 27,
-   "recent20": 4,
-   "press": 25,
-   "firstArticleAt": "2026-12-17T22:53:00.000Z",
+   "articles90": 39,
+   "recent20": 11,
+   "press": 34,
+   "firstArticleAt": "2026-12-17T23:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령 “한·페루 FTA 넘어 조선·방산까지”…전략산업 협력 확대",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-18T00:16:00.000Z",
-     "link": "https://www.viva100.com/article/20261218500052"
+     "title": "韓·페루 정상회담…방산·핵심광물·인프라·AI 협력 확대, MOU·계약 15...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-18T00:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396461?sid=100"
     },
     {
-     "title": "韓-페루, 잠수함 공동개발·아연 공급…방산·핵심광물 협력확대",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-18T00:16:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891183"
+     "title": "KOTRA, 페루와 조선산업 협력 확대…K-조선 중남미 진출 지원",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-18T00:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004694192?sid=101"
     },
     {
-     "title": "한-페루 '경제협력 2.0' 가동⋯조선·광물·디지털 협력 확대",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-18T00:04:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2662514"
+     "title": "인사하는 한-페루 정상",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-18T00:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014391787?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "규탄",
+   "sources": [
+    "google"
+   ],
+   "articles90": 38,
+   "recent20": 5,
+   "press": 32,
+   "firstArticleAt": "2026-12-17T23:04:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "잠들지 않은 고려대 광장, 대법원장 탄핵 규탄 택했다",
+     "press": "00news.co.kr",
+     "publishedAt": "2026-12-18T00:28:00.000Z",
+     "link": "http://www.00news.co.kr/news/articleView.html?idxno=108945"
+    },
+    {
+     "title": "국민의힘, 고대 '조희대 탄핵 규탄' 가결에 일제히 환영…\"지성의 용기...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-18T00:28:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261218000247"
+    },
+    {
+     "title": "기말고사 끝낸 학생들, 광장 메웠다…고려대 총회, '曺 탄핵 규탄' 새벽...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-18T00:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144605?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "어벤져스 100만 돌파",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-17T23:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "혹평 뚫고 100만 돌파 '어벤져스' 주말 300만 갈까",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-18T00:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014391786"
+    },
+    {
+     "title": "하루 만에 관객 30만명 줄어든 '어벤져스: 둠스데이'...주말 반등 가능성...",
+     "press": "newsworker.co.kr",
+     "publishedAt": "2026-12-18T00:24:00.000Z",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=520453"
+    },
+    {
+     "title": "'어벤져스: 둠스데이', 이틀 만에 100만 돌파...흥행 속 엇갈린 평가",
+     "press": "mhns.co.kr",
+     "publishedAt": "2026-12-18T00:20:00.000Z",
+     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=773095"
+    }
+   ]
+  },
+  {
+   "keyword": "황인범 2도움 8강 진출",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-17T23:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "황인범, 스페인 국대 공격수와 '환상 호흡' 2도움으로 포르투 8강행 견인",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-18T00:29:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/241/0003547370"
+    },
+    {
+     "title": "황인범, 모처럼 잡은 선발 기회서 맹활약…2도움 폭발",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-18T00:26:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=327281"
+    },
+    {
+     "title": "황인범, 풀타임 뛰며 2도움…포르투, 포르투갈컵 8강 진출",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-18T00:26:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=790794"
     }
    ]
   },
@@ -79,72 +144,167 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 13,
    "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-17T23:22:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-17T23:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "4대 은행 모두 해킹에 뚫렸다…금융위, 5대 금융지주·은행 소집",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-18T00:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033982?sid=101"
+     "title": "은행권 해킹 피해 비상···금융위, 22일 5대 금융지주·은행 소집",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-18T00:26:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=162833"
+    },
+    {
+     "title": "금융위, 22일 5대 지주·은행 소집…잇단 해킹 대책 점검",
+     "press": "pointdaily.co.kr",
+     "publishedAt": "2026-12-18T00:24:00.000Z",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330521"
     },
     {
      "title": "4대 시중은행 해킹에 금융위 5대 지주 소집",
      "press": "safetimes.co.kr",
      "publishedAt": "2026-12-18T00:14:00.000Z",
      "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248728"
-    },
-    {
-     "title": "해킹에 뚫린 ‘4대 은행’...금융위, 5대 금융지주·은행 소집",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-18T00:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000033981?sid=101"
     }
    ]
   },
   {
-   "keyword": "가상자산",
+   "keyword": "장애인 고용 저조 명단 공표",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 8,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-17T22:54:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-18T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "올해 해킹으로 도난 당한 가상자산 13조원 '사상 최대'",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-17T23:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550105?sid=101"
+     "title": "테슬라·코스트코 등 장애인 고용의무 불이행…노동부, 기관·기업 267곳...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-18T00:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261217120408932"
     },
     {
-     "title": "한국첨단소재, 양자내성 보안 넘어 가상자산 지갑 권한 감시까지",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-17T23:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621199?sid=101"
+     "title": "장애인 고용 '0명' 기업 어디…10년 넘게 명단 오른 곳도 30곳",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-18T00:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006427440?sid=102"
     },
     {
-     "title": "[07:43 가상자산] 비트코인, 美 기술주 강세·달러 약세에 2%대 반등",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-17T22:54:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096576"
+     "title": "장애인 300명 고용해야 하는데 ‘0명’…직원 1만명 둔 21개 기업 어디?",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-18T00:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002738731?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "발언하는 이재명 대통령",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-17T23:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령 \"페루와 방산·조선 협력 확대…남미 최대 파트너\"",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-18T00:12:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324703&inflow=N"
+    },
+    {
+     "title": "이럴 수가…폭삭 주저앉은 이재명 대통령 지지율, 충격적인 결과",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-17T23:52:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1184269"
+    },
+    {
+     "title": "이 대통령 \"페루와 조선·항공 호혜적 협력…K방산 기여 기대\"",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-17T23:34:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328546/?sc=Naver"
+    }
+   ]
+  },
+  {
+   "keyword": "성남시 예산 삭감 반발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-17T23:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "성남시, 민생사업 예산 317억 원 삭감에 반발... \"시민 위한 예산 복원해...",
+     "press": "pointdaily.co.kr",
+     "publishedAt": "2026-12-18T00:30:00.000Z",
+     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330503"
+    },
+    {
+     "title": "성남시의회 국민의힘, 민주당 예산 삭감 반발...\"민생예산 원상 복원하...",
+     "press": "kmaeil.com",
+     "publishedAt": "2026-12-18T00:22:00.000Z",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=662680"
+    },
+    {
+     "title": "성남시 역점사업 줄줄이 중단 위기…시의회 예결위 317억 삭감",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-18T00:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016506877?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "김병주",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-17T23:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "공소청 사건심의위, MBK 김병주 회장 기소 권고…홈플러스 노조 “즉각...",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-18T00:12:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261218025325142"
+    },
+    {
+     "title": "공소청 사건심의위, '홈플러스 사태' MBK 김병주 회장 기소 권고",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-17T23:56:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69793"
+    },
+    {
+     "title": "공소청 사건심의위, ‘홈플러스 사태’ MBK 김병주 회장 기소 권고",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-17T23:36:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74558"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1484,
-  "matched": 729,
-  "avgLeadMin": 909,
+  "flagged": 1489,
+  "matched": 728,
+  "avgLeadMin": 910,
   "recent": [
    {
     "keyword": "샤이니 종현 9주기",
