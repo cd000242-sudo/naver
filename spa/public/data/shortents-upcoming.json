@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T16:02:41.677Z",
+ "builtAt": "2026-12-18T16:12:45.818Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 8,
  "candidates": [
   {
    "keyword": "조희대 탄핵 규탄 총회 개최",
@@ -43,44 +43,12 @@
    ]
   },
   {
-   "keyword": "홋카이도 규모 7.2 지진",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-18T14:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "일본 홋카이도서 규모 7.2 지진…베쓰카이초 진도 5강·쓰나미 우려 없...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-18T15:22:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852991"
-    },
-    {
-     "title": "홋카이도 동쪽 해역서 규모 7.2 강진…日 기상청 \"쓰나미 우려 없어\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-18T14:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937814?sid=104"
-    },
-    {
-     "title": "일본 홋카이도 동쪽 바다서 규모 7.2 지진 발생",
-     "press": "safetimes.co.kr",
-     "publishedAt": "2026-12-18T14:38:00.000Z",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248765"
-    }
-   ]
-  },
-  {
    "keyword": "이재명 대통령 마이애미 도착",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-18T14:47:00.000Z",
    "exclusive": false,
@@ -112,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-18T15:33:00.000Z",
    "exclusive": false,
@@ -145,7 +113,7 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 2,
    "firstArticleAt": "2026-12-18T14:49:00.000Z",
    "exclusive": false,
@@ -174,9 +142,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1325,
-  "matched": 680,
-  "avgLeadMin": 848,
+  "flagged": 1323,
+  "matched": 678,
+  "avgLeadMin": 849,
   "recent": [
    {
     "keyword": "다비오 공모주",
