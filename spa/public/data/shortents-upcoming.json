@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T15:52:38.004Z",
+ "builtAt": "2026-12-18T16:02:41.677Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,26 +8,20 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "대학가 조희대 탄핵 규탄",
+   "keyword": "조희대 탄핵 규탄 총회 개최",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-18T14:26:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-18T15:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "고려대 학생총회, 조희대 탄핵 규탄 결의…찬성 2166표",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-18T15:40:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786864"
-    },
     {
      "title": "[사설] 고대 이어 30개大 탄핵규탄 집단행동…들끓는 청년의 분노",
      "press": "hankyung.com",
@@ -39,6 +33,12 @@
      "press": "pennmike.com",
      "publishedAt": "2026-12-18T15:16:00.000Z",
      "link": "https://www.pennmike.com/news/articleView.html?idxno=134767"
+    },
+    {
+     "title": "[사설] 새벽 3시 '曺 탄핵 규탄' 고대생들, 與 엄중함 직시해야",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-18T15:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972373?sid=110"
     }
    ]
   },
@@ -75,15 +75,79 @@
    ]
   },
   {
+   "keyword": "이재명 대통령 마이애미 도착",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-18T14:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사진] 이 대통령 부부 마이애미 도착",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-18T16:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/353/0000057696?sid=102"
+    },
+    {
+     "title": "이재명 대통령, 마러라고서 트럼프와 정상회담…경제·안보 현안 논의",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-18T15:46:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786867"
+    },
+    {
+     "title": "트럼프 만나러 마이애미로 돌아온 李…골프 회동은? 靑 \"계획 없다\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-18T14:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144699?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "크림대교 공격",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-18T15:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "러 \"우크라, 크림대교 또 공격\"…성탄·흑해 휴전 앞두고 긴장 고조",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-18T15:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621601?sid=104"
+    },
+    {
+     "title": "러시아 \"우크라, 크림대교 또 공격\"…성탄 휴전 앞두고 긴장",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-18T15:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014393478?sid=104"
+    },
+    {
+     "title": "우크라, '푸틴 자존심' 크림대교 또 공격…러 당국, 피격 확인(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-18T15:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009353856?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "굿파트너 2",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T14:25:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-18T14:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -110,9 +174,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1323,
-  "matched": 681,
-  "avgLeadMin": 847,
+  "flagged": 1325,
+  "matched": 680,
+  "avgLeadMin": 848,
   "recent": [
    {
     "keyword": "다비오 공모주",
