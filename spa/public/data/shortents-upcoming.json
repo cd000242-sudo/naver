@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T16:42:56.856Z",
+ "builtAt": "2026-12-18T16:53:00.686Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,84 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
-  {
-   "keyword": "비서진 장한나 사장",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-18T15:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "블랙핑크 리사, '비서진' 출격 예고",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-18T16:40:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306913"
-    },
-    {
-     "title": "장한나 “연애해 본 적이 없어요”…김광규의 연애 질문에 뜻밖의 고백...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-18T15:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000499484"
-    },
-    {
-     "title": "'예술의전당 수뇌부' 장한나, 이서진 '돌발 행동'에 촌철살인 (비서진)",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-18T15:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056903"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T15:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'굿파트너2' 장나라·권해효, 과거 악연 드러나 \"우리 할 얘기 있지 않나...",
-     "press": "enter.etoday.co.kr",
-     "publishedAt": "2026-12-18T16:30:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/306910"
-    },
-    {
-     "title": "'굿파트너2' 9회 '가면', 김혜윤 충격·권해효 두 얼굴…장나라 15년 악...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-18T15:50:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852994"
-    },
-    {
-     "title": "‘굿파트너2’ 김혜윤, 불륜 엄마 ‘사색’ 만든 한마디… “판사 만나...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-18T15:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001155734"
-    }
-   ]
-  },
   {
    "keyword": "서울남부지법 대법원장 탄핵 유감",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-18T15:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "曺측 “헌재 답변서, 탄핵소추권 남용 초점 맞춰 작성”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-18T16:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003770918?sid=102"
+    },
     {
      "title": "서울남부지법 판사회의, 대법원장 탄핵소추에 유감…재판 독립 강조",
      "press": "gukjenews.com",
@@ -97,12 +39,6 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-18T15:53:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/353/0000057689?sid=100"
-    },
-    {
-     "title": "전국 법원 40곳 중 21곳서 “탄핵소추 규탄”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-18T15:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016319?sid=102"
     }
    ]
   },
