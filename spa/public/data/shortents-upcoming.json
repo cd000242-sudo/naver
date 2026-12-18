@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T04:25:05.839Z",
+ "builtAt": "2026-12-18T04:35:12.975Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "모레노 감독 기자회견",
@@ -16,106 +16,139 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 70,
+   "articles90": 66,
+   "recent20": 10,
+   "press": 34,
+   "firstArticleAt": "2026-12-18T03:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘정식 사령탑’ 모레노 “상대 압도하는 축구 필요… 명확한 축구 철학...",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-18T04:34:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/396/0000764082"
+    },
+    {
+     "title": "\"완벽한 전술은 없다\" 모레노 감독, '4-4-2 비판론' 소신 발언… 유연한...",
+     "press": "footballist.co.kr",
+     "publishedAt": "2026-12-18T04:30:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/436/0000115936"
+    },
+    {
+     "title": "불화설에 흔들린 손흥민 리더십…모레노 \"현재로선 여전히 주장\" 신뢰",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-18T04:30:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/079/0004221785"
+    }
+   ]
+  },
+  {
+   "keyword": "일본, 기준금리 1.5% 인상",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 28,
+   "recent20": 7,
+   "press": 27,
+   "firstArticleAt": "2026-12-18T03:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "일본은행, 기준금리 1.5%로 인상…31년 만에 최고 수준",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-18T04:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937641?sid=104"
+    },
+    {
+     "title": "일본은행 기준금리 인상…미국 이어 긴축 행보",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-18T04:30:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637466"
+    },
+    {
+     "title": "日 금리 인상에 엔화 반등…달러당 160엔대 복귀",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-18T04:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005367323?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 대통령 한미정상회담",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 29,
    "recent20": 12,
-   "press": 32,
-   "firstArticleAt": "2026-12-18T02:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정식 사령탑 된 모레노, 손흥민 주장 재신임…\"급진적 세대교체는 없다...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-18T04:22:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303989"
-    },
-    {
-     "title": "'아시안컵 우승 못 하면 실패' 모레노 감독 직접 답했다 \"약속은 의미 없...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-18T04:22:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/108/0003496245"
-    },
-    {
-     "title": "모레노 축구대표팀 감독 \"아시안컵 우승이 목표‥주장은 계속 손흥민\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-18T04:22:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/214/0001543051"
-    }
-   ]
-  },
-  {
-   "keyword": "일본은행 금리 인상",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 33,
-   "recent20": 4,
-   "press": 30,
-   "firstArticleAt": "2026-12-18T02:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "日은행, 기준금리 1.5%로 또 인상…\"완화적 금융환경 유지\" 속 31년 만의...",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-18T04:22:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69830"
-    },
-    {
-     "title": "일본은행, 기준금리 1.5%로 인상…'연 3회 인상'은 37년만(종합)",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-18T04:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858354?sid=104"
-    },
-    {
-     "title": "일본은행, 기준금리 1.5%로 전격 인상…31년 만에 최고치",
-     "press": "ebn.co.kr",
-     "publishedAt": "2026-12-18T04:12:00.000Z",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734799"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 대법원장 탄핵 촉구",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-18T03:00:00.000Z",
+   "press": 21,
+   "firstArticleAt": "2026-12-18T03:09:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[조희대 탄핵정국] 대권잠룡들의 손익계산서",
-     "press": "sisaweek.com",
-     "publishedAt": "2026-12-18T04:24:00.000Z",
-     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239619"
+     "title": "李, 페루 순방 후 마이애미로 출발 … 19일 한미 정상회담",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-18T04:34:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/18/2026121850179.html"
     },
     {
-     "title": "[포토] 대법원장 탄핵소추안 기각 촉구…헌법재판소 앞 모인 여성단체",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-18T04:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005367319?sid=100"
+     "title": "[속보] 이 대통령, 페루 방문 마치고 미국행…트럼프와 네 번째 정상회...",
+     "press": "kado.net",
+     "publishedAt": "2026-12-18T04:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000217933?sid=100"
     },
     {
-     "title": "울산 남구의회 국민의힘, 대법원장 탄핵 규탄",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-18T04:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009353029?sid=102"
+     "title": "한미 정상회담 하루 앞…정부, 미 텍사스 가스발전소에 76억 달러 추가 ...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-18T04:32:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786282"
     }
    ]
   },
   {
-   "keyword": "임성근 국회 위증 무죄 환송",
+   "keyword": "대미투자 1호 76억 송금",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 15,
-   "recent20": 2,
+   "recent20": 4,
    "press": 15,
-   "firstArticleAt": "2026-12-18T03:02:00.000Z",
+   "firstArticleAt": "2026-12-18T03:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정부, 텍사스 가스발전소에 76억달러 추가 송금...누적 100억달러",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-18T04:32:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328592/?sc=Naver"
+    },
+    {
+     "title": "한미 정상회담 하루 앞…정부, 미 텍사스 가스발전소에 76억 달러 추가 ...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-18T04:32:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786282"
+    },
+    {
+     "title": "정부, 대미투자 1호에 76억달러 추가 송금…총 100억달러 집행",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-18T04:30:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103480"
+    }
+   ]
+  },
+  {
+   "keyword": "임성근 국회 위증 무죄 파기환송",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 0,
+   "press": 14,
+   "firstArticleAt": "2026-12-18T03:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -140,17 +173,56 @@
    ]
   },
   {
-   "keyword": "5호선 굽은다리역 이산화탄소",
+   "keyword": "조희대 탄핵 촉구 목소리",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-18T02:59:00.000Z",
+   "articles90": 9,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-18T03:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "박지원, 김민석 면전에 \"고대생 감동적 회의 후 탄핵 반대 결의...우린 ...",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-18T04:26:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328590/?sc=Naver"
+    },
+    {
+     "title": "[조희대 탄핵정국] 대권잠룡들의 손익계산서",
+     "press": "sisaweek.com",
+     "publishedAt": "2026-12-18T04:24:00.000Z",
+     "link": "https://www.sisaweek.com/news/articleView.html?idxno=239619"
+    },
+    {
+     "title": "울산 남구의회 국민의힘, 대법원장 탄핵 규탄",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-18T04:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009353029?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "5호선 굽은다리역 무정차 통과",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-18T03:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "5호선 굽은다리역 이산화탄소 방출 의심...16분 만에 정상화",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-18T04:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168047?sid=102"
+    },
     {
      "title": "'이산화탄소 방출 의심' 5호선 굽은다리역 16분 만에 정상운행",
      "press": "tbs.seoul.kr",
@@ -162,22 +234,54 @@
      "press": "biz.sbs.co.kr",
      "publishedAt": "2026-12-18T03:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/374/0000550179?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "현대차 새만금 AI 데이터센터",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-18T03:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대차그룹, 새만금 AI데이터센터·태양광 발전 본격화 투자협약 …10조...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-18T04:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786204"
     },
     {
-     "title": "5호선 굽은다리역 이산화탄소 방출로 한때 무정차…정상 운행 재개",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-18T03:24:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261218507992?OutUrl=naver"
+     "title": "현대차, 새만금데이터센터 내년 3월 착공",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-18T04:06:00.000Z",
+     "link": "https://www.naeil.com/news/read/612906?ref=naver"
+    },
+    {
+     "title": "현대차 새만금 10조 투자 본격화…전북 AI산업 전환 주목",
+     "press": "newsfreezone.co.kr",
+     "publishedAt": "2026-12-18T03:52:00.000Z",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725140"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1480,
+  "flagged": 1484,
   "matched": 739,
   "avgLeadMin": 904,
   "recent": [
+   {
+    "keyword": "일본은행 금리 인상",
+    "hitKeyword": "일본은행 금리 인상",
+    "hitAt": "2026-12-18T13:30:00+09:00",
+    "leadMin": 56
+   },
    {
     "keyword": "대학",
     "hitKeyword": "남희석 딸 대학 합격",
@@ -231,12 +335,6 @@
     "hitKeyword": "해든이 친모 징역 확정",
     "hitAt": "2026-12-18T12:00:00+09:00",
     "leadMin": 27
-   },
-   {
-    "keyword": "현대모비스 램프사업 물적분할",
-    "hitKeyword": "현대모비스 램프 분할",
-    "hitAt": "2026-12-18T11:30:00+09:00",
-    "leadMin": 87
    }
   ]
  }
