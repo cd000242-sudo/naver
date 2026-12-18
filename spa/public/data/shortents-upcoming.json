@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T03:24:10.781Z",
+ "builtAt": "2026-12-18T03:34:24.354Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,103 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 14,
  "candidates": [
-  {
-   "keyword": "평택 창고 선반 붕괴",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 47,
-   "recent20": 4,
-   "press": 39,
-   "firstArticleAt": "2026-12-18T02:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "평택 위험물 창고 붕괴 사고, 고립 작업자 1명 숨진 채 발견",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-18T03:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858336?sid=102"
-    },
-    {
-     "title": "평택 위험물 창고 선반 붕괴…2명 숨진 채 발견",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-18T03:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012316056?sid=102"
-    },
-    {
-     "title": "'평택 위험물 창고' 붕괴 이틀째…작업자 1명 숨진 채 발견",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-18T03:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411467?sid=102"
-    }
-   ]
-  },
   {
    "keyword": "조희대 대법원장 탄핵 요구",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 41,
-   "recent20": 3,
-   "press": 39,
-   "firstArticleAt": "2026-12-18T01:55:00.000Z",
+   "articles90": 36,
+   "recent20": 2,
+   "press": 33,
+   "firstArticleAt": "2026-12-18T02:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조희대 측 \"답변서 마무리…소추권 남용 초점\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-18T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937619?sid=102"
+    },
+    {
+     "title": "박지원, 金면전에 \"탄핵 비난 쏟아져…지지율 하락 사과라도 해야\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-18T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016507519?sid=100"
+    },
     {
      "title": "고대 학생총회 2166명 \"조희대 탄핵 규탄\" 결의문 보니… \"민주당 위기\"",
      "press": "mediatoday.co.kr",
      "publishedAt": "2026-12-18T03:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/006/0000139321?sid=100"
-    },
-    {
-     "title": "대법원장 탄핵 놓고 성주군에서도 엇갈린 시각",
-     "press": "seongjuro.co.kr",
-     "publishedAt": "2026-12-18T03:06:00.000Z",
-     "link": "https://www.seongjuro.co.kr/news/view.php?idx=61642"
-    },
-    {
-     "title": "고려대 2년 만에 학생총회…'조희대 탄핵'에 들끓는 대학가",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-18T03:06:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324712&inflow=N"
     }
    ]
   },
   {
    "keyword": "엔씨 김택진 단독체제 전환",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 38,
-   "recent20": 0,
-   "press": 37,
-   "firstArticleAt": "2026-12-18T01:55:00.000Z",
+   "articles90": 32,
+   "recent20": 4,
+   "press": 32,
+   "firstArticleAt": "2026-12-18T02:05:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "엔씨 김택진 ‘단독대표’로… 내년 초 이사회 거쳐 출범",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-18T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841099?sid=101"
+     "title": "[게임업계 소식] 엔씨, 김택진 단독대표제로 전환 外",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-18T03:32:00.000Z",
+     "link": "https://www.viva100.com/article/20261218500445"
     },
     {
-     "title": "엔씨, 2027년 김택진 단독대표 체제로 전환 계획",
-     "press": "ttlnews.com",
-     "publishedAt": "2026-12-18T03:02:00.000Z",
-     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3173767"
+     "title": "엔씨, ‘택진이형’ 김택진 단독대표 체제로…“급격한 변화, 무거운 책...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-18T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573587?sid=105"
     },
     {
-     "title": "엔씨 김택진 \"신속한 의사결정 위해 단독대표 전환\"…박병무 고문으로",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-18T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014392414?sid=105"
+     "title": "엔씨, 김택진 단독대표 체제로…매출 3조 시대 정조준",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-18T03:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005367303?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "국회 위증 임성근 파기환송",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 28,
+   "recent20": 2,
+   "press": 28,
+   "firstArticleAt": "2026-12-18T02:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대법, ‘국회 위증’ 임성근 전 사단장 무죄 취지 파기환송",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-12-18T03:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000054138?sid=102"
+    },
+    {
+     "title": "대법, '국회 위증' 임성근 무죄취지 파기환송...'비밀번호 발언' 유죄 뒤...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-18T03:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396494?sid=100"
+    },
+    {
+     "title": "'국회 위증' 임성근 전 사단장 무죄 취지로 파기환송…남은 유죄도 뒤집...",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-18T03:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937616?sid=102"
     }
    ]
   },
@@ -111,94 +113,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 1,
-   "press": 24,
-   "firstArticleAt": "2026-12-18T01:56:00.000Z",
+   "articles90": 29,
+   "recent20": 2,
+   "press": 23,
+   "firstArticleAt": "2026-12-18T02:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'CO₂방출 의심' 5호선 굽은다리역 16분만에 정상운행",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-18T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550179?sid=103"
+    },
+    {
+     "title": "5호선 굽은다리역 이산화탄소 방출로 한때 무정차…정상 운행 재개",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-18T03:24:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261218507992?OutUrl=naver"
+    },
     {
      "title": "'이산화탄소 방출' 5호선 굽은다리역 한때 열차 무정차 통과",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-18T03:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002448645?sid=102"
-    },
-    {
-     "title": "5호선 굽은다리역, 이산화탄소 방출 의심에 한때 무정차 통과…“정상 ...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-18T03:02:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612180083?mtm_campaign=naver"
-    },
-    {
-     "title": "서울 지하철 5호선 굽은다리역서 이산화탄소 방출…28분 만에 정상 운행",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-18T02:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841076?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "산타",
-   "sources": [
-    "google"
-   ],
-   "articles90": 36,
-   "recent20": 0,
-   "press": 23,
-   "firstArticleAt": "2026-12-18T01:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "현대차증권, 산타로 변신한 '레오'…크리스마스에 더하는 예술과 나눔",
-     "press": "e-science.co.kr",
-     "publishedAt": "2026-12-18T03:04:00.000Z",
-     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142623"
-    },
-    {
-     "title": "[따뜻한경제] 벤츠코리아, 11개 파트너사와 연말 '산타데이' 전개…지역...",
-     "press": "paxetv.com",
-     "publishedAt": "2026-12-18T03:04:00.000Z",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=289792"
-    },
-    {
-     "title": "장기기증 생명나눔 희망 전하는 산타들",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-18T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016507493?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "공정거래 평가 연속 AA",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 22,
-   "recent20": 3,
-   "press": 20,
-   "firstArticleAt": "2026-12-18T01:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "종근당·제일파마홀딩스, 공정거래 CP 평가서 인정 받아",
-     "press": "lcnews.co.kr",
-     "publishedAt": "2026-12-18T03:20:00.000Z",
-     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213334"
-    },
-    {
-     "title": "GS건설, 공정거래 자율준수 4년 연속 '우수' 등급 획득",
-     "press": "public25.com",
-     "publishedAt": "2026-12-18T03:20:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=60471"
-    },
-    {
-     "title": "건설업계, 공정거래 자율준수 프로그램 등급평가서 4년 연속 '우수' 등급...",
-     "press": "wsobi.com",
-     "publishedAt": "2026-12-18T03:18:00.000Z",
-     "link": "https://www.wsobi.com/news/articleView.html?idxno=400641"
     }
    ]
   },
@@ -208,136 +146,246 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 67,
-   "recent20": 15,
-   "press": 12,
-   "firstArticleAt": "2026-12-18T02:21:00.000Z",
+   "articles90": 68,
+   "recent20": 24,
+   "press": 16,
+   "firstArticleAt": "2026-12-18T02:26:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "밝은 표정의 모레노 감독",
+     "title": "'정식 감독' 모레노 \"압도하는 축구로 팬들이 다시 열광하게 만들 것\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-18T03:31:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/421/0009352997"
+    },
+    {
+     "title": "질문 답하는 모레노 감독",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-18T03:19:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/001/0016507515"
+     "publishedAt": "2026-12-18T03:29:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/001/0016507529"
     },
     {
-     "title": "'이제 정식 사령탑' 모레노 감독 \"韓 주장은 손흥민... 국민 자부심 느낄...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-18T03:18:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/108/0003496243"
-    },
-    {
-     "title": "모레노 “손흥민은 계속 주장…선수 선발 기준은 오직 경기력”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-18T03:18:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/018/0006427597"
+     "title": "목 축이는 모레노 감독",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-18T03:29:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/001/0016507528"
     }
    ]
   },
   {
-   "keyword": "고려대 대자보 훼손 30대 검거",
+   "keyword": "정부, 개인정보보호 대책 발표",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-18T02:26:00.000Z",
+   "articles90": 15,
+   "recent20": 0,
+   "press": 15,
+   "firstArticleAt": "2026-12-18T02:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "고려대 ‘탄핵’ 관련 대자보 훼손 30대 검거",
+     "title": "“AI 해킹, AI로 대응”…정부, 사이버보안 범정부 대책 발표",
      "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-18T03:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012316053?sid=102"
+     "publishedAt": "2026-12-18T03:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012316059?sid=105"
     },
     {
-     "title": "고려대 '조희대 탄핵' 대자보 훼손한 30대 검거...\"술 취해 찢었다\"",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-18T03:05:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=327326"
+     "title": "정부, 보안 특파모 내년 1월 조기 투입...증거 숨기면 매출 3% 추가 과징...",
+     "press": "techm.kr",
+     "publishedAt": "2026-12-18T03:10:00.000Z",
+     "link": "https://www.techm.kr/news/articleView.html?idxno=158487"
     },
     {
-     "title": "고려대 대자보 훼손범 잡고보니…재학생 아닌 30대 남성",
+     "title": "AI해킹 범정부 공동추적… 징역 최대 20년",
      "press": "munhwa.com",
-     "publishedAt": "2026-12-18T02:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841047?sid=102"
+     "publishedAt": "2026-12-18T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841089?sid=105"
     }
    ]
   },
   {
-   "keyword": "감사",
+   "keyword": "일본은행 금리 인상",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 16,
+   "recent20": 5,
+   "press": 14,
+   "firstArticleAt": "2026-12-18T02:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "일본, 기준금리 1.5%로 인상…31년 만에 최고 수준",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-18T03:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123905?sid=104"
+    },
+    {
+     "title": "일본은행, 기준금리 1.5%로 인상 … 31년 만에 최고 수준",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-18T03:30:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/18/2026121850167.html"
+    },
+    {
+     "title": "일본은행, 금리 1.5%로 25bp 인상…연 3회 인상은 37년만",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-18T03:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009352990?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "자산",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 15,
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-12-18T02:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이지스자산운용, 센터필드 오피스 로비를 무대로 예원학교 학생 겨울 음...",
+     "press": "newstnt.com",
+     "publishedAt": "2026-12-18T03:32:00.000Z",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=734864"
+    },
+    {
+     "title": "미래에셋자산운용 펀드, 펀드 2026년 12월 브랜드평판 1위",
+     "press": "energy-news.co.kr",
+     "publishedAt": "2026-12-18T03:22:00.000Z",
+     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230750"
+    },
+    {
+     "title": "미래에셋자산운용, 월급처럼 매달 받는 분배금…달라지는 자산관리 문화",
+     "press": "e-science.co.kr",
+     "publishedAt": "2026-12-18T03:20:00.000Z",
+     "link": "https://www.e-science.co.kr/news/articleView.html?idxno=142628"
+    }
+   ]
+  },
+  {
+   "keyword": "정점식 현장 회의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 25,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-18T02:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 서울역 현장 원내대책회의",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-18T03:22:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/18/2026121850163.html"
+    },
+    {
+     "title": "정점식 \"李 대통령, 대법원장 탄핵 침묵은 비겁\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-18T03:18:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2662678"
+    },
+    {
+     "title": "[포토]국민의힘, 서울역 앞 현장 원내대책회의",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-18T03:08:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369208"
+    }
+   ]
+  },
+  {
+   "keyword": "빅테크",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-18T02:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "아동 붙잡은 빅테크 설계 잇따라 철퇴...다음은 AI 공룡 겨눈다",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-18T02:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972249?sid=104"
+    },
+    {
+     "title": "중국 빅테크 '장기공급계약'도 흔든다, 곽노정의 SK하이닉스 반도체 업...",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-18T02:34:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454816"
+    },
+    {
+     "title": "\"中 빅테크, 삼성·SK 메모리 장기계약 물량 축소 추진\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-18T02:28:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2662651"
+    }
+   ]
+  },
+  {
+   "keyword": "화순군",
    "sources": [
     "google"
    ],
    "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-18T02:58:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "정읍경찰서, 보이스피싱 예방 앞장선 유공자 4명에 감사장 수여",
-     "press": "eroun.net",
-     "publishedAt": "2026-12-18T03:06:00.000Z",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=99593"
-    },
-    {
-     "title": "석유관리원 대전세종충남본부, 감사패 받아…상생·ESG 실천",
-     "press": "energy-news.co.kr",
-     "publishedAt": "2026-12-18T03:04:00.000Z",
-     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230745"
-    },
-    {
-     "title": "박지혜 국회의원, 3년 연속 국정감사 우수의원 선정",
-     "press": "news.lghellovision.net",
-     "publishedAt": "2026-12-18T03:04:00.000Z",
-     "link": "http://news.lghellovision.net/news/articleView.html?idxno=566597"
-    }
-   ]
-  },
-  {
-   "keyword": "다비오 공모주",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T02:00:00.000Z",
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-18T02:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[특징주] 다비오, 코스닥 상장 첫날 +176%대 급등",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-12-18T03:06:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1324003"
+     "title": "화순군, 고속도로 3개 노선 총사업비 7조8167억원 규모 건설계획 반영",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-18T03:12:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751130"
     },
     {
-     "title": "[상승주] 다비오 상장 첫날 152% 급등…엠비디 등 4종목 상한가",
-     "press": "newstnt.com",
-     "publishedAt": "2026-12-18T02:50:00.000Z",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=734875"
+     "title": "화순군, 농어촌 기본소득 국비 지원 비율 80%로 조정 요구",
+     "press": "newsmaker.or.kr",
+     "publishedAt": "2026-12-18T02:54:00.000Z",
+     "link": "http://www.newsmaker.or.kr/news/articleView.html?idxno=187929"
     },
     {
-     "title": "다비오 주가 179% 급등…유통물량 12배 거래, 기관 99.5% 미확약 [특징주...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-18T02:00:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303861"
+     "title": "화순군, 청소년 마음건강 조사서 가족 대화·관계와 정서 연관 확인",
+     "press": "newsmaker.or.kr",
+     "publishedAt": "2026-12-18T02:54:00.000Z",
+     "link": "http://www.newsmaker.or.kr/news/articleView.html?idxno=187928"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1486,
+  "flagged": 1490,
   "matched": 745,
-  "avgLeadMin": 919,
+  "avgLeadMin": 905,
   "recent": [
+   {
+    "keyword": "비서",
+    "hitKeyword": "비서진 장한나 출연",
+    "hitAt": "2026-12-18T12:30:00+09:00",
+    "leadMin": 228
+   },
+   {
+    "keyword": "평택 창고 선반 붕괴",
+    "hitKeyword": "평택 창고 붕괴 사망",
+    "hitAt": "2026-12-18T12:30:00+09:00",
+    "leadMin": 26
+   },
    {
     "keyword": "현대차 넥쏘 기네스 기록",
     "hitKeyword": "현대차 AI 거점 육성",
@@ -385,18 +433,6 @@
     "hitKeyword": "황인범 2도움",
     "hitAt": "2026-12-18T11:30:00+09:00",
     "leadMin": 27
-   },
-   {
-    "keyword": "조 대법원장 탄핵 대자보",
-    "hitKeyword": "고려대 대자보 훼손",
-    "hitAt": "2026-12-18T11:00:00+09:00",
-    "leadMin": 6977
-   },
-   {
-    "keyword": "대법원장 탄핵 반대 대자보",
-    "hitKeyword": "고려대 대자보 훼손",
-    "hitAt": "2026-12-18T11:00:00+09:00",
-    "leadMin": 6956
    }
   ]
  }
