@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T03:44:29.212Z",
+ "builtAt": "2026-12-18T03:54:38.608Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,67 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "엔씨 김택진 단독체제 전환",
+   "keyword": "모레노 감독 기자회견",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 27,
-   "recent20": 7,
-   "press": 27,
-   "firstArticleAt": "2026-12-18T02:16:00.000Z",
-   "exclusive": true,
+   "articles90": 68,
+   "recent20": 10,
+   "press": 22,
+   "firstArticleAt": "2026-12-18T02:33:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "엔씨, 비상경영 3년만에 김택진 단독대표 체제로 전환",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-18T03:40:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181233320090937"
+     "title": "모레노 “압도하는 축구가 철학…A매치로 전율 느끼게 하겠다”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-18T03:50:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/025/0003573590"
     },
     {
-     "title": "엔씨, 내년 김택진 단독대표 체제 전환…\"새로운 단계 돌입\"",
-     "press": "businessplus.kr",
-     "publishedAt": "2026-12-18T03:40:00.000Z",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121707"
+     "title": "‘임시’ 뗀 모레노호, 변화 대신 안정…“캡틴은 여전히 손흥민”",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-18T03:48:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/144/0001155661"
     },
     {
-     "title": "'실적 반등' 엔씨, 다시 김택진 단독 대표 체제로",
-     "press": "newslock.co.kr",
-     "publishedAt": "2026-12-18T03:36:00.000Z",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142952"
+     "title": "'정식 사령탑' 모레노 \"아시안컵 우승 목표…압도하는 축구 지향\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-18T03:47:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/003/0014392470"
+    }
+   ]
+  },
+  {
+   "keyword": "일본은행 금리 인상",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 24,
+   "recent20": 8,
+   "press": 22,
+   "firstArticleAt": "2026-12-18T02:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "일본은행, 기준금리 '1.5% 수준'으로 인상...31년 만에 최고치",
+     "press": "opinionnews.co.kr",
+     "publishedAt": "2026-12-18T03:52:00.000Z",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148570"
+    },
+    {
+     "title": "일본은행 기준금리 1.5%로 인상…37년 만에 연 3회 올려",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-18T03:52:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907290"
+    },
+    {
+     "title": "일본은행, 기준금리 1.5%로 인상…31년 만에 최고",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-18T03:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621372?sid=104"
     }
    ]
   },
@@ -47,13 +80,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 4,
-   "press": 25,
-   "firstArticleAt": "2026-12-18T02:22:00.000Z",
+   "articles90": 25,
+   "recent20": 2,
+   "press": 22,
+   "firstArticleAt": "2026-12-18T02:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대학생들, 與 면전에 \"조희대 탄핵할 만큼 중대 사유인가…기각되면 누...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-18T03:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009353004?sid=100"
+    },
     {
      "title": "민주당 앞에서 曺 탄핵 부당 쏟아낸 대학생들 “40년 전 민주주의 외쳤...",
      "press": "chosun.com",
@@ -65,12 +104,38 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-18T03:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002448655?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "엔씨 김택진 단독체제 전환",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 20,
+   "recent20": 4,
+   "press": 20,
+   "firstArticleAt": "2026-12-18T02:26:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "엔씨, 김택진 단독 대표 체제로 전환 [쿠키 게임]",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-18T03:52:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612180090?mtm_campaign=naver"
     },
     {
-     "title": "조희대 측 \"답변서 마무리…소추권 남용 초점\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-18T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937619?sid=102"
+     "title": "엔씨, 비상경영 3년만에 김택진 단독대표 체제로 전환",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-18T03:40:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612181233320090937"
+    },
+    {
+     "title": "엔씨, 내년 김택진 단독대표 체제 전환…\"새로운 단계 돌입\"",
+     "press": "businessplus.kr",
+     "publishedAt": "2026-12-18T03:40:00.000Z",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121707"
     }
    ]
   },
@@ -79,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 2,
-   "press": 22,
-   "firstArticleAt": "2026-12-18T02:18:00.000Z",
+   "articles90": 19,
+   "recent20": 1,
+   "press": 18,
+   "firstArticleAt": "2026-12-18T02:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,83 +172,24 @@
    ]
   },
   {
-   "keyword": "모레노 감독 기자회견",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 68,
-   "recent20": 18,
-   "press": 18,
-   "firstArticleAt": "2026-12-18T02:27:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[SPO 현장] '한국 축구 정식 감독' 모레노, 손흥민 주장 교체설에 또다시...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-18T03:39:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/477/0000644306"
-    },
-    {
-     "title": "\"대표팀 주장은 손흥민\"…'정식감독' 모레노의 여전한 SON 신뢰[일문일답...",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-18T03:36:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945541"
-    },
-    {
-     "title": "\"36살? 17살? 오직 기준은 경기력\" '아시안컵까지 1년' 모레노호, '극단...",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-12-18T03:35:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/436/0000115935"
-    }
-   ]
-  },
-  {
-   "keyword": "일본은행 금리 인상",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 20,
-   "recent20": 7,
-   "press": 18,
-   "firstArticleAt": "2026-12-18T02:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美·日·유로존, 9월 이어 또 금리 동반 인상…日 연 1.5%",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-18T03:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016173?sid=101"
-    },
-    {
-     "title": "일본은행, 기준금리 1.5%로 인상…31년 만에 최고 수준(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-18T03:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016507534?sid=104"
-    },
-    {
-     "title": "일본은행, 정책금리 1.5%로⋯37년 만에 연간 3차례 인상 [상보]",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-18T03:36:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2662628"
-    }
-   ]
-  },
-  {
    "keyword": "자산",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 13,
+   "articles90": 14,
    "recent20": 2,
-   "press": 10,
+   "press": 11,
    "firstArticleAt": "2026-12-18T02:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[금융계 동향] 토스증권·KB증권·미래에셋자산운용",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-18T03:52:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174338"
+    },
     {
      "title": "[부고] 정순녕(한화자산운용 커뮤니케이션팀 차장)씨 모친상",
      "press": "betanews.net",
@@ -195,12 +201,6 @@
      "press": "newstnt.com",
      "publishedAt": "2026-12-18T03:32:00.000Z",
      "link": "https://www.newstnt.com/news/articleView.html?idxno=734864"
-    },
-    {
-     "title": "미래에셋자산운용 펀드, 펀드 2026년 12월 브랜드평판 1위",
-     "press": "energy-news.co.kr",
-     "publishedAt": "2026-12-18T03:22:00.000Z",
-     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230750"
     }
    ]
   },
@@ -209,10 +209,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-18T02:16:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-18T02:43:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -242,13 +242,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
    "firstArticleAt": "2026-12-18T02:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "중국 빅테크 3사, 삼성·SK하이닉스 메모리 장기계약 물량 축소 추진",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-18T03:44:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852800"
+    },
     {
      "title": "中 빅테크 메모리 구매 축소 추진…삼성·SK 긴장",
      "press": "inews24.com",
@@ -260,21 +266,15 @@
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-18T02:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000972249?sid=104"
-    },
-    {
-     "title": "중국 빅테크 '장기공급계약'도 흔든다, 곽노정의 SK하이닉스 반도체 업...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-18T02:34:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454816"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1486,
-  "matched": 742,
-  "avgLeadMin": 904,
+  "flagged": 1481,
+  "matched": 740,
+  "avgLeadMin": 900,
   "recent": [
    {
     "keyword": "비서",
