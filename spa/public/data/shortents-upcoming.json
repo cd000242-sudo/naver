@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T20:54:20.316Z",
+ "builtAt": "2026-12-18T21:04:23.434Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -9,79 +9,37 @@
   "minPress": 2
  },
  "measured": 10,
- "candidates": [
-  {
-   "keyword": "통상본부장 방미 비관세장벽 논의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-18T20:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박정성 통상본부장 방미…한미 비관세 장벽 집중 협의",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-18T20:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621610?sid=104"
-    },
-    {
-     "title": "방미 통상본부장 \"美와 비관세장벽 합의이행 논의에 집중\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-18T20:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006427866?sid=101"
-    },
-    {
-     "title": "통상본부장 \"美와 비관세 장벽 집중 논의\"… 디지털 규제 압박 대응",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-18T20:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972390?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-18T19:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미 의회, 농업법안 통과...'엡스타인법 굴욕' 트럼프, 이번엔 환영",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-18T20:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449009?sid=104"
-    },
-    {
-     "title": "백악관, 한미회담 81분 앞두고 \"韓 3500억달러 대미 투자\"…트럼프 성과...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-18T20:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009353902?sid=104"
-    },
-    {
-     "title": "트럼프 \"명백한 위헌·피해자 보호\" 옹호에도…미 의회, 엡스타인 공개...",
-     "press": "voakorea.com",
-     "publishedAt": "2026-12-18T20:17:00.000Z",
-     "link": "https://www.voakorea.com/a/8237670.html"
-    }
-   ]
-  }
- ],
+ "candidates": [],
  "hitRate": {
   "days": 7,
-  "flagged": 1326,
-  "matched": 672,
-  "avgLeadMin": 855,
+  "flagged": 1324,
+  "matched": 674,
+  "avgLeadMin": 853,
   "recent": [
+   {
+    "keyword": "굿파트너 2",
+    "hitKeyword": "굿파트너2 불륜",
+    "hitAt": "2026-12-19T06:00:00+09:00",
+    "leadMin": 358
+   },
+   {
+    "keyword": "홋카이도 규모 7.2 지진",
+    "hitKeyword": "홋카이도 강진",
+    "hitAt": "2026-12-19T06:00:00+09:00",
+    "leadMin": 327
+   },
+   {
+    "keyword": "이재명 트럼프 정상회담",
+    "hitKeyword": "트럼프 거부권 무력화",
+    "hitAt": "2026-12-19T06:00:00+09:00",
+    "leadMin": 207
+   },
+   {
+    "keyword": "트럼프",
+    "hitKeyword": "트럼프 거부권 무력화",
+    "hitAt": "2026-12-19T06:00:00+09:00",
+    "leadMin": 26
+   },
    {
     "keyword": "다비오 공모주",
     "hitKeyword": "다비오 상장 첫날 급등",
@@ -117,30 +75,6 @@
     "hitKeyword": "최예나 가요대축제 출연",
     "hitAt": "2026-12-18T22:30:00+09:00",
     "leadMin": 8713
-   },
-   {
-    "keyword": "KBS 코미디언 15명 선발",
-    "hitKeyword": "KBS 가요대축제 방송",
-    "hitAt": "2026-12-18T20:30:00+09:00",
-    "leadMin": 2122
-   },
-   {
-    "keyword": "AI 투자 우려로 하락",
-    "hitKeyword": "새만금 AI 투자",
-    "hitAt": "2026-12-18T19:30:00+09:00",
-    "leadMin": 4980
-   },
-   {
-    "keyword": "AI 투자 우려로 약세",
-    "hitKeyword": "새만금 AI 투자",
-    "hitAt": "2026-12-18T19:30:00+09:00",
-    "leadMin": 4940
-   },
-   {
-    "keyword": "AI 투자 하락",
-    "hitKeyword": "새만금 AI 투자",
-    "hitAt": "2026-12-18T19:30:00+09:00",
-    "leadMin": 4920
    }
   ]
  }
