@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T21:34:32.250Z",
+ "builtAt": "2026-12-18T21:44:36.434Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 49,
-   "recent20": 39,
-   "press": 26,
-   "firstArticleAt": "2026-12-18T20:20:00.000Z",
+   "articles90": 63,
+   "recent20": 52,
+   "press": 28,
+   "firstArticleAt": "2026-12-18T21:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 네번째 한미 정상회담 시작…트럼프 “내년 김정은과 회담 잡힐...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-18T21:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002837587?sid=104"
+     "title": "李-트럼프 정상회담…핵잠·전작권·조선협력 등 담판 주목",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-18T21:42:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033102"
     },
     {
-     "title": "한미 정상회담 앞서 발언하는 이재명 대통령",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-18T21:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009353952?sid=100"
+     "title": "[한미정상회담] 트럼프, 마러라고 회담서 美 무역적자 거론…李 \"경제·...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-18T21:42:00.000Z",
+     "link": "https://www.ajunews.com/view/20261219063917029"
     },
     {
-     "title": "정상회담 앞서 발언하는 트럼프 대통령",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-18T21:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009353954?sid=100"
+     "title": "[속보] 李 “트럼프 위대한 리더십…美협조에 韓 경제·안보 안정”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-18T21:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001892216?sid=100"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 7,
-   "press": 20,
-   "firstArticleAt": "2026-12-18T20:07:00.000Z",
+   "articles90": 18,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-18T20:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -77,16 +77,21 @@
   {
    "keyword": "통상본부장 비관세장벽 논의",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
    "firstArticleAt": "2026-12-18T20:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "방미 통상본부장 \"美와 비관세장벽 합의이행 논의\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-18T21:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937834?sid=100"
+    },
     {
      "title": "통상본부장 첫 워싱턴行...“美 디지털 규제 오해 풀겠다”",
      "press": "sedaily.com",
@@ -98,54 +103,15 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-18T20:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005621610?sid=104"
-    },
-    {
-     "title": "방미 통상본부장 \"美와 비관세장벽 합의이행 논의에 집중\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-18T20:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006427866?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "김민 아버지 마지막 눈물",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T20:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'나혼산' 김민, 10년 전 세상 떠난 父 산소에 만두…\"사다 주고 다음날 ...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-18T21:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000789599"
-    },
-    {
-     "title": "김민, 10년 전 세상 떠난 부친 찾아가 눈물 “유품 오토바이 간직, 내 마...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-18T21:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001198425"
-    },
-    {
-     "title": "김민 \"父 오토바이는 마지막 반항\"…아버지 생각에 눈물 [RE:TV]",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-18T20:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009353900"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1324,
-  "matched": 670,
-  "avgLeadMin": 857,
+  "flagged": 1322,
+  "matched": 668,
+  "avgLeadMin": 860,
   "recent": [
    {
     "keyword": "굿파트너 2",
