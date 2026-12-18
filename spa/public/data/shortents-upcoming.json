@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T16:53:00.686Z",
+ "builtAt": "2026-12-18T17:03:03.942Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "서울남부지법 대법원장 탄핵 유감",
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-18T15:39:00.000Z",
    "exclusive": false,
@@ -45,7 +45,6 @@
   {
    "keyword": "아들",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 3,
@@ -72,38 +71,6 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-18T15:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003573692?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "크림대교 공격",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T15:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "러 \"우크라, 크림대교 또 공격\"…성탄·흑해 휴전 앞두고 긴장 고조",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-18T15:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621601?sid=104"
-    },
-    {
-     "title": "러시아 \"우크라, 크림대교 또 공격\"…성탄 휴전 앞두고 긴장",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-18T15:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014393478?sid=104"
-    },
-    {
-     "title": "우크라, '푸틴 자존심' 크림대교 또 공격…러 당국, 피격 확인(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-18T15:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009353856?sid=104"
     }
    ]
   }
