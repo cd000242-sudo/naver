@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T23:05:03.324Z",
+ "builtAt": "2026-12-18T23:15:07.403Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -17,29 +17,29 @@
     "google"
    ],
    "articles90": 16,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-18T21:38:00.000Z",
+   "recent20": 5,
+   "press": 13,
+   "firstArticleAt": "2026-12-18T21:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "골프 관련 질문에 답하는 한·미 정상",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-18T23:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016508772?sid=100"
+     "title": "트럼프, 李와 골프 가능성에 “모르겠다…비즈니스 얘기 할게 많아”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-18T23:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005780038?sid=100"
     },
     {
-     "title": "\"골프보다 비즈니스\"…악수와 미소 뒤 '미군 철수'까지 거론된 마러라고...",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-18T22:58:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450438"
+     "title": "'한국 3인 공동 선두' 홍현지·지한솔·김민수…골프존 차이나 오픈 3라...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-18T23:10:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853124"
     },
     {
-     "title": "트럼프, 李대통령과 골프회동 질문에 \"모르겠다…그의 부인이 잘쳐\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-18T22:54:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=790978"
+     "title": "이 대통령과의 골프 관련 대답하는 트럼프 대통령",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-18T23:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014393676?sid=100"
     }
    ]
   },
@@ -49,7 +49,7 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 2,
+   "recent20": 0,
    "press": 9,
    "firstArticleAt": "2026-12-18T21:51:00.000Z",
    "exclusive": false,
@@ -81,12 +81,18 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-18T21:38:00.000Z",
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-18T21:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "北, 이르면 내주 노동당 전원회의…김정은, 연말 성과 독려",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-18T23:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937852?sid=100"
+    },
     {
      "title": "北, 김정은 주재 연말 전원회의 개최…내년도 정책 방향 논의",
      "press": "edaily.co.kr",
@@ -98,12 +104,6 @@
      "press": "ajunews.com",
      "publishedAt": "2026-12-18T22:38:00.000Z",
      "link": "https://www.ajunews.com/view/20261219073115060"
-    },
-    {
-     "title": "北, 노동당 전원회의 확대회의 18일 평양서 소집…김정은 사회",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-18T22:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014393594?sid=100"
     }
    ]
   },
@@ -143,9 +143,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1323,
-  "matched": 677,
-  "avgLeadMin": 987,
+  "flagged": 1320,
+  "matched": 674,
+  "avgLeadMin": 979,
   "recent": [
    {
     "keyword": "내부 둘러보는 김정은",
