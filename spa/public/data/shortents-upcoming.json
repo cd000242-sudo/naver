@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T23:25:10.605Z",
+ "builtAt": "2026-12-18T23:35:13.670Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,67 +11,35 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "골프",
+   "keyword": "이재명과 트럼프 악수",
    "sources": [
     "signal.bz",
-    "google"
+    "nate"
    ],
    "articles90": 17,
-   "recent20": 6,
-   "press": 16,
-   "firstArticleAt": "2026-12-18T22:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "진에어, \"자유·골프여행객 몰리며 '인천~기타큐슈 10주년' 누적 82만명...",
-     "press": "bizwnews.com",
-     "publishedAt": "2026-12-18T23:20:00.000Z",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=155208"
-    },
-    {
-     "title": "국제골프연맹(IGF) “2032년 브리즈번 올림픽서 골프 잔류 확신”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-18T23:19:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/016/0002739183"
-    },
-    {
-     "title": "트럼프, 李와 골프 가능성에 “모르겠다…비즈니스 얘기 할게 많아”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-18T23:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005780038?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한은 지방이전 반발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-18T21:56:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-18T22:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이주희 민주당 원내대변인, 청문회·미래대응기금·한은이전 논평",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-18T23:20:00.000Z",
-     "link": "http://www.breaknews.com/1261875"
+     "title": "[동북아 정세 브리핑] 트럼프, 내년 김정은 회동 거론·주한미군 철수 ...",
+     "press": "kor.theasian.asia",
+     "publishedAt": "2026-12-18T23:30:00.000Z",
+     "link": "http://kor.theasian.asia/archives/426437"
     },
     {
-     "title": "李대통령, '반발' 한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-18T22:48:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=790976"
+     "title": "트럼프 \"무역적자·안보 부담 불공정\"...李대통령 \"국방비 GDP 3.5% 목표\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-18T23:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005457594?sid=100"
     },
     {
-     "title": "이 대통령 \"한은 지방이전 협조해야…정책 독립, 예외 근거 아냐\"",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-18T22:48:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889814"
+     "title": "트럼프 , 회담 초반 주한미군·무역적자 압박…\"합의 못하면 떠날 것\"(종...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-18T23:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006427905?sid=100"
     }
    ]
   },
@@ -80,9 +48,9 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
    "firstArticleAt": "2026-12-18T22:08:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -108,42 +76,74 @@
    ]
   },
   {
-   "keyword": "하정우",
+   "keyword": "한은 지방이전 반발",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T22:01:00.000Z",
-   "exclusive": true,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-18T22:09:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "子 하정우 장가보내더니…김용건, 통 큰 씀씀이 \"민폐 끼치면 안 돼\" ('...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-18T22:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000789609"
+     "title": "한국은행 지방 이전 반발에 이재명 \"예외 불가, 협조해야\"",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-18T23:30:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095138"
     },
     {
-     "title": "[단독] 하정우♥차정원 결혼한 날, 모델 부부 탄생..게바라♥홍보현, 연...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-18T22:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005655174"
+     "title": "이주희 민주당 원내대변인, 청문회·미래대응기금·한은이전 논평",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-18T23:20:00.000Z",
+     "link": "http://www.breaknews.com/1261875"
     },
     {
-     "title": "하정우 장가보낸 김용건, 남의 결혼식에도 ‘흥’ 폭발..즉석 축하 댄스...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-18T22:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005655169"
+     "title": "李대통령, '반발' 한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-18T22:48:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=790976"
+    }
+   ]
+  },
+  {
+   "keyword": "임찬규 오늘 결혼",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-18T22:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "LG 임찬규·손새은, 오늘 웨딩마치…손나은도 새 가족 맞이",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-18T23:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000764114"
+    },
+    {
+     "title": "손나은, 야구선수 제부 맞는다…손새은♥임찬규, 5년 열애 끝 오늘(19일...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-18T23:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002091270"
+    },
+    {
+     "title": "손나은, 'LG 다승왕' 임찬규 처형 된다…동생 손새은 오늘 결혼",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-18T23:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014393668"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1315,
+  "flagged": 1317,
   "matched": 670,
   "avgLeadMin": 958,
   "recent": [
