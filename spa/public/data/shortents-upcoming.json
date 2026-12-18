@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T21:44:36.434Z",
+ "builtAt": "2026-12-18T21:54:39.500Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,29 +16,29 @@
     "signal.bz"
    ],
    "articles90": 63,
-   "recent20": 52,
-   "press": 28,
-   "firstArticleAt": "2026-12-18T21:21:00.000Z",
+   "recent20": 60,
+   "press": 30,
+   "firstArticleAt": "2026-12-18T21:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李-트럼프 정상회담…핵잠·전작권·조선협력 등 담판 주목",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-18T21:42:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033102"
+     "title": "트럼프, 무역적자·방위비 거론하며 “합의 못 하면 떠나야”…주한미...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-18T21:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002837588?sid=104"
     },
     {
-     "title": "[한미정상회담] 트럼프, 마러라고 회담서 美 무역적자 거론…李 \"경제·...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-18T21:42:00.000Z",
-     "link": "https://www.ajunews.com/view/20261219063917029"
+     "title": "트럼프 \"韓과 무역적자 논의 예정…李와는 아주 절친\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-18T21:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004221972?sid=100"
     },
     {
-     "title": "[속보] 李 “트럼프 위대한 리더십…美협조에 韓 경제·안보 안정”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-18T21:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892216?sid=100"
+     "title": "정상회담 앞서 발언하는 트럼프 대통령",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-18T21:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009353985?sid=100"
     }
    ]
   },
@@ -48,12 +48,18 @@
     "signal.bz"
    ],
    "articles90": 18,
-   "recent20": 2,
+   "recent20": 1,
    "press": 18,
-   "firstArticleAt": "2026-12-18T20:23:00.000Z",
+   "firstArticleAt": "2026-12-18T20:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 한은에 \"정책 독립성, 지방이전 예외근거 아냐\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-18T21:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002540054?sid=100"
+    },
     {
      "title": "李대통령 “한은 지방이전, 균형발전 위해 불가피…정책독립 예외 안 돼...",
      "press": "mk.co.kr",
@@ -65,12 +71,6 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-18T21:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001411618?sid=100"
-    },
-    {
-     "title": "李대통령, 지방 이전 반발하는 한은에 “백년지대계 위해 불가피”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-18T21:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002739142?sid=100"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-18T20:17:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-18T20:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -103,6 +103,38 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-18T20:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005621610?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김민 아버지 마지막 눈물",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-18T21:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'나 혼자 산다' 김민, 10주기 맞은 아버지 산소서 눈물…\"유품 오토바이...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-18T21:50:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853105"
+    },
+    {
+     "title": "'나혼산' 김민, 10년 전 세상 떠난 父 산소에 만두…\"사다 주고 다음날 ...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-18T21:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000789599"
+    },
+    {
+     "title": "김민, 10년 전 세상 떠난 부친 찾아가 눈물 “유품 오토바이 간직, 내 마...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-18T21:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001198425"
     }
    ]
   }
