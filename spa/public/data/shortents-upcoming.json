@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T20:34:13.348Z",
+ "builtAt": "2026-12-18T20:44:17.126Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,16 +13,21 @@
   {
    "keyword": "통상본부장 방미 비관세장벽 논의",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 5,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 4,
+   "press": 6,
    "firstArticleAt": "2026-12-18T20:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "박정성 통상본부장 방미…한미 비관세 장벽 집중 협의",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-18T20:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621610?sid=104"
+    },
     {
      "title": "방미 통상본부장 \"美와 비관세장벽 합의이행 논의에 집중\"",
      "press": "edaily.co.kr",
@@ -34,12 +39,6 @@
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-18T20:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000972390?sid=104"
-    },
-    {
-     "title": "한미 비관세장벽 합의 이행 논의…통상본부장 \"디지털 규제 오해 해소\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-18T20:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005457543?sid=101"
     }
    ]
   },
@@ -50,7 +49,7 @@
     "google"
    ],
    "articles90": 7,
-   "recent20": 3,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-18T19:47:00.000Z",
    "exclusive": false,
@@ -79,9 +78,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1328,
-  "matched": 674,
-  "avgLeadMin": 852,
+  "flagged": 1327,
+  "matched": 673,
+  "avgLeadMin": 854,
   "recent": [
    {
     "keyword": "다비오 공모주",
