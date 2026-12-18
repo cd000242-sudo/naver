@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T18:23:31.912Z",
+ "builtAt": "2026-12-18T18:33:35.421Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,11 +8,44 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
- "candidates": [],
+ "measured": 10,
+ "candidates": [
+  {
+   "keyword": "엔비디아 수출통제 강화",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-18T17:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "엔비디아, AI 클라우드 고객사 검증 강화…中 우회 접근 차단",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-18T17:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014393492?sid=104"
+    },
+    {
+     "title": "엔비디아, AI 클라우드 하위 고객까지 심사 요구...수출통제 강화",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-18T17:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002448992?sid=104"
+    },
+    {
+     "title": "엔비디아, AI 클라우드 하위 고객 대상 수출통제 강화",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-18T17:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012316512?sid=104"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
-  "flagged": 1327,
+  "flagged": 1328,
   "matched": 676,
   "avgLeadMin": 851,
   "recent": [
