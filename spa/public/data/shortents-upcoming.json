@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T16:22:49.603Z",
+ "builtAt": "2026-12-18T16:32:52.806Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,103 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 7,
+ "measured": 11,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 규탄 총회 개최",
+   "keyword": "아들",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-18T15:01:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-18T15:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "고려대생 98.4% 탄핵 규탄한 날…민주당 부대변인은 '극우 세력' 경계령",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-18T16:20:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=134773"
+     "title": "반백살에 20대 변신..강수정에 \"AI야?\" 금융권 남편x아들 반응 폭소",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-18T16:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005655157"
     },
     {
-     "title": "고려대·서울대 이어 연세대도 '대법원장 탄핵규탄' 학생총회 연다",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-18T16:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016508489?sid=102"
+     "title": "김민, 10년 전 세상 떠난 아버지 생각…\"아들의 마지막 반항\" 눈물 (나혼...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-18T15:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002091216"
     },
     {
-     "title": "[사설] 고대 이어 30개大 탄핵규탄 집단행동…들끓는 청년의 분노",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-18T15:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005367554?sid=110"
+     "title": "‘성북 10대 살인범’ 아들, 1980만원 시계 절도…징역 1년 구형",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-18T15:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573692?sid=102"
     }
    ]
   },
   {
-   "keyword": "홋카이도 규모 7.2 지진",
+   "keyword": "서울남부지법 대법원장 탄핵 유감",
    "sources": [
     "signal.bz"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-18T14:55:00.000Z",
+   "firstArticleAt": "2026-12-18T15:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "日 홋카이도 지진 규모 7.2→7.4 상향…후발지진 주의정보 발령(종합2보...",
-     "press": "news1.kr",
+     "title": "서울남부지법 판사회의, 대법원장 탄핵소추에 유감…재판 독립 강조",
+     "press": "gukjenews.com",
      "publishedAt": "2026-12-18T16:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009353861?sid=104"
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786878"
     },
     {
-     "title": "일본 홋카이도서 규모 7.2 지진…베쓰카이초 진도 5강·쓰나미 우려 없...",
+     "title": "절차 진행부터 꼬이는 국회, 탄핵 대리인 선임 ‘구인난’",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-18T15:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/353/0000057689?sid=100"
+    },
+    {
+     "title": "전국 법원 40곳 중 21곳서 “탄핵소추 규탄”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-18T15:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016319?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-18T15:13:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'굿파트너2' 장나라·권해효, 과거 악연 드러나 \"우리 할 얘기 있지 않나...",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-18T16:30:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306910"
+    },
+    {
+     "title": "'굿파트너2' 9회 '가면', 김혜윤 충격·권해효 두 얼굴…장나라 15년 악...",
      "press": "jemin.com",
-     "publishedAt": "2026-12-18T15:22:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=852991"
+     "publishedAt": "2026-12-18T15:50:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852994"
     },
     {
-     "title": "홋카이도 동쪽 해역서 규모 7.2 강진…日 기상청 \"쓰나미 우려 없어\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-18T14:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937814?sid=104"
+     "title": "‘굿파트너2’ 김혜윤, 불륜 엄마 ‘사색’ 만든 한마디… “판사 만나...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-18T15:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001155734"
     }
    ]
   },
@@ -105,13 +139,45 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009353856?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "대미투자 텍사스 발전소 송금",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-18T15:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정부, 대미투자 1호 텍사스 발전사업에 76억달러 추가 송금",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-18T16:00:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786871"
+    },
+    {
+     "title": "텍사스 주민 “일자리 늘어 좋아… 한국 투자는 몰랐어요”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-18T15:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016321?sid=104"
+    },
+    {
+     "title": "정부 “투자금 10조원 추가 송금”… 첫 삽 뜨기도 전 사업비 45% 투입 논...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-18T15:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016316?sid=101"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1323,
-  "matched": 678,
-  "avgLeadMin": 849,
+  "flagged": 1324,
+  "matched": 676,
+  "avgLeadMin": 851,
   "recent": [
    {
     "keyword": "다비오 공모주",
