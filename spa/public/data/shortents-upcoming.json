@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T02:43:30.421Z",
+ "builtAt": "2026-12-18T02:53:39.509Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,42 +15,74 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 83,
+   "articles90": 85,
    "recent20": 14,
-   "press": 71,
-   "firstArticleAt": "2026-12-18T01:19:00.000Z",
+   "press": 72,
+   "firstArticleAt": "2026-12-18T01:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李 대통령 지지율 31%, 취임 후 최저치…국힘 33%·민주 32%",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-18T02:42:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L261218112359a39f"
+     "title": "이재명 대통령 지지율 31%…한국갤럽 조사 기준 최저치",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-18T02:52:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=408910"
     },
     {
-     "title": "이 대통령 지지율 '취임 후 최저치' 31%...민주당 32%·국민의힘 33%",
-     "press": "redian.org",
-     "publishedAt": "2026-12-18T02:40:00.000Z",
-     "link": "https://www.redian.org/news/articleView.html?idxno=257862"
+     "title": "[속보]李대통령 지지율, 31%로 또 최저치...민주 32% vs 국힘 33% '첫 역전...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-18T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123903?sid=100"
     },
     {
-     "title": "李 지지율 31% 취임 후 최저…한준호·조희대 논란 여파 [한국갤럽]",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-18T02:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168015?sid=100"
+     "title": "李지지율 갤럽서도 4%P 뚝… 핵심 지지층 호남·40대 돌아서",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-18T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841045?sid=100"
     }
    ]
   },
   {
-   "keyword": "공정거래 평가 연속 AA",
+   "keyword": "해든이 사건 친모 징역 35년",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 54,
-   "recent20": 8,
-   "press": 45,
-   "firstArticleAt": "2026-12-18T01:14:00.000Z",
+   "articles90": 47,
+   "recent20": 9,
+   "press": 43,
+   "firstArticleAt": "2026-12-18T01:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "생후 4개월 '해든이' 학대 살해한 친모, 징역 35년 확정",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-18T02:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001168426?sid=102"
+    },
+    {
+     "title": "‘생후 4개월 해든이’ 학대 살해 친모 징역 35년 확정…친부는 4년 6개...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-18T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012316044?sid=102"
+    },
+    {
+     "title": "대법, 영아 학대살해 '해든이' 친모 징역 35년 확정",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-18T02:48:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547583"
+    }
+   ]
+  },
+  {
+   "keyword": "공정거래 자율준수 4년 연속",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 32,
+   "recent20": 3,
+   "press": 25,
+   "firstArticleAt": "2026-12-18T01:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,66 +107,34 @@
    ]
   },
   {
-   "keyword": "해든이 사건 친모 징역 35년",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 41,
-   "recent20": 7,
-   "press": 38,
-   "firstArticleAt": "2026-12-18T01:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "생후 133일 만에 학대 끝 숨진 '해든이'…친모 징역 35년 확정",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-18T02:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144628?sid=102"
-    },
-    {
-     "title": "무기징역서 감형된 '해든이' 친모, 대법서 징역 35년 확정",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-18T02:38:00.000Z",
-     "link": "https://www.ajunews.com/view/20261218112545615"
-    },
-    {
-     "title": "생후 4개월 아들 숨지게 한 '해든이 사건' 친모, 징역 35년 확정",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-18T02:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005457287?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "5호선 굽은다리역 이산화탄소",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 29,
-   "recent20": 10,
-   "press": 22,
+   "articles90": 33,
+   "recent20": 6,
+   "press": 24,
    "firstArticleAt": "2026-12-18T01:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 굽은다리역 이산화탄소 방출…한때 무정차 통과",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-18T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937609?sid=102"
+     "title": "서울 지하철 5호선 굽은다리역, 16분 만에 정상 운행 [종합]",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-18T02:48:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1323998"
     },
     {
-     "title": "5호선 굽은다리역 이산화탄소 방출…무정차 해제·정상 운행(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-18T02:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014392352?sid=102"
+     "title": "5호선 굽은다리역 이산화탄소 방출…열차 28분간 무정차",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-18T02:46:00.000Z",
+     "link": "https://www.ajunews.com/view/20261218114341653"
     },
     {
-     "title": "'이산화탄소 방출' 5호선 굽은다리역 한때 무정차 통과",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-18T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002448619?sid=102"
+     "title": "굽은다리역 이산화탄소 방출…5호선 정차 재개, 소화설비 안전기준은",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-18T02:46:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303911"
     }
    ]
   },
@@ -144,10 +144,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 4,
-   "press": 22,
-   "firstArticleAt": "2026-12-18T01:14:00.000Z",
+   "articles90": 18,
+   "recent20": 1,
+   "press": 18,
+   "firstArticleAt": "2026-12-18T01:24:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -177,13 +177,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 35,
+   "articles90": 34,
    "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-18T01:14:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-18T01:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "정점식 국민의힘 원내대표, 대법원장 탄핵안 기각촉구",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-18T02:44:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261218000632"
+    },
     {
      "title": "서울역 찾은 국힘…조희대 탄핵 기각·李대통령 재판 재개 촉구",
      "press": "kukinews.com",
@@ -195,12 +201,38 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-18T02:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014392337?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "모레노 감독 기자회견",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 66,
+   "recent20": 15,
+   "press": 7,
+   "firstArticleAt": "2026-12-18T02:07:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "소감 말하는 모레노 감독",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-18T02:51:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/001/0016507427"
     },
     {
-     "title": "국힘, 서울역서 나흘째 '탄핵 기각' 장외투쟁···\"李대통령 침묵은 비...",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-18T02:28:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157541"
+     "title": "\"韓 대표팀 기회 영광\" 한국에 집 알아보는 모레노 '정식 감독'...\"모두가...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-18T02:50:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/109/0005655002"
+    },
+    {
+     "title": "답변하는 모레노 축구 A대표팀 감독",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-18T02:44:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/003/0014392367"
     }
    ]
   },
@@ -239,9 +271,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1499,
-  "matched": 745,
-  "avgLeadMin": 919,
+  "flagged": 1487,
+  "matched": 742,
+  "avgLeadMin": 920,
   "recent": [
    {
     "keyword": "현대모비스 램프사업 물적분할",
