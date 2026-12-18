@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-17T23:52:10.911Z",
+ "builtAt": "2026-12-18T00:02:13.971Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,66 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "고려대 총회 탄핵 규탄",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 40,
-   "recent20": 13,
-   "press": 37,
-   "firstArticleAt": "2026-12-17T22:24:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "고려대, 조희대 탄핵 소추 규탄 '결의'…찬성 2천166표·반대 9표",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-17T23:50:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231378"
-    },
-    {
-     "title": "고려대생 2166명 \"대법원장 탄핵 규탄\", 대학가로 번진 탄핵 논쟁",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-17T23:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621216?sid=100"
-    },
-    {
-     "title": "[대학가 시국선언] 고려대 학생 2,201명 철야총회…98.4% 대법원장 탄핵...",
-     "press": "kor.theasian.asia",
-     "publishedAt": "2026-12-17T23:46:00.000Z",
-     "link": "http://kor.theasian.asia/archives/426156"
-    }
-   ]
-  },
-  {
    "keyword": "해군기지 방문 이재명 대통령",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 4,
-   "press": 20,
-   "firstArticleAt": "2026-12-17T22:24:00.000Z",
+   "articles90": 22,
+   "recent20": 8,
+   "press": 22,
+   "firstArticleAt": "2026-12-17T22:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령 \"페루 잠수함 사업 지원 아끼지 않을 것\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-17T23:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001542980?sid=100"
+     "title": "\"잠수함 공동 건조 지원\"…페루 대통령과 해군기지 방문",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-12-17T23:58:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56139"
     },
     {
-     "title": "李 대통령, 페루 정상외교서 K방산에 힘 실었다...HD현대·현대로템 수주...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-17T23:44:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=571998"
+     "title": "이 대통령, 페루 해군기지 찾아 \"잠수함 공동건조 지원\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-17T23:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411423?sid=100"
     },
     {
-     "title": "李, 페루 해군기지서 “잠수함 공동건조 지원…페루 곁 지키겠다”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-17T23:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892074?sid=100"
+     "title": "페루 해군기지 간 이 대통령 \"잠수함 공동 건조 지원\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-17T23:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983213?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "김혜경 여사 말하기 대회 참석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-17T22:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김혜경 여사, 페루 한국어 대회 참석…“문화는 양국 우정 잇는 든든한...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-17T23:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003065164?sid=100"
+    },
+    {
+     "title": "김혜경 여사 \"부에나스 따르데스\"…페루서 스페인어로 입 열자 박수 터...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-17T23:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001046610?sid=100"
+    },
+    {
+     "title": "김혜경 여사, 페루서 스페인어 인사…\"문화야말로 양국 잇는 다리\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-17T23:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411421?sid=100"
     }
    ]
   },
@@ -81,11 +81,17 @@
    ],
    "articles90": 7,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-17T22:28:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-17T23:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령 \"페루와 대한민국에 해양 안보는 중요 과제\" 정기선 \"잠수함 ...",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-17T23:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005457169?sid=100"
+    },
     {
      "title": "李 대통령, 페루 정상외교서 K방산에 힘 실었다...HD현대·현대로템 수주...",
      "press": "joongangenews.com",
@@ -97,52 +103,13 @@
      "press": "dt.co.kr",
      "publishedAt": "2026-12-17T23:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/029/0003065163?sid=100"
-    },
-    {
-     "title": "이재용 삼성전자 회장, 구직자·직장인이 꼽은 올해의 리더 1위",
-     "press": "beyondpost.co.kr",
-     "publishedAt": "2026-12-17T23:20:00.000Z",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=20261218081702948046a9e4dd7f_30"
-    }
-   ]
-  },
-  {
-   "keyword": "성남시 예산 삭감 반발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-17T22:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "성남시 “민생사업 예산 삭감 재검토해야”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-17T23:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004694172?sid=102"
-    },
-    {
-     "title": "성남시 “민생예산 317억 삭감 유감…청년기본소득과 연계해선 안 돼”",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-17T22:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858083?sid=102"
-    },
-    {
-     "title": "성남시, 민생예산 317억 삭감에 강력 반발…“시민 이익이 최우선”",
-     "press": "beyondpost.co.kr",
-     "publishedAt": "2026-12-17T22:26:00.000Z",
-     "link": "http://www.beyondpost.co.kr/view.php?ud=2026121807155886824c878f8fa1_30"
     }
    ]
   },
   {
    "keyword": "비서",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
@@ -174,9 +141,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1488,
-  "matched": 733,
-  "avgLeadMin": 918,
+  "flagged": 1485,
+  "matched": 731,
+  "avgLeadMin": 921,
   "recent": [
    {
     "keyword": "샤이니 종현 9주기",
