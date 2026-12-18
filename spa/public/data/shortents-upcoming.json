@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T05:38:09.966Z",
+ "builtAt": "2026-12-18T05:48:28.022Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,67 +11,98 @@
  "measured": 18,
  "candidates": [
   {
-   "keyword": "이재명 대통령 페루 방문",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 71,
-   "recent20": 14,
-   "press": 54,
-   "firstArticleAt": "2026-12-18T04:15:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "고려아연, 페루 SIMSA와 장기 아연정광 공급계약 체결",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-18T05:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005457365?sid=101"
-    },
-    {
-     "title": "최윤범 고려아연 회장, 李 대통령 페루 순방 합류…\"16년 투자 결실 눈앞...",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-18T05:30:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907313"
-    },
-    {
-     "title": "이 대통령, 페루 일정 마치고 다시 미국으로…내일 한미정상회담",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-18T05:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983264?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "SK하이닉스 용인 클러스터 방류수 관리",
+   "keyword": "SK하이닉스 용인 클러스터 강화",
    "sources": [
     "nate"
    ],
-   "articles90": 60,
-   "recent20": 8,
-   "press": 53,
+   "articles90": 64,
+   "recent20": 10,
+   "press": 57,
    "firstArticleAt": "2026-12-18T04:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "SK하이닉스, 정부와 '용인 클러스터' 방류수 상생협력 강화",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-18T05:36:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1437042"
+     "title": "김보라 안성시장, SK하이닉스 방류수 추가 협약…“농업용수·농지 끝까...",
+     "press": "beyondpost.co.kr",
+     "publishedAt": "2026-12-18T05:44:00.000Z",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=202612181432029034c878f8fa1_30"
     },
     {
-     "title": "SK하이닉스 \"용인공장 방류수, 고삼저수지 우회배출\"",
-     "press": "newslock.co.kr",
-     "publishedAt": "2026-12-18T05:34:00.000Z",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142965"
+     "title": "SK하이닉스, 용인 반도체 방류수 관리 강화…안성 농업환경 보호",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-18T05:44:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896088"
     },
     {
-     "title": "SK하이닉스, 용인 팹 방류수 관리 강화···수생태계 연구센터 신설",
-     "press": "whitepaper.co.kr",
-     "publishedAt": "2026-12-18T05:34:00.000Z",
-     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269887"
+     "title": "용인 반도체 공장 방류수 ‘따로 배출’…우회관로 만든다",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-18T05:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003710296?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 대통령 페루 방문",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 67,
+   "recent20": 11,
+   "press": 54,
+   "firstArticleAt": "2026-12-18T04:19:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'K-치안'에 반한 '페루' ... \"기술을 사회의 도구로 쓰는 법, 한국서 배...",
+     "press": "ttlnews.com",
+     "publishedAt": "2026-12-18T05:44:00.000Z",
+     "link": "http://www.ttlnews.com/news/articleView.html?idxno=3173838"
+    },
+    {
+     "title": "페루 리마 역사지구 찾은 李대통령 부부, 알파카 인형 구입하고 '잉카 ...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-18T05:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858405?sid=100"
+    },
+    {
+     "title": "한국, 중남미 5대 핵심 시장 페루와 조선산업 협력 강화",
+     "press": "korea.kr",
+     "publishedAt": "2026-12-18T05:39:00.000Z",
+     "link": "https://www.korea.kr/news/policyNewsView.do?newsId=148978312&call_from=naver_news"
+    }
+   ]
+  },
+  {
+   "keyword": "토지거래허가구역 연장",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 58,
+   "recent20": 27,
+   "press": 52,
+   "firstArticleAt": "2026-12-18T05:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울 25개 자치구·경기 12개 지역 토허구역 6개월 연장",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-18T05:46:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=409086"
+    },
+    {
+     "title": "서울 전역·경기 12곳 토지거래허가구역 6개월 연장…규제지역도 유지",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-18T05:46:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324750&inflow=N"
+    },
+    {
+     "title": "서울 전역·경기 12곳 토허제 6개월 연장…투기과열지구·조정대상지역...",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-12-18T05:46:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065591453838139"
     }
    ]
   },
@@ -81,111 +112,147 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 62,
-   "recent20": 21,
-   "press": 42,
-   "firstArticleAt": "2026-12-18T04:11:00.000Z",
+   "articles90": 56,
+   "recent20": 18,
+   "press": 41,
+   "firstArticleAt": "2026-12-18T04:26:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "대학생들 \"탄핵 기각되면 어떤 책임\"…與, 폄하 발언 사과",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-18T05:34:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2662750"
-    },
-    {
-     "title": "진보당, 국힘 유성구의원에 \"조희대, 내란앞 헌법지켰나?\"",
-     "press": "dtnews24.com",
-     "publishedAt": "2026-12-18T05:34:00.000Z",
-     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818700"
+     "title": "고려대 학생총회, 대법원장 탄핵 규탄 결의",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-18T05:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009353210?sid=102"
     },
     {
      "title": "고려대 학생총회, 밤샘 논의 통해 대법원장 탄핵 규탄 결의",
      "press": "news1.kr",
-     "publishedAt": "2026-12-18T05:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009353189?sid=102"
+     "publishedAt": "2026-12-18T05:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009353207?sid=102"
+    },
+    {
+     "title": "'조희대 탄핵 규탄' 대학가 집단행동 확산 조짐…16개大 총학도 나서",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-18T05:38:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261218000414"
     }
    ]
   },
   {
-   "keyword": "대동 회생절차 개시 신청",
+   "keyword": "서울 경기 토허구역 연장",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 44,
-   "recent20": 12,
-   "press": 38,
-   "firstArticleAt": "2026-12-18T04:10:00.000Z",
+   "articles90": 42,
+   "recent20": 22,
+   "press": 39,
+   "firstArticleAt": "2026-12-18T05:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대동, 서울회생법원에 회생절차 신청…주식 거래 정지",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-18T05:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144663?sid=101"
+     "title": "서울 25개 자치구·경기 12개 지역 토허구역 6개월 연장",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-18T05:46:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=409086"
     },
     {
-     "title": "대동, 회생절차 개시 신청…\"경영 정상화 방안 모색\"",
+     "title": "서울 전역·경기 12곳 토허구역 6개월 연장…규제지역도 유지(종합)",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-18T05:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006427669?sid=101"
+    },
+    {
+     "title": "서울 전역·경기 12곳 토허제 일단 6개월 연장... 내년 하반기 해제 지역...",
+     "press": "lawtv.kr",
+     "publishedAt": "2026-12-18T05:46:00.000Z",
+     "link": "https://www.lawtv.kr/news/articleView.html?idxno=61769"
+    }
+   ]
+  },
+  {
+   "keyword": "대동, 회생절차 신청",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 45,
+   "recent20": 8,
+   "press": 39,
+   "firstArticleAt": "2026-12-18T04:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대동, 563억 유증 철회하고 회생 신청…M&A 새 국면",
+     "press": "bloter.net",
+     "publishedAt": "2026-12-18T05:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/293/0000095046?sid=101"
+    },
+    {
+     "title": "대동, 회생절차 개시 및 ARS 신청에 대한 입장 발표",
+     "press": "newsam.co.kr",
+     "publishedAt": "2026-12-18T05:44:00.000Z",
+     "link": "https://www.newsam.co.kr/news/article.html?no=44755"
+    },
+    {
+     "title": "대동, 563억 유상증자 철회…회생절차 신청",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-18T05:38:00.000Z",
+     "link": "https://www.naeil.com/news/read/612954?ref=naver"
+    }
+   ]
+  },
+  {
+   "keyword": "홍창기 보상 박민 지명",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 24,
+   "recent20": 7,
+   "press": 23,
+   "firstArticleAt": "2026-12-18T05:00:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "프로야구 LG, 홍창기 보상선수로 KIA 박민 영입",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-18T05:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937672?sid=101"
+     "publishedAt": "2026-12-18T05:43:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/422/0000937675"
     },
     {
-     "title": "대동, 기업회생절차 신청…농기계 사업 유지·경영 정상화 추진",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-18T05:34:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032870"
-    }
-   ]
-  },
-  {
-   "keyword": "토지거래허가구역 연장",
-   "sources": [
-    "signal.bz",
-    "daum"
-   ],
-   "articles90": 40,
-   "recent20": 19,
-   "press": 36,
-   "firstArticleAt": "2026-12-18T05:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울 전역·경기 12개 지역 토허제 유지…6개월 연장",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-18T05:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001168449?sid=101"
+     "title": "[인터뷰] \"처음에? 벙쪘죠\" KIA 1R 유망주의 마지막 인사, 홍창기 대신 ...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-18T05:39:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/076/0004476282"
     },
     {
-     "title": "서울 전역·경기 12개 지역 토허구역 6개월 연장",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-18T05:36:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032908"
-    },
-    {
-     "title": "[속보] 서울 전역·경기 12곳 토지거래허가구역 지정 6개월 연장",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-18T05:36:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1437043"
+     "title": "LG 트윈스, 홍창기 FA 보상선수로 박민 영입…KIA 출신 만능 내야수 품었...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-18T05:38:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852850"
     }
    ]
   },
   {
    "keyword": "모레노 정식 감독 취임",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 26,
+   "articles90": 23,
    "recent20": 3,
-   "press": 23,
-   "firstArticleAt": "2026-12-18T04:13:00.000Z",
+   "press": 21,
+   "firstArticleAt": "2026-12-18T04:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "모레노 정식 감독, 손흥민 주장 체제 유지…1년 뒤까지는 확언 못 한다...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-18T05:38:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1184428"
+    },
     {
      "title": "“손흥민 계속 주장”…모레노, 정식 사령탑 첫 메시지는 ‘연속성’",
      "press": "thepowernews.co.kr",
@@ -193,113 +260,42 @@
      "link": "https://www.thepowernews.co.kr/view.php?ud=202612181433396131de3f0aa1be_7"
     },
     {
-     "title": "1년 정식감독 모레노 “압도하는 축구할 것”…“손흥민이 내 팀의 주장...",
+     "title": "1년 정식 감독 모레노 “압도하는 축구하겠다…손흥민이 팀 주장”",
      "press": "hani.co.kr",
      "publishedAt": "2026-12-18T05:34:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/028/0002837519"
-    },
-    {
-     "title": "[442.live] '나이는 중요하지 않아!' 모레노의 선수 선발 기준, \"오직 경...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-18T05:25:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/411/0000091568"
-    }
-   ]
-  },
-  {
-   "keyword": "AI 기본법 개정",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-18T04:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "AI기본법 손질…병원·은행·채용기업 'AI 활용' 알려야",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-18T05:28:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003727"
-    },
-    {
-     "title": "AI 일상화에 보안체계 대수술…기업 책임 강화·해킹 처벌 두 배로",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-18T05:28:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896062"
-    },
-    {
-     "title": "유튜버도 딥페이크 올리면 AI 생성 표시…정부, 기본법 개정 추진",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-18T05:11:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095009"
     }
    ]
   },
   {
    "keyword": "탄소제거 산업 성장",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-18T04:10:00.000Z",
+   "articles90": 19,
+   "recent20": 5,
+   "press": 19,
+   "firstArticleAt": "2026-12-18T04:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "SK하이닉스, 정부와 '탄소제거 생태계' 마중물 놓는다…기후테크 초기 ...",
-     "press": "opinionnews.co.kr",
-     "publishedAt": "2026-12-18T05:24:00.000Z",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148575"
+     "title": "기획처-SK하이닉스, 탄소제거 산업 육성 협력",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-18T05:44:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125822"
     },
     {
-     "title": "SK하이닉스-기획처, '탄소제거 산업 육성' 업무협약 체결",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-18T05:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001276704?sid=101"
+     "title": "SK하이닉스·기획예산처, 탄소제거 산업 육성 협약 체결…미래 탄소감축...",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-18T05:44:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157577"
     },
     {
-     "title": "SK하이닉스, 기획예산처와 탄소제거 산업 육성...'환경성과 크레딧' 확대",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-18T05:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621418?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "해든이",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-12-18T04:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "생후 4개월 '해든이' 학대살해 친모 징역 35년 확정...친부도 실형",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-18T05:35:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=327426"
-    },
-    {
-     "title": "'해든이 사건' 친모 징역 35년 확정...1심 무기징역서 감형된 형 유지",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-18T05:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621427?sid=102"
-    },
-    {
-     "title": "생후 4개월 영아 학대살해 '해든이 사건' 친모 징역 35년 확정",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-18T05:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937662?sid=102"
+     "title": "SK하이닉스, 기획예산처와 탄소제거 기술 기업 육성 협력",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-18T05:42:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=2026121814335826459817d053b9_12"
     }
    ]
   },
@@ -309,7 +305,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-18T04:29:00.000Z",
    "exclusive": false,
@@ -334,77 +330,13 @@
      "link": "https://n.news.naver.com/mnews/article/011/0004694297?sid=101"
     }
    ]
-  },
-  {
-   "keyword": "고대생 결의안",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T04:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "진중권 \"민주주의 고대생처럼\"…조갑제 \"4·19 전야 같다\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-18T05:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658282?sid=102"
-    },
-    {
-     "title": "野 서울역서 ‘曺 탄핵’ 비판…고대 결의안엔 일제히 ‘환영’",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-18T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002738973?sid=100"
-    },
-    {
-     "title": "박지원, 김민석 면전에 \"고대생 감동적 회의 후 탄핵 반대 결의...우린 ...",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-18T04:26:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328590/?sc=Naver"
-    }
-   ]
-  },
-  {
-   "keyword": "다비오",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T04:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[특징주] 외국인 삼성중공업·기관 한화생명 순매수…다비오·한국전력...",
-     "press": "newstnt.com",
-     "publishedAt": "2026-12-18T04:56:00.000Z",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=734901"
-    },
-    {
-     "title": "다비오, 공모가 1만원에서 장중 2만7050원…코스닥 첫날 거래대금 1조원...",
-     "press": "job-post.co.kr",
-     "publishedAt": "2026-12-18T04:34:00.000Z",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246401"
-    },
-    {
-     "title": "[ET특징주] 다비오, 코스닥 입성 첫날 172% 급등",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-18T04:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003498555?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1484,
-  "matched": 736,
-  "avgLeadMin": 872,
+  "flagged": 1481,
+  "matched": 733,
+  "avgLeadMin": 871,
   "recent": [
    {
     "keyword": "영국 기준금리 동결",
