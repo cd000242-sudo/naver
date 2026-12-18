@@ -1,6 +1,7 @@
 import {useEffect,useMemo,useRef,useState} from 'react';
-import {articleMatches,citationPlan,evidence,localStamp,naverSearch,readCitations,type Citation} from '../../lib/citationBoard';
+import {articleMatches,categoryProfile,citationPlan,evidence,localStamp,naverSearch,readCitations,type Citation} from '../../lib/citationBoard';
 import {canonicalPostUrl} from '../../lib/dailyProof';
+import {bodySummary,insightsFor} from '../../lib/citationInsights';
 import './AiBriefingTab.css';
 
 type Actions={onAnalyze?:(q:string)=>void;onPlan?:(q:string)=>void};
@@ -10,9 +11,25 @@ const fmt=(n:number)=>n.toLocaleString('ko-KR');
 const filters=[
     ['all','전체 후보',(_r:Citation)=>true],
     ['blogs','블로그 인용',(r:Citation)=>r.fresh&&r.blogs>0],
+    ['analysis','본문 분석',(r:Citation)=>r.fresh&&r.sources.some(s=>!!s.body)],
     ['repeat','여러 날 관측',(r:Citation)=>r.fresh&&r.blogs>0&&r.days>1],
     ['check','재확인 필요',(r:Citation)=>!r.fresh||!r.blogs||!r.matchTitles],
 ] as const;
+
+function Analysis({row:r}:{row:Citation}){
+    const {read,outline,features,hypothesis}=insightsFor(r.sources,r.keyword);
+    if(!r.blogs)return null;
+    return <section className="ab-guide ab-study">
+        <h4>어디에 인용됐고, 무엇을 배울까?</h4>
+        <p className="ab-muted">출처 번호로 연결한 답변 항목 · 블로그 한 글이 여러 항목에 인용될 수 있습니다.</p>
+        <p>{outline||'세부 인용 위치 미확인'}</p>
+        <strong>본문 분석 {read}건 / 블로그 출처 {r.blogs}건</strong>
+        {read>0?<><p>편집 가설　{hypothesis}</p>
+            {features.map(f=><p className="ab-pattern" key={f.id}><b>{f.label} {f.n}/{read}</b>{f.action}</p>)}
+            <p className="ab-muted">확인한 글의 표현과 구성에서 얻은 가설입니다. 네이버의 선정 사유나 필수 조건은 확인할 수 없습니다.</p></>:
+            <p>본문 미확인 · 원문을 열어 답변이 연결된 부분과 조건을 먼저 대조하세요.</p>}
+    </section>;
+}
 
 function Sources({row:r}:{row:Citation}){
     return <section className="ab-sources">
@@ -24,6 +41,10 @@ function Sources({row:r}:{row:Citation}){
         {!r.fresh&&<p className="ab-alert">최근 유효한 관측이 없습니다. 이전 기록은 현재 인용 여부를 뜻하지 않습니다.</p>}
         {r.sources.length>0?<ol>{r.sources.map((p,i)=><li key={p.url}>
             <a href={p.url} {...external}><span>{i+1}</span>{p.title} ↗</a>
+            {p.blog&&<div className="ab-ref">
+                {p.sections.length>0&&<p>인용 위치　{p.sections.join(' · ')}</p>}
+                <small>{p.body?bodySummary(p.body)+' · '+localStamp(Date.parse(p.body.measuredAt)).slice(5,10)+' 측정':'본문 미확인'}</small>
+            </div>}
         </li>)}</ol>:<p>{r.status==='present'?'브리핑은 보였지만 검증할 수 있는 네이버 문서 주소를 찾지 못했습니다.':'확인 가능한 인용 링크가 없습니다. 검색 화면에서 다시 확인하세요.'}</p>}
         {r.blogs>0&&!r.matchTitles&&<p className="ab-alert">제목에서 검색어와 겹치는 단어가 적습니다. 같은 주제인지 먼저 살펴보세요.</p>}
         {r.history.length>0&&<details>
@@ -34,8 +55,8 @@ function Sources({row:r}:{row:Citation}){
     </section>;
 }
 
-function Writing({row:r,onAnalyze,onPlan}:Actions&{row:Citation}){
-    const {angle:a,gap,text}=citationPlan(r);
+function Writing({row:r,rows,onAnalyze,onPlan}:Actions&{row:Citation;rows:Citation[]}){
+    const {angle:a,gap,text}=citationPlan(r,rows);
     const [open,toggle]=useState(false);
     const [message,report]=useState('');
     async function copy(){
@@ -54,6 +75,7 @@ function Writing({row:r,onAnalyze,onPlan}:Actions&{row:Citation}){
         </div>
         {message&&<p role="status">{message}</p>}
         {open&&<textarea readOnly rows={10} value={text} onFocus={e=>e.target.select()} aria-label="AI 브리핑 작성 지시문"/>}
+        <Analysis row={r}/>
         <Sources row={r}/>
         <section className="ab-guide">
             <h4>요약을 읽고도 원문을 열 이유</h4>
@@ -90,12 +112,18 @@ export function BriefingView({rows,now,onAnalyze,onPlan}:ViewProps){
     const [group,pick]=useState(0);
     const [selection,select]=useState('');
     const pane=useRef<HTMLDivElement>(null), search=useRef<HTMLInputElement>(null);
-    const counts=filters.map(([, ,test])=>rows.filter(test).length);
+    const [category,setCategory]=useState('');
+    const topics=useMemo(()=>[...new Set(rows.map(r=>r.topic))].sort((a,b)=>a.localeCompare(b,'ko'))
+        .map(t=>categoryProfile(rows,t)),[rows]);
+    const profile=topics.find(p=>p.topic===category);
+    function changeTopic(t:string){setCategory(t);setQuery('');pick(0);select('');}
+    const scope=rows.filter(r=>!category||r.topic===category);
+    const counts=filters.map(([, ,test])=>scope.filter(test).length);
     const normalized=(s:string)=>s.toLowerCase().replace(/\s/g,'');
-    const visible=rows.filter(filters[group][2]).filter(r=>normalized(r.keyword+' '+r.topic).includes(normalized(query)));
+    const visible=scope.filter(filters[group][2]).filter(r=>normalized(r.keyword+' '+r.topic).includes(normalized(query)));
     const active=visible.find(r=>r.keyword===selection)||visible[0];
     function choose(r:Citation,reset=false){
-        if(reset){pick(0);setQuery('');}
+        if(reset){pick(0);setQuery('');setCategory('');}
         select(r.keyword);
         requestAnimationFrame(()=>{
             if(!pane.current)return;
@@ -110,14 +138,32 @@ export function BriefingView({rows,now,onAnalyze,onPlan}:ViewProps){
         <h2>AI 브리핑 인용 키워드</h2>
         <p>블로그가 실제 출처로 쓰인 검색어를 고르고, 독자가 원문에서만 얻을 수 있는 자료를 기획하세요.</p>
         {now-newest>48*3600000&&<p className="ab-alert">최근 48시간의 자료를 확인할 수 없습니다. 이전 기록만 표시합니다.</p>}
+        <div className="ab-category">
+            <label>카테고리 <select value={category} onChange={e=>changeTopic(e.target.value)}>
+                <option value="">전체 {topics.length}개 분야 · {rows.length}개 후보</option>
+                {topics.map(p=><option key={p.topic} value={p.topic}>{p.topic} · 후보 {p.count} / 블로그 인용 {p.cited}</option>)}
+            </select></label>
+            <p className="ab-muted">1시간 간격으로 최대 16개씩 순환 점검 · 전체 최소 {Math.ceil(rows.length/16)}시간<br/>수집 지연이나 검색 결과 변경으로 더 걸릴 수 있습니다.</p>
+        </div>
+        <details className="ab-compare">
+            <summary>카테고리별 인용 현황 한눈에 보기</summary>
+            <p className="ab-muted">블로그 인용 검색어 / 후보 수 · 원문은 분야별로 중복을 제외했습니다.</p>
+            <div>{topics.map(p=><button key={p.topic} type="button" aria-pressed={category===p.topic} onClick={e=>{
+                changeTopic(p.topic);
+                const details=e.currentTarget.closest('details');
+                if(details){details.open=false;details.querySelector('summary')?.focus();}
+            }}><b>{p.topic}</b><span>{p.cited} / {p.count} · 원문 {p.read}건</span></button>)}</div>
+        </details>
+        {profile&&<p className="ab-profile" role="status">{profile.summary}</p>}
         <div className="ab-filters">{filters.map(([key,label],i)=>
             <button key={key} type="button" aria-pressed={group===i} onClick={()=>{pick(i);select('');}}>{label}<b>{counts[i]}</b></button>)}
         </div>
         <details className="ab-info">
             <summary>선정 기준과 한계 보기</summary>
-            <p>기존 검색 화면에서 브리핑을 본 키워드 중 생활 질문과 비교·신청형 후보를 다시 확인합니다. 전체 네이버 검색어의 비율을 대표하지 않습니다.</p>
+            <p>기존 브리핑 관측 자료와 주제별 추천 키워드의 실측 검색어에서 후보를 고릅니다. 카테고리를 선택하면 해당 분야의 집계로 바뀝니다. 한 키워드는 여러 항목에 집계될 수 있습니다. 전체 네이버 검색어의 비율을 대표하지 않습니다.</p>
             <p>공개 PC 통합검색에서 AI 답변의 출처 번호와 주소가 맞는 네이버 공개 문서만 표시합니다. 외부 웹사이트 등은 빠질 수 있습니다. 최근 48시간에 읽은 기록 중 재점검에 실패하지 않은 경우만 최근 집계에 넣습니다.</p>
             <p>제목 관련성, 여러 날의 관측, 서로 다른 블로그 수, 이전 월검색량 순으로 살핍니다. 재확인 필요에는 제목과 검색어의 일치가 약한 경우도 포함됩니다. 인용 확률이나 수익 예측치는 제공하지 않습니다.</p>
+            <p>공개 본문은 최근 7일 이내에 확인된 글만 분석합니다. 글자 수는 본문 문단 기준이며 표 안의 글, 제목, 인용구와 캡션은 제외합니다. 공식 자료 언급 등은 글에 나타난 표현을 센 결과입니다. 출처의 진위와 규정은 별도로 확인하세요.</p>
             <a href="https://help.naver.com/service/5626/contents/24120" {...external}>네이버의 AI 브리핑 출처 안내 ↗</a>
         </details>
         <details className="ab-info">
@@ -140,10 +186,10 @@ export function BriefingView({rows,now,onAnalyze,onPlan}:ViewProps){
                 </div>
             </div>
             <div className="ab-pane" tabIndex={-1} ref={pane}>
-                {active?<Writing key={active.keyword+active.checked} row={active} onAnalyze={onAnalyze} onPlan={onPlan}/>:
-                    <div className="ab-blank"><h4>{group===2&&!query?'다른 날의 관측이 더 필요합니다.':'조건에 맞는 검색어가 없습니다.'}</h4>
-                        <p>{group===2?'서로 다른 날에 블로그 출처가 확인되면 이 목록에 표시합니다.':'수집되지 않은 검색어의 인용 여부는 단정할 수 없습니다.'}</p>
-                        <button type="button" onClick={()=>{pick(0);setQuery('');}}>전체 후보 보기</button>
+                {active?<Writing key={active.keyword+active.checked} row={active} rows={rows} onAnalyze={onAnalyze} onPlan={onPlan}/>:
+                    <div className="ab-blank"><h4>{filters[group][0]==='repeat'&&!query?'다른 날의 관측이 더 필요합니다.':'조건에 맞는 검색어가 없습니다.'}</h4>
+                        <p>{filters[group][0]==='repeat'?'서로 다른 날에 블로그 출처가 확인되면 이 목록에 표시합니다.':'수집되지 않은 검색어의 인용 여부는 단정할 수 없습니다.'}</p>
+                        <button type="button" onClick={()=>{pick(0);setQuery('');setCategory('');}}>전체 후보 보기</button>
                         {!!query.trim()&&<a href={naverSearch(query.trim())} {...external}>네이버 검색 ↗</a>}
                     </div>}
                 {active&&<button type="button" className="ab-return" onClick={()=>{search.current?.focus({preventScroll:true});search.current?.scrollIntoView({block:'center'});}}>검색어 목록으로</button>}

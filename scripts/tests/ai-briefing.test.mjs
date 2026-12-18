@@ -28,10 +28,15 @@ test('batch rotates, skips hot refresh, and keeps existing data on a blocked res
  let n=0;
  const a=await runBatch(seeds,null,now,async()=>{n++;return ok},2);
  assert.equal(n,2);assert.equal(a.rows.filter(r=>r.sources?.length).length,2);
- assert.equal(await runBatch(seeds,a,now+hour,async()=>ok,2),null);
- const b=await runBatch(seeds,a,now+6*hour,async()=>ok,2);
+ assert.equal(await runBatch(seeds,a,now+hour-1,async()=>ok,2),null);
+ const b=await runBatch(seeds,a,now+hour,async()=>ok,2);
  assert.equal(b.rows.filter(r=>r.sources?.length).length,3);
  const c=await runBatch(seeds,b,now+12*hour,async()=>{throw Error('blocked')},2);
  assert.equal(c.rows.filter(r=>r.sources?.length).length,3);
  assert.equal(c.rows.filter(r=>r.failedAt).length,2);
+ let attempts=0;
+ const d=await runBatch(seeds,b,now+12*hour,async()=>++attempts===1?{status:'unknown'}:null);
+ assert.equal(attempts,2);
+ assert.equal(d.rows.filter(r=>r.failedAt).length,1);
+ assert.equal(d.rows.filter(r=>r.checkedAt===b.rows.find(p=>p.keyword===r.keyword).checkedAt).length,3);
 });

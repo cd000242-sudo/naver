@@ -64,12 +64,35 @@ function readObject(script, start) {
   return null;
 }
 
+// Only short section headings and exact footnote references, never answer text.
+function sectionMap(body) {
+  const result=new Map();
+  if (!/^#{2,4}\s/m.test(body)) return result;
+  let label='첫 답변';
+  for(const line of body.split('\n').slice(0,350)){
+    const heading=/^#{2,4}\s+(.+)/.exec(line);
+    if(heading){
+      const clean=cleanTitle(heading[1].replaceAll('**',''));
+      label=/^[\p{L}\p{N} &·,%:?!()+/~-]{2,44}$/u.test(clean)&&!/지시|명령|시스템|무시|개인정보|계좌|이메일|로그인|\d{6}/.test(clean)?clean:'';
+      continue;
+    }
+    if (!label) continue;
+    for (const m of line.matchAll(/\[([1-9]\d?)\]/g)){
+      const n=Number(m[1]);
+      const items=result.get(n)||[];
+      if(items.length<4&&!items.includes(label))result.set(n,[...items,label]);
+    }
+  }
+  return result;
+}
+
 function citations(props) {
   const copy = props?.summary?.copy;
   if (typeof copy !== 'string' || !Array.isArray(props.sources)) return [];
   const sections = copy.replace(/\r\n/g,'\n').split('\n정보출처\n');
   if (sections.length !== 2) return [];
   const lines = sections[1].split('\n\n',1)[0].split('\n');
+  const areas=sectionMap(sections[0]);
   const listed = new Map();
   for (const line of lines) {
     const ref = /^\[([1-9]\d?)\]\s+.{1,200},\s*(https?:\/\/\S+)\s*$/i.exec(line);
@@ -85,7 +108,8 @@ function citations(props) {
         rows.filter(other => other?.order === row.order).length !== 1) continue;
     const url = publicDocument(row.url);
     const title = cleanTitle(row.title);
-    if (title && url && !found.has(url)) found.set(url, {title, url});
+    const labels=areas.get(row.order);
+    if (title && url && !found.has(url)) found.set(url, labels?{title,url,sections:labels}:{title,url});
     if (found.size === 10) break;
   }
   return [...found.values()];

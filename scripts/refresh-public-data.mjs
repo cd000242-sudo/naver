@@ -1518,15 +1518,13 @@ async function main() {
     : 'direct collection only (Bright Data recovery disabled)');
   console.log('='.repeat(66));
 
+  // The independent hourly sample shares the existing scheduler, not its other collectors' time budget.
+  const briefing = import('./ai-briefing.mjs').then(m=>m.refreshBriefing()).catch(error=>{
+    console.warn('AI 브리핑 이전 자료 유지', error?.name || 'refresh error');
+  });
   await refreshSourceSignals();
   await refreshHomeNotices();
-  // A small rotation of public searches, independent of the general snapshot.
-  try {
-    const {refreshBriefing}=await import('./ai-briefing.mjs');
-    await refreshBriefing();
-  } catch (error) {
-    console.warn('AI 브리핑 이전 자료 유지', error?.name || 'refresh error');
-  }
+  await briefing;
 
   console.log(report.join('\n'));
   console.log('-'.repeat(66));

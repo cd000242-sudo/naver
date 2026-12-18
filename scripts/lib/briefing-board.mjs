@@ -40,8 +40,8 @@ export function observe(prev,result,now){
  return {status:result.status,checkedAt:at,sources,history:[...before,sample].slice(-30)};
 }
 
-export async function runBatch(seeds,prior,now,fetchOne,limit=10){
- if(!seeds.length||now-Date.parse(prior?.attemptedAt)<5*hour)return null;
+export async function runBatch(seeds,prior,now,fetchOne,limit=16){
+ if(!seeds.length||now-Date.parse(prior?.attemptedAt)<hour)return null;
  const old=new Map((prior?.rows??[]).map(r=>[r.keyword,r]));
  const last=k=>Date.parse(old.get(k)?.failedAt||old.get(k)?.checkedAt)||0;
  const batch=[...seeds].sort((a,b)=>last(a.keyword)-last(b.keyword)).slice(0,limit);
@@ -49,6 +49,7 @@ export async function runBatch(seeds,prior,now,fetchOne,limit=10){
  for(const {keyword} of batch){
   let result;
   try{result=await fetchOne(keyword);}catch{result={status:'unknown'};}
+  if(result===null)break;
   updates.set(keyword,observe(old.get(keyword),result,now));
  }
  const rows=seeds.map(s=>({...updates.get(s.keyword)||old.get(s.keyword),...s}));

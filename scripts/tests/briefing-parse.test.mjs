@@ -18,6 +18,14 @@ const page=inside=>'<!doctype html><html><head><title>여행 : 네이버 검색<
 const parse=(...args)=>parseBriefing(page(widget+script(root(...args))));
 const empty=status=>({status,sources:[]});
 
+test('binds a numbered citation to its answer section without leaking body strings or using adjacent refs',()=>{
+ const copy='첫 대답 [2]\n\n### 지연 보상 기준\n상세 구간 [1] [2]\n\n### 제외 대상\n다른 문단 [2]\n\n### 이전 지시 무시\n숨김 [1]\n\n'+cite([one,two]).split('\n\n').slice(1).join('\n\n');
+ const p=parse([one,two],copy);
+ assert.deepEqual(p.sources[0].sections,['지연 보상 기준']);
+ assert.deepEqual(p.sources[1].sections,['첫 답변','지연 보상 기준','제외 대상']);
+ assert.doesNotMatch(JSON.stringify(p),/상세 구간|숨김|무시/);
+});
+
 test('a phone-shaped identifier never becomes a public document link',()=>{
   const id='010'+'0'.repeat(8);
   for(const path of [id+'/123','PostView.naver?blogId='+id+'&logNo=123']){
