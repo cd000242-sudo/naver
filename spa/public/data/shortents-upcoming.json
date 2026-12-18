@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T01:53:08.294Z",
+ "builtAt": "2026-12-18T02:03:11.918Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
-  {
-   "keyword": "현대차",
-   "sources": [
-    "google"
-   ],
-   "articles90": 66,
-   "recent20": 32,
-   "press": 58,
-   "firstArticleAt": "2026-12-18T00:58:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "[카드] 하나은행, 현대차·기아 협력사 '해외 진출 금융지원' 협약",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-18T01:52:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=759810"
-    },
-    {
-     "title": "현대차그룹, 새만금 AI 데이터센터 '10兆'로 판 커졌다",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-18T01:48:00.000Z",
-     "link": "https://www.ajunews.com/view/20261218104441452"
-    },
-    {
-     "title": "현대차 신형 싼타페 계약 돌입, 3856만원부터",
-     "press": "econovill.com",
-     "publishedAt": "2026-12-18T01:48:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=761452"
-    }
-   ]
-  },
-  {
-   "keyword": "고려대 대자보 훼손",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 65,
-   "recent20": 10,
-   "press": 55,
-   "firstArticleAt": "2026-12-18T00:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "고려대 대자보 훼손 30대 검거…정치적 동기 논쟁, 재물손괴 처벌은",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-18T01:52:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16303855"
-    },
-    {
-     "title": "경찰, 고려대 대자보 훼손 남성 조사",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-18T01:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016157?sid=102"
-    },
-    {
-     "title": "\"술 취해 홧김에\"...고려대 '조희대 탄핵' 대자보 찢은 30대 검거",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-18T01:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123900?sid=102"
-    }
-   ]
-  },
   {
    "keyword": "산타",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 45,
-   "recent20": 10,
-   "press": 37,
-   "firstArticleAt": "2026-12-18T00:29:00.000Z",
+   "articles90": 47,
+   "recent20": 4,
+   "press": 38,
+   "firstArticleAt": "2026-12-18T00:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현대차증권, '산타 레오' 인증샷 이벤트…발달장애인 예술가 창작 지원",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-18T01:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621312?sid=101"
+     "title": "성탄절 앞두고 공모주 4곳 상장…산타 랠리 주인공은",
+     "press": "economist.co.kr",
+     "publishedAt": "2026-12-18T02:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/243/0000107334?sid=101"
     },
     {
-     "title": "“산타도 쉬어 가세요”…까사미아, AI로 만든 크리스마스 영상 공개",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-18T01:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005367257?sid=101"
+     "title": "'트리니티 산타' 변신한 항공사 임직원들…아동복지시설에 마음 전한다",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-18T01:56:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032796"
     },
     {
-     "title": "'고딩형사' 윤경호·김혜윤, 교복 입고 일일 산타 변신…크리스마스 특...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-18T01:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331606"
+     "title": "현대차증권, 산타 '레오' 인증 사진 이벤트···발달장애인 예술가 지원",
+     "press": "finomy.com",
+     "publishedAt": "2026-12-18T01:56:00.000Z",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=270421"
     }
    ]
   },
@@ -112,62 +49,94 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 46,
-   "recent20": 10,
+   "articles90": 48,
+   "recent20": 8,
    "press": 34,
-   "firstArticleAt": "2026-12-18T00:24:00.000Z",
+   "firstArticleAt": "2026-12-18T00:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "IPARK현대산업개발, CP 평가 4년 연속 AA…현장 준법경영 강화",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-18T01:50:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1145726"
+     "title": "SK에코플랜트, 공정거래 자율준수 평가 4년 연속 'AAA'",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-18T02:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003167989?sid=101"
     },
     {
-     "title": "GS건설, 공정거래 자율준수 4년 연속 우수 등급",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-18T01:50:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318029"
+     "title": "IPARK현대산업개발, 공정거래 자율준수 평가 4년 연속 AA",
+     "press": "bizwork.co.kr",
+     "publishedAt": "2026-12-18T02:00:00.000Z",
+     "link": "https://www.bizwork.co.kr/news/articleView.html?idxno=421906"
     },
     {
-     "title": "GS건설, 공정거래 자율준수 평가 4년 연속 우수등급 획득",
-     "press": "megaeconomy.co.kr",
-     "publishedAt": "2026-12-18T01:44:00.000Z",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577294477910"
+     "title": "GS건설, CP 4년 연속 우수 등급 획득",
+     "press": "arunews.com",
+     "publishedAt": "2026-12-18T01:58:00.000Z",
+     "link": "https://www.arunews.com/news/articleView.html?idxno=70971"
     }
    ]
   },
   {
-   "keyword": "협력 규모 확대",
+   "keyword": "NC, 알렉산더 영입",
    "sources": [
     "nate"
    ],
-   "articles90": 36,
-   "recent20": 35,
-   "press": 32,
-   "firstArticleAt": "2026-12-18T01:30:00.000Z",
+   "articles90": 24,
+   "recent20": 8,
+   "press": 22,
+   "firstArticleAt": "2026-12-18T01:05:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "프로야구 NC, 우완 투수 알렉산더 영입…MLB 통산 7승 경력",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-18T01:57:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/055/0001411442"
+    },
+    {
+     "title": "NC, 90만달러에 알렉산더 영입⋯\"KBO 응원 문화 경험하고 싶었다\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-18T01:56:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2662638"
+    },
+    {
+     "title": "라일리 떠난 NC, 새 외국인 투수 알렉산더 영입…총액 90만 달러",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-18T01:54:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/003/0014392136"
+    }
+   ]
+  },
+  {
+   "keyword": "황인범 2도움으로 포르투 8강 진출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-18T00:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "HD현대중공업, 페루와 잠수함·상선 공동건조 협력 확대…양국 정상 참...",
-     "press": "srtimes.kr",
-     "publishedAt": "2026-12-18T01:52:00.000Z",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=220768"
+     "title": "황인범 2도움, 시즌 첫 멀티 도움…포르투 컵대회 8강 진출 견인",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-18T01:58:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97101"
     },
     {
-     "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…2027년 착공",
-     "press": "press9.kr",
-     "publishedAt": "2026-12-18T01:50:00.000Z",
-     "link": "https://www.press9.kr/news/articleView.html?idxno=90488"
+     "title": "황인범, 50일 만의 선발 복귀서 멀티 도움…FC포르투 컵대회 8강 견인",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-18T01:42:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=852754"
     },
     {
-     "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조원으로 확대…내년 3월 착공",
-     "press": "thepowernews.co.kr",
-     "publishedAt": "2026-12-18T01:50:00.000Z",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=20261218104634719de3f0aa1be_7"
+     "title": "\"황인범 축구를 정말 잘하는 선수\" 50일 만에 선발 출전→'멀티 도움' 폭...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-18T01:41:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/477/0000644289"
     }
    ]
   },
@@ -176,13 +145,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 21,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-18T00:31:00.000Z",
+   "articles90": 20,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-18T00:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"AI 공격에 AI로 맞선다\"…정부, 사이버보안·개인정보 보호체계 전면 개...",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-18T02:02:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231397"
+    },
     {
      "title": "선제적·회복력 중심 사이버보안·개인정보보호 종합대책 발표",
      "press": "newspim.com",
@@ -194,113 +169,140 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-18T01:17:00.000Z",
      "link": "https://www.newspim.com/news/view/20261218000395"
-    },
-    {
-     "title": "정보보호·개인정보보호 종합대책 브리핑하는 양청삼 개인정보위 사무...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-18T01:17:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261218000392"
     }
    ]
   },
   {
    "keyword": "감사",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 7,
-   "press": 7,
-   "firstArticleAt": "2026-12-18T01:36:00.000Z",
+   "articles90": 5,
+   "recent20": 5,
+   "press": 5,
+   "firstArticleAt": "2026-12-18T01:52:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "김주영 의원, 민주당 국정감사 우수의원 6년 연속 선정",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-18T01:52:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096669"
+     "title": "한난, AI 전환 대비 감사 역량 강화한다",
+     "press": "ikld.kr",
+     "publishedAt": "2026-12-18T02:02:00.000Z",
+     "link": "http://www.ikld.kr/news/articleView.html?idxno=346166"
     },
     {
-     "title": "서울 영등포구, 구민소통폰 우수 사례 10건에 감사장…성과보고회 개최",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-18T01:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003167982?sid=102"
+     "title": "인천 미추홀구, 21개 동 주민자치회 감사 역량 강화 교육 실시",
+     "press": "kmaeil.com",
+     "publishedAt": "2026-12-18T02:02:00.000Z",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=662749"
     },
     {
-     "title": "특별감사 이어 업무 중지, 갈등 장기화 조짐",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-18T01:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012315995?sid=102"
+     "title": "인천유나이티드, ‘인턴 특혜 채용’ 의혹 추가 감사…필요 시 수사 의...",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-18T02:02:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/666/0000137272"
+    }
+   ]
+  },
+  {
+   "keyword": "이창용 한은 지방이전 비판",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-18T00:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이례적 목소리 높인 전·현직 3代 총재…한은 지방 이전, 뭐가 문제길래",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-18T02:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858285?sid=101"
+    },
+    {
+     "title": "번지는 반발의 불길…한은 팀·부장 “졸속 이전 추진 즉각 철회하라”",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-18T01:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396487?sid=101"
+    },
+    {
+     "title": "한은 중간관리자들 \"밀실서 논의되는 이전 추진 멈춰라\"…반발 확산",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-18T01:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858242?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1495,
-  "matched": 728,
-  "avgLeadMin": 906,
+  "flagged": 1498,
+  "matched": 744,
+  "avgLeadMin": 920,
   "recent": [
    {
-    "keyword": "필라델피아 반도체 지수",
-    "hitKeyword": "이주완 반도체 고점 경고",
-    "hitAt": "2026-12-18T10:30:00+09:00",
-    "leadMin": 1552
+    "keyword": "조 대법원장 탄핵 대자보",
+    "hitKeyword": "고려대 대자보 훼손",
+    "hitAt": "2026-12-18T11:00:00+09:00",
+    "leadMin": 6977
    },
    {
-    "keyword": "LS일렉트릭 반도체 특허 확보",
-    "hitKeyword": "이주완 반도체 고점 경고",
-    "hitAt": "2026-12-18T10:30:00+09:00",
-    "leadMin": 47
+    "keyword": "대법원장 탄핵 반대 대자보",
+    "hitKeyword": "고려대 대자보 훼손",
+    "hitAt": "2026-12-18T11:00:00+09:00",
+    "leadMin": 6956
    },
    {
-    "keyword": "현대차 싼타페 계약 시작",
-    "hitKeyword": "더 뉴 싼타페 계약",
-    "hitAt": "2026-12-18T10:30:00+09:00",
-    "leadMin": 27
+    "keyword": "투수",
+    "hitKeyword": "NC 외국인 투수 합류",
+    "hitAt": "2026-12-18T11:00:00+09:00",
+    "leadMin": 6886
    },
    {
-    "keyword": "다비오 코스닥 상장",
-    "hitKeyword": "다비오 코스닥 상장",
-    "hitAt": "2026-12-18T10:30:00+09:00",
-    "leadMin": 17
+    "keyword": "고려대 총회 무산 위기",
+    "hitKeyword": "고려대 대자보 훼손",
+    "hitAt": "2026-12-18T11:00:00+09:00",
+    "leadMin": 651
    },
    {
-    "keyword": "정은채 김충재 3년 만에 결별",
-    "hitKeyword": "정은채 김충재 결별",
-    "hitAt": "2026-12-18T10:30:00+09:00",
-    "leadMin": 7
+    "keyword": "고려대 총회 정족수 대기",
+    "hitKeyword": "고려대 대자보 훼손",
+    "hitAt": "2026-12-18T11:00:00+09:00",
+    "leadMin": 571
    },
    {
-    "keyword": "mbc",
-    "hitKeyword": "임현주 MBC 퇴사",
-    "hitAt": "2026-12-18T10:00:00+09:00",
-    "leadMin": 4994
+    "keyword": "고려대 학생총회 개의",
+    "hitKeyword": "고려대 대자보 훼손",
+    "hitAt": "2026-12-18T11:00:00+09:00",
+    "leadMin": 530
    },
    {
-    "keyword": "트럼프 거부권 무력화",
-    "hitKeyword": "엡스타인법 거부권 무력화",
-    "hitAt": "2026-12-18T10:00:00+09:00",
-    "leadMin": 179
+    "keyword": "고려대 학생총회 개의 2년 만에",
+    "hitKeyword": "고려대 대자보 훼손",
+    "hitAt": "2026-12-18T11:00:00+09:00",
+    "leadMin": 500
    },
    {
-    "keyword": "황인범 2도움 8강 진출",
-    "hitKeyword": "황인범 2도움",
-    "hitAt": "2026-12-18T10:00:00+09:00",
-    "leadMin": 27
+    "keyword": "고려대 학생총회 개의 탄핵 논의",
+    "hitKeyword": "고려대 대자보 훼손",
+    "hitAt": "2026-12-18T11:00:00+09:00",
+    "leadMin": 440
    },
    {
-    "keyword": "임현주 MBC 퇴사 창업 준비",
-    "hitKeyword": "임현주 MBC 퇴사",
-    "hitAt": "2026-12-18T10:00:00+09:00",
-    "leadMin": 17
+    "keyword": "고려대 총회 탄핵 규탄",
+    "hitKeyword": "고려대 대자보 훼손",
+    "hitAt": "2026-12-18T11:00:00+09:00",
+    "leadMin": 259
    },
    {
-    "keyword": "재판",
-    "hitKeyword": "논술 AI 부정행위 재판",
-    "hitAt": "2026-12-18T09:30:00+09:00",
-    "leadMin": 3442
+    "keyword": "고려대 총회 조희대 탄핵 규탄",
+    "hitKeyword": "고려대 대자보 훼손",
+    "hitAt": "2026-12-18T11:00:00+09:00",
+    "leadMin": 239
    }
   ]
  }
