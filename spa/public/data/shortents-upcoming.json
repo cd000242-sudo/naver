@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T15:32:30.941Z",
+ "builtAt": "2026-12-18T15:42:34.670Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,21 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "대학가 조희대 탄핵 규탄",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 10,
    "recent20": 2,
-   "press": 9,
+   "press": 10,
    "firstArticleAt": "2026-12-18T14:18:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "고려대 학생총회, 조희대 탄핵 규탄 결의…찬성 2166표",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-18T15:40:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786864"
+    },
     {
      "title": "[사설] 고대 이어 30개大 탄핵규탄 집단행동…들끓는 청년의 분노",
      "press": "hankyung.com",
@@ -34,12 +39,6 @@
      "press": "pennmike.com",
      "publishedAt": "2026-12-18T15:16:00.000Z",
      "link": "https://www.pennmike.com/news/articleView.html?idxno=134767"
-    },
-    {
-     "title": "불붙은 대학가 '조희대 탄핵 규탄'…계엄 2년 만에 다시 광장으로",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-18T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000563371?sid=102"
     }
    ]
   },
@@ -49,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-18T14:16:00.000Z",
    "exclusive": false,
@@ -82,7 +81,7 @@
     "nate"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-18T14:17:00.000Z",
    "exclusive": false,
@@ -107,46 +106,13 @@
      "link": "https://m.entertain.naver.com/article/311/0002091210"
     }
    ]
-  },
-  {
-   "keyword": "이재명, 마이애미 도착",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T14:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프 만나러 마이애미로 돌아온 李…골프 회동은? 靑 \"계획 없다\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-18T14:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144699?sid=100"
-    },
-    {
-     "title": "이 대통령, 다시 미국 도착...내일 '마러라고' 회담",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-18T14:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002448956?sid=100"
-    },
-    {
-     "title": "이재명 대통령, 마러라고서 트럼프와 네 번째 회담",
-     "press": "the-today.com",
-     "publishedAt": "2026-12-18T14:04:00.000Z",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=95385"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1325,
-  "matched": 683,
-  "avgLeadMin": 846,
+  "flagged": 1324,
+  "matched": 682,
+  "avgLeadMin": 847,
   "recent": [
    {
     "keyword": "다비오 공모주",
