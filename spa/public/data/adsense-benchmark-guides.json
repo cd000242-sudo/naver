@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T20:07:17.068Z",
+  "generatedAt": "2026-12-19T20:22:37.301Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -1979,71 +1979,6 @@
           "views": 2024,
           "answers": 5,
           "askedAt": "2010.02.16"
-        }
-      ]
-    },
-    {
-      "id": "a3371bf27d7e53d8",
-      "urls": [
-        "https://esim.holafly.com/trip-planning/jet2-baggage-allowance/",
-        "https://esim.holafly.com/trip-planning/easyjet-baggage-allowance/",
-        "https://esim.holafly.com/trip-planning/ryanair-baggage-allowance/",
-        "https://esim.holafly.com/trip-planning/wizz-air-baggage-allowance/",
-        "https://esim.holafly.com/trip-planning/japan-airlines-baggage-allowance/",
-        "https://esim.holafly.com/trip-planning/eva-air-baggage-allowance/"
-      ],
-      "guide": {
-        "direction": "지식인에는 자바 코드·번역 질문만 있어 이 소재의 실제 수요는 확인되지 않는다. 그래서 'Jet2 수하물 규정을 요금별로 바로 보려는 여행자'를 기준으로 쓴다. 고수 제목 6개는 항공사명만 바꾼 같은 틀이라 Jet2 요금 구분에서 무엇이 달라지는지 풀지 못했다. 요금별 기내·위탁 포함 여부, 추가 구매 순서, 초과 시 확인할 점을 표로 한 번에 보여 준다.",
-        "searchTargets": [],
-        "mustInclude": [
-          "요금(fare) 종류별 기내 가방·위탁 수하물 포함 여부 비교표 (확인 필요: Jet2 공식 사이트 baggage 페이지)",
-          "기내 가방 허용 크기·무게 (확인 필요: Jet2 공식 baggage 안내)",
-          "위탁 수하물 추가 구매 시점·방법 (확인 필요: Jet2 공식 manage booking 안내)",
-          "baggage·allowance·hand/hold 등 영문 용어의 한글 풀이 (지식인의 영단어·해석 질문 대응)",
-          "2026년 기준 규정 확인일과 변경 가능성 안내 (확인 필요: 공식 페이지 최종 수정일)"
-        ],
-        "mustAvoid": [
-          "easyJet·Ryanair 등 다른 항공사 규정을 Jet2 규정처럼 섞어 쓰는 것",
-          "지식인의 자바 행맨 게임 질문 등 무관한 수요를 근거로 삼는 것"
-        ],
-        "checkBefore": [
-          "Jet2 공식 사이트의 baggage allowance 페이지에서 2026년 규정과 요금별 포함 내역 확인",
-          "예약 시점과 노선에 따라 규정이 달라지는지 Jet2 공식 이용약관·FAQ에서 확인"
-        ],
-        "solves": [
-          "baggage allowance 영문 규정이 해석 안 됨 → 용어를 한글로 풀고 요금별 표로 정리",
-          "내 요금에 어떤 가방이 포함되는지 모름 → 요금별 기내·위탁 포함 여부를 한눈에 비교"
-        ],
-        "actionTitles": [
-          "Jet2 baggage allowance 2026 요금별 수하물 규정 확인하는 법",
-          "Jet2 수하물 2026 요금별 기내 위탁 규정 비교와 추가 신청 확인",
-          "Jet2 baggage allowance 2026 비교, 내 요금제 수하물 확인"
-        ]
-      },
-      "at": "2026-12-18T06:46:00.798Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "자바 행맨게임 수정하기",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=1040201&docId=196780084&answerNo=0&qb=amV0MiBiYWdnYWdlIGFsbG93YW5jZSBydWxlcyBmb3I=",
-          "views": 34509,
-          "answers": 0,
-          "askedAt": "2014.05.01"
-        },
-        {
-          "title": "번역해주세여 ㅠㅠ",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=110812&docId=177456329&answerNo=0&qb=amV0MiBiYWdnYWdlIGFsbG93YW5jZSBydWxlcyBmb3I=",
-          "views": 12731,
-          "answers": 0,
-          "askedAt": "2013.07.28"
-        },
-        {
-          "title": "고등학교때 필요한 영단어",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=1104&docId=107334048&answerNo=1&qb=amV0MiBiYWdnYWdlIGFsbG93YW5jZSBydWxlcyBmb3I=",
-          "views": 9205,
-          "answers": 1,
-          "askedAt": "2010.03.28"
         }
       ]
     },
