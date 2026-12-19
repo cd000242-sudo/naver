@@ -1,0 +1,38 @@
+import { it, expect, vi } from 'vitest';
+import { createSceneResearch, sceneLookup, orderSectionPhotos } from '../crawler/issueHarness/sceneResearch';
+const heading = '영자와 옥순의 손도장은 영수에게';
+const sceneNeed = '영자와 옥순이 영수의 흰 티셔츠에 손도장을 남긴 장면';
+const query = {heading, sceneNeed, koreanQuery:'영수 35기 첫인상', eventQuery:'첫인상 선택', englishQuery:'', broaderQuery:'', fandomQuery:''};
+const topic = '나솔 35기 영수';
+const post = (n:number) => ({link:'https://blog.naver.com/abc/'+n,title:'나는솔로 35기 첫인상'});
+const load = async (_id:string, n:string) => {
+  const url='https://blogfiles.pstatic.net/photo'+n+'.jpg';
+  return {images:[url],imageContexts:{[url]:'영자와 옥순이 남긴 물감 손도장'}};
+};
+it('varies search with event terms without losing the episode', () => {
+  const a = sceneLookup(topic,query,0);
+  expect(a).toContain('35기'); expect(a).toContain('손도장'); expect(a).not.toContain('손도장을');
+  expect(sceneLookup(topic,query,1)).not.toBe(a);
+  expect(sceneLookup(topic,query,2)).not.toBe(a);
+});
+it('reuses public scene evidence across headings but never fetches a page twice or another season',async()=>{
+ const search=vi.fn(async()=>[post(123456789),post(123456789),{...post(223456789),title:'나는솔로 34기 영수'}, {link:'https://example.com/a'}]);
+ const read=vi.fn(load);
+ const run=createSceneResearch({search,read});
+ const a=await run(topic,[query],0);
+ expect(a).toHaveLength(1); expect(a[0].photoCaption).toContain('손도장');
+ expect(await run(topic,[query],1)).toEqual(a);
+ expect(read).toHaveBeenCalledTimes(1);
+ const c=new AbortController();c.abort();expect(await run(topic,[query],2,c.signal)).toEqual([]);
+ expect(search).toHaveBeenCalledTimes(2);
+});
+it('isolates a failed search and ignores a failed blog fetch',async()=>{
+ const run=createSceneResearch({search:vi.fn().mockRejectedValueOnce(Error('offline')).mockResolvedValue([post(123456789)]),read:vi.fn().mockRejectedValue(Error('offline'))});
+ expect(await run(topic,[query],0)).toEqual([]);expect(await run(topic,[query],1)).toEqual([]);
+});
+it('fresh scene actions beat repeated names and old duplicate shots',()=>{
+ const c={sourceName:'naver',url:'https://img.example/1',query:topic,photoCaption:'영자와 옥순이 영수와 대화'};
+ const d={...c,url:'https://img.example/2',photoCaption:'흰 티셔츠에 손도장이 찍혔다'};
+ const e={...d,url:'https://img.example/3'};
+ expect(orderSectionPhotos([c,d,e],sceneNeed,new Set([d.url]))[0]).toBe(e);
+});

@@ -29,6 +29,21 @@ async function crawl(markup: string) {
 }
 
 describe('Naver mobile PostView image contexts', () => {
+  it('finds the nearest nonempty paragraph on each side within the adjacent text component', async () => {
+    const text = paragraph('<br></p><p class="se-text-paragraph">​&nbsp;</p><p class="se-text-paragraph">정숙에게 꽃다발을 건넸다.</p><p class="se-text-paragraph">영자와 대화했다.</p><p class="se-text-paragraph"><br>');
+    const result = await crawl('<div class="se-main-container">' + image(photo(1)) + text + image(photo(2)) + '</div>');
+    expect(result.imageContexts).toEqual({
+      [photo(1)]: '인접 본문: 정숙에게 꽃다발을 건넸다.',
+      [photo(2)]: '인접 본문: 영자와 대화했다.',
+    });
+  });
+
+  it('does not search through empty components, controls or unrelated scene boundaries', async () => {
+    const blocked = paragraph('<br></p><p class="se-text-paragraph"><button>광고</button></p><p class="se-text-paragraph">다른 장면 설명');
+    const result = await crawl('<div class="se-main-container">' + image(photo(1)) + paragraph('<br>') +
+      paragraph('다른 사진 이야기') + '<hr>' + image(photo(2)) + blocked + '</div>');
+    expect(result.imageContexts).toBeUndefined();
+  });
   it('uses the public article image instead of its 80px blurred placeholder and keeps the exact context key', async () => {
     const base = 'https://mblogthumb-phinf.pstatic.net/abc/frame.jpg?type=';
     const full = base + 'w800';

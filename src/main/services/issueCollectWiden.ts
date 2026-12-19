@@ -125,6 +125,7 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
   const plan = await deps.plan(payload, options, (percent, message) => emit(mapProgressBand(percent, 0, 5), message));
   const registry = options.phashRegistry ?? deps.newRegistry();
   const shared = { phashRegistry: registry, visionBudget: options.visionBudget ?? { maxImages: 120, inspected: 0 },
+    inspectedSceneUrls: options.inspectedSceneUrls ?? new Set<string>(),
     instagramSourceSession: options.instagramSourceSession ?? createInstagramSourceSession(),
     attemptedUrlsByHeading: options.attemptedUrlsByHeading ?? new Map<string, Set<string>>(),
     // Overlay-only photos of every run land here; they are used once, in finish(), for headings that are still empty.
@@ -181,8 +182,13 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
     const attemptsBefore = attemptedCount(shared.attemptedUrlsByHeading);
     try {
       const known = knownUrls(current);
+      const scenePhotos = options.visionRoute && options.sceneResearch && payload.mainKeyword
+        ? await options.sceneResearch(payload.mainKeyword,plan.querySets.filter(q => selected.has(q.heading)),round,options.signal)
+        : [];
+      if (scenePhotos.length) emit(phaseLow, '🔎 소제목별 검색으로 찾은 본문 사진 ' + scenePhotos.length + '장을 장면별로 비교합니다.');
+      if (options.signal?.aborted) break;
       const second = await deps.collect({ ...payload, headings: payload.headings.filter(heading => selected.has(heading.title)) }, {
-        ...options, ...shared, visionInspectionLimit: REPAIR_PHASE_LIMITS[round],
+        ...options, ...shared, scenePhotos, visionInspectionLimit: REPAIR_PHASE_LIMITS[round],
         scope: { candidateFilter: candidate => !known.has(candidate.url) }, plan: repairPlan,
         // Same source session keeps the capture/timeout/storyboard/hash limits across new queries.
         youtubeSceneCapture: options.youtubeSceneCapture, instagramPhotoCapture: options.instagramPhotoCapture,

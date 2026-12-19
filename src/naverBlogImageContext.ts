@@ -27,8 +27,16 @@ export function createBlogImageContexts($: CheerioAPI, skip: (text: string) => b
     const neighbor = after ? block.next() : block.prev();
     if (!neighbor.is(BODY) || neighbor.is(CAPTION) || neighbor.find('img, figure').length) return '';
     const paragraphs = neighbor.is('.se-text-paragraph') ? neighbor : neighbor.find('.se-text-paragraph, p');
-    const near = after ? paragraphs.first() : paragraphs.last();
-    return snippet(near.length ? near : neighbor, 133);
+    if (!paragraphs.length) return snippet(neighbor, 133);
+    // SmartEditor inserts blank lines around images. Only pass whitespace in this
+    // component, never a caption, control, rejected snippet or another component.
+    for (let i = 0; i < paragraphs.length; i++) {
+      const near = paragraphs.eq(after ? i : paragraphs.length - i - 1);
+      if (near.closest(CAPTION + ', ' + EXCLUDED).length || near.find(EXCLUDED).length) return '';
+      if (!near.text().replace(/[\s\u200B-\u200D\uFEFF]/g, '')) continue;
+      return snippet(near, 133);
+    }
+    return '';
   }
 
   function add(url: string, element: Element): void {

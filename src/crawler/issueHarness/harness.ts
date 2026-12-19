@@ -3,7 +3,8 @@
 import { runPlanStage } from './planStage.js';
 import { filterIssueCandidates } from './urlPolicy.js';
 import { admitSourceDiverseCandidates, prioritizeEpisodePhotos } from './candidateAdmission.js';
-import { orderResearchScenes, readResearchPhotos } from './researchPhotos.js';
+import { readResearchPhotos } from './researchPhotos.js';
+import { orderSectionPhotos } from './sceneResearch.js';
 import { createPhashRegistry, passesScope, rankDistinctCandidates, refineHeadingCandidates, registerPlacedPhotos, scopeSteps, type FunnelOptions } from './funnel.js';
 import type { FetchedCandidate } from './candidateFetcher.js';
 import { filterByCaptionEvidence } from './captionRelevanceGate.js';
@@ -122,7 +123,7 @@ async function collectCleanForHeading(
   const headingPhashRegistry = createPhashRegistry();
   const topic = funnelOptions.subjectContext.originalTopic || '';
   const pool = funnelOptions.visionRoute && topic
-    ? readResearchPhotos(topic).filter(c => !scope?.allowedSources || scope.allowedSources.includes(c.sourceName))
+    ? [...(funnelOptions.scenePhotos ?? []), ...readResearchPhotos(topic)].filter(c => !scope?.allowedSources || scope.allowedSources.includes(c.sourceName))
     : [];
   let clean: FetchedCandidate[] = [];
   let duplicates = 0;
@@ -140,7 +141,7 @@ async function collectCleanForHeading(
     pool.push(...(await runTier(tier.steps, qs, seenQueries, signal)));
     const eligible = pool.filter((c) => !attempted.has(c.url) && passesScope(c, scope));
     const prioritized = prioritizeEpisodePhotos(eligible, topic, funnelOptions.subjectContext.mainSubject);
-    const byScene = orderResearchScenes(prioritized, funnelOptions.subjectContext.sceneNeed || qs.heading);
+    const byScene = orderSectionPhotos(prioritized, funnelOptions.subjectContext.sceneNeed || qs.heading, funnelOptions.inspectedSceneUrls ?? new Set());
     const fresh = admitSourceDiverseCandidates(byScene, cap, Boolean(funnelOptions.visionRoute));
     console.log(`${LOG} "${qs.heading}" ${tier.label}: 신규 후보 ${fresh.length}장 → 깔때기 투입`);
     if (fresh.length > 0 && !signal?.aborted) {
@@ -233,8 +234,6 @@ export async function collectIssueImages(
   try {
     for (let hi = 0; hi < plan.querySets.length && !options.signal?.aborted; hi++) { // [2026-12-16] a cancelled run keeps what it placed and stops here
       const qs = plan.querySets[hi];
-      // Each heading owns an equal slice of the 10~92% band: first half for
-      // source collection, second half for the download/vision funnel.
       const base = 10 + (hi / totalHeadings) * 82;
       const slice = 82 / totalHeadings;
       emit(base, `🔍 [${hi + 1}/${totalHeadings}] "${qs.heading}" — 티어별 추적 수집 + 검증 중 (방송 장면·네이버·뉴스→다음→커뮤니티)...`);
@@ -251,7 +250,7 @@ export async function collectIssueImages(
       const refined = await collectCleanForHeading(qs, cap, targetForHeading, {
         visionRoute: options.visionRoute,
         visionBudget, creditedFallbackSink: options.creditedFallbackSink,
-        visionInspectionCeiling: headingInspectionCeiling,
+        visionInspectionCeiling: headingInspectionCeiling, scenePhotos: options.scenePhotos, inspectedSceneUrls: options.inspectedSceneUrls,
         phashRegistry,
         attemptedUrls,
         sceneTerms: [qs.eventQuery, qs.fandomQuery, plan.programName],

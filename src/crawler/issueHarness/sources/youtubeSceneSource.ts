@@ -1,13 +1,4 @@
-// "youtube-scene" photo source (2026-11-29 사장님: "유튜브나 공식 사이트 등에서 자동으로 캡처해 와야지").
-// For one heading query: search YouTube → keep only broadcasters' own clips about the subject → open each moment
-// in a headless page, screenshot the video frame (subtitles burned in, like a broadcast capture) → drop ads,
-// blank frames and near-duplicates → candidates with the watch address (&t=) and "사진 : 방송사 프로그램".
-//
-// [2026-12-02] Measured on the owner's 대학로 post:
-//   - One browser now serves the whole run (closed when the budget is spent and by dispose() at the end of the run).
-//     A fresh browser per three moments lost 3 of 9 shots to ads; one kept browser lost 0 of 9.
-//   - With the headings known and a subscription picture check, each clip's storyboard is shown once to pick the
-//     moments where the heading's content is on screen (youtubeSceneMomentPick). Even-grid moments were 5 of 7 studio.
+// The browser, query cache, storyboard decisions and capture allowance belong to the whole post.
 
 import { hammingDistance } from '../candidateFetcher.js';
 import { saveSceneCapture, sceneWatchUrl, YOUTUBE_SCENE_SOURCE, pruneOldSceneCaptures } from '../sceneCaptureFiles.js';
@@ -17,6 +8,7 @@ import type { IssueVisionRoute } from '../visionRoute.js';
 import { isBlankFrame, measureFrame, type MeasuredFrame } from './youtubeSceneFrame.js';
 import { defaultMomentPickDeps, pickSceneMoments, type SceneHeading } from './youtubeSceneMomentPick.js';
 import { timedSceneWindow } from './youtubeSceneDeadline.js';
+import { createEpisodeSearch } from './youtubeSceneEpisode.js';
 import { buildSceneCredit } from './youtubeSceneOfficial.js';
 import { pickSceneVideos } from './youtubeScenePick.js';
 import { createShotPlanner, type PlannedShot } from './youtubeScenePlan.js';
@@ -115,6 +107,7 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Yout
   let disposed = false;
   let searchQueue = Promise.resolve();
   const planner = createShotPlanner();
+  const episode = createEpisodeSearch(options);
   const picks = new Map<string, Promise<number[][] | null>>();
   const keptHashes: bigint[] = [];
   let shotsTaken = 0;
@@ -157,11 +150,7 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Yout
     if (open) await open.close();
   }
 
-  /**
-   * [2026-12-02 v2.11.423] One extra search per post: "subject + program name". A heading's own long query rarely
-   * brings up the episode (measured on the owner's 당신이 혹하는 사이 post: 0 of 6 headings), this one does.
-   * A failed search means "no extra clips", never a failed heading.
-   */
+  /** Share one broader programme search across all headings. */
   async function searchProgramClips(): Promise<YoutubeSearchVideo[]> {
     if (programClips) return programClips;
     const subject = String(options.mainSubject || '').trim();
@@ -169,7 +158,7 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Yout
     if (!subject || !program) return (programClips = []);
     try {
       if (aborted() || !budgetLeft()) return [];
-      programClips = await searchVideos(`${subject} ${program}`);
+      programClips = await searchVideos(episode.query(`${subject} ${program}`));
     } catch (error) {
       deps.log(`${LOG} 프로그램 검색 실패 "${subject} ${program}": ${(error as Error).message}`);
       programClips = [];
@@ -219,7 +208,7 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Yout
       query,
       width: measured.width,
       height: measured.height,
-      caption: `${shot.video.title} · ${shot.video.channelName}`,
+      caption: `${shot.video.title} · ${shot.video.channelName}` + episode.evidence(shot.video),
       pageUrl: sceneWatchUrl(shot.video.videoId, shot.second),
       credit: buildSceneCredit(shot.video, options.programName),
       sceneOrigin: { videoId: shot.video.videoId, videoUrl: sceneWatchUrl(shot.video.videoId, shot.second),
@@ -261,16 +250,20 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Yout
     searchedQueries.add(attemptKey);
     let videos: YoutubeSearchVideo[];
     try {
-      const own = await searchVideos(trimmed);
-      const seen = new Set(own.map((video) => video.videoId));
-      const extra = (await searchProgramClips()).filter((video) => !seen.has(video.videoId));
-      videos = pickSceneVideos([...own, ...extra], { subject: headings[headingIndex]?.subject || options.mainSubject, query: trimmed, limit: VIDEOS_PER_HEADING, allowTopical: options.allowTopical === true, topicWords: options.topicWords, entitySubject: options.entitySubject === true });
+      const direct = await searchVideos(episode.query(trimmed));
+      const seen = new Set(direct.map((video) => video.videoId));
+      const shared = (await searchProgramClips()).filter((video) => !seen.has(video.videoId));
+      const own = episode.pool(direct);
+      const extra = episode.cohort ? episode.pool(shared).filter(v => !own.includes(v)) : shared;
+      videos = pickSceneVideos([...own, ...extra], { subject: headings[headingIndex]?.subject || options.mainSubject, query: trimmed, limit: episode.cohort ? 12 : VIDEOS_PER_HEADING, allowTopical: options.allowTopical === true, topicWords: options.topicWords, entitySubject: options.entitySubject === true });
     } catch (error) {
       deps.log(`${LOG} 검색 실패 "${trimmed}": ${(error as Error).message}`);
       return [];
     }
+    videos = episode.rank(videos, headings[headingIndex], headings[headingIndex]?.subject || options.mainSubject);
     const picked = await picksFor(videos, headingIndex);
-    const plan = planner.plan(videos, maxImages, (video) => picked.get(video.videoId));
+    const want = episode.share(maxImages, maxShots - shotsTaken, headingIndex, headings.length);
+    const plan = planner.plan(videos, want, (video) => picked.get(video.videoId));
     if (plan.length === 0) {
       const explicitlyRejected = videos.length > 0 && videos.every(video => picked.get(video.videoId)?.length === 0);
       deps.log(videos.length === 0

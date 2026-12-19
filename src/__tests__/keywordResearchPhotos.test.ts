@@ -4,6 +4,14 @@ import { collectResearchPhotos, rememberResearchPhotos, readResearchPhotos, orde
 describe('기사 수집에서 이미지 검수까지 공개 자료 연결', () => {
   const news = { title: '35기 영수의 선택', link: 'https://m.entertain.naver.com/article/109/1234', publishedAt: '2026-12-16T16:00:00.000Z' };
   const photo = 'https://imgnews.pstatic.net/image/109/001.jpg';
+  it('본문과 관계없는 사진과 흐린 미리보기를 제외한 다음 20장까지 보존한다', () => {
+    const link = 'https://blog.naver.com/fixture/123';
+    const images = Array.from({ length: 48 }, (_, index) => 'https://postfiles.pstatic.net/' + index + '.jpg');
+    const blur = images[0] + '?type=w80_blur';
+    const imageContexts = Object.fromEntries([blur, ...images.slice(23)].map(url => [url, '인접 본문: 첫인상 선택']));
+    const found = collectResearchPhotos({ ...news, link, images: [blur, ...images], imageContexts });
+    expect(found.map(p => p.url)).toEqual(images.slice(23, 43));
+  });
   it('검색어나 기사 제목을 사진 근거로 재사용하지 않고 장면에 맞는 인접 설명부터 검사한다', () => {
     const frames = collectResearchPhotos({ ...news, images: [photo, photo + '2', photo + '3'],
       imageContexts: { [photo]: '인접 본문: 영수가 영자와 차에서 대화했다', [photo + '2']: '사진 설명: 정숙에게 꽃다발을 건넨 영수' } });

@@ -21,20 +21,23 @@ export function collectResearchPhotos(input: ResearchPage): IssueCandidateImage[
   const page = publicUrl(input.link);
   if (!page || (!NEWS.has(page.hostname) && !BLOG.has(page.hostname))) return [];
   const news = NEWS.has(page.hostname);
-  return [...new Set(input.images || [])].slice(0, 20).flatMap(value => {
+  const photos: IssueCandidateImage[] = [];
+  for (const value of new Set(input.images || [])) {
+    if (photos.length >= 20) break;
     const img = publicUrl(value);
-    if (!img || !IMAGES.has(img.hostname) || img.searchParams.get('type')?.endsWith('_blur')) return [];
+    if (!img || !IMAGES.has(img.hostname) || img.searchParams.get('type')?.endsWith('_blur')) continue;
     const context = input.imageContexts?.[value]?.trim().slice(0, 240);
     // Only contextualised photos from the editor body, never comments or profile images.
-    if (!news && !context) return [];
-    if (news && !/^m?imgnews\.pstatic\.net$/.test(img.hostname)) return [];
-    return [{
+    if (!news && !context) continue;
+    if (news && !/^m?imgnews\.pstatic\.net$/.test(img.hostname)) continue;
+    photos.push({
       url: img.href, pageUrl: page.href, caption: input.title.slice(0, 160), query: '',
       ...(context ? { photoCaption: context } : {}),
       sourceName: news ? 'news-og' : 'naver',
       ...(news && input.publishedAt ? { sourcePublishedAt: input.publishedAt, publicationDateSource: 'news-api' as const } : {}),
-    }];
-  });
+    });
+  }
+  return photos;
 }
 
 /** Spend the inspection budget on photos whose own nearby text describes this scene.

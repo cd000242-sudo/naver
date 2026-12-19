@@ -32,6 +32,12 @@ beforeEach(() => {
 });
 
 describe('parseVerdicts — overlayOnly', () => {
+  it('does not count a downloaded but unseen batch as already inspected', async () => {
+    mocks.judge.mockResolvedValue(JSON.stringify([verdict({clean:true})]));
+    const seen = new Set<string>();
+    await runVisionGate([photo('first'),photo('other')],route,createVisionBudget(1),ctx,1,undefined,undefined,seen);
+    expect([...seen]).toEqual([photo('first').candidate.url]);
+  });
   it('keeps a verified scene but drops portrait collages and unrelated subtitles on episode sections', async () => {
     mocks.judge.mockResolvedValue(JSON.stringify([
       verdict({ index: 1, watermark: true, soloSubject: false, evidenceLevel: 'portrait' }),

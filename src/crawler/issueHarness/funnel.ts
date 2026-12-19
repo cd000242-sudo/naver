@@ -12,6 +12,7 @@ import {
 import { runVisionGate, VISION_BATCH_SIZE, type VisionGateBudget, type VisionSubjectContext } from './visionGate.js';
 import { prioritizeEpisodePhotos, reserveArticleBodyCandidates } from './candidateAdmission.js';
 import { orderResearchScenes } from './researchPhotos.js';
+import { orderSectionPhotos } from './sceneResearch.js';
 import { overlayOnlyCollector, type CreditedFallbackSink } from './creditedFallback.js';
 import { detectWatermark } from './watermarkCheck.js';
 import { isPressAgencyHost } from './pressHosts.js';
@@ -130,6 +131,8 @@ export function rankDistinctCandidates(items: FetchedCandidate[], preferRecent =
 import { filterByCaptionEvidence, judgeCaptionRelevance } from './captionRelevanceGate.js';
 
 export interface FunnelOptions {
+  scenePhotos?: IssueCandidateImage[];
+  inspectedSceneUrls?: Set<string>;
   /** 고른 글생성 엔진이 정한 비전 경로. 없으면 무료 캡션 게이트로 내려간다. */
   visionRoute?: IssueVisionRoute | null;
   visionBudget: VisionGateBudget;
@@ -190,7 +193,9 @@ export async function refineHeadingCandidates(
   const legacyOrder = prioritizeEpisodePhotos(orderCandidatesForFetch(fetchPool),
     options.subjectContext?.originalTopic || '', options.subjectContext?.mainSubject || '');
   const ordered = options.visionRoute
-    ? reserveArticleBodyCandidates(orderResearchScenes(legacyOrder, options.subjectContext.sceneNeed || options.subjectContext.heading), Math.min(maxValidated, VISION_BATCH_SIZE))
+    ? reserveArticleBodyCandidates(options.inspectedSceneUrls
+        ? orderSectionPhotos(legacyOrder, options.subjectContext.sceneNeed || options.subjectContext.heading, options.inspectedSceneUrls)
+        : orderResearchScenes(legacyOrder, options.subjectContext.sceneNeed || options.subjectContext.heading), Math.min(maxValidated, VISION_BATCH_SIZE))
     : legacyOrder;
   let fetched = 0;
   let duplicates = 0;
@@ -246,6 +251,7 @@ export async function refineHeadingCandidates(
       cleanTarget,
       options.visionInspectionCeiling,
       overlayOnlyCollector(options.creditedFallbackSink, options.subjectContext.heading),
+      options.inspectedSceneUrls,
     );
   } else {
     /*

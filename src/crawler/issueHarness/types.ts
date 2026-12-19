@@ -144,6 +144,9 @@ export interface IssueHarnessScope {
 }
 
 export interface IssueHarnessOptions {
+  sceneResearch?: ReturnType<typeof import('./sceneResearch.js').createSceneResearch>;
+  scenePhotos?: IssueCandidateImage[];
+  inspectedSceneUrls?: Set<string>;
   /** How many images to place per heading (default 1) */
   perHeadingTarget?: number;
   /** Hard cap of candidates kept per heading (default 60) */

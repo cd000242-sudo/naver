@@ -130,6 +130,7 @@ export function registerIssueCollectHandlers(): void {
 
       console.log(`[Main] 🏆 issue:collectImages 시작: "${v.value.title}" (${v.value.headings.length}개 소제목)`);
       const { collectIssueImages } = await import('../../crawler/issueHarness/harness.js');
+      const { publicSceneResearch } = await import('../../crawler/issueHarness/sceneResearch.js');
       const { runPlanStage } = await import('../../crawler/issueHarness/planStage.js');
       const { createPhashRegistry } = await import('../../crawler/issueHarness/funnel.js');
       // [2026-12-01] One way: the 관련 사진 찾기 scope (news / official / press hosts) first, then only the headings
@@ -146,6 +147,7 @@ export function registerIssueCollectHandlers(): void {
         onScene: live.onScene, notify: live.log };
       const result = await collectWithAutoWiden(v.value, {
         scope: COLLECT_PHOTOS_SCOPE,
+        sceneResearch: visionRoute ? publicSceneResearch(ownBlogId) : undefined,
         planCaller,
         planEngineLabel,
         visionRoute,
