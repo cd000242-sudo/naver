@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T01:05:44.263Z",
+ "builtAt": "2026-12-19T01:15:48.011Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-18T23:42:00.000Z",
+   "articles90": 21,
+   "recent20": 5,
+   "press": 21,
+   "firstArticleAt": "2026-12-18T23:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국힘, 한은 지방 이전에 \"지지율 살리려 국가경제 심장 흔드나\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-19T00:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354124?sid=100"
+     "title": "이 대통령 “한은 정책독립, 지방이전 예외 근거 아냐”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-19T01:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002837605?sid=100"
     },
     {
-     "title": "[속보] ‘한은 지방 이전’ 반발에 李 대통령 “국가정책에 협조하길 바...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-19T00:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184250?sid=100"
+     "title": "[인사이트 뉴스] 李대통령 \"한은 지방 이전 협조해야\"…전·현직 총재 반...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-19T01:11:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9807"
     },
     {
-     "title": "李 대통령 \"한은도 예외 아냐\"…관련법 논란에도 지방 이전 공개 압박",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-19T00:38:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907399"
+     "title": "李대통령, 한은 지방 이전 반발에 \"정책 독립성, 예외 근거 될 수 없어\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-19T01:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621663?sid=100"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 17,
+   "articles90": 18,
    "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-18T23:36:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-12-18T23:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘풀타임 활약’ 김민재, 무실점 수비로 뮌헨 승리 견인",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-19T01:09:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/119/0003168269"
+    },
+    {
+     "title": "김민재, 풋몹 평점 8.2 받으며 90분 무실점 수비…우파메카노와 브레멘...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-19T01:08:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1184600"
+    },
     {
      "title": "'평점 8.5' 김민재 철벽수비 앞세운 뮌헨, 브레멘 꺾고 3G만 승리",
      "press": "sports.hankooki.com",
      "publishedAt": "2026-12-19T01:02:00.000Z",
      "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945585"
-    },
-    {
-     "title": "‘공중볼 경합 성공 100%’ 김민재, 다시 철통 수비 모드…‘2연패 충격...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-19T00:52:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/468/0001288773"
-    },
-    {
-     "title": "'김민재를 대체 어떻게 뚫으라고!' 8번 싸워 7번 이겼다...돌파 허용 0회...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-19T00:47:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/109/0005655205"
     }
    ]
   },
@@ -80,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 4,
+   "recent20": 3,
    "press": 7,
    "firstArticleAt": "2026-12-18T23:51:00.000Z",
    "exclusive": false,
@@ -107,15 +107,47 @@
    ]
   },
   {
+   "keyword": "故 윤석화 뇌종양 별세 1주기",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-19T00:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "故 윤석화, 오늘(19일) 안타까운 1주기…뇌종양 투병 끝 별세 [엑's 투데...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-19T00:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002091287"
+    },
+    {
+     "title": "'연극계 큰 별' 故 윤석화, 사망 1주기…뇌종양 투병 중 별세",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-19T00:26:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110447399565"
+    },
+    {
+     "title": "뇌종양 투병 끝 별세…故 윤석화, 오늘(19일) 사망 1주기",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-19T00:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003547461"
+    }
+   ]
+  },
+  {
    "keyword": "버스",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 24,
+   "articles90": 19,
    "recent20": 0,
    "press": 2,
-   "firstArticleAt": "2026-12-18T23:36:00.000Z",
+   "firstArticleAt": "2026-12-18T23:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -142,9 +174,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1308,
-  "matched": 662,
-  "avgLeadMin": 914,
+  "flagged": 1307,
+  "matched": 660,
+  "avgLeadMin": 915,
   "recent": [
    {
     "keyword": "이재명과 트럼프 악수",
