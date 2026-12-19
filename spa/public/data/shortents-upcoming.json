@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T19:42:27.038Z",
+ "builtAt": "2026-12-19T19:52:30.966Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,50 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
+  {
+   "keyword": "토트넘",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-19T19:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이변은 없었다! 토트넘, 2연패 기록···학포 멀티골→리버풀 홈에서 스...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-19T19:50:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/144/0001155818"
+    },
+    {
+     "title": "'이럴 수가' 토트넘 또 졌다! 솔랑키 처참한 골 결정력→매디슨 동점골...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-19T19:33:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/445/0000499570"
+    },
+    {
+     "title": "[pl.review] '학포 멀티골' 리버풀, 결정력 부재에 신음하는 토트넘 2-1로...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2026-12-19T19:25:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000091633"
+    }
+   ]
+  },
   {
    "keyword": "이란 호르무즈 유조선 폭발",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-19T18:20:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-19T18:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -45,7 +78,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1211,
+  "flagged": 1212,
   "matched": 599,
   "avgLeadMin": 933,
   "recent": [
