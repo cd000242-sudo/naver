@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T22:03:20.210Z",
+ "builtAt": "2026-12-19T22:13:23.360Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,16 +8,16 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "트럼프 주한미군 철수",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 2,
-   "press": 7,
+   "press": 8,
    "firstArticleAt": "2026-12-19T21:00:00.000Z",
    "exclusive": true,
    "capped": false,
@@ -29,25 +29,25 @@
      "link": "https://n.news.naver.com/mnews/article/119/0003168350?sid=100"
     },
     {
+     "title": "트럼프, 주한미군 철수 거론하며 ‘적자 해소’ 압박",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-19T22:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012316753?sid=100"
+    },
+    {
      "title": "[뉴스분석] 한·미 간 현안으로 등장한 '무역 적자'...트럼프, 韓 추가 ...",
      "press": "newspim.com",
      "publishedAt": "2026-12-19T21:48:00.000Z",
      "link": "https://www.newspim.com/news/view/20261219000137"
-    },
-    {
-     "title": "미 전문가들 “트럼프, 극단적 거래주의로 회귀…전작권 전환에도 대가...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-19T21:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002837636?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1209,
-  "matched": 599,
-  "avgLeadMin": 932,
+  "flagged": 1207,
+  "matched": 597,
+  "avgLeadMin": 934,
   "recent": [
    {
     "keyword": "국제유가 유조선 피격 급등",
