@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T15:00:56.660Z",
+ "builtAt": "2026-12-19T15:10:59.759Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,79 +8,79 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
-  {
-   "keyword": "트럼프 주한미군 철수",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-19T13:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "외신 \"트럼프, 주한미군 철수 위협 더 노골적…북미회담, 北 동의 징후 ...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-19T14:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621712?sid=104"
-    },
-    {
-     "title": "李 대통령, 트럼프에 \"핵잠 협력 요청\"…트럼프, 무역적자·주한미군 철...",
-     "press": "industrynews.co.kr",
-     "publishedAt": "2026-12-19T14:18:00.000Z",
-     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91873"
-    },
-    {
-     "title": "美 주요외신들 “트럼프, 주한미군 철수 위협 더 노골적…북미회담, 北...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-19T14:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841232?sid=100"
-    }
-   ]
-  },
   {
    "keyword": "굿파트너 2",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-19T13:32:00.000Z",
+   "articles90": 11,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-19T13:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'굿파트너2' 장나라, 권해효 손잡은 박해진에 일침…\"선 넘으셨다\" [종합...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-19T14:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002091388"
-    },
-    {
-     "title": "장나라, 박해진에 분노 \"대놓고 자본의 편에 서기로 했냐\"(굿파트너2) [...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-19T14:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056949"
-    },
-    {
-     "title": "‘굿파트너2’ 권해효, 장나라 친부였나…엄마 장례식장 찾은 충격 엔딩",
+     "title": "‘굿파트너2’ 권해효, 평범 악역일까 사연 있는 부친일까… 장나라 곁...",
      "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-19T14:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001155812"
+     "publishedAt": "2026-12-19T15:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001155813"
+    },
+    {
+     "title": "'굿파트너2' 권해효 불륜녀, 아내 49재에 문자…\"좋은 곳 가시라고\"",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-19T15:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000789668"
+    },
+    {
+     "title": "굿파트너2 권해효, 장나라 친부?…11 화 예고",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-19T15:02:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612190140"
+    }
+   ]
+  },
+  {
+   "keyword": "종로 금은방 절도",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-19T14:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "종로 금은방서 1억 원 어치 훔치고 시민 위협한 50대…경찰, 구속영장 신...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-19T14:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411752?sid=102"
+    },
+    {
+     "title": "종로 금은방에서 1억원어치 훔친 50대… 도주 20분 만에 체포",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-19T14:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001212740?sid=102"
+    },
+    {
+     "title": "새벽 종로 금은방서 1억 원어치 훔치고 시민 흉기 위협한 50대…구속영...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-19T14:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621713?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1221,
-  "matched": 613,
-  "avgLeadMin": 930,
+  "flagged": 1220,
+  "matched": 611,
+  "avgLeadMin": 932,
   "recent": [
    {
     "keyword": "하정우",
