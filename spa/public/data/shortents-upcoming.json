@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T00:25:30.290Z",
+ "builtAt": "2026-12-19T00:35:33.453Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,65 +13,32 @@
   {
    "keyword": "이재명 트럼프 대통령",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 83,
-   "recent20": 21,
-   "press": 58,
-   "firstArticleAt": "2026-12-18T23:11:00.000Z",
+   "articles90": 84,
+   "recent20": 14,
+   "press": 60,
+   "firstArticleAt": "2026-12-18T23:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, '주한미군 철수' 압박…이 대통령 \"우리 스스로 방어\" 맞불",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-19T00:24:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324795&inflow=N"
+     "title": "트럼프, 韓핵잠에 \"많은 일 해내고 있어\" 즉답 안 해",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-19T00:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550308?sid=101"
     },
     {
-     "title": "李 “한국도 충분한 국방비 지출” 강조… 트럼프는 주한미군 비용 카드...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-19T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184246?sid=100"
+     "title": "트럼프 ‘주한미군 철수’ 카드에…美 언론 “집권 1기보다 노골적”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-19T00:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004694538?sid=104"
     },
     {
-     "title": "李 대통령 기다리던 트럼프, 함께 서자 골프 스윙…취재진 문답만 7분",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-19T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892224?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "한미 정상 대화",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 26,
-   "recent20": 6,
-   "press": 18,
-   "firstArticleAt": "2026-12-18T22:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한미정상 4번째 대좌…주한미군 철수 가능성까지 거론",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-19T00:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937863?sid=100"
-    },
-    {
-     "title": "李 “한국도 충분한 국방비 지출” 강조… 트럼프는 주한미군 비용 카드...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-19T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184246?sid=100"
-    },
-    {
-     "title": "'주한미군 철수'로 압박한 트럼프, '자주국방'으로 맞선 이 대통령",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-19T00:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540056?sid=100"
+     "title": "트럼프 \"내년 김정은과 회동 잡힐듯…남북 대화하면 좋을 것\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-19T00:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195962?sid=104"
     }
    ]
   },
@@ -80,74 +47,75 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 7,
-   "press": 16,
+   "articles90": 18,
+   "recent20": 5,
+   "press": 18,
    "firstArticleAt": "2026-12-18T23:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-19T00:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016508834?sid=101"
+    },
+    {
+     "title": "李대통령, 지방이전 반발 한은에 \"공공기관 이전 불가피, 협조하길\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-19T00:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858562?sid=100"
+    },
+    {
      "title": "이 대통령, 한은 지방이전 반발에 \"예외될 수 없다, 협조하라\"",
      "press": "sidae.com",
      "publishedAt": "2026-12-19T00:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/417/0001168502?sid=100"
-    },
-    {
-     "title": "李대통령 한은 지방이전 반발에 “불편해도 국가정책 협조하라”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-19T00:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006427921?sid=100"
-    },
-    {
-     "title": "李대통령, 한은 지방 이전 반발에 \"국가 정책에 협조하길\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-19T00:20:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096952"
     }
    ]
   },
   {
-   "keyword": "북한 노동당 전원회의",
+   "keyword": "주말 강추위 폭설",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-18T23:05:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-18T23:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "북, 노동당 전원회의 확대회의 어제 소집…새해 국정방향 토의",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-19T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411639?sid=100"
-    },
-    {
-     "title": "北, 김정은 주재로 노동당 전원회의 소집…내년 국정방향 논의",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-18T23:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005457602?sid=100"
-    },
-    {
-     "title": "북한, 당 전원회의 소집...\"새해 국정 방향 확정\"",
+     "title": "[날씨] 주말 체감 -10℃ 영하권 추위...내일은 곳곳 눈비",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-18T23:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449038?sid=100"
+     "publishedAt": "2026-12-19T00:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449049?sid=103"
+    },
+    {
+     "title": "‘이제 다시 롱패딩 꺼내야 하나’…주말 내내 영하권 추위",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-19T00:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841179?sid=102"
+    },
+    {
+     "title": "주말 내내 강추위…20일 강원·제주 폭설",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-19T00:09:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095142"
     }
    ]
   },
   {
    "keyword": "임찬규와 결혼하는 손새은",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-18T23:05:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-18T23:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,43 +140,76 @@
    ]
   },
   {
-   "keyword": "임찬규 오늘 결혼",
+   "keyword": "버스",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-18T23:05:00.000Z",
+   "articles90": 31,
+   "recent20": 4,
+   "press": 3,
+   "firstArticleAt": "2026-12-18T23:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "손나은 동생 골퍼 손새은, LG 임찬규와 오늘(19일) 결혼",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-19T00:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056908"
+     "title": "[GJ포토] 2026 웰니버스 어워즈 대한민국 레이싱모델상 수상자들",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-19T00:22:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787013"
     },
     {
-     "title": "'LG 다승왕' 임찬규·손새은 오늘(19일) 결혼…5년 열애 결실",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-18T23:54:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853138"
+     "title": "[GJ포토] 전요셉-박엄지, '2026 웰니버스 어워즈 웰니스 리더스 대상 수...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-19T00:20:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787012"
     },
     {
-     "title": "LG 임찬규·손새은, 오늘 웨딩마치…손나은도 새 가족 맞이",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-18T23:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000764114"
+     "title": "[GJ포토] 코치아카데미 창용찬 원장, '2026 웰니버스 어워즈 공로패 수상...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-19T00:18:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787011"
+    }
+   ]
+  },
+  {
+   "keyword": "대학가 탄핵 규탄 공동행동",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-18T23:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[주간핫이슈] 조희대 탄핵에 대학생들도 목소리 높인 이유",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-19T00:00:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199551"
+    },
+    {
+     "title": "고려대 이어 연세대도 ‘대법원장 탄핵소추 규탄’ 학생총회 개최키로",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-18T23:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003489946?sid=100"
+    },
+    {
+     "title": "고려대 이어 서울대·연세대도 학생총회 추진...'曺탄핵 반대' 대학가 확...",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-18T23:16:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328659/?sc=Naver"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1309,
-  "matched": 663,
-  "avgLeadMin": 930,
+  "flagged": 1311,
+  "matched": 662,
+  "avgLeadMin": 929,
   "recent": [
    {
     "keyword": "통합심의 통과 8곳 재건축",
