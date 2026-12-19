@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T20:52:49.893Z",
+ "builtAt": "2026-12-19T21:02:52.865Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,11 +8,44 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
- "candidates": [],
+ "measured": 20,
+ "candidates": [
+  {
+   "keyword": "조희대 탄핵 총회 개최",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-19T20:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "필버 대결 예고에 '曺탄핵' 여론전 격화…연말 '강 대 강' 대치",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-19T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016509314?sid=100"
+    },
+    {
+     "title": "대학가 '탄핵 반발'·美 '무역적자 청구서'...이 대통령 내우외환",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-19T21:00:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328685/?sc=Naver"
+    },
+    {
+     "title": "[대학가, 시대를 묻다] 고려대 이어 중앙대·연세대 학생총회…시국선언...",
+     "press": "kor.theasian.asia",
+     "publishedAt": "2026-12-19T20:38:00.000Z",
+     "link": "http://kor.theasian.asia/archives/426663"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
-  "flagged": 1210,
+  "flagged": 1211,
   "matched": 597,
   "avgLeadMin": 936,
   "recent": [
