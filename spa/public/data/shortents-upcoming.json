@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T15:31:08.804Z",
+ "builtAt": "2026-12-19T15:41:11.848Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "종로 금은방 절도",
@@ -48,10 +48,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-19T14:06:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-19T14:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -74,44 +74,12 @@
      "link": "https://www.bntnews.co.kr/article/view/bnt202612190140"
     }
    ]
-  },
-  {
-   "keyword": "시국선언 만민공동회 한동훈",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-19T14:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] ‘수사 악연’ 전병헌도 한동훈과 시국선언…“괴물독재 타도”...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-19T14:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003065297?sid=100"
-    },
-    {
-     "title": "[현장] 한동훈 의원, 국회 만민공동회서 조희대 탄핵 규탄...\"민주공화정...",
-     "press": "news2day.co.kr",
-     "publishedAt": "2026-12-19T14:08:00.000Z",
-     "link": "https://www.news2day.co.kr/article/20261219500025"
-    },
-    {
-     "title": "한동훈 “미치도록 사랑하는 대한민국, 지키고 싶다”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-19T14:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002739321?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1216,
-  "matched": 606,
+  "flagged": 1215,
+  "matched": 605,
   "avgLeadMin": 933,
   "recent": [
    {
