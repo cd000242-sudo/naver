@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T16:01:18.534Z",
+ "builtAt": "2026-12-19T16:11:21.685Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,15 +11,48 @@
  "measured": 10,
  "candidates": [
   {
+   "keyword": "엄지성",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-19T14:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'2경기 연속골' 엄지성, 프레스턴전 선제골…스완지 1-1 무승부",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-19T15:54:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853365"
+    },
+    {
+     "title": "스완지시티 엄지성 연속골, 시즌 두자릿수 공격P(6골4도움)",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-19T15:39:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/025/0003573774"
+    },
+    {
+     "title": "'韓 EPL 16호' 꿈 아니다! 엄지성 또 터졌다…2G 연속골→新 감독 부임 ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-19T15:31:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/311/0002091403"
+    }
+   ]
+  },
+  {
    "keyword": "굿파트너 2",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-19T14:38:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-19T15:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -42,77 +75,13 @@
      "link": "https://m.entertain.naver.com/article/312/0000789668"
     }
    ]
-  },
-  {
-   "keyword": "대법원장 탄핵 반대 시민",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-19T14:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "尹 탄핵 땐 국밥에 핫팩까지…그 많던 '개념 연예인'들, 지금은 어디에",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-19T15:56:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=134803"
-    },
-    {
-     "title": "[쇼츠] 국힘, 탄핵 반대 거리 투쟁 \"정권 끝낼 때까지 분노 식어선 안 돼...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-19T15:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3458893"
-    },
-    {
-     "title": "[줌인] ‘탄핵 반대’ 대학가, 이제는 '집회 이후 역량’이 시험대",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-19T15:00:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612192351247474c80e3d9589_1"
-    }
-   ]
-  },
-  {
-   "keyword": "종로 금은방 절도",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-19T14:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "새벽 금은방 진열대 부수고 귀금속 훔친 50대 구속영장",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-19T15:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449288?sid=102"
-    },
-    {
-     "title": "종로 금은방서 1억 원 어치 훔치고 시민 위협한 50대…경찰, 구속영장 신...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-19T14:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411752?sid=102"
-    },
-    {
-     "title": "종로 금은방에서 1억원어치 훔친 50대… 도주 20분 만에 체포",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-19T14:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001212740?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1214,
-  "matched": 604,
-  "avgLeadMin": 934,
+  "matched": 603,
+  "avgLeadMin": 935,
   "recent": [
    {
     "keyword": "하정우",
