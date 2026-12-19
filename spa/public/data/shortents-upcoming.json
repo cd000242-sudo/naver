@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T04:18:47.340Z",
+ "builtAt": "2026-12-19T04:28:55.680Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "트럼프 주한미군 철수",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 30,
-   "recent20": 6,
-   "press": 27,
-   "firstArticleAt": "2026-12-19T02:49:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한미 정상회담 시종일관 '신경전'...트럼프, 안보·무역 내세워 통상압...",
-     "press": "sateconomy.co.kr",
-     "publishedAt": "2026-12-19T04:16:00.000Z",
-     "link": "https://sateconomy.co.kr/news/view/1065586338792749"
-    },
-    {
-     "title": "트럼프 '주한미군 철수' 공개언급…전작권 전환 부담 커지나",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-19T04:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550328?sid=101"
-    },
-    {
-     "title": "트럼프, 이 대통령 앞 \"미군 철수\" 거론…전작권 협상 변수",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-19T04:08:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107439"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁 대구 행진",
-   "sources": [
-    "signal.bz"
-   ],
    "articles90": 29,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-19T02:49:00.000Z",
+   "recent20": 8,
+   "press": 24,
+   "firstArticleAt": "2026-12-19T02:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "장동혁 대표, 대법원장 탄핵 기각 청년 행진 참석",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-19T04:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016509040?sid=100"
+     "title": "트럼프, 전작권 질문에 주한미군 철수 거론…환수 목표연도 도출 부담[...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-19T04:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014393958?sid=100"
     },
     {
-     "title": "'탄핵 규탄 행진' 찾은 장동혁...\"독재 맞서는 발걸음\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-19T04:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449119?sid=100"
+     "title": "트럼프가 콕 집은 대미 무역흑자…관세 인상·대미 투자 압박으로 번지...",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-19T04:22:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889827"
     },
     {
-     "title": "[포토] 장동혁, '헌법 103조' 조끼 입고 대구 청년 도보행진 동참",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-19T03:58:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369261"
-    }
-   ]
-  },
-  {
-   "keyword": "텝스 개인정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-19T02:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'토종 영어시험' 텝스 개인정보 유출…87시간 만에 인지",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-19T04:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168297?sid=102"
-    },
-    {
-     "title": "서울대 '텝스' 홈페이지 개인정보 유출…시험 접수 기간 연장",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-19T04:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983368?sid=102"
-    },
-    {
-     "title": "영어시험 텝스 홈페이지 회원 개인정보 유출",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-19T04:14:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547687"
+     "title": "트럼프, 한·미 정상회담서 주한미군 철수 위협…안보·무역 연계해 압...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-19T04:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004184276?sid=100"
     }
    ]
   },
@@ -111,30 +47,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 4,
-   "press": 12,
+   "articles90": 18,
+   "recent20": 6,
+   "press": 17,
    "firstArticleAt": "2026-12-19T03:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국힘, 李대통령 ‘강금실·홍익표 임명’에 “국익보다 내 편 챙기기”",
-     "press": "kookje.co.kr",
+     "title": "미국 간 이 대통령, 강금실-홍익표 임명안 재가",
+     "press": "busan.com",
+     "publishedAt": "2026-12-19T04:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001412513?sid=102"
+    },
+    {
+     "title": "李대통령, 청문보고서 없이 강금실 국정원장·홍익표 통일장관 임명",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-19T04:22:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907404"
+    },
+    {
+     "title": "국민의힘 \"문제 인사 임명하러 순방 갔나?...일방통행\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-19T04:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449124?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "장동혁 대구 행진",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 21,
+   "recent20": 5,
+   "press": 17,
+   "firstArticleAt": "2026-12-19T03:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대법원장 탄핵 반대 360㎞ 도보 행진 출발…대전 거쳐 국회로",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-19T04:22:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107442"
+    },
+    {
+     "title": "장동혁 \"열두 척으로 전장 나가는 심정\"…대구서 조희대 탄핵 반대 행진",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-19T04:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621683?sid=100"
+    },
+    {
+     "title": "장동혁 대구 행진 동참…\"조희대 대법원장 탄핵, 360㎞ 국토대장정으로...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-19T04:20:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853212"
+    }
+   ]
+  },
+  {
+   "keyword": "텝스 개인정보 유출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
+   "recent20": 6,
+   "press": 15,
+   "firstArticleAt": "2026-12-19T03:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울대 텝스(TEPS) 홈페이지 해킹…회원 개인정보 유출, 서비스 중단",
+     "press": "dailysecu.com",
+     "publishedAt": "2026-12-19T04:26:00.000Z",
+     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210361"
+    },
+    {
+     "title": "영어시험 텝스 홈페이지 해킹…생년월일·전화번호 등 유출에 일시 폐쇄",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-19T04:21:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261219000088"
+    },
+    {
+     "title": "'토종 영어시험' 텝스 개인정보 유출…87시간 만에 인지",
+     "press": "dailian.co.kr",
      "publishedAt": "2026-12-19T04:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000164354?sid=100"
-    },
-    {
-     "title": "국민의힘 “이 대통령, 순방 중 ‘문제투성이’ 장관 줄줄이 임명…민심...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-19T04:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012316613?sid=100"
-    },
-    {
-     "title": "野 “李, 순방 중 문제 인사 5명째 기습 임명…민의 안중에 없어”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-19T04:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573748?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/119/0003168297?sid=102"
     }
    ]
   },
@@ -145,12 +145,18 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-19T02:52:00.000Z",
+   "firstArticleAt": "2026-12-19T03:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "공무원 정년연장 법안 발의·국공노 한국노총행 불발 등 이슈된 한주",
+     "press": "public25.com",
+     "publishedAt": "2026-12-19T04:22:00.000Z",
+     "link": "https://www.public25.com/news/articleView.html?idxno=60521"
+    },
     {
      "title": "인천소방학교, 신임 소방공무원 138명 배출",
      "press": "incheonin.com",
@@ -162,20 +168,14 @@
      "press": "hyunbulnews.com",
      "publishedAt": "2026-12-19T03:06:00.000Z",
      "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507005"
-    },
-    {
-     "title": "[포토] 원주시·공무원노조 ‘근무시간 면제제도 노사합의’",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-19T02:52:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612190013?mtm_campaign=naver"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1293,
-  "matched": 648,
+  "flagged": 1291,
+  "matched": 647,
   "avgLeadMin": 916,
   "recent": [
    {
