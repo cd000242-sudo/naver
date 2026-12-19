@@ -96,14 +96,14 @@ function spreadEvenly(cells: readonly StoryCell[], max: number): StoryCell[] {
 }
 
 /** Resolves null when the work is slower than the limit or the run is cancelled. */
-function within<T>(work: Promise<T>, ms: number, signal?: AbortSignal): Promise<T | null> {
+export function within<T>(work: Promise<T>, ms: number, signal?: AbortSignal): Promise<T | null> {
   return new Promise((resolve, reject) => {
-    if (signal?.aborted) { resolve(null); return; }
     const finish = (value: T | null): void => { clearTimeout(timer); signal?.removeEventListener('abort', onAbort); resolve(value); };
     const onAbort = (): void => finish(null);
     const timer = setTimeout(() => finish(null), ms);
     signal?.addEventListener('abort', onAbort, { once: true });
     work.then(finish, (error) => { clearTimeout(timer); signal?.removeEventListener('abort', onAbort); reject(error); });
+    if (signal?.aborted) onAbort();
   });
 }
 

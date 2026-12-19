@@ -32,6 +32,18 @@ beforeEach(() => {
 });
 
 describe('parseVerdicts — overlayOnly', () => {
+  it('keeps a verified scene but drops portrait collages and unrelated subtitles on episode sections', async () => {
+    mocks.judge.mockResolvedValue(JSON.stringify([
+      verdict({ index: 1, watermark: true, soloSubject: false, evidenceLevel: 'portrait' }),
+      verdict({ index: 2, watermark: true, soloSubject: true, evidenceLevel: 'portrait', captionConflict: true }),
+      verdict({ index: 3, textOverlay: true, soloSubject: false, evidenceLevel: 'context' }),
+    ]));
+    const saved: FetchedCandidate[] = [];
+    await runVisionGate([photo('grid'), photo('subtitle'), photo('talk')], route, createVisionBudget(3), {
+      originalTopic: '나솔 35기 영수', mainSubject: '영수', heading: '선택', headingBody: '영수에게 손도장을 남겼어요.',
+    }, undefined, undefined, item => saved.push(item));
+    expect(saved.map(item => item.candidate.url)).toEqual([photo('talk').candidate.url]);
+  });
   it('retains the scene grade and lead visibility on a credited photo', async () => {
     mocks.judge.mockResolvedValue(JSON.stringify([verdict({ watermark: true, soloSubject: true, evidenceLevel: 'direct' })]));
     const saved: FetchedCandidate[] = [];

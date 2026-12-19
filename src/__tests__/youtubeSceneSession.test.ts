@@ -16,6 +16,43 @@ function fake() {
 }
 
 describe('post-wide YouTube capture session', () => {
+  it('releases a late browser after the opening deadline', async () => {
+    vi.useFakeTimers();
+    try {
+      const f = fake();
+      const session = createYoutubeSceneSourceSession();
+      const deps = { ...f.deps, openBrowser: async () => {
+        await new Promise(resolve => setTimeout(resolve, 5000));
+        return f.deps.openBrowser();
+      } };
+      const results: number[] = [];
+      const pending = session.get({ mainSubject: '백골', deps, maxMs: 800 }).search('백골 발견', 2).then(items => results.push(items.length));
+      await vi.advanceTimersByTimeAsync(1000);
+      expect(results).toEqual([0]);
+      await vi.advanceTimersByTimeAsync(5000);
+      await pending;
+      await session.dispose();
+      expect(f.close).toHaveBeenCalledTimes(1);
+      expect(f.capture).not.toHaveBeenCalled();
+    } finally { vi.useRealTimers(); }
+  });
+  it('returns the earlier frame when a later shot and browser cleanup stall', async () => {
+    vi.useFakeTimers();
+    try {
+      const f = fake();
+      f.capture.mockResolvedValueOnce({ status: 'ok', buffer: Buffer.from('1') }).mockImplementationOnce(() => new Promise(() => {}));
+      f.close.mockImplementationOnce(() => new Promise(() => {}));
+      const session = createYoutubeSceneSourceSession();
+      const source = session.get({ mainSubject: '백골', deps: f.deps, maxMs: 800 });
+      const results: number[] = [];
+      const pending = source.search('백골 발견', 3).then(items => results.push(items.length));
+      await vi.advanceTimersByTimeAsync(6500);
+      expect(results).toEqual([1]);
+      expect(f.close).toHaveBeenCalledTimes(1);
+      await pending;
+      await session.dispose();
+    } finally { vi.useRealTimers(); }
+  });
   it('shares one query search but keeps each explicit heading storyboard selection separate', async () => {
     const f = fake(); const session = createYoutubeSceneSourceSession();
     const options = { mainSubject: '백골', deps: f.deps, visionRoute: { free: true } as any,

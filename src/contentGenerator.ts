@@ -97,7 +97,7 @@ import { auditAffiliateReviewDepth } from './content/affiliateReviewDepth.js';
 import { buildAffiliateConversionStructureContract } from './content/affiliateConversionStructure.js';
 import { describeGroundingDecision, isGroundingExplicitlyEnabled } from './content/groundingCostPolicy.js';
 import { buildSituationDepthContract } from './content/situationDepthContract.js';
-import { findCardSubject, SCENE_REVIEW, STORY_DEPTH, useFullScenes } from './content/homefeedStoryBrief.js';
+import { clarifySceneDialogue, findCardSubject, SCENE_REVIEW, STORY_DEPTH, useFullScenes } from './content/homefeedStoryBrief.js';
 import { buildSituationTitleContract, type SituationTitleMode } from './content/situationTitleContract.js';
 import { selectBestTitleCandidate } from './content/titleCandidateSelection.js';
 import { isHomefeedQuoteGrounded } from './content/homefeedTitleRank.js';
@@ -1828,6 +1828,11 @@ export function finalizeStructuredContent(
   // ✅ [2026-03-14] 연속 줄바꿈 정리 (AI가 생성한 \n\n\n → \n\n, 본문 내 이중 빈 줄 방지)
   finalContent = removeInternalStructureMarkersFromContent(finalContent);
   finalContent = normalizeContentLineBreaks(finalContent);
+  if (source.contentMode === 'homefeed' && !source.url && resolveCategory(resolvePromptCategoryHint(source, 'homefeed')) === 'entertainment') {
+    const beforeDialogue = contentTextOf(finalContent);
+    finalContent = clarifySceneDialogue(finalContent, source.customPrompt);
+    recordPostProcessStep('clarifySceneDialogue', beforeDialogue, contentTextOf(finalContent));
+  }
 
   // [v2.10.393] 사후 문단 분할 재활성화 — 한국어 종결어미만 split하는 안전 정규식 적용.
   //   사용자 보고 (v2.10.392): AI prompt 의미응집 블록 적용했어도 한 뭉텅이로 출력됨.

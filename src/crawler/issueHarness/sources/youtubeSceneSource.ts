@@ -1,9 +1,7 @@
-// src/crawler/issueHarness/sources/youtubeSceneSource.ts
 // "youtube-scene" photo source (2026-11-29 사장님: "유튜브나 공식 사이트 등에서 자동으로 캡처해 와야지").
 // For one heading query: search YouTube → keep only broadcasters' own clips about the subject → open each moment
 // in a headless page, screenshot the video frame (subtitles burned in, like a broadcast capture) → drop ads,
 // blank frames and near-duplicates → candidates with the watch address (&t=) and "사진 : 방송사 프로그램".
-// One source object lives for one collection run, so the capture budget covers the whole post.
 //
 // [2026-12-02] Measured on the owner's 대학로 post:
 //   - One browser now serves the whole run (closed when the budget is spent and by dispose() at the end of the run).
@@ -18,6 +16,7 @@ import type { IssueCandidateImage, IssueSourceAdapter } from '../types.js';
 import type { IssueVisionRoute } from '../visionRoute.js';
 import { isBlankFrame, measureFrame, type MeasuredFrame } from './youtubeSceneFrame.js';
 import { defaultMomentPickDeps, pickSceneMoments, type SceneHeading } from './youtubeSceneMomentPick.js';
+import { timedSceneWindow } from './youtubeSceneDeadline.js';
 import { buildSceneCredit } from './youtubeSceneOfficial.js';
 import { pickSceneVideos } from './youtubeScenePick.js';
 import { createShotPlanner, type PlannedShot } from './youtubeScenePlan.js';
@@ -126,8 +125,8 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Yout
   let browser: SceneBrowser | null = null;
 
   const aborted = (): boolean => disposed || controller.signal.aborted;
-  const budgetLeft = (): boolean => shotsTaken < maxShots
-    && activeMs + (activeStartedAt === null ? 0 : Math.max(0, deps.now() - activeStartedAt)) < maxMs;
+  const remainingMs = (): number => maxMs - activeMs - (activeStartedAt === null ? 0 : Math.max(0, deps.now() - activeStartedAt));
+  const budgetLeft = (): boolean => shotsTaken < maxShots && remainingMs() > 0;
 
   function updateContext(next: SceneSourceOptions): void {
     if (next.signal && !signalCleanup.has(next.signal)) {
@@ -155,7 +154,7 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Yout
   async function closeBrowser(): Promise<void> {
     const open = browser;
     browser = null;
-    if (open) await open.close().catch(() => undefined);
+    if (open) await open.close();
   }
 
   /**
@@ -233,7 +232,7 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Yout
     for (const shot of plan) {
       if (aborted() || !budgetLeft()) break;
       try {
-        browser ??= await deps.openBrowser();
+        browser ??= await timedSceneWindow(() => deps.openBrowser(), remainingMs, controller.signal, deps.log);
         if (aborted() || !budgetLeft()) break;
         const candidate = await shoot(browser, shot, query, tally);
         if (candidate) found.push(candidate);

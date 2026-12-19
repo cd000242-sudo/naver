@@ -16,6 +16,7 @@ import type { Browser, BrowserContext, Page } from 'playwright';
 import { launchAdaptedBrowser, type AdaptedBrowser } from '../../../automation/browserAdapter.js';
 import { sceneWatchUrl } from '../sceneCaptureFiles.js';
 import { SCENE_PAGE, SCENE_WINDOW_FALLBACK_NOTICE, sceneWindowLayout, type SceneCaptureView } from '../sceneCaptureView.js';
+import { within } from './youtubeSceneMomentPick.js';
 import { isAdPlayback, type ScenePlayerState } from './youtubeSceneFrame.js';
 
 export type SceneCaptureStatus = 'ok' | 'ad' | 'error' | 'timeout' | 'aborted';
@@ -157,15 +158,15 @@ export async function openSceneBrowser(view?: SceneCaptureView): Promise<SceneBr
   try {
     context = await browser.newContext({ viewport: { ...SCENE_PAGE }, locale: 'ko-KR' });
   } catch (error) {
-    await adapted.close().catch(() => undefined);
+    await within(adapted.close(), 2_000).catch(() => undefined);
     throw error;
   }
   const shown: ShownTab | undefined = visible ? { page: null } : undefined;
   return {
     capture: (videoId, second, expected, signal) => captureMoment(context, videoId, second, expected, signal, shown),
     async close() {
-      await context.close().catch(() => undefined);
-      await adapted.close();
+      try { await within(context.close(), 2_000); }
+      finally { await adapted.close(); }
     },
   };
 }

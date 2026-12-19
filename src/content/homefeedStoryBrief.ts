@@ -1,6 +1,35 @@
 import { parseRequestedBodyLength } from '../contentRequestedLength.js';
 import { userAuthoredPrompt } from '../contentRequestSections.js';
 
+const hasFinalConsonant = (name: string) => (name.charCodeAt(name.length - 1) - 0xac00) % 28 !== 0;
+
+/** Keep quoted speech intact. Only split an approach and a question when the
+ * questioner's name is repeated verbatim and the original tense is explicit. */
+function clarifyParagraph(text: string): string {
+  const approach = /^((?:[가-힣]{1,10} ){0,4}[가-힣]{1,10}[을를] 들고 )?([가-힣]{2,4})에게 (다가간|간) ([가-힣]{2,4})에게 (\2[이가] [가-힣0-9 ,]{1,70}물었(어요|죠|습니다|다)\.)/;
+  const choice = /^([가-힣]{2,4})에게 직진한 ((?:[가-힣0-9]{1,8} ){0,3}[가-힣]{2,4}[은는] (?:첫인상|최종) 선택에서 )그를 (?=고르|고른|골랐|선택했)/;
+  return text.replace(approach, (all, prop, listener, movement, actor, question, ending) => {
+    if (listener === actor) return all;
+    const action = movement === '간' ? '갔' : '다가갔';
+    return actor + (hasFinalConsonant(actor) ? '은 ' : '는 ') + (prop || '') + listener + '에게 ' + action + ending + '. ' + question;
+  }).replace(choice, (_, name, subject) => subject + name + (hasFinalConsonant(name) ? '을 ' : '를 '));
+}
+
+type DialogueFields = { introduction?: string; bodyPlain?: string; bodyHtml?: string; content?: string;
+  headings?: ReadonlyArray<{ title?: string; content?: string; body?: string }> };
+export function clarifySceneDialogue<T extends DialogueFields>(draft: T, prompt?: string): T {
+  if (userAuthoredPrompt(prompt)) return draft;
+  const plain = (text?: string) => typeof text === 'string' ? text.split('\n').map(clarifyParagraph).join('\n') : text;
+  return {
+    ...draft,
+    introduction: plain(draft.introduction), bodyPlain: plain(draft.bodyPlain), content: plain(draft.content),
+    bodyHtml: typeof draft.bodyHtml === 'string'
+      ? draft.bodyHtml.replace(/(<p(?:\s[^>]*)?>)([^<]+)/gi, (_, tag, text) => tag + clarifyParagraph(text)) : draft.bodyHtml,
+    headings: Array.isArray(draft.headings)
+      ? draft.headings.map(h => ({ ...h, content: plain(h.content), body: plain(h.body) })) : draft.headings,
+  };
+}
+
 /** Reference titles are untrusted. Pass only a participant supported by the
  * selected cohort and the underlying text, never the proposed headline. */
 export function findCardSubject(prompt: string | undefined, keyword: string, material: string): string | undefined {

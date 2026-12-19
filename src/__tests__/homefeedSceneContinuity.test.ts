@@ -5,7 +5,7 @@ import { sampleVoiceProfile } from '../contentVoiceProfile';
 import { renderBlueprintMaterial } from '../content/blueprint/renderBlueprintMaterial';
 import { buildContentJsonOutputFormat } from '../contentJsonPromptFormat';
 import { applyKeywordPrefixToTitle } from '../contentKeywordPrefix';
-import { findCardSubject, useFullScenes, SCENE_REVIEW } from '../content/homefeedStoryBrief';
+import { clarifySceneDialogue, findCardSubject, useFullScenes, SCENE_REVIEW } from '../content/homefeedStoryBrief';
 import { resolveHomefeedIssueHint } from '../content/homefeedIssueHint';
 
 const input = {
@@ -14,6 +14,36 @@ const input = {
 };
 
 describe('홈판 인물 기사 구성과 문장 반복 방지', () => {
+  it('separates the approach from the question in the live draft without touching the answer', () => {
+    const line = '꽃다발과 첫인상 증명서를 들고 정숙에게 간 영수에게 정숙이 얼마나 예쁘다고 생각하느냐고 물었어요. 영수는 “별로 안 예쁘다”라고 답했죠.';
+    const clean = '영수는 꽃다발과 첫인상 증명서를 들고 정숙에게 갔어요. 정숙이 얼마나 예쁘다고 생각하느냐고 물었어요. 영수는 “별로 안 예쁘다”라고 답했죠.';
+    const draft = { headings: [{ title: '대답', content: line }], bodyPlain: line, bodyHtml: '<p>' + line + '</p>' };
+    const edited = clarifySceneDialogue(draft);
+    expect(edited.headings[0].content).toBe(clean);
+    expect(edited.bodyPlain).toBe(clean);
+    expect(edited.bodyHtml).toBe('<p>' + clean + '</p>');
+    const strong = '<mark>대화</mark></p>';
+    expect(clarifySceneDialogue({ bodyHtml: '<p>' + line + strong }).bodyHtml).toBe('<p>' + clean + strong);
+    expect(clarifySceneDialogue(edited)).toEqual(edited);
+    expect(draft.bodyPlain).toBe(line);
+  });
+
+  it('removes ambiguous pronouns with the correct particle for different participants', () => {
+    const introduction = '정숙에게 직진한 나솔 35기 영수는 첫인상 선택에서 그를 고르고 마음을 전했어요.';
+    expect(clarifySceneDialogue({ introduction }).introduction).toBe('나솔 35기 영수는 첫인상 선택에서 정숙을 고르고 마음을 전했어요.');
+    expect(clarifySceneDialogue({ bodyPlain: '유나에게 직진한 민준은 최종 선택에서 그를 골랐어요.' }).bodyPlain)
+      .toBe('민준은 최종 선택에서 유나를 골랐어요.');
+    expect(clarifySceneDialogue({ bodyPlain: '유나에게 다가간 민준에게 유나가 이유를 물었죠.' }).bodyPlain)
+      .toBe('민준은 유나에게 다가갔죠. 유나가 이유를 물었죠.');
+  });
+
+  it('leaves quotes, third parties, unrelated prose and personal instructions intact', () => {
+    const bodyPlain = '유나에게 간 민준에게 유나가 이유를 물었어요.';
+    for (const line of ['“' + bodyPlain + '”', bodyPlain.replace('유나가', '수지가'), '처음 본 민준에게 유나가 이유를 물었어요.']) {
+      expect(clarifySceneDialogue({ bodyPlain: line }).bodyPlain).toBe(line);
+    }
+    expect(clarifySceneDialogue({ bodyPlain }, '원문 유지').bodyPlain).toBe(bodyPlain);
+  });
   it('checks the lead and the ending for recaps even without a custom prompt', () => {
     expect(SCENE_REVIEW).toContain('도입 두 번째 문장');
     expect(SCENE_REVIEW).toContain('마지막 인용');
