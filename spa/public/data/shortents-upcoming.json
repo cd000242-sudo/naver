@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T23:33:50.834Z",
+ "builtAt": "2026-12-19T23:43:53.821Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,43 +11,43 @@
  "measured": 20,
  "candidates": [
   {
-   "keyword": "롯데 자이언츠",
+   "keyword": "도로",
    "sources": [
     "google"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-19T22:08:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-19T22:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전라도 오려낸 지도 영상에 '좋아요'…롯데 투수 김현우 논란",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-19T23:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005457708?sid=102"
+     "title": "[전국 지역별 오늘의 날씨 및 내일날씨,오늘 동쪽 지역 중심 비/눈, 도로...",
+     "press": "economytalk.kr",
+     "publishedAt": "2026-12-19T23:16:00.000Z",
+     "link": "https://www.economytalk.kr/news/articleView.html?idxno=425996"
     },
     {
-     "title": "롯데 자이언츠 '아픈 손가락' 데이비슨, 마이애미 말린스행...40인 로스...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-19T22:45:00.000Z",
-     "link": "https://m.sports.naver.com/wbaseball/article/241/0003547515"
+     "title": "광주∼강진 고속도로 24일 개통…나들목마다 남도 관광지",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-19T23:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016509413?sid=103"
     },
     {
-     "title": "마이애미 말린스, 롯데 출신 좌완 데이비슨에 스프링캠프 초청권…롱릴...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-19T22:08:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1184717"
+     "title": "당진서 승용차가 도로표지판 기둥 들이받아…60대 숨져",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-19T22:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009354628?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1212,
-  "matched": 602,
-  "avgLeadMin": 935,
+  "flagged": 1206,
+  "matched": 597,
+  "avgLeadMin": 929,
   "recent": [
    {
     "keyword": "김민석 조희대 탄핵 당론",
