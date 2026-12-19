@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T23:13:44.100Z",
+ "builtAt": "2026-12-19T23:23:47.811Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 19,
  "candidates": [
   {
    "keyword": "굿파트너 2",
@@ -16,13 +16,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 5,
-   "press": 11,
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
    "firstArticleAt": "2026-12-19T22:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'굿파트너2' 장나라, 박해진 궤변에 폭발-권력의 민낯",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-19T23:16:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97150"
+    },
     {
      "title": "‘굿파트너2’ 최고 17.9% 거침없다…장나라, 권해효에 폭발 [TV핫스팟]",
      "press": "sportsworldi.com",
@@ -34,12 +40,38 @@
      "press": "xportsnews.com",
      "publishedAt": "2026-12-19T23:00:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002091443"
+    }
+   ]
+  },
+  {
+   "keyword": "세르비아 폭발 러시아 배후",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-19T22:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美, 세르비아 공장 폭발 배후로 러시아 지목… 우크라이나 무기 지원 보...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-19T23:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001212761?sid=104"
     },
     {
-     "title": "장나라, '사기결혼' 당한 미혼모 지켰다..최고 시청률 17.9% [굿파트너2]",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-19T22:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003496486"
+     "title": "\"세르비아 대폭발 배후는 러시아\"...유럽으로 번지는 '그림자전쟁'",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-19T23:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449336?sid=104"
+    },
+    {
+     "title": "\"세르비아 폭발 배후 러시아\"…美 정보당국, GRU '사보타주' 판단",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-19T23:02:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853431"
     }
    ]
   },
@@ -49,12 +81,18 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 1,
+   "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-19T21:48:00.000Z",
+   "firstArticleAt": "2026-12-19T22:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美전문가들 \"트럼프, 거래주의 회귀...전작권·주한미군 청구서 대비해...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-19T23:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396556?sid=100"
+    },
     {
      "title": "“900억 달러 적자” 6번 말했다…트럼프가 보낸 불길한 사인 셋",
      "press": "joongang.co.kr",
@@ -66,51 +104,77 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-19T22:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002449334?sid=104"
-    },
-    {
-     "title": "李·트럼프 마러라고 회담 성적표…핵잠·조선 '실익'과 대미 '청구서' ...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-19T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168350?sid=100"
     }
    ]
   },
   {
-   "keyword": "세르비아 폭발 러시아 배후",
+   "keyword": "부동산",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-19T21:48:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-19T22:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"세르비아 폭발 배후 러시아\"…美 정보당국, GRU '사보타주' 판단",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-19T23:02:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853431"
+     "title": "[윤준의 부동산수첩] 다주택자의 남은 2년, 매도 순서에 세금 달라져",
+     "press": "nbntv.kr",
+     "publishedAt": "2026-12-19T23:20:00.000Z",
+     "link": "https://www.nbntv.kr/news/articleView.html?idxno=341271"
     },
     {
-     "title": "“미국 정보당국, 세르비아 방산공장 폭발 배후는 러시아 군 정보기관”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-19T22:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012316758?sid=104"
+     "title": "전국 부동산등기 신청 줄었는데···서울은 1년 새 26% 증가",
+     "press": "sisajournal-e.com",
+     "publishedAt": "2026-12-19T23:10:00.000Z",
+     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425895"
     },
     {
-     "title": "\"미국 정보당국, 세르비아 폭발 배후로 러시아 군정보국 지목\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-19T22:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411768?sid=104"
+     "title": "부동산시장 새 트렌드, '똘똘한 한 채'보다 '알짜 한 채'[박원갑의 집과...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-19T23:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009354634?sid=110"
+    }
+   ]
+  },
+  {
+   "keyword": "놀면 뭐하니",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-19T22:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘놀면 뭐하니’ 노래만 부르면 터진다‥시청률 6% ‘연속 시청률 3관왕...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-19T23:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001198619"
+    },
+    {
+     "title": "'놀면 뭐하니' 95 서울가요제, 로이킴 대상",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-19T23:14:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305091"
+    },
+    {
+     "title": "멜로망스 김민석, 춤 추고 ‘놀면 뭐하니’ 가요제 금상 받고 “로이야...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-19T22:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005655459"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1209,
+  "flagged": 1211,
   "matched": 598,
   "avgLeadMin": 924,
   "recent": [
