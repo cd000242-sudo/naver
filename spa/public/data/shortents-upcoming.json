@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T01:57:11.699Z",
+ "builtAt": "2026-12-19T02:07:19.770Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,148 +8,59 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "강금실 국정원장 홍익표",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 42,
-   "recent20": 12,
-   "press": 36,
+   "articles90": 48,
+   "recent20": 17,
+   "press": 42,
    "firstArticleAt": "2026-12-19T01:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李, 강금실·홍익표 임명…'방위비·북미대화' 시험대 오른 2기 외교안보...",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-19T01:56:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1437221"
+     "title": "이 대통령, 방미 중 강금실·홍익표 임명…2기 외교·안보라인 출범",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-19T02:06:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=734484"
     },
     {
-     "title": "[속보] 李대통령, 강금실 국정원장·홍익표 통일장관 임명 재가",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-19T01:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/024/0000110447?sid=102"
+     "title": "李대통령, 강금실 국정원장·홍익표 통일장관 임명",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-19T02:06:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261219500059"
     },
     {
-     "title": "이 대통령, 국정원장에 강금실 임명 등 외교안보 인선 마무리",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-19T01:52:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=2026121910481254959817d053b9_12"
-    }
-   ]
-  },
-  {
-   "keyword": "대전 화재 인명구조 최선",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 31,
-   "recent20": 12,
-   "press": 28,
-   "firstArticleAt": "2026-12-19T00:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "韓총리, 대전 숙박시설 화재에 \"인명구조 최선\" 긴급지시",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-19T01:56:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791027"
-    },
-    {
-     "title": "대전 숙박시설 화재로 1명 심정지…한 총리 “인명구조 최선” 긴급지시",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-19T01:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710473?sid=102"
-    },
-    {
-     "title": "[속보]대전 6층 규모 숙박시설 화재…“1명 심정지·5명 중상”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-19T01:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841189?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "중국 메르스 확진",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-19T00:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중국 우루무치 11년 만의 메르스 확진 3명…1명 사망",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-19T01:50:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853171"
-    },
-    {
-     "title": "중국서 11년 만에 메르스 확진자 발생…3명 감명·1명 사망",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-19T01:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014393780?sid=104"
-    },
-    {
-     "title": "中서 11년 만에 메르스 발생…3명 확진·1명 사망",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-19T01:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168275?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "김민재 뮌헨 2-0 승리",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-19T00:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'두 경기 8실점' 뮌헨, 김민재 선발 복귀하자 무실점 승리",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-19T01:38:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/018/0006427948"
-    },
-    {
-     "title": "\"승리 보증 수표\" 김민재, 최하 평점 6점 굴욕→최고 평점 2점 대반전! ...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-19T01:34:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/109/0005655216"
-    },
-    {
-     "title": "베스트11 5명 교체, 김민재 복귀 후 수비진 안정…바이에른 뮌헨, 브레멘...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-19T01:30:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/117/0004134412"
+     "title": "李대통령, 강금실 국정원장·홍익표 통일부 장관 임명안 재가",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-19T02:04:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=20261219105738777324debea800_1"
     }
    ]
   },
   {
    "keyword": "설경구, 美 남우주연상 수상",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 1,
+   "articles90": 7,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-19T00:30:00.000Z",
+   "firstArticleAt": "2026-12-19T00:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘가능한 사랑’ 설경구, 톰 크루즈 제치고 美 비평가협회 남우주연상 ...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-19T01:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004476412"
+    },
     {
      "title": "톰 크루즈 제친 설경구…美 플로리다 비평가협회 남우주연상",
      "press": "yonhapnewstv.co.kr",
@@ -161,118 +72,60 @@
      "press": "stoo.com",
      "publishedAt": "2026-12-19T01:14:00.000Z",
      "link": "http://www.stoo.com/article.php?aid=110447946720"
-    },
-    {
-     "title": "설경구, 톰 크루즈 제치고 美 플로리다비평가협회 남우주연상…‘가능...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-19T01:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/119/0003168270"
     }
    ]
   },
   {
-   "keyword": "대학가 탄핵 규탄 공동행동",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-19T00:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "시국선언 이어지는 대학가…청년들이 목소리 내는 이유",
-     "press": "news.cpbc.co.kr",
-     "publishedAt": "2026-12-19T01:32:00.000Z",
-     "link": "https://news.cpbc.co.kr/article/1177822?division=NAVER"
-    },
-    {
-     "title": "\"움직이는 대학가\" 고려대 이어 서울대·연세대도 학생총회 연다",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-19T01:28:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787024"
-    },
-    {
-     "title": "칼바람 속 9시간, 고대생 2166명 “曺 탄핵 규탄”…격랑 이는 대학가[취...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-19T01:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710469?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "30대 여경 강제추행 징역 3년",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-19T00:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "선배 여경 폭행·성추행 30대 여경, 2심서도 징역 3년",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-19T01:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016347?sid=102"
-    },
-    {
-     "title": "술 취해 선배 여경 강제추행·폭행한 여경…항소심도 징역 3년",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-19T01:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573735?sid=102"
-    },
-    {
-     "title": "선배 여경 강제추행한 30대 여경…2심도 징역 3년",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-19T00:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168265?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "손새은, 임찬규와 오늘 결혼",
+   "keyword": "통화 중 70대 숨지게",
    "sources": [
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-19T00:42:00.000Z",
+   "firstArticleAt": "2026-12-19T01:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "임찬규 장가간다…'손나은 동생' 골퍼 손새은과 5년 열애 결실",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-19T01:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937887?sid=102"
+     "title": "70대 보행자 치어 숨지게 한 20대…과속·통화 중에도 무죄 확정된 이유",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-19T01:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396543?sid=102"
     },
     {
-     "title": "'손나은 동생' 손새은, LG 임찬규와 오늘(19일) 결혼",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-19T01:20:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797641779532884006"
+     "title": "통화 중 과속하다 '무단횡단 70대' 숨지게 한 20대 무죄… 이유는?",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-19T01:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972415?sid=102"
     },
     {
-     "title": "손나은 동생 손새은, LG 임찬규와 5년 열애 끝 오늘(19일) 결혼",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-19T00:42:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110447595859"
+     "title": "통화 중 과속하다 사망사고 낸 20대…법원은 왜 무죄를 선고했나",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-19T01:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006427934?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1301,
-  "matched": 649,
-  "avgLeadMin": 910,
+  "flagged": 1299,
+  "matched": 651,
+  "avgLeadMin": 907,
   "recent": [
+   {
+    "keyword": "엔비디아 수출통제 강화",
+    "hitKeyword": "이창섭 엔비디아 매수",
+    "hitAt": "2026-12-19T11:00:00+09:00",
+    "leadMin": 446
+   },
+   {
+    "keyword": "대전 화재 인명구조 최선",
+    "hitKeyword": "대전 숙박시설 화재",
+    "hitAt": "2026-12-19T11:00:00+09:00",
+    "leadMin": 3
+   },
    {
     "keyword": "이재명과 트럼프 악수",
     "hitKeyword": "트럼프 주한미군 철수 거론",
@@ -320,18 +173,6 @@
     "hitKeyword": "트럼프 김정은 회담 가능성",
     "hitAt": "2026-12-19T07:30:00+09:00",
     "leadMin": 9656
-   },
-   {
-    "keyword": "북한 김정은 식료설비종합공장",
-    "hitKeyword": "트럼프 김정은 회담 가능성",
-    "hitAt": "2026-12-19T07:30:00+09:00",
-    "leadMin": 8619
-   },
-   {
-    "keyword": "김정은 식료설비종합공장 현지지도",
-    "hitKeyword": "트럼프 김정은 회담 가능성",
-    "hitAt": "2026-12-19T07:30:00+09:00",
-    "leadMin": 8569
    }
   ]
  }
