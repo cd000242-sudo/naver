@@ -50,7 +50,7 @@ function illustration(s:Story,i:number,heading:string,actual:boolean):Shot {
 
 export function sectionImages(s:Story){
     const {scene}=s.media;
-    const actual=!!scene||/연예|스포츠/.test(s.category)||needsActualScene(s.keyword,s.title);
+    const actual=!!scene||/연예|스포츠|나는 솔로/.test(s.category)||needsActualScene(s.keyword,s.title);
     const profile=scene&&scenes.find(([match])=>match.test(scene.subject));
     const series:Shot[]=profile?[profile[1],profile[2],profile[3]]:[];
     const candidates=scene?[...scene.photos,...scene.clips]:[];

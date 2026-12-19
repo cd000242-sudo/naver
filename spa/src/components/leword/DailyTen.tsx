@@ -2,11 +2,14 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { kstStamp, selectTen, type DailyStory } from '../../lib/dailyTen';
 import {DailyImages,HeadlineReview} from './DailyImages';
 import {DailySectionImages} from './DailySectionImages';
+import {soloBoard} from '../../lib/soloBoard';
+import {SoloPane} from './SoloPane';
 import './DailyTen.css';
 
 type Props = {
     mode:'search'|'feed'; onAnalyze?:(keyword:string)=>void;
     advisor?:unknown; loadAdvisor?:()=>Promise<{daily:unknown}|null>;
+    onSoloSeason?:(season:number|null)=>void;
 };
 type ListProps = Pick<Props,'mode'|'onAnalyze'> & {items:DailyStory[]};
 type Index = {generatedAt:string};
@@ -111,7 +114,28 @@ export function DailyList({items,mode,onAnalyze}:ListProps){
     </>;
 }
 
-export default function DailyTen({mode,advisor,loadAdvisor,onAnalyze}:Props){
+export default function DailyTen({mode,advisor,loadAdvisor,onAnalyze,onSoloSeason}:Props){
+    const [solo,setSolo]=useState(()=>mode==='feed'&&typeof window!=='undefined'&&new URLSearchParams(window.location.search).get('topic')==='solo');
+    const [clips,setClips]=useState<unknown>(null);
+    const top=useRef<HTMLButtonElement>(null);
+    function chooseSolo(value:boolean){
+        setSolo(value);
+        const url=new URL(window.location.href);
+        if(!/^https?:$/.test(url.protocol))return;
+        if(value)url.searchParams.set('topic','solo');
+        else if(url.searchParams.get('topic')==='solo')url.searchParams.delete('topic');
+        window.history.replaceState(window.history.state,'',url);
+    }
+    useEffect(()=>{
+        if(mode!=='feed')return;
+        function jump(){
+            chooseSolo(true);
+            top.current?.scrollIntoView({block:'center'});
+            top.current?.focus({preventScroll:true});
+        }
+        window.addEventListener('leword:open-solo-feed',jump);
+        return ()=>window.removeEventListener('leword:open-solo-feed',jump);
+    },[mode]);
     const [index,setIndex]=useState<Index|null>(null);
     const [local,setLocal]=useState<unknown>(null);
     const [now,setNow]=useState(Date.now);
@@ -141,15 +165,32 @@ export default function DailyTen({mode,advisor,loadAdvisor,onAnalyze}:Props){
             }).catch(()=>{if(alive)setState('error');}).finally(()=>window.clearTimeout(timeout));
         return ()=>{alive=false;controller.abort();window.clearTimeout(timeout);};
     },[round,loadAdvisor]);
+    useEffect(()=>{
+        if(mode!=='feed')return;
+        const controller=new AbortController();
+        const timeout=window.setTimeout(()=>controller.abort(),12000);
+        fetch('/data/solo-clips.json',{cache:'no-store',signal:controller.signal})
+            .then(r=>r.ok?r.json():null).then(data=>{if(data&&!controller.signal.aborted)setClips(data);})
+            .catch(()=>{}).finally(()=>window.clearTimeout(timeout));
+        return ()=>{controller.abort();window.clearTimeout(timeout);};
+    },[mode,round]);
+    const board=useMemo(()=>mode==='feed'?soloBoard(clips,index,advisor??local,now):null,[mode,clips,index,advisor,local,now]);
+    const season=board?.ideas.length?board.season:null;
+    useEffect(()=>{onSoloSeason?.(season);},[season,onSoloSeason]);
     const items=useMemo(()=>selectTen(index,advisor??local,now),[index,advisor,local,now]);
+    const count=solo&&board?board.ideas.length:items.length;
     const day=kstStamp(now).slice(0,10);
     return <section className="dt-board" aria-label="오늘 쓸 글">
         <div className="dt-top"><div><div className="dt-kicker">{day.replace(/-/g,'.')}　/　{mode==='feed'?'홈판 추천 소재와 제목':'네이버 추천 키워드'}</div>
-            <h3>오늘 쓸 글{items.length?' '+items.length+'개':''}</h3></div>
+            <h3>{solo&&board?'나는 솔로 · 오늘 쓸 글':'오늘 쓸 글'}{count?' '+count+'개':''}</h3></div>
             <div className="dt-note">{index&&'자료 기준 '+kstStamp(Date.parse(index.generatedAt)).slice(5)+' KST'} <button type="button" onClick={()=>reload(n=>n+1)}>새로고침</button></div>
         </div>
+        {board&&<div className="dt-controls"><div className="dt-tabs" role="group" aria-label="홈판 추천 카테고리">
+            <button type="button" aria-pressed={!solo} onClick={()=>chooseSolo(false)}>전체 추천</button>
+            <button type="button" ref={top} aria-pressed={solo} onClick={()=>chooseSolo(true)}>나는 솔로{season?' · '+season+'기':''}</button>
+        </div></div>}
         {state==='error'&&<p role="alert">최신 공개 자료를 읽지 못했습니다. 남은 근거로만 추렸습니다. 새로고침으로 다시 시도하세요.</p>}
-        {!items.length?<p role="status">{state==='loading'?'홈판 원문과 시간대별 반응을 대조하고 있습니다…':'지금 추천할 근거가 부족합니다. 아래 분야별 자료도 살펴보세요.'}</p>:<>
+        {solo&&board?<SoloPane key={board.episode} board={board} onAnalyze={onAnalyze}/>:!items.length?<p role="status">{state==='loading'?'홈판 원문과 시간대별 반응을 대조하고 있습니다…':'지금 추천할 근거가 부족합니다. 아래 분야별 자료도 살펴보세요.'}</p>:<>
             {items.length<10&&<p>근거가 확인된 {items.length}개만 표시합니다. 최대 10개까지 선정합니다.</p>}
             <DailyList key={day} mode={mode} items={items} onAnalyze={onAnalyze}/>
             <p className="dt-note">홈판은 어드바이저 상위 글과 주소가 일치한 경우, 반응은 같은 원문의 두 시점에서 증가한 수치입니다. 두 항목은 겹칠 수 있습니다. 검색량은 표시된 측정어 기준이며 제안한 글의 노출을 보장하지 않습니다.</p>

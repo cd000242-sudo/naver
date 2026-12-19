@@ -1,8 +1,9 @@
 // The collector's broad labels are retained in its snapshots. Each card gets one
 // display topic based on the subject of its own headline, not the author's niche.
+export const SOLO_TOPIC = '나는 솔로';
 const GROUPS = {
   '패션·뷰티': ['패션', '뷰티'], '자동차·IT': ['자동차', 'IT'],
-  '스포츠·게임': ['스포츠', '게임'], '문화·연예': ['문화', '연예'],
+  '스포츠·게임': ['스포츠', '게임'], '문화·연예': ['문화', '연예', SOLO_TOPIC],
   '여행·생활': ['여행', '생활'], '생활경제·주거': ['생활경제', '주거'],
   '사회·이슈': ['사회', '이슈'],
 };
@@ -48,7 +49,45 @@ function scoredTopic(text, group) {
   return best;
 }
 
+// Ignore incidental mentions in summaries, related posts, and channel labels.
+const spinOff = /나솔사계|사계민박|나는(?:솔로|solo)(?:그후|사계)|사랑은계속된다|계약결혼/i;
+const programme = /나는(?:솔로(?!몬|곡|앨범|가수|데뷔)|solo(?![a-z]))|나솔(?!로몬|사계)|솔로나라\d{1,3}번지|(?:^|\D)\d{1,3}기(?:영수(?!증)|영호|영식|영철|광수|상철|영숙|정숙|순자|영자|옥순|현숙)/i;
+const compact = value => String(value ?? '').normalize('NFKC').toLowerCase().replace(/[\s,·…:.'’\-]/g, '');
+export function soloSearchKey(value) {
+  return compact(value).replace(/나는(?:솔로|solo)/g, '나솔');
+}
+
+export function benchmarkCategories(counts, selected) {
+  return ['전체', ...BENCHMARK_TOPICS.filter(t => t === SOLO_TOPIC || counts.has(t) || t === selected)];
+}
+
+export function recentSoloReference(card, now) {
+  const published = Date.parse(card.publishedAt || card.sources?.[0]?.publishedAt);
+  return published <= now && now - published <= 48 * 3600000;
+}
+
+function seasons(card) {
+  const subject = [card.title,card.keyword].join(' ').normalize('NFKC');
+  return [...new Set([...subject.matchAll(/(?:^|\D)([1-9]\d{0,2})\s*(?:기(?!사|업|념|준)|번지)/g)].map(m=>Number(m[1])))];
+}
+
+export function currentSoloFirst(cards, season) {
+  const current = [], others = [];
+  for (const c of cards) (seasons(c).includes(season) ? current : others).push(c);
+  return [...current, ...others];
+}
+
+export function soloSeasonLabel(card, season) {
+  const found = seasons(card);
+  if (!found.length) return '기수 미확인';
+  if (found.length > 1) return '여러 기수';
+  return (found[0] < season ? '이전 기수 · ' : '') + found[0] + '기';
+}
+
 export function benchmarkTopic({ title = '', keyword = '', summary = '', category = '', sources = [] } = {}) {
+  const subject = compact(title) + ' ' + compact(keyword);
+  if (category === SOLO_TOPIC) return spinOff.test(subject) ? '연예' : SOLO_TOPIC;
+  if (!spinOff.test(subject) && programme.test(subject)) return SOLO_TOPIC;
   if (BENCHMARK_TOPICS.includes(category) && !['이슈', '기타'].includes(category)) return category;
   const group = Object.hasOwn(GROUPS, category) ? GROUPS[category] : [];
   const primary = scoredTopic(String(title), group);
@@ -56,7 +95,7 @@ export function benchmarkTopic({ title = '', keyword = '', summary = '', categor
   const posts = Array.isArray(sources) ? sources : [];
   const detail = scoredTopic([keyword, summary, posts[0]?.summary].filter(Boolean).join(' '), group);
   if (detail) return detail;
-  const hints = new Set(posts.map(s => SOURCE_TOPICS[s?.topic] || s?.topic).filter(t => BENCHMARK_TOPICS.includes(t)));
+  const hints = new Set(posts.map(s => SOURCE_TOPICS[s?.topic] || s?.topic).filter(t => t !== SOLO_TOPIC && BENCHMARK_TOPICS.includes(t)));
   if (hints.size === 1) return [...hints][0];
   return category === '사회·이슈' || category === '이슈' ? '이슈' : '기타';
 }

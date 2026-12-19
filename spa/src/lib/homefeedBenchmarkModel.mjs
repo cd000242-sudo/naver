@@ -1,4 +1,4 @@
-import { benchmarkTopic } from './homefeedTopic.mjs';
+import { benchmarkTopic, soloSearchKey, SOLO_TOPIC } from './homefeedTopic.mjs';
 
 const MAX_AGE = 36 * 60 * 60 * 1000;
 const str = (v, max = 2400) => typeof v === 'string' ? v.trim().slice(0, max) : '';
@@ -85,5 +85,12 @@ export function benchmarkView(board, now = Date.now()) {
 }
 export function filterBenchmarks(items, {category='전체',status='all',query=''} = {}) {
  const q = query.trim().toLocaleLowerCase();
- return items.filter(c=>(category==='전체'||c.category===category) && (status==='all'||(status==='recommended' ? c.recommended : c.status===status)) && (!q || `${c.keyword} ${c.title} ${c.summary} ${c.relatedKeywords.join(' ')}`.toLocaleLowerCase().includes(q)));
+ const soloQuery=soloSearchKey(q);
+ return items.filter(c=>{
+  if(category!=='전체'&&c.category!==category)return false;
+  if(status!=='all'&&!(status==='recommended'?c.recommended:c.status===status))return false;
+  if(!q)return true;
+  const text=`${c.keyword} ${c.title} ${c.summary} ${c.relatedKeywords.join(' ')}`.toLocaleLowerCase();
+  return text.includes(q)||(c.category===SOLO_TOPIC&&!!soloQuery&&soloSearchKey(text).includes(soloQuery));
+ });
 }

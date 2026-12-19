@@ -1522,9 +1522,12 @@ async function main() {
   const briefing = import('./ai-briefing.mjs').then(m=>m.refreshBriefing()).catch(error=>{
     console.warn('AI 브리핑 이전 자료 유지', error?.name || 'refresh error');
   });
+  const soloClips = import('./lib/solo-clips.mjs').then(m=>m.refreshSoloClips()).catch(error=>{
+    console.warn('나는 솔로 이전 클립 유지', error?.name || 'refresh error');
+  });
   await refreshSourceSignals();
   await refreshHomeNotices();
-  await briefing;
+  await Promise.all([briefing,soloClips]);
 
   console.log(report.join('\n'));
   console.log('-'.repeat(66));

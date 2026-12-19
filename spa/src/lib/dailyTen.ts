@@ -142,7 +142,7 @@ export function selectTen(index:unknown,advisor:unknown,now:number):DailyStory[]
         why.unshift(hook);
         const plan=dailyPrompt({...input,why});
         const candidate=articleMedia(keyword,title);
-        const media=!candidate.scene&&/스포츠|연예/.test(category)
+        const media=!candidate.scene&&/스포츠|연예|나는 솔로/.test(category)
             ? {...candidate,photos:[],watch:[],clip:null,use:''}
             : candidate;
         const example=exampleFor(proof,media,rankedSources);

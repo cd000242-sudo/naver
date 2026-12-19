@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { benchmarkTime, benchmarkView, filterBenchmarks, normalizeBenchmarkBoard, type BenchmarkBoard } from '../../../lib/homefeedBenchmarkModel.mjs';
 import { mergeLiveBoardOffThread } from '../../../lib/homefeedLiveOffThread';
-import { BENCHMARK_TOPICS } from '../../../lib/homefeedTopic.mjs';
+import { benchmarkCategories, currentSoloFirst, recentSoloReference, SOLO_TOPIC } from '../../../lib/homefeedTopic.mjs';
+import { soloEpisode } from '../../../lib/soloEpisode';
 import { fetchLiveFeeds } from '../../../lib/homefeedLiveFetch';
 import { withGuides } from '../../../lib/homefeedGuides.mjs';
 import { shuffleWithinTiers } from '../../../lib/hourlyShuffle.mjs';
@@ -34,6 +35,7 @@ export default function HomefeedBenchmarkBoard({onAnalyze}:{onAnalyze?:(keyword:
  const [loading,setLoading] = useState(true);
  const [error,setError] = useState('');
  const [category,setCategory] = useState('전체');
+ const [activeSeason,setActiveSeason] = useState<number|null>(soloEpisode.season);
  const [status,setStatus] = useState('all');
  const [query,setQuery] = useState('');
  const [now,setNow] = useState(Date.now());
@@ -106,10 +108,13 @@ export default function HomefeedBenchmarkBoard({onAnalyze}:{onAnalyze?:(keyword:
  const [seed,reshuffle]=useShuffleSeed();
  const categoryCounts=useMemo(()=>{
   const counts=new Map<string,number>();
-  for(const card of data?.candidates??[]) counts.set(card.category,(counts.get(card.category)??0)+1);
+  for(const card of data?.candidates??[]) {
+   if(card.category===SOLO_TOPIC&&!recentSoloReference(card,now))continue;
+   counts.set(card.category,(counts.get(card.category)??0)+1);
+  }
   return counts;
- },[data]);
- const categories=['전체',...BENCHMARK_TOPICS.filter(topic=>categoryCounts.has(topic)||topic===category)];
+ },[data,now]);
+ const categories=benchmarkCategories(categoryCounts,category);
  /*
   * 확인된 홈판 증거가 있는 소재를 맨 앞에(같은 글 → 비슷한 소재 → 내 유입), 그다음 ★ · 나머지 · 시점 재검토.
   * 묶음 안은 매시 정각 새로 섞는다(2026-10-10 사장님 "워낙 많아서 상위만 본다 — 1시간 주기로 섞고 수동 버튼").
@@ -120,9 +125,11 @@ export default function HomefeedBenchmarkBoard({onAnalyze}:{onAnalyze?:(keyword:
   return shuffleWithinTiers(cards,(c)=>rank(c)*4+(c.recommended?0:2)+(c.status==='stale'?1:0),seed);
  },[view,advisor,seed]);
  const written=useWrittenTopics();
- const scoped=useMemo(()=>category==='전체'?annotated:annotated.filter(card=>card.category===category),[annotated,category]);
+ const scoped=useMemo(()=>category==='전체'?annotated:annotated.filter(card=>card.category===category&&
+   (category!==SOLO_TOPIC||recentSoloReference(card,now))),[annotated,category,now]);
  const beginnerOrder=useMemo(()=>sortForBeginner(scoped),[scoped]);
- const ordered=sort==='beginner'?beginnerOrder:scoped;
+ const sorted=sort==='beginner'?beginnerOrder:scoped;
+ const ordered=useMemo(()=>category===SOLO_TOPIC&&activeSeason?currentSoloFirst(sorted,activeSeason):sorted,[sorted,category,activeSeason]);
  const followUp=useMemo(()=>view?findFollowUp(written.list,beginnerOrder,now):null,[view,written.list,beginnerOrder,now]);
  const [pendingId,setPendingId]=useState<string|null>(null);
  const proofSummary=useMemo(()=>evidenceSummary(advisor?.daily??null),[advisor]);
@@ -148,7 +155,7 @@ export default function HomefeedBenchmarkBoard({onAnalyze}:{onAnalyze?:(keyword:
  const healthy=view?.sources.filter(s=>s.status==='ok').length??0;
  return <section className="hf-benchmark" aria-label="리더남 홈판 추천 소재 · 제목">
   <HomefeedBenchmarkStyles />
-  <DailyTen mode="feed" advisor={advisor?.daily} onAnalyze={onAnalyze}/>
+  <DailyTen mode="feed" advisor={advisor?.daily} onAnalyze={onAnalyze} onSoloSeason={setActiveSeason}/>
   <header className="hfb-header">
    <div><span className="hfb-eyebrow">BENCHMARK RADAR · 리더남의 채널 리스트</span><h2>분야별 <span>원문과 제목</span></h2><p>최근 48시간 안에 수집한 후보를 별도로 살펴보세요. {sort==='beginner'?'초보용 순서: 경쟁이 적고 작성 안내가 있는 소재가 먼저 나옵니다.':'여러 채널이 함께 다룬 소재가 먼저 나옵니다.'}</p></div>
    <div className="hfb-count"><strong>{view ? <CountUp value={view.candidates.length} format={String} /> : '—'}</strong><span>검토할 소재</span></div>
@@ -177,9 +184,13 @@ export default function HomefeedBenchmarkBoard({onAnalyze}:{onAnalyze?:(keyword:
     <div className="hfb-filter-row" role="group" aria-label="검토 상태">{FILTERS.map(([id,label])=><button type="button" key={id} aria-pressed={status===id} onClick={()=>setStatus(id)}>{label} <span>{id==='all'?scoped.length:id==='recommended'?scoped.filter(c=>c.recommended).length:scoped.filter(c=>c.status===id).length}</span></button>)}{proofSummary&&PROOF_FILTERS.map(([id,label])=><button type="button" key={id} className="proof" aria-pressed={status===id} onClick={()=>setStatus(id)}>{label} <span>{scoped.filter(c=>id==='homefeed'?c.evidence.homefeed:c.evidence.mine).length}</span></button>)}</div>
     <div className="hfb-filter-bottom"><div className="hfb-categories" role="group" aria-label="분야">{categories.map(c=><button type="button" key={c} aria-pressed={category===c} onClick={()=>setCategory(c)}>{c} <small>{c==='전체'?view.candidates.length:(categoryCounts.get(c)??0)}</small></button>)}</div><input type="search" aria-label="벤치마크 소재 검색" placeholder="키워드·이야기 검색" value={query} onChange={e=>setQuery(e.target.value)}/></div>
    </div>
+   {category===SOLO_TOPIC&&<div className="hfb-meta" style={{flexWrap:'wrap'}}>
+    <span>{scoped.length?'최근 48시간 내 게시된 본편 관련 글입니다.'+(activeSeason?` ${activeSeason}기 원문을 먼저 보여드립니다.`:''):'최근 48시간 내 수집한 본편 관련 글이 없습니다.'}</span>
+    <button type="button" onClick={()=>window.dispatchEvent(new Event('leword:open-solo-feed'))}>나는 솔로 장면별 제목과 사진 보기 ↑</button>
+   </div>}
    <div className="hfb-shuffle"><button type="button" onClick={()=>{reshuffle();setLimit(12);}}>순서 섞기</button><small>{sort==='beginner'?'매시 정각 새 순서로 섞입니다 · 함께 쓴 채널이 적고 작성 안내가 있는 소재가 먼저':'매시 정각 새 순서로 섞입니다 · 실제 홈판 증거 · ★ 소재가 먼저'}</small></div>
    <p className="hfb-legend">★는 최근 이틀 안에 벤치마크 채널 두 곳 이상이 함께 다룬 소재입니다. 정기 AI 제목이 없는 카드에는 주제별 제목 초안 3개를 보여줍니다. 검색 순위와 홈판 노출은 보장되지 않습니다.</p>
-   <Reveal stagger key={`${category}|${status}|${seed}`} className="hfb-list">{items.slice(0,limit).map(c=><HomefeedBenchmarkCard key={c.id} candidate={c} evidence={c.evidence} enrich={c.searchTargets[0]?enrich.get(enrichKey(c.searchTargets[0])):undefined} written={isWrittenCard(written.list,c)} onToggleWritten={()=>written.toggle(c)}/>)}</Reveal>
+   <Reveal stagger key={`${category}|${status}|${seed}`} className="hfb-list">{items.slice(0,limit).map(c=><HomefeedBenchmarkCard key={c.id} candidate={c} activeSeason={activeSeason} evidence={c.evidence} enrich={c.searchTargets[0]?enrich.get(enrichKey(c.searchTargets[0])):undefined} written={isWrittenCard(written.list,c)} onToggleWritten={()=>written.toggle(c)}/>)}</Reveal>
    {items.length===0 && <div className="hfb-empty"><strong>이 조건에 맞는 소재가 없습니다.</strong><button type="button" onClick={()=>{setCategory('전체');setStatus('all');setQuery('');}}>전체 소재 보기</button></div>}
    {items.length>limit&&<button type="button" className="hfb-more" onClick={()=>setLimit(n=>n+12)}>소재 더 보기 · {Math.min(limit,items.length)}/{items.length}</button>}
   </>}

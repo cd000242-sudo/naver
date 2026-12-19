@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import { SOLO_TOPIC, soloSeasonLabel } from '../../../lib/homefeedTopic.mjs';
+
 import { bridgeBenchmarkTitles } from '../../../lib/bridge';
 import { benchmarkTime, metricText, type BenchmarkCandidate } from '../../../lib/homefeedBenchmarkModel.mjs';
 import type { HomefeedEvidence } from '../../../lib/homefeedEvidence.mjs';
@@ -70,7 +72,7 @@ function TitleList({titles,drafts,editorTitle,c,setMade}:{titles:string[];drafts
 function WrittenToggle({written,onToggle}:{written:boolean;onToggle:()=>void}) {
  return <button type="button" className="hfb-written" aria-pressed={written} onClick={onToggle}>{written?'썼어요 표시됨':'썼어요'}</button>;
 }
-export default function HomefeedBenchmarkCard({candidate:c,evidence,enrich,written=false,onToggleWritten}:{candidate:BenchmarkCandidate;evidence?:HomefeedEvidence|null;enrich?:KeywordEnrich;written?:boolean;onToggleWritten?:()=>void}) {
+export default function HomefeedBenchmarkCard({candidate:c,activeSeason,evidence,enrich,written=false,onToggleWritten}:{candidate:BenchmarkCandidate;activeSeason?:number|null;evidence?:HomefeedEvidence|null;enrich?:KeywordEnrich;written?:boolean;onToggleWritten?:()=>void}) {
  const proof=evidence?.homefeed;
  // 그래프 검색어 = 작성 안내의 노릴 검색어 첫 번째(카드 keyword 는 기사 제목 조각이라 데이터랩 기록이 없다 — 2026-10-22 실측)
  const searchQuery=c.searchTargets[0]||'';
@@ -91,7 +93,7 @@ export default function HomefeedBenchmarkCard({candidate:c,evidence,enrich,writt
   {label:'발행 후',body:<>한두 편 안 떠도 같은 인물·사건을 이어서 써 보세요. 홈판 노출은 <b>내 블로그 통계 &gt; 유입경로</b>의 &lsquo;네이버 메인_모바일_홈판&rsquo;에서 확인합니다. <a href={trackUrl(searchQuery||c.keyword)}>노출 추적에 등록</a>은 검색 순위만 잽니다.</>},
  ];
  return <article id={`hfb-card-${c.id}`} tabIndex={-1} className={`hfb-card ${c.recommended?'recommended':''}`}>
-  <div className="hfb-card-top"><span className={`hfb-status ${c.status}`}>{LABELS[c.status]}</span>{c.recommended&&<span className="hfb-star" aria-label="우선 검토 추천">★ 추천</span>}{proof&&<span className={`hfb-proof ${proof.kind}`}>{proof.kind==='same-post'?'이 글이 실제 홈판':'비슷한 소재가 실제 홈판'} {proof.rank?`${proof.rank}위`:''} · {monthDay(proof.day)}</span>}{evidence?.mine&&<span className="hfb-proof mine">내 블로그 홈판 유입 소재 · {evidence.mine.count.toLocaleString('ko-KR')}회</span>}<span className="hfb-category">{c.category}</span><span className="hfb-timing">{c.freshnessLabel||'작성 시점 확인 필요'}</span></div>
+  <div className="hfb-card-top"><span className={`hfb-status ${c.status}`}>{LABELS[c.status]}</span>{c.recommended&&<span className="hfb-star" aria-label="우선 검토 추천">★ 추천</span>}{proof&&<span className={`hfb-proof ${proof.kind}`}>{proof.kind==='same-post'?'이 글이 실제 홈판':'비슷한 소재가 실제 홈판'} {proof.rank?`${proof.rank}위`:''} · {monthDay(proof.day)}</span>}{evidence?.mine&&<span className="hfb-proof mine">내 블로그 홈판 유입 소재 · {evidence.mine.count.toLocaleString('ko-KR')}회</span>}<span className="hfb-category">{c.category}{c.category===SOLO_TOPIC&&' · '+soloSeasonLabel(c,activeSeason??0)}</span><span className="hfb-timing">{c.freshnessLabel||'작성 시점 확인 필요'}</span></div>
   <div className="hfb-headline"><h3>{c.title||c.keyword}</h3><CopyHeadline text={c.title||c.keyword}/></div>{onToggleWritten&&<WrittenToggle written={written} onToggle={onToggleWritten}/>}
   {/* 키워드 줄 = 노릴 검색어(2026-10-27 비평 3번) — 카드 keyword 는 기사 제목 조각(1,000장 중 975장)이라 검색량을 잴 수 없었다.
       작성 안내의 자동완성 검색어가 있을 때만 그리고, 수치는 검색어 덧붙이기(keyword-enrich)가 잰 실측만 쓴다. */}
