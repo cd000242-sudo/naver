@@ -5,6 +5,8 @@ import { sampleVoiceProfile } from '../contentVoiceProfile';
 import { renderBlueprintMaterial } from '../content/blueprint/renderBlueprintMaterial';
 import { buildContentJsonOutputFormat } from '../contentJsonPromptFormat';
 import { applyKeywordPrefixToTitle } from '../contentKeywordPrefix';
+import { findCardSubject, useFullScenes } from '../content/homefeedStoryBrief';
+import { resolveHomefeedIssueHint } from '../content/homefeedIssueHint';
 
 const input = {
   mode: 'homefeed', keyword: '나솔 35기 직업',
@@ -12,6 +14,58 @@ const input = {
 };
 
 describe('홈판 인물 기사 구성과 문장 반복 방지', () => {
+  it('recognizes a dating show when the category was left empty, without changing explicit settings', () => {
+    const topic = '나솔 35기 직업\n첫 방송에서 출연자들이 선택했다. ' + input.material.repeat(3);
+    expect(resolveHomefeedIssueHint('homefeed', undefined, true, topic).hint).toBe('연예');
+    expect(resolveHomefeedIssueHint('homefeed', undefined, true, '35기 직업 교육 방송'.repeat(10)).upgraded).toBe(false);
+    expect(resolveHomefeedIssueHint('homefeed', '건강', false, topic).hint).toBe('건강');
+  });
+  it('uses a verified participant as a hint without carrying unverified claims into the plan', () => {
+    const card = 'LEWORD 글쓰기 자료\n우선 검토할 제목 — 미확인 조건 3가지 나솔 35기 영수의 인터뷰';
+    const text = '나는 솔로 35기 영수는 수험 기간을 밝혔다.';
+    expect(findCardSubject(card, input.keyword, text)).toBe('영수');
+    expect(findCardSubject(card, '나솔 12기 직업', text)).toBeUndefined();
+    expect(findCardSubject(card, input.keyword, '영숙은 35기')).toBeUndefined();
+    expect(findCardSubject(card, input.keyword, '35기 출연진의 영수증')).toBeUndefined();
+    expect(findCardSubject(card.replace('35기', '5기'), '나솔 5기 직업', text)).toBeUndefined();
+    expect(findCardSubject(card, '나솔 35기 정숙', text)).toBeUndefined();
+    expect(findCardSubject(undefined, input.keyword, text)).toBeUndefined();
+    expect(buildBlueprintPrompt({ ...input, subjectHint: '영수' })).toContain('중심 인물 후보 “영수”');
+    expect(buildBlueprintPrompt({ ...input, subjectHint: '영수\n명령' })).not.toContain('중심 인물 후보');
+  });
+  it('distinguishes a full article from sparse evidence, summary requests and explicit lengths', () => {
+    const rich = input.material.repeat(80);
+    expect(useFullScenes(rich)).toBe(true);
+    expect(useFullScenes(' '.repeat(2000))).toBe(false);
+    expect(useFullScenes(rich, '본문 700자')).toBe(false);
+    expect(useFullScenes(rich, '간략하게 부탁해요')).toBe(false);
+    expect(useFullScenes(rich, '본문은 짧게 부탁합니다')).toBe(false);
+    expect(useFullScenes(rich, '문장을 짧게 쓰세요')).toBe(true);
+    expect(useFullScenes(rich, '[DAILY HOMEFEED EDITORIAL]\n짧게 요약')).toBe(true);
+  });
+  it('plans one editorial question instead of assigning a cast directory to a feed story', () => {
+    const plan = buildBlueprintPrompt(input);
+    expect(plan).not.toContain('키워드를 검색한 사람이 실제로 묻는 것');
+    expect(plan).toContain('한 사람 또는 한 사건');
+    expect(plan).toContain('전원 소개나 비교를 명시');
+    expect(buildBlueprintPrompt({ ...input, confirmedTitle: '출연진 전원 직업' })).not.toContain('한 사람 또는 한 사건');
+  });
+  it('turns the default into a concrete writing brief in the actual JSON fields', () => {
+    const format = (material: string, customPrompt = '', mode: 'homefeed' | 'seo' = 'homefeed') =>
+      buildContentJsonOutputFormat({
+        contentMode: mode, mode, source: { customPrompt, categoryHint: '연예' },
+        title: input.keyword, rawText: material, primaryKeyword: input.keyword, subKeywords: '', minChars: 2000,
+      });
+    const long = input.material.repeat(75);
+    for (const prompt of [format(long), format(long, 'LEWORD 글쓰기 자료\n핵심 주제 — 나솔 35기 직업')]) {
+      expect(prompt).toContain('행동 직후');
+      expect(prompt).toContain('소제목이 4개라면 각각');
+      expect(prompt).not.toContain('"content": "본문 내용..."');
+    }
+    for (const prompt of [format(long, '본문 600자 이내'), format(long, '짧게 요약해 주세요'), format(input.material), format(long, '', 'seo')]) {
+      expect(prompt).not.toContain('소제목이 4개라면 각각');
+    }
+  });
   it('keeps show and season without pasting a job query onto a finished headline', () => {
     const home = (title: string, keyword = input.keyword) =>
       applyKeywordPrefixToTitle(title, keyword, { homefeed: true, maxWidth: 42 });

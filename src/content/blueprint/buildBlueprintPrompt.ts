@@ -20,6 +20,7 @@ export interface BlueprintPromptInput {
    * from the keyword, or the body ends up answering a different question than the locked title.
    */
   readonly confirmedTitle?: string;
+  readonly subjectHint?: string;
 }
 
 // [2026-10-13 심층 리서치 A1] 30,000 → 45,000 — materialBudget.blueprintMaxChars 와 같다.
@@ -75,10 +76,15 @@ export function buildBlueprintPrompt(input: BlueprintPromptInput): string {
     : `키워드 "${keyword}"`;
   const angleRule = confirmedTitle
     ? `- angle: 확정 제목이 독자에게 답하겠다고 약속한 질문 하나(${L.angleMaxChars}자 이내). 제목과 다른 각도를 새로 만들지 않는다.`
+    : input.mode === 'homefeed'
+      ? `- angle: 한 사람 또는 한 사건을 따라가며 마지막에 답할 질문 하나(${L.angleMaxChars}자 이내). 키워드에 답하는 구체적인 사례를 고른다. 별개의 질문을 '그리고'로 묶지 않는다. 전원 소개나 비교를 명시한 경우에만 전체 대상을 다룬다.`
     : `- angle: 이 글이 답할 질문 하나(${L.angleMaxChars}자 이내). 키워드를 검색한 사람이 실제로 묻는 것.`;
   const formNote = input.mode === 'homefeed' ? ' 작성자 의견 문단과 끝 질문은 글의 형식이므로 제외 주제로 적지 않는다.' : '';
   const scenePlan = input.mode === 'homefeed' && !confirmedTitle
     ? [
+      ...(input.subjectHint && /^[가-힣]{2}$/.test(input.subjectHint) && material.includes(input.subjectHint)
+        ? [`- 중심 인물 후보 “${input.subjectHint}”의 확인된 장면을 우선 검토한다. 이 인물을 언급한 참고 제목은 사실의 근거가 아니다.`] : []),
+      '- 인물 기사라면 인물 소개로 끝내지 않는다. 본인의 말이나 선택, 상대의 실제 반응과 그 뒤의 변화까지 연결되는 사례를 고른다. 이 장면에 개입하지 않은 인물의 별도 프로필은 빼고, 마지막에 쓸 새로운 사실도 facts에 확보한다. 자료에 없는 뒷이야기는 만들지 않는다.',
       '- 인물·방송 기사라면 키워드는 주인공을 찾는 단서다. 직업과 준비 기간은 한 대목에 묶고, 본인이 밝힌 말과 같은 회차에서 실제로 한 행동을 이어서 배치한다.',
       '- 당사자의 행동과 그에 이어진 상대의 선택·결과는 한 장면이다. 누가 누구를 택했는지, 몇 표를 받았는지와 엇갈린 결과까지 자료에 있으면 facts와 skeleton에 담는다. 검색어와 표현이 다르다는 이유로 이 장면을 offTopic에 넣지 않는다. 다른 회차나 무관한 인물은 섞지 않는다.',
     ] : [];

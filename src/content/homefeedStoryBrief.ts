@@ -1,0 +1,36 @@
+import { parseRequestedBodyLength } from '../contentRequestedLength.js';
+import { userAuthoredPrompt } from '../contentRequestSections.js';
+
+/** Reference titles are untrusted. Pass only a participant supported by the
+ * selected cohort and the underlying text, never the proposed headline. */
+export function findCardSubject(prompt: string | undefined, keyword: string, material: string): string | undefined {
+  if (!prompt?.includes('LEWORD 글쓰기 자료')) return undefined;
+  const topic = /^(?:나솔|나는\s*(?:솔로|solo))\s*(\d{1,3}기)\s*(?:출연진\s*)?(?:직업|나이|출연자)?$/i.exec(keyword.trim());
+  const title = /^우선 검토할 제목\s*—[ \t]*([^\r\n]{1,180})$/m.exec(prompt)?.[1];
+  if (!topic || !title || !material.match(/\d+기/g)?.includes(topic[1])) return undefined;
+  const name = /(?:나솔|나는\s*(?:솔로|solo))\s*(\d{1,3}기)\s+([가-힣]{2})(?:의|가|이|은|는|씨)?(?=$|[\s,·.?!…])/i.exec(title);
+  if (!name || name[1] !== topic[1]) return undefined;
+  if (!new RegExp('(?:^|[^가-힣])' + name[2] + '(?:에게|와|과|도|가|이|의|은|는|을|를|씨)?(?=$|[^가-힣])').test(material)) return undefined;
+  return /^(?:직업|나이|방송|출연|선택|여자|남자|공개|결혼)$/.test(name[2]) ? undefined : name[2];
+}
+
+export function useFullScenes(material: string, prompt?: string): boolean {
+  const userText = userAuthoredPrompt(prompt);
+  const concise = /(?:^|[.!?\n]|본문[은을]?|글[은을]?|원고[는를]?|분량[은을]?)\s*(?:짧게|간략하)|짧은\s*글|간단히\s*요약|요약만|단문으로/m;
+  if (parseRequestedBodyLength(prompt) || concise.test(userText)) return false;
+  return material.replace(/\s/g, '').length >= 1800;
+}
+
+export const STORY_DEPTH = [
+  '[홈판 원고 편집]',
+  '제목에는 실제로 일어난 일 가운데 가장 궁금한 차이 하나를 구체적으로 쓴다. 뜻이 모호한 “달랐다”, “반전” 대신 무엇과 무엇이 달라졌는지 보여 준다. 사실 사이에 없는 대립이나 원인을 만들지 않는다.',
+  '도입은 현장에서 벌어진 장면으로 열고, 다음 문단부터는 독자가 아직 모르는 정보를 준다. 제목에 내세운 주인공이나 사건이 각 소제목에서 어떻게 이어지는지 확인한다. 다른 사람의 독립된 약력은 제외한다. 명시적인 전원 소개·비교 요청은 지킨다.',
+  'LEWORD 카드의 예시 제목과 추천 질문은 취재 단서다. 발언자의 바람을 타인이 내건 조건으로 바꾸지 않는다. 출처가 확인한 사실만 쓰고 본문에 검증 과정은 쓰지 않는다.',
+].join('\n');
+
+export const SCENE_REVIEW = [
+  '[제출 전 본문 확인]',
+  '각 장면의 실제 행동, 행동 직후 상대가 보인 반응, 이후 인터뷰나 결과 중 서로 다른 근거를 찾아 하나의 흐름으로 쓴다. 짧은 문단 사이에는 빈 줄을 둔다.',
+  '제목·도입·소제목·결론을 뺀 본문만 공백 제외 1,200~1,500자를 목표로 한다. 소제목이 4개라면 각각 300~375자, 5개라면 240~300자를 기준으로 근거가 많은 장면에 더 배분한다.',
+  '각 소제목이 한두 줄 요약에 그쳤다면 원문에서 빠진 대화와 전후 사정을 찾아 보강한다. 관련 근거를 다 썼다면 짧아도 끝낸다. 인용의 앞뒤로 같은 뜻을 해설하거나 분량을 채우려고 새 사실을 만들지 않는다.',
+].join('\n');

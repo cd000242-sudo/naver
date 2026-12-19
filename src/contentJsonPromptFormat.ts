@@ -12,6 +12,7 @@ import { preprocessLongKeyword } from './contentKeywordHelpers';
 import { buildVoiceProfileBlock, sampleVoiceProfile } from './contentVoiceProfile.js';
 import { annotateSearchOnlyCompounds } from './content/searchOnlyCompoundKeyword.js';
 import { buildRequestedLengthContract, parseRequestedBodyLength } from './contentRequestedLength.js';
+import { useFullScenes } from './content/homefeedStoryBrief.js';
 
 type ContentJsonPromptSource = {
   previousTitles?: string[];
@@ -72,12 +73,14 @@ export interface ContentJsonOutputFormatOptions {
  * 실측: 클로드코드로 뽑은 두 편에서 자료에 없는 수치가 각각 6건 · 5건 나왔다
  * (2번 · 3번 · 2020년 · 30분 · 22일). 에이전트 모드는 검색이 막혀 자기 지식으로 쓴다.
  */
-function buildHeadingsExample(): string {
-  return `"headings": [
+function buildHeadingsExample(fullScenes: boolean): string {
+  const example = `"headings": [
     {"title": "소제목 1", "content": "본문 내용...", "summary": "요약", "keywords": ["키워드"], "imagePrompt": "이미지 프롬프트", "evidence": ["이 섹션에서 쓴 수치·날짜·기관명이 적힌 자료 문장을 그대로 옮겨 적는다"]},
     {"title": "소제목 2", "content": "본문 내용...", "summary": "요약", "keywords": ["키워드"], "imagePrompt": "이미지 프롬프트", "evidence": []},
     {"title": "소제목 3", "content": "본문 내용...", "summary": "요약", "keywords": ["키워드"], "imagePrompt": "이미지 프롬프트", "evidence": []}
   ]`;
+  if (!fullScenes) return example;
+  return example.replace(/본문 내용\.\.\./g, '한 장면의 구체적인 전후 사정과 행동 직후 반응을 담은 본문. 소제목이 4개라면 각각 공백 제외 300자 안팎을 여러 문단으로 쓴다. 원문에 없는 설명은 생략한다.');
 }
 
 /**
@@ -447,7 +450,7 @@ export function buildContentJsonOutputFormat(options: ContentJsonOutputFormatOpt
   // Apply the existing homefeed length range to the body alone. Short evidence
   // and user-directed counts must never be expanded to meet this default.
   const sceneLength = isHomefeed && !requestedLength && resolveCategory(source?.categoryHint) === 'entertainment'
-    && String(rawText || '').replace(/\s/g, '').length >= 1800;
+    && useFullScenes(rawText, source.customPrompt);
   /**
    * [2026-09-15 사장님 요청] 맨 앞 요약표 끄기.
    * 표는 프롬프트 문장이 아니라 **스키마 필드**로 강제된다(summaryTable.ts 머리말) — 그래서 끄는 것도 스키마에서 뺀다.
@@ -496,7 +499,7 @@ export function buildContentJsonOutputFormat(options: ContentJsonOutputFormatOpt
   )}
   ],
   "finalVerdict": "제목이 던진 질문(독자 상황)에 대한 필자의 판단 1~2문장. 자료에서 확인된 근거로 말하고, 조건에 따라 갈리면 어느 조건에서 어떻게 되는지까지 적는다. 이 판단이 글의 관점이다 — headings 는 이 판단을 향해 쌓고, ${isHomefeed ? 'conclusion 은 이 판단을 되풀이하지 않고 마지막 장면이나 결과로 닫는다' : 'conclusion 은 여기로 돌아와 필자의 말로 매듭짓는다(문장 복사가 아니다)'}. 본문·conclusion 에 '판정:' 같은 라벨은 붙이지 않는다",
-  ${buildHeadingsExample()},${skipSummaryTable ? '' : `
+  ${buildHeadingsExample(sceneLength)},${skipSummaryTable ? '' : `
   "summaryTable": [
     {"label": "기준일", "value": "자료에 있는 날짜", "condition": ""},
     {"label": "이 글 주제와 직접 상관있는 축만 (자료에 있다고 다 넣지 않는다 — 정리 글에 제품 스펙·가격은 다른 글감이다)", "value": "확인된 값. 독자가 자기 상황에 대볼 수 있는 값만 (X: \\"586L 4도어 사례 참고 가능\\" — 정보도 지시도 아니다)", "condition": "그 값이 성립하는 조건. 본문에 조건을 달았으면 표에도 반드시 적는다 (X: \\"30% 늘어난 사례\\" / O: \\"과대포장을 덜어낸 경우 30%\\") — 표가 먼저 읽히므로 조건이 빠지면 독자는 단정으로 받는다"},

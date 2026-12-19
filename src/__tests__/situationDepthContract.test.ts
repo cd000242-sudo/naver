@@ -60,10 +60,12 @@ describe('situation depth contract', () => {
     }
   });
 
-  it('전 모드 공통 배선 — 특정 모드에서 빠지지 않는다', () => {
+  it('이슈 글에는 구매 조건 대신 장면 전개를 적용하고 다른 모드의 계약을 유지한다', () => {
     const gen = read('contentGenerator.ts');
     // finalContract 분기 밖에서 무조건 조립된다
-    expect(gen).toContain('const situationDepth = buildSituationDepthContract(source as any)');
+    expect(gen).toContain('const situationDepth = usesIssueStoryTitle');
+    expect(gen).toContain(': buildSituationDepthContract(source as any)');
+    expect(gen).toContain('source: issueHint.upgraded ? { ...source, categoryHint } : source');
     expect(gen).toMatch(/\$\{jsonOutputFormat\}\\n\\n\$\{situationDepth\}/);
   });
 });

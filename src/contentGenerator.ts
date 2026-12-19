@@ -97,6 +97,7 @@ import { auditAffiliateReviewDepth } from './content/affiliateReviewDepth.js';
 import { buildAffiliateConversionStructureContract } from './content/affiliateConversionStructure.js';
 import { describeGroundingDecision, isGroundingExplicitlyEnabled } from './content/groundingCostPolicy.js';
 import { buildSituationDepthContract } from './content/situationDepthContract.js';
+import { findCardSubject, SCENE_REVIEW, STORY_DEPTH, useFullScenes } from './content/homefeedStoryBrief.js';
 import { buildSituationTitleContract, type SituationTitleMode } from './content/situationTitleContract.js';
 import { selectBestTitleCandidate } from './content/titleCandidateSelection.js';
 import { isHomefeedQuoteGrounded } from './content/homefeedTitleRank.js';
@@ -3314,7 +3315,7 @@ export function buildModeBasedPrompt(
   const jsonOutputFormat = buildContentJsonOutputFormat({
     contentMode,
     mode,
-    source,
+    source: issueHint.upgraded ? { ...source, categoryHint } : source,
     title,
     rawText,
     primaryKeyword,
@@ -3363,7 +3364,9 @@ export function buildModeBasedPrompt(
   // [2026-07-31] 상황별 깊이 계약 — 전 모드 공통. AI 요약이 대체할 수 있는
   // 단순 정보 나열을 막고, 검색자의 구체 상황을 해결하는 글로 유도한다.
   // 근거 상태(직접 경험 메모 / 자료 있음 / 부족)에 따라 요구 디테일이 갈린다.
-  const situationDepth = buildSituationDepthContract(source as any);
+  const situationDepth = usesIssueStoryTitle
+    ? STORY_DEPTH
+    : buildSituationDepthContract(source as any);
 
   // [2026-07-31] 제목도 같은 기준으로 통일 — 공식 나열형을 버리고 상황·경험을 요구한다.
   // 모드별 제약(SEO 키워드 앞 배치 / 홈판 자유 문장 / 쇼핑 구매 갈림길)은 계약 안에서 갈린다.
@@ -3390,7 +3393,11 @@ export function buildModeBasedPrompt(
   const requestChecklist = buildRequestChecklistBlock(source.customPrompt);
   // [2026-11-03] 자유 문장 개인 프롬프트는 점검표가 비어 끝에 다시 안 보였다 — 원문을 근거 계약 바로 앞에 한 번 더.
   // [2026-11-25] A body length the user typed ("1500~2000자 이상") is stated once more, last, as a number.
-  const customPromptReminder = appendRequestedLengthReminder(buildCustomPromptReminderBlock(source.customPrompt), source.customPrompt);
+  const customPromptReminder = [
+    appendRequestedLengthReminder(buildCustomPromptReminderBlock(source.customPrompt), source.customPrompt),
+    usesIssueStoryTitle && resolveCategory(categoryHint) === 'entertainment' && useFullScenes(rawText, source.customPrompt)
+      ? SCENE_REVIEW : '',
+  ].filter(Boolean).join('\n\n');
   // This contract must be last so category and JSON-output rules cannot override evidence safety.
   return `${systemPrompt}\n\n${jsonOutputFormat}\n\n${situationDepth}${situationTitle ? `\n\n${situationTitle}` : ''}${requestChecklist ? `\n\n${requestChecklist}` : ''}${customPromptReminder ? `\n\n${customPromptReminder}` : ''}${finalContract ? `\n\n${finalContract}` : ''}`.trim();
 }
@@ -6765,12 +6772,16 @@ async function generateStructuredContentInternal(
     if (!route) {
       console.log(`[Blueprint] 선택 엔진(${String(source.generator || '미지정')})의 라우트 없음 — 설계도 생략`);
     } else {
+      const topicKeyword = getPrimaryKeywordFromSource(source) || String(source.title || '').trim();
+      const material = resolveBlueprintMaterial(source as any);
       const blueprintRun = await generateBlueprint(
         {
-          keyword: getPrimaryKeywordFromSource(source) || String(source.title || '').trim(),
+          keyword: topicKeyword,
+          subjectHint: blueprintMode === 'homefeed' && !confirmedTitleForBody
+            ? findCardSubject(source.customPrompt, topicKeyword, material) : undefined,
           mode: blueprintMode,
           // [2026-09-11] 설계도에는 자르기 전 원본을 준다 — 본문 호출은 그대로 둔다.
-          material: resolveBlueprintMaterial(source as any),
+          material,
           confirmedTitle: confirmedTitleForBody || undefined,
         },
         {

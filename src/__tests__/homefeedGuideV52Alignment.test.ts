@@ -68,7 +68,8 @@ describe('homefeed base.prompt carries the guide rules', () => {
   //   프롬프트의 "3문장이 기본(2~4문장)" 과 "1문장 단독 문단은 글 전체 2~3회" 는 그 실측과 코드에 어긋나 2문장 이하로 맞췄다.
   it('paragraph rules: 2 sentences or fewer (same as the code), 2~4 paragraphs per heading, short one-line paragraphs allowed', () => {
     expect(base).toContain('문단은 2문장 이하');
-    expect(base).toContain('소제목 하나에 문단 2~4개');
+    expect(base).not.toContain('평균 38자');
+    expect(base).toContain('문단 수에 상한을 두지 않는다');
     expect(base).toContain('한 줄짜리 짧은 문단도 쓴다');
     expect(base).not.toContain('3문장이 기본');
     expect(base).not.toMatch(/한 문단이 세 문장을 넘어가면/);
