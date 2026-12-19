@@ -1,3 +1,6 @@
+import type {AngleIndex} from '../../lib/homeAngle';
+import {compareHomeAngle} from '../../lib/homeAngleProof';
+import {AngleComparison} from './HomeAnglePanel';
 import {useRef,useState} from 'react';
 import {momentUrl,offset,riseText,soloText,type SoloBoard,type SoloPick} from '../../lib/soloBoard';
 import type {SoloShot} from '../../lib/soloEpisode';
@@ -18,13 +21,13 @@ function Photo({shot,index}:{shot:SoloShot;index:number}){
     </figure>;
 }
 
-function CopyActions({board,item,alternate}:{board:SoloBoard;item:SoloPick;alternate:boolean}){
+function CopyActions({board,item,alternate,comparison}:{board:SoloBoard;item:SoloPick;alternate:boolean;comparison:string}){
     const headline=alternate&&item.hook?item.hook.alternative:item.title;
     const [message,setMessage]=useState('');
     const [manual,setManual]=useState('');
     const seq=useRef(0);
     async function copy(title:boolean){
-        const text=title?headline:soloText(board,item,alternate);
+        const text=title?headline:soloText(board,item,alternate)+comparison;
         const request=++seq.current;
         setManual('');setMessage('');
         try{
@@ -38,16 +41,20 @@ function CopyActions({board,item,alternate}:{board:SoloBoard;item:SoloPick;alter
         <div className="dt-actions">
             <button type="button" className="dt-main" onClick={()=>copy(false)}>{item.hook?'작성 지시문 복사':'장면 확인용 지시문 복사'}</button>
             {item.hook&&<button type="button" onClick={()=>copy(true)}>제목만 복사</button>}
-            <button type="button" aria-expanded={!!manual} onClick={()=>{setMessage('');setManual(manual?'':soloText(board,item,alternate));}}>{manual?'닫기':'지시문 미리보기'}</button>
+            <button type="button" aria-expanded={!!manual} onClick={()=>{setMessage('');setManual(manual?'':soloText(board,item,alternate)+comparison);}}>{manual?'닫기':'지시문 미리보기'}</button>
         </div>
         <div role="status">{message}</div>
         {manual&&<textarea readOnly rows={manual===headline?2:10} value={manual} onFocus={e=>e.target.select()} aria-label="복사할 내용"/>}
     </>;
 }
 
-function Headline({board,item}:{board:SoloBoard;item:SoloPick}){
+function Headline({board,item,angleIndex}:{board:SoloBoard;item:SoloPick;angleIndex?:AngleIndex}){
     const [alternate,setAlternate]=useState(false);
     const {hook}=item;
+    const comparison=angleIndex&&hook&&compareHomeAngle(angleIndex.pool,{category:'나는 솔로',title:item.title,
+        keyword:'나는 솔로 '+board.season+'기 '+item.terms.join(' ')},alternate?hook.alternative:item.title);
+    const extra=comparison?.reference?'\n\n홈판 비교 · '+comparison.reference.day+' '+(comparison.reference.rank?comparison.reference.rank+'위 ':'')+
+        comparison.reference.url+'\n'+comparison.lesson+'\n'+comparison.difference+'\n순위만으로 클릭 원인을 단정하지 마세요.':'';
     return <>
         <div className="dt-kicker">{hook?'홈판용 제목':'장면 확인용'}　/　{item.focus}</div>
         {hook?<div className="solo-options" role="group" aria-label="복사할 제목 선택">
@@ -58,7 +65,8 @@ function Headline({board,item}:{board:SoloBoard;item:SoloPick}){
             </button>)}
         </div>:<h4>{item.title}</h4>}
         <p className="solo-seo"><b>검색용 제목</b>　{item.seo}</p>
-        <CopyActions key={String(alternate)} board={board} item={item} alternate={alternate}/>
+        <CopyActions key={String(alternate)} board={board} item={item} alternate={alternate} comparison={extra}/>
+        {comparison&&<AngleComparison value={comparison}/>}
         {hook?<div className="solo-hook">
             <h5>독자가 궁금해할 질문</h5>
             <p>{hook.question}</p>
@@ -80,8 +88,8 @@ function evidence(item:SoloPick){
         !rise&&!rank?(channels?'관련 블로그 '+channels+'곳':item.hook?'방송 장면 추천':'장면 확인용'):''].filter(Boolean).join(' · ');
 }
 
-type Props={board:SoloBoard;onAnalyze?:(keyword:string)=>void};
-export function SoloPane({board,onAnalyze}:Props){
+type Props={board:SoloBoard;angleIndex?:AngleIndex;onAnalyze?:(keyword:string)=>void};
+export function SoloPane({board,onAnalyze,angleIndex}:Props){
     const {season,episode,day,ideas,overview,cast}=board;
     const [selected,setSelected]=useState('');
     const list=useRef<HTMLOListElement>(null);
@@ -127,7 +135,7 @@ export function SoloPane({board,onAnalyze}:Props){
                 </button></li>)}
             </ol>
             <div className="dt-detail" tabIndex={-1} ref={detail}>
-                <Headline key={item.id} board={board} item={item}/>
+                <Headline key={item.id} board={board} item={item} angleIndex={angleIndex}/>
                 <div className="dt-why">
                     <b>{item.hook?'이 장면을 고른 이유':'더 확인할 내용'}</b>
                     <p>{item.reason}</p>

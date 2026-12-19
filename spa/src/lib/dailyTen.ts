@@ -1,6 +1,7 @@
+import {eligibleHeadline,homeAngle,createAngleIndex,reviewedNote,angleText,type AngleIndex,type HomeAngle} from './homeAngle';
 import {articleMedia,exampleFor,mediaBrief,type ArticleMedia} from './dailyMedia';
 import {sectionBrief} from './dailySectionImages';
-import { canonicalPostUrl, dailyProofs, type DailyProof } from './dailyProof';
+import { canonicalPostUrl, type DailyProof } from './dailyProof';
 import { dailyPrompt, type DailyPlan } from './dailyPrompt';
 import { benchmarkTopic } from './homefeedTopic.mjs';
 
@@ -10,6 +11,7 @@ type Rise = Source & {fromAt:number; toAt:number; from:number; to:number; change
 export type DailyStory = Source & {
     keyword:string; category:string; proof:DailyProof|null; rise:Rise|null; measure:Measure|null;
     media:ArticleMedia; example:DailyProof|null;
+    angle?:HomeAngle; guideExtra?:string;
     why:string[]; plan:DailyPlan; score:number; sources:Source[];
 };
 const hour=3600000;
@@ -96,23 +98,43 @@ function priority(plan:DailyPlan, proof:DailyProof|null, rise:Rise|null, measure
     return Math.round(exposure+response+freshness+practical+detail+visual+demand);
 }
 
-export function selectTen(index:unknown,advisor:unknown,now:number):DailyStory[]{
+function withGuide(s:DailyStory,idx:AngleIndex,feed:boolean):DailyStory{
+    const a=homeAngle(idx,s);
+    if(!a||(!feed&&!a.ready&&!a.paragraphs)){
+        return {...s,plan:{...s.plan,text:s.plan.text+mediaBrief(s.media)+sectionBrief(s)}};
+    }
+    const why=[s.why[0].split('. ')[0]+'. '+a.question,...s.why.slice(1)];
+    const seoTitle=norm(a.question).includes(norm(a.keyword))?a.question:a.keyword+', '+a.question;
+    const plan:DailyPlan={
+        hook:{title:a.title,reason:a.reason,payoff:a.payoff,stop:a.visual,thumb:a.keyword},
+        generic:!a.ready,reader:a.question,question:a.question,seoTitle,feedTitle:a.alternative,lead:a.payoff,
+        outline:[a.question,a.turn,a.discussion],visual:a.visual,
+        verify:[a.before,a.official?'추가 출처와 원문의 시점, 적용 대상, 달라진 대목을 대조하세요.':'원문에서 앞뒤 맥락과 날짜를 확인하고 해석은 따로 표시하세요.'],
+        avoid:[a.avoid,'원문 표현 복제, 가짜 인용, 확인하지 않은 체험담, 노출 보장'],text:'',
+    };
+    const story={...s,angle:a,keyword:a.keyword,category:a.category,plan,why};
+    const guideExtra=['【오늘 쓸 근거】',...why,'검색 제목 후보　'+seoTitle,
+        '첫 문단에서 답을 준 뒤 소제목마다 원문 근거를 붙이세요. 검색어는 제목과 답변에 자연스럽게만 넣으세요.',
+        ...plan.verify.slice(1),...s.sources.filter(p=>p.url!==s.url).map(p=>'관련 글 · 별도 확인　'+p.url)
+    ].join('\n')+mediaBrief(s.media)+sectionBrief(story);
+    plan.text=angleText(a)+'\n\n'+guideExtra;
+    return {...story,guideExtra};
+}
+
+export function selectTen(index:unknown,advisor:unknown,now:number,topic='전체',angleIndex?:AngleIndex):DailyStory[]{
     if(!Number.isFinite(now))return [];
     const data=rec(index)?index:{};
+    const idx=angleIndex??createAngleIndex(index,advisor,now);
+    const feed=!!angleIndex||topic!=='전체';
     const today=kstStamp(now).slice(0,10);
     const proofs=new Map<string,DailyProof>(), rises=new Map<string,Rise>();
     const groups=groupSources(data.clusters,now), terms=measures(data.terms,now);
     const candidates=new Map<string,Source>();
-    const positions=new Map<string,string>();
     for(const [url,g] of groups)candidates.set(url,g[0]);
-    for(const p of [...dailyProofs(data,now),...dailyProofs(advisor,now)]){
-        const prior=proofs.get(p.url);
-        if(!source(p)||prior && (prior.day>p.day||prior.day===p.day&&prior.rank!==null))continue;
-        if(p.rank!==null){
-            const key=p.day+'/'+p.rank;
-            if(positions.has(key)&&positions.get(key)!==p.url)continue;
-            positions.set(key,p.url);
-        }
+    // Search historically prefers public records in a disputed slot. Feed comparisons omit disputed ranks.
+    const references=!feed&&advisor?[...createAngleIndex(index,null,now).pool,...idx.pool]:idx.pool;
+    for(const {reference:p} of references){
+        if(!source(p))continue;
         proofs.set(p.url,p);
         candidates.set(p.url,p);
     }
@@ -128,7 +150,10 @@ export function selectTen(index:unknown,advisor:unknown,now:number):DailyStory[]
         const proof=proofs.get(url)??null,rise=rises.get(url)??null;
         const sources=groups.get(url)??[{url,title}];
         if(!rise && sources.length<2 && (!proof || Date.parse(today)-Date.parse(proof.day)>96*hour))continue;
-        const category=benchmarkTopic({title}), flat=norm(title);
+        if(feed&&!eligibleHeadline(title))continue;
+        const note=reviewedNote(url,title);
+        const category=note?.category??benchmarkTopic({title}), flat=norm(title);
+        if(topic!=='전체'&&category!==topic)continue;
         const measure=terms.find(m=>flat.includes(norm(m.keyword)))??null;
         const why=reasons(proof,rise,measure,sources);
         const timing=rise?(now-rise.toAt<6*hour?'최근 6시간 안에 반응 증가를 확인했습니다.':'지난 24시간 안에 반응이 늘었습니다. 발행 전 흐름이 이어지는지 확인하세요.'):
@@ -136,8 +161,8 @@ export function selectTen(index:unknown,advisor:unknown,now:number):DailyStory[]
         const input={title,category,keyword:measure?.keyword||'',sourceTitles:sources.map(s=>s.title),urls:sources.map(s=>s.url),
             searchTerms:measure?[measure.keyword]:[],day:today,needsCheck:false};
         const draft=dailyPrompt({...input,why});
-        if(draft.generic || !draft.text.includes(url))continue;
-        const keyword=draft.seoTitle.split(',')[0];
+        if(!note&&(!feed||!rise&&!proof)&&(draft.generic || !draft.text.includes(url)))continue;
+        const keyword=note?.keyword??(draft.generic?title.split(/[,:!?|]/)[0].slice(0,25):draft.seoTitle.split(',')[0]);
         const hook=timing+' '+draft.reader+'에게 필요한 답은 ‘'+draft.outline[2]+'’입니다.';
         why.unshift(hook);
         const plan=dailyPrompt({...input,why});
@@ -149,19 +174,26 @@ export function selectTen(index:unknown,advisor:unknown,now:number):DailyStory[]
         pool.push({title,url,keyword,category,measure,proof,rise,why,plan,sources,media,example,
             score:priority(plan,proof,rise,measure,sources.length,now)});
     }
-    pool.sort((a,b)=>b.score-a.score||(b.rise?.toAt??0)-(a.rise?.toAt??0)||a.url.localeCompare(b.url));
+    // Rank only current, independently eligible posts. Resolve direct placements before filling open slots.
+    const evidence=(s:DailyStory)=>reviewedNote(s.url,s.title)?2:idx.articles.get(s.url)?.title===s.title?1:0;
+    const depth=(a:DailyStory,b:DailyStory)=>evidence(b)-evidence(a);
+    pool.sort((a,b)=>depth(a,b)||b.score-a.score||(b.rise?.toAt??0)-(a.rise?.toAt??0)||a.url.localeCompare(b.url));
     const picked:DailyStory[]=[],seen=new Set<string>();
     function take(s:DailyStory,cap=2){
-        const keys=[s.plan.question,norm(s.keyword),author(s),...s.sources.map(p=>p.url)];
-        if(picked.length>=10||keys.some(k=>seen.has(k))||picked.filter(p=>p.category===s.category).length>=cap)return;
+        if(picked.length>=10||picked.filter(p=>p.category===s.category).length>=cap)return;
+        const question=feed?homeAngle(idx,s)?.question:s.plan.question;
+        if(!question)return;
+        const keys=[question,norm(s.keyword),author(s),...s.sources.map(p=>p.url)];
+        if(keys.some(k=>seen.has(k)))return;
         keys.forEach(k=>seen.add(k));
         picked.push(s);
     }
     // Keep actual placements alongside newer rising articles. Never manufacture a placement from coverage.
     for(const s of pool)if(s.proof&&s.rise)take(s);
     for(const s of pool)if(s.proof&&picked.length<2)take(s,1);
+    if(feed&&topic!=='전체')for(const s of pool)if(reviewedNote(s.url,s.title))take(s,10);
     for(const cap of [2,4,10])for(const s of pool)if(s.proof||s.rise)take(s,cap);
     for(const s of pool)take(s,10);
-    return picked.sort((a,b)=>Number(!!b.proof&&!!b.rise)-Number(!!a.proof&&!!a.rise)||b.score-a.score)
-        .map(s=>({...s,plan:{...s.plan,text:s.plan.text+mediaBrief(s.media)+sectionBrief(s)}}));
+    return picked.sort((a,b)=>Number(!!b.proof&&!!b.rise)-Number(!!a.proof&&!!a.rise)||depth(a,b)||b.score-a.score)
+        .map(s=>withGuide(s,idx,feed));
 }

@@ -66,13 +66,24 @@ export function buildDaily(now=Date.now(),extra=[]){
 if(process.argv[1] && resolve(process.argv[1])===script){
  const out=join(root,'spa/dist/data/reader-daily.json');
  let extra=[];
- if((process.env.GITHUB_EVENT_NAME && process.env.GITHUB_REF==='refs/heads/main' && process.env.GITHUB_REPOSITORY==='cd000242-sudo/naver' && process.env.GITHUB_WORKFLOW==='Deploy Website to GitHub Pages') || process.argv.includes('--recheck')){
+ const recheck=(process.env.GITHUB_EVENT_NAME && process.env.GITHUB_REF==='refs/heads/main' && process.env.GITHUB_REPOSITORY==='cd000242-sudo/naver' && process.env.GITHUB_WORKFLOW==='Deploy Website to GitHub Pages') || process.argv.includes('--recheck');
+ if(recheck){
   const read=rel=>existsSync(join(root,rel))?JSON.parse(readFileSync(join(root,rel),'utf8')):{};
   const sources=array(read('spa/public/data/homefeed-benchmarks.json').candidates).flatMap(c=>array(c?.sources));
   extra=await recapture(sources,array(read('data/homefeed-benchmark-state.json').observations));
   console.log('공개 공감 재측정',extra.length,'건');
  }
  const index=buildDaily(Date.now(),extra);
+ if(recheck){
+  try{
+   const {enrichAngles}=await import('./angle-context.mjs');
+   index.angleContexts=await enrichAngles(index);
+   console.log('공개 본문 단서 대조 완료 · '+index.angleContexts.length+'건');
+  }catch{
+   index.angleContexts=[];
+   console.warn('공개 본문 단서 수집 불가 · 기존 순위와 관측 자료만 반영합니다.');
+  }
+ }
  mkdirSync(dirname(out),{recursive:true});
  writeFileSync(out,JSON.stringify(index)+'\n');
  console.log('공개 원문 대조 완료 · 홈판 일치 '+index.homefeedWeek.length+'건 · 반응 증가 '+index.rows.length+'건');

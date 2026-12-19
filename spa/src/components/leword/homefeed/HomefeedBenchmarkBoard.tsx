@@ -24,6 +24,7 @@ import { BenchmarkHowTo } from '../shared/BenchmarkPlaybook';
 import { sortForBeginner, useBoardSort } from './beginnerRank';
 import { findFollowUp, isWrittenCard, useWrittenTopics } from './writtenTopics';
 import DailyTen from '../DailyTen';
+import type { AngleIndex } from '../../../lib/homeAngle';
 
 const FILTERS = [['all','전체'],['recommended','★ 우선 검토'],['review-now','지금 검토'],['verify','추가 확인'],['stale','시점 재검토']];
 const SOURCE_STATUS = {ok:'수집 확인',failed:'수집 실패',unavailable:'확인 못함'};
@@ -36,6 +37,7 @@ export default function HomefeedBenchmarkBoard({onAnalyze}:{onAnalyze?:(keyword:
  const [error,setError] = useState('');
  const [category,setCategory] = useState('전체');
  const [activeSeason,setActiveSeason] = useState<number|null>(soloEpisode.season);
+ const [angleIndex,setAngleIndex]=useState<AngleIndex|null>(null);
  const [status,setStatus] = useState('all');
  const [query,setQuery] = useState('');
  const [now,setNow] = useState(Date.now());
@@ -155,7 +157,7 @@ export default function HomefeedBenchmarkBoard({onAnalyze}:{onAnalyze?:(keyword:
  const healthy=view?.sources.filter(s=>s.status==='ok').length??0;
  return <section className="hf-benchmark" aria-label="리더남 홈판 추천 소재 · 제목">
   <HomefeedBenchmarkStyles />
-  <DailyTen mode="feed" advisor={advisor?.daily} onAnalyze={onAnalyze} onSoloSeason={setActiveSeason}/>
+  <DailyTen mode="feed" advisor={advisor?.daily} onAnalyze={onAnalyze} onSoloSeason={setActiveSeason} onAngleIndex={setAngleIndex}/>
   <header className="hfb-header">
    <div><span className="hfb-eyebrow">BENCHMARK RADAR · 리더남의 채널 리스트</span><h2>분야별 <span>원문과 제목</span></h2><p>최근 48시간 안에 수집한 후보를 별도로 살펴보세요. {sort==='beginner'?'초보용 순서: 경쟁이 적고 작성 안내가 있는 소재가 먼저 나옵니다.':'여러 채널이 함께 다룬 소재가 먼저 나옵니다.'}</p></div>
    <div className="hfb-count"><strong>{view ? <CountUp value={view.candidates.length} format={String} /> : '—'}</strong><span>검토할 소재</span></div>
@@ -190,7 +192,7 @@ export default function HomefeedBenchmarkBoard({onAnalyze}:{onAnalyze?:(keyword:
    </div>}
    <div className="hfb-shuffle"><button type="button" onClick={()=>{reshuffle();setLimit(12);}}>순서 섞기</button><small>{sort==='beginner'?'매시 정각 새 순서로 섞입니다 · 함께 쓴 채널이 적고 작성 안내가 있는 소재가 먼저':'매시 정각 새 순서로 섞입니다 · 실제 홈판 증거 · ★ 소재가 먼저'}</small></div>
    <p className="hfb-legend">★는 최근 이틀 안에 벤치마크 채널 두 곳 이상이 함께 다룬 소재입니다. 정기 AI 제목이 없는 카드에는 주제별 제목 초안 3개를 보여줍니다. 검색 순위와 홈판 노출은 보장되지 않습니다.</p>
-   <Reveal stagger key={`${category}|${status}|${seed}`} className="hfb-list">{items.slice(0,limit).map(c=><HomefeedBenchmarkCard key={c.id} candidate={c} activeSeason={activeSeason} evidence={c.evidence} enrich={c.searchTargets[0]?enrich.get(enrichKey(c.searchTargets[0])):undefined} written={isWrittenCard(written.list,c)} onToggleWritten={()=>written.toggle(c)}/>)}</Reveal>
+   <Reveal stagger key={`${category}|${status}|${seed}`} className="hfb-list">{items.slice(0,limit).map(c=><HomefeedBenchmarkCard key={c.id} candidate={c} angleIndex={angleIndex} activeSeason={activeSeason} evidence={c.evidence} enrich={c.searchTargets[0]?enrich.get(enrichKey(c.searchTargets[0])):undefined} written={isWrittenCard(written.list,c)} onToggleWritten={()=>written.toggle(c)}/>)}</Reveal>
    {items.length===0 && <div className="hfb-empty"><strong>이 조건에 맞는 소재가 없습니다.</strong><button type="button" onClick={()=>{setCategory('전체');setStatus('all');setQuery('');}}>전체 소재 보기</button></div>}
    {items.length>limit&&<button type="button" className="hfb-more" onClick={()=>setLimit(n=>n+12)}>소재 더 보기 · {Math.min(limit,items.length)}/{items.length}</button>}
   </>}
