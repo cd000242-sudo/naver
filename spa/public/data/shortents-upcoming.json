@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T01:15:48.011Z",
+ "builtAt": "2026-12-19T01:26:09.966Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 11,
  "candidates": [
   {
    "keyword": "한은 지방이전 반발",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
+   "articles90": 20,
    "recent20": 5,
-   "press": 21,
-   "firstArticleAt": "2026-12-18T23:51:00.000Z",
+   "press": 19,
+   "firstArticleAt": "2026-12-18T23:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한은 이전 못 박은 이 대통령, 산은 부산 이전도 힘 받나",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-19T01:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000164351?sid=100"
+    },
+    {
+     "title": "[속보] ‘한은 지방 이전’ 반발에 李대통령 “국가정책에 협조하길 바...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-19T01:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/024/0000110446?sid=102"
+    },
     {
      "title": "이 대통령 “한은 정책독립, 지방이전 예외 근거 아냐”",
      "press": "hani.co.kr",
      "publishedAt": "2026-12-19T01:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002837605?sid=100"
-    },
-    {
-     "title": "[인사이트 뉴스] 李대통령 \"한은 지방 이전 협조해야\"…전·현직 총재 반...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-19T01:11:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9807"
-    },
-    {
-     "title": "李대통령, 한은 지방 이전 반발에 \"정책 독립성, 예외 근거 될 수 없어\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-19T01:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621663?sid=100"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-18T23:46:00.000Z",
+   "articles90": 15,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-18T23:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,14 +75,46 @@
    ]
   },
   {
+   "keyword": "나 혼자 산다 김민 아버지 그리움",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-19T00:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김민, 옷 불타는데도…“산불 진화 누구라도 그랬을 것” (나혼산)",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-19T01:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331682"
+    },
+    {
+     "title": "'나혼산' 김민, 시청자 울렸다..돌아가신 父 향해 \"오토바이는 마지막 ...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-19T01:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003496404"
+    },
+    {
+     "title": "김민, 돌아가신 父 유품 오토바이 끌어안고 오열..\"엄마 지켜라\" 유언 (...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-19T00:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005655203"
+    }
+   ]
+  },
+  {
    "keyword": "대학가 탄핵 규탄 공동행동",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-18T23:51:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-19T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,7 +139,7 @@
    ]
   },
   {
-   "keyword": "故 윤석화 뇌종양 별세 1주기",
+   "keyword": "故 윤석화, 뇌종양 투병 끝 별세",
    "sources": [
     "nate"
    ],
@@ -144,10 +176,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 19,
+   "articles90": 12,
    "recent20": 0,
    "press": 2,
-   "firstArticleAt": "2026-12-18T23:46:00.000Z",
+   "firstArticleAt": "2026-12-18T23:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -174,9 +206,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1307,
-  "matched": 660,
-  "avgLeadMin": 915,
+  "flagged": 1306,
+  "matched": 658,
+  "avgLeadMin": 912,
   "recent": [
    {
     "keyword": "이재명과 트럼프 악수",
