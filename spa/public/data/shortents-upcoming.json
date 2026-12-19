@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T21:43:13.587Z",
+ "builtAt": "2026-12-19T21:53:17.422Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,25 +8,25 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 8,
  "candidates": [
   {
    "keyword": "트럼프 주한미군 철수",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
    "firstArticleAt": "2026-12-19T20:31:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "李에게 \"골프보다 비즈니스\"라던 트럼프, 회담 전날 다음날 라운딩",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-19T21:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658501?sid=100"
+     "title": "[뉴스분석] 한·미 간 현안으로 등장한 '무역 적자'...트럼프, 韓 추가 ...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-19T21:48:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261219000137"
     },
     {
      "title": "미 전문가들 “트럼프, 극단적 거래주의로 회귀…전작권 전환에도 대가...",
@@ -35,19 +35,19 @@
      "link": "https://n.news.naver.com/mnews/article/028/0002837636?sid=104"
     },
     {
-     "title": "[단독]무역적자 꺼내든 트럼프…통상본부장 방미에 공정위 국장도 합류",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-19T21:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428067?sid=100"
+     "title": "李에게 \"골프보다 비즈니스\"라던 트럼프, 회담 전날 다음날 라운딩",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-19T21:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658501?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1211,
-  "matched": 601,
-  "avgLeadMin": 935,
+  "flagged": 1210,
+  "matched": 600,
+  "avgLeadMin": 937,
   "recent": [
    {
     "keyword": "국제유가 유조선 피격 급등",
