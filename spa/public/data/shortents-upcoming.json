@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T17:01:39.413Z",
+ "builtAt": "2026-12-19T17:11:42.807Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,42 +8,8 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
- "candidates": [
-  {
-   "keyword": "엄지성",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-19T15:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"미쳤다!\" 국가대표 윙어 엄지성 2연속 득점포…6골-4도움 '두 자릿수 공...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-19T16:47:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/076/0004476591"
-    },
-    {
-     "title": "'2경기 연속골' 엄지성, 프레스턴전 선제골…스완지 1-1 무승부",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-19T15:54:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853365"
-    },
-    {
-     "title": "스완지시티 엄지성 연속골, 시즌 두자릿수 공격P(6골4도움)",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-19T15:39:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/025/0003573774"
-    }
-   ]
-  }
- ],
+ "measured": 20,
+ "candidates": [],
  "hitRate": {
   "days": 7,
   "flagged": 1211,
