@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T04:28:55.680Z",
+ "builtAt": "2026-12-19T04:38:59.298Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,86 +11,87 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "트럼프 주한미군 철수",
+   "keyword": "한미 정상회담 브리핑",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 29,
-   "recent20": 8,
-   "press": 24,
-   "firstArticleAt": "2026-12-19T02:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프, 전작권 질문에 주한미군 철수 거론…환수 목표연도 도출 부담[...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-19T04:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014393958?sid=100"
-    },
-    {
-     "title": "트럼프가 콕 집은 대미 무역흑자…관세 인상·대미 투자 압박으로 번지...",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-19T04:22:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889827"
-    },
-    {
-     "title": "트럼프, 한·미 정상회담서 주한미군 철수 위협…안보·무역 연계해 압...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-19T04:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184276?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "강금실 홍익표 임명 재가",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 18,
+   "articles90": 36,
    "recent20": 6,
-   "press": 17,
-   "firstArticleAt": "2026-12-19T03:01:00.000Z",
+   "press": 27,
+   "firstArticleAt": "2026-12-19T03:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미국 간 이 대통령, 강금실-홍익표 임명안 재가",
-     "press": "busan.com",
-     "publishedAt": "2026-12-19T04:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001412513?sid=102"
+     "title": "[한미정상회담] 韓美 정상, 조선협력 공감대…李, 트럼프에 핵잠·원자...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-19T04:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003065275?sid=100"
     },
     {
-     "title": "李대통령, 청문보고서 없이 강금실 국정원장·홍익표 통일장관 임명",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-19T04:22:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907404"
+     "title": "靑 '李, 핵잠·원자력 협의 가속 당부'…트럼프는 '무역적자·주한미군...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-19T04:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168300?sid=100"
     },
     {
-     "title": "국민의힘 \"문제 인사 임명하러 순방 갔나?...일방통행\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-19T04:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449124?sid=100"
+     "title": "한미 정상, 조선협력 전략적 파트너십 재확인…군함 건조 등 성과 속도",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-19T04:28:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157663"
     }
    ]
   },
   {
-   "keyword": "장동혁 대구 행진",
+   "keyword": "텝스 개인정보 유출",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
+   "articles90": 17,
    "recent20": 5,
    "press": 17,
-   "firstArticleAt": "2026-12-19T03:06:00.000Z",
+   "firstArticleAt": "2026-12-19T03:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대법원장 탄핵 반대 360㎞ 도보 행진 출발…대전 거쳐 국회로",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-19T04:22:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107442"
+     "title": "영어시험 텝스 회원 개인정보 유출…시험 접수 연장",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-19T04:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937927?sid=102"
+    },
+    {
+     "title": "서울대 텝스 홈페이지 개인정보 유출… 정기시험 접수 27일까지 연장",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-19T04:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972432?sid=102"
+    },
+    {
+     "title": "서울대 텝스 해킹 피해…회원 개인정보 6종 유출에 홈페이지 운영 중단",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-19T04:36:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853216"
+    }
+   ]
+  },
+  {
+   "keyword": "대구에서 행진하는 장동혁",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-19T03:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "장동혁, 대구서 '조희대 탄핵 반대' 행진 동행…국회까지 360㎞",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-19T04:31:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261219000090"
     },
     {
      "title": "장동혁 \"열두 척으로 전장 나가는 심정\"…대구서 조희대 탄핵 반대 행진",
@@ -107,76 +108,77 @@
    ]
   },
   {
-   "keyword": "텝스 개인정보 유출",
+   "keyword": "지방이전 한은에 이전",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 15,
-   "recent20": 6,
-   "press": 15,
-   "firstArticleAt": "2026-12-19T03:06:00.000Z",
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-19T03:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울대 텝스(TEPS) 홈페이지 해킹…회원 개인정보 유출, 서비스 중단",
-     "press": "dailysecu.com",
+     "title": "李대통령, 한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\"",
+     "press": "newsfc.co.kr",
+     "publishedAt": "2026-12-19T04:34:00.000Z",
+     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83303"
+    },
+    {
+     "title": "한은 부총재보 \"가장 효율적인 곳은 서울\"…이전 우려",
+     "press": "mbnmoney.mbn.co.kr",
      "publishedAt": "2026-12-19T04:26:00.000Z",
-     "link": "https://www.dailysecu.com/news/articleView.html?idxno=210361"
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005987561"
     },
     {
-     "title": "영어시험 텝스 홈페이지 해킹…생년월일·전화번호 등 유출에 일시 폐쇄",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-19T04:21:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261219000088"
-    },
-    {
-     "title": "'토종 영어시험' 텝스 개인정보 유출…87시간 만에 인지",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-19T04:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168297?sid=102"
+     "title": "“스탈린이나 할 법한 일”…李 ‘한은 지방 이전’ 강행 방침에 野 반...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-19T04:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004694571?sid=100"
     }
    ]
   },
   {
-   "keyword": "공무원",
+   "keyword": "李대통령, 트럼프에 협의 가속 당부",
    "sources": [
     "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-19T03:06:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-19T03:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "공무원 정년연장 법안 발의·국공노 한국노총행 불발 등 이슈된 한주",
-     "press": "public25.com",
-     "publishedAt": "2026-12-19T04:22:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=60521"
+     "title": "[한미정상회담] 韓美 정상, 조선협력 공감대…李, 트럼프에 핵잠·원자...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-19T04:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003065275?sid=100"
     },
     {
-     "title": "인천소방학교, 신임 소방공무원 138명 배출",
-     "press": "incheonin.com",
-     "publishedAt": "2026-12-19T03:46:00.000Z",
-     "link": "http://www.incheonin.com/news/articleView.html?idxno=123164"
+     "title": "靑 '李, 핵잠·원자력 협의 가속 당부'…트럼프는 '무역적자·주한미군...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-19T04:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168300?sid=100"
     },
     {
-     "title": "부산공무원불자회, 임경모 실장 11대 회장 취임",
-     "press": "hyunbulnews.com",
-     "publishedAt": "2026-12-19T03:06:00.000Z",
-     "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507005"
+     "title": "'핵잠·북미대화' 띄운 李대통령…트럼프, 무역적자 해소로 맞불",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-19T04:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144718?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1291,
-  "matched": 647,
-  "avgLeadMin": 916,
+  "flagged": 1293,
+  "matched": 645,
+  "avgLeadMin": 919,
   "recent": [
    {
     "keyword": "달러",
