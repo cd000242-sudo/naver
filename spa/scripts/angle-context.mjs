@@ -1,7 +1,8 @@
 // Work only on public Naver posts that the existing ranking/observation pipeline accepted.
-// Full HTML stays in memory. The published index receives a closed vocabulary and unit labels.
+// HTML stays in memory. Publish only bounded labels, figures and checked public image links.
 import {fileURLToPath} from 'node:url';
 import {BENCHMARK_TOPICS} from '../src/lib/homefeedTopic.mjs';
+import {isPhotoUrl} from '../src/lib/postPhotoUrl.mjs';
 
 const maxBytes=2_000_000;
 const canonical=/^https:\/\/blog\.naver\.com\/([a-z0-9_-]{1,50})\/([1-9]\d{0,19})$/;
@@ -23,7 +24,7 @@ const meta=(tag,attr)=>decode(new RegExp('\\s'+attr+'\\s*=\\s*(?:"([^"]*)"|\\x27
 const hidden=tag=>/\shidden\b|aria-hidden\s*=\s*["']?true|display\s*:\s*none|visibility\s*:\s*hidden|opacity\s*:\s*0(?:\s*;|['"])/i.test(tag);
 
 // Only count visible SmartEditor originals. A trusted lazy URL can have a placeholder in src.
-// The URLs themselves are never fetched, rendered or returned to readers.
+// A numbered image is not necessarily safe to display. Keep its number for nearby hints.
 const promo=/광고|협찬|제공받|공동구매|이벤트|체험단|제휴|수수료를 받|파트너스|구매 링크|홍보|상담 신청|내돈내산 아님/;
 const blocked=tag=>hidden(tag)||/(?:^|[\s_-])(?:advert(?:isement)?|ads?|adpost|banner|sticker|sponsor(?:ed)?|shopping|hidden|blind|spacer|tracking)(?:$|[\s_-])/i.test(meta(tag,'class')+' '+meta(tag,'id'))||
  /(?:adcr\.naver\.com|link\.coupang\.com|naver\.me\/ad)/i.test(meta(tag,'href'));
@@ -34,6 +35,26 @@ function photo(tag){
    /(?:^|[/_.-])(?:blank|spacer|pixel|tracking|transparent|adpost|banner|loading)(?:[/_.-]|$)/i.test(url))return false;
  const dimensions=tag.matchAll(/(?:\s(?:data-)?(?:width|height)\s*=\s*["']?|(?:width|height)\s*:\s*)(\d+)(?:px)?(?=[;"'\s/>])/gi);
  return ![...dimensions].some(m=>Number(m[1])<60);
+}
+
+// Only ordinary public SmartEditor files. Keep the original URL, never synthesize a larger one.
+function displayPhoto(tag){
+ // Consume whole quoted values. Do not interpret attribute-like text inside alt as markup.
+ const attrs=new Map();
+ for(const [,key,a,b,c] of tag.matchAll(/\s([\w-]+)\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/g)){
+  const name=key.toLowerCase();
+  if(attrs.has(name))return '';
+  attrs.set(name,a??b??c);
+ }
+ if(['alt','title','aria-label'].some(k=>risk(decode(attrs.get(k)||''))))return '';
+ const src=attrs.get('data-lazy-src')??attrs.get('src');
+ if(!isPhotoUrl(src)||!/(?:^|\s)se-image-resource(?:\s|$)/i.test(attrs.get('class')||''))return '';
+ const dimensions=[...tag.matchAll(/(?:\s(?:data-)?(width|height)\s*=\s*["']?|(?:width|height)\s*:\s*)(\d+)(?:px)?(?=[;"'\s/>])/gi)];
+ // Wide original tables can be short. Reject icons and narrow banner strips.
+ const wide=dimensions.some(m=>m[1]?.toLowerCase()==='width'&&Number(m[2])>=800);
+ if(dimensions.some(m=>Number(m[2])<(wide&&m[1]?.toLowerCase()==='height'?220:240)))return '';
+ if(!src.includes('?')&&!dimensions.some(m=>m[1]?.toLowerCase()==='width'&&Number(m[2])>=400))return '';
+ return src;
 }
 
 const details=[
@@ -70,8 +91,25 @@ function nearby(events){
  return [...clues].map(([order,parts])=>{
   const words=parts.sort((a,b)=>a.gap-b.gap).flatMap(p=>p.words);
   return {order,labels:[...new Set(words)].slice(0,4)};
- }).filter(h=>h.labels.length).sort((a,b)=>b.labels.length-a.labels.length||a.order-b.order)
-  .slice(0,3).sort((a,b)=>a.order-b.order);
+ }).filter(h=>h.labels.length).sort((a,b)=>b.labels.length-a.labels.length||a.order-b.order);
+}
+
+// Keep the opening, strongest local clues and closing. Fill gaps across the rest of the post.
+function selectPhotos(photos,hints,preferred=[]){
+ if(!photos.length)return [];
+ const labels=new Map(hints.map(h=>[h.order,h.labels]));
+ const strongest=hints.filter(h=>photos.some(p=>p.order===h.order)).slice(0,3);
+ const featured=photos.filter(p=>preferred.includes(p.order)).slice(0,4);
+ const selected=new Set([...featured,photos[0],photos.at(-1),...strongest].map(p=>p.order).slice(0,8));
+ while(selected.size<Math.min(8,photos.length)){
+  let bestGap=0,next;
+  for(const {order} of photos){
+   const gap=Math.min(...[...selected].map(other=>Math.abs(other-order)));
+   if(gap>bestGap){bestGap=gap;next=order;}
+  }
+  selected.add(next);
+ }
+ return photos.filter(p=>selected.has(p.order)).map(p=>({...p,labels:labels.get(p.order)||[]}));
 }
 
 // SmartEditor ONE only. Old editors, login screens, truncated pages and changed identities fail closed.
@@ -84,30 +122,40 @@ function paragraphsFor(post,html){
   if(kind==='og:title')titles.push(meta(tag,'content'));
  }
  if(ids.length!==1||titles.length!==1||ids[0]!==post.url||titles[0]!==normal(post.title))return null;
- const paras=[],events=[];
+ const paras=[],events=[],photos=new Map();
  const wrappers=[];
- let roots=0,skipping=0,start=-1,order=0;
+ let roots=0,skipping=0,start=-1,order=0,hiddenParagraph=false;
  const boundary=()=>{if(events.length&&events.at(-1)!==null)events.push(null);};
  // Track wrappers with visibility semantics including linked images. SmartEditor is div based.
- const tags=/<(\/?)(div|section|aside|figure|picture|a|span|p|img|h[1-6])\b[^>]{0,4096}>/gi;
+ const tags=/<(\/?)(div|section|article|aside|figure|picture|a|span|p|img|h[1-6])\b[^>]{0,4096}>/gi;
  for(const token of clean.matchAll(tags)){
   const [tag,close,raw]=token;
   const name=raw.toLowerCase(),depth=wrappers.length;
   if(name==='img'){
-   if(depth&&!skipping&&!close)events.push(photo(tag)&&++order<=200?order:null);
+   if(!depth||skipping||close||hiddenParagraph)continue;
+   if(!photo(tag)||++order>200){boundary();continue;}
+   events.push(order);
+   const src=displayPhoto(tag);
+   if(src){
+    const key=src.split('?')[0];
+    if(!photos.has(key))photos.set(key,{order,src});
+   }
    continue;
   }
   if(name==='p'){
    if(!depth||skipping)continue;
    if(!close){
-    start=!blocked(tag)&&/\bse-text-paragraph\b/.test(meta(tag,'class'))?token.index+tag.length:-1;
+    hiddenParagraph=blocked(tag);
+    start=!hiddenParagraph&&/\bse-text-paragraph\b/.test(meta(tag,'class'))?token.index+tag.length:-1;
     if(start===-1)boundary();
-   }else if(start!==-1){
+   }else if(hiddenParagraph)hiddenParagraph=false;
+   else if(start!==-1){
     const frag=clean.slice(start,token.index);
     start=-1;
     if(frag.length>16000||hidden(frag)){boundary();continue;}
     const text=decode(frag.replace(/<[^>]{0,2000}>/g,''));
     if(!text)continue;
+    if(/^(?:(?:이|해당|본)\s*)?(?:(?:서로)?이웃\s*공개|비공개|로그인\s*후\s*(?:열람|확인))\s*(?:글|게시물|포스트|입니다|가능)/.test(text))return null;
     if(text.length>1200||risk(text)){boundary();continue;}
     paras.push(text);
     if(uncertain.test(text)||promo.test(text)||text.length>240||/^#/.test(text))boundary();
@@ -127,7 +175,7 @@ function paragraphsFor(post,html){
    if(name==='div')start=-1;
   }
  }
- return roots===1&&!wrappers.length?{paras,events}:null;
+ return roots===1&&!wrappers.length?{paras,events,photos:[...photos.values()]}:null;
 }
 
 const labels=[
@@ -195,11 +243,14 @@ export function articleContext(post,html){
  const body=paragraphsFor(post,html);
  if(!body||body.paras.length<3)return null;
  const original=focusFor(body.paras,post.title);
- const visualHints=nearby(body.events);
+ const hints=nearby(body.events);
+ const visualHints=hints.slice(0,3).sort((a,b)=>a.order-b.order);
+ const photos=selectPhotos(body.photos,hints,post.preferred);
  // A costume detail shouldn't displace a measured comparison or a more specific editorial cue.
  const focus=original.length>=2?original:[...new Set([...original,...visualHints.flatMap(h=>h.labels)])].slice(0,8);
- if(focus.length<2)return null;
- return {url:post.url,title:post.title,focus,basis:'body',paragraphs:body.paras.length,...(visualHints.length?{visualHints}:{})};
+ if(focus.length<2&&photos.length<2)return null;
+ return {url:post.url,title:post.title,focus,basis:'body',paragraphs:body.paras.length,
+  ...(visualHints.length?{visualHints}:{}),...(photos.length?{photos}:{})};
 }
 
 // Bundle the same local editorial selector as the SPA, before any network input is used.
@@ -225,7 +276,8 @@ async function shortlist(index,now,limit){
  const admitted={...index,rows:capped(index?.rows).filter(allowed),homefeedWeek:capped(index?.homefeedWeek).filter(allowed),
   clusters:capped(index?.clusters).map(group=>capped(group).slice(0,4).filter(allowed))};
  const originals=new Set([...admitted.rows,...admitted.homefeedWeek,...admitted.clusters.flat()].map(p=>p.url+' '+p.title.trim()));
- function put(p){if(!posts.has(p.url))posts.set(p.url,{url:p.url,title:p.title});}
+ function put(p){if(!posts.has(p.url))posts.set(p.url,{url:p.url,title:p.title,
+  preferred:p.angle?.photo?.reviewed?p.angle.photo.photos.map(f=>f.order):[]});}
  const idx=createAngleIndex(admitted,null,now);
  const choices=topic=>selectTen(admitted,null,now,topic,idx).filter(p=>allowed(p)&&originals.has(p.url+' '+p.title));
  for(const s of choices('전체'))put(s);

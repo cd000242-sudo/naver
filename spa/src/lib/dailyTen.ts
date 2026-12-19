@@ -83,7 +83,7 @@ function withGuide(s:DailyStory,idx:AngleIndex,feed:boolean):DailyStory{
     const plan:DailyPlan={
         hook:{title:a.title,reason:a.reason,payoff:a.payoff,stop:a.visual,thumb:a.keyword},
         generic:!a.ready,reader:a.question,question:a.question,seoTitle,feedTitle:a.alternative,lead:a.payoff,
-        outline:[a.question,a.turn,a.discussion],visual:a.visual,
+        outline:a.photo?.reviewed?a.photo.photos.slice(1).map(p=>p.heading):[a.question,a.turn,a.discussion],visual:a.visual,
         verify:[a.before,a.official?'추가 출처와 원문의 시점, 적용 대상, 달라진 대목을 대조하세요.':'원문에서 앞뒤 맥락과 날짜를 확인하고 해석은 따로 표시하세요.'],
         avoid:[a.avoid,'원문 표현 복제, 가짜 인용, 확인하지 않은 체험담, 노출 보장'],text:'',
     };
@@ -91,7 +91,7 @@ function withGuide(s:DailyStory,idx:AngleIndex,feed:boolean):DailyStory{
     const guideExtra=['【오늘 쓸 근거】',...why,'검색 제목 후보　'+seoTitle,
         '첫 문단에서 답을 준 뒤 소제목마다 원문 근거를 붙이세요. 검색어는 제목과 답변에 자연스럽게만 넣으세요.',
         ...plan.verify.slice(1),...s.sources.filter(p=>p.url!==s.url).map(p=>'관련 글 · 별도 확인　'+p.url)
-    ].join('\n')+mediaBrief(s.media)+sectionBrief(story);
+    ].join('\n')+(!a.photo||s.media.scene?mediaBrief(s.media):'')+(a.photo?.photos.length===4?'':sectionBrief(story));
     plan.text=angleText(a)+'\n\n'+guideExtra;
     return {...story,guideExtra};
 }

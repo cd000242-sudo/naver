@@ -83,6 +83,15 @@ if(process.argv[1] && resolve(process.argv[1])===script){
    index.angleContexts=[];
    console.warn('공개 본문 단서 수집 불가 · 기존 순위와 관측 자료만 반영합니다.');
   }
+  if(index.angleContexts.length){
+   try{
+    const {measurePhotos}=await import('./photo-metrics.mjs');
+    index.angleContexts=await measurePhotos(index.angleContexts);
+    console.log('사진 색상 단서 · '+index.angleContexts.flatMap(c=>c.photos??[]).filter(p=>p.accent).length+'장');
+   }catch{
+    console.warn('사진 분석 실패 · 수집한 원문과 사진 후보를 유지합니다.');
+   }
+  }
  }
  mkdirSync(dirname(out),{recursive:true});
  writeFileSync(out,JSON.stringify(index)+'\n');

@@ -54,7 +54,7 @@ function Brief({s,index,onAnalyze,checks,onCheck}:{checks?:LeaderChecks;onCheck?
         {preview&&<textarea readOnly rows={10} onFocus={e=>e.target.select()} value={plan.text} aria-label="작성 지시문"/>}
         <HeadlineReview s={s}/>
         </>}
-        <DailyImages s={s}/>
+        {(!s.angle?.photo||s.media.scene)&&<DailyImages s={s}/>}
         {s.angle?<p className="dt-note"><b>눈길을 끌 사진　</b>{s.angle.visual}</p>:<section className="dt-hook" aria-label="홈판 작성 방향">
             <h5>스크롤을 멈추고 읽게 하려면</h5>
             <dl>
@@ -74,7 +74,7 @@ function Brief({s,index,onAnalyze,checks,onCheck}:{checks?:LeaderChecks;onCheck?
         <div className="dt-titles"><p><b>검색 제목</b>{plan.seoTitle}</p>{!s.angle&&<p><b>홈판 제목 대안</b>{plan.feedTitle}</p>}</div>
         <h5>이렇게 쓰세요</h5>{plan.lead!==plan.hook.payoff&&<p>{plan.lead}</p>}
         <ol>{plan.outline.map(line=><li key={line}>{line}</li>)}</ol>
-        <DailySectionImages s={s}/>
+        {s.angle?.photo?.photos.length!==4&&<DailySectionImages s={s}/>}
         <div className="dt-checks">
             <div><h5>확인하고 넣을 내용</h5>{plan.verify.map(v=><p key={v}>{v}</p>)}</div>
             <div><h5>뺄 내용</h5>{plan.avoid.map(v=><p key={v}>{v}</p>)}</div>

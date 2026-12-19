@@ -5,6 +5,7 @@ import {LeaderPlanPanel} from './LeaderPlanPanel';
 import {useRef,useState} from 'react';
 import {angleText,type HomeAngle} from '../../lib/homeAngle';
 import type {HomeAngleProof} from '../../lib/homeAngleProof';
+import {StoryPhotos} from './StoryPhotos';
 import './HomeAnglePanel.css';
 const external={target:'_blank',rel:'noopener noreferrer'} as const;
 const badges={same:'같은 원문',topic:'관련 소재 · 다른 원문',category:'같은 분야 · 다른 소재',structure:'다른 분야 · 제목 구성만 비교',none:'비교 사례 미확인'};
@@ -55,6 +56,7 @@ export function HomeAnglePanel({angle:a,baseText='',onAnalyze,visual,checks,onCh
         {notice&&<div role="status">{notice}</div>}
         {preview&&<textarea readOnly aria-label="복사할 내용" onFocus={e=>e.currentTarget.select()} rows={preview==='guide'?10:2} value={preview==='guide'?guide:title}/>}
         {!a.ready&&<p className="ha-note">원문 확인용 초안입니다. 제목이 전제한 장면과 수치가 실제로 있는지 먼저 확인하세요.</p>}
+        {a.photo&&<StoryPhotos feature={a.photo}/>}
         <LeaderScorePanel input={leaderInput(a,visual)} checks={checks} onChange={onCheck}/>
         <LeaderPlanPanel plan={readerPlan(a,alt)} url={a.url}/>
         <div className="ha-facts">

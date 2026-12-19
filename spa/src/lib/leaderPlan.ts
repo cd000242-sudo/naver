@@ -23,7 +23,8 @@ export function readerPlan(a:HomeAngle,other=false):ReadingPlan{
     ];
     const details=(a.visualHints??[]).map(({order,labels})=>'사진 '+order+' 부근 · '+labels.join(' / '));
     const title=other?a.alternative:a.title;
-    const frames=[
+    const frames=a.photo?.reviewed?[...a.photo.photos.map(p=>'원문 사진 '+p.order+' · '+p.heading+' — '+p.caption),
+        '썸네일로 돌아가 답이 보이는 두 부분을 짚어 주세요. '+action]:[
         a.visual,
         a.ready?'전체 상황을 보여 주는 원본 한 컷 · '+a.before:'먼저 대상과 시점이 맞는 원본을 찾으세요.',
         details.length?details.join('  ·  ')+' 부근에서 제목의 단서를 실제로 확인하세요.':'차이를 보여 주는 부분을 원본과 대조하세요. '+a.turn,
@@ -52,7 +53,7 @@ export const frameLabels=['썸네일','처음 보이는 모습','확대할 단�
 export function planText(p:ReadingPlan){
     return ['【리더남의 두 번째 이야기】',p.ready?'첫 문단 예시　'+p.lead:'원문 확인 전 구성안　'+p.lead,
         '독자가 해 볼 일　'+p.action,'후속 글 질문　'+p.next,
-        '사진과 영상은 원본의 사용 범위를 확인하세요. 사진 번호는 주변 문장의 위치만 가리키므로 보이는 내용을 직접 확인하세요.',
+        '사진과 영상은 원본의 사용 범위를 확인하세요. 주변 문장의 단서는 사진을 열어 실제 장면과 대조하세요.',
         ...p.frames.map((f,i)=>frameLabels[i]+'　'+f),
         ...(p.links.length?['추가 확인용 원문 후보 · 같은 사실을 다루는지 각각 확인하고 무관한 자료는 빼세요.',...p.links]:[]),
         '주어진 예시는 참고만 하고 선택한 제목에 맞게 새로 쓰세요. 확인되지 않은 장면과 체험은 제외하세요.',

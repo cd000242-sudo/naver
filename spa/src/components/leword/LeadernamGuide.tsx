@@ -1,3 +1,5 @@
+import {StoryPhotos} from './StoryPhotos';
+import {reviewedPhotos} from '../../lib/reviewedPhotos';
 import {useEffect,useId,useRef,useState} from 'react';
 import './LeadernamGuide.css';
 
@@ -43,15 +45,17 @@ function Selection(){
 }
 
 function Examples(){
+    const outfit=reviewedPhotos.find(r=>r.source==='https://blog.naver.com/boksilrabbit/224512958877');
     return <>
         <p>관심을 모은 인물에 독자가 직접 확인할 수 있는 단서 하나를 더합니다.</p>
         <div className="lng-headlines">
             <span>흔한 제목</span>
             <p>고현정 겨울 코트와 운동화 코디</p>
             <span>사진을 대조한 뒤 고른 제목</span>
-            <strong>고현정 운동화만 봤는데… 스타킹에 같은 색이 숨어 있었다</strong>
+            <strong>{outfit?.headline}</strong>
         </div>
         <p><a href="https://blog.naver.com/boksilrabbit/224512958877" target="_blank" rel="noreferrer">코트와 운동화를 다룬 원문 보기 ↗</a></p>
+        {outfit&&<StoryPhotos feature={outfit}/>}
         <h4>제목에서 꺼낸 이야기를 사진으로 이어 가세요</h4>
         <ul>
             <li><b>썸네일</b>은 인물과 코트, 운동화가 함께 보이는 실제 전신 컷을 고릅니다. 직접 촬영했거나 사용 허락을 받은 사진을 쓰세요.</li>
@@ -225,7 +229,7 @@ export function LeadernamGuide(){
             리더남 활용법 보기
         </button>
         <dialog ref={dialog} id={id} className="lng-guide" aria-labelledby={id+'-title'}
-            onClose={()=>opener.current?.focus({preventScroll:true})}>
+            onClose={event=>{if(event.target===event.currentTarget)opener.current?.focus({preventScroll:true});}}>
             <header>
                 <h2 tabIndex={-1} ref={title} id={id+'-title'}>리더남 활용법</h2>
                 <button type="button" aria-label="활용법 닫기" onClick={()=>dialog.current?.close()}>

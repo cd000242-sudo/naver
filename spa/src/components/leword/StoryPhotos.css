@@ -1,0 +1,30 @@
+.spg{container:story-photos / inline-size;margin:16px 0;color:var(--lw-text);font-size:14px;line-height:1.5;word-break:keep-all;overflow-wrap:anywhere}
+.spg *{box-sizing:border-box}
+.spg .spg-title,.spg .spg-bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 8px}
+.spg .spg-title strong{font-size:16px}
+.spg .spg-title span,.spg .spg-note,.spg figcaption span{color:var(--lw-text-secondary);font-size:13px}
+.spg .spg-detail,.spg .spg-note{margin:6px 0}
+.spg .spg-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 10px;margin-top:12px}
+.spg figure{margin:0;display:flex;flex-direction:column;gap:6px}
+.spg figure b{font-size:13px;color:var(--lw-accent-ink)}
+.spg figcaption{display:flex;flex:1;flex-direction:column;gap:4px}
+.spg a{display:inline-block;align-self:start;margin-top:auto;padding:5px 0;color:var(--lw-accent-ink);font-size:13px;text-decoration:underline;text-underline-offset:3px}
+.spg button{font:inherit;min-height:44px;cursor:pointer;padding:8px 14px;border:1px solid var(--lw-line);border-radius:9px;background:var(--lw-surface);color:inherit}
+.spg .spg-preview,.spg .spg-failed{width:100%;aspect-ratio:1;overflow:hidden;padding:0;background:var(--lw-raised);border-radius:10px}
+.spg .spg-preview{cursor:zoom-in}
+.spg .spg-preview img,.spg dialog img{display:block;width:100%;height:100%;object-fit:contain}
+.spg .spg-failed{display:grid;gap:6px;place-content:center;justify-items:center;font-size:13px;text-align:center;padding:6px;min-height:min-content;overflow:visible}
+.spg dialog .spg-failed{aspect-ratio:auto;min-height:30dvh}
+.spg button:hover,.spg a:hover{color:var(--lw-accent-ink);border-color:currentColor}
+.spg :is(button,a):focus-visible{outline:3px solid var(--lw-accent-ink);outline-offset:2px}
+html:has(.spg dialog[open]){overflow:hidden}
+.spg dialog{width:min(94vw,920px);max-width:none;max-height:96dvh;overflow:auto;margin:auto;border:1px solid var(--lw-line);border-radius:16px;background:var(--lw-surface);padding:12px 16px;color:var(--lw-text)}
+.spg dialog::backdrop{background:rgba(8,15,22,.78)}
+.spg dialog img{height:min(65dvh,790px);background:var(--lw-raised);border-radius:9px}
+.spg .spg-bar{font-weight:650;padding:6px 0}
+.spg .spg-bar a{align-self:center;margin:0}
+.spg dialog p{margin:4px 0}
+@container story-photos (max-width:560px){
+    .spg .spg-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .spg figcaption strong{font-size:14px}
+}

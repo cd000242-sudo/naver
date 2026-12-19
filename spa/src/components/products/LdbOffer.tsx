@@ -8,18 +8,21 @@ const formats=[
     {name:'카드뉴스',heading:'원피스 한 벌로 만드는 두 가지 실루엣',lines:['첫 장에 두 착장을 나란히 보여 주세요.','다음 장은 허리선만 확대하고, 마지막 장에는 거울 앞에서 비교할 위치를 표시하세요.']},
     {name:'쇼츠',heading:'원피스를 갈아입은 걸까요?',lines:['첫 장면은 벨트 없이 전신을 보여 줍니다.','카메라를 그대로 두고 벨트를 매는 컷을 연결한 뒤 두 모습을 동시에 보여 주세요.']},
 ];
-function WorkSample(){
-    const [index,setIndex]=useState(0);
+function WorkSample({detail}:{detail:boolean}){
+    const [index,setIndex]=useState(-1);
     const picked=formats[index];
+    const studio=<img src="/images/ldb-worker/studio.jpg" width="1920" height="1290" alt="쇼츠, 카드뉴스, 웹툰 등 제작 메뉴를 한눈에 보는 LDB 워커 스튜디오"/>;
     return <div className="ldb-sample">
         <div className="ldb-sample-label">사용 예시 <span>같은 소재, 세 가지 형식</span></div>
         <div className="ldb-switch" role="group" aria-label="예시 형식">
+            <button type="button" aria-pressed={index<0} onClick={()=>setIndex(-1)}>실제 화면</button>
             {formats.map((f,i)=><button type="button" key={f.name} aria-pressed={index===i} onClick={()=>setIndex(i)}>{f.name}</button>)}
         </div>
-        <div aria-live="polite" className="ldb-result">
+        {picked?<div aria-live="polite" className="ldb-result">
             <b>{picked.heading}</b>
             {picked.lines.map(line=><p key={line}>{line}</p>)}
-        </div>
+        </div>:detail?<a className="ldb-studio-link" href="#worker-studio" aria-label="워커 스튜디오 기능 자세히 보기">{studio}</a>:
+            <Link className="ldb-studio-link" to="/ldb-worker" aria-label="워커 스튜디오 화면 자세히 보기">{studio}</Link>}
     </div>;
 }
 export function LdbShowcase({detail=false}:{detail?:boolean}){
@@ -30,9 +33,9 @@ export function LdbShowcase({detail=false}:{detail?:boolean}){
             <Heading>글 한 편과 사진으로<br/>카드뉴스부터 쇼츠까지</Heading>
             <p>AI와 나눈 대화에서 원고와 사진을 모아 정리하고, 블로그 글을 인스타그램 카드뉴스와 캡션, 짧은 영상으로 바꿔 보세요.</p>
             <strong>현재 올인원 1년 이상 이용권에 포함</strong>
-            {detail?<a href="#ldb-terms">이용 조건과 요금 보기 ↓</a>:<Link to="/ldb-worker">LDB 워커 자세히 보기 →</Link>}
+            {detail?<><a href="#worker-tour">기능별 화면 10개 보기 ↓</a> <a href="#ldb-terms">이용 조건과 요금 보기 ↓</a></>:<Link to="/ldb-worker">LDB 워커 자세히 보기 →</Link>}
         </div>
-        <WorkSample/>
+        <WorkSample detail={detail}/>
     </section>;
 }
 
