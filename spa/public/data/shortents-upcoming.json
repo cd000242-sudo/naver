@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T21:02:52.865Z",
+ "builtAt": "2026-12-19T21:12:59.386Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 총회 개최",
+   "keyword": "트럼프 주한미군 철수",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-19T20:38:00.000Z",
-   "exclusive": false,
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-19T20:01:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "필버 대결 예고에 '曺탄핵' 여론전 격화…연말 '강 대 강' 대치",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-19T21:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016509314?sid=100"
+     "title": "[단독]무역적자 꺼내든 트럼프…통상본부장 방미에 공정위 국장도 합류",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-19T21:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428067?sid=100"
     },
     {
-     "title": "대학가 '탄핵 반발'·美 '무역적자 청구서'...이 대통령 내우외환",
-     "press": "jasm.co.kr",
+     "title": "[사설] \"합의 못 하면 떠날 것\"… 주한미군을 무역 협상 카드로 삼는 동...",
+     "press": "gokorea.kr",
      "publishedAt": "2026-12-19T21:00:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328685/?sc=Naver"
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889840"
     },
     {
-     "title": "[대학가, 시대를 묻다] 고려대 이어 중앙대·연세대 학생총회…시국선언...",
-     "press": "kor.theasian.asia",
-     "publishedAt": "2026-12-19T20:38:00.000Z",
-     "link": "http://kor.theasian.asia/archives/426663"
+     "title": "\"북미 회담 준비 불분명\"...트럼프, G20 사진에 한국 넣고 일본 빼고",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-19T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449316?sid=104"
     }
    ]
   }
@@ -46,9 +46,39 @@
  "hitRate": {
   "days": 7,
   "flagged": 1211,
-  "matched": 597,
-  "avgLeadMin": 936,
+  "matched": 602,
+  "avgLeadMin": 937,
   "recent": [
+   {
+    "keyword": "국제유가 유조선 피격 급등",
+    "hitKeyword": "호르무즈 유조선 폭발 주장",
+    "hitAt": "2026-12-20T06:00:00+09:00",
+    "leadMin": 4253
+   },
+   {
+    "keyword": "굿파트너 2",
+    "hitKeyword": "굿파트너2",
+    "hitAt": "2026-12-20T06:00:00+09:00",
+    "leadMin": 359
+   },
+   {
+    "keyword": "종로 금은방 절도",
+    "hitKeyword": "종로 금은방 절도",
+    "hitAt": "2026-12-20T06:00:00+09:00",
+    "leadMin": 349
+   },
+   {
+    "keyword": "이란 호르무즈 유조선 폭발",
+    "hitKeyword": "호르무즈 유조선 폭발 주장",
+    "hitAt": "2026-12-20T06:00:00+09:00",
+    "leadMin": 88
+   },
+   {
+    "keyword": "토트넘",
+    "hitKeyword": "리버풀 토트넘 제압",
+    "hitAt": "2026-12-20T06:00:00+09:00",
+    "leadMin": 67
+   },
    {
     "keyword": "하정우",
     "hitKeyword": "하정우 유부초밥 인증",
@@ -78,36 +108,6 @@
     "hitKeyword": "여경 강제추행 항소심",
     "hitAt": "2026-12-19T18:00:00+09:00",
     "leadMin": 443
-   },
-   {
-    "keyword": "주말 강추위 폭설",
-    "hitKeyword": "전국 강추위 눈 예보",
-    "hitAt": "2026-12-19T17:00:00+09:00",
-    "leadMin": 444
-   },
-   {
-    "keyword": "mls",
-    "hitKeyword": "밴쿠버 MLS컵 우승",
-    "hitAt": "2026-12-19T16:30:00+09:00",
-    "leadMin": 101
-   },
-   {
-    "keyword": "자산",
-    "hitKeyword": "나혼자산다 고흥",
-    "hitAt": "2026-12-19T16:00:00+09:00",
-    "leadMin": 1646
-   },
-   {
-    "keyword": "연세대 학생총회",
-    "hitKeyword": "연세대 부정행위 조사",
-    "hitAt": "2026-12-19T16:00:00+09:00",
-    "leadMin": 323
-   },
-   {
-    "keyword": "연세대 시험 부정행위 적발",
-    "hitKeyword": "연세대 부정행위 조사",
-    "hitAt": "2026-12-19T16:00:00+09:00",
-    "leadMin": 51
    }
   ]
  }
