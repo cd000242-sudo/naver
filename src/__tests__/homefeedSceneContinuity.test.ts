@@ -11,6 +11,21 @@ const input = {
 };
 
 describe('홈판 인물 기사 구성과 문장 반복 방지', () => {
+  it('plans a full scene-by-scene article only when material is ample, respecting shorter requests', () => {
+    const format = (rawText: string, customPrompt = '', categoryHint = '연예') => buildContentJsonOutputFormat({
+      contentMode: 'homefeed', mode: 'homefeed', source: { customPrompt, categoryHint },
+      title: input.keyword, rawText, primaryKeyword: input.keyword, subKeywords: '', minChars: 2000,
+    });
+    const material = input.material.repeat(80);
+    const prompt = format(material);
+    expect(prompt).toContain('소제목별 content만 합쳐');
+    expect(prompt).toContain('두 사람 각각의 시점');
+    expect(prompt).toContain('근거가 부족하면');
+    expect(prompt).not.toContain('사용자가 본문 분량을 직접 지정했다');
+    for (const short of [format(input.material), format(material, '본문 600자 이내'), format(material, '', '건강')]) {
+      expect(short).not.toContain('소제목별 content만 합쳐');
+    }
+  });
   it('uses the actual answer in homefeed titles and retains SEO and explicit length preferences', () => {
     const format = (mode: 'homefeed' | 'seo', customPrompt = '') => buildContentJsonOutputFormat({
       contentMode: mode, mode, source: { customPrompt, rawText: input.material } as never,

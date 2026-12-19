@@ -444,6 +444,10 @@ export function buildContentJsonOutputFormat(options: ContentJsonOutputFormatOpt
   const isHomefeed = mode === 'homefeed';
   // [2026-11-25] A body length typed in the request field replaces the "length is a result" sentence for this post.
   const requestedLength = parseRequestedBodyLength(source?.customPrompt);
+  // Apply the existing homefeed length range to the body alone. Short evidence
+  // and user-directed counts must never be expanded to meet this default.
+  const sceneLength = isHomefeed && !requestedLength && resolveCategory(source?.categoryHint) === 'entertainment'
+    && String(rawText || '').replace(/\s/g, '').length >= 1800;
   /**
    * [2026-09-15 사장님 요청] 맨 앞 요약표 끄기.
    * 표는 프롬프트 문장이 아니라 **스키마 필드**로 강제된다(summaryTable.ts 머리말) — 그래서 끄는 것도 스키마에서 뺀다.
@@ -610,6 +614,10 @@ ${rawText}
    · 오늘 이후의 날짜를 이미 일어난 일처럼 쓰지 않는다.
      아직 오지 않은 기간의 실적·결과·반응을 과거형으로 단정하면 그 자체가 거짓이다.
 
-이제 위 모든 정보를 종합하여 즉시 JSON으로 출력하라.
+${sceneLength ? `[방송·인물 기사 최종 퇴고]
+본문은 제목·도입·소제목·결론을 빼고 소제목별 content만 합쳐 공백 제외 1,200~1,500자를 기준으로 한다. 사용자가 짧게 요청하면 그 요청이 우선이다.
+각 소제목에서 처음 다루는 장면을 먼저 보여 주고, 누가 누구에게 무슨 말을 하고 어떤 행동을 했는지 적는다. 인용 뒤에 같은 뜻을 해설하지 않는다. 두 인물이 있으면 앞선 선택과 이후 실제 반응이 어떻게 달라졌는지 두 사람 각각의 시점에서 확인한다.
+출력 직전에 본문 글자 수를 센다. 부족하면 빠뜨린 장면·구체적인 말·순서·상대방의 행동을 원자료에서 찾아 해당 소제목 안에 보강한다. 이미 쓴 문장과 결론이 겹치면 마지막 장면을 결론으로 옮긴다. 근거가 부족하면 짧게 마치고, 새 사실을 지어내거나 같은 내용을 늘이지 않는다.
+` : ''}이제 위 모든 정보를 종합하여 즉시 JSON으로 출력하라.
 `;
 }
