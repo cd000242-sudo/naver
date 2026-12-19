@@ -42,6 +42,13 @@ export function renderBlueprintMaterial(blueprint: Blueprint, options: RenderBlu
   ];
   if (blueprint.angle) lines.push(`- 이 글이 답할 질문: ${blueprint.angle}`);
   const homefeed = options.mode === 'homefeed';
+  if (homefeed) {
+    lines.push(
+      '- 제목은 한 사건의 주어와 행동이 맞물리는 자연스러운 한 문장으로 쓴다. 검색어를 쉼표로 덧붙이지 않는다. 대조할 때는 누구의 어떤 선택이 엇갈렸는지 분명히 쓴다. 직업·이력과 선택을 서로 대조하지 않는다.',
+      '- 이미 도입에서 밝힌 답은 본문에서 다시 소개하지 않는다. 바로 다음 장면의 말이나 행동으로 넘어간다. "함께 살펴본다", "이야기가 이어진다" 같은 예고 문장은 뺀다.',
+      '- 한 장면의 결과는 마지막 본문과 결론 중 한 곳에서만 쓴다. 도입에서 결과를 공개했다면 그 뒤에 벌어진 구체적인 일로 닫는다. 같은 결과를 요약하거나 당연한 단서를 달지 않는다.',
+    );
+  }
   if (blueprint.readerSituation) {
     lines.push(homefeed
       ? `- 도입 첫 장면(도입부 첫 문장은 이 장면의 사건·숫자·발언으로 시작한다. 독자의 기분을 말하며 열지 않는다): ${blueprint.readerSituation}`

@@ -289,9 +289,9 @@ function buildModeStructureRule(mode: PromptMode): string {
   return isHomefeed ? `
 ⚠️ [홈판 모드 필수 구조 규칙 — JSON 필드 계약] (도입부·소제목·CTA 규칙은 [GAMMA-7]·[HEADINGS: 홈판]·[RETENTION] 정본, 여기는 필드 배치만)
 - introduction: 2~3개의 짧은 문장 — [GAMMA-7] 정본대로 첫 문장은 제목의 장면·숫자·발언으로 열고(독자의 기분을 말하며 열지 않는다), 제목이 숨긴 것 하나를 도입 끝에서 풀고 다음 궁금증 하나를 남긴다(답 전부를 첫 문단에 쏟지 않는다).
-- headings: 3~5개. 위 구조 힌트를 따르되, 힌트가 없으면 내용에 맞게 정한다. 소제목은 반전·새 사실이 담긴 문장 한 줄이고, 작성자 의견 문단은 한 소제목 안에 1개만 둔다. (개수를 맞추려고 얕은 소제목을 추가하지 않는다)
+- headings: 3~5개. 위 구조 힌트를 따르되, 힌트가 없으면 내용에 맞게 정한다. 소제목은 반전·새 사실이 담긴 문장 한 줄이고, 작성자 의견은 새 해석이 있을 때만 한 문단 이내로 쓴다. (개수를 맞추려고 얕은 소제목을 추가하지 않는다)
 - (선택) 맥락상 자연스러울 때만 독자 반응을 본문에 1~2문장 녹임. ⛔ "📌 당시 대중 반응 요약" 같은 가짜 댓글 블록 합성 금지(거짓 신호 = AI 티 + 신뢰 저하)
-- conclusion: 요약·교훈·정리 없이, 독자가 둘 중 하나를 고르게 하는 질문 하나로 닫는다(1~2문장). 같은 질문을 마지막 소제목 본문에 먼저 쓰지 않는다. finalVerdict 의 판단을 되풀이하지 않는다. 사망·피해 소재는 질문 없이 확인된 사실로 닫는다. 댓글·저장·공유를 동시에 요구하지 않는다.
+- conclusion: 요약·교훈·정리 없이, 마지막 장면이나 결과로 닫는다(1~2문장). 실제로 선택이 갈릴 때만 질문 하나를 허용한다. 마지막 소제목 본문과 finalVerdict 의 판단을 되풀이하지 않는다. 사망·피해 소재는 질문 없이 확인된 사실로 닫는다. 댓글·저장·공유를 동시에 요구하지 않는다.
 - 표·목록·체크리스트는 쓰지 않는다.
 - 전체 톤: 친근한 존댓말 블로그체(~요와 ~니다를 섞는다), 기자체/설명체 절대 금지
 ` : isMate ? `
@@ -485,7 +485,7 @@ export function buildContentJsonOutputFormat(options: ContentJsonOutputFormatOpt
     isHomefeed || mode === 'seo' || mode === 'affiliate' || mode === 'mate' || mode === 'business',
   )}
   ],
-  "finalVerdict": "제목이 던진 질문(독자 상황)에 대한 필자의 판단 1~2문장. 자료에서 확인된 근거로 말하고, 조건에 따라 갈리면 어느 조건에서 어떻게 되는지까지 적는다. 이 판단이 글의 관점이다 — headings 는 이 판단을 향해 쌓고, ${isHomefeed ? 'conclusion 은 이 판단을 되풀이하지 않고 판단이 갈리는 지점을 독자가 고르게 하는 질문으로 닫는다' : 'conclusion 은 여기로 돌아와 필자의 말로 매듭짓는다(문장 복사가 아니다)'}. 본문·conclusion 에 '판정:' 같은 라벨은 붙이지 않는다",
+  "finalVerdict": "제목이 던진 질문(독자 상황)에 대한 필자의 판단 1~2문장. 자료에서 확인된 근거로 말하고, 조건에 따라 갈리면 어느 조건에서 어떻게 되는지까지 적는다. 이 판단이 글의 관점이다 — headings 는 이 판단을 향해 쌓고, ${isHomefeed ? 'conclusion 은 이 판단을 되풀이하지 않고 마지막 장면이나 결과로 닫는다' : 'conclusion 은 여기로 돌아와 필자의 말로 매듭짓는다(문장 복사가 아니다)'}. 본문·conclusion 에 '판정:' 같은 라벨은 붙이지 않는다",
   ${buildHeadingsExample()},${skipSummaryTable ? '' : `
   "summaryTable": [
     {"label": "기준일", "value": "자료에 있는 날짜", "condition": ""},
@@ -493,7 +493,7 @@ export function buildContentJsonOutputFormat(options: ContentJsonOutputFormatOpt
     {"label": "또 다른 축", "value": "확인된 값", "condition": ""}
   ],`}
   "introduction": "${isHomefeed ? '도입부 (2~3개의 짧은 문장, 제목의 장면으로 시작 + 숨긴 것 하나를 풀고 다음 궁금증)' : isMate ? '도입부 (첫 300자 안에 직접 답변)' : '도입부'}",
-  "conclusion": "${isHomefeed ? '마무리 (요약·교훈 없이 독자가 둘 중 하나를 고르게 하는 질문 하나, 1~2문장)' : isMate ? '마무리 (finalVerdict 의 판단을 필자의 말로 다시 짚고 + 다음 행동 1개)' : '마무리 (finalVerdict 의 판단으로 돌아와 매듭)'}",
+  "conclusion": "${isHomefeed ? '마무리 (요약·교훈 없이 마지막 장면이나 결과, 1~2문장)' : isMate ? '마무리 (finalVerdict 의 판단을 필자의 말로 다시 짚고 + 다음 행동 1개)' : '마무리 (finalVerdict 의 판단으로 돌아와 매듭)'}",
   "hashtags": ["해시태그1", "해시태그2", "해시태그3"],
   "category": "카테고리"
 }

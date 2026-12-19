@@ -25,10 +25,10 @@ describe('T11 — 홈판 제목은 질문형으로 만들지 않는다', () => {
     expect(base).toContain('질문형 제목은 쓰지 않는다');
   });
 
-  it('본문 안의 독자 질문 · 끝 질문 규칙은 그대로다', () => {
-    expect(base).toContain('[질문 하한 — 필수]');
-    // [2026-12-09 R16] 끝 질문은 여전히 하나이고, 이제는 둘 중 하나를 고르게 하는 질문이다(요약·교훈 없이).
-    expect(base).toContain('둘 중 하나를 고르게 하는 질문 하나로 닫는다');
+  it('본문과 결말에 억지로 질문을 넣지 않는다', () => {
+    expect(base).not.toContain('[질문 하한 — 필수]');
+    expect(base).toContain('질문 없이도 흐름이 이어지면 묻지 않는다');
+    expect(base).toContain('마지막 장면이나 결과');
   });
 
   // [2026-12-08] 2,500 -> 3,000 with homefeedGuideV52Alignment (title "strongest hook" rule; no body rule was removed for it).

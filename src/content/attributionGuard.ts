@@ -42,84 +42,71 @@ const GENERIC_SOURCE_NOUNS = [
   '독자', '소비자', '사용자', '구매자', '이용자', '본인', '고객', '시청자',
 ];
 
-const LEADING_PREFIX_RE = /^(?:본|위|해당|이|그)\s*/;
-
-function normalizeOrgCandidate(raw: string): string {
-  return raw.replace(LEADING_PREFIX_RE, '').trim();
-}
+// A comma or '에서는' alone is ambiguous ("직업 발표에서는"). Only treat
+// those short labels as sources when the name itself identifies an outlet.
+const SOURCE_LABEL = /^(?:[A-Z]{2,12}\d*|소속사|주최측|주최사|구단|정부|[가-힣]{2,}(?:뉴스|일보|신문|방송|통신|협회|위원회|공단|공사|연구원))$/;
 
 function isGenericNoun(name: string): boolean {
   return GENERIC_SOURCE_NOUNS.some((g) => name === g || name.endsWith(g));
-}
-
-interface RawMatch {
-  index: number;
-  phrase: string;
-  orgName: string | null;
-  kind: 'named' | 'generic';
 }
 
 /** Detects Korean attribution phrases in `text`, classifying each as named or generic. */
 export function extractAttributions(text: string): Attribution[] {
   if (!text) return [];
 
-  const results: RawMatch[] = [];
-  const seenKeys = new Set<string>();
+  const results: Attribution[] = [];
 
-  const record = (m: RegExpExecArray, orgRaw: string | null, kind: 'named' | 'generic') => {
-    const key = `${m.index}:${m[0]}`;
-    if (seenKeys.has(key)) return;
-    seenKeys.add(key);
-    results.push({
-      index: m.index,
-      phrase: m[0],
-      orgName: orgRaw ? normalizeOrgCandidate(orgRaw) : null,
-      kind,
-    });
-  };
-
-  const runNamed = (re: RegExp) => {
+  const runNamed = (re: RegExp, shortLabel = false) => {
     let m: RegExpExecArray | null;
     while ((m = re.exec(text))) {
-      const org = normalizeOrgCandidate(m[1]);
-      if (!org || isGenericNoun(org)) continue;
-      record(m, org, 'named');
+      // Capture one token verbatim. Removing a leading "이" would corrupt names like 이데일리.
+      const orgName = m[1];
+      if ((shortLabel || isGenericNoun(orgName)) && !SOURCE_LABEL.test(orgName)) continue;
+      results.push({ index: m.index, phrase: m[0], orgName, kind: 'named' });
     }
   };
 
   // Named: "<이름>(에|에서) (따르면|의하면)" — e.g. "보건복지부에 따르면"
-  runNamed(/([가-힣A-Za-z0-9·]{2,20})\s*(?:에서|에)\s*(?:따르면|의하면)/g);
+  runNamed(/([가-힣A-Za-z0-9·]{2,20})[ \t]*(?:에서|에)[ \t]*(?:따르면|의하면)/g);
 
   // Named: "<이름> 관계자(는|에 따르면)" — e.g. "금융위원회 관계자는"
-  runNamed(/([가-힣A-Za-z0-9·]{2,20})\s*관계자(?:는|에\s*따르면)/g);
+  runNamed(/([가-힣A-Za-z0-9·]{2,20})[ \t]*관계자(?:는|에[ \t]*따르면)/g);
 
-  // Named: "<이름> (발표|공식 발표|보도|가격표)(에 따르면|기준|에서는)?" — these marker nouns
-  // are attribution-shaped on their own ("기아 공식 가격표 기준", "국토교통부 발표").
-  runNamed(/([가-힣A-Za-z0-9·]{2,20})\s*(?:공식\s*)?(?:발표|보도|가격표)(?:에\s*따르면|기준|에서는)?/g);
+  // Require an attribution tail or a label delimiter. In "변리사로 보도됐다" and
+  // "신곡을 발표했다" the preceding token is part of the claim, not an outlet.
+  runNamed(/([가-힣A-Za-z0-9·]{2,20})[ \t]*(?:공식[ \t]*)?(?:발표|보도|가격표)(?:에[ \t]*(?:따르면|의하면)|[ \t]*기준(?:으로)?(?![가-힣]))/g);
+  runNamed(/([가-힣A-Za-z0-9·]{2,20})[ \t]+(?:공식[ \t]*)?(?:발표|보도|가격표)(?:에서는|[ \t]*[:：]|(?=[ \t]*[,，]))/g, true);
 
   // Named: "<이름> (기준|자료|입장)(에 따르면|에서는)" — bare "기준/자료/입장" is ordinary prose
   // ("소득 기준", "가입일 기준", "독자 입장에서") so it only counts with an explicit tail.
   // [2026-09-22 live] the bare forms stripped "겹쳐서 기준" / "독자 입장" out of normal sentences.
-  runNamed(/([가-힣A-Za-z0-9·]{2,20})\s*(?:기준|자료|입장)(?:에\s*따르면|에서는)/g);
+  runNamed(/([가-힣A-Za-z0-9·]{2,20})[ \t]*(?:기준|자료|입장)(?:에[ \t]*따르면|에서는)/g);
 
   // Generic: no specific source named.
   const genericPatterns: RegExp[] = [
-    /기사에\s*따르면/g,
-    /보도에\s*따르면/g,
+    /기사에[ \t]*따르면/g,
+    /보도에[ \t]*따르면/g,
     /원문에는/g,
-    /관계자에\s*따르면/g,
-    /한\s*매체에\s*따르면/g,
+    /관계자에[ \t]*따르면/g,
+    /한[ \t]*매체에[ \t]*따르면/g,
   ];
   for (const re of genericPatterns) {
     let m: RegExpExecArray | null;
     while ((m = re.exec(text))) {
-      record(m, null, 'generic');
+      results.push({ index: m.index, phrase: m[0], orgName: null, kind: 'generic' });
     }
   }
 
-  return results
-    .sort((a, b) => a.index - b.index)
-    .map(({ index, phrase, orgName, kind }) => ({ index, phrase, orgName, kind }));
+  // "KBS 보도에 따르면" also matches the generic "보도에 따르면". Removing both
+  // with the original offsets would delete the beginning of the next sentence.
+  const distinct: Attribution[] = [];
+  let end = 0;
+  for (const match of results.sort((a, b) => a.index - b.index || b.phrase.length - a.phrase.length)) {
+    if (match.index < end) continue;
+    distinct.push(match);
+    end = match.index + match.phrase.length;
+  }
+  return distinct;
 }
 
 function normalizeForMatch(s: string): string {

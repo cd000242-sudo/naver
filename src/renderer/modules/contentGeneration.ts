@@ -14,7 +14,7 @@ import { normalizeHashtags } from '../utils/hashtagUtils.js';
 import { applyPendingArticleTablesToGeneratedContent } from './articleTableComposer.js';
 import { buildRendererContentPolicyContext } from '../utils/contentPolicyContext.js';
 import { resolveTextModelProfile, isAgentTextProvider } from '../../runtime/modelRegistry.js';
-import { mergeCustomPrompt } from '../../contentRequestSections.js';
+import { mergeCustomPrompt, resolveLewordGenerationKeyword } from '../../contentRequestSections.js';
 import type { FillSemiAutoFieldsOptions } from '../types/index.js';
 import { resolveArticleTypeHint } from '../../shared/categoryTaxonomy.js';
 import { decideKeywordPrefix } from '../../content/keywordTitlePrefixPolicy.js';
@@ -1128,12 +1128,35 @@ Return ONLY valid JSON like:
 
 export async function generateContentFromKeywords(
   title: string,
-  keywords: string,
+  requestedKeywords: string,
   toneOverride?: string,
   suppressModal?: boolean,
   contentModeOverride?: string,
   articleTypeOverride?: string
 ): Promise<void> {
+  // 검색 중 요청사항이 바뀌어도 자료와 본문에는 같은 요청을 사용한다.
+  const promptSnapshot = { customPrompt: readCustomPromptFromUi() };
+  const contentMode = contentModeOverride || (document.getElementById('unified-content-mode') as HTMLInputElement)?.value || 'seo';
+  const manualTitleOverride = readManualTitleOverrideForContent(contentMode);
+  let keywords = requestedKeywords;
+  if (!suppressModal) {
+    const titleLocked = !!title || !!manualTitleOverride || ['keyword-as-title', 'keyword-title-prefix']
+      .some(id => (document.getElementById(id) as HTMLInputElement | null)?.checked);
+    const resolvedKeyword = resolveLewordGenerationKeyword(keywords, promptSnapshot.customPrompt, titleLocked, window);
+    if (resolvedKeyword === null) {
+      (window as any)._keywordTitleOptions = null;
+      return;
+    }
+    if (resolvedKeyword !== keywords) {
+      keywords = resolvedKeyword;
+      const input = document.getElementById('unified-keywords') as HTMLInputElement | null;
+      if (input) {
+        input.value = keywords;
+        input.dispatchEvent(new Event('input', { bubbles: true }));
+      }
+    }
+  }
+
   // ✅ 기존 콘텐츠 및 이미지 완전 초기화 (이전 글 데이터 충돌 방지)
   clearSemiAutoFieldsBeforeGeneration(); // 화면 입력칸도 함께 비운다 (이전 글 잔존 방지)
   appendLog('🔄 기존 콘텐츠를 초기화하고 새로운 콘텐츠를 생성합니다...');
@@ -1214,7 +1237,6 @@ export async function generateContentFromKeywords(
 
   // ✅ Override 우선 사용
   const toneStyle = toneOverride || (window as any)._toneOverride || UnifiedDOMCache.getToneStyle();
-  const contentMode = contentModeOverride || (document.getElementById('unified-content-mode') as HTMLInputElement)?.value || 'seo';
   let articleType = articleTypeOverride || (document.getElementById('unified-article-type') as HTMLSelectElement)?.value || 'general';
   // ✅ 쇼핑커넥트 모드일 때 글형식 선택 UI에서 articleType 읽기
   if (isShoppingConnectModeActive()) {
@@ -1403,7 +1425,6 @@ export async function generateContentFromKeywords(
   // A slug missing from the map yields '', which leaves source.categoryHint as
   // sourceAssembler's keywords[0] fallback (main.ts:5776 guards with `if`).
   const categoryHint = resolveArticleTypeHint(articleType);
-  const manualTitleOverride = readManualTitleOverrideForContent(contentMode);
   const businessInfo = withBusinessAngle(collectBusinessInfo(contentMode), keywordList);
   // [2026-08-05] SEO·홈판에도 경험 메모를 연다(선택형).
   //   13개 카테고리 프롬프트가 "사용자 메모가 있을 때만 1인칭"을 계약하는데,
@@ -1471,7 +1492,7 @@ export async function generateContentFromKeywords(
       // [2026-05-27] 통합 #custom-prompt-input — 모든 모드 공통, 모드별 localStorage 분리 저장.
       //   백엔드 contentGenerator.ts L2164: customPrompt 있으면 모드 무관 사용자 프롬프트 분기 진입.
       //   기존 #unified-custom-prompt도 fallback으로 유지 (호환성).
-      customPrompt: readCustomPromptFromUi(),
+      ...promptSnapshot,
       // ✅ [2026-02-09 v2] 연속발행 시 이전 제목 히스토리 전달 (제목 다양성 확보)
       previousTitles: ((window as any)._previousTitles as string[]) || undefined,
       // ✅ [2026-02-24] 키워드를 제목으로 그대로 사용 옵션 전달 (메인 프로세스에서 제목 조작 건너뛰기)

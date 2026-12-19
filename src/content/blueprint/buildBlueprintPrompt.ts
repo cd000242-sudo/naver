@@ -76,9 +76,12 @@ export function buildBlueprintPrompt(input: BlueprintPromptInput): string {
   const angleRule = confirmedTitle
     ? `- angle: 확정 제목이 독자에게 답하겠다고 약속한 질문 하나(${L.angleMaxChars}자 이내). 제목과 다른 각도를 새로 만들지 않는다.`
     : `- angle: 이 글이 답할 질문 하나(${L.angleMaxChars}자 이내). 키워드를 검색한 사람이 실제로 묻는 것.`;
-  // [2026-12-09 R16] The homefeed body carries one author-opinion paragraph and a closing question by contract; a blogger's
-  // own impressions in the material must not come back as an excluded subject that fights that contract.
-  const formNote = input.mode === 'homefeed' ? ' 글 형식으로 들어가는 작성자 의견 문단과 끝 질문은 자료의 주제가 아니므로 적지 않는다.' : '';
+  const formNote = input.mode === 'homefeed' ? ' 작성자 의견 문단과 끝 질문은 글의 형식이므로 제외 주제로 적지 않는다.' : '';
+  const scenePlan = input.mode === 'homefeed' && !confirmedTitle
+    ? [
+      '- 인물·방송 기사라면 키워드는 주인공을 찾는 단서다. 직업과 준비 기간은 한 대목에 묶고, 본인이 밝힌 말과 같은 회차에서 실제로 한 행동을 이어서 배치한다.',
+      '- 당사자의 행동과 그에 이어진 상대의 선택·결과는 한 장면이다. 누가 누구를 택했는지, 몇 표를 받았는지와 엇갈린 결과까지 자료에 있으면 facts와 skeleton에 담는다. 검색어와 표현이 다르다는 이유로 이 장면을 offTopic에 넣지 않는다. 다른 회차나 무관한 인물은 섞지 않는다.',
+    ] : [];
   const offTopicRule = confirmedTitle
     ? `- offTopic: 자료에 있지만 확정 제목의 질문에 답하지 않아 본문에서 빼야 할 주제를 최대 ${L.offTopicMax}개(각 한 줄). 관련 단어가 같아도 질문에 답하지 않으면 여기에 적는다.${formNote} 없으면 빈 배열.`
     : `- offTopic: 자료에 있지만 이 키워드의 질문과 무관해 본문에서 빼야 할 주제를 최대 ${L.offTopicMax}개(각 한 줄).${formNote} 없으면 빈 배열.`;
@@ -92,6 +95,7 @@ export function buildBlueprintPrompt(input: BlueprintPromptInput): string {
     `- facts: 이 글에 쓸 핵심 사실 최대 ${L.factsMax}개. claim 은 짧게 정리한 사실, snippet 은 그 사실이 적힌 자료 원문 발췌(${L.snippetMinChars}~${L.snippetMaxChars}자, 그대로 복사). 수치·날짜·금액은 snippet 에 있는 것만.`,
     `- skeleton: ${skeletonShape(input.mode)}. 서로 다른 ${skeletonAxes(input.mode)}`,
     offTopicRule,
+    ...scenePlan,
     // [SPEC-EVENT-RETRIEVAL-2026] 자료가 여러 사건을 담고 있을 때 어느 것이 중심인지 모델만 안다.
     //   판정은 코드가 하되(eventCohesion), 누가·언제인지는 여기서 받는다.
     `- centralEvent: 이 자료들이 말하는 **중심 사건 하나**의 서명. people 은 그 사건의 등장 인물 최대 ${L.centralPeopleMax}명, dates 는 사건 날짜 최대 ${L.centralDatesMax}개, eventType 은 무슨 일이었는지 한 마디(${L.centralEventTypeMaxChars}자 이내). 자료에 여러 사건이 섞여 있으면 **키워드의 질문에 답하는 사건**을 고른다. 자료에 있는 이름·날짜만 적는다.`,

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { META_CRITIQUE_PHRASES } from '../content/forbiddenPhrases.js';
+import { removeEmojisFromContent } from '../contentBodyTransforms.js';
 import {
   sanitizeContentFakeSourcesCopy,
   sanitizeContentFakeSources,
@@ -12,6 +13,29 @@ import {
 } from '../contentSanitizers.js';
 
 describe('contentSanitizers', () => {
+  it('preserves standalone quotations through draft cleanup and plain text publishing', () => {
+    const bodyPlain = '사전 인터뷰에서 이렇게 말했어요.\n\n“부모님이 저에 대한 기대가 커서”\n\n첫인상 선택은 정숙이었어요.';
+    const cleaned = removeEmojisFromContent({ bodyPlain, headings: [{ title: '사전 인터뷰', content: bodyPlain }] } as Parameters<typeof removeEmojisFromContent>[0]);
+    expect(cleaned.bodyPlain).toBe(bodyPlain);
+    expect(cleaned.headings[0].content).toBe(bodyPlain);
+    expect(sanitizePublishableSourceText(bodyPlain)).toBe(bodyPlain);
+  });
+
+  it('keeps the reported job in both the draft and publish fields even without matching source names', () => {
+    const introduction = '8~9년 수험 생활을 했다는 나솔 35기 영수의 직업은 변리사로 보도됐어요.';
+    const body = '영수는 사전 인터뷰에서 “8~9년간 수험 생활을 했다”라고 말했어요. 그의 직업은 변리사로 보도됐습니다.';
+    const original = { introduction, headings: [{ body, content: body }], bodyPlain: body, bodyHtml: '<p>' + body + '</p>' };
+    const copy = sanitizeContentFakeSourcesCopy(original, { evidence: { sourceNames: [], corpus: '' } });
+    expect(copy).toMatchObject(original);
+    expect(copy).toHaveProperty('_attributionReport.stripped', []);
+  });
+
+  it('removes only unsupported attribution spans without swallowing the adjacent claim or moving offsets', () => {
+    const content = { bodyPlain: '  KBS 보도에 따르면 직업은 변리사로 보도됐어요.\n\n소속사 발표에 따르면 새 앨범을 발표했어요.' };
+    sanitizeContentFakeSources(content, { evidence: { sourceNames: [], corpus: '' } });
+    expect(content.bodyPlain).toBe('직업은 변리사로 보도됐어요.\n\n새 앨범을 발표했어요.');
+  });
+
   it('strips fake source phrases without swallowing adjacent words', () => {
     const result = stripFakeSourcePhrases('본 기사에 따르면 빨래 건조 시간이 줄어듭니다.');
 

@@ -162,10 +162,16 @@ describe('modes without their own criteria (business, mate, custom, traffic-hunt
 describe('flag OFF stays byte-identical', () => {
   // sha256 prefixes of wrapAsAgenticTask('[작업 명세 본문]\n주제: 테스트', mode), captured before this change.
   const PIN: Record<string, string> = {
-    undefined: '5ea3dc1b8ea364f9', homefeed: '7f61c0b3966bb08d', seo: '50f55a054a08bac3', affiliate: 'f32e9237d739cca3', shopping: 'f32e9237d739cca3',
+    undefined: '5ea3dc1b8ea364f9', homefeed: '75e9a5078fda92ab', seo: '50f55a054a08bac3', affiliate: 'f32e9237d739cca3', shopping: 'f32e9237d739cca3',
     photo: '3ff083f7f4cf7241', 'image-narrative': '3ff083f7f4cf7241', business: '5ea3dc1b8ea364f9', mate: '5ea3dc1b8ea364f9', custom: '5ea3dc1b8ea364f9', 'traffic-hunter': '5ea3dc1b8ea364f9',
   };
   const hash = (text: string) => createHash('sha256').update(text).digest('hex').slice(0, 16);
+
+  it('keeps the homefeed review focused on scenes without forcing an opinion or a binary question', () => {
+    const prompt = wrapAsAgenticTask('글쓰기', 'homefeed');
+    expect(prompt).toContain('같은 발언을 풀어 쓰고 다시 인용하지 않았는가');
+    expect(prompt).not.toMatch(/작성자 의견 문단이 1개|둘 중 하나를 고르게 하는 질문/);
+  });
 
   it('wrapAsAgenticTask output did not change for any mode', () => {
     for (const [key, expected] of Object.entries(PIN)) {

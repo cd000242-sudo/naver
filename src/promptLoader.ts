@@ -768,8 +768,8 @@ function relaxNounEndingBan(tone: { persona: string; forbidden: string; rule: st
   return {
     persona: tone.persona.replace(/반말·명사형 종결로 끝내지/g, '반말로 끝내지'),
     forbidden: tone.forbidden.split(', ').filter((item) => !/명사형 종결/.test(item)).join(', '),
-    // [2026-12-09 R16] One author-opinion paragraph per post, not a judgement under every heading.
-    rule: tone.rule.replace('소제목마다 관찰 → 오해/반응 → 내 판단 순서로 풀고', '소제목마다 관찰 → 오해/반응 순서로 풀고(내 판단은 의견 문단 한 곳에 모은다)'),
+    // Keep the selected persona without requiring a judgement under every heading.
+    rule: tone.rule.replace('소제목마다 관찰 → 오해/반응 → 내 판단 순서로 풀고', '관찰에서 출발해 확인된 반응을 잇고(내 판단이 필요하면 한 문단 이내로 쓴다)'),
   };
 }
 
@@ -787,19 +787,21 @@ function getToneInstruction(toneStyle?: string, plainRegister: boolean = false, 
   const humanRhythmRule = plainRegister ? PLAIN_HUMAN_RHYTHM_RULE : [
     '■ 사람 말투 리듬:',
     '- 모든 글톤은 존댓말 기반이다. 평어 단정형(~다/~이다/~한다) 남발은 AI 보고서처럼 보이므로 본문 종결어미로 쓰지 않는다.',
-    '- 한 단락 안에서 톤에 맞게 ~요체 대화형 + ~입니다/~합니다 정중 설명형 + 질문형 + 짧은 판단형을 섞어 사람 호흡을 만든다.',
+    homefeed
+      ? '- 선택한 말투를 유지한다. 질문을 끼워 넣거나 문장마다 ~요와 ~습니다를 번갈아 쓰지 말고, 문장 길이와 호흡을 조절한다.'
+      : '- 한 단락 안에서 톤에 맞게 ~요체 대화형 + ~입니다/~합니다 정중 설명형 + 질문형 + 짧은 판단형을 섞어 사람 호흡을 만든다.',
     '- casual/text_hip/community_fan처럼 가벼운 톤도 반말·~임/~함이 아니라 낮은 존댓말(~해요/~네요/~죠?)로 리듬을 만든다. ~거든요/~잖아요/~더라고요는 입말 양념이며 반복 후렴처럼 쓰면 실패다.',
     '- 정보/리뷰/분석 문장은 필요한 곳에 ~입니다/~합니다를 쓰되, 다음 문장은 단순히 어미만 바꾸지 말고 근거·예외·체감·판단 중 하나로 전진시킨다.',
     '- 쇼핑/리뷰/정보 글은 "사실", "막상", "다만", "그래도", "여기서 봐야 할 건" 같은 입말 연결어를 필요한 곳에만 쓰고, 같은 연결어를 계속 재사용하지 않는다.',
     '- 독자가 AI가 아니라 실제 사람이 옆에서 설명한다고 느껴야 한다. 사람보다 사람처럼 보이려면 감탄사가 아니라 구체 상황, 판단의 이유, 조심스러운 한계, 다음 행동이 보여야 한다.',
   ].join('\n');
   // Homefeed: the intro and ending follow base [GAMMA-7] / [RETENTION] (lecture 1탄 84~86, 125~128; R16 2026-12-09). A tone must not
-  // bring back "핵심 직답" (the answer waits at its payoff spot) or "요약 + CTA" (one choose-between question closes the post).
+  // bring back "핵심 직답" (the answer waits at its payoff spot) or "요약 + CTA".
   const introLine = homefeed
     ? '제목의 장면·숫자·발언으로 연 첫 문장 + 도입 끝에서 숨긴 것 하나 풀기 + 다음 궁금증 (base [GAMMA-7] 정본 — 어떤 톤이든 그 톤의 어투로 표현)'
     : '검색자 상황(L2 깊이) + 공감 + 핵심 직답 + 읽을 이유/얻을 정보 + 궁금증 증폭 (어떤 톤이든 이 요소를 그 톤의 어투로 표현)';
   const closingLine = homefeed
-    ? '둘 중 하나를 고르게 하는 질문 하나 (base [RETENTION] 정본 — 요약·교훈이나 행동 요구로 덮지 않는다)'
+    ? '마지막 장면이나 결과 (base [RETENTION] 정본 — 요약·교훈이나 행동 요구로 덮지 않는다)'
     : '핵심 요약 + 다음 행동(CTA)/여운 (톤에 맞는 어투로, 단 흐지부지·중복 결론 금지)';
   return `\n\n[STYLE OVERRIDE: ${t.label}]\n이 지침은 base.prompt의 모든 톤/어미 지시보다 최우선 적용.\n⛔ 단, 톤은 "표현 방식(어미·문장 리듬·페르소나)"만 바꾼다. 도입부와 마무리의 "구조·품질·임팩트"는 톤과 무관하게 항상 완벽히 유지한다:\n  · 도입부 = ${introLine}\n  · 마무리 = ${closingLine}\n  → 톤이 가볍거나 미니멀해도 도입/마무리에서 이 구조를 생략·약화하지 않는다.\n\n${humanRhythmRule}\n\n■ 페르소나: ${t.persona}\n\n■ 금지: ${t.forbidden}\n■ 핵심 규칙: 같은 어미 2회 연속 금지. ${t.rule}\n`;
 }
@@ -1203,21 +1205,21 @@ const STRUCTURE_ARCHETYPES: StructureArchetype[] = [
     headingCount: 4,
     sentencesPerHeading: '4~5',
     structureDescription: '각 섹션을 깊고 풍성하게. 하나의 주제를 다각도로 파고드는 구조.',
-    fifoVariation: '소제목1: 가장 센 장면이나 사실로 시작해 그 뜻을 푼다 / 소제목2: 앞 장면을 뒤집는 새 사실을 놓고 근거를 더한다 / 소제목3: 작성자 의견 문단 — 의견이 갈릴 지점을 직접 건드리고 의견임을 밝힌다 / 소제목4: 앞에서 나온 장면을 뜻이 달라진 채로 다시 불러온 뒤 질문으로 닫는다',
+    fifoVariation: '소제목1: 가장 센 장면이나 사실로 시작해 그 뜻을 푼다 / 소제목2: 앞 장면을 뒤집는 새 사실을 놓고 근거를 더한다 / 소제목3: 당사자가 한 말이나 행동으로 맥락을 보탠다 / 소제목4: 첫 장면을 다시 보게 하는 결과로 닫는다',
   },
   {
     name: '스탠다드형',
     headingCount: 4,
     sentencesPerHeading: '3~4',
     structureDescription: '균형 잡힌 표준 구조. 정보 밀도와 감정 밸런스.',
-    fifoVariation: '소제목1: 장면과 가장 센 사실로 시작 / 소제목2: 반전이 되는 새 사실 / 소제목3: 작성자 의견 문단 — 의견이 갈릴 지점을 직접 건드리고 의견임을 밝힌다 / 소제목4: 앞 장면을 다시 불러와 뜻이 달라진 것을 보이고 질문으로 닫는다',
+    fifoVariation: '소제목1: 장면과 가장 센 사실로 시작 / 소제목2: 반전이 되는 새 사실 / 소제목3: 앞뒤의 차이를 보여 주는 구체적인 장면 / 소제목4: 첫 장면이 어떻게 달라졌는지 보여 준다',
   },
   {
     name: '속보·이슈형',
     headingCount: 5,
     sentencesPerHeading: '3~4',
     structureDescription: '빠른 전개. 이슈의 다양한 측면을 짧고 임팩트 있게 다룸.',
-    fifoVariation: '소제목1: 가장 강한 사실로 시작 / 소제목2: 반응이 갈린 지점이나 당사자의 말 / 소제목3: 작성자 의견 문단 — 의견이 갈릴 지점을 직접 건드리고 의견임을 밝힌다 / 소제목4: 앞 내용을 뒤집는 새 사실 / 소제목5: 앞 장면을 다시 불러와 질문으로 닫는다',
+    fifoVariation: '소제목1: 가장 강한 사실로 시작 / 소제목2: 반응이 갈린 지점이나 당사자의 말 / 소제목3: 그 말을 이해할 수 있는 배경 / 소제목4: 앞 내용을 뒤집는 새 사실 / 소제목5: 첫 장면과 연결되는 마지막 결과',
   },
 ];
 

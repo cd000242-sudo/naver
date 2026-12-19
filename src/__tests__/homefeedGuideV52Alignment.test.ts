@@ -81,7 +81,7 @@ describe('homefeed base.prompt carries the guide rules', () => {
   });
 
   it('flow rules: reaction after two info paragraphs, crutch words, formulaic endings', () => {
-    expect(base).toContain('정보 문단이 둘 이어지면 그 뒤에는 반응·해석·의견 문단을 둔다');
+    expect(base).toContain('정보가 이어질 때는 앞뒤 장면의 차이');
     expect(base).toContain('"진짜·정말·너무"는 합산 3회 이내, 같은 어미는 3연속');
     expect(base).toMatch(/"첫째, 둘째" 나열[^\n]*기사체 상투어[^\n]*기계식 결말/);
     expect(base).toContain('"댓글로 공유해주세요"');

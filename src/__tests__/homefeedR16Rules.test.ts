@@ -1,6 +1,6 @@
 /**
  * [2026-12-09] Homefeed body rules from the owner's R16 prompt: opening on the title's scene, sentence headings, one
- * thread, one opinion paragraph, a closing question, polite blog voice, no tables. A same-material comparison showed the
+ * thread, optional opinion and closing question, polite blog voice, no tables. A same-material comparison showed the
  * app's posts doing the opposite on every one of these, so each rule is locked here at the place it was found.
  */
 import { describe, expect, it } from 'vitest';
@@ -50,7 +50,7 @@ describe('R16 — final body block', () => {
   it('states every R16 rule once', () => {
     for (const text of [
       '첫 문장은 제목이 앞세운 장면', '헷갈리기 쉽다', '도입 끝에서 풀고', '소제목: 3~5개', '명사 딱지',
-      '앞에서 나온 장면·말을 뒤에서 한 번 다시 불러온다', '작성자 의견', '둘 중 하나를 고르게 하는 질문 하나',
+      '앞에서 나온 장면·말을 뒤에서 한 번 다시 불러온다', '작성자 의견은 선택', '마지막 장면이나 결과',
       '친근한 존댓말', '표·목록·체크리스트는 쓰지 않는다', '기사에 따르면',
     ]) expect(HOMEFEED_R16_BODY_FINAL_BLOCK).toContain(text);
   });
@@ -85,10 +85,17 @@ describe('R16 — no older line left that says the opposite', () => {
     expect(prompt).not.toContain(line);
   });
 
-  it('the issue-story closing no longer ends on a one-line judgement', () => {
-    expect(prompt).toContain('[마무리 — 요약·교훈 없이, 둘 중 하나를 고르게 하는 질문 하나로 닫는다]');
-    expect(prompt).toContain('[IC-8] 마무리는 질문 하나로 닫는다');
-    expect(prompt).toContain('[IC-4] 작성자 의견은 한 문단에만, 의견임이 드러나게 쓴다');
+  it('keeps natural storytelling through the entertainment prompt, tone and agent review', () => {
+    for (const layer of [prompt, readSrc('agentCli/agenticEnvelope.ts'), readSrc('contentJsonPromptFormat.ts')]) {
+      expect(layer).not.toMatch(/질문 하한|최소 두 번 직접 쓴다|둘 중 하나를 고르게 하는 질문|작성자 의견 문단이? (?:1개|한 소제목)|개인적으로는 ~라고 봅니다/);
+    }
+    expect(prompt).toContain('[IC-8] 마지막 장면이나 결과');
+    expect(prompt).toContain('[IC-4] 작성자 의견은 선택');
+    expect(prompt).toContain('같은 발언을 요약한 뒤 다시 인용하지 않는다');
+    expect(prompt).toContain('누가 누구를 선택했는지');
+    expect(prompt).toContain('검증 과정은 본문에 쓰지 않는다');
+    expect(prompt).toContain('제목은 한 장면에 집중한다');
+    expect(prompt).not.toContain('질문형 + 짧은 판단형');
   });
 
   it('the homefeed heading spec asks for a sentence with a reversal or a new fact', () => {
@@ -214,6 +221,6 @@ describe('R16 — heading count and the structure hints', () => {
     const source = readSrc('promptLoader.ts');
     expect(source).not.toContain('독자 반응을 먼저 짚고 사실과 해석으로 이어감');
     expect(source).not.toContain('솔직한 의견에서 출발해 사실과 반응으로 정리');
-    expect(source.match(/작성자 의견 문단 — 의견이 갈릴 지점을 직접 건드리고 의견임을 밝힌다/g)?.length).toBe(3);
+    expect(source).not.toMatch(/fifoVariation:.*(작성자 의견 문단|질문으로 닫는다)/);
   });
 });

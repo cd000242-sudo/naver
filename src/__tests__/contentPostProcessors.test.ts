@@ -11,6 +11,12 @@ import {
 } from '../contentPostProcessors';
 
 describe('removeEmojis', () => {
+  it.each(['\n', '\r\n'])('keeps standalone quotes and paragraphs separated with %j', (eol) => {
+    const paragraphs = ['사전 인터뷰에서 이렇게 말했어요.', '“부모님이 저에 대한 기대가 커서”', '첫인상 선택은 정숙이었어요.'];
+    expect(removeEmojis(paragraphs.join(eol + eol))).toBe(paragraphs.join(eol + eol));
+    expect(removeEmojis('도입 🎤' + eol + eol + '본문')).toBe('도입' + eol + eol + '본문');
+  });
+
   it('이모지를 제거한다', () => {
     expect(removeEmojis('안녕하세요 😀 반갑습니다 🎉')).toBe('안녕하세요 반갑습니다');
   });

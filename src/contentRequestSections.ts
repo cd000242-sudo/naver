@@ -137,3 +137,37 @@ export function mergeCustomPrompt(base: string | undefined, extra: string | unde
   if (b.includes(e)) return b;
   return `${b}\n\n[이번 글 요청사항]\n${e}`;
 }
+
+/** A comparison or a unit such as "35기준" is not an unambiguous cohort. */
+function lewordSingleCohort(text: string): number | undefined {
+  const matches = text.match(/\d+[ \t]*기/g);
+  if (matches?.length !== 1) return undefined;
+  const match = text.match(/(?:^|[^\d])([1-9]\d{0,2})[ \t]*기(?=$|[ \t])/);
+  return match ? Number(match[1]) : undefined;
+}
+
+/** Only explicit LEWORD briefs with a distinct cohort warrant interrupting manual research. */
+export function resolveLewordGenerationKeyword(
+  keyword: string,
+  prompt: string | undefined,
+  titleLocked: boolean,
+  dialogs: { confirm(message: string): boolean; alert(message: string): void },
+): string | null {
+  const request = userAuthoredPrompt(prompt);
+  if (!/^LEWORD 글쓰기 자료(?:\s|$)/m.test(request) || /[,\r\n|｜;#]/.test(keyword)) return keyword;
+  const lines = request.match(/^핵심 주제[ \t]*—.*$/gm);
+  if (lines?.length !== 1) return keyword;
+  const topic = lines[0].split('—').slice(1).join('—').trim();
+  if (!/^[가-힣A-Za-z0-9 ·-]{1,50}$/.test(topic) || topic.split(/ +/).length > 10) return keyword;
+  const current = lewordSingleCohort(keyword);
+  const intended = lewordSingleCohort(topic);
+  if (!current || !intended || current === intended) return keyword;
+
+  const conflict = `키워드와 LEWORD 자료의 기수가 다릅니다.\n\n입력 키워드   ${keyword}\n자료 주제   ${topic}\n\n`;
+  if (titleLocked) {
+    dialogs.alert(conflict + '제목 설정을 유지하려면 키워드와 추가 요청사항의 기수를 맞춘 뒤 다시 생성해 주세요.');
+    return null;
+  }
+  return dialogs.confirm(conflict + `검색 키워드를 ‘${topic}’으로 바꿔 자료를 수집할까요?\n취소하면 입력 내용을 유지하고 생성을 멈춥니다.`)
+    ? topic : null;
+}

@@ -124,7 +124,7 @@ export function stripFakeSourcePhrases(text: string): string {
 
   out = out
     .replace(/^\s*[,，\.]\s*/gm, '')
-    .replace(/\s{2,}/g, ' ')
+    .replace(/[ \t]{2,}/g, ' ')
     .replace(/\.\s*\./g, '.')
     .replace(/\s+([,，\.\?\!])/g, '$1')
     .trim();
@@ -290,15 +290,12 @@ function sanitizeContentFakeSourcesLegacy(content: SanitizableContent): number {
   return count;
 }
 
-/** Removes just the matched attribution phrase from `text`, collapsing the resulting gap. */
+/** Clean only the gap at this offset. Earlier spans must retain their original indices. */
 function stripAttributionPhrase(text: string, attr: Attribution): string {
   const before = text.slice(0, attr.index);
-  const after = text.slice(attr.index + attr.phrase.length);
-  return (before + after)
-    .replace(/[ \t]{2,}/g, ' ')
-    .replace(/^[ \t]*[,，]\s*/, '')
-    .replace(/\s+([,，\.\?\!])/g, '$1')
-    .trim();
+  const after = text.slice(attr.index + attr.phrase.length).replace(/^[ \t]*[,，]?[ \t]*/, '');
+  const gap = before && !/\s$/.test(before) && /^[가-힣A-Za-z0-9]/.test(after) ? ' ' : '';
+  return before + gap + after;
 }
 
 function sanitizeFieldEvidenceAware(
@@ -327,7 +324,7 @@ function sanitizeFieldEvidenceAware(
     report.unsupported.push({ phrase: attr.phrase, orgName: attr.orgName });
     report.stripped.push(attr.phrase);
   }
-  return working;
+  return working.trim();
 }
 
 function sanitizeContentFakeSourcesEvidenceAware(

@@ -22,6 +22,10 @@ describe('homefeed topic craft - which topic', () => {
 });
 
 describe('homefeed topic craft - blocks', () => {
+  it.each(HOMEFEED_CRAFT_TOPICS)('%s leaves a closing question optional', (topic) => {
+    expect(buildHomefeedCraftBlock(topic)).not.toMatch(/마지막 질문|고르게 하는 질문/);
+  });
+
   it.each(HOMEFEED_CRAFT_TOPICS)('%s block is short and mostly devices, not bans', (topic) => {
     const block = buildHomefeedCraftBlock(topic);
     const lines = block.split('\n').filter((line) => line.startsWith('- '));
@@ -45,6 +49,13 @@ describe('homefeed topic craft - blocks', () => {
 });
 
 describe('homefeed topic craft - prompt wiring', () => {
+  it('keeps the requested occupation central and avoids unrelated teasers and forced interpretations', () => {
+    const prompt = buildFullPrompt('homefeed', '연예', false, 'community_fan');
+    expect(prompt).toContain('직업·경력이 요청이나 제목의 핵심이면');
+    expect(prompt).toContain('이번 이야기와 직접 연결될 때만');
+    expect(prompt).not.toMatch(/마지막은 독자가 가져갈 질문|그 장면을 어떻게 보는지가 온다|전하는 표현을 돌려 쓴다/);
+  });
+
   it('appends the block once, after the body of the prompt', () => {
     const prompt = buildFullPrompt('homefeed', '건강', false, 'friendly');
     const at = prompt.indexOf('[주제 장치 — 건강');

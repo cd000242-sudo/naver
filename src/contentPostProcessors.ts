@@ -14,10 +14,7 @@ const EMOJI_PATTERN = /[\u{1F600}-\u{1F64F}]|[\u{1F300}-\u{1F5FF}]|[\u{1F680}-\u
 /**
  * 텍스트에서 이모지를 제거한다.
  */
-export function removeEmojis(text: string): string {
-  if (!text) return text;
-  return text.replace(EMOJI_PATTERN, '').replace(/\s{2,}/g, ' ').trim();
-}
+export { removeEmojis } from './contentTextHelpers';
 
 /**
  * 텍스트에 이모지가 포함되어 있는지 검사한다.

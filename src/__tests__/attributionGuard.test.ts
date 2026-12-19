@@ -2,6 +2,47 @@ import { describe, expect, it } from 'vitest';
 import { classifyAttributions, extractAttributions } from '../content/attributionGuard';
 
 describe('extractAttributions', () => {
+  it('keeps the first syllable of a named outlet intact', () => {
+    expect(extractAttributions('이데일리 보도에 따르면 행사는 내일이다.')[0].orgName).toBe('이데일리');
+  });
+
+  it.each([
+    '그의 직업은 변리사로 보도됐습니다.',
+    '우승자는 영수로 발표됐다.',
+    '새 앨범을 발표한 뒤 무대에 올랐다.',
+    '다음 주에 공식 발표할 예정이에요.',
+    '그날의 보도 사진과 신곡 발표 현장을 담았다.',
+    '그는 횡단보도를 건넜다.',
+    '업체가 바꾼 가격표를 확인했다.',
+    '영수의 직업 발표: 변리사',
+    '주인공의 직업 발표에서는 긴 수험 생활이 소개됐다.',
+    '차기작 발표, 팬들의 반응은?',
+  ])('preserves narrative uses of source nouns and verbs: %s', (sentence) => {
+    expect(extractAttributions(sentence)).toEqual([]);
+  });
+
+  it('does not take a name from the previous paragraph', () => {
+    expect(extractAttributions('정숙은\n\n관계자에 따르면 영식을 골랐다.')).toEqual([
+      expect.objectContaining({ phrase: '관계자에 따르면', kind: 'generic' }),
+    ]);
+  });
+
+  it.each(['기아 공식 가격표 기준으로', 'KBS 보도', '연합뉴스 보도', '소속사 발표'])(
+    'retains identifiable source labels before a comma: %s', (phrase) => {
+      expect(extractAttributions(phrase + ', 기준은 같다.')).toEqual([
+        expect.objectContaining({ phrase, kind: 'named' }),
+      ]);
+    },
+  );
+
+  it.each(['르피가로 보도에 따르면', 'KBS 보도에 따르면', '소속사 공식 발표에 따르면', '금융위원회 관계자에 따르면'])(
+    'counts the complete attribution only once: %s', (phrase) => {
+      expect(extractAttributions(phrase + ' 행사는 내일이다.')).toEqual([
+        expect.objectContaining({ phrase, kind: 'named', index: 0 }),
+      ]);
+    },
+  );
+
   it('detects a named attribution with 발표에 따르면 marker', () => {
     const attrs = extractAttributions('보건복지부 발표에 따르면 월 30만원을 지원한다.');
     expect(attrs.length).toBeGreaterThan(0);
