@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T16:31:29.160Z",
+ "builtAt": "2026-12-19T16:41:32.315Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 13,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "엄지성",
@@ -16,10 +16,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-19T15:10:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-19T15:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -40,39 +40,6 @@
      "press": "xportsnews.com",
      "publishedAt": "2026-12-19T15:31:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/311/0002091403"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-19T15:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘굿파트너2’ 김혜윤, 재판에선 에이스더니…불륜 엄마 “1억 협박”엔...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-19T15:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001155814"
-    },
-    {
-     "title": "‘굿파트너2’ 권해효, 평범 악역일까 사연 있는 부친일까… 장나라 곁...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-19T15:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001155813"
-    },
-    {
-     "title": "'굿파트너2' 권해효 불륜녀, 아내 49재에 문자…\"좋은 곳 가시라고\"",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-19T15:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000789668"
     }
    ]
   }
