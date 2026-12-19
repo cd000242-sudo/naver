@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T05:39:19.927Z",
+ "builtAt": "2026-12-19T05:49:23.659Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,102 +8,134 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 18,
  "candidates": [
-  {
-   "keyword": "한미 정상회담",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 41,
-   "recent20": 11,
-   "press": 29,
-   "firstArticleAt": "2026-12-19T04:26:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "[한미정상회담] 조선 협력은 재확인…핵잠·핵연료주기는 여전히 과제",
-     "press": "econovill.com",
-     "publishedAt": "2026-12-19T05:36:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=761551"
-    },
-    {
-     "title": "한미 정상, 핵잠·원자력 협의 가속화...조선 협력도 확대",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-19T05:36:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572318"
-    },
-    {
-     "title": "[한미정상회담] 핵잠·원자력 협의 가속화⋯조선 협력 공감대도",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-19T05:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001085487?sid=100"
-    }
-   ]
-  },
   {
    "keyword": "트럼프에 핵잠 협조 당부",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 32,
-   "recent20": 2,
-   "press": 29,
-   "firstArticleAt": "2026-12-19T04:10:00.000Z",
+   "articles90": 30,
+   "recent20": 3,
+   "press": 27,
+   "firstArticleAt": "2026-12-19T04:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李 \"핵잠 등 안보 사안 관심을\"...트럼프, 러트닉까지 배석시켜 '무역적...",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-19T05:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005367616?sid=100"
+    },
+    {
+     "title": "이 대통령, 핵잠·원자력 협의 가속 요청 트럼프는 무역적자 해소 강조",
+     "press": "vop.co.kr",
+     "publishedAt": "2026-12-19T05:44:00.000Z",
+     "link": "https://vop.co.kr/A00001698162.html"
+    },
     {
      "title": "한미 정상, 핵잠·원자력 협의 가속화...조선 협력도 확대",
      "press": "joongangenews.com",
      "publishedAt": "2026-12-19T05:36:00.000Z",
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=572318"
-    },
-    {
-     "title": "[한미정상회담] 내년 초 핵잠 실무협의 재개 추진…靑 \"양자협정도 필요...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-19T05:28:00.000Z",
-     "link": "https://www.ajunews.com/view/20261219142411320"
-    },
-    {
-     "title": "투자 지연·정보공유에 막혔던 핵잠 협상…1년 만에 다시 움직인다",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-19T05:14:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450470"
     }
    ]
   },
   {
-   "keyword": "텝스 개인정보 유출",
+   "keyword": "한미 정상회담",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-19T04:14:00.000Z",
+   "articles90": 39,
+   "recent20": 10,
+   "press": 26,
+   "firstArticleAt": "2026-12-19T04:35:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[한미정상회담] 트럼프 \"내년에 김정은과 회동 잡힐 듯⋯남북 대화하면...",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-19T05:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001085488?sid=100"
+    },
+    {
+     "title": "트럼프의 주한미군 압박…한미동맹 새 시험대",
+     "press": "newsfreezone.co.kr",
+     "publishedAt": "2026-12-19T05:44:00.000Z",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725237"
+    },
+    {
+     "title": "트럼프 즉석 제안에 '라이브러리 바'로…격식 깬 2시간 한미 정상회담",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-19T05:40:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2662961"
+    }
+   ]
+  },
+  {
+   "keyword": "李 대통령 핵잠 협의",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 13,
+   "recent20": 0,
+   "press": 13,
+   "firstArticleAt": "2026-12-19T04:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "영어시험 '텝스' 홈페이지 회원 개인정보 유출‥이름·전화번호·생년월...",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-19T05:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543219?sid=102"
+     "title": "[속보] 李대통령, 트럼프 만나 “핵잠 등 안보현안 진전 가속화”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-19T05:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841205?sid=100"
     },
     {
-     "title": "‘텝스’ 회원 개인정보 유출···최초 유출 87시간 만에 인지",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-19T05:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003489973?sid=102"
+     "title": "핵잠 꺼낸 李, 무역적자 꺼낸 트럼프…위성락 안보실장 \"계속 협의\"",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-19T05:10:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907407"
     },
     {
-     "title": "영어시험 텝스 홈페이지에서 회원 개인정보 유출",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-19T05:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012316622?sid=105"
+     "title": "한미 정상, 군함 건조 협력 확대…李 대통령, 핵잠 후속 협의 속도 요청",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-19T05:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658426?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "대법원장 탄핵 반대 행진",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-19T04:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘曺탄핵 반대 국토대장정’ 대구서 출발…국회까지 360㎞ 행진",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-19T05:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573751?sid=100"
+    },
+    {
+     "title": "\"대법원장 탄핵 반대\" 대구서 여의도까지 360㎞ 국토대장정",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-19T05:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001046753?sid=100"
+    },
+    {
+     "title": "'조희대 탄핵' 놓고 서울 곳곳 찬반 집회…고대 이어 연대도 학생총회 ...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-19T05:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658440?sid=102"
     }
    ]
   },
@@ -113,12 +145,18 @@
     "signal.bz"
    ],
    "articles90": 9,
-   "recent20": 2,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-19T04:18:00.000Z",
+   "firstArticleAt": "2026-12-19T04:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한미정상회담 2시간 만에 종료...\"전작권 전환 전향적 진전\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-19T05:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449139?sid=100"
+    },
     {
      "title": "한미, 무역적자 해소 협의…李, 안보 논의 가속 당부",
      "press": "yonhapnewstv.co.kr",
@@ -130,76 +168,70 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-19T05:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005621688?sid=100"
-    },
-    {
-     "title": "靑 \"핵잠 등 한미 안보 후속 협의 내년 초 재개…전작권 문제 정상 차원...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-19T05:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014393979?sid=100"
     }
    ]
   },
   {
-   "keyword": "대법원장 탄핵 반대 행진",
+   "keyword": "리센느 원이, 건강 문제로 불참",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-19T04:21:00.000Z",
-   "exclusive": false,
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-19T04:20:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "서울대·연세대까지...'대법원장 탄핵 반발' 확산",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-19T05:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449136?sid=102"
+     "title": "리센느 원이, 건강 이상으로 팬사인회 불참…“충분한 휴식 필요” [공...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-19T05:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005780079"
     },
     {
-     "title": "주말도 '탄핵 여론전'...민주는 호남으로·국힘은 대규모 문화제",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-19T05:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449135?sid=100"
+     "title": "'리센느' 원이, 급작스런 팬사인회 불참...안타까운 의사 소견은",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-19T04:54:00.000Z",
+     "link": "https://www.insight.co.kr/news/586787"
     },
     {
-     "title": "대구 2·28공원서 탄핵 반대 대장정…長 \"전장 나가는 심정\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-19T05:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168305?sid=100"
+     "title": "'역주행 아이돌' 리센느 원이, 감기·발열 증세로 팬사인회 불참",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-19T04:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006428002"
     }
    ]
   },
   {
-   "keyword": "강동원 역주행에 등판",
+   "keyword": "mls",
    "sources": [
-    "nate"
+    "google"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 4,
    "press": 4,
-   "firstArticleAt": "2026-12-19T04:22:00.000Z",
+   "firstArticleAt": "2026-12-19T05:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "강동원, '연애의 조건' 본인 등판해 화답 \"감사합니다\"…해령 \"꿈인가\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-19T05:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009354304"
-    },
-    {
-     "title": "“강동원 살짝 닮고”…역주행 신화 베스티 ‘연애의 조건’에 진짜 본...",
+     "title": "밴쿠버, 뉴잉글랜드 꺾고 2026시즌 MLS 정상 등극",
      "press": "mk.co.kr",
-     "publishedAt": "2026-12-19T05:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005780078?sid=103"
+     "publishedAt": "2026-12-19T05:45:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/410/0001150647"
     },
     {
-     "title": "강동원, 결국 본인이 등판했다…베스티 역주행 열풍에 직접 화답",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-19T04:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001288790"
+     "title": "밴쿠버 화이트캡스, 뉴잉글랜드 1-0 제압…창단 첫 MLS컵 우승",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-19T05:42:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304839"
+    },
+    {
+     "title": "뮐러의 밴쿠버, 지난해 준우승 딛고 창단 첫 MLS컵 정상",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-19T05:41:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095200"
     }
    ]
   }
