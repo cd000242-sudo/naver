@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T00:55:41.136Z",
+ "builtAt": "2026-12-19T01:05:44.263Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,38 +11,6 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "트럼프 주한미군 철수",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 57,
-   "recent20": 10,
-   "press": 50,
-   "firstArticleAt": "2026-12-18T23:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[한미정상회담] 트럼프 \"주한미군 철수할 수도\" 李 \"우리 스스로 방어\"",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-19T00:54:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751216"
-    },
-    {
-     "title": "트럼프 \"무역적자 그대로면 주한미군 철수\"…4차 한미정상회담서 방위비...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-19T00:54:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853153"
-    },
-    {
-     "title": "美언론 \"트럼프, 주한미군 철수 노골적 위협 … 동맹 불확실성 커져\" [한...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-19T00:48:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/19/2026121950012.html"
-    }
-   ]
-  },
-  {
    "keyword": "한은 지방이전 반발",
    "sources": [
     "signal.bz"
@@ -50,42 +18,48 @@
    "articles90": 19,
    "recent20": 2,
    "press": 19,
-   "firstArticleAt": "2026-12-18T23:30:00.000Z",
+   "firstArticleAt": "2026-12-18T23:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국힘, 한은 지방 이전에 \"지지율 살리려 국가경제 심장 흔드나\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-19T00:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009354124?sid=100"
+    },
+    {
+     "title": "[속보] ‘한은 지방 이전’ 반발에 李 대통령 “국가정책에 협조하길 바...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-19T00:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004184250?sid=100"
+    },
     {
      "title": "李 대통령 \"한은도 예외 아냐\"…관련법 논란에도 지방 이전 공개 압박",
      "press": "newsworks.co.kr",
      "publishedAt": "2026-12-19T00:38:00.000Z",
      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907399"
-    },
-    {
-     "title": "李대통령, 한은 반발에 “공직자들 지방으로 이전하고 싶어하지 않아”",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-19T00:38:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261219027325628"
-    },
-    {
-     "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-19T00:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016508834?sid=101"
     }
    ]
   },
   {
-   "keyword": "김민재 풀타임 뮌헨 2-0 승리",
+   "keyword": "김민재 뮌헨 2-0 승리",
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-18T23:26:00.000Z",
+   "articles90": 17,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-18T23:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'평점 8.5' 김민재 철벽수비 앞세운 뮌헨, 브레멘 꺾고 3G만 승리",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-19T01:02:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945585"
+    },
     {
      "title": "‘공중볼 경합 성공 100%’ 김민재, 다시 철통 수비 모드…‘2연패 충격...",
      "press": "sportsseoul.com",
@@ -97,108 +71,6 @@
      "press": "osen.co.kr",
      "publishedAt": "2026-12-19T00:47:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/109/0005655205"
-    },
-    {
-     "title": "김민재 선발 복귀…뮌헨, 브레멘 2-0 완파 연패 탈출",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-19T00:44:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095153"
-    }
-   ]
-  },
-  {
-   "keyword": "주말 강추위 폭설",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-18T23:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[날씨] 주말 체감 -10℃ 영하권 추위...내일은 곳곳 눈비",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-19T00:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449049?sid=103"
-    },
-    {
-     "title": "‘이제 다시 롱패딩 꺼내야 하나’…주말 내내 영하권 추위",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-19T00:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841179?sid=102"
-    },
-    {
-     "title": "주말 내내 강추위…20일 강원·제주 폭설",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-19T00:09:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095142"
-    }
-   ]
-  },
-  {
-   "keyword": "임찬규와 결혼하는 손새은",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-18T23:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "손나은 동생 손새은, LG 임찬규와 5년 열애 끝 오늘(19일) 결혼",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-19T00:42:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110447595859"
-    },
-    {
-     "title": "손나은 동생 골퍼 손새은, LG 임찬규와 오늘(19일) 결혼",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-19T00:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056908"
-    },
-    {
-     "title": "'LG 다승왕' 임찬규·손새은 오늘(19일) 결혼…5년 열애 결실",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-18T23:54:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853138"
-    }
-   ]
-  },
-  {
-   "keyword": "류효영 기습 뽀뽀",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T23:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'신랑수업2' 이태성·류효영, 거침 없네… 방송 중 뽀뽀까지",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-19T00:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000972405"
-    },
-    {
-     "title": "이태성♥류효영, 명동 한복판서 기습 뽀뽀..'결혼할 결심'까지 (종합)",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-19T00:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005655201"
-    },
-    {
-     "title": "이태성♥류효영, 커플링 맞추고 뽀뽀…새해 재혼 결심 공개",
-     "press": "atstar1.com",
-     "publishedAt": "2026-12-18T23:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/415/0000055089"
     }
    ]
   },
@@ -207,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 7,
+   "recent20": 4,
+   "press": 7,
    "firstArticleAt": "2026-12-18T23:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대법원장 탄핵 규탄 대학생 공동 행동 확산",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-19T00:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012316577?sid=102"
+     "title": "칼바람 속 9시간, 고대생 2166명 “曺 탄핵 규탄”…격랑 이는 대학가[취...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-19T01:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003710469?sid=102"
     },
     {
-     "title": "[주간핫이슈] 조희대 탄핵에 대학생들도 목소리 높인 이유",
-     "press": "weekly.hankooki.com",
-     "publishedAt": "2026-12-19T00:00:00.000Z",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199551"
+     "title": "대학가 번지는 조희대 탄핵소추 규탄 움직임…연세대도 학생총회 [초유...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-19T00:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621659?sid=102"
     },
     {
-     "title": "고려대 이어 연세대도 ‘대법원장 탄핵소추 규탄’ 학생총회 개최키로",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-18T23:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003489946?sid=100"
+     "title": "고려대·서울대 이어 연세대도... '대법원장 탄핵소추 규탄' 학생총회 연...",
+     "press": "lawtv.kr",
+     "publishedAt": "2026-12-19T00:58:00.000Z",
+     "link": "https://www.lawtv.kr/news/articleView.html?idxno=61771"
     }
    ]
   },
@@ -240,10 +112,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 30,
+   "articles90": 24,
    "recent20": 0,
    "press": 2,
-   "firstArticleAt": "2026-12-18T23:26:00.000Z",
+   "firstArticleAt": "2026-12-18T23:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -270,10 +142,34 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1311,
-  "matched": 661,
-  "avgLeadMin": 931,
+  "flagged": 1308,
+  "matched": 662,
+  "avgLeadMin": 914,
   "recent": [
+   {
+    "keyword": "이재명과 트럼프 악수",
+    "hitKeyword": "트럼프 주한미군 철수 거론",
+    "hitAt": "2026-12-19T10:00:00+09:00",
+    "leadMin": 85
+   },
+   {
+    "keyword": "이재명 트럼프 대통령",
+    "hitKeyword": "트럼프 주한미군 철수 거론",
+    "hitAt": "2026-12-19T10:00:00+09:00",
+    "leadMin": 75
+   },
+   {
+    "keyword": "트럼프 주한미군 철수",
+    "hitKeyword": "트럼프 주한미군 철수 거론",
+    "hitAt": "2026-12-19T10:00:00+09:00",
+    "leadMin": 4
+   },
+   {
+    "keyword": "류효영 기습 뽀뽀",
+    "hitKeyword": "이태성 류효영 데이트",
+    "hitAt": "2026-12-19T10:00:00+09:00",
+    "leadMin": 4
+   },
    {
     "keyword": "통합심의 통과 8곳 재건축",
     "hitKeyword": "강남 재건축 가격 하락",
@@ -285,12 +181,6 @@
     "hitKeyword": "포체티노 맨유 영입 자신",
     "hitAt": "2026-12-19T09:00:00+09:00",
     "leadMin": 115
-   },
-   {
-    "keyword": "김정은 강남군 봉사소 준공",
-    "hitKeyword": "트럼프 김정은 회담 가능성",
-    "hitAt": "2026-12-19T07:30:00+09:00",
-    "leadMin": 9927
    },
    {
     "keyword": "김정은",
@@ -315,24 +205,6 @@
     "hitKeyword": "트럼프 김정은 회담 가능성",
     "hitAt": "2026-12-19T07:30:00+09:00",
     "leadMin": 8569
-   },
-   {
-    "keyword": "김정은, 식료설비 국산화 강조",
-    "hitKeyword": "트럼프 김정은 회담 가능성",
-    "hitAt": "2026-12-19T07:30:00+09:00",
-    "leadMin": 8478
-   },
-   {
-    "keyword": "김정은 황주군 양곡가공종합공장",
-    "hitKeyword": "트럼프 김정은 회담 가능성",
-    "hitAt": "2026-12-19T07:30:00+09:00",
-    "leadMin": 7180
-   },
-   {
-    "keyword": "김정은 신의주시 시찰",
-    "hitKeyword": "트럼프 김정은 회담 가능성",
-    "hitAt": "2026-12-19T07:30:00+09:00",
-    "leadMin": 4269
    }
   ]
  }
