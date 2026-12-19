@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T02:27:43.062Z",
+ "builtAt": "2026-12-19T02:37:47.015Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,94 +16,160 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 53,
-   "recent20": 6,
-   "press": 44,
-   "firstArticleAt": "2026-12-19T01:01:00.000Z",
+   "articles90": 48,
+   "recent20": 5,
+   "press": 43,
+   "firstArticleAt": "2026-12-19T01:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보] 李대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-19T02:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000137388?sid=100"
+    },
+    {
+     "title": "李대통령, 강금실 국정원장·홍익표 통일부 장관 임명",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-19T02:30:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3458783"
+    },
     {
      "title": "강금실 국정원장에 홍익표 통일장관…이 대통령 임명안 재가, 2기 외교안...",
      "press": "jemin.com",
      "publishedAt": "2026-12-19T02:20:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=853180"
-    },
-    {
-     "title": "'美 순방' 李, 강금실 국정원장·홍익표 통일장관 임명안 재가",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-19T02:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000563393?sid=100"
-    },
-    {
-     "title": "[속보] 이 대통령, ‘강금실 국정원장·홍익표 통일장관’ 임명",
-     "press": "cjb.co.kr",
-     "publishedAt": "2026-12-19T02:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/655/0000034002?sid=102"
     }
    ]
   },
   {
    "keyword": "한은 지방이전 반발",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-19T00:59:00.000Z",
+   "articles90": 22,
+   "recent20": 6,
+   "press": 21,
+   "firstArticleAt": "2026-12-19T01:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령, 한은 지방 이전 반발에 \"국가 정책 협조하길\"",
-     "press": "newsway.co.kr",
-     "publishedAt": "2026-12-19T02:26:00.000Z",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026121911241478729"
+     "title": "이재명 대통령, 한은 지방 이전에 \"불편하겠지만 정책 협조\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-19T02:36:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787066"
     },
     {
-     "title": "한은 지방이전 반발에 조상호 세종시장 \"최적지는 행정수도\"…시민사회...",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-19T02:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540069?sid=100"
+     "title": "李대통령 \"한은도 예외 없다\"…지방 이전 반발에 \"국가 정책 협조를\"",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-19T02:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144714?sid=100"
     },
     {
-     "title": "[속보]이재명 대통령 \"한은, 지방 이전 협조해야\"",
-     "press": "magazine.hankyung.com",
-     "publishedAt": "2026-12-19T02:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/050/0000114710?sid=101"
+     "title": "“중앙은행은 서울에” vs “지방이전 서둘러야”",
+     "press": "bigtanews.co.kr",
+     "publishedAt": "2026-12-19T02:30:00.000Z",
+     "link": "https://www.bigtanews.co.kr/article/view/big202612190005"
     }
    ]
   },
   {
-   "keyword": "설경구, 美 남우주연상 수상",
+   "keyword": "김남희 조희대 탄핵 사과",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-19T01:10:00.000Z",
+   "articles90": 18,
+   "recent20": 6,
+   "press": 18,
+   "firstArticleAt": "2026-12-19T01:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘가능한 사랑’ 설경구, 톰 크루즈 제치고 美 비평가협회 남우주연상 ...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-19T01:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004476412"
+     "title": "이재명이 영입한 與의원도 “曺탄핵 국민설득 부족…죄송”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-19T02:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016355?sid=100"
     },
     {
-     "title": "톰 크루즈 제친 설경구…美 플로리다 비평가협회 남우주연상",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-19T01:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/422/0000937893"
+     "title": "'曺탄핵' 후폭풍에 與 내부서 자성론…\"죄송하다\" \"전면 쇄신해야\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-19T02:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222002?sid=100"
     },
     {
-     "title": "'가능한 사랑' 설경구, 톰 크루즈 제쳤다…美비평가단체 첫 남우주연상...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-19T01:14:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110447946720"
+     "title": "與법사위원 김남희 \"曺탄핵 추진 과정서 숙의·국민설득 부족\" 사과",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-19T02:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144712?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "김민재 뮌헨, 브레멘 2-0 승리",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-19T01:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "8점! 8.25점! 8.5점!…'패스성공률 90%' 김민재, 잇단 최고 평점에 '황제...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-19T02:30:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/241/0003547475"
+    },
+    {
+     "title": "\"이제 김민재가 뮌헨 주전이다\"...더 카이저(황제) 지목→브레멘전 압도...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-12-19T02:25:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000228412"
+    },
+    {
+     "title": "'김민재 풀타임' 뮌헨 3경기 만에 승리",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-19T02:17:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/052/0002449087"
+    }
+   ]
+  },
+  {
+   "keyword": "미중 무역휴전 연장",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-19T01:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프, 미중 무역휴전 연장 여부에 \"중국에 몇 가지 요구\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-19T02:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411665?sid=104"
+    },
+    {
+     "title": "트럼프, 미중 무역휴전 연장 여부에 \"중국에 몇 가지 요구한 상태\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-19T02:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449083?sid=104"
+    },
+    {
+     "title": "트럼프, 미중 무역휴전 연장 여부에 \"中에 몇가지 요구\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-19T02:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550318?sid=104"
     }
    ]
   }
@@ -111,9 +177,15 @@
  "hitRate": {
   "days": 7,
   "flagged": 1296,
-  "matched": 649,
-  "avgLeadMin": 910,
+  "matched": 648,
+  "avgLeadMin": 911,
   "recent": [
+   {
+    "keyword": "가요대축제 무대 장악",
+    "hitKeyword": "김재중 가요대축제 출연",
+    "hitAt": "2026-12-19T11:30:00+09:00",
+    "leadMin": 12
+   },
    {
     "keyword": "엔비디아 수출통제 강화",
     "hitKeyword": "이창섭 엔비디아 매수",
@@ -167,12 +239,6 @@
     "hitKeyword": "트럼프 김정은 회담 가능성",
     "hitAt": "2026-12-19T07:30:00+09:00",
     "leadMin": 9746
-   },
-   {
-    "keyword": "김정은 강남 준공식 참석",
-    "hitKeyword": "트럼프 김정은 회담 가능성",
-    "hitAt": "2026-12-19T07:30:00+09:00",
-    "leadMin": 9656
    }
   ]
  }
