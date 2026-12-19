@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T00:35:33.453Z",
+ "builtAt": "2026-12-19T00:45:37.769Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 19,
  "candidates": [
   {
    "keyword": "이재명 트럼프 대통령",
    "sources": [
     "nate"
    ],
-   "articles90": 84,
-   "recent20": 14,
-   "press": 60,
-   "firstArticleAt": "2026-12-18T23:13:00.000Z",
+   "articles90": 82,
+   "recent20": 11,
+   "press": 61,
+   "firstArticleAt": "2026-12-18T23:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, 韓핵잠에 \"많은 일 해내고 있어\" 즉답 안 해",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-19T00:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550308?sid=101"
+     "title": "트럼프가 콕집은 대미 무역흑자…관세·대미투자에 영향 미치나",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-19T00:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016508838?sid=101"
     },
     {
-     "title": "트럼프 ‘주한미군 철수’ 카드에…美 언론 “집권 1기보다 노골적”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-19T00:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004694538?sid=104"
+     "title": "이재명·트럼프 정상회담서 전작권·주한미군 논의…트럼프, 철수 가능...",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-19T00:42:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125884"
     },
     {
-     "title": "트럼프 \"내년 김정은과 회동 잡힐듯…남북 대화하면 좋을 것\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-19T00:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195962?sid=104"
+     "title": "트럼프, 李 면전서 무역적자 압박…\"주한미군 떠날 수도\"",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-19T00:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276781?sid=100"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 5,
-   "press": 18,
+   "articles90": 20,
+   "recent20": 4,
+   "press": 20,
    "firstArticleAt": "2026-12-18T23:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "李 대통령 \"한은도 예외 아냐\"…관련법 논란에도 지방 이전 공개 압박",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-19T00:38:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907399"
+    },
+    {
+     "title": "李대통령, 한은 반발에 “공직자들 지방으로 이전하고 싶어하지 않아”",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-19T00:38:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261219027325628"
+    },
+    {
      "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-19T00:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016508834?sid=101"
-    },
-    {
-     "title": "李대통령, 지방이전 반발 한은에 \"공공기관 이전 불가피, 협조하길\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-19T00:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858562?sid=100"
-    },
-    {
-     "title": "이 대통령, 한은 지방이전 반발에 \"예외될 수 없다, 협조하라\"",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-19T00:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001168502?sid=100"
     }
    ]
   },
@@ -80,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-18T23:50:00.000Z",
    "exclusive": false,
@@ -109,16 +109,21 @@
   {
    "keyword": "임찬규와 결혼하는 손새은",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-18T23:15:00.000Z",
+   "firstArticleAt": "2026-12-18T23:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "손나은 동생 손새은, LG 임찬규와 5년 열애 끝 오늘(19일) 결혼",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-19T00:42:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110447595859"
+    },
     {
      "title": "손나은 동생 골퍼 손새은, LG 임찬규와 오늘(19일) 결혼",
      "press": "tvdaily.co.kr",
@@ -130,12 +135,70 @@
      "press": "jemin.com",
      "publishedAt": "2026-12-18T23:54:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=853138"
+    }
+   ]
+  },
+  {
+   "keyword": "대학가 탄핵 규탄 공동행동",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-18T23:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대법원장 탄핵 규탄 대학생 공동 행동 확산",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-19T00:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012316577?sid=102"
     },
     {
-     "title": "결혼설 부인 1년 만에 웨딩마치…임찬규, 손새은과 부부 된다",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-18T23:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001150627"
+     "title": "[주간핫이슈] 조희대 탄핵에 대학생들도 목소리 높인 이유",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-19T00:00:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199551"
+    },
+    {
+     "title": "고려대 이어 연세대도 ‘대법원장 탄핵소추 규탄’ 학생총회 개최키로",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-18T23:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003489946?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "kt",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-18T23:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "KT나스미디어, 크리테오 올해의 퍼포먼스 파트너 수상",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-19T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002450252?sid=105"
+    },
+    {
+     "title": "[AI프리뷰] 19일 KBL KT-LG전, '절정의 슛 감각' 베스 '4연승 도전' LG 막...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-19T00:00:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261218001097"
+    },
+    {
+     "title": "\"AI로 영화·드라마 제작 혁신\" KT 스튜디오지니, 구글과 손잡다",
+     "press": "kstar.kbs.co.kr",
+     "publishedAt": "2026-12-18T23:29:00.000Z",
+     "link": "https://m.entertain.naver.com/article/438/0000082719"
     }
    ]
   },
@@ -145,10 +208,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 31,
-   "recent20": 4,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T23:10:00.000Z",
+   "articles90": 30,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-18T23:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,45 +234,13 @@
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787011"
     }
    ]
-  },
-  {
-   "keyword": "대학가 탄핵 규탄 공동행동",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-18T23:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[주간핫이슈] 조희대 탄핵에 대학생들도 목소리 높인 이유",
-     "press": "weekly.hankooki.com",
-     "publishedAt": "2026-12-19T00:00:00.000Z",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199551"
-    },
-    {
-     "title": "고려대 이어 연세대도 ‘대법원장 탄핵소추 규탄’ 학생총회 개최키로",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-18T23:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003489946?sid=100"
-    },
-    {
-     "title": "고려대 이어 서울대·연세대도 학생총회 추진...'曺탄핵 반대' 대학가 확...",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-18T23:16:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328659/?sc=Naver"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1311,
-  "matched": 662,
-  "avgLeadMin": 929,
+  "flagged": 1308,
+  "matched": 661,
+  "avgLeadMin": 931,
   "recent": [
    {
     "keyword": "통합심의 통과 8곳 재건축",
