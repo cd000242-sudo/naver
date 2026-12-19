@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T05:59:26.923Z",
+ "builtAt": "2026-12-19T06:09:29.966Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,43 +15,74 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 41,
-   "recent20": 15,
-   "press": 29,
-   "firstArticleAt": "2026-12-19T04:50:00.000Z",
+   "articles90": 44,
+   "recent20": 14,
+   "press": 32,
+   "firstArticleAt": "2026-12-19T04:59:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "이재명 대통령 \"한미동맹 황금기 열겠다\"…트럼프에 경주 합의 이행 강...",
-     "press": "incheonilbo.com",
-     "publishedAt": "2026-12-19T05:56:00.000Z",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339771"
+     "title": "마러라고서 확인된 '동맹 청구서'…트럼프 \"주한미군 철수\" 거론",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-19T06:08:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69882"
     },
     {
-     "title": "[한미정상회담] 이 대통령, 트럼프에 황금빛 국산 골프채 선물…'한미동...",
-     "press": "kado.net",
-     "publishedAt": "2026-12-19T05:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000218006?sid=100"
+     "title": "'골프광' 트럼프에 황금빛 드라이버…한미동맹 황금기 담았다",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-19T06:06:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450473"
+    },
+    {
+     "title": "[한미정상회담] 李, 트럼프에 '황금빛 드라이버' 등 골프용품 선물",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-19T06:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001085489?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "핵잠 원자력 협의 가속",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 32,
+   "recent20": 4,
+   "press": 26,
+   "firstArticleAt": "2026-12-19T04:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령, 핵잠·원자력 협의 속도 주문…트럼프, 무역적자·방위비 압...",
+     "press": "news.mtn.co.kr",
+     "publishedAt": "2026-12-19T06:02:00.000Z",
+     "link": "https://news.mtn.co.kr/article/2026121915011082143"
     },
     {
      "title": "[한미정상회담] 원자력·핵잠 당부한 韓…내년 초 실무협의 속도낼 듯",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-19T05:53:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016509088?sid=100"
+    },
+    {
+     "title": "李, 핵잠·원자력 협의 가속 요청…트럼프, 무역적자·주한미군 비용 거...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-19T05:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009354315?sid=100"
     }
    ]
   },
   {
    "keyword": "트럼프에 핵잠 협조 당부",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 31,
-   "recent20": 5,
-   "press": 28,
-   "firstArticleAt": "2026-12-19T04:31:00.000Z",
+   "articles90": 25,
+   "recent20": 2,
+   "press": 23,
+   "firstArticleAt": "2026-12-19T04:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,34 +107,195 @@
    ]
   },
   {
-   "keyword": "전작권 전환 협의",
+   "keyword": "연세대 시험 부정행위 적발",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 12,
-   "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-12-19T04:32:00.000Z",
+   "articles90": 15,
+   "recent20": 9,
+   "press": 15,
+   "firstArticleAt": "2026-12-19T04:48:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "연세대 편입시험서 초소형 카메라 적발…2명 경찰 조사",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-19T06:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841211?sid=102"
+    },
+    {
+     "title": "연세대 편입시험서도 부정행위 의심 사례…20대 2명 경찰 조사",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-19T06:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168311?sid=102"
+    },
+    {
+     "title": "연세대 편입시험서 부정행위 적발…20대 2명 경찰 조사",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-19T06:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658446?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "리센느 원이 팬사인회 불참",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-19T04:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李, 핵잠·원자력 협의 가속 요청…트럼프, 무역적자·주한미군 비용 거...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-19T05:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354315?sid=100"
+     "title": "리센느 원이 건강 문제로 팬사인회 불참…“갑작스러운 소식, 감기·발열...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-19T06:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/016/0002739263"
     },
     {
-     "title": "靑 \"한미 정상, 안보 현안 본격 논의하기로…전작권 전환 진전 독려\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-19T05:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005457643?sid=100"
+     "title": "리센느 원이, 건강 이상으로 팬사인회 불참 \"감기·발열 증세...충분한 ...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-19T05:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001412325"
     },
     {
-     "title": "한미, 핵잠·농축 협의 가속화…무역적자 새 현안 부상",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-19T05:50:00.000Z",
-     "link": "https://www.naeil.com/news/read/612983?ref=naver"
+     "title": "리센느 원이 감기·발열로 건강 이상…19일 팬사인회 불참·더뮤즈엔터...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-19T05:52:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853240"
+    }
+   ]
+  },
+  {
+   "keyword": "전작권 전환 협의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 7,
+   "press": 12,
+   "firstArticleAt": "2026-12-19T04:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한미, 무역적자 해소 협의…李, 안보 논의 가속 당부",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-19T06:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937952?sid=100"
+    },
+    {
+     "title": "한미, 핵잠 양자협정 추진 본격화… 내년 초 실무협의 재개",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-19T06:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3458823"
+    },
+    {
+     "title": "이 대통령, 핵잠·원자력 협의 속도 주문…트럼프, 무역적자·방위비 압...",
+     "press": "news.mtn.co.kr",
+     "publishedAt": "2026-12-19T06:02:00.000Z",
+     "link": "https://news.mtn.co.kr/article/2026121915011082143"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 대리인단 전관예우",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-19T04:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "민주, 조희대 대리인단에 “전관특혜…즉각 사임해야”",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-19T05:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000371290?sid=100"
+    },
+    {
+     "title": "與 탄핵소추단, 曺대리인단에 \"전관예우\" 비판",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-19T05:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195975?sid=100"
+    },
+    {
+     "title": "與, 내일 탄핵 법률대리인단 발표…조희대 대리인에 \"전관예우 고집\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-19T05:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937944?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "텝스 개인정보 유출",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-19T04:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울대 텝스(TEPS) 홈페이지 해킹... 개인정보 유출, 사이트 폐쇄",
+     "press": "boannews.com",
+     "publishedAt": "2026-12-19T05:46:00.000Z",
+     "link": "https://www.boannews.com/news/articleView.html?idxno=148111"
+    },
+    {
+     "title": "영어시험 '텝스' 홈페이지 회원 개인정보 유출‥이름·전화번호·생년월...",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-19T05:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543219?sid=102"
+    },
+    {
+     "title": "텝스(TEPS), 개인정보 유출에 홈페이지 임시 폐쇄",
+     "press": "nbntv.co.kr",
+     "publishedAt": "2026-12-19T05:18:00.000Z",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029390"
+    }
+   ]
+  },
+  {
+   "keyword": "실바 2라운드 MVP 선정",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-19T04:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘또 2라운드에 웃었다’ 러셀, 통산 네 번째 MVP… 여자부는 실바",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-19T06:02:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/396/0000764141"
+    },
+    {
+     "title": "'내가 라운드 최고의 별' GS칼텍스 실바·OK저축은행 러셀, 2026-27시즌 V-...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-19T05:55:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/117/0004134440"
+    },
+    {
+     "title": "러셀·실바, V-리그 2라운드 MVP 선정",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-19T05:32:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/410/0001150646"
     }
    ]
   },
@@ -113,12 +305,18 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 3,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-19T04:31:00.000Z",
+   "firstArticleAt": "2026-12-19T05:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "장동혁, 조희대 탄핵 규탄 15㎞ 도보행진…\"이재명 내려올 때까지 싸울...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-19T06:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009354330?sid=100"
+    },
     {
      "title": "‘曺탄핵 반대 국토대장정’ 대구서 출발…국회까지 360㎞ 행진",
      "press": "joongang.co.kr",
@@ -130,86 +328,34 @@
      "press": "imaeil.com",
      "publishedAt": "2026-12-19T05:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/088/0001046753?sid=100"
-    },
-    {
-     "title": "'조희대 탄핵' 놓고 서울 곳곳 찬반 집회…고대 이어 연대도 학생총회 ...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-19T05:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658440?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "리센느 원이, 건강 문제로 불참",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-19T04:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "리센느 원이 감기·발열로 건강 이상…19일 팬사인회 불참·더뮤즈엔터...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-19T05:52:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853240"
-    },
-    {
-     "title": "리센느 원이, 건강 이상으로 팬사인회 불참…“충분한 휴식 필요” [공...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-19T05:05:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005780079"
-    },
-    {
-     "title": "'리센느' 원이, 급작스런 팬사인회 불참...안타까운 의사 소견은",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-19T04:54:00.000Z",
-     "link": "https://www.insight.co.kr/news/586787"
-    }
-   ]
-  },
-  {
-   "keyword": "강동원 살짝 닮고 역주행에",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-19T04:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“강동원 살짝 닮고~”…베스티 ‘연애의 조건’ 역주행에 ‘진짜’ 강...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-19T05:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003547487"
-    },
-    {
-     "title": "강동원, '연애의 조건' 본인 등판해 화답 \"감사합니다\"…해령 \"꿈인가\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-19T05:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009354304"
-    },
-    {
-     "title": "“강동원 살짝 닮고”…역주행 신화 베스티 ‘연애의 조건’에 진짜 본...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-19T05:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005780078?sid=103"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1289,
-  "matched": 639,
-  "avgLeadMin": 910,
+  "flagged": 1291,
+  "matched": 641,
+  "avgLeadMin": 908,
   "recent": [
+   {
+    "keyword": "트럼프 주한미군 철수",
+    "hitKeyword": "트럼프 무역적자 발언",
+    "hitAt": "2026-12-19T15:00:00+09:00",
+    "leadMin": 112
+   },
+   {
+    "keyword": "강동원 역주행에 등판",
+    "hitKeyword": "강동원 베스티 화답",
+    "hitAt": "2026-12-19T15:00:00+09:00",
+    "leadMin": 31
+   },
+   {
+    "keyword": "강동원 살짝 닮고 역주행에",
+    "hitKeyword": "강동원 베스티 화답",
+    "hitAt": "2026-12-19T15:00:00+09:00",
+    "leadMin": 1
+   },
    {
     "keyword": "어벤져스 둠스데이 100만 돌파",
     "hitKeyword": "둠스데이 200만 돌파",
@@ -251,24 +397,6 @@
     "hitKeyword": "정숙 아버지 섬망 걱정",
     "hitAt": "2026-12-19T13:00:00+09:00",
     "leadMin": 355
-   },
-   {
-    "keyword": "나 혼자 산다 김민 아버지 그리움",
-    "hitKeyword": "정숙 아버지 섬망 걱정",
-    "hitAt": "2026-12-19T13:00:00+09:00",
-    "leadMin": 154
-   },
-   {
-    "keyword": "시장",
-    "hitKeyword": "내년 코인 시장 전망",
-    "hitAt": "2026-12-19T12:30:00+09:00",
-    "leadMin": 4347
-   },
-   {
-    "keyword": "중국 메르스 확진",
-    "hitKeyword": "중국 메르스 확진자 사망",
-    "hitAt": "2026-12-19T12:30:00+09:00",
-    "leadMin": 113
    }
   ]
  }
