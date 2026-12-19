@@ -7,7 +7,7 @@
 // function: same inputs, same score, every time.
 
 import type { SourceDocument, SourceTier } from './sourceDocument.js';
-import { extractKeywordTokens, fuzzyContains, fuzzyCoverage } from './sourceRelevanceEntities.js';
+import { extractKeywordTokens, extractMainEntitiesAndModifiers, fuzzyContains, fuzzyCoverage } from './sourceRelevanceEntities.js';
 import type { FreshnessInfo } from './topicFreshness.js';
 
 export type RejectReason =
@@ -111,6 +111,28 @@ function legacyKeywordMatch(keyword: string, title: string, body: string): numbe
   return Math.min(1, earned / (tokens.length * 2));
 }
 
+// Use a scoring-only view. The regular tokenizer treats "나는 SOLO" as "나는"
+// and drops the last syllable of "나는솔로" as a particle.
+const SOLO_NAME = /나는[ \t]*(?:솔로(?:\(SOLO\))?|SOLO)(?![a-z])/gi;
+const SOLO_SPINOFF = /나솔[ \t]*사계|나는[ \t]*(?:솔로|SOLO)[,\s·:–-]*(?:그[ \t]*후|사계)/i;
+function soloCohorts(text: string): string[] {
+  return Array.from(text.matchAll(/(?<!\d)([1-9]\d{0,2})[ \t]*기(?!준|간|관|업|념|록)/g), m => m[1]);
+}
+
+function programScoringView(keyword: string, title: string, body: string) {
+  if (!/^(?:나솔|나는[ \t]*(?:솔로|SOLO))(?=[ \t]*\d)/i.test(keyword)) return undefined;
+  const cohorts = soloCohorts(keyword);
+  if (cohorts.length !== 1) return undefined;
+  const text = title + '\n' + body;
+  const found = soloCohorts(text);
+  const matches = found.length > 0 && found.every(c => c === cohorts[0]) && !SOLO_SPINOFF.test(text);
+  const query = keyword.replace(SOLO_NAME, '나솔').replace(/^나솔[ \t]*/, '나솔 ');
+  return {
+    matches, query, ...extractMainEntitiesAndModifiers(query),
+    title: title.replace(SOLO_NAME, '나솔'), body: body.replace(SOLO_NAME, '나솔'),
+  };
+}
+
 /**
  * Scores one document against the keyword's main entity + modifiers. Pure —
  * never mutates `doc`. `freshness` is precomputed by the caller
@@ -120,20 +142,24 @@ function legacyKeywordMatch(keyword: string, title: string, body: string): numbe
 export function scoreDocument(
   doc: SourceDocument,
   keyword: string,
-  entities: string[],
-  modifiers: string[],
+  inputEntities: string[],
+  inputModifiers: string[],
   freshness: FreshnessInfo,
 ): DocumentScore {
-  const title = doc.title || '';
-  const body = doc.cleanedBody ?? doc.body ?? '';
-  const bodyLen = body.length;
+  const rawBody = doc.cleanedBody ?? doc.body ?? '';
+  const view = programScoringView(keyword, doc.title || '', rawBody);
+  const title = view?.title ?? doc.title ?? '';
+  const body = view?.body ?? rawBody;
+  const entities = view?.entities ?? inputEntities;
+  const modifiers = view?.modifiers ?? inputModifiers;
+  const bodyLen = rawBody.length;
 
   const mainEntityMatch = entities.length > 0
     ? Math.max(...entities.map((e) => mainEntityMatchScore(e, title, body)))
     : 1;
-  const entityHardFail = entities.length > 0 && mainEntityMatch === 0;
+  const entityHardFail = view?.matches === false || (entities.length > 0 && mainEntityMatch === 0);
 
-  const mainKeywordMatch = legacyKeywordMatch(keyword, title, body);
+  const mainKeywordMatch = legacyKeywordMatch(view?.query ?? keyword, title, body);
   const intentMatch = fuzzyCoverage(modifiers, `${title} ${body}`);
 
   const titleEntityPart = entities.length > 0 ? (fuzzyContains(title, entities[0]) ? 1 : 0) : 1;
