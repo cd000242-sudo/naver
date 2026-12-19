@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T00:15:27.424Z",
+ "builtAt": "2026-12-19T00:25:30.290Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "이재명 트럼프 대통령",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 79,
+   "articles90": 83,
    "recent20": 21,
-   "press": 52,
-   "firstArticleAt": "2026-12-18T23:08:00.000Z",
+   "press": 58,
+   "firstArticleAt": "2026-12-18T23:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, 무역적자·방위비 동시 압박…\"미군 떠날 수밖에\"",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-19T00:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001168501?sid=100"
+     "title": "트럼프, '주한미군 철수' 압박…이 대통령 \"우리 스스로 방어\" 맞불",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-19T00:24:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324795&inflow=N"
     },
     {
-     "title": "박지원 \"호남, 김대중처럼 닥치고 이재명 지지...90% 이상, 그래야 호남...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-19T00:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123953?sid=100"
+     "title": "李 “한국도 충분한 국방비 지출” 강조… 트럼프는 주한미군 비용 카드...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-19T00:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004184246?sid=100"
     },
     {
-     "title": "李대통령 \"충분한 국방비 지출\"…트럼프 \"적자 지속시 철수\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-19T00:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550306?sid=101"
+     "title": "李 대통령 기다리던 트럼프, 함께 서자 골프 스윙…취재진 문답만 7분",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-19T00:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001892224?sid=100"
     }
    ]
   },
@@ -48,29 +49,29 @@
     "signal.bz"
    ],
    "articles90": 26,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-18T22:46:00.000Z",
+   "recent20": 6,
+   "press": 18,
+   "firstArticleAt": "2026-12-18T22:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, 한미 정상회담서 주한미군 철수 위협…900억달러 적자 해소 압...",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-19T00:08:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261219010007891"
-    },
-    {
-     "title": "[뉴스특보] 트럼프, 주한미군 철수 위협하며 美의 무역적자 해소 압박",
+     "title": "한미정상 4번째 대좌…주한미군 철수 가능성까지 거론",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-19T00:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937862?sid=100"
+     "publishedAt": "2026-12-19T00:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937863?sid=100"
     },
     {
-     "title": "트럼프 대미투자 겨냥 '주한 미군 철수' 협박, 핵잠 도입은 즉답 피해",
-     "press": "economist.co.kr",
-     "publishedAt": "2026-12-19T00:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/243/0000107367?sid=101"
+     "title": "李 “한국도 충분한 국방비 지출” 강조… 트럼프는 주한미군 비용 카드...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-19T00:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004184246?sid=100"
+    },
+    {
+     "title": "'주한미군 철수'로 압박한 트럼프, '자주국방'으로 맞선 이 대통령",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-19T00:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002540056?sid=100"
     }
    ]
   },
@@ -79,30 +80,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 8,
-   "press": 15,
-   "firstArticleAt": "2026-12-18T22:48:00.000Z",
+   "articles90": 16,
+   "recent20": 7,
+   "press": 16,
+   "firstArticleAt": "2026-12-18T23:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한은 '지방 이전' 반발 격화하자…李, 미국서 X 글 \"불편하겠지만 협조...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-19T00:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001046730?sid=101"
+     "title": "이 대통령, 한은 지방이전 반발에 \"예외될 수 없다, 협조하라\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-19T00:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001168502?sid=100"
     },
     {
-     "title": "李대통령, 한은 지방 이전 반발에 \"국가 정책 협조해야 … 정책 독립성...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-19T00:10:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/19/2026121950011.html"
+     "title": "李대통령 한은 지방이전 반발에 “불편해도 국가정책 협조하라”",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-19T00:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006427921?sid=100"
     },
     {
-     "title": "李대통령,한은 집단 반발에 “지방 이전 불가피, 협조해야”",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-19T00:10:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261219503068?OutUrl=naver"
+     "title": "李대통령, 한은 지방 이전 반발에 \"국가 정책에 협조하길\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-19T00:20:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096952"
     }
    ]
   },
@@ -111,13 +112,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 1,
-   "press": 8,
+   "press": 9,
    "firstArticleAt": "2026-12-18T23:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "북, 노동당 전원회의 확대회의 어제 소집…새해 국정방향 토의",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-19T00:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411639?sid=100"
+    },
     {
      "title": "北, 김정은 주재로 노동당 전원회의 소집…내년 국정방향 논의",
      "press": "mt.co.kr",
@@ -129,25 +136,50 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-18T23:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002449038?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "임찬규와 결혼하는 손새은",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-18T23:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "손나은 동생 골퍼 손새은, LG 임찬규와 오늘(19일) 결혼",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-19T00:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000056908"
     },
     {
-     "title": "北, 노동당 전원회의 확대회의 18일 평양서 소집",
-     "press": "donga.com",
-     "publishedAt": "2026-12-18T23:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003770984?sid=100"
+     "title": "'LG 다승왕' 임찬규·손새은 오늘(19일) 결혼…5년 열애 결실",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-18T23:54:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853138"
+    },
+    {
+     "title": "결혼설 부인 1년 만에 웨딩마치…임찬규, 손새은과 부부 된다",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-18T23:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001150627"
     }
    ]
   },
   {
    "keyword": "임찬규 오늘 결혼",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-18T22:51:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-18T23:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -174,9 +206,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1311,
-  "matched": 665,
-  "avgLeadMin": 942,
+  "flagged": 1309,
+  "matched": 663,
+  "avgLeadMin": 930,
   "recent": [
    {
     "keyword": "통합심의 통과 8곳 재건축",
@@ -189,12 +221,6 @@
     "hitKeyword": "포체티노 맨유 영입 자신",
     "hitAt": "2026-12-19T09:00:00+09:00",
     "leadMin": 115
-   },
-   {
-    "keyword": "김정은 강남군 봉사소 참석",
-    "hitKeyword": "트럼프 김정은 회담 가능성",
-    "hitAt": "2026-12-19T07:30:00+09:00",
-    "leadMin": 9968
    },
    {
     "keyword": "김정은 강남군 봉사소 준공",
@@ -237,6 +263,12 @@
     "hitKeyword": "트럼프 김정은 회담 가능성",
     "hitAt": "2026-12-19T07:30:00+09:00",
     "leadMin": 7180
+   },
+   {
+    "keyword": "김정은 신의주시 시찰",
+    "hitKeyword": "트럼프 김정은 회담 가능성",
+    "hitAt": "2026-12-19T07:30:00+09:00",
+    "leadMin": 4269
    }
   ]
  }
