@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T21:53:17.422Z",
+ "builtAt": "2026-12-19T22:03:20.210Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "트럼프 주한미군 철수",
@@ -16,12 +16,18 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-19T20:31:00.000Z",
+   "firstArticleAt": "2026-12-19T21:00:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "李·트럼프 마러라고 회담 성적표…핵잠·조선 '실익'과 대미 '청구서' ...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-19T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168350?sid=100"
+    },
     {
      "title": "[뉴스분석] 한·미 간 현안으로 등장한 '무역 적자'...트럼프, 韓 추가 ...",
      "press": "newspim.com",
@@ -33,21 +39,15 @@
      "press": "hani.co.kr",
      "publishedAt": "2026-12-19T21:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002837636?sid=104"
-    },
-    {
-     "title": "李에게 \"골프보다 비즈니스\"라던 트럼프, 회담 전날 다음날 라운딩",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-19T21:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658501?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1210,
-  "matched": 600,
-  "avgLeadMin": 937,
+  "flagged": 1209,
+  "matched": 599,
+  "avgLeadMin": 932,
   "recent": [
    {
     "keyword": "국제유가 유조선 피격 급등",
