@@ -4,6 +4,7 @@ import { HOMEFEED_R16_BODY_FINAL_BLOCK } from '../content/homefeedR16Rules';
 import { sampleVoiceProfile } from '../contentVoiceProfile';
 import { renderBlueprintMaterial } from '../content/blueprint/renderBlueprintMaterial';
 import { buildContentJsonOutputFormat } from '../contentJsonPromptFormat';
+import { applyKeywordPrefixToTitle } from '../contentKeywordPrefix';
 
 const input = {
   mode: 'homefeed', keyword: '나솔 35기 직업',
@@ -11,6 +12,17 @@ const input = {
 };
 
 describe('홈판 인물 기사 구성과 문장 반복 방지', () => {
+  it('keeps show and season without pasting a job query onto a finished headline', () => {
+    const home = (title: string, keyword = input.keyword) =>
+      applyKeywordPrefixToTitle(title, keyword, { homefeed: true, maxWidth: 42 });
+    const title = '정숙에게 향한 변리사 영수, 나는 솔로 첫인상 선택은 엇갈렸다';
+    expect(home(title)).toBe('정숙에게 향한 변리사 영수, 나는 솔로 35기 첫인상 선택은 엇갈렸다');
+    expect(home('변리사 영수의 엇갈린 첫 선택')).toBe('나솔 35기 변리사 영수의 엇갈린 첫 선택');
+    expect(home('나는 SOLO 35기 영수의 직업은 변리사')).toBe('나는 SOLO 35기 영수의 직업은 변리사');
+    expect(home('35기 영수는 변리사')).toBe('나솔 35기 영수는 변리사');
+    expect(home('영수의 직업은 변리사', '환승연애 4기 직업')).toBe('환승연애 4기 영수의 직업은 변리사');
+    expect(applyKeywordPrefixToTitle(title, input.keyword, { ensureFront3: true })).toMatch(/^나솔 35기 직업/);
+  });
   it('plans a full scene-by-scene article only when material is ample, respecting shorter requests', () => {
     const format = (rawText: string, customPrompt = '', categoryHint = '연예') => buildContentJsonOutputFormat({
       contentMode: 'homefeed', mode: 'homefeed', source: { customPrompt, categoryHint },

@@ -10,6 +10,7 @@ import { normalizeTitleWhitespace } from './contentTextHelpers';
 import { measureTitleWidth } from './content/titleLengthPolicy.js';
 
 export interface KeywordPrefixOptions {
+  homefeed?: boolean;
   /**
    * [SPEC-KEYWORD-ENDGAME Phase 1] 제목 앞 3자 내 메인 키워드 강제.
    * 기존 "토큰이 어디든 있으면 스킵" 조기탈출이 SEO 앞3자 요건을 뚫는 구멍이었다
@@ -66,6 +67,24 @@ function titleStartsWithKeywordFront3(title: string, keyword: string): boolean {
   return Boolean(t && k && t.slice(0, 3) === k.slice(0, 3));
 }
 
+// An occupation query describes the angle. Only the programme and cohort belong
+// in a missing title prefix. Keep the author's spelling when the show is named.
+function cohortJobHeadline(title: string, keyword: string): string | undefined {
+  const query = /^(나는\s*(?:솔로|solo)|[가-힣a-z]{2,18})\s*(\d{1,3}기)\s+(?:출연진\s+)?직업$/i.exec(keyword);
+  if (!query) return undefined;
+  const [, show, cohort] = query;
+  const existing = title.match(/\d+기(?!업)/g) ?? [];
+  if (existing.some(value => value !== cohort)) return title;
+  const name = /^(?:나솔|나는\s*(?:솔로|solo))$/i.test(show)
+    ? /나솔(?!\s*사계)|나는\s*(?:솔로|solo)(?![a-z])/i
+    : new RegExp(show, 'i');
+  if (name.test(title)) {
+    return existing.length ? title : title.replace(name, value => value + ' ' + cohort);
+  }
+  if (existing.length) return title.replace(cohort, show + ' ' + cohort);
+  return [show, cohort, title].join(' ');
+}
+
 export function applyKeywordPrefixToTitle(title: string, keyword: string, options?: KeywordPrefixOptions): string {
   const cleanKeyword = (keyword || '').trim();
   const useWidth = typeof options?.maxWidth === 'number';
@@ -74,6 +93,13 @@ export function applyKeywordPrefixToTitle(title: string, keyword: string, option
 
   const cleanTitle = collapseDuplicateLeadingYearTitle((title || '').trim());
   if (!cleanTitle) return cleanKeyword;
+  if (options?.homefeed && !options.ensureFront3) {
+    const headline = cohortJobHeadline(cleanTitle, cleanKeyword);
+    if (headline) {
+      const size = (value: string) => useWidth ? measureTitleWidth(value) : value.length;
+      return size(headline) <= maxTitleLength ? headline : cleanTitle;
+    }
+  }
 
   // [Phase 1] 앞3자 강제 모드: 이미 선두면 무변경, 아니면 조기탈출 건너뛰고 재배치로 직행.
   const front3Satisfied = titleStartsWithKeywordFront3(cleanTitle, cleanKeyword);

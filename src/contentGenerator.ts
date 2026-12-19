@@ -2025,6 +2025,7 @@ export function finalizeStructuredContent(
     }
     if (!skipKeywordPrefix) {
       applyKeywordPrefixToStructuredContent(finalContent, primaryKeyword, {
+        homefeed: source.contentMode === 'homefeed',
         // [2026-09-02 사장님 승인] SPEC-KEYWORD-ENDGAME Phase 1 의 앞 3자 강제(ensureFront3)가 코드·단위 테스트만 있고
         //   부르는 곳이 없어 죽어 있었다. 검색으로 들어오는 모드(seo·mate·affiliate·business)에만 건다 —
         //   홈판은 피드에서 싸우므로 손대지 않는다. 이미 선두면 무변경, 아니면 재배치.
