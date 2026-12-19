@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T00:05:23.557Z",
+ "builtAt": "2026-12-19T00:15:27.424Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "이재명 트럼프 대통령",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 71,
-   "recent20": 18,
-   "press": 43,
+   "articles90": 79,
+   "recent20": 21,
+   "press": 52,
    "firstArticleAt": "2026-12-18T23:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"주한미군 철수할 수도\"…李대통령 \"우리 스스로 방어\"",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-19T00:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000063966?sid=100"
+     "title": "트럼프, 무역적자·방위비 동시 압박…\"미군 떠날 수밖에\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-19T00:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001168501?sid=100"
     },
     {
-     "title": "[뉴스특보] 트럼프, 주한미군 철수 위협하며 美의 무역적자 해소 압박",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-19T00:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937862?sid=100"
+     "title": "박지원 \"호남, 김대중처럼 닥치고 이재명 지지...90% 이상, 그래야 호남...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-19T00:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000123953?sid=100"
     },
     {
-     "title": "트럼프 \"무역적자·군사비 해결 못하면 주한미군 철수\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-19T00:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3458769"
+     "title": "李대통령 \"충분한 국방비 지출\"…트럼프 \"적자 지속시 철수\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-19T00:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550306?sid=101"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 30,
-   "recent20": 6,
-   "press": 20,
-   "firstArticleAt": "2026-12-18T22:38:00.000Z",
+   "articles90": 26,
+   "recent20": 4,
+   "press": 17,
+   "firstArticleAt": "2026-12-18T22:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프, 한미 정상회담서 주한미군 철수 위협…900억달러 적자 해소 압...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-19T00:08:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261219010007891"
+    },
     {
      "title": "[뉴스특보] 트럼프, 주한미군 철수 위협하며 美의 무역적자 해소 압박",
      "press": "yonhapnewstv.co.kr",
@@ -65,12 +71,6 @@
      "press": "economist.co.kr",
      "publishedAt": "2026-12-19T00:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/243/0000107367?sid=101"
-    },
-    {
-     "title": "트럼프, 무역적자 압박...\"시정 안되면 주한미군 떠날 수도\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-18T23:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449043?sid=100"
     }
    ]
   },
@@ -79,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 4,
-   "press": 10,
+   "articles90": 15,
+   "recent20": 8,
+   "press": 15,
    "firstArticleAt": "2026-12-18T22:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한은 본점 지방 이전에 내부 반발 확산…총재 이어 부서장들도 반대",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-19T00:00:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332213"
+     "title": "한은 '지방 이전' 반발 격화하자…李, 미국서 X 글 \"불편하겠지만 협조...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-19T00:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001046730?sid=101"
     },
     {
-     "title": "이 대통령 \"지방이전, 국가 백년지대계 위해 불가피\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-18T23:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937859?sid=100"
+     "title": "李대통령, 한은 지방 이전 반발에 \"국가 정책 협조해야 … 정책 독립성...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-19T00:10:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/19/2026121950011.html"
     },
     {
-     "title": "李대통령, 한은에 \"지방이전 협조해야…정책독립, 예외 근거 아냐\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-18T23:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550305?sid=101"
+     "title": "李대통령,한은 집단 반발에 “지방 이전 불가피, 협조해야”",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-19T00:10:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261219503068?OutUrl=naver"
     }
    ]
   },
@@ -111,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-18T22:38:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-18T23:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -144,10 +144,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-18T22:44:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-18T22:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -174,9 +174,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1315,
-  "matched": 668,
-  "avgLeadMin": 946,
+  "flagged": 1311,
+  "matched": 665,
+  "avgLeadMin": 942,
   "recent": [
    {
     "keyword": "통합심의 통과 8곳 재건축",
