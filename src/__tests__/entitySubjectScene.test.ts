@@ -17,6 +17,14 @@ import { instagramPersonNames } from '../social/instagram/instagramPick';
 const clip = (videoId: string, channelName: string, publishedText: string | undefined, title: string): YoutubeSearchVideo =>
   ({ videoId, title, channelName, verified: false, durationSec: 120, ...(publishedText ? { publishedText } : {}), viewText: '조회수 1,204회' });
 
+it('does not spend a capture on another cohort of the same programme', () => {
+  const current = clip('solo0000035', 'SBS Plus 스플스', '2일 전', '35기 영수의 선택');
+  const old = clip('solo0000010', 'SBS Plus 스플스', '3년 전', '10기 영수 정숙 첫인상 선택');
+  const vague = clip('solo0000000', 'SBS Plus 스플스', '2일 전', '영수 정숙 첫인상 선택');
+  const options = { subject: '영수', query: '영수 나는솔로 35기 정숙 첫인상 선택', limit: 3 };
+  expect(pickSceneVideos([old, vague, current], options)).toEqual([current, vague]);
+});
+
 const OLD_SUBSIDY = clip('muan0000001', '목포MBC뉴스', '4년 전', '무안군 재난지원금 보름만에 지급율 92%[목포MBC 뉴스데스크]');
 const AIRPORT = clip('muan0000002', '광주MBC뉴스', '3주 전', '[현장영상] 광주 군공항 이전, 무안군과 합의점 찾나');
 const THIS_SUBSIDY = clip('muan0000003', '목포MBC뉴스', '2주 전', '무안군 민생지원금 1인당 10만 원 지급[목포MBC 뉴스투데이]');

@@ -67,13 +67,69 @@ function install(manager: ReturnType<typeof fakeImageManager>) {
   };
 }
 
-async function run(opts?: { onlyEmptyHeadings?: boolean }) {
+async function run(opts?: { onlyEmptyHeadings?: boolean; isCurrentDraft?: () => boolean }) {
   const { runIssueEndgameCollect } = await import('../renderer/modules/issueCollectMode.js');
   return runIssueEndgameCollect('대학로 백골 28구', (message) => { logs.push(message); }, opts);
 }
 const summaryOf = () => logs.find((line) => line.includes('수집 완료')) ?? '';
 
 describe('이슈 수집 — 칸에 이미 이미지가 있을 때의 배치', () => {
+  it('자동 배치 뒤 비어 있는 칸을 진행 창에 표시한다', async () => {
+    install(fakeImageManager({}));
+    const complete = vi.fn();
+    g.window.aiProgressModal = { complete };
+    await run({ onlyEmptyHeadings: true });
+    expect(complete).toHaveBeenCalledWith(true, expect.objectContaining({
+      successTitle: '사진 일부만 배치됨', successLog: expect.stringContaining('빈칸 2개'),
+    }));
+  });
+
+  it('배치가 전혀 없으면 성공으로 표시하지 않는다', async () => {
+    install(fakeImageManager({}));
+    const complete = vi.fn();
+    g.window.aiProgressModal = { complete };
+    g.window.api.collectIssueImages = async () => ({ success: true, images: {}, candidates: {}, stats: {} });
+    await run({ onlyEmptyHeadings: true });
+    expect(complete).toHaveBeenCalledWith(false, expect.objectContaining({ failureTitle: '원고에 맞는 사진을 찾지 못했습니다' }));
+  });
+  it.each(['collectIssueImages', 'downloadAndSaveImage'])('%s 대기 중 다른 원고로 바꾸면 남은 저장과 배치를 중단한다', async channel => {
+    const manager = fakeImageManager({}); install(manager);
+    const initial = g.window.currentStructuredContent;
+    const download = vi.fn(g.window.api.downloadAndSaveImage);
+    g.window.api.downloadAndSaveImage = download;
+    const original = g.window.api[channel];
+    let resume!: () => void, started!: () => void;
+    const waiting = new Promise<void>(resolve => { started = resolve; });
+    const pending = new Promise<void>(resolve => { resume = resolve; });
+    g.window.api[channel] = async (...args: any[]) => { started(); await pending; return original(...args); };
+    const result = run({ onlyEmptyHeadings: true, isCurrentDraft: () => initial === g.window.currentStructuredContent });
+    await waiting;
+    g.window.currentStructuredContent = { ...initial };
+    resume();
+    expect(await result).toBe(0);
+    expect(download).toHaveBeenCalledTimes(channel === 'collectIssueImages' ? 0 : 1);
+    expect(manager.getAllImages()).toEqual([]);
+    expect(logs.join(' ')).toContain('원고가 바뀌어');
+  });
+
+  it.each(['collectIssueImages', 'downloadAndSaveImage'])('%s 대기 중 직접 고른 대표 사진을 지키고 빈 소제목은 채운다', async channel => {
+    const manager = fakeImageManager({}); install(manager);
+    const manual = { filePath: 'manual.png' };
+    const original = g.window.api[channel];
+    let resume!: () => void, started!: () => void;
+    const waiting = new Promise<void>(resolve => { started = resolve; });
+    const pending = new Promise<void>(resolve => { resume = resolve; });
+    g.window.api[channel] = async (...args: any[]) => { started(); await pending; return original(...args); };
+    const result = run({ onlyEmptyHeadings: true, isCurrentDraft: () => true });
+    await waiting;
+    manager.addImage(HEADINGS[0], manual);
+    resume();
+    expect(await result).toBe(3);
+    expect(manager.getImages(HEADINGS[0])).toEqual([manual]);
+    expect(manager.getImages(HEADINGS[1])[0].url).toBe(photo('place'));
+    expect(manager.replaceImages).not.toHaveBeenCalled();
+  });
+
   it('빈 소제목만 수집할 때 제목이 일치하지 않는 본문을 앞 순서에서 빌리지 않는다', async () => {
     const manager = fakeImageManager({ '첫 번째': [{ filePath: 'existing.png' }] }); install(manager);
     g.getCurrentImageHeadings = () => ['첫 번째', '수정된 제목', '📝 세 번째', '겹친 제목'].map(title => ({ title }));

@@ -1,5 +1,7 @@
 import { getChromiumExecutablePath } from './browserUtils.js';
 import StealthPlugin from 'puppeteer-extra-plugin-stealth';
+import type { Element as HtmlElement } from 'domhandler';
+import { createBlogImageContexts } from './naverBlogImageContext.js';
 
 const NAVER_BLOG_MOBILE_FIRST_TIMEOUT_MS = 12000;
 const NAVER_BLOG_MOBILE_FALLBACK_TIMEOUT_MS = 8000;
@@ -132,7 +134,9 @@ function assessNaverBlogCrawlQuality(content: string): { passed: boolean; reason
   };
 }
 
-async function parseNaverBlogMobileHtml(html: string): Promise<{ title?: string; content: string; images: string[] }> {
+type BlogCrawlResult = { title?: string; content?: string; images?: string[]; imageContexts?: Record<string, string> };
+
+async function parseNaverBlogMobileHtml(html: string): Promise<BlogCrawlResult & { content: string; images: string[] }> {
   const cheerio = await import('cheerio');
   const $ = cheerio.load(html);
 
@@ -194,32 +198,43 @@ async function parseNaverBlogMobileHtml(html: string): Promise<{ title?: string;
   }
 
   const images: string[] = [];
-  const addImage = (value?: string | null) => {
+  const contexts = createBlogImageContexts($, shouldSkipNaverBlogSnippet);
+  const addImage = (value?: string | null, element?: HtmlElement) => {
     const src = normalizeNaverImageUrl(value || '');
-    if (src && isUsefulNaverBlogImage(src) && !images.includes(src)) {
-      images.push(src);
-    }
+    if (!src || !isUsefulNaverBlogImage(src)) return;
+    if (!images.includes(src)) images.push(src);
+    if (element) contexts.add(src, element);
   };
 
   addImage($('meta[property="og:image"]').attr('content'));
   $('img, .se-image-resource, [data-linktype="img"], [style*="background-image"]').each((_, element) => {
     const el = $(element);
+    // Mobile PostView serves an 80px placeholder in src and the article photo
+    // in data-lazy-src. Use the URL actually offered for that same asset.
+    const current = normalizeNaverImageUrl(el.attr('src') || '');
+    const lazy = normalizeNaverImageUrl(el.attr('data-lazy-src') || '');
+    const fullPhoto = /^https:\/\/mblogthumb-phinf\.pstatic\.net\//i.test(current)
+      && /[?&]type=w\d+_blur(?:&|$)/i.test(current)
+      && lazy.split('?')[0] === current.split('?')[0] && !lazy.includes('_blur');
     addImage(
-      el.attr('src')
+      (fullPhoto ? lazy : current)
       || el.attr('data-src')
       || el.attr('data-lazy-src')
       || el.attr('data-original')
       || el.attr('data-image-src')
-      || el.attr('data-url')
+      || el.attr('data-url'),
+      element,
     );
     const styleUrl = (el.attr('style') || '').match(/url\(['"]?([^'")\s]+)['"]?\)/i)?.[1];
-    addImage(styleUrl);
+    addImage(styleUrl, element);
   });
 
+  const imageContexts = contexts.result();
   return {
     title,
     content: paragraphs.join('\n\n'),
     images,
+    ...(imageContexts ? { imageContexts } : {}),
   };
 }
 
@@ -232,7 +247,7 @@ export async function fetchNaverBlogMobileApi(
   logNo: string,
   logger?: (message: string) => void,
   timeoutMs: number = NAVER_BLOG_MOBILE_FIRST_TIMEOUT_MS
-): Promise<{ title?: string; content?: string; images?: string[] }> {
+): Promise<BlogCrawlResult> {
   const log = logger || console.log;
 
   try {
@@ -305,7 +320,7 @@ export function extractBlogParams(url: string): { blogId?: string; logNo?: strin
 export async function crawlNaverBlogWithPuppeteer(
   url: string,
   logger?: (message: string) => void,
-): Promise<{ title?: string; content?: string; images?: string[] }> {
+): Promise<BlogCrawlResult> {
 
   const log = logger || console.log;
   const { blogId, logNo } = extractBlogParams(url);

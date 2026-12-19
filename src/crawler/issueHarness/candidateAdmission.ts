@@ -1,5 +1,19 @@
 import type { IssueCandidateImage } from './types.js';
 import { filterIssueCandidates, isIssueBlockedUrl, normalizeIssueUrl } from './urlPolicy.js';
+import { cohortCaptionRank, requestedCohort } from './programCohort.js';
+
+/** Source captions can guide inspection, but can never approve a photo. */
+export function prioritizeEpisodePhotos(pool: IssueCandidateImage[], topic: string, subject: string): IssueCandidateImage[] {
+  const cohort = requestedCohort(topic);
+  if (!cohort) return pool;
+  return pool.map(candidate => ({
+    candidate,
+    rank: cohortCaptionRank(cohort, [candidate.caption, candidate.photoCaption].filter(Boolean).join(' '), subject),
+  })).filter(entry => entry.rank >= 0).sort((a, b) =>
+    b.rank - a.rank || Number(!!b.candidate.pageUrl) - Number(!!a.candidate.pageUrl)
+    || (b.candidate.sourcePublishedAt || '').localeCompare(a.candidate.sourcePublishedAt || '')
+  ).map(entry => entry.candidate);
+}
 
 function articleBodyPhotos(pool: IssueCandidateImage[]): IssueCandidateImage[] {
   return pool.filter(candidate => candidate.sourceName === 'news-og' && candidate.articlePhotoKind === 'body'

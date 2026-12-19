@@ -10,7 +10,8 @@ import {
   type FetchedCandidate,
 } from './candidateFetcher.js';
 import { runVisionGate, VISION_BATCH_SIZE, type VisionGateBudget, type VisionSubjectContext } from './visionGate.js';
-import { reserveArticleBodyCandidates } from './candidateAdmission.js';
+import { prioritizeEpisodePhotos, reserveArticleBodyCandidates } from './candidateAdmission.js';
+import { orderResearchScenes } from './researchPhotos.js';
 import { overlayOnlyCollector, type CreditedFallbackSink } from './creditedFallback.js';
 import { detectWatermark } from './watermarkCheck.js';
 import { isPressAgencyHost } from './pressHosts.js';
@@ -186,9 +187,10 @@ export async function refineHeadingCandidates(
     ? Math.max(0, Math.floor(Math.min(options.visionBudget.maxImages, options.visionInspectionCeiling ?? Infinity) - options.visionBudget.inspected))
     : Infinity;
   const maxValidated = Math.min(Math.max(cleanTarget * 4, 12), remainingInspections);
-  const legacyOrder = orderCandidatesForFetch(fetchPool);
+  const legacyOrder = prioritizeEpisodePhotos(orderCandidatesForFetch(fetchPool),
+    options.subjectContext?.originalTopic || '', options.subjectContext?.mainSubject || '');
   const ordered = options.visionRoute
-    ? reserveArticleBodyCandidates(legacyOrder, Math.min(maxValidated, VISION_BATCH_SIZE))
+    ? reserveArticleBodyCandidates(orderResearchScenes(legacyOrder, options.subjectContext.sceneNeed || options.subjectContext.heading), Math.min(maxValidated, VISION_BATCH_SIZE))
     : legacyOrder;
   let fetched = 0;
   let duplicates = 0;

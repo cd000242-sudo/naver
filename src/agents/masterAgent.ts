@@ -12,10 +12,18 @@ import { ResponseFormatter, responseFormatter } from './responseFormatter.js';
 import { getGreeting, getWelcomeMessage, RESPONSE_TEMPLATES, EXTERNAL_LINKS } from './persona.js';
 import { knowledgeBase } from './knowledge/index.js';
 import { GoogleGenerativeAI } from '@google/generative-ai';
-import { trendAnalyzer } from './trendAnalyzer.js';
+import { trendAnalyzer, type TrendKeyword } from './trendAnalyzer.js';
 import { loadConfig } from '../configManager.js';
 import { matchIntent, matchDirectAction, isAppScopeMessage, type Intent } from './intentMatcher.js';
 import { resolveAnswerEngine, answerWithAgentCli } from './answerEngine.js';
+
+function formatTrendMetrics(k: TrendKeyword): string {
+  return [
+    `검색량: ${k.searchVolume !== undefined ? k.searchVolume.toLocaleString('ko-KR') : '조회불가'}`,
+    k.documentCount !== undefined ? `문서량: ${k.documentCount.toLocaleString('ko-KR')}` : '',
+    k.goldenRatio !== undefined ? `황금비율: ${k.goldenRatio}` : '',
+  ].filter(Boolean).join(' | ');
+}
 
 export class MasterAgent {
   private classifier: QuestionClassifier;
@@ -364,47 +372,36 @@ export class MasterAgent {
       }
 
       // 결과 포맷팅 (황금비율 + 블루오션 표시)
-      let response = `## 🔥 실시간 블루오션 트렌드 키워드\n\n`;
+      let response = `## 🔥 실시간 트렌드 키워드\n\n`;
       response += `_${category ? category + ' 카테고리' : '전체'} 기준 | ${new Date().toLocaleString('ko-KR')}_\n`;
       response += `_데이터 출처: ${result.dataSource?.join(', ') || '실시간 수집'}_\n\n`;
 
       // 블루오션 키워드만 표시
-      const blueOceanKeywords = result.keywords.filter(k => k.isBlueOcean);
-      const otherKeywords = result.keywords.filter(k => !k.isBlueOcean);
+      const blueOceanKeywords = result.keywords.filter(k => k.isBlueOcean).slice(0, 10);
+      const otherKeywords = blueOceanKeywords.length < 5 ? result.keywords.filter(k => !k.isBlueOcean).slice(0, 5) : [];
 
       if (blueOceanKeywords.length > 0) {
         response += `### 🏆 블루오션 키워드 (황금비율 높음)\n`;
-        blueOceanKeywords.slice(0, 10).forEach((k, i) => {
+        blueOceanKeywords.forEach((k, i) => {
           const goldenBadge = k.goldenRatio && k.goldenRatio >= 10 ? '💎' : k.goldenRatio && k.goldenRatio >= 3 ? '🥇' : '🥈';
-          // 검색량: undefined면 "조회불가", 0이면 "0", 있으면 숫자 표시
-          const searchInfo = k.searchVolume !== undefined
-            ? `검색량: ${k.searchVolume.toLocaleString()}`
-            : '검색량: 조회불가';
-          const docInfo = k.documentCount !== undefined
-            ? `문서량: ${k.documentCount.toLocaleString()}`
-            : '';
-          const ratioInfo = k.goldenRatio ? `황금비율: ${k.goldenRatio}` : '';
           response += `${i + 1}. ${goldenBadge} **${k.keyword}**\n`;
-          const details = [searchInfo, docInfo, ratioInfo].filter(Boolean).join(' | ');
-          if (details) response += `   └ ${details}\n`;
+          response += `   └ ${formatTrendMetrics(k)}\n`;
         });
         response += '\n';
       }
 
-      if (otherKeywords.length > 0 && blueOceanKeywords.length < 5) {
+      if (otherKeywords.length > 0) {
         response += `### 📈 기타 트렌드 키워드\n`;
-        otherKeywords.slice(0, 5).forEach((k, i) => {
-          const docInfo = k.documentCount !== undefined ? ` (문서량: ${k.documentCount.toLocaleString()})` : '';
-          response += `${i + 1}. 🔥 **${k.keyword}**${docInfo}\n`;
+        otherKeywords.forEach((k, i) => {
+          response += `${i + 1}. 🔥 **${k.keyword}**\n   └ ${formatTrendMetrics(k)}\n`;
         });
         response += '\n';
       }
 
-      response += `\n💡 **황금비율 해석**:\n`;
-      response += `- 💎 10 이상 = 최고 블루오션 (강추!)\n`;
-      response += `- 🥇 3~10 = 좋은 기회\n`;
-      response += `- 🥈 1~3 = 경쟁 적당\n\n`;
-      response += `👉 위 키워드로 글을 작성하면 트래픽을 끌어올 수 있어요!`;
+      if ([...blueOceanKeywords, ...otherKeywords].some(k => k.goldenRatio !== undefined)) {
+        response += `\n💡 **황금비율 해석**\n`;
+        response += '월간 검색량을 블로그 문서량으로 나눈 값입니다. 높을수록 문서 수에 비해 검색이 많습니다.';
+      }
 
       return {
         success: true,

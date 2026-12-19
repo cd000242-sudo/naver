@@ -1,15 +1,9 @@
-// src/crawler/issueHarness/harness.ts
-// Issue endgame collection orchestrator.
-// R2: tiered cascade per heading —
-//   Tier 1 (cheap fetch): naver API, duckduckgo, news og:image, youtube
-//   Tier 2 (browser scrape): daum — only when the pool is thin
-//   Tier 3 (fragile): dcinside — last resort
-// google, yandex and reddit are out of the lists (captcha / network block, measured 2026-12-02).
-// R3 adds pHash/resolution/Vision funnel stages, R4 adds ranking.
+// Collect, verify and rank photos for each heading, widening the search for unfilled slots.
 
 import { runPlanStage } from './planStage.js';
 import { filterIssueCandidates } from './urlPolicy.js';
-import { admitSourceDiverseCandidates } from './candidateAdmission.js';
+import { admitSourceDiverseCandidates, prioritizeEpisodePhotos } from './candidateAdmission.js';
+import { orderResearchScenes, readResearchPhotos } from './researchPhotos.js';
 import { createPhashRegistry, passesScope, rankDistinctCandidates, refineHeadingCandidates, registerPlacedPhotos, scopeSteps, type FunnelOptions } from './funnel.js';
 import type { FetchedCandidate } from './candidateFetcher.js';
 import { filterByCaptionEvidence } from './captionRelevanceGate.js';
@@ -126,7 +120,10 @@ async function collectCleanForHeading(
   const inspectionCeiling = Math.min(funnelOptions.visionBudget.maxImages, funnelOptions.visionInspectionCeiling ?? Infinity);
   // Photos downloaded for THIS heading (all tier rounds + the broad fallback). Post-wide duplicates are only the placed ones.
   const headingPhashRegistry = createPhashRegistry();
-  const pool: IssueCandidateImage[] = [];
+  const topic = funnelOptions.subjectContext.originalTopic || '';
+  const pool = funnelOptions.visionRoute && topic
+    ? readResearchPhotos(topic).filter(c => !scope?.allowedSources || scope.allowedSources.includes(c.sourceName))
+    : [];
   let clean: FetchedCandidate[] = [];
   let duplicates = 0;
   let watermarkRejected = 0;
@@ -141,7 +138,10 @@ async function collectCleanForHeading(
   for (const tier of tiers) {
     if (signal?.aborted || (funnelOptions.visionRoute && funnelOptions.visionBudget.inspected >= inspectionCeiling)) break;
     pool.push(...(await runTier(tier.steps, qs, seenQueries, signal)));
-    const fresh = admitSourceDiverseCandidates(pool.filter((c) => !attempted.has(c.url) && passesScope(c, scope)), cap, Boolean(funnelOptions.visionRoute));
+    const eligible = pool.filter((c) => !attempted.has(c.url) && passesScope(c, scope));
+    const prioritized = prioritizeEpisodePhotos(eligible, topic, funnelOptions.subjectContext.mainSubject);
+    const byScene = orderResearchScenes(prioritized, funnelOptions.subjectContext.sceneNeed || qs.heading);
+    const fresh = admitSourceDiverseCandidates(byScene, cap, Boolean(funnelOptions.visionRoute));
     console.log(`${LOG} "${qs.heading}" ${tier.label}: 신규 후보 ${fresh.length}장 → 깔때기 투입`);
     if (fresh.length > 0 && !signal?.aborted) {
       const refined = await refineHeadingCandidates(fresh, {
@@ -258,6 +258,7 @@ export async function collectIssueImages(
         // 관련성 판정 기준 — 사건 맥락까지 넘겨 "소제목 문구"가 아니라 "무슨 사건인지"로
         // 판정한다. 주체가 비면 게이트가 전량 미배치(빈 슬롯)로 막는다.
         subjectContext: {
+          originalTopic: payload.mainKeyword || payload.title,
           mainSubject: plan.mainSubject,
           heading: qs.heading,
           contextSummary: plan.contextSummary,

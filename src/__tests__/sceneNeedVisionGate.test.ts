@@ -35,6 +35,52 @@ beforeEach(() => {
   vi.spyOn(console, 'warn').mockImplementation(() => {});
 });
 
+describe('public broadcast evidence for a private participant', () => {
+  const episode = {
+    mainSubject: '영수', subjectType: 'private' as const, programName: '나는 솔로',
+    originalTopic: '정숙에게 직진한 나솔 35기 영수', heading: '정숙의 질문',
+    headingBody: '정숙이 영수에게 이상형을 물었다.',
+  };
+  const request = async (overrides: Partial<typeof episode> = {}) => {
+    mocks.judge.mockResolvedValue(verdicts(['portrait']));
+    await runVisionGate(items(1) as never, route, createVisionBudget(), { ...episode, ...overrides });
+    return promptOf(0);
+  };
+
+  it('requires source evidence for the exact cast, with supporting portraits only for named section participants', async () => {
+    const prompt = await request();
+    expect(prompt).toContain('나는 솔로 35기');
+    expect(prompt).toContain('사진 설명이나 화면 자막');
+    expect(prompt).toContain('다른 기수');
+    expect(prompt).toContain('본문이 직접 다루는 상대 출연자');
+    expect(prompt).toContain('soloSubject=false');
+    expect(prompt).not.toContain('얼굴이 공개된 인물이 아니므로');
+    expect(prompt).toContain('watermark·textOverlay·lowQuality가 모두 아니오');
+  });
+
+  it.each(['🖼️ 썸네일', '대표 이미지'])('does not suggest another participant for %s', async heading => {
+    expect(await request({ heading })).not.toContain('본문이 직접 다루는 상대 출연자');
+  });
+
+  it.each(['영수 정숙', '나솔 10기와 35기 영수', '나솔사계 35기 영수', ''])('keeps private safeguards without a single original cohort: %s', async originalTopic => {
+    expect(await request({ originalTopic })).toContain('얼굴이 공개된 인물이 아니므로');
+  });
+
+  it('puts photo evidence ahead of long article titles and keeps overlay-only photos out of clean results', async () => {
+    const [item] = items(1);
+    const photoCaption = '나는 솔로 35기 정숙의 질문';
+    const title = '기사제목'.repeat(60);
+    const candidate = { ...item.candidate, sourceName: 'news-og', caption: title + ' · ' + photoCaption, photoCaption };
+    mocks.judge.mockResolvedValue(JSON.stringify([{ ...JSON.parse(verdicts(['portrait']))[0], textOverlay: true }]));
+    const clean = await runVisionGate([{ ...item, candidate }] as never, route, createVisionBudget(), episode);
+    expect(clean).toEqual([]);
+    const prompt = promptOf(0);
+    expect(prompt).toContain(photoCaption);
+    expect(prompt.indexOf(photoCaption)).toBeLessThan(prompt.indexOf('기사제목'));
+    expect(prompt.split(photoCaption)).toHaveLength(2);
+  });
+});
+
 describe('picture check with the needed scene', () => {
   it('tells the judge the scene and asks whether it is really visible', async () => {
     mocks.judge.mockResolvedValue(verdicts(['direct', 'context', 'portrait']));

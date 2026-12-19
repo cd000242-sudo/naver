@@ -19,6 +19,8 @@ import type { FillSemiAutoFieldsOptions } from '../types/index.js';
 import { resolveArticleTypeHint } from '../../shared/categoryTaxonomy.js';
 import { decideKeywordPrefix } from '../../content/keywordTitlePrefixPolicy.js';
 import { renderTitleCandidateChips } from './titleCandidateChips.js';
+import { collectKeywordHomefeedPhotos } from '../utils/semiAutoImageSearch.js';
+import { runIssueEndgameCollect } from './issueCollectMode.js';
 
 declare let currentStructuredContent: any;
 declare let generatedImages: any[];
@@ -1626,8 +1628,10 @@ export async function generateContentFromKeywords(
     // 미리보기 업데이트 (소제목 없이)
     updateUnifiedPreview(structuredContent);
 
-    // 필드 자동 채움
+    // fillSemiAutoFields replaces the draft with a normalized copy. Pin that exact
+    // reference before heading analysis can yield to an edit or another draft.
     fillSemiAutoFields(structuredContent);
+    const keywordPhotoDraft = (window as any).currentStructuredContent;
 
     // ✅ [v2.10.27] CTA/소제목 분석/이미지 수집 진입 전 취소 재확인.
     if ((window as any)._contentGenerationCancelled === true) {
@@ -1647,10 +1651,12 @@ export async function generateContentFromKeywords(
     // 소제목이 있으면 자동으로 분석 실행
     // ✅ [2026-02-04] 방어 코드 추가: headings가 undefined인 경우 처리
     const hasHeadings = structuredContent && Array.isArray(structuredContent.headings) && structuredContent.headings.length > 0;
+    let keywordHeadingsAnalyzed = false;
     if (hasHeadings) {
       try {
         appendLog('🔍 소제목 분석 자동 실행 중...');
         await autoAnalyzeHeadings(structuredContent);
+        keywordHeadingsAnalyzed = true;
         appendLog('✅ 소제목 분석 완료! 이미지 생성이 준비되었습니다.');
       } catch (error) {
         appendLog(`⚠️ 소제목 자동 분석 실패: ${(error as Error).message}`);
@@ -1693,9 +1699,26 @@ export async function generateContentFromKeywords(
     }
     if (activeModal.addLog) activeModal.addLog(`✅ 콘텐츠 생성 완료 (${structuredContent.bodyPlain?.length || 0}자)`);
 
-    // 개별 모달인 경우에만 닫기 (풀오토 모달은 유지해야 함)
-    if (!suppressModal && aiProgressModal.hide) {
-      setTimeout(() => aiProgressModal.hide(), 1500); // 1.5초 후 모달 자동 닫기
+    // The collector reuses this progress dialog. Never schedule a delayed close
+    // over its consent, vision choice or live progress. The draft is already saved.
+    let handedOff = false;
+    try {
+      await collectKeywordHomefeedPhotos({
+        content: keywordPhotoDraft, keyword: searchQuery, contentMode, suppressModal, analyzed: keywordHeadingsAnalyzed,
+      }, {
+        run: runIssueEndgameCollect,
+        log: appendLog,
+        hide: () => {
+          syncImageTabTitle(structuredContent.selectedTitle);
+          aiProgressModal.hide?.();
+          handedOff = true;
+        },
+      });
+    } catch {
+      appendLog('⚠️ 글은 생성됐지만 사진 수집을 완료하지 못했습니다. 이미지 관리에서 다시 시도해 주세요.');
+    }
+    if (!handedOff && !suppressModal && aiProgressModal.hide) {
+      setTimeout(() => aiProgressModal.hide(), 1500);
     }
 
     toastManager.success('✅ AI 글 생성이 완료되었습니다!');

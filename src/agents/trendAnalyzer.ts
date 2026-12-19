@@ -7,8 +7,8 @@
  */
 
 import * as cheerio from 'cheerio';
-import * as crypto from 'crypto';
 import { callNaverSearch, naverSearchAvailable, resolveAllNaverCredentials } from '../naver/index.js';
+import { lookupSearchAdKeyword, searchAdCredentials } from './searchAdKeyword.js';
 
 export interface TrendKeyword {
   keyword: string;
@@ -352,6 +352,28 @@ class TrendAnalyzer {
     return results.sort((a, b) => (b.goldenRatio || 0) - (a.goldenRatio || 0));
   }
 
+  /** Keep missing measurements out of prompts, ratios and API source badges. */
+  async getKeywordMetrics(keyword: string, config: {
+    naverAdApiKey?: string;
+    naverAdSecretKey?: string;
+    naverAdCustomerId?: string;
+    naverDatalabClientId?: string;
+    naverDatalabClientSecret?: string;
+  }): Promise<Pick<TrendKeyword, 'searchVolume' | 'documentCount'> | undefined> {
+    const ad = searchAdCredentials(config.naverAdApiKey, config.naverAdSecretKey, config.naverAdCustomerId);
+    const { naverDatalabClientId: clientId, naverDatalabClientSecret: clientSecret } = config;
+    const [volume, docs] = await Promise.all([
+      ad ? this.getSearchVolume(keyword, ad.apiKey, ad.secretKey, ad.customerId) : -1,
+      naverSearchAvailable(clientId, clientSecret) ? this.getDocumentCount(keyword, clientId ?? '', clientSecret ?? '') : 0,
+    ]);
+    // getDocumentCount uses 0 as its failure sentinel. It cannot establish zero competition.
+    const metrics = {
+      ...(Number.isFinite(volume) && volume >= 0 ? { searchVolume: volume } : {}),
+      ...(Number.isFinite(docs) && docs > 0 ? { documentCount: docs } : {}),
+    };
+    return Object.keys(metrics).length ? metrics : undefined;
+  }
+
   // 네이버 검색 API로 문서량 조회
   async getDocumentCount(
     keyword: string,
@@ -381,97 +403,16 @@ class TrendAnalyzer {
   // 📊 네이버 광고 API로 검색량 조회
   // ═══════════════════════════════════════════════════════════════
 
-  private generateNaverAdSignature(timestamp: string, method: string, uri: string, secretKey: string): string {
-    const message = `${timestamp}.${method}.${uri}`;
-    const hmac = crypto.createHmac('sha256', secretKey);
-    hmac.update(message);
-    return hmac.digest('base64');
-  }
-
-  private parseSearchCount(value: any): number {
-    if (typeof value === 'number') return value;
-    if (typeof value === 'string') {
-      if (value.includes('<')) {
-        const num = parseInt(value.replace(/[^0-9]/g, ''));
-        return Math.max(1, num / 2);
-      }
-      if (value.includes('~')) {
-        const parts = value.split('~').map((p: string) => parseInt(p.replace(/[^0-9]/g, '')));
-        if (parts.length === 2 && !isNaN(parts[0]) && !isNaN(parts[1])) {
-          return Math.round((parts[0] + parts[1]) / 2);
-        }
-      }
-      const parsed = parseInt(value.replace(/[^0-9]/g, ''));
-      return isNaN(parsed) ? 0 : parsed;
-    }
-    return 0;
-  }
-
   async getSearchVolume(
     keyword: string,
     apiKey: string,
     secretKey: string,
     customerId: string
   ): Promise<number> {
-    try {
-      const timestamp = String(Date.now());
-      const method = 'GET';
-      const uri = '/keywordstool';
-      const signature = this.generateNaverAdSignature(timestamp, method, uri, secretKey);
-
-      // 🔧 키워드 정제: 공백 제거 (네이버 광고 API는 공백 없이 검색해야 함)
-      const cleanKeyword = keyword
-        .trim()
-        .replace(/\s+/g, ''); // 공백만 제거
-
-      if (!cleanKeyword || cleanKeyword.length < 2) {
-        console.log(`[TrendAnalyzer] 키워드 너무 짧음: "${keyword}" → "${cleanKeyword}"`);
-        return -1; // -1 = 조회 불가
-      }
-
-      console.log(`[TrendAnalyzer] 검색량 조회: "${keyword}" → "${cleanKeyword}"`);
-
-      const response = await fetch(
-        `https://api.searchad.naver.com${uri}?hintKeywords=${encodeURIComponent(cleanKeyword)}&showDetail=1`,
-        {
-          headers: {
-            'X-Timestamp': timestamp,
-            'X-API-KEY': apiKey,
-            'X-Customer': customerId,
-            'X-Signature': signature,
-            'Content-Type': 'application/json'
-          }
-        }
-      );
-
-      if (!response.ok) {
-        const errorText = await response.text().catch(() => '');
-        console.warn(`[TrendAnalyzer] 광고 API 오류 (${cleanKeyword}): ${response.status} - ${errorText.substring(0, 100)}`);
-        return -1; // -1 = API 오류
-      }
-
-      const data = await response.json();
-
-      if (data && data.keywordList && data.keywordList.length > 0) {
-        // 정확히 일치하는 키워드 찾기
-        const exactMatch = data.keywordList.find(
-          (item: any) => item.relKeyword?.toLowerCase() === cleanKeyword.toLowerCase()
-        );
-        const keywordData = exactMatch || data.keywordList[0];
-
-        const pcCount = this.parseSearchCount(keywordData.monthlyPcQcCnt);
-        const mobileCount = this.parseSearchCount(keywordData.monthlyMobileQcCnt);
-
-        const total = pcCount + mobileCount;
-        console.log(`[TrendAnalyzer] ✅ 검색량 (${cleanKeyword}): PC ${pcCount} + 모바일 ${mobileCount} = ${total}`);
-        return total;
-      }
-
-      return 0; // 검색량 0
-    } catch (error) {
-      console.warn(`[TrendAnalyzer] 검색량 조회 실패 (${keyword}):`, error);
-      return -1; // -1 = 오류
-    }
+    const credentials = searchAdCredentials(apiKey, secretKey, customerId);
+    if (!credentials || keyword.replace(/\s+/g, '').length < 2) return -1;
+    const data = await lookupSearchAdKeyword(keyword, credentials);
+    return data ? data.monthlyPcQcCnt + data.monthlyMobileQcCnt : -1;
   }
 
   // ═══════════════════════════════════════════════════════════════
@@ -508,7 +449,7 @@ class TrendAnalyzer {
     dataSources.push(...(realtimeTrends.dataSource || []));
 
     // 2. 카테고리 필터링
-    let filteredKeywords = realtimeTrends.keywords;
+    let filteredKeywords = [...realtimeTrends.keywords];
     if (category) {
       const catLower = category.toLowerCase();
       filteredKeywords = filteredKeywords.filter(k =>
@@ -530,66 +471,40 @@ class TrendAnalyzer {
 
     // 3. 🎯 황금비율 분석 (검색량 + 문서량)
     const hasSearchApi = naverSearchAvailable(naverClientId, naverClientSecret);
-    const hasAdApi = naverAdApiKey && naverAdSecretKey && naverAdCustomerId;
+    const hasAdApi = searchAdCredentials(naverAdApiKey, naverAdSecretKey, naverAdCustomerId);
 
     if (hasSearchApi || hasAdApi) {
       console.log(`[TrendAnalyzer] 🎯 황금비율 분석 시작 (검색API: ${hasSearchApi ? '✅' : '❌'}, 광고API: ${hasAdApi ? '✅' : '❌'})`);
 
-      if (hasSearchApi) dataSources.push('네이버 검색 API');
-      if (hasAdApi) dataSources.push('네이버 광고 API');
-
       for (let i = 0; i < Math.min(filteredKeywords.length, 15); i++) {
         const k = filteredKeywords[i];
         try {
-          // 📊 검색량 조회 (네이버 광고 API)
-          if (hasAdApi) {
-            const searchVol = await this.getSearchVolume(k.keyword, naverAdApiKey!, naverAdSecretKey!, naverAdCustomerId!);
-            // -1 = 조회 불가/오류, 0 이상 = 실제 검색량
-            if (searchVol >= 0) {
-              k.searchVolume = searchVol;
-              console.log(`   [${k.keyword}] 검색량: ${searchVol.toLocaleString()}`);
-            } else {
-              console.log(`   [${k.keyword}] 검색량: 조회 불가`);
-              // searchVolume을 undefined로 유지 (조회 불가 표시)
-            }
-          }
-
-          // 📄 문서량 조회 (네이버 검색 API)
-          if (hasSearchApi) {
-            const docCount = await this.getDocumentCount(k.keyword, naverClientId!, naverClientSecret!);
-            k.documentCount = docCount;
-            console.log(`   [${k.keyword}] 문서량: ${docCount.toLocaleString()}`);
-          }
-
-          // 🎯 황금비율 계산: 검색량 / 문서량 (높을수록 블루오션)
-          if (k.searchVolume !== undefined && k.documentCount !== undefined && k.documentCount > 0) {
-            // 진짜 황금비율 = 검색량 / 문서량
-            k.goldenRatio = Math.round((k.searchVolume / k.documentCount) * 100) / 100;
-            // 검색량 높고 + 문서량 낮음 = 블루오션
-            k.isBlueOcean = k.goldenRatio >= 1 && k.documentCount < 5000;
-          } else if (k.documentCount !== undefined) {
-            // 검색량 없으면 문서량 기반으로 계산
-            k.goldenRatio = k.documentCount > 0 ? Math.round(10000 / k.documentCount * 100) / 100 : 100;
-            k.isBlueOcean = k.documentCount < 3000;
-          } else if (k.searchVolume !== undefined && k.searchVolume > 0) {
-            // 문서량 없으면 검색량만 표시
-            k.goldenRatio = k.searchVolume > 1000 ? 10 : 5;
-            k.isBlueOcean = true;
-          }
+          const metrics = await this.getKeywordMetrics(k.keyword, {
+            naverAdApiKey, naverAdSecretKey, naverAdCustomerId,
+            naverDatalabClientId: naverClientId, naverDatalabClientSecret: naverClientSecret,
+          });
+          const { searchVolume, documentCount } = metrics ?? {};
+          const ratio = searchVolume !== undefined && documentCount
+            ? searchVolume / documentCount : undefined;
+          filteredKeywords[i] = ratio !== undefined && documentCount
+            ? { ...k, ...metrics, goldenRatio: Math.round(ratio * 100) / 100, isBlueOcean: ratio >= 1 && documentCount < 5000 }
+            : { ...k, ...metrics };
 
           // API 요청 간 딜레이 (Rate Limit 방지)
           await new Promise(r => setTimeout(r, 200));
-        } catch (error) {
-          console.warn(`[TrendAnalyzer] ${k.keyword} 분석 실패:`, error);
+        } catch {
+          console.warn('[TrendAnalyzer] 키워드 지표를 조회하지 못했습니다.');
         }
       }
+      if (filteredKeywords.some(k => k.documentCount !== undefined)) dataSources.push('네이버 검색 API');
+      if (filteredKeywords.some(k => k.searchVolume !== undefined)) dataSources.push('네이버 광고 API');
     } else {
       console.warn('[TrendAnalyzer] ⚠️ 네이버 API 키 없음 - 황금비율 분석 불가');
     }
 
     // 4. 🏆 블루오션 키워드만 필터링 + 황금비율 높은 순 정렬
     const blueOceanKeywords = filteredKeywords
-      .filter(k => k.isBlueOcean === true || (k.documentCount !== undefined && k.documentCount < 5000))
+      .filter(k => k.isBlueOcean === true)
       .sort((a, b) => (b.goldenRatio || 0) - (a.goldenRatio || 0));
 
     // 블루오션이 없으면 전체 키워드 중 상위 반환 (황금비율 순)

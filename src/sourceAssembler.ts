@@ -18,6 +18,7 @@ import { smartCrawler } from './crawler/smartCrawler.js';
 import { getProxyUrl, reportProxyFailed, reportProxySuccess } from './crawler/utils/proxyManager.js';
 import {
   parseNaverPostDate, withFreshnessLabel, isStaleSource, mergeRecentFirst, resolveSourceDate,
+  orderNewsWithinKstDay, parseNaverPublishedAt,
 } from './content/sourceFreshness.js';
 import { resolveBulkSourceMix } from './content/factSourceTierPolicy.js';
 // [2026-09-22 audit P0] structured source documents + honest search status.
@@ -25,6 +26,7 @@ import { classifySourceTier, deriveSourceName, makeSourceId, type SourceDocument
 // [P1 relevance v2] Generic publisher-name/domain resolution — no per-keyword rules.
 import { resolveSourceName } from './content/sourceName.js';
 import { precheckCollectedArticle } from './content/sourceRelevancePrecheck.js';
+import { collectResearchPhotos, rememberResearchPhotos } from './crawler/issueHarness/researchPhotos.js';
 import { aggregateSearchStatus, classifyHttpStatus, type SourceSearchResult } from './content/searchStatus.js';
 import { isPublicInfoTopic } from './content/publicInfoFactTable.js';
 import { getChromiumExecutablePath } from './browserUtils.js';
@@ -899,7 +901,7 @@ async function searchNaverForContent(
     recordSearchStatus({ source: ledgerSource, status: 'SEARCH_ERROR', count: 0, detail: (error as Error).message });
   }
 
-  return results;
+  return searchType === 'news' && sort === 'date' ? orderNewsWithinKstDay(results) : results;
 }
 
 // ✅ 네이버 쇼핑 검색 API (스마트스토어, 쇼핑커넥트, 브랜드스토어 포함)
@@ -1777,6 +1779,7 @@ export async function collectTopArticleFullTexts(
 ): Promise<{ text: string; count: number; urls: string[]; documents: SourceDocument[] }> {
   const remainingMs = (): number => (deadlineAt ? deadlineAt - Date.now() : Number.POSITIVE_INFINITY);
   const documents: SourceDocument[] = [];
+  const researchPhotos: ReturnType<typeof collectResearchPhotos> = [];
   try {
     /**
      * [2026-08-11] 최신순을 함께 긁는다.
@@ -1825,7 +1828,7 @@ export async function collectTopArticleFullTexts(
     // [2026-10-13 A1] 8+10 → 12+14 (성공 상한 16건).
     const mergedNews = mergeRecentFirst(recentNews, newsLinks, 12, (r) => String(r.link || ''));
     const mergedBlogs = mergeRecentFirst(recentBlogs, blogLinks, 14, (r) => String(r.link || ''));
-    const baseCandidates = orderFullTextCandidates({ news: mergedNews, blogs: mergedBlogs });
+    const baseCandidates = orderFullTextCandidates({ news: orderNewsWithinKstDay(mergedNews), blogs: mergedBlogs });
     // [2026-10-13 심층 리서치 A3] 질문별 검색 라운드: 질문마다 뉴스 4·블로그 4(관련도순)를 더 찾아 기본 후보 뒤에 붙인다.
     const extraQueries = await extraQueriesPromise;
     let extraCandidates: typeof baseCandidates = [];
@@ -1930,6 +1933,12 @@ export async function collectTopArticleFullTexts(
         usedUrls.push(candidate.link);
         totalChars += excerpt.length;
         const kind = classifySourceKind(candidate.link) as SourceKind;
+        if ('images' in article && Array.isArray(article.images)) {
+          researchPhotos.push(...collectResearchPhotos({
+            title: title || '', link: candidate.link, images: article.images, imageContexts: article.imageContexts,
+            publishedAt: parseNaverPublishedAt(candidate.pubDate),
+          }));
+        }
         // [P1 relevance v2] Resolve a real publisher name (never invented) + bare domain;
         // deriveSourceName's hostname/Korean-label guess remains the fallback when unresolved.
         const resolvedSource = resolveSourceName({
@@ -1946,6 +1955,7 @@ export async function collectTopArticleFullTexts(
           domain: resolvedSource.domain,
           url: candidate.link,
           pubDate: sourceDate || undefined,
+          publishedAt: parseNaverPublishedAt(candidate.pubDate),
           dateStatus: sourceDate ? 'KNOWN' : 'UNKNOWN_DATE',
           body: excerpt,
           sourceTier: classifySourceTier(candidate.link),
@@ -1992,6 +2002,8 @@ export async function collectTopArticleFullTexts(
     if (stoppedByDeadline) {
       logger(`[플랫폼 콘텐츠 수집] ⏱️ 시간 예산 소진 — 확보한 ${parts.length}건으로 진행합니다 (전부 버리지 않습니다)`);
     }
+    rememberResearchPhotos(keyword, researchPhotos);
+    logger(`[플랫폼 콘텐츠 수집] 사진 검수 후보 ${researchPhotos.length}장 (설명 확보 ${researchPhotos.filter(p => p.photoCaption).length}장)`);
     if (parts.length === 0) return { text: '', count: 0, urls: [], documents: [] };
     if (offTopicSkipped > 0) {
       logger(`[플랫폼 콘텐츠 수집] ⚠️ 주제 밖 자료 ${offTopicSkipped}건 제외 (검색어의 고유명사가 하나도 없음)`);
@@ -5704,7 +5716,7 @@ function hasUsableSourceDepth(
   return depth.chars >= minChars && depth.paragraphs >= minParagraphs;
 }
 
-export async function fetchArticleContent(url: string, options?: { naverClientId?: string; naverClientSecret?: string }): Promise<{ title?: string; content?: string; publishedAt?: string; images?: string[] }> {
+export async function fetchArticleContent(url: string, options?: { naverClientId?: string; naverClientSecret?: string }): Promise<{ title?: string; content?: string; publishedAt?: string; images?: string[]; imageContexts?: Record<string, string> }> {
   if (!url) return {};
 
   try {
@@ -5775,7 +5787,8 @@ ${product.title}에 대한 상세 정보입니다. 이 제품은 ${product.categ
               return {
                 title: blogResult.title,
                 content: blogResult.content,
-                images: blogResult.images || []
+                images: blogResult.images || [],
+                ...(blogResult.imageContexts ? { imageContexts: blogResult.imageContexts } : {}),
               };
             } else {
               // ✅ 본문 부족 시 에러 throw (AI 환각 방지)
@@ -5802,7 +5815,8 @@ ${product.title}에 대한 상세 정보입니다. 이 제품은 ${product.categ
                   return {
                     title: mobileResult.title,
                     content: mobileResult.content,
-                    images: mobileResult.images || []
+                    images: mobileResult.images || [],
+                    ...(mobileResult.imageContexts ? { imageContexts: mobileResult.imageContexts } : {}),
                   };
                 }
               }

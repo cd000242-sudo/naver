@@ -6835,6 +6835,7 @@ async function generateStructuredContentInternal(
     }
   }
   let supplementalInstructionInitialized = false;
+  let metrics: { searchVolume?: number; documentCount?: number } | undefined;
   let lastFailReason = ''; // ✅ [2026-03-23] 실패 원인 추적
   let _fidelityRetryUsed = false; // ✅ [Phase 7-B] Source Fidelity 자동 재시도 1회 가드
   let _titleAnswerRetryUsed = false; // [2026-09-06] 제목 약속 미이행 재생성 1회 가드
@@ -6981,35 +6982,13 @@ async function generateStructuredContentInternal(
         supplementalInstructionInitialized = true;
       }
 
-      let metrics: { searchVolume?: number; documentCount?: number } | undefined;
-      if (!isV3Prompt) {
+      // Reuse the same measurements on quality retries, including unavailable results.
+      if (!isV3Prompt && attempt === 0 && config) {
         try {
           const primaryKeyword = getPrimaryKeywordFromSource(source);
-          if (primaryKeyword) {
-            console.log(`[ContentGenerator] 키워드 "${primaryKeyword}" 지표 수집 시작...`);
-            const config = await loadConfig();
-            const searchVol = await trendAnalyzer.getSearchVolume(
-              primaryKeyword,
-              config.naverAdApiKey || '',
-              config.naverAdSecretKey || '',
-              config.naverAdCustomerId || ''
-            );
-            const docCount = await trendAnalyzer.getDocumentCount(
-              primaryKeyword,
-              config.naverDatalabClientId || '',
-              config.naverDatalabClientSecret || ''
-            );
-
-            if (searchVol >= 0 || docCount > 0) {
-              metrics = {
-                searchVolume: searchVol >= 0 ? searchVol : undefined,
-                documentCount: docCount > 0 ? docCount : undefined
-              };
-              console.log(`[ContentGenerator] ✅ "${primaryKeyword}" 지표 주입 완료: 검색량 ${searchVol}, 문서량 ${docCount}`);
-            }
-          }
-        } catch (err) {
-          console.warn('[ContentGenerator] ⚠️ 네이버 지표 수집 실패 (무시하고 진행):', (err as Error).message);
+          if (primaryKeyword) metrics = await trendAnalyzer.getKeywordMetrics(primaryKeyword, config);
+        } catch {
+          console.warn('[ContentGenerator] 네이버 지표 수집 실패, 지표 없이 계속합니다.');
         }
       }
 
@@ -9553,7 +9532,7 @@ async function generateStructuredContentWithRun(
     searchStatus: (source.metadata as any)?.searchStatus ?? null,
     sourceDocuments: ((source.metadata as any)?.sourceDocuments || []).map((d: any) => ({
       id: d.id, title: d.title, url: d.url, sourceType: d.sourceType, sourceName: d.sourceName,
-      pubDate: d.pubDate, dateStatus: d.dateStatus, sourceTier: d.sourceTier, bodyChars: String(d.body || '').length,
+      pubDate: d.pubDate, publishedAt: d.publishedAt, dateStatus: d.dateStatus, sourceTier: d.sourceTier, bodyChars: String(d.body || '').length,
     })),
     rawTextChars: String(source.rawText || '').length,
     rssUrl: (source.metadata as any)?.rssUrl ?? null,

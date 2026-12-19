@@ -9,6 +9,23 @@ describe('contentJsonPromptFormat', () => {
     metadata: { keywords: ['메인키워드', '서브키워드'] },
   } as any;
 
+  it.each([
+    [{ documentCount: 450 }, '문서량 450건'],
+    [{ searchVolume: -1, documentCount: 450 }, '문서량 450건'],
+    [{ searchVolume: 0 }, '월간검색량 0건'],
+    [{ searchVolume: NaN, documentCount: -1 }, ''],
+    [{ searchVolume: -1 }, ''],
+  ] as const)('does not infer opportunity or invent missing measurements (%#)', (metrics, expected) => {
+    const prompt = buildContentJsonOutputFormat({
+      contentMode: 'seo', mode: 'seo', source: baseSource, title: '키워드',
+      rawText: '본문', primaryKeyword: '키워드', subKeywords: '', metrics,
+    });
+    const line = prompt.match(/📊 \[참고 지표\].*/)?.[0] ?? '';
+    if (!expected) expect(line).toBe('');
+    else expect(line).toContain(expected);
+    expect(line).not.toMatch(/블루오션|집계중|-1건|NaN/);
+  });
+
   it('keeps mate-mode output contract including tables, FAQ, and no fake guide wording', () => {
     const prompt = buildContentJsonOutputFormat({
       contentMode: 'mate',

@@ -1,7 +1,7 @@
 import axios from 'axios';
-import { callNaverSearch, naverSearchAvailable, resolveAllNaverCredentials } from '../naver/index.js';
+import { callNaverSearch, resolveAllNaverCredentials } from '../naver/index.js';
 import * as cheerio from 'cheerio';
-import crypto from 'crypto';
+import { lookupSearchAdKeyword, searchAdCredentials } from '../agents/searchAdKeyword.js';
 import { getProxyUrl, isProxyEnabled } from '../crawler/utils/proxyManager.js';
 import { BestProductCollector } from '../services/bestProductCollector.js';
 import { rotateDailySlice } from './seedRotation.js';
@@ -163,107 +163,23 @@ export class KeywordAnalyzer {
 
   // ✅ 네이버 검색 API 설정
   setNaverSearchConfig(config: NaverSearchApiConfig): void {
-    // [2026-08] 기존 키가 유예 만료로 비워져도 API HUB 키가 있으면 검색은 살아 있다.
-    if (naverSearchAvailable(config.clientId, config.clientSecret)) {
-      this.naverSearchConfig = config;
-      console.log('[KeywordAnalyzer] 네이버 검색 API 설정 완료');
+    const clientId = config.clientId?.trim();
+    const clientSecret = config.clientSecret?.trim();
+    const next = clientId && clientSecret ? { clientId, clientSecret } : { clientId: '', clientSecret: '' };
+    const prev = this.naverSearchConfig;
+    if (prev?.clientId !== next.clientId || prev?.clientSecret !== next.clientSecret) {
+      this.naverSearchConfig = next;
+      this.cache.clear();
     }
   }
 
   // ✅ 네이버 광고 API 설정
   setNaverAdConfig(config: NaverAdApiConfig): void {
-    if (config.apiKey && config.secretKey && config.customerId) {
-      this.naverAdConfig = config;
-      console.log('[KeywordAnalyzer] 네이버 광고 API 설정 완료');
-    } else {
-      this.naverAdConfig = null;
-      console.log('[KeywordAnalyzer] 네이버 광고 API 설정 불완전 - 웹 스크래핑 모드로 동작');
-    }
-  }
-
-  // ✅ 네이버 광고 API 서명 생성
-  private generateNaverAdSignature(timestamp: string, method: string, uri: string): string {
-    if (!this.naverAdConfig) return '';
-    
-    const message = `${timestamp}.${method}.${uri}`;
-    const hmac = crypto.createHmac('sha256', this.naverAdConfig.secretKey);
-    hmac.update(message);
-    return hmac.digest('base64');
-  }
-
-  // ✅ 네이버 광고 API로 키워드 검색량 조회
-  private async fetchNaverAdKeywordData(keyword: string): Promise<KeywordCompetition['naverAdData'] | null> {
-    if (!this.naverAdConfig) {
-      console.log('[KeywordAnalyzer] 네이버 광고 API 미설정 - 스킵');
-      return null;
-    }
-
-    try {
-      const timestamp = String(Date.now());
-      const method = 'GET';
-      const uri = '/keywordstool';
-      const signature = this.generateNaverAdSignature(timestamp, method, uri);
-
-      const response = await axios.get(`https://api.searchad.naver.com${uri}`, {
-        params: {
-          hintKeywords: keyword,
-          showDetail: '1',
-        },
-        headers: {
-          'X-Timestamp': timestamp,
-          'X-API-KEY': this.naverAdConfig.apiKey,
-          'X-Customer': this.naverAdConfig.customerId,
-          'X-Signature': signature,
-          'Content-Type': 'application/json',
-        },
-        timeout: 15000,
-      });
-
-      console.log('[KeywordAnalyzer] 네이버 광고 API 응답:', JSON.stringify(response.data).substring(0, 200));
-
-      if (response.data && response.data.keywordList && response.data.keywordList.length > 0) {
-        // 정확히 일치하는 키워드 찾기
-        const exactMatch = response.data.keywordList.find(
-          (item: any) => item.relKeyword?.toLowerCase() === keyword.toLowerCase()
-        );
-        
-        const keywordData = exactMatch || response.data.keywordList[0];
-        
-        return {
-          monthlyPcQcCnt: this.parseSearchCount(keywordData.monthlyPcQcCnt),
-          monthlyMobileQcCnt: this.parseSearchCount(keywordData.monthlyMobileQcCnt),
-          monthlyAvePcClkCnt: parseFloat(keywordData.monthlyAvePcClkCnt) || 0,
-          monthlyAveMobileClkCnt: parseFloat(keywordData.monthlyAveMobileClkCnt) || 0,
-          monthlyAvePcCtr: parseFloat(keywordData.monthlyAvePcCtr) || 0,
-          monthlyAveMobileCtr: parseFloat(keywordData.monthlyAveMobileCtr) || 0,
-          plAvgDepth: parseInt(keywordData.plAvgDepth) || 0,
-          compIdx: keywordData.compIdx || '낮음',
-        };
-      }
-
-      return null;
-    } catch (error: any) {
-      console.error('[KeywordAnalyzer] 네이버 광고 API 호출 실패:', error.response?.data || error.message);
-      return null;
-    }
-  }
-
-  // ✅ 검색수 파싱 (< 10, 10 ~ 100 등의 형식 처리)
-  private parseSearchCount(value: any): number {
-    if (typeof value === 'number') return value;
-    if (typeof value === 'string') {
-      // "< 10" -> 5, "10 ~ 100" -> 50 등으로 변환
-      if (value.includes('<')) {
-        const num = parseInt(value.replace(/[^0-9]/g, ''));
-        return Math.max(1, num / 2);
-      }
-      if (value.includes('~')) {
-        const parts = value.split('~').map((p: string) => parseInt(p.replace(/[^0-9]/g, '')));
-        return Math.round((parts[0] + parts[1]) / 2);
-      }
-      return parseInt(value.replace(/[^0-9]/g, '')) || 0;
-    }
-    return 0;
+    const next = searchAdCredentials(config.apiKey, config.secretKey, config.customerId) ?? null;
+    const prev = this.naverAdConfig;
+    if (next?.apiKey === prev?.apiKey && next?.secretKey === prev?.secretKey && next?.customerId === prev?.customerId) return;
+    this.naverAdConfig = next;
+    this.cache.clear();
   }
 
   // ✅ 키워드 경쟁도 분석
@@ -278,11 +194,13 @@ export class KeywordAnalyzer {
 
     try {
       // 병렬로 데이터 수집 (네이버 광고 API 포함) — allSettled로 부분 실패 허용
+      const adConfig = this.naverAdConfig;
+      const searchConfig = this.naverSearchConfig;
       const _settled = await Promise.allSettled([
         this.fetchBlogSearchResults(keyword),
         this.fetchNewsSearchResults(keyword),
         this.fetchRelatedKeywords(keyword),
-        this.fetchNaverAdKeywordData(keyword),
+        adConfig ? lookupSearchAdKeyword(keyword, adConfig) : null,
       ]);
       const blogData    = _settled[0].status === 'fulfilled' ? _settled[0].value : { totalCount: 0, topAuthority: 'low' as const, recentPostCount: 0, avgInfluencer: 0 };
       const newsData    = _settled[1].status === 'fulfilled' ? _settled[1].value : { totalCount: 0, recentNewsCount: 0, isTrending: false };
@@ -307,7 +225,8 @@ export class KeywordAnalyzer {
         // 경쟁도 판단 (네이버 광고 API의 compIdx 활용)
         if (naverAdData.compIdx === '높음') competition = 'high';
         else if (naverAdData.compIdx === '중간') competition = 'medium';
-        else competition = 'low';
+        else if (naverAdData.compIdx === '낮음') competition = 'low';
+        else competition = this.calculateCompetition(blogData, newsData);
         
         // 난이도 계산 (광고 노출수 + 경쟁도 + 뉴스 기반)
         difficulty = this.calculateDifficultyWithAdData(naverAdData, blogData, newsData);
@@ -348,7 +267,9 @@ export class KeywordAnalyzer {
       };
 
       // 캐시 저장
-      this.cache.set(keyword, { data: result, expiry: Date.now() + this.cacheExpiry });
+      if (searchConfig === this.naverSearchConfig && adConfig === this.naverAdConfig && (!adConfig || naverAdData)) {
+        this.cache.set(keyword, { data: result, expiry: Date.now() + this.cacheExpiry });
+      }
 
       return result;
     } catch (error) {
@@ -453,12 +374,14 @@ export class KeywordAnalyzer {
     avgInfluencer: number;
   }> {
     // 1. 네이버 검색 API 사용 시도
-    if (this.naverSearchConfig || naverSearchAvailable()) {
+    // applyConfigToEnv can leave an old DataLab pair in slot 1 after deletion.
+    // An explicit settings snapshot supersedes just that slot, keeping HUB and rotation keys.
+    const credentials = resolveAllNaverCredentials({
+      naverDatalabClientId: this.naverSearchConfig?.clientId,
+      naverDatalabClientSecret: this.naverSearchConfig?.clientSecret,
+    }).filter(c => !this.naverSearchConfig || c.label !== 'DATALAB#1');
+    if (credentials.length > 0) {
       try {
-        const credentials = resolveAllNaverCredentials({
-          naverClientId: this.naverSearchConfig?.clientId,
-          naverClientSecret: this.naverSearchConfig?.clientSecret,
-        });
         const result = await callNaverSearch<any>(
           'blog',
           { query: keyword, display: 10, sort: 'sim' },

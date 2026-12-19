@@ -292,7 +292,7 @@ describe('Content Quality V3 evidence attestation', () => {
         // [2026-12-09] 홈판 본문을 R16 방식으로(도입 · 소제목 · 줄기 · 의견 · 맺음 · 존댓말 · 표 없음) — base · headings-homefeed ·
         //   homefeed-90-quality · fashion · health · life 프롬프트 + promptLoader · contentJsonPromptFormat 으로 재계산
         // [2026-12-11] Nano Banana 3 모델 등록 (modelRegistry 한 파일 변경 확인).
-        'a38455321b6472870d5039dd6c3fcff7932b9886717a2a8a30adda310f45ed8b',
+        '0d11be21cec2f4400c4fc42ccc831c97f4a68fcc640ba1809eba399370c58b8e',
       candidateRuntimeSha256: CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SHA256,
     });
 

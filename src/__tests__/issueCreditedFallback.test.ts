@@ -32,6 +32,12 @@ beforeEach(() => {
 });
 
 describe('parseVerdicts — overlayOnly', () => {
+  it('retains the scene grade and lead visibility on a credited photo', async () => {
+    mocks.judge.mockResolvedValue(JSON.stringify([verdict({ watermark: true, soloSubject: true, evidenceLevel: 'direct' })]));
+    const saved: FetchedCandidate[] = [];
+    await runVisionGate([photo('interview')], route, createVisionBudget(1), ctx, undefined, undefined, item => saved.push(item));
+    expect(saved[0]).toMatchObject({ soloSubject: true, evidenceLevel: 'direct' });
+  });
   it.each(['watermark', 'textOverlay'])('marks a relevant, real, sharp photo rejected only for %s', (flag) => {
     expect(parse(verdict({ [flag]: true }))).toMatchObject({ clean: false, overlayOnly: true, reason: 'watermark-or-overlay', relevanceScore: 90, qualityScore: 85 });
   });

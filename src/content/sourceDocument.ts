@@ -37,6 +37,7 @@ export interface SourceDocument {
   domain?: string;
   url: string;
   pubDate?: string; // 'YYYY-MM-DD'
+  publishedAt?: string; // ISO instant only when the news API provides an explicit time and zone.
   dateStatus: 'KNOWN' | 'UNKNOWN_DATE';
   body: string; // as collected
   cleanedBody?: string;

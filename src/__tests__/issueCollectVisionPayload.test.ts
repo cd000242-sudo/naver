@@ -54,6 +54,22 @@ async function run(): Promise<void> {
 }
 
 describe('AI 자동 수집 — 시작 창에서 고른 검사 방식이 실제로 전달된다', () => {
+  it('홈판 자동 수집은 완성된 제목과 원래의 검색어를 분리하고 기존 사진을 보존한다', async () => {
+    g.getCurrentImageHeadings = () => [{ title: '기존 사진' }, { title: '첫 소제목' }];
+    g.window.ImageManager.getImages = (h: string) => h === '기존 사진' ? [{}] : [];
+    g.window.currentStructuredContent.headings = [{ title: '첫 소제목', content: '선택 장면' }];
+    const { runIssueEndgameCollect } = await import('../renderer/modules/issueCollectMode.js');
+    await runIssueEndgameCollect('글 제목', () => {}, { mainKeyword: ' 나솔 35기 영수 ', onlyEmptyHeadings: true });
+    expect(payloads[0]).toMatchObject({
+      title: '글 제목', mainKeyword: '나솔 35기 영수', headings: [{ title: '첫 소제목', body: '선택 장면' }],
+    });
+  });
+
+  it('수동 이미지 검색에서는 입력한 검색어를 바꾸지 않는다', async () => {
+    await run();
+    expect(payloads[0]).toMatchObject({ title: '글 제목', mainKeyword: '글 제목' });
+  });
+
   it('유료 AI 를 고르면 그 값과 유료 동의가 같이 간다', async () => {
     state.choice = { paid: true, mode: 'api-openai', line: '💳 사진 검사: GPT (유료)' };
     await run();

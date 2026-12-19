@@ -2,6 +2,7 @@
 // Which clips to capture for one heading and at which moments. Pure — no network, no browser.
 
 import { isOfficialBroadcastVideo } from './youtubeSceneOfficial.js';
+import { cohortCaptionRank, requestedCohort } from '../programCohort.js';
 import type { YoutubeSearchVideo } from './youtubeSceneSearch.js';
 import { isRecentUpload, isTopicalSceneVideo, matchWords, normalize, parseAgeDays, queryWords, subjectWords, titleHoldsSubject } from './youtubeSceneTopical.js';
 
@@ -59,6 +60,7 @@ export function pickSceneVideos(videos: readonly YoutubeSearchVideo[], options: 
   const subjectKey = normalize(options.subject || '');
   const subjectParts = subjectWords(options.subject || '');
   const topicWords = options.allowTopical === true ? options.topicWords : undefined;
+  const cohort = requestedCohort([options.query, ...(options.topicWords || [])].join(' '));
   const words = matchWords(options.query, options.subject || '', topicWords);
   const eventWords = queryWords(options.query, options.subject || '').filter((word) => !subjectParts.includes(word));
   const scored = videos
@@ -76,14 +78,15 @@ export function pickSceneVideos(videos: readonly YoutubeSearchVideo[], options: 
       // [2026-12-17] Entity subject only: an official clip must be about this event and not known to be old.
       const onEvent = options.entitySubject !== true || !official
         || (eventWords.some((word) => title.includes(word)) && (parseAgeDays(video.publishedText) === null || isRecentUpload(video)));
-      return { video, index, wordHits, aboutSubject: aboutSubject && onEvent, recent, allowed: official || topical,
+      const episode = cohort ? cohortCaptionRank(cohort, video.title, options.subject || '') : 0;
+      return { video, index, wordHits, episode, aboutSubject: aboutSubject && onEvent && episode >= 0, recent, allowed: official || topical,
         subjectHits: topical || title.includes(subjectKey) ? subjectParts.length : subjectHits };
     })
     .filter(({ video, aboutSubject, allowed }) => aboutSubject
       && video.durationSec !== null && video.durationSec >= minDuration
       && allowed);
   return scored
-    .sort((a, b) => b.subjectHits - a.subjectHits || b.wordHits - a.wordHits || Number(b.recent) - Number(a.recent) || a.index - b.index)
+    .sort((a, b) => b.episode - a.episode || b.subjectHits - a.subjectHits || b.wordHits - a.wordHits || Number(b.recent) - Number(a.recent) || a.index - b.index)
     .slice(0, Math.max(0, options.limit))
     .map(({ video }) => video);
 }

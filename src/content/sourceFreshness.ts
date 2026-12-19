@@ -35,8 +35,27 @@ export function parseNaverPostDate(postdate: unknown): string {
   return `${raw.slice(0, 4)}-${raw.slice(4, 6)}-${raw.slice(6, 8)}`;
 }
 
+// 한국 날짜는 실행 PC의 지역 설정과 관계없이 UTC+9 기준이다.
+const KST_OFFSET_MS = 9 * 60 * 60 * 1000;
+
+/** 시각과 시간대가 명시된 기사만 원래의 발행 순간을 보존한다. */
+function newsTimestamp(pubDate: unknown): { time: number; day: string } | undefined {
+  const raw = typeof pubDate === 'string' ? pubDate.trim() : '';
+  if (!/\d{1,2}:\d{2}(?::\d{2}(?:\.\d+)?)?\s*(?:Z|GMT|UTC|[+-]\d{2}:?\d{2})$/i.test(raw)) return undefined;
+  const time = Date.parse(raw);
+  if (!Number.isFinite(time)) return undefined;
+  const local = new Date(time + KST_OFFSET_MS);
+  const year = local.getUTCFullYear();
+  return year >= 1990 && year <= 2200 ? { time, day: local.toISOString().slice(0, 10) } : undefined;
+}
+
+export function parseNaverPublishedAt(pubDate: unknown): string | undefined {
+  const timestamp = newsTimestamp(pubDate);
+  return timestamp ? new Date(timestamp.time).toISOString() : undefined;
+}
+
 /**
- * 뉴스 검색 API 의 pubDate(RFC 822, "Mon, 23 Jun 2026 09:00:00 +0900")를 ISO 날짜로.
+ * 뉴스 검색 API 의 pubDate(RFC 822, "Mon, 23 Jun 2026 09:00:00 +0900")를 한국 날짜로.
  *
  * [2026-08-28] 블로그의 postdate 만 읽고 뉴스의 pubDate 는 버리고 있었다. 그래서
  * 뉴스 재료에 시점이 없었고, 모델은 기사 속 "오는 29일"이 몇 월인지 알 수 없었다.
@@ -44,14 +63,27 @@ export function parseNaverPostDate(postdate: unknown): string {
  */
 export function parseNaverPubDate(pubDate: unknown): string {
   const raw = String(pubDate ?? '').trim();
-  if (!raw) return '';
-  const parsed = new Date(raw);
-  if (Number.isNaN(parsed.getTime())) return '';
-  const year = parsed.getUTCFullYear();
-  if (year < 1990 || year > 2200) return '';
-  const month = String(parsed.getUTCMonth() + 1).padStart(2, '0');
-  const day = String(parsed.getUTCDate()).padStart(2, '0');
-  return `${year}-${month}-${day}`;
+  if (/^\d{4}-\d{2}-\d{2}$/.test(raw)) return parseNaverPostDate(raw);
+  return newsTimestamp(raw)?.day ?? '';
+}
+
+/** 같은 한국 날짜의 기사끼리만 최신순으로 배치한다. 다른 날짜와 시각 미상 자료의 자리는 유지한다. */
+export function orderNewsWithinKstDay<T extends { pubDate?: string }>(items: readonly T[]): T[] {
+  const groups = new Map<string, { index: number; time: number }[]>();
+  items.forEach((item, index) => {
+    const timestamp = newsTimestamp(item.pubDate);
+    if (!timestamp) return;
+    const { time, day } = timestamp;
+    const group = groups.get(day) ?? [];
+    group.push({ index, time });
+    groups.set(day, group);
+  });
+  const ordered = [...items];
+  for (const group of groups.values()) {
+    const latest = [...group].sort((a, b) => b.time - a.time);
+    group.forEach(({ index }, i) => { ordered[index] = items[latest[i].index]; });
+  }
+  return ordered;
 }
 
 /** postdate(YYYYMMDD) 든 pubDate(RFC 822) 든 있는 쪽을 쓴다. */
@@ -63,8 +95,9 @@ export function resolveSourceDate(item: { postdate?: unknown; pubDate?: unknown 
 export function monthsBetween(isoDate: string, now: Date = new Date()): number {
   const then = new Date(`${isoDate}T00:00:00Z`);
   if (Number.isNaN(then.getTime())) return 0;
-  const months = (now.getUTCFullYear() - then.getUTCFullYear()) * 12
-    + (now.getUTCMonth() - then.getUTCMonth());
+  const koreaNow = new Date(now.getTime() + KST_OFFSET_MS);
+  const months = (koreaNow.getUTCFullYear() - then.getUTCFullYear()) * 12
+    + (koreaNow.getUTCMonth() - then.getUTCMonth());
   return Math.max(0, months);
 }
 

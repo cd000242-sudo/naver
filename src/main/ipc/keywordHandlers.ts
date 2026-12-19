@@ -13,19 +13,16 @@ const keywordAnalyzer = new KeywordAnalyzer();
  */
 async function applyKeywordApiConfig(): Promise<void> {
   const config = await loadConfig();
-  if (config.naverDatalabClientId && config.naverDatalabClientSecret) {
-    keywordAnalyzer.setNaverSearchConfig({
-      clientId: config.naverDatalabClientId,
-      clientSecret: config.naverDatalabClientSecret,
-    });
-  }
-  if (config.naverAdApiKey && config.naverAdSecretKey && config.naverAdCustomerId) {
-    keywordAnalyzer.setNaverAdConfig({
-      apiKey: config.naverAdApiKey,
-      secretKey: config.naverAdSecretKey,
-      customerId: config.naverAdCustomerId,
-    });
-  }
+  // Also clear the shared analyzer when the user removes or changes the keys.
+  keywordAnalyzer.setNaverSearchConfig({
+    clientId: config.naverDatalabClientId ?? '',
+    clientSecret: config.naverDatalabClientSecret ?? '',
+  });
+  keywordAnalyzer.setNaverAdConfig({
+    apiKey: config.naverAdApiKey ?? '',
+    secretKey: config.naverAdSecretKey ?? '',
+    customerId: config.naverAdCustomerId ?? '',
+  });
 }
 
 /**

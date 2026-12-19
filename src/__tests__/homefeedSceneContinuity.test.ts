@@ -5,7 +5,7 @@ import { sampleVoiceProfile } from '../contentVoiceProfile';
 import { renderBlueprintMaterial } from '../content/blueprint/renderBlueprintMaterial';
 import { buildContentJsonOutputFormat } from '../contentJsonPromptFormat';
 import { applyKeywordPrefixToTitle } from '../contentKeywordPrefix';
-import { findCardSubject, useFullScenes } from '../content/homefeedStoryBrief';
+import { findCardSubject, useFullScenes, SCENE_REVIEW } from '../content/homefeedStoryBrief';
 import { resolveHomefeedIssueHint } from '../content/homefeedIssueHint';
 
 const input = {
@@ -14,6 +14,13 @@ const input = {
 };
 
 describe('홈판 인물 기사 구성과 문장 반복 방지', () => {
+  it('checks the lead and the ending for recaps even without a custom prompt', () => {
+    expect(SCENE_REVIEW).toContain('도입 두 번째 문장');
+    expect(SCENE_REVIEW).toContain('마지막 인용');
+    expect(SCENE_REVIEW).toContain('새 정보');
+    expect(SCENE_REVIEW).toContain('인터뷰에서 한 말');
+    expect(SCENE_REVIEW).toContain('누가 누구에게');
+  });
   it('recognizes a dating show when the category was left empty, without changing explicit settings', () => {
     const topic = '나솔 35기 직업\n첫 방송에서 출연자들이 선택했다. ' + input.material.repeat(3);
     expect(resolveHomefeedIssueHint('homefeed', undefined, true, topic).hint).toBe('연예');

@@ -48,6 +48,8 @@ export function isRiskyPressUrl(url: string | undefined): boolean {
 /** A photo that passed relevance, section and quality checks and failed only because of a watermark / overlay. */
 export interface OverlayOnlyEntry {
   candidate: IssueCandidateImage;
+  evidenceLevel?: FetchedCandidate['evidenceLevel'];
+  soloSubject?: boolean;
   relevanceScore?: number;
   qualityScore?: number;
   dhash?: bigint;
@@ -65,6 +67,7 @@ export function addOverlayOnly(sink: CreditedFallbackSink, heading: string, item
   if (list.some((entry) => entry.candidate.url === item.candidate.url)) return;
   sink.set(key, [...list, {
     candidate: { ...item.candidate, width: item.width, height: item.height },
+    evidenceLevel: item.evidenceLevel, soloSubject: item.soloSubject,
     relevanceScore: item.relevanceScore, qualityScore: item.qualityScore, dhash: item.dhash,
   }]);
 }
@@ -82,8 +85,15 @@ function creditable(entry: OverlayOnlyEntry): boolean {
   return /^https?:\/\//i.test(pageUrl ?? '') && !isRiskyPressUrl(url) && !isRiskyPressUrl(pageUrl);
 }
 
-function pickCreditedPhoto(entries: readonly OverlayOnlyEntry[], placedUrls: ReadonlySet<string>, placedHashes: readonly bigint[]): OverlayOnlyEntry | undefined {
-  const ranked = [...entries].sort((a, b) => score(b.relevanceScore) - score(a.relevanceScore) || score(b.qualityScore) - score(a.qualityScore));
+function scenePriority(entry: OverlayOnlyEntry): number {
+  return entry.evidenceLevel === 'direct' ? 2 : entry.evidenceLevel === 'context' ? 1 : 0;
+}
+
+function pickCreditedPhoto(entries: readonly OverlayOnlyEntry[], placedUrls: ReadonlySet<string>, placedHashes: readonly bigint[], title: string): OverlayOnlyEntry | undefined {
+  const cover = /썸네일|대표\s*이미지/.test(title);
+  const ranked = [...entries].sort((a, b) => scenePriority(b) - scenePriority(a)
+    || (cover ? Number(b.soloSubject === true) - Number(a.soloSubject === true) : 0)
+    || score(b.relevanceScore) - score(a.relevanceScore) || score(b.qualityScore) - score(a.qualityScore));
   return ranked.find((entry) => creditable(entry) && !placedUrls.has(entry.candidate.url)
     && !(entry.dhash !== undefined && placedHashes.some((hash) => hammingDistance(hash, entry.dhash as bigint) <= SAME_PHOTO_DISTANCE)));
 }
@@ -95,7 +105,7 @@ export interface CreditedFallbackOutcome {
 }
 
 /**
- * Fill every heading that has no placed photo with at most one credited photo: best relevance, then best quality, never an
+ * Give direct scenes first choice so a generic portrait cannot take a later section's interview. Never reuse an
  * address (or a re-post of a photo) already placed in this result, never one used for another heading here.
  * Headings with a clean photo are left alone. Returns the same result object when nothing was filled; never mutates it.
  * `placedHashes` are the hashes of the photos placed in the whole post (the run's phash registry).
@@ -112,9 +122,10 @@ export function applyCreditedFallback(
   const usedUrls = new Set(Object.values(result.images).flat());
   const usedHashes = [...placedHashes];
   const filled: string[] = [];
-  for (const title of headings) {
+  const priority = (title: string) => Math.max(0, ...(sink.get(title.trim()) ?? []).filter(creditable).map(scenePriority));
+  for (const title of [...headings].sort((a, b) => priority(b) - priority(a))) {
     if ((images[title]?.length ?? 0) > 0) continue;
-    const picked = pickCreditedPhoto(sink.get(title.trim()) ?? [], usedUrls, usedHashes);
+    const picked = pickCreditedPhoto(sink.get(title.trim()) ?? [], usedUrls, usedHashes, title);
     if (!picked) continue;
     const { url } = picked.candidate;
     usedUrls.add(url);
@@ -122,6 +133,7 @@ export function applyCreditedFallback(
     images[title] = [url];
     candidates[title] = [...(candidates[title] ?? []), {
       ...picked.candidate,
+      ...(picked.evidenceLevel ? { evidenceLevel: picked.evidenceLevel } : {}),
       ...(picked.relevanceScore !== undefined ? { relevanceScore: picked.relevanceScore } : {}),
       ...(picked.qualityScore !== undefined ? { qualityScore: picked.qualityScore } : {}),
       creditedFallback: true,
@@ -129,5 +141,5 @@ export function applyCreditedFallback(
     filled.push(title);
   }
   if (filled.length === 0) return { result, count: 0, headings: [] };
-  return { result: { ...result, images, candidates, stats: { ...result.stats, creditedFallbacks: filled.length } }, count: filled.length, headings: filled };
+  return { result: { ...result, images, candidates, stats: { ...result.stats, creditedFallbacks: filled.length } }, count: filled.length, headings: [...new Set(headings)].filter(title => filled.includes(title)) };
 }

@@ -426,8 +426,11 @@ function buildPrimaryKeywordBlock(primaryKeyword: string, homefeed = false): str
 
 function buildMetricsBlock(metrics?: { searchVolume?: number; documentCount?: number }): string {
   if (!metrics) return '';
-  return `
-📊 [참고 지표] 월간검색량 ${metrics.searchVolume !== undefined && metrics.searchVolume >= 0 ? metrics.searchVolume.toLocaleString() + '건' : '집계중'} / 문서량 ${metrics.documentCount !== undefined ? metrics.documentCount.toLocaleString() + '건' : '집계중'} → ${metrics.searchVolume && metrics.searchVolume > 10000 ? '대형키워드: 전문성·최신성 강조' : '블루오션: 세부 경험·독점 정보'}`;
+  const format = (label: string, value?: number) =>
+    value !== undefined && Number.isFinite(value) && value >= 0 ? `${label} ${value.toLocaleString('ko-KR')}건` : '';
+  const measured = [format('월간검색량', metrics.searchVolume), format('문서량', metrics.documentCount)].filter(Boolean);
+  if (!measured.length) return '';
+  return `\n📊 [참고 지표] ${measured.join(' / ')} → 수요·경쟁도를 단정하지 말고 지표는 본문에 노출하지 않는다.`;
 }
 
 export function buildContentJsonOutputFormat(options: ContentJsonOutputFormatOptions): string {

@@ -32,6 +32,35 @@ const entry = (name: string, over: Partial<OverlayOnlyEntry> & { pageUrl?: strin
 const sinkOf = (map: Record<string, OverlayOnlyEntry[]>) => new Map(Object.entries(map));
 const HEADINGS = ['가', '나', '다'];
 
+describe('credited scenes in keyword posts', () => {
+  it('reserves a shared interview for its actual section and shows the lead over a cast grid on the cover', () => {
+    const sink = createCreditedFallbackSink();
+    const push = (h: string, name: string, evidenceLevel: 'portrait' | 'context' | 'direct', soloSubject: boolean, relevanceScore: number) =>
+      addOverlayOnly(sink, h, { ...entry(name), dhash: name === 'study' ? 0xffffn : name === 'handprint' ? 0xffff0000n : 0n, evidenceLevel, soloSubject, relevanceScore, width: 900, height: 700, buffer: Buffer.alloc(0) });
+    const cover = '🖼️ 썸네일';
+    push(cover, 'grid', 'portrait', false, 82);
+    push(cover, 'lead', 'portrait', true, 79);
+    push('선택', 'study', 'portrait', true, 90);
+    push('선택', 'handprint', 'context', false, 76);
+    push('수험', 'study', 'direct', true, 93);
+    const { result: out } = applyCreditedFallback(result({}), sink, [cover, '선택', '수험']);
+    expect(out.images[cover]).toEqual([entry('lead').candidate.url]);
+    expect(out.images['선택']).toEqual([entry('handprint').candidate.url]);
+    expect(out.candidates['수험'][0]).toMatchObject({ url: entry('study').candidate.url, evidenceLevel: 'direct' });
+  });
+
+  it('does not spend the only direct shot on an earlier generic slot when there is a distinct alternative', () => {
+    const sink = sinkOf({
+      가: [entry('shared', { evidenceLevel: 'portrait' }), entry('alternate', { evidenceLevel: 'portrait', relevanceScore: 74 })],
+      나: [entry('shared', { evidenceLevel: 'direct' })],
+    });
+    const out = applyCreditedFallback(result({}), sink, HEADINGS);
+    expect(out.result.images['나']).toEqual([entry('shared').candidate.url]);
+    expect(out.result.images['가']).toEqual([entry('alternate').candidate.url]);
+    expect(out.headings).toEqual(['가', '나']);
+  });
+});
+
 describe('isRiskyPressUrl — the publishers the owner named', () => {
   it('keeps the list in named groups so it is easy to extend (owner 2026-12-05: + 디스패치 · 게티이미지)', () => {
     expect(RISKY_PRESS_GROUPS.map((g) => g.group)).toEqual(['조선', '중앙', 'MBC', '디스패치', '게티이미지']);

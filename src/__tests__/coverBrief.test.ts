@@ -26,6 +26,9 @@ const scene = '한다감이 미운 우리 새끼 스튜디오에서 임신 소�
 const answer = (over: Record<string, unknown> = {}): string => JSON.stringify({ patterns: ['얼굴 클로즈업 4', '방송 장면 2'], insight: '임신을 알리는 순간의 표정', coverScene: scene, ...over });
 
 describe('buildCoverBriefPrompt', () => {
+  it('keeps the cover on the headline rather than a later incident', () => {
+    expect(buildCoverBriefPrompt({ title: '제목', plan: plan(), references: [] })).toContain('제목 속 인물과 행동');
+  });
   const references = [reference(1, { title: '한다감 "충격"\n  임신\t소식 ' + 'x'.repeat(200), blogName: '블로그 "하나"' }), reference(2), reference(3)];
   const prompt = buildCoverBriefPrompt({ title: '한다감 46세 임신, 남편이 운 이유', plan: plan(), references });
 

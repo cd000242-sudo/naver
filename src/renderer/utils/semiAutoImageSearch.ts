@@ -32,7 +32,7 @@ const LOG_PREFIX = '[SemiAutoImageCollect]';
  * @param suppressModal true이면 풀오토/연속발행 → 실행 안 함
  * @returns true이면 실행, false이면 스킵
  */
-export function shouldRunAutoImageSearch(suppressModal?: boolean): boolean {
+export function shouldRunAutoImageSearch(suppressModal?: boolean, keywordHomefeed = false): boolean {
     // 1. 풀오토/연속/멀티계정은 suppressModal=true → 절대 실행 안 함
     if (suppressModal === true) {
         console.log(`${LOG_PREFIX} ⛔ suppressModal=true → 풀오토/연속발행 모드, 실행 안 함`);
@@ -41,6 +41,9 @@ export function shouldRunAutoImageSearch(suppressModal?: boolean): boolean {
 
     // 2. 체크박스 확인 (핵심 가드)
     const checkbox = document.getElementById(CHECKBOX_ID) as HTMLInputElement | null;
+    // The new checkbox is scoped to the keyword tab. URL and legacy search callers
+    // must not interpret it as permission to run the old Naver / Google flow.
+    if (checkbox?.dataset.scope === 'keyword-homefeed' && !keywordHomefeed) return false;
     const isChecked = checkbox?.checked ?? false;
     if (!isChecked) {
         console.log(`${LOG_PREFIX} ⛔ 체크박스 미체크 → 이미지 수집 건너뜀`);
@@ -62,6 +65,51 @@ export function shouldRunAutoImageSearch(suppressModal?: boolean): boolean {
 
     console.log(`${LOG_PREFIX} ✅ 가드 통과 → 이미지 자동 수집 실행`);
     return true;
+}
+
+interface KeywordPhotoRequest {
+    content: { selectedTitle?: string; headings?: Array<{ title?: string } | string> };
+    keyword: string;
+    contentMode: string;
+    suppressModal?: boolean;
+    analyzed: boolean;
+}
+
+/** Hand off to the same consent, review and placement flow as the image tab. */
+export async function collectKeywordHomefeedPhotos(input: KeywordPhotoRequest, actions: {
+    run: (title: string, log: (msg: string) => void, options: {
+        onlyEmptyHeadings: boolean; mainKeyword: string; isCurrentDraft: () => boolean;
+    }) => Promise<number>;
+    log: (msg: string) => void;
+    hide: () => void;
+}): Promise<void> {
+    const keyword = input.keyword.trim();
+    if (!input.analyzed || !keyword || input.contentMode !== 'homefeed') return;
+    if ((window as any)._contentGenerationCancelled || (window as any).currentStructuredContent !== input.content) return;
+    const mode = document.getElementById('unified-content-mode') as HTMLInputElement | null;
+    if (mode?.value !== 'homefeed' || !shouldRunAutoImageSearch(input.suppressModal, true)) return;
+    // A stale heading analysis can return without throwing after a paste or a new draft.
+    const slots = new Set(Array.from(document.querySelectorAll<HTMLElement>('#prompts-container .prompt-item'),
+        el => el.dataset.headingTitle?.trim()));
+    const headings = input.content.headings;
+    if (!headings?.length || !headings.every(h => slots.has((typeof h === 'string' ? h : h.title || '').trim()))) {
+        actions.log('⚠️ 소제목과 현재 원고가 달라 자동 수집을 건너뜁니다. 이미지 관리에서 소제목을 확인해 주세요.');
+        return;
+    }
+    const manual = document.getElementById('ai-auto-collect-save-btn') as HTMLButtonElement | null;
+    if (manual?.disabled) return;
+    const revision = (window as any).__semiAutoPasteRevision;
+    const isCurrentDraft = () => (window as any).currentStructuredContent === input.content
+        && (window as any).__semiAutoPasteRevision === revision;
+    if (manual) manual.disabled = true;
+    try {
+        actions.hide();
+        await actions.run(input.content.selectedTitle?.trim() || keyword, actions.log, {
+            onlyEmptyHeadings: true, mainKeyword: keyword, isCurrentDraft,
+        });
+    } finally {
+        if (manual) manual.disabled = false;
+    }
 }
 
 // ─── 핵심 실행 함수 ─────────────────────────────────────
@@ -324,15 +372,8 @@ export function injectAutoCollectCheckboxUI(): void {
     // 이미 존재하면 스킵
     if (document.getElementById(CHECKBOX_ID)) return;
 
-    // 기존 이미지 소스 버튼 영역 찾기
-    const imgSourceSection =
-        document.querySelector('.unified-img-source-btn')
-            ?.closest('.form-group, .option-group, .field, div[style*="margin"]');
-
-    if (!imgSourceSection) {
-        console.log(`${LOG_PREFIX} 이미지 소스 영역을 찾지 못함`);
-        return;
-    }
+    const generateButton = document.querySelector('#tab-content-keyword #generate-manual-btn');
+    if (!generateButton) return;
 
     const container = document.createElement('div');
     container.id = `${CHECKBOX_ID}-container`;
@@ -341,7 +382,7 @@ export function injectAutoCollectCheckboxUI(): void {
     border: 1px solid rgba(16, 185, 129, 0.3);
     border-radius: 8px;
     padding: 0.75rem;
-    margin-top: 0.5rem;
+    margin-bottom: 1rem;
     display: flex;
     align-items: center;
     gap: 0.5rem;
@@ -351,16 +392,16 @@ export function injectAutoCollectCheckboxUI(): void {
     const savedState = localStorage.getItem(SEMI_AUTO_IMAGE_STORAGE_KEY) === 'true';
 
     container.innerHTML = `
-    <input type="checkbox" id="${CHECKBOX_ID}" 
+    <input type="checkbox" id="${CHECKBOX_ID}" data-scope="keyword-homefeed"
       ${savedState ? 'checked' : ''}
       style="width: 18px; height: 18px; cursor: pointer; accent-color: #10b981; flex-shrink: 0;">
     <label for="${CHECKBOX_ID}" style="cursor: pointer; font-size: 0.85rem; color: var(--text-strong); display: flex; flex-direction: column; gap: 0.15rem;">
-      <span style="font-weight: 600;">🔍 글 생성 시 이미지 수집도 같이하기</span>
-      <span style="font-size: 0.75rem; color: var(--text-muted);">소제목별 네이버/구글 이미지 자동 수집 (반자동 전용)</span>
+      <span style="font-weight: 600;">글 생성 후 사진 자동 수집·배치</span>
+      <span style="font-size: 0.8rem; color: var(--text-muted);">사진 검사 방식을 확인한 뒤 대표 이미지와 소제목의 빈칸을 채웁니다.</span>
     </label>
   `;
 
-    imgSourceSection.appendChild(container);
+    generateButton.before(container);
 
     // 체크박스 상태 변경 시 localStorage 저장
     const checkbox = document.getElementById(CHECKBOX_ID) as HTMLInputElement;
@@ -371,8 +412,8 @@ export function injectAutoCollectCheckboxUI(): void {
 
     // 쇼핑커넥트 모드에서는 숨김 (기존 수집 로직 존재)
     const updateVisibility = () => {
-        const isShoppingConnect = isShoppingConnectModeActive();
-        container.style.display = isShoppingConnect ? 'none' : 'flex';
+        const mode = document.getElementById('unified-content-mode') as HTMLInputElement | null;
+        container.style.display = mode?.value === 'homefeed' && !isShoppingConnectModeActive() ? 'flex' : 'none';
     };
 
     updateVisibility();
@@ -383,6 +424,7 @@ export function injectAutoCollectCheckboxUI(): void {
     const contentModeSelect = document.getElementById('unified-content-mode');
     if (contentModeSelect) {
         contentModeSelect.addEventListener('change', updateVisibility);
+        new MutationObserver(updateVisibility).observe(contentModeSelect, { attributes: true, attributeFilter: ['value'] });
     }
 
     console.log(`${LOG_PREFIX} ✅ 체크박스 UI 추가됨 (초기값: ${savedState})`);

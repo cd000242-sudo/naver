@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { admitSourceDiverseCandidates, reserveArticleBodyCandidates } from '../crawler/issueHarness/candidateAdmission.js';
+import { admitSourceDiverseCandidates, reserveArticleBodyCandidates, prioritizeEpisodePhotos } from '../crawler/issueHarness/candidateAdmission.js';
 import type { IssueCandidateImage } from '../crawler/issueHarness/types.js';
 
 const photo = (id: string, sourceName = 'naver', extra: Partial<IssueCandidateImage> = {}): IssueCandidateImage => ({
@@ -9,6 +9,18 @@ const legacy = Array.from({ length: 65 }, (_, index) => photo(`legacy-${index}`)
 const body = (id: string, page = id) => photo(id, 'news-og', { articlePhotoKind: 'body', photoCaption: '가인 자필편지 원문', pageUrl: `https://news.example/${page}` });
 
 describe('source admission before the pool cap', () => {
+  it('uses the requested cohort and caption, never the retrieval query, before spending vision checks', () => {
+    const wrong = photo('other', 'naver', { caption: '나는 SOLO 135기 영수', query: '나솔 35기 영수' });
+    const vague = photo('uncertain', 'naver', { caption: '영수', query: '영수 나는솔로 35기 정숙' });
+    const group = photo('group', 'naver', { caption: '나는 솔로 35기 첫인상 선택' });
+    const same = photo('match', 'news-og', { caption: '나솔35기 영수와 정숙의 첫 대화' });
+    const spin = photo('spin', 'naver', { caption: '나솔사계 35기 영수' });
+    const pool = [wrong, vague, group, spin, same];
+    expect(prioritizeEpisodePhotos(pool, '나솔 35기 영수', '영수')).toEqual([same, group, vague]);
+    expect(prioritizeEpisodePhotos(pool, '나는 SOLO 35기와 135기', '영수')).toEqual(pool);
+    expect(prioritizeEpisodePhotos(pool, '35기 입학식', '영수')).toEqual(pool);
+    expect(pool[0]).toBe(wrong);
+  });
   it('keeps late news after 65 earlier images while retaining original order and cap', () => {
     const news = body('letter');
     const pool = [...legacy, news];
