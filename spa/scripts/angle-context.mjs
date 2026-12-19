@@ -1,7 +1,7 @@
 // Work only on public Naver posts that the existing ranking/observation pipeline accepted.
 // Full HTML stays in memory. The published index receives a closed vocabulary and unit labels.
 import {fileURLToPath} from 'node:url';
-import {benchmarkTopic} from '../src/lib/homefeedTopic.mjs';
+import {BENCHMARK_TOPICS} from '../src/lib/homefeedTopic.mjs';
 
 const maxBytes=2_000_000;
 const canonical=/^https:\/\/blog\.naver\.com\/([a-z0-9_-]{1,50})\/([1-9]\d{0,19})$/;
@@ -22,6 +22,58 @@ function decode(s){
 const meta=(tag,attr)=>decode(new RegExp('\\s'+attr+'\\s*=\\s*(?:"([^"]*)"|\\x27([^\\x27]*)\\x27)','i').exec(tag)?.slice(1).join('')||'');
 const hidden=tag=>/\shidden\b|aria-hidden\s*=\s*["']?true|display\s*:\s*none|visibility\s*:\s*hidden|opacity\s*:\s*0(?:\s*;|['"])/i.test(tag);
 
+// Only count visible SmartEditor originals. A trusted lazy URL can have a placeholder in src.
+// The URLs themselves are never fetched, rendered or returned to readers.
+const promo=/광고|협찬|제공받|공동구매|이벤트|체험단|제휴|수수료를 받|파트너스|구매 링크|홍보|상담 신청|내돈내산 아님/;
+const blocked=tag=>hidden(tag)||/(?:^|[\s_-])(?:advert(?:isement)?|ads?|adpost|banner|sticker|sponsor(?:ed)?|shopping|hidden|blind|spacer|tracking)(?:$|[\s_-])/i.test(meta(tag,'class')+' '+meta(tag,'id'))||
+ /(?:adcr\.naver\.com|link\.coupang\.com|naver\.me\/ad)/i.test(meta(tag,'href'));
+function photo(tag){
+ if(!/(?:^|\s)se-image-resource(?:\s|$)/i.test(meta(tag,'class'))||blocked(tag)||promo.test(meta(tag,'alt')))return false;
+ const url=meta(tag,'data-lazy-src')||meta(tag,'src');
+ if(!/^https:\/\/(?:postfiles|blogfiles|mblogthumb-phinf)\.pstatic\.net\/[^\s?#]+?\.(?:jpe?g|png|webp|avif|gif)(?:\?[^#\s]*)?$/i.test(url)||
+   /(?:^|[/_.-])(?:blank|spacer|pixel|tracking|transparent|adpost|banner|loading)(?:[/_.-]|$)/i.test(url))return false;
+ const dimensions=tag.matchAll(/(?:\s(?:data-)?(?:width|height)\s*=\s*["']?|(?:width|height)\s*:\s*)(\d+)(?:px)?(?=[;"'\s/>])/gi);
+ return ![...dimensions].some(m=>Number(m[1])<60);
+}
+
+const details=[
+ '아가일|스니커즈|타이즈|스타킹|신발|운동화|구두|부츠|벨트|소매|코트|니트|원피스|드레스|허리선|목선|앞머리|옆머리|스카프|가방|가죽|단추|카라|재킷|자켓|무늬|하이넥|치마 길이',
+ '속눈썹|발색|립스틱|마스카라|염색약|스프레이|분사구|모발|새치|탈색모|성분표|라벨|영양 성분|눈썹|아이라인|색상표|모공|용기',
+ '휠|바퀴|계기판|트렁크|어댑터|단자|키보드|모니터|화면 크기|배터리|저장공간|저장 용량|메모리|설정 화면|입력란|교환 코드|다운로드|북마크|갤러리',
+ '유니폼|전광판|점수판|글러브|스윙|골대|웨지|그립|피니시|스코어보드|야구공|운동장|선수 명단|야구장|경기장|손도장|표정|자막|예고편|무대|전신 사진|포스터|좌석',
+ '입장권|입구|표지판|등산로|지도|시간표|안내판|주차장|정류장|셔틀버스|매표소|탑승권|숙소|대여소|썰매장|평면도|조감도|신청서|고지서|영수증|거래 내역|공고문|요금표|가격표|견적서|명세서',
+ '김발|밥알|김밥|계란|달걀|속재료|참기름|양념|프라이팬|냉장고|개별 포장|소포장|봉지|견과류|지퍼팩|건조대|수건|포장지|옷걸이',
+].join('|').split('|').sort((a,b)=>b.length-a.length);
+const visualWords=new RegExp(details.join('|').replace(/ /g,'\\s?'),'g');
+const visualNames=new Map(details.map(s=>[s.replaceAll(' ',''),s]));
+const nounsOf=s=>[...new Set((s.match(visualWords)||[]).map(w=>visualNames.get(w.replace(/\s/g,'')))
+ .filter(w=>w&&!(w==='지도'&&!/(?:^|[^가-힣]|노선|관광|여행)지도/.test(s))))];
+
+// Events contain only close textual clues, numbered images and explicit boundaries.
+// Stop at a second image, a discarded passage or a gap of more than two paragraphs.
+function nearby(events){
+ const clues=new Map();
+ for(const [index,event] of events.entries()){
+  if(typeof event!=='string'||!event)continue;
+  const candidates=[-1,1].map(direction=>{
+   for(let gap=1;gap<=2;gap++){
+    const other=events[index+gap*direction];
+    if(typeof other==='number')return {gap,order:other};
+    if(typeof other!=='string')break;
+   }
+  }).filter(Boolean);
+  const first=candidates.sort((a,b)=>a.gap-b.gap)[0];
+  if(!first||candidates[1]?.gap===first.gap)continue;
+  if(!clues.has(first.order))clues.set(first.order,[]);
+  clues.get(first.order).push({gap:first.gap,words:nounsOf(event)});
+ }
+ return [...clues].map(([order,parts])=>{
+  const words=parts.sort((a,b)=>a.gap-b.gap).flatMap(p=>p.words);
+  return {order,labels:[...new Set(words)].slice(0,4)};
+ }).filter(h=>h.labels.length).sort((a,b)=>b.labels.length-a.labels.length||a.order-b.order)
+  .slice(0,3).sort((a,b)=>a.order-b.order);
+}
+
 // SmartEditor ONE only. Old editors, login screens, truncated pages and changed identities fail closed.
 function paragraphsFor(post,html){
  const clean=html.replace(/<!--[\s\S]*?-->|<(script|style|template|noscript|iframe)\b[^>]*>[\s\S]*?<\/\1\s*>/gi,'');
@@ -31,28 +83,51 @@ function paragraphsFor(post,html){
   if(kind==='og:url')ids.push(meta(tag,'content').replace('https://m.blog.naver.com/','https://blog.naver.com/'));
   if(kind==='og:title')titles.push(meta(tag,'content'));
  }
- if(ids.length!==1||titles.length!==1||ids[0]!==post.url||titles[0]!==normal(post.title))return [];
- const paras=[];
- let roots=0,depth=0,skipping=0,start=-1;
- for(const {0:tag,index} of clean.matchAll(/<\/?(?:div|p)\b[^>]{0,1800}>/gi)){
-  if(/^<div\b/i.test(tag)){
-   if(/\bse-main-container\b/.test(meta(tag,'class'))){roots++;depth=1;}
-   else if(depth)depth++;
-   if(depth&&!skipping&&hidden(tag))skipping=depth;
-  }else if(depth&&/^<\/div/i.test(tag)){
+ if(ids.length!==1||titles.length!==1||ids[0]!==post.url||titles[0]!==normal(post.title))return null;
+ const paras=[],events=[];
+ const wrappers=[];
+ let roots=0,skipping=0,start=-1,order=0;
+ const boundary=()=>{if(events.length&&events.at(-1)!==null)events.push(null);};
+ // Track wrappers with visibility semantics including linked images. SmartEditor is div based.
+ const tags=/<(\/?)(div|section|aside|figure|picture|a|span|p|img|h[1-6])\b[^>]{0,4096}>/gi;
+ for(const token of clean.matchAll(tags)){
+  const [tag,close,raw]=token;
+  const name=raw.toLowerCase(),depth=wrappers.length;
+  if(name==='img'){
+   if(depth&&!skipping&&!close)events.push(photo(tag)&&++order<=200?order:null);
+   continue;
+  }
+  if(name==='p'){
+   if(!depth||skipping)continue;
+   if(!close){
+    start=!blocked(tag)&&/\bse-text-paragraph\b/.test(meta(tag,'class'))?token.index+tag.length:-1;
+    if(start===-1)boundary();
+   }else if(start!==-1){
+    const frag=clean.slice(start,token.index);
+    start=-1;
+    if(frag.length>16000||hidden(frag)){boundary();continue;}
+    const text=decode(frag.replace(/<[^>]{0,2000}>/g,''));
+    if(!text)continue;
+    if(text.length>1200||risk(text)){boundary();continue;}
+    paras.push(text);
+    if(uncertain.test(text)||promo.test(text)||text.length>240||/^#/.test(text))boundary();
+    else events.push(text);
+   }
+   continue;
+  }
+  if(!close){
+   if(name==='div'&&/(?:^|\s)se-main-container(?:$|\s)/.test(meta(tag,'class')))roots++;
+   else if(!depth)continue;
+   wrappers.push(name);
+   if(!skipping&&blocked(tag)){skipping=wrappers.length;start=-1;boundary();}
+   if(name.startsWith('h'))boundary();
+  }else if(depth){
+   if(wrappers.pop()!==name)return null;
    if(depth===skipping)skipping=0;
-   depth--;start=-1;
-  }else if(depth&&!skipping&&/^<p\b/i.test(tag)){
-   start=!hidden(tag)&&/\bse-text-paragraph\b/.test(meta(tag,'class'))?index+tag.length:-1;
-  }else if(depth&&!skipping&&start>=0&&/^<\/p/i.test(tag)){
-   const frag=clean.slice(start,index);
-   start=-1;
-   if(frag.length>16000||hidden(frag))continue;
-   const text=decode(frag.replace(/<[^>]{0,2000}>/g,''));
-   if(text&&text.length<=1200&&!risk(text))paras.push(text);
+   if(name==='div')start=-1;
   }
  }
- return roots===1&&depth===0?paras:[];
+ return roots===1&&!wrappers.length?{paras,events}:null;
 }
 
 const labels=[
@@ -117,10 +192,14 @@ function focusFor(ps,title){
 
 export function articleContext(post,html){
  if(!allowed(post)||typeof html!=='string'||html.length>maxBytes)return null;
- const paras=paragraphsFor(post,html);
- if(paras.length<3)return null;
- const focus=focusFor(paras,post.title);
- return focus.length>=2?{url:post.url,title:post.title,focus,basis:'body',paragraphs:paras.length}:null;
+ const body=paragraphsFor(post,html);
+ if(!body||body.paras.length<3)return null;
+ const original=focusFor(body.paras,post.title);
+ const visualHints=nearby(body.events);
+ // A costume detail shouldn't displace a measured comparison or a more specific editorial cue.
+ const focus=original.length>=2?original:[...new Set([...original,...visualHints.flatMap(h=>h.labels)])].slice(0,8);
+ if(focus.length<2)return null;
+ return {url:post.url,title:post.title,focus,basis:'body',paragraphs:body.paras.length,...(visualHints.length?{visualHints}:{})};
 }
 
 // Bundle the same local editorial selector as the SPA, before any network input is used.
@@ -129,7 +208,7 @@ let selector;
 function loadSelector(){
  selector??=import('esbuild').then(async({build})=>{
   const {outputFiles}=await build({
-   stdin:{contents:"export {selectTen,observedRise} from './dailyTen';export {dailyProofs} from './dailyProof';export {createAngleIndex,reviewedNote} from './homeAngle';",resolveDir:fileURLToPath(new URL('../src/lib/',import.meta.url))},
+   stdin:{contents:"export {selectTen} from './dailyTen';export {createAngleIndex} from './homeAngle';",resolveDir:fileURLToPath(new URL('../src/lib/',import.meta.url))},
    platform:'node',bundle:true,write:false,format:'esm',logLevel:'silent',
   });
   return import('data:text/javascript;base64,'+Buffer.from(outputFiles[0].contents).toString('base64'));
@@ -138,23 +217,26 @@ function loadSelector(){
 }
 
 async function shortlist(index,now,limit){
- const {selectTen,observedRise,dailyProofs,createAngleIndex,reviewedNote}=await loadSelector();
+ const {selectTen,createAngleIndex}=await loadSelector();
  const posts=new Map();
  const capped=list=>Array.isArray(list)?list.slice(0,1000):[];
- const admitted=new Set([...capped(index?.rows),...capped(index?.homefeedWeek),...capped(index?.clusters).flatMap(c=>capped(c).slice(0,4))]
-  .filter(allowed).map(p=>p.url+' '+p.title.trim()));
- function put(p){if(allowed(p)&&admitted.has(p.url+' '+p.title)&&!posts.has(p.url))posts.set(p.url,{url:p.url,title:p.title});}
- for(const s of selectTen(index,null,now,'전체',createAngleIndex(index,null,now)))put(s);
- const buckets=new Map();
- for(const p of [...dailyProofs(index,now),...(Array.isArray(index?.rows)?index.rows.slice(0,1000):[]).map(r=>observedRise(r,now))]){
-  if(!allowed(p)||!admitted.has(p.url+' '+p.title)||posts.has(p.url))continue;
-  const topic=reviewedNote(p.url,p.title)?.category??benchmarkTopic({title:p.title});
-  if(!buckets.has(topic))buckets.set(topic,[]);
-  buckets.get(topic).push(p);
+ // Validate the unmodified input before URL normalization or de-duplication in the UI selector.
+ // A malformed URL with a matching headline must not displace an admitted Naver post.
+ const admitted={...index,rows:capped(index?.rows).filter(allowed),homefeedWeek:capped(index?.homefeedWeek).filter(allowed),
+  clusters:capped(index?.clusters).map(group=>capped(group).slice(0,4).filter(allowed))};
+ const originals=new Set([...admitted.rows,...admitted.homefeedWeek,...admitted.clusters.flat()].map(p=>p.url+' '+p.title.trim()));
+ function put(p){if(!posts.has(p.url))posts.set(p.url,{url:p.url,title:p.title});}
+ const idx=createAngleIndex(admitted,null,now);
+ const choices=topic=>selectTen(admitted,null,now,topic,idx).filter(p=>allowed(p)&&originals.has(p.url+' '+p.title));
+ for(const s of choices('전체'))put(s);
+ if(posts.size>=limit)return [...posts.values()].slice(0,limit);
+ const buckets=BENCHMARK_TOPICS.map(choices);
+ // Fill all category leaders before returning for second choices, with the same hard global budget.
+ for(let i=0;i<10&&posts.size<limit;i++)for(const group of buckets){
+  if(posts.size>=limit)break;
+  if(group[i])put(group[i]);
  }
- for(const group of buckets.values())if(posts.size<limit)put(group.find(p=>reviewedNote(p.url,p.title))??group[0]);
- for(const group of buckets.values())if(posts.size<limit)put(group.find(p=>!posts.has(p.url)));
- return [...posts.values()].slice(0,limit);
+ return [...posts.values()];
 }
 
 async function observe(post,request,deadline){

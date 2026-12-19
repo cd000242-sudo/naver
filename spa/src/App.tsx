@@ -15,6 +15,7 @@ const SignupPage = lazy(() => import('./pages/SignupPage'));
 const BriefingPage = lazy(() => import('./pages/BriefingPage'));
 const KeywordDetailPage = lazy(() => import('./pages/KeywordDetailPage'));
 const BriefingArchivePage = lazy(() => import('./pages/BriefingArchivePage'));
+const LdbWorkerPage = lazy(() => import('./pages/LdbWorkerPage'));
 const OrbitPage = lazy(() => import('./pages/OrbitPage'));
 const PricingPage = lazy(() => import('./pages/PricingPage'));
 const DownloadPage = lazy(() => import('./pages/DownloadPage'));
@@ -76,6 +77,7 @@ function App() {
                     <Route path="/keyword/:slug" element={<KeywordDetailPage />} />
                     {/* 날짜 아카이브 — 그날 브리핑 전체의 고정 기록. 낡지 않고 날짜별로 쌓인다. */}
                     <Route path="/briefing/:date" element={<BriefingArchivePage />} />
+                    <Route path="/ldb-worker" element={<LdbWorkerPage />} />
                     <Route path="/orbit" element={<OrbitPage />} />
                     <Route path="/orbit.html" element={<OrbitPage />} />
                     <Route path="/pricing" element={<PricingPage />} />

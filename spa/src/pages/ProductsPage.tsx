@@ -1,3 +1,4 @@
+import { LdbOffer, LdbShowcase } from '../components/products/LdbOffer';
 import { useEffect, useMemo, useState } from 'react';
 import SplitWords from '../components/motion/SplitWords';
 import { Link } from 'react-router-dom';
@@ -87,7 +88,7 @@ function ProductsPage() {
 
     useEffect(() => {
         const prev = document.title;
-        document.title = '제품 정보 — LEWORD · Better Life Naver · Orbit · All in one';
+        document.title = '제품 정보 — LEWORD · Better Life Naver · Orbit · LDB 워커 · All in one';
         return () => { document.title = prev; };
     }, []);
 
@@ -114,11 +115,11 @@ function ProductsPage() {
     const lewordMonthly = leword?.prices.monthly || 0;
 
     const faqs: Array<[string, string]> = [
-        ['하나만 사도 되나요?', '네. 제품마다 상점에서 따로 담아 살 수 있습니다. 세 제품을 모두 쓰실 거면 All in one 하나로 사면 됩니다.'],
+        ['하나만 사도 되나요?', 'LEWORD, Better Life Naver, Orbit은 각각 구매할 수 있습니다. LDB 워커는 현재 올인원 1년 이상 이용권으로 사용합니다.'],
         ['사기 전에 써 볼 수 있나요?', 'Better Life Naver와 Leadernam Orbit은 30일 동안 하루 3편까지 무료로 써 볼 수 있습니다(다운로드 페이지에서 설치). LEWORD는 로그인하지 않아도 황금키워드 상위 5건과 실검 틈새 3건을 볼 수 있습니다.'],
         ['설치해야 하나요?', 'Better Life Naver와 Leadernam Orbit은 PC에 설치해서 씁니다. LEWORD는 사이트에서 로그인만 하면 바로 쓰고, PC 앱도 있습니다.'],
         ['LEWORD도 글을 써 주나요?', '아니요. LEWORD는 무엇을 쓸지 찾고 설계하는 도구입니다. 네이버 글은 Better Life Naver, 워드프레스 · 티스토리 · 블로그스팟 글은 Leadernam Orbit이 씁니다.'],
-        ['All in one에는 무엇이 들어 있나요?', 'Better Life Naver · Leadernam Orbit · LEWORD를 모두 씁니다. 이용 기간 안에 새 제품이 나오면 그것도 그대로 쓰실 수 있고, 문의는 1:1로 먼저 도와드립니다.'],
+        ['All in one에는 무엇이 들어 있나요?', 'Better Life Naver · Leadernam Orbit · LEWORD를 모두 씁니다. 올인원 1년 이상에는 LDB 워커도 포함됩니다. 문의는 1:1로 먼저 도와드립니다.'],
         ['한 계정으로 여러 곳에서 쓸 수 있나요?', 'LEWORD는 한 계정을 사이트 1곳과 PC 앱 1곳에서 동시에 쓸 수 있습니다. 먼저 쓰고 있는 쪽이 우선입니다.'],
         ['부가세는 어떻게 되나요?', lewordMonthly > 0
             ? `LEWORD 1개월(${won(lewordMonthly)}원)만 부가세가 포함된 값이고 30일마다 자동결제됩니다. LEWORD 1년과 다른 제품의 값은 모두 부가세 별도입니다.`
@@ -136,8 +137,9 @@ function ProductsPage() {
                         <div className="pp-hero-copy">
                             <HeroFilm />
                             <h1><SplitWords text="찾고, 쓰고, 올리는" /><br /><em><SplitWords text="블로그로 버는 데" offset={3} /><br /><SplitWords text="필요한 도구" offset={6} /></em></h1>
-                            <p className="pp-hero-sub">키워드를 찾는 LEWORD, 네이버에 올리는 Better Life Naver, 워드프레스 · 티스토리 · 블로그스팟을 맡는 Orbit. 필요한 것만 하나씩 사도 됩니다.</p>
+                            <p className="pp-hero-sub">키워드를 찾는 LEWORD, 네이버에 올리는 Better Life Naver, 워드프레스 · 티스토리 · 블로그스팟을 맡는 Orbit. 올인원 1년 이상이면 Chrome 확장 프로그램 LDB 워커도 함께 씁니다.</p>
                             <HeroActions primary={{ to: '/pricing', label: '상점에서 고르기' }} secondary={{ to: '/leword', label: 'LEWORD 맛보기' }} />
+                            <Link to="/ldb-worker" className="pp-pb-link">Chrome 확장 프로그램 LDB 워커 보기 <ArrowRight /></Link>
                         </div>
                         {bundle && bundleYearly > 0 && (
                             <VsPanel
@@ -211,6 +213,7 @@ function ProductsPage() {
                         {orbit && <BandPrice product={orbit} />}
                         <BandLinks detail="/orbit" product={orbit} trial />
                     </ProductBand>
+                    <LdbShowcase />
                 </div>
             </section>
 
@@ -219,6 +222,7 @@ function ProductsPage() {
                     <h2 className="pp-h2">요금 한눈에</h2>
                     <p className="pp-lead">하나만 필요하면 그 제품만 사면 됩니다.</p>
                     <PriceTable products={sellable} />
+                    <LdbOffer catalog={catalog} />
                     <p className="pp-source">‘부가세 포함’ 표시가 없는 값은 모두 부가세 별도입니다.</p>
                     <div className="pp-price-cta">
                         <Link to="/pricing" className="pp-btn pp-btn-gold lp-sheen">상점에서 고르기<ArrowRight /></Link>

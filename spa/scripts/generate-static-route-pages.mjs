@@ -12,7 +12,12 @@ const routes = [
   {
     path: 'products',
     title: '제품정보 | Leaders Pro',
-    description: 'LEWORD, Better Life Naver, Leaders Orbit 제품 정보를 한곳에서 확인하세요.',
+    description: 'LEWORD, Better Life Naver, Orbit, LDB 워커 제품과 요금을 한곳에서 확인하세요.',
+  },
+  {
+    path: 'ldb-worker',
+    title: 'LDB 워커 | 리더스프로 Chrome 확장 프로그램',
+    description: 'AI 대화에서 글과 사진을 정리하고 블로그 원고를 카드뉴스와 쇼츠로 만듭니다. 현재 올인원 1년 이상 이용권에 포함됩니다.',
   },
   {
     path: 'detail',
@@ -231,6 +236,7 @@ function loadSalePrerender() {
 
 const PRERENDER_BY_PATH = {
   briefing: briefingPrerender,
+  'ldb-worker': () => '<main><h1>LDB 워커</h1><p>Chrome 확장 프로그램으로 AI 대화 속 글과 사진을 정리해 블로그 원고, 인스타그램 카드뉴스와 캡션, 쇼츠를 만듭니다. 현재 올인원 1년 이상 이용권으로 사용할 수 있습니다.</p><a href="/products#price">제품과 이용권 요금</a></main>',
 };
 for (const [route, html] of Object.entries(loadSalePrerender())) {
   if (typeof html === 'string' && html.trim()) {

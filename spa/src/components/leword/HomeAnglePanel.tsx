@@ -1,3 +1,7 @@
+import {leaderInput,readerPlan} from '../../lib/leaderPlan';
+import type {LeaderChecks} from '../../lib/leaderScore';
+import {LeaderScorePanel} from './LeaderScorePanel';
+import {LeaderPlanPanel} from './LeaderPlanPanel';
 import {useRef,useState} from 'react';
 import {angleText,type HomeAngle} from '../../lib/homeAngle';
 import type {HomeAngleProof} from '../../lib/homeAngleProof';
@@ -14,7 +18,7 @@ export function AngleComparison({value}:{value:HomeAngleProof}){
         {reference&&<p>{difference}</p>}
     </div>;
 }
-export function HomeAnglePanel({angle:a,baseText='',onAnalyze}:{angle:HomeAngle;baseText?:string;onAnalyze?:()=>void}){
+export function HomeAnglePanel({angle:a,baseText='',onAnalyze,visual,checks,onCheck}:{angle:HomeAngle;visual?:boolean;checks?:LeaderChecks;onCheck?:(v:LeaderChecks)=>void;baseText?:string;onAnalyze?:()=>void}){
     const [alt,setAlt]=useState(false);
     const [notice,setNotice]=useState('');
     const [preview,setPreview]=useState<'title'|'guide'|null>(null);
@@ -51,6 +55,8 @@ export function HomeAnglePanel({angle:a,baseText='',onAnalyze}:{angle:HomeAngle;
         {notice&&<div role="status">{notice}</div>}
         {preview&&<textarea readOnly aria-label="복사할 내용" onFocus={e=>e.currentTarget.select()} rows={preview==='guide'?10:2} value={preview==='guide'?guide:title}/>}
         {!a.ready&&<p className="ha-note">원문 확인용 초안입니다. 제목이 전제한 장면과 수치가 실제로 있는지 먼저 확인하세요.</p>}
+        <LeaderScorePanel input={leaderInput(a,visual)} checks={checks} onChange={onCheck}/>
+        <LeaderPlanPanel plan={readerPlan(a,alt)} url={a.url}/>
         <div className="ha-facts">
             <div><b>{a.ready?'먼저 보이는 사실':'독자가 궁금해할 질문'}</b><p>{a.ready?a.before:a.question}</p></div>
             <div><b>{a.ready?'놓치기 쉬운 대목':'원문에서 대조할 내용'}</b><p>{a.turn}</p></div>

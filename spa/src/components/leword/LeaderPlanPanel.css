@@ -1,0 +1,17 @@
+.ln-plan{font-size:14px;line-height:1.65;color:var(--lw-text);padding:0 15px 12px;margin:12px 0;background:var(--lw-surface);border:1px solid var(--lw-line);border-radius:13px;word-break:keep-all;overflow-wrap:anywhere}
+.ln-plan:not([open]){padding-bottom:0}
+.ln-plan summary{font-weight:750;padding:12px 0;cursor:pointer}
+.ln-plan summary span,.ln-source{font-weight:450;color:var(--lw-text-secondary);font-size:13px}
+.ln-plan .ln-steps{margin:0 0 14px;padding:0 0 0 20px}
+.ln-plan .ln-steps li{padding:5px 0}
+.ln-plan .ln-steps li::marker{font-weight:750;color:var(--lw-accent-ink)}
+.ln-plan a{display:block;color:var(--lw-accent-ink);text-decoration:underline;text-underline-offset:3px;padding:4px 0}
+.ln-plan p{margin:4px 0}
+.ln-plan .ln-opening{margin:6px 0 16px;padding:14px;background:var(--lw-raised);border-radius:10px}
+.ln-plan dl{margin:4px 0 10px}
+.ln-plan .ln-source{margin:7px 0 12px}
+.ln-plan dt{font-weight:700;color:var(--lw-text-secondary)}
+.ln-plan dd{margin:0}
+.dt-list .ln-priority{color:var(--lw-accent-ink);font-weight:720}
+.dt-controls .ln-order{margin-left:auto}
+.ln-reading{margin-bottom:12px}.ln-plan .ln-reading a{display:inline-block;margin:0 14px 6px 0}

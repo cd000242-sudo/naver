@@ -1,3 +1,7 @@
+import {LeaderScorePanel} from './LeaderScorePanel';
+import {LeaderPlanPanel} from './LeaderPlanPanel';
+import {soloInput,soloPlan,planText} from '../../lib/leaderPlan';
+import {leaderScore,type LeaderChecks} from '../../lib/leaderScore';
 import type {AngleIndex} from '../../lib/homeAngle';
 import {compareHomeAngle} from '../../lib/homeAngleProof';
 import {AngleComparison} from './HomeAnglePanel';
@@ -24,33 +28,36 @@ function Photo({shot,index}:{shot:SoloShot;index:number}){
 function CopyActions({board,item,alternate,comparison}:{board:SoloBoard;item:SoloPick;alternate:boolean;comparison:string}){
     const headline=alternate&&item.hook?item.hook.alternative:item.title;
     const [message,setMessage]=useState('');
-    const [manual,setManual]=useState('');
+    const [preview,setPreview]=useState<'title'|'guide'|null>(null);
+    const guide=soloText(board,item,alternate)+comparison;
+    const manual=preview==='title'?headline:preview==='guide'?guide:'';
     const seq=useRef(0);
     async function copy(title:boolean){
-        const text=title?headline:soloText(board,item,alternate)+comparison;
+        const text=title?headline:guide;
         const request=++seq.current;
-        setManual('');setMessage('');
+        setPreview(null);setMessage('');
         try{
             await navigator.clipboard.writeText(text);
             if(seq.current===request)setMessage(title?'제목을 복사했습니다.':'지시문과 사진 출처를 복사했습니다.');
         }catch{
-            if(seq.current===request){setMessage('아래 내용을 선택해 직접 복사하세요.');setManual(text);}
+            if(seq.current===request){setMessage('아래 내용을 선택해 직접 복사하세요.');setPreview(title?'title':'guide');}
         }
     }
     return <>
         <div className="dt-actions">
             <button type="button" className="dt-main" onClick={()=>copy(false)}>{item.hook?'작성 지시문 복사':'장면 확인용 지시문 복사'}</button>
             {item.hook&&<button type="button" onClick={()=>copy(true)}>제목만 복사</button>}
-            <button type="button" aria-expanded={!!manual} onClick={()=>{setMessage('');setManual(manual?'':soloText(board,item,alternate)+comparison);}}>{manual?'닫기':'지시문 미리보기'}</button>
+            <button type="button" aria-expanded={!!manual} onClick={()=>{setMessage('');setPreview(preview?null:'guide');}}>{manual?'닫기':'지시문 미리보기'}</button>
         </div>
         <div role="status">{message}</div>
         {manual&&<textarea readOnly rows={manual===headline?2:10} value={manual} onFocus={e=>e.target.select()} aria-label="복사할 내용"/>}
     </>;
 }
 
-function Headline({board,item,angleIndex}:{board:SoloBoard;item:SoloPick;angleIndex?:AngleIndex}){
+function Headline({board,item,angleIndex,checks,onCheck}:{checks:LeaderChecks;onCheck:(v:LeaderChecks)=>void;board:SoloBoard;item:SoloPick;angleIndex?:AngleIndex}){
     const [alternate,setAlternate]=useState(false);
     const {hook}=item;
+    const plan=soloPlan(item);
     const comparison=angleIndex&&hook&&compareHomeAngle(angleIndex.pool,{category:'나는 솔로',title:item.title,
         keyword:'나는 솔로 '+board.season+'기 '+item.terms.join(' ')},alternate?hook.alternative:item.title);
     const extra=comparison?.reference?'\n\n홈판 비교 · '+comparison.reference.day+' '+(comparison.reference.rank?comparison.reference.rank+'위 ':'')+
@@ -65,7 +72,8 @@ function Headline({board,item,angleIndex}:{board:SoloBoard;item:SoloPick;angleIn
             </button>)}
         </div>:<h4>{item.title}</h4>}
         <p className="solo-seo"><b>검색용 제목</b>　{item.seo}</p>
-        <CopyActions key={String(alternate)} board={board} item={item} alternate={alternate} comparison={extra}/>
+        <CopyActions key={String(alternate)} board={board} item={item} alternate={alternate} comparison={extra+(plan?'\n\n'+planText(plan):'')}/>
+        {plan&&<><LeaderScorePanel input={soloInput(item)} checks={checks} onChange={onCheck}/><LeaderPlanPanel plan={plan} url={item.source}/></>}
         {comparison&&<AngleComparison value={comparison}/>}
         {hook?<div className="solo-hook">
             <h5>독자가 궁금해할 질문</h5>
@@ -90,7 +98,11 @@ function evidence(item:SoloPick){
 
 type Props={board:SoloBoard;angleIndex?:AngleIndex;onAnalyze?:(keyword:string)=>void};
 export function SoloPane({board,onAnalyze,angleIndex}:Props){
-    const {season,episode,day,ideas,overview,cast}=board;
+    const {season,episode,day,ideas:original,overview,cast}=board;
+    const [manual,setManual]=useState<Record<string,LeaderChecks>>({});
+    const [ordered,setOrdered]=useState(false);
+    const score=(a:SoloPick)=>leaderScore(soloInput(a),manual[a.id]);
+    const ideas=ordered?[...original].sort((a,b)=>Number(!!b.hook)-Number(!!a.hook)||score(b).score-score(a).score):original;
     const [selected,setSelected]=useState('');
     const list=useRef<HTMLOListElement>(null);
     const detail=useRef<HTMLDivElement>(null);
@@ -118,7 +130,8 @@ export function SoloPane({board,onAnalyze,angleIndex}:Props){
             {cast.slice(0,6).map(({name,signals})=><a key={name} href={signals.rises[0]?.url??signals.posts[0].url} {...external}
                 title={name+' 관련 글 한 건 열기'}>{name} <b>{signals.posts.length}건</b> ↗</a>)}
         </div>}
-        <p className="dt-note">반응이 늘어난 관련 글이 많은 소재를 먼저 보여드립니다. 한 글에 여러 장면이 나오면 같은 수치가 표시됩니다. 언급 건수는 득표수와 별개입니다.</p>
+        <div className="dt-tabs"><button type="button" aria-pressed={ordered} onClick={()=>{setOrdered(!ordered);setSelected('');}}>평가점수순</button></div>
+        <p className="dt-note">{ordered?'편집 점수가 높은 소재를 먼저 보여드립니다.':'반응이 늘어난 관련 글이 많은 소재를 먼저 보여드립니다.'} 관련 글의 반응은 장면 자체의 점수에 포함하지 않습니다. 장면에 직접 연결된 원문 기록이 없을 때는 편집 항목 65점까지만 평가합니다. 한 글에 여러 장면이 나오면 같은 수치가 표시됩니다. 언급 건수는 득표수와 별개입니다.</p>
         {overview.rises.length>0&&<details className="solo-evidence">
             <summary>반응이 늘어난 글 {overview.rises.length}건 확인하기</summary>
             {overview.rises.map(r=><a key={r.url} href={r.url} {...external}>{r.title} ↗<br/>{riseText(r)}</a>)}
@@ -131,11 +144,11 @@ export function SoloPane({board,onAnalyze,angleIndex}:Props){
             <ol className="dt-list" ref={list} aria-label="방송 장면별 추천 제목">
                 {ideas.map((a,i)=><li key={a.id}><button type="button" aria-pressed={item.id===a.id} onClick={()=>open(a.id)}>
                     <span className="dt-num">{String(i+1).padStart(2,'0')}</span>
-                    <span><span className="dt-subject">{!a.hook&&'장면 확인용 · '}{a.focus}</span><strong>{a.title}</strong><small>{evidence(a)}</small></span>
+                    <span><span className="dt-subject">{!a.hook&&'장면 확인용 · '}{a.focus}</span><strong>{a.title}</strong><small>{a.hook&&score(a).score+'점 · '}{evidence(a)}</small></span>
                 </button></li>)}
             </ol>
             <div className="dt-detail" tabIndex={-1} ref={detail}>
-                <Headline key={item.id} board={board} item={item} angleIndex={angleIndex}/>
+                <Headline key={item.id} board={board} item={item} angleIndex={angleIndex} checks={manual[item.id]??{}} onCheck={next=>{setSelected(item.id);setManual(prev=>({...prev,[item.id]:next}));}}/>
                 <div className="dt-why">
                     <b>{item.hook?'이 장면을 고른 이유':'더 확인할 내용'}</b>
                     <p>{item.reason}</p>

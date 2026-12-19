@@ -247,7 +247,7 @@ function ProductStore({ onPick, onCardPay, proof, bundleMedia, notes, trust, hea
                                     <ul className="st-incl">
                                         {product.features.map((feature) => <li key={feature}>{feature}</li>)}
                                         {/* [2026-11-25 owner] One year and up carries every service; lifetime adds meeting in person. */}
-                                        {bundleTermPerks(term).map((perk) => <li key={perk} className="st-incl-plus">+ {perk}</li>)}
+                                        {bundleTermPerks(term).map((perk) => <li key={perk} className="st-incl-plus">+ {perk==='확장 앱'?'확장 앱 · LDB 워커':perk}</li>)}
                                         {bundleTermNote(term) ? <li className="st-incl-note">{bundleTermNote(term)}</li> : null}
                                     </ul>
                                 ) : null}
