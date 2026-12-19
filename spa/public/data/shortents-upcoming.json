@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T19:52:30.966Z",
+ "builtAt": "2026-12-19T20:02:33.982Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,74 +8,8 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
- "candidates": [
-  {
-   "keyword": "토트넘",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-19T19:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이변은 없었다! 토트넘, 2연패 기록···학포 멀티골→리버풀 홈에서 스...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-19T19:50:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/144/0001155818"
-    },
-    {
-     "title": "'이럴 수가' 토트넘 또 졌다! 솔랑키 처참한 골 결정력→매디슨 동점골...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-19T19:33:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/445/0000499570"
-    },
-    {
-     "title": "[pl.review] '학포 멀티골' 리버풀, 결정력 부재에 신음하는 토트넘 2-1로...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-19T19:25:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000091633"
-    }
-   ]
-  },
-  {
-   "keyword": "이란 호르무즈 유조선 폭발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-19T18:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이란 혁명수비대 \"호르무즈서 하루 새 유조선 4척 폭발\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-19T19:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411757?sid=104"
-    },
-    {
-     "title": "이란 \"호르무즈서 규정 위반 유조선 하루 새 4척 폭발\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-19T18:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449303?sid=104"
-    },
-    {
-     "title": "이란 IRGC \"호르무즈서 하루 새 위법 행위 유조선 4척 폭발\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-19T18:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354541?sid=104"
-    }
-   ]
-  }
- ],
+ "measured": 17,
+ "candidates": [],
  "hitRate": {
   "days": 7,
   "flagged": 1212,
