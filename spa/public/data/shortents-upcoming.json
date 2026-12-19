@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T02:07:19.770Z",
+ "builtAt": "2026-12-19T02:17:33.163Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 48,
-   "recent20": 17,
-   "press": 42,
+   "articles90": 50,
+   "recent20": 11,
+   "press": 43,
    "firstArticleAt": "2026-12-19T01:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령, 방미 중 강금실·홍익표 임명…2기 외교·안보라인 출범",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-19T02:06:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=734484"
+     "title": "李 대통령, 미국서 외교ㆍ안보 인선 마무리…강금실ㆍ홍익표 임명 재가",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-19T02:16:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2662942"
     },
     {
-     "title": "李대통령, 강금실 국정원장·홍익표 통일장관 임명",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-19T02:06:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261219500059"
+     "title": "李 강금실·홍익표 임명 강행에 국힘 \"국민 비판 듣지도 않아\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-19T02:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006427966?sid=100"
     },
     {
-     "title": "李대통령, 강금실 국정원장·홍익표 통일부 장관 임명안 재가",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-19T02:04:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=20261219105738777324debea800_1"
+     "title": "이 대통령, 강금실 국정원장·홍익표 통일장관 임명 재가",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-19T02:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000371283?sid=100"
     }
    ]
   },
@@ -48,10 +48,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-19T00:47:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-19T00:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -72,6 +72,38 @@
      "press": "stoo.com",
      "publishedAt": "2026-12-19T01:14:00.000Z",
      "link": "http://www.stoo.com/article.php?aid=110447946720"
+    }
+   ]
+  },
+  {
+   "keyword": "가요대축제 무대 장악",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-19T00:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘할머니가 되어서’ 아이들 소연, 낭만 가득한 연말 무대 선사 (가요대...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-19T02:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331685"
+    },
+    {
+     "title": "이즈나, '가요대축제' 완벽 정복… 그림자 전사부터 뱀파이어까지 파격...",
+     "press": "stardailynews.co.kr",
+     "publishedAt": "2026-12-19T01:46:00.000Z",
+     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604789"
+    },
+    {
+     "title": "아이들 소연, 'KBS 가요대축제' 레트로 무대 장악…세대 초월한 낭만",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-19T00:56:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110447737868"
     }
    ]
   },
@@ -110,9 +142,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1299,
-  "matched": 651,
-  "avgLeadMin": 907,
+  "flagged": 1298,
+  "matched": 649,
+  "avgLeadMin": 910,
   "recent": [
    {
     "keyword": "엔비디아 수출통제 강화",
