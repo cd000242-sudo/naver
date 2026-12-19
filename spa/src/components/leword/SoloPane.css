@@ -29,3 +29,20 @@
 .solo-photos{grid-template-columns:repeat(2,minmax(0,1fr))}
 .solo-photos figure:first-child{grid-column:1/-1}
 }
+.solo-editor{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap;margin:12px 0 18px}
+.solo-editor button{color:var(--lw-accent-ink)}
+.solo-options{display:grid;gap:6px;margin:8px 0 12px}
+.solo-options button{display:grid;text-align:left;gap:3px;padding:10px 14px;line-height:1.5}
+.solo-options button[aria-pressed=true]{border-color:#10614e;box-shadow:inset 3px 0 #10614e;background:var(--lw-raised)}
+.solo-options button span{color:var(--lw-text-secondary);font-size:12px}
+.solo-options button strong{font-size:16px;font-weight:550}
+.solo-options button[aria-pressed=true] strong{font-size:clamp(18px,1.5vw,22px);font-weight:720;letter-spacing:-.035em}
+.solo-hook{padding:4px 0 0}
+.solo-hook h5,.solo-end h5{margin-top:10px;color:var(--lw-accent-ink)}
+.solo-hook>p{font-weight:580}
+.solo-flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px;margin:12px 0}
+.solo-flow div{font-size:14px;background:var(--lw-raised);padding:12px 14px;border-radius:10px}
+.solo-flow b{font-size:13px;color:var(--lw-text-secondary)}
+.solo-hook details{margin-top:8px;font-size:14px}
+.solo-hook summary{cursor:pointer;font-weight:620;padding:4px 0}
+.solo-end{padding:0 0 8px}

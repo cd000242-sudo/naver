@@ -1,3 +1,6 @@
+import {soloEpisode} from './soloEpisode';
+const threeVotes=soloEpisode.episode===284?soloEpisode.ideas.find(item=>item.id==='three'):undefined;
+
 /** A source title may select a reviewed scenario. Never splice arbitrary fragments into a hook. */
 export type HomeHook = { title:string; thumb:string; stop:string; reason:string; payoff:string };
 type Brief = {topic:string;reader:string;question:string;search:string;lead:string;visual:string;end:string};
@@ -16,10 +19,8 @@ const edits:Edit[]=[
      '같은 제품을 사지 않고도 집에 있는 옷으로 단체 사진에 남을 실루엣을 살리고 싶은 하객이 대상입니다.',
      '출처와 사용 권한이 확인된 당일 사진에서 벨트와 클러치백에 반복되는 검은색을 짚으세요. 직접 준비한 원피스에 벨트를 더하기 전후를 구분해 보여 주세요.',
      '대표 사진은 고현정의 얼굴과 허리의 검은 벨트, 두 손에 든 클러치가 한 프레임에 잡힌 실내 정면 컷을 확인하세요.'],
-    [/^나는솔로 35기 정숙$/, '화살표가 겹쳤을까?', '나는솔로 35기 정숙에게 첫인상 3표, 정숙의 선택은 누구였을까?',
-     '정숙을 선택한 사람과 정숙이 고른 사람이 같은지 한눈에 보고 싶은 시청자가 대상입니다.',
-     '방송에 나온 선택의 방향을 먼저 표시하세요. 양쪽 선택이 모두 확인될 때만 일치 여부를 답하고 인터뷰 발언과 실제 선택을 구별하세요.',
-     '정숙을 중심에 놓고 받은 표와 직접 고른 상대를 서로 다른 방향의 화살표로 그리세요. 확인 전에는 이름 칸을 비워 두세요.'],
+    ...(threeVotes?.hook?[[/^나는솔로 35기 정숙$/,threeVotes.thumb,threeVotes.title,threeVotes.reason,threeVotes.hook.payoff,
+     '정숙의 얼굴과 이름이 보이는 본방 소개 컷을 대표로 쓰고, 영식의 꽃이 향한 곳은 첫 문단에서 공개하세요.'] as Edit]:[]),
     [/FA 보상선수/, '내야 어디에 설까?', '홍창기 보상선수로 박민이 온다면, LG 내야 어디에 설까?',
      '단순한 이적설보다 어느 포지션에서 누구와 경쟁할지가 팬에게 더 구체적인 질문입니다.',
      '발행 직전 구단의 지명 공지를 대조하세요. 미정이라면 가정임을 밝히고 박민이 실제로 소화한 수비 위치와 LG의 자리별 출전 기록을 비교하세요. 지명이 끝났다면 가정형 제목을 교체하세요.',

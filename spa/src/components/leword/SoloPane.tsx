@@ -18,37 +18,66 @@ function Photo({shot,index}:{shot:SoloShot;index:number}){
     </figure>;
 }
 
-function CopyActions({board,item}:{board:SoloBoard;item:SoloPick}){
+function CopyActions({board,item,alternate}:{board:SoloBoard;item:SoloPick;alternate:boolean}){
+    const headline=alternate&&item.hook?item.hook.alternative:item.title;
     const [message,setMessage]=useState('');
     const [manual,setManual]=useState('');
     const seq=useRef(0);
     async function copy(title:boolean){
-        const text=title?item.title:soloText(board,item);
+        const text=title?headline:soloText(board,item,alternate);
         const request=++seq.current;
         setManual('');setMessage('');
         try{
             await navigator.clipboard.writeText(text);
-            if(seq.current===request)setMessage(title?'제목을 복사했습니다.':'작성 지시문과 사진 출처를 복사했습니다.');
+            if(seq.current===request)setMessage(title?'제목을 복사했습니다.':'지시문과 사진 출처를 복사했습니다.');
         }catch{
             if(seq.current===request){setMessage('아래 내용을 선택해 직접 복사하세요.');setManual(text);}
         }
     }
     return <>
         <div className="dt-actions">
-            <button type="button" className="dt-main" onClick={()=>copy(false)}>작성 지시문 복사</button>
-            <button type="button" onClick={()=>copy(true)}>제목만 복사</button>
-            <button type="button" aria-expanded={!!manual} onClick={()=>{setMessage('');setManual(manual?'':soloText(board,item));}}>{manual?'닫기':'지시문 미리보기'}</button>
+            <button type="button" className="dt-main" onClick={()=>copy(false)}>{item.hook?'작성 지시문 복사':'장면 확인용 지시문 복사'}</button>
+            {item.hook&&<button type="button" onClick={()=>copy(true)}>제목만 복사</button>}
+            <button type="button" aria-expanded={!!manual} onClick={()=>{setMessage('');setManual(manual?'':soloText(board,item,alternate));}}>{manual?'닫기':'지시문 미리보기'}</button>
         </div>
         <div role="status">{message}</div>
-        {manual&&<textarea readOnly rows={manual===item.title?2:10} value={manual} onFocus={e=>e.target.select()} aria-label="복사할 내용"/>}
+        {manual&&<textarea readOnly rows={manual===headline?2:10} value={manual} onFocus={e=>e.target.select()} aria-label="복사할 내용"/>}
+    </>;
+}
+
+function Headline({board,item}:{board:SoloBoard;item:SoloPick}){
+    const [alternate,setAlternate]=useState(false);
+    const {hook}=item;
+    return <>
+        <div className="dt-kicker">{hook?'홈판용 제목':'장면 확인용'}　/　{item.focus}</div>
+        {hook?<div className="solo-options" role="group" aria-label="복사할 제목 선택">
+            {[item.title,hook.alternative].map((text,i)=><button key={text} type="button"
+                aria-pressed={alternate===(i===1)} onClick={()=>setAlternate(i===1)}>
+                <span>{i?'다른 각도':'추천 제목'}</span>
+                <strong>{text}</strong>
+            </button>)}
+        </div>:<h4>{item.title}</h4>}
+        <p className="solo-seo"><b>검색용 제목</b>　{item.seo}</p>
+        <CopyActions key={String(alternate)} board={board} item={item} alternate={alternate}/>
+        {hook?<div className="solo-hook">
+            <h5>독자가 궁금해할 질문</h5>
+            <p>{hook.question}</p>
+            <div className="solo-flow">
+                <div><b>앞 장면</b><p>{hook.before}</p></div>
+                <div><b>이어진 장면</b><p>{hook.turn}</p></div>
+            </div>
+            <h5>첫 문단에서 줄 답</h5>
+            <p>{hook.payoff}</p>
+            <details><summary>첫 문단 예시 보기</summary><p>{item.lead}</p></details>
+        </div>:<p className="dt-note">장면의 앞뒤가 확인되면 제목을 작성하세요. 확인용 지시문에 본방 대화와 행동을 함께 붙여 넣으세요.</p>}
     </>;
 }
 
 function evidence(item:SoloPick){
     const {rises,proofs,channels}=item.signals;
     const rise=rises[0],rank=proofs[0];
-    return [rise?'관련 글 '+rise.label+' +'+rise.change:'',rank?'홈판 '+(rank.rank?rank.rank+'위':'기록'):'',
-        !rise&&!rank?(channels?'관련 블로그 '+channels+'곳':'방송 장면 추천'):''].filter(Boolean).join(' · ');
+    return [rise?(item.shared?'같은 글에서 ':'관련 글 ')+rise.label+' +'+rise.change:'',rank?'홈판 '+(rank.rank?rank.rank+'위':'기록'):'',
+        !rise&&!rank?(channels?'관련 블로그 '+channels+'곳':item.hook?'방송 장면 추천':'장면 확인용'):''].filter(Boolean).join(' · ');
 }
 
 type Props={board:SoloBoard;onAnalyze?:(keyword:string)=>void};
@@ -81,31 +110,35 @@ export function SoloPane({board,onAnalyze}:Props){
             {cast.slice(0,6).map(({name,signals})=><a key={name} href={signals.rises[0]?.url??signals.posts[0].url} {...external}
                 title={name+' 관련 글 한 건 열기'}>{name} <b>{signals.posts.length}건</b> ↗</a>)}
         </div>}
-        <p className="dt-note">관련 글에서 반응이 늘어난 소재를 먼저 보여드립니다. 한 글에 여러 이름이 나올 수 있습니다. 언급 건수는 득표수와 별개입니다.</p>
+        <p className="dt-note">반응이 늘어난 관련 글이 많은 소재를 먼저 보여드립니다. 한 글에 여러 장면이 나오면 같은 수치가 표시됩니다. 언급 건수는 득표수와 별개입니다.</p>
         {overview.rises.length>0&&<details className="solo-evidence">
             <summary>반응이 늘어난 글 {overview.rises.length}건 확인하기</summary>
             {overview.rises.map(r=><a key={r.url} href={r.url} {...external}>{r.title} ↗<br/>{riseText(r)}</a>)}
         </details>}
+        {board.episode===284&&<div className="solo-editor">
+            <button type="button" onClick={()=>open('ride')}>편집 추천 · 같은 차에 탄 정숙과 순자 보기 ↓</button>
+            <span className="dt-note">첫인상 결과를 아는 독자도 같은 사람을 고른 두 여자가 왜 다르게 느꼈는지 궁금해할 수 있습니다.</span>
+        </div>}
         <div className="dt-grid">
             <ol className="dt-list" ref={list} aria-label="방송 장면별 추천 제목">
                 {ideas.map((a,i)=><li key={a.id}><button type="button" aria-pressed={item.id===a.id} onClick={()=>open(a.id)}>
                     <span className="dt-num">{String(i+1).padStart(2,'0')}</span>
-                    <span><span className="dt-subject">{a.focus}</span><strong>{a.title}</strong><small>{evidence(a)}</small></span>
+                    <span><span className="dt-subject">{!a.hook&&'장면 확인용 · '}{a.focus}</span><strong>{a.title}</strong><small>{evidence(a)}</small></span>
                 </button></li>)}
             </ol>
             <div className="dt-detail" tabIndex={-1} ref={detail}>
-                <div className="dt-kicker">홈판용 제목　/　{item.focus}</div>
-                <h4>{item.title}</h4>
-                <p className="solo-seo"><b>검색용 제목</b>　{item.seo}</p>
-                <CopyActions key={item.id} board={board} item={item}/>
+                <Headline key={item.id} board={board} item={item}/>
                 <div className="dt-why">
-                    <b>왜 이 장면을 쓸까요?</b>
+                    <b>{item.hook?'이 장면을 고른 이유':'더 확인할 내용'}</b>
                     <p>{item.reason}</p>
-                    {rises.slice(0,2).map(r=><a key={r.url} href={r.url} {...external}>관련 글 한 건 · {riseText(r)} ↗</a>)}
+                    {item.facts?.map(f=><p key={f}>공식 회차 소개 · {f}</p>)}
+                    {item.shared&&<p className="dt-note">다른 소재와 같은 글의 반응입니다. 어떤 장면이 영향을 줬는지는 알 수 없습니다.</p>}
+                    {rises.slice(0,2).map(r=><a key={r.url} href={r.url} {...external}>{r.title} ↗<br/>{riseText(r)}</a>)}
                     {proofs.slice(0,2).map(p=><a key={p.url} href={p.url} {...external}>{p.day} 홈판 {p.rank?p.rank+'위':'기록'} · 원문 ↗</a>)}
                     {!rises.length&&!proofs.length&&<p className="dt-note">이 소재의 반응 증가나 홈판 순위는 확인되지 않았습니다.</p>}
                     {!rises.length&&!proofs.length&&posts.length>0&&<a href={posts[0].url} {...external}>관련 블로그 글 확인 ↗</a>}
-                    <a href={item.source} {...external}>{episode}회 내용 확인 ↗</a>
+                    <a href={item.source} {...external}>{episode}회 장면 자료 ↗</a>
+                    {board.url&&<a href={board.url} {...external}>SBS 공식 회차 보기 ↗</a>}
                 </div>
                 <h5>실제 사진 후보 · 썸네일 문구 “{item.thumb}”</h5>
                 <div className="solo-photos">{item.shots.map((shot,i)=><Photo key={shot.image} shot={shot} index={i}/>)}</div>
@@ -114,10 +147,12 @@ export function SoloPane({board,onAnalyze}:Props){
                     {item.moments.map(m=><a key={m.seconds} href={momentUrl(m)} {...external}><b>{offset(m)} ↗</b><span>{m.caption}</span></a>)}
                 </div>}
                 <p className="dt-note">사진을 누르면 크게 볼 수 있습니다. 게시 전 사진과 캡처의 이용 권한을 확인하세요.</p>
-                <h5>첫 문단 예시</h5>
-                <p>{item.lead}</p>
-                <h5>이 순서로 쓰세요</h5>
+                <h5>{item.hook?'이 순서로 쓰세요':'이 순서로 확인하세요'}</h5>
                 <ol>{item.steps.map(step=><li key={step}>{step}</li>)}</ol>
+                {item.hook&&<div className="solo-end">
+                    <h5>독자와 이야기할 질문</h5><p>{item.hook.discussion}</p>
+                    <h5>피할 해석</h5><p>{item.hook.avoid}</p>
+                </div>}
                 <p className="dt-note">예고는 본방과 구분하고, 사생활이나 현재 교제 여부는 추측하지 마세요.</p>
                 <div className="dt-actions">
                     {onAnalyze&&<button type="button" onClick={()=>onAnalyze('나는솔로 '+season+'기 '+item.terms.join(' '))}>키워드 분석</button>}

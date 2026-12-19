@@ -1,6 +1,7 @@
 import {existsSync,readFileSync,writeFileSync,renameSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {load} from 'cheerio';
+import {findVod,extractScenes} from './solo-synopsis.mjs';
 
 const source='https://w3.sbs.co.kr/search/main.do?collection=clip&headerType=&query=%EB%82%98%EB%8A%94+SOLO&sort=DATE';
 const path=fileURLToPath(new URL('../../spa/public/data/solo-clips.json',import.meta.url));
@@ -66,11 +67,8 @@ export function latestAired(html,prior,now){
  return {version:1,season,episode,day,checkedAt:new Date(now).toISOString(),clips};
 }
 
-export async function refreshSoloClips({file=path,now=Date.now(),request=fetch}={}){
- const prior=existsSync(file)?JSON.parse(readFileSync(file,'utf8')):null;
- const age=now-Date.parse(prior?.checkedAt);
- if(age>=0&&age<3600000)return;
- const response=await request(source,{redirect:'error',credentials:'omit',signal:AbortSignal.timeout(10000)});
+async function readHtml(request,url){
+ const response=await request(url,{redirect:'error',credentials:'omit',signal:AbortSignal.timeout(10000)});
  if(!response.ok||!/^text\/html(?:\s*;|$)/i.test(response.headers.get('content-type')||'')){
   await response.body?.cancel().catch(()=>{});
   throw new Error('SBS 공개 클립 응답 오류');
@@ -81,8 +79,33 @@ export async function refreshSoloClips({file=path,now=Date.now(),request=fetch}=
   if(size>limit)throw new Error('SBS 응답 크기 초과');
   parts.push(chunk);
  }
- const board=latestAired(Buffer.concat(parts).toString('utf8'),prior,now);
- if(!board)return;
+ return Buffer.concat(parts).toString('utf8');
+}
+
+async function synopsisFor(request,board,prior){
+ try{
+  const index=await readHtml(request,source.replace('collection=clip','collection=vod'));
+  const url=findVod(index,board);
+  if(url){
+   // The canonical page redirects server clients. Pin the official mobile host instead of following redirects.
+   const page=url.replace('https://programs.sbs.co.kr/','https://m.programs.sbs.co.kr/');
+   const scenes=extractScenes(await readHtml(request,page),board);
+   return scenes.length?{url,scenes}:undefined;
+  }
+ }catch{
+  console.warn('나는 솔로 회차 소개 확인 불가');
+ }
+ if(prior?.day===board.day&&prior.episode===board.episode&&prior.season===board.season)return prior.synopsis;
+}
+
+export async function refreshSoloClips({file=path,now=Date.now(),request=fetch}={}){
+ const prior=existsSync(file)?JSON.parse(readFileSync(file,'utf8')):null;
+ const age=now-Date.parse(prior?.checkedAt);
+ if(age>=0&&age<3600000)return;
+ const batch=latestAired(await readHtml(request,source),prior,now);
+ if(!batch)return;
+ const synopsis=await synopsisFor(request,batch,prior);
+ const board=synopsis?{...batch,synopsis}:batch;
  writeFileSync(file+'.tmp',JSON.stringify(board,null,1)+'\n');
  renameSync(file+'.tmp',file);
  console.log('나는 솔로 공식 클립',board.season+'기',board.episode+'회',board.clips.length+'건');

@@ -178,11 +178,13 @@ export default function DailyTen({mode,advisor,loadAdvisor,onAnalyze,onSoloSeaso
     const season=board?.ideas.length?board.season:null;
     useEffect(()=>{onSoloSeason?.(season);},[season,onSoloSeason]);
     const items=useMemo(()=>selectTen(index,advisor??local,now),[index,advisor,local,now]);
-    const count=solo&&board?board.ideas.length:items.length;
+    const count=solo&&board?board.ideas.filter(item=>item.hook).length:items.length;
+    const leads=solo&&board?board.ideas.length-count:0;
     const day=kstStamp(now).slice(0,10);
     return <section className="dt-board" aria-label="오늘 쓸 글">
         <div className="dt-top"><div><div className="dt-kicker">{day.replace(/-/g,'.')}　/　{mode==='feed'?'홈판 추천 소재와 제목':'네이버 추천 키워드'}</div>
-            <h3>{solo&&board?'나는 솔로 · 오늘 쓸 글':'오늘 쓸 글'}{count?' '+count+'개':''}</h3></div>
+            <h3>{solo&&board?'나는 솔로 · ':''}{count?'오늘 쓸 글 '+count+'개':leads?'공식 클립':'오늘 쓸 글'}</h3>
+            {leads>0&&<p className="dt-note">장면 확인용 {leads}개 · 본방에서 앞뒤 상황을 확인한 뒤 작성하세요.</p>}</div>
             <div className="dt-note">{index&&'자료 기준 '+kstStamp(Date.parse(index.generatedAt)).slice(5)+' KST'} <button type="button" onClick={()=>reload(n=>n+1)}>새로고침</button></div>
         </div>
         {board&&<div className="dt-controls"><div className="dt-tabs" role="group" aria-label="홈판 추천 카테고리">
