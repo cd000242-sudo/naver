@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T04:38:59.298Z",
+ "builtAt": "2026-12-19T04:49:02.882Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,82 +8,113 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 15,
  "candidates": [
   {
-   "keyword": "한미 정상회담 브리핑",
+   "keyword": "李대통령, 트럼프에 협의 가속 당부",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 36,
-   "recent20": 6,
-   "press": 27,
-   "firstArticleAt": "2026-12-19T03:12:00.000Z",
+   "articles90": 15,
+   "recent20": 5,
+   "press": 14,
+   "firstArticleAt": "2026-12-19T03:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[한미정상회담] 韓美 정상, 조선협력 공감대…李, 트럼프에 핵잠·원자...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-19T04:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003065275?sid=100"
+     "title": "李대통령, 트럼프에 핵잠·원자력 협의가속 당부…조선협력 공감",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-19T04:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621684?sid=100"
     },
     {
-     "title": "靑 '李, 핵잠·원자력 협의 가속 당부'…트럼프는 '무역적자·주한미군...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-19T04:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168300?sid=100"
+     "title": "핵잠·핵농축 협의 가속 요청한 李…트럼프는 또 무역적자·방위비 압박",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-19T04:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858602?sid=100"
     },
     {
-     "title": "한미 정상, 조선협력 전략적 파트너십 재확인…군함 건조 등 성과 속도",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-19T04:28:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157663"
+     "title": "[한미정상회담] 핵잠·원자력 안보 협상 가속화…美, 무역 적자·주한미...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-19T04:38:00.000Z",
+     "link": "https://www.ajunews.com/view/20261219133532271"
     }
    ]
   },
   {
-   "keyword": "텝스 개인정보 유출",
+   "keyword": "실바 2라운드 MVP",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-19T03:23:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "OK저축은행 러셀·GS칼텍스 실바 프로배구 2라운드 남녀 MVP",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-19T04:41:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/421/0009354297"
+    },
+    {
+     "title": "프로배구 2라운드 여자부 MVP, GS칼텍스 실바…남자부는 러셀",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-19T04:37:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/422/0000937928"
+    },
+    {
+     "title": "유독 2라운드에 강한 러셀, 여전히 강한 실바…나란히 2라운드 MVP",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-19T04:35:00.000Z",
+     "link": "https://m.sports.naver.com/volleyball/article/241/0003547481"
+    }
+   ]
+  },
+  {
+   "keyword": "지방이전 한은에 이전",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 5,
-   "press": 17,
-   "firstArticleAt": "2026-12-19T03:09:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-19T03:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "영어시험 텝스 회원 개인정보 유출…시험 접수 연장",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-19T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937927?sid=102"
+     "title": "李대통령, 한은 반발에 \"지방 이전 불가피…국가정책 협조\" 요망",
+     "press": "newsfc.co.kr",
+     "publishedAt": "2026-12-19T04:34:00.000Z",
+     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83303"
     },
     {
-     "title": "서울대 텝스 홈페이지 개인정보 유출… 정기시험 접수 27일까지 연장",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-19T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972432?sid=102"
+     "title": "한은 부총재보 \"가장 효율적인 곳은 서울\"…이전 우려",
+     "press": "mbnmoney.mbn.co.kr",
+     "publishedAt": "2026-12-19T04:26:00.000Z",
+     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005987561"
     },
     {
-     "title": "서울대 텝스 해킹 피해…회원 개인정보 6종 유출에 홈페이지 운영 중단",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-19T04:36:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853216"
+     "title": "“스탈린이나 할 법한 일”…李 ‘한은 지방 이전’ 강행 방침에 野 반...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-19T04:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004694571?sid=100"
     }
    ]
   },
   {
    "keyword": "대구에서 행진하는 장동혁",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-19T03:09:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-19T03:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,77 +139,107 @@
    ]
   },
   {
-   "keyword": "지방이전 한은에 이전",
+   "keyword": "대전 숙박시설 화재 중상",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-19T03:13:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-19T03:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 한은에 \"지방이전 협조해야…정책독립, 예외근거 아냐\"",
-     "press": "newsfc.co.kr",
-     "publishedAt": "2026-12-19T04:34:00.000Z",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83303"
-    },
-    {
-     "title": "한은 부총재보 \"가장 효율적인 곳은 서울\"…이전 우려",
-     "press": "mbnmoney.mbn.co.kr",
-     "publishedAt": "2026-12-19T04:26:00.000Z",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005987561"
-    },
-    {
-     "title": "“스탈린이나 할 법한 일”…李 ‘한은 지방 이전’ 강행 방침에 野 반...",
-     "press": "sedaily.com",
+     "title": "대전 대덕구 숙박시설 불..1명 심정지·5명 중상",
+     "press": "joongdo.co.kr",
      "publishedAt": "2026-12-19T04:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004694571?sid=100"
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261219010006710"
+    },
+    {
+     "title": "대전 숙박시설 화재 7명 인명피해…6층 건물 스프링클러 설치 여부는",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-19T04:18:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304813"
+    },
+    {
+     "title": "대전 숙박업소 화재...심정지 등 6명 중상·1명 경상",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-19T04:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449116?sid=102"
     }
    ]
   },
   {
-   "keyword": "李대통령, 트럼프에 협의 가속 당부",
+   "keyword": "딸기",
    "sources": [
-    "signal.bz",
-    "nate"
+    "google"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-19T03:18:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-19T03:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[한미정상회담] 韓美 정상, 조선협력 공감대…李, 트럼프에 핵잠·원자...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-19T04:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003065275?sid=100"
+     "title": "논산 달군 송년콘서트… 2027 논산세계딸기산업엑스포 기대감 폭발",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-19T04:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000195970?sid=102"
     },
     {
-     "title": "靑 '李, 핵잠·원자력 협의 가속 당부'…트럼프는 '무역적자·주한미군...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-19T04:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168300?sid=100"
+     "title": "\"가격 제안받습니다\" 5만원짜리 성심당 딸기시루가 20만원?…구매대행 ...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-19T03:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858598?sid=103"
     },
     {
-     "title": "'핵잠·북미대화' 띄운 李대통령…트럼프, 무역적자 해소로 맞불",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-19T04:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144718?sid=100"
+     "title": "“정말 이상하네”…딸기값 4만원→1만원 ‘뚝’ 떨어졌는데 호텔 뷔페...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-19T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004694568?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "한·미 정상회담 결과 브리핑",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-19T03:27:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[한미정상회담] 핵잠·원자력 안보 협상 가속화…美, 무역 적자·주한미...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-19T04:38:00.000Z",
+     "link": "https://www.ajunews.com/view/20261219133532271"
+    },
+    {
+     "title": "위성락 안보실장, 한ㆍ미 정상회담 결과 브리핑",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-19T03:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016509013?sid=100"
+    },
+    {
+     "title": "한ㆍ미 정상회담 결과 브리핑 하는 위성락 국가안보실장",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-19T03:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016509012?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1293,
-  "matched": 645,
-  "avgLeadMin": 919,
+  "flagged": 1294,
+  "matched": 644,
+  "avgLeadMin": 920,
   "recent": [
    {
     "keyword": "달러",
