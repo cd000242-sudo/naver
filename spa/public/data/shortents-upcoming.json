@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T23:03:40.945Z",
+ "builtAt": "2026-12-19T23:13:44.100Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "굿파트너 2",
@@ -17,7 +17,7 @@
     "nate"
    ],
    "articles90": 11,
-   "recent20": 9,
+   "recent20": 5,
    "press": 11,
    "firstArticleAt": "2026-12-19T22:03:00.000Z",
    "exclusive": false,
@@ -36,10 +36,42 @@
      "link": "https://m.entertain.naver.com/article/311/0002091443"
     },
     {
-     "title": "장나라, '사 기결혼' 당한 미혼모 지켰다..최고 시청률 17.9% [굿파트너2...",
+     "title": "장나라, '사기결혼' 당한 미혼모 지켰다..최고 시청률 17.9% [굿파트너2]",
      "press": "starnewskorea.com",
      "publishedAt": "2026-12-19T22:59:00.000Z",
      "link": "https://m.entertain.naver.com/article/108/0003496486"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 주한미군 철수",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-19T21:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“900억 달러 적자” 6번 말했다…트럼프가 보낸 불길한 사인 셋",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-19T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573792?sid=104"
+    },
+    {
+     "title": "\"북미 회담 준비 불분명\"...트럼프, G20 사진에 한국 넣고 일본 빼고",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-19T22:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449334?sid=104"
+    },
+    {
+     "title": "李·트럼프 마러라고 회담 성적표…핵잠·조선 '실익'과 대미 '청구서' ...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-19T22:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168350?sid=100"
     }
    ]
   },
@@ -49,7 +81,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-19T21:48:00.000Z",
    "exclusive": false,
@@ -72,70 +104,6 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-19T22:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001411768?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프 주한미군 철수",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-19T21:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"북미 회담 준비 불분명\"...트럼프, G20 사진에 한국 넣고 일본 빼고",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-19T22:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449334?sid=104"
-    },
-    {
-     "title": "李·트럼프 마러라고 회담 성적표…핵잠·조선 '실익'과 대미 '청구서' ...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-19T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168350?sid=100"
-    },
-    {
-     "title": "트럼프, 주한미군 철수 거론하며 ‘적자 해소’ 압박",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-19T22:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012316753?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이상민 이혜영 빚 공방",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-19T21:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이혜영·이상민, 40억 빚 공방 마침표→하정우·차정원 결혼 [주간연예...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-19T23:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331737"
-    },
-    {
-     "title": "이상민, 이혜영과 40억 빚 공방 벌이더니…녹화 중 갑자기 코피 (아형)[...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-19T22:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002091439"
-    },
-    {
-     "title": "사과 받았지만 어딘가 찜찜..이상민·이혜영, 상처만 남은 '40억 빚' 공방...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-19T22:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003496482"
     }
    ]
   }
