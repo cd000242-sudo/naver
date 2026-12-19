@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T22:23:27.295Z",
+ "builtAt": "2026-12-19T22:33:30.499Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "트럼프 주한미군 철수",
+   "keyword": "세르비아 폭발 러시아 배후",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-19T21:00:00.000Z",
-   "exclusive": true,
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-19T21:48:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李·트럼프 마러라고 회담 성적표…핵잠·조선 '실익'과 대미 '청구서' ...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-19T22:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168350?sid=100"
+     "title": "\"미국 정보당국, 세르비아 폭발 배후로 러시아 군정보국 지목\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-19T22:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411768?sid=104"
     },
     {
-     "title": "트럼프, 주한미군 철수 거론하며 ‘적자 해소’ 압박",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-19T22:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012316753?sid=100"
+     "title": "\"美 정보당국, 세르비아 폭발 배후로 러시아 군정보국 지목\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-19T22:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016509381?sid=104"
     },
     {
-     "title": "[뉴스분석] 한·미 간 현안으로 등장한 '무역 적자'...트럼프, 韓 추가 ...",
-     "press": "newspim.com",
+     "title": "\"세르비아 대폭발 배후는 러시아\"...유럽으로 번지는 '그림자전쟁'",
+     "press": "ytn.co.kr",
      "publishedAt": "2026-12-19T21:48:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261219000137"
+     "link": "https://n.news.naver.com/mnews/article/052/0002449327?sid=104"
     }
    ]
   }
@@ -46,9 +46,21 @@
  "hitRate": {
   "days": 7,
   "flagged": 1207,
-  "matched": 597,
-  "avgLeadMin": 934,
+  "matched": 599,
+  "avgLeadMin": 936,
   "recent": [
+   {
+    "keyword": "산타",
+    "hitKeyword": "코스피 산타랠리 전망",
+    "hitAt": "2026-12-20T07:30:00+09:00",
+    "leadMin": 2677
+   },
+   {
+    "keyword": "트럼프 주한미군 철수",
+    "hitKeyword": "트럼프 주한미군 철수 압박",
+    "hitAt": "2026-12-20T07:30:00+09:00",
+    "leadMin": 449
+   },
    {
     "keyword": "국제유가 유조선 피격 급등",
     "hitKeyword": "호르무즈 유조선 폭발 주장",
@@ -96,18 +108,6 @@
     "hitKeyword": "경찰 선배 추행 실형",
     "hitAt": "2026-12-19T21:00:00+09:00",
     "leadMin": 2238
-   },
-   {
-    "keyword": "일본 지진",
-    "hitKeyword": "일본 홋카이도 지진",
-    "hitAt": "2026-12-19T18:30:00+09:00",
-    "leadMin": 1098
-   },
-   {
-    "keyword": "30대 여경 강제추행 징역 3년",
-    "hitKeyword": "여경 강제추행 항소심",
-    "hitAt": "2026-12-19T18:00:00+09:00",
-    "leadMin": 443
    }
   ]
  }
