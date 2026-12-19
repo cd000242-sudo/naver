@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T03:58:26.699Z",
+ "builtAt": "2026-12-19T04:08:29.740Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,133 +8,197 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "강금실 국정원장 홍익표",
+   "keyword": "트럼프 주한미군 철수",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 30,
+   "recent20": 4,
+   "press": 28,
+   "firstArticleAt": "2026-12-19T02:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美언론 \"주한미군 철수 위협 더 노골적\"…트럼프 '청구서' 논란",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-19T04:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014393953?sid=104"
+    },
+    {
+     "title": "美 중간선거 패배에도 '철군 카드' 꺼낸 트럼프…\"관세 협박 한계에 노...",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-19T04:00:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907403"
+    },
+    {
+     "title": "트럼프 \"적자지속땐 미군 철수\"...李대통령 \"한국 스스로 방어\"",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-19T03:52:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95772"
+    }
+   ]
+  },
+  {
+   "keyword": "이 대통령 핵잠 원자력 협의",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 31,
+   "recent20": 9,
+   "press": 27,
+   "firstArticleAt": "2026-12-19T03:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "韓美 정상, 무역적자 해소 지속 협의키로…美, 주한미군 주둔 비용도 제...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-19T04:02:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450463"
+    },
+    {
+     "title": "한미, 군함 건조 협력 강화…이 대통령, 핵잠·원자력 후속 협의 요청",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-19T04:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001168510?sid=100"
+    },
+    {
+     "title": "靑 “李대통령, 트럼프에 핵잠·원자력 협의 가속화 당부”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-19T04:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003710477?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "장동혁 대구 행진",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 36,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-19T02:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 장동혁, '헌법 103조' 조끼 입고 대구 청년 도보행진 동참",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-19T03:58:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369261"
+    },
+    {
+     "title": "대구서 국회까지 360km 걷는다…TK 청년들 ‘대법원장 탄핵 반대’ 행진",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-19T03:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003710476?sid=100"
+    },
+    {
+     "title": "장동혁은 대구, 한동훈은 여의도…'당게' 갈등 속 '조희대 탄핵 반대' 각...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-19T03:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144716?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "강금실 홍익표 임명 재가",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 4,
+   "press": 13,
+   "firstArticleAt": "2026-12-19T02:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "野 “李, 순방 중 문제 인사 5명째 기습 임명…민의 안중에 없어”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-19T04:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573748?sid=100"
+    },
+    {
+     "title": "국민의힘 “이 대통령, 순방 중 ‘문제투성이’ 장관 줄줄이 임명…민심...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-19T04:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012316613?sid=100"
+    },
+    {
+     "title": "국힘, 李 ‘강금실·홍익표 임명’에 “국민 비판에도 일방통행”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-19T04:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771004?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "텝스 개인정보 유출",
    "sources": [
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 0,
+   "recent20": 1,
    "press": 12,
-   "firstArticleAt": "2026-12-19T02:30:00.000Z",
+   "firstArticleAt": "2026-12-19T02:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
+     "title": "텝스(TEPS), 개인정보 유출로 홈페이지 폐쇄…내부 관리 고유번호도 유...",
      "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-19T03:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411674?sid=100"
+     "publishedAt": "2026-12-19T03:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411681?sid=102"
     },
     {
-     "title": "강금실 국정원장·홍익표 통일부 장관 임명",
-     "press": "incheonilbo.com",
-     "publishedAt": "2026-12-19T03:16:00.000Z",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339769"
+     "title": "서울대 텝스 개인정보 유출…홈페이지 일시 폐쇄, 시험 접수 연장",
+     "press": "donga.com",
+     "publishedAt": "2026-12-19T03:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771003?sid=102"
     },
     {
-     "title": "李대통령, 방미 중 강금실 국정원장·홍익표 통일장관 임명 재가",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-19T03:10:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450458"
+     "title": "텝스 홈페이지 해킹, 생년월일·전화번호 등 유출…임시 폐쇄",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-19T03:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005367604?sid=102"
     }
    ]
   },
   {
-   "keyword": "아이브 앙코르 3회차 매진",
+   "keyword": "딸기",
    "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-19T02:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아이브, 1월 월드 투어 앙코르 3회차 전석 매진",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-19T02:54:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612190108"
-    },
-    {
-     "title": "아이브, 월드투어 앙코르 3회차 전석 매진..막강한 파워 증명",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-19T02:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003496413"
-    },
-    {
-     "title": "또 다 팔렸다…아이브, 월드투어 앙코르 3회차 전석 매진",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-19T02:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003547476"
-    }
-   ]
-  },
-  {
-   "keyword": "전작권 전환 협의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-19T02:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[한미정상회담] 트럼프 '주한미군 철수' 공개 언급, 전작권 전환 협상 변...",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-19T03:20:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=568846"
-    },
-    {
-     "title": "트럼프, 한미정상회담서 ‘주한미군 철수’ 공개언급 왜?…韓, 전작권 ...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-19T03:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841197?sid=100"
-    },
-    {
-     "title": "한미 정상회담서 전작권·주한미군 논의…트럼프, 철수 가능성 언급",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-19T02:34:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125914"
-    }
-   ]
-  },
-  {
-   "keyword": "김상환 헌재소장 인사말",
-   "sources": [
-    "signal.bz"
+    "google"
    ],
    "articles90": 4,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-19T02:32:00.000Z",
+   "firstArticleAt": "2026-12-19T02:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김상환 헌재소장, 청소년 토크콘서트서 인사말…헌법은 민주공화국 떠받...",
-     "press": "jemin.com",
+     "title": "4만9000원 성심당 딸기시루가 19만9000원?…크리스마스 앞두고 구매대행...",
+     "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-19T03:50:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853203"
+     "link": "https://n.news.naver.com/mnews/article/277/0005858598?sid=103"
     },
     {
-     "title": "청소년들 만난 김상환 헌재소장 \"주춧돌인 헌법 흔들리면 모든 것 흔들...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-19T02:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000563394?sid=102"
+     "title": "“정말 이상하네”…딸기값 4만원→1만원 ‘뚝’ 떨어졌는데 호텔 뷔페...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-19T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004694568?sid=101"
     },
     {
-     "title": "김상환 헌재소장 토크콘서트 인사말",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-19T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014393843?sid=102"
+     "title": "나주 일조량 60% 급감…세지멜론·딸기 농가 피해 확산",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-19T03:36:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572301"
     }
    ]
   },
@@ -145,7 +209,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-19T02:52:00.000Z",
    "exclusive": false,
@@ -174,10 +238,34 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1296,
-  "matched": 647,
-  "avgLeadMin": 918,
+  "flagged": 1293,
+  "matched": 648,
+  "avgLeadMin": 916,
   "recent": [
+   {
+    "keyword": "달러",
+    "hitKeyword": "앤트로픽 2조달러 돌파",
+    "hitAt": "2026-12-19T13:00:00+09:00",
+    "leadMin": 8496
+   },
+   {
+    "keyword": "김민 아버지 마지막 눈물",
+    "hitKeyword": "정숙 아버지 섬망 걱정",
+    "hitAt": "2026-12-19T13:00:00+09:00",
+    "leadMin": 396
+   },
+   {
+    "keyword": "김민, 아버지 생각에 눈물",
+    "hitKeyword": "정숙 아버지 섬망 걱정",
+    "hitAt": "2026-12-19T13:00:00+09:00",
+    "leadMin": 355
+   },
+   {
+    "keyword": "나 혼자 산다 김민 아버지 그리움",
+    "hitKeyword": "정숙 아버지 섬망 걱정",
+    "hitAt": "2026-12-19T13:00:00+09:00",
+    "leadMin": 154
+   },
    {
     "keyword": "시장",
     "hitKeyword": "내년 코인 시장 전망",
@@ -213,30 +301,6 @@
     "hitKeyword": "김민재 최고 평점",
     "hitAt": "2026-12-19T12:00:00+09:00",
     "leadMin": 114
-   },
-   {
-    "keyword": "김민재 뮌헨, 브레멘 2-0 승리",
-    "hitKeyword": "김민재 최고 평점",
-    "hitAt": "2026-12-19T12:00:00+09:00",
-    "leadMin": 22
-   },
-   {
-    "keyword": "가요대축제 무대 장악",
-    "hitKeyword": "김재중 가요대축제 출연",
-    "hitAt": "2026-12-19T11:30:00+09:00",
-    "leadMin": 12
-   },
-   {
-    "keyword": "엔비디아 수출통제 강화",
-    "hitKeyword": "이창섭 엔비디아 매수",
-    "hitAt": "2026-12-19T11:00:00+09:00",
-    "leadMin": 446
-   },
-   {
-    "keyword": "대전 화재 인명구조 최선",
-    "hitKeyword": "대전 숙박시설 화재",
-    "hitAt": "2026-12-19T11:00:00+09:00",
-    "leadMin": 3
    }
   ]
  }
