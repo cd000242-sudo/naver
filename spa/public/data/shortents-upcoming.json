@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T16:41:32.315Z",
+ "builtAt": "2026-12-19T16:51:36.143Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "엄지성",
@@ -16,13 +16,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-19T15:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"미쳤다!\" 국가대표 윙어 엄지성 2연속 득점포…6골-4도움 '두 자릿수 공...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-19T16:47:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/076/0004476591"
+    },
     {
      "title": "'2경기 연속골' 엄지성, 프레스턴전 선제골…스완지 1-1 무승부",
      "press": "jemin.com",
@@ -34,12 +40,6 @@
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-19T15:39:00.000Z",
      "link": "https://m.sports.naver.com/kfootball/article/025/0003573774"
-    },
-    {
-     "title": "'韓 EPL 16호' 꿈 아니다! 엄지성 또 터졌다…2G 연속골→新 감독 부임 ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-19T15:31:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/311/0002091403"
     }
    ]
   }
