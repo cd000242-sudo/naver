@@ -400,9 +400,15 @@ ${source.customPrompt.trim()}
 `;
 }
 
-function buildPrimaryKeywordBlock(primaryKeyword: string): string {
+function buildPrimaryKeywordBlock(primaryKeyword: string, homefeed = false): string {
   if (!primaryKeyword) return '';
   const processed = preprocessLongKeyword(primaryKeyword);
+  if (homefeed) {
+    return `🔑 메인 키워드: "${processed.coreKeyword}"
+   → 사용자가 제목이나 앞배치를 지정하면 그대로 따른다. 그 외에는 주인공·프로그램·기수 등 식별어를 남기고 검색어에서 묻는 말은 실제 답으로 바꾼다.
+   → 예컨대 직업을 찾는 글은 확인된 직업명으로 검색 의도를 충족한다. 제목에 '직업'까지 붙여 두 번 말하지 않는다. 후보마다 다른 한 장면을 고르고, 서로 무관한 두 사실을 '과/와'로 묶은 제목은 버린다.
+   → 확인하지 못한 답을 추정하지 않는다. 소제목은 서로 다른 장면으로 쓴다.`;
+  }
   if (processed.isLong) {
     return `🔑 메인 키워드: "${processed.coreKeyword}"
    → 제목에서 주제가 분명하게 보이는 자연스러운 위치에 1회 사용
@@ -536,7 +542,7 @@ ${buildPreviousTitlesBlock(source, contentMode)}${contentMode === 'business' ? b
 ══════════════════════════════════════════
 ${title ? `📌 원본 제목 참고: "${title}"
    → 핵심 주제와 사실 범위를 유지하면서 독자가 얻을 답·판단 기준이 보이는 제목으로 다듬는다.
-` : ''}${buildPrimaryKeywordBlock(primaryKeyword)}
+` : ''}${buildPrimaryKeywordBlock(primaryKeyword, isHomefeed)}
 ${subKeywords ? `🔖 서브 키워드: ${annotateSearchOnlyCompounds(subKeywords)}
    → 독자의 실제 하위 질문을 설명할 때만 자연스럽게 사용
    → 도입부·결론부·소제목에 횟수를 맞춰 넣지 말 것` : ''}
@@ -579,10 +585,12 @@ ${rawText}
 
 ══════════════════════════════════════════
 ⚠️ [최종 강제 조건 — 위반 시 0점]
-══════════════════════════════════════════${requestedLength ? buildRequestedLengthContract(requestedLength) : minChars && minChars > 0 ? `
+══════════════════════════════════════════${requestedLength ? buildRequestedLengthContract(requestedLength) : isHomefeed ? `
+1. 자료가 충분하면 본문 1,200~1,500자 안팎으로 쓴다. 800자에 못 미치면 원자료에 빠뜨린 말과 행동, 장면이 바뀌는 순간, 앞뒤의 변화가 있는지 찾아 보강한다. 충분한 근거가 없으면 짧게 끝내며, 같은 사실을 바꿔 말하거나 추측으로 늘리지 않는다.
+   인물 기사라면 인터뷰의 질문과 발언은 한 대목에 두고, 그 뒤에 벌어진 행동과 상대 반응, 이후 달라진 점을 장면별로 이어간다. 소제목과 무관한 내용은 알맞은 문단으로 옮긴다.` : minChars && minChars > 0 ? `
 1. 분량은 목표가 아니라 결과다(seo R0-5). 채워야 할 글자수는 없다 — 약속한 질문에 근거를 갖고 답했으면 거기서 끝낸다.
    같은 말을 반복하거나 배경 설명을 붙여 늘리지 말고, 답이 남아 있는데 멈추지도 마라.` : ''}
-2. 메인 주제는 제목에 자연스럽게 1회 포함하고, 소제목·서론·결론에 강제로 반복하지 않는다.
+2. ${isHomefeed ? '지정 제목이 없으면 검색어를 그대로 붙이지 말고 누가 무슨 일을 했는지 한 문장으로 쓴다. 도입 뒤에는 새로운 사실로만 전개한다.' : '메인 주제는 제목에 자연스럽게 1회 포함하고, 소제목·서론·결론에 강제로 반복하지 않는다.'}
 3. 위 [필수 키워드 정보]의 모든 규칙을 한 줄도 어기지 말 것
 4. 출력은 오직 JSON 객체 하나만. JSON 밖에 설명·코드펜스(\`\`\`)를 붙이지 말 것. ${isHomefeed ? 'JSON 문자열 값 안에도 표·리스트는 쓰지 않는다(위 홈판 블록 규칙 그대로다).' : 'JSON 문자열 값 안의 마크다운 표·리스트는 허용이며 위 표 규칙은 그대로 유효하다.'}
 5. JSON은 반드시 { 로 시작하고 } 로 끝나야 함.

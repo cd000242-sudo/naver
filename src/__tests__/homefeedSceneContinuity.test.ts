@@ -3,6 +3,7 @@ import { buildBlueprintPrompt } from '../content/blueprint/buildBlueprintPrompt'
 import { HOMEFEED_R16_BODY_FINAL_BLOCK } from '../content/homefeedR16Rules';
 import { sampleVoiceProfile } from '../contentVoiceProfile';
 import { renderBlueprintMaterial } from '../content/blueprint/renderBlueprintMaterial';
+import { buildContentJsonOutputFormat } from '../contentJsonPromptFormat';
 
 const input = {
   mode: 'homefeed', keyword: '나솔 35기 직업',
@@ -10,6 +11,17 @@ const input = {
 };
 
 describe('홈판 인물 기사 구성과 문장 반복 방지', () => {
+  it('uses the actual answer in homefeed titles and retains SEO and explicit length preferences', () => {
+    const format = (mode: 'homefeed' | 'seo', customPrompt = '') => buildContentJsonOutputFormat({
+      contentMode: mode, mode, source: { customPrompt, rawText: input.material } as never,
+      title: input.keyword, rawText: input.material, primaryKeyword: input.keyword, subKeywords: '', minChars: 2000,
+    });
+    expect(format('homefeed')).toContain('직업명으로 검색 의도를');
+    expect(format('homefeed')).not.toMatch(/자연스러운 위치에 1회 사용|채워야 할 글자수는 없다/);
+    expect(format('homefeed')).toContain('장면이 바뀌는 순간');
+    expect(format('homefeed', '본문 1500자 이상')).toContain('사용자가 본문 분량을 직접 지정했다');
+    expect(format('seo')).toContain('자연스러운 위치에 1회 사용');
+  });
   it('separates the opening answer from the subsequent scene and the ending', () => {
     const plan = { angle: '주인공의 직업과 첫인상은?', readerSituation: '', quotes: [], facts: [], skeleton: [], offTopic: [] };
     const guidance = renderBlueprintMaterial(plan, { mode: 'homefeed' });
