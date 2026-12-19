@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T22:33:30.499Z",
+ "builtAt": "2026-12-19T22:43:33.901Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "세르비아 폭발 러시아 배후",
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-19T21:48:00.000Z",
    "exclusive": false,
@@ -41,13 +41,45 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002449327?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "이혜영 40억 공방!",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-19T21:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이상민, 이혜영과 40억 빚 공방 벌이더니…녹화 중 갑자기 코피 (아형)[...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-19T22:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002091439"
+    },
+    {
+     "title": "사과 받았지만 어딘가 찜찜..이상민·이혜영, 상처만 남은 '40억 빚' 공방...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-19T22:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003496482"
+    },
+    {
+     "title": "이혜영·이상민 40억원 빚 공방에…유튜브 100만회 터졌다",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-19T21:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014394301"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1207,
-  "matched": 599,
-  "avgLeadMin": 936,
+  "matched": 598,
+  "avgLeadMin": 938,
   "recent": [
    {
     "keyword": "산타",
