@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T03:38:20.218Z",
+ "builtAt": "2026-12-19T03:48:23.664Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "대구 행진 장동혁",
+   "keyword": "장동혁 대구 행진",
    "sources": [
     "nate"
    ],
-   "articles90": 45,
-   "recent20": 4,
-   "press": 21,
-   "firstArticleAt": "2026-12-19T02:12:00.000Z",
+   "articles90": 43,
+   "recent20": 2,
+   "press": 20,
+   "firstArticleAt": "2026-12-19T02:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대구서 국회까지 360㎞ '탄핵 반대' 행진…장동혁도 출발 동행",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-19T03:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001046746?sid=102"
+    },
     {
      "title": "[속보] 대구서 ‘曺탄핵 규탄 국토대장정’ 출발...장동혁 참석",
      "press": "cjb.co.kr",
@@ -33,28 +39,27 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-19T03:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000937906?sid=102"
-    },
-    {
-     "title": "대구서 ‘대법원장 탄핵 반대’ 국토대장정 돌입…국회까지 열흘간 360㎞",
-     "press": "yeongnam.com",
-     "publishedAt": "2026-12-19T03:26:00.000Z",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261219029227646"
     }
    ]
   },
   {
-   "keyword": "강금실 국정원장 홍익표",
+   "keyword": "강금실 홍익표 임명 재가",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-19T02:10:00.000Z",
+   "articles90": 15,
+   "recent20": 2,
+   "press": 15,
+   "firstArticleAt": "2026-12-19T02:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李 대통령, 美 순방 중 '강금실·홍익표' 임명 재가",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-19T03:36:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369260"
+    },
     {
      "title": "이 대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
      "press": "news.sbs.co.kr",
@@ -66,12 +71,6 @@
      "press": "incheonilbo.com",
      "publishedAt": "2026-12-19T03:16:00.000Z",
      "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339769"
-    },
-    {
-     "title": "李대통령, 방미 중 강금실 국정원장·홍익표 통일장관 임명 재가",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-19T03:10:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450458"
     }
    ]
   },
@@ -81,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-19T02:20:00.000Z",
    "exclusive": false,
@@ -108,82 +107,24 @@
    ]
   },
   {
-   "keyword": "아이브 앙코르 매진",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-19T02:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "아이브, 1월 월드 투어 앙코르 3회차 전석 매진",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-19T02:54:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612190108"
-    },
-    {
-     "title": "아이브, 월드투어 앙코르 3회차 전석 매진..막강한 파워 증명",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-19T02:53:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003496413"
-    },
-    {
-     "title": "시작도 매진, 끝도 매진···아이브 월드 투어 앙코르 완판",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-19T02:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001155777"
-    }
-   ]
-  },
-  {
-   "keyword": "미중 무역휴전 연장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-19T02:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프, 美中무역휴전 질문에 \"내가 몇가지 요구…지켜보자\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-19T03:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014393921?sid=104"
-    },
-    {
-     "title": "미중 무역휴전 연장에 조건 내건 트럼프…AI 칩 규제 완화도 시사",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-19T02:42:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2662944"
-    },
-    {
-     "title": "트럼프, 미중 무역휴전 연장 여부에 \"중국에 몇 가지 요구\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-19T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411665?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "공무원",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-19T02:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "인천소방학교, 신임 소방공무원 138명 배출",
+     "press": "incheonin.com",
+     "publishedAt": "2026-12-19T03:46:00.000Z",
+     "link": "http://www.incheonin.com/news/articleView.html?idxno=123164"
+    },
     {
      "title": "부산공무원불자회, 임경모 실장 11대 회장 취임",
      "press": "hyunbulnews.com",
@@ -195,20 +136,13 @@
      "press": "kukinews.com",
      "publishedAt": "2026-12-19T02:52:00.000Z",
      "link": "https://www.kukinews.com/article/view/kuk202612190013?mtm_campaign=naver"
-    },
-    {
-     "title": "미성년자 성추행 혐의로 직위해제됐던 서울시 공무원 ‘무혐의’",
-     "press": "segye.com",
-     "publishedAt": "2026-12-19T02:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184267?sid=102"
     }
    ]
   },
   {
    "keyword": "김상환 헌재소장 인사말",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
@@ -227,7 +161,7 @@
      "title": "김상환 헌재소장 토크콘서트 인사말",
      "press": "newsis.com",
      "publishedAt": "2026-12-19T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014393851?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/003/0014393847?sid=102"
     },
     {
      "title": "인사말 하는 김상환 헌재소장",
@@ -240,7 +174,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1294,
+  "flagged": 1296,
   "matched": 648,
   "avgLeadMin": 917,
   "recent": [
