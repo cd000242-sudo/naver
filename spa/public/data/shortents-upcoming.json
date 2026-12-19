@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T05:19:12.742Z",
+ "builtAt": "2026-12-19T05:29:15.959Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 18,
  "candidates": [
   {
+   "keyword": "트럼프에 핵잠 협조 당부",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 35,
+   "recent20": 4,
+   "press": 32,
+   "firstArticleAt": "2026-12-19T04:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[한미정상회담] 내년 초 핵잠 실무협의 재개 추진…靑 \"양자협정도 필요...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-19T05:28:00.000Z",
+     "link": "https://www.ajunews.com/view/20261219142411320"
+    },
+    {
+     "title": "이 대통령 “핵잠·원자력 협의 가속” 트럼프 “무역적자 협력”",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-19T05:14:00.000Z",
+     "link": "https://www.naeil.com/news/read/612982?ref=naver"
+    },
+    {
+     "title": "투자 지연·정보공유에 막혔던 핵잠 협상…1년 만에 다시 움직인다",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-19T05:14:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450470"
+    }
+   ]
+  },
+  {
    "keyword": "한미 정상회담",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 41,
-   "recent20": 8,
-   "press": 29,
-   "firstArticleAt": "2026-12-19T04:00:00.000Z",
+   "articles90": 42,
+   "recent20": 9,
+   "press": 31,
+   "firstArticleAt": "2026-12-19T04:15:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "靑 \"핵잠 등 한미 안보 후속 협의 내년 초 재개…전작권 문제 정상 차원...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-19T05:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014393979?sid=100"
+     "title": "국힘, 한미 정상회담 결과에 \"안보 위협 참담한 외교 성적표\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-19T05:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009354306?sid=100"
     },
     {
-     "title": "헤그세스 美국방, 한미정상회담 불참하고 보수행사서 “아이 많이 낳아...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-19T05:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972436?sid=104"
+     "title": "한미 정상, 조선 협력 공감대·'내년 북미 대화' 물꼬",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-19T05:26:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458032"
     },
     {
-     "title": "한미 정상, 조선협력 확대 공감대…핵잠·원자력 협의 가속 당부",
-     "press": "ftoday.co.kr",
-     "publishedAt": "2026-12-19T05:14:00.000Z",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372435"
+     "title": "이 대통령, 한미정상회담 뒤 \"핵잠 연료·농축·재처리 진전 당부\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-19T05:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411691?sid=100"
     }
    ]
   },
@@ -47,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 4,
-   "press": 18,
-   "firstArticleAt": "2026-12-19T03:51:00.000Z",
+   "articles90": 17,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-19T04:03:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "리센느 원이, 감기·발열 증세로 팬사인회 불참..“충분한 휴식 필요”",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-19T05:20:00.000Z",
+     "link": "http://www.breaknews.com/1261907"
+    },
     {
      "title": "리센느 원이, 12월 19일 팬사인회 불참…감기·발열 증세로 휴식 권고",
      "press": "stardailynews.co.kr",
@@ -65,60 +103,60 @@
      "press": "newsen.com",
      "publishedAt": "2026-12-19T05:11:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001198496"
-    },
-    {
-     "title": "리센느 원이, '발열 증세'로 팬사인회 불참 [전문]",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-19T05:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056917"
     }
    ]
   },
   {
-   "keyword": "李대통령, 트럼프에 대화 당부",
+   "keyword": "텝스 개인정보 유출",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 14,
+   "articles90": 15,
    "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-19T03:50:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-19T04:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 李대통령, 트럼프 만나 “핵잠 등 안보현안 진전 가속화”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-19T05:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841205?sid=100"
+     "title": "텝스(TEPS), 개인정보 유출에 홈페이지 임시 폐쇄",
+     "press": "nbntv.co.kr",
+     "publishedAt": "2026-12-19T05:18:00.000Z",
+     "link": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029390"
     },
     {
-     "title": "한미 정상, 군함 건조 협력 확대…李 대통령, 핵잠 후속 협의 속도 요청",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-19T05:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658426?sid=100"
+     "title": "‘텝스’ 회원 개인정보 유출···최초 유출 87시간 만에 인지",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-19T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003489973?sid=102"
     },
     {
-     "title": "李 대통령 \"핵잠·원자력 협의 속도 내야\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-19T05:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001085486?sid=100"
+     "title": "영어시험 텝스 홈페이지에서 회원 개인정보 유출",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-19T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012316622?sid=105"
     }
    ]
   },
   {
    "keyword": "실바 2라운드 MVP",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 14,
+   "articles90": 15,
+   "recent20": 2,
+   "press": 15,
    "firstArticleAt": "2026-12-19T04:04:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "GS칼텍스 실바·OK저축은행 러셀, V리그 2라운드의 MVP…실바는 통산 5번...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-19T05:26:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853235"
+    },
     {
      "title": "러셀·실바, 2라운드 최고 선수 우뚝",
      "press": "sports.khan.co.kr",
@@ -130,45 +168,102 @@
      "press": "starnewskorea.com",
      "publishedAt": "2026-12-19T05:03:00.000Z",
      "link": "https://m.sports.naver.com/volleyball/article/108/0003496423"
-    },
-    {
-     "title": "OK저축은행 러셀·GS칼텍 실바, 2026~2027 V-리그 2R MVP",
-     "press": "sports.hankooki.com",
-     "publishedAt": "2026-12-19T05:00:00.000Z",
-     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945588"
     }
    ]
   },
   {
-   "keyword": "텝스 개인정보 유출",
+   "keyword": "어벤져스 둠스데이 4일 200만 돌파",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-19T03:57:00.000Z",
+   "articles90": 14,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-19T04:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울대 텝스 홈페이지 해킹으로 개인정보 유출…",
+     "title": "'어벤져스: 둠스데이' 200만 관객 돌파… 개봉 4일 만에 올해 최단 기록",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-19T05:14:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97132"
+    },
+    {
+     "title": "‘둠스데이’ 개봉 4일차 200만 돌파…올해 최단 기록",
      "press": "hani.co.kr",
-     "publishedAt": "2026-12-19T05:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002837617?sid=102"
+     "publishedAt": "2026-12-19T05:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/028/0002837616"
     },
     {
-     "title": "이젠 그러려니…이번엔 영어시험 '텝스' 회원 개인정보 유출 '홈피 폐쇄...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-19T04:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000123966?sid=102"
+     "title": "'어벤져스: 둠스데이', 흥행 질주… 나흘 만에 200만 관객 돌파",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-19T05:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000972434"
+    }
+   ]
+  },
+  {
+   "keyword": "김상환 헌재소장 행사 참석",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 6,
+   "press": 11,
+   "firstArticleAt": "2026-12-19T04:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"무분별한 탄핵 방지책 있나\" 고교생 질문에… 헌재소장 \"답변 못하는 상...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-19T05:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972438?sid=102"
     },
     {
-     "title": "서울대 텝스 회원 개인정보 유출 … 피해 규모 '미공개'",
-     "press": "safetimes.co.kr",
-     "publishedAt": "2026-12-19T04:40:00.000Z",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248772"
+     "title": "고교생이 ‘탄핵 남용’ 묻자…김상환 헌재소장 “답변할 수 없어”",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-19T05:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428010?sid=102"
+    },
+    {
+     "title": "헌재소장, 고교생 '탄핵 남용' 질문에 \"답변할 수 없는 상황\"",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-19T05:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168306?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "전작권 전환 협의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-19T04:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한미, 무역적자 해소 협의…李, 안보 논의 가속 당부",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-19T05:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937941?sid=100"
+    },
+    {
+     "title": "청와대 \"한미 핵잠수함 양자협정 추진\"…내년 초 실무협의 재개",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-19T05:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621688?sid=100"
+    },
+    {
+     "title": "靑 \"핵잠 등 한미 안보 후속 협의 내년 초 재개…전작권 문제 정상 차원...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-19T05:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014393979?sid=100"
     }
    ]
   },
@@ -177,10 +272,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 9,
    "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-19T03:50:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-19T04:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -205,75 +300,75 @@
    ]
   },
   {
-   "keyword": "김상환 헌재소장 행사 참석",
+   "keyword": "대법원장 탄핵 반대 행진",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-19T03:53:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-19T04:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김상환 헌재소장, 고교생 ‘무분별한 탄핵 방지책’ 질문에 즉답 피해",
-     "press": "kwnews.co.kr",
+     "title": "주말도 '탄핵 여론전'...민주는 호남으로·국힘은 대규모 문화제",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-19T05:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449135?sid=100"
+    },
+    {
+     "title": "대구 2·28공원서 탄핵 반대 대장정…長 \"전장 나가는 심정\"",
+     "press": "dailian.co.kr",
      "publishedAt": "2026-12-19T05:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001239016?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/119/0003168305?sid=100"
     },
     {
-     "title": "고교생 '탄핵 돌직구'에 즉답 피한 헌재소장…\"답변할 수 없는 상황\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-19T05:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005367611?sid=102"
-    },
-    {
-     "title": "김상환 헌재소장, ‘무분별한 탄핵소추 방지책’ 묻는 고교생에 “답변...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-19T05:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003489972?sid=100"
+     "title": "장동혁, 대구서 '조희대 탄핵 반대' 행진 동행…국회까지 360㎞",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-19T04:31:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261219000090"
     }
    ]
   },
   {
-   "keyword": "전작권 전환 협의",
+   "keyword": "강동원 역주행에 등판",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 8,
+   "articles90": 4,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-19T04:08:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-19T04:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "靑 \"핵잠 등 한미 안보 후속 협의 내년 초 재개…전작권 문제 정상 차원...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-19T05:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014393979?sid=100"
-    },
-    {
-     "title": "靑 \"한미 핵잠수함 양자협정 추진…내년 초 실무협의로 논의 가속화\"",
+     "title": "강동원, '연애의 조건' 본인 등판해 화답 \"감사합니다\"…해령 \"꿈인가\"",
      "press": "news1.kr",
-     "publishedAt": "2026-12-19T04:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354300?sid=100"
+     "publishedAt": "2026-12-19T05:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009354304"
     },
     {
-     "title": "핵잠·핵농축 협의 가속 요청한 李…트럼프는 또 무역적자·방위비 압박",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-19T04:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858602?sid=100"
+     "title": "“강동원 살짝 닮고”…역주행 신화 베스티 ‘연애의 조건’에 진짜 본...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-19T05:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005780078?sid=103"
+    },
+    {
+     "title": "강동원, 결국 본인이 등판했다…베스티 역주행 열풍에 직접 화답",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-19T04:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001288790"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1292,
-  "matched": 642,
-  "avgLeadMin": 919,
+  "flagged": 1293,
+  "matched": 640,
+  "avgLeadMin": 921,
   "recent": [
    {
     "keyword": "대전 숙박시설 화재 중상",
