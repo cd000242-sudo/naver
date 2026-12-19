@@ -23,6 +23,13 @@ export function sceneLookup(topic: string, set: Section, round: number): string 
   if (!round) return [base, ...(specific.length ? specific : clues).slice(0, 2)].join(' ');
   const details = [...new Set((set.headingBody || '').match(/꽃다발|손도장|티셔츠|유니폼|[가-힣]+패션|패션|차림|말투|차량|숙소|의상|말다툼|대기실|기자회견|인터뷰|연습실|공연장|녹음실|경기장|세리머니|골장면|[가-힣]+편지/g) || [])];
   if (round === 1) return [base, ...clues.slice(0, 2), ...(details.length ? details.slice(0,1) : sceneTerms(set.eventQuery).slice(-1))].join(' ');
+  if (episode && set.headingBody) {
+    const cast = [...new Set(Array.from(set.headingBody.slice(0, 400).matchAll(
+      /(?:^|[^가-힣])(영수|영호|영식|영철|광수|상철|영숙|정숙|순자|영자|옥순|현숙)(?=[은는이가와과의을를에님도]|[^가-힣]|$)/g
+    ), match => match[1]))];
+    const action = details.find(term => term !== '인터뷰' && term !== '티셔츠') || details[0];
+    if (cast.length >= 2 && action) return ['나는솔로', episode + '기', ...cast.slice(0,2), action].join(' ');
+  }
   return [base, ...sceneTerms(set.heading).filter(w => !base.includes(w)).slice(0, 2), episode ? '방송' : '사진'].join(' ');
 }
 

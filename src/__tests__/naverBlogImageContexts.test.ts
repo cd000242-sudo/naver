@@ -29,6 +29,14 @@ async function crawl(markup: string) {
 }
 
 describe('Naver mobile PostView image contexts', () => {
+  it('completes a wrapped caption sentence without absorbing another scene or a control', async () => {
+    const split = '</p><p class="se-text-paragraph">';
+    const wrapped = paragraph(['결국 상철과 영수를 알아보고', '싶다고 정숙이 말했다.', '무관한 영자의 이야기'].join(split));
+    const unsafe = paragraph(['영수는', '<button>다른 내용</button>', '광고'].join(split));
+    const result = await crawl('<div class="se-main-container">' + image(photo(1)) + wrapped + image(photo(2)) + unsafe + '</div>');
+    expect(result.imageContexts?.[photo(1)]).toBe('인접 본문: 결국 상철과 영수를 알아보고 싶다고 정숙이 말했다.');
+    expect(result.imageContexts?.[photo(2)]).toBe('인접 본문: 영수는');
+  });
   it('finds the nearest nonempty paragraph on each side within the adjacent text component', async () => {
     const text = paragraph('<br></p><p class="se-text-paragraph">​&nbsp;</p><p class="se-text-paragraph">정숙에게 꽃다발을 건넸다.</p><p class="se-text-paragraph">영자와 대화했다.</p><p class="se-text-paragraph"><br>');
     const result = await crawl('<div class="se-main-container">' + image(photo(1)) + text + image(photo(2)) + '</div>');

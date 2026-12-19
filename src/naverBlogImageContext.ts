@@ -11,7 +11,7 @@ const EXCLUDED = [
 const BODY = '.se-text, .se-section-text, .se-module-text, .se-text-paragraph';
 const MAX_CONTEXTS = 40;
 
-/** Read only explicit picture captions and a single directly adjacent editor paragraph. */
+/** Read only explicit picture captions and a directly adjacent editor sentence. */
 export function createBlogImageContexts($: CheerioAPI, skip: (text: string) => boolean) {
   const entries = new Map<string, string>();
 
@@ -34,7 +34,14 @@ export function createBlogImageContexts($: CheerioAPI, skip: (text: string) => b
       const near = paragraphs.eq(after ? i : paragraphs.length - i - 1);
       if (near.closest(CAPTION + ', ' + EXCLUDED).length || near.find(EXCLUDED).length) return '';
       if (!near.text().replace(/[\s\u200B-\u200D\uFEFF]/g, '')) continue;
-      return snippet(near, 133);
+      const first = snippet(near, 133);
+      if (!after || !first || first.length >= 65 || !/(?:고|는|은|를|을|에서|에게|며|면서|지만|의|와|과)$/.test(first)) return first;
+      // A sentence may wrap onto a second line, never follow a link or cross a gap.
+      const next = near.next();
+      if (!next.is('p.se-text-paragraph') || next[0] !== paragraphs.get(i + 1) ||
+          next.is(CAPTION + ', ' + EXCLUDED) || next.find(CAPTION + ', ' + EXCLUDED + ', a').length) return first;
+      const rest = snippet(next, 132 - first.length).split(/(?<=[.!?。])\s/)[0];
+      return rest ? first + ' ' + rest : first;
     }
     return '';
   }

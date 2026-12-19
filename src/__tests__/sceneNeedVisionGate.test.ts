@@ -53,6 +53,8 @@ describe('public broadcast evidence for a private participant', () => {
     expect(prompt).toContain('사진 설명이나 화면 자막');
     expect(prompt).toContain('다른 기수');
     expect(prompt).toContain('본문이 직접 다루는 상대 출연자');
+    expect(prompt).toContain('인터뷰 자막');
+    expect(prompt).toContain('같은 문단의 다른 핵심 발언');
     expect(prompt).toContain('soloSubject=false');
     expect(prompt).not.toContain('얼굴이 공개된 인물이 아니므로');
     expect(prompt).toContain('watermark·textOverlay·lowQuality가 모두 아니오');
