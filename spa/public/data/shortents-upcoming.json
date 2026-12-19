@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T16:21:25.970Z",
+ "builtAt": "2026-12-19T16:31:29.160Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 13,
  "candidates": [
   {
    "keyword": "엄지성",
@@ -75,45 +75,13 @@
      "link": "https://m.entertain.naver.com/article/312/0000789668"
     }
    ]
-  },
-  {
-   "keyword": "대법원장 탄핵 반대 시민",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-19T15:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "尹 탄핵 땐 국밥에 핫팩까지…그 많던 '개념 연예인'들, 지금은 어디에",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-19T15:56:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=134803"
-    },
-    {
-     "title": "[쇼츠] 국힘, 탄핵 반대 거리 투쟁 \"정권 끝낼 때까지 분노 식어선 안 돼...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-19T15:32:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3458893"
-    },
-    {
-     "title": "[줌인] ‘탄핵 반대’ 대학가, 이제는 '집회 이후 역량’이 시험대",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-19T15:00:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612192351247474c80e3d9589_1"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1213,
-  "matched": 602,
-  "avgLeadMin": 936,
+  "flagged": 1211,
+  "matched": 600,
+  "avgLeadMin": 932,
   "recent": [
    {
     "keyword": "하정우",
