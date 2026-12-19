@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T21:33:10.163Z",
+ "builtAt": "2026-12-19T21:43:13.587Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,40 +8,8 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 12,
+ "measured": 10,
  "candidates": [
-  {
-   "keyword": "강원 많은 눈",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-19T20:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[날씨] 흐린 일요일 동부지역 중심 비·눈…강원 산지 최대 30㎝ 눈",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-19T21:32:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791093"
-    },
-    {
-     "title": "전국 흐리고 동부 지역 비·눈…강원 남부 산지 30㎝ 이상 폭설",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-19T21:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658498?sid=100"
-    },
-    {
-     "title": "[날씨] 강원 산지 최고 20㎝ 폭설…전국 흐리고 곳곳 비·눈",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-19T21:00:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69886"
-    }
-   ]
-  },
   {
    "keyword": "트럼프 주한미군 철수",
    "sources": [
@@ -77,9 +45,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1212,
-  "matched": 602,
-  "avgLeadMin": 937,
+  "flagged": 1211,
+  "matched": 601,
+  "avgLeadMin": 935,
   "recent": [
    {
     "keyword": "국제유가 유조선 피격 급등",
