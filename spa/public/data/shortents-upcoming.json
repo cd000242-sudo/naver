@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T01:47:03.844Z",
+ "builtAt": "2026-12-19T01:57:11.699Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "강금실 국정원장 홍익표",
    "sources": [
     "nate"
    ],
-   "articles90": 37,
-   "recent20": 11,
-   "press": 33,
+   "articles90": 42,
+   "recent20": 12,
+   "press": 36,
    "firstArticleAt": "2026-12-19T01:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이재명 대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-19T01:46:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612190010?mtm_campaign=naver"
+     "title": "李, 강금실·홍익표 임명…'방위비·북미대화' 시험대 오른 2기 외교안보...",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-19T01:56:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1437221"
     },
     {
-     "title": "이 대통령, 강금실 국정원장·홍익표 통일장관 임명",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-19T01:46:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033108"
+     "title": "[속보] 李대통령, 강금실 국정원장·홍익표 통일장관 임명 재가",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-19T01:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/024/0000110447?sid=102"
     },
     {
-     "title": "李대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-19T01:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858577?sid=100"
+     "title": "이 대통령, 국정원장에 강금실 임명 등 외교안보 인선 마무리",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-19T01:52:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=2026121910481254959817d053b9_12"
+    }
+   ]
+  },
+  {
+   "keyword": "대전 화재 인명구조 최선",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 31,
+   "recent20": 12,
+   "press": 28,
+   "firstArticleAt": "2026-12-19T00:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "韓총리, 대전 숙박시설 화재에 \"인명구조 최선\" 긴급지시",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-19T01:56:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=791027"
+    },
+    {
+     "title": "대전 숙박시설 화재로 1명 심정지…한 총리 “인명구조 최선” 긴급지시",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-19T01:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003710473?sid=102"
+    },
+    {
+     "title": "[속보]대전 6층 규모 숙박시설 화재…“1명 심정지·5명 중상”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-19T01:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841189?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "중국 메르스 확진",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-19T00:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중국 우루무치 11년 만의 메르스 확진 3명…1명 사망",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-19T01:50:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853171"
+    },
+    {
+     "title": "중국서 11년 만에 메르스 확진자 발생…3명 감명·1명 사망",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-19T01:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014393780?sid=104"
+    },
+    {
+     "title": "中서 11년 만에 메르스 발생…3명 확진·1명 사망",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-19T01:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168275?sid=104"
     }
    ]
   },
@@ -47,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-19T00:20:00.000Z",
+   "articles90": 13,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-19T00:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -75,34 +139,34 @@
    ]
   },
   {
-   "keyword": "중국 메르스 확진",
+   "keyword": "설경구, 美 남우주연상 수상",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
    "firstArticleAt": "2026-12-19T00:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "중국서 11년 만에 메르스 확진자 발생…3명 감명·1명 사망",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-19T01:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014393780?sid=104"
+     "title": "톰 크루즈 제친 설경구…美 플로리다 비평가협회 남우주연상",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-19T01:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/422/0000937893"
     },
     {
-     "title": "中서 11년 만에 메르스 발생…3명 확진·1명 사망",
+     "title": "'가능한 사랑' 설경구, 톰 크루즈 제쳤다…美비평가단체 첫 남우주연상...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-19T01:14:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110447946720"
+    },
+    {
+     "title": "설경구, 톰 크루즈 제치고 美 플로리다비평가협회 남우주연상…‘가능...",
      "press": "dailian.co.kr",
-     "publishedAt": "2026-12-19T01:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168275?sid=104"
-    },
-    {
-     "title": "중국서 11년 만에 메르스 발생…3명 확진·70대 여성 1명 사망",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-19T01:20:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632659"
+     "publishedAt": "2026-12-19T01:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/119/0003168270"
     }
    ]
   },
@@ -112,7 +176,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-19T00:32:00.000Z",
    "exclusive": false,
@@ -144,7 +208,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-19T00:30:00.000Z",
    "exclusive": false,
@@ -171,43 +235,43 @@
    ]
   },
   {
-   "keyword": "故 윤석화, 뇌종양 투병 끝 별세",
+   "keyword": "손새은, 임찬규와 오늘 결혼",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-19T00:18:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-19T00:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'연극 거목' 故 윤석화, 벌써 1주기…짙은 그리움",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-19T01:35:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056913"
+     "title": "임찬규 장가간다…'손나은 동생' 골퍼 손새은과 5년 열애 결실",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-19T01:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937887?sid=102"
     },
     {
-     "title": "故 윤석화, 오늘(19일) 안타까운 1주기…뇌종양 투병 끝 별세 [엑's 투데...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-19T00:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002091287"
+     "title": "'손나은 동생' 손새은, LG 임찬규와 오늘(19일) 결혼",
+     "press": "celuvmedia.com",
+     "publishedAt": "2026-12-19T01:20:00.000Z",
+     "link": "http://www.celuvmedia.com/article.php?aid=1797641779532884006"
     },
     {
-     "title": "'연극계 큰 별' 故 윤석화, 사망 1주기…뇌종양 투병 중 별세",
+     "title": "손나은 동생 손새은, LG 임찬규와 5년 열애 끝 오늘(19일) 결혼",
      "press": "stoo.com",
-     "publishedAt": "2026-12-19T00:26:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110447399565"
+     "publishedAt": "2026-12-19T00:42:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110447595859"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1300,
-  "matched": 651,
-  "avgLeadMin": 907,
+  "flagged": 1301,
+  "matched": 649,
+  "avgLeadMin": 910,
   "recent": [
    {
     "keyword": "이재명과 트럼프 악수",
