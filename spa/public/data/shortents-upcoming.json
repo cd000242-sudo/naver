@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-18T23:55:20.506Z",
+ "builtAt": "2026-12-19T00:05:23.557Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,32 +13,96 @@
   {
    "keyword": "이재명 트럼프 대통령",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 68,
-   "recent20": 19,
-   "press": 37,
-   "firstArticleAt": "2026-12-18T23:05:00.000Z",
+   "articles90": 71,
+   "recent20": 18,
+   "press": 43,
+   "firstArticleAt": "2026-12-18T23:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "회담 시작 전에 '청구서' 내민 트럼프…주한미군까지 또 협상 카드로",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-18T23:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006427913?sid=100"
+     "title": "트럼프 \"주한미군 철수할 수도\"…李대통령 \"우리 스스로 방어\"",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-19T00:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063966?sid=100"
     },
     {
-     "title": "李대통령, 전작권 \"스스로 방어\"…트럼프 \"적자지속되면 미군철수\"(종합...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-18T23:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016508788?sid=100"
+     "title": "[뉴스특보] 트럼프, 주한미군 철수 위협하며 美의 무역적자 해소 압박",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-19T00:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937862?sid=100"
     },
     {
-     "title": "트럼프 “무역적자 해결못하면 주한미군 철수”",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-18T23:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003065251?sid=100"
+     "title": "트럼프 \"무역적자·군사비 해결 못하면 주한미군 철수\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-19T00:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3458769"
+    }
+   ]
+  },
+  {
+   "keyword": "한미 정상 대화",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 30,
+   "recent20": 6,
+   "press": 20,
+   "firstArticleAt": "2026-12-18T22:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[뉴스특보] 트럼프, 주한미군 철수 위협하며 美의 무역적자 해소 압박",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-19T00:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937862?sid=100"
+    },
+    {
+     "title": "트럼프 대미투자 겨냥 '주한 미군 철수' 협박, 핵잠 도입은 즉답 피해",
+     "press": "economist.co.kr",
+     "publishedAt": "2026-12-19T00:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/243/0000107367?sid=101"
+    },
+    {
+     "title": "트럼프, 무역적자 압박...\"시정 안되면 주한미군 떠날 수도\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-18T23:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449043?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "한은 지방이전 반발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 4,
+   "press": 10,
+   "firstArticleAt": "2026-12-18T22:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한은 본점 지방 이전에 내부 반발 확산…총재 이어 부서장들도 반대",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-19T00:00:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332213"
+    },
+    {
+     "title": "이 대통령 \"지방이전, 국가 백년지대계 위해 불가피\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-18T23:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937859?sid=100"
+    },
+    {
+     "title": "李대통령, 한은에 \"지방이전 협조해야…정책독립, 예외 근거 아냐\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-18T23:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550305?sid=101"
     }
    ]
   },
@@ -47,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
    "firstArticleAt": "2026-12-18T22:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "北, 김정은 주재로 노동당 전원회의 소집…내년 국정방향 논의",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-18T23:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005457602?sid=100"
+    },
     {
      "title": "북한, 당 전원회의 소집...\"새해 국정 방향 확정\"",
      "press": "ytn.co.kr",
@@ -65,44 +135,6 @@
      "press": "donga.com",
      "publishedAt": "2026-12-18T23:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003770984?sid=100"
-    },
-    {
-     "title": "북한, 노동당 전원회의 확대회의 소집…새해 국정방향·예산 토의",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-18T23:24:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889817"
-    }
-   ]
-  },
-  {
-   "keyword": "한은 지방이전 반발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-18T22:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李, ‘지방 이전 반대’ 한은에 “공직자로서 정부 정책 따라야”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-18T23:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573728?sid=100"
-    },
-    {
-     "title": "李대통령 한은 이전 반발에 \"국가 백년대계 위해 불가피..협조하길\"",
-     "press": "gobalnews.com",
-     "publishedAt": "2026-12-18T23:42:00.000Z",
-     "link": "https://www.gobalnews.com/news/articleView.html?idxno=203301"
-    },
-    {
-     "title": "李대통령, 한은 반발에 \"균형발전 위해 불가피…이전 협조해야\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-18T23:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000195961?sid=100"
     }
    ]
   },
@@ -113,12 +145,18 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-18T22:30:00.000Z",
+   "firstArticleAt": "2026-12-18T22:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "손나은 동생 골퍼 손새은, LG 임찬규와 오늘(19일) 결혼",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-19T00:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000056908"
+    },
     {
      "title": "'LG 다승왕' 임찬규·손새은 오늘(19일) 결혼…5년 열애 결실",
      "press": "jemin.com",
@@ -130,22 +168,28 @@
      "press": "sportsworldi.com",
      "publishedAt": "2026-12-18T23:23:00.000Z",
      "link": "https://m.entertain.naver.com/article/396/0000764114"
-    },
-    {
-     "title": "손나은, 야구선수 제부 맞는다…손새은♥임찬규, 5년 열애 끝 오늘(19일...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-18T23:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002091270"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1316,
-  "matched": 667,
-  "avgLeadMin": 947,
+  "flagged": 1315,
+  "matched": 668,
+  "avgLeadMin": 946,
   "recent": [
+   {
+    "keyword": "통합심의 통과 8곳 재건축",
+    "hitKeyword": "강남 재건축 가격 하락",
+    "hitAt": "2026-12-19T09:00:00+09:00",
+    "leadMin": 1287
+   },
+   {
+    "keyword": "마우리시오 포체티노",
+    "hitKeyword": "포체티노 맨유 영입 자신",
+    "hitAt": "2026-12-19T09:00:00+09:00",
+    "leadMin": 115
+   },
    {
     "keyword": "김정은 강남군 봉사소 참석",
     "hitKeyword": "트럼프 김정은 회담 가능성",
@@ -193,18 +237,6 @@
     "hitKeyword": "트럼프 김정은 회담 가능성",
     "hitAt": "2026-12-19T07:30:00+09:00",
     "leadMin": 7180
-   },
-   {
-    "keyword": "김정은 신의주시 시찰",
-    "hitKeyword": "트럼프 김정은 회담 가능성",
-    "hitAt": "2026-12-19T07:30:00+09:00",
-    "leadMin": 4269
-   },
-   {
-    "keyword": "김정은 신의주시 남새종합가공공장과",
-    "hitKeyword": "트럼프 김정은 회담 가능성",
-    "hitAt": "2026-12-19T07:30:00+09:00",
-    "leadMin": 4249
    }
   ]
  }
