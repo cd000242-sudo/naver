@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T06:29:37.362Z",
+ "builtAt": "2026-12-19T06:39:40.737Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,146 +8,83 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "한미 정상회담",
+   "keyword": "핵잠 원자력 협의 속도",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 47,
-   "recent20": 10,
-   "press": 36,
-   "firstArticleAt": "2026-12-19T05:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국힘, 한미 정상회담 혹평…\"美는 실리 챙기고 李는 사진 챙겨\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-19T06:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428022?sid=100"
-    },
-    {
-     "title": "이 대통령, 한미 정상회담 직후 “트럼프 ‘피스메이커’ 역할 적극 뒷...",
-     "press": "vop.co.kr",
-     "publishedAt": "2026-12-19T06:24:00.000Z",
-     "link": "https://vop.co.kr/A00001698163.html"
-    },
-    {
-     "title": "한미 네 번째 정상회담…조선 협력 다졌지만 주한미군 철수 압박 남겼다",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-19T06:24:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612190020?mtm_campaign=naver"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프에 핵잠 협조 당부",
-   "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 18,
-   "recent20": 3,
+   "recent20": 5,
    "press": 16,
-   "firstArticleAt": "2026-12-19T05:04:00.000Z",
+   "firstArticleAt": "2026-12-19T05:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "핵잠 들고 간 李대통령, 러트닉 앉힌 트럼프…마러라고의 동상이몽",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-19T06:24:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450474"
+     "title": "李대통령 \"핵잠 협의 속도 내달라\"…트럼프는 무역적자·방위비 압박",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-19T06:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000063975?sid=100"
     },
     {
-     "title": "李대통령 핵잠·원자력 논의가속 당부…靑 \"내년초 실무협의 진전\"(종합...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-19T06:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016509094?sid=100"
+     "title": "원자력·핵잠 당부한 이 대통령…내년 초 실무협의 속도낼 듯",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-19T06:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411699?sid=100"
     },
     {
-     "title": "李, 트럼프에 \"핵잠·원자력 협의 가속 필요\"",
-     "press": "newsway.co.kr",
-     "publishedAt": "2026-12-19T06:14:00.000Z",
-     "link": "https://www.newsway.co.kr/news/view?ud=2026121915120980488"
+     "title": "1년 공전한 핵잠 협상 가속…靑 “별도 양자협정도 추진”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-19T06:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004694585?sid=100"
     }
    ]
   },
   {
-   "keyword": "조희대 탄핵 대리인단 전관예우",
+   "keyword": "대법원장 탄핵 총회 소집",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 11,
+   "articles90": 13,
    "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-12-19T05:00:00.000Z",
-   "exclusive": false,
+   "press": 12,
+   "firstArticleAt": "2026-12-19T05:11:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "\"최고위직 현관·전관 콜라보\"…민주당, 조희대 탄핵 대리인단 직격",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-19T06:26:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322392"
-    },
-    {
-     "title": "與, 탄핵 법률대리인단 내일 발표… 조희대 측에 \"전관예우 고집\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-19T06:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972442?sid=100"
-    },
-    {
-     "title": "조희대 탄핵 대리인단 '전관예우' 논란…민주당 \"이종석·이은애 즉각 사...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-19T06:20:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853251"
-    }
-   ]
-  },
-  {
-   "keyword": "전작권 전환 협의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-19T05:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 핵잠·원자력 논의가속 당부…靑 \"내년초 실무협의 진전\"(종합...",
+     "title": "김상욱 울산시장 \"대법원장 정치적 비판과 탄핵은 구별돼야\"",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-19T06:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016509094?sid=100"
+     "publishedAt": "2026-12-19T06:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016509100?sid=100"
     },
     {
-     "title": "[한미정상회담] 트럼프 '주한미군 철수' 발언에도…전작권 전환 논의는...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-19T06:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016509092?sid=100"
+     "title": "이화여대도 학생총회 소집 요구…대법원장 탄핵 안건",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-19T06:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005367623?sid=102"
     },
     {
-     "title": "한미, 무역적자 해소 협의…李, 안보 논의 가속 당부",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-19T06:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937952?sid=100"
+     "title": "이화여대 재학생 209명, 학생총회 소집 요구…조만간 개최 전망",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-19T06:30:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125927"
     }
    ]
   },
   {
    "keyword": "리센느 원이 팬사인회 불참",
    "sources": [
-    "nate",
-    "daum"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-19T05:05:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-19T05:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -172,14 +109,79 @@
    ]
   },
   {
-   "keyword": "실바 2라운드 MVP 선정",
+   "keyword": "조희대 탄핵 대리인단 전관예우",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 7,
+   "recent20": 4,
+   "press": 7,
+   "firstArticleAt": "2026-12-19T05:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"최고위직 현관·전관 콜라보\"…민주당, 조희대 탄핵 대리인단 직격",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-19T06:26:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322392"
+    },
+    {
+     "title": "與, 탄핵 법률대리인단 내일 발표… 조희대 측에 \"전관예우 고집\"",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-19T06:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972442?sid=100"
+    },
+    {
+     "title": "조희대 탄핵 대리인단 '전관예우' 논란…민주당 \"이종석·이은애 즉각 사...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-19T06:20:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853251"
+    }
+   ]
+  },
+  {
+   "keyword": "연세대학교 시험에서 부정행위",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-19T05:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "연세대 편입학 시험에서 부정행위 의심 사례 적발…2명 경찰 조사",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-19T06:30:00.000Z",
+     "link": "https://www.ajunews.com/view/20261219152010355"
+    },
+    {
+     "title": "연세대 편입 시험에서 초소형 카메라·휴대전화 쓴 2명 적발",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-19T06:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001212725?sid=102"
+    },
+    {
+     "title": "연세대 편입시험서 '부정행위 의심 사례' 2건 적발",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-19T06:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449152?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "실바 2라운드 MVP",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 6,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-19T05:03:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-19T05:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,12 +206,45 @@
    ]
   },
   {
+   "keyword": "스페이스X 더블 캐치 재도전",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-19T05:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "스페이스X, 세계 최초 로켓 1·2단 동시 회수 재도전",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-19T06:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016370?sid=101"
+    },
+    {
+     "title": "스페이스X, 스타십 '더블 캐치' 재도전… 완전 재사용 분수령",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-19T06:32:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3458826"
+    },
+    {
+     "title": "스페이스X, 우주선 1·2단 회수 재도전…기업가치에 큰 영향",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-19T06:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983382?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "김민석, 말바우시장 방문",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-19T05:24:00.000Z",
    "exclusive": false,
@@ -228,19 +263,148 @@
      "link": "https://n.news.naver.com/mnews/article/002/0002471256?sid=102"
     },
     {
-     "title": "말바우시장서 상인과 대화 나누는 김민석 대표",
+     "title": "말바우시장서 상인 손 잡은 김민석 대표",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-19T05:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016509081?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/001/0016509076?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 정부 맞서 총공격",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-19T05:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“지금은 싸울 때…이재명 정부 맞서 총공격 나서달라” 주문한 전직 대...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-19T06:00:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1184631"
+    },
+    {
+     "title": "이명박 \"지금은 싸울 때, 李정부 맞서 총공격\"…與 \"무책임한 선동\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-19T05:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658444?sid=100"
+    },
+    {
+     "title": "MB \"지금은 싸울 때…이재명 정부에 맞서 총공격 나서달라\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-19T05:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858607?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "오은영",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-19T05:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "27개월 아이가 빨래·요리라니…오은영, SNS 화제의 사연자에 일침 ('육...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-19T06:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000789641"
+    },
+    {
+     "title": "‘이노시톨’ 난임에 효과 없는데…오은영 박사 광고로 80억 매출 올린 ...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-19T06:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004184290?sid=102"
+    },
+    {
+     "title": "“2년 만에 19kg 감량” 오은영 박사, 몰라보게 예뻐졌다…그 비결은 ‘...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-19T05:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003816132"
+    }
+   ]
+  },
+  {
+   "keyword": "유엔 사무총장 선출 실패",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-19T05:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "11차례 투표에도 유엔 사무총장 선출 실패… 65년 만에 대행 체제로",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-19T06:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016366?sid=104"
+    },
+    {
+     "title": "유엔 사무총장 선출 실패…65년 만에 임시 대행 체제",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-19T05:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937949?sid=104"
+    },
+    {
+     "title": "강대국 거부권의 볼모 된 유엔 [김태훈의 의미 또는 재미]",
+     "press": "segye.com",
+     "publishedAt": "2026-12-19T05:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004184286?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "강동원 닮고 베스티 감사합니다",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-19T05:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“강동원 살짝 닮고~”…베스티 ‘연애의 조건’ 역주행에 ‘진짜’ 강...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-19T05:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003547487"
+    },
+    {
+     "title": "베스티 노래에 강동원이 응답했다… SNS서 '연애의 조건' 깜짝 화답",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-19T05:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/469/0000972439"
+    },
+    {
+     "title": "강동원, '연애의 조건' 본인 등판해 화답 \"감사합니다\"…해령 \"꿈인가\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-19T05:19:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009354304"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1289,
-  "matched": 640,
-  "avgLeadMin": 909,
+  "flagged": 1296,
+  "matched": 639,
+  "avgLeadMin": 910,
   "recent": [
    {
     "keyword": "트럼프 주한미군 철수",
