@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T15:21:04.119Z",
+ "builtAt": "2026-12-19T15:31:08.804Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,18 +8,50 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 13,
+ "measured": 9,
  "candidates": [
+  {
+   "keyword": "종로 금은방 절도",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-19T14:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "새벽 금은방 진열대 부수고 귀금속 훔친 50대 구속영장",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-19T15:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449288?sid=102"
+    },
+    {
+     "title": "종로 금은방서 1억 원 어치 훔치고 시민 위협한 50대…경찰, 구속영장 신...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-19T14:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411752?sid=102"
+    },
+    {
+     "title": "종로 금은방에서 1억원어치 훔친 50대… 도주 20분 만에 체포",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-19T14:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001212740?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "굿파트너 2",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 3,
+   "articles90": 9,
+   "recent20": 0,
    "press": 7,
-   "firstArticleAt": "2026-12-19T13:52:00.000Z",
+   "firstArticleAt": "2026-12-19T14:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -40,38 +72,6 @@
      "press": "bntnews.co.kr",
      "publishedAt": "2026-12-19T15:02:00.000Z",
      "link": "https://www.bntnews.co.kr/article/view/bnt202612190140"
-    }
-   ]
-  },
-  {
-   "keyword": "종로 금은방 절도",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-19T14:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "종로 금은방서 1억 원 어치 훔치고 시민 위협한 50대…경찰, 구속영장 신...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-19T14:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411752?sid=102"
-    },
-    {
-     "title": "종로 금은방에서 1억원어치 훔친 50대… 도주 20분 만에 체포",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-19T14:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001212740?sid=102"
-    },
-    {
-     "title": "새벽 종로 금은방서 1억 원어치 훔치고 시민 흉기 위협한 50대…구속영...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-19T14:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621713?sid=102"
     }
    ]
   },
@@ -110,9 +110,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1220,
-  "matched": 610,
-  "avgLeadMin": 932,
+  "flagged": 1216,
+  "matched": 606,
+  "avgLeadMin": 933,
   "recent": [
    {
     "keyword": "하정우",
