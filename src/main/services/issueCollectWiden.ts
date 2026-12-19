@@ -183,7 +183,8 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
     try {
       const known = knownUrls(current);
       const scenePhotos = options.visionRoute && options.sceneResearch && payload.mainKeyword
-        ? await options.sceneResearch(payload.mainKeyword,plan.querySets.filter(q => selected.has(q.heading)),round,options.signal)
+        ? await options.sceneResearch(payload.mainKeyword,plan.querySets.filter(q => selected.has(q.heading))
+          .map(q => ({...q,headingBody:payload.headings.find(h=>h.title.trim() === q.heading.trim())?.body})),round,options.signal)
         : [];
       if (scenePhotos.length) emit(phaseLow, '🔎 소제목별 검색으로 찾은 본문 사진 ' + scenePhotos.length + '장을 장면별로 비교합니다.');
       if (options.signal?.aborted) break;

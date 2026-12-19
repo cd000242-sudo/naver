@@ -11,28 +11,40 @@ type Deps = {
 };
 const sceneTerms = (text: string) => [...new Set((text.toLowerCase().match(/[가-힣a-z0-9]{2,}/g) || [])
   .map(word => word.replace(/(?<=.{2})(?:에게서|에게|에서|으로|이랑|하는|하며|라는|하고|와|과|을|를|가|이|는|은|의|에|도)$/, ''))
-  .filter(word => !/^(?:장면|사진|모습|위한|있는|하는|하고|해당|남긴|밝힌|전하는|말하는|나누는|하는|방송|통해|함께|그대로|실제)$/.test(word)))];
+  .filter(word => !/^(?:장면|사진|모습|위한|있는|하는|하고|해당|남긴|밝힌|전하는|말하는|나누는|방송|통해|함께|그대로|실제|알아보고|싶다고|전한|대해|가진|담긴|했던)$/.test(word)))];
 
-export function sceneLookup(topic: string, set: HeadingQuerySet, round: number): string {
+type Section = HeadingQuerySet & { headingBody?: string };
+export function sceneLookup(topic: string, set: Section, round: number): string {
   const episode = requestedCohort(topic);
   const main = episode ? topic.replace(/나솔|나는\s*solo/i, '나는솔로') : topic;
-  const clues = sceneTerms(set.sceneNeed || set.heading).filter(w => !main.toLowerCase().includes(w));
+  const clues = sceneTerms(set.sceneNeed || set.heading).map(w => w.replace(/(?<=.{2})(?:이나|나)$/, '')).filter(w => !main.toLowerCase().includes(w));
   const specific = clues.filter(w => w.length >= 3);
   const base = main.slice(0, 52).trim();
   if (!round) return [base, ...(specific.length ? specific : clues).slice(0, 2)].join(' ');
-  if (round === 1) return [base, ...clues.slice(0, 2), ...sceneTerms(set.eventQuery).slice(-1)].join(' ');
+  const details = [...new Set((set.headingBody || '').match(/꽃다발|손도장|티셔츠|유니폼|[가-힣]+패션|패션|차림|말투|차량|숙소|의상|말다툼|대기실|기자회견|인터뷰|연습실|공연장|녹음실|경기장|세리머니|골장면|[가-힣]+편지/g) || [])];
+  if (round === 1) return [base, ...clues.slice(0, 2), ...(details.length ? details.slice(0,1) : sceneTerms(set.eventQuery).slice(-1))].join(' ');
   return [base, ...sceneTerms(set.heading).filter(w => !base.includes(w)).slice(0, 2), episode ? '방송' : '사진'].join(' ');
 }
 
 // A known name alone should not outrank a photo described by the action and location.
-export function orderSectionPhotos(pool: IssueCandidateImage[], scene: string, inspected: ReadonlySet<string>): IssueCandidateImage[] {
+export function orderSectionPhotos(pool: IssueCandidateImage[], scene: string, inspected: ReadonlySet<string>, body = ''): IssueCandidateImage[] {
   const terms = sceneTerms(scene);
+  const compact = (s: string) => s.toLowerCase().replace(/[^가-힣a-z0-9]/g,'');
+  const phrases = new Set<string>();
+  const source = compact(body.slice(0,800));
+  for (let i = 0; i <= source.length-4; i++) phrases.add(source.slice(i,i+4));
   const score = (c: IssueCandidateImage) => {
     if (c.sourceName === 'youtube-scene' || c.sourceName === 'instagram') return 1000;
     const near = (c.photoCaption || '').toLowerCase();
     const matches = terms.reduce((n, word) => n + (near.includes(word) ? word.length > 2 ? 4 : 1 : 0), 0);
     const noise = /관계도|출연자\s*(?:정리|목록)|명단|인물관계|총정리|포스터/.test(near) ? 7 : 0;
-    return matches - noise - (inspected.has(normalizeIssueUrl(c.url)) ? 20 : 0);
+    const text = compact(near);
+    const overlap = new Set<string>();
+    for (let i = 0; i <= text.length-4; i++) {
+      const part = text.slice(i,i+4);
+      if (phrases.has(part)) overlap.add(part);
+    }
+    return matches + Math.min(20,overlap.size*2) - noise - (inspected.has(normalizeIssueUrl(c.url)) ? 3 : 0);
   };
   return pool.map(c => ({ c, value: score(c) })).sort((a,b) => b.value - a.value).map(x => x.c);
 }
@@ -55,7 +67,7 @@ export function createSceneResearch(deps: Deps) {
   const pages = new Set<string>();
   const searched = new Set<string>();
   const photos = new Map<string, IssueCandidateImage>();
-  return async (topic: string, sets: HeadingQuerySet[], round: number, signal?: AbortSignal) => {
+  return async (topic: string, sets: Section[], round: number, signal?: AbortSignal) => {
     if (!topic.trim() || signal?.aborted) return [];
     const episode = requestedCohort(topic);
     const timeout = AbortSignal.timeout(24_000);

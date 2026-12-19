@@ -141,7 +141,7 @@ async function collectCleanForHeading(
     pool.push(...(await runTier(tier.steps, qs, seenQueries, signal)));
     const eligible = pool.filter((c) => !attempted.has(c.url) && passesScope(c, scope));
     const prioritized = prioritizeEpisodePhotos(eligible, topic, funnelOptions.subjectContext.mainSubject);
-    const byScene = orderSectionPhotos(prioritized, funnelOptions.subjectContext.sceneNeed || qs.heading, funnelOptions.inspectedSceneUrls ?? new Set());
+    const byScene = orderSectionPhotos(prioritized, funnelOptions.subjectContext.sceneNeed || qs.heading, funnelOptions.inspectedSceneUrls ?? new Set(), funnelOptions.subjectContext.headingBody);
     const fresh = admitSourceDiverseCandidates(byScene, cap, Boolean(funnelOptions.visionRoute));
     console.log(`${LOG} "${qs.heading}" ${tier.label}: 신규 후보 ${fresh.length}장 → 깔때기 투입`);
     if (fresh.length > 0 && !signal?.aborted) {

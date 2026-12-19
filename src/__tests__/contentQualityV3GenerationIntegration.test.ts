@@ -78,7 +78,10 @@ describe('Content Quality V3 production wiring', () => {
 
   it('keeps live metrics and supplemental category guidance on the exact legacy path', () => {
     expect(generator).toMatch(/if \(!isV3Prompt\) \{\s*\/\/[^\n]*[\s\S]{0,260}source\.images/);
-    expect(generator).toMatch(/if \(!isV3Prompt\) \{\s*try \{[\s\S]{0,500}trendAnalyzer\.getSearchVolume/);
+    // The shared metric lookup runs once on the configured legacy path, outside V3 and subsequent quality attempts.
+    expect(generator).toMatch(/if \(!isV3Prompt && attempt === 0 && config\) \{\s*try \{\s*const primaryKeyword = getPrimaryKeywordFromSource\(source\);\s*if \(primaryKeyword\) metrics = await trendAnalyzer\.getKeywordMetrics\(primaryKeyword, config\);/);
+    expect(generator.match(/trendAnalyzer\.(?:getKeywordMetrics|getSearchVolume|getDocumentCount)\s*\(/g)).toEqual(['trendAnalyzer.getKeywordMetrics(']);
+    expect(read('agents/trendAnalyzer.ts')).toMatch(/async getKeywordMetrics\([\s\S]{0,700}this\.getSearchVolume\(keyword,[\s\S]{0,200}this\.getDocumentCount\(keyword,/);
     expect(generator).toMatch(/if \(isShoppingConnectMode\) \{[\s\S]{0,300}detectProductCategory/);
   });
 

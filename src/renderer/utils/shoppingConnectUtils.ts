@@ -334,6 +334,7 @@ export function setShoppingConnectAIEngine(engine: ShoppingConnectAIEngine, sync
 }
 
 // 전역 노출 (기존 코드와의 호환성)
+if (typeof window !== 'undefined') {
 (window as any).isShoppingConnectModeActive = isShoppingConnectModeActive;
 (window as any).isAffiliateUrl = isAffiliateUrl;
 (window as any).classifyShoppingConnectLink = classifyShoppingConnectLink;
@@ -344,5 +345,6 @@ export function setShoppingConnectAIEngine(engine: ShoppingConnectAIEngine, sync
 (window as any).shouldBlockEngineForShoppingConnect = shouldBlockEngineForShoppingConnect;
 (window as any).getShoppingConnectAIEngine = getShoppingConnectAIEngine;
 (window as any).setShoppingConnectAIEngine = setShoppingConnectAIEngine;
+}
 
 console.log('[ShoppingConnectUtils] 📦 모듈 로드됨!');

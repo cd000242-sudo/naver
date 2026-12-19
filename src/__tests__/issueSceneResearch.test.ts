@@ -4,6 +4,14 @@ const heading = '영자와 옥순의 손도장은 영수에게';
 const sceneNeed = '영자와 옥순이 영수의 흰 티셔츠에 손도장을 남긴 장면';
 const query = {heading, sceneNeed, koreanQuery:'영수 35기 첫인상', eventQuery:'첫인상 선택', englishQuery:'', broaderQuery:'', fandomQuery:''};
 const topic = '나솔 35기 영수';
+it('uses the people and activity in the paragraph instead of conversational endings',()=>{
+ const set={...query,heading:'이동 중 관심의 변화',sceneNeed:'정숙이 영수나 상철을 알아보고 싶다고 밝힌 장면',headingBody:'정숙은 영식과 이동하면서 말투에 아쉬움을 느꼈어요.'};
+ const text=sceneLookup(topic,set,1);
+ expect(text).toContain('정숙');expect(text).toContain('말투');expect(text).not.toMatch(/영수나|싶다고|알아보고/);
+ const c={url:'https://example.com/1',sourceName:'naver',query:topic,photoCaption:'영수와 상철이 정숙의 취향을 알아보고 싶다고 했다.'};
+ const d={...c,url:'https://example.com/2',photoCaption:'영식과 이동하면서 말투에 아쉬움을 드러낸 정숙'};
+ expect(orderSectionPhotos([c,d],set.sceneNeed,new Set([d.url]),set.headingBody)[0]).toBe(d);
+});
 const post = (n:number) => ({link:'https://blog.naver.com/abc/'+n,title:'나는솔로 35기 첫인상'});
 const load = async (_id:string, n:string) => {
   const url='https://blogfiles.pstatic.net/photo'+n+'.jpg';
