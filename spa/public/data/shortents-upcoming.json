@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T15:51:15.488Z",
+ "builtAt": "2026-12-19T16:01:18.534Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,14 +11,79 @@
  "measured": 10,
  "candidates": [
   {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-19T14:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘굿파트너2’ 김혜윤, 재판에선 에이스더니…불륜 엄마 “1억 협박”엔...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-19T15:53:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001155814"
+    },
+    {
+     "title": "‘굿파트너2’ 권해효, 평범 악역일까 사연 있는 부친일까… 장나라 곁...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-19T15:06:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001155813"
+    },
+    {
+     "title": "'굿파트너2' 권해효 불륜녀, 아내 49재에 문자…\"좋은 곳 가시라고\"",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-19T15:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000789668"
+    }
+   ]
+  },
+  {
+   "keyword": "대법원장 탄핵 반대 시민",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-19T14:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "尹 탄핵 땐 국밥에 핫팩까지…그 많던 '개념 연예인'들, 지금은 어디에",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-19T15:56:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134803"
+    },
+    {
+     "title": "[쇼츠] 국힘, 탄핵 반대 거리 투쟁 \"정권 끝낼 때까지 분노 식어선 안 돼...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-19T15:32:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3458893"
+    },
+    {
+     "title": "[줌인] ‘탄핵 반대’ 대학가, 이제는 '집회 이후 역량’이 시험대",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-19T15:00:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612192351247474c80e3d9589_1"
+    }
+   ]
+  },
+  {
    "keyword": "종로 금은방 절도",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 3,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-19T14:22:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-19T14:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -41,46 +106,13 @@
      "link": "https://n.news.naver.com/mnews/article/366/0001212740?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-19T14:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘굿파트너2’ 권해효, 평범 악역일까 사연 있는 부친일까… 장나라 곁...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-19T15:06:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001155813"
-    },
-    {
-     "title": "'굿파트너2' 권해효 불륜녀, 아내 49재에 문자…\"좋은 곳 가시라고\"",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-19T15:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000789668"
-    },
-    {
-     "title": "굿파트너2 권해효, 장나라 친부?…11 화 예고",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-19T15:02:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612190140"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1214,
-  "matched": 605,
-  "avgLeadMin": 933,
+  "matched": 604,
+  "avgLeadMin": 934,
   "recent": [
    {
     "keyword": "하정우",
