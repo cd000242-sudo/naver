@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T02:17:33.163Z",
+ "builtAt": "2026-12-19T02:27:43.062Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 50,
-   "recent20": 11,
-   "press": 43,
+   "articles90": 53,
+   "recent20": 6,
+   "press": 44,
    "firstArticleAt": "2026-12-19T01:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李 대통령, 미국서 외교ㆍ안보 인선 마무리…강금실ㆍ홍익표 임명 재가",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-19T02:16:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2662942"
+     "title": "강금실 국정원장에 홍익표 통일장관…이 대통령 임명안 재가, 2기 외교안...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-19T02:20:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853180"
     },
     {
-     "title": "李 강금실·홍익표 임명 강행에 국힘 \"국민 비판 듣지도 않아\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-19T02:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006427966?sid=100"
+     "title": "'美 순방' 李, 강금실 국정원장·홍익표 통일장관 임명안 재가",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-19T02:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000563393?sid=100"
     },
     {
-     "title": "이 대통령, 강금실 국정원장·홍익표 통일장관 임명 재가",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-19T02:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000371283?sid=100"
+     "title": "[속보] 이 대통령, ‘강금실 국정원장·홍익표 통일장관’ 임명",
+     "press": "cjb.co.kr",
+     "publishedAt": "2026-12-19T02:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/655/0000034002?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한은 지방이전 반발",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 20,
+   "recent20": 5,
+   "press": 19,
+   "firstArticleAt": "2026-12-19T00:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령, 한은 지방 이전 반발에 \"국가 정책 협조하길\"",
+     "press": "newsway.co.kr",
+     "publishedAt": "2026-12-19T02:26:00.000Z",
+     "link": "https://www.newsway.co.kr/news/view?ud=2026121911241478729"
+    },
+    {
+     "title": "한은 지방이전 반발에 조상호 세종시장 \"최적지는 행정수도\"…시민사회...",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-19T02:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002540069?sid=100"
+    },
+    {
+     "title": "[속보]이재명 대통령 \"한은, 지방 이전 협조해야\"",
+     "press": "magazine.hankyung.com",
+     "publishedAt": "2026-12-19T02:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/050/0000114710?sid=101"
     }
    ]
   },
@@ -48,10 +80,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-19T00:49:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-19T01:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -74,75 +106,11 @@
      "link": "http://www.stoo.com/article.php?aid=110447946720"
     }
    ]
-  },
-  {
-   "keyword": "가요대축제 무대 장악",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-19T00:56:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘할머니가 되어서’ 아이들 소연, 낭만 가득한 연말 무대 선사 (가요대...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-19T02:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331685"
-    },
-    {
-     "title": "이즈나, '가요대축제' 완벽 정복… 그림자 전사부터 뱀파이어까지 파격...",
-     "press": "stardailynews.co.kr",
-     "publishedAt": "2026-12-19T01:46:00.000Z",
-     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604789"
-    },
-    {
-     "title": "아이들 소연, 'KBS 가요대축제' 레트로 무대 장악…세대 초월한 낭만",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-19T00:56:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110447737868"
-    }
-   ]
-  },
-  {
-   "keyword": "통화 중 70대 숨지게",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-19T01:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "70대 보행자 치어 숨지게 한 20대…과속·통화 중에도 무죄 확정된 이유",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-19T01:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396543?sid=102"
-    },
-    {
-     "title": "통화 중 과속하다 '무단횡단 70대' 숨지게 한 20대 무죄… 이유는?",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-19T01:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972415?sid=102"
-    },
-    {
-     "title": "통화 중 과속하다 사망사고 낸 20대…법원은 왜 무죄를 선고했나",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-19T01:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006427934?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1298,
+  "flagged": 1296,
   "matched": 649,
   "avgLeadMin": 910,
   "recent": [
