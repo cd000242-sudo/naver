@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T03:28:17.226Z",
+ "builtAt": "2026-12-19T03:38:20.218Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,49 +11,56 @@
  "measured": 18,
  "candidates": [
   {
-   "keyword": "대전 숙박시설 화재 심정지",
+   "keyword": "대구 행진 장동혁",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 34,
-   "recent20": 1,
-   "press": 31,
-   "firstArticleAt": "2026-12-19T01:59:00.000Z",
+   "articles90": 45,
+   "recent20": 4,
+   "press": 21,
+   "firstArticleAt": "2026-12-19T02:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대전 숙박시설 '화재' 30대 여성 심정지 … 6명 중경상",
-     "press": "safetimes.co.kr",
-     "publishedAt": "2026-12-19T03:16:00.000Z",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248769"
+     "title": "[속보] 대구서 ‘曺탄핵 규탄 국토대장정’ 출발...장동혁 참석",
+     "press": "cjb.co.kr",
+     "publishedAt": "2026-12-19T03:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/655/0000034004?sid=100"
     },
     {
-     "title": "대전 중리동 숙박업소서 불...30대 여성 심정지",
-     "press": "ccnnews.co.kr",
-     "publishedAt": "2026-12-19T03:08:00.000Z",
-     "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419777"
+     "title": "대구서 국회까지 360㎞…대법원장 탄핵 반대 행진 시작",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-19T03:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937906?sid=102"
     },
     {
-     "title": "대전 중리동 숙박시설 불…1명 심정지·5명 중상",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-19T03:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012316607?sid=102"
+     "title": "대구서 ‘대법원장 탄핵 반대’ 국토대장정 돌입…국회까지 열흘간 360㎞",
+     "press": "yeongnam.com",
+     "publishedAt": "2026-12-19T03:26:00.000Z",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261219029227646"
     }
    ]
   },
   {
    "keyword": "강금실 국정원장 홍익표",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 3,
-   "press": 23,
-   "firstArticleAt": "2026-12-19T02:01:00.000Z",
+   "articles90": 18,
+   "recent20": 1,
+   "press": 17,
+   "firstArticleAt": "2026-12-19T02:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-19T03:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411674?sid=100"
+    },
     {
      "title": "강금실 국정원장·홍익표 통일부 장관 임명",
      "press": "incheonilbo.com",
@@ -65,76 +72,6 @@
      "press": "news.einfomax.co.kr",
      "publishedAt": "2026-12-19T03:10:00.000Z",
      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450458"
-    },
-    {
-     "title": "野, 李대통령 '강금실·홍익표 임명'에 \"국민 비판에도 일방통행\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-19T03:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016508993?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "대구 행진 장동혁",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 44,
-   "recent20": 7,
-   "press": 20,
-   "firstArticleAt": "2026-12-19T02:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대구서 ‘대법원장 탄핵 반대’ 국토대장정 돌입…국회까지 열흘간 360㎞",
-     "press": "yeongnam.com",
-     "publishedAt": "2026-12-19T03:26:00.000Z",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261219029227646"
-    },
-    {
-     "title": "[시포TV] 장동혁 \"청년이 일어섰다\"…민주주의 수호 촉구",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-19T03:22:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369258"
-    },
-    {
-     "title": "깃발 든 장동혁과 국힘 의원·시민들, 360km 행진",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-19T03:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540076?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김남희 조희대 탄핵 사과",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 18,
-   "firstArticleAt": "2026-12-19T01:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'曺 탄핵 후폭풍'에 與 김남희 \"국민 설득 부족했다\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-19T03:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000563400?sid=100"
-    },
-    {
-     "title": "李대통령이 영입했던 與의원도 “曺탄핵 국민설득 부족…죄송”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-19T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573747?sid=100"
-    },
-    {
-     "title": "김남희 與법사위원 \"조희대 탄핵, 숙의·설득 부족 … 죄송하고 송구\"",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-19T03:16:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/19/2026121950021.html"
     }
    ]
   },
@@ -144,7 +81,7 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 1,
    "press": 8,
    "firstArticleAt": "2026-12-19T02:20:00.000Z",
    "exclusive": false,
@@ -163,10 +100,10 @@
      "link": "https://n.news.naver.com/mnews/article/021/0002841197?sid=100"
     },
     {
-     "title": "루비오 美국무 \"전작권 전환 협의 계속 진행 중 … 어느 정도 진전 있어...",
-     "press": "newdaily.co.kr",
+     "title": "한미 정상회담서 전작권·주한미군 논의…트럼프, 철수 가능성 언급",
+     "press": "news.bbsi.co.kr",
      "publishedAt": "2026-12-19T02:34:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/19/2026121950020.html"
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125914"
     }
    ]
   },
@@ -207,10 +144,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-19T02:08:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-19T02:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,40 +172,42 @@
    ]
   },
   {
-   "keyword": "유깻잎 가슴 재수술 만족",
+   "keyword": "공무원",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-19T02:00:00.000Z",
+   "firstArticleAt": "2026-12-19T02:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "유깻잎, 가슴 재수술 후기 “너무 만족”",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-19T02:36:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612190106"
+     "title": "부산공무원불자회, 임경모 실장 11대 회장 취임",
+     "press": "hyunbulnews.com",
+     "publishedAt": "2026-12-19T03:06:00.000Z",
+     "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507005"
     },
     {
-     "title": "유깻잎, 가슴 재수술에 만족 \"불편한 점들 완전히 사라져\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-19T02:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014393837"
+     "title": "[포토] 원주시·공무원노조 ‘근무시간 면제제도 노사합의’",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-19T02:52:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612190013?mtm_campaign=naver"
     },
     {
-     "title": "유깻잎, 가슴 재수술 공개..자신감 되찾았다! \"만족도 10000%\"",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-19T02:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000644403"
+     "title": "미성년자 성추행 혐의로 직위해제됐던 서울시 공무원 ‘무혐의’",
+     "press": "segye.com",
+     "publishedAt": "2026-12-19T02:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004184267?sid=102"
     }
    ]
   },
   {
    "keyword": "김상환 헌재소장 인사말",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
@@ -288,7 +227,7 @@
      "title": "김상환 헌재소장 토크콘서트 인사말",
      "press": "newsis.com",
      "publishedAt": "2026-12-19T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014393847?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/003/0014393851?sid=102"
     },
     {
      "title": "인사말 하는 김상환 헌재소장",
@@ -301,10 +240,28 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1296,
-  "matched": 647,
-  "avgLeadMin": 912,
+  "flagged": 1294,
+  "matched": 648,
+  "avgLeadMin": 917,
   "recent": [
+   {
+    "keyword": "시장",
+    "hitKeyword": "내년 코인 시장 전망",
+    "hitAt": "2026-12-19T12:30:00+09:00",
+    "leadMin": 4347
+   },
+   {
+    "keyword": "중국 메르스 확진",
+    "hitKeyword": "중국 메르스 확진자 사망",
+    "hitAt": "2026-12-19T12:30:00+09:00",
+    "leadMin": 113
+   },
+   {
+    "keyword": "대전 숙박시설 화재 심정지",
+    "hitKeyword": "대전 숙박시설 화재",
+    "hitAt": "2026-12-19T12:30:00+09:00",
+    "leadMin": 22
+   },
    {
     "keyword": "뉴스",
     "hitKeyword": "김정현 자사 뉴스 비판",
@@ -346,24 +303,6 @@
     "hitKeyword": "대전 숙박시설 화재",
     "hitAt": "2026-12-19T11:00:00+09:00",
     "leadMin": 3
-   },
-   {
-    "keyword": "이재명과 트럼프 악수",
-    "hitKeyword": "트럼프 주한미군 철수 거론",
-    "hitAt": "2026-12-19T10:00:00+09:00",
-    "leadMin": 85
-   },
-   {
-    "keyword": "이재명 트럼프 대통령",
-    "hitKeyword": "트럼프 주한미군 철수 거론",
-    "hitAt": "2026-12-19T10:00:00+09:00",
-    "leadMin": 75
-   },
-   {
-    "keyword": "트럼프 주한미군 철수",
-    "hitKeyword": "트럼프 주한미군 철수 거론",
-    "hitAt": "2026-12-19T10:00:00+09:00",
-    "leadMin": 4
    }
   ]
  }
