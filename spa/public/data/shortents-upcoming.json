@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T23:23:47.811Z",
+ "builtAt": "2026-12-19T23:33:50.834Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,176 +8,71 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 19,
+ "measured": 20,
  "candidates": [
   {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-19T22:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'굿파트너2' 장나라, 박해진 궤변에 폭발-권력의 민낯",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-19T23:16:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97150"
-    },
-    {
-     "title": "‘굿파트너2’ 최고 17.9% 거침없다…장나라, 권해효에 폭발 [TV핫스팟]",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-19T23:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000764163"
-    },
-    {
-     "title": "'굿파트너2' 박해진은 흔들렸지만…장나라, 권해효에 단호한 일침 \"잘못...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-19T23:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002091443"
-    }
-   ]
-  },
-  {
-   "keyword": "세르비아 폭발 러시아 배후",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-19T22:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美, 세르비아 공장 폭발 배후로 러시아 지목… 우크라이나 무기 지원 보...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-19T23:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001212761?sid=104"
-    },
-    {
-     "title": "\"세르비아 대폭발 배후는 러시아\"...유럽으로 번지는 '그림자전쟁'",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-19T23:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449336?sid=104"
-    },
-    {
-     "title": "\"세르비아 폭발 배후 러시아\"…美 정보당국, GRU '사보타주' 판단",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-19T23:02:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853431"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프 주한미군 철수",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-19T22:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美전문가들 \"트럼프, 거래주의 회귀...전작권·주한미군 청구서 대비해...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-19T23:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396556?sid=100"
-    },
-    {
-     "title": "“900억 달러 적자” 6번 말했다…트럼프가 보낸 불길한 사인 셋",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-19T23:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573792?sid=104"
-    },
-    {
-     "title": "\"북미 회담 준비 불분명\"...트럼프, G20 사진에 한국 넣고 일본 빼고",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-19T22:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449334?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "부동산",
+   "keyword": "롯데 자이언츠",
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-19T22:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[윤준의 부동산수첩] 다주택자의 남은 2년, 매도 순서에 세금 달라져",
-     "press": "nbntv.kr",
-     "publishedAt": "2026-12-19T23:20:00.000Z",
-     "link": "https://www.nbntv.kr/news/articleView.html?idxno=341271"
-    },
-    {
-     "title": "전국 부동산등기 신청 줄었는데···서울은 1년 새 26% 증가",
-     "press": "sisajournal-e.com",
-     "publishedAt": "2026-12-19T23:10:00.000Z",
-     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425895"
-    },
-    {
-     "title": "부동산시장 새 트렌드, '똘똘한 한 채'보다 '알짜 한 채'[박원갑의 집과...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-19T23:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354634?sid=110"
-    }
-   ]
-  },
-  {
-   "keyword": "놀면 뭐하니",
-   "sources": [
-    "nate"
-   ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-19T22:40:00.000Z",
+   "firstArticleAt": "2026-12-19T22:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘놀면 뭐하니’ 노래만 부르면 터진다‥시청률 6% ‘연속 시청률 3관왕...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-19T23:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001198619"
+     "title": "전라도 오려낸 지도 영상에 '좋아요'…롯데 투수 김현우 논란",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-19T23:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005457708?sid=102"
     },
     {
-     "title": "'놀면 뭐하니' 95 서울가요제, 로이킴 대상",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-19T23:14:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305091"
+     "title": "롯데 자이언츠 '아픈 손가락' 데이비슨, 마이애미 말린스행...40인 로스...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-19T22:45:00.000Z",
+     "link": "https://m.sports.naver.com/wbaseball/article/241/0003547515"
     },
     {
-     "title": "멜로망스 김민석, 춤 추고 ‘놀면 뭐하니’ 가요제 금상 받고 “로이야...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-19T22:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005655459"
+     "title": "마이애미 말린스, 롯데 출신 좌완 데이비슨에 스프링캠프 초청권…롱릴...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-19T22:08:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1184717"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1211,
-  "matched": 598,
-  "avgLeadMin": 924,
+  "flagged": 1212,
+  "matched": 602,
+  "avgLeadMin": 935,
   "recent": [
+   {
+    "keyword": "김민석 조희대 탄핵 당론",
+    "hitKeyword": "놀뭐 김민석 금상",
+    "hitAt": "2026-12-20T08:30:00+09:00",
+    "leadMin": 9636
+   },
+   {
+    "keyword": "김민석, 말바우시장 방문",
+    "hitKeyword": "놀뭐 김민석 금상",
+    "hitAt": "2026-12-20T08:30:00+09:00",
+    "leadMin": 1020
+   },
+   {
+    "keyword": "굿파트너 2",
+    "hitKeyword": "굿파트너2 권해효",
+    "hitAt": "2026-12-20T08:30:00+09:00",
+    "leadMin": 26
+   },
+   {
+    "keyword": "트럼프 주한미군 철수",
+    "hitKeyword": "트럼프 거래주의",
+    "hitAt": "2026-12-20T08:30:00+09:00",
+    "leadMin": 26
+   },
    {
     "keyword": "엄지성",
     "hitKeyword": "엄지성 2경기 연속골",
@@ -213,30 +108,6 @@
     "hitKeyword": "굿파트너2",
     "hitAt": "2026-12-20T06:00:00+09:00",
     "leadMin": 359
-   },
-   {
-    "keyword": "종로 금은방 절도",
-    "hitKeyword": "종로 금은방 절도",
-    "hitAt": "2026-12-20T06:00:00+09:00",
-    "leadMin": 349
-   },
-   {
-    "keyword": "이란 호르무즈 유조선 폭발",
-    "hitKeyword": "호르무즈 유조선 폭발 주장",
-    "hitAt": "2026-12-20T06:00:00+09:00",
-    "leadMin": 88
-   },
-   {
-    "keyword": "토트넘",
-    "hitKeyword": "리버풀 토트넘 제압",
-    "hitAt": "2026-12-20T06:00:00+09:00",
-    "leadMin": 67
-   },
-   {
-    "keyword": "하정우",
-    "hitKeyword": "하정우 유부초밥 인증",
-    "hitAt": "2026-12-19T23:30:00+09:00",
-    "leadMin": 925
    }
   ]
  }
