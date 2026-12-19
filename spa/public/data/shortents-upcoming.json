@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T22:43:33.901Z",
+ "builtAt": "2026-12-19T22:53:37.717Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 16,
  "candidates": [
   {
    "keyword": "세르비아 폭발 러시아 배후",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-19T21:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“미국 정보당국, 세르비아 방산공장 폭발 배후는 러시아 군 정보기관”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-19T22:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012316758?sid=104"
+    },
     {
      "title": "\"미국 정보당국, 세르비아 폭발 배후로 러시아 군정보국 지목\"",
      "press": "news.sbs.co.kr",
@@ -33,12 +39,38 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-19T22:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016509381?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "1255회 로또 당첨 번호",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-19T22:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"20억 잭팟\"... 제1255회 로또 '당첨번호·명당' 공개",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-19T22:48:00.000Z",
+     "link": "https://www.insight.co.kr/news/586807"
     },
     {
-     "title": "\"세르비아 대폭발 배후는 러시아\"...유럽으로 번지는 '그림자전쟁'",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-19T21:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449327?sid=104"
+     "title": "로또 1255회 당첨번호, 20억 주인공은?…경기도에서 4명 나와",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-12-19T22:26:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448926"
+    },
+    {
+     "title": "로또 1255회 당첨번호 20억, '1등 터지고 2등 전무한 곳 보니'",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-19T22:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000563452?sid=101"
     }
    ]
   },
@@ -78,8 +110,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1207,
-  "matched": 598,
-  "avgLeadMin": 938,
+  "matched": 597,
+  "avgLeadMin": 925,
   "recent": [
    {
     "keyword": "산타",
