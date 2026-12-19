@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T02:58:06.370Z",
+ "builtAt": "2026-12-19T03:08:09.931Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 14,
  "candidates": [
   {
-   "keyword": "강금실 국정원장 홍익표",
+   "keyword": "대전 숙박시설 화재 심정지",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 2,
-   "press": 32,
-   "firstArticleAt": "2026-12-19T01:30:00.000Z",
+   "articles90": 47,
+   "recent20": 5,
+   "press": 40,
+   "firstArticleAt": "2026-12-19T01:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호, 대전 숙박시설 화재에 \"인명 수색 최선\" 지시",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-19T03:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411668?sid=102"
+    },
+    {
+     "title": "대전 숙박시설 화재로 7명 부상…30대 여성 심정지",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-19T03:00:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97122"
+    },
+    {
+     "title": "대전시 대덕구 숙박업소서 화재…1명 심정지 등 6명 중경상",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-19T02:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000563398?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "강금실 홍익표 임명안 재가",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 28,
+   "recent20": 2,
+   "press": 26,
+   "firstArticleAt": "2026-12-19T01:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-19T03:06:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2662947"
+    },
+    {
+     "title": "李대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-19T03:06:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096957"
+    },
     {
      "title": "이대통령, 미국서 강금실 국정원장·홍익표 통일장관 임명…청문보고서...",
      "press": "pennmike.com",
      "publishedAt": "2026-12-19T02:46:00.000Z",
      "link": "https://www.pennmike.com/news/articleView.html?idxno=134784"
-    },
-    {
-     "title": "이 대통령, 강금실·홍익표 임명 재가…외교·안보라인 재정비",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-19T02:46:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324798&inflow=N"
-    },
-    {
-     "title": "이 대통령, 강금실 국정원장·홍익표 통일부 장관 임명안 재가",
-     "press": "vop.co.kr",
-     "publishedAt": "2026-12-19T02:38:00.000Z",
-     "link": "https://vop.co.kr/A00001698161.html"
-    }
-   ]
-  },
-  {
-   "keyword": "한은 지방이전 반발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-19T01:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령, 한은 지방 이전 반발에 \"정책 독립성 보장…예외 될 순 없어...",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-19T02:52:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=734490"
-    },
-    {
-     "title": "정점식 \"한은 이전 따르란 李대통령…고려인 강제 이주시킨 스탈린\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-19T02:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354248?sid=100"
-    },
-    {
-     "title": "이재명 대통령, 한은 지방 이전에 \"불편하겠지만 정책 협조\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-19T02:36:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787066"
     }
    ]
   },
@@ -79,30 +79,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-19T01:30:00.000Z",
+   "articles90": 16,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-19T01:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김남희, 조희대 탄핵 가결에 \"숙의·설득 부족, 죄송\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-19T03:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787072"
+    },
+    {
+     "title": "[속보] 민주 법사위원 작심 사과...“대법원장 탄핵, 숙의·국민 설득 부...",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-19T02:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000137390?sid=100"
+    },
     {
      "title": "이재명이 영입한 與의원도 “曺탄핵 국민설득 부족…죄송”",
      "press": "chosun.com",
      "publishedAt": "2026-12-19T02:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004016355?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "대법원장 규탄 총회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-19T01:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국민의힘, 대법원장 탄핵 반대 360㎞ 국토대장정…청년·시민 참여로 장...",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-19T03:01:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=327568"
     },
     {
-     "title": "與법사위원 김남희 \"曺탄핵 추진 과정서 숙의·국민설득 부족\" 사과",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-19T02:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144712?sid=100"
+     "title": "[펜앤현장] 10대 청소년들도 대법원장 탄핵 규탄하며 국회로...\"삼권분립...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-19T02:56:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134783"
     },
     {
-     "title": "'曺탄핵' 후폭풍에 與 내부서 자성론…\"죄송하다\" \"전면 쇄신해야\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-19T02:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222002?sid=100"
+     "title": "[토요와이드] 서울대·연세대도 학생총회…'탄핵 규탄' 대학가 확산",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-19T02:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000937904?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "전작권 전환 협의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-19T01:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한미 정상회담서 전작권·주한미군 논의…트럼프, 철수 가능성 언급",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-19T02:34:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125914"
+    },
+    {
+     "title": "루비오 美국무 \"전작권 전환 협의 계속 진행 중 … 어느 정도 진전 있어...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-19T02:34:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/19/2026121950020.html"
+    },
+    {
+     "title": "트럼프 '주한미군 철수' 거론…전작권 전환 협상 새 변수로",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-19T02:33:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095175"
     }
    ]
   },
@@ -111,10 +175,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-19T01:35:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-19T01:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,44 +203,68 @@
    ]
   },
   {
-   "keyword": "김민재 뮌헨, 브레멘 2-0 승리",
+   "keyword": "김상환 헌재소장 인사말",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 7,
+   "articles90": 5,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-19T01:30:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-19T01:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "8점! 8.25점! 8.5점!…'패스성공률 90%' 김민재, 잇단 최고 평점에 '황제...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-19T02:30:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/241/0003547475"
+     "title": "청소년들 만난 김상환 헌재소장 \"주춧돌인 헌법 흔들리면 모든 것 흔들...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-19T02:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000563394?sid=102"
     },
     {
-     "title": "\"이제 김민재가 뮌헨 주전이다\"...더 카이저(황제) 지목→브레멘전 압도...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-19T02:25:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000228412"
+     "title": "인사말 하는 김상환 헌재소장",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-19T02:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014393850?sid=102"
     },
     {
-     "title": "'김민재 풀타임' 뮌헨 3경기 만에 승리",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-19T02:17:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/052/0002449087"
+     "title": "김상환 헌재소장 토크콘서트 인사말",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-19T02:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014393847?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1296,
-  "matched": 647,
+  "flagged": 1298,
+  "matched": 650,
   "avgLeadMin": 913,
   "recent": [
+   {
+    "keyword": "뉴스",
+    "hitKeyword": "김정현 자사 뉴스 비판",
+    "hitAt": "2026-12-19T12:00:00+09:00",
+    "leadMin": 6544
+   },
+   {
+    "keyword": "김민재 풀타임 뮌헨 2-0 승리",
+    "hitKeyword": "김민재 최고 평점",
+    "hitAt": "2026-12-19T12:00:00+09:00",
+    "leadMin": 124
+   },
+   {
+    "keyword": "김민재 뮌헨 2-0 승리",
+    "hitKeyword": "김민재 최고 평점",
+    "hitAt": "2026-12-19T12:00:00+09:00",
+    "leadMin": 114
+   },
+   {
+    "keyword": "김민재 뮌헨, 브레멘 2-0 승리",
+    "hitKeyword": "김민재 최고 평점",
+    "hitAt": "2026-12-19T12:00:00+09:00",
+    "leadMin": 22
+   },
    {
     "keyword": "가요대축제 무대 장악",
     "hitKeyword": "김재중 가요대축제 출연",
@@ -212,30 +300,6 @@
     "hitKeyword": "트럼프 주한미군 철수 거론",
     "hitAt": "2026-12-19T10:00:00+09:00",
     "leadMin": 4
-   },
-   {
-    "keyword": "류효영 기습 뽀뽀",
-    "hitKeyword": "이태성 류효영 데이트",
-    "hitAt": "2026-12-19T10:00:00+09:00",
-    "leadMin": 4
-   },
-   {
-    "keyword": "통합심의 통과 8곳 재건축",
-    "hitKeyword": "강남 재건축 가격 하락",
-    "hitAt": "2026-12-19T09:00:00+09:00",
-    "leadMin": 1287
-   },
-   {
-    "keyword": "마우리시오 포체티노",
-    "hitKeyword": "포체티노 맨유 영입 자신",
-    "hitAt": "2026-12-19T09:00:00+09:00",
-    "leadMin": 115
-   },
-   {
-    "keyword": "김정은",
-    "hitKeyword": "트럼프 김정은 회담 가능성",
-    "hitAt": "2026-12-19T07:30:00+09:00",
-    "leadMin": 9746
    }
   ]
  }
