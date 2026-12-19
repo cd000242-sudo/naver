@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T04:08:29.740Z",
+ "builtAt": "2026-12-19T04:18:47.340Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "트럼프 주한미군 철수",
@@ -16,61 +16,29 @@
     "signal.bz"
    ],
    "articles90": 30,
-   "recent20": 4,
-   "press": 28,
-   "firstArticleAt": "2026-12-19T02:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美언론 \"주한미군 철수 위협 더 노골적\"…트럼프 '청구서' 논란",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-19T04:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014393953?sid=104"
-    },
-    {
-     "title": "美 중간선거 패배에도 '철군 카드' 꺼낸 트럼프…\"관세 협박 한계에 노...",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-19T04:00:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907403"
-    },
-    {
-     "title": "트럼프 \"적자지속땐 미군 철수\"...李대통령 \"한국 스스로 방어\"",
-     "press": "seouleconews.com",
-     "publishedAt": "2026-12-19T03:52:00.000Z",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95772"
-    }
-   ]
-  },
-  {
-   "keyword": "이 대통령 핵잠 원자력 협의",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 31,
-   "recent20": 9,
+   "recent20": 6,
    "press": 27,
-   "firstArticleAt": "2026-12-19T03:15:00.000Z",
+   "firstArticleAt": "2026-12-19T02:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "韓美 정상, 무역적자 해소 지속 협의키로…美, 주한미군 주둔 비용도 제...",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-19T04:02:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450463"
+     "title": "한미 정상회담 시종일관 '신경전'...트럼프, 안보·무역 내세워 통상압...",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-19T04:16:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065586338792749"
     },
     {
-     "title": "한미, 군함 건조 협력 강화…이 대통령, 핵잠·원자력 후속 협의 요청",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-19T04:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001168510?sid=100"
+     "title": "트럼프 '주한미군 철수' 공개언급…전작권 전환 부담 커지나",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-19T04:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550328?sid=101"
     },
     {
-     "title": "靑 “李대통령, 트럼프에 핵잠·원자력 협의 가속화 당부”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-19T04:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710477?sid=100"
+     "title": "트럼프, 이 대통령 앞 \"미군 철수\" 거론…전작권 협상 변수",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-19T04:08:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107439"
     }
    ]
   },
@@ -79,62 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 36,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-19T02:40:00.000Z",
+   "articles90": 29,
+   "recent20": 2,
+   "press": 15,
+   "firstArticleAt": "2026-12-19T02:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "장동혁 대표, 대법원장 탄핵 기각 청년 행진 참석",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-19T04:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016509040?sid=100"
+    },
+    {
+     "title": "'탄핵 규탄 행진' 찾은 장동혁...\"독재 맞서는 발걸음\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-19T04:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449119?sid=100"
+    },
     {
      "title": "[포토] 장동혁, '헌법 103조' 조끼 입고 대구 청년 도보행진 동참",
      "press": "sisafocus.co.kr",
      "publishedAt": "2026-12-19T03:58:00.000Z",
      "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369261"
-    },
-    {
-     "title": "대구서 국회까지 360km 걷는다…TK 청년들 ‘대법원장 탄핵 반대’ 행진",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-19T03:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710476?sid=100"
-    },
-    {
-     "title": "장동혁은 대구, 한동훈은 여의도…'당게' 갈등 속 '조희대 탄핵 반대' 각...",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-19T03:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144716?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "강금실 홍익표 임명 재가",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
-   "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-12-19T02:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "野 “李, 순방 중 문제 인사 5명째 기습 임명…민의 안중에 없어”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-19T04:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573748?sid=100"
-    },
-    {
-     "title": "국민의힘 “이 대통령, 순방 중 ‘문제투성이’ 장관 줄줄이 임명…민심...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-19T04:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012316613?sid=100"
-    },
-    {
-     "title": "국힘, 李 ‘강금실·홍익표 임명’에 “국민 비판에도 일방통행”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-19T04:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771004?sid=100"
     }
    ]
   },
@@ -143,62 +79,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-19T02:48:00.000Z",
+   "articles90": 14,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-19T02:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "텝스(TEPS), 개인정보 유출로 홈페이지 폐쇄…내부 관리 고유번호도 유...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-19T03:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411681?sid=102"
+     "title": "'토종 영어시험' 텝스 개인정보 유출…87시간 만에 인지",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-19T04:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168297?sid=102"
     },
     {
-     "title": "서울대 텝스 개인정보 유출…홈페이지 일시 폐쇄, 시험 접수 연장",
-     "press": "donga.com",
-     "publishedAt": "2026-12-19T03:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771003?sid=102"
+     "title": "서울대 '텝스' 홈페이지 개인정보 유출…시험 접수 기간 연장",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-19T04:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983368?sid=102"
     },
     {
-     "title": "텝스 홈페이지 해킹, 생년월일·전화번호 등 유출…임시 폐쇄",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-19T03:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005367604?sid=102"
+     "title": "영어시험 텝스 홈페이지 회원 개인정보 유출",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-19T04:14:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547687"
     }
    ]
   },
   {
-   "keyword": "딸기",
+   "keyword": "강금실 홍익표 임명 재가",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-19T02:41:00.000Z",
+   "articles90": 13,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-19T03:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "4만9000원 성심당 딸기시루가 19만9000원?…크리스마스 앞두고 구매대행...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-19T03:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858598?sid=103"
+     "title": "국힘, 李대통령 ‘강금실·홍익표 임명’에 “국익보다 내 편 챙기기”",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-19T04:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000164354?sid=100"
     },
     {
-     "title": "“정말 이상하네”…딸기값 4만원→1만원 ‘뚝’ 떨어졌는데 호텔 뷔페...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-19T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004694568?sid=101"
+     "title": "국민의힘 “이 대통령, 순방 중 ‘문제투성이’ 장관 줄줄이 임명…민심...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-19T04:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012316613?sid=100"
     },
     {
-     "title": "나주 일조량 60% 급감…세지멜론·딸기 농가 피해 확산",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-19T03:36:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572301"
+     "title": "野 “李, 순방 중 문제 인사 5명째 기습 임명…민의 안중에 없어”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-19T04:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573748?sid=100"
     }
    ]
   },
