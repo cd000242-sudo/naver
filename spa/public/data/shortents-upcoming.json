@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T15:41:11.848Z",
+ "builtAt": "2026-12-19T15:51:15.488Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 1,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-19T14:22:00.000Z",
    "exclusive": false,
@@ -48,10 +48,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-19T14:17:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-19T14:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -78,7 +78,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1215,
+  "flagged": 1214,
   "matched": 605,
   "avgLeadMin": 933,
   "recent": [
