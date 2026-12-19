@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T06:39:40.737Z",
+ "builtAt": "2026-12-19T06:49:44.847Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,100 +11,66 @@
  "measured": 18,
  "candidates": [
   {
-   "keyword": "핵잠 원자력 협의 속도",
+   "keyword": "트럼프에 황금 드라이버 선물",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 5,
-   "press": 16,
-   "firstArticleAt": "2026-12-19T05:10:00.000Z",
+   "articles90": 32,
+   "recent20": 4,
+   "press": 32,
+   "firstArticleAt": "2026-12-19T05:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령, 트럼프에 15m 이상 더 나간다는 코오롱 골프공 선물했다",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-19T06:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005457652?sid=100"
+    },
+    {
+     "title": "금관 다음엔 '황금 드라이버'...李대통령, 트럼프 이름 새겨 선물",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-19T06:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276805?sid=100"
+    },
+    {
+     "title": "거북선·금관 이어 황금빛 골프채…李대통령, 트럼프에 맞춤형 선물",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-19T06:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858615?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "핵잠 원자력 협의 속도",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 17,
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2026-12-19T05:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한미 정상, 조선 협력 확대에 공감대…李대통령 핵잠·원자력 협의 가속...",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-19T06:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002252698?sid=101"
+    },
+    {
+     "title": "李대통령, 핵잠·원자력 논의가속 당부…靑 \"내년초 실무협의 진전\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-19T06:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550335?sid=101"
+    },
     {
      "title": "李대통령 \"핵잠 협의 속도 내달라\"…트럼프는 무역적자·방위비 압박",
      "press": "weekly.chosun.com",
      "publishedAt": "2026-12-19T06:37:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/053/0000063975?sid=100"
-    },
-    {
-     "title": "원자력·핵잠 당부한 이 대통령…내년 초 실무협의 속도낼 듯",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-19T06:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411699?sid=100"
-    },
-    {
-     "title": "1년 공전한 핵잠 협상 가속…靑 “별도 양자협정도 추진”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-19T06:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004694585?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "대법원장 탄핵 총회 소집",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2026-12-19T05:11:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김상욱 울산시장 \"대법원장 정치적 비판과 탄핵은 구별돼야\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-19T06:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016509100?sid=100"
-    },
-    {
-     "title": "이화여대도 학생총회 소집 요구…대법원장 탄핵 안건",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-19T06:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005367623?sid=102"
-    },
-    {
-     "title": "이화여대 재학생 209명, 학생총회 소집 요구…조만간 개최 전망",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-19T06:30:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125927"
-    }
-   ]
-  },
-  {
-   "keyword": "리센느 원이 팬사인회 불참",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-19T05:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "리센느 원이, 건강 적신호...팬사인회도 불참",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-19T06:12:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787156"
-    },
-    {
-     "title": "리센느 원이 건강 문제로 팬사인회 불참…“갑작스러운 소식, 감기·발열...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-19T06:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/016/0002739263"
-    },
-    {
-     "title": "리센느 원이, 건강 이상으로 팬사인회 불참 \"감기·발열 증세...충분한 ...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-19T05:57:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001412325"
     }
    ]
   },
@@ -113,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 4,
-   "press": 7,
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
    "firstArticleAt": "2026-12-19T05:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조희대 탄핵 갈등 고조⋯과기원도 대학가 시국 선언 동참(종합)",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-19T06:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001085490?sid=100"
+    },
     {
      "title": "\"최고위직 현관·전관 콜라보\"…민주당, 조희대 탄핵 대리인단 직격",
      "press": "wolyo.co.kr",
@@ -131,12 +103,6 @@
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-19T06:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000972442?sid=100"
-    },
-    {
-     "title": "조희대 탄핵 대리인단 '전관예우' 논란…민주당 \"이종석·이은애 즉각 사...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-19T06:20:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853251"
     }
    ]
   },
@@ -173,15 +139,47 @@
    ]
   },
   {
-   "keyword": "실바 2라운드 MVP",
+   "keyword": "리센느 원이 팬사인회 불참",
    "sources": [
     "signal.bz",
-    "nate"
+    "daum"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-19T05:16:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-19T05:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "리센느 원이, 건강 적신호...팬사인회도 불참",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-19T06:12:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787156"
+    },
+    {
+     "title": "리센느 원이 건강 문제로 팬사인회 불참…“갑작스러운 소식, 감기·발열...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-19T06:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/016/0002739263"
+    },
+    {
+     "title": "리센느 원이, 건강 이상으로 팬사인회 불참 \"감기·발열 증세...충분한 ...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-19T05:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001412325"
+    }
+   ]
+  },
+  {
+   "keyword": "실바 2라운드 MVP",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-19T05:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -211,7 +209,7 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 3,
+   "recent20": 2,
    "press": 4,
    "firstArticleAt": "2026-12-19T05:54:00.000Z",
    "exclusive": false,
@@ -240,11 +238,10 @@
   {
    "keyword": "김민석, 말바우시장 방문",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-19T05:24:00.000Z",
    "exclusive": false,
@@ -263,42 +260,42 @@
      "link": "https://n.news.naver.com/mnews/article/002/0002471256?sid=102"
     },
     {
-     "title": "말바우시장서 상인 손 잡은 김민석 대표",
+     "title": "말바우시장서 상인과 대화 나누는 김민석 대표",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-19T05:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016509076?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/001/0016509081?sid=102"
     }
    ]
   },
   {
-   "keyword": "이재명 정부 맞서 총공격",
+   "keyword": "대법원장 탄핵 반대 구호 참가자",
    "sources": [
     "nate"
    ],
    "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-19T05:16:00.000Z",
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-19T06:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“지금은 싸울 때…이재명 정부 맞서 총공격 나서달라” 주문한 전직 대...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-19T06:00:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1184631"
+     "title": "대구·경북 청년 정치인·학생들 '조희대 탄핵 반대' 360㎞ 행진 출발",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-12-19T06:30:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=565058"
     },
     {
-     "title": "이명박 \"지금은 싸울 때, 李정부 맞서 총공격\"…與 \"무책임한 선동\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-19T05:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658444?sid=100"
+     "title": "국민의힘, 조희대 대법원장 탄핵 규탄 국토대장정 출정식 개최",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-19T06:24:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125925"
     },
     {
-     "title": "MB \"지금은 싸울 때…이재명 정부에 맞서 총공격 나서달라\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-19T05:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858607?sid=100"
+     "title": "구호 외치는 시국선언만민공공회 참가자들",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-19T06:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014394016?sid=100"
     }
    ]
   },
@@ -334,77 +331,13 @@
      "link": "https://m.entertain.naver.com/article/112/0003816132"
     }
    ]
-  },
-  {
-   "keyword": "유엔 사무총장 선출 실패",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-19T05:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "11차례 투표에도 유엔 사무총장 선출 실패… 65년 만에 대행 체제로",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-19T06:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016366?sid=104"
-    },
-    {
-     "title": "유엔 사무총장 선출 실패…65년 만에 임시 대행 체제",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-19T05:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000937949?sid=104"
-    },
-    {
-     "title": "강대국 거부권의 볼모 된 유엔 [김태훈의 의미 또는 재미]",
-     "press": "segye.com",
-     "publishedAt": "2026-12-19T05:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184286?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "강동원 닮고 베스티 감사합니다",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-19T05:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“강동원 살짝 닮고~”…베스티 ‘연애의 조건’ 역주행에 ‘진짜’ 강...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-19T05:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003547487"
-    },
-    {
-     "title": "베스티 노래에 강동원이 응답했다… SNS서 '연애의 조건' 깜짝 화답",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-19T05:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/469/0000972439"
-    },
-    {
-     "title": "강동원, '연애의 조건' 본인 등판해 화답 \"감사합니다\"…해령 \"꿈인가\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-19T05:19:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009354304"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1296,
-  "matched": 639,
-  "avgLeadMin": 910,
+  "flagged": 1294,
+  "matched": 637,
+  "avgLeadMin": 913,
   "recent": [
    {
     "keyword": "트럼프 주한미군 철수",
