@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T21:23:07.202Z",
+ "builtAt": "2026-12-19T21:33:10.163Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,44 +8,76 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 12,
  "candidates": [
+  {
+   "keyword": "강원 많은 눈",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-19T20:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[날씨] 흐린 일요일 동부지역 중심 비·눈…강원 산지 최대 30㎝ 눈",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-19T21:32:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=791093"
+    },
+    {
+     "title": "전국 흐리고 동부 지역 비·눈…강원 남부 산지 30㎝ 이상 폭설",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-19T21:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658498?sid=100"
+    },
+    {
+     "title": "[날씨] 강원 산지 최고 20㎝ 폭설…전국 흐리고 곳곳 비·눈",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-19T21:00:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69886"
+    }
+   ]
+  },
   {
    "keyword": "트럼프 주한미군 철수",
    "sources": [
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-19T20:01:00.000Z",
+   "firstArticleAt": "2026-12-19T20:31:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "李에게 \"골프보다 비즈니스\"라던 트럼프, 회담 전날 다음날 라운딩",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-19T21:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658501?sid=100"
+    },
+    {
+     "title": "미 전문가들 “트럼프, 극단적 거래주의로 회귀…전작권 전환에도 대가...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-19T21:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002837636?sid=104"
+    },
     {
      "title": "[단독]무역적자 꺼내든 트럼프…통상본부장 방미에 공정위 국장도 합류",
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-19T21:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006428067?sid=100"
-    },
-    {
-     "title": "[사설] \"합의 못 하면 떠날 것\"… 주한미군을 무역 협상 카드로 삼는 동...",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-19T21:00:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889840"
-    },
-    {
-     "title": "\"북미 회담 준비 불분명\"...트럼프, G20 사진에 한국 넣고 일본 빼고",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-19T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449316?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1211,
+  "flagged": 1212,
   "matched": 602,
   "avgLeadMin": 937,
   "recent": [
