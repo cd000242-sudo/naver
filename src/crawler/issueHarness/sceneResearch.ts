@@ -17,7 +17,9 @@ type Section = HeadingQuerySet & { headingBody?: string };
 export function sceneLookup(topic: string, set: Section, round: number): string {
   const episode = requestedCohort(topic);
   const main = episode ? topic.replace(/나솔|나는\s*solo/i, '나는솔로') : topic;
-  const clues = sceneTerms(set.sceneNeed || set.heading).map(w => w.replace(/(?<=.{2})(?:이나|나)$/, '')).filter(w => !main.toLowerCase().includes(w));
+  const scene = set.sceneNeed || set.heading;
+  const actionText = episode ? scene.replace(/(?:나는\s*(?:solo|솔로)|나솔)(?:에서|의)?/gi,' ') : scene;
+  const clues = sceneTerms(actionText).map(w => w.replace(/(?<=.{2})(?:이나|나)$/, '')).filter(w => !main.toLowerCase().includes(w));
   const specific = clues.filter(w => w.length >= 3);
   const base = main.slice(0, 52).trim();
   if (!round) return [base, ...(specific.length ? specific : clues).slice(0, 2)].join(' ');
@@ -29,6 +31,8 @@ export function sceneLookup(topic: string, set: Section, round: number): string 
     ), match => match[1]))];
     const action = details.find(term => term !== '인터뷰' && term !== '티셔츠') || details[0];
     if (cast.length >= 2 && action) return ['나는솔로', episode + '기', ...cast.slice(0,2), action].join(' ');
+    const quote = set.headingBody.slice(0,400).match(/["“‘]([가-힣]{2,10}\s+[가-힣]{2,10})(?=[\s.,!?"”’])/);
+    if (cast.length >= 2 && quote) return ['나는솔로', episode + '기', ...cast.slice(0,2), quote[1]].join(' ');
   }
   return [base, ...sceneTerms(set.heading).filter(w => !base.includes(w)).slice(0, 2), episode ? '방송' : '사진'].join(' ');
 }

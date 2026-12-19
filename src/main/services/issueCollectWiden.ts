@@ -171,7 +171,14 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
       const stopped = widenStoppedLine(options.signal?.aborted ? '사용자가 취소했습니다' : '이번 수집의 이미지 검사 한도를 모두 사용했습니다');
       emit(WIDEN_BAND_HIGH, stopped); lines.push(stopped); stoppedEarly = true; break;
     }
-    const repairPlan = buildRepairPlan(plan, pending, round, history);
+    // Preview the final deduplication and credit checks without placing anything.
+    // Spend limited visual inspections on real blanks before looking for cleaner
+    // alternatives. A mandatory role must still be repaired even with a fallback.
+    const reserved = options.sceneResearch && options.visionRoute && payload.mainKeyword
+      ? applyCreditedFallback(current, shared.creditedFallbackSink, payload.headings.map(h => h.title), registry.hashes).headings
+      : [];
+    const uncovered = new Set([...pending].filter(title => !reserved.includes(title) || currentGaps.some(g => g.heading === title)));
+    const repairPlan = buildRepairPlan(plan, uncovered.size ? uncovered : pending, round, history);
     if (!repairPlan.querySets.length) continue;
     const selected = new Set(repairPlan.querySets.map(set => set.heading));
     const phaseLow = WIDEN_BAND_LOW + round * (WIDEN_BAND_HIGH - WIDEN_BAND_LOW) / REPAIR_PHASE_LIMITS.length;

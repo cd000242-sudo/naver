@@ -41,6 +41,22 @@ describe('collectWithAutoWiden — credited fallback', () => {
   }
   const calls = (deps: IssueWidenDeps) => (deps.collect as unknown as ReturnType<typeof vi.fn>).mock.calls as Array<[typeof payload, Record<string, any>]>;
 
+  it('spends the next search on uncovered sections after credit and duplicate checks', async () => {
+    const { deps, options } = setup(async (_p,opts) => {
+      if (first(opts)) {
+        put(opts,'가',marked('a',{evidenceLevel:'direct'}));
+        put(opts,'나',marked('a',{evidenceLevel:'context'}));
+        put(opts,'다',marked('d',{pageUrl:''}));
+        return result({가:[],나:[],다:[]});
+      }
+      return result({나:['n'],다:['d']});
+    }, { sceneResearch:vi.fn(async()=>[]) });
+    const out=await collectWithAutoWiden(payload,options,deps);
+    expect(calls(deps)[1][0].headings.map(h=>h.title)).toEqual(['나','다']);
+    expect(out.images['가']).toHaveLength(1);
+    expect(out.images['나']).toEqual(['n']);
+  });
+
   it('hands the same sink to the first run and to every repair run (and keeps one the caller supplied)', async () => {
     const { deps, options } = setup(async (_p, opts) => (first(opts) ? result({ 가: ['a'], 나: [], 다: [] }) : result({ 나: [], 다: [] })));
     await collectWithAutoWiden(payload, options, deps);

@@ -13,6 +13,11 @@ it('uses the people and activity in the paragraph instead of conversational endi
  expect(orderSectionPhotos([c,d],set.sceneNeed,new Set([d.url]),set.headingBody)[0]).toBe(d);
 });
 const post = (n:number) => ({link:'https://blog.naver.com/abc/'+n,title:'나는솔로 35기 첫인상'});
+it('avoids spending a query on programme boilerplate and finds the actual quote',()=>{
+ const set={...query,sceneNeed:'정숙이 나는 SOLO에서 영수의 외모와 태도에 호감을 말하는 장면',headingBody:'정숙은 영수의 태도에 호감을 보였다. 정숙은 "가까이서 보니 생각보다 외모가 좋더라"고 말했다.'};
+ expect(sceneLookup(topic,set,0)).not.toMatch(/\bsolo\b/i);
+ expect(sceneLookup(topic,set,2)).toContain('정숙 영수 가까이서 보니');
+});
 it('uses the paragraph participants and action even when the main subject is elsewhere',()=>{
  const set={...query,heading:'마음이 움직였어요',headingBody:'정숙은 영식과 함께 이동하면서 말투가 아쉬웠어요. 영수에게 관심을 보였어요.'};
  expect(sceneLookup(topic,set,2)).toBe('나는솔로 35기 정숙 영식 말투');
