@@ -8,23 +8,23 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "대법원장 탄핵 반대 시민",
-          "title": "대법원장 탄핵 반대 시민",
-          "rawKeyword": "대법원장 탄핵 반대 시민",
+          "keyword": "종로 금은방서 50대 귀금속 절도 체포",
+          "title": "종로 금은방서 50대 귀금속 절도 체포",
+          "rawKeyword": "종로 금은방서 50대 귀금속 절도 체포",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
           "expansions": [
-            "대법원장 탄핵 반대",
-            "대법원장 탄핵",
-            "대법원장 탄핵 이유",
-            "대법원장 탄핵 요건",
-            "조희대 탄핵 반대",
-            "조희대 대법원장",
-            "대법원장 임기",
-            "대법원장 임명"
+            "종로 귀금속상가",
+            "종로 맛집",
+            "종로3가",
+            "종로 가볼만한곳",
+            "종로 놀거리",
+            "종로 금은방",
+            "종로 술집",
+            "종로 야장"
           ],
-          "expansionSeed": "대법원장"
+          "expansionSeed": "종로"
         },
         {
           "id": "naver-2",
@@ -50,53 +50,11 @@
         {
           "id": "naver-3",
           "rank": 3,
-          "keyword": "종로 금은방 절도",
-          "title": "종로 금은방 절도",
-          "rawKeyword": "종로 금은방 절도",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "naver",
-          "expansions": [
-            "종로 금은방",
-            "종로 맛집",
-            "종로3가",
-            "종로 귀금속상가",
-            "종로 가볼만한곳",
-            "종로 놀거리",
-            "종로 술집",
-            "종로 야장"
-          ],
-          "expansionSeed": "종로"
-        },
-        {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "트럼프 주한미군 철수",
-          "title": "트럼프 주한미군 철수",
-          "rawKeyword": "트럼프 주한미군 철수",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "주한미군 철수",
-            "트럼프 주한미군",
-            "트럼프 임기",
-            "트럼프 탄핵",
-            "트럼프 나무위키",
-            "트럼프 이란",
-            "트럼프카드",
-            "트럼프 김정은"
-          ],
-          "expansionSeed": "트럼프"
-        },
-        {
-          "id": "naver-5",
-          "rank": 5,
           "keyword": "사법독립 수호 장동혁",
           "title": "사법독립 수호 장동혁",
           "rawKeyword": "사법독립 수호 장동혁",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
+          "priority": 98,
           "source": "naver",
           "expansions": [
             "장동혁프로필",
@@ -111,13 +69,76 @@
           "expansionSeed": "장동혁"
         },
         {
+          "id": "naver-4",
+          "rank": 4,
+          "keyword": "굿파트너 2",
+          "title": "굿파트너 2",
+          "rawKeyword": "굿파트너 2",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "naver",
+          "expansions": [
+            "굿파트너 2 시간",
+            "굿파트너 2화",
+            "굿파트너 2 10회 줄거리",
+            "굿파트너 2화 배우",
+            "굿파트너 2화 줄거리",
+            "굿파트너 2 한변",
+            "굿파트너 2화 조연",
+            "굿파트너 2회"
+          ],
+          "expansionSeed": "굿파트너 2"
+        },
+        {
+          "id": "naver-5",
+          "rank": 5,
+          "keyword": "트럼프 주한미군 철수",
+          "title": "트럼프 주한미군 철수",
+          "rawKeyword": "트럼프 주한미군 철수",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "naver",
+          "expansions": [
+            "주한미군 철수",
+            "트럼프 주한미군",
+            "트럼프 임기",
+            "트럼프 탄핵",
+            "트럼프 나무위키",
+            "트럼프 이란",
+            "트럼프카드",
+            "트럼프 김정은"
+          ],
+          "expansionSeed": "트럼프"
+        },
+        {
           "id": "naver-6",
           "rank": 6,
-          "keyword": "정형돈 지드래곤 번호 지웠다",
-          "title": "정형돈 지드래곤 번호 지웠다",
-          "rawKeyword": "정형돈 지드래곤 번호 지웠다",
+          "keyword": "솔비 이규한 사랑 이야기",
+          "title": "솔비 이규한 사랑 이야기",
+          "rawKeyword": "솔비 이규한 사랑 이야기",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "이규한 솔비",
+            "솔비 이규한",
+            "이규한 남유정",
+            "이규한 유정",
+            "이규한 나무위키",
+            "이규한 집안",
+            "남유정 이규한",
+            "유정 이규한"
+          ],
+          "expansionSeed": "이규한"
+        },
+        {
+          "id": "naver-7",
+          "rank": 7,
+          "keyword": "정형돈 지드래곤 번호 삭제",
+          "title": "정형돈 지드래곤 번호 삭제",
+          "rawKeyword": "정형돈 지드래곤 번호 삭제",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 94,
           "source": "naver",
           "expansions": [
             "정형돈 나무위키",
@@ -132,34 +153,34 @@
           "expansionSeed": "정형돈"
         },
         {
-          "id": "naver-7",
-          "rank": 7,
-          "keyword": "로또 1등 14명 각 20억 받을 듯",
-          "title": "로또 1등 14명 각 20억 받을 듯",
-          "rawKeyword": "로또 1등 14명 각 20억 받을 듯",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "naver",
-          "expansions": [
-            "로또 1등",
-            "로또1등",
-            "로또 1등 당첨금",
-            "로또1등도출근",
-            "로또1등지역",
-            "로또판매점",
-            "생방송 행복드림 로또 6/45",
-            "로또 모바일구매"
-          ],
-          "expansionSeed": "로또"
-        },
-        {
           "id": "naver-8",
           "rank": 8,
+          "keyword": "중국 메르스 확진",
+          "title": "중국 메르스 확진",
+          "rawKeyword": "중국 메르스 확진",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 93,
+          "source": "naver",
+          "expansions": [
+            "중국 환율",
+            "중국집",
+            "중국 여행",
+            "중국 입국신고서",
+            "중국 무비자",
+            "중국 이심",
+            "중국 지도",
+            "중국동방항공"
+          ],
+          "expansionSeed": "중국"
+        },
+        {
+          "id": "naver-9",
+          "rank": 9,
           "keyword": "남현희",
           "title": "남현희",
           "rawKeyword": "남현희",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 93,
+          "priority": 92,
           "source": "naver",
           "expansions": [
             "전청조 남현희",
@@ -174,44 +195,25 @@
           "expansionSeed": "남현희"
         },
         {
-          "id": "naver-9",
-          "rank": 9,
-          "keyword": "엄지성",
-          "title": "엄지성",
-          "rawKeyword": "엄지성",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 92,
-          "source": "naver",
-          "expansions": [
-            "엄지성 나무위키",
-            "엄지성선수",
-            "엄지성 군대",
-            "엄지성소속팀",
-            "엄지성포지션",
-            "엄지성국적"
-          ],
-          "expansionSeed": "엄지성"
-        },
-        {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "프랑스 부부 성관계 의무 민법",
-          "title": "프랑스 부부 성관계 의무 민법",
-          "rawKeyword": "프랑스 부부 성관계 의무 민법",
+          "keyword": "스페이스X 더블 캐치 재도전",
+          "title": "스페이스X 더블 캐치 재도전",
+          "rawKeyword": "스페이스X 더블 캐치 재도전",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "프랑스 시위",
-            "프랑스 시간",
-            "프랑스 국기",
-            "프랑스 대통령",
-            "프랑스혁명",
-            "프랑스 여행",
-            "쁘띠프랑스",
-            "프랑스어"
+            "스페이스X 주가",
+            "테슬라 스페이스X 합병",
+            "재도전특별자금",
+            "재도전성공패키지",
+            "경기도 재도전론",
+            "재도전창업패키지",
+            "재도전지원금",
+            "재도전 뜻"
           ],
-          "expansionSeed": "프랑스"
+          "expansionSeed": "스페이스X"
         }
       ]
     },
@@ -433,32 +435,11 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "종로 금은방서 50대",
-          "title": "종로 금은방서 50대",
-          "rawKeyword": "종로 금은방서 50대",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 100,
-          "source": "nate",
-          "expansions": [
-            "종로 맛집",
-            "종로3가",
-            "종로 귀금속상가",
-            "종로 가볼만한곳",
-            "종로 놀거리",
-            "종로 금은방",
-            "종로 술집",
-            "종로 야장"
-          ],
-          "expansionSeed": "종로"
-        },
-        {
-          "id": "nate-2",
-          "rank": 2,
           "keyword": "정형돈 지드래곤 번호",
           "title": "정형돈 지드래곤 번호",
           "rawKeyword": "정형돈 지드래곤 번호",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 99,
+          "priority": 100,
           "source": "nate",
           "expansions": [
             "정형돈 나무위키",
@@ -473,67 +454,88 @@
           "expansionSeed": "정형돈"
         },
         {
+          "id": "nate-2",
+          "rank": 2,
+          "keyword": "조희대 탄핵 학생총회",
+          "title": "조희대 탄핵 학생총회",
+          "rawKeyword": "조희대 탄핵 학생총회",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "nate",
+          "expansions": [
+            "조희대 탄핵",
+            "조희대 탄핵 이유",
+            "조희대 탄핵 반대",
+            "조희대 탄핵안",
+            "조희대 대법원장",
+            "조희대 나무위키",
+            "조희대 윤석열",
+            "조희대 임기"
+          ],
+          "expansionSeed": "조희대"
+        },
+        {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "천천히 강렬하게",
-          "title": "천천히 강렬하게",
-          "rawKeyword": "천천히 강렬하게",
+          "keyword": "서울 9℃ 속",
+          "title": "서울 9℃ 속",
+          "rawKeyword": "서울 9℃ 속",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "천천히 강렬하게 아역",
-            "천천히 강렬하게 수위",
-            "천천히 강렬하게 등장인물",
-            "천천히 강렬하게 나무위키",
-            "천천히 강렬하게 아역배우",
-            "천천히 강렬하게 작가",
-            "천천히 강렬하게 몇부작",
-            "천천히 강렬하게 공개시간"
+            "서울 날씨",
+            "오늘 서울 날씨",
+            "서울 가볼만한곳",
+            "서울 놀거리",
+            "서울 팝업",
+            "서울 전시회",
+            "서울 맛집",
+            "에어서울"
           ],
-          "expansionSeed": "천천히 강렬하게"
+          "expansionSeed": "서울"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "대법원장 탄핵",
-          "title": "대법원장 탄핵",
-          "rawKeyword": "대법원장 탄핵",
+          "keyword": "쌈디 콘서트 인기는",
+          "title": "쌈디 콘서트 인기는",
+          "rawKeyword": "쌈디 콘서트 인기는",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "대법원장 탄핵 이유",
-            "대법원장 탄핵 반대",
-            "대법원장 탄핵 사유",
-            "대법원장 탄핵 의결 정족수",
-            "대법원장 탄핵 요건",
-            "대법원장 탄핵 절차",
-            "대법원장 탄핵 여론조사",
-            "대법원장 탄핵 사례"
+            "쌈디 콘서트",
+            "쌈디 나무위키",
+            "쌈디 신곡",
+            "쌈디 레이디제인",
+            "쌈디 조카",
+            "쌈디 성시경",
+            "쌈디 노래",
+            "쌈디 사투리랩"
           ],
-          "expansionSeed": "대법원장 탄핵"
+          "expansionSeed": "쌈디"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "신의 구슬",
-          "title": "신의 구슬",
-          "rawKeyword": "신의 구슬",
+          "keyword": "철수 노골적 북미회담",
+          "title": "철수 노골적 북미회담",
+          "rawKeyword": "철수 노골적 북미회담",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "신의 구슬 ott",
-            "신의 구슬 재방송",
-            "신의 구슬 몇부작",
-            "신의 구슬 넷플릭스",
-            "신의 구슬 등장인물",
-            "신의 구슬 나무위키",
-            "신의 구슬 원작",
-            "신의 구슬 시청률"
+            "보스의 노골적 취향",
+            "노골적 뜻",
+            "보스노골적취향",
+            "보스의 노골적",
+            "노골적이다",
+            "노골적인",
+            "보스노골적취향 ost",
+            "보스의 노골적인"
           ],
-          "expansionSeed": "신의 구슬"
+          "expansionSeed": "노골적"
         }
       ]
     },
@@ -1639,8 +1641,8 @@
             "내공 뜻"
           ],
           "expansionSeed": "매출",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-19T15:48:50.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122000430341076_1.jpg",
           "insight": {
@@ -1697,8 +1699,8 @@
             "남다른성향테스트"
           ],
           "expansionSeed": "남다른",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-19T15:21:29.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121923314839365_1.jpg",
           "insight": {
@@ -1755,8 +1757,8 @@
             "유정 이규한"
           ],
           "expansionSeed": "이규한",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-19T15:19:40.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026121923321314614_1.jpg",
           "insight": {
@@ -2193,5 +2195,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-19T17:12:08.879Z"
+  "updatedAt": "2026-12-19T18:11:07.669Z"
 }
