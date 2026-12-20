@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T22:06:27.944Z",
+ "builtAt": "2026-12-20T22:16:31.140Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,58 +8,153 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
+  {
+   "keyword": "미 국방수권법 처리 무산",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 16,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-20T21:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 국방수권법, 65년 만에 연내 처리 불발…주한미군 감축 견제도 차질",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-20T22:09:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221000011"
+    },
+    {
+     "title": "美 국방수권법 연내 처리 사실상 무산…주한미군 감축 견제 약화되나",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-20T22:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168494?sid=104"
+    },
+    {
+     "title": "미 국방수권법 65년 만에 연내 처리 무산...트럼프, 부정선거론 만지작",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-20T22:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449603?sid=104"
+    }
+   ]
+  },
   {
    "keyword": "경찰 우회전 집중단속",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
+   "articles90": 14,
+   "recent20": 2,
+   "press": 14,
    "firstArticleAt": "2026-12-20T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "“범칙금 6만원에 벌점 15점”…오늘부터 경찰이 집중단속하는 ‘이것’",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-20T22:14:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1184891"
+    },
+    {
+     "title": "경찰, 오늘부터 3개월간 우회전 일시정지 집중단속",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-20T22:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142824?sid=102"
+    },
+    {
      "title": "경찰, 잇따른 스쿨존 사망사고에 우회전 일시정지 위반 집중단속",
      "press": "jnilbo.com",
      "publishedAt": "2026-12-20T21:47:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095496"
-    },
-    {
-     "title": "빨간불 우회전에 또 아이가 숨졌다...오늘부터 석 달간 집중단속",
-     "press": "jibs.co.kr",
-     "publishedAt": "2026-12-20T21:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/661/0000088376?sid=102"
-    },
-    {
-     "title": "오늘부터 우회전 집중단속…운전자들 ‘이때’ 반드시 멈춰야",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-20T21:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000137549?sid=102"
     }
    ]
   },
   {
-   "keyword": "23일 총학 탄핵 반대",
+   "keyword": "자산",
    "sources": [
-    "nate"
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 5,
+   "press": 7,
+   "firstArticleAt": "2026-12-20T21:04:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[디지털자산법의 역설①] 금융사처럼 규제하고 금융사처럼 영업은 못 한...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-20T22:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168493?sid=101"
+    },
+    {
+     "title": "한국자산신탁, 신규 수주 절반 이상 정비사업…광명 재건축으로 사업축...",
+     "press": "socialvalue.kr",
+     "publishedAt": "2026-12-20T22:06:00.000Z",
+     "link": "https://www.socialvalue.kr/news/view/1065596874392387"
+    },
+    {
+     "title": "“월급 250 중에 200 저축” 50억 자산가 비결",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-20T22:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841360?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "안원잘부",
+   "sources": [
+    "daum"
    ],
    "articles90": 6,
    "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-20T20:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "리센느 원이, 역주행 이끈 '안원잘부' 장기 휴방…\"잠깐일까 봐 무섭다...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-20T22:02:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=791200"
+    },
+    {
+     "title": "'2026 역주행 신화' 리센느 원이, 유튜브 채널 '안원잘부' 장기 휴방 발...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-20T21:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222164?sid=102"
+    },
+    {
+     "title": "리센느 원이 유튜브 채널 '안원잘부' 장기 휴방…촬영 일정 부족에 콘텐...",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-20T21:38:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095494"
+    }
+   ]
+  },
+  {
+   "keyword": "총학 공동행동 23일 탄핵반대",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-20T21:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[천지일보 이슈종합] 정년연장 상생책·핵잠 협의 물꼬·조희대 탄핵 규...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-20T22:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459074"
+     "title": "총학 공동행동 23일 탄핵반대 국회 행진…고려대 이어 부산대·연세대 ...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-20T22:14:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305564"
     },
     {
      "title": "[YTN 실시간뉴스] 총학공동행동 \"정치보복 반대 23일 총궐기\"",
@@ -81,7 +176,7 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-20T20:48:00.000Z",
    "exclusive": false,
@@ -142,9 +237,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1059,
-  "matched": 505,
-  "avgLeadMin": 852,
+  "flagged": 1060,
+  "matched": 502,
+  "avgLeadMin": 853,
   "recent": [
    {
     "keyword": "미국 정부 AI 해킹",
