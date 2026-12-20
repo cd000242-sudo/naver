@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T21:16:13.341Z",
+ "builtAt": "2026-12-20T21:26:16.117Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "미 상원 반도체 수출통제법 통과",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
+   "articles90": 12,
+   "recent20": 4,
+   "press": 12,
    "firstArticleAt": "2026-12-20T19:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "美상원, ‘中 첨단 AI칩 수출통제법’ 만장일치 통과",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-20T21:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001212879?sid=104"
+    },
+    {
+     "title": "美상원, 中 첨단 AI칩 접근 막는 ‘수출통제법’ 만장일치 통과",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-20T21:18:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612210008?mtm_campaign=naver"
+    },
+    {
      "title": "대중 반도체·제조장비 수출통제 법안 美 상원 통과…“삼전닉스에도 영...",
      "press": "dt.co.kr",
      "publishedAt": "2026-12-20T21:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/029/0003065447?sid=105"
-    },
-    {
-     "title": "美 상원, 대중 AI 반도체 수출통제 강화…韓도 영향권",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-20T21:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003498928?sid=105"
-    },
-    {
-     "title": "美 상원, 반도체 수출통제 강화법 통과…韓 기업도 영향권",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-20T21:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858795?sid=104"
     }
    ]
   },
@@ -48,9 +48,9 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
    "firstArticleAt": "2026-12-20T20:00:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -68,10 +68,10 @@
      "link": "https://www.newspim.com/news/view/20261221000004"
     },
     {
-     "title": "“대법원장 탄핵은 정치보복”… 30개 대학 23일 국회 행진",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-20T20:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710618?sid=102"
+     "title": "전국대학 총학, 모레 ‘탄핵 규탄’ 대규모 집회…국회로 행진",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-20T21:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012316934?sid=102"
     }
    ]
   },
@@ -81,7 +81,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-20T20:24:00.000Z",
    "exclusive": false,
@@ -110,8 +110,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1061,
-  "matched": 509,
+  "flagged": 1059,
+  "matched": 507,
   "avgLeadMin": 833,
   "recent": [
    {
