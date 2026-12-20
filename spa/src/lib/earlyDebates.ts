@@ -52,7 +52,14 @@ function outlets(reports:Article[]){
  });
 }
 type Lens=[test:RegExp,category:string,hook:string,left:string,right:string,check:string,photo:string];
+const scheduleChange=/(집회|결의대회|시위|농성|파업)(?:를|을|가|이)?\s*(?:전격\s*)?(취소|철회|접었다|보류|연기|유보)(?:했다|됐다|하기로)?[.!…’'"]*$/;
+const costTransfer=/^(?=.*(?:고객|소비자|업체|대리점|가맹점|구매자))(?=.*(?:비용|설치비|배송비|사다리차|운반비|수수료|배달비|추가금|반품비))(?=.*(?:거부|전가|부담|떠넘|대신|안 낸|납부))/;
+const relocation=/(?:(?:본점|본사|기관|청사|지방|지역|수도권)\s*이전|이전\s*(?:강행|반발|추진|후보지|계획))/;
 const lenses:Lens[]=[
+ [scheduleChange,'사회','일정을 접으면 요구도 바뀌나?','취소하거나 미룬 것은 행사 일정인가, 요구 자체인가?','주최 측이 다시 협상할 조건이나 다음 일정도 공지했나?','취소 공지와 직전 요구안을 함께 열고 유지·철회·미정인 항목을 나누세요.','주최 측의 날짜가 적힌 변경 공지와 직전 요구 문장을 나란히 두세요.'],
+ [costTransfer,'생활경제','고객이 내지 않은 비용, 결국 누가 냈을까?','계약서에는 어떤 조건에서 고객이 비용을 부담한다고 돼 있나?','실제 정산에서는 판매자와 대리점, 고객 중 누가 부담했나?','계약 시 안내와 정산 내역, 당사자 설명을 확인하세요. 특정 거래를 전체 관행으로 확대하지 마세요.','개인정보를 가린 견적서와 정산서에서 같은 비용 항목을 표시하세요.'],
+ [relocation,'사회','주소가 바뀌면 실제로 옮기는 업무는 어디까지일까?','어디까지 확정됐고 누가 이동 대상인가?','현장에 남아야 하는 기능과 옮길 수 있는 업무는 어떻게 구분하나?','공식 이전 계획에서 장소·업무·시행일을 분리하고 발표자의 발언과 의결된 내용을 대조하세요.','공식 계획의 이전 대상 부서와 잔류 업무가 함께 보이는 표를 사용하세요.'],
+ [/^(?=.*(?:환불|취소|위약금))(?=.*(?:예약|결제|예매|항공|숙소|입장권))/,'생활경제','하루 차이로 돌려받을 금액이 달라질까?','예약일과 실제 이용일 중 언제부터 취소 기한을 셀까?','업체가 취소했을 때도 같은 규정이 적용될까?','결제 시점의 약관에서 기준 시간, 예외, 취소 주체를 확인한 뒤 같은 가격으로 비교하세요.','주문번호를 가린 환불 일정표에서 경계가 되는 시각을 보여 주세요.'],
  [/오심|판정|심판|VAR|퇴장|챌린지|비디오\s*판독/,'스포츠','같은 장면을 봤는데 어디서 판정이 갈릴까?','화면을 멈췄을 때 항의한 쪽은 어느 순간을 보고 있을까?','심판이 규정을 적용하는 기준 시점도 그 순간일까?','중계 원본의 직전·직후와 해당 시즌 규정, 심판 설명을 대조하세요.','판정 직전 공과 선이 보이는 공식 장면과 직후의 위치를 비교하세요.'],
  [/위약금|환불|수수료|요금|가격\s*인상|배달비|구독료|할증|부담금|인상안/,'생활경제','같은 날 이용해도 누가 더 내게 될까?','이용자는 언제부터 얼마를 더 내게 될까?','운영자가 밝힌 비용과 면제·유예 조건은 무엇일까?','현행표와 변경표에서 대상·시행일·예외를 맞추고 같은 이용량으로 계산하세요.','가격표의 기존 금액과 바뀐 금액, 예외 문구가 함께 보이는 공식 안내를 고르세요.'],
  [/통학|통행|통로|출입|놀이터|재건축|아파트|입주민|단지|주차장/,'주거','매일 지나던 길, 어디까지 함께 쓸 수 있을까?','이용을 제한하면 누가 얼마나 돌아가야 할까?','관리 책임과 비용은 누가 부담하며 어떤 규칙이 적용될까?','실제 경계와 관리 주체, 적용 중인 공지, 우회 동선을 구분하세요.','얼굴과 주소가 보이지 않는 출입 경계나 직접 만든 두 경로 비교도를 쓰세요.'],
@@ -71,22 +78,46 @@ function build(pair:string[],reports:Article[],now:number){
  const rising=previous>0&&current>previous&&current>=2;
  const initial=now-first.at<=90*60000;
  const joined=sorted.map(s=>s.title).join(' ');
- const [,,question,left,right,check,photo]=lenses.find(([test])=>test.test(joined))!;
- const defaultCategory=lenses.find(([test])=>test.test(joined))![1];
+ const changed=sorted.map(s=>s.title.match(scheduleChange)).find(Boolean);
+ const [rule,defaultCategory,question,left,right,check,photo]=lenses.find(([test])=>test===scheduleChange?!!changed:test.test(joined))!;
  const auto=benchmarkTopic({title:joined});
  const category=auto==='나는 솔로'?auto:defaultCategory==='이슈'&&auto!=='기타'?auto:defaultCategory;
  const topic=pair.join(' ');
  const common=sorted.map(s=>s.tokens).reduce((a,b)=>a.filter(w=>b.includes(w)));
  const extra=common.find(t=>!pair.includes(t)&&!generic.test(t));
- const subject=topic+(extra&&topic.length+extra.length<=21?' '+extra:'');
- const headline=subject+', '+question;
+ let subject=topic+(extra&&topic.length+extra.length<=21?' '+extra:'');
+ let hook=question,lead=left+' '+right;
+ if(rule===scheduleChange&&changed){
+  const action=changed[1];
+  const change=changed[2]==='접었다'?'취소':changed[2];
+  const who=common.filter(t=>!/^(본점|본사|지방|이전|집회|결의대회|시위|농성|파업|취소|연기|유보|보류)$/.test(t)).slice(0,2);
+  subject=[...who,action,change].join(' ');
+  hook='처음 내건 요구도 달라졌을까?';
+  lead='일정이 바뀐 시점과 요구안이 바뀐 시점은 다를 수 있습니다. 두 공지에서 실제로 달라진 문장을 짚어 봅니다.';
+ }else if(rule===costTransfer){
+  const cost=joined.match(/설치비|배송비|사다리차|운반비|수수료|배달비|추가금|반품비/)?.[0]??'추가 비용';
+  const who=common.filter(w=>!/(고객|소비자|대리점|가맹점|구매자|비용|거부|전가|대신|부담)/.test(w)&&!cost.includes(w)).slice(0,1);
+  subject=[...who,cost+(cost==='사다리차'?' 비용':'')].join(' ');
+  hook='계약서에 적힌 돈은 누가 실제로 냈을까?';
+  if(/거부|안 낸/.test(joined))hook='고객이 내지 않으면 누가 부담할까?';
+  lead='견적서에 적힌 금액과 실제 정산된 금액을 나란히 보면 비용을 부담한 쪽이 드러납니다.';
+ }else if(rule===relocation){
+  const who=common.filter(t=>!/^(대통령|장관|의원|지방|강행|이전|직원|대표|기관|지역|독립적)$/.test(t)).slice(0,2);
+  subject=[...who,joined.match(/본점|본사|지방|청사/)?.[0],'이전'].filter((w,i,a)=>w&&a.indexOf(w)===i).join(' ');
+  if(/독립적|독립성/.test(joined))hook='업무 독립성을 가르는 건 주소일까, 결정권일까?';
+  lead='기관이 옮길 장소와 실제로 옮길 업무를 구분해야 합니다. 발표문에서 구체적으로 명시한 범위부터 살펴봅니다.';
+ }else if(defaultCategory==='이슈'){
+  const point=joined.match(/철회|반발|항의|불매|재심|반박|비판|폐지|갈등|반대|찬반|논란|논쟁/)?.[0]??'쟁점';
+  hook=point+'의 이유는 무엇이고, 어디까지 확인됐나?';
+ }
+ const headline=subject+', '+hook;
  const stage=rising?'확산 중':initial?'초기 포착':'관찰 중';
  const basis=publishers.length+'곳 보도 · '+(rising?'직전 1시간 '+previous+'곳 → 최근 1시간 '+current+'곳':
    '최근 '+Math.max(1,Math.ceil((now-first.at)/60000))+'분 안에 포착');
  const reason=rising?'같은 주제를 다룬 매체 수가 늘었습니다. 추가 설명이 나오기 전에 양쪽 기준부터 비교하세요.':
   initial?'첫 포착 후 90분 안에 다른 매체에서도 같은 쟁점이 나왔습니다. 두 보도에서 공통으로 확인할 부분부터 쓰세요.':
   '후속 보도에서 달라진 내용이 있는지 먼저 확인하세요. 새 사실이 없으면 발행을 미루세요.';
- const opening='‘'+subject+'’에서 먼저 확인할 건 이 질문입니다. '+question;
+ const opening=lead;
  const item:Debate={id:recent.oid+'-'+recent.url.slice(-10),category,topic:subject,stage,basis,reason,headline,left,right,check,photo,opening,
   firstAt:first.at,lastAt:recent.at,
   sources:publishers.slice(0,4).map(({title,url,at,outlet})=>({title,url,at,outlet}))};

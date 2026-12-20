@@ -42,3 +42,18 @@ test('같은 매체가 후속 기사를 내도 앞 시간대의 매체 수와 �
  assert.equal(old.stage,'관찰 중');
  assert.match(old.basis,/2곳/);
 });
+test('같은 시간에 비용 전가와 행사 철회, 기관 이전이 나와도 충돌 지점을 구분한다',()=>{
+ const fees=[row(21,'고객이 거부한 설치비 대리점에 전가한 봄가구'),row(22,'봄가구 고객 설치비 비용 누가 대신 냈나')];
+ const union=[row(23,'단풍은행 노조 본점 이전 반발하던 결의대회 접었다'),row(24,'단풍은행 노조 본점 사수 집회 취소')];
+ const move=[row(25,'대통령 새빛청 지방 이전 강행에 직원 반발'),row(26,'새빛청 대통령 발언에 독립적 업무 가능 여부 주목')];
+ const [fee,rally,office]=[fees,union,move].map(set=>earlyDebates(data(set),now)[0]);
+ assert.match(fee.headline,/설치비/);assert.match(fee.headline,/누가/);
+ assert.match(rally.headline,/취소/);assert.match(rally.headline,/요구|입장/);
+ assert.match(office.headline,/새빛청.*이전/);assert.doesNotMatch(office.topic,/대통령/);
+ assert.equal(new Set([fee,rally,office].map(s=>s.check)).size,3);
+ const [demand]=earlyDebates(data([row(27,'단풍은행 노조 본점 이전 철회 요구 집회'),row(28,'단풍은행 노조 본점 사수 집회 강행 반발')]),now);
+ assert.doesNotMatch(demand.headline,/집회 철회|요구도 달라/);
+ const [pending]=earlyDebates(data([row(29,'단풍은행 노조 본점 사수 집회 취소 검토'),row(30,'단풍은행 노조 본점 이전 반발')]),now);
+ assert.doesNotMatch(pending.headline,/집회 취소|요구도 달라/);
+ for(const x of [fee,rally,office])assert.notEqual(x.opening,'‘'+x.topic+'’에서 먼저 확인할 건 이 질문입니다. '+x.headline.slice(x.topic.length+2));
+});
