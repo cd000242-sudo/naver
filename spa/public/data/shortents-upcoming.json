@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T21:06:09.996Z",
+ "builtAt": "2026-12-20T21:16:13.341Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,63 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-20T19:42:00.000Z",
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-20T19:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대중 반도체·제조장비 수출통제 법안 美 상원 통과…“삼전닉스에도 영...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-20T21:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003065447?sid=105"
+    },
+    {
+     "title": "美 상원, 대중 AI 반도체 수출통제 강화…韓도 영향권",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-20T21:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003498928?sid=105"
+    },
     {
      "title": "美 상원, 반도체 수출통제 강화법 통과…韓 기업도 영향권",
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-20T21:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005858795?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "총학 공동행동 23일",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-20T20:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대학 총학 공동행동, 오는 23일 총궐기대회 예고…\"조희대 탄핵 규탄\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-20T21:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938256?sid=102"
     },
     {
-     "title": "美상원, 대중 AI칩 수출통제 강화법 만장일치 통과…삼성·SK도 영향권",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-20T20:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002739520?sid=104"
+     "title": "대학 총학 연합, 23일 총궐기 행진…'조희대 탄핵 반대' 대학생 94.8%",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-20T21:10:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221000004"
     },
     {
-     "title": "미 상원서, 중국 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-20T20:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543352?sid=104"
+     "title": "“대법원장 탄핵은 정치보복”… 30개 대학 23일 국회 행진",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-20T20:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003710618?sid=102"
     }
    ]
   },
@@ -48,7 +81,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-20T20:24:00.000Z",
    "exclusive": false,
@@ -77,9 +110,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1062,
-  "matched": 510,
-  "avgLeadMin": 834,
+  "flagged": 1061,
+  "matched": 509,
+  "avgLeadMin": 833,
   "recent": [
    {
     "keyword": "당정 정년연장 상생고용추진단",
