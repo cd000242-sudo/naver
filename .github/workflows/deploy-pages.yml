@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -70,6 +71,27 @@ jobs:
           timeout 60 node spa/scripts/debate-news.mjs || echo "쟁점 수집 지연 · 이번 회차는 기사 추천을 생략합니다."
       - name: Retain recent reporting during a brief search outage
         run: node spa/scripts/debate-news.mjs --retain
+
+      - name: Recover only the news JSON when the last publication also lacked reports
+        continue-on-error: true
+        timeout-minutes: 1
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SITE_REPO_ID: ${{ github.repository_id }}
+        run: |
+          set -euo pipefail
+          enough() { jq -e '.articles | length >= 8' spa/dist/data/debate-news.json >/dev/null 2>&1; }
+          enough && exit 0
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=github-pages&per_page=12" > "$RUNNER_TEMP/pages-list.json"
+          gh api "repos/$GITHUB_REPOSITORY/actions/workflows/deploy-pages.yml/runs?branch=main&status=success&per_page=12" > "$RUNNER_TEMP/pages-runs.json"
+          jq -s '{artifacts: .[0].artifacts, workflow_runs: .[1].workflow_runs}' "$RUNNER_TEMP/pages-list.json" "$RUNNER_TEMP/pages-runs.json" > "$RUNNER_TEMP/eligible.json"
+          ids=$(env -u GH_TOKEN node spa/scripts/debate-news.mjs --retain --pick-page < "$RUNNER_TEMP/eligible.json")
+          for id in $ids; do
+            [[ "$id" =~ ^[0-9]+$ ]] || continue
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/news-pages.zip" || continue
+            (unset GH_TOKEN; unzip -p "$RUNNER_TEMP/news-pages.zip" artifact.tar | tar -xOf - ./data/debate-news.json | node spa/scripts/debate-news.mjs --retain --from-page) || continue
+            if enough; then break; fi
+          done
 
       # [2026-11-03] LDB "떡상 영상 보드": built into the deploy output only, never committed (YouTube API data may
       # not be kept over 30 days and this repository is public). Fails soft: the site deploys without the board.

@@ -180,6 +180,18 @@ export function restoreRecentNews(current,previous){
  return seen.size>=8?{generatedAt:previous.generatedAt,articles:[...seen.values()],retained:true}:current;
 }
 
+// Only successful deployments of this exact workflow are eligible. Validate the actual
+// article count and original capture time again after reading the single JSON entry.
+export function recentPage(artifacts,now,repo,runs){
+ if(!Number.isSafeInteger(repo)||repo<=0)return [];
+ const allowed=new Set(list(runs,12).filter(r=>r?.conclusion==='success'&&r.head_branch==='main'&&
+  r.path==='.github/workflows/deploy-pages.yml'&&Number.isSafeInteger(r.id)).map(r=>r.id));
+ return list(artifacts,12).filter(a=>a?.name==='github-pages'&&a.expired===false&&
+  Number.isSafeInteger(a.id)&&a.id>0&&Number.isSafeInteger(a.size_in_bytes)&&a.size_in_bytes>0&&a.size_in_bytes<100000000&&
+  a.workflow_run?.head_branch==='main'&&a.workflow_run.repository_id===repo&&a.workflow_run.head_repository_id===repo&&
+  allowed.has(a.workflow_run.id)&&fresh(a.created_at,now,45*60000))
+  .sort((a,b)=>Date.parse(b.created_at)-Date.parse(a.created_at)).slice(0,3).map(a=>a.id);
+}
 // Runs in a separate step without search credentials. Never renew the prior timestamp.
 async function retain(){
  const file=new URL('../dist/data/debate-news.json',import.meta.url);
@@ -187,8 +199,16 @@ async function retain(){
  try{current=JSON.parse(await readFile(file,'utf8'));}
  catch{current={generatedAt:new Date().toISOString(),articles:[]};}
  if(current.articles.length>=8)return;
+ if(process.argv.includes('--pick-page')){
+  const pages=JSON.parse(await readFile('/dev/stdin','utf8'));
+  const ids=recentPage(pages.artifacts,Date.now(),Number(process.env.SITE_REPO_ID),pages.workflow_runs);
+  if(ids.length)console.log(ids.join(' '));
+  return;
+ }
  try{
-  const response=await fetch('https://leaderspro.kr/data/debate-news.json',{redirect:'error',signal:AbortSignal.timeout(5000),cache:'no-store'});
+  const response=process.argv.includes('--from-page')?
+   new Response(process.stdin,{headers:{'content-type':'application/json'}}):
+   await fetch('https://leaderspro.kr/data/debate-news.json',{redirect:'error',signal:AbortSignal.timeout(5000),cache:'no-store'});
   if(!response.ok||!response.headers.get('content-type')?.startsWith('application/json'))return;
   const chunks=[];let size=0;
   for await(const bytes of response.body){

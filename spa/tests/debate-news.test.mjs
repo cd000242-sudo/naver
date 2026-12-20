@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {collectDebateNews,debateQueries,restoreRecentNews} from '../scripts/debate-news.mjs';
+import {collectDebateNews,debateQueries,restoreRecentNews,recentPage} from '../scripts/debate-news.mjs';
 
 // No live credentials, filesystem writes or external requests during tests.
 test.beforeEach(()=>{
@@ -26,6 +26,17 @@ const rising={builtAt:iso(now-60_000),latest:{publishTime:iso(now-2*60_000)},top
  {keyword:'축구 결승전 오심',rank:6,prevRank:9,rankDelta:3,status:'rising',streak:2,windowsSeen:3},
 ]};
 const options={now,intervalMs:0};
+test('공개본과 직전 회차까지 비면 45분 이내 같은 저장소의 기본 브랜치 배포본만 검토한다',()=>{
+ const p={id:9,name:'github-pages',expired:false,created_at:iso(now-20*60000),size_in_bytes:100,
+  workflow_run:{id:13,head_branch:'main',repository_id:33,head_repository_id:33}};
+ const run={id:13,head_branch:'main',conclusion:'success',path:'.github/workflows/deploy-pages.yml'};
+ for(const change of [{expired:true},{created_at:iso(now-50*60000)},{size_in_bytes:300000000},{id:'../'},
+   {name:'other'},{workflow_run:{...p.workflow_run,head_branch:'other'}},{workflow_run:{...p.workflow_run,head_repository_id:6}}])
+  assert.deepEqual(recentPage([{...p,...change}],now,33,[run]),[]);
+ for(const change of [{id:14},{conclusion:'failure'},{path:'.github/workflows/other.yml'}])
+  assert.deepEqual(recentPage([p],now,33,[{...run,...change}]),[]);
+ assert.deepEqual(recentPage([p,{...p,id:10,size_in_bytes:12,created_at:iso(now-60000)}],now,33,[run]),[10,9]);
+});
 test('일시 수집 실패 시에만 직전 뉴스의 시각을 유지하고, 만료·외부 링크는 버린다',()=>{
  const current={generatedAt:iso(now),articles:[news]};
  const recent={generatedAt:iso(now-20*60000),articles:Array.from({length:12},(_,i)=>({...news,url:url(10+i)}))};
