@@ -78,7 +78,9 @@ function build(pair:string[],reports:Article[],now:number){
  const rising=previous>0&&current>previous&&current>=2;
  const initial=now-first.at<=90*60000;
  const joined=sorted.map(s=>s.title).join(' ');
- const changed=sorted.map(s=>s.title.match(scheduleChange)).find(Boolean);
+ const changeReport=sorted.find(s=>scheduleChange.test(s.title)&&!s.title.includes('접었다'))??
+  sorted.find(s=>scheduleChange.test(s.title));
+ const changed=changeReport?.title.match(scheduleChange);
  const [rule,defaultCategory,question,left,right,check,photo]=lenses.find(([test])=>test===scheduleChange?!!changed:test.test(joined))!;
  const auto=benchmarkTopic({title:joined});
  const category=auto==='나는 솔로'?auto:defaultCategory==='이슈'&&auto!=='기타'?auto:defaultCategory;
@@ -118,9 +120,13 @@ function build(pair:string[],reports:Article[],now:number){
   initial?'첫 포착 후 90분 안에 다른 매체에서도 같은 쟁점이 나왔습니다. 두 보도에서 공통으로 확인할 부분부터 쓰세요.':
   '후속 보도에서 달라진 내용이 있는지 먼저 확인하세요. 새 사실이 없으면 발행을 미루세요.';
  const opening=lead;
+ // Keep the report that raised the dispute and the one supporting the proposed hook,
+ // even when their publishers have since posted a follow-up without that detail.
+ const supporting=new Set([recent,sorted.find(s=>debate.test(s.title)),changeReport,...publishers]);
+ const sources=[...supporting].filter((s):s is Article=>!!s).slice(0,4);
  const item:Debate={id:recent.oid+'-'+recent.url.slice(-10),category,topic:subject,stage,basis,reason,headline,left,right,check,photo,opening,
   firstAt:first.at,lastAt:recent.at,
-  sources:publishers.slice(0,4).map(({title,url,at,outlet})=>({title,url,at,outlet}))};
+  sources:sources.map(({title,url,at,outlet})=>({title,url,at,outlet}))};
  const evidence=outlets(sorted.filter(s=>strong.test(s.title))).length;
  const priority=(rising?42:initial?30:0)+Math.min(24,current*6)+Math.min(16,evidence*8)+
     Math.min(12,publishers.length*3)+12*(1-(now-recent.at)/(6*hour));
@@ -153,10 +159,12 @@ export function earlyDebates(data:unknown,now:number,topic='전체'):Debate[]{
   }
   if(outlets(keep).length<2)continue;
   const result=build(pair,keep,now);
+  if(/^(?:(?:지방|청사|본사|본점|지역|공공기관|수도권) )?이전$/.test(result.item.topic))continue;
   if(topic==='전체'||topic===result.item.category)pool.push(result);
  }
  const used=new Set<string>(),anchors=new Set<string>(),result:Debate[]=[];
  for(const r of pool.sort((a,b)=>b.priority-a.priority||b.item.lastAt-a.item.lastAt)){
+  if(result.some(t=>t.topic===r.item.topic))continue;
   if(r.ids.some(id=>used.has(id))||r.pair.every(w=>anchors.has(w)))continue;
   result.push(r.item);
   r.ids.forEach(id=>used.add(id));r.pair.forEach(word=>anchors.add(word));

@@ -55,5 +55,11 @@ test('같은 시간에 비용 전가와 행사 철회, 기관 이전이 나와�
  assert.doesNotMatch(demand.headline,/집회 철회|요구도 달라/);
  const [pending]=earlyDebates(data([row(29,'단풍은행 노조 본점 사수 집회 취소 검토'),row(30,'단풍은행 노조 본점 이전 반발')]),now);
  assert.doesNotMatch(pending.headline,/집회 취소|요구도 달라/);
+ const unrelated=[row(31,'해솔청 지방 이전 갈등 끝에 조직 개편'),row(32,'별빛은행 지방 이전 준비 대상 발표')];
+ assert.equal(earlyDebates(data(unrelated),now).length,0);
+ const later=[row(33,'단풍은행 노조 본점 사수 집회 계획 변경',4,23),row(34,'단풍은행 노조 본점 사수 향후 대책',8,24)];
+ const [issue]=earlyDebates(data([...union,...later]),now);
+ assert.ok(issue.sources.some(s=>s.title.includes('반발')));
+ assert.ok(issue.sources.some(s=>s.title.includes('취소')));
  for(const x of [fee,rally,office])assert.notEqual(x.opening,'‘'+x.topic+'’에서 먼저 확인할 건 이 질문입니다. '+x.headline.slice(x.topic.length+2));
 });

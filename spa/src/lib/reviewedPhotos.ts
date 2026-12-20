@@ -131,4 +131,13 @@ export const reviewedPhotos:Review[]=[
             {"order":6,"heading":"꺼내 놓으니 보이는 뚜껑의 글자","caption":"다른 글자가 적힌 통을 나란히 보여 주세요. 맛과 수량은 포장 표기로 확인하세요.","src":"https://postfiles.pstatic.net/MjAyNjEyMTJfMjc0/MDAxNzk3MDA1ODA3OTI1.Yl9pQ--AZKEI-JxHxOtAKkeUfGa5el5fy_5EkZSG19sg.xXX9DJx0IphAsteN3HY772SixHLa1Q73tLbSCYSK0vgg.JPEG/SE-374a100e-f577-11f1-ba62-c353864f0857.jpg?type=w966"},
             {"order":2,"heading":"다른 간식은 봉지 단위로 비교","caption":"블루베리 간식은 별도 제품입니다. 앞선 작은 통의 수량과 이 제품의 중량을 섞지 마세요.","src":"https://postfiles.pstatic.net/MjAyNjEyMTJfMjUw/MDAxNzk3MDA1ODAzODM1.Yb5NrQTP1KXwI0POSQVOs48zQcWUHCYfWEoEUB4Rib4g.e1WuR2y64IXq_dJY1oBSsdIRNAAvFLCXXZyHrMYps2kg.JPEG/SE-6cd90066-f577-11f1-ba62-150ec2312ab8.jpg?type=w966"},
         ]},
+    {source:"https://blog.naver.com/gaoblade/224522716022",original:"NC 다이노스, 선발 보강 차원으로 롯데 선발 투수 나균안을 영입하고 '1년 렌탈'로 활용할까?",reviewed:true,
+        headline:"나균안 투구 사진, 공은 벌써 손을 떠났는데 빨간 글러브는 어디에?",
+        detail:"7번 사진 왼쪽 위에 야구공이 보입니다. 던진 손과 공 사이에는 이미 틈이 생겼고, 반대쪽 빨간 글러브는 가슴 앞에 있습니다. 2번과 8번은 다른 컷입니다. 연속 동작이나 이적의 근거로 연결하지 마세요.",
+        photos:[
+            {"order":7,"heading":"공이 손끝을 떠난 순간","caption":"사진 왼쪽 위의 공과 손끝, 가슴 앞 글러브까지 함께 남기세요. 얼굴만 확대하면 공이 잘립니다.","src":"https://postfiles.pstatic.net/MjAyNjEyMTlfODAg/MDAxNzk3NjUzMjEzODQx.mvff1xk8RdRJaaj7lRsSpxd75sROjYnXZM2RNT3yFbYg._rNtBmO-3n73sTjR2Es9EHjERLP3Yfrsg-rshjy1FVsg.PNG/20260715155744024060dad9f33a29211213117128_20260715174018794.png?type=w966"},
+            {"order":2,"heading":"던진 손은 아래로, 글러브는 가슴 곁에","caption":"오른손의 손가락이 아래를 향하고 반대쪽 글러브는 몸 가까이 남은 자세를 짚으세요.","src":"https://postfiles.pstatic.net/MjAyNjEyMTlfMjgz/MDAxNzk3NjUzMjEyNDY5.44ZshmqK9bosnnHobFgffTUWjVJR9GP0pi9yfZIVYeYg.klNCCeYU6OMVq03fNniNxznZYKhxGBFfgwIPYk5upw4g.JPEG/0005573629_001_20260718183428046.jpg?type=w966"},
+            {"order":8,"heading":"글러브가 턱 가까이 보이는 다른 각도","caption":"얼굴과 글러브 사이 간격을 2번 사진과 비교하세요. 촬영 각도가 달라 투구 습관이나 변화로 단정할 수 없습니다.","src":"https://postfiles.pstatic.net/MjAyNjEyMTlfMjMy/MDAxNzk3NjUzMjEyNDE5.bxC-x-w8iwEcvW-Sqebt3FfWn9ruH5FLcXoDrPsaJtUg.ae8GNwHMP73dRDRzJm_H6ytVRwDCREjOQq1vwXeyqSkg.JPEG/0000078256_001_20260820233416249.jpg?type=w966"},
+            {"order":6,"heading":"같은 빨간 글러브가 허벅지 옆에 보이는 순간","caption":"엄지를 든 손과 내려온 글러브를 함께 담으세요. 누구에게 보낸 신호인지, 경기 결과가 어땠는지는 사진만으로 판단하지 마세요.","src":"https://postfiles.pstatic.net/MjAyNjEyMTlfMTA0/MDAxNzk3NjUzMjEzMjIw.jB9hZcYR_gRaHuNroJ48ZkV-evOHdTSOUiDCE5IHG14g.sGxhhl3nGoBDfTAumI7YgoGGxqi7OBl4TZCNcFdsYasg.JPEG/2607171223132991.jpg?type=w966"},
+        ]},
 ];
