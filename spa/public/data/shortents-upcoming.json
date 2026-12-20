@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T23:16:50.818Z",
+ "builtAt": "2026-12-20T23:26:54.401Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "이 대통령 순방 귀국",
    "sources": [
     "daum"
    ],
-   "articles90": 52,
-   "recent20": 11,
-   "press": 45,
+   "articles90": 59,
+   "recent20": 9,
+   "press": 50,
    "firstArticleAt": "2026-12-20T22:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보]李대통령 지지율 29.3%…취임 후 첫 20%대 추락[리얼미터]",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-20T23:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428434?sid=100"
+     "title": "李 순방 귀국, 마중 안 나간 한준호 … 이목 집중에 부담",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-20T23:22:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150035.html"
     },
     {
-     "title": "李대통령, G20·한-페루·한미 정상회담 마치고 귀국",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-20T23:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005457950?sid=100"
+     "title": "李대통령 \"대구·세종서도 독립업무 가능\"…연일 한은 지방이전 압박",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-20T23:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658629?sid=100"
     },
     {
-     "title": "李대통령, 미국·페루 순방 마치고 귀국…산적한 현안 직면",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-20T23:08:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097316"
+     "title": "순방 마친 李 귀국 공항에 한준호 안 나와...차관 대신 참석",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-20T23:18:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328746/?sc=Naver"
     }
    ]
   },
@@ -47,62 +47,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-20T21:47:00.000Z",
+   "articles90": 16,
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2026-12-20T22:02:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[잠든 사이 월가] 美 상원, '칩 수출통제' 만장일치…21일 하원 표결",
+     "press": "junggi.co.kr",
+     "publishedAt": "2026-12-20T23:18:00.000Z",
+     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=38982"
+    },
+    {
+     "title": "[마켓뷰] 美 반도체 수출통제법 통과…코스피 불확실성 지속",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-20T23:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016510378?sid=101"
+    },
     {
      "title": "美상원,中 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과",
      "press": "getnews.co.kr",
      "publishedAt": "2026-12-20T23:14:00.000Z",
      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891395"
-    },
-    {
-     "title": "미 상원 '대중 반도체 수출통제법' 통과…하원도 곧 처리",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-20T23:12:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56214"
-    },
-    {
-     "title": "美 상원, AI 수출통제 '묶음 법안' 통과",
-     "press": "choicenews.co.kr",
-     "publishedAt": "2026-12-20T22:56:00.000Z",
-     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174186"
     }
    ]
   },
   {
-   "keyword": "조희대 탄핵 규탄 총궐기",
+   "keyword": "뉴스",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 11,
+   "articles90": 10,
+   "recent20": 8,
+   "press": 7,
+   "firstArticleAt": "2026-12-20T23:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "불타는 이스라엘...정권 바뀌자 뒤집힌 역전극 [자막뉴스]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-20T23:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449622?sid=104"
+    },
+    {
+     "title": "[뉴스의 인물] 김종철 신임 경찰청장",
+     "press": "monthly.chosun.com",
+     "publishedAt": "2026-12-20T23:20:00.000Z",
+     "link": "https://monthly.chosun.com/news/articleView.html?idxno=72372"
+    },
+    {
+     "title": "구미시, 2026년 '10대 뉴스' 선정...1위, 구미라면축제",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-20T23:20:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2663173"
+    }
+   ]
+  },
+  {
+   "keyword": "골프",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 7,
    "firstArticleAt": "2026-12-20T22:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "30여 개 대학 총학 \"23일 총궐기 집회…신촌서 국회로 행진\"",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-20T23:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124045?sid=100"
+     "title": "정상회담 다음날 골프친 트럼프…'부정선거' 군불떼기",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-20T23:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658627?sid=104"
     },
     {
-     "title": "“94.78%가 반대” 대학가 ‘曺탄핵 규탄’ 도미노…대학생 5000명, 신촌...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-20T22:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004694867?sid=102"
+     "title": "[방민준의 골프세상] 골프에서의 숨김과 드러냄",
+     "press": "golfhankook.hankooki.com",
+     "publishedAt": "2026-12-20T23:10:00.000Z",
+     "link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022914"
     },
     {
-     "title": "서울대, 총궐기대회 조건부 참여키로…\"특정 정당과 접촉 지양\"",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-20T22:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858810?sid=102"
+     "title": "전북도, 파크골프장 대상지로 남원·완주·고창 선정",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-20T22:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012317010?sid=102"
     }
    ]
   },
@@ -112,7 +144,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 3,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-20T22:24:00.000Z",
    "exclusive": false,
@@ -139,49 +171,57 @@
    ]
   },
   {
-   "keyword": "골프",
+   "keyword": "신의 구슬",
    "sources": [
-    "google"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 1,
+   "articles90": 5,
+   "recent20": 4,
    "press": 5,
-   "firstArticleAt": "2026-12-20T22:12:00.000Z",
+   "firstArticleAt": "2026-12-20T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[방민준의 골프세상] 골프에서의 숨김과 드러냄",
-     "press": "golfhankook.hankooki.com",
-     "publishedAt": "2026-12-20T23:10:00.000Z",
-     "link": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022914"
+     "title": "신의구슬 ott는?…안보현 생존",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-20T23:24:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612210092"
     },
     {
-     "title": "300억원 규모 파크골프장 조성…전북도, 남원·완주·고창 선정",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-20T22:48:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2663153"
+     "title": "'신의 구슬' 수현, 안보현 생존 사실 알았다…고려 조정의 음모 드러나",
+     "press": "stardailynews.co.kr",
+     "publishedAt": "2026-12-20T23:24:00.000Z",
+     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=604810"
     },
     {
-     "title": "홍현지, '골프존 차이나 오픈' 우승…상금 10억 원 거머쥐어",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-20T22:47:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/055/0001411939"
+     "title": "수현, 호송대 생존 소식에 충격…정진영 \"결이는 죽지 않았다\" ('신의 구...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-20T23:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000499703"
     }
    ]
   },
   {
    "keyword": "전원회의 분과별 협의",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 11,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-20T21:51:00.000Z",
+   "firstArticleAt": "2026-12-20T21:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "북한 전원회의 3일차 분과별 협의…“오늘 결정서 초안 최종 심의”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-20T23:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012317001?sid=100"
+    },
     {
      "title": "北, '연말 전원회의' 사흘째…분과별 협의회 진행",
      "press": "news1.kr",
@@ -193,84 +233,45 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-20T22:09:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014395339?sid=100"
-    },
-    {
-     "title": "北 연말 전원회의 사흘째…분과별 협의회 진행",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-20T22:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009355492?sid=100"
     }
    ]
   },
   {
-   "keyword": "이재명, 김민석과 인사",
+   "keyword": "스테파니와 23살 연상 남친 러브스토리",
    "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-20T22:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재명 대통령, '지금은 몇시?'",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T22:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014395381?sid=100"
-    },
-    {
-     "title": "김민석 대표와 인사하며 시계보는 이재명 대통령",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T22:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014395376?sid=100"
-    },
-    {
-     "title": "이 대통령 귀국…환영 인사 불참 한준호 장관",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-20T22:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710702?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "신의 구슬",
-   "sources": [
-    "signal.bz",
     "nate"
    ],
    "articles90": 3,
-   "recent20": 3,
+   "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-20T23:00:00.000Z",
+   "firstArticleAt": "2026-12-20T22:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "수현, 호송대 생존 소식에 충격…정진영 \"결이는 죽지 않았다\" ('신의 구...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-20T23:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000499703"
+     "title": "스테파니, 23살 연상 남친과 파격 러브스토리 “사귀기 전 이미 4개월 동...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-20T23:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/022/0004184568"
     },
     {
-     "title": "'신의 구슬' 수현, 안보현 생존 알았다…시청률 5.6% 동시간대 1위",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-20T23:12:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791250"
+     "title": "미우새, 스테파니♥남친 브래디 앤더슨",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-20T22:54:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612210063"
     },
     {
-     "title": "'신의 구슬' 윤균상 가짜 보주로 권력 장악 노려…시청률 5.6%",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-20T23:00:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305616"
+     "title": "스테파니, 23살 연상 美 남친과 동거…러브스토리 공개",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-20T22:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/396/0000764235"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1054,
+  "flagged": 1056,
   "matched": 495,
   "avgLeadMin": 837,
   "recent": [
