@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T22:16:31.140Z",
+ "builtAt": "2026-12-20T22:26:34.121Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,49 +11,23 @@
  "measured": 20,
  "candidates": [
   {
-   "keyword": "미 국방수권법 처리 무산",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-20T21:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 국방수권법, 65년 만에 연내 처리 불발…주한미군 감축 견제도 차질",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-20T22:09:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221000011"
-    },
-    {
-     "title": "美 국방수권법 연내 처리 사실상 무산…주한미군 감축 견제 약화되나",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-20T22:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168494?sid=104"
-    },
-    {
-     "title": "미 국방수권법 65년 만에 연내 처리 무산...트럼프, 부정선거론 만지작",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-20T22:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449603?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "경찰 우회전 집중단속",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 14,
+   "articles90": 15,
+   "recent20": 3,
+   "press": 15,
    "firstArticleAt": "2026-12-20T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경찰 우회전 집중단속 관심…일시정지 기준과 범칙금 6만원, 벌점은?",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-20T22:22:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305570"
+    },
     {
      "title": "“범칙금 6만원에 벌점 15점”…오늘부터 경찰이 집중단속하는 ‘이것’",
      "press": "wikitree.co.kr",
@@ -65,76 +39,6 @@
      "press": "womennews.co.kr",
      "publishedAt": "2026-12-20T22:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/310/0000142824?sid=102"
-    },
-    {
-     "title": "경찰, 잇따른 스쿨존 사망사고에 우회전 일시정지 위반 집중단속",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-20T21:47:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095496"
-    }
-   ]
-  },
-  {
-   "keyword": "자산",
-   "sources": [
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 5,
-   "press": 7,
-   "firstArticleAt": "2026-12-20T21:04:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "[디지털자산법의 역설①] 금융사처럼 규제하고 금융사처럼 영업은 못 한...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-20T22:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168493?sid=101"
-    },
-    {
-     "title": "한국자산신탁, 신규 수주 절반 이상 정비사업…광명 재건축으로 사업축...",
-     "press": "socialvalue.kr",
-     "publishedAt": "2026-12-20T22:06:00.000Z",
-     "link": "https://www.socialvalue.kr/news/view/1065596874392387"
-    },
-    {
-     "title": "“월급 250 중에 200 저축” 50억 자산가 비결",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-20T22:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841360?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "안원잘부",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-20T20:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "리센느 원이, 역주행 이끈 '안원잘부' 장기 휴방…\"잠깐일까 봐 무섭다...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-20T22:02:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791200"
-    },
-    {
-     "title": "'2026 역주행 신화' 리센느 원이, 유튜브 채널 '안원잘부' 장기 휴방 발...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-20T21:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222164?sid=102"
-    },
-    {
-     "title": "리센느 원이 유튜브 채널 '안원잘부' 장기 휴방…촬영 일정 부족에 콘텐...",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-20T21:38:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095494"
     }
    ]
   },
@@ -176,12 +80,18 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-20T20:48:00.000Z",
+   "firstArticleAt": "2026-12-20T21:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 여야, ‘엔비디아 사태’ 러트닉 상무장관 집중 포화...사퇴 요구까지",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-20T22:20:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74641"
+    },
     {
      "title": "美 여야, '엔비디아 사태' 러트닉에 맹공…민주당선 사퇴 요구도",
      "press": "ajunews.com",
@@ -193,12 +103,102 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-20T21:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001212880?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "자산",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-20T21:52:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[디지털자산법의 역설①] 금융사처럼 규제하고 금융사처럼 영업은 못 한...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-20T22:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168493?sid=101"
     },
     {
-     "title": "\"거짓말 투성이\" 러트닉 美상무 양당서 뭇매…사임 요구까지",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-20T21:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009355443?sid=104"
+     "title": "한국자산신탁, 신규 수주 절반 이상 정비사업…광명 재건축으로 사업축...",
+     "press": "socialvalue.kr",
+     "publishedAt": "2026-12-20T22:06:00.000Z",
+     "link": "https://www.socialvalue.kr/news/view/1065596874392387"
+    },
+    {
+     "title": "“월급 250 중에 200 저축” 50억 자산가 비결",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-20T22:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841360?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "북한 당 회의 3일차",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-20T21:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "北 전원회의 3일차…오늘 정치국 확대회의서 결정서 초안 심의",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T22:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014395339?sid=100"
+    },
+    {
+     "title": "북 전원회의 3일차 진행…\"오늘 결정서 초안 최종 심의\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-20T22:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411925?sid=100"
+    },
+    {
+     "title": "北, 전원회의 사흘째 내년도 정책 논의…결정서 초안 최종 조율",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-20T22:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428402?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "배당",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-20T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미스토홀딩스, 4분기 비수기 통과 후 고배당 매력 '부각'…\"완만한 주가...",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-20T22:22:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=759972"
+    },
+    {
+     "title": "[더벨][우진아이엔에스 밸류업 시험대] 4년만에 되살린 배당, 재원 50억...",
+     "press": "thebell.co.kr",
+     "publishedAt": "2026-12-20T22:02:00.000Z",
+     "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612152243295040101460"
+    },
+    {
+     "title": "14년 악몽 이제 끝나나…3만6천명 부산저축銀 피해자, 추가 배당 길 열려",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-20T21:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005780427?sid=101"
     }
    ]
   },
@@ -207,13 +207,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-20T20:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'황소가 살아났다' 황희찬, 옌스와 '코리안 더비' 골…2경기 연속 득점",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-20T22:24:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/079/0004222168"
+    },
     {
      "title": "[오피셜] 'MOM' 황희찬, 2경기 연속골에 샬케 시즌 첫 홈 득점까지… 옌...",
      "press": "besteleven.com",
@@ -225,19 +231,45 @@
      "press": "fourfourtwo.co.kr",
      "publishedAt": "2026-12-20T21:05:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/411/0000091681"
+    }
+   ]
+  },
+  {
+   "keyword": "김장훈 임원희 정자 채취 실패",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-20T21:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "63세 김장훈 56세 임원희, 정자 검사 실패 \"주사기로 뽑아줘\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T22:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014395359"
     },
     {
-     "title": "'황희찬 선제골·아이한 90+4분 극장골' 샬케, 묀헨글라트바흐 2-1 제압…...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-20T20:58:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853796"
+     "title": "정자 채취는 둘 다 못 해놓고…김장훈이 임원희에 훈수 두자 ‘돌싱’ ...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-20T22:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/410/0001150738"
+    },
+    {
+     "title": "64세 김장훈, 57세 임원희 보다 남성호르몬 높아 의사도 깜짝 “나이 보...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-20T21:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001198734"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1060,
+  "flagged": 1063,
   "matched": 502,
   "avgLeadMin": 853,
   "recent": [
