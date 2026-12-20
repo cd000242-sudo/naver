@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T21:56:25.352Z",
+ "builtAt": "2026-12-20T22:06:27.944Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,45 +11,13 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "미 상원 반도체 수출통제법 통과",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-20T20:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엔비디아 사태에 칼 빼든 美의회… AI 반도체 수출 땐 위치까지 추적한...",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-20T21:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016557?sid=104"
-    },
-    {
-     "title": "美 국방수권법 좌초에도 살아남은 ‘반도체 5법’…韓도 영향권",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-20T21:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573999?sid=104"
-    },
-    {
-     "title": "미 상원, 대중 반도체 수출통제법 통과…AI칩·제조장비 봉쇄 강화",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-20T21:44:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853804"
-    }
-   ]
-  },
-  {
    "keyword": "경찰 우회전 집중단속",
    "sources": [
     "signal.bz",
     "daum"
    ],
    "articles90": 12,
-   "recent20": 2,
+   "recent20": 1,
    "press": 12,
    "firstArticleAt": "2026-12-20T21:00:00.000Z",
    "exclusive": false,
@@ -76,49 +44,23 @@
    ]
   },
   {
-   "keyword": "러트닉 상무장관 비판",
+   "keyword": "23일 총학 탄핵 반대",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-20T20:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "러트닉 美 상무장관에 초당적 비판… 일각선 사임 요구도",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-20T21:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001212880?sid=104"
-    },
-    {
-     "title": "\"거짓말 투성이\" 러트닉 美상무 양당서 뭇매…사임 요구까지",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-20T21:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009355443?sid=104"
-    },
-    {
-     "title": "러트닉 향한 '초당적' 비판…사임 요구도",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-20T21:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622031?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "총학 공동행동 23일",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
    "firstArticleAt": "2026-12-20T21:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[천지일보 이슈종합] 정년연장 상생책·핵잠 협의 물꼬·조희대 탄핵 규...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-20T22:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459074"
+    },
     {
      "title": "[YTN 실시간뉴스] 총학공동행동 \"정치보복 반대 23일 총궐기\"",
      "press": "ytn.co.kr",
@@ -130,22 +72,86 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-20T21:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014395323?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "러트닉 상무장관 비판",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-20T20:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 여야, '엔비디아 사태' 러트닉에 맹공…민주당선 사퇴 요구도",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-20T21:56:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221065012856"
     },
     {
-     "title": "대학 총학 연합, 23일 총궐기 행진…'조희대 탄핵 반대' 대학생 94.8%",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-20T21:10:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221000004"
+     "title": "러트닉 美 상무장관에 초당적 비판… 일각선 사임 요구도",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-20T21:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001212880?sid=104"
+    },
+    {
+     "title": "\"거짓말 투성이\" 러트닉 美상무 양당서 뭇매…사임 요구까지",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-20T21:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009355443?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "황희찬",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-20T20:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오피셜] 'MOM' 황희찬, 2경기 연속골에 샬케 시즌 첫 홈 득점까지… 옌...",
+     "press": "besteleven.com",
+     "publishedAt": "2026-12-20T22:00:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/343/0000149942"
+    },
+    {
+     "title": "대한민국 국가대표 황희찬, 옌스 카스트로프 무너뜨렸다…2경기 연속골...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2026-12-20T21:05:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000091681"
+    },
+    {
+     "title": "'황희찬 선제골·아이한 90+4분 극장골' 샬케, 묀헨글라트바흐 2-1 제압…...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-20T20:58:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853796"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1058,
+  "flagged": 1059,
   "matched": 505,
-  "avgLeadMin": 835,
+  "avgLeadMin": 852,
   "recent": [
+   {
+    "keyword": "미국 정부 AI 해킹",
+    "hitKeyword": "아텍스 AI 해킹 악용",
+    "hitAt": "2026-12-21T07:00:00+09:00",
+    "leadMin": 8691
+   },
    {
     "keyword": "트럼프 부정선거 보고서",
     "hitKeyword": "트럼프 주한미군 철수 압박",
@@ -199,12 +205,6 @@
     "hitKeyword": "리센느 유튜브 휴방",
     "hitAt": "2026-12-20T23:00:00+09:00",
     "leadMin": 1931
-   },
-   {
-    "keyword": "세르비아 폭발 러시아 배후",
-    "hitKeyword": "세르비아 폭발 배후 의혹",
-    "hitAt": "2026-12-20T22:30:00+09:00",
-    "leadMin": 896
    }
   ]
  }
