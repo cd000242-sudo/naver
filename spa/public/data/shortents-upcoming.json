@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T22:36:37.224Z",
+ "builtAt": "2026-12-20T22:46:40.495Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,78 +15,51 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-20T21:11:00.000Z",
+   "articles90": 16,
+   "recent20": 7,
+   "press": 15,
+   "firstArticleAt": "2026-12-20T21:18:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "미 상원 반도체 수출통제법 통과…삼성전자·SK하이닉스 악재일까, 호재...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-20T22:34:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305585"
+     "title": "美 상원, 대중 AI칩·장비 수출통제 패키지 만장일치 통과…하원 표결로",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-20T22:42:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853780"
     },
     {
-     "title": "美 상원, NDAA 부결 속 '반도체 수출통제 패키지' 만장일치 단독 통과",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-20T22:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003498929?sid=105"
+     "title": "美 상원, 첨단 AI칩 수출통제 강화 법안 통과",
+     "press": "opinionnews.co.kr",
+     "publishedAt": "2026-12-20T22:42:00.000Z",
+     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148629"
     },
     {
-     "title": "美 상원, 대중 반도체 수출통제 강화법 만장일치 통과",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-20T22:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972609?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "러트닉 상무장관 비판",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-20T21:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 여야, ‘엔비디아 사태’ 러트닉 상무장관 집중 포화...사퇴 요구까지",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-20T22:20:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74641"
-    },
-    {
-     "title": "美 여야, '엔비디아 사태' 러트닉에 맹공…민주당선 사퇴 요구도",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-20T21:56:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221065012856"
-    },
-    {
-     "title": "러트닉 美 상무장관에 초당적 비판… 일각선 사임 요구도",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-20T21:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001212880?sid=104"
+     "title": "美 상원, AI 칩 수출통제 패키지 만장일치 통과…엔비디아 조사 후속 조...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-20T22:42:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450521"
     }
    ]
   },
   {
    "keyword": "스테파니의 23세 연상 남친 공개",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 1,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-20T21:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "39살 스테파니, 62세 전 메이저리거 남친과 공항서 격정적인 키스 '후끈...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-20T22:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004134736"
+    },
     {
      "title": "스테파니 23살 연상 美 남친, 4살 차이 장모에 '미미' 애칭…\"둘이 친구...",
      "press": "sportschosun.com",
@@ -98,20 +71,45 @@
      "press": "xportsnews.com",
      "publishedAt": "2026-12-20T22:15:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002091552"
+    }
+   ]
+  },
+  {
+   "keyword": "러트닉 상무장관 비판",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-20T21:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 공화당, 러트닉 압박 수위 높여…엔비디아 칩 中 유입 책임 추궁",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T22:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014395387?sid=104"
     },
     {
-     "title": "‘39세’ 스테파니, 62세 남친과 母 나이 차 고작 4살…“엄마랑 친구잖...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-20T21:51:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001311556"
+     "title": "美 여야, ‘엔비디아 사태’ 러트닉 상무장관 집중 포화...사퇴 요구까지",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-20T22:20:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74641"
+    },
+    {
+     "title": "美 여야, '엔비디아 사태' 러트닉에 맹공…민주당선 사퇴 요구도",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-20T21:56:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221065012856"
     }
    ]
   },
   {
    "keyword": "북한 당 회의 3일차",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 6,
    "recent20": 0,
@@ -139,13 +137,45 @@
      "link": "https://n.news.naver.com/mnews/article/018/0006428402?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "전원회의 분과별 협의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-20T21:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "北, '연말 전원회의' 사흘째…분과별 협의회 진행",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-20T22:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009355541?sid=100"
+    },
+    {
+     "title": "北 전원회의 3일차…오늘 정치국 확대회의서 결정서 초안 심의",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T22:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014395339?sid=100"
+    },
+    {
+     "title": "北 연말 전원회의 사흘째…분과별 협의회 진행",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-20T22:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009355492?sid=100"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1062,
-  "matched": 504,
-  "avgLeadMin": 850,
+  "flagged": 1056,
+  "matched": 500,
+  "avgLeadMin": 846,
   "recent": [
    {
     "keyword": "경찰 우회전 집중단속",
