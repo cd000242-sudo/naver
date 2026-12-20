@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-19T23:53:57.499Z",
+ "builtAt": "2026-12-20T00:04:00.349Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -17,12 +17,18 @@
     "nate"
    ],
    "articles90": 6,
-   "recent20": 5,
+   "recent20": 4,
    "press": 5,
-   "firstArticleAt": "2026-12-19T22:30:00.000Z",
+   "firstArticleAt": "2026-12-19T23:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "하윤경, 절벽도 단숨에 오르는 거침없는 액션…‘신의 구슬’ 걸승의 반...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-19T23:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005655469"
+    },
     {
      "title": "하윤경, '신의 구슬'서 걸승 복수 열연",
      "press": "topstarnews.net",
@@ -34,21 +40,15 @@
      "press": "sportsworldi.com",
      "publishedAt": "2026-12-19T23:48:00.000Z",
      "link": "https://m.entertain.naver.com/article/396/0000764167"
-    },
-    {
-     "title": "'신의 구슬' 안보현-이성민 호송대, 몽골군에 대승...카타르시스 선사",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-19T23:46:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791114"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1206,
-  "matched": 596,
-  "avgLeadMin": 930,
+  "flagged": 1204,
+  "matched": 595,
+  "avgLeadMin": 931,
   "recent": [
    {
     "keyword": "김민석 조희대 탄핵 당론",
