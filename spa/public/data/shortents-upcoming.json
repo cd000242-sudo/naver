@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T21:46:22.483Z",
+ "builtAt": "2026-12-20T21:56:25.352Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,45 +15,52 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-20T20:24:00.000Z",
+   "articles90": 14,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-20T20:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "엔비디아 사태에 칼 빼든 美의회… AI 반도체 수출 땐 위치까지 추적한...",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-20T21:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016557?sid=104"
+    },
+    {
+     "title": "美 국방수권법 좌초에도 살아남은 ‘반도체 5법’…韓도 영향권",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-20T21:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573999?sid=104"
+    },
     {
      "title": "미 상원, 대중 반도체 수출통제법 통과…AI칩·제조장비 봉쇄 강화",
      "press": "jemin.com",
      "publishedAt": "2026-12-20T21:44:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=853804"
-    },
-    {
-     "title": "美상원, 中 첨단 AI칩 수출통제 강화…반도체 추적 의무도 부과",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-20T21:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428394?sid=101"
-    },
-    {
-     "title": "美상원, ‘中 첨단 AI칩 수출통제법’ 만장일치 통과",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-20T21:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001212879?sid=104"
     }
    ]
   },
   {
    "keyword": "경찰 우회전 집중단속",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
    "firstArticleAt": "2026-12-20T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경찰, 잇따른 스쿨존 사망사고에 우회전 일시정지 위반 집중단속",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-20T21:47:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095496"
+    },
     {
      "title": "빨간불 우회전에 또 아이가 숨졌다...오늘부터 석 달간 집중단속",
      "press": "jibs.co.kr",
@@ -65,12 +72,6 @@
      "press": "kyeonggi.com",
      "publishedAt": "2026-12-20T21:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/666/0000137549?sid=102"
-    },
-    {
-     "title": "잇따른 어린이 사망사고에…경찰, 우회전 일시정지 집중단속",
-     "press": "donga.com",
-     "publishedAt": "2026-12-20T21:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771221?sid=102"
     }
    ]
   },
@@ -80,7 +81,7 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-20T20:32:00.000Z",
    "exclusive": false,
@@ -111,13 +112,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-20T21:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[YTN 실시간뉴스] 총학공동행동 \"정치보복 반대 23일 총궐기\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-20T21:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449602?sid=100"
+    },
     {
      "title": "전국대학 총학 \"조희대 탄핵은 정치보복…23일 총궐기\"[간추린 주말 뉴...",
      "press": "newsis.com",
@@ -129,12 +136,6 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-20T21:10:00.000Z",
      "link": "https://www.newspim.com/news/view/20261221000004"
-    },
-    {
-     "title": "대학 총학 공동행동, 오는 23일 총궐기대회 예고…\"조희대 탄핵 규탄\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-20T21:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938256?sid=102"
     }
    ]
   }
