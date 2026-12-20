@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T02:44:54.397Z",
+ "builtAt": "2026-12-20T02:54:58.029Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 58,
-   "recent20": 7,
-   "press": 45,
+   "articles90": 73,
+   "recent20": 17,
+   "press": 48,
    "firstArticleAt": "2026-12-20T01:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 조희대 탄핵심판 맞설 국회 대리인단 확정…한동수 등 9명",
-     "press": "kado.net",
-     "publishedAt": "2026-12-20T02:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000218052?sid=100"
+     "title": "국회, '조희대 탄핵' 대리인단 확정…朴·尹 탄핵·특검 출신",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-20T02:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001085523?sid=100"
     },
     {
-     "title": "조희대 탄핵심판 국회 측 대리인단 9명 공개…한동수·윤석열 탄핵 대리...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-20T02:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000526445?sid=100"
-    },
-    {
-     "title": "[종합] 조희대 탄핵 국회 법률대리인단 9명 발표와 프로필",
+     "title": "법률대리인단 발표하는 서영교 법사위원장",
      "press": "newspim.com",
-     "publishedAt": "2026-12-20T02:34:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261220000024"
+     "publishedAt": "2026-12-20T02:52:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261220000037"
+    },
+    {
+     "title": "'조희대 탄핵' 국회 대리인단에 한동수·서상범·이금규 등 9명",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-20T02:52:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324817&inflow=N"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
+   "articles90": 23,
    "recent20": 2,
-   "press": 21,
+   "press": 23,
    "firstArticleAt": "2026-12-20T02:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "제물포역 도심복합사업 17일 착공…2032년까지 3,497가구 입주",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-20T02:54:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853506"
+    },
+    {
+     "title": "인천 제물포역, 도심복합사업 첫 착공… 3497가구 공급",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-20T02:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972496?sid=101"
+    },
+    {
      "title": "인천 제물포역 일대에 3천497가구 첫 삽… 도심복합사업 전국 1호",
      "press": "kyeonggi.com",
      "publishedAt": "2026-12-20T02:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/666/0000137448?sid=101"
-    },
-    {
-     "title": "인천 제물포역 도심복합사업 첫 삽…3497가구 공급 본격화",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-20T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222078?sid=101"
-    },
-    {
-     "title": "5년반 만에 첫 삽…제물포역 3497가구 짓는다",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-20T02:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003065339?sid=101"
     }
    ]
   },
@@ -79,30 +79,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 26,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-20T01:27:00.000Z",
+   "articles90": 35,
+   "recent20": 9,
+   "press": 19,
+   "firstArticleAt": "2026-12-20T01:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[종합] 조희대 탄핵 국회 법률대리인단 9명 발표와 프로필",
+     "title": "법률대리인단 발표하는 서영교 법사위원장",
      "press": "newspim.com",
-     "publishedAt": "2026-12-20T02:34:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261220000024"
+     "publishedAt": "2026-12-20T02:52:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261220000037"
     },
     {
-     "title": "국회, '조희대 탄핵' 대리인단 9명 발표…양측 심판 준비 본격화",
-     "press": "straightnews.co.kr",
+     "title": "탄핵심판 법률대리인단 발표하는 서영교 법사위원장",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-20T02:51:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261220000036"
+    },
+    {
+     "title": "조희대 탄핵심판 법률대리인단 발표하는 서영교 법사위원장",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-20T02:51:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261220000034"
+    }
+   ]
+  },
+  {
+   "keyword": "주유소 기름값 31주 하락",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-20T01:43:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
+     "press": "yna.co.kr",
      "publishedAt": "2026-12-20T02:28:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318132"
+     "link": "https://n.news.naver.com/mnews/article/001/0016509605?sid=101"
     },
     {
-     "title": "국회 탄핵소추 대리인단 발표‥曺 변호인 '전관 논란' 지적",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-20T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543284?sid=100"
+     "title": "주유소 기름값 31주째 하락…평균 1800원대",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-20T01:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009354772?sid=101"
+    },
+    {
+     "title": "주유소 기름값 31주째 하락…5주 연속 평균 1800원대",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-20T01:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009354767?sid=101"
     }
    ]
   },
@@ -112,10 +144,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 5,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-20T01:20:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-20T01:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -138,43 +170,11 @@
      "link": "https://www.mediapen.com/news/view/1146034"
     }
    ]
-  },
-  {
-   "keyword": "주유소 기름값 31주 하락",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-20T01:43:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-20T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016509605?sid=101"
-    },
-    {
-     "title": "주유소 기름값 31주째 하락…5주 연속 평균 1800원대",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-20T01:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354768?sid=101"
-    },
-    {
-     "title": "주유소 기름값 31주째 하락…평균 1800원대",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-20T01:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354771?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1192,
+  "flagged": 1188,
   "matched": 581,
   "avgLeadMin": 890,
   "recent": [
