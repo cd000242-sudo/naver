@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T02:04:40.913Z",
+ "builtAt": "2026-12-20T02:14:44.231Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 6,
-   "press": 24,
-   "firstArticleAt": "2026-12-20T00:36:00.000Z",
+   "articles90": 22,
+   "recent20": 3,
+   "press": 22,
+   "firstArticleAt": "2026-12-20T00:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "현대건설, 파푸아뉴기니 LNG 플랜트 수주",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-20T02:10:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324813&inflow=N"
+    },
     {
      "title": "현대건설, 1조 규모 파푸아뉴기니 LNG 프로젝트 수주",
      "press": "newslock.co.kr",
@@ -33,12 +39,6 @@
      "press": "socialvalue.kr",
      "publishedAt": "2026-12-20T02:00:00.000Z",
      "link": "https://www.socialvalue.kr/news/view/1065573784488197"
-    },
-    {
-     "title": "현대건설, 남태평양 파투아뉴기니에서 1조 700억 규모 초대형 에너지 사...",
-     "press": "public25.com",
-     "publishedAt": "2026-12-20T01:54:00.000Z",
-     "link": "https://www.public25.com/news/articleView.html?idxno=60528"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-20T00:42:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-20T00:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -111,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-20T00:35:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-20T00:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -141,7 +141,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1201,
+  "flagged": 1198,
   "matched": 588,
   "avgLeadMin": 907,
   "recent": [
