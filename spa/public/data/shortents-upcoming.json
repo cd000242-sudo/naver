@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T00:54:16.751Z",
+ "builtAt": "2026-12-20T01:04:20.527Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
-  {
-   "keyword": "내년 실손보험료 인상",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-19T23:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "내년 실손보험료 8~9% 인상 유력…자동차보험도 인상 추진 검토",
-     "press": "srtimes.kr",
-     "publishedAt": "2026-12-20T00:46:00.000Z",
-     "link": "http://www.srtimes.kr/news/articleView.html?idxno=220845"
-    },
-    {
-     "title": "보험료 인상 도미노 오나…실손 8~9% 인상 전망·車보험도 압박",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-20T00:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396559?sid=101"
-    },
-    {
-     "title": "내년 실손보험료 8∼9%↑ 전망… 업계 “5년간 10조원 적자”",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-20T00:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001212778?sid=101"
-    }
-   ]
-  },
   {
    "keyword": "서울대 학생총회 대법원장 탄핵",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 13,
+   "articles90": 17,
+   "recent20": 5,
+   "press": 16,
    "firstArticleAt": "2026-12-19T23:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'조희대 탄핵 규탄' 대학가 들불…서울대·연세대·중앙대 잇따라 학생...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-20T00:50:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246580"
+     "title": "대법원장 탄핵 찬반 집회 대학가로 번져…대학생들 \"정쟁의 도구 불쾌\"",
+     "press": "kado.net",
+     "publishedAt": "2026-12-20T00:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000218028?sid=102"
     },
     {
-     "title": "'대법원장 탄핵 규탄' 대학가 들불 반발...이번 주 학생총회 잇단 소집",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-20T00:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449354?sid=102"
+     "title": "서울대-연세대 22일 대법원장 탄핵 규탄 학생총회…경희대-서강대도 추...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-20T00:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771024?sid=102"
     },
     {
-     "title": "고려대가 물꼬 튼 학생총회…서울대·연세대·중앙대도 연다",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-20T00:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841252?sid=102"
+     "title": "대학가 이번 주 줄줄이 ‘탄핵 규탄’ 총회…중앙대 21일·서울·연세대...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-20T00:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573802?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "조문 성폭행 시도 집행유예",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 16,
+   "recent20": 4,
+   "press": 16,
+   "firstArticleAt": "2026-12-20T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "남편상 조문한다더니…'미망인 성폭행 시도' 남성 집행유예",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-20T00:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938075?sid=102"
+    },
+    {
+     "title": "남편 잃고 슬퍼하는 지인 아내 덮친 조문객…집유 5년",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-20T00:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002739372?sid=102"
+    },
+    {
+     "title": "조문하러 찾아가 유족 성폭행 시도…징역형 집행유예",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-20T00:49:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095276"
+    }
+   ]
+  },
+  {
+   "keyword": "놀면 뭐하니? 95 서울가요제",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-19T23:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“맹수 직전의 아기 사자” TWS 도훈, ‘놀면 뭐하니?’ 가요제서 은상...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-20T00:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001288853"
+    },
+    {
+     "title": "'놀면 뭐하니?' 357회 '95 서울가요제' 2부…로이킴 대상·김민석 금상",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-20T00:56:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853473"
+    },
+    {
+     "title": "로이킴, 놀면 뭐하니? 95 서울가요제 대상 수상자",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-20T00:44:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612200024"
     }
    ]
   },
@@ -79,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-19T23:29:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-19T23:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,71 +139,6 @@
    ]
   },
   {
-   "keyword": "신의 구슬",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-19T23:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"전쟁과 사랑이 빚어낸 웅장한 서사\" JTBC 드라마 '신의 구슬'...안보현...",
-     "press": "lecturernews.com",
-     "publishedAt": "2026-12-20T00:32:00.000Z",
-     "link": "https://www.lecturernews.com/news/articleView.html?idxno=215707"
-    },
-    {
-     "title": "'신의 구슬' 안보현x이성민, 몽골군에 대승",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-20T00:30:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612200022"
-    },
-    {
-     "title": "'신의 구슬' 안보현X이성민, 피의 사투 끝 대승...최광록 퇴각 [종합]",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-20T00:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021816"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-20T00:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘굿파트너2’ 장나라, 권해효의 뻔뻔한 행보에 폭발…순간 최고 시청률...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-20T00:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001288850"
-    },
-    {
-     "title": "'굿파트너2' 선 넘는 박해진, 장나라 '분노 폭발'…전국 15.6% [시청률]",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-20T00:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056955"
-    },
-    {
-     "title": "'굿파트너2' 장나라, 권해효 정체에 극한 분노…최고 17.9% 시청률 폭발",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-20T00:26:00.000Z",
-     "link": "http://www.joynews24.com/view/9990023"
-    }
-   ]
-  },
-  {
    "keyword": "세르비아 폭발 러시아 배후",
    "sources": [
     "signal.bz"
@@ -184,7 +151,7 @@
    "capped": false,
    "samples": [
     {
-     "title": "미국 \"러 스파이가 세르비아 폭발 배후\"…세르비아는 국제 사회에 수사...",
+     "title": "미국 \"러 스파이가 세르비아 폭발 배후\"… 세르비아는 국제사회에 수사...",
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-20T00:04:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000972461?sid=104"
@@ -204,44 +171,83 @@
    ]
   },
   {
-   "keyword": "편의점",
+   "keyword": "이재명 대통령, 기자 간담회",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
+   "articles90": 7,
+   "recent20": 5,
    "press": 3,
-   "firstArticleAt": "2026-12-19T23:32:00.000Z",
+   "firstArticleAt": "2026-12-20T00:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "편의점 간식·간편식 인기몰이…CU 리센느 800만개·GS25 떡볶퀸 150만개...",
-     "press": "kizmom.com",
-     "publishedAt": "2026-12-20T00:13:00.000Z",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114759"
+     "title": "순방 동행 기자단과 간담회 하는 이재명 대통령",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-20T01:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016509483?sid=100"
     },
     {
-     "title": "1만2500원 백화점vs4900원 편의점…요즘 난리 난 ‘머랭롤’[먹어보고서...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-20T00:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428099?sid=103"
+     "title": "이재명 대통령·김혜경 여사, 순방 취재진들과 간담회",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-20T01:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009354704?sid=100"
     },
     {
-     "title": "두쫀쿠·버터떡 다음은?…편의점에 등장한 4900원 ‘머랭롤’",
-     "press": "segye.com",
-     "publishedAt": "2026-12-19T23:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184358?sid=101"
+     "title": "취재진들과 간담회 갖는 이재명 대통령",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-20T01:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009354718?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "키움 히어로즈",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-20T01:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오피셜] '초대박' 드디어 떴다! 키움, 외야수 김호령과 4년 총액 55억원...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-20T01:02:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/108/0003496494"
+    },
+    {
+     "title": "[오피셜] 키움 지갑 열었다! FA 외야수 김호령 4년 총액 55억 원 계약 \"가...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-20T01:02:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/477/0000644463"
+    },
+    {
+     "title": "[오피셜] 키움, 4년 만에 외부 FA 영입...'외야 준척' 김호령과 4년 총액...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-20T01:01:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/241/0003547527"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1205,
-  "matched": 590,
-  "avgLeadMin": 935,
+  "flagged": 1208,
+  "matched": 591,
+  "avgLeadMin": 933,
   "recent": [
+   {
+    "keyword": "굿파트너 2",
+    "hitKeyword": "굿파트너2 최고 시청률",
+    "hitAt": "2026-12-20T10:00:00+09:00",
+    "leadMin": 26
+   },
    {
     "keyword": "놀면 뭐하니",
     "hitKeyword": "놀면뭐하니 가요제 수상자",
@@ -295,12 +301,6 @@
     "hitKeyword": "트럼프 주한미군 철수 압박",
     "hitAt": "2026-12-20T07:30:00+09:00",
     "leadMin": 449
-   },
-   {
-    "keyword": "국제유가 유조선 피격 급등",
-    "hitKeyword": "호르무즈 유조선 폭발 주장",
-    "hitAt": "2026-12-20T06:00:00+09:00",
-    "leadMin": 4253
    }
   ]
  }
