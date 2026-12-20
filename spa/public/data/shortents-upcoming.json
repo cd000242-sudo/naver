@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T21:36:19.096Z",
+ "builtAt": "2026-12-20T21:46:22.483Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "미 상원 반도체 수출통제법 통과",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 12,
+   "articles90": 13,
+   "recent20": 2,
+   "press": 13,
    "firstArticleAt": "2026-12-20T20:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미 상원, 대중 반도체 수출통제법 통과…AI칩·제조장비 봉쇄 강화",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-20T21:44:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853804"
+    },
     {
      "title": "美상원, 中 첨단 AI칩 수출통제 강화…반도체 추적 의무도 부과",
      "press": "edaily.co.kr",
@@ -33,12 +39,6 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-20T21:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001212879?sid=104"
-    },
-    {
-     "title": "美상원, 中 첨단 AI칩 접근 막는 ‘수출통제법’ 만장일치 통과",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-20T21:18:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612210008?mtm_campaign=naver"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 11,
    "recent20": 1,
-   "press": 10,
+   "press": 11,
    "firstArticleAt": "2026-12-20T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "빨간불 우회전에 또 아이가 숨졌다...오늘부터 석 달간 집중단속",
+     "press": "jibs.co.kr",
+     "publishedAt": "2026-12-20T21:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/661/0000088376?sid=102"
+    },
     {
      "title": "오늘부터 우회전 집중단속…운전자들 ‘이때’ 반드시 멈춰야",
      "press": "kyeonggi.com",
@@ -65,12 +71,6 @@
      "press": "donga.com",
      "publishedAt": "2026-12-20T21:10:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003771221?sid=102"
-    },
-    {
-     "title": "스쿨존서 잇따른 사고…경찰, '우회전 일시정지' 집중단속",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-20T21:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428385?sid=102"
     }
    ]
   },
@@ -80,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-20T20:32:00.000Z",
    "exclusive": false,
@@ -109,8 +109,7 @@
   {
    "keyword": "총학 공동행동 23일",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 1,
@@ -138,45 +137,13 @@
      "link": "https://n.news.naver.com/mnews/article/422/0000938256?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "이재명 마러라고 회담",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-20T20:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프, 주한미군 철수 경고…북미회담 예고",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-20T21:22:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612210010"
-    },
-    {
-     "title": "마러라고 회담서 힘 실린 한미 산업 동맹…'마스가·원전' 협력 빨라진...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T20:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014395288?sid=101"
-    },
-    {
-     "title": "[아침신문 깊이 읽기·12.21] 마러라고 정상회담과 대학생들의 국회 행진...",
-     "press": "kor.theasian.asia",
-     "publishedAt": "2026-12-20T20:10:00.000Z",
-     "link": "http://kor.theasian.asia/archives/426747"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1060,
-  "matched": 506,
-  "avgLeadMin": 834,
+  "flagged": 1058,
+  "matched": 505,
+  "avgLeadMin": 835,
   "recent": [
    {
     "keyword": "트럼프 부정선거 보고서",
