@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T04:46:36.905Z",
+ "builtAt": "2026-12-20T04:56:40.552Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 8,
  "candidates": [
   {
    "keyword": "김민석 대학생 의견 경청",
    "sources": [
     "nate"
    ],
-   "articles90": 33,
-   "recent20": 6,
-   "press": 29,
-   "firstArticleAt": "2026-12-20T03:17:00.000Z",
+   "articles90": 26,
+   "recent20": 4,
+   "press": 23,
+   "firstArticleAt": "2026-12-20T03:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김민석 “대법원장 탄핵은 민주주의 성장통”...국회, 소추 대리인단 9...",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-20T04:48:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74624"
+    },
     {
      "title": "김민석, 대학가 조희대 탄핵 반대에 \"무겁게 지켜보고 경청\"(종합)",
      "press": "newsis.com",
@@ -33,12 +39,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-20T04:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014394776?sid=100"
-    },
-    {
-     "title": "민주당 김민석, 조희대 탄핵 책임론엔 \"국민 설득이 최대 책임\" : 최민희...",
-     "press": "huffingtonpost.kr",
-     "publishedAt": "2026-12-20T04:38:00.000Z",
-     "link": "https://www.huffingtonpost.kr/article/263085"
     }
    ]
   },
@@ -47,62 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 5,
-   "press": 10,
-   "firstArticleAt": "2026-12-20T03:18:00.000Z",
+   "articles90": 16,
+   "recent20": 7,
+   "press": 12,
+   "firstArticleAt": "2026-12-20T03:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오세훈 \"이 대통령 귀국 즉시 탄핵 반대 밝혀야\"...광화문 1인시위 동참",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-20T04:44:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125987"
+     "title": "대법원 장악 결사저지!",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T04:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014394789?sid=100"
     },
     {
-     "title": "오세훈 \"한준호 사퇴해야…李 대통령도 결단을\"[초유의 대법원장 탄핵]",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-20T04:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621824?sid=102"
+     "title": "오세훈 \"사법부 무너지면 일권국가\"…李에 '탄핵 반대 입장' 표명 요구",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-20T04:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000196038?sid=100"
     },
     {
-     "title": "오세훈, 일주일 만에 다시 광화문으로…대법원장 탄핵에 계파 넘어 릴레...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-20T04:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841293?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프 북미회담 거래주의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-20T03:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미국 전문가들 \"트럼프, 또 거래주의…북미회담 열쇠는 김정은\"",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-20T04:36:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889881"
-    },
-    {
-     "title": "트럼프, 한미동맹에 '안보 청구서' 꺼냈다…무역적자 900억달러 압박",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-20T03:38:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=759955"
-    },
-    {
-     "title": "美전문가, 한미정상회담에 \"트럼프, 동맹에 극단적 거래주의 회귀\"",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-20T03:28:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328710/?sc=Naver"
+     "title": "'조희대 탄핵 심판' 국회 대리인단 구성...국힘, 오후 장외투쟁",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-20T04:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449423?sid=100"
     }
    ]
   },
@@ -135,6 +103,38 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-20T04:09:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001212817?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 북미회담 거래주의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-20T03:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미국 전문가들 \"트럼프, 또 거래주의…북미회담 열쇠는 김정은\"",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-20T04:36:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889881"
+    },
+    {
+     "title": "트럼프, 한미동맹에 '안보 청구서' 꺼냈다…무역적자 900억달러 압박",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-20T03:38:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=759955"
+    },
+    {
+     "title": "美전문가, 한미정상회담에 \"트럼프, 동맹에 극단적 거래주의 회귀\"",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-20T03:28:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328710/?sc=Naver"
     }
    ]
   }
