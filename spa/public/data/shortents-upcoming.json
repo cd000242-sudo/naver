@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T00:04:00.349Z",
+ "builtAt": "2026-12-20T00:14:03.399Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,13 +11,45 @@
  "measured": 10,
  "candidates": [
   {
+   "keyword": "세르비아 폭발 러시아 지목",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-19T22:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미국 \"러 스파이가 세르비아 폭발 배후\"…세르비아는 국제 사회에 수사...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-20T00:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972461?sid=104"
+    },
+    {
+     "title": "세르비아 폭발 러시아 배후설…美 정보당국 지목, 우방국 공격 의혹 왜...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-19T23:56:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305119"
+    },
+    {
+     "title": "\"미 정보당국, 세르비아 폭발 배후로 러시아 군정보국 지목\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-19T23:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938030?sid=104"
+    }
+   ]
+  },
+  {
    "keyword": "신의 구슬",
    "sources": [
     "signal.bz",
     "nate"
    ],
    "articles90": 6,
-   "recent20": 4,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-19T23:40:00.000Z",
    "exclusive": false,
@@ -42,13 +74,45 @@
      "link": "https://m.entertain.naver.com/article/396/0000764167"
     }
    ]
+  },
+  {
+   "keyword": "트럼프 북미회담 거래주의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-19T23:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미 전문가 \"트럼프, 또 거래주의…북미회담은 김정은에 달려\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-20T00:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938034?sid=104"
+    },
+    {
+     "title": "동맹엔 청구서, 평양엔 러브콜…美 전문가들이 본 '트럼프 외교'",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-19T23:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621736?sid=104"
+    },
+    {
+     "title": "美전문가들 \"트럼프, 거래주의 회귀...전작권·주한미군 청구서 대비해...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-19T23:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396556?sid=100"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1204,
-  "matched": 595,
-  "avgLeadMin": 931,
+  "flagged": 1205,
+  "matched": 594,
+  "avgLeadMin": 933,
   "recent": [
    {
     "keyword": "김민석 조희대 탄핵 당론",
