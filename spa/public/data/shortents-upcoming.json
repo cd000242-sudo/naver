@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T04:36:33.715Z",
+ "builtAt": "2026-12-20T04:46:36.905Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,82 +8,113 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "김민석 조희대 탄핵",
+   "keyword": "김민석 대학생 의견 경청",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 50,
-   "recent20": 10,
-   "press": 40,
-   "firstArticleAt": "2026-12-20T03:08:00.000Z",
+   "articles90": 33,
+   "recent20": 6,
+   "press": 29,
+   "firstArticleAt": "2026-12-20T03:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김민석 \"대법원장 탄핵은 민주주의 성장통…여론 변할 것\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-20T04:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222101?sid=100"
+     "title": "김민석, 대학가 조희대 탄핵 반대에 \"무겁게 지켜보고 경청\"(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T04:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014394777?sid=100"
     },
     {
-     "title": "김민석 \"당 기강 바로잡겠다…조희대 탄핵은 민주주의 성장통\"(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-20T04:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354952?sid=100"
+     "title": "김민석 민주당 대표, 대변인단 기자간담회 참석 [뉴시스Pic]",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T04:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014394776?sid=100"
     },
     {
-     "title": "김민석 리더십 최대 위기…탄핵 역풍에 계파 갈등까지",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-20T04:34:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261220500386"
+     "title": "민주당 김민석, 조희대 탄핵 책임론엔 \"국민 설득이 최대 책임\" : 최민희...",
+     "press": "huffingtonpost.kr",
+     "publishedAt": "2026-12-20T04:38:00.000Z",
+     "link": "https://www.huffingtonpost.kr/article/263085"
     }
    ]
   },
   {
-   "keyword": "한국은행",
+   "keyword": "대법원장 탄핵 규탄 1인 시위",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-20T03:22:00.000Z",
+   "articles90": 14,
+   "recent20": 5,
+   "press": 10,
+   "firstArticleAt": "2026-12-20T03:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[사설] 한국은행만 이전 예외일 수 있나",
-     "press": "joongdo.co.kr",
-     "publishedAt": "2026-12-20T04:34:00.000Z",
-     "link": "https://www.joongdo.co.kr/web/view.php?key=20261220010006904"
+     "title": "오세훈 \"이 대통령 귀국 즉시 탄핵 반대 밝혀야\"...광화문 1인시위 동참",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-20T04:44:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125987"
     },
     {
-     "title": "여당, 지방이전 반발 한국은행 연일 비판",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-12-20T04:18:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044699"
+     "title": "오세훈 \"한준호 사퇴해야…李 대통령도 결단을\"[초유의 대법원장 탄핵]",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-20T04:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005621824?sid=102"
     },
     {
-     "title": "이 대통령 \"한국은행, 지방에서도 독립적 업무 수행 가능\"",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-20T04:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124005?sid=100"
+     "title": "오세훈, 일주일 만에 다시 광화문으로…대법원장 탄핵에 계파 넘어 릴레...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-20T04:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841293?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 북미회담 거래주의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-20T03:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미국 전문가들 \"트럼프, 또 거래주의…북미회담 열쇠는 김정은\"",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-20T04:36:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=889881"
+    },
+    {
+     "title": "트럼프, 한미동맹에 '안보 청구서' 꺼냈다…무역적자 900억달러 압박",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-20T03:38:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=759955"
+    },
+    {
+     "title": "美전문가, 한미정상회담에 \"트럼프, 동맹에 극단적 거래주의 회귀\"",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-20T03:28:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328710/?sc=Naver"
     }
    ]
   },
   {
    "keyword": "통합 부채증명서 발급",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-20T03:14:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-20T04:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -106,77 +137,13 @@
      "link": "https://n.news.naver.com/mnews/article/366/0001212817?sid=101"
     }
    ]
-  },
-  {
-   "keyword": "에너지",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-20T03:08:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "공공기관 유치 총력부터 청렴·에너지·재난안전까지…대구 동구, 미래...",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-20T04:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002471304?sid=102"
-    },
-    {
-     "title": "현대건설, 남태평양 초대형 에너지 사업 수주",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-20T03:34:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261220500248"
-    },
-    {
-     "title": "대구 동구, 감사·에너지 정책 잇단 성과···행정 역량 입증",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-20T03:20:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=546745"
-    }
-   ]
-  },
-  {
-   "keyword": "트럼프 북미회담 거래주의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-20T03:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프, 한미동맹에 '안보 청구서' 꺼냈다…무역적자 900억달러 압박",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-20T03:38:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=759955"
-    },
-    {
-     "title": "美전문가, 한미정상회담에 \"트럼프, 동맹에 극단적 거래주의 회귀\"",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-20T03:28:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328710/?sc=Naver"
-    },
-    {
-     "title": "\"트럼프, 극단적 거래 주의 회귀...북미회담은 김정은 결정\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-20T03:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449401?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1177,
-  "matched": 574,
-  "avgLeadMin": 852,
+  "flagged": 1174,
+  "matched": 572,
+  "avgLeadMin": 854,
   "recent": [
    {
     "keyword": "비대면진료 제도 시행",
