@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T01:44:33.462Z",
+ "builtAt": "2026-12-20T01:54:37.082Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 11,
  "candidates": [
   {
    "keyword": "키움 히어로즈",
@@ -16,30 +16,62 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 28,
+   "articles90": 33,
    "recent20": 12,
-   "press": 24,
+   "press": 28,
    "firstArticleAt": "2026-12-20T01:01:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "김호령이 키움 역사를 바꿨다…18일 첫만남부터 20일 전격 사인까지, 경...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-20T01:43:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/117/0004134558"
+     "title": "키움, 이렇게까지 김호령에 진심이었나···‘구단 최대 규모’ 4년 55억...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-20T01:52:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/144/0001155848"
     },
     {
-     "title": "'KIA 원클럽맨' 김호령, 키움 이적…4년 총액 55억원 계약",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-20T01:42:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/008/0005457738"
+     "title": "키움, 김호령 품었다…4년 55억원 투자로 외야 수비 강화",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-20T01:50:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853488"
     },
     {
-     "title": "‘4년 55억원’ 키움, 구단 역대 FA 최고액으로 김호령 잡았다 “팀 PS 진...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-20T01:42:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/382/0001311462"
+     "title": "'4년 총액 55억원'…키움, FA 외야수 김호령 영입",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-20T01:46:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/417/0001168533"
+    }
+   ]
+  },
+  {
+   "keyword": "비스포크 AI 콤보 공개",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 24,
+   "recent20": 4,
+   "press": 24,
+   "firstArticleAt": "2026-12-20T01:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "삼성전자, CES2027서 세탁건조기 신제품 공개",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-20T01:52:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044641"
+    },
+    {
+     "title": "삼성전자, CES 2027서 '비스포크 AI 콤보' 신모델 공개",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-20T01:52:00.000Z",
+     "link": "http://www.breaknews.com/1261951"
+    },
+    {
+     "title": "삼성전자, CES 2027서 비스포크 AI 콤보 신모델 공개…의류 관리 기능 확...",
+     "press": "press9.kr",
+     "publishedAt": "2026-12-20T01:50:00.000Z",
+     "link": "https://www.press9.kr/news/articleView.html?idxno=90542"
     }
    ]
   },
@@ -49,10 +81,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 21,
-   "recent20": 4,
+   "articles90": 20,
+   "recent20": 2,
    "press": 13,
-   "firstArticleAt": "2026-12-20T00:20:00.000Z",
+   "firstArticleAt": "2026-12-20T00:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -77,35 +109,34 @@
    ]
   },
   {
-   "keyword": "광진문화예술회관 화재",
+   "keyword": "김정은 중요 연설",
    "sources": [
-    "signal.bz",
     "daum"
    ],
-   "articles90": 15,
-   "recent20": 3,
+   "articles90": 12,
+   "recent20": 2,
    "press": 12,
-   "firstArticleAt": "2026-12-20T00:16:00.000Z",
+   "firstArticleAt": "2026-12-20T00:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울 광진문화예술회관 화재… 2명 병원 이송",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-20T01:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710507?sid=102"
+     "title": "김정은, 당 전원회의서 내년 사업 방향 제시...대미·대남 메시지 주목",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-20T01:46:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74616"
     },
     {
-     "title": "광진문화예술회관서 화재…3명 병원 이송(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T01:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014394500?sid=102"
+     "title": "김정은, 전원회의서 '중요연설'…세부내용 공개 안 해",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-20T01:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411795?sid=100"
     },
     {
-     "title": "서울 광진문화예술회관에서 불...중상 2명 병원 이송",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-20T01:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449367?sid=102"
+     "title": "김정은, 전원회의서 '중요 연설'…\"투쟁 지침\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-20T01:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938089?sid=100"
     }
    ]
   },
@@ -115,12 +146,18 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-20T00:20:00.000Z",
+   "firstArticleAt": "2026-12-20T00:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"AI 활용 사이버 공격 넉 달새 91배로 급증\"…\"정점 안 왔다\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-20T01:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658517?sid=104"
+    },
     {
      "title": "“삼전닉스 떨어질 때 샀는데”…AI株 폭락에 속수무책 [머니+]",
      "press": "ekn.kr",
@@ -132,44 +169,6 @@
      "press": "chosun.com",
      "publishedAt": "2026-12-20T01:04:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004016397?sid=101"
-    },
-    {
-     "title": "보름 새 대기업 침해사고 68건…1년 만에 10배 급증",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-20T00:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428118?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "엄지성 2경기 연속골",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-20T00:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엄지성, 2경기 연속골·시즌 6호골…英 무대 첫 두 자릿수 공격포인트",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T01:22:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/003/0014394479"
-    },
-    {
-     "title": "엄지성, 2경기 연속골 폭발…시즌 공격포인트 10개 달성",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-20T00:42:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97154"
-    },
-    {
-     "title": "스완지시티 엄지성, 2경기 연속골…시즌 공격포인트 ‘두 자릿수’",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-20T00:34:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/028/0002837642"
     }
    ]
   },
@@ -178,10 +177,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-20T00:20:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-20T00:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,13 +203,45 @@
      "link": "https://n.news.naver.com/mnews/article/022/0004184369?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "엄지성 2경기 연속골",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-20T00:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "엄지성, 2경기 연속골·시즌 6호골…英 무대 첫 두 자릿수 공격포인트",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T01:22:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/003/0014394479"
+    },
+    {
+     "title": "엄지성, 2경기 연속골 폭발…시즌 공격포인트 10개 달성",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-20T00:42:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97154"
+    },
+    {
+     "title": "스완지시티 엄지성, 2경기 연속골…시즌 공격포인트 ‘두 자릿수’",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-20T00:34:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/028/0002837642"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1202,
-  "matched": 588,
-  "avgLeadMin": 910,
+  "flagged": 1203,
+  "matched": 587,
+  "avgLeadMin": 912,
   "recent": [
    {
     "keyword": "내년 실손보험료 인상",
