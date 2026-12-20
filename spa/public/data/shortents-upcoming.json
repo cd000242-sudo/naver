@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T22:46:40.495Z",
+ "builtAt": "2026-12-20T22:56:43.846Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "미 상원 반도체 수출통제법 통과",
@@ -18,91 +18,59 @@
    "articles90": 16,
    "recent20": 7,
    "press": 15,
-   "firstArticleAt": "2026-12-20T21:18:00.000Z",
+   "firstArticleAt": "2026-12-20T21:33:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "美 상원, 반도체 3법 만장일치…韓 기업도 예의주시",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-20T22:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622045?sid=101"
+    },
+    {
+     "title": "역대 최강 대중 반도체 통제법 美 상원 통과…국내 업계 '촉각'",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-20T22:45:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095509"
+    },
     {
      "title": "美 상원, 대중 AI칩·장비 수출통제 패키지 만장일치 통과…하원 표결로",
      "press": "jemin.com",
      "publishedAt": "2026-12-20T22:42:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=853780"
-    },
-    {
-     "title": "美 상원, 첨단 AI칩 수출통제 강화 법안 통과",
-     "press": "opinionnews.co.kr",
-     "publishedAt": "2026-12-20T22:42:00.000Z",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148629"
-    },
-    {
-     "title": "美 상원, AI 칩 수출통제 패키지 만장일치 통과…엔비디아 조사 후속 조...",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-20T22:42:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450521"
     }
    ]
   },
   {
-   "keyword": "스테파니의 23세 연상 남친 공개",
+   "keyword": "조희대 탄핵 반대 행동",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-20T21:20:00.000Z",
+   "articles90": 15,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-20T21:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "39살 스테파니, 62세 전 메이저리거 남친과 공항서 격정적인 키스 '후끈...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-20T22:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004134736"
+     "title": "“94.78%가 반대” 대학가 ‘曺탄핵 규탄’ 도미노…대학생 5000명, 신촌...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-20T22:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004694867?sid=102"
     },
     {
-     "title": "스테파니 23살 연상 美 남친, 4살 차이 장모에 '미미' 애칭…\"둘이 친구...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-20T22:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004476864"
+     "title": "\"조희대 탄핵은 민주주의 자해\", 대학생들 국회로",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-20T22:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002540170?sid=102"
     },
     {
-     "title": "스테파니, '62세' ♥남친과 6년째 열애…엄마와 고작 4살 차이 (미우새)...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-20T22:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002091552"
-    }
-   ]
-  },
-  {
-   "keyword": "러트닉 상무장관 비판",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-20T21:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 공화당, 러트닉 압박 수위 높여…엔비디아 칩 中 유입 책임 추궁",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T22:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014395387?sid=104"
-    },
-    {
-     "title": "美 여야, ‘엔비디아 사태’ 러트닉 상무장관 집중 포화...사퇴 요구까지",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-20T22:20:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74641"
-    },
-    {
-     "title": "美 여야, '엔비디아 사태' 러트닉에 맹공…민주당선 사퇴 요구도",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-20T21:56:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221065012856"
+     "title": "“고대생들 힘내세요”…‘조희대 탄핵 규탄’에 선결제 릴레이",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-20T22:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428411?sid=102"
     }
    ]
   },
@@ -169,13 +137,77 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009355492?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "스테파니의 23세 연상 남친 공개",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-20T21:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "39살 스테파니, 62세 전 메이저리거 남친과 공항서 격정적인 키스 '후끈...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-20T22:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004134736"
+    },
+    {
+     "title": "스테파니 23살 연상 美 남친, 4살 차이 장모에 '미미' 애칭…\"둘이 친구...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-20T22:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004476864"
+    },
+    {
+     "title": "스테파니, '62세' ♥남친과 6년째 열애…엄마와 고작 4살 차이 (미우새)...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-20T22:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002091552"
+    }
+   ]
+  },
+  {
+   "keyword": "러트닉 상무장관 비판",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-20T21:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 공화당, 러트닉 압박 수위 높여…엔비디아 칩 中 유입 책임 추궁",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T22:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014395387?sid=104"
+    },
+    {
+     "title": "美 여야, ‘엔비디아 사태’ 러트닉 상무장관 집중 포화...사퇴 요구까지",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-20T22:20:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74641"
+    },
+    {
+     "title": "美 여야, '엔비디아 사태' 러트닉에 맹공…민주당선 사퇴 요구도",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-20T21:56:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221065012856"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1056,
-  "matched": 500,
-  "avgLeadMin": 846,
+  "flagged": 1054,
+  "matched": 498,
+  "avgLeadMin": 835,
   "recent": [
    {
     "keyword": "경찰 우회전 집중단속",
