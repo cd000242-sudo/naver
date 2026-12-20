@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T19:55:47.391Z",
+ "builtAt": "2026-12-20T20:05:50.360Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,69 +15,101 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-20T18:32:00.000Z",
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-20T18:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"부정선거 관련 보고서 제출\"…명분 쌓기?",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-20T20:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222160?sid=104"
+    },
+    {
+     "title": "美 정보당국, 중간선거 개입 평가 보고서 제출",
+     "press": "goodnews1.com",
+     "publishedAt": "2026-12-20T19:56:00.000Z",
+     "link": "https://www.goodnews1.com/news/articleView.html?idxno=467746"
+    },
     {
      "title": "트럼프 \"부정선거 보고서\" 공개 시사…美 정보당국, 중간선거 외국 개입...",
      "press": "jemin.com",
      "publishedAt": "2026-12-20T19:48:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=853778"
-    },
-    {
-     "title": "트럼프 \"부정선거 보고서 완성‥적절한 시점 기밀 해제\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-20T19:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543350?sid=104"
-    },
-    {
-     "title": "'중간선거 조작설' 명분 쌓나…트럼프 \"부정선거 보고서 완성\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-20T19:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411905?sid=104"
     }
    ]
   },
   {
-   "keyword": "맨유",
+   "keyword": "총학 공동행동 23일",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-20T18:29:00.000Z",
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-20T19:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "90년 만에 ‘1부리그 꼴찌’로 맞는 성탄절…아스널에 패한 맨유의 ‘글...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-20T19:35:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/144/0001155962"
+     "title": "“대법원장 탄핵은 정치보복”… 30개 대학 23일 국회 행진",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-20T20:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003710618?sid=102"
     },
     {
-     "title": "첩보영화 찍나? 리그 20위 맨유, '버스막기' 악몽 우려 기차역에 '가짜 ...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-20T19:30:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000228483"
+     "title": "“曺탄핵이 성장통? 민주주의 자해행위” 대학들 23일 국회행진",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-20T20:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573972?sid=102"
     },
     {
-     "title": "맨유, 아스널에 3-2 패배…브루노 페르난데스 멀티골에도 리그 최하위 ...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-20T19:04:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853772"
+     "title": "총학 공동행동 “23일 5000명 모여 신촌서 국회로 탄핵반대 행진”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-20T19:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771201?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "비대면 진료 정식 시행",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-20T18:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "모두가 불만…'보이콧 불사' 예고 속 불안한 출발[비대면진료 시대⑥]",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014395283?sid=102"
+    },
+    {
+     "title": "비대면 진료, 초진도 年1회 30일분 약 처방 가능",
+     "press": "donga.com",
+     "publishedAt": "2026-12-20T19:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771178?sid=102"
+    },
+    {
+     "title": "비대면진료 24일 정식 시행… 초진 처방 7일·연 1회 최대 30일",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-20T18:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005457893?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1061,
+  "flagged": 1062,
   "matched": 510,
   "avgLeadMin": 842,
   "recent": [
