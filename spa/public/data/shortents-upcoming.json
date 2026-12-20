@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T20:56:07.353Z",
+ "builtAt": "2026-12-20T21:06:09.996Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,80 +8,91 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "비대면 진료 정식 시행",
+   "keyword": "미 상원 반도체 수출통제법 통과",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-20T19:33:00.000Z",
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-20T19:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "초진 비대면 진료, 거주지 시·도 의원만 가능… 약처방은 7일",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-20T20:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710633?sid=102"
+     "title": "美 상원, 반도체 수출통제 강화법 통과…韓 기업도 영향권",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-20T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858795?sid=104"
     },
     {
-     "title": "모두가 불만…'보이콧 불사' 예고 속 불안한 출발[비대면진료 시대⑥]",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014395283?sid=102"
+     "title": "美상원, 대중 AI칩 수출통제 강화법 만장일치 통과…삼성·SK도 영향권",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-20T20:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002739520?sid=104"
     },
     {
-     "title": "비대면 진료, 초진도 年1회 30일분 약 처방 가능",
-     "press": "donga.com",
-     "publishedAt": "2026-12-20T19:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771178?sid=102"
+     "title": "미 상원서, 중국 첨단 AI칩 접근 저지 위한 수출통제 강화법 통과",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-20T20:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543352?sid=104"
     }
    ]
   },
   {
-   "keyword": "총학 공동행동 23일",
+   "keyword": "양현준, 3호 도움",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-20T19:34:00.000Z",
+   "firstArticleAt": "2026-12-20T20:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“대법원장 탄핵은 정치보복”… 30개 대학 23일 국회 행진",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-20T20:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710618?sid=102"
+     "title": "김민수 시즌 3호골·2경기 연속골…레인저스, 하츠 4-1 제압하고 선두 굳...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-20T21:00:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305532"
     },
     {
-     "title": "“曺탄핵이 성장통? 민주주의 자해행위” 대학들 23일 국회행진",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-20T20:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573972?sid=102"
+     "title": "김민수 시즌 3호골…레인저스, 하츠 4-1 완파하고 선두 수성",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-20T20:47:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/001/0016510267"
     },
     {
-     "title": "총학 공동행동 “23일 5000명 모여 신촌서 국회로 탄핵반대 행진”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-20T19:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771201?sid=102"
+     "title": "셀틱 양현준, 애버딘 원정서 시즌 3호 도움…리그 3연승·선두 탈환",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-20T20:24:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853789"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1060,
-  "matched": 508,
-  "avgLeadMin": 837,
+  "flagged": 1062,
+  "matched": 510,
+  "avgLeadMin": 834,
   "recent": [
+   {
+    "keyword": "당정 정년연장 상생고용추진단",
+    "hitKeyword": "65세 정년연장 논의",
+    "hitAt": "2026-12-21T06:00:00+09:00",
+    "leadMin": 351
+   },
+   {
+    "keyword": "맨유",
+    "hitKeyword": "맨유 아스널전 패배",
+    "hitAt": "2026-12-21T06:00:00+09:00",
+    "leadMin": 145
+   },
    {
     "keyword": "남경주 논란 송승환 유튜브 종영",
     "hitKeyword": "리센느 유튜브 휴방",
@@ -129,18 +140,6 @@
     "hitKeyword": "세르비아 폭발 배후 의혹",
     "hitAt": "2026-12-20T22:30:00+09:00",
     "leadMin": 796
-   },
-   {
-    "keyword": "마레이 3연승 질주",
-    "hitKeyword": "정관장 3연승 4위 도약",
-    "hitAt": "2026-12-20T21:30:00+09:00",
-    "leadMin": 8584
-   },
-   {
-    "keyword": "트럼프 북미회담 거래주의",
-    "hitKeyword": "트럼프 추가투자 압박",
-    "hitAt": "2026-12-20T21:30:00+09:00",
-    "leadMin": 736
    }
   ]
  }
