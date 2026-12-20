@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T15:28:58.672Z",
+ "builtAt": "2026-12-20T15:39:02.385Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 19,
  "candidates": [
   {
-   "keyword": "총학 공동행동 23일 총궐기",
+   "keyword": "공공기관 지방이전",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-20T13:59:00.000Z",
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-20T14:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전국대학 총학 공동행동 \"曺 탄핵 규탄\"…23일 국회 행진",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-20T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222150?sid=102"
+     "title": "대구 동구, 제2차 공공기관 이전 계획 발표 앞 유치 총력전",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-20T15:28:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612210002?mtm_campaign=naver"
     },
     {
-     "title": "총학 공동행동 \"조희대 탄핵은 정치보복\"...집회예고",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-20T14:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449550?sid=102"
+     "title": "공공기관 이전 23일 발표 확정…한국은행 묻자 \"총체적으로\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-20T15:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411903?sid=100"
     },
     {
-     "title": "“曺 탄핵은 정치보복”…23일 대학생 총궐기대회",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-20T14:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004694805?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "당정 정년연장 상생고용추진단",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-20T14:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "당정, 정년 연장 추진…이형일 경제부총리 단장 '상생고용추진단' 신설",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-20T15:16:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787815"
-    },
-    {
-     "title": "당정청, 정년연장 숨고르기 …“상생고용추진단 꾸려 영향 점검”",
+     "title": "[사설] 한국은행 지방 이전, 충분한 숙의 없이 강행할 일인가",
      "press": "joongang.co.kr",
-     "publishedAt": "2026-12-20T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573918?sid=101"
-    },
-    {
-     "title": "이 대통령 \"한은만 지방 이전 예외 안 돼\"…당정, 정년 연장 대비 '상생...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-20T14:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000526502?sid=100"
+     "publishedAt": "2026-12-20T15:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573946?sid=110"
     }
    ]
   },
   {
-   "keyword": "당정 공공기관 이전 논의",
+   "keyword": "대법원장 탄핵 반대 활동",
    "sources": [
     "nate"
    ],
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-20T14:00:00.000Z",
+   "firstArticleAt": "2026-12-20T14:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "당정, 정년 연장 추진…이형일 경제부총리 단장 '상생고용추진단' 신설",
+     "title": "전국 30여개 대학 총학생회, 조희대 탄핵 반대 집회…국회까지 행진",
      "press": "gukjenews.com",
-     "publishedAt": "2026-12-20T15:16:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787815"
+     "publishedAt": "2026-12-20T15:20:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787818"
     },
     {
-     "title": "이 대통령 \"한은만 지방 이전 예외 안 돼\"…당정, 정년 연장 대비 '상생...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-20T14:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000526502?sid=100"
+     "title": "강원 여야 탄핵 정국 속 '민심접점 확대 vs 반대여론 결집' 각축전",
+     "press": "kado.net",
+     "publishedAt": "2026-12-20T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000218204?sid=100"
     },
     {
-     "title": "\"공공기관 지방이전 흔들림 없이\"...정년연장 대응기구 신설",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-20T14:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449540?sid=100"
+     "title": "국민의힘 울산시당 \"보복탄핵 반대\" 거리 여론전",
+     "press": "ksilbo.co.kr",
+     "publishedAt": "2026-12-20T15:04:00.000Z",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075697"
     }
    ]
   },
@@ -137,11 +105,43 @@
      "link": "https://n.news.naver.com/mnews/article/011/0004694806?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "hd현대",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-20T15:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "75조원 차세대 구축함 사업… 加, HD현대重에 참여 요청",
+     "press": "donga.com",
+     "publishedAt": "2026-12-20T15:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771128?sid=101"
+    },
+    {
+     "title": "HD현대 통합협의회, 동구 사회복지 성금 2600만원",
+     "press": "ksilbo.co.kr",
+     "publishedAt": "2026-12-20T15:04:00.000Z",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075678"
+    },
+    {
+     "title": "북미 수주 신기록에 5919억원 추가 투자…HD현대일렉트릭의 자신감",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-20T15:00:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516018"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1057,
+  "flagged": 1060,
   "matched": 513,
   "avgLeadMin": 839,
   "recent": [
