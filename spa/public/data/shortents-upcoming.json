@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T03:55:18.940Z",
+ "builtAt": "2026-12-20T04:05:56.271Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,82 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 11,
  "candidates": [
   {
    "keyword": "비대면진료 제도 시행",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 42,
-   "recent20": 5,
-   "press": 33,
+   "articles90": 46,
+   "recent20": 6,
+   "press": 35,
    "firstArticleAt": "2026-12-20T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "24일부터 비대면진료 제도화…초진 약 처방 90일→7일",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-20T03:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710542?sid=102"
+     "title": "원격의료산업협의회, 비대면진료 처방일수 규제 타당성 재검토 촉구",
+     "press": "whosaeng.com",
+     "publishedAt": "2026-12-20T04:02:00.000Z",
+     "link": "http://www.whosaeng.com/sub_read.html?uid=176348&section=sc2"
     },
     {
-     "title": "비대면진료 24일 제도화…초진 처방 7일로 제한",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-20T03:48:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103526"
+     "title": "초진 처방 7일 제한, 약 배송 일부만…24일 시행[비대면진료 시대①]",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T04:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014394735?sid=102"
     },
     {
-     "title": "비대면 진료 24일부터 본격 시행",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-20T03:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000164379?sid=102"
+     "title": "비대면진료 의료인별 상한 삭제…24일 제도화 앞두고 완화",
+     "press": "docdocdoc.co.kr",
+     "publishedAt": "2026-12-20T03:56:00.000Z",
+     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045622"
+    }
+   ]
+  },
+  {
+   "keyword": "통합 부채증명서 발급",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 24,
+   "recent20": 1,
+   "press": 20,
+   "firstArticleAt": "2026-12-20T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "내일부터 개인회생·파산 부채증명서, 한 번에 뗀다",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-20T04:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222093?sid=101"
+    },
+    {
+     "title": "신용회복위원회, 개인회생·파산 서류 부담 줄인다… 통합 부채증명서 ...",
+     "press": "s-journal.co.kr",
+     "publishedAt": "2026-12-20T03:14:00.000Z",
+     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46544"
+    },
+    {
+     "title": "개인회생·파산 부채증빙 부담 던다…통합 부채증명서 발급 개시",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-20T03:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428191?sid=101"
     }
    ]
   },
   {
    "keyword": "대법원장 탄핵 규탄 시위",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 26,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-20T02:26:00.000Z",
+   "articles90": 19,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-20T02:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -73,146 +106,26 @@
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008129"
     }
    ]
-  },
-  {
-   "keyword": "한국은행",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-20T02:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조상호 세종시장 \"한국은행 지방 이전 최적지는 행정수도 세종\"",
-     "press": "chungnamilbo.co.kr",
-     "publishedAt": "2026-12-20T03:38:00.000Z",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927859"
-    },
-    {
-     "title": "세종 경제계 \"한국은행 이전으로 경제정책 공조 강화해야\"",
-     "press": "goodmorningcc.com",
-     "publishedAt": "2026-12-20T03:22:00.000Z",
-     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458046"
-    },
-    {
-     "title": "한국은행 지방 이전 논의에 대한 세종시 입장 발표",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-20T03:06:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787367"
-    }
-   ]
-  },
-  {
-   "keyword": "비스포크 AI 콤보 신모델",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-20T02:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성전자, CES 2027서 '비스포크 AI 콤보' 신모델 공개...11월 '세탁기' ...",
-     "press": "thebigdata.co.kr",
-     "publishedAt": "2026-12-20T03:44:00.000Z",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=202612201134385616d0a8833aad_23"
-    },
-    {
-     "title": "\"울·등산복도 집에서 관리\"..삼성전자, CES 2027서 '비스포크 AI 콤보' 공...",
-     "press": "kpenews.com",
-     "publishedAt": "2026-12-20T03:32:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4366704"
-    },
-    {
-     "title": "고급 의류도 집에서 관리...삼성전자, CES사 '비스포크 AI 콤보' 신제품...",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-20T03:22:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516029"
-    }
-   ]
-  },
-  {
-   "keyword": "김윤식 팬미팅 난투극",
-   "sources": [
-    "signal.bz",
-    "nate",
-    "daum"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-20T02:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김윤식 팬미팅서 팬들끼리 몸싸움..포토타임서 아수라장 난투극 벌였다...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-20T03:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005655505"
-    },
-    {
-     "title": "김윤식 팬미팅서 난투극 벌어졌다…객석은 아수라장, 알고보니 팬들끼...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-20T03:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000789709"
-    },
-    {
-     "title": "김윤식 팬미팅서 팬들 간 난투극…객석에서 치고받고 '아수라장' [엑's ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-20T03:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002091465"
-    }
-   ]
-  },
-  {
-   "keyword": "주유소 기름값 31주 하락",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-20T02:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "강원지역 기름값 29주 연속 하락",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-20T03:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001239160?sid=101"
-    },
-    {
-     "title": "주유소 기름값 31주 연속 하락…전국 휘발유 평균 1,833.5원",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-20T03:22:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853523"
-    },
-    {
-     "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-20T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016509605?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1182,
-  "matched": 575,
-  "avgLeadMin": 873,
+  "flagged": 1178,
+  "matched": 574,
+  "avgLeadMin": 860,
   "recent": [
+   {
+    "keyword": "김윤식 팬미팅 소동 발생",
+    "hitKeyword": "김윤식 팬미팅 난투극",
+    "hitAt": "2026-12-20T13:00:00+09:00",
+    "leadMin": 45
+   },
+   {
+    "keyword": "김윤식 팬미팅 난투극",
+    "hitKeyword": "김윤식 팬미팅 난투극",
+    "hitAt": "2026-12-20T13:00:00+09:00",
+    "leadMin": 35
+   },
    {
     "keyword": "놀면 뭐하니 95 서울가요제",
     "hitKeyword": "로이킴 서울가요제 대상",
@@ -260,18 +173,6 @@
     "hitKeyword": "놀면뭐하니 가요제 수상자",
     "hitAt": "2026-12-20T09:30:00+09:00",
     "leadMin": 66
-   },
-   {
-    "keyword": "김민석 조희대 탄핵 당론",
-    "hitKeyword": "놀뭐 김민석 금상",
-    "hitAt": "2026-12-20T08:30:00+09:00",
-    "leadMin": 9636
-   },
-   {
-    "keyword": "김민석, 말바우시장 방문",
-    "hitKeyword": "놀뭐 김민석 금상",
-    "hitAt": "2026-12-20T08:30:00+09:00",
-    "leadMin": 1020
    }
   ]
  }
