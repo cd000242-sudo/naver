@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T02:14:44.231Z",
+ "builtAt": "2026-12-20T02:24:48.258Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,49 +11,56 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "현대건설 LNG 수주",
+   "keyword": "조희대 탄핵 대리인단 9명",
    "sources": [
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 3,
-   "press": 22,
-   "firstArticleAt": "2026-12-20T00:56:00.000Z",
+   "articles90": 49,
+   "recent20": 16,
+   "press": 37,
+   "firstArticleAt": "2026-12-20T01:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현대건설, 파푸아뉴기니 LNG 플랜트 수주",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-20T02:10:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324813&inflow=N"
+     "title": "‘조희대 탄핵’ 국회 대리인단 한동수·서상범·이금규 등 9명 구성",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-20T02:22:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2663063"
     },
     {
-     "title": "현대건설, 1조 규모 파푸아뉴기니 LNG 프로젝트 수주",
-     "press": "newslock.co.kr",
-     "publishedAt": "2026-12-20T02:02:00.000Z",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143002"
+     "title": "국회 탄핵 대리인단 구성…한동수·서상범·이금규 등 9명",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-20T02:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000563481?sid=100"
     },
     {
-     "title": "현대건설, 파푸아뉴기니 600만톤 규모 LNG 플랜트 수주…남태평양 시장...",
-     "press": "socialvalue.kr",
-     "publishedAt": "2026-12-20T02:00:00.000Z",
-     "link": "https://www.socialvalue.kr/news/view/1065573784488197"
+     "title": "[포토] '조희대 탄핵심판' 국회 대리인단…한동수·서상범 등 9명 구성",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-20T02:20:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008109"
     }
    ]
   },
   {
    "keyword": "이재명 대통령 간담회",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 19,
-   "recent20": 0,
+   "articles90": 20,
+   "recent20": 1,
    "press": 12,
    "firstArticleAt": "2026-12-20T01:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이재명 대통령, 트럼프와 회담 마치고 귀국길…5박8일 美·페루 순방 마...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T02:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014394618?sid=100"
+    },
     {
      "title": "李대통령, 미국·페루 순방 마치고 귀국길...한미 안보협력 후속 과제",
      "press": "m-economynews.com",
@@ -65,12 +72,6 @@
      "press": "mediapen.com",
      "publishedAt": "2026-12-20T01:38:00.000Z",
      "link": "https://www.mediapen.com/news/view/1146034"
-    },
-    {
-     "title": "李대통령, 한미 정상회담 이튿날 순방기자단과 산책…金여사 동행",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-20T01:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354754?sid=100"
     }
    ]
   },
@@ -80,12 +81,18 @@
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-20T00:48:00.000Z",
+   "firstArticleAt": "2026-12-20T01:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "AI 사이버공격 넉달새 91배로…한국도 안전하지 않아",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-20T02:22:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261220504308?OutUrl=naver"
+    },
     {
      "title": "\"AI 활용 사이버 공격 넉 달새 91배로 급증\"…\"정점 안 왔다\"",
      "press": "news.tvchosun.com",
@@ -97,12 +104,6 @@
      "press": "ekn.kr",
      "publishedAt": "2026-12-20T01:20:00.000Z",
      "link": "https://www.ekn.kr/web/view.php?key=20261220023155679"
-    },
-    {
-     "title": "AI 해킹 넉 달 새 91배로… 전산망 멈출까, 협상가까지 구해 둔 CEO들",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-20T01:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016397?sid=101"
     }
    ]
   },
@@ -112,12 +113,18 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-20T00:45:00.000Z",
+   "firstArticleAt": "2026-12-20T01:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이란 혁명수비대 \"호르무즈서 하루 새 유조선 4척 폭발\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-20T02:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658528?sid=104"
+    },
     {
      "title": "이란 혁명수비대 \"호르무즈서 규정 위반 유조선 4척 폭발\"",
      "press": "mbn.mk.co.kr",
@@ -129,21 +136,15 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-20T01:14:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787318"
-    },
-    {
-     "title": "폭발했나, 폭파했나…이란 “호르무즈서 유조선 4척 폭발”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-20T00:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184369?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1198,
-  "matched": 588,
-  "avgLeadMin": 907,
+  "flagged": 1195,
+  "matched": 585,
+  "avgLeadMin": 894,
   "recent": [
    {
     "keyword": "놀면 뭐하니 95 서울가요제",
