@@ -34,3 +34,11 @@ test('색상만으로 제목을 만들지 않고 검증된 근거가 없으면 �
  const a=from(null,{...row,photos:[{...photos[0],accent:{color:'파란색',first:'왼쪽 위',second:'오른쪽 아래'}}]},'패션');
  assert.doesNotMatch(a.title,/사진 속 파란색/);
 });
+test('방송사 로고·표지 문구·관찰 내용과 무관한 제목을 추천하지 않는다',()=>{
+ for(const detail of ['오른쪽 상단에 SBS Plus 로고가 겹쳐져 있습니다.','신발 위로 신발 색과 같은 문구가 표시됩니다.']){
+  assert.doesNotMatch(from({...result,detail}).basis,/AI/);
+ }
+ assert.doesNotMatch(from({...result,headline:'불꽃놀이 축제에서 발견한 비행기'}).basis,/AI/);
+ assert.doesNotMatch(from({...result,headline:'나는 솔로, 의상에 반짝이는 고양이 장식',opening:'나는 솔로의 고양이 장식이 보이나요?'}).basis,/AI/);
+ assert.doesNotMatch(from({...result,headline:'겨울 코트 어깨에 반짝이는 고양이 장식',detail:'겨울 코트 아래에 단추가 세 개 있습니다.'}).basis,/AI/);
+});

@@ -1,0 +1,47 @@
+.ed-panel,.ed-empty{margin:12px 0 18px;word-break:keep-all;overflow-wrap:anywhere;color:var(--lw-text);font-size:14px;line-height:1.55}
+.ed-panel{container:debates / inline-size}
+.ed-panel *{box-sizing:border-box}
+.ed-panel .ed-header,.ed-panel .ed-meta,.ed-panel .ed-evidence,.ed-panel .ed-actions{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px}
+.ed-panel .ed-header{justify-content:space-between;margin:0 0 8px}
+.ed-panel .ed-header h4{font-size:18px;font-weight:750;letter-spacing:-.035em;margin:0}
+.ed-header span,.ed-panel .ed-meta,.ed-panel .ed-evidence,.ed-panel .ed-note,.ed-panel .ed-summary,.ed-panel .ed-sources a span:first-child,.ed-empty{font-size:13px;color:var(--lw-text-secondary)}
+.ed-empty{margin:10px 0;padding:10px 12px;background:var(--lw-raised);border-radius:10px}
+.ed-panel time{white-space:nowrap;font-variant-numeric:tabular-nums}
+.ed-panel .ed-items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ed-panel .ed-items[data-count="2"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ed-panel .ed-items[data-count="1"]{grid-template-columns:minmax(0,1fr)}
+.ed-panel button.ed-topic{display:flex;flex-direction:column;align-items:stretch;gap:6px;grid-row:1;text-align:left;line-height:1.46;font-weight:450;cursor:pointer;border:1px solid var(--lw-line);border-radius:12px;padding:13px 15px;color:inherit;background:var(--lw-surface)}
+.ed-panel .ed-topic[aria-expanded=true]{background:var(--lw-accent-soft);border-color:var(--lw-accent-ink)}
+.ed-panel .ed-meta b,.ed-panel .ed-more,.ed-detail b,.ed-detail dt,.ed-actions span,.ed-empty b{color:var(--lw-accent-ink);font-weight:700}
+.ed-panel .ed-meta b[data-stage="확산 중"]::before{content:"";display:inline-block;vertical-align:2px;width:6px;height:6px;border-radius:50%;background:currentColor;margin-right:5px}
+.ed-panel .ed-meta b[data-stage="관찰 중"]{color:var(--lw-text-secondary)}
+.ed-panel .ed-meta time{margin-left:auto}
+.ed-panel .ed-topic strong{font-size:16px;letter-spacing:-.025em;font-weight:700}
+.ed-panel .ed-article,.ed-panel .ed-summary{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.ed-panel .ed-article span{font-size:12px;color:var(--lw-text-secondary);margin-right:3px}
+.ed-panel .ed-more{display:flex;justify-content:space-between;align-items:center;margin-top:auto;font-size:13px}
+.ed-panel .ed-detail{grid-column:1/-1;background:var(--lw-raised);padding:16px 18px;border:1px solid var(--lw-line);border-radius:12px}
+.ed-panel .ed-evidence{margin-bottom:6px}
+.ed-panel .ed-angles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;margin:14px 0;padding-top:12px;border-top:1px solid var(--lw-line)}
+.ed-panel :is(p,dl,dd){margin:0}
+.ed-panel .ed-note{margin-top:3px}
+.ed-panel ul{margin:6px 0 12px;padding-left:18px}
+.ed-panel li+li{margin-top:5px}
+.ed-panel dd+dt{margin-top:10px}
+.ed-panel .ed-actions button{background:#10614e;color:#fff;border:0;padding:9px 14px;border-radius:9px;min-height:44px;cursor:pointer;font:inherit;font-weight:650}
+.ed-panel .ed-actions button:disabled{cursor:wait}
+.ed-panel textarea{width:100%;resize:vertical;font:inherit;color:var(--lw-text);border:1px solid var(--lw-line);background:var(--lw-surface);border-radius:10px;padding:12px;margin-top:8px}
+.ed-panel .ed-sources{margin-top:14px}
+.ed-panel .ed-sources a{display:flex;align-items:baseline;gap:3px 12px;flex-wrap:wrap;padding:7px 0;min-height:36px;text-decoration:none;color:var(--lw-text)}
+.ed-panel .ed-sources a span:last-child{text-decoration:underline;text-underline-offset:3px}
+.ed-panel :is(button,a,textarea):focus-visible{outline:2px solid var(--lw-accent-ink);outline-offset:2px}
+@container debates (max-width:690px){
+    .ed-panel .ed-items[data-count],.ed-panel .ed-angles{grid-template-columns:minmax(0,1fr)}
+    .ed-panel button.ed-topic{grid-row:auto;padding:10px 12px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 8px}
+    .ed-panel .ed-meta,.ed-panel .ed-topic strong{grid-column:1/-1}
+    .ed-panel .ed-article{grid-column:1/-1;-webkit-line-clamp:1}
+    .ed-panel .ed-more{font-size:17px;align-self:center;margin:0}
+    .ed-panel .ed-more span:first-child{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+    .ed-panel .ed-detail{padding:14px 12px}
+    .ed-panel .ed-sources a{display:grid;min-height:44px}
+}

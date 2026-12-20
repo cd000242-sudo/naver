@@ -46,7 +46,7 @@ test('사진과 게시물 쌍이 다르거나 검토하지 않은 정보, 다른
 test('새 회차에서는 사진만으로 본방의 전후 관계를 가정하거나 예전 영상 시각을 붙이지 않는다',()=>{
     const clip={title:'영수와 영식의 저녁 대화',url:'https://programs.sbs.co.kr/plus/iamsolo/clip/69611/22000641999',image:'https://img2.sbs.co.kr/img/seditor/VD/2026/12/23/u2340000000000-1280-0.jpg'};
     const next={version:1,day:'2026-12-23',checkedAt:'2026-12-23T15:30:00Z',season:35,episode:285,clips:[clip,{...clip,title:'영자와 옥순의 대화',url:clip.url.replace('999','998')}]};
-    const current={...vision,source:clip.url,src:clip.image,headline:'나는 솔로 35기, 저녁 대화에서 두 사람 사이에 놓인 물건은?',detail:'두 사람이 앉은 탁자 가운데 물병이 있습니다.',opening:'두 사람 사이에 놓인 탁자 위 물병이 눈에 들어와요.'};
+    const current={...vision,source:clip.url,src:clip.image,headline:'나는 솔로 35기, 저녁 대화에서 두 사람 사이 탁자에 놓인 물건은?',detail:'두 사람이 앉은 탁자 가운데 물병이 있습니다.',opening:'두 사람 사이에 놓인 탁자 위 물병이 눈에 들어와요.'};
     const board=soloBoard(next,{vision:[vision,current]},null,Date.parse('2026-12-24T01:00:00Z'));
     const [picked]=board.ideas;
     assert.equal(picked.title,current.headline);

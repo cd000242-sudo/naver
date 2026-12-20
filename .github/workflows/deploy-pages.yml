@@ -59,6 +59,16 @@ jobs:
       - name: Verify purchase guide, sessions, key sync and product pages
         run: node --test spa/tests/purchase-guide.test.mjs spa/tests/lookup-email-verify.test.mjs spa/tests/leword-web-session.test.mjs spa/tests/app-key-sync.test.mjs spa/tests/product-pages.test.mjs scripts/tests/free-sample-repair.test.mjs spa/tests/post-plan-site.test.mjs
 
+      - name: Check homefeed debates
+        run: node --test spa/tests/debate-news.test.mjs spa/tests/early-debates-ui.test.mjs spa/tests/daily-early-debates.test.mjs
+
+      - name: Collect current public news for homefeed debates
+        env:
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+        run: |
+          timeout 60 node spa/scripts/debate-news.mjs || echo "쟁점 수집 지연 · 이번 회차는 기사 추천을 생략합니다."
+
       # [2026-11-03] LDB "떡상 영상 보드": built into the deploy output only, never committed (YouTube API data may
       # not be kept over 30 days and this repository is public). Fails soft: the site deploys without the board.
       - name: Build YouTube rising board (deploy only)

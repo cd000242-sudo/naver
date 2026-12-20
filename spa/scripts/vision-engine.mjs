@@ -50,8 +50,9 @@ function choose(input){
  const shots=input.photos.slice(0,8).filter(p=>Number.isInteger(p?.order)&&p.order>=1&&p.order<=200&&
    (blog&&isPhotoUrl(p.src)||solo&&p.src===input.photos[0].src));
  if(!shots.length)return [];
- const middle=shots[Math.floor(shots.length/2)];
- const priority=[shots[0],...shots.filter(p=>p.labels?.length).slice(0,2),middle,shots.at(-1),...shots];
+ const body=shots.length>=5?shots.slice(1):shots;
+ const middle=body[Math.floor(body.length/2)];
+ const priority=[body[0],...body.filter(p=>p.labels?.length).slice(0,2),middle,body.at(-1),...body];
  return [...new Map(priority.map(p=>[p.src,p])).values()].slice(0,4);
 }
 
@@ -76,14 +77,16 @@ export async function analyze(input,{request=fetch,chat=localChat,strict=false}=
  const prompt=[
   '한국어 사진 편집자. 글 주제 '+JSON.stringify(subject)+'에 맞는 사진 '+shots.length+'장을 앞에서부터 1번으로 본다.',
   '관찰 기준은 '+lens(input.category)+'. 색 이름만 묘사하지 말고 각 사진을 비교해 독자가 확대해서 발견할 물건·무늬·위치·동작 한 가지를 골라라.',
+  '채널 로고·방송 자막·사진 제목·글씨·워터마크·카메라 효과를 완전히 가렸다고 가정한다. 글을 읽지 말고 남는 실제 사물 두 개나 동작의 관계를 찾는다.',
+  '예를 들어 신발과 발목 양쪽의 같은 무늬, 가방을 놓은 좌석과 빈자리의 간격처럼 손가락으로 가리킬 수 있는 작은 차이를 찾는다. 이 예시를 그대로 쓰지 마라.',
   '선택한 사진 한 장에서 확인되는 구체적 단서만 써라. 정답이 없거나 홍보·무관·개인정보 이미지면 picture=0, 나머지는 빈 문자열.',
   'picture는 근거 사진 번호. detail은 그 사진의 어디를 보면 무엇이 어떻게 보이는지 한 문장. opening은 독자의 질문에 바로 답하는 첫 문장.',
-  'headline은 글의 핵심 소재와 바로 그 단서가 들어간 자연스러운 한국어 블로그 제목 20~44자. 사진 번호, 과장, 논란, 반응 단정, 주제 밖의 사실 금지.',
+  'headline에는 detail에서 찾은 구체적인 사물 이름을 그대로 포함하라. 주제 요약은 탈락. 전체에서 세부로 한 번 더 눈길을 끌 제목 20~44자. 사진 번호, 과장, 논란, 반응 단정, 주제 밖의 사실 금지.',
   solo?'제목은 “'+subject+', ”로 시작한다. 이름·커플 추측 금지.':'아는 정보로 채우지 마라.',
  ].join('\n');
  const observation=await chat({prompt,images:shots.map(s=>s.image),format:draft});
  if(!observation&&strict)throw Error('Missing model response');
- if(!Number.isInteger(observation?.picture)||!validFinding(observation))return;
+ if(!Number.isInteger(observation?.picture)||!validFinding({...observation,original:input.title}))return;
  const selected=shots[observation.picture-1];
  if(!selected)return;
  const {detail,headline,opening}=observation;
@@ -91,7 +94,7 @@ export async function analyze(input,{request=fetch,chat=localChat,strict=false}=
  const check=await chat({images:[selected.image],format:verify,prompt:[
   '독립적인 사진 검수자다. 오직 이 사진 한 장에서 확인되는지 검수하라. 원문 주제 '+JSON.stringify(subject),
   JSON.stringify({detail,headline,opening}),
-  '세 문장의 구체적 물건과 위치가 전부 보이고 주제와 관련되고 한국어가 자연스러우면 supported=true. 글자 오독·배경 오인·심리 추측·색 설명뿐이거나 애매하면 false.',
+  '세 문장의 구체적 물건과 위치가 전부 보이고 주제와 관련되고 한국어가 자연스러우면 supported=true. 로고·글씨·제목·자막·단순 풍경 설명·심리 추측·색 설명뿐이거나 애매하면 false.',
  ].join('\n')});
  if(!check&&strict)throw Error('Missing review response');
  if(check?.supported!==true)return;
