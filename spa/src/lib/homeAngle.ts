@@ -5,9 +5,10 @@ import {angleProofs,compareHomeAngle,type AnglePool,type HomeAngleProof} from '.
 import {editorNotes,type EditorialNote} from './homeEditorNotes';
 import {bodyAngle,lensFor,specificAngle} from './homeLenses';
 
+import {photoReviews,type VisualReview} from './visionFeature';
 import {photoCandidates,photosFor,photoText,type PhotoFeature} from './photoFeature';
 
-type Body={photos:ReturnType<typeof photoCandidates>;visualHints:VisualHint[];title:string;focus:string[];paragraphs:number};
+type Body={report?:VisualReview;photos:ReturnType<typeof photoCandidates>;visualHints:VisualHint[];title:string;focus:string[];paragraphs:number};
 export type AngleIndex={now:number;references:Map<string,Set<string>>;rises:Map<string,Rise>;pool:AnglePool;articles:Map<string,Body>};
 type Story={url:string;title:string;keyword:string;category:string;summary?:string;proposed?:readonly string[];};
 export type HomeAngle=Omit<EditorialNote,'original'>&{
@@ -48,6 +49,7 @@ function relatedLinks(index:AngleIndex,url:string,keyword:string,title:string){
     return [...counts].filter(([,n])=>n>=4).sort((a,b)=>b[1]-a[1]).slice(0,9).map(([url])=>url);
 }
 export function createAngleIndex(data:unknown,advisor:unknown,now:number):AngleIndex{
+    const reports=photoReviews(data);
     const articles=new Map<string,Body>();
     const rises=new Map<string,Rise>();
     const reactions=(data as {rows?:unknown}|null)?.rows;
@@ -56,7 +58,7 @@ export function createAngleIndex(data:unknown,advisor:unknown,now:number):AngleI
         if(r&&r.toAt>(rises.get(r.url)?.toAt??0))rises.set(r.url,r);
     }
     const rows=(data as {angleContexts?:unknown}|null)?.angleContexts;
-    for(const row of Array.isArray(rows)?rows.slice(0,32):[]){
+    for(const row of Array.isArray(rows)?rows.slice(0,190):[]){
         const url=address(row?.url);
         if(!url||row?.basis!=='body'||!safe(row.title)||!Number.isInteger(row.paragraphs)||
             row.paragraphs<1||row.paragraphs>5000||!Array.isArray(row.focus))continue;
@@ -67,7 +69,7 @@ export function createAngleIndex(data:unknown,advisor:unknown,now:number):AngleI
             const labels=shot.labels.slice(0,4).filter((s:unknown)=>safe(s,18)&&/^[가-힣 ]+$/.test(s));
             if(labels.length)visualHints.push({order:shot.order,labels});
         }
-        articles.set(url,{photos:photoCandidates(row.photos),focus,visualHints,title:normal(row.title),paragraphs:row.paragraphs});
+        articles.set(url,{report:reports.get(url),photos:photoCandidates(row.photos),focus,visualHints,title:normal(row.title),paragraphs:row.paragraphs});
     }
     const pool=angleProofs(data,advisor,now);
     const references=new Map<string,Set<string>>();
@@ -127,19 +129,18 @@ export function homeAngle(index:AngleIndex,story:Story):HomeAngle|null{
     const focus=body?.focus??[];
     // An arbitrary blog mention is never sufficient evidence for a particular broadcast scene.
     const base=note??draftFor(story,focus,summary);
-    const fashion=!note&&/^(패션|뷰티|패션·뷰티)$/.test(base.category)&&/코디|패션|착장|룩|메이크업|원피스/.test(story.title);
-    const photo=photosFor(url,story.title,body?.photos,[base.question,base.turn,base.discussion],fashion?base.keyword:undefined);
+    const photo=photosFor(url,story.title,body?.photos,[base.question,base.turn,base.discussion],body?.report);
     const result=photo?.headline?{...base,title:photo.headline,
         visual:photo.photos[0].caption,turn:photo.detail,
-        ...(!photo.reviewed||!note?{question:photo.headline,payoff:photo.detail,
-            reason:'첫 장면을 본 독자가 사진 안에서 직접 답을 찾을 수 있습니다. 두 부분을 한 화면에 보여 주세요.'}:{}),
+        ...(!photo.reviewed||!note?{question:photo.ai?base.keyword+', 사진에서 놓치기 쉬운 차이는 어디일까?':photo.headline,payoff:photo.ai?.opening??photo.detail,
+            reason:photo.ai?'독자가 원문 사진 '+photo.ai.order+'에서 바로 확인할 수 있는 단서를 짚습니다. 첫 단락에 그 위치와 실제로 보이는 모습부터 적으세요.':'첫 장면을 본 독자가 사진 안에서 직접 답을 찾을 수 있습니다. 두 부분을 한 화면에 보여 주세요.'}:{}),
     }:base;
     const compare=(proposed:string)=>compareHomeAngle(index.pool,{title:story.title,category:result.category,keyword:result.keyword,url},proposed);
     const basis=note?(note.official?'원문과 추가 출처 대조':'원문 본문 검토'):body?'본문 단서 분석':summary?'공개 요약 기준':'제목 기준';
     const signal=index.rises?.get(url);
     const rise=signal&&normal(signal.title)===normal(story.title)?signal:undefined;
     const links=relatedLinks(index,url,result.keyword,story.title);
-    return {...result,photo,url,links,now:index.now,rise,visualHints:body?.visualHints??[],ready:!!note,basis:basis+(photo?.reviewed?' · 사진 대조':photo?.detail?' · 자동 색상 분석':''),paragraphs:body?.paragraphs??0,focus,
+    return {...result,photo,url,links,now:index.now,rise,visualHints:body?.visualHints??[],ready:!!note&&!photo?.ai,basis:basis+(photo?.reviewed?' · 사진 대조':photo?.ai?' · AI 사진 분석':photo?.detail?' · 자동 색상 분석':''),paragraphs:body?.paragraphs??0,focus,
         comparison:compare(result.title),alternativeComparison:compare(result.alternative)};
 }
 

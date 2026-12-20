@@ -1,6 +1,7 @@
 import {soloEpisode,type SoloIdea,type SoloMoment} from './soloEpisode';
 import {soloSignals,filterSignals,newerSoloSeason,type SoloSignals} from './soloSignals';
 import {kstStamp} from './dailyTen';
+import {findSoloVision} from './visionFeature';
 
 import {fromClip,checkedSummary,soloNames as names,type Clip} from './soloContext';
 const aired=(day:string)=>Date.parse(day+'T22:30:00+09:00');
@@ -34,6 +35,30 @@ function episodeFor(data:unknown,now:number){
     const summary=checkedSummary(data.synopsis);
     return {season,episode,day,url:summary?.url,ideas:unique.map(c=>fromClip(c,season,episode,summary))};
 }
+// A single SBS cover can illustrate several scenes. Prefer a matching lead
+// photo, and keep the assignment stable when reaction counts reorder the list.
+function scenePhotos(ideas:SoloIdea[],index:unknown,season:number,episode:number,day:string){
+    const matches=new Map<string,NonNullable<ReturnType<typeof findSoloVision>>>();
+    const used=new Set<string>();
+    const candidates=ideas.flatMap(item=>item.shots.map((shot,position)=>({item,shot,position})));
+    for(const {item,shot} of candidates.sort((a,b)=>a.position-b.position)){
+        if(matches.has(item.id)||used.has(shot.image))continue;
+        const v=findSoloVision(index,[shot]);
+        if(!v||used.has(v.headline)||v.source!==shot.url||v.src!==shot.image)continue;
+        const text=[v.headline,v.detail,v.opening].join(' ').normalize('NFKC').replace(/\s+/g,'');
+        if(!v.headline.startsWith('나는 솔로 '+season+'기')||!validClip({...shot,title:v.headline},day,season)||
+            /예고|다음주|선공개|사계|현커|사생활|루머|스포/.test(text)||
+            [...text.matchAll(/(\d+)기(?!간|록|념)/g)].some(m=>Number(m[1])!==season)||
+            [...text.matchAll(/(\d{3,4})회/g)].some(m=>Number(m[1])!==episode))continue;
+        const cast=names.filter(name=>v.headline.includes(name));
+        if(cast.length&&!cast.some(name=>item.focus.includes(name)||item.terms.includes(name)))continue;
+        matches.set(item.id,v);
+        used.add(shot.image);
+        used.add(v.headline);
+    }
+    return matches;
+}
+
 export function soloBoard(data:unknown,index:unknown,advisor:unknown,now:number){
     const {season,episode,day,ideas,url}=episodeFor(data,now);
     const age=now-aired(day);
@@ -45,9 +70,12 @@ export function soloBoard(data:unknown,index:unknown,advisor:unknown,now:number)
     const ranked=(current?ideas:[]).map(item=>({...item,signals:byTerms(item.terms)}))
         .sort((a,b)=>Number(!!b.hook)-Number(!!a.hook)||b.signals.rises.length-a.signals.rises.length||
             b.signals.proofs.length-a.signals.proofs.length||b.signals.channels-a.signals.channels).slice(0,10);
+    const photos=scenePhotos(current?ideas:[],index,season,episode,day);
     const picks=ranked.map(item=>{
+        const vision=photos.get(item.id);
         const shared=item.signals.rises.some(r=>ranked.some(other=>other.id!==item.id&&other.signals.rises.some(x=>x.url===r.url)));
-        return {...item,shared};
+        const shots=vision?[...item.shots].sort((a,b)=>Number(b.image===vision.src)-Number(a.image===vision.src)):item.shots;
+        return {...item,shared,shots,vision,sceneTitle:item.title,title:vision?.headline??item.title};
     });
     return {season,episode,day,url,ideas:picks,overview,cast};
 }
@@ -56,26 +84,37 @@ export type SoloPick=SoloBoard['ideas'][number];
 export const momentUrl=(m:SoloMoment)=>'https://www.youtube.com/watch?v='+m.id+'&t='+m.seconds+'s';
 export const offset=(m:SoloMoment)=>[Math.floor(m.seconds/60),m.seconds%60].map(n=>String(n).padStart(2,'0')).join(':');
 export const riseText=(r:SoloSignals['rises'][number])=>kstStamp(r.fromAt).slice(5)+' → '+kstStamp(r.toAt).slice(5)+' KST · '+r.label+' '+r.from+' → '+r.to+' (+'+r.change+')';
-export function soloText(board:SoloBoard,a:SoloPick,alternate=false){
+export type SoloSelection=boolean|'scene';
+export function soloHeadline(a:SoloPick,alternate:SoloSelection=false){
+    if(alternate===true&&a.hook)return a.hook.alternative;
+    return alternate==='scene'?a.sceneTitle:a.title;
+}
+export function soloText(board:SoloBoard,a:SoloPick,alternate:SoloSelection=false){
     const {signals,hook}=a;
+    const title=soloHeadline(a,alternate);
+    const visual=alternate?undefined:a.vision;
     const task=hook?[
-        '선택한 홈판 제목　'+(alternate?hook.alternative:a.title),
+        '선택한 홈판 제목　'+title,
         '이 제목은 유지하세요. 검색용 제목은 핵심 검색어를 첫 문단과 소제목에 자연스럽게 반영하기 위한 참고 자료입니다.',
         '먼저 벌어진 일　'+hook.before,'뒤에 달라진 점　'+hook.turn,
         '독자가 궁금해할 질문　'+hook.question,
         '첫 문단에서 줄 답　'+hook.payoff,
         '첫 두 문장에서 위 질문에 답하고, 아직 설명하지 않은 다음 장면으로 이어 가세요.',
-        '이 장면을 고른 이유　'+a.reason,'도입 예시　'+a.lead,
+        '이 장면을 고른 이유　'+a.reason,'도입 예시　'+(visual?.opening??a.lead),
         '끝에 독자에게 던질 질문　'+hook.discussion,'피할 해석　'+hook.avoid,
     ]:[
         '장면 확인용 자료입니다. 아직 발행용 제목이나 원고를 쓰지 마세요.',
-        '확인할 소재　'+a.title,
+        '확인할 소재　'+title,
+        ...(visual?['본방과 대조할 도입 후보　'+visual.opening]:[]),
         '먼저 본방 내용과 공식 소개를 대조하세요. 영상을 확인할 수 없으면 해당 대화와 직전·직후 행동을 요청하고 멈추세요.',
         '사실 두 개가 연결될 때만 장면별로 독자가 품을 질문과 첫 문단의 답을 적은 뒤 서로 다른 제목 두 개를 제안하세요.',
     ];
     return [
         '나는 솔로 '+board.season+'기 '+board.episode+'회 ('+board.day+' 본방) '+(hook?'블로그 글을 작성해 주세요.':'장면을 검토해 주세요.'),
-        ...task,'검색 제목 후보　'+a.seo,
+        ...task,
+        ...(visual?['AI 사진 분석 · SBS 공식 표지　'+visual.detail,
+            '공식 표지에서 보이는 단서를 본방과 대조하세요. 사진만으로 대화 순서나 감정을 추측하지 마세요.']:[]),
+        '검색 제목 후보　'+a.seo,
         '소제목별 작성 순서',...a.steps.map((s,i)=>(i+1)+'. '+s),
         '방송 대조 자료　'+a.source,
         ...(board.url?['SBS 공식 회차　'+board.url]:[]),

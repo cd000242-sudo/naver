@@ -38,7 +38,7 @@ test('새 코디 사진은 검증된 색과 위치만 사용하고 임의로 물
  const which=accent=>homeAngle(idx([{...next,basis:'body',paragraphs:8,focus:[],photos:[{...original.photos[0],accent}]}]),next);
  const accent={color:'파란색',first:'왼쪽 위',second:'오른쪽 아래'};
  const a=which(accent);
- assert.match(a.title,/파란색/);assert.match(a.photo.detail,/왼쪽 위/);assert.equal(a.ready,false);
+ assert.doesNotMatch(a.title,/파란색/);assert.match(a.photo.detail,/파란색/);assert.match(a.photo.detail,/왼쪽 위/);assert.equal(a.ready,false);
  assert.doesNotMatch(angleText(a),/스타킹/);
  assert.doesNotMatch(angleText(which({...accent,color:'외부 입력'})),/외부 입력/);
 });

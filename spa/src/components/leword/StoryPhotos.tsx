@@ -24,8 +24,8 @@ function PhotoGrid({feature,shots}:{feature:PhotoFeature;shots:Shot[]}){
     </a>;
     return <section className="spg" aria-label="썸네일과 소제목 사진">
         <div className="spg-title">
-            <strong>{feature.reviewed?'사진에서 찾은 포인트':'원문 사진 후보'}</strong>
-            <span>{feature.reviewed?'사진을 누르면 크게 볼 수 있어요.':'글에 맞는 장면인지 원문에서 직접 확인하세요.'}</span>
+            <strong>{feature.reviewed?'사진에서 찾은 포인트':feature.ai?'AI가 찾은 사진 속 단서':'원문 사진 후보'}</strong>
+            <span>{feature.reviewed?'사진을 누르면 크게 볼 수 있어요.':feature.ai?'AI가 고른 썸네일과 본문 후보입니다. 확대해 원문과 대조하세요.':'글에 맞는 장면인지 원문에서 직접 확인하세요.'}</span>
         </div>
         {feature.detail&&<p className="spg-detail">{feature.detail}</p>}
         <div className="spg-grid">

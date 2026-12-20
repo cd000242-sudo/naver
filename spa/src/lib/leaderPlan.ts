@@ -16,7 +16,7 @@ export function leaderInput(a:HomeAngle,scene=false):LeaderInput{
         practical:reviewed?.[1]?true:undefined,followup:reviewed?.[2]?true:undefined,visual:scene||undefined};
 }
 export function readerPlan(a:HomeAngle,other=false):ReadingPlan{
-    const example=a.ready?examples[a.url]:undefined;
+    const example=!other&&a.photo?.ai?[a.photo.ai.opening,'원문 사진 '+a.photo.ai.order+'에서 제목이 가리키는 부분과 주변 장면을 대조하세요.',a.discussion]:a.ready?examples[a.url]:undefined;
     const [lead,action,next]=example??[
         a.question+' '+(a.ready?a.payoff:'원문에서 답이 확인된 문장을 인용 출처와 함께 첫 단락에 넣으세요.'),
         a.payoff,'‘'+a.keyword+'’에서 지금 확인한 조건을 한 가지 바꾸면 답이 달라질까?',

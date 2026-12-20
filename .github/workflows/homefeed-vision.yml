@@ -1,0 +1,68 @@
+name: Homefeed photo review
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 * * * *'
+permissions:
+  contents: read
+concurrency:
+  group: homefeed-photo-review
+  cancel-in-progress: false
+jobs:
+  infer:
+    if: github.ref == 'refs/heads/main' && github.repository == 'cd000242-sudo/naver'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts --prefix spa --no-audit --no-fund
+      - run: node --test spa/tests/daily-vision-*.test.mjs spa/tests/vision-batch.test.mjs spa/tests/daily-solo-vision.test.mjs
+      - uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/homefeed-model
+          key: qwen3vl4b-1cd86afb-b13526-v1
+      - name: Inspect new public photos and check the proposed headlines
+        run: bash spa/scripts/start-vision.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: checked-photo-reviews
+          path: data/homefeed-vision.json
+          retention-days: 1
+          if-no-files-found: error
+  publish:
+    needs: infer
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@v4
+        with:
+          name: checked-photo-reviews
+          path: ${{ runner.temp }}/review
+      - name: Publish only the bounded photo report
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          report="$RUNNER_TEMP/review/homefeed-vision.json"
+          test -f "$report" && test ! -L "$report"
+          test "$(wc -c < "$report")" -le 1000000
+          jq -e 'type == "array" and length <= 240' "$report" >/dev/null
+          node spa/scripts/vision-batch.mjs --publish "$report"
+          git add -f -- data/homefeed-vision.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "chore(homefeed): refresh verified photo observations"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run deploy-pages.yml --ref main

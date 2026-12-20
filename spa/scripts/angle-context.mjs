@@ -276,7 +276,8 @@ async function shortlist(index,now,limit){
  const admitted={...index,rows:capped(index?.rows).filter(allowed),homefeedWeek:capped(index?.homefeedWeek).filter(allowed),
   clusters:capped(index?.clusters).map(group=>capped(group).slice(0,4).filter(allowed))};
  const originals=new Set([...admitted.rows,...admitted.homefeedWeek,...admitted.clusters.flat()].map(p=>p.url+' '+p.title.trim()));
- function put(p){if(!posts.has(p.url))posts.set(p.url,{url:p.url,title:p.title,
+ function put(p){if(!posts.has(p.url))posts.set(p.url,{url:p.url,title:p.title,category:p.category,
+  reviewedShots:p.angle?.photo?.reviewed?p.angle.photo.photos:[],
   preferred:p.angle?.photo?.reviewed?p.angle.photo.photos.map(f=>f.order):[]});}
  const idx=createAngleIndex(admitted,null,now);
  const choices=topic=>selectTen(admitted,null,now,topic,idx).filter(p=>allowed(p)&&originals.has(p.url+' '+p.title));
@@ -307,14 +308,18 @@ async function observe(post,request,deadline){
    size+=chunk.length;if(size>maxBytes)return null;
    chunks.push(chunk);
   }
-  return articleContext(post,Buffer.concat(chunks).toString('utf8'));
+  const context=articleContext(post,Buffer.concat(chunks).toString('utf8'));
+  if(!context?.photos?.length)return context;
+  const reviewed=post.reviewedShots?.length===4&&post.reviewedShots.every(f=>context.photos.some(p=>
+   p.order===f.order&&p.src.split('?')[0]===f.src.split('?')[0]));
+  return {...context,category:post.category,...(reviewed?{reviewed:true}:{})};
  }catch{return null;}
 }
 
 export async function enrichAngles(index,{request=fetch,now=Date.now(),limit=24,budgetMs=18000}={}){
  if(!Number.isInteger(limit)||limit<1||!Number.isFinite(budgetMs)||budgetMs<1||!Number.isFinite(now))return [];
  const deadline=Date.now()+Math.min(22000,budgetMs);
- const list=await shortlist(index,now,Math.min(limit,26));
+ const list=await shortlist(index,now,Math.min(limit,180));
  const out=[];
  for(let i=0;i<list.length&&Date.now()<deadline;i+=3){
   const found=await Promise.all(list.slice(i,i+3).map(p=>observe(p,request,deadline)));

@@ -21,7 +21,7 @@ function WorkSample({detail}:{detail:boolean}){
         {picked?<div aria-live="polite" className="ldb-result">
             <b>{picked.heading}</b>
             {picked.lines.map(line=><p key={line}>{line}</p>)}
-        </div>:detail?<a className="ldb-studio-link" href="#worker-studio" aria-label="워커 스튜디오 기능 자세히 보기">{studio}</a>:
+        </div>:detail?<a className="ldb-studio-link" href="#worker-studio-tools" aria-label="워커 스튜디오 기능 자세히 보기">{studio}</a>:
             <Link className="ldb-studio-link" to="/ldb-worker" aria-label="워커 스튜디오 화면 자세히 보기">{studio}</Link>}
     </div>;
 }
@@ -33,7 +33,7 @@ export function LdbShowcase({detail=false}:{detail?:boolean}){
             <Heading>글 한 편과 사진으로<br/>카드뉴스부터 쇼츠까지</Heading>
             <p>AI와 나눈 대화에서 원고와 사진을 모아 정리하고, 블로그 글을 인스타그램 카드뉴스와 캡션, 짧은 영상으로 바꿔 보세요.</p>
             <strong>현재 올인원 1년 이상 이용권에 포함</strong>
-            {detail?<><a href="#worker-tour">기능별 화면 10개 보기 ↓</a> <a href="#ldb-terms">이용 조건과 요금 보기 ↓</a></>:<Link to="/ldb-worker">LDB 워커 자세히 보기 →</Link>}
+            {detail?<><a href="#worker-tour">기능별 화면 ↓</a> <a href="#worker-studio-tools">스튜디오 12종 ↓</a> <a href="#ldb-terms">요금표 ↓</a></>:<Link to="/ldb-worker">LDB 워커 자세히 보기 →</Link>}
         </div>
         <WorkSample detail={detail}/>
     </section>;

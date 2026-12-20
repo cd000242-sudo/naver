@@ -16,6 +16,7 @@ test('워커 기능별 실제 캡처와 설명, 확대 버튼, 목차와 이용�
   assert.ok(step.steps.length>=3);
   for(const s of [path,step.title,step.alt,'href="#worker-'+step.id+'"','id="worker-'+step.id+'"',...step.steps])assert.ok(html.includes(s),s);
  }
+ assert.match(html,/href="#worker-studio-tools"/);assert.match(html,/id="worker-studio-tools"/);
  assert.match(html,/확대/);assert.match(html,/예시/);assert.match(html,/올인원 1년 이상/);
  assert.doesNotMatch(html,/결제하기|장바구니|설치하기/);
 });

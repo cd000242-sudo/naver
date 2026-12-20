@@ -6,7 +6,7 @@ import type {AngleIndex} from '../../lib/homeAngle';
 import {compareHomeAngle} from '../../lib/homeAngleProof';
 import {AngleComparison} from './HomeAnglePanel';
 import {useRef,useState} from 'react';
-import {momentUrl,offset,riseText,soloText,type SoloBoard,type SoloPick} from '../../lib/soloBoard';
+import {momentUrl,offset,riseText,soloHeadline,soloText,type SoloBoard,type SoloPick,type SoloSelection} from '../../lib/soloBoard';
 import type {SoloShot} from '../../lib/soloEpisode';
 import './SoloPane.css';
 
@@ -25,8 +25,8 @@ function Photo({shot,index}:{shot:SoloShot;index:number}){
     </figure>;
 }
 
-function CopyActions({board,item,alternate,comparison}:{board:SoloBoard;item:SoloPick;alternate:boolean;comparison:string}){
-    const headline=alternate&&item.hook?item.hook.alternative:item.title;
+function CopyActions({board,item,alternate,comparison}:{board:SoloBoard;item:SoloPick;alternate:SoloSelection;comparison:string}){
+    const headline=soloHeadline(item,alternate);
     const [message,setMessage]=useState('');
     const [preview,setPreview]=useState<'title'|'guide'|null>(null);
     const guide=soloText(board,item,alternate)+comparison;
@@ -46,7 +46,7 @@ function CopyActions({board,item,alternate,comparison}:{board:SoloBoard;item:Sol
     return <>
         <div className="dt-actions">
             <button type="button" className="dt-main" onClick={()=>copy(false)}>{item.hook?'작성 지시문 복사':'장면 확인용 지시문 복사'}</button>
-            {item.hook&&<button type="button" onClick={()=>copy(true)}>제목만 복사</button>}
+            {(item.hook||item.vision)&&<button type="button" onClick={()=>copy(true)}>제목만 복사</button>}
             <button type="button" aria-expanded={!!manual} onClick={()=>{setMessage('');setPreview(preview?null:'guide');}}>{manual?'닫기':'지시문 미리보기'}</button>
         </div>
         <div role="status">{message}</div>
@@ -55,22 +55,34 @@ function CopyActions({board,item,alternate,comparison}:{board:SoloBoard;item:Sol
 }
 
 function Headline({board,item,angleIndex,checks,onCheck}:{checks:LeaderChecks;onCheck:(v:LeaderChecks)=>void;board:SoloBoard;item:SoloPick;angleIndex?:AngleIndex}){
-    const [alternate,setAlternate]=useState(false);
-    const {hook}=item;
-    const plan=soloPlan(item);
-    const comparison=angleIndex&&hook&&compareHomeAngle(angleIndex.pool,{category:'나는 솔로',title:item.title,
-        keyword:'나는 솔로 '+board.season+'기 '+item.terms.join(' ')},alternate?hook.alternative:item.title);
+    const [alternate,setAlternate]=useState<SoloSelection>(false);
+    const {hook,vision}=item;
+    const visual=alternate?undefined:vision;
+    const lead=visual?.opening??item.lead;
+    const plan=soloPlan({...item,lead});
+    const options:{choice:SoloSelection;label:string}[]=[{choice:false,label:vision?'사진으로 여는 제목':'추천 제목'}];
+    if(vision&&hook)options.push({choice:'scene',label:'장면 중심 제목'});
+    if(hook)options.push({choice:true,label:'다른 각도'});
+    const comparison=angleIndex&&hook&&compareHomeAngle(angleIndex.pool,{category:'나는 솔로',title:item.sceneTitle,
+        keyword:'나는 솔로 '+board.season+'기 '+item.terms.join(' ')},soloHeadline(item,alternate));
     const extra=comparison?.reference?'\n\n홈판 비교 · '+comparison.reference.day+' '+(comparison.reference.rank?comparison.reference.rank+'위 ':'')+
         comparison.reference.url+'\n'+comparison.lesson+'\n'+comparison.difference+'\n순위만으로 클릭 원인을 단정하지 마세요.':'';
     return <>
         <div className="dt-kicker">{hook?'홈판용 제목':'장면 확인용'}　/　{item.focus}</div>
         {hook?<div className="solo-options" role="group" aria-label="복사할 제목 선택">
-            {[item.title,hook.alternative].map((text,i)=><button key={text} type="button"
-                aria-pressed={alternate===(i===1)} onClick={()=>setAlternate(i===1)}>
-                <span>{i?'다른 각도':'추천 제목'}</span>
-                <strong>{text}</strong>
+            {options.map(({choice,label})=><button key={label} type="button"
+                aria-pressed={alternate===choice} onClick={()=>setAlternate(choice)}>
+                <span>{label}</span>
+                <strong>{soloHeadline(item,choice)}</strong>
             </button>)}
         </div>:<h4>{item.title}</h4>}
+        {visual&&<div className="dt-why">
+            <b>AI 사진 분석 · SBS 공식 표지</b>
+            <p>{visual.detail}</p>
+            <p><b>{hook?'첫 문장':'본방과 대조할 첫 문장'}</b>　{visual.opening}</p>
+            <a href={visual.src} {...external}>표지 사진 확대 ↗</a>
+            <a href={visual.source} {...external}>공식 영상 확인 ↗</a>
+        </div>}
         <p className="solo-seo"><b>검색용 제목</b>　{item.seo}</p>
         <CopyActions key={String(alternate)} board={board} item={item} alternate={alternate} comparison={extra+(plan?'\n\n'+planText(plan):'')}/>
         {plan&&<><LeaderScorePanel input={soloInput(item)} checks={checks} onChange={onCheck}/><LeaderPlanPanel plan={plan} url={item.source}/></>}
@@ -84,8 +96,8 @@ function Headline({board,item,angleIndex,checks,onCheck}:{checks:LeaderChecks;on
             </div>
             <h5>첫 문단에서 줄 답</h5>
             <p>{hook.payoff}</p>
-            <details><summary>첫 문단 예시 보기</summary><p>{item.lead}</p></details>
-        </div>:<p className="dt-note">장면의 앞뒤가 확인되면 제목을 작성하세요. 확인용 지시문에 본방 대화와 행동을 함께 붙여 넣으세요.</p>}
+            {!visual&&<details><summary>첫 문단 예시 보기</summary><p>{lead}</p></details>}
+        </div>:<p className="dt-note">{vision?'사진으로 제안한 임시 제목입니다. 발행 전에 앞뒤 장면을 확인하세요.':'장면의 앞뒤가 확인되면 제목을 작성하세요.'} 확인용 지시문에 본방 대화와 행동을 함께 붙여 넣으세요.</p>}
     </>;
 }
 
@@ -144,11 +156,11 @@ export function SoloPane({board,onAnalyze,angleIndex}:Props){
             <ol className="dt-list" ref={list} aria-label="방송 장면별 추천 제목">
                 {ideas.map((a,i)=><li key={a.id}><button type="button" aria-pressed={item.id===a.id} onClick={()=>open(a.id)}>
                     <span className="dt-num">{String(i+1).padStart(2,'0')}</span>
-                    <span><span className="dt-subject">{!a.hook&&'장면 확인용 · '}{a.focus}</span><strong>{a.title}</strong><small>{a.hook&&score(a).score+'점 · '}{evidence(a)}</small></span>
+                    <span><span className="dt-subject">{!a.hook&&'장면 확인용 · '}{a.focus}</span><strong>{a.title}</strong><small>{a.vision&&'AI 사진 분석 · '}{a.hook&&score(a).score+'점 · '}{evidence(a)}</small></span>
                 </button></li>)}
             </ol>
             <div className="dt-detail" tabIndex={-1} ref={detail}>
-                <Headline key={item.id} board={board} item={item} angleIndex={angleIndex} checks={manual[item.id]??{}} onCheck={next=>{setSelected(item.id);setManual(prev=>({...prev,[item.id]:next}));}}/>
+                <Headline key={item.id+item.title} board={board} item={item} angleIndex={angleIndex} checks={manual[item.id]??{}} onCheck={next=>{setSelected(item.id);setManual(prev=>({...prev,[item.id]:next}));}}/>
                 <div className="dt-why">
                     <b>{item.hook?'이 장면을 고른 이유':'더 확인할 내용'}</b>
                     <p>{item.reason}</p>

@@ -77,7 +77,7 @@ if(process.argv[1] && resolve(process.argv[1])===script){
  if(recheck){
   try{
    const {enrichAngles}=await import('./angle-context.mjs');
-   index.angleContexts=await enrichAngles(index);
+   index.angleContexts=await enrichAngles(index,{limit:180,budgetMs:22000});
    console.log('공개 본문 단서 대조 완료 · '+index.angleContexts.length+'건');
   }catch{
    index.angleContexts=[];
@@ -92,6 +92,13 @@ if(process.argv[1] && resolve(process.argv[1])===script){
     console.warn('사진 분석 실패 · 수집한 원문과 사진 후보를 유지합니다.');
    }
   }
+ }
+ const cachePath=join(root,'data/homefeed-vision.json');
+ if(existsSync(cachePath)){
+  const {eligibleInputs,currentFindings}=await import('./vision-batch.mjs');
+  const clips=JSON.parse(readFileSync(join(root,'spa/public/data/solo-clips.json'),'utf8'));
+  index.vision=currentFindings(JSON.parse(readFileSync(cachePath,'utf8')),eligibleInputs(index,clips));
+  console.log('원문과 사진이 일치하는 AI 근거 · '+index.vision.length+'건');
  }
  mkdirSync(dirname(out),{recursive:true});
  writeFileSync(out,JSON.stringify(index)+'\n');

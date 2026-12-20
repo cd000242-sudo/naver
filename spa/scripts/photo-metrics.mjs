@@ -93,7 +93,7 @@ const formats={
  'image/png':buf=>buf.subarray(0,8).toString('hex')==='89504e470d0a1a0a',
  'image/webp':buf=>buf.toString('latin1',0,4)==='RIFF'&&buf.toString('latin1',8,12)==='WEBP',
 };
-async function readPhoto(response,budget,signal){
+export async function readPhoto(response,budget,signal,vision=false){
  const mime=response.headers.get('content-type')?.split(';')[0].trim().toLowerCase();
  if(response.status!==200||response.redirected||!Object.hasOwn(formats,mime)||
     Number(response.headers.get('content-length'))>Math.min(MAX_BYTES,budget.remaining)){
@@ -113,6 +113,11 @@ async function readPhoto(response,budget,signal){
  const picture=sharp(data,{limitInputPixels:MAX_PIXELS,failOn:'warning'}).timeout({seconds:1});
  const info=await picture.metadata();
  if(signal.aborted||mime!=='image/'+info.format||info.pages>1||info.width<200||info.height<200)return;
+ if(vision){
+  const resized=await picture.autoOrient().resize({width:576,height:576,fit:'inside',withoutEnlargement:true})
+   .flatten({background:'#fff'}).toColourspace('srgb').jpeg({quality:88}).toBuffer();
+  return signal.aborted?undefined:'data:image/jpeg;base64,'+resized.toString('base64');
+ }
  const rgb=await picture.autoOrient().resize(SIDE,SIDE,{fit:'fill'}).toColourspace('srgb')
   .flatten({background:'#ffffff'}).raw().toBuffer();
  if(signal.aborted||rgb.length!==SIZE*3)return;

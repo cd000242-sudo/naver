@@ -1,6 +1,7 @@
-import {useRef,useState} from 'react';
+import {Fragment,useRef,useState} from 'react';
 import {tour,type TourStep} from '../../lib/workerTour';
 import './WorkerTour.css';
+import {StudioTour} from './StudioTour';
 
 const num=(index:number)=>String(index+1).padStart(2,'0');
 function Shot({step}:{step:TourStep}){
@@ -25,7 +26,7 @@ export function WorkerTour(){
         <nav aria-label="LDB 워커 기능별 바로가기">
             {tour.map(({id,label},i)=><a key={id} href={'#worker-'+id}><span>{num(i)}</span>{label}</a>)}
         </nav>
-        {tour.map((step,i)=><article key={step.id} id={'worker-'+step.id} aria-labelledby={'worker-title-'+step.id}>
+        {tour.map((step,i)=><Fragment key={step.id}><article id={'worker-'+step.id} aria-labelledby={'worker-title-'+step.id}>
             <div>
                 <span className="wt-label">{num(i)}　{step.label}</span>
                 <h3 id={'worker-title-'+step.id}>{step.title}</h3>
@@ -40,7 +41,7 @@ export function WorkerTour(){
                     <span>{step.label} 화면 확대 <span aria-hidden="true">↗</span></span>
                 </button>
             </figure>
-        </article>)}
+        </article>{step.id==='studio'&&<StudioTour/>}</Fragment>)}
         <footer><a href="#worker-tour">↑ 기능 목차로</a><a href="#ldb-terms">이용 조건과 요금 ↓</a></footer>
         <dialog ref={dialog} onClose={()=>setActive(null)} aria-label="워커 화면 확대 보기" onKeyDown={e=>{
             if(zoom||active===null)return;
