@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T03:25:08.237Z",
+ "builtAt": "2026-12-20T03:35:11.574Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,99 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 대리인단 전관예우",
+   "keyword": "비대면진료 제도 시행",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 38,
-   "recent20": 5,
-   "press": 35,
-   "firstArticleAt": "2026-12-20T01:56:00.000Z",
+   "articles90": 37,
+   "recent20": 3,
+   "press": 28,
+   "firstArticleAt": "2026-12-20T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'曺 탄핵심판' 국회 대리인단 공개…尹 징계 주도 한동수 포함",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-20T03:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005367702?sid=100"
+     "title": "\"이제 아플 때 병원 안 가도 된다?\"…비대면 진료 뭐가 달라지나",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-20T03:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276853?sid=102"
     },
     {
-     "title": "與 김의겸 “조희대 탄핵은 내란 2라운드… 완전히 진압되지 않아”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-20T03:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016417?sid=100"
+     "title": "비대면진료 24일 정식 시행··· 초진 처방 시범사업 90일서 7일로 축소",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-12-20T03:24:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=565068"
     },
     {
-     "title": "고개숙인 민주당 대표 \"가장 큰 책임은 나\"…탄핵소추단, 대리인단 9명 ...",
+     "title": "비대면진료 24일 본격 시행...희귀질환자, 장애인 지역 제한 예외",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-20T03:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000563500?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "대법원장 탄핵 규탄 시위",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 32,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-20T02:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 굳은 표정으로 1인 시위 피켓 바라보는 오세훈 시장",
      "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-20T03:12:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008123"
+     "publishedAt": "2026-12-20T03:32:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008129"
+    },
+    {
+     "title": "[포토] 대법원장 탄핵 규탄 릴레이 1인 시위하는 오세훈 시장",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-20T03:30:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008128"
+    },
+    {
+     "title": "민주, 탄핵소추단 대리인단 9인 발표...국힘 \"청년 목소리 경청해야\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-20T03:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449394?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "현대건설 LNG 수주",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-20T02:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "현대건설, 남태평양 초대형 에너지 사업 수주",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-20T03:34:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261220500248"
+    },
+    {
+     "title": "현대건설, 파푸아뉴기니서 2.1조원 LNG 플랜트 수주",
+     "press": "newsinside.kr",
+     "publishedAt": "2026-12-20T03:34:00.000Z",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5075539"
+    },
+    {
+     "title": "현대건설, 파푸아뉴기니 LNG 액화설비 2조1409억원 수주",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-20T03:24:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307777"
     }
    ]
   },
@@ -49,7 +114,7 @@
     "google"
    ],
    "articles90": 12,
-   "recent20": 2,
+   "recent20": 1,
    "press": 12,
    "firstArticleAt": "2026-12-20T02:16:00.000Z",
    "exclusive": false,
@@ -78,15 +143,22 @@
   {
    "keyword": "비스포크 AI 콤보 신모델",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 10,
    "recent20": 3,
-   "press": 9,
+   "press": 10,
    "firstArticleAt": "2026-12-20T02:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"울·등산복도 집에서 관리\"..삼성전자, CES 2027서 '비스포크 AI 콤보' 공...",
+     "press": "kpenews.com",
+     "publishedAt": "2026-12-20T03:32:00.000Z",
+     "link": "https://kpenews.com/View.aspx?No=4366704"
+    },
     {
      "title": "고급 의류도 집에서 관리...삼성전자, CES사 '비스포크 AI 콤보' 신제품...",
      "press": "pinpointnews.co.kr",
@@ -98,28 +170,29 @@
      "press": "jemin.com",
      "publishedAt": "2026-12-20T03:18:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=853521"
-    },
-    {
-     "title": "삼성전자, CES서 '2027년형 비스포크 AI 콤보' 공개…스페셜 케어 코스 ...",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-20T03:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002450294?sid=105"
     }
    ]
   },
   {
    "keyword": "김윤식 팬미팅 난투극",
    "sources": [
+    "signal.bz",
     "nate",
     "daum"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 1,
-   "press": 6,
+   "press": 7,
    "firstArticleAt": "2026-12-20T02:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김윤식 팬미팅서 난투극 벌어졌다…객석은 아수라장, 알고보니 팬들끼...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-20T03:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000789709"
+    },
     {
      "title": "김윤식 팬미팅서 팬들 간 난투극…객석에서 치고받고 '아수라장' [엑's ...",
      "press": "xportsnews.com",
@@ -131,54 +204,15 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-20T03:00:00.000Z",
      "link": "https://m.entertain.naver.com/article/003/0014394665"
-    },
-    {
-     "title": "‘검사실의 제안’ 김윤식 팬미팅서 난투극…응원도구 빼앗으며 소동 [...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-20T02:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003547537"
-    }
-   ]
-  },
-  {
-   "keyword": "에너지",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-12-20T02:58:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "대구 동구, 감사·에너지 정책 잇단 성과···행정 역량 입증",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-20T03:20:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=546745"
-    },
-    {
-     "title": "SNT에너지 648억 원 규모 배열회수보일러 사업 수주",
-     "press": "idomin.com",
-     "publishedAt": "2026-12-20T03:10:00.000Z",
-     "link": "https://www.idomin.com/news/articleView.html?idxno=2022642"
-    },
-    {
-     "title": "[호주 청정에너지 경제를 가다 ①] 철광석 대신 그린철 수출…호주가 한...",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-20T03:08:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261220500017"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1185,
-  "matched": 578,
-  "avgLeadMin": 874,
+  "flagged": 1184,
+  "matched": 577,
+  "avgLeadMin": 875,
   "recent": [
    {
     "keyword": "놀면 뭐하니 95 서울가요제",
