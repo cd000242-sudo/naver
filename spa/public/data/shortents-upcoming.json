@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T03:15:04.146Z",
+ "builtAt": "2026-12-20T03:25:08.237Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 43,
+   "articles90": 38,
    "recent20": 5,
-   "press": 39,
-   "firstArticleAt": "2026-12-20T01:47:00.000Z",
+   "press": 35,
+   "firstArticleAt": "2026-12-20T01:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'曺 탄핵심판' 국회 대리인단 공개…尹 징계 주도 한동수 포함",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-20T03:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005367702?sid=100"
+    },
+    {
+     "title": "與 김의겸 “조희대 탄핵은 내란 2라운드… 완전히 진압되지 않아”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-20T03:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016417?sid=100"
+    },
     {
      "title": "고개숙인 민주당 대표 \"가장 큰 책임은 나\"…탄핵소추단, 대리인단 9명 ...",
      "press": "asiatoday.co.kr",
      "publishedAt": "2026-12-20T03:12:00.000Z",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008123"
-    },
-    {
-     "title": "국회 소추단, 한동수 등 '조희대 탄핵' 대리인단 9명 발표",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-20T03:12:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097148"
-    },
-    {
-     "title": "조희대 탄핵소추단, 대리인단 9명 선임…“전관예우가 아니라 실력”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-20T03:06:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612200017?mtm_campaign=naver"
     }
    ]
   },
@@ -48,13 +48,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 11,
-   "recent20": 4,
-   "press": 11,
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
    "firstArticleAt": "2026-12-20T02:16:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
+    {
+     "title": "세종 경제계 \"한국은행 이전으로 경제정책 공조 강화해야\"",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-20T03:22:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458046"
+    },
     {
      "title": "한국은행 지방 이전 논의에 대한 세종시 입장 발표",
      "press": "gukjenews.com",
@@ -66,27 +72,60 @@
      "press": "joongdo.co.kr",
      "publishedAt": "2026-12-20T03:04:00.000Z",
      "link": "https://www.joongdo.co.kr/web/view.php?key=20261220010006925"
-    },
-    {
-     "title": "한국은행 세종 이전에 여성경제계 가세…지역 경제단체 2곳 잇따라 입장...",
-     "press": "ccdailynews.com",
-     "publishedAt": "2026-12-20T03:04:00.000Z",
-     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2457563"
     }
    ]
   },
   {
-   "keyword": "김윤식 팬미팅 소동 발생",
+   "keyword": "비스포크 AI 콤보 신모델",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-20T02:11:00.000Z",
-   "exclusive": true,
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-20T02:06:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "고급 의류도 집에서 관리...삼성전자, CES사 '비스포크 AI 콤보' 신제품...",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-20T03:22:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516029"
+    },
+    {
+     "title": "삼성전자, CES 2027서 '비스포크 AI 콤보' 신모델 공개…고급·기능성 의...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-20T03:18:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853521"
+    },
+    {
+     "title": "삼성전자, CES서 '2027년형 비스포크 AI 콤보' 공개…스페셜 케어 코스 ...",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-20T03:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002450294?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "김윤식 팬미팅 난투극",
+   "sources": [
+    "nate",
+    "daum"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-20T02:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김윤식 팬미팅서 팬들 간 난투극…객석에서 치고받고 '아수라장' [엑's ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-20T03:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002091465"
+    },
     {
      "title": "[엔터, 지금 뉴시스]김우빈 피지컬 와우, 팬미팅 난투극 아휴",
      "press": "newsis.com",
@@ -94,16 +133,10 @@
      "link": "https://m.entertain.naver.com/article/003/0014394665"
     },
     {
-     "title": "배우 김윤식 첫 단독 팬미팅서 관객 간 몸싸움 영상 확산",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-20T02:36:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261220000026"
-    },
-    {
-     "title": "김윤식, 팬들과의 만남에 돌발 소동…객석 충돌 영상 확산",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-20T02:34:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853467"
+     "title": "‘검사실의 제안’ 김윤식 팬미팅서 난투극…응원도구 빼앗으며 소동 [...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-20T02:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003547537"
     }
    ]
   },
@@ -113,13 +146,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 4,
-   "press": 3,
+   "articles90": 5,
+   "recent20": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-20T02:58:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "대구 동구, 감사·에너지 정책 잇단 성과···행정 역량 입증",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-20T03:20:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=546745"
+    },
     {
      "title": "SNT에너지 648억 원 규모 배열회수보일러 사업 수주",
      "press": "idomin.com",
@@ -131,54 +170,15 @@
      "press": "metroseoul.co.kr",
      "publishedAt": "2026-12-20T03:08:00.000Z",
      "link": "https://www.metroseoul.co.kr/article/20261220500017"
-    },
-    {
-     "title": "[호주 청정에너지 경제를 가다 ①] 석탄발전 문 닫자 배터리 들어섰다…...",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-20T03:02:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261220500016"
-    }
-   ]
-  },
-  {
-   "keyword": "주유소 기름값 31주 하락",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-20T01:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-20T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016509605?sid=101"
-    },
-    {
-     "title": "주유소 기름값 31주째 하락…평균 1800원대",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-20T01:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354772?sid=101"
-    },
-    {
-     "title": "주유소 기름값 31주째 하락…5주 연속 평균 1800원대",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-20T01:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354767?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1188,
-  "matched": 580,
-  "avgLeadMin": 881,
+  "flagged": 1185,
+  "matched": 578,
+  "avgLeadMin": 874,
   "recent": [
    {
     "keyword": "놀면 뭐하니 95 서울가요제",
