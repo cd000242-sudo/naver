@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T18:25:19.197Z",
+ "builtAt": "2026-12-20T18:35:22.401Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,11 +8,45 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
- "candidates": [],
+ "measured": 10,
+ "candidates": [
+  {
+   "keyword": "맨유",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-20T17:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[pl.review] '맨유 정말 망했다!'…브루노 멀티골에도 아스널에 2-3 패배...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2026-12-20T18:32:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000091677"
+    },
+    {
+     "title": "[PL REVIEW] '대충격' 맨유, 이제 진짜 프리미어리그 꼴찌다! 브루노 멀티...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-12-20T18:29:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000228481"
+    },
+    {
+     "title": "'리즈 시절과 맨유 시절이 뒤바뀌었나' 그야말로 격세지감!…맨유는 강...",
+     "press": "fourfourtwo.co.kr",
+     "publishedAt": "2026-12-20T17:45:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/411/0000091676"
+    }
+   ]
+  }
+ ],
  "hitRate": {
   "days": 7,
-  "flagged": 1059,
+  "flagged": 1060,
   "matched": 510,
   "avgLeadMin": 842,
   "recent": [
