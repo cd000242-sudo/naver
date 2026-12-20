@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T15:49:06.566Z",
+ "builtAt": "2026-12-20T15:59:09.868Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-20T14:20:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-20T14:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대학 총학 연합 “23일 탄핵규탄 총궐기 행진”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-20T15:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016547?sid=102"
+    },
     {
      "title": "“성장통 아닌 민주주의 자해”…전국 총학 공동행동, 23일 국회 향해 행...",
      "press": "segye.com",
@@ -33,53 +39,15 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-20T15:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004222150?sid=102"
-    },
-    {
-     "title": "총학 공동행동 \"조희대 탄핵은 정치보복\"...집회예고",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-20T14:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449550?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "한수원 개인정보 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-20T14:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'원전 자료 유출' 한수원, 또 뚫렸다…이번엔 임직원 1만7000명 정보 유출",
-     "press": "greened.kr",
-     "publishedAt": "2026-12-20T15:26:00.000Z",
-     "link": "https://www.greened.kr/news/articleView.html?idxno=358031"
-    },
-    {
-     "title": "[이슈+]한국수력원자력 외부 조달망 뚫렸다…임직원 1만6993명 정보 유출",
-     "press": "businessplus.kr",
-     "publishedAt": "2026-12-20T14:24:00.000Z",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121767"
-    },
-    {
-     "title": "한수원 이어 산업인력공단도 뚫렸다…개인정보 9만 8000명 유출",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-20T14:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004694806?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1060,
-  "matched": 513,
-  "avgLeadMin": 839,
+  "flagged": 1059,
+  "matched": 512,
+  "avgLeadMin": 840,
   "recent": [
    {
     "keyword": "남경주 논란 송승환 유튜브 종영",
