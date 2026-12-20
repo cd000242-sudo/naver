@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T00:49:59.223Z",
+  "generatedAt": "2026-12-20T01:33:02.486Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -1050,68 +1050,6 @@
           "views": 300,
           "answers": 2,
           "askedAt": "2025.02.21"
-        }
-      ]
-    },
-    {
-      "id": "310276d84cf4589c",
-      "urls": [
-        "https://onblanc.com/year-end-dividend-record-date-changed-check/"
-      ],
-      "guide": {
-        "direction": "지식인 답변이 '27일이나 28일쯤'처럼 추측으로 갈릴 만큼 정확한 매수 마감일을 못 구하는 것이 막힌 지점이다. 고수 글은 12월 28일만 던지고 기준일·배당락일·결제일 관계와 이듬해 2월 말 결산 기준일 종목 구분이 비어 있다. 종목 기준일 확인 → 마감일 역산 → 현금·주식 배당 구분 순서의 체크리스트로 끝내게 하라.",
-        "searchTargets": [],
-        "mustInclude": [
-          "기준일·배당락일(기준일 1영업일 전)·매수 마감일의 순서를 날짜 예시 타임라인으로 정리",
-          "올해 12월 폐장일과 마지막 매매일, 결제일 계산 (확인 필요: 한국거래소 휴장일 공지)",
-          "12월 결산 vs 이듬해 2월 말 기준일 종목 비교표 (확인 필요: 종목별 DART 배당 공시)",
-          "현금배당과 주식배당의 입고 방식 차이, 배당소득세 4% 언급은 ETF 조건 구분 (확인 필요: 증권사 안내)",
-          "기준일 확인 경로: 종목 공시·증권사 앱 배당 캘린더 확인 순서"
-        ],
-        "mustAvoid": [
-          "12월 28일을 모든 종목의 공통 마감일처럼 단정하는 것",
-          "배당 높은 종목 추천이나 저점 매수 권유로 투자 조언처럼 쓰는 것",
-          "삼성전자 분기배당 기준일 등 다른 종목 일정과 연말 결산 기준일을 섞는 것"
-        ],
-        "checkBefore": [
-          "올해 연말 폐장일·마지막 거래일: 한국거래소 공지",
-          "관심 종목의 배당기준일과 결산 방식: 전자공시(DART) 배당 공시 또는 회사 IR"
-        ],
-        "solves": [
-          "지금 사면 연말 배당 받나 → 기준일에서 영업일을 거꾸로 세어 마감일을 구하는 방법 제시",
-          "주식으로 배당하면 어떻게 받나 → 증권계좌 수량 입고 방식과 현금배당과의 차이 설명",
-          "삼성전자 분기 배당기준일 언제 → 분기·결산 기준일을 종목별로 확인하는 경로 안내"
-        ],
-        "actionTitles": [
-          "연말 배당 받으려면 언제까지 사야 할까? 배당기준일·배당락일 확인하는 법",
-          "배당기준일 조회하는 법, 매수 마감일 계산까지 한 번에 확인",
-          "종목별 배당락일 확인하고 연말 매수 마감일 계산하는 체크리스트"
-        ]
-      },
-      "at": "2026-12-17T10:58:51.264Z",
-      "rules": "2026-10-20-solve",
-      "provider": "claude",
-      "kinQuestions": [
-        {
-          "title": "포스코 주식을 살려고 하는데..지금 사면 연....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=34180709&answerNo=1&qb=7Jew66eQIOyCrOuPhCDrsLDri7kg7KO87IudIOyeiOyKteuLiOuLpA==",
-          "views": 11097,
-          "answers": 3,
-          "askedAt": "2005.10.28"
-        },
-        {
-          "title": "주식에서 배당은 배당일에 주식을 보유하면 ....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=33667339&answerNo=1&qb=7Jew66eQIOyCrOuPhCDrsLDri7kg7KO87IudIOyeiOyKteuLiOuLpA==",
-          "views": 7579,
-          "answers": 1,
-          "askedAt": "2006.12.18"
-        },
-        {
-          "title": "배당금 높은 주식 사도 괜찮나요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40102&docId=421225887&answerNo=2&qb=7Jew66eQIOyCrOuPhCDrsLDri7kg7KO87IudIOyeiOyKteuLiOuLpA==",
-          "views": 5829,
-          "answers": 3,
-          "askedAt": "2022.06.07"
         }
       ]
     },
