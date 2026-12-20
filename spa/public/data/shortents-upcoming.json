@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T05:06:43.594Z",
+ "builtAt": "2026-12-20T15:08:51.487Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,236 +8,139 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 17,
  "candidates": [
   {
-   "keyword": "국민의힘 전직 대표 간담회",
+   "keyword": "총학 공동행동 23일 총궐기",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 38,
-   "recent20": 16,
-   "press": 11,
-   "firstArticleAt": "2026-12-20T03:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전직 당대표 만난 정점식 원내대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-20T05:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354994?sid=100"
-    },
-    {
-     "title": "전직 당대표 만난 정점식 국민의힘 원내대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-20T05:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354992?sid=100"
-    },
-    {
-     "title": "'전직 당대표 비상시국 대응 긴급 간담회' 자리한 정점식 원내대표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-20T05:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354993?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "대법원장 탄핵 반대 시위",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
+   "articles90": 15,
    "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-20T03:50:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-20T13:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "오세훈 \"사법부 무너지면 일권국가\"…李에 '탄핵 반대 입장' 표명 요구",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-20T04:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000196038?sid=100"
+     "title": "전국대학 총학 공동행동 \"曺 탄핵 규탄\"…23일 국회 행진",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-20T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222150?sid=102"
     },
     {
-     "title": "'조희대 탄핵 심판' 국회 대리인단 구성...국힘, 오후 장외투쟁",
+     "title": "총학 공동행동 \"조희대 탄핵은 정치보복\"...집회예고",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-20T04:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449423?sid=100"
+     "publishedAt": "2026-12-20T14:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449550?sid=102"
     },
     {
-     "title": "오세훈 서울시장, 국민의힘 릴레이 1인 시위 참여 [뉴시스Pic]",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T04:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014394781?sid=100"
+     "title": "“曺 탄핵은 정치보복”…23일 대학생 총궐기대회",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-20T14:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004694805?sid=102"
     }
    ]
   },
   {
-   "keyword": "주식",
+   "keyword": "당정 정년연장 상생고용추진단",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-20T03:39:00.000Z",
+   "firstArticleAt": "2026-12-20T14:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현대모비스, 주식매수청구 1조6000억 넘어도 램프 분할 예정대로… 하나...",
-     "press": "kdfnews.com",
-     "publishedAt": "2026-12-20T04:18:00.000Z",
-     "link": "http://www.kdfnews.com/news/articleView.html?idxno=192515"
+     "title": "당정청, 정년연장 숨고르기 …“상생고용추진단 꾸려 영향 점검”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-20T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003573918?sid=101"
     },
     {
-     "title": "‘주식 고수 따라 사기’ 제동…금감원, 증권사 MTS 실시간 매매 공개 손...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-20T04:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001212819?sid=101"
+     "title": "이 대통령 \"한은만 지방 이전 예외 안 돼\"…당정, 정년 연장 대비 '상생...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-20T14:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000526502?sid=100"
     },
     {
-     "title": "'투자여왕'도 '젠슨황 저격수'도…美 의원들 엔비디아 주식보유",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-20T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005457797?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-20T04:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "굿파트너2’ 최고 17.9% 폭발…장나라, 권해효에 “대체 원하는 게 뭐야...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-20T04:34:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001155871"
-    },
-    {
-     "title": "권해효가 설마 장나라 친부일까 '굿파트너2' 20% 넘겼다",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T04:29:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014394769"
-    },
-    {
-     "title": "'굿파트너2' 장나라, 권해효에 분노 \"원하는 게 뭐야\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-20T04:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331769"
-    }
-   ]
-  },
-  {
-   "keyword": "통합 부채증명서 서비스",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-20T04:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "개인회생·파산 신청자, 21일부터 부채증명서 5,000원에 통합 발급",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-20T04:26:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853538"
-    },
-    {
-     "title": "개인회생·파산 부채증명서 5000원에 한 번에 발급",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-20T04:10:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261220500319"
-    },
-    {
-     "title": "내일부터 5000원이면 개인회생·파산 ‘부채증명서’ 한 번에 발급",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-20T04:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001212817?sid=101"
+     "title": "당정, 정년 연장 영향 점검…23일 공공기관 2차 이전 계획 발표",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-20T14:16:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91884"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1176,
-  "matched": 572,
-  "avgLeadMin": 854,
+  "flagged": 1056,
+  "matched": 514,
+  "avgLeadMin": 839,
   "recent": [
    {
-    "keyword": "비대면진료 제도 시행",
-    "hitKeyword": "비대면진료 정식 시행",
-    "hitAt": "2026-12-20T13:30:00+09:00",
-    "leadMin": 55
+    "keyword": "남경주 논란 송승환 유튜브 종영",
+    "hitKeyword": "리센느 유튜브 휴방",
+    "hitAt": "2026-12-20T23:00:00+09:00",
+    "leadMin": 3496
    },
    {
-    "keyword": "비대면진료 시행",
-    "hitKeyword": "비대면진료 정식 시행",
-    "hitAt": "2026-12-20T13:30:00+09:00",
-    "leadMin": 14
+    "keyword": "남경주 송승환 유튜브 종영",
+    "hitKeyword": "리센느 유튜브 휴방",
+    "hitAt": "2026-12-20T23:00:00+09:00",
+    "leadMin": 3475
    },
    {
-    "keyword": "김윤식 팬미팅 소동 발생",
-    "hitKeyword": "김윤식 팬미팅 난투극",
-    "hitAt": "2026-12-20T13:00:00+09:00",
-    "leadMin": 45
+    "keyword": "송승환 유튜브 종영",
+    "hitKeyword": "리센느 유튜브 휴방",
+    "hitAt": "2026-12-20T23:00:00+09:00",
+    "leadMin": 3414
    },
    {
-    "keyword": "김윤식 팬미팅 난투극",
-    "hitKeyword": "김윤식 팬미팅 난투극",
-    "hitAt": "2026-12-20T13:00:00+09:00",
-    "leadMin": 35
+    "keyword": "송승환 유튜브 종료",
+    "hitKeyword": "리센느 유튜브 휴방",
+    "hitAt": "2026-12-20T23:00:00+09:00",
+    "leadMin": 3392
    },
    {
-    "keyword": "놀면 뭐하니 95 서울가요제",
-    "hitKeyword": "로이킴 서울가요제 대상",
-    "hitAt": "2026-12-20T11:00:00+09:00",
-    "leadMin": 76
+    "keyword": "리센느 원이 팬사인회 불참",
+    "hitKeyword": "리센느 유튜브 휴방",
+    "hitAt": "2026-12-20T23:00:00+09:00",
+    "leadMin": 1971
    },
    {
-    "keyword": "놀면 뭐하니? 95 서울가요제",
-    "hitKeyword": "로이킴 서울가요제 대상",
-    "hitAt": "2026-12-20T11:00:00+09:00",
-    "leadMin": 56
+    "keyword": "리센느 원이, 건강 문제로 불참",
+    "hitKeyword": "리센느 유튜브 휴방",
+    "hitAt": "2026-12-20T23:00:00+09:00",
+    "leadMin": 1931
    },
    {
-    "keyword": "엄지성 2경기 연속골",
-    "hitKeyword": "엄지성 시즌 6호골",
-    "hitAt": "2026-12-20T11:00:00+09:00",
-    "leadMin": 25
+    "keyword": "세르비아 폭발 러시아 배후",
+    "hitKeyword": "세르비아 폭발 배후 의혹",
+    "hitAt": "2026-12-20T22:30:00+09:00",
+    "leadMin": 896
    },
    {
-    "keyword": "광진문화예술회관 화재",
-    "hitKeyword": "광진문화예술회관 화재",
-    "hitAt": "2026-12-20T11:00:00+09:00",
-    "leadMin": 15
+    "keyword": "세르비아 폭발 러시아 지목",
+    "hitKeyword": "세르비아 폭발 배후 의혹",
+    "hitAt": "2026-12-20T22:30:00+09:00",
+    "leadMin": 796
    },
    {
-    "keyword": "내년 실손보험료 인상",
-    "hitKeyword": "실손보험료 인상 전망",
-    "hitAt": "2026-12-20T10:30:00+09:00",
-    "leadMin": 46
+    "keyword": "마레이 3연승 질주",
+    "hitKeyword": "정관장 3연승 4위 도약",
+    "hitAt": "2026-12-20T21:30:00+09:00",
+    "leadMin": 8584
    },
    {
-    "keyword": "조문 성폭행 시도 집행유예",
-    "hitKeyword": "조문객 성폭행 시도 집행유예",
-    "hitAt": "2026-12-20T10:30:00+09:00",
-    "leadMin": 26
+    "keyword": "트럼프 북미회담 거래주의",
+    "hitKeyword": "트럼프 추가투자 압박",
+    "hitAt": "2026-12-20T21:30:00+09:00",
+    "leadMin": 736
    }
   ]
  }
