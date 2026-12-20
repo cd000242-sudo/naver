@@ -23,10 +23,10 @@ function terms(headline:string){
  return [...new Set(words)].slice(0,12);
 }
 function read(raw:unknown,now:number):Article[]{
- const data=raw as {generatedAt?:string;articles?:unknown}|null;
+ const data=raw as {generatedAt?:string;articles?:unknown;retained?:boolean}|null;
  const seen=new Set<string>(),out:Article[]=[];
  const stamp=Date.parse(data?.generatedAt??'');
- if(!Number.isFinite(stamp)||stamp>now+60000||now-stamp>6*hour||!Array.isArray(data?.articles))return [];
+ if(!Number.isFinite(stamp)||stamp>now+60000||now-stamp>(data?.retained?45*60000:6*hour)||!Array.isArray(data?.articles))return [];
  for(const item of data.articles.slice(0,500)){
   const {title,url,at,outlet}=item??{};
   const id=typeof url==='string'?news.exec(url):null;

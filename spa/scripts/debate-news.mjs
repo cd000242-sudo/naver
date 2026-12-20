@@ -109,7 +109,11 @@ async function readItems(response){
  if(response.status!==200||response.redirected||!/^application\/json(?:\s*;|$)/i.test(response.headers.get('content-type')||'')||
     Number(response.headers.get('content-length'))>maxBytes){
   response.body?.cancel().catch(()=>{});
-  return [401,403,429].includes(response.status)?null:[];
+  if([401,403,429].includes(response.status)){
+   console.warn('뉴스 요청 중단 · HTTP',response.status);
+   return null;
+  }
+  return [];
  }
  let size=0;
  const chunks=[];
@@ -165,7 +169,40 @@ async function local(name){
  try{return JSON.parse(await readFile(new URL('../public/data/'+name+'.json',import.meta.url),'utf8'));}
  catch{return null;}
 }
+export function restoreRecentNews(current,previous){
+ const now=Date.parse(current.generatedAt);
+ if(current.articles.length>=8||!fresh(previous?.generatedAt,now,45*60000))return current;
+ const stamp=Date.parse(previous.generatedAt),seen=new Map();
+ for(const r of list(previous.articles,500)){
+  if(!Number.isSafeInteger(r?.at)||r.at>stamp||r.at<now-12*hour)continue;
+  save({link:r.url,title:r.title,press:r.outlet,publishedAt:new Date(r.at).toISOString()},stamp,seen,[],true);
+ }
+ return seen.size>=8?{generatedAt:previous.generatedAt,articles:[...seen.values()],retained:true}:current;
+}
+
+// Runs in a separate step without search credentials. Never renew the prior timestamp.
+async function retain(){
+ const file=new URL('../dist/data/debate-news.json',import.meta.url);
+ let current;
+ try{current=JSON.parse(await readFile(file,'utf8'));}
+ catch{current={generatedAt:new Date().toISOString(),articles:[]};}
+ if(current.articles.length>=8)return;
+ try{
+  const response=await fetch('https://leaderspro.kr/data/debate-news.json',{redirect:'error',signal:AbortSignal.timeout(5000),cache:'no-store'});
+  if(!response.ok||!response.headers.get('content-type')?.startsWith('application/json'))return;
+  const chunks=[];let size=0;
+  for await(const bytes of response.body){
+   size+=bytes.length;if(size>maxBytes)return;chunks.push(bytes);
+  }
+  const data=restoreRecentNews(current,JSON.parse(Buffer.concat(chunks,size).toString('utf8')));
+  if(data!==current){
+   await writeFile(file,JSON.stringify(data));
+   console.log('직전 뉴스 유지',data.articles.length,data.generatedAt);
+  }
+ }catch{console.log('재사용 가능한 직전 뉴스 없음');}
+}
 async function main(){
+ if(process.argv.includes('--retain'))return retain();
  const [rising,fallback]=await Promise.all([local('shortents-rising'),local('issue-niche-board')]);
  const data=await collectDebateNews({rising,fallback});
  const folder=new URL('../dist/data/',import.meta.url);

@@ -204,7 +204,7 @@ export default function DailyTen({mode,advisor,loadAdvisor,onAnalyze,onSoloSeaso
     const board=useMemo(()=>mode==='feed'?soloBoard(clips,index,advisor??local,now):null,[mode,clips,index,advisor,local,now]);
     const season=board?.ideas.length?board.season:null;
     useEffect(()=>{onSoloSeason?.(season);},[season,onSoloSeason]);
-    const [news,setNews]=useState<unknown>(null);
+    const [news,setNews]=useState<{retained?:boolean;generatedAt?:string}|null>(null);
     useEffect(()=>{
         if(mode!=='feed')return;
         const controller=new AbortController();
@@ -217,6 +217,7 @@ export default function DailyTen({mode,advisor,loadAdvisor,onAnalyze,onSoloSeaso
         return ()=>{controller.abort();window.clearTimeout(timeout);};
     },[mode,round]);
     const debates=useMemo(()=>mode==='feed'?earlyDebates(news,now,topic):[],[news,now,topic,mode]);
+    const newsAt=Date.parse(news?.generatedAt??'');
     const angles=useMemo(()=>createAngleIndex(index,advisor??local,now),[index,advisor,local,now]);
     useEffect(()=>{onAngleIndex?.(angles);},[angles,onAngleIndex]);
     const items=useMemo(()=>solo?[]:selectTen(index,advisor??local,now,topic,mode==='feed'?angles:undefined),
@@ -240,7 +241,10 @@ export default function DailyTen({mode,advisor,loadAdvisor,onAnalyze,onSoloSeaso
             </label>
         </div><LeadernamGuide/></div>}
         {state==='error'&&<p role="alert">최신 공개 자료를 읽지 못했습니다. 남은 근거로만 추렸습니다. 새로고침으로 다시 시도하세요.</p>}
-        {mode==='feed'&&news!=null&&(topic==='전체'||debates.length>0)&&<EarlyDebates items={debates} now={now}/>}
+        {mode==='feed'&&news!=null&&(topic==='전체'||debates.length>0)&&<>
+            {Number.isFinite(newsAt)&&debates.length>0&&<div className="dt-note">{news.retained?'수집 지연 · 직전 자료':'기사 수집'} {kstStamp(newsAt).slice(5)} KST</div>}
+            <EarlyDebates items={debates} now={now}/>
+        </>}
         {solo&&board?<SoloPane key={board.episode} board={board} angleIndex={angles} onAnalyze={onAnalyze}/>:!items.length?<p role="status">{state==='loading'?'홈판 원문과 시간대별 반응을 대조하고 있습니다…':'지금은 이 분야에서 추천할 근거가 부족합니다. 아래 분야별 자료도 살펴보세요.'}</p>:<>
             {items.length<10&&<p>근거가 확인된 {items.length}개만 표시합니다. 최대 10개까지 선정합니다.</p>}
             <DailyList key={day+topic} mode={mode} items={items} onAnalyze={onAnalyze}/>

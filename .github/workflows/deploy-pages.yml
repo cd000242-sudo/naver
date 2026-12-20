@@ -68,6 +68,8 @@ jobs:
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
         run: |
           timeout 60 node spa/scripts/debate-news.mjs || echo "쟁점 수집 지연 · 이번 회차는 기사 추천을 생략합니다."
+      - name: Retain recent reporting during a brief search outage
+        run: node spa/scripts/debate-news.mjs --retain
 
       # [2026-11-03] LDB "떡상 영상 보드": built into the deploy output only, never committed (YouTube API data may
       # not be kept over 30 days and this repository is public). Fails soft: the site deploys without the board.

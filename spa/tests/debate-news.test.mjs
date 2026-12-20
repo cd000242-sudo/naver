@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {collectDebateNews,debateQueries} from '../scripts/debate-news.mjs';
+import {collectDebateNews,debateQueries,restoreRecentNews} from '../scripts/debate-news.mjs';
 
 // No live credentials, filesystem writes or external requests during tests.
 test.beforeEach(()=>{
@@ -26,6 +26,16 @@ const rising={builtAt:iso(now-60_000),latest:{publishTime:iso(now-2*60_000)},top
  {keyword:'축구 결승전 오심',rank:6,prevRank:9,rankDelta:3,status:'rising',streak:2,windowsSeen:3},
 ]};
 const options={now,intervalMs:0};
+test('일시 수집 실패 시에만 직전 뉴스의 시각을 유지하고, 만료·외부 링크는 버린다',()=>{
+ const current={generatedAt:iso(now),articles:[news]};
+ const recent={generatedAt:iso(now-20*60000),articles:Array.from({length:12},(_,i)=>({...news,url:url(10+i)}))};
+ const valid=restoreRecentNews(current,{...recent,articles:[...recent.articles,{...news,url:'https://fake.test'}]});
+ assert.equal(valid.generatedAt,recent.generatedAt);assert.equal(valid.articles.length,12);assert.equal(valid.retained,true);
+ for(const prev of [null,{...recent,generatedAt:iso(now-46*60000)},{...recent,generatedAt:iso(now+60000)}]){
+  assert.deepEqual(restoreRecentNews(current,prev),current);
+ }
+ assert.equal(restoreRecentNews(recent,current),recent);
+});
 
 test('최근 3시간 내 신규와 상승 실측값을 사용하고 유지 중인 상승 주제와 다양한 고정 검색을 포함한다',()=>{
  const base=debateQueries(null,now),queries=debateQueries(rising,now);

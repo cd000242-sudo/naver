@@ -20,6 +20,8 @@ test('중복 송고, 한 매체, 한쪽 지역만 겹침, 시간 오류와 민�
  for(const other of [{...fee[1],outlet:fee[0].outlet},row(2,fee[1].title,29,1),row(2,fee[0].title),row(2,'한빛시 지하철 기본요금 인상 논란'),row(2,'한빛시 버스 요금 인상 개인 비리 의혹'),row(2,fee[1].title,-1),{...fee[1],url:'https://n.news.naver.com.evil.com/attack'}])
   assert.equal(earlyDebates(data([fee[0],other]),now).length,0,other.title);
  assert.equal(earlyDebates(data(fee),now+7*3600000).length,0);
+ assert.equal(earlyDebates({...data(fee),retained:true},now+46*60000).length,0);
+ assert.equal(earlyDebates({...data(fee),retained:true},now+40*60000).length,1);
  assert.equal(earlyDebates(data([row(1,'유명배우 사생활 논란 해명'),row(2,'유명배우 사생활의 진실을 두고 논쟁')]),now).length,0);
  assert.equal(earlyDebates(data([row(1,'가을야구 결승 승리 오늘 우승'),row(2,'가을야구 결승 마무리 마지막 경기')]),now).length,0);
 });
