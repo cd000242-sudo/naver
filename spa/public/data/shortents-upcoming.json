@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T02:54:58.029Z",
+ "builtAt": "2026-12-20T03:05:01.148Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,104 +11,74 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "탄핵 국회 대리인단 9명",
+   "keyword": "조희대 탄핵 대리인단 9명",
    "sources": [
     "nate"
    ],
-   "articles90": 73,
-   "recent20": 17,
-   "press": 48,
-   "firstArticleAt": "2026-12-20T01:26:00.000Z",
+   "articles90": 75,
+   "recent20": 19,
+   "press": 49,
+   "firstArticleAt": "2026-12-20T01:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국회, '조희대 탄핵' 대리인단 확정…朴·尹 탄핵·특검 출신",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-20T02:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001085523?sid=100"
+     "title": "국회측 법률대리인단 인선 완료...한동수·서상범·구성원 등 9명",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-20T03:02:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458041"
     },
     {
-     "title": "법률대리인단 발표하는 서영교 법사위원장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-20T02:52:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261220000037"
+     "title": "曺 탄핵소추단, 한동수 변호사 등 법률대리인단 9명 발표",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-20T03:02:00.000Z",
+     "link": "https://www.ajunews.com/view/20261220115734942"
     },
     {
-     "title": "'조희대 탄핵' 국회 대리인단에 한동수·서상범·이금규 등 9명",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-20T02:52:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324817&inflow=N"
+     "title": "김민석 \"조희대 탄핵은 민주주의 성장통, 내란에 사법부 당당했나\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-20T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002540131?sid=100"
     }
    ]
   },
   {
-   "keyword": "제물포역 도심복합사업 착공",
+   "keyword": "한국은행",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 23,
-   "recent20": 2,
-   "press": 23,
-   "firstArticleAt": "2026-12-20T02:00:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-20T01:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "제물포역 도심복합사업 17일 착공…2032년까지 3,497가구 입주",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-20T02:54:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853506"
+     "title": "이재명 \"한국은행, 대구나 세종에서 독립적 업무수행 안 되는 것 아니다...",
+     "press": "businesspost.co.kr",
+     "publishedAt": "2026-12-20T02:56:00.000Z",
+     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454898"
     },
     {
-     "title": "인천 제물포역, 도심복합사업 첫 착공… 3497가구 공급",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-20T02:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972496?sid=101"
+     "title": "[속보] 李대통령, 한국은행 이전 반발에 \"대구·세종서 독립 업무 안 되...",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-20T02:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139349?sid=100"
     },
     {
-     "title": "인천 제물포역 일대에 3천497가구 첫 삽… 도심복합사업 전국 1호",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-20T02:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000137448?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "대법원장 법률대리인단 발표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 35,
-   "recent20": 9,
-   "press": 19,
-   "firstArticleAt": "2026-12-20T01:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "법률대리인단 발표하는 서영교 법사위원장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-20T02:52:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261220000037"
-    },
-    {
-     "title": "탄핵심판 법률대리인단 발표하는 서영교 법사위원장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-20T02:51:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261220000036"
-    },
-    {
-     "title": "조희대 탄핵심판 법률대리인단 발표하는 서영교 법사위원장",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-20T02:51:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261220000034"
+     "title": "‘지방 이전 반대’ 한국은행에 힘 실은 국민의힘...이 대통령 “집권까...",
+     "press": "vop.co.kr",
+     "publishedAt": "2026-12-20T02:32:00.000Z",
+     "link": "https://vop.co.kr/A00001698173.html"
     }
    ]
   },
   {
    "keyword": "주유소 기름값 31주 하락",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 7,
@@ -125,29 +95,93 @@
      "link": "https://n.news.naver.com/mnews/article/001/0016509605?sid=101"
     },
     {
-     "title": "주유소 기름값 31주째 하락…평균 1800원대",
+     "title": "주유소 기름값 31주째 하락",
      "press": "news1.kr",
      "publishedAt": "2026-12-20T01:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354772?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/421/0009354769?sid=101"
     },
     {
      "title": "주유소 기름값 31주째 하락…5주 연속 평균 1800원대",
      "press": "news1.kr",
      "publishedAt": "2026-12-20T01:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354767?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/421/0009354768?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "지일주, 오늘 결혼합니다",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-20T01:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "열애설도 없었는데…오늘 동갑내기와 결혼하는 '41세' 유명 배우",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-20T02:30:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1184761"
+    },
+    {
+     "title": "지일주, 오늘(20일) 동갑내기 비연예인과 결혼…'멘사 회원·박사 합격'...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-20T01:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000499605"
+    },
+    {
+     "title": "지일주, 오늘(20일) ♥동갑내기 연인과 결혼…\"잘 살게요\" 행복",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-20T01:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000056958"
+    }
+   ]
+  },
+  {
+   "keyword": "에너지",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-20T02:20:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[호주 청정에너지 경제를 가다 ①] 석탄발전 문 닫자 배터리 들어섰다…...",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-20T03:02:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261220500016"
+    },
+    {
+     "title": "현대건설, 2.1조 파푸아 LNG 수주…남태평양 뚫은 ‘K-에너지 플랜트’",
+     "press": "m.skyedaily.com",
+     "publishedAt": "2026-12-20T02:58:00.000Z",
+     "link": "https://m.skyedaily.com/news_view.html?ID=316496"
+    },
+    {
+     "title": "연간 600만 톤 규모 파푸아 LNG 플랜트…현대건설, 글로벌 에너지 영토 ...",
+     "press": "newstnt.com",
+     "publishedAt": "2026-12-20T02:20:00.000Z",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=735046"
     }
    ]
   },
   {
    "keyword": "이재명 대통령 간담회",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-20T01:31:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-20T01:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -175,8 +209,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1188,
-  "matched": 581,
-  "avgLeadMin": 890,
+  "matched": 580,
+  "avgLeadMin": 881,
   "recent": [
    {
     "keyword": "놀면 뭐하니 95 서울가요제",
