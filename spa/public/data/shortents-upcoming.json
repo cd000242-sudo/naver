@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T22:56:43.846Z",
+ "builtAt": "2026-12-20T23:06:46.974Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 20,
  "candidates": [
+  {
+   "keyword": "이 대통령 순방 귀국",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 49,
+   "recent20": 13,
+   "press": 43,
+   "firstArticleAt": "2026-12-20T22:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령, 5박9일 미국·페루 순방 마치고 귀국… 한준호 불참",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-20T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002837761?sid=100"
+    },
+    {
+     "title": "李, 美·페루 순방 마치고 귀국",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-20T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001212888?sid=100"
+    },
+    {
+     "title": "李대통령 지지율 29.3%·첫 20%대 진입…민주 31.3%·국힘 44.7%[리얼미터...",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-20T23:02:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450527"
+    }
+   ]
+  },
   {
    "keyword": "미 상원 반도체 수출통제법 통과",
    "sources": [
     "signal.bz"
    ],
    "articles90": 16,
-   "recent20": 7,
+   "recent20": 2,
    "press": 15,
-   "firstArticleAt": "2026-12-20T21:33:00.000Z",
+   "firstArticleAt": "2026-12-20T21:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "美 상원, AI 수출통제 '묶음 법안' 통과",
+     "press": "choicenews.co.kr",
+     "publishedAt": "2026-12-20T22:56:00.000Z",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174186"
+    },
     {
      "title": "美 상원, 반도체 3법 만장일치…韓 기업도 예의주시",
      "press": "fnnews.com",
@@ -33,27 +71,27 @@
      "press": "jnilbo.com",
      "publishedAt": "2026-12-20T22:45:00.000Z",
      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095509"
-    },
-    {
-     "title": "美 상원, 대중 AI칩·장비 수출통제 패키지 만장일치 통과…하원 표결로",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-20T22:42:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853780"
     }
    ]
   },
   {
-   "keyword": "조희대 탄핵 반대 행동",
+   "keyword": "조희대 탄핵 규탄 총궐기",
    "sources": [
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-20T21:30:00.000Z",
+   "articles90": 12,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-20T22:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "30여 개 대학 총학 \"23일 총궐기 집회…신촌서 국회로 행진\"",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-20T23:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124045?sid=100"
+    },
     {
      "title": "“94.78%가 반대” 대학가 ‘曺탄핵 규탄’ 도미노…대학생 5000명, 신촌...",
      "press": "sedaily.com",
@@ -61,60 +99,86 @@
      "link": "https://n.news.naver.com/mnews/article/011/0004694867?sid=102"
     },
     {
-     "title": "\"조희대 탄핵은 민주주의 자해\", 대학생들 국회로",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-20T22:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540170?sid=102"
-    },
-    {
-     "title": "“고대생들 힘내세요”…‘조희대 탄핵 규탄’에 선결제 릴레이",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-20T22:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428411?sid=102"
+     "title": "서울대, 총궐기대회 조건부 참여키로…\"특정 정당과 접촉 지양\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-20T22:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858810?sid=102"
     }
    ]
   },
   {
-   "keyword": "북한 당 회의 3일차",
+   "keyword": "AI 해킹 도구 아르텍스",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-20T21:36:00.000Z",
+   "articles90": 7,
+   "recent20": 4,
+   "press": 7,
+   "firstArticleAt": "2026-12-20T22:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "北 전원회의 3일차…오늘 정치국 확대회의서 결정서 초안 심의",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T22:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014395339?sid=100"
+     "title": "보안 지키려 만든 AI가 해킹 현실로...글로벌 금융권 비상",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-20T23:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396581?sid=101"
     },
     {
-     "title": "북 전원회의 3일차 진행…\"오늘 결정서 초안 최종 심의\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-20T22:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411925?sid=100"
+     "title": "보안 점검용 中 AI 도구가 해킹 무기로…“60개국 290여 기관 공격”",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-20T23:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972613?sid=104"
     },
     {
-     "title": "北, 전원회의 사흘째 내년도 정책 논의…결정서 초안 최종 조율",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-20T22:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428402?sid=100"
+     "title": "AI 비서부터 집단 해킹까지…2026년 AI 사건들",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-20T23:00:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=732589"
+    }
+   ]
+  },
+  {
+   "keyword": "배당",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-20T22:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "부산저축은행 캄보디아 투자금 환수, 피해자 배당 가능해져",
+     "press": "news.knn.co.kr",
+     "publishedAt": "2026-12-20T22:56:00.000Z",
+     "link": "https://news.knn.co.kr/news/article/196041"
+    },
+    {
+     "title": "엠게임, 배당·자사주 병행 환원 기조 굳혀..41만주 전량 소각",
+     "press": "kpenews.com",
+     "publishedAt": "2026-12-20T22:50:00.000Z",
+     "link": "https://kpenews.com/View.aspx?No=4367251"
+    },
+    {
+     "title": "삼성물산, 주당배당금 3배 뛴다…반도체 공사 수주도 역대 최대 전망",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-20T22:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622043?sid=101"
     }
    ]
   },
   {
    "keyword": "전원회의 분과별 협의",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 1,
+   "articles90": 11,
+   "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-20T21:36:00.000Z",
+   "firstArticleAt": "2026-12-20T21:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,74 +203,42 @@
    ]
   },
   {
-   "keyword": "스테파니의 23세 연상 남친 공개",
+   "keyword": "이재명, 김민석과 인사",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
+   "articles90": 5,
+   "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-20T21:51:00.000Z",
+   "firstArticleAt": "2026-12-20T22:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "39살 스테파니, 62세 전 메이저리거 남친과 공항서 격정적인 키스 '후끈...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-20T22:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004134736"
-    },
-    {
-     "title": "스테파니 23살 연상 美 남친, 4살 차이 장모에 '미미' 애칭…\"둘이 친구...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-20T22:20:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004476864"
-    },
-    {
-     "title": "스테파니, '62세' ♥남친과 6년째 열애…엄마와 고작 4살 차이 (미우새)...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-20T22:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002091552"
-    }
-   ]
-  },
-  {
-   "keyword": "러트닉 상무장관 비판",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-20T21:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 공화당, 러트닉 압박 수위 높여…엔비디아 칩 中 유입 책임 추궁",
+     "title": "이재명 대통령, '지금은 몇시?'",
      "press": "newsis.com",
-     "publishedAt": "2026-12-20T22:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014395387?sid=104"
+     "publishedAt": "2026-12-20T22:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014395381?sid=100"
     },
     {
-     "title": "美 여야, ‘엔비디아 사태’ 러트닉 상무장관 집중 포화...사퇴 요구까지",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-20T22:20:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74641"
+     "title": "김민석 대표와 인사하며 시계보는 이재명 대통령",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T22:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014395377?sid=100"
     },
     {
-     "title": "美 여야, '엔비디아 사태' 러트닉에 맹공…민주당선 사퇴 요구도",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-20T21:56:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221065012856"
+     "title": "이 대통령 귀국…환영 인사 불참 한준호 장관",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-20T22:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003710702?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1054,
-  "matched": 498,
+  "flagged": 1055,
+  "matched": 496,
   "avgLeadMin": 835,
   "recent": [
    {
