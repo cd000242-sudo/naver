@@ -8,15 +8,21 @@ import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 
 const require = createRequire(import.meta.url);
-const TEN_PAGES = ['/', '/leword', '/products', '/download', '/chatbots', '/muse-tokens', '/pricing', '/lookup', '/reviews', '/community'];
+const PAGES = ['/', '/leword', '/classroom', '/products', '/download', '/chatbots', '/muse-tokens', '/pricing', '/lookup', '/reviews', '/community'];
 const SESSION_KEY = 'leaderspro.leword.session.v2';
+
+// Reuse compiled source across routes. Each render still gets fresh modules, hooks and session data.
+const compiled = new Map();
 
 function load(path, hooks, env) {
     const sourceUrl = new URL(path, import.meta.url);
-    const text = fs.readFileSync(sourceUrl, 'utf8');
-    const code = ts.transpileModule(text, { compilerOptions: { module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.ReactJSX, target: ts.ScriptTarget.ES2020 } }).outputText;
+    if (!compiled.has(sourceUrl.href)) {
+        const text = fs.readFileSync(sourceUrl, 'utf8');
+        const code = ts.transpileModule(text, { compilerOptions: { module: ts.ModuleKind.CommonJS, jsx: ts.JsxEmit.ReactJSX, target: ts.ScriptTarget.ES2020 } }).outputText;
+        compiled.set(sourceUrl.href, new Function('require', 'module', 'exports', code));
+    }
     const output = { exports: {} };
-    new Function('require', 'module', 'exports', code)((id) => {
+    compiled.get(sourceUrl.href)((id) => {
         if (id === 'react' && hooks) return hooks;
         if (id.endsWith('.css')) return {};
         if (id.endsWith('.svg')) return { default: id };
@@ -72,17 +78,26 @@ function regions(html) {
 const BOARD_LINKS = [...['notice', 'news', 'greeting', 'levelup', 'qna', 'request', 'inquiry', 'free', 'promo'].map((id) => '/community?board=' + id), '/community?board=promo&amp;platform=google', '/community?board=secret'];
 const QNA = '/community?board=qna';
 
-test('both the bar and the phone sheet link to every one of the ten pages (community: through its seven boards)', () => {
+test('both the bar and the phone sheet link to every page including the classroom', () => {
     const { bar, sheet } = regions(render('/'));
     const boards = (region) => hrefs(region).filter((href) => href.startsWith('/community'));
     // Seven boards in board order (the promo board as naver then google). Bar: the community dropdown sits next to 홈, 질문하기 is the last item.
     assert.deepEqual(boards(bar), [...BOARD_LINKS, QNA]);
     assert.deepEqual(boards(sheet), [QNA, ...BOARD_LINKS], 'phone list: 질문하기 has its own place before the community boards');
-    for (const page of TEN_PAGES.filter((entry) => entry !== '/community')) {
+    for (const page of PAGES.filter((entry) => entry !== '/community')) {
         assert.ok(hrefs(bar).includes(page), `bar links ${page}`);
         assert.ok(hrefs(sheet).includes(page), `sheet links ${page}`);
     }
     assert.ok(hrefs(bar).filter((href) => href === '/pricing').length >= 2, 'dropdown item and yellow CTA both reach pricing');
+});
+
+test('강의실 is active for free lessons, paid courses and ebooks on desktop and phone', () => {
+    for (const url of ['/classroom', '/classroom/?lesson=_ypOrZk97Y8', '/classroom?tab=paid', '/classroom?tab=ebooks']) {
+        const { bar, sheet } = regions(render(url));
+        for (const region of [bar, sheet]) {
+            assert.deepEqual(withAttr(region, 'aria-current', 'page').map((tag) => attr(tag, 'href')), ['/classroom'], url);
+        }
+    }
 });
 
 test('bar has the brand link, the yellow free-trial button and a login button', () => {
@@ -185,7 +200,7 @@ test('phone sheet order: login + free trial first, then headed groups, every row
     const titles = [...sheet.matchAll(/<p class="site-nav-sheet-group">([^<]*)<\/p>/g)].map((match) => match[1]);
     assert.deepEqual(titles, ['제품', '무료로 쓰기 · 구매', '함께하기', '커뮤니티']);
     const rows = tagsOf(sheet, 'a').filter((tag) => /site-nav-sheet-item/.test(tag)).map((tag) => attr(tag, 'href'));
-    assert.deepEqual(rows, ['/', '/leword', '/products', '/download', '/chatbots', '/muse-tokens', '/pricing', '/lookup', '/reviews', QNA, ...BOARD_LINKS]);
+    assert.deepEqual(rows, ['/', '/leword', '/classroom', '/products', '/download', '/chatbots', '/muse-tokens', '/pricing', '/lookup', '/reviews', QNA, ...BOARD_LINKS]);
     assert.equal(tagsOf(sheet, 'details').length, 0, 'no accordions');
 });
 

@@ -34,7 +34,7 @@ function Layout() {
      * 예전엔 LEWORD 콘솔도 함께 껐는데, 콘솔에서 오래 작업하는 사람이야말로
      * 틀어 놓고 싶어 한다(사장님 2026-08-20 "노래 재생 버튼은 어따 팔아먹었냐").
      */
-    const musicOff = isMusicSuppressed();
+    const musicOff = isMusicSuppressed() || pathname === '/classroom' || pathname === '/classroom.html';
     // One scroll-reveal scope for every page inside <main>; targets are listed in motion/revealTargets.ts.
     const mainRef = useRef<HTMLElement>(null);
     useRevealScope(mainRef);

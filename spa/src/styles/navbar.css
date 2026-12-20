@@ -205,7 +205,7 @@
     .site-nav-actions { margin-left: auto; }
     .site-nav.is-menu-open .site-nav-actions > .site-nav-btn-cta { display: none; }
 }
-/* The bar is a tight fit (nine items including 뮤즈AI 토큰, a logged-in id widens the buttons, the notice
+/* The bar is a tight fit (ten items including 강의실, a logged-in id widens the buttons, the notice
    badge widens 커뮤니티): from the breakpoint up the items are trimmed and the free-trial button takes its short label,
    so the items and the buttons never touch. The bar itself stops growing at 1440px, so this holds for every wider window. */
 @media (min-width: 1281px) {
@@ -221,6 +221,7 @@
 /* Just above the breakpoint even that is not enough: the brand keeps its logo and gives up the words. */
 @media (min-width: 1281px) and (max-width: 1439px) {
     .site-nav-brand-text { display: none; }
+    .site-nav-link { padding: 0 7px; }
 }
 /* A list left open while the window is widened must not linger over the page. */
 @media (min-width: 1281px) {

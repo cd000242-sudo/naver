@@ -5,8 +5,8 @@ import { LOGIN_PATH, SIGNUP_PATH, loginPath } from './siteAuthModel.mjs';
  * Top menu model: destinations, "which item is current" rules, the dropdown / phone-menu state machine
  * and the login-button routing. Pure data and functions so node:test can pin them without a browser.
  *
- * Design 1 (light bar), agreed 2026-11-07. Order since 2026-11-25:
- * Home · Community ▾ · LEWORD · Product ▾ · Free chatbot · Muse tokens · Buy ▾ · Reviews · 질문하기
+ * Design 1 (light bar), agreed 2026-11-07. Order since 2026-12-20:
+ * Home · Community ▾ · LEWORD · Classroom · Product ▾ · Free chatbot · Muse tokens · Buy ▾ · Reviews · 질문하기
  * (the community opens straight onto one of its seven boards, 2026-11-08; the promo board as two sub-tabs).
  * 질문하기 (contract 1116) is also its own item, the last one: the board is a click away, not inside a dropdown.
  * `accent` (a display field like `featured`) marks the green, gently moving Buy button; `silver` marks the locked board's row.
@@ -73,6 +73,7 @@ export const NAV_ITEMS = Object.freeze([
     Object.freeze({ type: 'group', key: 'community', label: '커뮤니티', badge: true, items: COMMUNITY_ENTRIES }),
     // [2026-11-07] LEWORD is the most important site — its own highlighted item, not hidden in a dropdown.
     link('leword', 'LEWORD', '/leword', { featured: true }),
+    link('classroom', '강의실', '/classroom'),
     Object.freeze({
         type: 'group', key: 'product', label: '제품', items: Object.freeze([
             entry('products', '제품 소개', '/products', 'products', '세 제품 비교와 요금 한눈에', '비교·요금'),
@@ -99,6 +100,7 @@ export const NAV_MOBILE_SECTIONS = Object.freeze([
     Object.freeze({ title: null, items: Object.freeze([
         row('home', '홈', '/'),
         row('leword', 'LEWORD', '/leword', '키워드 찾기', { featured: true, icon: 'leword' }),
+        row('classroom', '강의실', '/classroom', '무료 강의·유료 강의·전자책'),
     ]) }),
     Object.freeze({
         title: '제품', items: Object.freeze([

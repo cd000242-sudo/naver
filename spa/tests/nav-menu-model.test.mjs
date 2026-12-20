@@ -7,8 +7,7 @@ import {
 } from '../src/lib/navMenu.mjs';
 import { parseCommunityQuery } from '../src/lib/communityModel.mjs';
 
-// The ten pages the previous flat menu linked to. None may be lost in the regrouping.
-const TEN_PAGES = ['/', '/leword', '/products', '/download', '/chatbots', '/muse-tokens', '/pricing', '/lookup', '/reviews', '/community'];
+const PAGES = ['/', '/leword', '/classroom', '/products', '/download', '/chatbots', '/muse-tokens', '/pricing', '/lookup', '/reviews', '/community'];
 
 const run = (actions, from = INITIAL_MENU_STATE) => actions.reduce(menuReducer, from);
 
@@ -19,13 +18,13 @@ const pagesOf = (list) => [...new Set(list.map((to) => to.split('?')[0]))];
 const QNA = '/community?board=qna';
 const repeated = (list) => [...new Set(list.filter((to, index) => list.indexOf(to) !== index))];
 
-test('menu keeps all ten pages exactly once, in the agreed grouping and order', () => {
-    assert.deepEqual(pagesOf(navDestinations()).sort(), [...TEN_PAGES].sort());
-    assert.equal(new Set(navDestinations()).size, 9 + COMMUNITY_BOARDS.length, 'nine pages plus the community boards');
+test('menu keeps all public destinations in the agreed grouping and order', () => {
+    assert.deepEqual(pagesOf(navDestinations()).sort(), [...PAGES].sort());
+    assert.equal(new Set(navDestinations()).size, PAGES.length - 1 + COMMUNITY_BOARDS.length, 'standalone pages plus the community boards');
     // 질문하기 (contract 1116) is the one destination reached twice: its own item and its row in the community dropdown.
     assert.deepEqual(repeated(navDestinations()), [QNA]);
     // [2026-11-25 사장님] 커뮤니티가 홈 바로 옆으로, 가격·구매는 '구매하기'(녹색 강조)로.
-    assert.deepEqual(NAV_ITEMS.map((item) => item.label), ['홈', '커뮤니티', 'LEWORD', '제품', '무료 챗봇', '뮤즈AI 토큰', '구매하기', '수익 후기', '질문하기']);
+    assert.deepEqual(NAV_ITEMS.map((item) => item.label), ['홈', '커뮤니티', 'LEWORD', '강의실', '제품', '무료 챗봇', '뮤즈AI 토큰', '구매하기', '수익 후기', '질문하기']);
     const product = NAV_ITEMS.find((item) => item.key === 'product');
     assert.deepEqual(product.items.map((item) => [item.label, item.to]), [['제품 소개', '/products'], ['다운로드', '/download']]);
     const buy = NAV_ITEMS.find((item) => item.key === 'buy');
@@ -41,7 +40,7 @@ test('LEWORD is its own top-level, highlighted menu item (not inside 제품)', (
     assert.equal(leword.featured, true);
     assert.equal(NAV_ITEMS.indexOf(leword), 2, 'right after 홈 and 커뮤니티');
     const firstMobile = NAV_MOBILE_SECTIONS[0].items;
-    assert.deepEqual(firstMobile.map((row) => row.to), ['/', '/leword']);
+    assert.deepEqual(firstMobile.map((row) => row.to), ['/', '/leword', '/classroom']);
     assert.equal(firstMobile[1].featured, true);
 });
 
@@ -100,7 +99,7 @@ test('구매하기 carries the one accent field; the phone list keeps its sectio
     const buy = NAV_ITEMS.find((item) => item.key === 'buy');
     assert.deepEqual([buy.type, buy.label, buy.accent], ['group', '구매하기', 'buy']);
     assert.deepEqual(NAV_ITEMS.filter((item) => item.accent).map((item) => item.key), ['buy']);
-    assert.deepEqual(NAV_ITEMS.map((item) => item.key), ['home', 'community', 'leword', 'product', 'chatbots', 'muse-tokens', 'buy', 'reviews', 'qna']);
+    assert.deepEqual(NAV_ITEMS.map((item) => item.key), ['home', 'community', 'leword', 'classroom', 'product', 'chatbots', 'muse-tokens', 'buy', 'reviews', 'qna']);
     const rows = NAV_MOBILE_SECTIONS.flatMap((section) => section.items);
     assert.deepEqual(rows.filter((row) => row.accent).map((row) => [row.key, row.accent, row.label]), [['pricing', 'buy', '무료체험·구매']]);
     assert.ok(NAV_MOBILE_SECTIONS.some((section) => section.title === '무료로 쓰기 · 구매'), 'the phone heading stays');
@@ -134,7 +133,7 @@ test('every community row names its board (the NEW! mark goes by it); the 공지
 
 test('mobile sheet lists every destination once, under headed groups, nothing collapsed', () => {
     const mobile = NAV_MOBILE_SECTIONS.flatMap((section) => section.items.map((item) => item.to));
-    assert.deepEqual(pagesOf(mobile).sort(), [...TEN_PAGES].sort());
+    assert.deepEqual(pagesOf(mobile).sort(), [...PAGES].sort());
     assert.deepEqual(repeated(mobile), [QNA], 'no row twice, except 질문하기: its own row and its place among the boards');
     assert.deepEqual(NAV_MOBILE_SECTIONS.map((section) => section.title), [null, '제품', '무료로 쓰기 · 구매', '함께하기', '커뮤니티']);
     const community = NAV_MOBILE_SECTIONS.find((section) => section.title === '커뮤니티');

@@ -19,6 +19,7 @@ function Footer() {
                     <Link to="/terms" style={linkStyle}>이용약관</Link>
                     <Link to="/refund" style={linkStyle}>환불정책</Link>
                     <Link to="/privacy" style={linkStyle}>개인정보처리방침</Link>
+                    <Link to="/classroom" style={linkStyle}>강의실</Link>
                     <Link to="/chatbots" style={linkStyle}>무료 챗봇</Link>
                     <Link to="/muse-tokens" style={linkStyle}>뮤즈AI 토큰</Link>
                     <Link to="/lookup" style={linkStyle}>주문 조회</Link>

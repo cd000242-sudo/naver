@@ -2,6 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildKeywordDetail, keywordSlug, isEvergreenKeyword } from '../src/lib/keywordDetailContent.mjs';
+import { courses } from '../src/lib/classroom.mjs';
+import { classroomPrerender } from './classroom-prerender.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.resolve(__dirname, '..', 'dist');
@@ -33,6 +35,11 @@ const routes = [
     path: 'leword',
     title: 'LEWORD Pro Web | 실시간 키워드 분석',
     description: '서버 기반 실시간 키워드 분석과 황금 키워드 보드를 제공하는 LEWORD Pro Web입니다.',
+  },
+  {
+    path: 'classroom',
+    title: '강의실 | 리더스프로',
+    description: '리더남의 무료 강의를 회차별로 시청하세요. 블로그 기초부터 AI 브리핑 인용, 프롬프트 작성, 네이버 홈판까지 관심 있는 과정부터 시작할 수 있습니다.',
   },
   {
     path: 'briefing',
@@ -235,6 +242,7 @@ function loadSalePrerender() {
 }
 
 const PRERENDER_BY_PATH = {
+  classroom: () => classroomPrerender(courses),
   briefing: briefingPrerender,
   'ldb-worker': () => '<main><h1>LDB 워커</h1><p>Chrome 확장 프로그램으로 AI 대화 속 글과 사진을 정리해 블로그 원고, 인스타그램 카드뉴스와 캡션, 쇼츠를 만듭니다. 현재 올인원 1년 이상 이용권으로 사용할 수 있습니다.</p><a href="/products#price">제품과 이용권 요금</a></main>',
 };

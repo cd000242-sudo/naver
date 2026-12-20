@@ -10,6 +10,7 @@ const ProductsPage = lazy(() => import('./pages/ProductsPage'));
 const DetailPage = lazy(() => import('./pages/DetailPage'));
 const LewordDetailPage = lazy(() => import('./pages/LewordDetailPage'));
 const LewordPage = lazy(() => import('./pages/LewordPage'));
+const ClassroomPage = lazy(() => import('./pages/ClassroomPage'));
 const LoginPage = lazy(() => import('./pages/LoginPage'));
 const SignupPage = lazy(() => import('./pages/SignupPage'));
 const BriefingPage = lazy(() => import('./pages/BriefingPage'));
@@ -70,6 +71,7 @@ function App() {
                     {/* LEWORD needs a login, and the server decides whether the account holds a license (LewordGate). */}
                     <Route path="/leword" element={<LewordGate><LewordPage /></LewordGate>} />
                     <Route path="/leword.html" element={<LewordGate><LewordPage /></LewordGate>} />
+                    <Route path="/classroom" element={<ClassroomPage />} />
                     {/* 무료 선정 황금키워드 전용 페이지 — 홈 탭에서 분리해 별도 주소로 뺐다. */}
                     <Route path="/briefing" element={<BriefingPage />} />
                     <Route path="/briefing.html" element={<BriefingPage />} />

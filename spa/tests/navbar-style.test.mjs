@@ -103,8 +103,7 @@ test('bar becomes the menu button at 1280px and the sheet only exists below it',
     assert.match(css, /@media \(min-width:\s*1281px\)\s*\{[^}]*\.site-nav-sheet\s*\{[^}]*display:\s*none\s*!important/, 'a stuck-open sheet cannot survive widening the window');
 });
 
-// [계약 1116] 질문하기가 상단 메뉴에 따로 들어와 항목이 8개 — 1281px 이상 어느 폭에서도 항목이 브랜드·버튼과 겹치지 않게 조인다.
-test('from 1281px up the bar is trimmed so a logged-in long id and nine items cannot push the menu over the brand or the buttons', () => {
+test('from 1281px up the bar fits ten items including 강의실, with space for a long account id and notice badge', () => {
     const block = css.match(/@media \(min-width:\s*1281px\)\s*\{([\s\S]*?)\n\}/);
     assert.ok(block, 'compact media block exists');
     const tight = rules(block[1] + '\n}');
@@ -119,6 +118,8 @@ test('from 1281px up the bar is trimmed so a logged-in long id and nine items ca
 test('just above the breakpoint (up to 1439px) the brand keeps its logo and gives up the words; from 1440px it shows both', () => {
     const block = css.match(/@media \(min-width:\s*1281px\) and \(max-width:\s*1439px\)\s*\{([\s\S]*?)\n\}/);
     assert.ok(block, 'narrow-range media block exists');
+    const [link] = rulesFor(rules(block[1] + '\n}'), '.site-nav-link');
+    assert.ok(link && parseInt(declaration(link.body, 'padding').split(/\s+/)[1], 10) <= 7, 'ten links leave room beside the actions at 1281px');
     assert.ok(rulesFor(rules(block[1] + '\n}'), '.site-nav-brand-text').some((rule) => /display:\s*none/.test(rule.body)));
     assert.doesNotMatch(css.replace(block[0], ''), /\.site-nav-brand-text\s*\{[^}]*display:\s*none/, 'nowhere else is the brand text hidden for the desktop bar');
 });

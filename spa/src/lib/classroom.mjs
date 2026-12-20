@@ -1,0 +1,57 @@
+// Course order controls both the public curriculum and the next-lesson button.
+// Only published YouTube videos belong in lessons. Future episodes have no player.
+export const courses=[
+ {id:'basic',title:'블로그 기초',planned:5,lessons:[
+  {id:'_ypOrZk97Y8',seconds:1359,title:'블로그로 돈이 들어오는 5가지 경로',
+   practice:'다섯 가지 수익 경로 중 내 블로그에 가장 잘 맞는 한 가지를 고르고, 그 이유를 한 줄로 적어 보세요.'},
+  {id:'QphqRYJMjag',seconds:960,title:'수익화할 블로그, 어떤 주제를 피해야 할까?',
+   practice:'쓰고 싶은 주제 세 개를 적고, 관심이 가는지, 수익으로 연결되는지, 꾸준히 쓸 수 있는지 각각 표시해 보세요.'},
+  {id:'pS6nxY-vTuk',seconds:697,title:'글을 100개 써도 조회수가 한 자릿수인 이유',
+   practice:'후보 키워드 세 개의 검색량과 문서 수를 나란히 적어 보세요. 직접 검색해 첫 화면에 어떤 글이 있는지 비교하세요.'},
+ ]},
+ {id:'briefing',title:'AI 브리핑 인용',lessons:[
+  {id:'kXiJZCSxbo8',seconds:503,title:'네이버 AI 브리핑에 인용되는 글의 4가지 차이',
+   practice:'브리핑에 인용된 원문에서 질문에 바로 답하는 문장과 그 답을 뒷받침하는 근거를 표시해 보세요.'},
+  {id:'2B05Tl9kXSU',seconds:304,title:'AI 브리핑에 노출되는 키워드 찾는 법',
+   practice:'한 주제를 낱말과 질문 두 가지로 검색해 보세요. 어떤 표현에서 AI 브리핑에 블로그가 인용되는지 기록하세요.'},
+ ]},
+ {id:'prompt',title:'프롬프트',lessons:[
+  {id:'r3d28xK1GEA',seconds:1529,title:'AI가 쓴 글에 내 경험을 더하는 법',
+   practice:'초안에서 누구나 쓸 법한 문장 한 줄을 고르세요. 직접 해 본 일과 예상과 달랐던 점을 넣어 다시 써 보세요.'},
+  {id:'JUpbRmpFUWA',seconds:1248,title:'황금 키워드 하나로 글감을 넓히는 법',
+   practice:'키워드 하나에 처음 알아보는 사람, 비교 중인 사람, 이미 써 본 사람의 질문을 각각 붙여 보세요.'},
+  {id:'4gv7wSL9Utw',seconds:612,title:'SEO·GEO·AEO의 차이와 글에 더할 한 가지',
+   practice:'글 하나에서 검색어가 드러나는 제목, 질문에 답하는 첫 문장, 출처가 있는 근거를 찾아보세요.'},
+ ]},
+ {id:'homefeed',title:'홈판',lessons:[
+  {id:'Th7vBIzIUes',seconds:921,title:'홈판 유입 97.91%, 이 글이 뜬 5가지 이유',
+   practice:'제목과 썸네일만 보고 독자가 떠올릴 질문을 적은 뒤, 본문에서 그 답이 나오는 지점을 찾아보세요.'},
+  {id:'U-NvkWUtlMY',seconds:742,title:'소재 찾기부터 발행까지, AI로 글 한 편 완성하기',
+   practice:'오늘 쓸 소재 하나를 정하고 원문 확인, 제목 선택, 첫 문단 작성 순으로 따라 해 보세요.'},
+  {id:'0KjfTQwWXKg',seconds:783,title:'매일 올려도 조회수 1명, 저품질부터 의심해야 할까?',
+   practice:'조회수가 낮았던 글과 높았던 글의 유입 경로를 확인하고 제목에서 달라진 점 한 가지를 기록하세요.'},
+  {id:'nZdXspkAnXo',seconds:370,title:'홈판에 뜬 블로그가 또 뜨는 이유, 13배 차이의 의미',
+   practice:'처음 홈판 유입이 있었던 날짜를 표시하고 이후 4주 동안 어떤 글에서 다시 유입이 발생했는지 살펴보세요.'},
+ ]},
+];
+export const lessons=courses.flatMap(c=>c.lessons);
+const known=new Set(lessons.map(l=>l.id));
+export function locate(search){
+ const query=new URLSearchParams(search);
+ const tab=query.get('tab');
+ const selected=lessons.find(l=>l.id===query.get('lesson'));
+ const course=courses.find(c=>selected?c.lessons.includes(selected):c.id===query.get('course'))??courses[0];
+ const lesson=selected??course.lessons[0];
+ return {tab:tab==='paid'||tab==='ebooks'?tab:'free',course,lesson,
+  number:course.lessons.indexOf(lesson)+1,next:lessons[lessons.indexOf(lesson)+1]};
+}
+export function videoSource(id){
+ return known.has(id)?'https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1&rel=0':null;
+}
+export function readProgress(value){
+ try{
+  const raw=JSON.parse(value||'[]');
+  return Array.isArray(raw)?[...new Set(raw.filter(id=>known.has(id)))]:[];
+ }catch{return [];}
+}
+export const timeLabel=seconds=>Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
