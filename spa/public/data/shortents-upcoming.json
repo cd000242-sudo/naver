@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T21:26:16.117Z",
+ "builtAt": "2026-12-20T21:36:19.096Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "미 상원 반도체 수출통제법 통과",
@@ -16,12 +16,18 @@
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 4,
+   "recent20": 3,
    "press": 12,
-   "firstArticleAt": "2026-12-20T19:58:00.000Z",
+   "firstArticleAt": "2026-12-20T20:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美상원, 中 첨단 AI칩 수출통제 강화…반도체 추적 의무도 부과",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-20T21:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428394?sid=101"
+    },
     {
      "title": "美상원, ‘中 첨단 AI칩 수출통제법’ 만장일치 통과",
      "press": "biz.chosun.com",
@@ -33,12 +39,70 @@
      "press": "kukinews.com",
      "publishedAt": "2026-12-20T21:18:00.000Z",
      "link": "https://www.kukinews.com/article/view/kuk202612210008?mtm_campaign=naver"
+    }
+   ]
+  },
+  {
+   "keyword": "경찰 우회전 집중단속",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
+   "firstArticleAt": "2026-12-20T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "오늘부터 우회전 집중단속…운전자들 ‘이때’ 반드시 멈춰야",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-20T21:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000137549?sid=102"
     },
     {
-     "title": "대중 반도체·제조장비 수출통제 법안 美 상원 통과…“삼전닉스에도 영...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-20T21:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003065447?sid=105"
+     "title": "잇따른 어린이 사망사고에…경찰, 우회전 일시정지 집중단속",
+     "press": "donga.com",
+     "publishedAt": "2026-12-20T21:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771221?sid=102"
+    },
+    {
+     "title": "스쿨존서 잇따른 사고…경찰, '우회전 일시정지' 집중단속",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-20T21:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428385?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "러트닉 상무장관 비판",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-20T20:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "러트닉 美 상무장관에 초당적 비판… 일각선 사임 요구도",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-20T21:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001212880?sid=104"
+    },
+    {
+     "title": "\"거짓말 투성이\" 러트닉 美상무 양당서 뭇매…사임 요구까지",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-20T21:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009355443?sid=104"
+    },
+    {
+     "title": "러트닉 향한 '초당적' 비판…사임 요구도",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-20T21:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622031?sid=104"
     }
    ]
   },
@@ -48,18 +112,18 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-20T20:00:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-20T21:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대학 총학 공동행동, 오는 23일 총궐기대회 예고…\"조희대 탄핵 규탄\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-20T21:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938256?sid=102"
+     "title": "전국대학 총학 \"조희대 탄핵은 정치보복…23일 총궐기\"[간추린 주말 뉴...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T21:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014395323?sid=104"
     },
     {
      "title": "대학 총학 연합, 23일 총궐기 행진…'조희대 탄핵 반대' 대학생 94.8%",
@@ -68,52 +132,58 @@
      "link": "https://www.newspim.com/news/view/20261221000004"
     },
     {
-     "title": "전국대학 총학, 모레 ‘탄핵 규탄’ 대규모 집회…국회로 행진",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-20T21:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012316934?sid=102"
+     "title": "대학 총학 공동행동, 오는 23일 총궐기대회 예고…\"조희대 탄핵 규탄\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-20T21:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938256?sid=102"
     }
    ]
   },
   {
-   "keyword": "양현준, 3호 도움",
+   "keyword": "이재명 마러라고 회담",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-20T20:24:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-20T20:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김민수 시즌 3호골·2경기 연속골…레인저스, 하츠 4-1 제압하고 선두 굳...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-20T21:00:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305532"
+     "title": "트럼프, 주한미군 철수 경고…북미회담 예고",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-20T21:22:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612210010"
     },
     {
-     "title": "김민수 시즌 3호골…레인저스, 하츠 4-1 완파하고 선두 수성",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-20T20:47:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/001/0016510267"
+     "title": "마러라고 회담서 힘 실린 한미 산업 동맹…'마스가·원전' 협력 빨라진...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T20:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014395288?sid=101"
     },
     {
-     "title": "셀틱 양현준, 애버딘 원정서 시즌 3호 도움…리그 3연승·선두 탈환",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-20T20:24:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853789"
+     "title": "[아침신문 깊이 읽기·12.21] 마러라고 정상회담과 대학생들의 국회 행진...",
+     "press": "kor.theasian.asia",
+     "publishedAt": "2026-12-20T20:10:00.000Z",
+     "link": "http://kor.theasian.asia/archives/426747"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1059,
-  "matched": 507,
-  "avgLeadMin": 833,
+  "flagged": 1060,
+  "matched": 506,
+  "avgLeadMin": 834,
   "recent": [
+   {
+    "keyword": "트럼프 부정선거 보고서",
+    "hitKeyword": "트럼프 주한미군 철수 압박",
+    "hitAt": "2026-12-21T06:30:00+09:00",
+    "leadMin": 114
+   },
    {
     "keyword": "당정 정년연장 상생고용추진단",
     "hitKeyword": "65세 정년연장 논의",
@@ -167,12 +237,6 @@
     "hitKeyword": "세르비아 폭발 배후 의혹",
     "hitAt": "2026-12-20T22:30:00+09:00",
     "leadMin": 896
-   },
-   {
-    "keyword": "세르비아 폭발 러시아 지목",
-    "hitKeyword": "세르비아 폭발 배후 의혹",
-    "hitAt": "2026-12-20T22:30:00+09:00",
-    "leadMin": 796
    }
   ]
  }
