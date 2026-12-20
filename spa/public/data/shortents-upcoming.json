@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T19:05:32.182Z",
+ "builtAt": "2026-12-20T19:15:35.718Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 16,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "pl",
+   "keyword": "맨유",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 2,
+   "press": 3,
    "firstArticleAt": "2026-12-20T18:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[PL STAR] '올여름 1,400억 원에 팔 뻔했는데...안 팔길 천만다행!' 토트...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-20T18:55:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000228482"
+     "title": "맨유, 아스널에 3-2 패배…브루노 페르난데스 멀티골에도 리그 최하위 ...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-20T19:04:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853772"
+    },
+    {
+     "title": "'하베르츠 결승골' 아스널, 맨유 3-2 제압…선두 승점 6점 차 복원",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-20T18:54:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853770"
     },
     {
      "title": "[pl.review] '맨유 정말 망했다!'…브루노 멀티골에도 아스널에 2-3 패배...",
      "press": "fourfourtwo.co.kr",
      "publishedAt": "2026-12-20T18:32:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/411/0000091677"
-    },
-    {
-     "title": "[PL REVIEW] '대충격' 맨유, 이제 진짜 프리미어리그 꼴찌다! 브루노 멀티...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-20T18:29:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/413/0000228481"
     }
    ]
   }
