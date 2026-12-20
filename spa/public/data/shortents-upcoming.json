@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T00:44:12.982Z",
+ "builtAt": "2026-12-20T00:54:16.751Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 20,
  "candidates": [
-  {
-   "keyword": "우리은행 해남 태양광 5819억 주선",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 41,
-   "recent20": 4,
-   "press": 41,
-   "firstArticleAt": "2026-12-20T00:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "우리은행, 국내 최대 해남 태양광 발전사업 5819억원 금융주선 완료",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-20T00:38:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97153"
-    },
-    {
-     "title": "우리은행, 5819억원 해남 태양광 사업 금융주선 완료",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-20T00:36:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572339"
-    },
-    {
-     "title": "우리은행, '해남 태양광' 5819억원 금융주선…SK하이닉스 RE100 뒷받침",
-     "press": "getnews.co.kr",
-     "publishedAt": "2026-12-20T00:36:00.000Z",
-     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891337"
-    }
-   ]
-  },
   {
    "keyword": "내년 실손보험료 인상",
    "sources": [
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 6,
-   "press": 13,
+   "articles90": 14,
+   "recent20": 4,
+   "press": 14,
    "firstArticleAt": "2026-12-19T23:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "내년 실손보험료 8~9% 인상 유력…자동차보험도 인상 추진 검토",
+     "press": "srtimes.kr",
+     "publishedAt": "2026-12-20T00:46:00.000Z",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=220845"
+    },
     {
      "title": "보험료 인상 도미노 오나…실손 8~9% 인상 전망·車보험도 압박",
      "press": "joseilbo.com",
@@ -65,44 +39,6 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-20T00:39:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001212778?sid=101"
-    },
-    {
-     "title": "\"내년엔 또 얼마 오를까\"…실손·자동차보험료 동반 인상 조짐",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-20T00:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550366?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "놀면 뭐하니 95 서울가요제",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 12,
-   "firstArticleAt": "2026-12-19T23:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "로이킴, '놀면 뭐하니' 95 서울가요제 대상 \"더 가볍게 내년 나아가길\"",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-20T00:12:00.000Z",
-     "link": "http://www.joynews24.com/view/9990022"
-    },
-    {
-     "title": "로이킴, ‘놀면 뭐하니?’ 95 서울가요제 대상…“초심 다지겠다”",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-20T00:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001288843"
-    },
-    {
-     "title": "'95 서울가요제 우승 로이킴 \"위로가 필요했던 올해…초심 다졌다\"",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-20T00:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000644458"
     }
    ]
   },
@@ -111,30 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 11,
+   "articles90": 14,
+   "recent20": 3,
+   "press": 13,
    "firstArticleAt": "2026-12-19T23:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'조희대 탄핵 규탄' 대학가 들불…서울대·연세대·중앙대 잇따라 학생...",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-20T00:50:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246580"
+    },
+    {
+     "title": "'대법원장 탄핵 규탄' 대학가 들불 반발...이번 주 학생총회 잇단 소집",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-20T00:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449354?sid=102"
+    },
+    {
      "title": "고려대가 물꼬 튼 학생총회…서울대·연세대·중앙대도 연다",
      "press": "munhwa.com",
      "publishedAt": "2026-12-20T00:43:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002841252?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "AI 사이버공격 급증",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-19T23:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "보름 새 대기업 침해사고 68건…1년 만에 10배 급증",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-20T00:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428118?sid=105"
     },
     {
-     "title": "고려대 이어 서울대도 '대법원장 탄핵 규탄' 학생총회…22일 개최",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T00:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014394410?sid=102"
+     "title": "AI 사이버 공격 넉 달 새 91배로...공포에 빠진 글로벌 CEO들",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-20T00:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449350?sid=104"
     },
     {
-     "title": "李 정부서 발탁된 이병태, '曺 탄핵' 반대 여론에 … \"이재명 정권, 사실...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-20T00:22:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/20/2026122050016.html"
+     "title": "사이버 공격 급증에 CEO들 비상…통조림·생수 사 모으기도",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-20T00:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972463?sid=104"
     }
    ]
   },
@@ -144,7 +112,7 @@
     "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 2,
+   "recent20": 0,
    "press": 8,
    "firstArticleAt": "2026-12-19T23:40:00.000Z",
    "exclusive": false,
@@ -176,10 +144,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-19T23:16:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-20T00:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -204,46 +172,14 @@
    ]
   },
   {
-   "keyword": "AI 사이버공격 급증",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-19T23:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "사이버 공격 급증에 CEO들 비상…통조림·생수 사 모으기도",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-20T00:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972463?sid=104"
-    },
-    {
-     "title": "국내 대기업 해킹 사고 12월에만 68건…작년 대비 10배 급증",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-20T00:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983421?sid=101"
-    },
-    {
-     "title": "AI가 해커의 무기가 됐다…사이버 공격 넉달새 91배 폭증",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-20T00:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003065318?sid=104"
-    }
-   ]
-  },
-  {
    "keyword": "세르비아 폭발 러시아 배후",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-19T23:17:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-19T23:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -268,43 +204,43 @@
    ]
   },
   {
-   "keyword": "트럼프 북미회담 거래주의",
+   "keyword": "편의점",
    "sources": [
-    "signal.bz"
+    "google"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-19T23:21:00.000Z",
+   "firstArticleAt": "2026-12-19T23:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미 전문가 \"트럼프, 또 거래주의…북미회담은 김정은에 달려\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-20T00:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938034?sid=104"
+     "title": "편의점 간식·간편식 인기몰이…CU 리센느 800만개·GS25 떡볶퀸 150만개...",
+     "press": "kizmom.com",
+     "publishedAt": "2026-12-20T00:13:00.000Z",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114759"
     },
     {
-     "title": "동맹엔 청구서, 평양엔 러브콜…美 전문가들이 본 '트럼프 외교'",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-19T23:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005621736?sid=104"
+     "title": "1만2500원 백화점vs4900원 편의점…요즘 난리 난 ‘머랭롤’[먹어보고서...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-20T00:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428099?sid=103"
     },
     {
-     "title": "美전문가들 \"트럼프, 거래주의 회귀...전작권·주한미군 청구서 대비해...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-19T23:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396556?sid=100"
+     "title": "두쫀쿠·버터떡 다음은?…편의점에 등장한 4900원 ‘머랭롤’",
+     "press": "segye.com",
+     "publishedAt": "2026-12-19T23:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004184358?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1207,
-  "matched": 592,
-  "avgLeadMin": 934,
+  "flagged": 1205,
+  "matched": 590,
+  "avgLeadMin": 935,
   "recent": [
    {
     "keyword": "놀면 뭐하니",
