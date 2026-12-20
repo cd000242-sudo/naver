@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T00:34:09.931Z",
+ "builtAt": "2026-12-20T00:44:12.982Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,119 @@
  "measured": 14,
  "candidates": [
   {
+   "keyword": "우리은행 해남 태양광 5819억 주선",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 41,
+   "recent20": 4,
+   "press": 41,
+   "firstArticleAt": "2026-12-20T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "우리은행, 국내 최대 해남 태양광 발전사업 5819억원 금융주선 완료",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-20T00:38:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97153"
+    },
+    {
+     "title": "우리은행, 5819억원 해남 태양광 사업 금융주선 완료",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-20T00:36:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572339"
+    },
+    {
+     "title": "우리은행, '해남 태양광' 5819억원 금융주선…SK하이닉스 RE100 뒷받침",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-20T00:36:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891337"
+    }
+   ]
+  },
+  {
+   "keyword": "내년 실손보험료 인상",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 6,
+   "press": 13,
+   "firstArticleAt": "2026-12-19T23:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "보험료 인상 도미노 오나…실손 8~9% 인상 전망·車보험도 압박",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-20T00:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396559?sid=101"
+    },
+    {
+     "title": "내년 실손보험료 8∼9%↑ 전망… 업계 “5년간 10조원 적자”",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-20T00:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001212778?sid=101"
+    },
+    {
+     "title": "\"내년엔 또 얼마 오를까\"…실손·자동차보험료 동반 인상 조짐",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-20T00:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550366?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "놀면 뭐하니 95 서울가요제",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-19T23:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "로이킴, '놀면 뭐하니' 95 서울가요제 대상 \"더 가볍게 내년 나아가길\"",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-20T00:12:00.000Z",
+     "link": "http://www.joynews24.com/view/9990022"
+    },
+    {
+     "title": "로이킴, ‘놀면 뭐하니?’ 95 서울가요제 대상…“초심 다지겠다”",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-20T00:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001288843"
+    },
+    {
+     "title": "'95 서울가요제 우승 로이킴 \"위로가 필요했던 올해…초심 다졌다\"",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-20T00:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000644458"
+    }
+   ]
+  },
+  {
    "keyword": "서울대 학생총회 대법원장 탄핵",
    "sources": [
     "signal.bz"
    ],
    "articles90": 12,
    "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-19T23:06:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-19T23:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "고려대가 물꼬 튼 학생총회…서울대·연세대·중앙대도 연다",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-20T00:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841252?sid=102"
+    },
     {
      "title": "고려대 이어 서울대도 '대법원장 탄핵 규탄' 학생총회…22일 개최",
      "press": "newsis.com",
@@ -33,23 +135,16 @@
      "press": "newdaily.co.kr",
      "publishedAt": "2026-12-20T00:22:00.000Z",
      "link": "https://www.newdaily.co.kr/site/data/html/2026/12/20/2026122050016.html"
-    },
-    {
-     "title": "서울대 학생총회서 조희대 탄핵소추 규탄 논의…22일 개최",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-20T00:14:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787287"
     }
    ]
   },
   {
    "keyword": "신의 구슬",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 3,
+   "recent20": 2,
    "press": 8,
    "firstArticleAt": "2026-12-19T23:40:00.000Z",
    "exclusive": false,
@@ -76,12 +171,45 @@
    ]
   },
   {
+   "keyword": "굿파트너 2",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-19T23:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘굿파트너2’ 장나라, 권해효의 뻔뻔한 행보에 폭발…순간 최고 시청률...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-20T00:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001288850"
+    },
+    {
+     "title": "'굿파트너2' 선 넘는 박해진, 장나라 '분노 폭발'…전국 15.6% [시청률]",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-20T00:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000056955"
+    },
+    {
+     "title": "'굿파트너2' 장나라, 권해효 정체에 극한 분노…최고 17.9% 시청률 폭발",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-20T00:26:00.000Z",
+     "link": "http://www.joynews24.com/view/9990023"
+    }
+   ]
+  },
+  {
    "keyword": "AI 사이버공격 급증",
    "sources": [
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 7,
    "firstArticleAt": "2026-12-19T23:29:00.000Z",
    "exclusive": false,
@@ -110,8 +238,7 @@
   {
    "keyword": "세르비아 폭발 러시아 배후",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 6,
    "recent20": 0,
@@ -137,39 +264,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-19T23:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014394346?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "굿파트너 2",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-19T23:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'굿파트너2' 장나라, 권해효 정체에 극한 분노…최고 17.9% 시청률 폭발",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-20T00:26:00.000Z",
-     "link": "http://www.joynews24.com/view/9990023"
-    },
-    {
-     "title": "'굿파트너2', 시청률 15.6%로 반등",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-20T00:20:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110451982975"
-    },
-    {
-     "title": "장나라, 권해효 뻔뻔한 태도에 분노…15년 전 무슨 일이 (굿파트너2)",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-20T00:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001311439"
     }
    ]
   },
@@ -204,78 +298,13 @@
      "link": "https://n.news.naver.com/mnews/article/123/0002396556?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "차은우, 전역 앞두고 아기 안고 미소",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-19T23:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "차은우, 전역 한달 앞두고 포착..아기 품에 안고 미소 '마지막 휴가 나...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-19T23:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005655470"
-    },
-    {
-     "title": "차은우, 전역 한달 앞두고 뜻밖의 근황…”만날 때마다 수줍어”",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-19T23:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003547519"
-    },
-    {
-     "title": "'130억 추징금 납부' 차은우, 전역 한 달 앞두고 근황 포착…아기 품에...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-19T23:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002091445"
-    }
-   ]
-  },
-  {
-   "keyword": "숙박",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-19T23:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대전 숙박시설 화재로 7명 부상…차량 10대 추돌사고도",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-20T00:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938063?sid=102"
-    },
-    {
-     "title": "대전 숙박시설 화재…1명 심정지·5명 중상",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-20T00:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938035?sid=102"
-    },
-    {
-     "title": "대전 대덕구 숙박시설 화재…행안부, 추가 수색·피해자 지원 지시",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-19T23:12:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853436"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1210,
-  "matched": 595,
-  "avgLeadMin": 931,
+  "flagged": 1207,
+  "matched": 592,
+  "avgLeadMin": 934,
   "recent": [
    {
     "keyword": "놀면 뭐하니",
