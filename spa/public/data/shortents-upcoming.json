@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T01:04:20.527Z",
+ "builtAt": "2026-12-20T01:14:23.419Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "서울대 학생총회 대법원장 탄핵",
+   "keyword": "우리은행 해남 태양광 금융주선",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 17,
-   "recent20": 5,
-   "press": 16,
-   "firstArticleAt": "2026-12-19T23:36:00.000Z",
+   "articles90": 51,
+   "recent20": 1,
+   "press": 51,
+   "firstArticleAt": "2026-12-20T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대법원장 탄핵 찬반 집회 대학가로 번져…대학생들 \"정쟁의 도구 불쾌\"",
-     "press": "kado.net",
-     "publishedAt": "2026-12-20T00:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000218028?sid=102"
+     "title": "국민성장펀드 1호 태양광 떴다…우리은행, ‘해남 태양광’ 5천819억 금...",
+     "press": "globalepic.co.kr",
+     "publishedAt": "2026-12-20T01:10:00.000Z",
+     "link": "https://www.globalepic.co.kr/view.php?ud=2026122010042654267cc35ccc5c_29"
     },
     {
-     "title": "서울대-연세대 22일 대법원장 탄핵 규탄 학생총회…경희대-서강대도 추...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-20T00:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771024?sid=102"
+     "title": "우리은행, 해남 태양광 발전사업에 5819억원 공급",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-20T00:44:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261220500026"
     },
     {
-     "title": "대학가 이번 주 줄줄이 ‘탄핵 규탄’ 총회…중앙대 21일·서울·연세대...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-20T00:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003573802?sid=102"
+     "title": "우리은행, 국내 최대 해남 태양광 발전사업 5819억원 금융주선 완료",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-20T00:38:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97153"
+    }
+   ]
+  },
+  {
+   "keyword": "서울대 학생총회 대법원장 탄핵",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 20,
+   "recent20": 7,
+   "press": 19,
+   "firstArticleAt": "2026-12-19T23:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울대도 '대법원장 탄핵소추 규탄' 논의…22일 학생총회",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-20T01:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016509510?sid=102"
+    },
+    {
+     "title": "서울대도 22일 학생총회…'조희대 탄핵' 규탄 안건 표결",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-20T01:08:00.000Z",
+     "link": "https://www.ajunews.com/view/20261220100405646"
+    },
+    {
+     "title": "중앙대, 내일 '조희대 탄핵' 학생총회…서울·연세대 22일",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-20T01:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983427?sid=102"
     }
    ]
   },
@@ -47,62 +79,63 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 4,
-   "press": 16,
+   "articles90": 18,
+   "recent20": 3,
+   "press": 18,
    "firstArticleAt": "2026-12-20T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "조문 갔다 성폭행 시도·갈비뼈 골절…강간치상 집행유예 어떻게 가능했...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-20T01:12:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305148"
+    },
+    {
+     "title": "[속보] 남편 잃은 여성 조문하러 갔다가 성폭행 시도한 남성 집유",
+     "press": "kado.net",
+     "publishedAt": "2026-12-20T01:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000218036?sid=102"
+    },
+    {
      "title": "남편상 조문한다더니…'미망인 성폭행 시도' 남성 집행유예",
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-20T00:55:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000938075?sid=102"
-    },
-    {
-     "title": "남편 잃고 슬퍼하는 지인 아내 덮친 조문객…집유 5년",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-20T00:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002739372?sid=102"
-    },
-    {
-     "title": "조문하러 찾아가 유족 성폭행 시도…징역형 집행유예",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-20T00:49:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095276"
     }
    ]
   },
   {
-   "keyword": "놀면 뭐하니? 95 서울가요제",
+   "keyword": "키움 히어로즈",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 13,
-   "recent20": 2,
+   "articles90": 10,
+   "recent20": 10,
    "press": 10,
-   "firstArticleAt": "2026-12-19T23:40:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-20T01:01:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "“맹수 직전의 아기 사자” TWS 도훈, ‘놀면 뭐하니?’ 가요제서 은상...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-20T00:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001288853"
+     "title": "'호령존' 고척 이전! 김호령 4년 55억원에 키움행…4년 만에 외부 FA 영입...",
+     "press": "spochoo.com",
+     "publishedAt": "2026-12-20T01:11:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/529/0000079595"
     },
     {
-     "title": "'놀면 뭐하니?' 357회 '95 서울가요제' 2부…로이킴 대상·김민석 금상",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-20T00:56:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853473"
+     "title": "키움, FA 외야수 김호령 잡았다…4년 총액 55억 원 계약",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-20T01:10:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/421/0009354730"
     },
     {
-     "title": "로이킴, 놀면 뭐하니? 95 서울가요제 대상 수상자",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-20T00:44:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612200024"
+     "title": "김호령 키움행…‘FA 계약 체결’ 계약기간 4년, 총액 55억원",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-20T01:07:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/396/0000764176"
     }
    ]
   },
@@ -111,13 +144,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 9,
    "recent20": 1,
-   "press": 7,
+   "press": 8,
    "firstArticleAt": "2026-12-19T23:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "AI 해킹 넉 달 새 91배로… 전산망 멈출까, 협상가까지 구해 둔 CEO들",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-20T01:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016397?sid=101"
+    },
     {
      "title": "보름 새 대기업 침해사고 68건…1년 만에 10배 급증",
      "press": "edaily.co.kr",
@@ -129,12 +168,38 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-20T00:42:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002449350?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 대통령, 기자 간담회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 8,
+   "press": 5,
+   "firstArticleAt": "2026-12-20T01:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 숨 가쁜 정상외교 마친 李대통령, 기자단과 소통 행사",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-20T01:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428133?sid=100"
     },
     {
-     "title": "사이버 공격 급증에 CEO들 비상…통조림·생수 사 모으기도",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-20T00:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972463?sid=104"
+     "title": "李대통령, 美 플로리다 습지공원서 순방 기자단과 간담회",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-20T01:08:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450488"
+    },
+    {
+     "title": "[포토] 이재명 대통령, 美 플로리다서 기자단과 소통 행보",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-20T01:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428131?sid=100"
     }
    ]
   },
@@ -143,13 +208,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 0,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-19T23:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"우크라 버팀목은 궤멸\" 유럽 전역 겨냥한 러시아의 새로운 전쟁 [자막...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-20T00:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449362?sid=104"
+    },
     {
      "title": "미국 \"러 스파이가 세르비아 폭발 배후\"… 세르비아는 국제사회에 수사...",
      "press": "hankookilbo.com",
@@ -161,86 +232,15 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-12-19T23:56:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305119"
-    },
-    {
-     "title": "세르비아, 폭약공장 폭발사고 러 배후설에 국제사회 수사지원 요청 --AP",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-19T23:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014394346?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 대통령, 기자 간담회",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 5,
-   "press": 3,
-   "firstArticleAt": "2026-12-20T00:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "순방 동행 기자단과 간담회 하는 이재명 대통령",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-20T01:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016509483?sid=100"
-    },
-    {
-     "title": "이재명 대통령·김혜경 여사, 순방 취재진들과 간담회",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-20T01:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354704?sid=100"
-    },
-    {
-     "title": "취재진들과 간담회 갖는 이재명 대통령",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-20T01:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354718?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "키움 히어로즈",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-20T01:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오피셜] '초대박' 드디어 떴다! 키움, 외야수 김호령과 4년 총액 55억원...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-20T01:02:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/108/0003496494"
-    },
-    {
-     "title": "[오피셜] 키움 지갑 열었다! FA 외야수 김호령 4년 총액 55억 원 계약 \"가...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-20T01:02:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/477/0000644463"
-    },
-    {
-     "title": "[오피셜] 키움, 4년 만에 외부 FA 영입...'외야 준척' 김호령과 4년 총액...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-20T01:01:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/241/0003547527"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1208,
-  "matched": 591,
-  "avgLeadMin": 933,
+  "flagged": 1206,
+  "matched": 589,
+  "avgLeadMin": 922,
   "recent": [
    {
     "keyword": "굿파트너 2",
