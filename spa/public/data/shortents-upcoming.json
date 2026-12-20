@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T15:18:55.286Z",
+ "builtAt": "2026-12-20T15:28:58.672Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 17,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "전국 대학 총학생회 총궐기",
+   "keyword": "총학 공동행동 23일 총궐기",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 30,
-   "recent20": 2,
-   "press": 25,
-   "firstArticleAt": "2026-12-20T13:49:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-20T13:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -29,16 +29,16 @@
      "link": "https://n.news.naver.com/mnews/article/079/0004222150?sid=102"
     },
     {
-     "title": "대학생들 23일 탄핵 반대 총궐기",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-20T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892371?sid=102"
+     "title": "총학 공동행동 \"조희대 탄핵은 정치보복\"...집회예고",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-20T14:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449550?sid=102"
     },
     {
-     "title": "전국대학 총학생회, 23일 국회까지 행진…조희대 대법원장 탄핵 규탄 집...",
-     "press": "kado.net",
-     "publishedAt": "2026-12-20T14:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000218116?sid=102"
+     "title": "“曺 탄핵은 정치보복”…23일 대학생 총궐기대회",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-20T14:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004694805?sid=102"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-20T14:03:00.000Z",
    "exclusive": false,
@@ -73,12 +73,76 @@
      "link": "https://n.news.naver.com/mnews/article/437/0000526502?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "당정 공공기관 이전 논의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-20T14:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "당정, 정년 연장 추진…이형일 경제부총리 단장 '상생고용추진단' 신설",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-20T15:16:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787815"
+    },
+    {
+     "title": "이 대통령 \"한은만 지방 이전 예외 안 돼\"…당정, 정년 연장 대비 '상생...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-20T14:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000526502?sid=100"
+    },
+    {
+     "title": "\"공공기관 지방이전 흔들림 없이\"...정년연장 대응기구 신설",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-20T14:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449540?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "한수원 개인정보 유출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-20T14:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'원전 자료 유출' 한수원, 또 뚫렸다…이번엔 임직원 1만7000명 정보 유출",
+     "press": "greened.kr",
+     "publishedAt": "2026-12-20T15:26:00.000Z",
+     "link": "https://www.greened.kr/news/articleView.html?idxno=358031"
+    },
+    {
+     "title": "[이슈+]한국수력원자력 외부 조달망 뚫렸다…임직원 1만6993명 정보 유출",
+     "press": "businessplus.kr",
+     "publishedAt": "2026-12-20T14:24:00.000Z",
+     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121767"
+    },
+    {
+     "title": "한수원 이어 산업인력공단도 뚫렸다…개인정보 9만 8000명 유출",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-20T14:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004694806?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1057,
-  "matched": 514,
+  "matched": 513,
   "avgLeadMin": 839,
   "recent": [
    {
