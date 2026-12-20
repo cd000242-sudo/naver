@@ -1,0 +1,45 @@
+.cr-stage {--spot:40,229,154;--lit:#92ffca;--night:#062c25;position:relative;isolation:isolate;overflow:hidden;
+    color:#fff;border-radius:26px;background:radial-gradient(ellipse 41% 109% at 74% 64%,rgba(var(--spot),.31),transparent 76%),
+        linear-gradient(110deg,#081a18 10%,var(--night) 69%,#091917);box-shadow:0 6px 21px #1928220c}
+.cr-stage[data-art=briefing] {--spot:74,159,255;--lit:#8feaff;--night:#082d61}
+.cr-stage[data-art=prompt] {--spot:176,109,255;--lit:#e3bcff;--night:#301859}
+.cr-stage[data-art=homefeed] {--spot:252,101,74;--lit:#ffbf91;--night:#571e2a}
+.cr-stage::before,.cr-stage::after {content:'';position:absolute;inset:0;pointer-events:none;z-index:-2}
+.cr-stage::before {background-image:radial-gradient(rgba(var(--spot),.42) .95px,transparent 1.2px);
+    background-size:19px 19px;mask-image:linear-gradient(95deg,transparent 24%,#0007 48%,#000 72%,#0004)}
+.cr-stage::after {background:linear-gradient(115deg,transparent 38%,rgba(var(--spot),.09) 52%,transparent 66%)}
+.cr-illustration {height:100%;width:53%;position:absolute;right:1%;top:0;pointer-events:none;z-index:-1;color:var(--lit);overflow:visible}
+.cr-chart {filter:drop-shadow(0 1px 9px #abff6373)}
+.cr-token {filter:drop-shadow(0 15px 15px #08140f6b)}
+.cr-object {filter:drop-shadow(0 17px 14px #040c1755)}
+.cr-copy {animation:cr-enter .45s ease-out both}
+.cr-object,.cr-illustration {animation:cr-enter .65s ease-out both}
+.cr-bar {animation:cr-grow .85s cubic-bezier(.22,.8,.23,1.12) both}
+.cr-trendline {stroke-dasharray:1;animation:cr-trace .82s .25s ease-out both}
+.cr-tip {animation:cr-pop .45s .86s ease-out both;transform-box:fill-box;transform-origin:center}
+.cr-token {animation:cr-lift 3.8s cubic-bezier(.2,.7,.3,1) both}
+.cr-study-actions [aria-pressed=true] svg {animation:cr-pop .33s ease-out;transform-origin:center}
+.cr-satellite {animation:cr-orbit 3.5s .1s ease-out both}
+.cr-glint {animation:cr-glow 1.65s ease-in-out 2}
+.cr-highlight {transform-box:fill-box;transform-origin:left;animation:cr-draw .9s .37s both}
+.cr-episode {animation:cr-enter .38s ease-out both}
+.cr-episode:nth-child(2) {animation-delay:.05s}
+.cr-episode:nth-child(3) {animation-delay:.1s}
+.cr-episode:nth-child(4) {animation-delay:.15s}
+@keyframes cr-enter {from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes cr-draw {from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes cr-grow {from{transform:scaleY(.02);opacity:.1}to{transform:scaleY(1);opacity:1}}
+@keyframes cr-trace {from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes cr-pop {from{opacity:0;transform:scale(.1)}60%{transform:scale(1.12)}to{opacity:1;transform:scale(1)}}
+@keyframes cr-lift {
+    0% {opacity:0;transform:translateY(55px) scale(.74) rotate(16deg)}
+    23% {opacity:1;transform:translateY(-12px) scale(1.04) rotate(-3deg)}
+    47%,100% {transform:none}
+    75% {transform:translateY(-11px) rotate(2deg)}
+}
+@keyframes cr-orbit {from{opacity:0;transform:translate(-16px,48px) rotate(-30deg)}30%,77%{opacity:1;transform:translateY(-13px) rotate(8deg)}55%,100%{transform:none}}
+@keyframes cr-glow {0%,100%{opacity:.84;transform:scale(.77)}48%{opacity:1;transform:scale(1.2) rotate(20deg)}}
+@media (prefers-reduced-motion: reduce){
+    .classroom *,.classroom *::after,.classroom *::before {animation:none!important;transition:none!important;scroll-behavior:auto!important}
+    .classroom .cr-thumb img {transform:none!important}
+}

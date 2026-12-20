@@ -54,6 +54,47 @@ test('무료 강의는 재생 전 플레이어를 불러오지 않고 회차 선
  const layout=readFileSync(new URL('../src/components/Layout.tsx',import.meta.url),'utf8');
  assert.match(layout,/musicOff[^;]*classroom/);
 });
+test('첫 화면에서 12편을 탐색하며 각 과정의 모션 표지와 강의별 학습 목표를 제공한다',()=>{
+ const seen=new Set();
+ for(const course of courses){
+  const html=page('/classroom?lesson='+course.lessons[0].id);
+  assert.equal((html.match(/class="cr-episode"/g)||[]).length,12);
+  assert.equal((html.match(/class="cr-episode" aria-current="true"/g)||[]).length,1);
+  assert.ok(html.includes('data-art="'+course.id+'"'));
+  assert.match(html,/<svg class="cr-illustration" aria-hidden="true"/);
+  assert.ok(html.includes('aria-label="다음 과정"'));
+  assert.ok(html.includes('id="course-list"'));
+  for(const lesson of course.lessons){
+   assert.ok(lesson.goal.length>12 && !seen.has(lesson.goal));
+   seen.add(lesson.goal);
+   assert.equal(lesson.cover.join(' '),lesson.title);
+   assert.ok(html.includes('aria-label="'+course.title+' '+(course.lessons.indexOf(lesson)+1)+'화 '+lesson.title));
+  }
+ }
+ const html=page('/classroom?lesson=JUpbRmpFUWA');
+ assert.ok(html.includes(lessons[6].goal));
+ assert.ok(html.includes(lessons[6].practice));
+ assert.match(html,/프롬프트 2화 재생/);
+ assert.ok(html.includes(timeLabel(lessons[6].seconds)));
+ const motion=readFileSync(new URL('../src/pages/ClassroomMotion.css',import.meta.url),'utf8');
+ assert.match(motion,/@keyframes cr-/);
+ assert.match(motion,/prefers-reduced-motion:\s*reduce/);
+ assert.doesNotMatch(motion,/\binfinite\b/);
+});
+test('강의실 재방문 시 미수강 강의를 추천하고 직접 선택한 링크를 우선한다',()=>{
+ const old=globalThis.localStorage;
+ try{
+  globalThis.localStorage={getItem:key=>key==='leaderspro.classroom.done.v1'?JSON.stringify(ids.slice(0,3)):null};
+  assert.ok(page('/classroom').includes(lessons[3].goal));
+  assert.ok(page('/classroom?lesson='+ids[1]).includes(lessons[1].goal));
+  assert.ok(page('/classroom?course=homefeed').includes(lessons[8].goal));
+  globalThis.localStorage={getItem:()=>JSON.stringify(ids)};
+  assert.ok(page('/classroom').includes('다시 보기'));
+ }finally{
+  if(old)globalThis.localStorage=old;
+  else delete globalThis.localStorage;
+ }
+});
 test('Google Flow 영상 제작은 웹 강의실과 워커 소개에 노출하지 않는다',()=>{
  const StudioTour=createLoader()('../../src/components/products/StudioTour.tsx').StudioTour;
  const studio=renderToStaticMarkup(React.createElement(StudioTour));

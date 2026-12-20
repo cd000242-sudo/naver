@@ -1,14 +1,19 @@
 import {useEffect,useRef,useState} from 'react';
 import {Link,useLocation,useNavigate} from 'react-router-dom';
 import {courses,lessons,locate,readProgress,timeLabel,videoSource,type Lesson,type Selection} from '../lib/classroom.mjs';
+import {ClassroomArt} from './ClassroomArt';
+import './ClassroomMotion.css';
 import './ClassroomPage.css';
 
 const progressKey='leaderspro.classroom.done.v1';
 const tabs=[['free','무료 강의'],['paid','유료 강의'],['ebooks','전자책']] as const;
 const shapes={
-    play:'M8 5v14l11-7Z',next:'M4 12h16m-7-7 7 7-7 7',down:'m6 9 6 6 6-6',
+    play:'M8 5v14l11-7Z',next:'M4 12h16m-7-7 7 7-7 7',
     link:'M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2 M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2',
     external:'M7 17 18 6M7 6h11v11',check:'m5 12 4 4 10-10',
+    left:'m15 5-7 7 7 7',right:'m9 5 7 7-7 7',close:'M6 6l12 12M18 6 6 18',
+    clock:'M12 7v5l3 2M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0',
+    layers:'M2 7 12 2l10 5-10 5Zm0 5 10 5 10-5M2 17l10 5 10-5',
     pencil:'m4 16 12-12 4 4-12 12H4Zm9-9 4 4M4 20h16',
     book:'M12 6q-4-3-10-1v14q5-2 10 1 5-3 10-1V5q-6-2-10 1Zm0 0v14',
     course:'m2 9 10-5 10 5-10 5Zm4 3v5q6 5 12 0v-5m4-3v7',
@@ -29,39 +34,6 @@ function Poster({lesson,small=false}:{lesson:Lesson;small?:boolean}){
 }
 type Pick=(lesson:Lesson)=>void;
 type ListProps={selection:Selection;done:string[];pick:Pick};
-function Curriculum({selection,done,pick}:ListProps){
-    const [expanded,setExpanded]=useState(selection.course.id);
-    useEffect(()=>{setExpanded(selection.course.id);},[selection.lesson.id,selection.course.id]);
-    return <aside className="cr-index" id="course-list" tabIndex={-1} aria-label="과정별 무료 강의">
-        <div className="cr-meter">
-            <div><h2>강의 목록</h2><span aria-live="polite"><b>{done.length}</b> / {lessons.length}편 완료</span></div>
-            <progress aria-label="전체 무료 강의 수강 완료" max={lessons.length} value={done.length}/>
-        </div>
-        {courses.map((course,i)=>{
-            const open=expanded===course.id;
-            return <div key={course.id} className="cr-group">
-                <h3><button type="button" className="cr-course" aria-expanded={open} aria-controls={'cr-'+course.id}
-                    onClick={()=>setExpanded(open?'':course.id)}>
-                    <span>{String(i+1).padStart(2,'0')}</span>{course.title}
-                    <small>{course.lessons.length}편</small><Icon name="down"/>
-                </button></h3>
-                <div hidden={!open} id={'cr-'+course.id}>
-                    {course.lessons.map((lesson,n)=>{
-                        const selected=selection.lesson.id===lesson.id;
-                        const completed=done.includes(lesson.id);
-                        return <button key={lesson.id} type="button" onClick={()=>pick(lesson)}
-                            className="cr-episode" aria-current={selected?'true':undefined}
-                            aria-label={course.title+' '+(n+1)+'화 '+lesson.title+(completed?' · 수강 완료':'')+' 재생'}>
-                            <span data-done={completed}>{completed?<Icon name="check"/>:selected?<Icon name="play"/>:(n+1)+'화'}</span>
-                            <span>{lesson.title}</span><small>{timeLabel(lesson.seconds)}</small>
-                        </button>;
-                    })}
-                    {course.planned===5&&<p className="cr-soon">4·5화 공개 예정 <span>총 5화 구성</span></p>}
-                </div>
-            </div>;
-        })}
-    </aside>;
-}
 function Share({id}:{id:string}){
     const [status,setStatus]=useState<'ready'|'ok'|'manual'>('ready');
     const url='https://leaderspro.kr/classroom?lesson='+id;
@@ -79,81 +51,182 @@ function Share({id}:{id:string}){
         {status==='manual'&&<input readOnly aria-label="강의 링크 직접 복사" value={url} autoFocus onFocus={e=>e.target.select()}/>}
     </div>;
 }
-function Player({selection,playing,start}:{selection:Selection;playing:boolean;start:()=>void}){
-    const {lesson,course,number}=selection;
-    const screen=useRef<HTMLDivElement>(null);
-    const name=course.title+' '+number+'화';
+function Resources({lesson}:{lesson:Lesson}){
+    return <div className="cr-links">
+        <a href={'https://www.youtube.com/watch?v='+lesson.id} target="_blank" rel="noopener noreferrer">YouTube에서 보기<Icon name="external"/></a>
+        <Share key={lesson.id} id={lesson.id}/>
+    </div>;
+}
+
+function Progress({count}:{count:number}){
+    return <div className="cr-progress" aria-live="polite">
+        <svg width="29" height="29" viewBox="0 0 32 32" fill="none" strokeWidth="4" aria-hidden="true">
+            <circle cx="16" cy="16" r="13" stroke="#dfe6df"/>
+            <circle cx="16" cy="16" r="13" stroke="currentColor" strokeLinecap="round" pathLength="100"
+                strokeDasharray={100*count/lessons.length+' 100'} transform="rotate(-90 16 16)"/>
+        </svg>
+        <span>수강 완료</span><strong>{count}</strong> / {lessons.length}편
+    </div>;
+}
+
+function Feature({selection,done,pick,browse}:ListProps & {browse:(id:string)=>void}){
+    const {course,lesson,number}=selection;
+    const index=courses.indexOf(course);
+    const turn=(step:number)=>browse(courses[(index+step+courses.length)%courses.length].id);
+    const again=done.includes(lesson.id);
+    return <section className="cr-stage" aria-label="추천 강의" data-art={course.id}>
+        <ClassroomArt key={course.id} course={course.id}/>
+        <div className="cr-copy" key={lesson.id} aria-live="polite">
+            <div className="cr-kicker"><span><Icon name="layers"/>{course.title}</span><i/>{number}화</div>
+            <h2 className={lesson.cover.some(line=>line.length>13)?'cr-long':''}>
+                {lesson.cover[0]} <em>{lesson.cover[1]}</em>
+            </h2>
+            <p>{lesson.goal}</p>
+            <div className="cr-hero-actions">
+                <button type="button" onClick={()=>pick(lesson)}
+                    aria-label={(again?'다시 보기':'무료 강의 시작하기')+' · '+course.title+' '+number+'화 재생'}>
+                    <Icon name="play"/>{again?'다시 보기':'무료 강의 시작하기'}
+                </button>
+                <span><Icon name="clock"/>{timeLabel(lesson.seconds)}</span>
+            </div>
+        </div>
+        <div className="cr-pager">
+            <span aria-label={courses.length+'개 과정 중 '+(index+1)+'번째'}><b>0{index+1}</b> / 0{courses.length}</span>
+            <button type="button" onClick={()=>turn(-1)} aria-label="이전 과정"><Icon name="left"/></button>
+            <button type="button" onClick={()=>turn(1)} aria-label="다음 과정"><Icon name="right"/></button>
+        </div>
+    </section>;
+}
+
+function Watch({selection,done,pick,close,complete,saved}:ListProps & {close:()=>void;complete:()=>void;saved:boolean}){
+    const {lesson,course,number,next}=selection;
+    const player=useRef<HTMLDivElement>(null);
+    const completed=done.includes(lesson.id);
     const src=videoSource(lesson.id);
     useEffect(()=>{
-        if(!playing)return;
-        screen.current?.focus({preventScroll:true});
-        screen.current?.scrollIntoView({block:'nearest'});
-    },[playing,lesson.id]);
-    return <>
-        <div className="cr-screen" ref={screen} tabIndex={-1} role="region" aria-label={name+' 동영상'}>
-            {playing&&src?<iframe src={src} key={lesson.id} title={name+' · '+lesson.title}
+        player.current?.focus({preventScroll:true});
+        player.current?.scrollIntoView({block:'nearest'});
+    },[lesson.id]);
+    return <section className="cr-watch" aria-label="강의 시청">
+        <div className="cr-screen" ref={player} tabIndex={-1}>
+            {src&&<iframe src={src} key={lesson.id} title={course.title+' '+number+'화 · '+lesson.title}
                 allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen
-                referrerPolicy="strict-origin-when-cross-origin"/>:
-                <button className="cr-poster" type="button" onClick={start} aria-label={name+' 재생'}>
-                    <Poster key={lesson.id} lesson={lesson}/>
-                    <span><Icon name="play"/>강의 재생</span><small>{timeLabel(lesson.seconds)}</small>
-                </button>}
+                referrerPolicy="strict-origin-when-cross-origin"/>}
         </div>
-        <div className="cr-video-meta">
-            <strong>{course.title} <i/> {number}화</strong>
-            <a href={'https://www.youtube.com/watch?v='+lesson.id} target="_blank" rel="noopener noreferrer">YouTube에서 보기<Icon name="external"/></a>
-            <Share key={lesson.id} id={lesson.id}/>
+        <div className="cr-study">
+            <div className="cr-study-head">
+                <b>{course.title} · {number}화</b>
+                <button type="button" onClick={close}><Icon name="close"/>시청 닫기</button>
+            </div>
+            <h2 aria-live="polite">{lesson.title}</h2>
+            <Resources lesson={lesson}/>
+            <div className="cr-practice"><b><Icon name="pencil"/>오늘의 실습</b><p>{lesson.practice}</p></div>
+            <div className="cr-study-actions">
+                <button type="button" aria-pressed={completed} onClick={complete}><Icon name="check"/>수강 완료</button>
+                {next&&<button type="button" onClick={()=>pick(next)} title={next.title}>다음 강의<Icon name="next"/></button>}
+            </div>
+            <small role="status">
+                {!saved?'저장할 수 없어 현재 화면에만 표시됩니다.':
+                    completed&&next?<span className="cr-next-title">다음은 ‘{next.title}’입니다.</span>:
+                    '수강 기록은 이 브라우저에 저장됩니다.'}
+            </small>
         </div>
-        <h2 className="cr-lesson-name" aria-live="polite">{lesson.title}</h2>
-    </>;
+    </section>;
 }
-function Classes({selection}:{selection:Selection}){
+
+function Catalog({selection,done,pick,playing,filter,choose}:ListProps & {playing:boolean;filter:string;choose:(value:string)=>void}){
+    const groups=filter?courses.filter(c=>c.id===filter):courses;
+    return <section className="cr-catalog" id="course-list" aria-label="강의 목록" tabIndex={-1}>
+        <div className="cr-tools">
+            <div className="cr-filters" role="group" aria-label="과정 선택">
+                {[{id:'',title:'전체'},...courses].map(c=><button type="button" key={c.id}
+                    aria-pressed={filter===c.id} aria-label={c.title} onClick={()=>choose(c.id)}>
+                    {c.id==='basic'?<><span>블로그 </span>기초</>:c.id==='briefing'?<>AI 브리핑<span> 인용</span></>:c.title}
+                </button>)}
+            </div>
+            <span aria-live="polite">총 <b>{groups.flatMap(c=>c.lessons).length}</b>편</span>
+        </div>
+        <div className="cr-grid" key={filter}>
+            {groups.map(course=>course.lessons.map((lesson,n)=>{
+                const selected=lesson.id===selection.lesson.id;
+                const completed=done.includes(lesson.id);
+                return <button key={lesson.id} type="button" onClick={()=>pick(lesson)}
+                    className="cr-episode" aria-current={selected?'true':undefined}
+                    aria-label={course.title+' '+(n+1)+'화 '+lesson.title+(completed?' · 수강 완료':'')+' 재생'}>
+                    <span className="cr-thumb">
+                        <Poster lesson={lesson} small={!selected}/>
+                        <span className="cr-preview"><Icon name="play"/></span>
+                        {completed&&<span className="cr-done"><Icon name="check"/>완료</span>}
+                        <small>{timeLabel(lesson.seconds)}</small>
+                    </span>
+                    <span className="cr-caption" data-course={course.id}>
+                        {playing&&selected?<span className="cr-watching"><Icon name="play"/>시청 중</span>:course.title}
+                        <i/>{n+1}화
+                    </span>
+                    <strong>{lesson.title}</strong>
+                </button>;
+            }))}
+        </div>
+        {groups.some(c=>c.planned===5)&&<p className="cr-soon">블로그 기초 과정은 총 5화 구성입니다. <b>4·5화 공개 예정</b></p>}
+    </section>;
+}
+
+function Classes({selection,done,setDone}:{
+    selection:Selection;done:string[];setDone:(value:string[])=>void;
+}){
     const navigate=useNavigate();
-    const {lesson,course,next}=selection;
-    const [playing,setPlaying]=useState('');
-    const [done,setDone]=useState<string[]>(()=>{
-        try{return readProgress(localStorage.getItem(progressKey));}catch{return [];}
-    });
+    const {lesson,course}=selection;
+    const [playingId,setPlaying]=useState('');
+    const [filter,setFilter]=useState('');
     const [saved,setSaved]=useState(true);
-    const completed=done.includes(lesson.id);
-    const current=useRef<HTMLDivElement>(null);
-    const pick=(item:Lesson)=>{
+    const playing=playingId===lesson.id;
+    const stage=useRef<HTMLDivElement>(null);
+    useEffect(()=>{
+        if(!playing){
+            setPlaying('');
+            setFilter(value=>value===course.id?value:'');
+        }
+    },[playing,course.id]);
+    function pick(item:Lesson){
+        if(filter&&!courses.find(c=>c.id===filter)?.lessons.includes(item))setFilter('');
         if(item.id!==lesson.id)navigate('/classroom?lesson='+item.id);
-        else if(playing===item.id){
-            const player=current.current?.querySelector<HTMLDivElement>('.cr-screen');
-            player?.focus({preventScroll:true});
-            player?.scrollIntoView({block:'nearest'});
+        else if(playing){
+            const screen=stage.current?.querySelector<HTMLDivElement>('.cr-screen');
+            screen?.focus({preventScroll:true});
+            screen?.scrollIntoView({block:'nearest'});
         }
         setPlaying(item.id);
-    };
+    }
+    function browse(id:string){
+        setPlaying('');
+        setFilter('');
+        navigate('/classroom?course='+id);
+    }
+    function choose(id:string){
+        setFilter(id);
+        if(id&&!playing&&course.id!==id)navigate('/classroom?course='+id);
+    }
+    function close(){
+        setPlaying('');
+        requestAnimationFrame(()=>stage.current?.querySelector<HTMLButtonElement>('.cr-hero-actions button')?.focus({preventScroll:true}));
+    }
     function complete(){
-        const result=completed?done.filter(id=>id!==lesson.id):[...done,lesson.id];
+        const result=done.includes(lesson.id)?done.filter(id=>id!==lesson.id):[...done,lesson.id];
         setDone(result);
         try{localStorage.setItem(progressKey,JSON.stringify(result));setSaved(true);}
         catch{setSaved(false);}
     }
+    const shared={selection,done,pick};
     return <>
-        <div className="cr-view">
-            <div className="cr-player" ref={current}>
-                <Player selection={selection} playing={playing===lesson.id} start={()=>setPlaying(lesson.id)}/>
-                <div className="cr-practice"><b><Icon name="pencil"/>오늘의 실습</b><p>{lesson.practice}</p></div>
-                <div className="cr-complete">
-                    <button type="button" aria-pressed={completed} onClick={complete}><Icon name="check"/>수강 완료</button>
-                    <small role="status">{saved?'이 브라우저에 기록됩니다.':'저장할 수 없어 현재 화면에만 표시됩니다.'}</small>
-                    {next&&<button type="button" onClick={()=>pick(next)} title={next.title}>다음 강의<Icon name="next"/></button>}
-                </div>
-            </div>
-            <Curriculum selection={selection} done={done} pick={pick}/>
+        <div ref={stage}>
+            {playing?<Watch {...shared} close={close} saved={saved} complete={complete}/>:<Feature {...shared} browse={browse}/>}
         </div>
-        <section className="cr-related" aria-label="다른 무료 강의">
-            <h2>다른 과정 둘러보기</h2>
-            <div>{courses.filter(c=>c!==course).map(c=><button type="button" key={c.id}
-                onClick={()=>pick(c.lessons[0])} aria-label={c.title+' 1화 재생'}>
-                <span className="cr-thumb"><Poster small lesson={c.lessons[0]}/><small>{timeLabel(c.lessons[0].seconds)}</small></span>
-                <strong>{c.title}<span>{c.lessons.length}편</span></strong>
-                {c.lessons[0].title}
-            </button>)}</div>
-        </section>
+        <Catalog {...shared} filter={filter} choose={choose} playing={playing}/>
+        {!playing&&<section className="cr-exercise" aria-label="추천 강의 실습">
+            <div><b><Icon name="pencil"/>{course.title} {selection.number}화 실습</b>
+                <p>{lesson.practice}</p></div>
+            <Resources lesson={lesson}/>
+        </section>}
     </>;
 }
 function ComingSoon({paid}:{paid:boolean}){
@@ -166,7 +239,12 @@ function ComingSoon({paid}:{paid:boolean}){
 }
 export default function ClassroomPage(){
     const {search}=useLocation();
-    const selection=locate(search);
+    const [done,setDone]=useState<string[]>(()=>{
+        try{return readProgress(localStorage.getItem(progressKey));}catch{return [];}
+    });
+    // Freeze the landing recommendation so marking a lesson done never interrupts its player.
+    const [firstUnfinished]=useState(()=>lessons.find(l=>!done.includes(l.id))?.id);
+    const selection=locate(search||(!firstUnfinished?'':'?lesson='+firstUnfinished));
     const {tab}=selection;
     useEffect(()=>{
         const old=document.title;
@@ -180,9 +258,9 @@ export default function ClassroomPage(){
                 <Link key={id} aria-current={tab===id?'page':undefined} to={id==='free'?'/classroom':'/classroom?tab='+id}>
                     {label}{id==='free'&&<span>{lessons.length}</span>}
                 </Link>)}
-                {tab==='free'&&<a className="cr-jump" href="#course-list">목록<Icon name="down"/></a>}
             </nav>
+            {tab==='free'&&<Progress count={done.length}/>}
         </header>
-        {tab==='free'?<Classes selection={selection}/>:<ComingSoon paid={tab==='paid'}/>}
+        {tab==='free'?<Classes selection={selection} done={done} setDone={setDone}/>:<ComingSoon paid={tab==='paid'}/>}
     </div>;
 }
