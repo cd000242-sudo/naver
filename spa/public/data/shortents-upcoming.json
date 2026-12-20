@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T04:16:21.363Z",
+ "builtAt": "2026-12-20T04:26:29.648Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 17,
+ "measured": 19,
  "candidates": [
   {
    "keyword": "비대면진료 시행",
    "sources": [
     "daum"
    ],
-   "articles90": 50,
-   "recent20": 5,
-   "press": 40,
+   "articles90": 51,
+   "recent20": 3,
+   "press": 41,
    "firstArticleAt": "2026-12-20T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "24일부터 비대면 진료 정식 시행…초진 처방 7일, 30일분은 연 1회",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-20T04:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002739425?sid=102"
+    },
     {
      "title": "초진 비대면진료 처방일수 제한...의사단체 \"안전장치 더 필요\"",
      "press": "ytn.co.kr",
@@ -33,12 +39,38 @@
      "press": "ngonews.kr",
      "publishedAt": "2026-12-20T04:08:00.000Z",
      "link": "https://www.ngonews.kr/news/articleView.html?idxno=246589"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 조희대 탄핵",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 50,
+   "recent20": 9,
+   "press": 40,
+   "firstArticleAt": "2026-12-20T02:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김민석 \"曺 대법원장 탄핵은 민주주의 성장통…대학생들과 대화 위해 접...",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-20T04:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005457798?sid=100"
     },
     {
-     "title": "비대면 진료 24일 정식 시행…초진 처방 7일·연 1회 최대 30일",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-20T04:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411825?sid=102"
+     "title": "김민석 \"탄핵은 민주주의 성장통…대학생 의견 경청\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-20T04:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938123?sid=100"
+    },
+    {
+     "title": "김민석 \"탄핵 소추 둘러싼 대학생 의견 지켜보고 있다\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-20T04:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983441?sid=100"
     }
    ]
   },
@@ -49,7 +81,7 @@
     "nate"
    ],
    "articles90": 26,
-   "recent20": 3,
+   "recent20": 2,
    "press": 22,
    "firstArticleAt": "2026-12-20T03:00:00.000Z",
    "exclusive": false,
@@ -76,17 +108,23 @@
    ]
   },
   {
-   "keyword": "대법원장 탄핵 규탄 시위",
+   "keyword": "대법원장 탄핵 반대 시위",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 11,
    "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-20T02:49:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-20T02:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김민석 \"탄핵은 민주주의 성장통…대학생 의견 경청\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-20T04:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938123?sid=100"
+    },
     {
      "title": "오세훈 “대법원 장악 저지해야”…이 대통령에 탄핵 반대 촉구",
      "press": "news.kbs.co.kr",
@@ -98,12 +136,6 @@
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-20T04:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005858725?sid=100"
-    },
-    {
-     "title": "오세훈 \"사법부 무너지면 일권국가\"...이 대통령, 탄핵 반대 입장 밝혀...",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-20T03:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449412?sid=100"
     }
    ]
   },
@@ -113,12 +145,18 @@
     "google"
    ],
    "articles90": 9,
-   "recent20": 3,
+   "recent20": 2,
    "press": 9,
-   "firstArticleAt": "2026-12-20T02:56:00.000Z",
+   "firstArticleAt": "2026-12-20T03:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "여당, 지방이전 반발 한국은행 연일 비판",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-20T04:18:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044699"
+    },
     {
      "title": "이 대통령 \"한국은행, 지방에서도 독립적 업무 수행 가능\"",
      "press": "ikbc.co.kr",
@@ -130,12 +168,6 @@
      "press": "bizhankook.com",
      "publishedAt": "2026-12-20T04:00:00.000Z",
      "link": "https://bizhankook.com/articles/bok-relocation-controversy-escalates.html"
-    },
-    {
-     "title": "李대통령 \"한국은행이 대구나 세종서 독립적 업무 안 되는 건 아냐\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-20T03:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222091?sid=100"
     }
    ]
   },
@@ -174,7 +206,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1178,
+  "flagged": 1179,
   "matched": 573,
   "avgLeadMin": 861,
   "recent": [
