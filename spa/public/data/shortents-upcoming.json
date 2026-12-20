@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T04:05:56.271Z",
+ "builtAt": "2026-12-20T04:16:21.363Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 11,
+ "measured": 17,
  "candidates": [
   {
-   "keyword": "비대면진료 제도 시행",
+   "keyword": "비대면진료 시행",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 46,
-   "recent20": 6,
-   "press": 35,
+   "articles90": 50,
+   "recent20": 5,
+   "press": 40,
    "firstArticleAt": "2026-12-20T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "원격의료산업협의회, 비대면진료 처방일수 규제 타당성 재검토 촉구",
-     "press": "whosaeng.com",
-     "publishedAt": "2026-12-20T04:02:00.000Z",
-     "link": "http://www.whosaeng.com/sub_read.html?uid=176348&section=sc2"
+     "title": "초진 비대면진료 처방일수 제한...의사단체 \"안전장치 더 필요\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-20T04:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449418?sid=102"
     },
     {
-     "title": "초진 처방 7일 제한, 약 배송 일부만…24일 시행[비대면진료 시대①]",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T04:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014394735?sid=102"
+     "title": "비대면 진료 24일 정식 시행…\"초진 처방 7일·연 1회 최대 30일\"",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-20T04:08:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246589"
     },
     {
-     "title": "비대면진료 의료인별 상한 삭제…24일 제도화 앞두고 완화",
-     "press": "docdocdoc.co.kr",
-     "publishedAt": "2026-12-20T03:56:00.000Z",
-     "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045622"
+     "title": "비대면 진료 24일 정식 시행…초진 처방 7일·연 1회 최대 30일",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-20T04:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411825?sid=102"
     }
    ]
   },
@@ -48,30 +48,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 1,
-   "press": 20,
+   "articles90": 26,
+   "recent20": 3,
+   "press": 22,
    "firstArticleAt": "2026-12-20T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "개인회생·파산 부채증명서 5000원에 한 번에 발급",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-20T04:10:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261220500319"
+    },
+    {
+     "title": "내일부터 5000원이면 개인회생·파산 ‘부채증명서’ 한 번에 발급",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-20T04:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001212817?sid=101"
+    },
+    {
      "title": "내일부터 개인회생·파산 부채증명서, 한 번에 뗀다",
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-20T04:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004222093?sid=101"
-    },
-    {
-     "title": "신용회복위원회, 개인회생·파산 서류 부담 줄인다… 통합 부채증명서 ...",
-     "press": "s-journal.co.kr",
-     "publishedAt": "2026-12-20T03:14:00.000Z",
-     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46544"
-    },
-    {
-     "title": "개인회생·파산 부채증빙 부담 던다…통합 부채증명서 발급 개시",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-20T03:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428191?sid=101"
     }
    ]
   },
@@ -80,30 +80,94 @@
    "sources": [
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 1,
+   "articles90": 15,
+   "recent20": 2,
    "press": 12,
-   "firstArticleAt": "2026-12-20T02:38:00.000Z",
+   "firstArticleAt": "2026-12-20T02:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "오세훈 “대법원 장악 저지해야”…이 대통령에 탄핵 반대 촉구",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-20T04:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012316810?sid=102"
+    },
+    {
+     "title": "오세훈 \"조희대 탄핵은 사법부 장악 시도…李 대통령 입장 밝혀야\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-20T04:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858725?sid=100"
+    },
     {
      "title": "오세훈 \"사법부 무너지면 일권국가\"...이 대통령, 탄핵 반대 입장 밝혀...",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-20T03:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002449412?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "한국은행",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-20T02:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이 대통령 \"한국은행, 지방에서도 독립적 업무 수행 가능\"",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-20T04:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124005?sid=100"
     },
     {
-     "title": "필버 대결 예고에 '曺탄핵' 여론전 격화…연말 '강 대 강' 대치(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-20T03:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016509681?sid=100"
+     "title": "한국은행 지방 이전 갈등 확산…한은 내부 반발에 정치권 공방까지",
+     "press": "bizhankook.com",
+     "publishedAt": "2026-12-20T04:00:00.000Z",
+     "link": "https://bizhankook.com/articles/bok-relocation-controversy-escalates.html"
     },
     {
-     "title": "[포토] 굳은 표정으로 1인 시위 피켓 바라보는 오세훈 시장",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-20T03:32:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008129"
+     "title": "李대통령 \"한국은행이 대구나 세종서 독립적 업무 안 되는 건 아냐\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-20T03:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222091?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "에너지",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-20T03:02:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "현대건설, 남태평양 초대형 에너지 사업 수주",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-20T03:34:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261220500248"
+    },
+    {
+     "title": "대구 동구, 감사·에너지 정책 잇단 성과···행정 역량 입증",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-20T03:20:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=546745"
+    },
+    {
+     "title": "SNT에너지 648억 원 규모 배열회수보일러 사업 수주",
+     "press": "idomin.com",
+     "publishedAt": "2026-12-20T03:10:00.000Z",
+     "link": "https://www.idomin.com/news/articleView.html?idxno=2022642"
     }
    ]
   }
@@ -111,8 +175,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1178,
-  "matched": 574,
-  "avgLeadMin": 860,
+  "matched": 573,
+  "avgLeadMin": 861,
   "recent": [
    {
     "keyword": "김윤식 팬미팅 소동 발생",
