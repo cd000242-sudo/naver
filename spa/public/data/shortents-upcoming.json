@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T20:05:50.360Z",
+ "builtAt": "2026-12-20T20:15:53.985Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "트럼프 부정선거 보고서",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-20T18:44:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-20T18:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -39,6 +39,38 @@
      "press": "jemin.com",
      "publishedAt": "2026-12-20T19:48:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=853778"
+    }
+   ]
+  },
+  {
+   "keyword": "비대면 진료 정식 시행",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-20T19:33:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "초진 비대면 진료, 거주지 시·도 의원만 가능… 약처방은 7일",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-20T20:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003710633?sid=102"
+    },
+    {
+     "title": "모두가 불만…'보이콧 불사' 예고 속 불안한 출발[비대면진료 시대⑥]",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014395283?sid=102"
+    },
+    {
+     "title": "비대면 진료, 초진도 年1회 30일분 약 처방 가능",
+     "press": "donga.com",
+     "publishedAt": "2026-12-20T19:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771178?sid=102"
     }
    ]
   },
@@ -73,45 +105,13 @@
      "link": "https://n.news.naver.com/mnews/article/020/0003771201?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "비대면 진료 정식 시행",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-20T18:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "모두가 불만…'보이콧 불사' 예고 속 불안한 출발[비대면진료 시대⑥]",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014395283?sid=102"
-    },
-    {
-     "title": "비대면 진료, 초진도 年1회 30일분 약 처방 가능",
-     "press": "donga.com",
-     "publishedAt": "2026-12-20T19:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771178?sid=102"
-    },
-    {
-     "title": "비대면진료 24일 정식 시행… 초진 처방 7일·연 1회 최대 30일",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-20T18:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005457893?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1062,
-  "matched": 510,
-  "avgLeadMin": 842,
+  "flagged": 1061,
+  "matched": 509,
+  "avgLeadMin": 838,
   "recent": [
    {
     "keyword": "남경주 논란 송승환 유튜브 종영",
