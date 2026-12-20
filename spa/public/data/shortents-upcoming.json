@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T15:59:09.868Z",
+ "builtAt": "2026-12-20T16:09:13.949Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -9,40 +9,7 @@
   "minPress": 2
  },
  "measured": 10,
- "candidates": [
-  {
-   "keyword": "총학 23일 탄핵 반대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-20T14:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대학 총학 연합 “23일 탄핵규탄 총궐기 행진”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-20T15:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016547?sid=102"
-    },
-    {
-     "title": "“성장통 아닌 민주주의 자해”…전국 총학 공동행동, 23일 국회 향해 행...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-20T15:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184509?sid=102"
-    },
-    {
-     "title": "전국대학 총학 공동행동 \"曺 탄핵 규탄\"…23일 국회 행진",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-20T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222150?sid=102"
-    }
-   ]
-  }
- ],
+ "candidates": [],
  "hitRate": {
   "days": 7,
   "flagged": 1059,
