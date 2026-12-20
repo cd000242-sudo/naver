@@ -6,7 +6,7 @@ export function splitNoticeLead<T extends { id: string; pinned?: boolean; delive
     sort: string | undefined;
     posts: readonly T[] | null | undefined;
 }): { lead: T | null; rest: T[] };
-export type NoticeBodyDetail = { body: string; format: '' | 'rich' };
+export type NoticeBodyDetail = { body: string; format: '' | 'rich'; attachments?: import('./noticeFiles.mjs').NoticeFile[] };
 export function bodyFromReply(reply: unknown): NoticeBodyDetail | null;
 export function createNoticeBodyStore(fetchPost: (id: string) => Promise<unknown> | unknown): {
     peek(id: string): NoticeBodyDetail | null;

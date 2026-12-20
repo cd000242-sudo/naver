@@ -76,6 +76,7 @@ function PostRow({ post, pinned, boardId, boards, sort, now, moderator, avatars,
             </span>
             <span className={`cm-row-title${qna ? ' is-qna' : ''}`}>
                 {post.notice ? <NoticeBadge kind={post.noticeBadge} /> : null}
+                {post.notice && post.attachments?.length ? <span className="cm-pic-mark">첨부 {post.attachments.length}개</span> : null}
                 {moderator && post.hidden ? <span className="lp-state lp-state-wait">숨김</span> : null}
                 {moderator && post.openReports > 0 ? <span className="lp-state lp-state-report">신고 {post.openReports}</span> : null}
                 <QnaChip post={post} />

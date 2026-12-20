@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { isNoticeModalSuppressed, suppressNoticeModalToday } from '../lib/noticeAlerts';
 import { useNoticeAlerts } from '../lib/useNoticeAlerts';
+import NoticeAttachments from './NoticeAttachments';
 
 /**
  * 홈 공지 모달.
@@ -90,6 +91,7 @@ function NoticeModal() {
                     whiteSpace: 'pre-wrap', wordBreak: 'break-word',
                 }}>
                     {notice.body || notice.summary}
+                    <NoticeAttachments files={notice.attachments} />
                 </div>
 
                 {total > 1 && index < total - 1 && (

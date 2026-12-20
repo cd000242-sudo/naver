@@ -3,6 +3,7 @@ import { isNoticeModalSuppressed, suppressNoticeModalToday } from '../lib/notice
 import { useNoticeAlerts } from '../lib/useNoticeAlerts';
 import { light, lightRadius, motion, type } from '../styles/tokens';
 import { ShellIcon } from './ShellIcons';
+import NoticeAttachments from './NoticeAttachments';
 
 /**
  * Home notice bar: one thin strip right under the fixed top menu (replaces the full-screen NoticeModal).
@@ -204,6 +205,7 @@ function NoticeBar() {
                                 }}
                             >
                                 {notice.body || notice.summary}
+                                <NoticeAttachments files={notice.attachments} />
                             </div>
                             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 16 }}>
                                 {total > 1 && (

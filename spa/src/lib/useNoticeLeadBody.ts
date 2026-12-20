@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import { boardApi } from './communityApi';
-import { createNoticeBodyStore } from './communityNoticeLead.mjs';
+import { createNoticeBodyStore, type NoticeBodyDetail } from './communityNoticeLead.mjs';
 
-export type NoticeBody = { body: string; format: '' | 'rich' };
+export type NoticeBody = NoticeBodyDetail;
 
 /** One store for the page: a post read is made once per id, whoever draws the card. */
 export const noticeBodyStore = createNoticeBodyStore((id: string) => boardApi.post(id));

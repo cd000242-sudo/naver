@@ -1,0 +1,9 @@
+#home-notice-editor-form .notice-uploads {border:1px solid var(--border,#8885);border-radius:12px;margin:14px 0 18px;padding:16px;min-width:0}
+.notice-uploads legend {padding:0 6px;font-weight:700;font-size:15px}
+.notice-uploads p {font-size:13px;line-height:1.65;margin:0 0 10px;color:var(--text-secondary)}
+#home-notice-editor-form #notice-upload {width:100%;max-width:100%;font-size:14px;cursor:pointer;padding:6px;background:none;border:0}
+#notice-upload::file-selector-button,#notice-files button {border:1px solid #91a49970;border-radius:8px;padding:9px 14px;font:inherit;font-weight:670;cursor:pointer}
+#notice-upload::file-selector-button {margin-right:11px;background:#ffda68;color:#171e19}
+#notice-files>div {display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:1px solid #8884;font-size:14px;overflow-wrap:anywhere}
+#notice-files button {background:transparent;color:inherit;flex:none}
+#notice-file-info:not(:empty) {display:block;margin-top:7px;font-size:13px}

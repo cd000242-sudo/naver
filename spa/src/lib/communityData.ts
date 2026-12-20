@@ -7,6 +7,7 @@ import { isNoticeId, noticeBadgeLabel } from './accountModel.mjs';
 import { isAvatarKey } from './communityAvatarModel.mjs';
 import { NOTICE_BOARD } from './communityContract.mjs';
 import { normalizeThumbId } from './communityThumb.mjs';
+import { normalizeNoticeFiles, type NoticeFile } from './noticeFiles.mjs';
 
 export type AuthorGrade = { key: string; label: string };
 
@@ -38,6 +39,7 @@ export type PostItem = {
     notice: boolean;
     /** Notice category: important / update / event / tip, or ''. */
     noticeBadge: string;
+    attachments?: NoticeFile[];
     /** The server may close comments or likes for a post (notices); a missing field means allowed. */
     commentable: boolean;
     likable: boolean;
@@ -157,6 +159,7 @@ export function normalizePost(raw: unknown): PostItem | null {
         openReports: count(source.openReports),
         notice,
         noticeBadge: notice && noticeBadgeLabel(badge) ? badge : '',
+        ...(notice && Array.isArray(source.attachments) ? { attachments: normalizeNoticeFiles(source.attachments) } : {}),
         commentable: source.commentable !== false,
         likable: source.likable !== false,
         url: safeHttpUrl(source.url),

@@ -6,6 +6,7 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://script.google.com https://*.googleusercontent.com https://api.github.com http://127.0.0.1:47615; worker-src 'self' blob:; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
     <meta name="robots" content="noindex, nofollow, noarchive" />
     <title>Leaders Pro — Admin Panel</title>
+    <link rel="stylesheet" href="/admin/notice-files.css">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
     <script>
         /* Apply the saved (or system) colour scheme before first paint; shell.js owns the toggle. */
@@ -2081,7 +2082,14 @@ gh secret set CLAUDE_CODE_OAUTH_TOKEN -R cd000242-sudo/leword-app</code>
                         <input type="text" id="notice-title" placeholder="제목 (필수, 200자 이내)" aria-label="제목">
                     </div>
                     <input type="text" id="notice-preview" placeholder="한 줄 요약 (300자 이내)" aria-label="한 줄 요약">
-                    <textarea id="notice-body" placeholder="본문 (필수, 일반 글 · 줄바꿈 유지)" rows="8" aria-label="본문"></textarea>
+                    <textarea id="notice-body" placeholder="본문 (필수, 일반 글 · 줄바꿈 유지)" rows="8" maxlength="8000" aria-label="본문"></textarea>
+                    <fieldset class="notice-uploads">
+                        <legend>첨부 파일</legend>
+                        <p id="notice-files-help">파일 5개까지, 합계 10 MB 이내 · PDF, 한글, Word, Excel, PowerPoint, TXT, CSV, JPG, PNG, WebP, ZIP<br>발행하면 홈과 커뮤니티 공지에서 누구나 내려받을 수 있습니다.</p>
+                        <input type="file" id="notice-upload" multiple accept=".pdf,.hwp,.hwpx,.docx,.xlsx,.pptx,.txt,.csv,.jpg,.jpeg,.png,.webp,.zip" aria-label="첨부할 파일 선택" aria-describedby="notice-files-help">
+                        <div id="notice-files"></div>
+                        <span role="status" id="notice-file-info"></span>
+                    </fieldset>
                     <div class="home-ops-admin-actions">
                         <button class="btn btn-primary" id="home-notice-submit" data-home-notice-mutation="1" onclick="submitNotice()">홈에 발행</button>
                         <button class="btn" onclick="resetNoticeForm()">초기화</button>
@@ -2156,6 +2164,7 @@ gh secret set CLAUDE_CODE_OAUTH_TOKEN -R cd000242-sudo/leword-app</code>
     <script src="/admin/chatbot-tiles-tools.js"></script>
     <script src="/admin/chatbot-seal-ui.js"></script>
     <script src="/admin/chatbot-editor.js"></script>
+    <script src="/admin/notice-files.js"></script>
     <script>
         /*
          * GitHub 토큰 부트스트랩 (2026-08-17) — 사장님 PC 의 에이전트가
@@ -2918,6 +2927,7 @@ gh secret set CLAUDE_CODE_OAUTH_TOKEN -R cd000242-sudo/leword-app</code>
         }
         function plainNoticeText(value, maxLength) {
             return String(value || '')
+                .replace(/^\u200b(?==)/, '')
                 .replace(/<\s*br\s*\/?>/gi, '\n')
                 .replace(/<\/(p|li|div|h[1-6])\s*>/gi, '\n')
                 .replace(/<[^>]*>/g, '')
@@ -2935,7 +2945,8 @@ gh secret set CLAUDE_CODE_OAUTH_TOKEN -R cd000242-sudo/leword-app</code>
                 date,
                 title: plainNoticeText(raw?.title, 200),
                 preview: plainNoticeText(raw?.preview || raw?.summary || raw?.body, 300),
-                body: plainNoticeText(raw?.body || raw?.detail || raw?.preview, 8000)
+                body: plainNoticeText(raw?.body || raw?.detail || raw?.preview, 8000),
+                attachments: Array.isArray(raw?.attachments) ? raw.attachments : []
             };
         }
         function setHomeNoticeRevision(revision) {
@@ -2991,6 +3002,7 @@ gh secret set CLAUDE_CODE_OAUTH_TOKEN -R cd000242-sudo/leword-app</code>
                         </div>
                         <div class="notice-title">${escapeHtml_(n.title)}</div>
                         <div class="notice-preview">${escapeHtml_(n.preview)}</div>
+                        ${n.attachments.length ? '<div class="q-meta">첨부 ' + n.attachments.length + '개 · ' + escapeHtml_(n.attachments.map(f => f.name).join(', ')) + '</div>' : ''}
                         <div class="notice-acts">
                             ${n.archiveOnly
                                 ? '<span class="q-meta">정적 아카이브입니다. 위의 [서버로 가져오기]를 누르면 수정·삭제할 수 있습니다.</span>'
@@ -3128,6 +3140,7 @@ gh secret set CLAUDE_CODE_OAUTH_TOKEN -R cd000242-sudo/leword-app</code>
             document.getElementById('notice-title').value = '';
             document.getElementById('notice-preview').value = '';
             document.getElementById('notice-body').value = '';
+            noticeFiles.reset();
         }
         function editNoticeById(encodedId) {
             const id = decodeURIComponent(encodedId);
@@ -3139,19 +3152,11 @@ gh secret set CLAUDE_CODE_OAUTH_TOKEN -R cd000242-sudo/leword-app</code>
             document.getElementById('notice-date').value = n.date;
             document.getElementById('notice-title').value = n.title;
             document.getElementById('notice-preview').value = n.preview;
+            noticeFiles.reset(n.attachments);
             document.getElementById('notice-body').value = n.body;
             document.getElementById('tab-notices').scrollIntoView({ behavior: 'smooth', block: 'start' });
         }
-        /**
-         * 공지 저장 — GAS 로 보낸다.
-         *
-         * 원래는 폐지된 Vultr(/v1/admin/home-notices)로 PUT 했다. 그래서 사장님이
-         * 올린 공지가 아무 데도 저장되지 않고 사라졌다. GAS 에는 공지 CRUD 가
-         * 이미 다 있다(submit-notice / update-notice / delete-notice).
-         *
-         * GAS 는 통째 교체가 아니라 건별 CRUD 라, 지금 목록과 서버 목록을 비교해
-         * 새 것은 추가, 바뀐 것은 수정, 없어진 것은 삭제한다.
-         */
+        // 저장 전 확인 → 변경한 공지 한 건 전송 → 서버 응답과 첨부 일치 여부 확인.
         /*
          * 발행 진행 표시 — 사장님 지시(2026-08-12): "프로그래스도 추가해 주고".
          *
@@ -3165,92 +3170,58 @@ gh secret set CLAUDE_CODE_OAUTH_TOKEN -R cd000242-sudo/leword-app</code>
             if (text) homeOpsApiStatus(text, false);
         }
 
-        async function saveHomeNoticeSnapshot(notices) {
+        // 한 번에 한 공지만 변경한다. 목록에 없는 글이나 다른 관리자의 첨부는 동기화 대상으로 삼지 않는다.
+        async function saveHomeNoticeSnapshot(notice, removing = false) {
             if (homeNoticeEditorState.saving) throw new Error('공지 저장이 진행 중입니다. 잠시 후 다시 시도하세요.');
             homeNoticeLoadGeneration += 1;
             homeNoticeEditorState.saving = true;
             setNoticeMutationDisabled(true);
-            noticePublishProgress('1/4 서버 목록 확인 중…');
+            const { id, badge, date, title, preview, body } = notice;
+            const expectedFiles = removing ? (notice.attachments || []).map(f => f.id) : noticeFiles.original();
+            const requestId = noticeFiles.requestId([removing, id, badge, date, title, preview, body]);
             try {
-                /*
-                 * 저장 전 서버 목록을 못 읽었으면 **여기서 멈춘다.** HTML 오류 응답을
-                 * 빈 목록으로 오인하면, 아래 삭제 동기화가 "서버에 있는데 화면에 없는
-                 * 공지" 를 전부 지우려 든다 — 조용히 남의 공지를 날리는 코드가 된다.
-                 */
-                const before = await fetchGasJson(`${GAS_URL}?action=get-notices&ts=${Date.now()}`, { cache: 'no-store' }, 2);
-                if (before === null || !Array.isArray(before.notices)) throw new Error(GAS_HTML_ERROR);
-                const serverNotices = before.notices;
-                const serverById = new Map(serverNotices.map(n => [String(n.id), n]));
-
-                /*
-                 * 아카이브 행은 발행 대상에서 뺀다. 실사고(2026-08-12): 새 공지 하나를
-                 * 발행했더니 편집 상태에 섞여 있던 아카이브 3건까지 **몰래 서버로
-                 * 복사**됐다(서버 id 3건의 생성 시각이 30초 안에 몰려 있음 — 한 번의
-                 * 발행이 만든 것). 서버로 옮기는 길은 [서버로 가져오기] 버튼 하나여야
-                 * 한다 — 발행 부작용으로 옮겨지면 아무도 그 사실을 모른다.
-                 */
-                const next = (notices || []).filter(n => !n.archiveOnly).map(normalizeAdminNotice).filter(n => n.title);
-                const keptIds = new Set();
-
-                let step = 0;
-                for (const notice of next) {
-                    step += 1;
-                    noticePublishProgress(`2/4 저장 중 (${step}/${next.length})…`);
-                    const id = String(notice.id || '');
-                    const payload = {
-                        badge: notice.badge || 'update',
-                        date: notice.date || '',
-                        title: notice.title || '',
-                        preview: notice.preview || '',
-                        body: notice.body || '',
-                    };
-                    if (id && serverById.has(id)) {
-                        keptIds.add(id);
-                        const res = await gasAdminCall('update-notice', { id, ...payload });
-                        if (res && res.success === false) throw new Error(res.message || '공지 수정 실패');
-                    } else {
-                        const res = await gasAdminCall('submit-notice', payload);
-                        if (res && res.success === false) throw new Error(res.message || '공지 등록 실패');
-                        if (res && res.id) keptIds.add(String(res.id));
-                    }
+                noticePublishProgress('1/3 서버 확인 중…');
+                const read = async () => {
+                    const reply = await fetchGasJson(GAS_URL + '?action=get-notices&ts=' + Date.now(), { cache: 'no-store' }, 2);
+                    if (reply?.success !== true || !Array.isArray(reply.notices)) throw new Error(GAS_HTML_ERROR);
+                    return reply;
+                };
+                const before = await read();
+                if (id && !before.notices.some(row => row.id === id)) throw new Error('공지가 변경되었습니다. 목록을 새로고침하세요.');
+                if (!before.noticeFiles && (expectedFiles.length || (!removing && noticeFiles.list().length))) {
+                    throw new Error('첨부 서버를 확인할 수 없어 저장하지 않았습니다. 잠시 후 다시 시도하세요.');
                 }
-
-                // 화면에서 지운 공지는 서버에서도 지운다.
-                noticePublishProgress('3/4 삭제 동기화 중…');
-                for (const notice of serverNotices) {
-                    const id = String(notice.id);
-                    if (keptIds.has(id)) continue;
-                    const res = await gasAdminCall('delete-notice', { id });
-                    if (res && res.success === false) throw new Error(res.message || '공지 삭제 실패');
+                noticePublishProgress(removing ? '2/3 삭제 중…' : '2/3 본문과 첨부 저장 중…');
+                const res = removing
+                    ? await gasAdminCall('delete-notice', { id, requestId, expectedFiles })
+                    : await gasAdminCall(id ? 'update-notice' : 'submit-notice', {
+                        id, badge, date, title, preview, body, requestId, expectedFiles,
+                        attachments: await noticeFiles.payload(),
+                    });
+                if (res?.success !== true) throw new Error(res?.message || '서버가 저장을 확인하지 못했습니다.');
+                noticePublishProgress('3/3 저장 결과 확인 중…');
+                const confirmed = await read().catch(() => {
+                    throw new Error('저장 응답은 받았지만 결과를 확인하지 못했습니다. 다시 발행하기 전에 목록을 새로고침하세요.');
+                });
+                const saved = confirmed.notices.map(normalizeAdminNotice).filter(n => n.title);
+                const current = saved.find(row => row.id === (id || res.id));
+                if (removing ? !!current : !current || current.title !== title || current.body !== body) {
+                    throw new Error('서버의 공지 내용이 다릅니다. 새로고침해서 확인하세요.');
                 }
-
-                noticePublishProgress('4/4 서버에서 저장 확인 중…');
-                const after = await fetchGasJson(`${GAS_URL}?action=get-notices&ts=${Date.now()}`, { cache: 'no-store' }, 2);
-                if (after === null || !Array.isArray(after.notices)) throw new Error(GAS_HTML_ERROR);
-                const saved = after.notices;
-                /*
-                 * 보냈다고 성공이 아니다 — **서버 목록에서 다시 보여야** 성공이다.
-                 * 예전에는 이 검증이 없어서, 저장 요청이 HTML 로 삼켜져도 성공 토스트가
-                 * 떴다("발행했다는데 안 뜨는" 화면). 제출한 게 있는데 목록이 그대로면
-                 * 실패라고 말한다.
-                 */
-                if (next.length > 0 && saved.length < next.length) {
-                    throw new Error(`저장 요청은 보냈지만 서버 목록에서 ${next.length}건 중 ${saved.length}건만 확인됩니다 — 다시 시도해 주세요.`);
-                }
+                if (!removing) noticeFiles.verify(current.attachments, res.attachments);
                 homeNoticeEditorState = {
                     revision: (homeNoticeEditorState.revision || 0) + 1,
-                    notices: saved.map(normalizeAdminNotice).filter(n => n.title),
-                    saving: false,
-                    source: 'saved'
+                    notices: saved, saving: false, source: 'saved'
                 };
                 renderAdminNoticeList();
-                homeOpsApiStatus(`홈 공지 저장 완료 · ${saved.length}건`, false);
-                return { notices: homeNoticeEditorState.notices, revision: homeNoticeEditorState.revision };
+                homeOpsApiStatus('홈 공지 저장 완료 · ' + saved.length + '건', false);
+                return homeNoticeEditorState;
+            } catch (error) {
+                homeOpsApiStatus(error.message || '저장 실패', true);
+                throw error;
             } finally {
                 homeNoticeEditorState.saving = false;
                 setNoticeMutationDisabled(false);
-                // 성공이든 실패든 버튼 글자를 되돌린다. 진행 문구가 남아 있으면
-                // "아직 도는 중인가" 하고 또 기다리게 된다.
                 noticePublishProgress('');
             }
         }
@@ -3259,7 +3230,7 @@ gh secret set CLAUDE_CODE_OAUTH_TOKEN -R cd000242-sudo/leword-app</code>
             const id = document.getElementById('notice-edit-id').value;
             const bodyText = plainNoticeText(document.getElementById('notice-body').value, 8000);
             const notice = {
-                id: id || 'notice-' + Date.now().toString(36),
+                id,
                 badge: document.getElementById('notice-badge').value,
                 date: document.getElementById('notice-date').value.trim(),
                 title: plainNoticeText(document.getElementById('notice-title').value, 200),
@@ -3267,9 +3238,8 @@ gh secret set CLAUDE_CODE_OAUTH_TOKEN -R cd000242-sudo/leword-app</code>
                 body: bodyText
             };
             if (!notice.title || !notice.body) { showToast('❌ 제목과 본문은 필수입니다'); return; }
-            const nextNotices = homeNoticeEditorState.notices.filter(item => item.id !== notice.id).concat(notice);
             try {
-                const saved = await saveHomeNoticeSnapshot(nextNotices);
+                const saved = await saveHomeNoticeSnapshot(notice);
                 if (!saved) throw new Error('공지 저장 결과를 확인하지 못했습니다.');
                 showToast(id ? '✅ 홈 공지를 수정했습니다' : '✅ 홈 공지를 발행했습니다');
                 resetNoticeForm();
@@ -3281,7 +3251,10 @@ gh secret set CLAUDE_CODE_OAUTH_TOKEN -R cd000242-sudo/leword-app</code>
             const id = decodeURIComponent(encodedId);
             if (!confirm('이 공지를 홈과 커뮤니티에서 삭제하시겠습니까?')) return;
             try {
-                const saved = await saveHomeNoticeSnapshot(homeNoticeEditorState.notices.filter(item => item.id !== id));
+                const notice = homeNoticeEditorState.notices.find(item => item.id === id);
+                if (!notice || notice.archiveOnly) throw new Error('삭제할 공지를 찾지 못했습니다.');
+                const saved = await saveHomeNoticeSnapshot(notice, true);
+                if (document.getElementById('notice-edit-id').value === id) resetNoticeForm();
                 if (!saved) throw new Error('공지 삭제 결과를 확인하지 못했습니다.');
                 showToast('✅ 삭제 완료');
             } catch (err) {

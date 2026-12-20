@@ -6,6 +6,7 @@ import { useAvatars } from '../../lib/useAvatars';
 import Avatar from './Avatar';
 import { GradeBadge, NoticeBadge, QnaChip, StatusBadge } from './Badges';
 import RichBody from './RichBody';
+import NoticeAttachments from '../NoticeAttachments';
 
 type Props = {
     post: PostItem;
@@ -56,6 +57,7 @@ function PostView({ post, boards, busy = false, onLike, onReport, onEdit, onDele
                 </div>
             ) : null}
             {post.format === 'rich' ? <RichBody postId={post.id} body={post.body} /> : <div className="cm-body">{post.body}</div>}
+            {post.notice && <NoticeAttachments files={post.attachments} />}
             <footer className="cm-post-actions">
                 {(post.mine && !post.notice) || !post.likable
                     ? <span className="cm-like cm-like-static"><b>{post.likes}</b> 좋아요</span>

@@ -7,6 +7,7 @@ import Avatar from './Avatar';
 import { GradeBadge, NoticeBadge } from './Badges';
 import PostThumb from './PostThumb';
 import RichBody from './RichBody';
+import NoticeAttachments from '../NoticeAttachments';
 import './community-notice-lead.css';
 
 type Props = {
@@ -48,6 +49,7 @@ export function NoticeLeadView({ post, boardId, sort, now, avatars, detail }: Pr
             {detail
                 ? rich ? <RichBody postId={post.id} body={detail.body} /> : <div className="cm-body">{detail.body}</div>
                 : excerpt ? <p className="cm-nlead-excerpt">{excerpt}</p> : null}
+            {post.notice && <NoticeAttachments files={post.attachments ?? detail?.attachments} />}
             <Link className="lp-btn lp-btn-line lp-btn-sm cm-nlead-go" to={communityPath({ board: boardId, sort, post: post.id })}>글 보기</Link>
         </li>
     );

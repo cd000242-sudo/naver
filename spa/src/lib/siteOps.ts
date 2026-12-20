@@ -1,5 +1,6 @@
 import { normalizeKeywordBriefing, type HomeKeywordBriefing } from './homeKeywordBriefing';
 import { maskContactText } from './privacy';
+import { normalizeNoticeFiles, type NoticeFile } from './noticeFiles.mjs';
 
 export const GAS_URL = 'https://script.google.com/macros/s/AKfycbxBOGkjVj4p-6XZ4SEFYKhW3FBmo5gt7Fv6djWhB1TljnDDmx_qlfZ4YdlJNohzIZ8NJw/exec';
 // 읽기 전용 공개 데이터·방문로그는 엣지 방패(Cloudflare Worker)를 거친다.
@@ -179,6 +180,7 @@ export type HomeNotice = {
     title: string;
     summary: string;
     body: string;
+    attachments?: NoticeFile[];
 };
 
 export type CommunityIncomeProof = {
@@ -348,6 +350,7 @@ function normalizeHomeNotice(value: unknown, index: number): HomeNotice | null {
         title,
         summary: cleanPublicText(raw.preview ?? raw.summary ?? raw.body ?? raw.detail, 300),
         body,
+        ...(Array.isArray(raw.attachments) ? { attachments: normalizeNoticeFiles(raw.attachments) } : {}),
     };
 }
 

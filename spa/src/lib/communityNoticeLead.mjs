@@ -3,6 +3,7 @@
  * The list only carries an excerpt, so the body comes from one post read, made once per id. Pure code + a small store.
  */
 import { canLead } from './communityLead.mjs';
+import { normalizeNoticeFiles } from './noticeFiles.mjs';
 
 /** The only board whose list has an open card. */
 export const NOTICE_LEAD_BOARD = 'notice';
@@ -23,7 +24,10 @@ export function bodyFromReply(reply) {
     const source = reply && reply.ok === true && reply.post && typeof reply.post === 'object' ? reply.post : null;
     const body = source && typeof source.body === 'string' ? source.body : '';
     if (body.trim() === '') return null;
-    return { body, format: source.format === 'rich' ? 'rich' : '' };
+    return {
+        body, format: source.format === 'rich' ? 'rich' : '',
+        ...(Array.isArray(source.attachments) ? { attachments: normalizeNoticeFiles(source.attachments) } : {}),
+    };
 }
 
 /**

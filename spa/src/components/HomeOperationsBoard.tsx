@@ -17,6 +17,7 @@ import NewBadge from './NewBadge';
 import TrendSparkline from './leword/TrendSparkline';
 import { fetchKeywordTrend } from '../lib/keywordApi';
 import { useNoticeAlerts } from '../lib/useNoticeAlerts';
+import NoticeAttachments from './NoticeAttachments';
 import { light, lightRadius, motion, type } from '../styles/tokens';
 import SplitWords from './motion/SplitWords';
 import CountUp from './motion/CountUp';
@@ -200,6 +201,7 @@ function NoticeCard({ notice, index, open, onToggle }: {
                     <span className="home-ops-notice-meta">
                         <span className="home-ops-notice-badge" style={{ color: badge.color }}>{badge.label}</span>
                         <time dateTime={notice.date}>{formatDate(notice.date)}</time>
+                        {notice.attachments?.length ? <span>첨부 {notice.attachments.length}개</span> : null}
                         <span className="home-ops-notice-indicator" aria-hidden="true">{open ? '−' : '+'}</span>
                     </span>
                     <span className="home-ops-notice-title">{notice.title}</span>
@@ -214,6 +216,7 @@ function NoticeCard({ notice, index, open, onToggle }: {
                 hidden={!open}
             >
                 <p>{detail}</p>
+                <NoticeAttachments files={notice.attachments} />
             </div>
         </article>
     );
