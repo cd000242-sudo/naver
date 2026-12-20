@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T03:35:11.574Z",
+ "builtAt": "2026-12-20T03:45:14.781Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,53 +8,90 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "비대면진료 제도 시행",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 37,
-   "recent20": 3,
-   "press": 28,
+   "articles90": 40,
+   "recent20": 4,
+   "press": 31,
    "firstArticleAt": "2026-12-20T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"이제 아플 때 병원 안 가도 된다?\"…비대면 진료 뭐가 달라지나",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-20T03:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001276853?sid=102"
+     "title": "비대면 진료 24일부터 본격 시행",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-20T03:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000164379?sid=102"
     },
     {
-     "title": "비대면진료 24일 정식 시행··· 초진 처방 시범사업 90일서 7일로 축소",
-     "press": "dkilbo.com",
-     "publishedAt": "2026-12-20T03:24:00.000Z",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=565068"
+     "title": "24일부터 비대면진료 정식 제도화..초진 처방 7일 제한·반복 장기처방...",
+     "press": "kpenews.com",
+     "publishedAt": "2026-12-20T03:36:00.000Z",
+     "link": "https://kpenews.com/View.aspx?No=4366707"
     },
     {
-     "title": "비대면진료 24일 본격 시행...희귀질환자, 장애인 지역 제한 예외",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-20T03:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000563500?sid=102"
+     "title": "비대면진료 하위법령 기준 완화…“환자 안전 무시” 의료계 ‘불참’...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-20T03:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004184394?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "부채증명서 발급 서비스",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 23,
+   "recent20": 0,
+   "press": 19,
+   "firstArticleAt": "2026-12-20T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "신용회복위원회, 개인회생·파산 서류 부담 줄인다… 통합 부채증명서 ...",
+     "press": "s-journal.co.kr",
+     "publishedAt": "2026-12-20T03:14:00.000Z",
+     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46544"
+    },
+    {
+     "title": "개인회생·파산 부채증빙 부담 던다…통합 부채증명서 발급 개시",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-20T03:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428191?sid=101"
+    },
+    {
+     "title": "개인회생·파산 신청용 부채증명서, 5000원이면 한꺼번에 발급",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-20T03:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016416?sid=101"
     }
    ]
   },
   {
    "keyword": "대법원장 탄핵 규탄 시위",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 32,
+   "articles90": 27,
    "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-20T02:07:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-20T02:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "필버 대결 예고에 '曺탄핵' 여론전 격화…연말 '강 대 강' 대치(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-20T03:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016509681?sid=100"
+    },
     {
      "title": "[포토] 굳은 표정으로 1인 시위 피켓 바라보는 오세훈 시장",
      "press": "asiatoday.co.kr",
@@ -66,12 +103,6 @@
      "press": "asiatoday.co.kr",
      "publishedAt": "2026-12-20T03:30:00.000Z",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008128"
-    },
-    {
-     "title": "민주, 탄핵소추단 대리인단 9인 발표...국힘 \"청년 목소리 경청해야\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-20T03:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449394?sid=100"
     }
    ]
   },
@@ -80,10 +111,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-20T02:10:00.000Z",
+   "articles90": 15,
+   "recent20": 2,
+   "press": 15,
+   "firstArticleAt": "2026-12-20T02:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -113,13 +144,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 12,
+   "articles90": 13,
    "recent20": 1,
-   "press": 12,
+   "press": 13,
    "firstArticleAt": "2026-12-20T02:16:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "조상호 세종시장 \"한국은행 지방 이전 최적지는 행정수도 세종\"",
+     "press": "chungnamilbo.co.kr",
+     "publishedAt": "2026-12-20T03:38:00.000Z",
+     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927859"
+    },
     {
      "title": "세종 경제계 \"한국은행 이전으로 경제정책 공조 강화해야\"",
      "press": "goodmorningcc.com",
@@ -131,28 +168,27 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-20T03:06:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787367"
-    },
-    {
-     "title": "한국은행 세종 이전론…경제계 \"균형발전 넘어 정책 효율성\"",
-     "press": "joongdo.co.kr",
-     "publishedAt": "2026-12-20T03:04:00.000Z",
-     "link": "https://www.joongdo.co.kr/web/view.php?key=20261220010006925"
     }
    ]
   },
   {
    "keyword": "비스포크 AI 콤보 신모델",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-20T02:06:00.000Z",
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-20T02:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "삼성전자, CES 2027서 '비스포크 AI 콤보' 신모델 공개...11월 '세탁기' ...",
+     "press": "thebigdata.co.kr",
+     "publishedAt": "2026-12-20T03:44:00.000Z",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=202612201134385616d0a8833aad_23"
+    },
     {
      "title": "\"울·등산복도 집에서 관리\"..삼성전자, CES 2027서 '비스포크 AI 콤보' 공...",
      "press": "kpenews.com",
@@ -164,12 +200,6 @@
      "press": "pinpointnews.co.kr",
      "publishedAt": "2026-12-20T03:22:00.000Z",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516029"
-    },
-    {
-     "title": "삼성전자, CES 2027서 '비스포크 AI 콤보' 신모델 공개…고급·기능성 의...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-20T03:18:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853521"
     }
    ]
   },
@@ -180,13 +210,19 @@
     "nate",
     "daum"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-20T02:08:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-20T02:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김윤식 팬미팅서 팬들끼리 몸싸움..포토타임서 아수라장 난투극 벌였다...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-20T03:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005655505"
+    },
     {
      "title": "김윤식 팬미팅서 난투극 벌어졌다…객석은 아수라장, 알고보니 팬들끼...",
      "press": "tenasia.co.kr",
@@ -198,21 +234,112 @@
      "press": "xportsnews.com",
      "publishedAt": "2026-12-20T03:10:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002091465"
+    }
+   ]
+  },
+  {
+   "keyword": "산타 랠리",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-20T02:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[주간증시전망] '산타랠리' 시험대 오른 코스피…한국 수출·美 PCE 주목",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-20T03:00:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=20261218154500321923c501012_1"
     },
     {
-     "title": "[엔터, 지금 뉴시스]김우빈 피지컬 와우, 팬미팅 난투극 아휴",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T03:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014394665"
+     "title": "[주간증시전망] 산타랠리 기로에 선 코스피…외국인 복귀가 관건",
+     "press": "ebn.co.kr",
+     "publishedAt": "2026-12-20T02:40:00.000Z",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734864"
+    },
+    {
+     "title": "美 사흘째 상승인데 산타랠리 요원한 韓 증시…25일 휴장 앞두고 반등할...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-20T02:32:00.000Z",
+     "link": "https://www.ajunews.com/view/20261220110417814"
+    }
+   ]
+  },
+  {
+   "keyword": "에너지",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-20T02:58:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "현대건설, 남태평양 초대형 에너지 사업 수주",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-20T03:34:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261220500248"
+    },
+    {
+     "title": "대구 동구, 감사·에너지 정책 잇단 성과···행정 역량 입증",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-20T03:20:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=546745"
+    },
+    {
+     "title": "SNT에너지 648억 원 규모 배열회수보일러 사업 수주",
+     "press": "idomin.com",
+     "publishedAt": "2026-12-20T03:10:00.000Z",
+     "link": "https://www.idomin.com/news/articleView.html?idxno=2022642"
+    }
+   ]
+  },
+  {
+   "keyword": "주유소 기름값 31주 하락",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-20T02:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "강원지역 기름값 29주 연속 하락",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-20T03:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001239160?sid=101"
+    },
+    {
+     "title": "주유소 기름값 31주 연속 하락…전국 휘발유 평균 1,833.5원",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-20T03:22:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853523"
+    },
+    {
+     "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-20T02:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016509605?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1184,
-  "matched": 577,
-  "avgLeadMin": 875,
+  "flagged": 1182,
+  "matched": 575,
+  "avgLeadMin": 873,
   "recent": [
    {
     "keyword": "놀면 뭐하니 95 서울가요제",
