@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T23:47:01.512Z",
+ "builtAt": "2026-12-20T23:57:05.117Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,71 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "이 대통령 귀국",
+   "keyword": "인사하는 이재명 대통령",
    "sources": [
-    "daum"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 52,
-   "recent20": 5,
-   "press": 47,
-   "firstArticleAt": "2026-12-20T22:18:00.000Z",
+   "articles90": 53,
+   "recent20": 11,
+   "press": 39,
+   "firstArticleAt": "2026-12-20T22:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령, 순방 마치고 귀국…한준호 장관은 불참",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-20T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841370?sid=100"
+     "title": "국힘 당진당협, 대법원장 탄핵 기각·이재명 대통령 재판 재개 촉구",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-20T23:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009355672?sid=102"
     },
     {
-     "title": "이재명 대통령, G20·페루·한미정상회담 마치고 귀국 [뉴시스Pic]",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T23:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014395464?sid=100"
+     "title": "李대통령 지지율 최초로 '20%대' 추락...국힘, 與에 13% 앞서",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-20T23:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001276894?sid=100"
     },
     {
-     "title": "李대통령 귀국, 한준호 모습은 공항서 안 보여",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-20T23:32:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240491"
+     "title": "[리얼미터] '4주 연속↓' 李대통령 지지율 \"첫 20%대 진입\"...국힘 44.7%·...",
+     "press": "youthdaily.co.kr",
+     "publishedAt": "2026-12-20T23:52:00.000Z",
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231449"
     }
    ]
   },
   {
-   "keyword": "전기요금 동결",
+   "keyword": "내년 1분기 전기요금 동결",
    "sources": [
-    "daum"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 41,
-   "recent20": 19,
-   "press": 33,
+   "articles90": 45,
+   "recent20": 14,
+   "press": 38,
    "firstArticleAt": "2026-12-20T23:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전기요금 19분기째 동결…한전 재무 부담에 연료비 연동제 손질하나",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-20T23:46:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157693"
+     "title": "[속보] 내년 1분기 전기요금 동결…연료비 조정단가 '＋5원' 유지",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-20T23:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000137555?sid=101"
     },
     {
-     "title": "내년 1분기 전기요금 동결...연료비 상승에 한전 재무 부담 지속",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-20T23:46:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572421"
+     "title": "한전, 내년 1분기 전기요금 동결",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-20T23:53:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095541"
     },
     {
-     "title": "내년 1분기 전기요금 동결…연료비 조정단가 ‘+5원’ 유지",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-20T23:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317017?sid=101"
+     "title": "내년 1분기 전기요금 동결…연료비 상승에도 kWh당 5원 유지(상보)",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-20T23:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858876?sid=101"
     }
    ]
   },
@@ -80,12 +82,18 @@
     "signal.bz"
    ],
    "articles90": 18,
-   "recent20": 3,
+   "recent20": 1,
    "press": 18,
-   "firstArticleAt": "2026-12-20T22:27:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-20T22:34:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美 반도체 수출통제 강화…코스피 연말 랠리 변수",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-20T23:56:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261221500042"
+    },
     {
      "title": "美 상원, 대중 반도체 규제안 가결⋯삼성·SK도 영향권",
      "press": "inews24.com",
@@ -97,12 +105,6 @@
      "press": "joseilbo.com",
      "publishedAt": "2026-12-20T23:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/123/0002396583?sid=104"
-    },
-    {
-     "title": "[증시전망대] 美, 중국 겨냥 반도체 수출통제법 통과…코스피 'AI 쇼크'...",
-     "press": "newsroad.co.kr",
-     "publishedAt": "2026-12-20T23:28:00.000Z",
-     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=69912"
     }
    ]
   },
@@ -115,10 +117,16 @@
    "articles90": 17,
    "recent20": 4,
    "press": 17,
-   "firstArticleAt": "2026-12-20T22:22:00.000Z",
+   "firstArticleAt": "2026-12-20T22:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미 국방수권법 65년 만에 연내 처리 사실상 무산…주한미군 감축 견제·...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-20T23:50:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008456"
+    },
     {
      "title": "美 국방수권법 65년 만에 연내 처리 무산…주한미군 감축 견제 공백",
      "press": "edaily.co.kr",
@@ -130,12 +138,6 @@
      "press": "mbn.co.kr",
      "publishedAt": "2026-12-20T23:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001983529?sid=104"
-    },
-    {
-     "title": "미국 국방수권법 연내 처리 사실상 무산···주한미군감축 견제 공백 생...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-20T23:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003490195?sid=104"
     }
    ]
   },
@@ -144,13 +146,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-20T22:23:00.000Z",
+   "articles90": 14,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-20T22:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "李, 순방 귀국 행사에 한준호 불참…‘대참’ 행안차관 90도 인사",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-20T23:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574011?sid=100"
+    },
     {
      "title": "李대통령 지지율 4주째 하락해 29.3%…호남도 돌아섰다",
      "press": "ajunews.com",
@@ -162,44 +170,6 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-20T23:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005622057?sid=100"
-    },
-    {
-     "title": "李대통령 \"대구·세종서도 독립업무 가능\"…연일 한은 지방이전 압박",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-20T23:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658629?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "골프",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-20T22:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "임성재·황유민 제친 홍현지, 골프존 차이나 오픈 제패…10억 '잭폿'",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-20T23:38:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/421/0009355623"
-    },
-    {
-     "title": "홍현지, 골프존 차이나 오픈 정상… 상금 10억원 '잭팟'",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-20T23:28:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033261"
-    },
-    {
-     "title": "코오롱, 트럼프에 맞춤형 골프용품 전달···70년 한미동맹 의미 담아",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-20T23:25:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506513"
     }
    ]
   },
@@ -208,13 +178,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
+   "articles90": 11,
    "recent20": 2,
-   "press": 9,
+   "press": 10,
    "firstArticleAt": "2026-12-20T22:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'BBC' 극찬받은 김민수, 시즌 '3호골' 작렬",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-20T23:54:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150047.html"
+    },
     {
      "title": "'김민수 골' 레인저스, 하츠 제압…'양현준 도움' 셀틱도 승리(종합)",
      "press": "newsis.com",
@@ -226,12 +202,6 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-20T23:33:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/421/0009355612"
-    },
-    {
-     "title": "스코틀랜드 레인저스 김민수 또 터졌다...황희찬도 2경기 연속골",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-20T23:27:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/025/0003574006"
     }
    ]
   },
@@ -242,7 +212,7 @@
     "nate"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-20T23:00:00.000Z",
    "exclusive": false,
@@ -277,59 +247,59 @@
    "articles90": 7,
    "recent20": 7,
    "press": 6,
-   "firstArticleAt": "2026-12-20T23:28:00.000Z",
+   "firstArticleAt": "2026-12-20T23:42:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "윤석열 계엄 직후 9번, 이번엔 0번…MBC '뉴스데스크' 클로징 논란 커진...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-20T23:46:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221084247041"
+     "title": "[포토뉴스] 배움공동체 티토, 어린이집 교직원 화합 볼링대회 개최",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-20T23:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001239334?sid=102"
     },
     {
-     "title": "양천구민 10대 뉴스 선정 ··· 교통망 확충 1위",
-     "press": "news.lghellovision.net",
-     "publishedAt": "2026-12-20T23:38:00.000Z",
-     "link": "http://news.lghellovision.net/news/articleView.html?idxno=566720"
-    },
-    {
-     "title": "집 앞이 '폭삭' 무너져...신축 아파트 앞 황당한 광경 [자막뉴스]",
+     "title": "\"중국 정부가 대선 개입\"...'기밀' 언급한 트럼프 [자막뉴스]",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-20T23:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449630?sid=102"
+     "publishedAt": "2026-12-20T23:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449634?sid=104"
+    },
+    {
+     "title": "공공기관 지방 이전과 엔비디아 AI칩 수출통제까지 이시각 주요뉴스",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-20T23:52:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450541"
     }
    ]
   },
   {
-   "keyword": "북한, 당 전원회의 3일차",
+   "keyword": "한국마사회",
    "sources": [
-    "nate"
+    "google"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-20T23:15:00.000Z",
+   "firstArticleAt": "2026-12-20T23:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "북한 노동당 전원회의 사흘째…내년도 정책 방향 최종 조율",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-20T23:28:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095526"
+     "title": "한국마사회, 겨울방학 지역아동센터에 대학생 봉사자 27명 배치",
+     "press": "lcnews.co.kr",
+     "publishedAt": "2026-12-20T23:40:00.000Z",
+     "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213390"
     },
     {
-     "title": "북한 \"어제 노동당 전원회의 3일차 회의…오늘 결정서 초안 최종 심의\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-20T23:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938280?sid=100"
+     "title": "한국마사회·농어촌희망재단, 대학생 봉사자와 겨울방학 지역아동 돌봄...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-20T23:08:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612210802513713f34b3b3f63_12"
     },
     {
-     "title": "북한 전원회의 3일차 분과별 협의…“오늘 결정서 초안 최종 심의”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-20T23:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317001?sid=100"
+     "title": "한국마사회 창원지사, 경남도 사회공헌 베품 부문 표창",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-20T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005858815?sid=102"
     }
    ]
   },
@@ -396,13 +366,45 @@
      "link": "https://m.entertain.naver.com/article/396/0000764235"
     }
    ]
+  },
+  {
+   "keyword": "북한, 당 전원회의 3일차",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-20T23:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "북한 노동당 전원회의 사흘째…내년도 정책 방향 최종 조율",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-20T23:28:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095526"
+    },
+    {
+     "title": "북한 \"어제 노동당 전원회의 3일차 회의…오늘 결정서 초안 최종 심의\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-20T23:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938280?sid=100"
+    },
+    {
+     "title": "북한 전원회의 3일차 분과별 협의…“오늘 결정서 초안 최종 심의”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-20T23:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012317001?sid=100"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1054,
-  "matched": 488,
-  "avgLeadMin": 813,
+  "flagged": 1053,
+  "matched": 486,
+  "avgLeadMin": 816,
   "recent": [
    {
     "keyword": "자산",
