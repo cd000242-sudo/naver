@@ -16,6 +16,7 @@ const shapes={
     layers:'M2 7 12 2l10 5-10 5Zm0 5 10 5 10-5M2 17l10 5 10-5',
     pencil:'m4 16 12-12 4 4-12 12H4Zm9-9 4 4M4 20h16',
     book:'M12 6q-4-3-10-1v14q5-2 10 1 5-3 10-1V5q-6-2-10 1Zm0 0v14',
+    download:'M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4',
     course:'m2 9 10-5 10 5-10 5Zm4 3v5q6 5 12 0v-5m4-3v7',
 };
 function Icon({name}:{name:keyof typeof shapes}){
@@ -229,11 +230,31 @@ function Classes({selection,done,setDone}:{
         </section>}
     </>;
 }
-function ComingSoon({paid}:{paid:boolean}){
+function Ebooks(){
+    const pdf='/ebooks/homefeed-starter-revised.pdf';
+    return <article className="cr-ebook" aria-labelledby="cr-ebook-title">
+        <div className="cr-book-art">
+            <a href={pdf} target="_blank" rel="noopener" aria-label="홈판 무료입문편 개정판 PDF 새 탭에서 읽기">
+                <img src="/ebooks/homefeed-starter-revised.jpg" width="700" height="980" alt="네이버 홈판, 내 글이 뜨는 길 표지"/>
+            </a>
+        </div>
+        <div className="cr-book-copy">
+            <div className="cr-edition"><Icon name="book"/>홈판 무료입문편 <span>개정판</span></div>
+            <h2 id="cr-ebook-title">네이버 홈판,<br/>내 글이 뜨는 길</h2>
+            <p>같은 카페 창가를 담은 두 장면 중 어디에 눈길이 갈까요? 대표 사진을 고르고 제목과 첫 문단을 쓴 뒤, 발행 7일 후 통계에서 다음 글감을 찾아보세요.</p>
+            <div className="cr-book-meta">리더남 지음　·　40쪽　·　PDF 4.5 MB</div>
+            <div className="cr-book-actions">
+                <a href={pdf} download="홈판_무료입문편_개정판.pdf"><Icon name="download"/>무료 PDF 다운로드</a>
+                <a href={pdf} target="_blank" rel="noopener">바로 읽기<Icon name="external"/></a>
+            </div>
+        </div>
+    </article>;
+}
+function PaidCourses(){
     return <section className="cr-upcoming">
-        <Icon name={paid?'course':'book'}/>
-        <h2>{paid?'유료 강의':'전자책'} 준비 중</h2>
-        <p>{paid?'과정별 커리큘럼과 수강 방법은 강의가 준비되는 대로 공개합니다.':'전자책이 출간되면 이곳에서 책 소개와 목차를 확인할 수 있습니다.'}</p>
+        <Icon name="course"/>
+        <h2>유료 강의 준비 중</h2>
+        <p>과정별 커리큘럼과 수강 방법은 강의가 준비되는 대로 공개합니다.</p>
         <Link to="/classroom">무료 강의 보러 가기 <Icon name="next"/></Link>
     </section>;
 }
@@ -248,7 +269,8 @@ export default function ClassroomPage(){
     const {tab}=selection;
     useEffect(()=>{
         const old=document.title;
-        document.title=(tab==='free'&&search.includes('lesson=')?selection.lesson.title+' | ':'')+'강의실 | 리더스프로';
+        const title=tab==='ebooks'?'전자책':tab==='free'&&search.includes('lesson=')?selection.lesson.title:'';
+        document.title=(title?title+' | ':'')+'강의실 | 리더스프로';
         return ()=>{document.title=old;};
     },[selection.lesson,tab,search]);
     return <div className="classroom">
@@ -261,6 +283,8 @@ export default function ClassroomPage(){
             </nav>
             {tab==='free'&&<Progress count={done.length}/>}
         </header>
-        {tab==='free'?<Classes selection={selection} done={done} setDone={setDone}/>:<ComingSoon paid={tab==='paid'}/>}
+        {tab==='free'&&<Classes selection={selection} done={done} setDone={setDone}/>}
+        {tab==='paid'&&<PaidCourses/>}
+        {tab==='ebooks'&&<Ebooks/>}
     </div>;
 }

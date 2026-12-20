@@ -105,6 +105,46 @@
 .cr-study-actions button:not([aria-pressed]):hover {background:#076246}
 .cr-study small {display:block;color:var(--cr-dim);font-size:13px;margin-top:10px}
 .cr-next-title {display:block;color:var(--cr-green);font-size:14px;font-weight:640;line-height:1.45;animation:cr-enter .25s ease-out}
+.cr-ebook {display:grid;grid-template-columns:43% 1fr;border-radius:24px;overflow:hidden;background:#fffdf8;border:1px solid var(--cr-line)}
+.cr-book-art {display:grid;place-items:center;padding:54px 0;background:linear-gradient(125deg,#b5ccc9 0%,#e4eee5 43%,#caddd0 43.3%,#a9c6b8)}
+.cr-book-art a {position:relative;display:block;width:61%;max-width:302px;transform:rotate(-5deg);transition:transform .3s;
+    box-shadow:2px 3px #fefbf2,3px 4px #a4aaa0,5px 6px #f6f3e8,6px 8px #0c3436,16px 26px 28px -8px #103e3980}
+.cr-book-art a::after {content:"";position:absolute;inset:0;background:linear-gradient(90deg,#05222670,transparent 2%,#fff1 3%,#03171945 4%,transparent 6%)}
+.cr-book-art img {width:100%;height:auto;display:block}
+.cr-book-copy {align-self:center;padding:42px clamp(32px,5.1vw,82px)}
+.cr-edition,.cr-book-actions,.cr-book-actions a {display:flex;align-items:center;gap:9px}
+.cr-edition {color:var(--cr-green);font-size:16px;font-weight:750}
+.cr-edition span {font-size:13px;padding:4px 8px;border-radius:6px;background:#ffe6d1;color:#923d1d}
+.cr-book-copy h2 {font-size:clamp(36px,4.1vw,56px);letter-spacing:-.055em;line-height:1.17;margin:19px 0 16px;font-weight:840;color:#0c3436}
+.cr-book-copy p {font-size:17px;color:#42564e;line-height:1.7;max-width:29em;text-wrap:pretty}
+.cr-book-meta {margin:22px 0;color:var(--cr-dim);font-size:15px;font-weight:580}
+.cr-book-actions {gap:12px;flex-wrap:wrap}
+.cr-book-actions a {justify-content:center;min-height:52px;padding:0 20px;font-size:16px;font-weight:740;border:1px solid #b3c5bb;border-radius:12px;color:#18493c}
+.cr-book-actions a[download] {background:var(--cr-green);border-color:transparent;color:white}
+@media(hover:hover){
+    .cr-book-art a:hover {transform:rotate(-2deg) translateY(-4px)}
+    .cr-book-actions a:hover {background:#e7f1e9}
+    .cr-book-actions a[download]:hover {background:#07583f}
+}
+@media(max-width:940px){
+    .cr-ebook {grid-template-columns:39% 1fr}
+    .cr-book-art a {width:72%}
+    .cr-book-copy {padding:32px 24px}
+    .cr-book-actions a {font-size:15px;padding:0 14px;gap:6px}
+}
+@media(max-width:715px){
+    .cr-ebook {grid-template-columns:1fr;border-radius:18px}
+    .cr-book-art {padding:26px 0 31px}
+    .cr-book-art a {width:clamp(122px,37vw,184px)}
+    .cr-book-copy {padding:22px 5% 25px}
+    .cr-book-copy h2 {font-size:32px;margin:12px 0}
+    .cr-book-copy p {font-size:15px;line-height:1.6}
+    .cr-book-meta {margin:16px 0;font-size:14px}
+    .cr-book-actions {gap:8px}
+    .cr-book-actions a {padding:0 7px;min-height:48px;flex:1}
+    .cr-book-actions a[download] {flex:1.6}
+}
+@media(max-width:365px){.cr-book-actions a {flex-basis:100%}}
 .cr-upcoming {text-align:center;padding:86px 24px;background:radial-gradient(ellipse at 50% 120%,#165b46,transparent 72%),#091f1b;color:white;border-radius:25px}
 .cr-upcoming>svg {width:65px;height:65px;color:#ffdc60;margin-bottom:21px;animation:cr-enter .45s ease-out}
 .cr-upcoming h2 {font-size:32px;letter-spacing:-.04em}
