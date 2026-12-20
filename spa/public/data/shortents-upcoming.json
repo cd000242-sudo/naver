@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T03:05:01.148Z",
+ "builtAt": "2026-12-20T03:15:04.146Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 대리인단 9명",
+   "keyword": "조희대 탄핵 대리인단 전관예우",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 75,
-   "recent20": 19,
-   "press": 49,
-   "firstArticleAt": "2026-12-20T01:36:00.000Z",
+   "articles90": 43,
+   "recent20": 5,
+   "press": 39,
+   "firstArticleAt": "2026-12-20T01:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국회측 법률대리인단 인선 완료...한동수·서상범·구성원 등 9명",
-     "press": "goodmorningcc.com",
-     "publishedAt": "2026-12-20T03:02:00.000Z",
-     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458041"
+     "title": "고개숙인 민주당 대표 \"가장 큰 책임은 나\"…탄핵소추단, 대리인단 9명 ...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-20T03:12:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008123"
     },
     {
-     "title": "曺 탄핵소추단, 한동수 변호사 등 법률대리인단 9명 발표",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-20T03:02:00.000Z",
-     "link": "https://www.ajunews.com/view/20261220115734942"
+     "title": "국회 소추단, 한동수 등 '조희대 탄핵' 대리인단 9명 발표",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-20T03:12:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097148"
     },
     {
-     "title": "김민석 \"조희대 탄핵은 민주주의 성장통, 내란에 사법부 당당했나\"",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-20T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540131?sid=100"
+     "title": "조희대 탄핵소추단, 대리인단 9명 선임…“전관예우가 아니라 실력”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-20T03:06:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612200017?mtm_campaign=naver"
     }
    ]
   },
@@ -48,30 +48,95 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-20T01:57:00.000Z",
+   "articles90": 11,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2026-12-20T02:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이재명 \"한국은행, 대구나 세종에서 독립적 업무수행 안 되는 것 아니다...",
-     "press": "businesspost.co.kr",
-     "publishedAt": "2026-12-20T02:56:00.000Z",
-     "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454898"
+     "title": "한국은행 지방 이전 논의에 대한 세종시 입장 발표",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-20T03:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787367"
     },
     {
-     "title": "[속보] 李대통령, 한국은행 이전 반발에 \"대구·세종서 독립 업무 안 되...",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-20T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139349?sid=100"
+     "title": "한국은행 세종 이전론…경제계 \"균형발전 넘어 정책 효율성\"",
+     "press": "joongdo.co.kr",
+     "publishedAt": "2026-12-20T03:04:00.000Z",
+     "link": "https://www.joongdo.co.kr/web/view.php?key=20261220010006925"
     },
     {
-     "title": "‘지방 이전 반대’ 한국은행에 힘 실은 국민의힘...이 대통령 “집권까...",
-     "press": "vop.co.kr",
-     "publishedAt": "2026-12-20T02:32:00.000Z",
-     "link": "https://vop.co.kr/A00001698173.html"
+     "title": "한국은행 세종 이전에 여성경제계 가세…지역 경제단체 2곳 잇따라 입장...",
+     "press": "ccdailynews.com",
+     "publishedAt": "2026-12-20T03:04:00.000Z",
+     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2457563"
+    }
+   ]
+  },
+  {
+   "keyword": "김윤식 팬미팅 소동 발생",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-20T02:11:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[엔터, 지금 뉴시스]김우빈 피지컬 와우, 팬미팅 난투극 아휴",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T03:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014394665"
+    },
+    {
+     "title": "배우 김윤식 첫 단독 팬미팅서 관객 간 몸싸움 영상 확산",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-20T02:36:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261220000026"
+    },
+    {
+     "title": "김윤식, 팬들과의 만남에 돌발 소동…객석 충돌 영상 확산",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-20T02:34:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853467"
+    }
+   ]
+  },
+  {
+   "keyword": "에너지",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 4,
+   "press": 3,
+   "firstArticleAt": "2026-12-20T02:58:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "SNT에너지 648억 원 규모 배열회수보일러 사업 수주",
+     "press": "idomin.com",
+     "publishedAt": "2026-12-20T03:10:00.000Z",
+     "link": "https://www.idomin.com/news/articleView.html?idxno=2022642"
+    },
+    {
+     "title": "[호주 청정에너지 경제를 가다 ①] 철광석 대신 그린철 수출…호주가 한...",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-20T03:08:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261220500017"
+    },
+    {
+     "title": "[호주 청정에너지 경제를 가다 ①] 석탄발전 문 닫자 배터리 들어섰다…...",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-20T03:02:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261220500016"
     }
    ]
   },
@@ -81,10 +146,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 4,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-20T01:43:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-20T01:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -95,113 +160,16 @@
      "link": "https://n.news.naver.com/mnews/article/001/0016509605?sid=101"
     },
     {
-     "title": "주유소 기름값 31주째 하락",
+     "title": "주유소 기름값 31주째 하락…평균 1800원대",
      "press": "news1.kr",
      "publishedAt": "2026-12-20T01:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354769?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/421/0009354772?sid=101"
     },
     {
      "title": "주유소 기름값 31주째 하락…5주 연속 평균 1800원대",
      "press": "news1.kr",
      "publishedAt": "2026-12-20T01:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009354768?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "지일주, 오늘 결혼합니다",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-20T01:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "열애설도 없었는데…오늘 동갑내기와 결혼하는 '41세' 유명 배우",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-20T02:30:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1184761"
-    },
-    {
-     "title": "지일주, 오늘(20일) 동갑내기 비연예인과 결혼…'멘사 회원·박사 합격'...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-20T01:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000499605"
-    },
-    {
-     "title": "지일주, 오늘(20일) ♥동갑내기 연인과 결혼…\"잘 살게요\" 행복",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-20T01:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000056958"
-    }
-   ]
-  },
-  {
-   "keyword": "에너지",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-20T02:20:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "[호주 청정에너지 경제를 가다 ①] 석탄발전 문 닫자 배터리 들어섰다…...",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-20T03:02:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261220500016"
-    },
-    {
-     "title": "현대건설, 2.1조 파푸아 LNG 수주…남태평양 뚫은 ‘K-에너지 플랜트’",
-     "press": "m.skyedaily.com",
-     "publishedAt": "2026-12-20T02:58:00.000Z",
-     "link": "https://m.skyedaily.com/news_view.html?ID=316496"
-    },
-    {
-     "title": "연간 600만 톤 규모 파푸아 LNG 플랜트…현대건설, 글로벌 에너지 영토 ...",
-     "press": "newstnt.com",
-     "publishedAt": "2026-12-20T02:20:00.000Z",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=735046"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 대통령 간담회",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-20T01:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이재명 대통령, 트럼프와 회담 마치고 귀국길…5박8일 美·페루 순방 마...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T02:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014394618?sid=100"
-    },
-    {
-     "title": "李대통령, 미국·페루 순방 마치고 귀국길...한미 안보협력 후속 과제",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-20T01:40:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74615"
-    },
-    {
-     "title": "영화 '대통령 김대중', 민주당 위기 속 관객 마음 얻을까",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-20T01:38:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1146034"
+     "link": "https://n.news.naver.com/mnews/article/421/0009354767?sid=101"
     }
    ]
   }
