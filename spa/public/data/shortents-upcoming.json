@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T01:54:37.082Z",
+ "builtAt": "2026-12-20T02:04:40.913Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,83 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 11,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "키움 히어로즈",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 33,
-   "recent20": 12,
-   "press": 28,
-   "firstArticleAt": "2026-12-20T01:01:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "키움, 이렇게까지 김호령에 진심이었나···‘구단 최대 규모’ 4년 55억...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-20T01:52:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/144/0001155848"
-    },
-    {
-     "title": "키움, 김호령 품었다…4년 55억원 투자로 외야 수비 강화",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-20T01:50:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853488"
-    },
-    {
-     "title": "'4년 총액 55억원'…키움, FA 외야수 김호령 영입",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-20T01:46:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/417/0001168533"
-    }
-   ]
-  },
-  {
-   "keyword": "비스포크 AI 콤보 공개",
+   "keyword": "현대건설 LNG 수주",
    "sources": [
     "nate"
    ],
    "articles90": 24,
-   "recent20": 4,
+   "recent20": 6,
    "press": 24,
-   "firstArticleAt": "2026-12-20T01:00:00.000Z",
+   "firstArticleAt": "2026-12-20T00:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성전자, CES2027서 세탁건조기 신제품 공개",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-12-20T01:52:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044641"
+     "title": "현대건설, 1조 규모 파푸아뉴기니 LNG 프로젝트 수주",
+     "press": "newslock.co.kr",
+     "publishedAt": "2026-12-20T02:02:00.000Z",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143002"
     },
     {
-     "title": "삼성전자, CES 2027서 '비스포크 AI 콤보' 신모델 공개",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-20T01:52:00.000Z",
-     "link": "http://www.breaknews.com/1261951"
+     "title": "현대건설, 파푸아뉴기니 600만톤 규모 LNG 플랜트 수주…남태평양 시장...",
+     "press": "socialvalue.kr",
+     "publishedAt": "2026-12-20T02:00:00.000Z",
+     "link": "https://www.socialvalue.kr/news/view/1065573784488197"
     },
     {
-     "title": "삼성전자, CES 2027서 비스포크 AI 콤보 신모델 공개…의류 관리 기능 확...",
-     "press": "press9.kr",
-     "publishedAt": "2026-12-20T01:50:00.000Z",
-     "link": "https://www.press9.kr/news/articleView.html?idxno=90542"
+     "title": "현대건설, 남태평양 파투아뉴기니에서 1조 700억 규모 초대형 에너지 사...",
+     "press": "public25.com",
+     "publishedAt": "2026-12-20T01:54:00.000Z",
+     "link": "https://www.public25.com/news/articleView.html?idxno=60528"
     }
    ]
   },
   {
    "keyword": "이재명 대통령 간담회",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-20T00:26:00.000Z",
+   "articles90": 19,
+   "recent20": 0,
+   "press": 12,
+   "firstArticleAt": "2026-12-20T01:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -109,46 +75,14 @@
    ]
   },
   {
-   "keyword": "김정은 중요 연설",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-20T00:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은, 당 전원회의서 내년 사업 방향 제시...대미·대남 메시지 주목",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-20T01:46:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74616"
-    },
-    {
-     "title": "김정은, 전원회의서 '중요연설'…세부내용 공개 안 해",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-20T01:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411795?sid=100"
-    },
-    {
-     "title": "김정은, 전원회의서 '중요 연설'…\"투쟁 지침\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-20T01:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938089?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "AI 사이버공격 급증",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-20T00:27:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-20T00:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -203,46 +137,38 @@
      "link": "https://n.news.naver.com/mnews/article/022/0004184369?sid=104"
     }
    ]
-  },
-  {
-   "keyword": "엄지성 2경기 연속골",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-20T00:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "엄지성, 2경기 연속골·시즌 6호골…英 무대 첫 두 자릿수 공격포인트",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T01:22:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/003/0014394479"
-    },
-    {
-     "title": "엄지성, 2경기 연속골 폭발…시즌 공격포인트 10개 달성",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-20T00:42:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97154"
-    },
-    {
-     "title": "스완지시티 엄지성, 2경기 연속골…시즌 공격포인트 ‘두 자릿수’",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-20T00:34:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/028/0002837642"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1203,
-  "matched": 587,
-  "avgLeadMin": 912,
+  "flagged": 1201,
+  "matched": 588,
+  "avgLeadMin": 907,
   "recent": [
+   {
+    "keyword": "놀면 뭐하니 95 서울가요제",
+    "hitKeyword": "로이킴 서울가요제 대상",
+    "hitAt": "2026-12-20T11:00:00+09:00",
+    "leadMin": 76
+   },
+   {
+    "keyword": "놀면 뭐하니? 95 서울가요제",
+    "hitKeyword": "로이킴 서울가요제 대상",
+    "hitAt": "2026-12-20T11:00:00+09:00",
+    "leadMin": 56
+   },
+   {
+    "keyword": "엄지성 2경기 연속골",
+    "hitKeyword": "엄지성 시즌 6호골",
+    "hitAt": "2026-12-20T11:00:00+09:00",
+    "leadMin": 25
+   },
+   {
+    "keyword": "광진문화예술회관 화재",
+    "hitKeyword": "광진문화예술회관 화재",
+    "hitAt": "2026-12-20T11:00:00+09:00",
+    "leadMin": 15
+   },
    {
     "keyword": "내년 실손보험료 인상",
     "hitKeyword": "실손보험료 인상 전망",
@@ -278,30 +204,6 @@
     "hitKeyword": "놀뭐 김민석 금상",
     "hitAt": "2026-12-20T08:30:00+09:00",
     "leadMin": 1020
-   },
-   {
-    "keyword": "굿파트너 2",
-    "hitKeyword": "굿파트너2 권해효",
-    "hitAt": "2026-12-20T08:30:00+09:00",
-    "leadMin": 26
-   },
-   {
-    "keyword": "트럼프 주한미군 철수",
-    "hitKeyword": "트럼프 거래주의",
-    "hitAt": "2026-12-20T08:30:00+09:00",
-    "leadMin": 26
-   },
-   {
-    "keyword": "엄지성",
-    "hitKeyword": "엄지성 2경기 연속골",
-    "hitAt": "2026-12-20T08:00:00+09:00",
-    "leadMin": 409
-   },
-   {
-    "keyword": "1255회 로또 당첨 번호",
-    "hitKeyword": "로또 1255회 당첨",
-    "hitAt": "2026-12-20T08:00:00+09:00",
-    "leadMin": 6
    }
   ]
  }
