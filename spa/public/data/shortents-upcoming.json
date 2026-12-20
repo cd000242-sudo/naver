@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T22:26:34.121Z",
+ "builtAt": "2026-12-20T22:36:37.224Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "경찰 우회전 집중단속",
+   "keyword": "미 상원 반도체 수출통제법 통과",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-20T21:00:00.000Z",
-   "exclusive": false,
+   "articles90": 13,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-20T21:11:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "경찰 우회전 집중단속 관심…일시정지 기준과 범칙금 6만원, 벌점은?",
+     "title": "미 상원 반도체 수출통제법 통과…삼성전자·SK하이닉스 악재일까, 호재...",
      "press": "topstarnews.net",
-     "publishedAt": "2026-12-20T22:22:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305570"
+     "publishedAt": "2026-12-20T22:34:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305585"
     },
     {
-     "title": "“범칙금 6만원에 벌점 15점”…오늘부터 경찰이 집중단속하는 ‘이것’",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-20T22:14:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1184891"
+     "title": "美 상원, NDAA 부결 속 '반도체 수출통제 패키지' 만장일치 단독 통과",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-20T22:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003498929?sid=105"
     },
     {
-     "title": "경찰, 오늘부터 3개월간 우회전 일시정지 집중단속",
-     "press": "womennews.co.kr",
-     "publishedAt": "2026-12-20T22:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/310/0000142824?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "총학 공동행동 23일 탄핵반대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-20T21:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "총학 공동행동 23일 탄핵반대 국회 행진…고려대 이어 부산대·연세대 ...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-20T22:14:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305564"
-    },
-    {
-     "title": "[YTN 실시간뉴스] 총학공동행동 \"정치보복 반대 23일 총궐기\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-20T21:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449602?sid=100"
-    },
-    {
-     "title": "전국대학 총학 \"조희대 탄핵은 정치보복…23일 총궐기\"[간추린 주말 뉴...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T21:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014395323?sid=104"
+     "title": "美 상원, 대중 반도체 수출통제 강화법 만장일치 통과",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-20T22:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972609?sid=104"
     }
    ]
   },
@@ -107,44 +75,46 @@
    ]
   },
   {
-   "keyword": "자산",
+   "keyword": "스테파니의 23세 연상 남친 공개",
    "sources": [
-    "google"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-20T21:52:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-20T21:20:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "[디지털자산법의 역설①] 금융사처럼 규제하고 금융사처럼 영업은 못 한...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-20T22:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168493?sid=101"
+     "title": "스테파니 23살 연상 美 남친, 4살 차이 장모에 '미미' 애칭…\"둘이 친구...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-20T22:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004476864"
     },
     {
-     "title": "한국자산신탁, 신규 수주 절반 이상 정비사업…광명 재건축으로 사업축...",
-     "press": "socialvalue.kr",
-     "publishedAt": "2026-12-20T22:06:00.000Z",
-     "link": "https://www.socialvalue.kr/news/view/1065596874392387"
+     "title": "스테파니, '62세' ♥남친과 6년째 열애…엄마와 고작 4살 차이 (미우새)...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-20T22:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002091552"
     },
     {
-     "title": "“월급 250 중에 200 저축” 50억 자산가 비결",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-20T22:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841360?sid=101"
+     "title": "‘39세’ 스테파니, 62세 남친과 母 나이 차 고작 4살…“엄마랑 친구잖...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-20T21:51:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001311556"
     }
    ]
   },
   {
    "keyword": "북한 당 회의 3일차",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-20T21:36:00.000Z",
    "exclusive": false,
@@ -169,110 +139,32 @@
      "link": "https://n.news.naver.com/mnews/article/018/0006428402?sid=100"
     }
    ]
-  },
-  {
-   "keyword": "배당",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-20T21:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미스토홀딩스, 4분기 비수기 통과 후 고배당 매력 '부각'…\"완만한 주가...",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-20T22:22:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=759972"
-    },
-    {
-     "title": "[더벨][우진아이엔에스 밸류업 시험대] 4년만에 되살린 배당, 재원 50억...",
-     "press": "thebell.co.kr",
-     "publishedAt": "2026-12-20T22:02:00.000Z",
-     "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612152243295040101460"
-    },
-    {
-     "title": "14년 악몽 이제 끝나나…3만6천명 부산저축銀 피해자, 추가 배당 길 열려",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-20T21:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005780427?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "황희찬",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-20T20:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'황소가 살아났다' 황희찬, 옌스와 '코리안 더비' 골…2경기 연속 득점",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-20T22:24:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/079/0004222168"
-    },
-    {
-     "title": "[오피셜] 'MOM' 황희찬, 2경기 연속골에 샬케 시즌 첫 홈 득점까지… 옌...",
-     "press": "besteleven.com",
-     "publishedAt": "2026-12-20T22:00:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/343/0000149942"
-    },
-    {
-     "title": "대한민국 국가대표 황희찬, 옌스 카스트로프 무너뜨렸다…2경기 연속골...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-20T21:05:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000091681"
-    }
-   ]
-  },
-  {
-   "keyword": "김장훈 임원희 정자 채취 실패",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-20T21:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "63세 김장훈 56세 임원희, 정자 검사 실패 \"주사기로 뽑아줘\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T22:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014395359"
-    },
-    {
-     "title": "정자 채취는 둘 다 못 해놓고…김장훈이 임원희에 훈수 두자 ‘돌싱’ ...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-20T22:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001150738"
-    },
-    {
-     "title": "64세 김장훈, 57세 임원희 보다 남성호르몬 높아 의사도 깜짝 “나이 보...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-20T21:07:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001198734"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1063,
-  "matched": 502,
-  "avgLeadMin": 853,
+  "flagged": 1062,
+  "matched": 504,
+  "avgLeadMin": 850,
   "recent": [
+   {
+    "keyword": "경찰 우회전 집중단속",
+    "hitKeyword": "우회전 3개월 집중단속",
+    "hitAt": "2026-12-21T07:30:00+09:00",
+    "leadMin": 54
+   },
+   {
+    "keyword": "황희찬",
+    "hitKeyword": "황희찬 득점 샬케 승리",
+    "hitAt": "2026-12-21T07:30:00+09:00",
+    "leadMin": 24
+   },
+   {
+    "keyword": "미 국방수권법 처리 무산",
+    "hitKeyword": "미 국방수권법 처리 무산",
+    "hitAt": "2026-12-21T07:30:00+09:00",
+    "leadMin": 13
+   },
    {
     "keyword": "미국 정부 AI 해킹",
     "hitKeyword": "아텍스 AI 해킹 악용",
@@ -314,24 +206,6 @@
     "hitKeyword": "리센느 유튜브 휴방",
     "hitAt": "2026-12-20T23:00:00+09:00",
     "leadMin": 3414
-   },
-   {
-    "keyword": "송승환 유튜브 종료",
-    "hitKeyword": "리센느 유튜브 휴방",
-    "hitAt": "2026-12-20T23:00:00+09:00",
-    "leadMin": 3392
-   },
-   {
-    "keyword": "리센느 원이 팬사인회 불참",
-    "hitKeyword": "리센느 유튜브 휴방",
-    "hitAt": "2026-12-20T23:00:00+09:00",
-    "leadMin": 1971
-   },
-   {
-    "keyword": "리센느 원이, 건강 문제로 불참",
-    "hitKeyword": "리센느 유튜브 휴방",
-    "hitAt": "2026-12-20T23:00:00+09:00",
-    "leadMin": 1931
    }
   ]
  }
