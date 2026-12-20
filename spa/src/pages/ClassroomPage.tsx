@@ -1,7 +1,6 @@
 import {useEffect,useRef,useState} from 'react';
 import {Link,useLocation,useNavigate} from 'react-router-dom';
 import {courses,lessons,locate,readProgress,timeLabel,videoSource,type Lesson,type Selection} from '../lib/classroom.mjs';
-import {FlowGuide} from '../components/products/FlowGuide';
 import './ClassroomPage.css';
 
 const progressKey='leaderspro.classroom.done.v1';
@@ -183,7 +182,6 @@ export default function ClassroomPage(){
                 </Link>)}
                 {tab==='free'&&<a className="cr-jump" href="#course-list">목록<Icon name="down"/></a>}
             </nav>
-            <FlowGuide/>
         </header>
         {tab==='free'?<Classes selection={selection}/>:<ComingSoon paid={tab==='paid'}/>}
     </div>;

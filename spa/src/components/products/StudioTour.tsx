@@ -1,7 +1,5 @@
 import {useRef,useState,type KeyboardEvent} from 'react';
 import {studioTools,type StudioTool} from '../../lib/studioTour';
-import {studioScenes} from '../../lib/flowGuide';
-import {FlowGuide} from './FlowGuide';
 import './StudioTour.css';
 
 const count=studioTools.length;
@@ -44,10 +42,7 @@ export function StudioTour(){
         panel.current?.scrollIntoView({block:'start'});
     }
     return <section className="st-tour" id="worker-studio-tools" aria-labelledby="st-title">
-        <div className="st-tour-heading">
-            <h3 id="st-title">제작 스튜디오의 {count}가지 메뉴</h3>
-            <FlowGuide key={tool.id} seed={studioScenes[tool.id]}/>
-        </div>
+        <h3 id="st-title">제작 스튜디오의 {count}가지 메뉴</h3>
         <p>메뉴를 고르면 교육용 화면과 함께 준비할 자료, 만드는 순서, 완성 후 확인할 점을 볼 수 있습니다.</p>
         <div className="st-tabs" ref={tabs} role="tablist" aria-label="제작 스튜디오 메뉴" onKeyDown={navigate}>
             {studioTools.map((item,i)=><button type="button" key={item.id} role="tab" id={'st-tab-'+item.id}

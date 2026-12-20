@@ -48,11 +48,19 @@ test('무료 강의는 재생 전 플레이어를 불러오지 않고 회차 선
   assert.ok(html.includes('/vi/'+id+'/maxresdefault.jpg'));
   assert.doesNotMatch(html,/<iframe/);
   assert.match(html,/수강 완료/);
-  assert.match(html,/Google Flow/);
+  assert.doesNotMatch(html,/Google Flow|flow-trigger|flow\.google\.com/);
  }
  assert.match(page('/classroom'),/4·5화 공개 예정/);
  const layout=readFileSync(new URL('../src/components/Layout.tsx',import.meta.url),'utf8');
  assert.match(layout,/musicOff[^;]*classroom/);
+});
+test('Google Flow 영상 제작은 웹 강의실과 워커 소개에 노출하지 않는다',()=>{
+ const StudioTour=createLoader()('../../src/components/products/StudioTour.tsx').StudioTour;
+ const studio=renderToStaticMarkup(React.createElement(StudioTour));
+ assert.equal((studio.match(/role="tab"/g)||[]).length,12);
+ for(const html of [studio,page('/classroom'),page('/classroom?tab=paid'),page('/classroom?tab=ebooks')]){
+  assert.doesNotMatch(html,/Google Flow|flow-trigger|flow\.google\.com/);
+ }
 });
 test('유료 강의와 전자책은 예약이나 판매 없이 분리된다',()=>{
  for(const [tab,label] of [['paid','유료 강의'],['ebooks','전자책']]){
