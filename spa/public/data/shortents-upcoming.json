@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T01:14:23.419Z",
+ "builtAt": "2026-12-20T01:24:27.361Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,22 +11,22 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "우리은행 해남 태양광 금융주선",
+   "keyword": "우리은행 해남 태양광 5819억 주선",
    "sources": [
     "nate"
    ],
-   "articles90": 51,
+   "articles90": 43,
    "recent20": 1,
-   "press": 51,
+   "press": 43,
    "firstArticleAt": "2026-12-20T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국민성장펀드 1호 태양광 떴다…우리은행, ‘해남 태양광’ 5천819억 금...",
-     "press": "globalepic.co.kr",
-     "publishedAt": "2026-12-20T01:10:00.000Z",
-     "link": "https://www.globalepic.co.kr/view.php?ud=2026122010042654267cc35ccc5c_29"
+     "title": "우리은행, 국내 최대 '해남 태양광' 5819억원 금융주선",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-20T01:14:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2032956"
     },
     {
      "title": "우리은행, 해남 태양광 발전사업에 5819억원 공급",
@@ -48,29 +48,29 @@
     "signal.bz"
    ],
    "articles90": 20,
-   "recent20": 7,
+   "recent20": 6,
    "press": 19,
-   "firstArticleAt": "2026-12-19T23:46:00.000Z",
+   "firstArticleAt": "2026-12-19T23:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울대도 '조희대 탄핵 규탄' 학생총회 추진…대학가 확산",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-20T01:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001046780?sid=102"
+    },
+    {
+     "title": "서울대 총학생회, 22일 학생총회 열어 조희대 대법원장 탄핵소추 규탄 ...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-20T01:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000164372?sid=102"
+    },
     {
      "title": "서울대도 '대법원장 탄핵소추 규탄' 논의…22일 학생총회",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-20T01:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016509510?sid=102"
-    },
-    {
-     "title": "서울대도 22일 학생총회…'조희대 탄핵' 규탄 안건 표결",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-20T01:08:00.000Z",
-     "link": "https://www.ajunews.com/view/20261220100405646"
-    },
-    {
-     "title": "중앙대, 내일 '조희대 탄핵' 학생총회…서울·연세대 22일",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-20T01:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983427?sid=102"
     }
    ]
   },
@@ -79,9 +79,9 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 3,
-   "press": 18,
+   "articles90": 17,
+   "recent20": 2,
+   "press": 17,
    "firstArticleAt": "2026-12-20T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -112,30 +112,62 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 10,
-   "recent20": 10,
-   "press": 10,
+   "articles90": 17,
+   "recent20": 13,
+   "press": 15,
    "firstArticleAt": "2026-12-20T01:01:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'호령존' 고척 이전! 김호령 4년 55억원에 키움행…4년 만에 외부 FA 영입...",
-     "press": "spochoo.com",
-     "publishedAt": "2026-12-20T01:11:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/529/0000079595"
+     "title": "FA 중견수 김호령, 키움과 4년 최대 55억원 계약...구단 최대 계약",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-20T01:23:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/018/0006428140"
     },
     {
-     "title": "키움, FA 외야수 김호령 잡았다…4년 총액 55억 원 계약",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-20T01:10:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/421/0009354730"
+     "title": "키움, FA 외야수 김호령 영입 '4년 총 55억원'",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-20T01:21:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/422/0000938086"
     },
     {
-     "title": "김호령 키움행…‘FA 계약 체결’ 계약기간 4년, 총액 55억원",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-20T01:07:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/396/0000764176"
+     "title": "FA 김호령, KIA 떠나 키움 유니폼 입는다…4년 55억원 계약",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T01:19:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/003/0014394472"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 대통령 간담회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 6,
+   "press": 9,
+   "firstArticleAt": "2026-12-20T00:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 이 대통령, 귀국 올라… 김 여사와 함께 기자단 소통으로 순방 ...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-20T01:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972470?sid=100"
+    },
+    {
+     "title": "이재명 대통령, 美·페루 순방 마치고 기자 간담회…습지 산책 2시간 소...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-20T01:22:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853482"
+    },
+    {
+     "title": "李대통령, 5박9일 미→페루→미 순방 종료…21일 귀국",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-20T01:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005457732?sid=100"
     }
    ]
   },
@@ -147,10 +179,16 @@
    "articles90": 9,
    "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-19T23:46:00.000Z",
+   "firstArticleAt": "2026-12-20T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“삼전닉스 떨어질 때 샀는데”…AI株 폭락에 속수무책 [머니+]",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-20T01:20:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261220023155679"
+    },
     {
      "title": "AI 해킹 넉 달 새 91배로… 전산망 멈출까, 협상가까지 구해 둔 CEO들",
      "press": "chosun.com",
@@ -162,44 +200,6 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-20T00:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006428118?sid=105"
-    },
-    {
-     "title": "AI 사이버 공격 넉 달 새 91배로...공포에 빠진 글로벌 CEO들",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-20T00:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449350?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 대통령, 기자 간담회",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 8,
-   "press": 5,
-   "firstArticleAt": "2026-12-20T01:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 숨 가쁜 정상외교 마친 李대통령, 기자단과 소통 행사",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-20T01:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428133?sid=100"
-    },
-    {
-     "title": "李대통령, 美 플로리다 습지공원서 순방 기자단과 간담회",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-20T01:08:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450488"
-    },
-    {
-     "title": "[포토] 이재명 대통령, 美 플로리다서 기자단과 소통 행보",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-20T01:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428131?sid=100"
     }
    ]
   },
@@ -209,38 +209,38 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-19T23:50:00.000Z",
+   "firstArticleAt": "2026-12-19T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "16명 숨진 세르비아 TNT 공장 폭발…美정보당국 \"러 스파이 소행\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-20T01:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428139?sid=104"
+    },
+    {
+     "title": "우호국까지 겨눴나…美 정보 “세르비아 군수공장 폭발 배후는 러”",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-20T01:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009354734?sid=104"
+    },
     {
      "title": "\"우크라 버팀목은 궤멸\" 유럽 전역 겨냥한 러시아의 새로운 전쟁 [자막...",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-20T00:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002449362?sid=104"
-    },
-    {
-     "title": "미국 \"러 스파이가 세르비아 폭발 배후\"… 세르비아는 국제사회에 수사...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-20T00:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972461?sid=104"
-    },
-    {
-     "title": "세르비아 폭발 러시아 배후설…美 정보당국 지목, 우방국 공격 의혹 왜...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-19T23:56:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305119"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1206,
-  "matched": 589,
-  "avgLeadMin": 922,
+  "flagged": 1205,
+  "matched": 588,
+  "avgLeadMin": 920,
   "recent": [
    {
     "keyword": "굿파트너 2",
