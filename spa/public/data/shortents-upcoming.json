@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T23:36:57.460Z",
+ "builtAt": "2026-12-20T23:47:01.512Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "이 대통령 순방 귀국",
+   "keyword": "이 대통령 귀국",
    "sources": [
     "daum"
    ],
-   "articles90": 58,
-   "recent20": 7,
-   "press": 50,
-   "firstArticleAt": "2026-12-20T22:08:00.000Z",
+   "articles90": 52,
+   "recent20": 5,
+   "press": 47,
+   "firstArticleAt": "2026-12-20T22:18:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령, 순방 마치고 귀국…한준호 장관은 불참",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-20T23:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841370?sid=100"
+    },
+    {
+     "title": "이재명 대통령, G20·페루·한미정상회담 마치고 귀국 [뉴시스Pic]",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T23:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014395464?sid=100"
+    },
     {
      "title": "李대통령 귀국, 한준호 모습은 공항서 안 보여",
      "press": "viewsnnews.com",
      "publishedAt": "2026-12-20T23:32:00.000Z",
      "link": "https://www.viewsnnews.com/article?q=240491"
-    },
-    {
-     "title": "李대통령 지지율 4주째 하락해 29.3%…호남도 돌아섰다",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-20T23:28:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221081916973"
-    },
-    {
-     "title": "李대통령 G20·페루·한미 정상회담 마치고 귀국…한준호 영접 불참",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-20T23:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622057?sid=100"
     }
    ]
   },
   {
-   "keyword": "내년 1분기 전기요금 동결",
+   "keyword": "전기요금 동결",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 32,
-   "recent20": 21,
-   "press": 27,
+   "articles90": 41,
+   "recent20": 19,
+   "press": 33,
    "firstArticleAt": "2026-12-20T23:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 내년 1분기 전기요금 동결…연료비 조정단가 '+5원' 유지",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-20T23:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124047?sid=101"
+     "title": "전기요금 19분기째 동결…한전 재무 부담에 연료비 연동제 손질하나",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-20T23:46:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157693"
     },
     {
-     "title": "한전, 내년 1분기 전기요금 현수준서 동결",
-     "press": "mbnmoney.mbn.co.kr",
-     "publishedAt": "2026-12-20T23:32:00.000Z",
-     "link": "http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005988190"
+     "title": "내년 1분기 전기요금 동결...연료비 상승에 한전 재무 부담 지속",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-20T23:46:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572421"
     },
     {
-     "title": "[속보]내년 1분기 전기요금 동결…연료비 조정단가 kWh당 5원 유지",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-20T23:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622059?sid=101"
+     "title": "내년 1분기 전기요금 동결…연료비 조정단가 ‘+5원’ 유지",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-20T23:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012317017?sid=101"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-20T22:08:00.000Z",
+   "articles90": 18,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-20T22:27:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -107,67 +107,67 @@
    ]
   },
   {
-   "keyword": "대학가 탄핵 규탄",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-20T22:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조국 \"민주당, 탄핵 이제와서 죄송?\"…김민석 \"여론 변할 것\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-20T23:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983527?sid=100"
-    },
-    {
-     "title": "국민의힘 장동혁·정점식, 대법원장 탄핵·국정 현안 대응 나서",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-20T23:26:00.000Z",
-     "link": "http://www.breaknews.com/1262019"
-    },
-    {
-     "title": "李 모교도 \"의에 죽고 참에 살자\"…'曺탄핵 반대' 94.78%, 전국 대학 총...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-20T23:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001046917?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "국방수권법 연내 처리 무산",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-20T22:08:00.000Z",
+   "articles90": 17,
+   "recent20": 4,
+   "press": 17,
+   "firstArticleAt": "2026-12-20T22:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미 국방수권법 상원 처리 무산…주한미군 감축 영향 촉각",
-     "press": "news.jtbc.co.kr",
+     "title": "美 국방수권법 65년 만에 연내 처리 무산…주한미군 감축 견제 공백",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-20T23:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428454?sid=101"
+    },
+    {
+     "title": "미국 국방수권법 65년 만에 연내 처리 무산",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-20T23:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983529?sid=104"
+    },
+    {
+     "title": "미국 국방수권법 연내 처리 사실상 무산···주한미군감축 견제 공백 생...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-20T23:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003490195?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "李대통령 페루 귀국",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-20T22:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령 지지율 4주째 하락해 29.3%…호남도 돌아섰다",
+     "press": "ajunews.com",
      "publishedAt": "2026-12-20T23:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000526524?sid=104"
+     "link": "https://www.ajunews.com/view/20261221081916973"
     },
     {
-     "title": "美국방수권법 65년만에 연내처리 무산…주한미군감축 견제 공백 우려",
-     "press": "tjb.co.kr",
+     "title": "李대통령 G20·페루·한미 정상회담 마치고 귀국…한준호 영접 불참",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-20T23:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622057?sid=100"
+    },
+    {
+     "title": "李대통령 \"대구·세종서도 독립업무 가능\"…연일 한은 지방이전 압박",
+     "press": "news.tvchosun.com",
      "publishedAt": "2026-12-20T23:18:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107462"
-    },
-    {
-     "title": "미 상원 '반도체 수출통제법' 통과…국방수권법은 무산",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-20T23:12:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56214"
+     "link": "https://n.news.naver.com/mnews/article/448/0000658629?sid=100"
     }
    ]
   },
@@ -179,10 +179,16 @@
    "articles90": 11,
    "recent20": 2,
    "press": 9,
-   "firstArticleAt": "2026-12-20T22:12:00.000Z",
+   "firstArticleAt": "2026-12-20T22:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "임성재·황유민 제친 홍현지, 골프존 차이나 오픈 제패…10억 '잭폿'",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-20T23:38:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/421/0009355623"
+    },
     {
      "title": "홍현지, 골프존 차이나 오픈 정상… 상금 10억원 '잭팟'",
      "press": "m-i.kr",
@@ -194,12 +200,38 @@
      "press": "enewstoday.co.kr",
      "publishedAt": "2026-12-20T23:25:00.000Z",
      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506513"
+    }
+   ]
+  },
+  {
+   "keyword": "김민수 3호골 레인저스 승리",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-20T22:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'김민수 골' 레인저스, 하츠 제압…'양현준 도움' 셀틱도 승리(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T23:40:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/003/0014395472"
     },
     {
-     "title": "정상회담 다음날 골프친 트럼프…'부정선거' 군불떼기",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-20T23:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658627?sid=104"
+     "title": "김민수, 2경기 연속골…레인저스 4-1 완승, 선두 탈환",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-20T23:33:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/421/0009355612"
+    },
+    {
+     "title": "스코틀랜드 레인저스 김민수 또 터졌다...황희찬도 2경기 연속골",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-20T23:27:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/025/0003574006"
     }
    ]
   },
@@ -210,7 +242,7 @@
     "nate"
    ],
    "articles90": 8,
-   "recent20": 5,
+   "recent20": 2,
    "press": 7,
    "firstArticleAt": "2026-12-20T23:00:00.000Z",
    "exclusive": false,
@@ -242,71 +274,101 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 6,
-   "recent20": 6,
-   "press": 5,
-   "firstArticleAt": "2026-12-20T23:18:00.000Z",
+   "articles90": 7,
+   "recent20": 7,
+   "press": 6,
+   "firstArticleAt": "2026-12-20T23:28:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "[2026 반도체·AI 10대 뉴스] 삼성전자·SK하이닉스 분기 이익 190조···...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-20T23:30:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751231"
+     "title": "윤석열 계엄 직후 9번, 이번엔 0번…MBC '뉴스데스크' 클로징 논란 커진...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-20T23:46:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221084247041"
     },
     {
-     "title": "양천구, 올해 10대 뉴스 1위 '서남선·강북횡단선 재추진 본격화'",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-20T23:28:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033265"
+     "title": "양천구민 10대 뉴스 선정 ··· 교통망 확충 1위",
+     "press": "news.lghellovision.net",
+     "publishedAt": "2026-12-20T23:38:00.000Z",
+     "link": "http://news.lghellovision.net/news/articleView.html?idxno=566720"
     },
     {
-     "title": "불타는 이스라엘...정권 바뀌자 뒤집힌 역전극 [자막뉴스]",
+     "title": "집 앞이 '폭삭' 무너져...신축 아파트 앞 황당한 광경 [자막뉴스]",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-20T23:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449622?sid=104"
+     "publishedAt": "2026-12-20T23:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449630?sid=102"
     }
    ]
   },
   {
-   "keyword": "전원회의 분과별 협의",
+   "keyword": "북한, 당 전원회의 3일차",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
+   "articles90": 3,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-20T22:07:00.000Z",
+   "firstArticleAt": "2026-12-20T23:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "북한 노동당 전원회의 사흘째…내년도 정책 방향 최종 조율",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-20T23:28:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095526"
+    },
+    {
+     "title": "북한 \"어제 노동당 전원회의 3일차 회의…오늘 결정서 초안 최종 심의\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-20T23:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938280?sid=100"
+    },
     {
      "title": "북한 전원회의 3일차 분과별 협의…“오늘 결정서 초안 최종 심의”",
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-20T23:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012317001?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "자영업",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-20T23:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[경제 시그널] 반도체 호황에도 민생은 한파…소비 위축·자영업 연체 급...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-20T23:40:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9821"
     },
     {
-     "title": "北, '연말 전원회의' 사흘째…분과별 협의회 진행",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-20T22:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009355541?sid=100"
+     "title": "5대 은행 자영업자 대출 연체액 45% 급증…2조3000억원 육박",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-20T23:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016565?sid=101"
     },
     {
-     "title": "北 전원회의 3일차…오늘 정치국 확대회의서 결정서 초안 심의",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-20T22:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014395339?sid=100"
+     "title": "고금리·경기 침체에 벼랑 끝 자영업…대출 연체액 45% 급증",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-20T23:07:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095521"
     }
    ]
   },
   {
    "keyword": "스테파니와 23살 연상 남친 러브스토리",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
@@ -338,9 +400,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1051,
-  "matched": 490,
-  "avgLeadMin": 815,
+  "flagged": 1054,
+  "matched": 488,
+  "avgLeadMin": 813,
   "recent": [
    {
     "keyword": "자산",
