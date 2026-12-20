@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T00:24:06.954Z",
+ "builtAt": "2026-12-20T00:34:09.931Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,47 +11,112 @@
  "measured": 14,
  "candidates": [
   {
-   "keyword": "놀면 뭐하니",
+   "keyword": "서울대 학생총회 대법원장 탄핵",
    "sources": [
-    "nate",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-19T23:14:00.000Z",
+   "articles90": 12,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-19T23:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "로이킴, '놀면 뭐하니' 95 서울가요제 대상 \"더 가볍게 내년 나아가길\"",
-     "press": "joynews24.com",
+     "title": "고려대 이어 서울대도 '대법원장 탄핵 규탄' 학생총회…22일 개최",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-20T00:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014394410?sid=102"
+    },
+    {
+     "title": "李 정부서 발탁된 이병태, '曺 탄핵' 반대 여론에 … \"이재명 정권, 사실...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-20T00:22:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/20/2026122050016.html"
+    },
+    {
+     "title": "서울대 학생총회서 조희대 탄핵소추 규탄 논의…22일 개최",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-20T00:14:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787287"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-19T23:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"전쟁과 사랑이 빚어낸 웅장한 서사\" JTBC 드라마 '신의 구슬'...안보현...",
+     "press": "lecturernews.com",
+     "publishedAt": "2026-12-20T00:32:00.000Z",
+     "link": "https://www.lecturernews.com/news/articleView.html?idxno=215707"
+    },
+    {
+     "title": "'신의 구슬' 안보현x이성민, 몽골군에 대승",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-20T00:30:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612200022"
+    },
+    {
+     "title": "'신의 구슬' 안보현X이성민, 피의 사투 끝 대승...최광록 퇴각 [종합]",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-20T00:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021816"
+    }
+   ]
+  },
+  {
+   "keyword": "AI 사이버공격 급증",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-19T23:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "사이버 공격 급증에 CEO들 비상…통조림·생수 사 모으기도",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-20T00:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972463?sid=104"
+    },
+    {
+     "title": "국내 대기업 해킹 사고 12월에만 68건…작년 대비 10배 급증",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-20T00:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983421?sid=101"
+    },
+    {
+     "title": "AI가 해커의 무기가 됐다…사이버 공격 넉달새 91배 폭증",
+     "press": "dt.co.kr",
      "publishedAt": "2026-12-20T00:12:00.000Z",
-     "link": "http://www.joynews24.com/view/9990022"
-    },
-    {
-     "title": "로이킴, ‘놀면 뭐하니?’ 95 서울가요제 대상…“초심 다지겠다”",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-20T00:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001288843"
-    },
-    {
-     "title": "'놀면 뭐하니' 로이킴, 강산에의 '넌 할 수 있어'로 대상…세대를 울린...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-19T23:52:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853452"
+     "link": "https://n.news.naver.com/mnews/article/029/0003065318?sid=104"
     }
    ]
   },
   {
    "keyword": "세르비아 폭발 러시아 배후",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-19T23:02:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-19T23:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,67 +141,35 @@
    ]
   },
   {
-   "keyword": "신의 구슬",
+   "keyword": "굿파트너 2",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-19T23:40:00.000Z",
+   "articles90": 5,
+   "recent20": 3,
+   "press": 5,
+   "firstArticleAt": "2026-12-19T23:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'신의 구슬' 안보현X이성민, 피의 사투 끝 대승...최광록 퇴각 [종합]",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-20T00:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021816"
+     "title": "'굿파트너2' 장나라, 권해효 정체에 극한 분노…최고 17.9% 시청률 폭발",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-20T00:26:00.000Z",
+     "link": "http://www.joynews24.com/view/9990023"
     },
     {
-     "title": "임윤성, '신의 구슬' OST '숨이 다할 때까지' 공개...강렬한 투지 담아",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-20T00:14:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791122"
-    },
-    {
-     "title": "하윤경, 절벽도 단숨에 오르는 거침없는 액션…‘신의 구슬’ 걸승의 반...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-19T23:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005655469"
-    }
-   ]
-  },
-  {
-   "keyword": "이란 호르무즈 유조선 폭발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-19T23:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "호르무즈 해협 유조선 4척 화재 주장…이란, 일요일 아침까지 선박 운항...",
-     "press": "radiokorea.com",
+     "title": "'굿파트너2', 시청률 15.6%로 반등",
+     "press": "stoo.com",
      "publishedAt": "2026-12-20T00:20:00.000Z",
-     "link": "https://www.radiokorea.com/news/article.php?uid=513183"
+     "link": "http://www.stoo.com/article.php?aid=110451982975"
     },
     {
-     "title": "이란 혁명수비대 \"호르무즈서 하루 새 유조선 4척 폭발\"",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-19T23:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000371331?sid=104"
-    },
-    {
-     "title": "호르무즈서 하루 새 유조선 4척 폭발… 이란, 해상 통제 수위 격상",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-19T23:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001212760?sid=104"
+     "title": "장나라, 권해효 뻔뻔한 태도에 분노…15년 전 무슨 일이 (굿파트너2)",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-20T00:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001311439"
     }
    ]
   },
@@ -146,7 +179,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-19T23:21:00.000Z",
    "exclusive": false,
@@ -203,14 +236,53 @@
      "link": "https://m.entertain.naver.com/article/311/0002091445"
     }
    ]
+  },
+  {
+   "keyword": "숙박",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-19T23:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대전 숙박시설 화재로 7명 부상…차량 10대 추돌사고도",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-20T00:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938063?sid=102"
+    },
+    {
+     "title": "대전 숙박시설 화재…1명 심정지·5명 중상",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-20T00:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938035?sid=102"
+    },
+    {
+     "title": "대전 대덕구 숙박시설 화재…행안부, 추가 수색·피해자 지원 지시",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-19T23:12:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853436"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1207,
-  "matched": 594,
-  "avgLeadMin": 933,
+  "flagged": 1210,
+  "matched": 595,
+  "avgLeadMin": 931,
   "recent": [
+   {
+    "keyword": "놀면 뭐하니",
+    "hitKeyword": "놀면뭐하니 가요제 수상자",
+    "hitAt": "2026-12-20T09:30:00+09:00",
+    "leadMin": 66
+   },
    {
     "keyword": "김민석 조희대 탄핵 당론",
     "hitKeyword": "놀뭐 김민석 금상",
@@ -264,12 +336,6 @@
     "hitKeyword": "호르무즈 유조선 폭발 주장",
     "hitAt": "2026-12-20T06:00:00+09:00",
     "leadMin": 4253
-   },
-   {
-    "keyword": "굿파트너 2",
-    "hitKeyword": "굿파트너2",
-    "hitAt": "2026-12-20T06:00:00+09:00",
-    "leadMin": 359
    }
   ]
  }
