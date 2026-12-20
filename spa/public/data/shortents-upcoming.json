@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T00:14:03.399Z",
+ "builtAt": "2026-12-20T00:24:06.954Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,50 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
-   "keyword": "세르비아 폭발 러시아 지목",
+   "keyword": "놀면 뭐하니",
+   "sources": [
+    "nate",
+    "daum"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-19T23:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "로이킴, '놀면 뭐하니' 95 서울가요제 대상 \"더 가볍게 내년 나아가길\"",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-20T00:12:00.000Z",
+     "link": "http://www.joynews24.com/view/9990022"
+    },
+    {
+     "title": "로이킴, ‘놀면 뭐하니?’ 95 서울가요제 대상…“초심 다지겠다”",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-20T00:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001288843"
+    },
+    {
+     "title": "'놀면 뭐하니' 로이킴, 강산에의 '넌 할 수 있어'로 대상…세대를 울린...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-19T23:52:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853452"
+    }
+   ]
+  },
+  {
+   "keyword": "세르비아 폭발 러시아 배후",
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-19T22:48:00.000Z",
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-19T23:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -35,10 +68,10 @@
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305119"
     },
     {
-     "title": "\"미 정보당국, 세르비아 폭발 배후로 러시아 군정보국 지목\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-19T23:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938030?sid=104"
+     "title": "세르비아, 폭약공장 폭발사고 러 배후설에 국제사회 수사지원 요청 --AP",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-19T23:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014394346?sid=104"
     }
    ]
   },
@@ -48,30 +81,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 8,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-12-19T23:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'신의 구슬' 안보현X이성민, 피의 사투 끝 대승...최광록 퇴각 [종합]",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-20T00:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021816"
+    },
+    {
+     "title": "임윤성, '신의 구슬' OST '숨이 다할 때까지' 공개...강렬한 투지 담아",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-20T00:14:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=791122"
+    },
+    {
      "title": "하윤경, 절벽도 단숨에 오르는 거침없는 액션…‘신의 구슬’ 걸승의 반...",
      "press": "osen.co.kr",
      "publishedAt": "2026-12-19T23:54:00.000Z",
      "link": "https://m.entertain.naver.com/article/109/0005655469"
+    }
+   ]
+  },
+  {
+   "keyword": "이란 호르무즈 유조선 폭발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-19T23:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "호르무즈 해협 유조선 4척 화재 주장…이란, 일요일 아침까지 선박 운항...",
+     "press": "radiokorea.com",
+     "publishedAt": "2026-12-20T00:20:00.000Z",
+     "link": "https://www.radiokorea.com/news/article.php?uid=513183"
     },
     {
-     "title": "하윤경, '신의 구슬'서 걸승 복수 열연",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-19T23:50:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305114"
+     "title": "이란 혁명수비대 \"호르무즈서 하루 새 유조선 4척 폭발\"",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-19T23:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000371331?sid=104"
     },
     {
-     "title": "‘신의 구슬’ 안보현·이성민, 불신 딛고 몽골군에 대승…시청률 4.4%",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-19T23:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000764167"
+     "title": "호르무즈서 하루 새 유조선 4척 폭발… 이란, 해상 통제 수위 격상",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-19T23:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001212760?sid=104"
     }
    ]
   },
@@ -106,11 +171,43 @@
      "link": "https://n.news.naver.com/mnews/article/123/0002396556?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "차은우, 전역 앞두고 아기 안고 미소",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-19T23:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "차은우, 전역 한달 앞두고 포착..아기 품에 안고 미소 '마지막 휴가 나...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-19T23:58:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005655470"
+    },
+    {
+     "title": "차은우, 전역 한달 앞두고 뜻밖의 근황…”만날 때마다 수줍어”",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-19T23:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003547519"
+    },
+    {
+     "title": "'130억 추징금 납부' 차은우, 전역 한 달 앞두고 근황 포착…아기 품에...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-19T23:14:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002091445"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1205,
+  "flagged": 1207,
   "matched": 594,
   "avgLeadMin": 933,
   "recent": [
