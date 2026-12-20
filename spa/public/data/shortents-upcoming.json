@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T03:45:14.781Z",
+ "builtAt": "2026-12-20T03:55:18.940Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "비대면진료 제도 시행",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 40,
-   "recent20": 4,
-   "press": 31,
+   "articles90": 42,
+   "recent20": 5,
+   "press": 33,
    "firstArticleAt": "2026-12-20T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "24일부터 비대면진료 제도화…초진 약 처방 90일→7일",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-20T03:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003710542?sid=102"
+    },
+    {
+     "title": "비대면진료 24일 제도화…초진 처방 7일로 제한",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-20T03:48:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103526"
+    },
     {
      "title": "비대면 진료 24일부터 본격 시행",
      "press": "kookje.co.kr",
      "publishedAt": "2026-12-20T03:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/658/0000164379?sid=102"
-    },
-    {
-     "title": "24일부터 비대면진료 정식 제도화..초진 처방 7일 제한·반복 장기처방...",
-     "press": "kpenews.com",
-     "publishedAt": "2026-12-20T03:36:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4366707"
-    },
-    {
-     "title": "비대면진료 하위법령 기준 완화…“환자 안전 무시” 의료계 ‘불참’...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-20T03:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184394?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "부채증명서 발급 서비스",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 23,
-   "recent20": 0,
-   "press": 19,
-   "firstArticleAt": "2026-12-20T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "신용회복위원회, 개인회생·파산 서류 부담 줄인다… 통합 부채증명서 ...",
-     "press": "s-journal.co.kr",
-     "publishedAt": "2026-12-20T03:14:00.000Z",
-     "link": "https://www.s-journal.co.kr/news/articleView.html?idxno=46544"
-    },
-    {
-     "title": "개인회생·파산 부채증빙 부담 던다…통합 부채증명서 발급 개시",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-20T03:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428191?sid=101"
-    },
-    {
-     "title": "개인회생·파산 신청용 부채증명서, 5000원이면 한꺼번에 발급",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-20T03:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016416?sid=101"
     }
    ]
   },
@@ -79,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-20T02:17:00.000Z",
+   "articles90": 26,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-20T02:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "오세훈 \"사법부 무너지면 일권국가\"...이 대통령, 탄핵 반대 입장 밝혀...",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-20T03:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449412?sid=100"
+    },
     {
      "title": "필버 대결 예고에 '曺탄핵' 여론전 격화…연말 '강 대 강' 대치(종합)",
      "press": "yna.co.kr",
@@ -97,44 +71,6 @@
      "press": "asiatoday.co.kr",
      "publishedAt": "2026-12-20T03:32:00.000Z",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008129"
-    },
-    {
-     "title": "[포토] 대법원장 탄핵 규탄 릴레이 1인 시위하는 오세훈 시장",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-20T03:30:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261220010008128"
-    }
-   ]
-  },
-  {
-   "keyword": "현대건설 LNG 수주",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-20T02:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "현대건설, 남태평양 초대형 에너지 사업 수주",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-20T03:34:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261220500248"
-    },
-    {
-     "title": "현대건설, 파푸아뉴기니서 2.1조원 LNG 플랜트 수주",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-12-20T03:34:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5075539"
-    },
-    {
-     "title": "현대건설, 파푸아뉴기니 LNG 액화설비 2조1409억원 수주",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-20T03:24:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307777"
     }
    ]
   },
@@ -144,12 +80,12 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 13,
+   "articles90": 10,
    "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-20T02:16:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-20T02:30:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
      "title": "조상호 세종시장 \"한국은행 지방 이전 최적지는 행정수도 세종\"",
@@ -176,10 +112,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-20T02:19:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-20T02:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -210,10 +146,10 @@
     "nate",
     "daum"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-20T02:21:00.000Z",
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-20T02:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -234,70 +170,6 @@
      "press": "xportsnews.com",
      "publishedAt": "2026-12-20T03:10:00.000Z",
      "link": "https://m.entertain.naver.com/article/311/0002091465"
-    }
-   ]
-  },
-  {
-   "keyword": "산타 랠리",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-20T02:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[주간증시전망] '산타랠리' 시험대 오른 코스피…한국 수출·美 PCE 주목",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-20T03:00:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=20261218154500321923c501012_1"
-    },
-    {
-     "title": "[주간증시전망] 산타랠리 기로에 선 코스피…외국인 복귀가 관건",
-     "press": "ebn.co.kr",
-     "publishedAt": "2026-12-20T02:40:00.000Z",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734864"
-    },
-    {
-     "title": "美 사흘째 상승인데 산타랠리 요원한 韓 증시…25일 휴장 앞두고 반등할...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-20T02:32:00.000Z",
-     "link": "https://www.ajunews.com/view/20261220110417814"
-    }
-   ]
-  },
-  {
-   "keyword": "에너지",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-20T02:58:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "현대건설, 남태평양 초대형 에너지 사업 수주",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-20T03:34:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261220500248"
-    },
-    {
-     "title": "대구 동구, 감사·에너지 정책 잇단 성과···행정 역량 입증",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-20T03:20:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=546745"
-    },
-    {
-     "title": "SNT에너지 648억 원 규모 배열회수보일러 사업 수주",
-     "press": "idomin.com",
-     "publishedAt": "2026-12-20T03:10:00.000Z",
-     "link": "https://www.idomin.com/news/articleView.html?idxno=2022642"
     }
    ]
   },
