@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T20:05:22.821Z",
+ "builtAt": "2026-12-21T20:15:26.294Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 6,
-   "recent20": 5,
-   "press": 5,
+   "articles90": 8,
+   "recent20": 7,
+   "press": 7,
    "firstArticleAt": "2026-12-21T19:43:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
+     "title": "DC·원전 이어 수소 생산설비… 바다 위 에너지 시장 커진다",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-21T20:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003711089?sid=101"
+    },
+    {
+     "title": "[강대웅의 정문일침(頂門一鍼)] 김보라 안성시장, 용인 반도체 방류수 ...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-21T20:06:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221234002495"
+    },
+    {
      "title": "[기고]'주가 누르기 방지법' 시장은 2만원·세법은 4만8천원… '누른 주...",
      "press": "mt.co.kr",
      "publishedAt": "2026-12-21T20:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005458504?sid=102"
-    },
-    {
-     "title": "실탄 샇은 대기업, 인수전 전면에…국경 넘는 '빅딜' 시동 [2027 M&A 시장...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-21T20:00:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660780"
-    },
-    {
-     "title": "길어지는 매각 시계…달라지는 엑시트 방정식 [2027 M&A 시장 미리보기...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-21T20:00:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2660781"
     }
    ]
   },
@@ -48,30 +48,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 1,
+   "articles90": 6,
+   "recent20": 3,
    "press": 5,
-   "firstArticleAt": "2026-12-21T18:36:00.000Z",
+   "firstArticleAt": "2026-12-21T18:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[사설] 대학가 대법원장 탄핵 규탄 집단행동, 민심 이반 심각",
+     "press": "busan.com",
+     "publishedAt": "2026-12-21T20:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001412849?sid=110"
+    },
+    {
+     "title": "서울대, 오늘 '曺탄핵소추 규탄' 학생총회…'尹 퇴진' 총회 이후 2년만",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T20:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014398096?sid=102"
+    },
     {
      "title": "‘대통령 모교’ 중앙대 “탄핵 규탄” 2800명 모였다",
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-21T20:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003711004?sid=102"
-    },
-    {
-     "title": "연세대도 새벽 학생총회… 영하 추위 뚫고 3,767명 모여 曺 탄핵 규탄 논...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-21T19:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972854?sid=102"
-    },
-    {
-     "title": "대법원장 탄핵소추 규탄 결의안 논의 위한 연세대 학생총회",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T19:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014398062?sid=102"
     }
    ]
   }
