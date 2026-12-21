@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T10:51:35.126Z",
+ "builtAt": "2026-12-21T11:01:41.281Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "최민희 재심 기각",
+   "keyword": "최민희 당원권 2년 정지 확정",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
    "articles90": 94,
-   "recent20": 18,
-   "press": 69,
+   "recent20": 12,
+   "press": 70,
    "firstArticleAt": "2026-12-21T09:35:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "친정계, 최민희 '중징계'에 \"정치적 사형 선고, 부당·과도\" 반발",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-21T10:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001085978?sid=100"
+     "title": "최민희 재심 기각, 당원권 정지 2년 확정…정청래 반발·총선 공천 제한",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-21T11:00:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306192"
     },
     {
-     "title": "최민희 당원권 정지 2년 확정…민주당 후보로 차기 총선 출마 못한다[이...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-21T10:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002739990?sid=100"
+     "title": "최민희 징계 재심 기각…2028년 총선 출마 못한다",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-21T10:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005368259?sid=100"
     },
     {
-     "title": "최민희 '당원권 정지 2년' 재심 확정...與, 계파 갈등 재점화",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-21T10:48:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221183719346"
+     "title": "與, 최민희 중징계 확정으로 계파 갈등 커질 듯…친청계, 가처분 검토·...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T10:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014397864?sid=100"
     }
    ]
   },
   {
-   "keyword": "헌재 조희대 탄핵심판 논의",
+   "keyword": "조희대 탄핵심판",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 39,
+   "articles90": 34,
    "recent20": 4,
-   "press": 35,
-   "firstArticleAt": "2026-12-21T09:22:00.000Z",
+   "press": 30,
+   "firstArticleAt": "2026-12-21T09:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌재 재판관회의 \"曺 탄핵소추권 남용·재판관 기피 등 논의\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-21T10:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412119?sid=102"
+     "title": "조희대 답변서 받아본 헌재‥오늘 재판관 회의",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T10:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543535?sid=102"
     },
     {
-     "title": "조희대 측 “헌법수호 아닌 정치적 목적 탄핵… 각하해 달라”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-21T10:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892594?sid=102"
+     "title": "서울행정법원 판사들도 조희대 탄핵 반대…사법부 반발 확산",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-21T10:54:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221195018374"
     },
     {
-     "title": "헌재, 조희대 대법원장 탄핵심판 재판관 기피 등 쟁점 검토",
-     "press": "daejonilbo.com",
+     "title": "국힘, 의총서 22일 본회의 필리버스터 방침…'조희대 탄핵 반대' 원내외...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-21T10:49:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751344"
+    }
+   ]
+  },
+  {
+   "keyword": "서울행정법원 재판 단호히 반대",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-21T10:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울행정법원 판사들도 조희대 탄핵 반대…사법부 반발 확산",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-21T10:54:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221195018374"
+    },
+    {
+     "title": "서울행정법원 판사들 \"재판 이유 대법원장 탄핵소추 반대\"",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-21T10:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000526683?sid=102"
+    },
+    {
+     "title": "서울행정법원 판사들 \"재판 이유로 한 대법원장 탄핵소추 단호히 반대\"",
+     "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-21T10:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000196208?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/079/0004222599?sid=102"
     }
    ]
   },
@@ -79,30 +111,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 25,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-21T09:31:00.000Z",
+   "articles90": 26,
+   "recent20": 5,
+   "press": 13,
+   "firstArticleAt": "2026-12-21T09:38:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "은박 담요 덮고 기말 과제하며…중앙대 학생총회 1500명 넘겨",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-21T11:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002837915?sid=102"
+    },
+    {
+     "title": "‘대법원장 탄핵 규탄’ 대학 학생총회 전국 확산… 경남선 잠잠",
+     "press": "knnews.co.kr",
+     "publishedAt": "2026-12-21T10:58:00.000Z",
+     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1558060"
+    },
     {
      "title": "'李 모교' 중앙대 학생총회 오후 7시 30분 1천351명 운집…22일엔 연세대...",
      "press": "imaeil.com",
      "publishedAt": "2026-12-21T10:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/088/0001047114?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한국",
+   "sources": [
+    "google"
+   ],
+   "articles90": 12,
+   "recent20": 9,
+   "press": 12,
+   "firstArticleAt": "2026-12-21T10:36:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "한국에자이, AI 기반 치매 조기선별·관리 기술 공유",
+     "press": "medipana.com",
+     "publishedAt": "2026-12-21T11:00:00.000Z",
+     "link": "https://www.medipana.com/news/articleView.html?idxno=424752"
     },
     {
-     "title": "대학가 탄핵반발 확산‥부산대도 학생총회 소집",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-21T10:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543531?sid=102"
+     "title": "'실바 54점 vs 모마 55점'…GS칼텍스·한국도로공사, 22일 장충 선두 격...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-21T10:58:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854050"
     },
     {
-     "title": "‘대법원장 탄핵 규탄’ 부산대 학생총회… 추위 뚫고 개회 정족수 넘을...",
-     "press": "busan.com",
-     "publishedAt": "2026-12-21T10:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001412835?sid=102"
+     "title": "'한국 설상 사상 첫 올림픽 금메달 주역' 최가온, 체육기자가 뽑은 '올해...",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-21T10:56:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436977"
     }
    ]
   },
@@ -111,62 +175,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 9,
+   "recent20": 3,
+   "press": 7,
    "firstArticleAt": "2026-12-21T09:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘조희대 탄핵 반대’ 부산대 학생총회 열려…정족수 3164명 채울까",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-21T10:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003490332?sid=102"
+     "title": "은박 담요 덮고 기말 과제하며…중앙대 학생총회 1500명 넘겨",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-21T11:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002837915?sid=102"
     },
     {
-     "title": "조희대 탄핵 반발…부산대 8년 만에 총회 소집",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-21T09:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317423?sid=102"
+     "title": "\"정치에 이용되기 싫다\"‥그럼에도 대학가 총회 '들썩' 이유는?",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T10:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543533?sid=102"
     },
     {
-     "title": "전남대 수의대 동창회 송년회·정기총회 개최...자랑스러운 수의대인 상...",
-     "press": "dailyvet.co.kr",
-     "publishedAt": "2026-12-21T09:52:00.000Z",
-     "link": "https://www.dailyvet.co.kr/news/photonews/309098"
+     "title": "\"새벽까지 자리 지킬 것\"…눈발 속 중앙대 학생총회, 정족수 절반 채워",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-21T10:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005458432?sid=102"
     }
    ]
   },
   {
-   "keyword": "중국 미 반도체 수출통제 반발",
+   "keyword": "아리바이오 치매약 판권 계약",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 3,
+   "articles90": 6,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T09:26:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-21T09:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美상원 AI 수출통제법 통과에…中 \"불법 제재\" 반발",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-21T09:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222580?sid=104"
+     "title": "삼진제약, 시간외 급등…아리바이오 치매약 판권 본계약에 기대감",
+     "press": "cbci.co.kr",
+     "publishedAt": "2026-12-21T10:32:00.000Z",
+     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638134"
     },
     {
-     "title": "中, 美 AI 칩 수출통제법 상원 통과에 반발",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-21T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003499338?sid=105"
+     "title": "아리바이오, 中 푸싱제약과 경구용 치매약 AR1001 글로벌 판권 본계약",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-21T10:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005368253?sid=105"
     },
     {
-     "title": "美 반도체 수출통제 강화에 中 “단호한 조치” 경고",
+     "title": "아리바이오, 치매약 판권 본계약…푸싱제약 옵션 행사",
      "press": "sedaily.com",
-     "publishedAt": "2026-12-21T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004695184?sid=104"
+     "publishedAt": "2026-12-21T10:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004695198?sid=101"
     }
    ]
   },
@@ -206,7 +270,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1086,
+  "flagged": 1089,
   "matched": 478,
   "avgLeadMin": 800,
   "recent": [
