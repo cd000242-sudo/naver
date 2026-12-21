@@ -8,9 +8,9 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "대법원장 탄핵 규탄 결의안",
-          "title": "대법원장 탄핵 규탄 결의안",
-          "rawKeyword": "대법원장 탄핵 규탄 결의안",
+          "keyword": "대법원장 탄핵 규탄안",
+          "title": "대법원장 탄핵 규탄안",
+          "rawKeyword": "대법원장 탄핵 규탄안",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
@@ -19,10 +19,10 @@
             "대법원장 탄핵 이유",
             "대법원장 탄핵 요건",
             "대법원장 탄핵 반대",
-            "규탄 결의안",
             "조희대 대법원장",
             "대법원장 임기",
-            "대법원장 임명"
+            "대법원장 임명",
+            "대법원장 임명 절차"
           ],
           "expansionSeed": "대법원장"
         },
@@ -50,53 +50,67 @@
         {
           "id": "naver-3",
           "rank": 3,
-          "keyword": "김규하 합참의장 재가",
-          "title": "김규하 합참의장 재가",
-          "rawKeyword": "김규하 합참의장 재가",
+          "keyword": "허경환 결혼 임신 축하",
+          "title": "허경환 결혼 임신 축하",
+          "rawKeyword": "허경환 결혼 임신 축하",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "naver",
           "expansions": [
-            "김규하 참모총장",
-            "김규하 대장",
-            "김규하 나무위키",
-            "김규하 골프",
-            "김규하 청문회",
-            "합참의장 청문회",
-            "합참의장 인사청문회",
-            "진영승 합참의장"
+            "결혼 축하 메세지",
+            "허경환 나무위키",
+            "허경환 닭가슴살",
+            "허경환 유행어",
+            "허경환 엄마",
+            "허경환 소속사",
+            "허경환 신부",
+            "허경환 와이프"
           ],
-          "expansionSeed": "김규하"
+          "expansionSeed": "허경환"
         },
         {
           "id": "naver-4",
           "rank": 4,
-          "keyword": "서장훈",
-          "title": "서장훈",
-          "rawKeyword": "서장훈",
+          "keyword": "FC서울 정하원 미트윌란",
+          "title": "FC서울 정하원 미트윌란",
+          "rawKeyword": "FC서울 정하원 미트윌란",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "naver",
           "expansions": [
-            "서장훈 와이프",
-            "서장훈 나무위키",
-            "서장훈 백만장자",
-            "서장훈의 이웃집 백만장자 시즌2",
-            "서장훈 재산",
-            "서장훈 건물",
-            "윤균상 서장훈",
-            "서장훈 소개팅녀"
+            "정하원 나무위키",
+            "미트윌란 한국선수",
+            "미트윌란 하이두크",
+            "미트윌란 경기일정",
+            "미트윌란 순위",
+            "미트윌란 유니폼",
+            "미트윌란 코펜하겐",
+            "FC 미트윌란"
           ],
-          "expansionSeed": "서장훈"
+          "expansionSeed": "정하원"
         },
         {
           "id": "naver-5",
           "rank": 5,
-          "keyword": "구하라 할머니 별세 애틋한 추모",
-          "title": "구하라 할머니 별세 애틋한 추모",
-          "rawKeyword": "구하라 할머니 별세 애틋한 추모",
+          "keyword": "생산자물가 하락",
+          "title": "생산자물가 하락",
+          "rawKeyword": "생산자물가 하락",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 96,
+          "source": "naver",
+          "expansions": [
+            "생산자물가하락"
+          ],
+          "expansionSeed": "생산자물가 하락"
+        },
+        {
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "구하라 할머니 별세 애틋한 사랑",
+          "title": "구하라 할머니 별세 애틋한 사랑",
+          "rawKeyword": "구하라 할머니 별세 애틋한 사랑",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
           "source": "naver",
           "expansions": [
             "구하라 죽음",
@@ -111,13 +125,34 @@
           "expansionSeed": "구하라"
         },
         {
-          "id": "naver-6",
-          "rank": 6,
+          "id": "naver-7",
+          "rank": 7,
+          "keyword": "서장훈",
+          "title": "서장훈",
+          "rawKeyword": "서장훈",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "naver",
+          "expansions": [
+            "서장훈 와이프",
+            "서장훈 나무위키",
+            "서장훈 백만장자",
+            "서장훈의 이웃집 백만장자 시즌2",
+            "서장훈 재산",
+            "서장훈 건물",
+            "윤균상 서장훈",
+            "서장훈 소개팅녀"
+          ],
+          "expansionSeed": "서장훈"
+        },
+        {
+          "id": "naver-8",
+          "rank": 8,
           "keyword": "경마장",
           "title": "경마장",
           "rawKeyword": "경마장",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
+          "priority": 93,
           "source": "naver",
           "expansions": [
             "과천 경마장",
@@ -132,13 +167,13 @@
           "expansionSeed": "경마장"
         },
         {
-          "id": "naver-7",
-          "rank": 7,
+          "id": "naver-9",
+          "rank": 9,
           "keyword": "부산 어선 충돌 침몰",
           "title": "부산 어선 충돌 침몰",
           "rawKeyword": "부산 어선 충돌 침몰",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
+          "priority": 92,
           "source": "naver",
           "expansions": [
             "부산 날씨",
@@ -153,13 +188,13 @@
           "expansionSeed": "부산"
         },
         {
-          "id": "naver-8",
-          "rank": 8,
+          "id": "naver-10",
+          "rank": 10,
           "keyword": "유재석",
           "title": "유재석",
           "rawKeyword": "유재석",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 93,
+          "priority": 91,
           "source": "naver",
           "expansions": [
             "유재석 나무위키",
@@ -172,44 +207,6 @@
             "유재석 재산"
           ],
           "expansionSeed": "유재석"
-        },
-        {
-          "id": "naver-9",
-          "rank": 9,
-          "keyword": "레알 마드리드 cf",
-          "title": "레알 마드리드 cf",
-          "rawKeyword": "레알 마드리드 cf",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 92,
-          "source": "naver",
-          "expansions": [
-            "레알 마드리드 CF",
-            "레알 마드리드 CF 경기일정",
-            "레알마드리드 cf fc 차이",
-            "레알마드리드 cf 뜻"
-          ],
-          "expansionSeed": "레알 마드리드 cf"
-        },
-        {
-          "id": "naver-10",
-          "rank": 10,
-          "keyword": "차승원과 설현 천천히 강렬하게",
-          "title": "차승원과 설현 천천히 강렬하게",
-          "rawKeyword": "차승원과 설현 천천히 강렬하게",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 91,
-          "source": "naver",
-          "expansions": [
-            "천천히 강렬하게",
-            "천천히 강렬하게 아역",
-            "천천히 강렬하게 작가",
-            "천천히 강렬하게 수위",
-            "천천히 강렬하게 민희",
-            "천천히 강렬하게 재관",
-            "찬란하게 강렬하게",
-            "천천리 강렬하게"
-          ],
-          "expansionSeed": "차승원과"
         }
       ]
     },
@@ -436,107 +433,107 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "이지혜 무대 딸",
-          "title": "이지혜 무대 딸",
-          "rawKeyword": "이지혜 무대 딸",
+          "keyword": "아내 게임만 장동민",
+          "title": "아내 게임만 장동민",
+          "rawKeyword": "아내 게임만 장동민",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "가수 이지혜",
-            "이지혜 경제쇼YO",
-            "이지혜 태리",
-            "이지혜 나무위키",
-            "이지혜 뮤지컬배우",
-            "샵 이지혜",
-            "이지혜 집",
-            "이지혜 효소"
+            "장동민 와이프",
+            "장동민 아이큐",
+            "장동민 서바이벌",
+            "장동민 나무위키",
+            "장동민 학력",
+            "장동민 아버지",
+            "장동민 특허",
+            "장동민 mbti"
           ],
-          "expansionSeed": "이지혜"
+          "expansionSeed": "장동민"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "스카프 3시간 근황",
-          "title": "스카프 3시간 근황",
-          "rawKeyword": "스카프 3시간 근황",
+          "keyword": "전 연인 이소라 끄더라",
+          "title": "전 연인 이소라 끄더라",
+          "rawKeyword": "전 연인 이소라 끄더라",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "nate",
           "expansions": [
-            "스카프 아저씨",
-            "스카프 매는법",
-            "남대문 스카프",
-            "디올 스카프",
-            "스카프 추천",
-            "에르메스 스카프",
-            "스카프리오",
-            "루이비통 스카프"
+            "이소라 노래",
+            "이소라 널",
+            "이소라 콘서트",
+            "이소라 제발",
+            "이소라 청혼",
+            "이소라 나무위키",
+            "가수 이소라",
+            "이소라 난행복해"
           ],
-          "expansionSeed": "스카프"
+          "expansionSeed": "이소라"
         },
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "영수 여친 질투에",
-          "title": "영수 여친 질투에",
-          "rawKeyword": "영수 여친 질투에",
+          "keyword": "논란 합동 무대",
+          "title": "논란 합동 무대",
+          "rawKeyword": "논란 합동 무대",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "영수증리뷰",
-            "32기 영수",
-            "네이버영수증",
-            "34기 영수 직업",
-            "25기 영수 순자",
-            "원천징수영수증",
-            "현금영수증조회",
-            "여친 몸매"
+            "합동참모본부",
+            "합동된장",
+            "합동 뜻",
+            "예장합동",
+            "합동참모차장",
+            "미화합동된장",
+            "합동신학대학원",
+            "합동봉안식"
           ],
-          "expansionSeed": "영수"
+          "expansionSeed": "합동"
         },
         {
           "id": "nate-4",
           "rank": 4,
-          "keyword": "코스피 1만 가능",
-          "title": "코스피 1만 가능",
-          "rawKeyword": "코스피 1만 가능",
+          "keyword": "이시아 황토를 경악",
+          "title": "이시아 황토를 경악",
+          "rawKeyword": "이시아 황토를 경악",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "nate",
           "expansions": [
-            "코스피랩",
-            "코스피지수",
-            "코스피 야간선물",
-            "코스피200",
-            "코스피 코스닥 뜻",
-            "코스피 뜻",
-            "코스피 주가",
-            "코스피 코스닥"
+            "이시아폴리스 대구",
+            "이시아 배우",
+            "이시아 롯데아울렛",
+            "이시아폴리스",
+            "이시아 나무위키",
+            "이시아 맛집",
+            "대구 이시아폴리스",
+            "이시안"
           ],
-          "expansionSeed": "코스피"
+          "expansionSeed": "이시아"
         },
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "존리 넘어 5만도",
-          "title": "존리 넘어 5만도",
-          "rawKeyword": "존리 넘어 5만도",
+          "keyword": "오세훈 세종이전에 중앙은행",
+          "title": "오세훈 세종이전에 중앙은행",
+          "rawKeyword": "오세훈 세종이전에 중앙은행",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "존리의 부자학교",
-            "존리대표",
-            "존리 책",
-            "존리 부자학교",
-            "넘어뜨리다",
-            "산넘어산",
-            "산넘어 남촌에는",
-            "넘어트리다"
+            "오세훈 3심",
+            "오세훈 나무위키",
+            "오세훈 편입",
+            "오세훈 관련주",
+            "오세훈 엑소",
+            "오세훈 학력",
+            "오세훈시장",
+            "엑소 오세훈"
           ],
-          "expansionSeed": "존리"
+          "expansionSeed": "오세훈"
         }
       ]
     },
@@ -1622,11 +1619,127 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "이지혜, 딸 특혜 논란에 결국 무대 포기..\"아이 이용한 것 같아\"",
+          "title": "이지혜, 딸 특혜 논란에 결국 무대 포기..\"아이 이용한 것 같아\"",
+          "rawKeyword": "이지혜, 딸 특혜 논란에 결국 무대 포기..\"아이 이용한 것 같아\"",
+          "description": "스타뉴스 최신 기사 · 이지혜, 딸 특혜 논란에 결국 무대 포기..\"아이 이용한 것 같아\"",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/22/2026122200305328875",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "신용카드 이용한도",
+            "단열을 이용한 사례",
+            "삼성카드 이용한도",
+            "이용한도",
+            "체크카드 이용한도",
+            "가수 이지혜",
+            "이지혜 경제쇼YO",
+            "이지혜 태리"
+          ],
+          "expansionSeed": "이지혜",
+          "ago": "9분 전",
+          "agoMinutes": 9,
+          "publishedLabel": "2026-12-21T21:59:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122200305328875_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "이지혜, 딸 특혜 논란에 결국 무대 포기..\"아이 이용한 것 같아\" 최신 이슈와 핵심 내용 정리",
+              "home": "이지혜, 딸 특혜 논란에 결국 무대 포기..\"아이 이용한 것 같아\", 이지혜, 딸 특혜 논란에 결국 무대 포기..\"아이 이용한 것 같아\" 관련 확인할 점",
+              "topic": "이지혜, 딸 특혜 논란에 결국 무대 포기..\"아이 이용한 것 같아\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 이지혜, 딸 특혜 논란에 결국 무대 포기..\"아이 이용한 것 같아\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/22/2026122200305328875",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122200305328875_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "이지혜, 딸 특혜 논란에 결국 무대 포기..\"아이 이용한 것 같아\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-21T22:09:28.663Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
+          "keyword": "아내 임신 중 검은 피 토하는데 게임한 남편..장동민 \"옆집 아저씨도 이렇게 안 해\"",
+          "title": "아내 임신 중 검은 피 토하는데 게임한 남편..장동민 \"옆집 아저씨도 이렇게 안 해\"",
+          "rawKeyword": "아내 임신 중 검은 피 토하는데 게임한 남편..장동민 \"옆집 아저씨도 이렇게 안 해\"",
+          "description": "스타뉴스 최신 기사 · 아내 임신 중 검은 피 토하는데 게임한 남편..장동민 \"옆집 아저씨도 이렇게 안 해\"",
+          "priority": 99,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/22/2026122200202331236",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "이렇게 좋아해본적",
+            "재난 대비 이렇게!",
+            "왜이렇게",
+            "이렇게 좋은날",
+            "벌써 이렇게",
+            "이렇게나",
+            "이렇게나마",
+            "짜라투스는 이렇게"
+          ],
+          "expansionSeed": "이렇게",
+          "ago": "13분 전",
+          "agoMinutes": 13,
+          "publishedLabel": "2026-12-21T21:55:00.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122200202331236_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "아내 임신 중 검은 피 토하는데 게임한 남편..장동민 \"옆집 아저씨도 이렇게 안 해\" 최신 이슈와 핵심 내용 정리",
+              "home": "아내 임신 중 검은 피 토하는데 게임한 남편..장동민 \"옆집 아저씨도 이렇게 안 해\", 아내 임신 중 검은 피 토하는데 게임한 남편..장동민 \"옆집 아저씨도 이렇게 안 해\" 관련 확인할 점",
+              "topic": "아내 임신 중 검은 피 토하는데 게임한 남편..장동민 \"옆집 아저씨도 이렇게 안 해\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 아내 임신 중 검은 피 토하는데 게임한 남편..장동민 \"옆집 아저씨도 이렇게 안 해\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/22/2026122200202331236",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122200202331236_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "아내 임신 중 검은 피 토하는데 게임한 남편..장동민 \"옆집 아저씨도 이렇게 안 해\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-21T22:09:28.663Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
           "keyword": "한상진, 고현정과 투샷..미모에 감탄 \"여전히 아름답고 멋진 선배님\"",
           "title": "한상진, 고현정과 투샷..미모에 감탄 \"여전히 아름답고 멋진 선배님\"",
           "rawKeyword": "한상진, 고현정과 투샷..미모에 감탄 \"여전히 아름답고 멋진 선배님\"",
           "description": "스타뉴스 최신 기사 · 한상진, 고현정과 투샷..미모에 감탄 \"여전히 아름답고 멋진 선배님\"",
-          "priority": 100,
+          "priority": 98,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/22/2026122122404444224",
           "sourceLabel": "스타뉴스",
@@ -1641,8 +1754,8 @@
             "선배님 영어로"
           ],
           "expansionSeed": "한상진",
-          "ago": "12분 전",
-          "agoMinutes": 12,
+          "ago": "28분 전",
+          "agoMinutes": 28,
           "publishedLabel": "2026-12-21T21:40:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122122404444224_1.jpg",
           "insight": {
@@ -1678,13 +1791,13 @@
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-4",
+          "rank": 4,
           "keyword": "박군, ♥한영 시험관 시술 27차례 끝에 중단..\"아내는 지금도 하자고\"",
           "title": "박군, ♥한영 시험관 시술 27차례 끝에 중단..\"아내는 지금도 하자고\"",
           "rawKeyword": "박군, ♥한영 시험관 시술 27차례 끝에 중단..\"아내는 지금도 하자고\"",
           "description": "스타뉴스 최신 기사 · 박군, ♥한영 시험관 시술 27차례 끝에 중단..\"아내는 지금도 하자고\"",
-          "priority": 99,
+          "priority": 97,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/22/2026122123532719484",
           "sourceLabel": "스타뉴스",
@@ -1699,8 +1812,8 @@
             "박군술상"
           ],
           "expansionSeed": "박군",
-          "ago": "36분 전",
-          "agoMinutes": 36,
+          "ago": "52분 전",
+          "agoMinutes": 52,
           "publishedLabel": "2026-12-21T21:16:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122123532719484_1.jpg",
           "insight": {
@@ -1736,13 +1849,13 @@
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-5",
+          "rank": 5,
           "keyword": "허경환, 주우재 앞 결혼 암시? \"혼자 총각 즐기는 모습 싫을 듯\"",
           "title": "허경환, 주우재 앞 결혼 암시? \"혼자 총각 즐기는 모습 싫을 듯\"",
           "rawKeyword": "허경환, 주우재 앞 결혼 암시? \"혼자 총각 즐기는 모습 싫을 듯\"",
           "description": "스타뉴스 최신 기사 · 허경환, 주우재 앞 결혼 암시? \"혼자 총각 즐기는 모습 싫을 듯\"",
-          "priority": 98,
+          "priority": 96,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/22/2026122201042084508",
           "sourceLabel": "스타뉴스",
@@ -1757,8 +1870,8 @@
             "주우재 사진사"
           ],
           "expansionSeed": "허경환",
-          "ago": "44분 전",
-          "agoMinutes": 44,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-21T21:08:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122201042084508_1.jpg",
           "insight": {
@@ -1794,13 +1907,13 @@
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
+          "id": "issue-6",
+          "rank": 6,
           "keyword": "유이, 10년 전 내 집 마련 성공..싹 바꿨다 \"두 친구와 함께 살아\"",
           "title": "유이, 10년 전 내 집 마련 성공..싹 바꿨다 \"두 친구와 함께 살아\"",
           "rawKeyword": "유이, 10년 전 내 집 마련 성공..싹 바꿨다 \"두 친구와 함께 살아\"",
           "description": "스타뉴스 최신 기사 · 유이, 10년 전 내 집 마련 성공..싹 바꿨다 \"두 친구와 함께 살아\"",
-          "priority": 97,
+          "priority": 95,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/22/2026122123454060100",
           "sourceLabel": "스타뉴스",
@@ -1815,8 +1928,8 @@
             "10년생"
           ],
           "expansionSeed": "10년",
-          "ago": "46분 전",
-          "agoMinutes": 46,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-21T21:06:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122123454060100_1.jpg",
           "insight": {
@@ -1852,13 +1965,13 @@
           }
         },
         {
-          "id": "issue-5",
-          "rank": 5,
+          "id": "issue-7",
+          "rank": 7,
           "keyword": "단독 \"간다잉\" 허경환, 결혼·2세 고백 후 유재석 만난다..첫 행보는 24일 '놀뭐'",
           "title": "단독 \"간다잉\" 허경환, 결혼·2세 고백 후 유재석 만난다..첫 행보는 24일 '놀뭐'",
           "rawKeyword": "단독 \"간다잉\" 허경환, 결혼·2세 고백 후 유재석 만난다..첫 행보는 24일 '놀뭐'",
           "description": "스타뉴스 최신 기사 · 단독 \"간다잉\" 허경환, 결혼·2세 고백 후 유재석 만난다..첫 행보는 24일 '놀뭐'",
-          "priority": 96,
+          "priority": 94,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/22/2026122202023533306",
           "sourceLabel": "스타뉴스",
@@ -1873,8 +1986,8 @@
             "유재석 재산"
           ],
           "expansionSeed": "허경환",
-          "ago": "51분 전",
-          "agoMinutes": 51,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-21T21:01:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122202023533306_1.jpg",
           "insight": {
@@ -1910,13 +2023,13 @@
           }
         },
         {
-          "id": "issue-6",
-          "rank": 6,
+          "id": "issue-8",
+          "rank": 8,
           "keyword": "아옳이, 라이브커머스 논란에 결국 고개 숙였다..\"전액 환불·추가 보상\"",
           "title": "아옳이, 라이브커머스 논란에 결국 고개 숙였다..\"전액 환불·추가 보상\"",
           "rawKeyword": "아옳이, 라이브커머스 논란에 결국 고개 숙였다..\"전액 환불·추가 보상\"",
           "description": "스타뉴스 최신 기사 · 아옳이, 라이브커머스 논란에 결국 고개 숙였다..\"전액 환불·추가 보상\"",
-          "priority": 95,
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/22/2026122123525072819",
           "sourceLabel": "스타뉴스",
@@ -1931,8 +2044,8 @@
             "아옳이"
           ],
           "expansionSeed": "아옳",
-          "ago": "5시간 전",
-          "agoMinutes": 300,
+          "ago": "6시간 전",
+          "agoMinutes": 360,
           "publishedLabel": "2026-12-21T16:00:20.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122123525072819_1.jpg",
           "insight": {
@@ -1968,13 +2081,13 @@
           }
         },
         {
-          "id": "issue-7",
-          "rank": 7,
+          "id": "issue-9",
+          "rank": 9,
           "keyword": "윤경호, 눈물의 '핑계고' 대상..소감 2절까지 \"못다 한 말에 밤새 뒤척여\"",
           "title": "윤경호, 눈물의 '핑계고' 대상..소감 2절까지 \"못다 한 말에 밤새 뒤척여\"",
           "rawKeyword": "윤경호, 눈물의 '핑계고' 대상..소감 2절까지 \"못다 한 말에 밤새 뒤척여\"",
           "description": "스타뉴스 최신 기사 · 윤경호, 눈물의 '핑계고' 대상..소감 2절까지 \"못다 한 말에 밤새 뒤척여\"",
-          "priority": 94,
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/22/2026122200463899448",
           "sourceLabel": "스타뉴스",
@@ -1989,8 +2102,8 @@
             "윤경호 대상"
           ],
           "expansionSeed": "윤경호",
-          "ago": "5시간 전",
-          "agoMinutes": 300,
+          "ago": "6시간 전",
+          "agoMinutes": 360,
           "publishedLabel": "2026-12-21T15:59:34.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122200463899448_1.jpg",
           "insight": {
@@ -2026,13 +2139,13 @@
           }
         },
         {
-          "id": "issue-8",
-          "rank": 8,
+          "id": "issue-10",
+          "rank": 10,
           "keyword": "'돌싱' 안재현 \"프러포즈하고 싶어..평범한 날 특별하게 만들고파\"",
           "title": "'돌싱' 안재현 \"프러포즈하고 싶어..평범한 날 특별하게 만들고파\"",
           "rawKeyword": "'돌싱' 안재현 \"프러포즈하고 싶어..평범한 날 특별하게 만들고파\"",
           "description": "스타뉴스 최신 기사 · '돌싱' 안재현 \"프러포즈하고 싶어..평범한 날 특별하게 만들고파\"",
-          "priority": 93,
+          "priority": 91,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/22/2026122121251540741",
           "sourceLabel": "스타뉴스",
@@ -2082,124 +2195,9 @@
             "extraction": "playwright",
             "collectedAt": "2026-12-21T21:09:44.541Z"
           }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "정성호, 5남매 출산 비화에 16남매 가족..\"마사지하다 아이 임신\"",
-          "title": "정성호, 5남매 출산 비화에 16남매 가족..\"마사지하다 아이 임신\"",
-          "rawKeyword": "정성호, 5남매 출산 비화에 16남매 가족..\"마사지하다 아이 임신\"",
-          "description": "스타뉴스 최신 기사 · 정성호, 5남매 출산 비화에 16남매 가족..\"마사지하다 아이 임신\"",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/22/2026122123400821580",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "이동국 5남매",
-            "제주5남매농원",
-            "5남매돼지국밥",
-            "5남매엄마",
-            "5남매 제왕",
-            "5남매 지원금",
-            "5남매 뜻",
-            "정성화 개그맨"
-          ],
-          "expansionSeed": "정성호",
-          "ago": "6시간 전",
-          "agoMinutes": 360,
-          "publishedLabel": "2026-12-21T15:11:11.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122123400821580_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "정성호, 5남매 출산 비화에 16남매 가족..\"마사지하다 아이 임신\" 최신 이슈와 핵심 내용 정리",
-              "home": "정성호, 5남매 출산 비화에 16남매 가족..\"마사지하다 아이 임신\", 정성호, 5남매 출산 비화에 16남매 가족..\"마사지하다 아이 임신\" 관련 확인할 점",
-              "topic": "정성호, 5남매 출산 비화에 16남매 가족..\"마사지하다 아이 임신\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 정성호, 5남매 출산 비화에 16남매 가족..\"마사지하다 아이 임신\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/22/2026122123400821580",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122123400821580_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "정성호, 5남매 출산 비화에 16남매 가족..\"마사지하다 아이 임신\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-21T21:09:44.541Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "'5남매 아빠' 정성호 \"피임 시술 유효기간 8년..바로 다섯째 생겨\"",
-          "title": "'5남매 아빠' 정성호 \"피임 시술 유효기간 8년..바로 다섯째 생겨\"",
-          "rawKeyword": "'5남매 아빠' 정성호 \"피임 시술 유효기간 8년..바로 다섯째 생겨\"",
-          "description": "스타뉴스 최신 기사 · '5남매 아빠' 정성호 \"피임 시술 유효기간 8년..바로 다섯째 생겨\"",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/21/2026122123221963697",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "정성화 개그맨",
-            "정성화",
-            "정성환",
-            "정성횟집",
-            "울산 정성횟집",
-            "정성화 뮤지컬",
-            "정성환동물병원",
-            "정성회관"
-          ],
-          "expansionSeed": "정성호",
-          "ago": "2026.12.21 ・ 23:59",
-          "publishedLabel": "2026-12-21T14:59:04.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122123221963697_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'5남매 아빠' 정성호 \"피임 시술 유효기간 8년..바로 다섯째 생겨\" 최신 이슈와 핵심 내용 정리",
-              "home": "'5남매 아빠' 정성호 \"피임 시술 유효기간 8년..바로 다섯째 생겨\", '5남매 아빠' 정성호 \"피임 시술 유효기간 8년..바로 다섯째 생겨\" 관련 확인할 점",
-              "topic": "'5남매 아빠' 정성호 \"피임 시술 유효기간 8년..바로 다섯째 생겨\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '5남매 아빠' 정성호 \"피임 시술 유효기간 8년..바로 다섯째 생겨\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/21/2026122123221963697",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122123221963697_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'5남매 아빠' 정성호 \"피임 시술 유효기간 8년..바로 다섯째 생겨\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-21T21:09:44.541Z"
-          }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-21T21:54:49.944Z"
+  "updatedAt": "2026-12-21T22:11:24.024Z"
 }
