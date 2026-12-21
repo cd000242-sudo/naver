@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T04:48:54.901Z",
+ "builtAt": "2026-12-21T04:58:58.334Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "이규호 회장 취임",
+   "keyword": "이규호 코오롱 회장 취임",
    "sources": [
     "daum"
    ],
-   "articles90": 29,
-   "recent20": 7,
-   "press": 26,
+   "articles90": 36,
+   "recent20": 8,
+   "press": 33,
    "firstArticleAt": "2026-12-21T03:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코오롱그룹, 이규호 회장 선임…오너 4세 경영 '본격화'",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-21T04:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003499154?sid=101"
+     "title": "코오롱 ‘4세 경영’ 개막…이규호 회장 “활시위 힘껏 당기자”",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-21T04:58:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612210112"
     },
     {
-     "title": "코오롱 '오너4세' 이규호, 회장 취임…창립 70주년 앞두고 새출발",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-21T04:36:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097534"
+     "title": "구미공장 차장→지분 0주 총수… 이규호, 코오롱 회장 됐다",
+     "press": "globalepic.co.kr",
+     "publishedAt": "2026-12-21T04:54:00.000Z",
+     "link": "https://www.globalepic.co.kr/view.php?ud=20261221135126530348439a4874_29"
     },
     {
-     "title": "코오롱 4세 경영 본격화…이규호 그룹 회장 취임",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-21T04:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622297?sid=101"
+     "title": "코오롱그룹, 이규호 회장 체제 출범…창립 70주년 앞두고 세대교체",
+     "press": "thebigdata.co.kr",
+     "publishedAt": "2026-12-21T04:54:00.000Z",
+     "link": "https://www.thebigdata.co.kr/view.php?ud=2026122113475996880ecbf9426b_23"
+    }
+   ]
+  },
+  {
+   "keyword": "한국은행 지방 이전 반대",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 39,
+   "recent20": 7,
+   "press": 24,
+   "firstArticleAt": "2026-12-21T03:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "오세훈 “한국은행 빼고도 경제수도 서울이라 할 수 있나”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-21T04:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841518?sid=102"
+    },
+    {
+     "title": "지방 이전에 이익금 출연 요구까지…한은 노조 '격앙'",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-21T04:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144783?sid=101"
+    },
+    {
+     "title": "\"한은 이전과 국가신인도 관련 없어\"…靑 \"집단행동 적절한지 의문\"",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-21T04:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124077?sid=100"
     }
    ]
   },
@@ -47,62 +79,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 58,
-   "recent20": 3,
+   "articles90": 53,
+   "recent20": 8,
    "press": 18,
-   "firstArticleAt": "2026-12-21T03:21:00.000Z",
+   "firstArticleAt": "2026-12-21T03:29:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'조작기소 특검' 공식 출범…대북송금 등 위법 기소 여부 수사",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-21T04:44:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547798"
+     "title": "조작기소 특검, 검사 0명으로 수사 개시…“특별수사관 위주 운용”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-21T04:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012317240?sid=102"
     },
     {
-     "title": "경찰, 조작기소 특검에 150명 파견…총경 1명 포함",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-21T04:38:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547795"
+     "title": "인사말하는 이임성 조작기소 특검",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-21T04:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168745?sid=102"
     },
     {
-     "title": "본격 수사 개시하는 조작기소 특검…\"법과 원칙에 따라 수사 진행\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-21T04:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144780?sid=102"
+     "title": "'윤석열 검찰' 겨눌 이임성 특별검사 \"절차 위반 엄격히 볼 것\"",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-21T04:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002540232?sid=102"
     }
    ]
   },
   {
-   "keyword": "서강대교",
+   "keyword": "전국법관대표회의 대법원장 탄핵 논의",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 13,
-   "press": 16,
-   "firstArticleAt": "2026-12-21T03:20:00.000Z",
+   "articles90": 26,
+   "recent20": 4,
+   "press": 15,
+   "firstArticleAt": "2026-12-21T03:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 서강대교 차량통제 해제…고공시위자는 경찰 체포",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-21T04:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000137604?sid=102"
+     "title": "전국법관대표회의 '탄핵 규탄' 논의…검은 넥타이도",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T04:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938400?sid=102"
     },
     {
-     "title": "서강대교 고공 시위 현장에 모여든 취재진",
-     "press": "gukjenews.com",
+     "title": "[속보] 법관대표회의 임시회의 속개…'탄핵소추' 입장 논의 계속",
+     "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-21T04:46:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3788439"
+     "link": "https://n.news.naver.com/mnews/article/055/0001412028?sid=102"
     },
     {
-     "title": "[속보] 서강대교 차량통제 해제…고공시위자는 경찰로 이송",
-     "press": "segye.com",
+     "title": "전국법관대표회의 임시회의 정회…대법원장 탄핵 논의 계속",
+     "press": "jnilbo.com",
      "publishedAt": "2026-12-21T04:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184646?sid=102"
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095762"
     }
    ]
   },
@@ -112,12 +144,18 @@
     "signal.bz"
    ],
    "articles90": 15,
-   "recent20": 7,
+   "recent20": 3,
    "press": 15,
-   "firstArticleAt": "2026-12-21T03:19:00.000Z",
+   "firstArticleAt": "2026-12-21T03:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "금융위, 취약계층에 월 50만원 신용카드…무료 보험·주거 지원도 확대",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-21T04:54:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157773"
+    },
     {
      "title": "취업 유지율 꼴찌인데 좋은 일자리 유지율 1위…TK 청년 소득계층 고착...",
      "press": "hidomin.com",
@@ -129,44 +167,6 @@
      "press": "news.bbsi.co.kr",
      "publishedAt": "2026-12-21T04:42:00.000Z",
      "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126179"
-    },
-    {
-     "title": "저소득 청년 5명 중 1명…'8년째' 제자리, 여성 비율 더 높아",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-21T04:38:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907507"
-    }
-   ]
-  },
-  {
-   "keyword": "전국법관대표회의 대법원장 탄핵 논의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 27,
-   "recent20": 6,
-   "press": 15,
-   "firstArticleAt": "2026-12-21T03:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 법관대표회의 임시회의 속개…'탄핵소추' 입장 논의 계속",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-21T04:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412028?sid=102"
-    },
-    {
-     "title": "‘검은 넥타이’ 맨 판사들…3주 만에 다시 모인 전국법관대표회의",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-21T04:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000371433?sid=102"
-    },
-    {
-     "title": "전국법관대표회의 임시회의 정회…대법원장 탄핵 논의 계속",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-21T04:45:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095762"
     }
    ]
   },
@@ -175,63 +175,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-21T03:20:00.000Z",
+   "articles90": 11,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-21T03:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호 첫 출석 행안위, 野 불참 속 지방세 개편안 처리",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-21T04:56:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261221500279"
+    },
+    {
+     "title": "생애 첫 주택 취득세 감면 확대…지방세 개편안 행안위 통과",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-21T04:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622314?sid=100"
+    },
     {
      "title": "국회 행안위 출석한 한준호 행정안전부 장관",
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-21T04:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003168733?sid=100"
-    },
-    {
-     "title": "지방세 개편안 與주도 행안위 의결…생애 첫 주택 취득세 감면 확대",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-21T04:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003499147?sid=100"
-    },
-    {
-     "title": "행안위 전체회의 출석한 행안부장관·경찰청장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T04:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009356640?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "사인 앤드 트레이드로",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 4,
-   "press": 8,
-   "firstArticleAt": "2026-12-21T03:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "두산, FA 배정대 영입…kt와 2대1 사인 앤드 트레이드 단행",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-21T04:40:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436959"
-    },
-    {
-     "title": "두산베어스, 사인 앤드 트레이드로 외야수 배정대 영입",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T04:39:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/119/0003168736"
-    },
-    {
-     "title": "두산, KT와 사인 앤드 트레이드로 FA 배정대 영입…3년 최대 14억 원",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-21T04:37:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/382/0001311663"
     }
    ]
   },
@@ -241,13 +208,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 8,
+   "articles90": 10,
+   "recent20": 1,
+   "press": 9,
    "firstArticleAt": "2026-12-21T03:30:00.000Z",
-   "exclusive": false,
+   "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "김종천 국제교류문화원 이사장, 베트남 공식 방문",
+     "press": "dtnews24.com",
+     "publishedAt": "2026-12-21T04:50:00.000Z",
+     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818771"
+    },
     {
      "title": "김종천 국제교류문화원이사장, 베트남 호치민시 방문",
      "press": "kukinews.com",
@@ -259,12 +232,71 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-21T04:29:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016511456?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "사인 앤드 트레이드로",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-21T03:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오피셜]'포수 보강' 필요했던 KT, 김기연 영입…사인 앤드 트레이드로...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-21T04:54:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/445/0000499809"
     },
     {
-     "title": "베트남 알마 리조트 깜란, 2027년 설 가족여행 최적기",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-21T04:24:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3788401"
+     "title": "두산, FA 배정대 영입…kt와 2대1 사인 앤드 트레이드 단행",
+     "press": "dailysportshankook.co.kr",
+     "publishedAt": "2026-12-21T04:40:00.000Z",
+     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436959"
+    },
+    {
+     "title": "두산베어스, 사인 앤드 트레이드로 외야수 배정대 영입",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-21T04:39:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/119/0003168736"
+    }
+   ]
+  },
+  {
+   "keyword": "김소유",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 3,
+   "press": 4,
+   "firstArticleAt": "2026-12-21T04:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'父 병간호 2억' 김소유, 품절녀 됐다…'절친' 송가인 축가",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-21T04:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004476974"
+    },
+    {
+     "title": "'미스트롯' 출신 김소유, 비연예인과 결혼…송가인·박구윤 축가",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-21T04:44:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110461346148"
+    },
+    {
+     "title": "김소유 비연예인과 결혼-송가인 축가-'미스트롯' 효녀",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-21T04:42:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97204"
     }
    ]
   },
@@ -273,10 +305,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-21T03:22:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-21T03:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -297,102 +329,6 @@
      "press": "kmib.co.kr",
      "publishedAt": "2026-12-21T03:36:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/005/0001892489?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김소유",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T04:31:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'미스트롯' 출신 김소유, 비연예인과 결혼…송가인·박구윤 축가",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-21T04:44:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110461346148"
-    },
-    {
-     "title": "김소유 비연예인과 결혼-송가인 축가-'미스트롯' 효녀",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-21T04:42:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97204"
-    },
-    {
-     "title": "‘미스트롯’ 김소유 비연예인과 결혼…“행복하게 살겠다”",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-21T04:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000764286"
-    }
-   ]
-  },
-  {
-   "keyword": "노경필 법원행정처장 출석",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T03:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "野 불참 속 법사위…與, 법원행정처장과 충돌",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T03:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938378?sid=100"
-    },
-    {
-     "title": "법사위 출석한 손인혁 헌법재판소 사무처장-이",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-21T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005780595?sid=100"
-    },
-    {
-     "title": "법사위 출석한 이용철-손인혁-노경필",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T03:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014396549?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "홍익표 장관 취임사",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T03:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "취임사 하는 홍익표 신임 통일부 장관",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T03:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016511372?sid=100"
-    },
-    {
-     "title": "정동영은 '줏대' 주문…홍익표 \"다른 부처들과 동행\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-21T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412007?sid=100"
-    },
-    {
-     "title": "취임사 하는 홍익표 장관",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T03:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009356483?sid=100"
     }
    ]
   },
@@ -427,13 +363,45 @@
      "link": "https://m.entertain.naver.com/article/416/0000328805"
     }
    ]
+  },
+  {
+   "keyword": "스테픈 커리",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T03:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "스테픈 커리 4쿼터 접수…골든스테이트, 밀워키 꺾고 3연패 탈출",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-21T04:26:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612210107?mtm_campaign=naver"
+    },
+    {
+     "title": "'커리 31점·렌더보그 26점' 골든스테이트, 밀워키 제압…3연패 탈출",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-21T03:58:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853909"
+    },
+    {
+     "title": "‘4쿼터에만 17점’ 커리 31점 맹활약…골든스테이트, 밀워키 꺾고 3연패...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-21T03:41:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/241/0003547661"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1070,
-  "matched": 486,
-  "avgLeadMin": 767,
+  "flagged": 1071,
+  "matched": 485,
+  "avgLeadMin": 769,
   "recent": [
    {
     "keyword": "역외탈세 46명 세무조사",
