@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T22:16:12.463Z",
+ "builtAt": "2026-12-21T22:26:16.482Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,55 @@
  "measured": 26,
  "candidates": [
   {
+   "keyword": "연세대 규탄 결의안 통과",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 44,
+   "recent20": 8,
+   "press": 34,
+   "firstArticleAt": "2026-12-21T21:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "연세대, '대법원장 탄핵소추 규탄' 결의 가결",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T22:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938640?sid=102"
+    },
+    {
+     "title": "고려대·중앙대 이어 연세대도 '조희대 탄핵' 규탄 결의안 가결…찬성률...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-21T22:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622708?sid=102"
+    },
+    {
+     "title": "대학가 번지는 '조희대 탄핵 규탄'…중앙대·부산대·연세대 결의",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-21T22:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001168727?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "생산자물가 하락",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 1,
-   "press": 27,
+   "articles90": 28,
+   "recent20": 2,
+   "press": 28,
    "firstArticleAt": "2026-12-21T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "농축산물·공산품 가격 하락에 생산자물가 4개월 만에 내려",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-21T22:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005780986?sid=101"
+    },
     {
      "title": "11월 생산자물가 0.4% 하락…4개월 만에 내림세",
      "press": "jasm.co.kr",
@@ -33,44 +71,70 @@
      "press": "pinpointnews.co.kr",
      "publishedAt": "2026-12-21T21:34:00.000Z",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516508"
-    },
-    {
-     "title": "국제유가 18% 급락에…생산자물가 넉 달 만에 하락 [Pick코노미]",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-21T21:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004695250?sid=101"
     }
    ]
   },
   {
-   "keyword": "김정은 핵무력 강화노선 견지",
+   "keyword": "뉴욕증시 나흘 상승",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 24,
+   "articles90": 26,
+   "recent20": 8,
+   "press": 25,
+   "firstArticleAt": "2026-12-21T21:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴욕증시, 대형기술주와 자동차 강세 힘입어 나흘연속 상승⋯알파벳 2%...",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-12-21T22:22:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448998"
+    },
+    {
+     "title": "[속보] 뉴욕증시, 기술주 강세에 나흘 연속 상승…‘산타 랠리’ 기대",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-21T22:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002740084?sid=104"
+    },
+    {
+     "title": "'산타 랠리' 시작되나…뉴욕증시, 기술주 강세에 나흘 연속 상승",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-21T22:20:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157905"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 핵무력 강화 견지",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 27,
    "recent20": 5,
-   "press": 21,
+   "press": 23,
    "firstArticleAt": "2026-12-21T21:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은 “핵무력 강화노선 견지…적대세력의 현상 변경 시도 용납 안해...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-21T22:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000164578?sid=100"
+     "title": "'핵무력 강화' 강조한 김정은…\"핵 강화 추가 조치 취했다\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-21T22:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983676?sid=100"
     },
     {
-     "title": "[속보] 김정은 \"핵무력 강화노선 견지…일방적 현상변경시도 용납 안해...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-21T22:12:00.000Z",
-     "link": "https://www.ajunews.com/view/20261222071112600"
+     "title": "김정은 \"핵무력 강화노선 철저히 관철\"…트럼프 대화 손짓엔 침묵",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-21T22:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005458542?sid=100"
     },
     {
-     "title": "김정은 “핵무력 강화노선 관철…대외정책 변화 없다”",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-21T22:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000371520?sid=100"
+     "title": "김정은 “핵무력 강화노선 견지…현상변경시도 용납 안해”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-21T22:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771541?sid=100"
     }
    ]
   },
@@ -80,14 +144,20 @@
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-21T20:47:00.000Z",
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-21T21:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한겨울 칼바람 속 밤새운 연대생들…97.6% 찬성으로 ‘曺 탄핵 규탄’(종...",
+     "title": "고려대·중앙대 이어 연세대도 '조희대 탄핵' 규탄 결의안 가결…찬성률...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-21T22:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622708?sid=102"
+    },
+    {
+     "title": "칼바람 속 밤샌 연대생들…97.6% 찬성으로 ‘曺 탄핵 규탄’(종합)",
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-21T22:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006428987?sid=102"
@@ -97,38 +167,32 @@
      "press": "newscj.com",
      "publishedAt": "2026-12-21T22:00:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3459434"
-    },
-    {
-     "title": "[현장] 추위 속 연세대 3767명 결집… 철야 총회서 '曺 탄핵 규탄안' 가...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-21T21:58:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459441"
     }
    ]
   },
   {
-   "keyword": "허경환 결혼·임신 발표",
+   "keyword": "허경환 결혼·임신 축하",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 1,
-   "press": 7,
+   "press": 8,
    "firstArticleAt": "2026-12-21T20:58:00.000Z",
-   "exclusive": false,
+   "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[잇슈 컬처] 허경환, 결혼·2세 소식 깜짝 발표",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-21T22:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012317778?sid=103"
+    },
     {
      "title": "\"새 생명 먼저 찾아와\"…양지원→이유진→허경환, '혼전임신' 겹경사 릴...",
      "press": "tvreport.co.kr",
      "publishedAt": "2026-12-21T22:01:00.000Z",
      "link": "https://m.entertain.naver.com/article/213/0001412578"
-    },
-    {
-     "title": "허경환 결혼 알았고 임신 몰랐다-설운도 \"여자 있잖아\"",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-21T21:44:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97230"
     },
     {
      "title": "허경환 결혼 발표-'미우새' 출연 자격 도마-김준호는?",
@@ -144,7 +208,7 @@
     "google"
    ],
    "articles90": 8,
-   "recent20": 3,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-21T21:01:00.000Z",
    "exclusive": true,
@@ -157,90 +221,57 @@
      "link": "https://m.sports.naver.com/wfootball/article/413/0000228535"
     },
     {
-     "title": "월드컵 최다 도움은 메시, 챔스 최다 도움은 호날두…손흥민은 어디쯤",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-21T22:00:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103603"
-    },
-    {
      "title": "손흥민일까 이강인일까…축구협회 올해의 선수 주인공은?",
      "press": "newsis.com",
      "publishedAt": "2026-12-21T22:00:00.000Z",
      "link": "https://m.sports.naver.com/kfootball/article/003/0014398183"
+    },
+    {
+     "title": "월드컵 최다 도움은 메시, 챔스 최다 도움은 호날두…손흥민은 어디쯤",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-21T22:00:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103603"
     }
    ]
   },
   {
-   "keyword": "서장훈",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T20:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서장훈, '아는 형님'서 '싸구려' 말실수 90도 사과…'상속전야' MC·650억...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-21T22:02:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854131"
-    },
-    {
-     "title": "\"28억에 산 건물이 450억\"…서장훈, 홍대 빌딩도 내놨다",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-21T21:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428977?sid=101"
-    },
-    {
-     "title": "“네 부모, 대출 받아달라고 할 일만 남아” 서장훈 일침에 딸 눈물 펑...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-21T20:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001199044"
-    }
-   ]
-  },
-  {
-   "keyword": "이지혜, 딸과 무대 취소",
+   "keyword": "젠슨 황, 더 나은 리더 되겠다",
    "sources": [
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T21:04:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-21T21:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이지혜, 딸 태리와 리센느 합동 무대 결국 취소… “엄마로서 마음 무겁...",
-     "press": "isplus.com",
+     "title": "젠슨 황, 전직원 연말 서한에 “잘못 깊이 후회”",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-21T22:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000371522?sid=104"
+    },
+    {
+     "title": "'불륜 파문' 젠슨 황, 또 사과…\"신뢰 되찾고 더 나은 리더 되겠다\"",
+     "press": "news.jtbc.co.kr",
      "publishedAt": "2026-12-21T22:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003547823"
+     "link": "https://n.news.naver.com/mnews/article/437/0000526720?sid=104"
     },
     {
-     "title": "이지혜 딸 리센느 무대 취소-특혜 논란에 백기",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-21T21:40:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97229"
-    },
-    {
-     "title": "“예능으로 봐주길” 이지혜, 연예대상 특혜논란 결국 포기…리센느+딸...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-21T21:04:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001199060"
+     "title": "젠슨 황, 엔비디아 직원들에 사과…“모든 것을 걸겠다”",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-21T21:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428970?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1104,
-  "matched": 467,
-  "avgLeadMin": 721,
+  "flagged": 1107,
+  "matched": 466,
+  "avgLeadMin": 719,
   "recent": [
    {
     "keyword": "이찬원",
