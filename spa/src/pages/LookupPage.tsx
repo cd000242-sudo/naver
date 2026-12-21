@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { generateOrderId, loadTossPayments, prepareBillingAuth } from '../lib/billingAuth';
 import SplitWords from '../components/motion/SplitWords';
 import { light, lightRadius, motion, type } from '../styles/tokens';
 import PurchaseNextSteps from '../components/store/PurchaseNextSteps';
@@ -20,6 +21,8 @@ interface Subscription {
     status: 'active' | 'cancelled' | 'expired' | string;
     licenseCode: string;
     createdAt: string;
+    lastPaymentAt: string;
+    resumeEligible?: boolean;
     cancelledAt: string;
 }
 
@@ -79,6 +82,20 @@ async function copyText(text: string) {
     }
 }
 
+type VerifiedLookup = { email: string; token: string };
+
+function resumableProduct(sub: Subscription, verified: VerifiedLookup | null, email: string) {
+    if (!verified?.token || email.trim() !== verified.email || sub.resumeEligible !== true ||
+        sub.status !== 'expired' || sub.lastPaymentAt !== '' || sub.cancelledAt !== '' ||
+        !sub.licenseCode?.trim() || !Number.isSafeInteger(sub.amount) || sub.amount <= 0) return null;
+    switch (sub.productId) {
+        case 'store:all-monthly@ALL': return 'all-monthly';
+        case 'store:naver-monthly@NAVER': return 'naver-monthly';
+        case 'store:orbit-monthly@LEADERNAM': return 'orbit-monthly';
+        default: return null;
+    }
+}
+
 function LookupPage() {
     const [tab, setTab] = useState<'email' | 'order'>('email');
     const [email, setEmail] = useState('');
@@ -86,6 +103,11 @@ function LookupPage() {
     const [loading, setLoading] = useState(false);
     const [orders, setOrders] = useState<Order[] | null>(null);
     const [subscriptions, setSubscriptions] = useState<Subscription[] | null>(null);
+    const [verifiedLookup, setVerifiedLookup] = useState<VerifiedLookup | null>(null);
+    const [checkedTrial, setCheckedTrial] = useState<Subscription | null>(null);
+    const [resuming, setResuming] = useState(false);
+    const pendingResume = useRef(false);
+    const lookupEpoch = useRef(0);
     const [cancellingCode, setCancellingCode] = useState<string | null>(null);
     const [error, setError] = useState<{ title: string; message: string } | null>(null);
     const [notice, setNotice] = useState<string | null>(null);
@@ -97,10 +119,14 @@ function LookupPage() {
     useEffect(() => {
         const prev = document.title;
         document.title = '주문 조회 — Leaders Pro';
-        return () => { document.title = prev; };
+        return () => { lookupEpoch.current++; document.title = prev; };
     }, []);
 
-    const reset = () => { setError(null); setOrders(null); setSubscriptions(null); setNotice(null); };
+    const reset = () => {
+        lookupEpoch.current++;
+        setVerifiedLookup(null); setCheckedTrial(null);
+        setError(null); setOrders(null); setSubscriptions(null); setNotice(null);
+    };
 
     const onTab = (t: 'email' | 'order') => { reset(); setTab(t); };
 
@@ -136,7 +162,9 @@ function LookupPage() {
         }
         reset(); setLoading(true);
         try {
+            const epoch = lookupEpoch.current;
             const verified = await callGAS('lookup-email-verify', { email: e, authCode: c });
+            if (epoch !== lookupEpoch.current) { setLoading(false); return; }
             if (!verified?.ok || !verified.lookupToken) {
                 setLoading(false);
                 setError({ title: '인증 실패', message: verified?.error || '인증번호가 올바르지 않습니다.' });
@@ -150,16 +178,50 @@ function LookupPage() {
             setLoading(false);
             setCodeSent(false);
             setAuthCode('');
+            if (epoch !== lookupEpoch.current) return;
             const hasOrders = orderResult?.ok && (orderResult.orders || []).length > 0;
             const hasSubs = subResult?.ok && (subResult.subscriptions || []).length > 0;
             if (hasOrders) setOrders(orderResult.orders || []);
-            if (hasSubs) setSubscriptions(subResult.subscriptions || []);
+            if (hasSubs) {
+                setVerifiedLookup({ email: e, token: verified.lookupToken });
+                setSubscriptions(subResult.subscriptions);
+            }
             if (!hasOrders && !hasSubs) {
                 setError({ title: '조회 실패', message: orderResult?.error || '해당 이메일로 등록된 주문/구독이 없습니다.' });
             }
         } catch {
             setLoading(false);
             setError({ title: '연결 실패', message: '서버에 연결할 수 없습니다. 잠시 후 다시 시도해주세요.' });
+        }
+    };
+
+    const resumeTrial = async (sub: Subscription) => {
+        const productId = resumableProduct(sub, verifiedLookup, email);
+        if (!productId || !verifiedLookup || checkedTrial !== sub || pendingResume.current) return;
+        const epoch = lookupEpoch.current;
+        pendingResume.current = true;
+        setResuming(true); setError(null); setNotice(null);
+        try {
+            const customerKey = 'LP' + crypto.randomUUID().replace(/-/g, '');
+            const auth = await prepareBillingAuth(customerKey, verifiedLookup.email, generateOrderId(), sub.productName, {
+                productId, amount: sub.amount, version: 'resume-30d-v1',
+                lookupToken: verifiedLookup.token, licenseCode: sub.licenseCode,
+            });
+            if (lookupEpoch.current !== epoch) return;
+            if (!auth) {
+                setError({ title: '유료 구독 신청 확인 필요', message: '등록을 시작하지 않았습니다. 이메일을 다시 인증하고 상품과 금액을 확인해 주세요.' });
+                return;
+            }
+            const toss = await loadTossPayments();
+            if (lookupEpoch.current !== epoch) return;
+            await toss.payment({ customerKey }).requestBillingAuth(auth);
+        } catch (error) {
+            if (lookupEpoch.current === epoch && (error as { code?: string })?.code !== 'USER_CANCEL') {
+                setError({ title: '카드 등록 확인 필요', message: '다시 신청하기 전에 주문 조회에서 결제와 구독 상태를 확인해 주세요.' });
+            }
+        } finally {
+            pendingResume.current = false;
+            setResuming(false); setCheckedTrial(null);
         }
     };
 
@@ -248,7 +310,7 @@ function LookupPage() {
                             ref={emailInputRef}
                             type="email"
                             value={email}
-                            onChange={(e) => { setEmail(e.target.value); setCodeSent(false); setAuthCode(''); }}
+                            onChange={(e) => { reset(); setEmail(e.target.value); setCodeSent(false); setAuthCode(''); }}
                             onKeyDown={(e) => { if (e.key === 'Enter' && !codeSent) requestLookupCode(); }}
                             placeholder="example@email.com"
                             style={inputStyle}
@@ -322,6 +384,8 @@ function LookupPage() {
                     <div style={{ marginTop: 24 }}>
                         <h2 style={{ fontSize: type.body, color: light.text, fontWeight: 600 }}>정기구독</h2>
                         {subscriptions.map((sub) => {
+                            const canResume = !!resumableProduct(sub, verifiedLookup, email);
+                            const price = sub.amount?.toLocaleString('ko-KR') + '원';
                             const isActive = sub.status === 'active';
                             const isCancelled = sub.status === 'cancelled';
                             const isExpired = sub.status === 'expired';
@@ -335,8 +399,8 @@ function LookupPage() {
                                 <div key={sub.licenseCode} style={{ ...softBox, marginTop: 12, padding: 16 }}>
                                     <ResultRow label="상품" value={sub.productName} />
                                     <ResultRow label="라이선스 코드" value={sub.licenseCode || '—'} mono copy onCopy={() => sub.licenseCode && copyText(sub.licenseCode)} />
-                                    <ResultRow label="결제 금액" value={sub.amount ? `${sub.amount.toLocaleString()}원` : '—'} />
-                                    {sub.licenseCode && <PurchaseNextSteps product={sub.productName || ''} compact />}
+                                    <ResultRow label={canResume ? '30일 구독료' : '결제 금액'} value={sub.amount ? price : '—'} />
+                                    {sub.licenseCode && !isExpired && <PurchaseNextSteps product={sub.productName || ''} compact />}
                                     {sub.status !== 'paid' && <ResultRow label={isCancelled || isExpired ? '서비스 종료일' : '다음 결제일'} value={nextDate || '확인 필요'} />}
                                     {isActive && <p style={{ fontSize: type.meta, color: light.textSecondary }}>자동결제를 원하지 않으면 위 결제 예정 시각 전에 해지해 주세요.</p>}
                                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12, padding: '12px 0' }}>
@@ -345,6 +409,25 @@ function LookupPage() {
                                     </div>
                                     {isCancelled && cancelDate && (
                                         <div style={{ fontSize: type.meta, color: light.textMuted, textAlign: 'right', fontVariantNumeric: 'tabular-nums' }}>해지일: {cancelDate}</div>
+                                    )}
+                                    {canResume && (
+                                        <section style={{ borderTop: '1px solid ' + light.line, paddingTop: 16 }}>
+                                            <h3 style={{ margin: 0, color: light.text, fontSize: type.body }}>무료 체험이 끝났습니다</h3>
+                                            <p style={{ color: light.textSecondary, lineHeight: 1.6, fontSize: type.small }}>
+                                                무료 체험 없이 지금부터 30일 유료 구독을 시작할 수 있습니다. 카드 등록과 첫 결제가 끝나면 새 코드를 앱에 등록해 주세요.
+                                            </p>
+                                            <label style={{ display: 'flex', gap: 10, lineHeight: 1.6, fontSize: type.small }}>
+                                                <input type="checkbox" checked={checkedTrial === sub} disabled={resuming}
+                                                    style={{ flexShrink: 0, width: 20, height: 20, margin: '2px 0' }}
+                                                    onChange={(event) => setCheckedTrial(event.target.checked ? sub : null)} />
+                                                <span>카드 등록 시 {price}(부가세 포함)을 즉시 결제하고 해지 전까지 30일마다 {price}을 자동결제하는 데 동의합니다.</span>
+                                            </label>
+                                            <p style={{ color: light.textSecondary, fontSize: type.meta }}>다음 결제 전에 이 페이지에서 이메일 인증 후 정기결제를 해지할 수 있습니다.</p>
+                                            <button type="button" onClick={() => resumeTrial(sub)} disabled={checkedTrial !== sub || resuming}
+                                                style={{ ...btnStyle, opacity: checkedTrial === sub && !resuming ? 1 : 0.5 }}>
+                                                {resuming ? '구독 확인 중…' : price + ' 즉시 결제하고 30일 구독 시작'}
+                                            </button>
+                                        </section>
                                     )}
                                     {isActive && (
                                         <button

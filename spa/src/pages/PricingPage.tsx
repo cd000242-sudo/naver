@@ -7,19 +7,16 @@ import ProductStore, { type RecurringConsent, type StorePick } from '../componen
 import StoreIcon from '../components/store/StoreIcons';
 import { cardCheckoutMode, oneTimePaymentRequest } from '../lib/cardCheckout.mjs';
 import { getScheduledAmount, isNormalPricingActive, PRICING_SWITCH_AT_MS } from '../lib/pricingSchedule';
-import { fetchSiteContent, GAS_URL, type SiteContent } from '../lib/siteOps';
+import { loadTossPayments, generateOrderId, prepareBillingAuth } from '../lib/billingAuth';
+import { fetchSiteContent, type SiteContent } from '../lib/siteOps';
 import { light, lightRadius, motion, type as typeScale } from '../styles/tokens';
 
 /**
  * 요금제 — 올인원 기간제 이용권.
- * Toss Payments SDK (v1) 동적 로드 후 requestBillingAuth (정기구독).
+ * Toss Payments SDK (v2) 동적 로드 후 requestBillingAuth (정기구독).
  * 카드 결제는 amountCard(VAT 10% 포함)가 있으면 그 금액을 청구.
  * success/fail URL은 origin 직접 경로(leaderspro.kr root) 사용.
  */
-
-const TOSS_CLIENT_KEY = 'live_ck_mBZ1gQ4YVX9M4BDM7a0Rrl2KPoqN';
-// v2/standard — 원본 pricing.html과 동일 SDK URL. v1 은 API 시그니처가 다름.
-const TOSS_SDK_URL = 'https://js.tosspayments.com/v2/standard';
 
 interface Plan {
     id: string;
@@ -205,39 +202,6 @@ function applyPlanOverrides(plans: Plan[], siteContent: SiteContent | null): Pla
     });
 }
 
-declare global {
-    interface Window { TossPayments?: (key: string) => any; }
-}
-
-// SDK 싱글톤 로더 — 페이지 리마운트 시 중복 로드 방지
-let sdkLoadingPromise: Promise<void> | null = null;
-function loadTossSdk(): Promise<void> {
-    if (typeof window !== 'undefined' && window.TossPayments) return Promise.resolve();
-    if (sdkLoadingPromise) return sdkLoadingPromise;
-    sdkLoadingPromise = new Promise((resolve, reject) => {
-        const existing = document.querySelector(`script[src="${TOSS_SDK_URL}"]`);
-        if (existing) {
-            existing.addEventListener('load', () => resolve(), { once: true });
-            existing.addEventListener('error', () => reject(new Error('Toss SDK load failed')), { once: true });
-            if ((existing as HTMLScriptElement).getAttribute('data-loaded') === '1') resolve();
-            return;
-        }
-        const s = document.createElement('script');
-        s.src = TOSS_SDK_URL;
-        s.async = true;
-        s.onload = () => { s.setAttribute('data-loaded', '1'); resolve(); };
-        s.onerror = () => reject(new Error('Toss SDK load failed'));
-        document.head.appendChild(s);
-    });
-    return sdkLoadingPromise;
-}
-
-const generateOrderId = () => {
-    const ts = Date.now();
-    const rand = Math.random().toString(36).substring(2, 8).toUpperCase();
-    return `LP-${ts}-${rand}`;
-};
-
 function PricingPage() {
     const [searchParams] = useSearchParams();
     const initialTab = (searchParams.get('tab') as TabKey | null);
@@ -283,11 +247,8 @@ function PricingPage() {
     useEffect(() => {
         (async () => {
             try {
-                await loadTossSdk();
-                if (window.TossPayments) {
-                    tossRef.current = window.TossPayments(TOSS_CLIENT_KEY);
-                    setSdkReady(true);
-                }
+                tossRef.current = await loadTossPayments();
+                setSdkReady(true);
             } catch (e) {
                 console.error('Toss SDK init failed:', e);
             }
@@ -338,31 +299,6 @@ function buildCustomerKey(email: string): string {
         .slice(0, 40);
 }
 
-    function requestBillingIntent(customerKey: string, email: string, consent: RecurringConsent): Promise<string> {
-        return new Promise(resolve => {
-            const callback = '__billingIntent_' + crypto.randomUUID().replace(/-/g, '');
-            const callbacks = window as unknown as Record<string, unknown>;
-            const script = document.createElement('script');
-            const timer = window.setTimeout(() => finish(''), 15000);
-            function finish(intent: string) {
-                window.clearTimeout(timer);
-                delete callbacks[callback];
-                script.remove();
-                resolve(intent);
-            }
-            callbacks[callback] = (reply: { ok?: boolean; intent?: string }) => {
-                finish(reply?.ok === true && typeof reply.intent === 'string' && /^[a-f0-9]{64}$/.test(reply.intent) ? reply.intent : '');
-            };
-            const params = new URLSearchParams({
-                action: 'billing-intent', customerKey, email, product: consent.productId,
-                amount: String(consent.amount), consent: consent.version, callback,
-            });
-            script.onerror = () => finish('');
-            script.src = GAS_URL + '?' + params;
-            document.head.appendChild(script);
-        });
-    }
-
     const requestPayment = async (emailArg?: string, consent?: RecurringConsent) => {
         if (!selected || !tossRef.current || paying) return;
         const e = (emailArg || email).trim();
@@ -394,15 +330,13 @@ function buildCustomerKey(email: string): string {
                 alert('상품과 결제 금액을 확인하고 자동결제에 다시 동의해 주세요.');
                 return;
             }
-            const intent = await requestBillingIntent(customerKey, e, consent);
-            if (!intent) {
+            const auth = await prepareBillingAuth(customerKey, e, orderId, selected.name, consent);
+            if (!auth) {
                 setPaying(false);
                 alert('자동결제 동의를 서버에서 확인하지 못했습니다. 카드 등록을 시작하지 않았으니 잠시 후 다시 시도해 주세요.');
                 return;
             }
-            const successUrl = `${origin}/success.html?email=${encodeURIComponent(e)}&productId=${encodeURIComponent(selected.id)}&amount=${chargeAmount}&orderName=${encodeURIComponent(selected.name)}&customerKey=${encodeURIComponent(customerKey)}&orderId=${encodeURIComponent(orderId)}&consent=${encodeURIComponent(consent.version)}&intent=${encodeURIComponent(intent)}`;
-            const failUrl = `${origin}/fail.html`;
-            await payment.requestBillingAuth({ method: 'CARD', successUrl, failUrl });
+            await payment.requestBillingAuth(auth);
         } catch (err: any) {
             // 사용자가 결제창을 닫은 경우(USER_CANCEL)와 실제 SDK 오류 구분
             const code = err?.code || '';

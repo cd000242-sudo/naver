@@ -71,7 +71,9 @@ import vm from 'node:vm';
 
 test('the store forwards checked terms to Toss only when the product, amount and cadence still match', async () => {
     const source = fs.readFileSync(new URL('../src/pages/PricingPage.tsx', import.meta.url), 'utf8');
-    const checkout = source.slice(source.indexOf('function requestBillingIntent('), source.indexOf('const chargeLabel ='));
+    const billing = fs.readFileSync(new URL('../src/lib/billingAuth.ts', import.meta.url), 'utf8');
+    const prepare = billing.slice(billing.indexOf('function requestBillingIntent(')).replace('export async function', 'async function');
+    const checkout = prepare + source.slice(source.indexOf('const requestPayment = async'), source.indexOf('const chargeLabel ='));
     const js = ts.transpileModule(checkout, { compilerOptions: { target: ts.ScriptTarget.ES2020 } }).outputText;
     const requests = [];
     const intents = [], alerts = [];

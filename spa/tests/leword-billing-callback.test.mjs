@@ -87,6 +87,37 @@ test('only a server-issued intent in the expected format reaches registration', 
   }
 });
 
+test('resuming an expired unpaid trial registers a new paid code immediately, never another trial', async () => {
+  for (const [id, name, amount] of [['all', '올인원', 55000], ['naver', 'Better Life Naver', 31900], ['orbit', 'Leadernam Orbit', 42900]]) {
+    const input = {productId: id + '-monthly', consent: 'resume-30d-v1', cache: new Map(), result: {
+      ok: true, code: 'NEW-PAID', product: name + ' 1개월 정기구독', amount, nextPaymentDate: '2027-01-20T01:14:00Z', emailSent: true,
+    }};
+    for (const run of [0, 1]) {
+      const p = page(input);
+      await p.run();
+      assert.equal(p.calls.length, run ? 0 : 1);
+      if (!run) {
+        const params = p.calls[0].searchParams;
+        assert.equal(params.get('action'), 'register-billing');
+        assert.equal(params.get('consent'), 'resume-30d-v1');
+        assert.equal(params.get('intent'), token);
+        assert.equal(params.has('lookupToken') || params.has('licenseCode'), false);
+      }
+      assert.equal(p.node('license-code').textContent, 'NEW-PAID');
+      assert.equal(p.node('trial-notice').classList.contains('hidden'), true);
+      assert.ok(p.node('success-headline').textContent.includes(input.result.product));
+      assert.match(p.node('success-subtitle').textContent, /즉시|지금부터/);
+      assert.match(p.node('license-usage').textContent, /새 코드.*등록/);
+      assert.ok(p.node('subscription-notice').textContent.includes(amount.toLocaleString('ko-KR')+'원'));
+      assert.match(p.node('subscription-notice').textContent, /2027-01-20 10:14/);
+      for (const key of ['success-subtitle','license-code-label','license-usage','subscription-notice']) {
+        assert.doesNotMatch(p.node(key).textContent, /LEWORD|무료 체험 시작/);
+      }
+      assert.equal(p.emailCalls(), 0);
+    }
+  }
+});
+
 test('trial dates already in KST stay unchanged and the server receipt is never duplicated on refresh', async () => {
   for (const id of ['naver', 'orbit']) {
     const input = { productId: id + '-monthly', consent: 'trial-7d-30d-v1', cache: new Map(),
@@ -111,6 +142,7 @@ test('a callback cannot invent consent or reuse consent for a different checkout
     ['orbit-monthly', 'paid-30d-v1'], ['leword-monthly', 'trial-7d-30d-v1'],
     ['naver-yearly', 'trial-7d-30d-v1'], ['naver+orbit-monthly', 'trial-7d-30d-v1'],
     ['allinone-monthly', 'trial-7d-30d-v1'],
+    ['leword-monthly', 'resume-30d-v1'], ['all-yearly', 'resume-30d-v1'],
   ]) {
     const p = page({ productId, consent });
     await p.run();
