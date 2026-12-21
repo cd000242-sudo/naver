@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T07:40:05.588Z",
+ "builtAt": "2026-12-21T07:50:09.914Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "대법원장 깊은 유감",
@@ -16,30 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 69,
-   "recent20": 11,
+   "articles90": 67,
+   "recent20": 10,
    "press": 59,
-   "firstArticleAt": "2026-12-21T06:18:00.000Z",
+   "firstArticleAt": "2026-12-21T06:23:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "대전고법 판사들 \"대법원장 탄핵 소추에 깊은 유감\"",
+     "title": "전국법관대표회의 \"대법원장 탄핵소추에 깊은 우려와 유감\"",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T07:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938474?sid=102"
+     "publishedAt": "2026-12-21T07:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938477?sid=102"
     },
     {
-     "title": "[속보] 법관대표회의 “대법원장 탄핵소추·직무정지 깊은 우려·유감”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-21T07:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/024/0000110488?sid=102"
+     "title": "전국법관대표회의 \"대법원장 탄핵소추·직무정지 깊은 우려\"",
+     "press": "newsverse.kr",
+     "publishedAt": "2026-12-21T07:44:00.000Z",
+     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12326"
     },
     {
-     "title": "대전고법도 대법원장 탄핵소추에 \"깊은 유감\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-21T07:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000196161?sid=102"
+     "title": "대전고법 판사들 \"대법원장 탄핵소추에 깊은 유감\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-21T07:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222513?sid=102"
     }
    ]
   },
@@ -48,94 +48,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 61,
-   "recent20": 5,
-   "press": 37,
+   "articles90": 65,
+   "recent20": 8,
+   "press": 40,
    "firstArticleAt": "2026-12-21T07:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "1년 밀린 GTX-A 전 구간 개통…내년 5~6월 삼성역 ‘무정차 통과’",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-21T07:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005780796?sid=102"
+     "title": "GTX-A, '철근 누락' 삼성역 무정차 통과…정부, 기둥 80개 보강 결정",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-21T07:48:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328823/?sc=Naver"
     },
     {
-     "title": "'철근누락' GTX 삼성역, 설계·시공·감리 전 과정 '구멍'",
-     "press": "safetimes.co.kr",
-     "publishedAt": "2026-12-21T07:38:00.000Z",
-     "link": "https://www.safetimes.co.kr/news/articleView.html?idxno=248827"
+     "title": "GTX 삼성역 철근 누락 기둥 80본, 재시공 대신 보강…내년 5~6월 무정차 ...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-21T07:48:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853989"
     },
     {
-     "title": "GTX-A 삼성역 철근 누락 기둥 80개 전부 보강…내년 5~6월 무정차 통과",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-21T07:34:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516402"
-    }
-   ]
-  },
-  {
-   "keyword": "최민희 기자회견",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 35,
-   "recent20": 8,
-   "press": 30,
-   "firstArticleAt": "2026-12-21T06:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"민주당에 민주 없다\"…최민희, 재심 앞두고 김민석 직격",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-21T07:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124099?sid=100"
-    },
-    {
-     "title": "윤리심판원 재심 앞서 기자회견 마치고 이동하는 최민희 의원",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-21T07:36:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3788772"
-    },
-    {
-     "title": "\"정치적 사형 선고\" 반발한 최민희…침묵 속 윤리심판원 재심 출석",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T07:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397521?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "연금",
-   "sources": [
-    "google"
-   ],
-   "articles90": 30,
-   "recent20": 6,
-   "press": 29,
-   "firstArticleAt": "2026-12-21T06:12:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "김성환의 한국투자증권, 연금저축 투자일임 출시…포트폴리오 구성부터...",
-     "press": "paxetv.com",
-     "publishedAt": "2026-12-21T07:38:00.000Z",
-     "link": "http://www.paxetv.com/news/articleView.html?idxno=289975"
-    },
-    {
-     "title": "대구 달성군, 기초연금사업 평가 우수기관…복지부 장관 표창",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-21T07:38:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=134918"
-    },
-    {
-     "title": "부평구 기초연금 사업 우수 지자체 선정… 보건복지부장관 표창 수상",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-21T07:34:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087881"
+     "title": "'철근 누락' GTX 삼성역 기둥 80개 전부 보강…내년 5~6월 무정차 통과 ...",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-21T07:46:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097747"
     }
    ]
   },
@@ -144,63 +80,94 @@
    "sources": [
     "daum"
    ],
-   "articles90": 32,
+   "articles90": 39,
    "recent20": 10,
-   "press": 27,
+   "press": 32,
    "firstArticleAt": "2026-12-21T06:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "당진시, 12년 만에 경제자유구역 재지정...송산에 6200억원 투입",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T07:37:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221001060"
-    },
-    {
-     "title": "충남 미래 100년 이끌 경제자유구역 지정",
-     "press": "ccdn.co.kr",
-     "publishedAt": "2026-12-21T07:36:00.000Z",
-     "link": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119088"
-    },
-    {
-     "title": "당진 송산지구 경제자유구역 확정…6200억 투입 수소산업 육성",
+     "title": "'천안·아산·서산·당진' 경제자유구역 지정",
      "press": "news1.kr",
-     "publishedAt": "2026-12-21T07:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009357377?sid=102"
+     "publishedAt": "2026-12-21T07:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357439?sid=102"
+    },
+    {
+     "title": "충남, 12년 만에 경제자유구역 지정…천안·아산·서산·당진 253만 평",
+     "press": "cc.newdaily.co.kr",
+     "publishedAt": "2026-12-21T07:48:00.000Z",
+     "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/21/2026122150360.html"
+    },
+    {
+     "title": "충남경제자유구역 지정…4개 시 8.36㎢ 비수도권 최대",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-21T07:46:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199932"
     }
    ]
   },
   {
-   "keyword": "태양광 발전",
+   "keyword": "징역 5년 선고",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 23,
+   "articles90": 29,
    "recent20": 4,
-   "press": 23,
-   "firstArticleAt": "2026-12-21T06:11:00.000Z",
+   "press": 29,
+   "firstArticleAt": "2026-12-21T06:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "주목받는 '충남공유지 태양광발전'… 李대통령, 충남지사에 응원문자",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T07:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938472?sid=100"
+     "title": "횡령·배임 홍원식 전 남양유업 회장, 항소심서 징역 5년…법정구속",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-21T07:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574141?sid=102"
     },
     {
-     "title": "안성시, 수도권 첫 1MW급 영농형 태양광 시범사업 준공…농업·발전 병행",
-     "press": "eroun.net",
-     "publishedAt": "2026-12-21T07:28:00.000Z",
-     "link": "https://www.eroun.net/news/articleView.html?idxno=99890"
+     "title": "채상병 특검, '이종섭 호주도피' 尹 항소심 징역 5년 구형…1심은 무죄",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-21T07:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168877?sid=102"
     },
     {
-     "title": "[공기업 NOW] 한국남동발전·인천관광공사",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-12-21T07:28:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196697"
+     "title": "'배임' 홍원식 남양 前회장 2심서 징역 3년→5년…법정구속",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-21T07:34:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95801"
+    }
+   ]
+  },
+  {
+   "keyword": "연금",
+   "sources": [
+    "google"
+   ],
+   "articles90": 28,
+   "recent20": 7,
+   "press": 28,
+   "firstArticleAt": "2026-12-21T06:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한국투자증권, 연금저축 일임 '개인연금 MP랩' 출시",
+     "press": "bizwnews.com",
+     "publishedAt": "2026-12-21T07:46:00.000Z",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=155900"
+    },
+    {
+     "title": "내년 국민연금 보험료 또 오른다…매달 얼마 더 내야 하나? [집중진단]",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-21T07:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550589?sid=101"
+    },
+    {
+     "title": "신한은행, 퇴직연금 일임서비스 출시…새마을금고 금융사기 예방·경남...",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-21T07:40:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065592924122352"
     }
    ]
   },
@@ -209,13 +176,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 21,
-   "recent20": 3,
-   "press": 21,
+   "articles90": 22,
+   "recent20": 2,
+   "press": 22,
    "firstArticleAt": "2026-12-21T06:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "산타랠리 오나…코스피, 2.72% 오른 5290 마감",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-21T07:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550588?sid=101"
+    },
     {
      "title": "코스피, 2.7% 오른 5290 마감…수출호조에 삼전 4.2%↑",
      "press": "dt.co.kr",
@@ -227,12 +200,39 @@
      "press": "newsclaim.co.kr",
      "publishedAt": "2026-12-21T07:26:00.000Z",
      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087887"
+    }
+   ]
+  },
+  {
+   "keyword": "태양광 발전",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 18,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-21T06:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "충남도, 도유지 태양광으로 전력 수요 대비... 1호기 성과 따라 2·3호기...",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-21T07:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002540274?sid=100"
     },
     {
-     "title": "코스피, 기관 1조3000억원 매수세에 2.72% 급등...5290선 마감",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-21T07:22:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516369"
+     "title": "주목받는 '충남공유지 태양광발전'… 李대통령, 충남지사에 응원문자",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T07:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938472?sid=100"
+    },
+    {
+     "title": "[공기업 NOW] 한국남동발전·인천관광공사",
+     "press": "wikileaks-kr.org",
+     "publishedAt": "2026-12-21T07:28:00.000Z",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196697"
     }
    ]
   },
@@ -242,29 +242,93 @@
     "signal.bz"
    ],
    "articles90": 18,
-   "recent20": 3,
+   "recent20": 5,
    "press": 17,
-   "firstArticleAt": "2026-12-21T06:13:00.000Z",
+   "firstArticleAt": "2026-12-21T06:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌재 재판관 회의 시작…조희대 측 \"각하돼야\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T07:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938475?sid=102"
+     "title": "[속보] 헌재, '조희대 탄핵심판' 재판관회의 관련 곧 브리핑",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T07:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449909?sid=102"
     },
     {
-     "title": "조희대 답변서 낸 날 헌재 재판관 전원 회의… '탄핵소추권 남용' 쟁점",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-21T07:36:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459280"
+     "title": "헌재, 재판관회의 시작…11일 만에 '조희대 탄핵심판' 논의 예상",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-21T07:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983607?sid=102"
     },
     {
-     "title": "조희대 대법원장 측, 헌재에 탄핵심판 신속 각하 요청…소추권 남용 주...",
-     "press": "kyongbuk.co.kr",
-     "publishedAt": "2026-12-21T07:30:00.000Z",
-     "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095071"
+     "title": "의왕시의회 국민의힘 의원들 “조희대 대법원장 탄핵소추는 의회 폭거”...",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-21T07:44:00.000Z",
+     "link": "https://www.viva100.com/article/20261221501091"
+    }
+   ]
+  },
+  {
+   "keyword": "임웅순 외교부 장관 취임식",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 61,
+   "recent20": 5,
+   "press": 14,
+   "firstArticleAt": "2026-12-21T06:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "임웅순, 임명 나흘 만에 취임식…\"자강·동맹·연대에 역량 총결집해야...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-21T07:48:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221155823738"
+    },
+    {
+     "title": "임웅순 외교 \"한미 무역적자 문제 해결과 JFS 이행은 별개\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T07:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357415?sid=100"
+    },
+    {
+     "title": "임웅순 \"자강·동맹·연대 역량 총결집…외교 지지기반 튼튼히 해야\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T07:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014397573?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "권력 남용",
+   "sources": [
+    "google"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-21T06:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국회 탄핵소추단 \"소추권 남용 주장 터무니없어\"…법사위선 법원행정처...",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-21T07:34:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318239"
+    },
+    {
+     "title": "민주당 “조희대 자료 제출하라” 법원 “탄핵 심판 당사자의 권력 남용...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-21T07:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003490292?sid=100"
+    },
+    {
+     "title": "미 상원, 의원의 보좌진·인턴과 성적 관계 금지···”권력 관계 이용...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-21T07:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003490291?sid=104"
     }
    ]
   },
@@ -273,10 +337,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-21T06:13:00.000Z",
+   "articles90": 13,
+   "recent20": 0,
+   "press": 13,
+   "firstArticleAt": "2026-12-21T06:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -301,112 +365,46 @@
    ]
   },
   {
-   "keyword": "임웅순 외교부 장관 취임식",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 58,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-21T06:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "임웅순 \"트럼프 제기한 무역적자, JFS 이행에 영향 없도록 검토\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T07:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016512303?sid=100"
-    },
-    {
-     "title": "임웅순 \"美 무역적자 문제, JFS 이행 영향 없도록 검토\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-21T07:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222503?sid=100"
-    },
-    {
-     "title": "임웅순 외교장관 “국제정치 현실, 기존 틀 안주 허용 안 해”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-21T07:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002739929?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "이종섭 징역 5년 구형",
+   "keyword": "동지 팥죽과 새알심",
    "sources": [
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 5,
    "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-21T06:11:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-21T07:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "채상병 특검, '이종섭 호주도피' 尹 항소심 징역 5년 구형…1심은 무죄",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T07:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168877?sid=102"
+     "title": "새알심 빚는 손길에 온정 가득…동지 앞둔 청주 세밑 풍경",
+     "press": "jbnews.com",
+     "publishedAt": "2026-12-21T07:46:00.000Z",
+     "link": "https://www.jbnews.com/news/articleView.html?idxno=1518706"
     },
     {
-     "title": "특검, '이종섭 도피' 윤석열 항소심도 징역 5년 구형… 1심은 무죄",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-21T07:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000196157?sid=102"
+     "title": "[포토] 함양 보림사 \"동지 새일 빚어요\"",
+     "press": "newsgn.com",
+     "publishedAt": "2026-12-21T07:40:00.000Z",
+     "link": "https://www.newsgn.com/news/articleView.html?idxno=593000"
     },
-    {
-     "title": "'이종섭 도피' 윤석열, 1심 무죄에…특검, 2심서 징역 5년 구형",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-21T07:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983603?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "동지 팥죽 새알심",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-21T06:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
     {
      "title": "청주 용화사, 새알심 빚으며 맞이하는 동지",
      "press": "inews365.com",
      "publishedAt": "2026-12-21T07:28:00.000Z",
      "link": "https://www.inews365.com/news/article.html?no=948984"
-    },
-    {
-     "title": "새알심 빚고 온정 나누고…울산 사찰 팥죽 공양·나눔 행사",
-     "press": "iusm.co.kr",
-     "publishedAt": "2026-12-21T07:06:00.000Z",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071870"
-    },
-    {
-     "title": "동지 팥죽 새알심 빚기 한창…대관음사 34년째·삼광사 1만3천여 명 이웃...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-21T07:04:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853977"
     }
    ]
   },
   {
    "keyword": "김민석 보육원 방문",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 24,
+   "articles90": 13,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-21T06:11:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-21T06:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -423,81 +421,17 @@
      "link": "https://www.newspim.com/news/view/20261221000964"
     },
     {
-     "title": "어린이들과 트리 장식하는 김민석 대표",
+     "title": "환하게 웃는 김민석-한병도",
      "press": "newspim.com",
      "publishedAt": "2026-12-21T06:42:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221000961"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁 대표의 연탄 나눔",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T06:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장동혁 청년들과 연탄 봉사...\"연탄 보조금 폐지, 서민에 날벼락\"",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-21T07:36:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1146280"
-    },
-    {
-     "title": "눈발 속 청년들과 연탄 나른 장동혁…\"보조금 폐지, 서민에 날벼락\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T06:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009357230?sid=100"
-    },
-    {
-     "title": "연탄 운반하는 장동혁",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T06:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397201?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "대학생 총궐기 행진",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T06:13:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전국 각 대학서 '대법원장 탄핵 규탄' 학생총회…23일에는 국회 행진까...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T06:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168852?sid=102"
-    },
-    {
-     "title": "총학 공동행동 \"총궐기 행진 대학생 주도…참여 시민 별도 구호 금지\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T06:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009357285?sid=102"
-    },
-    {
-     "title": "대학들 23일 국회로 행진...법관들 '검은 넥타이' [2pm]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T06:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449849?sid=102"
+     "link": "https://www.newspim.com/news/view/20261221000956"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1100,
+  "flagged": 1099,
   "matched": 488,
   "avgLeadMin": 802,
   "recent": [
