@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T04:18:43.234Z",
+ "builtAt": "2026-12-21T04:28:47.136Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
-   "recent20": 1,
-   "press": 23,
+   "articles90": 25,
+   "recent20": 2,
+   "press": 24,
    "firstArticleAt": "2026-12-21T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"대학 입학 취소 가능\"…고교 졸업해도 학폭 책임 묻는다",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-21T04:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005367993?sid=102"
+    },
     {
      "title": "원서접수 이후 학폭도 대입 반영…입학 취소도",
      "press": "news.ebs.co.kr",
@@ -33,12 +39,6 @@
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-21T03:46:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002739813?sid=102"
-    },
-    {
-     "title": "교원 학폭 갈등 조정권 보장…민·형사 면책 추진",
-     "press": "hangyo.com",
-     "publishedAt": "2026-12-21T03:30:00.000Z",
-     "link": "https://www.hangyo.com/news/article.html?no=110494"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 31,
+   "articles90": 32,
    "recent20": 2,
-   "press": 22,
+   "press": 23,
    "firstArticleAt": "2026-12-21T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "뉴욕 황제사택에 침실 9개 하와이 별장까지…국세청, 2.8조 역외탈세 정...",
+     "press": "tfmedia.co.kr",
+     "publishedAt": "2026-12-21T04:22:00.000Z",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209914"
+    },
     {
      "title": "회삿돈으로 방 9개 하와이 저택…국세청, 역외탈세 무더기 조사",
      "press": "chosun.com",
@@ -65,12 +71,6 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-21T04:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002449770?sid=101"
-    },
-    {
-     "title": "회삿돈으로 해외 호화주택·슈퍼카…국세청, 상장사 8곳 세무조사",
-     "press": "peoplewatch.co.kr",
-     "publishedAt": "2026-12-21T03:54:00.000Z",
-     "link": "https://www.peoplewatch.co.kr/article/view/ppw202612210010"
     }
    ]
   },
@@ -79,134 +79,70 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
-   "recent20": 2,
-   "press": 20,
+   "articles90": 24,
+   "recent20": 3,
+   "press": 22,
    "firstArticleAt": "2026-12-21T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "저소득 청년 5명 중 1명 '8년 늪', 고소득층은 절반 넘게 유지 … 계층 ...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-21T04:20:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150246.html"
+    },
+    {
+     "title": "청년 소득 사다리 양극화···저소득 지속·고소득 안착",
+     "press": "thereport.co.kr",
+     "publishedAt": "2026-12-21T04:20:00.000Z",
+     "link": "https://www.thereport.co.kr/news/articleView.html?idxno=94555"
+    },
+    {
      "title": "청년 고소득 진입률 10% 안팎...저소득층 18.9% 8년째 제자리",
      "press": "joongangenews.com",
      "publishedAt": "2026-12-21T04:14:00.000Z",
      "link": "https://www.joongangenews.com/news/articleView.html?idxno=572518"
-    },
-    {
-     "title": "청년 소득 사다리 막혔다…저소득 5명 중 1명 8년째 제자리",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-21T04:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574067?sid=102"
-    },
-    {
-     "title": "청년들 '이러니까 서울 간다'",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-21T03:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550523?sid=103"
     }
    ]
   },
   {
    "keyword": "조작기소 특검 출범",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "daum"
    ],
-   "articles90": 32,
-   "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-21T02:57:00.000Z",
+   "articles90": 33,
+   "recent20": 2,
+   "press": 20,
+   "firstArticleAt": "2026-12-21T02:59:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "조작기소 특검 공식 출범… 이임성 “법과 원칙과 증거에 따라 수사 절...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-21T04:24:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612211321021024b3279dfb36_12"
+    },
+    {
+     "title": "이임성 조작기소 특검 \"이번 특검은 절차 특검...헌법소송 절차도 존중...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-21T04:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622287?sid=102"
+    },
     {
      "title": "[포토] 이임성 조작기소 특검 , 현판 제막과 함께 출범",
      "press": "ajunews.com",
      "publishedAt": "2026-12-21T04:08:00.000Z",
      "link": "https://www.ajunews.com/view/20261221130321023"
-    },
-    {
-     "title": "조작기소특검, 인력난 속 출발…이임성 \"미리 정한 결론 없어\"(종합)",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-21T04:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428636?sid=102"
-    },
-    {
-     "title": "박성훈 \"최대 309명 특검, 파견검사 없이 출범\"",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-21T04:00:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3788365"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 고발 7건 수사",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 18,
-   "recent20": 1,
-   "press": 18,
-   "firstArticleAt": "2026-12-21T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경찰, 한준호 고발 7건 접수…이해충돌 지적엔 “잘 조치하겠다”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-21T04:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005780609?sid=100"
-    },
-    {
-     "title": "한준호 고발 총 7건…이해충돌 지적에 경찰 \"잘 조치하겠다\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-21T03:54:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791372"
-    },
-    {
-     "title": "경찰, 한준호 장관 관련 7건 병합 수사 … 중수청에 통보한 사건은 9788건",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-21T03:46:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150207.html"
-    }
-   ]
-  },
-  {
-   "keyword": "피지컬 AI 얼라이언스",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-21T02:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "배경훈 부총리 “2030년 피지컬 AI 세계 1강...외산 플랫폼 종속 벗어나...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-21T04:12:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74666"
-    },
-    {
-     "title": "내년 피지컬AI 산업 육성 본격화",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-21T04:04:00.000Z",
-     "link": "https://www.naeil.com/news/read/613108?ref=naver"
-    },
-    {
-     "title": "인천항만공사, 미래 물류산업 이끌 피지컬 AI 전문인력 양성",
-     "press": "klnews.co.kr",
-     "publishedAt": "2026-12-21T03:56:00.000Z",
-     "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324187"
     }
    ]
   },
   {
    "keyword": "홍익표 장관 취임식",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 34,
    "recent20": 0,
@@ -236,14 +172,111 @@
    ]
   },
   {
+   "keyword": "베트남",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 12,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-21T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "베트남 알마 리조트 깜란, 2027년 설 가족여행 최적기",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-21T04:24:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3788401"
+    },
+    {
+     "title": "베트남 건설界, '사회·임대주택' 등 중저가 시장 속속 진출…빈그룹·...",
+     "press": "insidevina.com",
+     "publishedAt": "2026-12-21T04:22:00.000Z",
+     "link": "https://www.insidevina.com/news/articleView.html?idxno=44797"
+    },
+    {
+     "title": "원자력연, 베트남에 원전 도입 노하우 전수",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-21T04:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004695006?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "배경훈 피지컬 AI 총회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-21T03:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정부, 2030년까지 피지컬 AI 2조원 투자…2028년 상용화 추진(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T04:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014396689?sid=105"
+    },
+    {
+     "title": "“2030년까지 피지컬AI 1강”…과기정통부, 2조 쏟는다",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T04:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009356643?sid=105"
+    },
+    {
+     "title": "배경훈 부총리 “2030년 피지컬 AI 세계 1강...외산 플랫폼 종속 벗어나...",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-21T04:12:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74666"
+    }
+   ]
+  },
+  {
+   "keyword": "노경필 법원행정처장 출석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 34,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-21T03:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "野 불참 속 법사위…與, 법원행정처장과 충돌",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938378?sid=100"
+    },
+    {
+     "title": "법사위 출석한 손인혁 헌법재판소 사무처장-이",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-21T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005780595?sid=100"
+    },
+    {
+     "title": "자리에 앉은 이용철-노경필-손인혁",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T03:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014396546?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "사인 앤드 트레이드로",
    "sources": [
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 5,
    "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-21T02:53:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-21T03:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -268,57 +301,113 @@
    ]
   },
   {
-   "keyword": "베트남",
+   "keyword": "광역 기초의원 평가 발표",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-21T03:00:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-21T03:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "원자력연, 베트남에 원전 도입 노하우 전수",
-     "press": "todayenergy.kr",
-     "publishedAt": "2026-12-21T03:58:00.000Z",
-     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307303"
+     "title": "국민의힘, 광역·기초의원 평가체계 개편… 당 기여도 40% 반영·입법성...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-21T04:20:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612211316358576b3279dfb36_12"
     },
     {
-     "title": "베트남, 반려동물 건강 지키는 ‘침술·지압’",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-21T03:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317223?sid=104"
+     "title": "국힘, 지방의원 평가에 장외집회·1인 시위도 반영… 기초의원 ‘당 기...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-21T04:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004184638?sid=100"
     },
     {
-     "title": "이미연 주베트남 대사, 베트남 국회의장 예방…양국 협력 강화 논의",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-21T03:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622260?sid=100"
+     "title": "국힘, 광역·기초의원 평가 개편…\"당 기여도 평가 신설\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T03:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016511304?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "장재인, 7년 만에 OST로 사랑이 온다.",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T04:11:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "장재인, 드라마 '사랑이 온다' OST 가창",
+     "press": "newsinside.kr",
+     "publishedAt": "2026-12-21T04:24:00.000Z",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5076418"
+    },
+    {
+     "title": "'OST 강자' 장재인이 돌아왔다…'사랑이 온다' 감정선 극대화",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-21T04:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000499802"
+    },
+    {
+     "title": "장재인, 7년 만에 OST 신곡 공개…유용호와 공동 작업",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-21T04:11:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000328805"
+    }
+   ]
+  },
+  {
+   "keyword": "대학들 학생총회",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T03:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울시립대, 23일 긴급 학생총회…'曺탄핵 규탄' 논의",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T04:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014396666?sid=102"
+    },
+    {
+     "title": "한양대 모레 학생총회...서강대·이화여대도 총회 소집 박차",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T03:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449763?sid=102"
+    },
+    {
+     "title": "전국으로 번지는 학생총회‥\"23일 국회로 행진\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T03:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543444?sid=102"
     }
    ]
   },
   {
    "keyword": "전국법관대표회의 임시회의",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 17,
+   "articles90": 13,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-21T02:49:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-21T03:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "전국법관대표회의 임시회의 시작…대법원 상황은?",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T03:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016511363?sid=102"
-    },
     {
      "title": "전국법관대표회의 임시회의 개의…대법 상황은?",
      "press": "yna.co.kr",
@@ -330,38 +419,12 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-21T03:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016511364?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "주한미군 철수 감축 논의 없어",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T02:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트럼프 압박에도 \"주한미군 감축·철수 논의는 없어\"",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-21T04:12:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547792"
     },
     {
-     "title": "국방부 \"주한미군 철수·감축 논의 없어\"··· 방위비는 외교부 소관",
-     "press": "dkilbo.com",
-     "publishedAt": "2026-12-21T03:02:00.000Z",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=565278"
-    },
-    {
-     "title": "軍, 트럼프 '주한미군 감축' 돌발 발언에 \"美와 논의된 바 없어\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T02:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014396338?sid=100"
+     "title": "전국법관대표회의 임시회의 시작…대법원 상황은?",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T03:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016511363?sid=102"
     }
    ]
   }
@@ -369,8 +432,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1064,
-  "matched": 485,
-  "avgLeadMin": 775,
+  "matched": 484,
+  "avgLeadMin": 771,
   "recent": [
    {
     "keyword": "중국",
