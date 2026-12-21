@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T11:01:41.281Z",
+ "builtAt": "2026-12-21T11:11:45.184Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,66 +11,98 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "최민희 당원권 2년 정지 확정",
+   "keyword": "최민희 재심 기각",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 94,
-   "recent20": 12,
-   "press": 70,
-   "firstArticleAt": "2026-12-21T09:35:00.000Z",
+   "articles90": 95,
+   "recent20": 9,
+   "press": 69,
+   "firstArticleAt": "2026-12-21T09:45:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "최민희 재심 기각, 당원권 정지 2년 확정…정청래 반발·총선 공천 제한",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-21T11:00:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306192"
+     "title": "與 최민희 당원권 2년 정지 확정…재심 기각(종합)",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-21T11:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000164565?sid=100"
     },
     {
-     "title": "최민희 징계 재심 기각…2028년 총선 출마 못한다",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-21T10:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005368259?sid=100"
+     "title": "최민희, 중징계에 \"'김민석 민주당'이 내쳐\"…정청래 \"가처분 신청\"(종합...",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T11:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512559?sid=100"
     },
     {
-     "title": "與, 최민희 중징계 확정으로 계파 갈등 커질 듯…친청계, 가처분 검토·...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T10:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397864?sid=100"
+     "title": "최민희 '당원권 정지 2년' 확정⋯민주당 윤리심판원, 재심 기각",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-21T11:02:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2663647"
     }
    ]
   },
   {
-   "keyword": "조희대 탄핵심판",
+   "keyword": "대법원장 탄핵소추",
    "sources": [
     "daum"
    ],
-   "articles90": 34,
-   "recent20": 4,
-   "press": 30,
-   "firstArticleAt": "2026-12-21T09:32:00.000Z",
+   "articles90": 40,
+   "recent20": 13,
+   "press": 31,
+   "firstArticleAt": "2026-12-21T10:22:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[뉴스프라임] 대학가 '曺탄핵소추 규탄' 행동 본격화…曺탄핵 정국",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T11:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938548?sid=100"
+    },
+    {
+     "title": "서울행정법원 판사들 “재판 이유로 한 탄핵소추 단호히 반대”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-21T11:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016690?sid=102"
+    },
+    {
+     "title": "'검은 넥타이' 맨 법관대표들...\"대법원장 탄핵 깊은 유감\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T11:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450002?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "헌재 조희대 탄핵심판 논의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 24,
+   "recent20": 3,
+   "press": 21,
+   "firstArticleAt": "2026-12-21T09:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경희대·시립대·한국외대, 22일 연합 시국대회…\"조희대 탄핵 반대 95%\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T11:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357659?sid=102"
+    },
+    {
+     "title": "\"소추권 남용\" 답변서…재판관 전원 집중 논의",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T11:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412123?sid=102"
+    },
     {
      "title": "조희대 답변서 받아본 헌재‥오늘 재판관 회의",
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-21T10:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001543535?sid=102"
-    },
-    {
-     "title": "서울행정법원 판사들도 조희대 탄핵 반대…사법부 반발 확산",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-21T10:54:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221195018374"
-    },
-    {
-     "title": "국힘, 의총서 22일 본회의 필리버스터 방침…'조희대 탄핵 반대' 원내외...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-21T10:49:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751344"
     }
    ]
   },
@@ -79,30 +111,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 16,
+   "articles90": 18,
+   "recent20": 4,
+   "press": 18,
    "firstArticleAt": "2026-12-21T10:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "서울행정법원 판사들 “재판 이유로 한 탄핵소추 단호히 반대”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-21T11:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016690?sid=102"
+    },
+    {
+     "title": "서울행정법원 \"재판 이유로 한 탄핵소추 단호히 반대\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T11:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450001?sid=102"
+    },
+    {
      "title": "서울행정법원 판사들도 조희대 탄핵 반대…사법부 반발 확산",
      "press": "ajunews.com",
      "publishedAt": "2026-12-21T10:54:00.000Z",
      "link": "https://www.ajunews.com/view/20261221195018374"
-    },
-    {
-     "title": "서울행정법원 판사들 \"재판 이유 대법원장 탄핵소추 반대\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-21T10:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000526683?sid=102"
-    },
-    {
-     "title": "서울행정법원 판사들 \"재판 이유로 한 대법원장 탄핵소추 단호히 반대\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-21T10:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222599?sid=102"
     }
    ]
   },
@@ -111,94 +143,63 @@
    "sources": [
     "nate"
    ],
-   "articles90": 26,
-   "recent20": 5,
-   "press": 13,
-   "firstArticleAt": "2026-12-21T09:38:00.000Z",
+   "articles90": 27,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-21T09:54:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "부산대생 95.6% 曺탄핵 반대…30개大 23일 국회로 행진",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-21T11:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000164561?sid=102"
+    },
+    {
+     "title": "‘曺탄핵 규탄’ 학생총회 입장하는 부산대 학생들",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-21T11:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000164555?sid=111"
+    },
     {
      "title": "은박 담요 덮고 기말 과제하며…중앙대 학생총회 1500명 넘겨",
      "press": "hani.co.kr",
      "publishedAt": "2026-12-21T11:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002837915?sid=102"
-    },
-    {
-     "title": "‘대법원장 탄핵 규탄’ 대학 학생총회 전국 확산… 경남선 잠잠",
-     "press": "knnews.co.kr",
-     "publishedAt": "2026-12-21T10:58:00.000Z",
-     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1558060"
-    },
-    {
-     "title": "'李 모교' 중앙대 학생총회 오후 7시 30분 1천351명 운집…22일엔 연세대...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-21T10:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001047114?sid=102"
     }
    ]
   },
   {
    "keyword": "한국",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 12,
+   "articles90": 10,
    "recent20": 9,
-   "press": 12,
-   "firstArticleAt": "2026-12-21T10:36:00.000Z",
-   "exclusive": false,
+   "press": 9,
+   "firstArticleAt": "2026-12-21T10:51:00.000Z",
+   "exclusive": true,
    "capped": true,
    "samples": [
     {
-     "title": "한국에자이, AI 기반 치매 조기선별·관리 기술 공유",
-     "press": "medipana.com",
-     "publishedAt": "2026-12-21T11:00:00.000Z",
-     "link": "https://www.medipana.com/news/articleView.html?idxno=424752"
+     "title": "A매치 휴식기 후 5연승… '5순위' 이주영 효과에 한국가스공사 함박웃음",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-21T11:10:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896918"
     },
     {
-     "title": "'실바 54점 vs 모마 55점'…GS칼텍스·한국도로공사, 22일 장충 선두 격...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-21T10:58:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854050"
+     "title": "한국도로공사, 중소기업기술마켓 연 구매액 1조 돌파",
+     "press": "ksmnews.co.kr",
+     "publishedAt": "2026-12-21T11:10:00.000Z",
+     "link": "https://www.ksmnews.co.kr/news/view.php?idx=634366"
     },
     {
-     "title": "'한국 설상 사상 첫 올림픽 금메달 주역' 최가온, 체육기자가 뽑은 '올해...",
-     "press": "dailysportshankook.co.kr",
-     "publishedAt": "2026-12-21T10:56:00.000Z",
-     "link": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436977"
-    }
-   ]
-  },
-  {
-   "keyword": "학교 총회 참석 학생들",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-21T09:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "은박 담요 덮고 기말 과제하며…중앙대 학생총회 1500명 넘겨",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-21T11:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002837915?sid=102"
-    },
-    {
-     "title": "\"정치에 이용되기 싫다\"‥그럼에도 대학가 총회 '들썩' 이유는?",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-21T10:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543533?sid=102"
-    },
-    {
-     "title": "\"새벽까지 자리 지킬 것\"…눈발 속 중앙대 학생총회, 정족수 절반 채워",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-21T10:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005458432?sid=102"
+     "title": "[단독] \"무역적자\" 한국이 덜 사서? 미 정부 통계 따져보니…",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-21T11:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000526690?sid=104"
     }
    ]
   },
@@ -235,35 +236,98 @@
    ]
   },
   {
-   "keyword": "천대엽",
+   "keyword": "앤트로픽",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-21T09:35:00.000Z",
+   "firstArticleAt": "2026-12-21T09:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "천대엽 권한대행, 전합 심리 진행 … 법원장 인사는 유보",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-21T10:26:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231509"
+     "title": "앤트로픽, 클로드 사전학습 연구 차단…\"사다리 걷어차기\" 논란",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-21T11:04:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854051"
     },
     {
-     "title": "천대엽 권한대행, '曺'직무정지에도 전합 심리한다...인사권은 '보류'",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-21T10:00:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332546"
+     "title": "[월드 e-브리핑] 앤트로픽, 상장 한 달 시총 2조 달러 돌파…세계 7위",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-21T10:42:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547879"
     },
     {
-     "title": "천대엽 권한대행 \"대법 전합 심리·법관 인사 진행...'법원장 인사'는 잠...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-21T09:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396658?sid=100"
+     "title": "자신들은 쓰고 경쟁자는 막는다? 앤트로픽 AI 규제에 머스크도 반발",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-12-21T09:52:00.000Z",
+     "link": "http://coinreaders.com/280260"
+    }
+   ]
+  },
+  {
+   "keyword": "이종섭",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T09:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'이종섭 호주대사 임명' 윤석열 2심도 징역 5년 구형…\"인사 아닌 도피...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-21T11:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000564042?sid=102"
+    },
+    {
+     "title": "특검, '이종섭 호주 도피' 尹 항소심서 징역 5년 구형",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-21T10:22:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199952"
+    },
+    {
+     "title": "이종섭 호주대사 임명 의혹 윤석열…특검, 항소심서 징역 5년 구형",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-21T09:58:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890029"
+    }
+   ]
+  },
+  {
+   "keyword": "부산 어선 충돌 침몰",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T09:49:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "부산 감천항서 어선 2척 충돌 후 1척 침몰…인명피해 없어(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T10:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014397857?sid=102"
+    },
+    {
+     "title": "부산 감천항 해상서 어선 충돌…1척 침몰·인명피해는 없어(2보)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T10:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357628?sid=102"
+    },
+    {
+     "title": "부산 감천항 해상서 어선끼리 충돌·1척 침몰…8명 전원 구조",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T09:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357596?sid=102"
     }
    ]
   }
@@ -271,9 +335,33 @@
  "hitRate": {
   "days": 7,
   "flagged": 1089,
-  "matched": 478,
-  "avgLeadMin": 800,
+  "matched": 480,
+  "avgLeadMin": 797,
   "recent": [
+   {
+    "keyword": "한국은행 지방 이전 반대",
+    "hitKeyword": "한은 지방 이전 갈등",
+    "hitAt": "2026-12-21T20:00:00+09:00",
+    "leadMin": 361
+   },
+   {
+    "keyword": "대구 레미콘 사고",
+    "hitKeyword": "고3 레미콘 사고 사망",
+    "hitAt": "2026-12-21T20:00:00+09:00",
+    "leadMin": 139
+   },
+   {
+    "keyword": "올해의 기자상 수상",
+    "hitKeyword": "갤럽 올해의 가수 선정",
+    "hitAt": "2026-12-21T20:00:00+09:00",
+    "leadMin": 109
+   },
+   {
+    "keyword": "한국체육기자연맹 시상식",
+    "hitKeyword": "핑계고 시상식 수상",
+    "hitAt": "2026-12-21T20:00:00+09:00",
+    "leadMin": 69
+   },
    {
     "keyword": "주식",
     "hitKeyword": "AI 주식 투자 손실",
@@ -308,30 +396,6 @@
     "keyword": "정하원, 미트윌란 이적",
     "hitKeyword": "정하원 미트윌란 이적",
     "hitAt": "2026-12-21T19:30:00+09:00",
-    "leadMin": 69
-   },
-   {
-    "keyword": "횡단보도 우회전 레미콘",
-    "hitKeyword": "대구 횡단보도 사망",
-    "hitAt": "2026-12-21T19:30:00+09:00",
-    "leadMin": 29
-   },
-   {
-    "keyword": "횡단보도 건너던 우회전",
-    "hitKeyword": "대구 횡단보도 사망",
-    "hitAt": "2026-12-21T19:30:00+09:00",
-    "leadMin": 9
-   },
-   {
-    "keyword": "학폭으로도 대입 취소",
-    "hitKeyword": "학교폭력 대입 취소 추진",
-    "hitAt": "2026-12-21T19:00:00+09:00",
-    "leadMin": 210
-   },
-   {
-    "keyword": "김규선 득녀",
-    "hitKeyword": "김규선 결혼 10년 만 득녀",
-    "hitAt": "2026-12-21T19:00:00+09:00",
     "leadMin": 69
    }
   ]
