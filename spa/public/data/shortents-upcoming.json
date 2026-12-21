@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T16:03:47.722Z",
+ "builtAt": "2026-12-21T16:13:51.201Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,62 +15,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 47,
-   "recent20": 7,
-   "press": 33,
-   "firstArticleAt": "2026-12-21T14:34:00.000Z",
+   "articles90": 38,
+   "recent20": 4,
+   "press": 27,
+   "firstArticleAt": "2026-12-21T14:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보]“권력은 견제받아야”…연세대도 2710명 모여 학생총회 개의",
+     "press": "donga.com",
+     "publishedAt": "2026-12-21T16:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771455?sid=102"
+    },
+    {
+     "title": "'李모교' 중앙대 '조희대 탄핵 규탄' 결의안 가결…고대 이어 두번째(종...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T16:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357804?sid=102"
+    },
     {
      "title": "\"목소리 내는 중앙대 자랑스러워\"…李 모교서 '曺 탄핵 규탄' 결의(종합...",
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-21T15:58:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006428938?sid=102"
-    },
-    {
-     "title": "중앙대 학생총회에 모인 세대별 목소리… 견해 달라도 \"소통 필요\" 한목...",
-     "press": "news.unn.net",
-     "publishedAt": "2026-12-21T15:54:00.000Z",
-     "link": "https://news.unn.net/news/articleView.html?idxno=603033"
-    },
-    {
-     "title": "이 대통령 후배 중대생들, 학생총회 열어 '조희대 탄핵' 규탄",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-21T15:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540320?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 반대 움직임",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-21T14:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "눈발에도 광장 지킨 대학생들…‘曺 탄핵 규탄’ 전국으로 확산",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-21T16:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428939?sid=102"
-    },
-    {
-     "title": "\"의에 죽고 참에 살자\"…李 모교 중앙대생 89.9% '대법원장 탄핵 규탄'",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-21T15:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144836?sid=102"
-    },
-    {
-     "title": "시험도 추위도 못 막았다…중앙대 2803명 모여 조희대 탄핵 규탄",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-21T14:58:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612210255?mtm_campaign=naver"
     }
    ]
   },
@@ -80,13 +48,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-21T15:07:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-21T15:08:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "전지윤 대리, '천안시 장애인체육상' 수상",
+     "press": "ccnnews.co.kr",
+     "publishedAt": "2026-12-21T16:12:00.000Z",
+     "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419873"
+    },
     {
      "title": "BMW·벤츠 게 섰거라… 고가 수입차 시장까지 파고든 테슬라",
      "press": "chosun.com",
@@ -98,12 +72,38 @@
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-21T15:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005859335?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 반대 확산",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-21T14:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중앙대, 탄핵 규탄 가결…연세대도 학생총회",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T16:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938600?sid=102"
     },
     {
-     "title": "금리 뛰자...AA급은 은행으로, BBB급은 시장 밖으로[only 이데일리]",
+     "title": "눈발에도 광장 지킨 대학생들…‘曺 탄핵 규탄’ 전국으로 확산",
      "press": "edaily.co.kr",
-     "publishedAt": "2026-12-21T15:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428936?sid=101"
+     "publishedAt": "2026-12-21T16:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428939?sid=102"
+    },
+    {
+     "title": "“우리도 거리로” “진영 대결 땐 해볼만”… 탄핵 반전 노리는 여권",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-21T15:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016802?sid=100"
     }
    ]
   },
@@ -112,13 +112,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
    "firstArticleAt": "2026-12-21T14:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "최민희 '당원권 정지 2년' 확정…최고위원직 상실·차기 총선 공천 불가",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-21T16:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000064034?sid=100"
+    },
     {
      "title": "정청래 \"최민희 2년이면 김민석은 20년\"… 당권파 직격",
      "press": "newscj.com",
@@ -130,12 +136,6 @@
      "press": "chosun.com",
      "publishedAt": "2026-12-21T15:44:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004016798?sid=100"
-    },
-    {
-     "title": "與 윤리심판원, 최민희 재심 신청 기각…‘당원권 정지 2년’ 확정",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-21T15:44:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L261222002844d158"
     }
    ]
   },
@@ -207,8 +207,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1102,
-  "matched": 466,
+  "flagged": 1101,
+  "matched": 465,
   "avgLeadMin": 727,
   "recent": [
    {
