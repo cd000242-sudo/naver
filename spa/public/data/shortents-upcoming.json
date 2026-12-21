@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T23:16:34.118Z",
+ "builtAt": "2026-12-21T23:26:38.424Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 25,
  "candidates": [
   {
-   "keyword": "연세대 대법원장 탄핵 규탄",
+   "keyword": "연세대 탄핵 규탄 가결",
    "sources": [
     "nate"
    ],
-   "articles90": 71,
-   "recent20": 4,
-   "press": 50,
-   "firstArticleAt": "2026-12-21T21:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "연세대 학생총회서도 '대법원장 탄핵소추 규탄' 결의",
-     "press": "busan.com",
-     "publishedAt": "2026-12-21T23:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001412851?sid=102"
-    },
-    {
-     "title": "연세대·중앙대·부산대 학생총회서 조희대 탄핵소추 규탄 결의 가결",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-21T23:08:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896954"
-    },
-    {
-     "title": "'대법원장 탄핵 소추 논의' 연세대 학생총회 입장 기다리는 학생들",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T22:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009358003?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 핵무력 강화 견지",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 25,
+   "articles90": 55,
    "recent20": 7,
-   "press": 23,
-   "firstArticleAt": "2026-12-21T21:51:00.000Z",
+   "press": 46,
+   "firstArticleAt": "2026-12-21T21:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은 \"핵무력 강화노선 견지…일방적 현상변경시도 용납 안해\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T23:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938651?sid=100"
+     "title": "김민석, '조희대 탄핵' 대학가 반발에 \"무겁게 보는 게 당연\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-21T23:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000564080?sid=100"
     },
     {
-     "title": "김정은 \"핵태세 강화 결정적 추가조치…현상변경 용납 안해\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T23:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016512866?sid=100"
+     "title": "[뉴스클레임 사설] 대학가 대법원장 탄핵 규탄 결의 우려스럽다",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-21T23:24:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087932"
     },
     {
-     "title": "김정은 \"핵 노선 견지...일방적 현상 변경 시도 용납 못해\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T23:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450145?sid=100"
+     "title": "“삼권분립 흔들려” 한겨울 3861명 모였다…부산대, 대법원장 탄핵 규...",
+     "press": "busan.com",
+     "publishedAt": "2026-12-21T23:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001412852?sid=102"
     }
    ]
   },
@@ -79,30 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 25,
-   "recent20": 9,
-   "press": 22,
-   "firstArticleAt": "2026-12-21T21:50:00.000Z",
+   "articles90": 31,
+   "recent20": 14,
+   "press": 27,
+   "firstArticleAt": "2026-12-21T22:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 수출통제 강화에 바빠진 엔비디아…AI 칩 '임대' 카드 꺼냈다",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-21T23:14:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724370"
+     "title": "미 상원 이어 하원까지 ‘반도체 수출통제 강화법’ 통과",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-21T23:22:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612220006"
     },
     {
-     "title": "미 의회, 중국 겨냥한 반도체 수출통제법 신속 통과",
+     "title": "미 의회, '대중 반도체 수출통제법' 통과…트럼프 서명만 남아",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-21T23:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001277048?sid=101"
+    },
+    {
+     "title": "미국 하원도 중국 반도체 수출 규제법 만장일치 처리",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-21T23:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972861?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "김정은 핵무력 강화 견지",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 26,
+   "recent20": 6,
+   "press": 24,
+   "firstArticleAt": "2026-12-21T21:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "北 노동당 전원회의 종료…김정은 \"국가 핵태세 강화\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T23:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938655?sid=100"
+    },
+    {
+     "title": "김정은 “핵무력 강화노선 견지…핵태세 강화 추가 조치 취했다”",
      "press": "hani.co.kr",
-     "publishedAt": "2026-12-21T23:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002837941?sid=104"
+     "publishedAt": "2026-12-21T23:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002837945?sid=100"
     },
     {
-     "title": "美 하원도 대중 첨단 AI칩 수출통제법 가결… 트럼프 서명만 남아",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-21T23:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001213162?sid=104"
+     "title": "김정은 '핵무력 강화' 강조…\"대회 정책 변화 없다\" 선언",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-21T23:22:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033795"
     }
    ]
   },
@@ -111,30 +111,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 12,
    "recent20": 4,
-   "press": 10,
+   "press": 12,
    "firstArticleAt": "2026-12-21T22:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "트럼프, 수입 무연탄에 100% 관세 … 한국산은 15% 상한 유지",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-21T23:24:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/22/2026122250032.html"
+    },
+    {
+     "title": "트럼프, 수입 무연탄에 100% 관세…韓엔 '15% 상한' 유지",
+     "press": "getnews.co.kr",
+     "publishedAt": "2026-12-21T23:22:00.000Z",
+     "link": "https://www.getnews.co.kr/news/articleView.html?idxno=891541"
+    },
+    {
      "title": "트럼프, 무연탄 수입품에 100% 관세…한국산은 15% 상한 적용",
      "press": "joseilbo.com",
      "publishedAt": "2026-12-21T23:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/123/0002396671?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "11월 생산자물가 하락",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-21T22:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "농수산·공산품·서비스 동반 하락…생산자물가 4개월 만에 '뚝'",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-21T23:19:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095985"
     },
     {
-     "title": "트럼프, 수입 무연탄에 100% 관세…한국엔 '15% 상한' 유지(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T23:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016512873?sid=104"
+     "title": "생산자물가 4개월 만에 하락 전환…\"물가 상승 압력 여전\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T23:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938653?sid=101"
     },
     {
-     "title": "트럼프, 무연탄 수입에 100% 관세...한국 15% 상한 유지",
-     "press": "opinionnews.co.kr",
-     "publishedAt": "2026-12-21T23:06:00.000Z",
-     "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148693"
+     "title": "11월 생산자물가 0.4%↓…넉 달 만에 하락 전환",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-21T23:16:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896961"
     }
    ]
   },
@@ -144,12 +176,18 @@
     "daum"
    ],
    "articles90": 9,
-   "recent20": 2,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-21T21:52:00.000Z",
+   "firstArticleAt": "2026-12-21T22:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[오늘날씨] 팥죽 먹는 동지, 아침 영하 8도…내일은 더 춥다",
+     "press": "kizmom.com",
+     "publishedAt": "2026-12-21T23:17:00.000Z",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114809"
+    },
     {
      "title": "[12월의 절기] 밤이 가장 긴 날, 동지(冬至)",
      "press": "queen.co.kr",
@@ -161,76 +199,6 @@
      "press": "beopbo.com",
      "publishedAt": "2026-12-21T22:58:00.000Z",
      "link": "https://www.beopbo.com/news/articleView.html?idxno=339819"
-    },
-    {
-     "title": "동지 팥죽 먹는 시간은? 의미와 레시피",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-21T22:54:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612220050"
-    }
-   ]
-  },
-  {
-   "keyword": "sk하이닉스",
-   "sources": [
-    "google"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-21T22:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성전자, 내년 HBM 왕좌 탈환?⋯점유율 40%로 SK하이닉스 추월 전망",
-     "press": "autodaily.co.kr",
-     "publishedAt": "2026-12-21T23:04:00.000Z",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603178"
-    },
-    {
-     "title": "\"삼성전자, 내년 HBM 시장 1위 전망…SK하이닉스 앞지른다\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-21T22:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428999?sid=101"
-    },
-    {
-     "title": "KB증권 \"삼성전자, 내년 HBM 점유율 40%…SK하이닉스 제치고 1위\"",
-     "press": "popcornnews.net",
-     "publishedAt": "2026-12-21T22:44:00.000Z",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145015"
-    }
-   ]
-  },
-  {
-   "keyword": "리센느와 무대 취소",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-21T22:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이지혜, 딸 특혜 논란에 리센느 합동무대 취소 \"엄마로서 마음 무거워\"...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-21T23:06:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797893910532961006"
-    },
-    {
-     "title": "“딸이 악플에 노출 맞지 않다고 판단”…리센느와 특별무대 취소한 이...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-21T23:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005780998?sid=103"
-    },
-    {
-     "title": "“이지혜 딸이 왜 나와?”…리센느 합동무대 ‘연예인 특혜’ 논란에 결...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-21T22:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002740090?sid=103"
     }
    ]
   },
@@ -239,62 +207,190 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 5,
+   "articles90": 18,
+   "recent20": 6,
+   "press": 7,
    "firstArticleAt": "2026-12-21T22:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "北 노동당 선전선동부장에 최창학…당 비서에도 임명",
+     "title": "北 노동당 전원회의 종료…김정은 \"국가 핵태세 강화\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T23:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938655?sid=100"
+    },
+    {
+     "title": "北 전원회의 마무리…김정은 \"핵무력 강화 노선 견지\"",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-21T23:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000564079?sid=100"
+    },
+    {
+     "title": "北 노동당 경공업부장에 강호국",
      "press": "news1.kr",
-     "publishedAt": "2026-12-21T23:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009358017?sid=100"
-    },
-    {
-     "title": "김정은, 연말 전원회의서 핵무력 강화 재확인…대남·대미 언급 미공개",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-21T22:58:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095968"
-    },
-    {
-     "title": "김정은 \"핵무력 강화 노선 견지\"…북 전원회의 마무리",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-21T22:40:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325001&inflow=N"
+     "publishedAt": "2026-12-21T23:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009358023?sid=100"
     }
    ]
   },
   {
-   "keyword": "11월 생산자물가 하락",
+   "keyword": "박군, 한영 시험관 시술 중단",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-21T22:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "박군♥한영, 이혼 루머에 난임까지…\"시험관 중단, 못 보겠더라\" (남겨...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-21T23:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002091926"
+    },
+    {
+     "title": "박군, ♥한영 시험관 시술 27번 → 결국 중단… “도저히 못 보겠더라”...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-21T22:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003547827"
+    },
+    {
+     "title": "박군, 한영과 2년간 시험관 시술 27차례…“도저히 못 보겠더라”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-21T22:40:00.000Z",
+     "link": "https://m.entertain.naver.com/article/022/0004184881"
+    }
+   ]
+  },
+  {
+   "keyword": "이지혜, 딸 무대 포기",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-21T21:59:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이지혜, 연예인 자녀 특혜 논란에 \"딸과 연예대상 무대 안서기로…마음...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T23:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009358041"
+    },
+    {
+     "title": "8살 딸 리센느와 합동무대 세우려다 뭇매 맞은 이지혜...결국 내린 결정...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-21T23:18:00.000Z",
+     "link": "https://www.insight.co.kr/news/587000"
+    },
+    {
+     "title": "이지혜 “아이돌 시키려는 것 아냐”…8살 딸 향한 악플에 결국 무대 하...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-21T22:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001289188"
+    }
+   ]
+  },
+  {
+   "keyword": "젠슨 황, 더 나은 리더가 되겠다",
    "sources": [
     "nate"
    ],
    "articles90": 5,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-21T22:14:00.000Z",
+   "firstArticleAt": "2026-12-21T22:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "4개월 만에 하락 전환 생산자물가…11월 0.4% ↓, 전년비 6.6% ↑",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-21T22:50:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308050"
+     "title": "젠슨 황 CEO, \"나의 잘못 깊이 후회한다\" 불륜 스캔들 직원들에 사과",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-21T22:58:00.000Z",
+     "link": "https://www.insight.co.kr/news/586995"
     },
     {
-     "title": "4개월 만에 하락 전환한 생산자물가…11월 0.4% 내려",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-21T22:34:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854139"
-    },
-    {
-     "title": "생산자물가 4개월 만에 하락 전환…전월 대비 0.4%↓",
+     "title": "젠슨황, 연말서한서 “더 나은 리더 되겠다…쉼 없이 일하며 ‘올인’할...",
      "press": "dt.co.kr",
-     "publishedAt": "2026-12-21T22:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003065683?sid=101"
+     "publishedAt": "2026-12-21T22:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003065685?sid=104"
+    },
+    {
+     "title": "'불륜 파문' 젠슨 황, 또 직원들에 고개 숙였다…\"더 나은 리더 되겠다...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-21T22:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003169016?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "머스크 스페이스X, 美 어린이 주식 기부",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-21T22:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "머스크, 성탄 선물로 '4조원' 쐈다…美 아이들에 주식 2주씩",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-21T22:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005368333?sid=104"
+    },
+    {
+     "title": "머스크, 美 아동에 스페이스X 주식 2주씩 지급",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-21T22:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003499381?sid=103"
+    },
+    {
+     "title": "美 아이들 계좌에 주식 2주씩 꽂아줬다…머스크 '통 큰 기부'",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-21T22:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005368330?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "자산",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T22:50:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[설미현의 세무 인사이트] 가상자산 과세의 진짜 쟁점은 시행시기가 아...",
+     "press": "tfmedia.co.kr",
+     "publishedAt": "2026-12-21T23:12:00.000Z",
+     "link": "https://www.tfmedia.co.kr/news/article.html?no=209920"
+    },
+    {
+     "title": "[07:38 가상자산] 비트코인, 숏커버링 효과 소진·美 국채금리 상승에 하...",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-21T22:52:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097846"
+    },
+    {
+     "title": "가상자산 에어드랍 열풍 어디로…헥토파이낸셜·갤럭시아머니트리도 폭...",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-21T22:50:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516532"
     }
    ]
   },
@@ -303,10 +399,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T21:55:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-21T22:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -333,9 +429,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1109,
-  "matched": 465,
-  "avgLeadMin": 716,
+  "flagged": 1114,
+  "matched": 464,
+  "avgLeadMin": 717,
   "recent": [
    {
     "keyword": "허경환 결혼·임신 발표",
