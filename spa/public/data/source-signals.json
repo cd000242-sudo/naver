@@ -8,20 +8,20 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "조희대 탄핵 반대 모임",
-          "title": "조희대 탄핵 반대 모임",
-          "rawKeyword": "조희대 탄핵 반대 모임",
+          "keyword": "조희대 탄핵소추권 반박",
+          "title": "조희대 탄핵소추권 반박",
+          "rawKeyword": "조희대 탄핵소추권 반박",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
           "expansions": [
-            "조희대 탄핵 반대",
             "조희대 탄핵 이유",
             "조희대 탄핵",
             "조희대 대법원장",
             "조희대 나무위키",
             "조희대 윤석열",
             "조희대 임기",
+            "조희대 탄핵 반대",
             "조희대프로필"
           ],
           "expansionSeed": "조희대"
@@ -29,11 +29,53 @@
         {
           "id": "naver-2",
           "rank": 2,
-          "keyword": "최민희 당원권 2년 정지",
-          "title": "최민희 당원권 2년 정지",
-          "rawKeyword": "최민희 당원권 2년 정지",
+          "keyword": "대법원장 규탄안 가결",
+          "title": "대법원장 규탄안 가결",
+          "rawKeyword": "대법원장 규탄안 가결",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 99,
+          "source": "naver",
+          "expansions": [
+            "대법원장 탄핵",
+            "대법원장 탄핵 이유",
+            "조희대 대법원장",
+            "대법원장 임기",
+            "대법원장 임명",
+            "대법원장 임명 절차",
+            "대법원장 탄핵 요건",
+            "대법원장 탄핵 반대"
+          ],
+          "expansionSeed": "대법원장"
+        },
+        {
+          "id": "naver-3",
+          "rank": 3,
+          "keyword": "나솔사계 미스터 조 계약결혼 나선다.",
+          "title": "나솔사계 미스터 조 계약결혼 나선다.",
+          "rawKeyword": "나솔사계 미스터 조 계약결혼 나선다.",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "naver",
+          "expansions": [
+            "나는 SOLO, 그 후 사랑은 계속된다(나솔사계)",
+            "나솔사계 외국인특집",
+            "나솔사계 현커",
+            "나솔사계 국화",
+            "나솔사계 장미",
+            "나솔사계 재방송",
+            "나솔사계 백합",
+            "나솔사계 튤립"
+          ],
+          "expansionSeed": "나솔사계"
+        },
+        {
+          "id": "naver-4",
+          "rank": 4,
+          "keyword": "최민희 당원권 정지 2년 확정",
+          "title": "최민희 당원권 정지 2년 확정",
+          "rawKeyword": "최민희 당원권 정지 2년 확정",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
           "source": "naver",
           "expansions": [
             "당원권 정지 2년",
@@ -43,18 +85,18 @@
             "당원권 정지 재심",
             "최민희 의원",
             "최민희 징계",
-            "정지소"
+            "2년 퇴직금"
           ],
           "expansionSeed": "최민희"
         },
         {
-          "id": "naver-3",
-          "rank": 3,
+          "id": "naver-5",
+          "rank": 5,
           "keyword": "신한은행 단독 선두",
           "title": "신한은행 단독 선두",
           "rawKeyword": "신한은행 단독 선두",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
+          "priority": 96,
           "source": "naver",
           "expansions": [
             "신한은행 고객센터",
@@ -69,13 +111,34 @@
           "expansionSeed": "신한은행"
         },
         {
-          "id": "naver-4",
-          "rank": 4,
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "LG KCC 제압 5연승",
+          "title": "LG KCC 제압 5연승",
+          "rawKeyword": "LG KCC 제압 5연승",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "LG 트윈스",
+            "원더독스 5연승",
+            "맨유 5연승",
+            "5연승가왕",
+            "부산 KCC 이지스",
+            "lg전자",
+            "lg u플러스",
+            "lg서비스센터"
+          ],
+          "expansionSeed": "LG"
+        },
+        {
+          "id": "naver-7",
+          "rank": 7,
           "keyword": "대진연",
           "title": "대진연",
           "rawKeyword": "대진연",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
+          "priority": 94,
           "source": "naver",
           "expansions": [
             "대진연 뜻",
@@ -90,130 +153,67 @@
           "expansionSeed": "대진연"
         },
         {
-          "id": "naver-5",
-          "rank": 5,
-          "keyword": "사드기밀 유출 1심",
-          "title": "사드기밀 유출 1심",
-          "rawKeyword": "사드기밀 유출 1심",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "1심 2심 3심",
-            "1심 법원",
-            "1심 2심 대법원",
-            "1심 뜻",
-            "1심 2심",
-            "1심 선고",
-            "1심 항소",
-            "개인정보유출"
-          ],
-          "expansionSeed": "1심"
-        },
-        {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "고흥 오리농장 AI 항원 검출",
-          "title": "고흥 오리농장 AI 항원 검출",
-          "rawKeyword": "고흥 오리농장 AI 항원 검출",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "고흥 날씨",
-            "고흥 가볼만한곳",
-            "고흥 맛집",
-            "고흥 유자",
-            "고흥군청",
-            "고흥 숙소",
-            "고흥몰",
-            "고흥작은영화관"
-          ],
-          "expansionSeed": "고흥"
-        },
-        {
-          "id": "naver-7",
-          "rank": 7,
-          "keyword": "허경환 결혼 임신",
-          "title": "허경환 결혼 임신",
-          "rawKeyword": "허경환 결혼 임신",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "naver",
-          "expansions": [
-            "허경환 나무위키",
-            "허경환 닭가슴살",
-            "허경환 유행어",
-            "허경환 라면",
-            "허경환 소속사",
-            "허경환 엄마",
-            "허경환 아쉽게도",
-            "허경환 불안하네"
-          ],
-          "expansionSeed": "허경환"
-        },
-        {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "김규하 임명안 재가",
-          "title": "김규하 임명안 재가",
-          "rawKeyword": "김규하 임명안 재가",
+          "keyword": "남종섭 지방의회법 제정",
+          "title": "남종섭 지방의회법 제정",
+          "rawKeyword": "남종섭 지방의회법 제정",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "임명안 재가 뜻",
-            "임명안 재가",
-            "임명안을 재가 뜻",
-            "임명안을 재가하다",
-            "임명안 재가 뜻 차이",
-            "김규하 참모총장",
-            "김규하 합참의장",
-            "김규하 대장"
+            "지방의회법 제정",
+            "제정 뜻",
+            "제정신",
+            "제정신 재정신",
+            "제정하다",
+            "제정구",
+            "제정신 뜻",
+            "재정신 제정신"
           ],
-          "expansionSeed": "김규하"
+          "expansionSeed": "제정"
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "시장",
-          "title": "시장",
-          "rawKeyword": "시장",
+          "keyword": "우리은행 해킹 사과",
+          "title": "우리은행 해킹 사과",
+          "rawKeyword": "우리은행 해킹 사과",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "광장시장",
-            "국제시장2",
-            "남대문시장",
-            "망원시장",
-            "벼룩시장",
-            "서문시장",
-            "대구 서문시장",
-            "노량진수산시장"
+            "우리은행 고객센터",
+            "우리은행 atm",
+            "우리은행 영업시간",
+            "우리은행 농구단",
+            "우리은행 예금금리",
+            "우리은행 리센느",
+            "우리은행 체크카드",
+            "우리은행 개인정보"
           ],
-          "expansionSeed": "시장"
+          "expansionSeed": "우리은행"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "제주 가파도 어선 화재",
-          "title": "제주 가파도 어선 화재",
-          "rawKeyword": "제주 가파도 어선 화재",
+          "keyword": "박군 한영 위해 시험관 중단",
+          "title": "박군 한영 위해 시험관 중단",
+          "rawKeyword": "박군 한영 위해 시험관 중단",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "제주 날씨",
-            "제주항공",
-            "제주 항공권",
-            "제주 가볼만한곳",
-            "제주 렌트카",
-            "제주 맛집",
-            "제주반도체",
-            "제주 4.3 사건"
+            "박군 한영 시험관",
+            "박군 한영",
+            "한영 박군",
+            "박군치킨",
+            "박군 나무위키",
+            "박군짬뽕",
+            "박군투어",
+            "가수 박군"
           ],
-          "expansionSeed": "제주"
+          "expansionSeed": "박군"
         }
       ]
     },
@@ -440,48 +440,32 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "대법원장 탄핵 규탄",
-          "title": "대법원장 탄핵 규탄",
-          "rawKeyword": "대법원장 탄핵 규탄",
+          "keyword": "대법원장 규탄 결의안",
+          "title": "대법원장 규탄 결의안",
+          "rawKeyword": "대법원장 규탄 결의안",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "대법원장 탄핵 규탄 뜻",
-            "대법원장탄핵 규탄 장소",
-            "대법원장 탄핵규탄대회 장소"
+            "규탄 결의안",
+            "대법원장 탄핵",
+            "대법원장 탄핵 이유",
+            "조희대 대법원장",
+            "대법원장 임기",
+            "대법원장 임명",
+            "대법원장 임명 절차",
+            "대법원장 탄핵 요건"
           ],
-          "expansionSeed": "대법원장 탄핵 규탄"
+          "expansionSeed": "대법원장"
         },
         {
           "id": "nate-2",
           "rank": 2,
-          "keyword": "최민희 2년 확정",
-          "title": "최민희 2년 확정",
-          "rawKeyword": "최민희 2년 확정",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "nate",
-          "expansions": [
-            "최민희 의원",
-            "최민희 징계",
-            "2년 퇴직금",
-            "2년보증 풀박스",
-            "2년보증 어디폰",
-            "2년제 대학",
-            "계약직 2년",
-            "군대 2년"
-          ],
-          "expansionSeed": "최민희"
-        },
-        {
-          "id": "nate-3",
-          "rank": 3,
           "keyword": "신한은행 단독 선두",
           "title": "신한은행 단독 선두",
           "rawKeyword": "신한은행 단독 선두",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 98,
+          "priority": 99,
           "source": "nate",
           "expansions": [
             "신한은행 고객센터",
@@ -496,34 +480,34 @@
           "expansionSeed": "신한은행"
         },
         {
-          "id": "nate-4",
-          "rank": 4,
-          "keyword": "박군 시험관 시술",
-          "title": "박군 시험관 시술",
-          "rawKeyword": "박군 시험관 시술",
+          "id": "nate-3",
+          "rank": 3,
+          "keyword": "계약결혼",
+          "title": "계약결혼",
+          "rawKeyword": "계약결혼",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 97,
+          "priority": 98,
           "source": "nate",
           "expansions": [
-            "박군 한영 시험관",
-            "시험관 시술과정",
-            "박군 한영",
-            "박군치킨",
-            "박군 나무위키",
-            "박군짬뽕",
-            "박군투어",
-            "가수 박군"
+            "계약결혼 출연진",
+            "계약결혼 상철",
+            "계약결혼 여자",
+            "계약결혼 편성표",
+            "계약결혼 영철",
+            "계약결혼 상철 직업",
+            "계약결혼 ott",
+            "계약결혼 현커"
           ],
-          "expansionSeed": "박군"
+          "expansionSeed": "계약결혼"
         },
         {
-          "id": "nate-5",
-          "rank": 5,
+          "id": "nate-4",
+          "rank": 4,
           "keyword": "김규하 임명안 재가",
           "title": "김규하 임명안 재가",
           "rawKeyword": "김규하 임명안 재가",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 96,
+          "priority": 97,
           "source": "nate",
           "expansions": [
             "임명안 재가 뜻",
@@ -536,6 +520,27 @@
             "김규하 대장"
           ],
           "expansionSeed": "김규하"
+        },
+        {
+          "id": "nate-5",
+          "rank": 5,
+          "keyword": "박군 시험관 시술",
+          "title": "박군 시험관 시술",
+          "rawKeyword": "박군 시험관 시술",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "nate",
+          "expansions": [
+            "박군 한영 시험관",
+            "시험관 시술과정",
+            "박군 한영",
+            "박군치킨",
+            "박군 나무위키",
+            "박군짬뽕",
+            "박군투어",
+            "가수 박군"
+          ],
+          "expansionSeed": "박군"
         }
       ]
     },
@@ -1640,8 +1645,8 @@
             "아옳이 김형배"
           ],
           "expansionSeed": "아옳",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "3시간 전",
+          "agoMinutes": 180,
           "publishedLabel": "2026-12-21T16:00:20.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122123525072819_1.jpg",
           "insight": {
@@ -1698,8 +1703,8 @@
             "윤경호 대상"
           ],
           "expansionSeed": "윤경호",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "3시간 전",
+          "agoMinutes": 180,
           "publishedLabel": "2026-12-21T15:59:34.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122200463899448_1.jpg",
           "insight": {
@@ -1756,8 +1761,8 @@
             "구혜선 안재현 카톡"
           ],
           "expansionSeed": "안재현",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "3시간 전",
+          "agoMinutes": 180,
           "publishedLabel": "2026-12-21T15:30:29.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122121251540741_1.jpg",
           "insight": {
@@ -1814,8 +1819,8 @@
             "5남매 뜻"
           ],
           "expansionSeed": "정성호",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "3시간 전",
+          "agoMinutes": 180,
           "publishedLabel": "2026-12-21T15:11:11.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122123400821580_1.jpg",
           "insight": {
@@ -2195,5 +2200,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-21T18:11:35.932Z"
+  "updatedAt": "2026-12-21T19:11:02.285Z"
 }
