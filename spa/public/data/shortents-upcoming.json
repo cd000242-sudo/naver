@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T16:54:07.164Z",
+ "builtAt": "2026-12-21T17:04:10.766Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "조희대 탄핵 규탄",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 48,
-   "recent20": 7,
-   "press": 26,
-   "firstArticleAt": "2026-12-21T15:26:00.000Z",
+   "articles90": 43,
+   "recent20": 6,
+   "press": 25,
+   "firstArticleAt": "2026-12-21T15:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "부산대 학생총회, ‘3487명 찬성’ 대법원장 탄핵 규탄안 가결",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-21T16:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841629?sid=100"
+     "title": "[속보] 부산대 학생총회, '조희대 대법원장 탄핵소추 규탄' 결의안 가결...",
+     "press": "newstnt.com",
+     "publishedAt": "2026-12-21T16:58:00.000Z",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=735296"
     },
     {
-     "title": "‘李대통령 모교’ 중앙대 학생총회서 ‘조 탄핵소추 규탄결의’ 가결",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-21T16:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003065671?sid=100"
+     "title": "소집 7시간15분 만에…부산대도 ‘曺 탄핵소추 규탄안’ 가결",
+     "press": "segye.com",
+     "publishedAt": "2026-12-21T16:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004184826?sid=102"
     },
     {
-     "title": "부산대 학생총회서 曺 탄핵소추 규탄 결의…\"헌정 위기\"(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T16:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016512696?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "중앙대 학생총회 결의안 가결",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-21T15:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘李대통령 모교’ 중앙대 학생총회서 ‘조 탄핵소추 규탄결의’ 가결",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-21T16:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003065671?sid=100"
-    },
-    {
-     "title": "연세대 학생총회 2년 만에 열려…자정 넘겨 2891명 운집",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-21T16:46:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907607"
-    },
-    {
-     "title": "연세대 '조희대 탄핵' 학생총회 정족수 충족…자정 지나 3000명 운집 [초...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-21T16:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622668?sid=102"
+     "title": "연세대 학생총회 개회...중앙대 '탄핵 규탄' 가결",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T16:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450094?sid=102"
     }
    ]
   },
@@ -80,12 +48,12 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-21T15:31:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-21T15:36:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
      "title": "\"20% 얇아진 OLED 편광필름\"…효성 신화인터텍, 中 시장 공략 '박차'",
@@ -108,14 +76,14 @@
    ]
   },
   {
-   "keyword": "최민희 당원권 2년 정지",
+   "keyword": "최민희 당원권 2년 정지 확정",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-21T15:27:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-21T15:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
