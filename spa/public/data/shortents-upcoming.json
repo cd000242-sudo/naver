@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T05:59:25.589Z",
+ "builtAt": "2026-12-21T06:09:29.305Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,53 +8,91 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "대우건설",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 52,
-   "recent20": 10,
-   "press": 51,
-   "firstArticleAt": "2026-12-21T04:32:00.000Z",
+   "articles90": 50,
+   "recent20": 8,
+   "press": 49,
+   "firstArticleAt": "2026-12-21T04:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대우건설, 도시정비 수주 8조원 돌파…창사 이래 최대 실적",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-21T05:56:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261221020596054"
+     "title": "대우건설, 올 정비사업 수주고 8조 돌파",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-21T06:02:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211351181370191"
     },
     {
-     "title": "목동·상도·신월 이어 GTX 금정역까지... 대우건설, 정비사업 수주 8조...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-21T05:54:00.000Z",
-     "link": "https://www.insight.co.kr/news/586942"
+     "title": "대우건설, GTX 금정역세권 재개발 수주..올해 정비사업 8조원 돌파",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-21T06:02:00.000Z",
+     "link": "http://www.breaknews.com/1262261"
     },
     {
-     "title": "대우건설, 도시정비 수주 8조 돌파…창사 이래 최대 실적",
-     "press": "ezyeconomy.com",
-     "publishedAt": "2026-12-21T05:54:00.000Z",
-     "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=243094"
+     "title": "대우건설, 금정역 재개발 수주…도시정비사업 첫 8조원 돌파",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-21T06:00:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307945"
+    }
+   ]
+  },
+  {
+   "keyword": "허경환 결혼·임신 발표",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 69,
+   "recent20": 21,
+   "press": 47,
+   "firstArticleAt": "2026-12-21T05:05:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "허경환 결혼+임신, 한달 전 이미 티냈다..무속인 \"새신랑 기운 느껴져\" ...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-21T06:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004476993"
+    },
+    {
+     "title": "‘결혼·임신’ 동시 발표한 허경환…소속사 “예식 날짜 미정” [공식...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-21T06:07:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005780690"
+    },
+    {
+     "title": "한 달 전 \"마지막 키스=작년\" 이랬는데…'45세' 허경환, '결혼+임신 ♥'...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-21T06:04:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000499835"
     }
    ]
   },
   {
    "keyword": "이규호 회장 체제 출범",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 50,
-   "recent20": 9,
-   "press": 48,
-   "firstArticleAt": "2026-12-21T04:30:00.000Z",
+   "articles90": 45,
+   "recent20": 5,
+   "press": 43,
+   "firstArticleAt": "2026-12-21T04:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "코오룹, 1984년생 이규호 회장 취임…오너 4세 경영 본격화",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-21T06:04:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324896&inflow=N"
+    },
     {
      "title": "코오롱그룹, 4세 경영 체제 개막…이규호 회장 선임",
      "press": "mbnmoney.mbn.co.kr",
@@ -66,156 +104,156 @@
      "press": "opinionnews.co.kr",
      "publishedAt": "2026-12-21T05:58:00.000Z",
      "link": "http://www.opinionnews.co.kr/news/articleView.html?idxno=148667"
-    },
-    {
-     "title": "[K-리더 MAP] 이규호의 코오롱, 4세 경영 개막…'재편' 끝내고 '성과' 도...",
-     "press": "newsmap.co.kr",
-     "publishedAt": "2026-12-21T05:50:00.000Z",
-     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=7153"
     }
    ]
   },
   {
-   "keyword": "허경환 결혼·임신 발표",
-   "sources": [
-    "nate",
-    "daum"
-   ],
-   "articles90": 57,
-   "recent20": 22,
-   "press": 43,
-   "firstArticleAt": "2026-12-21T05:05:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "불과 2주 전 영상에서 \"만나는 여자 없다\"던 허경환, 결혼·임신 깜짝 발...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-21T05:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000499831"
-    },
-    {
-     "title": "허경환, 열애설 없이 결혼·임신 동시 발표 \"준비 중 새 생명 찾아와\"[전...",
-     "press": "celuvmedia.com",
-     "publishedAt": "2026-12-21T05:56:00.000Z",
-     "link": "http://www.celuvmedia.com/article.php?aid=1797832296532944006"
-    },
-    {
-     "title": "‘예비아빠’ 허경환, 임영웅 이민정 축가 예약 완료…이미 결혼 티냈다...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-21T05:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001198863"
-    }
-   ]
-  },
-  {
-   "keyword": "현대차증권 해킹 피해",
+   "keyword": "최민희 기자회견",
    "sources": [
     "daum"
    ],
-   "articles90": 45,
-   "recent20": 8,
-   "press": 43,
-   "firstArticleAt": "2026-12-21T04:35:00.000Z",
+   "articles90": 67,
+   "recent20": 25,
+   "press": 36,
+   "firstArticleAt": "2026-12-21T05:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현대차증권, 해킹으로 고객 1만9225명 개인정보 유출",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-21T05:58:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033597"
+     "title": "최민희, 재심 직전 \"민주당은 길을 잃었다 … 김민석·송영길 징계 청원...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-21T06:08:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150300.html"
     },
     {
-     "title": "현대차증권도 해킹 피해…고객 1만9000여 명 정보 유출",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-21T05:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972712?sid=101"
+     "title": "최민희 \"민주당은 길을 잃었다\"…",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-21T06:08:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3788574"
     },
     {
-     "title": "현대차증권 해킹에 1만9225명 고객정보 유출",
-     "press": "sentv.co.kr",
-     "publishedAt": "2026-12-21T05:52:00.000Z",
-     "link": "https://www.sentv.co.kr/article/view/sentv202612210127"
+     "title": "재심 앞둔 최민희, 지도부 정면 비판…“민주당 길 잃었다”",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-21T06:08:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261221500358"
     }
    ]
   },
   {
-   "keyword": "최민희 징계 재심",
+   "keyword": "ces",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 62,
-   "recent20": 24,
-   "press": 34,
+   "articles90": 22,
+   "recent20": 5,
+   "press": 20,
    "firstArticleAt": "2026-12-21T04:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "답변하는 최민희 민주당 의원",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T05:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397024?sid=100"
+     "title": "기아, CES 2027서 PBV·로보틱스 소개… 미래 모빌리티 제시",
+     "press": "m.skyedaily.com",
+     "publishedAt": "2026-12-21T06:06:00.000Z",
+     "link": "https://m.skyedaily.com/news_view.html?ID=316556"
     },
     {
-     "title": "기자회견 마친 최민희 민주당 의원",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T05:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397022?sid=100"
+     "title": "기아, CES서 아틀라스 물류 로봇으로 확장…신규 로봇도 공개",
+     "press": "donga.com",
+     "publishedAt": "2026-12-21T05:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771321?sid=101"
     },
     {
-     "title": "기자들 질문에 답하는 최민희 민주당 의원",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T05:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397025?sid=100"
+     "title": "Foxconn Plans Two CES 2027 Exhibits Across AI, Robotics and EVs",
+     "press": "econotimes.com",
+     "publishedAt": "2026-12-21T05:56:00.000Z",
+     "link": "https://econotimes.com/Foxconn-Plans-Two-CES-2027-Exhibits-Across-AI-Robotics-and-EVs-1788312"
     }
    ]
   },
   {
-   "keyword": "KT 박성웅 영입",
+   "keyword": "오세훈 한국은행 이전 반대",
    "sources": [
+    "signal.bz"
+   ],
+   "articles90": 20,
+   "recent20": 5,
+   "press": 20,
+   "firstArticleAt": "2026-12-21T04:51:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[2차 공공기관 이전 D-2] 오세훈 \"한은 빼고 경제수도 서울 가능한가\"…...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-21T06:06:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612211500598869cd0bfacc1c_1"
+    },
+    {
+     "title": "오세훈 “경제수도 서울이라며 중앙은행 빼가겠다니…지방 이전 반대”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-21T06:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002739884?sid=102"
+    },
+    {
+     "title": "오세훈, 한국은행 지방 이전 논의에 \"경제수도 서울 약속하면서 중앙은...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-21T06:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168795?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이임성 조작기소 특검",
+   "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 8,
-   "press": 23,
-   "firstArticleAt": "2026-12-21T04:35:00.000Z",
+   "articles90": 26,
+   "recent20": 4,
+   "press": 20,
+   "firstArticleAt": "2026-12-21T04:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[프로야구] KT, 좌완 박성웅 영입...울산 웨일즈 출신 첫 이적 사례",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T05:58:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221000859"
+     "title": "시작부터 삐걱대는 조작특검…지원단장 사의 표명",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-21T06:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005780691?sid=102"
     },
     {
-     "title": "KT, 울산 웨일즈 투수 박성웅 영입…울산 제1호 KBO리그 이적 선수 탄생",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-21T05:56:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1146239"
+     "title": "조작기소 특검 출범 [뉴시스Pic]",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T05:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014397052?sid=102"
     },
     {
-     "title": "'울산웨일즈 1호 이적생' 박성웅, KT 위즈 유니폼 입는다…연봉 4,000만 ...",
-     "press": "jemin.com",
+     "title": "1년반 특검 7곳에 1000억원 쓰인다…역대 13개 특검 쓴 돈 2배",
+     "press": "mt.co.kr",
      "publishedAt": "2026-12-21T05:56:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853938"
+     "link": "https://n.news.naver.com/mnews/article/008/0005458235?sid=102"
     }
    ]
   },
   {
-   "keyword": "1기 신도시 재건축 확대",
+   "keyword": "내년 1기 신도시 9.9만구역 지정",
    "sources": [
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 20,
+   "articles90": 17,
+   "recent20": 3,
+   "press": 17,
    "firstArticleAt": "2026-12-21T05:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "내년 1기 신도시 정비구역 지정 가능 물량 9.9만호…기본계획의 4.5배",
+     "press": "sports.hankooki.com",
+     "publishedAt": "2026-12-21T06:06:00.000Z",
+     "link": "https://sports.hankooki.com/news/articleView.html?idxno=6945636"
+    },
     {
      "title": "1기 신도시 내년 특별정비구역 물량 9.9만 가구 확정…7.7만채 늘어",
      "press": "jasm.co.kr",
@@ -227,45 +265,6 @@
      "press": "seoulfn.com",
      "publishedAt": "2026-12-21T05:52:00.000Z",
      "link": "https://www.seoulfn.com/news/articleView.html?idxno=646343"
-    },
-    {
-     "title": "내년 1기 신도시 특별정비구역 지정 가능 물량 대폭 확대",
-     "press": "arunews.com",
-     "publishedAt": "2026-12-21T05:34:00.000Z",
-     "link": "https://www.arunews.com/news/articleView.html?idxno=71067"
-    }
-   ]
-  },
-  {
-   "keyword": "이임성 조작기소 특검",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 25,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-21T04:38:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "1년반 특검 7곳에 1000억원 쓰인다…역대 13개 특검 쓴 돈 2배",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-21T05:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005458235?sid=102"
-    },
-    {
-     "title": "‘파견검사 제로’ 조작기소특검…“정해둔 결론 없이 수사”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-21T05:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004695048?sid=102"
-    },
-    {
-     "title": "'조작기소 특검', 파견검사 0명인데 간판부터 … 野 \"볼썽사나운 개문발...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-21T05:46:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150287.html"
     }
    ]
   },
@@ -274,18 +273,18 @@
    "sources": [
     "google"
    ],
-   "articles90": 20,
-   "recent20": 5,
+   "articles90": 19,
+   "recent20": 3,
    "press": 16,
-   "firstArticleAt": "2026-12-21T04:35:00.000Z",
+   "firstArticleAt": "2026-12-21T04:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[호텔·리조트 트렌드] 호텔 더 보타닉 세운 명동, 서울 도심 해돋이 즐...",
-     "press": "ibabynews.com",
-     "publishedAt": "2026-12-21T05:54:00.000Z",
-     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158632"
+     "title": "4개국 청년 41명 평창·강릉·서울서 ‘2026 월정사 국제명상캠프’ 마쳐",
+     "press": "dhnews.co.kr",
+     "publishedAt": "2026-12-21T06:04:00.000Z",
+     "link": "https://dhnews.co.kr/news/view/1065592756944366"
     },
     {
      "title": "페퍼앤솔트, 더현대서울서 텔레토비 연말 팝업 개최",
@@ -294,74 +293,10 @@
      "link": "https://www.fashionbiz.co.kr/article/232023"
     },
     {
-     "title": "포근한 날씨에 인공눈 제작 차질… 서울 한강 눈썰매장 개장 31일로 연기",
-     "press": "pointdaily.co.kr",
-     "publishedAt": "2026-12-21T05:46:00.000Z",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330775"
-    }
-   ]
-  },
-  {
-   "keyword": "졸업 후 학폭 대입 취소 가능",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-21T04:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "고교 졸업 때까지 학폭 대입 반영… 합격 후에도 입학 취소 가능",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-21T05:44:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459239"
-    },
-    {
-     "title": "고교시절 학폭 뒤늦게 드러나도…‘대입 취소’ 가능해진다",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-21T05:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004695045?sid=102"
-    },
-    {
-     "title": "고교 졸업 후 드러난 학폭으로 대입 취소 가능···소송 버티기도 차단",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-21T05:32:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163063"
-    }
-   ]
-  },
-  {
-   "keyword": "홍익표 장관 취임식",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-21T04:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "홍익표 통일부 장관 취임…北 향해 \"작은 것부터 시작해 성과 만들자\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T05:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938433?sid=100"
-    },
-    {
-     "title": "홍익표 \"평화 위해 北과 협력\"…정동영 \"통일 가는 길 줏대 있어야\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-21T05:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005458208?sid=100"
-    },
-    {
-     "title": "홍익표 통일부장관, 북한에 \"작은 것부터 성과 만들자\"",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-21T05:26:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126192"
+     "title": "[호텔·리조트 트렌드] 호텔 더 보타닉 세운 명동, 서울 도심 해돋이 즐...",
+     "press": "ibabynews.com",
+     "publishedAt": "2026-12-21T05:54:00.000Z",
+     "link": "https://www.ibabynews.com/news/articleView.html?idxno=158632"
     }
    ]
   },
@@ -371,7 +306,7 @@
     "signal.bz"
    ],
    "articles90": 8,
-   "recent20": 4,
+   "recent20": 2,
    "press": 8,
    "firstArticleAt": "2026-12-21T05:08:00.000Z",
    "exclusive": false,
@@ -398,72 +333,9 @@
    ]
   },
   {
-   "keyword": "사인 앤드 트레이드로",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-21T04:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "KT 위즈, 사인 앤드 트레이드로 FA 배정대 보내고 두산 김기연·천현재 ...",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-12-21T05:38:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=924606"
-    },
-    {
-     "title": "배정대 사인 앤드 트레이드로 두산 이적…KT는 김기연·천현재 영입",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-21T05:06:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853927"
-    },
-    {
-     "title": "FA 배정대, kt 떠나 사인 앤드 트레이드로 두산행",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-21T05:03:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/214/0001543464"
-    }
-   ]
-  },
-  {
-   "keyword": "대학생 총궐기 행진",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-21T04:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대학가 커지는 목소리...학생들 5시부터 행진 [자막뉴스]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T05:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449824?sid=102"
-    },
-    {
-     "title": "대학가 번지는 ‘曺탄핵 규탄’⋯릴레이 학생총회에 5000명 총궐기 예고...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-21T05:30:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2663450"
-    },
-    {
-     "title": "전국대학 총학, 모레 ‘탄핵 규탄’ 대규모 집회…국회로 행진",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-21T05:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317253?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "한미정상회담",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 7,
@@ -494,50 +366,56 @@
    ]
   },
   {
-   "keyword": "포스코퓨처엠",
+   "keyword": "현대차 주가",
    "sources": [
-    "signal.bz",
-    "google"
+    "daum"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T04:38:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-21T04:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "포스코퓨처엠, 고객수요 변화에 조기 대응…양극재 계약을 음극재로 변...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-21T05:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001046994?sid=101"
+     "title": "현대차 10% 급등에 그룹주 동반 강세…중국·노무·통상 조직 손질 통했...",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-21T05:59:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095832"
     },
     {
-     "title": "포스코퓨처엠 17만5300원으로 밀려…소재 공급계약 1조4245억원 감액",
+     "title": "삼전닉스에 현대차까지 신바람…코스피, 5300선도 넘본다",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-21T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428679?sid=101"
+    },
+    {
+     "title": "현대차 30만원 돌파…장중 31만1500원까지 올랐다",
      "press": "job-post.co.kr",
-     "publishedAt": "2026-12-21T05:30:00.000Z",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246768"
-    },
-    {
-     "title": "쪼그라드는 포스코퓨처엠 소재사업⋯1년 간 공급 계약 31조 증발",
-     "press": "autodaily.co.kr",
-     "publishedAt": "2026-12-21T05:30:00.000Z",
-     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603165"
+     "publishedAt": "2026-12-21T05:04:00.000Z",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246730"
     }
    ]
   },
   {
    "keyword": "이더리움",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 4,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T04:36:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-21T05:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[시세] 이더리움(ETH) 1,512달러 밀렸다…ETF 자금 변수",
+     "press": "coinreaders.com",
+     "publishedAt": "2026-12-21T06:04:00.000Z",
+     "link": "http://coinreaders.com/280210"
+    },
     {
      "title": "스티어, 알로라(Allora, ALLO) AI 예측 도입해 이더리움 가격 변동 예측 ...",
      "press": "etnews.com",
@@ -549,22 +427,174 @@
      "press": "tokenpost.kr",
      "publishedAt": "2026-12-21T05:32:00.000Z",
      "link": "https://www.tokenpost.kr/news/cryptocurrency/457947"
+    }
+   ]
+  },
+  {
+   "keyword": "포스코퓨처엠",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T05:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "포스코퓨처엠, 고객수요 변화에 조기 대응…양극재 계약을 음극재로 변...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-21T05:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001046994?sid=101"
     },
     {
-     "title": "비트코인 4만 6,000달러 붕괴…이더리움·리플도 추가 폭락하나",
-     "press": "coinreaders.com",
-     "publishedAt": "2026-12-21T05:06:00.000Z",
-     "link": "http://coinreaders.com/280199"
+     "title": "쪼그라드는 포스코퓨처엠 소재사업⋯1년 간 공급 계약 31조 증발",
+     "press": "autodaily.co.kr",
+     "publishedAt": "2026-12-21T05:30:00.000Z",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603165"
+    },
+    {
+     "title": "포스코퓨처엠 17만5300원으로 밀려…소재 공급계약 1조4245억원 감액",
+     "press": "job-post.co.kr",
+     "publishedAt": "2026-12-21T05:30:00.000Z",
+     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246768"
+    }
+   ]
+  },
+  {
+   "keyword": "대학생 총궐기",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T04:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대학가 번지는 ‘曺탄핵 규탄’⋯릴레이 학생총회에 5000명 총궐기 예고...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-21T05:30:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2663450"
+    },
+    {
+     "title": "대통령 모교에서도 학생총회…대학생 총궐기 예고도",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T04:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938401?sid=102"
+    },
+    {
+     "title": "정치에 무관심하다던 대학생 거리로 나온다…조희대 탄핵 반발 23일 총궐...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-21T04:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002739831?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "테니스 선수",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-21T05:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "여자 테니스 세계 2위 안드레예바의 소박한 크리스마스 소원...\"먹고 싶...",
+     "press": "tennis.co.kr",
+     "publishedAt": "2026-12-21T05:59:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/481/0000014943"
+    },
+    {
+     "title": "\"고작 인형 하나에 800달러?\" 수천억 벌어들인 日 테니스 여왕, 갑자기 ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-21T05:00:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/311/0002091625"
+    },
+    {
+     "title": "'男 테니스 세계 6위' 프리츠, 6년 연애 인플루언서 두고 바람?…전 여친...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-21T05:00:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/311/0002091626"
+    }
+   ]
+  },
+  {
+   "keyword": "사드 군사비밀 선고 공판",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 13,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-21T05:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정의용·정경두 '사드 군사비밀 누설 의혹' 선고 공판",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T05:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009356877?sid=102"
+    },
+    {
+     "title": "선고 공판 출석하는 정경두 전 국방 장관",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T05:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009356830?sid=102"
+    },
+    {
+     "title": "정경두 전 국방 장관 '사드 군사비밀 누설 의혹' 선고 공판 출석",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T05:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009356829?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1088,
-  "matched": 482,
-  "avgLeadMin": 782,
+  "flagged": 1089,
+  "matched": 484,
+  "avgLeadMin": 824,
   "recent": [
+   {
+    "keyword": "kt",
+    "hitKeyword": "KT 박성웅 영입",
+    "hitAt": "2026-12-21T15:00:00+09:00",
+    "leadMin": 7568
+   },
+   {
+    "keyword": "규제",
+    "hitKeyword": "티모시 샬라메 AI 규제 호소",
+    "hitAt": "2026-12-21T15:00:00+09:00",
+    "leadMin": 7518
+   },
+   {
+    "keyword": "11월 취업자 증가",
+    "hitKeyword": "외국인 취업자 역대 최대",
+    "hitAt": "2026-12-21T15:00:00+09:00",
+    "leadMin": 7428
+   },
+   {
+    "keyword": "아옳이 백화점 택갈이 해명",
+    "hitKeyword": "아옳이 택갈이 의혹",
+    "hitAt": "2026-12-21T15:00:00+09:00",
+    "leadMin": 21
+   },
+   {
+    "keyword": "KT 박성웅 영입",
+    "hitKeyword": "KT 박성웅 영입",
+    "hitAt": "2026-12-21T15:00:00+09:00",
+    "leadMin": 11
+   },
    {
     "keyword": "서강대교 도로 표지판",
     "hitKeyword": "서강대교 고공시위",
@@ -594,36 +624,6 @@
     "hitKeyword": "수도권 청년 취업 조사",
     "hitAt": "2026-12-21T14:00:00+09:00",
     "leadMin": 9474
-   },
-   {
-    "keyword": "역외탈세 46명 세무조사",
-    "hitKeyword": "국세청 역외탈세 조사",
-    "hitAt": "2026-12-21T13:30:00+09:00",
-    "leadMin": 52
-   },
-   {
-    "keyword": "학폭 입학 취소 추진",
-    "hitKeyword": "학폭 대학 입학 취소 추진",
-    "hitAt": "2026-12-21T13:30:00+09:00",
-    "leadMin": 41
-   },
-   {
-    "keyword": "역외탈세 세무조사 착수",
-    "hitKeyword": "국세청 역외탈세 조사",
-    "hitAt": "2026-12-21T13:30:00+09:00",
-    "leadMin": 21
-   },
-   {
-    "keyword": "중국",
-    "hitKeyword": "듄3 중국 시사회 취소",
-    "hitAt": "2026-12-21T13:00:00+09:00",
-    "leadMin": 183
-   },
-   {
-    "keyword": "현대차",
-    "hitKeyword": "현대차 로봇 기대 급등",
-    "hitAt": "2026-12-21T13:00:00+09:00",
-    "leadMin": 52
    }
   ]
  }
