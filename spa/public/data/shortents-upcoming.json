@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T10:01:10.201Z",
+ "builtAt": "2026-12-21T10:11:14.250Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "최민희",
+   "keyword": "최민희 당원권 정지",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 83,
-   "recent20": 29,
+   "articles90": 82,
+   "recent20": 19,
    "press": 60,
-   "firstArticleAt": "2026-12-21T08:44:00.000Z",
+   "firstArticleAt": "2026-12-21T09:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "최민희 '당원권 정지 2년' 확정…최고위원 상실, 차기 총선 출마 무산 위...",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-21T10:00:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318248"
+     "title": "최민희 재심 신청 기각…당원권 정지 2년 확정",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-21T10:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983631?sid=102"
     },
     {
-     "title": "[속보] 친청계, 최민희 재심 기각에 \"부당하고 과도, 수용 못해\"",
+     "title": "정청래, 최민희 중징계 확정에 \"부당·과도…끝까지 함께할 것\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T10:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512536?sid=100"
+    },
+    {
+     "title": "'당원권 정지 2년 확정' 최민희 쳐낸 민주당, 친청계와 전면전 치닫나",
      "press": "fnnews.com",
-     "publishedAt": "2026-12-21T09:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622634?sid=100"
-    },
-    {
-     "title": "[속보]최민희 '징계 가처분 신청'에 \"충격받아 아무 결정할 수 없어\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T09:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397840?sid=100"
+     "publishedAt": "2026-12-21T10:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622637?sid=100"
     }
    ]
   },
@@ -47,30 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 58,
-   "recent20": 8,
-   "press": 44,
-   "firstArticleAt": "2026-12-21T08:32:00.000Z",
+   "articles90": 54,
+   "recent20": 7,
+   "press": 41,
+   "firstArticleAt": "2026-12-21T08:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "헌재, 조희대 탄핵소추권 남용·효력정지 논의...28일 각하 요구도 논의...",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-12-21T10:00:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196723"
+     "title": "헌재 \"조희대 탄핵소추권 남용·재판관 기피 등 논의\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-21T10:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983628?sid=102"
     },
     {
-     "title": "헌재, 90분간 회의…\"조희대 답변서 전반 논의\"",
+     "title": "헌재 \"탄핵 소추권 남용·재판관 기피 등 논의\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-21T10:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658829?sid=102"
+    },
+    {
+     "title": "박주민 \"법관, 법 위에 서있는가? 조희대 대법원장 탄핵 인용될 것\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-21T10:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222587?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "동지",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 26,
+   "recent20": 3,
+   "press": 23,
+   "firstArticleAt": "2026-12-21T08:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] 동지 팥죽에 넣을 새알심 빚는 어르신",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-21T10:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001892585?sid=102"
+    },
+    {
+     "title": "[날씨] 내일 절기 '동지' 추위 주춤…성탄절 서쪽 눈 가능성",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T09:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938536?sid=102"
+     "publishedAt": "2026-12-21T10:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938541?sid=103"
     },
     {
-     "title": "조희대 심판 전 \"각하\" 요구…132쪽 '답변서' 헌재도 봤다",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-21T09:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000526669?sid=102"
+     "title": "동지팥죽 새알 빚어요",
+     "press": "kjdaily.com",
+     "publishedAt": "2026-12-21T10:02:00.000Z",
+     "link": "http://www.kjdaily.com/article.php?aid=1797846909696045005"
     }
    ]
   },
@@ -79,10 +111,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-21T08:36:00.000Z",
+   "articles90": 15,
+   "recent20": 0,
+   "press": 14,
+   "firstArticleAt": "2026-12-21T08:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -111,13 +143,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-21T08:32:00.000Z",
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-21T08:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "대법원장 권한대행 \"전원합의 심리·법관인사 예정대로\"",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-21T10:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001085969?sid=102"
+    },
     {
      "title": "천대엽 권한대행, '曺'직무정지에도 전합 심리한다...인사권은 '보류'",
      "press": "thepublic.kr",
@@ -129,12 +167,6 @@
      "press": "joseilbo.com",
      "publishedAt": "2026-12-21T09:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/123/0002396658?sid=100"
-    },
-    {
-     "title": "대법원장 탄핵소추에 내년 법원장 인사 ‘올스톱’",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-21T09:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005780936?sid=102"
     }
    ]
   },
@@ -143,10 +175,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 11,
+   "articles90": 7,
    "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-21T08:33:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-21T08:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -173,12 +205,13 @@
   {
    "keyword": "천대엽",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 11,
+   "articles90": 6,
    "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-21T08:32:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-21T08:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -203,66 +236,34 @@
    ]
   },
   {
-   "keyword": "GTX 삼성역 점검 결과 발표",
+   "keyword": "유재석, 매주 반찬 주문 50만원",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-21T08:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'설계·시공·감리 삼박자 미흡'…GTX 삼성역 '철근 누락' 점검 결과 발...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-21T09:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658823?sid=102"
-    },
-    {
-     "title": "\"기둥 수십개 철근 누락\"…GTX삼성역, 재시공 대신 '보강' 결정",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-21T09:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001085960?sid=101"
-    },
-    {
-     "title": "GTX 삼성역 무정차 통과 언제부터 언제까지?…2027년 5~6월쯤 전 구간 연...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-21T09:12:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638122"
-    }
-   ]
-  },
-  {
-   "keyword": "임웅순 외교부 장관 취임식",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 1,
+   "articles90": 5,
+   "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-21T08:34:00.000Z",
+   "firstArticleAt": "2026-12-21T09:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "임웅순 “무역적자가 JFS 이행 차질 없도록”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-21T09:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892566?sid=100"
+     "title": "\"매주 50만 원어치 주문\" 유재석, 폐업 위기 가게 살린 미담",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-21T10:08:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110466651519"
     },
     {
-     "title": "임웅순 신임 외교장관 \"트럼프 제기 무역적자 문제, JFS 이행에 영향 없...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T09:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168954?sid=100"
+     "title": "“매주 50만원어치 주문”…유재석, 망할 뻔한 반찬가게 살린 사연",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-21T09:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574182?sid=102"
     },
     {
-     "title": "임웅순 외교부 장관 취임…美 무역적자 압박에도 “JFS 신속 이행”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-21T09:06:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612210207?mtm_campaign=naver"
+     "title": "유재석, 망할 뻔한 반찬가게 살렸다..\"매주 50만 원어치 주문, 평생 은인...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-21T09:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003496813"
     }
    ]
   },
@@ -331,108 +332,106 @@
    ]
   },
   {
-   "keyword": "유재석, 매주 반찬 주문 50만원",
+   "keyword": "중국 미 반도체 수출통제 반발",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-21T09:02:00.000Z",
+   "firstArticleAt": "2026-12-21T08:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“매주 반찬 50만원어치 사갔다”…폐업 위기 가게 살린 유재석",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-21T09:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574182?sid=102"
+     "title": "美상원 AI 수출통제법 통과에…中 \"불법 제재\" 반발",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-21T09:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222580?sid=104"
     },
     {
-     "title": "유재석, 망할 뻔한 반찬가게 살렸다..\"매주 50만 원어치 주문, 평생 은인...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-21T09:22:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003496813"
+     "title": "美 반도체 수출통제 강화에 中 “단호한 조치” 경고",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-21T09:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004695184?sid=104"
     },
     {
-     "title": "유재석, 반찬가게 '큰손'?...\"매주 50만원 주문\" 미담 퍼졌다",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-21T09:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005458406"
+     "title": "中, 美 AI 칩 수출통제법 상원 통과에 반발",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-21T09:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003499338?sid=105"
     }
    ]
   },
   {
-   "keyword": "모두의 재정 개통",
+   "keyword": "모두의 재정 기념식",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-21T08:34:00.000Z",
+   "firstArticleAt": "2026-12-21T08:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "청주시, 성인지예산 제도 도입 20주년 기념식",
+     "press": "dynews.co.kr",
+     "publishedAt": "2026-12-21T09:32:00.000Z",
+     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=879506"
+    },
+    {
+     "title": "삼성SDS·LG CNS 주목…정부 재정 플랫폼이 여는 AI 사업 기회",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-21T09:30:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516483"
+    },
     {
      "title": "'모두의 재정' 개통",
      "press": "newsis.com",
      "publishedAt": "2026-12-21T08:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397737?sid=100"
-    },
-    {
-     "title": "모두의 재정 개통 세리머니 하는 박홍근 장관",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T08:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009357529?sid=102"
-    },
-    {
-     "title": "모두의 재정 개통 기념식",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T08:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009357527?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "한국체육기자연맹 시상식",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 2,
-   "firstArticleAt": "2026-12-21T08:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한국체육기자연맹, 2026 시상식…'이길용 체육기자상'은 배진남 연합뉴...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-21T09:46:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854022"
-    },
-    {
-     "title": "[MD포토] 임보미 '한국체육기자연맹 KADA 특별상 수상'",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-21T09:09:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/117/0004134950"
-    },
-    {
-     "title": "[MD포토] 최가온 '한국체육기자연맹 올해의 선수상'",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-21T09:07:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/117/0004134949"
+     "link": "https://n.news.naver.com/mnews/article/003/0014397739?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1099,
-  "matched": 474,
-  "avgLeadMin": 805,
+  "flagged": 1096,
+  "matched": 477,
+  "avgLeadMin": 800,
   "recent": [
+   {
+    "keyword": "학폭으로도 대입 취소",
+    "hitKeyword": "학교폭력 대입 취소 추진",
+    "hitAt": "2026-12-21T19:00:00+09:00",
+    "leadMin": 210
+   },
+   {
+    "keyword": "김규선 득녀",
+    "hitKeyword": "김규선 결혼 10년 만 득녀",
+    "hitAt": "2026-12-21T19:00:00+09:00",
+    "leadMin": 69
+   },
+   {
+    "keyword": "가수",
+    "hitKeyword": "트로트 가수 스토킹 체포",
+    "hitAt": "2026-12-21T19:00:00+09:00",
+    "leadMin": 19
+   },
+   {
+    "keyword": "GTX 삼성역 점검 결과 발표",
+    "hitKeyword": "GTX 삼성역 철근 보강",
+    "hitAt": "2026-12-21T19:00:00+09:00",
+    "leadMin": 19
+   },
+   {
+    "keyword": "졸업 후 학폭 대입 취소",
+    "hitKeyword": "학교폭력 대입 취소 추진",
+    "hitAt": "2026-12-21T19:00:00+09:00",
+    "leadMin": 19
+   },
    {
     "keyword": "트레이드",
     "hitKeyword": "배정대 두산 트레이드",
@@ -462,36 +461,6 @@
     "hitKeyword": "코스피 2.7% 급등",
     "hitAt": "2026-12-21T17:30:00+09:00",
     "leadMin": 60
-   },
-   {
-    "keyword": "GTX 삼성역 철근 누락 보강",
-    "hitKeyword": "삼성역 철근 누락 보강",
-    "hitAt": "2026-12-21T17:30:00+09:00",
-    "leadMin": 50
-   },
-   {
-    "keyword": "코스피 5290 마감",
-    "hitKeyword": "코스피 2.7% 급등",
-    "hitAt": "2026-12-21T17:30:00+09:00",
-    "leadMin": 20
-   },
-   {
-    "keyword": "GTX 삼성역 점검 결과",
-    "hitKeyword": "삼성역 철근 누락 보강",
-    "hitAt": "2026-12-21T17:30:00+09:00",
-    "leadMin": 20
-   },
-   {
-    "keyword": "스토킹",
-    "hitKeyword": "트로트 가수 스토킹 검거",
-    "hitAt": "2026-12-21T17:30:00+09:00",
-    "leadMin": 20
-   },
-   {
-    "keyword": "미 상원 반도체 수출통제법 통과",
-    "hitKeyword": "미국 반도체 수출통제법 통과",
-    "hitAt": "2026-12-21T17:00:00+09:00",
-    "leadMin": 654
    }
   ]
  }
