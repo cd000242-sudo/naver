@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T15:33:36.688Z",
+ "builtAt": "2026-12-21T15:43:40.345Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
-   "keyword": "중앙대 결의안 가결",
+   "keyword": "중앙대 탄핵소추 규탄 결의안",
    "sources": [
     "daum"
    ],
-   "articles90": 59,
+   "articles90": 48,
    "recent20": 3,
-   "press": 38,
-   "firstArticleAt": "2026-12-21T14:12:00.000Z",
+   "press": 30,
+   "firstArticleAt": "2026-12-21T14:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -29,16 +29,80 @@
      "link": "https://n.news.naver.com/mnews/article/006/0000139378?sid=100"
     },
     {
+     "title": "대통령 모교서도 \"탄핵 규탄\" 총회‥불 붙은 대학가",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T15:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543576?sid=102"
+    },
+    {
      "title": "'李대통령 모교' 중앙대 학생총회서 曺탄핵소추 규탄결의 가결(종합3보...",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-21T15:26:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016512662?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 반대 확산",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-21T14:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘李 모교’ 중앙대도 조희대 탄핵 규탄 결의⋯부산대·연세대도 총회 ...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-21T15:08:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2663674"
     },
     {
-     "title": "13년만 중앙대 학생총회서 '조희대 탄핵소추' 규탄 결의안 가결",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-21T15:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543575?sid=102"
+     "title": "국힘·개혁신당 '탄핵반대' 공동전선 구축",
+     "press": "ksilbo.co.kr",
+     "publishedAt": "2026-12-21T15:04:00.000Z",
+     "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075789"
+    },
+    {
+     "title": "부산대도 대법원장 탄핵 규탄 학생총회 성사…8년 만 개의",
+     "press": "segye.com",
+     "publishedAt": "2026-12-21T14:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004184818?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "대한민국",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-21T14:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[플라자] 대한민국역사박물관 ‘문화요일×근현대사 콜로키움’ 개최",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-21T15:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016778?sid=103"
+    },
+    {
+     "title": "[시론] 대한민국의 미래를 위해 뿌릴 씨앗",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-21T15:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001892634?sid=110"
+    },
+    {
+     "title": "횡성서 '대한민국 올해의 차' 평가 무대 열려",
+     "press": "kado.net",
+     "publishedAt": "2026-12-21T15:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000218361?sid=102"
     }
    ]
   },
@@ -76,43 +140,43 @@
    ]
   },
   {
-   "keyword": "박군 한영 시험관 중단",
+   "keyword": "신한은행 단독 선두",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-21T14:09:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-21T14:26:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "한영, 시험관 중단…8살 연하 남편 박군 \"도저히 못 보겠더라\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T15:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014397986"
+     "title": "'새 얼굴' 델라로사 12점 6리바운드…여자농구 신한은행, 단독 선두",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T14:42:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/055/0001412157"
     },
     {
-     "title": "'남겨서' 박군, 시험관 시술 포기 \"♥한영만 있으면 충분\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-21T14:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331935"
+     "title": "신한은행, 하나은행 25점 차 제압…'단독 선두'",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T14:39:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/422/0000938593"
     },
     {
-     "title": "박군, ♥한영 시험관 시술 27번 끝 중단…\"난 아내밖에 없는데\" ('남겨서...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-21T14:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000789942"
+     "title": "[WKBL] 델라로사, 13분 12P 6R '쇼킹 데뷔전'…신한은행, 하나은행 꺾고...",
+     "press": "swtvnews.com",
+     "publishedAt": "2026-12-21T14:26:00.000Z",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065621471697435"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1095,
-  "matched": 468,
-  "avgLeadMin": 725,
+  "flagged": 1097,
+  "matched": 467,
+  "avgLeadMin": 726,
   "recent": [
    {
     "keyword": "팬덤",
