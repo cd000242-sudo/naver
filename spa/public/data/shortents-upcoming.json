@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T12:32:15.521Z",
+ "builtAt": "2026-12-21T12:42:19.666Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,77 +15,51 @@
    "sources": [
     "daum"
    ],
-   "articles90": 57,
-   "recent20": 19,
-   "press": 36,
-   "firstArticleAt": "2026-12-21T11:07:00.000Z",
+   "articles90": 68,
+   "recent20": 27,
+   "press": 38,
+   "firstArticleAt": "2026-12-21T11:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "개의 선포에 박수치는 중앙대 학생들",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T12:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397906?sid=102"
+     "title": "'이 대통령 모교' 중앙대, 13년만에 학생총회 개의",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T12:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938571?sid=100"
     },
     {
-     "title": "'李 모교' 중앙대 학생총회 성사…'조희대 탄핵소추 규탄' 결의안 다룬...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T12:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168978?sid=102"
+     "title": "대법원장 탄핵 규탄 결의 논의…중앙대 학생총회 개의",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T12:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357706?sid=102"
     },
     {
-     "title": "이 대통령 모교 중앙대도 학생총회 개의···조희대 탄핵소추 규탄 결...",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-12-21T12:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000054227?sid=100"
+     "title": "'李 모교' 중앙대, 3시간 26분 만에 학생총회 성사…\"삼권분립·절차적 ...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-21T12:38:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221213058438"
     }
    ]
   },
   {
-   "keyword": "학생총회",
-   "sources": [
-    "google"
-   ],
-   "articles90": 50,
-   "recent20": 28,
-   "press": 33,
-   "firstArticleAt": "2026-12-21T12:03:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'李 모교' 중앙대 학생총회 성사…'조희대 탄핵소추 규탄' 결의안 다룬...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T12:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168978?sid=102"
-    },
-    {
-     "title": "이 대통령 모교 중앙대도 학생총회 개의···조희대 탄핵소추 규탄 결...",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-12-21T12:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000054227?sid=100"
-    },
-    {
-     "title": "이 대통령 모교서도 학생총회 정족수 채웠다…운영위 “정치인 방문 사...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-21T12:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005780960?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "최민희 당원권 2년 정지 확정",
+   "keyword": "최민희 2년 당원권 정지",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 33,
-   "recent20": 7,
-   "press": 31,
-   "firstArticleAt": "2026-12-21T11:07:00.000Z",
-   "exclusive": true,
+   "articles90": 32,
+   "recent20": 3,
+   "press": 30,
+   "firstArticleAt": "2026-12-21T11:14:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "최민희 '당원권 정지 2년' 확정…민주당 계파 갈등 재점화",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-21T12:40:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322493"
+    },
     {
      "title": "최민희 '당원권 2년 정지' 확정",
      "press": "fnnews.com",
@@ -97,12 +71,103 @@
      "press": "news.tvchosun.com",
      "publishedAt": "2026-12-21T12:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000658849?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "학생총회",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 44,
+   "recent20": 29,
+   "press": 26,
+   "firstArticleAt": "2026-12-21T12:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "부산대서 '曺 탄핵소추 규탄' 학생총회…\"자유민주주의 지켜야\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T12:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512599?sid=102"
     },
     {
-     "title": "울먹인 정청래 “최민희가 징계 2년이면 김민석은 20년”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-21T12:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016692?sid=100"
+     "title": "[속보] 경북대 총학 오는 28일 학생총회 열기로 결정",
+     "press": "dgmbc.com",
+     "publishedAt": "2026-12-21T12:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/657/0000058868?sid=102"
+    },
+    {
+     "title": "전북대 총학, 조희대 대법원장 탄핵 관련 28일 학생총회(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T12:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512598?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "신한은행 단독 선두",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 5,
+   "press": 11,
+   "firstArticleAt": "2026-12-21T11:52:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "신한은행 최윤아 감독 \"델라로사 부상 상황 체크해봐야\"",
+     "press": "rookie.co.kr",
+     "publishedAt": "2026-12-21T12:35:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/398/0000107102"
+    },
+    {
+     "title": "김지영 더블더블·델라로사 12점…신한은행, 하나은행 꺾고 단독 선두",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-21T12:31:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/241/0003547809"
+    },
+    {
+     "title": "[AI상보] '델라로사 데뷔전 12점' 신한은행, 하나은행 72-47 완파…단독...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-21T12:27:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221001207"
+    }
+   ]
+  },
+  {
+   "keyword": "복무에 내년부터 모병제",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-21T11:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사설] 선택적 모병제, 금전적 유인보다 전역 후 취업과 연계돼야",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-21T12:34:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569070"
+    },
+    {
+     "title": "국방부, 내년 '선택적 모병제' 시행…현역병·기술집약 부사관 가운데 ...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-21T12:28:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854062"
+    },
+    {
+     "title": "'선택적 모병제' 내년 하반기부터 시행",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-21T12:24:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569057"
     }
    ]
   },
@@ -111,10 +176,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-21T11:06:00.000Z",
+   "articles90": 10,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-21T11:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,173 +204,83 @@
    ]
   },
   {
-   "keyword": "3년 복무에 내년부터",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-21T11:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "당정, 현역병 간부지원제에 '3년 기술부사관' 신설…장려금 1천200만원",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-21T12:26:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890037"
-    },
-    {
-     "title": "병역은 징병제, 전문직은 선택형…드론·AI 부사관 3년제 시동",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-21T12:26:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612211812559962c80e3d9589_1"
-    },
-    {
-     "title": "내년부터 ‘선택적 모병제’…3년 복무 ‘기술집약 부사관’ 신설",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-21T12:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003490409?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "한국",
    "sources": [
     "signal.bz",
     "google"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 3,
    "press": 7,
-   "firstArticleAt": "2026-12-21T12:05:00.000Z",
+   "firstArticleAt": "2026-12-21T12:10:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "불스원, 한국장애인재단에 5174만원 상당 성금·후원품 전달",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-21T12:35:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506998"
+    },
+    {
+     "title": "'한국기행' 인제 자작나무 숲→손두부, 겨울의 멋과 맛",
+     "press": "enter.etoday.co.kr",
+     "publishedAt": "2026-12-21T12:32:00.000Z",
+     "link": "https://enter.etoday.co.kr/news/view/306996"
+    },
     {
      "title": "성주군 '참그린사회통합프로그램' 성료…한국어 실력에 지역 이해도까지...",
      "press": "idaegu.co.kr",
      "publishedAt": "2026-12-21T12:24:00.000Z",
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569052"
-    },
-    {
-     "title": "경희대·시립대·한국외대, 22일 연합 시국대회…대학가 학생총회도 '확...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T12:16:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221001205"
-    },
-    {
-     "title": "‘한국 좋아’ 외국인들 숙소 안 들어가고 “밤마다 뭐 해?”…예약 2.8...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-21T12:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004695207?sid=102"
     }
    ]
   },
   {
-   "keyword": "부산대 총회 참석 줄",
+   "keyword": "팬덤",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-21T11:06:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-21T11:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'이 대통령 모교' 중앙대 2300여명 집결…눈발 강추위 속 학생총회 개의",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-21T12:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001168711?sid=102"
+     "title": "말자쇼 결방…KBS 팬덤 방송",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-21T12:28:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612210310"
     },
     {
-     "title": "칼바람 속 넉터 지킨 부산대생…밤 9시 1832명 집결",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-21T12:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000164568?sid=102"
-    },
-    {
-     "title": "[르포] 두꺼운 외투 껴입고 과제하며…부산대 학생총회 1600여명 집결",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-21T12:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222610?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "남종섭 지방의회법 제정",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T11:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "남종섭 경기도의회 의장,\"지방의회법 제정 눈앞에 다가왔다\"",
-     "press": "siminsori.com",
+     "title": "'말자쇼' 결방, KBS 다큐 '팬덤' 편성",
+     "press": "enter.etoday.co.kr",
      "publishedAt": "2026-12-21T12:26:00.000Z",
-     "link": "https://www.siminsori.com/news/articleView.html?idxno=402918"
+     "link": "https://enter.etoday.co.kr/news/view/307022"
     },
     {
-     "title": "남종섭 시도의장協 회장 '지방의회법 제정 이후' 방향 제시...원주 임시...",
+     "title": "\"풍선부터 오빠부대·욘사마까지\"…KBS 4부작 다큐 '팬덤' 첫 방송",
      "press": "gukjenews.com",
-     "publishedAt": "2026-12-21T11:30:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3789034"
-    },
-    {
-     "title": "남종섭 경기도의회 의장, 지방의회법 제정 넘어 시행 준비 나선다",
-     "press": "newstown.co.kr",
-     "publishedAt": "2026-12-21T11:04:00.000Z",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726319"
-    }
-   ]
-  },
-  {
-   "keyword": "천대엽",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T11:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "천대엽 대행, 전원합의체 심리 진행",
-     "press": "segye.com",
-     "publishedAt": "2026-12-21T12:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184784?sid=102"
-    },
-    {
-     "title": "대법 \"천대엽, 전원합의체 심리 진행…법원장 인사 보류\"",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-21T11:28:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547864"
-    },
-    {
-     "title": "천대엽 권한대행, 전합 심리·내년 정기인사 진행…법원장 인사는 보류",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-21T11:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658832?sid=102"
+     "publishedAt": "2026-12-21T12:00:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3789000"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1090,
-  "matched": 477,
-  "avgLeadMin": 799,
+  "flagged": 1092,
+  "matched": 476,
+  "avgLeadMin": 800,
   "recent": [
+   {
+    "keyword": "경기를 연속골 황희찬",
+    "hitKeyword": "황희찬 2경기 연속골",
+    "hitAt": "2026-12-21T21:30:00+09:00",
+    "leadMin": 38
+   },
    {
     "keyword": "1기 신도시 특별정비구역",
     "hitKeyword": "1기 신도시 재건축 확대",
@@ -359,12 +334,6 @@
     "hitKeyword": "갤럽 올해의 가수 선정",
     "hitAt": "2026-12-21T20:00:00+09:00",
     "leadMin": 109
-   },
-   {
-    "keyword": "한국체육기자연맹 시상식",
-    "hitKeyword": "핑계고 시상식 수상",
-    "hitAt": "2026-12-21T20:00:00+09:00",
-    "leadMin": 69
    }
   ]
  }
