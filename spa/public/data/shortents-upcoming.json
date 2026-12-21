@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T14:53:11.233Z",
+ "builtAt": "2026-12-21T15:03:20.757Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,141 +11,45 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "중앙대 학생총회 소집",
+   "keyword": "중앙대 결의안 가결",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 33,
-   "recent20": 13,
-   "press": 27,
-   "firstArticleAt": "2026-12-21T13:25:00.000Z",
+   "articles90": 60,
+   "recent20": 20,
+   "press": 35,
+   "firstArticleAt": "2026-12-21T14:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'이재명 모교' 중앙대도 대법원장 탄핵 규탄 결의",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-21T14:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000564048?sid=102"
+     "title": "'李대통령 모교' 중앙대, '조희대 탄핵 규탄 결의안' 가결…찬성률 90%",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-21T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144834?sid=100"
     },
     {
-     "title": "‘이 대통령 모교’ 중앙대 학생총회, 대법원장 탄핵소추 규탄 결의안 ...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-21T14:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317714?sid=102"
+     "title": "중앙대 학생총회, 13년 만에 '탄핵 규탄' 결의안 가결…찬성 2천521표",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-21T15:02:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890044"
     },
     {
-     "title": "이 대통령 모교 중앙대도 '조희대 탄핵 규탄' 가결…찬성 89.9%",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-21T14:48:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369331"
+     "title": "李 대통령 모교 '중앙대' 학생총회서 조희대 탄핵소추 규탄 결의안 가결",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-21T15:00:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322498"
     }
    ]
   },
   {
-   "keyword": "김규하 합참의장 청문보고서",
+   "keyword": "신한은행 단독 선두",
    "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-21T13:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령, 김규하 합참의장 임명 재가…지명 21일 만",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-21T14:36:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097837"
-    },
-    {
-     "title": "李 대통령, 김규하 합참의장 임명안 재가",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T14:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938586?sid=100"
-    },
-    {
-     "title": "李대통령, 김규하 합참의장 임명안 재가…지명 21일 만",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-21T14:18:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907602"
-    }
-   ]
-  },
-  {
-   "keyword": "유럽 해킹 현금 권고",
-   "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 5,
    "recent20": 0,
    "press": 5,
-   "firstArticleAt": "2026-12-21T13:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "벨기에 국세청·포르투갈 최대 은행도 해킹당해…“현금 챙겨두라”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-21T14:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002837922?sid=104"
-    },
-    {
-     "title": "유럽 세무당국·은행 잇따라 해킹…ECB “시스템 마비 대비해 현금 챙겨...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-21T13:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001213130?sid=104"
-    },
-    {
-     "title": "유럽 세무당국·은행 줄줄이 해킹‥ECB \"현금 챙겨라\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-21T13:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543571?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "선택적 모병제",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T13:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[사설] 선택적 모병제… 전투력 유지 청사진이 먼저다",
-     "press": "segye.com",
-     "publishedAt": "2026-12-21T14:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184815?sid=110"
-    },
-    {
-     "title": "軍, 내년부터 '선택적 모병제' … 2030년까지 기술집약 부사관 5만 명 확...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-21T14:14:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150437.html"
-    },
-    {
-     "title": "여 \"선택적 모병제 추진\" vs 야 \"경제·민생 파탄\"",
-     "press": "natv.go.kr",
-     "publishedAt": "2026-12-21T14:06:00.000Z",
-     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514863"
-    }
-   ]
-  },
-  {
-   "keyword": "신한은행 단독 선두 탈환",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
    "firstArticleAt": "2026-12-21T13:46:00.000Z",
    "exclusive": true,
    "capped": false,
@@ -157,31 +61,63 @@
      "link": "https://m.sports.naver.com/general/article/055/0001412157"
     },
     {
-     "title": "'델라로사 데뷔전 12점' 신한은행, 하나은행 72-47 완파…단독 선두 탈환",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-21T14:00:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854071"
+     "title": "신한은행, 하나은행 25점 차 제압…'단독 선두'",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T14:39:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/422/0000938593"
     },
     {
-     "title": "'25점 차 폭격' 신한은행, 하나은행 72-47 완파... 김지영 더블더블에 단...",
-     "press": "stnsports.co.kr",
-     "publishedAt": "2026-12-21T13:46:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/450/0000156076"
+     "title": "[WKBL] 델라로사, 13분 12P 6R '쇼킹 데뷔전'…신한은행, 하나은행 꺾고...",
+     "press": "swtvnews.com",
+     "publishedAt": "2026-12-21T14:26:00.000Z",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065621471697435"
+    }
+   ]
+  },
+  {
+   "keyword": "박군, 한영 위해 시술 중단",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T14:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한영, 시험관 중단…8살 연하 남편 박군 \"도저히 못 보겠더라\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T15:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014397986"
+    },
+    {
+     "title": "'남겨서' 박군, 시험관 시술 포기 \"♥한영만 있으면 충분\"",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-21T14:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331935"
+    },
+    {
+     "title": "박군, ♥한영 시험관 시술 27번 끝 중단…\"난 아내밖에 없는데\" ('남겨서...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-21T14:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000789942"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1096,
+  "flagged": 1097,
   "matched": 473,
-  "avgLeadMin": 762,
+  "avgLeadMin": 741,
   "recent": [
    {
-    "keyword": "남유정 솔로라서2",
-    "hitKeyword": "솔로라서2 이시아",
-    "hitAt": "2026-12-21T23:30:00+09:00",
-    "leadMin": 10054
+    "keyword": "팬덤",
+    "hitKeyword": "KBS 팬덤 첫 방송",
+    "hitAt": "2026-12-22T00:00:00+09:00",
+    "leadMin": 138
    },
    {
     "keyword": "유재석, 매주 반찬 주문 50만원",
