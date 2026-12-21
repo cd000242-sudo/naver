@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T20:45:37.899Z",
+ "builtAt": "2026-12-21T20:55:41.909Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -19,27 +19,27 @@
    "articles90": 12,
    "recent20": 3,
    "press": 11,
-   "firstArticleAt": "2026-12-21T20:00:00.000Z",
+   "firstArticleAt": "2026-12-21T20:01:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "PDRN 크림 생산액 2년 새 '4억→210억'…10년 독점 시장에 후발주자 9곳...",
+     "press": "apsk.co.kr",
+     "publishedAt": "2026-12-21T20:50:00.000Z",
+     "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541399"
+    },
+    {
+     "title": "美 웨이모부터 中 바이두까지…K타이어, '새 먹거리' 로보택시 시장 공...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T20:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014398103?sid=101"
+    },
     {
      "title": "추경호 대구시장 “돔구장 유치 마지막까지 총력 다해야”",
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-21T20:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002740051?sid=102"
-    },
-    {
-     "title": "코대원에스시럽 650억 시장 특허전…제네릭 출시 빨라졌다",
-     "press": "medicaltimes.com",
-     "publishedAt": "2026-12-21T20:30:00.000Z",
-     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172651&ref=naverpc"
-    },
-    {
-     "title": "북미 건설기계 수출 30% 뛰었다…신흥시장도 회복 조짐",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-21T20:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005458507?sid=101"
     }
    ]
   },
@@ -80,13 +80,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
+   "articles90": 4,
+   "recent20": 2,
    "press": 3,
    "firstArticleAt": "2026-12-21T19:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "연세대서 밤샘 학생총회...중앙대 '탄핵 규탄' 결의",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T20:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450111?sid=102"
+    },
     {
      "title": "김포·부산서 집회…울산지법 판사회의[초유의 대법원장 탄핵]",
      "press": "fnnews.com",
@@ -98,12 +104,6 @@
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-21T20:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003711004?sid=102"
-    },
-    {
-     "title": "연세대 학생총회 진행 중...중앙대 '탄핵 규탄' 결의",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T19:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450101?sid=102"
     }
    ]
   },
