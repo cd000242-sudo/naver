@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T18:54:54.849Z",
+ "builtAt": "2026-12-21T19:04:58.594Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,23 @@
  "measured": 29,
  "candidates": [
   {
-   "keyword": "대법원장 규탄 결의안 가결",
+   "keyword": "부산대 대법원장 규탄 결의안",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 8,
+   "articles90": 5,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-21T17:25:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-21T18:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "탄핵소추 규탄 결의한 부산대 학생들...지역 최초",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T18:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450098?sid=102"
+    },
     {
      "title": "\"눈발도 막지 못했다\"… '李 대통령 모교' 중앙대, 조희대 대법원장 탄...",
      "press": "news.unn.net",
@@ -33,19 +39,13 @@
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-21T18:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003710995?sid=102"
-    },
-    {
-     "title": "중앙대 이어 부산대도 가결…연세대는 총회 개의",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T18:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938604?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1097,
+  "flagged": 1098,
   "matched": 463,
   "avgLeadMin": 728,
   "recent": [
