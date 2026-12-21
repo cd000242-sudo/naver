@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T20:15:26.294Z",
+ "builtAt": "2026-12-21T20:25:30.744Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "시장",
@@ -16,30 +16,30 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 8,
-   "recent20": 7,
-   "press": 7,
-   "firstArticleAt": "2026-12-21T19:43:00.000Z",
+   "articles90": 11,
+   "recent20": 6,
+   "press": 10,
+   "firstArticleAt": "2026-12-21T19:58:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "DC·원전 이어 수소 생산설비… 바다 위 에너지 시장 커진다",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-21T20:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003711089?sid=101"
+     "title": "단양신활력사업단·구경시장, 26일 '송년 단올 상생마켓'",
+     "press": "ccdailynews.com",
+     "publishedAt": "2026-12-21T20:24:00.000Z",
+     "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2457867"
     },
     {
-     "title": "[강대웅의 정문일침(頂門一鍼)] 김보라 안성시장, 용인 반도체 방류수 ...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-21T20:06:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221234002495"
+     "title": "재초환 폐지 ‘삭발’ 조합장들, 吳 시장 만난다",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-21T20:20:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211506082360237"
     },
     {
-     "title": "[기고]'주가 누르기 방지법' 시장은 2만원·세법은 4만8천원… '누른 주...",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-21T20:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005458504?sid=102"
+     "title": "베트남 시장에 초하루·보름 채식 음식이 늘어나는 까닭",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-12-21T20:20:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=427480"
     }
    ]
   },
@@ -49,7 +49,7 @@
     "nate"
    ],
    "articles90": 6,
-   "recent20": 3,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-21T18:56:00.000Z",
    "exclusive": false,
@@ -74,11 +74,75 @@
      "link": "https://n.news.naver.com/mnews/article/081/0003711004?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "복무에 선택적 모병제",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-21T19:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사설] 선택적 모병제, 병력 공백 막을 실질적 유인책 마련해야",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-21T20:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003711100?sid=110"
+    },
+    {
+     "title": "‘3년 복무, 최대 1억 목돈’ 선택적 모병제 내년 하반기 도입",
+     "press": "donga.com",
+     "publishedAt": "2026-12-21T19:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771508?sid=100"
+    },
+    {
+     "title": "3년 복무에 최대 1억 원 목돈 마련…국방부, 내년 '선택적 모병제' 시행",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-21T19:06:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458126"
+    }
+   ]
+  },
+  {
+   "keyword": "진성 2세 포기 이유",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T19:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'49세 결혼' 진성, 불우한 가정사 '2세 포기'…\"능력도 안 되는데 왜 낳...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-21T20:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000789945"
+    },
+    {
+     "title": "박군, 아내 한영에 \"여보, 그만두자\"...결국 시험관 포기",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-21T20:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005458495"
+    },
+    {
+     "title": "'남겨서 뭐하게' 진성, 49세 결혼 뒤 2세 포기한 사연…\"불우한 가정환...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-21T19:58:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854108"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1098,
+  "flagged": 1100,
   "matched": 462,
   "avgLeadMin": 730,
   "recent": [
