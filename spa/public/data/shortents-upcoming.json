@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T13:42:44.114Z",
+ "builtAt": "2026-12-21T13:52:48.393Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 29,
  "candidates": [
   {
-   "keyword": "중앙대 학생총회 개의",
+   "keyword": "학생총회",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 45,
-   "recent20": 1,
+   "articles90": 61,
+   "recent20": 9,
    "press": 33,
-   "firstArticleAt": "2026-12-21T12:16:00.000Z",
+   "firstArticleAt": "2026-12-21T12:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전국 대학가로 번지는 ‘조희대 탄핵’ 규탄 학생총회…부산대·전북대...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-21T13:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001213128?sid=102"
+     "title": "'조희대 탄핵 규탄' 부산대 학생총회 2305명 집결…개의 여부 관심",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-21T13:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005458456?sid=102"
     },
     {
-     "title": "중앙대, '대법원장 탄핵 규탄' 학생총회 개의…2013년 이후 처음",
+     "title": "부산대 '대법원장 탄핵' 학생총회 2500명 돌파…정족수 500명 남아",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-21T13:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222618?sid=102"
+    },
+    {
+     "title": "경북대 총학생회, 대법원장 탄핵 반대 학생총회 '28일 소집'",
      "press": "newsis.com",
-     "publishedAt": "2026-12-21T13:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397929?sid=102"
-    },
-    {
-     "title": "‘李 모교’서도 학생총회…“권력따라 원칙 바뀌면 안돼”",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-21T13:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004695215?sid=102"
+     "publishedAt": "2026-12-21T13:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014397933?sid=102"
     }
    ]
   },
@@ -48,29 +48,29 @@
     "signal.bz"
    ],
    "articles90": 19,
-   "recent20": 10,
+   "recent20": 4,
    "press": 19,
    "firstArticleAt": "2026-12-21T13:00:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령, 김규하 합참의장 임명안 재가",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-21T13:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001213129?sid=100"
+     "title": "이 대통령, 김규하 합참의장 임명안 재가…내정 3주만",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T13:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412154?sid=100"
     },
     {
-     "title": "李대통령, 김규하 합참의장 임명 재가… 내정 3주 만",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-21T13:30:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459409"
+     "title": "李대통령, 김규하 합참의장 임명안 재가",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-21T13:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000196214?sid=100"
     },
     {
-     "title": "이 대통령, 김규하 합참의장 임명안 재가…내정 3주 만",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-21T13:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428924?sid=100"
+     "title": "이 대통령, 김규하 합참의장 임명안 재가",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T13:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450050?sid=100"
     }
    ]
   },
@@ -80,10 +80,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-21T12:13:00.000Z",
+   "articles90": 15,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-21T12:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -108,49 +108,23 @@
    ]
   },
   {
-   "keyword": "한국",
-   "sources": [
-    "google"
-   ],
-   "articles90": 13,
-   "recent20": 7,
-   "press": 11,
-   "firstArticleAt": "2026-12-21T13:12:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "한국AI마케팅연구소가 이은 AI 영화제 두 무대...5월 KAICON, 12월 SVAIFF",
-     "press": "fntoday.co.kr",
-     "publishedAt": "2026-12-21T13:36:00.000Z",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=409947"
-    },
-    {
-     "title": "한국AI거버넌스교육원 최재용 원장, AI 윤리 실습서 영문판 『AI Ethics: A...",
-     "press": "fntoday.co.kr",
-     "publishedAt": "2026-12-21T13:36:00.000Z",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=406469"
-    },
-    {
-     "title": "하노이·호찌민뿐이던 베트남 한국국제학교… 2028년 다낭에도 들어선다",
-     "press": "dongponews.net",
-     "publishedAt": "2026-12-21T13:32:00.000Z",
-     "link": "https://www.dongponews.net/news/articleView.html?idxno=62434"
-    }
-   ]
-  },
-  {
    "keyword": "신한은행 단독 선두 탈환",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-21T12:14:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-21T12:23:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "'25점 차 폭격' 신한은행, 하나은행 72-47 완파... 김지영 더블더블에 단...",
+     "press": "stnsports.co.kr",
+     "publishedAt": "2026-12-21T13:46:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/450/0000156076"
+    },
     {
      "title": "'델라로사 데뷔' 여자농구 신한은행, 최하위 하나은행 대파…단독 선두",
      "press": "news1.kr",
@@ -162,12 +136,6 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-21T12:27:00.000Z",
      "link": "https://www.newspim.com/news/view/20261221001207"
-    },
-    {
-     "title": "'델라로사 12점 6리바운드' 신한은행 단독 선두 탈환",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T12:23:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/052/0002450023"
     }
    ]
   },
@@ -204,49 +172,23 @@
    ]
   },
   {
-   "keyword": "정대세 명서현, 유산 아가 잘 가",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T12:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정대세 아내 명서현 셋째 유산",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-21T13:40:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612210311"
-    },
-    {
-     "title": "정대세♥명서현, 셋째 임신 한 달만 슬픈 작별…“잘가 아가야”",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-21T13:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003547812"
-    },
-    {
-     "title": "정대세♥명서현, 유산 고백…\"잘 가, 내 아가\"",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-21T12:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004134967"
-    }
-   ]
-  },
-  {
    "keyword": "선택적 모병제",
    "sources": [
     "google"
    ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-21T12:15:00.000Z",
+   "firstArticleAt": "2026-12-21T12:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'3년 기술집약 부사관' 신설...선택적 모병제 추진",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T13:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450049?sid=100"
+    },
     {
      "title": "[사설] 선택적 모병제, 금전적 유인보다 전역 후 취업과 연계돼야",
      "press": "idaegu.co.kr",
@@ -258,44 +200,38 @@
      "press": "jemin.com",
      "publishedAt": "2026-12-21T12:28:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=854062"
-    },
-    {
-     "title": "'선택적 모병제' 내년 하반기부터 시행",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-21T12:24:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569057"
     }
    ]
   },
   {
-   "keyword": "미 상원 반도체 수출통제법 통과",
+   "keyword": "솔로라서2 이시아 일상",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T12:22:00.000Z",
+   "recent20": 2,
+   "press": 2,
+   "firstArticleAt": "2026-12-21T13:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "젠슨황·트럼프 믿었다간 中에 털릴라…반도체 수출통제법 일사천리 통...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-21T12:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005780961?sid=101"
+     "title": "'솔로라서2' 이시아, '고인물' 게임 유튜버 일상 공개 \"'곧 환갑' '절벽...",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-21T13:48:00.000Z",
+     "link": "http://www.joynews24.com/view/9990605"
     },
     {
-     "title": "[뉴욕증시 프리뷰] 美 주가지수 선물 상승…반도체·빅테크 강세에 '산...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T12:29:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221001201"
+     "title": "이시아, 사람들 밟는 황토를 얼굴에?..조윤희 경악 “기안84, 긴장해야”...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-21T13:42:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005655904"
     },
     {
-     "title": "美, 대중 반도체 수출통제 확대…동맹국 장비까지 겨냥",
-     "press": "ebn.co.kr",
-     "publishedAt": "2026-12-21T12:22:00.000Z",
-     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734965"
+     "title": "이시아, 여배우 최초 게임 유튜버..“아줌마·절벽” 악플 달려도 미소...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-21T13:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005655900"
     }
    ]
   }
@@ -303,8 +239,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1096,
-  "matched": 474,
-  "avgLeadMin": 776,
+  "matched": 473,
+  "avgLeadMin": 767,
   "recent": [
    {
     "keyword": "배당",
