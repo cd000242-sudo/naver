@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T18:04:34.612Z",
+ "builtAt": "2026-12-21T18:14:38.113Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,12 +16,18 @@
     "daum"
    ],
    "articles90": 12,
-   "recent20": 0,
+   "recent20": 1,
    "press": 11,
    "firstArticleAt": "2026-12-21T16:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "중앙대 이어 부산대도 가결…연세대는 총회 개의",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T18:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938604?sid=102"
+    },
     {
      "title": "연세대, '조희대 탄핵 규탄' 학생총회 개회…의사정족수 2710명 넘겨",
      "press": "newspim.com",
@@ -33,12 +39,6 @@
      "press": "news-s.kr",
      "publishedAt": "2026-12-21T17:34:00.000Z",
      "link": "https://news-s.kr/view.html?id=L2612220220352799"
-    },
-    {
-     "title": "학생총회 지켜본 이언주 \"탄핵당론 못막아 부끄러워, 민주당과 2030 영원...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-21T17:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001047132?sid=100"
     }
    ]
   }
