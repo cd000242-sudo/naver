@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T02:48:08.252Z",
+ "builtAt": "2026-12-21T02:58:11.435Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 23,
  "candidates": [
   {
+   "keyword": "한은 지방 이전 반발",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 55,
+   "recent20": 8,
+   "press": 45,
+   "firstArticleAt": "2026-12-21T01:36:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정부 ‘15조 한은 이익금’ 서민금융 징발 논란… 한은 노조도 “군사독...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-21T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841481?sid=101"
+    },
+    {
+     "title": "靑 \"한은 이전과 국가신인도 관련없어…집단행동 적절한지 의문\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016511227?sid=100"
+    },
+    {
+     "title": "공공기관 지방이전 앞두고 한은 이전 공방…李 \"나만 빼고?\" 靑 \"국가 시...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-21T02:55:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751264"
+    }
+   ]
+  },
+  {
    "keyword": "행안위 출석 한준호",
    "sources": [
     "nate"
    ],
-   "articles90": 67,
+   "articles90": 66,
    "recent20": 5,
-   "press": 43,
-   "firstArticleAt": "2026-12-21T01:19:00.000Z",
+   "press": 44,
+   "firstArticleAt": "2026-12-21T01:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한준호, 취임 후 첫 행안위 출석…\"청문회 당부 마음 깊이 새길 것\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-21T02:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144775?sid=100"
+     "title": "한준호, 장관 취임 후 국회 행안위 첫 출석…\"청문회서 주신 당부 마음...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-21T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168699?sid=102"
     },
     {
-     "title": "첫 행안위 출석한 한준호 장관",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-21T02:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222314?sid=100"
+     "title": "대통령과 투샷 부담됐나… 한준호 장관, 국회 행안위로 출근",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-21T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841479?sid=100"
     },
     {
-     "title": "한준호, 장관 취임 후 첫 행안위 참석…\"국회와 긴밀히 소통\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T02:36:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221000605"
+     "title": "「M포토」 한준호 장관, 국회 행안위 첫 출석...질의에 답변",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-21T02:54:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74662"
     }
    ]
   },
@@ -47,30 +79,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 51,
-   "recent20": 3,
-   "press": 29,
-   "firstArticleAt": "2026-12-21T01:20:00.000Z",
+   "articles90": 44,
+   "recent20": 5,
+   "press": 28,
+   "firstArticleAt": "2026-12-21T01:32:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "전국법관대표회의 임시회의 개의…曺 탄핵 대응 논의",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-21T02:44:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221110746726"
+     "title": "전국법관대표회의 임시회의 개의…'검은 넥타이' 법관들, 항의 수위 높...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-21T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168700?sid=102"
     },
     {
-     "title": "'탄핵 규탄' 전국법관회의 개의...유감 표명 수위 관심",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T02:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449728?sid=102"
+     "title": "3주만에 다시모인 전국 법관대표들… ‘탄핵 고수’ 與에 초강경 성명 ...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-21T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841478?sid=102"
     },
     {
-     "title": "[단독] 법관대표회의, 1월 말 전국법관 대토론회 추진 논의 중",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-21T02:36:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231442"
+     "title": "전국법관대표회의 진행 중…탄핵 규탄 수위 높아질까",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T02:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938365?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "국민명령서",
+   "sources": [
+    "google"
+   ],
+   "articles90": 27,
+   "recent20": 2,
+   "press": 19,
+   "firstArticleAt": "2026-12-21T01:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서강대교 남단서 '국민명령서' 고공 시위…도로 통제",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-21T02:50:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221000503"
+    },
+    {
+     "title": "\"생방송 연결해 국민명령서 발표\"…서강대교서 3시간 넘게 고공 시위(종...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T02:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009356368?sid=102"
+    },
+    {
+     "title": "서강대교 남단서 '국민명령서' 고공 시위…도로 일부 통제",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-21T02:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222307?sid=102"
     }
    ]
   },
@@ -79,10 +143,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 27,
-   "recent20": 3,
-   "press": 24,
-   "firstArticleAt": "2026-12-21T01:19:00.000Z",
+   "articles90": 22,
+   "recent20": 1,
+   "press": 19,
+   "firstArticleAt": "2026-12-21T01:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -112,29 +176,29 @@
     "google"
    ],
    "articles90": 19,
-   "recent20": 7,
-   "press": 17,
-   "firstArticleAt": "2026-12-21T02:14:00.000Z",
+   "recent20": 8,
+   "press": 18,
+   "firstArticleAt": "2026-12-21T02:20:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "\"AI로 GTA 6급 게임 수개월이면 만든다\"…에픽게임즈 COO 주장 논란",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-21T02:46:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724102"
+     "title": "넷마블, 게임 13종 크리스마스 이벤트… 한정 콘텐츠·성장 재화 제공",
+     "press": "ilyoseoul.co.kr",
+     "publishedAt": "2026-12-21T02:54:00.000Z",
+     "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526780"
     },
     {
-     "title": "[뉴공 아카이브]트렌드를 읽어주마: 게임도 작곡도 내 취향대로… AI ‘...",
-     "press": "ddanzi.com",
-     "publishedAt": "2026-12-21T02:44:00.000Z",
-     "link": "http://www.ddanzi.com/902164517"
+     "title": "\"폐업 11일만에 영업…전남광주 북구 성인게임장은 반복\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T02:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014396344?sid=102"
     },
     {
-     "title": "스마일게이트 인디게임 축제 '비버롹스'에 역대 최다 1만8천명 몰려",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-21T02:38:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207859"
+     "title": "[게임스테이션] '던파' 제국 전쟁·'서든어택' 탈출전·비버롹스 '역대 ...",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-21T02:50:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907492"
     }
    ]
   },
@@ -144,62 +208,30 @@
     "signal.bz",
     "daum"
    ],
-   "articles90": 20,
-   "recent20": 4,
+   "articles90": 21,
+   "recent20": 6,
    "press": 16,
-   "firstArticleAt": "2026-12-21T01:26:00.000Z",
+   "firstArticleAt": "2026-12-21T01:32:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이임성 조작 기소 특별검사팀 출범",
+     "title": "조작기소 특검, 개소식 열고 수사 개시…이임성 \"특정 방향 전제로 수사...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-21T02:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168701?sid=102"
+    },
+    {
+     "title": "이임성 조작기소 특별검사팀 출범",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T02:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016511198?sid=100"
+     "publishedAt": "2026-12-21T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016511229?sid=102"
     },
     {
-     "title": "조작기소 특별검사팀 공식 출범",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T02:43:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221000625"
-    },
-    {
-     "title": "공식 출범하는 조작기소 특별검사팀",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T02:43:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221000627"
-    }
-   ]
-  },
-  {
-   "keyword": "오세훈 한미동맹 골든타임",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-21T01:19:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "오세훈 \"한미동맹 골든타임 놓쳐… 대통령 직접 설명해야\"",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-21T02:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000196110?sid=100"
-    },
-    {
-     "title": "오세훈 “한미동맹 마지막 골든타임 놓쳐”…이재명 정부 직격",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-21T02:24:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261221506980?OutUrl=naver"
-    },
-    {
-     "title": "오세훈 \"트럼프 외교는 경제·안보 연계… 이재명 대통령, 전략·실행력...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-21T02:10:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459149"
+     "title": "인력난 속 출범한 '조작기소 특검'…이임성 \"수사 차질 없도록\"",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-21T02:48:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318185"
     }
    ]
   },
@@ -208,10 +240,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 5,
-   "press": 14,
-   "firstArticleAt": "2026-12-21T01:22:00.000Z",
+   "articles90": 14,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2026-12-21T01:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,66 +268,34 @@
    ]
   },
   {
-   "keyword": "12월 수출 최대 789억달러",
+   "keyword": "오세훈 한미동맹 골든타임",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
+   "articles90": 11,
    "recent20": 0,
-   "press": 14,
-   "firstArticleAt": "2026-12-21T01:20:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-21T01:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[외환] 지칠 줄 모르는 수출…1,340원 초·중반대로",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-21T02:26:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450600"
+     "title": "오세훈 \"한미동맹 골든타임 놓쳐… 대통령 직접 설명해야\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-21T02:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000196110?sid=100"
     },
     {
-     "title": "12월 수출 789억弗 또 ‘역대 최대’",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-21T02:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002739727?sid=101"
+     "title": "오세훈 “한미동맹 마지막 골든타임 놓쳐”…이재명 정부 직격",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-21T02:24:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261221506980?OutUrl=naver"
     },
     {
-     "title": "반도체 수출 393억 달러 사상 최대…韓 수출, 한 달 만에 역대 최대치 경...",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-21T02:00:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332384"
-    }
-   ]
-  },
-  {
-   "keyword": "대학 국회 행진",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-21T01:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정치권과 거리두는 대학가…5000명 탄핵 규탄 총궐기대회",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-21T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005859069?sid=102"
-    },
-    {
-     "title": "고려대 탄핵 규탄 결의 이후 들끓는 대학가…23일 대규모 총궐기 예고",
-     "press": "ntoday.co.kr",
-     "publishedAt": "2026-12-21T02:36:00.000Z",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131842"
-    },
-    {
-     "title": "대학 30여 곳 '탄핵 규탄' 총궐기 예고...연일 학생총회",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T02:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449719?sid=102"
+     "title": "오세훈 \"트럼프 외교는 경제·안보 연계… 이재명 대통령, 전략·실행력...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-21T02:10:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459149"
     }
    ]
   },
@@ -304,10 +304,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-21T01:28:00.000Z",
+   "articles90": 10,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-21T01:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -332,17 +332,55 @@
    ]
   },
   {
+   "keyword": "12월 수출 최대 789억달러",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-21T01:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[외환] 지칠 줄 모르는 수출…1,340원 초·중반대로",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-21T02:26:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450600"
+    },
+    {
+     "title": "12월 수출 789억弗 또 ‘역대 최대’",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-21T02:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002739727?sid=101"
+    },
+    {
+     "title": "반도체 수출 393억 달러 사상 최대…韓 수출, 한 달 만에 역대 최대치 경...",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-21T02:00:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332384"
+    }
+   ]
+  },
+  {
    "keyword": "허철훈 전 중앙선관위 사무총장",
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-21T01:22:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-21T01:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "허철훈 前 선관위 사무총장, 특검 2차 출석…활동비 부당지급 의혹",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-21T02:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658710?sid=102"
+    },
     {
      "title": "마스크 꽉 쥐고 ‘묵묵부답’…허철훈 전 중앙선관위 사무총장 특검 출...",
      "press": "ichannela.com",
@@ -354,12 +392,6 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-21T01:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000563666?sid=102"
-    },
-    {
-     "title": "허철훈 前선관위 사무총장, 특검 2차 출석...'묵묵부답'",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-21T01:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622189?sid=102"
     }
    ]
   },
@@ -368,13 +400,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 3,
+   "articles90": 14,
+   "recent20": 1,
    "press": 6,
    "firstArticleAt": "2026-12-21T02:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "홍익표 \"한반도 평화공존, 상시 긴밀 소통·조율 통해 실천적 해법 찾겠...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T02:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014396307?sid=100"
+    },
     {
      "title": "제45대 통일부 장관 취임하는 홍익표 신임 장관 [TF사진관]",
      "press": "news.tf.co.kr",
@@ -386,12 +424,6 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-21T02:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000563734?sid=102"
-    },
-    {
-     "title": "취임사하는 홍익표 신임 통일부 장관 [포토]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-21T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000563729?sid=102"
     }
    ]
   },
@@ -426,13 +458,45 @@
      "link": "https://m.entertain.naver.com/article/445/0000499764"
     }
    ]
+  },
+  {
+   "keyword": "한양증권",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T01:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한양증권, 연금저축펀드 투자·절세 교육 콘텐츠 공개",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-12-21T02:48:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56240"
+    },
+    {
+     "title": "70년 역사 한양증권이 OK로 이름 바꿀까?",
+     "press": "dailybrief.co.kr",
+     "publishedAt": "2026-12-21T01:44:00.000Z",
+     "link": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7641"
+    },
+    {
+     "title": "한양증권, '한양증권 LAB' 세 번째 콘텐츠 '연금저축펀드의 이해' 공개",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-21T01:42:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126091"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1057,
-  "matched": 491,
-  "avgLeadMin": 799,
+  "flagged": 1055,
+  "matched": 489,
+  "avgLeadMin": 791,
   "recent": [
    {
     "keyword": "버스",
