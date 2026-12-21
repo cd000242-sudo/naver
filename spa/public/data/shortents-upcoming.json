@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T05:19:10.388Z",
+ "builtAt": "2026-12-21T05:29:13.943Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,38 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "이임성 조작기소 특검",
+   "keyword": "이규호 코오롱 회장 선임",
    "sources": [
-    "signal.bz",
-    "nate"
+    "daum"
    ],
-   "articles90": 30,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-21T03:52:00.000Z",
-   "exclusive": true,
+   "articles90": 49,
+   "recent20": 13,
+   "press": 49,
+   "firstArticleAt": "2026-12-21T04:02:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'조작기소 특검' 공식 출범…\"수사 결론 정해 놓지 않겠다\"",
-     "press": "newsverse.kr",
-     "publishedAt": "2026-12-21T05:14:00.000Z",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12323"
+     "title": "코오롱그룹, 이규호 회장 선임…8년 만 회장직에 오너 4세",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-21T05:26:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=20261221132740558424debea800_1"
     },
     {
-     "title": "이임성 특검 출범…국가기관 조작수사 진상 규명 나선다 [포토]",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-21T05:14:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2663446"
+     "title": "코오롱, 창립 70주년 문턱에서 4세 경영…이규호 회장 체제 출범 [PS]",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-21T05:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/382/0001311674?sid=101"
     },
     {
-     "title": "경찰, 조작기소 특검에 150명 파견…총경 등 11명 우선 투입(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T05:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014396834?sid=102"
+     "title": "코오롱그룹, 이규호 회장 취임…첨단소재·미래 신사업 육성",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-21T05:20:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033567"
+    }
+   ]
+  },
+  {
+   "keyword": "대우건설",
+   "sources": [
+    "google"
+   ],
+   "articles90": 44,
+   "recent20": 15,
+   "press": 43,
+   "firstArticleAt": "2026-12-21T04:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[건설업계 동향] 대우건설ㆍ중흥그룹ㆍSH (12.21)",
+     "press": "weeklytoday.com",
+     "publishedAt": "2026-12-21T05:28:00.000Z",
+     "link": "http://www.weeklytoday.com/news/articleView.html?idxno=806326"
+    },
+    {
+     "title": "[굿모닝! 21일 건설업계 소식] 대우건설·현대건설·SM삼환기업·LX·LH",
+     "press": "goodkyung.com",
+     "publishedAt": "2026-12-21T05:26:00.000Z",
+     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294675"
+    },
+    {
+     "title": "대우건설, 도시정비사업 수주 8조원 돌파…창사 이래 최대",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-21T05:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000563835?sid=101"
     }
    ]
   },
@@ -48,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
-   "recent20": 6,
+   "articles90": 19,
+   "recent20": 4,
    "press": 18,
-   "firstArticleAt": "2026-12-21T03:50:00.000Z",
+   "firstArticleAt": "2026-12-21T04:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "법관대표회의 정회 후 속개…오후 '조희대 탄핵소추' 논의 지속",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-21T05:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428682?sid=102"
+    },
     {
      "title": "검은 넥타이 맨 법관들…전국법관대표회의, 조희대 탄핵 '유감 표명' 논...",
      "press": "weekly.chosun.com",
@@ -66,44 +103,39 @@
      "press": "newscj.com",
      "publishedAt": "2026-12-21T05:14:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3459234"
-    },
-    {
-     "title": "曺 \"탄핵소추권 남용 여부 먼저 심사해야\"…적법성 자체에 의문",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-21T05:12:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896747"
     }
    ]
   },
   {
-   "keyword": "한은 노조 집회",
+   "keyword": "이임성 조작기소 특검",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 37,
-   "recent20": 5,
-   "press": 18,
-   "firstArticleAt": "2026-12-21T04:04:00.000Z",
-   "exclusive": false,
+   "articles90": 27,
+   "recent20": 4,
+   "press": 17,
+   "firstArticleAt": "2026-12-21T04:01:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "법상 공공기관 아닌 한은, 옮기는 데 1조원…그래도 이전 추진하는 이유...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-21T05:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184652?sid=101"
+     "title": "'조작기소 특검' 수사 개시...이임성 \"우리는 '절차특검'...진상규명 집...",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-21T05:14:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126147"
     },
     {
-     "title": "이익금 출연에 지방 이전 움직임까지…한은 노조 반발 확산(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T05:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016511641?sid=101"
+     "title": "경찰, 조작기소 특검에 150명 파견…총경 등 11명 우선 투입(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T05:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014396834?sid=102"
     },
     {
-     "title": "지방 이전에 이익금 출연까지…한은 노조 \"총파업 투표\"",
-     "press": "magazine.hankyung.com",
-     "publishedAt": "2026-12-21T05:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/050/0000114755?sid=101"
+     "title": "'조작기소 특검' 공식 출범…\"수사 결론 정해 놓지 않겠다\"",
+     "press": "newsverse.kr",
+     "publishedAt": "2026-12-21T05:14:00.000Z",
+     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12323"
     }
    ]
   },
@@ -113,7 +145,7 @@
     "signal.bz"
    ],
    "articles90": 15,
-   "recent20": 2,
+   "recent20": 1,
    "press": 15,
    "firstArticleAt": "2026-12-21T04:07:00.000Z",
    "exclusive": false,
@@ -140,34 +172,34 @@
    ]
   },
   {
-   "keyword": "한준호 경찰 고발",
+   "keyword": "최민희 당원권 정지 2년 재심",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 12,
-   "recent20": 4,
+   "articles90": 23,
+   "recent20": 16,
    "press": 12,
-   "firstArticleAt": "2026-12-21T03:54:00.000Z",
+   "firstArticleAt": "2026-12-21T04:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경찰, 한준호 장관 수사 이해충돌 우려에 \"법에 따라 조치\"",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-21T05:16:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126178"
+     "title": "'당원권 정지 2년' 최민희의 반격…재심 앞두고 \"김민석·송영길 징계 청...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-21T05:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622363?sid=100"
     },
     {
-     "title": "한준호 사건 7건 접수한 경찰…‘이해충돌’ 우려에 “잘 조치하겠다”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-21T05:08:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612210122?mtm_campaign=naver"
+     "title": "재심 앞둔 최민희 “민주당에 민주주의 없다…정치적 이해 따라 선택적...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-21T05:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005780660?sid=100"
     },
     {
-     "title": "경찰, 한준호 고발 7건 수사…이해충돌 우려에 \"법 따라 조치\"",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-21T05:02:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732771"
+     "title": "재심 앞둔 최민희 “김민석 지지 안 하면 징계…민주당에 민주·정의·공...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-21T05:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771309?sid=100"
     }
    ]
   },
@@ -176,42 +208,107 @@
    "sources": [
     "daum"
    ],
-   "articles90": 11,
-   "recent20": 3,
-   "press": 10,
+   "articles90": 13,
+   "recent20": 4,
+   "press": 12,
    "firstArticleAt": "2026-12-21T04:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'국민명령서 발표' 서강대교 고공시위자 5시간 만에 내려와 현행범 체포",
+     "press": "kado.net",
+     "publishedAt": "2026-12-21T05:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000218280?sid=102"
+    },
+    {
+     "title": "서강대교 고공시위자, 경찰 이송…차량통제 해제",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-21T05:20:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261221510097?OutUrl=naver"
+    },
+    {
      "title": "[속보]\"윤석열 복귀\" 서강대교 고공시위자, 5시간만 경찰 이송",
      "press": "ikbc.co.kr",
      "publishedAt": "2026-12-21T05:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/660/0000124078?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "서울 눈",
+   "sources": [
+    "google"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-21T04:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "규현, 아시아 투어 서울 공연 성황리 종료...감성 발라더↔록스타 반전...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-21T05:28:00.000Z",
+     "link": "https://www.insight.co.kr/news/586934"
     },
     {
-     "title": "서강대교 고공시위자 5시간 만에 내려와…\"尹복귀 당연\"(종합2보)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T05:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016511618?sid=102"
+     "title": "크리스마스 연휴 기온 ‘뚝’… 서울 일요일 영하 10도, 한낮에도 영하...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-21T05:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001213023?sid=102"
     },
     {
-     "title": "\"윤석열 복귀\" 서강대교 고공시위자 경찰 이송…5시간 만에 차량통제 해...",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938405?sid=102"
+     "title": "'한낮 1도' 서울에 눈발… 동짓날 추위 주춤, 주말은 영하 10도",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-21T05:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972690?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "홍익표 장관 취임식",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 7,
+   "press": 9,
+   "firstArticleAt": "2026-12-21T04:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "홍익표 통일부장관, 북한에 \"작은 것부터 성과 만들자\"",
+     "press": "news.bbsi.co.kr",
+     "publishedAt": "2026-12-21T05:26:00.000Z",
+     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126192"
+    },
+    {
+     "title": "떠나는 정동영은 '줏대'...바통 받은 홍익표는 '실용' 강조",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-21T05:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972700?sid=100"
+    },
+    {
+     "title": "홍익표 \"남북, 공동의 책임감으로 할 수 있는 것 찾아야\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T05:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449812?sid=100"
     }
    ]
   },
   {
    "keyword": "사인 앤드 트레이드로",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-21T03:52:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-21T04:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,66 +333,34 @@
    ]
   },
   {
-   "keyword": "홍익표 장관 취임식",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 5,
-   "press": 9,
-   "firstArticleAt": "2026-12-21T03:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "홍익표 \"남북 합의 정신 계승…이행 가능한 것부터 실천\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-21T05:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000563830?sid=100"
-    },
-    {
-     "title": "두 번 장관 마친 정동영의 고백 \"두 번째라 잘할 줄 알았는데…마음이 ...",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-21T05:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002471414?sid=100"
-    },
-    {
-     "title": "홍익표 신임 통일장관 \"통일 미래 설계하는 통일부 돼야\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T05:11:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221000700"
-    }
-   ]
-  },
-  {
-   "keyword": "청와대 지지율 20%대 하락",
+   "keyword": "이억원 금융위원장 대전 방문",
    "sources": [
     "nate"
    ],
    "articles90": 10,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-21T03:50:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-21T04:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李 지지율 29.3%…호남·진보층마저 과반 무너졌다",
-     "press": "daily.hankooki.com",
-     "publishedAt": "2026-12-21T04:58:00.000Z",
-     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1437498"
+     "title": "이억원 금융위원장, 대전 서민금융 복합지원센터 방문",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T04:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009356680?sid=101"
     },
     {
-     "title": "靑, 지지율 20%대 추락에 \"비상한 각오로 국정 뒷받침\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-21T04:44:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450627"
+     "title": "대전 서민금융 복합지원센터 방문한 이억원 금융위원장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T04:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009356678?sid=101"
     },
     {
-     "title": "“드디어 2자 찍어”…李 지지율 추락에 김어준의 말",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-21T04:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428655?sid=100"
+     "title": "이억원 \"바이오산업에 대규모 인내자본 공급\"⋯국민성장펀드 지원 강화",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-21T04:32:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2663343"
     }
    ]
   },
@@ -304,13 +369,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
    "firstArticleAt": "2026-12-21T04:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "삼전닉스에 현대차까지 신바람…코스피, 5300선도 넘본다",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-21T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428679?sid=101"
+    },
     {
      "title": "현대차 30만원 돌파…장중 31만1500원까지 올랐다",
      "press": "job-post.co.kr",
@@ -322,12 +393,6 @@
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-21T05:00:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2663419"
-    },
-    {
-     "title": "[비즈 인사이트] CES 앞둔 현대차그룹, 자동차 넘어 로봇생태계 재편…...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-21T04:53:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9854"
     }
    ]
   },
@@ -336,13 +401,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 4,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-21T04:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김용민, 계엄 회의록 제출 요구…노경필 \"권력 남용\" 법적 쟁점은",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-21T05:22:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305958"
+    },
     {
      "title": "법사위, 탄핵소추권 등 현안 질의",
      "press": "gukjenews.com",
@@ -354,44 +425,38 @@
      "press": "pressian.com",
      "publishedAt": "2026-12-21T05:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/002/0002471416?sid=100"
-    },
-    {
-     "title": "노경필 “탄핵사유 자료제출요구 권력남용”…與 서류제출 요구 의결",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-21T05:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710826?sid=100"
     }
    ]
   },
   {
-   "keyword": "혐의자 세무조사 착수",
+   "keyword": "한준호 고발 7건 수사 진행",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T04:40:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-21T04:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "회삿돈 해외 빼돌려 호화 생활…역외탈세자 46명 세무조사",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-21T05:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317254?sid=101"
+     "title": "한준호 사건 7건 접수한 경찰…‘이해충돌’ 우려에 “잘 조치하겠다”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-21T05:08:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612210122?mtm_campaign=naver"
     },
     {
-     "title": "회삿돈으로 해외 ‘황제 사택’…역외탈세 2조8000억원 조사 착수",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-21T04:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003065524?sid=101"
+     "title": "경찰, 한준호 고발 7건 수사…이해충돌 우려에 \"법 따라 조치\"",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-21T05:02:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=732771"
     },
     {
-     "title": "해외 '황제사택' 조성해 국부 유출…역외탈세 46명 세무조사",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-21T04:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000164495?sid=101"
+     "title": "경찰, 한준호 고발 7건 수사 중… 이해충돌 지적에 \"잘 조치하겠다\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-21T05:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000196125?sid=102"
     }
    ]
   },
@@ -400,13 +465,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
+   "articles90": 4,
    "recent20": 1,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-21T04:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "수시로 주소 바꿔도 AI가 찾아낸다…체육공단, 불법 스포츠 도박 감시 ...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-21T05:24:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/021/0002841532"
+    },
     {
      "title": "불법 스포츠 도박 엄단…체육공단, AI 기반 감시-분석 시스템 구축해 본...",
      "press": "spotvnews.co.kr",
@@ -418,53 +489,15 @@
      "press": "donga.com",
      "publishedAt": "2026-12-21T04:45:00.000Z",
      "link": "https://m.sports.naver.com/general/article/020/0003771289"
-    },
-    {
-     "title": "국민체육진흥공단, AI로 불법 스포츠 도박 사이트 자동 탐지… 감시체계...",
-     "press": "globalepic.co.kr",
-     "publishedAt": "2026-12-21T04:36:00.000Z",
-     "link": "https://www.globalepic.co.kr/view.php?ud=202612211334182294ee4ea3d05_29"
-    }
-   ]
-  },
-  {
-   "keyword": "장재인, 사랑이 온다 OST 참여",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T04:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장재인, 드라마 '사랑이 온다' OST 가창",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-12-21T04:24:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5076418"
-    },
-    {
-     "title": "'OST 강자' 장재인이 돌아왔다…'사랑이 온다' 감정선 극대화",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-21T04:21:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000499802"
-    },
-    {
-     "title": "장재인, 7년 만에 OST 신곡 공개…유용호와 공동 작업",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-21T04:11:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000328805"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1076,
-  "matched": 485,
-  "avgLeadMin": 787,
+  "flagged": 1080,
+  "matched": 484,
+  "avgLeadMin": 783,
   "recent": [
    {
     "keyword": "청년 취업 문제",
