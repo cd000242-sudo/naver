@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T16:44:03.154Z",
+ "builtAt": "2026-12-21T16:54:07.164Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -17,28 +17,28 @@
    ],
    "articles90": 48,
    "recent20": 7,
-   "press": 25,
-   "firstArticleAt": "2026-12-21T15:20:00.000Z",
+   "press": 26,
+   "firstArticleAt": "2026-12-21T15:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 부산대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T16:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450090?sid=102"
+     "title": "부산대 학생총회, ‘3487명 찬성’ 대법원장 탄핵 규탄안 가결",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-21T16:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841629?sid=100"
     },
     {
-     "title": "부산대 학생총회, 대법원장 탄핵소추 규탄 결의안 채택",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T16:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450091?sid=102"
+     "title": "‘李대통령 모교’ 중앙대 학생총회서 ‘조 탄핵소추 규탄결의’ 가결",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-21T16:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003065671?sid=100"
     },
     {
-     "title": "부산대 학생총회, 조희대 탄핵소추 규탄 안건 가결…찬성 3487표",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T16:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009357817?sid=102"
+     "title": "부산대 학생총회서 曺 탄핵소추 규탄 결의…\"헌정 위기\"(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T16:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512696?sid=102"
     }
    ]
   },
@@ -50,27 +50,27 @@
    "articles90": 21,
    "recent20": 2,
    "press": 18,
-   "firstArticleAt": "2026-12-21T15:15:00.000Z",
+   "firstArticleAt": "2026-12-21T15:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘李대통령 모교’ 중앙대 학생총회서 ‘조 탄핵소추 규탄결의’ 가결",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-21T16:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003065671?sid=100"
+    },
+    {
+     "title": "연세대 학생총회 2년 만에 열려…자정 넘겨 2891명 운집",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-21T16:46:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907607"
+    },
     {
      "title": "연세대 '조희대 탄핵' 학생총회 정족수 충족…자정 지나 3000명 운집 [초...",
      "press": "fnnews.com",
      "publishedAt": "2026-12-21T16:30:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005622668?sid=102"
-    },
-    {
-     "title": "李 모교 중앙대도 조희대 탄핵 규탄 결의…연세대·부산대도 수천명 집...",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-21T16:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000064041?sid=102"
-    },
-    {
-     "title": "중앙대·부산대 ‘조희대 탄핵 규탄’ 결의⋯연세대도 총회 성사 [종합...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-21T16:22:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2663675"
     }
    ]
   },
@@ -81,12 +81,18 @@
     "google"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 1,
    "press": 8,
-   "firstArticleAt": "2026-12-21T15:22:00.000Z",
+   "firstArticleAt": "2026-12-21T15:31:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "\"20% 얇아진 OLED 편광필름\"…효성 신화인터텍, 中 시장 공략 '박차'",
+     "press": "apnews.kr",
+     "publishedAt": "2026-12-21T16:50:00.000Z",
+     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054451"
+    },
     {
      "title": "240만 대구시민의 염원 이룬다…추경호 대구시장, '복합형 돔구장 유치...",
      "press": "ajunews.com",
@@ -98,12 +104,6 @@
      "press": "gimhaenews.co.kr",
      "publishedAt": "2026-12-21T16:26:00.000Z",
      "link": "http://www.gimhaenews.co.kr/news/articleView.html?idxno=54668"
-    },
-    {
-     "title": "전지윤 대리, '천안시 장애인체육상' 수상",
-     "press": "ccnnews.co.kr",
-     "publishedAt": "2026-12-21T16:12:00.000Z",
-     "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419873"
     }
    ]
   },
@@ -142,7 +142,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1100,
+  "flagged": 1098,
   "matched": 464,
   "avgLeadMin": 727,
   "recent": [
