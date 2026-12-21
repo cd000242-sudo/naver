@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T07:09:53.582Z",
+ "builtAt": "2026-12-21T07:19:58.140Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "대법원장 탄핵소추 유감",
    "sources": [
     "nate"
    ],
-   "articles90": 70,
+   "articles90": 72,
    "recent20": 15,
-   "press": 54,
-   "firstArticleAt": "2026-12-21T06:07:00.000Z",
+   "press": 56,
+   "firstArticleAt": "2026-12-21T06:10:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "전국법관대표회의, 조희대 탄핵소추·직무정지에 \"깊은 우려·유감\"",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-21T07:08:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907550"
+     "title": "들고 일어난 판사 대표들 \"대법원장 탄핵소추 깊은 우려와 유감\"",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-21T07:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002471460?sid=102"
     },
     {
-     "title": "전국 법관대표들 \"대법원장 탄핵소추에 깊은 우려와 유감\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-21T07:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543502?sid=102"
+     "title": "[속보] 대전고법 판사들 \"대법원장 탄핵소추, 깊은 유감\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T07:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512243?sid=100"
     },
     {
-     "title": "[전문] 전국법관대표회의 \"대법원장 탄핵소추·직무정지 깊은 우려·유감...",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-21T07:06:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468303"
+     "title": "전국법관대표회의 \"대법원장 탄핵·직무정지 깊은 우려\"…법관 80명 찬성",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-21T07:16:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103574"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 71,
-   "recent20": 5,
-   "press": 51,
-   "firstArticleAt": "2026-12-21T05:42:00.000Z",
+   "articles90": 64,
+   "recent20": 3,
+   "press": 45,
+   "firstArticleAt": "2026-12-21T05:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "최민희 \"윤심원, 사람·처지 따라 잣대 달라…표적·선택 징계\"",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-21T07:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001168685?sid=100"
+    },
+    {
+     "title": "최민희 \"민주당에 민주 없다…김민석·송영길 징계 청구\"",
+     "press": "kado.net",
+     "publishedAt": "2026-12-21T07:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000218306?sid=100"
+    },
     {
      "title": "선처도 철퇴도 부담? '최민희 재심'에 시험대 오른 김민석 리더십",
      "press": "sisajournal.com",
      "publishedAt": "2026-12-21T07:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/586/0000144812?sid=100"
-    },
-    {
-     "title": "'당원권 2년 정지' 재심 앞둔 최민희 \"민주당에 민주 없다\"…김민석 직...",
-     "press": "busan.com",
-     "publishedAt": "2026-12-21T06:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001412754?sid=100"
-    },
-    {
-     "title": "[속보]민주당 최민희, 김민석 지도부에 \"민주없는 민주당, 길 잃었다\" 날...",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-21T06:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000164506?sid=100"
     }
    ]
   },
@@ -79,30 +79,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 31,
-   "recent20": 10,
-   "press": 29,
-   "firstArticleAt": "2026-12-21T05:44:00.000Z",
+   "articles90": 32,
+   "recent20": 8,
+   "press": 30,
+   "firstArticleAt": "2026-12-21T05:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "원클릭에이아이, CES 2027서 피지컬 AI 구동 모듈 공개… 美 대학·로봇...",
-     "press": "kr.aving.net",
-     "publishedAt": "2026-12-21T07:04:00.000Z",
-     "link": "https://kr.aving.net/news/articleView.html?idxno=1818416"
+     "title": "삼성·LG·현대차그룹, CES 2027서 피지컬 AI 경쟁… 휴머노이드부터 핵...",
+     "press": "mediawatch.kr",
+     "publishedAt": "2026-12-21T07:18:00.000Z",
+     "link": "https://www.mediawatch.kr/news/article.html?no=262211"
     },
     {
-     "title": "삼성전자, 'CES 2027' 앞두고 차세대 AI TV 예고 영상 공개",
-     "press": "biztribune.co.kr",
-     "publishedAt": "2026-12-21T07:02:00.000Z",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364792"
+     "title": "기아, 'CES 2027'서 승객용·배송용 바꿔 쓰는 차량 기술 시연",
+     "press": "dailypop.kr",
+     "publishedAt": "2026-12-21T07:16:00.000Z",
+     "link": "http://www.dailypop.kr/news/articleView.html?idxno=106097"
     },
     {
-     "title": "[특징주]현대차, 피지컬 AI·CES 기대에 15.23% 상승 마감…외국인·기관...",
-     "press": "namdonews.com",
-     "publishedAt": "2026-12-21T07:02:00.000Z",
-     "link": "https://www.namdonews.com/news/articleView.html?idxno=932867"
+     "title": "기아, CES 2027서 미래 모빌리티 생태계 청사진 제시",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-21T07:14:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261221500855"
     }
    ]
   },
@@ -111,30 +111,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 21,
+   "articles90": 22,
    "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-21T05:40:00.000Z",
+   "press": 20,
+   "firstArticleAt": "2026-12-21T05:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'사드기밀 유출' 文정부 정의용·정경두, 1심 선고유예",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T07:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168862?sid=102"
+     "title": "'군사 작전 유출' 혐의 정의용·정경두 1심 선고유예…서주석 집유 선고",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-21T07:14:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221160951820"
     },
     {
-     "title": "정의용·정경두 '사드 기밀 누설' 1심 선고유예…\"정치 보복, 항소할 것...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T07:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397445?sid=102"
+     "title": "‘사드기밀 유출’ 정의용-정경두 1심 선고유예…서주석 집행유예 2년",
+     "press": "donga.com",
+     "publishedAt": "2026-12-21T07:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771350?sid=102"
     },
     {
-     "title": "'사드기밀 유출' 정의용·정경두 1심 선고유예…서주석 집유",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-21T06:58:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033658"
+     "title": "'사드기밀 유출' 서주석 1심 징역형 집유…정의용·정경두 선고유예(종...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T07:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357331?sid=102"
     }
    ]
   },
@@ -143,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
+   "articles90": 18,
    "recent20": 1,
    "press": 18,
-   "firstArticleAt": "2026-12-21T05:40:00.000Z",
+   "firstArticleAt": "2026-12-21T05:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "與, 조희대 국감 선서 거부 고발 野 ‘曺 탄핵 저지’ 공동전선",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2026-12-21T07:18:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=924667"
+    },
     {
      "title": "여야 '조희대 탄핵' 여론전 격화...법사위도 신경전",
      "press": "ytn.co.kr",
@@ -161,44 +167,38 @@
      "press": "daily.hankooki.com",
      "publishedAt": "2026-12-21T06:46:00.000Z",
      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1437614"
-    },
-    {
-     "title": "노경필 “12·3 자료요구는 국회 권력남용”…법사위, 조희대 고발",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-21T06:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574115?sid=100"
     }
    ]
   },
   {
-   "keyword": "현대차 주가",
+   "keyword": "임웅순 장관 취임사",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 12,
-   "recent20": 6,
-   "press": 12,
-   "firstArticleAt": "2026-12-21T05:59:00.000Z",
+   "articles90": 21,
+   "recent20": 13,
+   "press": 9,
+   "firstArticleAt": "2026-12-21T06:17:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "현대차, 하루 만에 4만 2,000원 급등…15%대 상승에 31만 원 돌파",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-21T07:08:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853979"
+     "title": "임웅순 \"자강·동맹·연대에 외교 역량 총결집\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-21T07:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428771?sid=100"
     },
     {
-     "title": "코스피, 수출 호조·현대차株 강세에 '5300선 턱밑'…코스닥 1.64%↑",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-21T07:08:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=760132"
+     "title": "취임사 하는 임웅순 외교부 장관",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-21T07:05:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221001005"
     },
     {
-     "title": "코스피, 2.7% 상승 마감.. 현대차 15% 뛰고 삼성전자 4%↑",
-     "press": "smarttoday.co.kr",
-     "publishedAt": "2026-12-21T07:06:00.000Z",
-     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114807"
+     "title": "취임사 하는 임웅순 장관",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-21T07:05:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221001006"
     }
    ]
   },
@@ -209,12 +209,18 @@
     "google"
    ],
    "articles90": 9,
-   "recent20": 4,
+   "recent20": 3,
    "press": 9,
-   "firstArticleAt": "2026-12-21T05:44:00.000Z",
+   "firstArticleAt": "2026-12-21T05:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "유명 트로트 가수 스토킹하던 50대女…경찰까지 차로 치어",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-21T07:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/016/0002739923"
+    },
     {
      "title": "전 연인 보복살인 60대 스토킹 사건 각하한 경찰관들 감찰 착수",
      "press": "kgnews.co.kr",
@@ -226,44 +232,6 @@
      "press": "domin.co.kr",
      "publishedAt": "2026-12-21T07:04:00.000Z",
      "link": "https://www.domin.co.kr/news/articleView.html?idxno=1579478"
-    },
-    {
-     "title": "[속보] 유명 트로트 가수 스토킹한 50대 여성…출동 경찰관까지 차로 들...",
-     "press": "busan.com",
-     "publishedAt": "2026-12-21T06:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001412755?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "임웅순 장관 취임사",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 19,
-   "recent20": 13,
-   "press": 7,
-   "firstArticleAt": "2026-12-21T06:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "취임사 말하는 임웅순 신임 외교부 장관",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T07:05:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221001007"
-    },
-    {
-     "title": "취임사 하는 임웅순 신임 외교부 장관",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T07:05:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221001010"
-    },
-    {
-     "title": "취임사 전하는 임웅순 신임 외교부 장관",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T07:05:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221001008"
     }
    ]
   },
@@ -273,7 +241,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-21T06:13:00.000Z",
    "exclusive": false,
@@ -306,11 +274,17 @@
    ],
    "articles90": 27,
    "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T05:49:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-21T06:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "호남 민심마저 흔들 김민석 대표 리더십 책임론 확산",
+     "press": "jeollailbo.com",
+     "publishedAt": "2026-12-21T07:16:00.000Z",
+     "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820469"
+    },
     {
      "title": "환하게 웃는 김민석 대표",
      "press": "newspim.com",
@@ -322,44 +296,6 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-21T06:43:00.000Z",
      "link": "https://www.newspim.com/news/view/20261221000964"
-    },
-    {
-     "title": "아동복지 증진 위해 성탄 맞이 시설 방문한 김민석 대표",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T06:42:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221000962"
-    }
-   ]
-  },
-  {
-   "keyword": "동지 새알심 만들기",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T05:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "새알심 빚고 온정 나누고…울산 사찰 팥죽 공양·나눔 행사",
-     "press": "iusm.co.kr",
-     "publishedAt": "2026-12-21T07:06:00.000Z",
-     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071870"
-    },
-    {
-     "title": "동지 앞두고 팥죽 뿌리며 액운 쫓는 동지고사 [뉴시스Pic]",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T05:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397034?sid=103"
-    },
-    {
-     "title": "동지 하루 앞, 새알심 만들기",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T05:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009356955?sid=102"
     }
    ]
   },
@@ -430,7 +366,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1098,
+  "flagged": 1097,
   "matched": 491,
   "avgLeadMin": 802,
   "recent": [
