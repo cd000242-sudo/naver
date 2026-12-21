@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T13:22:36.997Z",
+ "builtAt": "2026-12-21T13:32:40.649Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,91 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
   {
    "keyword": "중앙대 학생총회 개의",
    "sources": [
     "daum"
    ],
-   "articles90": 66,
-   "recent20": 9,
-   "press": 42,
-   "firstArticleAt": "2026-12-21T11:54:00.000Z",
+   "articles90": 62,
+   "recent20": 3,
+   "press": 40,
+   "firstArticleAt": "2026-12-21T12:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전국 대학가로 번지는 ‘조희대 탄핵’ 규탄 학생총회…부산대·전북대...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-21T13:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001213128?sid=102"
+    },
+    {
+     "title": "중앙대, '대법원장 탄핵 규탄' 학생총회 개의…2013년 이후 처음",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T13:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014397929?sid=102"
+    },
     {
      "title": "‘李 모교’서도 학생총회…“권력따라 원칙 바뀌면 안돼”",
      "press": "sedaily.com",
      "publishedAt": "2026-12-21T13:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004695215?sid=102"
-    },
-    {
-     "title": "“대통령이 동문이지만”…2384명 채운 중앙대 학생총회 열었다",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-21T13:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574194?sid=102"
-    },
-    {
-     "title": "조희대 대법원장 탄핵소추 규탄 학생총회...전국 대학가로 확산",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-21T13:10:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2663663"
     }
    ]
   },
   {
-   "keyword": "최민희 2년 당원권 정지 확정",
+   "keyword": "김규하 합참의장 청문보고서",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
+   "articles90": 18,
+   "recent20": 14,
+   "press": 18,
+   "firstArticleAt": "2026-12-21T13:00:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보]李대통령, 김규하 합참의장 임명 재가",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-21T13:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841623?sid=100"
+    },
+    {
+     "title": "李대통령, 김규하 합참의장 임명 재가… 내정 3주 만",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-21T13:30:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459409"
+    },
+    {
+     "title": "이 대통령, 김규하 합참의장 임명안 재가…내정 3주 만",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-21T13:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428924?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "최민희 당원권 2년 정지 확정",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 20,
    "recent20": 2,
-   "press": 17,
+   "press": 18,
    "firstArticleAt": "2026-12-21T12:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "최민희 '당원권 정지 2년' 확정…정청래 \"서류 받는 즉시 가처분 신청\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-21T13:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005368283?sid=100"
+    },
     {
      "title": "與윤리심판원 최민희 재심 기각…민주당 후보로 총선 출마못한다",
      "press": "mk.co.kr",
@@ -65,12 +104,6 @@
      "press": "pennmike.com",
      "publishedAt": "2026-12-21T13:12:00.000Z",
      "link": "https://www.pennmike.com/news/articleView.html?idxno=134956"
-    },
-    {
-     "title": "최민희 중징계 확정에 與내홍 재점화…\"파장없어\" \"金도 중징계\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T12:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016512617?sid=100"
     }
    ]
   },
@@ -79,36 +112,37 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
-   "recent20": 5,
-   "press": 9,
-   "firstArticleAt": "2026-12-21T12:56:00.000Z",
+   "articles90": 11,
+   "recent20": 6,
+   "press": 11,
+   "firstArticleAt": "2026-12-21T13:01:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "한국철강, 창원 취약계층에 백미 150포 기탁",
-     "press": "gnmaeil.com",
-     "publishedAt": "2026-12-21T13:20:00.000Z",
-     "link": "http://www.gnmaeil.com/news/articleView.html?idxno=601402"
+     "title": "한국자동차전문기자협회, 횡성서 '2027 대한민국 올해의 차' 평가",
+     "press": "gpkorea.com",
+     "publishedAt": "2026-12-21T13:28:00.000Z",
+     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149852"
     },
     {
-     "title": "[오피셜] 한국 축구 미래가 밝다! FC서울 정하원, 덴마크 명문 미트윌란...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-21T13:20:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/413/0000228519"
+     "title": "[공기업 마당] 국가철도공단·한국철도공사·인천공항공사·새만금개발...",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-21T13:26:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033751"
     },
     {
-     "title": "오늘 금시세 한돈, 한국표준금거래소 69만2000원으로 하락",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-21T13:12:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572673"
+     "title": "LPGA 한국이 미국 일본을 압도한 '100만 달러 돌파'…역대 최다 기록 韓...",
+     "press": "golfdigest.co.kr",
+     "publishedAt": "2026-12-21T13:22:00.000Z",
+     "link": "https://m.sports.naver.com/golf/article/435/0000016339"
     }
    ]
   },
   {
    "keyword": "횡단보도 건너던 우회전",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 7,
@@ -171,9 +205,40 @@
    ]
   },
   {
+   "keyword": "정대세 명서현 셋째 유산 소식",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T12:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정대세♥명서현, 셋째 임신 한 달만 슬픈 작별…“잘가 아가야”",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-21T13:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003547812"
+    },
+    {
+     "title": "정대세 아내 명서현 셋째 유산",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-21T12:52:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306267"
+    },
+    {
+     "title": "정대세♥명서현, 유산 고백…\"잘 가, 내 아가\"",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-21T12:21:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004134967"
+    }
+   ]
+  },
+  {
    "keyword": "선택적 모병제",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 4,
@@ -200,38 +265,6 @@
      "press": "idaegu.co.kr",
      "publishedAt": "2026-12-21T12:24:00.000Z",
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569057"
-    }
-   ]
-  },
-  {
-   "keyword": "학폭 입학 취소 가능",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T11:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "학폭 가해자 ‘맞신고’ 가중 조치…대입 취소도 가능",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-21T12:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317568?sid=102"
-    },
-    {
-     "title": "[사설] 교육부 학폭 개선 방안, 실효 기대",
-     "press": "knnews.co.kr",
-     "publishedAt": "2026-12-21T11:54:00.000Z",
-     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1558077"
-    },
-    {
-     "title": "\"학폭시 대학 입학 취소…보복성 맞신고 엄정 대응\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-21T11:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412143?sid=102"
     }
    ]
   },
@@ -270,9 +303,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1098,
-  "matched": 475,
-  "avgLeadMin": 799,
+  "flagged": 1096,
+  "matched": 473,
+  "avgLeadMin": 784,
   "recent": [
    {
     "keyword": "현대차 주가",
