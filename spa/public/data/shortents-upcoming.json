@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T03:08:15.252Z",
+ "builtAt": "2026-12-21T03:18:19.622Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 64,
-   "recent20": 7,
-   "press": 41,
-   "firstArticleAt": "2026-12-21T01:42:00.000Z",
+   "articles90": 57,
+   "recent20": 5,
+   "press": 35,
+   "firstArticleAt": "2026-12-21T01:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "행안위, 與 주도 지방세법 등 처리...野 불참",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-21T03:16:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221114746838"
+    },
     {
      "title": "국회 온 한준호…\"대통령 지지율 하락 원인?\" 묻자 [현장영상]",
      "press": "mbn.co.kr",
@@ -33,76 +39,6 @@
      "press": "m-economynews.com",
      "publishedAt": "2026-12-21T03:02:00.000Z",
      "link": "https://www.m-economynews.com/news/article.html?no=74664"
-    },
-    {
-     "title": "행안위 전체회의 출석하는 한준호 행안장관",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014396451?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "현대차",
-   "sources": [
-    "google"
-   ],
-   "articles90": 54,
-   "recent20": 6,
-   "press": 40,
-   "firstArticleAt": "2026-12-21T01:39:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "현대차, 장중 13% 폭등하며 30만원 돌파…새만금 AI 투자 13조원대 확대",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-21T03:04:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853894"
-    },
-    {
-     "title": "현대차, '제11회 현대키즈모터쇼' 개최...오프라인 본선 신설",
-     "press": "asiaa.co.kr",
-     "publishedAt": "2026-12-21T03:04:00.000Z",
-     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=277027"
-    },
-    {
-     "title": "현대차 팬덤 ‘현대모터클럽’, 폐차 부품으로 버스정류장 만들고 직접...",
-     "press": "socialvalue.kr",
-     "publishedAt": "2026-12-21T03:02:00.000Z",
-     "link": "https://www.socialvalue.kr/news/view/1065582058012987"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵심판",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 42,
-   "recent20": 7,
-   "press": 33,
-   "firstArticleAt": "2026-12-21T01:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'국회 측' 한동수 \"曺 탄핵심판, 처벌 아닌 온 국민 상처 싸매주는 것\"",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-21T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396618?sid=100"
-    },
-    {
-     "title": "법관들 다시 모인 날, 헌재도 평의…'조희대 탄핵' 법리전 본격화",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-21T02:58:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318189"
-    },
-    {
-     "title": "신장식 \"조희대 탄핵 단일대오 중요한데 갑자기 '죄송'은 아냐\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T02:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009356381?sid=100"
     }
    ]
   },
@@ -111,30 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 38,
-   "recent20": 3,
-   "press": 33,
-   "firstArticleAt": "2026-12-21T01:40:00.000Z",
+   "articles90": 37,
+   "recent20": 5,
+   "press": 31,
+   "firstArticleAt": "2026-12-21T01:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이 대통령 지지율 29.3%, 취임 후 최저…첫 20%대",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-21T03:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000371423?sid=100"
+     "title": "李 국정 지지율 하락에…靑 \"비상한 각오로 국정 뒷받침\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-21T03:16:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221113926827"
     },
     {
-     "title": "李지지율 리얼미터도 20%대… 김민석 ‘성장통’ 발언 당내서 탄식",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-21T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841491?sid=100"
+     "title": "이 대통령 29.3%, 4주 연속 내리며 첫 20%대...\"조희대 탄핵, 한준호, 민...",
+     "press": "pn.or.kr",
+     "publishedAt": "2026-12-21T03:14:00.000Z",
+     "link": "https://www.pn.or.kr/news/articleView.html?idxno=34532"
     },
     {
-     "title": "대통령 지지율, 1년 반 만에 반 토막...‘사중사’가 떠났다 [정치bar]",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-21T02:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002837789?sid=100"
+     "title": "호남도 돌아섰다··· 李대통령 지지율 29.3%, 취임 후 첫 20%대[리얼미...",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-12-21T03:10:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=565279"
     }
    ]
   },
@@ -143,13 +79,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 70,
-   "recent20": 5,
-   "press": 31,
-   "firstArticleAt": "2026-12-21T01:39:00.000Z",
+   "articles90": 63,
+   "recent20": 2,
+   "press": 26,
+   "firstArticleAt": "2026-12-21T01:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'생방송 연결' 요구하며 고공시위…서강대교 통제",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T03:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938374?sid=102"
+    },
     {
      "title": "\"생방송 연결하라\"…서강대교 고공 시위로 교통혼잡",
      "press": "sisajournal.com",
@@ -161,44 +103,38 @@
      "press": "kukinews.com",
      "publishedAt": "2026-12-21T02:56:00.000Z",
      "link": "https://www.kukinews.com/article/view/kuk202612210087?mtm_campaign=naver"
-    },
-    {
-     "title": "서강대교 남단서 신원 미상 남성 고공 시위…왕복 6개 차로 중 4개 통제",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-21T02:51:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=327778"
     }
    ]
   },
   {
-   "keyword": "산타",
+   "keyword": "두산 배정대 영입",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 21,
-   "recent20": 1,
-   "press": 18,
-   "firstArticleAt": "2026-12-21T01:48:00.000Z",
-   "exclusive": false,
+   "articles90": 23,
+   "recent20": 2,
+   "press": 23,
+   "firstArticleAt": "2026-12-21T02:26:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "지아영 치어리더 '배구장에 등장한 큐티 산타걸'[엑's 숏폼]",
-     "press": "xportsnews.com",
+     "title": "프로야구 두산, FA 배정대 사인 앤드 트레이드로 영입",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-21T03:10:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/023/0004016612"
+    },
+    {
+     "title": "FA 배정대 '최대 14억' 두산 이적…김기연·천현재 \"kt 합류\"",
+     "press": "youthdaily.co.kr",
      "publishedAt": "2026-12-21T03:00:00.000Z",
-     "link": "https://m.sports.naver.com/volleyball/article/311/0002091607"
+     "link": "https://www.youthdaily.co.kr/news/article.html?no=231473"
     },
     {
-     "title": "성탄절엔 산타와 수원행차 타고 성곽길 스탬프투어… 수원화성 겨울 나...",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-21T02:42:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612211138502f99"
-    },
-    {
-     "title": "크리스마스 앞두고 경기광주 경찰관들의 '블루산타' 릴레이",
-     "press": "incheonilbo.com",
-     "publishedAt": "2026-12-21T02:36:00.000Z",
-     "link": "https://www.incheonilbo.com/news/articleView.html?idxno=1339863"
+     "title": "프로야구 FA 배정대, kt와 사인 앤드 트레이드로 두산 합류",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-21T02:58:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572502"
     }
    ]
   },
@@ -208,15 +144,21 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 28,
-   "recent20": 3,
+   "articles90": 25,
+   "recent20": 2,
    "press": 17,
-   "firstArticleAt": "2026-12-21T01:40:00.000Z",
+   "firstArticleAt": "2026-12-21T01:49:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 탄핵소추 후 첫 전국법관대표회의…법관대표들 대응 논의",
+     "title": "법관대표들 다시 모였다…'조희대 탄핵 가결' 입장 논의",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T03:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412004?sid=102"
+    },
+    {
+     "title": "[포착] 전국법관대표회의 참석한 법관대표들 표정…탄핵 가결 후 첫 개...",
      "press": "kmib.co.kr",
      "publishedAt": "2026-12-21T03:03:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/005/0001892485?sid=102"
@@ -226,12 +168,6 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-21T02:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003168700?sid=102"
-    },
-    {
-     "title": "전국법관대표회의 진행 중…탄핵 규탄 수위 높아질까",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T02:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938365?sid=102"
     }
    ]
   },
@@ -241,8 +177,8 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 17,
-   "recent20": 5,
+   "articles90": 16,
+   "recent20": 0,
    "press": 16,
    "firstArticleAt": "2026-12-21T02:24:00.000Z",
    "exclusive": false,
@@ -261,10 +197,10 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014396344?sid=102"
     },
     {
-     "title": "[게임스테이션] '던파' 제국 전쟁·'서든어택' 탈출전·비버롹스 '역대 ...",
-     "press": "newsworks.co.kr",
+     "title": "갈라게임즈, 4개월 만에 또 해킹…토큰 가격 8분 만에 22% 급락",
+     "press": "news1.kr",
      "publishedAt": "2026-12-21T02:50:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907492"
+     "link": "https://n.news.naver.com/mnews/article/421/0009356373?sid=101"
     }
    ]
   },
@@ -274,7 +210,7 @@
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 3,
+   "recent20": 1,
    "press": 11,
    "firstArticleAt": "2026-12-21T01:56:00.000Z",
    "exclusive": false,
@@ -305,10 +241,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-21T01:40:00.000Z",
+   "press": 9,
+   "firstArticleAt": "2026-12-21T01:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -333,14 +269,46 @@
    ]
   },
   {
+   "keyword": "행정",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 9,
+   "press": 7,
+   "firstArticleAt": "2026-12-21T03:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "노경필 법원행정처장, ‘曺 탄핵’ 관련 회의자료 요구에 “직권남용”...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-21T03:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574063?sid=100"
+    },
+    {
+     "title": "권영찬 교수, '2026 대한민국 시민행정대상' 시상식 MC·특별강연",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-21T03:08:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332428"
+    },
+    {
+     "title": "논산시 동계 청년 행정체험단 50명 모집",
+     "press": "cctimes.kr",
+     "publishedAt": "2026-12-21T03:08:00.000Z",
+     "link": "http://www.cctimes.kr/news/articleView.html?idxno=943430"
+    }
+   ]
+  },
+  {
    "keyword": "윤주모, 김추월 딸 셰프였다.",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-21T01:46:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-21T01:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -357,10 +325,10 @@
      "link": "https://m.entertain.naver.com/article/018/0006428585"
     },
     {
-     "title": "셰프 윤나라 “아버지는 무대 미술 감독, 어머니가 배우 김추월”",
-     "press": "joongang.co.kr",
+     "title": "'흑백요리사2' 윤주모, 알고보니 배우 김추월 딸이었다…\"父는 미술감독...",
+     "press": "mhnse.com",
      "publishedAt": "2026-12-21T01:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574032?sid=102"
+     "link": "https://m.entertain.naver.com/article/445/0000499764"
     }
    ]
   },
@@ -395,77 +363,13 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009356109?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "김기연 KT행 트레이드",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T02:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오피셜] '3년 14억 쾅' FA 배정대, 사인 앤드 트레이드로 두산 유니폼 ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-21T02:53:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/311/0002091604"
-    },
-    {
-     "title": "두산, 사인 앤드 트레이드로 FA 배정대 영입…김기연·천현재 KT행",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-21T02:46:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110460620519"
-    },
-    {
-     "title": "프로야구 두산-KT, 2대1 트레이드…배정대 두산 유니폼 입는다",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T02:45:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/421/0009356361"
-    }
-   ]
-  },
-  {
-   "keyword": "한양증권",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T01:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한양증권, 연금저축펀드 투자·절세 교육 콘텐츠 공개",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-21T02:48:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56240"
-    },
-    {
-     "title": "70년 역사 한양증권이 OK로 이름 바꿀까?",
-     "press": "dailybrief.co.kr",
-     "publishedAt": "2026-12-21T01:44:00.000Z",
-     "link": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7641"
-    },
-    {
-     "title": "한양증권, '한양증권 LAB' 세 번째 콘텐츠 '연금저축펀드의 이해' 공개",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-21T01:42:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126091"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1058,
-  "matched": 489,
-  "avgLeadMin": 790,
+  "flagged": 1055,
+  "matched": 485,
+  "avgLeadMin": 777,
   "recent": [
    {
     "keyword": "국방수권법 연내 처리 무산",
