@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T04:08:38.780Z",
+ "builtAt": "2026-12-21T04:18:43.234Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,13 +15,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 0,
-   "press": 22,
+   "articles90": 24,
+   "recent20": 1,
+   "press": 23,
    "firstArticleAt": "2026-12-21T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "원서접수 이후 학폭도 대입 반영…입학 취소도",
+     "press": "news.ebs.co.kr",
+     "publishedAt": "2026-12-21T04:12:00.000Z",
+     "link": "http://news.ebs.co.kr/ebsnews/allView/60802633/N"
+    },
     {
      "title": "중대 학폭 드러나면 대학 입학까지 날아간다 [세상&]",
      "press": "biz.heraldcorp.com",
@@ -33,12 +39,6 @@
      "press": "hangyo.com",
      "publishedAt": "2026-12-21T03:30:00.000Z",
      "link": "https://www.hangyo.com/news/article.html?no=110494"
-    },
-    {
-     "title": "학폭 징계 '시간 끌기' 안 통한다... 대학 간 뒤에도 '입학 취소' 가능",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-21T03:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972670?sid=102"
     }
    ]
   },
@@ -47,46 +47,83 @@
    "sources": [
     "nate"
    ],
-   "articles90": 30,
-   "recent20": 1,
-   "press": 21,
+   "articles90": 31,
+   "recent20": 2,
+   "press": 22,
    "firstArticleAt": "2026-12-21T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "회삿돈으로 방 9개 하와이 저택…국세청, 역외탈세 무더기 조사",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-21T04:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016614?sid=101"
+    },
+    {
+     "title": "회삿돈으로 해외 '황제 사택'... 2.8조 원 역외탈세 혐의 조사",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T04:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449770?sid=101"
+    },
+    {
      "title": "회삿돈으로 해외 호화주택·슈퍼카…국세청, 상장사 8곳 세무조사",
      "press": "peoplewatch.co.kr",
      "publishedAt": "2026-12-21T03:54:00.000Z",
      "link": "https://www.peoplewatch.co.kr/article/view/ppw202612210010"
+    }
+   ]
+  },
+  {
+   "keyword": "청년 소득 계층 이동",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 22,
+   "recent20": 2,
+   "press": 20,
+   "firstArticleAt": "2026-12-21T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "청년 고소득 진입률 10% 안팎...저소득층 18.9% 8년째 제자리",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-21T04:14:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572518"
     },
     {
-     "title": "회삿돈으로 해외 '황제 사택'…국세청, 2.8조원 역외탈세 혐의 조사",
+     "title": "청년 소득 사다리 막혔다…저소득 5명 중 1명 8년째 제자리",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-21T04:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574067?sid=102"
+    },
+    {
+     "title": "청년들 '이러니까 서울 간다'",
      "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-21T03:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550520?sid=101"
-    },
-    {
-     "title": "회삿돈 해외 빼돌려 호화 생활…역외탈세자 46명 세무조사",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-21T03:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317210?sid=101"
+     "publishedAt": "2026-12-21T03:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550523?sid=103"
     }
    ]
   },
   {
    "keyword": "조작기소 특검 출범",
    "sources": [
-    "signal.bz",
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 35,
-   "recent20": 4,
-   "press": 20,
-   "firstArticleAt": "2026-12-21T02:43:00.000Z",
+   "articles90": 32,
+   "recent20": 3,
+   "press": 19,
+   "firstArticleAt": "2026-12-21T02:57:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[포토] 이임성 조작기소 특검 , 현판 제막과 함께 출범",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-21T04:08:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221130321023"
+    },
     {
      "title": "조작기소특검, 인력난 속 출발…이임성 \"미리 정한 결론 없어\"(종합)",
      "press": "edaily.co.kr",
@@ -98,44 +135,6 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-21T04:00:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3788365"
-    },
-    {
-     "title": "조작기소 특검 출범… 이임성 \"미리 정해둔 결론 없다\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-21T03:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222360?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "청년 소득 계층 이동",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 20,
-   "recent20": 0,
-   "press": 18,
-   "firstArticleAt": "2026-12-21T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "청년들 '이러니까 서울 간다'",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-21T03:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550523?sid=103"
-    },
-    {
-     "title": "충청권 청년 '양질의 일자리' 진입률 수도권과 비슷... 성별 격차는 2배",
-     "press": "chungnamilbo.co.kr",
-     "publishedAt": "2026-12-21T03:30:00.000Z",
-     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928061"
-    },
-    {
-     "title": "취업 문턱 넘었더니 소득 장벽…저소득 청년 19%는 8년째 제자리",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T03:19:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221000641"
     }
    ]
   },
@@ -144,13 +143,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 17,
+   "articles90": 18,
    "recent20": 1,
-   "press": 17,
+   "press": 18,
    "firstArticleAt": "2026-12-21T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경찰, 한준호 고발 7건 접수…이해충돌 지적엔 “잘 조치하겠다”",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-21T04:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005780609?sid=100"
+    },
     {
      "title": "한준호 고발 총 7건…이해충돌 지적에 경찰 \"잘 조치하겠다\"",
      "press": "slist.kr",
@@ -162,12 +167,6 @@
      "press": "newdaily.co.kr",
      "publishedAt": "2026-12-21T03:46:00.000Z",
      "link": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150207.html"
-    },
-    {
-     "title": "경찰, 한준호 고발 7건 병합수사…'보도 무마·법카 사용 의혹' 등",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-21T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658716?sid=102"
     }
    ]
   },
@@ -176,13 +175,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-21T02:45:00.000Z",
+   "articles90": 13,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-21T02:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "배경훈 부총리 “2030년 피지컬 AI 세계 1강...외산 플랫폼 종속 벗어나...",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-21T04:12:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74666"
+    },
     {
      "title": "내년 피지컬AI 산업 육성 본격화",
      "press": "naeil.com",
@@ -194,109 +199,6 @@
      "press": "klnews.co.kr",
      "publishedAt": "2026-12-21T03:56:00.000Z",
      "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324187"
-    },
-    {
-     "title": "인천항만공사, 피지컬 AI 로봇 인재 양성 지원",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-21T03:50:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896572"
-    }
-   ]
-  },
-  {
-   "keyword": "서강대교",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-21T02:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서강대교 고공시위, '국민명령서 발표' 현수막...생방송 연결 요구에 교...",
-     "press": "christiantoday.co.kr",
-     "publishedAt": "2026-12-21T04:00:00.000Z",
-     "link": "https://www.christiantoday.co.kr/news/379479"
-    },
-    {
-     "title": "[포토] '생방송 연결' 요구하며 서강대교서 고공시위",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-21T03:42:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008618"
-    },
-    {
-     "title": "\"국민명령서 발표\" 현수막 내걸고…서강대교 도로에서 고공시위",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-21T03:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412010?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "사인 앤드 트레이드로",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-21T02:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "프로야구 kt 위즈, 사인 앤드 트레이드로 포수·외야수 전력 보강",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-12-21T03:52:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044779"
-    },
-    {
-     "title": "배정대, 3년 최대 14억에 '사인 앤 트레이드' 두산행…kt는 김기연+천현...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-21T03:20:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/079/0004222352"
-    },
-    {
-     "title": "프로야구 두산, FA 배정대 사인 앤드 트레이드로 영입",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-21T03:10:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/023/0004016612"
-    }
-   ]
-  },
-  {
-   "keyword": "베트남",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-21T02:44:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "원자력연, 베트남에 원전 도입 노하우 전수",
-     "press": "todayenergy.kr",
-     "publishedAt": "2026-12-21T03:58:00.000Z",
-     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307303"
-    },
-    {
-     "title": "베트남, 반려동물 건강 지키는 ‘침술·지압’",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-21T03:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317223?sid=104"
-    },
-    {
-     "title": "이미연 주베트남 대사, 베트남 국회의장 예방…양국 협력 강화 논의",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-21T03:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622260?sid=100"
     }
    ]
   },
@@ -306,10 +208,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 35,
-   "recent20": 3,
+   "articles90": 34,
+   "recent20": 0,
    "press": 11,
-   "firstArticleAt": "2026-12-21T02:47:00.000Z",
+   "firstArticleAt": "2026-12-21T03:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -334,18 +236,89 @@
    ]
   },
   {
+   "keyword": "사인 앤드 트레이드로",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-21T02:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "FA 배정대, kt 떠나 '사인 앤드 트레이드'로 두산행...3년 최대 14억 원",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T04:15:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/052/0002449775"
+    },
+    {
+     "title": "배정대, KT와 14억 FA 계약 후 ‘사인 앤드 트레이드’로 두산행",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-21T04:11:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/469/0000972673"
+    },
+    {
+     "title": "프로야구 kt 위즈, 사인 앤드 트레이드로 포수·외야수 전력 보강",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-21T03:52:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044779"
+    }
+   ]
+  },
+  {
+   "keyword": "베트남",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-21T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "원자력연, 베트남에 원전 도입 노하우 전수",
+     "press": "todayenergy.kr",
+     "publishedAt": "2026-12-21T03:58:00.000Z",
+     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307303"
+    },
+    {
+     "title": "베트남, 반려동물 건강 지키는 ‘침술·지압’",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-21T03:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012317223?sid=104"
+    },
+    {
+     "title": "이미연 주베트남 대사, 베트남 국회의장 예방…양국 협력 강화 논의",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-21T03:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622260?sid=100"
+    }
+   ]
+  },
+  {
    "keyword": "전국법관대표회의 임시회의",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2026-12-21T02:44:00.000Z",
+   "articles90": 17,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-21T02:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "전국법관대표회의 임시회의 시작…대법원 상황은?",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T03:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016511363?sid=102"
+    },
     {
      "title": "전국법관대표회의 임시회의 개의…대법 상황은?",
      "press": "yna.co.kr",
@@ -357,51 +330,45 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-21T03:50:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016511364?sid=102"
-    },
-    {
-     "title": "사법부 집단반발 ‘분수령’…법관대표회의 임시회의 열려, 曺 탄핵소추...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-21T03:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710804?sid=102"
     }
    ]
   },
   {
-   "keyword": "대학들 학생총회",
+   "keyword": "주한미군 철수 감축 논의 없어",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 3,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-21T02:51:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-21T02:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한양대 모레 학생총회...서강대·이화여대도 총회 소집 박차",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T03:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449763?sid=102"
+     "title": "트럼프 압박에도 \"주한미군 감축·철수 논의는 없어\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-21T04:12:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547792"
     },
     {
-     "title": "전국으로 번지는 학생총회‥\"23일 국회로 행진\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-21T03:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543444?sid=102"
+     "title": "국방부 \"주한미군 철수·감축 논의 없어\"··· 방위비는 외교부 소관",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-12-21T03:02:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=565278"
     },
     {
-     "title": "“정치인은 사양합니다”… 학생총회 개인피켓 등 금지",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-21T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841490?sid=102"
+     "title": "軍, 트럼프 '주한미군 감축' 돌발 발언에 \"美와 논의된 바 없어\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T02:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014396338?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1065,
+  "flagged": 1064,
   "matched": 485,
   "avgLeadMin": 775,
   "recent": [
