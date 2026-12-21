@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-20T23:57:05.117Z",
+ "builtAt": "2026-12-21T00:07:08.348Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,68 +11,68 @@
  "measured": 26,
  "candidates": [
   {
-   "keyword": "인사하는 이재명 대통령",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 53,
-   "recent20": 11,
-   "press": 39,
-   "firstArticleAt": "2026-12-20T22:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국힘 당진당협, 대법원장 탄핵 기각·이재명 대통령 재판 재개 촉구",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-20T23:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009355672?sid=102"
-    },
-    {
-     "title": "李대통령 지지율 최초로 '20%대' 추락...국힘, 與에 13% 앞서",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-20T23:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001276894?sid=100"
-    },
-    {
-     "title": "[리얼미터] '4주 연속↓' 李대통령 지지율 \"첫 20%대 진입\"...국힘 44.7%·...",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-20T23:52:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231449"
-    }
-   ]
-  },
-  {
    "keyword": "내년 1분기 전기요금 동결",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 45,
-   "recent20": 14,
-   "press": 38,
+   "articles90": 50,
+   "recent20": 12,
+   "press": 42,
    "firstArticleAt": "2026-12-20T23:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 내년 1분기 전기요금 동결…연료비 조정단가 '＋5원' 유지",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-20T23:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000137555?sid=101"
+     "title": "“전기 요금 인상 없다” 내년 1분기 동결",
+     "press": "magazine.hankyung.com",
+     "publishedAt": "2026-12-21T00:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/050/0000114733?sid=101"
     },
     {
-     "title": "한전, 내년 1분기 전기요금 동결",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-20T23:53:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095541"
+     "title": "물가에 또 막힌 전기요금 … 한전 210조 부채 해법은 안갯속",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-21T00:04:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150046.html"
     },
     {
-     "title": "내년 1분기 전기요금 동결…연료비 상승에도 kWh당 5원 유지(상보)",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-20T23:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858876?sid=101"
+     "title": "내년 1분기 전기요금 동결…실적연료비 전분기 대비 7.6%↑",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-21T00:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000563567?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "인사하는 이재명 대통령",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 49,
+   "recent20": 12,
+   "press": 41,
+   "firstArticleAt": "2026-12-20T22:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "李대통령 지지율 29.3%…취임 후 첫 20%대 진입[리얼미터]",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-21T00:04:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612210021?mtm_campaign=naver"
+    },
+    {
+     "title": "李대통령 지지율 '30%선 붕괴'···호남마저 14.2%p 급락",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-21T00:04:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157696"
+    },
+    {
+     "title": "리얼미터 \"이 대통령 국정 지지율 29.3%…호남서도 급락\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T00:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938293?sid=100"
     }
    ]
   },
@@ -82,12 +82,18 @@
     "signal.bz"
    ],
    "articles90": 18,
-   "recent20": 1,
+   "recent20": 2,
    "press": 18,
-   "firstArticleAt": "2026-12-20T22:34:00.000Z",
+   "firstArticleAt": "2026-12-20T22:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "중국의 첨단 AI칩 접근 차단 법안 미 상원 통과…한국도 영향권?",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T00:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411961?sid=104"
+    },
     {
      "title": "美 반도체 수출통제 강화…코스피 연말 랠리 변수",
      "press": "kbmaeil.com",
@@ -99,89 +105,179 @@
      "press": "inews24.com",
      "publishedAt": "2026-12-20T23:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/031/0001085604?sid=104"
-    },
-    {
-     "title": "美 상원, 對중국 AI 반도체 수출통제 강화법 통과…21일 하원 표결 예상",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-20T23:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396583?sid=104"
     }
    ]
   },
   {
-   "keyword": "국방수권법 연내 처리 무산",
+   "keyword": "SK바이오사이언스 RSV 임상 승인",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 17,
+   "recent20": 12,
+   "press": 17,
+   "firstArticleAt": "2026-12-20T23:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "SK바이오사이언스, RSV 예방항체 임상 1b상 승인",
+     "press": "fetv.co.kr",
+     "publishedAt": "2026-12-21T00:06:00.000Z",
+     "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315701"
+    },
+    {
+     "title": "SK바이오사이언스, 영아 RSV 예방항체 남아공 임상 1b상 승인",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-21T00:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004694893?sid=101"
+    },
+    {
+     "title": "[바이오스냅] SK바이오사이언스, 남아공서 RSV 예방항체 임상",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T00:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016510491?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "선택적 모병제 당정 추진",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 35,
+   "recent20": 9,
+   "press": 14,
+   "firstArticleAt": "2026-12-20T23:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "당정 \"'선택적 모병제' 시행…기술집약 부사관 확대\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-21T00:06:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033289"
+    },
+    {
+     "title": "당정, ‘선택적 모병제’ 도입 앞두고 ‘기술집약 부사관 지원책’ 논의",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-21T00:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005780466?sid=100"
+    },
+    {
+     "title": "「M포토」 강신철 장관, ‘선택적모병제’ 추진 관련 당정협의회서 발언",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-21T00:04:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74649"
+    }
+   ]
+  },
+  {
+   "keyword": "신의 구슬",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-20T22:28:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-20T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "미 국방수권법 65년 만에 연내 처리 사실상 무산…주한미군 감축 견제·...",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-20T23:50:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008456"
+     "title": "'신의구슬' 백결, 의식 불명 위기",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-21T00:02:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305674"
     },
     {
-     "title": "美 국방수권법 65년 만에 연내 처리 무산…주한미군 감축 견제 공백",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-20T23:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428454?sid=101"
+     "title": "'신의 구슬' 윤균상, 수현 향한 집착 \"곁에서 숨만 쉬고 있어\"...시청률...",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-20T23:33:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021824"
     },
     {
-     "title": "미국 국방수권법 65년 만에 연내 처리 무산",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-20T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983529?sid=104"
+     "title": "'신의 구슬' 수현, 안보현 생존 알았다",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-20T23:30:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305652"
     }
    ]
   },
   {
-   "keyword": "李대통령 페루 귀국",
+   "keyword": "李대통령 서울 귀국",
    "sources": [
     "nate"
    ],
-   "articles90": 14,
+   "articles90": 8,
    "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-20T22:28:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-20T22:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李, 순방 귀국 행사에 한준호 불참…‘대참’ 행안차관 90도 인사",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-20T23:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574011?sid=100"
-    },
-    {
-     "title": "李대통령 지지율 4주째 하락해 29.3%…호남도 돌아섰다",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-20T23:28:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221081916973"
+     "title": "李대통령 지지율 '30%선 붕괴'···호남마저 14.2%p 급락",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-21T00:04:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157696"
     },
     {
      "title": "李대통령 G20·페루·한미 정상회담 마치고 귀국…한준호 영접 불참",
      "press": "fnnews.com",
      "publishedAt": "2026-12-20T23:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005622057?sid=100"
+    },
+    {
+     "title": "李대통령 지지율 4주째 하락해 29.3%…호남도 돌아섰다",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-20T23:28:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221081916973"
+    }
+   ]
+  },
+  {
+   "keyword": "뉴스",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 7,
+   "press": 6,
+   "firstArticleAt": "2026-12-20T23:56:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "양천구민 선정 올해 10대 뉴스 1위는 '서남선·강북횡단선 재추진'",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-21T00:06:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787875"
+    },
+    {
+     "title": "서초구민 선정 '2026 서초 10대 뉴스'…1위는 28만 명 찾은 서리풀뮤직페...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-21T00:04:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787880"
+    },
+    {
+     "title": "구미시, 시민이 뽑은 2026년 10대 뉴스 발표···라면축제·기업투자 주...",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-21T00:02:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=759967"
     }
    ]
   },
   {
    "keyword": "김민수 3호골 레인저스 승리",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-20T22:30:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-20T22:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -206,68 +302,98 @@
    ]
   },
   {
-   "keyword": "신의 구슬",
+   "keyword": "노동당 전원회의 협의",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-20T23:00:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-20T22:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'신의 구슬' 윤균상, 수현 향한 집착 \"곁에서 숨만 쉬고 있어\"...시청률...",
-     "press": "ize.co.kr",
-     "publishedAt": "2026-12-20T23:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/465/0000021824"
+     "title": "北, 전원회의 3일차 분과별 협의‥\"결정서 초안 최종 심의\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T00:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543397?sid=100"
     },
     {
-     "title": "'신의 구슬' 수현, 안보현 생존 알았다",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-20T23:30:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305652"
+     "title": "북한 노동당 전원회의 사흘째…내년도 정책 방향 최종 조율",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-20T23:28:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095526"
     },
     {
-     "title": "'신의 구슬' 수현, 안보현 생존 사실 알았다… 윤균상의 숨겨진 계략 드...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-20T23:26:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459099"
+     "title": "북한 \"어제 노동당 전원회의 3일차 회의…오늘 결정서 초안 최종 심의\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-20T23:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938280?sid=100"
     }
    ]
   },
   {
-   "keyword": "뉴스",
+   "keyword": "백지영 정석원 결혼 유산 아픔",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 7,
-   "press": 6,
-   "firstArticleAt": "2026-12-20T23:42:00.000Z",
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-20T22:54:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "[포토뉴스] 배움공동체 티토, 어린이집 교직원 화합 볼링대회 개최",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-20T23:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001239334?sid=102"
+     "title": "백지영, 9살 연하 정석원과 결혼 서두른 이유 \"혼전 임신과 유산 아픔, ...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-20T23:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331823"
     },
     {
-     "title": "\"중국 정부가 대선 개입\"...'기밀' 언급한 트럼프 [자막뉴스]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-20T23:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449634?sid=104"
+     "title": "9세 연하 남편과 '혼전 임신'… 유산 아픔까지 전부 고백한 연예인",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-20T23:32:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1184908"
     },
     {
-     "title": "공공기관 지방 이전과 엔비디아 AI칩 수출통제까지 이시각 주요뉴스",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-20T23:52:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450541"
+     "title": "백지영, 정석원과 결혼 전 임신 고백…“유산 아픔 겪어”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-20T23:15:00.000Z",
+     "link": "https://m.entertain.naver.com/article/022/0004184570"
+    }
+   ]
+  },
+  {
+   "keyword": "자영업",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-20T23:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대출 0.6% 늘었는데 연체액 45% 폭증 … 무너지는 대한민국 자영업",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-20T23:44:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150042.html"
+    },
+    {
+     "title": "[경제 시그널] 반도체 호황에도 민생은 한파…소비 위축·자영업 연체 급...",
+     "press": "moneystorm.kr",
+     "publishedAt": "2026-12-20T23:40:00.000Z",
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9821"
+    },
+    {
+     "title": "5대 은행 자영업자 대출 연체액 45% 급증…2조3000억원 육박",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-20T23:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016565?sid=101"
     }
    ]
   },
@@ -277,7 +403,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-20T23:04:00.000Z",
    "exclusive": false,
@@ -302,110 +428,20 @@
      "link": "https://n.news.naver.com/mnews/article/277/0005858815?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "자영업",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-20T23:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[경제 시그널] 반도체 호황에도 민생은 한파…소비 위축·자영업 연체 급...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-20T23:40:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9821"
-    },
-    {
-     "title": "5대 은행 자영업자 대출 연체액 45% 급증…2조3000억원 육박",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-20T23:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016565?sid=101"
-    },
-    {
-     "title": "고금리·경기 침체에 벼랑 끝 자영업…대출 연체액 45% 급증",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-20T23:07:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095521"
-    }
-   ]
-  },
-  {
-   "keyword": "스테파니와 23살 연상 남친 러브스토리",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-20T22:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "스테파니, 23살 연상 남친과 파격 러브스토리 “사귀기 전 이미 4개월 동...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-20T23:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/022/0004184568"
-    },
-    {
-     "title": "미우새, 스테파니♥남친 브래디 앤더슨",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-20T22:54:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612210063"
-    },
-    {
-     "title": "스테파니, 23살 연상 美 남친과 동거…러브스토리 공개",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-20T22:33:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000764235"
-    }
-   ]
-  },
-  {
-   "keyword": "북한, 당 전원회의 3일차",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-20T23:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "북한 노동당 전원회의 사흘째…내년도 정책 방향 최종 조율",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-20T23:28:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095526"
-    },
-    {
-     "title": "북한 \"어제 노동당 전원회의 3일차 회의…오늘 결정서 초안 최종 심의\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-20T23:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938280?sid=100"
-    },
-    {
-     "title": "북한 전원회의 3일차 분과별 협의…“오늘 결정서 초안 최종 심의”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-20T23:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317001?sid=100"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1053,
+  "flagged": 1057,
   "matched": 486,
-  "avgLeadMin": 816,
+  "avgLeadMin": 822,
   "recent": [
+   {
+    "keyword": "드라마",
+    "hitKeyword": "송혜교 드라마 베드신",
+    "hitAt": "2026-12-21T09:00:00+09:00",
+    "leadMin": 4459
+   },
    {
     "keyword": "자산",
     "hitKeyword": "교수 50억 자산 형성",
@@ -459,12 +495,6 @@
     "hitKeyword": "맨유 아스널전 패배",
     "hitAt": "2026-12-21T06:00:00+09:00",
     "leadMin": 145
-   },
-   {
-    "keyword": "남경주 논란 송승환 유튜브 종영",
-    "hitKeyword": "리센느 유튜브 휴방",
-    "hitAt": "2026-12-20T23:00:00+09:00",
-    "leadMin": 3496
    }
   ]
  }
