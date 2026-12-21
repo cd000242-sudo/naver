@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T14:22:59.908Z",
+ "builtAt": "2026-12-21T14:33:03.465Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,32 +13,33 @@
   {
    "keyword": "중앙대 학생총회 소집",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 25,
-   "recent20": 9,
-   "press": 20,
-   "firstArticleAt": "2026-12-21T12:53:00.000Z",
+   "articles90": 28,
+   "recent20": 14,
+   "press": 23,
+   "firstArticleAt": "2026-12-21T13:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "중앙대 ‘대법원장 탄핵 규탄’ 가결…부산대 총회 개회, 연세대도 집결",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-21T14:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016700?sid=102"
+     "title": "대법원장 탄핵에 나온 ‘대통령의 후배들’…중앙대, 2800명 모였다",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-21T14:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003710993?sid=102"
     },
     {
-     "title": "[포토] 개의 정족수 채운 중앙대 학생총회",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-21T14:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892618?sid=102"
+     "title": "[속보] ‘이 대통령 모교’ 중앙대 학생총회도 ‘조희대 탄핵 규탄’ 90...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-21T14:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002837923?sid=102"
     },
     {
-     "title": "'李 모교' 중앙대, 13년 만에 학생총회서 '조희대 탄핵 규탄' 결의안 가...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T14:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009357742?sid=102"
+     "title": "중앙대 '曺 탄핵 규탄' 결의안 가결…2803명 중 2521명 찬성",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-21T14:26:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907603"
     }
    ]
   },
@@ -47,13 +48,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 20,
-   "recent20": 1,
-   "press": 20,
-   "firstArticleAt": "2026-12-21T13:00:00.000Z",
+   "articles90": 19,
+   "recent20": 2,
+   "press": 19,
+   "firstArticleAt": "2026-12-21T13:04:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "李 대통령, 김규하 합참의장 임명안 재가",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T14:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938586?sid=100"
+    },
     {
      "title": "李대통령, 김규하 합참의장 임명안 재가…지명 21일 만",
      "press": "newsworks.co.kr",
@@ -65,24 +72,18 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-21T13:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001412154?sid=100"
-    },
-    {
-     "title": "李대통령, 김규하 합참의장 임명안 재가",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-21T13:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000196214?sid=100"
     }
    ]
   },
   {
-   "keyword": "최민희 당원권 2년 정지 확정",
+   "keyword": "최민희 당원권 정지 2년",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 10,
+   "articles90": 7,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-21T12:53:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-21T13:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -111,10 +112,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-21T13:03:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-21T13:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,44 +140,12 @@
    ]
   },
   {
-   "keyword": "정청래 가처분 신청",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-21T12:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "최민희 \"'김민석 민주당'이 내쳐\"…정청래 \"崔 2년이면 金 20년\"(종합2보...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T13:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016512629?sid=100"
-    },
-    {
-     "title": "정청래, 최민희 징계 확정에 \"가처분 신청…비대위 불가능\"(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T13:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009357728?sid=100"
-    },
-    {
-     "title": "최민희 '당원권 정지 2년' 확정…정청래 \"서류 받는 즉시 가처분 신청\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-21T13:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005368283?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "박군, 한영 위해 시술 중단",
    "sources": [
     "nate"
    ],
    "articles90": 5,
-   "recent20": 2,
+   "recent20": 0,
    "press": 5,
    "firstArticleAt": "2026-12-21T13:06:00.000Z",
    "exclusive": false,
@@ -203,12 +172,44 @@
    ]
   },
   {
-   "keyword": "내년 선택적 모병제 시행",
+   "keyword": "정청래 가처분 신청",
    "sources": [
-    "signal.bz"
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-21T13:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "최민희 \"'김민석 민주당'이 내쳐\"…정청래 \"崔 2년이면 金 20년\"(종합2보...",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T13:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512629?sid=100"
+    },
+    {
+     "title": "정청래, 최민희 징계 확정에 \"가처분 신청…비대위 불가능\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T13:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357728?sid=100"
+    },
+    {
+     "title": "최민희 '당원권 정지 2년' 확정…정청래 \"서류 받는 즉시 가처분 신청\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-21T13:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005368283?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "선택적 모병제",
+   "sources": [
+    "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-21T13:39:00.000Z",
    "exclusive": false,
@@ -233,13 +234,45 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002450049?sid=100"
     }
    ]
+  },
+  {
+   "keyword": "고흥 오리농장 AI 항원 검출",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T13:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "고흥 오리농장서 'H5형 AI' 항원 검출‥2만 6천여 마리 살처분",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T13:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543569?sid=102"
+    },
+    {
+     "title": "고흥 오리농장서 H5형 조류인플루엔자(AI) 검출…2만6000여 마리 살처분",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-21T13:36:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97217"
+    },
+    {
+     "title": "고흥 육용오리 농장서 H5형 AI 항원 검출…2만6000여 마리 살처분·긴급...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-21T13:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622655?sid=102"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1099,
-  "matched": 471,
-  "avgLeadMin": 756,
+  "flagged": 1098,
+  "matched": 469,
+  "avgLeadMin": 749,
   "recent": [
    {
     "keyword": "신한은행 단독 선두 탈환",
