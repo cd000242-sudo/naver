@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T22:56:27.127Z",
+ "builtAt": "2026-12-21T23:06:30.637Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,117 +8,122 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "연세대 규탄 결의안 통과",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 59,
-   "recent20": 12,
-   "press": 48,
-   "firstArticleAt": "2026-12-21T21:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "연세대 학생총회서 '대법원장 탄핵 규탄' 결의안 가결…찬성률 97.6%",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T22:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003169022?sid=102"
-    },
-    {
-     "title": "연세대·부산대도 압도적 '탄핵 규탄' 가결…오늘 서울대 등 전국 릴레...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-21T22:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658877?sid=102"
-    },
-    {
-     "title": "연대 학생총회, 조희대 탄핵소추 규탄 결의‥밤새 난상토론",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-21T22:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543621?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "뉴욕증시 나흘 상승",
+   "keyword": "연세대 대법원장 탄핵 규탄",
    "sources": [
     "nate"
    ],
-   "articles90": 34,
-   "recent20": 4,
-   "press": 32,
-   "firstArticleAt": "2026-12-21T21:32:00.000Z",
+   "articles90": 77,
+   "recent20": 7,
+   "press": 53,
+   "firstArticleAt": "2026-12-21T21:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[3분증시] 뉴욕증시, 기술주 강세에 나흘 연속 상승…반도체주는 하락",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T22:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938642?sid=101"
+     "title": "'대법원장 탄핵 소추 논의' 연세대 학생총회 입장 기다리는 학생들",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T22:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009358003?sid=102"
     },
     {
-     "title": "[글로벌 마켓시황] 3대 지수 4거래일 연속 상승…빅테크 강세 힘입어",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-21T22:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412204?sid=101"
+     "title": "연세대도 '대법원장 탄핵 규탄' 결의...내일 총궐기",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T22:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450142?sid=102"
     },
     {
-     "title": "[마켓무버]뉴욕증시, 산타랠리 기대에 나흘째 상승…대중 수출 규제에 ...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-21T22:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428996?sid=101"
+     "title": "중앙대 '탄핵 규탄 가결'에 이언주 \"당론 반대 못 한 것 부끄러워\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-21T22:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983689?sid=100"
     }
    ]
   },
   {
-   "keyword": "김정은 핵무력 강화",
+   "keyword": "김정은 핵무력 강화 견지",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 5,
-   "press": 26,
-   "firstArticleAt": "2026-12-21T21:27:00.000Z",
+   "articles90": 25,
+   "recent20": 6,
+   "press": 24,
+   "firstArticleAt": "2026-12-21T21:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은 \"국가 핵태세 강화 추가 조치 취했다\"... 신형무기 갖춘 새 부대...",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-21T22:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540328?sid=104"
+     "title": "김정은 “핵무력 강화노선 견지…일방적 현상변경시도 용납 안해”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-21T23:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012317803?sid=100"
     },
     {
-     "title": "김정은, 비핵화 요구에 되레 \"핵무력 강화 관철\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-21T22:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972859?sid=100"
+     "title": "北김정은 “핵무력 강화노선 견지하고 관철…일방적 현상변경시도 용납...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-21T23:02:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612220012?mtm_campaign=naver"
     },
     {
-     "title": "김정은 “핵무력 강화노선 견지”, 군사력 최종 목표치 접근에도 핵태세...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-21T22:40:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1185205"
+     "title": "김정은 \"핵무력 강화는 불변의 노선\"…핵보유국 지위 고수 재확인",
+     "press": "ngonews.kr",
+     "publishedAt": "2026-12-21T23:00:00.000Z",
+     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246717"
+    }
+   ]
+  },
+  {
+   "keyword": "미 의회 반도체 수출통제",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 25,
+   "recent20": 6,
+   "press": 20,
+   "firstArticleAt": "2026-12-21T21:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미 하원 만장일치로 대중국 반도체 수출 제한법 통과",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014398223?sid=104"
+    },
+    {
+     "title": "대중국 반도체 수출통제 옥죄는 美…반도체지수 '약세'[뉴스새벽배송]",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-21T23:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006429004?sid=101"
+    },
+    {
+     "title": "[속보] 美 하원, 대중 첨단 AI칩 수출통제법 만장일치 가결",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-21T23:00:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612220746554340311"
     }
    ]
   },
   {
    "keyword": "sk하이닉스",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 8,
+   "articles90": 11,
+   "recent20": 1,
+   "press": 9,
    "firstArticleAt": "2026-12-21T21:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "삼성전자, 내년 HBM 왕좌 탈환?⋯점유율 40%로 SK하이닉스 추월 전망",
+     "press": "autodaily.co.kr",
+     "publishedAt": "2026-12-21T23:04:00.000Z",
+     "link": "https://www.autodaily.co.kr/news/articleView.html?idxno=603178"
+    },
     {
      "title": "\"삼성전자, 내년 HBM 시장 1위 전망…SK하이닉스 앞지른다\"",
      "press": "edaily.co.kr",
@@ -130,24 +135,146 @@
      "press": "popcornnews.net",
      "publishedAt": "2026-12-21T22:44:00.000Z",
      "link": "http://www.popcornnews.net/news/articleView.html?idxno=145015"
-    },
-    {
-     "title": "\"삼성전자, 내년 HBM 점유율 40%…SK하이닉스 추월 전망\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-21T22:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005368331?sid=101"
     }
    ]
   },
   {
-   "keyword": "생산자물가 0.4% 하락",
+   "keyword": "동지 팥죽",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-21T21:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[12월의 절기] 밤이 가장 긴 날, 동지(冬至)",
+     "press": "queen.co.kr",
+     "publishedAt": "2026-12-21T23:00:00.000Z",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=466325"
+    },
+    {
+     "title": "부산 구포 진여원, 전통시장 찾아 자비의 동지팥죽 나눔",
+     "press": "beopbo.com",
+     "publishedAt": "2026-12-21T22:58:00.000Z",
+     "link": "https://www.beopbo.com/news/articleView.html?idxno=339819"
+    },
+    {
+     "title": "동지 팥죽 먹는 시간은? 의미와 레시피",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-21T22:54:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612220050"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 무연탄 관세",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-21T22:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "트럼프, 수입 무연탄에 100% 관세…한국산은 15% 상한",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-21T22:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574311?sid=104"
+    },
+    {
+     "title": "트럼프 “무연탄 수입에 100% 관세 부과…”한국은 관세율 15% 유지",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-21T22:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000164579?sid=104"
+    },
+    {
+     "title": "트럼프, 무연탄 수입에 100% 관세 부과…한국은 15%",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T22:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014398198?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "리센느와 무대 취소",
    "sources": [
     "nate"
    ],
    "articles90": 7,
    "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-21T21:34:00.000Z",
+   "firstArticleAt": "2026-12-21T21:40:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“딸이 악플에 노출 맞지 않다고 판단”…리센느와 특별무대 취소한 이...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-21T23:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005780998?sid=103"
+    },
+    {
+     "title": "“이지혜 딸이 왜 나와?”…리센느 합동무대 ‘연예인 특혜’ 논란에 결...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-21T22:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002740090?sid=103"
+    },
+    {
+     "title": "이지혜, 딸 태리 '연예대상' 무대 결국 취소…\"특혜 인정?\"vs\"억까\" [엑's...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-21T22:45:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002091920"
+    }
+   ]
+  },
+  {
+   "keyword": "북한 노동당 전원회의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-21T21:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김정은, 연말 전원회의서 핵무력 강화 재확인…대남·대미 언급 미공개",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-21T22:58:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095968"
+    },
+    {
+     "title": "김정은 \"핵무력 강화 노선 견지\"…북 전원회의 마무리",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-21T22:40:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325001&inflow=N"
+    },
+    {
+     "title": "북한, 노동당 전원회의 확대회의 진행",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T22:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512833?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "11월 생산자물가 하락",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-21T22:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -158,87 +285,22 @@
      "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308050"
     },
     {
-     "title": "[오늘의 이슈] 정부 내년 성장률 전망, 4%대로 올릴까",
-     "press": "newskr.kr",
-     "publishedAt": "2026-12-21T22:44:00.000Z",
-     "link": "http://www.newskr.kr/news/articleView.html?idxno=109117"
-    },
-    {
      "title": "4개월 만에 하락 전환한 생산자물가…11월 0.4% 내려",
      "press": "jemin.com",
      "publishedAt": "2026-12-21T22:34:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=854139"
-    }
-   ]
-  },
-  {
-   "keyword": "동지 팥죽",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-21T21:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "동지 팥죽 먹는 시간은? 의미와 레시피",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-21T22:54:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612220050"
     },
     {
-     "title": "26년 동지 날짜·동지 뜻은? 팥죽 의미부터 동짓날 하면 안되는 행동·음...",
-     "press": "christiantoday.co.kr",
-     "publishedAt": "2026-12-21T22:44:00.000Z",
-     "link": "https://www.christiantoday.co.kr/news/379498"
-    },
-    {
-     "title": "가장 긴 밤 동지, 스님이 건넨 한마디 \"어둔 기운 싹 몰아내십시오\"",
-     "press": "netongs.com",
-     "publishedAt": "2026-12-21T22:42:00.000Z",
-     "link": "http://www.netongs.com/news/articleView.html?idxno=337117"
-    }
-   ]
-  },
-  {
-   "keyword": "젠슨 황, 더 나은 리더 되겠다",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T22:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "젠슨황, 연말서한서 “더 나은 리더 되겠다…쉼 없이 일하며 ‘올인’할...",
+     "title": "생산자물가 4개월 만에 하락 전환…전월 대비 0.4%↓",
      "press": "dt.co.kr",
-     "publishedAt": "2026-12-21T22:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003065685?sid=104"
-    },
-    {
-     "title": "'불륜 파문' 젠슨 황, 또 직원들에 고개 숙였다…\"더 나은 리더 되겠다...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T22:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003169016?sid=104"
-    },
-    {
-     "title": "젠슨 황, 전직원 연말 서한에 “잘못 깊이 후회”",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-21T22:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000371522?sid=104"
+     "publishedAt": "2026-12-21T22:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003065683?sid=101"
     }
    ]
   },
   {
    "keyword": "엔비디아 주가",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 4,
@@ -267,110 +329,50 @@
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638193"
     }
    ]
-  },
-  {
-   "keyword": "노동당 전원회의 진행",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T21:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김정은 \"핵무력 강화 노선 견지\"…북 전원회의 마무리",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-21T22:40:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325001&inflow=N"
-    },
-    {
-     "title": "북한, 노동당 전원회의 확대회의 진행",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T22:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016512832?sid=100"
-    },
-    {
-     "title": "北 김정은, '연말 전원회의'서 \"대외정책 변화 없다\" 선언",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T21:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009357940?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "허경환 결혼 임신 발표",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T21:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'비연예인♥' 허경환, 결혼·혼전임신 발표 한 달 전…조심스레 밝힌 '이...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-21T22:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001412580"
-    },
-    {
-     "title": "[잇슈 컬처] 허경환, 결혼·2세 소식 깜짝 발표",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-21T22:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317778?sid=103"
-    },
-    {
-     "title": "\"새 생명 먼저 찾아와\"…양지원→이유진→허경환, '혼전임신' 겹경사 릴...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-21T22:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001412578"
-    }
-   ]
-  },
-  {
-   "keyword": "신동엽 아내 이소라 방송 몰래 보다 TV 끄더라",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T21:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"허겁지겁 TV 끄더라\"…선혜윤, 신동엽 전 연인 '이소라 방송' 몰래 보다...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-21T22:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004135000"
-    },
-    {
-     "title": "신동엽 아내, 몰래 이소라 방송 보다가 딱 걸렸다…\"재밌는 건 같이 보...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-21T21:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000789952"
-    },
-    {
-     "title": "신동엽 \"♥아내, 전 연인 이소라 프로 몰래 보다 들켜…황급히 TV 끄더라...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-21T21:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004477125"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1111,
-  "matched": 463,
-  "avgLeadMin": 723,
+  "flagged": 1112,
+  "matched": 468,
+  "avgLeadMin": 715,
   "recent": [
+   {
+    "keyword": "허경환 결혼·임신 발표",
+    "hitKeyword": "허경환 결혼 임신 발표",
+    "hitAt": "2026-12-22T08:00:00+09:00",
+    "leadMin": 114
+   },
+   {
+    "keyword": "허경환 결혼·2세 소식",
+    "hitKeyword": "허경환 결혼 임신 발표",
+    "hitAt": "2026-12-22T08:00:00+09:00",
+    "leadMin": 94
+   },
+   {
+    "keyword": "허경환 결혼 임신 발표",
+    "hitKeyword": "허경환 결혼 임신 발표",
+    "hitAt": "2026-12-22T08:00:00+09:00",
+    "leadMin": 64
+   },
+   {
+    "keyword": "뉴욕증시 나흘 상승",
+    "hitKeyword": "뉴욕증시 나흘 연속 상승",
+    "hitAt": "2026-12-22T08:00:00+09:00",
+    "leadMin": 34
+   },
+   {
+    "keyword": "허경환 결혼·임신 축하",
+    "hitKeyword": "허경환 결혼 임신 발표",
+    "hitAt": "2026-12-22T08:00:00+09:00",
+    "leadMin": 34
+   },
+   {
+    "keyword": "허경환 결혼 혼전임신",
+    "hitKeyword": "허경환 결혼 임신 발표",
+    "hitAt": "2026-12-22T08:00:00+09:00",
+    "leadMin": 24
+   },
    {
     "keyword": "한국",
     "hitKeyword": "한국 핵잠 도입 전망",
@@ -394,42 +396,6 @@
     "hitKeyword": "이찬원 상속전야 출연",
     "hitAt": "2026-12-22T07:00:00+09:00",
     "leadMin": 930
-   },
-   {
-    "keyword": "네타냐후 이란 공습 준비 주장",
-    "hitKeyword": "네타냐후 공습 취소 주장",
-    "hitAt": "2026-12-22T07:00:00+09:00",
-    "leadMin": 24
-   },
-   {
-    "keyword": "유재석",
-    "hitKeyword": "유재석 반찬가게 선행",
-    "hitAt": "2026-12-22T07:00:00+09:00",
-    "leadMin": 14
-   },
-   {
-    "keyword": "동지 팥죽 새알심",
-    "hitKeyword": "동지 팥죽 효능",
-    "hitAt": "2026-12-22T06:30:00+09:00",
-    "leadMin": 840
-   },
-   {
-    "keyword": "중국 미 반도체 수출통제 반발",
-    "hitKeyword": "미 상원 반도체 통제법 통과",
-    "hitAt": "2026-12-22T06:30:00+09:00",
-    "leadMin": 679
-   },
-   {
-    "keyword": "미 상원 반도체 수출통제법 통과",
-    "hitKeyword": "미 상원 반도체 통제법 통과",
-    "hitAt": "2026-12-22T06:30:00+09:00",
-    "leadMin": 467
-   },
-   {
-    "keyword": "유럽 해킹 현금 권고",
-    "hitKeyword": "유럽 은행 세무당국 해킹",
-    "hitAt": "2026-12-22T06:30:00+09:00",
-    "leadMin": 447
    }
   ]
  }
