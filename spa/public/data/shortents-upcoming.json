@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T09:51:06.463Z",
+ "builtAt": "2026-12-21T10:01:10.201Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,174 +15,83 @@
    "sources": [
     "google"
    ],
-   "articles90": 72,
-   "recent20": 35,
-   "press": 54,
-   "firstArticleAt": "2026-12-21T08:26:00.000Z",
+   "articles90": 83,
+   "recent20": 29,
+   "press": 60,
+   "firstArticleAt": "2026-12-21T08:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "최민희 '당원권 2년 정지' 확정. 정청래 강력 반발",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-21T09:48:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240516"
+     "title": "최민희 '당원권 정지 2년' 확정…최고위원 상실, 차기 총선 출마 무산 위...",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-21T10:00:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318248"
     },
     {
-     "title": "최민희 당원권 정지 2년 확정…민주당 윤리심판원, 재심 기각",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-21T09:48:00.000Z",
-     "link": "https://www.viva100.com/article/20261221501273"
+     "title": "[속보] 친청계, 최민희 재심 기각에 \"부당하고 과도, 수용 못해\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-21T09:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622634?sid=100"
     },
     {
-     "title": "민주당 윤리심판원, '최민희 재심' 기각…당원권 정지 2년 확정",
-     "press": "mediaus.co.kr",
-     "publishedAt": "2026-12-21T09:48:00.000Z",
-     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319718"
-    }
-   ]
-  },
-  {
-   "keyword": "헌재 탄핵 논의",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 64,
-   "recent20": 9,
-   "press": 45,
-   "firstArticleAt": "2026-12-21T08:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "헌재 \"조희대 탄핵 소추권 남용, 재판관 기피·회피 전반적 논의\"(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T09:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009357592?sid=102"
-    },
-    {
-     "title": "헌재, 조희대 측 '소추권 남용' 논의…제3자 가처분엔 \"인용 전례 없어...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-21T09:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000564038?sid=102"
-    },
-    {
-     "title": "[종합] 헌재, 조희대 측 '탄핵소추권 남용' 주장 논의…재판관 기피·회...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T09:46:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221001163"
-    }
-   ]
-  },
-  {
-   "keyword": "대법원장 탄핵소추",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 37,
-   "recent20": 19,
-   "press": 29,
-   "firstArticleAt": "2026-12-21T09:21:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "수원고법 판사들 \"대법원장 탄핵소추, 사법·재판 독립 위협\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T09:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016512517?sid=102"
-    },
-    {
-     "title": "법관대표회의 \"대법원장 탄핵소추·직무정지 깊은 유감\"…수위 높인 공...",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-21T09:48:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890026"
-    },
-    {
-     "title": "'대법원장 탄핵소추'로 불붙은 대여투쟁 틈에... 세 불리기 바쁜 야권 인...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-21T09:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972811?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "권한대행 법원장 보류",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 20,
-   "recent20": 1,
-   "press": 20,
-   "firstArticleAt": "2026-12-21T08:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "천대엽 권한대행 \"대법 전합 심리·법관 인사 진행...'법원장 인사'는 잠...",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-21T09:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396658?sid=100"
-    },
-    {
-     "title": "대법원장 탄핵소추에 내년 법원장 인사 ‘올스톱’",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-21T09:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005780936?sid=102"
-    },
-    {
-     "title": "대법 \"원장 대행, 전합심리…법원장 인사는 보류\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T09:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938517?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "가수",
-   "sources": [
-    "google"
-   ],
-   "articles90": 19,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-21T08:38:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "방탄소년단·임영웅, 한국갤럽 '2026년 올해를 빛낸 가수' 1위",
+     "title": "[속보]최민희 '징계 가처분 신청'에 \"충격받아 아무 결정할 수 없어\"",
      "press": "newsis.com",
-     "publishedAt": "2026-12-21T09:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014397820"
-    },
-    {
-     "title": "주우재, 제대로 사고쳤다…가수 데뷔하더니→신곡 라이브에 \"목소리 이...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-21T09:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001412539"
-    },
-    {
-     "title": "국세청, 유명 가수 ‘해외 황제사택’·역외 탈세 혐의자 등 46명 세무 ...",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-21T09:40:00.000Z",
-     "link": "https://www.viva100.com/article/20261221501268"
+     "publishedAt": "2026-12-21T09:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014397840?sid=100"
     }
    ]
   },
   {
-   "keyword": "건너던 여학생 우회전",
+   "keyword": "헌재 조희대 탄핵심판 논의",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-21T08:25:00.000Z",
+   "articles90": 58,
+   "recent20": 8,
+   "press": 44,
+   "firstArticleAt": "2026-12-21T08:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "헌재, 조희대 탄핵소추권 남용·효력정지 논의...28일 각하 요구도 논의...",
+     "press": "wikileaks-kr.org",
+     "publishedAt": "2026-12-21T10:00:00.000Z",
+     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196723"
+    },
+    {
+     "title": "헌재, 90분간 회의…\"조희대 답변서 전반 논의\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T09:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938536?sid=102"
+    },
+    {
+     "title": "조희대 심판 전 \"각하\" 요구…132쪽 '답변서' 헌재도 봤다",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-21T09:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000526669?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "횡단보도 우회전 레미콘",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 18,
+   "recent20": 2,
+   "press": 17,
+   "firstArticleAt": "2026-12-21T08:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'우회전 집중단속' 첫날부터...레미콘 치인 10대 참변",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T09:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449984?sid=102"
+    },
     {
      "title": "[속보] “못 봤다”…횡단보도 건너던 여고생, 60대 운전 우회전 트럭에...",
      "press": "dt.co.kr",
@@ -194,76 +103,102 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-21T09:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006428861?sid=102"
-    },
-    {
-     "title": "보행자 신호에 횡단보도 건너던 고교생…우회전 레미콘 트럭에 치여 숨...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168957?sid=102"
     }
    ]
   },
   {
-   "keyword": "대구 레미콘 사고",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-21T08:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "보행신호에 길 건너던 10대…우회전 레미콘에 치여 사망",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-21T09:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428861?sid=102"
-    },
-    {
-     "title": "보행자 신호에 횡단보도 건너던 고교생…우회전 레미콘 트럭에 치여 숨...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168957?sid=102"
-    },
-    {
-     "title": "'우회전 집중단속' 첫날에...레미콘에 치인 10대 '참변'",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T09:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449973?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "3년 복무, 선택적 모병제",
+   "keyword": "권한대행 법원장 인사 보류",
    "sources": [
     "nate"
    ],
-   "articles90": 15,
+   "articles90": 16,
    "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-21T08:28:00.000Z",
+   "press": 16,
+   "firstArticleAt": "2026-12-21T08:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "기술부사관 신설로 ‘선택적 모병제’ 내년 3000명 첫발",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-21T09:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892567?sid=100"
+     "title": "천대엽 권한대행, '曺'직무정지에도 전합 심리한다...인사권은 '보류'",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-21T10:00:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332546"
     },
     {
-     "title": "정부, 내년부터 선택적 모병제 추진…“3년 복무시 최대 1억원 마련”",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-21T09:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003490327?sid=100"
+     "title": "천대엽 권한대행 \"대법 전합 심리·법관 인사 진행...'법원장 인사'는 잠...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-21T09:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396658?sid=100"
     },
     {
-     "title": "내년 하반기 현역병·부사관 '선택적 모병제' 도입",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-21T09:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622566?sid=100"
+     "title": "대법원장 탄핵소추에 내년 법원장 인사 ‘올스톱’",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-21T09:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005780936?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "정하원 미트윌란 이적",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-21T08:33:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'FC서울 17세 유망주' 정하원, 미트윌란 이적 합의…U-17 대표팀 주장 유...",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-21T09:54:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1146309"
+    },
+    {
+     "title": "[오피셜] 새로운 한국 축구 미래 탄생!...2009년생 MF 정하원, FC서울 떠...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-12-21T09:35:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000228511"
+    },
+    {
+     "title": "[오피셜]초대박 '공식발표'! 대한민국 U-17 대표팀 캡틴 정하원…FC서울...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-21T09:07:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/076/0004477059"
+    }
+   ]
+  },
+  {
+   "keyword": "천대엽",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-21T08:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "천대엽 권한대행, '曺'직무정지에도 전합 심리한다...인사권은 '보류'",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-21T10:00:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332546"
+    },
+    {
+     "title": "천대엽 권한대행 \"대법 전합 심리·법관 인사 진행...'법원장 인사'는 잠...",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-21T09:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396658?sid=100"
+    },
+    {
+     "title": "천대엽 권한대행, 전원합의체 심리 진행…법원장 인사는 보류",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-21T09:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168945?sid=102"
     }
    ]
   },
@@ -272,10 +207,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 10,
    "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-21T08:24:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-21T08:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -296,102 +231,6 @@
      "press": "cbci.co.kr",
      "publishedAt": "2026-12-21T09:12:00.000Z",
      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638122"
-    }
-   ]
-  },
-  {
-   "keyword": "졸업 후 학폭 대입 취소",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-21T08:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "고교 졸업해도 학폭 책임 끝까지 묻는다",
-     "press": "dynews.co.kr",
-     "publishedAt": "2026-12-21T09:32:00.000Z",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=879482"
-    },
-    {
-     "title": "학폭 가해자 ‘시간 끌기 꼼수’ 안 통한다",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-21T09:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622585?sid=102"
-    },
-    {
-     "title": "졸업 직전 학폭도 대입에 반영…입학 취소까지 가능",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-21T09:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004695178?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김규선 득녀",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-21T08:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김규선, 결혼 10년 만에 엄마 됐다..수술 후 득녀 \"얼굴 보자마자 고통...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-21T09:40:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005655855"
-    },
-    {
-     "title": "김규선, 결혼 10년 만에 득녀…\"만만치 않은 출산, 얼굴 보자마자 고통...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-21T09:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000499900"
-    },
-    {
-     "title": "김규선, 결혼 10년 차에 득녀…갑작스러운 수술 끝 출산 [★해시태그]",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-21T08:58:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002091701"
-    }
-   ]
-  },
-  {
-   "keyword": "모두의 재정 기념식",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-21T08:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "청주시, 성인지예산 제도 도입 20주년 기념식",
-     "press": "dynews.co.kr",
-     "publishedAt": "2026-12-21T09:32:00.000Z",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=879506"
-    },
-    {
-     "title": "삼성SDS·LG CNS 주목…정부 재정 플랫폼이 여는 AI 사업 기회",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-21T09:30:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516483"
-    },
-    {
-     "title": "'모두의 재정' 개통",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T08:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397739?sid=100"
     }
    ]
   },
@@ -432,13 +271,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-21T08:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이종섭 호주대사 임명 의혹 윤석열…특검, 항소심서 징역 5년 구형",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-21T09:58:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890029"
+    },
     {
      "title": "'이종섭 호주 도피' 尹 \"정치수사\"…특검 2심 징역 5년 구형",
      "press": "edaily.co.kr",
@@ -450,44 +295,102 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-21T09:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009357568?sid=102"
-    },
-    {
-     "title": "尹 '이종섭 도피' 2심도 징역 5년 구형…내년 1월19일 선고(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T08:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397754?sid=102"
     }
    ]
   },
   {
-   "keyword": "장동주",
+   "keyword": "명서현 셋째 유산 소식",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 3,
+   "articles90": 5,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T08:27:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-21T08:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "\"주 7일\" 배우 대신 막내 잡부로..빚 더미에 막노동 뛰는 장동주 근황 [...",
+     "title": "정대세♥명서현, 셋째 임신 한달만 유산 알렸다..“2cm 리아 떠나보내”",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-21T09:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005655853"
+    },
+    {
+     "title": "'동상이몽2' 정대세♥명서현, 셋째 유산..\"이 세상에 당연한 것 없다\" 참...",
      "press": "starnewskorea.com",
-     "publishedAt": "2026-12-21T08:57:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003496804"
+     "publishedAt": "2026-12-21T09:18:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003496812"
     },
     {
-     "title": "‘40억 빚’에 돌연 은퇴한 장동주…남은 ‘8억 빚’ 갚으려고 ‘막노동...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-21T08:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002739957?sid=102"
+     "title": "정대세♥명서현, 임신 발표 한 달 만에 유산…\"나중에 다같이 만나자\" ...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-21T08:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000499892"
+    }
+   ]
+  },
+  {
+   "keyword": "유재석, 매주 반찬 주문 50만원",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-21T09:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“매주 반찬 50만원어치 사갔다”…폐업 위기 가게 살린 유재석",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-21T09:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574182?sid=102"
     },
     {
-     "title": "장동주, 배우 은퇴 후 건설 현장서 근무중인 근황…남은 8억 빚 갚는다",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-21T08:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000057026"
+     "title": "유재석, 망할 뻔한 반찬가게 살렸다..\"매주 50만 원어치 주문, 평생 은인...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-21T09:22:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003496813"
+    },
+    {
+     "title": "유재석, 반찬가게 '큰손'?...\"매주 50만원 주문\" 미담 퍼졌다",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-21T09:12:00.000Z",
+     "link": "https://m.entertain.naver.com/article/008/0005458406"
+    }
+   ]
+  },
+  {
+   "keyword": "모두의 재정 개통",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T08:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'모두의 재정' 개통",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T08:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014397737?sid=100"
+    },
+    {
+     "title": "모두의 재정 개통 세리머니 하는 박홍근 장관",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T08:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357529?sid=102"
+    },
+    {
+     "title": "모두의 재정 개통 기념식",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T08:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357527?sid=102"
     }
    ]
   },
@@ -496,10 +399,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 9,
    "recent20": 1,
    "press": 2,
-   "firstArticleAt": "2026-12-21T08:27:00.000Z",
+   "firstArticleAt": "2026-12-21T08:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -526,9 +429,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1095,
-  "matched": 475,
-  "avgLeadMin": 803,
+  "flagged": 1099,
+  "matched": 474,
+  "avgLeadMin": 805,
   "recent": [
    {
     "keyword": "트레이드",
