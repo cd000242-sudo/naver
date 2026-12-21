@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T21:35:57.500Z",
+ "builtAt": "2026-12-21T21:46:01.119Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,15 +8,48 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
+  {
+   "keyword": "대법원장 탄핵 규탄 결의안",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 48,
+   "recent20": 24,
+   "press": 29,
+   "firstArticleAt": "2026-12-21T20:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "연세대학교 학생총회, 대법원장 탄핵소추 규탄 결의",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T21:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512769?sid=102"
+    },
+    {
+     "title": "연대 학생총회, 난상토론 끝에 曺탄핵소추 규탄 결의",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-21T21:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001277036?sid=102"
+    },
+    {
+     "title": "연세대 학생총회, 조희대 대법원장 탄핵 규탄 결의 가결",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-21T21:41:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261222000047"
+    }
+   ]
+  },
   {
    "keyword": "생산자물가 하락",
    "sources": [
+    "nate",
     "daum"
    ],
    "articles90": 27,
-   "recent20": 2,
+   "recent20": 1,
    "press": 27,
    "firstArticleAt": "2026-12-21T21:00:00.000Z",
    "exclusive": false,
@@ -43,67 +76,34 @@
    ]
   },
   {
-   "keyword": "대법원장 탄핵 규탄 결의안",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 33,
-   "recent20": 22,
-   "press": 24,
-   "firstArticleAt": "2026-12-21T20:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 연세대 학생총회, '대법원장 탄핵규탄' 결의안 가결",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-21T21:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000564070?sid=102"
-    },
-    {
-     "title": "칼바람 속 밤샘 토론…연세대도 '조희대 탄핵' 규탄 결의",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-21T21:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222635?sid=102"
-    },
-    {
-     "title": "조희대 탄핵에 들끓은 연세대…밤샘 총회 끝에 97.6% 규탄 찬성",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-21T21:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001047146?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "중앙대",
+   "keyword": "김정은 핵무력 강화노선 견지",
    "sources": [
     "daum"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-21T20:21:00.000Z",
+   "articles90": 11,
+   "recent20": 7,
+   "press": 10,
+   "firstArticleAt": "2026-12-21T21:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李대통령 모교서 터진 반발…중앙대 서울·안성 '탄핵 규탄'",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-21T21:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222633?sid=102"
+     "title": "김정은, 북미대화·핵협상 무관심 천명..\"내년에 대외정책 변화 없어\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-21T21:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622698?sid=100"
     },
     {
-     "title": "[현장] 눈발 속 13년 만에 열린 중앙대 학생총회… 曺 탄핵 규탄 결의안...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-21T21:16:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459440"
+     "title": "[속보] 김정은 “핵무력 강화노선 견지…일방적 현상변경시도 용납 안해...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-21T21:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003711108?sid=100"
     },
     {
-     "title": "중앙대·부산대 등 ‘탄핵소추’ 규탄 결의…연세대도 학생총회",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-21T21:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317746?sid=102"
+     "title": "[속보] 김정은 “핵무력 강화 노선 철저히 관철…일방적 현상변경 추호...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-21T21:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002740077?sid=100"
     }
    ]
   },
@@ -112,13 +112,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 11,
-   "recent20": 5,
+   "articles90": 12,
+   "recent20": 3,
    "press": 7,
    "firstArticleAt": "2026-12-21T20:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "허경환 결혼 알았고 임신 몰랐다-설운도 \"여자 있잖아\"",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-21T21:44:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97230"
+    },
     {
      "title": "허경환 결혼 발표-'미우새' 출연 자격 도마-김준호는?",
      "press": "mediafine.co.kr",
@@ -130,12 +136,6 @@
      "press": "mediafine.co.kr",
      "publishedAt": "2026-12-21T21:32:00.000Z",
      "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97227"
-    },
-    {
-     "title": "허경환, 결혼 임신 발표 \"올해 여자 운 최고\" 사주 소름",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-21T21:24:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97226"
     }
    ]
   },
@@ -145,23 +145,23 @@
     "daum"
    ],
    "articles90": 8,
-   "recent20": 4,
+   "recent20": 2,
    "press": 7,
    "firstArticleAt": "2026-12-21T20:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "최민희 '당원권 정지 2년' 확정…친청계 반발",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-21T21:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412180?sid=100"
-    },
-    {
      "title": "최민희 중징계에 부글부글…“김민석도 징계해야” 지도부 역공",
      "press": "sedaily.com",
      "publishedAt": "2026-12-21T21:31:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004695254?sid=100"
+    },
+    {
+     "title": "최민희 '당원권 정지 2년' 확정…친청계 반발",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T21:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412180?sid=100"
     },
     {
      "title": "울먹인 정청래 \"최민희 징계 2년이면 김민석은 20년\"",
@@ -177,12 +177,18 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-21T20:06:00.000Z",
+   "firstArticleAt": "2026-12-21T20:59:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "네타냐후 “미국 없이도 이란 공습 준비”…내일 미국과 회담",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-21T21:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012317758?sid=104"
+    },
     {
      "title": "네타냐후 \"이란 대규모 공격 명령, 후임 아이젠코트가 취소\"",
      "press": "fnnews.com",
@@ -194,44 +200,72 @@
      "press": "kukinews.com",
      "publishedAt": "2026-12-21T21:12:00.000Z",
      "link": "https://www.kukinews.com/article/view/kuk202612220004?mtm_campaign=naver"
-    },
-    {
-     "title": "네타냐후 “美 없이도 이란 공습 준비했다”…아이젠코트 정부는 전면 ...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-21T21:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002740065?sid=104"
     }
    ]
   },
   {
-   "keyword": "박군 한영 시험관 중단",
+   "keyword": "유재석",
    "sources": [
-    "daum"
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-21T20:20:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"매주 50만원씩 주문\" 유재석, 망할 뻔한 반찬가게 살린 미담",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-21T21:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658872?sid=102"
+    },
+    {
+     "title": "유재석, 또 일냈다…2주 연속 시청률 3관왕에 전체 예능 1위까지 ('놀뭐...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-21T21:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000789953"
+    },
+    {
+     "title": "[단독]\"간다잉\" 허경환, 결혼·2세 고백 후 유재석 만난다..첫 행보는 24...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-21T21:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003496924"
+    }
+   ]
+  },
+  {
+   "keyword": "서장훈",
+   "sources": [
+    "signal.bz",
+    "google"
    ],
    "articles90": 3,
-   "recent20": 3,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T21:16:00.000Z",
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-21T20:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "박군, ♥한영 2년간 시험관 시술 20여 차례…“도저히 못 보겠더라”",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-21T21:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001311789"
+     "title": "\"28억에 산 건물이 450억\"…서장훈, 홍대 빌딩도 내놨다",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-21T21:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428977?sid=101"
     },
     {
-     "title": "“난 아내밖에 없는데” 박군, ♥한영 위해 시험관 시술 27회 후 중단 (남...",
+     "title": "2천만 뷰 ‘둥글게 둥글게’ 소녀에 “나중에 데뷔해야” 서장훈 극찬 ...",
      "press": "newsen.com",
-     "publishedAt": "2026-12-21T21:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001199062"
+     "publishedAt": "2026-12-21T20:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001199045"
     },
     {
-     "title": "박군, ♥한영 시험관 시술 27차례 끝에 중단..\"아내는 지금도 하자고\" [...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-21T21:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003496928"
+     "title": "“네 부모, 대출 받아달라고 할 일만 남아” 서장훈 일침에 딸 눈물 펑...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-21T20:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001199044"
     }
    ]
   }
@@ -239,8 +273,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1104,
-  "matched": 468,
-  "avgLeadMin": 729,
+  "matched": 466,
+  "avgLeadMin": 730,
   "recent": [
    {
     "keyword": "동지 팥죽 새알심",
