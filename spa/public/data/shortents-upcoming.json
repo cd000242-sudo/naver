@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T11:52:00.786Z",
+ "builtAt": "2026-12-21T12:02:04.446Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,49 +11,55 @@
  "measured": 23,
  "candidates": [
   {
-   "keyword": "최민희",
+   "keyword": "최민희 당원권 2년 정지 확정",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 75,
-   "recent20": 8,
-   "press": 60,
-   "firstArticleAt": "2026-12-21T10:23:00.000Z",
+   "articles90": 46,
+   "recent20": 4,
+   "press": 39,
+   "firstArticleAt": "2026-12-21T10:36:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
-    {
-     "title": "[속보]정청래 “최민희 징계가 2년이면 김민석은 20년”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-21T11:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841615?sid=100"
-    },
-    {
-     "title": "최민희 당원권 2년 정지 확정…울먹인 정청래 “최민희 2년이면 김민석...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-21T11:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574188?sid=100"
-    },
     {
      "title": "최민희 중징계 확정에 정청래 \"가처분 신청을 낼 것\"",
      "press": "news.jtbc.co.kr",
      "publishedAt": "2026-12-21T11:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/437/0000526699?sid=100"
+    },
+    {
+     "title": "최민희 당원권 2년 정지 확정…울먹인 정청래 “김민석은 20년”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-21T11:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574188?sid=100"
+    },
+    {
+     "title": "최민희 '당원권 정지 2년' 확정…친청계 반발",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T11:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412138?sid=100"
     }
    ]
   },
   {
-   "keyword": "서울행정법원 재판 이유로",
+   "keyword": "서울행정법원 탄핵 반대",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 19,
+   "articles90": 18,
    "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-21T10:23:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-12-21T10:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[데일리안 오늘뉴스 종합] 조희대 탄핵 대리인단 선임에…野 법사위원들...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-21T11:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168976?sid=100"
+    },
     {
      "title": "서울행정법원 \"재판 이유로 曺 탄핵소추\"…탄핵 반대",
      "press": "yonhapnewstv.co.kr",
@@ -65,57 +71,19 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-21T11:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012317554?sid=102"
-    },
-    {
-     "title": "서울행정법원 판사들 “재판 이유로 대법원장 탄핵…단호히 반대”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-21T11:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428900?sid=102"
     }
    ]
   },
   {
-   "keyword": "헌재, 조희대 탄핵 논의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 16,
-   "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-21T10:23:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 측 \"탄핵소추권 남용, 각하돼야\"…헌재 \"전반적 논의\"",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-21T11:28:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547867"
-    },
-    {
-     "title": "헌재 \"조희대 측 '소추권 남용' 주장 검토\"…29일 첫 변론준비기일",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-21T11:16:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261221500453"
-    },
-    {
-     "title": "서울행정법원도 曺탄핵에 반대…\"재판 이유로 한 탄핵소추\" 명시(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T11:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016512563?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "부산대 학생총회 소집",
+   "keyword": "규탄 부산대 학생총회",
    "sources": [
     "nate"
    ],
-   "articles90": 13,
+   "articles90": 10,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-21T10:24:00.000Z",
-   "exclusive": true,
+   "press": 8,
+   "firstArticleAt": "2026-12-21T10:44:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -139,201 +107,73 @@
    ]
   },
   {
-   "keyword": "부산 어선 충돌 침몰",
+   "keyword": "남종섭 지방의회법 제정",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-21T10:28:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T10:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "부산 감천항 남동쪽 해상서 어선 충돌...1척 침몰, 승선원 8명 전원 구조",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-21T11:42:00.000Z",
-     "link": "http://www.breaknews.com/1262442"
-    },
-    {
-     "title": "부산 감천항 인근서 어선끼리 충돌 후 1척 침몰…선원 8명 전원 구조",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-21T11:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222607?sid=102"
-    },
-    {
-     "title": "감천항 인근서 대형선망 어선 충돌·침몰",
-     "press": "busan.com",
+     "title": "남종섭 시도의장協 회장 '지방의회법 제정 이후' 방향 제시...원주 임시...",
+     "press": "gukjenews.com",
      "publishedAt": "2026-12-21T11:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001412836?sid=102"
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3789034"
+    },
+    {
+     "title": "남종섭 경기도의회 의장, 지방의회법 제정 넘어 시행 준비 나선다",
+     "press": "newstown.co.kr",
+     "publishedAt": "2026-12-21T11:04:00.000Z",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726319"
+    },
+    {
+     "title": "남종섭 의장, 지방의회법 제정 마지막 고비 넘는다...후속 제도 정비·권...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-21T10:48:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221192718360"
     }
    ]
   },
   {
-   "keyword": "명서현 셋째 유산 소식",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-21T10:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "임신 발표 한 달 만에 '유산'...가슴 아픈 소식 전한 부부",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-21T11:14:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1185139"
-    },
-    {
-     "title": "정대세·명서현, 셋째 임신 발표 한 달 만 유산 \"정말 행복했는데\"",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-21T10:30:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110466765999"
-    },
-    {
-     "title": "정대세 아내, 셋째 임신 발표 한 달만 유산…\"하늘에서 만나\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-21T10:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005458428"
-    }
-   ]
-  },
-  {
-   "keyword": "경기를 연속골 황희찬",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T10:31:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "혹평하던 언론도 반했다…김민수·황희찬 나란히 '환상골'",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-21T11:49:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/437/0000526701"
-    },
-    {
-     "title": "'혈 뚫린' 김민수·황희찬‥나란히 2경기 연속골",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-21T11:45:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/214/0001543557"
-    },
-    {
-     "title": "김민수·황희찬 나란히 골맛… 유럽 달군 K득점포",
-     "press": "segye.com",
-     "publishedAt": "2026-12-21T10:53:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/022/0004184763"
-    }
-   ]
-  },
-  {
-   "keyword": "내년 선택적 모병제 시행",
+   "keyword": "사랑하는 아이들에 가희",
    "sources": [
     "nate"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-21T10:41:00.000Z",
+   "firstArticleAt": "2026-12-21T10:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "내년부터 현역병·'기술 부사관' 중 선택‥3년 복무에 1억 가능?",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-21T11:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543544?sid=100"
-    },
-    {
-     "title": "\"3년 복무하면 최대 1억\"…내년 '선택적 모병제' 윤곽",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-21T11:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000526692?sid=100"
-    },
-    {
-     "title": "내년 시행 선택적 모병제…3년 복무 기술부사관 전역때 최대 1억 목돈",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-21T10:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841608?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "천대엽",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T10:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대법 \"천대엽, 전원합의체 심리 진행…법원장 인사 보류\"",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-21T11:28:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547864"
-    },
-    {
-     "title": "천대엽 권한대행, 전합 심리·내년 정기인사 진행…법원장 인사는 보류",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-21T11:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658832?sid=102"
-    },
-    {
-     "title": "천대엽 권한대행, 전합 심리 진행 … 법원장 인사는 유보",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-21T10:26:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231509"
-    }
-   ]
-  },
-  {
-   "keyword": "이상범 감독의 작전",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-21T10:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "작전 지시하는 이상범 감독[포토]",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-21T10:41:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/311/0002091752"
-    },
-    {
-     "title": "[포토] '작전 넘버 2' 이상범 감독",
+     "title": "가희, 댄스 학원 2년 만에 문 닫는다 \"내부 사정..죄송한 마음뿐\"[스타이...",
      "press": "starnewskorea.com",
-     "publishedAt": "2026-12-21T10:29:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/108/0003496837"
+     "publishedAt": "2026-12-21T11:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003496866"
     },
     {
-     "title": "[포토] '이거 뭔지 알지' 이상범 감독",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-21T10:28:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/108/0003496836"
+     "title": "가희, 댄스학원 2년만에 문 닫는다 \"내부 사정..사랑하는 아이들에게 죄...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-21T10:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000644626"
+    },
+    {
+     "title": "“사랑하는 아이들에 미안”…애프터스쿨 출신 가희, 연말에 결국 슬픈...",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-21T10:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003816225"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1088,
+  "flagged": 1091,
   "matched": 477,
   "avgLeadMin": 801,
   "recent": [
