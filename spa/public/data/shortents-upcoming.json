@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T12:52:24.123Z",
+ "builtAt": "2026-12-21T13:02:28.156Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,131 +11,99 @@
  "measured": 25,
  "candidates": [
   {
-   "keyword": "학생총회",
+   "keyword": "모교 중앙대 학생총회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 54,
+   "recent20": 8,
+   "press": 40,
+   "firstArticleAt": "2026-12-21T11:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중앙대 학생총회, 3시간26분 만에 정족수 충족…대법원장 탄핵 규탄안 ...",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-21T12:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005458449?sid=102"
+    },
+    {
+     "title": "[포토] '李 모교' 중앙대 학생총회 개의",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-21T12:56:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459401"
+    },
+    {
+     "title": "중앙대 학생총회 13년 만에 성사…찬반 토론 후 표결",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T12:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938574?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "최민희 2년 정지 확정",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 26,
+   "recent20": 6,
+   "press": 23,
+   "firstArticleAt": "2026-12-21T11:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "최민희 중징계 확정에 與내홍 재점화…\"파장없어\" \"金도 중징계\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T12:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512617?sid=100"
+    },
+    {
+     "title": "최민희, '당원권 2년 정지' 확정...민주 후보로 총선 못 나간다",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T12:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450034?sid=100"
+    },
+    {
+     "title": "[김종석의 왜]최민희 “민주당에 민주 없다”…왜?",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-21T12:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000371510?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "한국",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 53,
-   "recent20": 25,
-   "press": 32,
-   "firstArticleAt": "2026-12-21T12:15:00.000Z",
+   "articles90": 11,
+   "recent20": 9,
+   "press": 10,
+   "firstArticleAt": "2026-12-21T12:32:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "“후배들이 모였습니다” ‘李모교’ 중앙대학교, 13년 만에 학생총회 ...",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-21T12:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000137733?sid=102"
+     "title": "한국 남녀 최중량급 간판 김민종·이현지, IJF 두샨베 마스터스서 나란...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-21T13:01:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/382/0001311775"
     },
     {
-     "title": "[김종석의 리포트]‘이 대통령 모교’ 중앙대서 2번째 학생총회",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-21T12:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000371504?sid=102"
+     "title": "인천 영종구, 재난대응 안전한국훈련 우수기관 선정",
+     "press": "globalepic.co.kr",
+     "publishedAt": "2026-12-21T13:00:00.000Z",
+     "link": "https://www.globalepic.co.kr/view.php?ud=2026122116135328146e1e092a28_29"
     },
     {
-     "title": "중앙대 혹한속에 2천458명 운집, '학생총회' 성사",
-     "press": "viewsnnews.com",
-     "publishedAt": "2026-12-21T12:48:00.000Z",
-     "link": "https://www.viewsnnews.com/article?q=240519"
-    }
-   ]
-  },
-  {
-   "keyword": "최민희 2년 당원권 정지",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 29,
-   "recent20": 3,
-   "press": 26,
-   "firstArticleAt": "2026-12-21T11:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "최민희 중징계 확정…최고위원직 박탈에 친청계 “가처분 신청”",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-21T12:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892613?sid=100"
-    },
-    {
-     "title": "정청래 “최민희가 2년? 김민석은 20년···저도 표적될 것 같은 느낌 ...",
-     "press": "weekly.khan.co.kr",
-     "publishedAt": "2026-12-21T12:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/033/0000054228?sid=100"
-    },
-    {
-     "title": "최민희 '당원권 정지 2년' 확정…민주당 계파 갈등 재점화",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-21T12:40:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322493"
-    }
-   ]
-  },
-  {
-   "keyword": "신한은행 단독 선두",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-21T11:52:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'델라로사 데뷔' 여자농구 신한은행, 최하위 하나은행 대파…단독 선두",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T12:45:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/421/0009357711"
-    },
-    {
-     "title": "신한은행 최윤아 감독 \"델라로사 부상 상황 체크해봐야\"",
-     "press": "rookie.co.kr",
-     "publishedAt": "2026-12-21T12:35:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/398/0000107102"
-    },
-    {
-     "title": "김지영 더블더블·델라로사 12점…신한은행, 하나은행 꺾고 단독 선두",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-21T12:31:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/241/0003547809"
-    }
-   ]
-  },
-  {
-   "keyword": "솔로라서2 유이",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 14,
-   "recent20": 5,
-   "press": 8,
-   "firstArticleAt": "2026-12-21T11:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'솔로 5년 차' 유이, 2번 차인 이유 있었네…\"고백까지 일주일도 안 걸려...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-21T12:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002091863"
-    },
-    {
-     "title": "‘솔로 5년차’ 유이, 男에 2번 차였다..“밀당NO, 마음에 들면? 냅다 고...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-21T12:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/109/0005655898"
-    },
-    {
-     "title": "5년째 솔로 유이, 이이경이랑 소개팅할 뻔 “최다니엘이 주선” (솔로라...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-21T12:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001199015"
+     "title": "세계 기선전 8강 7명이 한국…신진서·김명훈·이원도·신민준·강동윤...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-21T12:54:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/445/0000499962"
     }
    ]
   },
@@ -172,47 +140,46 @@
    ]
   },
   {
-   "keyword": "한국",
+   "keyword": "이현이 속옷 차림으로 혼났다",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 5,
-   "press": 7,
-   "firstArticleAt": "2026-12-21T12:24:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-21T11:39:00.000Z",
    "exclusive": false,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "아시아, 2030 월드컵 본선 티켓 8.5장... 한국 예선 방식은 미정",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-21T12:50:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200201"
+     "title": "이현이 \"티팬티 안 입어서 속옷 차림으로 1시간 혼나\"",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-21T13:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331927"
     },
     {
-     "title": "'나만 빼고' vs '독립성 훼손'…한국은행 지방 이전 둘러싼 공방",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-21T12:48:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322486"
+     "title": "이현이 송해나, 모델 군기 폭로 \"속옷 차림으로 벌섰다\"",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-21T12:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000057029"
     },
     {
-     "title": "모레노, 전쟁기념관 깜짝 방문…\"한국부터 이해해야 합니다\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-21T12:46:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/448/0000658859"
+     "title": "이현이, 충격의 '모델 군기' 폭로 \"속옷 차림으로 몇 시간 혼나\"('짠한형...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-21T11:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/477/0000644632"
     }
    ]
   },
   {
-   "keyword": "복무에 내년부터 모병제",
+   "keyword": "선택적 모병제",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-21T11:26:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-21T11:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -237,41 +204,105 @@
    ]
   },
   {
-   "keyword": "팬덤",
+   "keyword": "3년 복무에 내년부터",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-21T11:27:00.000Z",
+   "firstArticleAt": "2026-12-21T11:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "말자쇼 결방…KBS 팬덤 방송",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-21T12:28:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612210310"
-    },
-    {
-     "title": "'말자쇼' 결방, KBS 다큐 '팬덤' 편성",
-     "press": "enter.etoday.co.kr",
+     "title": "당정, 현역병 간부지원제에 '3년 기술부사관' 신설…장려금 1천200만원",
+     "press": "gokorea.kr",
      "publishedAt": "2026-12-21T12:26:00.000Z",
-     "link": "https://enter.etoday.co.kr/news/view/307022"
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890037"
     },
     {
-     "title": "\"풍선부터 오빠부대·욘사마까지\"…KBS 4부작 다큐 '팬덤' 첫 방송",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-21T12:00:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3789000"
+     "title": "병역은 징병제, 전문직은 선택형…드론·AI 부사관 3년제 시동",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-21T12:26:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612211812559962c80e3d9589_1"
+    },
+    {
+     "title": "내년부터 ‘선택적 모병제’…3년 복무 ‘기술집약 부사관’ 신설",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-21T12:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003490409?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "부산 kcc 대 창원 lg",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 2,
+   "firstArticleAt": "2026-12-21T12:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[현장인터뷰]5연승에도 침통한 LG 왜? 조상현 감독 \"굿윈 고별전+마레이...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-21T13:00:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/076/0004477084"
+    },
+    {
+     "title": "마레이 2경기 연속 트리플더블…LG, KCC 꺾고 5연승·4위 등극",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-21T12:17:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/241/0003547808"
+    },
+    {
+     "title": "[KBL리뷰]'5연승 질주' LG, KCC 원정 9연승 달려…막판 유기상 3점슛-마레...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-21T12:12:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/076/0004477079"
+    }
+   ]
+  },
+  {
+   "keyword": "의정부",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-21T11:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[의정부 소식] 교통신호부터 8호선 연장까지···의정부시 철도교통과...",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-21T12:40:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506980"
+    },
+    {
+     "title": "[의정부시의회 소식] 의정부시의회, '100일간 사랑릴레이 배턴 잇기' 이...",
+     "press": "enewstoday.co.kr",
+     "publishedAt": "2026-12-21T12:27:00.000Z",
+     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506986"
+    },
+    {
+     "title": "의정부시, 지역 병원 6곳과 감염병 공동 대응 구체화",
+     "press": "cnbnews.com",
+     "publishedAt": "2026-12-21T11:42:00.000Z",
+     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1029643"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1089,
+  "flagged": 1094,
   "matched": 473,
   "avgLeadMin": 801,
   "recent": [
