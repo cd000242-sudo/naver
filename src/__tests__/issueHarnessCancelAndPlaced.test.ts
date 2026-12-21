@@ -47,6 +47,23 @@ beforeEach(() => {
 });
 
 describe('a cancelled collection', () => {
+  it('does not start a later login or unprepared scene before the current heading is placed', async () => {
+    const events: string[] = [];
+    const adapter = (name: string) => ({ name, search: async (_:string, _max:number, ctx:{heading:string}) => {
+      events.push(name + ':' + ctx.heading);
+      return [];
+    } });
+    const abort = new AbortController();
+    await collectIssueImages(payload, {
+      signal: abort.signal, visionRoute: {vendor:'agent-codex', free:true, label:'Codex'} as never,
+      instagramPhotoCapture:true, youtubeSceneCapture:true,
+      instagramSourceSession:{get:()=>adapter('instagram')} as never,
+      youtubeSceneSession:{get:()=>adapter('youtube-scene')} as never,
+      scope:{allowedSources:['instagram','youtube-scene','naver']},
+      onPhotosPlaced: () => { abort.abort(); },
+    });
+    expect(events).toEqual(['youtube-scene:골절','instagram:골절']);
+  });
   it('stops before the next heading and returns the photos already placed', async () => {
     const abort = new AbortController();
     mocks.onSearch = (call) => { if (call === 'naver:김병만 근황') abort.abort(); };

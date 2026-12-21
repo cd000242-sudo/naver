@@ -7000,11 +7000,11 @@ ipcMain.handle(
 
       // [2026-09-01] AI 경험 생성 — 위 메모가 비었을 때만 뜻이 있는 옵션이다.
       //   메모를 적었으면 그 범위 안에서 1인칭을 쓰므로 지어낼 이유가 없다.
-      //   켜져 있어도 홈피드 · 이슈 · 업체 모드에는 프롬프트가 붙지 않는다(buildModeBasedPrompt).
+      // 홈판은 본문에 근거한 관찰만 사용한다.
       const aiExperienceGeneration = (payload.assembly as any).aiExperienceGeneration === true;
       if (aiExperienceGeneration && !personalExperience) {
         source.aiExperienceGeneration = true;
-        console.log('[Main] 🧭 AI 경험 생성 ON — 제약 · 유보 · 비교 3요소 계약 적용');
+        console.log('[Main] 🧭 AI 경험 생성 ON — 자료 기반 관찰과 판단');
       } else if (aiExperienceGeneration) {
         console.log('[Main] 🧭 AI 경험 생성 무시 — 작성자 경험 메모가 있어 그 범위로 씁니다');
       }

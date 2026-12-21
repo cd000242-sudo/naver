@@ -59,6 +59,7 @@ export function previousPostCardAlignInPage(urls: readonly string[]): PreviousPo
     if (inData('image') !== onScreen('image') || inData('oglink') !== onScreen('oglink') || inData('text') !== onScreen('text')) {
       return { status: 'unsafe', matched: cards.length, changed: 0, centeredInData: 0, removedAddressLines: 0, keys, message: `문서/화면 ${counts}` };
     }
+    const rendered = new Set(cards.map(card => cardKey(card.link || card.url)));
     const pending = cards.filter((component) => component.align !== 'center');
     for (const component of pending) component.align = 'center';
     // The address a card was typed from sits in its own paragraph. The screen-only cleanup removes it from the screen,
@@ -66,7 +67,7 @@ export function previousPostCardAlignInPage(urls: readonly string[]): PreviousPo
     // So it leaves the document here: only a paragraph that is nothing but the address of one of this post's cards.
     type Block = Record<string, unknown>;
     const lineOf = (paragraph: Block): string => ((paragraph?.nodes as Block[]) || []).map((node) => String(node?.value ?? '')).join('').trim();
-    const isAddressLine = (paragraph: Block): boolean => { const line = lineOf(paragraph); return /^https?:\/\/\S+$/i.test(line) && wanted.has(cardKey(line)); };
+    const isAddressLine = (paragraph: Block): boolean => { const line = lineOf(paragraph); return /^https?:\/\/\S+$/i.test(line) && rendered.has(cardKey(line)); };
     const components = (data?.document?.components || []) as Block[];
     let removedAddressLines = 0;
     for (let index = components.length - 1; index >= 0; index -= 1) {

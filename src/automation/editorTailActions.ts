@@ -5,6 +5,8 @@ import { safeKeyboardType } from './typingUtils.js';
 import { ensureTailTypingReady } from './richTextPaste.js';
 import { getHashtagGapEnterCount, resolvePreviousPostCardList } from './editorTailPlan.js';
 import { refocusPreviousPostTail, runPreviousPostCardsLayoutHook } from './previousPostTailHelpers.js';
+import { alignActive, blankTailAfterCard, finishCardTail, formatTailCard, needsAddressRecovery, insertPreviewDialog, readCardTail, resolveTailCard, waitForTailCard } from './previousPostNative.js';
+import { parsePreviousPostUrl } from '../shared/previousPostPolicy.js';
 
 function emitTailDebug(stage: string, payload: Record<string, unknown>): void {
   try {
@@ -43,7 +45,7 @@ export async function insertPreviousPostTailBlock(
     self.log(`   ⚠️ [이전글] CTA 링크와 동일 URL → 중복 삽입 건너뜀`);
     return { inserted: false, cardReady: false };
   }
-  // A single card keeps the legacy flow exactly; several cards skip (and clean up) any card that times out.
+  // A timed-out URL may be the only visible link. Keep it until its own preview exists.
   const multiCard = cards.length > 1;
 
   // [2026-12-01] Homefeed: hook in the body's own register without emoji (lecture 1탄 97~98); other modes keep the legacy list.
@@ -52,30 +54,49 @@ export async function insertPreviousPostTailBlock(
     PREV_POST_HOOKS,
   );
   const previousPostTitle = String(resolved.previousPostTitle || '이전 글 보기').trim();
+  const hook = randomPrevHook || previousPostTitle;
+  const controls = { delay: (ms:number)=>self.delay(ms), check:()=>self.ensureNotCancelled?.() };
   self.log(`   📖 [이전글] 리치 본문 뒤 이전글 연결 (${context}, 카드 ${cards.length}개)`);
-  try {
-    const frame = typeof self.getAttachedFrame === 'function' ? await self.getAttachedFrame() : null;
-    if (frame) await ensureTailTypingReady(page, frame, (m: string) => self.log(m));
-  } catch {
-    // best-effort: Enter below still lands at the last known cursor.
-  }
+  const frame = typeof self.getAttachedFrame === 'function' ? await self.getAttachedFrame() : null;
+  if (!frame) throw new Error('POST_TAIL_INCOMPLETE: 이전글 입력 프레임이 없습니다.');
+  const readyAtTail = await ensureTailTypingReady(page,frame,(m:string)=>self.log(m));
+  const editor: import('puppeteer').Frame | undefined = frame.evaluate && frame.$$ ? frame : undefined;
+  if (editor && !readyAtTail) throw new Error('POST_TAIL_INCOMPLETE: 이전글 입력 위치를 확인할 수 없습니다.');
   await page.keyboard.press('Enter');
+  if (editor && !await alignActive(editor,'center',controls)) self.log('   ⚠️ 이전글 안내문 정렬 버튼이 보이지 않습니다.');
   await safeKeyboardType(page, PREVIOUS_POST_SEPARATOR, { delay: 5 });
   await page.keyboard.press('Enter');
-  await safeKeyboardType(page, randomPrevHook || previousPostTitle, { delay: 10 });
+  await safeKeyboardType(page, hook, { delay: 10 });
 
-  const placedUrls: string[] = [];
+  let placedUrls: string[] = [];
   let lastCardReady = false;
   for (const card of cards) {
     const previousPostUrl = card.url;
     await page.keyboard.press('Enter');
-    await safeKeyboardType(page, previousPostUrl, { delay: 10 });
-    await self.delay(600);
-    await page.keyboard.press('Enter');
-
-    const cardReady = typeof self.waitForLinkCard === 'function'
+    const native = editor && parsePreviousPostUrl(previousPostUrl) ? editor : undefined;
+    if (native && !await alignActive(native,'center',controls)) self.log('   ⚠️ 이전글 정렬 버튼이 보이지 않습니다.');
+    const direct = native && await insertPreviewDialog(native,page,previousPostUrl,controls);
+    if (!direct && !(native && resolveTailCard(await native.evaluate(readCardTail,hook),previousPostUrl))) {
+      await safeKeyboardType(page, previousPostUrl, { delay: 10 });
+      await self.delay(600);
+      await page.keyboard.press('Enter');
+    }
+    let cardReady = native ? await waitForTailCard(native,hook,previousPostUrl,controls) : typeof self.waitForLinkCard === 'function'
       ? await self.waitForLinkCard(15000, 500)
       : false;
+    if (native && direct && !cardReady) {
+      if (!await refocusPreviousPostTail(self,page)) throw new Error('POST_TAIL_INCOMPLETE: 링크 입력 위치를 확인할 수 없습니다.');
+      const snapshot = await native.evaluate(readCardTail,hook);
+      if (needsAddressRecovery(snapshot,previousPostUrl)) {
+        await page.keyboard.press('Enter');
+        await safeKeyboardType(page,previousPostUrl,{ delay:10 });
+        await page.keyboard.press('Enter');
+        cardReady = await waitForTailCard(native,hook,previousPostUrl,controls);
+      } else {
+        cardReady = !!resolveTailCard(snapshot,previousPostUrl);
+        if (!snapshot.rows.length) throw new Error('POST_TAIL_INCOMPLETE: 이전글 링크 추가 결과를 확인할 수 없습니다.');
+      }
+    }
     lastCardReady = cardReady;
     emitTailDebug('previous-post-card-check', {
       cardReady,
@@ -84,17 +105,40 @@ export async function insertPreviousPostTailBlock(
       previousPostUrl,
     });
 
-    if ((cardReady || multiCard) && typeof self.removeBareUrlTextAfterLinkCard === 'function') {
+    if (cardReady && native) {
+      const result = await formatTailCard(native,page,hook,previousPostUrl,controls).catch(()=>null);
+      if (!result?.centered || result.leftover) self.log('   ⚠️ 이전글 카드의 가운데 정렬 또는 주소 정리를 확인하지 못했습니다.');
+      else self.log('   ✅ 이전글 카드 가운데 정렬 및 URL 정리 확인');
+    } else if (cardReady && typeof self.removeBareUrlTextAfterLinkCard === 'function') {
       await self.removeBareUrlTextAfterLinkCard(previousPostUrl);
     }
-    if (cardReady || !multiCard) placedUrls.push(previousPostUrl);
-    if (!cardReady && multiCard) self.log(`   ⚠️ 이전글 카드가 제한 시간 안에 확인되지 않아 이 카드는 건너뜁니다: ${previousPostUrl}`);
-    if (cardReady || multiCard) await refocusPreviousPostTail(self, page);
+    if (cardReady || (!multiCard && !direct)) placedUrls = [...placedUrls,previousPostUrl];
+    if (!cardReady) self.log('   ⚠️ 이전글 카드가 확인되지 않아 주소 정리를 건너뜁니다.');
+    if (cardReady || multiCard || direct) {
+      const ready = await refocusPreviousPostTail(self,page);
+      if (editor && !ready) throw new Error('POST_TAIL_INCOMPLETE: 이전글 카드 뒤 커서를 확인할 수 없습니다.');
+    }
+  }
+  if (editor) {
+    const urls=cards.map(c=>c.url).filter(url=>parsePreviousPostUrl(url));
+    const final=await finishCardTail(editor,page,hook,urls,controls);
+    if (final.touched && !await refocusPreviousPostTail(self,page)) {
+      throw new Error('POST_TAIL_INCOMPLETE: 이전글 정리 후 커서를 확인할 수 없습니다.');
+    }
+    if (!final.hookCentered || final.unresolved.length) {
+      self.log(`   ⚠️ 이전글 정렬과 주소 정리를 확인해 주세요 (안내문 ${final.hookCentered?'정상':'미확인'}, 카드 ${final.unresolved.length}개 미확인).`);
+    }
+    const attached = cards.map(c=>c.url).filter(url=>placedUrls.includes(url) || final.confirmed.includes(url));
+    placedUrls=attached;
+    lastCardReady=lastCardReady || final.confirmed.includes(cards[cards.length-1].url);
   }
   self.__previousPostCardsAttached = [...placedUrls];
 
   const cardReady = multiCard ? placedUrls.length > 0 : lastCardReady;
   if (cardReady) await runPreviousPostCardsLayoutHook(self, page, placedUrls);
+  if (editor && await editor.evaluate(blankTailAfterCard) && !await alignActive(editor,'left',controls)) {
+    self.log('   ⚠️ 다음 문단 왼쪽 정렬 버튼이 보이지 않습니다.');
+  }
   if (!cardReady) {
     emitTailDebug('previous-post-tail-refocus-skipped', {
       reason: 'card-timeout',

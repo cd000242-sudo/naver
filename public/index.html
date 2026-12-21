@@ -1430,17 +1430,15 @@
                             </div>
                             <span id="extra-request-home" hidden></span>
 
-                            <!-- [2026-09-01] AI 경험 생성 (선택, 기본 OFF) — 위 메모가 비었을 때의 대안이다.
-                                 메모를 적었으면 그 범위로 쓰고, 비었고 이걸 켜면 AI가 만든다.
-                                 날조 티를 막으려고 제약 · 유보 · 비교 세 요소를 갖춘 문장만 허용한다. -->
+                            <!-- 작성자 메모 우선. 메모가 없으면 자료에 근거한 관찰을 적용한다. -->
                             <label for="ai-experience-generation"
                                 style="display: flex; align-items: flex-start; gap: 0.5rem; margin-bottom: 1rem; padding: 0.7rem; background: rgba(168, 85, 247, 0.07); border: 1px solid rgba(168, 85, 247, 0.35); border-radius: 8px; font-size: 0.85rem; color: var(--text-secondary); cursor: pointer;"
-                                title="메모가 비어 있을 때만 작동합니다. 제약(내 조건) · 유보(완전히 좋지는 않다는 인정) · 비교(다른 것과 견줌) 세 요소를 갖춘 문장만 쓰게 해서 과장을 막습니다. 가격·수치·스펙·의료 효능·실존 인물은 경험으로 지어내지 않습니다.">
+                                title="내 경험 메모가 있으면 메모를 우선합니다. 메모가 비어 있으면 자료에서 구체적인 장면을 골라 선택한 말투로 해석합니다.">
                                 <input type="checkbox" id="ai-experience-generation" checked style="width: 16px; height: 16px; margin-top: 0.15rem; cursor: pointer; accent-color: #a855f7;">
                                 <span>
-                                    🧭 <strong>메모가 없으면 AI가 경험을 대신 써주기</strong> <span style="opacity: 0.7;">(리빙 · 후기 · 제품글)</span>
-                                    <br><span style="font-size: 0.78rem; opacity: 0.85;">예) "내성발톱이 있어서 오래는 못 뛰는데, 완전히 안 아픈 건 아니지만 다른 걸 신을 때보다는 낫더라구요"</span>
-                                    <br><span style="font-size: 0.78rem; color: #c084fc;">생성된 경험의 사실 여부는 작성자 책임입니다</span>
+                                    <strong>AI 경험 · 관찰과 판단 더하기</strong>
+                                    <br><span style="font-size: 0.8rem;">내 경험 메모를 먼저 반영합니다. 메모가 없으면 글의 말투에 맞춰 장면이나 수치가 어떤 차이를 만드는지 짚습니다.</span>
+                                    <br><span style="font-size: 0.76rem; color: var(--text-muted);">제품 글에서는 제약 · 유보 · 비교를 살펴봅니다. 생성된 경험의 사실 여부는 작성자 책임입니다.</span>
                                     <br><span id="ai-experience-mode-note" style="display: none; font-size: 0.78rem; color: #f59e0b;"></span>
                                 </span>
                             </label>

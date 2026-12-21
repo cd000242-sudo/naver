@@ -2635,12 +2635,13 @@ async function generateFullAutoContent(formData) {
             businessInfo,
             contentPolicyContext,
             manualTitleOverride,
-            // [2026-11-05] 업체 모드: 반자동과 같이 "내 경험 메모"를 싣는다(풀오토에서만 빠져 있었다). 비우면 undefined.
+            // Don't carry the open form's memo into a queued post.
+            aiExperienceGeneration: formData.contentMode !== 'business' && document.getElementById('ai-experience-generation')?.checked === true,
             personalExperience: formData.contentMode === 'business'
-                ? ((document.getElementById('shopping-connect-personal-experience')?.value
-                    || document.getElementById('unified-personal-experience')?.value
-                    || '').trim().slice(0, 4000) || undefined)
-                : undefined,
+                ? (String(formData.personalExperience || (window.isContinuousMode ? '' : document.getElementById('unified-personal-experience')?.value) || '').trim().slice(0,4000) || undefined)
+                : (String(formData.personalExperience || (window.isContinuousMode ? '' :
+                    (formData.contentMode === 'affiliate' && document.getElementById('shopping-connect-personal-experience')?.value)
+                    || document.getElementById('unified-personal-experience')?.value) || '').trim().slice(0,4000) || undefined),
             useKeywordAsTitle: formData.keywordAsTitle || false,
             keywordForTitle: formData.keywordAsTitle ? (cleanedKeywords || titleStr || keywordList.join(' ')) : undefined,
             useKeywordTitlePrefix: formData.keywordTitlePrefix || false,

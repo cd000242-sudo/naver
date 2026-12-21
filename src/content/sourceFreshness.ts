@@ -32,16 +32,29 @@ export function parseNaverPostDate(postdate: unknown): string {
   const month = Number(raw.slice(4, 6));
   const day = Number(raw.slice(6, 8));
   if (year < 1990 || year > 2200 || month < 1 || month > 12 || day < 1 || day > 31) return '';
+  if (new Date(Date.UTC(year, month - 1, day)).getUTCDate() !== day) return '';
   return `${raw.slice(0, 4)}-${raw.slice(4, 6)}-${raw.slice(6, 8)}`;
 }
 
 // 한국 날짜는 실행 PC의 지역 설정과 관계없이 UTC+9 기준이다.
 const KST_OFFSET_MS = 9 * 60 * 60 * 1000;
+const RFC_MONTHS = 'jan feb mar apr may jun jul aug sep oct nov dec'.split(' ');
+
+// Date.parse silently rolls impossible dates forward into another month.
+function invalidCalendarDay(raw: string): boolean {
+  const iso = raw.match(/^(\d{4}-\d{2}-\d{2})[T ]/i);
+  if (iso) return !parseNaverPostDate(iso[1]);
+  const rfc = raw.match(/\b(\d{1,2})\s+([a-z]{3})\s+(\d{4})\s/i);
+  if (!rfc) return false;
+  const month = RFC_MONTHS.indexOf(rfc[2].toLowerCase()) + 1;
+  return !parseNaverPostDate(rfc[3] + String(month).padStart(2, '0') + rfc[1].padStart(2, '0'));
+}
 
 /** 시각과 시간대가 명시된 기사만 원래의 발행 순간을 보존한다. */
 function newsTimestamp(pubDate: unknown): { time: number; day: string } | undefined {
   const raw = typeof pubDate === 'string' ? pubDate.trim() : '';
   if (!/\d{1,2}:\d{2}(?::\d{2}(?:\.\d+)?)?\s*(?:Z|GMT|UTC|[+-]\d{2}:?\d{2})$/i.test(raw)) return undefined;
+  if (invalidCalendarDay(raw)) return undefined;
   const time = Date.parse(raw);
   if (!Number.isFinite(time)) return undefined;
   const local = new Date(time + KST_OFFSET_MS);
@@ -89,6 +102,14 @@ export function orderNewsWithinKstDay<T extends { pubDate?: string }>(items: rea
 /** postdate(YYYYMMDD) 든 pubDate(RFC 822) 든 있는 쪽을 쓴다. */
 export function resolveSourceDate(item: { postdate?: unknown; pubDate?: unknown }): string {
   return parseNaverPostDate(item?.postdate) || parseNaverPubDate(item?.pubDate);
+}
+
+/** Filter the publication clock only. An upcoming event in an already published article is valid. */
+export function isFuturePublication(item: { postdate?: unknown; pubDate?: unknown }, now = new Date()): boolean {
+  const timestamp = newsTimestamp(item.pubDate);
+  if (timestamp) return timestamp.time > now.getTime();
+  const day = resolveSourceDate(item);
+  return !!day && day > new Date(now.getTime() + KST_OFFSET_MS).toISOString().slice(0, 10);
 }
 
 /** 두 시점 사이 개월 수 (미래면 0) */

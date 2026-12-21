@@ -12,12 +12,14 @@
  * cannot drift apart silently.
  */
 
-/** Modes where contentGenerator attaches shared/experience-contract.prompt. */
+/** Modes with a grounded voice or author memo. */
 export const AI_EXPERIENCE_ELIGIBLE_MODES: readonly string[] = [
   'seo',
   'affiliate',
   'mate',
   'custom',
+  'homefeed',
+  'issue',
 ];
 
 /**
@@ -25,8 +27,6 @@ export const AI_EXPERIENCE_ELIGIBLE_MODES: readonly string[] = [
  * disabled box, so the user knows it is a rule and not a broken control.
  */
 const BLOCKED_REASON: Readonly<Record<string, string>> = {
-  homefeed: '홈피드는 실존 인물이 오가는 자리라 AI가 경험을 만들지 않습니다',
-  issue: '이슈 글은 실존 인물이 오가는 자리라 AI가 경험을 만들지 않습니다',
   business: '업체 글은 사내 사실이 근거라 AI가 경험을 만들지 않습니다',
 };
 
@@ -36,6 +36,7 @@ export function isAiExperienceEligibleMode(mode?: string | null): boolean {
 
 export function describeAiExperienceBlock(mode?: string | null): string {
   const key = String(mode || '').trim();
+  if (isAiExperienceEligibleMode(key)) return '';
   return BLOCKED_REASON[key] || '이 모드에서는 AI 경험 생성이 적용되지 않습니다';
 }
 
@@ -55,7 +56,13 @@ export function syncAiExperienceToggleForMode(mode: string): void {
   const eligible = isAiExperienceEligibleMode(mode);
 
   checkbox.disabled = !eligible;
-  if (!eligible && checkbox.checked) checkbox.checked = false;
+  if (!eligible) {
+    if (checkbox.dataset.priorExperience === undefined) checkbox.dataset.priorExperience=String(checkbox.checked);
+    checkbox.checked=false;
+  } else if (checkbox.dataset.priorExperience !== undefined) {
+    checkbox.checked=checkbox.dataset.priorExperience==='true';
+    delete checkbox.dataset.priorExperience;
+  }
 
   if (label) {
     label.style.opacity = eligible ? '1' : '0.45';

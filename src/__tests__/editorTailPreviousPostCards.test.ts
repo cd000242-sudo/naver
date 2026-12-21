@@ -67,6 +67,48 @@ describe('previous-post card list', () => {
 });
 
 describe('insertPreviousPostTailBlock with three cards', () => {
+  it('uses only the native preview dialog, centers the hook and restores an empty tail',async()=>{
+    const self=makeSelf();
+    const {page}=makePage();
+    const choices:string[]=[];
+    let visible=false;
+    const placed:string[]=[];
+    const popup={isVisible:async()=>visible,evaluate:async()=>true, click:vi.fn(),type:async(value:string)=>placed.push(value)};
+    const frame={
+      $$:async (s:string)=>{
+        if(s.includes('input')) return visible?[popup]:[];
+        return [{isVisible:async()=>true,evaluate:async()=>false,click:async()=>{
+          if(s.includes('toolbar-option')) choices.push(s.includes('center')?'center':'left');
+          if(s.includes('oglink-toolbar')) visible=true;
+          if(s.includes('confirm')) visible=false;
+        }}];
+      },
+      evaluate:async(fn:Function)=>fn.name==='blankTailAfterCard'?true:{
+        rows:[{value:'hook line',index:0,centered:true}],cards:placed.map((value,index)=>({value,index,centered:true})),addresses:[],model:true,
+      },
+    };
+    self.getAttachedFrame=async()=>frame;
+    const result=await insertPreviousPostTailBlock(self,page as never,{previousPostUrl:A,previousPostCards:cards});
+    expect(result.cardCount).toBe(3);
+    expect(typed).toEqual([PREVIOUS_POST_SEPARATOR,'hook line']);
+    expect(placed).toEqual([A,B,C]);
+    expect(choices.at(0)).toBe('center');
+    expect(choices.at(-1)).toBe('left');
+    expect(self.removeBareUrlTextAfterLinkCard).not.toHaveBeenCalled();
+    expect(self.waitForLinkCard).not.toHaveBeenCalled();
+    expect(self.alignPreviousPostCards).not.toHaveBeenCalled();
+  });
+
+  it('does not fall back to deleting links by count when caret verification fails', async()=>{
+    const self=makeSelf();
+    self.getAttachedFrame=async()=>({evaluate:vi.fn(),$$:vi.fn()});
+    vi.mocked(ensureTailTypingReady).mockResolvedValue(false);
+    const {page}=makePage();
+    await expect(insertPreviousPostTailBlock(self,page as never,{previousPostUrl:A})).rejects.toThrow('POST_TAIL_INCOMPLETE');
+    expect(typed).toEqual([]);
+    expect(self.removeBareUrlTextAfterLinkCard).not.toHaveBeenCalled();
+  });
+
   it('types the separator and hook once, then each card URL in order', async () => {
     const self = makeSelf();
     const { page } = makePage();
@@ -81,12 +123,12 @@ describe('insertPreviousPostTailBlock with three cards', () => {
     expect(result).toEqual({ inserted: true, cardReady: true, cardCount: 3, cardUrls: [A, B, C] });
   });
 
-  it('skips a card that does not appear in time and removes its bare URL text', async () => {
+  it('keeps the only link for a card that never appeared', async () => {
     const self = makeSelf([true, false, true]);
     const { page } = makePage();
     const result = await insertPreviousPostTailBlock(self, page as any, { previousPostUrl: A, previousPostCards: cards }, [], 'unit');
     expect(typed).toEqual([PREVIOUS_POST_SEPARATOR, 'hook line', A, B, C]);
-    expect(self.removeBareUrlTextAfterLinkCard.mock.calls.map((call: unknown[]) => call[0])).toEqual([A, B, C]);
+    expect(self.removeBareUrlTextAfterLinkCard.mock.calls.map((call: unknown[]) => call[0])).toEqual([A, C]);
     expect(result).toMatchObject({ inserted: true, cardReady: true, cardCount: 2, cardUrls: [A, C] });
     expect(self.alignPreviousPostCards).not.toHaveBeenCalled();
   });
@@ -106,6 +148,7 @@ describe('insertPreviousPostTailBlock with three cards', () => {
     const { page } = makePage();
     const result = await insertPreviousPostTailBlock(self, page as any, { previousPostUrl: A, previousPostCards: cards }, [], 'unit');
     expect(result).toMatchObject({ inserted: true, cardReady: false, cardCount: 0, cardUrls: [] });
+    expect(self.removeBareUrlTextAfterLinkCard).not.toHaveBeenCalled();
     expect(self.alignPreviousPostCards).not.toHaveBeenCalled();
   });
 

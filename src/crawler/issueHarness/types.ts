@@ -105,6 +105,8 @@ export interface IssueCandidateImage {
 /** Common interface every source adapter implements. */
 export interface IssueSourceAdapter {
   name: string;
+  /** True only when the existing session can search without opening a browser or making a new model request. */
+  canPrepareNext?(): boolean;
   search(query: string, maxImages: number, context?: { heading?: string }): Promise<IssueCandidateImage[]>;
   /** Releases what the source keeps for the whole run (the scene source's browser); the collector calls it at the end. */
   dispose?(): Promise<void>;

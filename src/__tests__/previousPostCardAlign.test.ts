@@ -34,6 +34,12 @@ const paragraph: Component = { id: 'SE-t', value: [{ style: { align: 'left' } }]
 afterEach(() => { delete (window as any).SmartEditor; document.body.innerHTML = ''; });
 
 describe('previous-post cards: write the alignment into the editor document', () => {
+  it('retains the URL for a timed out preview even when its peer rendered',()=>{
+    const address=(value:string)=>({nodes:[{value}]});
+    const state=install([{'@ctype':'text',value:[address(A),address(B)]},oglink(A)]);
+    expect(previousPostCardAlignInPage([A,B]).removedAddressLines).toBe(1);
+    expect(state.data.document.components[0].value).toEqual([address(B)]);
+  });
   it('centers only the cards of this post and leaves every other component alone', () => {
     const state = install([paragraph, oglink(A), oglink(OTHER), oglink(B)]);
     const result = previousPostCardAlignInPage([A, B]);

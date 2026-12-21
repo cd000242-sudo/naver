@@ -51,6 +51,40 @@ async function sheet(cols: number, rows: number, w: number, h: number): Promise<
 }
 
 describe('fetchStoryboardCells', () => {
+  it('overlaps only two preview sheets while retaining the original JPEGs, timestamps and order', async () => {
+    const page = '{"playerStoryboardSpecRenderer":{"spec":"https://i.ytimg.com/sb/abc/L$L/$N.jpg?s=1|160#90#5#2#1#10000#M$M#sg"}}';
+    const sprites = await Promise.all([0,1,2].map(i => sharp({
+      create: { width: 320, height: 90, channels: 3, background: { r: 30*i, g: 60+i, b: 12 } },
+    }).composite([{input: Buffer.from('<svg width="320" height="90"><circle cx="155" cy="31" r="21" fill="#f70"/></svg>')}]).jpeg().toBuffer()));
+    const expected = await Promise.all([0,1,2,3,4].map(i =>
+      sharp(sprites[Math.floor(i/2)]).extract({ left: i%2*160, top: 0, width: 160, height: 90 }).jpeg({quality:85}).toBuffer()));
+    let active = 0, peak = 0;
+    const fetchImpl = vi.fn(async (url: unknown) => {
+      if (String(url).includes('/watch')) return new Response(page);
+      const index = Number(/M(\d+)\.jpg/.exec(String(url))![1]);
+      peak = Math.max(peak, ++active);
+      await new Promise(resolve => setTimeout(resolve, index === 0 ? 15 : 0));
+      active--;
+      return new Response(new Uint8Array(sprites[index]));
+    });
+    const cells = await fetchStoryboardCells('abc12345678', 50, undefined, fetchImpl);
+    expect(peak).toBe(2);
+    expect(fetchImpl).toHaveBeenCalledTimes(4);
+    expect(cells?.map(c => c.second)).toEqual([0,10,20,30,40]);
+    expect(cells?.every((cell,i) => cell.buffer.equals(expected[i]))).toBe(true);
+  });
+
+  it('does not begin another pair after owner cancellation', async () => {
+    const owner = new AbortController();
+    const fetchImpl = vi.fn(async (url: unknown) => {
+      if (String(url).includes('/watch')) return new Response('{"playerStoryboardSpecRenderer":{"spec":"https://i.ytimg.com/sb/abc/L$L/$N.jpg?s=1|160#90#6#2#1#10000#M$M#sg"}}');
+      if (String(url).includes('M1.jpg')) owner.abort();
+      return new Response(new Uint8Array(await sheet(2,1,160,90)));
+    });
+    expect(await fetchStoryboardCells('abc12345678', 60, owner.signal, fetchImpl)).toBeNull();
+    expect(fetchImpl).toHaveBeenCalledTimes(3);
+  });
+
   it('cuts every cell of every sheet and gives each its second', async () => {
     const page = `{"playerStoryboardSpecRenderer":{"spec":"https://i.ytimg.com/sb/abc/L$L/$N.jpg?s=1|160#90#7#2#2#10000#M$M#sg"}}`;
     const four = await sheet(2, 2, 160, 90);

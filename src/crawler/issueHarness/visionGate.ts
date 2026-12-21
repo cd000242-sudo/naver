@@ -176,9 +176,11 @@ ${broadcastScene ? BROADCAST_SCENE_RULE : ''}
 clean = relevant와 sectionRelevant가 true이고, isPhoto 또는 isPrimaryMaterial이 true이며,
 ${broadcastScene ? 'lowQuality가 아니오' : 'watermark·textOverlay·lowQuality가 모두 아니오'}일 때만 true.
 reason에는 false인 이유를 짧게 쓰세요 (예: "무관-고양이", "자막", "워터마크").
+모든 사진을 같은 기준으로 검사한 후 인물·사건이 다른 사진 등 명백한 탈락만 index, relevant=false, reason 세 항목으로 줄이세요.
+통과 사진과 워터마크·자막만 문제인 출처 표시 후보는 모든 필드(watermark, textOverlay, lowQuality 포함)를 작성하세요. 항목이나 사진 순번을 빼지 마세요.
 
 응답은 JSON 배열만 출력 (이미지 순서대로, 설명 금지):
-[{"index":1,"relevant":true,"sectionRelevant":true,"relevanceScore":95,"qualityScore":85,"isPhoto":true,"isPrimaryMaterial":false,"clean":true,"soloSubject":true,"verifiedRoles":["recording"],"evidenceLevel":"direct","reason":""},{"index":2,"relevant":true,"sectionRelevant":false,"relevanceScore":25,"qualityScore":80,"isPhoto":true,"isPrimaryMaterial":false,"clean":false,"soloSubject":true,"verifiedRoles":[],"evidenceLevel":"portrait","reason":"본문 장면과 무관한 화보"}]`;
+[{"index":1,"relevant":true,"sectionRelevant":true,"relevanceScore":95,"qualityScore":85,"isPhoto":true,"isPrimaryMaterial":false,"clean":true,"watermark":false,"textOverlay":false,"lowQuality":false,"soloSubject":true,"verifiedRoles":["recording"],"evidenceLevel":"direct","reason":""},{"index":2,"relevant":false,"reason":"무관한 화보"}]`;
 }
 
 /** Exported for unit tests — fail-closed verdict parsing. */

@@ -12,12 +12,13 @@ function emitDebug(stage: string, payload: Record<string, unknown>): void {
 }
 
 /** Put the caret back at the editor tail after a previous-post card; failures are counted, never thrown. */
-export async function refocusPreviousPostTail(self: any, page: Page): Promise<void> {
+export async function refocusPreviousPostTail(self: any, page: Page): Promise<boolean> {
   try {
     const frame = typeof self.getAttachedFrame === 'function' ? await self.getAttachedFrame() : null;
     if (frame) {
       const ready = await ensureTailTypingReady(page, frame, (m: string) => self.log(m));
       if (!ready) recordSilentFailure('editor:previous-post-tail-refocus');
+      return ready;
     }
   } catch (error) {
     recordSilentFailure('editor:previous-post-tail-refocus');
@@ -25,6 +26,7 @@ export async function refocusPreviousPostTail(self: any, page: Page): Promise<vo
       message: error instanceof Error ? error.message : String(error),
     });
   }
+  return false;
 }
 
 /**

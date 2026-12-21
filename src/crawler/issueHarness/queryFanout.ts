@@ -112,7 +112,7 @@ ${articleBlock ? `\n# 본문 전체(발췌)\n${articleBlock}\n` : ''}
 
 - subjectType: 주체가 누구인가. "celebrity"(연예인·아이돌·방송인·운동선수 등 얼굴이 알려진 공인),
   "public-figure"(정치인·기업인 등 공적 인물), "private"(사건 당사자·일반인 — 얼굴이 공개적으로
-  알려지지 않음). 본문이 그 사람을 직업·소속으로 소개하지 않으면 private 로 본다.
+  알려지지 않음). 직업 소개가 생략돼도 공항패션·출국룩 등 공개 일정과 소속·활동 맥락에서 연예인임이 분명하면 celebrity다. 일반인 사건, 동명이인, 신원이 불분명한 경우는 private다. 이름만 보고 연예인으로 추정하지 않는다.
 ${ENTITY_SUBJECT_PLAN_RULE}
 
 # 2단계: 소제목별 검색어 (사건 맥락 기준)
@@ -199,7 +199,15 @@ export async function buildIssueQueryPlan(
 
     const subject = String(parsed.mainSubject || '').trim() || fallback.mainSubject;
     const programName = String(parsed.programName || '').trim();
-    const subjectTypeRaw = String(parsed.subjectType || '').trim().toLowerCase();
+    const reported = String(parsed.subjectType || '').trim().toLowerCase();
+    // A fashion headline often omits the occupation. Correct a contradictory
+    // private label only with explicit, subject-specific evidence in the article.
+    const context = [title,intro,articleBody,...headings.map(h=>h.body)].join(' ');
+    const performer = /^[가-힣]{2,6}$/.test(subject) &&
+      new RegExp('(?:^|\\s)(?:가수|배우|아이돌|모델|방송인|걸그룹 [가-힣A-Za-z0-9]+|그룹 [가-힣A-Za-z0-9]+)\\s+'+subject+'(?=[이가은는의와을를, .]|$)').test(context);
+    const publicLook = /공항\s*(?:패션|룩)|출국룩|출근룩/.test(title) && title.includes(subject)
+      && !/일반인|동명이인|사칭|피해자|사생활|사건 당사자/.test(context);
+    const subjectTypeRaw = reported==='private' && publicLook && performer ? 'celebrity' : reported;
     const subjectType: IssueSubjectType = (['celebrity', 'public-figure', 'private', ENTITY_SUBJECT_TYPE] as const).includes(subjectTypeRaw as any)
       ? (subjectTypeRaw as IssueSubjectType)
       : 'unknown';

@@ -97,7 +97,8 @@ import { auditAffiliateReviewDepth } from './content/affiliateReviewDepth.js';
 import { buildAffiliateConversionStructureContract } from './content/affiliateConversionStructure.js';
 import { describeGroundingDecision, isGroundingExplicitlyEnabled } from './content/groundingCostPolicy.js';
 import { buildSituationDepthContract } from './content/situationDepthContract.js';
-import { clarifySceneDialogue, findCardSubject, SCENE_REVIEW, STORY_DEPTH, useFullScenes } from './content/homefeedStoryBrief.js';
+import { buildExperienceVoice, prepareExperienceVoice } from './content/experienceVoice.js';
+import { clarifySceneDialogue, currentStoryBrief, findCardSubject, SCENE_REVIEW, STORY_DEPTH, useFullScenes } from './content/homefeedStoryBrief.js';
 import { buildSituationTitleContract, type SituationTitleMode } from './content/situationTitleContract.js';
 import { selectBestTitleCandidate } from './content/titleCandidateSelection.js';
 import { isHomefeedQuoteGrounded } from './content/homefeedTitleRank.js';
@@ -2427,6 +2428,7 @@ export interface ContentSource {
   //   3요소 계약(제약 · 유보 · 비교)을 갖춘 체험 문장을 모델이 만든다.
   //   리빙 글에는 필요하고 정보 글에는 아니라서, 전역 설정이 아니라 요청마다 받는다.
   aiExperienceGeneration?: boolean;
+  groundedExperience?: boolean;
   /**
    * [2026-09-15 사장님 요청] 글 맨 앞 「구분 / 내용」 요약표를 넣을지. 기본은 넣는다(undefined = true).
    *   끄면 ① JSON 스키마에서 summaryTable 필드를 빼고 ② 표를 조립하지 않는다.
@@ -2947,6 +2949,7 @@ export function buildModeBasedPrompt(
   metrics?: { searchVolume?: number; documentCount?: number },
   minChars?: number
 ): string {
+  source = prepareExperienceVoice(source);
   const rawText = source.rawText?.trim() || '';
   const title = source.title || '';
   const rawCategoryHint = source.categoryHint as string | undefined;
@@ -3117,33 +3120,17 @@ export function buildModeBasedPrompt(
     console.warn('[PromptBuilder] GEO 오버레이 처리 중 예외 — 미적용:', e);
   }
 
-  // [2026-08-31] AI 경험 생성 오버레이 — 기본 OFF (옵트인)
-  //   리빙 · 후기 · 제품처럼 경험이 있어야 성립하는 글이 있다. 그런데
-  //   human-writing-anti-pattern:35 는 체험을 "작성자 메모에 있을 때만" 으로 걸어뒀고,
-  //   그 메모를 입력할 UI 경로가 코드베이스에 없어서 체험 문장은 영구 차단 상태였다.
-  //
-  //   사장님 판단: "사용자마저 경험이 없다면 어중이떠중이 글이 되는 것보다는 낫다."
-  //   다만 조건이 붙는다 — "과한 과장은 티가 나고 네이버 봇도 그걸 알 테고."
-  //   그래서 문을 열되 3요소 계약(제약 · 유보 · 비교)을 함께 건다.
-  //
-  //   geoOptimization 과 달리 `=== true` 다. 경험 생성은 켠 사람이 책임지는 기능이라
-  //   설정이 없을 때 켜져 있으면 안 된다.
-  //   실존 인물이 오가는 homefeed · 이슈 모드와, 사내 사실이 근거인 business 는 제외한다.
-  try {
-    const experienceOn = source.aiExperienceGeneration === true;
-    console.log(`[PromptBuilder] 🧭 AI 경험 옵트인: ${experienceOn ? 'ON — 1인칭 체험' : 'OFF — 후기 중계'} (mode=${contentMode})`);
-    const experienceEligibleMode = contentMode === 'seo' || contentMode === 'affiliate' || contentMode === 'mate' || contentMode === 'custom';
-    if (experienceOn && experienceEligibleMode) {
-      const overlay = loadPromptFile('shared/experience-contract.prompt');
-      if (overlay) {
-        systemPromptResult += `\n\n${overlay}`;
-        console.log(`[PromptBuilder] 🧭 경험 계약 오버레이 적용 (mode=${contentMode}, 옵트인)`);
-      } else {
-        console.warn('[PromptBuilder] experience-contract.prompt 로드 실패 — 미적용');
-      }
-    }
-  } catch (e) {
-    console.warn('[PromptBuilder] 경험 계약 오버레이 처리 중 예외 — 미적용:', e);
+  // Never imply personal use, attendance or a quotation from an AI-generated observation.
+  const experienceEligible = (contentMode:string) => {
+    const experienceEligibleMode = contentMode === 'seo' || contentMode === 'affiliate' || contentMode === 'mate' || contentMode === 'custom' || contentMode === 'homefeed' || contentMode === 'issue';
+    return experienceEligibleMode;
+  };
+  const experienceVoice = experienceEligible(contentMode)
+    ? buildExperienceVoice(source,contentMode,resolvePreviousPostHookRegister(source),[categoryHint,getPrimaryKeywordFromSource(source)].join(' ')) : '';
+  if (experienceVoice) console.log('[PromptBuilder] 작성자 메모 또는 자료 기반 관찰과 말투 지침 적용');
+  if (source.aiExperienceGeneration === true && !source.personalExperience && ['seo','mate','custom'].includes(contentMode)) {
+    const overlay = loadPromptFile('shared/experience-contract.prompt');
+    if (overlay) systemPromptResult += '\n\n' + overlay;
   }
 
   // ✅ [v2.10.74 Phase 2] LLM 충실도 강제 — 네이버 fact-check RAG 자료 있을 때만 적용
@@ -3369,9 +3356,10 @@ export function buildModeBasedPrompt(
   // [2026-07-31] 상황별 깊이 계약 — 전 모드 공통. AI 요약이 대체할 수 있는
   // 단순 정보 나열을 막고, 검색자의 구체 상황을 해결하는 글로 유도한다.
   // 근거 상태(직접 경험 메모 / 자료 있음 / 부족)에 따라 요구 디테일이 갈린다.
-  const situationDepth = usesIssueStoryTitle
-    ? STORY_DEPTH
-    : buildSituationDepthContract(source as any);
+  const situationDepth = [
+    usesIssueStoryTitle ? STORY_DEPTH : buildSituationDepthContract(source as any),
+    contentMode === 'homefeed' ? currentStoryBrief(categoryHint, primaryKeyword) : '',
+  ].filter(Boolean).join('\n');
 
   // [2026-07-31] 제목도 같은 기준으로 통일 — 공식 나열형을 버리고 상황·경험을 요구한다.
   // 모드별 제약(SEO 키워드 앞 배치 / 홈판 자유 문장 / 쇼핑 구매 갈림길)은 계약 안에서 갈린다.
@@ -3399,6 +3387,7 @@ export function buildModeBasedPrompt(
   // [2026-11-03] 자유 문장 개인 프롬프트는 점검표가 비어 끝에 다시 안 보였다 — 원문을 근거 계약 바로 앞에 한 번 더.
   // [2026-11-25] A body length the user typed ("1500~2000자 이상") is stated once more, last, as a number.
   const customPromptReminder = [
+    experienceVoice,
     appendRequestedLengthReminder(buildCustomPromptReminderBlock(source.customPrompt), source.customPrompt),
     usesIssueStoryTitle && resolveCategory(categoryHint) === 'entertainment' && useFullScenes(rawText, source.customPrompt)
       ? SCENE_REVIEW : '',
@@ -9507,6 +9496,7 @@ async function generateStructuredContentWithRun(
   source: ContentSource,
   options: GenerateOptions,
 ): Promise<StructuredContent> {
+  source = prepareExperienceVoice(source);
   if (isMuseTextProvider(options.provider) && source.generator !== options.provider) {
     source = { ...source, generator: options.provider };
   }

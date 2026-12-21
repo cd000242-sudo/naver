@@ -1,6 +1,7 @@
 // Collect, verify and rank photos for each heading, widening the search for unfilled slots.
 
 import { runPlanStage } from './planStage.js';
+import { createLookahead, runTier, type SourceStep } from './photoPipeline.js';
 import { filterIssueCandidates } from './urlPolicy.js';
 import { admitSourceDiverseCandidates, prioritizeEpisodePhotos } from './candidateAdmission.js';
 import { readResearchPhotos } from './researchPhotos.js';
@@ -27,7 +28,6 @@ import type {
   IssueCollectPayload,
   IssueHarnessOptions,
   IssueHarnessResult, IssueHarnessScope,
-  IssueSourceAdapter,
 } from './types.js';
 
 const LOG = '[IssueHarness]';
@@ -35,13 +35,6 @@ const LOG = '[IssueHarness]';
 /** Pool sizes that decide whether the next (more expensive) tier runs. */
 const POOL_SKIP_TIER2 = 40;
 const POOL_SKIP_TIER3 = 15;
-
-interface SourceStep {
-  adapter: IssueSourceAdapter;
-  /** Picks the query variant this step should use (empty string → skip). */
-  pickQuery: (qs: HeadingQuerySet) => string;
-  maxImages: number;
-}
 
 /*
  * [2026-12-02 live measurement] Sources taken out of the lists below (their adapter files stay):
@@ -71,35 +64,6 @@ const TIER3: SourceStep[] = [
   { adapter: dcinsideSource, pickQuery: (q) => q.fandomQuery || q.koreanQuery, maxImages: 10 },
 ];
 
-function pause(minMs: number, maxMs: number): Promise<void> {
-  return new Promise((r) => setTimeout(r, minMs + Math.random() * (maxMs - minMs)));
-}
-
-async function runTier(
-  tier: SourceStep[],
-  qs: HeadingQuerySet,
-  seenQueries: Set<string>, signal?: AbortSignal,
-): Promise<IssueCandidateImage[]> {
-  const pool: IssueCandidateImage[] = [];
-  for (const step of tier) {
-    const query = (step.pickQuery(qs) || '').trim();
-    if (!query || signal?.aborted) continue;
-    // The same adapter+query pair never runs twice per heading.
-    const key = `${step.adapter.name}::${query}`;
-    if (seenQueries.has(key)) continue;
-    seenQueries.add(key);
-    try {
-      pool.push(...(await step.adapter.search(query, step.maxImages, { heading: qs.heading })));
-    } catch (error) {
-      // Adapters guarantee [] on failure, but a belt-and-braces catch keeps
-      // one misbehaving source from killing the whole heading.
-      console.warn(`${LOG} ${step.adapter.name} 예외: ${(error as Error).message}`);
-    }
-    await pause(250, 700);
-  }
-  return pool;
-}
-
 /**
  * [2026-08-17] 티어 승격 기준을 "후보 수"에서 "게이트 통과 수"로 바꾼 이유:
  * 실측(한다감 글)에서 네이버 한 소스가 후보 60장을 채워 티어2·3(구글·다음·커뮤니티)이
@@ -113,6 +77,7 @@ async function collectCleanForHeading(
   cap: number,
   target: number,
   funnelOptions: Omit<FunnelOptions, 'cleanTarget'>, scope?: IssueHarnessScope, leadSteps: SourceStep[] = [], signal?: AbortSignal,
+  firstTier?: () => Promise<IssueCandidateImage[]>,
 ): Promise<{ clean: FetchedCandidate[]; poolSize: number; duplicates: number; visionUsed: boolean; watermarkRejected: number }> {
   const seenQueries = new Set<string>();
   const attempted = funnelOptions.attemptedUrls ?? new Set<string>();
@@ -138,7 +103,8 @@ async function collectCleanForHeading(
 
   for (const tier of tiers) {
     if (signal?.aborted || (funnelOptions.visionRoute && funnelOptions.visionBudget.inspected >= inspectionCeiling)) break;
-    pool.push(...(await runTier(tier.steps, qs, seenQueries, signal)));
+    const incoming = tier === tiers[0] && firstTier ? await firstTier() : await runTier(tier.steps, qs, seenQueries, signal);
+    pool.push(...incoming);
     const eligible = pool.filter((c) => !attempted.has(c.url) && passesScope(c, scope));
     const prioritized = prioritizeEpisodePhotos(eligible, topic, funnelOptions.subjectContext.mainSubject);
     const byScene = orderSectionPhotos(prioritized, funnelOptions.subjectContext.sceneNeed || qs.heading, funnelOptions.inspectedSceneUrls ?? new Set(), funnelOptions.subjectContext.headingBody);
@@ -228,8 +194,23 @@ export async function collectIssueImages(
   const attemptedUrlsByHeading = options.attemptedUrlsByHeading ?? new Map<string, Set<string>>();
   const phashRegistry = options.phashRegistry ?? createPhashRegistry();
 
-  // Headings run sequentially — human-paced against public endpoints, and
-  // browser tiers launch real Chromium instances (parallel would stack them).
+  // Prepare at most one heading ahead. Login, model calls, deduplication and
+  // placement belong to the active heading. A warm browser can reuse picks.
+  const search = createLookahead((index:number) =>
+    runTier(scopeSteps(TIER1, options.scope), plan.querySets[index], new Set(), options.signal, TIER1), options.signal);
+  const sceneSteps = scopeSteps(sceneStep ? [sceneStep] : [], options.scope);
+  const instagramSteps = scopeSteps(instaStep ? [instaStep] : [], options.scope);
+  const sceneSearch = createLookahead((index:number) =>
+    runTier(sceneSteps, plan.querySets[index], new Set(), options.signal), options.signal);
+  const loadFirstTier = async (index:number, prepareNext:boolean) => {
+    const [scenes, photos] = await Promise.all([sceneSearch.take(index), search.take(index)]);
+    const instagram = await runTier(instagramSteps, plan.querySets[index], new Set(), options.signal);
+    if (prepareNext && index + 1 < plan.querySets.length && !options.signal?.aborted) {
+      search.start(index + 1);
+      if (sceneSteps[0]?.adapter.canPrepareNext?.()) sceneSearch.start(index + 1);
+    }
+    return [...scenes, ...instagram, ...photos];
+  };
   const totalHeadings = plan.querySets.length || 1;
   try {
     for (let hi = 0; hi < plan.querySets.length && !options.signal?.aborted; hi++) { // [2026-12-16] a cancelled run keeps what it placed and stops here
@@ -267,7 +248,9 @@ export async function collectIssueImages(
           preferredRoles: qs.preferredRoles,
           requiredRoles: qs.requiredRoles, sceneNeed: qs.sceneNeed,
         },
-      }, options.scope, leadSteps, options.signal);
+      }, options.scope, leadSteps, options.signal, options.visionRoute
+        ? () => loadFirstTier(hi, remainingInspections > headingInspectionCeiling - visionBudget.inspected)
+        : undefined);
       emit(base + slice * 0.6, `📥 [${hi + 1}/${totalHeadings}] 후보 ${refined.poolSize}장 검토 → 검증 통과 ${refined.clean.length}장`);
       totalCandidates += refined.poolSize;
       afterFilter += refined.poolSize;
@@ -312,7 +295,10 @@ export async function collectIssueImages(
         `${LOG} 📸 "${qs.heading}": 후보 ${refined.poolSize} → 클린 ${cleanCandidates.length} → 배치 ${placed.length}`,
       );
     }
-  } finally { if (!options.youtubeSceneSession) await sceneStep?.adapter.dispose?.(); } // external session owner disposes after all repair runs
+  } finally {
+    await Promise.all([search.close(), sceneSearch.close()]);
+    if (!options.youtubeSceneSession) await sceneStep?.adapter.dispose?.();
+  }
 
   emit(95, '🧹 결과 정리 및 저장 준비 중...');
   return {

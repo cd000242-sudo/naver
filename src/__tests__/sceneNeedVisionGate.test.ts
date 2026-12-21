@@ -52,6 +52,9 @@ describe('public broadcast evidence for a private participant', () => {
     expect(prompt).toContain('나는 솔로 35기');
     expect(prompt).toContain('사진 설명이나 화면 자막');
     expect(prompt).toContain('다른 기수');
+    expect(prompt).toContain('명백한 탈락만');
+    expect(prompt).toContain('출처 표시 후보는 모든 필드');
+    expect(prompt).toContain('"index":2,"relevant":false,"reason"');
     expect(prompt).toContain('본문이 직접 다루는 상대 출연자');
     expect(prompt).toContain('인터뷰 자막');
     expect(prompt).toContain('같은 문단의 다른 핵심 발언');

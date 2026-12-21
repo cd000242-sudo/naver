@@ -776,8 +776,8 @@ export async function generateContentFromUrl(
   //   1차 경험으로 인정한다. 막고 있던 것은 이 게이트뿐이었다.
   //   비워두면 undefined 라 main.ts 의 `if (personalExperience)` 에 진입하지 않는다
   //   = 기존 동작과 동일. 완전 옵트인이다.
-  const personalExperience = (
-    (document.getElementById('shopping-connect-personal-experience') as HTMLTextAreaElement | null)?.value
+  const personalExperience = (window as any).isContinuousMode ? undefined : (
+    (contentMode === 'affiliate' ? (document.getElementById('shopping-connect-personal-experience') as HTMLTextAreaElement | null)?.value : '')
     || (document.getElementById('unified-personal-experience') as HTMLTextAreaElement | null)?.value
     || ''
   ).trim().slice(0, 4000) || undefined;
@@ -1436,8 +1436,8 @@ export async function generateContentFromKeywords(
   //   1차 경험으로 인정한다. 막고 있던 것은 이 게이트뿐이었다.
   //   비워두면 undefined 라 main.ts 의 `if (personalExperience)` 에 진입하지 않는다
   //   = 기존 동작과 동일. 완전 옵트인이다.
-  const personalExperience = (
-    (document.getElementById('shopping-connect-personal-experience') as HTMLTextAreaElement | null)?.value
+  const personalExperience = (window as any).isContinuousMode ? undefined : (
+    (contentMode === 'affiliate' ? (document.getElementById('shopping-connect-personal-experience') as HTMLTextAreaElement | null)?.value : '')
     || (document.getElementById('unified-personal-experience') as HTMLTextAreaElement | null)?.value
     || ''
   ).trim().slice(0, 4000) || undefined;

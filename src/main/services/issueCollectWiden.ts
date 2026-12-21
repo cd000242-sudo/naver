@@ -93,6 +93,25 @@ function mergeStats(a: IssueHarnessStats, b: IssueHarnessStats): IssueHarnessSta
   };
 }
 
+// A portrait from a different event says little about the outfit. Use an
+// existing repair pass, with the cover last so empty sections retain priority.
+function fashionPortrait(payload:IssueCollectPayload, current:IssueHarnessResult) {
+  if (!/패션|착장|공항룩|출국룩|출근룩/.test([payload.title,payload.mainKeyword].join(' '))) return;
+  const key = payload.headings.find(h=>/^(?:🖼️?\s*)?(?:썸네일|대표\s*이미지)$/u.test(h.title.trim()))?.title;
+  if (!key || current.images[key]?.length!==1) return;
+  if (current.candidates[key]?.some(c=>c.url===current.images[key][0] && c.evidenceLevel==='portrait')) return key;
+}
+
+function replacePortraitCover(merged:IssueHarnessResult, next:IssueHarnessResult, cover?:string) {
+  if (!cover) return merged;
+  const used = new Set(Object.values(merged.images).flat());
+  const direct = next.candidates[cover]?.find(c=>c.evidenceLevel==='direct' &&
+    next.images[cover]?.includes(c.url) && !used.has(c.url));
+  if (!direct) return merged;
+  return {...merged,images:{...merged.images,[cover]:[direct.url]},
+    candidates:{...merged.candidates,[cover]:[direct,...(merged.candidates[cover] || [])]}};
+}
+
 /** Only the empty headings take the widened run's photos; a photo the first run placed is never added again. */
 export function mergeWidenedResult(first: IssueHarnessResult, second: IssueHarnessResult, emptyTitles: readonly string[]): IssueHarnessResult {
   const known = knownUrls(first);
@@ -178,7 +197,11 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
       ? applyCreditedFallback(current, shared.creditedFallbackSink, payload.headings.map(h => h.title), registry.hashes).headings
       : [];
     const uncovered = new Set([...pending].filter(title => !reserved.includes(title) || currentGaps.some(g => g.heading === title)));
-    const repairPlan = buildRepairPlan(plan, uncovered.size ? uncovered : pending, round, history);
+    const targets = uncovered.size ? uncovered : pending;
+    const portrait = round===0 ? fashionPortrait(payload,current) : undefined;
+    const cover = portrait && !targets.has(portrait) ? portrait : undefined;
+    const orderedPlan = cover ? {...plan,querySets:[...plan.querySets].sort((a,b)=>Number(a.heading===cover)-Number(b.heading===cover))} : plan;
+    const repairPlan = buildRepairPlan(orderedPlan, cover ? new Set([...targets,cover]) : targets, round, history);
     if (!repairPlan.querySets.length) continue;
     const selected = new Set(repairPlan.querySets.map(set => set.heading));
     const phaseLow = WIDEN_BAND_LOW + round * (WIDEN_BAND_HIGH - WIDEN_BAND_LOW) / REPAIR_PHASE_LIMITS.length;
@@ -206,6 +229,7 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
       const fresh = [...returned].some(url => !seenCandidates.has(url)) || attemptedCount(shared.attemptedUrlsByHeading) > attemptsBefore;
       returned.forEach(url => seenCandidates.add(url));
       current = mergeRequiredRepairs(current, second, mergeWidenedResult(current, second, currentEmpty.map(heading => heading.title)), plan, currentGaps);
+      current = replacePortraitCover(current,second,cover);
       for (const title of headingsToGiveUp(plan, round, selected, second)) {
         const line = repairGiveUpLine(title);
         givenUp.add(title); lines.push(line); emit(phaseHigh, line);

@@ -289,6 +289,7 @@ export function createYoutubeSceneSource(options: SceneSourceOptions = {}): Yout
 
   return {
     name: YOUTUBE_SCENE_SOURCE, updateContext,
+    canPrepareNext: () => !!browser && picks.size >= MAX_PICK_CALLS && !aborted() && budgetLeft(),
     search(query, maxImages, context) {
       const pending = searchQueue.then(async () => {
         // Login/model/other-source waits between repair calls do not spend this source's allowance.

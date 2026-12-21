@@ -50,6 +50,19 @@ export function useFullScenes(material: string, prompt?: string): boolean {
   return material.replace(/\s/g, '').length >= 1800;
 }
 
+/** Match the original hint before sports is folded into entertainment.
+ * Never interpolate the untrusted category or keyword into the rules. */
+export function currentStoryBrief(categoryHint?: string, keyword?: string): string {
+  const sport = /스포츠|\bsports?\b/i.test(categoryHint || '');
+  const outfit = /공항\s*(?:패션|룩)|패션|착장|코디|사복|데일리룩|출근룩/.test(keyword || '');
+  if (!sport && !outfit) return '';
+  const latest = '키워드에 직접 답하는 최신 사건부터 쓴다. 게시일과 사건일을 구분하고, 과거 사진과 재인용 기사는 새 소식이나 독립된 증거로 세지 않는다. 날짜가 불분명하면 최신이라고 단정하지 않는다.';
+  const focus = outfit
+    ? '자료로 확인된 직업이나 소속을 첫 문장에서 이름과 함께 쓴다. 같은 날 같은 행사의 한 착장에 집중한다. 색·길이·소재 묘사를 되풀이하지 말고 조합이 비율과 인상에 미친 효과를 설명한다. 다른 날의 옷을 섞거나 브랜드·가격을 추측하지 않는다. 판매처 원문에 날짜와 가격이 함께 없으면 할인가를 생략한다.'
+    : '최근 경기라면 상대와 결과를 짚고 전환점 전후에 무엇이 바뀌었는지 기록으로 설명한다. 한 경기 수치와 시즌 누적을 구분한다. 예정·이적설과 확정 발표를 구분하고 근거 없는 원인 분석은 뺀다.';
+  return [latest, focus].join('\n');
+}
+
 export const STORY_DEPTH = [
   '[홈판 원고 편집]',
   '제목에는 실제로 일어난 일 가운데 가장 궁금한 차이 하나를 구체적으로 쓴다. 뜻이 모호한 “달랐다”, “반전” 대신 무엇과 무엇이 달라졌는지 보여 준다. 사실 사이에 없는 대립이나 원인을 만들지 않는다.',

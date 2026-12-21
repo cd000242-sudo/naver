@@ -14,7 +14,10 @@ export function buildRepairPlan(plan: IssueQueryPlan, titles: ReadonlySet<string
     const seen = history.get(set.heading) || new Set<string>();
     const subject = set.sectionSubject || plan.mainSubject; // [2026-12-17] a heading about another subject is pursued by that name
     const subjectWords = subject.split(/\s+/).filter(Boolean);
-    const semantic = set.focusedQuery || (set.requiredRoles?.includes('group') ? '완전체 단체' : set.heading);
+    const cover = /^(?:🖼️?\s*)?(?:썸네일|대표\s*이미지)$/u.test(set.heading.trim());
+    const outfit = /공항|패션|착장|재킷|스커트|부츠/.test(set.koreanQuery);
+    const clue = (cover || outfit) ? set.koreanQuery : set.heading;
+    const semantic = set.focusedQuery || (set.requiredRoles?.includes('group') ? '완전체 단체' : clue);
     const core = semantic.split(/\s+/).filter(word => word && !subjectWords.includes(word));
     const room = Math.max(1, 5 - subjectWords.length - 1);
     // Reserve a source-marker word without losing the actual letter/song/scene clue.

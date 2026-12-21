@@ -32,6 +32,9 @@ const SHEET_TIMEOUT_MS = 10_000;
 const MIN_CELL_WIDTH = 100;
 const WANTED_CELL_WIDTH = 160;
 const MAX_SHEETS = 12;
+const SHEETS_PER_BATCH = 2;
+// Cache one decoded RGB sheet at a time, capped at 6 MiB. Unusual formats use the original path.
+const MAX_RGB_PIXELS = 2 * 1024 * 1024;
 const DESKTOP_UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
 const SPEC_RE = /"playerStoryboardSpecRenderer":\{"spec":"((?:[^"\\]|\\.)*)"/;
@@ -95,15 +98,20 @@ async function fetchWithin<T>(
   }
 }
 
-async function cutSheet(sheet: Buffer, level: StoryboardLevel, first: number): Promise<StoryCell[]> {
+async function cutSheet(sheet: Buffer, level: StoryboardLevel, first: number, signal?: AbortSignal): Promise<StoryCell[]> {
   const meta = await sharp(sheet).metadata();
+  const decoded = meta.format === 'jpeg' && meta.space === 'srgb' && meta.channels === 3
+    && meta.width && meta.height && meta.width * meta.height <= MAX_RGB_PIXELS
+    ? await sharp(sheet).raw().toBuffer({ resolveWithObject: true }) : undefined;
   const cells: StoryCell[] = [];
   const perSheet = level.cols * level.rows;
   for (let at = 0; at < perSheet && first + at < level.count; at++) {
+    if (signal?.aborted) return [];
     const left = (at % level.cols) * level.width;
     const top = Math.floor(at / level.cols) * level.height;
     if (left + level.width > (meta.width || 0) || top + level.height > (meta.height || 0)) break;
-    const buffer = await sharp(sheet).extract({ left, top, width: level.width, height: level.height }).jpeg({ quality: 85 }).toBuffer();
+    const input = decoded ? sharp(decoded.data, { raw: decoded.info }) : sharp(sheet);
+    const buffer = await input.extract({ left, top, width: level.width, height: level.height }).jpeg({ quality: 85 }).toBuffer();
     cells.push({ buffer, second: Math.round((first + at) * level.intervalSec) });
   }
   return cells;
@@ -126,10 +134,20 @@ export async function fetchStoryboardCells(
     const perSheet = level.cols * level.rows;
     const sheets = Math.min(MAX_SHEETS, Math.ceil(level.count / perSheet));
     const cells: StoryCell[] = [];
-    for (let sheet = 0; sheet < sheets; sheet++) {
-      const body = await fetchWithin(fetchImpl, level.sheetUrl(sheet), SHEET_TIMEOUT_MS, (response) => response.arrayBuffer(), signal);
-      if (body === null || signal?.aborted) return null;
-      cells.push(...(await cutSheet(Buffer.from(body), level, sheet * perSheet)));
+    for (let start = 0; start < sheets; start += SHEETS_PER_BATCH) {
+      const pair = new AbortController();
+      const active = signal ? AbortSignal.any([signal, pair.signal]) : pair.signal;
+      const count = Math.min(SHEETS_PER_BATCH, sheets - start);
+      const bodies = await Promise.all(Array.from({length: count}, async (_, i) => {
+        const body = await fetchWithin(fetchImpl, level.sheetUrl(start + i), SHEET_TIMEOUT_MS, response => response.arrayBuffer(), active);
+        if (body === null) pair.abort();
+        return body;
+      })).finally(() => pair.abort());
+      for (const [offset, body] of bodies.entries()) {
+        if (body === null || signal?.aborted) return null;
+        cells.push(...(await cutSheet(Buffer.from(body), level, (start + offset) * perSheet, signal)));
+        if (signal?.aborted) return null;
+      }
     }
     return cells.length > 0 ? cells : null;
   } catch {

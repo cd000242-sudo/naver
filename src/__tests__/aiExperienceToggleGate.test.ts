@@ -40,11 +40,11 @@ describe('UI 게이트와 생성기 게이트가 같은 목록을 본다', () =>
 });
 
 describe('모드 판정', () => {
-  it.each([['seo'], ['affiliate'], ['mate'], ['custom']])('%s 는 적용 대상이다', (mode) => {
+  it.each([['seo'], ['affiliate'], ['mate'], ['custom'], ['homefeed'], ['issue']])('%s 는 적용 대상이다', (mode) => {
     expect(isAiExperienceEligibleMode(mode)).toBe(true);
   });
 
-  it.each([['homefeed'], ['issue'], ['business']])('%s 는 적용 대상이 아니다', (mode) => {
+  it.each([['business']])('%s 는 적용 대상이 아니다', (mode) => {
     expect(isAiExperienceEligibleMode(mode)).toBe(false);
   });
 
@@ -55,7 +55,7 @@ describe('모드 판정', () => {
   });
 
   it('차단 모드는 왜 막혔는지 이유를 준다 — 빈 회색 상자만 두지 않는다', () => {
-    expect(describeAiExperienceBlock('homefeed')).toContain('실존 인물');
+    expect(describeAiExperienceBlock('homefeed')).toBe('');
     expect(describeAiExperienceBlock('business')).toContain('사내 사실');
     expect(describeAiExperienceBlock('알수없음')).toBeTruthy();
   });

@@ -18,7 +18,7 @@ import { smartCrawler } from './crawler/smartCrawler.js';
 import { getProxyUrl, reportProxyFailed, reportProxySuccess } from './crawler/utils/proxyManager.js';
 import {
   parseNaverPostDate, withFreshnessLabel, isStaleSource, mergeRecentFirst, resolveSourceDate,
-  orderNewsWithinKstDay, parseNaverPublishedAt,
+  orderNewsWithinKstDay, parseNaverPublishedAt, isFuturePublication,
 } from './content/sourceFreshness.js';
 import { resolveBulkSourceMix } from './content/factSourceTierPolicy.js';
 // [2026-09-22 audit P0] structured source documents + honest search status.
@@ -880,7 +880,7 @@ async function searchNaverForContent(
           .trim();
 
         // ✅ 30자 이상의 의미있는 콘텐츠만 수집
-        if (description.length > 30) {
+        if (description.length > 30 && !isFuturePublication(item)) {
           results.push({
             title,
             description,

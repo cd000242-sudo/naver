@@ -105,9 +105,25 @@ export function computeSourceRanking(
       });
   }
   // Order on the FINAL acceptance (stale-kept docs count as accepted).
+  // Preserve the relevance thresholds. Age and passing comparisons affect
+  // which article the writer reads first and which copy survives syndication.
+  const priority = docs.map((doc, i) => {
+    const score = final[i].score;
+    if (topicType !== 'NEWS_ISSUE') return { value: score, instant: 0 };
+    const term = keyword.trim();
+    const title = doc.title || '';
+    const pos = title.indexOf(term);
+    const comparison = pos >= 0 && /^[가-힣]{2,5}$/.test(term) && (
+      /^(?:은|이|가|도)?\s*(?:아니다|아닌|말고|계보를? 이을|뒤를 이을|(?:의|[,，]?\s*(?:당신의|그의))?\s*후계자)/.test(title.slice(pos + term.length)) ||
+      /(?:제\s*2의|포스트)\s*$/.test(title.slice(0,pos))
+    );
+    const stamp = doc.dateStatus === 'KNOWN' && doc.publishedAt ? Date.parse(doc.publishedAt) : NaN;
+    const instant = Number.isFinite(stamp) && stamp <= now.getTime() ? stamp : 0;
+    return { value: score * (0.82 + 0.18 * final[i].components.freshnessScore) * (comparison ? 0.65 : 1), instant };
+  });
   const order = docs.map((_, i) => i).sort((a, b) => {
     if (final[a].accepted !== final[b].accepted) return final[a].accepted ? -1 : 1;
-    return final[b].score - final[a].score;
+    return priority[b].value - priority[a].value || priority[b].instant - priority[a].instant;
   });
   const acceptedRefs: AcceptedDocRef[] = [];
   for (const i of order) {

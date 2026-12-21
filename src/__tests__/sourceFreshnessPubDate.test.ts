@@ -1,13 +1,31 @@
 import { describe, expect, it } from 'vitest';
 import {
   isStaleSource, mergeRecentFirst, orderNewsWithinKstDay, parseNaverPubDate,
-  parseNaverPublishedAt, resolveSourceDate,
+  parseNaverPublishedAt, resolveSourceDate, isFuturePublication, parseNaverPostDate,
 } from '../content/sourceFreshness';
 import { orderFullTextCandidates } from '../content/fullTextCandidateOrder';
 import { computeSourceRanking } from '../content/sourceRelevanceRanking';
 import type { SourceDocument } from '../content/sourceDocument';
 
 describe('parseNaverPubDate', () => {
+  it('rejects impossible dates before Date.parse can roll them into another month', () => {
+    expect(parseNaverPostDate('20260229')).toBe('');
+    expect(parseNaverPostDate('20240229')).toBe('2024-02-29');
+    expect(parseNaverPubDate('2026-04-31T15:01:00Z')).toBe('');
+    expect(parseNaverPublishedAt('Tue, 31 Feb 2026 09:00:00 +0900')).toBeUndefined();
+  });
+
+  it('rejects future publication metadata without treating upcoming events as future publications', () => {
+    const now = new Date('2026-05-10T15:02:00Z');
+    expect(isFuturePublication({ postdate: '20260511' }, now)).toBe(false);
+    expect(isFuturePublication({ postdate: '20260512' }, now)).toBe(true);
+    expect(isFuturePublication({ pubDate: '2026-05-12' }, now)).toBe(true);
+    expect(isFuturePublication({ pubDate: 'Mon, 11 May 2026 00:02:00 +0900' }, now)).toBe(false);
+    expect(isFuturePublication({ pubDate: 'Mon, 11 May 2026 00:02:01 +0900' }, now)).toBe(true);
+    const preview = { title: '2027년 경기 일정 발표', pubDate: '2026-05-10T15:01:59Z' };
+    expect(isFuturePublication(preview, now)).toBe(false);
+    expect(isFuturePublication({}, now)).toBe(false);
+  });
   it('parses the news API RFC 822 shape', () => {
     expect(parseNaverPubDate('Mon, 23 Jun 2026 09:00:00 +0900')).toBe('2026-06-23');
   });

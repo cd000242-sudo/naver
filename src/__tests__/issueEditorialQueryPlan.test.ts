@@ -16,6 +16,15 @@ const modelResponse = (subjectType = 'celebrity') => JSON.stringify({
 });
 
 describe('editorial roles in image query planning', () => {
+  it('uses the article’s explicit public performer attribution for airport fashion, never the name alone',async()=>{
+    const model=async()=>JSON.stringify({mainSubject:'장원영',subjectType:'private',sets:[{index:1,koreanQuery:'장원영 공항패션'}]});
+    const title='장원영 공항패션, 아이보리 퍼를 고른 이유';
+    const plan=(intro:string)=>buildIssueQueryPlan(title,[{title:'🖼️ 썸네일',body:intro}],model,intro);
+    expect((await plan('가수 장원영이 김포공항에서 일본으로 출국했다.')).subjectType).toBe('celebrity');
+    expect((await plan('공항에서 만난 일반인 장원영의 코디')).subjectType).toBe('private');
+    expect((await plan('가수 장원영과 동명이인인 승객의 사연')).subjectType).toBe('private');
+    expect(buildFanoutPrompt(title,sections)).toContain('공항패션');
+  });
   it('sends all six section contexts and editorial guidance to the chosen planner', async () => {
     const caller = vi.fn(async (_prompt: string) => modelResponse());
     await buildIssueQueryPlan('가인의 근황', sections, caller, '근황을 살펴봅니다.');
