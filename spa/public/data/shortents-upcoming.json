@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T03:38:26.220Z",
+ "builtAt": "2026-12-21T03:48:30.298Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,54 +11,86 @@
  "measured": 28,
  "candidates": [
   {
-   "keyword": "한준호 행안위 출석",
+   "keyword": "김기연 배정대 트레이드",
    "sources": [
     "daum"
    ],
-   "articles90": 48,
-   "recent20": 6,
-   "press": 29,
-   "firstArticleAt": "2026-12-21T02:09:00.000Z",
-   "exclusive": false,
+   "articles90": 32,
+   "recent20": 2,
+   "press": 30,
+   "firstArticleAt": "2026-12-21T02:30:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "한준호 불참했는데...이재명 대통령 귀국 현장에 대신 나온 '이 사람'",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-21T03:34:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1185007"
+     "title": "‘사인 앤 트레이드’ 두산이 먼저 요청했다! 정수빈 44억 잔류→왜 또...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-21T03:43:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/109/0005655771"
     },
     {
-     "title": "‘한준호 장관님 SNS 비공개로 하신 이유가?’⋯韓 “직무에 최선 다하...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-21T03:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001239397?sid=100"
+     "title": "‘3년 14억 원’ 배정대, 사인 앤 트레이드로 두산 유니폼 입는다…김기...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-21T03:41:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/410/0001150772"
     },
     {
-     "title": "'이해충돌 논란' 한준호 장관, 김종철 경찰청장과 '어색한 동석' [TF사진...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-21T03:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000563778?sid=100"
+     "title": "구자욱-홍창기 놓쳤지만, 배정대 데려왔다! 두산 FA 시장 철수 NO, 이미 ...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-21T03:26:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/477/0000644569"
     }
    ]
   },
   {
-   "keyword": "학폭 대입 반영",
+   "keyword": "학폭 입학 취소 추진",
    "sources": [
     "daum"
    ],
-   "articles90": 29,
-   "recent20": 5,
-   "press": 27,
+   "articles90": 27,
+   "recent20": 3,
+   "press": 25,
    "firstArticleAt": "2026-12-21T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "모든 학폭 이력 대입에 반영...입학 취소도 가능",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T03:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449753?sid=102"
+     "title": "중대 학폭 드러나면 대학 입학까지 날아간다 [세상&]",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-21T03:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002739813?sid=102"
+    },
+    {
+     "title": "고교 졸업 때까지 모든 학폭 대입 반영…합격 후에도 입학 취소 가능",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-21T03:40:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97194"
+    },
+    {
+     "title": "교원 학폭 갈등 조정권 보장…민·형사 면책 추진",
+     "press": "hangyo.com",
+     "publishedAt": "2026-12-21T03:30:00.000Z",
+     "link": "https://www.hangyo.com/news/article.html?no=110494"
+    }
+   ]
+  },
+  {
+   "keyword": "학폭 대입 불이익 강화",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 23,
+   "recent20": 2,
+   "press": 22,
+   "firstArticleAt": "2026-12-21T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중대 학폭 드러나면 대학 입학까지 날아간다 [세상&]",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-21T03:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002739813?sid=102"
     },
     {
      "title": "교원 학폭 갈등 조정권 보장…민·형사 면책 추진",
@@ -75,50 +107,23 @@
    ]
   },
   {
-   "keyword": "두산 배정대 영입",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 25,
-   "recent20": 2,
-   "press": 24,
-   "firstArticleAt": "2026-12-21T02:26:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "구자욱-홍창기 놓쳤지만, 배정대 데려왔다! 두산 FA 시장 철수 NO, 이미 ...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-21T03:26:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/477/0000644569"
-    },
-    {
-     "title": "두산-kt와 사인＆트레이드...두산은 외야 해결사 얻고, kt는 뎁스 강화",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-21T03:21:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/081/0003710799"
-    },
-    {
-     "title": "프로야구 두산, FA 배정대 사인 앤드 트레이드로 영입",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-21T03:10:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/023/0004016612"
-    }
-   ]
-  },
-  {
    "keyword": "조작기소 특검 출범",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 34,
-   "recent20": 11,
-   "press": 20,
-   "firstArticleAt": "2026-12-21T02:09:00.000Z",
+   "articles90": 31,
+   "recent20": 5,
+   "press": 19,
+   "firstArticleAt": "2026-12-21T02:24:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "이임성 조작기소 특검 출범",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T03:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014396597?sid=102"
+    },
     {
      "title": "조작기소 특검 \"형사절차 반드시 지켜야…위법 엄격하게 볼 것\"(종합)",
      "press": "news1.kr",
@@ -130,77 +135,6 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-21T03:32:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009356516?sid=102"
-    },
-    {
-     "title": "[종합] 이임성 \"특검 임명, 기존 절차와 다르지 않아\"…재판 관여 우려...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T03:30:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221000706"
-    }
-   ]
-  },
-  {
-   "keyword": "역외탈세 46명 세무조사",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 23,
-   "recent20": 0,
-   "press": 20,
-   "firstArticleAt": "2026-12-21T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "회삿돈 해외 빼돌려 호화 생활…역외탈세자 46명 세무조사",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-21T03:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317210?sid=101"
-    },
-    {
-     "title": "250억 하와이 저택에 100억 미술품까지…국세청, 역외탈세 46명 정조준",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-21T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428625?sid=101"
-    },
-    {
-     "title": "[사례] 하와이 저택 사고 슈퍼카 타고…사주 일가의 역외탈세 천태만상",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-21T03:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396617?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "서강대교 고공 시위",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 39,
-   "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-21T02:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"국민명령서 발표\" 현수막 내걸고…서강대교 도로에서 고공시위",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-21T03:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412010?sid=102"
-    },
-    {
-     "title": "고공시위로 서강대교 통행제한‥'생방송 연결' 요구",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-21T03:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543453?sid=102"
-    },
-    {
-     "title": "서강대교서 고공 시위…왕복 6개 차로 중 4개 차로 통제",
-     "press": "idsn.co.kr",
-     "publishedAt": "2026-12-21T03:20:00.000Z",
-     "link": "https://idsn.co.kr/news/view/1065582824223732"
     }
    ]
   },
@@ -209,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
+   "articles90": 20,
    "recent20": 2,
    "press": 18,
    "firstArticleAt": "2026-12-21T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "청년들 '이러니까 서울 간다'",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-21T03:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550523?sid=103"
+    },
     {
      "title": "충청권 청년 '양질의 일자리' 진입률 수도권과 비슷... 성별 격차는 2배",
      "press": "chungnamilbo.co.kr",
@@ -227,27 +167,59 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-21T03:19:00.000Z",
      "link": "https://www.newspim.com/news/view/20261221000641"
-    },
-    {
-     "title": "저소득 청년 5명 중 1명 8년째 제자리…고소득 절반은 8년 유지",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-21T03:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550521?sid=103"
     }
    ]
   },
   {
-   "keyword": "국민명령서",
+   "keyword": "한준호 고발 7건 수사",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-21T02:09:00.000Z",
+   "articles90": 16,
+   "recent20": 1,
+   "press": 16,
+   "firstArticleAt": "2026-12-21T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "경찰, 한준호 장관 관련 7건 병합 수사 … 중수청에 통보한 사건은 9788건",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-21T03:46:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150207.html"
+    },
+    {
+     "title": "경찰, 한준호 고발 7건 병합수사…'보도 무마·법카 사용 의혹' 등",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-21T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658716?sid=102"
+    },
+    {
+     "title": "경찰, 한준호 고발 7건 접수…이해충돌 우려에 \"장관, 할 일 명확히 알아...",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-21T03:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983573?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "서강대교 고공 시위",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 22,
+   "recent20": 2,
+   "press": 15,
+   "firstArticleAt": "2026-12-21T02:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[포토] '생방송 연결' 요구하며 서강대교서 고공시위",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-21T03:42:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008618"
+    },
     {
      "title": "\"국민명령서 발표\" 현수막 내걸고…서강대교 도로에서 고공시위",
      "press": "news.sbs.co.kr",
@@ -255,186 +227,179 @@
      "link": "https://n.news.naver.com/mnews/article/055/0001412010?sid=102"
     },
     {
-     "title": "서강대교 고공 농성…'국민명령서' 발표 요구에 출근길 혼란",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-21T03:24:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305892"
+     "title": "고공시위로 서강대교 통행제한‥'생방송 연결' 요구",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T03:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543453?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "사인 앤드 트레이드로",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 0,
+   "press": 15,
+   "firstArticleAt": "2026-12-21T02:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "배정대, 3년 최대 14억에 '사인 앤 트레이드' 두산행…kt는 김기연+천현...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-21T03:20:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/079/0004222352"
     },
     {
-     "title": "서강대교 남단서 '국민명령서' 고공 시위…도로 통제",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T02:50:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221000503"
+     "title": "프로야구 두산, FA 배정대 사인 앤드 트레이드로 영입",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-21T03:10:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/023/0004016612"
+    },
+    {
+     "title": "프로야구 FA 배정대, kt와 사인 앤드 트레이드로 두산 합류",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-21T02:58:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572502"
+    }
+   ]
+  },
+  {
+   "keyword": "홍익표 장관 취임식",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 41,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-21T02:19:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "취임 축하 꽃다발 받은 홍익표 신임 통일부 장관",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T03:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016511353?sid=100"
+    },
+    {
+     "title": "기념촬영하는 홍익표 신임 통일부 장관",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T03:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016511350?sid=100"
+    },
+    {
+     "title": "홍익표 통일부 장관 취임…\"소통과 조율로 한반도 평화 해법 찾겠다\"",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-21T03:36:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174421"
     }
    ]
   },
   {
    "keyword": "전국법관대표회의 임시회의 논의",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 0,
+   "articles90": 16,
+   "recent20": 8,
    "press": 9,
-   "firstArticleAt": "2026-12-21T02:12:00.000Z",
+   "firstArticleAt": "2026-12-21T02:30:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "법관대표들 다시 모였다…'조희대 탄핵 가결' 입장 논의",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-21T03:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412004?sid=102"
+     "title": "전국법관대표회의 임시회의 개의…대법원 상황은?",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016511359?sid=102"
     },
     {
-     "title": "[포착] 전국법관대표회의 참석한 법관대표들 표정…탄핵 가결 후 첫 개...",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-21T03:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892485?sid=102"
+     "title": "전국법관대표회의 열려…대법원 상황은?",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T03:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016511358?sid=102"
     },
     {
-     "title": "전국법관대표회의 임시회의 개의…'검은 넥타이' 법관들, 항의 수위 높...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T02:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168700?sid=102"
+     "title": "전국법관대표회의 임시회의 시작…대법원 상황은?",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T03:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016511355?sid=102"
     }
    ]
   },
   {
-   "keyword": "피지컬 AI 실증랩 투자",
+   "keyword": "LG CNS, 가트너 피지컬 AI 유일 등재",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-21T02:16:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-21T02:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "배경훈 \"피지컬 AI 1강 위해 플랫폼 국산화해야…월드모델·RFM 개발 가속...",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-21T03:02:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724127"
+     "title": "LG CNS, 가트너가 주목한 피지컬 AI 기업…한국 업체 중 유일",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-21T03:46:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853906"
     },
     {
-     "title": "[현장] 피지컬 AI 얼라이언스, 2030년까지 2조 투입…내년 '현장 실증' 승...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T02:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168698?sid=105"
+     "title": "LG CNS, 가트너 피지컬 AI 보고서 등재…\"피지컬웍스로 RX 가속\"",
+     "press": "newslock.co.kr",
+     "publishedAt": "2026-12-21T03:40:00.000Z",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143064"
     },
     {
-     "title": "배경훈 \"2030년 피지컬AI 1강 위해 내년 데이터 실증랩 집중 투자\"(종합...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-21T02:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005859076?sid=105"
+     "title": "LG CNS, 가트너 피지컬 AI 서비스 보고서 '스페셜리스트' 등재 ··· 韓 ...",
+     "press": "datanet.co.kr",
+     "publishedAt": "2026-12-21T02:42:00.000Z",
+     "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301494"
     }
    ]
   },
   {
-   "keyword": "행정",
+   "keyword": "김소유",
    "sources": [
     "google"
-   ],
-   "articles90": 7,
-   "recent20": 6,
-   "press": 6,
-   "firstArticleAt": "2026-12-21T03:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "노경필 법원행정처장 \"국회의 탄핵 관련 자료제출 요구, 직권남용\"(종합...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T03:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009356523?sid=102"
-    },
-    {
-     "title": "트럼프 행정부, 오바마케어 가입 기간 연장",
-     "press": "koreadaily.com",
-     "publishedAt": "2026-12-21T03:30:00.000Z",
-     "link": "https://www.koreadaily.com/article/20261220192826469"
-    },
-    {
-     "title": "선정환 서울시의원, 서울시의회 출입상주기자단 선정 ‘2026 행정사무감...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-21T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710801?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "대학들 총회",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-21T02:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전국으로 번지는 학생총회‥\"23일 국회로 행진\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-21T03:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543444?sid=102"
-    },
-    {
-     "title": "“정치인은 사양합니다”… 학생총회 개인피켓 등 금지",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-21T02:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841490?sid=102"
-    },
-    {
-     "title": "2024년 계엄 vs 2026년 탄핵…대학가 학생총회, 이번엔 국회 겨냥",
-     "press": "kyosu.net",
-     "publishedAt": "2026-12-21T02:54:00.000Z",
-     "link": "https://www.kyosu.net/news/articleView.html?idxno=214051"
-    }
-   ]
-  },
-  {
-   "keyword": "고막남친 임영웅 신년 특집 출연",
-   "sources": [
-    "daum"
    ],
    "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-21T02:28:00.000Z",
+   "firstArticleAt": "2026-12-21T02:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "새해부터 일낸다…임영웅, 우산으로 얼굴 가리고 극비 녹화→마침내 '고...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-21T02:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001412474"
+     "title": "김소유, 12월의 신부 됐다…'절친' 송가인 직접 축가",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-21T03:02:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000499783"
     },
     {
-     "title": "임영웅, 새해 첫날 성시경 만난다…'고막남친' 무대 출격",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T02:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009356350"
+     "title": "김소유 결혼, 송가인·박구윤 축가로 축하",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-21T02:44:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305862"
     },
     {
-     "title": "임영웅, 1월1일 ‘고막남친’ 출연…특별한 새해 선물",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-21T02:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/021/0002841441"
+     "title": "'미스트롯' 김소유, 비연예인과 결혼…송가인·박구윤 축가",
+     "press": "mdtoday.co.kr",
+     "publishedAt": "2026-12-21T02:36:00.000Z",
+     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632896"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1057,
-  "matched": 483,
-  "avgLeadMin": 780,
+  "flagged": 1061,
+  "matched": 482,
+  "avgLeadMin": 779,
   "recent": [
    {
     "keyword": "김민수 3호골 레인저스 승리",
