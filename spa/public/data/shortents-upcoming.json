@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T13:52:48.393Z",
+ "builtAt": "2026-12-21T14:02:52.117Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "학생총회",
    "sources": [
     "google"
    ],
-   "articles90": 61,
-   "recent20": 9,
+   "articles90": 62,
+   "recent20": 8,
    "press": 33,
-   "firstArticleAt": "2026-12-21T12:34:00.000Z",
+   "firstArticleAt": "2026-12-21T12:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'조희대 탄핵 규탄' 부산대 학생총회 2305명 집결…개의 여부 관심",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-21T13:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005458456?sid=102"
+     "title": "[속보] '부마항쟁 발원지' 부산대도 학생총회 성사 눈앞…정족수까지 8...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-21T14:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001047123?sid=102"
     },
     {
-     "title": "부산대 '대법원장 탄핵' 학생총회 2500명 돌파…정족수 500명 남아",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-21T13:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222618?sid=102"
+     "title": "[속보] ‘조희대 탄핵 규탄’ 부산대 학생총회 개의 확정…오후 11시께...",
+     "press": "busan.com",
+     "publishedAt": "2026-12-21T14:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001412841?sid=102"
     },
     {
-     "title": "경북대 총학생회, 대법원장 탄핵 반대 학생총회 '28일 소집'",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T13:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397933?sid=102"
+     "title": "고대 학생총회엔 '민주주의', 동덕여대엔 '불법'… 보수언론의 선택적 ...",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-21T14:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139375?sid=100"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 19,
-   "recent20": 4,
+   "recent20": 2,
    "press": 19,
    "firstArticleAt": "2026-12-21T13:00:00.000Z",
    "exclusive": true,
@@ -77,16 +77,21 @@
   {
    "keyword": "최민희 당원권 2년 정지 확정",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 14,
    "recent20": 1,
-   "press": 14,
-   "firstArticleAt": "2026-12-21T12:27:00.000Z",
+   "press": 12,
+   "firstArticleAt": "2026-12-21T12:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "최민희 \"'김민석 민주당'이 내쳐\"…정청래 \"崔 2년이면 金 20년\"(종합2보...",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T13:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512629?sid=100"
+    },
     {
      "title": "정청래, 최민희 징계 확정에 \"가처분 신청…비대위 불가능\"(종합)",
      "press": "news1.kr",
@@ -98,27 +103,59 @@
      "press": "obsnews.co.kr",
      "publishedAt": "2026-12-21T13:32:00.000Z",
      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547908"
-    },
-    {
-     "title": "최민희 '당원권 정지 2년' 확정…정청래 \"서류 받는 즉시 가처분 신청\"",
-     "press": "hankyung.com",
-     "publishedAt": "2026-12-21T13:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/015/0005368283?sid=100"
     }
    ]
   },
   {
-   "keyword": "신한은행 단독 선두 탈환",
+   "keyword": "유럽 해킹 현금 권고",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-21T13:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "유럽 세무당국·은행 잇따라 해킹…ECB “시스템 마비 대비해 현금 챙겨...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-21T13:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001213130?sid=104"
+    },
+    {
+     "title": "유럽 세무당국·은행 줄줄이 해킹‥ECB \"현금 챙겨라\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T13:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543571?sid=104"
+    },
+    {
+     "title": "유럽 세무당국·은행 연달아 해킹…ECB “현금 챙겨라”",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-21T13:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003490417?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "신한은행 단독 선두",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T12:23:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-21T12:35:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "'델라로사 데뷔전 12점' 신한은행, 하나은행 72-47 완파…단독 선두 탈환",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-21T14:00:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854071"
+    },
     {
      "title": "'25점 차 폭격' 신한은행, 하나은행 72-47 완파... 김지영 더블더블에 단...",
      "press": "stnsports.co.kr",
@@ -126,80 +163,74 @@
      "link": "https://m.sports.naver.com/basketball/article/450/0000156076"
     },
     {
-     "title": "'델라로사 데뷔' 여자농구 신한은행, 최하위 하나은행 대파…단독 선두",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T12:45:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/421/0009357711"
-    },
-    {
-     "title": "[AI상보] '델라로사 데뷔전 12점' 신한은행, 하나은행 72-47 완파…단독...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T12:27:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221001207"
+     "title": "신한은행 단독 선두, 델라로사 데뷔전 활약 속...하나은행에 25점 차 완...",
+     "press": "mediafine.co.kr",
+     "publishedAt": "2026-12-21T13:32:00.000Z",
+     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97216"
     }
    ]
   },
   {
-   "keyword": "횡단보도 건너던 우회전",
+   "keyword": "한영, 시험관 중단",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-21T12:46:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이영자 질문에 속내 털어놓은 박군… 아내 한영이 2년 넘게 겪어야 고충...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-21T13:20:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1185163"
+    },
+    {
+     "title": "“아내밖에 없는데”…박군, 한영 위해 27차례 시험관 시술 중단 (남겨...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-21T13:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005780964"
+    },
+    {
+     "title": "'남겨서 뭐하게' 박군 \"♥한영, 2년 넘게 27번 시험관 시술...결국 아내...",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-21T13:06:00.000Z",
+     "link": "http://www.joynews24.com/view/9990601"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 곡괭이산 위협 이란 대응",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T12:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'우회전 집중단속' 첫날부터...레미콘 치인 10대 참변",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T13:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450036?sid=102"
-    },
-    {
-     "title": "고3 레미콘 사고 사망…잇단 우회전 참변에 3개월 집중단속·무인단속 ...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-21T12:52:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306273"
-    },
-    {
-     "title": "10대 여학생 횡단보도 건너다 우회전 하던 레미콘 트럭에 치여 사망",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-21T12:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001239578?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "선택적 모병제",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-21T12:24:00.000Z",
+   "firstArticleAt": "2026-12-21T12:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'3년 기술집약 부사관' 신설...선택적 모병제 추진",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T13:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450049?sid=100"
+     "title": "트럼프 '곡괭이산' 추가 타격 시사에…이란 \"지푸라기 하나 건드려도 후...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-21T13:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622656?sid=104"
     },
     {
-     "title": "[사설] 선택적 모병제, 금전적 유인보다 전역 후 취업과 연계돼야",
-     "press": "idaegu.co.kr",
-     "publishedAt": "2026-12-21T12:34:00.000Z",
-     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569070"
+     "title": "이란, 美 추가 타격 경고에…\"지푸라기 하나 공격도 넘어가지 않을 것\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-21T13:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005458453?sid=104"
     },
     {
-     "title": "국방부, 내년 '선택적 모병제' 시행…현역병·기술집약 부사관 가운데 ...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-21T12:28:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854062"
+     "title": "트럼프 '곡괭이산' 추가 공격 시사…이란 \"지푸라기 하나라도 대응\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T12:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357710?sid=104"
     }
    ]
   },
@@ -209,7 +240,7 @@
     "daum"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 2,
    "firstArticleAt": "2026-12-21T13:12:00.000Z",
    "exclusive": false,
@@ -238,9 +269,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1096,
-  "matched": 473,
-  "avgLeadMin": 767,
+  "flagged": 1099,
+  "matched": 472,
+  "avgLeadMin": 755,
   "recent": [
    {
     "keyword": "배당",
