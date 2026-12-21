@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T13:02:28.156Z",
+ "builtAt": "2026-12-21T13:12:31.895Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
   {
-   "keyword": "모교 중앙대 학생총회",
+   "keyword": "중앙대 학생총회",
    "sources": [
-    "nate"
+    "google"
    ],
-   "articles90": 54,
-   "recent20": 8,
-   "press": 40,
-   "firstArticleAt": "2026-12-21T11:35:00.000Z",
+   "articles90": 79,
+   "recent20": 20,
+   "press": 45,
+   "firstArticleAt": "2026-12-21T12:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "중앙대 학생총회, 3시간26분 만에 정족수 충족…대법원장 탄핵 규탄안 ...",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-21T12:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005458449?sid=102"
+     "title": "'이재명 대통령 모교' 중앙대 학생총회 개의…13년만",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T13:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412153?sid=102"
     },
     {
-     "title": "[포토] '李 모교' 중앙대 학생총회 개의",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-21T12:56:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459401"
+     "title": "조희대 대법원장 탄핵소추 규탄 학생총회...전국 대학가로 확산",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-21T13:10:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2663663"
     },
     {
-     "title": "중앙대 학생총회 13년 만에 성사…찬반 토론 후 표결",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T12:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938574?sid=102"
+     "title": "계엄 때도 못 열었던 학생총회…'李 모교' 중앙대 13년 만에 열렸다",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-21T13:06:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008915"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 26,
-   "recent20": 6,
-   "press": 23,
-   "firstArticleAt": "2026-12-21T11:34:00.000Z",
+   "articles90": 24,
+   "recent20": 5,
+   "press": 19,
+   "firstArticleAt": "2026-12-21T11:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "최민희, 중징계 확정 총선 막혀…가처분 대응 예고",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T13:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938575?sid=100"
+    },
     {
      "title": "최민희 중징계 확정에 與내홍 재점화…\"파장없어\" \"金도 중징계\"",
      "press": "yna.co.kr",
@@ -61,119 +67,49 @@
      "link": "https://n.news.naver.com/mnews/article/001/0016512617?sid=100"
     },
     {
-     "title": "최민희, '당원권 2년 정지' 확정...민주 후보로 총선 못 나간다",
+     "title": "정청래, 최민희 중징계 확정에 \"부당·과도\"...법적 대응 예고",
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-21T12:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450034?sid=100"
-    },
-    {
-     "title": "[김종석의 왜]최민희 “민주당에 민주 없다”…왜?",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-21T12:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000371510?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/052/0002450035?sid=100"
     }
    ]
   },
   {
    "keyword": "한국",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 11,
+   "articles90": 13,
    "recent20": 9,
    "press": 10,
-   "firstArticleAt": "2026-12-21T12:32:00.000Z",
+   "firstArticleAt": "2026-12-21T12:46:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "석재산업 KS표준 현실화 추진…한국임업진흥원, 23일까지 의견수렴",
+     "press": "woodkorea.co.kr",
+     "publishedAt": "2026-12-21T13:10:00.000Z",
+     "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93338"
+    },
+    {
+     "title": "아디다스, 현지화 전략 진화…한국 기획이 세계로",
+     "press": "apparelnews.co.kr",
+     "publishedAt": "2026-12-21T13:02:00.000Z",
+     "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229751"
+    },
     {
      "title": "한국 남녀 최중량급 간판 김민종·이현지, IJF 두샨베 마스터스서 나란...",
      "press": "sports.donga.com",
      "publishedAt": "2026-12-21T13:01:00.000Z",
      "link": "https://m.sports.naver.com/general/article/382/0001311775"
-    },
-    {
-     "title": "인천 영종구, 재난대응 안전한국훈련 우수기관 선정",
-     "press": "globalepic.co.kr",
-     "publishedAt": "2026-12-21T13:00:00.000Z",
-     "link": "https://www.globalepic.co.kr/view.php?ud=2026122116135328146e1e092a28_29"
-    },
-    {
-     "title": "세계 기선전 8강 7명이 한국…신진서·김명훈·이원도·신민준·강동윤...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-21T12:54:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/445/0000499962"
-    }
-   ]
-  },
-  {
-   "keyword": "서울행정법원 탄핵 반대",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-21T11:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울행정법원, 조희대 탄핵소추 반대 공동 입장 채택",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-21T12:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000164569?sid=102"
-    },
-    {
-     "title": "조희대 탄핵에 전국 법관들 집단 반발…27개 법원서 우려·유감 표명",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-21T12:20:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=20261221211656822e30fcb1ba8_1"
-    },
-    {
-     "title": "‘검은 넥타이’ 법관 대표들…“대법원장 탄핵 깊은 유감”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-21T12:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317563?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이현이 속옷 차림으로 혼났다",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T11:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이현이 \"티팬티 안 입어서 속옷 차림으로 1시간 혼나\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-21T13:01:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331927"
-    },
-    {
-     "title": "이현이 송해나, 모델 군기 폭로 \"속옷 차림으로 벌섰다\"",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-21T12:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000057029"
-    },
-    {
-     "title": "이현이, 충격의 '모델 군기' 폭로 \"속옷 차림으로 몇 시간 혼나\"('짠한형...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-21T11:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000644632"
     }
    ]
   },
   {
    "keyword": "선택적 모병제",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 5,
@@ -200,38 +136,6 @@
      "press": "idaegu.co.kr",
      "publishedAt": "2026-12-21T12:24:00.000Z",
      "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569057"
-    }
-   ]
-  },
-  {
-   "keyword": "3년 복무에 내년부터",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T11:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "당정, 현역병 간부지원제에 '3년 기술부사관' 신설…장려금 1천200만원",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-21T12:26:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890037"
-    },
-    {
-     "title": "병역은 징병제, 전문직은 선택형…드론·AI 부사관 3년제 시동",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-21T12:26:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=202612211812559962c80e3d9589_1"
-    },
-    {
-     "title": "내년부터 ‘선택적 모병제’…3년 복무 ‘기술집약 부사관’ 신설",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-21T12:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003490409?sid=100"
     }
    ]
   },
@@ -266,46 +170,32 @@
      "link": "https://m.sports.naver.com/basketball/article/076/0004477079"
     }
    ]
-  },
-  {
-   "keyword": "의정부",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-21T11:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[의정부 소식] 교통신호부터 8호선 연장까지···의정부시 철도교통과...",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-21T12:40:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506980"
-    },
-    {
-     "title": "[의정부시의회 소식] 의정부시의회, '100일간 사랑릴레이 배턴 잇기' 이...",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-21T12:27:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506986"
-    },
-    {
-     "title": "의정부시, 지역 병원 6곳과 감염병 공동 대응 구체화",
-     "press": "cnbnews.com",
-     "publishedAt": "2026-12-21T11:42:00.000Z",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1029643"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
   "flagged": 1094,
-  "matched": 473,
-  "avgLeadMin": 801,
+  "matched": 476,
+  "avgLeadMin": 797,
   "recent": [
+   {
+    "keyword": "현대차 주가",
+    "hitKeyword": "현대차 급등 코스피 상승",
+    "hitAt": "2026-12-21T22:00:00+09:00",
+    "leadMin": 411
+   },
+   {
+    "keyword": "건너던 여학생 우회전",
+    "hitKeyword": "레미콘 여학생 사망",
+    "hitAt": "2026-12-21T22:00:00+09:00",
+    "leadMin": 199
+   },
+   {
+    "keyword": "신한은행 단독 선두",
+    "hitKeyword": "신한은행 하나은행 완파",
+    "hitAt": "2026-12-21T22:00:00+09:00",
+    "leadMin": 18
+   },
    {
     "keyword": "경기를 연속골 황희찬",
     "hitKeyword": "황희찬 2경기 연속골",
@@ -347,24 +237,6 @@
     "hitKeyword": "세계기선전 한국 8강",
     "hitAt": "2026-12-21T20:30:00+09:00",
     "leadMin": 28
-   },
-   {
-    "keyword": "한국은행 지방 이전 반대",
-    "hitKeyword": "한은 지방 이전 갈등",
-    "hitAt": "2026-12-21T20:00:00+09:00",
-    "leadMin": 361
-   },
-   {
-    "keyword": "대구 레미콘 사고",
-    "hitKeyword": "고3 레미콘 사고 사망",
-    "hitAt": "2026-12-21T20:00:00+09:00",
-    "leadMin": 139
-   },
-   {
-    "keyword": "올해의 기자상 수상",
-    "hitKeyword": "갤럽 올해의 가수 선정",
-    "hitAt": "2026-12-21T20:00:00+09:00",
-    "leadMin": 109
    }
   ]
  }
