@@ -63,7 +63,7 @@ describe('situation depth contract', () => {
   it('이슈 글에는 구매 조건 대신 장면 전개를 적용하고 다른 모드의 계약을 유지한다', () => {
     const gen = read('contentGenerator.ts');
     // finalContract 분기 밖에서 무조건 조립된다
-    expect(gen).toContain('const situationDepth = usesIssueStoryTitle');
+    expect(gen).toMatch(/const situationDepth = \[\s*usesIssueStoryTitle \? STORY_DEPTH : buildSituationDepthContract\(source as any\),\s*contentMode === 'homefeed' \? currentStoryBrief\(categoryHint, primaryKeyword\) : ''/);
     expect(gen).toContain(': buildSituationDepthContract(source as any)');
     expect(gen).toContain('source: issueHint.upgraded ? { ...source, categoryHint } : source');
     expect(gen).toMatch(/\$\{jsonOutputFormat\}\\n\\n\$\{situationDepth\}/);

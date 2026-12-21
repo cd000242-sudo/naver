@@ -1,3 +1,4 @@
+import { applyKeywordPrefixToTitle as rendererTitle } from '../renderer/utils/titleUtils.js';
 import { describe, expect, it } from 'vitest';
 import { applyKeywordPrefixToTitle } from '../contentKeywordPrefix.js';
 import { decideKeywordPrefix } from '../content/keywordTitlePrefixPolicy.js';
@@ -8,6 +9,7 @@ describe('live keyword draft regressions',()=>{
   it('does not prepend the same person to an airport outfit title',()=>{
     const t='짧은 퍼 재킷 아래 은빛 스커트가 길게, 장원영의 출국길 조합';
     expect(applyKeywordPrefixToTitle(t,'장원영 공항패션',{homefeed:true})).toBe(t);
+    expect(rendererTitle(t,'장원영 공항패션')).toBe(t);
     expect(decideKeywordPrefix('장원영 공항패션',t).shouldPrefix).toBe(false);
     expect(decideKeywordPrefix('장원영 공항패션','장원영의 출국길 인사').shouldPrefix).toBe(true);
     expect(decideKeywordPrefix('장원영 공항패션','카리나의 출국길 재킷').shouldPrefix).toBe(true);

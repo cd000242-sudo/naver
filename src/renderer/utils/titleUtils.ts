@@ -1,3 +1,5 @@
+import { coversAirportLook } from '../../content/keywordTitlePrefixPolicy.js';
+
 export function collapseDuplicateLeadingYearTitle(title: string): string {
     let next = String(title || '')
         .replace(/[\r\n]+/g, ' ')
@@ -52,6 +54,7 @@ export function applyKeywordPrefixToTitle(title: string, keyword: string): strin
 
     const cleanTitle = collapseDuplicateLeadingYearTitle((title || '').trim());
     if (!cleanTitle) return cleanKeyword;
+    if (coversAirportLook(cleanKeyword, cleanTitle)) return cleanTitle;
 
     // ✅ [2026-02-08] 강화된 중복 방지: 키워드의 모든 토큰이 이미 제목에 포함되어 있으면 접두사 불필요
     const keywordTokens = cleanKeyword
