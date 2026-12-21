@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T17:54:29.253Z",
+ "builtAt": "2026-12-21T18:04:34.612Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "중앙대 학생총회 결의안 가결",
    "sources": [
     "daum"
    ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-21T16:26:00.000Z",
+   "articles90": 12,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-21T16:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -39,39 +39,6 @@
      "press": "imaeil.com",
      "publishedAt": "2026-12-21T17:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/088/0001047132?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "시장",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T16:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "허태정 대전시장, 공공기관 이전부터 미래사업까지 '전방위 총력전'… ...",
-     "press": "tournews21.com",
-     "publishedAt": "2026-12-21T17:22:00.000Z",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=150945"
-    },
-    {
-     "title": "\"20% 얇아진 OLED 편광필름\"…효성 신화인터텍, 中 시장 공략 '박차'",
-     "press": "apnews.kr",
-     "publishedAt": "2026-12-21T16:50:00.000Z",
-     "link": "https://www.apnews.kr/news/articleView.html?idxno=3054451"
-    },
-    {
-     "title": "240만 대구시민의 염원 이룬다…추경호 대구시장, '복합형 돔구장 유치...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-21T16:32:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221223119475"
     }
    ]
   }
