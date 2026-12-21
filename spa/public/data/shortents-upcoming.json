@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T12:12:07.776Z",
+ "builtAt": "2026-12-21T12:22:11.916Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 24,
  "candidates": [
-  {
-   "keyword": "최민희 당원권 2년 정지 확정",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 42,
-   "recent20": 2,
-   "press": 36,
-   "firstArticleAt": "2026-12-21T10:43:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "최민희 '중징계' 확정, 차기총선 출마 불가…친청계 \"부당·불의\" 격앙",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-21T12:08:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791459"
-    },
-    {
-     "title": "최민희, '당원권 2년 정지' 확정...민주 후보로 총선 못 나간다",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T12:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450016?sid=100"
-    },
-    {
-     "title": "최민희 당원권 2년 정지 확정…울먹인 정청래 “김민석은 20년”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-21T11:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574188?sid=100"
-    }
-   ]
-  },
   {
    "keyword": "학생총회",
    "sources": [
     "google"
    ],
-   "articles90": 55,
-   "recent20": 28,
+   "articles90": 50,
+   "recent20": 37,
    "press": 31,
-   "firstArticleAt": "2026-12-21T10:44:00.000Z",
+   "firstArticleAt": "2026-12-21T11:35:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보]李 모교 중앙대서도 학생총회 열렸다…정족수 2384명 모여 개의",
-     "press": "donga.com",
-     "publishedAt": "2026-12-21T12:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771409?sid=102"
+     "title": "이재명 모교 중앙대, 13년 만에 학생총회…조희대 탄핵 규탄 논의",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-21T12:20:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221211549423"
     },
     {
-     "title": "개의 정족수 채운 중앙대 학생총회",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T12:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016512574?sid=102"
+     "title": "전남대 총학, 23일 '조희대 대법원장 탄핵소추' 학생총회",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-21T12:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124134?sid=102"
     },
     {
-     "title": "'李대통령 모교' 중앙대 학생총회 개의…13년만(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T12:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016512573?sid=102"
+     "title": "[속보]중앙대, '조희대 탄핵소추 규탄' 학생총회 개의 정족수 2384명 충족",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-21T12:18:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150418.html"
+    }
+   ]
+  },
+  {
+   "keyword": "최민희 당원권 2년 정지 확정",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 37,
+   "recent20": 6,
+   "press": 31,
+   "firstArticleAt": "2026-12-21T10:54:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "울먹인 정청래 “최민희가 징계 2년이면 김민석은 20년”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-21T12:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016692?sid=100"
+    },
+    {
+     "title": "정청래 “최민희가 2년이면 김민석은 20년”…가처분 신청 예고",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-21T12:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428917?sid=100"
+    },
+    {
+     "title": "최민희 ‘당원권 정지 2년’ 확정…당 내홍 재점화",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-21T12:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003490411?sid=100"
     }
    ]
   },
@@ -79,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
+   "articles90": 17,
    "recent20": 3,
    "press": 15,
-   "firstArticleAt": "2026-12-21T10:52:00.000Z",
+   "firstArticleAt": "2026-12-21T10:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "조희대 탄핵에 전국 법관들 집단 반발…27개 법원서 우려·유감 표명",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-21T12:20:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=20261221211656822e30fcb1ba8_1"
+    },
+    {
+     "title": "‘검은 넥타이’ 법관 대표들…“대법원장 탄핵 깊은 유감”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-21T12:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012317563?sid=102"
+    },
     {
      "title": "서울행정법원도 조희대 탄핵 반대⋯\"사법권 독립 본질 훼손\"",
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-21T12:04:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2663658"
-    },
-    {
-     "title": "법관회의 의장 “조 탄핵에 깊은 우려·유감” 이례적 입장문 낭독",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-21T12:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003490400?sid=102"
-    },
-    {
-     "title": "변호사들도 거리서 규탄 집회…전국 법원으로 '탄핵 반발' 확산",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-21T12:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658837?sid=102"
     }
    ]
   },
@@ -112,69 +112,133 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 9,
-   "recent20": 8,
+   "articles90": 10,
+   "recent20": 6,
    "press": 8,
-   "firstArticleAt": "2026-12-21T11:50:00.000Z",
+   "firstArticleAt": "2026-12-21T11:56:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "경희대·시립대·한국외대, 22일 연합 시국대회…대학가 학생총회도 '확...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-21T12:16:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221001205"
+    },
+    {
+     "title": "‘한국 좋아’ 외국인들 숙소 안 들어가고 “밤마다 뭐 해?”…예약 2.8...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-21T12:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004695207?sid=102"
+    },
     {
      "title": "“남의 집에 살며 연애를?”…中 사로잡은 한국 남녀 ‘집 바꾸기’ 예...",
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-21T12:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003710987?sid=104"
-    },
-    {
-     "title": "'8강에 7명' 한국 바둑, 세계기선전 2년 연속 우승 청신호...중국은 딩하...",
-     "press": "maniareport.com",
-     "publishedAt": "2026-12-21T12:06:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/425/0000216298"
-    },
-    {
-     "title": "경희대·시립대·한국외대 총학, 내일 연합 시국대회…“탄핵 반대 95%”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-21T12:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317559?sid=102"
     }
    ]
   },
   {
-   "keyword": "남종섭 지방의회법 제정",
+   "keyword": "3년 복무에 내년부터",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T10:48:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-21T11:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "남종섭 시도의장協 회장 '지방의회법 제정 이후' 방향 제시...원주 임시...",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-21T11:30:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3789034"
+     "title": "내년부터 ‘선택적 모병제’…3년 복무 ‘기술집약 부사관’ 신설",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-21T12:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003490409?sid=100"
     },
     {
-     "title": "남종섭 경기도의회 의장, 지방의회법 제정 넘어 시행 준비 나선다",
-     "press": "newstown.co.kr",
-     "publishedAt": "2026-12-21T11:04:00.000Z",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726319"
+     "title": "내년 '선택적 모병제'…3년 복무 기술 부사관",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T11:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412140?sid=100"
     },
     {
-     "title": "남종섭 의장, 지방의회법 제정 마지막 고비 넘는다...후속 제도 정비·권...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-21T10:48:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221192718360"
+     "title": "선택적 모병제 내년 하반기 추진…3년 복무 월평균 400만원, 청년들 선택...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-21T11:32:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306223"
+    }
+   ]
+  },
+  {
+   "keyword": "부산대 총회 참석 줄",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T11:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "칼바람 속 넉터 지킨 부산대생…밤 9시 1832명 집결",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-21T12:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000164568?sid=102"
+    },
+    {
+     "title": "[르포] 두꺼운 외투 껴입고 과제하며…부산대 학생총회 1600여명 집결",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-21T12:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222610?sid=102"
+    },
+    {
+     "title": "중앙대 학생총회 재석 1802명…2년 전 계엄 총회 규모 넘어서",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T11:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014397871?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "천대엽",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T11:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "천대엽 대행, 전원합의체 심리 진행",
+     "press": "segye.com",
+     "publishedAt": "2026-12-21T12:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004184784?sid=102"
+    },
+    {
+     "title": "대법 \"천대엽, 전원합의체 심리 진행…법원장 인사 보류\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-21T11:28:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547864"
+    },
+    {
+     "title": "천대엽 권한대행, 전합 심리·내년 정기인사 진행…법원장 인사는 보류",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-21T11:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658832?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1090,
+  "flagged": 1092,
   "matched": 480,
   "avgLeadMin": 798,
   "recent": [
