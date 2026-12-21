@@ -4,6 +4,7 @@
  * 키워드/제품명 prefix 보장 + review 제목 정제. 모두 pure (console.log only).
  */
 
+import { coversAirportLook } from './content/keywordTitlePrefixPolicy.js';
 import type { StructuredContent } from './contentGenerator';
 import { collapseDuplicateLeadingYearTitle } from './contentTitleYearGuard';
 import { normalizeTitleWhitespace } from './contentTextHelpers';
@@ -94,6 +95,7 @@ export function applyKeywordPrefixToTitle(title: string, keyword: string, option
   const cleanTitle = collapseDuplicateLeadingYearTitle((title || '').trim());
   if (!cleanTitle) return cleanKeyword;
   if (options?.homefeed && !options.ensureFront3) {
+    if (coversAirportLook(cleanKeyword, cleanTitle)) return cleanTitle;
     const headline = cohortJobHeadline(cleanTitle, cleanKeyword);
     if (headline) {
       const size = (value: string) => useWidth ? measureTitleWidth(value) : value.length;

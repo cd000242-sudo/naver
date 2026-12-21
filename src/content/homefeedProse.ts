@@ -4,6 +4,7 @@ export const HOMEFEED_VOICE = [
   '[퇴고할 때]',
   '한 사람에게 이야기하듯 첫 문장부터 한 목소리로 쓴다. 앞에서 주어가 분명하면 이름과 직함을 문장마다 붙이지 않는다. 존댓말이라면 해요체를 중심으로 쓰고 문장 끝만 번갈아 바꾸지 않는다. 직접 인용과 사용자가 지정한 말투는 그대로 둔다.',
   '“~라는 점이 저는 눈에 들어왔습니다”처럼 감상을 설명하지 말고 무엇이 의외였는지 바로 쓴다. 소제목은 장면이나 사물을 짧게 짚고 첫 문장은 그다음 이야기로 들어간다. 사진에서 확인할 수 없는 감각이나 경험은 보태지 않는다.',
+  '직접 인용이 있으면 그 문단에서는 발언을 한 번만 전한다. 바로 앞에서 같은 발언을 간접 화법으로 먼저 말하지 않는다. 인용 전에는 질문이 나온 배경, 뒤에는 그 말이 바꾼 판단 중 필요한 것 하나만 둔다. 시간·기록·소재는 독자의 궁금증에 필요한 만큼만 쓰고 제품 사양표나 전환용 질문은 뺀다.',
   '제출 전 마지막 두 문단을 한 문장씩 대조한다. 같은 발언·기록·계획이 두 번 나오면 날짜나 조건이 더 뚜렷한 쪽에만 담고, 남은 새 사실은 그 옆에 붙인다. 인용문 직전과 직후에 같은 말을 풀어 쓰지 않는다. 끝에는 새 정보가 없으면 문단을 추가하지 않는다.',
 ].join('\n');
 
@@ -30,12 +31,21 @@ function expandedPlan(short: string, long: string): boolean {
   return !!full && brief.slice(1).every((part,i) => full[i+1] === part);
 }
 
+// Only skip a vague lead-in when the very next sentence dates the same tenure explicitly.
+function datedTenure(s: string, next?: string): boolean {
+  if (!next || !/\d{4}년부터/.test(next)) return false;
+  const match = /^([가-힣]{2,6}[이가]) ([가-힣 ]{2,20}[을를]) 맡아온 기간은 (?:길어요|깁니다|길죠)\.$/.exec(s);
+  if (!match || /아니|않|없|못|취소|부인|오보|정정/.test(next)) return false;
+  return next.includes(match[1] + ' ') && next.includes(match[2] + ' 맡아왔');
+}
+
 function compact(lines: string[]): string[] {
   const groups = lines.map(sentences);
   const kept = groups.map((group,i) => group.filter((s,j) => {
     if (s.length < 20) return true;
     const before = groups[i-1] || [];
     const after = groups[i+1] || [];
+    if (datedTenure(s,group[j+1] ?? after[0])) return false;
     const previous = j ? group[j-1] : before[before.length-1];
     if (previous && key(s) === key(previous)) return false;
     return ![...before,...after].some(other => expandedPlan(s,other));

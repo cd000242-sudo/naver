@@ -127,22 +127,22 @@ export async function insertPreviewDialog(frame:Frame,page:Page,url:string,contr
         if (await clickVisible(frame,confirm)) {
           inserted=true;
           await controls.delay(350);
-          return true;
+          break;
         }
         if (!await field.isVisible()) break;
       }
       break;
     }
-    return false;
   } finally {
     if (!inserted) {
       await page.keyboard.press('Escape');
       await controls.delay(200);
     }
-    for (const field of await frame.$$(input)) {
-      if (await field.isVisible()) throw new Error('POST_TAIL_INCOMPLETE: 이전글 링크 창이 닫히지 않아 입력을 멈췄습니다.');
-    }
   }
+  for (const field of await frame.$$(input)) {
+    if (await field.isVisible()) throw new Error('POST_TAIL_INCOMPLETE: 이전글 링크 창이 닫히지 않아 입력을 멈췄습니다.');
+  }
+  return inserted;
 }
 
 export function blankTailAfterCard() {

@@ -895,7 +895,8 @@ export async function generateContentFromUrl(
       if (/^https?:\/\//i.test(currentTitle.trim())) {
         console.warn(`[GenerateContent] ⚠️ currentTitle이 URL이므로 키워드 접두사 건너뛰: "${currentTitle.substring(0, 60)}"`);
       } else {
-        structuredContent.selectedTitle = applyKeywordPrefixToTitle(currentTitle, coreKeyword);
+        structuredContent.selectedTitle = contentMode === 'homefeed' && currentTitle && !decideKeywordPrefix(coreKeyword, currentTitle).shouldPrefix
+          ? currentTitle : applyKeywordPrefixToTitle(currentTitle, coreKeyword);
         console.log('[GenerateContent] 키워드 접두사/중복 정규화:', { coreKeyword, result: structuredContent.selectedTitle });
       } // ✅ [2026-03-10] URL 방어 블록 닫는 괄호
       // titleAlternatives와 titleCandidates는 중복 체크 없이 그대로 유지 (contentGenerator.ts에서 이미 처리됨)

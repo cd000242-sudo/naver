@@ -79,6 +79,13 @@ export function measureKeywordCoverage(keyword: string, title: string): KeywordC
   return { covered, total: tokens.length, ratio: covered / tokens.length };
 }
 
+/** A person's airport look is covered by the name, a travel scene and a visible outfit detail. */
+export function coversAirportLook(keyword: string, title: string): boolean {
+  const name = /^([가-힣]{2,6})\s+공항\s*(?:패션|룩)$/.exec(keyword.trim())?.[1];
+  return !!name && title.includes(name) && /공항|출국길|입국길/.test(title)
+    && /재킷|자켓|치마|스커트|바지|팬츠|니트|코트|패딩|원피스|가방|부츠|블라우스|셔츠|드레스|데님|스니커즈|트렌치/.test(title);
+}
+
 export function decideKeywordPrefix(keyword: string, title: string): KeywordPrefixDecision {
   const kw = String(keyword || '').trim();
   const t = String(title || '').trim();
@@ -104,7 +111,7 @@ export function decideKeywordPrefix(keyword: string, title: string): KeywordPref
 
   const titleNorm = normalize(t);
   const covered = tokens.filter((token) => titleNorm.includes(normalize(token))).length;
-  const enough = covered * 3 >= tokens.length * 2; // 2/3 이상
+  const enough = covered * 3 >= tokens.length * 2 || coversAirportLook(kw,t); // 2/3 이상
 
   return {
     shouldPrefix: !enough,
