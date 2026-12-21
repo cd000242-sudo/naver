@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T15:03:20.757Z",
+ "builtAt": "2026-12-21T15:13:27.797Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,18 +15,18 @@
    "sources": [
     "daum"
    ],
-   "articles90": 60,
-   "recent20": 20,
-   "press": 35,
+   "articles90": 61,
+   "recent20": 9,
+   "press": 36,
    "firstArticleAt": "2026-12-21T14:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'李대통령 모교' 중앙대, '조희대 탄핵 규탄 결의안' 가결…찬성률 90%",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-21T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144834?sid=100"
+     "title": "‘李 모교’ 중앙대도 조희대 탄핵 규탄 결의⋯부산대·연세대도 총회 ...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-21T15:08:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2663674"
     },
     {
      "title": "중앙대 학생총회, 13년 만에 '탄핵 규탄' 결의안 가결…찬성 2천521표",
@@ -35,10 +35,10 @@
      "link": "https://www.gokorea.kr/news/articleView.html?idxno=890044"
     },
     {
-     "title": "李 대통령 모교 '중앙대' 학생총회서 조희대 탄핵소추 규탄 결의안 가결",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-21T15:00:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322498"
+     "title": "'李대통령 모교' 중앙대, '조희대 탄핵 규탄 결의안' 가결…찬성률 90%",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-21T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144834?sid=100"
     }
    ]
   },
@@ -75,6 +75,38 @@
    ]
   },
   {
+   "keyword": "졸업하면 입학 취소",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T14:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "수능 뒤 학폭도 대입 반영…대학 입학 취소까지 가능",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-21T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574218?sid=102"
+    },
+    {
+     "title": "모든 학폭 이력 대입에 반영...입학 취소도 가능",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T14:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450065?sid=102"
+    },
+    {
+     "title": "뒤늦게 드러난 학폭도 대입 반영…입학 취소도 가능",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T14:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938579?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "박군, 한영 위해 시술 중단",
    "sources": [
     "nate"
@@ -105,13 +137,45 @@
      "link": "https://m.entertain.naver.com/article/312/0000789942"
     }
    ]
+  },
+  {
+   "keyword": "이시아",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T13:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'솔로라서2' 이시아, 사람들 밟는 황토를 얼굴에…이이경 \"기안84 긴장해...",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-21T14:43:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331936"
+    },
+    {
+     "title": "‘시그널’ 이시아, 35만 게임 유튜버였다 “환갑 아줌마 절벽” 악플 ...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-21T14:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001199031"
+    },
+    {
+     "title": "'솔로라서2' 이시아, '고인물' 게임 유튜버 일상 공개 \"'곧 환갑' '절벽...",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-21T13:48:00.000Z",
+     "link": "http://www.joynews24.com/view/9990605"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1097,
-  "matched": 473,
-  "avgLeadMin": 741,
+  "flagged": 1095,
+  "matched": 470,
+  "avgLeadMin": 724,
   "recent": [
    {
     "keyword": "팬덤",
