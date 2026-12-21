@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T21:46:01.119Z",
+ "builtAt": "2026-12-21T21:56:05.422Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,41 +15,40 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 48,
-   "recent20": 24,
-   "press": 29,
+   "articles90": 62,
+   "recent20": 25,
+   "press": 35,
    "firstArticleAt": "2026-12-21T20:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "연세대학교 학생총회, 대법원장 탄핵소추 규탄 결의",
+     "title": "대법원장 탄핵소추 규탄 논의 위해 모인 연세대학교 학생들",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T21:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016512769?sid=102"
+     "publishedAt": "2026-12-21T21:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512782?sid=102"
     },
     {
-     "title": "연대 학생총회, 난상토론 끝에 曺탄핵소추 규탄 결의",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-21T21:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001277036?sid=102"
+     "title": "연세대도 대법원장 탄핵 규탄 결의…고려대·중앙대 등 이어",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-21T21:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002837934?sid=102"
     },
     {
-     "title": "연세대 학생총회, 조희대 대법원장 탄핵 규탄 결의 가결",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T21:41:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261222000047"
+     "title": "연세대, 밤샘 학생총회 끝에 '대법원장 탄핵소추 규탄' 결의안 가결",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T21:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412182?sid=102"
     }
    ]
   },
   {
    "keyword": "생산자물가 하락",
    "sources": [
-    "nate",
-    "daum"
+    "nate"
    ],
    "articles90": 27,
-   "recent20": 1,
+   "recent20": 0,
    "press": 27,
    "firstArticleAt": "2026-12-21T21:00:00.000Z",
    "exclusive": false,
@@ -80,42 +79,74 @@
    "sources": [
     "daum"
    ],
-   "articles90": 11,
+   "articles90": 15,
    "recent20": 7,
-   "press": 10,
+   "press": 13,
    "firstArticleAt": "2026-12-21T21:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은, 북미대화·핵협상 무관심 천명..\"내년에 대외정책 변화 없어\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-21T21:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622698?sid=100"
+     "title": "김정은 \"핵무력 강화노선 견지하고 철저 관철\"…대남·대미 언급 없어",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T21:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014398165?sid=100"
     },
     {
-     "title": "[속보] 김정은 “핵무력 강화노선 견지…일방적 현상변경시도 용납 안해...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-21T21:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003711108?sid=100"
+     "title": "김정은 \"핵무력 강화노선 견지…일방적 현상변경시도 용납 안해\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T21:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512774?sid=100"
     },
     {
-     "title": "[속보] 김정은 “핵무력 강화 노선 철저히 관철…일방적 현상변경 추호...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-21T21:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002740077?sid=100"
+     "title": "[속보]김정은 \"핵무력 강화 견지…대외정책·국방 노선 변화 없어\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-21T21:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005458531?sid=100"
     }
    ]
   },
   {
-   "keyword": "허경환 결혼·임신 발표",
+   "keyword": "최민희 당원권 정지 확정",
    "sources": [
     "daum"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-21T20:20:00.000Z",
+   "articles90": 9,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-21T20:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "최민희 당원권 2년 확정에 민주당 내홍 폭발…친청계, 김민석 징계로 맞...",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-21T21:52:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103604"
+    },
+    {
+     "title": "최민희 '당원권 정지 2년' 확정…친청계 반발",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T21:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412180?sid=100"
+    },
+    {
+     "title": "최민희 중징계에 부글부글…“김민석도 징계해야” 지도부 역공",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-21T21:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004695254?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "허경환 결혼 임신 발표",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 10,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-21T20:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -140,44 +171,12 @@
    ]
   },
   {
-   "keyword": "최민희 당원권 정지 확정",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-21T20:35:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "최민희 중징계에 부글부글…“김민석도 징계해야” 지도부 역공",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-21T21:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004695254?sid=100"
-    },
-    {
-     "title": "최민희 '당원권 정지 2년' 확정…친청계 반발",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-21T21:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412180?sid=100"
-    },
-    {
-     "title": "울먹인 정청래 \"최민희 징계 2년이면 김민석은 20년\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-21T21:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658871?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "네타냐후 이란 공습 준비 주장",
    "sources": [
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
    "firstArticleAt": "2026-12-21T20:59:00.000Z",
    "exclusive": true,
@@ -209,10 +208,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T20:20:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T21:01:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -256,25 +255,25 @@
      "link": "https://n.news.naver.com/mnews/article/018/0006428977?sid=101"
     },
     {
-     "title": "2천만 뷰 ‘둥글게 둥글게’ 소녀에 “나중에 데뷔해야” 서장훈 극찬 ...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-21T20:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001199045"
-    },
-    {
      "title": "“네 부모, 대출 받아달라고 할 일만 남아” 서장훈 일침에 딸 눈물 펑...",
      "press": "newsen.com",
      "publishedAt": "2026-12-21T20:52:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001199044"
+    },
+    {
+     "title": "2천만 뷰 ‘둥글게 둥글게’ 소녀에 “나중에 데뷔해야” 서장훈 극찬 ...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-21T20:52:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001199045"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1104,
-  "matched": 466,
-  "avgLeadMin": 730,
+  "flagged": 1103,
+  "matched": 465,
+  "avgLeadMin": 722,
   "recent": [
    {
     "keyword": "동지 팥죽 새알심",
