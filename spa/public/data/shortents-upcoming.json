@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T03:18:19.622Z",
+ "builtAt": "2026-12-21T03:28:22.936Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "행안위 출석 한준호",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 57,
+   "articles90": 58,
    "recent20": 5,
-   "press": 35,
-   "firstArticleAt": "2026-12-21T01:50:00.000Z",
+   "press": 34,
+   "firstArticleAt": "2026-12-21T02:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "행안위, 與 주도 지방세법 등 처리...野 불참",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-21T03:16:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221114746838"
+     "title": "'이해충돌 논란' 한준호 장관, 김종철 경찰청장과 '어색한 동석' [TF사진...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-21T03:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000563778?sid=100"
     },
     {
-     "title": "국회 온 한준호…\"대통령 지지율 하락 원인?\" 묻자 [현장영상]",
-     "press": "mbn.co.kr",
-     "publishedAt": "2026-12-21T03:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983572?sid=100"
+     "title": "행안위 첫 출석한 한준호 장관 \"국회와 긴밀히 소통할 것\" [TF사진관]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-21T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000563777?sid=100"
     },
     {
-     "title": "한준호, 취임 후 첫 국회 출석...“국회와 소통하며 실용행정 펼칠 것”",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-21T03:02:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74664"
+     "title": "지방세 개편안 與주도 행안위 의결…생애최초 취득세 감면 확대",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016511319?sid=100"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 37,
+   "articles90": 33,
    "recent20": 5,
-   "press": 31,
-   "firstArticleAt": "2026-12-21T01:52:00.000Z",
+   "press": 27,
+   "firstArticleAt": "2026-12-21T02:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "청와대, 지지율 20%대에 \"비상한 각오\"…탄핵 후폭풍엔 \"엄중히 봐\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412005?sid=100"
+    },
     {
      "title": "李 국정 지지율 하락에…靑 \"비상한 각오로 국정 뒷받침\"",
      "press": "ajunews.com",
@@ -65,27 +71,27 @@
      "press": "pn.or.kr",
      "publishedAt": "2026-12-21T03:14:00.000Z",
      "link": "https://www.pn.or.kr/news/articleView.html?idxno=34532"
-    },
-    {
-     "title": "호남도 돌아섰다··· 李대통령 지지율 29.3%, 취임 후 첫 20%대[리얼미...",
-     "press": "dkilbo.com",
-     "publishedAt": "2026-12-21T03:10:00.000Z",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=565279"
     }
    ]
   },
   {
-   "keyword": "서강대교 도로 표지판",
+   "keyword": "서강대교 고공 시위",
    "sources": [
     "nate"
    ],
-   "articles90": 63,
+   "articles90": 45,
    "recent20": 2,
-   "press": 26,
-   "firstArticleAt": "2026-12-21T01:51:00.000Z",
+   "press": 25,
+   "firstArticleAt": "2026-12-21T02:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서강대교서 고공 시위…왕복 6개 차로 중 4개 차로 통제",
+     "press": "idsn.co.kr",
+     "publishedAt": "2026-12-21T03:20:00.000Z",
+     "link": "https://idsn.co.kr/news/view/1065582824223732"
+    },
     {
      "title": "'생방송 연결' 요구하며 고공시위…서강대교 통제",
      "press": "yonhapnewstv.co.kr",
@@ -97,44 +103,135 @@
      "press": "sisajournal.com",
      "publishedAt": "2026-12-21T03:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/586/0000144776?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "조작기소 특검 출범",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 33,
+   "recent20": 8,
+   "press": 24,
+   "firstArticleAt": "2026-12-21T02:00:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조작기소 특검, 인력난 속 출범…\"수사 절차 중점적으로 들여다볼 것\"[영...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-21T03:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222354?sid=102"
     },
     {
-     "title": "서강대교 도로 표지판 위 고공시위…신원미상 남성 ‘생방송 연결’ 요...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-21T02:56:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612210087?mtm_campaign=naver"
+     "title": "이임성 특검 \"법·원칙 따라 수사 진행…헌법소원 절차 최대한 존중\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-21T03:22:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221121932967"
+    },
+    {
+     "title": "조작기소 특검, 수사 개시…인력난·위헌 논란 여전",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T03:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938375?sid=102"
     }
    ]
   },
   {
    "keyword": "두산 배정대 영입",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 23,
-   "recent20": 2,
-   "press": 23,
+   "articles90": 25,
+   "recent20": 3,
+   "press": 24,
    "firstArticleAt": "2026-12-21T02:26:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
+     "title": "구자욱-홍창기 놓쳤지만, 배정대 데려왔다! 두산 FA 시장 철수 NO, 이미 ...",
+     "press": "spotvnews.co.kr",
+     "publishedAt": "2026-12-21T03:26:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/477/0000644569"
+    },
+    {
+     "title": "두산-kt와 사인＆트레이드...두산은 외야 해결사 얻고, kt는 뎁스 강화",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-21T03:21:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/081/0003710799"
+    },
+    {
      "title": "프로야구 두산, FA 배정대 사인 앤드 트레이드로 영입",
      "press": "chosun.com",
      "publishedAt": "2026-12-21T03:10:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/023/0004016612"
+    }
+   ]
+  },
+  {
+   "keyword": "게임",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 17,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-21T02:28:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "삼성전자, 스마트TV에 스트리밍 게임 확대",
+     "press": "tgdaily.co.kr",
+     "publishedAt": "2026-12-21T03:26:00.000Z",
+     "link": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408694"
     },
     {
-     "title": "FA 배정대 '최대 14억' 두산 이적…김기연·천현재 \"kt 합류\"",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-21T03:00:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231473"
+     "title": "[취재] 인디게임 축제 비버롹스 2026, 주목할만한 모바일 게임 5선",
+     "press": "game.donga.com",
+     "publishedAt": "2026-12-21T03:18:00.000Z",
+     "link": "https://game.donga.com/125700/"
     },
     {
-     "title": "프로야구 FA 배정대, kt와 사인 앤드 트레이드로 두산 합류",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-21T02:58:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572502"
+     "title": "술집 대신 보드게임카페… 얇은 지갑 ‘가성비 송년회’",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-21T03:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841513?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "대학생 탄핵 규탄",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 22,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-21T02:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“조희대 탄핵, 헌법수호 아닌 다른 목적… 소추권 남용”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-21T03:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841508?sid=102"
+    },
+    {
+     "title": "조희대 탄핵심판 대리인단 구성 완료...대학가 반발 확산 [뉴스나우]",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T03:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449744?sid=102"
+    },
+    {
+     "title": "전국대학 총학, 모레 ‘탄핵 규탄’ 대규모 집회…국회로 행진",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-21T03:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012317206?sid=102"
     }
    ]
   },
@@ -144,10 +241,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 25,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-21T01:49:00.000Z",
+   "articles90": 15,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-21T02:05:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -172,39 +269,6 @@
    ]
   },
   {
-   "keyword": "게임",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 16,
-   "recent20": 0,
-   "press": 16,
-   "firstArticleAt": "2026-12-21T02:24:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "넷마블, 게임 13종 크리스마스 이벤트… 한정 콘텐츠·성장 재화 제공",
-     "press": "ilyoseoul.co.kr",
-     "publishedAt": "2026-12-21T02:54:00.000Z",
-     "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526780"
-    },
-    {
-     "title": "\"폐업 11일만에 영업…전남광주 북구 성인게임장은 반복\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T02:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014396344?sid=102"
-    },
-    {
-     "title": "갈라게임즈, 4개월 만에 또 해킹…토큰 가격 8분 만에 22% 급락",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T02:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009356373?sid=101"
-    }
-   ]
-  },
-  {
    "keyword": "용인 구제역 발생",
    "sources": [
     "signal.bz"
@@ -212,10 +276,16 @@
    "articles90": 12,
    "recent20": 1,
    "press": 11,
-   "firstArticleAt": "2026-12-21T01:56:00.000Z",
+   "firstArticleAt": "2026-12-21T02:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[우리 동네 안전 주의보]용인특례시 백암면 돼지농장 구제역 발생…방역...",
+     "press": "nspna.com",
+     "publishedAt": "2026-12-21T03:22:00.000Z",
+     "link": "https://www.nspna.com/news/?mode=view&newsid=841576"
+    },
     {
      "title": "용인 백암면 돼지농장서 구제역 발생…11년 만에 재발",
      "press": "discoverynews.kr",
@@ -227,44 +297,38 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-21T02:58:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3788312"
-    },
-    {
-     "title": "용인 돼지농장서 구제역 양성축 110두..충주 발생농장의 위탁농장",
-     "press": "dailyvet.co.kr",
-     "publishedAt": "2026-12-21T02:52:00.000Z",
-     "link": "https://www.dailyvet.co.kr/news/prevention-hygiene/309037"
     }
    ]
   },
   {
-   "keyword": "LG CNS, 피지컬 AI 가트너 보고서 유일 등재",
+   "keyword": "피지컬 AI 실증랩 투자",
    "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 9,
    "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-21T01:52:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-21T02:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "LG CNS, 가트너 피지컬 AI 서비스 보고서 '스페셜리스트' 등재 ··· 韓 ...",
-     "press": "datanet.co.kr",
-     "publishedAt": "2026-12-21T02:42:00.000Z",
-     "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301494"
+     "title": "배경훈 \"피지컬 AI 1강 위해 플랫폼 국산화해야…월드모델·RFM 개발 가속...",
+     "press": "digitaltoday.co.kr",
+     "publishedAt": "2026-12-21T03:02:00.000Z",
+     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724127"
     },
     {
-     "title": "LG CNS, 가트너 선정 ‘피지컬 AI 전문기업’에…한국 기업 유일",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-21T02:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005780586?sid=101"
+     "title": "[현장] 피지컬 AI 얼라이언스, 2030년까지 2조 투입…내년 '현장 실증' 승...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-21T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168698?sid=105"
     },
     {
-     "title": "LG CNS, 가트너 피지컬 AI 韓 기업 유일 등재…RX 사업 확대",
-     "press": "donga.com",
-     "publishedAt": "2026-12-21T02:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771270?sid=101"
+     "title": "배경훈 \"2030년 피지컬AI 1강 위해 내년 데이터 실증랩 집중 투자\"(종합...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-21T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005859076?sid=105"
     }
    ]
   },
@@ -273,30 +337,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 9,
-   "recent20": 9,
-   "press": 7,
-   "firstArticleAt": "2026-12-21T03:02:00.000Z",
+   "articles90": 8,
+   "recent20": 5,
+   "press": 6,
+   "firstArticleAt": "2026-12-21T03:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "노경필 법원행정처장, ‘曺 탄핵’ 관련 회의자료 요구에 “직권남용”...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-21T03:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574063?sid=100"
+     "title": "선정환 서울시의원, 서울시의회 출입상주기자단 선정 ‘2026 행정사무감...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-21T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003710801?sid=102"
     },
     {
-     "title": "권영찬 교수, '2026 대한민국 시민행정대상' 시상식 MC·특별강연",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-21T03:08:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332428"
+     "title": "[포토] 한준호 행정안전부 장관, 행안위 전체회의 인사말",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-21T03:24:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150218.html"
     },
     {
-     "title": "논산시 동계 청년 행정체험단 50명 모집",
-     "press": "cctimes.kr",
-     "publishedAt": "2026-12-21T03:08:00.000Z",
-     "link": "http://www.cctimes.kr/news/articleView.html?idxno=943430"
+     "title": "인천시, 소방안전교육 개선부터 수도시설 제도 정비까지 적극행정 우수...",
+     "press": "kmaeil.com",
+     "publishedAt": "2026-12-21T03:24:00.000Z",
+     "link": "https://www.kmaeil.com/news/articleView.html?idxno=662899"
     }
    ]
   },
@@ -325,42 +389,42 @@
      "link": "https://m.entertain.naver.com/article/018/0006428585"
     },
     {
-     "title": "'흑백요리사2' 윤주모, 알고보니 배우 김추월 딸이었다…\"父는 미술감독...",
-     "press": "mhnse.com",
+     "title": "셰프 윤나라 “아버지는 무대 미술 감독, 어머니가 배우 김추월”",
+     "press": "joongang.co.kr",
      "publishedAt": "2026-12-21T01:59:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000499764"
+     "link": "https://n.news.naver.com/mnews/article/025/0003574032?sid=102"
     }
    ]
   },
   {
-   "keyword": "오세훈 시장, 어린이제품 안전 논의",
+   "keyword": "김기연 KT행 트레이드",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T01:54:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-21T02:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'어린이제품' 절반이 안전기준 미달…서울시, 24시간 내 판매 차단",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-21T02:32:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221105423631"
+     "title": "[오피셜] '3년 14억 쾅' FA 배정대, 사인 앤드 트레이드로 두산 유니폼 ...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-21T02:53:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/311/0002091604"
     },
     {
-     "title": "오세훈의 숨 가쁜 연말… 성탄절 앞두고 주택 3만호·복지·청년 일자리...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-21T01:58:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459147"
+     "title": "두산, 사인 앤드 트레이드로 FA 배정대 영입…김기연·천현재 KT행",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-21T02:46:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110460620519"
     },
     {
-     "title": "시민들과 어린이제품 안전 논의하는 오세훈 시장",
+     "title": "프로야구 두산-KT, 2대1 트레이드…배정대 두산 유니폼 입는다",
      "press": "news1.kr",
-     "publishedAt": "2026-12-21T01:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009356109?sid=102"
+     "publishedAt": "2026-12-21T02:45:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/421/0009356361"
     }
    ]
   }
@@ -368,8 +432,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1055,
-  "matched": 485,
-  "avgLeadMin": 777,
+  "matched": 483,
+  "avgLeadMin": 780,
   "recent": [
    {
     "keyword": "국방수권법 연내 처리 무산",
