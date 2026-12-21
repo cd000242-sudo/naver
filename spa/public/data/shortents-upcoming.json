@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T15:13:27.797Z",
+ "builtAt": "2026-12-21T15:23:31.956Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,15 +8,15 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "중앙대 결의안 가결",
    "sources": [
     "daum"
    ],
-   "articles90": 61,
-   "recent20": 9,
+   "articles90": 60,
+   "recent20": 1,
    "press": 36,
    "firstArticleAt": "2026-12-21T14:05:00.000Z",
    "exclusive": false,
@@ -29,48 +29,48 @@
      "link": "https://www.etoday.co.kr/news/view/2663674"
     },
     {
-     "title": "중앙대 학생총회, 13년 만에 '탄핵 규탄' 결의안 가결…찬성 2천521표",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-21T15:02:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890044"
-    },
-    {
      "title": "'李대통령 모교' 중앙대, '조희대 탄핵 규탄 결의안' 가결…찬성률 90%",
      "press": "sisajournal.com",
      "publishedAt": "2026-12-21T15:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/586/0000144834?sid=100"
+    },
+    {
+     "title": "중앙대 학생총회, 13년 만에 '탄핵 규탄' 결의안 가결…찬성 2천521표",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-21T15:02:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890044"
     }
    ]
   },
   {
-   "keyword": "신한은행 단독 선두",
+   "keyword": "최민희 당원권 2년 정지 확정",
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-21T13:46:00.000Z",
-   "exclusive": true,
+   "press": 4,
+   "firstArticleAt": "2026-12-21T14:27:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'새 얼굴' 델라로사 12점 6리바운드…여자농구 신한은행, 단독 선두",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-21T14:42:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/055/0001412157"
+     "title": "최민희 중징계 확정에 친청계 '부글부글'…자중지란 민주당",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-21T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000564060?sid=100"
     },
     {
-     "title": "신한은행, 하나은행 25점 차 제압…'단독 선두'",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T14:39:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/422/0000938593"
+     "title": "울먹인 정청래 “최민희가 2년이면, 김민석은 20년 중징계 대상”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-21T14:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002837925?sid=100"
     },
     {
-     "title": "[WKBL] 델라로사, 13분 12P 6R '쇼킹 데뷔전'…신한은행, 하나은행 꺾고...",
-     "press": "swtvnews.com",
-     "publishedAt": "2026-12-21T14:26:00.000Z",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065621471697435"
+     "title": "최민희 '당원권 정지 2년' 확정에 친청계 격앙…정청래 \"崔 2년이면 金 ...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-21T14:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622664?sid=100"
     }
    ]
   },
@@ -80,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-21T14:02:00.000Z",
    "exclusive": false,
@@ -107,66 +107,34 @@
    ]
   },
   {
-   "keyword": "박군, 한영 위해 시술 중단",
+   "keyword": "신한은행 단독 1위",
    "sources": [
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T14:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한영, 시험관 중단…8살 연하 남편 박군 \"도저히 못 보겠더라\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T15:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014397986"
-    },
-    {
-     "title": "'남겨서' 박군, 시험관 시술 포기 \"♥한영만 있으면 충분\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-21T14:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331935"
-    },
-    {
-     "title": "박군, ♥한영 시험관 시술 27번 끝 중단…\"난 아내밖에 없는데\" ('남겨서...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-21T14:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000789942"
-    }
-   ]
-  },
-  {
-   "keyword": "이시아",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T13:48:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-21T13:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'솔로라서2' 이시아, 사람들 밟는 황토를 얼굴에…이이경 \"기안84 긴장해...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-21T14:43:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331936"
+     "title": "사쿠라 그리고 김지영, 신한은행 돌풍의 숨은 주역은 또 있다…“초반부...",
+     "press": null,
+     "publishedAt": "2026-12-21T15:03:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/065/0000306623"
     },
     {
-     "title": "‘시그널’ 이시아, 35만 게임 유튜버였다 “환갑 아줌마 절벽” 악플 ...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-21T14:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001199031"
+     "title": "13분 뛰고 12득점…델라로사의 충격적인 데뷔전, '1위' 신한은행 '천군만...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-21T14:46:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/445/0000499977"
     },
     {
-     "title": "'솔로라서2' 이시아, '고인물' 게임 유튜버 일상 공개 \"'곧 환갑' '절벽...",
-     "press": "joynews24.com",
-     "publishedAt": "2026-12-21T13:48:00.000Z",
-     "link": "http://www.joynews24.com/view/9990605"
+     "title": "'데뷔전 12점' 신한은행 델라로사 \"발목 약간 접질렸지만 곧 괜찮아질 것...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-21T13:58:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110467955345"
     }
    ]
   }
@@ -174,8 +142,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1095,
-  "matched": 470,
-  "avgLeadMin": 724,
+  "matched": 469,
+  "avgLeadMin": 725,
   "recent": [
    {
     "keyword": "팬덤",
