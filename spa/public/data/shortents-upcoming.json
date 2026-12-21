@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T03:48:30.298Z",
+ "builtAt": "2026-12-21T03:58:35.159Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 27,
  "candidates": [
   {
    "keyword": "김기연 배정대 트레이드",
    "sources": [
     "daum"
    ],
-   "articles90": 32,
-   "recent20": 2,
-   "press": 30,
+   "articles90": 34,
+   "recent20": 4,
+   "press": 32,
    "firstArticleAt": "2026-12-21T02:30:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
+     "title": "[오피셜]방망이 필요했던 두산, 타격 바닥 친 배정대 영입…남은 FA 시장...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-21T03:54:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/445/0000499799"
+    },
+    {
+     "title": "프로야구 kt 위즈, 사인 앤드 트레이드로 포수·외야수 전력 보강",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-21T03:52:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044779"
+    },
+    {
      "title": "‘사인 앤 트레이드’ 두산이 먼저 요청했다! 정수빈 44억 잔류→왜 또...",
      "press": "osen.co.kr",
      "publishedAt": "2026-12-21T03:43:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/109/0005655771"
-    },
-    {
-     "title": "‘3년 14억 원’ 배정대, 사인 앤 트레이드로 두산 유니폼 입는다…김기...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-21T03:41:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/410/0001150772"
-    },
-    {
-     "title": "구자욱-홍창기 놓쳤지만, 배정대 데려왔다! 두산 FA 시장 철수 NO, 이미 ...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-21T03:26:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/477/0000644569"
-    }
-   ]
-  },
-  {
-   "keyword": "학폭 입학 취소 추진",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 27,
-   "recent20": 3,
-   "press": 25,
-   "firstArticleAt": "2026-12-21T03:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중대 학폭 드러나면 대학 입학까지 날아간다 [세상&]",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-21T03:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002739813?sid=102"
-    },
-    {
-     "title": "고교 졸업 때까지 모든 학폭 대입 반영…합격 후에도 입학 취소 가능",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-21T03:40:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97194"
-    },
-    {
-     "title": "교원 학폭 갈등 조정권 보장…민·형사 면책 추진",
-     "press": "hangyo.com",
-     "publishedAt": "2026-12-21T03:30:00.000Z",
-     "link": "https://www.hangyo.com/news/article.html?no=110494"
     }
    ]
   },
@@ -80,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 23,
-   "recent20": 2,
+   "recent20": 1,
    "press": 22,
    "firstArticleAt": "2026-12-21T03:00:00.000Z",
    "exclusive": false,
@@ -107,34 +75,34 @@
    ]
   },
   {
-   "keyword": "조작기소 특검 출범",
+   "keyword": "이임성 조작기소 특별검사",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 31,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-21T02:24:00.000Z",
+   "articles90": 66,
+   "recent20": 11,
+   "press": 18,
+   "firstArticleAt": "2026-12-21T02:59:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이임성 조작기소 특검 출범",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T03:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014396597?sid=102"
+     "title": "이임성 조작기소 특검 \"법에 규정된 특검 수사 범위 잘 지키도록 노력\"...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-21T03:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000563787?sid=102"
     },
     {
-     "title": "조작기소 특검 \"형사절차 반드시 지켜야…위법 엄격하게 볼 것\"(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T03:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009356526?sid=102"
+     "title": "조작기소 특검 출범… 이임성 \"미리 정해둔 결론 없다\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-21T03:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222360?sid=102"
     },
     {
-     "title": "조작수사·기소 의혹 규명 위한 특검 출범",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T03:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009356516?sid=102"
+     "title": "인사말하는 이임성 조작기소 특검",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-21T03:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222358?sid=102"
     }
    ]
   },
@@ -144,7 +112,7 @@
     "signal.bz"
    ],
    "articles90": 20,
-   "recent20": 2,
+   "recent20": 1,
    "press": 18,
    "firstArticleAt": "2026-12-21T03:00:00.000Z",
    "exclusive": false,
@@ -171,46 +139,46 @@
    ]
   },
   {
-   "keyword": "한준호 고발 7건 수사",
+   "keyword": "사인 앤드 트레이드로",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 16,
    "recent20": 1,
    "press": 16,
-   "firstArticleAt": "2026-12-21T03:00:00.000Z",
+   "firstArticleAt": "2026-12-21T02:31:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "경찰, 한준호 장관 관련 7건 병합 수사 … 중수청에 통보한 사건은 9788건",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-21T03:46:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150207.html"
+     "title": "프로야구 kt 위즈, 사인 앤드 트레이드로 포수·외야수 전력 보강",
+     "press": "kihoilbo.co.kr",
+     "publishedAt": "2026-12-21T03:52:00.000Z",
+     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044779"
     },
     {
-     "title": "경찰, 한준호 고발 7건 병합수사…'보도 무마·법카 사용 의혹' 등",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-21T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658716?sid=102"
+     "title": "배정대, 3년 최대 14억에 '사인 앤 트레이드' 두산행…kt는 김기연+천현...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-21T03:20:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/079/0004222352"
     },
     {
-     "title": "경찰, 한준호 고발 7건 접수…이해충돌 우려에 \"장관, 할 일 명확히 알아...",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-21T03:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983573?sid=100"
+     "title": "프로야구 두산, FA 배정대 사인 앤드 트레이드로 영입",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-21T03:10:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/023/0004016612"
     }
    ]
   },
   {
-   "keyword": "서강대교 고공 시위",
+   "keyword": "서강대교",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 22,
-   "recent20": 2,
+   "articles90": 19,
+   "recent20": 1,
    "press": 15,
-   "firstArticleAt": "2026-12-21T02:21:00.000Z",
+   "firstArticleAt": "2026-12-21T02:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -227,42 +195,42 @@
      "link": "https://n.news.naver.com/mnews/article/055/0001412010?sid=102"
     },
     {
-     "title": "고공시위로 서강대교 통행제한‥'생방송 연결' 요구",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-21T03:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543453?sid=102"
+     "title": "서강대교 고공 농성…'국민명령서' 발표 요구에 출근길 혼란",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-21T03:24:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305892"
     }
    ]
   },
   {
-   "keyword": "사인 앤드 트레이드로",
+   "keyword": "한준호 행안위 첫 출석",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 15,
+   "articles90": 14,
    "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-21T02:31:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-21T02:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "배정대, 3년 최대 14억에 '사인 앤 트레이드' 두산행…kt는 김기연+천현...",
-     "press": "nocutnews.co.kr",
+     "title": "한준호 불참했는데...이재명 대통령 귀국 현장에 대신 나온 '이 사람'",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-21T03:34:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1185007"
+    },
+    {
+     "title": "행안위 첫 출석한 한준호 장관 \"국회와 긴밀히 소통할 것\" [TF사진관]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-21T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000563777?sid=100"
+    },
+    {
+     "title": "지방세 개편안 與주도 행안위 의결…생애최초 취득세 감면 확대",
+     "press": "yna.co.kr",
      "publishedAt": "2026-12-21T03:20:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/079/0004222352"
-    },
-    {
-     "title": "프로야구 두산, FA 배정대 사인 앤드 트레이드로 영입",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-21T03:10:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/023/0004016612"
-    },
-    {
-     "title": "프로야구 FA 배정대, kt와 사인 앤드 트레이드로 두산 합류",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-21T02:58:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572502"
+     "link": "https://n.news.naver.com/mnews/article/001/0016511319?sid=100"
     }
    ]
   },
@@ -271,30 +239,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 41,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-21T02:19:00.000Z",
+   "articles90": 38,
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-12-21T02:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "취임 축하 꽃다발 받은 홍익표 신임 통일부 장관",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T03:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016511353?sid=100"
+     "title": "신임 홍익표 \"南北, 충돌 방지·긴장 완화가 출발\"…떠나는 정동영 \"통일...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-21T03:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005859101?sid=100"
     },
     {
-     "title": "기념촬영하는 홍익표 신임 통일부 장관",
+     "title": "취임사 하는 홍익표 신임 통일부 장관",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T03:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016511350?sid=100"
+     "publishedAt": "2026-12-21T03:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016511372?sid=100"
     },
     {
-     "title": "홍익표 통일부 장관 취임…\"소통과 조율로 한반도 평화 해법 찾겠다\"",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-21T03:36:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174421"
+     "title": "직원들과 인사하는 홍익표 신임 통일부 장관",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T03:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016511365?sid=100"
     }
    ]
   },
@@ -303,30 +271,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 8,
-   "press": 9,
+   "articles90": 20,
+   "recent20": 12,
+   "press": 10,
    "firstArticleAt": "2026-12-21T02:30:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "전국법관대표회의 임시회의 개의…대법원 상황은?",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016511359?sid=102"
-    },
-    {
-     "title": "전국법관대표회의 열려…대법원 상황은?",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T03:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016511358?sid=102"
-    },
-    {
      "title": "전국법관대표회의 임시회의 시작…대법원 상황은?",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T03:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016511355?sid=102"
+     "publishedAt": "2026-12-21T03:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016511363?sid=102"
+    },
+    {
+     "title": "전국법관대표회의 임시회의 개시…대법원 상황은?",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T03:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016511364?sid=102"
+    },
+    {
+     "title": "사법부 집단반발 ‘분수령’…법관대표회의 임시회의 열려, 曺 탄핵소추...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-21T03:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003710804?sid=102"
     }
    ]
   },
@@ -336,12 +304,18 @@
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 3,
    "press": 6,
-   "firstArticleAt": "2026-12-21T02:26:00.000Z",
+   "firstArticleAt": "2026-12-21T02:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "LG CNS, 가트너 피지컬 AI 서비스 평가서 '스페셜리스트'",
+     "press": "klnews.co.kr",
+     "publishedAt": "2026-12-21T03:56:00.000Z",
+     "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324192"
+    },
     {
      "title": "LG CNS, 가트너가 주목한 피지컬 AI 기업…한국 업체 중 유일",
      "press": "jemin.com",
@@ -353,12 +327,6 @@
      "press": "newslock.co.kr",
      "publishedAt": "2026-12-21T03:40:00.000Z",
      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143064"
-    },
-    {
-     "title": "LG CNS, 가트너 피지컬 AI 서비스 보고서 '스페셜리스트' 등재 ··· 韓 ...",
-     "press": "datanet.co.kr",
-     "publishedAt": "2026-12-21T02:42:00.000Z",
-     "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301494"
     }
    ]
   },
@@ -367,10 +335,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T02:26:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-21T02:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -397,7 +365,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1061,
+  "flagged": 1063,
   "matched": 482,
   "avgLeadMin": 779,
   "recent": [
