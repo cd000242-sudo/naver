@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T06:59:49.484Z",
+ "builtAt": "2026-12-21T07:09:53.582Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 24,
  "candidates": [
   {
-   "keyword": "최민희 징계 재심",
+   "keyword": "대법원장 탄핵소추 유감",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 70,
+   "recent20": 15,
+   "press": 54,
+   "firstArticleAt": "2026-12-21T06:07:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국법관대표회의, 조희대 탄핵소추·직무정지에 \"깊은 우려·유감\"",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-21T07:08:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907550"
+    },
+    {
+     "title": "전국 법관대표들 \"대법원장 탄핵소추에 깊은 우려와 유감\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T07:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543502?sid=102"
+    },
+    {
+     "title": "[전문] 전국법관대표회의 \"대법원장 탄핵소추·직무정지 깊은 우려·유감...",
+     "press": "queen.co.kr",
+     "publishedAt": "2026-12-21T07:06:00.000Z",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468303"
+    }
+   ]
+  },
+  {
+   "keyword": "최민희 재심",
    "sources": [
     "daum"
    ],
-   "articles90": 68,
-   "recent20": 8,
+   "articles90": 71,
+   "recent20": 5,
    "press": 51,
-   "firstArticleAt": "2026-12-21T05:32:00.000Z",
+   "firstArticleAt": "2026-12-21T05:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "선처도 철퇴도 부담? '최민희 재심'에 시험대 오른 김민석 리더십",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-21T07:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144812?sid=100"
+    },
     {
      "title": "'당원권 2년 정지' 재심 앞둔 최민희 \"민주당에 민주 없다\"…김민석 직...",
      "press": "busan.com",
@@ -33,108 +71,6 @@
      "press": "kookje.co.kr",
      "publishedAt": "2026-12-21T06:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/658/0000164506?sid=100"
-    },
-    {
-     "title": "최민희 \"민주당 길 잃어\"…김민석 지도부 겨냥 공개 비판",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-21T06:54:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896813"
-    }
-   ]
-  },
-  {
-   "keyword": "대법원장 탄핵소추 유감",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 67,
-   "recent20": 17,
-   "press": 49,
-   "firstArticleAt": "2026-12-21T06:04:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "전국 법관 \"대법원장 탄핵소추·직무정지 깊은 우려와 유감\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-21T06:58:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033662"
-    },
-    {
-     "title": "검은 넥타이 맨 법관대표들 \"대법원장 탄핵에 깊은 우려·유감\"",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T06:57:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221000924"
-    },
-    {
-     "title": "국민의힘 양산시의원 \"대법원장 탄핵은 입법 폭거\"",
-     "press": "idomin.com",
-     "publishedAt": "2026-12-21T06:56:00.000Z",
-     "link": "https://www.idomin.com/news/articleView.html?idxno=2022732"
-    }
-   ]
-  },
-  {
-   "keyword": "박동원, 두산 계약 4년 50억",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 59,
-   "recent20": 9,
-   "press": 43,
-   "firstArticleAt": "2026-12-21T05:30:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "박동원, 50억 원에 두산행…양의지와 국가대표 포수진 구축",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-21T06:58:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853970"
-    },
-    {
-     "title": "구자욱 놓쳤지만…‘큰손’ 떠오른 두산, 박동원·배정대 영입",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-21T06:52:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/028/0002837842"
-    },
-    {
-     "title": "“오늘 만나기로 약속했는데, 어제 두산과 계약했다더라\" 박동원 놓친 ...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-21T06:51:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/109/0005655806"
-    }
-   ]
-  },
-  {
-   "keyword": "연금",
-   "sources": [
-    "google"
-   ],
-   "articles90": 30,
-   "recent20": 6,
-   "press": 29,
-   "firstArticleAt": "2026-12-21T05:56:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "한투증권, 연금저축 투자일임 ‘한국투자 개인연금 MP랩’ 출시",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-21T06:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001213066?sid=101"
-    },
-    {
-     "title": "대구광역시 달성군, 빈틈없는 기초연금 행정 빛났다… 보건복지부 장관...",
-     "press": "mhns.co.kr",
-     "publishedAt": "2026-12-21T06:56:00.000Z",
-     "link": "https://www.mhns.co.kr/news/articleView.html?idxno=773367"
-    },
-    {
-     "title": "주금공, 국가승인통계 '주택연금 수요실태조사' 첫 발표",
-     "press": "cnbnews.com",
-     "publishedAt": "2026-12-21T06:48:00.000Z",
-     "link": "https://www.cnbnews.com/news/articleView.html?idxno=1029588"
     }
    ]
   },
@@ -143,94 +79,94 @@
    "sources": [
     "google"
    ],
-   "articles90": 29,
-   "recent20": 13,
-   "press": 27,
-   "firstArticleAt": "2026-12-21T05:34:00.000Z",
+   "articles90": 31,
+   "recent20": 10,
+   "press": 29,
+   "firstArticleAt": "2026-12-21T05:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "기아 'CES 2027' PBV·물류 로봇 비전 공개",
-     "press": "finomy.com",
-     "publishedAt": "2026-12-21T06:58:00.000Z",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=270582"
+     "title": "원클릭에이아이, CES 2027서 피지컬 AI 구동 모듈 공개… 美 대학·로봇...",
+     "press": "kr.aving.net",
+     "publishedAt": "2026-12-21T07:04:00.000Z",
+     "link": "https://kr.aving.net/news/articleView.html?idxno=1818416"
     },
     {
-     "title": "기아, CES서 새 물류용 로봇 선보인다... 아틀라스 물류산업 전략 공개",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-21T06:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/396/0000764312?sid=103"
+     "title": "삼성전자, 'CES 2027' 앞두고 차세대 AI TV 예고 영상 공개",
+     "press": "biztribune.co.kr",
+     "publishedAt": "2026-12-21T07:02:00.000Z",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364792"
     },
     {
-     "title": "LG이노텍, CES 2027서 로봇·자율주행 솔루션 공개",
-     "press": "finomy.com",
-     "publishedAt": "2026-12-21T06:54:00.000Z",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=270538"
+     "title": "[특징주]현대차, 피지컬 AI·CES 기대에 15.23% 상승 마감…외국인·기관...",
+     "press": "namdonews.com",
+     "publishedAt": "2026-12-21T07:02:00.000Z",
+     "link": "https://www.namdonews.com/news/articleView.html?idxno=932867"
     }
    ]
   },
   {
-   "keyword": "정의용 정경두 선고유예",
+   "keyword": "사드 기밀 유출 선고유예",
    "sources": [
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 3,
-   "press": 21,
-   "firstArticleAt": "2026-12-21T05:31:00.000Z",
+   "articles90": 21,
+   "recent20": 5,
+   "press": 19,
+   "firstArticleAt": "2026-12-21T05:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'사드기밀 유출' 文정부 정의용·정경두, 1심 선고유예",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-21T07:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168862?sid=102"
+    },
+    {
+     "title": "정의용·정경두 '사드 기밀 누설' 1심 선고유예…\"정치 보복, 항소할 것...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T07:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014397445?sid=102"
+    },
     {
      "title": "'사드기밀 유출' 정의용·정경두 1심 선고유예…서주석 집유",
      "press": "m-i.kr",
      "publishedAt": "2026-12-21T06:58:00.000Z",
      "link": "https://www.m-i.kr/news/articleView.html?idxno=2033658"
-    },
-    {
-     "title": "‘사드 기밀 유출’ 정의용·정경두 1심 선고유예…서주석 징역형 집유",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-21T06:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003490281?sid=102"
-    },
-    {
-     "title": "조작기소 특검 대상 ‘사드 기밀유출’, 정의용·정경두 1심 유죄 인정에...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-21T06:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002837846?sid=102"
     }
    ]
   },
   {
-   "keyword": "임웅순 외교부 장관",
+   "keyword": "법사위 조희대 고발 의결",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 69,
-   "recent20": 35,
-   "press": 13,
-   "firstArticleAt": "2026-12-21T05:36:00.000Z",
+   "articles90": 19,
+   "recent20": 1,
+   "press": 18,
+   "firstArticleAt": "2026-12-21T05:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "취임식 갖는 임웅순 신임 외교부 장관 [포토]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-21T06:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000563916?sid=102"
-    },
-    {
-     "title": "취임사하는 임웅순 신임 외교부 장관 [포토]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-21T06:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000563915?sid=102"
-    },
-    {
-     "title": "임웅순 \"무역 문제, 조인트 팩트시트 영향 없도록 할 것\"",
+     "title": "여야 '조희대 탄핵' 여론전 격화...법사위도 신경전",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T06:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449874?sid=100"
+     "publishedAt": "2026-12-21T06:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449875?sid=100"
+    },
+    {
+     "title": "법사위, 국힘 불참 속 조희대 고발 의결…계엄 자료 제출 놓고 공방",
+     "press": "daily.hankooki.com",
+     "publishedAt": "2026-12-21T06:46:00.000Z",
+     "link": "https://daily.hankooki.com/news/articleView.html?idxno=1437614"
+    },
+    {
+     "title": "노경필 “12·3 자료요구는 국회 권력남용”…법사위, 조희대 고발",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-21T06:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574115?sid=100"
     }
    ]
   },
@@ -239,30 +175,95 @@
    "sources": [
     "daum"
    ],
-   "articles90": 7,
-   "recent20": 4,
-   "press": 7,
+   "articles90": 12,
+   "recent20": 6,
+   "press": 12,
    "firstArticleAt": "2026-12-21T05:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[마감시황] 현대차 15% 급등·수출 호조에 코스피 2%대 상승…5290선 마감",
-     "press": "metroseoul.co.kr",
-     "publishedAt": "2026-12-21T06:54:00.000Z",
-     "link": "https://www.metroseoul.co.kr/article/20261221500899"
+     "title": "현대차, 하루 만에 4만 2,000원 급등…15%대 상승에 31만 원 돌파",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-21T07:08:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853979"
     },
     {
-     "title": "“이재용 회장 새 차 뽑았대”…삼성 배터리 품은 GV90 선택에 현대차 ...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-21T06:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004695086?sid=101"
+     "title": "코스피, 수출 호조·현대차株 강세에 '5300선 턱밑'…코스닥 1.64%↑",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-21T07:08:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=760132"
     },
     {
-     "title": "[2026 증시 결산②] 75만원에서 20만원대로 추락한 현대차···테슬라·중...",
-     "press": "sisajournal-e.com",
-     "publishedAt": "2026-12-21T06:40:00.000Z",
-     "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425911"
+     "title": "코스피, 2.7% 상승 마감.. 현대차 15% 뛰고 삼성전자 4%↑",
+     "press": "smarttoday.co.kr",
+     "publishedAt": "2026-12-21T07:06:00.000Z",
+     "link": "https://www.smarttoday.co.kr/ko-kr/articles/114807"
+    }
+   ]
+  },
+  {
+   "keyword": "스토킹",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2026-12-21T05:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전 연인 보복살인 60대 스토킹 사건 각하한 경찰관들 감찰 착수",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2026-12-21T07:08:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=924665"
+    },
+    {
+     "title": "지속적인 스토킹에 성폭행·살인까지 시도 50대 징역 15년 선고",
+     "press": "domin.co.kr",
+     "publishedAt": "2026-12-21T07:04:00.000Z",
+     "link": "https://www.domin.co.kr/news/articleView.html?idxno=1579478"
+    },
+    {
+     "title": "[속보] 유명 트로트 가수 스토킹한 50대 여성…출동 경찰관까지 차로 들...",
+     "press": "busan.com",
+     "publishedAt": "2026-12-21T06:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001412755?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "임웅순 장관 취임사",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 19,
+   "recent20": 13,
+   "press": 7,
+   "firstArticleAt": "2026-12-21T06:17:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "취임사 말하는 임웅순 신임 외교부 장관",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-21T07:05:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221001007"
+    },
+    {
+     "title": "취임사 하는 임웅순 신임 외교부 장관",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-21T07:05:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221001010"
+    },
+    {
+     "title": "취임사 전하는 임웅순 신임 외교부 장관",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-21T07:05:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221001008"
     }
    ]
   },
@@ -272,14 +273,14 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 7,
    "firstArticleAt": "2026-12-21T06:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "박수현 지사 “대통령이 충남 공유지 태양광 발전에 응원 메시지 보내”",
+     "title": "박수현 충남지사 “이 대통령, 충남 공유지 태양광 발전에 응원 메시지...",
      "press": "hani.co.kr",
      "publishedAt": "2026-12-21T06:56:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002837845?sid=102"
@@ -299,243 +300,87 @@
    ]
   },
   {
-   "keyword": "스토킹",
+   "keyword": "방문한 김민석 대표",
    "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-21T05:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "트로트 가수 스토킹한 50대 여성…출동 경찰관까지 차로 '쾅'",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-21T06:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000526621?sid=102"
-    },
-    {
-     "title": "유명 트로트 가수 스토킹하던 50대女…출동 경찰관까지 차로 치어",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-21T06:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000137650?sid=102"
-    },
-    {
-     "title": "유명 트로트 가수 스토킹하고 경찰관 차로 친 혐의 50대 여성 체포",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-21T06:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972739?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "동지의 팥죽 새알심",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 27,
-   "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-21T05:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“팥죽에 담은 새해의 소망”… 함양 보림사, 동지맞이 새알심 빚기",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-21T06:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005859190?sid=102"
-    },
-    {
-     "title": "동지팥죽에 들어갈 새알심 '정성껏'",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T06:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016512001?sid=103"
-    },
-    {
-     "title": "새알심 말리며 동지 맞이 준비",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T06:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016511997?sid=103"
-    }
-   ]
-  },
-  {
-   "keyword": "한미정상회담",
-   "sources": [
-    "google"
-   ],
-   "articles90": 5,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-21T05:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 오세훈 “한미정상회담 보고 등골 서늘…마지막 골든타임 놓쳤다...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-21T06:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/024/0000110483?sid=102"
-    },
-    {
-     "title": "[뉴스 다이브] 한미 정상회담 집중 분석!",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-21T06:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002837832?sid=100"
-    },
-    {
-     "title": "野, 한미 정상회담 맹공..외교라인 전원 경질 요구",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-21T06:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622428?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "윤석열 이종섭 도피 2심 구형",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-21T05:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "특검, '이종섭 호주 도피' 윤석열 전 대통령에 2심 징역 5년 구형",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-21T05:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005458232?sid=102"
-    },
-    {
-     "title": "[속보] 특검, '이종섭 호주도피' 윤석열 2심서 징역 5년 구형",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-21T05:48:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095833"
-    },
-    {
-     "title": "특검, ‘이종섭 호주도피’ 윤석열 2심서 징역 5년 구형",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-21T05:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000371441?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 아동복지 방문",
-   "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 27,
    "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-21T05:33:00.000Z",
+   "firstArticleAt": "2026-12-21T05:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "환하게 웃는 김민석 대표",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-21T06:55:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221000994"
+    },
+    {
+     "title": "성탄 맞이 아이들과 인사하는 김민석 대표",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-21T06:43:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221000964"
+    },
     {
      "title": "아동복지 증진 위해 성탄 맞이 시설 방문한 김민석 대표",
      "press": "newspim.com",
      "publishedAt": "2026-12-21T06:42:00.000Z",
      "link": "https://www.newspim.com/news/view/20261221000962"
-    },
-    {
-     "title": "與 지도부, 성탄절 앞서 보육원 방문…\"아동 돌봄·자립 지원 확대\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-21T06:30:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221150937500"
-    },
-    {
-     "title": "어린이와 대화하는 김민석 대표",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T06:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016512008?sid=100"
     }
    ]
   },
   {
-   "keyword": "장동혁 대표 연탄 나눔",
+   "keyword": "동지 새알심 만들기",
    "sources": [
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T05:38:00.000Z",
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T05:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "눈발 속 청년들과 연탄 나른 장동혁…\"보조금 폐지, 서민에 날벼락\"",
+     "title": "새알심 빚고 온정 나누고…울산 사찰 팥죽 공양·나눔 행사",
+     "press": "iusm.co.kr",
+     "publishedAt": "2026-12-21T07:06:00.000Z",
+     "link": "https://www.iusm.co.kr/news/articleView.html?idxno=1071870"
+    },
+    {
+     "title": "동지 앞두고 팥죽 뿌리며 액운 쫓는 동지고사 [뉴시스Pic]",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T05:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014397034?sid=103"
+    },
+    {
+     "title": "동지 하루 앞, 새알심 만들기",
      "press": "news1.kr",
-     "publishedAt": "2026-12-21T06:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009357230?sid=100"
-    },
-    {
-     "title": "연탄 운반하는 장동혁",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T06:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397201?sid=100"
-    },
-    {
-     "title": "연탄나눔 봉사 나선 장동혁",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T06:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397194?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "서강대교 고공시위 종료",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T05:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서강대교 시위 통제 해제",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-21T06:38:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306017"
-    },
-    {
-     "title": "서강대교 남단 고공시위 5시간여 만에 종료…차량 통제 해제",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-21T06:12:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252013"
-    },
-    {
-     "title": "‘윤석열 복귀’ 주장한 서강대교 고공시위… 5시간 만에 종료",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-21T05:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574096?sid=102"
+     "publishedAt": "2026-12-21T05:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009356955?sid=102"
     }
    ]
   },
   {
    "keyword": "이찬원",
    "sources": [
-    "signal.bz",
     "google"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-21T05:36:00.000Z",
+   "firstArticleAt": "2026-12-21T06:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "앙코르만 35곡…이찬원, 7년 팬 사랑에 230분 공연으로 화답",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-21T07:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001289131"
+    },
     {
      "title": "이찬원, 민요부터 팝까지 230분…연말 콘서트 매진",
      "press": "view.asiae.co.kr",
@@ -547,12 +392,38 @@
      "press": "topstarnews.net",
      "publishedAt": "2026-12-21T06:08:00.000Z",
      "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305996"
+    }
+   ]
+  },
+  {
+   "keyword": "장동혁 대표의 연탄 나눔 활동",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-21T06:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "눈발 속 청년들과 연탄 나른 장동혁…\"보조금 폐지, 서민에 날벼락\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T06:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357230?sid=100"
     },
     {
-     "title": "이찬원, 팬들과 함께한 '찬스 감사제' 성료... 다채로운 무대로 연말 추...",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-21T05:36:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200842"
+     "title": "연탄 나눔 봉사에서 외치는 \"탄핵 기각\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T06:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016511957?sid=100"
+    },
+    {
+     "title": "사랑의 연탄 나눔 봉사하는 장동혁 대표",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T06:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016511941?sid=100"
     }
    ]
   }
@@ -560,9 +431,45 @@
  "hitRate": {
   "days": 7,
   "flagged": 1098,
-  "matched": 490,
-  "avgLeadMin": 806,
+  "matched": 491,
+  "avgLeadMin": 802,
   "recent": [
+   {
+    "keyword": "어벤져스 둠스데이 첫 주말 흥행 1위",
+    "hitKeyword": "둠스데이 흥행과 혹평",
+    "hitAt": "2026-12-21T16:00:00+09:00",
+    "leadMin": 292
+   },
+   {
+    "keyword": "청년 소득 계층 이동",
+    "hitKeyword": "지방 청년 수도권 이동",
+    "hitAt": "2026-12-21T16:00:00+09:00",
+    "leadMin": 202
+   },
+   {
+    "keyword": "박동원, 두산 4년 50억 계약",
+    "hitKeyword": "박동원 FA 계약",
+    "hitAt": "2026-12-21T16:00:00+09:00",
+    "leadMin": 20
+   },
+   {
+    "keyword": "KT 박성웅 영입",
+    "hitKeyword": "박성웅 KT 입단",
+    "hitAt": "2026-12-21T16:00:00+09:00",
+    "leadMin": 20
+   },
+   {
+    "keyword": "박동원, 두산 계약 4년 50억",
+    "hitKeyword": "박동원 FA 계약",
+    "hitAt": "2026-12-21T16:00:00+09:00",
+    "leadMin": 10
+   },
+   {
+    "keyword": "연금",
+    "hitKeyword": "주택연금 가입 의향",
+    "hitAt": "2026-12-21T16:00:00+09:00",
+    "leadMin": 10
+   },
    {
     "keyword": "뉴스",
     "hitKeyword": "SBS 뉴스 앵커 교체",
@@ -586,42 +493,6 @@
     "hitKeyword": "이규호 회장 취임",
     "hitAt": "2026-12-21T15:30:00+09:00",
     "leadMin": 111
-   },
-   {
-    "keyword": "이규호 회장 취임",
-    "hitKeyword": "이규호 회장 취임",
-    "hitAt": "2026-12-21T15:30:00+09:00",
-    "leadMin": 101
-   },
-   {
-    "keyword": "이규호 코오롱 회장 취임",
-    "hitKeyword": "이규호 회장 취임",
-    "hitAt": "2026-12-21T15:30:00+09:00",
-    "leadMin": 91
-   },
-   {
-    "keyword": "이규호 코오롱 회장 선임",
-    "hitKeyword": "이규호 회장 취임",
-    "hitAt": "2026-12-21T15:30:00+09:00",
-    "leadMin": 61
-   },
-   {
-    "keyword": "이규호 코오롱그룹 회장 선임",
-    "hitKeyword": "이규호 회장 취임",
-    "hitAt": "2026-12-21T15:30:00+09:00",
-    "leadMin": 51
-   },
-   {
-    "keyword": "허경환 결혼 임신 발표",
-    "hitKeyword": "허경환 결혼 임신 발표",
-    "hitAt": "2026-12-21T15:30:00+09:00",
-    "leadMin": 51
-   },
-   {
-    "keyword": "이규호 회장 체제 출범",
-    "hitKeyword": "이규호 회장 취임",
-    "hitAt": "2026-12-21T15:30:00+09:00",
-    "leadMin": 41
    }
   ]
  }
