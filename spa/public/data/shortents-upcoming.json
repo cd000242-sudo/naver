@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T19:55:19.472Z",
+ "builtAt": "2026-12-21T20:05:22.821Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,17 +11,56 @@
  "measured": 27,
  "candidates": [
   {
+   "keyword": "시장",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 5,
+   "press": 5,
+   "firstArticleAt": "2026-12-21T19:43:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "[기고]'주가 누르기 방지법' 시장은 2만원·세법은 4만8천원… '누른 주...",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-21T20:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005458504?sid=102"
+    },
+    {
+     "title": "실탄 샇은 대기업, 인수전 전면에…국경 넘는 '빅딜' 시동 [2027 M&A 시장...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-21T20:00:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660780"
+    },
+    {
+     "title": "길어지는 매각 시계…달라지는 엑시트 방정식 [2027 M&A 시장 미리보기...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-21T20:00:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2660781"
+    }
+   ]
+  },
+  {
    "keyword": "대법원장 규탄 결의안",
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-21T18:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "‘대통령 모교’ 중앙대 “탄핵 규탄” 2800명 모였다",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-21T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003711004?sid=102"
+    },
     {
      "title": "연세대도 새벽 학생총회… 영하 추위 뚫고 3,767명 모여 曺 탄핵 규탄 논...",
      "press": "hankookilbo.com",
@@ -32,46 +71,7 @@
      "title": "대법원장 탄핵소추 규탄 결의안 논의 위한 연세대 학생총회",
      "press": "newsis.com",
      "publishedAt": "2026-12-21T19:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014398055?sid=102"
-    },
-    {
-     "title": "탄핵소추 규탄 결의한 부산대 학생들...지역 최초",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T18:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450098?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "시장",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T18:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "기술주 반등에도...냉랭한 회사채 시장 '빨간불'",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-21T19:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550659?sid=101"
-    },
-    {
-     "title": "신상진 시장, 민생예산 대거 삭감한 2027년 예산안 재의 요구",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-21T19:10:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732851"
-    },
-    {
-     "title": "KAI T-50, 인도·영국 '조종사 양성 시장' 문 두드린다…미국산 엔진·레...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-21T18:30:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=2026122118035316fbbec65dfb_1"
+     "link": "https://n.news.naver.com/mnews/article/003/0014398062?sid=102"
     }
    ]
   }
