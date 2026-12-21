@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T09:41:01.231Z",
+ "builtAt": "2026-12-21T09:51:06.463Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,101 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
-  {
-   "keyword": "헌재 조희대 탄핵심판 논의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 55,
-   "recent20": 17,
-   "press": 47,
-   "firstArticleAt": "2026-12-21T08:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조희대 측 “탄핵소추권 남용, 각하해야”…직무정지 효력정지도 요청",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-21T09:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710964?sid=102"
-    },
-    {
-     "title": "헌재, 曺 '탄핵소추권 남용' 주장 검토…일정 잇따라 변경",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-21T09:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005859310?sid=102"
-    },
-    {
-     "title": "조희대 탄핵심판에 헌재 총력…재판 일정 바꾸고 해외출장도 취소",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-21T09:34:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246710"
-    }
-   ]
-  },
   {
    "keyword": "최민희",
    "sources": [
     "google"
    ],
-   "articles90": 55,
-   "recent20": 44,
-   "press": 46,
+   "articles90": 72,
+   "recent20": 35,
+   "press": 54,
    "firstArticleAt": "2026-12-21T08:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보]최민희 당원권 정지 2년 확정…與윤리심판원, 재심신청 기각",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-21T09:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841603?sid=100"
+     "title": "최민희 '당원권 2년 정지' 확정. 정청래 강력 반발",
+     "press": "viewsnnews.com",
+     "publishedAt": "2026-12-21T09:48:00.000Z",
+     "link": "https://www.viewsnnews.com/article?q=240516"
     },
     {
-     "title": "[속보]與윤리심판원, 최민희 재심신청 기각…당원권 정지 2년 확정",
-     "press": "donga.com",
-     "publishedAt": "2026-12-21T09:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771399?sid=100"
+     "title": "최민희 당원권 정지 2년 확정…민주당 윤리심판원, 재심 기각",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-21T09:48:00.000Z",
+     "link": "https://www.viva100.com/article/20261221501273"
     },
     {
-     "title": "민주당, 최민희 재심 기각...당원권 정지 2년 확정·최고위원직 상실",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-21T09:38:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74676"
+     "title": "민주당 윤리심판원, '최민희 재심' 기각…당원권 정지 2년 확정",
+     "press": "mediaus.co.kr",
+     "publishedAt": "2026-12-21T09:48:00.000Z",
+     "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319718"
+    }
+   ]
+  },
+  {
+   "keyword": "헌재 탄핵 논의",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 64,
+   "recent20": 9,
+   "press": 45,
+   "firstArticleAt": "2026-12-21T08:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헌재 \"조희대 탄핵 소추권 남용, 재판관 기피·회피 전반적 논의\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T09:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357592?sid=102"
+    },
+    {
+     "title": "헌재, 조희대 측 '소추권 남용' 논의…제3자 가처분엔 \"인용 전례 없어...",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-21T09:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000564038?sid=102"
+    },
+    {
+     "title": "[종합] 헌재, 조희대 측 '탄핵소추권 남용' 주장 논의…재판관 기피·회...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-21T09:46:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221001163"
+    }
+   ]
+  },
+  {
+   "keyword": "대법원장 탄핵소추",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 37,
+   "recent20": 19,
+   "press": 29,
+   "firstArticleAt": "2026-12-21T09:21:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "수원고법 판사들 \"대법원장 탄핵소추, 사법·재판 독립 위협\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T09:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512517?sid=102"
+    },
+    {
+     "title": "법관대표회의 \"대법원장 탄핵소추·직무정지 깊은 유감\"…수위 높인 공...",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-21T09:48:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890026"
+    },
+    {
+     "title": "'대법원장 탄핵소추'로 불붙은 대여투쟁 틈에... 세 불리기 바쁜 야권 인...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-21T09:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972811?sid=100"
     }
    ]
   },
@@ -80,10 +112,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 24,
-   "recent20": 2,
-   "press": 24,
-   "firstArticleAt": "2026-12-21T08:15:00.000Z",
+   "articles90": 20,
+   "recent20": 1,
+   "press": 20,
+   "firstArticleAt": "2026-12-21T08:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -112,62 +144,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 18,
-   "recent20": 2,
+   "articles90": 19,
+   "recent20": 3,
    "press": 17,
-   "firstArticleAt": "2026-12-21T08:28:00.000Z",
+   "firstArticleAt": "2026-12-21T08:38:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "방탄소년단·임영웅, 한국갤럽 '2026년 올해를 빛낸 가수' 1위",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T09:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014397820"
+    },
+    {
+     "title": "주우재, 제대로 사고쳤다…가수 데뷔하더니→신곡 라이브에 \"목소리 이...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-21T09:46:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001412539"
+    },
     {
      "title": "국세청, 유명 가수 ‘해외 황제사택’·역외 탈세 혐의자 등 46명 세무 ...",
      "press": "viva100.com",
      "publishedAt": "2026-12-21T09:40:00.000Z",
      "link": "https://www.viva100.com/article/20261221501268"
-    },
-    {
-     "title": "가수 '민영', 산타 모자 쓰고 전한 \"매일이 크리스마스\"",
-     "press": "job-post.co.kr",
-     "publishedAt": "2026-12-21T09:24:00.000Z",
-     "link": "https://www.job-post.co.kr/news/articleView.html?idxno=246928"
-    },
-    {
-     "title": "공연 마치고 귀가하던 트로트 가수 '스토킹'하고 경찰관 차로 친 50대 여...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-21T09:10:00.000Z",
-     "link": "https://www.insight.co.kr/news/586990"
-    }
-   ]
-  },
-  {
-   "keyword": "3년 복무, 선택적 모병제",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 18,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-21T08:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정부, 내년부터 선택적 모병제 추진…“3년 복무시 최대 1억원 마련”",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-21T09:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003490327?sid=100"
-    },
-    {
-     "title": "내년 하반기 현역병·부사관 '선택적 모병제' 도입",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-21T09:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622566?sid=100"
-    },
-    {
-     "title": "'3년 기술집약 부사관' 신설...선택적 모병제 추진",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T09:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449964?sid=100"
     }
    ]
   },
@@ -176,62 +176,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-21T08:14:00.000Z",
+   "articles90": 17,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-21T08:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보] “못 봤다”…횡단보도 건너던 여고생, 60대 운전 우회전 트럭에...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-21T09:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003065653?sid=102"
+    },
+    {
+     "title": "보행신호에 길 건너던 10대…우회전 레미콘에 치여 사망",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-21T09:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428861?sid=102"
+    },
     {
      "title": "보행자 신호에 횡단보도 건너던 고교생…우회전 레미콘 트럭에 치여 숨...",
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-21T09:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003168957?sid=102"
-    },
-    {
-     "title": "보행 신호에 길 건너던 고3 여학생, 우회전 레미콘에 치여 숨져",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-21T09:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972806?sid=102"
-    },
-    {
-     "title": "횡단보도 건너던 고3 여학생, 우회전 레미콘 트럭 치여 참변",
-     "press": "donga.com",
-     "publishedAt": "2026-12-21T09:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771395?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "수사",
-   "sources": [
-    "google"
-   ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-21T08:42:00.000Z",
-   "exclusive": true,
-   "capped": true,
-   "samples": [
-    {
-     "title": "檢미래위 ‘공소취소’ 기준 명시… 조작기소 특검 수사에도 영향?",
-     "press": "segye.com",
-     "publishedAt": "2026-12-21T09:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184731?sid=102"
-    },
-    {
-     "title": "광주중수청, 해경 간부 비위 의혹 강제수사",
-     "press": "kjdaily.com",
-     "publishedAt": "2026-12-21T09:26:00.000Z",
-     "link": "http://www.kjdaily.com/article.php?aid=1797845031696026005"
-    },
-    {
-     "title": "조작기소특검, 파견검사 0명으로 출범…인력난 속 수사 착수",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-21T09:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396657?sid=100"
     }
    ]
   },
@@ -240,13 +208,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-21T08:13:00.000Z",
+   "articles90": 14,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-21T08:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "보행신호에 길 건너던 10대…우회전 레미콘에 치여 사망",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-21T09:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428861?sid=102"
+    },
     {
      "title": "보행자 신호에 횡단보도 건너던 고교생…우회전 레미콘 트럭에 치여 숨...",
      "press": "dailian.co.kr",
@@ -258,12 +232,38 @@
      "press": "ytn.co.kr",
      "publishedAt": "2026-12-21T09:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/052/0002449973?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "3년 복무, 선택적 모병제",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-21T08:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "기술부사관 신설로 ‘선택적 모병제’ 내년 3000명 첫발",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-21T09:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001892567?sid=100"
     },
     {
-     "title": "보행 신호에 길 건너던 고3 여학생, 우회전 레미콘에 치여 숨져",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-21T09:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972806?sid=102"
+     "title": "정부, 내년부터 선택적 모병제 추진…“3년 복무시 최대 1억원 마련”",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-21T09:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003490327?sid=100"
+    },
+    {
+     "title": "내년 하반기 현역병·부사관 '선택적 모병제' 도입",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-21T09:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622566?sid=100"
     }
    ]
   },
@@ -272,10 +272,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-21T08:18:00.000Z",
+   "articles90": 13,
+   "recent20": 0,
+   "press": 13,
+   "firstArticleAt": "2026-12-21T08:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -300,76 +300,12 @@
    ]
   },
   {
-   "keyword": "모두의 재정 기념식",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-21T08:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "청주시, 성인지예산 제도 도입 20주년 기념식",
-     "press": "dynews.co.kr",
-     "publishedAt": "2026-12-21T09:32:00.000Z",
-     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=879506"
-    },
-    {
-     "title": "삼성SDS·LG CNS 주목…정부 재정 플랫폼이 여는 AI 사업 기회",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-21T09:30:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516483"
-    },
-    {
-     "title": "'모두의 재정' 개통",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T08:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397739?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "임웅순 외교부 장관 취임식",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-21T08:16:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "임웅순 신임 외교장관 \"트럼프 제기 무역적자 문제, JFS 이행에 영향 없...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T09:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168954?sid=100"
-    },
-    {
-     "title": "임웅순 외교부 장관 취임…美 무역적자 압박에도 “JFS 신속 이행”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-21T09:06:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612210207?mtm_campaign=naver"
-    },
-    {
-     "title": "임웅순, 트럼프 '무역적자' 발언에…\"자신감 있는 대응 필요\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-21T08:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983615?sid=100"
-    }
-   ]
-  },
-  {
    "keyword": "졸업 후 학폭 대입 취소",
    "sources": [
     "nate"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 7,
    "firstArticleAt": "2026-12-21T08:46:00.000Z",
    "exclusive": false,
@@ -400,10 +336,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-21T08:12:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-21T08:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -428,34 +364,66 @@
    ]
   },
   {
-   "keyword": "생방송 투데이 대식가",
+   "keyword": "모두의 재정 기념식",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T08:18:00.000Z",
+   "articles90": 7,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-21T08:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'생방송 투데이' 대식가, 바다를 통째로 담은 초대형 해산물 한 판",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-21T08:56:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572668"
+     "title": "청주시, 성인지예산 제도 도입 20주년 기념식",
+     "press": "dynews.co.kr",
+     "publishedAt": "2026-12-21T09:32:00.000Z",
+     "link": "https://www.dynews.co.kr/news/articleView.html?idxno=879506"
     },
     {
-     "title": "'생방송 투데이' 해산물 샤부샤부·한옥 한식 다이닝 맛집 오늘 소개…...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-21T08:56:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638092"
+     "title": "삼성SDS·LG CNS 주목…정부 재정 플랫폼이 여는 AI 사업 기회",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-21T09:30:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516483"
     },
     {
-     "title": "'생방송 투데이' 대식가, 한옥의 운치와 한식의 멋을 담은 특별한 식사",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-21T08:56:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572669"
+     "title": "'모두의 재정' 개통",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T08:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014397739?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "임웅순 외교부 장관 취임식",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-21T08:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "임웅순 “무역적자가 JFS 이행 차질 없도록”",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-21T09:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001892566?sid=100"
+    },
+    {
+     "title": "임웅순 신임 외교장관 \"트럼프 제기 무역적자 문제, JFS 이행에 영향 없...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-21T09:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168954?sid=100"
+    },
+    {
+     "title": "임웅순 외교부 장관 취임…美 무역적자 압박에도 “JFS 신속 이행”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-21T09:06:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612210207?mtm_campaign=naver"
     }
    ]
   },
@@ -524,43 +492,43 @@
    ]
   },
   {
-   "keyword": "파주시",
+   "keyword": "한국체육기자연맹 시상식",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 4,
-   "recent20": 0,
+   "articles90": 10,
+   "recent20": 1,
    "press": 2,
-   "firstArticleAt": "2026-12-21T08:13:00.000Z",
+   "firstArticleAt": "2026-12-21T08:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "파주시 DMZ 평화예술 플랫폼 조성 업무협약 체결",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-21T08:50:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087909"
+     "title": "한국체육기자연맹, 2026 시상식…'이길용 체육기자상'은 배진남 연합뉴...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-21T09:46:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854022"
     },
     {
-     "title": "파주시 2027 도시발전 6대 목표… 평화경제특구 지정 추진",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-21T08:34:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087900"
+     "title": "[MD포토] 임보미 '한국체육기자연맹 KADA 특별상 수상'",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-21T09:09:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/117/0004134950"
     },
     {
-     "title": "파주시 시민통합위원회 위원 15명 공개 모집",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-21T08:34:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087905"
+     "title": "[MD포토] 최가온 '한국체육기자연맹 올해의 선수상'",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-21T09:07:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/117/0004134949"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1093,
-  "matched": 476,
-  "avgLeadMin": 802,
+  "flagged": 1095,
+  "matched": 475,
+  "avgLeadMin": 803,
   "recent": [
    {
     "keyword": "트레이드",
