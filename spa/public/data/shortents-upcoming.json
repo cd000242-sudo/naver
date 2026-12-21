@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T16:33:59.938Z",
+ "builtAt": "2026-12-21T16:44:03.154Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 29,
  "candidates": [
+  {
+   "keyword": "조희대 탄핵 규탄",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 48,
+   "recent20": 7,
+   "press": 25,
+   "firstArticleAt": "2026-12-21T15:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보] 부산대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T16:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450090?sid=102"
+    },
+    {
+     "title": "부산대 학생총회, 대법원장 탄핵소추 규탄 결의안 채택",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T16:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450091?sid=102"
+    },
+    {
+     "title": "부산대 학생총회, 조희대 탄핵소추 규탄 안건 가결…찬성 3487표",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T16:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357817?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "중앙대 학생총회 결의안 가결",
    "sources": [
     "daum"
    ],
-   "articles90": 23,
-   "recent20": 5,
-   "press": 19,
-   "firstArticleAt": "2026-12-21T15:06:00.000Z",
+   "articles90": 21,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-21T15:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,47 +75,15 @@
    ]
   },
   {
-   "keyword": "동지",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 11,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-21T15:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "동지 팥죽 레시피 만들기, 먹는 시간은 언제?",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-21T16:30:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1184824"
-    },
-    {
-     "title": "KB스타뱅킹 스타퀴즈 정답 12월 22일, 동지 밤과 낮의 길이는?",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-21T16:14:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1185186"
-    },
-    {
-     "title": "동지 팥죽, 혈압 낮추고 부기 쏙 빼주는데…조심해야 하는 사람도 있다...",
-     "press": "kormedi.com",
-     "publishedAt": "2026-12-21T16:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/296/0000108883?sid=103"
-    }
-   ]
-  },
-  {
    "keyword": "시장",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 9,
+   "articles90": 8,
    "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-21T15:14:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-21T15:22:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
@@ -110,16 +110,21 @@
   {
    "keyword": "최민희 당원권 2년 정지",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 0,
+   "articles90": 6,
+   "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-21T15:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "울먹인 정청래 \"최민희가 2년이면 김민석은 20년\"…\"나도 표적 될 듯\"",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-21T16:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000064042?sid=100"
+    },
     {
      "title": "최민희 '당원권 정지 2년' 확정…최고위원직 상실·차기 총선 공천 불가",
      "press": "weekly.chosun.com",
@@ -131,20 +136,14 @@
      "press": "newscj.com",
      "publishedAt": "2026-12-21T16:00:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3459431"
-    },
-    {
-     "title": "최민희 당원권 2년 정지에… 정청래 “그럼 金은 20년”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-21T15:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016798?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1101,
-  "matched": 465,
+  "flagged": 1100,
+  "matched": 464,
   "avgLeadMin": 727,
   "recent": [
    {
