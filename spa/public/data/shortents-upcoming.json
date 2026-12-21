@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T03:58:35.159Z",
+ "builtAt": "2026-12-21T04:08:38.780Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,47 +8,15 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
-  {
-   "keyword": "김기연 배정대 트레이드",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 34,
-   "recent20": 4,
-   "press": 32,
-   "firstArticleAt": "2026-12-21T02:30:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오피셜]방망이 필요했던 두산, 타격 바닥 친 배정대 영입…남은 FA 시장...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-21T03:54:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/445/0000499799"
-    },
-    {
-     "title": "프로야구 kt 위즈, 사인 앤드 트레이드로 포수·외야수 전력 보강",
-     "press": "kihoilbo.co.kr",
-     "publishedAt": "2026-12-21T03:52:00.000Z",
-     "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044779"
-    },
-    {
-     "title": "‘사인 앤 트레이드’ 두산이 먼저 요청했다! 정수빈 44억 잔류→왜 또...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-21T03:43:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/109/0005655771"
-    }
-   ]
-  },
   {
    "keyword": "학폭 대입 불이익 강화",
    "sources": [
     "signal.bz"
    ],
    "articles90": 23,
-   "recent20": 1,
+   "recent20": 0,
    "press": 22,
    "firstArticleAt": "2026-12-21T03:00:00.000Z",
    "exclusive": false,
@@ -75,34 +43,67 @@
    ]
   },
   {
-   "keyword": "이임성 조작기소 특별검사",
+   "keyword": "역외탈세 세무조사 착수",
    "sources": [
     "nate"
    ],
-   "articles90": 66,
-   "recent20": 11,
-   "press": 18,
-   "firstArticleAt": "2026-12-21T02:59:00.000Z",
+   "articles90": 30,
+   "recent20": 1,
+   "press": 21,
+   "firstArticleAt": "2026-12-21T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "회삿돈으로 해외 호화주택·슈퍼카…국세청, 상장사 8곳 세무조사",
+     "press": "peoplewatch.co.kr",
+     "publishedAt": "2026-12-21T03:54:00.000Z",
+     "link": "https://www.peoplewatch.co.kr/article/view/ppw202612210010"
+    },
+    {
+     "title": "회삿돈으로 해외 '황제 사택'…국세청, 2.8조원 역외탈세 혐의 조사",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-21T03:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550520?sid=101"
+    },
+    {
+     "title": "회삿돈 해외 빼돌려 호화 생활…역외탈세자 46명 세무조사",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-21T03:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012317210?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "조작기소 특검 출범",
+   "sources": [
+    "signal.bz",
+    "daum"
+   ],
+   "articles90": 35,
+   "recent20": 4,
+   "press": 20,
+   "firstArticleAt": "2026-12-21T02:43:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "이임성 조작기소 특검 \"법에 규정된 특검 수사 범위 잘 지키도록 노력\"...",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-21T03:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000563787?sid=102"
+     "title": "조작기소특검, 인력난 속 출발…이임성 \"미리 정한 결론 없어\"(종합)",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-21T04:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428636?sid=102"
+    },
+    {
+     "title": "박성훈 \"최대 309명 특검, 파견검사 없이 출범\"",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-21T04:00:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3788365"
     },
     {
      "title": "조작기소 특검 출범… 이임성 \"미리 정해둔 결론 없다\"",
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-21T03:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004222360?sid=102"
-    },
-    {
-     "title": "인사말하는 이임성 조작기소 특검",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-21T03:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222358?sid=102"
     }
    ]
   },
@@ -112,7 +113,7 @@
     "signal.bz"
    ],
    "articles90": 20,
-   "recent20": 1,
+   "recent20": 0,
    "press": 18,
    "firstArticleAt": "2026-12-21T03:00:00.000Z",
    "exclusive": false,
@@ -139,14 +140,110 @@
    ]
   },
   {
+   "keyword": "한준호 고발 7건 수사",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 17,
+   "recent20": 1,
+   "press": 17,
+   "firstArticleAt": "2026-12-21T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 고발 총 7건…이해충돌 지적에 경찰 \"잘 조치하겠다\"",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-21T03:54:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=791372"
+    },
+    {
+     "title": "경찰, 한준호 장관 관련 7건 병합 수사 … 중수청에 통보한 사건은 9788건",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-21T03:46:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150207.html"
+    },
+    {
+     "title": "경찰, 한준호 고발 7건 병합수사…'보도 무마·법카 사용 의혹' 등",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-21T03:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658716?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "피지컬 AI 얼라이언스",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 4,
+   "press": 14,
+   "firstArticleAt": "2026-12-21T02:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "내년 피지컬AI 산업 육성 본격화",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-21T04:04:00.000Z",
+     "link": "https://www.naeil.com/news/read/613108?ref=naver"
+    },
+    {
+     "title": "인천항만공사, 미래 물류산업 이끌 피지컬 AI 전문인력 양성",
+     "press": "klnews.co.kr",
+     "publishedAt": "2026-12-21T03:56:00.000Z",
+     "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324187"
+    },
+    {
+     "title": "인천항만공사, 피지컬 AI 로봇 인재 양성 지원",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-21T03:50:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896572"
+    }
+   ]
+  },
+  {
+   "keyword": "서강대교",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 15,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-21T02:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서강대교 고공시위, '국민명령서 발표' 현수막...생방송 연결 요구에 교...",
+     "press": "christiantoday.co.kr",
+     "publishedAt": "2026-12-21T04:00:00.000Z",
+     "link": "https://www.christiantoday.co.kr/news/379479"
+    },
+    {
+     "title": "[포토] '생방송 연결' 요구하며 서강대교서 고공시위",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-21T03:42:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008618"
+    },
+    {
+     "title": "\"국민명령서 발표\" 현수막 내걸고…서강대교 도로에서 고공시위",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412010?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "사인 앤드 트레이드로",
    "sources": [
     "nate"
    ],
-   "articles90": 16,
+   "articles90": 14,
    "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-21T02:31:00.000Z",
+   "press": 14,
+   "firstArticleAt": "2026-12-21T02:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,78 +268,48 @@
    ]
   },
   {
-   "keyword": "서강대교",
+   "keyword": "베트남",
    "sources": [
-    "daum"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 19,
+   "articles90": 13,
    "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-21T02:29:00.000Z",
-   "exclusive": false,
+   "press": 12,
+   "firstArticleAt": "2026-12-21T02:44:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] '생방송 연결' 요구하며 서강대교서 고공시위",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-21T03:42:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261221010008618"
+     "title": "원자력연, 베트남에 원전 도입 노하우 전수",
+     "press": "todayenergy.kr",
+     "publishedAt": "2026-12-21T03:58:00.000Z",
+     "link": "https://www.todayenergy.kr/news/articleView.html?idxno=307303"
     },
     {
-     "title": "\"국민명령서 발표\" 현수막 내걸고…서강대교 도로에서 고공시위",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-21T03:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412010?sid=102"
+     "title": "베트남, 반려동물 건강 지키는 ‘침술·지압’",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-21T03:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012317223?sid=104"
     },
     {
-     "title": "서강대교 고공 농성…'국민명령서' 발표 요구에 출근길 혼란",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-21T03:24:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305892"
-    }
-   ]
-  },
-  {
-   "keyword": "한준호 행안위 첫 출석",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 14,
-   "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-21T02:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한준호 불참했는데...이재명 대통령 귀국 현장에 대신 나온 '이 사람'",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-21T03:34:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1185007"
-    },
-    {
-     "title": "행안위 첫 출석한 한준호 장관 \"국회와 긴밀히 소통할 것\" [TF사진관]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-21T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000563777?sid=100"
-    },
-    {
-     "title": "지방세 개편안 與주도 행안위 의결…생애최초 취득세 감면 확대",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016511319?sid=100"
+     "title": "이미연 주베트남 대사, 베트남 국회의장 예방…양국 협력 강화 논의",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-21T03:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622260?sid=100"
     }
    ]
   },
   {
    "keyword": "홍익표 장관 취임식",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 38,
-   "recent20": 5,
-   "press": 12,
-   "firstArticleAt": "2026-12-21T02:32:00.000Z",
+   "articles90": 35,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-21T02:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -267,22 +334,23 @@
    ]
   },
   {
-   "keyword": "전국법관대표회의 임시회의 논의",
+   "keyword": "전국법관대표회의 임시회의",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 20,
-   "recent20": 12,
-   "press": 10,
-   "firstArticleAt": "2026-12-21T02:30:00.000Z",
-   "exclusive": true,
+   "articles90": 19,
+   "recent20": 4,
+   "press": 9,
+   "firstArticleAt": "2026-12-21T02:44:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전국법관대표회의 임시회의 시작…대법원 상황은?",
+     "title": "전국법관대표회의 임시회의 개의…대법 상황은?",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-21T03:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016511363?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/001/0016511366?sid=102"
     },
     {
      "title": "전국법관대표회의 임시회의 개시…대법원 상황은?",
@@ -299,76 +367,74 @@
    ]
   },
   {
-   "keyword": "LG CNS, 가트너 피지컬 AI 유일 등재",
+   "keyword": "대학들 학생총회",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 6,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-21T02:32:00.000Z",
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-21T02:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "LG CNS, 가트너 피지컬 AI 서비스 평가서 '스페셜리스트'",
-     "press": "klnews.co.kr",
-     "publishedAt": "2026-12-21T03:56:00.000Z",
-     "link": "https://www.klnews.co.kr/news/articleView.html?idxno=324192"
+     "title": "한양대 모레 학생총회...서강대·이화여대도 총회 소집 박차",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T03:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449763?sid=102"
     },
     {
-     "title": "LG CNS, 가트너가 주목한 피지컬 AI 기업…한국 업체 중 유일",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-21T03:46:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853906"
+     "title": "전국으로 번지는 학생총회‥\"23일 국회로 행진\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T03:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543444?sid=102"
     },
     {
-     "title": "LG CNS, 가트너 피지컬 AI 보고서 등재…\"피지컬웍스로 RX 가속\"",
-     "press": "newslock.co.kr",
-     "publishedAt": "2026-12-21T03:40:00.000Z",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143064"
-    }
-   ]
-  },
-  {
-   "keyword": "김소유",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T02:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김소유, 12월의 신부 됐다…'절친' 송가인 직접 축가",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-21T03:02:00.000Z",
-     "link": "https://m.entertain.naver.com/article/445/0000499783"
-    },
-    {
-     "title": "김소유 결혼, 송가인·박구윤 축가로 축하",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-21T02:44:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305862"
-    },
-    {
-     "title": "'미스트롯' 김소유, 비연예인과 결혼…송가인·박구윤 축가",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-21T02:36:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632896"
+     "title": "“정치인은 사양합니다”… 학생총회 개인피켓 등 금지",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-21T02:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841490?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1063,
-  "matched": 482,
-  "avgLeadMin": 779,
+  "flagged": 1065,
+  "matched": 485,
+  "avgLeadMin": 775,
   "recent": [
+   {
+    "keyword": "중국",
+    "hitKeyword": "듄3 중국 시사회 취소",
+    "hitAt": "2026-12-21T13:00:00+09:00",
+    "leadMin": 183
+   },
+   {
+    "keyword": "현대차",
+    "hitKeyword": "현대차 로봇 기대 급등",
+    "hitAt": "2026-12-21T13:00:00+09:00",
+    "leadMin": 52
+   },
+   {
+    "keyword": "김기연 KT행 트레이드",
+    "hitKeyword": "배정대 두산 트레이드",
+    "hitAt": "2026-12-21T13:00:00+09:00",
+    "leadMin": 52
+   },
+   {
+    "keyword": "두산 배정대 영입",
+    "hitKeyword": "배정대 두산 트레이드",
+    "hitAt": "2026-12-21T13:00:00+09:00",
+    "leadMin": 42
+   },
+   {
+    "keyword": "김기연 배정대 트레이드",
+    "hitKeyword": "배정대 두산 트레이드",
+    "hitAt": "2026-12-21T13:00:00+09:00",
+    "leadMin": 11
+   },
    {
     "keyword": "김민수 3호골 레인저스 승리",
     "hitKeyword": "김민수 2경기 연속골",
@@ -398,36 +464,6 @@
     "hitKeyword": "현대차 수소버스 출시",
     "hitAt": "2026-12-21T11:30:00+09:00",
     "leadMin": 103
-   },
-   {
-    "keyword": "현대차 수소버스 출시",
-    "hitKeyword": "현대차 수소버스 출시",
-    "hitAt": "2026-12-21T11:30:00+09:00",
-    "leadMin": 82
-   },
-   {
-    "keyword": "서강대교",
-    "hitKeyword": "서강대교 고공시위 통제",
-    "hitAt": "2026-12-21T11:30:00+09:00",
-    "leadMin": 72
-   },
-   {
-    "keyword": "현대차",
-    "hitKeyword": "현대차 수소버스 출시",
-    "hitAt": "2026-12-21T11:30:00+09:00",
-    "leadMin": 22
-   },
-   {
-    "keyword": "코스피 상승 시작",
-    "hitKeyword": "코스피 5200선 돌파",
-    "hitAt": "2026-12-21T11:00:00+09:00",
-    "leadMin": 73
-   },
-   {
-    "keyword": "코스피 상승 출발",
-    "hitKeyword": "코스피 5200선 돌파",
-    "hitAt": "2026-12-21T11:00:00+09:00",
-    "leadMin": 52
    }
   ]
  }
