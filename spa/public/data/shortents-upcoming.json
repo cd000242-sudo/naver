@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T19:25:07.336Z",
+ "builtAt": "2026-12-21T19:35:10.920Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,19 +8,84 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 28,
  "candidates": [
+  {
+   "keyword": "동지",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-21T18:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“액운아 물러가라” 웃음으로 빚는 동지 팥죽 새알심",
+     "press": "donga.com",
+     "publishedAt": "2026-12-21T19:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771459?sid=102"
+    },
+    {
+     "title": "[오늘 날씨 12/22] 긴긴 밤 '동지'…아침엔 영하 7도 \"엄청나게 추움\"",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-21T19:30:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322499"
+    },
+    {
+     "title": "[오늘의 날씨] 밤 가장 긴 '동지(冬至)'에 아침 영하권 추위···출근길...",
+     "press": "todaykorea.co.kr",
+     "publishedAt": "2026-12-21T19:00:00.000Z",
+     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410765"
+    }
+   ]
+  },
+  {
+   "keyword": "최민희 재심 기각",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T19:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "최민희 재심서도 ‘당원권 정지 2년’… 친명-친청 계파 갈등 확전",
+     "press": "donga.com",
+     "publishedAt": "2026-12-21T19:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771469?sid=100"
+    },
+    {
+     "title": "최민희 최고위원직 상실, 울먹인 정청래… 탄핵 정국에 다시 불붙은 계...",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-21T19:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972843?sid=100"
+    },
+    {
+     "title": "정청래 \"최민희 징계는 부당하고 과도해...효력정지 가처분 신청할 것\"",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-21T19:12:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458148"
+    }
+   ]
+  },
   {
    "keyword": "시장",
    "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-21T18:24:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
      "title": "신상진 시장, 민생예산 대거 삭감한 2027년 예산안 재의 요구",
