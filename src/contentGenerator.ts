@@ -97,6 +97,7 @@ import { auditAffiliateReviewDepth } from './content/affiliateReviewDepth.js';
 import { buildAffiliateConversionStructureContract } from './content/affiliateConversionStructure.js';
 import { describeGroundingDecision, isGroundingExplicitlyEnabled } from './content/groundingCostPolicy.js';
 import { buildSituationDepthContract } from './content/situationDepthContract.js';
+import { HOMEFEED_VOICE, editHomefeedProse } from './content/homefeedProse.js';
 import { buildExperienceVoice, prepareExperienceVoice } from './content/experienceVoice.js';
 import { clarifySceneDialogue, currentStoryBrief, findCardSubject, SCENE_REVIEW, STORY_DEPTH, useFullScenes } from './content/homefeedStoryBrief.js';
 import { buildSituationTitleContract, type SituationTitleMode } from './content/situationTitleContract.js';
@@ -1840,6 +1841,11 @@ export function finalizeStructuredContent(
   //   AI prompt(v2.10.389-392)만으론 모바일 친화 단락 불완전 → 사후 안전망 필요.
   //   v2.10.391 OFF 이유(영문 약어/소수점/이니셜 잘림)는 contentBodyTransforms.ts의
   //   정규식 한국어 limit (?<=[가-힣][.!?])로 해소.
+  if (source.contentMode === 'homefeed' && !source.url && !source.personalExperience) {
+    const before = contentTextOf(finalContent);
+    finalContent = editHomefeedProse(finalContent, source.customPrompt);
+    recordPostProcessStep('editHomefeedProse', before, contentTextOf(finalContent));
+  }
   finalContent = ensureContentParagraphBreaks(finalContent, { maxSentences: homefeedParagraphSentences(source.contentMode) });
 
   // [v2.11.205] 모바일 꼬리 줄바꿈 보정(v2.11.204)은 여기서 하지 않는다.
@@ -3387,6 +3393,7 @@ export function buildModeBasedPrompt(
   // [2026-11-03] 자유 문장 개인 프롬프트는 점검표가 비어 끝에 다시 안 보였다 — 원문을 근거 계약 바로 앞에 한 번 더.
   // [2026-11-25] A body length the user typed ("1500~2000자 이상") is stated once more, last, as a number.
   const customPromptReminder = [
+    contentMode === 'homefeed' ? HOMEFEED_VOICE : '',
     experienceVoice,
     appendRequestedLengthReminder(buildCustomPromptReminderBlock(source.customPrompt), source.customPrompt),
     usesIssueStoryTitle && resolveCategory(categoryHint) === 'entertainment' && useFullScenes(rawText, source.customPrompt)

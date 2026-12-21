@@ -7,6 +7,7 @@ import {
   getSecondaryKeywordsFromSource,
 } from '../contentKeywordHelpers.js';
 import { selectDecisionUsefulReviewTexts } from '../crawler/shopping/utils/reviewTextSelection.js';
+import { HOMEFEED_VOICE } from '../content/homefeedProse.js';
 import { buildExperienceVoice } from '../content/experienceVoice.js';
 import { buildReviewDecisionBlueprint } from '../content/reviewDecisionBlueprint.js';
 import { normalizeHookIntroLines } from '../contentHookIntroPolicy.js';
@@ -531,7 +532,7 @@ export function buildContentQualityV3Prompt(options: ContentQualityV3PromptOptio
 
   let voice: string;
   try {
-    voice = buildExperienceVoice(options.source,options.mode);
+    voice = [options.mode === 'homefeed' ? HOMEFEED_VOICE : '', buildExperienceVoice(options.source,options.mode)].filter(Boolean).join('\n');
   } catch {
     throw new ContentQualityV3PromptError('invalid_input');
   }

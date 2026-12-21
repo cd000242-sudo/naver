@@ -1,0 +1,69 @@
+import { userAuthoredPrompt } from '../contentRequestSections.js';
+
+export const HOMEFEED_VOICE = [
+  '[퇴고할 때]',
+  '한 사람에게 이야기하듯 첫 문장부터 한 목소리로 쓴다. 앞에서 주어가 분명하면 이름과 직함을 문장마다 붙이지 않는다. 존댓말이라면 해요체를 중심으로 쓰고 문장 끝만 번갈아 바꾸지 않는다. 직접 인용과 사용자가 지정한 말투는 그대로 둔다.',
+  '“~라는 점이 저는 눈에 들어왔습니다”처럼 감상을 설명하지 말고 무엇이 의외였는지 바로 쓴다. 소제목은 장면이나 사물을 짧게 짚고 첫 문장은 그다음 이야기로 들어간다. 사진에서 확인할 수 없는 감각이나 경험은 보태지 않는다.',
+  '제출 전 마지막 두 문단을 한 문장씩 대조한다. 같은 발언·기록·계획이 두 번 나오면 날짜나 조건이 더 뚜렷한 쪽에만 담고, 남은 새 사실은 그 옆에 붙인다. 인용문 직전과 직후에 같은 말을 풀어 쓰지 않는다. 끝에는 새 정보가 없으면 문단을 추가하지 않는다.',
+].join('\n');
+
+type Prose = {
+  bodyPlain?: string; bodyHtml?: string; introduction?: string; conclusion?: string; content?: string;
+  headings?: ReadonlyArray<{ content?: string; body?: string }>;
+};
+
+// Compare only unformatted declarative text. Keep names, negation, dates and quantities intact.
+function sentences(text: string): string[] {
+  if (text.length > 600 || !/^[가-힣a-zA-Z0-9 ,.]+[다요죠]\.$/.test(text) || /^(출처|자료|사진|기사|참고) /.test(text)) return [];
+  return text.split(/(?<=[다요죠]\.) +/);
+}
+
+const key = (s: string) => s.replace(/(했|밝혔|였|됐|었|았)(?:다|어요|습니다|죠)\.$/, '$1.');
+
+// A bare team-selection announcement can precede the same plan with a deadline.
+// Require the same speaker, evaluation, competition and affirmative announcement in order.
+function expandedPlan(short: string, long: string): boolean {
+  if (short.length >= long.length) return false;
+  const brief = /^([가-힣]{2,12} (?:감독|코치)은) 선수(?:들을|를) 더 파악한 뒤 ([가-힣A-Z]{2,15}) (대표팀|명단)을 (?:꾸릴|확정할) 계획[도을] 밝혔(?:습니다|어요|다)\.$/.exec(short);
+  if (!brief) return false;
+  const full = /^([가-힣]{2,12} (?:감독|코치)은) (?:평가전|훈련|경기)에서 더 많은 선수를 파악하고,? [가-힣0-9]{1,10}까지 ([가-힣A-Z]{2,15})(?:에 나설)? (대표팀|명단)을 확정하겠다는 계획[을도] 밝혔(?:어요|습니다|다)\.$/.exec(long);
+  return !!full && brief.slice(1).every((part,i) => full[i+1] === part);
+}
+
+function compact(lines: string[]): string[] {
+  const groups = lines.map(sentences);
+  const kept = groups.map((group,i) => group.filter((s,j) => {
+    if (s.length < 20) return true;
+    const before = groups[i-1] || [];
+    const after = groups[i+1] || [];
+    const previous = j ? group[j-1] : before[before.length-1];
+    if (previous && key(s) === key(previous)) return false;
+    return ![...before,...after].some(other => expandedPlan(s,other));
+  }));
+  return lines.map((line,i) => groups[i].length === kept[i].length ? line : kept[i].join(' '));
+}
+
+function plain(text?: string) {
+  if (!text) return text;
+  const parts = text.split(/(\r?\n(?:\r?\n)*)/);
+  const lines = compact(parts.filter((_,i) => i%2===0));
+  return lines.map((line,i) => line ? (i ? parts[i*2-1] : '')+line : '').join('').replace(/^\s*\n/,'');
+}
+
+function html(text?: string) {
+  if (!text) return text;
+  // No HTML reserialization, no deletion of links, marked spans or image containers.
+  return text.replace(/(?:<p>[^<>]+<\/p>)+/gi, block => {
+    const values = Array.from(block.matchAll(/<p>([^<>]+)<\/p>/gi), m=>m[1]);
+    return compact(values).map(s=>s ? '<p>'+s+'</p>' : '').join('');
+  });
+}
+
+export function editHomefeedProse<T extends Prose>(draft: T, prompt?: string): T {
+  if (userAuthoredPrompt(prompt)) return draft;
+  return {
+    ...draft, bodyPlain:plain(draft.bodyPlain), bodyHtml:html(draft.bodyHtml),
+    introduction:plain(draft.introduction), conclusion:plain(draft.conclusion), content:plain(draft.content),
+    headings:draft.headings?.map(h=>({...h,content:plain(h.content),body:plain(h.body)})),
+  };
+}

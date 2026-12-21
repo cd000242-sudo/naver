@@ -18,6 +18,7 @@ import { visionSceneNeedBlock } from './sceneNeed.js';
 import { keepsLookingAfterPass } from './entitySubject.js';
 import { requestedCohort } from './programCohort.js';
 import { normalizeIssueUrl } from './urlPolicy.js';
+import { needsOutfit, outfitInstructions } from './outfitEvidence.js';
 
 const LOG = '[IssueVisionGate]';
 export const VISION_BATCH_SIZE = 8;
@@ -109,7 +110,7 @@ ${section ? '  본문이 직접 다루는 상대 출연자 역시 같은 근거�
 `;
 }
 
-function buildVisionPrompt(ctx: VisionSubjectContext, broadcastScene = false, references: string[] = []): string {
+function buildVisionPrompt(ctx: VisionSubjectContext, broadcastScene = false, references: string[] = [], outfit = false): string {
   const body = String(ctx.headingBody || '').replace(/\s+/g, ' ').trim().slice(0, 800);
   const episode = episodeEvidenceRule(ctx);
   return `당신은 블로그용 이미지 검수자입니다. 아래 이미지들을 순서대로 검사하세요.
@@ -172,7 +173,7 @@ ${visionSceneNeedBlock(ctx.sceneNeed)}각 이미지에 대해 판정:
 - soloSubject: 주체가 혼자 담겼거나 명백한 주인공인가. 여러 인물이 나란히 배치된
   콜라주·단체사진이면 false (탈락 사유는 아니고 순위만 뒤로 밀림)
 
-${broadcastScene ? BROADCAST_SCENE_RULE : ''}
+${broadcastScene ? BROADCAST_SCENE_RULE : ''}${outfit ? outfitInstructions(ctx.heading) : ''}
 clean = relevant와 sectionRelevant가 true이고, isPhoto 또는 isPrimaryMaterial이 true이며,
 ${broadcastScene ? 'lowQuality가 아니오' : 'watermark·textOverlay·lowQuality가 모두 아니오'}일 때만 true.
 reason에는 false인 이유를 짧게 쓰세요 (예: "무관-고양이", "자막", "워터마크").
@@ -180,11 +181,11 @@ reason에는 false인 이유를 짧게 쓰세요 (예: "무관-고양이", "자�
 통과 사진과 워터마크·자막만 문제인 출처 표시 후보는 모든 필드(watermark, textOverlay, lowQuality 포함)를 작성하세요. 항목이나 사진 순번을 빼지 마세요.
 
 응답은 JSON 배열만 출력 (이미지 순서대로, 설명 금지):
-[{"index":1,"relevant":true,"sectionRelevant":true,"relevanceScore":95,"qualityScore":85,"isPhoto":true,"isPrimaryMaterial":false,"clean":true,"watermark":false,"textOverlay":false,"lowQuality":false,"soloSubject":true,"verifiedRoles":["recording"],"evidenceLevel":"direct","reason":""},{"index":2,"relevant":false,"reason":"무관한 화보"}]`;
+[{"index":1,"relevant":true,"sectionRelevant":true,"relevanceScore":95,"qualityScore":85,"isPhoto":true,"isPrimaryMaterial":false,"clean":true,"watermark":false,"textOverlay":false,"lowQuality":false,"soloSubject":true,${outfit ? '"outfitMatch":true,"verifiedRoles":["portrait"]' : '"verifiedRoles":["recording"]'},"evidenceLevel":"direct","reason":""},{"index":2,"relevant":false,"reason":"무관한 화보"}]`;
 }
 
 /** Exported for unit tests — fail-closed verdict parsing. */
-export function parseVerdicts(text: string, count: number, options: { requireSectionMatch?: boolean; requireScores?: boolean; allowPrimaryMaterial?: boolean; allowBroadcastOverlay?: boolean } = {}): VisionVerdict[] {
+export function parseVerdicts(text: string, count: number, options: { requireSectionMatch?: boolean; requireScores?: boolean; allowPrimaryMaterial?: boolean; allowBroadcastOverlay?: boolean; requireOutfit?: boolean } = {}): VisionVerdict[] {
   const fallback: VisionVerdict[] = Array.from({ length: count }, () => ({
     clean: false,
     reason: 'parse-failed',
@@ -212,6 +213,9 @@ export function parseVerdicts(text: string, count: number, options: { requireSec
       const cleanFlags = match.clean === true;
       const verifiedRoles = parseEditorialRoles(match.verifiedRoles);
       const evidenceLevel = match.verifiedRoles !== undefined && !verifiedRoles ? undefined : parseEditorialEvidence(match.evidenceLevel);
+      if (options.requireOutfit && (!isPhoto || match.outfitMatch !== true || evidenceLevel !== 'direct')) {
+        return { clean: false, reason: '착장 또는 해당 아이템 미확인' };
+      }
       const rejectedOverlay = options.allowBroadcastOverlay !== true && (match.watermark === true || match.textOverlay === true);
       const overlayOnly = rejectedOverlay && relevant && sectionRelevant && (isPhoto || isPrimaryMaterial) && validScores && match.lowQuality !== true;
       const reasonFallback = !relevant ? 'irrelevant' : !sectionRelevant ? 'section-irrelevant' : !(isPhoto || isPrimaryMaterial) ? 'not-photo' : !validScores ? 'invalid-scores' : rejectedOverlay ? 'watermark-or-overlay' : '';
@@ -256,8 +260,9 @@ async function judgeBatch(
     const published = candidate.publicationDateSource ? normalizeSourcePublishedAt(candidate.sourcePublishedAt) : undefined;
     return `${sourceDescription(candidate.caption, candidate.photoCaption)} (${page}; 출처 게시일: ${published || '미상'}, 촬영일 아님)`;
   });
-  const text = await judgeImagesWithRoute(images, buildVisionPrompt(ctx, scene, references), route);
-  return parseVerdicts(text.trim(), batch.length, { requireSectionMatch: true, requireScores: true, allowPrimaryMaterial: Boolean(ctx.headingBody?.trim()), allowBroadcastOverlay: scene });
+  const requireOutfit = needsOutfit(ctx.originalTopic || '', [ctx.sceneNeed, ctx.contextSummary, ctx.heading, ctx.headingBody].join(' '));
+  const text = await judgeImagesWithRoute(images, buildVisionPrompt(ctx, scene, references, requireOutfit), route);
+  return parseVerdicts(text.trim(), batch.length, { requireSectionMatch: true, requireScores: true, allowPrimaryMaterial: Boolean(ctx.headingBody?.trim()), allowBroadcastOverlay: scene, requireOutfit });
 }
 
 /**

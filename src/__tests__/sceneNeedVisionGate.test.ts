@@ -35,6 +35,38 @@ beforeEach(() => {
   vi.spyOn(console, 'warn').mockImplementation(() => {});
 });
 
+describe('same outfit evidence', () => {
+  const style = { originalTopic:'장원영 공항패션', mainSubject:'장원영', contextSummary:'아이보리 퍼 재킷과 바라클라바를 착용한 출국길' };
+  it.each(['🖼️ 썸네일','대표 이미지','회색 토트백'])('rejects a portrait and an unrelated product even as credited replacements for %s',async heading=>{
+    const raw = JSON.parse(verdicts(['portrait','context','direct','direct','direct','direct']));
+    const data = raw.map((v:any,i:number)=>({...v, relevanceScore:92, outfitMatch:i===3?undefined:i!==2, watermark:[1,2,5].includes(i)}));
+    mocks.judge.mockResolvedValue(JSON.stringify(data));
+    const fallback = vi.fn();
+    const found = await runVisionGate(items(6) as never,route,createVisionBudget(),{...style,heading},1,6,fallback);
+    expect(found.map(item=>item.candidate.url)).toEqual(['https://img.example.com/4.jpg']);
+    expect(fallback).toHaveBeenCalledTimes(1);
+    expect(fallback.mock.calls[0][0].candidate.url).toContain('/5.jpg');
+    expect(promptOf(0)).toContain('outfitMatch');
+    expect(promptOf(0)).toContain(heading==='회색 토트백'?'소제목의 핵심 아이템':'대표 사진에는');
+  });
+  it('uses clothing from the body when only the category and a cover label are present',async()=>{
+    mocks.judge.mockResolvedValueOnce(verdicts(['direct']));
+    const result = await runVisionGate(items(1) as never,route,createVisionBudget(),{
+      originalTopic:'장원영 패션', mainSubject:'장원영', contextSummary:'출근길',heading:'표지',headingBody:'아이보리 재킷을 걸쳤다.',
+    },1);
+    expect(result).toHaveLength(0);
+    expect(promptOf(0)).toContain('대표 사진에는 주인공과 이 착장');
+  });
+  it('keeps searching after an unrelated clear portrait without spending past budget',async()=>{
+    mocks.judge.mockResolvedValueOnce(verdicts(Array(8).fill('portrait')))
+      .mockResolvedValueOnce(JSON.stringify([{...JSON.parse(verdicts(['direct']))[0], outfitMatch:true}]));
+    const budget=createVisionBudget(9);
+    const result=await runVisionGate(items(10) as never,route,budget,{...style,heading:'퍼 재킷'},1);
+    expect(result.map(i=>i.candidate.url)).toEqual(['https://img.example.com/8.jpg']);
+    expect(budget.inspected).toBe(9);
+  });
+});
+
 describe('public broadcast evidence for a private participant', () => {
   const episode = {
     mainSubject: '영수', subjectType: 'private' as const, programName: '나는 솔로',

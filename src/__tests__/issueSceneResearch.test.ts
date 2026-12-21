@@ -12,6 +12,25 @@ it('uses the people and activity in the paragraph instead of conversational endi
  const d={...c,url:'https://example.com/2',photoCaption:'영식과 이동하면서 말투에 아쉬움을 드러낸 정숙'};
  expect(orderSectionPhotos([c,d],set.sceneNeed,new Set([d.url]),set.headingBody)[0]).toBe(d);
 });
+it('searches for garment details, not filler like 출국길 or generic thumbnail labels',()=>{
+ const topic='장원영 공항패션';
+ const section={...query,heading:'이날의 포인트',sceneNeed:'장원영이 출국길에 레이스 스커트와 검은 양말, 털 부츠를 신은 모습'};
+ const queries = [0,1,2].map(r=>sceneLookup(topic,section,r));
+ expect(queries[0]).toMatch(/스커트/);
+ expect(queries.join(' ')).toContain('부츠');
+ expect(new Set(queries).size).toBe(3);
+ expect(queries.join(' ')).not.toContain('출국길');
+ const cover={...query,heading:'🖼️ 썸네일',sceneNeed:'장원영이 아이보리 퍼 재킷과 바라클라바를 착용한 김포국제공항 출국 장면'};
+ expect(sceneLookup(topic,cover,0)).toContain('바라클라바');
+ expect(sceneLookup(topic,cover,2)).not.toContain('썸네일');
+});
+it('keeps garment evidence with the right event ahead of unrelated portraits and catalogue pages',()=>{
+ const scene='장원영이 김포공항에서 아이보리 퍼 재킷을 입은 모습';
+ const c={sourceName:'instagram',url:'https://img.example/1',query:topic,caption:'무대 사진'};
+ const d={...c,url:'https://img.example/2',sourceName:'naver',caption:'장원영 공항패션 아이보리 퍼 재킷 출국'};
+ const e={...d,url:'https://img.example/3',caption:'장원영이 김포공항에서 입은 아이보리 퍼 재킷 최저가 쇼핑몰 상품 상세'};
+ expect(orderSectionPhotos([c,e,d],scene,new Set(),'', '장원영 공항패션')[0]).toBe(d);
+});
 const post = (n:number) => ({link:'https://blog.naver.com/abc/'+n,title:'나는솔로 35기 첫인상'});
 it('avoids spending a query on programme boilerplate and finds the actual quote',()=>{
  const set={...query,sceneNeed:'정숙이 나는 SOLO에서 영수의 외모와 태도에 호감을 말하는 장면',headingBody:'정숙은 영수의 태도에 호감을 보였다. 정숙은 "가까이서 보니 생각보다 외모가 좋더라"고 말했다.'};

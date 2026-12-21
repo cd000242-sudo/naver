@@ -194,7 +194,7 @@ export async function refineHeadingCandidates(
     options.subjectContext?.originalTopic || '', options.subjectContext?.mainSubject || '');
   const ordered = options.visionRoute
     ? reserveArticleBodyCandidates(options.inspectedSceneUrls
-        ? orderSectionPhotos(legacyOrder, options.subjectContext.sceneNeed || options.subjectContext.heading, options.inspectedSceneUrls, options.subjectContext.headingBody)
+        ? orderSectionPhotos(legacyOrder, options.subjectContext.sceneNeed || options.subjectContext.heading, options.inspectedSceneUrls, options.subjectContext.headingBody, options.subjectContext.originalTopic)
         : orderResearchScenes(legacyOrder, options.subjectContext.sceneNeed || ''), Math.min(maxValidated, VISION_BATCH_SIZE))
     : legacyOrder;
   let fetched = 0;

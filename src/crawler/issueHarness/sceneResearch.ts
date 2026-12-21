@@ -3,6 +3,7 @@ import { collectResearchPhotos } from './researchPhotos.js';
 import { requestedCohort, cohortCaptionRank } from './programCohort.js';
 import { normalizeIssueUrl } from './urlPolicy.js';
 import { defaultCoverReferenceDeps, parseBlogPosts } from './coverReference.js';
+import { outfitCaptionScore, outfitSearch } from './outfitEvidence.js';
 
 type Deps = {
   search: (query: string, signal: AbortSignal) => Promise<unknown>;
@@ -22,6 +23,8 @@ export function sceneLookup(topic: string, set: Section, round: number): string 
   const clues = sceneTerms(actionText).map(w => w.replace(/(?<=.{2})(?:이나|나)$/, '')).filter(w => !main.toLowerCase().includes(w));
   const specific = clues.filter(w => w.length >= 3);
   const base = main.slice(0, 52).trim();
+  const outfit = !episode && outfitSearch(base, [scene, set.heading, set.headingBody?.slice(0,400)].join(' '), round);
+  if (outfit) return outfit;
   if (!round) return [base, ...(specific.length ? specific : clues).slice(0, 2)].join(' ');
   const details = [...new Set((set.headingBody || '').match(/꽃다발|손도장|티셔츠|유니폼|[가-힣]+패션|패션|차림|말투|차량|숙소|의상|말다툼|대기실|기자회견|인터뷰|연습실|공연장|녹음실|경기장|세리머니|골장면|[가-힣]+편지/g) || [])];
   if (round === 1) return [base, ...clues.slice(0, 2), ...(details.length ? details.slice(0,1) : sceneTerms(set.eventQuery).slice(-1))].join(' ');
@@ -38,14 +41,15 @@ export function sceneLookup(topic: string, set: Section, round: number): string 
 }
 
 // A known name alone should not outrank a photo described by the action and location.
-export function orderSectionPhotos(pool: IssueCandidateImage[], scene: string, inspected: ReadonlySet<string>, body = ''): IssueCandidateImage[] {
+export function orderSectionPhotos(pool: IssueCandidateImage[], scene: string, inspected: ReadonlySet<string>, body = '', topic = ''): IssueCandidateImage[] {
   const terms = sceneTerms(scene);
+  const outfit = outfitCaptionScore(topic,scene);
   const compact = (s: string) => s.toLowerCase().replace(/[^가-힣a-z0-9]/g,'');
   const phrases = new Set<string>();
   const source = compact(body.slice(0,800));
   for (let i = 0; i <= source.length-4; i++) phrases.add(source.slice(i,i+4));
   const score = (c: IssueCandidateImage) => {
-    if (c.sourceName === 'youtube-scene' || c.sourceName === 'instagram') return 1000;
+    if (!outfit && (c.sourceName === 'youtube-scene' || c.sourceName === 'instagram')) return 1000;
     const near = (c.photoCaption || '').toLowerCase();
     const matches = terms.reduce((n, word) => n + (near.includes(word) ? word.length > 2 ? 4 : 1 : 0), 0);
     const noise = /관계도|출연자\s*(?:정리|목록)|명단|인물관계|총정리|포스터/.test(near) ? 7 : 0;
@@ -55,7 +59,7 @@ export function orderSectionPhotos(pool: IssueCandidateImage[], scene: string, i
       const part = text.slice(i,i+4);
       if (phrases.has(part)) overlap.add(part);
     }
-    return matches + Math.min(20,overlap.size*2) - noise - (inspected.has(normalizeIssueUrl(c.url)) ? 3 : 0);
+    return (outfit?.(c.caption || '',near) ?? 0) + matches + Math.min(20,overlap.size*2) - noise - (inspected.has(normalizeIssueUrl(c.url)) ? 3 : 0);
   };
   return pool.map(c => ({ c, value: score(c) })).sort((a,b) => b.value - a.value).map(x => x.c);
 }
