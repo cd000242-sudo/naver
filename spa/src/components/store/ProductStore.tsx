@@ -32,11 +32,12 @@ function daysToSwitch(): number | null {
 
 /** 담은 결과를 바깥(결제 구역)에 알려 준다. 아무것도 안 담았으면 null. */
 export type StorePick = { id: string; name: string; amount: number; amountCard: number; desc: string };
+export type RecurringConsent = { productId: string; amount: number; version: 'trial-7d-30d-v1' | 'paid-30d-v1' };
 
 function ProductStore({ onPick, onCardPay, proof, bundleMedia, notes, trust, headingLevel = 2 }: {
     onPick?: (pick: StorePick | null) => void;
     /** 결제창에서 카드를 고르면 이메일과 함께 부른다 — 결제 실행은 바깥이 맡는다. */
-    onCardPay?: (email: string) => void;
+    onCardPay?: (email: string, consent?: RecurringConsent) => void;
     /*
      * 판 하나에 다 담는다(사장님 지시 2026-08-21 "한눈에 잘 보이면 좋겠어").
      *   proof — 값을 보기 **전에** 놓는 증거(발행 영상·성과). 진열대 위.
@@ -120,8 +121,10 @@ function ProductStore({ onPick, onCardPay, proof, bundleMedia, notes, trust, hea
     const [recurringConsent, setRecurringConsent] = useState(false);
     const lewordSubscription = term === 'monthly' && picked.length === 1 && picked[0].id === 'leword';
     // Only one product for one month registers the card and renews; a year, a lifetime or a cart is paid once (instalments in the Toss window).
-    const cardRenews = cardCheckoutMode(`${picked.map((product) => product.id).join('+')}-${term}`) === 'subscription';
-    useEffect(() => { setRecurringConsent(false); }, [term, totalCard, cart.join(',')]);
+    const productId = `${picked.map((product) => product.id).join('+')}-${term}`;
+    const cardRenews = picked.length === 1 && term === 'monthly' && cardCheckoutMode(productId) === 'subscription';
+    const trialCard = cardRenews && !lewordSubscription;
+    useEffect(() => { setRecurringConsent(false); }, [productId, totalCard, email, payOpen]);
     useEffect(() => {
         if (!payOpen) return;
         const previousFocus = document.activeElement as HTMLElement | null;
@@ -148,13 +151,13 @@ function ProductStore({ onPick, onCardPay, proof, bundleMedia, notes, trust, hea
     useEffect(() => {
         if (!onPick) return;
         onPick(picked.length === 0 ? null : {
-            id: `${picked.map((product) => product.id).join('+')}-${term}`,
+            id: productId,
             name: `${picked.map((product) => product.name).join(' · ')} ${termLabel}`,
             amount: total,
             amountCard: totalCard,
             desc: `${picked.length}개 제품 · ${termLabel}`,
         });
-    }, [onPick, picked, term, total, totalCard, termLabel]);
+    }, [onPick, picked, productId, total, totalCard, termLabel]);
 
     /** 개별을 둘 이상 담았을 때만 올인원과 견준다. */
     const bundle = products.find((product) => product.bundle);
@@ -389,27 +392,35 @@ function ProductStore({ onPick, onCardPay, proof, bundleMedia, notes, trust, hea
                                     <em>{mailWarn ? '이메일을 정확히 적어 주세요. 여기로만 코드가 갑니다.' : '결제가 끝나면 이 주소로 라이선스 코드가 갑니다. 따로 로그인이 없어 이 주소가 유일한 통로입니다.'}</em>
                                 </label>
 
-                                {lewordSubscription && <label className="st-pay-consent">
+                                {cardRenews && <label className="st-pay-consent">
                                     <input type="checkbox" checked={recurringConsent} onChange={(event) => setRecurringConsent(event.target.checked)} />
-                                    <span>첫 결제는 즉시 {won(totalCard)}원(부가세 포함), 이후 해지 전까지 30일마다 같은 금액으로 자동결제되는 것에 동의합니다. 갱신일 전 <a href="/lookup">구독 조회·해지</a>에서 해지할 수 있습니다.</span>
+                                    <span>
+                                        {trialCard ? '카드를 등록하면 7일 무료 체험이 시작됩니다. 등록 7일 후 ' : '첫 결제는 즉시 '}
+                                        {won(totalCard)}원(부가세 포함)을 결제하고 이후 해지 전까지 30일마다 같은 금액을 자동결제하는 데 동의합니다.{' '}
+                                        {trialCard && '체험 중 해지하면 요금이 청구되지 않습니다. '}
+                                        다음 결제일 전 <a href="/lookup" target="_blank" rel="noopener noreferrer">구독 조회·해지</a>에서 해지할 수 있습니다.
+                                    </span>
                                 </label>}
                                 <button
                                     type="button"
                                     className="st-pay-opt"
-                                    disabled={lewordSubscription && !recurringConsent}
-                                    style={lewordSubscription && !recurringConsent ? { opacity: 0.45, cursor: 'not-allowed' } : undefined}
+                                    disabled={cardRenews && !recurringConsent}
+                                    style={cardRenews && !recurringConsent ? { opacity: 0.45, cursor: 'not-allowed' } : undefined}
                                     onClick={() => {
-                                        if (lewordSubscription && !recurringConsent) return;
+                                        if (cardRenews && !recurringConsent) return;
                                         const mail = email.trim();
                                         if (!mail || !mail.includes('@')) { setMailWarn(true); return; }
                                         setPayOpen(false);
-                                        onCardPay?.(mail);
+                                        onCardPay?.(mail, cardRenews ? {
+                                            productId, amount: totalCard,
+                                            version: trialCard ? 'trial-7d-30d-v1' : 'paid-30d-v1',
+                                        } : undefined);
                                     }}
                                 >
                                     <span className="st-pay-ico" aria-hidden="true"><StoreIcon name="card" size={22} /></span>
                                     <span className="st-pay-body">
-                                        <b>카드결제</b>
-                                        <em>{won(totalCard)}원 (부가세 포함){cardRenews ? ' · 30일마다 자동결제' : term === 'monthly' ? ' · 30일 이용 · 자동결제 없음' : ' · 할부 가능 · 토스페이먼츠 보안 결제'}</em>
+                                        <b>{trialCard ? '카드 등록하고 7일 무료 체험' : '카드결제'}</b>
+                                        <em>{trialCard && '7일 후 '}{won(totalCard)}원 (부가세 포함){cardRenews ? ' · 30일마다 자동결제' : term === 'monthly' ? ' · 30일 이용 · 자동결제 없음' : ' · 할부 가능 · 토스페이먼츠 보안 결제'}</em>
                                     </span>
                                     <i aria-hidden="true"><StoreIcon name="chevron" /></i>
                                 </button>

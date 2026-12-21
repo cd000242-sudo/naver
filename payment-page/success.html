@@ -52,11 +52,11 @@
 
                 <!-- Trial 안내 박스 (start-trial 흐름에서만 노출) -->
                 <div id="trial-notice" class="hidden" style="background: rgba(255,215,0,0.08); border: 1px solid rgba(255,215,0,0.25); border-radius: var(--radius-sm); padding: 16px; margin-bottom: 24px;">
-                    <p style="font-size: 0.9rem; color: #c9a84c; font-weight: 700; margin-bottom: 8px;">올인원 라이선스가 발급되었습니다</p>
+                    <p style="font-size: 0.9rem; color: #c9a84c; font-weight: 700; margin-bottom: 8px;">7일 무료 체험이 시작되었습니다</p>
                     <p style="font-size: 0.8rem; color: var(--text-secondary); line-height: 1.7;">
                         <strong style="color: #fff;">첫 자동결제일: <span id="trial-charge-date">—</span></strong><br>
-                        해당 일자에 카드로 자동결제되며, 결제 성공 시 새 올인원 라이선스 코드가 이메일로 다시 발송됩니다.<br>
-                        무료 기간 내 해지는 <a href="/lookup" style="color: #c9a84c;">주문 조회</a>에서 가능합니다.
+                        위 날짜부터 해지 전까지 30일마다 자동결제됩니다. 결제에 성공할 때마다 기존 코드의 이용 기간이 30일 연장됩니다.<br>
+                        체험 중 <a href="/lookup" style="color: #c9a84c;">구독 조회·해지</a>에서 해지하면 요금이 청구되지 않습니다.
                     </p>
                 </div>
 
@@ -98,7 +98,7 @@
                     style="background: rgba(201,168,76,0.06); border: 1px solid rgba(201,168,76,0.15); border-radius: var(--radius-sm); padding: 16px; margin-bottom: 24px;">
                     <p style="font-size: 0.85rem; color: var(--gold-primary); font-weight: 600; margin-bottom: 4px;">📧 이메일 발송 완료</p>
                     <p id="email-sent-address" style="font-size: 0.8rem; color: var(--text-secondary);">
-                        입력하신 이메일로 올인원 라이선스 코드가 발송되었습니다.
+                        입력하신 이메일로 라이선스 코드가 발송되었습니다.
                     </p>
                 </div>
 
@@ -200,6 +200,8 @@
                 // 정기결제 (trial) 콜백용
                 customerKey: params.get('customerKey'),
                 authKey: params.get('authKey'),
+                consent: params.get('consent'),
+                intent: params.get('intent'),
                 productId: params.get('productId'),
                 orderName: params.get('orderName'),
             };
@@ -222,6 +224,8 @@
                 script.src = `${CONFIG.GAS_URL}?action=${action}` +
                     `&authKey=${encodeURIComponent(params.authKey)}` +
                     `&customerKey=${encodeURIComponent(params.customerKey)}` +
+                    `&consent=${encodeURIComponent(params.consent)}` +
+                    `&intent=${encodeURIComponent(params.intent)}` +
                     `&amount=${encodeURIComponent(params.amount || '')}` +
                     `&product=${encodeURIComponent(params.productId || params.orderName || '')}` +
                     (params.email ? `&email=${encodeURIComponent(params.email)}` : '') +
@@ -582,18 +586,39 @@
             animate();
         }
 
+        // 구독 코드는 서버에서 메일로 안내한다. 새로고침 시에도 브라우저가 중복 발송하지 않는다.
+        function showSubscriptionCode(result) {
+            showCode(result.code, result.product, false);
+            if (result.emailSent === true && buyerEmail) {
+                document.getElementById('email-sent-notice').classList.remove('hidden');
+                document.getElementById('email-sent-address').textContent = buyerEmail + '로 ' + result.product + ' 라이선스 코드가 발송되었습니다.';
+                document.getElementById('email-backup-section').classList.add('hidden');
+            }
+        }
+
+        function koreanChargeTime(value) {
+            const raw = String(value || '').trim();
+            if (/^\d{4}-\d{2}-\d{2}$/.test(raw)) return raw;
+            // 체험 종료 시각은 이미 한국 시간으로, 결제 예정 시각은 ISO로 전달된다.
+            if (/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(raw)) return raw + ' (한국 시간)';
+            const date = new Date(raw);
+            if (!Number.isFinite(date.getTime())) return '주문 조회에서 확인';
+            return date.toLocaleString('sv-SE', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit',
+                day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }) + ' (한국 시간)';
+        }
+
         // ===== Trial 성공 화면 =====
         // 최초 호출 성공과 재진입(캐시) 둘 다 여기로 온다 — 화면이 갈리면 안 된다.
         function renderTrialSuccess(result) {
             const headline = document.getElementById('success-headline');
-            if (headline) headline.textContent = '올인원 라이선스 발급 완료!';
+            if (headline) headline.textContent = result.product + ' 무료 체험 시작';
             const sub = document.getElementById('success-subtitle');
-            if (sub) sub.textContent = '아래 코드 1개로 Leaders Pro 제품군 권한이 연결됩니다.';
+            if (sub) sub.textContent = '체험 기간은 카드 등록일부터 7일입니다. 앱에서 아래 코드를 등록해 주세요.';
             const trialNotice = document.getElementById('trial-notice');
             const chargeDateEl = document.getElementById('trial-charge-date');
-            if (chargeDateEl && result.trialEndDate) chargeDateEl.textContent = result.trialEndDate;
+            if (chargeDateEl) chargeDateEl.textContent = koreanChargeTime(result.trialEndDate || result.nextPaymentDate);
             if (trialNotice) trialNotice.classList.remove('hidden');
-            showCode(result.code, result.product);
+            showSubscriptionCode(result);
         }
 
         // ===== LEWORD 월 구독 성공 화면 =====
@@ -603,20 +628,15 @@
             document.getElementById('license-code-label').textContent = 'LEWORD 라이선스 코드';
             document.getElementById('license-usage').textContent = 'LEWORD의 라이선스 등록 화면에 위 코드를 입력해 이용하세요.';
             document.getElementById('trial-notice').classList.add('hidden');
-            const nextDate = result.nextPaymentDate ? new Date(result.nextPaymentDate) : null;
-            const dateLabel = nextDate && Number.isFinite(nextDate.getTime())
-                ? nextDate.toLocaleDateString('sv-SE', { timeZone: 'Asia/Seoul' }) : '주문 조회에서 확인';
+            const dateLabel = koreanChargeTime(result.nextPaymentDate);
+            const amount = Number(result.amount);
+            const amountLabel = Number.isSafeInteger(amount) && amount > 0
+                ? amount.toLocaleString('ko-KR') + '원 (부가세 포함)' : '주문 조회에서 확인';
             const notice = document.getElementById('subscription-notice');
-            notice.textContent = '결제 금액 19,900원 (부가세 포함) · 30일마다 19,900원 자동결제. 다음 결제일: ' + dateLabel + '. 자동결제를 해지해도 결제한 이용 기간은 유지됩니다.';
+            notice.textContent = '결제 금액 ' + amountLabel + ' · 30일마다 같은 금액이 자동결제됩니다. 다음 결제일 ' + dateLabel + '. 결제에 성공하면 기존 코드의 이용 기간이 30일 연장됩니다. 해지해도 결제한 기간은 유지됩니다.';
             notice.classList.remove('hidden');
             document.getElementById('subscription-manage').classList.remove('hidden');
-            // 서버가 결제 메일을 발송한다. 새로고침 때 별도 메일 발송 요청을 반복하지 않는다.
-            showCode(result.code, result.product, false);
-            if (result.emailSent && buyerEmail) {
-                document.getElementById('email-sent-notice').classList.remove('hidden');
-                document.getElementById('email-sent-address').textContent = buyerEmail + '로 LEWORD 라이선스 코드가 발송되었습니다.';
-                document.getElementById('email-backup-section').classList.add('hidden');
-            }
+            showSubscriptionCode(result);
         }
 
         // ===== 메인 실행 =====
@@ -627,11 +647,17 @@
             // 정기결제 인증 콜백: LEWORD 월 구독만 즉시 첫 결제, 다른 상품은 기존 체험 유지.
             if (params.customerKey && params.authKey) {
                 const isSubscription = params.productId === 'leword-monthly';
+                const isTrial = /^(naver|orbit|all)-monthly$/.test(params.productId || '');
+                if ((!isSubscription && !isTrial) || params.consent !== (isSubscription ? 'paid-30d-v1' : 'trial-7d-30d-v1') ||
+                    !/^[a-f0-9]{64}$/.test(params.intent || '')) {
+                    showError('자동결제 동의 정보가 없거나 만료되었습니다. 주문 조회에서 등록 여부를 확인한 뒤 상점에서 다시 진행해 주세요.', '자동결제 동의 확인 필요');
+                    return;
+                }
                 const renderSuccess = isSubscription ? renderSubscriptionSuccess : renderTrialSuccess;
                 // authKey는 일회성이므로 성공 결과만 보관한다. 체험 결과와 구독 결과는 섞지 않는다.
-                const guardKey = (isSubscription ? 'lp_subscription_' : 'lp_trial_') + params.authKey;
+                const guardKey = (isSubscription ? 'lp_subscription_' : 'lp_trial_') + params.intent;
                 let cached = null;
-                try { cached = JSON.parse(localStorage.getItem(guardKey) || 'null'); } catch (e) { cached = null; }
+                try { cached = JSON.parse(sessionStorage.getItem(guardKey) || 'null'); } catch (e) { cached = null; }
                 if (cached && cached.ok && cached.code) {
                     renderSuccess(cached);
                     return;
@@ -640,7 +666,7 @@
                 try {
                     const result = await callStartTrialJSONP(params);
                     if (result.ok && result.code) {
-                        try { localStorage.setItem(guardKey, JSON.stringify(result)); } catch (e) { /* 저장 못 해도 화면은 그대로 */ }
+                        try { sessionStorage.setItem(guardKey, JSON.stringify(result)); } catch (e) { /* 저장 못 해도 화면은 그대로 */ }
                         renderSuccess(result);
                     } else {
                         showError(result.error || '구독 등록 중 오류가 발생했습니다.', '구독 시작 실패');

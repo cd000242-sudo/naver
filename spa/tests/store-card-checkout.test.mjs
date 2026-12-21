@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import ts from 'typescript';
 import { cardCheckoutMode, oneTimePaymentRequest } from '../src/lib/cardCheckout.mjs';
 
 // Owner report 2026-11-24: paying for 올인원 by card answered "올바르지 않은 상품입니다", and instalments were asked for.
@@ -67,6 +68,62 @@ test('the success page hands the product id to confirm-payment', () => {
 
 // ── the success page after a one-time payment ──
 import vm from 'node:vm';
+
+test('the store forwards checked terms to Toss only when the product, amount and cadence still match', async () => {
+    const source = fs.readFileSync(new URL('../src/pages/PricingPage.tsx', import.meta.url), 'utf8');
+    const checkout = source.slice(source.indexOf('function requestBillingIntent('), source.indexOf('const chargeLabel ='));
+    const js = ts.transpileModule(checkout, { compilerOptions: { target: ts.ScriptTarget.ES2020 } }).outputText;
+    const requests = [];
+    const intents = [], alerts = [];
+    const intent = 'cd'.repeat(32);
+    let reply = { ok: true, intent };
+    const window = { location: { origin: 'https://example.test' }, setTimeout, clearTimeout };
+    const document = { createElement: () => ({remove(){}}), head: { appendChild(script) {
+        const params = new URL(script.src).searchParams;
+        intents.push(params);
+        if (!reply) script.onerror();
+        else window[params.get('callback')](reply);
+    } } };
+    const sdk = { requestBillingAuth: args => requests.push(args), requestPayment: args => requests.push(args) };
+    const selected = { id: 'naver-monthly', amount: 31900, name: 'fixture' };
+    const requestPayment = vm.runInNewContext(js + '\nrequestPayment', {
+        window, document, selected, paying: false, GAS_URL: 'https://example.test/exec', crypto: globalThis.crypto, setTimeout, clearTimeout,
+        tossRef: { current: { payment: () => sdk } }, buildCustomerKey: () => 'test-customer',
+        generateOrderId: () => 'test-order', getPlanCardAmount: plan => plan.amount,
+        cardCheckoutMode, oneTimePaymentRequest, setPaying() {}, alert(message) { alerts.push(message); }, URLSearchParams, URL,
+    });
+    const mail = 'member@example.test';
+    const trial = { productId: selected.id, amount: selected.amount, version: 'trial-7d-30d-v1' };
+    for (const invalid of [undefined, { ...trial, amount: 19900 }, { ...trial, productId: 'orbit-monthly' }, { ...trial, version: 'paid-30d-v1' }]) {
+        await requestPayment(mail, invalid);
+        assert.equal(requests.length, 0);
+    }
+    assert.equal(intents.length, 0);
+    for (reply of [null, {ok:false, intent}, {ok:true, intent:'not-valid'}, {ok:true, intent:intent.toUpperCase()}]) {
+        alerts.length = 0;
+        await requestPayment(mail, trial);
+        assert.equal(requests.length, 0);
+        assert.equal(alerts.length, 1);
+    }
+    reply = { ok: true, intent };
+    await requestPayment(mail, trial);
+    const registered = intents.at(-1);
+    for (const [key, expected] of Object.entries({ action:'billing-intent', email:mail, customerKey:'test-customer', product:selected.id, amount:'31900', consent:trial.version })) {
+        assert.equal(registered.get(key), expected);
+    }
+    const url = new URL(requests.pop().successUrl);
+    assert.equal(url.searchParams.get('consent'), trial.version);
+    assert.equal(url.searchParams.get('intent'), intent);
+    selected.id = 'leword-monthly';
+    selected.amount = 19900;
+    await requestPayment(mail, { productId: selected.id, amount: selected.amount, version: 'paid-30d-v1' });
+    assert.equal(new URL(requests.pop().successUrl).searchParams.get('consent'), 'paid-30d-v1');
+    selected.id = 'naver-yearly';
+    const count = intents.length;
+    await requestPayment(mail);
+    assert.equal(intents.length, count);
+    assert.equal(new URL(requests.pop().successUrl).searchParams.has('consent'), false);
+});
 
 function successPage({ productId, result }) {
     const html = fs.readFileSync(new URL('../../payment-page/success.html', import.meta.url), 'utf8');

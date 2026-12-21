@@ -5,7 +5,8 @@ import vm from 'node:vm';
 
 const html = fs.readFileSync(new URL('../../payment-page/success.html', import.meta.url), 'utf8');
 const source = html.match(/<script>([\s\S]*?)<\/script>/)[1];
-function page({ productId = 'leword-monthly', result = { ok: true, code: 'TEST-ONLY', product: 'LEWORD 월 구독', nextPaymentDate: '2026-11-02' }, cache = new Map(), networkError = false } = {}) {
+const token = 'ab'.repeat(32);
+function page({ productId = 'leword-monthly', consent = 'paid-30d-v1', intent = token, result = { ok: true, code: 'TEST-ONLY', amount: 19900, product: 'LEWORD 월 구독', nextPaymentDate: '2026-11-02' }, cache = new Map(), networkError = false } = {}) {
   const nodes = new Map();
   function node(id) {
     if (!nodes.has(id)) {
@@ -18,8 +19,8 @@ function page({ productId = 'leword-monthly', result = { ok: true, code: 'TEST-O
   let emailCalls = 0;
   const context = vm.createContext({
     URLSearchParams, encodeURIComponent, console, setTimeout, clearTimeout,
-    window: { location: { search: '?' + new URLSearchParams({ customerKey: 'test-customer', authKey: 'test-auth', productId, amount: '19900', email: 'mock@example.test' }) } },
-    localStorage: { getItem: key => cache.get(key), setItem: (key, value) => cache.set(key, value) },
+    window: { location: { search: '?' + new URLSearchParams({ customerKey: 'test-customer', authKey: 'test-auth', productId, ...(consent === null ? {} : { consent }), ...(intent === null ? {} : { intent }), amount: '19900', email: 'mock@example.test' }) } },
+    sessionStorage: { getItem: key => cache.get(key), setItem: (key, value) => cache.set(key, value) },
     document: { title: '', getElementById: node, querySelector: node, createElement: () => ({ remove() {} }), addEventListener() {}, head: { appendChild(script) {
       calls.push(new URL(script.src));
       queueMicrotask(() => networkError ? script.onerror() : context.window[new URL(script.src).searchParams.get('callback')](result));
@@ -35,6 +36,8 @@ test('LEWORD monthly callback charges immediately via register-billing with cano
   await p.run();
   assert.equal(p.calls.length, 1);
   assert.equal(p.calls[0].searchParams.get('action'), 'register-billing');
+  assert.equal(p.calls[0].searchParams.get('consent'), 'paid-30d-v1');
+  assert.equal(p.calls[0].searchParams.get('intent'), token);
   assert.equal(p.calls[0].searchParams.get('amount'), '19900');
   assert.equal(p.calls[0].searchParams.get('product'), 'leword-monthly');
   assert.equal(p.node('code-section').classList.contains('hidden'), false);
@@ -48,11 +51,12 @@ test('LEWORD monthly callback charges immediately via register-billing with cano
 });
 
 test('successful reload uses distinct subscription cache without extra payment or email calls', async () => {
-  const cache = new Map([['lp_trial_test-auth', JSON.stringify({ ok: true, code: 'OLD-TRIAL' })]]);
+  const cache = new Map([['lp_trial_' + token, JSON.stringify({ ok: true, code: 'OLD-TRIAL' })]]);
   const first = page({ cache });
   await first.run();
   assert.equal(first.calls.length, 1, 'trial cache must not bypass subscription charge');
-  assert.ok(cache.has('lp_subscription_test-auth'));
+  assert.ok(cache.has('lp_subscription_' + token));
+  assert.doesNotMatch(JSON.stringify([...cache]), /test-auth/);
   const second = page({ cache });
   await second.run();
   assert.equal(second.calls.length, 0);
@@ -62,12 +66,58 @@ test('successful reload uses distinct subscription cache without extra payment o
 });
 
 test('other products preserve trial flow and trial cache', async () => {
-  const p = page({ productId: 'allinone-monthly', result: { ok: true, code: 'TRIAL-ONLY', product: '올인원', trialEndDate: '2026-10-10' } });
+  const p = page({ productId: 'all-monthly', consent: 'trial-7d-30d-v1', result: { ok: true, code: 'TRIAL-ONLY', product: '올인원', trialEndDate: '2026-10-10' } });
   await p.run();
   assert.equal(p.calls[0].searchParams.get('action'), 'start-trial');
+  assert.equal(p.calls[0].searchParams.get('consent'), 'trial-7d-30d-v1');
+  assert.equal(p.calls[0].searchParams.get('intent'), token);
+  assert.doesNotMatch(html, /새 올인원 라이선스 코드/);
+  assert.match(html, /기존 코드.{0,30}30일 연장/);
   assert.equal(p.node('trial-notice').classList.contains('hidden'), false);
   assert.equal(p.node('trial-charge-date').textContent, '2026-10-10');
-  assert.ok(p.cache.has('lp_trial_test-auth'));
+  assert.ok(p.cache.has('lp_trial_' + token));
+});
+
+test('only a server-issued intent in the expected format reaches registration', async () => {
+  for (const intent of [null, '', token.slice(1), token.toUpperCase(), 'z'.repeat(64)]) {
+    const p = page({ intent });
+    await p.run();
+    assert.equal(p.calls.length, 0);
+    assert.equal(p.node('error-section').classList.contains('hidden'), false);
+  }
+});
+
+test('trial dates already in KST stay unchanged and the server receipt is never duplicated on refresh', async () => {
+  for (const id of ['naver', 'orbit']) {
+    const input = { productId: id + '-monthly', consent: 'trial-7d-30d-v1', cache: new Map(),
+      result: { ok: true, code: 'TRIAL', product: id, amount: 31900, trialEndDate: '2026-11-02 00:17', emailSent: true } };
+    for (let run = 0; run < 2; run++) {
+      const p = page(input);
+      await p.run();
+      assert.equal(p.calls.length, run ? 0 : 1);
+      assert.equal(p.emailCalls(), 0);
+      assert.match(p.node('trial-charge-date').textContent, /2026-11-02 00:17.*한국 시간/);
+      assert.equal(p.node('email-sent-notice').classList.contains('hidden'), false);
+      for (const key of ['success-headline','success-subtitle','license-code-label','license-usage','email-sent-address']) {
+        assert.doesNotMatch(p.node(key).textContent, /올인원|제품군/);
+      }
+    }
+  }
+});
+
+test('a callback cannot invent consent or reuse consent for a different checkout mode', async () => {
+  for (const [productId, consent] of [
+    ['naver-monthly', null], ['leword-monthly', null],
+    ['orbit-monthly', 'paid-30d-v1'], ['leword-monthly', 'trial-7d-30d-v1'],
+    ['naver-yearly', 'trial-7d-30d-v1'], ['naver+orbit-monthly', 'trial-7d-30d-v1'],
+    ['allinone-monthly', 'trial-7d-30d-v1'],
+  ]) {
+    const p = page({ productId, consent });
+    await p.run();
+    assert.equal(p.calls.length, 0, productId);
+    assert.equal(p.node('error-section').classList.contains('hidden'), false);
+    assert.equal(p.cache.size, 0);
+  }
 });
 
 for (const failure of [{ result: { ok: false, error: '결제 거절' } }, { networkError: true }, { result: { ok: true } }]) {
@@ -76,13 +126,13 @@ for (const failure of [{ result: { ok: false, error: '결제 거절' } }, { netw
     await p.run();
     assert.equal(p.node('code-section').classList.contains('hidden'), true);
     assert.equal(p.node('error-section').classList.contains('hidden'), false);
-    assert.equal(p.cache.has('lp_subscription_test-auth'), false);
+    assert.equal(p.cache.has('lp_subscription_' + token), false);
     assert.equal(p.emailCalls(), 0);
   });
 }
 
 test('failed cached response cannot be reused as subscription success', async () => {
-  const cache = new Map([['lp_subscription_test-auth', JSON.stringify({ ok: false, code: 'NOT-SUCCESS' })]]);
+  const cache = new Map([['lp_subscription_' + token, JSON.stringify({ ok: false, code: 'NOT-SUCCESS' })]]);
   const p = page({ cache });
   await p.run();
   assert.equal(p.calls.length, 1);
@@ -98,9 +148,11 @@ test('monthly notice does not invent a next charge date when server date is miss
 });
 
 test('server-confirmed receipt is displayed without requesting an extra email', async () => {
-  const p = page({ result: { ok: true, code: 'TEST-ONLY', product: 'LEWORD 월 구독', nextPaymentDate: '2026-11-01T16:00:00Z', emailSent: true } });
+  const p = page({ result: { ok: true, code: 'TEST-ONLY', product: 'LEWORD 월 구독', amount: 24000, nextPaymentDate: '2026-11-01T16:04:00Z', emailSent: true } });
   await p.run();
-  assert.match(p.node('subscription-notice').textContent, /2026-11-02/);
+  assert.match(p.node('subscription-notice').textContent, /2026-11-02 01:04.*한국 시간/);
+  assert.match(p.node('subscription-notice').textContent, /24,000원/);
+  assert.doesNotMatch(p.node('subscription-notice').textContent, /19,900/);
   assert.equal(p.node('email-sent-notice').classList.contains('hidden'), false);
   assert.equal(p.node('email-backup-section').classList.contains('hidden'), true);
   assert.match(p.node('email-sent-address').textContent, /LEWORD/);

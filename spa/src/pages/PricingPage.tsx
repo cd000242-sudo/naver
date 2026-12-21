@@ -3,11 +3,11 @@ import { applyStoreOverrides } from '../lib/productCatalog';
 import { Fragment, useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import ProofShowcase from '../components/ProofShowcase';
-import ProductStore, { type StorePick } from '../components/store/ProductStore';
+import ProductStore, { type RecurringConsent, type StorePick } from '../components/store/ProductStore';
 import StoreIcon from '../components/store/StoreIcons';
 import { cardCheckoutMode, oneTimePaymentRequest } from '../lib/cardCheckout.mjs';
 import { getScheduledAmount, isNormalPricingActive, PRICING_SWITCH_AT_MS } from '../lib/pricingSchedule';
-import { fetchSiteContent, type SiteContent } from '../lib/siteOps';
+import { fetchSiteContent, GAS_URL, type SiteContent } from '../lib/siteOps';
 import { light, lightRadius, motion, type as typeScale } from '../styles/tokens';
 
 /**
@@ -338,8 +338,33 @@ function buildCustomerKey(email: string): string {
         .slice(0, 40);
 }
 
-    const requestPayment = async (emailArg?: string) => {
-        if (!selected || !tossRef.current) return;
+    function requestBillingIntent(customerKey: string, email: string, consent: RecurringConsent): Promise<string> {
+        return new Promise(resolve => {
+            const callback = '__billingIntent_' + crypto.randomUUID().replace(/-/g, '');
+            const callbacks = window as unknown as Record<string, unknown>;
+            const script = document.createElement('script');
+            const timer = window.setTimeout(() => finish(''), 15000);
+            function finish(intent: string) {
+                window.clearTimeout(timer);
+                delete callbacks[callback];
+                script.remove();
+                resolve(intent);
+            }
+            callbacks[callback] = (reply: { ok?: boolean; intent?: string }) => {
+                finish(reply?.ok === true && typeof reply.intent === 'string' && /^[a-f0-9]{64}$/.test(reply.intent) ? reply.intent : '');
+            };
+            const params = new URLSearchParams({
+                action: 'billing-intent', customerKey, email, product: consent.productId,
+                amount: String(consent.amount), consent: consent.version, callback,
+            });
+            script.onerror = () => finish('');
+            script.src = GAS_URL + '?' + params;
+            document.head.appendChild(script);
+        });
+    }
+
+    const requestPayment = async (emailArg?: string, consent?: RecurringConsent) => {
+        if (!selected || !tossRef.current || paying) return;
         const e = (emailArg || email).trim();
         if (!e || !e.includes('@')) {
             return;
@@ -350,15 +375,33 @@ function buildCustomerKey(email: string): string {
             const customerKey = buildCustomerKey(e);
             const orderId = generateOrderId();
             const origin = window.location.origin;
-            const successUrl = `${origin}/success.html?email=${encodeURIComponent(e)}&productId=${encodeURIComponent(selected.id)}&amount=${chargeAmount}&orderName=${encodeURIComponent(selected.name)}&customerKey=${encodeURIComponent(customerKey)}&orderId=${encodeURIComponent(orderId)}`;
-            const failUrl = `${origin}/fail.html`;
             const payment = tossRef.current.payment({ customerKey });
             // A year, a lifetime or a cart is one payment: the Toss window lets the buyer choose instalments (2026-11-24).
             // Only a single monthly product registers the card and renews.
             if (cardCheckoutMode(selected.id) === 'once') {
+                if (consent) {
+                    setPaying(false);
+                    alert('결제 상품이 변경되었습니다. 상품과 금액을 다시 확인해 주세요.');
+                    return;
+                }
                 await payment.requestPayment(oneTimePaymentRequest({ origin, productId: selected.id, amount: chargeAmount, orderId, orderName: selected.name, email: e }));
                 return;
             }
+            const expectedVersion = selected.id === 'leword-monthly' ? 'paid-30d-v1' : 'trial-7d-30d-v1';
+            if (!consent || !/^(naver|orbit|all|leword)-monthly$/.test(selected.id) ||
+                consent.productId !== selected.id || consent.amount !== chargeAmount || consent.version !== expectedVersion) {
+                setPaying(false);
+                alert('상품과 결제 금액을 확인하고 자동결제에 다시 동의해 주세요.');
+                return;
+            }
+            const intent = await requestBillingIntent(customerKey, e, consent);
+            if (!intent) {
+                setPaying(false);
+                alert('자동결제 동의를 서버에서 확인하지 못했습니다. 카드 등록을 시작하지 않았으니 잠시 후 다시 시도해 주세요.');
+                return;
+            }
+            const successUrl = `${origin}/success.html?email=${encodeURIComponent(e)}&productId=${encodeURIComponent(selected.id)}&amount=${chargeAmount}&orderName=${encodeURIComponent(selected.name)}&customerKey=${encodeURIComponent(customerKey)}&orderId=${encodeURIComponent(orderId)}&consent=${encodeURIComponent(consent.version)}&intent=${encodeURIComponent(intent)}`;
+            const failUrl = `${origin}/fail.html`;
             await payment.requestBillingAuth({ method: 'CARD', successUrl, failUrl });
         } catch (err: any) {
             // 사용자가 결제창을 닫은 경우(USER_CANCEL)와 실제 SDK 오류 구분
@@ -889,10 +932,10 @@ function buildCustomerKey(email: string): string {
                         </>
                     )}
                     onPick={handleStorePick}
-                    onCardPay={(mail) => {
+                    onCardPay={(mail, consent) => {
                         // 창에서 받은 이메일을 아래 구역에도 채워 둔다 — 되돌아왔을 때 다시 안 적게.
                         setEmail(mail);
-                        void requestPayment(mail);
+                        void requestPayment(mail, consent);
                     }}
                 />
                 </div>

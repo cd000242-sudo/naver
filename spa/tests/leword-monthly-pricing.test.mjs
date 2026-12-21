@@ -86,13 +86,83 @@ test('bank transfer LEWORD order shows 19,900 including VAT and explicitly requi
  assert.match(html,/30일 이용 후 수동 갱신/);assert.match(html,/자동출금되지 않습니다/);
 });
 
-test('card callback cannot run without recurring consent and accepts it after checking',()=>{
- for(const consent of [false,true]){
-  let index=0;let paid=0;
-  const hooks={...React,useEffect:()=>{},useMemo:fn=>fn(),useState:initial=>{const at=index++;return [at===0?'monthly':at===1?['leword']:at===3?true:at===4?'member@example.com':at===6?consent:typeof initial==='function'?initial():initial,()=>{}];}};
-  const Store=load('../src/components/store/ProductStore.tsx',hooks).default;
-  let card;const walk=node=>{if(!node||typeof node!=='object')return;if(node.type==='button'&&node.props.className==='st-pay-opt')card=node;React.Children.forEach(node.props?.children,walk);};
-  walk(Store({onCardPay:()=>paid++}));card.props.onClick();assert.equal(paid,consent?1:0);
+test('all single monthly cards require explicit, plan-specific consent, while bank and one-time checkout stay independent',()=>{
+ const calls=[], states=['monthly',['naver'],undefined,true,'member@example.test'];
+ let index=0;
+ const hooks={...React,useEffect:()=>{},useMemo:fn=>fn(),useState:initial=>{
+  const at=index++;
+  if(states[at]===undefined)states[at]=typeof initial==='function'?initial():initial;
+  return [states[at],value=>{states[at]=value;}];
+ }};
+ const Store=load('../src/components/store/ProductStore.tsx',hooks).default;
+ function controls(){
+  index=0;
+  const result={};
+  function walk(node){
+   if(!node||typeof node!=='object')return;
+   if(node.props?.className==='st-pay-opt')result[node.type]=node.props;
+   if(node.props?.className==='st-pay-consent')result.label=renderToStaticMarkup(node);
+   if(node.props?.type==='checkbox')result.check=node.props;
+   React.Children.forEach(node.props?.children,walk);
+  }
+  walk(Store({onCardPay:(...args)=>calls.push(args)}));
+  return result;
+ }
+ for(const id of ['naver','orbit','all','leword']){
+  states[1]=[id];states[3]=true;states[6]=false;
+  const fields=controls();
+  const amount=catalog.productCardAmount(product(id),'monthly');
+  assert.ok(fields.check,id);
+  assert.equal(fields.check.checked,false);
+  assert.match(fields.label,id==='leword'?/첫 결제는 즉시/:/7일 무료 체험.*7일 후/);
+  assert.ok(fields.label.includes(amount.toLocaleString('ko-KR')+'원'));
+  assert.match(fields.label,/30일마다/);
+  assert.match(fields.label,/href="\/lookup"/);
+  assert.ok(fields.a.href.startsWith('/bank-order?items='+id));
+  assert.equal(fields.button.disabled,true);
+  fields.button.onClick();
+  assert.deepEqual(calls,[]);
+  fields.check.onChange({target:{checked:true}});
+  controls().button.onClick();
+  assert.deepEqual(calls.pop(),[states[4],{productId:id+'-monthly',amount,version:id==='leword'?'paid-30d-v1':'trial-7d-30d-v1'}]);
+ }
+ for(const [cart,term] of [[['naver','orbit'],'monthly'],[['naver'],'yearly']]){
+  states[0]=term;states[1]=cart;states[3]=true;states[6]=false;
+  const fields=controls();
+  assert.equal(fields.check,undefined);
+  fields.button.onClick();
+  assert.equal(calls.length,1);
+  assert.equal(calls.pop()[1],undefined);
+ }
+});
+test('edited email, plan, amount or closing checkout resets recurring consent',()=>{
+ const state=['monthly',['naver'],undefined,true,'member@example.test'];
+ const deps=[];
+ let index, effect;
+ const hooks={...React,useMemo:fn=>fn(),useState:initial=>{
+  const at=index++;
+  if(state[at]===undefined)state[at]=typeof initial==='function'?initial():initial;
+  return [state[at],value=>{state[at]=value;}];
+ },useEffect:(fn,next)=>{
+  const at=effect++;
+  if(!deps[at]||next.some((value,i)=>!Object.is(value,deps[at][i])))fn();
+  deps[at]=next;
+ }};
+ const Store=load('../src/components/store/ProductStore.tsx',hooks).default;
+ const draw=()=>{index=0;effect=0;Store({});};
+ draw();
+ for(const change of [
+  ()=>{state[4]='other@example.test';},
+  ()=>{state[1]=['orbit'];},
+  ()=>{state[2]=catalog.applyStoreOverrides({orbit:{prices:{monthly:50000}}});},
+  ()=>{state[0]='yearly';},
+  ()=>{state[0]='monthly';},
+  ()=>{state[3]=false;},
+  ()=>{state[3]=true;},
+ ]){
+  state[6]=true;
+  draw();assert.equal(state[6],true);
+  change();draw();assert.equal(state[6],false,String(change));
  }
 });
 test('unchanged cart does not notify the parent on every render',()=>{

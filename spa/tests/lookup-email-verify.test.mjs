@@ -3,8 +3,24 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import ts from 'typescript';
 
 const read = (path) => readFileSync(new URL(path, import.meta.url), 'utf8');
+
+test('구독 조회와 해지 확인창은 한국 시간으로 같은 결제 시각을 표시한다', () => {
+  const page = read('../src/pages/LookupPage.tsx');
+  const block = page.slice(page.indexOf('function subscriptionTime('), page.indexOf('function callGAS('));
+  const js = ts.transpileModule(block, { compilerOptions: { target: ts.ScriptTarget.ES2020 } }).outputText;
+  const format = new Function(js + '\nreturn subscriptionTime;')();
+  for (const input of ['2026-11-01T15:07:00.000Z', '2026-11-02T00:07:00+09:00', '2026-11-02 00:07']) {
+    assert.equal(format(input), '2026-11-02 00:07 (한국 시간)');
+  }
+  assert.equal(format('2026-11-02'), '2026-11-02');
+  assert.equal(format('bad'), '');
+  assert.equal(format(''), '');
+  assert.equal((page.match(/subscriptionTime\(sub.nextPaymentDate\)/g) || []).length, 2);
+  assert.doesNotMatch(page, /해지됨 \(\$\{nextDate\}까지 사용 가능\)/);
+});
 
 test('주문조회 이메일 탭은 인증번호를 받고 확인한 뒤 조회 토큰으로만 조회한다', () => {
   const page = read('../src/pages/LookupPage.tsx');

@@ -23,6 +23,18 @@ interface Subscription {
     cancelledAt: string;
 }
 
+function subscriptionTime(value: string): string {
+    const raw = String(value || '').trim();
+    if (/^\d{4}-\d{2}-\d{2}$/.test(raw)) return raw;
+    if (/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(raw)) return raw + ' (한국 시간)';
+    const date = new Date(raw);
+    if (!Number.isFinite(date.getTime())) return '';
+    return date.toLocaleString('sv-SE', {
+        timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit',
+        hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+    }) + ' (한국 시간)';
+}
+
 function callGAS(action: string, params: Record<string, string>): Promise<any> {
     return new Promise((resolve, reject) => {
         const callbackName = '__lookupCb_' + Date.now() + '_' + Math.floor(Math.random() * 1000);
@@ -156,8 +168,8 @@ function LookupPage() {
         const confirmed = window.confirm(
             `구독을 해지하시겠습니까?\n\n` +
             `상품: ${sub.productName}\n` +
-            `다음 결제 예정일: ${(sub.nextPaymentDate || '').split('T')[0]}\n\n` +
-            `해지해도 위 결제 예정일까지는 서비스를 계속 이용하실 수 있습니다. 그 이후 자동결제는 발생하지 않습니다.`
+            `다음 결제 예정 시각  ${subscriptionTime(sub.nextPaymentDate) || '확인 필요'}\n\n` +
+            `해지하면 다음 자동결제가 중단됩니다. 이미 결제한 이용 기간은 유지됩니다.`
         );
         if (!confirmed) return;
 
@@ -313,19 +325,20 @@ function LookupPage() {
                             const isActive = sub.status === 'active';
                             const isCancelled = sub.status === 'cancelled';
                             const isExpired = sub.status === 'expired';
-                            const nextDate = (sub.nextPaymentDate || '').split('T')[0];
-                            const cancelDate = (sub.cancelledAt || '').split('T')[0];
+                            const nextDate = subscriptionTime(sub.nextPaymentDate);
+                            const cancelDate = subscriptionTime(sub.cancelledAt);
                             // Colour carries meaning only: active = positive, expired = negative, everything else neutral.
                             const accent = isActive ? light.positive : isExpired ? light.negative : light.textSecondary;
                             // 'paid' — 1년권 · 영구제는 한 번만 결제하고 끝난다(2026-10-07, 자동결제 없음).
-                            const statusLabel = isActive ? '활성' : isCancelled ? `해지됨 (${nextDate}까지 사용 가능)` : isExpired ? '만료' : sub.status === 'paid' ? '결제 완료 (자동결제 없음)' : sub.status;
+                            const statusLabel = isActive ? '활성' : isCancelled ? '해지됨 (자동결제 없음)' : isExpired ? '만료' : sub.status === 'paid' ? '결제 완료 (자동결제 없음)' : sub.status;
                             return (
                                 <div key={sub.licenseCode} style={{ ...softBox, marginTop: 12, padding: 16 }}>
                                     <ResultRow label="상품" value={sub.productName} />
                                     <ResultRow label="라이선스 코드" value={sub.licenseCode || '—'} mono copy onCopy={() => sub.licenseCode && copyText(sub.licenseCode)} />
                                     <ResultRow label="결제 금액" value={sub.amount ? `${sub.amount.toLocaleString()}원` : '—'} />
                                     {sub.licenseCode && <PurchaseNextSteps product={sub.productName || ''} compact />}
-                                    <ResultRow label={isActive ? '다음 결제일' : isCancelled ? '서비스 종료일' : '결제 예정일'} value={nextDate || '—'} />
+                                    {sub.status !== 'paid' && <ResultRow label={isCancelled || isExpired ? '서비스 종료일' : '다음 결제일'} value={nextDate || '확인 필요'} />}
+                                    {isActive && <p style={{ fontSize: type.meta, color: light.textSecondary }}>자동결제를 원하지 않으면 위 결제 예정 시각 전에 해지해 주세요.</p>}
                                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12, padding: '12px 0' }}>
                                         <span style={{ fontSize: type.meta, color: light.textSecondary, flexShrink: 0 }}>상태</span>
                                         <span style={{ fontSize: type.small, color: accent, fontWeight: 600, textAlign: 'right' }}>● {statusLabel}</span>
