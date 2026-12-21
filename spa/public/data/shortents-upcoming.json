@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T01:17:34.774Z",
+ "builtAt": "2026-12-21T01:27:38.019Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,101 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
-  {
-   "keyword": "코스피 상승 출발",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 78,
-   "recent20": 10,
-   "press": 59,
-   "firstArticleAt": "2026-12-21T00:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "코스피, 美 증시 훈풍 속 5,170선 안착…삼전·하이닉스 동반 하락",
-     "press": "news2day.co.kr",
-     "publishedAt": "2026-12-21T01:12:00.000Z",
-     "link": "https://www.news2day.co.kr/article/20261221500107"
-    },
-    {
-     "title": "[증시 프리즘] 코스피, 5,200선 돌파 후 상승폭 축소…외인 12일째 '팔자...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-21T01:11:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9830"
-    },
-    {
-     "title": "코스피, 美 기술주 강세에 1%대 상승 출발···5190선",
-     "press": "finomy.com",
-     "publishedAt": "2026-12-21T01:08:00.000Z",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=270569"
-    }
-   ]
-  },
   {
    "keyword": "현대차 수소버스 출시",
    "sources": [
     "nate"
    ],
-   "articles90": 54,
-   "recent20": 11,
-   "press": 54,
-   "firstArticleAt": "2026-12-20T23:50:00.000Z",
+   "articles90": 51,
+   "recent20": 7,
+   "press": 51,
+   "firstArticleAt": "2026-12-21T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "현대차, 국내 첫 수소전기 저상 광역버스 출시… 한 번 충전으로 최대 ...",
+     "press": "koreaittimes.com",
+     "publishedAt": "2026-12-21T01:18:00.000Z",
+     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160351"
+    },
+    {
+     "title": "고속도로 달리는 ‘수소 저상버스’…현대차, 국내 첫 저상 광역버스 출...",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-21T01:18:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261221020135941"
+    },
     {
      "title": "현대차, 국내 최초 수소전기 저상 광역버스 출시…최대 1130km 주행",
      "press": "sisafocus.co.kr",
      "publishedAt": "2026-12-21T01:14:00.000Z",
      "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369279"
-    },
-    {
-     "title": "한 번 충전에 최대 1130km 간다...현대차, 국내 첫 수소전기 저상 광역버...",
-     "press": "livebiz.today",
-     "publishedAt": "2026-12-21T01:14:00.000Z",
-     "link": "https://www.livebiz.today/news/articleView.html?idxno=207847"
-    },
-    {
-     "title": "현대차, 수소전기 광역버스 출시...최대 1130km 주행",
-     "press": "newslock.co.kr",
-     "publishedAt": "2026-12-21T01:14:00.000Z",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143014"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 지지율 29.3%",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 50,
-   "recent20": 10,
-   "press": 47,
-   "firstArticleAt": "2026-12-20T23:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령 지지율 29.3%로 첫 20%대…與 31.3% 국힘 44.7%",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-21T01:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000164477?sid=100"
-    },
-    {
-     "title": "李대통령 지지율 29.3%, 첫 20%대…민주 31.3%·국힘 44.7%",
-     "press": "goodkyung.com",
-     "publishedAt": "2026-12-21T01:12:00.000Z",
-     "link": "https://www.goodkyung.com/news/articleView.html?idxno=294669"
-    },
-    {
-     "title": "이 대통령 지지율 29.3%...첫 20%대 진입",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T01:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449673?sid=100"
     }
    ]
   },
@@ -111,62 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 58,
+   "articles90": 63,
    "recent20": 12,
-   "press": 45,
+   "press": 50,
    "firstArticleAt": "2026-12-21T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "12월 20일까지 수출 789억 달러, 전년동기대비 83.5% 증가",
-     "press": "intn.co.kr",
-     "publishedAt": "2026-12-21T01:14:00.000Z",
-     "link": "https://www.intn.co.kr/news/articleView.html?idxno=3001129"
+     "title": "12월 1~20일 수출 789억달러 역대 최대…반도체 237.3% ↑",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-21T01:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000563636?sid=101"
     },
     {
-     "title": "12월 1~20일 수출 789억달러 '역대 최대'…반도체가 절반",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-21T01:14:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907462"
+     "title": "12월 중순 수출 789억달러 ‘역대 최대’...반도체 237% 급증",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-21T01:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574025?sid=101"
     },
     {
-     "title": "이달 20일까지 수출 789억 달러 '역대 최대'…반도체 비중 50% 차지",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-21T01:10:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328765/?sc=Naver"
+     "title": "반도체가 이끈 수출 호황...12월 중순 수출 789억달러 '역대 최대'",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-21T01:22:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572465"
     }
    ]
   },
   {
-   "keyword": "선택적 모병제 추진",
+   "keyword": "이재명 지지율 29.3%",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 42,
-   "recent20": 15,
-   "press": 39,
-   "firstArticleAt": "2026-12-20T23:48:00.000Z",
+   "articles90": 49,
+   "recent20": 8,
+   "press": 46,
+   "firstArticleAt": "2026-12-21T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "당정, 군 복무 선택권 확대 추진...일반 병사 또는 3년 복무 부사관",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-12-21T01:16:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196659"
+     "title": "이 대통령 지지율 29.3%, 첫 20%대‥민주 31.3%·국힘 44.7% [리얼미터]",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T01:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543416?sid=100"
     },
     {
-     "title": "당정 ‘선택적 모병제’ 시행 앞두고 기술집약 부사관 복무기간 조정, ...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-21T01:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001239346?sid=100"
+     "title": "李대통령 지지율 29.3%, 첫 20%대로...민주 31.3%, 국힘 44.7%",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2026-12-21T01:24:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=924537"
     },
     {
-     "title": "18개월 兵 복무 대신 전문 부사관…당정, 내년 '선택적 모병제' 시행",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-21T01:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658660?sid=100"
+     "title": "이재명 국정 지지율 4주 연속 하락…긍정평가 29.3% 최저",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-21T01:24:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3788129"
     }
    ]
   },
@@ -176,30 +112,95 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 37,
-   "recent20": 5,
-   "press": 36,
-   "firstArticleAt": "2026-12-20T23:48:00.000Z",
+   "articles90": 33,
+   "recent20": 3,
+   "press": 33,
+   "firstArticleAt": "2026-12-20T23:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한전, 내년 1분기 전기요금 동결…연료비 조정단가 '＋5원' 유지",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-21T01:24:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91892"
+    },
+    {
+     "title": "내년 1분기 전기요금 동결…연료비 조정단가 유지",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T01:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938319?sid=101"
+    },
     {
      "title": "내년 1분기 전기요금 동결…한전 부채 210조 육박, 요금 인상 압박 커진...",
      "press": "queen.co.kr",
      "publishedAt": "2026-12-21T01:10:00.000Z",
      "link": "http://www.queen.co.kr/news/articleView.html?idxno=468239"
+    }
+   ]
+  },
+  {
+   "keyword": "저축",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 27,
+   "recent20": 9,
+   "press": 25,
+   "firstArticleAt": "2026-12-21T00:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한국투자증권, ‘잠자는 연금저축’ 깨운다⋯투자일임 서비스 출시",
+     "press": "viva100.com",
+     "publishedAt": "2026-12-21T01:26:00.000Z",
+     "link": "https://www.viva100.com/article/20261221500425"
     },
     {
-     "title": "내년 1분기 전기요금도 동결…한전 재무 부담 지속될 듯",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-21T01:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002837769?sid=105"
+     "title": "웰컴저축은행, '스마트앱어워드' 저축은행 분야 최우수상",
+     "press": "newsdream.kr",
+     "publishedAt": "2026-12-21T01:26:00.000Z",
+     "link": "http://www.newsdream.kr/news/articleView.html?idxno=124838"
     },
     {
-     "title": "내년 1분기 전기요금 현재수준 동결…연료비 조정단가 '＋5원'",
-     "press": "yna.co.kr",
+     "title": "한국투자증권, 연금저축 매매·자산배분까지 맡는다…개인연금 MP랩 출...",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-21T01:26:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065574125964866"
+    }
+   ]
+  },
+  {
+   "keyword": "코스피 상승 시작",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 29,
+   "recent20": 1,
+   "press": 23,
+   "firstArticleAt": "2026-12-21T00:03:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "코스피 5,200 돌파하며 상승 출발…삼성전자 강세, 반도체 수출 주목",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-21T01:26:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=853858"
+    },
+    {
+     "title": "코스피 상승 출발...변동성 속 '산타랠리' 기대감",
+     "press": "ytn.co.kr",
      "publishedAt": "2026-12-21T01:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016510728?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/052/0002449670?sid=101"
+    },
+    {
+     "title": "코스피, 5,200선 회복하며 출발…외국인 매도에 상승폭 축소",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-21T00:52:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=327727"
     }
    ]
   },
@@ -208,10 +209,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 3,
-   "press": 28,
-   "firstArticleAt": "2026-12-20T23:48:00.000Z",
+   "articles90": 23,
+   "recent20": 1,
+   "press": 23,
+   "firstArticleAt": "2026-12-20T23:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,100 +237,34 @@
    ]
   },
   {
-   "keyword": "저축",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 23,
-   "recent20": 7,
-   "press": 23,
-   "firstArticleAt": "2026-12-20T23:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한국투자증권, 연금저축 투자일임 서비스 '한국투자 개인연금 MP랩' 출시",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T01:14:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221000270"
-    },
-    {
-     "title": "JT·JT친애저축은행, 지역 아동과 9번째 크리스마스 나눔",
-     "press": "popcornnews.net",
-     "publishedAt": "2026-12-21T01:14:00.000Z",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=144923"
-    },
-    {
-     "title": "월급 250 중 200 저축, 50억 됐다는 은퇴 교수…\"집으로 집 산 게 핵심\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T01:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009355955?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵심판",
+   "keyword": "서강대교",
    "sources": [
     "daum"
    ],
-   "articles90": 34,
-   "recent20": 22,
-   "press": 22,
-   "firstArticleAt": "2026-12-21T00:40:00.000Z",
+   "articles90": 23,
+   "recent20": 13,
+   "press": 20,
+   "firstArticleAt": "2026-12-21T00:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 대법원장 탄핵심판 심리 본격화...헌재 오늘 재판관 회의",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-21T01:14:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126047"
+     "title": "\"국민명령서 발표\"…서강대교 도로 표지판 고공시위",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T01:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411983?sid=102"
     },
     {
-     "title": "조희대 측 \"소추권 남용, 각하해야\"…130쪽 답변서 제출 예정(종합)",
+     "title": "서강대교 남단서 ‘국민명령서발표’ 현수막 고공 농성",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-21T01:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016590?sid=102"
+    },
+    {
+     "title": "서강대교 도로 표지판에 올라가 시위…출근길 양방향 일부 차로 통제",
      "press": "news1.kr",
-     "publishedAt": "2026-12-21T01:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009355959?sid=102"
-    },
-    {
-     "title": "조희대 대리인 \"명백한 소추권 남용, 각하돼야\"…130쪽 답변서 제출",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-21T01:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858969?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "황희찬 2경기 연속골",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 21,
-   "recent20": 2,
-   "press": 21,
-   "firstArticleAt": "2026-12-20T23:50:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘부활 조짐’ 황희찬, 2경기 연속골+첫 MOM 선정",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T01:06:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/119/0003168612"
-    },
-    {
-     "title": "황희찬, 2경기 연속골 '쾅'…샬케, 묀헨글라트바흐 격파",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-21T01:04:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110457716126"
-    },
-    {
-     "title": "황희찬 또 터졌다! 日 국가대표 수비수 제치고 시즌 2호골…경기 최우수...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-21T00:55:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/445/0000499742"
+     "publishedAt": "2026-12-21T01:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009355985?sid=102"
     }
    ]
   },
@@ -339,13 +274,19 @@
     "google",
     "daum"
    ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 19,
+   "articles90": 21,
+   "recent20": 2,
+   "press": 20,
    "firstArticleAt": "2026-12-21T00:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[N2 증시 풍향계] 보안·AI·로봇·자동차 테마 ‘강세’…인터엑스, 청...",
+     "press": "news2day.co.kr",
+     "publishedAt": "2026-12-21T01:20:00.000Z",
+     "link": "https://www.news2day.co.kr/article/20261221500109"
+    },
     {
      "title": "[H-스톡]인터엑스, 코스닥 상장 첫날 공모가 대비 180% 급등",
      "press": "finomy.com",
@@ -357,12 +298,40 @@
      "press": "sedaily.com",
      "publishedAt": "2026-12-21T01:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004694934?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "황희찬 2경기 연속골",
+   "sources": [
+    "signal.bz",
+    "nate",
+    "daum"
+   ],
+   "articles90": 20,
+   "recent20": 2,
+   "press": 20,
+   "firstArticleAt": "2026-12-21T00:00:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "황희찬, 2경기 연속골…샬케, ‘코리안 더비’서 2-1 승리",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-21T01:24:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2663336"
     },
     {
-     "title": "인터엑스, 코스닥 상장 첫날 장중 190% 급등 [특징주]",
+     "title": "2경기 연속 득점 황희찬, MOM 선정…카스트로프와 코리안 더비 승리",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-21T01:18:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/448/0000658664"
+    },
+    {
+     "title": "‘부활 조짐’ 황희찬, 2경기 연속골+첫 MOM 선정",
      "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T01:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168611?sid=101"
+     "publishedAt": "2026-12-21T01:06:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/119/0003168612"
     }
    ]
   },
@@ -373,61 +342,61 @@
     "google"
    ],
    "articles90": 18,
-   "recent20": 18,
-   "press": 17,
-   "firstArticleAt": "2026-12-21T00:59:00.000Z",
+   "recent20": 17,
+   "press": 18,
+   "firstArticleAt": "2026-12-21T01:06:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "[속보]중국 인민은행, 사실상 기준금리 19개월째 동결",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-21T01:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428534?sid=101"
+     "title": "중국 글로벌타임스, 인천 G20 유치 도전 조명…선전과 닮은 성장 잠재력...",
+     "press": "kyeongin.com",
+     "publishedAt": "2026-12-21T01:20:00.000Z",
+     "link": "https://www.kyeongin.com/article/1777202"
     },
     {
-     "title": "LS전선, 미국에 희토류·동 소재 생산기지 구축…비중국 공급망 확대",
-     "press": "worktoday.co.kr",
-     "publishedAt": "2026-12-21T01:14:00.000Z",
-     "link": "http://www.worktoday.co.kr/news/articleView.html?idxno=94159"
+     "title": "일양약품, 중국 자회사에 추가 출자 결정",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-21T01:20:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896496"
     },
     {
-     "title": "LS전선, 美 희토류 영구자석 공장 부지 매입…비중국 공급망 확대",
-     "press": "newslock.co.kr",
-     "publishedAt": "2026-12-21T01:14:00.000Z",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143017"
+     "title": "농심, 건강기능식품 ‘라이필’ 중국 시장 본격 진출",
+     "press": "beyondpost.co.kr",
+     "publishedAt": "2026-12-21T01:20:00.000Z",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=20261221101453313346a9e4dd7f_30"
     }
    ]
   },
   {
-   "keyword": "서강대교",
+   "keyword": "모병제 추진 관련 발언",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
    "articles90": 18,
-   "recent20": 14,
-   "press": 16,
-   "firstArticleAt": "2026-12-21T00:37:00.000Z",
+   "recent20": 4,
+   "press": 17,
+   "firstArticleAt": "2026-12-20T23:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 여의도 서강대교서 고공농성...경찰·소방 출동에 출근길 교통 혼...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-21T01:14:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74651"
+     "title": "당정, 선택적 모병제 시행 채비…부사관 의무복무 3년으로 단축",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-21T01:24:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261221500136"
     },
     {
-     "title": "[속보] 서강대교 남단 차량 정체 극심...도로표지판 위 고공시위",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-21T01:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000137563?sid=102"
+     "title": "당정, 선택적 모병제 추진…기술집약 부사관 의무복무 3년으로 단축",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-21T01:20:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1324482"
     },
     {
-     "title": "서강대교 남단 표지판 위 신원미상 남성 고공 시위…차량 통제",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-21T01:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317114?sid=102"
+     "title": "당정 '선택적 모병제' 도입 추진… 현역병·3년제 기술부사관 중 선택",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-21T01:18:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459127"
     }
    ]
   },
@@ -436,13 +405,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 28,
-   "recent20": 0,
-   "press": 14,
+   "articles90": 29,
+   "recent20": 1,
+   "press": 15,
    "firstArticleAt": "2026-12-21T00:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "장동혁, '김민석 성장통' 발언에 \"이정도면 조폭도 아니고 막가파\"",
+     "press": "mediapen.com",
+     "publishedAt": "2026-12-21T01:22:00.000Z",
+     "link": "https://www.mediapen.com/news/view/1146156"
+    },
     {
      "title": "장동혁 \"김민석 '성장통' 발언, 딱 조폭 일진 소리…탄핵안 철회하라\"",
      "press": "news.tvchosun.com",
@@ -454,12 +429,6 @@
      "press": "segye.com",
      "publishedAt": "2026-12-21T00:53:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004184590?sid=100"
-    },
-    {
-     "title": "장동혁 \"트럼프와 골프 치겠다던 李, 국제적 망신만 당해\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-21T00:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428510?sid=100"
     }
    ]
   },
@@ -468,10 +437,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 15,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-20T23:55:00.000Z",
+   "articles90": 13,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-21T00:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -496,23 +465,49 @@
    ]
   },
   {
-   "keyword": "니돈내산 최미나수",
+   "keyword": "허철훈 전 중앙선관위 사무총장",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-21T00:06:00.000Z",
+   "articles90": 15,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-21T00:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이준, 최미나수와 사랑하는 관계 발언?",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-21T01:12:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305764"
+     "title": "특검, '공추비 지급 의혹' 허철훈 전 사무총장 2차 피의자 소환",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-21T01:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972636?sid=102"
     },
+    {
+     "title": "허철훈 前 선관위 사무총장 특검 2차 출석…공추비 지급 경위 추궁",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-21T01:22:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221000306"
+    },
+    {
+     "title": "선관위 특검, '공추비 부당지급' 허철훈 前사무총장 2차 조사",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-21T01:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428540?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "허성태 대기업 퇴사",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-21T00:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
     {
      "title": "'니돈내산' 허성태 \"배우한다고 대기업 퇴사에 母 무릎꿇고 빌어\"",
      "press": "swtvnews.com",
@@ -520,10 +515,48 @@
      "link": "https://swtvnews.com/news/newsview.php?ncode=1065570074884052"
     },
     {
-     "title": "최미나수, ENA '니돈내산' 첫 MC 활약",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-21T00:56:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305735"
+     "title": "배우 된다고 대기업 관둔 아들…허성태 어머니 \"무릎 꿇고 빌었다\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T00:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014395764"
+    },
+    {
+     "title": "배우 허성태, 대기업 퇴사 비화 공개…母 \"제발 그러지 말라고 무릎 꿇...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-21T00:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/079/0004222215"
+    }
+   ]
+  },
+  {
+   "keyword": "이종석 전 헌재소장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-21T00:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이종석 \"조희대 탄핵, 명백한 소추권 남용…변론 전 각하돼야\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-21T01:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428544?sid=102"
+    },
+    {
+     "title": "이종석 \"탄핵소추 각하돼야\"…조희대 측 답변서 130쪽 분량",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-21T01:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000563631?sid=102"
+    },
+    {
+     "title": "'사무실 향하는 이종석 전 헌재소장'",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T00:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009355869?sid=102"
     }
    ]
   },
@@ -533,7 +566,7 @@
     "google"
    ],
    "articles90": 4,
-   "recent20": 3,
+   "recent20": 1,
    "press": 4,
    "firstArticleAt": "2026-12-21T00:23:00.000Z",
    "exclusive": false,
@@ -558,45 +591,13 @@
      "link": "https://n.news.naver.com/mnews/article/001/0016510724?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "신의 구슬",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T00:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "187cm 안보현, 파워 피지컬…숨길 수 없는 복싱 선수 출신의 탄탄 근육",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-21T01:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001198792"
-    },
-    {
-     "title": "신의 구슬 윤균상, 왕무 권력 장악",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-21T00:36:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612210165"
-    },
-    {
-     "title": "'신의구슬' 백결, 의식 불명 위기",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-21T00:02:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305674"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1060,
-  "matched": 494,
-  "avgLeadMin": 835,
+  "flagged": 1057,
+  "matched": 491,
+  "avgLeadMin": 839,
   "recent": [
    {
     "keyword": "어벤져스: 둠스데이 흥행",
