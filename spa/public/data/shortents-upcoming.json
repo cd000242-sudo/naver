@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T15:43:40.345Z",
+ "builtAt": "2026-12-21T15:53:44.511Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,67 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "중앙대 탄핵소추 규탄 결의안",
+   "keyword": "시장",
    "sources": [
-    "daum"
+    "google"
    ],
-   "articles90": 48,
+   "articles90": 10,
    "recent20": 3,
-   "press": 30,
-   "firstArticleAt": "2026-12-21T14:16:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-21T15:07:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "BMW·벤츠 게 섰거라… 고가 수입차 시장까지 파고든 테슬라",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-21T15:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016761?sid=101"
+    },
+    {
+     "title": "'기술주 반등했지만'…채권시장은 AI 회사채 스프레드 두 배",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-21T15:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005859335?sid=101"
+    },
+    {
+     "title": "금리 뛰자...AA급은 은행으로, BBB급은 시장 밖으로[only 이데일리]",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-21T15:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428936?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "최민희 당원권 2년 정지 확정",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-21T14:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보] 이재명 모교 중앙대도 조희대 탄핵규탄 가결 89.9% \"숙의없다\"",
-     "press": "mediatoday.co.kr",
-     "publishedAt": "2026-12-21T15:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/006/0000139378?sid=100"
+     "title": "최민희 당원권 2년 정지에… 정청래 “그럼 金은 20년”",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-21T15:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016798?sid=100"
     },
     {
-     "title": "대통령 모교서도 \"탄핵 규탄\" 총회‥불 붙은 대학가",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-21T15:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543576?sid=102"
+     "title": "與 윤리심판원, 최민희 재심 신청 기각…‘당원권 정지 2년’ 확정",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-21T15:44:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L261222002844d158"
     },
     {
-     "title": "'李대통령 모교' 중앙대 학생총회서 曺탄핵소추 규탄결의 가결(종합3보...",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T15:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016512662?sid=102"
+     "title": "최민희 '당원권 정지 2년' 확정…친청계 반발",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T15:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412165?sid=100"
     }
    ]
   },
@@ -48,12 +81,18 @@
     "nate"
    ],
    "articles90": 7,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-21T14:16:00.000Z",
+   "firstArticleAt": "2026-12-21T14:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "“우리도 거리로” “진영 대결 땐 해볼만”… 탄핵 반전 노리는 여권",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-21T15:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016802?sid=100"
+    },
     {
      "title": "‘李 모교’ 중앙대도 조희대 탄핵 규탄 결의⋯부산대·연세대도 총회 ...",
      "press": "etoday.co.kr",
@@ -65,12 +104,6 @@
      "press": "ksilbo.co.kr",
      "publishedAt": "2026-12-21T15:04:00.000Z",
      "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075789"
-    },
-    {
-     "title": "부산대도 대법원장 탄핵 규탄 학생총회 성사…8년 만 개의",
-     "press": "segye.com",
-     "publishedAt": "2026-12-21T14:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184818?sid=102"
     }
    ]
   },
@@ -107,35 +140,34 @@
    ]
   },
   {
-   "keyword": "최민희 당원권 2년 정지 확정",
+   "keyword": "모교 중앙대 학생총회 열려",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 5,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-21T14:27:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-21T14:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "최민희 '당원권 정지 2년' 확정…친청계 반발",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-21T15:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412165?sid=100"
+     "title": "중앙대, 13년 만의 학생총회서 대법원장 탄핵 규탄 결의안 가결(종합2보...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T15:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014398032?sid=102"
     },
     {
-     "title": "최민희 중징계 확정에 친청계 '부글부글'…자중지란 민주당",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-21T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000564060?sid=100"
+     "title": "‘이 대통령 모교’ 중앙대, 학생총회 열고 ‘조희대 탄핵 규탄’ 가결...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-21T14:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003490420?sid=102"
     },
     {
-     "title": "울먹인 정청래 “최민희가 2년이면, 김민석은 20년 중징계 대상”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-21T14:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002837925?sid=100"
+     "title": "잠시 뒤 연세대 학생총회...중앙대 '탄핵 규탄' 가결",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T14:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450072?sid=102"
     }
    ]
   },
@@ -174,9 +206,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1097,
-  "matched": 467,
-  "avgLeadMin": 726,
+  "flagged": 1098,
+  "matched": 466,
+  "avgLeadMin": 727,
   "recent": [
    {
     "keyword": "팬덤",
