@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T15:23:31.956Z",
+ "builtAt": "2026-12-21T15:33:36.688Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,45 +15,52 @@
    "sources": [
     "daum"
    ],
-   "articles90": 60,
-   "recent20": 1,
-   "press": 36,
-   "firstArticleAt": "2026-12-21T14:05:00.000Z",
+   "articles90": 59,
+   "recent20": 3,
+   "press": 38,
+   "firstArticleAt": "2026-12-21T14:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘李 모교’ 중앙대도 조희대 탄핵 규탄 결의⋯부산대·연세대도 총회 ...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-21T15:08:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2663674"
+     "title": "[속보] 이재명 모교 중앙대도 조희대 탄핵규탄 가결 89.9% \"숙의없다\"",
+     "press": "mediatoday.co.kr",
+     "publishedAt": "2026-12-21T15:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/006/0000139378?sid=100"
     },
     {
-     "title": "'李대통령 모교' 중앙대, '조희대 탄핵 규탄 결의안' 가결…찬성률 90%",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-21T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144834?sid=100"
+     "title": "'李대통령 모교' 중앙대 학생총회서 曺탄핵소추 규탄결의 가결(종합3보...",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T15:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512662?sid=102"
     },
     {
-     "title": "중앙대 학생총회, 13년 만에 '탄핵 규탄' 결의안 가결…찬성 2천521표",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-21T15:02:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890044"
+     "title": "13년만 중앙대 학생총회서 '조희대 탄핵소추' 규탄 결의안 가결",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T15:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543575?sid=102"
     }
    ]
   },
   {
    "keyword": "최민희 당원권 2년 정지 확정",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-21T14:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "최민희 '당원권 정지 2년' 확정…친청계 반발",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T15:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412165?sid=100"
+    },
     {
      "title": "최민희 중징계 확정에 친청계 '부글부글'…자중지란 민주당",
      "press": "news.tf.co.kr",
@@ -65,76 +72,38 @@
      "press": "hani.co.kr",
      "publishedAt": "2026-12-21T14:48:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002837925?sid=100"
-    },
-    {
-     "title": "최민희 '당원권 정지 2년' 확정에 친청계 격앙…정청래 \"崔 2년이면 金 ...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-21T14:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622664?sid=100"
     }
    ]
   },
   {
-   "keyword": "졸업하면 입학 취소",
+   "keyword": "박군 한영 시험관 중단",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-21T14:02:00.000Z",
+   "firstArticleAt": "2026-12-21T14:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "수능 뒤 학폭도 대입 반영…대학 입학 취소까지 가능",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-21T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574218?sid=102"
+     "title": "한영, 시험관 중단…8살 연하 남편 박군 \"도저히 못 보겠더라\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T15:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014397986"
     },
     {
-     "title": "모든 학폭 이력 대입에 반영...입학 취소도 가능",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T14:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450065?sid=102"
+     "title": "'남겨서' 박군, 시험관 시술 포기 \"♥한영만 있으면 충분\"",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-21T14:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331935"
     },
     {
-     "title": "뒤늦게 드러난 학폭도 대입 반영…입학 취소도 가능",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T14:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938579?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "신한은행 단독 1위",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-21T13:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "사쿠라 그리고 김지영, 신한은행 돌풍의 숨은 주역은 또 있다…“초반부...",
-     "press": null,
-     "publishedAt": "2026-12-21T15:03:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/065/0000306623"
-    },
-    {
-     "title": "13분 뛰고 12득점…델라로사의 충격적인 데뷔전, '1위' 신한은행 '천군만...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-21T14:46:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/445/0000499977"
-    },
-    {
-     "title": "'데뷔전 12점' 신한은행 델라로사 \"발목 약간 접질렸지만 곧 괜찮아질 것...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-21T13:58:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110467955345"
+     "title": "박군, ♥한영 시험관 시술 27번 끝 중단…\"난 아내밖에 없는데\" ('남겨서...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-21T14:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000789942"
     }
    ]
   }
@@ -142,7 +111,7 @@
  "hitRate": {
   "days": 7,
   "flagged": 1095,
-  "matched": 469,
+  "matched": 468,
   "avgLeadMin": 725,
   "recent": [
    {
