@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T00:17:12.516Z",
+ "builtAt": "2026-12-21T00:27:16.098Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 25,
  "candidates": [
   {
    "keyword": "내년 1분기 전기요금 동결",
@@ -16,30 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 55,
-   "recent20": 9,
-   "press": 44,
+   "articles90": 59,
+   "recent20": 8,
+   "press": 48,
    "firstArticleAt": "2026-12-20T23:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "내년 1분기 전기요금도 그대로… ‘209조 빚’ 한전 부담 누적",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-21T00:16:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261221503354?OutUrl=naver"
+     "title": "내년 1분기 전기요금 동결‥연료비 조정단가 '+5원' 유지",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T00:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543401?sid=101"
     },
     {
-     "title": "2027년 전기요금 동결, 1분기 현 수준 유지…연료비 상승에도 추가 인상...",
-     "press": "cbci.co.kr",
-     "publishedAt": "2026-12-21T00:16:00.000Z",
-     "link": "https://www.cbci.co.kr/news/articleView.html?idxno=637967"
+     "title": "내년 1분기 전기요금 동결...인상 요인에도 유지",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T00:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449646?sid=101"
     },
     {
-     "title": "연료비 뛰는데 전기료 동결⋯한전 210조 부채 부담 가중[종합]",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-21T00:10:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2663218"
+     "title": "전기요금 19분기 연속 동결…내년 1분기도 제자리",
+     "press": "newscape.co.kr",
+     "publishedAt": "2026-12-21T00:20:00.000Z",
+     "link": "http://www.newscape.co.kr/news/articleView.html?idxno=126671"
     }
    ]
   },
@@ -49,30 +49,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 46,
+   "articles90": 48,
    "recent20": 9,
-   "press": 39,
-   "firstArticleAt": "2026-12-20T22:51:00.000Z",
+   "press": 42,
+   "firstArticleAt": "2026-12-20T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] 이재명 대통령, 미국·페루 순방 마치고 귀국",
-     "press": "segye.com",
-     "publishedAt": "2026-12-21T00:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184576?sid=100"
+     "title": "[리얼미터] 이재명 긍정평가 29.3%로 급락, '30%대 방어선' 뚫렸다 : 호남...",
+     "press": "huffingtonpost.kr",
+     "publishedAt": "2026-12-21T00:26:00.000Z",
+     "link": "https://www.huffingtonpost.kr/article/263090"
     },
     {
-     "title": "이 대통령 지지율 29.3%로 첫 20%대…호남도 돌아섰다",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-21T00:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000526537?sid=100"
+     "title": "[속보] 李대통령 지지율 29.3%…취임 후 첫 20%대 추락",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-21T00:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222191?sid=100"
     },
     {
-     "title": "이 대통령 지지율 29.3%…민주 31.3%·국힘 44.7%[리얼미터]",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-21T00:08:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2663227"
+     "title": "이 대통령 지지율 29.3%…취임 후 첫 20%대 [리얼미터]",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T00:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001411968?sid=100"
     }
    ]
   },
@@ -81,94 +81,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 23,
-   "recent20": 13,
-   "press": 23,
+   "articles90": 27,
+   "recent20": 9,
+   "press": 27,
    "firstArticleAt": "2026-12-20T23:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "SK바이오사이언스, RSV 예방항체 개발 본격화…글로벌 1b상 승인",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-21T00:12:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261221500071"
+     "title": "SK바이오사이언스, RSV 예방항체 영아 임상 승인...내년 첫 투약 목표",
+     "press": "asiaa.co.kr",
+     "publishedAt": "2026-12-21T00:26:00.000Z",
+     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276948"
     },
     {
-     "title": "SK바이오사이언스, RSV 예방항체 글로벌 1b상 IND 승인 획득",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-21T00:12:00.000Z",
-     "link": "https://www.viva100.com/article/20261221500171"
+     "title": "SK바이오사이언스, RSV 예방항체 영아 대상 임상 1b상 승인",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-21T00:24:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157705"
     },
     {
-     "title": "SK바이오사이언스, RSV 예방항체 임상 1b상 시험계획 승인",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-21T00:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858898?sid=101"
+     "title": "한 번 주사로 5개월 예방 목표…SK바이오사이언스, RSV 항체 임상 승인",
+     "press": "ddaily.co.kr",
+     "publishedAt": "2026-12-21T00:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/138/0002252756?sid=103"
     }
    ]
   },
   {
-   "keyword": "어벤져스: 둠스데이 흥행",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 26,
-   "recent20": 3,
-   "press": 22,
-   "firstArticleAt": "2026-12-20T22:48:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'둠스데이', 첫 주에만 1.3조 원 벌었다 \"역대 최고 북미 오프닝\"",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-21T00:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331826"
-    },
-    {
-     "title": "'어벤져스:둠스데이', 첫주 277만이 봤다…54만 '듄3' 압도",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-21T00:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000644537"
-    },
-    {
-     "title": "‘왕사남’보다 빠르다…‘어벤져스: 둠스데이’ 첫 주말 172만 관객 동...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-21T00:14:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003547629"
-    }
-   ]
-  },
-  {
-   "keyword": "선택적 모병제 당정 추진",
+   "keyword": "선택적 모병제 추진 논의",
    "sources": [
     "nate"
    ],
-   "articles90": 38,
-   "recent20": 7,
-   "press": 17,
+   "articles90": 15,
+   "recent20": 6,
+   "press": 15,
    "firstArticleAt": "2026-12-20T23:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[현장연결] 당정 \"현역병 간부지원, 기술집약 부사관 단기복무 직무 신...",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T00:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938296?sid=100"
+     "title": "당정, 징병제 기반 ‘선택적 모병제’ 추진…\"복무 방식 선택 확대\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-21T00:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005367908?sid=100"
     },
     {
-     "title": "[속보] 당정 \"현역병 간부지원, 기술집약 부사관 단기복무 직무 신설\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-21T00:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411963?sid=100"
+     "title": "당정, ‘선택적 모병제’ 추진…“기술집약 부사관 의무복무 3년·장려...",
+     "press": "news-s.kr",
+     "publishedAt": "2026-12-21T00:26:00.000Z",
+     "link": "https://news-s.kr/view.html?id=L261221091952ecbd"
     },
     {
-     "title": "당정 \"'선택적 모병제' 시행…기술집약 부사관 확대\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-21T00:06:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033289"
+     "title": "당정, 내년 '선택적 모병제' 도입 추진… 기술집약형 부사관 확대·복무...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-21T00:24:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612210922088950b3279dfb36_12"
     }
    ]
   },
@@ -178,29 +146,93 @@
     "signal.bz"
    ],
    "articles90": 14,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-20T22:55:00.000Z",
+   "recent20": 4,
+   "press": 13,
+   "firstArticleAt": "2026-12-20T23:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美상원, 반도체 수출통제법 통과…중동 곳곳 반정부 시위",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T00:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938299?sid=104"
+    },
+    {
+     "title": "[특징주] '삼전닉스' 장 초반 보합권⋯美 반도체 수출 규제 경계감",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-21T00:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001085611?sid=101"
+    },
     {
      "title": "[디지털포스트 모닝픽] 美, 반도체 수출통제 강화법 통과 … 삼전·하닉...",
      "press": "ilovepc.co.kr",
      "publishedAt": "2026-12-21T00:16:00.000Z",
      "link": "https://www.ilovepc.co.kr/news/articleView.html?idxno=61727"
+    }
+   ]
+  },
+  {
+   "keyword": "김종수 송강호 이민호 동행",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-20T23:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김종수, '허깨비' 캐스팅…송강호·이민호와 연기 호흡",
+     "press": "maxmovie.com",
+     "publishedAt": "2026-12-21T00:20:00.000Z",
+     "link": "https://www.maxmovie.com/news/articleView.html?idxno=503556"
     },
     {
-     "title": "[마켓펄스] 美 반도체 규제에 韓 반사이익 기대감↑...삼전닉스 상승 출...",
-     "press": "ntoday.co.kr",
-     "publishedAt": "2026-12-21T00:16:00.000Z",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131833"
+     "title": "김종수, 송강호·이민호와 ‘허깨비’ 출연",
+     "press": "beyondpost.co.kr",
+     "publishedAt": "2026-12-21T00:02:00.000Z",
+     "link": "http://www.beyondpost.co.kr/view.php?ud=202612210900016377d3244b4fed_30"
     },
     {
-     "title": "중국의 첨단 AI칩 접근 차단 법안 미 상원 통과…한국도 영향권?",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-21T00:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001411961?sid=104"
+     "title": "김종수, 산골 촌부 송강호·이민호와 떠난다…‘허깨비’ 캐스팅 라인업...",
+     "press": "swtvnews.com",
+     "publishedAt": "2026-12-21T00:00:00.000Z",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065570743039617"
+    }
+   ]
+  },
+  {
+   "keyword": "李대통령 페루 귀국",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-20T22:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한준호 장관 대신 차관 나왔다‥이 대통령 귀국길 보니 [현장영상]",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T00:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543399?sid=100"
+    },
+    {
+     "title": "李대통령, 미국·페루 순방 마치고 귀국… 외교 성과 후속 조치·국내 현...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-21T00:08:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612210902054325b3279dfb36_12"
+    },
+    {
+     "title": "李대통령 지지율 '30%선 붕괴'···호남마저 14.2%p 급락",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-21T00:04:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=157696"
     }
    ]
   },
@@ -211,7 +243,7 @@
     "nate"
    ],
    "articles90": 9,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-20T23:00:00.000Z",
    "exclusive": false,
@@ -238,66 +270,34 @@
    ]
   },
   {
-   "keyword": "노동당 전원회의 협의",
+   "keyword": "어벤져스 둠스데이 첫 주말 277만 돌파",
    "sources": [
     "nate"
    ],
    "articles90": 6,
-   "recent20": 2,
+   "recent20": 0,
    "press": 6,
-   "firstArticleAt": "2026-12-20T22:52:00.000Z",
+   "firstArticleAt": "2026-12-20T23:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "北, 전원회의 사흘째…오늘 김정은 지도 아래 초안 최종 심의",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-21T00:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005858893?sid=100"
+     "title": "'어벤져스: 둠스데이' 첫 주말에만 177만 명…300만 돌파 목전",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-20T23:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000563566"
     },
     {
-     "title": "北, 전원회의 3일차 분과별 협의‥\"결정서 초안 최종 심의\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-21T00:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543397?sid=100"
+     "title": "'어벤져스5' 첫 주말 277만 돌파…압도적 1위 [MD박스오피스]",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-20T23:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004134759"
     },
     {
-     "title": "북한 노동당 전원회의 사흘째…내년도 정책 방향 최종 조율",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-20T23:28:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095526"
-    }
-   ]
-  },
-  {
-   "keyword": "李대통령 서울 귀국",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-20T22:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "李대통령, 미국·페루 순방 마치고 귀국… 외교 성과 후속 조치·국내 현...",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-21T00:08:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612210902054325b3279dfb36_12"
-    },
-    {
-     "title": "李대통령 지지율 '30%선 붕괴'···호남마저 14.2%p 급락",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-21T00:04:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=157696"
-    },
-    {
-     "title": "李대통령 지지율 4주째 하락해 29.3%…호남도 돌아섰다",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-20T23:28:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221081916973"
+     "title": "'둠스데이' 첫 주말 277만명 돌파..'왕사남' '오디세이' 첫 주말 기록 뛰...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-20T23:47:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004476886"
     }
    ]
   },
@@ -306,10 +306,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-20T22:49:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-20T23:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -334,49 +334,23 @@
    ]
   },
   {
-   "keyword": "뉴스",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 6,
-   "press": 5,
-   "firstArticleAt": "2026-12-21T00:04:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "SBS '8뉴스' 앵커 개편…평일 김용태·주시은, 주말 박현석·박서경",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-21T00:14:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791299"
-    },
-    {
-     "title": "'SBS 8뉴스' 앵커진 개편",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-21T00:14:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612210136"
-    },
-    {
-     "title": "양천구, '2026년 양천구 10대 뉴스' 최종 선정해 발표...1위는?",
-     "press": "cnbizm.com",
-     "publishedAt": "2026-12-21T00:12:00.000Z",
-     "link": "https://www.cnbizm.com/news/articleView.html?idxno=325433"
-    }
-   ]
-  },
-  {
    "keyword": "한국마사회",
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
+   "articles90": 5,
+   "recent20": 2,
    "press": 4,
    "firstArticleAt": "2026-12-20T23:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한국마사회, '2026년 연도대표상 시상식' 개최",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-12-21T00:20:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065572158455966"
+    },
     {
      "title": "한국마사회, 대학생 52명과 지역 아동돌봄 지원…상생형 사회공헌 확대",
      "press": "megaeconomy.co.kr",
@@ -388,44 +362,38 @@
      "press": "lcnews.co.kr",
      "publishedAt": "2026-12-20T23:40:00.000Z",
      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213390"
-    },
-    {
-     "title": "한국마사회·농어촌희망재단, 대학생 봉사자와 겨울방학 지역아동 돌봄...",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-20T23:08:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612210802513713f34b3b3f63_12"
     }
    ]
   },
   {
-   "keyword": "백지영 정석원 결혼 유산 아픔",
+   "keyword": "북한, 당 전원회의 3일차",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-20T22:54:00.000Z",
+   "firstArticleAt": "2026-12-20T23:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "백지영, 9살 연하 정석원과 결혼 서두른 이유 \"혼전 임신과 유산 아픔, ...",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-20T23:45:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000331823"
+     "title": "北, 전원회의 3일차 분과별 협의‥\"결정서 초안 최종 심의\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T00:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543397?sid=100"
     },
     {
-     "title": "9세 연하 남편과 '혼전 임신'… 유산 아픔까지 전부 고백한 연예인",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-20T23:32:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1184908"
+     "title": "북한 노동당 전원회의 사흘째…내년도 정책 방향 최종 조율",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-20T23:28:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095526"
     },
     {
-     "title": "백지영, 정석원과 결혼 전 임신 고백…“유산 아픔 겪어”",
-     "press": "segye.com",
-     "publishedAt": "2026-12-20T23:15:00.000Z",
-     "link": "https://m.entertain.naver.com/article/022/0004184570"
+     "title": "북한 \"어제 노동당 전원회의 3일차 회의…오늘 결정서 초안 최종 심의\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-20T23:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938280?sid=100"
     }
    ]
   },
@@ -464,7 +432,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1052,
+  "flagged": 1055,
   "matched": 484,
   "avgLeadMin": 826,
   "recent": [
