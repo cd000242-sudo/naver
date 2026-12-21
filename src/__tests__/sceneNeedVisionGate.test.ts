@@ -161,3 +161,18 @@ describe('picture check with the needed scene', () => {
       .toEqual(plain.map((item) => [item.candidate.url, item.evidenceLevel, item.relevanceScore]));
   });
 });
+describe('a named player on the cover',()=>{
+  it('requires the named subject on the cover, keeping the coach for an interview section',async()=>{
+    const sport={mainSubject:'손흥민',originalTopic:'손흥민',contextSummary:'대표팀 감독의 주장 완장 관련 기자회견',heading:'🖼️ 썸네일'};
+    const data=JSON.parse(verdicts(['direct','direct','context'])).map((x:any,i:number)=>({...x,coverSubject:i===2,soloSubject:true,watermark:i===1}));
+    mocks.judge.mockResolvedValue(JSON.stringify(data));
+    const fallback=vi.fn();
+    const cover=await runVisionGate(items(3) as never,route,createVisionBudget(),sport,1,3,fallback);
+    expect(cover.map(x=>x.candidate.url)).toEqual(['https://img.example.com/2.jpg']);
+    expect(fallback).not.toHaveBeenCalled();
+    expect(promptOf(0)).toContain('coverSubject');
+    const body=await runVisionGate(items(1) as never,route,createVisionBudget(),{...sport,heading:'감독의 기자회견'},1);
+    expect(body).toHaveLength(1);
+    expect(promptOf(1)).not.toContain('coverSubject');
+  });
+});
