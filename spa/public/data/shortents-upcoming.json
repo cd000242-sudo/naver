@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T18:14:38.113Z",
+ "builtAt": "2026-12-21T18:24:42.382Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
-   "keyword": "중앙대 학생총회 결의안 가결",
+   "keyword": "대법원장 규탄 결의안 가결",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-21T16:46:00.000Z",
+   "articles90": 14,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-21T16:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "1시간도 안 돼 정족수…연세대 ‘曺 탄핵 규탄’ 3767명 운집",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-21T18:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003710995?sid=102"
+    },
     {
      "title": "중앙대 이어 부산대도 가결…연세대는 총회 개의",
      "press": "yonhapnewstv.co.kr",
@@ -29,23 +35,17 @@
      "link": "https://n.news.naver.com/mnews/article/422/0000938604?sid=102"
     },
     {
-     "title": "연세대, '조희대 탄핵 규탄' 학생총회 개회…의사정족수 2710명 넘겨",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T17:36:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261222000011"
-    },
-    {
-     "title": "고려대·중앙대·부산대 이어 연세대도 총회…대학가 규탄 릴레이",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-21T17:34:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L2612220220352799"
+     "title": "부산대 학생총회, 대법원장 탄핵소추 규탄안 가결",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-21T18:02:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459438"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1097,
+  "flagged": 1098,
   "matched": 463,
   "avgLeadMin": 728,
   "recent": [
