@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T11:31:53.018Z",
+ "builtAt": "2026-12-21T11:41:56.578Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,84 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 23,
  "candidates": [
   {
    "keyword": "최민희",
    "sources": [
     "google"
    ],
-   "articles90": 89,
-   "recent20": 14,
-   "press": 66,
-   "firstArticleAt": "2026-12-21T10:04:00.000Z",
+   "articles90": 83,
+   "recent20": 13,
+   "press": 65,
+   "firstArticleAt": "2026-12-21T10:14:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "최민희 재심 기각에 친청계 격앙…정청래 \"부당하고 불공정\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-21T11:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983662?sid=100"
+     "title": "최민희, 민주당 윤리심판원 재심 기각에 반발…\"민주·정의·정직·공정...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-21T11:40:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3788986"
     },
     {
-     "title": "최민희 재심 기각, 당원권 정지 2년 확정…\"법정서 따질 것\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-21T11:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000526695?sid=100"
+     "title": "중징계 확정된 최민희 \"'김민석의 민주당'이 내쳐도…끝내 지키겠다\"(종...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-21T11:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005859326?sid=100"
     },
     {
-     "title": "민생으로 출구 찾는 민주당…최민희 중징계 확정",
-     "press": "obsnews.co.kr",
-     "publishedAt": "2026-12-21T11:28:00.000Z",
-     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547897"
+     "title": "최민희 징계 '확정'에 친청계 즉각 반발…\"김민석은 20년 중징계\"(종합)",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-21T11:32:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1324998&inflow=N"
     }
    ]
   },
   {
-   "keyword": "대법원장 탄핵소추 반대",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 36,
-   "recent20": 2,
-   "press": 29,
-   "firstArticleAt": "2026-12-21T10:03:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울행정법원 판사들 “재판 이유로 대법원장 탄핵…단호히 반대”",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-21T11:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428900?sid=102"
-    },
-    {
-     "title": "검은 넥타이 멘 판사들 \"대법원장 탄핵 깊은 우려·유감\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-21T11:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001085985?sid=102"
-    },
-    {
-     "title": "서울행정법원도 曺탄핵에 반대…\"재판 이유로 한 탄핵소추\" 명시(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T11:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016512563?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "서울행정법원 단호히 반대",
+   "keyword": "서울행정법원 재판 이유로",
    "sources": [
     "nate"
    ],
    "articles90": 22,
    "recent20": 1,
-   "press": 20,
-   "firstArticleAt": "2026-12-21T10:05:00.000Z",
+   "press": 21,
+   "firstArticleAt": "2026-12-21T10:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울행정법원 “재판 이유로 한 대법원장 탄핵소추에 반대”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-21T11:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012317554?sid=102"
+    },
     {
      "title": "서울행정법원 판사들 “재판 이유로 대법원장 탄핵…단호히 반대”",
      "press": "edaily.co.kr",
@@ -97,56 +71,18 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-21T11:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016512563?sid=102"
-    },
-    {
-     "title": "서울행정법원 판사회의 \"대법원장 탄핵 등 사법독립 훼손 시도 반대\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-21T11:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658833?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "규탄 부산대 학생총회",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 27,
-   "recent20": 3,
-   "press": 17,
-   "firstArticleAt": "2026-12-21T10:03:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'부마항쟁' 부산대, '2·28' TK보다 앞서 학생총회…다시 깨어나는 영남...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-21T11:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001047116?sid=102"
-    },
-    {
-     "title": "중앙대 1351명·부산대 1413명 집결…'조희대 탄핵' 학생총회 정족수 관...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T11:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168972?sid=102"
-    },
-    {
-     "title": "중앙대 학생총회 재석 1802명…2년 전 계엄 총회 규모 넘어서",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T11:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397871?sid=102"
     }
    ]
   },
   {
    "keyword": "헌재, 조희대 탄핵 논의",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-21T10:03:00.000Z",
+   "articles90": 16,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-21T10:23:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,35 +107,34 @@
    ]
   },
   {
-   "keyword": "한국",
+   "keyword": "부산대 학생총회 소집",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 11,
-   "recent20": 6,
-   "press": 9,
-   "firstArticleAt": "2026-12-21T11:10:00.000Z",
-   "exclusive": false,
-   "capped": true,
+   "articles90": 16,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-21T10:13:00.000Z",
+   "exclusive": true,
+   "capped": false,
    "samples": [
     {
-     "title": "한국해양진흥공사, 교육메세나탑·상생경영 2관왕 수상",
-     "press": "gnnews.co.kr",
-     "publishedAt": "2026-12-21T11:22:00.000Z",
-     "link": "https://www.gnnews.co.kr/news/articleView.html?idxno=652002"
+     "title": "'탄핵 규탄' 학생총회 잇따라...이 시각 부산대",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T11:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450008?sid=102"
     },
     {
-     "title": "한국전자인증, 공매도 과열종목 지정기간 2026년 12월 22일 연장",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-21T11:22:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306209"
+     "title": "'부마항쟁' 부산대, '2·28' TK보다 앞서 학생총회…다시 깨어나는 영남...",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-21T11:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001047116?sid=102"
     },
     {
-     "title": "[오피셜] 한국 국가대표팀 울리고 '아시아 최강' 등극했던 일본 'A매치 ...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-21T11:20:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000091707"
+     "title": "중앙대 1351명·부산대 1413명 집결…'조희대 탄핵' 학생총회 정족수 관...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-21T11:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168972?sid=102"
     }
    ]
   },
@@ -208,13 +143,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-12-21T10:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "부산 감천항 인근서 어선끼리 충돌 후 1척 침몰…선원 8명 전원 구조",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-21T11:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222607?sid=102"
+    },
     {
      "title": "감천항 인근서 대형선망 어선 충돌·침몰",
      "press": "busan.com",
@@ -226,23 +167,17 @@
      "press": "gukjenews.com",
      "publishedAt": "2026-12-21T11:18:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3789013"
-    },
-    {
-     "title": "부산 감천항 남동쪽 해상서 어선 충돌…1척 침몰, 선원 8명 전원 구조",
-     "press": "segye.com",
-     "publishedAt": "2026-12-21T11:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184771?sid=102"
     }
    ]
   },
   {
-   "keyword": "정대세 셋째 유산 알렸다",
+   "keyword": "명서현 셋째 유산 소식",
    "sources": [
     "nate"
    ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
    "firstArticleAt": "2026-12-21T10:26:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -254,16 +189,16 @@
      "link": "https://www.wikitree.co.kr/articles/1185139"
     },
     {
-     "title": "정대세 아내, 셋째 임신 발표 한 달만 유산…\"하늘에서 만나\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-21T10:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005458428"
+     "title": "정대세·명서현, 셋째 임신 발표 한 달 만 유산 \"정말 행복했는데\"",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-21T10:30:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110466765999"
     },
     {
-     "title": "셋째 소식에 울던 정대세…명서현, 셋째 유산 소식 직접 알렸다",
-     "press": "mk.co.kr",
+     "title": "\"웃통 벗고 오열\" 정대세, 셋째 임신 기뻤는데...한달만 '유산' 비보 [핫...",
+     "press": "osen.co.kr",
      "publishedAt": "2026-12-21T10:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/410/0001150829"
+     "link": "https://m.entertain.naver.com/article/109/0005655866"
     }
    ]
   },
@@ -298,14 +233,96 @@
      "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231509"
     }
    ]
+  },
+  {
+   "keyword": "내년 선택적 모병제 시행",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T10:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "내년부터 현역병·'기술 부사관' 중 선택‥3년 복무에 1억 가능?",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T11:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543544?sid=100"
+    },
+    {
+     "title": "\"3년 복무하면 최대 1억\"…내년 '선택적 모병제' 윤곽",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-21T11:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000526692?sid=100"
+    },
+    {
+     "title": "내년 시행 선택적 모병제…3년 복무 기술부사관 전역때 최대 1억 목돈",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-21T10:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841608?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "이상범 감독의 작전",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-21T10:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "작전 지시하는 이상범 감독[포토]",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-21T10:41:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/311/0002091752"
+    },
+    {
+     "title": "[포토] '작전 넘버 2' 이상범 감독",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-21T10:29:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/108/0003496837"
+    },
+    {
+     "title": "[포토] '이거 뭔지 알지' 이상범 감독",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-21T10:28:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/108/0003496836"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1091,
+  "flagged": 1090,
   "matched": 479,
-  "avgLeadMin": 799,
+  "avgLeadMin": 798,
   "recent": [
+   {
+    "keyword": "서강대교 고공시위 종료",
+    "hitKeyword": "서강대교 고공 농성",
+    "hitAt": "2026-12-21T20:30:00+09:00",
+    "leadMin": 280
+   },
+   {
+    "keyword": "사공성근 앵커 하차",
+    "hitKeyword": "사공성근 앵커 교체",
+    "hitAt": "2026-12-21T20:30:00+09:00",
+    "leadMin": 69
+   },
+   {
+    "keyword": "한국",
+    "hitKeyword": "세계기선전 한국 8강",
+    "hitAt": "2026-12-21T20:30:00+09:00",
+    "leadMin": 28
+   },
    {
     "keyword": "한국은행 지방 이전 반대",
     "hitKeyword": "한은 지방 이전 갈등",
@@ -347,24 +364,6 @@
     "hitKeyword": "홍원식 2심 법정구속",
     "hitAt": "2026-12-21T19:30:00+09:00",
     "leadMin": 99
-   },
-   {
-    "keyword": "장동주",
-    "hitKeyword": "장동주 빚 상환",
-    "hitAt": "2026-12-21T19:30:00+09:00",
-    "leadMin": 89
-   },
-   {
-    "keyword": "정하원 미트윌란 이적",
-    "hitKeyword": "정하원 미트윌란 이적",
-    "hitAt": "2026-12-21T19:30:00+09:00",
-    "leadMin": 79
-   },
-   {
-    "keyword": "정하원, 미트윌란 이적",
-    "hitKeyword": "정하원 미트윌란 이적",
-    "hitAt": "2026-12-21T19:30:00+09:00",
-    "leadMin": 69
    }
   ]
  }
