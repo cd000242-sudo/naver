@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T12:22:11.916Z",
+ "builtAt": "2026-12-21T12:32:15.521Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 25,
  "candidates": [
+  {
+   "keyword": "중앙대",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 57,
+   "recent20": 19,
+   "press": 36,
+   "firstArticleAt": "2026-12-21T11:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "개의 선포에 박수치는 중앙대 학생들",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T12:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014397906?sid=102"
+    },
+    {
+     "title": "'李 모교' 중앙대 학생총회 성사…'조희대 탄핵소추 규탄' 결의안 다룬...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-21T12:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168978?sid=102"
+    },
+    {
+     "title": "이 대통령 모교 중앙대도 학생총회 개의···조희대 탄핵소추 규탄 결...",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-12-21T12:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000054227?sid=100"
+    }
+   ]
+  },
   {
    "keyword": "학생총회",
    "sources": [
     "google"
    ],
    "articles90": 50,
-   "recent20": 37,
-   "press": 31,
-   "firstArticleAt": "2026-12-21T11:35:00.000Z",
+   "recent20": 28,
+   "press": 33,
+   "firstArticleAt": "2026-12-21T12:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이재명 모교 중앙대, 13년 만에 학생총회…조희대 탄핵 규탄 논의",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-21T12:20:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221211549423"
+     "title": "'李 모교' 중앙대 학생총회 성사…'조희대 탄핵소추 규탄' 결의안 다룬...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-21T12:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168978?sid=102"
     },
     {
-     "title": "전남대 총학, 23일 '조희대 대법원장 탄핵소추' 학생총회",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-21T12:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124134?sid=102"
+     "title": "이 대통령 모교 중앙대도 학생총회 개의···조희대 탄핵소추 규탄 결...",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-12-21T12:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000054227?sid=100"
     },
     {
-     "title": "[속보]중앙대, '조희대 탄핵소추 규탄' 학생총회 개의 정족수 2384명 충족",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-21T12:18:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150418.html"
+     "title": "이 대통령 모교서도 학생총회 정족수 채웠다…운영위 “정치인 방문 사...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-21T12:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005780960?sid=102"
     }
    ]
   },
@@ -47,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 37,
-   "recent20": 6,
+   "articles90": 33,
+   "recent20": 7,
    "press": 31,
-   "firstArticleAt": "2026-12-21T10:54:00.000Z",
+   "firstArticleAt": "2026-12-21T11:07:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "최민희 '당원권 2년 정지' 확정",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-21T12:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622649?sid=100"
+    },
+    {
+     "title": "與, 최민희 '당원권 정지 2년' 확정…친청계 \"부당 과도\" 강력 반발",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-21T12:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658849?sid=100"
+    },
     {
      "title": "울먹인 정청래 “최민희가 징계 2년이면 김민석은 20년”",
      "press": "chosun.com",
      "publishedAt": "2026-12-21T12:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/023/0004016692?sid=100"
-    },
-    {
-     "title": "정청래 “최민희가 2년이면 김민석은 20년”…가처분 신청 예고",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-21T12:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428917?sid=100"
-    },
-    {
-     "title": "최민희 ‘당원권 정지 2년’ 확정…당 내홍 재점화",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-21T12:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003490411?sid=100"
     }
    ]
   },
@@ -79,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-21T10:54:00.000Z",
+   "articles90": 14,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-21T11:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울행정법원, 조희대 탄핵소추 반대 공동 입장 채택",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-21T12:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000164569?sid=102"
+    },
     {
      "title": "조희대 탄핵에 전국 법관들 집단 반발…27개 법원서 우려·유감 표명",
      "press": "g-enews.com",
@@ -97,12 +135,38 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-21T12:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012317563?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "3년 복무에 내년부터",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 10,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-21T11:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "당정, 현역병 간부지원제에 '3년 기술부사관' 신설…장려금 1천200만원",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-21T12:26:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890037"
     },
     {
-     "title": "서울행정법원도 조희대 탄핵 반대⋯\"사법권 독립 본질 훼손\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-21T12:04:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2663658"
+     "title": "병역은 징병제, 전문직은 선택형…드론·AI 부사관 3년제 시동",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-21T12:26:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612211812559962c80e3d9589_1"
+    },
+    {
+     "title": "내년부터 ‘선택적 모병제’…3년 복무 ‘기술집약 부사관’ 신설",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-21T12:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003490409?sid=100"
     }
    ]
   },
@@ -112,13 +176,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 10,
-   "recent20": 6,
-   "press": 8,
-   "firstArticleAt": "2026-12-21T11:56:00.000Z",
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-21T12:05:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "성주군 '참그린사회통합프로그램' 성료…한국어 실력에 지역 이해도까지...",
+     "press": "idaegu.co.kr",
+     "publishedAt": "2026-12-21T12:24:00.000Z",
+     "link": "https://www.idaegu.co.kr/news/articleView.html?idxno=569052"
+    },
     {
      "title": "경희대·시립대·한국외대, 22일 연합 시국대회…대학가 학생총회도 '확...",
      "press": "newspim.com",
@@ -130,44 +200,6 @@
      "press": "sedaily.com",
      "publishedAt": "2026-12-21T12:12:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004695207?sid=102"
-    },
-    {
-     "title": "“남의 집에 살며 연애를?”…中 사로잡은 한국 남녀 ‘집 바꾸기’ 예...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-21T12:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710987?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "3년 복무에 내년부터",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-21T11:09:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "내년부터 ‘선택적 모병제’…3년 복무 ‘기술집약 부사관’ 신설",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-21T12:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003490409?sid=100"
-    },
-    {
-     "title": "내년 '선택적 모병제'…3년 복무 기술 부사관",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-21T11:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412140?sid=100"
-    },
-    {
-     "title": "선택적 모병제 내년 하반기 추진…3년 복무 월평균 400만원, 청년들 선택...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-21T11:32:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306223"
     }
    ]
   },
@@ -176,13 +208,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
+   "articles90": 6,
    "recent20": 1,
-   "press": 3,
+   "press": 5,
    "firstArticleAt": "2026-12-21T11:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'이 대통령 모교' 중앙대 2300여명 집결…눈발 강추위 속 학생총회 개의",
+     "press": "sidae.com",
+     "publishedAt": "2026-12-21T12:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/417/0001168711?sid=102"
+    },
     {
      "title": "칼바람 속 넉터 지킨 부산대생…밤 9시 1832명 집결",
      "press": "kookje.co.kr",
@@ -194,12 +232,38 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-21T12:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004222610?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "남종섭 지방의회법 제정",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T11:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "남종섭 경기도의회 의장,\"지방의회법 제정 눈앞에 다가왔다\"",
+     "press": "siminsori.com",
+     "publishedAt": "2026-12-21T12:26:00.000Z",
+     "link": "https://www.siminsori.com/news/articleView.html?idxno=402918"
     },
     {
-     "title": "중앙대 학생총회 재석 1802명…2년 전 계엄 총회 규모 넘어서",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T11:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397871?sid=102"
+     "title": "남종섭 시도의장協 회장 '지방의회법 제정 이후' 방향 제시...원주 임시...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-21T11:30:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3789034"
+    },
+    {
+     "title": "남종섭 경기도의회 의장, 지방의회법 제정 넘어 시행 준비 나선다",
+     "press": "newstown.co.kr",
+     "publishedAt": "2026-12-21T11:04:00.000Z",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726319"
     }
    ]
   },
@@ -238,9 +302,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1092,
-  "matched": 480,
-  "avgLeadMin": 798,
+  "flagged": 1090,
+  "matched": 477,
+  "avgLeadMin": 799,
   "recent": [
    {
     "keyword": "1기 신도시 특별정비구역",
