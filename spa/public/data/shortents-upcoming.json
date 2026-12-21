@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T03:28:22.936Z",
+ "builtAt": "2026-12-21T03:38:26.220Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,133 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 28,
  "candidates": [
   {
-   "keyword": "행안위 출석 한준호",
+   "keyword": "한준호 행안위 출석",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 58,
-   "recent20": 5,
-   "press": 34,
-   "firstArticleAt": "2026-12-21T02:02:00.000Z",
+   "articles90": 48,
+   "recent20": 6,
+   "press": 29,
+   "firstArticleAt": "2026-12-21T02:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한준호 불참했는데...이재명 대통령 귀국 현장에 대신 나온 '이 사람'",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-21T03:34:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1185007"
+    },
+    {
+     "title": "‘한준호 장관님 SNS 비공개로 하신 이유가?’⋯韓 “직무에 최선 다하...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-21T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001239397?sid=100"
+    },
     {
      "title": "'이해충돌 논란' 한준호 장관, 김종철 경찰청장과 '어색한 동석' [TF사진...",
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-21T03:27:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000563778?sid=100"
-    },
-    {
-     "title": "행안위 첫 출석한 한준호 장관 \"국회와 긴밀히 소통할 것\" [TF사진관]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-21T03:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000563777?sid=100"
-    },
-    {
-     "title": "지방세 개편안 與주도 행안위 의결…생애최초 취득세 감면 확대",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016511319?sid=100"
     }
    ]
   },
   {
-   "keyword": "이재명 지지율 29.3%",
+   "keyword": "학폭 대입 반영",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 33,
+   "articles90": 29,
    "recent20": 5,
    "press": 27,
-   "firstArticleAt": "2026-12-21T02:00:00.000Z",
+   "firstArticleAt": "2026-12-21T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "청와대, 지지율 20%대에 \"비상한 각오\"…탄핵 후폭풍엔 \"엄중히 봐\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-21T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412005?sid=100"
+     "title": "모든 학폭 이력 대입에 반영...입학 취소도 가능",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T03:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449753?sid=102"
     },
     {
-     "title": "李 국정 지지율 하락에…靑 \"비상한 각오로 국정 뒷받침\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-21T03:16:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221113926827"
+     "title": "교원 학폭 갈등 조정권 보장…민·형사 면책 추진",
+     "press": "hangyo.com",
+     "publishedAt": "2026-12-21T03:30:00.000Z",
+     "link": "https://www.hangyo.com/news/article.html?no=110494"
     },
     {
-     "title": "이 대통령 29.3%, 4주 연속 내리며 첫 20%대...\"조희대 탄핵, 한준호, 민...",
-     "press": "pn.or.kr",
-     "publishedAt": "2026-12-21T03:14:00.000Z",
-     "link": "https://www.pn.or.kr/news/articleView.html?idxno=34532"
-    }
-   ]
-  },
-  {
-   "keyword": "서강대교 고공 시위",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 45,
-   "recent20": 2,
-   "press": 25,
-   "firstArticleAt": "2026-12-21T02:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서강대교서 고공 시위…왕복 6개 차로 중 4개 차로 통제",
-     "press": "idsn.co.kr",
-     "publishedAt": "2026-12-21T03:20:00.000Z",
-     "link": "https://idsn.co.kr/news/view/1065582824223732"
-    },
-    {
-     "title": "'생방송 연결' 요구하며 고공시위…서강대교 통제",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T03:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938374?sid=102"
-    },
-    {
-     "title": "\"생방송 연결하라\"…서강대교 고공 시위로 교통혼잡",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-21T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144776?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "조작기소 특검 출범",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 33,
-   "recent20": 8,
-   "press": 24,
-   "firstArticleAt": "2026-12-21T02:00:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "조작기소 특검, 인력난 속 출범…\"수사 절차 중점적으로 들여다볼 것\"[영...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-21T03:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222354?sid=102"
-    },
-    {
-     "title": "이임성 특검 \"법·원칙 따라 수사 진행…헌법소원 절차 최대한 존중\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-21T03:22:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221121932967"
-    },
-    {
-     "title": "조작기소 특검, 수사 개시…인력난·위헌 논란 여전",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938375?sid=102"
+     "title": "학폭 징계 '시간 끌기' 안 통한다... 대학 간 뒤에도 '입학 취소' 가능",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-21T03:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972670?sid=102"
     }
    ]
   },
@@ -144,7 +80,7 @@
     "nate"
    ],
    "articles90": 25,
-   "recent20": 3,
+   "recent20": 2,
    "press": 24,
    "firstArticleAt": "2026-12-21T02:26:00.000Z",
    "exclusive": true,
@@ -171,67 +107,164 @@
    ]
   },
   {
-   "keyword": "게임",
+   "keyword": "조작기소 특검 출범",
    "sources": [
     "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-21T02:28:00.000Z",
-   "exclusive": false,
-   "capped": true,
+   "articles90": 34,
+   "recent20": 11,
+   "press": 20,
+   "firstArticleAt": "2026-12-21T02:09:00.000Z",
+   "exclusive": true,
+   "capped": false,
    "samples": [
     {
-     "title": "삼성전자, 스마트TV에 스트리밍 게임 확대",
-     "press": "tgdaily.co.kr",
-     "publishedAt": "2026-12-21T03:26:00.000Z",
-     "link": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408694"
+     "title": "조작기소 특검 \"형사절차 반드시 지켜야…위법 엄격하게 볼 것\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T03:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009356526?sid=102"
     },
     {
-     "title": "[취재] 인디게임 축제 비버롹스 2026, 주목할만한 모바일 게임 5선",
-     "press": "game.donga.com",
-     "publishedAt": "2026-12-21T03:18:00.000Z",
-     "link": "https://game.donga.com/125700/"
+     "title": "조작수사·기소 의혹 규명 위한 특검 출범",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T03:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009356516?sid=102"
     },
     {
-     "title": "술집 대신 보드게임카페… 얇은 지갑 ‘가성비 송년회’",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-21T03:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841513?sid=102"
+     "title": "[종합] 이임성 \"특검 임명, 기존 절차와 다르지 않아\"…재판 관여 우려...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-21T03:30:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221000706"
     }
    ]
   },
   {
-   "keyword": "대학생 탄핵 규탄",
+   "keyword": "역외탈세 46명 세무조사",
    "sources": [
     "daum"
    ],
-   "articles90": 22,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-21T02:05:00.000Z",
+   "articles90": 23,
+   "recent20": 0,
+   "press": 20,
+   "firstArticleAt": "2026-12-21T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“조희대 탄핵, 헌법수호 아닌 다른 목적… 소추권 남용”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-21T03:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841508?sid=102"
-    },
-    {
-     "title": "조희대 탄핵심판 대리인단 구성 완료...대학가 반발 확산 [뉴스나우]",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T03:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449744?sid=102"
-    },
-    {
-     "title": "전국대학 총학, 모레 ‘탄핵 규탄’ 대규모 집회…국회로 행진",
+     "title": "회삿돈 해외 빼돌려 호화 생활…역외탈세자 46명 세무조사",
      "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-21T03:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012317210?sid=101"
+    },
+    {
+     "title": "250억 하와이 저택에 100억 미술품까지…국세청, 역외탈세 46명 정조준",
+     "press": "edaily.co.kr",
      "publishedAt": "2026-12-21T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317206?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/018/0006428625?sid=101"
+    },
+    {
+     "title": "[사례] 하와이 저택 사고 슈퍼카 타고…사주 일가의 역외탈세 천태만상",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-21T03:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396617?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "서강대교 고공 시위",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 39,
+   "recent20": 3,
+   "press": 19,
+   "firstArticleAt": "2026-12-21T02:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"국민명령서 발표\" 현수막 내걸고…서강대교 도로에서 고공시위",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412010?sid=102"
+    },
+    {
+     "title": "고공시위로 서강대교 통행제한‥'생방송 연결' 요구",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T03:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543453?sid=102"
+    },
+    {
+     "title": "서강대교서 고공 시위…왕복 6개 차로 중 4개 차로 통제",
+     "press": "idsn.co.kr",
+     "publishedAt": "2026-12-21T03:20:00.000Z",
+     "link": "https://idsn.co.kr/news/view/1065582824223732"
+    }
+   ]
+  },
+  {
+   "keyword": "청년 소득 계층 이동",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 19,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-21T03:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "충청권 청년 '양질의 일자리' 진입률 수도권과 비슷... 성별 격차는 2배",
+     "press": "chungnamilbo.co.kr",
+     "publishedAt": "2026-12-21T03:30:00.000Z",
+     "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928061"
+    },
+    {
+     "title": "취업 문턱 넘었더니 소득 장벽…저소득 청년 19%는 8년째 제자리",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-21T03:19:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221000641"
+    },
+    {
+     "title": "저소득 청년 5명 중 1명 8년째 제자리…고소득 절반은 8년 유지",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-21T03:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550521?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "국민명령서",
+   "sources": [
+    "google"
+   ],
+   "articles90": 15,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-21T02:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"국민명령서 발표\" 현수막 내걸고…서강대교 도로에서 고공시위",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T03:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412010?sid=102"
+    },
+    {
+     "title": "서강대교 고공 농성…'국민명령서' 발표 요구에 출근길 혼란",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-21T03:24:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16305892"
+    },
+    {
+     "title": "서강대교 남단서 '국민명령서' 고공 시위…도로 통제",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-21T02:50:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221000503"
     }
    ]
   },
@@ -241,10 +274,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-21T02:05:00.000Z",
+   "articles90": 9,
+   "recent20": 0,
+   "press": 9,
+   "firstArticleAt": "2026-12-21T02:12:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -269,46 +302,14 @@
    ]
   },
   {
-   "keyword": "용인 구제역 발생",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-21T02:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[우리 동네 안전 주의보]용인특례시 백암면 돼지농장 구제역 발생…방역...",
-     "press": "nspna.com",
-     "publishedAt": "2026-12-21T03:22:00.000Z",
-     "link": "https://www.nspna.com/news/?mode=view&newsid=841576"
-    },
-    {
-     "title": "용인 백암면 돼지농장서 구제역 발생…11년 만에 재발",
-     "press": "discoverynews.kr",
-     "publishedAt": "2026-12-21T03:02:00.000Z",
-     "link": "https://www.discoverynews.kr/news/articleView.html?idxno=1110409"
-    },
-    {
-     "title": "[2보] 용인 백암면 돼지농장서 11년 만에 구제역…10㎞ 내 213곳 백신",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-21T02:58:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3788312"
-    }
-   ]
-  },
-  {
    "keyword": "피지컬 AI 실증랩 투자",
    "sources": [
     "daum"
    ],
-   "articles90": 9,
+   "articles90": 7,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-21T02:06:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-21T02:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -337,104 +338,110 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 5,
+   "articles90": 7,
+   "recent20": 6,
    "press": 6,
-   "firstArticleAt": "2026-12-21T03:06:00.000Z",
+   "firstArticleAt": "2026-12-21T03:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "노경필 법원행정처장 \"국회의 탄핵 관련 자료제출 요구, 직권남용\"(종합...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T03:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009356523?sid=102"
+    },
+    {
+     "title": "트럼프 행정부, 오바마케어 가입 기간 연장",
+     "press": "koreadaily.com",
+     "publishedAt": "2026-12-21T03:30:00.000Z",
+     "link": "https://www.koreadaily.com/article/20261220192826469"
+    },
     {
      "title": "선정환 서울시의원, 서울시의회 출입상주기자단 선정 ‘2026 행정사무감...",
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-21T03:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003710801?sid=102"
-    },
-    {
-     "title": "[포토] 한준호 행정안전부 장관, 행안위 전체회의 인사말",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-21T03:24:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150218.html"
-    },
-    {
-     "title": "인천시, 소방안전교육 개선부터 수도시설 제도 정비까지 적극행정 우수...",
-     "press": "kmaeil.com",
-     "publishedAt": "2026-12-21T03:24:00.000Z",
-     "link": "https://www.kmaeil.com/news/articleView.html?idxno=662899"
     }
    ]
   },
   {
-   "keyword": "윤주모, 김추월 딸 셰프였다.",
+   "keyword": "대학들 총회",
    "sources": [
-    "signal.bz"
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-21T02:22:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "전국으로 번지는 학생총회‥\"23일 국회로 행진\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T03:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543444?sid=102"
+    },
+    {
+     "title": "“정치인은 사양합니다”… 학생총회 개인피켓 등 금지",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-21T02:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841490?sid=102"
+    },
+    {
+     "title": "2024년 계엄 vs 2026년 탄핵…대학가 학생총회, 이번엔 국회 겨냥",
+     "press": "kyosu.net",
+     "publishedAt": "2026-12-21T02:54:00.000Z",
+     "link": "https://www.kyosu.net/news/articleView.html?idxno=214051"
+    }
+   ]
+  },
+  {
+   "keyword": "고막남친 임영웅 신년 특집 출연",
+   "sources": [
+    "daum"
    ],
    "articles90": 4,
    "recent20": 0,
    "press": 4,
-   "firstArticleAt": "2026-12-21T01:59:00.000Z",
+   "firstArticleAt": "2026-12-21T02:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'윤주모' 윤나라, 어머니는 배우 김추월…동생 윤이나는 '단종' 분장 담...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-21T02:42:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=853880"
+     "title": "새해부터 일낸다…임영웅, 우산으로 얼굴 가리고 극비 녹화→마침내 '고...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-21T02:50:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001412474"
     },
     {
-     "title": "'흑백요리사2' 윤나라, 배우 김추월 딸이었다",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-21T02:16:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006428585"
-    },
-    {
-     "title": "셰프 윤나라 “아버지는 무대 미술 감독, 어머니가 배우 김추월”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-21T01:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574032?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김기연 KT행 트레이드",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T02:45:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[오피셜] '3년 14억 쾅' FA 배정대, 사인 앤드 트레이드로 두산 유니폼 ...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-21T02:53:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/311/0002091604"
-    },
-    {
-     "title": "두산, 사인 앤드 트레이드로 FA 배정대 영입…김기연·천현재 KT행",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-21T02:46:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110460620519"
-    },
-    {
-     "title": "프로야구 두산-KT, 2대1 트레이드…배정대 두산 유니폼 입는다",
+     "title": "임영웅, 새해 첫날 성시경 만난다…'고막남친' 무대 출격",
      "press": "news1.kr",
-     "publishedAt": "2026-12-21T02:45:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/421/0009356361"
+     "publishedAt": "2026-12-21T02:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009356350"
+    },
+    {
+     "title": "임영웅, 1월1일 ‘고막남친’ 출연…특별한 새해 선물",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-21T02:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/021/0002841441"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1055,
+  "flagged": 1057,
   "matched": 483,
   "avgLeadMin": 780,
   "recent": [
+   {
+    "keyword": "김민수 3호골 레인저스 승리",
+    "hitKeyword": "김민수 2경기 연속골",
+    "hitAt": "2026-12-21T12:30:00+09:00",
+    "leadMin": 223
+   },
    {
     "keyword": "국방수권법 연내 처리 무산",
     "hitKeyword": "미 국방수권법 처리 무산",
@@ -488,12 +495,6 @@
     "hitKeyword": "코스피 5200선 돌파",
     "hitAt": "2026-12-21T11:00:00+09:00",
     "leadMin": 52
-   },
-   {
-    "keyword": "비대면 진료 정식 시행",
-    "hitKeyword": "비대면진료 정식 시행",
-    "hitAt": "2026-12-21T10:30:00+09:00",
-    "leadMin": 324
    }
   ]
  }
