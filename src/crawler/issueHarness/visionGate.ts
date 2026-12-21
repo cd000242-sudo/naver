@@ -23,6 +23,13 @@ import { needsOutfit, outfitInstructions } from './outfitEvidence.js';
 
 const LOG = '[IssueVisionGate]';
 export const VISION_BATCH_SIZE = 8;
+const SECTION_SHORTLIST_SIZE = 12;
+
+/** Only use the rest of the existing shortlist when the first match is a weak stand-in. */
+function needsBetterScene(ctx: VisionSubjectContext, survivors: readonly FetchedCandidate[]): boolean {
+  if (!ctx.sceneNeed?.trim() || ctx.subjectType === 'entity' || /썸네일|대표\s*(?:이미지|사진)|표지|thumbnail/i.test(ctx.heading)) return false;
+  return !survivors.some(photo => (photo.relevanceScore ?? 0) >= 70 && (photo.evidenceLevel === 'direct' || photo.evidenceLevel === 'context'));
+}
 
 export interface VisionVerdict {
   composition?: Composition;
@@ -328,15 +335,16 @@ export async function runVisionGate(
 
   for (let i = 0; i < queue.length; ) {
     if (signal?.aborted) return [];
-    // [2026-12-17] Entity subject only: a pass under 70 points does not end the check (the first batch is the broadcast scenes).
-    if (earlyExitAt !== undefined && survivors.length >= earlyExitAt && missingRequiredRoles(survivors, ctx.requiredRoles).length === 0 && !keepsLookingAfterPass(ctx.subjectType, survivors)) break;
+    const filled = earlyExitAt !== undefined && survivors.length >= earlyExitAt
+      && missingRequiredRoles(survivors, ctx.requiredRoles).length === 0 && !keepsLookingAfterPass(ctx.subjectType, survivors);
+    if (filled && (i >= SECTION_SHORTLIST_SIZE || !needsBetterScene(ctx, survivors))) break;
     const remainingBudget = Math.min(budget.maxImages, inspectionCeiling ?? Infinity) - budget.inspected;
     if (remainingBudget <= 0) {
       console.log(`${LOG} 💸 이번 비전 검사 한도 도달 (누적 ${budget.inspected}/${budget.maxImages}장) — 잔여 후보 미검사`);
       break;
     }
     const groupEnd = i < scenes.length ? scenes.length : queue.length;
-    const batch = queue.slice(i, Math.min(i + VISION_BATCH_SIZE, i + remainingBudget, groupEnd));
+    const batch = queue.slice(i, Math.min(i + VISION_BATCH_SIZE, i + remainingBudget, groupEnd, filled ? SECTION_SHORTLIST_SIZE : Infinity));
     i += batch.length;
     budget.inspected += batch.length;
     for (const item of batch) inspectedSceneUrls?.add(normalizeIssueUrl(item.candidate.url));

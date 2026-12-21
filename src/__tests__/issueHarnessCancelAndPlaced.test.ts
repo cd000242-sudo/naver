@@ -47,6 +47,21 @@ beforeEach(() => {
 });
 
 describe('a cancelled collection', () => {
+  it('overlaps only an already connected Instagram feed with the active photo check', async () => {
+    const events:string[]=[];
+    const adapter = {name:'instagram',canPrepareNext:()=>true,search:async (_:string,_max:number,ctx:{heading:string})=>{
+      events.push(ctx.heading);
+      return [];
+    }};
+    await collectIssueImages(payload,{
+      visionRoute:{vendor:'agent-codex',free:true,label:'Codex'} as never,
+      instagramPhotoCapture:true,instagramSourceSession:{get:()=>adapter} as never,
+      scope:{allowedSources:['instagram','naver']},
+      onPhotosPlaced:h=>events.push('placed '+h),
+    });
+    expect(events).toEqual(['골절','근황','placed 골절','복귀','placed 근황','placed 복귀']);
+  });
+
   it('does not start a later login or unprepared scene before the current heading is placed', async () => {
     const events: string[] = [];
     const adapter = (name: string) => ({ name, search: async (_:string, _max:number, ctx:{heading:string}) => {

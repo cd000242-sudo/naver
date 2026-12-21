@@ -1,0 +1,57 @@
+import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { createVisionBudget, runVisionGate } from '../crawler/issueHarness/visionGate.js';
+import type { FetchedCandidate } from '../crawler/issueHarness/candidateFetcher.js';
+
+const judge = vi.hoisted(() => vi.fn());
+vi.mock('../crawler/issueHarness/visionJudges.js', () => ({ judgeImagesWithRoute: judge }));
+vi.mock('../crawler/issueHarness/candidateFetcher.js', () => ({ toVisionJpegBase64: async () => 'AA' }));
+const ctx = {
+  mainSubject: '아이유', subjectType: 'celebrity' as const,
+  heading: '한 차례 미뤘던 앨범이 발매일을 잡았어요', headingBody: '정규 6집의 발매일이 공지됐다.',
+  sceneNeed: '아이유의 공연과 정규 6집 일정 조정을 알린 공지',
+};
+const photos: FetchedCandidate[] = Array.from({length:16}, (_, i) => ({
+  candidate: {url: 'https://photos.example/' + i, sourceName:'naver', query:'앨범 발매일'},
+  width:900, height:600, buffer:Buffer.alloc(0), dhash:BigInt(i),
+}));
+const route = { vendor: 'agent-claude', free: true, label: 'Claude' } as never;
+const answer = (relevanceScore: number, evidenceLevel: string, extra: object = {}) =>
+  JSON.stringify([{ index: 1, relevant:true, clean:true, sectionRelevant:true, isPhoto:true,
+    qualityScore:80, evidenceLevel, relevanceScore, ...extra }]);
+
+beforeEach(() => { judge.mockReset(); });
+describe('section scene verification within the existing shortlist', () => {
+  it.each([[50,'context'], [95,'portrait']] as const)('looks beyond a %i-point %s to find the source announcement', async (score, role) => {
+    judge.mockResolvedValueOnce(answer(score, role))
+      .mockResolvedValueOnce(answer(95, 'direct', {isPhoto:false,isPrimaryMaterial:true}));
+    const result = await runVisionGate(photos, route, createVisionBudget(40), ctx, 1);
+    expect(judge.mock.calls.map(call => call[0].length)).toEqual([8,4]);
+    expect(result.map(item => item.evidenceLevel)).toEqual([role,'direct']);
+  });
+  it('keeps the usable photo if the remaining candidates fail and respects the shared inspection ceiling', async () => {
+    judge.mockResolvedValueOnce(answer(50,'portrait')).mockResolvedValueOnce('[]');
+    const budget = {maxImages:30, inspected:5};
+    const result = await runVisionGate(photos, route, budget, ctx, 1, 15);
+    expect(budget.inspected).toBe(15);
+    expect(result.map(item => item.evidenceLevel)).toEqual(['portrait']);
+  });
+  it('asks for visible original material in the first batch and stops on a strong scene', async () => {
+    judge.mockResolvedValueOnce(answer(80,'context'));
+    await runVisionGate(photos, route, createVisionBudget(), ctx, 1);
+    expect(judge).toHaveBeenCalledOnce();
+    expect(judge.mock.calls[0][1]).toContain('발매일');
+    expect(judge.mock.calls[0][1]).toContain('공식 일정 공지');
+  });
+  it('does not retry a cover just because the subject appears alone', async () => {
+    judge.mockResolvedValueOnce(answer(88,'portrait'));
+    await runVisionGate(photos, route, createVisionBudget(), {...ctx,heading:'대표 이미지'}, 1);
+    expect(judge).toHaveBeenCalledOnce();
+  });
+});
+
+it('does not treat a missing scene label as a reason to stop looking', async()=>{
+  judge.mockResolvedValueOnce(answer(93,'unknown')).mockResolvedValueOnce(answer(96,'direct'));
+  const result=await runVisionGate(photos,route,createVisionBudget(),ctx,1);
+  expect(result.some(item=>item.evidenceLevel==='direct')).toBe(true);
+  expect(judge).toHaveBeenCalledTimes(2);
+});

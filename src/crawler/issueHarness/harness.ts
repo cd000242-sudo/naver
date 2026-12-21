@@ -1,3 +1,5 @@
+import { createPhotoReuse } from './photoReuse.js';
+import { fetchAndValidateCandidate } from './candidateFetcher.js';
 // Collect, verify and rank photos for each heading, widening the search for unfilled slots.
 
 import { runPlanStage } from './planStage.js';
@@ -203,16 +205,20 @@ export async function collectIssueImages(
   const instagramSteps = scopeSteps(instaStep ? [instaStep] : [], options.scope);
   const sceneSearch = createLookahead((index:number) =>
     runTier(sceneSteps, plan.querySets[index], new Set(), options.signal), options.signal);
+  const instagramSearch = createLookahead((index:number) =>
+    runTier(instagramSteps, plan.querySets[index], new Set(), options.signal), options.signal);
+  const loadPhoto = createPhotoReuse(candidate => fetchAndValidateCandidate(candidate));
   const bodyPhotos = prepareBodyPhotos(payload, plan.querySets, options);
   const loadFirstTier = async (index:number, prepareNext:boolean) => {
-    // Instagram uses its own isolated profile. Only start it for the current
+    // Instagram uses an isolated profile. Login can only start for the current
     // heading. The next video capture still waits for this login flow to finish.
     const [scenes, photos, instagram] = await Promise.all([
       sceneSearch.take(index), search.take(index),
-      runTier(instagramSteps, plan.querySets[index], new Set(), options.signal),
+      instagramSearch.take(index),
     ]);
     if (prepareNext && index + 1 < plan.querySets.length && !options.signal?.aborted) {
       search.start(index + 1);
+      if (instagramSteps[0]?.adapter.canPrepareNext?.()) instagramSearch.start(index + 1);
       if (sceneSteps[0]?.adapter.canPrepareNext?.()) sceneSearch.start(index + 1);
     }
     // A slow article source must not hold up the first inspection. Later slots reuse it.
@@ -241,7 +247,7 @@ export async function collectIssueImages(
         visionRoute: options.visionRoute,
         visionBudget, creditedFallbackSink: options.creditedFallbackSink,
         visionInspectionCeiling: headingInspectionCeiling, scenePhotos: options.scenePhotos, inspectedSceneUrls: options.inspectedSceneUrls,
-        phashRegistry,
+        phashRegistry, loadPhoto,
         attemptedUrls,
         sceneTerms: [qs.eventQuery, qs.fandomQuery, plan.programName],
         // 관련성 판정 기준 — 사건 맥락까지 넘겨 "소제목 문구"가 아니라 "무슨 사건인지"로
@@ -305,7 +311,7 @@ export async function collectIssueImages(
       );
     }
   } finally {
-    await Promise.all([search.close(), sceneSearch.close(), bodyPhotos]);
+    await Promise.all([search.close(), sceneSearch.close(), instagramSearch.close(), bodyPhotos]);
     if (!options.youtubeSceneSession) await sceneStep?.adapter.dispose?.();
   }
 

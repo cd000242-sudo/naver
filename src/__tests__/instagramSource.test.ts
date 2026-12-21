@@ -49,6 +49,16 @@ function fake(state: InstagramConnectionState = 'connected', over: Partial<Insta
 }
 
 describe('createInstagramSource', () => {
+  it('only permits background reads of an authenticated feed with remaining posts', async () => {
+    const f = fake();
+    const abort = new AbortController();
+    const src = createInstagramSource({ persons: ['곽시양'], deps: f.deps, signal: abort.signal });
+    expect(src.canPrepareNext?.()).toBe(false);
+    await src.search('곽시양', 1);
+    expect(src.canPrepareNext?.()).toBe(true);
+    abort.abort();
+    expect(src.canPrepareNext?.()).toBe(false);
+  });
   it('shares the same post allowance and used posts across repair rounds without retaining a browser', async () => {
     const f = fake();
     const session = createInstagramSourceSession();
@@ -215,4 +225,17 @@ describe('createInstagramSource', () => {
     expect(await createInstagramSource({ persons: [], deps: f.deps }).search('a', 1)).toEqual([]);
     expect(f.opened()).toBe(0);
   });
+});
+
+it('does not save a post returned after cancellation',async()=>{
+  const f=fake();
+  const abort=new AbortController();
+  vi.mocked(f.browser.fetchPostPhoto).mockImplementationOnce(async()=>{
+    abort.abort();
+    return {buffer:Buffer.from('bytes'),width:800,height:800};
+  });
+  const source=createInstagramSource({persons:['곽시양'],deps:f.deps,signal:abort.signal});
+  expect(await source.search('곽시양',1)).toEqual([]);
+  expect(f.deps.save).not.toHaveBeenCalled();
+  expect(f.closed()).toBe(1);
 });

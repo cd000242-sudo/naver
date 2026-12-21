@@ -6,12 +6,13 @@ export const HOMEFEED_VOICE = [
   '“~라는 점이 저는 눈에 들어왔습니다”처럼 감상을 설명하지 말고 무엇이 의외였는지 바로 쓴다. 소제목은 장면이나 사물을 짧게 짚고 첫 문장은 그다음 이야기로 들어간다. 사진에서 확인할 수 없는 감각이나 경험은 보태지 않는다.',
   '직접 인용이 있으면 그 문단에서는 발언을 한 번만 전한다. 바로 앞에서 같은 발언을 간접 화법으로 먼저 말하지 않는다. 인용 전에는 질문이 나온 배경, 뒤에는 그 말이 바꾼 판단 중 필요한 것 하나만 둔다. 시간·기록·소재는 독자의 궁금증에 필요한 만큼만 쓰고 제품 사양표나 전환용 질문은 뺀다.',
   '처음부터 끝까지 문단의 첫 다섯 어절을 비교한다. 같은 인물 이름과 직함이 이어지면 두 번째 문단은 시점이나 행동으로 시작한다. 인물이 바뀌면 이름을 다시 밝힌다. 도입에서 이미 설명한 사건은 첫 소제목에서 재방송하지 않는다. 발언을 소개하는 빈 문장을 빼고 인용문에 화자를 한 번만 표시한다.',
+  '도입은 가장 큰 차이를 하나만 보여 주고 멈춘다. 바로 아래 소제목과 같은 결론을 미리 말하거나 어떻게 달라질까요 같은 질문을 달지 않는다. 소제목이 누가 무엇을 했는지 밝혔다면 첫 문장은 기간·대상·비율·다른 사례 중 아직 전하지 않은 정보로 시작한다. 소제목과 본문 첫 두 문장에 같은 내용이 세 번 등장하면 근거가 구체적인 한 문장에만 남긴다.',
   '제출 전 마지막 두 문단을 한 문장씩 대조한다. 같은 발언·기록·계획이 두 번 나오면 날짜나 조건이 더 뚜렷한 쪽에만 담고, 남은 새 사실은 그 옆에 붙인다. 인용문 직전과 직후에 같은 말을 풀어 쓰지 않는다. 끝에는 새 정보가 없으면 문단을 추가하지 않는다.',
 ].join('\n');
 
 type Prose = {
   bodyPlain?: string; bodyHtml?: string; introduction?: string; conclusion?: string; content?: string;
-  headings?: ReadonlyArray<{ content?: string; body?: string }>;
+  headings?: ReadonlyArray<{ title?: string; content?: string; body?: string }>;
 };
 
 // Compare only unformatted declarative text. Keep names, negation, dates and quantities intact.
@@ -99,11 +100,70 @@ function html(text?: string) {
   });
 }
 
+type OpeningCut = { old: string };
+
+// A teaser about an already identified collaboration can move entirely to the first section.
+// Require the same work, contributor and action in the title and opening. Never strip speech.
+function duplicateTeaser(line: string, title: string, opening: string): boolean {
+  const item = /^([가-힣]{2,10}) ('[가-힣a-zA-Z ]{2,70}')[은는] ([가-힣 ]{2,24}[과와] 함께) (작곡했|제작했|녹음했|촬영했|발표했|공개했)(?:는데요|어요|습니다|죠|다)\.$/.exec(line);
+  if (!item || !opening.includes(item[1]+' '+item[2]) || !title.includes(item[1])) return false;
+  const heading = title.split(item[3]+' ')[1];
+  const body = opening.split(item[3]+' ')[1];
+  if (!heading || !body || /아니|않았|없었|못했|취소|무산|부인/.test(title+opening)) return false;
+  if (heading.startsWith(item[4]) && body.startsWith(item[4])) return true;
+  return item[4]==='작곡했' && heading.startsWith('만들었') && body.startsWith('곡을 만들었');
+}
+
+function openingCuts(draft:Prose): OpeningCut[] {
+  const sections=draft.headings ?? [];
+  const cuts = sections.flatMap(h=>{
+    const old=h.content || h.body;
+    if (!old || !h.title || old.length>12000 || h.title.length<10) return [];
+    const opening=/^([가-힣 ]{10,90}[다요죠]\.)\s+(\S[\s\S]*)$/.exec(old);
+    if (!opening || key(opening[1])!==key(h.title.replace(/\.$/,'')+'.')) return [];
+    return [{old:opening[1]}];
+  });
+  const intro=draft.introduction;
+  const first=sections[0];
+  if (!intro || intro.length>1600 || !first?.title) return cuts;
+  const lines=intro.trim().split(/(?<=[다요죠]\.)\s+/);
+  if (lines.length<2 || lines.length>5) return cuts;
+  const bridge=lines.at(-1) || '';
+  const transition=/^[가-힣 ]{6,72} 어떻게 (?:달라질까요|이어질까요|다를까요|바뀌었을까요)\?$/.test(bridge);
+  const teaser=lines.at(transition?-2:-1);
+  if (!teaser || teaser===lines[0] || !duplicateTeaser(teaser,first.title,(first.content || first.body || '').split(/\r?\n/)[0])) return cuts;
+  return [...cuts,{old:teaser},...(transition?[{old:bridge}]:[])];
+}
+
+// Skip edits on ambiguous placements or HTML with inline formatting around a target.
+function syncOpeningCuts<T extends Prose>(draft:T):T {
+  const cuts=openingCuts(draft);
+  if (!cuts.length) return draft;
+  const remove = (value:string, old:string):string => {
+    const [prefix,tail,...duplicates]=value.split(old);
+    if (tail===undefined || duplicates.length) return value;
+    if (prefix.endsWith('<p>') && tail.startsWith('</p>')) return prefix.slice(0,-3)+tail.slice(4);
+    if (prefix && !/(?:\n|[다요죠]\. |<p>)$/.test(prefix)) return value;
+    if (!tail && prefix.endsWith('\n')) return prefix.trimEnd();
+    if (prefix.endsWith(' ') && /^\r?\n/.test(tail)) return prefix.slice(0,-1)+tail;
+    if (tail.startsWith(' ')) return prefix+tail.slice(1);
+    if (/^\r?\n/.test(tail)) return prefix+tail.replace(/^(?:\r?\n){1,2}/,'');
+    if ((!tail || tail.startsWith('</p>')) && prefix.endsWith(' ')) return prefix.slice(0,-1)+tail;
+    return value;
+  };
+  // A partially edited summary can leave a dangling question or unmatched markup.
+  const apply=(s?:string)=>typeof s==='string' ? cuts.reduceRight((v,{old})=>remove(v,old),s) : s;
+  if ([draft.bodyPlain,draft.bodyHtml].some(s=>s && cuts.some(({old})=>!s.includes(old) || apply(s)?.includes(old)))) return draft;
+  return {...draft, introduction:apply(draft.introduction),bodyPlain:apply(draft.bodyPlain),bodyHtml:apply(draft.bodyHtml),
+    content:apply(draft.content),headings:draft.headings?.map(h=>({...h,content:apply(h.content),body:apply(h.body)}))};
+}
+
 export function editHomefeedProse<T extends Prose>(draft: T, prompt?: string): T {
   if (userAuthoredPrompt(prompt)) return draft;
+  const revised = syncOpeningCuts(draft);
   return {
-    ...draft, bodyPlain:plain(draft.bodyPlain), bodyHtml:html(draft.bodyHtml),
-    introduction:plain(draft.introduction), conclusion:plain(draft.conclusion), content:plain(draft.content),
-    headings:draft.headings?.map(h=>({...h,content:plain(h.content),body:plain(h.body)})),
+    ...revised, bodyPlain:plain(revised.bodyPlain), bodyHtml:html(revised.bodyHtml),
+    introduction:plain(revised.introduction), conclusion:plain(revised.conclusion), content:plain(revised.content),
+    headings:revised.headings?.map(h=>({...h,content:plain(h.content),body:plain(h.body)})),
   };
 }

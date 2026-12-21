@@ -141,6 +141,7 @@ export function rankDistinctCandidates(items: FetchedCandidate[], preferRecent =
 import { filterByCaptionEvidence, judgeCaptionRelevance } from './captionRelevanceGate.js';
 
 export interface FunnelOptions {
+  loadPhoto?: typeof fetchAndValidateCandidate;
   signal?: AbortSignal;
   scenePhotos?: IssueCandidateImage[];
   inspectedSceneUrls?: Set<string>;
@@ -222,7 +223,7 @@ export async function refineHeadingCandidates(
     attemptedUrls.push(candidate.url);
     options.attemptedUrls?.add(candidate.url);
     fetched++;
-    return fetchAndValidateCandidate(candidate);
+    return (options.loadPhoto ?? fetchAndValidateCandidate)(candidate);
   }, async item => {
     if (!item) return;
     if (options.phashRegistry.panels?.some(panel => sharesPanel(panel, item.panelPrint))

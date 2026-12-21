@@ -144,6 +144,7 @@ export function createInstagramSource(options: InstagramSourceOptions): IssueSou
         used.add(post.code);
         feed.fetched += 1;
         const photo = await browser.fetchPostPhoto(feed.account.handle, post.code).catch(() => null);
+        if (options.signal?.aborted) return null;
         if (!photo) continue;
         const url = await deps.save(photo.buffer, post.code);
         const sourcePublishedAt = normalizeSourcePublishedAt(post.postedAt, deps.now());
@@ -209,5 +210,9 @@ export function createInstagramSource(options: InstagramSourceOptions): IssueSou
     return found;
   }
 
-  return { name: INSTAGRAM_SOURCE, search };
+  // After the initial session check, takeOne only reads a previously verified feed.
+  // A cold or expired profile must never initiate a speculative login.
+  const canPrepareNext = () => usable() && activeSince === null && !!feeds?.some(feed =>
+    feed.fetched < POSTS_PER_PERSON && feed.posts.some(post => !used.has(post.code)));
+  return { name: INSTAGRAM_SOURCE, search, canPrepareNext };
 }

@@ -163,7 +163,7 @@ describe('Content Quality V3 evidence attestation', () => {
         // [2026-09-30] V3 SOURCE_TRUTH 에 주체 귀속·문서 화자 금지 1줄 + 사례 1/2 따름 문장을 단정형으로 교체
         // v2.11.442: homefeed now includes the default voice and repetition review.
         // 홈판 검색 의도 및 작성자 경험 지침 반영. 실측한 프롬프트 묶음 지문.
-        '7359ac1164b27aa85f98f08992cb257d7660fccfd5e2ec021363b7e178acbbec',
+        '6383a65f55f9cbb48150d80701f11716b03e9df0157ed94a2ef2bd504646fbc6',
       outputSchemaSha256:
         'd2a8e746c86950e548e63f5eff7cbe00a9fc1dbf8a057b12ed7a1d36c8b07cd4',
       corpusSha256:
