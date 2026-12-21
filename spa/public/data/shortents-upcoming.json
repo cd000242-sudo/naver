@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T17:14:14.195Z",
+ "builtAt": "2026-12-21T17:24:18.316Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,15 +15,21 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 46,
-   "recent20": 7,
-   "press": 26,
-   "firstArticleAt": "2026-12-21T15:47:00.000Z",
+   "articles90": 41,
+   "recent20": 4,
+   "press": 22,
+   "firstArticleAt": "2026-12-21T15:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "중앙대 이어 부산대도 학생총회 성사...曺 탄핵소추 규탄 결의",
+     "title": "부산대, 고려대·중앙대 이어 조희대 탄핵 규탄안 가결(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T17:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357820?sid=102"
+    },
+    {
+     "title": "부산대도 “탄핵 규탄” 결의안 채택…휴학·졸업생도 현장서 응원",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-21T17:11:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003574279?sid=102"
@@ -33,12 +39,38 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-21T17:09:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012317727?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "중앙대 학생총회 결의안 가결",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 15,
+   "recent20": 2,
+   "press": 13,
+   "firstArticleAt": "2026-12-21T15:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "부산대, 고려대·중앙대 이어 조희대 탄핵 규탄안 가결(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T17:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357820?sid=102"
     },
     {
-     "title": "경북대, 曺탄핵 반대 학생총회 소집 결정",
+     "title": "부산대도 “탄핵 규탄” 결의안 채택…휴학·졸업생도 현장서 응원",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-21T17:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574279?sid=102"
+    },
+    {
+     "title": "중앙대 이어 부산대도 가결…연세대는 총회 개의",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T17:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938603?sid=102"
+     "publishedAt": "2026-12-21T17:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938602?sid=102"
     }
    ]
   },
@@ -48,13 +80,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
    "firstArticleAt": "2026-12-21T16:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "허태정 대전시장, 공공기관 이전부터 미래사업까지 '전방위 총력전'… ...",
+     "press": "tournews21.com",
+     "publishedAt": "2026-12-21T17:22:00.000Z",
+     "link": "https://www.tournews21.com/news/articleView.html?idxno=150945"
+    },
     {
      "title": "\"20% 얇아진 OLED 편광필름\"…효성 신화인터텍, 中 시장 공략 '박차'",
      "press": "apnews.kr",
@@ -66,19 +104,14 @@
      "press": "ajunews.com",
      "publishedAt": "2026-12-21T16:32:00.000Z",
      "link": "https://www.ajunews.com/view/20261221223119475"
-    },
-    {
-     "title": "㈜함일셀레나, 김해시 장학기금 3000만 원 기탁",
-     "press": "gimhaenews.co.kr",
-     "publishedAt": "2026-12-21T16:26:00.000Z",
-     "link": "http://www.gimhaenews.co.kr/news/articleView.html?idxno=54668"
     }
    ]
   },
   {
    "keyword": "최민희 당원권 2년 정지 확정",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 3,
    "recent20": 0,
