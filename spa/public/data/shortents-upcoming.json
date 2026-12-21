@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T14:43:07.081Z",
+ "builtAt": "2026-12-21T14:53:11.233Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "학생총회",
+   "keyword": "중앙대 학생총회 소집",
    "sources": [
-    "google"
+    "signal.bz"
    ],
-   "articles90": 43,
-   "recent20": 18,
+   "articles90": 33,
+   "recent20": 13,
    "press": 27,
-   "firstArticleAt": "2026-12-21T14:10:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-21T13:25:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "중앙대, 13년 만의 학생총회서 대법원장 탄핵 규탄 결의안 가결(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T14:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397956?sid=102"
+     "title": "'이재명 모교' 중앙대도 대법원장 탄핵 규탄 결의",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-21T14:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000564048?sid=102"
     },
     {
-     "title": "중앙대 학생총회서 조희대 탄핵 규탄안 압도적 가결",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-21T14:38:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459422"
+     "title": "‘이 대통령 모교’ 중앙대 학생총회, 대법원장 탄핵소추 규탄 결의안 ...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-21T14:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012317714?sid=102"
     },
     {
-     "title": "13년 만에 열린 '대통령 모교' 중앙대 학생총회…조희대 탄핵소추 규탄...",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-21T14:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983667?sid=102"
+     "title": "이 대통령 모교 중앙대도 '조희대 탄핵 규탄' 가결…찬성 89.9%",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-21T14:48:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369331"
     }
    ]
   },
@@ -47,11 +47,11 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
+   "articles90": 12,
    "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-21T13:15:00.000Z",
-   "exclusive": true,
+   "press": 12,
+   "firstArticleAt": "2026-12-21T13:25:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-21T13:22:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-21T13:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -137,12 +137,44 @@
      "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514863"
     }
    ]
+  },
+  {
+   "keyword": "신한은행 단독 선두 탈환",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T13:46:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'새 얼굴' 델라로사 12점 6리바운드…여자농구 신한은행, 단독 선두",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-21T14:42:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/055/0001412157"
+    },
+    {
+     "title": "'델라로사 데뷔전 12점' 신한은행, 하나은행 72-47 완파…단독 선두 탈환",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-21T14:00:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854071"
+    },
+    {
+     "title": "'25점 차 폭격' 신한은행, 하나은행 72-47 완파... 김지영 더블더블에 단...",
+     "press": "stnsports.co.kr",
+     "publishedAt": "2026-12-21T13:46:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/450/0000156076"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1097,
-  "matched": 474,
+  "flagged": 1096,
+  "matched": 473,
   "avgLeadMin": 762,
   "recent": [
    {
