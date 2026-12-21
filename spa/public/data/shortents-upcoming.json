@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T12:02:04.446Z",
+ "builtAt": "2026-12-21T12:12:07.776Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 46,
-   "recent20": 4,
-   "press": 39,
-   "firstArticleAt": "2026-12-21T10:36:00.000Z",
+   "articles90": 42,
+   "recent20": 2,
+   "press": 36,
+   "firstArticleAt": "2026-12-21T10:43:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "최민희 중징계 확정에 정청래 \"가처분 신청을 낼 것\"",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-21T11:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000526699?sid=100"
+     "title": "최민희 '중징계' 확정, 차기총선 출마 불가…친청계 \"부당·불의\" 격앙",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-21T12:08:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=791459"
+    },
+    {
+     "title": "최민희, '당원권 2년 정지' 확정...민주 후보로 총선 못 나간다",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T12:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450016?sid=100"
     },
     {
      "title": "최민희 당원권 2년 정지 확정…울먹인 정청래 “김민석은 20년”",
      "press": "joongang.co.kr",
      "publishedAt": "2026-12-21T11:47:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/025/0003574188?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "학생총회",
+   "sources": [
+    "google"
+   ],
+   "articles90": 55,
+   "recent20": 28,
+   "press": 31,
+   "firstArticleAt": "2026-12-21T10:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[속보]李 모교 중앙대서도 학생총회 열렸다…정족수 2384명 모여 개의",
+     "press": "donga.com",
+     "publishedAt": "2026-12-21T12:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771409?sid=102"
     },
     {
-     "title": "최민희 '당원권 정지 2년' 확정…친청계 반발",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-21T11:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412138?sid=100"
+     "title": "개의 정족수 채운 중앙대 학생총회",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T12:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512574?sid=102"
+    },
+    {
+     "title": "'李대통령 모교' 중앙대 학생총회 개의…13년만(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T12:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512573?sid=102"
     }
    ]
   },
@@ -47,62 +79,63 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-21T10:34:00.000Z",
+   "articles90": 16,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-21T10:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[데일리안 오늘뉴스 종합] 조희대 탄핵 대리인단 선임에…野 법사위원들...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T11:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168976?sid=100"
+     "title": "서울행정법원도 조희대 탄핵 반대⋯\"사법권 독립 본질 훼손\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-21T12:04:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2663658"
     },
     {
-     "title": "서울행정법원 \"재판 이유로 曺 탄핵소추\"…탄핵 반대",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T11:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938558?sid=102"
+     "title": "법관회의 의장 “조 탄핵에 깊은 우려·유감” 이례적 입장문 낭독",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-21T12:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003490400?sid=102"
     },
     {
-     "title": "서울행정법원 “재판 이유로 한 대법원장 탄핵소추에 반대”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-21T11:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317554?sid=102"
+     "title": "변호사들도 거리서 규탄 집회…전국 법원으로 '탄핵 반발' 확산",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-21T12:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658837?sid=102"
     }
    ]
   },
   {
-   "keyword": "규탄 부산대 학생총회",
+   "keyword": "한국",
    "sources": [
-    "nate"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 10,
-   "recent20": 0,
+   "articles90": 9,
+   "recent20": 8,
    "press": 8,
-   "firstArticleAt": "2026-12-21T10:44:00.000Z",
+   "firstArticleAt": "2026-12-21T11:50:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "'탄핵 규탄' 학생총회 잇따라...이 시각 부산대",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T11:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450008?sid=102"
+     "title": "“남의 집에 살며 연애를?”…中 사로잡은 한국 남녀 ‘집 바꾸기’ 예...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-21T12:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003710987?sid=104"
     },
     {
-     "title": "'부마항쟁' 부산대, '2·28' TK보다 앞서 학생총회…다시 깨어나는 영남...",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-21T11:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001047116?sid=102"
+     "title": "'8강에 7명' 한국 바둑, 세계기선전 2년 연속 우승 청신호...중국은 딩하...",
+     "press": "maniareport.com",
+     "publishedAt": "2026-12-21T12:06:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/425/0000216298"
     },
     {
-     "title": "중앙대 학생총회 재석 1802명…2년 전 계엄 총회 규모 넘어서",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T11:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397871?sid=102"
+     "title": "경희대·시립대·한국외대 총학, 내일 연합 시국대회…“탄핵 반대 95%”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-21T12:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012317559?sid=102"
     }
    ]
   },
@@ -137,46 +170,32 @@
      "link": "https://www.ajunews.com/view/20261221192718360"
     }
    ]
-  },
-  {
-   "keyword": "사랑하는 아이들에 가희",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T10:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "가희, 댄스 학원 2년 만에 문 닫는다 \"내부 사정..죄송한 마음뿐\"[스타이...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-21T11:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003496866"
-    },
-    {
-     "title": "가희, 댄스학원 2년만에 문 닫는다 \"내부 사정..사랑하는 아이들에게 죄...",
-     "press": "spotvnews.co.kr",
-     "publishedAt": "2026-12-21T10:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/477/0000644626"
-    },
-    {
-     "title": "“사랑하는 아이들에 미안”…애프터스쿨 출신 가희, 연말에 결국 슬픈...",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-21T10:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003816225"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1091,
-  "matched": 477,
-  "avgLeadMin": 801,
+  "flagged": 1090,
+  "matched": 480,
+  "avgLeadMin": 798,
   "recent": [
+   {
+    "keyword": "1기 신도시 특별정비구역",
+    "hitKeyword": "1기 신도시 재건축 확대",
+    "hitAt": "2026-12-21T21:00:00+09:00",
+    "leadMin": 381
+   },
+   {
+    "keyword": "1기 신도시 재건축 확대",
+    "hitKeyword": "1기 신도시 재건축 확대",
+    "hitAt": "2026-12-21T21:00:00+09:00",
+    "leadMin": 371
+   },
+   {
+    "keyword": "내년 1기 신도시 9.9만구역 지정",
+    "hitKeyword": "1기 신도시 재건축 확대",
+    "hitAt": "2026-12-21T21:00:00+09:00",
+    "leadMin": 351
+   },
    {
     "keyword": "서강대교 고공시위 종료",
     "hitKeyword": "서강대교 고공 농성",
@@ -218,24 +237,6 @@
     "hitKeyword": "핑계고 시상식 수상",
     "hitAt": "2026-12-21T20:00:00+09:00",
     "leadMin": 69
-   },
-   {
-    "keyword": "주식",
-    "hitKeyword": "AI 주식 투자 손실",
-    "hitAt": "2026-12-21T19:30:00+09:00",
-    "leadMin": 1763
-   },
-   {
-    "keyword": "피지컬 AI 실증랩 투자",
-    "hitKeyword": "AI 주식 투자 손실",
-    "hitAt": "2026-12-21T19:30:00+09:00",
-    "leadMin": 422
-   },
-   {
-    "keyword": "홍원식, 징역 5년",
-    "hitKeyword": "홍원식 2심 법정구속",
-    "hitAt": "2026-12-21T19:30:00+09:00",
-    "leadMin": 99
    }
   ]
  }
