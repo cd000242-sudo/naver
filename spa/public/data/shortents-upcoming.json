@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T20:55:41.909Z",
+ "builtAt": "2026-12-21T21:05:45.807Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,144 +8,167 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 29,
  "candidates": [
+  {
+   "keyword": "대법원장 규탄 결의안",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 8,
+   "firstArticleAt": "2026-12-21T19:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[르포]눈발 속 2800명 모인 중앙대…13년 만의 학생총회서 탄핵 규탄",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-21T21:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004695240?sid=102"
+    },
+    {
+     "title": "귀국하자마자 맞닥뜨린 '탄핵 역풍'…李, 대법원장 탄핵에 언제까지 침...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-21T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003168993?sid=100"
+    },
+    {
+     "title": "중앙대 안성캠도 曺 탄핵 규탄 결의…97.2% 탄핵 반대",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-21T20:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841633?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "대한민국",
+   "sources": [
+    "google"
+   ],
+   "articles90": 6,
+   "recent20": 6,
+   "press": 6,
+   "firstArticleAt": "2026-12-21T21:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "37만 유튜버 토깽이 아줌마 “대한민국 아줌마의 삶은 아름다워요”",
+     "press": "bravo.etoday.co.kr",
+     "publishedAt": "2026-12-21T21:02:00.000Z",
+     "link": "https://bravo.etoday.co.kr/view/atc_view/20614"
+    },
+    {
+     "title": "대한민국 인재상 시상식…국무총리상에 서울과학고 김민재 군",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512735?sid=102"
+    },
+    {
+     "title": "서울과고 김민재 학생 총리상…'2026 대한민국 인재상' 100명 선정",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T21:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357879?sid=102"
+    }
+   ]
+  },
   {
    "keyword": "시장",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-21T20:01:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "PDRN 크림 생산액 2년 새 '4억→210억'…10년 독점 시장에 후발주자 9곳...",
-     "press": "apsk.co.kr",
-     "publishedAt": "2026-12-21T20:50:00.000Z",
-     "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541399"
-    },
-    {
-     "title": "美 웨이모부터 中 바이두까지…K타이어, '새 먹거리' 로보택시 시장 공...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T20:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014398103?sid=101"
-    },
-    {
-     "title": "추경호 대구시장 “돔구장 유치 마지막까지 총력 다해야”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-21T20:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002740051?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "최민희 확정에 중징계",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T19:30:00.000Z",
+   "articles90": 6,
+   "recent20": 6,
+   "press": 5,
+   "firstArticleAt": "2026-12-21T21:01:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "민주당, 최민희 중징계 확정… 친청계 “정치적 사형선고” 반발",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-21T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003711011?sid=100"
+     "title": "자본시장 선진화에 임기는 없다 [취재진담]",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-21T21:02:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612210024?mtm_campaign=naver"
     },
     {
-     "title": "최민희 중징계 확정에 친청 반발…민주당 내홍 재점화",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-21T20:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222628?sid=100"
+     "title": "\"AI 비서에 지갑은 못 맡겨\"…에이전트 시장 확대 '장벽'",
+     "press": "news.mtn.co.kr",
+     "publishedAt": "2026-12-21T21:02:00.000Z",
+     "link": "https://news.mtn.co.kr/article/2026122111472198137"
     },
     {
-     "title": "최민희 재심서도 ‘당원권 정지 2년’… 친명-친청 계파 갈등 확전",
-     "press": "donga.com",
-     "publishedAt": "2026-12-21T19:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771469?sid=100"
+     "title": "마운자로 유통시장 가격 무너진다 \"수익성 악화 자초\"",
+     "press": "bosa.co.kr",
+     "publishedAt": "2026-12-21T21:02:00.000Z",
+     "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018901"
     }
    ]
   },
   {
-   "keyword": "대법원장 탄핵 규탄안",
+   "keyword": "허경환 결혼·임신 발표",
    "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 4,
    "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T19:46:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-21T20:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "연세대서 밤샘 학생총회...중앙대 '탄핵 규탄' 결의",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T20:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450111?sid=102"
+     "title": "“결혼준비 중 2세 생겨” 허경환→양준모♥양지원, 요즘 세상에 혼전임...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-21T21:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005655947"
     },
     {
-     "title": "김포·부산서 집회…울산지법 판사회의[초유의 대법원장 탄핵]",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-21T20:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622681?sid=102"
+     "title": "“결혼하면 하차해야” 허경환 '미우새' 하차 촉각",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-21T20:58:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612220009"
     },
     {
-     "title": "‘대통령 모교’ 중앙대 “탄핵 규탄” 2800명 모였다",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-21T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003711004?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "진성 2세 포기 이유",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T19:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'49세 결혼' 진성, 불우한 가정사 '2세 포기'…\"능력도 안 되는데 왜 낳...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-21T20:09:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000789945"
-    },
-    {
-     "title": "박군, 아내 한영에 \"여보, 그만두자\"...결국 시험관 포기",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-21T20:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005458495"
-    },
-    {
-     "title": "'남겨서 뭐하게' 진성, 49세 결혼 뒤 2세 포기한 사연…\"불우한 가정환...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-21T19:58:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854108"
+     "title": "'예비 아빠' 허경환, 이때부터 '육아' 생각했나…득남 앞둔 남창희에 \"고...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-21T20:20:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002091903"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1101,
-  "matched": 462,
-  "avgLeadMin": 730,
+  "flagged": 1102,
+  "matched": 466,
+  "avgLeadMin": 745,
   "recent": [
+   {
+    "keyword": "삼성 15% 요구는 가짜뉴스",
+    "hitKeyword": "현대차 주가 15% 급등",
+    "hitAt": "2026-12-22T06:00:00+09:00",
+    "leadMin": 7525
+   },
+   {
+    "keyword": "한은 노조 집회",
+    "hitKeyword": "한은 이전 반대 집회",
+    "hitAt": "2026-12-22T06:00:00+09:00",
+    "leadMin": 951
+   },
+   {
+    "keyword": "오세훈 한국은행 이전 반대",
+    "hitKeyword": "한은 이전 반대 집회",
+    "hitAt": "2026-12-22T06:00:00+09:00",
+    "leadMin": 891
+   },
+   {
+    "keyword": "동지",
+    "hitKeyword": "동지팥죽 조리법",
+    "hitAt": "2026-12-22T06:00:00+09:00",
+    "leadMin": 770
+   },
    {
     "keyword": "팬덤",
     "hitKeyword": "KBS 팬덤 첫 방송",
@@ -181,30 +204,6 @@
     "hitKeyword": "박군 한영 시험관 중단",
     "hitAt": "2026-12-21T23:30:00+09:00",
     "leadMin": 7
-   },
-   {
-    "keyword": "신한은행 단독 선두 탈환",
-    "hitKeyword": "신한은행 하나은행 완파",
-    "hitAt": "2026-12-21T23:00:00+09:00",
-    "leadMin": 17
-   },
-   {
-    "keyword": "배당",
-    "hitKeyword": "삼성전자 배당 전망",
-    "hitAt": "2026-12-21T22:30:00+09:00",
-    "leadMin": 903
-   },
-   {
-    "keyword": "부산 kcc 대 창원 lg",
-    "hitKeyword": "LG KCC 꺾고 5연승",
-    "hitAt": "2026-12-21T22:30:00+09:00",
-    "leadMin": 28
-   },
-   {
-    "keyword": "현대차 주가",
-    "hitKeyword": "현대차 급등 코스피 상승",
-    "hitAt": "2026-12-21T22:00:00+09:00",
-    "leadMin": 411
    }
   ]
  }
