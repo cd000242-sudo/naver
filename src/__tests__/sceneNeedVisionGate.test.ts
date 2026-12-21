@@ -162,9 +162,22 @@ describe('picture check with the needed scene', () => {
   });
 });
 describe('a named player on the cover',()=>{
+  it('does not use off-duty portraits, receptions or a coach alone as the player cover',async()=>{
+    const sport={mainSubject:'손흥민',originalTopic:'손흥민',programName:'아시안컵',heading:'대표 사진'};
+    const data=JSON.parse(verdicts(['portrait','context','direct','context','direct'])).map((x:any,i:number)=>({...x,coverSubject:i!==2,sportScene:['offDuty','other','press','training','match'][i],watermark:i===1}));
+    mocks.judge.mockResolvedValue(JSON.stringify(data));
+    const fallback=vi.fn();
+    const cover=await runVisionGate(items(5) as never,route,createVisionBudget(),sport,2,5,fallback);
+    expect(cover.map(x=>x.candidate.url)).toEqual(['https://img.example.com/3.jpg','https://img.example.com/4.jpg']);
+    expect(fallback).not.toHaveBeenCalled();
+    expect(promptOf(0)).toContain('sportScene');
+    const body=await runVisionGate(items(3) as never,route,createVisionBudget(),{...sport,heading:'주장 완장'},1,3,fallback);
+    expect(body.map(x=>x.candidate.url)).toEqual(['https://img.example.com/2.jpg']);
+    expect(fallback).not.toHaveBeenCalled();
+  });
   it('requires the named subject on the cover, keeping the coach for an interview section',async()=>{
     const sport={mainSubject:'손흥민',originalTopic:'손흥민',contextSummary:'대표팀 감독의 주장 완장 관련 기자회견',heading:'🖼️ 썸네일'};
-    const data=JSON.parse(verdicts(['direct','direct','context'])).map((x:any,i:number)=>({...x,coverSubject:i===2,soloSubject:true,watermark:i===1}));
+    const data=JSON.parse(verdicts(['direct','direct','context'])).map((x:any,i:number)=>({...x,coverSubject:i===2,sportScene:"match",soloSubject:true,watermark:i===1}));
     mocks.judge.mockResolvedValue(JSON.stringify(data));
     const fallback=vi.fn();
     const cover=await runVisionGate(items(3) as never,route,createVisionBudget(),sport,1,3,fallback);

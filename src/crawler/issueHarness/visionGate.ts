@@ -111,12 +111,18 @@ ${section ? '  본문이 직접 다루는 상대 출연자 역시 같은 근거�
 }
 
 // Name-only player searches often return an interview with the coach. Keep it for the body.
-function playerCover(ctx: VisionSubjectContext): boolean {
+function sportsArticle(ctx: VisionSubjectContext): boolean {
   const name = ctx.mainSubject.trim();
   return ctx.subjectType !== 'private' && /^[가-힣]{2,5}$/.test(name) && ctx.originalTopic?.trim() === name
-    && /썸네일|대표\s*(?:이미지|사진)|표지|thumbnail/i.test(ctx.heading)
+    && !/화보|공항패션|열애|광고 촬영|일상 공개|예능 출연/.test(ctx.contextSummary || '')
     && /대표팀|아시안컵|월드컵|주장 완장|A매치|선발 출전|프로야구|득점왕|득점 기록|홈런|골키퍼|투수|타자|축구선수|농구선수/.test([ctx.programName,ctx.contextSummary,ctx.sceneNeed].join(' '));
 }
+
+function playerCover(ctx: VisionSubjectContext): boolean {
+  return sportsArticle(ctx) && /썸네일|대표\s*(?:이미지|사진)|표지|thumbnail/i.test(ctx.heading);
+}
+
+const SPORT_SCENE = '스포츠 기사다. 통과 및 출처 표시 후보에는 사진에 실제로 보이는 장면 sportScene을 한 가지 적는다. match(경기·경기장), training(훈련), kit(선수 유니폼 차림), press(공식 회견·인터뷰), other(나머지). 출처 제목만 보지 않는다. 주제와 맞지 않는 자막, 사적인 일상·광고·숙박·연회장·회식은 other로 분류하고 제외한다. 해당 선수의 경기·훈련·유니폼 컷을 대표로 우선한다. 본문은 해당 발언자가 나온 회견도 가능하다.';
 
 function buildVisionPrompt(ctx: VisionSubjectContext, broadcastScene = false, references: string[] = [], outfit = false): string {
   const body = String(ctx.headingBody || '').replace(/\s+/g, ' ').trim().slice(0, 800);
@@ -181,7 +187,8 @@ ${visionSceneNeedBlock(ctx.sceneNeed)}각 이미지에 대해 판정:
 - soloSubject: 주체가 혼자 담겼거나 명백한 주인공인가. 여러 인물이 나란히 배치된
   콜라주·단체사진이면 false (탈락 사유는 아니고 순위만 뒤로 밀림)
 
-${broadcastScene ? BROADCAST_SCENE_RULE : ''}${outfit ? outfitInstructions(ctx.heading) : ''}${playerCover(ctx) ? '선수 이름으로 찾은 대표 사진이다. 모든 통과·출처 표시 후보에 coverSubject를 작성한다. 핵심 주체 본인이 사진의 주인공으로 보이고 출처·자막·유니폼 등 맥락으로 뒷받침될 때만 true다. 얼굴만 보고 판단하지 않는다. 감독이나 동료가 주체를 언급하기만 하는 장면, 주체가 작은 단체 컷은 false다. 본인의 경기·훈련 장면이나 인물 사진은 주제와 맞으면 허용한다.' : ''}
+${broadcastScene ? BROADCAST_SCENE_RULE : ''}${outfit ? outfitInstructions(ctx.heading) : ''}${sportsArticle(ctx) ? SPORT_SCENE : ''}
+${playerCover(ctx) ? '선수 이름으로 찾은 대표 사진이다. 모든 통과·출처 표시 후보에 coverSubject를 작성한다. 핵심 주체 본인이 사진의 주인공으로 보이고 출처·자막·유니폼 등 맥락으로 뒷받침될 때만 true다. 얼굴만 보고 판단하지 않는다. 감독이나 동료가 주체를 언급하기만 하는 장면, 주체가 작은 단체 컷은 false다. 본인의 경기·훈련·유니폼·공식 인터뷰가 직접 보이는 컷만 쓴다.' : ''}
 clean = relevant와 sectionRelevant가 true이고, isPhoto 또는 isPrimaryMaterial이 true이며,
 ${broadcastScene ? 'lowQuality가 아니오' : 'watermark·textOverlay·lowQuality가 모두 아니오'}일 때만 true.
 reason에는 false인 이유를 짧게 쓰세요 (예: "무관-고양이", "자막", "워터마크").
@@ -189,11 +196,11 @@ reason에는 false인 이유를 짧게 쓰세요 (예: "무관-고양이", "자�
 통과 사진과 워터마크·자막만 문제인 출처 표시 후보는 모든 필드(watermark, textOverlay, lowQuality 포함)를 작성하세요. 항목이나 사진 순번을 빼지 마세요.
 
 응답은 JSON 배열만 출력 (이미지 순서대로, 설명 금지):
-[{"index":1,"relevant":true,"sectionRelevant":true,"relevanceScore":95,"qualityScore":85,"isPhoto":true,"isPrimaryMaterial":false,"clean":true,"watermark":false,"textOverlay":false,"lowQuality":false,"soloSubject":true,${playerCover(ctx) ? '"coverSubject":true,' : ''}${outfit ? '"outfitMatch":true,"verifiedRoles":["portrait"]' : '"verifiedRoles":["recording"]'},"evidenceLevel":"direct","reason":""},{"index":2,"relevant":false,"reason":"무관한 화보"}]`;
+[{"index":1,"relevant":true,"sectionRelevant":true,"relevanceScore":95,"qualityScore":85,"isPhoto":true,"isPrimaryMaterial":false,"clean":true,"watermark":false,"textOverlay":false,"lowQuality":false,"soloSubject":true,${sportsArticle(ctx) ? '"sportScene":"match",' : ''}${playerCover(ctx) ? '"coverSubject":true,' : ''}${outfit ? '"outfitMatch":true,"verifiedRoles":["portrait"]' : '"verifiedRoles":["recording"]'},"evidenceLevel":"direct","reason":""},{"index":2,"relevant":false,"reason":"무관한 화보"}]`;
 }
 
 /** Exported for unit tests — fail-closed verdict parsing. */
-export function parseVerdicts(text: string, count: number, options: { requireSectionMatch?: boolean; requireScores?: boolean; allowPrimaryMaterial?: boolean; allowBroadcastOverlay?: boolean; requireOutfit?: boolean; requirePlayer?: boolean } = {}): VisionVerdict[] {
+export function parseVerdicts(text: string, count: number, options: { requireSectionMatch?: boolean; requireScores?: boolean; allowPrimaryMaterial?: boolean; allowBroadcastOverlay?: boolean; requireOutfit?: boolean; requirePlayer?: boolean; requireSportsScene?: boolean } = {}): VisionVerdict[] {
   const fallback: VisionVerdict[] = Array.from({ length: count }, () => ({
     clean: false,
     reason: 'parse-failed',
@@ -221,6 +228,9 @@ export function parseVerdicts(text: string, count: number, options: { requireSec
       const cleanFlags = match.clean === true;
       const verifiedRoles = parseEditorialRoles(match.verifiedRoles);
       const evidenceLevel = match.verifiedRoles !== undefined && !verifiedRoles ? undefined : parseEditorialEvidence(match.evidenceLevel);
+      if (options.requireSportsScene && (!isPhoto || !['match','training','kit','press'].includes(match.sportScene as string))) {
+        return { clean: false, reason: '스포츠 장면 미확인' };
+      }
       if (options.requirePlayer && (!isPhoto || match.coverSubject !== true)) {
         return { clean: false, reason: '대표 사진의 주인공 미확인' };
       }
@@ -273,7 +283,7 @@ async function judgeBatch(
   });
   const requireOutfit = needsOutfit(ctx.originalTopic || '', [ctx.sceneNeed, ctx.contextSummary, ctx.heading, ctx.headingBody].join(' '));
   const text = await judgeImagesWithRoute(images, buildVisionPrompt(ctx, scene, references, requireOutfit), route);
-  return parseVerdicts(text.trim(), batch.length, { requireSectionMatch: true, requireScores: true, allowPrimaryMaterial: Boolean(ctx.headingBody?.trim()), allowBroadcastOverlay: scene, requireOutfit, requirePlayer: playerCover(ctx) });
+  return parseVerdicts(text.trim(), batch.length, { requireSectionMatch: true, requireScores: true, allowPrimaryMaterial: Boolean(ctx.headingBody?.trim()), allowBroadcastOverlay: scene, requireOutfit, requirePlayer: playerCover(ctx), requireSportsScene: sportsArticle(ctx) });
 }
 
 /**
