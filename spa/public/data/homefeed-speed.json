@@ -1,45 +1,43 @@
 {
  "schemaVersion": "homefeed-speed-v1",
- "publishedAt": "2026-12-20T21:03:43.714Z",
- "snapshotAt": "2026-12-20T21:03:29.245Z",
- "computedAt": "2026-12-20T21:03:43.714Z",
+ "publishedAt": "2026-12-21T00:22:45.110Z",
+ "snapshotAt": "2026-12-21T00:22:31.471Z",
+ "computedAt": "2026-12-21T00:22:45.110Z",
  "resolutionMinutes": 15,
  "speedScoreboard": {
   "windowDays": 7,
   "measuredDays": 0,
   "ready": false,
-  "total": 257,
+  "total": 256,
   "ahead": 0,
   "behind": 0,
-  "unmeasured": 257,
+  "unmeasured": 256,
   "unmeasuredReasons": {
-   "censored": 257
+   "censored": 256
   },
   "resolutionMinutes": 15,
-  "computedAt": "2026-12-20T21:03:43.714Z"
+  "computedAt": "2026-12-21T00:22:45.110Z"
  },
  "stories": [
   {
-   "id": "d30312986bbf",
-   "keyword": "한수원 개인정보 유출",
-   "category": "unknown",
+   "id": "ccfe96797918",
+   "keyword": "김국희 제인킴 연기",
+   "category": "incident",
    "newsBuckets": {
-    "endAt": "2026-12-20T21:03:29.245Z",
+    "endAt": "2026-12-21T00:22:31.471Z",
     "bucketMinutes": 30,
     "counts": [
-     8,
-     1,
-     2,
-     10,
-     5,
-     3,
-     1,
      0,
-     3,
      0,
-     1,
      0,
-     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
      0,
      0,
      0,
@@ -49,28 +47,30 @@
      0,
      1,
      0,
+     0,
      1,
+     0,
      0
     ],
-    "counted": 37,
+    "counted": 2,
     "undated": 0,
-    "outOfRange": 26
+    "outOfRange": 11
    },
    "lead": {
     "status": "unmeasured",
     "minutes": null,
     "reason": "censored",
     "resolutionMinutes": 15,
-    "firstSeenAt": "2026-12-20T13:14:59.534Z",
+    "firstSeenAt": "2026-12-21T00:22:31.471Z",
     "firstNewsAt": null
    }
   },
   {
-   "id": "cdc98bf22986",
-   "keyword": "미 상원 반도체 수출통제법 통과",
-   "category": "tech",
+   "id": "7f85576731f8",
+   "keyword": "리센느 장기 휴방 발표",
+   "category": "unknown",
    "newsBuckets": {
-    "endAt": "2026-12-20T21:03:29.245Z",
+    "endAt": "2026-12-21T00:22:31.471Z",
     "bucketMinutes": 30,
     "counts": [
      0,
@@ -78,6 +78,7 @@
      0,
      0,
      0,
+     1,
      0,
      0,
      0,
@@ -89,16 +90,15 @@
      0,
      0,
      0,
+     1,
      0,
-     0,
-     0,
-     0,
+     1,
      2,
      2,
-     3,
-     3
+     0,
+     0
     ],
-    "counted": 10,
+    "counted": 7,
     "undated": 0,
     "outOfRange": 0
    },
@@ -107,29 +107,18 @@
     "minutes": null,
     "reason": "censored",
     "resolutionMinutes": 15,
-    "firstSeenAt": "2026-12-20T21:03:29.245Z",
+    "firstSeenAt": "2026-12-21T00:22:31.471Z",
     "firstNewsAt": null
    }
   },
   {
-   "id": "4e795bfbd747",
-   "keyword": "신의 구슬",
-   "category": "incident",
+   "id": "e3d8a02b6a81",
+   "keyword": "내년 1분기 전기요금 동결",
+   "category": "money",
    "newsBuckets": {
-    "endAt": "2026-12-20T21:03:29.245Z",
+    "endAt": "2026-12-21T00:22:31.471Z",
     "bucketMinutes": 30,
     "counts": [
-     2,
-     0,
-     0,
-     1,
-     0,
-     0,
-     0,
-     1,
-     2,
-     0,
-     1,
      0,
      0,
      0,
@@ -142,27 +131,38 @@
      0,
      0,
      0,
-     0
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     19,
+     23,
+     13
     ],
-    "counted": 7,
+    "counted": 55,
     "undated": 0,
-    "outOfRange": 53
+    "outOfRange": 3
    },
    "lead": {
     "status": "unmeasured",
     "minutes": null,
     "reason": "censored",
     "resolutionMinutes": 15,
-    "firstSeenAt": "2026-12-20T21:03:29.245Z",
+    "firstSeenAt": "2026-12-21T00:22:31.471Z",
     "firstNewsAt": null
    }
   },
   {
-   "id": "23fd9e49e4e9",
-   "keyword": "프리미어리그 순위",
-   "category": "sports",
+   "id": "fa8378bf4418",
+   "keyword": "klasemen deportivo vs real madrid",
+   "category": "unknown",
    "newsBuckets": {
-    "endAt": "2026-12-20T21:03:29.245Z",
+    "endAt": "2026-12-21T00:22:31.471Z",
     "bucketMinutes": 30,
     "counts": [
      0,
@@ -192,23 +192,23 @@
     ],
     "counted": 0,
     "undated": 0,
-    "outOfRange": 1
+    "outOfRange": 0
    },
    "lead": {
     "status": "unmeasured",
     "minutes": null,
     "reason": "censored",
     "resolutionMinutes": 15,
-    "firstSeenAt": "2026-12-20T21:03:29.245Z",
+    "firstSeenAt": "2026-12-21T00:22:31.471Z",
     "firstNewsAt": null
    }
   },
   {
-   "id": "664b74c70e79",
-   "keyword": "배우 하윤경",
+   "id": "6c3f6df190af",
+   "keyword": "미운 우리 새끼 스테파니",
    "category": "entertainment",
    "newsBuckets": {
-    "endAt": "2026-12-20T21:03:29.245Z",
+    "endAt": "2026-12-21T00:22:31.471Z",
     "bucketMinutes": 30,
     "counts": [
      0,
@@ -234,27 +234,27 @@
      0,
      0,
      0,
-     0
+     1
     ],
-    "counted": 0,
+    "counted": 1,
     "undated": 0,
-    "outOfRange": 1
+    "outOfRange": 0
    },
    "lead": {
     "status": "unmeasured",
     "minutes": null,
     "reason": "censored",
     "resolutionMinutes": 15,
-    "firstSeenAt": "2026-12-20T17:51:37.949Z",
+    "firstSeenAt": "2026-12-21T00:22:31.471Z",
     "firstNewsAt": null
    }
   },
   {
-   "id": "65cf65ccf02b",
-   "keyword": "데포르티보 대 레알 마드리드",
-   "category": "unknown",
+   "id": "9cd6448597b6",
+   "keyword": "인사하는 이재명 대통령",
+   "category": "policy",
    "newsBuckets": {
-    "endAt": "2026-12-20T21:03:29.245Z",
+    "endAt": "2026-12-21T00:22:31.471Z",
     "bucketMinutes": 30,
     "counts": [
      0,
@@ -277,76 +277,30 @@
      0,
      0,
      0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "counted": 0,
-    "undated": 0,
-    "outOfRange": 13
-   },
-   "lead": {
-    "status": "unmeasured",
-    "minutes": null,
-    "reason": "censored",
-    "resolutionMinutes": 15,
-    "firstSeenAt": "2026-12-20T21:03:29.245Z",
-    "firstNewsAt": null
-   }
-  },
-  {
-   "id": "fcd0c696be3f",
-   "keyword": "스테파니, 23살 연상 남친과 재회",
-   "category": "sports",
-   "newsBuckets": {
-    "endAt": "2026-12-20T21:03:29.245Z",
-    "bucketMinutes": 30,
-    "counts": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
+     7,
+     1,
      2,
-     3,
-     3,
-     1,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1,
-     0
+     4
     ],
-    "counted": 10,
+    "counted": 14,
     "undated": 0,
-    "outOfRange": 17
+    "outOfRange": 0
    },
    "lead": {
     "status": "unmeasured",
     "minutes": null,
     "reason": "censored",
     "resolutionMinutes": 15,
-    "firstSeenAt": "2026-12-20T17:51:37.949Z",
+    "firstSeenAt": "2026-12-21T00:22:31.471Z",
     "firstNewsAt": null
    }
   },
   {
-   "id": "c9078fa35419",
-   "keyword": "샬케 대 묀헨글라트바흐",
+   "id": "f6ef8232deff",
+   "keyword": "영주시장",
    "category": "unknown",
    "newsBuckets": {
-    "endAt": "2026-12-20T21:03:29.245Z",
+    "endAt": "2026-12-21T00:22:31.471Z",
     "bucketMinutes": 30,
     "counts": [
      0,
@@ -383,78 +337,29 @@
     "minutes": null,
     "reason": "censored",
     "resolutionMinutes": 15,
-    "firstSeenAt": "2026-12-20T21:03:29.245Z",
+    "firstSeenAt": "2026-12-21T00:22:31.471Z",
     "firstNewsAt": null
    }
   },
   {
-   "id": "9f561b94e3e9",
-   "keyword": "김윤식 팬미팅 팬들 난투극",
+   "id": "4e795bfbd747",
+   "keyword": "신의 구슬",
    "category": "entertainment",
    "newsBuckets": {
-    "endAt": "2026-12-20T21:03:29.245Z",
+    "endAt": "2026-12-21T00:22:31.471Z",
     "bucketMinutes": 30,
     "counts": [
      0,
+     2,
      1,
      0,
      1,
      0,
-     2,
-     0,
-     1,
      0,
      0,
      0,
      0,
      0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     1
-    ],
-    "counted": 6,
-    "undated": 0,
-    "outOfRange": 36
-   },
-   "lead": {
-    "status": "unmeasured",
-    "minutes": null,
-    "reason": "censored",
-    "resolutionMinutes": 15,
-    "firstSeenAt": "2026-12-20T17:51:37.949Z",
-    "firstNewsAt": null
-   }
-  },
-  {
-   "id": "57414a923005",
-   "keyword": "총학 공동행동 23일",
-   "category": "policy",
-   "newsBuckets": {
-    "endAt": "2026-12-20T21:03:29.245Z",
-    "bucketMinutes": 30,
-    "counts": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     6,
-     12,
-     2,
-     2,
-     0,
-     2,
      0,
      0,
      0,
@@ -464,11 +369,14 @@
      0,
      1,
      0,
+     0,
+     2,
+     4,
      0
     ],
-    "counted": 25,
+    "counted": 11,
     "undated": 0,
-    "outOfRange": 3
+    "outOfRange": 49
    },
    "lead": {
     "status": "unmeasured",
@@ -480,11 +388,11 @@
    }
   },
   {
-   "id": "931248747958",
-   "keyword": "심은경 핑계고 시상식",
-   "category": "entertainment",
+   "id": "1c5417f6c1f3",
+   "keyword": "어벤져스 둠스데이 첫 주말 277만 돌파",
+   "category": "unknown",
    "newsBuckets": {
-    "endAt": "2026-12-20T21:03:29.245Z",
+    "endAt": "2026-12-21T00:22:31.471Z",
     "bucketMinutes": 30,
     "counts": [
      0,
@@ -492,7 +400,47 @@
      0,
      0,
      0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
      1,
+     2,
+     5,
+     1,
+     4,
+     1
+    ],
+    "counted": 14,
+    "undated": 0,
+    "outOfRange": 0
+   },
+   "lead": {
+    "status": "unmeasured",
+    "minutes": null,
+    "reason": "censored",
+    "resolutionMinutes": 15,
+    "firstSeenAt": "2026-12-21T00:22:31.471Z",
+    "firstNewsAt": null
+   }
+  },
+  {
+   "id": "1e70e5384801",
+   "keyword": "옌스 카스트로프",
+   "category": "unknown",
+   "newsBuckets": {
+    "endAt": "2026-12-21T00:22:31.471Z",
+    "bucketMinutes": 30,
+    "counts": [
      0,
      0,
      0,
@@ -505,6 +453,12 @@
      0,
      0,
      0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
      0,
      0,
      0,
@@ -514,23 +468,23 @@
     ],
     "counted": 1,
     "undated": 0,
-    "outOfRange": 21
+    "outOfRange": 0
    },
    "lead": {
     "status": "unmeasured",
     "minutes": null,
     "reason": "censored",
     "resolutionMinutes": 15,
-    "firstSeenAt": "2026-12-20T21:03:29.245Z",
+    "firstSeenAt": "2026-12-21T00:22:31.471Z",
     "firstNewsAt": null
    }
   },
   {
-   "id": "39fbb92bd534",
-   "keyword": "양현준, 3호 도움",
+   "id": "869cf8a415a5",
+   "keyword": "김민수 3호골 레인저스 승리",
    "category": "sports",
    "newsBuckets": {
-    "endAt": "2026-12-20T21:03:29.245Z",
+    "endAt": "2026-12-21T00:22:31.471Z",
     "bucketMinutes": 30,
     "counts": [
      0,
@@ -540,34 +494,80 @@
      0,
      0,
      0,
+     0,
      1,
      0,
-     2,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     4,
+     1,
      3,
-     0,
-     0,
-     1,
-     0,
-     0,
-     1,
-     0,
-     1,
-     0,
-     0,
-     0,
-     1,
-     0
+     2
     ],
-    "counted": 10,
+    "counted": 16,
     "undated": 0,
-    "outOfRange": 8
+    "outOfRange": 1
    },
    "lead": {
     "status": "unmeasured",
     "minutes": null,
     "reason": "censored",
     "resolutionMinutes": 15,
-    "firstSeenAt": "2026-12-20T21:03:29.245Z",
+    "firstSeenAt": "2026-12-21T00:22:31.471Z",
+    "firstNewsAt": null
+   }
+  },
+  {
+   "id": "5b7533232f33",
+   "keyword": "선택적 모병제 추진 논의",
+   "category": "tech",
+   "newsBuckets": {
+    "endAt": "2026-12-21T00:22:31.471Z",
+    "bucketMinutes": 30,
+    "counts": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     5,
+     5
+    ],
+    "counted": 12,
+    "undated": 0,
+    "outOfRange": 24
+   },
+   "lead": {
+    "status": "unmeasured",
+    "minutes": null,
+    "reason": "censored",
+    "resolutionMinutes": 15,
+    "firstSeenAt": "2026-12-21T00:22:31.471Z",
     "firstNewsAt": null
    }
   }
