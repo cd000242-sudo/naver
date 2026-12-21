@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T13:32:40.649Z",
+ "builtAt": "2026-12-21T13:42:44.114Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 24,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "중앙대 학생총회 개의",
    "sources": [
     "daum"
    ],
-   "articles90": 62,
-   "recent20": 3,
-   "press": 40,
-   "firstArticleAt": "2026-12-21T12:03:00.000Z",
+   "articles90": 45,
+   "recent20": 1,
+   "press": 33,
+   "firstArticleAt": "2026-12-21T12:16:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -47,18 +47,18 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 14,
-   "press": 18,
+   "articles90": 19,
+   "recent20": 10,
+   "press": 19,
    "firstArticleAt": "2026-12-21T13:00:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[속보]李대통령, 김규하 합참의장 임명 재가",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-21T13:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841623?sid=100"
+     "title": "李대통령, 김규하 합참의장 임명안 재가",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-21T13:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001213129?sid=100"
     },
     {
      "title": "李대통령, 김규하 합참의장 임명 재가… 내정 3주 만",
@@ -82,28 +82,28 @@
    ],
    "articles90": 20,
    "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-21T12:08:00.000Z",
+   "press": 19,
+   "firstArticleAt": "2026-12-21T12:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "정청래, 최민희 징계 확정에 \"가처분 신청…비대위 불가능\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T13:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357728?sid=100"
+    },
+    {
+     "title": "중징계 확정 최민희 \"김민석 민주당이 내쳐도 민주당 지킬 것\"",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-21T13:32:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547908"
+    },
     {
      "title": "최민희 '당원권 정지 2년' 확정…정청래 \"서류 받는 즉시 가처분 신청\"",
      "press": "hankyung.com",
      "publishedAt": "2026-12-21T13:22:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/015/0005368283?sid=100"
-    },
-    {
-     "title": "與윤리심판원 최민희 재심 기각…민주당 후보로 총선 출마못한다",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-21T13:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005780965?sid=100"
-    },
-    {
-     "title": "최민희 징계 확정에 울먹인 정청래…\"최민희가 2년이면 김민석은 20년\"",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-21T13:12:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=134956"
     }
    ]
   },
@@ -112,43 +112,74 @@
    "sources": [
     "google"
    ],
-   "articles90": 11,
-   "recent20": 6,
+   "articles90": 13,
+   "recent20": 7,
    "press": 11,
-   "firstArticleAt": "2026-12-21T13:01:00.000Z",
+   "firstArticleAt": "2026-12-21T13:12:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "한국자동차전문기자협회, 횡성서 '2027 대한민국 올해의 차' 평가",
-     "press": "gpkorea.com",
-     "publishedAt": "2026-12-21T13:28:00.000Z",
-     "link": "https://www.gpkorea.com/news/articleView.html?idxno=149852"
+     "title": "한국AI마케팅연구소가 이은 AI 영화제 두 무대...5월 KAICON, 12월 SVAIFF",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-21T13:36:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=409947"
     },
     {
-     "title": "[공기업 마당] 국가철도공단·한국철도공사·인천공항공사·새만금개발...",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-21T13:26:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2033751"
+     "title": "한국AI거버넌스교육원 최재용 원장, AI 윤리 실습서 영문판 『AI Ethics: A...",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-21T13:36:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=406469"
     },
     {
-     "title": "LPGA 한국이 미국 일본을 압도한 '100만 달러 돌파'…역대 최다 기록 韓...",
-     "press": "golfdigest.co.kr",
-     "publishedAt": "2026-12-21T13:22:00.000Z",
-     "link": "https://m.sports.naver.com/golf/article/435/0000016339"
+     "title": "하노이·호찌민뿐이던 베트남 한국국제학교… 2028년 다낭에도 들어선다",
+     "press": "dongponews.net",
+     "publishedAt": "2026-12-21T13:32:00.000Z",
+     "link": "https://www.dongponews.net/news/articleView.html?idxno=62434"
+    }
+   ]
+  },
+  {
+   "keyword": "신한은행 단독 선두 탈환",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-21T12:14:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'델라로사 데뷔' 여자농구 신한은행, 최하위 하나은행 대파…단독 선두",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T12:45:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/421/0009357711"
+    },
+    {
+     "title": "[AI상보] '델라로사 데뷔전 12점' 신한은행, 하나은행 72-47 완파…단독...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-21T12:27:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221001207"
+    },
+    {
+     "title": "'델라로사 12점 6리바운드' 신한은행 단독 선두 탈환",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T12:23:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/052/0002450023"
     }
    ]
   },
   {
    "keyword": "횡단보도 건너던 우회전",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 7,
+   "articles90": 4,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-21T12:03:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-21T12:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -173,60 +204,28 @@
    ]
   },
   {
-   "keyword": "경희대",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T12:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "경희대·시립대·한국외대, 22일 연합 시국대회…대학가 학생총회도 '확...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T12:16:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221001205"
-    },
-    {
-     "title": "경희대·외대·시립대 공동행동…23일 '조희대 탄핵 규탄' 거리 행진",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-21T12:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005859327?sid=102"
-    },
-    {
-     "title": "'조희대 탄핵 규탄' 대학가 집단행동...경희대·시립대·외대 연합 대응",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-21T12:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005458443?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "정대세 명서현 셋째 유산 소식",
+   "keyword": "정대세 명서현, 유산 아가 잘 가",
    "sources": [
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 2,
    "press": 3,
    "firstArticleAt": "2026-12-21T12:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "정대세 아내 명서현 셋째 유산",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-21T13:40:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612210311"
+    },
+    {
      "title": "정대세♥명서현, 셋째 임신 한 달만 슬픈 작별…“잘가 아가야”",
      "press": "isplus.com",
      "publishedAt": "2026-12-21T13:23:00.000Z",
      "link": "https://m.entertain.naver.com/article/241/0003547812"
-    },
-    {
-     "title": "정대세 아내 명서현 셋째 유산",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-21T12:52:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306267"
     },
     {
      "title": "정대세♥명서현, 유산 고백…\"잘 가, 내 아가\"",
@@ -269,34 +268,34 @@
    ]
   },
   {
-   "keyword": "부산 kcc 대 창원 lg",
+   "keyword": "미 상원 반도체 수출통제법 통과",
    "sources": [
-    "google"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-21T12:12:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-21T12:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[현장인터뷰]5연승에도 침통한 LG 왜? 조상현 감독 \"굿윈 고별전+마레이...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-21T13:00:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/076/0004477084"
+     "title": "젠슨황·트럼프 믿었다간 中에 털릴라…반도체 수출통제법 일사천리 통...",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-21T12:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005780961?sid=101"
     },
     {
-     "title": "마레이 2경기 연속 트리플더블…LG, KCC 꺾고 5연승·4위 등극",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-21T12:17:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/241/0003547808"
+     "title": "[뉴욕증시 프리뷰] 美 주가지수 선물 상승…반도체·빅테크 강세에 '산...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-21T12:29:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261221001201"
     },
     {
-     "title": "[KBL리뷰]'5연승 질주' LG, KCC 원정 9연승 달려…막판 유기상 3점슛-마레...",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-21T12:12:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/076/0004477079"
+     "title": "美, 대중 반도체 수출통제 확대…동맹국 장비까지 겨냥",
+     "press": "ebn.co.kr",
+     "publishedAt": "2026-12-21T12:22:00.000Z",
+     "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734965"
     }
    ]
   }
@@ -304,9 +303,21 @@
  "hitRate": {
   "days": 7,
   "flagged": 1096,
-  "matched": 473,
-  "avgLeadMin": 784,
+  "matched": 474,
+  "avgLeadMin": 776,
   "recent": [
+   {
+    "keyword": "배당",
+    "hitKeyword": "삼성전자 배당 전망",
+    "hitAt": "2026-12-21T22:30:00+09:00",
+    "leadMin": 903
+   },
+   {
+    "keyword": "부산 kcc 대 창원 lg",
+    "hitKeyword": "LG KCC 꺾고 5연승",
+    "hitAt": "2026-12-21T22:30:00+09:00",
+    "leadMin": 28
+   },
    {
     "keyword": "현대차 주가",
     "hitKeyword": "현대차 급등 코스피 상승",
@@ -354,18 +365,6 @@
     "hitKeyword": "서강대교 고공 농성",
     "hitAt": "2026-12-21T20:30:00+09:00",
     "leadMin": 280
-   },
-   {
-    "keyword": "사공성근 앵커 하차",
-    "hitKeyword": "사공성근 앵커 교체",
-    "hitAt": "2026-12-21T20:30:00+09:00",
-    "leadMin": 69
-   },
-   {
-    "keyword": "한국",
-    "hitKeyword": "세계기선전 한국 8강",
-    "hitAt": "2026-12-21T20:30:00+09:00",
-    "leadMin": 28
    }
   ]
  }
