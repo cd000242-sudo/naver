@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T16:13:51.201Z",
+ "builtAt": "2026-12-21T16:23:56.391Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 38,
+   "articles90": 28,
    "recent20": 4,
-   "press": 27,
-   "firstArticleAt": "2026-12-21T14:44:00.000Z",
+   "press": 22,
+   "firstArticleAt": "2026-12-21T14:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보]“권력은 견제받아야”…연세대도 2710명 모여 학생총회 개의",
-     "press": "donga.com",
-     "publishedAt": "2026-12-21T16:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771455?sid=102"
+     "title": "중앙대·부산대 ‘조희대 탄핵 규탄’ 결의⋯연세대도 총회 성사 [종합...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-21T16:22:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2663675"
     },
     {
-     "title": "'李모교' 중앙대 '조희대 탄핵 규탄' 결의안 가결…고대 이어 두번째(종...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T16:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009357804?sid=102"
+     "title": "[대학가 분노] 중앙대 학생총회, 曺탄핵소추 규탄결의 가결",
+     "press": "biztribune.co.kr",
+     "publishedAt": "2026-12-21T16:20:00.000Z",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364849"
     },
     {
-     "title": "\"목소리 내는 중앙대 자랑스러워\"…李 모교서 '曺 탄핵 규탄' 결의(종합...",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-21T15:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428938?sid=102"
+     "title": "'李 모교' 중앙대, 학생총회서 대법원장 탄핵 규탄 결의안 가결(종합3보...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T16:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014398040?sid=102"
     }
    ]
   },
@@ -48,10 +48,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 9,
+   "articles90": 7,
    "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-21T15:08:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-21T15:14:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
@@ -80,13 +80,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
+   "articles90": 7,
    "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-21T14:44:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-21T14:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "중앙대·부산대 ‘조희대 탄핵 규탄’ 결의⋯연세대도 총회 성사 [종합...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-21T16:22:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2663675"
+    },
     {
      "title": "중앙대, 탄핵 규탄 가결…연세대도 학생총회",
      "press": "yonhapnewstv.co.kr",
@@ -98,12 +104,6 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-21T16:01:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006428939?sid=102"
-    },
-    {
-     "title": "“우리도 거리로” “진영 대결 땐 해볼만”… 탄핵 반전 노리는 여권",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-21T15:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016802?sid=100"
     }
    ]
   },
@@ -112,10 +112,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-21T14:48:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-21T15:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -132,10 +132,10 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3459431"
     },
     {
-     "title": "최민희 당원권 2년 정지에… 정청래 “그럼 金은 20년”",
-     "press": "chosun.com",
+     "title": "與 윤리심판원, 최민희 재심 신청 기각…‘당원권 정지 2년’ 확정",
+     "press": "news-s.kr",
      "publishedAt": "2026-12-21T15:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016798?sid=100"
+     "link": "https://news-s.kr/view.html?id=L261222002844d158"
     }
    ]
   },
@@ -145,10 +145,10 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-21T14:46:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-21T14:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -201,6 +201,38 @@
      "press": "stnsports.co.kr",
      "publishedAt": "2026-12-21T15:00:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/450/0000156078"
+    }
+   ]
+  },
+  {
+   "keyword": "10년 전 하이닉스 투자 진실",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T15:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“지금도 돈이 많지 않다” 소유, 10년 전 하이닉스 1억설 해명…집 살...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-21T15:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001289165"
+    },
+    {
+     "title": "소유 해명 \"10년 전 하이닉스 매수? 그랬으면 연예인 안 해\"(소유기)",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-21T15:08:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110468250501"
+    },
+    {
+     "title": "소유, 10년 전 하이닉스 투자 진실은 \"수익 조금 났을 뿐\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T15:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014398004"
     }
    ]
   }
