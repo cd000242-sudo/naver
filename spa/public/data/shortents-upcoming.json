@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T22:06:08.867Z",
+ "builtAt": "2026-12-21T22:16:12.463Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 27,
+ "measured": 26,
  "candidates": [
   {
    "keyword": "생산자물가 하락",
@@ -16,12 +16,18 @@
     "signal.bz"
    ],
    "articles90": 27,
-   "recent20": 0,
+   "recent20": 1,
    "press": 27,
    "firstArticleAt": "2026-12-21T21:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "11월 생산자물가 0.4% 하락…4개월 만에 내림세",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-21T22:14:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328848/?sc=Naver"
+    },
     {
      "title": "생산자물가 0.4% 하락…대한항공·LG화학·CJ제일제당 눈여겨 봐라",
      "press": "pinpointnews.co.kr",
@@ -33,12 +39,6 @@
      "press": "sedaily.com",
      "publishedAt": "2026-12-21T21:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004695250?sid=101"
-    },
-    {
-     "title": "지난달 생산자물가 0.4% 하락…한은 \"물가 상승 압력 여전\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-21T21:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550670?sid=101"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 19,
-   "recent20": 7,
-   "press": 16,
+   "articles90": 24,
+   "recent20": 5,
+   "press": 21,
    "firstArticleAt": "2026-12-21T21:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "김정은 “핵무력 강화노선 견지…적대세력의 현상 변경 시도 용납 안해...",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-21T22:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000164578?sid=100"
+    },
+    {
+     "title": "[속보] 김정은 \"핵무력 강화노선 견지…일방적 현상변경시도 용납 안해...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-21T22:12:00.000Z",
+     "link": "https://www.ajunews.com/view/20261222071112600"
+    },
+    {
      "title": "김정은 “핵무력 강화노선 관철…대외정책 변화 없다”",
      "press": "ichannela.com",
      "publishedAt": "2026-12-21T22:04:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/449/0000371520?sid=100"
-    },
-    {
-     "title": "김정은 \"핵무력 노선 견지...일방적 현상 변경 시도 불가\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T22:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450125?sid=100"
-    },
-    {
-     "title": "김정은 \"대외·국방 노선에 그 어떤 변화도 없다\"…강경 노선 고수(종합...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-21T21:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009357947?sid=100"
     }
    ]
   },
@@ -80,12 +80,18 @@
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 5,
+   "recent20": 3,
    "press": 10,
-   "firstArticleAt": "2026-12-21T20:42:00.000Z",
+   "firstArticleAt": "2026-12-21T20:47:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한겨울 칼바람 속 밤새운 연대생들…97.6% 찬성으로 ‘曺 탄핵 규탄’(종...",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-21T22:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428987?sid=102"
+    },
     {
      "title": "[천지일보 이슈종합] 중앙대 조희대 탄핵 규탄안 가결·대학가 공동행동...",
      "press": "newscj.com",
@@ -97,12 +103,6 @@
      "press": "newscj.com",
      "publishedAt": "2026-12-21T21:58:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3459441"
-    },
-    {
-     "title": "새벽 6시, 연세대 조희대 탄핵 규탄안 가결 … 밤샘 토론 끝 '찬성 97.6%'...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-21T21:56:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/22/2026122250014.html"
     }
    ]
   },
@@ -143,7 +143,7 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 3,
    "press": 6,
    "firstArticleAt": "2026-12-21T21:01:00.000Z",
@@ -151,10 +151,10 @@
    "capped": false,
    "samples": [
     {
-     "title": "손흥민일까 이강인일까…축구협회 올해의 선수 주인공은?",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T22:00:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/003/0014398183"
+     "title": "'제2의 손흥민은 나'...김민수, 레인저스 4경기서 3골째→리그컵 우승 이...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-12-21T22:06:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/413/0000228535"
     },
     {
      "title": "월드컵 최다 도움은 메시, 챔스 최다 도움은 호날두…손흥민은 어디쯤",
@@ -163,10 +163,10 @@
      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103603"
     },
     {
-     "title": "맨체스터 유나이티드 아니었다...손흥민 절친 손흥민 옛 경쟁자와 한솥...",
-     "press": "fourfourtwo.co.kr",
-     "publishedAt": "2026-12-21T21:55:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/411/0000091723"
+     "title": "손흥민일까 이강인일까…축구협회 올해의 선수 주인공은?",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T22:00:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/003/0014398183"
     }
    ]
   },
@@ -209,12 +209,18 @@
     "nate"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-21T20:41:00.000Z",
+   "firstArticleAt": "2026-12-21T21:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이지혜, 딸 태리와 리센느 합동 무대 결국 취소… “엄마로서 마음 무겁...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-21T22:09:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003547823"
+    },
     {
      "title": "이지혜 딸 리센느 무대 취소-특혜 논란에 백기",
      "press": "mediafine.co.kr",
@@ -226,12 +232,6 @@
      "press": "newsen.com",
      "publishedAt": "2026-12-21T21:04:00.000Z",
      "link": "https://m.entertain.naver.com/article/609/0001199060"
-    },
-    {
-     "title": "\"이지혜 딸이 왜 나와\"...리센느 합동무대 특혜 논란에 결국 취소",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-21T20:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/008/0005458510"
     }
    ]
   }
