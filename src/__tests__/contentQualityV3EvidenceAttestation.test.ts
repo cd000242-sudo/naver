@@ -161,7 +161,8 @@ describe('Content Quality V3 evidence attestation', () => {
     expect(current).toEqual({
       promptBundleSha256:
         // [2026-09-30] V3 SOURCE_TRUTH 에 주체 귀속·문서 화자 금지 1줄 + 사례 1/2 따름 문장을 단정형으로 교체
-        '28d9dbdd60f6ebb2038a96895967a935a0e60b7232667ad8954600e51116e2e2',
+        // v2.11.442: homefeed now includes the default voice and repetition review.
+        '817bdad4ef3fda7465a1e0b688253e1ef6bd9a429aeff055bf8afdc95d67b000',
       outputSchemaSha256:
         'd2a8e746c86950e548e63f5eff7cbe00a9fc1dbf8a057b12ed7a1d36c8b07cd4',
       corpusSha256:
