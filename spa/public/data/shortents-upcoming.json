@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T18:44:50.020Z",
+ "builtAt": "2026-12-21T18:54:54.849Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 8,
    "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-21T17:19:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-21T17:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -39,39 +39,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-21T18:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000938604?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "시장",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T17:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "KAI T-50, 인도·영국 '조종사 양성 시장' 문 두드린다…미국산 엔진·레...",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-21T18:30:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=2026122118035316fbbec65dfb_1"
-    },
-    {
-     "title": "기술주 반등에도 냉랭한 회사채 시장…AI 채권 스프레드 반년 새 2배 급...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-21T18:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622672?sid=101"
-    },
-    {
-     "title": "허태정 대전시장, 공공기관 이전부터 미래사업까지 '전방위 총력전'… ...",
-     "press": "tournews21.com",
-     "publishedAt": "2026-12-21T17:22:00.000Z",
-     "link": "https://www.tournews21.com/news/articleView.html?idxno=150945"
     }
    ]
   }
