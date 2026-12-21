@@ -7,8 +7,9 @@ import {
   getSecondaryKeywordsFromSource,
 } from '../contentKeywordHelpers.js';
 import { selectDecisionUsefulReviewTexts } from '../crawler/shopping/utils/reviewTextSelection.js';
+import { homefeedSearchBrief } from '../content/homefeedSearchBrief.js';
 import { HOMEFEED_VOICE } from '../content/homefeedProse.js';
-import { buildExperienceVoice } from '../content/experienceVoice.js';
+import { buildExperienceVoice, homefeedVoiceCheck } from '../content/experienceVoice.js';
 import { buildReviewDecisionBlueprint } from '../content/reviewDecisionBlueprint.js';
 import { normalizeHookIntroLines } from '../contentHookIntroPolicy.js';
 
@@ -83,6 +84,7 @@ export interface ContentQualityV3Source {
   readonly articleType?: unknown;
   readonly customPrompt?: unknown;
   readonly contentPolicyPrompt?: unknown;
+  readonly homefeedSeo?: unknown;
   readonly personalExperience?: unknown;
   readonly manualTitleOverride?: unknown;
   readonly useKeywordAsTitle?: unknown;
@@ -532,7 +534,7 @@ export function buildContentQualityV3Prompt(options: ContentQualityV3PromptOptio
 
   let voice: string;
   try {
-    voice = [options.mode === 'homefeed' ? HOMEFEED_VOICE : '', buildExperienceVoice(options.source,options.mode)].filter(Boolean).join('\n');
+    voice = [homefeedSearchBrief(options.mode,(options.source as ContentQualityV3Source | undefined)?.homefeedSeo), options.mode === 'homefeed' ? HOMEFEED_VOICE : '', buildExperienceVoice(options.source,options.mode), homefeedVoiceCheck(options.source,options.mode)].filter(Boolean).join('\n');
   } catch {
     throw new ContentQualityV3PromptError('invalid_input');
   }

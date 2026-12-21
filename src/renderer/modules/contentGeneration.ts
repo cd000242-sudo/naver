@@ -4,6 +4,7 @@
 // ═══════════════════════════════════════════════════════════════════
 
 // ✅ renderer.ts의 전역 변수/함수 참조
+import { readHomefeedSeoChoice } from './aiExperienceToggleGate.js';
 import { markAutomaticPreviousPostCta } from '../utils/previousPostScope.js';
 import { extractSemiAutoHeadingsFromBody } from '../utils/semiAutoHeadingExtractor.js';
 import { bodyIsTitlelessReconstruction } from '../utils/semiAutoHeadingExtractor.js';
@@ -12,7 +13,7 @@ import { ensureAgentEngineReady, isAgentEngine } from '../utils/agentModeGuard.j
 import { applyKeywordPrefixToTitle } from '../utils/titleUtils.js';
 import { normalizeHashtags } from '../utils/hashtagUtils.js';
 import { applyPendingArticleTablesToGeneratedContent } from './articleTableComposer.js';
-import { buildRendererContentPolicyContext } from '../utils/contentPolicyContext.js';
+import { buildRendererContentPolicyContext, matchesTypedKeyword } from '../utils/contentPolicyContext.js';
 import { resolveTextModelProfile, isAgentTextProvider } from '../../runtime/modelRegistry.js';
 import { mergeCustomPrompt, resolveLewordGenerationKeyword } from '../../contentRequestSections.js';
 import type { FillSemiAutoFieldsOptions } from '../types/index.js';
@@ -822,6 +823,7 @@ export async function generateContentFromUrl(
       manualTitleOverride,
       personalExperience,
       aiExperienceGeneration,
+      homefeedSeo: readHomefeedSeoChoice(contentMode, !!(window as any).isContinuousMode),
       includeSummaryTable: readSummaryTableOptionFromUi(),
       // [2026-09-08] URL 경로에는 customPrompt 필드 자체가 없어서, 개인 프롬프트를 켜고
       //   써도 통째로 무시됐다(키워드 경로에만 있었다 — 사용자 실측 "적용이 안 된다").
@@ -1088,7 +1090,7 @@ export async function normalizeKeywordsForGeneration(title: string, rawKeywords:
   if (!needsAutoPick || typeof (window.api as any)?.generateContent !== 'function') {
     const primary = heuristicPrimary();
     const list = dedupe([primary, ...candidates.slice(1, 6)].filter(Boolean));
-    return { primaryKeyword: primary, keywordList: list, changed: false, reason: primary ? 'heuristic' : 'empty', primaryFromInput: candidates.length > 0 };
+    return { primaryKeyword: primary, keywordList: list, changed: false, reason: primary ? 'heuristic' : 'empty', primaryFromInput: matchesTypedKeyword(primary, candidates) };
   }
 
   try {
@@ -1120,11 +1122,11 @@ Return ONLY valid JSON like:
     const listRaw = Array.isArray(parsed?.keywords) ? parsed.keywords.map((x: any) => String(x || '').trim()).filter(Boolean) : [];
     const primary = primaryRaw || heuristicPrimary();
     const list = dedupe([primary, ...listRaw].filter(Boolean)).slice(0, 6);
-    return { primaryKeyword: primary, keywordList: list, changed: true, reason: 'ai_select', primaryFromInput: candidates.length > 0 };
+    return { primaryKeyword: primary, keywordList: list, changed: true, reason: 'ai_select', primaryFromInput: matchesTypedKeyword(primary, candidates) };
   } catch {
     const primary = heuristicPrimary();
     const list = dedupe([primary, ...candidates.slice(1, 6)].filter(Boolean));
-    return { primaryKeyword: primary, keywordList: list, changed: true, reason: 'fallback', primaryFromInput: candidates.length > 0 };
+    return { primaryKeyword: primary, keywordList: list, changed: true, reason: 'fallback', primaryFromInput: matchesTypedKeyword(primary, candidates) };
   }
 }
 
@@ -1451,6 +1453,7 @@ export async function generateContentFromKeywords(
     content: crawledText || '',
     keywords: keywordList,
     keywordsFromUserInput: normalizedKeywords.primaryFromInput,
+    titleFromKeywordPlaceholder: !manualTitleOverride && !title && !suppressModal && !(window as any).isContinuousMode,
     businessInfo,
     contentMode,
   });
@@ -1511,6 +1514,7 @@ export async function generateContentFromKeywords(
       manualTitleOverride,
       personalExperience,
       aiExperienceGeneration,
+      homefeedSeo: readHomefeedSeoChoice(contentMode, !!(window as any).isContinuousMode),
       includeSummaryTable: readSummaryTableOptionFromUi(),
     }
   };

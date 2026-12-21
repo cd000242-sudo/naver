@@ -4,7 +4,7 @@
  * from a source it picked itself. The title fallback used for generation must never become a claim.
  */
 import { beforeEach, describe, expect, it } from 'vitest';
-import { buildRendererContentPolicyContext } from '../renderer/utils/contentPolicyContext';
+import { matchesTypedKeyword, buildRendererContentPolicyContext } from '../renderer/utils/contentPolicyContext';
 import { trackingFactFromContentSource } from '../analytics/trackingKeyword';
 
 const storage = { getItem: () => null, setItem: () => undefined, removeItem: () => undefined } as unknown as Storage;
@@ -21,6 +21,14 @@ describe('buildRendererContentPolicyContext — trackingKeyword claim', () => {
 
   it('a fallback built from the title (keywordsFromUserInput=false) is never claimed', () => {
     expect(build({ keywords: ['전기요금이 갑자기 올랐을 때'], keywordsFromUserInput: false }).trackingKeyword).toBeUndefined();
+  });
+
+  it('retains an explicitly typed search when the unfilled title is temporarily displayed as the keyword', () => {
+    const input = {title:'아이유', keywords:['아이유'], keywordsFromUserInput:true, titleFromKeywordPlaceholder:true};
+    expect(build(input).trackingKeyword).toEqual({value:'아이유',source:'user-input'});
+    expect(build({...input,keywordsFromUserInput:false}).trackingKeyword).toBeUndefined();
+    expect(build({...input,titleFromKeywordPlaceholder:false}).trackingKeyword).toBeUndefined();
+    expect(build({...input,keywordsFromUserInput:undefined}).trackingKeyword).toBeUndefined();
   });
 
   it('a keyword identical to the title is never claimed', () => {
@@ -69,4 +77,12 @@ describe('trackingFactFromContentSource — sources main picked itself', () => {
     expect(trackingFactFromContentSource({ type: 'keyword', value: '  ' })).toBeUndefined();
     expect(trackingFactFromContentSource(undefined)).toBeUndefined();
   });
+});
+
+it('keeps a selected typed phrase but rejects synthesized or truncated keywords',()=>{
+  expect(matchesTypedKeyword('아이유 신곡', ['앨범','아이유신곡','아이유'])).toBe(true);
+  expect(matchesTypedKeyword('IU', ['iu'])).toBe(true);
+  expect(matchesTypedKeyword('아이유 앨범', ['아이유','앨범','신곡'])).toBe(false);
+  expect(matchesTypedKeyword('아이유', ['아이유 신곡'])).toBe(false);
+  expect(matchesTypedKeyword('', [''])).toBe(false);
 });

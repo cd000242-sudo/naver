@@ -73,3 +73,11 @@ export function syncAiExperienceToggleForMode(mode: string): void {
     noteEl.style.display = eligible ? 'none' : 'block';
   }
 }
+
+/** An open draft's search preference must not leak into other modes or scheduled items. */
+export function readHomefeedSeoChoice(mode?: string, queued = false): boolean {
+  if (mode !== 'homefeed' || queued) return false;
+  const active = document.getElementById('unified-content-mode') as HTMLInputElement | null;
+  const choice = document.getElementById('homefeed-style-seo') as HTMLInputElement | null;
+  return active?.value === 'homefeed' && choice?.checked === true;
+}

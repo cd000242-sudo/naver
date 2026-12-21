@@ -6,12 +6,13 @@
 
 import {
   fetchAndValidateCandidate,
-  hammingDistance,
+  hammingDistance, sharesPanel, type PanelPrint,
   type FetchedCandidate,
 } from './candidateFetcher.js';
 import { runVisionGate, VISION_BATCH_SIZE, type VisionGateBudget, type VisionSubjectContext } from './visionGate.js';
 import { prioritizeEpisodePhotos, reserveArticleBodyCandidates } from './candidateAdmission.js';
 import { orderResearchScenes } from './researchPhotos.js';
+import { orderedWindow } from './orderedWindow.js';
 import { orderSectionPhotos } from './sceneResearch.js';
 import { overlayOnlyCollector, type CreditedFallbackSink } from './creditedFallback.js';
 import { detectWatermark } from './watermarkCheck.js';
@@ -21,6 +22,7 @@ import type { IssueVisionRoute } from './visionRoute.js';
 import type { EditorialImageRole, IssueCandidateImage, IssueHarnessScope } from './types.js';
 import { prefersRecentSources, sourcePublicationTime } from './sourceRecency.js';
 import { missingRequiredRoles } from './editorialRoles.js';
+import { diversifyFrames, type Composition } from './photoComposition.js';
 import { compareSceneEvidence } from './sceneNeed.js';
 
 const LOG = '[IssueFunnel]';
@@ -30,6 +32,8 @@ const PHASH_DUP_DISTANCE = 8;
 /** Same photo reposted across sources collapses via dHash distance. */
 export interface PhashRegistry {
   hashes: bigint[];
+  frames?: Composition[];
+  panels?: PanelPrint[];
 }
 
 export function createPhashRegistry(): PhashRegistry {
@@ -46,7 +50,11 @@ export function isPerceptualDuplicate(registry: PhashRegistry, dhash: bigint): b
  * 8 of 9 candidates of the next heading were rejected as "perceptual duplicates" in the live run.
  */
 export function registerPlacedPhotos(registry: PhashRegistry, placed: readonly FetchedCandidate[]): void {
-  for (const item of placed) registry.hashes.push(item.dhash);
+  for (const item of placed) {
+    registry.hashes.push(item.dhash);
+    if (item.panelPrint) registry.panels = [...(registry.panels ?? []), item.panelPrint];
+    if (item.composition) registry.frames = [...(registry.frames ?? []), item.composition];
+  }
 }
 
 /** Higher = more likely to be a clean original photo for issue content. */
@@ -115,22 +123,25 @@ export function rankCleanCandidates(items: FetchedCandidate[], preferRecent = tr
 }
 
 /** Rank reviewed survivors first, then keep the best copy of each perceptual image. */
-export function rankDistinctCandidates(items: FetchedCandidate[], preferRecent = true, requiredRoles: readonly EditorialImageRole[] = []): FetchedCandidate[] {
-  const ranked = rankCleanCandidates(items, preferRecent);
+export function rankDistinctCandidates(items: FetchedCandidate[], preferRecent = true, requiredRoles: readonly EditorialImageRole[] = [], registry?: PhashRegistry): FetchedCandidate[] {
+  const ranked = rankCleanCandidates(items.filter(item => !registry?.panels?.some(panel => sharesPanel(panel, item.panelPrint))), preferRecent);
   // Cover each missing direct role first; relevance/quality still choose among candidates for that role.
   const priority = requiredRoles.reduce<FetchedCandidate[]>((selected, role) => {
     if (!missingRequiredRoles(selected, [role]).length) return selected;
     const found = ranked.find(item => item.evidenceLevel === 'direct' && item.verifiedRoles?.includes(role));
     return found && !selected.includes(found) ? [...selected, found] : selected;
   }, []);
-  return [...priority, ...ranked.filter(item => !priority.includes(item))].reduce<FetchedCandidate[]>((kept, item) =>
-    kept.some(existing => hammingDistance(existing.dhash, item.dhash) <= PHASH_DUP_DISTANCE)
+  const distinct = [...priority, ...ranked.filter(item => !priority.includes(item))].reduce<FetchedCandidate[]>((kept, item) =>
+    kept.some(existing => hammingDistance(existing.dhash, item.dhash) <= PHASH_DUP_DISTANCE
+      || (existing.panelPrint && sharesPanel(existing.panelPrint, item.panelPrint)))
       ? kept : [...kept, item], []);
+  return diversifyFrames(distinct, registry, priority.length);
 }
 
 import { filterByCaptionEvidence, judgeCaptionRelevance } from './captionRelevanceGate.js';
 
 export interface FunnelOptions {
+  signal?: AbortSignal;
   scenePhotos?: IssueCandidateImage[];
   inspectedSceneUrls?: Set<string>;
   /** 고른 글생성 엔진이 정한 비전 경로. 없으면 무료 캡션 게이트로 내려간다. */
@@ -201,22 +212,24 @@ export async function refineHeadingCandidates(
   let duplicates = 0;
   let watermarkRejected = 0;
 
-  for (const candidate of ordered) {
-    if (fetched >= MAX_FETCHES_PER_HEADING) break;
-    if (options.attemptedUrls?.has(candidate.url)) continue;
-    // Vision은 이슈 사진의 70~90%를 탈락시킨다(언론사 워터마크·자막·무관). 그래서
-    // 목표의 몇 배를 미리 확보한다. [2026-08-17] 목표가 1일 때 3장만 받아 라운드가
-    // 헛돌던 문제 → 최소 12장 바닥을 보장한다.
-    if (validated.length >= maxValidated) break;
+  const unique = new Set<string>();
+  const queue = ordered.filter(c => {
+    if (unique.has(c.url) || options.attemptedUrls?.has(c.url)) return false;
+    unique.add(c.url);
+    return true;
+  }).slice(0, MAX_FETCHES_PER_HEADING);
+  await orderedWindow(queue, 4, () => maxValidated - validated.length, async candidate => {
     attemptedUrls.push(candidate.url);
     options.attemptedUrls?.add(candidate.url);
     fetched++;
-    const item = await fetchAndValidateCandidate(candidate);
-    if (!item) continue;
-    if (isPerceptualDuplicate(options.phashRegistry, item.dhash) || isPerceptualDuplicate(seenInHeading, item.dhash)) {
+    return fetchAndValidateCandidate(candidate);
+  }, async item => {
+    if (!item) return;
+    if (options.phashRegistry.panels?.some(panel => sharesPanel(panel, item.panelPrint))
+      || isPerceptualDuplicate(options.phashRegistry, item.dhash) || isPerceptualDuplicate(seenInHeading, item.dhash)) {
       duplicates++;
       console.log(`${LOG} ♻️ 지각 중복 제외: ${item.candidate.url.slice(0, 70)}`);
-      continue;
+      return;
     }
     // Pixel suspicion alone can mistake official artwork/text for an external watermark.
     // With a vision route, let the actual image judgment decide; free mode retains the hard gate.
@@ -227,18 +240,21 @@ export async function refineHeadingCandidates(
       console.log(
         `${LOG} 🚫 워터마크/로고 의심 제외 (${mark.region}, 점수 ${mark.score}): ${item.candidate.url.slice(0, 70)}`,
       );
-      continue;
+      return;
     }
     // A suspected copy must not suppress a clean original before vision rejects its watermark.
     // Post-wide registration still happens only after the caller actually places a photo.
     if (!mark.suspected) seenInHeading.hashes.push(item.dhash);
     validated.push(item);
-  }
+  }, options.signal);
 
   console.log(
     `${LOG} 다운로드 ${fetched} → 해상도/디코딩/워터마크 통과 ${validated.length} (지각중복 ${duplicates}, 워터마크 의심 ${watermarkRejected})`,
   );
 
+  if (options.signal?.aborted) {
+    return { clean: [], fetched, duplicates, visionUsed: false, watermarkRejected, attemptedUrls };
+  }
   let clean: FetchedCandidate[];
   let visionUsed = false;
   if (options.visionRoute) {
@@ -252,6 +268,7 @@ export async function refineHeadingCandidates(
       options.visionInspectionCeiling,
       overlayOnlyCollector(options.creditedFallbackSink, options.subjectContext.heading),
       options.inspectedSceneUrls,
+      options.signal,
     );
   } else {
     /*
@@ -293,7 +310,7 @@ export async function refineHeadingCandidates(
     );
   }
 
-  return { clean: rankDistinctCandidates(clean, prefersRecentSources(options.subjectContext.headingBody), options.subjectContext.requiredRoles).slice(0, cleanTarget), fetched, duplicates, visionUsed, watermarkRejected, attemptedUrls };
+  return { clean: rankDistinctCandidates(clean, prefersRecentSources(options.subjectContext.headingBody), options.subjectContext.requiredRoles, options.phashRegistry).slice(0, cleanTarget), fetched, duplicates, visionUsed, watermarkRejected, attemptedUrls };
 }
 
 /** The tier steps whose adapter the scope allows (all steps when there is no allow-list). */

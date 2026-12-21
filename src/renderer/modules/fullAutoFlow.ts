@@ -1,6 +1,7 @@
 // @ts-nocheck
 // Restored from dist/renderer/modules/fullAutoFlow.js after source encoding damage; keep runtime parity with the last successful build.
 "use strict";
+import { readHomefeedSeoChoice } from './aiExperienceToggleGate.js';
 import { captureRendererPublicationScope, resolveRendererPreviousPostPayload } from '../utils/previousPostScope.js';
 import { buildPublishFailureReport, classifyPublishFailure } from '../../automation/publishFailureClassifier.js';
 import { buildPastePreviewHtml } from '../../automation/richTextPaste.js';
@@ -2636,6 +2637,7 @@ async function generateFullAutoContent(formData) {
             contentPolicyContext,
             manualTitleOverride,
             // Don't carry the open form's memo into a queued post.
+            homefeedSeo: readHomefeedSeoChoice(formData.contentMode, !!window.isContinuousMode),
             aiExperienceGeneration: formData.contentMode !== 'business' && document.getElementById('ai-experience-generation')?.checked === true,
             personalExperience: formData.contentMode === 'business'
                 ? (String(formData.personalExperience || (window.isContinuousMode ? '' : document.getElementById('unified-personal-experience')?.value) || '').trim().slice(0,4000) || undefined)

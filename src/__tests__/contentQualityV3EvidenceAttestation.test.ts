@@ -162,7 +162,8 @@ describe('Content Quality V3 evidence attestation', () => {
       promptBundleSha256:
         // [2026-09-30] V3 SOURCE_TRUTH 에 주체 귀속·문서 화자 금지 1줄 + 사례 1/2 따름 문장을 단정형으로 교체
         // v2.11.442: homefeed now includes the default voice and repetition review.
-        '817bdad4ef3fda7465a1e0b688253e1ef6bd9a429aeff055bf8afdc95d67b000',
+        // 홈판 검색 의도 및 작성자 경험 지침 반영. 실측한 프롬프트 묶음 지문.
+        '7359ac1164b27aa85f98f08992cb257d7660fccfd5e2ec021363b7e178acbbec',
       outputSchemaSha256:
         'd2a8e746c86950e548e63f5eff7cbe00a9fc1dbf8a057b12ed7a1d36c8b07cd4',
       corpusSha256:
@@ -293,7 +294,8 @@ describe('Content Quality V3 evidence attestation', () => {
         // [2026-12-09] 홈판 본문을 R16 방식으로(도입 · 소제목 · 줄기 · 의견 · 맺음 · 존댓말 · 표 없음) — base · headings-homefeed ·
         //   homefeed-90-quality · fashion · health · life 프롬프트 + promptLoader · contentJsonPromptFormat 으로 재계산
         // [2026-12-11] Nano Banana 3 모델 등록 (modelRegistry 한 파일 변경 확인).
-        '0d11be21cec2f4400c4fc42ccc831c97f4a68fcc640ba1809eba399370c58b8e',
+        // 시청 경험 근거를 명시한 두 프롬프트 변경을 검토한 뒤 측정한 기준값.
+        '50f5523ad2f037a5a8f2631aecaec2731a49bcd3d9f9e3e9e280bb3bc69b75e9',
       candidateRuntimeSha256: CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SHA256,
     });
 

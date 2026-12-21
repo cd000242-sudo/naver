@@ -23,6 +23,8 @@ export interface RendererContentPolicySource {
    * exposure tracking must not). Omitted = the keywords are what the user supplied.
    */
   keywordsFromUserInput?: boolean;
+  /** During keyword generation only, title holds the search text until a real title exists. */
+  titleFromKeywordPlaceholder?: boolean;
 }
 
 export interface RendererContentPolicyContext {
@@ -31,6 +33,12 @@ export interface RendererContentPolicyContext {
   recentPostsResult: RecentPostsLoadResult;
   /** [2026-11-08] Raw claim of where the tracking keyword came from; main validates it (analytics/trackingKeyword.ts). */
   trackingKeyword?: { value: string; source: 'user-input' | 'leword' | 'schedule-job' | 'auto-volume' | 'auto-model' };
+}
+
+export function matchesTypedKeyword(primary: string, candidates: readonly string[]): boolean {
+  const normalize = (s: string) => s.replace(/\s+/g, '').toLowerCase();
+  const key = normalize(primary);
+  return !!key && candidates.some(candidate => normalize(candidate) === key);
 }
 
 function text(value: unknown): string {
@@ -184,7 +192,8 @@ function trackingClaimFromSource(
   if (source.keywordsFromUserInput === false) return autoClaim;
   const first = keywords[0] || '';
   const squashed = (value: string) => value.replace(/\s+/g, '').toLowerCase();
-  if (!first || squashed(first) === squashed(String(source.title || ''))) return autoClaim;
+  const placeholder = source.titleFromKeywordPlaceholder === true && source.keywordsFromUserInput === true;
+  if (!first || (!placeholder && squashed(first) === squashed(String(source.title || '')))) return autoClaim;
   // structuredContent.keywords[0] can be the auto pick itself (URL mode) — keep its auto label then.
   if (autoClaim && squashed(first) === squashed(autoClaim.value)) return autoClaim;
   const field = typeof document !== 'undefined' ? document.getElementById('unified-keywords') : null;

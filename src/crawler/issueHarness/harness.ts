@@ -5,6 +5,7 @@ import { createLookahead, runTier, type SourceStep } from './photoPipeline.js';
 import { filterIssueCandidates } from './urlPolicy.js';
 import { admitSourceDiverseCandidates, prioritizeEpisodePhotos } from './candidateAdmission.js';
 import { readResearchPhotos } from './researchPhotos.js';
+import { prepareBodyPhotos } from './orderedWindow.js';
 import { orderSectionPhotos } from './sceneResearch.js';
 import { createPhashRegistry, passesScope, rankDistinctCandidates, refineHeadingCandidates, registerPlacedPhotos, scopeSteps, type FunnelOptions } from './funnel.js';
 import type { FetchedCandidate } from './candidateFetcher.js';
@@ -122,7 +123,7 @@ async function collectCleanForHeading(
       duplicates += refined.duplicates;
       watermarkRejected += refined.watermarkRejected;
       visionUsed = visionUsed || refined.visionUsed;
-      clean = rankDistinctCandidates([...clean, ...refined.clean], preferRecent, requiredRoles);
+      clean = rankDistinctCandidates([...clean, ...refined.clean], preferRecent, requiredRoles, funnelOptions.phashRegistry);
       console.log(`${LOG} "${qs.heading}" ${tier.label} 결과: 클린 누적 ${clean.length}/${target}`);
     }
     if (clean.length >= target && missingRequiredRoles(clean, requiredRoles).length === 0) break;
@@ -139,7 +140,7 @@ async function collectCleanForHeading(
         subjectContext: { ...funnelOptions.subjectContext, requiredRoles: missingRequiredRoles(clean, requiredRoles) },
         cleanTarget: Math.max(target, missingRequiredRoles(clean, requiredRoles).length) });
       refined.attemptedUrls.forEach((url) => attempted.add(url));
-      clean = rankDistinctCandidates([...clean, ...refined.clean], preferRecent, requiredRoles);
+      clean = rankDistinctCandidates([...clean, ...refined.clean], preferRecent, requiredRoles, funnelOptions.phashRegistry);
       duplicates += refined.duplicates;
       watermarkRejected += refined.watermarkRejected;
       visionUsed = visionUsed || refined.visionUsed;
@@ -147,7 +148,7 @@ async function collectCleanForHeading(
     }
   }
 
-  return { clean: rankDistinctCandidates(clean, preferRecent, requiredRoles), poolSize: pool.length, duplicates, visionUsed, watermarkRejected };
+  return { clean: rankDistinctCandidates(clean, preferRecent, requiredRoles, funnelOptions.phashRegistry), poolSize: pool.length, duplicates, visionUsed, watermarkRejected };
 }
 
 /**
@@ -202,14 +203,21 @@ export async function collectIssueImages(
   const instagramSteps = scopeSteps(instaStep ? [instaStep] : [], options.scope);
   const sceneSearch = createLookahead((index:number) =>
     runTier(sceneSteps, plan.querySets[index], new Set(), options.signal), options.signal);
+  const bodyPhotos = prepareBodyPhotos(payload, plan.querySets, options);
   const loadFirstTier = async (index:number, prepareNext:boolean) => {
-    const [scenes, photos] = await Promise.all([sceneSearch.take(index), search.take(index)]);
-    const instagram = await runTier(instagramSteps, plan.querySets[index], new Set(), options.signal);
+    // Instagram uses its own isolated profile. Only start it for the current
+    // heading. The next video capture still waits for this login flow to finish.
+    const [scenes, photos, instagram] = await Promise.all([
+      sceneSearch.take(index), search.take(index),
+      runTier(instagramSteps, plan.querySets[index], new Set(), options.signal),
+    ]);
     if (prepareNext && index + 1 < plan.querySets.length && !options.signal?.aborted) {
       search.start(index + 1);
       if (sceneSteps[0]?.adapter.canPrepareNext?.()) sceneSearch.start(index + 1);
     }
-    return [...scenes, ...instagram, ...photos];
+    // A slow article source must not hold up the first inspection. Later slots reuse it.
+    const articles = await Promise.race([bodyPhotos, Promise.resolve([])]);
+    return [...scenes, ...instagram, ...articles, ...photos];
   };
   const totalHeadings = plan.querySets.length || 1;
   try {
@@ -229,6 +237,7 @@ export async function collectIssueImages(
       const remainingInspections = Math.max(0, Math.min(visionBudget.maxImages, visionInspectionCeiling ?? Infinity) - visionBudget.inspected);
       const headingInspectionCeiling = visionBudget.inspected + Math.ceil(remainingInspections / (plan.querySets.length - hi));
       const refined = await collectCleanForHeading(qs, cap, targetForHeading, {
+        signal: options.signal,
         visionRoute: options.visionRoute,
         visionBudget, creditedFallbackSink: options.creditedFallbackSink,
         visionInspectionCeiling: headingInspectionCeiling, scenePhotos: options.scenePhotos, inspectedSceneUrls: options.inspectedSceneUrls,
@@ -296,7 +305,7 @@ export async function collectIssueImages(
       );
     }
   } finally {
-    await Promise.all([search.close(), sceneSearch.close()]);
+    await Promise.all([search.close(), sceneSearch.close(), bodyPhotos]);
     if (!options.youtubeSceneSession) await sceneStep?.adapter.dispose?.();
   }
 

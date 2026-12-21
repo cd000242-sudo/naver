@@ -97,8 +97,9 @@ import { auditAffiliateReviewDepth } from './content/affiliateReviewDepth.js';
 import { buildAffiliateConversionStructureContract } from './content/affiliateConversionStructure.js';
 import { describeGroundingDecision, isGroundingExplicitlyEnabled } from './content/groundingCostPolicy.js';
 import { buildSituationDepthContract } from './content/situationDepthContract.js';
+import { homefeedSearchBrief } from './content/homefeedSearchBrief.js';
 import { HOMEFEED_VOICE, editHomefeedProse } from './content/homefeedProse.js';
-import { buildExperienceVoice, prepareExperienceVoice } from './content/experienceVoice.js';
+import { buildExperienceVoice, buildHomefeedMemoData, homefeedVoiceCheck, prepareExperienceVoice } from './content/experienceVoice.js';
 import { clarifySceneDialogue, currentStoryBrief, findCardSubject, SCENE_REVIEW, STORY_DEPTH, useFullScenes } from './content/homefeedStoryBrief.js';
 import { buildSituationTitleContract, type SituationTitleMode } from './content/situationTitleContract.js';
 import { selectBestTitleCandidate } from './content/titleCandidateSelection.js';
@@ -2428,6 +2429,7 @@ export interface ContentSource {
   generator?: ContentGeneratorProvider;
   articleType?: ArticleType;
   productInfo?: ProductInfo;
+  homefeedSeo?: boolean;
   personalExperience?: string;
   // [2026-09-01] AI 경험 생성 — personalExperience 가 비었을 때의 대안이다.
   //   메모가 있으면 그 범위 안에서만 1인칭을 쓰고, 비어 있고 이 값이 true 면
@@ -3393,7 +3395,9 @@ export function buildModeBasedPrompt(
   // [2026-11-03] 자유 문장 개인 프롬프트는 점검표가 비어 끝에 다시 안 보였다 — 원문을 근거 계약 바로 앞에 한 번 더.
   // [2026-11-25] A body length the user typed ("1500~2000자 이상") is stated once more, last, as a number.
   const customPromptReminder = [
+    homefeedSearchBrief(contentMode, source.homefeedSeo),
     contentMode === 'homefeed' ? HOMEFEED_VOICE : '',
+    buildHomefeedMemoData(source, contentMode),
     experienceVoice,
     appendRequestedLengthReminder(buildCustomPromptReminderBlock(source.customPrompt), source.customPrompt),
     usesIssueStoryTitle && resolveCategory(categoryHint) === 'entertainment' && useFullScenes(rawText, source.customPrompt)
@@ -7089,6 +7093,11 @@ async function generateStructuredContentInternal(
           systemPrompt = personaCard + '\n' + systemPrompt;
           console.log('[ContentGenerator] 🎭 페르소나 카드 prepend (skipDictInjection 모드)');
         }
+      }
+
+      if (!isV3Prompt) {
+        const voiceCheck = homefeedVoiceCheck(source, mode);
+        if (voiceCheck) systemPrompt += `\n\n${voiceCheck}`;
       }
 
       // ✅ [v2.10.172] 레거시 Gemini 본문 생성은 *반드시* grounding ON (팩트 보장)

@@ -163,7 +163,7 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
   emit(WIDEN_BAND_LOW, notice);
   const finish = (value: IssueHarnessResult, filledCount: number, lines: string[]): IssueCollectResult => {
     // Last step, after every repair round: a heading no search could fill gets one credited (watermarked) photo, not a blank.
-    const credited = applyCreditedFallback(value, shared.creditedFallbackSink, payload.headings.map(heading => heading.title), registry.hashes);
+    const credited = applyCreditedFallback(value, shared.creditedFallbackSink, payload.headings.map(heading => heading.title), registry.hashes, registry.frames, registry.panels);
     const creditedNote = credited.count ? creditedFallbackLine(credited.count) : undefined;
     if (creditedNote) emit(95, creditedNote);
     const finalCoverage = requiredCoverage(plan, value);
@@ -194,7 +194,7 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
     // Spend limited visual inspections on real blanks before looking for cleaner
     // alternatives. A mandatory role must still be repaired even with a fallback.
     const reserved = options.sceneResearch && options.visionRoute && payload.mainKeyword
-      ? applyCreditedFallback(current, shared.creditedFallbackSink, payload.headings.map(h => h.title), registry.hashes).headings
+      ? applyCreditedFallback(current, shared.creditedFallbackSink, payload.headings.map(h => h.title), registry.hashes, registry.frames, registry.panels).headings
       : [];
     const uncovered = new Set([...pending].filter(title => !reserved.includes(title) || currentGaps.some(g => g.heading === title)));
     const targets = uncovered.size ? uncovered : pending;

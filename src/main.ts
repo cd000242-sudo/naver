@@ -6991,11 +6991,14 @@ ipcMain.handle(
         source.isReviewType = isReviewType;
       }
 
+      if (contentMode === 'homefeed' && (payload.assembly as any).homefeedSeo === true) source.homefeedSeo = true;
       const personalExperience = String((payload.assembly as any).personalExperience || '').trim().slice(0, 4000);
       if (personalExperience) {
         source.personalExperience = personalExperience;
-        source.rawText = `${source.rawText}\n\n=== 작성자 직접 사용 메모 ===\n${personalExperience}`.trim();
-        console.log(`[Main] 쇼핑 실사용 메모 전달: ${personalExperience.length}자`);
+        if (contentMode !== 'homefeed') {
+          source.rawText = `${source.rawText}\n\n=== 작성자 직접 사용 메모 ===\n${personalExperience}`.trim();
+        }
+        console.log(`[Main] 작성자 경험 메모 전달: ${personalExperience.length}자`);
       }
 
       // [2026-09-01] AI 경험 생성 — 위 메모가 비었을 때만 뜻이 있는 옵션이다.

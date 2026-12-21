@@ -877,7 +877,7 @@
                                     style="width: 100%; padding: 0.7rem 0.5rem; background: var(--bg-tertiary); color: var(--text-muted); border: 2px solid var(--border-medium); border-radius: var(--radius-md); cursor: pointer; font-weight: 700; font-size: 0.8rem; transition: all 0.2s; display: flex; flex-direction: column; align-items: center; gap: 0.2rem;">
                                     <span style="font-size: 1.3rem;">🏠</span>
                                     <span>홈판</span>
-                                    <span style="font-size: 0.65rem; opacity: 0.9;">메인·추천 노출</span>
+                                    <span style="font-size: 0.65rem; opacity: 0.9;">기본 또는 검색 결합</span>
                                 </button>
                                 <button type="button" class="content-mode-help-btn" data-help-mode="homefeed"
                                     style="position: absolute; top: -6px; right: -6px; width: 20px; height: 20px; background: rgba(59, 130, 246, 0.9); color: white; border: 2px solid white; border-radius: 50%; font-size: 0.7rem; font-weight: 700; cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 4px rgba(0,0,0,0.3);">?</button>
@@ -933,7 +933,28 @@
                                 둡니다.
                             </div>
                             <div id="content-mode-description-homefeed" style="display: none;">
-                                <strong>🏠 홈판 모드:</strong> 네이버 홈 메인 및 추천 영역 노출을 목표로 하는 클릭 유도형 콘텐츠를 생성합니다.
+                                <fieldset id="homefeed-seo-options" style="margin: 0; padding: 0; border: 0; min-width: 0;">
+                                    <legend style="color: var(--text-strong); font-size: .87rem; font-weight: 700; padding: 0; margin-bottom: .6rem;">홈판 글쓰기 방식</legend>
+                                    <style>
+                                        #homefeed-seo-options .hf-options { padding-inline-end:min(14%,110px); display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr)); gap:8px; }
+                                        #homefeed-seo-options label { display:flex; align-items:flex-start; gap:10px; padding:12px; cursor:pointer; background:var(--bg-primary); border:1px solid var(--border-medium); border-radius:10px; color:var(--text-strong); }
+                                        #homefeed-seo-options label:has(input:checked) { border-color:#9269e8; box-shadow:inset 0 0 0 1px #9269e8; background:color-mix(in srgb,var(--bg-primary),#9163ef 11%); }
+                                        #homefeed-seo-options label:focus-within { outline:2px solid var(--text-strong); outline-offset:2px; }
+                                        #homefeed-seo-options input { flex:none; width:16px; height:16px; margin:2px 0 0; accent-color:#7842d6; cursor:pointer; }
+                                        #homefeed-seo-options b { display:block; margin-bottom:4px; font-size:.9rem; }
+                                        #homefeed-seo-options small { display:block; font-size:.8rem; line-height:1.55; }
+                                    </style>
+                                    <div class="hf-options">
+                                        <label for="homefeed-style-default">
+                                            <input type="radio" name="homefeed-style" id="homefeed-style-default" value="standard" checked>
+                                            <span><b>기본 홈판</b><small>흥미로운 장면으로 시작해 이야기의 흐름을 살립니다.</small></span>
+                                        </label>
+                                        <label for="homefeed-style-seo">
+                                            <input type="radio" name="homefeed-style" id="homefeed-style-seo" value="search">
+                                            <span><b>홈판 + 검색 (SEO)</b><small>장면으로 시작해 검색한 질문에 바로 답합니다.</small></span>
+                                        </label>
+                                    </div>
+                                </fieldset>
                             </div>
                             <div id="content-mode-description-mate" style="display: none;">
                                 <strong>🏅 네이버 메이트 모드:</strong> AI 브리핑 인용과 주제 전문성 신호를 목표로 하는 답변형 콘텐츠를 생성합니다. 한 주제 집중, 근거 중심, 정책 위험 최소화 구조를 적용합니다.
@@ -1396,6 +1417,7 @@
                                 placeholder="예: 가습기 물때 때문에 검색하셨다면 세척 주기부터 갈립니다&#10;줄바꿈으로 최대 3줄 (홈판 도입부 3줄 지정)"
                                 style="width: 100%; padding: 0.75rem; border: 1px solid var(--border-medium); border-radius: 8px; background: var(--bg-primary); color: var(--text-strong); font-size: 0.95rem; margin-bottom: 1rem; resize: vertical; font-family: inherit;"></textarea>
 
+                            <div id="extra-request-block">
                             <!-- [2026-08-05] 내 경험 메모 (선택) — 비워두면 기존과 동일하게 동작한다.
                                  채우면 프롬프트의 "사용자 메모가 있을 때만 1인칭" 조건이 비로소 참이 되고,
                                  근거 판정기(evidenceIntegrity)가 1차 경험으로 인정한다. -->
@@ -1403,17 +1425,29 @@
                                 style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; font-size: 0.88rem; color: var(--text-strong);">
                                 <span style="font-size: 1rem;">📝</span>
                                 <strong>내 경험 메모 (선택)</strong>
-                                <span style="font-size: 0.75rem; color: var(--text-muted); margin-left: auto;">적으면 그 범위 안에서만 1인칭으로 씁니다 · 비워두면 안 씁니다</span>
+                                <span style="font-size: 0.75rem; color: var(--text-muted); margin-left: auto;">직접 겪은 일과 그때의 판단을 우선 반영합니다</span>
                             </label>
                             <textarea id="unified-personal-experience" rows="3" maxlength="4000"
-                                placeholder="직접 겪은 것만 적어주세요. 언제·무엇을·어떤 조건에서 했고 결과가 어땠는지 구체적일수록 좋습니다.&#10;예: 3월에 신청했는데 소득 기준 서류를 빠뜨려서 반려됐고, 재신청은 다음 달에야 가능했습니다."
+                                placeholder="직접 겪은 장면과 생각이 달라진 계기를 짧게 적어 주세요.&#10;예를 들어, 공연장 맨 뒤에 앉았는데 반주가 멈춘 순간 관객의 노랫소리가 더 크게 들렸어요."
                                 style="width: 100%; padding: 0.75rem; border: 1px solid var(--border-medium); border-radius: 8px; background: var(--bg-primary); color: var(--text-strong); font-size: 0.95rem; margin-bottom: 1rem; resize: vertical; font-family: inherit;"></textarea>
+
+                            <!-- 작성자 메모 우선. 메모가 없으면 자료에 근거한 관찰을 적용한다. -->
+                            <label for="ai-experience-generation"
+                                style="display: flex; align-items: flex-start; gap: 0.5rem; margin-bottom: 1rem; padding: 0.7rem; background: rgba(168, 85, 247, 0.07); border: 1px solid rgba(168, 85, 247, 0.35); border-radius: 8px; font-size: 0.85rem; color: var(--text-secondary); cursor: pointer;"
+                                title="내 경험 메모가 있으면 메모를 우선합니다. 메모가 비어 있으면 자료에서 구체적인 장면을 골라 선택한 말투로 해석합니다.">
+                                <input type="checkbox" id="ai-experience-generation" checked style="width: 16px; height: 16px; margin-top: 0.15rem; cursor: pointer; accent-color: #a855f7;">
+                                <span>
+                                    <strong>AI 경험 · 관찰과 판단 더하기</strong>
+                                    <br><span style="font-size: 0.8rem;">메모가 있으면 그 안의 실제 경험을 먼저 씁니다. 비워 두면 자료 속 장면이나 수치를 해석하고, 겪지 않은 일은 체험담으로 쓰지 않습니다.</span>
+                                    <br><span style="font-size: 0.76rem; color: var(--text-muted);">제품 글에서는 제약 · 유보 · 비교를 살펴봅니다. 생성된 경험의 사실 여부는 작성자 책임입니다.</span>
+                                    <br><span id="ai-experience-mode-note" style="display: none; font-size: 0.78rem; color: #f59e0b;"></span>
+                                </span>
+                            </label>
 
                             <!-- [2026-09-12] 추가 요청사항 (선택) — 경험 메모와 같은 통로로 프롬프트에 실린다.
                                  배선은 이미 있었다(contentGenerator 제목 · contentJsonPromptFormat 본문). SEO·홈판·
                                  쇼핑·업체는 기본 프롬프트를 유지한 채 여기 적은 것이 더해지고, 사용자정의 모드만
                                  기본을 완전히 대체한다. 비워두면 예전과 똑같이 동작한다. -->
-                            <div id="extra-request-block">
                             <label for="unified-extra-request"
                                 style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; font-size: 0.88rem; color: var(--text-strong);">
                                 <span style="font-size: 1rem;">✍️</span>
@@ -1429,19 +1463,6 @@
                             </p>
                             </div>
                             <span id="extra-request-home" hidden></span>
-
-                            <!-- 작성자 메모 우선. 메모가 없으면 자료에 근거한 관찰을 적용한다. -->
-                            <label for="ai-experience-generation"
-                                style="display: flex; align-items: flex-start; gap: 0.5rem; margin-bottom: 1rem; padding: 0.7rem; background: rgba(168, 85, 247, 0.07); border: 1px solid rgba(168, 85, 247, 0.35); border-radius: 8px; font-size: 0.85rem; color: var(--text-secondary); cursor: pointer;"
-                                title="내 경험 메모가 있으면 메모를 우선합니다. 메모가 비어 있으면 자료에서 구체적인 장면을 골라 선택한 말투로 해석합니다.">
-                                <input type="checkbox" id="ai-experience-generation" checked style="width: 16px; height: 16px; margin-top: 0.15rem; cursor: pointer; accent-color: #a855f7;">
-                                <span>
-                                    <strong>AI 경험 · 관찰과 판단 더하기</strong>
-                                    <br><span style="font-size: 0.8rem;">내 경험 메모를 먼저 반영합니다. 메모가 없으면 글의 말투에 맞춰 장면이나 수치가 어떤 차이를 만드는지 짚습니다.</span>
-                                    <br><span style="font-size: 0.76rem; color: var(--text-muted);">제품 글에서는 제약 · 유보 · 비교를 살펴봅니다. 생성된 경험의 사실 여부는 작성자 책임입니다.</span>
-                                    <br><span id="ai-experience-mode-note" style="display: none; font-size: 0.78rem; color: #f59e0b;"></span>
-                                </span>
-                            </label>
 
                             <!-- 실시간 정보 수집 옵션 -->
                             <div

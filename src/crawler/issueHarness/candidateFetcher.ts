@@ -23,6 +23,8 @@ export interface FetchedCandidate {
   width: number;
   height: number;
   dhash: bigint;
+  panelPrint?: PanelPrint;
+  composition?: import('./photoComposition.js').Composition;
   /** Vision 게이트가 채우는 랭킹 신호 — 주체 단독 사진이면 true (콜라주보다 우선). */
   soloSubject?: boolean;
   /** Validated 0..100 signals from the same vision call; absent on the free caption route. */
@@ -51,6 +53,53 @@ async function fetchBuffer(url: string): Promise<Buffer | null> {
   } finally {
     clearTimeout(timer);
   }
+}
+
+// One 18x16 RGB thumbnail yields a 9x8 whole-image sample and four half-image samples.
+// Compare only full vs half, never two halves: repeated backdrops are not duplicate photos.
+export type PanelPrint = { ratio: number; full: Buffer; horizontal: Buffer[]; vertical: Buffer[] };
+
+export function makePanelPrint(rgb: Buffer, ratio: number): PanelPrint {
+  const sample = (x: number, y: number, dx: number, dy: number) => {
+    const out = Buffer.alloc(72 * 3);
+    for (let i = 0; i < out.length; i++) {
+      const start = (y + Math.floor(i / 27) * dy) * 54 + (x + Math.floor(i / 3) % 9 * dx) * 3 + i % 3;
+      const b = start + (dx - 1) * 3;
+      const row = (dy - 1) * 54;
+      out[i] = Math.round((rgb[start] + rgb[b] + rgb[start + row] + rgb[b + row]) / 4);
+    }
+    return out;
+  };
+  return {
+    ratio, full: sample(0,0,2,2),
+    horizontal: [sample(0,0,1,2), sample(9,0,1,2)],
+    vertical: [sample(0,0,2,1), sample(0,8,2,1)],
+  };
+}
+
+function nearCopy(full: Buffer, part: Buffer): boolean {
+  let distance = 0, contrast = 0;
+  for (let i = 0; i < full.length; i++) {
+    distance += Math.abs(full[i] - part[i]);
+    if (i >= 27) contrast += Math.abs(full[i] - full[i - 27]);
+  }
+  return contrast >= 9 * (full.length - 27) && distance <= 8 * full.length && 2 * distance < contrast;
+}
+
+export function sharesPanel(a?: PanelPrint, b?: PanelPrint): boolean {
+  if (!a || !b) return false;
+  const [wide,tall] = a.ratio >= b.ratio ? [a,b] : [b,a];
+  if (Math.abs(wide.ratio / tall.ratio - 2) > 0.12) return false;
+  return wide.horizontal.some(part => nearCopy(tall.full,part))
+    || tall.vertical.some(part => nearCopy(wide.full,part));
+}
+
+function grayscale(full: Buffer): Buffer {
+  const raw=Buffer.alloc(72);
+  for (let i=0;i<raw.length;i++) {
+    raw[i]=Math.round(full[i*3]*0.299 + full[i*3+1]*0.587 + full[i*3+2]*0.114);
+  }
+  return raw;
 }
 
 /** 64-bit difference hash (9x8 grayscale, row-wise gradient). */
@@ -102,13 +151,15 @@ export async function fetchAndValidateCandidate(
         console.log(`${LOG} ⏭️ 저해상도 제외 ${width}x${height}: ${url.slice(0, 70)}`);
         return null;
       }
-      const raw = await sharp(buffer).grayscale().resize(9, 8, { fit: 'fill' }).raw().toBuffer();
+      const pixels = await sharp(buffer).removeAlpha().toColourspace('srgb').resize(18, 16, { fit: 'fill' }).raw().toBuffer();
+      const panelPrint = makePanelPrint(pixels, width / height);
       return {
         candidate: url === candidate.url ? candidate : { ...candidate, url },
         buffer,
         width,
         height,
-        dhash: computeDhashFromRaw(raw),
+        dhash: computeDhashFromRaw(grayscale(panelPrint.full)),
+        panelPrint,
       };
     } catch (error) {
       console.warn(`${LOG} ⚠️ 디코딩 실패: ${(error as Error).message}`);

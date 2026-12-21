@@ -4,7 +4,8 @@
 // the owner ruled out stay excluded. Pure logic: the vision gate reports candidates into a shared sink while the run goes
 // on, and the collection run applies them once, after every repair round has ended.
 
-import { hammingDistance, type FetchedCandidate } from './candidateFetcher.js';
+import { diversifyFrames, type Composition } from './photoComposition.js';
+import { hammingDistance, sharesPanel, type FetchedCandidate, type PanelPrint } from './candidateFetcher.js';
 import type { IssueCandidateImage, IssueHarnessResult } from './types.js';
 
 /**
@@ -47,12 +48,14 @@ export function isRiskyPressUrl(url: string | undefined): boolean {
 
 /** A photo that passed relevance, section and quality checks and failed only because of a watermark / overlay. */
 export interface OverlayOnlyEntry {
+  composition?: Composition;
   candidate: IssueCandidateImage;
   evidenceLevel?: FetchedCandidate['evidenceLevel'];
   soloSubject?: boolean;
   relevanceScore?: number;
   qualityScore?: number;
   dhash?: bigint;
+  panelPrint?: PanelPrint;
 }
 
 /** heading (trimmed) -> overlay-only photos judged for it. A shared accumulator, like attemptedUrlsByHeading. */
@@ -68,7 +71,8 @@ export function addOverlayOnly(sink: CreditedFallbackSink, heading: string, item
   sink.set(key, [...list, {
     candidate: { ...item.candidate, width: item.width, height: item.height },
     evidenceLevel: item.evidenceLevel, soloSubject: item.soloSubject,
-    relevanceScore: item.relevanceScore, qualityScore: item.qualityScore, dhash: item.dhash,
+    relevanceScore: item.relevanceScore, qualityScore: item.qualityScore, dhash: item.dhash, composition: item.composition,
+    ...(item.panelPrint ? { panelPrint: item.panelPrint } : {}),
   }]);
 }
 
@@ -89,13 +93,18 @@ function scenePriority(entry: OverlayOnlyEntry): number {
   return entry.evidenceLevel === 'direct' ? 2 : entry.evidenceLevel === 'context' ? 1 : 0;
 }
 
-function pickCreditedPhoto(entries: readonly OverlayOnlyEntry[], placedUrls: ReadonlySet<string>, placedHashes: readonly bigint[], title: string): OverlayOnlyEntry | undefined {
+function pickCreditedPhoto(
+  entries: readonly OverlayOnlyEntry[], placedUrls: ReadonlySet<string>, placedHashes: readonly bigint[],
+  title: string, frames: readonly Composition[], panels: readonly PanelPrint[],
+): OverlayOnlyEntry | undefined {
   const cover = /썸네일|대표\s*이미지/.test(title);
   const ranked = [...entries].sort((a, b) => scenePriority(b) - scenePriority(a)
     || (cover ? Number(b.soloSubject === true) - Number(a.soloSubject === true) : 0)
     || score(b.relevanceScore) - score(a.relevanceScore) || score(b.qualityScore) - score(a.qualityScore));
-  return ranked.find((entry) => creditable(entry) && !placedUrls.has(entry.candidate.url)
+  const eligible = ranked.filter((entry) => creditable(entry) && !placedUrls.has(entry.candidate.url)
+    && !panels.some(panel => sharesPanel(panel, entry.panelPrint))
     && !(entry.dhash !== undefined && placedHashes.some((hash) => hammingDistance(hash, entry.dhash as bigint) <= SAME_PHOTO_DISTANCE)));
+  return diversifyFrames(eligible,{hashes:placedHashes,frames})[0];
 }
 
 export interface CreditedFallbackOutcome {
@@ -115,20 +124,26 @@ export function applyCreditedFallback(
   sink: CreditedFallbackSink | undefined,
   headings: readonly string[],
   placedHashes: readonly bigint[] = [],
+  placedFrames: readonly Composition[] = [],
+  placedPanels: readonly PanelPrint[] = [],
 ): CreditedFallbackOutcome {
   if (!sink || sink.size === 0) return { result, count: 0, headings: [] };
   const images = { ...result.images };
   const candidates = { ...result.candidates };
   const usedUrls = new Set(Object.values(result.images).flat());
   const usedHashes = [...placedHashes];
+  const frames: Composition[] = [...placedFrames];
+  const panels = [...placedPanels];
   const filled: string[] = [];
   const priority = (title: string) => Math.max(0, ...(sink.get(title.trim()) ?? []).filter(creditable).map(scenePriority));
   for (const title of [...headings].sort((a, b) => priority(b) - priority(a))) {
     if ((images[title]?.length ?? 0) > 0) continue;
-    const picked = pickCreditedPhoto(sink.get(title.trim()) ?? [], usedUrls, usedHashes, title);
+    const picked = pickCreditedPhoto(sink.get(title.trim()) ?? [], usedUrls, usedHashes, title, frames, panels);
     if (!picked) continue;
     const { url } = picked.candidate;
     usedUrls.add(url);
+    if (picked.composition) frames.push(picked.composition);
+    if (picked.panelPrint) panels.push(picked.panelPrint);
     if (picked.dhash !== undefined) usedHashes.push(picked.dhash);
     images[title] = [url];
     candidates[title] = [...(candidates[title] ?? []), {
