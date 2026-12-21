@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T20:25:30.744Z",
+ "builtAt": "2026-12-21T20:35:34.332Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,62 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 11,
+   "articles90": 12,
    "recent20": 6,
    "press": 10,
-   "firstArticleAt": "2026-12-21T19:58:00.000Z",
+   "firstArticleAt": "2026-12-21T20:00:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "북미 건설기계 수출 30% 뛰었다…신흥시장도 회복 조짐",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-21T20:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005458507?sid=101"
+    },
+    {
+     "title": "코대원에스시럽 650억 시장 특허전…제네릭 출시 빨라졌다",
+     "press": "medicaltimes.com",
+     "publishedAt": "2026-12-21T20:30:00.000Z",
+     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172651&ref=naverpc"
+    },
     {
      "title": "단양신활력사업단·구경시장, 26일 '송년 단올 상생마켓'",
      "press": "ccdailynews.com",
      "publishedAt": "2026-12-21T20:24:00.000Z",
      "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2457867"
+    }
+   ]
+  },
+  {
+   "keyword": "동지",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 5,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-21T19:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'동지' 전북은 초미세먼지 나쁨…낮 5~9도 가끔 구름",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T20:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014398101?sid=102"
     },
     {
-     "title": "재초환 폐지 ‘삭발’ 조합장들, 吳 시장 만난다",
-     "press": "dnews.co.kr",
-     "publishedAt": "2026-12-21T20:20:00.000Z",
-     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612211506082360237"
+     "title": "새알심은 나이만큼?…'작은 설' 동지, 오늘 팥죽 드셨나요",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-21T20:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938605?sid=102"
     },
     {
-     "title": "베트남 시장에 초하루·보름 채식 음식이 늘어나는 까닭",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-12-21T20:20:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=427480"
+     "title": "[오늘의 날씨] 대구·경북(22일, 화)…'동지' 아침 추위, 낮 4~9도",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T20:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357855?sid=102"
     }
    ]
   },
@@ -48,10 +80,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-21T18:56:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-21T19:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -76,44 +108,13 @@
    ]
   },
   {
-   "keyword": "복무에 선택적 모병제",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T19:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[사설] 선택적 모병제, 병력 공백 막을 실질적 유인책 마련해야",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-21T20:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003711100?sid=110"
-    },
-    {
-     "title": "‘3년 복무, 최대 1억 목돈’ 선택적 모병제 내년 하반기 도입",
-     "press": "donga.com",
-     "publishedAt": "2026-12-21T19:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771508?sid=100"
-    },
-    {
-     "title": "3년 복무에 최대 1억 원 목돈 마련…국방부, 내년 '선택적 모병제' 시행",
-     "press": "goodmorningcc.com",
-     "publishedAt": "2026-12-21T19:06:00.000Z",
-     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458126"
-    }
-   ]
-  },
-  {
    "keyword": "진성 2세 포기 이유",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-21T19:58:00.000Z",
    "exclusive": false,
@@ -136,6 +137,39 @@
      "press": "jemin.com",
      "publishedAt": "2026-12-21T19:58:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=854108"
+    }
+   ]
+  },
+  {
+   "keyword": "복무에 선택적 모병제",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T19:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[사설] 선택적 모병제, 병력 공백 막을 실질적 유인책 마련해야",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-21T20:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003711100?sid=110"
+    },
+    {
+     "title": "‘3년 복무, 최대 1억 목돈’ 선택적 모병제 내년 하반기 도입",
+     "press": "donga.com",
+     "publishedAt": "2026-12-21T19:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771508?sid=100"
+    },
+    {
+     "title": "3년 복무에 최대 1억 원 목돈 마련…국방부, 내년 '선택적 모병제' 시행",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-21T19:06:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458126"
     }
    ]
   }
