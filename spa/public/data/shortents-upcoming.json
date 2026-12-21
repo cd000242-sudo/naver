@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T02:07:52.794Z",
+ "builtAt": "2026-12-21T02:17:57.116Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 67,
-   "recent20": 12,
-   "press": 52,
-   "firstArticleAt": "2026-12-21T00:52:00.000Z",
+   "articles90": 66,
+   "recent20": 13,
+   "press": 51,
+   "firstArticleAt": "2026-12-21T00:59:00.000Z",
    "exclusive": true,
-   "capped": true,
+   "capped": false,
    "samples": [
     {
-     "title": "현대차, 제11회 현대키즈모터쇼 공모전 개최",
-     "press": "econonews.co.kr",
-     "publishedAt": "2026-12-21T02:06:00.000Z",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=448968"
+     "title": "현대차, 국내 첫 수소전기 저상 광역버스 출시",
+     "press": "asiaa.co.kr",
+     "publishedAt": "2026-12-21T02:16:00.000Z",
+     "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=276930"
     },
     {
-     "title": "현대차 주가 8%대 급등… 이재용 GV90 구매에 삼성과 협력 확대 기대",
-     "press": "mediawatch.kr",
-     "publishedAt": "2026-12-21T02:02:00.000Z",
-     "link": "https://www.mediawatch.kr/news/article.html?no=262203"
+     "title": "\"휠체어도 타는 첫 수소 저상 광역버스로 광역노선 수요 잡는다\" 현대차...",
+     "press": "catchnews.kr",
+     "publishedAt": "2026-12-21T02:14:00.000Z",
+     "link": "https://www.catchnews.kr/news/articleView.html?idxno=131783"
     },
     {
-     "title": "테슬라, 전기차 브랜드 선호도 72.3%…현대차·기아 압도",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-21T02:00:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095558"
+     "title": "현대차, '제11회 키즈모터쇼' 공모전 개최…첫 오프라인 본선 진행",
+     "press": "financialpost.co.kr",
+     "publishedAt": "2026-12-21T02:14:00.000Z",
+     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=307887"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 55,
-   "recent20": 15,
-   "press": 45,
-   "firstArticleAt": "2026-12-21T00:49:00.000Z",
+   "articles90": 51,
+   "recent20": 13,
+   "press": 41,
+   "firstArticleAt": "2026-12-21T01:06:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "靑, 지지율 20%대 추락에 \"비상한 각오…국민 삶 직결된 문제에 최선\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-21T02:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000563689?sid=100"
+     "title": "靑, 李대통령 지지율 하락에 \"비상한 각오, 최선 다하겠다\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-21T02:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005458097?sid=100"
     },
     {
-     "title": "이재명 대통령 국정 지지율 추이 [리얼미터]",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-21T02:06:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246654"
+     "title": "李지지율·민주당, 현정부 출범후 최저…'지지율 쌍끌이 하락'[아경-리얼...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-21T02:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005859044?sid=100"
     },
     {
-     "title": "'2'로 앞자리 바뀐 李 지지율 전광판, '호남' 집토끼마저 떠났다…왜?",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-21T02:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144767?sid=100"
+     "title": "‘조희대 탄핵’ 압박했던 김어준, 지지율 하락에 “드디어 2자 찍어··...",
+     "press": "weekly.khan.co.kr",
+     "publishedAt": "2026-12-21T02:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/033/0000054214?sid=100"
     }
    ]
   },
@@ -80,23 +80,23 @@
     "nate"
    ],
    "articles90": 40,
-   "recent20": 4,
+   "recent20": 2,
    "press": 40,
    "firstArticleAt": "2026-12-21T01:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "LG CNS, 가트너 피지컬 AI 서비스 보고서 등재…국내 기업 유일",
+     "press": "updownnews.co.kr",
+     "publishedAt": "2026-12-21T02:10:00.000Z",
+     "link": "https://www.updownnews.co.kr/news/articleView.html?idxno=320118"
+    },
+    {
      "title": "LGCNS 가트너 '피지컬 AI 서비스' 보고서 등재, 국내 기업 가운데 유일",
      "press": "businesspost.co.kr",
      "publishedAt": "2026-12-21T02:04:00.000Z",
      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454921"
-    },
-    {
-     "title": "LG CNS, 가트너 ‘피지컬 AI 서비스’ 보고서 韓 기업 유일 등재",
-     "press": "inthenews.co.kr",
-     "publishedAt": "2026-12-21T01:54:00.000Z",
-     "link": "https://www.inthenews.co.kr/news/article.html?no=96179"
     },
     {
      "title": "LG CNS, 피지컬 AI 글로벌 경쟁력 입증…가트너 보고서 국내 최초 등재",
@@ -111,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 37,
-   "recent20": 5,
-   "press": 36,
-   "firstArticleAt": "2026-12-21T00:39:00.000Z",
+   "articles90": 33,
+   "recent20": 2,
+   "press": 32,
+   "firstArticleAt": "2026-12-21T00:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -144,13 +144,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 39,
-   "recent20": 3,
-   "press": 36,
-   "firstArticleAt": "2026-12-21T00:39:00.000Z",
+   "articles90": 33,
+   "recent20": 2,
+   "press": 30,
+   "firstArticleAt": "2026-12-21T00:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "12월 수출 789억弗 또 ‘역대 최대’",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-21T02:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002739727?sid=101"
+    },
     {
      "title": "반도체 수출 393억 달러 사상 최대…韓 수출, 한 달 만에 역대 최대치 경...",
      "press": "thepublic.kr",
@@ -162,12 +168,6 @@
      "press": "mbn.mk.co.kr",
      "publishedAt": "2026-12-21T01:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001983557?sid=101"
-    },
-    {
-     "title": "12월 중순 수출 789억달러 역대 최대…절반이 반도체",
-     "press": "tbs.seoul.kr",
-     "publishedAt": "2026-12-21T01:49:00.000Z",
-     "link": "http://tbs.seoul.kr/news/newsView.do?typ_800=1&idx_800=3539031&seq_800=20531940"
     }
    ]
   },
@@ -176,13 +176,19 @@
    "sources": [
     "daum"
    ],
-   "articles90": 29,
-   "recent20": 9,
-   "press": 29,
-   "firstArticleAt": "2026-12-21T00:38:00.000Z",
+   "articles90": 26,
+   "recent20": 6,
+   "press": 26,
+   "firstArticleAt": "2026-12-21T00:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "내년 1분기 전기요금 동결",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-21T02:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002739731?sid=101"
+    },
     {
      "title": "한국전력 연료비조정단가 19분기 연속 동결, 유가 상승에도 전기요금 고...",
      "press": "businesspost.co.kr",
@@ -194,12 +200,6 @@
      "press": "inews24.com",
      "publishedAt": "2026-12-21T02:02:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/031/0001085704?sid=101"
-    },
-    {
-     "title": "내년 1분기 전기요금 동결…연료비 조정단가 ‘＋5원’ 유지",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-21T02:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574033?sid=101"
     }
    ]
   },
@@ -208,10 +208,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 26,
-   "recent20": 4,
+   "articles90": 23,
+   "recent20": 1,
    "press": 22,
-   "firstArticleAt": "2026-12-21T01:01:00.000Z",
+   "firstArticleAt": "2026-12-21T01:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -222,16 +222,49 @@
      "link": "https://www.thepublic.kr/news/articleView.html?idxno=332405"
     },
     {
-     "title": "'대법원장 탄핵심판' 본격 심리 시작...曺 측 \"소추권남용 중점\" 답변서",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-21T01:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396604?sid=100"
-    },
-    {
      "title": "순방 마친 이 대통령 귀국…지지율 하락·대법원장 탄핵 등 현안 산적",
      "press": "news-s.kr",
      "publishedAt": "2026-12-21T01:56:00.000Z",
      "link": "https://news-s.kr/view.html?id=L261221104723b676"
+    },
+    {
+     "title": "'대법원장 탄핵심판' 본격 심리 시작...曺 측 \"소추권남용 중점\" 답변서",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-21T01:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396604?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "전국법관대표회의 임시회의",
+   "sources": [
+    "nate",
+    "daum"
+   ],
+   "articles90": 35,
+   "recent20": 10,
+   "press": 18,
+   "firstArticleAt": "2026-12-21T01:37:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[단독] 법관대표회의, 2027년 초 임시회의 재소집 논의",
+     "press": "lawtimes.co.kr",
+     "publishedAt": "2026-12-21T02:14:00.000Z",
+     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231439"
+    },
+    {
+     "title": "'90명 참석' 전국법관대표회의 임시회의 개의…조희대 탄핵 입장 논의",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-21T02:12:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107472"
+    },
+    {
+     "title": "[포토] 탄핵소추 입장 논의 전국법관대표회의",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-21T02:08:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459151"
     }
    ]
   },
@@ -241,10 +274,10 @@
     "google",
     "daum"
    ],
-   "articles90": 21,
-   "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-12-21T00:38:00.000Z",
+   "articles90": 19,
+   "recent20": 3,
+   "press": 17,
+   "firstArticleAt": "2026-12-21T00:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -269,50 +302,23 @@
    ]
   },
   {
-   "keyword": "전국법관대표회의 임시회의",
-   "sources": [
-    "nate",
-    "daum"
-   ],
-   "articles90": 31,
-   "recent20": 19,
-   "press": 16,
-   "firstArticleAt": "2026-12-21T01:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 사법연수원서 열린 전국법관대표회의",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-21T02:06:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459144"
-    },
-    {
-     "title": "전국법관대표회의 온라인 참석자 확인",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T02:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014396090?sid=102"
-    },
-    {
-     "title": "전국법관대표회의 국민의례",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T02:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014396097?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "어벤져스 둠스데이 첫 주말 흥행 1위",
    "sources": [
     "nate"
    ],
-   "articles90": 16,
+   "articles90": 15,
    "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-21T00:40:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-21T01:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'둠스데이', 개봉 4일 만에 200만 돌파…관객들 혹평은 여전",
+     "press": "star.ytn.co.kr",
+     "publishedAt": "2026-12-21T02:10:00.000Z",
+     "link": "https://m.entertain.naver.com/article/052/0002449708"
+    },
     {
      "title": "'어벤져스: 둠스데이', 개봉 첫 주말 글로벌 수입 1조 3000억 돌파",
      "press": "news.jtbc.co.kr",
@@ -324,45 +330,6 @@
      "press": "kmib.co.kr",
      "publishedAt": "2026-12-21T01:58:00.000Z",
      "link": "https://m.entertain.naver.com/article/005/0001892470"
-    },
-    {
-     "title": "‘어벤져스: 둠스데이’, 개봉 첫주 관객 277만 돌파…혹평 속 1위",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-21T01:56:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612210065?mtm_campaign=naver"
-    }
-   ]
-  },
-  {
-   "keyword": "발언하는 장동혁 대표",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 18,
-   "recent20": 6,
-   "press": 15,
-   "firstArticleAt": "2026-12-21T00:39:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장동혁 \"민주당이 할 일, 홍보·설득 아닌 사과와 탄핵안 철회\"",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-21T02:06:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459152"
-    },
-    {
-     "title": "장동혁, 김민석 ‘曺 탄핵 성장통’ 발언에 “조폭·일진들이 하는 소리...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-21T02:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771261?sid=100"
-    },
-    {
-     "title": "미래기금서 19조 여원 증시 투입?...장동혁 \"이재명 리딩방 시즌2\"",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-21T02:04:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332410"
     }
    ]
   },
@@ -371,10 +338,10 @@
    "sources": [
     "daum"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 15,
-   "firstArticleAt": "2026-12-21T00:39:00.000Z",
+   "articles90": 17,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-21T00:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -399,22 +366,55 @@
    ]
   },
   {
+   "keyword": "발언하는 장동혁 대표",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 14,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-21T00:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "장동혁 \"민주당이 할 일, 홍보·설득 아닌 사과와 탄핵안 철회\"",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-21T02:06:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459152"
+    },
+    {
+     "title": "장동혁, 김민석 ‘曺 탄핵 성장통’ 발언에 “조폭·일진들이 하는 소리...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-21T02:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771261?sid=100"
+    },
+    {
+     "title": "대법원장 탄핵에 한술 더 뜬 김민석...장동혁 \"딱 조폭 일진들이 하는 ...",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-21T02:04:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332409"
+    }
+   ]
+  },
+  {
    "keyword": "윤주모, 김추월 딸이자 셰프",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
    "firstArticleAt": "2026-12-21T00:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "셰프 윤나라 “아버지는 무대 미술 감독, 어머니가 배우 김추월”",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-21T01:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574032?sid=102"
+     "title": "'흑백요리사2' 윤나라, 배우 김추월 딸이었다",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-21T02:16:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006428585"
     },
     {
      "title": "'흑백요리사2' 윤주모, 알고보니 배우 김추월 딸이었다…\"父는 미술감독...",
@@ -423,10 +423,10 @@
      "link": "https://m.entertain.naver.com/article/445/0000499764"
     },
     {
-     "title": "‘흑백’ 윤주모, 알고 보니 배우 딸… “父는 무대감독”",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-21T01:46:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001156003"
+     "title": "셰프 윤나라 “아버지는 무대 미술 감독, 어머니가 배우 김추월”",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-21T01:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574032?sid=102"
     }
    ]
   },
@@ -435,30 +435,30 @@
    "sources": [
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
    "firstArticleAt": "2026-12-21T00:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "정읍시, 전 시민 민생지원금 30만원…1월 11일부터 신청",
+     "press": "jjan.kr",
+     "publishedAt": "2026-12-21T02:14:00.000Z",
+     "link": "https://www.jjan.kr/article/20261221500060"
+    },
+    {
+     "title": "정읍시, 1인당 30만원 민생지원금…1월11일부터 신청 가능",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T02:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009356185?sid=102"
+    },
+    {
      "title": "정읍시, 전 시민 1인당 30만원 민생지원금 지급…내년 1월 11일부터 신청",
      "press": "eroun.net",
      "publishedAt": "2026-12-21T01:54:00.000Z",
      "link": "https://www.eroun.net/news/articleView.html?idxno=99784"
-    },
-    {
-     "title": "\"4인 가족이면 120만원\"…새해 민생지원금 풀린다",
-     "press": "wowtv.co.kr",
-     "publishedAt": "2026-12-21T01:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/215/0001276910?sid=103"
-    },
-    {
-     "title": "[정읍 소식]전 시민에 민생지원금 30만원 지급",
-     "press": "sidae.com",
-     "publishedAt": "2026-12-21T01:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/417/0001168604?sid=102"
     }
    ]
   },
@@ -498,9 +498,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1061,
-  "matched": 495,
-  "avgLeadMin": 833,
+  "flagged": 1053,
+  "matched": 493,
+  "avgLeadMin": 826,
   "recent": [
    {
     "keyword": "코스피 상승 시작",
