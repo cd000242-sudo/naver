@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T18:34:46.421Z",
+ "builtAt": "2026-12-21T18:44:50.020Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,21 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 26,
+ "measured": 29,
  "candidates": [
   {
    "keyword": "대법원장 규탄 결의안 가결",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 10,
    "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-21T17:09:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-21T17:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"눈발도 막지 못했다\"… '李 대통령 모교' 중앙대, 조희대 대법원장 탄...",
+     "press": "news.unn.net",
+     "publishedAt": "2026-12-21T18:36:00.000Z",
+     "link": "https://news.unn.net/news/articleView.html?idxno=603034"
+    },
     {
      "title": "1시간도 안 돼 정족수…연세대 ‘曺 탄핵 규탄’ 3767명 운집",
      "press": "seoul.co.kr",
@@ -34,12 +39,6 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-21T18:13:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000938604?sid=102"
-    },
-    {
-     "title": "부산대 학생총회, 대법원장 탄핵소추 규탄안 가결",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-21T18:02:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459438"
     }
    ]
   },
@@ -50,7 +49,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 1,
    "press": 3,
    "firstArticleAt": "2026-12-21T17:22:00.000Z",
    "exclusive": false,
@@ -79,7 +78,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1098,
+  "flagged": 1097,
   "matched": 463,
   "avgLeadMin": 728,
   "recent": [
