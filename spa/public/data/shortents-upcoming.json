@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T07:50:09.914Z",
+ "builtAt": "2026-12-21T08:00:13.637Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,30 +16,62 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 67,
-   "recent20": 10,
-   "press": 59,
-   "firstArticleAt": "2026-12-21T06:23:00.000Z",
-   "exclusive": true,
+   "articles90": 60,
+   "recent20": 8,
+   "press": 55,
+   "firstArticleAt": "2026-12-21T06:32:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "전국법관대표회의 \"대법원장 탄핵소추에 깊은 우려와 유감\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T07:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938477?sid=102"
+     "title": "전국법관대표회의, 대법원장 탄핵소추에 “깊은 우려와 유감”",
+     "press": "knnews.co.kr",
+     "publishedAt": "2026-12-21T07:56:00.000Z",
+     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1557997"
     },
     {
-     "title": "전국법관대표회의 \"대법원장 탄핵소추·직무정지 깊은 우려\"",
-     "press": "newsverse.kr",
-     "publishedAt": "2026-12-21T07:44:00.000Z",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12326"
+     "title": "법관대표회의, 대법원장 탄핵에 ‘우려와 유감’…조희대 측 “소추권 ...",
+     "press": "ilyo.co.kr",
+     "publishedAt": "2026-12-21T07:54:00.000Z",
+     "link": "https://ilyo.co.kr/?ac=article_view&entry_id=514170"
     },
     {
-     "title": "대전고법 판사들 \"대법원장 탄핵소추에 깊은 유감\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-21T07:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222513?sid=102"
+     "title": "전국법관대표회의 \"대법원장 탄핵소추·직무정지에 깊은 우려·유감\"",
+     "press": "inews365.com",
+     "publishedAt": "2026-12-21T07:52:00.000Z",
+     "link": "https://www.inews365.com/news/article.html?no=948992"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵소추",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 51,
+   "recent20": 25,
+   "press": 39,
+   "firstArticleAt": "2026-12-21T07:18:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헌재, 재판관회의 개최…'조희대 탄핵심판' 본궤도",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-21T07:58:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097769"
+    },
+    {
+     "title": "전국법관대표회의, 대법원장 탄핵소추에 “깊은 우려와 유감”",
+     "press": "knnews.co.kr",
+     "publishedAt": "2026-12-21T07:56:00.000Z",
+     "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1557997"
+    },
+    {
+     "title": "경기 지역 대학들도 ‘조희대 탄핵 규탄’ 학생총회 움직임",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-21T07:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002837856?sid=102"
     }
    ]
   },
@@ -48,9 +80,9 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 65,
-   "recent20": 8,
-   "press": 40,
+   "articles90": 64,
+   "recent20": 4,
+   "press": 39,
    "firstArticleAt": "2026-12-21T07:00:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -80,62 +112,30 @@
    "sources": [
     "daum"
    ],
-   "articles90": 39,
-   "recent20": 10,
-   "press": 32,
+   "articles90": 42,
+   "recent20": 9,
+   "press": 34,
    "firstArticleAt": "2026-12-21T06:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'천안·아산·서산·당진' 경제자유구역 지정",
-     "press": "news1.kr",
+     "title": "충남 4개 지구, 경제자유구역 지정…글로벌 첨단산업 거점 육성",
+     "press": "newsfreezone.co.kr",
+     "publishedAt": "2026-12-21T07:56:00.000Z",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725442"
+    },
+    {
+     "title": "충남경제자유구역청 어디에?",
+     "press": "goodmorningcc.com",
+     "publishedAt": "2026-12-21T07:50:00.000Z",
+     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458116"
+    },
+    {
+     "title": "충남경제자유구역 '새로운 성장축' 확보…32조 경제효과 실현이 관건",
+     "press": "greened.kr",
      "publishedAt": "2026-12-21T07:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009357439?sid=102"
-    },
-    {
-     "title": "충남, 12년 만에 경제자유구역 지정…천안·아산·서산·당진 253만 평",
-     "press": "cc.newdaily.co.kr",
-     "publishedAt": "2026-12-21T07:48:00.000Z",
-     "link": "https://cc.newdaily.co.kr/site/data/html/2026/12/21/2026122150360.html"
-    },
-    {
-     "title": "충남경제자유구역 지정…4개 시 8.36㎢ 비수도권 최대",
-     "press": "weekly.hankooki.com",
-     "publishedAt": "2026-12-21T07:46:00.000Z",
-     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199932"
-    }
-   ]
-  },
-  {
-   "keyword": "징역 5년 선고",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 29,
-   "recent20": 4,
-   "press": 29,
-   "firstArticleAt": "2026-12-21T06:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "횡령·배임 홍원식 전 남양유업 회장, 항소심서 징역 5년…법정구속",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-21T07:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574141?sid=102"
-    },
-    {
-     "title": "채상병 특검, '이종섭 호주도피' 尹 항소심 징역 5년 구형…1심은 무죄",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-21T07:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003168877?sid=102"
-    },
-    {
-     "title": "'배임' 홍원식 남양 前회장 2심서 징역 3년→5년…법정구속",
-     "press": "seouleconews.com",
-     "publishedAt": "2026-12-21T07:34:00.000Z",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95801"
+     "link": "https://www.greened.kr/news/articleView.html?idxno=358170"
     }
    ]
   },
@@ -144,30 +144,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 28,
-   "recent20": 7,
-   "press": 28,
-   "firstArticleAt": "2026-12-21T06:22:00.000Z",
+   "articles90": 31,
+   "recent20": 10,
+   "press": 29,
+   "firstArticleAt": "2026-12-21T06:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한국투자증권, 연금저축 일임 '개인연금 MP랩' 출시",
-     "press": "bizwnews.com",
-     "publishedAt": "2026-12-21T07:46:00.000Z",
-     "link": "http://www.bizwnews.com/news/articleView.html?idxno=155900"
+     "title": "한국투자증권, 연금저축 알아서 굴려 주는 '개인연금 MP랩' 출시",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-21T07:58:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572642"
     },
     {
-     "title": "내년 국민연금 보험료 또 오른다…매달 얼마 더 내야 하나? [집중진단]",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-21T07:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550589?sid=101"
+     "title": "신한은행, 퇴직연금 AI 일임서비스 출시…ETF 300종 활용 맞춤형 자산관...",
+     "press": "todayeconomic.com",
+     "publishedAt": "2026-12-21T07:58:00.000Z",
+     "link": "https://www.todayeconomic.com/news/article.html?no=33376"
     },
     {
-     "title": "신한은행, 퇴직연금 일임서비스 출시…새마을금고 금융사기 예방·경남...",
-     "press": "sateconomy.co.kr",
-     "publishedAt": "2026-12-21T07:40:00.000Z",
-     "link": "https://sateconomy.co.kr/news/view/1065592924122352"
+     "title": "공무원연금공단, '감사 비전 선포식' 개최…\"청렴·윤리\" 강조",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-21T07:58:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199927"
+    }
+   ]
+  },
+  {
+   "keyword": "징역 5년 선고",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 28,
+   "recent20": 2,
+   "press": 28,
+   "firstArticleAt": "2026-12-21T06:31:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'이종섭 해외 도피 혐의' 尹, 항소심서도 징역 5년 구형",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-21T07:58:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097779"
+    },
+    {
+     "title": "'배임' 홍원식 전 남양유업 회장, 2심 징역 5년...법정구속",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T07:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002449920?sid=102"
+    },
+    {
+     "title": "횡령·배임 홍원식 전 남양유업 회장, 항소심서 징역 5년…법정구속",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-21T07:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574141?sid=102"
     }
    ]
   },
@@ -177,7 +209,7 @@
     "nate"
    ],
    "articles90": 22,
-   "recent20": 2,
+   "recent20": 1,
    "press": 22,
    "firstArticleAt": "2026-12-21T06:43:00.000Z",
    "exclusive": false,
@@ -210,61 +242,29 @@
     "google"
    ],
    "articles90": 18,
-   "recent20": 2,
+   "recent20": 3,
    "press": 18,
-   "firstArticleAt": "2026-12-21T06:22:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-21T06:32:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "방송통신전파진흥원, 노사 공동 '태양광 발전설비 착공식' 개최",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-21T07:56:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7199904"
+    },
+    {
+     "title": "남동발전, 400MW 해남 태양광 금융약정…태양광 첫 국민성장펀드 투입",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-21T07:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006428803?sid=101"
+    },
     {
      "title": "충남도, 도유지 태양광으로 전력 수요 대비... 1호기 성과 따라 2·3호기...",
      "press": "ohmynews.com",
      "publishedAt": "2026-12-21T07:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/047/0002540274?sid=100"
-    },
-    {
-     "title": "주목받는 '충남공유지 태양광발전'… 李대통령, 충남지사에 응원문자",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T07:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938472?sid=100"
-    },
-    {
-     "title": "[공기업 NOW] 한국남동발전·인천관광공사",
-     "press": "wikileaks-kr.org",
-     "publishedAt": "2026-12-21T07:28:00.000Z",
-     "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196697"
-    }
-   ]
-  },
-  {
-   "keyword": "헌재 조희대 탄핵심판 논의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 18,
-   "recent20": 5,
-   "press": 17,
-   "firstArticleAt": "2026-12-21T06:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 헌재, '조희대 탄핵심판' 재판관회의 관련 곧 브리핑",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T07:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002449909?sid=102"
-    },
-    {
-     "title": "헌재, 재판관회의 시작…11일 만에 '조희대 탄핵심판' 논의 예상",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-21T07:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983607?sid=102"
-    },
-    {
-     "title": "의왕시의회 국민의힘 의원들 “조희대 대법원장 탄핵소추는 의회 폭거”...",
-     "press": "viva100.com",
-     "publishedAt": "2026-12-21T07:44:00.000Z",
-     "link": "https://www.viva100.com/article/20261221501091"
     }
    ]
   },
@@ -273,10 +273,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 61,
-   "recent20": 5,
+   "articles90": 60,
+   "recent20": 3,
    "press": 14,
-   "firstArticleAt": "2026-12-21T06:23:00.000Z",
+   "firstArticleAt": "2026-12-21T06:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -305,10 +305,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 15,
-   "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-21T06:24:00.000Z",
+   "articles90": 13,
+   "recent20": 0,
+   "press": 11,
+   "firstArticleAt": "2026-12-21T06:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -337,10 +337,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 10,
    "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-21T06:21:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-21T06:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -369,13 +369,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 2,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-21T07:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "2026년 동지는 12월 22일…동지 팥죽을 건강하게 즐기는 방법은",
+     "press": "rapportian.com",
+     "publishedAt": "2026-12-21T07:52:00.000Z",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243929"
+    },
     {
      "title": "새알심 빚는 손길에 온정 가득…동지 앞둔 청주 세밑 풍경",
      "press": "jbnews.com",
@@ -387,51 +393,13 @@
      "press": "newsgn.com",
      "publishedAt": "2026-12-21T07:40:00.000Z",
      "link": "https://www.newsgn.com/news/articleView.html?idxno=593000"
-    },
-    {
-     "title": "청주 용화사, 새알심 빚으며 맞이하는 동지",
-     "press": "inews365.com",
-     "publishedAt": "2026-12-21T07:28:00.000Z",
-     "link": "https://www.inews365.com/news/article.html?no=948984"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 보육원 방문",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T06:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "환하게 웃는 김민석 대표",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T06:55:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221000994"
-    },
-    {
-     "title": "성탄 맞이 아이들과 인사하는 김민석 대표",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T06:43:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221000964"
-    },
-    {
-     "title": "환하게 웃는 김민석-한병도",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-21T06:42:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261221000956"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1099,
+  "flagged": 1097,
   "matched": 488,
   "avgLeadMin": 802,
   "recent": [
