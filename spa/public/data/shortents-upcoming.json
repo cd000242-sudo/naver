@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T19:35:10.920Z",
+ "builtAt": "2026-12-21T19:45:14.575Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,85 +8,27 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 28,
+ "measured": 27,
  "candidates": [
-  {
-   "keyword": "동지",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T18:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“액운아 물러가라” 웃음으로 빚는 동지 팥죽 새알심",
-     "press": "donga.com",
-     "publishedAt": "2026-12-21T19:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771459?sid=102"
-    },
-    {
-     "title": "[오늘 날씨 12/22] 긴긴 밤 '동지'…아침엔 영하 7도 \"엄청나게 추움\"",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-21T19:30:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322499"
-    },
-    {
-     "title": "[오늘의 날씨] 밤 가장 긴 '동지(冬至)'에 아침 영하권 추위···출근길...",
-     "press": "todaykorea.co.kr",
-     "publishedAt": "2026-12-21T19:00:00.000Z",
-     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410765"
-    }
-   ]
-  },
-  {
-   "keyword": "최민희 재심 기각",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T19:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "최민희 재심서도 ‘당원권 정지 2년’… 친명-친청 계파 갈등 확전",
-     "press": "donga.com",
-     "publishedAt": "2026-12-21T19:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771469?sid=100"
-    },
-    {
-     "title": "최민희 최고위원직 상실, 울먹인 정청래… 탄핵 정국에 다시 불붙은 계...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-21T19:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972843?sid=100"
-    },
-    {
-     "title": "정청래 \"최민희 징계는 부당하고 과도해...효력정지 가처분 신청할 것\"",
-     "press": "goodmorningcc.com",
-     "publishedAt": "2026-12-21T19:12:00.000Z",
-     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458148"
-    }
-   ]
-  },
   {
    "keyword": "시장",
    "sources": [
     "signal.bz",
     "google"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-21T18:24:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
+    {
+     "title": "기술주 반등에도...냉랭한 회사채 시장 '빨간불'",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-21T19:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550659?sid=101"
+    },
     {
      "title": "신상진 시장, 민생예산 대거 삭감한 2027년 예산안 재의 요구",
      "press": "cstimes.com",
@@ -98,19 +40,45 @@
      "press": "g-enews.com",
      "publishedAt": "2026-12-21T18:30:00.000Z",
      "link": "https://www.g-enews.com/view.php?ud=2026122118035316fbbec65dfb_1"
+    }
+   ]
+  },
+  {
+   "keyword": "대법원장 규탄 결의안",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T18:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "대법원장 탄핵소추 규탄 결의안 논의 위한 연세대 학생총회",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-21T19:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014398060?sid=102"
     },
     {
-     "title": "기술주 반등에도 냉랭한 회사채 시장…AI 채권 스프레드 반년 새 2배 급...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-21T18:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622672?sid=101"
+     "title": "탄핵소추 규탄 결의한 부산대 학생들...지역 최초",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T18:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450098?sid=102"
+    },
+    {
+     "title": "\"눈발도 막지 못했다\"… '李 대통령 모교' 중앙대, 조희대 대법원장 탄...",
+     "press": "news.unn.net",
+     "publishedAt": "2026-12-21T18:36:00.000Z",
+     "link": "https://news.unn.net/news/articleView.html?idxno=603034"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1097,
+  "flagged": 1098,
   "matched": 462,
   "avgLeadMin": 730,
   "recent": [
