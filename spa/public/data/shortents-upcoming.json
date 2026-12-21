@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T14:12:55.738Z",
+ "builtAt": "2026-12-21T14:22:59.908Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,34 @@
  "measured": 27,
  "candidates": [
   {
-   "keyword": "중앙대 학생총회",
+   "keyword": "중앙대 학생총회 소집",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 40,
-   "recent20": 7,
-   "press": 25,
-   "firstArticleAt": "2026-12-21T12:44:00.000Z",
+   "articles90": 25,
+   "recent20": 9,
+   "press": 20,
+   "firstArticleAt": "2026-12-21T12:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보]李 모교 중앙대, 학생총회서 '대법원장 탄핵 규탄' 결의안 가결",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T14:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397945?sid=102"
+     "title": "중앙대 ‘대법원장 탄핵 규탄’ 가결…부산대 총회 개회, 연세대도 집결",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-21T14:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016700?sid=102"
     },
     {
-     "title": "'의에 죽고 참에 살자' 피켓 들고 표결하는 중앙대 학생들",
+     "title": "[포토] 개의 정족수 채운 중앙대 학생총회",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-21T14:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001892618?sid=102"
+    },
+    {
+     "title": "'李 모교' 중앙대, 13년 만에 학생총회서 '조희대 탄핵 규탄' 결의안 가...",
      "press": "news1.kr",
-     "publishedAt": "2026-12-21T14:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009357736?sid=102"
-    },
-    {
-     "title": "'대법원장 탄핵 규탄 결의안' 표결하는 중앙대 학생들",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T14:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016512636?sid=102"
+     "publishedAt": "2026-12-21T14:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357742?sid=102"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 0,
-   "press": 19,
+   "articles90": 20,
+   "recent20": 1,
+   "press": 20,
    "firstArticleAt": "2026-12-21T13:00:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "李대통령, 김규하 합참의장 임명안 재가…지명 21일 만",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-21T14:18:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907602"
+    },
     {
      "title": "이 대통령, 김규하 합참의장 임명안 재가…내정 3주만",
      "press": "news.sbs.co.kr",
@@ -65,12 +71,6 @@
      "press": "daejonilbo.com",
      "publishedAt": "2026-12-21T13:43:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/656/0000196214?sid=100"
-    },
-    {
-     "title": "이 대통령, 김규하 합참의장 임명안 재가",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-21T13:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450050?sid=100"
     }
    ]
   },
@@ -79,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
+   "articles90": 10,
    "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-21T12:43:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-21T12:53:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -112,7 +112,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 2,
+   "recent20": 1,
    "press": 7,
    "firstArticleAt": "2026-12-21T13:03:00.000Z",
    "exclusive": false,
@@ -139,17 +139,55 @@
    ]
   },
   {
-   "keyword": "한영, 시험관 중단",
+   "keyword": "정청래 가처분 신청",
    "sources": [
     "nate"
    ],
    "articles90": 6,
-   "recent20": 1,
+   "recent20": 0,
    "press": 6,
-   "firstArticleAt": "2026-12-21T12:46:00.000Z",
+   "firstArticleAt": "2026-12-21T12:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "최민희 \"'김민석 민주당'이 내쳐\"…정청래 \"崔 2년이면 金 20년\"(종합2보...",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-21T13:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016512629?sid=100"
+    },
+    {
+     "title": "정청래, 최민희 징계 확정에 \"가처분 신청…비대위 불가능\"(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-21T13:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009357728?sid=100"
+    },
+    {
+     "title": "최민희 '당원권 정지 2년' 확정…정청래 \"서류 받는 즉시 가처분 신청\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-21T13:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005368283?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "박군, 한영 위해 시술 중단",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-21T13:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'남겨서' 박군, 시험관 시술 포기 \"♥한영만 있으면 충분\"",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-21T14:13:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000331935"
+    },
     {
      "title": "박군, ♥한영 시험관 시술 27번 끝 중단…\"난 아내밖에 없는데\" ('남겨서...",
      "press": "tenasia.co.kr",
@@ -161,19 +199,45 @@
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-21T13:20:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1185163"
+    }
+   ]
+  },
+  {
+   "keyword": "내년 선택적 모병제 시행",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-21T13:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "軍, 내년부터 '선택적 모병제' … 2030년까지 기술집약 부사관 5만 명 확...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-21T14:14:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/21/2026122150437.html"
     },
     {
-     "title": "“아내밖에 없는데”…박군, 한영 위해 27차례 시험관 시술 중단 (남겨...",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-21T13:13:00.000Z",
-     "link": "https://m.entertain.naver.com/article/009/0005780964"
+     "title": "여 \"선택적 모병제 추진\" vs 야 \"경제·민생 파탄\"",
+     "press": "natv.go.kr",
+     "publishedAt": "2026-12-21T14:06:00.000Z",
+     "link": "https://www.natv.go.kr/natv/news/newsView.do?newsId=514863"
+    },
+    {
+     "title": "'3년 기술집약 부사관' 신설...선택적 모병제 추진",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-21T13:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450049?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1096,
+  "flagged": 1099,
   "matched": 471,
   "avgLeadMin": 756,
   "recent": [
