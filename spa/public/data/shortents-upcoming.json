@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T16:23:56.391Z",
+ "builtAt": "2026-12-21T16:33:59.938Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 29,
+ "measured": 28,
  "candidates": [
   {
    "keyword": "중앙대 학생총회 결의안 가결",
    "sources": [
     "daum"
    ],
-   "articles90": 28,
-   "recent20": 4,
-   "press": 22,
-   "firstArticleAt": "2026-12-21T14:55:00.000Z",
+   "articles90": 23,
+   "recent20": 5,
+   "press": 19,
+   "firstArticleAt": "2026-12-21T15:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "연세대 '조희대 탄핵' 학생총회 정족수 충족…자정 지나 3000명 운집 [초...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-21T16:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622668?sid=102"
+    },
+    {
+     "title": "李 모교 중앙대도 조희대 탄핵 규탄 결의…연세대·부산대도 수천명 집...",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-21T16:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000064041?sid=102"
+    },
     {
      "title": "중앙대·부산대 ‘조희대 탄핵 규탄’ 결의⋯연세대도 총회 성사 [종합...",
      "press": "etoday.co.kr",
      "publishedAt": "2026-12-21T16:22:00.000Z",
      "link": "https://www.etoday.co.kr/news/view/2663675"
+    }
+   ]
+  },
+  {
+   "keyword": "동지",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-21T15:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "동지 팥죽 레시피 만들기, 먹는 시간은 언제?",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-21T16:30:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1184824"
     },
     {
-     "title": "[대학가 분노] 중앙대 학생총회, 曺탄핵소추 규탄결의 가결",
-     "press": "biztribune.co.kr",
-     "publishedAt": "2026-12-21T16:20:00.000Z",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364849"
+     "title": "KB스타뱅킹 스타퀴즈 정답 12월 22일, 동지 밤과 낮의 길이는?",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-21T16:14:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1185186"
     },
     {
-     "title": "'李 모교' 중앙대, 학생총회서 대법원장 탄핵 규탄 결의안 가결(종합3보...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T16:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014398040?sid=102"
+     "title": "동지 팥죽, 혈압 낮추고 부기 쏙 빼주는데…조심해야 하는 사람도 있다...",
+     "press": "kormedi.com",
+     "publishedAt": "2026-12-21T16:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/296/0000108883?sid=103"
     }
    ]
   },
@@ -48,74 +80,43 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
    "firstArticleAt": "2026-12-21T15:14:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
+     "title": "240만 대구시민의 염원 이룬다…추경호 대구시장, '복합형 돔구장 유치...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-21T16:32:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221223119475"
+    },
+    {
+     "title": "㈜함일셀레나, 김해시 장학기금 3000만 원 기탁",
+     "press": "gimhaenews.co.kr",
+     "publishedAt": "2026-12-21T16:26:00.000Z",
+     "link": "http://www.gimhaenews.co.kr/news/articleView.html?idxno=54668"
+    },
+    {
      "title": "전지윤 대리, '천안시 장애인체육상' 수상",
      "press": "ccnnews.co.kr",
      "publishedAt": "2026-12-21T16:12:00.000Z",
      "link": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419873"
-    },
-    {
-     "title": "BMW·벤츠 게 섰거라… 고가 수입차 시장까지 파고든 테슬라",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-21T15:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016761?sid=101"
-    },
-    {
-     "title": "'기술주 반등했지만'…채권시장은 AI 회사채 스프레드 두 배",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-21T15:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005859335?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 반대 확산",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-21T14:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중앙대·부산대 ‘조희대 탄핵 규탄’ 결의⋯연세대도 총회 성사 [종합...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-21T16:22:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2663675"
-    },
-    {
-     "title": "중앙대, 탄핵 규탄 가결…연세대도 학생총회",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T16:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938600?sid=102"
-    },
-    {
-     "title": "눈발에도 광장 지킨 대학생들…‘曺 탄핵 규탄’ 전국으로 확산",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-21T16:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006428939?sid=102"
     }
    ]
   },
   {
    "keyword": "최민희 당원권 2년 정지",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-21T15:02:00.000Z",
+   "articles90": 5,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-21T15:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -132,107 +133,10 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3459431"
     },
     {
-     "title": "與 윤리심판원, 최민희 재심 신청 기각…‘당원권 정지 2년’ 확정",
-     "press": "news-s.kr",
-     "publishedAt": "2026-12-21T15:44:00.000Z",
-     "link": "https://news-s.kr/view.html?id=L261222002844d158"
-    }
-   ]
-  },
-  {
-   "keyword": "대한민국",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T14:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[플라자] 대한민국역사박물관 ‘문화요일×근현대사 콜로키움’ 개최",
+     "title": "최민희 당원권 2년 정지에… 정청래 “그럼 金은 20년”",
      "press": "chosun.com",
-     "publishedAt": "2026-12-21T15:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016778?sid=103"
-    },
-    {
-     "title": "[시론] 대한민국의 미래를 위해 뿌릴 씨앗",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-21T15:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892634?sid=110"
-    },
-    {
-     "title": "횡성서 '대한민국 올해의 차' 평가 무대 열려",
-     "press": "kado.net",
-     "publishedAt": "2026-12-21T15:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000218361?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "정하원 미트윌란 이적",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T15:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "‘제2의 이한범 꿈꾼다!’ FC서울 정하원, 미트윌란 전격 이적 “유럽 무...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-21T15:07:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/109/0005655921"
-    },
-    {
-     "title": "[오피셜] 韓 축구 또 유럽파 배출! '2009년생 미드필더' 정하원, FC서울 ...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-21T15:01:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/445/0000499978"
-    },
-    {
-     "title": "FC서울이 키운 17세 정하원, 유럽이 찍었다...이한범 이어 덴마크 미트윌...",
-     "press": "stnsports.co.kr",
-     "publishedAt": "2026-12-21T15:00:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/450/0000156078"
-    }
-   ]
-  },
-  {
-   "keyword": "10년 전 하이닉스 투자 진실",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T15:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“지금도 돈이 많지 않다” 소유, 10년 전 하이닉스 1억설 해명…집 살...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-21T15:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001289165"
-    },
-    {
-     "title": "소유 해명 \"10년 전 하이닉스 매수? 그랬으면 연예인 안 해\"(소유기)",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-21T15:08:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110468250501"
-    },
-    {
-     "title": "소유, 10년 전 하이닉스 투자 진실은 \"수익 조금 났을 뿐\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T15:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014398004"
+     "publishedAt": "2026-12-21T15:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016798?sid=100"
     }
    ]
   }
