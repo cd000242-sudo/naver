@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-21T08:50:34.276Z",
+ "builtAt": "2026-12-21T09:00:39.002Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 23,
+ "measured": 21,
  "candidates": [
   {
    "keyword": "대법원장 탄핵소추 유감",
    "sources": [
     "daum"
    ],
-   "articles90": 47,
-   "recent20": 9,
-   "press": 35,
-   "firstArticleAt": "2026-12-21T07:22:00.000Z",
+   "articles90": 48,
+   "recent20": 11,
+   "press": 36,
+   "firstArticleAt": "2026-12-21T07:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "검은 넥타이 매고 3주 만에 다시 모인 법관대표들… \"대법원장 탄핵 깊...",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-21T08:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972793?sid=102"
+     "title": "대구회생법원 판사회의서 대법원장 탄핵소추 별도 입장 표명 않기로",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-21T08:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222561?sid=102"
     },
     {
-     "title": "검은 넥타이 매고 입장문…법관대표들 \"曺 탄핵소추 유감\"(종합2보)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-21T08:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016512446?sid=102"
+     "title": "전국법관대표회의, 曺 탄핵에 \"깊은 우려와 유감\"",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-21T08:56:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095945"
     },
     {
-     "title": "의정부지법 고양지원 “탄핵소추로 사법 독립 위협”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-21T08:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012317397?sid=102"
+     "title": "검은 넥타이 맨 법관대표회의, '曺 탄핵소추·직무정지'에 \"깊은 우려와...",
+     "press": "todaykorea.co.kr",
+     "publishedAt": "2026-12-21T08:56:00.000Z",
+     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410759"
     }
    ]
   },
@@ -47,30 +47,62 @@
    "sources": [
     "google"
    ],
-   "articles90": 24,
-   "recent20": 5,
-   "press": 23,
-   "firstArticleAt": "2026-12-21T07:27:00.000Z",
+   "articles90": 23,
+   "recent20": 3,
+   "press": 22,
+   "firstArticleAt": "2026-12-21T07:37:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "국내 최대 400MW 해남태양광, 5819억 금융조달 완료",
+     "press": "energy-news.co.kr",
+     "publishedAt": "2026-12-21T08:58:00.000Z",
+     "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230807"
+    },
+    {
+     "title": "대통령도 주목한 충남 '햇빛 혁명'…공유지 태양광 1443억 수익 기대",
+     "press": "industrynews.co.kr",
+     "publishedAt": "2026-12-21T08:50:00.000Z",
+     "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91971"
+    },
     {
      "title": "농지 위 태양광으로 年 1억 '햇빛소득'… 영농형 발전수익 첫발",
      "press": "asiatoday.co.kr",
      "publishedAt": "2026-12-21T08:46:00.000Z",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010008867"
+    }
+   ]
+  },
+  {
+   "keyword": "홍원식, 징역 5년",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-21T07:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'눈물 사과' 홍원식 전 남양유업 회장‥반전에 반전 '법정구속'",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-21T08:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543520?sid=102"
     },
     {
-     "title": "영농형태양광 첫 선도모델…안성 송죽마을 발전시설 준공",
-     "press": "mediapen.com",
-     "publishedAt": "2026-12-21T08:32:00.000Z",
-     "link": "https://www.mediapen.com/news/view/1146220"
-    },
-    {
-     "title": "안성에 주민참여형 영농형태양광 첫 선도모델 준공…발전수익 마을복지...",
+     "title": "'리베이트 수수' 홍원식 전 남양유업 회장, 항소심서 징역 5년…법정 구...",
      "press": "ajunews.com",
-     "publishedAt": "2026-12-21T08:32:00.000Z",
-     "link": "https://www.ajunews.com/view/20261221093545319"
+     "publishedAt": "2026-12-21T08:52:00.000Z",
+     "link": "https://www.ajunews.com/view/20261221174557236"
+    },
+    {
+     "title": "홍원식 전 남양유업 회장, 2심서 징역 5년 법정구속…형량 2년 늘어",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-21T08:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002450460?sid=103"
     }
    ]
   },
@@ -79,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-21T07:21:00.000Z",
+   "articles90": 14,
+   "recent20": 0,
+   "press": 14,
+   "firstArticleAt": "2026-12-21T07:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -107,82 +139,23 @@
    ]
   },
   {
-   "keyword": "홍원식, 징역 5년",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-21T07:30:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "홍원식 전 남양유업 회장, 2심서 징역 5년 법정구속…형량 2년 늘어",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-21T08:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002450460?sid=103"
-    },
-    {
-     "title": "'오너 일가 사익 추구' 남양유업 홍원식, 2심 징역 5년으로 가중",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-21T08:20:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124615"
-    },
-    {
-     "title": "‘배임’ 홍원식 남양 前 회장 2심서 징역 5년으로 늘어…법정구속",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-21T08:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003710921?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "수사",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 14,
-   "firstArticleAt": "2026-12-21T08:05:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[사설] 표적감사·수사 용인한 ‘사드 기밀 유출’ 판결",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-21T08:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002837875?sid=110"
-    },
-    {
-     "title": "충북경찰 사이버수사대, 불법 도박조직 적발 공로 포상",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-21T08:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000196185?sid=102"
-    },
-    {
-     "title": "이임성 특검 \"새 형사체계 맞춰 운용\"…'파견검사 수사' 위헌 논란 의식...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T08:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014397728?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "대구 레미콘 사고",
    "sources": [
     "signal.bz"
    ],
    "articles90": 13,
-   "recent20": 5,
+   "recent20": 4,
    "press": 13,
-   "firstArticleAt": "2026-12-21T07:22:00.000Z",
+   "firstArticleAt": "2026-12-21T07:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "횡단보도 건너던 10대 여학생, 우회전하던 레미콘에 치여 숨져",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-21T08:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658816?sid=102"
+    },
     {
      "title": "대구서 횡단보도 건너던 10대 여학생, 우회전 레미콘에 치여 숨져",
      "press": "seoul.co.kr",
@@ -194,12 +167,6 @@
      "press": "wikitree.co.kr",
      "publishedAt": "2026-12-21T08:46:00.000Z",
      "link": "https://www.wikitree.co.kr/articles/1185131"
-    },
-    {
-     "title": "대구에서 횡단보도 건너던 10대 여학생 레미콘 차량에 치여 사망",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-21T08:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892554?sid=102"
     }
    ]
   },
@@ -208,10 +175,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 3,
-   "press": 13,
-   "firstArticleAt": "2026-12-21T07:23:00.000Z",
+   "articles90": 15,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-21T07:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -236,14 +203,80 @@
    ]
   },
   {
+   "keyword": "권력 남용",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 5,
+   "press": 11,
+   "firstArticleAt": "2026-12-21T07:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "헌재, 조희대 탄핵심판 집중 위해 재판 일정 조정…소추권 남용·효력정...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-21T08:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622522?sid=102"
+    },
+    {
+     "title": "법사위, ‘국감 선서 거부’ 조희대 고발 의결…‘직권남용’ 공방도",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-21T08:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002837881?sid=100"
+    },
+    {
+     "title": "국민의힘 경남 여성지방의원협의회 \"대법원장 탄핵은 입법권 남용\"",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-21T08:47:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=327909"
+    }
+   ]
+  },
+  {
+   "keyword": "수사",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 12,
+   "recent20": 8,
+   "press": 10,
+   "firstArticleAt": "2026-12-21T08:20:00.000Z",
+   "exclusive": true,
+   "capped": true,
+   "samples": [
+    {
+     "title": "中, 반부패 수사 민간 과학계로 확대…‘기술굴기로 부패 소지 커져’",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-21T08:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001892560?sid=104"
+    },
+    {
+     "title": "'조작기소 특검' 공식 출범…대북송금 등 위법 기소 여부 수사",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-21T08:54:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547833"
+    },
+    {
+     "title": "경찰, AI 부정행위 의혹 수사…시험지 분석·범행 재현",
+     "press": "obsnews.co.kr",
+     "publishedAt": "2026-12-21T08:54:00.000Z",
+     "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547804"
+    }
+   ]
+  },
+  {
    "keyword": "정점식 원내대표 발언",
    "sources": [
     "nate"
    ],
-   "articles90": 25,
+   "articles90": 21,
    "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-21T07:24:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-21T07:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -268,35 +301,34 @@
    ]
   },
   {
-   "keyword": "권력 남용",
+   "keyword": "파주시",
    "sources": [
-    "signal.bz",
     "google"
    ],
-   "articles90": 10,
-   "recent20": 5,
-   "press": 9,
-   "firstArticleAt": "2026-12-21T07:25:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-21T07:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국민의힘 경남 여성지방의원협의회 \"대법원장 탄핵은 입법권 남용\"",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-21T08:47:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=327909"
+     "title": "파주시 DMZ 평화예술 플랫폼 조성 업무협약 체결",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-21T08:50:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087909"
     },
     {
-     "title": "與 \"曺 범죄자\" 압박하자 \"직권남용\" 맞받아친 법원행정처",
-     "press": "imaeil.com",
-     "publishedAt": "2026-12-21T08:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/088/0001047095?sid=100"
+     "title": "파주시 2027 도시발전 6대 목표… 평화경제특구 지정 추진",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-21T08:34:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087900"
     },
     {
-     "title": "與 \"계엄때 회의록 내라\"…노경필 \"직권남용\"",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-21T08:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005780903?sid=100"
+     "title": "파주시 시민통합위원회 위원 15명 공개 모집",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-21T08:34:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087905"
     }
    ]
   },
@@ -305,10 +337,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-21T07:26:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-21T08:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -325,106 +357,43 @@
      "link": "https://n.news.naver.com/mnews/article/052/0002449928?sid=102"
     },
     {
-     "title": "'사드 정보 유출 지시' 정의용·정경두 1심 유죄…\"정치적 보복\" 항소 예...",
-     "press": "kado.net",
+     "title": "'사드 기밀 누설' 文정부 정의용·정경두 1심 선고유예",
+     "press": "iminju.net",
      "publishedAt": "2026-12-21T08:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000218317?sid=102"
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174456"
     }
    ]
   },
   {
-   "keyword": "파주시",
+   "keyword": "장동주",
    "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T07:24:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "파주시 시민통합위원회 위원 15명 공개 모집",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-21T08:34:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087905"
-    },
-    {
-     "title": "파주시 2027 도시발전 6대 목표… 평화경제특구 지정 추진",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-21T08:34:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087900"
-    },
-    {
-     "title": "‘평화경제도시’ 도약…파주시, 2027년 6대 목표 수립",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-21T08:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892546?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "트레이드",
-   "sources": [
+    "signal.bz",
     "google"
    ],
    "articles90": 3,
    "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-21T07:36:00.000Z",
+   "firstArticleAt": "2026-12-21T08:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트레이드로 두산 합류한 배정대 \"허슬 보여드리겠다\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-21T08:36:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/003/0014397703"
+     "title": "\"주 7일\" 배우 대신 막내 잡부로..빚 더미에 막노동 뛰는 장동주 근황 [...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-21T08:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003496804"
     },
     {
-     "title": "KT 위즈, 배정대와 FA 계약 후 트레이드 단행...두산 포수 김기연·외야...",
-     "press": "joongboo.com",
-     "publishedAt": "2026-12-21T08:28:00.000Z",
-     "link": "https://www.joongboo.com/news/articleView.html?idxno=363745880"
+     "title": "‘40억 빚’에 돌연 은퇴한 장동주…남은 ‘8억 빚’ 갚으려고 ‘막노동...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-21T08:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002739957?sid=102"
     },
     {
-     "title": "포수왕국 시즌3 구축한 두산, 박동원 FA 영입·배정대 트레이드 분주한...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-21T07:36:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/117/0004134908"
-    }
-   ]
-  },
-  {
-   "keyword": "김규선 득녀",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-21T08:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“만만치않은 출산이었지만” 김규선, 결혼 9년만 득녀 감격",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-21T08:48:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001198936"
-    },
-    {
-     "title": "'상류사회' 김규선, 10년 만에 득녀",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-21T08:26:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612210283"
-    },
-    {
-     "title": "'상류사회' 김규선, 결혼 10년 만에 수술실 거쳐 '득녀'…\"아직 엄마 된...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-21T08:12:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001412520"
+     "title": "장동주, 배우 은퇴 후 건설 현장서 근무중인 근황…남은 8억 빚 갚는다",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-21T08:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000057026"
     }
    ]
   },
