@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T15:08:14.113Z",
+ "builtAt": "2026-12-22T15:18:17.502Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 21,
-   "recent20": 3,
+   "recent20": 1,
    "press": 17,
    "firstArticleAt": "2026-12-22T13:53:00.000Z",
    "exclusive": false,
@@ -47,30 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
-   "recent20": 0,
+   "articles90": 10,
+   "recent20": 3,
    "press": 7,
-   "firstArticleAt": "2026-12-22T13:41:00.000Z",
+   "firstArticleAt": "2026-12-22T13:51:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울대 학생총회 2년 만에 열려…서강대도 개회",
+     "title": "서강대, 탄핵 규탄 결의안 가결…서울대도 투표 중",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-22T14:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938935?sid=102"
+     "publishedAt": "2026-12-22T15:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938945?sid=102"
     },
     {
-     "title": "서울대·서강대 학생총회 개의...대학가 '탄핵 규탄' 잇따라",
+     "title": "서울대·서강대 학생총회 '대법원장 탄핵 규탄' 표결",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T14:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450596?sid=102"
+     "publishedAt": "2026-12-22T15:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450626?sid=102"
     },
     {
-     "title": "서울대생 1642명 광장 모였다 … 2년 만에 학생총회 열고 '조희대 탄핵소...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-22T14:08:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/22/2026122250381.html"
+     "title": "[속보] 서울대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-22T15:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574531?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 규탄 시국대회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-22T13:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "동대문구 3개 대학, 조희대 탄핵소추 규탄…전국 대학 집회 확산",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-22T15:16:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790368"
+    },
+    {
+     "title": "서강대, 탄핵 규탄 결의안 가결…서울대도 투표 중",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-22T15:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938945?sid=102"
+    },
+    {
+     "title": "안으론 '최민희 내전' 밖으론 '조희대 역풍'…사면초가 김민석號",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-22T14:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144924?sid=100"
     }
    ]
   },
@@ -79,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 1,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-22T13:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미국, 한국 등 동맹국 방산 부품 이전 규제 완화",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-22T15:15:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000096495"
+    },
     {
      "title": "美, 한국 등 동맹국에 방산부품 재수출 규제 완화",
      "press": "newsis.com",
@@ -97,44 +135,6 @@
      "press": "hani.co.kr",
      "publishedAt": "2026-12-22T14:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002838116?sid=104"
-    },
-    {
-     "title": "美, 한국 등 동맹국에 방산 기술 이전 규제 완화",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-22T14:06:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459749"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 규탄 시국대회",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-22T13:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "안으론 '최민희 내전' 밖으론 '조희대 역풍'…사면초가 김민석號",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-22T14:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144924?sid=100"
-    },
-    {
-     "title": "서강대, 조희대 탄핵 규탄 결의안 가결…91% 찬성·반대 5표(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T14:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009360180?sid=102"
-    },
-    {
-     "title": "“소통할 줄 모르는 686의 몰락” 탄핵 역풍에 당내 비판도",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-22T14:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892856?sid=100"
     }
    ]
   }
