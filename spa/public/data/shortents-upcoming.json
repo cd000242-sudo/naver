@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T20:50:13.721Z",
+ "builtAt": "2026-12-22T21:00:17.778Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -17,11 +17,17 @@
    ],
    "articles90": 32,
    "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-22T19:26:00.000Z",
+   "press": 18,
+   "firstArticleAt": "2026-12-22T19:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "단국대 曺탄핵소추 규탄 가결…대전·충남 학생총회 이어져",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T20:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014400964?sid=102"
+    },
     {
      "title": "서울대·서강대 학생총회 '대법원장 탄핵 규탄' 가결",
      "press": "ytn.co.kr",
@@ -33,12 +39,6 @@
      "press": "biz.chosun.com",
      "publishedAt": "2026-12-22T20:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/366/0001213428?sid=102"
-    },
-    {
-     "title": "서울대·서강대·경희대·단국대·이화여대, 대법원장 탄핵소추 규탄 결...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-22T20:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412457?sid=102"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 5,
+   "articles90": 10,
+   "recent20": 4,
+   "press": 9,
    "firstArticleAt": "2026-12-22T19:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한밤중 서천 지진에 중대본 1단계 가동…흔들림 신고 52건",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T20:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016515364?sid=102"
+     "title": "충남 서천서 밤중 규모 3.6 지진…올해 한반도 최대 규모",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-22T20:58:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612230004?mtm_campaign=naver"
     },
     {
-     "title": "한밤중 충남 서천서 규모 3.6 지진…올해 최대 규모",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-22T20:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005459169?sid=102"
+     "title": "‘뭐야, 땅이 흔들려’… 한밤 서천 지진, 중대본 비상 1단계 가동",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-22T20:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001892918?sid=103"
     },
     {
-     "title": "충남 서천 동쪽 9㎞ 지점서 규모 3.6 지진 발생",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T20:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014400957?sid=102"
+     "title": "충남 서천서 규모 3.6 지진…중대본 1단계 가동",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-22T20:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550918?sid=103"
     }
    ]
   }
