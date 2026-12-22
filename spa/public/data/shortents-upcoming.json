@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T22:40:54.485Z",
+ "builtAt": "2026-12-22T22:50:58.395Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "대법원장 탄핵 반대",
    "sources": [
     "nate"
    ],
-   "articles90": 41,
-   "recent20": 13,
-   "press": 35,
-   "firstArticleAt": "2026-12-22T21:11:00.000Z",
+   "articles90": 38,
+   "recent20": 12,
+   "press": 32,
+   "firstArticleAt": "2026-12-22T21:21:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[오늘의 신문] 서울대 2,310명 탄핵소추 규탄·정부 민생대책 50조원·내...",
-     "press": "kor.theasian.asia",
-     "publishedAt": "2026-12-22T22:38:00.000Z",
-     "link": "http://kor.theasian.asia/archives/426847"
-    },
-    {
-     "title": "조희대 대법원장 탄핵소추에 제주대도 전체학생총회 소집[초유의 대법원...",
+     "title": "이화여대도 \"대법원장 탄핵 규탄\"[초유의 대법원장 탄핵]",
      "press": "fnnews.com",
-     "publishedAt": "2026-12-22T22:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005623406?sid=102"
+     "publishedAt": "2026-12-22T22:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005623410?sid=102"
     },
     {
-     "title": "“여러분의 용기에 존경을…” 대학가 탄핵소추 규탄에 목소리 낸 걸그...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-22T22:36:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1185576"
+     "title": "서울대·이화여대 등 5개 대학, 대법원장 탄핵 규탄 결의...전국 9곳으로...",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-22T22:44:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74723"
+    },
+    {
+     "title": "밤샘 토론 끝 탄핵소추 규탄…서울대,서강대 이대 등 대학 학생총회 9곳...",
+     "press": "the-today.com",
+     "publishedAt": "2026-12-22T22:42:00.000Z",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=95600"
+    }
+   ]
+  },
+  {
+   "keyword": "x",
+   "sources": [
+    "google"
+   ],
+   "articles90": 30,
+   "recent20": 6,
+   "press": 28,
+   "firstArticleAt": "2026-12-22T21:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "RFHIC, 스페이스X·버라이즌 공급에 에릭슨 신규 진입까지 '주목'…\"추가...",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-22T22:44:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=760387"
+    },
+    {
+     "title": "스페이스X, 사상 첫 '더블캐치'…우주선 완전 재사용 길열어",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-22T22:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005623409?sid=104"
+    },
+    {
+     "title": "스페이스X, 사상 첫 ‘더블 캐치’ 성공…“우주선 1·2단 모두 회수”...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-22T22:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012318626?sid=104"
     }
    ]
   },
@@ -47,10 +79,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-22T21:16:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-22T21:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -80,13 +112,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-22T21:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "RFHIC, 스페이스X·버라이즌 공급에 에릭슨 신규 진입까지 '주목'…\"추가...",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-22T22:44:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=760387"
+    },
     {
      "title": "스페이스X 스타십 '더블 캐치' 첫 성공…주가는 0.94% 하락",
      "press": "jemin.com",
@@ -98,12 +136,6 @@
      "press": "g-enews.com",
      "publishedAt": "2026-12-22T21:54:00.000Z",
      "link": "https://www.g-enews.com/view.php?ud=202612230649074608e250e8e188_1"
-    },
-    {
-     "title": "“아동 920만명에 스페이스X 2주씩”…머스크의 크리스마스 선물",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-22T21:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841918?sid=104"
     }
    ]
   },
@@ -112,13 +144,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
    "firstArticleAt": "2026-12-22T21:46:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "이제 '이강인 시대'…2년 연속 '올해의 선수'",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-22T22:40:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/055/0001412491"
+    },
     {
      "title": "[오피셜] \"강인아 축하해\"...아틀레티코 공식발표! 이강인 'KFA 올해의 선...",
      "press": "mydaily.co.kr",
@@ -130,21 +168,15 @@
      "press": "jemin.com",
      "publishedAt": "2026-12-22T21:50:00.000Z",
      "link": "https://www.jemin.com/news/articleView.html?idxno=854412"
-    },
-    {
-     "title": "'2년 연속 수상' 이강인, 엄지성과 손흥민 제치고 KFA '올해의 선수'",
-     "press": "thesportstimes.co.kr",
-     "publishedAt": "2026-12-22T21:46:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/472/0000042965"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1153,
-  "matched": 494,
-  "avgLeadMin": 708,
+  "flagged": 1148,
+  "matched": 490,
+  "avgLeadMin": 713,
   "recent": [
    {
     "keyword": "최시훈 에일리 이혼 이유",
