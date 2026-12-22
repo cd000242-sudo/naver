@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T03:28:30.936Z",
+ "builtAt": "2026-12-22T03:39:43.702Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,80 +8,81 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
+  {
+   "keyword": "정부, 내년 3.9% 성장 전망",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 40,
+   "recent20": 1,
+   "press": 37,
+   "firstArticleAt": "2026-12-22T02:10:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[T나는 경제] 내년 성장률 3.9%, 민생 50조 투입…이제 '성장'에서 '민생...",
+     "press": "tjb.co.kr",
+     "publishedAt": "2026-12-22T03:32:00.000Z",
+     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107517"
+    },
+    {
+     "title": "[2027 경제정책방향] 내년 성장률 3.9% 전망…취업자 22만명↑·물가 2.4...",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-22T03:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001086150?sid=101"
+    },
+    {
+     "title": "내년 3.9% 성장한다는데, 정부가 일자리·빚·집에 50조 원 쓰는 이유",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-22T03:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002540362?sid=101"
+    }
+   ]
+  },
   {
    "keyword": "이재명 대통령 국무회의",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 53,
-   "recent20": 12,
-   "press": 37,
-   "firstArticleAt": "2026-12-22T02:28:00.000Z",
+   "articles90": 55,
+   "recent20": 10,
+   "press": 36,
+   "firstArticleAt": "2026-12-22T02:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "李 대통령 \"외교엔 갈등·긴장…'왜 부당요구 당했나' 공격은 국익 부합...",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-22T03:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000196236?sid=100"
+     "title": "이 대통령 \"못 갚는 한두 명까지 악착같이 추심, 일종 부당이득\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-22T03:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412290?sid=100"
     },
     {
-     "title": "“‘왜 갈등이 있냐’ 공격하면”…이 대통령, 정상회담 비판 ‘반박’...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-22T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012318015?sid=121"
+     "title": "李대통령, 한미정상회담 비판에 \"'왜 갈등 있냐' 공격은 국익에 저해\"",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-22T03:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002471587?sid=100"
     },
     {
-     "title": "'마러라고 참사' 국힘 비난에 이 대통령 \"국민 위한 일 뭔지 고심해 달...",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-22T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540365?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "AI 협력 확대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 41,
-   "recent20": 8,
-   "press": 35,
-   "firstArticleAt": "2026-12-22T02:34:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "에잇퍼센트, AI 혁신으로 흑자 기반 강화…RWA 신사업 확대 나선다",
-     "press": "economist.co.kr",
-     "publishedAt": "2026-12-22T03:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/243/0000107480?sid=101"
-    },
-    {
-     "title": "LG유플러스, 'U+키즈폰 무너폰3' 출시···AI 인프라부터 통신·커머스...",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-22T03:24:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246764"
-    },
-    {
-     "title": "LG유플러스, AI 에이전트 사업 판 키운다… 피클과 5대 분야 협력",
-     "press": "koreaittimes.com",
-     "publishedAt": "2026-12-22T03:20:00.000Z",
-     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160431"
+     "title": "[영상] 총리님도 관계 있나요? 갑작스런 대통령 질문에 화들짝",
+     "press": "facttv.kr",
+     "publishedAt": "2026-12-22T03:34:00.000Z",
+     "link": "https://www.facttv.kr/news/articleView.html?idxno=51396"
     }
    ]
   },
   {
    "keyword": "장동혁 국민의힘 대표",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 62,
-   "recent20": 4,
+   "recent20": 2,
    "press": 20,
    "firstArticleAt": "2026-12-22T02:15:00.000Z",
    "exclusive": false,
@@ -108,104 +109,73 @@
    ]
   },
   {
-   "keyword": "김민석 대표 입장 발표",
+   "keyword": "산업용 지역요금제",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-22T02:00:00.000Z",
+   "articles90": 37,
+   "recent20": 13,
+   "press": 19,
+   "firstArticleAt": "2026-12-22T03:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김민석 \"학생들과 소통 희망\"…징계내홍은 '확산'",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-22T02:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938743?sid=100"
+     "title": "지방 산업용 전기료 최대 16.4원 인하 확정…한전 재원 부담은 숙제",
+     "press": "segye.com",
+     "publishedAt": "2026-12-22T03:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004184963?sid=101"
     },
     {
-     "title": "대학가 ‘曺탄핵 규탄’ 확산에 청와대도 거리두기…수세 몰린 김민석號",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-22T02:42:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261222500196"
+     "title": "내년 4월부터 산업용 전기요금 평균 5% 인하…1kWh당 최대 17.4원↓",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-22T03:37:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261222000459"
     },
     {
-     "title": "김민석 \"대학생들과 허심탄회하게 대화하겠다\"",
-     "press": "news.bbsi.co.kr",
-     "publishedAt": "2026-12-22T02:42:00.000Z",
-     "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126431"
+     "title": "산업용 지역요금제 최종안 '후퇴'…남부권 인하폭 18원→16.4원",
+     "press": "kookje.co.kr",
+     "publishedAt": "2026-12-22T03:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/658/0000164612?sid=101"
     }
    ]
   },
   {
-   "keyword": "경기도",
-   "sources": [
-    "google"
-   ],
-   "articles90": 21,
-   "recent20": 4,
-   "press": 14,
-   "firstArticleAt": "2026-12-22T02:26:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "농지 전수조사 내년 2월까지 연장…경기도, 농지 투기 뿌리 뽑는다",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-22T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892728?sid=102"
-    },
-    {
-     "title": "경기도 자원순환마을 17곳, 올해 폐기물 65t 이상 감량",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-22T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892730?sid=102"
-    },
-    {
-     "title": "경기도 반려마루화성, 반려동물 교감 프로그램 160회 운영…1,949명 참여",
-     "press": "newstnt.com",
-     "publishedAt": "2026-12-22T03:16:00.000Z",
-     "link": "https://www.newstnt.com/news/articleView.html?idxno=735083"
-    }
-   ]
-  },
-  {
-   "keyword": "헌재 재판소원 첫 선고",
+   "keyword": "고액 상습체납자 명단 공개",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 25,
    "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-22T02:05:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-12-22T03:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대법원 판결 취소될까…헌재, 내일 재판소원 첫 선고",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-22T03:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003169266?sid=102"
+     "title": "국세청, 고액·상습 체납자 명단공개…인터넷 도박업자 705억원",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T03:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014399417?sid=101"
     },
     {
-     "title": "헌재, 재판소원 내일 첫 선고",
-     "press": "munhwa.com",
+     "title": "고액 체납자 공개‥인터넷 도박업자 705억 체납",
+     "press": "imnews.imbc.com",
      "publishedAt": "2026-12-22T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841816?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/214/0001543702?sid=101"
     },
     {
-     "title": "내일 첫 재판소원 사건 2건 선고…대법원 확정판결 취소 여부 주목",
-     "press": "cstimes.com",
-     "publishedAt": "2026-12-22T03:08:00.000Z",
-     "link": "https://www.cstimes.com/news/articleView.html?idxno=732944"
+     "title": "국세청, 고액체납자 명단 공개…인터넷 도박업자 705억 1위",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-22T03:04:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450814"
     }
    ]
   },
   {
    "keyword": "보수 통합 성명 발표",
    "sources": [
+    "signal.bz",
     "nate"
    ],
    "articles90": 13,
@@ -240,13 +210,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 6,
    "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-22T02:02:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-22T02:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정은 \"핵무력 강화 견지‥현상변경 용납 안해\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-22T03:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543703?sid=104"
+    },
     {
      "title": "김정은 \"핵무력 강화 노선 견지…일방적 현상 변경 시도 용납 안 해\"",
      "press": "news.sbs.co.kr",
@@ -258,12 +234,6 @@
      "press": "munhwa.com",
      "publishedAt": "2026-12-22T03:05:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002841801?sid=100"
-    },
-    {
-     "title": "北 김정은 “核 강화가 제1중대사”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-22T02:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002740340?sid=100"
     }
    ]
   },
@@ -272,10 +242,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 12,
+   "articles90": 9,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-22T02:05:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-22T02:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -298,46 +268,50 @@
      "link": "https://n.news.naver.com/mnews/article/001/0016513759?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "국민일자리 프로젝트 11.5조",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 6,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-22T01:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "일자리 11.5조 투입 ‘239만명+α’ 고용 지원…청년 지원금 2.5배 ↑ [20...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-22T02:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002740344?sid=101"
-    },
-    {
-     "title": "[경제정책 2027] 일자리·훈련 239만명에 11.5조 투입…국민역량계좌 신...",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-22T02:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003065751?sid=102"
-    },
-    {
-     "title": "‘성장→민생’ 구심점 전환…일자리 11.5조 투입 239만명+α 고용 뒷받...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-22T02:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002740285?sid=101"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1125,
-  "matched": 466,
-  "avgLeadMin": 680,
+  "flagged": 1122,
+  "matched": 469,
+  "avgLeadMin": 665,
   "recent": [
+   {
+    "keyword": "박군, 한영 위해 시술 중단",
+    "hitKeyword": "박군 한영 시험관 시술 중단",
+    "hitAt": "2026-12-22T12:30:00+09:00",
+    "leadMin": 747
+   },
+   {
+    "keyword": "박군 한영 시험관 중단",
+    "hitKeyword": "박군 한영 시험관 시술 중단",
+    "hitAt": "2026-12-22T12:30:00+09:00",
+    "leadMin": 716
+   },
+   {
+    "keyword": "한영, 시험관 시술 중단",
+    "hitKeyword": "박군 한영 시험관 시술 중단",
+    "hitAt": "2026-12-22T12:30:00+09:00",
+    "leadMin": 364
+   },
+   {
+    "keyword": "박군 한영 시험관 시술 중단",
+    "hitKeyword": "박군 한영 시험관 시술 중단",
+    "hitAt": "2026-12-22T12:30:00+09:00",
+    "leadMin": 294
+   },
+   {
+    "keyword": "박군, 한영 시험관 시술 중단",
+    "hitKeyword": "박군 한영 시험관 시술 중단",
+    "hitAt": "2026-12-22T12:30:00+09:00",
+    "leadMin": 243
+   },
+   {
+    "keyword": "국민일자리 프로젝트 11.5조",
+    "hitKeyword": "민생 프로젝트 추진",
+    "hitAt": "2026-12-22T12:30:00+09:00",
+    "leadMin": 54
+   },
    {
     "keyword": "오픈ai",
     "hitKeyword": "오픈AI 실험 중단",
@@ -361,42 +335,6 @@
     "hitKeyword": "이혜영 그림 선물 공개",
     "hitAt": "2026-12-22T11:30:00+09:00",
     "leadMin": 3086
-   },
-   {
-    "keyword": "이종섭 도피 항소심 5년 구형",
-    "hitKeyword": "김동성 양육비 항소심",
-    "hitAt": "2026-12-22T11:30:00+09:00",
-    "leadMin": 1100
-   },
-   {
-    "keyword": "벨기에 포르투갈 마르티네스",
-    "hitKeyword": "마르티네스 미국 감독 선임",
-    "hitAt": "2026-12-22T11:30:00+09:00",
-    "leadMin": 82
-   },
-   {
-    "keyword": "미국 마르티네스 선임",
-    "hitKeyword": "마르티네스 미국 감독 선임",
-    "hitAt": "2026-12-22T11:30:00+09:00",
-    "leadMin": 62
-   },
-   {
-    "keyword": "헌재 재판소원 첫 선고",
-    "hitKeyword": "헌재 재판소원 선고 예정",
-    "hitAt": "2026-12-22T11:30:00+09:00",
-    "leadMin": 4
-   },
-   {
-    "keyword": "대학 AI 기본교육 지원 확대",
-    "hitKeyword": "삼성 가전 AI 확대",
-    "hitAt": "2026-12-22T11:00:00+09:00",
-    "leadMin": 8547
-   },
-   {
-    "keyword": "코스피 하락 개장",
-    "hitKeyword": "코스피 수출 규제 하락",
-    "hitAt": "2026-12-22T11:00:00+09:00",
-    "leadMin": 73
    }
   ]
  }
