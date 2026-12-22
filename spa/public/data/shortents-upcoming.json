@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T21:20:24.072Z",
+ "builtAt": "2026-12-22T21:30:27.960Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "대법원장 탄핵 반대",
+   "keyword": "대법원장 탄핵 반대 결의",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 32,
-   "recent20": 8,
-   "press": 24,
-   "firstArticleAt": "2026-12-22T19:54:00.000Z",
+   "articles90": 24,
+   "recent20": 7,
+   "press": 20,
+   "firstArticleAt": "2026-12-22T20:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "하룻밤 새 5개 대학 '조희대 탄핵 규탄' 가결…7개 대학 총회에 총궐기...",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-22T21:18:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907762"
+     "title": "서강대·서울대·경희대·단국대·이대…‘대법원장 탄핵 규탄’ 결의 ...",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-22T21:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002838127?sid=102"
     },
     {
-     "title": "서울대·서강대·경희대·단국대·이화여대도 '조희대 탄핵소추 규탄'…...",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-22T21:14:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2664244"
+     "title": "조희대 탄핵 규탄 대학 9곳으로… 서울대 등 5곳 추가",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-22T21:22:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459779"
     },
     {
-     "title": "자세 낮춘 김민석…여권서 첫 \"탄핵 철회\" 주장",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-22T21:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412463?sid=100"
+     "title": "서울대·서강대·경희대·단국대·이대, 曺탄핵소추 규탄 결의",
+     "press": "donga.com",
+     "publishedAt": "2026-12-22T21:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771885?sid=102"
     }
    ]
   },
@@ -77,7 +77,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1151,
+  "flagged": 1152,
   "matched": 489,
   "avgLeadMin": 700,
   "recent": [
