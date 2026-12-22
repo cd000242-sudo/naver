@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T04:32:35.704Z",
+ "builtAt": "2026-12-22T04:42:55.267Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,73 +8,8 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 11,
+ "measured": 10,
  "candidates": [
-  {
-   "keyword": "중수청, 한화오션 압수수색",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 25,
-   "recent20": 2,
-   "press": 24,
-   "firstArticleAt": "2026-12-22T03:03:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울중수청, 한화오션 압수수색...삼성중공업 '기술유출' 의혹",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-22T04:22:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328888/?sc=Naver"
-    },
-    {
-     "title": "중수청, 한화오션 압수수색…전·현직 직원 기술유출 의혹 자체 수사",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-22T04:16:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103640"
-    },
-    {
-     "title": "서울중수청, ‘조선 기술 유출’ 한화오션 압수수색···피해자는 삼성...",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-22T04:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003490495?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명 대통령",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 29,
-   "recent20": 16,
-   "press": 21,
-   "firstArticleAt": "2026-12-22T03:44:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "한동훈 \"李대통령, 대법원장 탄핵 찬성인가?…반대라면 취소하라\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T04:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009359079?sid=100"
-    },
-    {
-     "title": "李대통령 \"전월세 씨 안 말랐다…물량 오히려 늘어나고 있어\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T04:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016514046?sid=100"
-    },
-    {
-     "title": "李대통령, 고금리 속 늘어나는 연체 채무 “털어줄 건 빨리 털어줘야”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-22T04:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002740367?sid=100"
-    }
-   ]
-  },
   {
    "keyword": "산업용 지역요금제 브리핑",
    "sources": [
@@ -95,29 +30,92 @@
      "link": "https://www.electimes.com/news/articleView.html?idxno=376381"
     },
     {
-     "title": "[포토] 산업용 전기요금 지역요금제 추진 발표하는 김성환 장관",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-22T04:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005859692?sid=101"
-    },
-    {
      "title": "[포토] 수도권에서 멀수록 산업용 전기요금 싸진다",
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-22T04:04:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005859693?sid=101"
+    },
+    {
+     "title": "[포토] 산업용 전기요금 지역요금제 추진 발표하는 김성환 장관",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-22T04:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005859692?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "미 의회 반도체 수출통제",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 11,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-22T03:15:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“트럼프·시진핑 웃으며 만났는데”…반도체發 무역전쟁 재점화되나 [...",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-22T04:40:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261222020436519"
+    },
+    {
+     "title": "美 의회, 대중 AI 반도체 수출통제 강화법 통과...한국 업계 영향 주목",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-22T04:36:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74705"
+    },
+    {
+     "title": "美 '칩 봉쇄' 법안 의회 통과…中은 '자립' 가속",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-22T04:26:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261222500296"
+    }
+   ]
+  },
+  {
+   "keyword": "장동혁 대표 원로 면담",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-22T03:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"대표 생각만 고집 말라\" \"평생 야당할 건가\"…국힘 원로, 장동혁 면전서...",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-22T04:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144875?sid=100"
+    },
+    {
+     "title": "보수 원로들 \"장동혁 '흙탕물' 발언 철없어\"⋯'대통합' 촉구",
+     "press": "inews24.com",
+     "publishedAt": "2026-12-22T04:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/031/0001086174?sid=100"
+    },
+    {
+     "title": "국힘 원로들 지도부에 작심 쓴소리…“분열과 싸움 끝은 공멸”",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-22T04:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003499603?sid=100"
     }
    ]
   },
   {
    "keyword": "차인표 윤경호 신인인 줄 알았다.",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 15,
+   "articles90": 8,
    "recent20": 0,
-   "press": 13,
-   "firstArticleAt": "2026-12-22T03:03:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-22T03:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -142,66 +140,34 @@
    ]
   },
   {
-   "keyword": "미 의회 반도체 수출통제",
+   "keyword": "HD현대중공업 다산정약용함 인도",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-22T03:06:00.000Z",
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-22T03:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "美 '칩 봉쇄' 법안 의회 통과…中은 '자립' 가속",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-22T04:26:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261222500296"
+     "title": "차세대 이지스함 ‘다산정약용함’ 떴다 … HD현대重, 해군에 조기 인도",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-22T04:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005781187?sid=101"
     },
     {
-     "title": "美 하원, AI 칩 수출 통제안 331대 0 가결… 위치 추적기 의무는 없어",
-     "press": "thepublic.kr",
-     "publishedAt": "2026-12-22T04:16:00.000Z",
-     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332635"
+     "title": "[뉴스워커_HD현대중공업] 이지스구축함 다산정약용함 해군에 조기 인도",
+     "press": "newsworker.co.kr",
+     "publishedAt": "2026-12-22T04:34:00.000Z",
+     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521131"
     },
     {
-     "title": "AI 반도체 수출통제법, 미 하원도 통과... 대통령 서면만 남아",
-     "press": "weeklytrade.co.kr",
-     "publishedAt": "2026-12-22T04:10:00.000Z",
-     "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=136&item=&no=102867"
-    }
-   ]
-  },
-  {
-   "keyword": "보수 대통합 요구",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-22T03:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "보수 원로들, 내홍 국힘에 작심 비판… “대의 위해 소리 버려야”",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-22T04:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003711208?sid=100"
-    },
-    {
-     "title": "국민의힘 전직 의원 110명 “분열하면 공멸”...장동혁 지도부에 보수 ...",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-22T04:18:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74703"
-    },
-    {
-     "title": "국민의힘 원로들, 장동혁에 보수대통합 촉구…張 \"정무적 판단 필요\" 일...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-22T03:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003169271?sid=100"
+     "title": "HD현대중공업, 다산정약용함 조기 인도…해군 이지스구축함 6척 중 5척 ...",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-22T04:24:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318289"
     }
    ]
   },
@@ -210,13 +176,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 5,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-22T03:04:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-22T03:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "705억원 안 낸 도박업자…국세청, 고액·상습체납자 1만1640명 공개",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-22T04:41:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000096162"
+    },
     {
      "title": "국세청, 고액·상습체납자 1만1640명 신규 공개…밀린 국세 7조2142억원",
      "press": "fieldnews.kr",
@@ -228,54 +200,72 @@
      "press": "iminju.net",
      "publishedAt": "2026-12-22T04:22:00.000Z",
      "link": "http://www.iminju.net/news/articleView.html?idxno=174509"
-    },
-    {
-     "title": "국세청, 고액·상습 체납자 명단공개…인터넷 도박업자 705억원",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014399417?sid=101"
     }
    ]
   },
   {
-   "keyword": "데스틴파워",
+   "keyword": "허경환 결혼 임신 소식",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-22T03:06:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-22T03:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "데스틴파워 주가 117% 급등에도 고점 대비 29% 하락…미국 데이터센터 미...",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-22T04:10:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306844"
+     "title": "개그맨 허경환, 겹경사 속 MBC 연예대상 축하 무대까지 선다",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-22T04:40:00.000Z",
+     "link": "https://www.insight.co.kr/news/587077"
     },
     {
-     "title": "데스틴파워 116% 급등…한컴위드 24.45%↑",
-     "press": "kjdaily.com",
-     "publishedAt": "2026-12-22T03:48:00.000Z",
-     "link": "http://www.kjdaily.com/article.php?aid=1797910827696087276"
+     "title": "허경환은 결혼·혼전임신→에일리는 최시훈과 파경…하루 차이로 알린 ...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-22T04:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000790015"
     },
     {
-     "title": "[오전시황] 퀀텀레일, 디에스케이, 비트맥스 상한가...데스틴파워 115% 상...",
-     "press": "junggi.co.kr",
-     "publishedAt": "2026-12-22T03:06:00.000Z",
-     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=39008"
+     "title": "허경환 결혼 발표에 한 달 전 무속인 영상 재조명 … \"성지순례 왔다\"",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-22T03:52:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/22/2026122250123.html"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1129,
-  "matched": 468,
-  "avgLeadMin": 651,
+  "flagged": 1126,
+  "matched": 470,
+  "avgLeadMin": 644,
   "recent": [
+   {
+    "keyword": "정부, 개인정보보호 대책 발표",
+    "hitKeyword": "정부 경제정책 발표",
+    "hitAt": "2026-12-22T13:30:00+09:00",
+    "leadMin": 5816
+   },
+   {
+    "keyword": "한화오션 압수수색",
+    "hitKeyword": "한화오션 압수수색",
+    "hitAt": "2026-12-22T13:30:00+09:00",
+    "leadMin": 72
+   },
+   {
+    "keyword": "중수청 한화오션 압수수색",
+    "hitKeyword": "한화오션 압수수색",
+    "hitAt": "2026-12-22T13:30:00+09:00",
+    "leadMin": 29
+   },
+   {
+    "keyword": "DL이앤씨 추락 사고 압수수색",
+    "hitKeyword": "한화오션 압수수색",
+    "hitAt": "2026-12-22T13:30:00+09:00",
+    "leadMin": 19
+   },
    {
     "keyword": "서장훈",
     "hitKeyword": "서장훈 홍대 빌딩 매물",
@@ -311,30 +301,6 @@
     "hitKeyword": "박군 한영 시험관 시술 중단",
     "hitAt": "2026-12-22T12:30:00+09:00",
     "leadMin": 294
-   },
-   {
-    "keyword": "박군, 한영 시험관 시술 중단",
-    "hitKeyword": "박군 한영 시험관 시술 중단",
-    "hitAt": "2026-12-22T12:30:00+09:00",
-    "leadMin": 243
-   },
-   {
-    "keyword": "국민일자리 프로젝트 11.5조",
-    "hitKeyword": "민생 프로젝트 추진",
-    "hitAt": "2026-12-22T12:30:00+09:00",
-    "leadMin": 54
-   },
-   {
-    "keyword": "오픈ai",
-    "hitKeyword": "오픈AI 실험 중단",
-    "hitAt": "2026-12-22T12:00:00+09:00",
-    "leadMin": 203
-   },
-   {
-    "keyword": "KT 로렌젠 영입",
-    "hitKeyword": "KT 로렌젠 영입",
-    "hitAt": "2026-12-22T12:00:00+09:00",
-    "leadMin": 24
    }
   ]
  }
