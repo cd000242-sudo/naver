@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   release:
-    name: Verify and package Windows 2.11.448
+    name: Verify and package Windows 2.11.449
     runs-on: windows-latest
     timeout-minutes: 120
     steps:
@@ -17,13 +17,13 @@ jobs:
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
           fetch-depth: 0
-          ref: 'c0d5466a76783dda6de82f960c9d2979d5bcef1f'
+          ref: 'ad310293bad1c0d81348bd76f39cd081fe20a816'
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
       - name: Confirm exact version
-        run: node -e "require('assert').strictEqual(require('./package.json').version,'2.11.448')"
+        run: node -e "require('assert').strictEqual(require('./package.json').version,'2.11.449')"
       - name: Install dependencies
         shell: bash
         run: |
@@ -61,19 +61,19 @@ jobs:
         shell: bash
         run: |
           set -e
-          EXE=release_final/Better-Life-Naver-Setup-2.11.448.exe
+          EXE=release_final/Better-Life-Naver-Setup-2.11.449.exe
           for f in "$EXE" "$EXE.blockmap" release_final/latest.yml; do
             test -s "$f"
             sha256sum "$f"
           done
-          grep -q "^version: 2.11.448" release_final/latest.yml
+          grep -q "^version: 2.11.449" release_final/latest.yml
           git rev-parse HEAD
       - uses: actions/upload-artifact@v4
         with:
-          name: windows-448
+          name: windows-449
           retention-days: 5
           if-no-files-found: error
           path: |
-            release_final/Better-Life-Naver-Setup-2.11.448.exe
-            release_final/Better-Life-Naver-Setup-2.11.448.exe.blockmap
+            release_final/Better-Life-Naver-Setup-2.11.449.exe
+            release_final/Better-Life-Naver-Setup-2.11.449.exe.blockmap
             release_final/latest.yml
