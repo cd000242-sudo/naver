@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T18:59:36.677Z",
+ "builtAt": "2026-12-22T19:09:39.826Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 14,
  "candidates": [
   {
-   "keyword": "서울대 학생총회 규탄",
+   "keyword": "서울대 탄핵 규탄 총회",
    "sources": [
     "signal.bz"
    ],
    "articles90": 6,
-   "recent20": 0,
+   "recent20": 1,
    "press": 6,
-   "firstArticleAt": "2026-12-22T17:37:00.000Z",
+   "firstArticleAt": "2026-12-22T17:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울대·서강대 이어 경희대·단국대도 曺탄핵소추 규탄 결의(종합2보)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-22T19:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016515341?sid=102"
+    },
     {
      "title": "[속보]서울대 학생총회, 소집 9시간 만에 폐회…'曺 탄핵 규탄' 등 안건...",
      "press": "news.tvchosun.com",
@@ -33,12 +39,6 @@
      "press": "sisajournal.com",
      "publishedAt": "2026-12-22T18:20:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/586/0000144925?sid=102"
-    },
-    {
-     "title": "서울대 학생총회서 '대법원장 탄핵 규탄' 결의안 가결…찬성률 95.8%",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-22T17:58:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=547189"
     }
    ]
   },
@@ -55,7 +55,7 @@
    "capped": false,
    "samples": [
     {
-     "title": "충남 서천 규모 3.6 지진…올해 한반도 최강, 중대본 가동",
+     "title": "\"올해 한반도 최강 지진, 거의 모든 사람이 느껴\" 충남 서천 규모 3.6 지...",
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-22T18:33:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005859931?sid=102"
@@ -77,7 +77,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1150,
+  "flagged": 1151,
   "matched": 472,
   "avgLeadMin": 606,
   "recent": [
