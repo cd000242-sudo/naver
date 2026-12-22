@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T16:18:40.667Z",
+ "builtAt": "2026-12-22T16:28:44.660Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,133 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "충남 서천 지진",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 72,
-   "recent20": 8,
-   "press": 45,
-   "firstArticleAt": "2026-12-22T14:58:00.000Z",
+   "articles90": 77,
+   "recent20": 7,
+   "press": 46,
+   "firstArticleAt": "2026-12-22T14:59:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "충남 서천 동쪽 9㎞서 규모 3.6 지진…올해 한반도 최대 규모(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T16:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014400909?sid=102"
+     "title": "행안부, 서천 지진에 중대본 1단계 가동…한준호 \"신속 대응\" 긴급지시",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-22T16:26:00.000Z",
+     "link": "https://www.ajunews.com/view/20261223010033826"
     },
     {
-     "title": "충남 서천서 규모 3.6 지진…행안부, 중대본 비상 1단계 가동",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-22T16:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006429597?sid=102"
+     "title": "충남 서천 규모 3.6 지진…올해 한반도 최대 규모 지진",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-22T16:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938952?sid=102"
     },
     {
-     "title": "기상청 \"서천 규모 3.6 지진에 충남서 흔들림 신고 6건…188곳 재난문자...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-22T16:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005623358?sid=102"
+     "title": "충남 서천 규모 3.6 지진...\"집 흔들렸다\" 댓글 잇따라",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-22T16:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450633?sid=102"
     }
    ]
   },
   {
-   "keyword": "서울대 총회 탄핵 규탄",
+   "keyword": "서울대 학생총회 대법원장 규탄",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 79,
-   "recent20": 25,
-   "press": 28,
-   "firstArticleAt": "2026-12-22T15:22:00.000Z",
+   "articles90": 77,
+   "recent20": 27,
+   "press": 25,
+   "firstArticleAt": "2026-12-22T15:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울대 학생총회, '대법원장 탄핵소추 규탄 결의안' 개표",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-22T16:15:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261223000035"
+     "title": "曺 모교 서울대에서 '대법원장 탄핵소추 규탄 결의안 가결' [포토]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-22T16:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000564498?sid=102"
     },
     {
-     "title": "'대법원장 탄핵소추 규탄 결의안' 개표하는 서울대 학생들",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-22T16:15:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261223000033"
+     "title": "\"고개를 들어 관악을 보라\"…曺 모교 서울대도 '탄핵 규탄'(종합)",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-22T16:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006429598?sid=102"
     },
     {
-     "title": "'대법원장 탄핵소추 규탄 결의안' 개표",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-22T16:15:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261223000034"
+     "title": "'캠퍼스 민주주의 성지' 아크로폴리스 광장 지킨 서울대 학생들 [포토]",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-22T16:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000564496?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "고려대 총장 유병현 선임",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-22T15:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "고려대 차기 총장에 유병현 법학전문대학원 교수",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-22T16:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001892892?sid=102"
+    },
+    {
+     "title": "고려대 차기 총장에 유병현 교수…법학자 출신 대학 행정가",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-22T16:14:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=135060"
+    },
+    {
+     "title": "유병현 고려대 제22대 총장",
+     "press": "chosun.com",
+     "publishedAt": "2026-12-22T15:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/023/0004016998?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "연명의료 중단 확대",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-22T15:01:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "연명의료 중단 시기 '임종 직전'서 '말기'로 앞당기나…국가생명윤리심...",
+     "press": "medigatenews.com",
+     "publishedAt": "2026-12-22T16:22:00.000Z",
+     "link": "https://www.medigatenews.com/news/2335750459"
+    },
+    {
+     "title": "[사설] 연명의료 중단 '말기'로 확대, 의학적 안전장치 선행돼야",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-22T15:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000973059?sid=110"
+    },
+    {
+     "title": "말기 환자도 ‘연명의료 중단’ 추진…존엄한 마무리, 대상 늘린다",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-22T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574504?sid=102"
     }
    ]
   },
@@ -79,10 +143,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
+   "articles90": 3,
    "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-22T14:51:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-22T15:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -105,43 +169,11 @@
      "link": "https://n.news.naver.com/mnews/article/022/0004185162?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "강원랜드",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-22T15:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"일본 오사카 IR 개장 시 강원랜드 연간 44만명 이탈 타격\"",
-     "press": "kado.net",
-     "publishedAt": "2026-12-22T15:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000218701?sid=102"
-    },
-    {
-     "title": "안광복 전 강원랜드 상임감사 재산 57억…퇴직 고위공직자 중 1위",
-     "press": "kado.net",
-     "publishedAt": "2026-12-22T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000218605?sid=102"
-    },
-    {
-     "title": "김도균 강원랜드 대표이사, 재산 18억 신고",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T15:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009360187?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1150,
+  "flagged": 1153,
   "matched": 476,
   "avgLeadMin": 612,
   "recent": [
