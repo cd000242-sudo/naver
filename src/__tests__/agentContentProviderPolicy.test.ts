@@ -2,6 +2,7 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 const loadConfigMock = vi.hoisted(() => vi.fn());
 const aggregateInferencesMock = vi.hoisted(() => vi.fn());
+const cliVisionMock = vi.hoisted(() => vi.fn());
 const buildNarrativeContentMock = vi.hoisted(() => vi.fn());
 const releaseLimiterMock = vi.hoisted(() => vi.fn());
 const acquireLimiterMock = vi.hoisted(() => vi.fn().mockResolvedValue(releaseLimiterMock));
@@ -13,6 +14,10 @@ vi.mock('../configManager.js', async (importOriginal) => ({
 }));
 vi.mock('../imageNarrative/inferenceAggregator/aggregator', () => ({
   aggregateInferences: aggregateInferencesMock,
+}));
+vi.mock('../imageNarrative/visionInference/agentCliVisionAdapter.js', async (original) => ({
+  ...(await original<typeof import('../imageNarrative/visionInference/agentCliVisionAdapter.js')>()),
+  aggregateInferencesViaAgentCli: cliVisionMock,
 }));
 vi.mock('../imageNarrative/narrativeBuilder/builder', () => ({
   buildNarrativeContent: buildNarrativeContentMock,
@@ -54,6 +59,7 @@ function imageNarrativeSource(provider: 'gemini' | 'openai' | 'claude' = 'gemini
 beforeEach(() => {
   loadConfigMock.mockReset();
   aggregateInferencesMock.mockReset();
+  cliVisionMock.mockReset().mockResolvedValue({ sections: [] });
   buildNarrativeContentMock.mockReset();
   releaseLimiterMock.mockReset();
   acquireLimiterMock.mockReset().mockResolvedValue(releaseLimiterMock);
@@ -82,7 +88,8 @@ describe('resolved content provider product-policy boundary', () => {
       { provider: 'gemini' } as any,
     )).rejects.toBe(NARRATIVE_SENTINEL);
 
-    expect(aggregateInferencesMock).toHaveBeenCalled();
+    expect(cliVisionMock).toHaveBeenCalledWith(expect.anything(), expect.objectContaining({ provider: 'agent-claude' }));
+    expect(aggregateInferencesMock).not.toHaveBeenCalled();
     expect(buildNarrativeContentMock).toHaveBeenCalledWith(
       expect.anything(),
       expect.objectContaining({ provider: 'agent-claude' }),
@@ -106,6 +113,8 @@ describe('resolved content provider product-policy boundary', () => {
 
   it.each([
     ['claude', 'claude-sonnet', 'claude'],
+    ['claude', 'agent-claude', 'claude'],
+    ['gemini', 'claude-opus', 'gemini'],
     ['gemini', 'agent-codex', 'agent-codex'],
   ] as const)('preserves the %s route when saved text engine is %s', async (
     narrativeProvider,

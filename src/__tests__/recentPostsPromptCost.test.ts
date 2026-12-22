@@ -91,7 +91,9 @@ describe('최근글 프롬프트 비용 방어', () => {
     expect(gen).toMatch(/systemPrompt = `\$\{source\.contentPolicyPrompt\}\\n\\n\$\{systemPrompt\}`/);
     expect(gen).toMatch(/callOpenAI\(systemPrompt,/);
     expect(gen).toMatch(/callGemini\(systemPrompt,/);
-    expect(gen).toMatch(/callClaude\(systemPrompt,/);
+    expect(gen).toContain('selectAgentTaskPrompt(systemPrompt, { mode, harmony: agentHarmonyRequest })');
+    expect(gen).toMatch(/const bodyPrompt = provider === 'claude' && !isV3Prompt[^;]+: systemPrompt;/);
+    expect(gen).toMatch(/callClaude\(bodyPrompt,/);
     expect(gen).toMatch(/callPerplexity\(systemPrompt,/);
   });
 });

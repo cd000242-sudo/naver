@@ -6443,7 +6443,9 @@ async function generateStructuredContentInternal(
     const explicitEngine = options.provider ?? source.generator;
     const defaultEngine = isAgentTextProvider(textEngine) || isMuseTextProvider(textEngine)
       ? textEngine : textEngine.startsWith('claude-') ? 'claude' : imgOpts.provider ?? 'gemini';
-    const narrativeTextProvider = explicitEngine || defaultEngine;
+    // Legacy photo forms pass Gemini as a placeholder for saved subscription engines.
+    const useSavedAgent = explicitEngine === 'gemini' && isAgentTextProvider(textEngine);
+    const narrativeTextProvider = useSavedAgent ? textEngine : explicitEngine || defaultEngine;
     const narrativeTextModel = narrativeTextProvider === 'claude' && textEngine.startsWith('claude-') ? textEngine : undefined;
     if (narrativeTextProvider === 'claude' && cfg.claudeApiKey != null && (!cfg.claudeApiKey.trim() || cfg.claudeApiKey.trim().startsWith('enc:'))) {
       throw new Error('환경설정에서 Claude API 키를 확인해 주세요.');
