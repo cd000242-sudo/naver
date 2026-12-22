@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T05:13:44.046Z",
+ "builtAt": "2026-12-22T05:23:55.818Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,52 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "조희대",
+   "keyword": "생산적 금융 확대 계획",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 27,
-   "recent20": 13,
-   "press": 19,
-   "firstArticleAt": "2026-12-22T04:34:00.000Z",
-   "exclusive": true,
+   "articles90": 18,
+   "recent20": 6,
+   "press": 17,
+   "firstArticleAt": "2026-12-22T04:02:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "인하대·인천대·경인여대 학생들 \"헌재, 조희대 즉각 파면하라\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T05:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009359228?sid=102"
+     "title": "금융위 “생산적 금융, 지역·중소·벤처로 확산”…산은 국민성장펀드...",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-22T05:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003499667?sid=101"
     },
     {
-     "title": "고려대·연세대 이어…오늘 '조희대 탄핵 규탄' 위해 뭉치는 3개 대학",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-22T05:10:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1185385"
+     "title": "저축은행, 규제 완화 온도차…대형사 투자 확대·소형사 수익성 회복 숙...",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-12-22T05:12:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065589825556168"
     },
     {
-     "title": "\"조희대 비판 않는 대학생 이해 안돼\"...與, 또 대학 '탄핵 규탄' 비판",
-     "press": "jasm.co.kr",
+     "title": "올해 생산적 금융에 333조 공급... 국민성장펀드 내년 10조원 증액",
+     "press": "efnews.co.kr",
      "publishedAt": "2026-12-22T05:10:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328893/?sc=Naver"
+     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134996"
     }
    ]
   },
   {
-   "keyword": "범농협 준법위원회 출범",
+   "keyword": "범농협 감시위원회 출범",
    "sources": [
     "nate"
    ],
-   "articles90": 25,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-22T03:44:00.000Z",
+   "articles90": 17,
+   "recent20": 2,
+   "press": 14,
+   "firstArticleAt": "2026-12-22T04:25:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "농협, 준법감시위원회 출범…초대 위원장에 안철상 전 대법관",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-22T05:20:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450844"
+    },
     {
      "title": "농협, 외부 전문가 중심 준법감시위원회 공식 출범...초대 위원장에 안...",
      "press": "sisacast.kr",
@@ -65,12 +71,38 @@
      "press": "hankookilbo.com",
      "publishedAt": "2026-12-22T05:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/469/0000972940?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "공적주택 119만 가구",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 5,
+   "press": 12,
+   "firstArticleAt": "2026-12-22T04:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“내년 21만8000가구 푼다”…119만가구 공급 시동, 집값·전셋값 잡을까",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-22T05:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005781229?sid=101"
     },
     {
-     "title": "농협, 준법감시위 출범…초대 위원장에 안철상 전 대법관",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T04:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016514172?sid=101"
+     "title": "국토부, 2030년까지 공적주택 119만가구 공급...내년 22만 가구",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-22T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142878?sid=101"
+    },
+    {
+     "title": "홍지선 국토부 장관 \"공적주택 119만 가구 공급 차질 없이 추진\"",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-22T05:16:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2664042"
     }
    ]
   },
@@ -79,10 +111,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-22T03:49:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-22T04:11:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
@@ -111,13 +143,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 8,
-   "recent20": 2,
-   "press": 8,
+   "articles90": 9,
+   "recent20": 3,
+   "press": 9,
    "firstArticleAt": "2026-12-22T03:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "동부건설, 앰코 송도 반도체 테스트동 준공…첨단산업시설 수주 기반 확...",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-22T05:14:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516744"
+    },
     {
      "title": "동부건설, 앰코테크놀로지 송도사업장 준공… 반도체 시설 시공 경쟁력...",
      "press": "biztribune.co.kr",
@@ -129,108 +167,70 @@
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-22T05:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002740391?sid=101"
-    },
-    {
-     "title": "동부건설, 송도 '앰코 테스트동' 준공…'고청정·고정밀 시공' 입증",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-22T04:52:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103644"
     }
    ]
   },
   {
-   "keyword": "허경환 결혼 임신 소식",
+   "keyword": "발언하는 정점식 원내대표",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 3,
+   "articles90": 13,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-22T03:45:00.000Z",
+   "firstArticleAt": "2026-12-22T04:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'혼전 임신' 허경환, 김영철에 결혼 소식 제일 먼저 알렸는데…\"표정 안...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-22T05:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001412631"
+     "title": "정점식 “청년 원하는 건 탄핵 철회…李 대통령 직접 입장 밝혀야”",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-22T05:14:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2664037"
     },
     {
-     "title": "혼전임신 허경환, 머릿속 온통 2세 생각뿐? 남창희에 “육아 고생” 헛...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-22T05:08:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001199194"
+     "title": "정점식 \"이재명만을 위한 보복·탈옥 탄핵 … 위선적 소통 중단해야\"",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-22T05:12:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/22/2026122250231.html"
     },
     {
-     "title": "허경환 결혼 소식, 김영철이 가장 먼저 알았다…“임신은 말 못해” (‘...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-22T05:03:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003547900"
+     "title": "발언하는 정점식 국민의힘 원내대표",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T04:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014399593?sid=100"
     }
    ]
   },
   {
-   "keyword": "공적주택 119만 가구",
+   "keyword": "사쿠라 투표 1위",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-22T04:04:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-22T04:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이재명 대통령 \"전월세 물량 오히려 증가\"…2030년까지 공적주택 119만호...",
-     "press": "pointe.co.kr",
-     "publishedAt": "2026-12-22T05:00:00.000Z",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89672"
+     "title": "신한은행 돌풍 이끄는 노구치 사쿠라, 올스타 팬 투표 1위…2시즌 연속...",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-22T05:20:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/382/0001311939"
     },
     {
-     "title": "홍지선 \"2030년까지 공적주택 119만가구 공급\"…공적임대 역대 최대",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T04:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009359172?sid=101"
+     "title": "신한은행 사쿠라, 올스타 팬 투표 1위…이소희 2위",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-22T05:20:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/055/0001412315"
     },
     {
-     "title": "정부, 내년 공적주택 21만8000가구 공급…노후주택 48만가구 개선",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-22T04:46:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=158008"
-    }
-   ]
-  },
-  {
-   "keyword": "장기요양보험료율 인상",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-22T04:27:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "의료·돌봄 연계 강화…내년 장기요양보험료 5.78% 인상",
-     "press": "medicaltimes.com",
-     "publishedAt": "2026-12-22T05:06:00.000Z",
-     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172665&ref=naverpc"
-    },
-    {
-     "title": "내년 장기요양보험료율 0.9994% 확정, 복지부 “재원 확보 차원”",
-     "press": "bravo.etoday.co.kr",
-     "publishedAt": "2026-12-22T05:02:00.000Z",
-     "link": "https://bravo.etoday.co.kr/view/atc_view/20792"
-    },
-    {
-     "title": "내년 장기요양보험료율 5.78%↑…월 평균 보험료 1만9029원→2만129원",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T04:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009359123?sid=101"
+     "title": "‘팬심까지 사로잡은 벚꽃 열풍‘ 노구치 사쿠라, 팬 투표 1위 등극",
+     "press": "sportsworldi.com",
+     "publishedAt": "2026-12-22T04:57:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/396/0000764405"
     }
    ]
   },
@@ -242,10 +242,16 @@
    "articles90": 6,
    "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-22T03:44:00.000Z",
+   "firstArticleAt": "2026-12-22T03:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "\"저희가 부족했습니다\" 정태영 현대카드 부회장, 개인정보 유출 사과",
+     "press": "catchnews.kr",
+     "publishedAt": "2026-12-22T05:11:00.000Z",
+     "link": "https://www.catchnews.kr/news/articleView.html?idxno=131862"
+    },
     {
      "title": "수자원공사, 고객·직원 개인정보 유출...1만6천여 명 피해",
      "press": "ytn.co.kr",
@@ -257,44 +263,6 @@
      "press": "asiatoday.co.kr",
      "publishedAt": "2026-12-22T04:54:00.000Z",
      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010009181"
-    },
-    {
-     "title": "개인정보 유출 뒤 로봇 배송 띄운 GS건설…입주민 보안 우려엔 '느릿'",
-     "press": "kgnews.co.kr",
-     "publishedAt": "2026-12-22T04:44:00.000Z",
-     "link": "https://www.kgnews.co.kr/news/article.html?no=924315"
-    }
-   ]
-  },
-  {
-   "keyword": "수출규제",
-   "sources": [
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-22T03:44:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미국 반도체 수출 규제 강화에 코스피 등 아시아 증시 대체로 하락",
-     "press": "babytimes.co.kr",
-     "publishedAt": "2026-12-22T04:56:00.000Z",
-     "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=75148"
-    },
-    {
-     "title": "[경제읽기] 美 대중국 반도체 수출규제 강화…내년 증시 전망은",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-22T04:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938762?sid=101"
-    },
-    {
-     "title": "미 하원, 반도체 수출규제법 331대 0 가결",
-     "press": "naeil.com",
-     "publishedAt": "2026-12-22T04:02:00.000Z",
-     "link": "https://www.naeil.com/news/read/613246?ref=naver"
     }
    ]
   },
@@ -305,12 +273,18 @@
     "nate"
    ],
    "articles90": 8,
-   "recent20": 0,
+   "recent20": 1,
    "press": 4,
-   "firstArticleAt": "2026-12-22T03:44:00.000Z",
+   "firstArticleAt": "2026-12-22T04:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "기후부 내년 4월 산업용 전기료 지역별 차등 인하",
+     "press": "smedaily.co.kr",
+     "publishedAt": "2026-12-22T05:20:00.000Z",
+     "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367891"
+    },
     {
      "title": "산업용 전기요금 지역별 차등…지방 공장 전기료 최대 9% 인하",
      "press": "asiatime.co.kr",
@@ -322,23 +296,16 @@
      "press": "electimes.com",
      "publishedAt": "2026-12-22T04:30:00.000Z",
      "link": "https://www.electimes.com/news/articleView.html?idxno=376381"
-    },
-    {
-     "title": "[포토] 산업용 전기요금 지역요금제 추진 발표하는 김성환 장관",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-22T04:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005859692?sid=101"
     }
    ]
   },
   {
    "keyword": "차인표 윤경호 신인인 줄 알았다",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-22T04:02:00.000Z",
    "exclusive": false,
@@ -365,73 +332,41 @@
    ]
   },
   {
-   "keyword": "선관위 직원 영장실질심사",
+   "keyword": "불법사이트 대응 실적 발표",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-22T04:32:00.000Z",
+   "articles90": 4,
+   "recent20": 2,
+   "press": 2,
+   "firstArticleAt": "2026-12-22T04:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[MJ포토] '투표록 위·변조 혐의' 선관위 직원들 구속 갈림길",
-     "press": "mhj21.com",
-     "publishedAt": "2026-12-22T04:42:00.000Z",
-     "link": "https://www.mhj21.com/news/articleView.html?idxno=255437"
+     "title": "불법사이트 통합 대응 실적 발표하는 원민경 장관",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-22T05:05:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261222000807"
     },
     {
-     "title": "영장실질심사 마친 선관위 직원들",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T04:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014399533?sid=102"
+     "title": "성착취물 유통 불법사이트 대응 실적 발표하는 원민경 장관",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-22T05:04:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261222000805"
     },
     {
-     "title": "투표록 변조 혐의 선관위 직원 영장실질심사 출석",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T04:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014399537?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "쿠웨이트",
-   "sources": [
-    "google"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-22T03:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이란, 8일 만에 쿠웨이트 美 기지 또 타격 \"호르무즈 침범 보복\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-22T04:44:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005622982?sid=104"
-    },
-    {
-     "title": "이란 \"미국이 영공 침범해…미군 쿠웨이트 기지 공격\"",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-22T04:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658979?sid=104"
-    },
-    {
-     "title": "미·이스라엘 회담 앞두고…이란, 쿠웨이트 기지 타격",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-22T03:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938758?sid=104"
+     "title": "[포토] 원민경 장관, 불법사이트 통합대응 추진 실적 주요성과 발표",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-22T04:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005859695?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1132,
+  "flagged": 1137,
   "matched": 472,
   "avgLeadMin": 629,
   "recent": [
