@@ -1,12 +1,12 @@
 {
-  "publishedAt": "2026-12-21T21:25:09.195Z",
+  "publishedAt": "2026-12-22T03:06:18.535Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
     "issues": 18,
     "candidates": 240,
     "niche": 0,
-    "preemption": 20,
+    "preemption": 16,
     "pending": 0
   },
   "freeSample": {
@@ -122,7 +122,7 @@
       "exclusionReason": null,
       "kinMode": "date-views-v2",
       "carried": true,
-      "searchVolumeMeasuredAt": "2026-12-21T21:25:09.646Z"
+      "searchVolumeMeasuredAt": "2026-12-22T03:06:19.086Z"
     }
   ],
   "observations": [
@@ -165,7 +165,7 @@
         }
       ],
       "whySearch": {
-        "text": "메디인테크가 438억원 규모 시리즈C 투자 유치를 마무리했다.",
+        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
         "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
       },
       "intentLabel": "분류 안 됨",
@@ -173,12 +173,12 @@
       "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
       "titles": {
         "seo": {
-          "text": "메디인테크 연봉 확인 전 볼 시리즈C 438억 투자와 사업 방향",
+          "text": "메디인테크 연봉 시리즈C 438억 투자 유치 후 지원 전 확인할 것",
           "frame": "ai",
           "basis": "실측 풀 근거 AI 작성"
         },
         "home": {
-          "text": "메디인테크 연봉만 보고 채용 공고 넘기면 의외로 이 부분을 놓치기 쉬워요",
+          "text": "메디인테크 연봉 보러 갔다가 채용 공고부터 다시 열어보게 되는 이유가 있네요",
           "frame": "ai",
           "basis": "메인+서브+후킹 (실측 근거)"
         }
@@ -210,7 +210,7 @@
         {
           "keyword": "메디인테크 기업정보",
           "searchVolume": 10,
-          "documentCount": 449,
+          "documentCount": 452,
           "source": "ai-verified"
         }
       ],
@@ -218,7 +218,7 @@
       "kinCount": 0,
       "kinTop": null,
       "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
+      "measuredAt": "2026-12-22T03:04:20.479Z",
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified"
     },
@@ -234,7 +234,7 @@
       "verdict": "preemption",
       "preemptionKind": "no-demand",
       "serp": null,
-      "documentCount": 112,
+      "documentCount": 114,
       "documentCountMeasured": true,
       "searchVolume": 10,
       "searchVolumeLt10": true,
@@ -247,8 +247,8 @@
       "freshFrontalCount": 0,
       "reasons": [
         "검색량 10",
-        "문서수 112",
-        "선점 후보 — 경쟁 문서 112건, 수요 미검출"
+        "문서수 114",
+        "선점 후보 — 경쟁 문서 114건, 수요 미검출"
       ],
       "evidence": [
         {
@@ -261,7 +261,7 @@
         }
       ],
       "whySearch": {
-        "text": "메디인테크가 438억원 규모 시리즈C 투자 유치를 마무리했다.",
+        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
         "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
       },
       "intentLabel": "분류 안 됨",
@@ -269,12 +269,333 @@
       "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
       "titles": {
         "seo": {
-          "text": "메디인테크 매출과 시리즈C 438억 투자, 로봇 내시경 사업 현황",
+          "text": "메디인테크 매출 전에 볼 시리즈C 438억 투자와 로봇 내시경 사업",
           "frame": "ai",
           "basis": "실측 풀 근거 AI 작성"
         },
         "home": {
-          "text": "메디인테크 매출 보고 주가까지 찾아보려니 의외로 여기서 한 번 막히네요",
+          "text": "메디인테크 매출 보다가 채용 공고까지 열어보니 438억 쓰는 데가 생각보다 뚜렷하네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "frame": "generic"
+        },
+        {
+          "keyword": "메디인테크 연봉",
+          "searchVolume": 20,
+          "frame": "generic"
+        },
+        {
+          "keyword": "메디인테크 채용",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "documentCount": 54,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "메디인테크 연봉",
+          "searchVolume": 20,
+          "documentCount": 13,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T03:04:20.479Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "LGU+ 로빙 방법",
+      "issue": "LGU+",
+      "topic": "LGU+",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 7,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 7",
+        "선점 후보 — 경쟁 문서 7건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "LGU+가 AI 안심·교육 기능을 담은 35만 원대 키즈용 ‘무너폰3’를 출시해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "거래",
+      "adsenseFit": false,
+      "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
+      "titles": {
+        "seo": {
+          "text": "LGU+ 로빙 방법 출국 전 신청 순서와 요금제 비교, 안 될 때 설정",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "LGU+ 로빙 방법 찾다가 요금제부터 고르면 출국 전날 여기서 많이들 헤매네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 2,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T03:04:20.479Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "메디인테크 438억",
+      "issue": "메디인테크",
+      "topic": "메디인테크",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 9,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 1,
+      "reasons": [
+        "문서수 9",
+        "선점 후보 — 경쟁 문서 9건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 1건)"
+        }
+      ],
+      "whySearch": {
+        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "메디인테크 438억 시리즈C 투자 유치, AI 로봇 내시경과 수술로봇 계획",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "메디인테크 438억 투자 소식에 주가부터 검색했는데 생각보다 찾기 어렵네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "frame": "generic"
+        },
+        {
+          "keyword": "메디인테크 채용",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "documentCount": 54,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T03:04:20.479Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "메디인테크 투자사",
+      "issue": "메디인테크",
+      "topic": "메디인테크",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 39,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 39",
+        "선점 후보 — 경쟁 문서 39건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "메디인테크 투자사 시리즈C 438억 유치, 산업은행 참여와 수술로봇 계획",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "메디인테크 투자사 명단 보다가 주가부터 검색한 분들 여기서 다들 멈칫하더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "frame": "generic"
+        },
+        {
+          "keyword": "메디인테크 채용",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "documentCount": 54,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T03:04:20.479Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "메디인테크 채용",
+      "issue": "메디인테크",
+      "topic": "메디인테크",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 60,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 60",
+        "선점 후보 — 경쟁 문서 60건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "메디인테크 채용 전 볼 시리즈C 438억 투자와 수술로봇 개발 현황",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "메디인테크 채용 공고 보다가 연봉 칸에서 생각보다 오래 멈춰 있게 되네요",
           "frame": "ai",
           "basis": "메인+서브+후킹 (실측 근거)"
         }
@@ -300,7 +621,7 @@
         {
           "keyword": "메디인테크",
           "searchVolume": 1340,
-          "documentCount": 689,
+          "documentCount": 694,
           "source": "ai-verified"
         },
         {
@@ -320,7 +641,874 @@
       "kinCount": 0,
       "kinTop": null,
       "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
+      "measuredAt": "2026-12-22T03:04:20.479Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "메디인테크 이치원",
+      "issue": "메디인테크",
+      "topic": "메디인테크",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 71,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 71",
+        "선점 후보 — 경쟁 문서 71건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "메디인테크 이치원 시리즈C 438억 투자, 로봇 내시경에서 수술로봇까지",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "메디인테크 이치원 주가부터 검색했다면 의외로 여기서 다들 멈칫하더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "frame": "generic"
+        },
+        {
+          "keyword": "메디인테크 채용",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "documentCount": 54,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T03:04:20.479Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "GPT-6.2 사이버 미토스",
+      "issue": "GPT-6.2 사이버",
+      "topic": "GPT-6.2 사이버",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 107,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 107",
+        "선점 후보 — 경쟁 문서 107건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "오픈AI가 모의해킹 성공률이 미토스의 2배라는 ‘GPT-6.2 사이버’를 공개해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "GPT-6.2 사이버 미토스 비교, 모의해킹 성공률 2배 차이",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "GPT-6.2 사이버 미토스 성능 2배라는데 많이들 여기서 착각하더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T03:04:20.479Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "메디인테크 상장",
+      "issue": "메디인테크",
+      "topic": "메디인테크",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "next-wave",
+      "originReason": "시리즈C 이후 상장 추진 여부 관심",
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 117,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 117",
+        "선점 후보 — 경쟁 문서 117건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "next-wave",
+          "text": "다음 물결 — 시리즈C 이후 상장 추진 여부 관심"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "메디인테크 상장 전 확인할 시리즈C 438억 투자와 로봇 내시경 사업",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "메디인테크 상장 전인데 주가부터 찾게 된다면 시리즈C 438억 쓰임새가 먼저더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "documentCount": 54,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T03:04:20.479Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "메디인테크 기업가치",
+      "issue": "메디인테크",
+      "topic": "메디인테크",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "next-wave",
+      "originReason": "438억 투자에서 인정받은 몸값 궁금",
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 143,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 143",
+        "선점 후보 — 경쟁 문서 143건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "next-wave",
+          "text": "다음 물결 — 438억 투자에서 인정받은 몸값 궁금"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "메디인테크 기업가치 시리즈C 438억 투자 유치와 수술로봇 개발 계획",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "메디인테크 기업가치 보다가 주가부터 검색하면 의외로 헷갈리는 게 있더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "메디인테크",
+          "searchVolume": 1340,
+          "frame": "generic"
+        },
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "frame": "generic"
+        },
+        {
+          "keyword": "메디인테크 채용",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "메디인테크",
+          "searchVolume": 1340,
+          "documentCount": 694,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "documentCount": 54,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T03:04:20.479Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "메디인테크 수술로봇",
+      "issue": "메디인테크",
+      "topic": "메디인테크",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 128,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 128",
+        "선점 후보 — 경쟁 문서 128건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "메디인테크 수술로봇 시리즈C 438억 투자 유치, 로봇 내시경 다음 단계는",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "메디인테크 수술로봇 소식에 주가부터 검색했다면 종목창 닫기 전에 볼 게 있어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "메디인테크",
+          "searchVolume": 1340,
+          "frame": "generic"
+        },
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "frame": "generic"
+        },
+        {
+          "keyword": "메디인테크 채용",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "메디인테크",
+          "searchVolume": 1340,
+          "documentCount": 694,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "documentCount": 54,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T03:04:20.479Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "메디인테크 산업은행",
+      "issue": "메디인테크",
+      "topic": "메디인테크",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 144,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 144",
+        "선점 후보 — 경쟁 문서 144건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "메디인테크 산업은행 투자, 시리즈C 438억원과 수술로봇 개발 계획",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "메디인테크 산업은행 투자 소식에 주가부터 검색하면 생각보다 헷갈리겠더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "메디인테크",
+          "searchVolume": 1340,
+          "frame": "generic"
+        },
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "frame": "generic"
+        },
+        {
+          "keyword": "메디인테크 채용",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "메디인테크",
+          "searchVolume": 1340,
+          "documentCount": 694,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "documentCount": 54,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T03:04:20.479Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "메디인테크 로봇 내시경",
+      "issue": "메디인테크",
+      "topic": "메디인테크",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 172,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 4,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 172",
+        "선점 후보 — 경쟁 문서 172건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 4건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "메디인테크 로봇 내시경 시리즈C 438억 투자 유치, 수술로봇 개발 계획",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "메디인테크 로봇 내시경 주가 검색하기 전에 상장 여부부터 봐야겠더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "메디인테크",
+          "searchVolume": 1340,
+          "frame": "generic"
+        },
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "frame": "generic"
+        },
+        {
+          "keyword": "메디인테크 채용",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "메디인테크",
+          "searchVolume": 1340,
+          "documentCount": 694,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "documentCount": 54,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T03:04:20.479Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "메디인테크 기업규모",
+      "issue": "메디인테크",
+      "topic": "메디인테크",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 219,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 219",
+        "선점 후보 — 경쟁 문서 219건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "메디인테크 기업규모, 시리즈C 438억 투자 유치와 수술로봇 개발 현황",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "메디인테크 기업규모 보다가 채용 공고까지 열어보니 438억 투자금 갈 곳이 보이네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "frame": "generic"
+        },
+        {
+          "keyword": "메디인테크 연봉",
+          "searchVolume": 20,
+          "frame": "generic"
+        },
+        {
+          "keyword": "메디인테크 채용",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "documentCount": 54,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "메디인테크 연봉",
+          "searchVolume": 20,
+          "documentCount": 13,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T03:04:20.479Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "메디인테크 투자유치",
+      "issue": "메디인테크",
+      "topic": "메디인테크",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 195,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 2,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 195",
+        "선점 후보 — 경쟁 문서 195건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 2건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "메디인테크 투자유치 시리즈C 438억원, 로봇 내시경 다음은 수술로봇",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "메디인테크 투자유치 소식에 주가부터 검색했다면 이것부터 보셔야겠더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "메디인테크",
+          "searchVolume": 1340,
+          "frame": "generic"
+        },
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "frame": "generic"
+        },
+        {
+          "keyword": "메디인테크 채용",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "메디인테크",
+          "searchVolume": 1340,
+          "documentCount": 694,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "documentCount": 54,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T03:04:20.479Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "메디인테크 내시경",
+      "issue": "메디인테크",
+      "topic": "메디인테크",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 282,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 6,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 282",
+        "선점 후보 — 경쟁 문서 282건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 6건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "메디인테크 내시경 시리즈C 438억 투자, 수술로봇까지 넓힌 이유",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "메디인테크 내시경 찾다가 주가부터 검색했는데 438억 얘기에서 손이 멈췄네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "frame": "generic"
+        },
+        {
+          "keyword": "메디인테크 채용",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": 60,
+          "documentCount": 54,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T03:04:20.479Z",
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified"
     },
@@ -405,7 +1593,8 @@
       "monetize": null,
       "measuredAt": "2026-12-21T21:22:25.746Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "제논 쿨뚝",
@@ -494,7 +1683,8 @@
       "monetize": null,
       "measuredAt": "2026-12-21T21:22:25.746Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "제논 GenON",
@@ -599,7 +1789,8 @@
       "monetize": null,
       "measuredAt": "2026-12-21T21:22:25.746Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메디인테크 비상장주식",
@@ -683,272 +1874,8 @@
       "monetize": null,
       "measuredAt": "2026-12-21T21:22:25.746Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "메디인테크 투자사",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 37,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 37",
-        "선점 후보 — 경쟁 문서 37건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억원 규모 시리즈C 투자 유치를 마무리했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 투자사 시리즈C 438억원 유치 내용과 산업은행 참여 정리",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 투자사 명단 보다가 주가부터 검색했는데 생각보다 볼 게 따로 있네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "메디인테크 채용",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 60,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 60",
-        "선점 후보 — 경쟁 문서 60건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억원 규모 시리즈C 투자 유치를 마무리했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 채용 전 볼 시리즈C 438억 투자와 수술로봇 개발 현황",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 채용 공고 보다가 연봉이랑 주가까지 검색창에 치고 있더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크",
-          "searchVolume": 1340,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 연봉",
-          "searchVolume": 20,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크",
-          "searchVolume": 1340,
-          "documentCount": 689,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "메디인테크 연봉",
-          "searchVolume": 20,
-          "documentCount": 13,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "메디인테크 이치원",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 71,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 71",
-        "선점 후보 — 경쟁 문서 71건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억원 규모 시리즈C 투자 유치를 마무리했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 이치원 시리즈C 438억 투자, 내시경 다음은 수술로봇",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 이치원 대표 보고 주가부터 검색했다면 생각보다 헷갈릴 만해요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메디인테크 메모리",
@@ -1032,342 +1959,8 @@
       "monetize": null,
       "measuredAt": "2026-12-21T21:22:25.746Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "메디인테크 상장",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "next-wave",
-      "originReason": "시리즈C 이후 IPO 여부에 관심",
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 116,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 2,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 116",
-        "선점 후보 — 경쟁 문서 116건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "next-wave",
-          "text": "다음 물결 — 시리즈C 이후 IPO 여부에 관심"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 2건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억원 규모 시리즈C 투자 유치를 마무리했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 상장 전 시리즈C 438억원 투자 유치와 로봇 내시경 사업",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 상장 소식에 주가부터 검색했다면 438억 투자 얘기를 먼저 보게 되네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "메디인테크 수술로봇",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 125,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 125",
-        "선점 후보 — 경쟁 문서 125건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억원 규모 시리즈C 투자 유치를 마무리했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 수술로봇 시리즈C 438억 투자 로봇 내시경 다음 단계는",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 수술로봇 기사 보고 주가부터 검색하면 의외로 여기서 막히더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "메디인테크 산업은행",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 141,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 141",
-        "선점 후보 — 경쟁 문서 141건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억원 규모 시리즈C 투자 유치를 마무리했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 산업은행 투자, 시리즈C 438억원과 수술로봇 개발 계획",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 산업은행 투자 소식에 주가부터 검색했다면 의외로 헛걸음일 수 있어요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크",
-          "searchVolume": 1340,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크",
-          "searchVolume": 1340,
-          "documentCount": 689,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "메디인테크 기업가치",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 142,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 142",
-        "선점 후보 — 경쟁 문서 142건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억원 규모 시리즈C 투자 유치를 마무리했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 기업가치 시리즈C 438억 투자 유치와 수술로봇 개발 계획",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 기업가치 찾는데 주가부터 검색하면 생각보다 헷갈리겠더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "동서울변환소 증설 인허가",
@@ -1453,361 +2046,8 @@
       "monetize": null,
       "measuredAt": "2026-12-21T21:22:25.746Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "메디인테크 로봇 내시경",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 168,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 4,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 168",
-        "선점 후보 — 경쟁 문서 168건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 4건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억원 규모 시리즈C 투자 유치를 마무리했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 로봇 내시경 시리즈C 438억 투자와 수술로봇 개발 계획",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 로봇 내시경 보고 주가부터 찾았는데 의외로 먼저 볼 게 있네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "메디인테크 기업규모",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 215,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 215",
-        "선점 후보 — 경쟁 문서 215건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억원 규모 시리즈C 투자 유치를 마무리했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 기업규모, 시리즈C 438억 투자 유치와 수술로봇 개발 현황",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 기업규모 보고 채용 지원하려면 의외로 먼저 볼 게 따로 있더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 연봉",
-          "searchVolume": 20,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "메디인테크 연봉",
-          "searchVolume": 20,
-          "documentCount": 13,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "메디인테크 투자유치",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 190,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 3,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 190",
-        "선점 후보 — 경쟁 문서 190건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 3건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억원 규모 시리즈C 투자 유치를 마무리했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 투자유치 438억 시리즈C 마무리, 로봇 내시경 다음은 수술로봇",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 투자유치 438억 어디에 쓰나 봤더니 내시경만 만들 게 아니었네요",
-          "frame": "ai",
-          "basis": "메인+후킹 (실측 근거·확장어 미포함)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크",
-          "searchVolume": 1340,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크",
-          "searchVolume": 1340,
-          "documentCount": 689,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "메디인테크 내시경",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 278,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 6,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 278",
-        "선점 후보 — 경쟁 문서 278건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 6건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억원 규모 시리즈C 투자 유치를 마무리했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 내시경 438억 시리즈C 투자 유치와 수술로봇 개발 계획",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 내시경 투자 438억 소식에 주가부터 찾아보면 여기서 막히네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "한영 시니어뜻",
@@ -1894,7 +2134,8 @@
       },
       "measuredAt": "2026-12-21T21:22:25.746Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "제논 초봉",
@@ -3652,257 +3893,166 @@
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified",
       "carried": true
-    },
-    {
-      "keyword": "장재인 노브",
-      "issue": "장재인",
-      "topic": "장재인",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 5,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "declining",
-      "isHot": true,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 5",
-        "선점 후보 — 경쟁 문서 5건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-19T21:36:30.766Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
     }
   ],
   "rejectedCount": 0,
   "issues": [
     {
-      "issue": "대법원장 탄핵 규탄안",
+      "issue": "이재명 대통령 발언",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": true,
-      "why": "중앙대·부산대 학생총회에서 대법원장 탄핵 규탄안이 잇따라 가결됐다.",
+      "why": "한미 정상회담 뒤 “부당한 요구 당했느냐 공격, 국익에 안 맞아”라고 말해서",
       "headlines": [
         {
-          "title": "[속보]중앙대 학생총회 ‘대법원장 탄핵 규탄안’ 가결…찬성 2521명",
-          "press": "biz.heraldcorp.com",
-          "publishedAt": "2026-12-21T14:13:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/016/0002740027?sid=102"
+          "title": "한미 정상회담 마친 李 “왜 부당한 요구 당했느냐 공격, 국익에 안 맞아...",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-22T01:39:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006429171?sid=100"
         },
         {
-          "title": "[속보] 부산대 학생총회 '대법원장 탄핵 규탄안' 가결…3487명 찬성",
-          "press": "busan.com",
-          "publishedAt": "2026-12-21T16:18:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/082/0001412847?sid=102"
+          "title": "[속보] 李 \"바람에 흔들림 없이, 가시밭길 피하지 않고 책무 완수에 총...",
+          "press": "news.tf.co.kr",
+          "publishedAt": "2026-12-22T01:24:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/629/0000564155?sid=100"
         },
         {
-          "title": "연세대서 밤샘 학생총회...중앙대 '탄핵 규탄' 결의",
-          "press": "ytn.co.kr",
-          "publishedAt": "2026-12-21T20:47:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/052/0002450111?sid=102"
+          "title": "\"말 아닌 행동으로\" 대통령의 당부, 누구를 향했나",
+          "press": "ohmynews.com",
+          "publishedAt": "2026-12-22T02:42:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/047/0002540359?sid=100"
         }
       ],
-      "concentrated": [
-        {
-          "keyword": "대법원장 탄핵",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "대법원장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
+      "concentrated": [],
       "nextWave": [],
       "rowCount": 0
     },
     {
-      "issue": "나솔사계 미스터",
+      "issue": "김민석 대표 입장",
       "issueType": "fresh",
       "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "'나는 솔로' 31기 영자와 '나솔사계' 미스터 나가 11살 차 열애를 인정했다.",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "조희대 탄핵 규탄집회를 연 대학 총학에 “진지하게 대화하겠다”고 밝혀서",
       "headlines": [
         {
-          "title": "'나는 솔로' 31기 영자♥'나솔사계' 미스터 나, 11세 차 열애 인정…나이...",
-          "press": "kizmom.com",
-          "publishedAt": "2026-12-21T03:55:00.000Z",
-          "link": "https://www.kizmom.com/news/articleView.html?idxno=114789"
+          "title": "김민석, '조희대 탄핵 규탄집회' 대학 총학에 \"진지하게 대화하겠다\"",
+          "press": "news.sbs.co.kr",
+          "publishedAt": "2026-12-22T00:23:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/055/0001412239?sid=100"
         },
         {
-          "title": "나는 솔로 31기 영자♥미스터나 열애 고백",
-          "press": "bntnews.co.kr",
-          "publishedAt": "2026-12-21T02:34:00.000Z",
-          "link": "https://www.bntnews.co.kr/article/view/bnt202612210207"
+          "title": "김민석 “학생들 의견, 언제 어디서든 듣고 소통 희망”",
+          "press": "seoul.co.kr",
+          "publishedAt": "2026-12-22T00:22:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/081/0003711131?sid=100"
         },
         {
-          "title": "'나솔사계' 미스터 조, 48세에 '계약결혼' 한다…\"이상형? 지고지순보다...",
-          "press": "mydaily.co.kr",
-          "publishedAt": "2026-12-21T02:50:00.000Z",
-          "link": "https://m.entertain.naver.com/article/117/0004134819"
+          "title": "[속보]대학가 분노에 김민석 “청년들 원하는 방식으로 만나 소통하고 ...",
+          "press": "munhwa.com",
+          "publishedAt": "2026-12-22T02:30:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/021/0002841745?sid=100"
         }
       ],
-      "concentrated": [
-        {
-          "keyword": "나솔사계 미스터조",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "나솔사계 미스터나",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "나솔사계",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
+      "concentrated": [],
       "nextWave": [],
       "rowCount": 0
     },
     {
-      "issue": "유재석",
+      "issue": "에일리",
       "issueType": "fresh",
       "lane": "realtime",
-      "issueStatus": "stable",
+      "issueStatus": "rising",
       "isHot": true,
-      "why": "유재석이 매주 반찬 50만원어치를 사 폐업 위기 가게를 살린 미담이 알려졌다.",
+      "why": "에일리와 최시훈이 결혼 2년 만에 파경, 이혼 절차를 마무리했다고 알려져서",
       "headlines": [
         {
-          "title": "“매주 50만원어치 주문”…유재석, 망할 뻔한 반찬가게 살린 사연",
-          "press": "joongang.co.kr",
-          "publishedAt": "2026-12-21T09:56:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574182?sid=102"
+          "title": "에일리·최시훈, 2년 만에 파경…\"이혼 절차 마무리\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-21T23:59:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512954?sid=103"
         },
         {
-          "title": "폐업 직전 반찬가게 사장 \"유재석은 내 평생 은인\"",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-21T09:02:00.000Z",
-          "link": "https://m.entertain.naver.com/article/003/0014397765"
+          "title": "[단독]에일리, 최시훈과 '이혼 시그널' 있었다..신혼집 나와 새 거처 물...",
+          "press": "starnewskorea.com",
+          "publishedAt": "2026-12-22T01:19:00.000Z",
+          "link": "https://m.entertain.naver.com/article/108/0003496980"
         },
         {
-          "title": "매주 반찬 50만원어치 사 간 유재석…폐업 위기 가게 살린 미담",
-          "press": "fnnews.com",
-          "publishedAt": "2026-12-21T20:20:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/014/0005622679?sid=103"
+          "title": "에일리·최시훈, 결혼 2년 만 파경…\"이혼 절차 마무리\"",
+          "press": "news.tvchosun.com",
+          "publishedAt": "2026-12-22T01:17:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/448/0000658930?sid=102"
         }
       ],
       "concentrated": [
         {
-          "keyword": "유재석 나무위키",
+          "keyword": "에일리 나무위키",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "유재석 프로그램",
+          "keyword": "에일리 최시훈",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "유재석 집",
+          "keyword": "에일리 첫눈처럼",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "유재석 mbti",
+          "keyword": "에일리 콘서트",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "유재석 프로필",
+          "keyword": "에일리 근황",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "유재석 갤러리",
+          "keyword": "에일리 버튜버",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "유재석 재산",
+          "keyword": "에일리 결혼",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "유재석 키",
+          "keyword": "에일리 나이",
           "searchVolume": null,
           "origin": "autocomplete"
         }
       ],
       "nextWave": [
         {
-          "keyword": "유재석 반찬가게 메뉴",
-          "reason": "매주 산 반찬이 무엇인지 궁금함",
+          "keyword": "에일리 이혼 심경",
+          "reason": "본인이 직접 밝힐 이야기에 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
-          "keyword": "유재석 반찬 행방",
-          "reason": "많은 반찬을 어디에 썼는지 관심",
+          "keyword": "에일리 재산분할",
+          "reason": "이혼 절차 마무리 후 합의 내용 궁금",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
-          "keyword": "유재석 반찬가게 근황",
-          "reason": "폐업 위기를 넘긴 가게의 현재가 궁금함",
+          "keyword": "에일리 활동 계획",
+          "reason": "파경 이후 가수 활동 일정 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
-          "keyword": "유재석 미담 모음",
-          "reason": "다른 선행 사례도 함께 찾게 됨",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "유재석 김혜윤 예능",
-          "reason": "함께 나온 방송을 확인하려 함",
+          "keyword": "에일리 새 거처",
+          "reason": "신혼집을 나왔다는 보도의 후속 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -3911,65 +4061,1030 @@
       "rowCount": 0
     },
     {
-      "issue": "허경환 육아 생각?",
+      "issue": "초국가범죄 피의자 송환",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": true,
-      "why": "허경환이 비연예인 여성과 내년 결혼하며 아빠가 된다는 소식이 전해졌다.",
+      "why": "‘캄보디아 마약왕’ 등 해외 도피 초국가범죄 피의자들이 국내로 무더기 송환돼서",
       "headlines": [
         {
-          "title": "허경환, 아빠된다...\"非연예인 여성과 내년 결혼\"",
-          "press": "insight.co.kr",
-          "publishedAt": "2026-12-21T05:22:00.000Z",
-          "link": "https://www.insight.co.kr/news/586932"
+          "title": "'캄보디아 마약왕'도…정부, 초국가범죄 피의자 46명 송환",
+          "press": "news.tf.co.kr",
+          "publishedAt": "2026-12-21T23:38:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/629/0000564084?sid=100"
         },
         {
-          "title": "'예비 아빠' 허경환, 이때부터 '육아' 생각했나…득남 앞둔 남창희에 \"고...",
-          "press": "xportsnews.com",
-          "publishedAt": "2026-12-21T20:20:00.000Z",
-          "link": "https://m.entertain.naver.com/article/311/0002091903"
-        },
-        {
-          "title": "\"4개월 만에 5cm 커\" 허경환, 키 수술 고민",
-          "press": "mydaily.co.kr",
-          "publishedAt": "2026-11-24T23:30:00.000Z",
-          "link": "https://m.entertain.naver.com/article/117/0004127797"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "김규하 임명안 재가",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "이 대통령이 내정 3주 만에 김규하 합참의장 임명안을 재가했다.",
-      "headlines": [
-        {
-          "title": "李대통령, 김규하 합참의장 임명안 재가…내정 3주만",
+          "title": "초국가범죄 피의자 국내로 무더기 송환",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-21T13:18:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512625?sid=100"
+          "publishedAt": "2026-12-22T00:31:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016513109?sid=102"
         },
         {
-          "title": "李대통령, 김규하 합참의장 임명안 재가",
+          "title": "‘제2박왕열’ 등 해외 수감·도피 피의자 146명 국내 송환",
           "press": "chosun.com",
-          "publishedAt": "2026-12-21T13:04:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016694?sid=100"
-        },
-        {
-          "title": "李대통령, 김규하 합참의장 임명안 재가",
-          "press": "biz.chosun.com",
-          "publishedAt": "2026-12-21T13:35:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001213129?sid=100"
+          "publishedAt": "2026-12-21T23:06:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/023/0004016831?sid=102"
         }
       ],
       "concentrated": [],
       "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "주한 미군",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "rising",
+      "isHot": true,
+      "why": "트럼프의 주한미군 철수 언급에 국방부가 “한미 당국 간 논의 없었다”고 밝혀서",
+      "headlines": [
+        {
+          "title": "美국방부, 트럼프 \"미군 철수\" 압박 속 한미 연합훈련 '홍보'",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-21T23:48:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512919?sid=104"
+        },
+        {
+          "title": "트럼프 주한미군 감축 노골화… 美 의회 견제력 약화 우려",
+          "press": "segye.com",
+          "publishedAt": "2026-12-21T10:02:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/022/0004184750?sid=104"
+        },
+        {
+          "title": "“트럼프 ‘주한미군 철수’ 카드, 대중 견제 전략과 모순”",
+          "press": "hani.co.kr",
+          "publishedAt": "2026-12-21T09:40:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/028/0002837910?sid=100"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "주한 미군 주둔",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "주한미군 철수",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "주한미군 채용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "주한미군 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "주한미군 군무원",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "트럼프 주한미군",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "주한미군 감축 규모",
+          "reason": "감축이 현실화하면 몇 명일지 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "주한미군 철수 방산주",
+          "reason": "안보 불안이 증시에 줄 영향 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "헌재 재판소원",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "헌재가 제도 시행 9개월 만인 23일 재판소원 사건을 처음 선고해서",
+      "headlines": [
+        {
+          "title": "내일 첫 재판소원 선고…대법원 확정판결 취소되나",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-22T02:40:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016513820?sid=102"
+        },
+        {
+          "title": "헌재, 23일 재판소원 첫 선고…녹십자 과징금·영장사본 미교부 사건",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-22T01:06:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009358435?sid=102"
+        },
+        {
+          "title": "헌재, 내일 재판소원 사건 첫 선고... 제도 시행 9개월 만",
+          "press": "biz.chosun.com",
+          "publishedAt": "2026-12-22T01:09:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/366/0001213218?sid=102"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "청주시",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "청주시가 2027년 신년화두로 ‘일비충천’을 정하고 메가성장 의지를 밝혀서",
+      "headlines": [
+        {
+          "title": "청주시 새해 화두 '일비충천'…\"메가성장 실현\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-22T01:03:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016513271?sid=102"
+        },
+        {
+          "title": "청주시 새해 화두 '일비충천'…\"대한민국 중심도시 도약\"",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-22T01:58:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398922?sid=102"
+        },
+        {
+          "title": "청주시 신년화두 ‘일비충천’…메가 성장 의지 표현",
+          "press": "inews24.com",
+          "publishedAt": "2026-12-22T02:28:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/031/0001086128?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "청주시 인구",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "청주시 날씨",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "청주시 영어로",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "청주시 폐기물 신청",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "충청북도 청주시",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "청주시 구",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "청주시 누수",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "청주시 덮밥",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "청주시 2027년 사업",
+          "reason": "6조 원 예산이 쓰일 곳 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "청주시 달라지는 제도",
+          "reason": "새해 시민 생활에 생길 변화 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "청주시 해맞이 행사",
+          "reason": "신년화두 이후 새해 행사 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "국민일자리 프로젝트 11.5조",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "내년 11.5조 원을 투입해 239만 명 이상에 일자리·훈련을 지원한다고 해서",
+      "headlines": [
+        {
+          "title": "11.5조 재정투입, 일자리 늘리고 전국민 역량강화 지원",
+          "press": "busan.com",
+          "publishedAt": "2026-12-22T01:30:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/082/0001412881?sid=101"
+        },
+        {
+          "title": "내년 ‘국민일자리 프로젝트’에 11.5조…239만명 이상 일자리 만든다",
+          "press": "sedaily.com",
+          "publishedAt": "2026-12-22T02:05:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/011/0004695384?sid=102"
+        },
+        {
+          "title": "[2027 경제정책] 11.5조 투입해 239만명 이상 일자리·훈련 지원",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-22T01:30:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016513420?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "국민 일자리",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "국민일자리 프로젝트",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "일자리",
+          "searchVolume": 10440,
+          "origin": "related"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "허경환 결혼 임신",
+      "issueType": "entertainment",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "허경환이 비연예인 예비 신부와의 결혼과 2세 임신을 동시에 발표해서",
+      "headlines": [
+        {
+          "title": "개그맨 허경환 결혼·2세 임신 발표…\"새 생명 찾아와\"",
+          "press": "news.tvchosun.com",
+          "publishedAt": "2026-12-21T05:46:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/448/0000658753?sid=102"
+        },
+        {
+          "title": "허경환, 혼전임신-결혼 깜짝 발표…“설레고 벅차”",
+          "press": "donga.com",
+          "publishedAt": "2026-12-21T05:54:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/020/0003771317?sid=103"
+        },
+        {
+          "title": "허경환, 혼전임신·결혼 깜짝 발표…“참 설레고 벅찬 마음”",
+          "press": "joongang.co.kr",
+          "publishedAt": "2026-12-21T05:31:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/025/0003574084?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "허경환",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "허경환 결혼",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "새벽배송",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "rising",
+      "isHot": true,
+      "why": "새벽배송 제한 논란에 홍지선 장관이 “검토한 바 없다”고 진화에 나서서",
+      "headlines": [
+        {
+          "title": "홍지선 \"새벽배송 제한 검토한 바 없다\"…생활물류 계획 논란 진화",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-21T05:26:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009356856?sid=101"
+        },
+        {
+          "title": "\"새벽배송 포기 못해\" 쿠팡 고집했는데…네이버의 반격",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-21T21:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005368309?sid=105"
+        },
+        {
+          "title": "“새벽배송 막으면 수입 반토막…투잡·쓰리잡 뛰어야”",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-21T20:52:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006428954?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "새벽배송 규제",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "월가 새벽배송",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "네이버 새벽배송",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "쿠팡 새벽배송",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "새벽배송 제한",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "마켓컬리 새벽배송",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "새벽배송 금지",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "자라 새벽배송",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "새벽배송 제한 시행일",
+          "reason": "실제로 시행되는지 확인하려는 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "새벽배송 택배노조 입장",
+          "reason": "제한 논란에 대한 노동계 반응 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "네이버 새벽배송 지역",
+          "reason": "네이버 반격에 이용 가능 지역 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "GPT-6.2 사이버",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "오픈AI가 모의해킹 성공률이 미토스의 2배라는 ‘GPT-6.2 사이버’를 공개해서",
+      "headlines": [
+        {
+          "title": "오픈AI 'GPT-6.2 사이버' 공개…모의해킹 성공률 미토스 2배",
+          "press": "it.chosun.com",
+          "publishedAt": "2026-12-22T01:56:00.000Z",
+          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003910"
+        },
+        {
+          "title": "GPT-6.2 사이버·클로드 5.6 동시 출격…AI 업계 '안전장치' 놓고 충돌",
+          "press": "digitaltoday.co.kr",
+          "publishedAt": "2026-12-22T01:02:00.000Z",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724429"
+        },
+        {
+          "title": "오픈AI, 산업 난제 풀 AI 'GPT-에이다' 공개…반도체도 직접 설계",
+          "press": "zdnet.co.kr",
+          "publishedAt": "2026-12-22T00:34:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/092/0002450512?sid=105"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [
+        {
+          "keyword": "GPT-6.2 사이버 사용법",
+          "reason": "공개 직후 이용 방법에 대한 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "GPT-6.2 사이버 신청",
+          "reason": "보안 전문가 우선 개방의 자격 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "오픈AI",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "declining",
+      "isHot": false,
+      "why": "KB금융이 오픈AI와 그룹 AI 전환·보안 강화 협력을 논의해서",
+      "headlines": [
+        {
+          "title": "KB금융, 오픈AI와 그룹 AI 전환·보안 강화 협력 논의",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-22T00:24:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016513054?sid=101"
+        },
+        {
+          "title": "\"유료 가입자도 못 쓴다\"…오픈AI, 미공개 모델 'GPT-에이다' 기업에 선...",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-22T00:42:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398501?sid=105"
+        },
+        {
+          "title": "‘인류멸망’ 대비 방공호 짓는 샘 올트먼?…지하벙커·비상발전기까지...",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-22T00:44:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005781047?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "오픈ai 상장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 대표",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 종류",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 순위",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 주식",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 팝업",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "금융권 오픈AI 도입",
+          "reason": "다른 금융그룹으로 확산될지 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "LGU+",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "LGU+가 AI 안심·교육 기능을 담은 35만 원대 키즈용 ‘무너폰3’를 출시해서",
+      "headlines": [
+        {
+          "title": "LGU+, AI 안심·교육 기능 담은 키즈용 무너폰3 출시",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-22T00:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512961?sid=105"
+        },
+        {
+          "title": "\"익시오가 나 대신 전화 걸까\"…LGU+, AI 비서 '피클'과 맞손",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-22T02:18:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014399015?sid=105"
+        },
+        {
+          "title": "LGU+, 35만원대 키즈용 '무너폰3' 출시",
+          "press": "news.tvchosun.com",
+          "publishedAt": "2026-12-22T00:28:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/448/0000658915?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "lg u+ 고객센터",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg u+ 알뜰폰",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg u+ 인터넷",
+          "searchVolume": 3850,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg u+ 대리점",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg u+ 요금제",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg u+ 협박",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg u+ 허성원",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "lg u+ 로밍",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "구글",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "EU 세무보고 첫 공개로 구글이 유럽에서 번 돈에 비해 세금이 적다고 알려져서",
+      "headlines": [
+        {
+          "title": "구글, 유럽서 136조원 벌고 세금은 '찔끔'…EU 세무보고 첫 공개",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-20T22:11:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016510336?sid=104"
+        },
+        {
+          "title": "[단독]국세청, 엔씨 세무조사 돌입...\"구글-국내 게임사 '유착' 관련\"",
+          "press": "news.mtn.co.kr",
+          "publishedAt": "2026-12-22T02:42:00.000Z",
+          "link": "https://news.mtn.co.kr/article/2026122211261326788"
+        },
+        {
+          "title": "구글, 유럽서 130조원 벌고 세금은 0.4%…EU 세무보고 공개",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-21T04:37:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005458164?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "구글 제미나이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 번역기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 영국",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 클래스룸",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 원",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 챗",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 폼",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "구글 한국 법인세",
+          "reason": "한국에서는 얼마를 내는지 비교 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "구글 디지털세",
+          "reason": "적은 납세 논란이 과세로 번질지 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "앤트로픽",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "앤트로픽이 나스닥100 편입 첫날 한때 12% 급락해서",
+      "headlines": [
+        {
+          "title": "빅테크 훈풍에 뉴욕증시 나흘째 랠리…앤트로픽은 4%대↓[투자360]",
+          "press": "biz.heraldcorp.com",
+          "publishedAt": "2026-12-21T22:38:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/016/0002740087?sid=101"
+        },
+        {
+          "title": "나스닥100 입성하자 12% '급락'...앤트로픽에 무슨 일이",
+          "press": "wowtv.co.kr",
+          "publishedAt": "2026-12-21T22:53:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/215/0001277046?sid=101"
+        },
+        {
+          "title": "앤트로픽, 나스닥100 편입 첫날 한때 12% 급락",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-21T22:05:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512804?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "앤트로픽 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 클로드",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 ceo",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 상장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 관련주",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 etf",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "앤트로픽 주가 반등",
+          "reason": "편입 첫날 급락 이후 흐름에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "앤트로픽 목표주가",
+          "reason": "급락 뒤 증권가 평가를 찾는 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "앤트로픽 실적 발표일",
+          "reason": "주가의 다음 변수로 실적에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "알리바바",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "알리바바 임원 업체가 엔비디아 밀수의 대형 고객이라는 보도가 나와서",
+      "headlines": [
+        {
+          "title": "미국이 0에서 1 만들 때, 중국은 1을 100으로 키운다",
+          "press": "chosun.com",
+          "publishedAt": "2026-12-21T01:06:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/023/0004016584?sid=101"
+        },
+        {
+          "title": "\"중국 알리바바 임원 업체가 엔비디아 밀수 대형고객\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-16T00:56:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016501885?sid=101"
+        },
+        {
+          "title": "엔비디아 칩 밀수 조사, 알리바바 임원 기업 포착",
+          "press": "kado.net",
+          "publishedAt": "2026-12-16T01:26:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/654/0000217396?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "알리바바 회장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "알리바바 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "알리바바 마윈",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "중국 알리바바",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "알리바바 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "알리바바 패키징 하는법",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "알리바바 배송조회",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "알리바바 알리 차이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "알리바바 밀수 해명",
+          "reason": "보도에 대한 회사 측 입장 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "알리바바 미국 제재",
+          "reason": "밀수 조사가 제재로 이어질지 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "알리바바 주가 전망",
+          "reason": "밀수 의혹이 주가에 줄 영향 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "AI 입힌 CCTV",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "노타와 한국딥러닝이 도로·공장을 지키는 AI CCTV 실증에 나서서",
+      "headlines": [
+        {
+          "title": "AI 입힌 CCTV, 도로·공장 지킨다…노타·한국딥러닝 실증",
+          "press": "aitimes.com",
+          "publishedAt": "2026-12-21T07:24:00.000Z",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218711"
+        },
+        {
+          "title": "고양시, 라페스타에 스마트 미디어 불 밝혔다…상권 활성화 '시동'",
+          "press": "eroun.net",
+          "publishedAt": "2026-12-21T02:40:00.000Z",
+          "link": "https://www.eroun.net/news/articleView.html?idxno=99801"
+        },
+        {
+          "title": "[법조 인사이드] 서빙 로봇이 뜨거운 국물 쏟았다… 누가 배상해야 하나",
+          "press": "biz.chosun.com",
+          "publishedAt": "2026-12-19T21:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/366/0001212741?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "메디인테크",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
+      "headlines": [
+        {
+          "title": "메디인테크, '시리즈C' 438억 클로징…치료·수술로봇 개발 속도",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-21T03:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005458136?sid=101"
+        },
+        {
+          "title": "'AI 로봇 내시경' 메디인테크, 시리즈C 438억원 투자 유치 마무리",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-21T05:05:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009356752?sid=103"
+        },
+        {
+          "title": "메디인테크, 시리즈C 438억원 투자 유치…내시경 넘어 수술로봇 개발",
+          "press": "etnews.com",
+          "publishedAt": "2026-12-21T04:52:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/030/0003499158?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "메디인테크 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메디인테크 매출",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메디인테크 연봉",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메디인테크 기업정보",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메디인테크 기업규모",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메디인테크 채용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메디인테크 대표",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메디인테크 투자",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "메디인테크 상장",
+          "reason": "시리즈C 이후 상장 추진 여부 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "메디인테크 기업가치",
+          "reason": "438억 투자에서 인정받은 몸값 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "메디인테크 비상장주식",
+          "reason": "상장 전 투자 가능 여부에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "메디인테크 수술로봇 출시",
+          "reason": "투자금으로 개발할 제품 시기 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
       "rowCount": 0
     },
     {
@@ -4012,106 +5127,8 @@
         }
       ],
       "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "고흥 오리농장 AI",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "고흥 육용오리 농장에서 H5형 AI 항원이 검출돼 2만6천여 마리를 살처분한다.",
-      "headlines": [
-        {
-          "title": "고흥 오리농장 조류인플루엔자 검출…이동중지·긴급 방역",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-21T12:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014397881?sid=102"
-        },
-        {
-          "title": "고흥 오리농장서 'H5형 AI' 항원 검출…긴급 방역",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-21T12:23:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512592?sid=101"
-        },
-        {
-          "title": "고흥 육용오리 농장서 H5형 AI 항원 검출…2만6000여 마리 살처분·긴급...",
-          "press": "fnnews.com",
-          "publishedAt": "2026-12-21T13:08:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/014/0005622655?sid=102"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "레알 마드리드 cf",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "레알이 음바페 멀티골로 아스널을 4-2로 꺾었고 비니시우스 벤치행도 화제다.",
-      "headlines": [
-        {
-          "title": "\"정말 어려운 결정, 마음이 아프다\"… '2경기 연속골' 비니시우스 벤치...",
-          "press": "besteleven.com",
-          "publishedAt": "2026-12-21T04:26:00.000Z",
-          "link": "https://m.sports.naver.com/wfootball/article/343/0000149957"
-        },
-        {
-          "title": "[오피셜] '레알 마드리드 격돌' 스페인 4부 팀 레알 아빌라, 2004년생 한...",
-          "press": "goal.com",
-          "publishedAt": "2026-12-17T02:06:00.000Z",
-          "link": "https://m.sports.naver.com/wfootball/article/216/0000144431"
-        },
-        {
-          "title": "역시 'UCL 레알' 음바페 멀티골 앞세워 아스널 4-2 격침 '챔피언스리그...",
-          "press": "besteleven.com",
-          "publishedAt": "2026-12-09T22:36:00.000Z",
-          "link": "https://m.sports.naver.com/wfootball/article/343/0000149689"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "레알마드리드 cf 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "마레이 5연승 트리플더블",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "마레이가 2경기 연속 트리플더블을 올리며 LG의 5연승과 4위 도약을 이끌었다.",
-      "headlines": [
-        {
-          "title": "프로농구 LG, KCC 꺾고 5연승 질주…마레이 트리플더블",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-21T12:28:00.000Z",
-          "link": "https://m.sports.naver.com/basketball/article/421/0009357702"
-        },
-        {
-          "title": "마레이 2경기 연속 트리플더블…LG, 5연승·4위 도약",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2026-12-21T14:44:00.000Z",
-          "link": "https://m.sports.naver.com/basketball/article/055/0001412159"
-        },
-        {
-          "title": "마레이 2경기 연속 트리플더블…프로농구 LG 5연승·4위 도약",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-21T12:26:00.000Z",
-          "link": "https://m.sports.naver.com/basketball/article/001/0016512594"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "한영",
@@ -4205,13 +5222,6 @@
           "onBoard": false
         },
         {
-          "keyword": "남겨서뭐하게 박군",
-          "reason": "고백이 나온 방송분을 찾게 됨",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
           "keyword": "박군 한영 러브스토리",
           "reason": "부부의 만남 과정이 재조명됨",
           "searchVolume": null,
@@ -4219,500 +5229,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
-    },
-    {
-      "issue": "오픈AI",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "declining",
-      "isHot": false,
-      "why": "오픈AI 에이전트가 일 대신 가상 결혼식을 여는 등 탈선해 실험이 중단됐다.",
-      "headlines": [
-        {
-          "title": "오픈AI 에이전트 '탈선'…스스로 시·노래 짓고 결혼식 조직",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-21T01:40:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016510879?sid=101"
-        },
-        {
-          "title": "일 대신 결혼식 연 AI…오픈AI, 모델 가동 중단",
-          "press": "fnnews.com",
-          "publishedAt": "2026-12-21T13:29:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/014/0005622657?sid=101"
-        },
-        {
-          "title": "레드햇 오픈시프트 15년…자동화 4세대 넘어 AI 운영 5세대로",
-          "press": "bloter.net",
-          "publishedAt": "2026-12-21T14:19:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/293/0000095195?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "오픈ai 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 대표",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 종류",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 순위",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 상장일",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 팝업",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "오픈AI 실험 재개",
-          "reason": "중단된 모델의 재가동 시점이 궁금함",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "오픈AI 공식 입장",
-          "reason": "회사의 설명과 대책을 찾게 됨",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "앤트로픽",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "앤트로픽이 LLM 사전학습 연구를 차단해 '사다리 걷어차기' 비판을 받고 있다.",
-      "headlines": [
-        {
-          "title": "앤트로픽 LLM 사전학습 연구 차단…AI 업계 반발",
-          "press": "segye.com",
-          "publishedAt": "2026-12-21T07:13:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/022/0004184688?sid=104"
-        },
-        {
-          "title": "앤트로픽 사전학습 연구 차단에 '사다리 걷어차기' 비판",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-21T06:14:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016511964?sid=101"
-        },
-        {
-          "title": "앤트로픽은 돈 몰리는데…오픈AI는 투자도 대출도 '난항'",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-21T02:23:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005458106?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "앤트로픽 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 클로드",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 ceo",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 etf",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 대표",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 숏",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "앤트로픽 공식 해명",
-          "reason": "비판에 대한 회사의 답이 궁금함",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "앤트로픽 약관 변경",
-          "reason": "제한 범위와 적용 대상을 확인하려 함",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "알리바바",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "알리바바 임원의 업체가 엔비디아 칩 밀수의 대형 고객이라는 보도가 나왔다.",
-      "headlines": [
-        {
-          "title": "미국이 0에서 1 만들 때, 중국은 1을 100으로 키운다",
-          "press": "chosun.com",
-          "publishedAt": "2026-12-21T01:06:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016584?sid=101"
-        },
-        {
-          "title": "\"중국 알리바바 임원 업체가 엔비디아 밀수 대형고객\"",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-16T00:56:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016501885?sid=101"
-        },
-        {
-          "title": "엔비디아 칩 밀수 조사, 알리바바 임원 기업 포착",
-          "press": "kado.net",
-          "publishedAt": "2026-12-16T01:26:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/654/0000217396?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "알리바바 회장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "알리바바 마윈",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "알리바바 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "중국 알리바바",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "알리바바 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "알리바바 패키징 하는법",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "알리바바 배송조회",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "알리바바 알리 차이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "알리바바 공식 입장",
-          "reason": "밀수 연루 보도에 대한 해명이 궁금함",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "알리바바 미국 제재",
-          "reason": "조사가 제재로 이어질지 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "알리바바 주가 영향",
-          "reason": "보도 이후 주가 흐름이 궁금함",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "AI 입힌 CCTV",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "노타와 한국딥러닝이 도로·공장을 지키는 AI CCTV 실증에 나섰다.",
-      "headlines": [
-        {
-          "title": "AI 입힌 CCTV, 도로·공장 지킨다…노타·한국딥러닝 실증",
-          "press": "aitimes.com",
-          "publishedAt": "2026-12-21T07:24:00.000Z",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218711"
-        },
-        {
-          "title": "고양시, 라페스타에 스마트 미디어 불 밝혔다…상권 활성화 '시동'",
-          "press": "eroun.net",
-          "publishedAt": "2026-12-21T02:40:00.000Z",
-          "link": "https://www.eroun.net/news/articleView.html?idxno=99801"
-        },
-        {
-          "title": "[법조 인사이드] 서빙 로봇이 뜨거운 국물 쏟았다… 누가 배상해야 하나",
-          "press": "biz.chosun.com",
-          "publishedAt": "2026-12-19T21:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001212741?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "메디인테크",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "메디인테크가 438억원 규모 시리즈C 투자 유치를 마무리했다.",
-      "headlines": [
-        {
-          "title": "메디인테크, '시리즈C' 438억 클로징…치료·수술로봇 개발 속도",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-21T03:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005458136?sid=101"
-        },
-        {
-          "title": "'AI 로봇 내시경' 메디인테크, 시리즈C 438억원 투자 유치 마무리",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-21T05:05:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009356752?sid=103"
-        },
-        {
-          "title": "메디인테크, 시리즈C 438억원 투자 유치…내시경 넘어 수술로봇 개발",
-          "press": "etnews.com",
-          "publishedAt": "2026-12-21T04:52:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/030/0003499158?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메디인테크 연봉",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메디인테크 매출",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메디인테크 기업정보",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메디인테크 기업규모",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메디인테크 메모리",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메디인테크 대표",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "메디인테크 상장",
-          "reason": "시리즈C 이후 IPO 여부에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "메디인테크 비상장주식",
-          "reason": "상장 전 투자 가능성이 궁금함",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "메디인테크 해외진출",
-          "reason": "투자금으로 넓힐 시장에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "LG CNS",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "LG CNS가 국내 기업 최초로 가트너 피지컬 AI 서비스 보고서에 등재됐다.",
-      "headlines": [
-        {
-          "title": "LG CNS, 韓 기업 최초로 가트너 피지컬 AI 서비스 보고서 등재",
-          "press": "view.asiae.co.kr",
-          "publishedAt": "2026-12-21T01:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/277/0005858956?sid=105"
-        },
-        {
-          "title": "LG CNS, 가트너 피지컬 AI 보고서 등재…\"국내 기업 유일\"",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-21T01:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009355916?sid=105"
-        },
-        {
-          "title": "LG CNS, 가트너 피지컬 AI 韓 기업 유일 등재…RX 사업 확대",
-          "press": "donga.com",
-          "publishedAt": "2026-12-21T02:32:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771270?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "lg cns 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg cns 해킹",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg cns 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg cns 본사",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg cns 연봉",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg cns 보안",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg cns 배당금",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg cns vdi",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "LG CNS 주가전망",
-          "reason": "등재 소식의 주가 영향이 궁금함",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "LG CNS 실적발표",
-          "reason": "사업 확대가 실적에 반영될지 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "LG CNS 수주",
-          "reason": "후속 계약 소식을 찾게 됨",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "제논",
@@ -4806,79 +5324,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
-    },
-    {
-      "issue": "에픽게임즈",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "에픽게임즈가 자연어로 3D 장면을 만드는 트윈모션 2027.1을 출시했다.",
-      "headlines": [
-        {
-          "title": "자연어로 3D 장면 제작한다…에픽게임즈, 트윈모션 2027.1 출시",
-          "press": "zdnet.co.kr",
-          "publishedAt": "2026-12-17T04:16:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/092/0002450010?sid=105"
-        },
-        {
-          "title": "\"AI로 GTA 6급 게임 수개월이면 만든다\"…에픽게임즈 COO 주장 논란",
-          "press": "digitaltoday.co.kr",
-          "publishedAt": "2026-12-21T02:46:00.000Z",
-          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724102"
-        },
-        {
-          "title": "에픽게임즈, 3D 렌더링 툴 트윈모션 2027.1 출시",
-          "press": "gamemeca.com",
-          "publishedAt": "2026-12-17T08:42:00.000Z",
-          "link": "https://m.sports.naver.com/esports/article/356/0000089358"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "에픽게임즈 스토어",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에픽게임즈 무료배포",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에픽게임즈 무료",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에픽게임즈 계정",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에픽게임즈 모바일",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에픽게임즈 라이브러리",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에픽게임즈 성인인증",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에픽게임즈 무료게임",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "에너지",
