@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T04:42:55.267Z",
+ "builtAt": "2026-12-22T04:53:33.141Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,29 +11,125 @@
  "measured": 10,
  "candidates": [
   {
+   "keyword": "크로스2 황정민 염정아 찰떡궁합",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 17,
+   "recent20": 1,
+   "press": 17,
+   "firstArticleAt": "2026-12-22T03:24:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "황정민 \"이젠 찰떡궁합\"…염정아와 '크로스2'로 돌아왔다",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T04:44:00.000Z",
+     "link": "https://m.entertain.naver.com/article/003/0014399555"
+    },
+    {
+     "title": "‘사생활 논란’ 황정민, 선택은 침묵…‘크로스2’ 홍보만 열일 [SS현장...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-22T04:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001289288"
+    },
+    {
+     "title": "수척해진 황정민, 표정만큼은 밝았다…염정아와 부부로 재회 \"이젠 찰떡...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-22T04:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000790016"
+    }
+   ]
+  },
+  {
+   "keyword": "미 의회 반도체 수출통제",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 4,
+   "press": 12,
+   "firstArticleAt": "2026-12-22T03:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 의회 이어 행정부도 대중 AI 반도체 규제 강화…美 데이터센터 접근...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-22T04:48:00.000Z",
+     "link": "https://www.ajunews.com/view/20261222132159118"
+    },
+    {
+     "title": "美 대중 반도체 통제 강화…삼전·SK하닉 주가 동반 하락",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-22T04:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/024/0000110507?sid=101"
+    },
+    {
+     "title": "“트럼프·시진핑 웃으며 만났는데”…반도체發 무역전쟁 재점화되나 [...",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-22T04:40:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261222020436519"
+    }
+   ]
+  },
+  {
+   "keyword": "HD현대중공업 다산정약용함 인도",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 5,
+   "press": 10,
+   "firstArticleAt": "2026-12-22T03:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "HD현대중공업, 최신예 이지스구축함 '다산정약용함' 해군에 조기 인도",
+     "press": "newsmap.co.kr",
+     "publishedAt": "2026-12-22T04:52:00.000Z",
+     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=7207"
+    },
+    {
+     "title": "HD현대중, 탄도미사일 잡는 '최신예 이지스구축함' 조기 인도",
+     "press": "newsprime.co.kr",
+     "publishedAt": "2026-12-22T04:50:00.000Z",
+     "link": "http://www.newsprime.co.kr/news/article.html?no=760308"
+    },
+    {
+     "title": "다산정약용함 해군 인도",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T04:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014399562?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "산업용 지역요금제 브리핑",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 33,
+   "articles90": 11,
    "recent20": 1,
-   "press": 13,
-   "firstArticleAt": "2026-12-22T03:15:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-22T03:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "산업용 전기요금 지역별 차등…지방 공장 전기료 최대 9% 인하",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-22T04:42:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261222500333"
+    },
     {
      "title": "산업용 전기요금 지방은 내리고 수도권은 동결…지역별 차등제 시행",
      "press": "electimes.com",
      "publishedAt": "2026-12-22T04:30:00.000Z",
      "link": "https://www.electimes.com/news/articleView.html?idxno=376381"
-    },
-    {
-     "title": "[포토] 수도권에서 멀수록 산업용 전기요금 싸진다",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-22T04:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005859693?sid=101"
     },
     {
      "title": "[포토] 산업용 전기요금 지역요금제 추진 발표하는 김성환 장관",
@@ -44,66 +140,34 @@
    ]
   },
   {
-   "keyword": "미 의회 반도체 수출통제",
+   "keyword": "고액 상습체납자 명단 공개",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 11,
+   "articles90": 5,
    "recent20": 3,
-   "press": 10,
-   "firstArticleAt": "2026-12-22T03:15:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-22T04:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“트럼프·시진핑 웃으며 만났는데”…반도체發 무역전쟁 재점화되나 [...",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-22T04:40:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261222020436519"
+     "title": "705억 체납한 인터넷 도박업자…7.2조 규모 고액·상습체납자 1.1만명 공...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-22T04:48:00.000Z",
+     "link": "https://www.ajunews.com/view/20261222134301177"
     },
     {
-     "title": "美 의회, 대중 AI 반도체 수출통제 강화법 통과...한국 업계 영향 주목",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-22T04:36:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74705"
+     "title": "국세청, 고액·상습 체납자 명단 공개 … 705억 체납한 인터넷 도박업자...",
+     "press": "biz.newdaily.co.kr",
+     "publishedAt": "2026-12-22T04:46:00.000Z",
+     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250221.html"
     },
     {
-     "title": "美 '칩 봉쇄' 법안 의회 통과…中은 '자립' 가속",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-22T04:26:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261222500296"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁 대표 원로 면담",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-22T03:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"대표 생각만 고집 말라\" \"평생 야당할 건가\"…국힘 원로, 장동혁 면전서...",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-22T04:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144875?sid=100"
-    },
-    {
-     "title": "보수 원로들 \"장동혁 '흙탕물' 발언 철없어\"⋯'대통합' 촉구",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-22T04:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001086174?sid=100"
-    },
-    {
-     "title": "국힘 원로들 지도부에 작심 쓴소리…“분열과 싸움 끝은 공멸”",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-22T04:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003499603?sid=100"
+     "title": "705억원 안 낸 도박업자…국세청, 고액·상습체납자 1만1640명 공개",
+     "press": "jnilbo.com",
+     "publishedAt": "2026-12-22T04:41:00.000Z",
+     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000096162"
     }
    ]
   },
@@ -112,10 +176,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 3,
    "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-22T03:13:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-22T03:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -136,102 +200,6 @@
      "press": "withinnews.co.kr",
      "publishedAt": "2026-12-22T03:30:00.000Z",
      "link": "https://www.withinnews.co.kr/news/view.html?section=169&category=173&item=&no=41365"
-    }
-   ]
-  },
-  {
-   "keyword": "HD현대중공업 다산정약용함 인도",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-22T03:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "차세대 이지스함 ‘다산정약용함’ 떴다 … HD현대重, 해군에 조기 인도",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-22T04:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005781187?sid=101"
-    },
-    {
-     "title": "[뉴스워커_HD현대중공업] 이지스구축함 다산정약용함 해군에 조기 인도",
-     "press": "newsworker.co.kr",
-     "publishedAt": "2026-12-22T04:34:00.000Z",
-     "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521131"
-    },
-    {
-     "title": "HD현대중공업, 다산정약용함 조기 인도…해군 이지스구축함 6척 중 5척 ...",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-22T04:24:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318289"
-    }
-   ]
-  },
-  {
-   "keyword": "고액 상습체납자 명단 공개",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-22T03:20:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "705억원 안 낸 도박업자…국세청, 고액·상습체납자 1만1640명 공개",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-22T04:41:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000096162"
-    },
-    {
-     "title": "국세청, 고액·상습체납자 1만1640명 신규 공개…밀린 국세 7조2142억원",
-     "press": "fieldnews.kr",
-     "publishedAt": "2026-12-22T04:30:00.000Z",
-     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=34125"
-    },
-    {
-     "title": "국세청, 고액·상습체납자 1만1640명 공개…체납액 7조 원 넘어",
-     "press": "iminju.net",
-     "publishedAt": "2026-12-22T04:22:00.000Z",
-     "link": "http://www.iminju.net/news/articleView.html?idxno=174509"
-    }
-   ]
-  },
-  {
-   "keyword": "허경환 결혼 임신 소식",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-22T03:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "개그맨 허경환, 겹경사 속 MBC 연예대상 축하 무대까지 선다",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-22T04:40:00.000Z",
-     "link": "https://www.insight.co.kr/news/587077"
-    },
-    {
-     "title": "허경환은 결혼·혼전임신→에일리는 최시훈과 파경…하루 차이로 알린 ...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-22T04:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000790015"
-    },
-    {
-     "title": "허경환 결혼 발표에 한 달 전 무속인 영상 재조명 … \"성지순례 왔다\"",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-22T03:52:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/22/2026122250123.html"
     }
    ]
   }
