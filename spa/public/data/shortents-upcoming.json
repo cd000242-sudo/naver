@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T15:18:17.502Z",
+ "builtAt": "2026-12-22T15:28:21.735Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "선관위 투표록 변조 구속",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-22T13:53:00.000Z",
+   "articles90": 18,
+   "recent20": 0,
+   "press": 16,
+   "firstArticleAt": "2026-12-22T14:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -43,66 +43,66 @@
    ]
   },
   {
-   "keyword": "서울대 학생총회 2년 만에 개의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-22T13:51:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서강대, 탄핵 규탄 결의안 가결…서울대도 투표 중",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-22T15:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938945?sid=102"
-    },
-    {
-     "title": "서울대·서강대 학생총회 '대법원장 탄핵 규탄' 표결",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T15:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450626?sid=102"
-    },
-    {
-     "title": "[속보] 서울대 학생총회서 대법원장 탄핵소추 규탄 결의안 가결",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-22T15:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574531?sid=102"
-    }
-   ]
-  },
-  {
    "keyword": "조희대 탄핵 규탄 시국대회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-22T13:52:00.000Z",
+   "articles90": 9,
+   "recent20": 6,
+   "press": 8,
+   "firstArticleAt": "2026-12-22T14:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "동대문구 3개 대학, 조희대 탄핵소추 규탄…전국 대학 집회 확산",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-22T15:16:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790368"
+     "title": "[속보] 서울대도 ‘대법원장 탄핵 규탄’ 결의…‘총궐기’ 앞두고 속속",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-22T15:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002838119?sid=102"
     },
     {
-     "title": "서강대, 탄핵 규탄 결의안 가결…서울대도 투표 중",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-22T15:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938945?sid=102"
+     "title": "탄핵 규탄한 서울대, 86세대 비판하며 86 상징곡 불렀다",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-22T15:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574551?sid=102"
     },
     {
-     "title": "안으론 '최민희 내전' 밖으론 '조희대 역풍'…사면초가 김민석號",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-22T14:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144924?sid=100"
+     "title": "경희대 학생총회 2년 만에 개의…'조희대 탄핵소추 규탄' 논의",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-22T15:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009360202?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "서울대 학생총회 2년 만에 개의",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 5,
+   "press": 8,
+   "firstArticleAt": "2026-12-22T14:08:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[르포] “한 명이라도 더” 추위에 모인 서울대생…2310명 ‘曺탄핵 규...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-22T15:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004695659?sid=102"
+    },
+    {
+     "title": "서울대·서강대 학생총회서 曺탄핵소추 규탄 결의안 가결(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-22T15:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016515320?sid=102"
+    },
+    {
+     "title": "치열한 찬반격론 끝에, 서울대도 '조희대 탄핵 규탄' 결의",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-22T15:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002540448?sid=102"
     }
    ]
   },
@@ -111,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-22T13:49:00.000Z",
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-22T14:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "美, 한국 등 동맹국에 방산부품 재수출·국방기술 이전 규제 완화…내년...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-22T15:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005623355?sid=104"
+    },
     {
      "title": "미국, 한국 등 동맹국 방산 부품 이전 규제 완화",
      "press": "jnilbo.com",
@@ -129,12 +135,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-22T14:51:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014400832?sid=104"
-    },
-    {
-     "title": "미, 한국 등 동맹국에 ‘국방 기술 이전’ 규제 완화…내년 2월 시행",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-22T14:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002838116?sid=104"
     }
    ]
   }
