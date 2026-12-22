@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T20:09:59.748Z",
+ "builtAt": "2026-12-22T20:20:02.907Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "대법원장 탄핵 반대",
    "sources": [
     "nate"
    ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 10,
+   "articles90": 20,
+   "recent20": 7,
+   "press": 14,
    "firstArticleAt": "2026-12-22T19:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울대·서강대 등 5개 대학 탄핵 규탄 결의안 채택",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T20:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450676?sid=102"
+     "title": "[사설] 與, ‘탄핵 규탄’ 대학생들과 진심으로 소통할 의지 있나",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-22T20:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003711470?sid=110"
     },
     {
-     "title": "대학가 曺탄핵 시국선언 '들불'…당혹스러운 與, '철회' 주장까지",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-22T20:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004223059?sid=100"
+     "title": "'조희대 탄핵 철회' 목소리 나왔다…이언주 \"더 늦기 전에 수습해야\"",
+     "press": "newsverse.kr",
+     "publishedAt": "2026-12-22T20:16:00.000Z",
+     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12347"
     },
     {
-     "title": "서울대·서강대·경희대·단국대·이대, 밤새 曺탄핵소추 규탄 결의…9개...",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-22T19:54:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261223500008"
+     "title": "[최광숙 칼럼] 대법원장 탄핵해 ‘원님재판’ 하려는가",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-22T20:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003711468?sid=110"
     }
    ]
   },
@@ -47,30 +47,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 6,
-   "press": 9,
+   "articles90": 18,
+   "recent20": 5,
+   "press": 11,
    "firstArticleAt": "2026-12-22T19:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울대·서강대 등 5개 대학 탄핵 규탄 결의안 채택",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T20:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450676?sid=102"
-    },
-    {
-     "title": "서울대 등 ‘탄핵 규탄’ 릴레이 학총…오늘 국회 행진에 신촌 교통 통...",
+     "title": "[사설] 與, ‘탄핵 규탄’ 대학생들과 진심으로 소통할 의지 있나",
      "press": "seoul.co.kr",
-     "publishedAt": "2026-12-22T20:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003711390?sid=102"
+     "publishedAt": "2026-12-22T20:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003711470?sid=110"
     },
     {
-     "title": "다시 모인 '자주통일 민족해방'…고대·연대·서울대·이대 모두 '曺 탄...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-22T20:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000659144?sid=102"
+     "title": "[속보] 서울대·서강대·경희대·단국대·이대도 탄핵 규탄 결의",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-22T20:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001892915?sid=102"
+    },
+    {
+     "title": "경희대·단국대·이대, 학생총회서 ‘曺 탄핵소추 규탄’ 결의",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-22T20:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001213427?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "충남 서천 지진",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-22T19:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "충남 서천 규모 3.6 지진 관련 전북 유감신고·문의 24건",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T20:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014400955?sid=102"
+    },
+    {
+     "title": "한밤중 충남 서천 3.6 지진, 전북서도 '흔들림' 신고 잇따라...올 한반도...",
+     "press": "jbsori.com",
+     "publishedAt": "2026-12-22T20:16:00.000Z",
+     "link": "http://www.jbsori.com/news/articleView.html?idxno=18404"
+    },
+    {
+     "title": "충남 서천 지진 규모 3.6…올해 한반도 최대 규모에 중대본 비상 1단계·...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-22T19:52:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854392"
     }
    ]
   }
