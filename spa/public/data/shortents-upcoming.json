@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T18:49:32.841Z",
+ "builtAt": "2026-12-22T18:59:36.677Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,49 +8,17 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 20,
  "candidates": [
-  {
-   "keyword": "충남 서천 지진",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-22T17:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "충남 서천 규모 3.6 지진…올해 한반도 최강, 중대본 가동",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-22T18:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005859931?sid=102"
-    },
-    {
-     "title": "충남 서천 규모 3.6 지진...\"집 통째로 흔들렸다\" 댓글도",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T18:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450662?sid=102"
-    },
-    {
-     "title": "충남 서천서 밤중 규모 3.6 지진…올해 한반도 최대 규모",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-22T17:58:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=547190"
-    }
-   ]
-  },
   {
    "keyword": "서울대 학생총회 규탄",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-22T17:24:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-22T17:37:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -73,11 +41,43 @@
      "link": "https://www.kbsm.net/news/view.php?idx=547189"
     }
    ]
+  },
+  {
+   "keyword": "충남 서천 지진",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-22T17:58:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "충남 서천 규모 3.6 지진…올해 한반도 최강, 중대본 가동",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-22T18:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005859931?sid=102"
+    },
+    {
+     "title": "충남 서천 규모 3.6 지진...\"집 통째로 흔들렸다\" 댓글도",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-22T18:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450662?sid=102"
+    },
+    {
+     "title": "충남 서천서 밤중 규모 3.6 지진…올해 한반도 최대 규모",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-22T17:58:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=547190"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1151,
+  "flagged": 1150,
   "matched": 472,
   "avgLeadMin": 606,
   "recent": [
