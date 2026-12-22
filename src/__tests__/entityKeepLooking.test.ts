@@ -1,10 +1,4 @@
-/**
- * [2026-12-17] The picture check stops at the first batch that fills the heading. Broadcast scenes are judged first,
- * so on the owner's subsidy post a 55-point and a 40-point scene ended the check before any article photo was looked
- * at. For a subject that is not a person (subjectType "entity") a pass under 70 points no longer ends the check; the
- * funnel then places the best-scored photo. Every other subject type stops where it stopped before, and the
- * inspection budget is kept either way. Network-free: the judge is a fake.
- */
+/** A body scene below 70 cannot end the search for a better article photo. Keep the inspection budget and cover policy. */
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 const mocks = vi.hoisted(() => ({ judge: vi.fn(), fetch: vi.fn() }));
@@ -103,13 +97,23 @@ describe('picture check early exit', () => {
     expect(passed).toEqual([]);
     expect(budget.inspected).toBe(5);
   });
-  it.each(['celebrity', 'public-figure', 'private', 'unknown', undefined] as const)('%s: the first pass still ends the check', async (subjectType) => {
+  it.each(['celebrity', 'public-figure', 'private', 'unknown', undefined] as const)('%s: a weak scene keeps article photos in the running', async (subjectType) => {
     answerWith([55, 40], [0, 85, 60]);
     const budget = createVisionBudget(120);
     const passed = await runVisionGate([...scenes(2), ...articles(3)] as never, route, budget, { ...ctx, ...(subjectType ? { subjectType } : {}) }, 1);
+    expect(mocks.judge).toHaveBeenCalledTimes(2);
+    expect(budget.inspected).toBe(5);
+    expect(urls(passed)).toEqual(['scene-0', 'scene-1', 'article-1', 'article-2']);
+  });
+  it.each([
+    { heading: ctx.heading, score: 70 },
+    { heading: '🖼️ 썸네일', score: 55 },
+  ])('stops after a qualifying first batch for $heading', async ({ heading, score }) => {
+    answerWith([score, 40], [0, 85, 60]);
+    const budget = createVisionBudget(120);
+    await runVisionGate([...scenes(2), ...articles(3)] as never, route, budget, { ...ctx, heading, subjectType: 'celebrity' }, 1);
     expect(mocks.judge).toHaveBeenCalledTimes(1);
     expect(budget.inspected).toBe(2);
-    expect(urls(passed)).toEqual(['scene-0', 'scene-1']);
   });
 });
 
@@ -129,9 +133,9 @@ describe('the funnel places the best-scored photo of what the check let through'
     expect(urls(result.clean)).toEqual(['article-1']);
     expect(result.clean[0].relevanceScore).toBe(85);
   });
-  it('a person: the 55-point scene is placed, as before', async () => {
+  it('a person: the verified article photo replaces a weak scene', async () => {
     const result = await refine('celebrity');
-    expect(urls(result.clean)).toEqual(['scene-0']);
-    expect(result.clean[0].relevanceScore).toBe(55);
+    expect(urls(result.clean)).toEqual(['article-1']);
+    expect(result.clean[0].relevanceScore).toBe(85);
   });
 });

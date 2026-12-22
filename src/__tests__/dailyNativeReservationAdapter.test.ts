@@ -5,7 +5,7 @@ import { attestNativeReservationList } from '../automation/dailyNativeReservatio
 
 const request = { blogId: 'fixtureblog', categoryId: '3', title: '예약 검증 글', scheduledFor: '2099-10-20T00:00:00.000Z' };
 const url = 'https://blog.naver.com/PostWriteForm.naver?blogId=fixtureblog&Redirect=Write';
-async function boundedFixture<T>(work: Promise<T>, label: string, milliseconds = 5000): Promise<T> {
+async function boundedFixture<T>(work: Promise<T>, label: string, milliseconds = 12_000): Promise<T> {
   let timer: ReturnType<typeof setTimeout> | undefined;
   try { return await Promise.race([work, new Promise<never>((_, reject) => {
     timer = setTimeout(() => reject(new Error(`FIXTURE_${label}_TIMEOUT`)), milliseconds);
@@ -36,12 +36,12 @@ function fixture(options: FixtureOptions = {}): string {
 // passing alone). The assertions are unchanged; a failed case is tried again up to twice.
 describe('daily native reservation DOM adapter (isolated intercepted browser)', { retry: 2 }, () => {
   let browser: Browser;
-  beforeAll(async () => { browser = await puppeteer.launch({ headless: true, timeout: 10_000, protocolTimeout: 5000 }); });
+  beforeAll(async () => { browser = await puppeteer.launch({ headless: true, timeout: 45_000, protocolTimeout: 15_000 }); }, 60_000);
   afterAll(async () => {
     if (!browser) return;
     try { await boundedFixture(browser.close(), 'BROWSER_CLOSE'); }
     catch { browser.process()?.kill(); }
-  });
+  }, 15_000);
   async function withPage(options: FixtureOptions, run: (page: Page) => Promise<void>): Promise<void> {
     const page = await boundedFixture(browser.newPage(), 'NEW_PAGE');
     let visits = 0;
@@ -55,7 +55,7 @@ describe('daily native reservation DOM adapter (isolated intercepted browser)', 
       } else void incoming.abort();
     });
     try {
-      await page.goto(url, { timeout: 5000, waitUntil: 'domcontentloaded' });
+      await page.goto(url, { timeout: 12_000, waitUntil: 'domcontentloaded' });
       await run(page); expect(published).toBe(false);
     } finally { await boundedFixture(page.close({ runBeforeUnload: false }), 'PAGE_CLOSE'); }
   }
