@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T06:55:41.879Z",
+ "builtAt": "2026-12-22T07:05:57.208Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,197 +8,103 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 21,
+ "measured": 10,
  "candidates": [
-  {
-   "keyword": "전기 요금",
-   "sources": [
-    "google"
-   ],
-   "articles90": 42,
-   "recent20": 10,
-   "press": 41,
-   "firstArticleAt": "2026-12-22T05:30:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "산업용 전기요금, 내년 4월부터 수도권서 멀수록 낮아진다",
-     "press": "kidd.co.kr",
-     "publishedAt": "2026-12-22T06:50:00.000Z",
-     "link": "https://kidd.co.kr/news/248578"
-    },
-    {
-     "title": "내년 4월 산업용 전기요금 지역 차등…남부권 최대 16.4원↓",
-     "press": "whitepaper.co.kr",
-     "publishedAt": "2026-12-22T06:50:00.000Z",
-     "link": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269986"
-    },
-    {
-     "title": "\"전기요금도 밀린 전주리싸이클링타운…사모펀드엔 12% 이자\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-22T06:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222923?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "한화오션 기술 유출",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 36,
-   "recent20": 10,
-   "press": 34,
-   "firstArticleAt": "2026-12-22T05:29:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "서울중수청, '前직장 기술유출' 한화오션 거제본사 압수수색",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-22T06:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003499739?sid=101"
-    },
-    {
-     "title": "중수청, 한화오션 거제사업장 압수수색…삼성중공업 기술 유출 의혹",
-     "press": "mdtoday.co.kr",
-     "publishedAt": "2026-12-22T06:54:00.000Z",
-     "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633179"
-    },
-    {
-     "title": "중수청, '경쟁사 기술 빼낸 의혹' 한화오션 본사 압수수색",
-     "press": "seouleconews.com",
-     "publishedAt": "2026-12-22T06:54:00.000Z",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95824"
-    }
-   ]
-  },
-  {
-   "keyword": "정점식 국민의힘 원내대표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 45,
-   "recent20": 18,
-   "press": 25,
-   "firstArticleAt": "2026-12-22T05:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] 필리버스터 돌입한 정점식 원내대표",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-22T06:54:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459597"
-    },
-    {
-     "title": "국민의힘 '한준호 행안 장관 사퇴' 촉구...우상호 강원도지사 발언에 직...",
-     "press": "kado.net",
-     "publishedAt": "2026-12-22T06:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000218544?sid=100"
-    },
-    {
-     "title": "국민의힘, 대법원장 탄핵소추 취소 결의안 당론 발의",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-22T06:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983764?sid=100"
-    }
-   ]
-  },
   {
    "keyword": "한효주, 공명과 로맨스",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 45,
-   "recent20": 9,
-   "press": 20,
-   "firstArticleAt": "2026-12-22T06:00:00.000Z",
+   "recent20": 7,
+   "press": 19,
+   "firstArticleAt": "2026-12-22T06:04:00.000Z",
    "exclusive": false,
    "capped": true,
    "samples": [
     {
-     "title": "[영상] ‘너의 그라운드’ 한효주, “연하남 공명과 연기 관리받으며 노...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-22T06:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003547922"
-    },
-    {
-     "title": "야알못 에이전트 한효주♥사연 있는 천재 투수 공명…성장 로맨스 ‘너...",
+     "title": "‘너의 그라운드’ 성준-김신록-한효주-공명, 단체 포즈 [포토엔HD]",
      "press": "newsen.com",
-     "publishedAt": "2026-12-22T06:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001199241"
+     "publishedAt": "2026-12-22T07:01:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001199253"
     },
     {
-     "title": "\"1등 아니면 안 해\"…한효주·공명 '너의 그라운드', 연말 홈런 쏘아 올...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-22T06:47:00.000Z",
-     "link": "https://m.entertain.naver.com/article/079/0004222920"
+     "title": "\"로맨스·성장·힐링, 한 스푼씩\"…한효주X공명, '너의 그라운드'의 승부...",
+     "press": "dispatch.co.kr",
+     "publishedAt": "2026-12-22T06:59:00.000Z",
+     "link": "https://m.entertain.naver.com/article/433/0000133360"
+    },
+    {
+     "title": "공명-한효주, 야구 로맨스 [포토엔HD]",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-22T06:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001199246"
     }
    ]
   },
   {
-   "keyword": "노태우 비자금 은닉 사건",
+   "keyword": "장동혁",
    "sources": [
-    "daum"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 21,
+   "articles90": 29,
    "recent20": 9,
-   "press": 20,
-   "firstArticleAt": "2026-12-22T06:13:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-22T05:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "공소청, '노태우 비자금 은닉 사건' 중수청에 이첩",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-22T06:54:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328915/?sc=Naver"
+     "title": "장동혁 대표와 오세훈 시장",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-22T07:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016514788?sid=100"
     },
     {
-     "title": "공소청, '노태우 비자금 은닉 의혹' 중수청에 이첩하기로",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-22T06:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005458894?sid=102"
+     "title": "장동혁 “보수대통합, 정무적 판단 필요”…이재오 “자칫 내 식대로 당...",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-22T07:04:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261222501064"
     },
     {
-     "title": "수사기한 임박한 공소청, ‘노태우 비자금 은닉 의혹’ 중수청으로",
-     "press": "khan.co.kr",
-     "publishedAt": "2026-12-22T06:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/032/0003490543?sid=102"
+     "title": "장동혁 \"대법원장 탄핵에 온 나라 쑥대밭인데… 李 한 마디도 없어\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-22T07:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000196272?sid=100"
     }
    ]
   },
   {
-   "keyword": "이강인 올해의 선수상",
+   "keyword": "다산정약용함",
    "sources": [
-    "daum"
+    "signal.bz",
+    "google"
    ],
-   "articles90": 23,
-   "recent20": 7,
-   "press": 20,
-   "firstArticleAt": "2026-12-22T05:26:00.000Z",
+   "articles90": 16,
+   "recent20": 4,
+   "press": 15,
+   "firstArticleAt": "2026-12-22T05:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이강인, 2년 연속 한국 축구 최고의 별",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-22T06:53:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/396/0000764427"
+     "title": "울산함에서 다산정약용함까지…K해양방산 50년, 다음은 무인함",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-22T06:58:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325085&inflow=N"
     },
     {
-     "title": "[KFA 어워즈] 이강인 2년 연속 올해의 선수상…김기동·신상우 지도자상...",
-     "press": "interfootball.co.kr",
-     "publishedAt": "2026-12-22T06:48:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/413/0000228562"
+     "title": "HD현대중공업, '다산정약용함' 조기 인도…이지스구축함 5척 건조",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-22T06:56:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369365"
     },
     {
-     "title": "이강인, KFA 어워즈 올해의 선수 수상",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T06:41:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/001/0016514671"
+     "title": "HD현대重, 최신예 이지스구축함 다산정약용함 해군에 인도",
+     "press": "m.skyedaily.com",
+     "publishedAt": "2026-12-22T06:54:00.000Z",
+     "link": "https://m.skyedaily.com/news_view.html?ID=316640"
     }
    ]
   },
@@ -207,94 +113,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
+   "articles90": 16,
    "recent20": 3,
-   "press": 16,
-   "firstArticleAt": "2026-12-22T05:27:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-22T05:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국민의힘, 의총서 '조희대 탄핵소추 취소 결의안' 당론 채택",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-22T06:59:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261222000970"
+    },
+    {
+     "title": "국힘, 의총서 '曺 탄핵소추 취소 결의안' 당론발의 결정(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-22T06:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016514749?sid=100"
+    },
     {
      "title": "국민의힘, 대법원장 탄핵소추 취소 결의안 당론 발의",
      "press": "mbn.mk.co.kr",
      "publishedAt": "2026-12-22T06:53:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/057/0001983764?sid=100"
-    },
-    {
-     "title": "국힘, 의총서 ‘조희대 탄핵철회 결의안’ 당론 발의 결정",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-22T06:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002740458?sid=100"
-    },
-    {
-     "title": "'조희대 탄핵 철회 결의안' 카드 꺼낸 국힘…장외투쟁 출구는 안갯속",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-22T06:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144888?sid=100"
     }
    ]
   },
   {
-   "keyword": "기촉법 필리버스터",
+   "keyword": "노태우 비자금 중수청 이첩",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 0,
-   "press": 16,
-   "firstArticleAt": "2026-12-22T05:40:00.000Z",
-   "exclusive": false,
+   "articles90": 10,
+   "recent20": 5,
+   "press": 9,
+   "firstArticleAt": "2026-12-22T05:52:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "정쟁에 멈춰 선 '기촉법'",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-22T06:35:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261222000949"
+     "title": "공소청, '노태우 전 대통령 일가 비자금 의혹 사건' 중수청에 이첩",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-22T07:00:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572905"
     },
     {
-     "title": "정쟁에 발목 잡힌 '기촉법'",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-22T06:35:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261222000951"
+     "title": "공소청, '노태우 비자금 은닉 사건' 중수청에 넘기기로",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-22T06:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412349?sid=102"
     },
     {
-     "title": "국민의힘, ‘조희대 탄핵소추 취소 결의안’ 당론 발의 결정… 기촉법 ...",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-22T06:30:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=20261222152557854b3279dfb36_12"
-    }
-   ]
-  },
-  {
-   "keyword": "스마트폰",
-   "sources": [
-    "google"
-   ],
-   "articles90": 15,
-   "recent20": 8,
-   "press": 15,
-   "firstArticleAt": "2026-12-22T06:05:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "삼성전자 하반기 성과급 희비…메모리 100%, 스마트폰·TV·가전은 반토...",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-22T06:52:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=158048"
-    },
-    {
-     "title": "\"스마트폰 교육부터 발마사지까지\"…시각장애인 4명, 자서전 출간",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-22T06:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005623125?sid=102"
-    },
-    {
-     "title": "삼성전자, 하반기 성과급 메모리 100%…스마트폰·가전은 반토막",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-22T06:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005458889?sid=101"
+     "title": "공소청, '노태우 비자금 은닉 사건' 중수청에 이첩",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-22T06:54:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328915/?sc=Naver"
     }
    ]
   },
@@ -304,13 +178,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 26,
-   "recent20": 0,
-   "press": 11,
-   "firstArticleAt": "2026-12-22T05:27:00.000Z",
+   "articles90": 12,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-22T05:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "정부, 내년 경제정책방향 발표…3.9% 성장 전망·민생에 50조원",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-22T07:04:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369368"
+    },
     {
      "title": "[2027 경제정책방향] 정부, 먹거리 물가 잡는다…식품 원료 17종 관세 인...",
      "press": "ziksir.com",
@@ -322,119 +202,86 @@
      "press": "ziksir.com",
      "publishedAt": "2026-12-22T06:12:00.000Z",
      "link": "https://www.ziksir.com/news/articleView.html?idxno=158038"
-    },
-    {
-     "title": "2027년 경제정책방향 관계부처 합동브리핑",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-22T06:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222869?sid=100"
     }
    ]
   },
   {
-   "keyword": "KFA 모레노 감독",
+   "keyword": "모레노 감독 KFA 참석",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 10,
-   "press": 8,
-   "firstArticleAt": "2026-12-22T06:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토] '모레노 감독과 기념촬영은 못참지'",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-22T06:52:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/108/0003497096"
-    },
-    {
-     "title": "시상자로 나선 모레노 감독",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T06:50:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/001/0016514706"
-    },
-    {
-     "title": "[한번에쓱] 모레노 축하받는 'KFA어워즈 올해의 영플레이어상 수상한' F...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-22T06:49:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/108/0003497095"
-    }
-   ]
-  },
-  {
-   "keyword": "올스타 투표 1위 사쿠라",
-   "sources": [
-    "nate"
-   ],
    "articles90": 4,
-   "recent20": 0,
+   "recent20": 3,
    "press": 4,
-   "firstArticleAt": "2026-12-22T05:26:00.000Z",
+   "firstArticleAt": "2026-12-22T06:28:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "여자농구 신한은행 사쿠라, 올스타 팬 투표 1위‥김단비는 18회 연속",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-22T06:14:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/214/0001543740"
+     "title": "2026 KFA 어워즈에 참석한 관계자들",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-22T06:57:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/421/0009359707"
     },
     {
-     "title": "노구치 사쿠라, WKBL 올스타 팬 투표 1위..이소희 2위",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-22T05:43:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751432"
+     "title": "[IS 현장] 이강인 2년 연속·김혜리 최고령 첫 영예…2026 KFA 올해의 선...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-22T06:56:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/241/0003547925"
     },
     {
-     "title": "'벚꽃 열풍' 사쿠라, 팬심 사로잡았다... 올스타 팬 투표 1위 등극",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-22T05:29:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/469/0000972950"
+     "title": "[KFA 어워즈] 이강인 2년 연속 올해의 선수상…김기동·신상우 지도자상...",
+     "press": "interfootball.co.kr",
+     "publishedAt": "2026-12-22T06:48:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/413/0000228562"
     }
    ]
   },
   {
-   "keyword": "시즌2",
+   "keyword": "동지 팥죽 만들기",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
    "articles90": 3,
    "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-22T05:37:00.000Z",
+   "press": 2,
+   "firstArticleAt": "2026-12-22T05:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘가족계획’ 시즌2 3·4화 예고, 박병은 “일단 한 번 걸어보시죠”…...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-22T06:42:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1185413"
+     "title": "할머니 추억 담긴 ‘동지팥죽’, 중국에서 왔다고?[미담:味談]",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-22T07:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002740473?sid=103"
     },
     {
-     "title": "제천시 오는 23일 겨울왕국 시즌2 개막",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-22T06:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000196251?sid=102"
+     "title": "'액운 물러내는 동지 팥죽 만들기'[뉴시스Pic]",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T06:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014399907?sid=102"
     },
     {
-     "title": "배두나 '가족계획' 시즌2 터졌다…시즌1 넘어선 흥행, 새 식구 정체는?",
-     "press": "kizmom.com",
-     "publishedAt": "2026-12-22T05:37:00.000Z",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114831"
+     "title": "액운 물리칠 동지 팥죽 만들기",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T05:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014399778?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1146,
-  "matched": 461,
-  "avgLeadMin": 607,
+  "flagged": 1150,
+  "matched": 462,
+  "avgLeadMin": 605,
   "recent": [
+   {
+    "keyword": "애쉬 아일랜드 법적 대응",
+    "hitKeyword": "애쉬 아일랜드 법적 대응",
+    "hitAt": "2026-12-22T16:00:00+09:00",
+    "leadMin": 14
+   },
    {
     "keyword": "고액 상습체납자 명단 공개",
     "hitKeyword": "고액 체납 명단 공개",
@@ -488,12 +335,6 @@
     "hitKeyword": "한화오션 압수수색",
     "hitAt": "2026-12-22T13:30:00+09:00",
     "leadMin": 72
-   },
-   {
-    "keyword": "중수청 한화오션 압수수색",
-    "hitKeyword": "한화오션 압수수색",
-    "hitAt": "2026-12-22T13:30:00+09:00",
-    "leadMin": 29
    }
   ]
  }
