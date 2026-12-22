@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T15:28:21.735Z",
+ "builtAt": "2026-12-22T15:38:25.384Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,139 +11,109 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "선관위 투표록 변조 구속",
+   "keyword": "충남 서천 지진",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 0,
-   "press": 16,
-   "firstArticleAt": "2026-12-22T14:00:00.000Z",
+   "articles90": 52,
+   "recent20": 12,
+   "press": 34,
+   "firstArticleAt": "2026-12-22T14:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "‘투표록 사후 수정’ 중앙선관위 간부 구속…직원 2명 영장 기각",
-     "press": "segye.com",
-     "publishedAt": "2026-12-22T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004185162?sid=102"
-    },
-    {
-     "title": "'투표록 위·변조 의혹' 선관위 직원 1명 구속...2명은 영장 기각",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-22T14:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005623343?sid=102"
-    },
-    {
-     "title": "‘6·3 지방선거 투표록 위·변조’ 중앙선관위 공무원 1명 구속",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-22T14:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574490?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 규탄 시국대회",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 6,
-   "press": 8,
-   "firstArticleAt": "2026-12-22T14:15:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[속보] 서울대도 ‘대법원장 탄핵 규탄’ 결의…‘총궐기’ 앞두고 속속",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-22T15:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002838119?sid=102"
-    },
-    {
-     "title": "탄핵 규탄한 서울대, 86세대 비판하며 86 상징곡 불렀다",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-22T15:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574551?sid=102"
-    },
-    {
-     "title": "경희대 학생총회 2년 만에 개의…'조희대 탄핵소추 규탄' 논의",
+     "title": "충남 서천서 규모 3.6 지진…대전서도 진동 감지(종합)",
      "press": "news1.kr",
-     "publishedAt": "2026-12-22T15:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009360202?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "서울대 학생총회 2년 만에 개의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 5,
-   "press": 8,
-   "firstArticleAt": "2026-12-22T14:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[르포] “한 명이라도 더” 추위에 모인 서울대생…2310명 ‘曺탄핵 규...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-22T15:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004695659?sid=102"
+     "publishedAt": "2026-12-22T15:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009360209?sid=102"
     },
     {
-     "title": "서울대·서강대 학생총회서 曺탄핵소추 규탄 결의안 가결(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T15:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016515320?sid=102"
+     "title": "[속보] 충남 서천 동쪽 9㎞서 규모 3.6 지진 발생",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-22T15:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000659138?sid=102"
     },
     {
-     "title": "치열한 찬반격론 끝에, 서울대도 '조희대 탄핵 규탄' 결의",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-22T15:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540448?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "미국 방산 규제 완화",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 5,
-   "recent20": 2,
-   "press": 5,
-   "firstArticleAt": "2026-12-22T14:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美, 한국 등 동맹국에 방산부품 재수출·국방기술 이전 규제 완화…내년...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-22T15:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005623355?sid=104"
-    },
-    {
-     "title": "미국, 한국 등 동맹국 방산 부품 이전 규제 완화",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-22T15:15:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000096495"
-    },
-    {
-     "title": "美, 한국 등 동맹국에 방산부품 재수출 규제 완화",
+     "title": "충남 서천군 동쪽 9㎞ 지역서 규모 3.6 지진…\"인근 피해 가능성\"",
      "press": "newsis.com",
-     "publishedAt": "2026-12-22T14:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014400832?sid=104"
+     "publishedAt": "2026-12-22T15:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014400885?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "서울대 학생총회 규탄",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 64,
+   "recent20": 34,
+   "press": 33,
+   "firstArticleAt": "2026-12-22T15:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "자정 넘겨 나온 결론…서울대도 ‘조희대 탄핵’ 규탄 [쿠키포토]",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-22T15:36:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612230002?mtm_campaign=naver"
+    },
+    {
+     "title": "서강대도 '曺 탄핵 규탄'… 10년 만에 열린 학생총회서 결의안 가결",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-22T15:36:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459775"
+    },
+    {
+     "title": "대법원장 탄핵 규탄결의, 찬반 투표하는 서울대 학생들",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T15:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014400887?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "강원랜드",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-22T15:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "\"일본 오사카 IR 개장 시 강원랜드 연간 44만명 이탈 타격\"",
+     "press": "kado.net",
+     "publishedAt": "2026-12-22T15:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000218701?sid=102"
+    },
+    {
+     "title": "안광복 전 강원랜드 상임감사 재산 57억…퇴직 고위공직자 중 1위",
+     "press": "kado.net",
+     "publishedAt": "2026-12-22T15:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000218605?sid=102"
+    },
+    {
+     "title": "구윤철 전 부총리 재산 52억…강원랜드 전 상임감사 57억",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T15:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014400845?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1149,
-  "matched": 479,
-  "avgLeadMin": 625,
+  "flagged": 1150,
+  "matched": 477,
+  "avgLeadMin": 618,
   "recent": [
    {
     "keyword": "동지 팥죽",
