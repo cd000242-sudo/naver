@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T19:19:42.749Z",
+ "builtAt": "2026-12-22T19:29:46.619Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "서울대 탄핵 규탄 총회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-22T17:50:00.000Z",
+   "articles90": 6,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-22T18:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울대·서강대·단국대·경희대도 “曺탄핵 반대”",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-22T19:26:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261223027217041"
+    },
     {
      "title": "서울대 학생총회, '曺 대법원장 탄핵 규탄' 가결…'공동행동' 참여할 듯...",
      "press": "newsis.com",
@@ -33,44 +39,6 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-22T19:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016515341?sid=102"
-    },
-    {
-     "title": "서울대·서강대 학생총회 '대법원장 탄핵 규탄' 가결",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T19:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450669?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "충남 서천 지진",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-22T17:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"올해 한반도 최강 지진, 거의 모든 사람이 느껴\" 충남 서천 규모 3.6 지...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-22T18:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005859931?sid=102"
-    },
-    {
-     "title": "충남 서천 규모 3.6 지진...\"집 통째로 흔들렸다\" 댓글도",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T18:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450662?sid=102"
-    },
-    {
-     "title": "충남 서천서 밤중 규모 3.6 지진…올해 한반도 최대 규모",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-22T17:58:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=547190"
     }
    ]
   }
