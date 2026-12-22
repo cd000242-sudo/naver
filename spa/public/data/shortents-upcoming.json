@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T19:29:46.619Z",
+ "builtAt": "2026-12-22T19:39:49.976Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "서울대 탄핵 규탄 총회",
+   "keyword": "서울대 학생총회 규탄",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
+   "articles90": 8,
+   "recent20": 3,
+   "press": 8,
    "firstArticleAt": "2026-12-22T18:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "서울대·서강대·경희대·단국대 曺탄핵소추 규탄 결의",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-22T19:36:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261223500003"
+    },
+    {
+     "title": "서울대도 학생총회… “이중잣대 탄핵 규탄” 계속 확산",
+     "press": "donga.com",
+     "publishedAt": "2026-12-22T19:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771863?sid=102"
+    },
+    {
      "title": "서울대·서강대·단국대·경희대도 “曺탄핵 반대”",
      "press": "ekn.kr",
      "publishedAt": "2026-12-22T19:26:00.000Z",
      "link": "https://www.ekn.kr/web/view.php?key=20261223027217041"
-    },
-    {
-     "title": "서울대 학생총회, '曺 대법원장 탄핵 규탄' 가결…'공동행동' 참여할 듯...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T19:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014400923?sid=102"
-    },
-    {
-     "title": "서울대·서강대 이어 경희대·단국대도 曺탄핵소추 규탄 결의(종합2보)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T19:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016515341?sid=102"
     }
    ]
   }
