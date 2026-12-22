@@ -20,7 +20,7 @@ import { requestedCohort } from './programCohort.js';
 import { normalizeIssueUrl } from './urlPolicy.js';
 import { COMPOSITION_RULE, parseComposition, type Composition } from './photoComposition.js';
 import { needsOutfit, outfitInstructions } from './outfitEvidence.js';
-import { belowSectionMinimum, shouldInspectMore } from './sectionPhotoQuality.js';
+import { belowSectionMinimum, isCoverSlot, shouldInspectMore } from './sectionPhotoQuality.js';
 
 const LOG = '[IssueVisionGate]';
 
@@ -71,6 +71,8 @@ export interface VisionSubjectContext {
   programName?: string;
   /** 이 소제목의 본문 발췌 — 어떤 장면을 원하는지 판정 기준 */
   headingBody?: string;
+  /** Compare this already reserved per-section shortlist in one subscription call. */
+  compareShortlist?: boolean;
   preferredRoles?: EditorialImageRole[];
   requiredRoles?: EditorialImageRole[];
   sceneNeed?: string; // [2026-12-16] the one scene this paragraph needs (plan); absent → the check asks exactly what it asked before
@@ -340,7 +342,12 @@ export async function runVisionGate(
       break;
     }
     const groupEnd = i < scenes.length ? scenes.length : queue.length;
-    const batch = queue.slice(i, Math.min(i + VISION_BATCH_SIZE, i + remainingBudget, groupEnd, filled ? SECTION_SHORTLIST_SIZE : Infinity));
+    // Don't split 12 qualified files into an 8-image CLI call and a second cold start for four.
+    // Keep distinct prompts for scenes, and the original batch size on paid routes and covers.
+    const single = ctx.compareShortlist && route.vendor === 'agent-codex' && route.free &&
+      !isCoverSlot(ctx.heading) && i === 0 && scenes.length === 0 && queue.length === SECTION_SHORTLIST_SIZE;
+    const batchSize = single ? SECTION_SHORTLIST_SIZE : VISION_BATCH_SIZE;
+    const batch = queue.slice(i, Math.min(i + batchSize, i + remainingBudget, groupEnd, filled ? SECTION_SHORTLIST_SIZE : Infinity));
     i += batch.length;
     budget.inspected += batch.length;
     for (const item of batch) inspectedSceneUrls?.add(normalizeIssueUrl(item.candidate.url));

@@ -1,5 +1,7 @@
+import { focusConcertSearch } from '../crawler/issueHarness/concertSearch.js';
 import { describe, expect, it, vi } from 'vitest';
 import { collectWithAutoWiden } from '../main/services/issueCollectWiden.js';
+import { orderSectionPhotos } from '../crawler/issueHarness/sceneResearch.js';
 import { followupPlan } from '../main/services/issueSectionPursuit.js';
 import { belowSectionMinimum } from '../crawler/issueHarness/sectionPhotoQuality.js';
 import type { IssueCandidateImage, IssueHarnessOptions, IssueQueryPlan } from '../crawler/issueHarness/types.js';
@@ -73,4 +75,66 @@ it('does not turn an experience note into an external search, even in quotes',()
   const text=repaired.flatMap(r=>r.querySets.flatMap(x=>[x.koreanQuery,x.fandomQuery])).join(' ');
   expect(text).not.toMatch(/AB1234|비밀키|한남동|434|회원코드/);
   expect(text).toMatch(/발매일|공연/);
+});
+
+it('tries new fast queries before the browser fallbacks and returns to all sources on persistent blanks',async()=>{
+  const {done,collect}=run([50,61,87]);
+  expect((await done).images[heading]).toEqual([photo('slot2',87).url]);
+  expect(collect.mock.calls.map(([,o])=>Boolean(o.quickSourcePass))).toEqual([true,true,false]);
+});
+it('offers an unused reserve to a different heading with no inherited verdict, and uses only the new verdict',async()=>{
+  const reserve=photo('reserve',94);
+  const first={...result([],true),candidates:{[heading]:[],'🖼️ 썸네일':[cover,reserve]}};
+  let n=0;
+  const collect=vi.fn(async(_p:unknown,o:IssueHarnessOptions)=>{
+    if(!n++)return first;
+    const allowed=(o.scenePhotos||[]).filter(x=>o.scope?.candidateFilter?.(x));
+    const candidate=allowed.find(c=>c.url===reserve.url);
+    return result(candidate?[photo('reserve',n===2?69:83)]:[]);
+  });
+  const out=await collectWithAutoWiden(payload,{visionRoute:route as never,pursueSectionPhotos:true},
+    {collect,plan:async()=>plan,newRegistry:()=>({hashes:[]})});
+  expect(collect.mock.calls[1][1].scope?.candidateFilter?.(cover)).toBe(false);
+  expect(collect.mock.calls[1][1].scenePhotos?.map(x=>x.url)).toEqual([reserve.url]);
+  expect(collect.mock.calls[1][1].scenePhotos?.[0].relevanceScore).toBeUndefined();
+  expect(out.images[heading]).toEqual([reserve.url]);
+  expect(out.candidates[heading][0].relevanceScore).toBe(83);
+  expect(out.images['🖼️ 썸네일']).toEqual([cover.url]);
+});
+
+describe('public event photo discovery', () => {
+  it('ranks schedule posters ahead of a generic portrait only for an explicit tour schedule',()=>{
+    const venue = {...photo('venue',0),photoCaption:'투어 포스터'};
+    const generic = {...photo('portrait',0),photoCaption:'아이유 신곡 공개'};
+    expect(orderSectionPhotos([generic,venue],'방콕 공연 일정표·투어 포스터 또는 관련 무대',new Set())[0]).toBe(venue);
+    expect(orderSectionPhotos([generic,venue],'신곡 공개',new Set())[0]).toBe(generic);
+  });
+  const concert = '정규 앨범 발매 뒤 방콕 무대가 기다려요';
+  const show = {...plan,querySets:[{...plan.querySets[1],heading:concert,koreanQuery:'아이유 Unknown Person 트랙리스트'}]};
+  it('keeps specific queries, unrelated events, private subjects and non-schedules unchanged',()=>{
+    for(const title of ['부산 공연이 취소됐다는 발표','방콕 생활 중인 배우','뉴욕 무대 의상 발표','방콕 공연 당일','공연 일정 발표','도쿄에서 만난 사람']) {
+      const q={...show.querySets[0],heading:title};
+      expect(focusConcertSearch({...show,querySets:[q]}).querySets[0]).toBe(q);
+    }
+    const specific={...show.querySets[0],koreanQuery:'아이유 방콕 콘서트 포스터'};
+    expect(focusConcertSearch({...show,querySets:[specific]}).querySets[0]).toBe(specific);
+    const privatePlan={...show,subjectType:'private' as const};
+    expect(focusConcertSearch(privatePlan)).toBe(privatePlan);
+    const tokyo = {...show.querySets[0],heading:'도쿄에서 콘서트 개최 예정'};
+    expect(focusConcertSearch({...show,querySets:[tokyo]}).querySets[0].koreanQuery).toBe('아이유 도쿄 콘서트');
+  });
+  it('starts with the concert and its location when the plan drifted to the album',async()=>{
+    const collect=vi.fn(async (_p:unknown,o:IssueHarnessOptions)=>({
+      ...result([]),images:{[concert]:[cover.url]},candidates:{[concert]:[cover]},
+    }));
+    await collectWithAutoWiden({...payload,headings:[{title:concert,body:'개인메모 12345678'}]},
+      {pursueSectionPhotos:true,visionRoute:route as never},{plan:async()=>show,collect,newRegistry:()=>({hashes:[]})});
+    const q=collect.mock.calls[0][1].plan!.querySets[0];
+    expect(q.koreanQuery).toBe('아이유 방콕 콘서트');
+    expect(q.eventQuery).toContain('투어 일정');
+    expect(q.focusedQuery).toBe(q.koreanQuery);
+    expect(q.sceneNeed).toContain('방콕');
+    expect(JSON.stringify(q)).not.toContain('12345678');
+    expect(show.querySets[0].koreanQuery).toContain('트랙리스트');
+  });
 });

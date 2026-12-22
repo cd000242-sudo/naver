@@ -239,3 +239,108 @@ it('does not save a post returned after cancellation',async()=>{
   expect(f.deps.save).not.toHaveBeenCalled();
   expect(f.closed()).toBe(1);
 });
+
+describe('Instagram teardown during photo collection', () => {
+  it('reserves the profile before checking the session or starting a browser', async () => {
+    const f = fake();
+    const source = createInstagramSource({ persons: ['곽시양'], deps: f.deps });
+    const [first, second] = await Promise.all([source.search('결혼식', 1), source.search('운동복', 1)]);
+    expect(f.opened()).toBe(1);
+    expect(first).toHaveLength(1);
+    expect(second).toEqual([]);
+  });
+
+  it('stops the session on a late close failure without losing the saved photo', async () => {
+    vi.useFakeTimers();
+    const f = fake();
+    let fail!: () => void;
+    const closing = new Promise<void>((_, reject) => { fail = () => reject(new Error('close failed')); });
+    vi.mocked(f.browser.close).mockReturnValueOnce(closing);
+    try {
+      const source = createInstagramSource({ persons: ['곽시양'], deps: f.deps });
+      const result = source.search('곽시양 결혼식', 1);
+      await vi.advanceTimersByTimeAsync(1200);
+      expect(await result).toHaveLength(1);
+      fail();
+      await vi.advanceTimersByTimeAsync(0);
+      expect(source.canPrepareNext?.()).toBe(false);
+      expect(await source.search('운동복', 1)).toEqual([]);
+      expect(f.opened()).toBe(1);
+    } finally {
+      fail();
+      vi.useRealTimers();
+    }
+  });
+
+  it('returns a saved photo promptly but cannot reuse the profile until close finishes', async () => {
+    vi.useFakeTimers();
+    const f = fake();
+    let finish!: () => void;
+    const closing = new Promise<void>(resolve => { finish = resolve; });
+    vi.mocked(f.browser.close).mockReturnValueOnce(closing);
+    try {
+      const source = createInstagramSource({ persons: ['곽시양'], deps: f.deps });
+      const arrived = vi.fn();
+      const result = source.search('곽시양 결혼식', 1).then(photos => { arrived(); return photos; });
+      await vi.advanceTimersByTimeAsync(1200);
+      expect(arrived).toHaveBeenCalledOnce();
+      expect(await result).toHaveLength(1);
+      expect(source.canPrepareNext?.()).toBe(false);
+      expect(await source.search('운동복', 1)).toEqual([]);
+      expect(f.opened()).toBe(1);
+      finish();
+      await vi.advanceTimersByTimeAsync(0);
+      expect(source.canPrepareNext?.()).toBe(true);
+      expect(await source.search('운동복', 1)).toHaveLength(1);
+    } finally {
+      finish();
+      vi.useRealTimers();
+    }
+  });
+
+  it('waits for profile close before interactive sign-in, even after the fast return deadline', async () => {
+    vi.useFakeTimers();
+    const f = fake('login-required');
+    let finish!: () => void;
+    const closing = new Promise<void>(resolve => { finish = resolve; });
+    vi.mocked(f.browser.close).mockReturnValueOnce(closing);
+    const login = vi.fn(async () => false);
+    try {
+      const source = createInstagramSource({ persons: ['곽시양'], deps: f.deps, onInstagramLoginRequired: login });
+      const result = source.search('곽시양 결혼식', 1);
+      await vi.advanceTimersByTimeAsync(1200);
+      expect(login).not.toHaveBeenCalled();
+      finish();
+      expect(await result).toEqual([]);
+      expect(login).toHaveBeenCalledOnce();
+    } finally {
+      finish();
+      vi.useRealTimers();
+    }
+  });
+});
+
+it('honors the real session clock and recovers safely from an unavailable record store', async () => {
+  const f = fake();
+  const { now: _clock, ...deps } = f.deps;
+  const source = createInstagramSource({
+    persons: ['곽시양'],
+    deps: {
+      ...deps,
+      readRecord: async () => { throw new Error('unavailable'); },
+      writeRecord: async () => { throw new Error('read-only'); },
+    },
+  });
+  expect(await source.search('결혼식', 1)).toHaveLength(1);
+  expect(f.closed()).toBe(1);
+});
+
+it('closes a failed photo read, then allows another heading to use the remaining feed', async () => {
+  const f = fake();
+  vi.mocked(f.browser.fetchPostPhoto).mockRejectedValueOnce(new Error('download failed'));
+  const source = createInstagramSource({ persons: ['곽시양'], deps:f.deps });
+  expect(await source.search('결혼식', 1)).toHaveLength(0);
+  expect(f.closed()).toBe(1);
+  expect(await source.search('운동복', 1)).toHaveLength(1);
+  expect(f.closed()).toBe(2);
+});

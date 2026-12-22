@@ -160,8 +160,44 @@ export function createInstagramSource(options: InstagramSourceOptions): IssueSou
     return null;
   }
 
+  // A saved JPEG no longer needs the browser. Keep the session busy (and the
+  // underlying profile locked) until the real close completes. Login needs
+  // exclusive profile access, so it always waits for the close result.
+  async function closeAfterRead(browser: InstagramPhotoBrowser, saved: boolean): Promise<boolean> {
+    const started = activeSince ?? deps.now();
+    const closing = Promise.resolve().then(() => browser.close()).then(() => true, () => false).then(closed => {
+      spentMs += Math.max(0, deps.now() - started);
+      activeSince = null;
+      if (!closed) {
+        stopped = true;
+        deps.log(LOG + ' 인스타그램 창을 닫지 못해 추가 수집을 중단합니다.');
+      }
+      return closed;
+    });
+    if (!saved) return closing;
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    try {
+      const gracePeriod = new Promise<boolean>(resolve => { timer = setTimeout(() => resolve(false), 1_000); });
+      return await Promise.race([closing, gracePeriod]);
+    } finally {
+      if (timer !== undefined) clearTimeout(timer);
+    }
+  }
+
+  // Reserve the session synchronously, including during sign-in and browser startup.
+  let searching = false;
   async function search(query: string, maxImages: number): Promise<IssueCandidateImage[]> {
-    if (maxImages <= 0 || !usable()) return [];
+    if (searching) return [];
+    searching = true;
+    try {
+      return await readPhotos(query, maxImages);
+    } finally {
+      searching = false;
+    }
+  }
+
+  async function readPhotos(query: string, maxImages: number): Promise<IssueCandidateImage[]> {
+    if (maxImages <= 0 || activeSince !== null || !usable()) return [];
     if (feeds === null && !recoveredLogin) {
       const record = await deps.readRecord().catch(() => null);
       // Background work trusts the stored state. A direct request checks an existing profile before prompting again.
@@ -196,13 +232,11 @@ export function createInstagramSource(options: InstagramSourceOptions): IssueSou
     } catch (error) {
       deps.log(`${LOG} 실패 "${query}": ${(error as Error).message}`);
     } finally {
-      closed = await browser.close().then(() => true, () => false);
-      spentMs += Math.max(0, deps.now() - activeSince);
-      activeSince = null;
+      closed = await closeAfterRead(browser, !loginRequired && found.length > 0);
     }
     if (options.signal?.aborted) return [];
     if (loginRequired) {
-      if (closed && await recoverLogin(loginRequired)) return search(query, maxImages);
+      if (closed && await recoverLogin(loginRequired)) return readPhotos(query, maxImages);
       if (!closed) await skipForLogin(loginRequired);
       return [];
     }
@@ -212,7 +246,7 @@ export function createInstagramSource(options: InstagramSourceOptions): IssueSou
 
   // After the initial session check, takeOne only reads a previously verified feed.
   // A cold or expired profile must never initiate a speculative login.
-  const canPrepareNext = () => usable() && activeSince === null && !!feeds?.some(feed =>
+  const canPrepareNext = () => !searching && usable() && activeSince === null && !!feeds?.some(feed =>
     feed.fetched < POSTS_PER_PERSON && feed.posts.some(post => !used.has(post.code)));
   return { name: INSTAGRAM_SOURCE, search, canPrepareNext };
 }

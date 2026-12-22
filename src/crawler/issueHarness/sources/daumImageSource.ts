@@ -6,7 +6,7 @@
 // (see daumResultMap.ts for the measurements).
 
 import type { IssueCandidateImage, IssueSourceAdapter } from '../types.js';
-import { launchAdaptedBrowser, createOptimizedAdaptedPage } from '../../../automation/browserAdapter.js';
+import { launchAdaptedBrowser, createOptimizedAdaptedPage, type AdaptedBrowser } from '../../../automation/browserAdapter.js';
 import { fetchArticleOgImage } from './newsOgImageSource.js';
 import { buildDaumCandidates, pagesForOg, readOgPages, type RawDaumResult } from './daumResultMap.js';
 
@@ -48,49 +48,81 @@ async function readOgImages(raw: RawDaumResult[]): Promise<Map<string, string>> 
   return new Map([...answers].map(([page, answer]) => [page, answer.image]));
 }
 
+// Playwright navigation timeouts do not cover browser startup, evaluation or
+// teardown. In particular, a stalled close must not cost the next heading minutes.
+const PAGE_BUDGET_MS = 15_000;
+const CLOSE_BUDGET_MS = 1_000;
+
+async function bounded<T>(task: () => Promise<T>, budget: number, stage: string): Promise<T> {
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const expiry = new Promise<never>((_, reject) => {
+    timer = setTimeout(() => reject(new Error(`${stage} ${budget}ms 초과`)), budget);
+  });
+  try {
+    // The race observes late rejections even if the timeout wins.
+    return await Promise.race([task(), expiry]);
+  } finally {
+    if (timer !== undefined) clearTimeout(timer);
+  }
+}
+
+async function closeSearch(browser: AdaptedBrowser): Promise<void> {
+  try {
+    await bounded(() => browser.close(), CLOSE_BUDGET_MS, '브라우저 종료');
+  } catch (error) {
+    console.warn(`${LOG} 종료 지연 또는 실패: ${(error as Error)?.message}`);
+  }
+}
+
+async function readSearchPage(query: string): Promise<RawDaumResult[]> {
+  let owned: AdaptedBrowser | undefined;
+  let stopped = false;
+  const read = async (): Promise<RawDaumResult[]> => {
+    const browser = await launchAdaptedBrowser();
+    if (stopped) {
+      // The launch completed after the deadline. We still own this browser.
+      await closeSearch(browser);
+      return [];
+    }
+    owned = browser;
+    const page = await createOptimizedAdaptedPage(browser);
+    if (stopped) return [];
+    const searchUrl = `https://search.daum.net/search?w=img&q=${encodeURIComponent(query)}`;
+    await page.goto(searchUrl, { waitUntil: 'domcontentloaded', timeout: PAGE_BUDGET_MS });
+    if (stopped) return [];
+    // Scroll twice to trigger lazy-loaded thumbnails.
+    await page.evaluate(async () => {
+      window.scrollBy(0, 600);
+      await new Promise((r) => setTimeout(r, 700));
+      window.scrollBy(0, 600);
+      await new Promise((r) => setTimeout(r, 500));
+    });
+    return stopped ? [] : page.evaluate(extractDaumResults);
+  };
+
+  try {
+    return await bounded(read, PAGE_BUDGET_MS, '검색 페이지');
+  } finally {
+    stopped = true;
+    if (owned) await closeSearch(owned);
+  }
+}
+
 export const daumImageSource: IssueSourceAdapter = {
   name: 'daum',
   async search(query: string, maxImages: number): Promise<IssueCandidateImage[]> {
     const trimmed = (query || '').trim();
     if (!trimmed) return [];
 
-    let browser;
     try {
-      browser = await launchAdaptedBrowser();
-      const page = await createOptimizedAdaptedPage(browser);
-
-      const searchUrl = `https://search.daum.net/search?w=img&q=${encodeURIComponent(trimmed)}`;
-      await page.goto(searchUrl, { waitUntil: 'domcontentloaded', timeout: 20000 });
-
-      // Scroll twice to trigger lazy-loaded thumbnails.
-      await page.evaluate(async () => {
-        window.scrollBy(0, 600);
-        await new Promise((r) => setTimeout(r, 700));
-        window.scrollBy(0, 600);
-        await new Promise((r) => setTimeout(r, 500));
-      });
-
-      const raw = await page.evaluate(extractDaumResults);
-      // The browser is only needed for the search page itself; close it before the article fetches.
-      await browser.close().catch(() => undefined);
-      browser = undefined;
-
+      const raw = await readSearchPage(trimmed);
       const ogByPage = await readOgImages(raw);
       const results = buildDaumCandidates(raw, ogByPage, trimmed, maxImages);
-
       console.log(`${LOG} "${trimmed}" → ${results.length}개 (결과 ${raw.length}개 · 원문 대표사진 ${ogByPage.size}개)`);
       return results;
     } catch (error) {
-      console.warn(`${LOG} 실패: ${(error as Error).message}`);
+      console.warn(`${LOG} 실패: ${(error as Error)?.message}`);
       return [];
-    } finally {
-      if (browser) {
-        try {
-          await browser.close();
-        } catch {
-          // Ignore close failures.
-        }
-      }
     }
   },
 };

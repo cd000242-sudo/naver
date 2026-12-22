@@ -1,3 +1,4 @@
+import { focusConcertSearch } from '../../crawler/issueHarness/concertSearch.js';
 import type {
   IssueCandidateImage,
   IssueCollectPayload,
@@ -10,7 +11,7 @@ import type {
 import type { PhashRegistry } from '../../crawler/issueHarness/funnel.js';
 import { COLLECT_PHOTOS_SOURCES, isCollectablePhoto } from './collectPhotosEngine.js';
 import { isVisionEngineUnavailableError } from '../../crawler/issueHarness/visionEngineError.js';
-import { followupPlan, FOLLOWUP_STEPS, FOLLOWUP_LIMITS, scoredSections } from './issueSectionPursuit.js';
+import { sparePhotoSources, followupPlan, FOLLOWUP_STEPS, FOLLOWUP_LIMITS, scoredSections } from './issueSectionPursuit.js';
 import { attemptedCount, buildRepairPlan, headingsToGiveUp, initialQueryHistory, repairGiveUpLine, REPAIR_PHASE_LIMITS, REPAIR_STRATEGIES } from './issueRepairQueries.js';
 import { createYoutubeSceneSourceSession } from '../../crawler/issueHarness/sources/youtubeSceneSource.js';
 import { createInstagramSourceSession } from '../../crawler/issueHarness/sources/instagramSource.js';
@@ -58,9 +59,9 @@ export function pickEmptyHeadings<T extends { title: string }>(headings: readonl
   return headings.filter((heading) => (images[heading.title]?.length ?? 0) === 0);
 }
 
-function knownUrls(result: IssueHarnessResult): Set<string> {
+function knownUrls(result: IssueHarnessResult, placedOnly = false): Set<string> {
   const urls = new Set<string>(Object.values(result.images).flat());
-  Object.values(result.candidates).flat().forEach((candidate) => urls.add(candidate.url));
+  if (!placedOnly) Object.values(result.candidates).flat().forEach((candidate) => urls.add(candidate.url));
   return urls;
 }
 
@@ -114,8 +115,8 @@ function replacePortraitCover(merged:IssueHarnessResult, next:IssueHarnessResult
 }
 
 /** Only the empty headings take the widened run's photos; a photo the first run placed is never added again. */
-export function mergeWidenedResult(first: IssueHarnessResult, second: IssueHarnessResult, emptyTitles: readonly string[]): IssueHarnessResult {
-  const known = knownUrls(first);
+export function mergeWidenedResult(first: IssueHarnessResult, second: IssueHarnessResult, emptyTitles: readonly string[], recheckReserves = false): IssueHarnessResult {
+  const known = knownUrls(first, recheckReserves);
   const patch = emptyTitles.map((title) => ({
     title,
     images: (second.images[title] ?? []).filter((url) => !known.has(url)),
@@ -142,7 +143,7 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
     try { options.onProgress?.({ percent: Math.min(100, Math.round(percent)), message }); } catch { /* the progress window is display only */ }
   };
   // One plan, placed-photo list, inspection ceiling and heading-attempt ledger for the complete user action.
-  const plan = await deps.plan(payload, options, (percent, message) => emit(mapProgressBand(percent, 0, 5), message));
+  const initialPlan = await deps.plan(payload, options, (percent, message) => emit(mapProgressBand(percent, 0, 5), message));
   const registry = options.phashRegistry ?? deps.newRegistry();
   const shared = { phashRegistry: registry, visionBudget: options.visionBudget ?? { maxImages: 120, inspected: 0 },
     inspectedSceneUrls: options.inspectedSceneUrls ?? new Set<string>(),
@@ -150,11 +151,12 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
     attemptedUrlsByHeading: options.attemptedUrlsByHeading ?? new Map<string, Set<string>>(),
     // Overlay-only photos of every run land here; they are used once, in finish(), for headings that are still empty.
     creditedFallbackSink: options.creditedFallbackSink ?? createCreditedFallbackSink() };
-  const pursue = Boolean(options.visionRoute && options.pursueSectionPhotos && plan.subjectType !== 'private');
+  const pursue = Boolean(options.visionRoute && options.pursueSectionPhotos && initialPlan.subjectType !== 'private');
+  const plan = pursue ? focusConcertSearch(initialPlan) : initialPlan;
   const limits = pursue ? FOLLOWUP_LIMITS : REPAIR_PHASE_LIMITS;
   const strategies = [...REPAIR_STRATEGIES, ...FOLLOWUP_STEPS];
   const verified = (value: IssueHarnessResult) => pursue ? scoredSections(value) : value;
-  const first = verified(await deps.collect(payload, { ...options, ...shared, plan, visionInspectionLimit: 60,
+  const first = verified(await deps.collect(payload, { ...options, ...shared, plan, quickSourcePass: pursue, visionInspectionLimit: 60,
     onProgress: info => emit(mapProgressBand(info.percent, 5, WIDEN_BAND_LOW), info.message) }));
 
   const empty = pickEmptyHeadings(payload.headings, first.images);
@@ -218,18 +220,19 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
     const inspectedBeforeRepair = shared.visionBudget.inspected;
     const attemptsBefore = attemptedCount(shared.attemptedUrlsByHeading);
     try {
-      const known = knownUrls(current);
-      const scenePhotos = options.visionRoute && options.sceneResearch && payload.mainKeyword
+      const known = knownUrls(current,pursue);
+      const researchPhotos = options.visionRoute && options.sceneResearch && payload.mainKeyword
         ? await options.sceneResearch(payload.mainKeyword,(round < REPAIR_PHASE_LIMITS.length ? plan : repairPlan).querySets.filter(q => selected.has(q.heading))
           .map(q => ({...q,headingBody:payload.headings.find(h=>h.title.trim() === q.heading.trim())?.body})),round,options.signal)
         : [];
-      if (scenePhotos.length) emit(phaseLow, '🔎 소제목별 검색으로 찾은 본문 사진 ' + scenePhotos.length + '장을 장면별로 비교합니다.');
+      const scenePhotos = pursue ? [...researchPhotos,...sparePhotoSources(current,known)] : researchPhotos;
+      if (researchPhotos.length) emit(phaseLow, '🔎 소제목별 검색으로 찾은 본문 사진 ' + researchPhotos.length + '장을 장면별로 비교합니다.');
       if (options.signal?.aborted) break;
       const limit = pursue && round === limits.length-1
         ? Math.max(0, shared.visionBudget.maxImages - shared.visionBudget.inspected)
         : limits[round];
       const second = verified(await deps.collect({ ...payload, headings: payload.headings.filter(heading => selected.has(heading.title)) }, {
-        ...options, ...shared, scenePhotos, visionInspectionLimit: limit,
+        ...options, ...shared, scenePhotos, quickSourcePass: pursue && round === 0, visionInspectionLimit: limit,
         scope: { candidateFilter: candidate => !known.has(candidate.url) }, plan: repairPlan,
         // Same source session keeps the capture/timeout/storyboard/hash limits across new queries.
         youtubeSceneCapture: options.youtubeSceneCapture, instagramPhotoCapture: options.instagramPhotoCapture,
@@ -238,7 +241,7 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
       const returned = knownUrls(second);
       const fresh = [...returned].some(url => !seenCandidates.has(url)) || attemptedCount(shared.attemptedUrlsByHeading) > attemptsBefore;
       returned.forEach(url => seenCandidates.add(url));
-      current = mergeRequiredRepairs(current, second, mergeWidenedResult(current, second, currentEmpty.map(heading => heading.title)), plan, currentGaps);
+      current = mergeRequiredRepairs(current, second, mergeWidenedResult(current, second, currentEmpty.map(heading => heading.title), pursue), plan, currentGaps);
       current = replacePortraitCover(current,second,cover);
       for (const title of pursue ? [] : headingsToGiveUp(plan, round, selected, second)) {
         const line = repairGiveUpLine(title);

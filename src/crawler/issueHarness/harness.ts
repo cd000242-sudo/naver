@@ -1,3 +1,4 @@
+import { canCheckWebFirst, createPhotoWarmup } from './photoWarmup.js';
 import { createPostPhotoLoader } from './photoReuse.js';
 import { fetchAndValidateCandidate } from './candidateFetcher.js';
 // Collect, verify and rank photos for each heading, widening the search for unfilled slots.
@@ -78,6 +79,7 @@ async function collectCleanForHeading(
   target: number,
   funnelOptions: Omit<FunnelOptions, 'cleanTarget'>, scope?: IssueHarnessScope, leadSteps: SourceStep[] = [], signal?: AbortSignal,
   firstTier?: () => Promise<IssueCandidateImage[]>,
+  quickSourcePass = false,
 ): Promise<{ clean: FetchedCandidate[]; poolSize: number; duplicates: number; visionUsed: boolean; watermarkRejected: number }> {
   const seenQueries = new Set<string>();
   const attempted = funnelOptions.attemptedUrls ?? new Set<string>();
@@ -101,7 +103,8 @@ async function collectCleanForHeading(
     { label: '티어3(DC)', steps: scopeSteps(TIER3, scope) },
   ];
 
-  for (const tier of tiers) {
+  const quick = quickSourcePass && firstTier && tiers[0].steps.length > 0;
+  for (const tier of quick ? tiers.slice(0, 1) : tiers) {
     if (signal?.aborted || (funnelOptions.visionRoute && funnelOptions.visionBudget.inspected >= inspectionCeiling)) break;
     const incoming = tier === tiers[0] && firstTier ? await firstTier() : await runTier(tier.steps, qs, seenQueries, signal);
     pool.push(...incoming);
@@ -209,17 +212,23 @@ export async function collectIssueImages(
     runTier(instagramSteps, plan.querySets[index], new Set(), options.signal), options.signal);
   const { loadPhoto, tooSmall } = createPostPhotoLoader(fetchAndValidateCandidate);
   const bodyPhotos = prepareBodyPhotos(payload, plan.querySets, options);
+  const warm = createPhotoWarmup(index => instagramSearch.take(index));
   const loadFirstTier = async (index:number, prepareNext:boolean) => {
     // Instagram uses an isolated profile. Login can only start for the current
     // heading. The next video capture still waits for this login flow to finish.
-    const [scenes, photos, instagram] = await Promise.all([
-      sceneSearch.take(index), search.take(index),
-      instagramSearch.take(index),
-    ]);
-    if (prepareNext && index + 1 < plan.querySets.length && !options.signal?.aborted) {
+    const current = plan.querySets[index];
+    const hasNext = prepareNext && index + 1 < plan.querySets.length && !options.signal?.aborted;
+    const scenesPending = sceneSearch.take(index);
+    const photosPending = search.take(index);
+    warm.start(index);
+    const [scenes, photos] = await Promise.all([scenesPending,photosPending]);
+    const eligible = photos.filter(photo=>passesScope(photo,options.scope));
+    const overlap = options.quickSourcePass && canCheckWebFirst(current,eligible,hasNext);
+    const instagram = await warm.take(Boolean(overlap), options.signal?.aborted ? undefined : index);
+    if (hasNext && !options.signal?.aborted) {
       search.start(index + 1);
-      if (instagramSteps[0]?.adapter.canPrepareNext?.()) instagramSearch.start(index + 1);
-      if (sceneSteps[0]?.adapter.canPrepareNext?.()) sceneSearch.start(index + 1);
+      if (!warm.busy() && instagramSteps[0]?.adapter.canPrepareNext?.()) instagramSearch.start(index + 1);
+      if (!warm.busy() && sceneSteps[0]?.adapter.canPrepareNext?.()) sceneSearch.start(index + 1);
     }
     // A slow article source must not hold up the first inspection. Later slots reuse it.
     const articles = await Promise.race([bodyPhotos, Promise.resolve([])]);
@@ -256,6 +265,7 @@ export async function collectIssueImages(
           originalTopic: payload.mainKeyword || payload.title,
           mainSubject: plan.mainSubject,
           heading: qs.heading,
+          compareShortlist: options.quickSourcePass,
           contextSummary: plan.contextSummary,
           programName: plan.programName,
           subjectType: plan.subjectType,
@@ -265,7 +275,7 @@ export async function collectIssueImages(
         },
       }, options.scope, leadSteps, options.signal, options.visionRoute
         ? () => loadFirstTier(hi, remainingInspections > headingInspectionCeiling - visionBudget.inspected)
-        : undefined);
+        : undefined, options.quickSourcePass);
       emit(base + slice * 0.6, `📥 [${hi + 1}/${totalHeadings}] 후보 ${refined.poolSize}장 검토 → 검증 통과 ${refined.clean.length}장`);
       totalCandidates += refined.poolSize;
       afterFilter += refined.poolSize;
@@ -311,7 +321,7 @@ export async function collectIssueImages(
       );
     }
   } finally {
-    await Promise.all([search.close(), sceneSearch.close(), instagramSearch.close(), bodyPhotos]);
+    await Promise.all([search.close(), sceneSearch.close(), instagramSearch.close(), bodyPhotos, warm.take(false)]);
     if (!options.youtubeSceneSession) await sceneStep?.adapter.dispose?.();
   }
 

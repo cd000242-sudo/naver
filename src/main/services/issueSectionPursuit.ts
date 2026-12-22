@@ -1,4 +1,4 @@
-import type { IssueCollectPayload, IssueHarnessResult, IssueQueryPlan, HeadingQuerySet } from '../../crawler/issueHarness/types.js';
+import type { IssueCandidateImage, IssueCollectPayload, IssueHarnessResult, IssueQueryPlan, HeadingQuerySet } from '../../crawler/issueHarness/types.js';
 import { isCoverSlot, meetsSectionMinimum } from '../../crawler/issueHarness/sectionPhotoQuality.js';
 import { shortenIssueQuery } from '../../crawler/issueHarness/queryLength.js';
 
@@ -62,4 +62,16 @@ export function scoredSections(value: IssueHarnessResult): IssueHarnessResult {
     return [heading,urls.filter(url=>allowed.has(url))];
   }));
   return {...value,candidates,images};
+}
+
+/** Re-evaluate unused material against the missing paragraph. A previous
+ * score, composition or verified role is never evidence for another slot. */
+export function sparePhotoSources(result: IssueHarnessResult, placed: ReadonlySet<string>): IssueCandidateImage[] {
+  const spare = new Map<string, IssueCandidateImage>();
+  for (const photo of Object.values(result.candidates).flat()) {
+    if (placed.has(photo.url) || spare.has(photo.url) || photo.creditedFallback) continue;
+    const {relevanceScore, qualityScore, evidenceLevel, verifiedRoles, portraitSubstitute, ...source} = photo;
+    spare.set(photo.url,source);
+  }
+  return [...spare.values()];
 }

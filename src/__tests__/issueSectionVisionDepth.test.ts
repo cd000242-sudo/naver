@@ -70,3 +70,23 @@ it('continues when the only group shot is below the section threshold',async()=>
   const result=await runVisionGate(photos,route,createVisionBudget(),{...ctx,requiredRoles:['group']},1);
   expect(result.some(item=>item.relevanceScore===93 && item.verifiedRoles?.includes('group'))).toBe(true);
 });
+
+it('uses one bounded Codex comparison for a full subscription shortlist and keeps the strongest last photo',async()=>{
+  const budget=createVisionBudget(80);
+  judge.mockImplementation(async (images:unknown[])=>JSON.stringify(images.map((_,i)=>({
+    ...JSON.parse(answer(i===11?96:55,'context'))[0], index:i+1,
+  }))));
+  const result=await runVisionGate(photos.slice(0,12),{vendor:'agent-codex',free:true} as never,budget,{...ctx,compareShortlist:true},1);
+  expect(judge.mock.calls.map(c=>c[0].length)).toEqual([12]);
+  expect(result.at(-1)?.relevanceScore).toBe(96);
+  expect(budget.inspected).toBe(12);
+});
+it('keeps the ceiling and avoids increasing paid batches or mixing cover decisions',async()=>{
+  for (const [vendor,free,heading,cap,expected] of [
+    ['agent-codex',true,ctx.heading,7,7],['agent-codex',true,'🖼️ 썸네일',12,8],['openai',false,ctx.heading,12,8]
+  ] as const) {
+    judge.mockReset().mockResolvedValue(answer(88,'direct'));
+    await runVisionGate(photos.slice(0,12),{vendor,free} as never,createVisionBudget(35),{...ctx,heading,compareShortlist:true},1,cap);
+    expect(judge.mock.calls.map(c=>c[0].length)).toEqual([expected]);
+  }
+});

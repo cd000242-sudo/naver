@@ -148,6 +148,8 @@ export interface IssueHarnessScope {
 export interface IssueHarnessOptions {
   /** Interactive AI collection: keep pursuing empty sections with scored alternatives. */
   pursueSectionPhotos?: boolean;
+  /** Defer browser-only fallback sources until targeted queries have run. */
+  quickSourcePass?: boolean;
   sceneResearch?: ReturnType<typeof import('./sceneResearch.js').createSceneResearch>;
   scenePhotos?: IssueCandidateImage[];
   inspectedSceneUrls?: Set<string>;

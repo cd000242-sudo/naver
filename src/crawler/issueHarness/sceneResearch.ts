@@ -44,23 +44,29 @@ export function sceneLookup(topic: string, set: Section, round: number): string 
 // A known name alone should not outrank a photo described by the action and location.
 export function orderSectionPhotos(pool: IssueCandidateImage[], scene: string, inspected: ReadonlySet<string>, body = '', topic = ''): IssueCandidateImage[] {
   const terms = sceneTerms(scene);
+  const schedule = /공연 일정표|투어 포스터/.test(scene);
   const outfit = outfitCaptionScore(topic,scene);
   const compact = (s: string) => s.toLowerCase().replace(/[^가-힣a-z0-9]/g,'');
   const phrases = new Set<string>();
   const source = compact(body.slice(0,800));
   for (let i = 0; i <= source.length-4; i++) phrases.add(source.slice(i,i+4));
+  const specific = terms.filter(w=>w.length>=3 && !topic.toLowerCase().includes(w));
   const score = (c: IssueCandidateImage) => {
-    if (!outfit && (c.sourceName === 'youtube-scene' || c.sourceName === 'instagram')) return 1000;
+    if (!outfit && !inspected.has(normalizeIssueUrl(c.url)) && (c.sourceName === 'youtube-scene' || c.sourceName === 'instagram')) return 1000;
     const near = (c.photoCaption || '').toLowerCase();
+    // A search result can lack image alt text. Use an article title only as
+    // a weak tie-breaker, never as approval or evidence of the scene itself.
+    const title = !near && !outfit ? compact(c.caption || '') : '';
+    const hint = title && specific.some(w=>title.includes(w)) ? 1 : 0;
     const matches = terms.reduce((n, word) => n + (near.includes(word) ? word.length > 2 ? 4 : 1 : 0), 0);
-    const noise = /관계도|출연자\s*(?:정리|목록)|명단|인물관계|총정리|포스터/.test(near) ? 7 : 0;
+    const noise = /관계도|출연자\s*(?:정리|목록)|명단|인물관계|총정리/.test(near) || (!schedule && near.includes('포스터')) ? 7 : 0;
     const text = compact(near);
     const overlap = new Set<string>();
     for (let i = 0; i <= text.length-4; i++) {
       const part = text.slice(i,i+4);
       if (phrases.has(part)) overlap.add(part);
     }
-    return (outfit?.(c.caption || '',near) ?? 0) + matches + Math.min(20,overlap.size*2) - noise - (inspected.has(normalizeIssueUrl(c.url)) ? 3 : 0);
+    return (outfit?.(c.caption || '',near) ?? 0) + hint + matches + Math.min(20,overlap.size*2) - noise - (inspected.has(normalizeIssueUrl(c.url)) ? 3 : 0);
   };
   return pool.map(c => ({ c, value: score(c) })).sort((a,b) => b.value - a.value).map(x => x.c);
 }
