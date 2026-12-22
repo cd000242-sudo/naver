@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T21:00:17.778Z",
+ "builtAt": "2026-12-22T21:10:21.165Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "대법원장 탄핵 규탄",
+   "keyword": "대법원장 탄핵 반대",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 32,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-22T19:33:00.000Z",
+   "articles90": 29,
+   "recent20": 10,
+   "press": 21,
+   "firstArticleAt": "2026-12-22T19:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "단국대 曺탄핵소추 규탄 가결…대전·충남 학생총회 이어져",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T20:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014400964?sid=102"
+     "title": "서울대·서강대·경희대·단국대·이대, 曺탄핵소추 규탄 결의안 가결",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-22T21:08:00.000Z",
+     "link": "https://www.ajunews.com/view/20261223060349869"
     },
     {
-     "title": "서울대·서강대 학생총회 '대법원장 탄핵 규탄' 가결",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T20:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450682?sid=102"
+     "title": "[사설] 탄핵사유 논거는 부족한데 민주당 전면전 택한다니",
+     "press": "yeongnam.com",
+     "publishedAt": "2026-12-22T21:02:00.000Z",
+     "link": "https://www.yeongnam.com/web/view.php?key=20261222020498282"
     },
     {
-     "title": "‘曺 탄핵소추 규탄’ 결의 9개 대학째… 오늘 대학생 총궐기",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-22T20:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001213428?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "충남 서천 지진",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 4,
-   "press": 9,
-   "firstArticleAt": "2026-12-22T19:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "충남 서천서 밤중 규모 3.6 지진…올해 한반도 최대 규모",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-22T20:58:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612230004?mtm_campaign=naver"
-    },
-    {
-     "title": "‘뭐야, 땅이 흔들려’… 한밤 서천 지진, 중대본 비상 1단계 가동",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-22T20:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892918?sid=103"
-    },
-    {
-     "title": "충남 서천서 규모 3.6 지진…중대본 1단계 가동",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-22T20:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550918?sid=103"
+     "title": "[사설] 대학생들의 규탄 결의 앞에서도 귀 막은 여당, 탄핵심판 청구 취...",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-22T21:00:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890178"
     }
    ]
   }
@@ -78,68 +46,68 @@
  "hitRate": {
   "days": 7,
   "flagged": 1151,
-  "matched": 470,
-  "avgLeadMin": 608,
+  "matched": 489,
+  "avgLeadMin": 700,
   "recent": [
    {
-    "keyword": "동지 팥죽",
-    "hitKeyword": "동지 팥죽 풍습",
-    "hitAt": "2026-12-23T00:00:00+09:00",
-    "leadMin": 822
+    "keyword": "2차 이전 계획 23일 발표",
+    "hitKeyword": "12월 23일 띠별 운세",
+    "hitAt": "2026-12-23T06:00:00+09:00",
+    "leadMin": 8995
    },
    {
-    "keyword": "동지 팥죽 만들기",
-    "hitKeyword": "동지 팥죽 풍습",
-    "hitAt": "2026-12-23T00:00:00+09:00",
-    "leadMin": 474
+    "keyword": "이창용 한은 지방이전 비판",
+    "hitKeyword": "공공기관 지방이전 추진",
+    "hitAt": "2026-12-23T06:00:00+09:00",
+    "leadMin": 6897
    },
    {
-    "keyword": "이시아",
-    "hitKeyword": "솔로라서2 이시아 일상",
-    "hitAt": "2026-12-22T22:30:00+09:00",
-    "leadMin": 1337
+    "keyword": "한은 지방이전 반발",
+    "hitKeyword": "공공기관 지방이전 추진",
+    "hitAt": "2026-12-23T06:00:00+09:00",
+    "leadMin": 5725
    },
    {
-    "keyword": "도로",
-    "hitKeyword": "도로공사 GS칼텍스 완파",
-    "hitAt": "2026-12-22T22:00:00+09:00",
-    "leadMin": 3676
+    "keyword": "지방이전 한은에 이전",
+    "hitKeyword": "공공기관 지방이전 추진",
+    "hitAt": "2026-12-23T06:00:00+09:00",
+    "leadMin": 5301
    },
    {
-    "keyword": "솔로라서2 배우 이시아",
-    "hitKeyword": "솔로라서2 유이 연애관",
-    "hitAt": "2026-12-22T22:00:00+09:00",
-    "leadMin": 323
+    "keyword": "총학 공동행동 23일 총궐기",
+    "hitKeyword": "12월 23일 띠별 운세",
+    "hitAt": "2026-12-23T06:00:00+09:00",
+    "leadMin": 3231
    },
    {
-    "keyword": "산타",
-    "hitKeyword": "코스닥 산타랠리 기대",
-    "hitAt": "2026-12-22T21:30:00+09:00",
-    "leadMin": 2032
+    "keyword": "총학 23일 탄핵 반대",
+    "hitKeyword": "12월 23일 띠별 운세",
+    "hitAt": "2026-12-23T06:00:00+09:00",
+    "leadMin": 3191
    },
    {
-    "keyword": "배우",
-    "hitKeyword": "민지 배우 활동 위탁",
-    "hitAt": "2026-12-22T21:30:00+09:00",
-    "leadMin": 604
+    "keyword": "총학 공동행동 23일",
+    "hitKeyword": "12월 23일 띠별 운세",
+    "hitAt": "2026-12-23T06:00:00+09:00",
+    "leadMin": 3151
    },
    {
-    "keyword": "미 의회 반도체 수출통제",
-    "hitKeyword": "일본 반도체 고액 보너스",
-    "hitAt": "2026-12-22T21:30:00+09:00",
-    "leadMin": 477
+    "keyword": "23일 총학 탄핵 반대",
+    "hitKeyword": "12월 23일 띠별 운세",
+    "hitAt": "2026-12-23T06:00:00+09:00",
+    "leadMin": 2814
    },
    {
-    "keyword": "미국 반도체 수출통제 대응",
-    "hitKeyword": "일본 반도체 고액 보너스",
-    "hitAt": "2026-12-22T21:30:00+09:00",
-    "leadMin": 385
+    "keyword": "총학 공동행동 23일 탄핵반대",
+    "hitKeyword": "12월 23일 띠별 운세",
+    "hitAt": "2026-12-23T06:00:00+09:00",
+    "leadMin": 2803
    },
    {
-    "keyword": "美 반도체 수출통제 강화",
-    "hitKeyword": "일본 반도체 고액 보너스",
-    "hitAt": "2026-12-22T21:30:00+09:00",
-    "leadMin": 293
+    "keyword": "AI 해킹 도구 아르텍스",
+    "hitKeyword": "AI 해킹 현금 확보 경고",
+    "hitAt": "2026-12-23T06:00:00+09:00",
+    "leadMin": 2753
    }
   ]
  }
