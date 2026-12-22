@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T23:41:19.122Z",
+ "builtAt": "2026-12-22T23:51:23.685Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "엔비디아 신용등급 강등",
@@ -16,30 +16,30 @@
     "nate",
     "daum"
    ],
-   "articles90": 44,
-   "recent20": 6,
+   "articles90": 45,
+   "recent20": 8,
    "press": 36,
-   "firstArticleAt": "2026-12-22T22:12:00.000Z",
+   "firstArticleAt": "2026-12-22T22:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[해외시황] 뉴욕증시, 반도체 수출통제·엔비디아 강등에 '하락'…나스...",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-22T23:40:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=760395"
+     "title": "S&P, 엔비디아 신용등급 ‘AA-’로 강등…전망 ‘부정적’",
+     "press": "sentv.co.kr",
+     "publishedAt": "2026-12-22T23:46:00.000Z",
+     "link": "https://www.sentv.co.kr/article/view/sentv202612230031"
     },
     {
-     "title": "뉴욕증시, 반도체통제법·엔비디아 강등에 하락 [굿모닝 마켓]",
+     "title": "뉴욕증시, 美반도체통제법·엔비디아 강등에 일제히 하락",
      "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-22T23:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550943?sid=101"
+     "publishedAt": "2026-12-22T23:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550947?sid=104"
     },
     {
-     "title": "[국제금융 브리핑] S&P, 엔비디아 신용등급 강등...美 소비자신뢰지수 ...",
-     "press": "tokenpost.kr",
-     "publishedAt": "2026-12-22T23:32:00.000Z",
-     "link": "https://www.tokenpost.kr/news/economy/459123"
+     "title": "내년 공적채권 발행증가와 엔비디아 신용등급 강등 등 이시각 주요뉴스",
+     "press": "news.einfomax.co.kr",
+     "publishedAt": "2026-12-22T23:46:00.000Z",
+     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450937"
     }
    ]
   },
@@ -48,30 +48,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 38,
-   "recent20": 6,
-   "press": 31,
-   "firstArticleAt": "2026-12-22T22:18:00.000Z",
-   "exclusive": true,
+   "articles90": 41,
+   "recent20": 10,
+   "press": 34,
+   "firstArticleAt": "2026-12-22T22:22:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대학생 5000명 오늘 신촌 집결…조희대 탄핵 규탄하며 국회까지 행진",
-     "press": "ngonews.kr",
-     "publishedAt": "2026-12-22T23:40:00.000Z",
-     "link": "https://www.ngonews.kr/news/articleView.html?idxno=246847"
+     "title": "조희대 탄핵 반대 인천 대학가로 확산...인하대·인천대도 학생총투표·...",
+     "press": "ic.newdaily.co.kr",
+     "publishedAt": "2026-12-22T23:46:00.000Z",
+     "link": "https://ic.newdaily.co.kr/site/data/html/2026/12/23/2026122350035.html"
     },
     {
-     "title": "국회측, 曺탄핵심판에 한덕수 증인 신청…32명 중 26명 전현직 법관",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T23:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016515484?sid=102"
+     "title": "'曺 탄핵소추 규탄' 대학생들, 신촌서 총궐기 집회 후 국회까지 행진",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-22T23:46:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573011"
     },
     {
-     "title": "대학가 조희대 탄핵 반대 집단행동 확산…오후 8시부터 신촌∼국회 행진",
-     "press": "kado.net",
-     "publishedAt": "2026-12-22T23:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000218728?sid=100"
+     "title": "조희대 탄핵소추 규탄 대학 9곳으로 확대…오늘 대학생들 국회 행진",
+     "press": "newstopkorea.com",
+     "publishedAt": "2026-12-22T23:46:00.000Z",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49906"
     }
    ]
   },
@@ -80,30 +80,62 @@
    "sources": [
     "nate"
    ],
-   "articles90": 32,
-   "recent20": 4,
-   "press": 25,
-   "firstArticleAt": "2026-12-22T22:12:00.000Z",
-   "exclusive": true,
+   "articles90": 30,
+   "recent20": 6,
+   "press": 26,
+   "firstArticleAt": "2026-12-22T22:22:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "대학가 조희대 탄핵 반대 집단행동 확산…오후 8시부터 신촌∼국회 행진",
-     "press": "kado.net",
-     "publishedAt": "2026-12-22T23:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000218728?sid=100"
+     "title": "조희대 탄핵소추 규탄 대학 9곳으로 확대…오늘 대학생들 국회 행진",
+     "press": "newstopkorea.com",
+     "publishedAt": "2026-12-22T23:46:00.000Z",
+     "link": "https://www.newstopkorea.com/ko-kr/articles/49906"
     },
     {
-     "title": "대학가로 번진 조희대 탄핵 규탄…5000명, 국회로 모인다",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-22T23:36:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897462"
+     "title": "'曺 탄핵소추 규탄' 대학생들, 신촌서 총궐기 집회 후 국회까지 행진",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-22T23:46:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=573011"
     },
     {
-     "title": "탄핵 정국에 뭉친다더니…민주당은 내홍, 국힘은 투쟁 온도차",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-22T23:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005781575?sid=100"
+     "title": "서울대·서강대·경희대·단국대·이대, 조희대 탄핵소추 규탄 결의",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-22T23:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003490713?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "보험",
+   "sources": [
+    "google"
+   ],
+   "articles90": 10,
+   "recent20": 5,
+   "press": 10,
+   "firstArticleAt": "2026-12-22T22:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[개장 전 주요 공시] DB손해보험·동부건설·SK이노베이션·현대로템 등",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-22T23:44:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612230827572266923c501012_1"
+    },
+    {
+     "title": "\"특허·상표 분쟁 걸려도 보험료 0원\"… DB손해보험·코트라, 수출 중소...",
+     "press": "dailysmart.co.kr",
+     "publishedAt": "2026-12-22T23:44:00.000Z",
+     "link": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134482"
+    },
+    {
+     "title": "DB손해보험, 코트라와 수출기업 해외 기술분쟁 대응 지원…보험료 전액...",
+     "press": "socialvalue.kr",
+     "publishedAt": "2026-12-22T23:44:00.000Z",
+     "link": "https://www.socialvalue.kr/news/view/1065570172421682"
     }
    ]
   },
@@ -126,16 +158,48 @@
      "link": "https://m.entertain.naver.com/article/445/0000500340"
     },
     {
-     "title": "곽선영, ENA '크래시2' 민소희로 완주",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-22T23:38:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307404"
-    },
-    {
      "title": "크래시2 곽선영, 종영 소감",
      "press": "bntnews.co.kr",
      "publishedAt": "2026-12-22T23:38:00.000Z",
      "link": "https://www.bntnews.co.kr/article/view/bnt202612230087"
+    },
+    {
+     "title": "곽선영, ENA '크래시2' 민소희로 완주",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-22T23:38:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307404"
+    }
+   ]
+  },
+  {
+   "keyword": "불",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-22T22:30:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "명동서 '붉은 양의 해' 카운트타운…K팝·불꽃쇼로 새해맞이",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-22T23:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016515462?sid=102"
+    },
+    {
+     "title": "서울 성동구 아파트서 불‥70명 대피",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-22T23:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543904?sid=102"
+    },
+    {
+     "title": "\"차은우 정상적인 연예활동 불가능\" 판타지오, 손절설 부랴부랴 진화 \"...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-22T22:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004477487"
     }
    ]
   },
@@ -155,13 +219,13 @@
      "title": "무제한 토론 이어가는 김태규 국민의힘 의원",
      "press": "news1.kr",
      "publishedAt": "2026-12-22T23:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009360457?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/421/0009360454?sid=100"
     },
     {
      "title": "무제한 토론 이어가는 김태규 의원",
      "press": "news1.kr",
      "publishedAt": "2026-12-22T23:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009360452?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/421/0009360455?sid=100"
     },
     {
      "title": "「M포토」 김태규 국민의힘 의원, 기촉법에 대한 무제한 토론",
@@ -179,10 +243,16 @@
    "articles90": 6,
    "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-22T22:21:00.000Z",
+   "firstArticleAt": "2026-12-22T22:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "뉴욕증시, 반도체통제법·엔비디아 강등에 하락...국제유가, 급등",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-22T23:44:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897473"
+    },
     {
      "title": "[국제유가] 브렌트유 배럴당 94달러…중동 충돌 격화 3%대 급등",
      "press": "financialpost.co.kr",
@@ -194,12 +264,6 @@
      "press": "ajunews.com",
      "publishedAt": "2026-12-22T23:22:00.000Z",
      "link": "https://www.ajunews.com/view/20261223081110145"
-    },
-    {
-     "title": "유조선 피격에 중동 긴장 고조…국제유가 3%대 상승",
-     "press": "issuenbiz.com",
-     "publishedAt": "2026-12-22T23:08:00.000Z",
-     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82925"
     }
    ]
   },
@@ -209,10 +273,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
-   "recent20": 3,
-   "press": 5,
-   "firstArticleAt": "2026-12-22T22:20:00.000Z",
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-22T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -237,13 +301,77 @@
    ]
   },
   {
+   "keyword": "이유진♥차경은 화려한 결혼식",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-22T22:29:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이유진♥차경은, 샹들리에·꽃장식 돋보인 럭셔리 결혼식 현장 공개",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-22T23:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005781580"
+    },
+    {
+     "title": "이유진♥차경은 럭셔리 결혼식…알고 보니 협찬 “협업 기획안 직접 작...",
+     "press": "osen.co.kr",
+     "publishedAt": "2026-12-22T22:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/109/0005656405"
+    },
+    {
+     "title": "'혼전 임신' 이유진♥차경은, '협찬' 결혼식 사진 공개..벌써 분유값 걱...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-22T22:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003497234"
+    }
+   ]
+  },
+  {
+   "keyword": "삼성sdi",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 3,
+   "press": 3,
+   "firstArticleAt": "2026-12-22T23:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "DB증권 \"삼성SDI, ESS 수주 120GWh 달성에도 전기차 부진\"…목표가↓",
+     "press": "popcornnews.net",
+     "publishedAt": "2026-12-22T23:44:00.000Z",
+     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145210"
+    },
+    {
+     "title": "삼성SDI, 전기차 배터리 실적 부진에 목표가↓-DB證",
+     "press": "press9.kr",
+     "publishedAt": "2026-12-22T23:42:00.000Z",
+     "link": "https://www.press9.kr/news/articleView.html?idxno=90792"
+    },
+    {
+     "title": "테슬라 대규모 수주에도…삼성SDI 목표가 17% 하향",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-22T23:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005623431?sid=101"
+    }
+   ]
+  },
+  {
    "keyword": "오픈ai",
    "sources": [
     "signal.bz",
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-22T23:06:00.000Z",
    "exclusive": false,
@@ -272,9 +400,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1159,
-  "matched": 493,
-  "avgLeadMin": 713,
+  "flagged": 1160,
+  "matched": 492,
+  "avgLeadMin": 706,
   "recent": [
    {
     "keyword": "하이닉스 주가 반등 가능",
