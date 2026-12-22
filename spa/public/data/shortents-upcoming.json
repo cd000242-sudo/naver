@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T20:30:06.736Z",
+ "builtAt": "2026-12-22T20:40:10.453Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 13,
+ "measured": 11,
  "candidates": [
   {
    "keyword": "대법원장 탄핵 규탄",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 30,
-   "recent20": 7,
-   "press": 17,
-   "firstArticleAt": "2026-12-22T19:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'曺 대법원장 탄핵 부당'…대학생 5천명 국회로 향한다",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-22T20:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006429630?sid=102"
-    },
-    {
-     "title": "서울대·서강대·경희대·단국대·이대도 ‘조희대 대법원장 탄핵 규탄...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-22T20:20:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612230003?mtm_campaign=naver"
-    },
-    {
-     "title": "[사설] 與, ‘탄핵 규탄’ 대학생들과 진심으로 소통할 의지 있나",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-22T20:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003711470?sid=110"
-    }
-   ]
-  },
-  {
-   "keyword": "서울대 학생총회 규탄",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 19,
+   "articles90": 32,
    "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2026-12-22T19:07:00.000Z",
+   "press": 19,
+   "firstArticleAt": "2026-12-22T19:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울대·서강대·경희대·단국대·이대도 ‘조희대 대법원장 탄핵 규탄...",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-22T20:20:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612230003?mtm_campaign=naver"
+     "title": "서울대·서강대·경희대·단국대·이화여대, 대법원장 탄핵소추 규탄 결...",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-22T20:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412457?sid=102"
     },
     {
-     "title": "[사설] 與, ‘탄핵 규탄’ 대학생들과 진심으로 소통할 의지 있나",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-22T20:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003711470?sid=110"
+     "title": "경희대·단국대, '대법원장 탄핵 규탄' 가결",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-22T20:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938965?sid=102"
     },
     {
-     "title": "[속보] 서울대·서강대·경희대·단국대·이대도 탄핵 규탄 결의",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-22T20:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892915?sid=102"
+     "title": "대학생 비판에 소추안 철회론까지…민주당 내분 씨앗된 조희대 탄핵 [정...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-22T20:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003169552?sid=100"
     }
    ]
   },
@@ -79,13 +48,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 5,
-   "recent20": 4,
-   "press": 4,
+   "articles90": 6,
+   "recent20": 3,
+   "press": 5,
    "firstArticleAt": "2026-12-22T19:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한밤중 서천 지진에 중대본 1단계 가동…흔들림 신고 52건",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-22T20:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016515364?sid=102"
+    },
     {
      "title": "한밤중 충남 서천서 규모 3.6 지진…올해 최대 규모",
      "press": "mt.co.kr",
@@ -97,12 +72,6 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-22T20:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014400957?sid=102"
-    },
-    {
-     "title": "충남 서천 규모 3.6 지진 관련 전북 유감신고·문의 24건",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T20:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014400955?sid=102"
     }
    ]
   }
