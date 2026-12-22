@@ -65,8 +65,8 @@ export function resolveIssueVisionKey(config: unknown): string {
 function resolveVendorKey(config: Record<string, unknown>, vendor: 'gemini' | 'openai' | 'claude'): string {
   if (vendor === 'openai') return firstUsable(config.openaiApiKey, config['openai-api-key'], process.env.OPENAI_API_KEY);
   if (vendor === 'claude') {
+    if (config.claudeApiKey != null) return firstUsable(config.claudeApiKey, config.anthropicApiKey, config['claude-api-key']);
     return firstUsable(
-      config.claudeApiKey,
       config.anthropicApiKey,
       config['claude-api-key'],
       process.env.ANTHROPIC_API_KEY,

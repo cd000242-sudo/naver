@@ -1,4 +1,5 @@
 import { getVerifiedRealBlogCategoryId, getVerifiedRealBlogCategoryName, getVerifiedRealBlogCategoryValue } from '../utils/realBlogCategoryPolicy.js';
+import { isClaudeApiTextSelector } from '../utils/agentProductPolicyUi.js';
 
 // ============================================
 // unifiedDOMCache.ts — renderer.ts에서 추출한 DOM 캐시 시스템
@@ -72,7 +73,7 @@ const UnifiedDOMCache = {
     // 동기화 누락 시 primaryGeminiTextModel 라디오 버튼에서 직접 파생
     const rawHiddenValue = this.unifiedGenerator?.value;
     const selectedProvider = !selectedTextModelRadio?.disabled && selectedModelTop
-      ? modelToProvider[selectedModelTop]
+      ? modelToProvider[selectedModelTop] ?? (isClaudeApiTextSelector(selectedModelTop) ? 'claude' : undefined)
       : undefined;
     const hiddenValue = (rawHiddenValue === 'agent-claude' || rawHiddenValue === 'agent-gemini')
       ? selectedProvider && selectedProvider !== rawHiddenValue
@@ -111,12 +112,7 @@ const UnifiedDOMCache = {
     }
 
     // ✅ 방어 코드: hidden input이 'gemini' 또는 빈 값이면 라디오 버튼 직접 확인
-    const selectedModel = selectedTextModelRadio?.value;
-    const derivedProvider = selectedTextModelRadio?.disabled
-      ? undefined
-      : selectedModel
-        ? modelToProvider[selectedModel]
-        : undefined;
+    const derivedProvider = selectedProvider;
     if (derivedProvider) {
       // hidden input도 동기화
       if (this.unifiedGenerator) {

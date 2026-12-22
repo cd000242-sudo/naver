@@ -69,6 +69,51 @@ describe('visionRouter — inferImage', () => {
     expect(response.latencyMs).toBeGreaterThanOrEqual(0);
   });
 
+  it('uses the configured Claude key and never silently switches to OpenAI', async () => {
+    vi.stubEnv('ANTHROPIC_API_KEY', '');
+    vi.stubEnv('CLAUDE_API_KEY', ' app-key ');
+    const runClaudeVision = vi.fn().mockRejectedValue(new Error('Claude unavailable'));
+    const runOpenAIVision = vi.fn().mockResolvedValue(VALID_RESULT);
+    vi.doMock('../imageNarrative/visionInference/claudeVisionAdapter', () => ({ runClaudeVision }));
+    vi.doMock('../imageNarrative/visionInference/openaiVisionAdapter', () => ({ runOpenAIVision }));
+    try {
+      const { inferImage } = await import('../imageNarrative/visionInference/visionRouter');
+      await expect(inferImage(MOCK_CONTEXT, { provider: 'claude' })).rejects.toThrow('Claude unavailable');
+      expect(runClaudeVision).toHaveBeenCalledWith(MOCK_CONTEXT, { provider: 'claude' }, 'app-key');
+      expect(runOpenAIVision).not.toHaveBeenCalled();
+    } finally {
+      vi.unstubAllEnvs();
+      vi.doUnmock('../imageNarrative/visionInference/claudeVisionAdapter');
+    }
+  });
+
+  it('charges every Claude reply but counts one photo when JSON repair is needed', async () => {
+    vi.stubEnv('CLAUDE_API_KEY', 'app-key');
+    const trackImageNarrativeUsage = vi.fn();
+    const create = vi.fn()
+      .mockResolvedValueOnce({ usage: { input_tokens: 81, output_tokens: 7 }, content: [{ type: 'text', text: 'invalid' }] })
+      .mockResolvedValueOnce({ usage: { input_tokens: 82, output_tokens: 17 }, content: [{ type: 'text', text: JSON.stringify(VALID_RESULT) }] });
+    vi.doMock('@anthropic-ai/sdk', () => ({
+      default: class { messages = { create }; },
+    }));
+    vi.doMock('../apiUsageTracker', () => ({ trackImageNarrativeUsage }));
+    try {
+      const { inferImage } = await import('../imageNarrative/visionInference/visionRouter');
+      await inferImage(MOCK_CONTEXT, { provider: 'claude' });
+      expect(trackImageNarrativeUsage).toHaveBeenCalledTimes(2);
+      expect(trackImageNarrativeUsage).toHaveBeenNthCalledWith(1, 'claude', expect.objectContaining({
+        model: 'claude-sonnet-5-5', inputTokens: 81, outputTokens: 7, images: 1,
+      }));
+      expect(trackImageNarrativeUsage).toHaveBeenNthCalledWith(2, 'claude', expect.objectContaining({
+        model: 'claude-sonnet-5-5', inputTokens: 82, outputTokens: 17, images: 0,
+      }));
+    } finally {
+      vi.unstubAllEnvs();
+      vi.doUnmock('@anthropic-ai/sdk');
+      vi.doUnmock('../apiUsageTracker');
+    }
+  });
+
   it('does not call OpenAI when explicitly selected Gemini fails', async () => {
     const openaiMock = vi.fn().mockResolvedValue(VALID_RESULT);
     vi.doMock('../imageNarrative/visionInference/geminiVisionAdapter', () => ({

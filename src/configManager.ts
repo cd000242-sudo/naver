@@ -237,6 +237,8 @@ export interface AppConfig {
    * measured (log + run artifact + ledger), the article and every gate stay as they are. Env AGENT_HARMONY=1/0 wins.
    */
   agentHarmonyMode?: boolean;
+  /** Extra metered SEO review, only for explicit Claude API opt-in. */
+  claudeApiReviewConsent?: boolean;
 
   // ✅ Gemini 텍스트 생성 주 모델 선택
   primaryGeminiTextModel?: 'gemini-3.8-flash' | 'gemini-3.6-flash' | 'gemini-3.5-flash-lite' | string;
@@ -456,7 +458,7 @@ function getRuntimeSecretFallbacks(): Record<string, unknown> {
     geminiApiKeys: process.env.GEMINI_API_KEY ? [process.env.GEMINI_API_KEY] : undefined,
     openaiApiKey: process.env.OPENAI_API_KEY,
     openaiImageApiKey: process.env.OPENAI_IMAGE_API_KEY || process.env.OPENAI_API_KEY,
-    claudeApiKey: process.env.CLAUDE_API_KEY,
+    claudeApiKey: initialClaudeApiKey,
     perplexityApiKey: process.env.PERPLEXITY_API_KEY,
     naverClientSecret: process.env.NAVER_CLIENT_SECRET || process.env.NAVER_CLIENT_SECRET_SEARCH,
     naverHubClientId: process.env.NAVER_HUB_CLIENT_ID,
@@ -1185,6 +1187,9 @@ function applySecretEnv(envName: string, value: string | undefined, label: strin
   return true;
 }
 
+// Preserve the launch environment separately from keys supplied by an account.
+const initialClaudeApiKey = process.env.CLAUDE_API_KEY;
+
 export function applyConfigToEnv(config: AppConfig): void {
   // API 키 설정 (빈 문자열이 아닌 경우만 주입, 기존 .env 값 보존을 위해 삭제는 하지 않음)
   if (config.geminiApiKey && config.geminiApiKey.trim()) {
@@ -1229,8 +1234,9 @@ export function applyConfigToEnv(config: AppConfig): void {
     applySecretEnv('OPENAI_API_KEY', config.openaiApiKey, 'OpenAI');
   }
 
-  if (config.claudeApiKey && config.claudeApiKey.trim()) {
-    applySecretEnv('CLAUDE_API_KEY', config.claudeApiKey, 'Claude');
+  if (!config.claudeApiKey?.trim() || !applySecretEnv('CLAUDE_API_KEY', config.claudeApiKey, 'Claude')) {
+    if (initialClaudeApiKey) process.env.CLAUDE_API_KEY = initialClaudeApiKey;
+    else delete process.env.CLAUDE_API_KEY;
   }
 
   // ✅ [2026-01-25] Perplexity API 키 설정

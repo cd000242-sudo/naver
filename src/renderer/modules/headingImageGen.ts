@@ -1728,7 +1728,7 @@ export function initHeadingImageGeneration(): void {
           //   "직접 고를게요" hands the failure back unchanged, so it stops right below as before.
           const collectResult = await photoCheckRetryLoop(
             await generateImagesWithCostSafety(collectRequest),
-            (mode) => generateImagesWithCostSafety({ ...collectRequest, photoCheckMode: mode }),
+            (mode) => generateImagesWithCostSafety({ ...collectRequest, photoCheckMode: mode, paidClaudePhotoRetry: mode === 'api-claude' }),
             (message) => appendLog(message, 'images-log-output'),
           );
           if (collectResult?.success === false) {

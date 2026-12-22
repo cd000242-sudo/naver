@@ -39,6 +39,16 @@ describe('settings: 에이전트 글 검수 방식', () => {
     }
   });
 
+  it('keeps paid Claude API SEO review off unless explicitly enabled and resets it on account change', () => {
+    const review = document.querySelector<HTMLInputElement>('#claude-api-seo-review')!;
+    expect(review.checked).toBe(false);
+    agentHarmonyChoiceLoad({ claudeApiReviewConsent: true });
+    expect(review.checked).toBe(true);
+    agentHarmonyChoiceLoad({});
+    expect(review.checked).toBe(false);
+    expect(modal).toContain('claudeApiReviewConsent');
+  });
+
   it('picking a choice is what gets saved', () => {
     document.querySelector<HTMLInputElement>('input[value="classic"]')!.checked = true;
     expect(agentHarmonyChoiceValue()).toBe(false);

@@ -1,5 +1,5 @@
 /**
- * claude-seo review pass for posts written with Claude Code (agent-claude).
+ * claude-seo review pass for Claude Code and explicitly opted-in Claude API posts.
  *
  * Owner's request (2026-11-16): every post Claude Code writes goes through the claude-seo skill once, in every mode
  * including homefeed. Flow: lift the article-level criteria from the shipped skill files -> ask the selected engine
@@ -15,7 +15,7 @@ import { applySectionEdits, buildArticleModel, renderVisibleArticle } from '../.
 import { loadSeoCriteria } from './seoSkillCriteria.js';
 import { applyArticlePatches, checkArticleSafety, MAX_PATCHES, parsePatchReply } from './seoSkillPatch.js';
 
-/** Emergency switch: set to "0" to skip the whole step. There is deliberately no settings-screen toggle. */
+/** Emergency switch: set to "0" to skip the whole step. The paid route additionally requires explicit consent. */
 export const SEO_REVIEW_ENV = 'BLN_SEO_SKILL_REVIEW';
 /** The step gets at most this long; after that the draft is used as it is. */
 export const SEO_REVIEW_TIMEOUT_MS = 5 * 60 * 1000;
@@ -79,8 +79,9 @@ export function buildSeoReviewPrompt(input: { criteria: string; article: string;
 export interface SeoSkillReviewInput {
   readonly content: StructuredContent;
   readonly mode: string;
-  /** Provider of the body call: only "agent-claude" (Claude Code) is reviewed. */
+  /** Provider of the body call: Claude Code is included by default. */
   readonly provider: string;
+  readonly claudeApiReviewConsent?: boolean;
   /** One text call on the selected engine; null when the engine has no route. */
   readonly resolveCall: () => Promise<((prompt: string) => Promise<string>) | null>;
   readonly env?: Record<string, string | undefined>;
@@ -126,7 +127,8 @@ export async function runSeoSkillReview(input: SeoSkillReviewInput): Promise<Seo
   try {
     const env = input.env ?? process.env;
     if (env[SEO_REVIEW_ENV] === '0') return skip(`${SEO_REVIEW_ENV}=0`);
-    if (input.provider !== 'agent-claude') return skip(`엔진: ${input.provider || '알 수 없음'}`);
+    if (input.provider === 'claude' && input.claudeApiReviewConsent !== true) return skip('Claude API 추가 검수 미선택');
+    if (input.provider !== 'agent-claude' && input.provider !== 'claude') return skip(`엔진: ${input.provider || '알 수 없음'}`);
     const model = buildArticleModel(draft);
     const before = model.sections.map((s) => s.text).join('\n');
     if (before.replace(/\s+/g, '').length < MIN_REVIEW_CHARS) return skip('본문 없음');

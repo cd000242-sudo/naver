@@ -11,7 +11,7 @@ import { createSiteNameResolver } from './collectPhotosSiteName.js';
 
 /**
  * The "관련 사진 찾기" image engine: instead of drawing an image it collects a real news/article photo per heading
- * with the same free collector the daily post uses (no paid vision, photos re-encoded as JPEG). A heading with no
+ * with the same collector the daily post uses (paid checks require a confirmed retry). A heading with no
  * suitable photo stays empty — no other engine is asked (no silent fallback) — and the log says how many were left.
  * News, official and other public web pages count; blog, cafe, community, SNS and shop pages and overseas image search do not.
  * [2026-11-29] Scenes captured from broadcasters' own YouTube clips (youtube-scene) count as official.
@@ -29,7 +29,7 @@ export const COLLECT_PHOTOS_SCOPE: IssueHarnessScope = { allowedSources: COLLECT
 
 export interface CollectPhotosRuntime {
   loadConsent(): Promise<unknown>;
-  buildDeps(context: { title: string; postId?: string; log: (message: string) => void; signal: AbortSignal; photoCheckMode?: PhotoCheckMode }): DailyCollectDeps;
+  buildDeps(context: { title: string; postId?: string; log: (message: string) => void; signal: AbortSignal; photoCheckMode?: PhotoCheckMode; paidClaudePhotoRetry?: boolean }): DailyCollectDeps;
   collect(input: DailyCollectInput, deps: DailyCollectDeps): Promise<DailyCollectedImage[]>;
   readPreview(filePath: string): Promise<string>;
   log(message: string): void;
@@ -97,6 +97,7 @@ export async function generateCollectedPhotos(
     // [2026-11-15] Only a mode the owner picked is passed on; without one the deps behave exactly as before.
     const deps = runtime.buildDeps({
       title, postId: options.postId, log: runtime.log, signal: abort.signal,
+      ...(options.photoCheckMode === 'api-claude' && options.paidClaudePhotoRetry === true ? { paidClaudePhotoRetry: true } : {}),
       ...(isPhotoCheckMode(options.photoCheckMode) ? { photoCheckMode: options.photoCheckMode } : {}),
     });
     let photos: DailyCollectedImage[];

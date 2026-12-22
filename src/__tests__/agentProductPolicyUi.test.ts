@@ -104,6 +104,8 @@ describe('agent product-policy UI selection', () => {
   it.each([
     ['agent-claude', '', false, 'agent-claude', 'agent-claude'],
     ['agent-codex', '', true, 'agent-codex', 'agent-codex'],
+    ['claude-opus-5-5', 'key', false, 'claude-opus-5-5', 'claude'],
+    ['claude-opus-5-6', 'key', false, 'claude-opus-5-6', 'claude'],
     ['claude-sonnet', 'key', true, 'claude-sonnet', 'claude'],
     ['openai-gpt41', '', true, 'openai-gpt41', 'openai'],
     ['perplexity-sonar', '', true, 'perplexity-sonar', 'perplexity'],

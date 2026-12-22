@@ -27,21 +27,24 @@ import { createInstagramLoginRecovery } from '../../social/instagram/instagramLo
  * The search-plan text engine and the image check the collector uses — both on the engine the owner chose.
  * Paid (API key) vision runs only when this run asked for it; subscription routes cost nothing and stay on.
  */
-export function resolveIssueCollectRoutes(config: Awaited<ReturnType<typeof loadConfig>>, paidVisionCheck: boolean, photoCheckMode?: PhotoCheckMode): {
+export function resolveIssueCollectRoutes(config: Awaited<ReturnType<typeof loadConfig>>, paidVisionCheck: boolean, photoCheckMode?: PhotoCheckMode, paidClaudePhotoRetry = false): {
   planCaller?: IssuePlanCaller; planEngineLabel?: string; visionRoute: IssueVisionRoute | null; paidVisionDeclined: boolean;
 } {
   // [2026-11-15] When the owner re-runs with the other subscription, the search plan goes with it: left on the
   //   engine that just hit its limit it would fail and drop to the rough heuristic queries.
-  const generator = photoCheckMode === 'agent-claude' || photoCheckMode === 'agent-codex'
+  const resolved = resolveVisionRouteForMode(photoCheckMode, config);
+  const useClaudeRetry = paidClaudePhotoRetry === true && paidVisionCheck === true && photoCheckMode === 'api-claude';
+  const generator = useClaudeRetry ? 'claude' : photoCheckMode === 'agent-claude' || photoCheckMode === 'agent-codex'
     ? photoCheckMode
     : resolveIssueTextGenerator(config);
-  const textRoute = generator ? resolveSelectedEngineRoute(generator, config as unknown as Record<string, unknown>) : null;
+  const planConfig = useClaudeRetry ? { ...config, claudeApiKey: resolved?.apiKey } : config;
+  const allowPlan = photoCheckMode !== 'caption' || generator.startsWith('agent-');
+  const textRoute = allowPlan && generator ? resolveSelectedEngineRoute(generator, planConfig as unknown as Record<string, unknown>) : null;
   // 구독 CLI는 API 호출보다 훨씬 느리다 — 기다릴 수 있다고 알려 준다.
   const planCaller: IssuePlanCaller | undefined = textRoute
     ? (prompt: string) => textRoute.callModel(prompt, { maxTokens: 4096, timeoutMs: textRoute.subscription ? 300_000 : undefined })
     : undefined;
   // [2026-11-15] A re-run may carry the check way the owner picked; without it this is the text engine's route, as before.
-  const resolved = resolveVisionRouteForMode(photoCheckMode, config);
   const paidVisionDeclined = Boolean(resolved && !resolved.free && !paidVisionCheck);
   return { planCaller, planEngineLabel: textRoute?.engine, visionRoute: paidVisionDeclined ? null : resolved, paidVisionDeclined };
 }
@@ -87,7 +90,7 @@ export function registerIssueCollectHandlers(): void {
          * 유료(API 키) 비전 검사는 사용자가 이번 수집에서 켰을 때만 돈다. 구독(에이전트) 경로는 과금 0이라
          * 그대로. 안 켰으면 무료 캡션 판정 — 워터마크·구도는 못 보지만 한 푼도 들지 않는다.
          */
-        ({ planCaller, planEngineLabel, visionRoute, paidVisionDeclined } = resolveIssueCollectRoutes(config, v.value.paidVisionCheck === true, v.value.photoCheckMode));
+        ({ planCaller, planEngineLabel, visionRoute, paidVisionDeclined } = resolveIssueCollectRoutes(config, v.value.paidVisionCheck === true, v.value.photoCheckMode, v.value.paidClaudePhotoRetry));
       } catch (e) {
         console.error('[Main] issue:collectImages - 설정 동기화 실패:', e);
       }

@@ -12,7 +12,9 @@ function deferred<T>() {
   return { promise, resolve };
 }
 function setup(model = 'agent-claude', failInitialRead = false) {
-  document.body.innerHTML = `<section id="quick"></section><input id="unified-generator"><span id="nav-text-engine-status"></span>
+  document.body.innerHTML = `<section id="quick"></section><button id="settings-button-fixed"></button>
+    <input type="radio" name="primaryGeminiTextModel" value="claude-opus">
+    <input type="radio" name="primaryGeminiTextModel" value="claude-sonnet"><input id="unified-generator"><span id="nav-text-engine-status"></span>
     <input type="radio" name="primaryGeminiTextModel" value="agent-claude" checked>
     <input type="radio" name="primaryGeminiTextModel" value="agent-codex">
     <input type="radio" name="primaryGeminiTextModel" value="muse-web">
@@ -33,6 +35,47 @@ function setup(model = 'agent-claude', failInitialRead = false) {
 }
 
 describe('main quick agent selection', () => {
+  it('selects metered Opus with only the two engine fields and no Claude Code login', async () => {
+    const c = setup('agent-codex');
+    c.api.getConfig.mockImplementation(async () => ({
+      primaryGeminiTextModel: c.api.saveConfig.mock.calls.length ? 'claude-opus' : 'agent-codex',
+      defaultAiProvider: c.api.saveConfig.mock.calls.length ? 'claude' : 'agent-codex', claudeApiKey: 'private-api-material',
+    }));
+    await c.view.refresh();
+    expect(c.button('claude-api').textContent).toContain('종량제');
+    expect(c.button('claude-api').textContent).toContain('키 등록');
+    c.api.agentStatus.mockClear();
+    c.button('claude-api').click();
+    await vi.waitFor(() => expect(c.button('claude-api').getAttribute('aria-pressed')).toBe('true'));
+    expect(c.api.saveConfig).toHaveBeenCalledExactlyOnceWith({ primaryGeminiTextModel: 'claude-opus', defaultAiProvider: 'claude' });
+    expect(c.api.agentStatus).not.toHaveBeenCalled();
+    expect((document.getElementById('unified-generator') as HTMLInputElement).value).toBe('claude');
+    expect(document.querySelector<HTMLInputElement>('input[value="claude-opus"]')!.checked).toBe(true);
+    expect(c.root.innerHTML).not.toContain('private-api-material');
+  });
+  it.each(['claude-sonnet', 'claude-opus-5-5', 'claude-opus-5-6'])('preserves saved %s across a subscription round trip', async model => {
+    const c = setup(model);
+    const read = c.api.getConfig.getMockImplementation()!;
+    c.api.getConfig.mockImplementation(async () => ({ ...await read(), claudeApiKey: 'key' }));
+    await c.view.refresh();
+    expect(c.button('claude-api').getAttribute('aria-pressed')).toBe('true');
+    expect(document.querySelector<HTMLInputElement>('input[value="agent-claude"]')!.checked).toBe(false);
+    expect(c.api.saveConfig).not.toHaveBeenCalled();
+    c.button('codex').click();
+    await vi.waitFor(() => expect(c.button('codex').getAttribute('aria-pressed')).toBe('true'));
+    c.button('claude-api').click();
+    await vi.waitFor(() => expect(c.button('claude-api').getAttribute('aria-pressed')).toBe('true'));
+    expect(c.api.saveConfig).toHaveBeenLastCalledWith({ primaryGeminiTextModel: model, defaultAiProvider: 'claude' });
+  });
+  it('keeps the previous selection and links to settings if no usable API key is saved', async () => {
+    const c = setup(); await c.view.refresh();
+    const open = vi.fn(); document.getElementById('settings-button-fixed')!.addEventListener('click', open);
+    expect(c.button('claude-api').textContent).toContain('키 필요');
+    c.button('claude-api').click();
+    await vi.waitFor(() => expect(open).toHaveBeenCalledOnce());
+    expect(c.api.saveConfig).not.toHaveBeenCalled();
+    expect(c.button('claude').getAttribute('aria-pressed')).toBe('true');
+  });
   it('switches from Muse web to the independent CLI writing engine', async () => {
     const c = setup('muse-web');
     await c.view.refresh();

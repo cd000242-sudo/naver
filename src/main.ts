@@ -4147,6 +4147,7 @@ ipcMain.handle(
         imageFallbackPolicy: options.imageFallbackPolicy || 'engine-only',
         // [2026-11-15] 관련 사진 찾기 re-run: only one of the four known check modes passes; anything else means "selected".
         photoCheckMode: normalizePhotoCheckMode(options.photoCheckMode),
+        paidClaudePhotoRetry: options.provider === 'collect-photos' && options.photoCheckMode === 'api-claude' && options.paidClaudePhotoRetry === true,
       };
       // [SPEC-NAVER-IMAGE-2026] A lone thumbnail goes through the director (real photo first; one image by
       //   default, candidates + one judge call only in high-quality mode); everything else passes through.
@@ -7210,7 +7211,7 @@ ipcMain.handle(
         const harmonyApplies = agentHarmonyApplies(String(contentMode || ''), String(provider || ''));
         console.log(harmonyApplies
           ? `[AgentHarmony] 조화 모드 켜짐 — 이번 ${harmonyModeLabel(String(contentMode || ''))} 글은 에이전트가 한 세션 안에서 제목 비교 · 자기점검 · 보완 보고까지 합니다.`
-          : `[AgentHarmony] 조화 모드 설정은 켜져 있지만 이번 글에는 적용하지 않습니다(모드 ${String(contentMode || '-')} · 엔진 ${String(provider || '-')} — 사진 모드를 뺀 글쓰기 모드 + Claude Code/Codex 에서만).`);
+          : `[AgentHarmony] 조화 모드 설정은 켜져 있지만 이번 글에는 적용하지 않습니다(모드 ${String(contentMode || '-')} · 엔진 ${String(provider || '-')} — 사진 모드를 뺀 글쓰기 모드 + Claude Code/Codex/Claude API에서만).`);
       }
       // [2026-11-17] Remember the generator's URL-mode keyword pick from whatever it returned (review may call it more than once).
       let manualAutoKeywordPick: unknown;
@@ -11079,11 +11080,16 @@ ipcMain.handle('vision:infer-and-write', async (_event, payload: {
     //    구독 CLI(agent-codex/agent-claude/agent-gemini)로 분리 라우팅한다.
     let routedProvider: string | undefined;
     let narrativeTextProvider: string | undefined;
+    let narrativeTextModel: string | undefined;
+    let missingClaudeKey = false;
     try {
       const currentConfig = await loadConfig();
       applyConfigToEnv(currentConfig);
       const { routeTextToVision, isAgentTextProvider } = await import('./runtime/modelRegistry.js');
       const textEngine = (currentConfig as any).primaryGeminiTextModel || GEMINI_TEXT_MODELS.FLASH_LITE;
+      narrativeTextModel = textEngine;
+      const currentKey = currentConfig.claudeApiKey?.trim();
+      missingClaudeKey = currentKey != null && (!currentKey || currentKey.startsWith('enc:'));
       if (textEngine === 'muse-code') {
         narrativeTextProvider = 'muse-code';
       } else if (textEngine === 'muse-web') {
@@ -11096,6 +11102,7 @@ ipcMain.handle('vision:infer-and-write', async (_event, payload: {
     } catch (configError) {
       console.warn('[Main] vision:infer-and-write config load skipped:', configError);
     }
+    if (narrativeTextProvider === 'claude' && missingClaudeKey) throw new Error('환경설정에서 Claude API 키를 확인해 주세요.');
     if (narrativeTextProvider === 'muse-code') {
       throw new Error('Muse Code 연동은 사진 분석 모드를 지원하지 않습니다. 일반 글 생성에서 사용해 주세요.');
     }
@@ -11149,6 +11156,7 @@ ipcMain.handle('vision:infer-and-write', async (_event, payload: {
 
     const content = await buildNarrativeContent(plan, {
       provider: textProvider as any,
+      textModel: narrativeTextModel,
       targetChars: normalized.targetChars,
       toneStyle: normalized.toneStyle,
       context: normalized.context,

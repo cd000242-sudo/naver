@@ -122,6 +122,8 @@ export interface GenerateImagesOptions {
    * engine stopped. Absent = follow the text engine (unchanged). Other engines ignore it.
    */
   photoCheckMode?: import('../crawler/issueHarness/photoCheckMode.js').PhotoCheckMode;
+  /** One explicitly confirmed, interactive retry. Never saved in settings. */
+  paidClaudePhotoRetry?: boolean;
   /**
    * [2026-11-11] Codex subscription image only: the user's own reference photos (max 3), each marked person or product.
    * Paths must sit inside an app-managed image folder (same rule as the shopping reference). When present they are the

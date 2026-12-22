@@ -13,7 +13,9 @@
  */
 
 import { VISION_MODELS } from '../../runtime/modelRegistry.js';
+import { trackImageNarrativeUsage } from '../../apiUsageTracker.js';
 import { safeParseJson } from '../../jsonParser.js';
+import { pickClaudeAnswerText } from '../../main/ipc/claudeAnswerText.js';
 import { getSystemPrompt, getUserInstruction } from './inferencePrompts.js';
 import type {
   InferenceContext,
@@ -149,11 +151,17 @@ export async function runClaudeVision(
         },
         { signal: internal.signal },
       );
-      const block = message.content[0];
-      if (!block || block.type !== 'text') {
-        throw new Error('Claude returned no text block');
-      }
-      text = block.text;
+      // Each reply is billable, even if its JSON needs repair. Count the photo only once.
+      trackImageNarrativeUsage('claude', {
+        model: VISION_MODELS.CLAUDE_SONNET,
+        images: attempt === 1 ? 1 : 0,
+        inputTokens: message.usage?.input_tokens,
+        outputTokens: message.usage?.output_tokens,
+        cacheCreationTokens: message.usage?.cache_creation_input_tokens ?? 0,
+        cacheReadTokens: message.usage?.cache_read_input_tokens ?? 0,
+      });
+      text = pickClaudeAnswerText(message);
+      if (!text) throw new Error('Claude returned no text block');
     } finally {
       clearTimeout(timer);
       options.signal?.removeEventListener('abort', onAbort);

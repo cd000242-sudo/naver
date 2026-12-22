@@ -21,7 +21,7 @@ vi.mock('../main/ipc/paraphraseAnalysisHandlers.js', () => ({
 vi.mock('../main/services/issueCollectSources.js', () => ({ buildIssueCollectSources: async () => ({}) }));
 vi.mock('../crawler/issueHarness/harness.js', () => ({ collectIssueImages: mocks.collect }));
 
-const { registerIssueCollectHandlers } = await import('../main/ipc/issueCollectHandlers.js');
+const { registerIssueCollectHandlers, resolveIssueCollectRoutes } = await import('../main/ipc/issueCollectHandlers.js');
 const { VisionEngineUnavailableError, buildVisionEngineUnavailableMessage } = await import('../crawler/issueHarness/visionEngineError.js');
 
 const basePayload = { title: '김연아 은퇴', headings: [{ title: '은퇴 기자회견 그 후' }] };
@@ -52,6 +52,11 @@ describe('issue:collectImages — photoCheckMode', () => {
   it('다른 구독을 고르면 검색어 플랜도 그 구독으로 간다', async () => {
     await invoke({ photoCheckMode: 'agent-codex' });
     expect(mocks.planGenerators.at(-1)).toBe('agent-codex');
+  });
+
+  it('무료 판정은 Claude API 검색 계획을 호출하지 않는다', () => {
+    resolveIssueCollectRoutes({ primaryGeminiTextModel: 'claude-opus' } as any, false, 'caption');
+    expect(mocks.planGenerators).toEqual([]);
   });
 
   it('값이 없거나 무료 판정이면 검색어 플랜은 글 엔진 그대로다', async () => {
@@ -101,6 +106,18 @@ describe('issue:collectImages — 유료 AI 검사를 고른 경우', () => {
     expect(visionRoute?.vendor).toBe('openai');
     expect(mocks.planGenerators.at(-1)).toBe('agent-claude');
     expect(logged()).toContain('API 비용이 발생합니다');
+  });
+
+  it('명시적으로 동의한 Claude API 재시도에서만 사진 검사와 검색어 플랜을 함께 전환한다', async () => {
+    vi.stubEnv('ANTHROPIC_API_KEY', 'fake');
+    await invoke({ photoCheckMode: 'api-claude', paidVisionCheck: true });
+    expect(mocks.planGenerators.at(-1)).toBe('agent-claude');
+    await invoke({ photoCheckMode: 'api-claude', paidVisionCheck: true, paidClaudePhotoRetry: true });
+    expect(mocks.planGenerators.at(-1)).toBe('claude');
+    expect(mocks.collect.mock.calls.at(-1)?.[1].visionRoute.vendor).toBe('claude');
+    await invoke({ photoCheckMode: 'api-claude', paidClaudePhotoRetry: true });
+    expect(mocks.planGenerators.at(-1)).toBe('agent-claude');
+    expect(mocks.collect.mock.calls.at(-1)?.[1].visionRoute).toBeNull();
   });
 
   it('유료 동의 없이 값만 오면 유료 검사를 돌리지 않는다', async () => {

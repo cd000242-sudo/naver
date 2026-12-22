@@ -121,6 +121,7 @@ export async function runIssueEndgameCollect(
         });
     } catch { /* progress UI is optional */ }
 
+    let activeVisionMode = visionChoice.mode;
     let result: any;
     try {
         const issueCollectPayload = {
@@ -136,10 +137,14 @@ export async function runIssueEndgameCollect(
         if (draftChanged()) return stopForDraftChange();
         result = await photoCheckRetryLoop(
             result,
-            // The re-run offers subscriptions and the free check only: the paid consent of the first pick must not ride along.
+            // Rebuild consent on every attempt. Only the paid Claude button asks for a new, single-run approval.
             async (mode) => {
                 if (draftChanged()) return undefined;
-                const next = await (window as any).api.collectIssueImages({ ...issueCollectPayload, paidVisionCheck: false, photoCheckMode: mode });
+                activeVisionMode = mode;
+                const next = await (window as any).api.collectIssueImages({
+                    ...issueCollectPayload, photoCheckMode: mode,
+                    paidVisionCheck: mode === 'api-claude', paidClaudePhotoRetry: mode === 'api-claude',
+                });
                 return draftChanged() ? undefined : next;
             },
             appendLogFn,
@@ -181,7 +186,7 @@ export async function runIssueEndgameCollect(
         appendLogFn(`👁️ Vision 게이트${engine}: ${stats.visionInspected ?? 0}장 검사, 지각 중복 ${stats.perceptualDuplicates ?? 0}장 통합`);
     } else {
         const wmSkipped = Number(stats.watermarkRejected) || 0;
-        const lead = visionChoice.mode === 'caption' ? '🆓 무료 판정으로 진행했습니다' : '⚠️ 고른 AI 엔진으로 이미지 검사를 할 수 없어 캡션 텍스트로 관련성을 판정했습니다(무료)';
+        const lead = activeVisionMode === 'caption' ? '🆓 무료 판정으로 진행했습니다' : '⚠️ 고른 AI 엔진으로 이미지 검사를 할 수 없어 캡션 텍스트로 관련성을 판정했습니다(무료)';
         appendLogFn(`${lead} — 워터마크·로고는 무료 픽셀 검사로 걸렀지만(의심 ${wmSkipped}장 제외) 옅은 워터마크는 놓칠 수 있고 구도는 미검사입니다.`);
     }
 

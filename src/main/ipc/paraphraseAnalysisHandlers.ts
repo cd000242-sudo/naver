@@ -5,6 +5,7 @@
 // 분석은 보조 단계이고, 페러프레이징은 재료 없이도 계속 가야 한다.
 
 import { ipcMain } from 'electron';
+import { trackApiUsage } from '../../apiUsageTracker.js';
 import {
   PARAPHRASE_ANALYSIS_SCHEMA,
   analyzeParaphraseSource,
@@ -121,6 +122,16 @@ async function callClaude(prompt: string, apiKey: string, options?: AnalysisCall
   // [2026-11-27] Every text block, wherever it sits (the first block is not always text). An empty answer is logged
   //   with the block types so the next empty reply names its cause.
   const data = (await response.json()) as unknown;
+  // A successful Messages response is billed even if it contains no visible text.
+  const usage = (data as { usage?: Record<string, unknown> } | null)?.usage;
+  const count = (value: unknown) => typeof value === 'number' && Number.isSafeInteger(value) && value > 0 ? value : 0;
+  trackApiUsage('claude', {
+    model,
+    inputTokens: count(usage?.input_tokens),
+    outputTokens: count(usage?.output_tokens),
+    cacheCreationTokens: count(usage?.cache_creation_input_tokens),
+    cacheReadTokens: count(usage?.cache_read_input_tokens),
+  });
   const text = pickClaudeAnswerText(data);
   if (!text) console.warn(`[SideTask] Claude 응답에 글자가 없습니다 (${describeClaudeReplyShape(data)})`);
   return text;

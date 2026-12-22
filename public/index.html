@@ -6042,14 +6042,18 @@
                                     <!-- [2026-11-04] 에이전트 글 검수 방식 — 조화 모드(기본) / 기존 검수 방식. 저장값 agentHarmonyMode (agentHarmonyChoice.ts) -->
                                     <div id="agent-harmony-choice" style="margin: 0.2rem 0 0.75rem 0; padding: 0.75rem 0.9rem; border: 1px solid var(--nv-line); border-radius: 8px; background: var(--nv-sunken);">
                                         <div style="font-size: 0.85rem; font-weight: 800; color: var(--nv-ink); margin-bottom: 0.2rem;">🤝 에이전트 글 검수 방식</div>
-                                        <div style="font-size: 0.76rem; color: var(--nv-ink-3); margin-bottom: 0.55rem; line-height: 1.45;">Claude Code · Codex 에이전트로 글을 만들 때 적용됩니다(사진으로 글쓰기 · 매일 자동 발행은 제외).</div>
+                                        <div style="font-size: 0.76rem; color: var(--nv-ink-3); margin-bottom: 0.55rem; line-height: 1.45;">Claude Code · Codex · Claude API로 글을 만들 때 적용됩니다. 사진 글쓰기와 매일 자동 발행은 제외됩니다. Claude API는 입력과 출력 분량에 따라 요금이 부과됩니다.</div>
                                         <label style="display: flex; gap: 0.55rem; align-items: flex-start; cursor: pointer; margin-bottom: 0.45rem;">
                                             <input type="radio" name="agentHarmonyChoice" value="harmony" checked style="margin-top: 3px; cursor: pointer;">
-                                            <span style="line-height: 1.45;"><b style="font-size: 0.84rem; color: var(--nv-ink);">⚡ 조화 모드 (기본 · 빠름)</b><br><span style="font-size: 0.76rem; color: var(--nv-ink-3);">에이전트가 글을 쓰면서 제목 후보 비교 · 앱 기준 자기 점검까지 한 번에 하고, 마지막에 독립 검수를 한 번 받습니다.</span></span>
+                                            <span style="line-height: 1.45;"><b style="font-size: 0.84rem; color: var(--nv-ink);">⚡ 조화 모드 (기본 · 빠름)</b><br><span style="font-size: 0.76rem; color: var(--nv-ink-3);">글을 쓰면서 제목 후보를 비교하고 본문에 근거가 있는지 함께 점검합니다.</span></span>
                                         </label>
                                         <label style="display: flex; gap: 0.55rem; align-items: flex-start; cursor: pointer;">
                                             <input type="radio" name="agentHarmonyChoice" value="classic" style="margin-top: 3px; cursor: pointer;">
                                             <span style="line-height: 1.45;"><b style="font-size: 0.84rem; color: var(--nv-ink);">🔍 기존 검수 방식 (느림)</b><br><span style="font-size: 0.76rem; color: var(--nv-ink-3);">글을 쓴 뒤 제목 후보 캐기 · 토너먼트 · 비평을 따로 돌리고, 다른 제목이 이기면 글 전체를 다시 씁니다(홈판 글).</span></span>
+                                        </label>
+                                        <label style="display: flex; gap: 0.55rem; align-items: flex-start; margin-top: 0.65rem; cursor: pointer;">
+                                            <input type="checkbox" id="claude-api-seo-review" style="margin-top: 3px;">
+                                            <span style="font-size: 0.84rem; color: var(--nv-ink); line-height: 1.5;"><b>Claude API로 SEO 추가 검수</b><br><span style="font-size: 0.76rem; color: var(--nv-ink-3);">지원하는 글의 초안을 한 번 더 검토합니다. 글마다 별도 API 요금이 발생합니다.</span></span>
                                         </label>
                                     </div>
 

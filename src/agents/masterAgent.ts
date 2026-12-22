@@ -171,10 +171,10 @@ export class MasterAgent {
         // fallthrough to GENERAL if no action matched
       }
 
-      // 🤖 일반 질문 → Gemini 처리
+      // 🤖 일반 질문 → 선택한 엔진으로 처리
       case 'GENERAL':
       default: {
-        console.log(`[MasterAgent] Gemini로 스마트 응답 생성`);
+        console.log(`[MasterAgent] 선택 엔진으로 스마트 응답 생성`);
         const mode = isAppScopeMessage(message) ? 'app' : 'general';
         return await this.processWithGemini(message, mode);
       }
@@ -327,18 +327,17 @@ export class MasterAgent {
       );
 
       if (!result.success || result.keywords.length === 0) {
-        // 🔥 폴백: Gemini API로 트렌드 키워드 생성
-        console.log('[MasterAgent] 크롤링 실패 → Gemini API 폴백 시도');
+        // Offer clearly marked AI suggestions on the selected engine when live collection fails.
         try {
-          const config = await loadConfig();
-          if (config.geminiApiKey) {
-            const geminiResult = await this.getTrendKeywordsFromGemini(category, config.geminiApiKey);
-            if (geminiResult.success && geminiResult.keywords.length > 0) {
+          const engine = await resolveAnswerEngine();
+          if (engine.kind !== 'none') {
+            const suggestions = await this.suggestTrendKeywords(category, engine);
+            if (suggestions.success && suggestions.keywords.length > 0) {
               let response = `## 🔥 AI 추천 트렌드 키워드\n\n`;
               response += `_${category ? category + ' 카테고리' : '전체'} 기준 | ${new Date().toLocaleString('ko-KR')}_\n`;
               response += `_AI 분석 기반 추천 (실시간 크롤링 일시 불가)_\n\n`;
 
-              geminiResult.keywords.slice(0, 10).forEach((k, i) => {
+              suggestions.keywords.slice(0, 10).forEach((k, i) => {
                 response += `${i + 1}. 🔥 **${k.keyword}**\n`;
                 if (k.reason) response += `   └ ${k.reason}\n`;
               });
@@ -353,12 +352,12 @@ export class MasterAgent {
                   { id: 'refresh', label: '🔄 다시 시도', action: 'refreshTrend' },
                   { id: 'leword', label: '🔍 LEWORD로 분석', action: 'openLeword', primary: true }
                 ],
-                metadata: { processingTime: 0, agentChain: ['master', 'trend', 'gemini-fallback'] }
+                metadata: { processingTime: 0, agentChain: ['master', 'trend', engine.kind] }
               };
             }
           }
         } catch (e) {
-          console.warn('[MasterAgent] Gemini 폴백도 실패:', e);
+          console.warn('[MasterAgent] 키워드 추천 실패:', e);
         }
 
         return {
@@ -702,9 +701,20 @@ export class MasterAgent {
     };
   }
 
-  // Gemini로 스마트 응답 생성
+  private claudeAnswerError(response: string): AgentResult {
+    return {
+      success: false, response,
+      actions: [{ id: 'settings', label: '⚙️ 환경설정', action: 'openSettings', primary: true }],
+      metadata: { processingTime: 0, agentChain: ['master', 'claude-api'] },
+    };
+  }
+
   private async processWithGemini(message: string, mode: 'app' | 'general' = 'app'): Promise<AgentResult> {
-    if (!this.geminiModel || !this.genAI) {
+    const engine = await resolveAnswerEngine();
+    if (engine.kind === 'claude-api' && !engine.ask) {
+      return this.claudeAnswerError('환경설정에서 Claude API 키를 확인해 주세요.');
+    }
+    if (engine.kind === 'none' || (engine.kind === 'gemini-api' && (!this.geminiModel || !this.genAI))) {
       return {
         success: true,
         response: `죄송해요, AI 연결이 안 됐어요. 환경설정에서 Gemini API 키를 확인해주세요!`,
@@ -753,19 +763,23 @@ export class MasterAgent {
       ];
 
       // [2026-08-18] 사용자가 고른 엔진으로 답한다 — 구독(에이전트 모드)이면 추가 요금 0원.
-      const engine = await resolveAnswerEngine();
       let response = '';
+      if (engine.kind === 'claude-api') {
+        const answer = await engine.ask?.(parts.map(p => p.text).join('\n\n'));
+        if (!answer) return this.claudeAnswerError('Claude API 응답을 받지 못했습니다. 키와 사용 한도를 확인해 주세요.');
+        response = answer;
+      }
       if (engine.kind === 'agent-claude' || engine.kind === 'agent-codex' || engine.kind === 'agent-gemini') {
         const agentAnswer = await answerWithAgentCli(engine.kind, parts.map((p) => p.text).join('\n\n'));
         if (agentAnswer) {
           console.log(`[MasterAgent] 💬 답변 엔진: ${engine.label} (추가 요금 없음)`);
           response = agentAnswer;
         } else {
-          console.warn(`[MasterAgent] ${engine.label} 답변 실패 — Gemini 키가 있으면 그쪽으로 처리`);
+          return { success: false, response: `${engine.label} 연결과 사용 한도를 확인해 주세요.`, metadata: { processingTime: 0, agentChain: ['master', engine.kind] } };
         }
       }
 
-      if (!response) {
+      if (engine.kind === 'gemini-api') {
         const result = await this.generateWithModelFallback([GEMINI_TEXT_MODELS.FLASH], parts);
         response = result.response.text();
       }
@@ -781,11 +795,12 @@ export class MasterAgent {
         response: response || '죄송해요, 다시 한번 말씀해주세요!',
         actions: actions.length > 0 ? actions : undefined,
         suggestFollowUp: followUps.length > 0 ? followUps : undefined,
-        metadata: { processingTime: 0, agentChain: ['master', 'gemini'], model: this.geminiModelName }
+        metadata: { processingTime: 0, agentChain: ['master', engine.kind], model: engine.model ?? (engine.kind.startsWith('agent-') ? engine.label : this.geminiModelName) }
       };
 
     } catch (error) {
-      console.error('[MasterAgent] Gemini 오류:', error);
+      if (engine.kind === 'claude-api') return this.claudeAnswerError('Claude API 답변을 준비하지 못했습니다. 다시 시도해 주세요.');
+      console.error('[MasterAgent] 답변 오류:', error);
       return {
         success: true,
         response: `요청 처리 중 오류가 발생했습니다. 다시 시도해주세요.`,
@@ -1477,6 +1492,7 @@ ${historyText ? `\n### 최근 대화\n${historyText}\n` : ''}
 ${message}`;
 
     const engine = await resolveAnswerEngine();
+    if (engine.kind === 'claude-api') return engine.ask ? engine.ask(prompt) : null;
     if (engine.kind === 'agent-claude' || engine.kind === 'agent-codex' || engine.kind === 'agent-gemini') {
       const answer = await answerWithAgentCli(engine.kind, prompt);
       if (answer) {
@@ -1520,15 +1536,11 @@ ${message}`;
     };
   }
 
-  // 🔥 Gemini API로 트렌드 키워드 추천 (폴백용)
-  private async getTrendKeywordsFromGemini(
+  private async suggestTrendKeywords(
     category: string | undefined,
-    apiKey: string
+    engine: Awaited<ReturnType<typeof resolveAnswerEngine>>
   ): Promise<{ success: boolean; keywords: { keyword: string; reason?: string }[] }> {
     try {
-      const genAI = new GoogleGenerativeAI(apiKey);
-      const model = genAI.getGenerativeModel({ model: GEMINI_TEXT_MODELS.FLASH });
-
       const now = new Date();
       const dateStr = `${now.getFullYear()}년 ${now.getMonth() + 1}월 ${now.getDate()}일`;
 
@@ -1551,20 +1563,30 @@ ${category ? `카테고리: ${category}` : '전체 카테고리'}에서 지금 �
 
 JSON만 출력하세요. 다른 텍스트 없이 JSON 배열만.`;
 
-      const result = await model.generateContent(prompt);
-      const text = result.response.text().trim();
+      let text: string | null = null;
+      if (engine.kind === 'claude-api') {
+        text = await engine.ask?.(prompt) ?? null;
+      } else if (engine.kind === 'gemini-api') {
+        const apiKey = (await loadConfig()).geminiApiKey;
+        if (!apiKey) return { success: false, keywords: [] };
+        const model = new GoogleGenerativeAI(apiKey).getGenerativeModel({ model: GEMINI_TEXT_MODELS.FLASH });
+        text = (await model.generateContent(prompt)).response.text().trim();
+      } else {
+        text = await answerWithAgentCli(engine.kind, prompt);
+      }
+      if (!text) return { success: false, keywords: [] };
 
       // JSON 파싱
       const jsonMatch = text.match(/\[[\s\S]*\]/);
       if (jsonMatch) {
         const keywords = JSON.parse(jsonMatch[0]);
-        console.log(`[MasterAgent] Gemini 트렌드 키워드 ${keywords.length}개 생성`);
+        console.log(`[MasterAgent] AI 트렌드 키워드 ${keywords.length}개 생성`);
         return { success: true, keywords };
       }
 
       return { success: false, keywords: [] };
     } catch (error) {
-      console.error('[MasterAgent] Gemini 트렌드 키워드 생성 실패:', error);
+      console.error('[MasterAgent] AI 트렌드 키워드 생성 실패:', error);
       return { success: false, keywords: [] };
     }
   }

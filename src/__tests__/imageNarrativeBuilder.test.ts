@@ -166,6 +166,47 @@ describe('buildNarrativeContent — provider dispatch', () => {
     delete process.env['ANTHROPIC_API_KEY'];
   });
 
+  it.each([
+    ['claude-opus', 'claude-opus-5-6'],
+    ['claude-opus-5-5', 'claude-opus-5-5'],
+    ['claude-haiku', 'claude-haiku-5-5'],
+    [undefined, 'claude-sonnet-5-5'],
+  ])('uses the app key and the selected Claude writer %s after a thinking block', async (textModel, model) => {
+    vi.stubEnv('ANTHROPIC_API_KEY', '');
+    vi.stubEnv('CLAUDE_API_KEY', ' app-key ');
+    const create = vi.fn().mockResolvedValue({
+      content: [
+        { type: 'thinking', thinking: 'internal' },
+        { type: 'text', text: MOCK_AI_RESPONSE.slice(0, 40) },
+        { type: 'text', text: MOCK_AI_RESPONSE.slice(40) },
+      ],
+      usage: { input_tokens: 130, output_tokens: 86 },
+    });
+    const trackApiUsage = vi.fn();
+    vi.doMock('../apiUsageTracker', () => ({ trackApiUsage }));
+    vi.doMock('@anthropic-ai/sdk', () => ({
+      default: class {
+        messages = { create };
+        constructor(options: { apiKey: string }) { expect(options.apiKey).toBe('app-key'); }
+      },
+    }));
+    try {
+      const { buildNarrativeContent } = await import('../imageNarrative/narrativeBuilder/builder');
+      const content = await buildNarrativeContent(makePlan(), { provider: 'claude', textModel });
+      expect(content.selectedTitle).toContain('홍대');
+      expect(create).toHaveBeenCalledOnce();
+      expect(create.mock.calls[0][0]).toMatchObject({
+        model,
+        messages: [{ role: 'user', content: expect.stringContaining('사진 기반') }],
+      });
+      expect(trackApiUsage).toHaveBeenCalledWith('claude', expect.objectContaining({ model, inputTokens: 130, outputTokens: 86 }));
+    } finally {
+      vi.unstubAllEnvs();
+      vi.doUnmock('@anthropic-ai/sdk');
+      vi.doUnmock('../apiUsageTracker');
+    }
+  });
+
   it('calls Gemini provider when provider is gemini', async () => {
     const mockGenerateContent = vi.fn().mockResolvedValue({
       response: { text: () => MOCK_AI_RESPONSE },

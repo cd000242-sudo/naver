@@ -1440,6 +1440,7 @@ export async function initPriceInfoModal(): Promise<void> {
         const agentClaudeModelValue = agentModelValue('agent-claude-model');
         const agentGeminiModelValue = agentModelValue('agent-gemini-model');
         const agentHarmonyModeValue = agentHarmonyChoiceValue();
+        const claudeReview = document.querySelector<HTMLInputElement>('#claude-api-seo-review');
         const naverAdApiKeyValue = readSecretInputValue('naver-ad-api-key', currentConfig?.naverAdApiKey);
         const naverAdSecretKeyValue = readSecretInputValue('naver-ad-secret-key', currentConfig?.naverAdSecretKey);
         // [2026-08-06] 업데이트로 라디오 목록이 바뀌어 저장된 모델이 어느 라디오와도
@@ -1533,6 +1534,7 @@ export async function initPriceInfoModal(): Promise<void> {
           ...(agentClaudeModelValue ? { agentClaudeModel: agentClaudeModelValue } : {}),
           ...(agentGeminiModelValue ? { agentGeminiModel: agentGeminiModelValue } : {}),
           // [2026-11-04] 에이전트 글 검수 방식: true 조화 모드 / false 기존 검수 방식. 칸이 없으면 싣지 않는다.
+          ...(claudeReview ? { claudeApiReviewConsent: claudeReview.checked } : {}),
           ...(agentHarmonyModeValue !== undefined ? { agentHarmonyMode: agentHarmonyModeValue } : {}),
           ...(naverHubClientSecretValue ? { naverHubClientSecret: naverHubClientSecretValue } : {}),
         };

@@ -84,6 +84,7 @@ describe('reason line and labels', () => {
   it('log labels for the three ways to go on', () => {
     expect(photoCheckModeLabel('agent-codex')).toBe('Codex 구독');
     expect(photoCheckModeLabel('agent-claude')).toBe('Claude 구독');
+    expect(photoCheckModeLabel('api-claude')).toBe('Claude API (유료)');
     expect(photoCheckModeLabel('caption')).toBe('무료 판정');
   });
 });
@@ -112,6 +113,37 @@ describe('askPhotoCheckChoice window', () => {
     byText('Codex 구독으로 이어서').click();
     await expect(pending).resolves.toBe('agent-codex');
     expect(document.querySelector('.nv-scrim')).toBeNull();
+  });
+
+  it('only offers a paid Claude retry for a usable key and explicit consent', async () => {
+    connect(async () => ({ success: true, status: { available: false } }));
+    (window as any).api.getConfig = async () => ({ claudeApiKey: 'fake-key-private' });
+    const confirm = vi.fn().mockReturnValueOnce(false).mockReturnValueOnce(true);
+    window.confirm = confirm;
+    const pending = askPhotoCheckChoice(failure, []);
+    await flush();
+    const paid = byText('Claude API (유료)');
+    expect(paid).toBeDefined();
+    expect(paid.className).not.toContain('nv-btn--primary');
+    expect(document.body.textContent).not.toContain('fake-key-private');
+    paid.click();
+    expect(confirm).toHaveBeenCalledWith(expect.stringContaining('사용량'));
+    expect(byText('Claude API (유료)')).toBeDefined();
+    paid.click();
+    await expect(pending).resolves.toBe('api-claude');
+    delete (window as any).confirm;
+  });
+
+  it('never offers a failed or encrypted Claude API key again', async () => {
+    connect(async () => ({ success: true, status: { available: true } }));
+    for (const [key, vendor, tried] of [['enc:value', 'agent-claude', []], ['fake', 'claude', []], ['fake', 'agent-codex', ['api-claude']]] as const) {
+      (window as any).api.getConfig = async () => ({ claudeApiKey: key });
+      const pending = askPhotoCheckChoice({ ...failure, vendor }, tried);
+      await flush();
+      expect(byText('Claude API')).toBeUndefined();
+      byText('무료 판정').click();
+      await expect(pending).resolves.toBe('caption');
+    }
   });
 
   it('a disabled option does not resolve', async () => {

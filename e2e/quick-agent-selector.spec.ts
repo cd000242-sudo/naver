@@ -60,6 +60,11 @@ test('header controls remain reachable in cream, dark and narrow layouts', async
     const root = await page.locator('#quick-agent-selector').boundingBox();
     const badge = await page.locator('#left-status-badges').boundingBox();
     expect(root!.y).toBeGreaterThanOrEqual(badge!.y + badge!.height);
+    const apiControl = page.locator('[data-quick-agent="claude-api"]');
+    await expect(apiControl).toBeVisible();
+    await expect(apiControl).toContainText('종량제');
+    const apiBounds = await apiControl.boundingBox();
+    expect(apiBounds!.x + apiBounds!.width).toBeLessThanOrEqual(width);
     for (const provider of ['claude', 'codex', 'gemini', 'muse', 'muse-code']) {
       const control = page.locator(`[data-quick-agent="${provider}"]`);
       const bounds = await control.boundingBox();

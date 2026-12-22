@@ -59,14 +59,15 @@ function hostOf(url: string | undefined): string {
 }
 
 /**
- * The app's real collector, downloader and image store. Paid vision is never switched on here: an unattended
- * run cannot ask, and collecting must not cost the owner money. Photos are re-encoded as JPEG because the
+ * The app's real collector, downloader and image store. Unattended runs never opt in to paid vision.
+ * Only a confirmed interactive Claude retry can enable it. Photos are re-encoded as JPEG because the
  * Naver editor rejects some formats the web serves (.avif was refused in the 10-24 diagnostic report).
  */
 export function createDailyCollectDeps(context: {
   title: string; postId?: string; log?: (message: string) => void; signal?: AbortSignal; scope?: IssueHarnessScope;
   /** [2026-11-15] Set only by a re-run the owner chose ("관련 사진 찾기"); the daily post never sets it. */
   photoCheckMode?: PhotoCheckMode;
+  paidClaudePhotoRetry?: boolean;
 }): DailyCollectDeps {
   return {
     log: context.log, signal: context.signal,
@@ -76,7 +77,10 @@ export function createDailyCollectDeps(context: {
       const { collectIssueImages } = await import('../../crawler/issueHarness/harness.js');
       const config = await loadConfig();
       applyConfigToEnv(config);
-      const { planCaller, planEngineLabel, visionRoute } = resolveIssueCollectRoutes(config, false, context.photoCheckMode);
+      const paidRetry = context.photoCheckMode === 'api-claude' && context.paidClaudePhotoRetry === true;
+      const { planCaller, planEngineLabel, visionRoute } = resolveIssueCollectRoutes(config, paidRetry, context.photoCheckMode, paidRetry);
+      if (paidRetry && visionRoute?.vendor !== 'claude') throw new Error('Claude API 키를 확인한 뒤 다시 수집해 주세요.');
+      if (paidRetry) context.log?.('Claude API로 검색어를 선정하고 사진을 검사합니다. 사용량에 따라 요금이 청구됩니다.');
       if (context.photoCheckMode === 'caption') context.log?.('🆓 무료 판정(사진 설명 글 기준)으로 진행합니다 — 워터마크·구도는 확인하지 못해 정확도가 낮습니다.');
       return collectIssueImages(payload, { planCaller, planEngineLabel, visionRoute, log: context.log, ...(context.scope ? { scope: context.scope } : {}),
         youtubeSceneCapture: config.youtubeSceneCapture !== false, instagramPhotoCapture: config.instagramPhotoCapture !== false, signal: context.signal });

@@ -68,6 +68,8 @@ describe('모델 라디오가 낡은 hidden 값을 이긴다', () => {
    * 특정 조합만 막으면 다음 조합에서 같은 사고가 난다.
    */
   it.each([
+    ['claude-opus-5-5', 'gemini', 'claude'],
+    ['claude-opus-5-6', 'agent-codex', 'claude'],
     ['claude-sonnet', 'openai', 'claude'],
     ['gemini-3.5-flash', 'claude', 'gemini'],
     ['perplexity-sonar', 'openai', 'perplexity'],

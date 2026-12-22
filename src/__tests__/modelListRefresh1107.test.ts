@@ -92,6 +92,9 @@ describe('resolveTextModelProfile — new top models', () => {
     expect(resolveTextModelProfile('claude-sonnet')).toMatchObject({ tier: 'balanced', model: 'claude-sonnet-5-5' });
   });
 
+  it.each(['claude-opus-5-6', 'claude-opus-5-5', 'claude-haiku-5-5', 'claude-sonnet-5-5', 'claude-fable-5-1'])('keeps explicit %s vision on Claude', (model) => {
+    expect(routeTextToVision(model)).toMatchObject({ vendor: 'claude', fellBack: false });
+  });
   it('Claude 5.x never gets sampling controls (Opus 5.6 included)', () => {
     expect(supportsClaudeTemperature('claude-opus-5-6')).toBe(false);
     expect(supportsClaudeTemperature('claude-opus-5-5')).toBe(false);

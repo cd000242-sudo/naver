@@ -59,6 +59,7 @@ export function validateIssueCollectPayload(payload: unknown): ValidationResult<
   articleBody?: string;
   /** [2026-09-17] 유료 AI 이미지 검사를 이번 수집에서 켰는가. 기본 false = 무료 캡션 판정. */
   paidVisionCheck?: boolean;
+  paidClaudePhotoRetry?: boolean;
   /** [2026-11-15] How the photos are checked on a re-run the owner chose; 'selected' (default) follows the text engine. */
   photoCheckMode: PhotoCheckMode;
 }> {
@@ -91,6 +92,9 @@ export function validateIssueCollectPayload(payload: unknown): ValidationResult<
   if (p.paidVisionCheck !== undefined && p.paidVisionCheck !== null && typeof p.paidVisionCheck !== 'boolean') {
     return { ok: false, error: 'paidVisionCheck는 boolean이어야 합니다' };
   }
+  if (p.paidClaudePhotoRetry !== undefined && typeof p.paidClaudePhotoRetry !== 'boolean') {
+    return { ok: false, error: 'paidClaudePhotoRetry는 boolean이어야 합니다' };
+  }
   if (p.photoCheckMode !== undefined && p.photoCheckMode !== null && !isPhotoCheckMode(p.photoCheckMode)) {
     return { ok: false, error: 'photoCheckMode는 selected, agent-claude, agent-codex, caption, api-gemini, api-openai, api-claude 중 하나여야 합니다' };
   }
@@ -103,6 +107,7 @@ export function validateIssueCollectPayload(payload: unknown): ValidationResult<
       intro: (p.intro as string | undefined) ?? undefined,
       articleBody: (p.articleBody as string | undefined) ?? undefined,
       paidVisionCheck: p.paidVisionCheck === true,
+      ...(p.photoCheckMode === 'api-claude' && p.paidVisionCheck === true && p.paidClaudePhotoRetry === true ? { paidClaudePhotoRetry: true } : {}),
       photoCheckMode: normalizePhotoCheckMode(p.photoCheckMode),
     },
   };

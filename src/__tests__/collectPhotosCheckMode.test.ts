@@ -40,6 +40,14 @@ describe('generateCollectedPhotos — photoCheckMode', () => {
     }
   });
 
+  it('유료 Claude 재시도는 명시적 동의와 모드가 함께 있어야 한다', async () => {
+    for (const [mode, consent, expected] of [['api-claude', true, true], ['caption', true, false], ['api-claude', 'true', false], ['api-claude', undefined, false]] as const) {
+      const { impl, buildDeps } = fakeRuntime();
+      await generateCollectedPhotos(optionsWith({ photoCheckMode: mode, paidClaudePhotoRetry: consent }), undefined, impl);
+      expect((buildDeps.mock.calls[0][0] as any).paidClaudePhotoRetry === true).toBe(expected);
+    }
+  });
+
   it('값을 안 주면 기존과 같다 (buildDeps 에 photoCheckMode 가 없다)', async () => {
     const { impl, buildDeps } = fakeRuntime();
     await generateCollectedPhotos(optionsWith(), undefined, impl);
@@ -55,6 +63,20 @@ describe('generateCollectedPhotos — photoCheckMode', () => {
 
 describe('createDailyCollectDeps — photoCheckMode', () => {
   const payload = { title: 't', headings: [{ title: 'h' }] };
+
+  it('관련 사진 찾기에서 동의한 Claude 재시도만 유료 경로를 이용한다', async () => {
+    const visionRoute = { vendor: 'claude', free: false };
+    mocks.routes.mockReset().mockReturnValue({ visionRoute });
+    mocks.harness.mockReset().mockResolvedValue({ images: {}, candidates: {} });
+    await createDailyCollectDeps({ title: 't', photoCheckMode: 'api-claude', paidClaudePhotoRetry: true }).collect(payload);
+    expect(mocks.routes).toHaveBeenCalledWith({ marker: 'cfg' }, true, 'api-claude', true);
+    expect(mocks.harness).toHaveBeenCalledWith(payload, expect.objectContaining({ visionRoute }));
+    mocks.routes.mockReturnValue({ visionRoute: null });
+    await expect(createDailyCollectDeps({ title: 't', photoCheckMode: 'api-claude', paidClaudePhotoRetry: true }).collect(payload)).rejects.toThrow('API 키');
+    expect(mocks.harness).toHaveBeenCalledTimes(1);
+    await createDailyCollectDeps({ title: 't', photoCheckMode: 'api-claude' }).collect(payload);
+    expect(mocks.routes.mock.calls.at(-1)?.[1]).toBe(false);
+  });
 
   it('수집기를 부를 때 그 값으로 검사 경로를 정하게 한다', async () => {
     mocks.routes.mockReset().mockReturnValue({ visionRoute: null });

@@ -14,7 +14,9 @@ function agentHarmonyChoiceRadios(): HTMLInputElement[] {
 }
 
 /** Checks the radio for the saved value. Only an explicit false means the classic review; anything else is harmony. */
-export function agentHarmonyChoiceLoad(config: { readonly agentHarmonyMode?: unknown } | null | undefined): void {
+export function agentHarmonyChoiceLoad(config: { readonly agentHarmonyMode?: unknown; readonly claudeApiReviewConsent?: unknown } | null | undefined): void {
+  const review = document.querySelector<HTMLInputElement>('#claude-api-seo-review');
+  if (review) review.checked = config?.claudeApiReviewConsent === true;
   const harmony = config?.agentHarmonyMode !== false;
   for (const radio of agentHarmonyChoiceRadios()) {
     radio.checked = (radio.value === 'harmony') === harmony;

@@ -30,6 +30,11 @@ const SAFE_BARE_VERSION = new RegExp(`^v?${SAFE_SEMVER}$`, 'i');
 
 const DEFAULT_GEMINI_MODEL = 'gemini-3.5-flash-lite';
 
+/** Accept both settings selectors and version-pinned Claude API IDs, never a CLI provider. */
+export function isClaudeApiTextSelector(model: string): boolean {
+  return /^claude-(?:haiku|sonnet|opus|fable)(?:-\d+)*$/.test(model);
+}
+
 function modelToProvider(model: string): SelectableTextProvider {
   if (model === 'muse-web') return model;
   if (model === 'muse-code') return model;
@@ -42,9 +47,7 @@ function modelToProvider(model: string): SelectableTextProvider {
     || model === 'openai-gpt4o-search'
     || model === 'openai-gpt6-astra'
   ) return 'openai';
-  if (model === 'claude-haiku' || model === 'claude-sonnet' || model === 'claude-opus' || model === 'claude-fable') {
-    return 'claude';
-  }
+  if (isClaudeApiTextSelector(model)) return 'claude';
   return 'gemini';
 }
 

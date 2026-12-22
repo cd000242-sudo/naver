@@ -10,6 +10,8 @@ html .quick-agent-options button { display:flex; align-items:center; gap:8px; pa
 .quick-agent-options :where([data-quick-agent]) { --quick-agent-color:#42526b; }
 html .quick-agent-options [data-quick-agent] { flex:1 1 180px; justify-content:flex-start; border-color:color-mix(in srgb,var(--quick-agent-color) 65%,var(--nv-line,#ccc)); border-left:4px solid var(--quick-agent-color); background:color-mix(in srgb,var(--quick-agent-color) 10%,var(--nv-card,var(--bg-secondary))); font-weight:600; }
 .quick-agent-options [data-quick-agent=claude] { --quick-agent-color:#ad4825; }
+.quick-agent-options [data-quick-agent=claude-api] { --quick-agent-color:#854414; }
+html .quick-agent-options [data-quick-agent=claude-api] { flex-basis:222px; flex-wrap:wrap; }
 .quick-agent-options [data-quick-agent=codex] { --quick-agent-color:#087a57; }
 .quick-agent-options [data-quick-agent=gemini] { --quick-agent-color:#3158bd; }
 .quick-agent-options [data-quick-agent=muse] { --quick-agent-color:#7138ad; }

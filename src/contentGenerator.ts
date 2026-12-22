@@ -6376,7 +6376,7 @@ async function generateStructuredContentInternal(
 ): Promise<StructuredContent> {
   const isV3Prompt = promptVariant === 'v3';
   // Side tasks must use the explicit engine override too, before the main draft is submitted.
-  if (isMuseTextProvider(options.provider) && source.generator !== options.provider) {
+  if (options.provider && source.generator !== options.provider) {
     source = { ...source, generator: options.provider };
   }
   // Renderer IPC never exposes the legacy retry mode. Keep the public default
@@ -6435,14 +6435,19 @@ async function generateStructuredContentInternal(
       throw new Error('[image-narrative] imageNarrative.images 배열이 비어 있습니다.');
     }
 
-    // ✅ 에이전트 모드: vision 추론은 vendor로(위), 글 작성만 구독 CLI로 분리.
-    //   글로벌 엔진(primaryGeminiTextModel)이 agent-*면 텍스트 provider로 승격.
-    let narrativeTextProvider: string = imgOpts.provider ?? 'gemini';
-    try {
-      const cfg = await loadConfig();
-      const textEngine = (cfg as any)?.primaryGeminiTextModel;
-      if (isAgentTextProvider(textEngine) || isMuseTextProvider(textEngine)) narrativeTextProvider = textEngine;
-    } catch { /* config 로드 실패 시 vision provider 유지 */ }
+    // A per-request engine must also govern photo analysis and paid side calls.
+    const cfg = await loadConfig();
+    const { applyConfigToEnv } = await import('./configManager.js');
+    applyConfigToEnv(cfg);
+    const textEngine = String(cfg.primaryGeminiTextModel || '');
+    const explicitEngine = options.provider ?? source.generator;
+    const defaultEngine = isAgentTextProvider(textEngine) || isMuseTextProvider(textEngine)
+      ? textEngine : textEngine.startsWith('claude-') ? 'claude' : imgOpts.provider ?? 'gemini';
+    const narrativeTextProvider = explicitEngine || defaultEngine;
+    const narrativeTextModel = narrativeTextProvider === 'claude' && textEngine.startsWith('claude-') ? textEngine : undefined;
+    if (narrativeTextProvider === 'claude' && cfg.claudeApiKey != null && (!cfg.claudeApiKey.trim() || cfg.claudeApiKey.trim().startsWith('enc:'))) {
+      throw new Error('환경설정에서 Claude API 키를 확인해 주세요.');
+    }
     if (narrativeTextProvider === 'muse-code' || options.provider === 'muse-code' || source.generator === 'muse-code') {
       throw new Error('Muse Code는 사진 분석 모드를 지원하지 않습니다. 일반 글 생성에서 사용해 주세요.');
     }
@@ -6460,14 +6465,21 @@ async function generateStructuredContentInternal(
       mimeType: img.mimeType,
     }));
 
-    const plan = await aggregateInferences(imageInputs, {
-      mode: imgOpts.mode ?? 'auto',
-      provider: imgOpts.provider ?? 'gemini',
-      context: imgOpts.context,
-    });
+    const { isAgentCliVisionProvider, aggregateInferencesViaAgentCli } = await import('./imageNarrative/visionInference/agentCliVisionAdapter.js');
+    if (narrativeTextProvider === 'agent-gemini') throw new Error('Antigravity는 사진 인식을 지원하지 않습니다.');
+    if (narrativeTextProvider === 'perplexity') throw new Error('Perplexity는 사진 인식을 지원하지 않습니다.');
+    const visionOptions = { mode: imgOpts.mode ?? 'auto', context: imgOpts.context };
+    const plan = isAgentCliVisionProvider(narrativeTextProvider)
+      ? await aggregateInferencesViaAgentCli(imageInputs, { ...visionOptions, provider: narrativeTextProvider, signal: options.signal })
+      : await aggregateInferences(imageInputs, {
+        ...visionOptions,
+        provider: narrativeTextProvider === 'claude' || narrativeTextProvider === 'openai' || narrativeTextProvider === 'gemini'
+          ? narrativeTextProvider : imgOpts.provider ?? 'gemini',
+      });
 
     const narrativeContent = await buildNarrativeContent(plan, {
       provider: narrativeTextProvider as any,
+      textModel: narrativeTextModel,
       context: imgOpts.context,
       agentProductPolicyContext: options.agentProductPolicyContext,
     });
@@ -7003,7 +7015,7 @@ async function generateStructuredContentInternal(
       // ✅ 다양성 극대화를 위해 temperature 높임 (매번 다른 글 생성)
       // ✅ 모드별 프롬프트 및 온도 설정 가져오기
       const mode = (source.contentMode || 'seo') as PromptMode;
-      // [2026-11-04 Release C1] Observe-mode harmony session: flag + agent-claude/agent-codex + a text mode (photo returns earlier) + legacy prompt only.
+      // [2026-11-04 Release C1] Observe-mode harmony session: flag + Claude API/Claude Code/Codex + a text mode (photo returns earlier) + legacy prompt only.
       const agentHarmonyRequest = resolveAgentHarmonyRequest({ flag: source.agentHarmony, provider: String(provider), isV3Prompt, mode });
       // [2026-11-04 Release C2] Under a live harmony session the outer LLM repairs below are warn-only (one log line each);
       //   fact-type regeneration and the JSON completeness retry never ask this gate. Flag OFF: always false, no extra work.
@@ -7134,16 +7146,20 @@ async function generateStructuredContentInternal(
       console.log(`[ContentGenerator] AI 호출 모드: ${mode}, 온도: ${temperature}`);
 
       // ✅ 3. AI 엔진 호출 (프롬프트/온도 반영)
+      // Keep the unwrapped source for evidence verification. The API gets the same instructions as the CLI.
+      const bodyPrompt = provider === 'claude' && !isV3Prompt
+        ? (await import('./agentCli/agentHarmonyEnvelope.js')).selectAgentTaskPrompt(systemPrompt, { mode, harmony: agentHarmonyRequest })
+        : systemPrompt;
       let rawResponse = '';
       console.log(`[ContentGenerator] 시도 ${attempt + 1}/${MAX_ATTEMPTS + 1}: ${provider} API 호출 중...`);
       // [2026-09-22 audit P0-6] C-final-prompt: what is actually sent (secrets redacted by the store).
       withActiveRun((run) => {
-        const split = splitPromptByMarker(systemPrompt);
+        const split = splitPromptByMarker(bodyPrompt);
         const sourceChars = String(source.rawText || '').length;
-        run.writeFinalPrompt({ system: split.system, user: split.user, full: systemPrompt });
+        run.writeFinalPrompt({ system: split.system, user: split.user, full: bodyPrompt });
         run.updateMeta({
-          inputChars: systemPrompt.length,
-          instructionChars: Math.max(0, systemPrompt.length - sourceChars),
+          inputChars: bodyPrompt.length,
+          instructionChars: Math.max(0, bodyPrompt.length - sourceChars),
           sourceChars,
           extra: { ...(run.meta.extra || {}), attempt: attempt + 1, temperature },
         });
@@ -7189,7 +7205,7 @@ async function generateStructuredContentInternal(
             submissionMode,
           }));
         } else if (provider === 'claude') {
-          rawResponse = await withAbortRace(callClaude(systemPrompt, temperature, adjustedMinChars, signal, {
+          rawResponse = await withAbortRace(callClaude(bodyPrompt, temperature, adjustedMinChars, signal, {
             submissionMode,
           }));
         } else if (provider === 'perplexity') {
@@ -9513,7 +9529,7 @@ async function generateStructuredContentWithRun(
   options: GenerateOptions,
 ): Promise<StructuredContent> {
   source = prepareExperienceVoice(source);
-  if (isMuseTextProvider(options.provider) && source.generator !== options.provider) {
+  if (options.provider && source.generator !== options.provider) {
     source = { ...source, generator: options.provider };
   }
   /*
@@ -9679,13 +9695,14 @@ async function generateStructuredContentWithRun(
       config: loopConfig,
       resolveRoute: (stage) => resolveSideTaskRoute(source, stage, 'quality'),
     });
-    // [2026-11-16 사장님 요청] 클로드 코드 글은 claude-seo 스킬 기준 점검·보완을 한 번 거친다(agent-claude 만).
+    // [2026-11-16 사장님 요청] Claude Code와 별도 검수에 동의한 Claude API 글을 점검한다.
     //   실패·시간 초과·안전 검사 탈락이면 점검 전 글 그대로 발행까지 간다. BLN_SEO_SKILL_REVIEW=0 이면 건너뛴다.
     const { runSeoSkillReview, SEO_REVIEW_TIMEOUT_MS } = await import('./content/seoSkill/seoSkillReview.js');
     const seoReview = await runSeoSkillReview({
       content: looped.content,
       mode: String(source.contentMode || 'seo'),
       provider: selectedProvider,
+      claudeApiReviewConsent: loopConfig?.claudeApiReviewConsent === true,
       resolveCall: async () => {
         const route = await resolveSideTaskRoute(source, 'seo-skill-review', 'quality');
         return route ? (prompt: string) => route.callModel(prompt, { timeoutMs: SEO_REVIEW_TIMEOUT_MS }) : null;

@@ -8,10 +8,7 @@
  *    - Fallback is NEVER silent. console.warn is emitted.
  *    - If options.onFallback is provided it is called so the UI can show a modal.
  * 4. Wrap the result in InferenceResponse with latency metadata.
- *
- * Only Gemini and OpenAI are implemented in Phase 1.
- * The Claude adapter is a stub that throws "not implemented" —
- * the router falls back to OpenAI for that provider.
+
  */
 
 import { runGeminiVision } from './geminiVisionAdapter.js';
@@ -55,7 +52,7 @@ function resolveApiKey(provider: VisionProvider): string {
     // [2026-08-16] applyConfigToEnv stores the app's Claude key as CLAUDE_API_KEY —
     // reading only ANTHROPIC_API_KEY made every claude-vendor photo inference fail
     // with "API key not set" even when the key was configured (live report).
-    claude: process.env['ANTHROPIC_API_KEY'] ?? process.env['CLAUDE_API_KEY'] ?? '',
+    claude: process.env.CLAUDE_API_KEY?.trim() || process.env.ANTHROPIC_API_KEY?.trim() || '',
   };
   const key = envMap[provider];
   if (!key) {
@@ -78,8 +75,7 @@ function resolveApiKey(provider: VisionProvider): string {
 const FALLBACK_CHAIN: Partial<Record<VisionProvider, VisionProvider>> = {
   gemini: 'openai',
   openai: 'gemini',
-  // openai has no automatic fallback — callers must handle the error
-  // claude falls back to openai so the pipeline isn't stranded
+  // Only considered after explicit cross-provider opt-in.
   claude: 'openai',
 };
 
@@ -172,10 +168,10 @@ export async function inferImage(
       latencyMs: Date.now() - startMs,
     };
     setCachedInference(context.imageBase64, primaryProvider, mode, response);
-    trackImageNarrativeUsage(
-      primaryProvider as 'gemini' | 'openai' | 'claude',
-      { model: PROVIDER_DEFAULT_MODEL[primaryProvider] ?? PROVIDER_DEFAULT_MODEL.gemini, images: 1 },
-    );
+    // Claude records the actual tokens and image count inside its adapter.
+    if (primaryProvider !== 'claude') {
+      trackImageNarrativeUsage(primaryProvider, { model: PROVIDER_DEFAULT_MODEL[primaryProvider], images: 1 });
+    }
     return response;
   } catch (err) {
     primaryError = err;
@@ -234,10 +230,10 @@ export async function inferImage(
       latencyMs: Date.now() - startMs,
     };
     setCachedInference(context.imageBase64, fallbackProvider, mode, response);
-    trackImageNarrativeUsage(
-      fallbackProvider as 'gemini' | 'openai' | 'claude',
-      { model: PROVIDER_DEFAULT_MODEL[fallbackProvider], images: 1 },
-    );
+    // Claude records the actual tokens and image count inside its adapter.
+    if (fallbackProvider !== 'claude') {
+      trackImageNarrativeUsage(fallbackProvider, { model: PROVIDER_DEFAULT_MODEL[fallbackProvider], images: 1 });
+    }
     return response;
   } catch (fallbackErr) {
     const fallbackMsg =

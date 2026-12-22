@@ -343,6 +343,9 @@ export interface VisionRouting {
 }
 
 export function routeTextToVision(textKey: string): VisionRouting {
+  if (/^claude-(?:haiku|sonnet|opus|fable)-\d+(?:-\d+)*$/.test(textKey)) {
+    return { provider: 'claude-sonnet', model: VISION_MODELS.CLAUDE_SONNET, vendor: 'claude', fellBack: false };
+  }
   switch (textKey) {
     case GEMINI_TEXT_MODELS.FLASH_LITE:
     case 'gemini-3.1-flash-lite':

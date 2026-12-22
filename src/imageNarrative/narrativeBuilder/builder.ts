@@ -13,7 +13,8 @@
 import { readFile } from 'fs/promises';
 import { join } from 'path';
 import { formatImageNarrativeContext } from '../context.js';
-import { CLAUDE_MODELS, OPENAI_TEXT_MODELS } from '../../runtime/modelRegistry.js';
+import { OPENAI_TEXT_MODELS, resolveTextModelProfileForVendor } from '../../runtime/modelRegistry.js';
+import { pickClaudeAnswerText } from '../../main/ipc/claudeAnswerText.js';
 import type {
   ImageNarrativeContext,
   NarrativePlan,
@@ -43,6 +44,8 @@ export type NarrativeTextProvider = VisionProvider | 'agent-codex' | 'agent-clau
 export interface BuilderOptions {
   /** AI provider to use for content generation. Defaults to 'gemini'. */
   readonly provider?: NarrativeTextProvider;
+  /** Saved writing selector, independent of the model used to analyse each photo. */
+  readonly textModel?: string;
   /** Target character count. Defaults to 1500. */
   readonly targetChars?: number;
   /** Speech style: formal / casual / friendly. Defaults to 'friendly'. */
@@ -212,6 +215,7 @@ async function callProvider(
   systemPrompt: string,
   userPrompt: string,
   provider: NarrativeTextProvider,
+  textModel?: string,
   signal?: AbortSignal,
   agentProductPolicyContext?: AgentProductPolicyContext,
 ): Promise<string> {
@@ -223,7 +227,7 @@ async function callProvider(
     case 'openai':
       return callOpenAIProvider(fullPrompt, signal);
     case 'claude':
-      return callClaudeProvider(fullPrompt, signal);
+      return callClaudeProvider(fullPrompt, textModel, signal);
     case 'agent-codex':
     case 'agent-claude':
     case 'agent-gemini':
@@ -324,25 +328,34 @@ async function callOpenAIProvider(
 
 async function callClaudeProvider(
   prompt: string,
+  textModel?: string,
   signal?: AbortSignal,
 ): Promise<string> {
-  const apiKey = process.env['ANTHROPIC_API_KEY'];
-  if (!apiKey) throw new Error('[NarrativeBuilder] ANTHROPIC_API_KEY not set');
+  const apiKey = process.env.CLAUDE_API_KEY?.trim() || process.env.ANTHROPIC_API_KEY?.trim();
+  if (!apiKey) throw new Error('[NarrativeBuilder] 환경설정에서 Claude API 키를 등록해 주세요.');
+  const { model } = resolveTextModelProfileForVendor(textModel, 'claude', 'claude-sonnet');
+  const { wrapAsAgenticTask } = await import('../../agentCli/agenticEnvelope.js');
+  const { trackApiUsage } = await import('../../apiUsageTracker.js');
 
   const Anthropic = (await import('@anthropic-ai/sdk')).default;
   const client = new Anthropic({ apiKey });
 
   const message = await client.messages.create(
     {
-      model: CLAUDE_MODELS.SONNET,
+      model,
       max_tokens: 16384,
-      messages: [{ role: 'user', content: prompt }],
+      messages: [{ role: 'user', content: wrapAsAgenticTask(prompt, 'photo') }],
     },
     { signal },
   );
 
-  const block = message.content[0];
-  if (block?.type === 'text') return block.text;
+  trackApiUsage('claude', {
+    model,
+    inputTokens: message.usage?.input_tokens,
+    outputTokens: message.usage?.output_tokens,
+  });
+  const answer = pickClaudeAnswerText(message);
+  if (answer.trim()) return answer;
   throw new Error('[NarrativeBuilder] Unexpected Claude response format');
 }
 
@@ -626,6 +639,7 @@ export async function buildNarrativeContent(
     systemPrompt,
     userPrompt,
     provider,
+    options.textModel,
     options.signal,
     options.agentProductPolicyContext,
   );

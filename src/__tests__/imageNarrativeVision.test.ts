@@ -362,6 +362,20 @@ describe('claudeVisionAdapter', () => {
     expect(result.confidence).toBe(0.85);
   });
 
+  it('reads Claude vision JSON across text blocks after thinking without another request', async () => {
+    const raw = JSON.stringify(VALID_RESULT);
+    const create = vi.fn().mockResolvedValue({ content: [
+      { type: 'thinking', thinking: 'private' },
+      { type: 'text', text: raw.slice(0, 7) },
+      { type: 'text', text: raw.slice(7) },
+    ] });
+    mockAnthropic(create);
+    const { runClaudeVision } = await import('../imageNarrative/visionInference/claudeVisionAdapter');
+    const result = await runClaudeVision(MOCK_CONTEXT, {}, 'key');
+    expect(result.description_ko).toBe(VALID_RESULT.description_ko);
+    expect(create).toHaveBeenCalledOnce();
+  });
+
   it('throws when Claude returns no text block', async () => {
     const create = vi.fn().mockResolvedValue({ content: [] });
     mockAnthropic(create);

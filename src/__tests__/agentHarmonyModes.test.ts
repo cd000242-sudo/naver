@@ -39,10 +39,10 @@ describe('harmony mode list', () => {
 });
 
 describe('resolveAgentHarmonyRequest matrix (modes x engines x V3 x flag)', () => {
-  const AGENTS = ['agent-claude', 'agent-codex'];
-  const NON_HARMONY_ENGINES = ['agent-gemini', 'gemini', 'claude', 'openai', 'perplexity', '', 'undefined'];
+  const AGENTS = ['agent-claude', 'agent-codex', 'claude'];
+  const NON_HARMONY_ENGINES = ['agent-gemini', 'gemini', 'openai', 'perplexity', '', 'undefined'];
 
-  it('returns { mode } with the real mode for every text mode on both subscription agent engines', () => {
+  it('returns { mode } with the real mode for every text mode on the agents and Claude API', () => {
     for (const mode of HARMONY_MODES) {
       for (const provider of AGENTS) {
         expect(resolveAgentHarmonyRequest({ flag: true, provider, isV3Prompt: false, mode }), `${mode}/${provider}`).toEqual({ mode });
@@ -66,9 +66,10 @@ describe('resolveAgentHarmonyRequest matrix (modes x engines x V3 x flag)', () =
     }
   });
 
-  it('agentHarmonyApplies (the main.ts log helper) is flag-free: mode in the list AND a subscription agent engine', () => {
+  it('agentHarmonyApplies (the main.ts log helper) is flag-free: mode in the list AND a supported engine', () => {
     for (const mode of HARMONY_MODES) {
       expect(agentHarmonyApplies(mode, 'agent-claude')).toBe(true);
+      expect(agentHarmonyApplies(mode, 'claude')).toBe(true);
       expect(agentHarmonyApplies(mode, 'agent-codex')).toBe(true);
       expect(agentHarmonyApplies(mode, 'agent-gemini')).toBe(false);
       expect(agentHarmonyApplies(mode, 'gemini')).toBe(false);

@@ -30,12 +30,12 @@ export function resolveAgentHarmonyFlag(config: { readonly agentHarmonyMode?: un
   return config?.agentHarmonyMode !== false;
 }
 
-/** Flag-free: a text mode with a harmony session AND a subscription agent engine (agent-claude / agent-codex). */
+/** Flag-free: a text mode with a harmony session AND Claude API or a supported subscription agent. */
 export function agentHarmonyApplies(mode: unknown, provider: unknown): boolean {
-  return isHarmonyMode(mode) && (provider === 'agent-claude' || provider === 'agent-codex');
+  return isHarmonyMode(mode) && (provider === 'claude' || provider === 'agent-claude' || provider === 'agent-codex');
 }
 
-/** The harmony session needs the flag, an agent CLI engine, a text mode (photo excluded) and the legacy (non-V3) prompt path. */
+/** The harmony session needs the flag, a supported writing engine, a text mode (photo excluded) and the legacy (non-V3) prompt path. */
 export function resolveAgentHarmonyRequest(args: { flag: unknown; provider: string; isV3Prompt: boolean; mode: string }): AgentHarmonyContext | undefined {
   if (args.flag !== true || args.isV3Prompt || !isHarmonyMode(args.mode)) return undefined;
   return agentHarmonyApplies(args.mode, args.provider) ? { mode: args.mode } : undefined;
@@ -68,7 +68,7 @@ export function recallAgentHarmony(run: object | null | undefined): AgentHarmony
 /**
  * Release D: under a harmony session (packet present) the [FinalQualityGate] may only swap the title to a candidate the
  * session itself proposed AND whose anchors verified; anything else keeps the session's title. Without a packet
- * (flag OFF, API engine, missing/malformed packet) `live` is false and every title is allowed — the gate runs as before.
+ * (flag OFF, unsupported engine, missing/malformed packet) `live` is false and every title is allowed — the gate runs as before.
  */
 export function createHarmonySwapGuard(record: AgentHarmonyRecord | undefined, log: (message: string) => void = (m) => console.log(m)): { live: boolean; allows: (title: string) => boolean } {
   const packet = record?.packet;

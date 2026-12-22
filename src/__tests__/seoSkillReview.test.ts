@@ -144,6 +144,17 @@ describe('runSeoSkillReview', () => {
     expect(r.content).toBe(base.content);
   });
 
+  it('runs the Claude API review only with explicit paid consent and keeps the off switch', async () => {
+    const paid = { ...base, provider: 'claude' };
+    const resolveCall = vi.fn(callWith(reply([EDIT])));
+    expect((await runSeoSkillReview({ ...paid, resolveCall })).status).toBe('skipped');
+    expect((await runSeoSkillReview({ ...paid, claudeApiReviewConsent: false, resolveCall })).status).toBe('skipped');
+    expect((await runSeoSkillReview({ ...paid, claudeApiReviewConsent: true, env: { BLN_SEO_SKILL_REVIEW: '0' }, resolveCall })).status).toBe('skipped');
+    expect(resolveCall).not.toHaveBeenCalled();
+    expect(await runSeoSkillReview({ ...paid, claudeApiReviewConsent: true, resolveCall })).toMatchObject({ status: 'done', changed: 1 });
+    expect(resolveCall).toHaveBeenCalledTimes(1);
+  });
+
   it('other engines and the off switch skip without asking for a route', async () => {
     const resolveCall = vi.fn(async () => null);
     expect((await runSeoSkillReview({ ...base, provider: 'gemini', resolveCall })).line).toBe('[SEO 스킬 점검] 해당 없음(엔진: gemini)');
@@ -180,6 +191,8 @@ describe('wiring in generateStructuredContent', () => {
     expect(loop).toBeGreaterThan(-1);
     expect(review).toBeGreaterThan(loop);
     expect(integrity).toBeGreaterThan(review);
+    expect(src).toContain("if (options.provider && source.generator !== options.provider)");
+    expect(src).toContain('aggregateInferencesViaAgentCli(imageInputs');
     expect(src).toContain("resolveSideTaskRoute(source, 'seo-skill-review', 'quality')");
   });
 });

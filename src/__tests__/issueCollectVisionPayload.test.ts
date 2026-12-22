@@ -83,6 +83,16 @@ describe('AI 자동 수집 — 시작 창에서 고른 검사 방식이 실제�
     expect(payloads[0]).toMatchObject({ photoCheckMode: 'agent-codex', paidVisionCheck: false });
   });
 
+  it('이번 Claude API 재시도만 유료로 검사하고 뒤의 무료 선택은 유료 동의를 지운다', async () => {
+    state.choice = { paid: false, mode: 'agent-claude', line: 'Claude 구독' };
+    await run();
+    await state.rerun!('api-claude');
+    expect(payloads[1]).toMatchObject({ photoCheckMode: 'api-claude', paidVisionCheck: true, paidClaudePhotoRetry: true });
+    await state.rerun!('caption');
+    expect(payloads[2]).toMatchObject({ photoCheckMode: 'caption', paidVisionCheck: false });
+    expect(payloads[2].paidClaudePhotoRetry).not.toBe(true);
+  });
+
   it('검사가 멈춰 다른 방식으로 다시 돌릴 때는 처음의 유료 동의가 따라가지 않는다', async () => {
     state.choice = { paid: true, mode: 'api-openai', line: '💳 사진 검사: GPT (유료)' };
     await run();
