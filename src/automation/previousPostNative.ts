@@ -38,8 +38,8 @@ export function readCardTail(hook: string): Tail {
     const data = og?.[index];
     const value = clean(data?.link || data?.url || card.querySelector('a[href]')?.getAttribute('href') ||
       card.querySelector('[data-url]')?.getAttribute('data-url') || card.getAttribute('data-url'));
-    const shown = !!card.querySelector('.se-align-center, .se-oglink-align-center') || card.classList.contains('se-align-center');
-    const left = !!card.querySelector('.se-align-left, .se-align-right') || card.classList.contains('se-align-left');
+    const shown = !!card.querySelector('.se-align-center, .se-oglink-align-center, .se-section-align-center') || card.classList.contains('se-align-center');
+    const left = !!card.querySelector('.se-align-left, .se-align-right, .se-section-align-left, .se-section-align-right') || card.classList.contains('se-align-left');
     const centered = !left && shown && (!data?.align || data.align==='center');
     return [{ index,value,centered }];
   });
@@ -85,6 +85,21 @@ export function selectedAddress({index,value}:{index:number;value:string}) {
 async function clickVisible(frame:Frame,selector:string) {
   for (const button of await frame.$$(selector)) {
     if (!await button.isVisible() || await button.evaluate(el=>el.matches(':disabled,[aria-disabled=true]'))) continue;
+    if (selector === previewConfirm) {
+      // A tall preview thumbnail can cover Confirm. Activate that exact enabled
+      // control once, without clicking a point on the overlaid image.
+      const activated = await button.evaluate(el=>{
+        if (!(el instanceof HTMLButtonElement) || !el.isConnected ||
+            el.matches(':disabled,[aria-disabled=true]')) return 'unavailable';
+        const rect = el.getBoundingClientRect();
+        const hit = document.elementFromPoint(rect.left+rect.width/2,rect.top+rect.height/2);
+        if (hit && el.contains(hit)) return false;
+        el.click();
+        return true;
+      });
+      if (activated === 'unavailable') continue;
+      if (activated) return true;
+    }
     await button.click();
     return true;
   }

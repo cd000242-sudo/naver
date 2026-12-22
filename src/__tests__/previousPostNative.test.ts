@@ -138,6 +138,11 @@ describe('previous post native editing',()=>{
     expect(await insertPreviewDialog(frame as never,{keyboard:{press}} as never,url,{delay:vi.fn()})).toBe(false);
     expect(press).toHaveBeenCalledWith('Escape');
   });
+  it('recognizes the SmartEditor section alignment without reselecting a correct card',()=>{
+    install(url,'',true);
+    document.querySelector('.se-section')!.className='se-section se-section-oglink se-section-align-center';
+    expect(resolveTailCard(readCardTail(hook),url)?.centered).toBe(true);
+  });
   it('can identify the exact preview when the editor only exposes a DOM card',()=>{
     install();
     Reflect.deleteProperty(window,'SmartEditor');

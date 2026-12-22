@@ -25,6 +25,11 @@ const editor = `<!doctype html><meta charset="utf-8">
   </div>
   <button class="se-popup-button-confirm" disabled>확인</button>
 </section>
+<style>
+.se-popup-button-confirm { position: relative; }
+.se-popup-button-confirm::after { content: ''; }
+.se-oglink-thumbnail-frame { position: absolute; z-index: 4; }
+</style>
 <main></main>
 <script>
 const main = document.querySelector('main');
@@ -59,6 +64,12 @@ document.querySelector('.se-oglink-toolbar-button').onclick = () => {
 };
 popup.querySelector('.se-popup-oglink-search-button').onclick = () => {
   confirmLink.disabled = !field.value;
+  const overlay = document.createElement('span');
+  overlay.className = 'se-oglink-thumbnail-frame';
+  const box = confirmLink.getBoundingClientRect();
+  Object.assign(overlay.style, {left:box.x+'px',top:box.y+'px',width:box.width+'px',height:box.height+'px'});
+  popup.append(overlay);
+  overlay.onclick=()=>{throw new Error('thumbnail intercepted confirmation')};
 };
 confirmLink.onclick = () => {
   count++;
