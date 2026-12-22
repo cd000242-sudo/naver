@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T19:59:56.801Z",
+ "builtAt": "2026-12-22T20:09:59.748Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,45 +8,76 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "서울대 학생총회 규탄",
+   "keyword": "대법원장 탄핵 반대",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 5,
-   "press": 8,
-   "firstArticleAt": "2026-12-22T18:39:00.000Z",
+   "articles90": 15,
+   "recent20": 4,
+   "press": 10,
+   "firstArticleAt": "2026-12-22T19:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이화여대도 조희대 탄핵소추 규탄…9개 대학으로",
+     "title": "서울대·서강대 등 5개 대학 탄핵 규탄 결의안 채택",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-22T20:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450676?sid=102"
+    },
+    {
+     "title": "대학가 曺탄핵 시국선언 '들불'…당혹스러운 與, '철회' 주장까지",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-22T20:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004223059?sid=100"
+    },
+    {
+     "title": "서울대·서강대·경희대·단국대·이대, 밤새 曺탄핵소추 규탄 결의…9개...",
      "press": "kbmaeil.com",
      "publishedAt": "2026-12-22T19:54:00.000Z",
      "link": "https://www.kbmaeil.com/article/20261223500008"
+    }
+   ]
+  },
+  {
+   "keyword": "서울대 학생총회 규탄",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 15,
+   "recent20": 6,
+   "press": 9,
+   "firstArticleAt": "2026-12-22T19:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서울대·서강대 등 5개 대학 탄핵 규탄 결의안 채택",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-22T20:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450676?sid=102"
     },
     {
-     "title": "서울대 이어 서강대·경희대·이화여대 '曺탄핵 규탄 결의안' 가결(종합...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T19:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014400925?sid=102"
+     "title": "서울대 등 ‘탄핵 규탄’ 릴레이 학총…오늘 국회 행진에 신촌 교통 통...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-22T20:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003711390?sid=102"
     },
     {
-     "title": "서울대·서강대·경희대·단국대·이대, 曺탄핵소추 규탄 결의(종합3보)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T19:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016515352?sid=102"
+     "title": "다시 모인 '자주통일 민족해방'…고대·연대·서울대·이대 모두 '曺 탄...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-22T20:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000659144?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1151,
+  "flagged": 1152,
   "matched": 472,
   "avgLeadMin": 606,
   "recent": [
