@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T05:03:37.716Z",
+ "builtAt": "2026-12-22T05:13:44.046Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 20,
  "candidates": [
+  {
+   "keyword": "조희대",
+   "sources": [
+    "google"
+   ],
+   "articles90": 27,
+   "recent20": 13,
+   "press": 19,
+   "firstArticleAt": "2026-12-22T04:34:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "인하대·인천대·경인여대 학생들 \"헌재, 조희대 즉각 파면하라\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-22T05:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009359228?sid=102"
+    },
+    {
+     "title": "고려대·연세대 이어…오늘 '조희대 탄핵 규탄' 위해 뭉치는 3개 대학",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-22T05:10:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1185385"
+    },
+    {
+     "title": "\"조희대 비판 않는 대학생 이해 안돼\"...與, 또 대학 '탄핵 규탄' 비판",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-22T05:10:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328893/?sc=Naver"
+    }
+   ]
+  },
   {
    "keyword": "범농협 준법위원회 출범",
    "sources": [
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 5,
-   "press": 16,
-   "firstArticleAt": "2026-12-22T03:34:00.000Z",
+   "articles90": 25,
+   "recent20": 4,
+   "press": 15,
+   "firstArticleAt": "2026-12-22T03:44:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "농협, 외부 전문가 중심 준법감시위원회 공식 출범...초대 위원장에 안...",
+     "press": "sisacast.kr",
+     "publishedAt": "2026-12-22T05:10:00.000Z",
+     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103498"
+    },
     {
      "title": "농협 준법감시위 출범… 초대 위원장에 안철상 전 대법관",
      "press": "hankookilbo.com",
@@ -33,12 +71,6 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-22T04:59:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016514172?sid=101"
-    },
-    {
-     "title": "농협, 외부 전문가 중심 '범농협 준법감시위원회' 공식 출범",
-     "press": "kenews.co.kr",
-     "publishedAt": "2026-12-22T04:58:00.000Z",
-     "link": "https://www.kenews.co.kr/news/article.html?no=90372"
     }
    ]
   },
@@ -50,15 +82,15 @@
    "articles90": 14,
    "recent20": 3,
    "press": 14,
-   "firstArticleAt": "2026-12-22T03:41:00.000Z",
+   "firstArticleAt": "2026-12-22T03:49:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "[종합] 황정민, 사생활 논란에 해명 없었다…'크로스2'로 그가 꺼낸 이야...",
-     "press": "maxmovie.com",
-     "publishedAt": "2026-12-22T04:54:00.000Z",
-     "link": "https://www.maxmovie.com/news/articleView.html?idxno=503583"
+     "title": "황정민, 스토킹 피해 속 밝은 모습으로 공식 석상…'크로스2', 크리스마...",
+     "press": "queen.co.kr",
+     "publishedAt": "2026-12-22T05:06:00.000Z",
+     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468363"
     },
     {
      "title": "'크로스2' 돌아온 황정민, 스토킹 피해 언급 無 \"3편 위해 건강 유지\"(종...",
@@ -67,42 +99,74 @@
      "link": "https://m.entertain.naver.com/article/421/0009359169"
     },
     {
-     "title": "황정민 \"이젠 찰떡궁합\"…염정아와 '크로스2'로 돌아왔다",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T04:44:00.000Z",
-     "link": "https://m.entertain.naver.com/article/003/0014399555"
+     "title": "[종합] 황정민, 사생활 논란에 해명 없었다…'크로스2'로 그가 꺼낸 이야...",
+     "press": "maxmovie.com",
+     "publishedAt": "2026-12-22T04:54:00.000Z",
+     "link": "https://www.maxmovie.com/news/articleView.html?idxno=503583"
     }
    ]
   },
   {
-   "keyword": "HD현대중공업 다산정약용함 인도",
+   "keyword": "동부건설",
    "sources": [
-    "signal.bz"
+    "google"
    ],
-   "articles90": 12,
-   "recent20": 5,
-   "press": 11,
-   "firstArticleAt": "2026-12-22T03:36:00.000Z",
+   "articles90": 8,
+   "recent20": 2,
+   "press": 8,
+   "firstArticleAt": "2026-12-22T03:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "해군에 인도된 최신예 이지스구축함 다산정약용함",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T04:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016514143?sid=100"
+     "title": "동부건설, 앰코테크놀로지 송도사업장 준공… 반도체 시설 시공 경쟁력...",
+     "press": "biztribune.co.kr",
+     "publishedAt": "2026-12-22T05:08:00.000Z",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364864"
     },
     {
-     "title": "다산정약용함 인도식",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T04:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016514144?sid=100"
+     "title": "동부건설, 1903억원 규모 앰코테크놀로지 송도사업장 준공",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-22T05:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002740391?sid=101"
     },
     {
-     "title": "HD현대중공업, 최신예 이지스구축함 '다산정약용함' 해군에 조기 인도",
-     "press": "newsmap.co.kr",
+     "title": "동부건설, 송도 '앰코 테스트동' 준공…'고청정·고정밀 시공' 입증",
+     "press": "newsian.co.kr",
      "publishedAt": "2026-12-22T04:52:00.000Z",
-     "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=7207"
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103644"
+    }
+   ]
+  },
+  {
+   "keyword": "허경환 결혼 임신 소식",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-22T03:45:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'혼전 임신' 허경환, 김영철에 결혼 소식 제일 먼저 알렸는데…\"표정 안...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-22T05:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001412631"
+    },
+    {
+     "title": "혼전임신 허경환, 머릿속 온통 2세 생각뿐? 남창희에 “육아 고생” 헛...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-22T05:08:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001199194"
+    },
+    {
+     "title": "허경환 결혼 소식, 김영철이 가장 먼저 알았다…“임신은 말 못해” (‘...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-22T05:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003547900"
     }
    ]
   },
@@ -112,7 +176,7 @@
     "signal.bz"
    ],
    "articles90": 7,
-   "recent20": 3,
+   "recent20": 2,
    "press": 7,
    "firstArticleAt": "2026-12-22T04:04:00.000Z",
    "exclusive": false,
@@ -139,67 +203,34 @@
    ]
   },
   {
-   "keyword": "동부건설",
+   "keyword": "장기요양보험료율 인상",
    "sources": [
-    "google"
+    "daum"
    ],
    "articles90": 7,
    "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-22T03:38:00.000Z",
+   "firstArticleAt": "2026-12-22T04:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "동부건설, 송도 '앰코 테스트동' 준공…'고청정·고정밀 시공' 입증",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-22T04:52:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103644"
+     "title": "의료·돌봄 연계 강화…내년 장기요양보험료 5.78% 인상",
+     "press": "medicaltimes.com",
+     "publishedAt": "2026-12-22T05:06:00.000Z",
+     "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172665&ref=naverpc"
     },
     {
-     "title": "동부건설, 반도체 시설 후속 수주로 연결…1903억원 규모 송도 테스트동...",
-     "press": "kpenews.com",
-     "publishedAt": "2026-12-22T04:50:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4369876"
+     "title": "내년 장기요양보험료율 0.9994% 확정, 복지부 “재원 확보 차원”",
+     "press": "bravo.etoday.co.kr",
+     "publishedAt": "2026-12-22T05:02:00.000Z",
+     "link": "https://bravo.etoday.co.kr/view/atc_view/20792"
     },
     {
-     "title": "동부건설, 앰코테크놀로지 송도사업장 테스트동 준공…1903억 규모",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-22T04:41:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261222000739"
-    }
-   ]
-  },
-  {
-   "keyword": "산업용 지역요금제 브리핑",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 11,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-22T03:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "산업용 전기요금 지역별 차등…지방 공장 전기료 최대 9% 인하",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-22T04:42:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261222500333"
-    },
-    {
-     "title": "산업용 전기요금 지방은 내리고 수도권은 동결…지역별 차등제 시행",
-     "press": "electimes.com",
-     "publishedAt": "2026-12-22T04:30:00.000Z",
-     "link": "https://www.electimes.com/news/articleView.html?idxno=376381"
-    },
-    {
-     "title": "[포토] 산업용 전기요금 지역요금제 추진 발표하는 김성환 장관",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-22T04:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005859692?sid=101"
+     "title": "내년 장기요양보험료율 5.78%↑…월 평균 보험료 1만9029원→2만129원",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-22T04:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009359123?sid=101"
     }
    ]
   },
@@ -208,13 +239,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 5,
+   "articles90": 6,
    "recent20": 2,
-   "press": 5,
+   "press": 6,
    "firstArticleAt": "2026-12-22T03:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "수자원공사, 고객·직원 개인정보 유출...1만6천여 명 피해",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-22T05:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450353?sid=102"
+    },
     {
      "title": "[최승재의 금융으로 세상 읽기]초개인화 금융 AI와 진화하는 개인정보 ...",
      "press": "asiatoday.co.kr",
@@ -226,77 +263,6 @@
      "press": "kgnews.co.kr",
      "publishedAt": "2026-12-22T04:44:00.000Z",
      "link": "https://www.kgnews.co.kr/news/article.html?no=924315"
-    },
-    {
-     "title": "수자원공사 고객·직원 1만6602명 개인정보 유출…긴급 대응체계",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T04:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009359075?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "허경환 결혼 임신 소식",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
-   "firstArticleAt": "2026-12-22T03:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "개그맨 허경환, 겹경사 속 MBC 연예대상 축하 무대까지 선다",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-22T04:40:00.000Z",
-     "link": "https://www.insight.co.kr/news/587077"
-    },
-    {
-     "title": "허경환은 결혼·혼전임신→에일리는 최시훈과 파경…하루 차이로 알린 ...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-22T04:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000790015"
-    },
-    {
-     "title": "허경환 결혼 발표에 한 달 전 무속인 영상 재조명 … \"성지순례 왔다\"",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-22T03:52:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/22/2026122250123.html"
-    }
-   ]
-  },
-  {
-   "keyword": "차인표 윤경호 신인인 줄 알았다",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-22T03:37:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "차인표 \"윤경호 처음 보고 신인치고 말 많다 생각... 격려 문자까지 보...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-22T04:56:00.000Z",
-     "link": "https://www.insight.co.kr/news/587089"
-    },
-    {
-     "title": "[TD영상] '차인표 폭탄 발언에 빵 터진 현장' 윤경호가 말 잘하는 신인인...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-22T04:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000057127"
-    },
-    {
-     "title": "'크로스2' 차인표 “윤경호, 신인 배우인 줄 알았다”",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-22T04:02:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612220167"
     }
    ]
   },
@@ -333,12 +299,110 @@
    ]
   },
   {
+   "keyword": "산업용 지역요금제 브리핑",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 8,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-22T03:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "산업용 전기요금 지역별 차등…지방 공장 전기료 최대 9% 인하",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-22T04:42:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261222500333"
+    },
+    {
+     "title": "산업용 전기요금 지방은 내리고 수도권은 동결…지역별 차등제 시행",
+     "press": "electimes.com",
+     "publishedAt": "2026-12-22T04:30:00.000Z",
+     "link": "https://www.electimes.com/news/articleView.html?idxno=376381"
+    },
+    {
+     "title": "[포토] 산업용 전기요금 지역요금제 추진 발표하는 김성환 장관",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-22T04:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005859692?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "차인표 윤경호 신인인 줄 알았다",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-22T04:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "차인표 \"윤경호 처음 보고 신인치고 말 많다 생각... 격려 문자까지 보...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-22T04:56:00.000Z",
+     "link": "https://www.insight.co.kr/news/587089"
+    },
+    {
+     "title": "[TD영상] '차인표 폭탄 발언에 빵 터진 현장' 윤경호가 말 잘하는 신인인...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-22T04:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000057127"
+    },
+    {
+     "title": "'크로스2' 차인표 “윤경호, 신인 배우인 줄 알았다”",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-22T04:02:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612220167"
+    }
+   ]
+  },
+  {
+   "keyword": "선관위 직원 영장실질심사",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 11,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-22T04:32:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[MJ포토] '투표록 위·변조 혐의' 선관위 직원들 구속 갈림길",
+     "press": "mhj21.com",
+     "publishedAt": "2026-12-22T04:42:00.000Z",
+     "link": "https://www.mhj21.com/news/articleView.html?idxno=255437"
+    },
+    {
+     "title": "영장실질심사 마친 선관위 직원들",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T04:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014399533?sid=102"
+    },
+    {
+     "title": "투표록 변조 혐의 선관위 직원 영장실질심사 출석",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T04:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014399537?sid=102"
+    }
+   ]
+  },
+  {
    "keyword": "쿠웨이트",
    "sources": [
     "google"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-22T03:55:00.000Z",
    "exclusive": false,
@@ -367,10 +431,34 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1133,
-  "matched": 470,
-  "avgLeadMin": 644,
+  "flagged": 1132,
+  "matched": 472,
+  "avgLeadMin": 629,
   "recent": [
+   {
+    "keyword": "수사",
+    "hitKeyword": "한화오션 기술유출 수사",
+    "hitAt": "2026-12-22T14:00:00+09:00",
+    "leadMin": 1240
+   },
+   {
+    "keyword": "스페이스x",
+    "hitKeyword": "머스크 스페이스X 주식 기부",
+    "hitAt": "2026-12-22T14:00:00+09:00",
+    "leadMin": 144
+   },
+   {
+    "keyword": "중수청, 한화오션 압수수색",
+    "hitKeyword": "한화오션 기술유출 수사",
+    "hitAt": "2026-12-22T14:00:00+09:00",
+    "leadMin": 27
+   },
+   {
+    "keyword": "HD현대중공업 다산정약용함 인도",
+    "hitKeyword": "다산정약용함 해군 인도",
+    "hitAt": "2026-12-22T14:00:00+09:00",
+    "leadMin": 17
+   },
    {
     "keyword": "정부, 개인정보보호 대책 발표",
     "hitKeyword": "정부 경제정책 발표",
@@ -406,30 +494,6 @@
     "hitKeyword": "다산정약용함 인도",
     "hitAt": "2026-12-22T13:00:00+09:00",
     "leadMin": 94
-   },
-   {
-    "keyword": "박군, 한영 위해 시술 중단",
-    "hitKeyword": "박군 한영 시험관 시술 중단",
-    "hitAt": "2026-12-22T12:30:00+09:00",
-    "leadMin": 747
-   },
-   {
-    "keyword": "박군 한영 시험관 중단",
-    "hitKeyword": "박군 한영 시험관 시술 중단",
-    "hitAt": "2026-12-22T12:30:00+09:00",
-    "leadMin": 716
-   },
-   {
-    "keyword": "한영, 시험관 시술 중단",
-    "hitKeyword": "박군 한영 시험관 시술 중단",
-    "hitAt": "2026-12-22T12:30:00+09:00",
-    "leadMin": 364
-   },
-   {
-    "keyword": "박군 한영 시험관 시술 중단",
-    "hitKeyword": "박군 한영 시험관 시술 중단",
-    "hitAt": "2026-12-22T12:30:00+09:00",
-    "leadMin": 294
    }
   ]
  }
