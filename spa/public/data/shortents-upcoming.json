@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T04:53:33.141Z",
+ "builtAt": "2026-12-22T05:03:37.716Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "크로스2 황정민 염정아 찰떡궁합",
+   "keyword": "범농협 준법위원회 출범",
    "sources": [
     "nate"
    ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-22T03:24:00.000Z",
+   "articles90": 29,
+   "recent20": 5,
+   "press": 16,
+   "firstArticleAt": "2026-12-22T03:34:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "농협 준법감시위 출범… 초대 위원장에 안철상 전 대법관",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-22T05:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972940?sid=101"
+    },
+    {
+     "title": "농협, 준법감시위 출범…초대 위원장에 안철상 전 대법관",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-22T04:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016514172?sid=101"
+    },
+    {
+     "title": "농협, 외부 전문가 중심 '범농협 준법감시위원회' 공식 출범",
+     "press": "kenews.co.kr",
+     "publishedAt": "2026-12-22T04:58:00.000Z",
+     "link": "https://www.kenews.co.kr/news/article.html?no=90372"
+    }
+   ]
+  },
+  {
+   "keyword": "크로스2 황정민 염정아 찰떡궁합",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 14,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-22T03:41:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[종합] 황정민, 사생활 논란에 해명 없었다…'크로스2'로 그가 꺼낸 이야...",
+     "press": "maxmovie.com",
+     "publishedAt": "2026-12-22T04:54:00.000Z",
+     "link": "https://www.maxmovie.com/news/articleView.html?idxno=503583"
+    },
+    {
+     "title": "'크로스2' 돌아온 황정민, 스토킹 피해 언급 無 \"3편 위해 건강 유지\"(종...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-22T04:54:00.000Z",
+     "link": "https://m.entertain.naver.com/article/421/0009359169"
+    },
     {
      "title": "황정민 \"이젠 찰떡궁합\"…염정아와 '크로스2'로 돌아왔다",
      "press": "newsis.com",
      "publishedAt": "2026-12-22T04:44:00.000Z",
      "link": "https://m.entertain.naver.com/article/003/0014399555"
-    },
-    {
-     "title": "‘사생활 논란’ 황정민, 선택은 침묵…‘크로스2’ 홍보만 열일 [SS현장...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-22T04:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001289288"
-    },
-    {
-     "title": "수척해진 황정민, 표정만큼은 밝았다…염정아와 부부로 재회 \"이젠 찰떡...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-22T04:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000790016"
-    }
-   ]
-  },
-  {
-   "keyword": "미 의회 반도체 수출통제",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 13,
-   "recent20": 4,
-   "press": 12,
-   "firstArticleAt": "2026-12-22T03:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "美 의회 이어 행정부도 대중 AI 반도체 규제 강화…美 데이터센터 접근...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-22T04:48:00.000Z",
-     "link": "https://www.ajunews.com/view/20261222132159118"
-    },
-    {
-     "title": "美 대중 반도체 통제 강화…삼전·SK하닉 주가 동반 하락",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-22T04:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/024/0000110507?sid=101"
-    },
-    {
-     "title": "“트럼프·시진핑 웃으며 만났는데”…반도체發 무역전쟁 재점화되나 [...",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-22T04:40:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261222020436519"
     }
    ]
   },
@@ -79,30 +79,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
+   "articles90": 12,
    "recent20": 5,
-   "press": 10,
+   "press": 11,
    "firstArticleAt": "2026-12-22T03:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "해군에 인도된 최신예 이지스구축함 다산정약용함",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-22T04:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016514143?sid=100"
+    },
+    {
+     "title": "다산정약용함 인도식",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-22T04:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016514144?sid=100"
+    },
+    {
      "title": "HD현대중공업, 최신예 이지스구축함 '다산정약용함' 해군에 조기 인도",
      "press": "newsmap.co.kr",
      "publishedAt": "2026-12-22T04:52:00.000Z",
      "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=7207"
+    }
+   ]
+  },
+  {
+   "keyword": "공적주택 119만 가구",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
+   "firstArticleAt": "2026-12-22T04:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이재명 대통령 \"전월세 물량 오히려 증가\"…2030년까지 공적주택 119만호...",
+     "press": "pointe.co.kr",
+     "publishedAt": "2026-12-22T05:00:00.000Z",
+     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89672"
     },
     {
-     "title": "HD현대중, 탄도미사일 잡는 '최신예 이지스구축함' 조기 인도",
-     "press": "newsprime.co.kr",
-     "publishedAt": "2026-12-22T04:50:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=760308"
+     "title": "홍지선 \"2030년까지 공적주택 119만가구 공급\"…공적임대 역대 최대",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-22T04:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009359172?sid=101"
     },
     {
-     "title": "다산정약용함 해군 인도",
-     "press": "newsis.com",
+     "title": "정부, 내년 공적주택 21만8000가구 공급…노후주택 48만가구 개선",
+     "press": "ziksir.com",
      "publishedAt": "2026-12-22T04:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014399562?sid=102"
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=158008"
+    }
+   ]
+  },
+  {
+   "keyword": "동부건설",
+   "sources": [
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-22T03:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "동부건설, 송도 '앰코 테스트동' 준공…'고청정·고정밀 시공' 입증",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-22T04:52:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103644"
+    },
+    {
+     "title": "동부건설, 반도체 시설 후속 수주로 연결…1903억원 규모 송도 테스트동...",
+     "press": "kpenews.com",
+     "publishedAt": "2026-12-22T04:50:00.000Z",
+     "link": "https://kpenews.com/View.aspx?No=4369876"
+    },
+    {
+     "title": "동부건설, 앰코테크놀로지 송도사업장 테스트동 준공…1903억 규모",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-22T04:41:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261222000739"
     }
    ]
   },
@@ -113,7 +177,7 @@
     "nate"
    ],
    "articles90": 11,
-   "recent20": 1,
+   "recent20": 0,
    "press": 7,
    "firstArticleAt": "2026-12-22T03:34:00.000Z",
    "exclusive": false,
@@ -140,73 +204,170 @@
    ]
   },
   {
-   "keyword": "고액 상습체납자 명단 공개",
+   "keyword": "개인정보",
    "sources": [
-    "signal.bz"
+    "google"
    ],
    "articles90": 5,
-   "recent20": 3,
+   "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-22T04:22:00.000Z",
+   "firstArticleAt": "2026-12-22T03:44:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "705억 체납한 인터넷 도박업자…7.2조 규모 고액·상습체납자 1.1만명 공...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-22T04:48:00.000Z",
-     "link": "https://www.ajunews.com/view/20261222134301177"
+     "title": "[최승재의 금융으로 세상 읽기]초개인화 금융 AI와 진화하는 개인정보 ...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-22T04:54:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010009181"
     },
     {
-     "title": "국세청, 고액·상습 체납자 명단 공개 … 705억 체납한 인터넷 도박업자...",
-     "press": "biz.newdaily.co.kr",
-     "publishedAt": "2026-12-22T04:46:00.000Z",
-     "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/22/2026122250221.html"
+     "title": "개인정보 유출 뒤 로봇 배송 띄운 GS건설…입주민 보안 우려엔 '느릿'",
+     "press": "kgnews.co.kr",
+     "publishedAt": "2026-12-22T04:44:00.000Z",
+     "link": "https://www.kgnews.co.kr/news/article.html?no=924315"
     },
     {
-     "title": "705억원 안 낸 도박업자…국세청, 고액·상습체납자 1만1640명 공개",
-     "press": "jnilbo.com",
-     "publishedAt": "2026-12-22T04:41:00.000Z",
-     "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000096162"
+     "title": "수자원공사 고객·직원 1만6602명 개인정보 유출…긴급 대응체계",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-22T04:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009359075?sid=102"
     }
    ]
   },
   {
-   "keyword": "차인표 윤경호 신인인 줄 알았다.",
+   "keyword": "허경환 결혼 임신 소식",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 3,
+   "articles90": 5,
    "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-22T03:30:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-22T03:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "개그맨 허경환, 겹경사 속 MBC 연예대상 축하 무대까지 선다",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-22T04:40:00.000Z",
+     "link": "https://www.insight.co.kr/news/587077"
+    },
+    {
+     "title": "허경환은 결혼·혼전임신→에일리는 최시훈과 파경…하루 차이로 알린 ...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-22T04:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000790015"
+    },
+    {
+     "title": "허경환 결혼 발표에 한 달 전 무속인 영상 재조명 … \"성지순례 왔다\"",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-22T03:52:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/22/2026122250123.html"
+    }
+   ]
+  },
+  {
+   "keyword": "차인표 윤경호 신인인 줄 알았다",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-22T03:37:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "차인표 \"윤경호 처음 보고 신인치고 말 많다 생각... 격려 문자까지 보...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-22T04:56:00.000Z",
+     "link": "https://www.insight.co.kr/news/587089"
+    },
+    {
+     "title": "[TD영상] '차인표 폭탄 발언에 빵 터진 현장' 윤경호가 말 잘하는 신인인...",
+     "press": "tvdaily.co.kr",
+     "publishedAt": "2026-12-22T04:55:00.000Z",
+     "link": "https://m.entertain.naver.com/article/440/0000057127"
+    },
     {
      "title": "'크로스2' 차인표 “윤경호, 신인 배우인 줄 알았다”",
      "press": "bntnews.co.kr",
      "publishedAt": "2026-12-22T04:02:00.000Z",
      "link": "https://www.bntnews.co.kr/article/view/bnt202612220167"
+    }
+   ]
+  },
+  {
+   "keyword": "수출규제",
+   "sources": [
+    "google"
+   ],
+   "articles90": 4,
+   "recent20": 1,
+   "press": 4,
+   "firstArticleAt": "2026-12-22T03:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "미국 반도체 수출 규제 강화에 코스피 등 아시아 증시 대체로 하락",
+     "press": "babytimes.co.kr",
+     "publishedAt": "2026-12-22T04:56:00.000Z",
+     "link": "http://www.babytimes.co.kr/news/articleView.html?idxno=75148"
     },
     {
-     "title": "‘크로스2’ 차인표, 윤경호 얼마나 몰랐으면…“신인치고 말 많네 싶었...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-22T03:37:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001156197"
+     "title": "[경제읽기] 美 대중국 반도체 수출규제 강화…내년 증시 전망은",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-22T04:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938762?sid=101"
     },
     {
-     "title": "배우 윤경호, '크로스 2'에서 웃음기를 지우고 마주한 새로운 얼굴",
-     "press": "withinnews.co.kr",
-     "publishedAt": "2026-12-22T03:30:00.000Z",
-     "link": "https://www.withinnews.co.kr/news/view.html?section=169&category=173&item=&no=41365"
+     "title": "미 하원, 반도체 수출규제법 331대 0 가결",
+     "press": "naeil.com",
+     "publishedAt": "2026-12-22T04:02:00.000Z",
+     "link": "https://www.naeil.com/news/read/613246?ref=naver"
+    }
+   ]
+  },
+  {
+   "keyword": "쿠웨이트",
+   "sources": [
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 1,
+   "press": 3,
+   "firstArticleAt": "2026-12-22T03:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이란, 8일 만에 쿠웨이트 美 기지 또 타격 \"호르무즈 침범 보복\"",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-22T04:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622982?sid=104"
+    },
+    {
+     "title": "이란 \"미국이 영공 침범해…미군 쿠웨이트 기지 공격\"",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-22T04:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000658979?sid=104"
+    },
+    {
+     "title": "미·이스라엘 회담 앞두고…이란, 쿠웨이트 기지 타격",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-22T03:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938758?sid=104"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1126,
+  "flagged": 1133,
   "matched": 470,
   "avgLeadMin": 644,
   "recent": [
