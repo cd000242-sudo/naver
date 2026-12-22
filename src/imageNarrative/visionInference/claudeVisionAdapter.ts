@@ -152,13 +152,17 @@ export async function runClaudeVision(
         { signal: internal.signal },
       );
       // Each reply is billable, even if its JSON needs repair. Count the photo only once.
+      const usage: typeof message.usage & {
+        cache_creation_input_tokens?: number | null;
+        cache_read_input_tokens?: number | null;
+      } = message.usage;
       trackImageNarrativeUsage('claude', {
         model: VISION_MODELS.CLAUDE_SONNET,
         images: attempt === 1 ? 1 : 0,
-        inputTokens: message.usage?.input_tokens,
-        outputTokens: message.usage?.output_tokens,
-        cacheCreationTokens: message.usage?.cache_creation_input_tokens ?? 0,
-        cacheReadTokens: message.usage?.cache_read_input_tokens ?? 0,
+        inputTokens: usage?.input_tokens,
+        outputTokens: usage?.output_tokens,
+        cacheCreationTokens: usage?.cache_creation_input_tokens ?? 0,
+        cacheReadTokens: usage?.cache_read_input_tokens ?? 0,
       });
       text = pickClaudeAnswerText(message);
       if (!text) throw new Error('Claude returned no text block');
