@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T01:27:44.640Z",
+ "builtAt": "2026-12-22T01:37:49.486Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,18 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 19,
  "candidates": [
+  {
+   "keyword": "김민석 학생 소통",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 93,
+   "recent20": 17,
+   "press": 73,
+   "firstArticleAt": "2026-12-22T00:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김민석 \"탄핵 과정 지적 겸허히 받들어···청년과의 대화에 노력할 것...",
+     "press": "todaykorea.co.kr",
+     "publishedAt": "2026-12-22T01:34:00.000Z",
+     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410777"
+    },
+    {
+     "title": "김민석, 대학생 총궐기 하루 앞두고 \"질책으로 이해… 학생들과 소통 희...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-22T01:34:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459487"
+    },
+    {
+     "title": "국힘 “대학생들 조희대 탄핵 규탄 목소리…민주당, 여론전으로 무마하...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-22T01:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771564?sid=100"
+    }
+   ]
+  },
   {
    "keyword": "코스피 하락 출발",
    "sources": [
-    "nate",
-    "daum"
+    "nate"
    ],
-   "articles90": 77,
-   "recent20": 5,
-   "press": 62,
-   "firstArticleAt": "2026-12-22T00:02:00.000Z",
+   "articles90": 71,
+   "recent20": 3,
+   "press": 59,
+   "firstArticleAt": "2026-12-22T00:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -44,98 +75,34 @@
    ]
   },
   {
-   "keyword": "삼성전자 SK하이닉스 하락",
+   "keyword": "대학가 조희대 탄핵 규탄",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 41,
-   "recent20": 3,
-   "press": 38,
-   "firstArticleAt": "2026-12-22T00:00:00.000Z",
+   "articles90": 66,
+   "recent20": 20,
+   "press": 52,
+   "firstArticleAt": "2026-12-22T00:32:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "[메가이슈] 美 반도체 수출통제법 하원 통과…삼성·SK하이닉스 '양날의...",
-     "press": "megaeconomy.co.kr",
-     "publishedAt": "2026-12-22T01:26:00.000Z",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065575586339374"
+     "title": "김민석 \"탄핵 과정 지적 겸허히 받들어···청년과의 대화에 노력할 것...",
+     "press": "todaykorea.co.kr",
+     "publishedAt": "2026-12-22T01:34:00.000Z",
+     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410777"
     },
     {
-     "title": "'美 반도체 수출 규제 영향' 코스피, 장 초반 1%대 하락…“산타랠리 코...",
-     "press": "segye.com",
-     "publishedAt": "2026-12-22T01:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184919?sid=101"
+     "title": "[대학가 분노] 연세대 학생총회, 5시간여 논의 끝에 대법원장 탄핵소추...",
+     "press": "biztribune.co.kr",
+     "publishedAt": "2026-12-22T01:34:00.000Z",
+     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364852"
     },
     {
-     "title": "코스피, 5,200선 내림세…코스닥도 하락",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-22T01:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938700?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 규탄 확산",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 44,
-   "recent20": 9,
-   "press": 36,
-   "firstArticleAt": "2026-12-22T00:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "환갑된 민주세력, 이제 대학생들에 드잡이질...\"조희대 비판 안 하냐?\"",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-22T01:26:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=134976"
-    },
-    {
-     "title": "이언주 \"대법원장 탄핵소추 끝까지 반대 못한 점 반성…더 늦기 전에 수...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-22T01:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124164?sid=100"
-    },
-    {
-     "title": "대학가 ‘탄핵 규탄’에 與 일각서 잇단 반론…金 “다른 의견 존중”",
-     "press": "kukinews.com",
-     "publishedAt": "2026-12-22T01:18:00.000Z",
-     "link": "https://www.kukinews.com/article/view/kuk202612220044?mtm_campaign=naver"
-    }
-   ]
-  },
-  {
-   "keyword": "김민석 대표의 입장 발표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 69,
-   "recent20": 24,
-   "press": 35,
-   "firstArticleAt": "2026-12-22T00:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김민석 대표, 전국 대학 총학생회 공동행동 집회와 관련 입장 발표 기자...",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-22T01:24:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3789425"
-    },
-    {
-     "title": "전국 대학 총학생회 공동행동 집회 관련 입장 발표하는 김민석 대표",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-22T01:24:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3789430"
-    },
-    {
-     "title": "[뉴스1 PICK] 대학생 총궐기 하루 앞두고 김민석 \"학생들 만나겠다\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T01:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009358508?sid=100"
+     "title": "청와대, 대학가 曺 탄핵 반발에 거리두기…\"헌재가 판단할 문제\"",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-22T01:34:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=734892"
     }
    ]
   },
@@ -144,45 +111,52 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 46,
-   "recent20": 10,
-   "press": 33,
-   "firstArticleAt": "2026-12-22T00:00:00.000Z",
+   "articles90": 42,
+   "recent20": 7,
+   "press": 34,
+   "firstArticleAt": "2026-12-22T00:11:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국힘, 한준호 지역구 사무실서 \"부끄럽다. 사퇴하라\"",
-     "press": "jasm.co.kr",
-     "publishedAt": "2026-12-22T01:22:00.000Z",
-     "link": "https://www.jasm.co.kr/news/view/328872/?sc=Naver"
+     "title": "국민의힘, 한준호 지역구 찾아 사퇴 공세…\"거짓말·자질 논란 책임져야...",
+     "press": "hansbiz.co.kr",
+     "publishedAt": "2026-12-22T01:32:00.000Z",
+     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897117"
     },
     {
-     "title": "한준호 지역구 몰려간 국힘 \"거짓말로 국민 속이는 한준호 정권\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-22T01:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543661?sid=100"
+     "title": "韓 지역구 찾은 국힘 “거짓말로 국민 속이는 ‘한준호 정권’”…사퇴...",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-22T01:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003065718?sid=100"
     },
     {
-     "title": "끝나지 않은 '한준호 논란'…국힘, 지역 사무실 앞까지 찾아가",
-     "press": "wolyo.co.kr",
-     "publishedAt": "2026-12-22T01:20:00.000Z",
-     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322523"
+     "title": "국민의힘, 한준호 지역구서 장외투쟁…장관 사퇴·대법원장 탄핵 기각 ...",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-22T01:27:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=328009"
     }
    ]
   },
   {
    "keyword": "데스틴파워",
    "sources": [
+    "signal.bz",
     "google"
    ],
-   "articles90": 24,
-   "recent20": 2,
-   "press": 22,
-   "firstArticleAt": "2026-12-22T00:02:00.000Z",
+   "articles90": 23,
+   "recent20": 1,
+   "press": 21,
+   "firstArticleAt": "2026-12-22T00:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[상승주] 데스틴파워 상장 첫날 114%↑…비트맥스 상한가",
+     "press": "newstnt.com",
+     "publishedAt": "2026-12-22T01:28:00.000Z",
+     "link": "https://www.newstnt.com/news/articleView.html?idxno=735324"
+    },
     {
      "title": "[특징주] 데스틴파워, 코스닥 상장 첫날 공모가 대비 113% 급등",
      "press": "ajunews.com",
@@ -194,12 +168,38 @@
      "press": "pinpointnews.co.kr",
      "publishedAt": "2026-12-22T01:12:00.000Z",
      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516629"
+    }
+   ]
+  },
+  {
+   "keyword": "중앙대 학생총회",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 19,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-22T00:12:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "‘이 대통령 모교’ 중앙대도 탄핵 규탄…대학가 확산",
+     "press": "metroseoul.co.kr",
+     "publishedAt": "2026-12-22T01:28:00.000Z",
+     "link": "https://www.metroseoul.co.kr/article/20261222500216"
     },
     {
-     "title": "[투데이's 특징주] 데스틴파워, 코스닥 상장 첫날 160%대 강세",
-     "press": "todaykorea.co.kr",
-     "publishedAt": "2026-12-22T01:02:00.000Z",
-     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410772"
+     "title": "대학 30여 곳, 내일 총궐기...학생총회도 잇따라",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-22T01:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450211?sid=102"
+    },
+    {
+     "title": "'李 대통령 모교' 중앙대까지 가결…대학가 '曺 탄핵 규탄' 확산",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-22T01:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144847?sid=102"
     }
    ]
   },
@@ -209,14 +209,20 @@
     "nate"
    ],
    "articles90": 10,
-   "recent20": 0,
+   "recent20": 1,
    "press": 10,
-   "firstArticleAt": "2026-12-22T00:04:00.000Z",
+   "firstArticleAt": "2026-12-22T00:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "마르티네스 전 포르투갈 감독, 미국 새 사령탑 선임…2030년까지 지휘",
+     "title": "포르투갈 이끌던 마르티네스 감독, 포체티노 떠난 ‘미국 감독에 선임’",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-22T01:31:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/382/0001311878"
+    },
+    {
+     "title": "마르티네스 전 포르투갈 감독, 미국 사령탑 선임…2030년까지 지휘",
      "press": "news1.kr",
      "publishedAt": "2026-12-22T01:04:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/421/0009358429"
@@ -226,22 +232,84 @@
      "press": "isplus.com",
      "publishedAt": "2026-12-22T00:57:00.000Z",
      "link": "https://m.sports.naver.com/wfootball/article/241/0003547857"
+    }
+   ]
+  },
+  {
+   "keyword": "동지 팥죽",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 8,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-22T00:24:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "오늘 동지, 팥죽 건강하게 먹으려면…삼킴 힘든 사람은 새알심 주의",
+     "press": "rapportian.com",
+     "publishedAt": "2026-12-22T01:32:00.000Z",
+     "link": "https://www.rapportian.com/news/articleView.html?idxno=243956"
     },
     {
-     "title": "네이션스리그 우승 이끈 마르티네스 前 포르투갈 감독, 미국 대표팀 감...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-22T00:50:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/448/0000658918"
+     "title": "영동 초강초등학교, 목화·팥죽 민속 체험…전통문화 배워",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-22T01:24:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3789424"
+    },
+    {
+     "title": "오늘 동지, 팥죽만 먹어야 할까?…액운 쫓고 새해 안녕 기원하는 팥 요...",
+     "press": "kizmom.com",
+     "publishedAt": "2026-12-22T01:13:00.000Z",
+     "link": "https://www.kizmom.com/news/articleView.html?idxno=114820"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1122,
-  "matched": 463,
-  "avgLeadMin": 666,
+  "flagged": 1116,
+  "matched": 466,
+  "avgLeadMin": 665,
   "recent": [
+   {
+    "keyword": "이소연 아침마당 출연",
+    "hitKeyword": "아침마당 김미려",
+    "hitAt": "2026-12-22T10:30:00+09:00",
+    "leadMin": 1493
+   },
+   {
+    "keyword": "아침마당 조혜련",
+    "hitKeyword": "아침마당 김미려",
+    "hitAt": "2026-12-22T10:30:00+09:00",
+    "leadMin": 83
+   },
+   {
+    "keyword": "한국인 피의자 46명 송환",
+    "hitKeyword": "캄보디아 피의자 송환",
+    "hitAt": "2026-12-22T10:30:00+09:00",
+    "leadMin": 73
+   },
+   {
+    "keyword": "아침마당 조혜련 출연",
+    "hitKeyword": "아침마당 김미려",
+    "hitAt": "2026-12-22T10:30:00+09:00",
+    "leadMin": 73
+   },
+   {
+    "keyword": "삼성전자 SK하이닉스 하락",
+    "hitKeyword": "삼성전자 HBM 추월 전망",
+    "hitAt": "2026-12-22T10:30:00+09:00",
+    "leadMin": 22
+   },
+   {
+    "keyword": "챤미나 아일랜드와 7개월째",
+    "hitKeyword": "챤미나 이혼 협의",
+    "hitAt": "2026-12-22T10:30:00+09:00",
+    "leadMin": 22
+   },
    {
     "keyword": "미 의회 반도체 수출통제",
     "hitKeyword": "미국 반도체 수출통제법 가결",
@@ -265,42 +333,6 @@
     "hitKeyword": "이지혜 딸 무대 취소",
     "hitAt": "2026-12-22T10:00:00+09:00",
     "leadMin": 13
-   },
-   {
-    "keyword": "행정",
-    "hitKeyword": "선장 성추행 정직 적법",
-    "hitAt": "2026-12-22T09:30:00+09:00",
-    "leadMin": 1272
-   },
-   {
-    "keyword": "캄보디아 마약왕 송환",
-    "hitKeyword": "캄보디아 마약왕 송환",
-    "hitAt": "2026-12-22T09:30:00+09:00",
-    "leadMin": 53
-   },
-   {
-    "keyword": "에일리와 최시훈 이혼",
-    "hitKeyword": "에일리 최시훈 이혼",
-    "hitAt": "2026-12-22T09:30:00+09:00",
-    "leadMin": 43
-   },
-   {
-    "keyword": "캄보디아 146명 송환",
-    "hitKeyword": "캄보디아 마약왕 송환",
-    "hitAt": "2026-12-22T09:30:00+09:00",
-    "leadMin": 23
-   },
-   {
-    "keyword": "이란 쿠웨이트 미군기지 공격",
-    "hitKeyword": "이란 미군기지 공격",
-    "hitAt": "2026-12-22T09:30:00+09:00",
-    "leadMin": 23
-   },
-   {
-    "keyword": "동지 팥죽",
-    "hitKeyword": "동지 팥죽 효능",
-    "hitAt": "2026-12-22T09:30:00+09:00",
-    "leadMin": 23
    }
   ]
  }
