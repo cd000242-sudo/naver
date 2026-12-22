@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T22:00:37.662Z",
+ "builtAt": "2026-12-22T22:10:41.595Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,38 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "대법원장 탄핵 반대",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 32,
-   "recent20": 2,
-   "press": 25,
-   "firstArticleAt": "2026-12-22T20:36:00.000Z",
+   "articles90": 39,
+   "recent20": 9,
+   "press": 32,
+   "firstArticleAt": "2026-12-22T20:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울대 이어 서강대·경희대·이화여대 '대법원장 탄핵 규탄 결의안' 가...",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-22T21:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983828?sid=102"
+     "title": "서울대 등 5개 대학도 '탄핵 규탄' 결의 가결…결의 대학 9곳으로",
+     "press": "mbn.co.kr",
+     "publishedAt": "2026-12-22T22:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983830?sid=102"
     },
     {
-     "title": "서강대·경희대·단국대·이화여대도 '曺 탄핵 규탄'…밤샘 총회 가결",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-22T21:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144926?sid=102"
+     "title": "민주당 김민석·한병도, 조희대 탄핵 소통과 일몰 민생법안 처리 촉구",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-22T22:08:00.000Z",
+     "link": "http://www.breaknews.com/1263060"
     },
     {
-     "title": "서울대·서강대·경희대 등 밤사이 5곳 가세...조희대 탄핵소추 규탄 대...",
-     "press": "ikbc.co.kr",
-     "publishedAt": "2026-12-22T21:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/660/0000124232?sid=102"
+     "title": "‘탄핵 철회’ 언급한 이언주에 조국혁신당 “정치적 손절 빠르기로 유...",
+     "press": "ichannela.com",
+     "publishedAt": "2026-12-22T22:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/449/0000371653?sid=100"
     }
    ]
   },
@@ -47,13 +48,19 @@
    "sources": [
     "google"
    ],
-   "articles90": 22,
-   "recent20": 8,
-   "press": 20,
-   "firstArticleAt": "2026-12-22T20:35:00.000Z",
+   "articles90": 20,
+   "recent20": 7,
+   "press": 19,
+   "firstArticleAt": "2026-12-22T20:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "스페이스X, 로켓 1·2단 모두 회수…우주발사 비용 혁명 성큼",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-22T22:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005781551?sid=105"
+    },
     {
      "title": "스페이스X, 1·2단 로켓 모두 회수…인류 첫 ‘더블 캐치’ 성공",
      "press": "dailian.co.kr",
@@ -61,48 +68,10 @@
      "link": "https://n.news.naver.com/mnews/article/119/0003169564?sid=104"
     },
     {
-     "title": "스페이스X, 세계 최초 우주 로켓 1·2단부 완전 회수…더블캐치 성공",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-22T21:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005459191?sid=104"
-    },
-    {
      "title": "스페이스X, 사상 첫 '더블캐치'…우주선 완전 재사용 길열어(종합)",
      "press": "yna.co.kr",
      "publishedAt": "2026-12-22T21:54:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016515397?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "이강인 올해의 선수 수상",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-22T20:42:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이강인, KFA 올해의 선수 2년 연속…합산 41.7점으로 엄지성·손흥민 앞...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-22T21:50:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854412"
-    },
-    {
-     "title": "'2년 연속 수상' 이강인, 엄지성과 손흥민 제치고 KFA '올해의 선수'",
-     "press": "thesportstimes.co.kr",
-     "publishedAt": "2026-12-22T21:46:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/472/0000042965"
-    },
-    {
-     "title": "[오피셜] ‘韓축구 에이스’ 이강인, KFA 올해의 선수 선정…기성용·손...",
-     "press": "goal.com",
-     "publishedAt": "2026-12-22T20:42:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/216/0000144554"
     }
    ]
   },
@@ -138,78 +107,44 @@
      "link": "https://www.etoday.co.kr/news/view/2664246"
     }
    ]
-  },
-  {
-   "keyword": "최시훈 에일리 이혼 이유",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-22T20:53:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "팬들 말렸던 에일리 최시훈 ‘초고속 사랑’ 끝났을 뿐 “만나서 행복→...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-22T21:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001199371"
-    },
-    {
-     "title": "에일리 최시훈 주변이 밝힌 이혼 이유 “귀책 사유 NO, 있었다면 소송했...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-22T21:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001199370"
-    },
-    {
-     "title": "뒤숭숭한 연말..양홍원·에일리·애쉬 아일랜드, 가요계 들이닥친 '줄파...",
-     "press": "starnewskorea.com",
-     "publishedAt": "2026-12-22T21:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/108/0003497219"
-    }
-   ]
-  },
-  {
-   "keyword": "우크라이나 탄도미사일 실전",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-22T20:55:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "우크라, 자체 개발 탄도미사일 첫 타격 성공…러 드론기지 명중",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-22T21:14:00.000Z",
-     "link": "https://www.ajunews.com/view/20261223061127960"
-    },
-    {
-     "title": "우크라 \"자체 탄도미사일로 타격 성공...미국 요격미사일 곧 도착\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T21:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450685?sid=104"
-    },
-    {
-     "title": "“첫 명중, 100% 성공” 들뜬 젤렌스키…우크라, 독자 개발 탄도미사일...",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-22T20:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003711472?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1155,
-  "matched": 492,
-  "avgLeadMin": 708,
+  "flagged": 1152,
+  "matched": 495,
+  "avgLeadMin": 712,
   "recent": [
+   {
+    "keyword": "헌재 재판소원 첫 선고",
+    "hitKeyword": "헌재 재판소원 첫 선고",
+    "hitAt": "2026-12-23T07:00:00+09:00",
+    "leadMin": 1132
+   },
+   {
+    "keyword": "KFA 시상식 모레노",
+    "hitKeyword": "이강인 KFA 수상",
+    "hitAt": "2026-12-23T07:00:00+09:00",
+    "leadMin": 976
+   },
+   {
+    "keyword": "KFA 모레노 감독",
+    "hitKeyword": "이강인 KFA 수상",
+    "hitAt": "2026-12-23T07:00:00+09:00",
+    "leadMin": 935
+   },
+   {
+    "keyword": "모레노 감독 KFA 참석",
+    "hitKeyword": "이강인 KFA 수상",
+    "hitAt": "2026-12-23T07:00:00+09:00",
+    "leadMin": 894
+   },
+   {
+    "keyword": "이강인, 2년 연속 올해의 선수",
+    "hitKeyword": "이강인 KFA 수상",
+    "hitAt": "2026-12-23T07:00:00+09:00",
+    "leadMin": 372
+   },
    {
     "keyword": "트럼프 곡괭이산 위협 이란 대응",
     "hitKeyword": "트럼프 적십자 매입 논란",
@@ -239,36 +174,6 @@
     "hitKeyword": "산업용 전기료 지역 차등",
     "hitAt": "2026-12-23T06:30:00+09:00",
     "leadMin": 1017
-   },
-   {
-    "keyword": "2차 이전 계획 23일 발표",
-    "hitKeyword": "12월 23일 띠별 운세",
-    "hitAt": "2026-12-23T06:00:00+09:00",
-    "leadMin": 8995
-   },
-   {
-    "keyword": "이창용 한은 지방이전 비판",
-    "hitKeyword": "공공기관 지방이전 추진",
-    "hitAt": "2026-12-23T06:00:00+09:00",
-    "leadMin": 6897
-   },
-   {
-    "keyword": "한은 지방이전 반발",
-    "hitKeyword": "공공기관 지방이전 추진",
-    "hitAt": "2026-12-23T06:00:00+09:00",
-    "leadMin": 5725
-   },
-   {
-    "keyword": "지방이전 한은에 이전",
-    "hitKeyword": "공공기관 지방이전 추진",
-    "hitAt": "2026-12-23T06:00:00+09:00",
-    "leadMin": 5301
-   },
-   {
-    "keyword": "총학 공동행동 23일 총궐기",
-    "hitKeyword": "12월 23일 띠별 운세",
-    "hitAt": "2026-12-23T06:00:00+09:00",
-    "leadMin": 3231
    }
   ]
  }
