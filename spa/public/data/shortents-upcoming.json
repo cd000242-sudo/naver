@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T21:30:27.960Z",
+ "builtAt": "2026-12-22T21:40:31.024Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,35 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "대법원장 탄핵 반대 결의",
+   "keyword": "서울대 대법원장 규탄 투표",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 24,
-   "recent20": 7,
-   "press": 20,
-   "firstArticleAt": "2026-12-22T20:05:00.000Z",
+   "articles90": 6,
+   "recent20": 1,
+   "press": 6,
+   "firstArticleAt": "2026-12-22T20:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "서강대·서울대·경희대·단국대·이대…‘대법원장 탄핵 규탄’ 결의 ...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-22T21:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002838127?sid=102"
-    },
-    {
-     "title": "조희대 탄핵 규탄 대학 9곳으로… 서울대 등 5곳 추가",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-22T21:22:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459779"
-    },
     {
      "title": "서울대·서강대·경희대·단국대·이대, 曺탄핵소추 규탄 결의",
      "press": "donga.com",
      "publishedAt": "2026-12-22T21:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/020/0003771885?sid=102"
+    },
+    {
+     "title": "하룻밤 새 5개 대학 '조희대 탄핵 규탄' 가결…7개 대학 총회에 총궐기...",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-22T21:18:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907762"
+    },
+    {
+     "title": "서울대도 '탄핵 규탄' 결의…오늘 총궐기 행진",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-22T21:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412462?sid=102"
     }
    ]
   },
@@ -48,7 +49,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-22T20:55:00.000Z",
    "exclusive": false,
@@ -77,10 +78,40 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1152,
-  "matched": 489,
-  "avgLeadMin": 700,
+  "flagged": 1153,
+  "matched": 494,
+  "avgLeadMin": 706,
   "recent": [
+   {
+    "keyword": "트럼프 곡괭이산 위협 이란 대응",
+    "hitKeyword": "트럼프 적십자 매입 논란",
+    "hitAt": "2026-12-23T06:30:00+09:00",
+    "leadMin": 1887
+   },
+   {
+    "keyword": "트럼프 무연탄 관세",
+    "hitKeyword": "트럼프 적십자 매입 논란",
+    "hitAt": "2026-12-23T06:30:00+09:00",
+    "leadMin": 1343
+   },
+   {
+    "keyword": "AI 에이전트 협력",
+    "hitKeyword": "AI 에이전트 딸 생성",
+    "hitAt": "2026-12-23T06:30:00+09:00",
+    "leadMin": 1144
+   },
+   {
+    "keyword": "산업용 지역요금제",
+    "hitKeyword": "산업용 전기료 지역 차등",
+    "hitAt": "2026-12-23T06:30:00+09:00",
+    "leadMin": 1070
+   },
+   {
+    "keyword": "산업용 지역요금제 브리핑",
+    "hitKeyword": "산업용 전기료 지역 차등",
+    "hitAt": "2026-12-23T06:30:00+09:00",
+    "leadMin": 1017
+   },
    {
     "keyword": "2차 이전 계획 23일 발표",
     "hitKeyword": "12월 23일 띠별 운세",
@@ -110,36 +141,6 @@
     "hitKeyword": "12월 23일 띠별 운세",
     "hitAt": "2026-12-23T06:00:00+09:00",
     "leadMin": 3231
-   },
-   {
-    "keyword": "총학 23일 탄핵 반대",
-    "hitKeyword": "12월 23일 띠별 운세",
-    "hitAt": "2026-12-23T06:00:00+09:00",
-    "leadMin": 3191
-   },
-   {
-    "keyword": "총학 공동행동 23일",
-    "hitKeyword": "12월 23일 띠별 운세",
-    "hitAt": "2026-12-23T06:00:00+09:00",
-    "leadMin": 3151
-   },
-   {
-    "keyword": "23일 총학 탄핵 반대",
-    "hitKeyword": "12월 23일 띠별 운세",
-    "hitAt": "2026-12-23T06:00:00+09:00",
-    "leadMin": 2814
-   },
-   {
-    "keyword": "총학 공동행동 23일 탄핵반대",
-    "hitKeyword": "12월 23일 띠별 운세",
-    "hitAt": "2026-12-23T06:00:00+09:00",
-    "leadMin": 2803
-   },
-   {
-    "keyword": "AI 해킹 도구 아르텍스",
-    "hitKeyword": "AI 해킹 현금 확보 경고",
-    "hitAt": "2026-12-23T06:00:00+09:00",
-    "leadMin": 2753
    }
   ]
  }
