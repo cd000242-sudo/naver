@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T16:58:54.427Z",
+ "builtAt": "2026-12-22T17:08:57.416Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,42 +15,43 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 31,
+   "articles90": 28,
    "recent20": 2,
-   "press": 24,
-   "firstArticleAt": "2026-12-22T15:29:00.000Z",
+   "press": 23,
+   "firstArticleAt": "2026-12-22T15:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "충남 서천 규모 3.6 지진...\"집 흔들렸다\" 댓글 잇따라",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-22T17:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450652?sid=102"
+    },
+    {
+     "title": "충남 서천 규모 3.6 지진...\"집 통째로 흔들렸다\" 댓글도",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-22T17:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450651?sid=102"
+    },
     {
      "title": "충남 서천 규모 3.6 지진‥기상청 \"피해 유의\"",
      "press": "imnews.imbc.com",
      "publishedAt": "2026-12-22T16:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/214/0001543844?sid=102"
-    },
-    {
-     "title": "충남 서천서 규모 3.6 지진‥중대본 '비상 1단계' 발령",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-22T16:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543843?sid=102"
-    },
-    {
-     "title": "한밤 충남 서천서 규모 3.6 지진…중대본 1단계 가동·위기경보 ‘경계...",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-22T16:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004695661?sid=102"
     }
    ]
   },
   {
-   "keyword": "서울대 총회 규탄 결의",
+   "keyword": "서울대 총회, 탄핵 규탄 결의",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 65,
-   "recent20": 1,
-   "press": 18,
-   "firstArticleAt": "2026-12-22T15:29:00.000Z",
+   "articles90": 51,
+   "recent20": 0,
+   "press": 14,
+   "firstArticleAt": "2026-12-22T15:39:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -73,43 +74,11 @@
      "link": "https://n.news.naver.com/mnews/article/629/0000564498?sid=102"
     }
    ]
-  },
-  {
-   "keyword": "선관위 투표록 변조 구속",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-22T15:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'투표록 위·변조' 선관위 직원 1명 구속...2명 영장 기각",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T16:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450644?sid=102"
-    },
-    {
-     "title": "'투표록 위·변조' 선관위 공무원 1명 구속…2명은 기각",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-22T15:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005459136?sid=102"
-    },
-    {
-     "title": "'투표록 변조' 선관위 직원 1명 구속… 2명은 영장 기각",
-     "press": "lawtimes.co.kr",
-     "publishedAt": "2026-12-22T15:32:00.000Z",
-     "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231625"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1150,
+  "flagged": 1151,
   "matched": 473,
   "avgLeadMin": 605,
   "recent": [
