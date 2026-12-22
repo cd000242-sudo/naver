@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T16:08:35.573Z",
+ "builtAt": "2026-12-22T16:18:40.667Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 69,
-   "recent20": 7,
-   "press": 44,
+   "articles90": 72,
+   "recent20": 8,
+   "press": 45,
    "firstArticleAt": "2026-12-22T14:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "충남 서천 동쪽 9㎞서 규모 3.6 지진…올해 한반도 최대 규모(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T16:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014400909?sid=102"
+    },
+    {
+     "title": "충남 서천서 규모 3.6 지진…행안부, 중대본 비상 1단계 가동",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-22T16:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006429597?sid=102"
+    },
+    {
      "title": "기상청 \"서천 규모 3.6 지진에 충남서 흔들림 신고 6건…188곳 재난문자...",
      "press": "fnnews.com",
      "publishedAt": "2026-12-22T16:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005623358?sid=102"
-    },
-    {
-     "title": "자정 직전 서천 덮친 규모 3.6 지진…충남·전북 잠 깨웠다",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-22T16:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004223050?sid=102"
-    },
-    {
-     "title": "충남 서천 규모 3.6 지진…기상청 \"안전 유의\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-22T16:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938950?sid=103"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "nate"
    ],
-   "articles90": 69,
-   "recent20": 14,
+   "articles90": 79,
+   "recent20": 25,
    "press": 28,
-   "firstArticleAt": "2026-12-22T15:17:00.000Z",
+   "firstArticleAt": "2026-12-22T15:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울대·서강대, 학생총회서 탄핵 규탄 결의안 가결",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-22T16:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938951?sid=102"
+     "title": "서울대 학생총회, '대법원장 탄핵소추 규탄 결의안' 개표",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-22T16:15:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261223000035"
     },
     {
-     "title": "[르포] 패딩·과잠 입고 2년 만에 열린 서울대 학생총회…자정 넘어 '탄...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-22T16:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005623359?sid=102"
+     "title": "'대법원장 탄핵소추 규탄 결의안' 개표하는 서울대 학생들",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-22T16:15:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261223000033"
     },
     {
-     "title": "경희대, 5시간20분 만에 학생총회 개의…'曺 탄핵 규탄' 찬반 토론",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T16:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014400908?sid=102"
+     "title": "'대법원장 탄핵소추 규탄 결의안' 개표",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-22T16:15:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261223000034"
     }
    ]
   },
@@ -131,19 +131,19 @@
      "link": "https://n.news.naver.com/mnews/article/654/0000218605?sid=102"
     },
     {
-     "title": "구윤철 전 부총리 재산 52억…강원랜드 전 상임감사 57억",
-     "press": "newsis.com",
+     "title": "김도균 강원랜드 대표이사, 재산 18억 신고",
+     "press": "news1.kr",
      "publishedAt": "2026-12-22T15:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014400845?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/421/0009360187?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1151,
-  "matched": 477,
-  "avgLeadMin": 618,
+  "flagged": 1150,
+  "matched": 476,
+  "avgLeadMin": 612,
   "recent": [
    {
     "keyword": "동지 팥죽",
