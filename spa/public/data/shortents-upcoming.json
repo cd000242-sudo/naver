@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T18:09:18.355Z",
+ "builtAt": "2026-12-22T18:19:23.338Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,17 +8,49 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 9,
  "candidates": [
+  {
+   "keyword": "충남 서천 지진",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-22T17:04:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "충남 서천 규모 3.6 지진...\"집 통째로 흔들렸다\" 댓글도",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-22T18:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450662?sid=102"
+    },
+    {
+     "title": "충남 서천서 밤중 규모 3.6 지진…올해 한반도 최대 규모",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-22T17:58:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=547190"
+    },
+    {
+     "title": "충남 서천 규모 3.6 지진…올해 최대 규모",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-22T17:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938957?sid=103"
+    }
+   ]
+  },
   {
    "keyword": "서울대 학생총회 탄핵 규탄",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 8,
-   "firstArticleAt": "2026-12-22T16:48:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-22T17:08:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -39,38 +71,6 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-22T17:50:00.000Z",
      "link": "https://www.newspim.com/news/view/20261223000039"
-    }
-   ]
-  },
-  {
-   "keyword": "충남 서천 지진",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-22T16:40:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "충남 서천서 밤중 규모 3.6 지진…올해 한반도 최대 규모",
-     "press": "kbsm.net",
-     "publishedAt": "2026-12-22T17:58:00.000Z",
-     "link": "https://www.kbsm.net/news/view.php?idx=547190"
-    },
-    {
-     "title": "충남 서천 규모 3.6 지진…올해 최대 규모",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-22T17:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938957?sid=103"
-    },
-    {
-     "title": "충남 서천군 진도 3.6 지진발생…전국 52곳서 지진 감지",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-22T17:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003169548?sid=102"
     }
    ]
   }
