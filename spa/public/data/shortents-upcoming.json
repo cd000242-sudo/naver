@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T06:14:51.725Z",
+ "builtAt": "2026-12-22T06:25:20.392Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,56 +15,88 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 32,
-   "recent20": 11,
-   "press": 28,
-   "firstArticleAt": "2026-12-22T04:45:00.000Z",
+   "articles90": 37,
+   "recent20": 9,
+   "press": 31,
+   "firstArticleAt": "2026-12-22T04:56:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 측 “대법관 증인 채택은 재판 독립 침해…탄핵 사유, 국회가 증...",
-     "press": "donga.com",
-     "publishedAt": "2026-12-22T06:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771631?sid=102"
+     "title": "대법원장 탄핵심판 공방 본격화… 증인신문 놓고 장외 격돌",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-22T06:22:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612221517036840454"
     },
     {
-     "title": "조희대 측, 입증계획 제출…\"대법관 증인채택 반대\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-22T06:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938804?sid=102"
+     "title": "조희대 탄핵심판, 양측 입증계획 오늘 제출…헌법재판관들 내주 논의",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-22T06:20:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890146"
     },
     {
-     "title": "조희대 측, 헌재에 '대법원 회의 관련 신문하면 사법독립 침해'",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-22T06:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550820?sid=101"
+     "title": "조희대 측 \"대법관·연구관 증인신문 반대\"…헌재에 입증계획 제출",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-22T06:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000564366?sid=102"
     }
    ]
   },
   {
-   "keyword": "2027년 경제정책 방향 브리핑",
+   "keyword": "미국 반도체 수출통제 대응",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 44,
-   "recent20": 9,
+   "articles90": 21,
+   "recent20": 3,
    "press": 18,
-   "firstArticleAt": "2026-12-22T05:20:00.000Z",
+   "firstArticleAt": "2026-12-22T05:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미국보다 느릴 뿐 안 가는게 아니다, 타이밍은? [투자전략 따라잡기]",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-22T06:17:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550824?sid=101"
+    },
+    {
+     "title": "\"中, 미 반도체장비 추가 수출통제에 양대 메모리사 소집\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-22T06:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016514513?sid=104"
+    },
+    {
+     "title": "미국 반도체 수출통제법에…정부-업계 대응전략 논의",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-22T06:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012318106?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "2027 경제정책방향 브리핑",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 37,
+   "recent20": 7,
+   "press": 13,
+   "firstArticleAt": "2026-12-22T05:23:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[2027 경제정책] 내년 공적주택 22만가구 공급·48만가구 개보수…119만...",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-22T06:14:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2034160"
+    },
     {
      "title": "[2027 경제정책방향] 정부, 국내 증시 체질 개선…장기투자 유인부터 주...",
      "press": "ziksir.com",
      "publishedAt": "2026-12-22T06:12:00.000Z",
      "link": "https://www.ziksir.com/news/articleView.html?idxno=158038"
-    },
-    {
-     "title": "[논평] 내년 경제정책, 민생 중심 전환 긍정적이나 양극화 완화는 미흡",
-     "press": "nongaek.com",
-     "publishedAt": "2026-12-22T06:10:00.000Z",
-     "link": "http://www.nongaek.com/news/articleView.html?idxno=97980"
     },
     {
      "title": "[2027 경제방향] 홍지선 국토장관 \"공적주택 119만가구 더 빠르고 확실하...",
@@ -75,46 +107,15 @@
    ]
   },
   {
-   "keyword": "미국 반도체 수출통제 대응",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 20,
-   "recent20": 3,
-   "press": 18,
-   "firstArticleAt": "2026-12-22T04:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "미국 반도체 수출통제법에…정부-업계 대응전략 논의",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-22T06:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012318106?sid=101"
-    },
-    {
-     "title": "美의회, 對中 반도체 통제 동맹국까지 확대…韓 메모리·장비업계 '희비...",
-     "press": "seouleconews.com",
-     "publishedAt": "2026-12-22T06:02:00.000Z",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95817"
-    },
-    {
-     "title": "美 반도체 수출통제 강화...산업부, 국내 업계와 대응 전략 논의",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-22T06:00:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=328075"
-    }
-   ]
-  },
-  {
    "keyword": "한국은행 지방이전 반대",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 18,
-   "recent20": 4,
-   "press": 11,
-   "firstArticleAt": "2026-12-22T04:48:00.000Z",
+   "articles90": 17,
+   "recent20": 3,
+   "press": 10,
+   "firstArticleAt": "2026-12-22T04:57:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -139,17 +140,23 @@
    ]
   },
   {
-   "keyword": "KFA 시상식 모레노",
+   "keyword": "KFA 모레노 감독",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-22T05:00:00.000Z",
+   "articles90": 25,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-22T04:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[포토] 손정범-모레노 감독, 영광스러운 순간",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-22T06:22:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/076/0004477313"
+    },
     {
      "title": "KFA 시상식 참석한 모레노 감독",
      "press": "yna.co.kr",
@@ -157,23 +164,17 @@
      "link": "https://m.sports.naver.com/kfootball/article/001/0016514257"
     },
     {
-     "title": "축구협회 시상식 참석한 모레노 감독",
-     "press": "newsis.com",
+     "title": "모레노 감독과 악수 나누는 이용수 축구협회 회장직무대행",
+     "press": "news1.kr",
      "publishedAt": "2026-12-22T05:09:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/003/0014399641"
-    },
-    {
-     "title": "KFA 시상식서 만난 모레노 감독과 김기동 감독",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T05:02:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/001/0016514211"
+     "link": "https://m.sports.naver.com/kfootball/article/421/0009359226"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1130,
+  "flagged": 1132,
   "matched": 463,
   "avgLeadMin": 614,
   "recent": [
