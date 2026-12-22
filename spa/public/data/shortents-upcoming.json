@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T16:38:47.806Z",
+ "builtAt": "2026-12-22T16:48:50.856Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,41 +15,40 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 51,
-   "recent20": 5,
-   "press": 37,
-   "firstArticleAt": "2026-12-22T15:10:00.000Z",
+   "articles90": 39,
+   "recent20": 3,
+   "press": 28,
+   "firstArticleAt": "2026-12-22T15:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "충남 서천 규모 3.6 지진‥기상청 \"피해 유의\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-22T16:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543844?sid=102"
+    },
+    {
+     "title": "충남 서천서 규모 3.6 지진‥중대본 '비상 1단계' 발령",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-22T16:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543843?sid=102"
+    },
     {
      "title": "한밤 충남 서천서 규모 3.6 지진…중대본 1단계 가동·위기경보 ‘경계...",
      "press": "sedaily.com",
      "publishedAt": "2026-12-22T16:34:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004695661?sid=102"
-    },
-    {
-     "title": "행안부, 서천 지진에 중대본 1단계 가동…한준호 \"신속 대응\" 긴급지시",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-22T16:26:00.000Z",
-     "link": "https://www.ajunews.com/view/20261223010033826"
-    },
-    {
-     "title": "충남 서천 규모 3.6 지진…올해 한반도 최대 규모 지진",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-22T16:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938952?sid=102"
     }
    ]
   },
   {
    "keyword": "서울대 총회 규탄 결의",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 79,
-   "recent20": 6,
+   "recent20": 1,
    "press": 24,
    "firstArticleAt": "2026-12-22T15:20:00.000Z",
    "exclusive": false,
@@ -81,7 +80,7 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 1,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-22T15:32:00.000Z",
    "exclusive": false,
@@ -110,9 +109,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1154,
-  "matched": 476,
-  "avgLeadMin": 612,
+  "flagged": 1152,
+  "matched": 474,
+  "avgLeadMin": 605,
   "recent": [
    {
     "keyword": "동지 팥죽",
