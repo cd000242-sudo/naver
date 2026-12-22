@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T22:30:50.962Z",
+ "builtAt": "2026-12-22T22:40:54.485Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 14,
  "candidates": [
   {
-   "keyword": "대법원장 탄핵 규탄 결의",
+   "keyword": "대법원장 탄핵 반대",
    "sources": [
     "nate"
    ],
-   "articles90": 39,
-   "recent20": 8,
-   "press": 31,
-   "firstArticleAt": "2026-12-22T21:05:00.000Z",
+   "articles90": 41,
+   "recent20": 13,
+   "press": 35,
+   "firstArticleAt": "2026-12-22T21:11:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "“대법원장 탄핵 규탄” 이화여대 2년 만의 학생총회… 밤샘 끝 가결",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-22T22:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004017043?sid=102"
+     "title": "[오늘의 신문] 서울대 2,310명 탄핵소추 규탄·정부 민생대책 50조원·내...",
+     "press": "kor.theasian.asia",
+     "publishedAt": "2026-12-22T22:38:00.000Z",
+     "link": "http://kor.theasian.asia/archives/426847"
     },
     {
-     "title": "서울대 학생총회, 대법원장 탄핵소추 규탄 결의안 가결",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T22:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009360376?sid=102"
+     "title": "조희대 대법원장 탄핵소추에 제주대도 전체학생총회 소집[초유의 대법원...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-22T22:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005623406?sid=102"
     },
     {
-     "title": "서울대·서강대·경희대·단국대·이화여대, 조희대 탄핵소추 규탄 결의...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-22T22:24:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791795"
+     "title": "“여러분의 용기에 존경을…” 대학가 탄핵소추 규탄에 목소리 낸 걸그...",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-22T22:36:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1185576"
+    }
+   ]
+  },
+  {
+   "keyword": "국제유가 중동 충돌 급등",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-22T21:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "OIL값 '급등' 속...금값 '하락', 은값 '뚝' vs 비트코인 '껑충'",
+     "press": "choicenews.co.kr",
+     "publishedAt": "2026-12-22T22:32:00.000Z",
+     "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174262"
+    },
+    {
+     "title": "국제유가, 중동 무력충돌 격화에 3%대 상승…브렌트유 5일 연속 상승",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-22T22:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005623397?sid=104"
+    },
+    {
+     "title": "중동 무력 충돌 격화에 국제유가 3% 넘게 급등...브렌트유 5일 연속 상승",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-22T21:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450694?sid=104"
     }
    ]
   },
@@ -74,14 +106,52 @@
      "link": "https://n.news.naver.com/mnews/article/021/0002841918?sid=104"
     }
    ]
+  },
+  {
+   "keyword": "이강인 2년 연속 KFA 올해의 선수",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-22T21:46:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[오피셜] \"강인아 축하해\"...아틀레티코 공식발표! 이강인 'KFA 올해의 선...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-22T22:14:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/117/0004135328"
+    },
+    {
+     "title": "이강인, KFA 올해의 선수 2년 연속…합산 41.7점으로 엄지성·손흥민 앞...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-22T21:50:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854412"
+    },
+    {
+     "title": "'2년 연속 수상' 이강인, 엄지성과 손흥민 제치고 KFA '올해의 선수'",
+     "press": "thesportstimes.co.kr",
+     "publishedAt": "2026-12-22T21:46:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/472/0000042965"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1151,
-  "matched": 493,
-  "avgLeadMin": 709,
+  "flagged": 1153,
+  "matched": 494,
+  "avgLeadMin": 708,
   "recent": [
+   {
+    "keyword": "최시훈 에일리 이혼 이유",
+    "hitKeyword": "에일리 최시훈 합의 이혼",
+    "hitAt": "2026-12-23T07:30:00+09:00",
+    "leadMin": 29
+   },
    {
     "keyword": "헌재 재판소원 첫 선고",
     "hitKeyword": "헌재 재판소원 첫 선고",
@@ -135,12 +205,6 @@
     "hitKeyword": "산업용 전기료 지역 차등",
     "hitAt": "2026-12-23T06:30:00+09:00",
     "leadMin": 1070
-   },
-   {
-    "keyword": "산업용 지역요금제 브리핑",
-    "hitKeyword": "산업용 전기료 지역 차등",
-    "hitAt": "2026-12-23T06:30:00+09:00",
-    "leadMin": 1017
    }
   ]
  }
