@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T22:10:41.595Z",
+ "builtAt": "2026-12-22T22:20:45.330Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 17,
  "candidates": [
   {
    "keyword": "대법원장 탄핵 반대",
@@ -17,61 +17,29 @@
     "nate"
    ],
    "articles90": 39,
-   "recent20": 9,
-   "press": 32,
-   "firstArticleAt": "2026-12-22T20:45:00.000Z",
-   "exclusive": false,
+   "recent20": 10,
+   "press": 34,
+   "firstArticleAt": "2026-12-22T20:59:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "서울대 등 5개 대학도 '탄핵 규탄' 결의 가결…결의 대학 9곳으로",
+     "title": "서울대·서강대·경희대·단국대·이대, '曺탄핵소추 규탄' 결의",
+     "press": "busan.com",
+     "publishedAt": "2026-12-22T22:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/082/0001413061?sid=102"
+    },
+    {
+     "title": "조희대 탄핵소추 규탄 공식 결의 9곳으로 늘어...서울대·서강대·경희대...",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-22T22:18:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328939/?sc=Naver"
+    },
+    {
+     "title": "'조희대 탄핵 규탄' 대학생 총궐기…신촌서 국회까지 행진",
      "press": "mbn.co.kr",
-     "publishedAt": "2026-12-22T22:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983830?sid=102"
-    },
-    {
-     "title": "민주당 김민석·한병도, 조희대 탄핵 소통과 일몰 민생법안 처리 촉구",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-22T22:08:00.000Z",
-     "link": "http://www.breaknews.com/1263060"
-    },
-    {
-     "title": "‘탄핵 철회’ 언급한 이언주에 조국혁신당 “정치적 손절 빠르기로 유...",
-     "press": "ichannela.com",
-     "publishedAt": "2026-12-22T22:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/449/0000371653?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "x",
-   "sources": [
-    "google"
-   ],
-   "articles90": 20,
-   "recent20": 7,
-   "press": 19,
-   "firstArticleAt": "2026-12-22T20:46:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "스페이스X, 로켓 1·2단 모두 회수…우주발사 비용 혁명 성큼",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-22T22:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005781551?sid=105"
-    },
-    {
-     "title": "스페이스X, 1·2단 로켓 모두 회수…인류 첫 ‘더블 캐치’ 성공",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-22T21:57:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003169564?sid=104"
-    },
-    {
-     "title": "스페이스X, 사상 첫 '더블캐치'…우주선 완전 재사용 길열어(종합)",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T21:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016515397?sid=104"
+     "publishedAt": "2026-12-22T22:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983831?sid=100"
     }
    ]
   },
@@ -82,7 +50,7 @@
     "google"
    ],
    "articles90": 3,
-   "recent20": 2,
+   "recent20": 0,
    "press": 3,
    "firstArticleAt": "2026-12-22T21:36:00.000Z",
    "exclusive": false,
@@ -111,9 +79,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1152,
-  "matched": 495,
-  "avgLeadMin": 712,
+  "flagged": 1151,
+  "matched": 494,
+  "avgLeadMin": 708,
   "recent": [
    {
     "keyword": "헌재 재판소원 첫 선고",
