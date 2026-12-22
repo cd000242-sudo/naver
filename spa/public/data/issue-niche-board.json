@@ -1,48 +1,46 @@
 {
-  "publishedAt": "2026-12-22T03:06:18.535Z",
+  "publishedAt": "2026-12-22T09:37:22.294Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
     "issues": 18,
     "candidates": 240,
     "niche": 0,
-    "preemption": 16,
+    "preemption": 13,
     "pending": 0
   },
   "freeSample": {
     "day": "2026-12-22",
-    "keywords": [
-      "스파크업:모두의 에너지"
-    ]
+    "keywords": []
   },
-  "rows": [
+  "rows": [],
+  "observations": [
     {
-      "keyword": "스파크업:모두의 에너지",
-      "issue": "에너지",
-      "topic": "에너지",
-      "lane": "realtime",
+      "keyword": "리플렉션 오브 페션뜻",
+      "issue": "리플렉션",
+      "topic": "리플렉션",
+      "lane": "tech",
       "issueType": "fresh",
       "isDerived": true,
       "origin": "autocomplete",
       "originReason": null,
       "verdict": "preemption",
-      "preemptionKind": "demand-no-volume",
+      "preemptionKind": "no-demand",
       "serp": null,
-      "documentCount": 277,
+      "documentCount": 1,
       "documentCountMeasured": true,
       "searchVolume": null,
-      "searchVolumeLt10": false,
-      "hasLiveDemand": true,
-      "demandStatus": "stable",
-      "demandRatio": 1.0659335639676466,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
       "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 2,
+      "isHot": false,
+      "frontalDocCount": 0,
       "freshFrontalCount": 0,
       "reasons": [
-        "문서수 277",
-        "데이터랩 실측 수요",
-        "선점 후보 — 경쟁 문서 277건, 수요 잡힘·검색량 미확인"
+        "문서수 1",
+        "선점 후보 — 경쟁 문서 1건, 수요 미검출"
       ],
       "evidence": [
         {
@@ -50,82 +48,1268 @@
           "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
         },
         {
-          "code": "demand",
-          "text": "데이터랩 최근 7일 수요 실측 — 7일/30일 1.1배"
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "원텍이 미국 AI 기업 리플렉션AI에 70억원을 투자해 의료기기 접목을 모색한다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "정보",
+      "adsenseFit": true,
+      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
+      "titles": {
+        "seo": {
+          "text": "리플렉션 오브 페션뜻 fashion·passion 표기별 의미 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "리플렉션 오브 페션뜻 찾는데 리플렉션 AI 70억 투자 기사가 왜 같이 뜰까요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "리플렉션 AI",
+          "searchVolume": 230,
+          "frame": "generic"
+        },
+        {
+          "keyword": "리플렉션 뜻",
+          "searchVolume": 190,
+          "frame": "generic"
+        },
+        {
+          "keyword": "리플렉션 AI 주가",
+          "searchVolume": 10,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "리플렉션 AI",
+          "searchVolume": 230,
+          "documentCount": 5680,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "리플렉션 뜻",
+          "searchVolume": 190,
+          "documentCount": 3932,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "리플렉션 AI 주가",
+          "searchVolume": 10,
+          "documentCount": 923,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": {
+        "verdict": "bad",
+        "points": [
+          {
+            "text": "1) 검색자가 원하는 것: '리플렉션 오브 페션뜻'은 끝에 '뜻'이 붙은 정보형 검색이다. 도구 URL, 구매처, 절차가 아니라 이 표현이 무슨 말인지 한두 문장으로 풀어주면 만족한다. 함께 검색되는 '리플렉션 뜻 (월 190)'도 같은 단어 풀이 수요다."
+          },
+          {
+            "text": "키워드 자체가 불분명하다. '페션'이 passion(열정)인지 fashion(패션)의 오타인지, 작품명·상품명·브랜드 문구인지 실측 값만으로는 확정할 수 없다. 원 키워드의 검색량도 제공되지 않아 수요가 있다는 근거가 없다. 출처를 확인하지 않고 쓰면 틀린 뜻풀이가 될 위험이 있다."
+          },
+          {
+            "text": "2) 광고 클릭 상태: 뜻만 확인하려는 사람이라 비교·구매·신청 단계가 아니다. '리플렉션 뜻 (월 190)' 맥락에서 뜰 법한 광고는 영어 학습 앱, 번역·사전 서비스, 또는 글 내용과 무관한 방문자 관심사 기반 광고 정도이며, 검색 의도와 맞물려 클릭될 이유가 약하다."
+          },
+          {
+            "text": "'리플렉션 AI (월 230)'와 '리플렉션 AI 주가 (월 10)'는 AI 기업이나 기술을 찾는 다른 의도로 보인다. 투자·증권 광고와 가까운 쪽은 '리플렉션 AI 주가'지만 월 10에 그치고, 뜻을 찾는 이 키워드의 방문자와도 겹치지 않는다. 한 글에 섞으면 주제만 흐려진다."
+          }
+        ],
+        "angle": "이 키워드 단독 글은 쓰지 않는 편이 낫다. 굳이 쓴다면 먼저 원 키워드를 직접 검색해 표현의 출처(작품명·상품명·문구)를 확인하고, '리플렉션 뜻'을 중심으로 반사·반영·성찰의 의미 차이와 문맥별 예문, 이 표현의 해석을 묶어라. 리플렉션 AI는 이 글에 섞지 말고 회사 소개, 제품, 상장 여부를 다루는 별도 글로 검토하라."
+      },
+      "measuredAt": "2026-12-22T09:34:52.754Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "피클 핀키",
+      "issue": "피클",
+      "topic": "피클",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 15,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "rising",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 15",
+        "선점 후보 — 경쟁 문서 15건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
         },
         {
           "code": "empty-field",
-          "text": "정면으로 다룬 글 2건 (최근 0건)"
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
         },
         {
           "code": "fresh",
           "text": "이슈 자체가 지금 뜨는 중(HOT)"
         }
       ],
-      "whySearch": null,
+      "whySearch": {
+        "text": "AI 비서 '피클'이 1000억 투자를 유치하고 KT·LG유플러스와 협력에 나섰다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
       "intentLabel": "분류 안 됨",
       "adsenseFit": null,
       "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
       "titles": {
         "seo": {
-          "text": "",
-          "frame": "generic",
-          "basis": "제목 제안 보류 — 구체적인 검색 질문과 출처 확인 필요"
+          "text": "피클 핀키 AI 비서, 7300만달러 투자와 KT·LGU+ 협력 내용",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
         },
         "home": {
-          "text": "",
-          "frame": "generic",
-          "basis": "제목 제안 보류 — 구체적인 검색 질문과 출처 확인 필요"
+          "text": "피클 핀키 AI 비서에 통신사 2곳은 손잡았는데 SKT만 다른 이유가 있네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "피클 AI",
+          "searchVolume": 562300,
+          "frame": "generic"
+        },
+        {
+          "keyword": "피클 AI 비서",
+          "searchVolume": 10850,
+          "frame": "generic"
+        },
+        {
+          "keyword": "피클 투자 유치",
+          "searchVolume": 280,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "피클 AI",
+          "searchVolume": 562300,
+          "documentCount": 62279,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "피클 AI 비서",
+          "searchVolume": 10850,
+          "documentCount": 22633,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "피클 투자 유치",
+          "searchVolume": 280,
+          "documentCount": 1319,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "피클 AI 전화 예약",
+          "searchVolume": 70,
+          "documentCount": 16049,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T09:34:52.754Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "규제합리화위원회 부위원장 직급",
+      "issue": "규제합리화위원회",
+      "topic": "규제합리화위원회",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 128,
+      "documentCountMeasured": true,
+      "searchVolume": 10,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "검색량 10",
+        "문서수 128",
+        "선점 후보 — 경쟁 문서 128건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "한성숙 총리가 전체회의를 주재하고 공공조달 규제 합리화 방안이 나왔다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "규제합리화위원회 부위원장 직급 위원장·위원과 차이 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "규제합리화위원회 부위원장 직급 찾다 보면 위원장이랑 여기서 많이들 헷갈려요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "규제합리화위원회",
+          "searchVolume": 1110,
+          "frame": "generic"
+        },
+        {
+          "keyword": "규제합리화위원회 부위원장",
+          "searchVolume": 80,
+          "frame": "generic"
+        },
+        {
+          "keyword": "규제합리화위원회 위원장",
+          "searchVolume": 20,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "규제합리화위원회",
+          "searchVolume": 1110,
+          "documentCount": 90424,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "규제합리화위원회 부위원장",
+          "searchVolume": 80,
+          "documentCount": 3499,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "규제합리화위원회 위원장",
+          "searchVolume": 20,
+          "documentCount": 60229,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 7,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T09:34:52.754Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "수익 단간 뜻",
+      "issue": "수익",
+      "topic": "수익",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 12,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 12",
+        "선점 후보 — 경쟁 문서 12건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "대동의 투자자 수익 상환, 한은 이자수익 분석, 불법사금융 과세 소식이 겹쳤다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "정보",
+      "adsenseFit": true,
+      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
+      "titles": {
+        "seo": {
+          "text": "수익 단간 뜻 수익 이익 차이, 매출과 비교해 보는 용어 구분",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "수익 단간 뜻 찾다 보면 수익 이익 차이에서 많이들 헷갈리더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "수익 이익 차이",
+          "searchVolume": 50,
+          "frame": "compare"
+        },
+        {
+          "keyword": "수익 뜻",
+          "searchVolume": 230,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "수익 뜻",
+          "searchVolume": 230,
+          "documentCount": 2247439,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "수익 이익 차이",
+          "searchVolume": 50,
+          "documentCount": 1175635,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 1,
+      "kinTop": null,
+      "monetize": {
+        "verdict": "bad",
+        "points": [
+          {
+            "text": "검색자가 원하는 것: 도구 URL도 구매처도 절차도 아닌 '정보', 그중에서도 단어 정의 한 줄이다. 같이 검색되는 '수익 뜻 (월 230)'이 의도를 그대로 보여준다. '수익 단간 뜻'은 표기가 불분명해 오타이거나 특정 문맥의 표현일 수 있고, 제공된 실측 값에는 이 키워드 자체의 검색량이 없다. 즉 메인 키워드의 수요는 확인되지 않았다."
+          },
+          {
+            "text": "광고 클릭 상태: 아니다. '수익 뜻 (월 230)'을 치는 사람은 단어를 이해하려는 단계이며, 돈을 쓰거나 서비스를 비교하려는 신호가 검색어에 없다. 뜰 법한 광고는 회계 강의·자격증, 세무·회계 프로그램, 투자·부업류인데, 뜻만 확인하려는 사람의 목적과 어긋난다. '수익 이익 차이 (월 50)'는 회계 학습자나 초보 사업자가 섞였을 수 있어 회계 강의·장부 프로그램 광고와 그나마 맞지만, 확인된 검색량이 월 50으로 작다."
+          },
+          {
+            "text": "체류 시간: '수익 뜻 (월 230)'은 한 줄 얻고 나가는 검색이다. 사전이나 검색 결과 화면의 요약에서 답이 끝나기 쉬워 블로그까지 들어올 이유가 약하다. '수익 이익 차이 (월 50)'는 매출에서 비용을 빼는 예시를 봐야 이해되므로 조금 더 읽지만, 이것도 표 하나면 풀린다."
+          },
+          {
+            "text": "결론: 확인된 두 검색어 중 규모가 큰 '수익 뜻 (월 230)'은 광고 의도와 체류가 모두 약하고, 읽을 이유가 있는 '수익 이익 차이 (월 50)'는 규모가 작다. 두 조건을 함께 만족하는 검색어가 실측 값 안에 없으므로, 광고 수익 목적이라면 이 키워드로 단독 글을 쓰지 않는 편이 낫다."
+          }
+        ],
+        "angle": "굳이 쓴다면 '수익 단간 뜻'을 제목으로 삼지 말고 '수익 이익 차이'를 중심에 둔다. 첫 문단에서 '수익 뜻'을 한 줄로 답한 뒤, 초보 자영업자의 한 달 장부 예시로 매출·비용·이익이 어떻게 갈리는지 표로 보여주고, 손익계산서 읽는 법과 종합소득세 신고 시 수입금액과 소득금액의 구분으로 이어간다. 단독 수익 글이 아니라 세금·장부 관련 글로 보내는 내부"
+      },
+      "measuredAt": "2026-12-22T09:34:52.754Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "리플렉션 이터널 뜻",
+      "issue": "리플렉션",
+      "topic": "리플렉션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 13,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 13",
+        "선점 후보 — 경쟁 문서 13건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "원텍이 미국 AI 기업 리플렉션AI에 70억원을 투자해 의료기기 접목을 모색한다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "정보",
+      "adsenseFit": true,
+      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
+      "titles": {
+        "seo": {
+          "text": "리플렉션 이터널 뜻 누자베스 곡 제목 영어 단어별 해석과 의미",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "리플렉션 이터널 뜻 단어대로만 옮기면 누자베스 곡 느낌이 의외로 달라져요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
         }
       },
       "subKeywords": null,
       "keywordPool": null,
-      "trend": {
-        "series": [
-          0,
-          2,
-          5,
-          5,
-          3,
-          6,
-          5,
-          4,
-          12,
-          13,
-          17,
-          10,
-          15,
-          100,
-          27,
-          20,
-          10,
-          8,
-          7,
-          9,
-          46,
-          18,
-          18,
-          11,
-          6,
-          7,
-          7,
-          58,
-          9
-        ],
-        "measuredAt": "2026-12-21T21:25:09.646Z"
-      },
+      "trend": null,
       "kinCount": 0,
-      "kinTop": [],
+      "kinTop": null,
+      "monetize": {
+        "verdict": "bad",
+        "points": [
+          {
+            "text": "1) 만족 조건: '리플렉션 이터널 뜻'은 끝에 '뜻'이 붙은 정보형 검색이다. 도구 URL, 구매처, 절차를 찾는 신호는 없다. 검색자는 'Reflection Eternal = 영원한 성찰(반영)' 정도의 번역과, 이것이 누자베스(Nujabes)의 곡명인지 탈립 콸리와 하이텍의 힙합 듀오명인지만 확인하면 만족한다."
+          },
+          {
+            "text": "2) 광고 클릭 상태: '리플렉션 이터널 뜻'에는 가격, 추천, 신청, 비교처럼 돈을 쓰려는 단어가 없다. 뜰 법한 광고는 음원 스트리밍, 이어폰·스피커, 영어 학습, 또는 방문자 관심사 기반의 일반 광고다. 단어 뜻을 확인하러 온 사람의 의도와 직접 맞물리는 광고가 없어 클릭 동기가 약하다."
+          },
+          {
+            "text": "3) 체류 시간: '뜻' 검색은 한 줄 얻고 나가는 유형이다. '리플렉션 이터널'은 두 단어라 번역이 한 문장으로 끝나고, 검색 결과 요약이나 번역기에서 해결되어 글까지 들어오지 않을 수도 있다. 곡의 배경이 궁금한 일부만 더 읽는다."
+          },
+          {
+            "text": "4) 확장성: 같이 검색되는 확인된 검색어가 '없음'이다. 가사, 해석, 샘플링 같은 후속 수요가 있다는 실측 근거가 없으므로, 글을 길게 늘려도 그 분량을 원하는 검색자가 있다고 볼 수 없다."
+          }
+        ],
+        "angle": "쓴다면 단독 뜻풀이 글이 아니라 누자베스 곡 해설 글의 한 섹션으로 넣는다. 첫 줄에 뜻을 바로 답하고, 누자베스의 곡과 동명의 힙합 듀오를 구분해 준 뒤, 수록 앨범 'Modal Soul'과 곡의 분위기, 함께 들을 곡으로 이어 간다. 발행 전에 '누자베스' 쪽 검색어에 실제 수요가 있는지 먼저 실측한다."
+      },
+      "measuredAt": "2026-12-22T09:34:52.754Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "미스트랄 복스트랄",
+      "issue": "미스트랄",
+      "topic": "미스트랄",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 29,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 29",
+        "선점 후보 — 경쟁 문서 29건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "미스트랄이 복스트랄 3.1로 음성 AI 4종을 업데이트하면서 가격은 그대로 유지했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "미스트랄 복스트랄 3.1 업데이트 4종 변경점과 API 가격 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "미스트랄 복스트랄 얘기에 상장이 왜 자꾸 따라붙나 했더니 이유가 있었네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "미스트랄 AI 주가",
+          "searchVolume": 10,
+          "frame": "generic"
+        },
+        {
+          "keyword": "미스트랄 AI 상장",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "미스트랄 AI 주가",
+          "searchVolume": 10,
+          "documentCount": 2328,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
       "monetize": null,
-      "measuredAt": "2026-12-20T03:36:01.862Z",
-      "recommendationStatus": "recommend",
-      "exclusionReason": null,
-      "kinMode": "date-views-v2",
-      "carried": true,
-      "searchVolumeMeasuredAt": "2026-12-22T03:06:19.086Z"
-    }
-  ],
-  "observations": [
+      "measuredAt": "2026-12-22T09:34:52.754Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "복스트랄 3.1",
+      "issue": "복스트랄 3.1",
+      "topic": "복스트랄 3.1",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": false,
+      "origin": "head",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 43,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 43",
+        "선점 후보 — 경쟁 문서 43건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "미스트랄이 가격을 유지한 채 음성 AI 4종을 업데이트한 복스트랄 3.1을 내놨다.",
+        "basis": "뉴스 헤드라인 3건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "복스트랄 3.1 가격 그대로, 업데이트 4종과 위스퍼 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "복스트랄 3.1 가격은 그대로인데 4종이나 바뀌어서 여기서 많이들 헷갈리더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T09:34:52.754Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "리플렉션 프롬프트 뜻",
+      "issue": "리플렉션",
+      "topic": "리플렉션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 59,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 59",
+        "선점 후보 — 경쟁 문서 59건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "원텍이 미국 AI 기업 리플렉션AI에 70억원을 투자해 의료기기 접목을 모색한다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "정보",
+      "adsenseFit": true,
+      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
+      "titles": {
+        "seo": {
+          "text": "리플렉션 프롬프트 뜻과 예시, 리플렉션 AI 회사와 다른 점 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "리플렉션 프롬프트 뜻 찾다가 리플렉션 AI 회사 얘기만 나와서 많이들 헷갈려요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "리플렉션 AI",
+          "searchVolume": 230,
+          "frame": "generic"
+        },
+        {
+          "keyword": "리플렉션 뜻",
+          "searchVolume": 190,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "리플렉션 AI",
+          "searchVolume": 230,
+          "documentCount": 5680,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "리플렉션 뜻",
+          "searchVolume": 190,
+          "documentCount": 3932,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": {
+        "verdict": "mixed",
+        "points": [
+          {
+            "text": "1) 검색자가 얻으려는 것: '리플렉션 프롬프트 뜻'은 '뜻'으로 끝나므로 원하는 것은 도구 URL이나 구매처가 아니라 정의라는 정보다. 'AI가 자기 답을 스스로 검토하고 고치게 하는 지시 방식'이라는 한 줄과 예시 하나면 대부분 만족한다. 절차(복사해 쓸 프롬프트)는 검색어에 드러난 요구가 아니라 글이 덧붙여야 하는 가치다."
+          },
+          {
+            "text": "2) 광고 클릭 상태: 낮다. '뜻' 검색은 구매나 가입을 비교하는 단계가 아니라 용어를 이해하는 단계다. 문맥상 AI 챗봇 구독, 업무 자동화 SaaS, 프롬프트·AI 강의 광고가 붙을 법하지만, 정의만 확인하러 온 사람이 누를 이유는 약하다. 이는 검색어 문구에서 추론한 것이며 실제 광고 단가나 경쟁도 데이터는 제공되지 않았다."
+          },
+          {
+            "text": "3) 체류 시간: 기본은 한 줄 얻고 나가는 검색이다. 정의는 검색결과 화면의 요약이나 AI 답변에서 끝날 수 있어 클릭 자체가 생기지 않을 위험도 있다. 읽어야 풀리는 부분은 '어떻게 써야 답이 실제로 나아지나'이므로, 전후 비교와 실패 사례가 없으면 머물 이유가 없다."
+          },
+          {
+            "text": "4) 연관어 '리플렉션 AI (월 230)'는 그대로 이 글의 수요로 볼 수 없다. AI의 자기 검토 기법을 찾는 사람과 Reflection AI라는 회사명을 찾는 사람이 섞일 수 있다. 회사를 찾는 사람은 프롬프트 설명 글에서 바로 이탈한다."
+          }
+        ],
+        "angle": "'리플렉션 프롬프트 뜻과 바로 쓰는 예시: AI가 자기 답을 고치게 하는 법'. 첫 문단에서 정의를 한 줄로 끝내고, 같은 과제의 적용 전후 답변을 직접 돌려 비교한다. 이어 보고서·이메일·코드 검토용 복사 프롬프트, 검토 기준을 주지 않아 오히려 답이 나빠지는 실패 사례, 유료 AI 도구가 필요한 경우와 무료로 충분한 경우를 다룬다. '리플렉션 AI'의"
+      },
+      "measuredAt": "2026-12-22T09:34:52.754Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "리플렉션 에세이 뜻",
+      "issue": "리플렉션",
+      "topic": "리플렉션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 75,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 75",
+        "선점 후보 — 경쟁 문서 75건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "원텍이 미국 AI 기업 리플렉션AI에 70억원을 투자해 의료기기 접목을 모색한다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "정보",
+      "adsenseFit": true,
+      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
+      "titles": {
+        "seo": {
+          "text": "리플렉션 에세이 뜻과 쓰는법, 리플렉션 페이퍼와 차이 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "리플렉션 에세이 뜻 찾다가 리플렉션 페이퍼랑 같은 건지 많이들 헷갈리더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "리플렉션 뜻",
+          "searchVolume": 190,
+          "frame": "generic"
+        },
+        {
+          "keyword": "리플렉션 페이퍼",
+          "searchVolume": 10,
+          "frame": "generic"
+        },
+        {
+          "keyword": "리플렉션 에세이",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "리플렉션 뜻",
+          "searchVolume": 190,
+          "documentCount": 3932,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "리플렉션 페이퍼",
+          "searchVolume": 10,
+          "documentCount": 706,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 2,
+      "kinTop": null,
+      "monetize": {
+        "verdict": "mixed",
+        "points": [
+          {
+            "text": "1) 만족 조건은 정보다. '리플렉션 에세이 뜻'은 도구 URL이나 구매처를 찾는 검색이 아니라 용어의 정의를 묻는 검색이다. 다만 '리플렉션 에세이', '리플렉션 페이퍼'가 같이 검색되는 점을 보면, 일부는 과제로 이 글을 써야 하는 사람으로 추정된다. 이들은 정의만으로 끝나지 않고 구성, 분량 배분, 예시 문단까지 봐야 만족한다."
+          },
+          {
+            "text": "2) 광고 클릭 상태는 약하다. '뜻'이 붙은 검색은 비교나 구매 단계가 아니라 이해 단계다. 문맥상 뜰 법한 광고는 영어 에세이 첨삭·교정, 문법 검사 도구, 유학·어학 강의, 과제 작성 서비스 쪽이다. 이 광고가 맞는 사람은 '리플렉션 페이퍼'를 실제로 제출해야 하는 사람뿐이고, '리플렉션 뜻'만 궁금한 사람에게는 맞지 않는다. 실측 값에 CPC나 광고 경쟁도가 없어 단가는 판단할 수 없다."
+          },
+          {
+            "text": "3) 체류 시간은 검색어에 따라 갈린다. '리플렉션 에세이 뜻'은 '경험을 돌아보고 배운 점을 쓰는 성찰 글' 한 줄로 풀리며, 검색 결과 화면에서 답을 얻고 끝날 수 있다. 반면 '리플렉션 에세이', '리플렉션 페이퍼'는 작성법과 예시를 읽어야 풀리는 검색이 될 수 있어 본문 중간 광고까지 내려갈 여지가 있다."
+          },
+          {
+            "text": "4) 수요가 가장 큰 약점이다. 직접 관련된 '리플렉션 페이퍼'는 월 10에 그친다. '리플렉션 뜻'은 월 190이지만 단어 뜻, 프로그래밍의 리플렉션, 그래픽 반사 등 다른 의도가 섞일 수 있어 전부 에세이 독자로 볼 수 없다. '리플렉션 에세이 뜻'과 '리플렉션 에세이'는 검색량 수치가 제공되지 않아 크다고 가정할 근거가 없다."
+          }
+        ],
+        "angle": "'리플렉션 에세이 뜻'은 첫 문단에서 바로 답하고, 본문은 과제 제출자를 위한 작성 가이드로 잡는다. 제목 예: '리플렉션 에세이 뜻과 쓰는 법: 리플렉션 페이퍼 구성과 예시 문단'. 일반 에세이·독후감·요약문과의 차이 비교표, 경험→해석→배운 점→적용 순서의 틀, 잘못 쓴 문단과 고친 문단 비교, 자주 쓰는 영어 표현, 제출 전 체크리스트를 넣는다. '리"
+      },
+      "measuredAt": "2026-12-22T09:34:52.754Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "리플렉션 페이퍼 뜻",
+      "issue": "리플렉션",
+      "topic": "리플렉션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 74,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 74",
+        "선점 후보 — 경쟁 문서 74건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "원텍이 미국 AI 기업 리플렉션AI에 70억원을 투자해 의료기기 접목을 모색한다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "정보",
+      "adsenseFit": true,
+      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
+      "titles": {
+        "seo": {
+          "text": "리플렉션 페이퍼 뜻과 쓰는법, 감상문·요약문과 다른 점 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "리플렉션 페이퍼 뜻만 알고 예시 따라 쓰면 의외로 요약문이 되기 쉬워요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "리플렉션 페이퍼",
+          "searchVolume": 10,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "리플렉션 페이퍼",
+          "searchVolume": 10,
+          "documentCount": 706,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 3,
+      "kinTop": [
+        {
+          "title": "교수님이 과제로 녹화강의 시청후 리플렉션 페이퍼 제출하....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=110501&docId=351165743&answerNo=1",
+          "views": null,
+          "answers": null
+        },
+        {
+          "title": "교수님이 과제로 녹화강의 시청후 리플렉션 페이퍼 제출하....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=1105&docId=351165495&answerNo=0",
+          "views": null,
+          "answers": null
+        }
+      ],
+      "monetize": {
+        "verdict": "bad",
+        "points": [
+          {
+            "text": "검색자가 원하는 것: '리플렉션 페이퍼 뜻'은 끝에 '뜻'이 붙은 정의형 검색이다. 도구 URL이나 구매처, 신청 절차가 아니라 '읽은 자료나 수업, 경험에 대해 자기 생각과 배운 점을 성찰해 쓰는 과제 글'이라는 한 줄 정보를 얻으면 만족한다."
+          },
+          {
+            "text": "광고 클릭 상태: '리플렉션 페이퍼 뜻'을 치는 사람은 과제 공지에서 용어를 처음 본 대학생이나 연수 수강생일 가능성이 높다. 용어를 확인하는 단계라 비교하거나 결제할 대상이 없다. 뜰 법한 광고는 레포트 자료 판매, 문서 작성·AI 글쓰기 도구, 영어 교정, 학점은행제·온라인 강의 정도인데, '뜻'을 묻는 시점의 의도와는 어긋난다."
+          },
+          {
+            "text": "체류 시간: '리플렉션 페이퍼 뜻'은 한 줄 얻고 나가는 검색이다. 정의는 검색 결과 요약이나 AI 답변만으로도 풀릴 수 있어 글을 클릭하지 않을 여지도 크다. 읽어야 풀리는 문제는 '어떻게 쓰나'인데, 이 검색어에는 그 요구가 드러나 있지 않다."
+          },
+          {
+            "text": "수요 확인: 함께 확인된 검색어는 '리플렉션 페이퍼 (월 10)' 하나뿐이다. '뜻'을 뗀 상위 표현이 월 10이므로 상위 노출에 성공해도 받아낼 검색 자체가 매우 적다. '리플렉션 페이퍼 뜻' 자체의 검색량은 제공되지 않았다."
+          }
+        ],
+        "angle": "단독 글로는 쓰지 않는 편이 낫다. 쓴다면 뜻은 첫 문장에서 끝내고, 본문은 과제를 바로 시작할 수 있게 구성한다: 감상문·요약문·레포트와의 차이 비교표, '인상 깊은 내용 → 내 경험과 연결 → 바뀐 생각 → 적용 계획' 문단 틀, 짧은 예시문, 감점되기 쉬운 실수. 대학 과제 작성법을 다루는 더 큰 글의 한 섹션으로 넣고, 작성형 검색어의 검색량이 실측"
+      },
+      "measuredAt": "2026-12-22T09:34:52.754Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "규제합리화위원회 부위원장 연봉",
+      "issue": "규제합리화위원회",
+      "topic": "규제합리화위원회",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 264,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 264",
+        "선점 후보 — 경쟁 문서 264건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "한성숙 총리가 전체회의를 주재하고 공공조달 규제 합리화 방안이 나왔다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "규제합리화위원회 부위원장 연봉 상근·비상근 차이와 위원장 역할 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "규제합리화위원회 부위원장 연봉은 위원 명단만 봐서는 모르고 여기서 갈리더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "규제합리화위원회 부위원장",
+          "searchVolume": 80,
+          "frame": "generic"
+        },
+        {
+          "keyword": "규제합리화위원회 위원장",
+          "searchVolume": 20,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "규제합리화위원회 부위원장",
+          "searchVolume": 80,
+          "documentCount": 3499,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "규제합리화위원회 위원장",
+          "searchVolume": 20,
+          "documentCount": 60229,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T09:34:52.754Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "리플렉션 노트 뜻",
+      "issue": "리플렉션",
+      "topic": "리플렉션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 297,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 3,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 297",
+        "선점 후보 — 경쟁 문서 297건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 3건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "원텍이 미국 AI 기업 리플렉션AI에 70억원을 투자해 의료기기 접목을 모색한다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "정보",
+      "adsenseFit": true,
+      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
+      "titles": {
+        "seo": {
+          "text": "리플렉션 노트 뜻과 쓰는법, 리플렉션 페이퍼·저널 차이 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "리플렉션 노트 뜻 찾다가 리플렉션 페이퍼랑 같은 건지 많이들 헷갈리더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "리플렉션 뜻",
+          "searchVolume": 190,
+          "frame": "generic"
+        },
+        {
+          "keyword": "리플렉션 페이퍼",
+          "searchVolume": 10,
+          "frame": "generic"
+        },
+        {
+          "keyword": "리플렉션 노트",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "리플렉션 뜻",
+          "searchVolume": 190,
+          "documentCount": 3932,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "리플렉션 페이퍼",
+          "searchVolume": 10,
+          "documentCount": 706,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 1079,
+      "kinTop": null,
+      "monetize": {
+        "verdict": "mixed",
+        "points": [
+          {
+            "text": "1) 검색자가 원하는 것: 1차로는 정보(정의)다. '리플렉션 노트 뜻', '리플렉션 뜻 (월 190)', '리플렉션 페이퍼 뜻'처럼 확인된 검색어 다수에 '뜻'이 붙어 있다. 도구 URL이나 구매처를 찾는 신호는 실측 검색어에 없다. 다만 '리플렉션 노트', '리플렉션 페이퍼 (월 10)'처럼 '뜻'이 없는 검색어는 과제나 교육 후 제출물로 써야 하는 사람이 섞였을 수 있고, 이들은 양식·예시·작성 절차를 얻어야 만족한다. 이 부분은 검색어만으로 확정되지 않는 추정이다."
+          },
+          {
+            "text": "2) 광고 클릭 상태: 약하다. '리플렉션 뜻', '리플렉션 노트 뜻'은 단어를 이해하려는 단계이고, 가격·추천·비교·신청 같은 구매 직전 표현이 확인된 검색어에 하나도 없다. 뜰 법한 광고는 온라인 강의, 자격증·교육 과정, 문서 작성·노트 앱, 독서·글쓰기 관련 상품 정도로 추정되며, 검색 의도와 직접 맞물리는 광고주는 보이지 않는다."
+          },
+          {
+            "text": "3) 체류 시간: '리플렉션 노트 뜻'만 답하면 '배운 것과 경험을 돌아보며 적는 성찰 기록' 한 줄로 끝난다. 검색 결과 화면에서 답을 얻고 클릭조차 안 할 위험도 있다. 반면 '리플렉션 페이퍼'를 실제로 써야 하는 사람은 구성 항목, 예시문, 감상문과의 차이를 읽어야 문제가 풀리므로 머물 이유가 생긴다."
+          },
+          {
+            "text": "4) 수요 규모와 의도 혼재: 수치가 확인된 것은 '리플렉션 뜻 (월 190)'과 '리플렉션 페이퍼 (월 10)'뿐이고, 정작 메인 키워드 '리플렉션 노트 뜻'과 '리플렉션 노트'는 검색량이 제시되지 않았다. 가장 큰 '리플렉션 뜻'도 반사, 성찰, 프로그래밍의 리플렉션 등 여러 의미가 섞일 수 있는 말이라 190 전부를 노트 글의 잠재 독자로 보면 안 된다."
+          }
+        ],
+        "angle": "제목 방향은 '리플렉션 노트 뜻과 쓰는 법: 리플렉션 페이퍼와의 차이, 바로 쓰는 예시'. 첫 문단에서 뜻을 한 줄로 답하고, 이어서 (1) 리플렉션 노트와 리플렉션 페이퍼의 용도·형식 비교표, (2) 배운 점·느낀 점·적용할 점으로 나눈 복사용 양식, (3) 수업·직무교육·독서 상황별 완성 예시, (4) 단순 요약이나 감상문이 되어버린 나쁜 예와 고친 예"
+      },
+      "measuredAt": "2026-12-22T09:34:52.754Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "미스트랄 신모델",
+      "issue": "미스트랄",
+      "topic": "미스트랄",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "next-wave",
+      "originReason": "음성 다음 주력 모델 출시 기대",
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 255,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 255",
+        "선점 후보 — 경쟁 문서 255건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "next-wave",
+          "text": "다음 물결 — 음성 다음 주력 모델 출시 기대"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "미스트랄이 복스트랄 3.1로 음성 AI 4종을 업데이트하면서 가격은 그대로 유지했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "미스트랄 신모델 복스트랄 3.1 음성 AI 4종 변경점과 가격",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "미스트랄 신모델 음성 AI 4종 바뀌고도 가격 그대로인데 많이들 놓치는 게 있어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "미스트랄 AI",
+          "searchVolume": 700,
+          "frame": "generic"
+        },
+        {
+          "keyword": "미스트랄 AI 주가",
+          "searchVolume": 10,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "미스트랄 AI",
+          "searchVolume": 700,
+          "documentCount": 8143,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "미스트랄 AI 주가",
+          "searchVolume": 10,
+          "documentCount": 2328,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 1,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-22T09:34:52.754Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
     {
       "keyword": "메디인테크 연봉",
       "issue": "메디인테크",
@@ -220,7 +1404,8 @@
       "monetize": null,
       "measuredAt": "2026-12-22T03:04:20.479Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메디인테크 매출",
@@ -316,7 +1501,8 @@
       "monetize": null,
       "measuredAt": "2026-12-22T03:04:20.479Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "LGU+ 로빙 방법",
@@ -382,7 +1568,8 @@
       "monetize": null,
       "measuredAt": "2026-12-22T03:04:20.479Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메디인테크 438억",
@@ -462,7 +1649,8 @@
       "monetize": null,
       "measuredAt": "2026-12-22T03:04:20.479Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메디인테크 투자사",
@@ -542,7 +1730,8 @@
       "monetize": null,
       "measuredAt": "2026-12-22T03:04:20.479Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메디인테크 채용",
@@ -643,7 +1832,8 @@
       "monetize": null,
       "measuredAt": "2026-12-22T03:04:20.479Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메디인테크 이치원",
@@ -727,7 +1917,8 @@
       "monetize": null,
       "measuredAt": "2026-12-22T03:04:20.479Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "GPT-6.2 사이버 미토스",
@@ -789,7 +1980,8 @@
       "monetize": null,
       "measuredAt": "2026-12-22T03:04:20.479Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메디인테크 상장",
@@ -868,7 +2060,8 @@
       "monetize": null,
       "measuredAt": "2026-12-22T03:04:20.479Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메디인테크 기업가치",
@@ -963,7 +2156,8 @@
       "monetize": null,
       "measuredAt": "2026-12-22T03:04:20.479Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메디인테크 수술로봇",
@@ -1054,7 +2248,8 @@
       "monetize": null,
       "measuredAt": "2026-12-22T03:04:20.479Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메디인테크 산업은행",
@@ -1145,7 +2340,8 @@
       "monetize": null,
       "measuredAt": "2026-12-22T03:04:20.479Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메디인테크 로봇 내시경",
@@ -1236,7 +2432,8 @@
       "monetize": null,
       "measuredAt": "2026-12-22T03:04:20.479Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메디인테크 기업규모",
@@ -1331,7 +2528,8 @@
       "monetize": null,
       "measuredAt": "2026-12-22T03:04:20.479Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메디인테크 투자유치",
@@ -1426,7 +2624,8 @@
       "monetize": null,
       "measuredAt": "2026-12-22T03:04:20.479Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메디인테크 내시경",
@@ -1510,7 +2709,8 @@
       "monetize": null,
       "measuredAt": "2026-12-22T03:04:20.479Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "제논 헥사 순서",
@@ -3829,370 +5029,35 @@
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified",
       "carried": true
-    },
-    {
-      "keyword": "머스크 코튼 향차이",
-      "issue": "머스크",
-      "topic": "머스크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 7,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 7",
-        "선점 후보 — 경쟁 문서 7건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "구매 검토",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "머스크 코튼 향차이 무엇이 어떻게 다른가",
-          "frame": "compare",
-          "basis": "검색 질문 '머스크 코튼 향차이' 기반 초안 · 경쟁 제목 0개 중 동일 유형 0개 · 본문 사실 확인 필요"
-        },
-        "home": {
-          "text": "머스크 코튼 향차이, 기준은 하나면 됩니다",
-          "frame": "compare",
-          "basis": "검색 질문 '머스크 코튼 향차이' 기반 초안 · 경쟁 제목 0개 중 동일 유형 0개 · 본문 사실 확인 필요"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 1,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-20T08:46:51.578Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
     }
   ],
   "rejectedCount": 0,
   "issues": [
     {
-      "issue": "이재명 대통령 발언",
+      "issue": "중국 미 반도체",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": true,
-      "why": "한미 정상회담 뒤 “부당한 요구 당했느냐 공격, 국익에 안 맞아”라고 말해서",
+      "why": "미 의회가 대중 첨단 AI칩 수출통제 강화법을 가결해 트럼프 서명만 남았다.",
       "headlines": [
         {
-          "title": "한미 정상회담 마친 李 “왜 부당한 요구 당했느냐 공격, 국익에 안 맞아...",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-22T01:39:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006429171?sid=100"
-        },
-        {
-          "title": "[속보] 李 \"바람에 흔들림 없이, 가시밭길 피하지 않고 책무 완수에 총...",
-          "press": "news.tf.co.kr",
-          "publishedAt": "2026-12-22T01:24:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/629/0000564155?sid=100"
-        },
-        {
-          "title": "\"말 아닌 행동으로\" 대통령의 당부, 누구를 향했나",
-          "press": "ohmynews.com",
-          "publishedAt": "2026-12-22T02:42:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/047/0002540359?sid=100"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "김민석 대표 입장",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "조희대 탄핵 규탄집회를 연 대학 총학에 “진지하게 대화하겠다”고 밝혀서",
-      "headlines": [
-        {
-          "title": "김민석, '조희대 탄핵 규탄집회' 대학 총학에 \"진지하게 대화하겠다\"",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2026-12-22T00:23:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/055/0001412239?sid=100"
-        },
-        {
-          "title": "김민석 “학생들 의견, 언제 어디서든 듣고 소통 희망”",
-          "press": "seoul.co.kr",
-          "publishedAt": "2026-12-22T00:22:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/081/0003711131?sid=100"
-        },
-        {
-          "title": "[속보]대학가 분노에 김민석 “청년들 원하는 방식으로 만나 소통하고 ...",
-          "press": "munhwa.com",
-          "publishedAt": "2026-12-22T02:30:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/021/0002841745?sid=100"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "에일리",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "rising",
-      "isHot": true,
-      "why": "에일리와 최시훈이 결혼 2년 만에 파경, 이혼 절차를 마무리했다고 알려져서",
-      "headlines": [
-        {
-          "title": "에일리·최시훈, 2년 만에 파경…\"이혼 절차 마무리\"",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-21T23:59:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512954?sid=103"
-        },
-        {
-          "title": "[단독]에일리, 최시훈과 '이혼 시그널' 있었다..신혼집 나와 새 거처 물...",
-          "press": "starnewskorea.com",
-          "publishedAt": "2026-12-22T01:19:00.000Z",
-          "link": "https://m.entertain.naver.com/article/108/0003496980"
-        },
-        {
-          "title": "에일리·최시훈, 결혼 2년 만 파경…\"이혼 절차 마무리\"",
-          "press": "news.tvchosun.com",
-          "publishedAt": "2026-12-22T01:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/448/0000658930?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "에일리 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에일리 최시훈",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에일리 첫눈처럼",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에일리 콘서트",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에일리 근황",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에일리 버튜버",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에일리 결혼",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에일리 나이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "에일리 이혼 심경",
-          "reason": "본인이 직접 밝힐 이야기에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "에일리 재산분할",
-          "reason": "이혼 절차 마무리 후 합의 내용 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "에일리 활동 계획",
-          "reason": "파경 이후 가수 활동 일정 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "에일리 새 거처",
-          "reason": "신혼집을 나왔다는 보도의 후속 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "초국가범죄 피의자 송환",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "‘캄보디아 마약왕’ 등 해외 도피 초국가범죄 피의자들이 국내로 무더기 송환돼서",
-      "headlines": [
-        {
-          "title": "'캄보디아 마약왕'도…정부, 초국가범죄 피의자 46명 송환",
-          "press": "news.tf.co.kr",
-          "publishedAt": "2026-12-21T23:38:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/629/0000564084?sid=100"
-        },
-        {
-          "title": "초국가범죄 피의자 국내로 무더기 송환",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-22T00:31:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016513109?sid=102"
-        },
-        {
-          "title": "‘제2박왕열’ 등 해외 수감·도피 피의자 146명 국내 송환",
-          "press": "chosun.com",
-          "publishedAt": "2026-12-21T23:06:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016831?sid=102"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "주한 미군",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "rising",
-      "isHot": true,
-      "why": "트럼프의 주한미군 철수 언급에 국방부가 “한미 당국 간 논의 없었다”고 밝혀서",
-      "headlines": [
-        {
-          "title": "美국방부, 트럼프 \"미군 철수\" 압박 속 한미 연합훈련 '홍보'",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-21T23:48:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512919?sid=104"
-        },
-        {
-          "title": "트럼프 주한미군 감축 노골화… 美 의회 견제력 약화 우려",
-          "press": "segye.com",
-          "publishedAt": "2026-12-21T10:02:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/022/0004184750?sid=104"
-        },
-        {
-          "title": "“트럼프 ‘주한미군 철수’ 카드, 대중 견제 전략과 모순”",
+          "title": "미 하원도 ‘중국 겨냥’ 반도체 수출통제법 통과…만장일치",
           "press": "hani.co.kr",
-          "publishedAt": "2026-12-21T09:40:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/028/0002837910?sid=100"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "주한 미군 주둔",
-          "searchVolume": null,
-          "origin": "autocomplete"
+          "publishedAt": "2026-12-21T23:14:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/028/0002837941?sid=104"
         },
         {
-          "keyword": "주한미군 철수",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "주한미군 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "주한미군 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "주한미군 군무원",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "트럼프 주한미군",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "주한미군 감축 규모",
-          "reason": "감축이 현실화하면 몇 명일지 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "주한미군 철수 방산주",
-          "reason": "안보 불안이 증시에 줄 영향 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "헌재 재판소원",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "헌재가 제도 시행 9개월 만인 23일 재판소원 사건을 처음 선고해서",
-      "headlines": [
-        {
-          "title": "내일 첫 재판소원 선고…대법원 확정판결 취소되나",
+          "title": "美의회, 대중 첨단 AI칩 수출통제법 가결…트럼프 서명만 남아",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-22T02:40:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016513820?sid=102"
+          "publishedAt": "2026-12-21T22:13:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512805?sid=104"
         },
         {
-          "title": "헌재, 23일 재판소원 첫 선고…녹십자 과징금·영장사본 미교부 사건",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-22T01:06:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009358435?sid=102"
-        },
-        {
-          "title": "헌재, 내일 재판소원 사건 첫 선고... 제도 시행 9개월 만",
-          "press": "biz.chosun.com",
-          "publishedAt": "2026-12-22T01:09:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001213218?sid=102"
+          "title": "美의회, 반도체 中수출통제 강화법안 처리…동맹국도 규제",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-21T22:07:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398189?sid=104"
         }
       ],
       "concentrated": [],
@@ -4200,92 +5065,120 @@
       "rowCount": 0
     },
     {
-      "issue": "청주시",
+      "issue": "조희대 탄핵 규탄",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "rising",
+      "isHot": true,
+      "why": "대학가에서 탄핵소추 규탄 결의가 번지고 신촌∼국회 대학생 행진이 예고됐다.",
+      "headlines": [
+        {
+          "title": "'曺탄핵소추 규탄' 대학생들, 내일 오후8시부터 신촌∼국회 행진",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-22T08:34:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016515028?sid=102"
+        },
+        {
+          "title": "내일 오후 8시 신촌-여의도 '대법원장 탄핵규탄' 대학생 행진",
+          "press": "news.jtbc.co.kr",
+          "publishedAt": "2026-12-22T08:31:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/437/0000526862?sid=102"
+        },
+        {
+          "title": "중앙대·부산대·연세대도 '조희대 탄핵소추 규탄 결의안' 줄줄이 채택...",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-21T22:27:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009357982?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "조희대",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "조희대 탄핵",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "규제합리화위원회",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "stable",
       "isHot": true,
-      "why": "청주시가 2027년 신년화두로 ‘일비충천’을 정하고 메가성장 의지를 밝혀서",
+      "why": "한성숙 총리가 전체회의를 주재하고 공공조달 규제 합리화 방안이 나왔다.",
       "headlines": [
         {
-          "title": "청주시 새해 화두 '일비충천'…\"메가성장 실현\"",
+          "title": "AI·혁신기업 육성·비수도권기업 지원…공공조달 규제 합리화",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-22T01:03:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016513271?sid=102"
+          "publishedAt": "2026-12-22T07:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016514760?sid=105"
         },
         {
-          "title": "청주시 새해 화두 '일비충천'…\"대한민국 중심도시 도약\"",
+          "title": "조달청, 공공조달 규제 손질…\"혁신기업·지역기업 성장\"",
           "press": "newsis.com",
-          "publishedAt": "2026-12-22T01:58:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398922?sid=102"
+          "publishedAt": "2026-12-22T08:04:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014400540?sid=102"
         },
         {
-          "title": "청주시 신년화두 ‘일비충천’…메가 성장 의지 표현",
-          "press": "inews24.com",
-          "publishedAt": "2026-12-22T02:28:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/031/0001086128?sid=102"
+          "title": "조달청, 공공조달 규제 합리화로 '혁신기업'·'지방 균형성장' 이끈다",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-22T07:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005458906?sid=102"
         }
       ],
       "concentrated": [
         {
-          "keyword": "청주시 인구",
+          "keyword": "규제합리화위원회 소속",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "청주시 날씨",
+          "keyword": "규제합리화위원회 위원장 직급",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "청주시 영어로",
+          "keyword": "규제합리화위원회 연봉",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "청주시 폐기물 신청",
+          "keyword": "규제합리화위원회 박용진",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "충청북도 청주시",
+          "keyword": "규제합리화위원회 위원장",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "청주시 구",
+          "keyword": "규제합리화위원회 보도자료",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "청주시 누수",
+          "keyword": "규제합리화위원회 부위원장",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "청주시 덮밥",
+          "keyword": "규제합리화위원회 성장분과",
           "searchVolume": null,
           "origin": "autocomplete"
         }
       ],
       "nextWave": [
         {
-          "keyword": "청주시 2027년 사업",
-          "reason": "6조 원 예산이 쓰일 곳 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "청주시 달라지는 제도",
-          "reason": "새해 시민 생활에 생길 변화 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "청주시 해맞이 행사",
-          "reason": "신년화두 이후 새해 행사 수요",
+          "keyword": "규제합리화위원회 다음 안건",
+          "reason": "조달 이후 손볼 규제 분야",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -4294,87 +5187,268 @@
       "rowCount": 0
     },
     {
-      "issue": "국민일자리 프로젝트 11.5조",
+      "issue": "KFA 올해의 수상",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "이강인이 2년 연속 KFA 올해의 선수로 뽑히고 김기동 감독이 지도자상을 받았다.",
+      "headlines": [
+        {
+          "title": "이강인, 2년 연속 KFA '올해의 선수상' 수상",
+          "press": "news.sbs.co.kr",
+          "publishedAt": "2026-12-22T07:08:00.000Z",
+          "link": "https://m.sports.naver.com/kfootball/article/055/0001412355"
+        },
+        {
+          "title": "김기동 감독, KFA 어워즈 올해의 지도자 수상",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-22T06:15:00.000Z",
+          "link": "https://m.sports.naver.com/kfootball/article/001/0016514507"
+        },
+        {
+          "title": "이강인, '2026 KFA 어워즈' 올해의 선수…손흥민은 올해의 골 수상",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-22T06:59:00.000Z",
+          "link": "https://m.sports.naver.com/kfootball/article/003/0014400264"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "코스피 2% 하락",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": true,
-      "why": "내년 11.5조 원을 투입해 239만 명 이상에 일자리·훈련을 지원한다고 해서",
+      "why": "미 반도체 수출통제 강화 우려로 코스피가 2% 내린 5173에 마감했다.",
       "headlines": [
         {
-          "title": "11.5조 재정투입, 일자리 늘리고 전국민 역량강화 지원",
-          "press": "busan.com",
-          "publishedAt": "2026-12-22T01:30:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/082/0001412881?sid=101"
+          "title": "코스피, 2%대 하락 마감…미 반도체 수출통제법 불똥 우려",
+          "press": "news.sbs.co.kr",
+          "publishedAt": "2026-12-22T06:42:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/055/0001412343?sid=101"
         },
         {
-          "title": "내년 ‘국민일자리 프로젝트’에 11.5조…239만명 이상 일자리 만든다",
-          "press": "sedaily.com",
-          "publishedAt": "2026-12-22T02:05:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/011/0004695384?sid=102"
-        },
-        {
-          "title": "[2027 경제정책] 11.5조 투입해 239만명 이상 일자리·훈련 지원",
+          "title": "[연합뉴스 이 시각 헤드라인] - 18:00",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-22T01:30:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016513420?sid=102"
+          "publishedAt": "2026-12-22T09:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016515066?sid=100"
+        },
+        {
+          "title": "[마켓뷰] 美 반도체 수출 규제 우려에…코스피, 2% 하락 마감",
+          "press": "biz.chosun.com",
+          "publishedAt": "2026-12-22T06:46:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/366/0001213350?sid=101"
         }
       ],
       "concentrated": [
         {
-          "keyword": "국민 일자리",
+          "keyword": "코스피",
           "searchVolume": null,
           "origin": "autocomplete"
-        },
-        {
-          "keyword": "국민일자리 프로젝트",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "일자리",
-          "searchVolume": 10440,
-          "origin": "related"
         }
       ],
       "nextWave": [],
       "rowCount": 0
     },
     {
-      "issue": "허경환 결혼 임신",
+      "issue": "고흥 오리농장 AI",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "고흥 오리농장에서 H5형 AI가 검출돼 2만6천 마리 살처분과 긴급 방역에 들어갔다.",
+      "headlines": [
+        {
+          "title": "고흥 오리농장 고병원성 AI…\"확산 차단\" 긴급 방역",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-22T07:38:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014400474?sid=102"
+        },
+        {
+          "title": "고흥군 오리농장서 H5형 AI 항원 검출…긴급 방역 돌입",
+          "press": "news.tf.co.kr",
+          "publishedAt": "2026-12-22T00:16:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/629/0000564096?sid=102"
+        },
+        {
+          "title": "고흥 오리농장서 AI 항원 검출..긴급 방역",
+          "press": "kjmbc.co.kr",
+          "publishedAt": "2026-12-22T08:05:00.000Z",
+          "link": "https://kjmbc.co.kr/NewsArticle/1551435"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "경기도 철도지하화 국가계획",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "부천·평택·안양·파주 철도지하화 4개 사업이 7조7천억 규모로 국가계획에 반영됐다.",
+      "headlines": [
+        {
+          "title": "경기도 철도지하화 4곳 국가계획 고시…부천·평택·안양·파주시 반영",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-22T08:15:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005458991?sid=102"
+        },
+        {
+          "title": "경기도 철도지하화 4개 사업 국가계획 반영…7조 7000억원 투입",
+          "press": "eroun.net",
+          "publishedAt": "2026-12-22T08:24:00.000Z",
+          "link": "https://www.eroun.net/news/articleView.html?idxno=100095"
+        },
+        {
+          "title": "부천·평택·안양·파주 철도지하화 국가계획 반영…7조 7천억 규모",
+          "press": "nocutnews.co.kr",
+          "publishedAt": "2026-12-22T08:16:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/079/0004222979?sid=102"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "공명과 한효주 너의",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "한효주·공명 주연 야구 로맨스 드라마 '너의 그라운드'가 첫선을 앞두고 홍보에 나섰다.",
+      "headlines": [
+        {
+          "title": "한효주 \"야구에 로맨스·성장·힐링 한 스푼씩 더했죠\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-22T07:42:00.000Z",
+          "link": "https://m.entertain.naver.com/article/001/0016514905"
+        },
+        {
+          "title": "한효주·공명의 로맨스 '너의 그라운드'…야구 드라마 대전 속 출사표",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-22T08:11:00.000Z",
+          "link": "https://m.entertain.naver.com/article/003/0014400560"
+        },
+        {
+          "title": "'너의 그라운드'로 뭉친 공명·한효주…야구 로맨스로 홈런 노린다(종합...",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-22T07:23:00.000Z",
+          "link": "https://m.entertain.naver.com/article/421/0009359847"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "수익",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "대동의 투자자 수익 상환, 한은 이자수익 분석, 불법사금융 과세 소식이 겹쳤다.",
+      "headlines": [
+        {
+          "title": "[단독]회생 저울질 중이던 대동, 투자자엔 수익까지 얹어 돌려줬다",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-22T08:38:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006429494?sid=101"
+        },
+        {
+          "title": "한은 \"금리 상승시 이자수익 증가로 이자부담 절반 완충\"",
+          "press": "nocutnews.co.kr",
+          "publishedAt": "2026-12-22T04:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/079/0004222798?sid=101"
+        },
+        {
+          "title": "\"기업투자 비자로 임대수익 챙겨\"…외국인 부동산 위법의심행위 543건 적...",
+          "press": "view.asiae.co.kr",
+          "publishedAt": "2026-12-22T07:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/277/0005859817?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "수익 시그널",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "틱톡 수익",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "네이버 클립 수익",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "유튜브 수익",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "머무르 수익",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "수익 단간 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "유튜브 수익 기준",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "수익 갭 차이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "수지 첫 영화",
       "issueType": "entertainment",
       "lane": "realtime",
-      "issueStatus": "stable",
+      "issueStatus": "unknown",
       "isHot": true,
-      "why": "허경환이 비연예인 예비 신부와의 결혼과 2세 임신을 동시에 발표해서",
+      "why": "수지가 처음 기획에 이름을 올린 이진욱과의 영화 '실조찬'이 공개 행사를 가졌다.",
       "headlines": [
         {
-          "title": "개그맨 허경환 결혼·2세 임신 발표…\"새 생명 찾아와\"",
-          "press": "news.tvchosun.com",
-          "publishedAt": "2026-12-21T05:46:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/448/0000658753?sid=102"
+          "title": "'실조찬' 수지 \"첫 영화 기획..잘하고 싶어서 연기도 했다\"",
+          "press": "starnewskorea.com",
+          "publishedAt": "2026-12-22T07:15:00.000Z",
+          "link": "https://m.entertain.naver.com/article/108/0003497109"
         },
         {
-          "title": "허경환, 혼전임신-결혼 깜짝 발표…“설레고 벅차”",
-          "press": "donga.com",
-          "publishedAt": "2026-12-21T05:54:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771317?sid=103"
+          "title": "수지가 기획하고 지킨 영화는…\"원작 잘 표현하고 싶었죠\"",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-22T08:36:00.000Z",
+          "link": "https://m.entertain.naver.com/article/003/0014400637"
         },
         {
-          "title": "허경환, 혼전임신·결혼 깜짝 발표…“참 설레고 벅찬 마음”",
-          "press": "joongang.co.kr",
-          "publishedAt": "2026-12-21T05:31:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/025/0003574084?sid=102"
+          "title": "'실조찬' 수지 \"첫 영화 기획 참여..누구보다 좋아하던 원작 잘 표현하...",
+          "press": "sportschosun.com",
+          "publishedAt": "2026-12-22T07:15:00.000Z",
+          "link": "https://m.entertain.naver.com/article/076/0004477334"
         }
       ],
       "concentrated": [
         {
-          "keyword": "허경환",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "허경환 결혼",
+          "keyword": "수지",
           "searchVolume": null,
           "origin": "autocomplete"
         }
@@ -4383,92 +5457,679 @@
       "rowCount": 0
     },
     {
-      "issue": "새벽배송",
+      "issue": "앤트로픽",
       "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "rising",
-      "isHot": true,
-      "why": "새벽배송 제한 논란에 홍지선 장관이 “검토한 바 없다”고 진화에 나서서",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "앤트로픽이 나스닥100 편입 첫날 한때 12% 급락했고 오퍼스 5.6도 공개했다.",
       "headlines": [
         {
-          "title": "홍지선 \"새벽배송 제한 검토한 바 없다\"…생활물류 계획 논란 진화",
+          "title": "[비즈톡톡] 최첨단 AI에 빗장 거는 오픈AI·앤트로픽… 기업에 1300억원대...",
+          "press": "biz.chosun.com",
+          "publishedAt": "2026-12-22T08:27:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/366/0001213400?sid=105"
+        },
+        {
+          "title": "빅테크 훈풍에 뉴욕증시 나흘째 랠리…앤트로픽은 4%대↓[투자360]",
+          "press": "biz.heraldcorp.com",
+          "publishedAt": "2026-12-21T22:38:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/016/0002740087?sid=101"
+        },
+        {
+          "title": "앤트로픽, 오퍼스5.6 공개…'페이블'·'아스트라' 앞서",
           "press": "news1.kr",
-          "publishedAt": "2026-12-21T05:26:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009356856?sid=101"
-        },
-        {
-          "title": "\"새벽배송 포기 못해\" 쿠팡 고집했는데…네이버의 반격",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-21T21:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005368309?sid=105"
-        },
-        {
-          "title": "“새벽배송 막으면 수입 반토막…투잡·쓰리잡 뛰어야”",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-21T20:52:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006428954?sid=101"
+          "publishedAt": "2026-12-22T05:58:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009359423?sid=105"
         }
       ],
       "concentrated": [
         {
-          "keyword": "새벽배송 규제",
+          "keyword": "앤트로픽 주가",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "월가 새벽배송",
+          "keyword": "앤트로픽 클로드",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "네이버 새벽배송",
+          "keyword": "앤트로픽 ceo",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "쿠팡 새벽배송",
+          "keyword": "앤트로픽 ai",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "새벽배송 제한",
+          "keyword": "앤트로픽 상장",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "마켓컬리 새벽배송",
+          "keyword": "앤트로픽 뜻",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "새벽배송 금지",
+          "keyword": "앤트로픽 관련주",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "자라 새벽배송",
+          "keyword": "앤트로픽 etf",
           "searchVolume": null,
           "origin": "autocomplete"
         }
       ],
       "nextWave": [
         {
-          "keyword": "새벽배송 제한 시행일",
-          "reason": "실제로 시행되는지 확인하려는 수요",
+          "keyword": "앤트로픽 주가 반등",
+          "reason": "급락 이후 회복 여부에 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
-          "keyword": "새벽배송 택배노조 입장",
-          "reason": "제한 논란에 대한 노동계 반응 관심",
+          "keyword": "앤트로픽 실적 발표일",
+          "reason": "주가 방향을 가를 다음 일정",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
-          "keyword": "네이버 새벽배송 지역",
-          "reason": "네이버 반격에 이용 가능 지역 궁금",
+          "keyword": "앤트로픽 목표주가",
+          "reason": "급락 후 증권가 평가 확인 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "앤트로픽 보호예수 해제",
+          "reason": "추가 매도 물량에 대한 우려",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "아마존",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "아마존이 원전 전력을 20년간 통째로 확보하고 SMR 12기 건설도 검토한다.",
+      "headlines": [
+        {
+          "title": "“통째로 샀다” 아마존 원전 20년 계약",
+          "press": "magazine.hankyung.com",
+          "publishedAt": "2026-12-22T00:54:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/050/0000114775?sid=101"
+        },
+        {
+          "title": "아마존, 원전 전력 20년 통째 계약…SMR도 검토",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-21T23:08:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016512868?sid=101"
+        },
+        {
+          "title": "'K-스낵' 롯데웰푸드 빼빼로·빈츠, 美 아마존 베스트셀러 올라",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-22T00:50:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398530?sid=103"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "아마존 재팬",
+          "searchVolume": 63800,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "아마존 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "아마존 활명수",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "아마존 프라임",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "일본 아마존",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "아마존 미국",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "아마존 드라마",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "아마존 쇼핑",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "아마존 SMR 부지",
+          "reason": "건설 검토 후 위치가 관심사",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "클로드",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "앤트로픽이 코딩·분석 성능을 높인 클로드 오퍼스·소넷 5.6을 출시했다.",
+      "headlines": [
+        {
+          "title": "\"유료 가입자도 못 쓴다\"…오픈AI, 미공개 모델 'GPT-에이다' 기업에 선...",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-22T00:42:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398501?sid=105"
+        },
+        {
+          "title": "챗GPT·클로드 앞섰다…‘피클’ 재방문율 59.4%",
+          "press": "magazine.hankyung.com",
+          "publishedAt": "2026-12-22T02:36:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/050/0000114783?sid=101"
+        },
+        {
+          "title": "앤트로픽 ‘클로드 오퍼스 5.6’ 출시… 성능 1위에도 ‘AI 연구 차단’...",
+          "press": "dt.co.kr",
+          "publishedAt": "2026-12-21T23:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/029/0003065686?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "클로드 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 요금제",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 무료",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 듀엣",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 모네",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 코워크",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 디자인",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "클로드 하이쿠 신모델",
+          "reason": "2종 출시 후 남은 라인업에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "복스트랄 3.1",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "미스트랄이 가격을 유지한 채 음성 AI 4종을 업데이트한 복스트랄 3.1을 내놨다.",
+      "headlines": [
+        {
+          "title": "미스트랄, 복스트랄 3.1로 음성 AI 공세…4종 업데이트에도 가격 그대로",
+          "press": "digitaltoday.co.kr",
+          "publishedAt": "2026-12-22T01:06:00.000Z",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724440"
+        },
+        {
+          "title": "미스트랄AI, 음성 모델 '복스트랄' 공개…오픈소스 인터페이스 '가속화...",
+          "press": "zdnet.co.kr",
+          "publishedAt": "2025-07-16T08:57:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/092/0002382347?sid=105"
+        },
+        {
+          "title": "미스트랄, 오픈소스 AI 음성 모델 '복스트랄' 공개…위스퍼급 성능",
+          "press": "digitaltoday.co.kr",
+          "publishedAt": "2025-07-16T00:38:00.000Z",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=577548"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "미스트랄",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "미스트랄이 복스트랄 3.1로 음성 AI 4종을 업데이트하면서 가격은 그대로 유지했다.",
+      "headlines": [
+        {
+          "title": "미스트랄, 복스트랄 3.1로 음성 AI 공세…4종 업데이트에도 가격 그대로",
+          "press": "digitaltoday.co.kr",
+          "publishedAt": "2026-12-22T01:06:00.000Z",
+          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724440"
+        },
+        {
+          "title": "[Who Is ?] 이종명 삼성전자 DS부문 CTO 사장 겸 반도체연구소장",
+          "press": "businesspost.co.kr",
+          "publishedAt": "2026-12-22T00:00:00.000Z",
+          "link": "https://www.businesspost.co.kr/BP?command=article_view&num=452657"
+        },
+        {
+          "title": "해진공이 여는 AI 시대…'해양산업 AX 대전환'",
+          "press": "dailylog.co.kr",
+          "publishedAt": "2026-12-21T20:36:00.000Z",
+          "link": "http://www.dailylog.co.kr/news/articleView.html?idxno=26976"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "부가티 미스트랄",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "미스트랄 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "미스트랄 트레일",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "미스트랄 텐트",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "미스트랄 무기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "미스트랄 패딩",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "미스트랄 옷",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "미스트랄 코리아",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "미스트랄 상장",
+          "reason": "정부 보증 이후 자금 조달에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "미스트랄 신모델",
+          "reason": "음성 다음 주력 모델 출시 기대",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "미스트랄 기업가치",
+          "reason": "미·중 대항마로서의 규모 확인",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "코파일럿 미스트랄 설정",
+          "reason": "1월 자동 활성화에 설정법 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "미스트랄 데이터센터",
+          "reason": "대출 보증 자금의 용처에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "리플렉션",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "원텍이 미국 AI 기업 리플렉션AI에 70억원을 투자해 의료기기 접목을 모색한다.",
+      "headlines": [
+        {
+          "title": "美 리플렉션 로보틱스, 정밀 제조용 로봇 파운데이션 모델 'RM-1' 공개",
+          "press": "irobotnews.com",
+          "publishedAt": "2026-12-13T14:38:00.000Z",
+          "link": "https://www.irobotnews.com/news/articleView.html?idxno=50081"
+        },
+        {
+          "title": "[2026 재계 10대 뉴스] 인수·합병에서 사업 재편까지···기업들의 새...",
+          "press": "polinews.co.kr",
+          "publishedAt": "2026-12-18T01:30:00.000Z",
+          "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751081"
+        },
+        {
+          "title": "원텍, 美 AI 기업 리플렉션AI에 70억원 투자…의료기기 접목 모색",
+          "press": "news1.kr",
+          "publishedAt": "2026-11-29T23:59:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009316718?sid=103"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "헤라 리플렉션 글로우",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "리플렉션 필터",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "헤라 리플렉션",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "헤라 리플렉션 쿠션",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "리플렉션 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "배럴 리플렉션",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "헤라 리플렉션 블러쉬",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "헤라 리플렉션 파우더",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "딥시크",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "무료였던 딥시크가 일반 이용자에게 사용량 기반 요금을 받는 유료화를 추진한다.",
+      "headlines": [
+        {
+          "title": "공짜였던 딥시크, 결국 돈 받는다…사용한 만큼 요금 부과",
+          "press": "biz.heraldcorp.com",
+          "publishedAt": "2026-12-22T05:39:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/016/0002740418?sid=104"
+        },
+        {
+          "title": "\"中 AI 딥시크, 일반 사용자 서비스 유료화 예정\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-22T02:18:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016513742?sid=104"
+        },
+        {
+          "title": "“중국 AI 딥시크, 일반 사용자 서비스 유료화 예정”",
+          "press": "news.kbs.co.kr",
+          "publishedAt": "2026-12-22T04:34:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/056/0012318043?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "딥시크 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "딥시크 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "딥시크 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "딥시크 맨즈 헤어",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "딥시크 성능",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "딥시크 안경",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "딥시크 검열",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "딥시크 쇼크",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "딥시크 유료화 시기",
+          "reason": "예정만 알려져 적용일이 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "딥시크 무료 한도",
+          "reason": "무료 이용이 남는지 확인 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "딥시크 상장일",
+          "reason": "상장을 앞둔 수익화로 보도됨",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "딥시크 API 요금",
+          "reason": "기존 과금 체계와의 비교 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "피클",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "rising",
+      "isHot": true,
+      "why": "AI 비서 '피클'이 1000억 투자를 유치하고 KT·LG유플러스와 협력에 나섰다.",
+      "headlines": [
+        {
+          "title": "KT·LG U+와 손잡은 '피클'…AI 생태계 점유율 늘리나",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-22T07:18:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005458926?sid=105"
+        },
+        {
+          "title": "피클, 알토스 등서 누적 7300만달러 투자 유치",
+          "press": "inews24.com",
+          "publishedAt": "2026-12-22T07:11:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/031/0001086287?sid=105"
+        },
+        {
+          "title": "KT·LGU+, 피클과 나란히 맞손…인프라·통신 협력(종합)",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-22T05:13:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016514267?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "피클 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "피클 초대장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "피클 앱",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "피클 초대",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "피클 대표",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "피클 ai 회사",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "피클 어플",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "피클 핀키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "피클 SKT 제휴",
+          "reason": "SKT만 다른 노선이라 합류에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "피클 기업가치",
+          "reason": "대규모 투자 후 평가액이 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "피클 고객센터 연결",
+          "reason": "통신사 AI 상담 허용의 실제 이용",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "피클 정식 출시",
+          "reason": "초대 없이 쓸 수 있는 시점 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "피클 개인정보",
+          "reason": "대신 전화하는 AI의 정보 처리 우려",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -4520,87 +6181,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
-    },
-    {
-      "issue": "오픈AI",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "declining",
-      "isHot": false,
-      "why": "KB금융이 오픈AI와 그룹 AI 전환·보안 강화 협력을 논의해서",
-      "headlines": [
-        {
-          "title": "KB금융, 오픈AI와 그룹 AI 전환·보안 강화 협력 논의",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-22T00:24:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016513054?sid=101"
-        },
-        {
-          "title": "\"유료 가입자도 못 쓴다\"…오픈AI, 미공개 모델 'GPT-에이다' 기업에 선...",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-22T00:42:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398501?sid=105"
-        },
-        {
-          "title": "‘인류멸망’ 대비 방공호 짓는 샘 올트먼?…지하벙커·비상발전기까지...",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-22T00:44:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/009/0005781047?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "오픈ai 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 대표",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 종류",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 순위",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 주식",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 팝업",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "금융권 오픈AI 도입",
-          "reason": "다른 금융그룹으로 확산될지 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "LGU+",
@@ -4672,319 +6254,8 @@
         }
       ],
       "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "구글",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "EU 세무보고 첫 공개로 구글이 유럽에서 번 돈에 비해 세금이 적다고 알려져서",
-      "headlines": [
-        {
-          "title": "구글, 유럽서 136조원 벌고 세금은 '찔끔'…EU 세무보고 첫 공개",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-20T22:11:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016510336?sid=104"
-        },
-        {
-          "title": "[단독]국세청, 엔씨 세무조사 돌입...\"구글-국내 게임사 '유착' 관련\"",
-          "press": "news.mtn.co.kr",
-          "publishedAt": "2026-12-22T02:42:00.000Z",
-          "link": "https://news.mtn.co.kr/article/2026122211261326788"
-        },
-        {
-          "title": "구글, 유럽서 130조원 벌고 세금은 0.4%…EU 세무보고 공개",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-21T04:37:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005458164?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "구글 제미나이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 번역기",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 영국",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 클래스룸",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 원",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 챗",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 폼",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "구글 한국 법인세",
-          "reason": "한국에서는 얼마를 내는지 비교 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "구글 디지털세",
-          "reason": "적은 납세 논란이 과세로 번질지 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "앤트로픽",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "앤트로픽이 나스닥100 편입 첫날 한때 12% 급락해서",
-      "headlines": [
-        {
-          "title": "빅테크 훈풍에 뉴욕증시 나흘째 랠리…앤트로픽은 4%대↓[투자360]",
-          "press": "biz.heraldcorp.com",
-          "publishedAt": "2026-12-21T22:38:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/016/0002740087?sid=101"
-        },
-        {
-          "title": "나스닥100 입성하자 12% '급락'...앤트로픽에 무슨 일이",
-          "press": "wowtv.co.kr",
-          "publishedAt": "2026-12-21T22:53:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/215/0001277046?sid=101"
-        },
-        {
-          "title": "앤트로픽, 나스닥100 편입 첫날 한때 12% 급락",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-21T22:05:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512804?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "앤트로픽 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 클로드",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 ceo",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 관련주",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 etf",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "앤트로픽 주가 반등",
-          "reason": "편입 첫날 급락 이후 흐름에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "앤트로픽 목표주가",
-          "reason": "급락 뒤 증권가 평가를 찾는 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "앤트로픽 실적 발표일",
-          "reason": "주가의 다음 변수로 실적에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "알리바바",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "알리바바 임원 업체가 엔비디아 밀수의 대형 고객이라는 보도가 나와서",
-      "headlines": [
-        {
-          "title": "미국이 0에서 1 만들 때, 중국은 1을 100으로 키운다",
-          "press": "chosun.com",
-          "publishedAt": "2026-12-21T01:06:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016584?sid=101"
-        },
-        {
-          "title": "\"중국 알리바바 임원 업체가 엔비디아 밀수 대형고객\"",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-16T00:56:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016501885?sid=101"
-        },
-        {
-          "title": "엔비디아 칩 밀수 조사, 알리바바 임원 기업 포착",
-          "press": "kado.net",
-          "publishedAt": "2026-12-16T01:26:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/654/0000217396?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "알리바바 회장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "알리바바 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "알리바바 마윈",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "중국 알리바바",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "알리바바 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "알리바바 패키징 하는법",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "알리바바 배송조회",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "알리바바 알리 차이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "알리바바 밀수 해명",
-          "reason": "보도에 대한 회사 측 입장 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "알리바바 미국 제재",
-          "reason": "밀수 조사가 제재로 이어질지 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "알리바바 주가 전망",
-          "reason": "밀수 의혹이 주가에 줄 영향 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "AI 입힌 CCTV",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "노타와 한국딥러닝이 도로·공장을 지키는 AI CCTV 실증에 나서서",
-      "headlines": [
-        {
-          "title": "AI 입힌 CCTV, 도로·공장 지킨다…노타·한국딥러닝 실증",
-          "press": "aitimes.com",
-          "publishedAt": "2026-12-21T07:24:00.000Z",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218711"
-        },
-        {
-          "title": "고양시, 라페스타에 스마트 미디어 불 밝혔다…상권 활성화 '시동'",
-          "press": "eroun.net",
-          "publishedAt": "2026-12-21T02:40:00.000Z",
-          "link": "https://www.eroun.net/news/articleView.html?idxno=99801"
-        },
-        {
-          "title": "[법조 인사이드] 서빙 로봇이 뜨거운 국물 쏟았다… 누가 배상해야 하나",
-          "press": "biz.chosun.com",
-          "publishedAt": "2026-12-19T21:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001212741?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "메디인테크",
@@ -5085,7 +6356,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "동서울변환소 증설 인허가",
@@ -5325,79 +6597,6 @@
         }
       ],
       "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "에너지",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": null,
-      "headlines": [
-        {
-          "title": "우리은행, 국내 최대 '해남 태양광' 사업…5819억 금융주선",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-20T00:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014394355?sid=101"
-        },
-        {
-          "title": "[호주 에너지전환] ① 대정전 딛고 재생에너지 100% 향하는 남호주",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-20T00:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016509445?sid=101"
-        },
-        {
-          "title": "트럼프 무역적자 압박, 왜?…靑 \"투자·에너지·반도체로 대처\"",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-19T06:25:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005457648?sid=100"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "스파크업:모두의 에너지",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "한전 에너지 캐시백",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에너지 드링크",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에너지 캐시백 조회",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에너지 드링크 부작용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "나이별 에너지 차이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에너지 보존 법칙",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "에너지 주식 미국",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 1,
       "carried": true
     }
   ]
