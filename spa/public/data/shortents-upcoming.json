@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T23:01:02.957Z",
+ "builtAt": "2026-12-22T23:11:06.552Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,167 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 9,
+ "measured": 18,
  "candidates": [
+  {
+   "keyword": "필라델피아 반도체 지수",
+   "sources": [
+    "google"
+   ],
+   "articles90": 49,
+   "recent20": 13,
+   "press": 40,
+   "firstArticleAt": "2026-12-22T21:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "뉴욕증시, 반도체 수출통제ㆍ엔비디아 신용등급 강등에 하락 [글로벌마...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-22T23:10:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2664279"
+    },
+    {
+     "title": "[증시전망대] 美 반도체 수출통제에 글로벌 '산타랠리' 멈칫…코스피, ...",
+     "press": "newsroad.co.kr",
+     "publishedAt": "2026-12-22T23:10:00.000Z",
+     "link": "http://www.newsroad.co.kr/news/articleView.html?idxno=70090"
+    },
+    {
+     "title": "반도체 수출통제 법안에 발목…뉴욕증시 5거래일 만에 하락-[글로벌 마...",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-22T23:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001277199?sid=101"
+    }
+   ]
+  },
   {
    "keyword": "대법원장 탄핵 반대",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 41,
-   "recent20": 9,
-   "press": 36,
-   "firstArticleAt": "2026-12-22T21:32:00.000Z",
+   "articles90": 38,
+   "recent20": 8,
+   "press": 35,
+   "firstArticleAt": "2026-12-22T21:47:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "[칼럼] 대학가 曺탄핵 규탄 확산…청년들이 정치권에 던진 경고",
+     "press": "newsfreezone.co.kr",
+     "publishedAt": "2026-12-22T23:06:00.000Z",
+     "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725704"
+    },
+    {
+     "title": "서울대·이화여대까지 가세했다... '조희대 탄핵 규탄' 결의한 대학 벌...",
+     "press": "insight.co.kr",
+     "publishedAt": "2026-12-22T23:04:00.000Z",
+     "link": "https://www.insight.co.kr/news/587165"
+    },
     {
      "title": "베리굿 출신 신지원(조현), 조희대 탄핵 규탄 대학생 격려",
      "press": "newsis.com",
      "publishedAt": "2026-12-22T22:58:00.000Z",
      "link": "https://m.entertain.naver.com/article/003/0014401102"
-    },
-    {
-     "title": "서울대·이대·서강대도 ‘曺 탄핵 규탄’…밤샘 총회서 잇단 가결",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-22T22:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006429672?sid=102"
-    },
-    {
-     "title": "대학가 밤샘 총회서 조희대 탄핵 규탄 확산…9개 대학 동참",
-     "press": "kado.net",
-     "publishedAt": "2026-12-22T22:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000218724?sid=100"
     }
    ]
   },
   {
-   "keyword": "스페이스x 주가",
+   "keyword": "최시훈과 에일리의 이혼 소식",
    "sources": [
-    "signal.bz",
-    "google"
+    "nate"
    ],
-   "articles90": 6,
+   "articles90": 10,
    "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-22T21:36:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-22T21:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "하나증권 \"RFHIC, 스페이스X·버라이즌 공급 기대…PBR 30배도 가능\"",
-     "press": "popcornnews.net",
-     "publishedAt": "2026-12-22T22:54:00.000Z",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145189"
+     "title": "유독 말 많았던 에일리·최시훈의 결혼…이혼 후에도 계속되는 뒷말 [엑...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-22T23:05:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002092249"
     },
     {
-     "title": "RFHIC, 스페이스X·버라이즌 공급에 에릭슨 신규 진입까지 '주목'…\"추가...",
-     "press": "newsprime.co.kr",
+     "title": "에일리·최시훈, 이혼에 팬들만 놀랐나…웨딩사진 그대로·유튜브는 텅...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-22T22:56:00.000Z",
+     "link": "https://m.entertain.naver.com/article/117/0004135340"
+    },
+    {
+     "title": "신혼집 떠나… 에일리·최시훈, 이혼 발표 전 이미 '이렇게' 살고 있었다",
+     "press": "wikitree.co.kr",
      "publishedAt": "2026-12-22T22:44:00.000Z",
-     "link": "http://www.newsprime.co.kr/news/article.html?no=760387"
+     "link": "https://www.wikitree.co.kr/articles/1185577"
+    }
+   ]
+  },
+  {
+   "keyword": "트럼프 아이젠코트 회담",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 10,
+   "recent20": 2,
+   "press": 7,
+   "firstArticleAt": "2026-12-22T21:57:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "네타냐후 떠난 이란전 향방은…트럼프·아이젠코트 첫 정상회담",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-22T23:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574585?sid=104"
     },
     {
-     "title": "스페이스X 스타십 '더블 캐치' 첫 성공…주가는 0.94% 하락",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-22T22:26:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854425"
+     "title": "트럼프·아이젠코트 첫 회담...이란 전쟁 분수령",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-22T23:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450708?sid=104"
+    },
+    {
+     "title": "트럼프, 이스라엘 새 총리 손 꼭 잡고…“좋은 사람, 강인한 인물”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-22T22:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002838131?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "크래시2 : 분노의 도로",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-22T22:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[순위표] '크래시2' 4% 종영⋯허성태 전근·곽선영 팀장 발탁",
+     "press": "joynews24.com",
+     "publishedAt": "2026-12-22T23:06:00.000Z",
+     "link": "http://www.joynews24.com/view/9991107"
+    },
+    {
+     "title": "“갑시다!” 곽선영, 새 팀장 달았지만…‘크래시2’ 최종회 4%, 아쉬운...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-22T23:03:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003548015"
+    },
+    {
+     "title": "'크래시2' 곽선영, 새 팀장 발탁 해피엔딩...시청률 하락 4.0% [종합]",
+     "press": "ize.co.kr",
+     "publishedAt": "2026-12-22T22:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/465/0000021864"
     }
    ]
   },
@@ -81,34 +178,130 @@
     "signal.bz"
    ],
    "articles90": 5,
-   "recent20": 0,
+   "recent20": 2,
    "press": 5,
-   "firstArticleAt": "2026-12-22T21:33:00.000Z",
+   "firstArticleAt": "2026-12-22T21:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "유조선 피격에 중동 긴장 고조…국제유가 3%대 상승",
+     "press": "issuenbiz.com",
+     "publishedAt": "2026-12-22T23:08:00.000Z",
+     "link": "http://www.issuenbiz.com/news/articleView.html?idxno=82925"
+    },
+    {
+     "title": "국제유가, 중동 충돌 격화에 3%대 급등…브렌트유 93.90달러·WTI 84.34달러",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-22T23:06:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854430"
+    },
     {
      "title": "OIL값 '급등' 속...금값 '하락', 은값 '뚝' vs 비트코인 '껑충'",
      "press": "choicenews.co.kr",
      "publishedAt": "2026-12-22T22:32:00.000Z",
      "link": "http://www.choicenews.co.kr/news/articleView.html?idxno=174262"
-    },
-    {
-     "title": "국제유가, 중동 무력충돌 격화에 3%대 상승…브렌트유 5일 연속 상승",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-22T22:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005623397?sid=104"
-    },
-    {
-     "title": "중동 무력 충돌 격화에 국제유가 3% 넘게 급등...브렌트유 5일 연속 상승",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T21:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450694?sid=104"
     }
    ]
   },
   {
-   "keyword": "이강인 2년 연속 KFA 올해의 선수",
+   "keyword": "농협",
+   "sources": [
+    "google"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
+   "firstArticleAt": "2026-12-22T22:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "역대 금감원 수석부원장, 퇴임 후 절반이 서울보증·농협금융行",
+     "press": "dealsite.co.kr",
+     "publishedAt": "2026-12-22T23:04:00.000Z",
+     "link": "https://dealsite.co.kr/articles/175139"
+    },
+    {
+     "title": "5대 은행장 인사 막바지…농협은행의 선택은",
+     "press": "bizwnews.com",
+     "publishedAt": "2026-12-22T23:02:00.000Z",
+     "link": "http://www.bizwnews.com/news/articleView.html?idxno=156215"
+    },
+    {
+     "title": "\"수십억원을 집에서 받는다고?\"…로또 1등 당첨돼도 농협 안 간다",
+     "press": "imaeil.com",
+     "publishedAt": "2026-12-22T22:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/088/0001047404?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "결혼 솔비 이규한",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 0,
+   "press": 5,
+   "firstArticleAt": "2026-12-22T21:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "벌써 경제권까지 내줬다…이규한, ♥솔비에게 돈 관리 넘겨 \"세금 관리...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-22T22:48:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000790119"
+    },
+    {
+     "title": "솔비, ♥이규한 프러포즈 받고도 속상해 잠 설쳤다…결혼 전 경제권은 ...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-22T22:39:00.000Z",
+     "link": "https://m.entertain.naver.com/article/076/0004477485"
+    },
+    {
+     "title": "'4월 결혼' 솔비 \"♥이규한, 이미 나한테 경제권 모두 넘겨\" (동상이몽2...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-22T22:32:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002092238"
+    }
+   ]
+  },
+  {
+   "keyword": "선관위 투표록 변조 구속",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-22T21:47:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'투표록 위·변조' 중앙선관위 1명 구속…法 \"증거인멸 염려\"",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-22T22:59:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261223000071"
+    },
+    {
+     "title": "'투표록 위·변조' 중앙선관위 간부 1명 구속",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-22T22:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005859956?sid=102"
+    },
+    {
+     "title": "'투표록 위·변조' 중앙선관위 직원 1명 구속…\"증거인멸 염려\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-22T21:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412474?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "이강인 2년 연속 KFA 선수",
    "sources": [
     "signal.bz"
    ],
@@ -138,46 +331,26 @@
      "link": "https://www.jemin.com/news/articleView.html?idxno=854412"
     }
    ]
-  },
-  {
-   "keyword": "선관위 투표록 변조 구속",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-22T21:47:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'투표록 위·변조' 중앙선관위 간부 1명 구속",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-22T22:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005859956?sid=102"
-    },
-    {
-     "title": "'투표록 위·변조' 중앙선관위 직원 1명 구속…\"증거인멸 염려\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-22T21:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412474?sid=102"
-    },
-    {
-     "title": "투표록 조작 혐의 선관위 직원 구속…2명은 기각",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-22T21:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938981?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1148,
-  "matched": 490,
-  "avgLeadMin": 713,
+  "flagged": 1154,
+  "matched": 491,
+  "avgLeadMin": 715,
   "recent": [
+   {
+    "keyword": "sk하이닉스",
+    "hitKeyword": "삼성전자 SK하이닉스 하락",
+    "hitAt": "2026-12-23T08:00:00+09:00",
+    "leadMin": 1464
+   },
+   {
+    "keyword": "스페이스x 주가",
+    "hitKeyword": "스페이스X 더블캐치 성공",
+    "hitAt": "2026-12-23T08:00:00+09:00",
+    "leadMin": 59
+   },
    {
     "keyword": "최시훈 에일리 이혼 이유",
     "hitKeyword": "에일리 최시훈 합의 이혼",
@@ -225,18 +398,6 @@
     "hitKeyword": "트럼프 적십자 매입 논란",
     "hitAt": "2026-12-23T06:30:00+09:00",
     "leadMin": 1343
-   },
-   {
-    "keyword": "AI 에이전트 협력",
-    "hitKeyword": "AI 에이전트 딸 생성",
-    "hitAt": "2026-12-23T06:30:00+09:00",
-    "leadMin": 1144
-   },
-   {
-    "keyword": "산업용 지역요금제",
-    "hitKeyword": "산업용 전기료 지역 차등",
-    "hitAt": "2026-12-23T06:30:00+09:00",
-    "leadMin": 1070
    }
   ]
  }
