@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T07:47:17.639Z",
+ "builtAt": "2026-12-22T15:08:14.113Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,395 +8,202 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 8,
  "candidates": [
   {
-   "keyword": "KFA 올해의 수상",
+   "keyword": "선관위 투표록 변조 구속",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 75,
-   "recent20": 7,
-   "press": 33,
-   "firstArticleAt": "2026-12-22T06:32:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이강인, 2년 연속 'KFA 올해의 선수'…기성용·손흥민 이어 역대 세 번째",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-22T07:46:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010009324"
-    },
-    {
-     "title": "김기동 감독, 한국 최초 'KFA 올해의 지도자' 2회 수상…'슈퍼루키' 손정...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-22T07:45:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/311/0002092121"
-    },
-    {
-     "title": "'올해의 지도자상'까지 휩쓴 김기동 감독 \"2026년은 나의 해\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T07:43:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/001/0016514907"
-    }
-   ]
-  },
-  {
-   "keyword": "김규하 합참의장 취임",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 41,
-   "recent20": 7,
+   "articles90": 21,
+   "recent20": 3,
    "press": 17,
-   "firstArticleAt": "2026-12-22T06:19:00.000Z",
-   "exclusive": true,
+   "firstArticleAt": "2026-12-22T13:53:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김규하 합참의장 취임 “전작권 전환 준비 책임있게 완수할 것”",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-22T07:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002838041?sid=100"
-    },
-    {
-     "title": "김규하 합참의장 공식 취임…“헌법 가치 수호, 정치적 중립 확고히”",
+     "title": "‘투표록 사후 수정’ 중앙선관위 간부 구속…직원 2명 영장 기각",
      "press": "segye.com",
-     "publishedAt": "2026-12-22T07:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004185047?sid=100"
+     "publishedAt": "2026-12-22T15:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004185162?sid=102"
     },
     {
-     "title": "춘천 출신 김규하 합참의장 취임 “헌법수호⋯실행으로 강군 위해 전력...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-22T07:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001239872?sid=100"
+     "title": "'투표록 위·변조 의혹' 선관위 직원 1명 구속...2명은 영장 기각",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-22T14:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005623343?sid=102"
+    },
+    {
+     "title": "‘6·3 지방선거 투표록 위·변조’ 중앙선관위 공무원 1명 구속",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-22T14:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574490?sid=102"
     }
    ]
   },
   {
-   "keyword": "조희대 측 대법관 증인채택 반대",
+   "keyword": "서울대 학생총회 2년 만에 개의",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 2,
-   "press": 16,
-   "firstArticleAt": "2026-12-22T06:20:00.000Z",
+   "articles90": 8,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-22T13:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 측, 탄핵심판 입증계획서 제출…대법관·재판연구관 증인 채택 ...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-22T07:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003169462?sid=102"
-    },
-    {
-     "title": "조희대 측 \"대법관 증인신문 위헌\"…입증계획 제출",
+     "title": "서울대 학생총회 2년 만에 열려…서강대도 개회",
      "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-22T07:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938835?sid=102"
+     "publishedAt": "2026-12-22T14:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938935?sid=102"
     },
     {
-     "title": "조희대 측, 입증계획 제출…\"대법관 증인 신청 위헌·위법\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-22T07:24:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098247"
+     "title": "서울대·서강대 학생총회 개의...대학가 '탄핵 규탄' 잇따라",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-22T14:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450596?sid=102"
+    },
+    {
+     "title": "서울대생 1642명 광장 모였다 … 2년 만에 학생총회 열고 '조희대 탄핵소...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-22T14:08:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/22/2026122250381.html"
     }
    ]
   },
   {
-   "keyword": "공공기관",
-   "sources": [
-    "google"
-   ],
-   "articles90": 11,
-   "recent20": 5,
-   "press": 11,
-   "firstArticleAt": "2026-12-22T07:10:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "부산시민사회 \"해양수도 부산 완성 위해 공공기관 이전해야\"",
-     "press": "news.lghellovision.net",
-     "publishedAt": "2026-12-22T07:44:00.000Z",
-     "link": "http://news.lghellovision.net/news/articleView.html?idxno=567050"
-    },
-    {
-     "title": "\"공공기관 이전 반대 장외투쟁, 조직이기주의\"",
-     "press": "dtnews24.com",
-     "publishedAt": "2026-12-22T07:34:00.000Z",
-     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818863"
-    },
-    {
-     "title": "개인정보위, 네카오 등 기업·공공기관에 20개 긴급조치 요청…경영진 ...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-22T07:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003169444?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "노태우 비자금 중수청 이첩",
+   "keyword": "미국 방산 규제 완화",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-22T06:21:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "공소청, '노태우 일가 비자금 은닉 사건' 중수청 이송 예정",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-22T07:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003169459?sid=102"
-    },
-    {
-     "title": "노재헌 소환 불발…공소청, 노태우 비자금 의혹 중수청 이송",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-22T07:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005781348?sid=102"
-    },
-    {
-     "title": "공소청, '노태우 비자금 은닉 의혹' 사건 중수청에 넘기기로",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-22T07:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000659067?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "중국 미 반도체 수출통제 반발",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-22T06:18:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "中, 美 수출통제 강화법에 반발…\"독단적 행동시 단호히 맞대응\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T07:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014400457?sid=104"
-    },
-    {
-     "title": "[증시 프리즘] 산타랠리 기대에 찬물…美 반도체 규제·中 보복 경고에...",
-     "press": "moneystorm.kr",
-     "publishedAt": "2026-12-22T07:30:00.000Z",
-     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9912"
-    },
-    {
-     "title": "中상무부, 美 반도체 수출통제법 \"반드시 반격할 것\"",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-22T07:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550843?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "공원",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 3,
-   "press": 6,
-   "firstArticleAt": "2026-12-22T07:00:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "“밤엔 마창대교, 새해엔 일출”…창원 가포해안변공원",
-     "press": "vegannews.co.kr",
-     "publishedAt": "2026-12-22T07:40:00.000Z",
-     "link": "https://www.vegannews.co.kr/news/article.html?no=427851"
-    },
-    {
-     "title": "8년 거주 가능한 공공지원 민간임대…'부경경마공원역 디에트르 더 리버...",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-22T07:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003499779?sid=101"
-    },
-    {
-     "title": "공원 흙바닥 속 뜻밖의 다이아몬드 잭팟… 지금 당장 달려가고 싶은 '이...",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-22T07:28:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1185446"
-    }
-   ]
-  },
-  {
-   "keyword": "이재명, 중소기업인 간담회",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 19,
+   "articles90": 5,
    "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-22T06:22:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-22T13:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "이재명 \"중소기업 흔들리면 대기업도…동반성장에 역량 집중\"",
-     "press": "the-today.com",
-     "publishedAt": "2026-12-22T07:38:00.000Z",
-     "link": "https://www.the-today.com/news/articleView.html?idxno=95577"
+     "title": "美, 한국 등 동맹국에 방산부품 재수출 규제 완화",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T14:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014400832?sid=104"
     },
     {
-     "title": "이 대통령, 중소기업인 경청간담회 발언",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T07:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014400357?sid=100"
+     "title": "미, 한국 등 동맹국에 ‘국방 기술 이전’ 규제 완화…내년 2월 시행",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-22T14:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002838116?sid=104"
     },
     {
-     "title": "중소기업인 경청간담회 입장하는 이 대통령",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T07:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014400356?sid=100"
+     "title": "美, 한국 등 동맹국에 방산 기술 이전 규제 완화",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-22T14:06:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459749"
     }
    ]
   },
   {
-   "keyword": "2027년 경제정책방향 관계부처",
+   "keyword": "조희대 탄핵 규탄 시국대회",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-22T06:30:00.000Z",
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-22T13:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[경제 직썰] 권대영 차관 \"성장 기반 공고히\"···2027년 경제정책, 민...",
-     "press": "ziksir.com",
-     "publishedAt": "2026-12-22T07:16:00.000Z",
-     "link": "https://www.ziksir.com/news/articleView.html?idxno=158054"
+     "title": "안으론 '최민희 내전' 밖으론 '조희대 역풍'…사면초가 김민석號",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-22T14:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144924?sid=100"
     },
     {
-     "title": "[2027 경제정책방향] 반도체·AI로 성장엔진 키우고 공급망 다진다",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-22T07:10:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261222514734?OutUrl=naver"
-    },
-    {
-     "title": "정부, 내년 경제정책방향 발표…3.9% 성장 전망·민생에 50조원",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-22T07:04:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369368"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁·오세훈 악수",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-22T06:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "장동혁-오세훈, 악수",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T07:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014400295?sid=100"
-    },
-    {
-     "title": "장동혁 대표와 악수하는 오세훈 시장",
+     "title": "서강대, 조희대 탄핵 규탄 결의안 가결…91% 찬성·반대 5표(종합)",
      "press": "news1.kr",
-     "publishedAt": "2026-12-22T06:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009359686?sid=100"
+     "publishedAt": "2026-12-22T14:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009360180?sid=102"
     },
     {
-     "title": "악수하는 장동혁 대표·오세훈 시장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T06:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009359666?sid=100"
+     "title": "“소통할 줄 모르는 686의 몰락” 탄핵 역풍에 당내 비판도",
+     "press": "kmib.co.kr",
+     "publishedAt": "2026-12-22T14:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/005/0001892856?sid=100"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1158,
-  "matched": 462,
-  "avgLeadMin": 582,
+  "flagged": 1149,
+  "matched": 479,
+  "avgLeadMin": 625,
   "recent": [
    {
-    "keyword": "한파",
-    "hitKeyword": "성탄절 한파 전망",
-    "hitAt": "2026-12-22T16:30:00+09:00",
-    "leadMin": 453
+    "keyword": "동지 팥죽",
+    "hitKeyword": "동지 팥죽 풍습",
+    "hitAt": "2026-12-23T00:00:00+09:00",
+    "leadMin": 822
    },
    {
-    "keyword": "너의 그라운드 한효주 연하남 공명과 로맨스",
-    "hitKeyword": "한효주 너의 그라운드 소감",
-    "hitAt": "2026-12-22T16:30:00+09:00",
-    "leadMin": 55
+    "keyword": "동지 팥죽 만들기",
+    "hitKeyword": "동지 팥죽 풍습",
+    "hitAt": "2026-12-23T00:00:00+09:00",
+    "leadMin": 474
    },
    {
-    "keyword": "한효주, 공명과 로맨스",
-    "hitKeyword": "한효주 너의 그라운드 소감",
-    "hitAt": "2026-12-22T16:30:00+09:00",
-    "leadMin": 44
+    "keyword": "이시아",
+    "hitKeyword": "솔로라서2 이시아 일상",
+    "hitAt": "2026-12-22T22:30:00+09:00",
+    "leadMin": 1337
    },
    {
-    "keyword": "너의 그라운드 한효주와 공명 야구 드라마 1위 목표",
-    "hitKeyword": "한효주 너의 그라운드 소감",
-    "hitAt": "2026-12-22T16:30:00+09:00",
-    "leadMin": 3
+    "keyword": "도로",
+    "hitKeyword": "도로공사 GS칼텍스 완파",
+    "hitAt": "2026-12-22T22:00:00+09:00",
+    "leadMin": 3676
    },
    {
-    "keyword": "애쉬 아일랜드 법적 대응",
-    "hitKeyword": "애쉬 아일랜드 법적 대응",
-    "hitAt": "2026-12-22T16:00:00+09:00",
-    "leadMin": 14
+    "keyword": "솔로라서2 배우 이시아",
+    "hitKeyword": "솔로라서2 유이 연애관",
+    "hitAt": "2026-12-22T22:00:00+09:00",
+    "leadMin": 323
    },
    {
-    "keyword": "고액 상습체납자 명단 공개",
-    "hitKeyword": "고액 체납 명단 공개",
-    "hitAt": "2026-12-22T15:30:00+09:00",
-    "leadMin": 170
+    "keyword": "산타",
+    "hitKeyword": "코스닥 산타랠리 기대",
+    "hitAt": "2026-12-22T21:30:00+09:00",
+    "leadMin": 2032
    },
    {
-    "keyword": "허경환 결혼 임신 소식",
-    "hitKeyword": "허경환 결혼 임신 발표",
-    "hitAt": "2026-12-22T15:30:00+09:00",
-    "leadMin": 107
+    "keyword": "배우",
+    "hitKeyword": "민지 배우 활동 위탁",
+    "hitAt": "2026-12-22T21:30:00+09:00",
+    "leadMin": 604
    },
    {
-    "keyword": "아들",
-    "hitKeyword": "김동성 아들 선처 호소",
-    "hitAt": "2026-12-22T15:00:00+09:00",
-    "leadMin": 5127
+    "keyword": "미 의회 반도체 수출통제",
+    "hitKeyword": "일본 반도체 고액 보너스",
+    "hitAt": "2026-12-22T21:30:00+09:00",
+    "leadMin": 477
    },
    {
-    "keyword": "수사",
-    "hitKeyword": "한화오션 기술유출 수사",
-    "hitAt": "2026-12-22T14:00:00+09:00",
-    "leadMin": 1240
+    "keyword": "미국 반도체 수출통제 대응",
+    "hitKeyword": "일본 반도체 고액 보너스",
+    "hitAt": "2026-12-22T21:30:00+09:00",
+    "leadMin": 385
    },
    {
-    "keyword": "스페이스x",
-    "hitKeyword": "머스크 스페이스X 주식 기부",
-    "hitAt": "2026-12-22T14:00:00+09:00",
-    "leadMin": 144
+    "keyword": "美 반도체 수출통제 강화",
+    "hitKeyword": "일본 반도체 고액 보너스",
+    "hitAt": "2026-12-22T21:30:00+09:00",
+    "leadMin": 293
    }
   ]
  }
