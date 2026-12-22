@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T17:49:10.922Z",
+ "builtAt": "2026-12-22T17:59:14.943Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 8,
  "candidates": [
   {
    "keyword": "서울대 총회 탄핵 규탄",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 14,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-22T16:20:00.000Z",
+   "articles90": 10,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-22T16:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "5시간만에 정족수 채운 경희대…'曺 탄핵 규탄 결의안' 가결(종합2보)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T17:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014400916?sid=102"
+     "title": "서울대 학생총회서 '대법원장 탄핵 규탄' 결의안 가결…찬성률 95.8%",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-22T17:58:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=547189"
     },
     {
      "title": "서울대·서강대 학생총회 '대법원장 탄핵 규탄' 가결",
      "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T17:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450655?sid=102"
+     "publishedAt": "2026-12-22T17:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450661?sid=102"
     },
     {
-     "title": "서울대도 曺 탄핵 규탄 대열 합류… 학생총회 95.9% 찬성",
-     "press": "dkilbo.com",
-     "publishedAt": "2026-12-22T17:24:00.000Z",
-     "link": "https://www.dkilbo.com/news/articleView.html?idxno=565624"
+     "title": "서울대·서강대도 '曺탄핵 규탄' 가결...대학 총궐기로 이어진다",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-22T17:50:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261223000039"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 10,
-   "firstArticleAt": "2026-12-22T16:21:00.000Z",
+   "articles90": 11,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-22T16:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "충남 서천서 밤중 규모 3.6 지진…올해 한반도 최대 규모",
+     "press": "kbsm.net",
+     "publishedAt": "2026-12-22T17:58:00.000Z",
+     "link": "https://www.kbsm.net/news/view.php?idx=547190"
+    },
     {
      "title": "충남 서천 규모 3.6 지진…올해 최대 규모",
      "press": "yonhapnewstv.co.kr",
@@ -65,12 +71,6 @@
      "press": "dailian.co.kr",
      "publishedAt": "2026-12-22T17:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/119/0003169548?sid=102"
-    },
-    {
-     "title": "한밤중 충남 서천서 규모 3.6 지진…중대본, 긴급회의",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T17:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009360238?sid=102"
     }
    ]
   }
