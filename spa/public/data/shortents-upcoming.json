@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T07:36:48.751Z",
+ "builtAt": "2026-12-22T07:47:17.639Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,48 +8,176 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 22,
+ "measured": 20,
  "candidates": [
   {
-   "keyword": "조희대 탄핵 반대",
+   "keyword": "KFA 올해의 수상",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 71,
-   "recent20": 19,
-   "press": 49,
-   "firstArticleAt": "2026-12-22T06:36:00.000Z",
-   "exclusive": false,
-   "capped": true,
+   "articles90": 75,
+   "recent20": 7,
+   "press": 33,
+   "firstArticleAt": "2026-12-22T06:32:00.000Z",
+   "exclusive": true,
+   "capped": false,
    "samples": [
     {
-     "title": "한동훈, 李대통령에 '조희대 탄핵' 입장 표명 압박…\"직접 설명하라\"",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-22T07:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003169447?sid=100"
+     "title": "이강인, 2년 연속 'KFA 올해의 선수'…기성용·손흥민 이어 역대 세 번째",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-22T07:46:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010009324"
     },
     {
-     "title": "與지도부 입단속에도…윤준병 \"조희대 비판 않는 대학생 이해 안돼\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T07:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009359881?sid=100"
+     "title": "김기동 감독, 한국 최초 'KFA 올해의 지도자' 2회 수상…'슈퍼루키' 손정...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-22T07:45:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/311/0002092121"
     },
     {
-     "title": "청년들 거리로 이끈 건 '정치 불신'… 대법원장 탄핵에 집단행동",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-22T07:30:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459602"
+     "title": "'올해의 지도자상'까지 휩쓴 김기동 감독 \"2026년은 나의 해\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-22T07:43:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/001/0016514907"
     }
    ]
   },
   {
-   "keyword": "美 반도체 수출통제 강화",
+   "keyword": "김규하 합참의장 취임",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 56,
-   "recent20": 16,
-   "press": 47,
+   "articles90": 41,
+   "recent20": 7,
+   "press": 17,
+   "firstArticleAt": "2026-12-22T06:19:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김규하 합참의장 취임 “전작권 전환 준비 책임있게 완수할 것”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-22T07:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002838041?sid=100"
+    },
+    {
+     "title": "김규하 합참의장 공식 취임…“헌법 가치 수호, 정치적 중립 확고히”",
+     "press": "segye.com",
+     "publishedAt": "2026-12-22T07:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004185047?sid=100"
+    },
+    {
+     "title": "춘천 출신 김규하 합참의장 취임 “헌법수호⋯실행으로 강군 위해 전력...",
+     "press": "kwnews.co.kr",
+     "publishedAt": "2026-12-22T07:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/087/0001239872?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 측 대법관 증인채택 반대",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 16,
+   "recent20": 2,
+   "press": 16,
+   "firstArticleAt": "2026-12-22T06:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "조희대 측, 탄핵심판 입증계획서 제출…대법관·재판연구관 증인 채택 ...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-22T07:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003169462?sid=102"
+    },
+    {
+     "title": "조희대 측 \"대법관 증인신문 위헌\"…입증계획 제출",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-22T07:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938835?sid=102"
+    },
+    {
+     "title": "조희대 측, 입증계획 제출…\"대법관 증인 신청 위헌·위법\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-22T07:24:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098247"
+    }
+   ]
+  },
+  {
+   "keyword": "공공기관",
+   "sources": [
+    "google"
+   ],
+   "articles90": 11,
+   "recent20": 5,
+   "press": 11,
+   "firstArticleAt": "2026-12-22T07:10:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "부산시민사회 \"해양수도 부산 완성 위해 공공기관 이전해야\"",
+     "press": "news.lghellovision.net",
+     "publishedAt": "2026-12-22T07:44:00.000Z",
+     "link": "http://news.lghellovision.net/news/articleView.html?idxno=567050"
+    },
+    {
+     "title": "\"공공기관 이전 반대 장외투쟁, 조직이기주의\"",
+     "press": "dtnews24.com",
+     "publishedAt": "2026-12-22T07:34:00.000Z",
+     "link": "http://www.dtnews24.com/news/articleView.html?idxno=818863"
+    },
+    {
+     "title": "개인정보위, 네카오 등 기업·공공기관에 20개 긴급조치 요청…경영진 ...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-22T07:31:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003169444?sid=105"
+    }
+   ]
+  },
+  {
+   "keyword": "노태우 비자금 중수청 이첩",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-22T06:21:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "공소청, '노태우 일가 비자금 은닉 사건' 중수청 이송 예정",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-22T07:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003169459?sid=102"
+    },
+    {
+     "title": "노재헌 소환 불발…공소청, 노태우 비자금 의혹 중수청 이송",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-22T07:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005781348?sid=102"
+    },
+    {
+     "title": "공소청, '노태우 비자금 은닉 의혹' 사건 중수청에 넘기기로",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-22T07:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000659067?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "중국 미 반도체 수출통제 반발",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
    "firstArticleAt": "2026-12-22T06:18:00.000Z",
    "exclusive": false,
    "capped": false,
@@ -61,242 +189,80 @@
      "link": "https://n.news.naver.com/mnews/article/003/0014400457?sid=104"
     },
     {
-     "title": "美반도체 수출통제법 악재? 삼전닉스 3∼5%대 급락 마감",
-     "press": "newsfc.co.kr",
-     "publishedAt": "2026-12-22T07:34:00.000Z",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83374"
-    },
-    {
-     "title": "코스피, 美 반도체 수출통제 여파에 2.21% 급락…5173.41 마감",
-     "press": "pointdaily.co.kr",
-     "publishedAt": "2026-12-22T07:32:00.000Z",
-     "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330966"
-    }
-   ]
-  },
-  {
-   "keyword": "노태우 비자금 중수청 이송",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 37,
-   "recent20": 2,
-   "press": 31,
-   "firstArticleAt": "2026-12-22T06:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "공소청, ‘노태우 비자금 은닉’ 사건 중수청으로…“노재헌 출석 불응...",
-     "press": "hani.co.kr",
-     "publishedAt": "2026-12-22T07:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/028/0002838035?sid=102"
-    },
-    {
-     "title": "[종합] 노태우 비자금 수사 공소청→중수청으로…다섯 번 불출석한 노소...",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-22T07:20:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572926"
-    },
-    {
-     "title": "'노태우 일가 비자금 은닉 사건' 중수청 이송",
-     "press": "kado.net",
-     "publishedAt": "2026-12-22T07:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000218553?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "KFA 올해의 수상",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 73,
-   "recent20": 5,
-   "press": 29,
-   "firstArticleAt": "2026-12-22T06:30:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "만 36세 최고령 '올해의 선수' 김혜리 \"할 수 있다고 보여줬다\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T07:26:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/001/0016514871"
-    },
-    {
-     "title": "K리그 이어 KFA 감독상까지 품은 김기동 “2026년 나의 해로 기억될 것,...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-22T07:25:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/468/0001289355"
-    },
-    {
-     "title": "김기동 FC서울 감독, KFA 올해의 지도자상 최초 2차례 받았다",
-     "press": "stnsports.co.kr",
-     "publishedAt": "2026-12-22T07:24:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/450/0000156090"
-    }
-   ]
-  },
-  {
-   "keyword": "김규하 합참의장 취임",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 44,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-22T06:07:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김규하 합참의장 \"정치적 중립…구호가 아닌 실행으로 전력투구\"",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-22T07:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972995?sid=100"
-    },
-    {
-     "title": "김규하 신임 합참의장 “헌법 수호·정치적 중립…실행으로 강군 위해 ...",
-     "press": "munhwa.com",
+     "title": "[증시 프리즘] 산타랠리 기대에 찬물…美 반도체 규제·中 보복 경고에...",
+     "press": "moneystorm.kr",
      "publishedAt": "2026-12-22T07:30:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841860?sid=100"
+     "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9912"
     },
     {
-     "title": "제46대 김규하 합참의장 취임…\"적 도발 시 단호히 대응… 전작권 전환...",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-22T07:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983767?sid=100"
+     "title": "中상무부, 美 반도체 수출통제법 \"반드시 반격할 것\"",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-22T07:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550843?sid=104"
     }
    ]
   },
   {
-   "keyword": "다산정약용함",
+   "keyword": "공원",
    "sources": [
     "google"
    ],
-   "articles90": 13,
-   "recent20": 4,
-   "press": 13,
-   "firstArticleAt": "2026-12-22T06:14:00.000Z",
+   "articles90": 6,
+   "recent20": 3,
+   "press": 6,
+   "firstArticleAt": "2026-12-22T07:00:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "탄도미사일 탐지·요격 ‘다산정약용함’… HD현대重, 해군에 조기 인도",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-22T07:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892782?sid=101"
+     "title": "“밤엔 마창대교, 새해엔 일출”…창원 가포해안변공원",
+     "press": "vegannews.co.kr",
+     "publishedAt": "2026-12-22T07:40:00.000Z",
+     "link": "https://www.vegannews.co.kr/news/article.html?no=427851"
     },
     {
-     "title": "[영상] 미사일 탐지부터 요격까지…최신예 '다산정약용함' 조기 인도",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T07:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016514878?sid=100"
+     "title": "8년 거주 가능한 공공지원 민간임대…'부경경마공원역 디에트르 더 리버...",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-22T07:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003499779?sid=101"
     },
     {
-     "title": "HD현대중공업, 이지스구축함 '다산정약용함' 조기 인도",
-     "press": "finomy.com",
+     "title": "공원 흙바닥 속 뜻밖의 다이아몬드 잭팟… 지금 당장 달려가고 싶은 '이...",
+     "press": "wikitree.co.kr",
      "publishedAt": "2026-12-22T07:28:00.000Z",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=270766"
+     "link": "https://www.wikitree.co.kr/articles/1185446"
     }
    ]
   },
   {
-   "keyword": "손정범 영플레이어상",
+   "keyword": "이재명, 중소기업인 간담회",
    "sources": [
-    "daum"
+    "nate"
    ],
-   "articles90": 17,
-   "recent20": 0,
-   "press": 11,
+   "articles90": 19,
+   "recent20": 1,
+   "press": 6,
    "firstArticleAt": "2026-12-22T06:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[포토] KFA어워즈 올해의 영플레이어상 수상한 손정범",
-     "press": "footballist.co.kr",
+     "title": "이재명 \"중소기업 흔들리면 대기업도…동반성장에 역량 집중\"",
+     "press": "the-today.com",
+     "publishedAt": "2026-12-22T07:38:00.000Z",
+     "link": "https://www.the-today.com/news/articleView.html?idxno=95577"
+    },
+    {
+     "title": "이 대통령, 중소기업인 경청간담회 발언",
+     "press": "newsis.com",
      "publishedAt": "2026-12-22T07:15:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/436/0000116037"
+     "link": "https://n.news.naver.com/mnews/article/003/0014400357?sid=100"
     },
     {
-     "title": "[포토] 수상 소감 말하는 손정범",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-12-22T07:08:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/436/0000116035"
-    },
-    {
-     "title": "[포토] 손정범, 'KFA어워즈 올해의 영플레이어상' 수상",
-     "press": "footballist.co.kr",
-     "publishedAt": "2026-12-22T07:03:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/436/0000116031"
-    }
-   ]
-  },
-  {
-   "keyword": "창원 터널 차량 화재",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-22T06:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "창원터널 차량 화재, 오후 4시 10분 통제 해제…인명피해 없어",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-22T07:30:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307032"
-    },
-    {
-     "title": "창원터널 내부 달리던 승용차 불…차량 전소·창원 방향 정체",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T07:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016514815?sid=102"
-    },
-    {
-     "title": "창원터널서 차량 화재…창원 방향 전면 통제",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T07:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009359749?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "솔로라서2 배우 이시아",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
-   "firstArticleAt": "2026-12-22T07:12:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "연예인 호화 집자랑 없었다…36세 이시아, 주방 문짝 떨어지고 방충망 ...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-22T07:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000790053"
-    },
-    {
-     "title": "이시아, 알고 보니 ‘35만 게임 유튜버’…“코로나 때 일 없어서 시작...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-22T07:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003547949"
-    },
-    {
-     "title": "'솔로라서2' 이시아 일상",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-22T07:12:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307017"
+     "title": "중소기업인 경청간담회 입장하는 이 대통령",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T07:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014400356?sid=100"
     }
    ]
   },
@@ -306,10 +272,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 5,
+   "articles90": 4,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-22T06:12:00.000Z",
+   "firstArticleAt": "2026-12-22T06:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -332,13 +298,45 @@
      "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369368"
     }
    ]
+  },
+  {
+   "keyword": "장동혁·오세훈 악수",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 2,
+   "firstArticleAt": "2026-12-22T06:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "장동혁-오세훈, 악수",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T07:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014400295?sid=100"
+    },
+    {
+     "title": "장동혁 대표와 악수하는 오세훈 시장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-22T06:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009359686?sid=100"
+    },
+    {
+     "title": "악수하는 장동혁 대표·오세훈 시장",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-22T06:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009359666?sid=100"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1164,
-  "matched": 466,
-  "avgLeadMin": 601,
+  "flagged": 1158,
+  "matched": 462,
+  "avgLeadMin": 582,
   "recent": [
    {
     "keyword": "한파",
