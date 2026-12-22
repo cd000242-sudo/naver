@@ -135,6 +135,7 @@ export function hammingDistance(a: bigint, b: bigint): number {
  */
 export async function fetchAndValidateCandidate(
   candidate: IssueCandidateImage,
+  rejectSmall?: (url: string) => void,
 ): Promise<FetchedCandidate | null> {
   const urls = [candidate.url, candidate.thumbnailUrl].filter(
     (u): u is string => !!u && (/^https?:\/\//i.test(u) || isSceneCaptureUrl(u) || isInstagramPhotoUrl(u)),
@@ -148,6 +149,7 @@ export async function fetchAndValidateCandidate(
       const width = meta.width || 0;
       const height = meta.height || 0;
       if (width < ISSUE_MIN_WIDTH || height < ISSUE_MIN_HEIGHT) {
+        if (width && height) rejectSmall?.(url);
         console.log(`${LOG} ⏭️ 저해상도 제외 ${width}x${height}: ${url.slice(0, 70)}`);
         return null;
       }

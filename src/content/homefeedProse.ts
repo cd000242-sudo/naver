@@ -100,7 +100,27 @@ function html(text?: string) {
   });
 }
 
-type OpeningCut = { old: string };
+type OpeningCut = { old: string; replacement?: string };
+
+// Keep the name, person, action and tense when the heading already supplies a modifier.
+function repeatedModifier(title: string, text: string): OpeningCut | undefined {
+  if (title.length > 90 || /아니|않|못|부인|취소|무산|정정|없었|[?“”]/.test(title)) return;
+  const named = /^([가-힣]{2,12}) ('[가-힣a-zA-Z0-9 ]{1,60}'(?:\([가-힣a-zA-Z0-9 ]{1,60}\))?)[은는] ((?:첫|두|세|네|다섯|여섯|일곱|여덟|아홉|열|\d{1,2}) 번째 (?:트랙|곡|순서|작품|무대))(?:이에요|예요|입니다|이다)\.(?=\s|$)/.exec(text);
+  if (named) {
+    const subject = title.match(/^([가-힣]{2,12})[은는] /);
+    if (subject?.[1] !== named[1] || !title.startsWith(subject[0] + named[3])) return;
+    const rest = title.slice(subject[0].length + named[3].length);
+    if (!/^(?:에 (?:놓였|배치됐|실렸|담겼)(?:어요|습니다|다)|이에요|예요|입니다|이다)?\.?$/.test(rest)) return;
+    const ending = named[0].endsWith('이다.') ? '이다.' : '입니다.';
+    return { old: named[0], replacement: subject[0] + named[2] + ending };
+  }
+  const modifier = /^((?:이번|새) [가-힣]{2,12}에서(?:는)? )(?:별도의 )?((?:피처링|반주|대역|게스트|보정|편집|자막) 없이 )([가-힣]{2,10}[이가] [가-힣 ]{2,54}(?:예정이에요|예정입니다|예정이다|했습니다|했어요|했다)\.)(?=\s|$)/.exec(text);
+  if (modifier && /^(?:목소리|보컬|노래|연주)(?:는|은) (?:피처링|반주) 없이 (?:담을|녹음할|선보일) 예정(?:이에요|입니다|이다)\.?$/.test(title) &&
+    title.includes(' ' + modifier[2]) &&
+    title.includes('예정') === modifier[3].includes('예정') && !/않|못|아니|무산/.test(modifier[3])) {
+    return { old: modifier[0], replacement: modifier[1] + modifier[3] };
+  }
+}
 
 // A teaser about an already identified collaboration can move entirely to the first section.
 // Require the same work, contributor and action in the title and opening. Never strip speech.
@@ -116,9 +136,11 @@ function duplicateTeaser(line: string, title: string, opening: string): boolean 
 
 function openingCuts(draft:Prose): OpeningCut[] {
   const sections=draft.headings ?? [];
-  const cuts = sections.flatMap(h=>{
+  const cuts = sections.flatMap<OpeningCut>(h=>{
     const old=h.content || h.body;
     if (!old || !h.title || old.length>12000 || h.title.length<10) return [];
+    const trimmed = repeatedModifier(h.title, old);
+    if (trimmed) return [trimmed];
     const opening=/^([가-힣 ]{10,90}[다요죠]\.)\s+(\S[\s\S]*)$/.exec(old);
     if (!opening || key(opening[1])!==key(h.title.replace(/\.$/,'')+'.')) return [];
     return [{old:opening[1]}];
@@ -139,9 +161,14 @@ function openingCuts(draft:Prose): OpeningCut[] {
 function syncOpeningCuts<T extends Prose>(draft:T):T {
   const cuts=openingCuts(draft);
   if (!cuts.length) return draft;
-  const remove = (value:string, old:string):string => {
+  const applyCut = (value:string, {old, replacement}:OpeningCut):string => {
     const [prefix,tail,...duplicates]=value.split(old);
     if (tail===undefined || duplicates.length) return value;
+    if (replacement) {
+      if (prefix && !/(?:\n|<p>)$/.test(prefix)) return value;
+      if (tail && !/^(?:\s|<\/p>)/.test(tail)) return value;
+      return prefix + replacement + tail;
+    }
     if (prefix.endsWith('<p>') && tail.startsWith('</p>')) return prefix.slice(0,-3)+tail.slice(4);
     if (prefix && !/(?:\n|[다요죠]\. |<p>)$/.test(prefix)) return value;
     if (!tail && prefix.endsWith('\n')) return prefix.trimEnd();
@@ -152,7 +179,7 @@ function syncOpeningCuts<T extends Prose>(draft:T):T {
     return value;
   };
   // A partially edited summary can leave a dangling question or unmatched markup.
-  const apply=(s?:string)=>typeof s==='string' ? cuts.reduceRight((v,{old})=>remove(v,old),s) : s;
+  const apply=(s?:string)=>typeof s==='string' ? cuts.reduceRight(applyCut,s) : s;
   if ([draft.bodyPlain,draft.bodyHtml].some(s=>s && cuts.some(({old})=>!s.includes(old) || apply(s)?.includes(old)))) return draft;
   return {...draft, introduction:apply(draft.introduction),bodyPlain:apply(draft.bodyPlain),bodyHtml:apply(draft.bodyHtml),
     content:apply(draft.content),headings:draft.headings?.map(h=>({...h,content:apply(h.content),body:apply(h.body)}))};

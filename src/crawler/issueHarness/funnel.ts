@@ -141,6 +141,7 @@ export function rankDistinctCandidates(items: FetchedCandidate[], preferRecent =
 import { filterByCaptionEvidence, judgeCaptionRelevance } from './captionRelevanceGate.js';
 
 export interface FunnelOptions {
+  tooSmall?: ReadonlySet<string>;
   loadPhoto?: typeof fetchAndValidateCandidate;
   signal?: AbortSignal;
   scenePhotos?: IssueCandidateImage[];

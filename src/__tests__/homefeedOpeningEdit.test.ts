@@ -48,3 +48,36 @@ it('matches the actual keyword draft with the question on a separate line',()=>{
   expect(result.bodyPlain).toBe([fact,title,content].join('\n\n'));
   expect(result.bodyHtml).toBe('<p>'+fact+'</p><h2>'+title+'</h2><p>'+content+'</p>');
 });
+
+describe('preserve new facts in a partially repeated opening',()=>{
+ const ordinal="타이틀곡 '굿 걸 레시피'(Good girl recipe)는 두 번째 트랙이에요.";
+ const role='타이틀곡은 두 번째 트랙에 놓였어요';
+ const backing='이번 앨범에서는 별도의 피처링 없이 아이유가 전곡을 소화할 예정이에요.';
+ const act='목소리는 피처링 없이 담을 예정이에요';
+ const check=(title:string,content:string)=>editHomefeedProse({headings:[{title,content}],bodyPlain:title+'\n\n'+content,bodyHtml:'<h2>'+title+'</h2><p>'+content+'</p>'});
+ it('keeps both names and removes only the redundant position',()=>{
+   const out=check(role,ordinal);
+   const shorter="타이틀곡은 '굿 걸 레시피'(Good girl recipe)입니다.";
+   expect(out.headings[0]).toEqual({title:role,content:shorter});
+   expect(out.bodyPlain).toBe(role+'\n\n'+shorter);
+   expect(out.bodyHtml).toBe('<h2>'+role+'</h2><p>'+shorter+'</p>');
+ });
+ it('keeps a new action and a confirmed actor beneath the same modifier',()=>{
+   expect(check(act,backing).headings[0].content).toBe('이번 앨범에서는 아이유가 전곡을 소화할 예정이에요.');
+ });
+ it('keeps separate artists and comparisons distinct',()=>{
+   const other='이번 앨범에서는 피처링 없이 태연이 노래했습니다.';
+   expect(check('피처링 없이 노래한 아이유',other).headings[0].content).toBe(other);
+   expect(check('타이틀곡은 두 번째 트랙과 달라요',ordinal).headings[0].content).toBe(ordinal);
+ });
+ it('keeps differing ordinal, opposite meaning, quotes or marked-up material intact',()=>{
+   expect(check(role.replace('두','세'),ordinal).headings[0].content).toBe(ordinal);
+   for(const s of ['“'+ordinal+'”',ordinal.replace('두 번째','열두 번째'),ordinal.replace('이에요.','이 아니에요.')]){
+     expect(check(role,s).headings[0].content).toBe(s);
+   }
+   expect(check('피처링 없이 담지 않았어요',backing).headings[0].content).toBe(backing);
+   expect(check(act,backing.replace('피처링','반주')).headings[0].content).toContain('반주 없이');
+   const rich={headings:[{title:role,content:ordinal}],bodyHtml:'<p><strong>'+ordinal+'</strong></p>'};
+   expect(editHomefeedProse(rich).headings).toEqual(rich.headings);
+ });
+});

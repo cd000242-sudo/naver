@@ -30,3 +30,23 @@ it('evicts oldest bytes and skips oversized entries',async()=>{
   await tiny(candidate);await tiny(candidate);
   expect(load).toHaveBeenCalledTimes(5);
 });
+
+it('drops decoded thumbnails before the next shortlist but retries network errors and original URLs',async()=>{
+  const {createPostPhotoLoader}=await import('../crawler/issueHarness/photoReuse.js');
+  const tiny={...candidate,url:'small.jpg'};
+  const original={...candidate,thumbnailUrl:tiny.url};
+  const thumbs: (string|undefined)[]=[];
+  const {loadPhoto,tooSmall}=createPostPhotoLoader(async(c,rejectSmall)=>{
+    thumbs.push(c.thumbnailUrl);
+    if(c.thumbnailUrl)rejectSmall(c.thumbnailUrl);
+    return null;
+  });
+  await loadPhoto(original);
+  await loadPhoto(original);
+  expect(thumbs).toEqual([tiny.url,undefined]);
+  expect(original.thumbnailUrl).toBe(tiny.url);
+  await loadPhoto({...candidate,url:'timeout.jpg'});
+  expect([...tooSmall]).toEqual([tiny.url]);
+  expect([tiny,original].filter(c=>!tooSmall.has(c.url))).toEqual([original]);
+  expect(createPostPhotoLoader(fetchPhoto).tooSmall.size).toBe(0);
+});

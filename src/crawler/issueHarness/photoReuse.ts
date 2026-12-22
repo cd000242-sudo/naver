@@ -24,3 +24,17 @@ export function createPhotoReuse(load: LoadPhoto, limitBytes = 32 * 1024 * 1024)
     return result;
   };
 }
+
+/** Only a measured size disqualifies the URL. A failed request may be retried in a later section. */
+export function createPostPhotoLoader(
+  fetchPhoto: (candidate: IssueCandidateImage, rejectSmall: (url: string) => void) => ReturnType<LoadPhoto>,
+): { loadPhoto: LoadPhoto; tooSmall: ReadonlySet<string> } {
+  const tooSmall = new Set<string>();
+  const loadPhoto = createPhotoReuse(candidate => {
+    const input = candidate.thumbnailUrl && tooSmall.has(candidate.thumbnailUrl)
+      ? { ...candidate, thumbnailUrl: undefined }
+      : candidate;
+    return fetchPhoto(input, url => tooSmall.add(url));
+  });
+  return { loadPhoto, tooSmall };
+}

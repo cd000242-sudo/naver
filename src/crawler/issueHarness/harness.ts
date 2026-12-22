@@ -1,4 +1,4 @@
-import { createPhotoReuse } from './photoReuse.js';
+import { createPostPhotoLoader } from './photoReuse.js';
 import { fetchAndValidateCandidate } from './candidateFetcher.js';
 // Collect, verify and rank photos for each heading, widening the search for unfilled slots.
 
@@ -22,6 +22,7 @@ import { newsOgImageSource } from './sources/newsOgImageSource.js';
 import { dcinsideSource } from './sources/dcinsideSource.js';
 import { daumImageSource } from './sources/daumImageSource.js';
 import { createYoutubeSceneSource } from './sources/youtubeSceneSource.js';
+import { pickSceneCaptureQuery } from './sources/youtubeSceneDocument.js';
 import { sceneSourcePlan } from './sources/youtubeScenePlan.js';
 import { createInstagramSource } from './sources/instagramSource.js';
 import { instagramPersonNames } from '../../social/instagram/instagramPick.js';
@@ -108,7 +109,7 @@ async function collectCleanForHeading(
     if (signal?.aborted || (funnelOptions.visionRoute && funnelOptions.visionBudget.inspected >= inspectionCeiling)) break;
     const incoming = tier === tiers[0] && firstTier ? await firstTier() : await runTier(tier.steps, qs, seenQueries, signal);
     pool.push(...incoming);
-    const eligible = pool.filter((c) => !attempted.has(c.url) && passesScope(c, scope));
+    const eligible = pool.filter((c) => !attempted.has(c.url) && !funnelOptions.tooSmall?.has(c.url) && passesScope(c, scope));
     const prioritized = prioritizeEpisodePhotos(eligible, topic, funnelOptions.subjectContext.mainSubject);
     const byScene = orderSectionPhotos(prioritized, funnelOptions.subjectContext.sceneNeed || qs.heading, funnelOptions.inspectedSceneUrls ?? new Set(), funnelOptions.subjectContext.headingBody, topic);
     const fresh = admitSourceDiverseCandidates(byScene, cap, Boolean(funnelOptions.visionRoute));
@@ -135,7 +136,7 @@ async function collectCleanForHeading(
   // 들어가지 않도록 엄격 캡션 게이트(주제어+장면 근거)를 통과한 것만 올린다(Vision 모드 포함).
   if (!signal?.aborted && (clean.length === 0 || missingRequiredRoles(clean, requiredRoles).length > 0) && qs.broaderQuery && (!funnelOptions.visionRoute || funnelOptions.visionBudget.inspected < inspectionCeiling)) {
     const found = filterIssueCandidates((await naverApiSource.search(qs.broaderQuery, 30))
-      .filter((c) => !attempted.has(c.url) && passesScope(c, scope)), cap);
+      .filter((c) => !attempted.has(c.url) && !funnelOptions.tooSmall?.has(c.url) && passesScope(c, scope)), cap);
     const wide = filterByCaptionEvidence(found, funnelOptions.subjectContext, funnelOptions.sceneTerms);
     if (wide.length > 0) {
       const refined = await refineHeadingCandidates(wide, { ...funnelOptions, attemptedUrls: attempted, headingPhashRegistry,
@@ -171,7 +172,7 @@ export async function collectIssueImages(
 
   const plan = options.plan ?? await runPlanStage(payload, options, emit);
   const sceneOptions = { ...sceneSourcePlan(plan, payload.headings, payload), visionRoute: options.visionRoute, signal: options.signal, notify: options.log, view: options.sceneCaptureView };
-  const sceneStep: SourceStep | undefined = options.youtubeSceneCapture ? { adapter: options.youtubeSceneSession?.get(sceneOptions) ?? createYoutubeSceneSource(sceneOptions), pickQuery: (q) => q.koreanQuery, maxImages: 3 } : undefined;
+  const sceneStep: SourceStep | undefined = options.youtubeSceneCapture ? { adapter: options.youtubeSceneSession?.get(sceneOptions) ?? createYoutubeSceneSource(sceneOptions), pickQuery: pickSceneCaptureQuery, maxImages: 3 } : undefined;
   // [2026-12-01] The people's own Instagram posts come right after the broadcast scenes (one source per run: one budget).
   const instagramOptions = { persons: instagramPersonNames(plan.mainSubject, payload.mainKeyword || '', plan.subjectType), signal: options.signal, notify: options.log,
     onInstagramLoginRequired: options.onInstagramLoginRequired, latinNames: plan.romanizedSubject ? [plan.romanizedSubject] : [] };
@@ -207,7 +208,7 @@ export async function collectIssueImages(
     runTier(sceneSteps, plan.querySets[index], new Set(), options.signal), options.signal);
   const instagramSearch = createLookahead((index:number) =>
     runTier(instagramSteps, plan.querySets[index], new Set(), options.signal), options.signal);
-  const loadPhoto = createPhotoReuse(candidate => fetchAndValidateCandidate(candidate));
+  const { loadPhoto, tooSmall } = createPostPhotoLoader(fetchAndValidateCandidate);
   const bodyPhotos = prepareBodyPhotos(payload, plan.querySets, options);
   const loadFirstTier = async (index:number, prepareNext:boolean) => {
     // Instagram uses an isolated profile. Login can only start for the current
@@ -247,7 +248,7 @@ export async function collectIssueImages(
         visionRoute: options.visionRoute,
         visionBudget, creditedFallbackSink: options.creditedFallbackSink,
         visionInspectionCeiling: headingInspectionCeiling, scenePhotos: options.scenePhotos, inspectedSceneUrls: options.inspectedSceneUrls,
-        phashRegistry, loadPhoto,
+        phashRegistry, loadPhoto, tooSmall,
         attemptedUrls,
         sceneTerms: [qs.eventQuery, qs.fandomQuery, plan.programName],
         // 관련성 판정 기준 — 사건 맥락까지 넘겨 "소제목 문구"가 아니라 "무슨 사건인지"로
