@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T19:09:39.826Z",
+ "builtAt": "2026-12-22T19:19:42.749Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 14,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "서울대 탄핵 규탄 총회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
+   "articles90": 7,
+   "recent20": 3,
+   "press": 7,
    "firstArticleAt": "2026-12-22T17:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울대 학생총회, '曺 대법원장 탄핵 규탄' 가결…'공동행동' 참여할 듯...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T19:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014400923?sid=102"
+    },
     {
      "title": "서울대·서강대 이어 경희대·단국대도 曺탄핵소추 규탄 결의(종합2보)",
      "press": "yna.co.kr",
@@ -29,16 +35,10 @@
      "link": "https://n.news.naver.com/mnews/article/001/0016515341?sid=102"
     },
     {
-     "title": "[속보]서울대 학생총회, 소집 9시간 만에 폐회…'曺 탄핵 규탄' 등 안건...",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-22T18:39:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000659142?sid=102"
-    },
-    {
-     "title": "\"탄핵할 사유인가\" \"조희대는 무엇을 했나\"…서울대생 2410명의 밤",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-22T18:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144925?sid=102"
+     "title": "서울대·서강대 학생총회 '대법원장 탄핵 규탄' 가결",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-22T19:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450669?sid=102"
     }
    ]
   },
