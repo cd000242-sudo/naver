@@ -145,6 +145,11 @@ export type PreviousPostCardEntry = { readonly url: string; readonly title?: str
  * extra cards must be same-blog Naver posts and never repeat the affiliate link, a CTA link
  * or another card.
  */
+function cardIdentity(url?:string):string {
+  const post = parsePreviousPostUrl(url);
+  return post ? 'naver:' + post.blogId + '/' + post.postId : normalizeComparableUrl(url);
+}
+
 export function resolvePreviousPostCardList(input: {
   readonly previousPostUrl?: string;
   readonly previousPostTitle?: string;
@@ -154,18 +159,18 @@ export function resolvePreviousPostCardList(input: {
 }): PreviousPostCardEntry[] {
   const firstUrl = String(input.previousPostUrl || '').trim();
   if (!firstUrl) return [];
-  const affiliate = normalizeComparableUrl(input.affiliateLink);
-  const ctaLinks = new Set((input.ctas || []).map((cta) => normalizeComparableUrl(cta?.link)).filter(Boolean));
+  const affiliate = cardIdentity(input.affiliateLink);
+  const ctaLinks = new Set((input.ctas || []).map((cta) => cardIdentity(cta?.link)).filter(Boolean));
   const firstBlog = parsePreviousPostUrl(firstUrl)?.blogId;
   const seen = new Set<string>();
   const list: PreviousPostCardEntry[] = [];
-  if (normalizeComparableUrl(firstUrl) !== affiliate) {
+  if (cardIdentity(firstUrl) !== affiliate) {
     list.push({ url: firstUrl, title: input.previousPostTitle });
   }
-  seen.add(normalizeComparableUrl(firstUrl));
+  seen.add(cardIdentity(firstUrl));
   for (const card of Array.isArray(input.previousPostCards) ? input.previousPostCards : []) {
     const url = String(card?.url || '').trim();
-    const key = normalizeComparableUrl(url);
+    const key = cardIdentity(url);
     if (list.length >= MAX_PREVIOUS_POST_TAIL_CARDS) break;
     if (!key || seen.has(key) || key === affiliate || ctaLinks.has(key)) continue;
     if (!firstBlog || parsePreviousPostUrl(url)?.blogId !== firstBlog) continue;

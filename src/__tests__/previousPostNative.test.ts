@@ -30,6 +30,27 @@ describe('previous post native editing',()=>{
     expect(page.keyboard.press).not.toHaveBeenCalled();
     expect(click).toHaveBeenCalledTimes(3);
   });
+  it.each(['slow', 'close', 'escape'] as const)('waits for a confirmed preview to close, even when it needs %s',async(mode)=>{
+    let elapsed=0, submitted=false, visible=true;
+    const confirm=vi.fn(async()=>{submitted=true});
+    const close=vi.fn(async()=>{visible=false});
+    const press=vi.fn(async(key:string)=>{if(mode==='escape' && key==='Escape')visible=false});
+    const button=(click:()=>unknown=vi.fn())=>({isVisible:async()=>visible,evaluate:async()=>false,click});
+    const input={isVisible:async()=>visible,evaluate:async()=>true,click:vi.fn(),type:vi.fn()};
+    const frame={$$:async(s:string)=>{
+      if(s.includes('input'))return [input];
+      if(s.includes('cancel')||s.includes('close-button'))return mode==='close'?[button(close)]:[];
+      if(s.includes('confirm'))return [button(confirm)];
+      return [button()];
+    }};
+    const delay=async(ms:number)=>{if(submitted)elapsed+=ms;if(mode==='slow'&&elapsed>=850)visible=false};
+    expect(await insertPreviewDialog(frame as never,{keyboard:{press}} as never,url,{delay})).toBe(true);
+    expect(visible).toBe(false);
+    expect(confirm).toHaveBeenCalledTimes(1);
+    expect(input.type).toHaveBeenCalledTimes(1);
+    if(mode==='slow')expect(press).not.toHaveBeenCalled();
+    if(mode==='close')expect(close).toHaveBeenCalledTimes(1);
+  });
   it('leaves the keyboard route available without a native preview button',async()=>{
     expect(await insertPreviewDialog({$$:async()=>[]} as never,{} as never,url,{delay:vi.fn()})).toBe(false);
   });

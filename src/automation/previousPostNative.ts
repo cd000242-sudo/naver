@@ -104,45 +104,80 @@ export async function alignActive(frame:Frame,alignment:'center'|'left',controls
 
 // Use the editor's own link preview dialog when available. The address then
 // goes only into the dialog, even in editors with a hidden IME input buffer.
+const previewField = '.se-popup-oglink input, .se-popup-oglink-url input, input.se-popup-oglink-input, .se-popup-oglink-container input';
+const previewRoot = ':is(.se-popup-oglink,.se-popup-oglink-container,.se-popup-container:has(.se-popup-oglink),.se-popup-container:has(.se-popup-oglink-url),.se-popup-container:has(.se-popup-oglink-container))';
+const previewClose = previewRoot + ' :is(button.se-popup-close-button,button.se-popup-button-cancel,button[data-name="cancel"],button[data-name="close"],button[aria-label="닫기"])';
+const previewConfirm = previewRoot + ' :is(button.se-popup-button-confirm,button[data-name="confirm"],button.se-popup-oglink-confirm-button),button.se-popup-oglink-confirm-button';
+
+async function previewVisible(frame:Frame) {
+  for (const el of await frame.$$(previewField + ', ' + previewRoot)) {
+    if (await el.isVisible()) return true;
+  }
+  return false;
+}
+
+async function waitPreviewClosed(frame:Frame,controls:Controls,attempts:number) {
+  for (let i=0;i<attempts;i++) {
+    controls.check?.();
+    if (!await previewVisible(frame)) return true;
+    await controls.delay(150);
+  }
+  return !await previewVisible(frame);
+}
+
+async function dismissPreview(frame:Frame,page:Page,controls:Controls,submitted:boolean) {
+  // A click is not a close event. Never repeat Confirm or touch another dialog.
+  if (submitted && await waitPreviewClosed(frame,controls,16)) return;
+  if (!submitted || await previewVisible(frame)) {
+    await page.keyboard.press('Escape');
+    await controls.delay(200);
+  }
+  if (await waitPreviewClosed(frame,controls,3)) return;
+  await clickVisible(frame,previewClose);
+  if (!await waitPreviewClosed(frame,controls,14)) {
+    throw new Error('POST_TAIL_INCOMPLETE: 이전글 링크 창이 닫히지 않아 입력을 멈췄습니다.');
+  }
+}
+
+async function submitPreview(frame:Frame,page:Page,url:string,controls:Controls) {
+  const lookup = '.se-popup-oglink button[class*="search"],button.se-popup-oglink-button,button.se-popup-oglink-search-button';
+  await controls.delay(300);
+  for (let attempt=0;attempt<10;attempt++) {
+    controls.check?.();
+    for (const field of await frame.$$(previewField)) {
+      if (!await field.isVisible() || !await field.evaluate(el=>el instanceof HTMLInputElement && !el.value && !el.disabled)) continue;
+      await field.click();
+      if (!await field.evaluate(el=>el===document.activeElement)) return false;
+      await field.type(url);
+      if (!await field.evaluate((el,value)=>el instanceof HTMLInputElement && el.value===value,url)) return false;
+      if (!await clickVisible(frame,lookup)) await page.keyboard.press('Enter');
+      for (let i=0;i<40;i++) {
+        await controls.delay(250);
+        controls.check?.();
+        if (await clickVisible(frame,previewConfirm)) return true;
+        if (!await previewVisible(frame)) return false;
+      }
+      return false;
+    }
+    await controls.delay(150);
+  }
+  return false;
+}
+
 export async function insertPreviewDialog(frame:Frame,page:Page,url:string,controls:Controls) {
   if (!parsePreviousPostUrl(url)) return false;
   const open = 'button.se-oglink-toolbar-button,button[data-name="oglink"],button[data-log="tlt.oglink"]';
-  const input = '.se-popup-oglink input, .se-popup-oglink-url input, input.se-popup-oglink-input, .se-popup-oglink-container input';
-  const lookup = '.se-popup-oglink button[class*="search"],button.se-popup-oglink-button,button.se-popup-oglink-search-button';
-  const confirm = '.se-popup-oglink button.se-popup-button-confirm,.se-popup-oglink button[data-name="confirm"],.se-popup-oglink-container button.se-popup-button-confirm,button.se-popup-oglink-confirm-button,.se-popup-container:has(.se-popup-oglink) button.se-popup-button-confirm';
   if (!await clickVisible(frame,open)) return false;
-  let inserted=false;
+  let submitted:boolean;
   try {
-    await controls.delay(300);
-    for (const field of await frame.$$(input)) {
-      if (!await field.isVisible() || !await field.evaluate(el=>el instanceof HTMLInputElement && !el.value && !el.disabled)) continue;
-      await field.click();
-      if (!await field.evaluate(el=>el===document.activeElement)) break;
-      await field.type(url);
-      if (!await field.evaluate((el,value)=>el instanceof HTMLInputElement && el.value===value,url)) break;
-      if (!await clickVisible(frame,lookup)) await page.keyboard.press('Enter');
-      for (let i=0;i<24;i++) {
-        await controls.delay(250);
-        controls.check?.();
-        if (await clickVisible(frame,confirm)) {
-          inserted=true;
-          await controls.delay(350);
-          break;
-        }
-        if (!await field.isVisible()) break;
-      }
-      break;
-    }
-  } finally {
-    if (!inserted) {
-      await page.keyboard.press('Escape');
-      await controls.delay(200);
-    }
+    submitted=await submitPreview(frame,page,url,controls);
+    await dismissPreview(frame,page,controls,submitted);
+  } catch (error) {
+    // Preserve cancellation even if the page closed during cleanup.
+    try { await page.keyboard.press('Escape'); } catch { /* preserve the original failure */ }
+    throw error;
   }
-  for (const field of await frame.$$(input)) {
-    if (await field.isVisible()) throw new Error('POST_TAIL_INCOMPLETE: 이전글 링크 창이 닫히지 않아 입력을 멈췄습니다.');
-  }
-  return inserted;
+  return submitted;
 }
 
 export function blankTailAfterCard() {

@@ -76,7 +76,10 @@ export async function insertPreviousPostTailBlock(
     const native = editor && parsePreviousPostUrl(previousPostUrl) ? editor : undefined;
     if (native && !await alignActive(native,'center',controls)) self.log('   ⚠️ 이전글 정렬 버튼이 보이지 않습니다.');
     const direct = native && await insertPreviewDialog(native,page,previousPostUrl,controls);
-    if (!direct && !(native && resolveTailCard(await native.evaluate(readCardTail,hook),previousPostUrl))) {
+    if (!direct && (!native || needsAddressRecovery(await native.evaluate(readCardTail,hook),previousPostUrl))) {
+      if (native && !await refocusPreviousPostTail(self,page)) {
+        throw new Error('POST_TAIL_INCOMPLETE: 링크 창을 닫은 뒤 입력 위치를 확인할 수 없습니다.');
+      }
       await safeKeyboardType(page, previousPostUrl, { delay: 10 });
       await self.delay(600);
       await page.keyboard.press('Enter');
@@ -128,9 +131,12 @@ export async function insertPreviousPostTailBlock(
     if (!final.hookCentered || final.unresolved.length) {
       self.log(`   ⚠️ 이전글 정렬과 주소 정리를 확인해 주세요 (안내문 ${final.hookCentered?'정상':'미확인'}, 카드 ${final.unresolved.length}개 미확인).`);
     }
-    const attached = cards.map(c=>c.url).filter(url=>placedUrls.includes(url) || final.confirmed.includes(url));
-    placedUrls=attached;
-    lastCardReady=lastCardReady || final.confirmed.includes(cards[cards.length-1].url);
+    // Only count a native card that still exists exactly once in the final editor snapshot.
+    placedUrls=cards.map(c=>c.url).filter(url=>parsePreviousPostUrl(url) ? final.confirmed.includes(url) : placedUrls.includes(url));
+    lastCardReady=placedUrls.includes(cards[cards.length-1].url);
+    if (multiCard && urls.length===cards.length && placedUrls.length!==cards.length) {
+      throw new Error('POST_TAIL_INCOMPLETE: 추천글 카드 '+placedUrls.length+'/'+cards.length+'개만 확인되어 발행을 멈췄습니다.');
+    }
   }
   self.__previousPostCardsAttached = [...placedUrls];
 

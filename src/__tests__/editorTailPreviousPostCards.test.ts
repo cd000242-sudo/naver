@@ -47,6 +47,12 @@ describe('previous-post card list', () => {
     expect(resolvePreviousPostCardList({ previousPostUrl: A }).map(c => c.url)).toEqual([A]);
     expect(resolvePreviousPostCardList({ previousPostUrl: A, previousPostCards: [...cards, { url: 'https://blog.naver.com/my_blog/4' }] })).toHaveLength(3);
   });
+  it('identifies three posts by blog and post number across mobile and PostView aliases',()=>{
+    const post=(n:number)=>'https://m.blog.naver.com/PostView.naver?blogId=my_blog&logNo='+n;
+    const previousPostCards=[post(1),A,post(2),B,post(3)].map(url=>({url}));
+    const list=resolvePreviousPostCardList({previousPostUrl:A,previousPostCards});
+    expect(list.map(c=>c.url)).toEqual([A,post(2),post(3)]);
+  });
   it('skips duplicates, affiliate or CTA links and other blogs', () => {
     const list = resolvePreviousPostCardList({
       previousPostUrl: A,
