@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T03:39:43.702Z",
+ "builtAt": "2026-12-22T03:50:02.966Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,70 +8,134 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
-  {
-   "keyword": "정부, 내년 3.9% 성장 전망",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 40,
-   "recent20": 1,
-   "press": 37,
-   "firstArticleAt": "2026-12-22T02:10:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[T나는 경제] 내년 성장률 3.9%, 민생 50조 투입…이제 '성장'에서 '민생...",
-     "press": "tjb.co.kr",
-     "publishedAt": "2026-12-22T03:32:00.000Z",
-     "link": "https://www.tjb.co.kr/news05/bodo/view/id/107517"
-    },
-    {
-     "title": "[2027 경제정책방향] 내년 성장률 3.9% 전망…취업자 22만명↑·물가 2.4...",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-22T03:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001086150?sid=101"
-    },
-    {
-     "title": "내년 3.9% 성장한다는데, 정부가 일자리·빚·집에 50조 원 쓰는 이유",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-22T03:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540362?sid=101"
-    }
-   ]
-  },
   {
    "keyword": "이재명 대통령 국무회의",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 55,
-   "recent20": 10,
-   "press": 36,
-   "firstArticleAt": "2026-12-22T02:32:00.000Z",
+   "articles90": 56,
+   "recent20": 7,
+   "press": 35,
+   "firstArticleAt": "2026-12-22T02:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이 대통령 \"못 갚는 한두 명까지 추심, 일종의 부당 이득\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-22T03:46:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450315?sid=100"
+    },
+    {
+     "title": "[영상] \"법사위에서 통과되었습니다\" 대통령 처음 마주한 한준호 장관",
+     "press": "facttv.kr",
+     "publishedAt": "2026-12-22T03:44:00.000Z",
+     "link": "https://www.facttv.kr/news/articleView.html?idxno=51398"
+    },
     {
      "title": "이 대통령 \"못 갚는 한두 명까지 악착같이 추심, 일종 부당이득\"",
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-22T03:37:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001412290?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "윤경호 핑계고 대상",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 47,
+   "recent20": 1,
+   "press": 27,
+   "firstArticleAt": "2026-12-22T02:22:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'크로스 2' 윤경호, 큰절 인사 \"대상 너무 좋다…즐길 수 있을 때 즐겨야...",
+     "press": "ent.sbs.co.kr",
+     "publishedAt": "2026-12-22T03:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/416/0000328851"
     },
     {
-     "title": "李대통령, 한미정상회담 비판에 \"'왜 갈등 있냐' 공격은 국익에 저해\"",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-22T03:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002471587?sid=100"
+     "title": "“온 가족 볼 크리스마스 영화” 황정민x염정아, ‘핑계고 대상’ 윤경...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-22T03:24:00.000Z",
+     "link": "https://m.entertain.naver.com/article/241/0003547881"
     },
     {
-     "title": "[영상] 총리님도 관계 있나요? 갑작스런 대통령 질문에 화들짝",
-     "press": "facttv.kr",
-     "publishedAt": "2026-12-22T03:34:00.000Z",
-     "link": "https://www.facttv.kr/news/articleView.html?idxno=51396"
+     "title": "‘크로스2’ 윤경호, 대상 후 첫 공식석상…결국 큰절까지 “표정 관리...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-22T03:23:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001156195"
+    }
+   ]
+  },
+  {
+   "keyword": "산업용 지역요금제",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 42,
+   "recent20": 11,
+   "press": 24,
+   "firstArticleAt": "2026-12-22T03:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "내년 4월 산업용 전기료 차등제…포항 15.4원 인하",
+     "press": "kbmaeil.com",
+     "publishedAt": "2026-12-22T03:48:00.000Z",
+     "link": "https://www.kbmaeil.com/article/20261222500390"
+    },
+    {
+     "title": "산업용 전기요금 내년 4월 지역별 차등…남부권 최대 16.4원 인하",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-22T03:48:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854217"
+    },
+    {
+     "title": "산업용 전기료 지역별 차등 인하…연 2.5조원 할인 비용은 누가 부담하...",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-22T03:44:00.000Z",
+     "link": "https://www.ajunews.com/view/20261222093432047"
+    }
+   ]
+  },
+  {
+   "keyword": "경기도",
+   "sources": [
+    "google"
+   ],
+   "articles90": 29,
+   "recent20": 9,
+   "press": 20,
+   "firstArticleAt": "2026-12-22T02:30:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "경기도 평택 화학물질 창고 사고 31개 시군 대응체계 긴급 점검",
+     "press": "newsclaim.co.kr",
+     "publishedAt": "2026-12-22T03:48:00.000Z",
+     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088016"
+    },
+    {
+     "title": "경기도약, 2027년도 지부 회비 동결… 회원 부담 최소화",
+     "press": "bokuennews.com",
+     "publishedAt": "2026-12-22T03:46:00.000Z",
+     "link": "http://www.bokuennews.com/news/article.html?no=289112"
+    },
+    {
+     "title": "경기도, 경기창업혁신공간 성과공유회 개최…8개 권역 거점 구축 완료",
+     "press": "econonews.co.kr",
+     "publishedAt": "2026-12-22T03:46:00.000Z",
+     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449032"
     }
    ]
   },
@@ -81,62 +145,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 62,
+   "articles90": 56,
    "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-12-22T02:15:00.000Z",
+   "press": 18,
+   "firstArticleAt": "2026-12-22T02:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김무성, 장동혁 '흙탕물' 발언에 \"철없어\"…보수 통합 거듭 촉구",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-22T03:42:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325030&inflow=N"
+    },
+    {
+     "title": "국민의힘 원로들, 보수 대통합 촉구 성명 발표… 장동혁 대표와도 면담",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-22T03:42:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612221240308572b3279dfb36_12"
+    },
     {
      "title": "장동혁, 與 '민주시민교육' 추진에 \"차별·혐오의 주범\"",
      "press": "newsis.com",
      "publishedAt": "2026-12-22T03:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014399416?sid=100"
-    },
-    {
-     "title": "이재오·김무성, 장동혁 만나 \"대통합해야\" … 張 \"지금은 이재명 정권...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-22T03:20:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/22/2026122250147.html"
-    },
-    {
-     "title": "“지금이 분열할 때인가” 원로들의 일갈… 사실상 장동혁 리더십 비판",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-22T03:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841809?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "산업용 지역요금제",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 37,
-   "recent20": 13,
-   "press": 19,
-   "firstArticleAt": "2026-12-22T03:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "지방 산업용 전기료 최대 16.4원 인하 확정…한전 재원 부담은 숙제",
-     "press": "segye.com",
-     "publishedAt": "2026-12-22T03:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184963?sid=101"
-    },
-    {
-     "title": "내년 4월부터 산업용 전기요금 평균 5% 인하…1kWh당 최대 17.4원↓",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-22T03:37:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261222000459"
-    },
-    {
-     "title": "산업용 지역요금제 최종안 '후퇴'…남부권 인하폭 18원→16.4원",
-     "press": "kookje.co.kr",
-     "publishedAt": "2026-12-22T03:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/658/0000164612?sid=101"
     }
    ]
   },
@@ -146,7 +178,7 @@
     "signal.bz"
    ],
    "articles90": 25,
-   "recent20": 2,
+   "recent20": 0,
    "press": 17,
    "firstArticleAt": "2026-12-22T03:00:00.000Z",
    "exclusive": false,
@@ -173,18 +205,55 @@
    ]
   },
   {
-   "keyword": "보수 통합 성명 발표",
+   "keyword": "보수 대통합 요구",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 13,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-22T02:15:00.000Z",
+   "articles90": 16,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-22T02:26:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국민의힘 원로들, 보수 대통합 촉구 성명 발표… 장동혁 대표와도 면담",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-22T03:42:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612221240308572b3279dfb36_12"
+    },
+    {
+     "title": "김무성, 장동혁 '흙탕물' 발언에 \"철없어\"…보수 통합 거듭 촉구",
+     "press": "newstomato.com",
+     "publishedAt": "2026-12-22T03:42:00.000Z",
+     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325030&inflow=N"
+    },
+    {
+     "title": "이재오·김무성, 장동혁 만나 \"대통합해야\" … 張 \"지금은 이재명 정권...",
+     "press": "newdaily.co.kr",
+     "publishedAt": "2026-12-22T03:20:00.000Z",
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/22/2026122250147.html"
+    }
+   ]
+  },
+  {
+   "keyword": "보수 통합 성명 발표",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 13,
+   "recent20": 1,
+   "press": 8,
+   "firstArticleAt": "2026-12-22T02:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국민의힘 원로들, 보수 대통합 촉구 성명 발표… 장동혁 대표와도 면담",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-22T03:42:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612221240308572b3279dfb36_12"
+    },
     {
      "title": "“국힘, 대통합 하라”… 보수원로들의 질책",
      "press": "munhwa.com",
@@ -196,12 +265,38 @@
      "press": "newsis.com",
      "publishedAt": "2026-12-22T03:07:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014399377?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "축구 감독",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 0,
+   "press": 8,
+   "firstArticleAt": "2026-12-22T02:21:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "클린스만과 다르다…모레노 감독, 한국 정식 부임 후 '가장 먼저' 한 일",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-22T03:28:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1185348"
     },
     {
-     "title": "김무성·이재오 등 전직 의원 110명 보수 대통합 촉구…장동혁 '흙탕물...",
-     "press": "polinews.co.kr",
-     "publishedAt": "2026-12-22T02:59:00.000Z",
-     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751397"
+     "title": "올해 스포츠 최대 뉴스는 '한국 축구 월드컵 조별리그 탈락'… 체육기자...",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-22T03:06:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459514"
+    },
+    {
+     "title": "[오피셜] 포체티노 후임 정해졌다! '공식발표' 마르티네스 미국 축구대...",
+     "press": "mydaily.co.kr",
+     "publishedAt": "2026-12-22T03:05:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/117/0004135105"
     }
    ]
   },
@@ -210,13 +305,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 6,
-   "recent20": 1,
+   "articles90": 7,
+   "recent20": 2,
    "press": 6,
    "firstArticleAt": "2026-12-22T02:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "김정은 \"노선 변화 없다\"…핵보유 고수 속 대남·대미 직접 언급 無",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-22T03:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005859678?sid=100"
+    },
     {
      "title": "김정은 \"핵무력 강화 견지‥현상변경 용납 안해\"",
      "press": "imnews.imbc.com",
@@ -228,12 +329,6 @@
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-22T03:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/055/0001412283?sid=100"
-    },
-    {
-     "title": "김정은 “적대세력 현상 변경 용납안해”… ‘핵동결도 불수용’ 천명",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-22T03:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841801?sid=100"
     }
    ]
   },
@@ -242,10 +337,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 9,
+   "articles90": 3,
    "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-22T02:10:00.000Z",
+   "press": 3,
+   "firstArticleAt": "2026-12-22T02:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -273,8 +368,8 @@
  "hitRate": {
   "days": 7,
   "flagged": 1122,
-  "matched": 469,
-  "avgLeadMin": 665,
+  "matched": 467,
+  "avgLeadMin": 667,
   "recent": [
    {
     "keyword": "박군, 한영 위해 시술 중단",
