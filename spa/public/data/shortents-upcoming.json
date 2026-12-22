@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T21:10:21.165Z",
+ "builtAt": "2026-12-22T21:20:24.072Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,69 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 9,
  "candidates": [
   {
    "keyword": "대법원장 탄핵 반대",
    "sources": [
     "nate"
    ],
-   "articles90": 29,
-   "recent20": 10,
-   "press": 21,
-   "firstArticleAt": "2026-12-22T19:42:00.000Z",
+   "articles90": 32,
+   "recent20": 8,
+   "press": 24,
+   "firstArticleAt": "2026-12-22T19:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울대·서강대·경희대·단국대·이대, 曺탄핵소추 규탄 결의안 가결",
+     "title": "하룻밤 새 5개 대학 '조희대 탄핵 규탄' 가결…7개 대학 총회에 총궐기...",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-22T21:18:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907762"
+    },
+    {
+     "title": "서울대·서강대·경희대·단국대·이화여대도 '조희대 탄핵소추 규탄'…...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-22T21:14:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2664244"
+    },
+    {
+     "title": "자세 낮춘 김민석…여권서 첫 \"탄핵 철회\" 주장",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-22T21:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412463?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "우크라이나 탄도미사일 실전",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-22T20:55:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "우크라, 자체 개발 탄도미사일 첫 타격 성공…러 드론기지 명중",
      "press": "ajunews.com",
-     "publishedAt": "2026-12-22T21:08:00.000Z",
-     "link": "https://www.ajunews.com/view/20261223060349869"
+     "publishedAt": "2026-12-22T21:14:00.000Z",
+     "link": "https://www.ajunews.com/view/20261223061127960"
     },
     {
-     "title": "[사설] 탄핵사유 논거는 부족한데 민주당 전면전 택한다니",
-     "press": "yeongnam.com",
-     "publishedAt": "2026-12-22T21:02:00.000Z",
-     "link": "https://www.yeongnam.com/web/view.php?key=20261222020498282"
+     "title": "우크라 \"자체 탄도미사일로 타격 성공...미국 요격미사일 곧 도착\"",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-22T21:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450685?sid=104"
     },
     {
-     "title": "[사설] 대학생들의 규탄 결의 앞에서도 귀 막은 여당, 탄핵심판 청구 취...",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-22T21:00:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890178"
+     "title": "“첫 명중, 100% 성공” 들뜬 젤렌스키…우크라, 독자 개발 탄도미사일...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-22T20:55:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003711472?sid=104"
     }
    ]
   }
