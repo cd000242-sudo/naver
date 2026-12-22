@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T03:50:02.966Z",
+ "builtAt": "2026-12-22T04:32:35.704Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,199 +8,168 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 11,
  "candidates": [
   {
-   "keyword": "이재명 대통령 국무회의",
+   "keyword": "중수청, 한화오션 압수수색",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 56,
-   "recent20": 7,
-   "press": 35,
-   "firstArticleAt": "2026-12-22T02:33:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이 대통령 \"못 갚는 한두 명까지 추심, 일종의 부당 이득\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T03:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450315?sid=100"
-    },
-    {
-     "title": "[영상] \"법사위에서 통과되었습니다\" 대통령 처음 마주한 한준호 장관",
-     "press": "facttv.kr",
-     "publishedAt": "2026-12-22T03:44:00.000Z",
-     "link": "https://www.facttv.kr/news/articleView.html?idxno=51398"
-    },
-    {
-     "title": "이 대통령 \"못 갚는 한두 명까지 악착같이 추심, 일종 부당이득\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-22T03:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412290?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "윤경호 핑계고 대상",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 47,
-   "recent20": 1,
-   "press": 27,
-   "firstArticleAt": "2026-12-22T02:22:00.000Z",
+   "articles90": 25,
+   "recent20": 2,
+   "press": 24,
+   "firstArticleAt": "2026-12-22T03:03:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "'크로스 2' 윤경호, 큰절 인사 \"대상 너무 좋다…즐길 수 있을 때 즐겨야...",
-     "press": "ent.sbs.co.kr",
-     "publishedAt": "2026-12-22T03:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/416/0000328851"
+     "title": "서울중수청, 한화오션 압수수색...삼성중공업 '기술유출' 의혹",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-22T04:22:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328888/?sc=Naver"
     },
     {
-     "title": "“온 가족 볼 크리스마스 영화” 황정민x염정아, ‘핑계고 대상’ 윤경...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-22T03:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003547881"
+     "title": "중수청, 한화오션 압수수색…전·현직 직원 기술유출 의혹 자체 수사",
+     "press": "newsian.co.kr",
+     "publishedAt": "2026-12-22T04:16:00.000Z",
+     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103640"
     },
     {
-     "title": "‘크로스2’ 윤경호, 대상 후 첫 공식석상…결국 큰절까지 “표정 관리...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-22T03:23:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001156195"
+     "title": "서울중수청, ‘조선 기술 유출’ 한화오션 압수수색···피해자는 삼성...",
+     "press": "khan.co.kr",
+     "publishedAt": "2026-12-22T04:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/032/0003490495?sid=102"
     }
    ]
   },
   {
-   "keyword": "산업용 지역요금제",
+   "keyword": "이재명 대통령",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 42,
-   "recent20": 11,
-   "press": 24,
-   "firstArticleAt": "2026-12-22T03:14:00.000Z",
-   "exclusive": false,
+   "articles90": 29,
+   "recent20": 16,
+   "press": 21,
+   "firstArticleAt": "2026-12-22T03:44:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "내년 4월 산업용 전기료 차등제…포항 15.4원 인하",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-22T03:48:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261222500390"
+     "title": "한동훈 \"李대통령, 대법원장 탄핵 찬성인가?…반대라면 취소하라\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-22T04:30:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009359079?sid=100"
     },
     {
-     "title": "산업용 전기요금 내년 4월 지역별 차등…남부권 최대 16.4원 인하",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-22T03:48:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854217"
+     "title": "李대통령 \"전월세 씨 안 말랐다…물량 오히려 늘어나고 있어\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-22T04:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016514046?sid=100"
     },
     {
-     "title": "산업용 전기료 지역별 차등 인하…연 2.5조원 할인 비용은 누가 부담하...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-22T03:44:00.000Z",
-     "link": "https://www.ajunews.com/view/20261222093432047"
+     "title": "李대통령, 고금리 속 늘어나는 연체 채무 “털어줄 건 빨리 털어줘야”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-22T04:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002740367?sid=100"
     }
    ]
   },
   {
-   "keyword": "경기도",
-   "sources": [
-    "google"
-   ],
-   "articles90": 29,
-   "recent20": 9,
-   "press": 20,
-   "firstArticleAt": "2026-12-22T02:30:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "경기도 평택 화학물질 창고 사고 31개 시군 대응체계 긴급 점검",
-     "press": "newsclaim.co.kr",
-     "publishedAt": "2026-12-22T03:48:00.000Z",
-     "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088016"
-    },
-    {
-     "title": "경기도약, 2027년도 지부 회비 동결… 회원 부담 최소화",
-     "press": "bokuennews.com",
-     "publishedAt": "2026-12-22T03:46:00.000Z",
-     "link": "http://www.bokuennews.com/news/article.html?no=289112"
-    },
-    {
-     "title": "경기도, 경기창업혁신공간 성과공유회 개최…8개 권역 거점 구축 완료",
-     "press": "econonews.co.kr",
-     "publishedAt": "2026-12-22T03:46:00.000Z",
-     "link": "http://www.econonews.co.kr/news/articleView.html?idxno=449032"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁 국민의힘 대표",
+   "keyword": "산업용 지역요금제 브리핑",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 56,
-   "recent20": 2,
-   "press": 18,
-   "firstArticleAt": "2026-12-22T02:21:00.000Z",
+   "articles90": 33,
+   "recent20": 1,
+   "press": 13,
+   "firstArticleAt": "2026-12-22T03:15:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김무성, 장동혁 '흙탕물' 발언에 \"철없어\"…보수 통합 거듭 촉구",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-22T03:42:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325030&inflow=N"
+     "title": "산업용 전기요금 지방은 내리고 수도권은 동결…지역별 차등제 시행",
+     "press": "electimes.com",
+     "publishedAt": "2026-12-22T04:30:00.000Z",
+     "link": "https://www.electimes.com/news/articleView.html?idxno=376381"
     },
     {
-     "title": "국민의힘 원로들, 보수 대통합 촉구 성명 발표… 장동혁 대표와도 면담",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-22T03:42:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612221240308572b3279dfb36_12"
+     "title": "[포토] 산업용 전기요금 지역요금제 추진 발표하는 김성환 장관",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-22T04:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005859692?sid=101"
     },
     {
-     "title": "장동혁, 與 '민주시민교육' 추진에 \"차별·혐오의 주범\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014399416?sid=100"
+     "title": "[포토] 수도권에서 멀수록 산업용 전기요금 싸진다",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-22T04:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005859693?sid=101"
     }
    ]
   },
   {
-   "keyword": "고액 상습체납자 명단 공개",
+   "keyword": "차인표 윤경호 신인인 줄 알았다.",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 25,
+   "articles90": 15,
    "recent20": 0,
-   "press": 17,
-   "firstArticleAt": "2026-12-22T03:00:00.000Z",
+   "press": 13,
+   "firstArticleAt": "2026-12-22T03:03:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국세청, 고액·상습 체납자 명단공개…인터넷 도박업자 705억원",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T03:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014399417?sid=101"
+     "title": "'크로스2' 차인표 “윤경호, 신인 배우인 줄 알았다”",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-22T04:02:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612220167"
     },
     {
-     "title": "고액 체납자 공개‥인터넷 도박업자 705억 체납",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-22T03:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543702?sid=101"
+     "title": "‘크로스2’ 차인표, 윤경호 얼마나 몰랐으면…“신인치고 말 많네 싶었...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-22T03:37:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001156197"
     },
     {
-     "title": "국세청, 고액체납자 명단 공개…인터넷 도박업자 705억 1위",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-22T03:04:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450814"
+     "title": "배우 윤경호, '크로스 2'에서 웃음기를 지우고 마주한 새로운 얼굴",
+     "press": "withinnews.co.kr",
+     "publishedAt": "2026-12-22T03:30:00.000Z",
+     "link": "https://www.withinnews.co.kr/news/view.html?section=169&category=173&item=&no=41365"
+    }
+   ]
+  },
+  {
+   "keyword": "미 의회 반도체 수출통제",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 10,
+   "firstArticleAt": "2026-12-22T03:06:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "美 '칩 봉쇄' 법안 의회 통과…中은 '자립' 가속",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-22T04:26:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261222500296"
+    },
+    {
+     "title": "美 하원, AI 칩 수출 통제안 331대 0 가결… 위치 추적기 의무는 없어",
+     "press": "thepublic.kr",
+     "publishedAt": "2026-12-22T04:16:00.000Z",
+     "link": "https://www.thepublic.kr/news/articleView.html?idxno=332635"
+    },
+    {
+     "title": "AI 반도체 수출통제법, 미 하원도 통과... 대통령 서면만 남아",
+     "press": "weeklytrade.co.kr",
+     "publishedAt": "2026-12-22T04:10:00.000Z",
+     "link": "https://weeklytrade.co.kr/news/view.html?section=1&category=136&item=&no=102867"
     }
    ]
   },
@@ -209,168 +178,116 @@
    "sources": [
     "nate"
    ],
-   "articles90": 16,
+   "articles90": 8,
    "recent20": 2,
-   "press": 11,
-   "firstArticleAt": "2026-12-22T02:26:00.000Z",
+   "press": 8,
+   "firstArticleAt": "2026-12-22T03:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국민의힘 원로들, 보수 대통합 촉구 성명 발표… 장동혁 대표와도 면담",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-22T03:42:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612221240308572b3279dfb36_12"
+     "title": "보수 원로들, 내홍 국힘에 작심 비판… “대의 위해 소리 버려야”",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-22T04:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003711208?sid=100"
     },
     {
-     "title": "김무성, 장동혁 '흙탕물' 발언에 \"철없어\"…보수 통합 거듭 촉구",
-     "press": "newstomato.com",
-     "publishedAt": "2026-12-22T03:42:00.000Z",
-     "link": "http://www.newstomato.com/ReadNews.aspx?no=1325030&inflow=N"
+     "title": "국민의힘 전직 의원 110명 “분열하면 공멸”...장동혁 지도부에 보수 ...",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-22T04:18:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74703"
     },
     {
-     "title": "이재오·김무성, 장동혁 만나 \"대통합해야\" … 張 \"지금은 이재명 정권...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-22T03:20:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/22/2026122250147.html"
+     "title": "국민의힘 원로들, 장동혁에 보수대통합 촉구…張 \"정무적 판단 필요\" 일...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-22T03:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003169271?sid=100"
     }
    ]
   },
   {
-   "keyword": "보수 통합 성명 발표",
+   "keyword": "고액 상습체납자 명단 공개",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 13,
-   "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-22T02:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "국민의힘 원로들, 보수 대통합 촉구 성명 발표… 장동혁 대표와도 면담",
-     "press": "lawissue.co.kr",
-     "publishedAt": "2026-12-22T03:42:00.000Z",
-     "link": "https://www.lawissue.co.kr/view.php?ud=202612221240308572b3279dfb36_12"
-    },
-    {
-     "title": "“국힘, 대통합 하라”… 보수원로들의 질책",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-22T03:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002841806?sid=100"
-    },
-    {
-     "title": "김무성·이재오 등 국힘 전직 의원 110명 \"대통합해야\"…장동혁 \"지금은...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T03:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014399377?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "축구 감독",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 0,
-   "press": 8,
-   "firstArticleAt": "2026-12-22T02:21:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "클린스만과 다르다…모레노 감독, 한국 정식 부임 후 '가장 먼저' 한 일",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-22T03:28:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1185348"
-    },
-    {
-     "title": "올해 스포츠 최대 뉴스는 '한국 축구 월드컵 조별리그 탈락'… 체육기자...",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-22T03:06:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459514"
-    },
-    {
-     "title": "[오피셜] 포체티노 후임 정해졌다! '공식발표' 마르티네스 미국 축구대...",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-22T03:05:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/117/0004135105"
-    }
-   ]
-  },
-  {
-   "keyword": "김정은 당 전원회의 연설",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 2,
    "press": 6,
-   "firstArticleAt": "2026-12-22T02:27:00.000Z",
+   "firstArticleAt": "2026-12-22T03:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은 \"노선 변화 없다\"…핵보유 고수 속 대남·대미 직접 언급 無",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-22T03:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005859678?sid=100"
+     "title": "국세청, 고액·상습체납자 1만1640명 신규 공개…밀린 국세 7조2142억원",
+     "press": "fieldnews.kr",
+     "publishedAt": "2026-12-22T04:30:00.000Z",
+     "link": "http://www.fieldnews.kr/news/articleView.html?idxno=34125"
     },
     {
-     "title": "김정은 \"핵무력 강화 견지‥현상변경 용납 안해\"",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-22T03:31:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543703?sid=104"
+     "title": "국세청, 고액·상습체납자 1만1640명 공개…체납액 7조 원 넘어",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-22T04:22:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174509"
     },
     {
-     "title": "김정은 \"핵무력 강화 노선 견지…일방적 현상 변경 시도 용납 안 해\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-22T03:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412283?sid=100"
+     "title": "국세청, 고액·상습 체납자 명단공개…인터넷 도박업자 705억원",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T03:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014399417?sid=101"
     }
    ]
   },
   {
-   "keyword": "김병기 전 보좌관 출석",
+   "keyword": "데스틴파워",
    "sources": [
-    "nate"
+    "daum"
    ],
    "articles90": 3,
    "recent20": 0,
    "press": 3,
-   "firstArticleAt": "2026-12-22T02:21:00.000Z",
+   "firstArticleAt": "2026-12-22T03:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "중수청 출석 김병기 제보자 \"경찰이 9개월간 뭉개\"…한준호 회피도 촉구",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-22T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000564249?sid=102"
+     "title": "데스틴파워 주가 117% 급등에도 고점 대비 29% 하락…미국 데이터센터 미...",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-22T04:10:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16306844"
     },
     {
-     "title": "중수청, '김병기 영장 막았다' 박성주 전 국수본부장 고발 사건 수사",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T02:27:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009358851?sid=102"
+     "title": "데스틴파워 116% 급등…한컴위드 24.45%↑",
+     "press": "kjdaily.com",
+     "publishedAt": "2026-12-22T03:48:00.000Z",
+     "link": "http://www.kjdaily.com/article.php?aid=1797910827696087276"
     },
     {
-     "title": "'김병기 늑장수사' 중수청 고발한 제보자 \"한준호 직무회피해야\"",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T02:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016513759?sid=102"
+     "title": "[오전시황] 퀀텀레일, 디에스케이, 비트맥스 상한가...데스틴파워 115% 상...",
+     "press": "junggi.co.kr",
+     "publishedAt": "2026-12-22T03:06:00.000Z",
+     "link": "https://www.junggi.co.kr/news/articleView.html?idxno=39008"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1122,
-  "matched": 467,
-  "avgLeadMin": 667,
+  "flagged": 1129,
+  "matched": 468,
+  "avgLeadMin": 651,
   "recent": [
+   {
+    "keyword": "서장훈",
+    "hitKeyword": "서장훈 홍대 빌딩 매물",
+    "hitAt": "2026-12-22T13:00:00+09:00",
+    "leadMin": 374
+   },
+   {
+    "keyword": "이지스구축함 다산정약용함 인도",
+    "hitKeyword": "다산정약용함 인도",
+    "hitAt": "2026-12-22T13:00:00+09:00",
+    "leadMin": 94
+   },
    {
     "keyword": "박군, 한영 위해 시술 중단",
     "hitKeyword": "박군 한영 시험관 시술 중단",
@@ -418,18 +335,6 @@
     "hitKeyword": "KT 로렌젠 영입",
     "hitAt": "2026-12-22T12:00:00+09:00",
     "leadMin": 24
-   },
-   {
-    "keyword": "이혜영 40억 공방!",
-    "hitKeyword": "이혜영 그림 선물 공개",
-    "hitAt": "2026-12-22T11:30:00+09:00",
-    "leadMin": 3106
-   },
-   {
-    "keyword": "이상민 이혜영 빚 공방",
-    "hitKeyword": "이혜영 그림 선물 공개",
-    "hitAt": "2026-12-22T11:30:00+09:00",
-    "leadMin": 3086
    }
   ]
  }
