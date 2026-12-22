@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T21:50:33.972Z",
+ "builtAt": "2026-12-22T22:00:37.662Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 18,
  "candidates": [
   {
    "keyword": "대법원장 탄핵 반대",
    "sources": [
     "nate"
    ],
-   "articles90": 33,
-   "recent20": 6,
+   "articles90": 32,
+   "recent20": 2,
    "press": 25,
-   "firstArticleAt": "2026-12-22T20:22:00.000Z",
+   "firstArticleAt": "2026-12-22T20:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울대 이어 서강대·경희대·이화여대 '대법원장 탄핵 규탄 결의안' 가...",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-22T21:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983828?sid=102"
+    },
     {
      "title": "서강대·경희대·단국대·이화여대도 '曺 탄핵 규탄'…밤샘 총회 가결",
      "press": "sisajournal.com",
@@ -33,12 +39,135 @@
      "press": "ikbc.co.kr",
      "publishedAt": "2026-12-22T21:40:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/660/0000124232?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "x",
+   "sources": [
+    "google"
+   ],
+   "articles90": 22,
+   "recent20": 8,
+   "press": 20,
+   "firstArticleAt": "2026-12-22T20:35:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "스페이스X, 1·2단 로켓 모두 회수…인류 첫 ‘더블 캐치’ 성공",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-22T21:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003169564?sid=104"
     },
     {
-     "title": "국힘, 연말까지 서울 6개 권역 지하철역 30곳서 대법원장 탄핵 규탄",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T21:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009360349?sid=100"
+     "title": "스페이스X, 세계 최초 우주 로켓 1·2단부 완전 회수…더블캐치 성공",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-22T21:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005459191?sid=104"
+    },
+    {
+     "title": "스페이스X, 사상 첫 '더블캐치'…우주선 완전 재사용 길열어(종합)",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-22T21:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016515397?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이강인 올해의 선수 수상",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-22T20:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "이강인, KFA 올해의 선수 2년 연속…합산 41.7점으로 엄지성·손흥민 앞...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-22T21:50:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854412"
+    },
+    {
+     "title": "'2년 연속 수상' 이강인, 엄지성과 손흥민 제치고 KFA '올해의 선수'",
+     "press": "thesportstimes.co.kr",
+     "publishedAt": "2026-12-22T21:46:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/472/0000042965"
+    },
+    {
+     "title": "[오피셜] ‘韓축구 에이스’ 이강인, KFA 올해의 선수 선정…기성용·손...",
+     "press": "goal.com",
+     "publishedAt": "2026-12-22T20:42:00.000Z",
+     "link": "https://m.sports.naver.com/kfootball/article/216/0000144554"
+    }
+   ]
+  },
+  {
+   "keyword": "스페이스x 주가",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 2,
+   "press": 3,
+   "firstArticleAt": "2026-12-22T21:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "스페이스X, 스타십 '1·2단 이중 포획' 사상 첫 성공...우주 산업 새 이...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-22T21:54:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612230649074608e250e8e188_1"
+    },
+    {
+     "title": "“아동 920만명에 스페이스X 2주씩”…머스크의 크리스마스 선물",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-22T21:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841918?sid=104"
+    },
+    {
+     "title": "스페이스X, 로켓 1ㆍ2단 전부 회수 첫 성공⋯완전 재사용 길 열어 [마켓...",
+     "press": "etoday.co.kr",
+     "publishedAt": "2026-12-22T21:36:00.000Z",
+     "link": "https://www.etoday.co.kr/news/view/2664246"
+    }
+   ]
+  },
+  {
+   "keyword": "최시훈 에일리 이혼 이유",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-22T20:53:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "팬들 말렸던 에일리 최시훈 ‘초고속 사랑’ 끝났을 뿐 “만나서 행복→...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-22T21:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001199371"
+    },
+    {
+     "title": "에일리 최시훈 주변이 밝힌 이혼 이유 “귀책 사유 NO, 있었다면 소송했...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-22T21:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001199370"
+    },
+    {
+     "title": "뒤숭숭한 연말..양홍원·에일리·애쉬 아일랜드, 가요계 들이닥친 '줄파...",
+     "press": "starnewskorea.com",
+     "publishedAt": "2026-12-22T21:00:00.000Z",
+     "link": "https://m.entertain.naver.com/article/108/0003497219"
     }
    ]
   },
@@ -77,7 +206,7 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1151,
+  "flagged": 1155,
   "matched": 492,
   "avgLeadMin": 708,
   "recent": [
