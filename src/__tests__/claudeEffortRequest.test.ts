@@ -21,7 +21,7 @@ import {
 } from '../content/claudeEffortRequest';
 import { CLAUDE_MODELS } from '../runtime/textModelConstants';
 
-const ADAPTIVE_MODELS = ['claude-fable-5-1', 'claude-opus-5-5', 'claude-sonnet-5-5', 'claude-haiku-5-5'];
+const ADAPTIVE_MODELS = ['claude-fable-5-1', 'claude-opus-5-6', 'claude-sonnet-5-5', 'claude-haiku-5-5'];
 
 describe('initialClaudeEffort', () => {
   beforeEach(() => resetClaudeEffortMemory());
@@ -43,6 +43,7 @@ describe('initialClaudeEffort', () => {
   it('stops being sent to a model the server already refused it for, and only to that model', () => {
     rememberClaudeEffortRejected('claude-sonnet-5-5');
     expect(initialClaudeEffort('claude-sonnet-5-5', 'medium')).toBeNull();
+    expect(initialClaudeEffort('claude-opus-5-6', 'medium')).toBe('medium');
     expect(initialClaudeEffort('claude-opus-5-5', 'medium')).toBe('medium');
     resetClaudeEffortMemory();
     expect(initialClaudeEffort('claude-sonnet-5-5', 'medium')).toBe('medium');

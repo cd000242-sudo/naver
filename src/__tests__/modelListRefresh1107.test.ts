@@ -2,7 +2,7 @@
  * [2026-11-07 사장님] 모델 목록 정리 — 공식 문서 기준 최신 모델 반영 (앱 기본값은 그대로).
  *
  *   OpenAI : gpt-6-astra 가 최상위. 6.1 Terra/Sol, 6 Luna 는 기존 그대로.
- *   Claude : '프리미엄' = claude-opus-5-5, Fable 5.1 은 별도 최상위 선택지.
+ *   Claude : '프리미엄' = claude-opus-5-6, Fable 5.1 은 별도 최상위 선택지.
  *   Gemini : 최상위 칸 = gemini-4-argon (기본은 3.8 Flash 그대로, 3.6 Flash 는 저장값 보존).
  *   에이전트(구독 CLI) 화면 후보: codex / claude / agy 실측 목록.
  */
@@ -33,8 +33,8 @@ const read = (rel: string): string => fs.readFileSync(path.join(SRC, rel), 'utf-
 const html = read('../public/index.html');
 
 describe('model constants', () => {
-  it('Claude: Opus 5.5 is the premium model, Fable 5.1 stays as its own top model', () => {
-    expect(CLAUDE_MODELS.OPUS).toBe('claude-opus-5-5');
+  it('Claude: Opus 5.6 is the premium model, Fable 5.1 stays as its own top model', () => {
+    expect(CLAUDE_MODELS.OPUS).toBe('claude-opus-5-6');
     expect(CLAUDE_MODELS.FABLE).toBe('claude-fable-5-1');
     expect(CLAUDE_MODELS.SONNET).toBe('claude-sonnet-5-5');
     expect(CLAUDE_MODELS.HAIKU).toBe('claude-haiku-5-5');
@@ -51,8 +51,9 @@ describe('model constants', () => {
     expect(GEMINI_TEXT_MODELS.FLASH_SUSTAINED).toBe('gemini-3.6-flash');
     expect(GEMINI_TEXT_MODELS.FLASH_LITE).toBe('gemini-3.5-flash-lite');
   });
-  it('a saved claude-opus-5 moves to Opus 5.5; the retired table keeps its older rows', () => {
-    expect(migrateRetiredApiTextModelId('claude-opus-5')).toBe('claude-opus-5-5');
+  it('a saved claude-opus-5 moves to Opus 5.6; the retired table keeps its older rows', () => {
+    expect(migrateRetiredApiTextModelId('claude-opus-5')).toBe('claude-opus-5-6');
+    expect(migrateRetiredApiTextModelId('claude-opus-5-5')).toBe('claude-opus-5-5');
     expect(migrateRetiredApiTextModelId('claude-fable-5')).toBe('claude-fable-5-1');
     expect(migrateRetiredApiTextModelId('claude-sonnet-5')).toBe('claude-sonnet-5-5');
     expect(migrateRetiredApiTextModelId('gpt-5.6-sol')).toBe('gpt-6.1-sol');
@@ -61,9 +62,10 @@ describe('model constants', () => {
 
 describe('resolveTextModelProfile — new top models', () => {
   const cases: Array<[string, string, string, string]> = [
-    ['claude-opus', 'premium', 'claude-opus-5-5', 'Claude Opus 5.5'],
+    ['claude-opus', 'premium', 'claude-opus-5-6', 'Claude Opus 5.6'],
+    ['claude-opus-5-6', 'premium', 'claude-opus-5-6', 'Claude Opus 5.6'],
     ['claude-opus-5-5', 'premium', 'claude-opus-5-5', 'Claude Opus 5.5'],
-    ['claude-opus-5', 'premium', 'claude-opus-5-5', 'Claude Opus 5.5'],
+    ['claude-opus-5', 'premium', 'claude-opus-5-6', 'Claude Opus 5.6'],
     ['claude-fable', 'premium', 'claude-fable-5-1', 'Claude Fable 5.1'],
     ['claude-fable-5-1', 'premium', 'claude-fable-5-1', 'Claude Fable 5.1'],
     ['openai-gpt6-astra', 'premium', 'gpt-6-astra', 'GPT-6 Astra'],
@@ -90,7 +92,8 @@ describe('resolveTextModelProfile — new top models', () => {
     expect(resolveTextModelProfile('claude-sonnet')).toMatchObject({ tier: 'balanced', model: 'claude-sonnet-5-5' });
   });
 
-  it('Claude 5.x never gets sampling controls (Opus 5.5 included)', () => {
+  it('Claude 5.x never gets sampling controls (Opus 5.6 included)', () => {
+    expect(supportsClaudeTemperature('claude-opus-5-6')).toBe(false);
     expect(supportsClaudeTemperature('claude-opus-5-5')).toBe(false);
   });
 });
@@ -147,9 +150,9 @@ describe('selector -> provider maps know the new selectors', () => {
     const text = read(file);
     expect(text).toContain('Gemini 4 Argon');
     expect(text).toContain('GPT-6 Astra');
-    expect(text).toContain('Claude Opus 5.5');
+    expect(text).toContain('Claude Opus 5.6');
     expect(text).toContain('Claude Fable 5.1');
-    expect(text).toMatch(/'claude-opus': '[^']*Claude Opus 5\.5/);
+    expect(text).toMatch(/'claude-opus': '[^']*Claude Opus 5\.6/);
     expect(text).toMatch(/'claude-fable': '[^']*Claude Fable 5\.1/);
     expect(text).toMatch(/'openai-gpt6-astra': '[^']*GPT-6 Astra/);
     expect(text).toMatch(/'gemini-4-argon': '[^']*Gemini 4 Argon/);
@@ -162,13 +165,13 @@ describe('settings screen (public/index.html)', () => {
     expect(html).toMatch(/name="primaryGeminiTextModel"\s+value="openai-gpt6-astra"/);
     expect(html).toMatch(/name="primaryGeminiTextModel"\s+value="claude-fable"/);
   });
-  it('keeps the existing radios, with the claude-opus one renamed to Opus 5.5', () => {
+  it('keeps the existing radios, with the claude-opus one renamed to Opus 5.6', () => {
     for (const v of ['gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-3.6-flash', 'openai-gpt4o', 'claude-sonnet', 'claude-opus']) {
       expect(html).toMatch(new RegExp(`name="primaryGeminiTextModel"\\s+value="${v}"`));
     }
     const opusAt = html.search(/name="primaryGeminiTextModel"\s+value="claude-opus"/);
     const opusCard = html.slice(opusAt, html.indexOf('</label>', opusAt));
-    expect(opusCard).toContain('Claude Opus 5.5');
+    expect(opusCard).toContain('Claude Opus 5.6');
     expect(opusCard).not.toContain('Claude Fable 5.1');
   });
   it('Argon says it is expensive, short and on the card itself', () => {
@@ -195,11 +198,11 @@ describe('agent (subscription CLI) model candidates', () => {
       'gpt-6-astra', 'gpt-6-luna', 'gpt-6-sol', 'gpt-6.1-sol', 'gpt-6.1-terra',
     ]);
   });
-  it('claude = aliases + the four current IDs, without the retired fixed versions', async () => {
+  it('claude = aliases + the current IDs and pinned Opus 5.5, without the retired fixed versions', async () => {
     const { AGENT_MODEL_PRESETS } = await load();
     const v = values(AGENT_MODEL_PRESETS['agent-claude']);
     expect(v).toEqual(expect.arrayContaining(['fable', 'opus', 'sonnet', 'haiku',
-      'claude-opus-5-5', 'claude-sonnet-5-5', 'claude-haiku-5-5', 'claude-fable-5-1']));
+      'claude-opus-5-6', 'claude-opus-5-5', 'claude-sonnet-5-5', 'claude-haiku-5-5', 'claude-fable-5-1']));
     for (const gone of ['claude-fable-5', 'claude-opus-5', 'claude-sonnet-5', 'claude-haiku-4-5-20251001']) {
       expect(v).not.toContain(gone);
     }

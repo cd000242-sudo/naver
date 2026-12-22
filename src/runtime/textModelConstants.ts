@@ -6,12 +6,11 @@
 
 /**
  * Anthropic Claude models verified for the current product tiers.
- * [2026-11-07] OPUS is the real Opus 5.5 again (the app's 'premium' tier); FABLE is its own top model
- * (UI selector 'claude-fable'). The two used to share one ID, which hid Opus from the screen entirely.
+ * The premium selector tracks Opus 5.6. Explicit Opus 5.5 IDs remain pinned.
  */
 export const CLAUDE_MODELS = {
   FABLE: 'claude-fable-5-1',
-  OPUS: 'claude-opus-5-5',
+  OPUS: 'claude-opus-5-6',
   SONNET: 'claude-sonnet-5-5',
   HAIKU: 'claude-haiku-5-5',
 } as const;

@@ -198,6 +198,7 @@ const CLAUDE_PRICING: Record<string, ClaudePrice> = {
   // [2026-11-07] Claude 5.5 / 5.1 generation, official pricing (per 1M tokens). Sonnet was listed at $3/$15 and
   //   Haiku at $1/$5 before this date - both wrong.
   'claude-fable-5-1':         { input: 10.00, output: 50.00 },  // top tier, long-running work
+  'claude-opus-5-6':          { input: 4.00,  output: 20.00 },
   'claude-opus-5-5':          { input: 4.00,  output: 20.00 },
   'claude-sonnet-5-5':        { input: 2.00,  output: 10.00 },
   'claude-haiku-5-5':         { input: 0.10,  output: 0.50, longContext: { aboveTokens: 100_000, input: 0.50, output: 2.50 } },

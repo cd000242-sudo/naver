@@ -409,7 +409,7 @@ async function loadCurrentSettings(): Promise<void> {
                 'openai-gpt4o-search': '🔎 GPT-6.1 웹 검색 (Responses API)',
                 'claude-haiku': '🎭 Claude Haiku 5.5 (가성비)',
                 'claude-sonnet': '📜 Claude Sonnet 5.5 (균형)',
-                'claude-opus': '👑 Claude Opus 5.5 (프리미엄)',
+                'claude-opus': '👑 Claude Opus 5.6 (프리미엄)',
                 'claude-fable': '💎 Claude Fable 5.1 (최상위 · 비용 큼)',
             };
             navStatusEl.textContent = `현재: ${modelLabels[savedTextModel] || savedTextModel}`;

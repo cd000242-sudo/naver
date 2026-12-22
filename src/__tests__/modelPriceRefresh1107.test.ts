@@ -76,6 +76,7 @@ describe('OpenAI text cost', () => {
 
 describe('Claude text cost', () => {
   it.each([
+    ['claude-opus-5-6', 4 + 20],
     ['claude-opus-5-5', 4 + 20],
     ['claude-sonnet-5-5', 2 + 10],
     ['claude-fable-5-1', 10 + 50],
@@ -153,7 +154,7 @@ describe('screen price text matches the table', () => {
   it.each([
     ['openai-gpt6-astra', 'gpt-6-astra', 'openai'],
     ['openai-gpt4o', 'gpt-6.1-sol', 'openai'],
-    ['claude-opus', 'claude-opus-5-5', 'claude'],
+    ['claude-opus', 'claude-opus-5-6', 'claude'],
     ['claude-fable', 'claude-fable-5-1', 'claude'],
   ] as const)('%s card shows the %s table price', (selector, model, provider) => {
     const one = estimateTextCostUSD(provider, { model, inputTokens: M, outputTokens: 0 });
@@ -188,7 +189,7 @@ describe('screen price text matches the table', () => {
     expect(html).toMatch(/Claude Haiku 5\.5 <span[^>]*>\[★현재 기본값\]<\/span><\/td>\s*<td[^>]*>없음<\/td>\s*<td[^>]*>₩6<\/td>\s*<td[^>]*>₩4<\/td>/);
     // New rows.
     // (rows are indented, so the gap between the name cell and the price cell is ~200 characters)
-    expect(html).toMatch(/Claude Opus 5\.5<\/td>[\s\S]{0,400}₩235[\s\S]{0,200}₩175/);
+    expect(html).toMatch(/Claude Opus 5\.6<\/td>[\s\S]{0,400}₩235[\s\S]{0,200}₩175/);
     expect(html).toMatch(/GPT-6 Astra<\/td>[\s\S]{0,400}₩588[\s\S]{0,200}₩437/);
     expect(html).toMatch(/Gemini 4 Argon<\/td>[\s\S]{0,600}₩118[\s\S]{0,300}₩87/);
     // Terra / Sol cached prices are halved.

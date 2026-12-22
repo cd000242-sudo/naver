@@ -236,12 +236,14 @@ export function resolveTextModelProfile(value: unknown): TextModelProfile {
   if (selector === 'claude-haiku' || key === CLAUDE_MODELS.HAIKU) {
     return profile(selector, 'claude', 'value', CLAUDE_MODELS.HAIKU, 'Claude Haiku 5.5');
   }
-  // [2026-11-07] 'claude-opus' is the real Opus 5.5 again; Fable 5.1 keeps its own selector 'claude-fable'.
   if (selector === 'claude-fable' || key === CLAUDE_MODELS.FABLE) {
     return profile(selector, 'claude', 'premium', CLAUDE_MODELS.FABLE, 'Claude Fable 5.1');
   }
   if (selector === 'claude-opus' || key === CLAUDE_MODELS.OPUS) {
-    return profile(selector, 'claude', 'premium', CLAUDE_MODELS.OPUS, 'Claude Opus 5.5');
+    return profile(selector, 'claude', 'premium', CLAUDE_MODELS.OPUS, 'Claude Opus 5.6');
+  }
+  if (key === 'claude-opus-5-5') {
+    return profile(selector, 'claude', 'premium', key, 'Claude Opus 5.5');
   }
   if (selector === 'claude-sonnet' || key === CLAUDE_MODELS.SONNET) {
     return profile(selector, 'claude', 'balanced', CLAUDE_MODELS.SONNET, 'Claude Sonnet 5.5');
