@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T16:28:44.660Z",
+ "builtAt": "2026-12-22T16:38:47.806Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,20 +8,26 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "충남 서천 지진",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 77,
-   "recent20": 7,
-   "press": 46,
-   "firstArticleAt": "2026-12-22T14:59:00.000Z",
+   "articles90": 51,
+   "recent20": 5,
+   "press": 37,
+   "firstArticleAt": "2026-12-22T15:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한밤 충남 서천서 규모 3.6 지진…중대본 1단계 가동·위기경보 ‘경계...",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-22T16:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004695661?sid=102"
+    },
     {
      "title": "행안부, 서천 지진에 중대본 1단계 가동…한준호 \"신속 대응\" 긴급지시",
      "press": "ajunews.com",
@@ -33,27 +39,28 @@
      "press": "yonhapnewstv.co.kr",
      "publishedAt": "2026-12-22T16:25:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/422/0000938952?sid=102"
-    },
-    {
-     "title": "충남 서천 규모 3.6 지진...\"집 흔들렸다\" 댓글 잇따라",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T16:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450633?sid=102"
     }
    ]
   },
   {
-   "keyword": "서울대 학생총회 대법원장 규탄",
+   "keyword": "서울대 총회 규탄 결의",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
-   "articles90": 77,
-   "recent20": 27,
-   "press": 25,
-   "firstArticleAt": "2026-12-22T15:27:00.000Z",
+   "articles90": 79,
+   "recent20": 6,
+   "press": 24,
+   "firstArticleAt": "2026-12-22T15:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울대·서강대도 '대법원장 탄핵 규탄'결의... 대학가 집단 반발 확산",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-22T16:38:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=735062"
+    },
     {
      "title": "曺 모교 서울대에서 '대법원장 탄핵소추 규탄 결의안 가결' [포토]",
      "press": "news.tf.co.kr",
@@ -65,76 +72,6 @@
      "press": "edaily.co.kr",
      "publishedAt": "2026-12-22T16:23:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/018/0006429598?sid=102"
-    },
-    {
-     "title": "'캠퍼스 민주주의 성지' 아크로폴리스 광장 지킨 서울대 학생들 [포토]",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-22T16:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000564496?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "고려대 총장 유병현 선임",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 4,
-   "firstArticleAt": "2026-12-22T15:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "고려대 차기 총장에 유병현 법학전문대학원 교수",
-     "press": "kmib.co.kr",
-     "publishedAt": "2026-12-22T16:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/005/0001892892?sid=102"
-    },
-    {
-     "title": "고려대 차기 총장에 유병현 교수…법학자 출신 대학 행정가",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-22T16:14:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=135060"
-    },
-    {
-     "title": "유병현 고려대 제22대 총장",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-22T15:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016998?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "연명의료 중단 확대",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 3,
-   "recent20": 1,
-   "press": 3,
-   "firstArticleAt": "2026-12-22T15:01:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "연명의료 중단 시기 '임종 직전'서 '말기'로 앞당기나…국가생명윤리심...",
-     "press": "medigatenews.com",
-     "publishedAt": "2026-12-22T16:22:00.000Z",
-     "link": "https://www.medigatenews.com/news/2335750459"
-    },
-    {
-     "title": "[사설] 연명의료 중단 '말기'로 확대, 의학적 안전장치 선행돼야",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-22T15:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000973059?sid=110"
-    },
-    {
-     "title": "말기 환자도 ‘연명의료 중단’ 추진…존엄한 마무리, 대상 늘린다",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-22T15:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574504?sid=102"
     }
    ]
   },
@@ -144,12 +81,18 @@
     "signal.bz"
    ],
    "articles90": 3,
-   "recent20": 0,
+   "recent20": 1,
    "press": 3,
-   "firstArticleAt": "2026-12-22T15:02:00.000Z",
+   "firstArticleAt": "2026-12-22T15:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "'투표록 위·변조' 선관위 직원 1명 구속...2명 영장 기각",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-22T16:27:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450644?sid=102"
+    },
     {
      "title": "'투표록 위·변조' 선관위 공무원 1명 구속…2명은 기각",
      "press": "mt.co.kr",
@@ -161,19 +104,13 @@
      "press": "lawtimes.co.kr",
      "publishedAt": "2026-12-22T15:32:00.000Z",
      "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231625"
-    },
-    {
-     "title": "‘투표록 사후 수정’ 중앙선관위 간부 구속…직원 2명 영장 기각",
-     "press": "segye.com",
-     "publishedAt": "2026-12-22T15:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004185162?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1153,
+  "flagged": 1154,
   "matched": 476,
   "avgLeadMin": 612,
   "recent": [
