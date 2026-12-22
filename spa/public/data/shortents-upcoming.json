@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T17:19:00.770Z",
+ "builtAt": "2026-12-22T17:29:04.402Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,53 +8,58 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 13,
+ "measured": 20,
  "candidates": [
   {
    "keyword": "충남 서천 지진",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 3,
-   "press": 14,
-   "firstArticleAt": "2026-12-22T15:58:00.000Z",
+   "articles90": 22,
+   "recent20": 5,
+   "press": 16,
+   "firstArticleAt": "2026-12-22T16:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서천서 밤중 규모 3.6 지진… 올해 한반도 최대 규모",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-22T17:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000196330?sid=102"
+     "title": "충남 서천 규모 3.6 지진…올해 최대 규모",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-22T17:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938957?sid=103"
     },
     {
-     "title": "충남 서천 규모 3.6 지진...\"집 흔들렸다\" 댓글 잇따라",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T17:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450652?sid=102"
+     "title": "충남 서천군 진도 3.6 지진발생…전국 52곳서 지진 감지",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-22T17:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003169548?sid=102"
     },
     {
-     "title": "충남 서천 규모 3.6 지진...\"집 통째로 흔들렸다\" 댓글도",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T17:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450651?sid=102"
+     "title": "한밤중 충남 서천서 규모 3.6 지진…중대본, 긴급회의",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-22T17:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009360238?sid=102"
     }
    ]
   },
   {
    "keyword": "서울대 총회, 탄핵 규탄 결의",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 38,
+   "articles90": 30,
    "recent20": 2,
-   "press": 13,
-   "firstArticleAt": "2026-12-22T15:52:00.000Z",
+   "press": 11,
+   "firstArticleAt": "2026-12-22T16:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울대도 曺 탄핵 규탄 대열 합류… 학생총회 95.9% 찬성",
+     "press": "dkilbo.com",
+     "publishedAt": "2026-12-22T17:24:00.000Z",
+     "link": "https://www.dkilbo.com/news/articleView.html?idxno=565624"
+    },
     {
      "title": "서울대도 '조희대 탄핵 규탄' 가결…헌재 신속 심리 촉구안도 통과(종합...",
      "press": "newsis.com",
@@ -66,12 +71,6 @@
      "press": "news.tvchosun.com",
      "publishedAt": "2026-12-22T17:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/448/0000659140?sid=102"
-    },
-    {
-     "title": "[펜앤현장] 관악이 움직였다...서울대, 학생총회서 '대법원장 탄핵 규탄...",
-     "press": "pennmike.com",
-     "publishedAt": "2026-12-22T16:48:00.000Z",
-     "link": "https://www.pennmike.com/news/articleView.html?idxno=135066"
     }
    ]
   },
