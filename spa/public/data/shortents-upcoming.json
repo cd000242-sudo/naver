@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T19:39:49.976Z",
+ "builtAt": "2026-12-22T19:49:52.830Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
    "keyword": "서울대 학생총회 규탄",
@@ -16,30 +16,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 3,
-   "press": 8,
+   "articles90": 10,
+   "recent20": 5,
+   "press": 9,
    "firstArticleAt": "2026-12-22T18:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울대·서강대·경희대·단국대 曺탄핵소추 규탄 결의",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-22T19:36:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261223500003"
+     "title": "서울대·서강대 학생총회 '대법원장 탄핵 규탄' 가결",
+     "press": "ytn.co.kr",
+     "publishedAt": "2026-12-22T19:44:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/052/0002450675?sid=102"
     },
     {
-     "title": "서울대도 학생총회… “이중잣대 탄핵 규탄” 계속 확산",
-     "press": "donga.com",
-     "publishedAt": "2026-12-22T19:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771863?sid=102"
+     "title": "서울대·서강대·경희대·단국대·이대도 '조희대 탄핵규탄 결의안' 가결...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-22T19:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009360250?sid=102"
     },
     {
-     "title": "서울대·서강대·단국대·경희대도 “曺탄핵 반대”",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-22T19:26:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261223027217041"
+     "title": "이화여대도 '조희대 탄핵소추 규탄' 결의안 가결…찬성률 85.2%(종합)",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-22T19:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009360249?sid=102"
     }
    ]
   }
