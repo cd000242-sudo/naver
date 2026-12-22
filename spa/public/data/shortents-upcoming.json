@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T18:39:29.913Z",
+ "builtAt": "2026-12-22T18:49:32.841Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 1,
-   "press": 8,
-   "firstArticleAt": "2026-12-22T17:14:00.000Z",
+   "press": 7,
+   "firstArticleAt": "2026-12-22T17:21:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -45,16 +45,21 @@
   {
    "keyword": "서울대 학생총회 규탄",
    "sources": [
-    "signal.bz",
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 8,
+   "articles90": 7,
    "recent20": 1,
    "press": 7,
-   "firstArticleAt": "2026-12-22T17:14:00.000Z",
+   "firstArticleAt": "2026-12-22T17:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[속보]서울대 학생총회, 소집 9시간 만에 폐회…'曺 탄핵 규탄' 등 안건...",
+     "press": "news.tvchosun.com",
+     "publishedAt": "2026-12-22T18:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/448/0000659142?sid=102"
+    },
     {
      "title": "\"탄핵할 사유인가\" \"조희대는 무엇을 했나\"…서울대생 2410명의 밤",
      "press": "sisajournal.com",
@@ -66,12 +71,6 @@
      "press": "kbsm.net",
      "publishedAt": "2026-12-22T17:58:00.000Z",
      "link": "https://www.kbsm.net/news/view.php?idx=547189"
-    },
-    {
-     "title": "서울대·서강대 학생총회 '대법원장 탄핵 규탄' 가결",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T17:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450661?sid=102"
     }
    ]
   }
