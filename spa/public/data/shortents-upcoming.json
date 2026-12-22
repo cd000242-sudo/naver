@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T05:44:08.197Z",
+ "builtAt": "2026-12-22T05:54:23.298Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -16,7 +16,7 @@
     "signal.bz"
    ],
    "articles90": 23,
-   "recent20": 7,
+   "recent20": 5,
    "press": 21,
    "firstArticleAt": "2026-12-22T04:32:00.000Z",
    "exclusive": false,
@@ -35,7 +35,7 @@
      "link": "https://sateconomy.co.kr/news/view/1065590529984512"
     },
     {
-     "title": "‘생산적금융’ 첫해, 9월까지 333억 공급…민간·정책금융사 각 18~80조",
+     "title": "‘생산적금융’ 첫해, 9월까지 333조 공급…민간·정책금융사 각 18~80조",
      "press": "hani.co.kr",
      "publishedAt": "2026-12-22T05:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/028/0002838002?sid=101"
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 3,
-   "press": 19,
-   "firstArticleAt": "2026-12-22T04:16:00.000Z",
+   "articles90": 18,
+   "recent20": 2,
+   "press": 18,
+   "firstArticleAt": "2026-12-22T04:32:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "GTX 삼성역 철근 누락에 개통 지연 손실 1,500억원… 현대건설·서울시 ...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-22T05:50:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3789740"
+    },
     {
      "title": "삼성역 개통 기약 없는데… GTX-A 손실보전금 벌써 1400억대",
      "press": "ekn.kr",
@@ -65,12 +71,6 @@
      "press": "sedaily.com",
      "publishedAt": "2026-12-22T05:28:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/011/0004695455?sid=101"
-    },
-    {
-     "title": "서울시 “국토부, GTX-A 공사 지연시켜 놓고 책임 떠넘겨…후안무치”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-22T05:28:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002740403?sid=102"
     }
    ]
   },
@@ -79,30 +79,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 5,
-   "press": 16,
-   "firstArticleAt": "2026-12-22T04:20:00.000Z",
+   "articles90": 17,
+   "recent20": 4,
+   "press": 17,
+   "firstArticleAt": "2026-12-22T04:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국토장관 “공적주택 119만 가구 공급 목표…전월세 부담 완화 위한 역...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-22T05:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012318082?sid=101"
+    },
+    {
+     "title": "홍지선 \"공적주택 119만 호 공급…전월세 시장 안정 방안 마련\"",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-22T05:44:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174517"
+    },
     {
      "title": "정부 “2030년까지 공적주택 119만가구 공급·만 39세까지 전월세 대출 ...",
      "press": "segye.com",
      "publishedAt": "2026-12-22T05:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/022/0004184991?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "범농협 준법감시위원회",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 18,
+   "recent20": 3,
+   "press": 16,
+   "firstArticleAt": "2026-12-22T04:25:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "범농협 준법감시위 출범...안철상 전 대법관 초대 위원장에",
+     "press": "hbnpress.com",
+     "publishedAt": "2026-12-22T05:52:00.000Z",
+     "link": "https://hbnpress.com/news/view/1065592007533439"
     },
     {
-     "title": "공공임대 빈집 5.7만가구 푼다..소득·자산 요건 한시 폐지",
-     "press": "4th.kr",
-     "publishedAt": "2026-12-22T05:40:00.000Z",
-     "link": "http://www.4th.kr/news/articleView.html?idxno=2124692"
+     "title": "농협 준법감시위원회 출범…위원장에 안철상 전 대법관",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-22T05:44:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328898/?sc=Naver"
     },
     {
-     "title": "홍지선 장관 “공적주택 119만호 더 빠르게 공급”…청년대출 39세까지",
-     "press": "dt.co.kr",
-     "publishedAt": "2026-12-22T05:33:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/029/0003065797?sid=102"
+     "title": "농협, 외부 준법감시위원회 출범…최고경영진 감시 강화",
+     "press": "srtimes.kr",
+     "publishedAt": "2026-12-22T05:42:00.000Z",
+     "link": "http://www.srtimes.kr/news/articleView.html?idxno=221068"
+    }
+   ]
+  },
+  {
+   "keyword": "사쿠라 투표 1위",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 9,
+   "recent20": 1,
+   "press": 9,
+   "firstArticleAt": "2026-12-22T04:41:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "노구치 사쿠라, WKBL 올스타 팬 투표 1위..이소희 2위",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-22T05:43:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751432"
+    },
+    {
+     "title": "'벚꽃 열풍' 사쿠라, 팬심 사로잡았다... 올스타 팬 투표 1위 등극",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-22T05:29:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/469/0000972950"
+    },
+    {
+     "title": "'2년 연속 아시아 쿼터 1위' 노구치 사쿠라, WKBL 올스타 팬 투표 정상....",
+     "press": "maniareport.com",
+     "publishedAt": "2026-12-22T05:26:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/425/0000216324"
     }
    ]
   },
@@ -125,48 +189,49 @@
      "link": "https://n.news.naver.com/mnews/article/079/0004222819?sid=102"
     },
     {
-     "title": "한은 노조 '지방이전 반대'",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-22T05:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222818?sid=102"
-    },
-    {
      "title": "'한국은행 지방 이전 결사반대'",
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-22T05:18:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004222817?sid=102"
+    },
+    {
+     "title": "한은 노조 '지방이전 반대'",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-22T05:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222818?sid=102"
     }
    ]
   },
   {
-   "keyword": "사쿠라 투표 1위",
+   "keyword": "스마트폰",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "google"
    ],
    "articles90": 8,
-   "recent20": 2,
+   "recent20": 5,
    "press": 8,
-   "firstArticleAt": "2026-12-22T04:41:00.000Z",
+   "firstArticleAt": "2026-12-22T04:38:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "'벚꽃 열풍' 사쿠라, 팬심 사로잡았다... 올스타 팬 투표 1위 등극",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-22T05:29:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/469/0000972950"
+     "title": "AI 반도체 호황에 삼성 메모리 성과급 100%…스마트폰은 25%",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-22T05:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005623060?sid=101"
     },
     {
-     "title": "'2년 연속 아시아 쿼터 1위' 노구치 사쿠라, WKBL 올스타 팬 투표 정상....",
-     "press": "maniareport.com",
-     "publishedAt": "2026-12-22T05:26:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/425/0000216324"
+     "title": "레노버, 스마트폰처럼 접히는 11.6인치 폴더블 윈도우 PC 개발…아이패...",
+     "press": "kbench.com",
+     "publishedAt": "2026-12-22T05:48:00.000Z",
+     "link": "https://kbench.com/?q=node/284368"
     },
     {
-     "title": "신한은행 사쿠라, 올스타 팬 투표 1위…이소희 2위",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-22T05:20:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/055/0001412315"
+     "title": "삼성전자 성과급 확정…스마트폰·TV·가전 반토막",
+     "press": "it.chosun.com",
+     "publishedAt": "2026-12-22T05:46:00.000Z",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003933"
     }
    ]
   },
@@ -175,13 +240,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 1,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-22T04:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "원전 옆에 공장 지으면 뭐하나…산업용 전기요금, 인구감소지역이 더 싸...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-22T05:53:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003169338?sid=101"
+    },
     {
      "title": "내년 4월부터 산업용 전기요금 지역별 차등…서울 동결·지방 인하",
      "press": "news.cpbc.co.kr",
@@ -193,86 +264,15 @@
      "press": "smedaily.co.kr",
      "publishedAt": "2026-12-22T05:20:00.000Z",
      "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367891"
-    },
-    {
-     "title": "산업용 전기요금 지역별 차등…지방 공장 전기료 최대 9% 인하",
-     "press": "asiatime.co.kr",
-     "publishedAt": "2026-12-22T04:42:00.000Z",
-     "link": "https://www.asiatime.co.kr/article/20261222500333"
-    }
-   ]
-  },
-  {
-   "keyword": "스마트폰",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-22T04:38:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "삼성전자, 반도체 호황에 성과급 희비…반도체 100%·스마트폰 25%",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-22T05:42:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572853"
-    },
-    {
-     "title": "갱년기 관리도 스마트폰으로…삼성 가세",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-22T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550813?sid=101"
-    },
-    {
-     "title": "주·정차 위반 과태료, 이제 스마트폰으로 확인 가능",
-     "press": "kyeonggi.com",
-     "publishedAt": "2026-12-22T04:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/666/0000137790?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "KFA 시상식 모레노",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-22T05:00:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "KFA 시상식 참석한 모레노 감독",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T05:12:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/001/0016514257"
-    },
-    {
-     "title": "축구협회 시상식 참석한 모레노 감독",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T05:09:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/003/0014399641"
-    },
-    {
-     "title": "KFA 시상식서 만난 모레노 감독과 김기동 감독",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T05:02:00.000Z",
-     "link": "https://m.sports.naver.com/kfootball/article/001/0016514211"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1134,
-  "matched": 468,
-  "avgLeadMin": 607,
+  "flagged": 1131,
+  "matched": 465,
+  "avgLeadMin": 603,
   "recent": [
    {
     "keyword": "수사",
