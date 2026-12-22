@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T21:40:31.024Z",
+ "builtAt": "2026-12-22T21:50:33.972Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,35 +11,34 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "서울대 대법원장 규탄 투표",
+   "keyword": "대법원장 탄핵 반대",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-22T20:12:00.000Z",
+   "articles90": 33,
+   "recent20": 6,
+   "press": 25,
+   "firstArticleAt": "2026-12-22T20:22:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울대·서강대·경희대·단국대·이대, 曺탄핵소추 규탄 결의",
-     "press": "donga.com",
-     "publishedAt": "2026-12-22T21:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771885?sid=102"
+     "title": "서강대·경희대·단국대·이화여대도 '曺 탄핵 규탄'…밤샘 총회 가결",
+     "press": "sisajournal.com",
+     "publishedAt": "2026-12-22T21:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/586/0000144926?sid=102"
     },
     {
-     "title": "하룻밤 새 5개 대학 '조희대 탄핵 규탄' 가결…7개 대학 총회에 총궐기...",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-22T21:18:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907762"
+     "title": "서울대·서강대·경희대 등 밤사이 5곳 가세...조희대 탄핵소추 규탄 대...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-22T21:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124232?sid=102"
     },
     {
-     "title": "서울대도 '탄핵 규탄' 결의…오늘 총궐기 행진",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-22T21:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412462?sid=102"
+     "title": "국힘, 연말까지 서울 6개 권역 지하철역 30곳서 대법원장 탄핵 규탄",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-22T21:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009360349?sid=100"
     }
    ]
   },
@@ -78,9 +77,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1153,
-  "matched": 494,
-  "avgLeadMin": 706,
+  "flagged": 1151,
+  "matched": 492,
+  "avgLeadMin": 708,
   "recent": [
    {
     "keyword": "트럼프 곡괭이산 위협 이란 대응",
