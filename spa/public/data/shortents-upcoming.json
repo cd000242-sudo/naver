@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T16:48:50.856Z",
+ "builtAt": "2026-12-22T16:58:54.427Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,10 +15,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 39,
-   "recent20": 3,
-   "press": 28,
-   "firstArticleAt": "2026-12-22T15:19:00.000Z",
+   "articles90": 31,
+   "recent20": 2,
+   "press": 24,
+   "firstArticleAt": "2026-12-22T15:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 79,
+   "articles90": 65,
    "recent20": 1,
-   "press": 24,
-   "firstArticleAt": "2026-12-22T15:20:00.000Z",
+   "press": 18,
+   "firstArticleAt": "2026-12-22T15:29:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[펜앤현장] 관악이 움직였다...서울대, 학생총회서 '대법원장 탄핵 규탄...",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-22T16:48:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=135066"
+    },
     {
      "title": "서울대·서강대도 '대법원장 탄핵 규탄'결의... 대학가 집단 반발 확산",
      "press": "hidomin.com",
@@ -65,12 +71,6 @@
      "press": "news.tf.co.kr",
      "publishedAt": "2026-12-22T16:24:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/629/0000564498?sid=102"
-    },
-    {
-     "title": "\"고개를 들어 관악을 보라\"…曺 모교 서울대도 '탄핵 규탄'(종합)",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-22T16:23:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006429598?sid=102"
     }
    ]
   },
@@ -109,8 +109,8 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1152,
-  "matched": 474,
+  "flagged": 1150,
+  "matched": 473,
   "avgLeadMin": 605,
   "recent": [
    {
