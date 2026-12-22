@@ -110,9 +110,14 @@ describe('daily publishing runtime integration', () => {
   ])('stops the plan only for a block a person must clear: %j', async ({ failureCode, enabled }) => {
     const f = await fixture();
     f.publish.mockImplementation(async () => ({ success: false, results: [{ accountId: 'sports', success: false, failureCode }] }));
+    // start() schedules disk-backed work. Assert the outcome after that tick settles.
+    const tick = vi.spyOn(f.runtime.scheduler, 'tick');
     f.runtime.start();
-    await vi.waitFor(() => expect(f.runtime.scheduler.getState().runs[0]?.status).toBe('needs_review'));
-    await vi.waitFor(() => expect(f.runtime.scheduler.getState().runs.some(r => r.status === 'pending' || r.status === 'inflight')).toBe(false));
+    await vi.waitFor(() => expect(tick).toHaveBeenCalledOnce(), { timeout: 10_000 });
+    await tick.mock.results[0]!.value;
+    const { runs } = f.runtime.scheduler.getState();
+    expect(runs[0]?.status).toBe('needs_review');
+    expect(runs.some(r => r.status === 'pending' || r.status === 'inflight')).toBe(false);
     expect(f.runtime.scheduler.getState().plans[0].enabled).toBe(enabled);
     expect(f.publish).toHaveBeenCalledTimes(enabled ? 2 : 1);
   });
