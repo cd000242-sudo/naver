@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T01:17:38.345Z",
+ "builtAt": "2026-12-22T01:27:44.640Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 20,
+ "measured": 18,
  "candidates": [
   {
-   "keyword": "김민석 공동행동 소통",
+   "keyword": "코스피 하락 출발",
    "sources": [
+    "nate",
     "daum"
    ],
    "articles90": 77,
-   "recent20": 27,
+   "recent20": 5,
    "press": 62,
-   "firstArticleAt": "2026-12-21T23:52:00.000Z",
+   "firstArticleAt": "2026-12-22T00:02:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김민석 \"학생들 의견, 언제 어디서든 만나 소통하기를 희망\"",
-     "press": "goodmorningcc.com",
-     "publishedAt": "2026-12-22T01:16:00.000Z",
-     "link": "https://www.goodmorningcc.com/news/articleView.html?idxno=458158"
+     "title": "'美 반도체 수출 규제 영향' 코스피, 장 초반 1%대 하락…“산타랠리 코...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-22T01:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004184919?sid=101"
     },
     {
-     "title": "김민석, 총학 공동행동에 \"원하는 방식으로 제약 없이 논의하자\"",
-     "press": "inews24.com",
-     "publishedAt": "2026-12-22T01:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/031/0001086066?sid=100"
+     "title": "코스피, 5,200선 내림세…코스닥도 하락",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-22T01:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938700?sid=101"
     },
     {
-     "title": "재차 '소통' 꺼내든 김민석…대학생 공동행동에 \"경청하겠다\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-22T01:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983722?sid=100"
+     "title": "[개장시황] 반도체 팔고 자동차 샀다… 코스피 5231.89로 후퇴",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-22T01:18:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572783"
+    }
+   ]
+  },
+  {
+   "keyword": "삼성전자 SK하이닉스 하락",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 41,
+   "recent20": 3,
+   "press": 38,
+   "firstArticleAt": "2026-12-22T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[메가이슈] 美 반도체 수출통제법 하원 통과…삼성·SK하이닉스 '양날의...",
+     "press": "megaeconomy.co.kr",
+     "publishedAt": "2026-12-22T01:26:00.000Z",
+     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065575586339374"
+    },
+    {
+     "title": "'美 반도체 수출 규제 영향' 코스피, 장 초반 1%대 하락…“산타랠리 코...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-22T01:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/022/0004184919?sid=101"
+    },
+    {
+     "title": "코스피, 5,200선 내림세…코스닥도 하락",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-22T01:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938700?sid=101"
     }
    ]
   },
@@ -49,60 +82,60 @@
    ],
    "articles90": 44,
    "recent20": 9,
-   "press": 37,
-   "firstArticleAt": "2026-12-21T23:48:00.000Z",
+   "press": 36,
+   "firstArticleAt": "2026-12-22T00:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'李 대통령 모교' 중앙대까지 가결…대학가 '曺 탄핵 규탄' 확산",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-22T01:14:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144847?sid=102"
+     "title": "환갑된 민주세력, 이제 대학생들에 드잡이질...\"조희대 비판 안 하냐?\"",
+     "press": "pennmike.com",
+     "publishedAt": "2026-12-22T01:26:00.000Z",
+     "link": "https://www.pennmike.com/news/articleView.html?idxno=134976"
     },
     {
-     "title": "\"국민이 나라를 지켜야\"...신지원, 정치적 소신 밝혔다→조희대 탄핵 규...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-22T01:10:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001412597"
+     "title": "이언주 \"대법원장 탄핵소추 끝까지 반대 못한 점 반성…더 늦기 전에 수...",
+     "press": "ikbc.co.kr",
+     "publishedAt": "2026-12-22T01:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/660/0000124164?sid=100"
     },
     {
-     "title": "‘조희대 탄핵 반발’ 영남까지 번졌다… 경북대도 28일 총회",
-     "press": "segye.com",
-     "publishedAt": "2026-12-22T01:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184913?sid=102"
+     "title": "대학가 ‘탄핵 규탄’에 與 일각서 잇단 반론…金 “다른 의견 존중”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-22T01:18:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612220044?mtm_campaign=naver"
     }
    ]
   },
   {
-   "keyword": "삼성전자 SK하이닉스 하락",
+   "keyword": "김민석 대표의 입장 발표",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 39,
-   "recent20": 3,
-   "press": 36,
-   "firstArticleAt": "2026-12-21T23:50:00.000Z",
+   "articles90": 69,
+   "recent20": 24,
+   "press": 35,
+   "firstArticleAt": "2026-12-22T00:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "코스피, 美반도체법에 1%대 약세...삼전닉스 2%대 하락",
-     "press": "seouleconews.com",
-     "publishedAt": "2026-12-22T01:06:00.000Z",
-     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95802"
+     "title": "김민석 대표, 전국 대학 총학생회 공동행동 집회와 관련 입장 발표 기자...",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-22T01:24:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3789425"
     },
     {
-     "title": "코스피, 美 반도체 수출통제 여파에 5200선 턱밑…하이닉스 3%대 하락",
-     "press": "hidomin.com",
-     "publishedAt": "2026-12-22T01:04:00.000Z",
-     "link": "https://www.hidomin.com/news/articleView.html?idxno=734888"
+     "title": "전국 대학 총학생회 공동행동 집회 관련 입장 발표하는 김민석 대표",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-22T01:24:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3789430"
     },
     {
-     "title": "美 반도체 수출통제법 통과에 코스피 1%대 하락…외국인 13거래일째 '팔...",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-22T01:03:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=327995"
+     "title": "[뉴스1 PICK] 대학생 총궐기 하루 앞두고 김민석 \"학생들 만나겠다\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-22T01:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009358508?sid=100"
     }
    ]
   },
@@ -111,42 +144,74 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 41,
+   "articles90": 46,
    "recent20": 10,
-   "press": 28,
+   "press": 33,
    "firstArticleAt": "2026-12-22T00:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "국힘 \"학벌주의 가해자, 한준호 사퇴하라\"",
-     "press": "news.cpbc.co.kr",
-     "publishedAt": "2026-12-22T01:16:00.000Z",
-     "link": "https://news.cpbc.co.kr/article/1177898?division=NAVER"
+     "title": "국힘, 한준호 지역구 사무실서 \"부끄럽다. 사퇴하라\"",
+     "press": "jasm.co.kr",
+     "publishedAt": "2026-12-22T01:22:00.000Z",
+     "link": "https://www.jasm.co.kr/news/view/328872/?sc=Naver"
     },
     {
-     "title": "[뉴스1 PICK] 국힘, 한준호 지역구 찾아 원내대책회의 \"자진사퇴해야\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T01:13:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009358466?sid=100"
+     "title": "한준호 지역구 몰려간 국힘 \"거짓말로 국민 속이는 한준호 정권\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-22T01:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543661?sid=100"
     },
     {
-     "title": "국힘, 한준호 사무실 앞에서 회의…\"아이들, 거짓말하면 '너 한준호지' ...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-22T01:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412250?sid=100"
+     "title": "끝나지 않은 '한준호 논란'…국힘, 지역 사무실 앞까지 찾아가",
+     "press": "wolyo.co.kr",
+     "publishedAt": "2026-12-22T01:20:00.000Z",
+     "link": "https://www.wolyo.co.kr/news/articleView.html?idxno=322523"
     }
    ]
   },
   {
-   "keyword": "벨기에 포르투갈 마르티네스",
+   "keyword": "데스틴파워",
+   "sources": [
+    "google"
+   ],
+   "articles90": 24,
+   "recent20": 2,
+   "press": 22,
+   "firstArticleAt": "2026-12-22T00:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[특징주] 데스틴파워, 코스닥 상장 첫날 공모가 대비 113% 급등",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-22T01:12:00.000Z",
+     "link": "https://www.ajunews.com/view/20261222100813233"
+    },
+    {
+     "title": "IPO 한파에도 새내기주는 뜨겁다…데스틴파워 급등 주도",
+     "press": "pinpointnews.co.kr",
+     "publishedAt": "2026-12-22T01:12:00.000Z",
+     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516629"
+    },
+    {
+     "title": "[투데이's 특징주] 데스틴파워, 코스닥 상장 첫날 160%대 강세",
+     "press": "todaykorea.co.kr",
+     "publishedAt": "2026-12-22T01:02:00.000Z",
+     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410772"
+    }
+   ]
+  },
+  {
+   "keyword": "미국 마르티네스 선임",
    "sources": [
     "nate"
    ],
-   "articles90": 11,
-   "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-21T23:50:00.000Z",
+   "articles90": 10,
+   "recent20": 0,
+   "press": 10,
+   "firstArticleAt": "2026-12-22T00:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -169,107 +234,11 @@
      "link": "https://m.sports.naver.com/wfootball/article/448/0000658918"
     }
    ]
-  },
-  {
-   "keyword": "챤미나 아일랜드와 7개월째",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-21T23:57:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "“딸 7개월째 못 만나” 남편 외도 주장한 유명 래퍼, 이혼 협의 고백",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-22T00:48:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1185232"
-    },
-    {
-     "title": "챤미나, 애쉬 아일랜드와 이혼 협의 중…\"7개월이나 딸 못 만나\"",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-22T00:40:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62470"
-    },
-    {
-     "title": "챤미나 \"애쉬 아일랜드와 이혼 협의 중…7개월째 딸 못 만나\"",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-22T00:38:00.000Z",
-     "link": "https://m.entertain.naver.com/article/018/0006429097"
-    }
-   ]
-  },
-  {
-   "keyword": "동지 팥죽",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 9,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-21T23:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "오늘 동지, 팥죽만 먹어야 할까?…액운 쫓고 새해 안녕 기원하는 팥 요...",
-     "press": "kizmom.com",
-     "publishedAt": "2026-12-22T01:13:00.000Z",
-     "link": "https://www.kizmom.com/news/articleView.html?idxno=114820"
-    },
-    {
-     "title": "팥죽부터 팥셰이크까지…식품·외식업계, 동지 맞아 '팥' 마케팅",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T01:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016513273?sid=101"
-    },
-    {
-     "title": "샘표, 저당 팥죽 앞세워 겨울 간편식 시장 공략",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-22T00:57:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=327982"
-    }
-   ]
-  },
-  {
-   "keyword": "랜스 헨릭슨",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 1,
-   "press": 6,
-   "firstArticleAt": "2026-12-22T00:08:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'에일리언'·'터미네이터'까지 200여편 다작…배우 랜스 헨릭슨 별세",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-22T01:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658927?sid=104"
-    },
-    {
-     "title": "'에이리언2·터미네이터' 랜스 제임스 헨릭슨 별세...향년 86세",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-22T00:28:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62464"
-    },
-    {
-     "title": "‘에이리언’부터 ‘터미네이터’까지 200여편 출연… 랜스 헨릭슨 86세...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-22T00:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001213198?sid=104"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1120,
+  "flagged": 1122,
   "matched": 463,
   "avgLeadMin": 666,
   "recent": [
