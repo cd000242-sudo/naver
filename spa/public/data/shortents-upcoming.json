@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T06:04:40.938Z",
+ "builtAt": "2026-12-22T06:14:51.725Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 28,
-   "recent20": 9,
-   "press": 23,
-   "firstArticleAt": "2026-12-22T04:35:00.000Z",
+   "articles90": 32,
+   "recent20": 11,
+   "press": 28,
+   "firstArticleAt": "2026-12-22T04:45:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "조희대 측, 헌재에 \"대법관·재판연구관 증인 채택 말아야\"",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-22T06:04:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791709"
+     "title": "조희대 측 “대법관 증인 채택은 재판 독립 침해…탄핵 사유, 국회가 증...",
+     "press": "donga.com",
+     "publishedAt": "2026-12-22T06:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771631?sid=102"
     },
     {
-     "title": "[속보] 조희대 측, 탄핵심판 입증계획 제출…대법관 증인 채택 반대",
-     "press": "segye.com",
-     "publishedAt": "2026-12-22T06:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/022/0004184999?sid=102"
+     "title": "조희대 측, 입증계획 제출…\"대법관 증인채택 반대\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-22T06:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000938804?sid=102"
     },
     {
-     "title": "조희대 대리인단 \"탄핵소추 사유, '청구인' 국회가 증명해야\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T05:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014399895?sid=102"
+     "title": "조희대 측, 헌재에 '대법원 회의 관련 신문하면 사법독립 침해'",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-22T06:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550820?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "2027년 경제정책 방향 브리핑",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 44,
+   "recent20": 9,
+   "press": 18,
+   "firstArticleAt": "2026-12-22T05:20:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[2027 경제정책방향] 정부, 국내 증시 체질 개선…장기투자 유인부터 주...",
+     "press": "ziksir.com",
+     "publishedAt": "2026-12-22T06:12:00.000Z",
+     "link": "https://www.ziksir.com/news/articleView.html?idxno=158038"
+    },
+    {
+     "title": "[논평] 내년 경제정책, 민생 중심 전환 긍정적이나 양극화 완화는 미흡",
+     "press": "nongaek.com",
+     "publishedAt": "2026-12-22T06:10:00.000Z",
+     "link": "http://www.nongaek.com/news/articleView.html?idxno=97980"
+    },
+    {
+     "title": "[2027 경제방향] 홍지선 국토장관 \"공적주택 119만가구 더 빠르고 확실하...",
+     "press": "asiatoday.co.kr",
+     "publishedAt": "2026-12-22T06:08:00.000Z",
+     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010009244"
     }
    ]
   },
@@ -47,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
-   "recent20": 4,
-   "press": 20,
-   "firstArticleAt": "2026-12-22T04:35:00.000Z",
+   "articles90": 20,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-22T04:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "미국 반도체 수출통제법에…정부-업계 대응전략 논의",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-22T06:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012318106?sid=101"
+    },
     {
      "title": "美의회, 對中 반도체 통제 동맹국까지 확대…韓 메모리·장비업계 '희비...",
      "press": "seouleconews.com",
@@ -65,44 +103,6 @@
      "press": "ppss.kr",
      "publishedAt": "2026-12-22T06:00:00.000Z",
      "link": "https://www.ppss.kr/news/articleView.html?idxno=328075"
-    },
-    {
-     "title": "제3회 민-관 산업안보 대화 개최…美수출통제법 영향 점검",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-22T05:53:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002450595?sid=105"
-    }
-   ]
-  },
-  {
-   "keyword": "2027년 경제정책 방향 브리핑",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 41,
-   "recent20": 9,
-   "press": 16,
-   "firstArticleAt": "2026-12-22T05:17:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이형일 \"내년 경제정책 민생 중심 전환…격차의 대물림 끊겠다\"",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-22T06:02:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450849"
-    },
-    {
-     "title": "이형일 \"경제정책, 민생 중심 전환…격차의 대물림 끊어낼 것\"(종합)",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T06:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009359432?sid=101"
-    },
-    {
-     "title": "[2027 경제정책방향] 내년 3.9% 성장 전망…경제정책 무게중심 '민생'으...",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-22T05:48:00.000Z",
-     "link": "https://www.ajunews.com/view/20261222132744140"
     }
    ]
   },
@@ -111,30 +111,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-22T04:42:00.000Z",
+   "articles90": 18,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2026-12-22T04:48:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한은 지방 이전 확정 땐···인력 유출·독립성 논란 후폭풍",
-     "press": "enewstoday.co.kr",
-     "publishedAt": "2026-12-22T06:00:00.000Z",
-     "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507318"
+     "title": "[韓銀 이전 갈등] 한은 노조 \"균형발전 보고서 쓰고 지방이전 반대?…보...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-22T06:10:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=202612221444439007bb91c46fcd_1"
     },
     {
-     "title": "거리로 나선 한은노조 '지방 이전 결사반대'",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-22T05:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222819?sid=102"
+     "title": "지방 이전 ‘내로남불’ 논란 한은, 말꼬리 잡지 말라는데…",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-22T06:07:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/024/0000110511?sid=102"
     },
     {
-     "title": "한은 노조 '지방이전 반대'",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-22T05:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004222818?sid=102"
+     "title": "尹은 산업은행, 李는 한국은행…4년 만에 공수 바뀐 여야",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-22T06:06:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907683"
     }
    ]
   },
@@ -173,9 +173,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1134,
-  "matched": 466,
-  "avgLeadMin": 613,
+  "flagged": 1130,
+  "matched": 463,
+  "avgLeadMin": 614,
   "recent": [
    {
     "keyword": "아들",
