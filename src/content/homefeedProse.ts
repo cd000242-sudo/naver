@@ -134,12 +134,34 @@ function duplicateTeaser(line: string, title: string, opening: string): boolean 
   return item[4]==='작곡했' && heading.startsWith('만들었') && body.startsWith('곡을 만들었');
 }
 
+// A single shared credit can occur in three different grammatical forms. Transfer
+// the album identifier to the lead only when the performer, work and credit agree.
+function albumCreditCuts(lines: string[], title: string, opening: string): OpeningCut[] {
+  if (lines.length !== 3 || !/^다른 (?:수록곡|곡)에는 어떤 (?:음악가|작곡가|뮤지션)들이 참여했을까요\?$/.test(lines[2])) return [];
+  const credit = /^\d{1,3}곡(?:의)? 가사를 ([가-힣]{2,8})[이가] (?:혼자|홀로) 썼(?:어요|습니다|다)\.$/.exec(lines[0]);
+  const album = /^((?:정규|미니) \d{1,2}집) (타이틀곡|선공개곡) ('[가-힣a-zA-Z0-9 ]{2,70}')[은는] ((?:해외|국내|국내외) 작곡진[과와]) 함께 작곡했(?:는데요|어요|습니다|다)\.$/.exec(lines[1]);
+  if (!credit || !album) return [];
+  const [,number,role,work,partners] = album;
+  const heading = /^(타이틀곡|선공개곡)[은는] (.+) 함께 만들었(?:어요|습니다|다)\.?$/.exec(title);
+  const song = /^(?:[가-힣]{1,4} 번째|\d{1,2}번) (?:트랙|곡) ('[가-힣a-zA-Z0-9 ]{2,70}')에서 ([가-힣]{2,8})[은는] 가사를 쓰고 (.{2,24}) 작곡을 함께했(?:어요|습니다|다)\.(?:\s|$)/.exec(opening);
+  if (!heading || heading[1] !== role || heading[2] !== partners || !song ||
+      song[1] !== work || song[2] !== credit[1] || song[3] !== partners) return [];
+  return [{old:lines[0],replacement:number+'의 '+lines[0]},{old:lines[1]},{old:lines[2]}];
+}
+
+function albumVocalCut(title:string, text:string, introduction?:string):OpeningCut | undefined {
+  if (!/^피처링 없이 부르고 작곡에는 (?:동료들|음악가들|작곡가들)이 참여(?:해요|합니다|한다)\.?$/.test(title)) return;
+  const vocal = /^((?:이번|새) 앨범[은는] )(?:별도의 )?피처링 없이 (([가-힣]{2,8})[이가] 전곡을 (?:소화할|부를) 예정(?:이에요|입니다|이다)\.)(?:\s|$)/.exec(text);
+  if (!vocal || !introduction?.split(/\s+/).some(s=>s===vocal[3]+'가'||s===vocal[3]+'이')) return;
+  return {old:vocal[0].trimEnd(),replacement:vocal[1]+vocal[2]};
+}
+
 function openingCuts(draft:Prose): OpeningCut[] {
   const sections=draft.headings ?? [];
   const cuts = sections.flatMap<OpeningCut>(h=>{
     const old=h.content || h.body;
     if (!old || !h.title || old.length>12000 || h.title.length<10) return [];
-    const trimmed = repeatedModifier(h.title, old);
+    const trimmed = repeatedModifier(h.title, old) ?? albumVocalCut(h.title, old, draft.introduction);
     if (trimmed) return [trimmed];
     const opening=/^([가-힣 ]{10,90}[다요죠]\.)\s+(\S[\s\S]*)$/.exec(old);
     if (!opening || key(opening[1])!==key(h.title.replace(/\.$/,'')+'.')) return [];
@@ -150,6 +172,8 @@ function openingCuts(draft:Prose): OpeningCut[] {
   if (!intro || intro.length>1600 || !first?.title) return cuts;
   const lines=intro.trim().split(/(?<=[다요죠]\.)\s+/);
   if (lines.length<2 || lines.length>5) return cuts;
+  const credits=albumCreditCuts(lines,first.title,first.content || first.body || '');
+  if (credits.length) return [...cuts,...credits];
   const bridge=lines.at(-1) || '';
   const transition=/^[가-힣 ]{6,72} 어떻게 (?:달라질까요|이어질까요|다를까요|바뀌었을까요)\?$/.test(bridge);
   const teaser=lines.at(transition?-2:-1);
@@ -180,7 +204,7 @@ function syncOpeningCuts<T extends Prose>(draft:T):T {
   };
   // A partially edited summary can leave a dangling question or unmatched markup.
   const apply=(s?:string)=>typeof s==='string' ? cuts.reduceRight(applyCut,s) : s;
-  if ([draft.bodyPlain,draft.bodyHtml].some(s=>s && cuts.some(({old})=>!s.includes(old) || apply(s)?.includes(old)))) return draft;
+  if ([draft.bodyPlain,draft.bodyHtml].some(s=>s && cuts.some(cut=>applyCut(s,cut)===s))) return draft;
   return {...draft, introduction:apply(draft.introduction),bodyPlain:apply(draft.bodyPlain),bodyHtml:apply(draft.bodyHtml),
     content:apply(draft.content),headings:draft.headings?.map(h=>({...h,content:apply(h.content),body:apply(h.body)}))};
 }

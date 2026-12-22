@@ -30,3 +30,38 @@ describe('document-only sections do not launch a YouTube capture', () => {
 it('recognizes English words with spaces',()=>{
   expect(pickSceneCaptureQuery({...base,sceneNeed:'IU official tracklist'})).toBe('');
 });
+
+describe('album reporting without a planned scene', () => {
+  it.each([
+    ['타이틀곡은 해외 작곡진과 함께 만들었어요', '아이유 Good girl recipe 작업'],
+    ['피처링 없이 부르고 작곡에는 동료들이 참여해요', '아이유 스테레오 클럽'],
+    ['귀 상태를 고려해 앨범 일정도 조정했어요', '아이유 공연'],
+    ['공연 일정 변경 소식', '아이유 콘서트'],
+    ['새 음반의 제작진', '가수 신보'],
+    ['제휘와 공동 작곡', '신곡 작업'],
+    ['누가 참여했을까', '신곡 피처링 명단'],
+    ['누가 만들었을까', '아이유 해외 작곡진'],
+  ])('skips unrelated clips for %s', (heading, koreanQuery) => {
+    expect(pickSceneCaptureQuery({heading, koreanQuery, sceneNeed:' '})).toBe('');
+  });
+  it.each([
+    ['호숫가 사진에 이어 앨범 발매가 예정됐어요','아이유 낚싯대'],
+    ['작곡진과 함께한 공연','아이유 신곡'],
+    ['피처링 가수와의 첫 무대','아이유 신곡'],
+    ['피처링은 누구일까','신곡 뮤직비디오 티저'],
+    ['경기 일정 변경','선수 득점 하이라이트'],
+    ['앨범 제작진','프로듀서 인터뷰'],
+    ['피처링 가수','녹음실 메이킹'],
+    ['🖼️ 썸네일','신곡 피처링 명단'],
+  ])('keeps footage for %s', (heading, koreanQuery) => {
+    expect(pickSceneCaptureQuery({heading, koreanQuery})).toBe(koreanQuery);
+  });
+  it('lets a concrete scene override a credit heading and query', () => {
+    expect(pickSceneCaptureQuery({...base,heading:'피처링 명단',sceneNeed:'아이유가 호숫가에서 낚싯대를 던지는 뒷모습'})).toBe(base.koreanQuery);
+  });
+});
+
+it.each(['피처링 가수가 깜짝 등장했어요','피처링 가수와 합동 공연','피처링 파트를 열창하는 가수'])('keeps live guest footage: %s',heading=>{
+  const query={...base,heading,focusedQuery:'게스트',koreanQuery:'가수와 게스트'};
+  expect(pickSceneCaptureQuery(query)).toBe(query.koreanQuery);
+});

@@ -81,3 +81,47 @@ describe('preserve new facts in a partially repeated opening',()=>{
    expect(editHomefeedProse(rich).headings).toEqual(rich.headings);
  });
 });
+
+describe('corroborated details in a release announcement',()=>{
+  const first='12곡 가사를 아이유가 혼자 썼어요.';
+  const line="정규 6집 타이틀곡 'Good girl recipe'는 해외 작곡진과 함께 작곡했는데요.";
+  const question='다른 수록곡에는 어떤 음악가들이 참여했을까요?';
+  const opening="두 번째 트랙 'Good girl recipe'에서 아이유는 가사를 쓰고 해외 작곡진과 작곡을 함께했어요.";
+  const second='피처링 없이 부르고 작곡에는 동료들이 참여해요';
+  const singing='이번 앨범은 별도의 피처링 없이 아이유가 전곡을 소화할 예정이에요.';
+  const rest='작곡진에는 국내외 음악가들이 이름을 올렸습니다.';
+  const revised='이번 앨범은 아이유가 전곡을 소화할 예정이에요.';
+  const intro=first+' '+line+'\n\n'+question;
+  const draft={
+    introduction:intro,
+    headings:[{title,content:opening},{title:second,content:singing+'\n\n'+rest}],
+    bodyPlain:[intro,title,opening,second,singing,rest].join('\n\n'),
+    bodyHtml:'<p>'+first+' '+line+'</p><p>'+question+'</p><h2>'+title+'</h2><p>'+opening+'</p><h2>'+second+'</h2><p>'+singing+'</p><p>'+rest+'</p>',
+  };
+  it('preserves the album number, artist, work, track position and future tense in all three views',()=>{
+    const out=editHomefeedProse(draft);
+    const lead='정규 6집의 '+first;
+    expect(out.introduction).toBe(lead);
+    expect(out.headings[0].content).toBe(opening);
+    expect(out.headings[1].content).toBe(revised+'\n\n'+rest);
+    expect(out.bodyPlain).toBe([lead,title,opening,second,revised,rest].join('\n\n'));
+    expect(out.bodyHtml).toBe('<p>'+lead+'</p><h2>'+title+'</h2><p>'+opening+'</p><h2>'+second+'</h2><p>'+revised+'</p><p>'+rest+'</p>');
+    expect(editHomefeedProse(out)).toEqual(out);
+    expect(draft.introduction).toBe(intro);
+  });
+  it('supports different albums and artists',()=>{
+    const input=JSON.parse(JSON.stringify(draft).replaceAll('아이유','윤하').replaceAll('정규 6집','정규 8집').replaceAll('Good girl recipe','새로운 곡').replaceAll('해외 작곡진','국내 작곡진'));
+    expect(editHomefeedProse(input).introduction).toBe('정규 8집의 12곡 가사를 윤하가 혼자 썼어요.');
+  });
+  it('does not conflate other artists, roles, timeframes, assertions or marked text',()=>{
+    for(const body of [opening.replace('아이유','윤하'),opening.replace('해외','국내'),opening.replace('작곡을','녹음을'),opening.replace('함께했어요','함께하지 않았어요'),opening.replace('recipe','song')]){
+      expect(editHomefeedProse({introduction:intro,headings:[{title,content:body}]}).introduction).toBe(intro);
+    }
+    for(const text of [singing.replace('앨범','방송'),singing.replace('예정이에요','예정이 아니에요'),singing.replace('이번','지난')]){
+      expect(editHomefeedProse({headings:[{title:second,content:text}]}).headings[0].content).toBe(text);
+    }
+    const rich={...draft,bodyHtml:draft.bodyHtml.replace(line,'<strong>'+line+'</strong>')};
+    expect(editHomefeedProse(rich).bodyPlain).toBe(draft.bodyPlain);
+    expect(editHomefeedProse({...draft,bodyPlain:draft.bodyPlain.replace(singing,'다른 판본입니다.')}).introduction).toBe(intro);
+  });
+});
