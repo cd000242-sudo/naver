@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T00:57:21.285Z",
+ "builtAt": "2026-12-22T01:07:31.961Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,197 +8,229 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 20,
  "candidates": [
   {
-   "keyword": "美 반도체 수출 강화",
+   "keyword": "코스피 하락 출발",
    "sources": [
-    "nate"
+    "daum"
    ],
-   "articles90": 64,
-   "recent20": 22,
-   "press": 54,
-   "firstArticleAt": "2026-12-21T23:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "외국인 13거래일째 ‘팔자’…美 반도체 수출 규제 우려에 코스피 1%대 ...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-22T00:55:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002740165?sid=101"
-    },
-    {
-     "title": "코스피, 美 대중 반도체 수출규제 우려에 1%대↓···5230선",
-     "press": "finomy.com",
-     "publishedAt": "2026-12-22T00:52:00.000Z",
-     "link": "http://www.finomy.com/news/articleView.html?idxno=270684"
-    },
-    {
-     "title": "中관영 '韓, 자율성 지켜야\"… 美 반도체 수출통제법 비판",
-     "press": "biz.sbs.co.kr",
-     "publishedAt": "2026-12-22T00:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/374/0000550723?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "기아 PV5 하이루프 출시",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 38,
-   "recent20": 8,
-   "press": 38,
+   "articles90": 74,
+   "recent20": 12,
+   "press": 60,
    "firstArticleAt": "2026-12-21T23:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "기아, 적재공간 키운 PV5 카고 하이루프…소상공인·자영업자 겨냥",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-22T00:52:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097890"
+     "title": "코스피, 美반도체법에 1%대 약세...삼전닉스 2%대 하락",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-22T01:06:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95802"
     },
     {
-     "title": "기아, 전기 화물차 'PV5 카고 하이루프' 계약 개시…4790만원",
-     "press": "businessplus.kr",
-     "publishedAt": "2026-12-22T00:50:00.000Z",
-     "link": "https://www.businessplus.kr/news/articleView.html?idxno=121859"
+     "title": "코스피, 美 반도체 수출통제 여파에 5200선 턱밑…하이닉스 3%대 하락",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-22T01:04:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=734888"
     },
     {
-     "title": "실내고 최대 1815mm···기아 'PV5 카고 하이루프' 계약 돌입",
-     "press": "seoulfn.com",
-     "publishedAt": "2026-12-22T00:48:00.000Z",
-     "link": "https://www.seoulfn.com/news/articleView.html?idxno=646435"
+     "title": "美 반도체 수출통제법 통과에 코스피 1%대 하락…외국인 13거래일째 '팔...",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-22T01:03:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=327995"
     }
    ]
   },
   {
    "keyword": "조희대 탄핵 규탄 확산",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 42,
-   "recent20": 10,
-   "press": 35,
-   "firstArticleAt": "2026-12-21T23:28:00.000Z",
+   "articles90": 45,
+   "recent20": 11,
+   "press": 38,
+   "firstArticleAt": "2026-12-21T23:40:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "김민석 \"조희대 탄핵 소통 부족, 겸허히 수용…대학생들과 대화하겠다\"",
-     "press": "sisajournal.com",
-     "publishedAt": "2026-12-22T00:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/586/0000144846?sid=100"
+     "title": "추위 뚫고 밤새 모인 대학생들…연세대·부산대·중앙대도 조희대 탄핵...",
+     "press": "weekly.chosun.com",
+     "publishedAt": "2026-12-22T01:05:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/053/0000064048?sid=102"
     },
     {
-     "title": "신지원, ‘조희대 탄핵소추 규탄’ 대학생들에 “용기와 노력에 존경”",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-22T00:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005781056?sid=102"
+     "title": "대학가, 조희대 대법원장 탄핵 규탄 확산",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-22T01:04:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1325007"
     },
     {
-     "title": "대학가 '탄핵 규탄'에 엇갈린 與…이언주 \"반성\" 윤준병 \"이해 안 돼\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-22T00:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005458608?sid=100"
+     "title": "'조희대 탄핵 규탄' 대학가 확산…고대 이어 '중대·부산대·연대' 잇따...",
+     "press": "sisafocus.co.kr",
+     "publishedAt": "2026-12-22T01:04:00.000Z",
+     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369341"
     }
    ]
   },
   {
-   "keyword": "트럼프 무연탄 관세",
+   "keyword": "삼성전자 SK하이닉스 하락",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-21T23:34:00.000Z",
+   "articles90": 39,
+   "recent20": 8,
+   "press": 36,
+   "firstArticleAt": "2026-12-21T23:50:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프, 수입 무연탄에 100% 관세···한국산은 15% 상한",
-     "press": "todaykorea.co.kr",
-     "publishedAt": "2026-12-22T00:54:00.000Z",
-     "link": "https://www.todaykorea.co.kr/news/articleView.html?idxno=410770"
+     "title": "코스피, 美반도체법에 1%대 약세...삼전닉스 2%대 하락",
+     "press": "seouleconews.com",
+     "publishedAt": "2026-12-22T01:06:00.000Z",
+     "link": "http://www.seouleconews.com/news/articleView.html?idxno=95802"
     },
     {
-     "title": "트럼프, 무연탄에 100% 관세…한국은 '15% 상한' 유지",
-     "press": "news.tvchosun.com",
-     "publishedAt": "2026-12-22T00:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/448/0000658921?sid=104"
+     "title": "코스피, 美 반도체 수출통제 여파에 5200선 턱밑…하이닉스 3%대 하락",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-22T01:04:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=734888"
     },
     {
-     "title": "미국, 수입 무연탄에 100% 관세 부과…한·일·EU 등은 세율 상한 유지",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-22T00:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000564120?sid=104"
+     "title": "美 반도체 수출통제법 통과에 코스피 1%대 하락…외국인 13거래일째 '팔...",
+     "press": "ppss.kr",
+     "publishedAt": "2026-12-22T01:03:00.000Z",
+     "link": "https://www.ppss.kr/news/articleView.html?idxno=327995"
     }
    ]
   },
   {
-   "keyword": "민생침해 불법행위 공동대응 MOU",
+   "keyword": "김민석 탄핵 성장통 해명",
    "sources": [
-    "signal.bz"
+    "daum"
    ],
-   "articles90": 13,
+   "articles90": 26,
    "recent20": 5,
-   "press": 10,
-   "firstArticleAt": "2026-12-21T23:45:00.000Z",
+   "press": 25,
+   "firstArticleAt": "2026-12-21T23:38:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "공정위·금융위·국세청·금감원 뭉쳤다…민생침해 불법행위 적발부터 ...",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-22T00:56:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103624"
+     "title": "김민석 ‘성장통’ 발언 해명 “우리가 새로 경험하는 문제라는 의미”",
+     "press": "hani.co.kr",
+     "publishedAt": "2026-12-22T01:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/028/0002837958?sid=100"
     },
     {
-     "title": "민생침해 불법행위 적발·제재·과세까지…4개 기관 협력체계 구축",
-     "press": "thepowernews.co.kr",
-     "publishedAt": "2026-12-22T00:48:00.000Z",
-     "link": "https://www.thepowernews.co.kr/view.php?ud=202612220946136842de3f0aa1be_7"
+     "title": "김민석, 대학가 曺 탄핵 반발에 \"언제 어디서든 만나겠다\"…탄핵 철회엔...",
+     "press": "hidomin.com",
+     "publishedAt": "2026-12-22T00:58:00.000Z",
+     "link": "https://www.hidomin.com/news/articleView.html?idxno=734886"
     },
     {
-     "title": "\"민생침해 불법행위 잡는다\"…공정위·금융위·국세청·금감원, 범정부...",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-22T00:46:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231507"
+     "title": "김민석 '성장통' 발언 비판에 \"새로 경험하는 문제란 의미\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-22T00:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412245?sid=100"
     }
    ]
   },
   {
-   "keyword": "이지혜 딸 합동무대 취소",
+   "keyword": "한준호 장관 사퇴 촉구",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 36,
+   "recent20": 9,
+   "press": 24,
+   "firstArticleAt": "2026-12-22T00:00:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "국민의힘, 한준호 지역구서 현장 원내대책회의… 장관 사퇴·대법원장 ...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-22T01:06:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612221004215095b3279dfb36_12"
+    },
+    {
+     "title": "정점식 “한준호 행안부 장관 임명, 국민 향한 전쟁 선포”",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-22T01:04:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612220030?mtm_campaign=naver"
+    },
+    {
+     "title": "국힘, 한준호 지역구서 현장 원내대책회의…자진 사퇴·경질 촉구",
+     "press": "iminju.net",
+     "publishedAt": "2026-12-22T01:04:00.000Z",
+     "link": "http://www.iminju.net/news/articleView.html?idxno=174480"
+    }
+   ]
+  },
+  {
+   "keyword": "챤미나 아일랜드와 7개월째",
    "sources": [
     "nate"
    ],
-   "articles90": 7,
-   "recent20": 4,
-   "press": 7,
+   "articles90": 13,
+   "recent20": 1,
+   "press": 12,
    "firstArticleAt": "2026-12-21T23:40:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'연예인 특혜 의혹' 이지혜, 딸·리센느 합동 무대 취소…\"악플 우려\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-22T00:56:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938686?sid=102"
+     "title": "“딸 7개월째 못 만나” 남편 외도 주장한 유명 래퍼, 이혼 협의 고백",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-22T00:48:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1185232"
     },
     {
-     "title": "이지혜, 딸 태리 '특혜 논란'→리센느 합동 무대 취소...\"엄마로서 마음...",
-     "press": "slist.kr",
+     "title": "챤미나, 애쉬 아일랜드와 이혼 협의 중…\"7개월이나 딸 못 만나\"",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-22T00:40:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62470"
+    },
+    {
+     "title": "챤미나 \"애쉬 아일랜드와 이혼 협의 중…7개월째 딸 못 만나\"",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-22T00:38:00.000Z",
+     "link": "https://m.entertain.naver.com/article/018/0006429097"
+    }
+   ]
+  },
+  {
+   "keyword": "벨기에 포르투갈 마르티네스",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 4,
+   "press": 11,
+   "firstArticleAt": "2026-12-21T23:50:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "마르티네스 전 포르투갈 감독, 미국 새 사령탑 선임…2030년까지 지휘",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-22T01:04:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/421/0009358429"
+    },
+    {
+     "title": "포체티노 떠나 생긴 美 축구대표팀 사령탑 공석, 마르티네스가 맡는다",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-22T00:57:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/241/0003547857"
+    },
+    {
+     "title": "네이션스리그 우승 이끈 마르티네스 前 포르투갈 감독, 미국 대표팀 감...",
+     "press": "news.tvchosun.com",
      "publishedAt": "2026-12-22T00:50:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791604"
-    },
-    {
-     "title": "이지혜, 딸 특혜 논란에 'SBS 연예대상' 특별 무대 취소…\"엄마로서 마음...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-22T00:39:00.000Z",
-     "link": "https://m.entertain.naver.com/article/119/0003169076"
+     "link": "https://m.sports.naver.com/wfootball/article/448/0000658918"
     }
    ]
   },
@@ -207,10 +239,10 @@
    "sources": [
     "google"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-21T23:37:00.000Z",
+   "press": 6,
+   "firstArticleAt": "2026-12-21T23:43:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -233,46 +265,38 @@
      "link": "https://n.news.naver.com/mnews/article/021/0002841679?sid=103"
     }
    ]
-  },
-  {
-   "keyword": "김민재",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 4,
-   "press": 5,
-   "firstArticleAt": "2026-12-22T00:35:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김민재, 안효섭·신세경·김설현 과 한솥밥…더프레젠트컴퍼니 합류",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-22T00:56:00.000Z",
-     "link": "https://m.entertain.naver.com/article/396/0000764368"
-    },
-    {
-     "title": "김민재 더프레젠트컴퍼니 전속계약",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-22T00:52:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001156157"
-    },
-    {
-     "title": "김민재, 더프레젠트컴퍼니와 전속계약…안효섭·신세경·김설현과 한솥...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-22T00:50:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001311858"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1123,
-  "matched": 464,
-  "avgLeadMin": 682,
+  "flagged": 1129,
+  "matched": 468,
+  "avgLeadMin": 676,
   "recent": [
+   {
+    "keyword": "미 의회 반도체 수출통제",
+    "hitKeyword": "미국 반도체 수출통제법 가결",
+    "hitAt": "2026-12-22T10:00:00+09:00",
+    "leadMin": 113
+   },
+   {
+    "keyword": "이지혜 딸 특혜 논란 무대 취소",
+    "hitKeyword": "이지혜 딸 무대 취소",
+    "hitAt": "2026-12-22T10:00:00+09:00",
+    "leadMin": 23
+   },
+   {
+    "keyword": "美 반도체 수출 강화",
+    "hitKeyword": "미국 반도체 수출통제법 가결",
+    "hitAt": "2026-12-22T10:00:00+09:00",
+    "leadMin": 13
+   },
+   {
+    "keyword": "이지혜 딸 합동무대 취소",
+    "hitKeyword": "이지혜 딸 무대 취소",
+    "hitAt": "2026-12-22T10:00:00+09:00",
+    "leadMin": 13
+   },
    {
     "keyword": "행정",
     "hitKeyword": "선장 성추행 정직 적법",
@@ -308,30 +332,6 @@
     "hitKeyword": "동지 팥죽 효능",
     "hitAt": "2026-12-22T09:30:00+09:00",
     "leadMin": 23
-   },
-   {
-    "keyword": "캄보디아 피의자 46명 송환",
-    "hitKeyword": "캄보디아 마약왕 송환",
-    "hitAt": "2026-12-22T09:30:00+09:00",
-    "leadMin": 3
-   },
-   {
-    "keyword": "리센느와 무대 취소",
-    "hitKeyword": "이지혜 합동 무대 취소",
-    "hitAt": "2026-12-22T09:00:00+09:00",
-    "leadMin": 53
-   },
-   {
-    "keyword": "이지혜, 딸 무대 포기",
-    "hitKeyword": "이지혜 합동 무대 취소",
-    "hitAt": "2026-12-22T09:00:00+09:00",
-    "leadMin": 33
-   },
-   {
-    "keyword": "이지혜, 딸 악플 논란 무대 취소",
-    "hitKeyword": "이지혜 합동 무대 취소",
-    "hitAt": "2026-12-22T09:00:00+09:00",
-    "leadMin": 13
    }
   ]
  }
