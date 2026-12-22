@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T00:27:07.050Z",
+ "builtAt": "2026-12-22T00:37:12.589Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,198 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 25,
+ "measured": 18,
  "candidates": [
-  {
-   "keyword": "에일리와 최시훈 이혼",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 98,
-   "recent20": 28,
-   "press": 54,
-   "firstArticleAt": "2026-12-21T23:14:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "에일리·최시훈, 2년여 만에 이혼…\"충분한 고민 끝에 결정\"",
-     "press": "dispatch.co.kr",
-     "publishedAt": "2026-12-22T00:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/433/0000133340"
-    },
-    {
-     "title": "[속보] 에일리-최시훈, 결혼 2년만 파경 \"협의 이혼절차 끝\"",
-     "press": "sportschosun.com",
-     "publishedAt": "2026-12-22T00:25:00.000Z",
-     "link": "https://m.entertain.naver.com/article/076/0004477166"
-    },
-    {
-     "title": "에일리·최시훈, 달달했던 신혼 일상 어디로…이혼→유튜브 ‘흔적 삭제...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-22T00:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001289215"
-    }
-   ]
-  },
-  {
-   "keyword": "캄보디아 피의자 46명 송환",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 56,
-   "recent20": 11,
-   "press": 41,
-   "firstArticleAt": "2026-12-21T23:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[포토타임] ‘제2의 박왕열’ 등 캄보디아서 46명 국내로…한 달간 7개국...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-22T00:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574321?sid=102"
-    },
-    {
-     "title": "초국가범죄 피의자 국내로 무더기 송환",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T00:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016513031?sid=102"
-    },
-    {
-     "title": "'캄보디아 마약왕' 등 초국가범죄 한국인 피의자 46명 국내 송환…역대...",
-     "press": "mediafine.co.kr",
-     "publishedAt": "2026-12-22T00:16:00.000Z",
-     "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97239"
-    }
-   ]
-  },
-  {
-   "keyword": "연세대 탄핵 규탄",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 40,
-   "recent20": 7,
-   "press": 34,
-   "firstArticleAt": "2026-12-21T22:59:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "겨울밤 달군 청춘들의 열기…연세·중앙·부산대 曺 대법원장 탄핵 규탄...",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-22T00:26:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003169070?sid=100"
-    },
-    {
-     "title": "대학가 학생총회 전국 확산...대법원장 탄핵 규탄 결의 잇따라",
-     "press": "kmaeil.com",
-     "publishedAt": "2026-12-22T00:24:00.000Z",
-     "link": "https://www.kmaeil.com/news/articleView.html?idxno=662987"
-    },
-    {
-     "title": "[전문] 신지원(조현), 대학가 탄핵 규탄에…“학생 여러분 존경·감사”",
-     "press": "mydaily.co.kr",
-     "publishedAt": "2026-12-22T00:24:00.000Z",
-     "link": "https://m.entertain.naver.com/article/117/0004135030"
-    }
-   ]
-  },
-  {
-   "keyword": "오픈ai",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 33,
-   "recent20": 18,
-   "press": 30,
-   "firstArticleAt": "2026-12-21T23:12:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "KB금융, 오픈AI 사이버 보안 특화 모델 도입…취약점 탐지·검증 강화",
-     "press": "digitaltoday.co.kr",
-     "publishedAt": "2026-12-22T00:26:00.000Z",
-     "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724401"
-    },
-    {
-     "title": "KB금융, 오픈AI와 그룹 AI 전환·보안 강화 협력 논의",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-22T00:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016513054?sid=101"
-    },
-    {
-     "title": "KB금융·오픈AI, 금융 AX 협력 확대…사이버보안 강화 속도",
-     "press": "megaeconomy.co.kr",
-     "publishedAt": "2026-12-22T00:24:00.000Z",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065572580741009"
-    }
-   ]
-  },
-  {
-   "keyword": "이란 쿠웨이트 미군기지 공격",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 31,
-   "recent20": 9,
-   "press": 28,
-   "firstArticleAt": "2026-12-21T23:11:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "이란, 쿠웨이트 미군기지 공격 주장···이란 혁명수비대 \"미국 영공 침...",
-     "press": "smartbizn.com",
-     "publishedAt": "2026-12-22T00:20:00.000Z",
-     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163120"
-    },
-    {
-     "title": "이란 \"미국이 영공 침범...미군 쿠웨이트 기지 공격\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T00:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450167?sid=104"
-    },
-    {
-     "title": "이란, 미군 주둔 쿠웨이트 기지 공격…\"미국이 영공 침범\"",
-     "press": "mbn.mk.co.kr",
-     "publishedAt": "2026-12-22T00:17:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/057/0001983711?sid=104"
-    }
-   ]
-  },
   {
    "keyword": "조희대 탄핵 반대 확산",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 6,
-   "press": 22,
+   "articles90": 27,
+   "recent20": 8,
+   "press": 27,
    "firstArticleAt": "2026-12-21T23:08:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "與 \"소통할 방법 찾겠다\"더니 윤준병 \"조희대 비판 않는 대학생들 이해...",
-     "press": "weekly.chosun.com",
-     "publishedAt": "2026-12-22T00:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/053/0000064046?sid=100"
+     "title": "인하대 ‘曺탄핵 규탄’ 학생 총투표 연서명…“1525명 참여, 조만간 요...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-22T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002740142?sid=102"
     },
     {
-     "title": "대학가 학생총회 전국 확산...대법원장 탄핵 규탄 결의 잇따라",
-     "press": "kmaeil.com",
-     "publishedAt": "2026-12-22T00:24:00.000Z",
-     "link": "https://www.kmaeil.com/news/articleView.html?idxno=662987"
+     "title": "대학가에 번진 ‘조희대 탄핵 규탄’…연세·부산대 등 학생총회 잇단 ...",
+     "press": "g-enews.com",
+     "publishedAt": "2026-12-22T00:34:00.000Z",
+     "link": "https://www.g-enews.com/view.php?ud=2026122209291032620ae620e86_1"
     },
     {
-     "title": "與윤준병 “민주당 비판하며 조희대 비판 안하는 대학생 이해 안 돼”",
-     "press": "chosun.com",
-     "publishedAt": "2026-12-22T00:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/023/0004016843?sid=100"
+     "title": "중앙대 학생총회 89.9% 찬성으로 대법원장 탄핵 규탄 가결 [사진잇슈]",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-22T00:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972873?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "데스틴파워",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 16,
+   "recent20": 8,
+   "press": 14,
+   "firstArticleAt": "2026-12-21T23:25:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "데스틴파워 코스닥시장 상장기념식",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-22T00:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009358258?sid=101"
+    },
+    {
+     "title": "[H-스톡]데스틴파워, 코스닥 상장 첫날 공모가 대비 171% 급등",
+     "press": "finomy.com",
+     "publishedAt": "2026-12-22T00:28:00.000Z",
+     "link": "http://www.finomy.com/news/articleView.html?idxno=270669"
+    },
+    {
+     "title": "'AI 전력 수혜주' 데스틴파워, 코스닥 입성 첫날 150% 넘게 급등",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T00:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014398436?sid=101"
     }
    ]
   },
@@ -208,13 +80,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 15,
-   "recent20": 4,
-   "press": 15,
-   "firstArticleAt": "2026-12-21T22:59:00.000Z",
+   "articles90": 14,
+   "recent20": 1,
+   "press": 14,
+   "firstArticleAt": "2026-12-21T23:12:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프, 수입 무연탄에 100% 관세 부과…한국은 15% 상한 적용",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-22T00:33:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009358272?sid=104"
+    },
     {
      "title": "트럼프, 무연탄 수입품에 100% 관세 부과…한국 15% 상한 유지",
      "press": "mt.co.kr",
@@ -226,172 +104,166 @@
      "press": "fnnews.com",
      "publishedAt": "2026-12-22T00:14:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/014/0005622769?sid=104"
-    },
-    {
-     "title": "트럼프, 수입 무연탄에 100% 관세…한국은 15% 상한",
-     "press": "kbmaeil.com",
-     "publishedAt": "2026-12-22T00:10:00.000Z",
-     "link": "https://www.kbmaeil.com/article/20261222500059"
     }
    ]
   },
   {
-   "keyword": "동지 팥죽",
+   "keyword": "이지혜 딸 특혜 논란 무대 취소",
    "sources": [
-    "daum"
+    "nate"
    ],
    "articles90": 11,
    "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-21T22:58:00.000Z",
+   "press": 10,
+   "firstArticleAt": "2026-12-21T23:09:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[천지시향] 동지바람",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-22T00:24:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459471"
+     "title": "'연예인 자녀 특혜' 논란 이지혜 딸, 연예대상 무대 결국 취소",
+     "press": "kado.net",
+     "publishedAt": "2026-12-22T00:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/654/0000218472?sid=103"
     },
     {
-     "title": "오늘(22일) 동짓날, 팥죽 먹는 이유는?... 효능부터 레시피까지",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-22T00:00:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1200924"
+     "title": "\"8살 딸, 악플 노출 안돼\"...이지혜, 리센느와 합동 무대 취소",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-22T00:14:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005622766?sid=103"
     },
     {
-     "title": "동지 팥죽 레시피 만들기, 먹는 시간은",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-21T23:54:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1184824"
+     "title": "'아이돌 지망' 이지혜 딸, 특혜 논란...연예대상 무대 결국 '취소'",
+     "press": "wowtv.co.kr",
+     "publishedAt": "2026-12-21T23:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/215/0001277051?sid=102"
     }
    ]
   },
   {
-   "keyword": "김정은 핵무력 강화 유지",
+   "keyword": "랜스 헨릭슨",
+   "sources": [
+    "google"
+   ],
+   "articles90": 9,
+   "recent20": 2,
+   "press": 9,
+   "firstArticleAt": "2026-12-21T23:09:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'에이리언2·터미네이터' 랜스 제임스 헨릭슨 별세...향년 86세",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-22T00:28:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62464"
+    },
+    {
+     "title": "‘에이리언’부터 ‘터미네이터’까지 200여편 출연… 랜스 헨릭슨 86세...",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-22T00:26:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001213198?sid=104"
+    },
+    {
+     "title": "‘에이리언’ ‘터미네이터’ 배우 랜스 헨릭슨 별세…향년 86세",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-22T00:15:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002841679?sid=103"
+    }
+   ]
+  },
+  {
+   "keyword": "민생침해 불법행위 공동대응 MOU",
    "sources": [
     "signal.bz"
    ],
    "articles90": 7,
    "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-21T23:07:00.000Z",
+   "firstArticleAt": "2026-12-21T23:45:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "김정은 \"핵태세 강화 추가조치...'적대세력' 현상 변경 시도 대응\"",
-     "press": "joongangenews.com",
-     "publishedAt": "2026-12-22T00:24:00.000Z",
-     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572736"
+     "title": "민생침해 불법행위 대응 관련 경제·금융분야 4개 기관 간 업무협약",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T00:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014398464?sid=101"
     },
     {
-     "title": "北, 연말 전원회의서 핵무력 강화 재확인… 대남·대미 메시지는 공개 ...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-22T00:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001213193?sid=101"
+     "title": "경제ㆍ금융분야 4개 기관 민생침해 불법대응 MOU체결",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-22T00:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016513101?sid=101"
     },
     {
-     "title": "\"핵무력 강화노선 불변\"…김정은, 핵태세 추가 조치 강조",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-21T23:56:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097861"
+     "title": "불법사금융 적발부터 세금 추징까지…4개 기관 공동대응",
+     "press": "dnews.co.kr",
+     "publishedAt": "2026-12-22T00:00:00.000Z",
+     "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612220837051250318"
     }
    ]
   },
   {
-   "keyword": "자산",
+   "keyword": "연세대 규탄안 가결",
    "sources": [
-    "google"
+    "daum"
    ],
-   "articles90": 4,
+   "articles90": 5,
    "recent20": 3,
-   "press": 4,
-   "firstArticleAt": "2026-12-22T00:02:00.000Z",
+   "press": 5,
+   "firstArticleAt": "2026-12-21T23:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "삼성자산운용, KODEX 코스닥150커버드콜액티브 상장",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-22T00:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003499413?sid=101"
+     "title": "중앙대 학생총회 89.9% 찬성으로 대법원장 탄핵 규탄 가결 [사진잇슈]",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-22T00:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/469/0000972873?sid=102"
     },
     {
-     "title": "미래에셋자산운용, AI 메모리 성장 수혜 다각화..5개국 제조사 담은 ETF...",
-     "press": "kpenews.com",
-     "publishedAt": "2026-12-22T00:18:00.000Z",
-     "link": "https://kpenews.com/View.aspx?No=4369145"
+     "title": "연세대도 '탄핵 규탄' 채택‥내일 총궐기 \"국회로\"",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-22T00:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543642?sid=102"
     },
     {
-     "title": "KB자산운용, ‘RISE 코리아AI데이터센터TOP10’ ETF 출시",
-     "press": "sedaily.com",
-     "publishedAt": "2026-12-22T00:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/011/0004695299?sid=101"
+     "title": "겨울 칼바람 뚫고 모인 부산대생 3861명…曺탄핵소추 규탄안 가결",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-22T00:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004222665?sid=102"
     }
    ]
   },
   {
-   "keyword": "노동당 전원회의 확대회의",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-21T22:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "北, 연말 전원회의서 핵무력 강화 재확인… 대남·대미 메시지는 공개 ...",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-22T00:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001213193?sid=101"
-    },
-    {
-     "title": "北 노동당 전원회의 종료…김정은 \"국가 핵태세 강화\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-21T23:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000938655?sid=100"
-    },
-    {
-     "title": "北 전원회의 마무리…김정은 \"핵무력 강화 노선 견지\"",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-21T23:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000564079?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "투수",
+   "keyword": "김민재",
    "sources": [
     "google"
    ],
    "articles90": 3,
-   "recent20": 3,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-22T00:10:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-21T23:10:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "\"프랑스산 믿었다가 낭패\"…르노, 배터리 공백 메우려 LG엔솔 '구원투수...",
-     "press": "theguru.co.kr",
-     "publishedAt": "2026-12-22T00:24:00.000Z",
-     "link": "https://www.theguru.co.kr/news/article.html?no=111340"
+     "title": "김민재, 더프레젠트컴퍼니 전속계약… \"섬세함과 단단함 갖춘 배우\"",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-22T00:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/445/0000500044"
     },
     {
-     "title": "우승 그다음을 준비하는 삼성…임창용 옛 동료 영입해 투수 유망주에 일...",
-     "press": "osen.co.kr",
-     "publishedAt": "2026-12-22T00:11:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/109/0005655989"
+     "title": "[공식] 김민재, 안효섭·신세경과 한솥밥…더프레젠트컴퍼니와 전속계약",
+     "press": "sports.donga.com",
+     "publishedAt": "2026-12-22T00:35:00.000Z",
+     "link": "https://m.entertain.naver.com/article/382/0001311851"
     },
     {
-     "title": "경영은 냉철하게 게임은 뜨겁게...엔씨 '구원투수' 박병무의 화려한 퇴...",
-     "press": "ftoday.co.kr",
-     "publishedAt": "2026-12-22T00:10:00.000Z",
-     "link": "http://www.ftoday.co.kr/news/articleView.html?idxno=372550"
+     "title": "김민재, 분데스리가 전반기 평점 최상위권! 238명 중 11위… 태극전사들...",
+     "press": "footballist.co.kr",
+     "publishedAt": "2026-12-21T23:10:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/436/0000116007"
     }
    ]
   }
@@ -399,9 +271,51 @@
  "hitRate": {
   "days": 7,
   "flagged": 1118,
-  "matched": 461,
-  "avgLeadMin": 697,
+  "matched": 464,
+  "avgLeadMin": 682,
   "recent": [
+   {
+    "keyword": "행정",
+    "hitKeyword": "선장 성추행 정직 적법",
+    "hitAt": "2026-12-22T09:30:00+09:00",
+    "leadMin": 1272
+   },
+   {
+    "keyword": "캄보디아 마약왕 송환",
+    "hitKeyword": "캄보디아 마약왕 송환",
+    "hitAt": "2026-12-22T09:30:00+09:00",
+    "leadMin": 53
+   },
+   {
+    "keyword": "에일리와 최시훈 이혼",
+    "hitKeyword": "에일리 최시훈 이혼",
+    "hitAt": "2026-12-22T09:30:00+09:00",
+    "leadMin": 43
+   },
+   {
+    "keyword": "캄보디아 146명 송환",
+    "hitKeyword": "캄보디아 마약왕 송환",
+    "hitAt": "2026-12-22T09:30:00+09:00",
+    "leadMin": 23
+   },
+   {
+    "keyword": "이란 쿠웨이트 미군기지 공격",
+    "hitKeyword": "이란 미군기지 공격",
+    "hitAt": "2026-12-22T09:30:00+09:00",
+    "leadMin": 23
+   },
+   {
+    "keyword": "동지 팥죽",
+    "hitKeyword": "동지 팥죽 효능",
+    "hitAt": "2026-12-22T09:30:00+09:00",
+    "leadMin": 23
+   },
+   {
+    "keyword": "캄보디아 피의자 46명 송환",
+    "hitKeyword": "캄보디아 마약왕 송환",
+    "hitAt": "2026-12-22T09:30:00+09:00",
+    "leadMin": 3
+   },
    {
     "keyword": "리센느와 무대 취소",
     "hitKeyword": "이지혜 합동 무대 취소",
@@ -419,48 +333,6 @@
     "hitKeyword": "이지혜 합동 무대 취소",
     "hitAt": "2026-12-22T09:00:00+09:00",
     "leadMin": 13
-   },
-   {
-    "keyword": "마르티네스 감독 미국 선임",
-    "hitKeyword": "마르티네스 미국 감독 선임",
-    "hitAt": "2026-12-22T09:00:00+09:00",
-    "leadMin": 13
-   },
-   {
-    "keyword": "스페이스X 더블 캐치 재도전",
-    "hitKeyword": "머스크 스페이스X 주식 기부",
-    "hitAt": "2026-12-22T08:30:00+09:00",
-    "leadMin": 3890
-   },
-   {
-    "keyword": "동지 팥죽",
-    "hitKeyword": "동지 팥죽 효능",
-    "hitAt": "2026-12-22T08:30:00+09:00",
-    "leadMin": 54
-   },
-   {
-    "keyword": "챤미나 이혼 협의",
-    "hitKeyword": "챤미나 이혼 협의 폭로",
-    "hitAt": "2026-12-22T08:30:00+09:00",
-    "leadMin": 54
-   },
-   {
-    "keyword": "머스크 스페이스X, 美 어린이 주식 기부",
-    "hitKeyword": "머스크 스페이스X 주식 기부",
-    "hitAt": "2026-12-22T08:30:00+09:00",
-    "leadMin": 3
-   },
-   {
-    "keyword": "허경환 결혼·임신 발표",
-    "hitKeyword": "허경환 결혼 임신 발표",
-    "hitAt": "2026-12-22T08:00:00+09:00",
-    "leadMin": 114
-   },
-   {
-    "keyword": "허경환 결혼·2세 소식",
-    "hitKeyword": "허경환 결혼 임신 발표",
-    "hitAt": "2026-12-22T08:00:00+09:00",
-    "leadMin": 94
    }
   ]
  }
