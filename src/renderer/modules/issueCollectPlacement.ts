@@ -68,14 +68,27 @@ export function issueCollectMissingRequired(coverage: any, getImages: (heading: 
   }).length;
 }
 
+type IssueCollectSource = { sourceUrl?: string; caption?: string; detail?: string };
+
+function issueCollectEligibleReserve(candidate: any, source: IssueCollectSource, requireScore: boolean): boolean {
+  const score = candidate.relevanceScore;
+  if (score === undefined ? requireScore : !(Number.isFinite(score) && score >= 70 && score <= 100)) return false;
+  if (!candidate.creditedFallback) return true;
+  return typeof source.caption === 'string' && !!source.caption.trim()
+    && typeof source.sourceUrl === 'string' && /^https?:\/\//i.test(source.sourceUrl);
+}
+
 /** Download first; a failed remote URL must never replace a usable image in the manager. */
 export async function issueCollectSaveSlotImages(options: {
   selectedUrls: readonly string[]; candidates: readonly any[];
-  download: (url: string) => Promise<any>; sources?: Record<string, { sourceUrl?: string; caption?: string; detail?: string }>;
+  download: (url: string) => Promise<any>; sources?: Record<string, IssueCollectSource>;
+  requireScoredFallback?: boolean; isFallbackUsed?: (url: string) => boolean;
   blockedFallbackUrls?: readonly string[]; reserveCap: number;
 }): Promise<{ images: IssueCollectSavedPhoto[]; savedToDisk: number; failedDownloads: number; replacements: number; missing: number }> {
   const selected = [...new Set(options.selectedUrls.filter(url => typeof url === 'string' && url.trim()))];
   const candidates = options.candidates.filter(candidate => typeof candidate?.url === 'string' && candidate.url.trim());
+  const sourceFor = (url: string, candidate: any): IssueCollectSource =>
+    ({ ...issueCollectCandidateSource(candidate), ...options.sources?.[url] });
   const saved = new Map<string, IssueCollectSavedPhoto | null>();
   let failedDownloads = 0;
   const save = async (url: string): Promise<IssueCollectSavedPhoto | null> => {
@@ -85,7 +98,7 @@ export async function issueCollectSaveSlotImages(options: {
       const result = await options.download(url);
       if (result?.success && typeof result.filePath === 'string' && result.filePath.trim()) {
         const candidate = candidates.find(item => item.url === url);
-        const source: { sourceUrl?: string; caption?: string; detail?: string } = options.sources?.[url] || issueCollectCandidateSource(candidate);
+        const source = sourceFor(url, candidate);
         photo = { url, filePath: result.filePath.trim(),
           ...(typeof result.previewDataUrl === 'string' ? { previewDataUrl: result.previewDataUrl } : {}),
           ...(typeof source.sourceUrl === 'string' ? { sourceUrl: source.sourceUrl } : {}),
@@ -100,18 +113,29 @@ export async function issueCollectSaveSlotImages(options: {
   };
   for (const url of selected) await save(url);
   const blocked = new Set([...selected, ...(options.blockedFallbackUrls || [])]);
-  const alternatives = [...new Set(candidates.slice(0, options.reserveCap).map(candidate => candidate.url))].filter(url => !blocked.has(url));
+  // Use the same first verdict per URL for eligibility and saved metadata. A duplicate
+  // or another slot's photo must not consume a retry or a place in the reserve library.
+  const alternatives = candidates.filter(candidate => {
+    const url = candidate.url;
+    if (blocked.has(url) || options.isFallbackUsed?.(url)) return false;
+    blocked.add(url);
+    return issueCollectEligibleReserve(candidate, sourceFor(url, candidate), options.requireScoredFallback === true);
+  }).slice(0, options.reserveCap).map(candidate => candidate.url);
   const images: IssueCollectSavedPhoto[] = []; let replacements = 0;
   for (const url of selected) {
     let photo = saved.get(url) || null;
     while (!photo && alternatives.length > 0) {
-      photo = await save(alternatives.shift()!);
+      const next = alternatives.shift()!;
+      if (options.isFallbackUsed?.(next)) continue;
+      const replacement = await save(next);
+      if (options.isFallbackUsed?.(next)) continue;
+      photo = replacement;
       if (photo) replacements++;
     }
     if (photo) images.push(photo);
   }
   // Keep the existing replacement library, but do not automatically place extra reserve photos.
-  for (const candidate of candidates.slice(0, options.reserveCap)) await save(candidate.url);
+  for (const url of alternatives) if (!options.isFallbackUsed?.(url)) await save(url);
   return { images, savedToDisk: [...saved.values()].filter(Boolean).length, failedDownloads, replacements, missing: selected.length - images.length };
 }
 

@@ -82,8 +82,18 @@ export function createDailyCollectDeps(context: {
       if (paidRetry && visionRoute?.vendor !== 'claude') throw new Error('Claude API 키를 확인한 뒤 다시 수집해 주세요.');
       if (paidRetry) context.log?.('Claude API로 검색어를 선정하고 사진을 검사합니다. 사용량에 따라 요금이 청구됩니다.');
       if (context.photoCheckMode === 'caption') context.log?.('🆓 무료 판정(사진 설명 글 기준)으로 진행합니다 — 워터마크·구도는 확인하지 못해 정확도가 낮습니다.');
-      return collectIssueImages(payload, { planCaller, planEngineLabel, visionRoute, log: context.log, ...(context.scope ? { scope: context.scope } : {}),
-        youtubeSceneCapture: config.youtubeSceneCapture !== false, instagramPhotoCapture: config.instagramPhotoCapture !== false, signal: context.signal });
+      const options = { planCaller, planEngineLabel, visionRoute, log: context.log, ...(context.scope ? { scope: context.scope } : {}),
+        youtubeSceneCapture: config.youtubeSceneCapture !== false, instagramPhotoCapture: config.instagramPhotoCapture !== false, signal: context.signal };
+      // Unattended subscriptions use the same checked section repairs. Keep a caller's
+      // explicit source restriction and do not opt a paid or caption pass into extra calls.
+      if (!visionRoute?.free || paidRetry || context.scope || !payload.headings.some(h => h.body?.trim())) {
+        return collectIssueImages(payload, options);
+      }
+      const { collectWithAutoWiden } = await import('./issueCollectWiden.js');
+      const { runPlanStage } = await import('../../crawler/issueHarness/planStage.js');
+      const { createPhashRegistry } = await import('../../crawler/issueHarness/funnel.js');
+      return collectWithAutoWiden(payload, { ...options, pursueSectionPhotos: true },
+        { collect: collectIssueImages, plan: runPlanStage, newRegistry: createPhashRegistry });
     },
     async fetch(candidate) {
       const { fetchAndValidateCandidate } = await import('../../crawler/issueHarness/candidateFetcher.js');

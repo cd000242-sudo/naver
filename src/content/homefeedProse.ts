@@ -156,12 +156,37 @@ function albumVocalCut(title:string, text:string, introduction?:string):OpeningC
   return {old:vocal[0].trimEnd(),replacement:vocal[1]+vocal[2]};
 }
 
+// Keep the actual contrast, including who made it. Drop a generic preview only
+// when a later section explicitly compares the two cases on the same dimension.
+function comparisonPreview(lines:string[], sections:NonNullable<Prose['headings']>, conclusion?:string):OpeningCut[] {
+  const old=lines.at(-1) || '';
+  const preview=/^두 ([가-힣]{2,8})[이가] 이뤄진 방식에도 차이가 있습니다\.$/.exec(old);
+  if (!preview || !lines.slice(0,-1).some(s=>s.includes(preview[1]))) return [];
+  const details=sections.slice(1).map(h=>h.content || h.body || '').concat(conclusion || '');
+  const lead=lines.slice(0,-1).join(' ');
+  const comparison=details.some(section=>section.split(/\r?\n\s*\r?\n/).some(paragraph=>{
+    if (!paragraph.includes('두 사례를 비교') || /어렵|어려|못하|못했|않|불가능|이르다|유보|보류|단정/.test(paragraph)) return false;
+    if (paragraph.includes(preview[1]+' 방식')) return true;
+    // A paraphrase of "how" must explain the contrast and name the same two parties.
+    if (!/비교할 때[^.!?\n]{1,100}어떻게/.test(paragraph) || !paragraph.includes('때문')) return false;
+    const common=new Set((lead.match(/[가-힣]{3,}/g) ?? []).map(token=>token.replace(/[이가을를은는의]$/,''))
+      .filter(token=>token.length>=3 && token!==preview[1] && paragraph.includes(token)));
+    return common.size>=2;
+  }));
+  return comparison ? [{old}] : [];
+}
+
+function attributedQuote(text:string):OpeningCut | undefined {
+  const pair=/^((?:[가-힣 ,.]{1,120}[다요죠]\. )?한 [가-힣]{2,10}[은는]) 이렇게 (말했(?:습니다|어요|다)\.)\r?\n\r?\n("[^"\r\n]{1,240}"|“[^“”\r\n]{1,240}”)(?=\r?\n|$)/.exec(text);
+  if (pair) return {old:pair[0],replacement:pair[1]+' '+pair[3]+'라고 '+pair[2]};
+}
+
 function openingCuts(draft:Prose): OpeningCut[] {
   const sections=draft.headings ?? [];
   const cuts = sections.flatMap<OpeningCut>(h=>{
     const old=h.content || h.body;
     if (!old || !h.title || old.length>12000 || h.title.length<10) return [];
-    const trimmed = repeatedModifier(h.title, old) ?? albumVocalCut(h.title, old, draft.introduction);
+    const trimmed = attributedQuote(old) ?? repeatedModifier(h.title, old) ?? albumVocalCut(h.title, old, draft.introduction);
     if (trimmed) return [trimmed];
     const opening=/^([가-힣 ]{10,90}[다요죠]\.)\s+(\S[\s\S]*)$/.exec(old);
     if (!opening || key(opening[1])!==key(h.title.replace(/\.$/,'')+'.')) return [];
@@ -172,6 +197,8 @@ function openingCuts(draft:Prose): OpeningCut[] {
   if (!intro || intro.length>1600 || !first?.title) return cuts;
   const lines=intro.trim().split(/(?<=[다요죠]\.)\s+/);
   if (lines.length<2 || lines.length>5) return cuts;
+  const preview=comparisonPreview(lines,sections,draft.conclusion);
+  if (preview.length) return [...cuts,...preview];
   const credits=albumCreditCuts(lines,first.title,first.content || first.body || '');
   if (credits.length) return [...cuts,...credits];
   const bridge=lines.at(-1) || '';
@@ -186,7 +213,8 @@ function syncOpeningCuts<T extends Prose>(draft:T):T {
   const cuts=openingCuts(draft);
   if (!cuts.length) return draft;
   const applyCut = (value:string, {old, replacement}:OpeningCut):string => {
-    const [prefix,tail,...duplicates]=value.split(old);
+    const target=value.includes('<p>') ? old.replace(/\r?\n\r?\n/g,'</p><p>') : old;
+    const [prefix,tail,...duplicates]=value.split(target);
     if (tail===undefined || duplicates.length) return value;
     if (replacement) {
       if (prefix && !/(?:\n|<p>)$/.test(prefix)) return value;

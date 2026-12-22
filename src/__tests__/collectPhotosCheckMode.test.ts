@@ -124,3 +124,20 @@ describe('main.ts automation:generateImages — 소스 확인', () => {
     expect(visionAt).toBeLessThan(catchPart.indexOf('isMappableImageTransportError('));
   });
 });
+
+it('uses the same section pursuit for subscription-based unattended article photos without changing paid or scoped routes',async()=>{
+  const payload={title:'스타 연예',mainKeyword:'아이유',headings:[{title:'앨범',body:'정규앨범 공개'}]};
+  const wide=vi.fn(async()=>({images:{},candidates:{}}));
+  vi.doMock('../main/services/issueCollectWiden.js',()=>({collectWithAutoWiden:wide}));
+  try {
+    mocks.routes.mockReset().mockReturnValue({visionRoute:{vendor:'agent-codex',free:true}});
+    mocks.harness.mockReset().mockResolvedValue({images:{},candidates:{}});
+    await createDailyCollectDeps({title:'스타 연예'}).collect(payload);
+    expect(wide).toHaveBeenCalledWith(payload,expect.objectContaining({pursueSectionPhotos:true}),expect.anything());
+    await createDailyCollectDeps({title:'스타 연예',scope:{allowedSources:['naver']}}).collect(payload);
+    expect(wide).toHaveBeenCalledOnce();
+    expect(mocks.harness).toHaveBeenCalledOnce();
+  } finally {
+    vi.doUnmock('../main/services/issueCollectWiden.js');
+  }
+});

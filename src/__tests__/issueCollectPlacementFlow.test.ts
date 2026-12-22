@@ -74,6 +74,39 @@ async function run(opts?: { onlyEmptyHeadings?: boolean; isCurrentDraft?: () => 
 const summaryOf = () => logs.find((line) => line.includes('수집 완료')) ?? '';
 
 describe('이슈 수집 — 칸에 이미 이미지가 있을 때의 배치', () => {
+  it('저장 실패 시 기존·예약 사진과 저점 후보를 건너뛰고 같은 소제목의 검수 사진만 넣는다', async () => {
+    const old = {heading:'A', url:photo('old'), filePath:'old.jpg'};
+    const manager = fakeImageManager({A:[old]}); install(manager);
+    g.getCurrentImageHeadings = () => ['A','B','C'].map(title => ({title}));
+    const collect = vi.fn(async () => ({
+      success:true, stats:{visionUsed:true}, images:{B:[photo('broken')], C:[photo('future')]},
+      candidates:{B:[
+        {url:photo('old'),relevanceScore:94}, {url:photo('future'),relevanceScore:93},
+        {url:photo('unscored')}, {url:photo('weak'),relevanceScore:55},
+        {url:photo('strong'),relevanceScore:87, pageUrl:'https://publisher.example/story',credit:'방송국'},
+      ]},
+    }));
+    g.window.api.collectIssueImages = collect;
+    const save = g.window.api.downloadAndSaveImage;
+    g.window.api.downloadAndSaveImage = async (url:string) => url === photo('broken') ? {success:false} : save(url);
+    expect(await run({onlyEmptyHeadings:true})).toBe(2);
+    expect(collect).toHaveBeenCalledOnce();
+    expect(manager.getImages('A')).toEqual([old]);
+    expect(manager.getImages('B')[0]).toMatchObject({url:photo('strong'),caption:'방송국'});
+    expect(manager.getImages('C')[0].url).toBe(photo('future'));
+    expect(manager.replaceImages).not.toHaveBeenCalled();
+    expect(g.window.generatedImages).toEqual(manager.getAllImages());
+  });
+  it('수집 취소 후에는 선택된 사진만 보존하고 예비 사진을 추가로 내려받지 않는다', async () => {
+    const manager = fakeImageManager({}); install(manager);
+    g.getCurrentImageHeadings = () => [{title:'A'}];
+    g.window.api.collectIssueImages = async () => ({success:true, cancelled:true, stats:{visionUsed:true},
+      images:{A:[photo('selected')]}, candidates:{A:[{url:photo('reserve'),relevanceScore:90}]}});
+    const download = vi.fn(g.window.api.downloadAndSaveImage); g.window.api.downloadAndSaveImage = download;
+    expect(await run()).toBe(1);
+    expect(download).toHaveBeenCalledOnce();
+    expect(manager.getImages('A')[0].url).toBe(photo('selected'));
+  });
   it('자동 배치 뒤 비어 있는 칸을 진행 창에 표시한다', async () => {
     install(fakeImageManager({}));
     const complete = vi.fn();

@@ -205,7 +205,6 @@ export async function runIssueEndgameCollect(
     let savedToDisk = 0; let saveFailures = 0; let missingImages = 0;
     const placedForUI: any[] = [];
     try { progressModal?.update?.(96, '💾 수집 이미지를 디스크에 저장하고 배치하는 중...'); } catch { /* ignore */ }
-
     for (const heading of headingTitles) {
         // The user can minimize collection, change drafts or add a photo while
         // the IPC request or any of the slot's downloads are in flight.
@@ -214,7 +213,9 @@ export async function runIssueEndgameCollect(
         const placedUrls = Array.isArray(imageMap[heading]) ? imageMap[heading] : [];
         const candidates = Array.isArray(candidateMap[heading]) ? candidateMap[heading] : [];
         const saved = await issueCollectSaveSlotImages({ selectedUrls: placedUrls, candidates, sources: result.sources,
-            reserveCap: ISSUE_DISK_SAVE_CAP_PER_HEADING,
+            reserveCap: result.cancelled ? 0 : ISSUE_DISK_SAVE_CAP_PER_HEADING,
+            requireScoredFallback: stats.visionUsed === true,
+            isFallbackUsed: url => ImageManager?.getAllImages?.()?.some((image: any) => image?.url === url),
             blockedFallbackUrls: [...Object.entries(imageMap).filter(([key]) => key !== heading).flatMap(([, urls]) => Array.isArray(urls) ? urls : []), ...placedForUI.map(image => image.url)],
             download: async (url) => {
                 if (draftChanged() || filled()) return undefined;

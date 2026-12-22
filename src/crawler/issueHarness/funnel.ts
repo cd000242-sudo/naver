@@ -9,6 +9,7 @@ import {
   hammingDistance, sharesPanel, type PanelPrint,
   type FetchedCandidate,
 } from './candidateFetcher.js';
+import { belowSectionMinimum } from './sectionPhotoQuality.js';
 import { runVisionGate, VISION_BATCH_SIZE, type VisionGateBudget, type VisionSubjectContext } from './visionGate.js';
 import { prioritizeEpisodePhotos, reserveArticleBodyCandidates } from './candidateAdmission.js';
 import { orderResearchScenes } from './researchPhotos.js';
@@ -141,6 +142,7 @@ export function rankDistinctCandidates(items: FetchedCandidate[], preferRecent =
 import { filterByCaptionEvidence, judgeCaptionRelevance } from './captionRelevanceGate.js';
 
 export interface FunnelOptions {
+  keepDownloadBackups?: boolean;
   tooSmall?: ReadonlySet<string>;
   loadPhoto?: typeof fetchAndValidateCandidate;
   signal?: AbortSignal;
@@ -169,6 +171,7 @@ export interface FunnelOptions {
 }
 
 export interface FunnelResult {
+  weakSectionPhotos?: number;
   clean: FetchedCandidate[];
   fetched: number;
   duplicates: number;
@@ -257,21 +260,27 @@ export async function refineHeadingCandidates(
   if (options.signal?.aborted) {
     return { clean: [], fetched, duplicates, visionUsed: false, watermarkRejected, attemptedUrls };
   }
+  let weakSectionPhotos = 0;
   let clean: FetchedCandidate[];
   let visionUsed = false;
   if (options.visionRoute) {
     visionUsed = true;
-    clean = await runVisionGate(
+    const saveOverlay = overlayOnlyCollector(options.creditedFallbackSink, options.subjectContext.heading);
+    const judged = await runVisionGate(
       validated,
       options.visionRoute,
       options.visionBudget,
       options.subjectContext,
       cleanTarget,
       options.visionInspectionCeiling,
-      overlayOnlyCollector(options.creditedFallbackSink, options.subjectContext.heading),
+      saveOverlay && (item => {
+        if (!belowSectionMinimum(options.subjectContext, item)) saveOverlay(item);
+      }),
       options.inspectedSceneUrls,
       options.signal,
     );
+    clean = judged.filter(item => !belowSectionMinimum(options.subjectContext, item));
+    weakSectionPhotos = judged.length - clean.length;
   } else {
     /*
      * [2026-09-12 사장님 지적] "굳이 API 로 비용 들여가면서 할 필요 없이 성능을 끌어낼 수
@@ -312,7 +321,8 @@ export async function refineHeadingCandidates(
     );
   }
 
-  return { clean: rankDistinctCandidates(clean, prefersRecentSources(options.subjectContext.headingBody), options.subjectContext.requiredRoles, options.phashRegistry).slice(0, cleanTarget), fetched, duplicates, visionUsed, watermarkRejected, attemptedUrls };
+  const keep = cleanTarget + (options.keepDownloadBackups && options.visionRoute ? 3 : 0);
+  return { weakSectionPhotos, clean: rankDistinctCandidates(clean, prefersRecentSources(options.subjectContext.headingBody), options.subjectContext.requiredRoles, options.phashRegistry).slice(0, keep), fetched, duplicates, visionUsed, watermarkRejected, attemptedUrls };
 }
 
 /** The tier steps whose adapter the scope allows (all steps when there is no allow-list). */

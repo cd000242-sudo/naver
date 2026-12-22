@@ -36,10 +36,6 @@ import type {
 
 const LOG = '[IssueHarness]';
 
-/** Pool sizes that decide whether the next (more expensive) tier runs. */
-const POOL_SKIP_TIER2 = 40;
-const POOL_SKIP_TIER3 = 15;
-
 /*
  * [2026-12-02 live measurement] Sources taken out of the lists below (their adapter files stay):
  *   google  - every search ends on google.com/sorry (HTTP 429, reCAPTCHA "unusual traffic"): 0 pictures, 4-11s lost per call.
@@ -127,6 +123,9 @@ async function collectCleanForHeading(
       watermarkRejected += refined.watermarkRejected;
       visionUsed = visionUsed || refined.visionUsed;
       clean = rankDistinctCandidates([...clean, ...refined.clean], preferRecent, requiredRoles, funnelOptions.phashRegistry);
+      // Don't pay for another source just to replace a weak optional extra.
+      if (refined.weakSectionPhotos && clean.length > 0 && clean.length + refined.weakSectionPhotos >= target
+        && missingRequiredRoles(clean, requiredRoles).length === 0) break;
       console.log(`${LOG} "${qs.heading}" ${tier.label} 결과: 클린 누적 ${clean.length}/${target}`);
     }
     if (clean.length >= target && missingRequiredRoles(clean, requiredRoles).length === 0) break;
@@ -248,7 +247,7 @@ export async function collectIssueImages(
         visionRoute: options.visionRoute,
         visionBudget, creditedFallbackSink: options.creditedFallbackSink,
         visionInspectionCeiling: headingInspectionCeiling, scenePhotos: options.scenePhotos, inspectedSceneUrls: options.inspectedSceneUrls,
-        phashRegistry, loadPhoto, tooSmall,
+        phashRegistry, loadPhoto, tooSmall, keepDownloadBackups: options.pursueSectionPhotos,
         attemptedUrls,
         sceneTerms: [qs.eventQuery, qs.fandomQuery, plan.programName],
         // 관련성 판정 기준 — 사건 맥락까지 넘겨 "소제목 문구"가 아니라 "무슨 사건인지"로

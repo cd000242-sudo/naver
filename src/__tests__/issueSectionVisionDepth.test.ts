@@ -55,3 +55,18 @@ it('does not treat a missing scene label as a reason to stop looking', async()=>
   expect(result.some(item=>item.evidenceLevel==='direct')).toBe(true);
   expect(judge).toHaveBeenCalledTimes(2);
 });
+
+it('checks the remaining shortlist for a low score even without an explicit scene hint',async()=>{
+  judge.mockResolvedValueOnce(answer(50,'context')).mockResolvedValueOnce(answer(86,'direct'));
+  const results=await runVisionGate(photos,route,createVisionBudget(),{...ctx,sceneNeed:undefined},1);
+  expect(judge.mock.calls.map(call=>call[0].length)).toEqual([8,4]);
+  expect(results.some(p=>p.relevanceScore===86)).toBe(true);
+});
+
+it('continues when the only group shot is below the section threshold',async()=>{
+  const weakGroup=JSON.parse(answer(58,'direct',{verifiedRoles:['group']}))[0];
+  const context={...JSON.parse(answer(80,'context'))[0], index:2};
+  judge.mockResolvedValueOnce(JSON.stringify([weakGroup,context])).mockResolvedValueOnce(answer(93,'direct',{verifiedRoles:['group']}));
+  const result=await runVisionGate(photos,route,createVisionBudget(),{...ctx,requiredRoles:['group']},1);
+  expect(result.some(item=>item.relevanceScore===93 && item.verifiedRoles?.includes('group'))).toBe(true);
+});

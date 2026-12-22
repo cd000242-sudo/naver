@@ -243,3 +243,44 @@ describe('quality ranking before slot truncation', () => {
     expect(budget.inspected).toBe(2); expect(mocks.judge).toHaveBeenCalledOnce();
   });
 });
+
+describe('editorial section auto-placement after ranking', () => {
+  async function refine(scores: number[], heading = ctx.heading, markings = false) {
+    const items=scores.map((_,i)=>photo('slot-'+i,i));
+    const sink = new Map();
+    mocks.fetch.mockImplementation(async (candidate:{url:string})=>items.find(p=>p.candidate.url===candidate.url));
+    mocks.judge.mockResolvedValue(JSON.stringify(scores.map((score,i)=>verdict({
+      index:i+1,relevanceScore:score,evidenceLevel:i ? 'portrait':'context',
+      ...(markings ? {watermark:true,clean:false,reason:'워터마크'} : {}),
+    }))));
+    const result = await refineHeadingCandidates(items.map(p=>p.candidate),{
+      visionRoute:route,visionBudget:createVisionBudget(12),phashRegistry:createPhashRegistry(),
+      subjectContext:{...ctx,heading},cleanTarget:items.length,creditedFallbackSink:sink,
+    });
+    return {scores:result.clean.map(p=>p.relevanceScore), fallback:sink.get(heading)?.map((p:FetchedCandidate)=>p.relevanceScore) ?? []};
+  }
+  it('does not fill an optional second position with a weak portrait',async()=>{
+    expect((await refine([78,58])).scores).toEqual([78]);
+    expect(mocks.judge).toHaveBeenCalledOnce();
+  });
+  it('leaves a 50-point section open for other sources and accepts the 70 boundary',async()=>{
+    expect((await refine([50])).scores).toEqual([]);
+    expect((await refine([70])).scores).toEqual([70]);
+  });
+  it('does not put the weak photo back through the credit-only path',async()=>{
+    expect((await refine([81,50],ctx.heading,true)).fallback).toEqual([81]);
+  });
+  it('does not use the section floor on the cover',async()=>{
+    expect((await refine([65],'🖼️ 썸네일')).scores).toEqual([65]);
+  });
+});
+
+it('retains checked backup candidates for failed downloads without increasing the batch',async()=>{
+  const items=[photo('main',0),photo('spare',1)];
+  mocks.fetch.mockImplementation(async (candidate:{url:string})=>items.find(p=>p.candidate.url===candidate.url));
+  mocks.judge.mockResolvedValue(JSON.stringify([verdict({relevanceScore:92}),verdict({index:2,relevanceScore:84})]));
+  const result=await refineHeadingCandidates(items.map(p=>p.candidate),{visionRoute:route,visionBudget:createVisionBudget(10),
+    phashRegistry:createPhashRegistry(),subjectContext:ctx,cleanTarget:1,keepDownloadBackups:true});
+  expect(result.clean.map(item=>item.relevanceScore)).toEqual([92,84]);
+  expect(mocks.judge).toHaveBeenCalledOnce();
+});

@@ -16,6 +16,7 @@ const sceneTerms = (text: string) => [...new Set((text.toLowerCase().match(/[가
 
 type Section = HeadingQuerySet & { headingBody?: string };
 export function sceneLookup(topic: string, set: Section, round: number): string {
+  if (round >= 3 && set.koreanQuery.trim()) return set.koreanQuery.trim();
   const episode = requestedCohort(topic);
   const main = episode ? topic.replace(/나솔|나는\s*solo/i, '나는솔로') : topic;
   const scene = set.sceneNeed || set.heading;

@@ -150,6 +150,7 @@ export function registerIssueCollectHandlers(): void {
         onScene: live.onScene, notify: live.log };
       const result = await collectWithAutoWiden(v.value, {
         scope: COLLECT_PHOTOS_SCOPE,
+        pursueSectionPhotos: Boolean(visionRoute),
         sceneResearch: visionRoute ? publicSceneResearch(ownBlogId) : undefined,
         planCaller,
         planEngineLabel,
