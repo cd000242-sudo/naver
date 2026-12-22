@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T05:23:55.818Z",
+ "builtAt": "2026-12-22T05:34:01.053Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,70 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "생산적 금융 확대 계획",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 18,
-   "recent20": 6,
-   "press": 17,
-   "firstArticleAt": "2026-12-22T04:02:00.000Z",
+   "articles90": 20,
+   "recent20": 4,
+   "press": 19,
+   "firstArticleAt": "2026-12-22T04:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "금융위 “생산적 금융, 지역·중소·벤처로 확산”…산은 국민성장펀드...",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-22T05:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003499667?sid=101"
+     "title": "금융권, 9월까지 생산적 금융 333조 공급...5년간 1564조로 확대",
+     "press": "joongangenews.com",
+     "publishedAt": "2026-12-22T05:30:00.000Z",
+     "link": "https://www.joongangenews.com/news/articleView.html?idxno=572838"
     },
     {
-     "title": "저축은행, 규제 완화 온도차…대형사 투자 확대·소형사 수익성 회복 숙...",
-     "press": "megaeconomy.co.kr",
-     "publishedAt": "2026-12-22T05:12:00.000Z",
-     "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065589825556168"
+     "title": "생산적 금융 1564조원 시대…지역·중소기업에 얼마나 돌아가나",
+     "press": "sateconomy.co.kr",
+     "publishedAt": "2026-12-22T05:26:00.000Z",
+     "link": "https://sateconomy.co.kr/news/view/1065587475223093"
     },
     {
-     "title": "올해 생산적 금융에 333조 공급... 국민성장펀드 내년 10조원 증액",
-     "press": "efnews.co.kr",
-     "publishedAt": "2026-12-22T05:10:00.000Z",
-     "link": "http://www.efnews.co.kr/news/articleView.html?idxno=134996"
+     "title": "기업대출·투자 1년 새 114조원 증가…생산적 금융 전환 속도",
+     "press": "cstimes.com",
+     "publishedAt": "2026-12-22T05:24:00.000Z",
+     "link": "https://www.cstimes.com/news/articleView.html?idxno=732962"
     }
    ]
   },
   {
-   "keyword": "범농협 감시위원회 출범",
+   "keyword": "GTX 삼성역 철근누락",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-22T04:25:00.000Z",
-   "exclusive": true,
+   "articles90": 18,
+   "recent20": 3,
+   "press": 18,
+   "firstArticleAt": "2026-12-22T04:16:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "농협, 준법감시위원회 출범…초대 위원장에 안철상 전 대법관",
-     "press": "news.einfomax.co.kr",
-     "publishedAt": "2026-12-22T05:20:00.000Z",
-     "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450844"
+     "title": "서울시 “GTX-A 지연은 수백억 원짜리 선거운동”…국토부에 책임 요구",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-22T05:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004695455?sid=101"
     },
     {
-     "title": "농협, 외부 전문가 중심 준법감시위원회 공식 출범...초대 위원장에 안...",
-     "press": "sisacast.kr",
-     "publishedAt": "2026-12-22T05:10:00.000Z",
-     "link": "http://www.sisacast.kr/news/articleView.html?idxno=103498"
+     "title": "서울시 “국토부, GTX-A 공사 지연시켜 놓고 책임 떠넘겨…후안무치”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-22T05:28:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002740403?sid=102"
     },
     {
-     "title": "농협 준법감시위 출범… 초대 위원장에 안철상 전 대법관",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-22T05:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/469/0000972940?sid=101"
+     "title": "화성특례시, GTX-A 운정중앙~동탄 직결 추진 환영…\"수도권 30분 생활권...",
+     "press": "eroun.net",
+     "publishedAt": "2026-12-22T05:18:00.000Z",
+     "link": "https://www.eroun.net/news/articleView.html?idxno=100033"
     }
    ]
   },
@@ -79,190 +80,63 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 5,
-   "press": 12,
-   "firstArticleAt": "2026-12-22T04:04:00.000Z",
+   "articles90": 14,
+   "recent20": 7,
+   "press": 14,
+   "firstArticleAt": "2026-12-22T04:10:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "“내년 21만8000가구 푼다”…119만가구 공급 시동, 집값·전셋값 잡을까",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-22T05:22:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005781229?sid=101"
+     "title": "[2027 경제정책방향] 내년 공적주택 21.8만호 공급... 월소득 1000만원 맞...",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-22T05:28:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261222511522?OutUrl=naver"
     },
     {
-     "title": "국토부, 2030년까지 공적주택 119만가구 공급...내년 22만 가구",
-     "press": "womennews.co.kr",
-     "publishedAt": "2026-12-22T05:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/310/0000142878?sid=101"
+     "title": "정부 2030년까지 공적주택 119만 가구 공급 추진 : 전월세 정책대출 요건...",
+     "press": "huffingtonpost.kr",
+     "publishedAt": "2026-12-22T05:26:00.000Z",
+     "link": "https://www.huffingtonpost.kr/article/263151"
     },
     {
-     "title": "홍지선 국토부 장관 \"공적주택 119만 가구 공급 차질 없이 추진\"",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-22T05:16:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2664042"
-    }
-   ]
-  },
-  {
-   "keyword": "크로스2 황정민 염정아 찰떡궁합",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-22T04:11:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "황정민, 스토킹 피해 속 밝은 모습으로 공식 석상…'크로스2', 크리스마...",
-     "press": "queen.co.kr",
-     "publishedAt": "2026-12-22T05:06:00.000Z",
-     "link": "http://www.queen.co.kr/news/articleView.html?idxno=468363"
-    },
-    {
-     "title": "'크로스2' 돌아온 황정민, 스토킹 피해 언급 無 \"3편 위해 건강 유지\"(종...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T04:54:00.000Z",
-     "link": "https://m.entertain.naver.com/article/421/0009359169"
-    },
-    {
-     "title": "[종합] 황정민, 사생활 논란에 해명 없었다…'크로스2'로 그가 꺼낸 이야...",
-     "press": "maxmovie.com",
-     "publishedAt": "2026-12-22T04:54:00.000Z",
-     "link": "https://www.maxmovie.com/news/articleView.html?idxno=503583"
-    }
-   ]
-  },
-  {
-   "keyword": "동부건설",
-   "sources": [
-    "google"
-   ],
-   "articles90": 9,
-   "recent20": 3,
-   "press": 9,
-   "firstArticleAt": "2026-12-22T03:58:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "동부건설, 앰코 송도 반도체 테스트동 준공…첨단산업시설 수주 기반 확...",
-     "press": "pinpointnews.co.kr",
-     "publishedAt": "2026-12-22T05:14:00.000Z",
-     "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516744"
-    },
-    {
-     "title": "동부건설, 앰코테크놀로지 송도사업장 준공… 반도체 시설 시공 경쟁력...",
-     "press": "biztribune.co.kr",
-     "publishedAt": "2026-12-22T05:08:00.000Z",
-     "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364864"
-    },
-    {
-     "title": "동부건설, 1903억원 규모 앰코테크놀로지 송도사업장 준공",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-22T05:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002740391?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "발언하는 정점식 원내대표",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-22T04:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "정점식 “청년 원하는 건 탄핵 철회…李 대통령 직접 입장 밝혀야”",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-22T05:14:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2664037"
-    },
-    {
-     "title": "정점식 \"이재명만을 위한 보복·탈옥 탄핵 … 위선적 소통 중단해야\"",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-22T05:12:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/22/2026122250231.html"
-    },
-    {
-     "title": "발언하는 정점식 국민의힘 원내대표",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-22T04:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014399593?sid=100"
+     "title": "내년 주거안정에 35조원 투입…공적주택 21만8000가구 공급",
+     "press": "asiatime.co.kr",
+     "publishedAt": "2026-12-22T05:24:00.000Z",
+     "link": "https://www.asiatime.co.kr/article/20261222500371"
     }
    ]
   },
   {
    "keyword": "사쿠라 투표 1위",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
+   "articles90": 8,
+   "recent20": 4,
+   "press": 8,
    "firstArticleAt": "2026-12-22T04:41:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "신한은행 돌풍 이끄는 노구치 사쿠라, 올스타 팬 투표 1위…2시즌 연속...",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-22T05:20:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/382/0001311939"
+     "title": "'벚꽃 열풍' 사쿠라, 팬심 사로잡았다... 올스타 팬 투표 1위 등극",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-22T05:29:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/469/0000972950"
+    },
+    {
+     "title": "'2년 연속 아시아 쿼터 1위' 노구치 사쿠라, WKBL 올스타 팬 투표 정상....",
+     "press": "maniareport.com",
+     "publishedAt": "2026-12-22T05:26:00.000Z",
+     "link": "https://m.sports.naver.com/basketball/article/425/0000216324"
     },
     {
      "title": "신한은행 사쿠라, 올스타 팬 투표 1위…이소희 2위",
      "press": "news.sbs.co.kr",
      "publishedAt": "2026-12-22T05:20:00.000Z",
      "link": "https://m.sports.naver.com/basketball/article/055/0001412315"
-    },
-    {
-     "title": "‘팬심까지 사로잡은 벚꽃 열풍‘ 노구치 사쿠라, 팬 투표 1위 등극",
-     "press": "sportsworldi.com",
-     "publishedAt": "2026-12-22T04:57:00.000Z",
-     "link": "https://m.sports.naver.com/basketball/article/396/0000764405"
-    }
-   ]
-  },
-  {
-   "keyword": "개인정보",
-   "sources": [
-    "google"
-   ],
-   "articles90": 6,
-   "recent20": 2,
-   "press": 6,
-   "firstArticleAt": "2026-12-22T03:54:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "\"저희가 부족했습니다\" 정태영 현대카드 부회장, 개인정보 유출 사과",
-     "press": "catchnews.kr",
-     "publishedAt": "2026-12-22T05:11:00.000Z",
-     "link": "https://www.catchnews.kr/news/articleView.html?idxno=131862"
-    },
-    {
-     "title": "수자원공사, 고객·직원 개인정보 유출...1만6천여 명 피해",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-22T05:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450353?sid=102"
-    },
-    {
-     "title": "[최승재의 금융으로 세상 읽기]초개인화 금융 AI와 진화하는 개인정보 ...",
-     "press": "asiatoday.co.kr",
-     "publishedAt": "2026-12-22T04:54:00.000Z",
-     "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261222010009181"
     }
    ]
   },
@@ -272,15 +146,21 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
+   "articles90": 4,
+   "recent20": 2,
    "press": 4,
-   "firstArticleAt": "2026-12-22T04:02:00.000Z",
+   "firstArticleAt": "2026-12-22T04:30:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "기후부 내년 4월 산업용 전기료 지역별 차등 인하",
+     "title": "내년 4월부터 산업용 전기요금 지역별 차등…서울 동결·지방 인하",
+     "press": "news.cpbc.co.kr",
+     "publishedAt": "2026-12-22T05:32:00.000Z",
+     "link": "https://news.cpbc.co.kr/article/1177908?division=NAVER"
+    },
+    {
+     "title": "산업용 전기요금 영호남·충청 싸진다서울·경기남부 대부분 현재요금 ...",
      "press": "smedaily.co.kr",
      "publishedAt": "2026-12-22T05:20:00.000Z",
      "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367891"
@@ -290,44 +170,6 @@
      "press": "asiatime.co.kr",
      "publishedAt": "2026-12-22T04:42:00.000Z",
      "link": "https://www.asiatime.co.kr/article/20261222500333"
-    },
-    {
-     "title": "산업용 전기요금 지방은 내리고 수도권은 동결…지역별 차등제 시행",
-     "press": "electimes.com",
-     "publishedAt": "2026-12-22T04:30:00.000Z",
-     "link": "https://www.electimes.com/news/articleView.html?idxno=376381"
-    }
-   ]
-  },
-  {
-   "keyword": "차인표 윤경호 신인인 줄 알았다",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 3,
-   "firstArticleAt": "2026-12-22T04:02:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "차인표 \"윤경호 처음 보고 신인치고 말 많다 생각... 격려 문자까지 보...",
-     "press": "insight.co.kr",
-     "publishedAt": "2026-12-22T04:56:00.000Z",
-     "link": "https://www.insight.co.kr/news/587089"
-    },
-    {
-     "title": "[TD영상] '차인표 폭탄 발언에 빵 터진 현장' 윤경호가 말 잘하는 신인인...",
-     "press": "tvdaily.co.kr",
-     "publishedAt": "2026-12-22T04:55:00.000Z",
-     "link": "https://m.entertain.naver.com/article/440/0000057127"
-    },
-    {
-     "title": "'크로스2' 차인표 “윤경호, 신인 배우인 줄 알았다”",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-22T04:02:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612220167"
     }
    ]
   },
@@ -336,13 +178,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 2,
-   "press": 2,
+   "articles90": 5,
+   "recent20": 1,
+   "press": 3,
    "firstArticleAt": "2026-12-22T04:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "주소 바꿔 살아남는 불법사이트…정부, CDN·호스팅 대응 확대",
+     "press": "itdaily.kr",
+     "publishedAt": "2026-12-22T05:30:00.000Z",
+     "link": "https://www.itdaily.kr/news/articleView.html?idxno=243866"
+    },
     {
      "title": "불법사이트 통합 대응 실적 발표하는 원민경 장관",
      "press": "newspim.com",
@@ -354,21 +202,48 @@
      "press": "newspim.com",
      "publishedAt": "2026-12-22T05:04:00.000Z",
      "link": "https://www.newspim.com/news/view/20261222000805"
+    }
+   ]
+  },
+  {
+   "keyword": "스마트폰",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-22T04:38:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "갱년기 관리도 스마트폰으로…삼성 가세",
+     "press": "biz.sbs.co.kr",
+     "publishedAt": "2026-12-22T05:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/374/0000550813?sid=101"
     },
     {
-     "title": "[포토] 원민경 장관, 불법사이트 통합대응 추진 실적 주요성과 발표",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-22T04:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005859695?sid=102"
+     "title": "주·정차 위반 과태료, 이제 스마트폰으로 확인 가능",
+     "press": "kyeonggi.com",
+     "publishedAt": "2026-12-22T04:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/666/0000137790?sid=102"
+    },
+    {
+     "title": "LG유플러스, AI 안심 기능 강화한 '무너폰3' 출시… 자녀 스마트폰 관리...",
+     "press": "koreaittimes.com",
+     "publishedAt": "2026-12-22T04:38:00.000Z",
+     "link": "https://www.koreaittimes.com/news/articleView.html?idxno=160442"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1137,
-  "matched": 472,
-  "avgLeadMin": 629,
+  "flagged": 1134,
+  "matched": 469,
+  "avgLeadMin": 612,
   "recent": [
    {
     "keyword": "수사",
