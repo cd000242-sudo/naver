@@ -131,6 +131,31 @@ function playerCover(ctx: VisionSubjectContext): boolean {
 
 const SPORT_SCENE = '스포츠 기사다. 통과 및 출처 표시 후보에는 사진에 실제로 보이는 장면 sportScene을 한 가지 적는다. match(경기·경기장), training(훈련), kit(선수 유니폼 차림), press(공식 회견·인터뷰), other(나머지). 출처 제목만 보지 않는다. 주제와 맞지 않는 자막, 사적인 일상·광고·숙박·연회장·회식은 other로 분류하고 제외한다. 해당 선수의 경기·훈련·유니폼 컷을 대표로 우선한다. 본문은 해당 발언자가 나온 회견도 가능하다.';
 
+type MusicNeed = 'credits' | 'production';
+
+function musicNeed(ctx: VisionSubjectContext): MusicNeed | undefined {
+  const heading = ctx.heading.replace(/\s+/g, '');
+  if (isCoverSlot(heading) || /굿즈|구성품|패키지|포토카드|예약특전|언박싱/.test(heading)) return;
+  const section = heading + (ctx.headingBody || '').replace(/\s+/g, '');
+  if (/감독|연출|촬영|제작진/.test(heading) && (/뮤직비디오|뮤비|\bM\/?V\b/i.test(section) || (/티저/.test(section) && /앨범|음반|수록곡|신곡|타이틀곡/.test(section)))) return 'production';
+  if (/(?<!제)작사|작곡|편곡|노랫말|트랙리스트|크레딧|크레디트|(?:곡|가사).{0,12}(?:썼|쓴|쓰다|집필)/.test(heading)
+    && /앨범|음반|정규\d+집|곡|노랫말|가사|(?<!제)작사|트랙리스트/.test(section)) return 'credits';
+}
+
+function musicVisualInstructions(need?: MusicNeed): string {
+  if (!need) return '';
+  return `음악 자료 판별. 출처 제목과 무관하게 화면에서 보이는 실물을 먼저 확인한다. 모든 통과 및 출처 표시 후보에 musicVisual을 기록한다.
+- merchandise = 패키지 구성표, 상품 목업, 포토카드 세트, 굿즈 나열, 구매·특전 안내. 같은 앨범명, 소품, 작은 인물 사진이 보여도 반드시 제외한다. 공식 홍보 자료 예외가 아니다.
+- credits = 실제 곡명 목록, 작사·작곡 표기, 가사 원문이 눈으로 읽히는 자료. production = 해당 감독이나 제작 현장, 작업 중인 모습. scene = 해당 작품의 실제 장면. artwork = 단독 앨범 표지나 공식 콘셉트 사진. 나머지는 other로 제외한다.
+- ${need === 'credits' ? '작사와 참여진 문단이다. 직접 자료는 읽을 수 있는 곡 목록·작사 자료(credits)다. 같은 음반의 실제 작업 사진, 앨범 커버나 이 문단에서 다룬 곡의 장면은 맥락 자료(context)로만 허용한다.' : '감독과의 협업 문단이다. 감독이나 실제 촬영 현장(production)을 우선하고 해당 뮤직비디오 장면(scene)만 맥락 자료(context)로 허용한다.'}
+`;
+}
+
+function matchesMusicVisual(need: MusicNeed, visual: unknown, level: unknown): boolean {
+  if (visual === need) return true;
+  return level === 'context' && (visual === 'scene' || (need === 'credits' && (visual === 'production' || visual === 'artwork')));
+}
+
 function buildVisionPrompt(ctx: VisionSubjectContext, broadcastScene = false, references: string[] = [], outfit = false): string {
   const body = String(ctx.headingBody || '').replace(/\s+/g, ' ').trim().slice(0, 800);
   const episode = episodeEvidenceRule(ctx);
@@ -195,7 +220,7 @@ ${COMPOSITION_RULE}
 - soloSubject: 주체가 혼자 담겼거나 명백한 주인공인가. 여러 인물이 나란히 배치된
   콜라주·단체사진이면 false (탈락 사유는 아니고 순위만 뒤로 밀림)
 
-${broadcastScene ? BROADCAST_SCENE_RULE : ''}${outfit ? outfitInstructions(ctx.heading) : ''}${sportsArticle(ctx) ? SPORT_SCENE : ''}
+${musicVisualInstructions(musicNeed(ctx))}${broadcastScene ? BROADCAST_SCENE_RULE : ''}${outfit ? outfitInstructions(ctx.heading) : ''}${sportsArticle(ctx) ? SPORT_SCENE : ''}
 ${playerCover(ctx) ? '선수 이름으로 찾은 대표 사진이다. 모든 통과·출처 표시 후보에 coverSubject를 작성한다. 핵심 주체 본인이 사진의 주인공으로 보이고 출처·자막·유니폼 등 맥락으로 뒷받침될 때만 true다. 얼굴만 보고 판단하지 않는다. 감독이나 동료가 주체를 언급하기만 하는 장면, 주체가 작은 단체 컷은 false다. 본인의 경기·훈련·유니폼·공식 인터뷰가 직접 보이는 컷만 쓴다.' : ''}
 clean = relevant와 sectionRelevant가 true이고, isPhoto 또는 isPrimaryMaterial이 true이며,
 ${broadcastScene ? 'lowQuality가 아니오' : 'watermark·textOverlay·lowQuality가 모두 아니오'}일 때만 true.
@@ -204,11 +229,11 @@ reason에는 false인 이유를 짧게 쓰세요 (예: "무관-고양이", "자�
 통과 사진과 워터마크·자막만 문제인 출처 표시 후보는 모든 필드(watermark, textOverlay, lowQuality 포함)를 작성하세요. 항목이나 사진 순번을 빼지 마세요.
 
 응답은 JSON 배열만 출력 (이미지 순서대로, 설명 금지):
-[{"index":1,"relevant":true,"sectionRelevant":true,"relevanceScore":95,"qualityScore":85,"isPhoto":true,"isPrimaryMaterial":false,"clean":true,"watermark":false,"textOverlay":false,"lowQuality":false,"soloSubject":true,"composition":"action",${sportsArticle(ctx) ? '"sportScene":"match",' : ''}${playerCover(ctx) ? '"coverSubject":true,' : ''}${outfit ? '"outfitMatch":true,"verifiedRoles":["portrait"]' : '"verifiedRoles":["recording"]'},"evidenceLevel":"direct","reason":""},{"index":2,"relevant":false,"reason":"무관한 화보"}]`;
+[{"index":1,"relevant":true,"sectionRelevant":true,"relevanceScore":95,"qualityScore":85,"isPhoto":true,"isPrimaryMaterial":false,"clean":true,"watermark":false,"textOverlay":false,"lowQuality":false,"soloSubject":true,"composition":"action",${musicNeed(ctx) ? '"musicVisual":"' + musicNeed(ctx) + '",' : ''}${sportsArticle(ctx) ? '"sportScene":"match",' : ''}${playerCover(ctx) ? '"coverSubject":true,' : ''}${outfit ? '"outfitMatch":true,"verifiedRoles":["portrait"]' : '"verifiedRoles":["recording"]'},"evidenceLevel":"direct","reason":""},{"index":2,"relevant":false,"reason":"무관한 화보"}]`;
 }
 
 /** Exported for unit tests — fail-closed verdict parsing. */
-export function parseVerdicts(text: string, count: number, options: { requireSectionMatch?: boolean; requireScores?: boolean; allowPrimaryMaterial?: boolean; allowBroadcastOverlay?: boolean; requireOutfit?: boolean; requirePlayer?: boolean; requireSportsScene?: boolean } = {}): VisionVerdict[] {
+export function parseVerdicts(text: string, count: number, options: { requireSectionMatch?: boolean; requireScores?: boolean; allowPrimaryMaterial?: boolean; allowBroadcastOverlay?: boolean; requireOutfit?: boolean; requirePlayer?: boolean; requireSportsScene?: boolean; music?: MusicNeed } = {}): VisionVerdict[] {
   const fallback: VisionVerdict[] = Array.from({ length: count }, () => ({
     clean: false,
     reason: 'parse-failed',
@@ -236,6 +261,9 @@ export function parseVerdicts(text: string, count: number, options: { requireSec
       const cleanFlags = match.clean === true;
       const verifiedRoles = parseEditorialRoles(match.verifiedRoles);
       const evidenceLevel = match.verifiedRoles !== undefined && !verifiedRoles ? undefined : parseEditorialEvidence(match.evidenceLevel);
+      if (options.music && !matchesMusicVisual(options.music, match.musicVisual, evidenceLevel)) {
+        return { clean: false, reason: '해당 음악 자료 미확인' };
+      }
       if (options.requireSportsScene && (!isPhoto || !['match','training','kit','press'].includes(match.sportScene as string))) {
         return { clean: false, reason: '스포츠 장면 미확인' };
       }
@@ -295,7 +323,7 @@ async function judgeBatch(
   const requireOutfit = needsOutfit(ctx.originalTopic || '', [ctx.sceneNeed, ctx.contextSummary, ctx.heading, ctx.headingBody].join(' '));
   const text = await judgeImagesWithRoute(images, buildVisionPrompt(ctx, scene, references, requireOutfit), route);
   if (signal?.aborted) return [];
-  return parseVerdicts(text.trim(), batch.length, { requireSectionMatch: true, requireScores: true, allowPrimaryMaterial: Boolean(ctx.headingBody?.trim()), allowBroadcastOverlay: scene, requireOutfit, requirePlayer: playerCover(ctx), requireSportsScene: sportsArticle(ctx) });
+  return parseVerdicts(text.trim(), batch.length, { requireSectionMatch: true, requireScores: true, allowPrimaryMaterial: Boolean(ctx.headingBody?.trim()), allowBroadcastOverlay: scene, requireOutfit, requirePlayer: playerCover(ctx), requireSportsScene: sportsArticle(ctx), music: musicNeed(ctx) });
 }
 
 /**
@@ -345,7 +373,7 @@ export async function runVisionGate(
     // Don't split 12 qualified files into an 8-image CLI call and a second cold start for four.
     // Keep distinct prompts for scenes, and the original batch size on paid routes and covers.
     const single = ctx.compareShortlist && route.vendor === 'agent-codex' && route.free &&
-      !isCoverSlot(ctx.heading) && i === 0 && scenes.length === 0 && queue.length === SECTION_SHORTLIST_SIZE;
+      !isCoverSlot(ctx.heading) && i === 0 && scenes.length === 0 && queue.length > VISION_BATCH_SIZE && queue.length <= SECTION_SHORTLIST_SIZE;
     const batchSize = single ? SECTION_SHORTLIST_SIZE : VISION_BATCH_SIZE;
     const batch = queue.slice(i, Math.min(i + batchSize, i + remainingBudget, groupEnd, filled ? SECTION_SHORTLIST_SIZE : Infinity));
     i += batch.length;

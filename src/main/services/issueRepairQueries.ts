@@ -8,6 +8,17 @@ export function initialQueryHistory(plan: IssueQueryPlan): Map<string, Set<strin
   return new Map(plan.querySets.map(set => [set.heading, new Set([set.koreanQuery, set.fandomQuery, set.eventQuery, set.broaderQuery].filter(Boolean))]));
 }
 
+/** A postponement notice is not concert footage. Never copy health details
+ * or free-form notes into the follow-up search. */
+export function albumScheduleQueries(heading: string, subject: string): string[] {
+  if (!/(앨범|음반|신보|발매)/.test(heading) || !/(조정|연기|변경|미룬|미뤄|취소|늦춘)/.test(heading)
+    || !/(발매|일정|출시)/.test(heading)) return [];
+  return ['앨범 발매 연기 공지','신보 일정 조정','발매 일정 소속사 공지','앨범 발매 공식입장',
+    '앨범 일정 공지문','음반 발매 변경 안내','앨범 일정 안내문','신보 발매 연기 입장문',
+    '발매일 변경 공지','음반 일정 소속사 발표','신보 일정 공식입장','앨범 발매 일정 안내',
+    '앨범 공지 원문','발매 일정 자료사진'].map(text=>shortenIssueQuery(text,subject));
+}
+
 /** New search terms are discovery hints, never claims that a source is official or a photo is recent. */
 export function buildRepairPlan(plan: IssueQueryPlan, titles: ReadonlySet<string>, round: number, history: Map<string, Set<string>>): IssueQueryPlan {
   const querySets = plan.querySets.filter(set => titles.has(set.heading)).flatMap(set => {
@@ -22,7 +33,8 @@ export function buildRepairPlan(plan: IssueQueryPlan, titles: ReadonlySet<string
     const room = Math.max(1, 5 - subjectWords.length - 1);
     // Reserve a source-marker word without losing the actual letter/song/scene clue.
     const variant = (marker: string) => shortenIssueQuery(`${subject} ${core.slice(0, room).join(' ')} ${marker}`, subject, Math.max(5, subjectWords.length + 2));
-    const bases = round === 0
+    const material = plan.subjectType === 'celebrity' ? albumScheduleQueries(set.heading,subject).filter(q=>!seen.has(q)) : [];
+    const bases = material.length ? material.slice(0,2) : round === 0
       ? [shortenIssueQuery(set.focusedQuery || set.koreanQuery, subject), variant('자료')]
       : round === 1 ? [variant('공식'), variant('발표')]
         : [variant('인스타그램'), variant('영상')];

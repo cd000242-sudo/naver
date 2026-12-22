@@ -1,3 +1,4 @@
+import { albumScheduleQueries } from './issueRepairQueries.js';
 import type { IssueCandidateImage, IssueCollectPayload, IssueHarnessResult, IssueQueryPlan, HeadingQuerySet } from '../../crawler/issueHarness/types.js';
 import { isCoverSlot, meetsSectionMinimum } from '../../crawler/issueHarness/sectionPhotoQuality.js';
 import { shortenIssueQuery } from '../../crawler/issueHarness/queryLength.js';
@@ -44,7 +45,8 @@ export function followupPlan(plan: IssueQueryPlan, payload: IssueCollectPayload,
     const body = payload.headings.find(h=>h.title.trim()===set.heading.trim())?.body || '';
     const seen = history.get(set.heading) ?? new Set<string>();
     const subject = set.sectionSubject || plan.mainSubject;
-    const queries = cluesFor(set,subject,body).filter(q=>!seen.has(q)).slice(0,2);
+    const schedule = plan.subjectType==='celebrity' ? albumScheduleQueries(set.heading,subject) : [];
+    const queries = (schedule.length ? schedule : cluesFor(set,subject,body)).filter(q=>!seen.has(q)).slice(0,2);
     if (!queries.length) return [];
     history.set(set.heading,new Set([...seen,...queries]));
     return [{...set,koreanQuery:queries[0],fandomQuery:queries[1] || '',englishQuery:'',broaderQuery:'',eventQuery:''}];

@@ -10,7 +10,8 @@ import { admitSourceDiverseCandidates, prioritizeEpisodePhotos } from './candida
 import { readResearchPhotos } from './researchPhotos.js';
 import { prepareBodyPhotos } from './orderedWindow.js';
 import { orderSectionPhotos } from './sceneResearch.js';
-import { createPhashRegistry, passesScope, rankDistinctCandidates, refineHeadingCandidates, registerPlacedPhotos, scopeSteps, type FunnelOptions } from './funnel.js';
+import { reviewSections, reviewedPhoto, serializeSources } from './sectionReviewWindow.js';
+import { isPerceptualDuplicate, createPhashRegistry, passesScope, rankDistinctCandidates, refineHeadingCandidates, registerPlacedPhotos, scopeSteps, type FunnelOptions } from './funnel.js';
 import type { FetchedCandidate } from './candidateFetcher.js';
 import { filterByCaptionEvidence } from './captionRelevanceGate.js';
 import { createVisionBudget } from './visionGate.js';
@@ -37,15 +38,7 @@ import type {
 
 const LOG = '[IssueHarness]';
 
-/*
- * [2026-12-02 live measurement] Sources taken out of the lists below (their adapter files stay):
- *   google  - every search ends on google.com/sorry (HTTP 429, reCAPTCHA "unusual traffic"): 0 pictures, 4-11s lost per call.
- *   yandex  - the page redirects to /showcaptcha ("requests sent from your device are automated"): 0 pictures every time.
- *   reddit  - search.json answers HTTP 403 "blocked by network security" to the app's own request: 0 pictures every time.
- * All three refuse automated access; getting past that is not something this app does, so they are not asked at all.
- * DuckDuckGo gets the Korean query: for "대학로 백골 28구" it returned 25 pictures (22 claimed 600px+) from Korean press
- * and broadcasters, while the English plan query returned stock photos of forensic anthropology.
- */
+// Tier 1 uses independent sources with bounded prefetch.
 const TIER1: SourceStep[] = [
   { adapter: naverApiSource, pickQuery: (q) => q.koreanQuery, maxImages: 30 },
   { adapter: naverApiDateSource, pickQuery: (q) => q.koreanQuery, maxImages: 20 },
@@ -156,10 +149,6 @@ async function collectCleanForHeading(
   return { clean: rankDistinctCandidates(clean, preferRecent, requiredRoles, funnelOptions.phashRegistry), poolSize: pool.length, duplicates, visionUsed, watermarkRejected };
 }
 
-/**
- * Run the issue endgame collection for a whole post.
- * Returns per-heading placed URLs + the surviving candidate pool.
- */
 export async function collectIssueImages(
   payload: IssueCollectPayload,
   options: IssueHarnessOptions = {},
@@ -168,15 +157,19 @@ export async function collectIssueImages(
   // 그 수만큼 배치 (recommendedImages 1~3). perHeadingTarget은 상한 캡.
   const perHeadingTarget = options.perHeadingTarget ?? 3;
   const cap = options.maxCandidatesPerHeading ?? 60;
+  let reported = 0;
   const emit = (percent: number, message: string): void => {
-    try { options.onProgress?.({ percent: Math.min(100, Math.round(percent)), message }); } catch { /* UI only */ }
+    reported = Math.max(reported, Math.min(100, Math.round(percent)));
+    try { options.onProgress?.({ percent: reported, message }); } catch { /* UI only */ }
   };
 
   const plan = options.plan ?? await runPlanStage(payload, options, emit);
-  const sceneOptions = { ...sceneSourcePlan(plan, payload.headings, payload), visionRoute: options.visionRoute, signal: options.signal, notify: options.log, view: options.sceneCaptureView };
+  const stop = new AbortController();
+  const active = options.signal ? AbortSignal.any([options.signal, stop.signal]) : stop.signal;
+  const sceneOptions = { ...sceneSourcePlan(plan, payload.headings, payload), visionRoute: options.visionRoute, signal: active, notify: options.log, view: options.sceneCaptureView };
   const sceneStep: SourceStep | undefined = options.youtubeSceneCapture ? { adapter: options.youtubeSceneSession?.get(sceneOptions) ?? createYoutubeSceneSource(sceneOptions), pickQuery: pickSceneCaptureQuery, maxImages: 3 } : undefined;
   // [2026-12-01] The people's own Instagram posts come right after the broadcast scenes (one source per run: one budget).
-  const instagramOptions = { persons: instagramPersonNames(plan.mainSubject, payload.mainKeyword || '', plan.subjectType), signal: options.signal, notify: options.log,
+  const instagramOptions = { persons: instagramPersonNames(plan.mainSubject, payload.mainKeyword || '', plan.subjectType), signal: active, notify: options.log,
     onInstagramLoginRequired: options.onInstagramLoginRequired, latinNames: plan.romanizedSubject ? [plan.romanizedSubject] : [] };
   const instaStep: SourceStep | undefined = options.instagramPhotoCapture ? { adapter: options.instagramSourceSession?.get(instagramOptions) ?? createInstagramSource(instagramOptions),
     pickQuery: (q) => q.focusedQuery || q.koreanQuery || q.heading, maxImages: 1 } : undefined;
@@ -200,16 +193,14 @@ export async function collectIssueImages(
   const attemptedUrlsByHeading = options.attemptedUrlsByHeading ?? new Map<string, Set<string>>();
   const phashRegistry = options.phashRegistry ?? createPhashRegistry();
 
-  // Prepare at most one heading ahead. Login, model calls, deduplication and
-  // placement belong to the active heading. A warm browser can reuse picks.
   const search = createLookahead((index:number) =>
-    runTier(scopeSteps(TIER1, options.scope), plan.querySets[index], new Set(), options.signal, TIER1), options.signal);
+    runTier(scopeSteps(TIER1, options.scope), plan.querySets[index], new Set(), active, TIER1), active);
   const sceneSteps = scopeSteps(sceneStep ? [sceneStep] : [], options.scope);
   const instagramSteps = scopeSteps(instaStep ? [instaStep] : [], options.scope);
   const sceneSearch = createLookahead((index:number) =>
-    runTier(sceneSteps, plan.querySets[index], new Set(), options.signal), options.signal);
+    runTier(sceneSteps, plan.querySets[index], new Set(), active), active);
   const instagramSearch = createLookahead((index:number) =>
-    runTier(instagramSteps, plan.querySets[index], new Set(), options.signal), options.signal);
+    runTier(instagramSteps, plan.querySets[index], new Set(), active), active);
   const { loadPhoto, tooSmall } = createPostPhotoLoader(fetchAndValidateCandidate);
   const bodyPhotos = prepareBodyPhotos(payload, plan.querySets, options);
   const warm = createPhotoWarmup(index => instagramSearch.take(index));
@@ -217,15 +208,15 @@ export async function collectIssueImages(
     // Instagram uses an isolated profile. Login can only start for the current
     // heading. The next video capture still waits for this login flow to finish.
     const current = plan.querySets[index];
-    const hasNext = prepareNext && index + 1 < plan.querySets.length && !options.signal?.aborted;
+    const hasNext = prepareNext && index + 1 < plan.querySets.length && !active?.aborted;
     const scenesPending = sceneSearch.take(index);
     const photosPending = search.take(index);
     warm.start(index);
     const [scenes, photos] = await Promise.all([scenesPending,photosPending]);
     const eligible = photos.filter(photo=>passesScope(photo,options.scope));
     const overlap = options.quickSourcePass && canCheckWebFirst(current,eligible,hasNext);
-    const instagram = await warm.take(Boolean(overlap), options.signal?.aborted ? undefined : index);
-    if (hasNext && !options.signal?.aborted) {
+    const instagram = await warm.take(Boolean(overlap), active?.aborted ? undefined : index);
+    if (hasNext && !active?.aborted) {
       search.start(index + 1);
       if (!warm.busy() && instagramSteps[0]?.adapter.canPrepareNext?.()) instagramSearch.start(index + 1);
       if (!warm.busy() && sceneSteps[0]?.adapter.canPrepareNext?.()) sceneSearch.start(index + 1);
@@ -235,8 +226,12 @@ export async function collectIssueImages(
     return [...scenes, ...instagram, ...articles, ...photos];
   };
   const totalHeadings = plan.querySets.length || 1;
+  const overlapReviews = Boolean(options.quickSourcePass && options.pursueSectionPhotos &&
+    options.visionRoute?.vendor === 'agent-codex' && options.visionRoute.free && plan.subjectType !== 'private');
+  const readSources = serializeSources(loadFirstTier);
   try {
-    for (let hi = 0; hi < plan.querySets.length && !options.signal?.aborted; hi++) { // [2026-12-16] a cancelled run keeps what it placed and stops here
+    await reviewSections(plan.querySets.length, visionBudget, visionInspectionCeiling ?? Infinity, overlapReviews,
+      options.signal, async (hi, allowance, headingInspectionCeiling, hasNext) => {
       const qs = plan.querySets[hi];
       const base = 10 + (hi / totalHeadings) * 82;
       const slice = 82 / totalHeadings;
@@ -248,13 +243,10 @@ export async function collectIssueImages(
       const headingKey = qs.heading.trim();
       const attemptedUrls = attemptedUrlsByHeading.get(headingKey) ?? new Set<string>();
       attemptedUrlsByHeading.set(headingKey, attemptedUrls);
-      // Reserve an equal share for each remaining heading; unused inspections roll forward.
-      const remainingInspections = Math.max(0, Math.min(visionBudget.maxImages, visionInspectionCeiling ?? Infinity) - visionBudget.inspected);
-      const headingInspectionCeiling = visionBudget.inspected + Math.ceil(remainingInspections / (plan.querySets.length - hi));
       const refined = await collectCleanForHeading(qs, cap, targetForHeading, {
-        signal: options.signal,
+        signal: active,
         visionRoute: options.visionRoute,
-        visionBudget, creditedFallbackSink: options.creditedFallbackSink,
+        visionBudget: allowance, creditedFallbackSink: options.creditedFallbackSink,
         visionInspectionCeiling: headingInspectionCeiling, scenePhotos: options.scenePhotos, inspectedSceneUrls: options.inspectedSceneUrls,
         phashRegistry, loadPhoto, tooSmall, keepDownloadBackups: options.pursueSectionPhotos,
         attemptedUrls,
@@ -265,7 +257,7 @@ export async function collectIssueImages(
           originalTopic: payload.mainKeyword || payload.title,
           mainSubject: plan.mainSubject,
           heading: qs.heading,
-          compareShortlist: options.quickSourcePass,
+          compareShortlist: options.pursueSectionPhotos || options.quickSourcePass,
           contextSummary: plan.contextSummary,
           programName: plan.programName,
           subjectType: plan.subjectType,
@@ -273,9 +265,11 @@ export async function collectIssueImages(
           preferredRoles: qs.preferredRoles,
           requiredRoles: qs.requiredRoles, sceneNeed: qs.sceneNeed,
         },
-      }, options.scope, leadSteps, options.signal, options.visionRoute
-        ? () => loadFirstTier(hi, remainingInspections > headingInspectionCeiling - visionBudget.inspected)
+      }, options.scope, leadSteps, active, options.visionRoute
+        ? () => readSources(hi, hasNext)
         : undefined, options.quickSourcePass);
+      return { base, slice, hi, qs, refined, targetForHeading };
+    }, ({ base, slice, hi, qs, refined, targetForHeading }) => {
       emit(base + slice * 0.6, `📥 [${hi + 1}/${totalHeadings}] 후보 ${refined.poolSize}장 검토 → 검증 통과 ${refined.clean.length}장`);
       totalCandidates += refined.poolSize;
       afterFilter += refined.poolSize;
@@ -288,19 +282,15 @@ export async function collectIssueImages(
       watermarkRejectedTotal += refined.watermarkRejected;
       visionUsedAny = visionUsedAny || refined.visionUsed;
 
-      const unused = refined.clean.filter((item) => !globallyUsed.has(item.candidate.url));
-      const toCandidate = (item: FetchedCandidate) => ({
-        ...item.candidate, width: item.width, height: item.height,
-        ...(item.relevanceScore !== undefined ? { relevanceScore: item.relevanceScore } : {}),
-        ...(item.qualityScore !== undefined ? { qualityScore: item.qualityScore } : {}),
-        // Source-adapter metadata is not evidence: only the vision-returned fields may certify a role.
-        verifiedRoles: item.verifiedRoles,
-        evidenceLevel: item.evidenceLevel,
-      });
-      const cleanCandidates = unused.map(toCandidate);
+      const fresh = refined.clean.filter(item => !globallyUsed.has(item.candidate.url));
+      const unused = overlapReviews ? rankDistinctCandidates(
+        fresh.filter(item => !isPerceptualDuplicate(phashRegistry,item.dhash)),
+        prefersRecentSources(payload.headings.find(h=>h.title.trim()===qs.heading.trim())?.body), qs.requiredRoles, phashRegistry) : fresh;
+      perceptualDuplicates += fresh.length - unused.length;
+      const cleanCandidates = unused.map(reviewedPhoto);
       // AI 권장 수(기본 1)만큼 배치 — 상한은 perHeadingTarget (위에서 계산된 targetForHeading).
       const placedItems = markPortraitSubstitutes(qs, unused.slice(0, targetForHeading), unused, options.log); // marks + logs a portrait placed for an unfound scene
-      const placed = placedItems.map(toCandidate);
+      const placed = placedItems.map(reviewedPhoto);
       const judged = placed.filter((candidate) => candidate.relevanceScore !== undefined);
       if (judged.length > 0) options.log?.(`📷 "${qs.heading}" — 문단 적합도 ${judged.map((candidate) => `${candidate.relevanceScore}점`).join(', ')} 후보 선택`);
       placedItems.forEach((item) => globallyUsed.add(item.candidate.url));
@@ -319,7 +309,7 @@ export async function collectIssueImages(
       console.log(
         `${LOG} 📸 "${qs.heading}": 후보 ${refined.poolSize} → 클린 ${cleanCandidates.length} → 배치 ${placed.length}`,
       );
-    }
+    }, stop);
   } finally {
     await Promise.all([search.close(), sceneSearch.close(), instagramSearch.close(), bodyPhotos, warm.take(false)]);
     if (!options.youtubeSceneSession) await sceneStep?.adapter.dispose?.();

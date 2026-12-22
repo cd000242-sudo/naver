@@ -65,3 +65,24 @@ it.each(['피처링 가수가 깜짝 등장했어요','피처링 가수와 합�
   const query={...base,heading,focusedQuery:'게스트',koreanQuery:'가수와 게스트'};
   expect(pickSceneCaptureQuery(query)).toBe(query.koreanQuery);
 });
+
+describe('specific credit and schedule scenes', () => {
+  it.each([
+    '아이유 정규 6집에서 타이틀곡과 수록곡의 참여진을 보여주는 자료',
+    '해외 작곡진과 작사진 이름이 담긴 앨범 속지',
+    '새 앨범 발매일 변경을 안내한 이미지',
+    '방콕 콘서트 일정 조정 내역',
+  ])('uses still sources for %s', sceneNeed => {
+    expect(pickSceneCaptureQuery({...base, heading:'타이틀곡은 해외 작곡진과 함께 만들었어요', sceneNeed})).toBe('');
+  });
+
+  it.each([
+    '피처링 가수와의 첫 무대', '해외 작곡진과 함께한 공연',
+    '새 앨범 참여진의 녹음실 메이킹', '공연 일정 조정을 설명하는 기자회견',
+    '피처링 참여 가수의 방송 장면', '싱글 크레디트가 뜨는 MV 엔딩',
+    '피처링 가수의 뮤직비디오', '앨범 제작진 인터뷰',
+    '트랙리스트 공개 기념 합동 공연', '피처링 가수의 안무 연습 장면',
+  ])('keeps concrete footage for %s', sceneNeed => {
+    expect(pickSceneCaptureQuery({...base, sceneNeed})).toBe(base.koreanQuery);
+  });
+});

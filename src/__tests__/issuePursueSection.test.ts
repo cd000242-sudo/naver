@@ -138,3 +138,72 @@ describe('public event photo discovery', () => {
     expect(show.querySets[0].koreanQuery).toContain('트랙리스트');
   });
 });
+
+describe('one optional comparison for a supporting portrait after all blanks',()=>{
+  const portrait={...photo('fallback',72),evidenceLevel:'portrait' as const};
+  const creditPlan={...plan,querySets:plan.querySets.map(set=>set.heading===heading?
+    {...set,sceneNeed:'타이틀곡 작곡진과 참여 명단',koreanQuery:'아이유 노래'}:set)};
+  async function compare(replacement?:IssueCandidateImage,extra:IssueHarnessOptions={},blank=false){
+    let attempt=0;
+    const collect=vi.fn(async(_p:unknown,o:IssueHarnessOptions)=>{
+      if (blank && !attempt++)return result([],true);
+      if (!o.plan!.querySets[0].koreanQuery.includes('트랙리스트'))return result([portrait],!blank);
+      if(!replacement)throw new Error('offline');
+      return result([replacement]);
+    });
+    const out=await collectWithAutoWiden(payload,{visionRoute:route as never,pursueSectionPhotos:true,...extra},
+      {collect,plan:async()=>creditPlan,newRegistry:()=>({hashes:[]})});
+    return {out,collect};
+  }
+  it('verifies the actual credit sheet and uses the remaining budget after filling blanks',async()=>{
+    const direct={...photo('credits',96),evidenceLevel:'direct' as const};
+    const {out,collect}=await compare(direct,{},true);
+    expect(out.images[heading]).toEqual([direct.url]);
+    expect(out.candidates[heading].at(-1)?.url).toBe(portrait.url);
+    expect(collect).toHaveBeenCalledTimes(3);
+    const last=collect.mock.calls.at(-1)![1];
+    expect(last.scope?.candidateFilter?.(cover)).toBe(false);
+    expect(last.scope?.candidateFilter?.(portrait)).toBe(false);
+    expect(last.visionInspectionLimit).toBeLessThanOrEqual(16);
+    expect(last.youtubeSceneCapture).toBe(false);
+    expect(last.instagramPhotoCapture).toBe(false);
+  });
+  it('never loses the original to weaker, duplicated, failed or unrelated results',async()=>{
+    for(const replacement of [photo('low',69),photo('worse',71),cover,{...portrait,url:'https://img.example/other',relevanceScore:95},undefined]){
+      const {out,collect}=await compare(replacement);
+      expect(out.images[heading]).toEqual([portrait.url]);
+      expect(collect).toHaveBeenCalledTimes(2);
+    }
+  });
+  it('does not spend extra on paid, cancelled or exhausted runs',async()=>{
+    const paid={...route,free:false,vendor:'openai'} as never;
+    for(const extra of [{visionRoute:paid},{signal:AbortSignal.abort()},{visionBudget:{maxImages:1,inspected:1}}]){
+      const {collect}=await compare(photo('more',90),extra);
+      expect(collect).toHaveBeenCalledOnce();
+    }
+  });
+});
+
+it('skips optional swaps after a credited fallback whose image hash is not registered',async()=>{
+  const {improvePortraits}=await import('../main/services/issuePortraitReview.js');
+  const original=result([{...photo('portrait',72),evidenceLevel:'portrait'}],true);
+  const current={...original,stats:{...original.stats,creditedFallbacks:1}};
+  const collect=vi.fn().mockResolvedValue(result([]));
+  expect(await improvePortraits(payload,{visionRoute:route as never,pursueSectionPhotos:true,visionBudget:{inspected:60,maxImages:120}},plan,current,collect)).toBe(current);
+  expect(collect).not.toHaveBeenCalled();
+});
+
+it('keeps album delay searches on the label announcement even if the paragraph also mentions concerts',async()=>{
+  const {buildRepairPlan,initialQueryHistory}=await import('../main/services/issueRepairQueries.js');
+  const title='귀 상태로 조정했던 앨범 발매 일정';
+  const set={...plan.querySets[1],heading:title,koreanQuery:'아이유 소속사 공지',focusedQuery:'아이유 이관개방증 소속사 공지',eventQuery:'아이유 콘서트'};
+  const original={...plan,querySets:[set]};
+  const history=initialQueryHistory(original);
+  const targets=new Set([title]);
+  const p={...payload,headings:[{title,body:'이후 공연 일정과 앨범 일정을 조정하기로 결정했다. 비공개 12345678'}]};
+  for (const round of [0,1,2,3,4,5]){
+    const q=(round<3?buildRepairPlan(original,targets,round,history):followupPlan(original,p,targets,history)).querySets[0];
+    expect(q.koreanQuery).toMatch(/앨범|발매|신보|음반/);
+    expect(q.koreanQuery+' '+q.fandomQuery).not.toMatch(/현장|콘서트|12345678|무대|비공개/);
+  }
+});

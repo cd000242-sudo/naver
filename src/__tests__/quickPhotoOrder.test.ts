@@ -25,3 +25,11 @@ it('prioritizes a fresh direct record above a previously inspected social reserv
  const social={heading:'공개',koreanQuery:'아이유 인스타그램',englishQuery:'',fandomQuery:'',eventQuery:'',broaderQuery:''};
  expect(canCheckWebFirst(social,Array.from({length:15},(_,i)=>photo('새'+i)),true)).toBe(false);
 });
+
+it('prefers the actual artist and event together over a different artist with a similar schedule',()=>{
+  const other=photo('다른 가수의 방콕 공연 일정표');
+  const generic=photo('아이유 일상 사진');
+  const match=photo('아이유 방콕 콘서트 포스터');
+  const result=orderSectionPhotos([other,generic,match],'방콕 공연 일정표·투어 포스터 또는 관련 무대',new Set(),'투어 일정은 방콕 콘서트로 시작합니다.','아이유');
+  expect(result[0]).toBe(match);
+});

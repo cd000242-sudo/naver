@@ -1,3 +1,6 @@
+import { redistribute } from './issueRedistribute.js';
+import type { FetchedCandidate } from '../../crawler/issueHarness/candidateFetcher.js';
+import { improvePortraits } from './issuePortraitReview.js';
 import { focusConcertSearch } from '../../crawler/issueHarness/concertSearch.js';
 import type {
   IssueCandidateImage,
@@ -132,7 +135,9 @@ export function mergeWidenedResult(first: IssueHarnessResult, second: IssueHarne
 export async function collectWithAutoWiden<P extends IssueCollectPayload>(payload: P, options: IssueHarnessOptions, deps: IssueWidenDeps): Promise<IssueCollectResult> {
   const session = options.youtubeSceneSession ?? createYoutubeSceneSourceSession();
   try {
-    return await collectWithSession(payload, { ...options, youtubeSceneSession: session }, deps);
+    const collected = await collectWithSession(payload, { ...options, youtubeSceneSession: session }, deps);
+    if (collected.stats.visionInspected != null) console.log('[IssueCollect] 총 사진 검토 ' + collected.stats.visionInspected + '장');
+    return collected;
   } finally {
     if (!options.youtubeSceneSession) await session.dispose().catch(error => console.warn('[IssueCollect] 장면 수집 브라우저 정리 실패:', error instanceof Error ? error.message : String(error)));
   }
@@ -156,15 +161,30 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
   const limits = pursue ? FOLLOWUP_LIMITS : REPAIR_PHASE_LIMITS;
   const strategies = [...REPAIR_STRATEGIES, ...FOLLOWUP_STEPS];
   const verified = (value: IssueHarnessResult) => pursue ? scoredSections(value) : value;
-  const first = verified(await deps.collect(payload, { ...options, ...shared, plan, quickSourcePass: pursue, visionInspectionLimit: 60,
+  const spare = new Map<string, readonly FetchedCandidate[]>();
+  const initial = verified(await deps.collect(payload, { ...options, ...shared, plan, quickSourcePass: pursue, visionInspectionLimit: 60,
+    onPhotosPlaced: (heading, photos) => {
+      if (pursue && photos.length > 1) spare.set(heading, photos.slice(1));
+      options.onPhotosPlaced?.(heading, photos);
+    },
     onProgress: info => emit(mapProgressBand(info.percent, 5, WIDEN_BAND_LOW), info.message) }));
 
+  const atRecheck = shared.visionBudget.inspected;
+  let stoppedReason: string | undefined;
+  const first = await redistribute(initial, spare, payload, plan, { ...options, ...shared }).catch((error: unknown) => {
+    if (!isVisionEngineUnavailableError(error)) throw error;
+    stoppedReason = widenStoppedLine(error.message);
+    const spent = shared.visionBudget.inspected - atRecheck;
+    return { ...initial, stats: { ...initial.stats, visionInspected: (initial.stats.visionInspected ?? 0) + spent } };
+  });
+  spare.clear();
   const empty = pickEmptyHeadings(payload.headings, first.images);
   const coverage = requiredCoverage(plan, first);
   const gaps = coverage?.missing || [];
   const gapTitles = new Set(gaps.map(gap => gap.heading));
   const titles = new Set([...empty.map(heading => heading.title), ...gapTitles]);
-  if (titles.size === 0) return { ...first, ...(coverage ? { coverage } : {}) };
+  const upgrade = (value:IssueCollectResult) => improvePortraits(payload,{...options,...shared},plan,value,deps.collect);
+  if (titles.size === 0) return upgrade({ ...first, ...(coverage ? { coverage } : {}) });
 
   const notice = gaps.length ? `🔎 빈 소제목 ${empty.length}개 · 필수 자료 부족 ${gaps.length}칸 — 검색 전략을 바꿔 추적합니다` : widenNoticeLine(empty.length);
   emit(WIDEN_BAND_LOW, notice);
@@ -180,6 +200,10 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
       emptyCount: empty.length, filledCount, lines: [...lines, ...(creditedNote ? [creditedNote] : []), ...(warning ? [warning] : [])],
     } };
   };
+  if (stoppedReason) {
+    emit(WIDEN_BAND_HIGH, stoppedReason);
+    return finish(first, 0, [stoppedReason]);
+  }
   const history = initialQueryHistory(plan);
   const seenCandidates = knownUrls(first);
   let current = first;
@@ -263,5 +287,6 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
   const remaining = requiredCoverage(plan, current)?.missing.length || 0;
   const resultLine = gaps.length ? `🔎 보강 결과: 빈 소제목 ${filled}/${empty.length}개 · 필수 자료 ${gaps.length - remaining}/${gaps.length}칸 확보` : widenResultLine(filled, empty.length);
   if (!stoppedEarly) emit(95, resultLine);
-  return finish(current, filled, stoppedEarly ? lines : [...lines, resultLine]);
+  const final = finish(current, filled, stoppedEarly ? lines : [...lines, resultLine]);
+  return stoppedEarly ? final : upgrade(final);
 }

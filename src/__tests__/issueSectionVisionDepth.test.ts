@@ -90,3 +90,43 @@ it('keeps the ceiling and avoids increasing paid batches or mixing cover decisio
     expect(judge.mock.calls.map(c=>c[0].length)).toEqual([expected]);
   }
 });
+
+it('does not start another subscription request for a short final group',async()=>{
+  judge.mockResolvedValue(answer(55,'context'));
+  const budget=createVisionBudget();
+  await runVisionGate(photos.slice(0,10),{...route,free:true,vendor:'agent-codex'},budget,{...ctx,compareShortlist:true},1);
+  expect(judge.mock.calls.map(call=>call[0].length)).toEqual([10]);
+  expect(budget.inspected).toBe(10);
+});
+
+describe('actual music visuals', () => {
+  const credits = { ...ctx, heading: '새 앨범의 12곡은 모두 직접 썼어요', headingBody: '12곡의 노랫말을 쓴 가수와 앨범 소식' };
+  const director = { ...ctx, heading: '태국 감독과의 협업은 누구 제안일까', headingBody: '뮤직비디오 티저 제작진의 이야기' };
+  async function check(subject: typeof ctx, musicVisual: string, level = 'direct') {
+    judge.mockReset().mockResolvedValueOnce(answer(98,level,{musicVisual}));
+    return runVisionGate(photos.slice(0,1),route,createVisionBudget(),subject,1);
+  }
+  it('rejects a merchandise sheet even with a high score or a watermark exception', async()=>{
+    expect(await check(credits,'merchandise')).toHaveLength(0);
+    expect(judge.mock.calls[0][1]).toContain('포토카드');
+    expect(await check(director,'merchandise','context')).toHaveLength(0);
+    expect(await check(director,'')).toHaveLength(0);
+    expect(await check(credits,'artwork')).toHaveLength(0);
+    const overlay = vi.fn();
+    judge.mockResolvedValueOnce(answer(99,'direct',{musicVisual:'merchandise',watermark:true}));
+    await runVisionGate(photos.slice(0,1), route, createVisionBudget(),credits,1,undefined,overlay);
+    expect(overlay).not.toHaveBeenCalled();
+  });
+  it('does not treat production companies or movie trailers as song credits', async () => {
+    expect(await check({...director,heading:'드라마 제작사의 공식 입장',headingBody:'제작사의 답변이다.'},'')).toHaveLength(1);
+    expect(await check({...director,heading:'감독과의 인터뷰',headingBody:'영화 티저로 본 이야기'},'')).toHaveLength(1);
+  });
+  it('distinguishes visible credits, behind-the-scenes evidence and illustration',async()=>{
+    expect(await check(credits,'credits')).toHaveLength(1);
+    expect(await check(credits,'artwork','context')).toHaveLength(1);
+    expect(await check(director,'production')).toHaveLength(1);
+    expect(await check(director,'scene','context')).toHaveLength(1);
+    expect(await check(director,'credits')).toHaveLength(0);
+    expect(await check({...director,heading:'포토카드 구성품',headingBody:'실물 앨범의 굿즈와 예약 특전'},'')).toHaveLength(1);
+  });
+});

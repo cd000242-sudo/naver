@@ -67,3 +67,33 @@ it('runs a required Instagram query after a cold cover request without overlappi
   expect(read.mock.calls).toEqual([[0],[1]]);
   expect(session.busy()).toBe(false);
 });
+
+it('overlaps two subscription checks, commits in order, and rejects a resized copy seen while in flight',async()=>{
+  let finish!:()=>void;
+  const gate = new Promise<void>(resolve=>{finish=resolve});
+  const timeout = setTimeout(finish,2400);
+  const order:string[]=[];
+  const started:number[]=[];
+  let firstDone=false;
+  let overlapped=false;
+  const item=(i:number,dhash:bigint)=>({candidate:images[i],dhash,width:900,height:800,relevanceScore:94,qualityScore:92,evidenceLevel:'direct'});
+  spies.check.mockImplementation(async(_pool,ctx)=>{
+    const i=titles.indexOf(ctx.subjectContext.heading);
+    started.push(i);
+    if (i===0){await gate;firstDone=true;}
+    if (i===1){overlapped=!firstDone;finish();}
+    ctx.visionBudget.inspected+=2;
+    const clean=i===0?[item(0,0n)]:i===1?[item(1,1n),item(2,65535n)]:[item(3,0xFFFF0000n)];
+    return {...empty,clean};
+  });
+  const budget={maxImages:6,inspected:0};
+  try{
+    const result=await collectIssueImages(payload,{...opts,visionBudget:budget,onPhotosPlaced:h=>{order.push(h)}});
+    expect(overlapped).toBe(true);
+    expect(order).toEqual(titles);
+    expect(started).toEqual([0,1,2]);
+    expect(result.images[titles[1]]).toEqual([images[2].url]);
+    expect(budget.inspected).toBe(6);
+    expect(result.stats.visionInspected).toBe(6);
+  }finally{clearTimeout(timeout);finish();}
+});

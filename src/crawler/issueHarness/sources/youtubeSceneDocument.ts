@@ -11,19 +11,28 @@ const MUSIC_CREDITS = /작곡진|작사진|(?:공동|함께|단독)(?:작사|작
 const SCHEDULE_CHANGE = /(?:앨범|음반|발매|공연|콘서트|투어).{0,8}(?:일정|발매일|날짜).{0,4}(?:변경|조정|연기|취소|미뤄|미룬)/;
 const LIVE_ACTION = /깜짝등장|등장하|등장했|열창|합동공연|메이킹|녹음실|비하인드|라이브|직관|시구|득점|세리머니|(?:공연|무대|콘서트)(?:를|에|위|모습)/;
 
+function requestsFootage(text: string, compact: string): boolean {
+  return FOOTAGE.test(compact) || LIVE_ACTION.test(compact)
+    || /\bM\/?V\b/i.test(text) || /안무연습|합동무대|첫무대|함께한(?:공연|무대)/.test(compact);
+}
+
+function requestsStill(text: string, compact: string): boolean {
+  return DOCUMENT.test(text) || DOCUMENT.test(compact)
+    || MUSIC_CREDITS.test(compact) || SCHEDULE_CHANGE.test(compact);
+}
+
 /** runTier skips an empty query. Leave the still-image sources and their queries alone. */
 export function pickSceneCaptureQuery(q: SceneQuery): string {
   const scene = q.sceneNeed?.trim();
+  // A specific scene overrides the heading. A generic performance query cannot
+  // turn a personnel list or a date change into a request for concert clips.
   if (scene) {
     const compact = scene.replace(/\s+/g, '');
-    return (DOCUMENT.test(compact) || DOCUMENT.test(scene)) && !FOOTAGE.test(compact) ? '' : q.koreanQuery;
+    return requestsStill(scene, compact) && !requestsFootage(scene, compact) ? '' : q.koreanQuery;
   }
   if (/썸네일|대표\s*(?:이미지|사진)|thumbnail/i.test(q.heading)) return q.koreanQuery;
   const hints = [q.heading, q.focusedQuery || '', q.koreanQuery];
   const compact = hints.map(text => text.replace(/\s+/g, ''));
-  // A generic query like "아이유 공연" often accompanies a change of schedule.
-  if (/(?:공연|무대|콘서트)$/.test(compact[0]) || compact.some(text => FOOTAGE.test(text) || LIVE_ACTION.test(text))) return q.koreanQuery;
-  return hints.some(text => DOCUMENT.test(text)) || compact.some(text =>
-    DOCUMENT.test(text) || MUSIC_CREDITS.test(text) || SCHEDULE_CHANGE.test(text)
-  ) ? '' : q.koreanQuery;
+  if (/(?:공연|무대|콘서트)$/.test(compact[0]) || hints.some((text, i) => requestsFootage(text, compact[i]))) return q.koreanQuery;
+  return hints.some((text, i) => requestsStill(text, compact[i])) ? '' : q.koreanQuery;
 }

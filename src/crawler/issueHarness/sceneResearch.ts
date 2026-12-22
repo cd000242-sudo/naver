@@ -47,6 +47,7 @@ export function orderSectionPhotos(pool: IssueCandidateImage[], scene: string, i
   const schedule = /공연 일정표|투어 포스터/.test(scene);
   const outfit = outfitCaptionScore(topic,scene);
   const compact = (s: string) => s.toLowerCase().replace(/[^가-힣a-z0-9]/g,'');
+  const subject = compact(topic);
   const phrases = new Set<string>();
   const source = compact(body.slice(0,800));
   for (let i = 0; i <= source.length-4; i++) phrases.add(source.slice(i,i+4));
@@ -57,7 +58,9 @@ export function orderSectionPhotos(pool: IssueCandidateImage[], scene: string, i
     // A search result can lack image alt text. Use an article title only as
     // a weak tie-breaker, never as approval or evidence of the scene itself.
     const title = !near && !outfit ? compact(c.caption || '') : '';
-    const hint = title && specific.some(w=>title.includes(w)) ? 1 : 0;
+    const sceneTitle = title && specific.some(w=>title.includes(w));
+    // Prefer both subject and scene when concerts or release dates share a name.
+    const hint = sceneTitle ? (subject.length >= 2 && title.includes(subject) ? 2 : 1) : 0;
     const matches = terms.reduce((n, word) => n + (near.includes(word) ? word.length > 2 ? 4 : 1 : 0), 0);
     const noise = /관계도|출연자\s*(?:정리|목록)|명단|인물관계|총정리/.test(near) || (!schedule && near.includes('포스터')) ? 7 : 0;
     const text = compact(near);
