@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-22T20:20:02.907Z",
+ "builtAt": "2026-12-22T20:30:06.736Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,37 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 13,
  "candidates": [
   {
-   "keyword": "대법원장 탄핵 반대",
+   "keyword": "대법원장 탄핵 규탄",
    "sources": [
     "nate"
    ],
-   "articles90": 20,
+   "articles90": 30,
    "recent20": 7,
-   "press": 14,
+   "press": 17,
    "firstArticleAt": "2026-12-22T19:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "'曺 대법원장 탄핵 부당'…대학생 5천명 국회로 향한다",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-22T20:22:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006429630?sid=102"
+    },
+    {
+     "title": "서울대·서강대·경희대·단국대·이대도 ‘조희대 대법원장 탄핵 규탄...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-22T20:20:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612230003?mtm_campaign=naver"
+    },
+    {
      "title": "[사설] 與, ‘탄핵 규탄’ 대학생들과 진심으로 소통할 의지 있나",
      "press": "seoul.co.kr",
      "publishedAt": "2026-12-22T20:17:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/081/0003711470?sid=110"
-    },
-    {
-     "title": "'조희대 탄핵 철회' 목소리 나왔다…이언주 \"더 늦기 전에 수습해야\"",
-     "press": "newsverse.kr",
-     "publishedAt": "2026-12-22T20:16:00.000Z",
-     "link": "https://www.newsverse.kr/news/articleView.html?idxno=12347"
-    },
-    {
-     "title": "[최광숙 칼럼] 대법원장 탄핵해 ‘원님재판’ 하려는가",
-     "press": "seoul.co.kr",
-     "publishedAt": "2026-12-22T20:15:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/081/0003711468?sid=110"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 5,
-   "press": 11,
+   "articles90": 19,
+   "recent20": 4,
+   "press": 12,
    "firstArticleAt": "2026-12-22T19:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울대·서강대·경희대·단국대·이대도 ‘조희대 대법원장 탄핵 규탄...",
+     "press": "kukinews.com",
+     "publishedAt": "2026-12-22T20:20:00.000Z",
+     "link": "https://www.kukinews.com/article/view/kuk202612230003?mtm_campaign=naver"
+    },
     {
      "title": "[사설] 與, ‘탄핵 규탄’ 대학생들과 진심으로 소통할 의지 있나",
      "press": "seoul.co.kr",
@@ -65,12 +71,6 @@
      "press": "kmib.co.kr",
      "publishedAt": "2026-12-22T20:15:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/005/0001892915?sid=102"
-    },
-    {
-     "title": "경희대·단국대·이대, 학생총회서 ‘曺 탄핵소추 규탄’ 결의",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-22T20:12:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001213427?sid=102"
     }
    ]
   },
@@ -79,37 +79,37 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 3,
-   "recent20": 2,
-   "press": 3,
+   "articles90": 5,
+   "recent20": 4,
+   "press": 4,
    "firstArticleAt": "2026-12-22T19:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "한밤중 충남 서천서 규모 3.6 지진…올해 최대 규모",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-22T20:24:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005459169?sid=102"
+    },
+    {
+     "title": "충남 서천 동쪽 9㎞ 지점서 규모 3.6 지진 발생",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-22T20:23:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014400957?sid=102"
+    },
+    {
      "title": "충남 서천 규모 3.6 지진 관련 전북 유감신고·문의 24건",
      "press": "newsis.com",
      "publishedAt": "2026-12-22T20:16:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014400955?sid=102"
-    },
-    {
-     "title": "한밤중 충남 서천 3.6 지진, 전북서도 '흔들림' 신고 잇따라...올 한반도...",
-     "press": "jbsori.com",
-     "publishedAt": "2026-12-22T20:16:00.000Z",
-     "link": "http://www.jbsori.com/news/articleView.html?idxno=18404"
-    },
-    {
-     "title": "충남 서천 지진 규모 3.6…올해 한반도 최대 규모에 중대본 비상 1단계·...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-22T19:52:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854392"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1152,
+  "flagged": 1153,
   "matched": 472,
   "avgLeadMin": 606,
   "recent": [
