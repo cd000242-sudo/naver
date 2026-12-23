@@ -1,0 +1,69 @@
+/* The plaza of the home page (CrowdStage.css) on the product and review pages. Only what differs is here. */
+.pz .cs-copy h1 { font-size: clamp(40px, 4.4vw, 64px); }
+@media (min-width: 961px) { .pz .cs-stage { min-height: min(560px, calc(100vh - 128px)); } }
+
+/* /products: the place is an outline until a post is laid on it. */
+.pz-post {
+    display: grid;
+    gap: 6px;
+    align-content: center;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 260px;
+    padding: 24px;
+    border: 3px dashed #1d1605;
+    border-radius: 14px;
+    text-align: center;
+    transition: background-color 420ms cubic-bezier(0.22, 1, 0.36, 1), border-color 420ms, box-shadow 420ms;
+}
+.pz-post.is-write, .pz-post.is-post { border-color: #fff; background: #fff; box-shadow: 0 14px 36px rgba(29, 22, 5, 0.26); }
+.pz-post .cs-detail { color: inherit; }
+.pz-says { margin-top: 8px; font-size: 26px; font-weight: 900; line-height: 1.3; letter-spacing: -0.035em; }
+.pz-lines { display: grid; gap: 8px; width: 78%; margin: 12px auto 0; }
+.pz-lines > * { display: block; height: 8px; border-radius: 4px; background: #d9d4c4; transform: scaleX(0); transform-origin: 0 50%; transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1); }
+.pz-lines > i:nth-child(2) { width: 92%; }
+.pz-lines > i:nth-child(3) { width: 64%; }
+.pz-lines > b { height: 34px; background: #f5b40a; }
+.is-write .pz-lines > *, .is-post .pz-lines > * { transform: none; }
+.is-write .pz-lines > *:nth-child(2) { transition-delay: 220ms; }
+.is-write .pz-lines > *:nth-child(3) { transition-delay: 440ms; }
+.is-write .pz-lines > *:nth-child(4) { transition-delay: 700ms; }
+.is-post .pz-lines > b { background: #0f7d65; }
+.pz-steps { display: flex; flex: none; gap: 4px; padding: 4px; border-radius: 12px; background: rgba(29, 22, 5, 0.1); }
+.pz-steps button {
+    min-height: 44px;
+    padding: 0 14px;
+    border: 0;
+    border-radius: 9px;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+}
+.pz-steps button.is-on { background: #1d1605; color: #fff; }
+.pz-steps button:focus-visible { outline: 3px solid #1d1605; outline-offset: 3px; }
+.pz-foot small { display: block; margin-left: 0; font-size: 13px; }
+.pz-foot > span { line-height: 1.35; }
+
+/* /reviews */
+.pz-quote { margin: 0; }
+.pz-quote blockquote { margin: 0; font-size: clamp(22px, 1.9vw, 26px); font-weight: 700; line-height: 1.42; letter-spacing: -0.03em; text-wrap: balance; }
+.pz-quote figcaption { margin-top: 8px; color: #545b63; font-size: 15px; }
+
+@media (max-width: 720px) {
+    .pz .cs-copy h1 { font-size: clamp(34px, 10.2vw, 44px); }
+    .pz-post { min-height: 208px; padding: 16px; }
+    .pz-says { font-size: 21px; }
+    .pz-lines { gap: 6px; margin-top: 8px; }
+    .pz-lines > b { height: 24px; }
+    .pz-quote blockquote { font-size: 20px; }
+    .pz-foot { right: 16px; height: auto; min-height: 56px; flex-wrap: wrap; gap: 6px 12px; padding-bottom: 8px; }
+    .pz-foot > span { padding-right: 56px; }
+    .pz:has(.pz-foot) .cs-stage { min-height: 470px; padding-bottom: 116px; }
+    .pz:has(.pz-foot) .cs-crowd { inset: 0 0 116px; height: calc(100% - 116px); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .pz-post, .pz-lines > * { transition: none; }
+}

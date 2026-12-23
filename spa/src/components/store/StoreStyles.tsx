@@ -27,34 +27,35 @@ function StoreStyles() {
             .st *, .st *::before, .st *::after { box-sizing: border-box; }
             .st :focus-visible { outline: 2px solid ${light.text}; outline-offset: 2px; }
 
-            .st-head { text-align: center; margin-bottom: 32px; }
-            .st-kicker { margin: 0 0 8px; font-size: ${type.meta}px; color: var(--st-mute); }
+            /* The yellow ground of the home page runs behind the heading and ends under the first card, which lies on it. */
+            .st-head { position: relative; isolation: isolate; text-align: center; margin-bottom: 40px; color: #1d1605; }
+            .st-head::before { content: ''; position: absolute; z-index: -1; top: -160px; bottom: -200px; left: 50%; width: 100vw; transform: translateX(-50%); background: #f5b40a; }
+            .st-kicker { margin: 0 0 8px; font-size: ${type.meta}px; color: inherit; }
             .st-head h1, .st-head h2 {
-                margin: 0 0 12px; font-size: ${type.h1}px; font-weight: 700; letter-spacing: -.02em; line-height: 1.25;
-                color: var(--st-ink);
+                margin: 0 0 12px; font-size: clamp(36px, 4.9vw, 68px); font-weight: 900; letter-spacing: -.045em; line-height: 1.15;
+                color: inherit;
             }
             /* Korean must not break inside a word: keep-all keeps words whole, balance evens the two lines. */
             .st-sub {
-                margin: 0 auto; max-width: 36em; color: var(--st-dim); font-size: ${type.body}px;
+                margin: 0 auto; max-width: 36em; color: inherit; font-size: ${type.body}px; font-weight: 500;
                 word-break: keep-all; overflow-wrap: break-word; text-wrap: balance;
             }
 
             .st-terms {
                 position: relative; display: inline-flex; margin-top: 24px; padding: 4px; gap: 4px; flex-wrap: wrap; justify-content: center;
-                border: 1px solid var(--st-line); border-radius: ${lightRadius.card}px; background: var(--st-raised);
+                border-radius: ${lightRadius.card}px; background: rgba(29, 22, 5, .1);
             }
             /* A minimum width keeps the three segments even; the note sits on its own line. */
             .st-terms button {
                 display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 0;
                 min-width: 96px; min-height: 48px; padding: 4px 16px; border: 0; border-radius: ${lightRadius.control}px;
-                background: transparent; color: var(--st-dim); font-family: inherit; font-size: ${type.small}px; font-weight: 500;
+                background: transparent; color: inherit; font-family: inherit; font-size: ${type.small}px; font-weight: 600;
                 position: relative; z-index: 1; cursor: pointer; white-space: nowrap; line-height: 1.3;
                 transition: color ${ease};
             }
-            .st-terms button:hover { color: var(--st-ink); }
             /* The dark fill is the sliding .lp-seg-ink pill (motion.css), not the button itself. */
             .st-terms button.on { color: ${light.onBtn}; font-weight: 600; }
-            .st-terms em { font-style: normal; font-size: ${type.meta}px; font-weight: 400; margin: 0; color: var(--st-mute); }
+            .st-terms em { font-style: normal; font-size: ${type.meta}px; font-weight: 400; margin: 0; color: inherit; }
             .st-terms button.on em { color: rgba(255, 255, 255, .82); }
 
             .st-dday {

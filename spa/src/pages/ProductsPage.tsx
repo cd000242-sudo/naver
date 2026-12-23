@@ -1,10 +1,10 @@
 import { LdbOffer, LdbShowcase } from '../components/products/LdbOffer';
 import { useEffect, useMemo, useState } from 'react';
-import SplitWords from '../components/motion/SplitWords';
+import ProductPlaza from '../components/plaza/ProductPlaza';
 import { Link } from 'react-router-dom';
 import HeroFilm from '../components/products/HeroFilm';
 import ProductPageStyles from '../components/products/ProductPageStyles';
-import { CloseBand, FaqList, HeroActions, ProofStrip, ReviewQuotes, VsPanel } from '../components/products/ProductBlocks';
+import { CloseBand, FaqList, ProofStrip, ReviewQuotes, VsPanel } from '../components/products/ProductBlocks';
 import { ArrowRight } from '../components/products/ProductIcons';
 import { BandPrice, PriceTable, ProductBand, ProductsExtrasStyles, type BandClip, type BandShot } from '../components/products/ProductsExtras';
 import { applyStoreOverrides, individualTotal, sellableProducts, singleProducts, won, type Product } from '../lib/productCatalog';
@@ -131,14 +131,21 @@ function ProductsPage() {
         <main className="pp">
             <ProductPageStyles />
             <ProductsExtrasStyles />
-            <section className="pp-hero">
+            <ProductPlaza>
+                <h1 id="products-title">찾고, 쓰고, 올리는<br />블로그로 버는 데<br />필요한 도구</h1>
+                <p>키워드를 찾는 LEWORD, 글을 써서 올리는 Better Life Naver와 Orbit입니다.</p>
+                <div className="cs-actions">
+                    <Link className="cs-btn is-main" to="/pricing">상점에서 고르기</Link>
+                    <Link className="cs-btn" to="/leword">LEWORD 맛보기</Link>
+                </div>
+            </ProductPlaza>
+            <section className="pp-hero is-below">
                 <div className="pp-wrap">
                     <div className="pp-hero-grid">
                         <div className="pp-hero-copy">
-                            <HeroFilm />
-                            <h1><SplitWords text="찾고, 쓰고, 올리는" /><br /><em><SplitWords text="블로그로 버는 데" offset={3} /><br /><SplitWords text="필요한 도구" offset={6} /></em></h1>
+                            <h2 className="pp-h2">하나씩 사도 되고, 한 번에 써도 됩니다</h2>
                             <p className="pp-hero-sub">키워드를 찾는 LEWORD, 네이버에 올리는 Better Life Naver, 워드프레스 · 티스토리 · 블로그스팟을 맡는 Orbit. 올인원 1년 이상이면 Chrome 확장 프로그램 LDB 워커도 함께 씁니다.</p>
-                            <HeroActions primary={{ to: '/pricing', label: '상점에서 고르기' }} secondary={{ to: '/leword', label: 'LEWORD 맛보기' }} />
+                            <HeroFilm />
                             <Link to="/ldb-worker" className="pp-pb-link">Chrome 확장 프로그램 LDB 워커 보기 <ArrowRight /></Link>
                         </div>
                         {bundle && bundleYearly > 0 && (

@@ -22,6 +22,7 @@ export default function ProductPageStyles() {
 
 /* First screen: promise on the left, comparison panel on the right. The fixed menu bar covers the top. */
 .pp-hero { padding:144px 0 48px; }
+.pp-hero.is-below { padding-top:80px; }
 .pp-hero-grid { display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:64px; align-items:center; }
 .pp-hero h1 { font-size:${type.h1}px; line-height:1.25; letter-spacing:-.02em; font-weight:700; margin:0 0 24px; text-wrap:balance; }
 .pp-hero h1 em { font-style:normal; color:var(--pp-gold); }

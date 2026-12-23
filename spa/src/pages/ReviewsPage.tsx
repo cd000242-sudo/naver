@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ChangeEvent, type CSSProperties } from 'react';
-import SplitWords from '../components/motion/SplitWords';
+import ReviewPlaza from '../components/plaza/ReviewPlaza';
 import { mergeAdsenseProofs } from '../lib/adsenseProofs';
 import { isValidEmail, isValidPhone, maskContactText, maskEmail, maskPhone } from '../lib/privacy';
 import {
@@ -363,39 +363,22 @@ function ReviewsPage() {
 
     return (
         <div style={{ position: 'relative', zIndex: 1 }}>
-            <section className="reviews-page-shell" style={{ padding: '120px 24px 96px', maxWidth: 1200, margin: '0 auto' }}>
-                <div className="reviews-page-head" style={{ display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', gap: 24, marginBottom: 64, flexWrap: 'wrap' }}>
-                    <div>
-                        <h1 style={{ fontSize: typeScale.h1, lineHeight: 1.2, fontWeight: 700, margin: '0 0 12px', letterSpacing: 0, color: light.text }}><SplitWords text="실제 사용자 후기" /></h1>
-                        <p style={{ color: light.textSecondary, fontSize: typeScale.body, lineHeight: 1.7, margin: 0 }}>수익인증 이미지/동영상과 후기 글이 함께 등록된 실제 후기만 보여드립니다.</p>
-                    </div>
-                    <button
-                        type="button"
-                        className="lp-lift lp-sheen"
-                        onClick={() => { setModalOpen(true); setMsg(null); }}
-                        style={{
-                            minHeight: 48,
-                            padding: '12px 24px',
-                            borderRadius: lightRadius.control,
-                            border: 'none',
-                            background: light.accent,
-                            color: light.onAccent,
-                            fontSize: typeScale.body,
-                            fontWeight: 600,
-                            cursor: 'pointer',
-                        }}
-                    >
-                        후기 작성
-                    </button>
+            <ReviewPlaza reviews={testimonials}>
+                <h1 id="reviews-title">실제 사용자<br />후기</h1>
+                <p>수익인증 이미지나 동영상과 함께 등록된 실제 후기만 보여드립니다.</p>
+                <div className="cs-actions">
+                    <button type="button" className="cs-btn is-main" onClick={() => { setModalOpen(true); setMsg(null); }}>후기 작성</button>
+                    <a className="cs-btn" href="#review-proofs">수익 인증 보기</a>
                 </div>
-
+            </ReviewPlaza>
+            <section className="reviews-page-shell" style={{ padding: '64px 24px 96px', maxWidth: 1200, margin: '0 auto' }}>
                 {/*
                   * 수익 인증 — 후기 판이 곧 수익인증 판이다(사장님 지시 2026-08-23
                   * "수익인증은 후기로 가야 되고 탭도 수익인증 및 후기로"). 사용자 후기
                   * 앞에 세운다. 네이버 조회수·방문자 인증과 애드센스 성과를 함께 둔다 —
                   * 전부 화면 그대로이고 여기서 만든 수치는 없다.
                   */}
-                <div className="rv-sec">
+                <div className="rv-sec" id="review-proofs">
                     <h2>수익 인증</h2>
                     <span>네이버 조회수·방문자와 애드센스 화면 실측 그대로입니다</span>
                 </div>
@@ -496,7 +479,7 @@ function ReviewsPage() {
                 .rv-empty h2 { margin: 0 0 8px; font-size: ${typeScale.h3}px; font-weight: 600; color: ${light.text}; }
                 .rv-empty p { margin: 0; }
 
-                .rv-sec { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: 0 0 20px; }
+                .rv-sec { scroll-margin-top: 96px; display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: 0 0 20px; }
                 .rv-sec h2 { margin: 0; font-size: ${typeScale.h3}px; font-weight: 600; letter-spacing: 0; color: ${light.text}; }
                 .rv-sec span { color: ${light.textSecondary}; font-size: ${typeScale.small}px; }
 
@@ -551,9 +534,7 @@ function ReviewsPage() {
                 }
 
                 @media (max-width: 640px) {
-                    .reviews-page-shell { padding: 104px 16px 64px !important; }
-                    .reviews-page-head { align-items: flex-start !important; margin-bottom: 40px !important; }
-                    .reviews-page-head h1 { font-size: ${typeScale.h1Mobile}px !important; }
+                    .reviews-page-shell { padding: 40px 16px 64px !important; }
                     .reviews-page-head button { width: 100%; }
                     .rv-proofs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 48px; }
                     .rv-proofs img { height: 132px; }
