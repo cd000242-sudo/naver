@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-23T01:21:56.825Z",
+ "builtAt": "2026-12-23T01:32:00.573Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 15,
  "candidates": [
   {
    "keyword": "서천서 3.6 지진",
@@ -16,29 +16,62 @@
     "nate"
    ],
    "articles90": 36,
-   "recent20": 9,
+   "recent20": 7,
    "press": 31,
-   "firstArticleAt": "2026-12-22T23:56:00.000Z",
+   "firstArticleAt": "2026-12-23T00:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "충남 서천서 규모 3.6 지진…유감 신고 52건·인명 피해 없어",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-23T01:18:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098458"
+     "title": "충남 서천 3.6 규모 지진...올해 최대 규모",
+     "press": "newspost.kr",
+     "publishedAt": "2026-12-23T01:28:00.000Z",
+     "link": "https://www.newspost.kr/news/articleView.html?idxno=228770"
     },
     {
-     "title": "원안위 \"충남 서천 규모 3.6 지진, 원자로 안전에 영향 없어\"",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-23T01:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412530?sid=102"
+     "title": "충남 서천 밤중 규모 3.6 지진…'그릇·창문 깨질 정도' 흔들림",
+     "press": "gokorea.kr",
+     "publishedAt": "2026-12-23T01:28:00.000Z",
+     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890222"
     },
     {
-     "title": "원안위 \"서천 지진, 원자로 안전에 영향 없어\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-23T01:16:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000939030?sid=101"
+     "title": "서천서 규모 3.6 지진…충남·전북 등 '유감신고 52건'",
+     "press": "bzeronews.com",
+     "publishedAt": "2026-12-23T01:22:00.000Z",
+     "link": "https://www.bzeronews.com/news/articleView.html?idxno=827125"
+    }
+   ]
+  },
+  {
+   "keyword": "영화",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 16,
+   "recent20": 10,
+   "press": 15,
+   "firstArticleAt": "2026-12-23T01:04:00.000Z",
+   "exclusive": true,
+   "capped": true,
+   "samples": [
+    {
+     "title": "김민호 “<신병>을 사랑해 준 분들께 선물 같은 영화” <신병 더 무비: ...",
+     "press": "movist.com",
+     "publishedAt": "2026-12-23T01:26:00.000Z",
+     "link": "http://www.movist.com/movist3d/view.asp?type=13&id=atc000000013167"
+    },
+    {
+     "title": "1694만 명 봤는데…크리스마스 당일 안방극장 찾아오는 '한국 영화'",
+     "press": "wikitree.co.kr",
+     "publishedAt": "2026-12-23T01:26:00.000Z",
+     "link": "https://www.wikitree.co.kr/articles/1185590"
+    },
+    {
+     "title": "영화 해리포터, 1-5편 쿠팡플레이 인기작 탑20 동시 진입",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-23T01:24:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612230158"
     }
    ]
   },
@@ -48,7 +81,7 @@
     "nate"
    ],
    "articles90": 20,
-   "recent20": 1,
+   "recent20": 0,
    "press": 15,
    "firstArticleAt": "2026-12-23T00:05:00.000Z",
    "exclusive": false,
@@ -75,50 +108,23 @@
    ]
   },
   {
-   "keyword": "영화",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 12,
-   "recent20": 12,
-   "press": 12,
-   "firstArticleAt": "2026-12-23T01:04:00.000Z",
-   "exclusive": true,
-   "capped": true,
-   "samples": [
-    {
-     "title": "닌텐도, 실사 영화 ‘젤다의 전설’ 첫 예고편 공개…새해 4월 28일 국내...",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-23T01:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002450696?sid=105"
-    },
-    {
-     "title": "실사 영화 '젤다의 전설', 내년 4월 28일 韓 개봉… 美보다 이틀 빨라",
-     "press": "it.chosun.com",
-     "publishedAt": "2026-12-23T01:18:00.000Z",
-     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003999"
-    },
-    {
-     "title": "단양 배경 영화 '엄마가 매일' 29일 시사회… 지역 풍경 스크린에 담아",
-     "press": "cctimes.kr",
-     "publishedAt": "2026-12-23T01:16:00.000Z",
-     "link": "http://www.cctimes.kr/news/articleView.html?idxno=943848"
-    }
-   ]
-  },
-  {
    "keyword": "장동혁 대표 대법원장",
    "sources": [
     "nate"
    ],
-   "articles90": 19,
-   "recent20": 3,
-   "press": 12,
-   "firstArticleAt": "2026-12-22T23:52:00.000Z",
+   "articles90": 18,
+   "recent20": 1,
+   "press": 11,
+   "firstArticleAt": "2026-12-23T00:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "이재오 \"'장동혁, 마음 비우라'했더니 듣는 둥 마는 둥, '내 갈 길 가겠...",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-23T01:21:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004223133?sid=100"
+    },
     {
      "title": "[전격시사] 조갑제 조갑제닷컴 대표 - “학생들이 정치인들에게 민주주...",
      "press": "news.kbs.co.kr",
@@ -130,12 +136,6 @@
      "press": "newscj.com",
      "publishedAt": "2026-12-23T01:04:00.000Z",
      "link": "https://www.newscj.com/news/articleView.html?idxno=3459826"
-    },
-    {
-     "title": "\"민주당의 자책골\" 상황에도 고립되는 장동혁",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-23T01:02:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540462?sid=100"
     }
    ]
   },
@@ -173,34 +173,34 @@
    ]
   },
   {
-   "keyword": "국제유가 중동 충돌 급등",
+   "keyword": "환승연애5 1월 27일 공개",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
    "articles90": 6,
    "recent20": 0,
    "press": 6,
-   "firstArticleAt": "2026-12-22T23:54:00.000Z",
-   "exclusive": false,
+   "firstArticleAt": "2026-12-23T00:18:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "중동 무력 충돌 격화에 국제유가 3%대 급등",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-23T00:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543925?sid=104"
+     "title": "재결합→결혼 커플만 두 쌍…‘환승연애5’, 1월 27일 돌아온다",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-23T00:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003816303"
     },
     {
-     "title": "[국제유가] 중동 무력 충돌 격화에 3%대 급등…브렌트유 94달러 육박",
-     "press": "segyebiz.com",
+     "title": "\"이딴 거\"의 귀환…'환승연애5', 1월 27일 공개",
+     "press": "news.tf.co.kr",
      "publishedAt": "2026-12-23T00:36:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261223504079?OutUrl=naver"
+     "link": "https://m.entertain.naver.com/article/629/0000564532"
     },
     {
-     "title": "“사우디 에너지 시설 공격” 후티 반군 주장에 국제유가 급등",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-23T00:22:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74730"
+     "title": "'환승연애5', 제작진·패널 그대로…1월 27일 공개",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-23T00:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332107"
     }
    ]
   },
@@ -209,10 +209,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 2,
+   "articles90": 6,
+   "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-22T23:56:00.000Z",
+   "firstArticleAt": "2026-12-23T00:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -235,11 +235,43 @@
      "link": "https://n.news.naver.com/mnews/article/277/0005860080?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "국제유가 중동 충돌 급등",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-23T00:14:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중동 무력 충돌 격화에 국제유가 3%대 급등",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-23T00:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543925?sid=104"
+    },
+    {
+     "title": "[국제유가] 중동 무력 충돌 격화에 3%대 급등…브렌트유 94달러 육박",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-23T00:36:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261223504079?OutUrl=naver"
+    },
+    {
+     "title": "“사우디 에너지 시설 공격” 후티 반군 주장에 국제유가 급등",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-23T00:22:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74730"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1159,
+  "flagged": 1158,
   "matched": 476,
   "avgLeadMin": 679,
   "recent": [
