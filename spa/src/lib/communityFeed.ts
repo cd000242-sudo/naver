@@ -12,6 +12,7 @@ import { FEED_PAGE_SIZE, answerKnowsNotice, countsForOldServer, isInvalidBoardRe
 import { loadNewsSplit, markNoticeBoardNew, markNoticeBoardOld, noticeBoardIsOld } from './communityNoticeCompat';
 import { ALL_BOARD, BOARD_ORDER, mergeBoardPages, type SortKey } from './communityModel.mjs';
 import { GREETING_BOARD, LEVELUP_BOARD, SECRET_BOARD } from './communitySecret.mjs';
+import { noteScreenAnswer } from './communityNewsStore';
 import { normalizePlatform } from './communityPlatform.mjs';
 import { loadCommunitySession, normalizeProfile } from './communitySession';
 
@@ -160,6 +161,7 @@ async function loadFresh(view: FeedView, wants: LegacyWants): Promise<FeedLoad> 
     const verdict = judgeFeedReply(result);
     if (verdict === 'use' && result.ok) {
         adoptProfile((result as { profile?: unknown }).profile);
+        noteScreenAnswer(result);
         const bundle = fromFeedAnswer(result);
         if (answerKnowsNotice(result)) {
             markNoticeBoardNew();

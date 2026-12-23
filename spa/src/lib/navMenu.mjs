@@ -66,7 +66,7 @@ const COMMUNITY_ENTRIES = Object.freeze(boardList(null).flatMap((board) => (boar
 /** The 질문하기 board as its own menu item (desktop bar and phone list). */
 const QNA_PATH = communityPath({ board: 'qna' });
 
-/** Desktop bar. Groups open a dropdown; the notice badge rides on the Community group. */
+/** Desktop bar. Groups open a dropdown; the number of new posts and comments rides on the Community group. */
 export const NAV_ITEMS = Object.freeze([
     link('home', '홈', '/'),
     // [2026-11-25] The community sits right next to Home (the dropdown and its new-notice badge moved as they were).

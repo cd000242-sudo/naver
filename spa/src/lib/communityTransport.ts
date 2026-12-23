@@ -72,6 +72,8 @@ const post = (url: string, body: Record<string, unknown>): Route => ({
     url, init: { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) },
 });
 
+/** The edge copy only: for a number the page can live without, so it never costs Apps Script a second call. */
+export const edgeRoute = (body: Record<string, unknown>): Route => post(EDGE_URL, body);
 /** Every call that is not a read: Apps Script, once. */
 export const directRoutes = (body: Record<string, unknown>): Route[] => [post(GAS_URL, body)];
 /** A member's read: the token goes to Apps Script only, never to the edge. */

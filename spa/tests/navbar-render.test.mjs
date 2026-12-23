@@ -27,7 +27,7 @@ function load(path, hooks, env) {
         if (id.endsWith('.css')) return {};
         if (id.endsWith('.svg')) return { default: id };
         if (id.endsWith('lib/siteOps')) return { GAS_URL: 'https://gas.invalid/exec' };
-        if (id.endsWith('lib/useNoticeAlerts')) return { useUnseenNoticeCount: () => env.unseen };
+        if (id.endsWith('lib/useCommunityNews')) return { useCommunityNews: () => env.news };
         if (id.endsWith('lib/useNewBoards')) return { useNewBoards: () => env.newBoards };
         if (id.startsWith('.')) {
             for (const extension of ['', '.tsx', '.ts', '.mjs', '.js']) {
@@ -41,7 +41,7 @@ function load(path, hooks, env) {
 }
 
 /** Render the real Navbar at `path`; `forced` pre-sets the reducer state, `session` fakes the stored login. */
-function render(path, { forced = {}, unseen = 0, session = null, community = null, newBoards = {} } = {}) {
+function render(path, { forced = {}, news = { count: 0, fresh: false, title: '' }, session = null, community = null, newBoards = {} } = {}) {
     const hooks = { ...React, useReducer: (reducer, init, initFn) => React.useReducer(reducer, { ...(initFn ? initFn(init) : init), ...forced }) };
     globalThis.localStorage = {
         getItem: (key) => {
@@ -52,7 +52,7 @@ function render(path, { forced = {}, unseen = 0, session = null, community = nul
         setItem() {}, removeItem() {},
     };
     try {
-        const { default: Navbar } = load('../src/components/Navbar.tsx', hooks, { unseen, newBoards });
+        const { default: Navbar } = load('../src/components/Navbar.tsx', hooks, { news, newBoards });
         const { MemoryRouter } = require('react-router-dom');
         return renderToStaticMarkup(React.createElement(MemoryRouter, { initialEntries: [path] }, React.createElement(Navbar)));
     } finally {
@@ -204,19 +204,21 @@ test('phone sheet order: login + free trial first, then headed groups, every row
     assert.equal(tagsOf(sheet, 'details').length, 0, 'no accordions');
 });
 
-test('new-notice badge sits on the Community group (bar button, sheet heading), not on Home', () => {
-    const html = render('/', { unseen: 2 });
+// [2026-12-23 사장님] 읽어도 안 지워지던 "5"(공지 안 읽은 수) 대신, 마지막으로 본 뒤 올라온 새 글 + 새 댓글 수.
+test('the number of new posts and comments sits on the Community group (bar button, sheet heading), not on Home', () => {
+    const html = render('/', { news: { count: 12, fresh: false, title: '새 글 2개 · 새 댓글 10개' } });
     const { bar, sheet } = regions(html);
     const onBar = bar.slice(bar.indexOf('aria-controls="site-nav-drop-community"'));
-    assert.match(onBar.slice(0, 900), /role="status"[^>]*aria-label="새 소식 2건"/);
+    assert.match(onBar.slice(0, 900), /role="status"[^>]*aria-label="새 글 2개 · 새 댓글 10개"[^>]*>12</);
     const onSheet = sheet.slice(sheet.indexOf('site-nav-sheet-group">커뮤니티'));
-    assert.match(onSheet.slice(0, 700), /role="status"[^>]*aria-label="새 소식 2건"/);
+    assert.match(onSheet.slice(0, 700), /role="status"[^>]*aria-label="새 글 2개 · 새 댓글 10개"[^>]*>12</);
     for (const region of [bar, sheet]) {
         const homeTag = tagsOf(region, 'a').find((tag) => attr(tag, 'href') === '/' && /site-nav-(link|sheet-item)/.test(tag));
         const from = region.indexOf(homeTag);
         assert.doesNotMatch(region.slice(from, region.indexOf('</a>', from)), /role="status"/);
     }
-    assert.doesNotMatch(render('/', { unseen: 0 }), /role="status"/);
+    assert.doesNotMatch(render('/'), /role="status"/);
+    assert.match(render('/', { news: { count: 140, fresh: false, title: '' } }), /role="status"[^>]*>99\+</);
 });
 
 /** The markup of the first link of `kind` that points at `href` (a part of it, e.g. `?board=free`), up to its closing tag. */
@@ -251,14 +253,22 @@ test('NEW! mark: no news on any board, no mark anywhere', () => {
 
 // [2026-11-25 사장님] 공지사항 줄의 숫자 동그라미는 같은 노란 NEW! 로 — 윗 메뉴 `커뮤니티` 탭의 숫자는 그대로.
 test('the 공지사항 row shows NEW! instead of the number, while the Community tab keeps its number', () => {
-    const { bar, sheet } = regions(render('/', { unseen: 3, newBoards: { notice: true } }));
+    const { bar, sheet } = regions(render('/', { news: { count: 3, fresh: false, title: '새 글 3개' }, newBoards: { notice: true } }));
     for (const [region, kind] of [[bar, 'site-nav-drop-item'], [sheet, 'site-nav-sheet-item']]) {
         const row = rowOf(region, kind, '?board=notice');
         assert.equal(marks(row), 1);
         assert.doesNotMatch(row, /role="status"|새 소식/, 'no number circle on the row');
     }
-    assert.match(bar.slice(bar.indexOf('aria-controls="site-nav-drop-community"')).slice(0, 900), /role="status"[^>]*aria-label="새 소식 3건"/);
-    assert.match(sheet.slice(sheet.indexOf('site-nav-sheet-group">커뮤니티')).slice(0, 700), /role="status"[^>]*aria-label="새 소식 3건"/);
+    assert.match(bar.slice(bar.indexOf('aria-controls="site-nav-drop-community"')).slice(0, 900), /role="status"[^>]*aria-label="새 글 3개"/);
+    assert.match(sheet.slice(sheet.indexOf('site-nav-sheet-group">커뮤니티')).slice(0, 700), /role="status"[^>]*aria-label="새 글 3개"/);
+});
+
+test('someone who has never opened the community sees NEW! on the group instead of a number', () => {
+    const { bar, sheet } = regions(render('/', { news: { count: 0, fresh: true, title: '' } }));
+    assert.match(bar, /aria-controls="site-nav-drop-community">커뮤니티<span class="new-mark"/);
+    assert.match(sheet, /site-nav-sheet-group">커뮤니티<span class="new-mark"/);
+    assert.equal(marks(bar) + marks(sheet), 2, 'nowhere else');
+    assert.doesNotMatch(bar + sheet, /role="status"/);
 });
 
 // [2026-11-25 사장님] 구매하기 단추는 녹색 강조(클래스 하나), 시크릿 클래스 줄은 은빛 — 다른 곳엔 붙지 않는다.

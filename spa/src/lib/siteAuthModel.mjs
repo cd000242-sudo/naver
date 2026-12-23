@@ -70,7 +70,15 @@ export function validateSignup({ userId, password, passwordConfirm, nickname }) 
 
 /** The signup form with its phone block: account fields first, then the number, then the code. */
 export function validateSignupWithPhone(form) {
-    return validateSignup(form) || validatePhone(form?.phone) || validateAuthCode(form?.code);
+    return validateSignup(form) || validateOptionalEmail(form?.email) || validatePhone(form?.phone) || validateAuthCode(form?.code);
+}
+
+/** The same shape the server accepts (communityEmailClean_). Left empty is fine. */
+const EMAIL_PATTERN = /^[A-Za-z0-9._%+-]{1,64}@[A-Za-z0-9.-]{1,180}\.[A-Za-z]{2,24}$/;
+
+export function validateOptionalEmail(value) {
+    const text = String(value ?? '').trim();
+    return text === '' || EMAIL_PATTERN.test(text) ? '' : '이메일 주소를 다시 확인해 주세요. 비워 두셔도 돼요.';
 }
 
 /** Shown above the license-code field (agreed wording). `bold` parts are rendered as <strong>. */

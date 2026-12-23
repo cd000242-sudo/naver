@@ -4,12 +4,12 @@ import {
     INITIAL_MENU_STATE, NAV_BREAKPOINT, NAV_CTA, NAV_ITEMS,
     isNavPathActive, menuReducer, type NavLinkItem,
 } from '../lib/navMenu.mjs';
-import { useUnseenNoticeCount } from '../lib/useNoticeAlerts';
+import { useCommunityNews, type MenuNews } from '../lib/useCommunityNews';
 import { useNewBoards } from '../lib/useNewBoards';
 import NavDropdown from './NavDropdown';
 import NavMobileMenu from './NavMobileMenu';
 import { NavAccountBar, useNavAccount } from './NavAccount';
-import NewBadge from './NewBadge';
+import CommunityNewsMark from './CommunityNewsMark';
 import '../styles/navbar.css';
 
 /**
@@ -25,7 +25,7 @@ function Navbar() {
     const rootRef = useRef<HTMLElement>(null);
     const burgerRef = useRef<HTMLButtonElement>(null);
     const { pathname, search } = useLocation();
-    const unseenNotices = useUnseenNoticeCount();
+    const news = useCommunityNews();
     const newBoards = useNewBoards();
     const account = useNavAccount(pathname);
 
@@ -89,9 +89,9 @@ function Navbar() {
                         {NAV_ITEMS.map((item) => (
                             <li key={item.key}>
                                 {item.type === 'group' ? (
-                                    <NavDropdown item={item} pathname={pathname} search={search} unseenNotices={unseenNotices} newBoards={newBoards} open={state.dropdown === item.key} dispatch={dispatch} />
+                                    <NavDropdown item={item} pathname={pathname} search={search} news={news} newBoards={newBoards} open={state.dropdown === item.key} dispatch={dispatch} />
                                 ) : (
-                                    <NavBarLink item={item} pathname={pathname} search={search} unseenNotices={unseenNotices} onNavigate={closeAll} />
+                                    <NavBarLink item={item} pathname={pathname} search={search} news={news} onNavigate={closeAll} />
                                 )}
                             </li>
                         ))}
@@ -119,18 +119,18 @@ function Navbar() {
                 </div>
             </div>
 
-            <NavMobileMenu open={state.mobileOpen} pathname={pathname} search={search} unseenNotices={unseenNotices} newBoards={newBoards} account={account} onClose={closeAll} />
+            <NavMobileMenu open={state.mobileOpen} pathname={pathname} search={search} news={news} newBoards={newBoards} account={account} onClose={closeAll} />
         </header>
     );
 }
 
-function NavBarLink({ item, pathname, search, unseenNotices, onNavigate }: { item: NavLinkItem; pathname: string; search: string; unseenNotices: number; onNavigate: () => void }) {
+function NavBarLink({ item, pathname, search, news, onNavigate }: { item: NavLinkItem; pathname: string; search: string; news: MenuNews; onNavigate: () => void }) {
     // The address query matters for a target like /community?board=qna (a plain page link ignores it).
     const current = isNavPathActive(item.to, pathname, search);
     return (
         <Link className={`site-nav-link${item.featured ? ' site-nav-link-featured' : ''}${item.accent ? ` site-nav-link-${item.accent}` : ''}`} to={item.to} aria-current={current ? 'page' : undefined} onClick={onNavigate}>
             {item.label}
-            {item.badge && <NewBadge count={unseenNotices} size="md" />}
+            {item.badge && <CommunityNewsMark news={news} />}
         </Link>
     );
 }

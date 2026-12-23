@@ -1,7 +1,7 @@
 import { useId } from 'react';
 import { Link } from 'react-router-dom';
 import type { CodeSender } from '../../lib/useCodeSender';
-import { formatPhoneInput, normalizeCode, sendButtonLabel } from '../../lib/phoneAuthModel.mjs';
+import { PHONE_KEEP_NOTE, formatPhoneInput, normalizeCode, sendButtonLabel } from '../../lib/phoneAuthModel.mjs';
 import AuthField from './AuthField';
 
 type Props = {
@@ -41,6 +41,7 @@ function PhoneCodeFields({ phone, code, onPhone, onCode, sender, hint, links = [
                     </button>
                 </div>
                 {hint ? <small>{hint}</small> : null}
+                <small>{PHONE_KEEP_NOTE} <Link to="/privacy">개인정보처리방침</Link></small>
             </div>
             {message ? (
                 <p className={message.tone === 'ok' ? 'lp-note' : 'lp-error'} role={message.tone === 'ok' ? 'status' : 'alert'}>{message.text}</p>

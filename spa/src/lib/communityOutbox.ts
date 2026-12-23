@@ -5,6 +5,7 @@
  */
 import { boardApi, newRequestId, type ApiResult } from './communityApi';
 import { normalizeComment, type AuthorGrade, type CommentItem } from './communityData';
+import { noteOwnComment } from './communityNewsStore';
 
 export type Author = { nickname: string; grade: AuthorGrade | null; isOperator: boolean; avatarKey?: string };
 
@@ -90,6 +91,7 @@ async function deliver(port: CommentPort, item: CommentItem, postId: string, wri
         result = { ok: false, code: 'NETWORK', message: '연결에 실패했어요. 인터넷을 확인해 주세요.' };
     }
     if (result.ok) {
+        noteOwnComment(); // my own comment is not "new" in the top menu
         const stored = normalizeComment((result as { comment?: unknown }).comment);
         const { delivery: _sending, failure: _none, ...settled } = item;
         void _sending; void _none;

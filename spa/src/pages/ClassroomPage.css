@@ -150,6 +150,7 @@
 .cr-upcoming h2 {font-size:32px;letter-spacing:-.04em}
 .cr-upcoming p {font-size:17px;color:#dbe7e4;margin:12px 0 30px;line-height:1.6}
 .cr-upcoming a {width:fit-content;margin:auto;background:#ffda4a;color:#16231e;padding:14px 20px;border-radius:12px;font-weight:740;font-size:16px;gap:10px}
+.cr-upcoming a+a {margin-top:12px;background:none;color:white;border:1px solid #ffffff66}
 @media(max-width:1120px){
     .classroom {width:calc(100% - 48px)}
     .cr-copy {width:56%;padding:34px 0 37px 4%}

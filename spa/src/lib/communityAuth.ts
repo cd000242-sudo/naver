@@ -42,10 +42,11 @@ function failedSignup(result: { code: string; message: string; retryAfterSec?: u
 }
 
 /** Signup needs the phone and the 6-digit code the server texted to it (one number, one account). */
-export async function signupCommunity(input: { userId: string; password: string; nickname: string; phone: string; code: string }): Promise<AuthOutcome> {
+export async function signupCommunity(input: { userId: string; password: string; nickname: string; phone: string; code: string; email?: string }): Promise<AuthOutcome> {
+    const email = (input.email ?? '').trim();
     const result = await callCommunity(COMMUNITY_ACTIONS.signup, {
         userId: input.userId.trim(), password: input.password, nickname: input.nickname.trim(),
-        phone: normalizePhone(input.phone), code: normalizeCode(input.code),
+        phone: normalizePhone(input.phone), code: normalizeCode(input.code), ...(email ? { email } : {}),
     });
     return result.ok ? adopt(result) : failedSignup(result);
 }

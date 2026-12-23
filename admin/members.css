@@ -1,0 +1,13 @@
+/* 회원 screen: search row, and the box a row opens for a temporary password. */
+.mb-find { display: flex; gap: 8px; flex: 1 1 320px; }
+/* The header stacks on phones; the basis above would become a height there. */
+@media (max-width: 768px) { .mb-find { flex: none; width: 100%; } }
+.mb-find .search-input { flex: 1 1 auto; min-width: 0; }
+.mb-find .btn { flex: none; white-space: nowrap; }
+.mb-filter { padding: 12px 20px 0; }
+.mb-desk { grid-column: 1 / -1; padding: 16px; border: 1px solid var(--line); border-radius: var(--r-card); background: var(--raised); font-size: 15px; line-height: 1.6; }
+.mb-desk p { margin: 0 0 8px; }
+.mb-pass { display: inline-block; margin-left: 8px; font-size: 24px; font-weight: 600; letter-spacing: .06em; color: var(--text); user-select: all; }
+.mb-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.mb-pager { display: flex; align-items: center; justify-content: center; gap: 16px; padding: 16px; }
+.mb-pager:empty { display: none; }

@@ -17,7 +17,7 @@ function PrivacyPage() {
     }, []);
 
     return (
-        <LegalLayout title="개인정보처리방침" effective="시행일: 2026년 3월 24일 (최종 수정)">
+        <LegalLayout title="개인정보처리방침" effective="시행일: 2026년 12월 23일 (최종 수정)">
             <h2 style={{ ...h2, marginTop: 0 }}>1. 수집하는 개인정보</h2>
             <table style={table}>
                 <thead>
@@ -28,7 +28,10 @@ function PrivacyPage() {
                     </tr>
                 </thead>
                 <tbody>
-                    <tr><td style={td}>이메일 주소 (선택)</td><td style={td}>라이선스 코드 백업 발송</td><td style={td}>발송 후 즉시 파기</td></tr>
+                    <tr><td style={td}>아이디, 비밀번호(암호화), 닉네임</td><td style={td}>회원 가입과 로그인, 커뮤니티 이용</td><td style={td}>탈퇴 요청 시까지</td></tr>
+                    <tr><td style={td}>휴대폰 번호</td><td style={td}>본인 확인, 중복 가입 방지, 아이디·비밀번호 문의 응대</td><td style={td}>탈퇴 요청 시까지</td></tr>
+                    <tr><td style={td}>이메일 주소 (선택, 회원 가입 시)</td><td style={td}>아이디·비밀번호 문의 안내</td><td style={td}>탈퇴 요청 시까지</td></tr>
+                    <tr><td style={td}>이메일 주소 (구매·무료 체험 시)</td><td style={td}>라이선스 코드 발송, 결제와 이용 안내</td><td style={td}>삭제 요청 시까지</td></tr>
                     <tr><td style={td}>결제 정보</td><td style={td}>결제 처리 (토스페이먼츠 위탁)</td><td style={td}>관련 법령에 따름</td></tr>
                     <tr><td style={td}>주문번호, 결제일시</td><td style={td}>주문 내역 관리 및 고객 지원</td><td style={td}>5년 (전자상거래법)</td></tr>
                 </tbody>
@@ -44,6 +47,8 @@ function PrivacyPage() {
                 </thead>
                 <tbody>
                     <tr><td style={td}>토스페이먼츠 주식회사</td><td style={td}>결제 처리</td></tr>
+                    <tr><td style={td}>솔라피(SOLAPI)</td><td style={td}>인증번호 문자 발송</td></tr>
+                    <tr><td style={td}>Google LLC</td><td style={td}>회원 정보 보관 (Google 스프레드시트)</td></tr>
                 </tbody>
             </table>
 
@@ -57,7 +62,7 @@ function PrivacyPage() {
             <ul style={ul}>
                 <li>결제 정보는 토스페이먼츠의 PCI-DSS 인증 시스템에서 처리됩니다.</li>
                 <li>라이선스 코드는 접근 권한이 제한된 시스템에 저장되며 관리됩니다.</li>
-                <li>이메일 주소는 발송 완료 후 서버에 저장되지 않습니다.</li>
+                <li>회원의 휴대폰 번호와 이메일 주소는 관리자 화면에서만 볼 수 있습니다.</li>
             </ul>
 
             <h2 style={h2}>5. 개인정보 보호책임자</h2>

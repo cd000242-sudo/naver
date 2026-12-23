@@ -33,8 +33,10 @@ const hrefs = (html) => tags(html, 'a').map((tag) => attr(tag, 'href'));
 test('signup: account fields first, then the phone block with the agreed promise, the code box and the same submit', () => {
     const html = show('../../src/pages/SignupPage.tsx', '/signup?next=%2Fleword');
     assert.deepEqual(tags(html, 'input').map((tag) => attr(tag, 'autocomplete')),
-        ['username', 'new-password', 'new-password', 'nickname', 'tel', 'one-time-code']);
+        ['username', 'new-password', 'new-password', 'nickname', 'email', 'tel', 'one-time-code']);
     assert.match(words(html), /휴대폰 번호 하나로 계정 하나만 만들 수 있어요\./);
+    assert.match(words(html), /번호는 본인 확인과 아이디·비밀번호 문의를 도와드릴 때만 써요\./, 'what the kept number is for');
+    assert.ok(hrefs(html).includes('/privacy'));
     assert.match(html, /<button[^>]*>인증번호 받기<\/button>/);
     const code = tags(html, 'input').find((tag) => attr(tag, 'autocomplete') === 'one-time-code');
     assert.deepEqual([attr(code, 'inputmode'), attr(code, 'maxlength')], ['numeric', '6']);
@@ -80,7 +82,7 @@ test('phone block: when the number is taken the person is offered the login page
     };
     assert.ok(hrefs(render('taken')).includes('/login'));
     assert.ok(hrefs(render('license')).includes('/login?view=phone'));
-    assert.deepEqual(hrefs(render('code')), []);
+    assert.deepEqual(hrefs(render('code')), ['/privacy'], 'only the line about what the number is used for');
 });
 
 test('login: the plain login view still shows the id and password and a 비밀번호 변경 button', () => {
@@ -177,7 +179,7 @@ test('the menu: 내 정보 sits in the account menu and the phone list for a log
                 const account = useNavAccount('/');
                 return createElement('div', null,
                     createElement(NavAccountBar, { account, open: false, dispatch() {} }),
-                    createElement(Menu, { open: true, pathname: '/', unseenNotices: 0, account, onClose() {} }));
+                    createElement(Menu, { open: true, pathname: '/', news: { count: 0, fresh: false, title: '' }, account, onClose() {} }));
             };
             return renderToStaticMarkup(createElement(MemoryRouter, { initialEntries: ['/'] }, createElement(Probe)));
         } finally { restoreBrowser(); }

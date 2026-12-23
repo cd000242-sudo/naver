@@ -1,10 +1,11 @@
 import { useEffect, useMemo, useSyncExternalStore } from 'react';
 import { mergeLatest, newBoardMap, newestMillis, type BoardNewMap } from './boardNew.mjs';
 import { getBoardNewSnapshot, markBoardOpened, recordBoardLatest, recordBoardPosts, subscribeBoardNew } from './boardNewStore';
+import { NOTICE_BOARD } from './communityContract.mjs';
 import type { PostItem } from './communityData';
 import { loadCommunitySession } from './communitySession';
 import { SECRET_BOARD, secretAccess } from './communitySecret.mjs';
-import { useNoticeAlerts } from './useNoticeAlerts';
+import { markAllNoticesSeen, useNoticeAlerts } from './useNoticeAlerts';
 
 /**
  * Which boards hold a post this device has not seen yet (the yellow NEW! marks), 2026-11-25.
@@ -37,8 +38,13 @@ type TrackedFeed = { status: string; refreshing: boolean; pinned: readonly PostI
  */
 export function useBoardNewTracking({ board, listing, feed }: { board: string; listing: boolean; feed: TrackedFeed }): void {
     const { pinned, posts, weekly, status, refreshing } = feed;
+    const { unseen } = useNoticeAlerts();
     useEffect(() => { recordBoardPosts([...pinned, ...posts, ...weekly]); }, [pinned, posts, weekly]);
     useEffect(() => {
         if (listing && status === 'ready' && !refreshing) markBoardOpened(board);
     }, [board, listing, status, refreshing, pinned, posts]);
+    // The notices were read here as well as on the home page: the 새소식 button stops counting them.
+    useEffect(() => {
+        if (listing && board === NOTICE_BOARD && status === 'ready' && unseen.length > 0) markAllNoticesSeen();
+    }, [board, listing, status, unseen]);
 }

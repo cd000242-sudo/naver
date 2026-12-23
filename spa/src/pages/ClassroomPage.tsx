@@ -255,6 +255,8 @@ function PaidCourses(){
         <Icon name="course"/>
         <h2>유료 강의 준비 중</h2>
         <p>과정별 커리큘럼과 수강 방법은 강의가 준비되는 대로 공개합니다.</p>
+        <p><b>올인원 1년 이상 이용권에는 강의가 포함돼 있습니다.</b></p>
+        <Link to="/pricing">올인원 보러 가기 <Icon name="next"/></Link>
         <Link to="/classroom">무료 강의 보러 가기 <Icon name="next"/></Link>
     </section>;
 }

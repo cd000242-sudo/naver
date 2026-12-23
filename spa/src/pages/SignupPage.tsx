@@ -10,7 +10,7 @@ import { afterAuthPath, loginPath, safeNextPath, validateSignupWithPhone } from 
 import { useCodeSender } from '../lib/useCodeSender';
 import { useSiteSession } from '../lib/useSiteSession';
 
-const EMPTY_FORM = { userId: '', password: '', passwordConfirm: '', nickname: '', phone: '', code: '' };
+const EMPTY_FORM = { userId: '', password: '', passwordConfirm: '', nickname: '', email: '', phone: '', code: '' };
 
 /** /signup — community membership. A verified phone number is required (one number, one account). */
 function SignupPage() {
@@ -66,6 +66,8 @@ function SignupPage() {
                     value={form.passwordConfirm} onChange={update('passwordConfirm')} />
                 <AuthField label="닉네임" hint="글과 댓글에 보여요. 2~12자" type="text" name="nickname" autoComplete="nickname"
                     value={form.nickname} onChange={update('nickname')} />
+                <AuthField label="이메일 (선택)" hint="아이디나 비밀번호를 잊었을 때 안내받을 주소" type="email" name="email" autoComplete="email"
+                    inputMode="email" autoCapitalize="none" spellCheck={false} value={form.email} onChange={update('email')} />
                 <PhoneCodeFields phone={form.phone} code={form.code} onPhone={set('phone')} onCode={set('code')} sender={sender}
                     hint={PHONE_PROMISE} links={[{ kind: 'taken', to: loginPath(next), label: '로그인하러 가기' }]} />
                 {error ? <p className="lp-error" role="alert">{error}</p> : null}

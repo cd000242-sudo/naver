@@ -6,6 +6,8 @@
 import { COMMUNITY_CODES } from './communityContract.mjs';
 
 export const PHONE_PROMISE = '휴대폰 번호 하나로 계정 하나만 만들 수 있어요.';
+/** Shown wherever a number is asked for: since 2026-12-23 it is kept, so the operator can help with a forgotten id or password. */
+export const PHONE_KEEP_NOTE = '번호는 본인 확인과 아이디·비밀번호 문의를 도와드릴 때만 써요.';
 const DEFAULT_WAIT_SEC = 60;
 const MAX_WAIT_SEC = 3600;
 const CODE_LENGTH = 6;

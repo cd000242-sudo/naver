@@ -2,8 +2,9 @@ import { useRef, type Dispatch, type KeyboardEvent, type FocusEvent, type Pointe
 import { Link } from 'react-router-dom';
 import { isNavPathActive, isNavGroupActive, type MenuAction, type NavGroupItem } from '../lib/navMenu.mjs';
 import type { BoardNewMap } from '../lib/boardNew.mjs';
+import type { MenuNews } from '../lib/useCommunityNews';
 import MenuIcon from './MenuIcon';
-import NewBadge from './NewBadge';
+import CommunityNewsMark from './CommunityNewsMark';
 import NewMark from './NewMark';
 
 function Chevron() {
@@ -75,17 +76,17 @@ export function NavDropdownShell({ dropKey, open, dispatch, className, triggerCl
     );
 }
 
-type GroupProps = { item: NavGroupItem; pathname: string; search: string; unseenNotices: number; newBoards?: BoardNewMap; open: boolean; dispatch: Dispatch<MenuAction> };
+type GroupProps = { item: NavGroupItem; pathname: string; search: string; news: MenuNews; newBoards?: BoardNewMap; open: boolean; dispatch: Dispatch<MenuAction> };
 
 /** A "Product ▾" / "Buy ▾" / "Community ▾" group of the desktop bar. */
-function NavDropdown({ item, pathname, search, unseenNotices, newBoards = {}, open, dispatch }: GroupProps) {
+function NavDropdown({ item, pathname, search, news, newBoards = {}, open, dispatch }: GroupProps) {
     return (
         <NavDropdownShell
             dropKey={item.key}
             open={open}
             dispatch={dispatch}
             triggerClassName={`site-nav-link site-nav-trigger${item.accent ? ` site-nav-link-${item.accent}` : ''}`}
-            triggerContent={<>{item.label}{item.badge ? <NewBadge count={unseenNotices} size="md" /> : null}</>}
+            triggerContent={<>{item.label}{item.badge ? <CommunityNewsMark news={news} /> : null}</>}
             active={isNavGroupActive(item, pathname)}
         >
             {item.items.map((child) => {

@@ -7,6 +7,7 @@
     <meta name="robots" content="noindex, nofollow, noarchive" />
     <title>Leaders Pro — Admin Panel</title>
     <link rel="stylesheet" href="/admin/notice-files.css">
+    <link rel="stylesheet" href="/admin/members.css">
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
     <script>
         /* Apply the saved (or system) colour scheme before first paint; shell.js owns the toggle. */
@@ -1148,6 +1149,7 @@
                 <div class="nav-gt">라이선스·체험</div>
                 <button type="button" class="nav-item" data-tab="licenses" onclick="switchTab('licenses')"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3"/></svg><span>라이선스</span></button>
                 <button type="button" class="nav-item" data-tab="trial" onclick="switchTab('trial')"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg><span>체험 사용자</span></button>
+                <button type="button" class="nav-item" data-tab="members" onclick="switchTab('members')"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span>회원</span></button>
                 <div class="nav-gt">공지·사이트</div>
                 <button type="button" class="nav-item" data-tab="notices" onclick="switchTab('notices')"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h4l6 4V6L7 10z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg><span>공지·키워드</span></button>
                 <button type="button" class="nav-item" data-tab="editor" onclick="switchTab('editor')"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg><span>사이트 편집</span></button>
@@ -1977,6 +1979,26 @@ gh secret set CLAUDE_CODE_OAUTH_TOKEN -R cd000242-sudo/leword-app</code>
                 </div>
             </div>
 
+            <!-- TAB: Site members (admin/members.js) -->
+            <div class="tab-panel" id="tab-members">
+                <div class="page-header">
+                    <h1>회원</h1>
+                    <p>아이디나 비밀번호를 잊은 분을 찾아 드립니다</p>
+                </div>
+                <div class="table-card">
+                    <div class="table-header">
+                        <h3>회원 찾기</h3>
+                        <form class="mb-find" id="members-search-form" role="search">
+                            <input type="search" class="search-input" id="members-search" placeholder="전화번호·아이디·닉네임·이메일" aria-label="회원 검색" autocomplete="off">
+                            <button type="submit" class="btn btn-gold">찾기</button>
+                        </form>
+                    </div>
+                    <div class="mb-filter"><div class="seg" id="members-filter" role="group" aria-label="회원 종류"></div></div>
+                    <div id="members-list"></div>
+                    <div class="mb-pager" id="members-pager"></div>
+                </div>
+            </div>
+
             <!-- TAB: Bank Transfer Management -->
             <div class="tab-panel" id="tab-bank">
                 <div class="page-header">
@@ -2165,6 +2187,7 @@ gh secret set CLAUDE_CODE_OAUTH_TOKEN -R cd000242-sudo/leword-app</code>
     <script src="/admin/chatbot-seal-ui.js"></script>
     <script src="/admin/chatbot-editor.js"></script>
     <script src="/admin/notice-files.js"></script>
+    <script src="/admin/members.js"></script>
     <script>
         /*
          * GitHub 토큰 부트스트랩 (2026-08-17) — 사장님 PC 의 에이전트가

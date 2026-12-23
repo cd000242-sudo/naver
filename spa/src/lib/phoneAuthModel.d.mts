@@ -1,4 +1,5 @@
 export const PHONE_PROMISE: string;
+export const PHONE_KEEP_NOTE: string;
 export function normalizePhone(value: unknown): string;
 export function formatPhoneInput(value: unknown): string;
 export function validatePhone(value: unknown): string;
