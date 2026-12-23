@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-23T01:01:51.125Z",
+ "builtAt": "2026-12-23T01:11:54.031Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,117 +8,27 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 8,
  "candidates": [
-  {
-   "keyword": "LG이노텍 우주 지구 촬영",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 43,
-   "recent20": 11,
-   "press": 43,
-   "firstArticleAt": "2026-12-22T23:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "LG이노텍 카메라, 우주서 ‘푸른 지구’ 담았다…성냥갑 크기로 첫 성능...",
-     "press": "ekn.kr",
-     "publishedAt": "2026-12-23T01:00:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261223023137093"
-    },
-    {
-     "title": "누리호에 탑재된 LG이노텍 카메라...지구 촬영 성공",
-     "press": "newslock.co.kr",
-     "publishedAt": "2026-12-23T00:58:00.000Z",
-     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143238"
-    },
-    {
-     "title": "LG이노텍, 우주용 카메라 모듈로 누리호 5차 발사 위성서 지구 촬영 성공",
-     "press": "nextdaily.co.kr",
-     "publishedAt": "2026-12-23T00:56:00.000Z",
-     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256295"
-    }
-   ]
-  },
-  {
-   "keyword": "수능 AI 부정행위 구속영장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 15,
-   "recent20": 3,
-   "press": 15,
-   "firstArticleAt": "2026-12-22T23:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "수능 날 금속 탐지 '삐빅' 울리자 \"피어싱인데\" 이렇게 속였다…구속영...",
-     "press": "news.jtbc.co.kr",
-     "publishedAt": "2026-12-23T00:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/437/0000526986?sid=102"
-    },
-    {
-     "title": "금속탐지기 걸리자 '피어싱' 주장… 경찰, 수능 때 AI 부정행위 한 수험...",
-     "press": "busan.com",
-     "publishedAt": "2026-12-23T00:46:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/082/0001413075?sid=102"
-    },
-    {
-     "title": "수능서 AI 이용 부정행위한 수험생 구속영장 신청",
-     "press": "kado.net",
-     "publishedAt": "2026-12-23T00:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000218736?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "코스피 상승 시작",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 19,
-   "recent20": 1,
-   "press": 15,
-   "firstArticleAt": "2026-12-23T00:05:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "외국인 순매수 코스피 상승…희토류 우려에 관련주 급등",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-23T00:42:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56329"
-    },
-    {
-     "title": "코스피, 반도체주 반등에 2%대 급등…외인도 '사자'",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-23T00:38:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318371"
-    },
-    {
-     "title": "美증시 하락에도 코스피, 5200선 회복…외국인·기관 동반 매수",
-     "press": "mk.co.kr",
-     "publishedAt": "2026-12-23T00:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/009/0005781604?sid=101"
-    }
-   ]
-  },
   {
    "keyword": "장동혁 대법원장 탄핵 규탄",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 20,
-   "recent20": 9,
-   "press": 11,
-   "firstArticleAt": "2026-12-22T23:33:00.000Z",
+   "articles90": 16,
+   "recent20": 10,
+   "press": 9,
+   "firstArticleAt": "2026-12-22T23:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[포토] 장동혁 대표, 대법원장 탄핵 규탄 피켓시위",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-23T01:04:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459826"
+    },
     {
      "title": "[포토] 장동혁 대표, 광화문서 일인시위 전개",
      "press": "newscj.com",
@@ -126,69 +36,25 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3459813"
     },
     {
-     "title": "[포토] 장동혁 대표 '보복탄핵 기각이 정의다'",
-     "press": "newscj.com",
+     "title": "국힘, 서울 전역서 '曺탄핵 규탄' 여론전 … 장동혁, 새벽 광화문서 출...",
+     "press": "newdaily.co.kr",
      "publishedAt": "2026-12-23T01:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459807"
-    },
-    {
-     "title": "[포토] 장동혁 대표, 광화문서 '법치 수호' 일인시위",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-23T01:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459804"
+     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/23/2026122350079.html"
     }
    ]
   },
   {
-   "keyword": "환승연애5 1월 27일 공개",
+   "keyword": "김무열, 미스터 바코드 출연 확정",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
    "articles90": 10,
-   "recent20": 1,
-   "press": 10,
-   "firstArticleAt": "2026-12-22T23:42:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "재결합→결혼 커플만 두 쌍…‘환승연애5’, 1월 27일 돌아온다",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-23T00:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003816303"
-    },
-    {
-     "title": "\"이딴 거\"의 귀환…'환승연애5', 1월 27일 공개",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-23T00:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000564532"
-    },
-    {
-     "title": "'환승연애5', 제작진·패널 그대로…1월 27일 공개",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-23T00:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000332107"
-    }
-   ]
-  },
-  {
-   "keyword": "김무열 미스터 바코드 주연 확정",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 6,
+   "recent20": 0,
+   "press": 9,
    "firstArticleAt": "2026-12-23T00:10:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
-    {
-     "title": "김무열, '미스터 바코드' 은퇴 요원 겸 편의점 점장 '윤정국' 역 캐스팅",
-     "press": "stardailynews.co.kr",
-     "publishedAt": "2026-12-23T00:54:00.000Z",
-     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=605053"
-    },
     {
      "title": "김무열, 사이다 히어로 계보 잇는다…SBS ‘미스터 바코드’ 주인공 캐...",
      "press": "swtvnews.com",
@@ -196,10 +62,81 @@
      "link": "https://swtvnews.com/news/newsview.php?ncode=1065573695173140"
     },
     {
-     "title": "[공식] 김무열, 암살요원 출신 편의점 사장 된다…‘미스터 바코드’ 주...",
-     "press": "sports.khan.co.kr",
-     "publishedAt": "2026-12-23T00:27:00.000Z",
-     "link": "https://m.entertain.naver.com/article/144/0001156350"
+     "title": "[공식] 허성태, 주식·부동산으로 수백억대 자산 일군다…SBS '미스터 바...",
+     "press": "tenasia.co.kr",
+     "publishedAt": "2026-12-23T00:30:00.000Z",
+     "link": "https://m.entertain.naver.com/article/312/0000790137"
+    },
+    {
+     "title": "‘미스터 바코드’ 장률, 강렬한 빌런으로 컴백…사랑이파 보스 김사랑...",
+     "press": "sportsseoul.com",
+     "publishedAt": "2026-12-23T00:28:00.000Z",
+     "link": "https://m.entertain.naver.com/article/468/0001289454"
+    }
+   ]
+  },
+  {
+   "keyword": "영화",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 7,
+   "recent20": 4,
+   "press": 7,
+   "firstArticleAt": "2026-12-23T00:46:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "영화관 스크린으로 '강릉의 차별화된 매력' 알린다…도시브랜드 강화",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-23T01:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004223121?sid=102"
+    },
+    {
+     "title": "단양 촬영 영화 '엄마가 매일' 29일 시사회…단양작은영화관서 상영",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-23T01:08:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790647"
+    },
+    {
+     "title": "원콘텐츠·카이버스, AI 영상 제작 맞손…표민수·정윤철 감독 등 영화·...",
+     "press": "slist.kr",
+     "publishedAt": "2026-12-23T01:06:00.000Z",
+     "link": "https://www.slist.kr/news/articleView.html?idxno=791911"
+    }
+   ]
+  },
+  {
+   "keyword": "국제유가 중동 충돌 급등",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 7,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-22T23:44:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "중동 무력 충돌 격화에 국제유가 3%대 급등",
+     "press": "imnews.imbc.com",
+     "publishedAt": "2026-12-23T00:54:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/214/0001543925?sid=104"
+    },
+    {
+     "title": "[국제유가] 중동 무력 충돌 격화에 3%대 급등…브렌트유 94달러 육박",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-23T00:36:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261223504079?OutUrl=naver"
+    },
+    {
+     "title": "“사우디 에너지 시설 공격” 후티 반군 주장에 국제유가 급등",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-23T00:22:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74730"
     }
    ]
   },
@@ -208,13 +145,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 2,
-   "press": 3,
+   "press": 4,
    "firstArticleAt": "2026-12-22T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한국은행 로비에 놓인 직원들 명패",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-23T01:06:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009360797?sid=102"
+    },
     {
      "title": "[포토] 한국은행 로비에 놓인 명패",
      "press": "view.asiae.co.kr",
@@ -226,22 +169,22 @@
      "press": "yna.co.kr",
      "publishedAt": "2026-12-23T00:49:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/001/0016515699?sid=101"
-    },
-    {
-     "title": "한국은행 로비에 놓인 직원들의 명패",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-23T00:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014401318?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1163,
-  "matched": 480,
-  "avgLeadMin": 674,
+  "flagged": 1160,
+  "matched": 479,
+  "avgLeadMin": 676,
   "recent": [
+   {
+    "keyword": "지방이전",
+    "hitKeyword": "공공기관 지방이전 발표",
+    "hitAt": "2026-12-23T10:00:00+09:00",
+    "leadMin": 28
+   },
    {
     "keyword": "이유진♥차경은 화려한 결혼식",
     "hitKeyword": "차경은 이유진 결혼식",
@@ -295,12 +238,6 @@
     "hitKeyword": "트럼프 재단 매입 논란",
     "hitAt": "2026-12-23T08:30:00+09:00",
     "leadMin": 19
-   },
-   {
-    "keyword": "sk하이닉스",
-    "hitKeyword": "삼성전자 SK하이닉스 하락",
-    "hitAt": "2026-12-23T08:00:00+09:00",
-    "leadMin": 1464
    }
   ]
  }
