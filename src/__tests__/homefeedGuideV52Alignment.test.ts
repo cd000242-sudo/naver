@@ -1,7 +1,7 @@
 /**
  * [2026-11-16] Homefeed guide v5.2 alignment (stage 1).
  *
- * Locks: heading counts (4~6, fashion 3~4, issue type 4~6), the body/title rules taken from the guide,
+ * Locks: heading counts (3~5 since R16 on 2026-12-09, fashion 3~4, issue type 3~5), the body/title rules taken from the guide,
  * the prompt size budget, and the sports routing fix (homefeed/sports.prompt used to attach to nothing).
  * Title length is intentionally NOT changed: the app measures width (hangul 1, space/digit/latin 0.5)
  * while the guide counts characters with spaces, so the numbers cannot be swapped one-to-one.
@@ -30,8 +30,9 @@ const BASELINE_BYTES: Record<string, number> = {
 describe('prompt size budget', () => {
   // [2026-12-08] 2,500 -> 3,000: the title "strongest hook" rule (owner: "titles nobody wants to click") needs ~360 bytes,
   //   and making room by deleting body-format rules would have changed the body without anyone asking for it.
-  it('base.prompt grows by at most 3,000 bytes', () => {
-    expect(bytes(read('homefeed/base.prompt')) - BASELINE_BYTES['homefeed/base.prompt']).toBeLessThanOrEqual(3000);
+  // [2026-12-09] 3,000 -> 4,600: the R16 opening / structure / closing rules replaced the old ones in place (a net +1.5 KB).
+  it('base.prompt grows by at most 4,600 bytes', () => {
+    expect(bytes(read('homefeed/base.prompt')) - BASELINE_BYTES['homefeed/base.prompt']).toBeLessThanOrEqual(4600);
   });
 
   it.each(Object.keys(BASELINE_BYTES).filter((f) => f !== 'homefeed/base.prompt'))('%s grows by at most 1,200 bytes', (file) => {
@@ -57,8 +58,9 @@ describe('homefeed base.prompt carries the guide rules', () => {
     expect(base).toMatch(/제목의 숫자에는 무엇의 숫자인지 대상을 붙인다/);
   });
 
-  it('heading count is 4~6 and the old 3~7 wording is gone', () => {
-    expect(base).toContain('소제목은 4~6개를 기본으로 하고 10자 이내를 권장한다');
+  it('heading count is 3~5 and the old 3~7 wording is gone', () => {
+    expect(base).toContain('소제목은 3~5개다');
+    expect(base).not.toContain('10자 이내를 권장한다');
     expect(base).not.toMatch(/3~7개/);
   });
 
@@ -98,8 +100,8 @@ describe('homefeed base.prompt carries the guide rules', () => {
 
   it('heading prompt follows the same numbers', () => {
     const headings = read('shared/headings-homefeed.prompt');
-    expect(headings).toContain('4~6개를 기본으로');
-    expect(headings).toContain('10자 이내');
+    expect(headings).toContain('소제목 개수는 정보량에 맞춘다(3~5개)');
+    expect(headings).not.toContain('10자 이내');
     expect(headings).not.toContain('정해진 숫자는 없다');
   });
 });
@@ -121,9 +123,9 @@ describe('category prompts carry their guide rules', () => {
 });
 
 describe('numbers: heading counts follow one policy', () => {
-  it('homefeed 4~6, issue type 4~6, fashion 3~4; other modes unchanged', () => {
-    expect(resolveHeadingCountRange('homefeed')).toMatchObject({ min: 4, max: 6 });
-    expect(resolveHeadingCountRange('homefeed', { issueStory: true })).toMatchObject({ min: 4, max: 6 });
+  it('homefeed 3~5, issue type 3~5, fashion 3~4; other modes unchanged', () => {
+    expect(resolveHeadingCountRange('homefeed')).toMatchObject({ min: 3, max: 5 });
+    expect(resolveHeadingCountRange('homefeed', { issueStory: true })).toMatchObject({ min: 3, max: 5 });
     expect(resolveHeadingCountRange('homefeed', { fashion: true })).toMatchObject({ min: 3, max: 4 });
     expect(resolveHeadingCountRange('seo')).toMatchObject({ min: 3, max: 8 });
     expect(resolveHeadingCountRange('mate')).toMatchObject({ min: 5, max: 7 });
@@ -146,16 +148,17 @@ describe('numbers: heading counts follow one policy', () => {
     return logs.filter((l) => l.includes('소제목'));
   };
 
-  it('validator: practical category warns outside 4~6', () => {
-    expect(run(3, '건강')).toHaveLength(1);
-    expect(run(4, '건강')).toHaveLength(0);
-    expect(run(6, '건강')).toHaveLength(0);
-    expect(run(7, '건강')).toHaveLength(1);
+  it('validator: practical category warns outside 3~5', () => {
+    expect(run(2, '건강')).toHaveLength(1);
+    expect(run(3, '건강')).toHaveLength(0);
+    expect(run(5, '건강')).toHaveLength(0);
+    expect(run(6, '건강')).toHaveLength(1);
   });
 
-  it('validator: issue type needs 4~6 now (0~3 no longer passes)', () => {
+  it('validator: issue type needs 3~5 now (0~2 no longer passes)', () => {
     expect(run(2, '연예')).toHaveLength(1);
     expect(run(5, '연예')).toHaveLength(0);
+    expect(run(6, '연예')).toHaveLength(1);
   });
 
   it('validator: fashion accepts 3~4 and warns at 5', () => {
@@ -171,13 +174,13 @@ describe('structure directive stays inside the policy range', () => {
     try { return fn(); } finally { console.log = orig; }
   };
 
-  it('never asks for 7 headings and never leaves 4~6 for ordinary categories', () => {
+  it('never asks for 7 headings and never leaves 3~5 for ordinary categories', () => {
     for (let i = 0; i < 40; i += 1) {
       const text = quiet(() => buildStructureVariationDirective(2500, '건강'));
       const n = Number(/소제목 개수: (\d+)개/.exec(text)?.[1]);
-      expect(n).toBeGreaterThanOrEqual(4);
-      expect(n).toBeLessThanOrEqual(6);
-      expect(text).toContain('4~6개 범위 안에서 조정');
+      expect(n).toBeGreaterThanOrEqual(3);
+      expect(n).toBeLessThanOrEqual(5);
+      expect(text).toContain('3~5개 범위 안에서 조정');
       expect(text).not.toContain('(±1)');
       expect(text).not.toContain('소제목 7개');
     }

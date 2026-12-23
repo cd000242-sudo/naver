@@ -140,14 +140,16 @@ describe('judgeIntroFix — the rewrite is used only when it is better and adds 
 
 describe('prompts stop producing the stock opening', () => {
   it('the homefeed intro rule bans it next to the news lead', () => {
-    expect(read('prompts/homefeed/base.prompt')).toContain('"피드에서 ○○를 보면 헷갈리죠" 같은 정해진 공감 문구');
+    // [2026-12-09 R16] The reader-state opening ("헷갈리죠 / 헷갈리기 쉽다 …") is banned by name, and the feed path with it.
+    expect(read('prompts/homefeed/base.prompt')).toContain('글을 만난 경로("피드에서 ○○를 보면")');
+    expect(read('prompts/homefeed/base.prompt')).toContain('"헷갈리죠 / 헷갈리기 쉽다 / 흐릿할 수 있다 / 갈피가 안 잡히죠 / 궁금하셨죠"는 장면이 아니라 빈 공감이다');
     expect(read('prompts/homefeed/base.prompt')).toContain('"알아보겠습니다/알아볼게요"(~해 볼게요 전부)');
   });
 
   it('the blueprint keeps the feed framing but tells the model not to write the path into readerSituation', () => {
     const prompt = buildBlueprintPrompt({ keyword: '김도영 수비상', mode: 'homefeed', material: '김도영이 수비상을 받았다.' } as never);
     expect(prompt).toContain('피드에서 이 글을 만난다');
-    expect(prompt).toContain('글을 만난 경로는 적지 않는다');
+    expect(prompt).toContain('글을 만난 경로도 적지 않는다');
   });
 
   it('the intro rewrite fixes the listed defects only, adds no fact and no longer forces the cue wording', () => {
@@ -155,7 +157,7 @@ describe('prompts stop producing the stock opening', () => {
     const task = gen.slice(gen.indexOf('홈판 모드 도입부만 다시 작성하세요'), gen.indexOf('현재 도입부(문제 있음)'));
     expect(task).toContain('아래 "고칠 점"만 고치고, 문제없는 문장은 그대로 둡니다');
     expect(task).toContain('거기에 없는 사실·숫자·인용은 더하지 않는다');
-    expect(task).toContain('글을 만난 경로나 정해진 공감 문구로 열지 않는다');
+    expect(task).toContain('글을 만난 경로나 정해진 공감 문구로도 열지 않는다');
     expect(task).toContain('"~해 볼게요·~해 보겠습니다"로 끝나는 진행 안내를 쓰지 않는다');
     expect(task).toContain('말투(어미)는 현재 도입부와 같게 쓴다');
     expect(task).not.toContain('정확히 3줄');

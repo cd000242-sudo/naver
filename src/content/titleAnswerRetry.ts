@@ -12,10 +12,19 @@ import type { TitleAnswerResult } from './titleAnswerCheck';
 /** 이 아래면 제목이 약속한 것을 본문이 갚지 않은 글로 본다. 59편 실측에서 17% 가 걸린다. */
 export const TITLE_ANSWER_RETRY_FLOOR = 0.6;
 
-export function shouldRetryForTitleAnswer(result: Pick<TitleAnswerResult, 'checked' | 'answerRate' | 'promised'> | null | undefined): boolean {
+/**
+ * [2026-12-09 R16] Homefeed floor. The owner's R16 prompt writes a title as a hook (verbs and adverbs such as "정작",
+ * "앞당긴", "터진") and the body as a scene that paraphrases it, so the body rarely repeats the hook words. Measured on
+ * the same three materials: R16's own post for one of them, and two of the five app posts written under the R16 rules,
+ * all sat at exactly 50% and were regenerated (a second 80~120 s call) although the post was fine. Exactly half now passes
+ * for homefeed; every other mode keeps 0.6.
+ */
+export const TITLE_ANSWER_RETRY_FLOOR_HOMEFEED = 0.5;
+
+export function shouldRetryForTitleAnswer(result: Pick<TitleAnswerResult, 'checked' | 'answerRate' | 'promised' | 'retryFloor'> | null | undefined): boolean {
   if (!result || !result.checked) return false;
   if (!Array.isArray(result.promised) || result.promised.length < 2) return false;
-  return Number(result.answerRate) < TITLE_ANSWER_RETRY_FLOOR;
+  return Number(result.answerRate) < (result.retryFloor ?? TITLE_ANSWER_RETRY_FLOOR);
 }
 
 /**
