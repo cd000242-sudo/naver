@@ -9,6 +9,7 @@ import { describeResetFailure, describePasswordFailure, validateResetRequest } f
 import { COMMUNITY_ACTIONS, COMMUNITY_CODES } from './communityContract.mjs';
 import { normalizePosts, type PostItem } from './communityData';
 import { loadCommunitySession, normalizeProfile, type CommunityProfile } from './communitySession';
+import { socialList, type SocialId } from './socialLogin.mjs';
 import {
     describePhoneFailure, normalizeCode, normalizePhone, validatePhone, waitSeconds, type PhoneFailureKind,
 } from './phoneAuthModel.mjs';
@@ -33,7 +34,7 @@ function badNumber(message: string): PhoneFailure {
     return { ok: false, code: COMMUNITY_CODES.PHONE_INVALID, message, kind: 'phone', retryAfterSec: 0 };
 }
 
-function sendOutcome(result: ({ ok: true } & Record<string, unknown>) | (Raw & { ok: false })): SendCodeOutcome {
+export function sendOutcome(result: ({ ok: true } & Record<string, unknown>) | (Raw & { ok: false })): SendCodeOutcome {
     if (!result.ok) return phoneFailure(result);
     return {
         ok: true,
@@ -61,6 +62,8 @@ export type ProfileDetail = CommunityProfile & {
     /** The server's masked form (010-****-5678); the full number is never sent back. */
     phoneMasked: string;
     createdAt: string;
+    /** Connected Kakao / Naver / Google logins. */
+    social: SocialId[];
 };
 export type DetailOutcome = { ok: true; detail: ProfileDetail } | Failure;
 
@@ -72,6 +75,7 @@ export function normalizeDetail(payload: Record<string, unknown>): ProfileDetail
         phoneVerified: payload.phoneVerified === true,
         phoneMasked: plain(payload.phoneMasked, 24),
         createdAt: plain(payload.createdAt, 40),
+        social: socialList(payload.social),
     };
 }
 

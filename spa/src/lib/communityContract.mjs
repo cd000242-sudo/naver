@@ -6,6 +6,12 @@
 export const COMMUNITY_ACTIONS = Object.freeze({
     signupSendCode: 'community-signup-send-code',
     signup: 'community-signup',
+    /** Kakao / Naver / Google (2026-12-23): login with the one-time code, then the join screen's two steps. */
+    socialLogin: 'community-social-login',
+    socialSendCode: 'community-social-send-code',
+    socialJoin: 'community-social-join',
+    socialLink: 'community-social-link',
+    socialUnlink: 'community-social-unlink',
     profile: 'community-profile',
     myPosts: 'community-my-posts',
     changePassword: 'community-change-password',

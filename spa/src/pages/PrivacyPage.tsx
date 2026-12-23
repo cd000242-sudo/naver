@@ -31,6 +31,7 @@ function PrivacyPage() {
                     <tr><td style={td}>아이디, 비밀번호(암호화), 닉네임</td><td style={td}>회원 가입과 로그인, 커뮤니티 이용</td><td style={td}>탈퇴 요청 시까지</td></tr>
                     <tr><td style={td}>휴대폰 번호</td><td style={td}>본인 확인, 중복 가입 방지, 아이디·비밀번호 문의 응대</td><td style={td}>탈퇴 요청 시까지</td></tr>
                     <tr><td style={td}>이메일 주소 (선택, 회원 가입 시)</td><td style={td}>아이디·비밀번호 문의 안내</td><td style={td}>탈퇴 요청 시까지</td></tr>
+                    <tr><td style={td}>간편로그인(카카오·네이버·구글) 회원 식별값(암호화), 이메일 주소(동의한 경우)</td><td style={td}>간편로그인, 아이디·비밀번호 문의 안내</td><td style={td}>연결 해제 또는 탈퇴 요청 시까지</td></tr>
                     <tr><td style={td}>이메일 주소 (구매·무료 체험 시)</td><td style={td}>라이선스 코드 발송, 결제와 이용 안내</td><td style={td}>삭제 요청 시까지</td></tr>
                     <tr><td style={td}>결제 정보</td><td style={td}>결제 처리 (토스페이먼츠 위탁)</td><td style={td}>관련 법령에 따름</td></tr>
                     <tr><td style={td}>주문번호, 결제일시</td><td style={td}>주문 내역 관리 및 고객 지원</td><td style={td}>5년 (전자상거래법)</td></tr>

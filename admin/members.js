@@ -13,6 +13,7 @@
     const esc = shellTools.escapeHtml;
     const KIND = Object.freeze({ member: '코드 없는 회원', license: '구매자', owner: '운영자' });
     const FILTERS = Object.freeze([['', '전체', 'all'], ['member', '코드 없는 회원', 'member'], ['license', '구매자', 'license']]);
+    const SOCIAL = Object.freeze({ kakao: '카카오', naver: '네이버', google: '구글' });
     const PAGE_SIZE = 20;
 
     // ----- pure markup -----
@@ -31,7 +32,8 @@
         const reset = m.kind === 'owner' ? '' : '<button type="button" class="btn btn-gold" data-act="ask-reset">임시 비밀번호</button>';
         return `<li class="q-row lv-row mb-row" data-user="${esc(m.userId)}" data-kind="${esc(m.kind)}"><div class="q-main">`
             + `<div class="q-top"><span class="q-title lv-code">${esc(m.userId)}</span><span class="q-kind">${esc(KIND[m.kind] || '')}</span>`
-            + `${m.nickname ? `<span class="q-kind">${esc(m.nickname)}</span>` : ''}</div>`
+            + `${m.nickname ? `<span class="q-kind">${esc(m.nickname)}</span>` : ''}`
+            + `${(m.social || []).filter((id) => SOCIAL[id]).map((id) => `<span class="q-kind">${SOCIAL[id]} 로그인</span>`).join('')}</div>`
             + contactLine(m)
             + `<span class="q-meta">${facts.filter(Boolean).map(esc).join(' · ')}</span></div>`
             + `<div class="q-acts"><button type="button" class="btn" data-act="copy-id">아이디 복사</button>${reset}</div>`

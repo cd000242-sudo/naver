@@ -3,6 +3,7 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import AuthField from '../components/auth/AuthField';
 import AuthShell from '../components/auth/AuthShell';
 import PhoneCodeFields from '../components/auth/PhoneCodeFields';
+import SocialButtons from '../components/auth/SocialButtons';
 import { sendSignupCode } from '../lib/communityAccount';
 import { signupCommunity } from '../lib/communityAuth';
 import { PHONE_PROMISE } from '../lib/phoneAuthModel.mjs';
@@ -57,6 +58,7 @@ function SignupPage() {
 
     return (
         <AuthShell title="회원가입" sub="가입하면 커뮤니티를 쓸 수 있어요. LEWORD 등 제품은 이용권이 있어야 해요.">
+            <SocialButtons next={next} />
             <form className="au-form" onSubmit={(event) => { void submit(event); }} noValidate>
                 <AuthField label="아이디" hint="글자·숫자와 _ . @ + - 만, 2자 이상" type="text" name="userId" autoComplete="username"
                     autoCapitalize="none" spellCheck={false} value={form.userId} onChange={update('userId')} />

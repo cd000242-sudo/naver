@@ -53,6 +53,8 @@ export type CommunityProfile = {
     activity: { posts: number; comments: number; visits: number; likes: number | null };
     grade: CommunityGrade;
     linked: boolean;
+    /** False only for a member made with Kakao / Naver / Google who has not set a password yet. */
+    hasPassword: boolean;
     /** My rewards (잎새 3일 ...); empty when the server sends none. */
     rewards: CommunityReward[];
     /** 준회원 / 정회원. A server that sends no level (or an old row) means a member. */
@@ -112,6 +114,7 @@ export function normalizeProfile(payload: Record<string, unknown>): CommunityPro
         // The owner account is always 숲, even when an older server still sends a lower grade.
         grade: role === 'owner' ? { ...FOREST_GRADE } : level === 'associate' ? { ...ASSOCIATE_GRADE } : toGrade(payload.grade),
         linked: payload.linked === true,
+        hasPassword: payload.hasPassword !== false,
         rewards: normalizeRewards(payload.rewards) as CommunityReward[],
         level,
         levelUp: normalizeLevelUp(payload.levelUp),

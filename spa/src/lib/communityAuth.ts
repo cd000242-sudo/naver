@@ -54,8 +54,12 @@ export async function signupCommunity(input: { userId: string; password: string;
 /** Log in; a license account also gets its LEWORD login right away (best effort — the community login stands either way). */
 export async function loginCommunity(userId: string, password: string): Promise<AuthOutcome> {
     const result = await callCommunity('community-login', { userId: userId.trim(), password });
-    if (!result.ok) return failed(result);
-    const outcome = adopt(result);
+    return result.ok ? enterCommunity(result) : failed(result);
+}
+
+/** A login answer (id + password, or Kakao / Naver / Google) becomes this browser's login; a license account opens LEWORD too. */
+export async function enterCommunity(payload: Record<string, unknown>): Promise<AuthOutcome> {
+    const outcome = adopt(payload);
     if (outcome.ok && outcome.session.role !== 'community') {
         forgetLewordVerification();
         await resolveLewordAccess();

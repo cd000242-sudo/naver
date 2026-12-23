@@ -9,6 +9,10 @@ import './components/motion/motion.css';
 import { startVersionWatch } from './lib/versionWatch';
 import { purgeLegacyClaudeState } from './lib/userKeys';
 import { startBoardPreferenceSync } from './lib/boardPreferences';
+import { catchSocialReturn } from './lib/socialTrip';
+
+// Back from Kakao / Naver / Google: the one-time code leaves the address before anything can count or link it.
+catchSocialReturn();
 
 // 새 배포가 나가면 캐시에 물린 화면이 스스로 갈아탄다(탭 복귀 시 1회).
 startVersionWatch();

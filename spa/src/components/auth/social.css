@@ -1,0 +1,20 @@
+/* Kakao / Naver / Google buttons. Colours and marks follow each company's own guide.
+   `.so-block` in front: the shell's plain-button reset (.lp :where(button)) would take the colours away. */
+.so-block { display: grid; gap: 10px; }
+.so-block .so-btn { min-height: 54px; width: 100%; padding: 0 16px; display: flex; align-items: center; justify-content: center; gap: 10px; border: 1px solid transparent; border-radius: 12px; font-size: 17px; font-weight: 700; cursor: pointer; }
+.so-block .so-btn:focus-visible { outline: 3px solid var(--lp-accent); outline-offset: 2px; }
+.so-block .so-kakao { background: #fee500; color: rgba(0, 0, 0, 0.85); }
+.so-block .so-naver { background: #03c75a; color: #fff; }
+.so-block .so-google { background: #fff; color: #1f1f1f; border-color: #747775; }
+.so-or { display: flex; align-items: center; gap: 12px; margin: 8px 0 0; font-size: 15px; color: var(--lp-muted); }
+.so-or::before, .so-or::after { content: ''; flex: 1; height: 1px; background: var(--lp-line); }
+
+/* 내 정보: one line per company. */
+.so-list { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.so-row { min-height: 56px; padding: 6px 8px 6px 14px; display: flex; align-items: center; gap: 12px; border: 1px solid var(--lp-line); border-radius: 12px; font-size: 17px; font-weight: 700; }
+.so-row small { font-size: 15px; font-weight: 400; color: var(--lp-muted); }
+.so-row button { margin-left: auto; }
+.so-dot { width: 32px; height: 32px; flex: none; display: grid; place-items: center; border-radius: 50%; border: 1px solid transparent; }
+.so-row .so-kakao { background: #fee500; }
+.so-row .so-naver { background: #03c75a; color: #fff; }
+.so-row .so-google { background: #fff; border-color: #747775; }

@@ -1,12 +1,15 @@
-import { useEffect, useState, type FormEvent } from 'react';
+import { useCallback, useEffect, useState, type FormEvent } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import AuthField from '../components/auth/AuthField';
 import AuthShell from '../components/auth/AuthShell';
 import PasswordRecovery from '../components/auth/PasswordRecovery';
+import SocialButtons from '../components/auth/SocialButtons';
+import SocialReturn from '../components/auth/SocialReturn';
 import { PhoneVerifyPanel } from '../components/leword/LewordAuth';
 import { resetTabFrom } from '../lib/accountModel.mjs';
 import { loginCommunity } from '../lib/communityAuth';
 import { afterAuthPath, safeNextPath, signupPath, validateLogin } from '../lib/siteAuthModel.mjs';
+import { currentTrip, endTrip } from '../lib/socialTrip';
 import { useSiteSession } from '../lib/useSiteSession';
 import { ShellIcon } from '../components/ShellIcons';
 
@@ -22,6 +25,9 @@ function LoginPage() {
     const [password, setPassword] = useState('');
     const [busy, setBusy] = useState(false);
     const [error, setError] = useState('');
+    // Just back from Kakao / Naver / Google: that screen runs first, then this one again (with a reason when it failed).
+    const [trip, setTrip] = useState(currentTrip);
+    const leaveTrip = useCallback((message: string) => { endTrip(); setTrip(null); setError(message); }, []);
     // /login?view=reset | phone open a recovery screen directly (also for a logged-in license member sent here from /me).
     const [view, setView] = useState<'login' | 'phone' | 'pwreset'>(params.get('view') === 'reset' ? 'pwreset' : params.get('view') === 'phone' ? 'phone' : 'login');
     const leaveRecovery = () => (site.community ? navigate('/me') : setView('login'));
@@ -34,8 +40,8 @@ function LoginPage() {
 
     // Already logged in (or just did): go where the person was heading. The recovery screens stay open.
     useEffect(() => {
-        if (site.community && view === 'login') navigate(afterAuthPath(next), { replace: true });
-    }, [site.community, view, next, navigate]);
+        if (site.community && view === 'login' && !trip) navigate(afterAuthPath(next), { replace: true });
+    }, [site.community, view, trip, next, navigate]);
 
     const submit = async (event: FormEvent) => {
         event.preventDefault();
@@ -54,6 +60,7 @@ function LoginPage() {
         }
     };
 
+    if (trip) return <SocialReturn trip={trip} onDone={leaveTrip} />;
     if (view === 'phone') {
         return (
             <AuthShell title="본인인증" sub="휴대폰 번호를 등록해 두면 비밀번호를 혼자 바꿀 수 있어요.">
@@ -72,6 +79,7 @@ function LoginPage() {
 
     return (
         <AuthShell title="로그인" sub="LEWORD 아이디가 있다면 그대로 쓰세요. 한 번 로그인하면 커뮤니티와 LEWORD 가 같이 열려요.">
+            <SocialButtons next={next} />
             <form className="au-form" onSubmit={(event) => { void submit(event); }} noValidate>
                 <AuthField label="아이디" type="text" name="userId" autoComplete="username" autoCapitalize="none" spellCheck={false}
                     value={userId} onChange={(event) => setUserId(event.target.value)} />

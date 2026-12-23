@@ -31,11 +31,14 @@ function sourceFiles(dir = SRC) {
 const LEGACY_FIELD_NAMES = ['claudeToken', 'claudeRefresh', 'claudeExpiresAt'];
 const FORBIDDEN_EVERYWHERE = ['claude-credentials', 'oauth/authorize', 'code_challenge', 'claude-oauth-exchange', 'claude-token-check', 'claude-usage'];
 const CLEANUP_FILE = 'lib/legacyClaudeState.mjs';
+// 카카오 간편로그인(2026-12-23)의 동의 화면 주소. 이 파일의 이 주소 하나만 빼고 보며, 다른 authorize 주소는 이 파일에 있어도 걸린다.
+const KAKAO_CONSENT = { path: 'lib/socialLogin.mjs', address: "'https://kauth.kakao.com/oauth/authorize'" };
+const withoutKakaoConsent = (path, text) => (path === KAKAO_CONSENT.path ? text.replace(KAKAO_CONSENT.address, '') : text);
 
 test('사이트 코드에 클로드 토큰 수신·발급·워커 전송 흔적이 없다', () => {
     const offenders = [];
     for (const path of sourceFiles()) {
-        const text = read(path);
+        const text = withoutKakaoConsent(path, read(path));
         for (const needle of FORBIDDEN_EVERYWHERE) {
             if (text.includes(needle)) offenders.push(`${path}: ${needle}`);
         }

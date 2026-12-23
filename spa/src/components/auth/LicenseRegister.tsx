@@ -1,6 +1,8 @@
 import { useState, type FormEvent } from 'react';
 import { registerLicenseCode } from '../../lib/communityAuth';
+import { loadCommunitySession } from '../../lib/communitySession';
 import { REGISTER_NOTICE_PARTS } from '../../lib/siteAuthModel.mjs';
+import { NoPasswordNote } from '../account/SocialLinks';
 import AuthField from './AuthField';
 
 type Props = {
@@ -35,6 +37,10 @@ function LicenseRegister({ onRegistered }: Props) {
             setError(result.message);
         }
     };
+
+    // Made with Kakao / Naver / Google: there is no password yet to bind the code with.
+    const me = loadCommunitySession();
+    if (me && !me.hasPassword) return <NoPasswordNote userId={me.userId} />;
 
     return (
         <form className="au-register" onSubmit={(event) => { void submit(event); }} noValidate>
