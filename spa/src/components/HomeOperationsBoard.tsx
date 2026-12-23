@@ -19,10 +19,9 @@ import { fetchKeywordTrend } from '../lib/keywordApi';
 import { useNoticeAlerts } from '../lib/useNoticeAlerts';
 import NoticeAttachments from './NoticeAttachments';
 import { light, lightRadius, motion, type } from '../styles/tokens';
-import SplitWords from './motion/SplitWords';
 import CountUp from './motion/CountUp';
 import { useReveal } from './motion/Reveal';
-import LiveKeywordStack from './home/LiveKeywordStack';
+import CrowdStage from './home/CrowdStage';
 import { readCachedHomeBriefing, writeCachedHomeBriefing } from '../lib/homeBriefingCache';
 
 const numberFormatter = new Intl.NumberFormat('ko-KR');
@@ -578,7 +577,11 @@ function HomeOperationsBoard({ realtimePanel, ribbon, managedProofs = [], briefi
     };
 
     return (
-        <section id="realtime-search" className="home-ops" aria-labelledby="home-ops-title">
+        <>
+        {!briefingOnly && (
+            <CrowdStage rows={briefing?.rows ?? []} measured={formatDate(briefing?.publishedAt || '')} listHref={BRIEFING_PAGE_PATH} />
+        )}
+        <section id="realtime-search" className={`home-ops${briefingOnly ? '' : ' is-home'}`} aria-labelledby="home-ops-title">
             <style>{`
                 .home-ops {
                     position: relative;
@@ -590,60 +593,34 @@ function HomeOperationsBoard({ realtimePanel, ribbon, managedProofs = [], briefi
                     word-break: keep-all;
                     overflow-wrap: break-word;
                 }
+                /* On the home page the stage above already clears the fixed menu. */
+                .home-ops.is-home { padding-top: 32px; }
                 .home-ops a:focus-visible,
                 .home-ops button:focus-visible,
                 .home-ops-table-shell:focus-visible { outline: 2px solid ${light.accentInk}; outline-offset: 2px; }
-                /* First screen: headline, intro and two buttons on the left, the three products as one list on the right. */
-                .home-ops-header {
+                /* The three products in the order they are used: find a keyword, publish on NAVER, publish elsewhere. */
+                .home-ops-intro-cards {
                     display: grid;
-                    grid-template-columns: minmax(0, 1.15fr) minmax(320px, .85fr);
-                    gap: 24px 64px;
-                    align-items: end;
-                    margin-bottom: 32px;
+                    grid-template-columns: repeat(3, minmax(0, 1fr));
+                    gap: 12px;
+                    margin-bottom: 40px;
                 }
-                .home-ops-title-short { display: none; }
-                .home-ops-header h1 {
-                    margin: 0 0 16px;
-                    color: ${light.text};
-                    font-size: ${type.h1}px;
-                    font-weight: 700;
-                    line-height: 1.2;
-                    letter-spacing: -0.02em;
-                    text-wrap: balance;
-                }
-                .home-ops-intro { max-width: 60ch; margin: 0; font-size: ${type.body}px; line-height: 1.7; color: ${light.textSecondary}; }
-                .home-ops-intro strong { color: ${light.text}; font-weight: 600; }
-                .home-ops-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
-                .home-ops-cta {
-                    display: inline-flex;
-                    align-items: center;
-                    justify-content: center;
-                    min-height: 48px;
-                    padding: 0 24px;
-                    border: 1px solid ${light.accent};
-                    border-radius: ${lightRadius.control}px;
-                    background: ${light.accent};
-                    color: ${light.onAccent};
-                    font-size: ${type.body}px;
-                    font-weight: 600;
-                    text-decoration: none;
-                    transition: background ${motion.fast} ${motion.ease}, border-color ${motion.fast} ${motion.ease};
-                }
-                .home-ops-cta:hover { border-color: ${light.accentInk}; }
-                .home-ops-cta-quiet { border-color: ${light.line}; background: ${light.surface}; color: ${light.text}; }
-                .home-ops-cta-quiet:hover { border-color: ${light.lineStrong}; background: ${light.raised}; }
-                .home-ops-intro-cards { border-top: 1px solid ${light.line}; }
                 .home-ops-intro-card {
                     display: grid;
-                    grid-template-columns: 168px minmax(0, 1fr) auto;
-                    align-items: baseline;
+                    grid-template-columns: minmax(0, 1fr) auto;
+                    align-items: center;
+                    align-content: center;
                     gap: 4px 16px;
-                    min-height: 56px;
-                    padding: 16px 8px;
-                    border-bottom: 1px solid ${light.line};
+                    min-height: 72px;
+                    padding: 16px 20px;
+                    border: 1px solid ${light.line};
+                    border-radius: ${lightRadius.card}px;
+                    background: ${light.surface};
                     text-decoration: none;
                     transition: background ${motion.fast} ${motion.ease};
                 }
+                .home-ops-intro-card span { grid-column: 1; grid-row: 2; }
+                .home-ops-intro-card i { grid-column: 2; grid-row: 1 / span 2; }
                 .home-ops-intro-card:hover { background: ${light.surface}; }
                 .home-ops-intro-card strong { color: ${light.text}; font-size: ${type.body}px; font-weight: 600; }
                 .home-ops-intro-card span { font-size: ${type.small}px; line-height: 1.55; color: ${light.textSecondary}; }
@@ -1115,24 +1092,19 @@ function HomeOperationsBoard({ realtimePanel, ribbon, managedProofs = [], briefi
                     backdrop-filter: none;
                 }
                 /* Motion pass (2026-11): hover lift and press, transform/shadow only. */
-                .home-ops-header { align-items: center; }
-                .home-ops-hero-side { display: grid; gap: 24px; min-width: 0; }
-                .home-ops-cta,
                 .home-ops-intro-card,
                 .home-ops-sidenav .home-ops-tab {
                     transition-property: background-color, border-color, color, box-shadow, transform;
                     transition-duration: 200ms;
                     transition-timing-function: ${motion.ease};
                 }
-                .home-ops-cta:hover,
                 .home-ops-intro-card:hover,
                 .home-ops-sidenav .home-ops-tab:hover { transform: translateY(-2px); box-shadow: ${light.shadowFloat}; }
-                .home-ops-cta:active,
                 .home-ops-intro-card:active,
                 .home-ops-sidenav .home-ops-tab:active { transform: scale(0.98); }
                 @media (prefers-reduced-motion: reduce) {
-                    .home-ops-cta:hover, .home-ops-intro-card:hover, .home-ops-sidenav .home-ops-tab:hover,
-                    .home-ops-cta:active, .home-ops-intro-card:active, .home-ops-sidenav .home-ops-tab:active { transform: none; }
+                    .home-ops-intro-card:hover, .home-ops-sidenav .home-ops-tab:hover,
+                    .home-ops-intro-card:active, .home-ops-sidenav .home-ops-tab:active { transform: none; }
                 }
                 @media (max-width: 960px) {
                     .home-ops-realtime-panel .hero-realtime-board { min-height: 0; }
@@ -1144,18 +1116,12 @@ function HomeOperationsBoard({ realtimePanel, ribbon, managedProofs = [], briefi
                         -webkit-overflow-scrolling: touch;
                     }
                     .home-ops-sidenav .home-ops-tab { flex: 0 0 auto; width: 216px; }
-                    .home-ops-header { grid-template-columns: minmax(0, 1fr); }
                 }
                 @media (max-width: 720px) {
                     .home-ops { padding: 96px 16px 0; margin-bottom: 32px; }
-                    .home-ops-header h1 { font-size: ${type.h1Mobile}px; }
-                    .home-ops-title-full { display: none; }
-                    .home-ops-title-short { display: inline; }
+                    .home-ops.is-home { padding-top: 20px; }
+                    .home-ops-intro-cards { grid-template-columns: minmax(0, 1fr); gap: 8px; margin-bottom: 24px; }
                     .home-ops-brief-head h3 { font-size: ${type.h3}px; }
-                    .home-ops-cta { flex: 1 1 auto; padding: 0 16px; }
-                    .home-ops-intro-card { grid-template-columns: minmax(0, 1fr) auto; }
-                    .home-ops-intro-card span { grid-column: 1; grid-row: 2; }
-                    .home-ops-intro-card i { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
                     .home-ops-panel-head { padding: 12px 16px; }
                     .home-ops-panel-hint { padding: 16px 16px 0; }
                     .home-ops-notices { padding: 12px; }
@@ -1196,51 +1162,23 @@ function HomeOperationsBoard({ realtimePanel, ribbon, managedProofs = [], briefi
             `}</style>
 
             {!briefingOnly && (
-                <header className="home-ops-header">
-                    <div>
-                        <h1 id="home-ops-title">
-                            <span className="home-ops-title-full"><SplitWords text="블로그로 수익을 내는 데 필요한 것들을 한곳에 모았습니다" /></span>
-                            {/* Shorter wording on phones so the headline stays within two lines. */}
-                            <span className="home-ops-title-short"><SplitWords text="블로그 수익 도구를 한곳에 모았습니다" /></span>
-                        </h1>
-                        <p className="home-ops-intro">
-                            리더스프로는 <strong>키워드 발굴부터 글쓰기·발행까지</strong> 블로그 운영에 필요한 도구를 만듭니다.
-                            아래 <strong>무료 선정 황금키워드</strong>와 <strong>실시간 검색어</strong>는 회원가입 없이 그냥 보셔도 됩니다.
-                        </p>
-                        <div className="home-ops-actions">
-                            <a className="home-ops-cta lp-sheen" href="/leword">황금키워드 보러 가기</a>
-                            <Link className="home-ops-cta home-ops-cta-quiet" to="/products">제품 보기</Link>
-                        </div>
-                    </div>
-                    <div className="home-ops-hero-side">
-                    {/* Hold the deck's height while the briefing loads so the first screen does not jump. */}
-                    {chartRows.length === 0 && briefingLoading && <div className="lks-reserve" aria-hidden="true" />}
-                    {chartRows.length > 0 && (
-                        <LiveKeywordStack
-                            rows={chartRows}
-                            href={BRIEFING_PAGE_PATH}
-                            caption={`${formatDate(briefing?.publishedAt || '')} 검토본`}
-                        />
-                    )}
-                    <div ref={introCardsRef} className="home-ops-intro-cards">
-                        <a className="home-ops-intro-card" href="/leword">
-                            <strong>LEWORD</strong>
-                            <span>황금키워드 찾기 프로그램</span>
-                            <i aria-hidden="true">→</i>
-                        </a>
-                        <a className="home-ops-intro-card" href="/detail">
-                            <strong>Better Life Naver</strong>
-                            <span>네이버 자동화 프로그램</span>
-                            <i aria-hidden="true">→</i>
-                        </a>
-                        <a className="home-ops-intro-card" href="/orbit">
-                            <strong>Leaders Orbit</strong>
-                            <span>워드프레스·티스토리·블로그스팟 자동화 및 외부유입 전용 프로그램</span>
-                            <i aria-hidden="true">→</i>
-                        </a>
-                    </div>
-                    </div>
-                </header>
+                <div ref={introCardsRef} className="home-ops-intro-cards">
+                    <a className="home-ops-intro-card" href="/leword">
+                        <strong>LEWORD</strong>
+                        <span>황금키워드 찾기 프로그램</span>
+                        <i aria-hidden="true">→</i>
+                    </a>
+                    <a className="home-ops-intro-card" href="/detail">
+                        <strong>Better Life Naver</strong>
+                        <span>네이버 자동화 프로그램</span>
+                        <i aria-hidden="true">→</i>
+                    </a>
+                    <a className="home-ops-intro-card" href="/orbit">
+                        <strong>Leaders Orbit</strong>
+                        <span>워드프레스·티스토리·블로그스팟 자동화 및 외부유입 전용 프로그램</span>
+                        <i aria-hidden="true">→</i>
+                    </a>
+                </div>
             )}
 
             {!briefingOnly && ribbon}
@@ -1434,6 +1372,7 @@ function HomeOperationsBoard({ realtimePanel, ribbon, managedProofs = [], briefi
                 </div>
             </div>
         </section>
+        </>
     );
 }
 

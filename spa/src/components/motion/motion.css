@@ -142,10 +142,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .lp-word, .lp-glow i, .lks-card, .lks-progress i { animation: none !important; }
+    .lp-word, .lp-glow i { animation: none !important; }
     .lp-marquee-track { animation: none; }
     .lp-marquee-viewport { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }
     .lp-marquee-list[aria-hidden] { display: none; }
-    .lp-tab-ink, .lp-seg-ink, .lks-card { transition: none !important; }
+    .lp-tab-ink, .lp-seg-ink { transition: none !important; }
     .lp-sheen::after { display: none; }
 }

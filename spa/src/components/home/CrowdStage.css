@@ -1,0 +1,160 @@
+/* First screen of the home page. One field of the brand gold, ink type, one white sheet: the crowd is the decoration. */
+.cs {
+    --cs-ground: #f5b40a;
+    --cs-ink: #1d1605;
+    position: relative;
+    z-index: 2;
+    padding-top: 72px;
+    color: var(--cs-ink);
+    word-break: keep-all;
+}
+/* The outer columns take the spare width, so the crowd reaches the right edge of the window. */
+.cs-inner {
+    display: grid;
+    grid-template-columns: minmax(24px, 1fr) minmax(0, 548px) minmax(0, 816px) minmax(0, 1fr);
+    background: var(--cs-ground);
+    overflow: hidden;
+}
+.cs-copy {
+    grid-column: 2;
+    align-self: center;
+    position: relative;
+    z-index: 1;
+    padding: 48px 0;
+}
+.cs-copy h1 {
+    margin: 0;
+    font-size: clamp(44px, 4.9vw, 72px);
+    font-weight: 900;
+    line-height: 1.12;
+    letter-spacing: -0.045em;
+}
+.cs-copy p { max-width: 25em; margin: 24px 0 0; font-size: 19px; font-weight: 500; line-height: 1.6; }
+.cs-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.cs-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 56px;
+    padding: 0 24px;
+    border: 2px solid #1d1605;
+    border-radius: 12px;
+    background: transparent;
+    color: #1d1605;
+    font: inherit;
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1), background-color 160ms;
+}
+.cs-btn.is-main { background: #1d1605; color: #fff; }
+.cs-btn.is-quiet { border-color: transparent; }
+.cs-btn:hover { transform: translateY(-2px); }
+.cs-btn:active { transform: scale(0.98); }
+.cs-btn:disabled { opacity: 0.5; cursor: default; transform: none; }
+.cs-btn:focus-visible, .cs-next:focus-visible { outline: 3px solid #1d1605; outline-offset: 3px; }
+
+.cs-stage {
+    grid-column: 3 / 5;
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: min(600px, calc(100vh - 128px));
+    padding: 24px 24px 64px;
+}
+.cs-crowd { position: absolute; inset: 0 0 64px; width: 100%; height: calc(100% - 64px); }
+.cs-paper {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    width: min(372px, 76%);
+    min-height: 216px;
+    pointer-events: none;
+}
+.cs-sheet {
+    display: grid;
+    gap: 6px;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 216px;
+    align-content: center;
+    padding: 24px;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 14px 36px rgba(29, 22, 5, 0.26);
+    text-align: center;
+    animation: cs-lay 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.cs-word { font-size: clamp(24px, 2.2vw, 30px); font-weight: 700; line-height: 1.22; letter-spacing: -0.03em; overflow-wrap: anywhere; }
+.cs-figure { font-size: 38px; font-weight: 900; line-height: 1.25; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.cs-detail { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 14px; margin-top: 6px; color: #545b63; font-size: 15px; font-variant-numeric: tabular-nums; }
+.cs-detail > span { white-space: nowrap; }
+@keyframes cs-lay {
+    /* Always opaque: people cross under the sheet while they change places. */
+    from { transform: translateY(-18px) rotate(-2.4deg) scale(1.07); }
+    to { transform: none; }
+}
+.cs-foot {
+    position: absolute;
+    right: 24px;
+    bottom: 0;
+    left: 24px;
+    display: flex;
+    align-items: center;
+    /* Left-aligned: the round chat button of the site floats over the right corner. */
+    gap: 16px;
+    height: 64px;
+    font-size: 15px;
+}
+.cs-next {
+    flex: none;
+    min-height: 44px;
+    padding: 0 16px;
+    border: 0;
+    border-radius: 10px;
+    background: rgba(29, 22, 5, 0.1);
+    color: inherit;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+.cs-next:hover { background: rgba(29, 22, 5, 0.18); }
+.cs-foot small { margin-left: 12px; font-size: inherit; opacity: 0.8; }
+.cs-next b { margin-left: 4px; font-weight: 500; font-variant-numeric: tabular-nums; }
+
+.cs-dialog { width: min(420px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); margin: auto; padding: 0; border: 0; border-radius: 18px; background: #fff; color: #1c2024; }
+.cs-dialog::backdrop { background: rgba(20, 24, 28, 0.6); }
+.cs-dialog-body { display: grid; gap: 16px; padding: 20px; }
+.cs-card { display: block; width: auto; max-width: 100%; height: auto; max-height: 56dvh; margin: 0 auto; border-radius: 12px; }
+.cs-dialog-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.cs-dialog-actions .cs-btn { min-height: 52px; padding: 0 12px; }
+.cs-note { min-height: 1.5em; margin: 0; font-size: 15px; text-align: center; color: #545b63; overflow-wrap: anywhere; }
+
+@media (max-width: 960px) {
+    .cs-inner { grid-template-columns: 24px minmax(0, 1fr) 24px; }
+    .cs-copy { grid-column: 2; padding: 32px 0 8px; }
+    .cs-stage { grid-column: 1 / -1; min-height: 440px; padding-top: 32px; }
+}
+@media (max-width: 720px) {
+    .cs { padding-top: 64px; }
+    .cs-inner { grid-template-columns: 16px minmax(0, 1fr) 16px; }
+    .cs-copy { padding: 24px 0 0; }
+    .cs-copy h1 { font-size: clamp(38px, 11.4vw, 48px); }
+    .cs-copy p { margin-top: 12px; font-size: 17px; line-height: 1.5; }
+    .cs-actions { gap: 8px; margin-top: 16px; }
+    .cs-actions .cs-btn { flex: 1 1 auto; min-height: 52px; padding: 0 12px; font-size: 16px; }
+    .cs-stage { min-height: 412px; padding: 16px 16px 56px; }
+    .cs-crowd { inset: 0 0 56px; height: calc(100% - 56px); }
+    .cs-paper { width: min(264px, 72%); min-height: 156px; }
+    .cs-sheet { min-height: 156px; padding: 16px; }
+    .cs-word { font-size: 22px; }
+    .cs-figure { font-size: 30px; }
+    .cs-foot { right: 72px; left: 16px; gap: 12px; height: 56px; font-size: 13px; line-height: 1.35; }
+    .cs-foot small { display: block; margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .cs-sheet { animation: none; }
+    .cs-btn, .cs-btn:hover, .cs-btn:active { transition: none; transform: none; }
+}
