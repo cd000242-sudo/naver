@@ -1,6 +1,6 @@
 import { Fragment, useEffect, useMemo, useState } from 'react';
 import { enrichKey, loadKeywordEnrich, type KeywordEnrich } from '../../lib/keywordEnrich.mjs';
-import { rankPicks, shortlist, koreaDay } from '../../lib/readerNeeds';
+import { goldFirst, rankPicks, shortlist, koreaDay } from '../../lib/readerNeeds';
 import DailyTen from './DailyTen';
 import { PickHighlights, PickPlan } from './ReaderQuestions';
 import LicenseGate, { isUnlocked } from './LicenseGate';
@@ -152,9 +152,11 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
     const dated = editionDay !== today || day !== null;
     const trends = !dated && unlocked ? enrich : undefined;
     // Never broaden the guest preview when weekly signals arrive or a different row is opened.
-    const ranked = useMemo(() => topics.map(item =>
-        visiblePickRows(rankPicks(item, editionDay, trends),unlocked)),[topics,editionDay,trends,unlocked]);
-    const highlights = useMemo(() => shortlist(ranked), [ranked]);
+    const ranked = useMemo(() => topics.map(item => {
+        const list = rankPicks(item, editionDay, trends);
+        return visiblePickRows(unlocked ? list : goldFirst(list, minRatio, FREE_PICK_ROWS),unlocked);
+    }),[topics,editionDay,trends,unlocked,minRatio]);
+    const highlights = useMemo(() => shortlist(unlocked ? ranked : ranked.map(list => list.filter(({ row }) => row.ratio >= minRatio))), [ranked,unlocked,minRatio]);
     const rows = active ? ranked[topics.indexOf(active)] : [];
     const activeSummary = active ? summarizePickTopic(active, minRatio, data?.keep) : null;
     const shown = unlocked ? total : topics.reduce((sum, topic) => sum + Math.min(topic.rows.length, FREE_PICK_ROWS), 0);
@@ -225,7 +227,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
                         <strong>{active.topic}</strong>
                         <span>{activeSummary && `${pickCountText(activeSummary)}${activeSummary.shortfall > 0 ? ` · 목표보다 ${activeSummary.shortfall}개 적습니다` : ''}`}</span>
                     </div>
-                    <p className="rq-caption">분야와 맞고 독자가 결정할 일이 뚜렷한 검색어부터 보여드려요. ‘글 방향’에서 첫 문단과 확인할 자료를 보세요.</p>
+                    <p className="rq-caption">{unlocked ? '분야와 맞고 독자가 결정할 일이 뚜렷한 검색어부터 보여드려요.' : '분야에 맞는 황금키워드부터 보여드려요.'} ‘글 방향’에서 첫 문단과 확인할 자료를 보세요.</p>
                     <Reveal key={`${day ?? 'today'}|${active.topic}`} className="lw-picks-scroll">
                         <table className="lw-picks-table">
                             <thead>

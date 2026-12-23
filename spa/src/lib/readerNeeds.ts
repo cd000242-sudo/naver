@@ -7,6 +7,8 @@ type Candidate = { keyword: string; searchVolume: number; documentCount: number;
     freshness?: { status: 'repeated' | 'new' }; volumeTrend?: VolumeTrend };
 export type Selection<T extends Candidate = Candidate> = {
     row: T; topic: string; angle: Angle; evidence: Evidence; priority: number[]; eligible: boolean;
+    /** 2 = on topic and usable now, 1 = topic not confirmed, 0 = noisy, outdated or out of season */
+    fit: 0 | 1 | 2;
 };
 type Evidence = { label: string; signal: number; caption: string };
 const dayMs = 86400000;
@@ -31,27 +33,27 @@ const topics: Record<string, RegExp> = {
     '만화·애니': /만화|애니|웹툰|극장판|코믹|티니핑|포켓몬|슬램덩크|원피스극장|먼작귀/,
     '방송': /시청률|예능|편성|다시보기|방송|재방송|라이브|중계|mbc|kbs|sbs|tvn|ott/,
     '일상·생각': /생활|가계부|청소|요금|기념일|연말|택배|이사|명절|다이어리|정리/,
-    '육아·결혼': /육아|아기|유아|돌봄|임신|태아|출산|유치원|어린이|예식|웨딩|결혼|학원|보육|카시트|유모차/,
+    '육아·결혼': /육아|아기|유아|돌봄|임신|태아|출산|유치원|어린이|예식|웨딩|결혼|학원|보육|카시트|유모차|여아|남아|키즈|산후|조리원|신생아|분유|기저귀|이유식/,
     '반려동물': /애견|강아지|고양이|사료|분양|동물|반려|펫|견종|수의|댕댕/,
-    '좋은글·이미지': /인사|축하|답장|좋은글|이미지|명언|문구|글귀|편지|부고|위로|카드/,
+    '좋은글·이미지': /인사|축하|답장|좋은글|이미지|명언|문구|글귀|편지|부고|위로|카드|글씨체|폰트|특수기호|배경화면/,
     '패션·미용': /헤어|염색|피부|코디|스타일|패션|메이크업|선크림|화장|머리|펌|옷|패딩|신발|착용/,
-    '인테리어·diy': /인테리어|수리|시공|가구|도배|수납|diy|욕실|현관|셀프|방수|설치|조명|시트지|단열|곰팡이/,
+    '인테리어·diy': /인테리어|수리|시공|가구|도배|수납|diy|욕실|현관|셀프|방수|설치|조명|시트지|단열|곰팡이|러그|커튼|소파|매트리스|벽지|타일/,
     '요리·레시피': /무침|육수|요리|김치|간장|양념|만들기|재료|레시피|볶음|보관|알타리|된장|절임|찌개|굽는|삶는|조리|해동|손질|고구마|깍두기/,
-    '상품리뷰': /가격|스펙|비교|차이|사용법|사용기|리뷰|후기|호환|성능|단점/,
-    '원예·재배': /꽃말|물주기|재배|파종|식물|가지치기|모종|씨앗|흙|알로카시아|분갈이|키우기|화분|품종/,
+    '상품리뷰': /가격|스펙|비교|차이|사용법|사용기|리뷰|후기|호환|성능|단점|워치|청소기|가습기|이어폰|텀블러|빨대컵|사다리/,
+    '원예·재배': /꽃말|물주기|재배|파종|식물|가지치기|모종|씨앗|흙|알로카시아|분갈이|키우기|화분|품종|고구마|묘목|다육|텃밭|비료/,
     '게임': /게임|플스|ps5|닌텐도|스팀|마인크래프트|로블록스|티어표|서버|쿠폰코드|메이플|공략|롤토체스/,
     '스포츠': /테니스|축구|배구|골프|야구|농구|경기|올림픽|스포츠|탁구|배드민턴|마라톤|러닝|수영/,
-    '사진': /카메라|렌즈|사진|촬영|포토샵|필름|라이트룸|보정|포토프린터/,
+    '사진': /카메라|렌즈|사진|촬영|포토샵|필름|라이트룸|보정|포토프린터|스튜디오|인생네컷|증명/,
     '자동차': /자동차|운전|신차|렌터카|렌트카|충전|전기차|면허|출고|중고차|타이어|하이브리드|현대차|[a-z]+\d+인승/,
-    '취미': /공예|뜨개|취미|캠핑|낚시|도안|수집|그리기|드로잉|조립|취미|피규어/,
+    '취미': /공예|뜨개|취미|캠핑|낚시|도안|수집|그리기|드로잉|조립|취미|피규어|좌대|선상|차박|텐트|레고|건담|프라모델|보드게임|퍼즐|3d펜/,
     '국내여행': /여행|캠핑|열차|승차권|축제|꽃구경|호캉스|리조트|숙소|산행|주차|휴양림|온천|입장료|호텔|공항|항공|펜션|코스|가볼만한/,
     '세계여행': /eta신청|여권|입국|출국|항공|비자|여행|공항|숙소|환전|면세|호텔|수하물|환승/,
     '맛집': /오마카세|식당|카페|뷔페|맛집|메뉴|웨이팅|디저트|음식점|브런치/,
     'it·컴퓨터': /앱|컴퓨터|pc|윈도우|설치|틱톡|라이브|삭제|오류|설정|챗|gpt|인스타|ai|스마트폰|갤럭시|아이폰|파일|엑셀|카카오|넷플릭스|팩스|요금제|유튜브|코덱스/,
-    '사회·정치': /법안|공공|정부|시행|선거|제도|정년|바우처|지원금|연차|청년|사회|국회|정책|수당|지원사업/,
-    '건강·의학': /증상|예방|접종|진료|검진|통증|병원|치과|임플란트|의약품|처방|치료|건강|질환|수술|의료/,
-    '비즈니스·경제': /대출|소득|연금|금리|세금|비과세|공제|이자|사업자|급여|환율|대금|청약|전세|적금|예금|주택|보험|연말정산|증권|부동산|주식|코스피|채권|퇴직|투자|수수료|취업|채용/,
-    '어학·외국어': /영어|표현|발음|문법|단어|토익|오픽|토플|한자|중국어|일본어|번역|회화|맞춤법|뜻/,
+    '사회·정치': /법안|공공|정부|시행|선거|제도(?!르)|정년|바우처|지원금|연차|청년|사회|국회|정책|수당|지원사업|사대보험|4대보험|실업급여|최저임금|근로/,
+    '건강·의학': /증상|예방|접종|진료|검진|통증|병원|치과|임플란트|의약품|처방|치료|건강|질환|수술|의료|영양제|비타민|유산균|비맥스|벤포벨|임팩타민|한의원|피부과/,
+    '비즈니스·경제': /대출|소득|연금|금리|세금|비과세|공제|이자|사업자|급여|환율|대금|청약|전세|적금|예금|주택|보험|연말정산|증권|부동산|주식|코스피|채권|퇴직|투자|수수료|취업|채용|아파트|분양|오피스텔|자이(?!너)|푸르지오|힐스테이트|래미안|롯데캐슬|펠루시드/,
+    '어학·외국어': /영어|표현|발음|문법|단어|토익|오픽|토플|한자|중국어|일본어|번역|회화|맞춤법|뜻|듀오링고|스픽|말해보카|유하다요/,
     '교육·학문': /교육|공부|자격증|수능|학점|시험|원서|학습|성적|모의고사|편입|입시|정시|학교|백분위|학원|윈터스쿨|등급컷/,
 };
 const normalize = (keyword: string) => keyword.normalize('NFKC').toLowerCase().replace(/\s+/g, '');
@@ -65,6 +67,13 @@ function seasonOf(keyword: string, month: number) {
     if (/단풍|가을축제/.test(keyword)) return month >= 9 && month <= 11 ? '가을 나들이' : '';
     return '';
 }
+
+// Terms people only need around one date. Outside these months the yearly volume is misleading.
+const datedTerms: [RegExp, number[]][] = [
+    [/추석|한가위/, [8,9,10]], [/설날|설인사|구정/, [12,1,2]], [/벚꽃|봄꽃/, [2,3,4]], [/크리스마스|산타/, [10,11,12]],
+    [/장마|물놀이|해수욕장|여름휴가/, [5,6,7,8]], [/단풍/, [9,10,11]], [/눈꽃|빙어|스키장/, [11,12,1,2]],
+];
+const outOfSeason = (key: string, month: number) => datedTerms.some(([term,months]) => term.test(key) && !months.includes(month));
 
 function snapshot(row: Candidate, day: string): Evidence | undefined {
     const v = row.volumeTrend;
@@ -129,10 +138,36 @@ function selection<T extends Candidate>(topic: string, row: T, day: string, enri
         angle.strength, evidence.signal, +(row.freshness?.status !== 'repeated'), +(row.freshness?.status === 'new'),
         +(row.ratio >= 1), +(row.searchVolume >= 500), +(row.searchVolume >= 1000), +(row.documentCount <= 5000),
     ];
-    return {topic, row, angle, evidence, priority, eligible};
+    const fit = noisy || archived || outOfSeason(key,Number(day.slice(5,7))) ? 0 : rule && !matches ? 1 : 2;
+    return {topic, row, angle, evidence, priority, eligible, fit};
 }
 export function rankPicks<T extends Candidate>(topic: {topic:string;rows:T[]},day:string,enrich?:Map<string,KeywordEnrich>) {
     return topic.rows.map(row=>selection(topic.topic,row,day,enrich?.get(enrichKey(row.keyword)))).sort(compare);
+}
+
+const pairs = (keyword: string) => {
+    const key = normalize(keyword);
+    return new Set(Array.from({length:Math.max(key.length-1,0)},(_,i)=>key.slice(i,i+2)));
+};
+function alike(a: string, b: string) {
+    const [x,y] = [pairs(a),pairs(b)];
+    const shared = [...x].filter(pair=>y.has(pair)).length;
+    return shared >= Math.min(x.size,y.size) / 2;
+}
+/**
+ * What guests see first. These few rows are the proof that the board finds golden keywords, so measured gold
+ * that fits the topic leads; on-topic terms closest to gold fill the rest. Near-identical terms step back.
+ */
+export function goldFirst<T extends Candidate>(ranked: Selection<T>[], minRatio = 1, places = 3) {
+    const golden = (x: Selection<T>) => x.fit === 2 && x.row.ratio >= minRatio;
+    const gold = ranked.filter(golden);
+    const near = ranked.filter(x=>!golden(x)).sort((a,b)=>b.fit-a.fit || +b.eligible - +a.eligible || b.row.ratio-a.row.ratio);
+    const spread = (list: Selection<T>[]) => {
+        const front = list.reduce<Selection<T>[]>((kept,x)=>
+            kept.length < places && !kept.some(k=>alike(k.row.keyword,x.row.keyword)) ? [...kept,x] : kept,[]);
+        return [...front,...list.filter(x=>!front.includes(x))];
+    };
+    return [...spread(gold),...spread(near)];
 }
 
 export function shortlist<T extends Candidate>(lists: Selection<T>[][]) {

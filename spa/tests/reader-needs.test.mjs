@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { createLoader } from './helpers/load-ts.mjs';
 
 const load = createLoader();
-const { rankPicks, shortlist, pickPrompt, evidenceFor, briefNeed } = load('../../src/lib/readerNeeds.ts');
+const { rankPicks, goldFirst, shortlist, pickPrompt, evidenceFor, briefNeed } = load('../../src/lib/readerNeeds.ts');
 const { normalizeTopicBrief } = load('../../src/lib/topicBriefsModel.ts');
 const { rankBriefs } = load('../../src/lib/topicBriefRanking.ts');
 const { planBrief, copyBriefPlan } = load('../../src/lib/topicBriefPlan.ts');
@@ -112,4 +112,25 @@ test('verified first then time-sensitive practical questions, old news is never 
  const copy=copyBriefPlan(fresh.brief,p.seoTitles[0]);
  assert.match(copy,/발행 보류/); assert.match(copy,/보호자|맞벌이/); assert.match(copy,/시청|지자체/);
  assert.doesNotMatch(copy,/24시간 이용 가능|999만원/);
+});
+
+const free=(topic,...rows)=>goldFirst(rankPicks(board(topic,...rows),day)).slice(0,3).map(x=>x.row.keyword);
+const gold=(keyword,ratio,extra={})=>pick(keyword,{...repeat,ratio,searchVolume:3000,documentCount:Math.round(3000/ratio),...extra});
+const crowded=(keyword)=>pick(keyword,{ratio:0.0002,searchVolume:4080,documentCount:22733701});
+test('guests see measured gold on the topic before crowded words with a clearer question',()=>{
+ assert.deepEqual(free('맛집',crowded('서울맛집추천'),crowded('팥죽맛집'),gold('충주 맛집 베스트 10',1.6),gold('이포CC맛집',1.8),gold('동묘 고바우식당',1.6)).sort(),
+    ['동묘 고바우식당','이포CC맛집','충주 맛집 베스트 10'].sort());
+});
+test('gold from another topic, a past year or another season never takes a free place while on-topic terms remain',()=>{
+ assert.deepEqual(free('원예·재배',gold('동원참치O-18호',25),pick('금전수물주기',{ratio:0.06}),pick('여인초키우기',{ratio:0.05}),pick('행운목키우기',{ratio:0.04})),
+    ['금전수물주기','여인초키우기','행운목키우기']);
+ assert.equal(free('좋은글·이미지',gold('추석인사말카드',4.6),gold('송년회인사말',1.2))[0],'송년회인사말');
+ assert.equal(free('비즈니스·경제',gold('2021년 연말정산 신청',9),gold('연말정산 신청',1.1))[0],'연말정산 신청');
+});
+test('the free places do not repeat one keyword in three spellings, and no row is lost',()=>{
+ const rows=[gold('롯데시네마 특전 재고 조회',6),gold('롯데시네마 재고 조회',1.8),gold('cgv 재고 조회',1.1),gold('오디세이 상영일정',1.3),gold('영화 비키퍼',3.2)];
+ const picked=free('영화',...rows);
+ assert.equal(picked.filter(k=>k.includes('재고')).length,1);
+ assert.equal(goldFirst(rankPicks(board('영화',...rows),day)).length,rows.length);
+ assert.deepEqual(goldFirst([]),[]);
 });
