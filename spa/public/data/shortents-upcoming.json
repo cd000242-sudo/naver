@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-23T02:02:11.118Z",
+ "builtAt": "2026-12-23T02:12:13.926Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -11,34 +11,66 @@
  "measured": 10,
  "candidates": [
   {
-   "keyword": "서천서 3.6 지진",
+   "keyword": "조희대 탄핵 규탄 총궐기",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 32,
-   "recent20": 6,
-   "press": 28,
-   "firstArticleAt": "2026-12-23T00:33:00.000Z",
-   "exclusive": false,
+   "articles90": 78,
+   "recent20": 16,
+   "press": 55,
+   "firstArticleAt": "2026-12-23T00:45:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "서천군, 규모 3.6 지진에 밤샘 대응…주요 시설 점검 결과 '이상 무'",
-     "press": "pressian.com",
-     "publishedAt": "2026-12-23T01:59:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002471739?sid=102"
+     "title": "당내서도 철회 목소리 나오지만 ‘曺탄핵’ 강행 브레이크 없는 與 [대...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-23T02:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002740819?sid=100"
     },
     {
-     "title": "충남 서천 규모 3.6 지진에 전북서도 유감 신고 26건",
-     "press": "news.skbroadband.com",
-     "publishedAt": "2026-12-23T01:58:00.000Z",
-     "link": "https://news.skbroadband.com/news/articleView.html?idxno=246799"
+     "title": "대학생 5000명 ‘曺 탄핵 규탄’ 총궐기…민주 “집회 후 대화 희망”",
+     "press": "dt.co.kr",
+     "publishedAt": "2026-12-23T02:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/029/0003065967?sid=100"
     },
     {
-     "title": "충남 서천 규모 3.6 지진…보물 불상 등 23건 '이상 無'",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-23T01:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014401767?sid=103"
+     "title": "'대법원장 탄핵 규탄' 대학생 총궐기…경찰, 기동대 500명 투입해 안전...",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-23T02:09:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003169778?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "공공기관 지방이전",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 60,
+   "recent20": 60,
+   "press": 38,
+   "firstArticleAt": "2026-12-23T02:02:00.000Z",
+   "exclusive": false,
+   "capped": true,
+   "samples": [
+    {
+     "title": "공공기관 174곳·3만5000명 지방으로…정부 “10년간 일자리 5만개 창출...",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-23T02:10:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261223021477220"
+    },
+    {
+     "title": "제천시, \"청주 배정 공공기관 중 3곳 제천으로 이전해야\"",
+     "press": "inews365.com",
+     "publishedAt": "2026-12-23T02:10:00.000Z",
+     "link": "https://www.inews365.com/news/article.html?no=949224"
+    },
+    {
+     "title": "대구상공회의소 등 경제계, 환영 입장[2차 공공기관 이전]",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-23T02:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005623610?sid=102"
     }
    ]
   },
@@ -47,159 +79,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 2,
-   "press": 17,
-   "firstArticleAt": "2026-12-23T00:33:00.000Z",
+   "articles90": 16,
+   "recent20": 3,
+   "press": 14,
+   "firstArticleAt": "2026-12-23T00:46:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프, 아이젠코트 만나 \"3개월 내 하마스 무장해제 불응 땐 군 개입 가...",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-23T02:10:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014401863?sid=104"
+    },
+    {
+     "title": "트럼프, 이스라엘 신임 총리 첫 회담서 \"이란전 당장 계획 없어\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-23T02:04:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983884?sid=104"
+    },
     {
      "title": "트럼프 \"당장 이란 공격 계획 없어…사실상 항복 안 하면 결정\"",
      "press": "newsis.com",
      "publishedAt": "2026-12-23T01:57:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014401749?sid=104"
-    },
-    {
-     "title": "트럼프-아이젠코트 첫 대면회담...\"이란 공격 즉각적인 계획 없어\"",
-     "press": "womennews.co.kr",
-     "publishedAt": "2026-12-23T01:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/310/0000142901?sid=104"
-    },
-    {
-     "title": "트럼프, 이스라엘 아이젠코트와 첫 회담…\"이란전 계획 당장 없다\"",
-     "press": "mt.co.kr",
-     "publishedAt": "2026-12-23T01:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/008/0005459303?sid=104"
     }
    ]
   },
   {
-   "keyword": "조희대 탄핵 규탄 시국대회",
+   "keyword": "31기 순자 협박",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 1,
-   "press": 17,
-   "firstArticleAt": "2026-12-23T00:36:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "'曺탄핵 규탄' 24개大 5000명 국회로… 일반시민 참여 가능",
-     "press": "daejonilbo.com",
-     "publishedAt": "2026-12-23T01:58:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/656/0000196351?sid=102"
-    },
-    {
-     "title": "대학생들 '대법원장 탄핵 규탄' 총궐기…신촌서 국회까지 행진",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-23T01:40:00.000Z",
-     "link": "http://www.breaknews.com/1263084"
-    },
-    {
-     "title": "대학가 조희대 탄핵소추 규탄 확산...24개 대학 오늘 신촌서 공동집회",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-23T01:38:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74737"
-    }
-   ]
-  },
-  {
-   "keyword": "장동혁 대표 대법원장",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 18,
-   "recent20": 1,
+   "articles90": 11,
+   "recent20": 0,
    "press": 11,
    "firstArticleAt": "2026-12-23T00:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정옥임, 원로들 만난 장동혁 대응 비판…\"의자 집어던질 뻔했다\"",
-     "press": "joseilbo.com",
-     "publishedAt": "2026-12-23T01:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/123/0002396788?sid=100"
+     "title": "31기 순자, 북클럽 취소 이유·근황",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-23T01:48:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612230175"
     },
     {
-     "title": "장동혁 ‘마이웨이’에 갈라진 국힘…이러고도 제1야당?",
-     "press": "ekn.kr",
+     "title": "31기 순자, 스토킹·방화 협박 피해 고백",
+     "press": "topstarnews.net",
      "publishedAt": "2026-12-23T01:36:00.000Z",
-     "link": "https://www.ekn.kr/web/view.php?key=20261223027567186"
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307562"
     },
     {
-     "title": "이재오 \"'장동혁, 마음 비우라'했더니 듣는 둥 마는 둥, '내 갈 길 가겠...",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-23T01:21:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004223133?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "라치오 슈퍼컵 우승",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 7,
-   "recent20": 0,
-   "press": 7,
-   "firstArticleAt": "2026-12-23T00:34:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "유벤투스 이어 인터 밀란도 라치오의 '복수혈전 희생양' 됐다",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-23T01:10:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/241/0003548037"
-    },
-    {
-     "title": "라치오, 인터밀란 꺾고 7년 만에 이탈리아 슈퍼컵 정상…통산 6번째 우...",
-     "press": "stoo.com",
-     "publishedAt": "2026-12-23T00:58:00.000Z",
-     "link": "http://www.stoo.com/article.php?aid=110497774223"
-    },
-    {
-     "title": "\"방심하면 가만 안 둔다\"… 슈퍼컵 우승하고도 엄포 놓은 가투소 라치오...",
-     "press": "besteleven.com",
-     "publishedAt": "2026-12-23T00:57:00.000Z",
-     "link": "https://m.sports.naver.com/wfootball/article/343/0000150000"
-    }
-   ]
-  },
-  {
-   "keyword": "김무열, 미스터 바코드 출연 확정",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
-   "firstArticleAt": "2026-12-23T00:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김무열·이선빈·허성태·장률, SBS '미스터 바코드' 출연 확정…2027년 ...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-23T01:50:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854465"
-    },
-    {
-     "title": "'모범택시' 잇는 새 히어로…'미스터 바코드' 김무열, 두 얼굴의 편의점...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-23T01:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002092286"
-    },
-    {
-     "title": "허성태, '미스터 바코드' 합류... 김무열·이선빈과 호흡",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-12-23T01:32:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5077723"
+     "title": "'북클럽 취소' 31기 순자, 방화 협박→신변 위협 당했다…\"정식 고소 후...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-23T01:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001412713"
     }
    ]
   },
@@ -234,14 +169,65 @@
      "link": "https://n.news.naver.com/mnews/article/421/0009360797?sid=102"
     }
    ]
+  },
+  {
+   "keyword": "김무열, 미스터 바코드 출연 확정",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 4,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-23T00:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김무열·이선빈·허성태·장률, SBS '미스터 바코드' 출연 확정…2027년 ...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-23T01:50:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854465"
+    },
+    {
+     "title": "'모범택시' 잇는 새 히어로…'미스터 바코드' 김무열, 두 얼굴의 편의점...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-23T01:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002092286"
+    },
+    {
+     "title": "허성태, '미스터 바코드' 합류... 김무열·이선빈과 호흡",
+     "press": "newsinside.kr",
+     "publishedAt": "2026-12-23T01:32:00.000Z",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5077723"
+    }
+   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1152,
-  "matched": 472,
-  "avgLeadMin": 674,
+  "flagged": 1150,
+  "matched": 473,
+  "avgLeadMin": 672,
   "recent": [
+   {
+    "keyword": "정부, 내년 3.9% 성장 전망",
+    "hitKeyword": "코스피 내년 전망",
+    "hitAt": "2026-12-23T11:00:00+09:00",
+    "leadMin": 1340
+   },
+   {
+    "keyword": "엔비디아 신용등급 강등",
+    "hitKeyword": "엔비디아 신용등급 강등",
+    "hitAt": "2026-12-23T11:00:00+09:00",
+    "leadMin": 78
+   },
+   {
+    "keyword": "라치오 슈퍼컵 우승",
+    "hitKeyword": "라치오 슈퍼컵 우승",
+    "hitAt": "2026-12-23T11:00:00+09:00",
+    "leadMin": 18
+   },
    {
     "keyword": "김준호 김지민 각방 고백",
     "hitKeyword": "김준호 대리 입덧",
@@ -283,24 +269,6 @@
     "hitKeyword": "라치오 수페르코파 우승",
     "hitAt": "2026-12-23T09:30:00+09:00",
     "leadMin": 8
-   },
-   {
-    "keyword": "엔비디아 신용등급 강등",
-    "hitKeyword": "엔비디아 신용등급 강등",
-    "hitAt": "2026-12-23T09:00:00+09:00",
-    "leadMin": 19
-   },
-   {
-    "keyword": "하이닉스 주가 반등 가능",
-    "hitKeyword": "삼전 하이닉스 동조화",
-    "hitAt": "2026-12-23T08:30:00+09:00",
-    "leadMin": 2742
-   },
-   {
-    "keyword": "10년 전 하이닉스 투자 진실",
-    "hitKeyword": "삼전 하이닉스 동조화",
-    "hitAt": "2026-12-23T08:30:00+09:00",
-    "leadMin": 1866
    }
   ]
  }
