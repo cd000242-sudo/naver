@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-23T02:32:20.664Z",
+ "builtAt": "2026-12-23T02:42:23.813Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -13,64 +13,128 @@
   {
    "keyword": "공공기관 지방 이전 추진",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 78,
-   "recent20": 78,
-   "press": 61,
-   "firstArticleAt": "2026-12-23T02:14:00.000Z",
+   "articles90": 82,
+   "recent20": 82,
+   "press": 62,
+   "firstArticleAt": "2026-12-23T02:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한국은행, 세종 이전…산은·수은·기은, 금감원은 서울 잔류",
-     "press": "newsfc.co.kr",
-     "publishedAt": "2026-12-23T02:30:00.000Z",
-     "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83386"
+     "title": "'한은·농협·코트라' 174개 기관 지방 이전...'2차 공공기관 이전' 확정",
+     "press": "starnewsk.com",
+     "publishedAt": "2026-12-23T02:40:00.000Z",
+     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62523"
     },
     {
-     "title": "한은 세종 이전 확정에 노조 \"전면전 선포\" 반발… 한은법 개정이 관건",
-     "press": "financialpost.co.kr",
-     "publishedAt": "2026-12-23T02:30:00.000Z",
-     "link": "https://www.financialpost.co.kr/news/articleView.html?idxno=308373"
+     "title": "한은 노조, 세종 이전에 강력 반발…\"이제 전쟁이다\"",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-23T02:40:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098560"
     },
     {
-     "title": "공공기관 2차 지방 이전 성공 열쇠는 '정주여건·산업 생태계'",
-     "press": "hansbiz.co.kr",
-     "publishedAt": "2026-12-23T02:30:00.000Z",
-     "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897574"
+     "title": "與, 174개 공공기관 지방 이전에 \"미래위한 생존 전략\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-23T02:40:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009361251?sid=100"
     }
    ]
   },
   {
-   "keyword": "조희대 탄핵 규탄 시국대회",
+   "keyword": "조희대 탄핵 규탄 총궐기",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 1,
-   "press": 16,
-   "firstArticleAt": "2026-12-23T01:18:00.000Z",
+   "articles90": 68,
+   "recent20": 14,
+   "press": 47,
+   "firstArticleAt": "2026-12-23T01:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[속보]‘대법원장 탄핵소추 규탄 결의’ 서울대·서강대·이대 등 합류⋯...",
-     "press": "kwnews.co.kr",
-     "publishedAt": "2026-12-23T02:24:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/087/0001240065?sid=100"
+     "title": "'李대통령 영입' 박지현 \"曺 탄핵 철회해야…86들, 비판을 배신으로 몰...",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-23T02:39:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261223000649"
     },
     {
-     "title": "조희대 탄핵에 최민희 징계 반발까지 … 사면초가 김민석 [정치與담]",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-23T02:12:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/23/2026122350139.html"
+     "title": "조희대 탄핵소추 규탄 결의…서울대·서강대·이대도 가세 [대법원장 탄...",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-23T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002740881?sid=102"
     },
     {
-     "title": "'조희대 탄핵 규탄' 대학 총궐기…5000명 집결 예고에 기동대 9개 부대 ...",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-23T02:07:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009361138?sid=102"
+     "title": "\"탄핵은 백지수표 아니야\"…서울시립대 학생총회 개회 앞둬(종합)",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-23T02:34:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014402004?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한화 페어차일드 영입",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 27,
+   "recent20": 3,
+   "press": 27,
+   "firstArticleAt": "2026-12-23T01:26:00.000Z",
+   "exclusive": true,
+   "capped": false,
+   "samples": [
+    {
+     "title": "페라자도 에레디아도 아니었다…한화의 깜짝 선택, WBC서 한국 울린 페...",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-23T02:40:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/021/0002842033"
+    },
+    {
+     "title": "한화, 페라자와 결별… WBC 대만 대표 페어차일드 영입",
+     "press": "hankookilbo.com",
+     "publishedAt": "2026-12-23T02:34:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/469/0000973144"
+    },
+    {
+     "title": "[오피셜]'공·수 겸장 중견수'에 목마른 한화…잘 치고 잘 잡는 페어차...",
+     "press": "mhnse.com",
+     "publishedAt": "2026-12-23T02:33:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/445/0000500429"
+    }
+   ]
+  },
+  {
+   "keyword": "AI 사이버 위협 금융",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 34,
+   "recent20": 2,
+   "press": 25,
+   "firstArticleAt": "2026-12-23T01:34:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "한은 \"AI 해킹, 금융시스템 신뢰 훼손·자금 이탈 우려\"",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-23T02:28:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318382"
+    },
+    {
+     "title": "AI 보안 우려만으로 금융불안 커질 수도···한은 \"시스템 차원 대응 강...",
+     "press": "womaneconomy.co.kr",
+     "publishedAt": "2026-12-23T02:26:00.000Z",
+     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262669"
+    },
+    {
+     "title": "'AI 사이버 공격' 4개월 새 91배…월가 \"내년 최대 위험\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-23T02:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014401940?sid=104"
     }
    ]
   },
@@ -80,71 +144,39 @@
     "signal.bz"
    ],
    "articles90": 12,
-   "recent20": 2,
-   "press": 10,
-   "firstArticleAt": "2026-12-23T01:06:00.000Z",
+   "recent20": 3,
+   "press": 11,
+   "firstArticleAt": "2026-12-23T01:20:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "[오늘 트럼프는]이스라엘 총리와 회담서 \"이란 즉각 공격 계획 無\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-23T02:19:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009361170?sid=104"
+     "title": "트럼프 “이란 당장 공격 계획 없다”…이스라엘 신임 총리와 첫 회동",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-23T02:37:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006429887?sid=104"
     },
     {
-     "title": "아이젠코트 처음 만난 트럼프 “이란, 항복 안하면 결정 내릴 것”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-23T02:18:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002740834?sid=104"
+     "title": "트럼프, 이 새총리와 첫 회담… “이란공습 당장은 없어”",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-23T02:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002842028?sid=104"
     },
     {
-     "title": "트럼프, 아이젠코트 만나 \"3개월 내 하마스 무장해제 불응 땐 군 개입 가...",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-23T02:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014401863?sid=104"
+     "title": "트럼프-아이젠코트 첫 회담 \"이란 문제 당분간 계획 없다\"",
+     "press": "newstown.co.kr",
+     "publishedAt": "2026-12-23T02:32:00.000Z",
+     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726533"
     }
    ]
   },
   {
-   "keyword": "31기 순자 협박",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 9,
-   "recent20": 1,
-   "press": 9,
-   "firstArticleAt": "2026-12-23T01:04:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "♥경수와 현커 ing인데…‘나솔’ 31기 순자, 신변 위협 당했다 “정식...",
-     "press": "newsen.com",
-     "publishedAt": "2026-12-23T02:26:00.000Z",
-     "link": "https://m.entertain.naver.com/article/609/0001199441"
-    },
-    {
-     "title": "31기 순자, 북클럽 취소 이유·근황",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-23T01:48:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612230175"
-    },
-    {
-     "title": "31기 순자, 스토킹·방화 협박 피해 고백",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-23T01:36:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307562"
-    }
-   ]
-  },
-  {
-   "keyword": "김무열, 미스터 바코드 출연 확정",
+   "keyword": "김무열, 미스터 바코드 출연",
    "sources": [
     "signal.bz"
    ],
    "articles90": 4,
-   "recent20": 1,
+   "recent20": 0,
    "press": 4,
    "firstArticleAt": "2026-12-23T01:32:00.000Z",
    "exclusive": false,
@@ -169,46 +201,44 @@
      "link": "https://m.entertain.naver.com/article/311/0002092286"
     }
    ]
-  },
-  {
-   "keyword": "한국은행 로비에 놓인 명패",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 3,
-   "recent20": 0,
-   "press": 2,
-   "firstArticleAt": "2026-12-23T01:06:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "지방이전 반대 의사로 로비에 놓인 한국은행 직원들 명패",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-23T01:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009360900?sid=102"
-    },
-    {
-     "title": "[전매포토] \"지방이전 반대\" 한국은행 로비에 놓인 직원 명패",
-     "press": "jeonmae.co.kr",
-     "publishedAt": "2026-12-23T01:16:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1325514"
-    },
-    {
-     "title": "한국은행 로비에 놓인 직원들 명패",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-23T01:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009360797?sid=102"
-    }
-   ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1139,
-  "matched": 466,
-  "avgLeadMin": 639,
+  "flagged": 1140,
+  "matched": 471,
+  "avgLeadMin": 637,
   "recent": [
+   {
+    "keyword": "김민재",
+    "hitKeyword": "김민재 전반기 활약 평가",
+    "hitAt": "2026-12-23T11:30:00+09:00",
+    "leadMin": 1553
+   },
+   {
+    "keyword": "농협",
+    "hitKeyword": "농협 전북 이전",
+    "hitAt": "2026-12-23T11:30:00+09:00",
+    "leadMin": 199
+   },
+   {
+    "keyword": "40KG 감량 요요 홍윤화",
+    "hitKeyword": "홍윤화 감량 후 요요",
+    "hitAt": "2026-12-23T11:30:00+09:00",
+    "leadMin": 149
+   },
+   {
+    "keyword": "수능 AI 부정행위 구속영장",
+    "hitKeyword": "수능 AI 부정 영장",
+    "hitAt": "2026-12-23T11:30:00+09:00",
+    "leadMin": 138
+   },
+   {
+    "keyword": "환승연애5 1월 27일 공개",
+    "hitKeyword": "환승연애5 공개 확정",
+    "hitAt": "2026-12-23T11:30:00+09:00",
+    "leadMin": 118
+   },
    {
     "keyword": "정부, 내년 3.9% 성장 전망",
     "hitKeyword": "코스피 내년 전망",
@@ -238,36 +268,6 @@
     "hitKeyword": "코스피 상승 출발",
     "hitAt": "2026-12-23T10:30:00+09:00",
     "leadMin": 28
-   },
-   {
-    "keyword": "지방이전",
-    "hitKeyword": "공공기관 지방이전 발표",
-    "hitAt": "2026-12-23T10:00:00+09:00",
-    "leadMin": 28
-   },
-   {
-    "keyword": "이유진♥차경은 화려한 결혼식",
-    "hitKeyword": "차경은 이유진 결혼식",
-    "hitAt": "2026-12-23T09:30:00+09:00",
-    "leadMin": 39
-   },
-   {
-    "keyword": "트럼프 아이젠코트 회담",
-    "hitKeyword": "트럼프 재단 부지 매입",
-    "hitAt": "2026-12-23T09:30:00+09:00",
-    "leadMin": 18
-   },
-   {
-    "keyword": "라치오 6번째 슈퍼컵 우승",
-    "hitKeyword": "라치오 수페르코파 우승",
-    "hitAt": "2026-12-23T09:30:00+09:00",
-    "leadMin": 18
-   },
-   {
-    "keyword": "라치오 6번째 우승",
-    "hitKeyword": "라치오 수페르코파 우승",
-    "hitAt": "2026-12-23T09:30:00+09:00",
-    "leadMin": 8
    }
   ]
  }
