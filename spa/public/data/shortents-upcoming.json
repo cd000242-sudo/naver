@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-23T00:51:47.612Z",
+ "builtAt": "2026-12-23T01:01:51.125Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 18,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "LG이노텍 우주 지구 촬영",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 42,
-   "recent20": 12,
-   "press": 42,
-   "firstArticleAt": "2026-12-22T23:22:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "LG이노텍 카메라 모듈, 우주서 첫 지구 촬영 성공",
-     "press": "epnc.co.kr",
-     "publishedAt": "2026-12-23T00:50:00.000Z",
-     "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411652"
-    },
-    {
-     "title": "LG이노텍, '카메라 모듈' 우주서 첫 지구 촬영 성공...누리호 위성에 탑...",
-     "press": "thebigdata.co.kr",
-     "publishedAt": "2026-12-23T00:50:00.000Z",
-     "link": "https://www.thebigdata.co.kr/view.php?ud=2026122309385424100ecbf9426b_23"
-    },
-    {
-     "title": "LG이노텍, 12g 초소형 카메라 모듈로 우주서 지구 촬영 성공",
-     "press": "pointe.co.kr",
-     "publishedAt": "2026-12-23T00:50:00.000Z",
-     "link": "https://www.pointe.co.kr/news/articleView.html?idxno=89702"
-    }
-   ]
-  },
-  {
-   "keyword": "보험",
-   "sources": [
-    "google"
-   ],
-   "articles90": 19,
+   "articles90": 43,
    "recent20": 11,
-   "press": 19,
-   "firstArticleAt": "2026-12-23T00:11:00.000Z",
+   "press": 43,
+   "firstArticleAt": "2026-12-22T23:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "해외서 빈번한 특허·상표권 분쟁…DB손보-코트라, 소송보험 지원",
-     "press": "inthenews.co.kr",
-     "publishedAt": "2026-12-23T00:50:00.000Z",
-     "link": "https://www.inthenews.co.kr/news/article.html?no=96291"
+     "title": "LG이노텍 카메라, 우주서 ‘푸른 지구’ 담았다…성냥갑 크기로 첫 성능...",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-23T01:00:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261223023137093"
     },
     {
-     "title": "DB손보, 수출 중소기업 소송보험료 전액 지원",
-     "press": "press9.kr",
-     "publishedAt": "2026-12-23T00:48:00.000Z",
-     "link": "https://www.press9.kr/news/articleView.html?idxno=90815"
+     "title": "누리호에 탑재된 LG이노텍 카메라...지구 촬영 성공",
+     "press": "newslock.co.kr",
+     "publishedAt": "2026-12-23T00:58:00.000Z",
+     "link": "http://www.newslock.co.kr/news/articleView.html?idxno=143238"
     },
     {
-     "title": "DB손해보험·코트라, 수출 중소기업 소송보험 보험료 지원",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-23T00:48:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56331"
+     "title": "LG이노텍, 우주용 카메라 모듈로 누리호 5차 발사 위성서 지구 촬영 성공",
+     "press": "nextdaily.co.kr",
+     "publishedAt": "2026-12-23T00:56:00.000Z",
+     "link": "https://www.nextdaily.co.kr/news/articleView.html?idxno=256295"
     }
    ]
   },
@@ -79,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 17,
-   "recent20": 5,
-   "press": 17,
-   "firstArticleAt": "2026-12-22T23:25:00.000Z",
+   "articles90": 15,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-22T23:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "수능 날 금속 탐지 '삐빅' 울리자 \"피어싱인데\" 이렇게 속였다…구속영...",
+     "press": "news.jtbc.co.kr",
+     "publishedAt": "2026-12-23T00:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/437/0000526986?sid=102"
+    },
     {
      "title": "금속탐지기 걸리자 '피어싱' 주장… 경찰, 수능 때 AI 부정행위 한 수험...",
      "press": "busan.com",
@@ -97,140 +71,38 @@
      "press": "kado.net",
      "publishedAt": "2026-12-23T00:43:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/654/0000218736?sid=102"
-    },
-    {
-     "title": "금속탐지기 울리자 \"피어싱 했다\"...AI 부정행위 수험생 구속영장 신청",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-23T00:38:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450747?sid=102"
     }
    ]
   },
   {
-   "keyword": "엠디에스 코리아",
-   "sources": [
-    "daum"
-   ],
-   "articles90": 15,
-   "recent20": 5,
-   "press": 15,
-   "firstArticleAt": "2026-12-22T23:26:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "[특징주] 엠디에스코리아, 코스닥 상장 첫날 공모가 대비 107% 급등",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-23T00:49:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261223000313"
-    },
-    {
-     "title": "[핫스톡] 식품 제조기업 엠디에스코리아, 상장 첫날 120%대 급등",
-     "press": "newsian.co.kr",
-     "publishedAt": "2026-12-23T00:46:00.000Z",
-     "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103703"
-    },
-    {
-     "title": "[특징주] 엠디에스코리아, 코스닥 상장 첫날.. '따블' 달성",
-     "press": "g-enews.com",
-     "publishedAt": "2026-12-23T00:44:00.000Z",
-     "link": "https://www.g-enews.com/view.php?ud=20261223093258747244093b5d4e_1"
-    }
-   ]
-  },
-  {
-   "keyword": "불",
-   "sources": [
-    "google"
-   ],
-   "articles90": 14,
-   "recent20": 9,
-   "press": 11,
-   "firstArticleAt": "2026-12-22T23:52:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "제2경인고속도로 달리던 화물차서 불…인근 야산으로 불길 번져",
-     "press": "kado.net",
-     "publishedAt": "2026-12-23T00:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/654/0000218738?sid=102"
-    },
-    {
-     "title": "제2경인고속도로 화물차 불, 야산 번져…32분 만에 진화",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-23T00:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014401395?sid=102"
-    },
-    {
-     "title": "횡성군, 산불 없는 161개 마을에 보상금 1억6천50만원 지급",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-23T00:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016515693?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "김무열, 미스터 바코드 출연 확정",
+   "keyword": "코스피 상승 시작",
    "sources": [
     "nate"
    ],
-   "articles90": 13,
+   "articles90": 19,
    "recent20": 1,
-   "press": 11,
-   "firstArticleAt": "2026-12-22T23:22:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김무열, 사이다 히어로 계보 잇는다…SBS ‘미스터 바코드’ 주인공 캐...",
-     "press": "swtvnews.com",
-     "publishedAt": "2026-12-23T00:48:00.000Z",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065573695173140"
-    },
-    {
-     "title": "[공식] 허성태, 주식·부동산으로 수백억대 자산 일군다…SBS '미스터 바...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-23T00:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000790137"
-    },
-    {
-     "title": "‘미스터 바코드’ 장률, 강렬한 빌런으로 컴백…사랑이파 보스 김사랑...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-23T00:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001289454"
-    }
-   ]
-  },
-  {
-   "keyword": "재건축",
-   "sources": [
-    "google"
-   ],
-   "articles90": 10,
-   "recent20": 2,
-   "press": 9,
-   "firstArticleAt": "2026-12-22T23:24:00.000Z",
+   "press": 15,
+   "firstArticleAt": "2026-12-23T00:05:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "노원구, 상계한신1·2차 재건축안 재공람…최고 35층·1140가구",
-     "press": "ppss.kr",
-     "publishedAt": "2026-12-23T00:41:00.000Z",
-     "link": "https://www.ppss.kr/news/articleView.html?idxno=328172"
+     "title": "외국인 순매수 코스피 상승…희토류 우려에 관련주 급등",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-12-23T00:42:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56329"
     },
     {
-     "title": "노원구 상계한신1·2차 재건축 본격화…최고 35층·1천140세대 추진",
-     "press": "jeonmae.co.kr",
+     "title": "코스피, 반도체주 반등에 2%대 급등…외인도 '사자'",
+     "press": "straightnews.co.kr",
      "publishedAt": "2026-12-23T00:38:00.000Z",
-     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1325472"
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318371"
     },
     {
-     "title": "강남구, 도시행정 대상 수상…재건축 인허가 최대 67% 단축",
-     "press": "sisafocus.co.kr",
-     "publishedAt": "2026-12-23T00:30:00.000Z",
-     "link": "http://www.sisafocus.co.kr/news/articleView.html?idxno=369384"
+     "title": "美증시 하락에도 코스피, 5200선 회복…외국인·기관 동반 매수",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-23T00:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/009/0005781604?sid=101"
     }
    ]
   },
@@ -240,134 +112,133 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 22,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-22T23:23:00.000Z",
+   "articles90": 20,
+   "recent20": 9,
+   "press": 11,
+   "firstArticleAt": "2026-12-22T23:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "'필버 선봉' 정점식, '사퇴 압박' 장동혁...엇갈린 국민의힘 지도부",
-     "press": "ntoday.co.kr",
-     "publishedAt": "2026-12-23T00:16:00.000Z",
-     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131903"
+     "title": "[포토] 장동혁 대표, 광화문서 일인시위 전개",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-23T01:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459813"
     },
     {
-     "title": "장동혁, 광화문 출근길 조희대 탄핵 반대 피켓시위",
-     "press": "fntoday.co.kr",
-     "publishedAt": "2026-12-23T00:14:00.000Z",
-     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=410610"
+     "title": "[포토] 장동혁 대표 '보복탄핵 기각이 정의다'",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-23T01:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459807"
     },
     {
-     "title": "국힘, 서울 전역서 '曺탄핵 규탄' 여론전…연말까지 출근길 투쟁",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-23T00:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014401252?sid=100"
+     "title": "[포토] 장동혁 대표, 광화문서 '법치 수호' 일인시위",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-23T01:00:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459804"
     }
    ]
   },
   {
-   "keyword": "삼성sdi",
+   "keyword": "환승연애5 1월 27일 공개",
    "sources": [
-    "google"
+    "nate"
    ],
-   "articles90": 5,
-   "recent20": 0,
-   "press": 5,
+   "articles90": 10,
+   "recent20": 1,
+   "press": 10,
    "firstArticleAt": "2026-12-22T23:42:00.000Z",
-   "exclusive": false,
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "DB證 \"삼성SDI, 전기차 배터리 회복 지연…목표가 70만원으로 하향\"",
-     "press": "ajunews.com",
-     "publishedAt": "2026-12-23T00:14:00.000Z",
-     "link": "https://www.ajunews.com/view/20261223090732353"
+     "title": "재결합→결혼 커플만 두 쌍…‘환승연애5’, 1월 27일 돌아온다",
+     "press": "heraldmuse.com",
+     "publishedAt": "2026-12-23T00:49:00.000Z",
+     "link": "https://m.entertain.naver.com/article/112/0003816303"
     },
     {
-     "title": "DB證 “삼성SDI, ESS 수주 늘었지만 전기차 배터리 부진⋯목표가↓”",
-     "press": "etoday.co.kr",
-     "publishedAt": "2026-12-23T00:08:00.000Z",
-     "link": "https://www.etoday.co.kr/news/view/2664343"
+     "title": "\"이딴 거\"의 귀환…'환승연애5', 1월 27일 공개",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-23T00:36:00.000Z",
+     "link": "https://m.entertain.naver.com/article/629/0000564532"
     },
     {
-     "title": "DB증권 \"삼성SDI, ESS 수주 120GWh 달성에도 전기차 부진\"…목표가↓",
-     "press": "popcornnews.net",
-     "publishedAt": "2026-12-22T23:44:00.000Z",
-     "link": "http://www.popcornnews.net/news/articleView.html?idxno=145210"
+     "title": "'환승연애5', 제작진·패널 그대로…1월 27일 공개",
+     "press": "enews.imbc.com",
+     "publishedAt": "2026-12-23T00:31:00.000Z",
+     "link": "https://m.entertain.naver.com/article/408/0000332107"
     }
    ]
   },
   {
-   "keyword": "헨리",
+   "keyword": "김무열 미스터 바코드 주연 확정",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-22T23:22:00.000Z",
-   "exclusive": false,
+   "articles90": 7,
+   "recent20": 2,
+   "press": 6,
+   "firstArticleAt": "2026-12-23T00:10:00.000Z",
+   "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "백진희 예비신랑, 헨리 누구",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-23T00:28:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612230129"
+     "title": "김무열, '미스터 바코드' 은퇴 요원 겸 편의점 점장 '윤정국' 역 캐스팅",
+     "press": "stardailynews.co.kr",
+     "publishedAt": "2026-12-23T00:54:00.000Z",
+     "link": "https://www.stardailynews.co.kr/news/articleView.html?idxno=605053"
     },
     {
-     "title": "백진희, 예비신랑 헨리 누구",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-22T23:40:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307401"
+     "title": "김무열, 사이다 히어로 계보 잇는다…SBS ‘미스터 바코드’ 주인공 캐...",
+     "press": "swtvnews.com",
+     "publishedAt": "2026-12-23T00:48:00.000Z",
+     "link": "https://swtvnews.com/news/newsview.php?ncode=1065573695173140"
     },
     {
-     "title": "‘헨리♥’ 백진희, 결혼 1달 앞두고 면사포 썼다 “잘살게” [IS하이컷...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-22T23:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/241/0003548017"
+     "title": "[공식] 김무열, 암살요원 출신 편의점 사장 된다…‘미스터 바코드’ 주...",
+     "press": "sports.khan.co.kr",
+     "publishedAt": "2026-12-23T00:27:00.000Z",
+     "link": "https://m.entertain.naver.com/article/144/0001156350"
     }
    ]
   },
   {
-   "keyword": "출근하는 김상환 헌법재판소장",
+   "keyword": "한국은행 로비에 놓인 명패",
    "sources": [
     "nate"
    ],
-   "articles90": 9,
-   "recent20": 0,
+   "articles90": 6,
+   "recent20": 2,
    "press": 3,
-   "firstArticleAt": "2026-12-22T23:55:00.000Z",
+   "firstArticleAt": "2026-12-22T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "출근하는 김상환 헌법재판소장",
+     "title": "[포토] 한국은행 로비에 놓인 명패",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-23T01:00:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005860080?sid=102"
+    },
+    {
+     "title": "한국은행 로비에 놓인 명패",
      "press": "yna.co.kr",
-     "publishedAt": "2026-12-23T00:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016515579?sid=102"
+     "publishedAt": "2026-12-23T00:49:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016515699?sid=101"
     },
     {
-     "title": "출근하는 헌재소장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-23T00:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009360526?sid=102"
-    },
-    {
-     "title": "재판소원 첫 선고 앞둔 김상환 헌재소장",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-23T00:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009360524?sid=102"
+     "title": "한국은행 로비에 놓인 직원들의 명패",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-23T00:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014401318?sid=102"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1160,
+  "flagged": 1163,
   "matched": 480,
   "avgLeadMin": 674,
   "recent": [
