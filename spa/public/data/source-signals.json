@@ -8,16 +8,16 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "조희대 탄핵 규탄 대학생들",
-          "title": "조희대 탄핵 규탄 대학생들",
-          "rawKeyword": "조희대 탄핵 규탄 대학생들",
+          "keyword": "조희대 탄핵 반대 대학생들",
+          "title": "조희대 탄핵 반대 대학생들",
+          "rawKeyword": "조희대 탄핵 반대 대학생들",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
           "expansions": [
+            "조희대 탄핵 반대",
             "조희대 탄핵 이유",
             "조희대 탄핵",
-            "조희대 탄핵 반대",
             "조희대 대법원장",
             "조희대 나무위키",
             "조희대 윤석열",
@@ -29,53 +29,11 @@
         {
           "id": "naver-2",
           "rank": 2,
-          "keyword": "미국 11월 PCE 물가",
-          "title": "미국 11월 PCE 물가",
-          "rawKeyword": "미국 11월 PCE 물가",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "naver",
-          "expansions": [
-            "미국 환율",
-            "미국증시",
-            "미국시간",
-            "미국 금리",
-            "미국구글",
-            "미국 이란 전쟁",
-            "미국 이란",
-            "미국주식"
-          ],
-          "expansionSeed": "미국"
-        },
-        {
-          "id": "naver-3",
-          "rank": 3,
-          "keyword": "트럼프 아이젠코트 회담",
-          "title": "트럼프 아이젠코트 회담",
-          "rawKeyword": "트럼프 아이젠코트 회담",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "naver",
-          "expansions": [
-            "아이젠코트 트럼프",
-            "트럼프 아이젠코트",
-            "트럼프 임기",
-            "트럼프 탄핵",
-            "트럼프 나무위키",
-            "트럼프 이재명",
-            "트럼프 이란",
-            "트럼프 김정은"
-          ],
-          "expansionSeed": "트럼프"
-        },
-        {
-          "id": "naver-4",
-          "rank": 4,
           "keyword": "이세훈 농협금융 회장 내정",
           "title": "이세훈 농협금융 회장 내정",
           "rawKeyword": "이세훈 농협금융 회장 내정",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
+          "priority": 99,
           "source": "naver",
           "expansions": [
             "농협금융지주 회장",
@@ -90,34 +48,139 @@
           "expansionSeed": "이세훈"
         },
         {
+          "id": "naver-3",
+          "rank": 3,
+          "keyword": "한국 관련 법안 폐기",
+          "title": "한국 관련 법안 폐기",
+          "rawKeyword": "한국 관련 법안 폐기",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "naver",
+          "expansions": [
+            "한국장학재단",
+            "한국금거래소",
+            "한국시간",
+            "한국은행",
+            "한국외대",
+            "한국전력",
+            "한국사능력검정",
+            "한국공학대학교"
+          ],
+          "expansionSeed": "한국"
+        },
+        {
+          "id": "naver-4",
+          "rank": 4,
+          "keyword": "미국 11월 PCE 물가",
+          "title": "미국 11월 PCE 물가",
+          "rawKeyword": "미국 11월 PCE 물가",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "naver",
+          "expansions": [
+            "미국 환율",
+            "미국증시",
+            "미국시간",
+            "미국 금리",
+            "미국구글",
+            "미국 이란 전쟁",
+            "미국 이란",
+            "미국주식"
+          ],
+          "expansionSeed": "미국"
+        },
+        {
           "id": "naver-5",
           "rank": 5,
-          "keyword": "에이판 스타 레드카펫 참석",
-          "title": "에이판 스타 레드카펫 참석",
-          "rawKeyword": "에이판 스타 레드카펫 참석",
+          "keyword": "AA- 유지 전망",
+          "title": "AA- 유지 전망",
+          "rawKeyword": "AA- 유지 전망",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "naver",
           "expansions": [
-            "에이판스타어워즈",
-            "에이판 참석자",
-            "에이판 어워즈 2026",
-            "에이판어워즈",
-            "에이판 어워즈 2025",
-            "다날 에이판 시상식",
-            "에이판 대상",
-            "에이판 2026"
+            "전망좋은집",
+            "전망 뜻",
+            "63빌딩 전망대",
+            "엔화 환율 전망",
+            "고성 통일전망대",
+            "롯데타워 전망대",
+            "통일전망대",
+            "환율 전망"
           ],
-          "expansionSeed": "에이판"
+          "expansionSeed": "AA"
         },
         {
           "id": "naver-6",
           "rank": 6,
+          "keyword": "방미심위 세종 이전 반발",
+          "title": "방미심위 세종 이전 반발",
+          "rawKeyword": "방미심위 세종 이전 반발",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "방미심위 위원장",
+            "방미심위 나무위키",
+            "방미심위 방심위 차이",
+            "반발 뜻",
+            "반발심",
+            "반발력",
+            "탄핵반발",
+            "반발심리"
+          ],
+          "expansionSeed": "방미심위"
+        },
+        {
+          "id": "naver-7",
+          "rank": 7,
+          "keyword": "강성형 감독의 다양한 모습",
+          "title": "강성형 감독의 다양한 모습",
+          "rawKeyword": "강성형 감독의 다양한 모습",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "naver",
+          "expansions": [
+            "강성형 감독",
+            "강성형 선수시절",
+            "배구 강성형",
+            "모습 뜻",
+            "다양한 영어로",
+            "다양한 식전영상",
+            "식전영상 다양한",
+            "다양한 색"
+          ],
+          "expansionSeed": "강성형"
+        },
+        {
+          "id": "naver-8",
+          "rank": 8,
+          "keyword": "국가보안법 폐지",
+          "title": "국가보안법 폐지",
+          "rawKeyword": "국가보안법 폐지",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 93,
+          "source": "naver",
+          "expansions": [
+            "국가보안법 폐지 이유",
+            "국가보안법 폐지 반대",
+            "국가보안법 폐지 날짜",
+            "국가보안법 폐지 발의",
+            "국가보안법 폐지안",
+            "국가보안법 폐지 반대 청원",
+            "국가보안법 폐지 법안",
+            "국가보안법 폐지 언제"
+          ],
+          "expansionSeed": "국가보안법 폐지"
+        },
+        {
+          "id": "naver-9",
+          "rank": 9,
           "keyword": "선관위 직원 구속영장 기각",
           "title": "선관위 직원 구속영장 기각",
           "rawKeyword": "선관위 직원 구속영장 기각",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
+          "priority": 92,
           "source": "naver",
           "expansions": [
             "선관위 직원 사망",
@@ -132,84 +195,25 @@
           "expansionSeed": "선관위"
         },
         {
-          "id": "naver-7",
-          "rank": 7,
-          "keyword": "피치 한국 AA- 등급 유지",
-          "title": "피치 한국 AA- 등급 유지",
-          "rawKeyword": "피치 한국 AA- 등급 유지",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "naver",
-          "expansions": [
-            "피치항공",
-            "피치애플",
-            "피치 뜻",
-            "피치트리",
-            "피치기모 잠옷",
-            "웨딩피치",
-            "피치사과",
-            "유지 베스티"
-          ],
-          "expansionSeed": "피치"
-        },
-        {
-          "id": "naver-8",
-          "rank": 8,
-          "keyword": "이언주",
-          "title": "이언주",
-          "rawKeyword": "이언주",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 93,
-          "source": "naver",
-          "expansions": [
-            "이언주 보도국장",
-            "이언주 기자",
-            "이언주국회의원",
-            "이언중구 뜻"
-          ],
-          "expansionSeed": "이언주"
-        },
-        {
-          "id": "naver-9",
-          "rank": 9,
-          "keyword": "강성형 감독 기쁨과 아쉬움",
-          "title": "강성형 감독 기쁨과 아쉬움",
-          "rawKeyword": "강성형 감독 기쁨과 아쉬움",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 92,
-          "source": "naver",
-          "expansions": [
-            "강성형 감독",
-            "강성형 선수시절",
-            "배구 강성형",
-            "아쉬움 영어로",
-            "신촌블루스 아쉬움",
-            "아쉬움이 있어야",
-            "아쉬움 뜻",
-            "아쉬움이"
-          ],
-          "expansionSeed": "강성형"
-        },
-        {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "심형탁♥사야 쌍둥이 임신",
-          "title": "심형탁♥사야 쌍둥이 임신",
-          "rawKeyword": "심형탁♥사야 쌍둥이 임신",
+          "keyword": "2026 에이판 참석자들",
+          "title": "2026 에이판 참석자들",
+          "rawKeyword": "2026 에이판 참석자들",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "쌍둥이자리",
-            "쌍둥이 돼지국밥",
-            "쌍둥이",
-            "쌍둥이횟집",
-            "쌍둥이네",
-            "샴쌍둥이",
-            "쌍둥이마당",
-            "쌍둥이칼"
+            "에이판 어워즈 2026",
+            "에이판 2026",
+            "2026년 띠",
+            "2026 최저시급",
+            "2026 가요대축제",
+            "2026년 달력",
+            "2026 가요대전",
+            "2026년 동지 시간"
           ],
-          "expansionSeed": "쌍둥"
+          "expansionSeed": "2026"
         }
       ]
     },
@@ -417,11 +421,90 @@
         {
           "id": "nate-1",
           "rank": 1,
+          "keyword": "조희대 탄핵 대학생들",
+          "title": "조희대 탄핵 대학생들",
+          "rawKeyword": "조희대 탄핵 대학생들",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 100,
+          "source": "nate",
+          "expansions": [
+            "조희대 탄핵 이유",
+            "조희대 탄핵",
+            "조희대 탄핵 반대",
+            "조희대 대법원장",
+            "조희대 나무위키",
+            "조희대 윤석열",
+            "조희대 임기",
+            "조희대프로필"
+          ],
+          "expansionSeed": "조희대"
+        },
+        {
+          "id": "nate-2",
+          "rank": 2,
+          "keyword": "이세훈 금감원 수석부원장",
+          "title": "이세훈 금감원 수석부원장",
+          "rawKeyword": "이세훈 금감원 수석부원장",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "nate",
+          "expansions": [
+            "금감원 수석부원장",
+            "이세훈 교수",
+            "이세훈 기자",
+            "금감원 민원",
+            "금감원 이전",
+            "금감원 채용",
+            "금감원 전자공시",
+            "금감원 연봉"
+          ],
+          "expansionSeed": "이세훈"
+        },
+        {
+          "id": "nate-3",
+          "rank": 3,
+          "keyword": "AA 유지 전망",
+          "title": "AA 유지 전망",
+          "rawKeyword": "AA 유지 전망",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "nate",
+          "expansions": [
+            "VR90F01AAG",
+            "AAA 시상식",
+            "전망좋은집",
+            "전망 뜻",
+            "63빌딩 전망대",
+            "엔화 환율 전망",
+            "고성 통일전망대",
+            "롯데타워 전망대"
+          ],
+          "expansionSeed": "AA"
+        },
+        {
+          "id": "nate-4",
+          "rank": 4,
+          "keyword": "강성형 감독",
+          "title": "강성형 감독",
+          "rawKeyword": "강성형 감독",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "nate",
+          "expansions": [
+            "강성형 감독",
+            "강성형 선수시절",
+            "배구 강성형"
+          ],
+          "expansionSeed": "강성형"
+        },
+        {
+          "id": "nate-5",
+          "rank": 5,
           "keyword": "심형탁 사야 쌍둥이",
           "title": "심형탁 사야 쌍둥이",
           "rawKeyword": "심형탁 사야 쌍둥이",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 100,
+          "priority": 96,
           "source": "nate",
           "expansions": [
             "심형탁 사야",
@@ -434,90 +517,6 @@
             "심형탁 가족사"
           ],
           "expansionSeed": "심형탁"
-        },
-        {
-          "id": "nate-2",
-          "rank": 2,
-          "keyword": "박지수 32점 폭발",
-          "title": "박지수 32점 폭발",
-          "rawKeyword": "박지수 32점 폭발",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "nate",
-          "expansions": [
-            "박지수 농구",
-            "박지수헤어",
-            "박지수 연봉",
-            "이노하스 박지수",
-            "여자농구 박지수",
-            "농구 박지수",
-            "폭발 폭팔",
-            "세르비아 폭발"
-          ],
-          "expansionSeed": "박지수"
-        },
-        {
-          "id": "nate-3",
-          "rank": 3,
-          "keyword": "나는 솔로",
-          "title": "나는 솔로",
-          "rawKeyword": "나는 솔로",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "nate",
-          "expansions": [
-            "나는 SOLO <나는 솔로>",
-            "나는 솔로 34기",
-            "나는 솔로 35기",
-            "나는 솔로 갤러리",
-            "나는 솔로 34기 영철",
-            "나는 솔로 옥순",
-            "나는 솔로 ott",
-            "나는 솔로 영자"
-          ],
-          "expansionSeed": "나는 솔로"
-        },
-        {
-          "id": "nate-4",
-          "rank": 4,
-          "keyword": "서인영 재혼",
-          "title": "서인영 재혼",
-          "rawKeyword": "서인영 재혼",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "nate",
-          "expansions": [
-            "서인영 예비신랑",
-            "서인영 디바이스",
-            "서인영 나무위키",
-            "서인영 마사지기",
-            "서인영 최지훈",
-            "서인영 리즈",
-            "서인영 아빠",
-            "서인영 차"
-          ],
-          "expansionSeed": "서인영"
-        },
-        {
-          "id": "nate-5",
-          "rank": 5,
-          "keyword": "혜리 법적 대응",
-          "title": "혜리 법적 대응",
-          "rawKeyword": "혜리 법적 대응",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "nate",
-          "expansions": [
-            "혜리 음문석",
-            "혜리 나무위키",
-            "혜리 시상식",
-            "혜리 류준열",
-            "혜리 우태",
-            "혜리 드라마",
-            "혜리 시상식 자세",
-            "대응 뜻"
-          ],
-          "expansionSeed": "혜리"
         }
       ]
     },
@@ -1624,8 +1623,8 @@
             "재연배우"
           ],
           "expansionSeed": "김하영",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "3시간 전",
+          "agoMinutes": 180,
           "publishedLabel": "2026-12-23T15:00:05.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122323565515300_1.jpg",
           "insight": {
@@ -1657,7 +1656,7 @@
               "'재연 배우' 김하영 \"AI에 밀렸다, '서프라이즈'서 어쩌다 불러줘\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T16:09:49.020Z"
+            "collectedAt": "2026-12-23T18:09:42.386Z"
           }
         },
         {
@@ -1714,7 +1713,7 @@
               "쌈디, 자택 강도 침입→수억대 명품 시계 도난..\"전 여친·로꼬까지 의심\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T16:09:49.020Z"
+            "collectedAt": "2026-12-23T18:09:42.386Z"
           }
         },
         {
@@ -1771,7 +1770,7 @@
               "혜리, 악플에 칼 빼들었다 \"상시 모니터링·법적 대응 진행\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T16:09:49.020Z"
+            "collectedAt": "2026-12-23T18:09:42.386Z"
           }
         },
         {
@@ -1828,7 +1827,7 @@
               "42세 쌈디, 동안 외모에 시술 의혹 원천 차단 \"울쎄라·써마지 NO, 에스테틱만\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T16:09:49.020Z"
+            "collectedAt": "2026-12-23T18:09:42.386Z"
           }
         },
         {
@@ -1887,7 +1886,7 @@
               "이혜정 \"♥이희준, 아기 가지려 하면 부담스러워해..갑자기 체하거나 고열\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T16:09:49.020Z"
+            "collectedAt": "2026-12-23T18:09:42.386Z"
           }
         },
         {
@@ -1946,7 +1945,7 @@
               "'연매출 4000억' 여에스더, 쌈디 콘서트 티켓 구매 FLEX \"200장 사줄 수 있다\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T16:09:49.020Z"
+            "collectedAt": "2026-12-23T18:09:42.386Z"
           }
         },
         {
@@ -2005,7 +2004,7 @@
               "수지, 송혜교에 먼저 다가가고 제니에겐 러브콜 받았다…황금 인맥 비결"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T16:09:49.020Z"
+            "collectedAt": "2026-12-23T18:09:42.386Z"
           }
         },
         {
@@ -2064,7 +2063,7 @@
               "'쌍둥이 임신' 사야 D라인 공개..♥48세 심형탁, 애 셋 아빠 된다 \"기적 같은 나날\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T16:09:49.020Z"
+            "collectedAt": "2026-12-23T18:09:42.386Z"
           }
         },
         {
@@ -2123,7 +2122,7 @@
               "수지, 활동 얼마나 고됐길래..\"일주일 밤새우고 상가서 세수\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T16:09:49.020Z"
+            "collectedAt": "2026-12-23T18:09:42.386Z"
           }
         },
         {
@@ -2182,11 +2181,11 @@
               "심형탁 눈물, ♥사야 쌍둥이 임신 발표 \"성별 곧 나와..가족 총 5명\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-23T16:09:49.020Z"
+            "collectedAt": "2026-12-23T18:09:42.386Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-23T17:11:22.420Z"
+  "updatedAt": "2026-12-23T18:11:40.187Z"
 }
