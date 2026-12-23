@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-23T00:11:32.413Z",
+ "builtAt": "2026-12-23T00:21:35.876Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 25,
-   "recent20": 10,
-   "press": 24,
+   "articles90": 30,
+   "recent20": 11,
+   "press": 29,
    "firstArticleAt": "2026-12-22T23:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "LG이노텍, ‘12g’ 카메라 모듈로 우주에서 지구 첫 촬영",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-23T00:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002740670?sid=101"
+     "title": "LG이노텍 카메라 모듈, 우주서 지구 촬영 성공",
+     "press": "businesskorea.co.kr",
+     "publishedAt": "2026-12-23T00:20:00.000Z",
+     "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284459"
     },
     {
-     "title": "LG이노텍, 누리호 위성에 실은 카메라로 지구 촬영",
-     "press": "seoultimes.news",
-     "publishedAt": "2026-12-23T00:08:00.000Z",
-     "link": "https://www.seoultimes.news/news/article.html?no=2000103902"
+     "title": "문혁수의 LG이노텍, 우주용 카메라 모듈로 누리호 위성서 지구 촬영",
+     "press": "paxetv.com",
+     "publishedAt": "2026-12-23T00:20:00.000Z",
+     "link": "http://www.paxetv.com/news/articleView.html?idxno=290146"
     },
     {
-     "title": "LG이노텍 카메라, 우주서 첫 지구 촬영",
-     "press": "zdnet.co.kr",
-     "publishedAt": "2026-12-23T00:06:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/092/0002450666?sid=105"
+     "title": "LG이노텍 카메라 모듈, 누리호 위성서 지구 촬영 성공···우주 시장 진...",
+     "press": "smartbizn.com",
+     "publishedAt": "2026-12-23T00:20:00.000Z",
+     "link": "https://www.smartbizn.com/news/articleView.html?idxno=163268"
     }
    ]
   },
@@ -47,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 4,
-   "press": 17,
-   "firstArticleAt": "2026-12-22T22:42:00.000Z",
+   "articles90": 17,
+   "recent20": 3,
+   "press": 15,
+   "firstArticleAt": "2026-12-22T23:04:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프, 對中 AI 반도체 수출통제 법안 서명 유보…\"두고 보자\"",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-23T00:13:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396770?sid=104"
+    },
     {
      "title": "트럼프·아이젠코트, 네타냐후 실각 후 첫 정상회담...새 공조 시험대",
      "press": "joongangenews.com",
@@ -65,44 +71,6 @@
      "press": "kukinews.com",
      "publishedAt": "2026-12-23T00:02:00.000Z",
      "link": "https://www.kukinews.com/article/view/kuk202612230018?mtm_campaign=naver"
-    },
-    {
-     "title": "트럼프, 반도체 수출통제법 서명에 \"두고 보자\"",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-22T23:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005623442?sid=104"
-    }
-   ]
-  },
-  {
-   "keyword": "크래시2 : 분노의 도로",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 3,
-   "press": 11,
-   "firstArticleAt": "2026-12-22T22:50:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "NCT 지성, '크래시2' 첫 성인 연기 도전 …\"오래 기억될 작품\" [종영소감...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-23T00:04:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791877"
-    },
-    {
-     "title": "‘크래시2 : 분노의 도로’ 곽선영, 액션 히어로 민소희로 뜨거운 마침...",
-     "press": "swtvnews.com",
-     "publishedAt": "2026-12-23T00:00:00.000Z",
-     "link": "https://www.swtvnews.com/news/newsview.php?ncode=1065570611738590"
-    },
-    {
-     "title": "이민기, 비리 카르텔 박살…허성태 떠나고 곽선영 팀장 발탁 (크래시2)",
-     "press": "sports.donga.com",
-     "publishedAt": "2026-12-23T00:00:00.000Z",
-     "link": "https://m.entertain.naver.com/article/382/0001312102"
     }
    ]
   },
@@ -111,42 +79,74 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 10,
-   "recent20": 1,
-   "press": 10,
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
    "firstArticleAt": "2026-12-22T22:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "스마트폰으로 수능 AI 부정행위…경찰, 수험생 구속영장",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-23T00:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000564518?sid=102"
+    },
+    {
+     "title": "수능서 스마트폰으로 AI 부정행위…경찰, 수험생 구속영장 신청",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-23T00:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005623470?sid=102"
+    },
+    {
      "title": "'피어싱 했다' 금속탐지기 속인 수능 수험생…구속영장 신청",
      "press": "newsis.com",
      "publishedAt": "2026-12-22T23:58:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/003/0014401236?sid=102"
-    },
-    {
-     "title": "경찰, 'AI 부정행위 재수생' 구속영장 신청…속옷에 스마트폰 숨겨",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-22T23:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412510?sid=102"
-    },
-    {
-     "title": "수능 중 스마트폰 AI로 부정행위…경찰, 수험생 구속영장 신청",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-22T23:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009360481?sid=102"
     }
    ]
   },
   {
-   "keyword": "라치오 6번째 슈퍼컵 우승",
+   "keyword": "장동혁 대법원장 탄핵 규탄",
    "sources": [
-    "signal.bz"
+    "nate"
    ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 8,
-   "firstArticleAt": "2026-12-22T22:48:00.000Z",
+   "articles90": 36,
+   "recent20": 3,
+   "press": 9,
+   "firstArticleAt": "2026-12-22T23:02:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "'필버 선봉' 정점식, '사퇴 압박' 장동혁...엇갈린 국민의힘 지도부",
+     "press": "ntoday.co.kr",
+     "publishedAt": "2026-12-23T00:16:00.000Z",
+     "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131903"
+    },
+    {
+     "title": "장동혁, 광화문 출근길 조희대 탄핵 반대 피켓시위",
+     "press": "fntoday.co.kr",
+     "publishedAt": "2026-12-23T00:14:00.000Z",
+     "link": "https://www.fntoday.co.kr/news/articleView.html?idxno=410610"
+    },
+    {
+     "title": "국힘, 서울 전역서 '曺탄핵 규탄' 여론전…연말까지 출근길 투쟁",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-23T00:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014401252?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "라치오 6번째 우승",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
+   "recent20": 0,
+   "press": 7,
+   "firstArticleAt": "2026-12-22T22:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -171,66 +171,34 @@
    ]
   },
   {
-   "keyword": "장동혁 대법원장 탄핵 규탄",
+   "keyword": "무제한 토론 김태규",
    "sources": [
     "nate"
    ],
-   "articles90": 34,
-   "recent20": 3,
-   "press": 7,
-   "firstArticleAt": "2026-12-22T23:02:00.000Z",
+   "articles90": 12,
+   "recent20": 5,
+   "press": 5,
+   "firstArticleAt": "2026-12-22T23:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
-    {
-     "title": "국힘, 서울 전역서 '曺탄핵 규탄' 여론전…연말까지 출근길 투쟁",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-23T00:03:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014401252?sid=100"
-    },
-    {
-     "title": "출근길 새벽 광화문에 선 장동혁…조희대 탄핵 반대 여론전",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-23T00:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009360516?sid=100"
-    },
-    {
-     "title": "[정치쇼] 김성태 \"장동혁 대응 불편했던 김무성, 범야권 연대 세울 수도...",
-     "press": "news.sbs.co.kr",
-     "publishedAt": "2026-12-22T23:52:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/055/0001412512?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김태규 무제한 토론",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 13,
-   "recent20": 6,
-   "press": 6,
-   "firstArticleAt": "2026-12-22T22:48:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "물마시는 김태규 국민의힘 의원",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-23T00:02:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790482"
-    },
-    {
-     "title": "무제한 토론 이어가는 김태규 국민의힘 의원",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-23T00:02:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790472"
-    },
     {
      "title": "김태규 의원, 무제한 토론",
      "press": "gukjenews.com",
      "publishedAt": "2026-12-23T00:02:00.000Z",
      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790477"
+    },
+    {
+     "title": "국힘 김태규 의원, 무제한 토론",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-23T00:02:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790466"
+    },
+    {
+     "title": "김태규, 국회 본회의 무제한 토론",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-23T00:02:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790475"
     }
    ]
   },
@@ -240,13 +208,19 @@
     "signal.bz",
     "google"
    ],
-   "articles90": 4,
-   "recent20": 1,
-   "press": 4,
+   "articles90": 5,
+   "recent20": 2,
+   "press": 5,
    "firstArticleAt": "2026-12-22T23:42:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "DB證 \"삼성SDI, 전기차 배터리 회복 지연…목표가 70만원으로 하향\"",
+     "press": "ajunews.com",
+     "publishedAt": "2026-12-23T00:14:00.000Z",
+     "link": "https://www.ajunews.com/view/20261223090732353"
+    },
     {
      "title": "DB證 “삼성SDI, ESS 수주 늘었지만 전기차 배터리 부진⋯목표가↓”",
      "press": "etoday.co.kr",
@@ -258,12 +232,6 @@
      "press": "popcornnews.net",
      "publishedAt": "2026-12-22T23:44:00.000Z",
      "link": "http://www.popcornnews.net/news/articleView.html?idxno=145210"
-    },
-    {
-     "title": "삼성SDI, 전기차 배터리 실적 부진에 목표가↓-DB證",
-     "press": "press9.kr",
-     "publishedAt": "2026-12-22T23:42:00.000Z",
-     "link": "https://www.press9.kr/news/articleView.html?idxno=90792"
     }
    ]
   },
@@ -303,9 +271,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1159,
-  "matched": 485,
-  "avgLeadMin": 699,
+  "flagged": 1157,
+  "matched": 482,
+  "avgLeadMin": 688,
   "recent": [
    {
     "keyword": "엔비디아 신용등급 강등",
