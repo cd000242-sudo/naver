@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-23T01:42:03.821Z",
+ "builtAt": "2026-12-23T01:52:07.308Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,7 +8,7 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 12,
  "candidates": [
   {
    "keyword": "서천서 3.6 지진",
@@ -16,29 +16,29 @@
     "signal.bz"
    ],
    "articles90": 34,
-   "recent20": 5,
+   "recent20": 4,
    "press": 30,
-   "firstArticleAt": "2026-12-23T00:16:00.000Z",
+   "firstArticleAt": "2026-12-23T00:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서천 규모 3.6 지진에 밤사이 긴급 점검…“집 흔들려” 온라인 반응도",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-23T01:34:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261223505922?OutUrl=naver"
+     "title": "서천군, 규모 3.6 지진에 밤샘 대응…인명·재산 피해 접수 없어",
+     "press": "sisunnews.co.kr",
+     "publishedAt": "2026-12-23T01:44:00.000Z",
+     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252151"
     },
     {
-     "title": "새벽까지 6차례 여진…서천군 \"지진 인명·재산피해 등 없어\"",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-23T01:32:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004223141?sid=102"
+     "title": "충남 서천 규모 3.6 지진…“전북서도 유감 신고 26건 접수”",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-23T01:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012318816?sid=102"
     },
     {
-     "title": "서천군, 규모 3.6 지진에 밤샘 대응 인명피해 없어",
-     "press": "ggilbo.com",
-     "publishedAt": "2026-12-23T01:32:00.000Z",
-     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201274"
+     "title": "“‘쿵’하며 아파트 19층도 흔들려”..올해 최대 규모 지진에 서천군 ...",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-23T01:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574604?sid=102"
     }
    ]
   },
@@ -47,10 +47,10 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
-   "recent20": 7,
-   "press": 20,
-   "firstArticleAt": "2026-12-23T00:14:00.000Z",
+   "articles90": 20,
+   "recent20": 4,
+   "press": 19,
+   "firstArticleAt": "2026-12-23T00:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -79,30 +79,94 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 22,
+   "articles90": 21,
    "recent20": 2,
-   "press": 20,
-   "firstArticleAt": "2026-12-23T00:13:00.000Z",
+   "press": 19,
+   "firstArticleAt": "2026-12-23T00:24:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프-아이젠코트 첫 대면회담...\"이란 공격 즉각적인 계획 없어\"",
+     "press": "womennews.co.kr",
+     "publishedAt": "2026-12-23T01:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/310/0000142901?sid=104"
+    },
+    {
+     "title": "트럼프, 이스라엘 아이젠코트와 첫 회담…\"이란전 계획 당장 없다\"",
+     "press": "mt.co.kr",
+     "publishedAt": "2026-12-23T01:41:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/008/0005459303?sid=104"
+    },
     {
      "title": "아이젠코트 처음 만난 트럼프 “이란, 항복 안하면 결정 내릴 것”",
      "press": "biz.heraldcorp.com",
      "publishedAt": "2026-12-23T01:29:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/016/0002740745?sid=104"
+    }
+   ]
+  },
+  {
+   "keyword": "이재명 침묵",
+   "sources": [
+    "daum"
+   ],
+   "articles90": 12,
+   "recent20": 10,
+   "press": 12,
+   "firstArticleAt": "2026-12-23T01:26:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "정점식 \"'曺탄핵'에 침묵하는 대통령, 비겁하고 무책임\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-23T01:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000939044?sid=100"
     },
     {
-     "title": "트럼프-아이젠코트 마러라고서 첫 정상회담…\"대이란 조치, 당장은 없어...",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-23T01:25:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005860104?sid=104"
+     "title": "정점식, 李대통령에 “曺 탄핵엔 왜 침묵하나…이것도 탄핵 사유 아닌가...",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-23T01:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003500092?sid=100"
     },
     {
-     "title": "트럼프, 이스라엘 새 정부 반대 시위 '진정될 것'",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-23T01:20:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790668"
+     "title": "정점식 \"대법원장 탄핵 침묵하는 李대통령…탄핵 사유 아닌가\"",
+     "press": "m-i.kr",
+     "publishedAt": "2026-12-23T01:50:00.000Z",
+     "link": "https://www.m-i.kr/news/articleView.html?idxno=2034497"
+    }
+   ]
+  },
+  {
+   "keyword": "31기 순자 협박",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 12,
+   "recent20": 2,
+   "press": 12,
+   "firstArticleAt": "2026-12-23T00:28:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "31기 순자, 북클럽 취소 이유·근황",
+     "press": "bntnews.co.kr",
+     "publishedAt": "2026-12-23T01:48:00.000Z",
+     "link": "https://www.bntnews.co.kr/article/view/bnt202612230175"
+    },
+    {
+     "title": "31기 순자, 스토킹·방화 협박 피해 고백",
+     "press": "topstarnews.net",
+     "publishedAt": "2026-12-23T01:36:00.000Z",
+     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307562"
+    },
+    {
+     "title": "'북클럽 취소' 31기 순자, 방화 협박→신변 위협 당했다…\"정식 고소 후...",
+     "press": "tvreport.co.kr",
+     "publishedAt": "2026-12-23T01:17:00.000Z",
+     "link": "https://m.entertain.naver.com/article/213/0001412713"
     }
    ]
   },
@@ -111,13 +175,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 19,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-23T00:14:00.000Z",
+   "articles90": 18,
+   "recent20": 2,
+   "press": 11,
+   "firstArticleAt": "2026-12-23T00:52:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "정옥임, 원로들 만난 장동혁 대응 비판…\"의자 집어던질 뻔했다\"",
+     "press": "joseilbo.com",
+     "publishedAt": "2026-12-23T01:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/123/0002396788?sid=100"
+    },
     {
      "title": "장동혁 ‘마이웨이’에 갈라진 국힘…이러고도 제1야당?",
      "press": "ekn.kr",
@@ -129,12 +199,6 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-23T01:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004223133?sid=100"
-    },
-    {
-     "title": "[전격시사] 조갑제 조갑제닷컴 대표 - “학생들이 정치인들에게 민주주...",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-23T01:08:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012318772?sid=100"
     }
    ]
   },
@@ -144,30 +208,30 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 8,
-   "recent20": 1,
+   "articles90": 7,
+   "recent20": 2,
    "press": 7,
-   "firstArticleAt": "2026-12-23T00:16:00.000Z",
+   "firstArticleAt": "2026-12-23T00:27:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "김무열·이선빈·허성태·장률, SBS '미스터 바코드' 출연 확정…2027년 ...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-23T01:50:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854465"
+    },
+    {
+     "title": "'모범택시' 잇는 새 히어로…'미스터 바코드' 김무열, 두 얼굴의 편의점...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-23T01:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002092286"
+    },
     {
      "title": "허성태, '미스터 바코드' 합류... 김무열·이선빈과 호흡",
      "press": "newsinside.kr",
      "publishedAt": "2026-12-23T01:32:00.000Z",
      "link": "https://www.newsinside.kr/news/articleView.html?idxno=5077723"
-    },
-    {
-     "title": "김무열, 사이다 히어로 계보 잇는다…SBS ‘미스터 바코드’ 주인공 캐...",
-     "press": "swtvnews.com",
-     "publishedAt": "2026-12-23T00:48:00.000Z",
-     "link": "https://swtvnews.com/news/newsview.php?ncode=1065573695173140"
-    },
-    {
-     "title": "[공식] 허성태, 주식·부동산으로 수백억대 자산 일군다…SBS '미스터 바...",
-     "press": "tenasia.co.kr",
-     "publishedAt": "2026-12-23T00:30:00.000Z",
-     "link": "https://m.entertain.naver.com/article/312/0000790137"
     }
    ]
   },
@@ -209,10 +273,10 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 6,
    "recent20": 1,
    "press": 5,
-   "firstArticleAt": "2026-12-23T00:19:00.000Z",
+   "firstArticleAt": "2026-12-23T00:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -239,9 +303,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1154,
-  "matched": 475,
-  "avgLeadMin": 674,
+  "flagged": 1155,
+  "matched": 474,
+  "avgLeadMin": 675,
   "recent": [
    {
     "keyword": "김준호 김지민 각방 고백",
