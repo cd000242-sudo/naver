@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-23T01:11:54.031Z",
+ "builtAt": "2026-12-23T01:21:56.825Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,21 +8,123 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 8,
+ "measured": 10,
  "candidates": [
   {
-   "keyword": "장동혁 대법원장 탄핵 규탄",
+   "keyword": "서천서 3.6 지진",
    "sources": [
-    "signal.bz",
     "nate"
    ],
-   "articles90": 16,
-   "recent20": 10,
-   "press": 9,
-   "firstArticleAt": "2026-12-22T23:46:00.000Z",
+   "articles90": 36,
+   "recent20": 9,
+   "press": 31,
+   "firstArticleAt": "2026-12-22T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "충남 서천서 규모 3.6 지진…유감 신고 52건·인명 피해 없어",
+     "press": "shinailbo.co.kr",
+     "publishedAt": "2026-12-23T01:18:00.000Z",
+     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098458"
+    },
+    {
+     "title": "원안위 \"충남 서천 규모 3.6 지진, 원자로 안전에 영향 없어\"",
+     "press": "news.sbs.co.kr",
+     "publishedAt": "2026-12-23T01:18:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/055/0001412530?sid=102"
+    },
+    {
+     "title": "원안위 \"서천 지진, 원자로 안전에 영향 없어\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-23T01:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000939030?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "코스피 상승 시작",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 20,
+   "recent20": 1,
+   "press": 15,
+   "firstArticleAt": "2026-12-23T00:05:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "14거래일 만에 돌아온 외국인…코스피 2%대 상승세 [시황]",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-23T01:11:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003169699?sid=101"
+    },
+    {
+     "title": "외국인 순매수 코스피 상승…희토류 우려에 관련주 급등",
+     "press": "koreareport.co.kr",
+     "publishedAt": "2026-12-23T00:42:00.000Z",
+     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56329"
+    },
+    {
+     "title": "코스피, 반도체주 반등에 2%대 급등…외인도 '사자'",
+     "press": "straightnews.co.kr",
+     "publishedAt": "2026-12-23T00:38:00.000Z",
+     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318371"
+    }
+   ]
+  },
+  {
+   "keyword": "영화",
+   "sources": [
+    "signal.bz",
+    "google"
+   ],
+   "articles90": 12,
+   "recent20": 12,
+   "press": 12,
+   "firstArticleAt": "2026-12-23T01:04:00.000Z",
+   "exclusive": true,
+   "capped": true,
+   "samples": [
+    {
+     "title": "닌텐도, 실사 영화 ‘젤다의 전설’ 첫 예고편 공개…새해 4월 28일 국내...",
+     "press": "zdnet.co.kr",
+     "publishedAt": "2026-12-23T01:19:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/092/0002450696?sid=105"
+    },
+    {
+     "title": "실사 영화 '젤다의 전설', 내년 4월 28일 韓 개봉… 美보다 이틀 빨라",
+     "press": "it.chosun.com",
+     "publishedAt": "2026-12-23T01:18:00.000Z",
+     "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003999"
+    },
+    {
+     "title": "단양 배경 영화 '엄마가 매일' 29일 시사회… 지역 풍경 스크린에 담아",
+     "press": "cctimes.kr",
+     "publishedAt": "2026-12-23T01:16:00.000Z",
+     "link": "http://www.cctimes.kr/news/articleView.html?idxno=943848"
+    }
+   ]
+  },
+  {
+   "keyword": "장동혁 대표 대법원장",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 19,
+   "recent20": 3,
+   "press": 12,
+   "firstArticleAt": "2026-12-22T23:52:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "[전격시사] 조갑제 조갑제닷컴 대표 - “학생들이 정치인들에게 민주주...",
+     "press": "news.kbs.co.kr",
+     "publishedAt": "2026-12-23T01:08:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/056/0012318772?sid=100"
+    },
     {
      "title": "[포토] 장동혁 대표, 대법원장 탄핵 규탄 피켓시위",
      "press": "newscj.com",
@@ -30,23 +132,18 @@
      "link": "https://www.newscj.com/news/articleView.html?idxno=3459826"
     },
     {
-     "title": "[포토] 장동혁 대표, 광화문서 일인시위 전개",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-23T01:00:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459813"
-    },
-    {
-     "title": "국힘, 서울 전역서 '曺탄핵 규탄' 여론전 … 장동혁, 새벽 광화문서 출...",
-     "press": "newdaily.co.kr",
-     "publishedAt": "2026-12-23T01:00:00.000Z",
-     "link": "https://www.newdaily.co.kr/site/data/html/2026/12/23/2026122350079.html"
+     "title": "\"민주당의 자책골\" 상황에도 고립되는 장동혁",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-23T01:02:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002540462?sid=100"
     }
    ]
   },
   {
    "keyword": "김무열, 미스터 바코드 출연 확정",
    "sources": [
-    "signal.bz"
+    "signal.bz",
+    "nate"
    ],
    "articles90": 10,
    "recent20": 0,
@@ -76,47 +173,14 @@
    ]
   },
   {
-   "keyword": "영화",
-   "sources": [
-    "signal.bz",
-    "google"
-   ],
-   "articles90": 7,
-   "recent20": 4,
-   "press": 7,
-   "firstArticleAt": "2026-12-23T00:46:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "영화관 스크린으로 '강릉의 차별화된 매력' 알린다…도시브랜드 강화",
-     "press": "nocutnews.co.kr",
-     "publishedAt": "2026-12-23T01:10:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/079/0004223121?sid=102"
-    },
-    {
-     "title": "단양 촬영 영화 '엄마가 매일' 29일 시사회…단양작은영화관서 상영",
-     "press": "gukjenews.com",
-     "publishedAt": "2026-12-23T01:08:00.000Z",
-     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790647"
-    },
-    {
-     "title": "원콘텐츠·카이버스, AI 영상 제작 맞손…표민수·정윤철 감독 등 영화·...",
-     "press": "slist.kr",
-     "publishedAt": "2026-12-23T01:06:00.000Z",
-     "link": "https://www.slist.kr/news/articleView.html?idxno=791911"
-    }
-   ]
-  },
-  {
    "keyword": "국제유가 중동 충돌 급등",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 7,
-   "recent20": 1,
-   "press": 7,
-   "firstArticleAt": "2026-12-22T23:44:00.000Z",
+   "articles90": 6,
+   "recent20": 0,
+   "press": 6,
+   "firstArticleAt": "2026-12-22T23:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -145,13 +209,19 @@
    "sources": [
     "nate"
    ],
-   "articles90": 7,
+   "articles90": 8,
    "recent20": 2,
-   "press": 4,
+   "press": 5,
    "firstArticleAt": "2026-12-22T23:56:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "[전매포토] \"지방이전 반대\" 한국은행 로비에 놓인 직원 명패",
+     "press": "jeonmae.co.kr",
+     "publishedAt": "2026-12-23T01:16:00.000Z",
+     "link": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1325514"
+    },
     {
      "title": "한국은행 로비에 놓인 직원들 명패",
      "press": "news1.kr",
@@ -163,21 +233,15 @@
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-23T01:00:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005860080?sid=102"
-    },
-    {
-     "title": "한국은행 로비에 놓인 명패",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-23T00:49:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016515699?sid=101"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1160,
-  "matched": 479,
-  "avgLeadMin": 676,
+  "flagged": 1159,
+  "matched": 476,
+  "avgLeadMin": 679,
   "recent": [
    {
     "keyword": "지방이전",
