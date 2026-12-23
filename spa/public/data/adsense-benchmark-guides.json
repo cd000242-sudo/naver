@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T19:50:14.277Z",
+  "generatedAt": "2026-12-23T20:02:05.806Z",
   "rules": "2026-10-20-solve",
   "model": "sonnet",
   "guides": [
@@ -92463,6 +92463,584 @@
           "views": 5433,
           "answers": 8,
           "askedAt": "2023.03.20"
+        }
+      ]
+    },
+    {
+      "id": "8a649622f210c0e1",
+      "urls": [
+        "https://mimmi.co.kr/%eb%8b%ac%eb%b0%94%ed%86%a4%ec%97%85%ec%84%a0%ed%81%ac%eb%a6%bc-%ec%bb%ac%eb%9f%ac%eb%b3%84-%ea%b0%80%ea%b2%a9/"
+      ],
+      "guide": {
+        "direction": "검색자는 달바 톤업 선크림의 퍼플·핑크·워터풀 중 무엇이 내 피부에 맞는지, 여드름 피부 사용·들뜸·세안법에서 막혀 있다. 고수 글 제목은 컬러와 가격 비교에 머물러 있으니 피부톤·피부타입·지속·클렌징까지 선택 기준을 넓힌다. '피부 고민 → 추천 옵션' 조건표와 용량당 가격 계산으로 바로 고르게 한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "컬러별 비교표: 보정색·어울리는 피부톤·마무리감 (확인 필요: 달바 공식몰 상세페이지)",
+          "자외선차단지수·PA·자차 방식·용량을 제품별로 정리 (확인 필요: 공식몰·제품 표시사항)",
+          "정가와 판매가를 나눈 ml당 가격표, 조회 날짜 표기 (확인 필요: 공식몰·올리브영)",
+          "건성 들뜸·지성 유분·여드름 피부별 선택 조건표",
+          "핑크톤업 세안법: 이중세안 필요 여부 (확인 필요: 제품 사용 안내)"
+        ],
+        "mustAvoid": [
+          "'워터풀'과 '톤업' 라인, 리뉴얼 전후 제품의 성분·가격을 한 제품처럼 섞기",
+          "지식인 답변만 근거로 '여드름 피부도 문제없다'고 단정하기",
+          "발라 본 것처럼 발색·7~8시간 지속력 후기를 지어내기"
+        ],
+        "checkBefore": [
+          "현재 판매 중인 톤업 선크림의 정확한 제품명·컬러 구성·단종 여부: 달바 공식몰",
+          "제품별 자차 방식(무기·유기·혼합)과 전성분: 공식몰 상세페이지, 식약처 의약품안전나라",
+          "가격과 기획세트 구성: 공식몰·올리브영, 작성일 기준"
+        ],
+        "solves": [
+          "퍼플과 핑크 중 뭘 살지 모름 → 피부톤 고민별 컬러 선택표 제공",
+          "여드름·건성 피부에 써도 될지 불안 → 성분 확인 항목과 소량 테스트 순서 안내",
+          "핑크톤업 지우는 법이 헷갈림 → 자차 방식에 따른 클렌징 순서 정리"
+        ],
+        "actionTitles": [
+          "달바 톤업 선크림 퍼플·핑크 비교, 내 피부에 맞는 색 고르는 법",
+          "달바 톤업 선크림 가격 비교, 용량당 단가 계산하고 사는 법",
+          "달바 핑크 톤업 선크림 지우는 법, 이중세안 여부와 들뜸 확인"
+        ]
+      },
+      "at": "2026-12-23T20:01:29.987Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "달바 워터풀 톤업 선크림",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=8030104&docId=479302581&answerNo=1&qb=64us67CU7Yak7JeF7ISg7YGs66a8IOy7rOufrOuzhA==",
+          "views": 1360,
+          "answers": 2,
+          "askedAt": "2024.12.19"
+        },
+        {
+          "title": "달바 톤업 선크림 퍼플",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=5030101&docId=480111810&answerNo=1&qb=64us67CU7Yak7JeF7ISg7YGs66a8IOy7rOufrOuzhA==",
+          "views": 1348,
+          "answers": 3,
+          "askedAt": "2025.01.08"
+        },
+        {
+          "title": "달바 톤업 선크림 궁금증",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=8030301&docId=440215512&answerNo=1&qb=64us67CU7Yak7JeF7ISg7YGs66a8IOy7rOufrOuzhA==",
+          "views": 1128,
+          "answers": 1,
+          "askedAt": "2023.02.23"
+        }
+      ]
+    },
+    {
+      "id": "783ad90ee932561f",
+      "urls": [
+        "https://theseusm.tistory.com/entry/%EB%A7%88%EA%B7%B8%EB%84%A4%EC%8A%98-%EA%B2%B0%ED%95%8D-%EC%9B%90%EC%9D%B8"
+      ],
+      "guide": {
+        "direction": "검색자는 눈떨림이 마그네슘 결핍 때문인지, 하루 150mg 정도면 되는지, 어떤 종류를 골라야 하는지에서 막혀 있다. 고수 글의 '원인·상황별 관리'에 더해 결핍이 아닐 수 있는 경우와 병원에 가야 할 기준을 분명히 가른다. 증상 체크리스트, 식품·영양제 섭취량 합산, 종류별 비교표로 다음 행동을 정하게 한다.",
+        "searchTargets": [
+          "마그네슘 결핍 증상",
+          "마그네슘 결핍 원인",
+          "마그네슘 결핍시"
+        ],
+        "mustInclude": [
+          "눈떨림의 다른 원인(수면 부족·카페인·스트레스 등)과 진료 기준 (확인 필요: 병원 건강정보)",
+          "성별·연령별 권장섭취량과 보충제 상한섭취량 표 (확인 필요: 한국인 영양소 섭취기준)",
+          "원소 마그네슘 함량 읽는 법: 화합물 중량과 구분해 하루 섭취량 합산",
+          "산화·구연산 등 종류별 차이와 설사 등 위장 반응 비교표",
+          "결핍 위험 상황: 음주·위장질환·일부 약물 복용 (확인 필요: 질병관리청 건강정보)"
+        ],
+        "mustAvoid": [
+          "눈 밑 떨림만으로 마그네슘 결핍이라고 자가진단하게 만들기",
+          "신장질환자 주의나 항생제·골다공증약과의 복용 간격 문제를 빼고 영양제 권하기",
+          "특정 제품이 눈떨림을 며칠 안에 없앤다고 쓰기"
+        ],
+        "checkBefore": [
+          "권장·상한섭취량 수치와 상한의 적용 범위: 보건복지부·한국영양학회 섭취기준 최신판"
+        ],
+        "solves": [
+          "눈떨림이 결핍 때문인지 모름 → 동반 증상·생활습관 체크와 진료 기준 제시",
+          "150mg 정도 먹으면 충분한지 모름 → 식품+영양제 합산 계산법 제공",
+          "종류가 많아 못 고름 → 흡수율·위장 반응·원소 함량 비교표 제공"
+        ],
+        "actionTitles": [
+          "마그네슘 결핍 증상 확인하는 법, 눈떨림 원인 구분 체크리스트",
+          "마그네슘 결핍 원인 확인하고 내 상황에 맞게 채우는 방법",
+          "마그네슘 결핍시 영양제 고르는 법, 종류별 차이와 함량 계산"
+        ]
+      },
+      "at": "2026-12-23T20:01:29.987Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "눈떨림 마그네슘 영양제 추천",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=50801&docId=481365906&answerNo=2&qb=66eI6re464Sk7IqYIOqysO2VjSDsg4Htmanrs4Qg66ee7Lak",
+          "views": 1200,
+          "answers": 4,
+          "askedAt": "2025.02.05"
+        },
+        {
+          "title": "키움정 마그네슘",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=50801&docId=459234815&answerNo=1&qb=66eI6re464Sk7IqYIOqysO2VjSDsg4Htmanrs4Qg66ee7Lak",
+          "views": 455,
+          "answers": 1,
+          "askedAt": "2023.11.26"
+        },
+        {
+          "title": "마그네슘 결핍 의심돼서 하루에 150mg 정도 먹....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=70403&docId=453502823&answerNo=1&qb=66eI6re464Sk7IqYIOqysO2VjSDsg4Htmanrs4Qg66ee7Lak",
+          "views": 385,
+          "answers": 3,
+          "askedAt": "2023.08.29"
+        }
+      ]
+    },
+    {
+      "id": "fba62e178f012965",
+      "urls": [
+        "https://odysseuss.tistory.com/entry/%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8C%A8%EC%8A%A4-%ED%95%84%EC%88%98"
+      ],
+      "guide": {
+        "direction": "검색자는 스마트패스를 꼭 등록해야 하는지, 앱 등록은 어떻게 하는지, 아이도 되는지, 내 항공사에서 쓸 수 있는지에서 막혀 있다. 고수 글의 필수 여부·이용법에 더해 등록 오류, 적용 안 되는 구간, 여권을 계속 챙겨야 하는 상황까지 푼다. 이용 가능 조건표와 출국 전 등록 순서, 공항 위치, 오류 점검표로 끝낸다.",
+        "searchTargets": [
+          "인천공항 스마트패스 등록방법",
+          "인천공항 스마트패스 어린이",
+          "인천공항 스마트패스 오류",
+          "인천공항 스마트패스 위치"
+        ],
+        "mustInclude": [
+          "첫머리에 필수 여부 답변: 선택 서비스인지, 미등록 시 출국 방법 (확인 필요: 공사 안내)",
+          "앱 설치→여권 인식→얼굴 등록→탑승권 등록 순서 (확인 필요: 공식 앱 안내)",
+          "어린이 조건: 이용 가능 연령, 만 14세 미만 법정대리인 동의 (확인 필요: 공사 안내)",
+          "적용 항공사와 터미널별 전용 출구·탑승구 위치표 (확인 필요: 인천공항 홈페이지)",
+          "오류 점검표: 여권 NFC 인식·얼굴 촬영·탑승권 등록 실패별 대처"
+        ],
+        "mustAvoid": [
+          "스마트패스를 출입국심사 생략이나 여권 없이 출국하는 수단처럼 설명하기",
+          "김포 등 다른 공항의 생체인증 서비스 절차와 섞기",
+          "'24시간 이용'을 모든 출국장·탑승구가 항상 운영된다는 뜻으로 쓰기"
+        ],
+        "checkBefore": [
+          "참여 항공사·운영 출국장·탑승구 적용 범위: 인천국제공항 홈페이지 스마트패스 안내",
+          "이용 연령, 동의 절차, ID 유효기간: 스마트패스 공식 앱 약관·공지",
+          "2026년 12월 현재 앱 등록 절차 변경 여부: 앱스토어 업데이트 내역과 공사 공지"
+        ],
+        "solves": [
+          "꼭 등록해야 하는지 모름 → 선택 여부와 등록이 유리한 상황 정리",
+          "앱으로 어떻게 등록하는지 모름 → 여권 준비부터 탑승권 등록까지 순서 안내",
+          "아이도 쓸 수 있는지 모름 → 연령·보호자 동의 조건표 제공"
+        ],
+        "actionTitles": [
+          "인천공항 스마트패스 등록 방법, 앱에서 출국 전 끝내는 순서",
+          "인천공항 스마트패스 오류 해결, 등록 안 될 때 확인할 것",
+          "인천공항 스마트패스 어린이 등록 하는 법, 나이·동의 조건 확인"
+        ]
+      },
+      "at": "2026-12-23T20:01:29.987Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "인천공항 스마트패스 모바일 앱으로 어떻게 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=5010603&docId=491001167&answerNo=1&qb=7J247LKc6rO17ZWtIOyKpOuniO2KuO2MqOyKpCDsl6zrtoAg7J207Jqp",
+          "views": 2268,
+          "answers": 3,
+          "askedAt": "2025.12.27"
+        },
+        {
+          "title": "인천공항 스마트패스, 등록 시 유의할 점은 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=81205&docId=490228960&answerNo=7&qb=7J247LKc6rO17ZWtIOyKpOuniO2KuO2MqOyKpCDsl6zrtoAg7J207Jqp",
+          "views": 2236,
+          "answers": 8,
+          "askedAt": "2026.08.10"
+        },
+        {
+          "title": "인천공항 스마트패스",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=902&docId=491028555&answerNo=2&qb=7J247LKc6rO17ZWtIOyKpOuniO2KuO2MqOyKpCDsl6zrtoAg7J207Jqp",
+          "views": 1314,
+          "answers": 6,
+          "askedAt": "2025.12.28"
+        }
+      ]
+    },
+    {
+      "id": "866776507a5d47fe",
+      "urls": [
+        "https://odysseuss.tistory.com/entry/%EB%82%98%EA%B3%A0%EC%95%BC-%EC%A7%80%EB%B8%8C%EB%A6%AC%ED%8C%8C%ED%81%AC"
+      ],
+      "guide": {
+        "direction": "검색자는 예약을 어디서 언제 하는지(공홈·클룩), 어떤 티켓이어야 원하는 구역과 내부에 들어가는지에서 막힌다. 고수 제목의 '예약과 이용 팁'을 넘어 티켓별 입장 범위 비교표와 예약 오픈일 역산법을 앞에 둔다. 독자는 여행일 → 티켓 선택 → 예약 → 이동 → 구역 동선 순서표로 준비를 끝낸다.",
+        "searchTargets": [
+          "나고야 지브리파크 예약",
+          "나고야 지브리파크 티켓",
+          "나고야 지브리파크 가는법",
+          "나고야 지브리파크 스탠다드"
+        ],
+        "mustInclude": [
+          "스탠다드·프리미엄 비교표: 가격, 입장 구역, 건물 내부 관람 가능 여부(확인 필요: 공홈)",
+          "여행 날짜별 예약 오픈일·시각과 판매처(확인 필요: 공홈 티켓 안내)",
+          "공홈 직접 예매와 클룩 구매 비교: 결제, 입장 시간 선택, 취소 조건(확인 필요: 각 판매처)",
+          "나고야역→후지가오카역→리니모→아이·지큐하쿠 기념공원역 동선(확인 필요: 교통 공지)",
+          "대창고 외 구역의 위치·이동 순서와 식당·굿즈 들를 시점(확인 필요: 공홈 지도)"
+        ],
+        "mustAvoid": [
+          "개편 전 티켓 이름·가격·발매일을 적은 옛 후기를 현행 정보처럼 옮기기",
+          "도쿄 미타카의 지브리 미술관 예약 방식과 섞어 설명하기",
+          "티켓 한 장이면 모든 구역과 건물 내부에 들어갈 수 있는 것처럼 쓰기"
+        ],
+        "checkBefore": [
+          "현행 티켓 종류·가격·입장 범위·발매 일정: 지브리파크 공식 홈페이지 티켓 안내",
+          "휴원일, 연말연시 휴장, 구역별 점검 일정: 지브리파크 공식 영업 캘린더",
+          "클룩 판매 상품의 구성과 취소 규정: 해당 상품 페이지"
+        ],
+        "solves": [
+          "예약을 어디서 언제 해야 할지 모름 → 오픈일 확인부터 결제까지의 순서 제시",
+          "입장권 종류와 가격대가 헷갈림 → 티켓별 가격·입장 범위 비교표로 선택",
+          "대창고 말고 다른 구역도 볼 수 있는지 궁금함 → 티켓별 가능 구역과 동선 정리"
+        ],
+        "actionTitles": [
+          "나고야 지브리파크 예약하는 법, 티켓 오픈일 확인부터 결제까지 순서대로",
+          "나고야 지브리파크 티켓 비교, 스탠다드와 프리미엄 차이 확인하고 고르기",
+          "나고야 지브리파크 가는법 확인, 나고야역 출발 환승과 입장 시간 맞추기"
+        ]
+      },
+      "at": "2026-12-23T20:01:29.987Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "나고야 지브리파크 입장권 종류와 가격대는 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=90103&docId=485039793&answerNo=3&qb=64KY6rOg7JW8IOyngOu4jOumrO2MjO2BrCDrsKnrrLgg7JWM7JWE7JW8IOydtOyaqQ==",
+          "views": 1060,
+          "answers": 4,
+          "askedAt": "2025.05.21"
+        },
+        {
+          "title": "나고야 지브리파크 예약 성공 꿀팁, 프리미엄....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=51001&docId=491914483&answerNo=1&qb=64KY6rOg7JW8IOyngOu4jOumrO2MjO2BrCDrsKnrrLgg7JWM7JWE7JW8IOydtOyaqQ==",
+          "views": 528,
+          "answers": 1,
+          "askedAt": "2026.02.12"
+        },
+        {
+          "title": "나고야 지브리파크 방문 전 필수 체크리스트,....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=107040203&docId=491914485&answerNo=3&qb=64KY6rOg7JW8IOyngOu4jOumrO2MjO2BrCDrsKnrrLgg7JWM7JWE7JW8IOydtOyaqQ==",
+          "views": 185,
+          "answers": 3,
+          "askedAt": "2026.02.12"
+        }
+      ]
+    },
+    {
+      "id": "f4f550d0b9bfc0fd",
+      "urls": [
+        "https://sy1s.tistory.com/entry/%EC%95%84%EA%B5%AC%EC%88%98%EC%9C%A1-%EB%A0%88%EC%8B%9C%ED%94%BC-%EB%B9%84%EB%A6%B0%EB%82%B4-%EC%97%86%EC%9D%B4-%EC%B0%8C%EB%8A%94-%EC%8B%9C%EA%B0%84%EA%B3%BC-%EC%86%90%EC%A7%88%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC"
+      ],
+      "guide": {
+        "direction": "지식인 결과는 사회 교과 질문이라 이 소재와 무관하므로, '아구수육 레시피' 검색자가 막힐 손질·비린내·찌는 시간에 집중한다. 고수 제목의 '시간과 손질법 총정리'보다 나아지려면 토막 크기·양·냉동 여부에 따라 달라지는 시간과 익음 판별법을 보여줘야 한다. 독자는 해동 → 점액·핏물 제거 → 부위별 투입 → 찌기 → 소스 순서표로 조리를 끝낸다.",
+        "searchTargets": [
+          "아구수육 레시피"
+        ],
+        "mustInclude": [
+          "토막 크기·중량별 찌는 시간표(확인 필요: 실제 조리 테스트·수산 조리 자료)",
+          "비린내 원인별 대처: 점액, 핏물, 내장 막, 찜물 재료"
+        ],
+        "mustAvoid": [
+          "크기 조건 없이 찌는 시간 하나만 제시해 덜 익거나 살이 부서지게 하기",
+          "아귀 간을 손질 설명 없이 살과 같은 시간에 찌라고 안내하기"
+        ],
+        "checkBefore": [
+          "찌는 시간과 익음 상태: 중량을 잰 아귀로 직접 조리해 확인",
+          "아귀 간·위 손질법과 기생충 주의점: 식품의약품안전처·국립수산과학원 자료"
+        ],
+        "solves": [
+          "아구수육 레시피를 찾지만 손질부터 막막함 → 부위별 손질 순서 체크리스트",
+          "아구수육 레시피대로 해도 시간 가늠이 어려움 → 중량·토막별 시간표와 익음 판별"
+        ],
+        "actionTitles": [
+          "아구수육 레시피, 비린내 잡는 손질법과 부위별 찌는 시간 확인하기",
+          "아구수육 레시피 따라 하는 법, 살이 부서지지 않게 찌는 순서"
+        ]
+      },
+      "at": "2026-12-23T20:01:29.987Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "5학년1학기 사회 46쪽",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=130107&docId=36350287&answerNo=5&qb=7JWE6rWs7IiY7JyhIOugiOyLnO2UvCDruYTrprDrgrQg7JeG7J20IOywjOuKlA==",
+          "views": 11659,
+          "answers": 15,
+          "askedAt": "2007.04.12"
+        },
+        {
+          "title": "우리 지역의 특색있는음식이나 가옥",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=130102&docId=79024400&answerNo=8&qb=7JWE6rWs7IiY7JyhIOugiOyLnO2UvCDruYTrprDrgrQg7JeG7J20IOywjOuKlA==",
+          "views": 9756,
+          "answers": 37,
+          "askedAt": "2007.04.11"
+        },
+        {
+          "title": "사회46쪽활동2번(지형또는 기후와의관계)",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=130102&docId=38063797&answerNo=3&qb=7JWE6rWs7IiY7JyhIOugiOyLnO2UvCDruYTrprDrgrQg7JeG7J20IOywjOuKlA==",
+          "views": 7606,
+          "answers": 6,
+          "askedAt": "2007.04.20"
+        }
+      ]
+    },
+    {
+      "id": "99b31ef1762760e5",
+      "urls": [
+        "https://theseusm.tistory.com/entry/%EC%A7%84%EC%A0%95%ED%9A%A8%EA%B3%BC-%EC%85%80%EB%9F%AC%EB%A6%AC"
+      ],
+      "guide": {
+        "direction": "자동완성과 지식인 자료가 없어 핵심어로 보면, 검색자의 고민은 진정 효과를 기대할 때 셀러리를 음식으로 먹을지 씨앗 추출물을 살지와 먹어도 안전한지다. 고수 제목의 '비교 분석'보다 나아지려면 사람 대상 근거와 동물·세포 실험을 갈라 보여줘야 한다. 독자는 형태별 비교표와 복용 전 제외 조건 체크리스트로 선택을 끝낸다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "생줄기·즙·익힌 셀러리·씨앗 추출물의 섭취량, 성분 농도, 편의성 비교표",
+          "임신·신장질환·셀러리 알레르기 등 주의 대상 체크리스트(확인 필요: 공신력 자료)",
+          "추출물 라벨 확인법: 원료 부위, 함량, 국내 건강기능식품 인정 여부"
+        ],
+        "mustAvoid": [
+          "셀러리나 씨앗 추출물이 불면·불안을 치료하거나 수면제를 대신한다고 쓰기",
+          "동물실험의 추출물 용량을 사람의 하루 섭취량처럼 환산해 권하기",
+          "파종용 셀러리 씨앗을 식용·추출용 씨앗과 같은 것으로 안내하기"
+        ],
+        "checkBefore": [
+          "진정 효과의 인체 적용 연구 유무: PubMed와 NCCIH 등 공공 보건 자료",
+          "셀러리 씨앗 추출물의 국내 기능성 인정 여부: 식품안전나라"
+        ],
+        "solves": [
+          "셀러리 섭취 방법을 고르기 어려움 → 형태별 비교표와 상황별 선택 기준",
+          "셀러리 씨앗 추출물을 먹어도 되는지 모름 → 근거 수준과 주의 대상 체크리스트"
+        ],
+        "actionTitles": [
+          "셀러리 진정효과 확인하기, 생으로 먹기와 씨앗 추출물 차이 비교",
+          "셀러리 씨앗 추출물 먹기 전 확인, 복용 중인 약과 주의 대상 점검",
+          "셀러리 섭취하는 법 비교, 생줄기·즙·씨앗 중 내게 맞는 것 고르기"
+        ]
+      },
+      "at": "2026-12-23T20:01:29.987Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude"
+    },
+    {
+      "id": "d97cd230183c466e",
+      "urls": [
+        "https://infobros.tistory.com/entry/%EC%A0%84%EB%B6%81-%EC%9D%B5%EC%82%B0%EC%8B%9C-%EC%B0%BD%EC%9D%B8%EB%8F%992-%EC%9B%A8%EB%94%A9%ED%99%80-5%EA%B3%B3-%EC%A3%BC%EB%B3%80"
+      ],
+      "guide": {
+        "direction": "자동완성이 '지도·장소' 같은 지역 탐색에 몰려 있고 지식인 질문은 웨딩홀과 무관하므로, '창인동2가 근처 어느 예식장이 실제 운영 중이고 하객이 오기 편한가'를 푸는 글로 잡는다. 고수 제목의 '주변 선택 가이드'만으로는 비교 기준이 안 보이니 5곳의 실제 주소·익산역 거리·주차·식대·보증인원을 한 표에 놓는다. 독자는 하객 이동 수단, 인원, 예산 순으로 후보를 좁히고 상담 질문표로 예약까지 끝낸다.",
+        "searchTargets": [
+          "전북 익산시 지도",
+          "전북 익산시 장소"
+        ],
+        "mustInclude": [
+          "5곳 비교표: 상호·도로명주소·영업 여부·홀 수 (확인 필요: 지도 앱·업체 전화)",
+          "식대·대관료·최소 보증인원 (확인 필요: 업체 견적·한국소비자원 참가격)",
+          "상담 때 물을 항목표: 예식 간격, 필수 선택 옵션, 계약금 환불 조건"
+        ],
+        "mustAvoid": [
+          "창인동2가 밖의 웨딩홀을 동네 안에 있는 것처럼 섞어 '5곳'을 채우기"
+        ],
+        "checkBefore": [
+          "5곳의 현재 영업 여부와 정확한 소재지: 네이버지도·카카오맵 확인 후 업체에 전화",
+          "'창인동2'가 창인동2가를 뜻하는지와 행정 경계: 도로명주소 안내 사이트"
+        ],
+        "solves": [
+          "전북 익산시 지도 → 창인동 일대 웨딩홀 위치와 익산역 동선을 지도·표로 정리",
+          "전북 익산시 장소 → 하객 수·주차·교통 조건별로 예식 장소 후보를 좁히는 조건표"
+        ],
+        "actionTitles": [
+          "익산 창인동2가 웨딩홀 위치·식대·주차 비교 확인하고 상담 예약하기",
+          "전북 익산시 창인동 웨딩홀, 지도에서 위치 확인하고 견적 비교하는 법",
+          "익산 창인동 웨딩홀 계약 전 확인할 보증인원·환불 조건 체크리스트"
+        ]
+      },
+      "at": "2026-12-23T20:01:29.987Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "전국 신천지 이단 위장 교회들 어디 어디에 ....",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=609&docId=154161972&answerNo=0&qb=7KCE67aBIOydteyCsOyLnCDssL3snbjrj5kyIOybqOuUqe2ZgCDso7zrs4A=",
+          "views": 523,
+          "answers": 0,
+          "askedAt": "2012.07.04"
+        }
+      ]
+    },
+    {
+      "id": "45cb6a232e17e0c2",
+      "urls": [
+        "https://wjdqhzld.com/sorcerer-tower-defense-codes/"
+      ],
+      "guide": {
+        "direction": "검색자가 막히는 곳은 '지금 입력되는 코드가 무엇이고 어디에 넣는가'이며, 지식인의 타워디펜스 공략 질문은 다른 게임이 섞여 있어 이 게임의 근거로 쓰면 안 된다. 고수 제목은 '2026년 12월'만 내세우므로 코드별 확인일·보상·작동 상태와 입력 실패 원인까지 보여 주면 더 낫다. 독자는 사용 가능 코드 표에서 복사해 입력 순서대로 넣고, 안 되면 점검표로 해결한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "사용 가능 코드 표: 코드·보상·마지막 확인일 (확인 필요: 게임 공식 공지)",
+          "만료 코드 표를 따로 분리 (확인 필요: 게임 내 입력 결과)",
+          "코드 입력창까지의 버튼 순서와 화면 위치 (확인 필요: 실제 게임 화면)",
+          "게임의 정확한 영문명·플랫폼·개발사 (확인 필요: 게임 공식 페이지)"
+        ],
+        "mustAvoid": [
+          "이름이 비슷한 다른 타워 디펜스 게임의 코드를 섞기",
+          "풍선 타워 디펜스 공략을 이 게임 정보처럼 붙이기"
+        ],
+        "checkBefore": [
+          "어느 플랫폼의 어떤 게임인지(로블록스 여부 포함): 게임 공식 페이지",
+          "2026년 12월 현재 유효한 코드와 보상: 개발사 디스코드·공식 그룹·업데이트 공지",
+          "코드 입력 기능의 위치와 사용 조건: 최신 버전 게임 화면"
+        ],
+        "solves": [
+          "마법사 타워 디펜스 코드를 찾음 → 확인일이 붙은 사용 가능 코드 표 제공",
+          "코드를 어디에 넣는지 모름 → 입력창까지 순서와 실패 점검표 제공"
+        ],
+        "actionTitles": [
+          "마법사 타워 디펜스 코드 입력하는 법과 2026년 12월 작동 여부 확인",
+          "마법사 타워 디펜스 코드 안 될 때 확인할 만료·대소문자·입력 위치",
+          "마법사 타워 디펜스 코드 보상 받는 법, 사용 가능·만료 목록 확인"
+        ]
+      },
+      "at": "2026-12-23T20:01:29.987Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "타워디펜스공략",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=130307&docId=34469781&answerNo=14&qb=66eI67KV7IKsIO2DgOybjCDrlJTtjpzsiqQ=",
+          "views": 53484,
+          "answers": 8,
+          "askedAt": "2008.08.13"
+        },
+        {
+          "title": "풍선 타워 디펜스6 캐모 풍선 터뜨리는법",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=208&docId=349070725&answerNo=1&qb=66eI67KV7IKsIO2DgOybjCDrlJTtjpzsiqQ=",
+          "views": 4289,
+          "answers": 1,
+          "askedAt": "2020.03.06"
+        },
+        {
+          "title": "풍선타워디펜스 캐모+납",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=208&docId=271495604&answerNo=1&qb=66eI67KV7IKsIO2DgOybjCDrlJTtjpzsiqQ=",
+          "views": 2740,
+          "answers": 1,
+          "askedAt": "2017.02.24"
+        }
+      ]
+    },
+    {
+      "id": "ba310cbf93d15619",
+      "urls": [
+        "https://hometex.co.kr/%ec%95%84%eb%94%94%eb%8b%a4%ec%8a%a4%eb%9f%b0%eb%8b%9d%ed%99%94-2/"
+      ],
+      "guide": {
+        "direction": "검색자의 문제는 '아디다스런닝화 중 내 발과 달리기 용도에 맞는 모델이 무엇인가'로 잡되, 지식인 질문은 정장 맞춤 이야기라 수요 근거에서 뺀다. 고수 제목의 'TOP 7'은 선정 기준이 드러나지 않으므로 입문·데일리·기록용으로 나눠 쿠션, 안정성, 무게, 발볼, 가격을 비교한다. 독자는 주간 거리·목표·발볼 조건표에서 1~2개로 좁히고 사이즈와 교환 조건을 확인해 구매한다.",
+        "searchTargets": [],
+        "mustInclude": [
+          "7개 모델 비교표: 용도·무게·드롭·미드솔·정가 (확인 필요: 아디다스 공식몰)",
+          "입문 조깅·장거리·속도 훈련·대회별 선택 조건표"
+        ],
+        "mustAvoid": [],
+        "checkBefore": [
+          "7개 모델의 2026년 12월 판매 여부와 최신 세대: 아디다스 코리아 공식몰"
+        ],
+        "solves": [
+          "아디다스런닝화 선택 → 달리기 용도·거리별 라인 조건표로 후보 압축",
+          "후회 없는 구매법 → 발길이·발볼 측정과 교환 조건 구매 전 체크리스트"
+        ],
+        "actionTitles": [
+          "아디다스런닝화 고르는 법, 용도별 라인 비교하고 내 모델 찾기",
+          "아디다스런닝화 사이즈 확인하는 법, 발볼·발길이 보고 실패 줄이기",
+          "아디다스런닝화 TOP 7 비교, 입문·데일리·대회용 골라 사는 법"
+        ]
+      },
+      "at": "2026-12-23T20:01:29.987Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "남자정통양복 제일 유명한곳 알려주세요!",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=11080102&docId=48955197&answerNo=2&qb=7JWE65SU64uk7Iqk65+w64ud7ZmUIOyLpO2MqCDshKDtg50gdG9wIO2bhO2ajA==",
+          "views": 15671,
+          "answers": 3,
+          "askedAt": "2009.03.16"
+        },
+        {
+          "title": "유명한 정장맞춤 하는곳?",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=1002&docId=46498809&answerNo=2&qb=7JWE65SU64uk7Iqk65+w64ud7ZmUIOyLpO2MqCDshKDtg50gdG9wIO2bhO2ajA==",
+          "views": 14475,
+          "answers": 3,
+          "askedAt": "2009.03.18"
+        }
+      ]
+    },
+    {
+      "id": "7d3c48ec017a5a6c",
+      "urls": [
+        "https://www.bluerev.co.kr/salary-seizure-limit-2-5-million/"
+      ],
+      "guide": {
+        "direction": "실수령 220~230만원에 빚이 있다는 지식인 질문처럼, 검색자는 '내 월급에서 얼마가 빠지고 통장은 쓸 수 있나'에서 막힌다. 고수 제목은 500·800만원 예시뿐이라 250만원 이하, 250만~500만원, 통장 압류가 비어 있다. 급여 구간별 계산표와 급여압류·통장압류 대응 순서로 끝낸다.",
+        "searchTargets": [
+          "월급 압류 기준",
+          "월급 압류 금액",
+          "월급 압류방지통장",
+          "월급 압류 해제"
+        ],
+        "mustInclude": [
+          "구간표: 250만 이하·250만~500만·500만~600만·600만 초과 압류액 (확인 필요: 법제처 시행령)",
+          "계산 예: 실수령 230만·350만·500만·800만원의 압류액과 남는 돈",
+          "600만 초과 산식: 보호액=300만+(월급 절반−300만)÷2, 800만이면 450만 압류 (확인 필요: 시행령)",
+          "급여압류와 통장압류의 차이, 생계비계좌 한도·개설법 (확인 필요: 법무부·은행 공지)",
+          "250만원 기준 시행일과 그전에 결정된 압류에도 적용되는지 (확인 필요: 시행령 부칙)"
+        ],
+        "mustAvoid": [
+          "옛 최저 보호액 185만원 기준 계산표를 현행처럼 섞어 쓰기",
+          "'250만원은 통장에서도 자동 보호'처럼 급여압류 한도와 계좌 보호를 같은 것으로 설명하기",
+          "'월급 압류 안당하는법'을 급여 현금수령·타인 계좌 등 재산 은닉 요령으로 답하기(강제집행면탈 위험)"
+        ],
+        "checkBefore": [
+          "국가법령정보센터에서 민사집행법 제246조와 시행령의 압류금지 최저·최고 금액, 시행일, 부칙 적용례 확인",
+          "법무부 공지와 은행 안내에서 생계비계좌의 대상·한도·개설 수·기존 압류 통장 처리 확인",
+          "대법원 전자민원센터에서 압류금지채권 범위변경 신청과 압류 해제 절차, 관할 법원, 서류 확인"
+        ],
+        "solves": [
+          "월 실수령 220~230만원인데 빚 때문에 압류가 걱정 → 250만원 이하 구간의 압류 가능액 판정",
+          "내 월급에서 얼마가 압류되는지 모름 → 실수령액 구간별 계산식과 예시표",
+          "압류 후 통장·해제 방법이 막막함 → 생계비계좌, 범위변경 신청, 해제 순서 체크리스트"
+        ],
+        "actionTitles": [
+          "월급 압류 금액 계산, 내 실수령액에서 얼마 빠지는지 확인하는 법",
+          "월급 압류 기준 250만원, 급여 구간별 남는 돈 바로 계산하기",
+          "월급 압류방지통장과 해제 방법, 생활비 지키는 순서 확인"
+        ]
+      },
+      "at": "2026-12-23T20:01:29.987Z",
+      "rules": "2026-10-20-solve",
+      "provider": "claude",
+      "kinQuestions": [
+        {
+          "title": "개인회생질문",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60203&docId=254993864&answerNo=3&qb=7JuU6riJIOyVleulmCDsoIjrsJgg6re4656YIOuCqOqyqOyVvA==",
+          "views": 3393,
+          "answers": 7,
+          "askedAt": "2016.06.23"
+        },
+        {
+          "title": "이혼상담좀",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60204&docId=194995009&answerNo=3&qb=7JuU6riJIOyVleulmCDsoIjrsJgg6re4656YIOuCqOqyqOyVvA==",
+          "views": 2171,
+          "answers": 8,
+          "askedAt": "2014.04.06"
+        },
+        {
+          "title": "개인회생 준비",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=60203&docId=264720428&answerNo=5&qb=7JuU6riJIOyVleulmCDsoIjrsJgg6re4656YIOuCqOqyqOyVvA==",
+          "views": 305,
+          "answers": 3,
+          "askedAt": "2016.11.21"
         }
       ]
     }
