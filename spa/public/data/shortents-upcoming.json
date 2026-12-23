@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-23T02:42:23.813Z",
+ "builtAt": "2026-12-23T02:52:26.920Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 82,
-   "recent20": 82,
-   "press": 62,
-   "firstArticleAt": "2026-12-23T02:25:00.000Z",
+   "articles90": 79,
+   "recent20": 71,
+   "press": 56,
+   "firstArticleAt": "2026-12-23T02:32:00.000Z",
    "exclusive": false,
-   "capped": false,
+   "capped": true,
    "samples": [
     {
-     "title": "'한은·농협·코트라' 174개 기관 지방 이전...'2차 공공기관 이전' 확정",
-     "press": "starnewsk.com",
-     "publishedAt": "2026-12-23T02:40:00.000Z",
-     "link": "http://www.starnewsk.com/news/articleView.html?idxno=62523"
+     "title": "[2차 공공기관 이전] 세종 27·대전 19·충북 16·충남 12곳… 174곳 중 충...",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-23T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002540486?sid=101"
     },
     {
-     "title": "한은 노조, 세종 이전에 강력 반발…\"이제 전쟁이다\"",
-     "press": "shinailbo.co.kr",
-     "publishedAt": "2026-12-23T02:40:00.000Z",
-     "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098560"
+     "title": "\"총력 투쟁\" 지방 이전 금융기관 극렬 반발...한은·예보·농협·새마을...",
+     "press": "fnnews.com",
+     "publishedAt": "2026-12-23T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/014/0005623637?sid=101"
     },
     {
-     "title": "與, 174개 공공기관 지방 이전에 \"미래위한 생존 전략\"",
-     "press": "news1.kr",
-     "publishedAt": "2026-12-23T02:40:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009361251?sid=100"
+     "title": "한은 노조, 세종 이전 포함 반발…'정부와 전면전' 선포",
+     "press": "etnews.com",
+     "publishedAt": "2026-12-23T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/030/0003500119?sid=101"
     }
    ]
   },
@@ -47,30 +47,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 68,
-   "recent20": 14,
-   "press": 47,
-   "firstArticleAt": "2026-12-23T01:13:00.000Z",
+   "articles90": 58,
+   "recent20": 6,
+   "press": 41,
+   "firstArticleAt": "2026-12-23T01:27:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "서울시립대 학생총회 개의…曺탄핵소추 규탄 안건 논의",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-23T02:48:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016516337?sid=102"
+    },
+    {
+     "title": "'與 텃밭' 전남대, 오늘 학생총회…'曺 탄핵' 규탄 결의할까",
+     "press": "newsworks.co.kr",
+     "publishedAt": "2026-12-23T02:46:00.000Z",
+     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907813"
+    },
     {
      "title": "'李대통령 영입' 박지현 \"曺 탄핵 철회해야…86들, 비판을 배신으로 몰...",
      "press": "newspim.com",
      "publishedAt": "2026-12-23T02:39:00.000Z",
      "link": "https://www.newspim.com/news/view/20261223000649"
-    },
-    {
-     "title": "조희대 탄핵소추 규탄 결의…서울대·서강대·이대도 가세 [대법원장 탄...",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-23T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002740881?sid=102"
-    },
-    {
-     "title": "\"탄핵은 백지수표 아니야\"…서울시립대 학생총회 개회 앞둬(종합)",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-23T02:34:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014402004?sid=102"
     }
    ]
   },
@@ -79,30 +79,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 27,
-   "recent20": 3,
-   "press": 27,
+   "articles90": 30,
+   "recent20": 6,
+   "press": 30,
    "firstArticleAt": "2026-12-23T01:26:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
-     "title": "페라자도 에레디아도 아니었다…한화의 깜짝 선택, WBC서 한국 울린 페...",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-23T02:40:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/021/0002842033"
+     "title": "WBC '한국전 영웅'이 왕옌청과 한솥밥…페어차일드 한화行에 대만 들썩...",
+     "press": "sportschosun.com",
+     "publishedAt": "2026-12-23T02:48:00.000Z",
+     "link": "https://m.sports.naver.com/general/article/076/0004477586"
     },
     {
-     "title": "한화, 페라자와 결별… WBC 대만 대표 페어차일드 영입",
-     "press": "hankookilbo.com",
-     "publishedAt": "2026-12-23T02:34:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/469/0000973144"
+     "title": "'WBC 한국 상대 역전 투런' 스튜어트 페어차일드가 KBO리그에? 한화, 중...",
+     "press": "segye.com",
+     "publishedAt": "2026-12-23T02:47:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/022/0004185280"
     },
     {
-     "title": "[오피셜]'공·수 겸장 중견수'에 목마른 한화…잘 치고 잘 잡는 페어차...",
-     "press": "mhnse.com",
-     "publishedAt": "2026-12-23T02:33:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/445/0000500429"
+     "title": "[오피셜] 드디어 중견수 고민 해결? 한화, 'WBC 한국전 역전포' 페어차일...",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-23T02:45:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/241/0003548047"
     }
    ]
   },
@@ -111,13 +111,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 34,
-   "recent20": 2,
-   "press": 25,
+   "articles90": 35,
+   "recent20": 1,
+   "press": 26,
    "firstArticleAt": "2026-12-23T01:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "한은 \"AI 해킹 우려만으로도 자금 유출 위험…실물경제까지 충격\"",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-23T02:42:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009361253?sid=101"
+    },
     {
      "title": "한은 \"AI 해킹, 금융시스템 신뢰 훼손·자금 이탈 우려\"",
      "press": "straightnews.co.kr",
@@ -129,12 +135,6 @@
      "press": "womaneconomy.co.kr",
      "publishedAt": "2026-12-23T02:26:00.000Z",
      "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262669"
-    },
-    {
-     "title": "'AI 사이버 공격' 4개월 새 91배…월가 \"내년 최대 위험\"",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-23T02:20:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014401940?sid=104"
     }
    ]
   },
@@ -146,10 +146,16 @@
    "articles90": 12,
    "recent20": 3,
    "press": 11,
-   "firstArticleAt": "2026-12-23T01:20:00.000Z",
+   "firstArticleAt": "2026-12-23T01:25:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"이란에 당장 새 군사행동 계획 없다\"…아이젠코트와 첫 회담",
+     "press": "news.tf.co.kr",
+     "publishedAt": "2026-12-23T02:47:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/629/0000564668?sid=104"
+    },
     {
      "title": "트럼프 “이란 당장 공격 계획 없다”…이스라엘 신임 총리와 첫 회동",
      "press": "edaily.co.kr",
@@ -161,51 +167,13 @@
      "press": "munhwa.com",
      "publishedAt": "2026-12-23T02:35:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/021/0002842028?sid=104"
-    },
-    {
-     "title": "트럼프-아이젠코트 첫 회담 \"이란 문제 당분간 계획 없다\"",
-     "press": "newstown.co.kr",
-     "publishedAt": "2026-12-23T02:32:00.000Z",
-     "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726533"
-    }
-   ]
-  },
-  {
-   "keyword": "김무열, 미스터 바코드 출연",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-23T01:32:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김무열, 편의점 아저씨 된다...3연속 주연 소식",
-     "press": "nc.press",
-     "publishedAt": "2026-12-23T02:13:00.000Z",
-     "link": "https://www.nc.press/news/articleView.html?idxno=633866"
-    },
-    {
-     "title": "김무열·이선빈·허성태·장률, SBS '미스터 바코드' 출연 확정…2027년 ...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-23T01:50:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854465"
-    },
-    {
-     "title": "'모범택시' 잇는 새 히어로…'미스터 바코드' 김무열, 두 얼굴의 편의점...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-23T01:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002092286"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1140,
+  "flagged": 1139,
   "matched": 471,
   "avgLeadMin": 637,
   "recent": [
