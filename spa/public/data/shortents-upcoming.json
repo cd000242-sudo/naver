@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-23T01:52:07.308Z",
+ "builtAt": "2026-12-23T02:02:11.118Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,69 +8,37 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 12,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "서천서 3.6 지진",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 34,
-   "recent20": 4,
-   "press": 30,
-   "firstArticleAt": "2026-12-23T00:24:00.000Z",
+   "articles90": 32,
+   "recent20": 6,
+   "press": 28,
+   "firstArticleAt": "2026-12-23T00:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서천군, 규모 3.6 지진에 밤샘 대응…인명·재산 피해 접수 없어",
-     "press": "sisunnews.co.kr",
-     "publishedAt": "2026-12-23T01:44:00.000Z",
-     "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=252151"
+     "title": "서천군, 규모 3.6 지진에 밤샘 대응…주요 시설 점검 결과 '이상 무'",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-23T01:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002471739?sid=102"
     },
     {
-     "title": "충남 서천 규모 3.6 지진…“전북서도 유감 신고 26건 접수”",
-     "press": "news.kbs.co.kr",
-     "publishedAt": "2026-12-23T01:43:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/056/0012318816?sid=102"
+     "title": "충남 서천 규모 3.6 지진에 전북서도 유감 신고 26건",
+     "press": "news.skbroadband.com",
+     "publishedAt": "2026-12-23T01:58:00.000Z",
+     "link": "https://news.skbroadband.com/news/articleView.html?idxno=246799"
     },
     {
-     "title": "“‘쿵’하며 아파트 19층도 흔들려”..올해 최대 규모 지진에 서천군 ...",
-     "press": "joongang.co.kr",
-     "publishedAt": "2026-12-23T01:41:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/025/0003574604?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 규탄 시국대회",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 20,
-   "recent20": 4,
-   "press": 19,
-   "firstArticleAt": "2026-12-23T00:25:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "대학생들 '대법원장 탄핵 규탄' 총궐기…신촌서 국회까지 행진",
-     "press": "breaknews.com",
-     "publishedAt": "2026-12-23T01:40:00.000Z",
-     "link": "http://www.breaknews.com/1263084"
-    },
-    {
-     "title": "대학가 조희대 탄핵소추 규탄 확산...24개 대학 오늘 신촌서 공동집회",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-23T01:38:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74737"
-    },
-    {
-     "title": "경찰, ‘曺 탄핵소추 규탄’ 대학생 행진에 9개 기동대 투입",
-     "press": "biz.chosun.com",
-     "publishedAt": "2026-12-23T01:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/366/0001213529?sid=102"
+     "title": "충남 서천 규모 3.6 지진…보물 불상 등 23건 '이상 無'",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-23T01:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014401767?sid=103"
     }
    ]
   },
@@ -79,13 +47,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 21,
+   "articles90": 18,
    "recent20": 2,
-   "press": 19,
-   "firstArticleAt": "2026-12-23T00:24:00.000Z",
+   "press": 17,
+   "firstArticleAt": "2026-12-23T00:33:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "트럼프 \"당장 이란 공격 계획 없어…사실상 항복 안 하면 결정\"",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-23T01:57:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014401749?sid=104"
+    },
     {
      "title": "트럼프-아이젠코트 첫 대면회담...\"이란 공격 즉각적인 계획 없어\"",
      "press": "womennews.co.kr",
@@ -97,76 +71,38 @@
      "press": "mt.co.kr",
      "publishedAt": "2026-12-23T01:41:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/008/0005459303?sid=104"
-    },
-    {
-     "title": "아이젠코트 처음 만난 트럼프 “이란, 항복 안하면 결정 내릴 것”",
-     "press": "biz.heraldcorp.com",
-     "publishedAt": "2026-12-23T01:29:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/016/0002740745?sid=104"
     }
    ]
   },
   {
-   "keyword": "이재명 침묵",
+   "keyword": "조희대 탄핵 규탄 시국대회",
    "sources": [
-    "daum"
+    "signal.bz"
    ],
-   "articles90": 12,
-   "recent20": 10,
-   "press": 12,
-   "firstArticleAt": "2026-12-23T01:26:00.000Z",
+   "articles90": 18,
+   "recent20": 1,
+   "press": 17,
+   "firstArticleAt": "2026-12-23T00:36:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "정점식 \"'曺탄핵'에 침묵하는 대통령, 비겁하고 무책임\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-23T01:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000939044?sid=100"
+     "title": "'曺탄핵 규탄' 24개大 5000명 국회로… 일반시민 참여 가능",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-23T01:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000196351?sid=102"
     },
     {
-     "title": "정점식, 李대통령에 “曺 탄핵엔 왜 침묵하나…이것도 탄핵 사유 아닌가...",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-23T01:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003500092?sid=100"
+     "title": "대학생들 '대법원장 탄핵 규탄' 총궐기…신촌서 국회까지 행진",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-23T01:40:00.000Z",
+     "link": "http://www.breaknews.com/1263084"
     },
     {
-     "title": "정점식 \"대법원장 탄핵 침묵하는 李대통령…탄핵 사유 아닌가\"",
-     "press": "m-i.kr",
-     "publishedAt": "2026-12-23T01:50:00.000Z",
-     "link": "https://www.m-i.kr/news/articleView.html?idxno=2034497"
-    }
-   ]
-  },
-  {
-   "keyword": "31기 순자 협박",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 12,
-   "recent20": 2,
-   "press": 12,
-   "firstArticleAt": "2026-12-23T00:28:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "31기 순자, 북클럽 취소 이유·근황",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-23T01:48:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612230175"
-    },
-    {
-     "title": "31기 순자, 스토킹·방화 협박 피해 고백",
-     "press": "topstarnews.net",
-     "publishedAt": "2026-12-23T01:36:00.000Z",
-     "link": "https://www.topstarnews.net/news/articleView.html?idxno=16307562"
-    },
-    {
-     "title": "'북클럽 취소' 31기 순자, 방화 협박→신변 위협 당했다…\"정식 고소 후...",
-     "press": "tvreport.co.kr",
-     "publishedAt": "2026-12-23T01:17:00.000Z",
-     "link": "https://m.entertain.naver.com/article/213/0001412713"
+     "title": "대학가 조희대 탄핵소추 규탄 확산...24개 대학 오늘 신촌서 공동집회",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-23T01:38:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74737"
     }
    ]
   },
@@ -176,7 +112,7 @@
     "signal.bz"
    ],
    "articles90": 18,
-   "recent20": 2,
+   "recent20": 1,
    "press": 11,
    "firstArticleAt": "2026-12-23T00:52:00.000Z",
    "exclusive": false,
@@ -199,39 +135,6 @@
      "press": "nocutnews.co.kr",
      "publishedAt": "2026-12-23T01:21:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/079/0004223133?sid=100"
-    }
-   ]
-  },
-  {
-   "keyword": "김무열, 미스터 바코드 출연 확정",
-   "sources": [
-    "signal.bz",
-    "nate"
-   ],
-   "articles90": 7,
-   "recent20": 2,
-   "press": 7,
-   "firstArticleAt": "2026-12-23T00:27:00.000Z",
-   "exclusive": true,
-   "capped": false,
-   "samples": [
-    {
-     "title": "김무열·이선빈·허성태·장률, SBS '미스터 바코드' 출연 확정…2027년 ...",
-     "press": "jemin.com",
-     "publishedAt": "2026-12-23T01:50:00.000Z",
-     "link": "https://www.jemin.com/news/articleView.html?idxno=854465"
-    },
-    {
-     "title": "'모범택시' 잇는 새 히어로…'미스터 바코드' 김무열, 두 얼굴의 편의점...",
-     "press": "xportsnews.com",
-     "publishedAt": "2026-12-23T01:41:00.000Z",
-     "link": "https://m.entertain.naver.com/article/311/0002092286"
-    },
-    {
-     "title": "허성태, '미스터 바코드' 합류... 김무열·이선빈과 호흡",
-     "press": "newsinside.kr",
-     "publishedAt": "2026-12-23T01:32:00.000Z",
-     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5077723"
     }
    ]
   },
@@ -268,15 +171,47 @@
    ]
   },
   {
-   "keyword": "한국은행 로비에 놓인 명패",
+   "keyword": "김무열, 미스터 바코드 출연 확정",
    "sources": [
     "signal.bz",
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 4,
    "recent20": 1,
-   "press": 5,
-   "firstArticleAt": "2026-12-23T00:25:00.000Z",
+   "press": 4,
+   "firstArticleAt": "2026-12-23T00:48:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김무열·이선빈·허성태·장률, SBS '미스터 바코드' 출연 확정…2027년 ...",
+     "press": "jemin.com",
+     "publishedAt": "2026-12-23T01:50:00.000Z",
+     "link": "https://www.jemin.com/news/articleView.html?idxno=854465"
+    },
+    {
+     "title": "'모범택시' 잇는 새 히어로…'미스터 바코드' 김무열, 두 얼굴의 편의점...",
+     "press": "xportsnews.com",
+     "publishedAt": "2026-12-23T01:41:00.000Z",
+     "link": "https://m.entertain.naver.com/article/311/0002092286"
+    },
+    {
+     "title": "허성태, '미스터 바코드' 합류... 김무열·이선빈과 호흡",
+     "press": "newsinside.kr",
+     "publishedAt": "2026-12-23T01:32:00.000Z",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5077723"
+    }
+   ]
+  },
+  {
+   "keyword": "한국은행 로비에 놓인 명패",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 5,
+   "recent20": 0,
+   "press": 4,
+   "firstArticleAt": "2026-12-23T00:49:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -284,7 +219,7 @@
      "title": "지방이전 반대 의사로 로비에 놓인 한국은행 직원들 명패",
      "press": "news1.kr",
      "publishedAt": "2026-12-23T01:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009360899?sid=102"
+     "link": "https://n.news.naver.com/mnews/article/421/0009360900?sid=102"
     },
     {
      "title": "[전매포토] \"지방이전 반대\" 한국은행 로비에 놓인 직원 명패",
@@ -303,9 +238,9 @@
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1155,
-  "matched": 474,
-  "avgLeadMin": 675,
+  "flagged": 1152,
+  "matched": 472,
+  "avgLeadMin": 674,
   "recent": [
    {
     "keyword": "김준호 김지민 각방 고백",
