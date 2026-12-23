@@ -99,8 +99,8 @@ function PostRow({ post, pinned, boardId, boards, sort, now, moderator, avatars,
             </span>
             <span className="cm-row-meta">
                 <span className="cm-row-time">{formatPostDate(post.createdAt, now)}</span>
-                <span className="cm-row-num cm-views">{post.notice ? null : <><i>조회 </i>{post.views}</>}</span>
-                <span className="cm-row-num"><i>좋아요 </i>{post.likes}</span>
+                <span className="cm-row-num cm-views">{post.notice || post.views < 1 ? null : <><i>조회 </i>{post.views}</>}</span>
+                <span className="cm-row-num">{post.likes < 1 ? null : <><i>좋아요 </i>{post.likes}</>}</span>
             </span>
             <span className="cm-row-author">
                 <Avatar name={post.nickname} src={avatars[post.avatarKey]} size={28} />

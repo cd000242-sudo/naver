@@ -85,7 +85,8 @@ function GuestCommunityView({ view, feed, boards, next, legacy, blocked = false,
                         <GuestPostDetail key={view.post} id={view.post} boards={boards} boardId={view.board} preview={preview} onBlocked={onBlocked} />
                     ) : (
                         <>
-                            {view.page === 1 && feed.status !== 'loading'
+                            {/* An empty ranking at the top only says "nobody is here"; it comes back with the first liked post. */}
+                            {view.page === 1 && feed.status !== 'loading' && feed.weekly.length > 0
                                 ? view.board === ALL_BOARD
                                     ? <TopGrid posts={feed.weekly} boardId={view.board} boards={boards} />
                                     : <WeeklyTop posts={feed.weekly.slice(0, 6)} boardId={view.board} />
