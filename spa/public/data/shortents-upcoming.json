@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-23T02:52:26.920Z",
+ "builtAt": "2026-12-23T03:02:30.561Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,172 +8,333 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 10,
+ "measured": 14,
  "candidates": [
   {
-   "keyword": "공공기관 지방 이전 추진",
+   "keyword": "탄핵 규탄 대학생 집회",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 79,
-   "recent20": 71,
-   "press": 56,
-   "firstArticleAt": "2026-12-23T02:32:00.000Z",
-   "exclusive": false,
-   "capped": true,
-   "samples": [
-    {
-     "title": "[2차 공공기관 이전] 세종 27·대전 19·충북 16·충남 12곳… 174곳 중 충...",
-     "press": "ohmynews.com",
-     "publishedAt": "2026-12-23T02:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/047/0002540486?sid=101"
-    },
-    {
-     "title": "\"총력 투쟁\" 지방 이전 금융기관 극렬 반발...한은·예보·농협·새마을...",
-     "press": "fnnews.com",
-     "publishedAt": "2026-12-23T02:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/014/0005623637?sid=101"
-    },
-    {
-     "title": "한은 노조, 세종 이전 포함 반발…'정부와 전면전' 선포",
-     "press": "etnews.com",
-     "publishedAt": "2026-12-23T02:51:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/030/0003500119?sid=101"
-    }
-   ]
-  },
-  {
-   "keyword": "조희대 탄핵 규탄 총궐기",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 58,
-   "recent20": 6,
-   "press": 41,
-   "firstArticleAt": "2026-12-23T01:27:00.000Z",
+   "articles90": 72,
+   "recent20": 13,
+   "press": 48,
+   "firstArticleAt": "2026-12-23T01:34:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "서울시립대 학생총회 개의…曺탄핵소추 규탄 안건 논의",
-     "press": "yna.co.kr",
-     "publishedAt": "2026-12-23T02:48:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/001/0016516337?sid=102"
+     "title": "대학생 국회 행진에 野 ‘전원 경내대기’ 방침…“직접 접촉 안할 것”",
+     "press": "donga.com",
+     "publishedAt": "2026-12-23T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/020/0003771932?sid=100"
     },
     {
-     "title": "'與 텃밭' 전남대, 오늘 학생총회…'曺 탄핵' 규탄 결의할까",
-     "press": "newsworks.co.kr",
-     "publishedAt": "2026-12-23T02:46:00.000Z",
-     "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=907813"
+     "title": "김어준 \"대학생·총학 논리에 핵심 빠져\"…조희대 탄핵 사유 외면 지적",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-23T02:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014402098?sid=100"
     },
     {
-     "title": "'李대통령 영입' 박지현 \"曺 탄핵 철회해야…86들, 비판을 배신으로 몰...",
-     "press": "newspim.com",
-     "publishedAt": "2026-12-23T02:39:00.000Z",
-     "link": "https://www.newspim.com/news/view/20261223000649"
+     "title": "24개 대학·5000명 규모 예고…'조희대 탄핵 규탄' 대학생들 국회로",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-23T02:56:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006429894?sid=102"
     }
    ]
   },
   {
-   "keyword": "한화 페어차일드 영입",
+   "keyword": "2차 공공기관 지방이전 발표",
+   "sources": [
+    "signal.bz",
+    "nate"
+   ],
+   "articles90": 69,
+   "recent20": 67,
+   "press": 43,
+   "firstArticleAt": "2026-12-23T02:42:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "공공기관 174곳 내년부터 지방 간다... 한은→세종, 농협→전북, 수협→...",
+     "press": "ohmynews.com",
+     "publishedAt": "2026-12-23T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/047/0002540489?sid=101"
+    },
+    {
+     "title": "세종지역사회, 공공기관 27곳 이전 일제히 환영…\"행정수도 완성 기대\"",
+     "press": "daejonilbo.com",
+     "publishedAt": "2026-12-23T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/656/0000196363?sid=102"
+    },
+    {
+     "title": "위성곤 지사 “참담한 심정… 정부의 공공기관 이전계획안, 수용할 수 ...",
+     "press": "seoul.co.kr",
+     "publishedAt": "2026-12-23T03:01:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/081/0003711560?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "한화, 페어차일드 영입",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 30,
-   "recent20": 6,
-   "press": 30,
-   "firstArticleAt": "2026-12-23T01:26:00.000Z",
+   "articles90": 29,
+   "recent20": 4,
+   "press": 29,
+   "firstArticleAt": "2026-12-23T01:33:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
     {
+     "title": "한화, 페라자와 결별…'대만 WBC 대표' 페어차일드 영입",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-23T03:00:00.000Z",
+     "link": "https://m.sports.naver.com/kbaseball/article/018/0006429896"
+    },
+    {
      "title": "WBC '한국전 영웅'이 왕옌청과 한솥밥…페어차일드 한화行에 대만 들썩...",
      "press": "sportschosun.com",
      "publishedAt": "2026-12-23T02:48:00.000Z",
-     "link": "https://m.sports.naver.com/general/article/076/0004477586"
+     "link": "https://m.sports.naver.com/kbaseball/article/076/0004477586"
     },
     {
      "title": "'WBC 한국 상대 역전 투런' 스튜어트 페어차일드가 KBO리그에? 한화, 중...",
      "press": "segye.com",
      "publishedAt": "2026-12-23T02:47:00.000Z",
      "link": "https://m.sports.naver.com/kbaseball/article/022/0004185280"
-    },
-    {
-     "title": "[오피셜] 드디어 중견수 고민 해결? 한화, 'WBC 한국전 역전포' 페어차일...",
-     "press": "isplus.com",
-     "publishedAt": "2026-12-23T02:45:00.000Z",
-     "link": "https://m.sports.naver.com/kbaseball/article/241/0003548047"
     }
    ]
   },
   {
-   "keyword": "AI 사이버 위협 금융",
+   "keyword": "노태악 특검 소환",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 35,
+   "articles90": 24,
    "recent20": 1,
-   "press": 26,
-   "firstArticleAt": "2026-12-23T01:34:00.000Z",
+   "press": 22,
+   "firstArticleAt": "2026-12-23T02:06:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한은 \"AI 해킹 우려만으로도 자금 유출 위험…실물경제까지 충격\"",
-     "press": "news1.kr",
+     "title": "특검, '외유성 출장 의혹' 노태악 전 선관위원장 내일 피의자 소환",
+     "press": "newspim.com",
+     "publishedAt": "2026-12-23T02:43:00.000Z",
+     "link": "https://www.newspim.com/news/view/20261223000668"
+    },
+    {
+     "title": "특검, '외유성 출장 의혹' 노태악 前선관위원장 내일 첫 소환",
+     "press": "news.tvchosun.com",
      "publishedAt": "2026-12-23T02:42:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/421/0009361253?sid=101"
+     "link": "https://n.news.naver.com/mnews/article/448/0000659245?sid=102"
     },
     {
-     "title": "한은 \"AI 해킹, 금융시스템 신뢰 훼손·자금 이탈 우려\"",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-23T02:28:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318382"
-    },
-    {
-     "title": "AI 보안 우려만으로 금융불안 커질 수도···한은 \"시스템 차원 대응 강...",
-     "press": "womaneconomy.co.kr",
-     "publishedAt": "2026-12-23T02:26:00.000Z",
-     "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262669"
+     "title": "특검, 노태악 전 중앙선관위원장 내일 소환…외유성 출장 의혹 조사",
+     "press": "munhwa.com",
+     "publishedAt": "2026-12-23T02:39:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/021/0002842032?sid=102"
     }
    ]
   },
   {
-   "keyword": "트럼프 아이젠코트 회담",
+   "keyword": "국민의힘 필리버스터",
    "sources": [
     "signal.bz"
    ],
-   "articles90": 12,
+   "articles90": 20,
+   "recent20": 9,
+   "press": 17,
+   "firstArticleAt": "2026-12-23T01:54:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "야당은 원내 항전키로…\"모든 법 필리버스터, 탄핵 반대 유일 수단\"",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-23T02:59:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003169818?sid=100"
+    },
+    {
+     "title": "국힘, 본회의 안건 8건 모두 필리버스터…연말까지 여야 대치 지속",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-23T02:52:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001213565?sid=100"
+    },
+    {
+     "title": "野, 남은 8개 법안에 의원 전원 필리버스터…탄핵취소 결의안 제출(종합...",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-23T02:51:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009361277?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "문재인 뇌물 국민참여재판",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 18,
+   "recent20": 0,
+   "press": 17,
+   "firstArticleAt": "2026-12-23T02:07:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "文 측, 국민참여재판 배제 결정 수용…\"재판 지연 원치 않아\"",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-23T02:38:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005860225?sid=102"
+    },
+    {
+     "title": "문재인, '뇌물 혐의' 3월 첫 공판…국민참여재판 배제 즉시항고 포기",
+     "press": "newsis.com",
+     "publishedAt": "2026-12-23T02:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/003/0014402009?sid=102"
+    },
+    {
+     "title": "문재인 '뇌물 혐의' 일반재판 진행…국민참여재판 배제에 항고 않기로",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-23T02:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003169807?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "김민석 발언",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 32,
+   "recent20": 5,
+   "press": 14,
+   "firstArticleAt": "2026-12-23T01:39:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "김민석 \"北 이탈주민 삶 풀어가는 노력 보강돼야 할 부분 많아\"",
+     "press": "yna.co.kr",
+     "publishedAt": "2026-12-23T02:58:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/001/0016516356?sid=100"
+    },
+    {
+     "title": "김민석 “정제된 메시지 필요할 때…탄핵소추 ‘단일대오’ 유지”",
+     "press": "sedaily.com",
+     "publishedAt": "2026-12-23T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/011/0004695850?sid=100"
+    },
+    {
+     "title": "국회로 향하는 대학공동행동…김민석 \"우리와 만남은 이후에\"",
+     "press": "pressian.com",
+     "publishedAt": "2026-12-23T02:50:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/002/0002471751?sid=100"
+    }
+   ]
+  },
+  {
+   "keyword": "한은 금리 인상 시 서울 아파트값 하락",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 11,
    "recent20": 3,
    "press": 11,
-   "firstArticleAt": "2026-12-23T01:25:00.000Z",
+   "firstArticleAt": "2026-12-23T02:00:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "트럼프 \"이란에 당장 새 군사행동 계획 없다\"…아이젠코트와 첫 회담",
-     "press": "news.tf.co.kr",
+     "title": "\"금리 0.75%P 인상 시 서울 아파트값 2년 뒤 11.3% 하락\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-23T02:45:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000939062?sid=101"
+    },
+    {
+     "title": "한은 \"금리 0.75%p 인상 시 1년 뒤 서울 아파트값 10.2% 하락 효과\"",
+     "press": "econovill.com",
+     "publishedAt": "2026-12-23T02:44:00.000Z",
+     "link": "https://www.econovill.com/news/articleView.html?idxno=762021"
+    },
+    {
+     "title": "“기준금리 0.75%p 인상, 2년 뒤 서울 아파트값 11.3% 낮추는 효과”",
+     "press": "dailian.co.kr",
+     "publishedAt": "2026-12-23T02:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/119/0003169813?sid=101"
+    }
+   ]
+  },
+  {
+   "keyword": "정점식 원내대표 의원총회 참석",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 6,
+   "recent20": 1,
+   "press": 5,
+   "firstArticleAt": "2026-12-23T01:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“국회 개방하라” “정점식 이름대면 커피”…대학생에 손짓하는 국힘",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-23T02:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574641?sid=100"
+    },
+    {
+     "title": "의원총회 참석하는 정점식 원내대표",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-23T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004223195?sid=100"
+    },
+    {
+     "title": "[포토] 의원총회 참석한 정점식",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-23T01:58:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459861"
+    }
+   ]
+  },
+  {
+   "keyword": "31기 순자, 방화 협박에 취소",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 5,
+   "recent20": 2,
+   "press": 4,
+   "firstArticleAt": "2026-12-23T01:36:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "“인원 미달 아냐”…31기 순자, 방화 협박에 북클럽 행사 취소",
+     "press": "mk.co.kr",
+     "publishedAt": "2026-12-23T02:57:00.000Z",
+     "link": "https://m.entertain.naver.com/article/009/0005781702"
+    },
+    {
+     "title": "31기 순자, 북클럽 취소 둘러싼 억측에…“신변 위협이 있었다” [MK★이...",
+     "press": "mk.co.kr",
      "publishedAt": "2026-12-23T02:47:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/629/0000564668?sid=104"
+     "link": "https://m.entertain.naver.com/article/410/0001151051"
     },
     {
-     "title": "트럼프 “이란 당장 공격 계획 없다”…이스라엘 신임 총리와 첫 회동",
-     "press": "edaily.co.kr",
-     "publishedAt": "2026-12-23T02:37:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/018/0006429887?sid=104"
-    },
-    {
-     "title": "트럼프, 이 새총리와 첫 회담… “이란공습 당장은 없어”",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-23T02:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002842028?sid=104"
+     "title": "♥경수와 현커 ing인데…‘나솔’ 31기 순자, 신변 위협 당했다 “정식...",
+     "press": "newsen.com",
+     "publishedAt": "2026-12-23T02:26:00.000Z",
+     "link": "https://m.entertain.naver.com/article/609/0001199441"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1139,
+  "flagged": 1149,
   "matched": 471,
   "avgLeadMin": 637,
   "recent": [
