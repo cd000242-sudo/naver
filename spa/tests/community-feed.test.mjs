@@ -127,7 +127,7 @@ test('a dead login and a lost connection are shown as they are: no fallback stor
     await withFeed({ 'community-feed': () => { throw new Error('offline'); } }, async ({ browser, feed }) => {
         const result = await feed.loadCommunityFeed(VIEW);
         assert.deepEqual([result.ok, result.code], [false, 'NETWORK']);
-        assert.deepEqual(browser.actions(), ['community-feed']);
+        assert.deepEqual(browser.actions(), ['community-feed', 'community-feed'], 'a read is tried once more, and no further');
     });
     // 2026-11-24: a guest reads too (open boards). No login = ONE call without a token; a members-only (old) server
     // answers LOGIN_REQUIRED, which comes back as it is (no fallback storm either).

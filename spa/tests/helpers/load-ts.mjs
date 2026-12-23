@@ -8,6 +8,7 @@ import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
 export const FAKE_GAS_URL = 'https://gas.invalid/exec';
+export const FAKE_EDGE_URL = 'https://edge.invalid';
 const EXTENSIONS = ['', '.tsx', '.ts', '.mjs', '.js'];
 
 export function createLoader(hooks) {
@@ -26,7 +27,7 @@ export function createLoader(hooks) {
             if (id === 'react' && hooks) return hooks;
             if (id.endsWith('.css')) return {};
             if (id.endsWith('.svg')) return { default: id };
-            if (id.endsWith('/siteOps') || id === './siteOps') return { GAS_URL: FAKE_GAS_URL, recordPageView() {} };
+            if (id.endsWith('/siteOps') || id === './siteOps') return { GAS_URL: FAKE_GAS_URL, EDGE_URL: FAKE_EDGE_URL, recordPageView() {} };
             if (id.startsWith('.')) {
                 for (const extension of EXTENSIONS) {
                     const resolved = new URL(`${id}${extension}`, sourceUrl);

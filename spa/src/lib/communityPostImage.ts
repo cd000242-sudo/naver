@@ -6,11 +6,10 @@
  */
 import { COMMUNITY_ACTIONS } from './communityContract.mjs';
 import { toJpegDataUrl } from './communityImage.mjs';
-import { GAS_URL } from './siteOps';
+import { askPicture } from './communityTransport';
 
 export type PostImageResult = { ok: true; src: string } | { ok: false; message: string };
 
-const TIMEOUT_MS = 20000;
 const KEEP = 24;
 const ID = /^[A-Za-z0-9_-]{1,80}$/;
 const remembered = new Map<string, string>();
@@ -26,20 +25,10 @@ export async function fetchPostImage(postId: string, imageId: string): Promise<P
     const key = `${postId}:${imageId}`;
     const known = remembered.get(key);
     if (known) return { ok: true, src: known };
-    const controller = new AbortController();
-    const timer = window.setTimeout(() => controller.abort(), TIMEOUT_MS);
-    try {
-        const url = `${GAS_URL}?action=${COMMUNITY_ACTIONS.postImage}&postId=${encodeURIComponent(postId)}&imageId=${encodeURIComponent(imageId)}`;
-        const response = await fetch(url, { cache: 'no-store', signal: controller.signal });
-        const payload = JSON.parse(await response.text()) as Record<string, unknown>;
-        const src = payload.ok === true ? toJpegDataUrl(payload.mime, payload.data) : '';
-        if (!src) return failed();
-        remembered.set(key, src);
-        if (remembered.size > KEEP) remembered.delete(remembered.keys().next().value as string);
-        return { ok: true, src };
-    } catch {
-        return failed();
-    } finally {
-        window.clearTimeout(timer);
-    }
+    const { payload } = await askPicture(COMMUNITY_ACTIONS.postImage, postId, imageId);
+    const src = payload?.ok === true ? toJpegDataUrl(payload.mime, payload.data) : '';
+    if (!src) return failed();
+    remembered.set(key, src);
+    if (remembered.size > KEEP) remembered.delete(remembered.keys().next().value as string);
+    return { ok: true, src };
 }

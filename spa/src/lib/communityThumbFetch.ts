@@ -7,11 +7,10 @@
 import { COMMUNITY_ACTIONS } from './communityContract.mjs';
 import { toJpegDataUrl } from './communityImage.mjs';
 import { createLimiter, createLru } from './communityLimiter.mjs';
-import { GAS_URL } from './siteOps';
+import { askPicture } from './communityTransport';
 
 export type ThumbResult = { ok: true; src: string } | { ok: false };
 
-const TIMEOUT_MS = 20000;
 const PARALLEL = 4;
 const KEEP = 150;
 const ID = /^[A-Za-z0-9_-]{1,80}$/;
@@ -24,21 +23,11 @@ const keyOf = (postId: string, imageId: string): string => `${postId}:${imageId}
 
 /** What the server said for one picture, as an address an <img> may show. */
 async function request(postId: string, imageId: string): Promise<ThumbResult> {
-    const controller = new AbortController();
-    const timer = window.setTimeout(() => controller.abort(), TIMEOUT_MS);
-    try {
-        const url = `${GAS_URL}?action=${COMMUNITY_ACTIONS.postImage}&postId=${encodeURIComponent(postId)}&imageId=${encodeURIComponent(imageId)}`;
-        const response = await fetch(url, { cache: 'no-store', signal: controller.signal });
-        const payload = JSON.parse(await response.text()) as Record<string, unknown>;
-        const src = payload.ok === true ? toJpegDataUrl(payload.mime, payload.data) : '';
-        if (!src) return FAILED;
-        remembered.set(keyOf(postId, imageId), src);
-        return { ok: true, src };
-    } catch {
-        return FAILED;
-    } finally {
-        window.clearTimeout(timer);
-    }
+    const { payload } = await askPicture(COMMUNITY_ACTIONS.postImage, postId, imageId);
+    const src = payload?.ok === true ? toJpegDataUrl(payload.mime, payload.data) : '';
+    if (!src) return FAILED;
+    remembered.set(keyOf(postId, imageId), src);
+    return { ok: true, src };
 }
 
 /** The picture `imageId` of post `postId`. Never throws; a failure is not remembered, so the next look asks again. */

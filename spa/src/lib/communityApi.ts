@@ -6,47 +6,31 @@
 import { COMMUNITY_ACTIONS, COMMUNITY_CODES, NOTICE_BOARD } from './communityContract.mjs';
 import { NOTICE_WRITE_HINT } from './communityModel.mjs';
 import { normalizePlatform } from './communityPlatform.mjs';
-import { GAS_URL } from './siteOps';
+import { askRoutes, directRoutes, guestReadRoutes, memberReadRoutes, type Answer } from './communityTransport';
 import { isSessionFailure } from './siteAuthModel.mjs';
 import { clearCommunitySession, loadCommunitySession } from './communitySession';
-
-const TIMEOUT_MS = 20000;
 
 export type ApiFailure = { ok: false; code: string; message: string; [extra: string]: unknown };
 export type ApiResult<T = Record<string, unknown>> = ({ ok: true } & T) | ApiFailure;
 
 const failure = (code: string, message: string): ApiFailure => ({ ok: false, code, message });
 
-/** GAS answers a busy or over-quota moment with 200 + HTML; `.json()` on that would show "Unexpected token '<'". */
-export async function callCommunity<T = Record<string, unknown>>(action: string, body: Record<string, unknown> = {}): Promise<ApiResult<T>> {
-    const controller = new AbortController();
-    const timer = window.setTimeout(() => controller.abort(), TIMEOUT_MS);
-    try {
-        const response = await fetch(GAS_URL, {
-            method: 'POST',
-            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-            body: JSON.stringify({ ...body, action }),
-            cache: 'no-store',
-            signal: controller.signal,
-        });
-        const raw = await response.text();
-        let payload: Record<string, unknown>;
-        try {
-            payload = JSON.parse(raw) as Record<string, unknown>;
-        } catch {
-            return failure('BUSY', '서버가 잠시 붐빕니다. 몇 초 뒤 다시 시도해 주세요.');
-        }
-        // The old promo actions (post-visit) answer { success: true } instead of { ok: true }.
-        if (payload.ok === true || payload.success === true) return { ...payload, ok: true } as ApiResult<T>;
-        const code = String(payload.code || payload.error || 'UNKNOWN');
-        if (body.communityToken && isSessionFailure(code)) clearCommunitySession();
-        return { ...payload, ok: false, code, message: String(payload.message || payload.error || '처리하지 못했어요.') };
-    } catch (error) {
-        const aborted = error instanceof Error && error.name === 'AbortError';
-        return failure('NETWORK', aborted ? '서버 응답이 늦어요. 잠시 뒤 다시 시도해 주세요.' : '연결에 실패했어요. 인터넷을 확인해 주세요.');
-    } finally {
-        window.clearTimeout(timer);
+/** What the server said, as `{ ok, ... }`. `problem` = no usable answer came. */
+function toResult<T>(answer: Answer, body: Record<string, unknown>): ApiResult<T> {
+    if (!answer.payload) {
+        if (answer.problem === 'busy') return failure('BUSY', '서버가 잠시 붐빕니다. 몇 초 뒤 다시 시도해 주세요.');
+        return failure('NETWORK', answer.problem === 'slow' ? '서버 응답이 늦어요. 잠시 뒤 다시 시도해 주세요.' : '연결에 실패했어요. 인터넷을 확인해 주세요.');
     }
+    const { payload } = answer;
+    // The old promo actions (post-visit) answer { success: true } instead of { ok: true }.
+    if (payload.ok === true || payload.success === true) return { ...payload, ok: true } as ApiResult<T>;
+    const code = String(payload.code || payload.error || 'UNKNOWN');
+    if (body.communityToken && isSessionFailure(code)) clearCommunitySession();
+    return { ...payload, ok: false, code, message: String(payload.message || payload.error || '처리하지 못했어요.') };
+}
+
+export async function callCommunity<T = Record<string, unknown>>(action: string, body: Record<string, unknown> = {}): Promise<ApiResult<T>> {
+    return toResult<T>(await askRoutes(directRoutes({ ...body, action })), body);
 }
 
 /** A call that needs the login: no stored token means no request at all. */
@@ -59,9 +43,13 @@ export async function callWithToken<T = Record<string, unknown>>(action: string,
 /**
  * A read that a guest may make too (community-feed / -post / -avatars): with a login it is exactly callWithToken;
  * without one it goes without a token, and the server answers the guest boards only (or LOGIN_REQUIRED).
+ * A silent request is asked a second time (communityTransport), so this is for reads only.
  */
 export async function callReader<T = Record<string, unknown>>(action: string, body: Record<string, unknown> = {}): Promise<ApiResult<T>> {
-    return loadCommunitySession() ? callWithToken<T>(action, body) : callCommunity<T>(action, body);
+    const session = loadCommunitySession();
+    if (!session) return toResult<T>(await askRoutes(guestReadRoutes({ ...body, action })), body);
+    const mine = { ...body, communityToken: session.communityToken };
+    return toResult<T>(await askRoutes(memberReadRoutes({ ...mine, action })), mine);
 }
 
 /** Same request id twice = the server answers with the first post, so a double click cannot post twice. */
