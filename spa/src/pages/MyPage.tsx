@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import AccountLeave from '../components/account/AccountLeave';
 import MyPosts from '../components/account/MyPostsList';
 import PasswordSettings from '../components/account/PasswordSettings';
 import ProfileCard from '../components/account/ProfileCard';
@@ -64,13 +65,14 @@ function MyPage() {
                 </section>
                 <section className="lp-box me-card" aria-labelledby="me-settings-title">
                     <h2 id="me-settings-title">설정</h2>
-                    {detail && profile.role !== 'owner' ? <SocialLinks linked={detail.social} onChanged={() => { void load(); }} /> : null}
+                    {detail && profile.role !== 'owner' ? <SocialLinks linked={detail.social} hasPassword={profile.hasPassword} /> : null}
                     <h3>{profile.hasPassword ? '비밀번호 바꾸기' : '비밀번호'}</h3>
                     {profile.hasPassword ? <PasswordSettings /> : <NoPasswordNote userId={profile.userId} />}
                     <div className="me-logout">
                         <button type="button" className="lp-btn lp-btn-line lp-btn-full" disabled={leaving} onClick={() => { void logout(); }}>
                             {leaving ? '로그아웃하는 중…' : '로그아웃'}
                         </button>
+                        {detail && profile.role !== 'owner' ? <AccountLeave linked={detail.social} licensed={profile.role === 'licensed'} /> : null}
                     </div>
                 </section>
             </div>

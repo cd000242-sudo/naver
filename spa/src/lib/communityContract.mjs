@@ -12,6 +12,7 @@ export const COMMUNITY_ACTIONS = Object.freeze({
     socialJoin: 'community-social-join',
     socialLink: 'community-social-link',
     socialUnlink: 'community-social-unlink',
+    leave: 'community-leave',
     profile: 'community-profile',
     myPosts: 'community-my-posts',
     changePassword: 'community-change-password',

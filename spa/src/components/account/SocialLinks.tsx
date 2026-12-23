@@ -1,8 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { resetPasswordPath } from '../../lib/accountModel.mjs';
-import { unlinkSocial } from '../../lib/socialAuth';
-import { startSocial } from '../../lib/socialTrip';
+import { goFromMe } from '../../lib/socialTrip';
 import { socialChoices, socialProvider, type SocialId } from '../../lib/socialLogin.mjs';
 import { SocialMark } from '../auth/SocialButtons';
 
@@ -17,23 +16,19 @@ export function NoPasswordNote({ userId }: { userId: string }) {
     );
 }
 
-/** 내 정보 → 간편로그인: connect or take off Kakao / Naver / Google. */
-function SocialLinks({ linked, onChanged }: { linked: readonly SocialId[]; onChanged: () => void }) {
-    const [busy, setBusy] = useState<SocialId | ''>('');
+/**
+ * 내 정보 → 간편로그인: connect or take off Kakao / Naver / Google. Taking off goes to the company once more as well:
+ * only then can the server remove this site from the company's own list of connected services.
+ */
+function SocialLinks({ linked, hasPassword }: { linked: readonly SocialId[]; hasPassword: boolean }) {
     const [error, setError] = useState('');
     const offered = socialChoices(typeof navigator === 'undefined' ? '' : navigator.userAgent).map((provider) => provider.id);
     const rows = [...new Set<SocialId>([...linked, ...offered])];
     if (rows.length === 0) return null;
 
-    const connect = (id: SocialId) => {
-        setError(startSocial(id, 'link', '/me') ? '' : '이 브라우저에서는 연결할 수 없어요.');
-    };
-    const remove = async (id: SocialId) => {
-        setBusy(id);
-        setError('');
-        const result = await unlinkSocial(id);
-        setBusy('');
-        if (result.ok) onChanged(); else setError(result.message);
+    const press = (id: SocialId, on: boolean) => {
+        const onlyWayIn = on && linked.length === 1 && !hasPassword;
+        setError(onlyWayIn ? '이 계정은 간편로그인으로만 들어올 수 있어요. 비밀번호를 먼저 만들어 주세요.' : goFromMe(id, on ? 'unlink' : 'link'));
     };
 
     return (
@@ -46,8 +41,8 @@ function SocialLinks({ linked, onChanged }: { linked: readonly SocialId[]; onCha
                         <li key={id} className="so-row">
                             <span className={`so-dot so-${id}`}><SocialMark id={id} /></span>
                             <span>{socialProvider(id)?.name} {on ? <small>연결됨</small> : null}</span>
-                            <button type="button" className="lp-btn lp-btn-line lp-btn-sm" disabled={busy === id} aria-label={`${socialProvider(id)?.name} ${on ? '해제' : '연결'}`}
-                                onClick={() => { if (on) void remove(id); else connect(id); }}>{busy === id ? '해제하는 중…' : on ? '해제' : '연결'}</button>
+                            <button type="button" className="lp-btn lp-btn-line lp-btn-sm" aria-label={`${socialProvider(id)?.name} ${on ? '해제' : '연결'}`}
+                                onClick={() => press(id, on)}>{on ? '해제' : '연결'}</button>
                         </li>
                     );
                 })}

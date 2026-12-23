@@ -19,6 +19,7 @@ const KAKAO_HELP_URL = 'https://open.kakao.com/o/sPcaslwh';
 function LoginPage() {
     const [params] = useSearchParams();
     const next = safeNextPath(params.get('next') || '');
+    const left = params.get('left');   // right after 회원 탈퇴
     const navigate = useNavigate();
     const site = useSiteSession();
     const [userId, setUserId] = useState('');
@@ -40,8 +41,8 @@ function LoginPage() {
 
     // Already logged in (or just did): go where the person was heading. The recovery screens stay open.
     useEffect(() => {
-        if (site.community && view === 'login' && !trip) navigate(afterAuthPath(next), { replace: true });
-    }, [site.community, view, trip, next, navigate]);
+        if (site.community && view === 'login' && !trip && !left) navigate(afterAuthPath(next), { replace: true });
+    }, [site.community, view, trip, left, next, navigate]);
 
     const submit = async (event: FormEvent) => {
         event.preventDefault();
@@ -61,6 +62,14 @@ function LoginPage() {
     };
 
     if (trip) return <SocialReturn trip={trip} onDone={leaveTrip} />;
+    if (left && !site.community) {
+        return (
+            <AuthShell title="탈퇴가 끝났어요" sub="회원 정보를 지웠어요. 그동안 함께해 주셔서 고맙습니다.">
+                {left === 'license' ? <p className="lp-note">프로그램 이용권은 그대로 있어요. 쓰던 아이디로 프로그램을 계속 쓸 수 있어요.</p> : null}
+                <Link className="lp-btn lp-btn-dark lp-btn-full" to="/" replace>처음 화면으로</Link>
+            </AuthShell>
+        );
+    }
     if (view === 'phone') {
         return (
             <AuthShell title="본인인증" sub="휴대폰 번호를 등록해 두면 비밀번호를 혼자 바꿀 수 있어요.">

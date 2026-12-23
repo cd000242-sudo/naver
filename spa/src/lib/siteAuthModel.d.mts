@@ -5,6 +5,7 @@ export function safeNextPath(raw: unknown): string;
 export function loginPath(next?: unknown): string;
 export function signupPath(next?: unknown): string;
 export function afterAuthPath(next?: unknown): string;
+export function leftPath(licenseKept: boolean): string;
 
 export function validateLogin(input: { userId?: string; password?: string }): string;
 export function validateNickname(nickname: unknown): string;

@@ -4,15 +4,16 @@
  */
 import { callCommunity, callWithToken } from './communityApi';
 import { enterCommunity, type AuthOutcome } from './communityAuth';
-import { sendOutcome, type SendCodeOutcome } from './communityAccount';
+import { leaveSite, sendOutcome, type SendCodeOutcome } from './communityAccount';
 import { COMMUNITY_ACTIONS } from './communityContract.mjs';
 import { describePhoneFailure, normalizeCode, normalizePhone, validatePhone } from './phoneAuthModel.mjs';
-import { socialList, type SocialId, type SocialTrip } from './socialLogin.mjs';
+import type { SocialId, SocialTrip } from './socialLogin.mjs';
 
 export type SocialStep =
     | { kind: 'in' }
     | { kind: 'join'; provider: SocialId; ticket: string }
     | { kind: 'linked' }
+    | { kind: 'left'; licenseKept: boolean }
     | { kind: 'error'; message: string };
 
 /** The exchange may run once only (the code dies with it), however often the screen is drawn. */
@@ -21,7 +22,7 @@ const running = new WeakMap<object, Promise<SocialStep>>();
 export function finishTrip(done: Extract<SocialTrip, { ok: true }>): Promise<SocialStep> {
     const known = running.get(done);
     if (known) return known;
-    const work = done.intent === 'link' ? link(done) : login(done);
+    const work = done.intent === 'login' ? login(done) : done.intent === 'leave' ? leave(done) : connect(done);
     running.set(done, work);
     return work;
 }
@@ -34,9 +35,16 @@ async function login({ provider, code, state }: Extract<SocialTrip, { ok: true }
     return outcome.ok ? { kind: 'in' } : { kind: 'error', message: outcome.message };
 }
 
-async function link({ provider, code, state }: Extract<SocialTrip, { ok: true }>): Promise<SocialStep> {
-    const result = await callWithToken(COMMUNITY_ACTIONS.socialLink, { provider, code, state });
+/** Connect, or take off: both need the trip, because the server also tells the company. */
+async function connect({ intent, provider, code, state }: Extract<SocialTrip, { ok: true }>): Promise<SocialStep> {
+    const action = intent === 'unlink' ? COMMUNITY_ACTIONS.socialUnlink : COMMUNITY_ACTIONS.socialLink;
+    const result = await callWithToken(action, { provider, code, state });
     return result.ok ? { kind: 'linked' } : { kind: 'error', message: result.message };
+}
+
+async function leave({ provider, code, state }: Extract<SocialTrip, { ok: true }>): Promise<SocialStep> {
+    const result = await leaveSite({ provider, code, state });
+    return result.ok ? { kind: 'left', licenseKept: result.licenseKept } : { kind: 'error', message: result.message };
 }
 
 export async function sendSocialCode(ticket: string, phone: string): Promise<SendCodeOutcome> {
@@ -60,9 +68,4 @@ export async function joinSocial(input: { ticket: string; phone: string; code: s
 export async function linkTicket(ticket: string): Promise<string> {
     const result = await callWithToken(COMMUNITY_ACTIONS.socialLink, { ticket });
     return result.ok ? '' : result.message;
-}
-
-export async function unlinkSocial(provider: SocialId): Promise<{ ok: true; social: SocialId[] } | { ok: false; message: string }> {
-    const result = await callWithToken(COMMUNITY_ACTIONS.socialUnlink, { provider });
-    return result.ok ? { ok: true, social: socialList(result.social) } : { ok: false, message: result.message };
 }

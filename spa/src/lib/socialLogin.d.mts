@@ -2,10 +2,11 @@ export type SocialId = 'kakao' | 'naver' | 'google';
 export type SocialIds = Readonly<Record<SocialId, string>>;
 export type SocialProvider = Readonly<{ id: SocialId; name: string; label: string; authorize: string; extra: Readonly<Record<string, string>> }>;
 export type SocialReturn = { state: string; code: string; error: string };
-export type SocialPending = { state: string; provider: SocialId; intent: 'login' | 'link'; next: string; at: number };
+export type SocialIntent = 'login' | 'link' | 'unlink' | 'leave';
+export type SocialPending = { state: string; provider: SocialId; intent: SocialIntent; next: string; at: number };
 export type SocialTrip =
-    | { ok: true; provider: SocialId; intent: 'login' | 'link'; next: string; code: string; state: string }
-    | { ok: false; provider?: SocialId; intent?: 'login' | 'link'; next?: string; message: string };
+    | { ok: true; provider: SocialId; intent: SocialIntent; next: string; code: string; state: string }
+    | { ok: false; provider?: SocialId; intent?: SocialIntent; next?: string; message: string };
 
 export const SOCIAL_REDIRECT: string;
 export const SOCIAL_PENDING_MS: number;

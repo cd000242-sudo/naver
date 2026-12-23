@@ -131,6 +131,14 @@ export async function changeMyPassword(input: { currentPassword: string; newPass
     return { ok: false, code: result.code, message: described.message, license: described.license };
 }
 
+export type LeaveProof = { password: string } | { provider: SocialId; code: string; state: string };
+
+/** Leave the site for good. The proof is the password, or a fresh trip to the one connected company. */
+export async function leaveSite(proof: LeaveProof): Promise<{ ok: true; licenseKept: boolean } | Failure> {
+    const result = await callWithToken(COMMUNITY_ACTIONS.leave, proof);
+    return result.ok ? { ok: true, licenseKept: result.licenseKept === true } : { ok: false, code: result.code, message: result.message };
+}
+
 export type ResetSendOutcome = SendCodeOutcome;
 export type ResetConfirmOutcome = { ok: true } | (Failure & { kind: string; license: boolean; retryAfterSec: number });
 

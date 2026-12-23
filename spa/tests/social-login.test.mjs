@@ -8,6 +8,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { createElement } from 'react';
 import { createLoader, fakeBrowser, restoreBrowser } from './helpers/load-ts.mjs';
 import { SOCIAL_PENDING_MS, SOCIAL_PROVIDERS, SOCIAL_REDIRECT, judgeReturn, readReturn, socialAddress, socialChoices, socialList } from '../src/lib/socialLogin.mjs';
+import { leftPath } from '../src/lib/siteAuthModel.mjs';
 
 const require = createRequire(import.meta.url);
 const IDS = { kakao: 'k1', naver: 'n1', google: 'g1' };
@@ -81,6 +82,11 @@ test('coming back: the code leaves the address, the kept trip is used up, the ne
     }
 });
 
+test('a trip keeps its purpose, and an unknown purpose is only a login', () => {
+    for (const intent of ['login', 'link', 'unlink', 'leave']) assert.equal(judgeReturn(back(), pending({ intent }), NOW).intent, intent);
+    assert.equal(judgeReturn(back(), pending({ intent: 'delete-all' }), NOW).intent, 'login');
+});
+
 test('the list of connected logins is cleaned', () => {
     assert.deepEqual(socialList(['google', 'kakao', 'evil', '<b>']), ['kakao', 'google']);
     assert.deepEqual(socialList(undefined), []);
@@ -90,13 +96,13 @@ const session = (extra = {}) => ({
     userId: 'kakao_123456', role: 'community', nickname: '새친구', score: 0, activity: {}, grade: {}, linked: false,
     communityToken: 'ct', sessionExpiresAt: '2099-01-01T00:00:00.000Z', savedAt: '2026-12-23T00:00:00Z', ...extra,
 });
-function show(file, props, { community, exportName = 'default' } = {}) {
+function show(file, props, { community, exportName = 'default', at = '/' } = {}) {
     const browser = fakeBrowser();
     if (community) browser.store.set('leaderspro.community.session.v1', JSON.stringify(community));
     try {
         const Component = createLoader()(file)[exportName];
         const { MemoryRouter } = require('react-router-dom');
-        return renderToStaticMarkup(createElement(MemoryRouter, null, createElement(Component, props)));
+        return renderToStaticMarkup(createElement(MemoryRouter, { initialEntries: [at] }, createElement(Component, props)));
     } finally {
         restoreBrowser();
     }
@@ -123,8 +129,22 @@ test('a member without a password is led to making one before a code can be regi
 });
 
 test('내 정보: connected logins can be taken off, and nothing is drawn while no company is on', () => {
-    const html = show('../../src/components/account/SocialLinks.tsx', { linked: ['kakao'], onChanged() {} });
+    const html = show('../../src/components/account/SocialLinks.tsx', { linked: ['kakao'], hasPassword: true });
     assert.match(html, /카카오[^<]*<small>연결됨/);
     assert.match(html, /aria-label="카카오 해제"/);
-    assert.equal(show('../../src/components/account/SocialLinks.tsx', { linked: [], onChanged() {} }), '');
+    assert.equal(show('../../src/components/account/SocialLinks.tsx', { linked: [], hasPassword: true }), '');
+});
+
+test('회원 탈퇴 is closed at first, and the login screen says goodbye only to somebody who is logged out', () => {
+    const closed = show('../../src/components/account/AccountLeave.tsx', { linked: ['kakao'], licensed: false });
+    assert.match(closed, /회원 탈퇴/);
+    assert.doesNotMatch(closed, /<form/);
+    assert.equal(leftPath(true), '/login?left=license');
+    assert.equal(leftPath(false), '/login?left=done');
+    const at = (path, options) => show('../../src/pages/LoginPage.tsx', {}, { ...options, at: path });
+    assert.match(at('/login?left=done'), /탈퇴가 끝났어요/);
+    assert.doesNotMatch(at('/login?left=done'), /이용권은 그대로/);
+    assert.match(at('/login?left=license'), /이용권은 그대로/);
+    assert.doesNotMatch(at('/login?left=done', { community: session() }), /탈퇴가 끝났어요/);
+    assert.doesNotMatch(at('/login'), /탈퇴가 끝났어요/);
 });

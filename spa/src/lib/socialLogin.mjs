@@ -23,6 +23,9 @@ export const SOCIAL_PROVIDERS = Object.freeze([
 export const socialProvider = (id) => SOCIAL_PROVIDERS.find((provider) => provider.id === id) ?? null;
 export const socialName = (id) => socialProvider(id)?.name ?? '간편로그인';
 
+/** Why the person leaves for the company: log in, connect, take off, or leave the site for good. */
+const SOCIAL_INTENTS = ['login', 'link', 'unlink', 'leave'];
+
 /** Google refuses to open inside another app's own browser window, so its button would only lead to an error there. */
 const IN_APP_BROWSER = /KAKAOTALK|NAVER\(inapp|DaumApps|Instagram|FBAN|FBAV|FB_IAB|\bLine\/|; wv\)/i;
 
@@ -55,7 +58,7 @@ export function judgeReturn(back, pending, nowMs) {
     if (!known || !(age >= 0 && age <= SOCIAL_PENDING_MS)) {
         return { ok: false, message: '시간이 지났거나 다른 창에서 시작한 로그인이에요. 단추를 다시 눌러 주세요.' };
     }
-    const trip = { provider: pending.provider, intent: pending.intent === 'link' ? 'link' : 'login', next: typeof pending.next === 'string' ? pending.next : '' };
+    const trip = { provider: pending.provider, intent: SOCIAL_INTENTS.includes(pending.intent) ? pending.intent : 'login', next: typeof pending.next === 'string' ? pending.next : '' };
     if (!back.code) {
         const cancelled = /denied|cancel/i.test(back.error);
         return { ok: false, ...trip, message: cancelled ? `${socialName(pending.provider)} 로그인을 취소했어요.` : `${socialName(pending.provider)}에서 로그인하지 못했어요. 다시 눌러 주세요.` };

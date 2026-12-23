@@ -1,10 +1,10 @@
 import { useCallback, useEffect, useState, type FormEvent } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
-import { loginCommunity } from '../../lib/communityAuth';
+import { loginCommunity, signOutAll } from '../../lib/communityAuth';
 import { validateAuthCode, validatePhone } from '../../lib/phoneAuthModel.mjs';
-import { afterAuthPath, validateLogin } from '../../lib/siteAuthModel.mjs';
+import { afterAuthPath, leftPath, validateLogin } from '../../lib/siteAuthModel.mjs';
 import { finishTrip, joinSocial, linkTicket, sendSocialCode, type SocialStep } from '../../lib/socialAuth';
-import { socialName, type SocialId, type SocialTrip } from '../../lib/socialLogin.mjs';
+import { socialName, type SocialId, type SocialIntent, type SocialTrip } from '../../lib/socialLogin.mjs';
 import { useCodeSender } from '../../lib/useCodeSender';
 import AuthField from './AuthField';
 import AuthShell from './AuthShell';
@@ -87,12 +87,14 @@ function SocialBuyerLogin({ provider, ticket, onIn, onRestart }: JoinProps) {
     );
 }
 
+const FAILED: Partial<Record<SocialIntent, string>> = { link: '연결하지 못했어요', unlink: '해제하지 못했어요', leave: '탈퇴하지 못했어요' };
+
 /** /login right after a company sent the person back. `onDone` gives the ordinary login screen back, with a reason. */
 function SocialReturn({ trip, onDone }: { trip: SocialTrip; onDone: (message: string) => void }) {
     const navigate = useNavigate();
     const [step, setStep] = useState<SocialStep | null>(null);
-    // Connecting from 내 정보 happens while logged in: the login screen would move on at once, so the reason stays here.
-    const linking = trip.intent === 'link';
+    // A trip from 내 정보 happens while logged in: the login screen would move on at once, so the reason stays here.
+    const failedTitle = FAILED[trip.intent ?? 'login'];
     const failure = !trip.ok ? trip.message : step?.kind === 'error' ? step.message : '';
 
     useEffect(() => {
@@ -109,13 +111,18 @@ function SocialReturn({ trip, onDone }: { trip: SocialTrip; onDone: (message: st
 
     useEffect(() => {
         if (step?.kind === 'in' || step?.kind === 'linked') enter();
-        if (failure && !linking) onDone(failure);
-    }, [step, failure, linking, enter, onDone]);
+        if (step?.kind === 'left') {
+            void signOutAll();   // forgets the login in this browser at once
+            navigate(leftPath(step.licenseKept), { replace: true });
+            onDone('');
+        }
+        if (failure && !failedTitle) onDone(failure);
+    }, [step, failure, failedTitle, enter, navigate, onDone]);
 
     if (step?.kind === 'join') return <SocialJoin provider={step.provider} ticket={step.ticket} onIn={enter} onRestart={onDone} />;
-    if (failure && linking) {
+    if (failure && failedTitle) {
         return (
-            <AuthShell title="연결하지 못했어요">
+            <AuthShell title={failedTitle}>
                 <p className="lp-error" role="alert">{failure}</p>
                 <Link className="lp-btn lp-btn-dark lp-btn-full" to="/me" replace onClick={() => onDone('')}>내 정보로 돌아가기</Link>
             </AuthShell>

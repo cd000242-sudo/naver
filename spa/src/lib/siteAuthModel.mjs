@@ -44,6 +44,9 @@ function withNext(base, next) {
 export const loginPath = (next) => withNext(LOGIN_PATH, next);
 export const signupPath = (next) => withNext(SIGNUP_PATH, next);
 
+/** The screen after 회원 탈퇴. */
+export const leftPath = (licenseKept) => `${LOGIN_PATH}?left=${licenseKept ? 'license' : 'done'}`;
+
 /** Where to go once logged in. */
 export const afterAuthPath = (next) => safeNextPath(next) || DEFAULT_AFTER_AUTH;
 
