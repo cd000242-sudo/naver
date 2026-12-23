@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-23T03:12:33.815Z",
+ "builtAt": "2026-12-23T03:22:36.873Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -15,30 +15,30 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 65,
+   "articles90": 64,
    "recent20": 7,
-   "press": 45,
-   "firstArticleAt": "2026-12-23T01:44:00.000Z",
+   "press": 43,
+   "firstArticleAt": "2026-12-23T01:55:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "과잠 대학생·넥타이 시민… “삼권분립 수호” 국회까지 행진",
-     "press": "munhwa.com",
-     "publishedAt": "2026-12-23T03:09:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/021/0002842114?sid=102"
+     "title": "안철수 \"국회 완전 개방해 탄핵 규탄 대학생들 맞이해야\"",
+     "press": "yonhapnewstv.co.kr",
+     "publishedAt": "2026-12-23T03:20:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/422/0000939074?sid=100"
     },
     {
-     "title": "서울대·서강대도 탄핵규탄 결의‥오늘 총궐기대회",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-23T03:05:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543956?sid=102"
+     "title": "曺탄핵 역풍에 최고위 내홍까지…친청계 \"다음은 정청래, 그다음은 한민...",
+     "press": "polinews.co.kr",
+     "publishedAt": "2026-12-23T03:16:00.000Z",
+     "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751508"
     },
     {
-     "title": "대학생 국회 행진에 野 ‘전원 경내대기’ 방침…“직접 접촉 안할 것”",
-     "press": "donga.com",
-     "publishedAt": "2026-12-23T03:01:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/020/0003771932?sid=100"
+     "title": "김어준 \"탄핵 규탄 대학생·총학 논리, 핵심 빠져 있다\"",
+     "press": "hankyung.com",
+     "publishedAt": "2026-12-23T03:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/015/0005368912?sid=102"
     }
    ]
   },
@@ -48,7 +48,7 @@
     "signal.bz"
    ],
    "articles90": 26,
-   "recent20": 2,
+   "recent20": 0,
    "press": 24,
    "firstArticleAt": "2026-12-23T02:06:00.000Z",
    "exclusive": false,
@@ -79,13 +79,19 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 24,
+   "articles90": 25,
    "recent20": 4,
-   "press": 20,
+   "press": 21,
    "firstArticleAt": "2026-12-23T01:54:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "국민의힘, 방침 바꿔 남은 본회의 8개 법안도 필리버스터… 조희대 탄핵...",
+     "press": "lawissue.co.kr",
+     "publishedAt": "2026-12-23T03:20:00.000Z",
+     "link": "https://www.lawissue.co.kr/view.php?ud=202612231211482190b3279dfb36_12"
+    },
     {
      "title": "국힘, 본회의 상정 일몰법안 8건 필리버스터 방침… 曺 탄핵소추 취소 ...",
      "press": "newscj.com",
@@ -97,12 +103,6 @@
      "press": "daejonilbo.com",
      "publishedAt": "2026-12-23T03:04:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/656/0000196364?sid=100"
-    },
-    {
-     "title": "국민의힘 \"소속 의원 전원이 본회의 전체 법안 필리버스터\"",
-     "press": "ytn.co.kr",
-     "publishedAt": "2026-12-23T03:04:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/052/0002450845?sid=100"
     }
    ]
   },
@@ -111,30 +111,62 @@
    "sources": [
     "signal.bz"
    ],
-   "articles90": 18,
-   "recent20": 0,
+   "articles90": 19,
+   "recent20": 2,
    "press": 17,
    "firstArticleAt": "2026-12-23T02:07:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
+     "title": "문재인 측, 국민참여재판 배제결정 수용…\"재판지연 원치 않아\"",
+     "press": "mbn.mk.co.kr",
+     "publishedAt": "2026-12-23T03:16:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/057/0001983895?sid=100"
+    },
+    {
+     "title": "문재인, 3월 첫 공판..국민참여재판 배제 항고 포기",
+     "press": "edaily.co.kr",
+     "publishedAt": "2026-12-23T03:12:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/018/0006429918?sid=100"
+    },
+    {
      "title": "文 측, 국민참여재판 배제 결정 수용…\"재판 지연 원치 않아\"",
      "press": "view.asiae.co.kr",
      "publishedAt": "2026-12-23T02:38:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/277/0005860225?sid=102"
+    }
+   ]
+  },
+  {
+   "keyword": "LG전자 히트펌프 유럽 생산",
+   "sources": [
+    "nate"
+   ],
+   "articles90": 15,
+   "recent20": 2,
+   "press": 15,
+   "firstArticleAt": "2026-12-23T01:56:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "LG전자 폴란드 공장에 히트펌프 생산라인 신설, 본고장 유럽서 거점 마...",
+     "press": "huffingtonpost.kr",
+     "publishedAt": "2026-12-23T03:20:00.000Z",
+     "link": "https://www.huffingtonpost.kr/article/263180"
     },
     {
-     "title": "문재인, '뇌물 혐의' 3월 첫 공판…국민참여재판 배제 즉시항고 포기",
-     "press": "newsis.com",
-     "publishedAt": "2026-12-23T02:36:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/003/0014402009?sid=102"
+     "title": "LG전자, 히트펌프 본고장 유럽서 내년부터 생산라인 가동",
+     "press": "e2news.com",
+     "publishedAt": "2026-12-23T03:12:00.000Z",
+     "link": "http://www.e2news.com/news/articleView.html?idxno=337410"
     },
     {
-     "title": "문재인 '뇌물 혐의' 일반재판 진행…국민참여재판 배제에 항고 않기로",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-23T02:35:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003169807?sid=102"
+     "title": "LG전자, 유럽 HVAC 시장 공략 속도…폴란드 히트펌프 공장 내달 가동",
+     "press": "weekly.hankooki.com",
+     "publishedAt": "2026-12-23T03:02:00.000Z",
+     "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7200265"
     }
    ]
   },
@@ -143,10 +175,10 @@
    "sources": [
     "nate"
    ],
-   "articles90": 27,
-   "recent20": 2,
-   "press": 14,
-   "firstArticleAt": "2026-12-23T01:46:00.000Z",
+   "articles90": 25,
+   "recent20": 1,
+   "press": 12,
+   "firstArticleAt": "2026-12-23T01:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
@@ -163,49 +195,49 @@
      "link": "https://n.news.naver.com/mnews/article/001/0016516356?sid=100"
     },
     {
-     "title": "국회로 향하는 대학공동행동…김민석 \"우리와 만남은 이후에\"",
-     "press": "pressian.com",
+     "title": "김민석 “정제된 메시지 필요할 때…탄핵소추 ‘단일대오’ 유지”",
+     "press": "sedaily.com",
      "publishedAt": "2026-12-23T02:50:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/002/0002471751?sid=100"
+     "link": "https://n.news.naver.com/mnews/article/011/0004695850?sid=100"
     }
    ]
   },
   {
-   "keyword": "한은 금리 인상 시 서울 아파트값 하락",
+   "keyword": "정점식 원내대표 의원총회 참석",
    "sources": [
     "nate"
    ],
-   "articles90": 12,
-   "recent20": 1,
-   "press": 12,
-   "firstArticleAt": "2026-12-23T02:00:00.000Z",
+   "articles90": 3,
+   "recent20": 0,
+   "press": 3,
+   "firstArticleAt": "2026-12-23T01:58:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "한은 \"기준금리 0.75%p 인상 시 2년 뒤 서울 아파트값 11.3% 하락\"",
-     "press": "youthdaily.co.kr",
-     "publishedAt": "2026-12-23T03:04:00.000Z",
-     "link": "https://www.youthdaily.co.kr/news/article.html?no=231567"
+     "title": "“국회 개방하라” “정점식 이름대면 커피”…대학생에 손짓하는 국힘",
+     "press": "joongang.co.kr",
+     "publishedAt": "2026-12-23T02:43:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/025/0003574641?sid=100"
     },
     {
-     "title": "\"금리 0.75%P 인상 시 서울 아파트값 2년 뒤 11.3% 하락\"",
-     "press": "yonhapnewstv.co.kr",
-     "publishedAt": "2026-12-23T02:45:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/422/0000939062?sid=101"
+     "title": "의원총회 참석하는 정점식 원내대표",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-23T02:03:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004223195?sid=100"
     },
     {
-     "title": "한은 \"금리 0.75%p 인상 시 1년 뒤 서울 아파트값 10.2% 하락 효과\"",
-     "press": "econovill.com",
-     "publishedAt": "2026-12-23T02:44:00.000Z",
-     "link": "https://www.econovill.com/news/articleView.html?idxno=762021"
+     "title": "[포토] 의원총회 참석한 정점식",
+     "press": "newscj.com",
+     "publishedAt": "2026-12-23T01:58:00.000Z",
+     "link": "https://www.newscj.com/news/articleView.html?idxno=3459861"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1145,
+  "flagged": 1144,
   "matched": 472,
   "avgLeadMin": 626,
   "recent": [
