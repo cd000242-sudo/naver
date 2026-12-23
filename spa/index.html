@@ -83,6 +83,8 @@
         // 구매 관련 페이지(제품 소개 · 상세 · 가격 · 결제 · 주문조회 · 다운로드)도 광고 없음(사장님 2026-10-07).
         //   첫 진입 기준이다 — 다른 페이지에서 넘어오면 이미 로드된 자동 광고가 남을 수 있어, 애드센스 관리 화면의 '페이지 제외'도 함께 건다.
         if (/^\/(products|detail|leword-detail|orbit|pricing|bank-order|lookup|download)\/?$/.test(window.location.pathname)) return;
+        // 첫 화면: 자동 광고가 제목을 화면 아래로 483px 밀고 소개 문장 안에 광고 링크를 넣었다(2026-12-23 실측).
+        if (/^\/(index\.html)?$/.test(window.location.pathname)) return;
         var loadAds = function () {
           var s = document.createElement('script');
           s.async = true;

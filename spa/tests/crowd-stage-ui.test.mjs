@@ -1,6 +1,7 @@
-// The first screen of the home page, rendered from the real component.
+// The first screen of the home page, rendered from the real component, and the rule that keeps automatic ads off it.
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { createLoader, fakeBrowser, restoreBrowser } from './helpers/load-ts.mjs';
@@ -32,4 +33,13 @@ test('home stage: the paper prints the measured figures, their date and what one
     assert.match(seen, /2026\. 12\. 22\. 검토본/);
     assert.match(seen, /&lt;b&gt;황인수/, 'server words are drawn as words');
     assert.ok(!/다음 글감/.test(seen), 'one keyword has no next');
+});
+
+test('automatic ads: never on the home page, still on the pages that carried them', () => {
+    const page = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+    const start = page.indexOf("window.addEventListener('load', function () {");
+    const rules = [...page.slice(start, page.indexOf('var loadAds', start)).matchAll(/if \((\/.+?\/)\.test\(window\.location\.pathname\)\) return;/g)].map((m) => new RegExp(m[1].slice(1, -1)));
+    const blocked = (path) => rules.some((rule) => rule.test(path));
+    for (const path of ['/', '/index.html', '/pricing', '/leword']) assert.equal(blocked(path), true, path);
+    for (const path of ['/briefing', '/community', '/keyword/abc', '/reviews']) assert.equal(blocked(path), false, path);
 });
