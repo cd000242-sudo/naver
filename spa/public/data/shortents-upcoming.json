@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "builtAt": "2026-12-23T01:32:00.573Z",
+ "builtAt": "2026-12-23T01:42:03.821Z",
  "source": "realtime-keywords-news-sample",
  "rule": {
   "windowMin": 90,
@@ -8,117 +8,122 @@
   "minArticles": 3,
   "minPress": 2
  },
- "measured": 15,
+ "measured": 10,
  "candidates": [
   {
    "keyword": "서천서 3.6 지진",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 36,
+   "articles90": 34,
+   "recent20": 5,
+   "press": 30,
+   "firstArticleAt": "2026-12-23T00:16:00.000Z",
+   "exclusive": false,
+   "capped": false,
+   "samples": [
+    {
+     "title": "서천 규모 3.6 지진에 밤사이 긴급 점검…“집 흔들려” 온라인 반응도",
+     "press": "segyebiz.com",
+     "publishedAt": "2026-12-23T01:34:00.000Z",
+     "link": "http://www.segyebiz.com/newsView/20261223505922?OutUrl=naver"
+    },
+    {
+     "title": "새벽까지 6차례 여진…서천군 \"지진 인명·재산피해 등 없어\"",
+     "press": "nocutnews.co.kr",
+     "publishedAt": "2026-12-23T01:32:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/079/0004223141?sid=102"
+    },
+    {
+     "title": "서천군, 규모 3.6 지진에 밤샘 대응 인명피해 없어",
+     "press": "ggilbo.com",
+     "publishedAt": "2026-12-23T01:32:00.000Z",
+     "link": "https://www.ggilbo.com/news/articleView.html?idxno=1201274"
+    }
+   ]
+  },
+  {
+   "keyword": "조희대 탄핵 규탄 시국대회",
+   "sources": [
+    "signal.bz"
+   ],
+   "articles90": 21,
    "recent20": 7,
-   "press": 31,
-   "firstArticleAt": "2026-12-23T00:04:00.000Z",
+   "press": 20,
+   "firstArticleAt": "2026-12-23T00:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "충남 서천 3.6 규모 지진...올해 최대 규모",
-     "press": "newspost.kr",
-     "publishedAt": "2026-12-23T01:28:00.000Z",
-     "link": "https://www.newspost.kr/news/articleView.html?idxno=228770"
+     "title": "대학생들 '대법원장 탄핵 규탄' 총궐기…신촌서 국회까지 행진",
+     "press": "breaknews.com",
+     "publishedAt": "2026-12-23T01:40:00.000Z",
+     "link": "http://www.breaknews.com/1263084"
     },
     {
-     "title": "충남 서천 밤중 규모 3.6 지진…'그릇·창문 깨질 정도' 흔들림",
-     "press": "gokorea.kr",
-     "publishedAt": "2026-12-23T01:28:00.000Z",
-     "link": "https://www.gokorea.kr/news/articleView.html?idxno=890222"
+     "title": "대학가 조희대 탄핵소추 규탄 확산...24개 대학 오늘 신촌서 공동집회",
+     "press": "m-economynews.com",
+     "publishedAt": "2026-12-23T01:38:00.000Z",
+     "link": "https://www.m-economynews.com/news/article.html?no=74737"
     },
     {
-     "title": "서천서 규모 3.6 지진…충남·전북 등 '유감신고 52건'",
-     "press": "bzeronews.com",
-     "publishedAt": "2026-12-23T01:22:00.000Z",
-     "link": "https://www.bzeronews.com/news/articleView.html?idxno=827125"
+     "title": "경찰, ‘曺 탄핵소추 규탄’ 대학생 행진에 9개 기동대 투입",
+     "press": "biz.chosun.com",
+     "publishedAt": "2026-12-23T01:36:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/366/0001213529?sid=102"
     }
    ]
   },
   {
-   "keyword": "영화",
+   "keyword": "트럼프 아이젠코트 회담",
    "sources": [
-    "signal.bz",
-    "google"
+    "signal.bz"
    ],
-   "articles90": 16,
-   "recent20": 10,
-   "press": 15,
-   "firstArticleAt": "2026-12-23T01:04:00.000Z",
-   "exclusive": true,
-   "capped": true,
-   "samples": [
-    {
-     "title": "김민호 “<신병>을 사랑해 준 분들께 선물 같은 영화” <신병 더 무비: ...",
-     "press": "movist.com",
-     "publishedAt": "2026-12-23T01:26:00.000Z",
-     "link": "http://www.movist.com/movist3d/view.asp?type=13&id=atc000000013167"
-    },
-    {
-     "title": "1694만 명 봤는데…크리스마스 당일 안방극장 찾아오는 '한국 영화'",
-     "press": "wikitree.co.kr",
-     "publishedAt": "2026-12-23T01:26:00.000Z",
-     "link": "https://www.wikitree.co.kr/articles/1185590"
-    },
-    {
-     "title": "영화 해리포터, 1-5편 쿠팡플레이 인기작 탑20 동시 진입",
-     "press": "bntnews.co.kr",
-     "publishedAt": "2026-12-23T01:24:00.000Z",
-     "link": "https://www.bntnews.co.kr/article/view/bnt202612230158"
-    }
-   ]
-  },
-  {
-   "keyword": "코스피 상승 시작",
-   "sources": [
-    "nate"
-   ],
-   "articles90": 20,
-   "recent20": 0,
-   "press": 15,
-   "firstArticleAt": "2026-12-23T00:05:00.000Z",
+   "articles90": 22,
+   "recent20": 2,
+   "press": 20,
+   "firstArticleAt": "2026-12-23T00:13:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "14거래일 만에 돌아온 외국인…코스피 2%대 상승세 [시황]",
-     "press": "dailian.co.kr",
-     "publishedAt": "2026-12-23T01:11:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/119/0003169699?sid=101"
+     "title": "아이젠코트 처음 만난 트럼프 “이란, 항복 안하면 결정 내릴 것”",
+     "press": "biz.heraldcorp.com",
+     "publishedAt": "2026-12-23T01:29:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/016/0002740745?sid=104"
     },
     {
-     "title": "외국인 순매수 코스피 상승…희토류 우려에 관련주 급등",
-     "press": "koreareport.co.kr",
-     "publishedAt": "2026-12-23T00:42:00.000Z",
-     "link": "https://www.koreareport.co.kr/news/articleView.html?idxno=56329"
+     "title": "트럼프-아이젠코트 마러라고서 첫 정상회담…\"대이란 조치, 당장은 없어...",
+     "press": "view.asiae.co.kr",
+     "publishedAt": "2026-12-23T01:25:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/277/0005860104?sid=104"
     },
     {
-     "title": "코스피, 반도체주 반등에 2%대 급등…외인도 '사자'",
-     "press": "straightnews.co.kr",
-     "publishedAt": "2026-12-23T00:38:00.000Z",
-     "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=318371"
+     "title": "트럼프, 이스라엘 새 정부 반대 시위 '진정될 것'",
+     "press": "gukjenews.com",
+     "publishedAt": "2026-12-23T01:20:00.000Z",
+     "link": "https://www.gukjenews.com/news/articleView.html?idxno=3790668"
     }
    ]
   },
   {
    "keyword": "장동혁 대표 대법원장",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 18,
+   "articles90": 19,
    "recent20": 1,
-   "press": 11,
+   "press": 12,
    "firstArticleAt": "2026-12-23T00:14:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "장동혁 ‘마이웨이’에 갈라진 국힘…이러고도 제1야당?",
+     "press": "ekn.kr",
+     "publishedAt": "2026-12-23T01:36:00.000Z",
+     "link": "https://www.ekn.kr/web/view.php?key=20261223027567186"
+    },
     {
      "title": "이재오 \"'장동혁, 마음 비우라'했더니 듣는 둥 마는 둥, '내 갈 길 가겠...",
      "press": "nocutnews.co.kr",
@@ -130,12 +135,6 @@
      "press": "news.kbs.co.kr",
      "publishedAt": "2026-12-23T01:08:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/056/0012318772?sid=100"
-    },
-    {
-     "title": "[포토] 장동혁 대표, 대법원장 탄핵 규탄 피켓시위",
-     "press": "newscj.com",
-     "publishedAt": "2026-12-23T01:04:00.000Z",
-     "link": "https://www.newscj.com/news/articleView.html?idxno=3459826"
     }
    ]
   },
@@ -145,13 +144,19 @@
     "signal.bz",
     "nate"
    ],
-   "articles90": 10,
-   "recent20": 0,
-   "press": 9,
-   "firstArticleAt": "2026-12-23T00:10:00.000Z",
+   "articles90": 8,
+   "recent20": 1,
+   "press": 7,
+   "firstArticleAt": "2026-12-23T00:16:00.000Z",
    "exclusive": true,
    "capped": false,
    "samples": [
+    {
+     "title": "허성태, '미스터 바코드' 합류... 김무열·이선빈과 호흡",
+     "press": "newsinside.kr",
+     "publishedAt": "2026-12-23T01:32:00.000Z",
+     "link": "https://www.newsinside.kr/news/articleView.html?idxno=5077723"
+    },
     {
      "title": "김무열, 사이다 히어로 계보 잇는다…SBS ‘미스터 바코드’ 주인공 캐...",
      "press": "swtvnews.com",
@@ -163,59 +168,60 @@
      "press": "tenasia.co.kr",
      "publishedAt": "2026-12-23T00:30:00.000Z",
      "link": "https://m.entertain.naver.com/article/312/0000790137"
-    },
-    {
-     "title": "‘미스터 바코드’ 장률, 강렬한 빌런으로 컴백…사랑이파 보스 김사랑...",
-     "press": "sportsseoul.com",
-     "publishedAt": "2026-12-23T00:28:00.000Z",
-     "link": "https://m.entertain.naver.com/article/468/0001289454"
     }
    ]
   },
   {
-   "keyword": "환승연애5 1월 27일 공개",
+   "keyword": "라치오 슈퍼컵 우승",
    "sources": [
-    "nate"
+    "signal.bz"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 0,
-   "press": 6,
-   "firstArticleAt": "2026-12-23T00:18:00.000Z",
-   "exclusive": true,
+   "press": 7,
+   "firstArticleAt": "2026-12-23T00:34:00.000Z",
+   "exclusive": false,
    "capped": false,
    "samples": [
     {
-     "title": "재결합→결혼 커플만 두 쌍…‘환승연애5’, 1월 27일 돌아온다",
-     "press": "heraldmuse.com",
-     "publishedAt": "2026-12-23T00:49:00.000Z",
-     "link": "https://m.entertain.naver.com/article/112/0003816303"
+     "title": "유벤투스 이어 인터 밀란도 라치오의 '복수혈전 희생양' 됐다",
+     "press": "isplus.com",
+     "publishedAt": "2026-12-23T01:10:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/241/0003548037"
     },
     {
-     "title": "\"이딴 거\"의 귀환…'환승연애5', 1월 27일 공개",
-     "press": "news.tf.co.kr",
-     "publishedAt": "2026-12-23T00:36:00.000Z",
-     "link": "https://m.entertain.naver.com/article/629/0000564532"
+     "title": "라치오, 인터밀란 꺾고 7년 만에 이탈리아 슈퍼컵 정상…통산 6번째 우...",
+     "press": "stoo.com",
+     "publishedAt": "2026-12-23T00:58:00.000Z",
+     "link": "http://www.stoo.com/article.php?aid=110497774223"
     },
     {
-     "title": "'환승연애5', 제작진·패널 그대로…1월 27일 공개",
-     "press": "enews.imbc.com",
-     "publishedAt": "2026-12-23T00:31:00.000Z",
-     "link": "https://m.entertain.naver.com/article/408/0000332107"
+     "title": "\"방심하면 가만 안 둔다\"… 슈퍼컵 우승하고도 엄포 놓은 가투소 라치오...",
+     "press": "besteleven.com",
+     "publishedAt": "2026-12-23T00:57:00.000Z",
+     "link": "https://m.sports.naver.com/wfootball/article/343/0000150000"
     }
    ]
   },
   {
    "keyword": "한국은행 로비에 놓인 명패",
    "sources": [
+    "signal.bz",
     "nate"
    ],
-   "articles90": 6,
+   "articles90": 7,
    "recent20": 1,
    "press": 5,
    "firstArticleAt": "2026-12-23T00:19:00.000Z",
    "exclusive": false,
    "capped": false,
    "samples": [
+    {
+     "title": "지방이전 반대 의사로 로비에 놓인 한국은행 직원들 명패",
+     "press": "news1.kr",
+     "publishedAt": "2026-12-23T01:35:00.000Z",
+     "link": "https://n.news.naver.com/mnews/article/421/0009360899?sid=102"
+    },
     {
      "title": "[전매포토] \"지방이전 반대\" 한국은행 로비에 놓인 직원 명패",
      "press": "jeonmae.co.kr",
@@ -227,54 +233,28 @@
      "press": "news1.kr",
      "publishedAt": "2026-12-23T01:06:00.000Z",
      "link": "https://n.news.naver.com/mnews/article/421/0009360797?sid=102"
-    },
-    {
-     "title": "[포토] 한국은행 로비에 놓인 명패",
-     "press": "view.asiae.co.kr",
-     "publishedAt": "2026-12-23T01:00:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/277/0005860080?sid=102"
-    }
-   ]
-  },
-  {
-   "keyword": "국제유가 중동 충돌 급등",
-   "sources": [
-    "signal.bz"
-   ],
-   "articles90": 4,
-   "recent20": 0,
-   "press": 4,
-   "firstArticleAt": "2026-12-23T00:14:00.000Z",
-   "exclusive": false,
-   "capped": false,
-   "samples": [
-    {
-     "title": "중동 무력 충돌 격화에 국제유가 3%대 급등",
-     "press": "imnews.imbc.com",
-     "publishedAt": "2026-12-23T00:54:00.000Z",
-     "link": "https://n.news.naver.com/mnews/article/214/0001543925?sid=104"
-    },
-    {
-     "title": "[국제유가] 중동 무력 충돌 격화에 3%대 급등…브렌트유 94달러 육박",
-     "press": "segyebiz.com",
-     "publishedAt": "2026-12-23T00:36:00.000Z",
-     "link": "http://www.segyebiz.com/newsView/20261223504079?OutUrl=naver"
-    },
-    {
-     "title": "“사우디 에너지 시설 공격” 후티 반군 주장에 국제유가 급등",
-     "press": "m-economynews.com",
-     "publishedAt": "2026-12-23T00:22:00.000Z",
-     "link": "https://www.m-economynews.com/news/article.html?no=74730"
     }
    ]
   }
  ],
  "hitRate": {
   "days": 7,
-  "flagged": 1158,
-  "matched": 476,
-  "avgLeadMin": 679,
+  "flagged": 1154,
+  "matched": 475,
+  "avgLeadMin": 674,
   "recent": [
+   {
+    "keyword": "김준호 김지민 각방 고백",
+    "hitKeyword": "김준호 대리 입덧",
+    "hitAt": "2026-12-23T10:30:00+09:00",
+    "leadMin": 119
+   },
+   {
+    "keyword": "코스피 상승 시작",
+    "hitKeyword": "코스피 상승 출발",
+    "hitAt": "2026-12-23T10:30:00+09:00",
+    "leadMin": 28
+   },
    {
     "keyword": "지방이전",
     "hitKeyword": "공공기관 지방이전 발표",
@@ -322,18 +302,6 @@
     "hitKeyword": "삼전 하이닉스 동조화",
     "hitAt": "2026-12-23T08:30:00+09:00",
     "leadMin": 1866
-   },
-   {
-    "keyword": "필라델피아 반도체 지수",
-    "hitKeyword": "미국 반도체 수출 통제",
-    "hitAt": "2026-12-23T08:30:00+09:00",
-    "leadMin": 19
-   },
-   {
-    "keyword": "트럼프 아이젠코트 회담",
-    "hitKeyword": "트럼프 재단 매입 논란",
-    "hitAt": "2026-12-23T08:30:00+09:00",
-    "leadMin": 19
    }
   ]
  }
