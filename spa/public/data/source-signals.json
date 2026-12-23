@@ -8,32 +8,74 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "2차 공공기관 이전 발표",
-          "title": "2차 공공기관 이전 발표",
-          "rawKeyword": "2차 공공기관 이전 발표",
+          "keyword": "2차 공공기관 이전 지역 불균형 해소",
+          "title": "2차 공공기관 이전 지역 불균형 해소",
+          "rawKeyword": "2차 공공기관 이전 지역 불균형 해소",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
           "expansions": [
-            "2차 공공기관 이전 발표일",
-            "2차 공공기관 이전 발표 시간",
-            "2차 공공기관 이전 발표일 언제",
-            "2차 공공기관 이전 발표 대전",
-            "2차 공공기관 이전 발표일 충남",
-            "2차 공공기관 이전 발표 나주",
-            "2차 공공기관 이전 발표 충남",
-            "2차 공공기관 이전 발표 시기"
+            "2차 공공기관 이전",
+            "2차 공공기관",
+            "2차 지방이전",
+            "공공기관 지방이전",
+            "공공기관 이전",
+            "2차 세계대전",
+            "2차전지",
+            "2차 영유아검진"
           ],
-          "expansionSeed": "2차 공공기관 이전 발표"
+          "expansionSeed": "2차"
         },
         {
           "id": "naver-2",
           "rank": 2,
+          "keyword": "이재명 GOP 소통",
+          "title": "이재명 GOP 소통",
+          "rawKeyword": "이재명 GOP 소통",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "naver",
+          "expansions": [
+            "이재명 지지율",
+            "이재명 탄핵",
+            "이재명 임기",
+            "이재명 대통령",
+            "이재명 재판",
+            "이재명 탄핵 집회",
+            "이재명 형",
+            "이재명 주식"
+          ],
+          "expansionSeed": "이재명"
+        },
+        {
+          "id": "naver-3",
+          "rank": 3,
+          "keyword": "앤트로픽 AI 자기개선",
+          "title": "앤트로픽 AI 자기개선",
+          "rawKeyword": "앤트로픽 AI 자기개선",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "naver",
+          "expansions": [
+            "앤트로픽 주가",
+            "앤트로픽 클로드",
+            "앤트로픽 ceo",
+            "앤트로픽 상장",
+            "앤트로픽 ai",
+            "앤트로픽 뜻",
+            "앤트로픽 관련주",
+            "앤트로픽 etf"
+          ],
+          "expansionSeed": "앤트로픽"
+        },
+        {
+          "id": "naver-4",
+          "rank": 4,
           "keyword": "클린트 이스트우드 별세 96세",
           "title": "클린트 이스트우드 별세 96세",
           "rawKeyword": "클린트 이스트우드 별세 96세",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
+          "priority": 97,
           "source": "naver",
           "expansions": [
             "클린트 이스트우드",
@@ -48,55 +90,34 @@
           "expansionSeed": "클린트"
         },
         {
-          "id": "naver-3",
-          "rank": 3,
-          "keyword": "노태악 특검 소환",
-          "title": "노태악 특검 소환",
-          "rawKeyword": "노태악 특검 소환",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "naver",
-          "expansions": [
-            "소환뜻",
-            "소환하다",
-            "소환수",
-            "주민소환제",
-            "국민소환제",
-            "소환술",
-            "아카데미 소환수",
-            "조작기소 특검법"
-          ],
-          "expansionSeed": "소환"
-        },
-        {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "김민석 대표 발언",
-          "title": "김민석 대표 발언",
-          "rawKeyword": "김민석 대표 발언",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "김민석 국무총리",
-            "멜로망스 김민석",
-            "김민석 동생",
-            "김민석 태극기",
-            "김민석 배우",
-            "가수 김민석",
-            "김민석 두산",
-            "김민석가수"
-          ],
-          "expansionSeed": "김민석"
-        },
-        {
           "id": "naver-5",
           "rank": 5,
+          "keyword": "전남대",
+          "title": "전남대",
+          "rawKeyword": "전남대",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "naver",
+          "expansions": [
+            "전남대학교",
+            "전남대학교병원",
+            "전남대 입학처",
+            "전남대 시국선언",
+            "전남대 포털",
+            "전남대 수시등급",
+            "전남대 생활관",
+            "전남대 입결"
+          ],
+          "expansionSeed": "전남대"
+        },
+        {
+          "id": "naver-6",
+          "rank": 6,
           "keyword": "국민의힘 필리버스터",
           "title": "국민의힘 필리버스터",
           "rawKeyword": "국민의힘 필리버스터",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
+          "priority": 95,
           "source": "naver",
           "expansions": [
             "국민의힘 필리버스터 종결",
@@ -106,102 +127,88 @@
           "expansionSeed": "국민의힘 필리버스터"
         },
         {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "금리 인상 서울 집값 하락",
-          "title": "금리 인상 서울 집값 하락",
-          "rawKeyword": "금리 인상 서울 집값 하락",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "서울 집값 하락",
-            "금리 인상",
-            "집값 하락",
-            "금리계산기",
-            "금리 뜻",
-            "미국 금리",
-            "한국 금리 발표",
-            "예금 금리"
-          ],
-          "expansionSeed": "금리"
-        },
-        {
           "id": "naver-7",
           "rank": 7,
-          "keyword": "이재용",
-          "title": "이재용",
-          "rawKeyword": "이재용",
+          "keyword": "조희대 탄핵 판사 사직",
+          "title": "조희대 탄핵 판사 사직",
+          "rawKeyword": "조희대 탄핵 판사 사직",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "naver",
           "expansions": [
-            "이재용 와이프",
-            "이재용 임세령",
-            "이재용 나무위키",
-            "이재용 자녀",
-            "이재용 이건희",
-            "이재용 립밤",
-            "이재용 장남",
-            "이재용 신발"
+            "조희대 탄핵 이유",
+            "조희대 탄핵",
+            "조희대 탄핵 반대",
+            "조희대 대법원장",
+            "조희대 나무위키",
+            "조희대 윤석열",
+            "조희대 임기",
+            "조희대프로필"
           ],
-          "expansionSeed": "이재용"
+          "expansionSeed": "조희대"
         },
         {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "한화 페어차일드 영입",
-          "title": "한화 페어차일드 영입",
-          "rawKeyword": "한화 페어차일드 영입",
+          "keyword": "강유정 이부진 위원장",
+          "title": "강유정 이부진 위원장",
+          "rawKeyword": "강유정 이부진 위원장",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "페어차일드 한화",
-            "한화 페어차일드",
-            "한화오션",
-            "한화생명",
-            "한화손해보험",
-            "한화이글스",
-            "한화솔루션",
-            "한화시스템"
+            "강유정 대변인",
+            "강유정 스쿨존",
+            "강유정 장관",
+            "강유정 나무위키",
+            "강유정 청문회",
+            "강유정 교통위반",
+            "한준호 강유정",
+            "이부진 가방"
           ],
-          "expansionSeed": "한화"
+          "expansionSeed": "강유정"
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "전북 현대 모터스 fc",
-          "title": "전북 현대 모터스 fc",
-          "rawKeyword": "전북 현대 모터스 fc",
+          "keyword": "뮤즈 ai",
+          "title": "뮤즈",
+          "rawKeyword": "뮤즈",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "전북현대모터스fc"
+            "뮤즈 ai",
+            "뮤즈 뜻",
+            "뮤즈핑",
+            "메타 뮤즈",
+            "뮤즈의원",
+            "메타 뮤즈 한국",
+            "뮤즈핑 피규어",
+            "뮤즈 참"
           ],
-          "expansionSeed": "전북 현대 모터스 fc"
+          "expansionSeed": "뮤즈"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "문재인 뇌물 국민참여재판",
-          "title": "문재인 뇌물 국민참여재판",
-          "rawKeyword": "문재인 뇌물 국민참여재판",
+          "keyword": "트럼프 칩통제법 딜레마",
+          "title": "트럼프 칩통제법 딜레마",
+          "rawKeyword": "트럼프 칩통제법 딜레마",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "문재인 국민참여재판",
-            "문재인 탈당",
-            "문재인 재판",
-            "문형배 문재인",
-            "국민참여재판 배심원 신청",
-            "국민참여재판 배심원",
-            "국민참여재판 후기",
-            "국민참여재판 뜻"
+            "트럼프 임기",
+            "트럼프 탄핵",
+            "트럼프 나무위키",
+            "트럼프 이재명",
+            "트럼프 이란",
+            "트럼프 김정은",
+            "트럼프카드",
+            "이재명 트럼프"
           ],
-          "expansionSeed": "문재인"
+          "expansionSeed": "트럼프"
         }
       ]
     },
@@ -233,46 +240,67 @@
         {
           "id": "daum-2",
           "rank": 2,
-          "keyword": "신지원 대학생 탄핵 규탄 응원",
-          "title": "신지원 대학생 탄핵 규탄 응원",
-          "rawKeyword": "신지원 대학생 탄핵 규탄 응원",
+          "keyword": "신지원 조희대 탄핵 규탄 학생 응원",
+          "title": "신지원 조희대 탄핵 규탄 학생 응원",
+          "rawKeyword": "신지원 조희대 탄핵 규탄 학생 응원",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "daum",
           "expansions": [
+            "조희대 탄핵 이유",
+            "조희대 탄핵",
+            "조희대 탄핵 반대",
             "신지원에듀",
             "신지원산부인과",
             "신지원미용실",
             "신지원에듀 환불",
-            "신지원에듀 한능검",
-            "대학생 시국선언",
-            "대학생 국민연금",
-            "애플 대학생 할인"
+            "신지원에듀 한능검"
           ],
           "expansionSeed": "신지원"
         },
         {
           "id": "daum-3",
           "rank": 3,
-          "keyword": "출생아 증가",
-          "title": "출생아 증가",
-          "rawKeyword": "출생아 증가",
+          "keyword": "차은우 24억 손상차손",
+          "title": "차은우 24억 손상차손",
+          "rawKeyword": "차은우 24억 손상차손",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "daum",
           "expansions": [
-            "출생아 증가율"
+            "차은우 근황",
+            "차은우 나무위키",
+            "차은우 200억",
+            "차은우 붕어빵",
+            "차은우 전역",
+            "차은우 군대",
+            "차은우 세금",
+            "차은우 동생"
           ],
-          "expansionSeed": "출생아 증가"
+          "expansionSeed": "차은우"
         },
         {
           "id": "daum-4",
           "rank": 4,
+          "keyword": "서울대 결의",
+          "title": "서울대 결의",
+          "rawKeyword": "서울대 결의",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "daum",
+          "expansions": [
+            "서울대결의"
+          ],
+          "expansionSeed": "서울대 결의"
+        },
+        {
+          "id": "daum-5",
+          "rank": 5,
           "keyword": "코트라",
           "title": "코트라",
           "rawKeyword": "코트라",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 97,
+          "priority": 96,
           "source": "daum",
           "expansions": [
             "코트라 채용",
@@ -287,83 +315,97 @@
           "expansionSeed": "코트라"
         },
         {
-          "id": "daum-5",
-          "rank": 5,
-          "keyword": "서울대 결의",
-          "title": "서울대 결의",
-          "rawKeyword": "서울대 결의",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "daum",
-          "expansions": [
-            "서울대결의"
-          ],
-          "expansionSeed": "서울대 결의"
-        },
-        {
           "id": "daum-6",
           "rank": 6,
-          "keyword": "농협중앙회",
-          "title": "농협중앙회",
-          "rawKeyword": "농협중앙회",
+          "keyword": "서강대",
+          "title": "서강대",
+          "rawKeyword": "서강대",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 95,
           "source": "daum",
           "expansions": [
-            "농협중앙회 이전",
-            "농협중앙회 농협은행",
-            "농협중앙회 채용",
-            "농협 중앙회 지점",
-            "농협중앙회 연봉",
-            "농협중앙회 본점",
-            "농협중앙회장",
-            "농협중앙회 전북"
+            "서강대학교",
+            "서강대 입학처",
+            "서강대 saint",
+            "서강대교",
+            "서강대 편입",
+            "서강대 논술 발표",
+            "서강대 학과",
+            "서강대 학생총회"
           ],
-          "expansionSeed": "농협중앙회"
+          "expansionSeed": "서강대"
         },
         {
           "id": "daum-7",
           "rank": 7,
-          "keyword": "서천 지진",
-          "title": "서천 지진",
-          "rawKeyword": "서천 지진",
+          "keyword": "정부 한은 이전",
+          "title": "정부 한은 이전",
+          "rawKeyword": "정부 한은 이전",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 94,
           "source": "daum",
           "expansions": [
-            "충남 서천 지진"
+            "한은 이전",
+            "한은 지방이전",
+            "정부24",
+            "정부24시",
+            "정부 뜻",
+            "2026 정부지원금",
+            "정부지원대출",
+            "정부 ai"
           ],
-          "expansionSeed": "서천 지진"
+          "expansionSeed": "정부"
         },
         {
           "id": "daum-8",
           "rank": 8,
-          "keyword": "김무성 장동혁 통합 촉구",
-          "title": "김무성 장동혁 통합 촉구",
-          "rawKeyword": "김무성 장동혁 통합 촉구",
+          "keyword": "전남대",
+          "title": "전남대",
+          "rawKeyword": "전남대",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "daum",
           "expansions": [
-            "김무성 근황",
-            "김무성 사위",
-            "김무성 노룩패스",
-            "김무성 나무위키",
-            "장동혁 한동훈",
-            "장동혁 임기",
-            "촉구 뜻",
-            "촉구하다"
+            "전남대학교",
+            "전남대학교병원",
+            "전남대 입학처",
+            "전남대 시국선언",
+            "전남대 포털",
+            "전남대 수시등급",
+            "전남대 생활관",
+            "전남대 입결"
           ],
-          "expansionSeed": "김무성"
+          "expansionSeed": "전남대"
         },
         {
           "id": "daum-9",
           "rank": 9,
+          "keyword": "에일리 최시훈 합의 이혼",
+          "title": "에일리 최시훈 합의 이혼",
+          "rawKeyword": "에일리 최시훈 합의 이혼",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 92,
+          "source": "daum",
+          "expansions": [
+            "에일리 최시훈",
+            "최시훈 에일리",
+            "합의이혼",
+            "최시훈 나무위키",
+            "최시훈 프리지아",
+            "최시훈 직업",
+            "최시훈 사업",
+            "최시훈 인스타"
+          ],
+          "expansionSeed": "최시훈"
+        },
+        {
+          "id": "daum-10",
+          "rank": 10,
           "keyword": "엠디에스 코리아",
           "title": "엠디에스 코리아",
           "rawKeyword": "엠디에스 코리아",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 92,
+          "priority": 91,
           "source": "daum",
           "expansions": [
             "엠디에스코리아 수요예측",
@@ -376,27 +418,6 @@
             "엠디에스코리아 주가"
           ],
           "expansionSeed": "엠디에스 코리아"
-        },
-        {
-          "id": "daum-10",
-          "rank": 10,
-          "keyword": "의료용 마약류 DUR 확인",
-          "title": "의료용 마약류 DUR 확인",
-          "rawKeyword": "의료용 마약류 DUR 확인",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 91,
-          "source": "daum",
-          "expansions": [
-            "의료용 압박스타킹",
-            "의료용 테이프",
-            "의료용 허리보호대",
-            "의료용 침대",
-            "의료용품",
-            "의료용 가위",
-            "허리 복대 의료용",
-            "의료용 허리복대"
-          ],
-          "expansionSeed": "의료용"
         }
       ]
     },
@@ -407,11 +428,74 @@
         {
           "id": "nate-1",
           "rank": 1,
+          "keyword": "GOP 이재명 대통령",
+          "title": "GOP 이재명 대통령",
+          "rawKeyword": "GOP 이재명 대통령",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 100,
+          "source": "nate",
+          "expansions": [
+            "이재명 대통령",
+            "이재명 대통령 임기",
+            "이재명 지지율",
+            "이재명 탄핵",
+            "이재명 임기",
+            "이재명 재판",
+            "이재명 탄핵 집회",
+            "이재명 형"
+          ],
+          "expansionSeed": "이재명"
+        },
+        {
+          "id": "nate-2",
+          "rank": 2,
+          "keyword": "공공기관 이전 환영",
+          "title": "공공기관 이전 환영",
+          "rawKeyword": "공공기관 이전 환영",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "nate",
+          "expansions": [
+            "공공기관 지방이전",
+            "2차 공공기관 이전",
+            "공공기관 이전",
+            "공공기관 채용",
+            "공공기관 알리오",
+            "공공기관 뜻",
+            "공공기관 알바",
+            "2차 공공기관"
+          ],
+          "expansionSeed": "공공기관"
+        },
+        {
+          "id": "nate-3",
+          "rank": 3,
+          "keyword": "흑비양 가족",
+          "title": "흑비양 가족",
+          "rawKeyword": "흑비양 가족",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "nate",
+          "expansions": [
+            "에버랜드 흑비양",
+            "흑비양 인형",
+            "흑비양 키링",
+            "흑비양 분양",
+            "흑비양 가격",
+            "흑비양 뜻",
+            "흑비양 포차코",
+            "흑비양 수명"
+          ],
+          "expansionSeed": "흑비양"
+        },
+        {
+          "id": "nate-4",
+          "rank": 4,
           "keyword": "클린트 이스트우드 별세",
           "title": "클린트 이스트우드 별세",
           "rawKeyword": "클린트 이스트우드 별세",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 100,
+          "priority": 97,
           "source": "nate",
           "expansions": [
             "클린트 이스트우드",
@@ -426,88 +510,25 @@
           "expansionSeed": "클린트"
         },
         {
-          "id": "nate-2",
-          "rank": 2,
-          "keyword": "김민석 대표",
-          "title": "김민석 대표",
-          "rawKeyword": "김민석 대표",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "nate",
-          "expansions": [
-            "김민석 국무총리",
-            "멜로망스 김민석",
-            "김민석 동생",
-            "김민석 태극기",
-            "김민석 배우",
-            "가수 김민석",
-            "김민석 두산",
-            "김민석가수"
-          ],
-          "expansionSeed": "김민석"
-        },
-        {
-          "id": "nate-3",
-          "rank": 3,
-          "keyword": "한화 페어차일드 영입",
-          "title": "한화 페어차일드 영입",
-          "rawKeyword": "한화 페어차일드 영입",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "nate",
-          "expansions": [
-            "페어차일드 한화",
-            "한화 페어차일드",
-            "한화오션",
-            "한화생명",
-            "한화손해보험",
-            "한화이글스",
-            "한화솔루션",
-            "한화시스템"
-          ],
-          "expansionSeed": "한화"
-        },
-        {
-          "id": "nate-4",
-          "rank": 4,
-          "keyword": "탄핵 규탄",
-          "title": "탄핵 규탄",
-          "rawKeyword": "탄핵 규탄",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "nate",
-          "expansions": [
-            "탄핵 규탄 뜻",
-            "조희대 탄핵 규탄",
-            "대법원장 탄핵 규탄 뜻",
-            "탄핵 규탄 가결",
-            "탄핵 규탄 결의",
-            "탄핵 규탄 집회",
-            "탄핵 규탄 결의 뜻",
-            "대법원장 탄핵 규탄"
-          ],
-          "expansionSeed": "탄핵 규탄"
-        },
-        {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "특검 외유성 출장",
-          "title": "특검 외유성 출장",
-          "rawKeyword": "특검 외유성 출장",
+          "keyword": "농협본사 강제이전 규탄",
+          "title": "농협본사 강제이전 규탄",
+          "rawKeyword": "농협본사 강제이전 규탄",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "외유성 출장",
-            "외유성 해외 출장",
-            "외유성 출장 뜻",
-            "조작기소 특검법",
-            "특검 뜻",
-            "선관위 특검",
-            "조작기소 특검",
-            "이임성 특검"
+            "농협본사 로또",
+            "농협본사이전장소",
+            "규탄 뜻",
+            "탄핵규탄 뜻",
+            "규탄하다",
+            "탄핵규탄",
+            "규탄결의",
+            "조희대 탄핵 규탄"
           ],
-          "expansionSeed": "특검"
+          "expansionSeed": "농협본사"
         }
       ]
     },
@@ -1595,11 +1616,127 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "'돌싱N모솔2' 최커 까망콩♥선장→뉴욕쥐♥루팡..대망의 현커 여부 공개",
+          "title": "'돌싱N모솔2' 최커 까망콩♥선장→뉴욕쥐♥루팡..대망의 현커 여부 공개",
+          "rawKeyword": "'돌싱N모솔2' 최커 까망콩♥선장→뉴욕쥐♥루팡..대망의 현커 여부 공개",
+          "description": "스타뉴스 최신 기사 · '돌싱N모솔2' 최커 까망콩♥선장→뉴욕쥐♥루팡..대망의 현커 여부 공개",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/broadcast-show/2026/12/23/2026122313371673375",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "최커 현커 뜻",
+            "돌싱n모솔 2기 현커",
+            "돌싱n모솔2 현커",
+            "34기 최커",
+            "돌싱n모솔 최커",
+            "나는솔로 최커",
+            "나솔 최커",
+            "나솔사계 최커"
+          ],
+          "expansionSeed": "돌싱N모솔2",
+          "ago": "21분 전",
+          "agoMinutes": 21,
+          "publishedLabel": "2026-12-23T04:47:29.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122313371673375_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'돌싱N모솔2' 최커 까망콩♥선장→뉴욕쥐♥루팡..대망의 현커 여부 공개 최신 이슈와 핵심 내용 정리",
+              "home": "'돌싱N모솔2' 최커 까망콩♥선장→뉴욕쥐♥루팡..대망의 현커 여부 공개, '돌싱N모솔2' 최커 까망콩♥선장→뉴욕쥐♥루팡..대망의 현커 여부 공개 관련 확인할 점",
+              "topic": "'돌싱N모솔2' 최커 까망콩♥선장→뉴욕쥐♥루팡..대망의 현커 여부 공개",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '돌싱N모솔2' 최커 까망콩♥선장→뉴욕쥐♥루팡..대망의 현커 여부 공개",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/broadcast-show/2026/12/23/2026122313371673375",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122313371673375_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'돌싱N모솔2' 최커 까망콩♥선장→뉴욕쥐♥루팡..대망의 현커 여부 공개"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-23T05:09:34.411Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
+          "keyword": "브라이언, 200만원 눈썹하거상술 결심..\"갑자기 또렷해질 수도\"",
+          "title": "브라이언, 200만원 눈썹하거상술 결심..\"갑자기 또렷해질 수도\"",
+          "rawKeyword": "브라이언, 200만원 눈썹하거상술 결심..\"갑자기 또렷해질 수도\"",
+          "description": "스타뉴스 최신 기사 · 브라이언, 200만원 눈썹하거상술 결심..\"갑자기 또렷해질 수도\"",
+          "priority": 99,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122313221782366",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "200만원 명품백",
+            "200만원 대출",
+            "200만원 달러",
+            "200만원대 명품백",
+            "200만원대 목걸이",
+            "70년대 200만원 가치",
+            "호남 반도체 200만원",
+            "200만원대 가방"
+          ],
+          "expansionSeed": "브라이언",
+          "ago": "34분 전",
+          "agoMinutes": 34,
+          "publishedLabel": "2026-12-23T04:34:08.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122313221782366_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "브라이언, 200만원 눈썹하거상술 결심..\"갑자기 또렷해질 수도\" 최신 이슈와 핵심 내용 정리",
+              "home": "브라이언, 200만원 눈썹하거상술 결심..\"갑자기 또렷해질 수도\", 브라이언, 200만원 눈썹하거상술 결심..\"갑자기 또렷해질 수도\" 관련 확인할 점",
+              "topic": "브라이언, 200만원 눈썹하거상술 결심..\"갑자기 또렷해질 수도\"",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · 브라이언, 200만원 눈썹하거상술 결심..\"갑자기 또렷해질 수도\"",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/23/2026122313221782366",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122313221782366_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "브라이언, 200만원 눈썹하거상술 결심..\"갑자기 또렷해질 수도\""
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-23T05:09:34.411Z"
+          }
+        },
+        {
+          "id": "issue-3",
+          "rank": 3,
           "keyword": "에일리 최시훈, 합의 이혼한 충격 사유..\"지인들도 놀랐다\"",
           "title": "에일리 최시훈, 합의 이혼한 충격 사유..\"지인들도 놀랐다\"",
           "rawKeyword": "에일리 최시훈, 합의 이혼한 충격 사유..\"지인들도 놀랐다\"",
           "description": "스타뉴스 최신 기사 · 에일리 최시훈, 합의 이혼한 충격 사유..\"지인들도 놀랐다\"",
-          "priority": 100,
+          "priority": 98,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122310174012156",
           "sourceLabel": "스타뉴스",
@@ -1614,8 +1751,8 @@
             "에일리 부모님"
           ],
           "expansionSeed": "최시훈",
-          "ago": "33분 전",
-          "agoMinutes": 33,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-23T03:35:28.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122310174012156_1.jpg",
           "insight": {
@@ -1651,13 +1788,13 @@
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-4",
+          "rank": 4,
           "keyword": "\"다들 말렸다\"..엄지원, '철심 18개' 대수술받고 대역 없이 '대리수능'",
           "title": "\"다들 말렸다\"..엄지원, '철심 18개' 대수술받고 대역 없이 '대리수능'",
           "rawKeyword": "\"다들 말렸다\"..엄지원, '철심 18개' 대수술받고 대역 없이 '대리수능'",
           "description": "스타뉴스 최신 기사 · \"다들 말렸다\"..엄지원, '철심 18개' 대수술받고 대역 없이 '대리수능'",
-          "priority": 99,
+          "priority": 97,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122311490279824",
           "sourceLabel": "스타뉴스",
@@ -1672,8 +1809,8 @@
             "다들어줄개"
           ],
           "expansionSeed": "다들",
-          "ago": "39분 전",
-          "agoMinutes": 39,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-23T03:29:37.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122311490279824_1.jpg",
           "insight": {
@@ -1709,13 +1846,13 @@
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-5",
+          "rank": 5,
           "keyword": "'무명전설' 우승자 성리, 팡스타엔터 전속계약",
           "title": "'무명전설' 우승자 성리, 팡스타엔터 전속계약",
           "rawKeyword": "'무명전설' 우승자 성리, 팡스타엔터 전속계약",
           "description": "스타뉴스 최신 기사 · '무명전설' 우승자 성리, 팡스타엔터 전속계약",
-          "priority": 98,
+          "priority": 96,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122308270574662",
           "sourceLabel": "스타뉴스",
@@ -1730,8 +1867,8 @@
             "전속계약 계약금"
           ],
           "expansionSeed": "무명전설",
-          "ago": "57분 전",
-          "agoMinutes": 57,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-23T03:11:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122308270574662_1.jpg",
           "insight": {
@@ -1767,13 +1904,13 @@
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
+          "id": "issue-6",
+          "rank": 6,
           "keyword": "31기 순자, 충격적인 북토크 취소 사유..\"방화 협박·신변 위협\"",
           "title": "31기 순자, 충격적인 북토크 취소 사유..\"방화 협박·신변 위협\"",
           "rawKeyword": "31기 순자, 충격적인 북토크 취소 사유..\"방화 협박·신변 위협\"",
           "description": "스타뉴스 최신 기사 · 31기 순자, 충격적인 북토크 취소 사유..\"방화 협박·신변 위협\"",
-          "priority": 97,
+          "priority": 95,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122311481871781",
           "sourceLabel": "스타뉴스",
@@ -1788,8 +1925,8 @@
             "31기영식"
           ],
           "expansionSeed": "31기",
-          "ago": "58분 전",
-          "agoMinutes": 58,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-23T03:10:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122311481871781_1.jpg",
           "insight": {
@@ -1825,13 +1962,13 @@
           }
         },
         {
-          "id": "issue-5",
-          "rank": 5,
+          "id": "issue-7",
+          "rank": 7,
           "keyword": "준킴, 4년 만에 단독 공연..'크리스마스 별거없어' 성황리에 마쳐",
           "title": "준킴, 4년 만에 단독 공연..'크리스마스 별거없어' 성황리에 마쳐",
           "rawKeyword": "준킴, 4년 만에 단독 공연..'크리스마스 별거없어' 성황리에 마쳐",
           "description": "스타뉴스 최신 기사 · 준킴, 4년 만에 단독 공연..'크리스마스 별거없어' 성황리에 마쳐",
-          "priority": 96,
+          "priority": 94,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/music/2026/12/23/2026122310533979251",
           "sourceLabel": "스타뉴스",
@@ -1846,8 +1983,8 @@
             "성황림"
           ],
           "expansionSeed": "성황리",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-23T02:52:39.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122310533979251_1.jpg",
           "insight": {
@@ -1883,13 +2020,13 @@
           }
         },
         {
-          "id": "issue-6",
-          "rank": 6,
+          "id": "issue-8",
+          "rank": 8,
           "keyword": "'AI 부정행위' 쇼크 속 '대리수능' 공개..\"'시의성' 중요 NO, 10년 전 '실화'서 출발\"",
           "title": "'AI 부정행위' 쇼크 속 '대리수능' 공개..\"'시의성' 중요 NO, 10년 전 '실화'서 출발\"",
           "rawKeyword": "'AI 부정행위' 쇼크 속 '대리수능' 공개..\"'시의성' 중요 NO, 10년 전 '실화'서 출발\"",
           "description": "스타뉴스 최신 기사 · 'AI 부정행위' 쇼크 속 '대리수능' 공개..\"'시의성' 중요 NO, 10년 전 '실화'서 출발\"",
-          "priority": 95,
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122310005513948",
           "sourceLabel": "스타뉴스",
@@ -1904,8 +2041,8 @@
             "ai 이미지 생성"
           ],
           "expansionSeed": "AI",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-23T02:48:59.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122310005513948_1.jpg",
           "insight": {
@@ -1941,13 +2078,13 @@
           }
         },
         {
-          "id": "issue-7",
-          "rank": 7,
+          "id": "issue-9",
+          "rank": 9,
           "keyword": "'돌싱N모솔2' 인기남 선장, 방송 보다 이불킥..\"내가 저런 표정을?\"",
           "title": "'돌싱N모솔2' 인기남 선장, 방송 보다 이불킥..\"내가 저런 표정을?\"",
           "rawKeyword": "'돌싱N모솔2' 인기남 선장, 방송 보다 이불킥..\"내가 저런 표정을?\"",
           "description": "스타뉴스 최신 기사 · '돌싱N모솔2' 인기남 선장, 방송 보다 이불킥..\"내가 저런 표정을?\"",
-          "priority": 94,
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122311233650940",
           "sourceLabel": "스타뉴스",
@@ -1962,8 +2099,8 @@
             "돌싱n모솔 2기 직업"
           ],
           "expansionSeed": "돌싱N모솔2",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-23T02:46:27.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122311233650940_1.jpg",
           "insight": {
@@ -1997,183 +2134,9 @@
             "extraction": "playwright",
             "collectedAt": "2026-12-23T04:10:22.854Z"
           }
-        },
-        {
-          "id": "issue-8",
-          "rank": 8,
-          "keyword": "'AAA 대상' 라이즈, 14관왕→4번째 밀리언셀러..찬란한 2026년 완성",
-          "title": "'AAA 대상' 라이즈, 14관왕→4번째 밀리언셀러..찬란한 2026년 완성",
-          "rawKeyword": "'AAA 대상' 라이즈, 14관왕→4번째 밀리언셀러..찬란한 2026년 완성",
-          "description": "스타뉴스 최신 기사 · 'AAA 대상' 라이즈, 14관왕→4번째 밀리언셀러..찬란한 2026년 완성",
-          "priority": 93,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/23/2026122311094619240",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "완성기업",
-            "쇼핑의완성",
-            "결혼의완성",
-            "개념완성",
-            "우동이 완성되다",
-            "수능완성",
-            "생활의완성",
-            "5일완성"
-          ],
-          "expansionSeed": "AAA",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-23T02:23:08.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122311094619240_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'AAA 대상' 라이즈, 14관왕→4번째 밀리언셀러..찬란한 2026년 완성 최신 이슈와 핵심 내용 정리",
-              "home": "'AAA 대상' 라이즈, 14관왕→4번째 밀리언셀러..찬란한 2026년 완성, 'AAA 대상' 라이즈, 14관왕→4번째 밀리언셀러..찬란한 2026년 완성 관련 확인할 점",
-              "topic": "'AAA 대상' 라이즈, 14관왕→4번째 밀리언셀러..찬란한 2026년 완성",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 'AAA 대상' 라이즈, 14관왕→4번째 밀리언셀러..찬란한 2026년 완성",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/music/2026/12/23/2026122311094619240",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122311094619240_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'AAA 대상' 라이즈, 14관왕→4번째 밀리언셀러..찬란한 2026년 완성"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-23T04:10:22.854Z"
-          }
-        },
-        {
-          "id": "issue-9",
-          "rank": 9,
-          "keyword": "'우리들의 발라드 2' 우승자 김소연 등 TOP6, SM C&C와 전속계약",
-          "title": "'우리들의 발라드 2' 우승자 김소연 등 TOP6, SM C&C와 전속계약",
-          "rawKeyword": "'우리들의 발라드 2' 우승자 김소연 등 TOP6, SM C&C와 전속계약",
-          "description": "스타뉴스 최신 기사 · '우리들의 발라드 2' 우승자 김소연 등 TOP6, SM C&C와 전속계약",
-          "priority": 92,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/music/2026/12/23/2026122308205742670",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "우리들의 발라드 2",
-            "우리들의 발라드",
-            "우리들의 발라드1",
-            "우발 김소연",
-            "김소연 배우",
-            "김소연 우발",
-            "김소연 가수",
-            "김소연 이상우"
-          ],
-          "expansionSeed": "우리들",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-23T02:22:00.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122308205742670_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'우리들의 발라드 2' 우승자 김소연 등 TOP6, SM C&C와 전속계약 최신 이슈와 핵심 내용 정리",
-              "home": "'우리들의 발라드 2' 우승자 김소연 등 TOP6, SM C&C와 전속계약, '우리들의 발라드 2' 우승자 김소연 등 TOP6, SM C&C와 전속계약 관련 확인할 점",
-              "topic": "'우리들의 발라드 2' 우승자 김소연 등 TOP6, SM C&C와 전속계약",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '우리들의 발라드 2' 우승자 김소연 등 TOP6, SM C&C와 전속계약",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/music/2026/12/23/2026122308205742670",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122308205742670_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'우리들의 발라드 2' 우승자 김소연 등 TOP6, SM C&C와 전속계약"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-23T04:10:22.854Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "'SM 신예' 조준영, 화제작 '남벌' 합류..\"스펙트럼 넓은 배우 되고파\"",
-          "title": "'SM 신예' 조준영, 화제작 '남벌' 합류..\"스펙트럼 넓은 배우 되고파\"",
-          "rawKeyword": "'SM 신예' 조준영, 화제작 '남벌' 합류..\"스펙트럼 넓은 배우 되고파\"",
-          "description": "스타뉴스 최신 기사 · 'SM 신예' 조준영, 화제작 '남벌' 합류..\"스펙트럼 넓은 배우 되고파\"",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/23/2026122311074147101",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "조준 영어로",
-            "조준 영어",
-            "sm",
-            "sm 아이돌",
-            "sm store",
-            "sm c&c",
-            "sm 주가",
-            "sm 뜻"
-          ],
-          "expansionSeed": "조준영",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-23T02:14:11.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122311074147101_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'SM 신예' 조준영, 화제작 '남벌' 합류..\"스펙트럼 넓은 배우 되고파\" 최신 이슈와 핵심 내용 정리",
-              "home": "'SM 신예' 조준영, 화제작 '남벌' 합류..\"스펙트럼 넓은 배우 되고파\", 'SM 신예' 조준영, 화제작 '남벌' 합류..\"스펙트럼 넓은 배우 되고파\" 관련 확인할 점",
-              "topic": "'SM 신예' 조준영, 화제작 '남벌' 합류..\"스펙트럼 넓은 배우 되고파\"",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · 'SM 신예' 조준영, 화제작 '남벌' 합류..\"스펙트럼 넓은 배우 되고파\"",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/23/2026122311074147101",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122311074147101_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'SM 신예' 조준영, 화제작 '남벌' 합류..\"스펙트럼 넓은 배우 되고파\""
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-23T04:10:22.854Z"
-          }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-23T04:12:26.440Z"
+  "updatedAt": "2026-12-23T05:11:15.407Z"
 }
