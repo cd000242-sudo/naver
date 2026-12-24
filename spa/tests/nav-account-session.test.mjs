@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import ts from 'typescript';
+import { createLoader } from './helpers/load-ts.mjs';
 
 const read = (path) => fs.readFileSync(new URL(path, import.meta.url), 'utf8');
 
@@ -13,6 +14,7 @@ function loadAuth() {
     const output = { exports: {} };
     new Function('require', 'module', 'exports', code)((id) => {
         if (id.endsWith('siteOps')) return { GAS_URL: 'https://gas.invalid/exec' };
+        if (id.endsWith('communityTransport')) return createLoader()('../../src/lib/communityTransport.ts');
         throw new Error(`unexpected import ${id}`);
     }, output, output.exports);
     return output.exports;

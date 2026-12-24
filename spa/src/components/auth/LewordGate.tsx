@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState, type ReactNode } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { forgetLewordVerification, resolveLewordAccess, type LewordAccess } from '../../lib/communityAuth';
+import { forgetLewordVerification, rememberedLewordAccess, resolveLewordAccess, type LewordAccess } from '../../lib/communityAuth';
 import { useSiteSession } from '../../lib/useSiteSession';
 import LicenseRegister from './LicenseRegister';
 import LoginRequired from './LoginRequired';
@@ -78,19 +78,24 @@ export function LewordGateView({ access, onRetry, onOpened, next }: ViewProps) {
 
 /**
  * Route guard for /leword. No login → "log in first". A login → the SERVER decides (verify-web-login with the
- * community token); the role shown on screen is never trusted. The LEWORD page is rendered only on a yes.
+ * community token); the role shown on screen is never trusted. The LEWORD page is rendered only on a yes: a yes of
+ * the last days opens it at once, and it closes again when the server, asked behind the open page, now says no.
  */
 function LewordGate({ children }: { children: ReactNode }) {
     const location = useLocation();
     const site = useSiteSession(location.pathname);
-    const [access, setAccess] = useState<LewordAccess | null>(null);
+    const [access, setAccess] = useState<LewordAccess | null>(rememberedLewordAccess);
     const next = location.pathname + location.search;
     const loginKey = `${site.community?.communityToken ?? ''}|${site.community ? '' : site.leword?.userId ?? ''}`;
 
     const check = useCallback(() => {
         let alive = true;
-        setAccess(null);
-        void resolveLewordAccess().then((result) => { if (alive) setAccess(result); });
+        const remembered = rememberedLewordAccess();
+        setAccess(remembered);
+        void resolveLewordAccess().then((result) => {
+            // No answer from the server is not a no: the page that is already open stays open.
+            if (alive && !(remembered && result.kind === 'error')) setAccess(result);
+        });
         return () => { alive = false; };
     }, []);
 

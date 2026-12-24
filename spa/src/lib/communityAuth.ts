@@ -118,6 +118,21 @@ export function forgetLewordVerification(): void {
     verified = null;
 }
 
+/** A yes of the server this recent opens LEWORD at once; the server is still asked behind the open page. */
+const REMEMBER_MS = 7 * 24 * 60 * 60 * 1000;
+
+/**
+ * The server's last yes for the person logged in here, or null when it has to be asked first. The stored LEWORD
+ * login is written only after a yes (`savedAt`), and is gone after a no, a logout or the license's last day.
+ */
+export function rememberedLewordAccess(): Extract<LewordAccess, { kind: 'ok' }> | null {
+    const community = loadCommunitySession();
+    const stored = loadSession();
+    if (!stored || (community && stored.userId !== community.userId)) return null;
+    const age = Date.now() - new Date(stored.savedAt).getTime();
+    return age >= 0 && age < REMEMBER_MS ? { kind: 'ok', session: stored } : null;
+}
+
 /**
  * May this browser open LEWORD? Decided by the server, never by the role shown on screen:
  *   - community login → `verify-web-login` with its token (cached 5 minutes after a yes);

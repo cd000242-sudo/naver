@@ -11,6 +11,7 @@
  *
  * 브라우저에 남기는 것은 아이디와 만료일뿐이다. **비밀번호는 저장하지 않는다.**
  */
+import { askRoutes, memberReadRoutes } from './communityTransport';
 import { GAS_URL } from './siteOps';
 
 /** 라이선스 시트가 플랫폼을 가리는 데 쓰는 값. 앱과 같은 것을 보내야 같은 계정이다. */
@@ -242,18 +243,20 @@ export async function login(userId: string, userPassword: string, existingSessio
  * `verify-web-login` 에 비밀번호 대신 `communityToken` 을 보낸다. 서버가 그 토큰의 이용권(올인원·LEWORD)을 시트에서
  * 다시 확인하고, 커뮤니티 전용 가입자면 LICENSE_NOT_ACTIVATED 로 거절한다. 맞으면 아래 LEWORD 세션을 같은 모양으로
  * 저장하므로 LEWORD 화면은 로그인 방식이 바뀐 줄 모른다. 판정(payload)은 호출한 쪽이 해석한다.
+ * 서버는 읽기만 하는 요청이라, 첫 요청이 조용하면 하나 더 보내 먼저 온 답을 쓴다(communityTransport).
  */
 export async function loginWithCommunityToken(communityToken: string): Promise<{ payload: Record<string, unknown>; session: LewordSession | null }> {
-    try {
-        const payload = await callGas({ action: 'verify-web-login', communityToken, deviceId: getDeviceId() });
-        if (!payload.ok || !payload.valid) return { payload, session: null };
-        const session = toSession(payload, String(payload.userId || ''));
-        if (!session.userId) return { payload: { ok: false, code: 'UNKNOWN', message: '확인하지 못했습니다.' }, session: null };
-        saveSession(session);
-        return { payload, session };
-    } catch (error) {
-        return { payload: { ok: false, code: 'NETWORK', message: error instanceof Error ? error.message : '연결에 실패했습니다.' }, session: null };
+    const answer = await askRoutes(memberReadRoutes({ action: 'verify-web-login', communityToken, deviceId: getDeviceId(), appId: APP_ID }));
+    if (!answer.payload) {
+        const message = answer.problem === 'offline' ? '연결에 실패했습니다.' : '서버가 잠시 붐빕니다. 몇 초 뒤 다시 시도해 주세요.';
+        return { payload: { ok: false, code: 'NETWORK', message }, session: null };
     }
+    const { payload } = answer;
+    if (!payload.ok || !payload.valid) return { payload, session: null };
+    const session = toSession(payload, String(payload.userId || ''));
+    if (!session.userId) return { payload: { ok: false, code: 'UNKNOWN', message: '확인하지 못했습니다.' }, session: null };
+    saveSession(session);
+    return { payload, session };
 }
 
 /**
