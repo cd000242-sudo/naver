@@ -1,5 +1,5 @@
 import { officialIssueUrl } from '../../../lib/affiliateMemberShare.mjs';
-import { perSale, priceText, proofLine, reasonTags, type NowRow } from '../../../lib/affiliateNow.mjs';
+import { boughtText, perSale, priceText, proofLine, reasonTags, type NowRow } from '../../../lib/affiliateNow.mjs';
 import SeatPhone from './SeatPhone';
 
 /** One search opened: why today, what it sells for, and the first page it was read from. */
@@ -21,7 +21,7 @@ export default function NowCard({ row, onPlan, onAnalyze }: { row: NowRow; onPla
                         {product.image && <img src={product.image} alt="" width="56" height="56" loading="lazy" referrerPolicy="no-referrer" />}
                         <span>
                             {product.url ? <a href={product.url} target="_blank" rel="noreferrer">{product.name}</a> : product.name}
-                            <small>{priceText(product.price)}{product.reviews > 0 && ` · 후기 ${product.reviews.toLocaleString('ko-KR')}개`}</small>
+                            <small>{priceText(product.price)}{boughtText(product)}</small>
                         </span>
                     </p>
                 )}

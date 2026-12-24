@@ -28,11 +28,19 @@ export function proofLine(row) {
   return `이번 주에 쓴 글이 첫 화면에 ${row.week}개 있습니다. 자리는 좁습니다.`;
 }
 
+/** Searched at least a fifth more than usual this week. */
+export const isRising = (row) => row.up !== null && row.up >= 1.2;
+
+const risingText = (row) => `이번 주 검색 ${Math.round((row.up - 1) * 100)}% 늘어남`;
+/** The same sentence on a folded row, with the rise when there is one. */
+export const rowLine = (row) => (isRising(row) ? `${risingText(row)} · ${proofLine(row)}` : proofLine(row));
+
 /** Short tags under the sentence. Only what was measured is said. */
 export function reasonTags(row) {
   return [
+    isRising(row) && risingText(row),
+    row.sold >= 100 && `첫 화면 상품 구매 ${row.sold.toLocaleString('ko-KR')}건`,
     row.volume > row.docs && '찾는 사람이 글보다 많음',
-    row.up !== null && row.up >= 1.2 && `이번 주 검색 ${Math.round((row.up - 1) * 100)}% 늘어남`,
     row.season && `${row.season} 철`,
   ].filter(Boolean);
 }
@@ -40,6 +48,12 @@ export function reasonTags(row) {
 /** Simple arithmetic, not a promise: 3% of the price, rounded down to ten won. */
 export const perSale = (price) => won(Math.floor(price * 0.03 / 10) * 10);
 export const priceText = won;
+
+/** What Naver prints next to the product. A mall that hides its purchases gets no number, never a zero. */
+export const boughtText = (product) => [
+  product.sold > 0 && `구매 ${product.sold.toLocaleString('ko-KR')}건`,
+  product.reviews > 0 && `후기 ${product.reviews.toLocaleString('ko-KR')}개`,
+].filter(Boolean).map((text) => ` · ${text}`).join('');
 
 /** When it was measured, said against the reader's clock. `old` = more than a day and a half: the page must be checked again. */
 export function measuredLabel(builtAt, now) {
@@ -55,7 +69,7 @@ export function measuredLabel(builtAt, now) {
 export function parseAffiliateNow(data) {
   if (data?.schemaVersion !== 1 || !Array.isArray(data.rows)) return null;
   const rows = data.rows.filter((row) => row?.keyword && row.volume > 0 && row.docs > 0 && Array.isArray(row.seats))
-    .map((row) => ({ ...row, categoryName: affiliateCategory({ shoppingCategory: row.category, name: `${row.keyword} ${row.product?.name ?? ''}` }) }));
+    .map((row) => ({ ...row, sold: Number(row.sold) || 0, categoryName: affiliateCategory({ shoppingCategory: row.category, name: `${row.keyword} ${row.product?.name ?? ''}` }) }));
   return rows.length ? { builtAt: String(data.builtAt ?? ''), looked: data.looked ?? null, rows } : null;
 }
 

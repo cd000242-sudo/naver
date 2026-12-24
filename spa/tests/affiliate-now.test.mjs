@@ -1,11 +1,11 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
-import { categoriesOf, measuredLabel, parseAffiliateNow, perSale, proofLine, reasonTags, spokenAge, withinDays } from '../src/lib/affiliateNow.mjs';
+import { boughtText, categoriesOf, isRising, measuredLabel, parseAffiliateNow, perSale, proofLine, reasonTags, rowLine, spokenAge, withinDays } from '../src/lib/affiliateNow.mjs';
 
 const read = (path) => readFileSync(new URL(path, import.meta.url), 'utf8');
 const row = (more = {}) => ({
-  keyword: '저압냄비', volume: 34_150, docs: 6749, category: '50000008', season: null, seat: 'open', week: 6, up: null, price: 199_000,
+  keyword: '저압냄비', volume: 34_150, docs: 6749, category: '50000008', season: null, seat: 'open', week: 6, up: null, price: 199_000, sold: 0,
   small: null, seats: [{ kind: 'blog', age: 1 }], product: null, ...more,
 });
 
@@ -18,8 +18,18 @@ test('the sentence only says what was measured', () => {
   assert.deepEqual([0.4, 1, 6].map(withinDays), ['쓴 그날', '쓴 지 하루 만에', '쓴 지 6일 안에']);
   assert.equal(proofLine(row()), '첫 화면 블로그 글 6개가 이번 주에 쓴 글입니다.');
   assert.match(proofLine(row({ seat: 'narrow', week: 1 })), /자리는 좁습니다/);
-  assert.deepEqual(reasonTags(row({ up: 1.4, season: '겨울' })), ['찾는 사람이 글보다 많음', '이번 주 검색 40% 늘어남', '겨울 철']);
+  assert.deepEqual(reasonTags(row({ up: 1.4, season: '겨울' })), ['이번 주 검색 40% 늘어남', '찾는 사람이 글보다 많음', '겨울 철']);
   assert.deepEqual(reasonTags(row({ docs: 90_000, up: 0.7 })), [], 'an unmeasured or falling trend is not dressed up');
+});
+
+test('purchases are said only when Naver shows them', () => {
+  assert.deepEqual(reasonTags(row({ sold: 1069 })), ['첫 화면 상품 구매 1,069건', '찾는 사람이 글보다 많음']);
+  assert.equal(boughtText({ sold: 608, reviews: 357 }), ' · 구매 608건 · 후기 357개');
+  assert.equal(boughtText({ sold: 0, reviews: 5197 }), ' · 후기 5,197개');
+  assert.equal(boughtText({ reviews: 0 }), '', 'a file without the number says nothing');
+  assert.deepEqual([null, 1.1, 1.2].map((up) => isRising(row({ up }))), [false, false, true]);
+  assert.match(rowLine(row({ up: 3.1 })), /^이번 주 검색 210% 늘어남 · 첫 화면/);
+  assert.equal(rowLine(row()), proofLine(row()));
 });
 
 test('one sale is plain arithmetic', () => {
