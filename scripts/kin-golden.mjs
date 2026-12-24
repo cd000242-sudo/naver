@@ -14,6 +14,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isWorthAnswering } from '../spa/src/lib/kinPicks.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DEST = path.join(ROOT, 'spa', 'public', 'data', 'kin-golden.json');
@@ -50,13 +51,13 @@ const RISING_MIN_DELTA = 20;
  * (사장님 지시 2026-08-20 "시드를 대폭 늘려, 하루에 어차피 할당량 다 못 써").
  * 전체 최신 목록은 초 단위로 흘러 조회가 쌓일 시간이 없는 풀이었다. 검색은
  * 며칠 된 최신을 날짜·답변수와 함께 주므로 조회수만 개별 실측하면 된다.
- * 시간대별로 24개씩 돌려 15분 크론 하루 96회면 전 시드를 여러 번 훑는다.
+ * 회차마다 SEEDS_PER_RUN 개씩 건너뛰며 돌려, 한나절이면 전 시드를 한 바퀴 돈다.
  */
 const HIDDEN_SEEDS = [
   // 소비·쇼핑
-  '환불', '취소', '오류', '교환', '반품', '배송', '배송지연', '품절', '재입고', '영수증',
+  // 중고 거래와 배송은 뺐다(2026-12-24) — 그 사람 물건, 그 사람 택배 이야기라 남이 답할 것이 없다.
+  '환불', '취소', '오류', '교환', '반품', '영수증', '선물추천', '하객룩', '다이어리', '케이크예약',
   'AS', '보증기간', '사은품', '쿠폰', '포인트', '멤버십', '구독취소', '자동결제', '결제오류', '무통장입금',
-  '중고거래', '당근', '번개장터', '중고나라', '직거래', '택배거래', '가품', '정품확인', '시세', '감정',
   // 금융
   '대출', '전세대출', '신용대출', '주택담보대출', '중도상환', '이자', '연체', '신용점수', '신용카드', '카드한도',
   '보험금', '실비보험', '보험해지', '보험청구', '자동차보험', '연금', '연금저축', 'IRP', '퇴직연금', '청약',
@@ -103,7 +104,9 @@ const HIDDEN_SEEDS = [
 ];
 /*
  * 회차당 시드 24 -> 36. 통과율이 낮으니 후보 풀부터 넓혀야 한다.
- * 시드는 시간대별로 돌아가며 뽑히므로 전 사전을 여전히 하루에 여러 번 훑는다.
+ *
+ * 시작 자리는 회차마다 36 씩 옮긴다(2026-12-24). 1 씩 옮기던 때는 하루 종일 사전의 같은 6분의 1만 훑어
+ * 판이 중고 거래와 배송 질문으로 찼다.
  */
 const SEEDS_PER_RUN = Number(process.env.KIN_SEEDS_PER_RUN || 36);
 
@@ -150,7 +153,7 @@ async function fetchRealtime() {
  * 거를 수 있다 — 페이지 개별 실측 예산이 전부 진짜 후보에 쓰인다.
  */
 async function fetchSearchCandidates() {
-  const startIdx = Math.floor(Date.now() / 3_600_000) % HIDDEN_SEEDS.length;
+  const startIdx = (Math.floor(Date.now() / 3_600_000) * SEEDS_PER_RUN) % HIDDEN_SEEDS.length;
   const seeds = Array.from({ length: SEEDS_PER_RUN }, (_v, i) => HIDDEN_SEEDS[(startIdx + i) % HIDDEN_SEEDS.length]);
   const freshFloor = Date.now() - HIDDEN_FRESH_DAYS * 24 * 3_600_000;
   const seen = new Set();
@@ -183,6 +186,8 @@ async function fetchSearchCandidates() {
         if (/ico_pro/.test(block)) continue;
         if (!link || !title || !date[1] || answers === undefined) continue;
         if (num(answers) > HIDDEN_MAX_ANSWERS) continue;
+        // 답할 수 없는 물음에 질문 페이지를 여는 몫을 쓰지 않는다.
+        if (!isWorthAnswering(title)) continue;
         if (Date.parse(`${date[1]}-${date[2]}-${date[3]}`) < freshFloor) continue;
         const cleanLink = link.replace(/&amp;/g, '&');
         const docId = docIdOf(cleanLink);
@@ -245,6 +250,14 @@ function parseAskedAt(html) {
   return null;
 }
 
+const ENTITIES = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", '#39': "'", '#039': "'", nbsp: ' ' };
+/** 목록은 제목을 "...." 로 자르고 답변 조각을 요약으로 준다. 온전한 제목과 질문 본문은 질문 페이지에 있다. */
+export function readOwnWords(html) {
+  const meta = (name) => ((String(html).match(new RegExp(`<meta property="og:${name}" content="([^"]*)"`)) || [])[1] || '')
+    .replace(/&(#?\w+);/g, (whole, code) => ENTITIES[code] ?? whole).replace(/\s+/g, ' ').trim();
+  return { title: meta('title'), body: meta('description').slice(0, 300) };
+}
+
 /** 질문 페이지에서 조회수·답변수·작성일 실측 — enrich 의 검증된 마크업 패턴 그대로. */
 async function fetchStats(link) {
   try {
@@ -255,9 +268,10 @@ async function fetchStats(link) {
       views: views === undefined ? null : num(views),
       answers: answers === undefined ? null : num(answers),
       askedAt: parseAskedAt(html),
+      ...readOwnWords(html),
     };
   } catch {
-    return { views: null, answers: null, askedAt: null };
+    return { views: null, answers: null, askedAt: null, title: '', body: '' };
   }
 }
 
@@ -271,6 +285,8 @@ async function main() {
   for (const item of realtime) {
     const stats = await fetchStats(item.link);
     if (stats.askedAt) item.askedAt = stats.askedAt;
+    if (stats.title) item.title = stats.title;
+    if (stats.body) item.summary = stats.body;
     if (typeof stats.answers === 'number') item.answers = stats.answers;
     await sleep(100);
   }
@@ -297,7 +313,7 @@ async function main() {
        */
       if (!stats.askedAt) continue;
       // 답변수는 페이지 실측이 더 최신이다 — 검색 스냅샷 이후 붙었을 수 있다.
-      hiddenPool.push({ ...q, askedAt: stats.askedAt, askedAtVerified: true, views: stats.views, answers: stats.answers ?? q.answers });
+      hiddenPool.push({ ...q, title: stats.title || q.title, summary: stats.body || q.summary, askedAt: stats.askedAt, askedAtVerified: true, views: stats.views, answers: stats.answers ?? q.answers });
     }
     await sleep(120);
   }
@@ -337,6 +353,7 @@ async function main() {
      */
     .filter((q) => q.askedAtVerified)
     .filter((q) => q.askedAt && Date.parse(q.askedAt.replace(/\./g, '-')) >= freshFloorMs)
+    .filter((q) => isWorthAnswering(q.title))
     .filter((q) => !currentIds.has(docIdOf(q.link)));
   const hidden = [...freshHidden.map(withLife), ...carried]
     .filter((q) => (q.staleRuns || 0) < STALE_RUNS_DROP)
@@ -393,4 +410,4 @@ async function main() {
   console.log(`저장: ${DEST}`);
 }
 
-main().catch((error) => { console.error('지식인 황금질문 수집 실패:', error); process.exit(1); });
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main().catch((error) => { console.error('지식인 황금질문 수집 실패:', error); process.exit(1); });

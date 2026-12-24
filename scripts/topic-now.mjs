@@ -16,6 +16,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchDailyTrends, hasDatalabCredentials } from './lib/naver-datalab.mjs';
 import { fetchDocumentCount, fetchVolumes, missingNaverCredentials, sleep } from './lib/naver-measure.mjs';
+import { openMeasureCache } from './lib/measure-cache.mjs';
 import { DATALAB_DAILY_CAP, DATALAB_GROUPS_PER_CALL, buildBoard, chunk, hasMeasurements, isDue, kstDateKey, pickCandidates, trendWindow, usedToday } from './lib/topic-now-core.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -43,13 +44,20 @@ async function measureVolumes(keywords) {
   return volumes;
 }
 
+/** All posts ever written barely move within a day, so a count is asked again only after 12 hours (the daily limit is shared). */
 async function measureDocs(keywords) {
   const docs = new Map();
+  const cache = openMeasureCache(join(ROOT, '.cache', 'naver-measures.json'));
   for (const keyword of keywords) {
-    const total = await fetchDocumentCount(keyword);
+    const key = `total:${compact(keyword)}`;
+    const known = cache.get(key, 12 * 3_600_000);
+    const total = known ?? await fetchDocumentCount(keyword);
     if (Number.isFinite(total)) docs.set(compact(keyword), total);
+    if (known !== undefined) continue;
+    if (Number.isFinite(total)) cache.set(key, total);
     await sleep(110); // the blog search API rejects bursts (429)
   }
+  cache.save();
   return docs;
 }
 

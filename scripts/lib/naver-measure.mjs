@@ -121,26 +121,44 @@ export async function fetchVolumeDetails(keywords) {
     }
 }
 
-/** 블로그 문서 총건수 — 이게 곧 경쟁이다. */
-export async function fetchDocumentCount(keyword) {
-    const qs = `query=${encodeURIComponent(keyword)}&display=1`;
+/** 블로그 검색 한 번. 인증 실패와 한도(429)는 다음 키로 넘긴다 — 개발자센터와 HUB 는 앱이 달라 한도가 따로다(2026-11-03). */
+async function searchBlog(qs) {
     const creds = searchCredentials();
     for (let index = 0; index < creds.length; index += 1) {
         try {
             const response = await fetch(creds[index].url('blog', qs), { headers: creds[index].headers });
             if (!response.ok) {
-                // 인증 실패와 한도(429)는 다음 키로 넘긴다 — 개발자센터와 HUB 는 앱이 달라 한도가 따로다(2026-11-03).
                 if ([401, 403, 404, 429].includes(response.status) && index < creds.length - 1) continue;
                 return null;
             }
-            const data = await response.json();
-            const total = Number(data.total);
-            return Number.isFinite(total) ? total : null;
+            return await response.json();
         } catch {
             return null;
         }
     }
     return null;
+}
+
+/** 블로그 문서 총건수 — 이게 곧 경쟁이다. */
+export async function fetchDocumentCount(keyword) {
+    const data = await searchBlog(`query=${encodeURIComponent(keyword)}&display=1`);
+    const total = Number(data?.total);
+    return data && Number.isFinite(total) ? total : null;
+}
+
+/**
+ * 지금까지 쌓인 글과 **최근 7일에 새로 올라온 글**(2026-12-24). 조회는 똑같이 한 번이다.
+ * 새로 뜬 소재는 전체 글 수로는 빈자리가 안 보인다 — 옛 글이 섞이기 때문이다.
+ * week 는 100 에서 멈춘다(한 번에 100개까지만 준다). 못 재면 null.
+ */
+export async function fetchBlogSupply(keyword, now = Date.now()) {
+    const data = await searchBlog(`query=${encodeURIComponent(keyword)}&display=100&sort=date`);
+    const total = Number(data?.total);
+    if (!data || !Number.isFinite(total)) return null;
+    // 글 날짜는 한국 날짜(20261224)로 온다.
+    const since = new Date(now + 9 * 3_600_000 - 6 * 86_400_000).toISOString().slice(0, 10).replace(/-/g, '');
+    const week = (data.items || []).filter((item) => String(item.postdate || '') >= since).length;
+    return { total, week };
 }
 
 /**
