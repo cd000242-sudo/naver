@@ -43,7 +43,7 @@ export default function BriefsNow({ onAnalyze }: { onAnalyze?: (keyword: string)
             {rows.length > 0 ? (
                 <PickBoard
                     id="briefs-now" title="오늘의 뉴스 글감" items={rows} keyOf={(row) => row.key} groups={GROUPS} groupLabel="분야"
-                    lead={<>오늘 기사에서 원문까지 확인한 것만 골라, 많이 찾는 말부터 놓았습니다. <span className={measured.old ? 'is-old' : ''}>{measured.text}</span></>}
+                    lead={<>최근 기사에서 원문까지 확인한 것만 골라, 많이 찾는 말부터 놓았습니다. <span className={measured.old ? 'is-old' : ''}>{measured.text}</span></>}
                     renderRow={(row) => <BriefRowLine brief={row.brief} />}
                     renderCard={(row) => <BriefNowCard key={row.key} brief={row.brief} onAnalyze={onAnalyze} />}
                 />
