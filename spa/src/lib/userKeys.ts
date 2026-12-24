@@ -145,7 +145,7 @@ export const KEY_GROUPS: readonly KeyGroup[] = [
         desc: '내 스페이스 ID를 넣으면 상품별 링크발급 화면으로 바로 갑니다. 브랜드커넥트에 로그인한 뒤 주소창의 숫자를 복사하세요 — brandconnect.naver.com/[이 숫자]/affiliate/products',
         issueUrl: 'https://brandconnect.naver.com/',
         fields: [
-            { key: 'brandconnectSpaceId', label: '내 스페이스 ID', secret: false, placeholder: '876491907827712', minLength: 8 },
+            { key: 'brandconnectSpaceId', label: '내 스페이스 ID', secret: false, placeholder: '숫자만 붙여 넣기', minLength: 8 },
         ],
     },
     {

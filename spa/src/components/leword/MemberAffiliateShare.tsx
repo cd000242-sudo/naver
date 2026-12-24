@@ -85,7 +85,7 @@ function ProductShare({ member, lane, name, image, canonical, sourceUrl, scope }
     const packet = shareContent(name, link, imageUrl);
     const instructions = {
         coupang: '본인 쿠팡 파트너스에서 상품명을 검색하거나, 복사한 상품 주소로 간편 링크를 만드세요.',
-        toss: '본인 쉐어링크의 상품 조회에서 상품을 찾아 발급하세요. 토스 앱에서는 상품 상세의 공유 메뉴를 이용하세요.',
+        toss: '본인 쉐어링크의 추천 링크에서 상품을 찾아 발급하세요. 토스 앱에서는 상품 상세의 공유 메뉴를 이용하세요.',
         brandconnect: '본인 스페이스의 쇼핑 커넥트 → 상품 찾기에서 상품명을 검색한 뒤 링크를 발급하세요.',
     };
     const platform = { coupang: '쿠팡 파트너스', toss: '토스 쉐어링크', brandconnect: '브랜드커넥트' }[lane];
@@ -95,7 +95,7 @@ function ProductShare({ member, lane, name, image, canonical, sourceUrl, scope }
         <summary style={{ cursor: 'pointer', padding: '8px 0', fontWeight: 700 }}>내 제휴 링크 · 상품 이미지 {link && '✓'}</summary>
         <div style={{ display: 'grid', gap: 8 }}>
             <div style={controls}>
-                <a className="lw-act lw-act-gold" href={officialIssueUrl(lane, keys.brandconnectSpaceId)} target="_blank" rel="noreferrer">{platform}에서 내 링크 발급 ↗</a>
+                <a className="lw-act lw-act-gold" href={officialIssueUrl(lane, keys.brandconnectSpaceId, name)} target="_blank" rel="noreferrer">{platform}에서 내 링크 발급 ↗</a>
                 <button type="button" className="lw-mini" style={actionStyle} onClick={() => void copy(name, '상품명을 복사했습니다.')}>상품명 복사</button>
                 {lane === 'coupang' && canonical && <button type="button" className="lw-mini" style={actionStyle}
                     onClick={() => void copy(canonical, '쿠팡 원본 상품 주소를 복사했습니다.')}>상품 주소 복사</button>}

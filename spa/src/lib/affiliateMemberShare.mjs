@@ -42,11 +42,16 @@ export function shareStorageKey(member, lane, { productId, canonical, brand, nam
   return identity ? 'leword.affiliate.share.v1.' + JSON.stringify([member, lane, ...identity]) : '';
 }
 
-export function officialIssueUrl(lane, spaceId = '') {
+/** Where a member issues their own link. With a space ID and a search word, Brand Connect opens on that search. */
+export function officialIssueUrl(lane, spaceId = '', query = '') {
   if (lane === 'coupang') return 'https://partners.coupang.com/';
-  if (lane === 'toss') return 'https://sharelink.toss.im/links/recommended-products';
-  if (lane === 'brandconnect') return /^[\w-]+$/.test(spaceId)
-    ? 'https://brandconnect.naver.com/' + spaceId + '/affiliate/products' : 'https://brandconnect.naver.com/';
+  if (lane === 'toss') return 'https://sharelink.toss.im/links/best-ranking';
+  if (lane === 'brandconnect') {
+    if (!/^[\w-]+$/.test(spaceId)) return 'https://brandconnect.naver.com/';
+    const products = 'https://brandconnect.naver.com/' + spaceId + '/affiliate/products';
+    const word = String(query || '').trim();
+    return word ? products + '/search?query=' + encodeURIComponent(word) + '&tab=product' : products;
+  }
   return '';
 }
 

@@ -25,7 +25,7 @@ export default function NowCard({ row, onPlan, onAnalyze }: { row: NowRow; onPla
                         </span>
                     </p>
                 )}
-                <IssueLinks key={row.keyword} name={product?.name || row.keyword} />
+                <IssueLinks key={row.keyword} name={product?.name || row.keyword} keyword={row.keyword} />
                 <div className="nw-actions">
                     <button type="button" className="is-main" onClick={() => onPlan(row.keyword)}>제목부터 글 설계하기</button>
                     <a href={`https://m.search.naver.com/search.naver?query=${encodeURIComponent(row.keyword)}`} target="_blank" rel="noreferrer">첫 화면 직접 보기 ↗</a>

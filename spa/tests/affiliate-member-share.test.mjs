@@ -39,9 +39,16 @@ test('stored referral is specific to member, platform and product even with dupl
 
 test('all three official consoles work without API keys or a Naver space ID', () => {
   assert.equal(officialIssueUrl('coupang'), 'https://partners.coupang.com/');
-  assert.equal(officialIssueUrl('toss'), 'https://sharelink.toss.im/links/recommended-products');
+  assert.equal(officialIssueUrl('toss'), 'https://sharelink.toss.im/links/best-ranking');
   assert.equal(officialIssueUrl('brandconnect'), 'https://brandconnect.naver.com/');
   assert.equal(officialIssueUrl('brandconnect', 'my-space'), 'https://brandconnect.naver.com/my-space/affiliate/products');
+});
+
+test('brand connect opens on the search word only inside the member’s own space', () => {
+  assert.equal(officialIssueUrl('brandconnect', '12345678', ' 풍년 압력밥솥&x=1 '),
+    'https://brandconnect.naver.com/12345678/affiliate/products/search?query=' + encodeURIComponent('풍년 압력밥솥&x=1') + '&tab=product');
+  assert.equal(officialIssueUrl('brandconnect', '', '풍년압력밥솥'), 'https://brandconnect.naver.com/');
+  assert.equal(officialIssueUrl('toss', '12345678', '풍년압력밥솥'), 'https://sharelink.toss.im/links/best-ranking');
 });
 
 test('쿠팡과 토스의 상품명이 들어 있는 복사 문구에서 플랫폼별 링크 하나만 가져온다', () => {

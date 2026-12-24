@@ -89,6 +89,7 @@
     color: inherit; font-size: 16px; font-weight: 700; text-decoration: none; transition: background-color 160ms;
 }
 .nw-issue a:hover { background: rgba(29, 22, 5, 0.1); }
+.nw-issue small a.nw-plain { display: inline; min-height: 0; padding: 0; border: 0; font-size: inherit; text-decoration: underline; }
 .nw-issue small { display: block; margin-top: 8px; font-size: 15px; line-height: 1.5; }
 .nw-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; }
 .nw-actions > * {
