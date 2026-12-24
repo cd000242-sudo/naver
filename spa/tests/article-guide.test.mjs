@@ -20,7 +20,7 @@ function cardHtml(extra = {}, made = []) {
 
 test('빈 카드도 제목 초안과 프롬프트를 즉시 제공하고 실측·AI로 오인시키지 않는다', () => {
     const html = cardHtml();
-    for (const word of ['제목 초안', '지금 제목 만들기', '이렇게 쓰세요', '반드시 들어갈 내용', '넣지 않을 내용', '검색', '홈판', '이미지 추천', '전체 프롬프트 복사', '이미지 프롬프트 복사']) assert.ok(html.includes(word), word);
+    for (const word of ['제목 초안', '지금 제목 만들기', '이 순서대로 쓰세요', '이 글의 각도', '대표 사진', '첫 문단', '소제목 차례', '맺음', '피할 것', '올리기 전 확인', '작성 지시문 복사']) assert.ok(html.includes(word), word);
     assert.doesNotMatch(html, /작성 안내 준비 중|회차가 제목을|네이버 자동완성|월 검색량|검색 추이 그래프 준비 중/);
 });
 
@@ -31,7 +31,7 @@ test('구독으로 만든 제목과 정기판 제목을 중복 없이 우선 사
     const board = cardHtml({ homeTitles: Array.from({length:20}, (_,i) => '정기 제목 ' + i), searchTargets:['벚꽃 개화'] }, ['내 제목 한 줄']);
     assert.match(board, /정기 제목 0/);
     assert.match(board, /나머지 15개 더 보기/);
-    assert.match(board, /네이버 자동완성/);
+    assert.match(board, /같이 찾는 말<\/span><strong>벚꽃 개화/);
     assert.doesNotMatch(board, /내 제목 한 줄|지금 제목 만들기/);
 });
 
@@ -123,8 +123,8 @@ test('실제 조회한 같은 주제의 블로그 탭 제목만 비교 자료로
 
 test('편집자 추천 한 줄과 주제별 제안이 함께 있을 때 모든 제목을 선택할 수 있다', () => {
     const html = cardHtml({ homeTitle:'편집자 제목입니다' });
-    assert.equal((html.match(/<option /g) || []).length,4);
-    assert.ok(html.includes('편집자 제목입니다'));
+    assert.match(html, /hfb-title-row editor"><span>편집자 제목<\/span><p>편집자 제목입니다/);
+    assert.ok((html.match(/class="hfb-title-row/g) || []).length >= 4);
 });
 
 test('시술 비용 질문은 단위·포함 내역과 동일 조건 비교가 본문과 장면에 이어진다', () => {

@@ -7,7 +7,7 @@ import { benchmarkTime, metricText, type BenchmarkSource } from '../../../lib/ho
  */
 const PLATFORM:Record<string,string>={'naver-blog':'네이버 블로그',youtube:'유튜브',instagram:'인스타그램','news-ranking':'뉴스',community:'커뮤니티'};
 const FIRST_SHOWN=3;
-function Thumb({s,label}:{s:BenchmarkSource;label:string}) {
+export function Thumb({s,label}:{s:BenchmarkSource;label:string}) {
  const [broken,setBroken]=useState(false);
  if (s.image&&!broken) return <img src={s.image} alt="" loading="lazy" decoding="async" referrerPolicy="no-referrer" onError={()=>setBroken(true)}/>;
  return <span className="hfb-src-fallback" aria-hidden="true"><b>{Array.from(s.name||label)[0]||'·'}</b><small>{label}</small></span>;

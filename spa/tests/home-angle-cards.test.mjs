@@ -29,16 +29,18 @@ function renderCard(c,angleIndex=index,ready=true){
  const mod={exports:{}};
  const {outputText}=ts.transpileModule(source,{compilerOptions:{module:ts.ModuleKind.CommonJS,jsx:ts.JsxEmit.ReactJSX,target:ts.ScriptTarget.ES2020}});
  new Function('require','module','exports',outputText)(id=>{
-  if(id.endsWith('/homeAngle'))return {homeAngle:(received,story)=>{
+  if(id.endsWith('/homeAngle'))return {angleText:()=>'작성 지시문',homeAngle:(received,story)=>{
    assert.equal(received,index);output.story=story;
    return {ready,title:'선택한 심층 제목',question:'선택한 질문',payoff:'첫 문단의 답변',reason:'대표 장면'};
   }};
-  if(id.endsWith('/HomeAnglePanel'))return {HomeAnglePanel:({angle,baseText})=>{output.base=baseText;return React.createElement('section',null,angle.title);}};
+  if(id.endsWith('/HomeAnglePanel'))return {HomeAnglePanel:({angle})=>{return React.createElement('section',null,angle.title);}};
   if(!id.startsWith('.'))return require(id);
   const ext=['','.ts','.tsx','.js','.mjs'].find(s=>existsSync(new URL(id+s,component)));
   return load(id+ext,component);
  },mod,mod.exports);
  output.html=renderToStaticMarkup(React.createElement(mod.exports.default,{candidate:c,angleIndex}));
+ // What the writing guide receives from this card.
+ const {titles:_titles,...own}=output.story?.brief??{};output.base=JSON.stringify(own);
  return output;
 }
 
@@ -70,8 +72,9 @@ test('공개 자료 로딩과 검토 단계에도 일반 작성 가이드와 제
  const card=candidate({homeTitles:[]});
  for(const data of [renderCard(card,null),renderCard(card,index,false)]){
   assert.match(data.html,/지금 제목 만들기/);
-  assert.match(data.html,/검색과 홈판 글쓰기 가이드/);
  }
+ // Without the evidence index the card still shows the whole order of writing.
+ assert.match(renderCard(card,null).html,/이 순서대로 쓰세요/);
  const board=readFileSync(new URL('./HomefeedBenchmarkBoard.tsx',component),'utf8');
  assert.match(board,/onAngleIndex=\{setAngleIndex\}/);
  assert.match(board,/<HomefeedBenchmarkCard [^>]*angleIndex=\{angleIndex\}/);

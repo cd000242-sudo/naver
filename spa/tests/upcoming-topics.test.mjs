@@ -41,20 +41,3 @@ test('시각 표시 — 오늘 · 내일 · D-n (KST), 날짜만 있는 예정�
   assert.equal(whenLabel({ startsAt: '2026-10-14T11:00:00Z', dateOnly: false }, now), 'D-3 · 10/14(수) 20:00');
   assert.equal(whenLabel({ startsAt: '2026-10-12T15:00:00Z', dateOnly: true }, now), 'D-2 · 10/13(화)');
 });
-
-test('배선 — 홈판 탭 맨 위에 미리 써 둘 소재 칸 · 잰 사실만(확률 · 예상 문구 없음)', () => {
-  const boardSrc = readFileSync(new URL('../src/components/leword/homefeed/HomefeedBenchmarkBoard.tsx', import.meta.url), 'utf8');
-  assert.match(boardSrc, /<UpcomingTopicsPanel\s*\/>/);
-  const panel = readFileSync(new URL('../src/components/leword/homefeed/UpcomingTopicsPanel.tsx', import.meta.url), 'utf8');
-  assert.match(panel, /\/data\/upcoming-topics\.json/);
-  assert.match(panel, /미리 써 둘 소재/);
-  assert.doesNotMatch(panel, /확률|예상\s*(트래픽|수익|방문)|뜰\s*가능성/);
-});
-
-// 2026-10-11 사장님 "미리 선점은 접었다 폈다 할 수 있게, 처음에는 접어 놔"
-test('미리 써 둘 소재 칸 — 처음엔 접힘, 머리줄 버튼(aria-expanded)으로 펼친다', () => {
-  const panel = readFileSync(new URL('../src/components/leword/homefeed/UpcomingTopicsPanel.tsx', import.meta.url), 'utf8');
-  assert.match(panel, /const \[open, setOpen\] = useState\(false\)/);
-  assert.match(panel, /aria-expanded=\{open\}/);
-  assert.match(panel, /\{open && </);
-});

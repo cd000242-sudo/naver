@@ -69,14 +69,16 @@ test('황금 카드에 판정 문장 · 해결할 문제 · 행동 제목 · 벤
 });
 
 // 2026-10-22 사장님 "리더남 홈판 추천에는 그래프가 안 나오네요 · 벤치마크로 들고 와도 어떻게 활용해야 성과가 나는지 모르겠다"
-test('홈판 카드에 그래프와 성과 내는 순서, 애드센스 카드에도 성과 내는 순서, 두 판 맨 위에 활용 순서', () => {
+// 2026-12-24 사장님 "벤치마크를 성과로 바꾸는 순서도 빼 줘" — 홈판 쪽은 카드마다 「이 순서대로 쓰세요」 하나만 남긴다.
+test('홈판 카드에 그래프와 쓰는 순서, 애드센스 카드와 판에는 성과 내는 순서', () => {
   const card = readFileSync(new URL('../src/components/leword/homefeed/HomefeedBenchmarkCard.tsx', import.meta.url), 'utf8');
   assert.match(card, /<DemandBlock c=\{/);
-  assert.match(card, /<BenchmarkPlaybook steps=\{/);
+  assert.match(card, /<HomeSteps input=\{own\}\/>/);
+  assert.match(card, /<DemandStep demand=\{enrich\?\.demand\}/);
   assert.match(card, /trackUrl\(searchQuery\|\|c\.keyword\)/);
   assert.match(card, /const searchQuery=c\.searchTargets\[0\]\|\|'';/);
   const board = readFileSync(new URL('../src/components/leword/homefeed/HomefeedBenchmarkBoard.tsx', import.meta.url), 'utf8');
-  assert.match(board, /<BenchmarkHowTo kind="homefeed" \/>/);
+  assert.doesNotMatch(board, /<BenchmarkHowTo/);
   assert.match(board, /enrich=\{c\.searchTargets\[0\]\?enrich\.get\(enrichKey\(c\.searchTargets\[0\]\)\):undefined\}/);
   const ads = readFileSync(new URL('../src/components/leword/adsense/AdsenseBenchmarkBoard.tsx', import.meta.url), 'utf8');
   assert.match(ads, /<BenchmarkHowTo kind="adsense" \/>/);

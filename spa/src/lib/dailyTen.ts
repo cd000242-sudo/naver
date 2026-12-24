@@ -1,6 +1,6 @@
 import {source,rec,time,count,unsafe,observedRise,type Source,type Rise} from './dailySignals';
 export {observedRise} from './dailySignals';
-import {eligibleHeadline,homeAngle,createAngleIndex,reviewedNote,angleText,type AngleIndex,type HomeAngle} from './homeAngle';
+import {eligibleHeadline,homeAngle,createAngleIndex,reviewedNote,writtenTitles,angleText,searchAngleText,type AngleIndex,type HomeAngle} from './homeAngle';
 import {articleMedia,exampleFor,mediaBrief,type ArticleMedia} from './dailyMedia';
 import {sectionBrief} from './dailySectionImages';
 import { canonicalPostUrl, type DailyProof } from './dailyProof';
@@ -78,7 +78,8 @@ function withGuide(s:DailyStory,idx:AngleIndex,feed:boolean):DailyStory{
     if(!a||(!feed&&!a.ready&&!a.paragraphs)){
         return {...s,plan:{...s.plan,text:s.plan.text+mediaBrief(s.media)+sectionBrief(s)}};
     }
-    const why=[s.why[0].split('. ')[0]+'. '+a.question,...s.why.slice(1)];
+    // A question made from a template says nothing about this post, so only a checked question is added to the reason.
+    const why=[s.why[0].split('. ')[0]+'.'+(feed&&!a.ready?'':' '+a.question),...s.why.slice(1)];
     const seoTitle=norm(a.question).includes(norm(a.keyword))?a.question:a.keyword+', '+a.question;
     const plan:DailyPlan={
         hook:{title:a.title,reason:a.reason,payoff:a.payoff,stop:a.visual,thumb:a.keyword},
@@ -88,11 +89,13 @@ function withGuide(s:DailyStory,idx:AngleIndex,feed:boolean):DailyStory{
         avoid:[a.avoid,'원문 표현 복제, 가짜 인용, 확인하지 않은 체험담, 노출 보장'],text:'',
     };
     const story={...s,angle:a,keyword:a.keyword,category:a.category,plan,why};
-    const guideExtra=['【오늘 쓸 근거】',...why,'검색 제목 후보　'+seoTitle,
+    const others=s.sources.filter(p=>p.url!==s.url).map(p=>'관련 글 · 별도 확인　'+p.url);
+    // The home-feed guide already says how to write, so only today's evidence is added to it.
+    const guideExtra=feed?['【오늘 쓸 근거】',...why,...others].join('\n')+(s.media.scene?mediaBrief(s.media):''):['【오늘 쓸 근거】',...why,'검색 제목 후보　'+seoTitle,
         '첫 문단에서 답을 준 뒤 소제목마다 원문 근거를 붙이세요. 검색어는 제목과 답변에 자연스럽게만 넣으세요.',
-        ...plan.verify.slice(1),...s.sources.filter(p=>p.url!==s.url).map(p=>'관련 글 · 별도 확인　'+p.url)
+        ...plan.verify.slice(1),...others
     ].join('\n')+(!a.photo||s.media.scene?mediaBrief(s.media):'')+(a.photo?.photos.length===4?'':sectionBrief(story));
-    plan.text=angleText(a)+'\n\n'+guideExtra;
+    plan.text=(feed?angleText:searchAngleText)(a)+'\n\n'+guideExtra;
     return {...story,guideExtra};
 }
 
@@ -150,7 +153,8 @@ export function selectTen(index:unknown,advisor:unknown,now:number,topic='전체
             score:priority(plan,proof,rise,measure,sources.length,now)});
     }
     // Rank only current, independently eligible posts. Resolve direct placements before filling open slots.
-    const evidence=(s:DailyStory)=>reviewedNote(s.url,s.title)?2:idx.articles.get(s.url)?.title===s.title?1:0;
+    // A post that already has a title written for it comes before one that only has a template draft.
+    const evidence=(s:DailyStory)=>reviewedNote(s.url,s.title)?3:writtenTitles(idx,s).length?2:idx.articles.get(s.url)?.title===s.title?1:0;
     const depth=(a:DailyStory,b:DailyStory)=>evidence(b)-evidence(a);
     pool.sort((a,b)=>depth(a,b)||b.score-a.score||(b.rise?.toAt??0)-(a.rise?.toAt??0)||a.url.localeCompare(b.url));
     const picked:DailyStory[]=[],seen=new Set<string>();

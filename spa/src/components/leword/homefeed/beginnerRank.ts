@@ -5,7 +5,7 @@
  * long homefeed-top history, which for a new blogger is a head-on fight with big blogs. This order uses only fields the
  * board already carries; the data format is not changed.
  *
- *   score = guide * 100 - channels * 10 - tops * 2 - (risky ? 1000 : 0)
+ *   score = guide * 100 - channels * 10 - tops * 2 - (search ? 250 : 0) - (risky ? 1000 : 0)
  *
  *   guide    writingDirection present = 2, plus homeTitles (or the editor homeTitle) present = 1  -> 0..3
  *            The guide weight (100) is larger than any competition penalty (max 50 + 40), so a card without a guide
@@ -14,18 +14,24 @@
  *   tops     highest `homefeedTops` among the card's sources (0..20, capped at 20) = the source blog's recent homefeed-top
  *            count measured by the advisor. Lower = the topic did not come from a homefeed regular.
  *   risky    stale status, or a flag the board already raises against beginners: private-person, sponsored,
- *            sensitive-claim. These cards go to the very end.
+ *            sensitive-claim, or a same-day quiz answer (searched, never browsed). These cards go to the very end.
+ *   search   the writing guide judged that people look this subject up rather than meet it on the home feed (2026-12-24:
+ *            177 of 1,000 cards). Such a card goes below the guided home-feed cards of its topic.
  *
  * Ties keep the incoming order (stable sort), so the hourly shuffle still spreads readers across equal cards.
  */
 import { useCallback, useState } from 'react';
 import type { BenchmarkCandidate } from '../../../lib/homefeedBenchmarkModel.mjs';
+import { readDirection } from '../../../lib/homeDirection';
 
 const RISK_FLAGS = new Set(['private-person', 'sponsored', 'sensitive-claim']);
 const MAX_CHANNELS = 5;
 const MAX_TOPS = 20;
 
-type Rankable = Pick<BenchmarkCandidate, 'writingDirection' | 'homeTitles' | 'homeTitle' | 'sources' | 'flags' | 'status'>;
+/** "○○ 퀴즈 정답" posts are looked up for one day and do not travel on the home feed. */
+const QUIZ_ANSWER = /(?:퀴즈|챌린지).*정답|정답.*(?:퀴즈|챌린지)/;
+
+type Rankable = Pick<BenchmarkCandidate, 'title' | 'writingDirection' | 'homeTitles' | 'homeTitle' | 'sources' | 'flags' | 'status'>;
 
 export function channelCount(c: Pick<BenchmarkCandidate, 'sources'>): number {
     return new Set(c.sources.map((s) => s.id || s.url || s.name)).size;
@@ -46,7 +52,8 @@ export function isRiskyForBeginner(c: Pick<BenchmarkCandidate, 'flags' | 'status
 export function beginnerScore(c: Rankable): number {
     const channels = Math.min(Math.max(channelCount(c), 1), MAX_CHANNELS);
     const tops = Math.min(sourceTops(c), MAX_TOPS);
-    return guideLevel(c) * 100 - channels * 10 - tops * 2 - (isRiskyForBeginner(c) ? 1000 : 0);
+    const search = readDirection(c.writingDirection).searchFirst ? 250 : 0;
+    return guideLevel(c) * 100 - channels * 10 - tops * 2 - search - (isRiskyForBeginner(c) || QUIZ_ANSWER.test(c.title) ? 1000 : 0);
 }
 
 /** Returns a new array in beginner order; the input is not changed. */

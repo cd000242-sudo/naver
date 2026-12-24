@@ -40,7 +40,11 @@ test('실측 신호를 화면에 — 출처 블로그 홈판 상위 횟수 배�
   const tiles = readFileSync(new URL('../src/components/leword/homefeed/BenchmarkSources.tsx', import.meta.url), 'utf8');
   assert.match(tiles, /홈판 상위 \{tops\}회/);
   const card = readFileSync(new URL('../src/components/leword/homefeed/HomefeedBenchmarkCard.tsx', import.meta.url), 'utf8');
-  assert.match(card, /label:'언제 올릴지'/);
+  // 2026-12-24 안내를 하나로 합치면서 발행 시각 실측은 「이 순서대로 쓰세요」의 마지막 칸으로 옮겼다.
+  assert.match(card, /<HomeSteps input=\{own\}\/>/);
+  const steps = readFileSync(new URL('../src/lib/homeWriting.ts', import.meta.url), 'utf8');
+  assert.match(steps, /저녁 6시~새벽 3시/);
+  assert.match(steps, /아침 6~9시/);
   const board = normalizeBenchmarkBoard({ schemaVersion: 1, generatedAt: '2026-10-22T00:00:00.000Z', sources: [], homefeedTopBlogs: { abc: 3, 'bad id!': 2, zero: 0 }, candidates: [{ id: 'c', keyword: 'k', title: 't', status: 'review-now', sources: [{ id: 's', name: 'n', url: 'https://blog.naver.com/a/1', title: '글', homefeedTops: 3 }] }] });
   assert.deepEqual(board.homefeedTopBlogs, { abc: 3 });
   assert.equal(board.candidates[0].sources[0].homefeedTops, 3);

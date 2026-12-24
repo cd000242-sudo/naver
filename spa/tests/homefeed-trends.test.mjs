@@ -34,16 +34,11 @@ test('판 정리(normalizeBenchmarkBoard)가 trends 를 버리지 않는다', ()
   assert.equal(old.trends, null, 'trends 없는 옛 판도 그대로 읽힌다');
 });
 
-test('보드 맨 위에 흐름 판이 붙고, 분야를 누르면 카드가 그 분야로 걸러진다', () => {
+// 2026-12-24 사장님 "스피드체크는 빼도 될 듯 · 미리 써 둘 소재랑 성과로 바꾸는 순서도 빼 주고 · 오늘의 홈판 흐름도 빼 줘"
+test('홈판 탭에는 흐름 · 뉴스 속도 · 미리 써 둘 소재 · 활용 순서 판이 없다', () => {
   const board = read('../src/components/leword/homefeed/HomefeedBenchmarkBoard.tsx');
-  assert.match(board, /<HomefeedTrendsPanel/);
-  assert.match(board, /onPickCategory=\{\(name\)=>\{ ?setCategory\(name\)/);
-  const panel = read('../src/components/leword/homefeed/HomefeedTrendsPanel.tsx');
-  assert.match(panel, /오늘 자주 뜨는 홈판 주제/);
-  assert.match(panel, /고수 블로거/);
-  assert.match(panel, /우리는 이렇게/);
-  // 추정치 금지 — 확률 · 예상 문구를 쓰지 않는다.
-  assert.doesNotMatch(panel, /확률|예상 (조회|트래픽|수익)/);
+  assert.doesNotMatch(board, /HomefeedTrendsPanel|HomefeedSpeedPanel|UpcomingTopicsPanel|BenchmarkHowTo/);
+  assert.match(board, /<HomefeedSections/);
 });
 
 /*
@@ -67,7 +62,8 @@ test('홈판 화면 모델은 출처 · 카드를 300에서 자르지 않는다 
 test('홈판 벤치마크는 정기 판을 먼저 그리고 실시간 판은 뒤에서 바꿔 끼운다', () => {
   const board = read('../src/components/leword/homefeed/HomefeedBenchmarkBoard.tsx');
   assert.doesNotMatch(board, /Promise\.all\(\[\s*fetch\('\/data\/homefeed-benchmarks\.json'/);
-  const firstPaint = board.indexOf('setData(normalizeBenchmarkBoard(raw))');
+  assert.match(board, /const first = dropMisfits\(normalizeBenchmarkBoard\(raw\)\);/);
+  const firstPaint = board.indexOf('setData(first)');
   const liveCall = board.indexOf('fetchLiveFeeds(');
   assert.ok(firstPaint > 0 && liveCall > firstPaint, '정기 판을 그린 뒤에 실시간을 부른다');
   assert.match(board, /livePending/);

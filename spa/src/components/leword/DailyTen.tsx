@@ -5,6 +5,7 @@ import {leaderInput} from '../../lib/leaderPlan';
 import {leaderScore,type LeaderChecks} from '../../lib/leaderScore';
 import {createAngleIndex,type AngleIndex} from '../../lib/homeAngle';
 import {BENCHMARK_TOPICS} from '../../lib/homefeedTopic.mjs';
+import type {PostBrief} from '../../lib/homeBrief';
 import {HomeAnglePanel} from './HomeAnglePanel';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { kstStamp, selectTen, type DailyStory } from '../../lib/dailyTen';
@@ -18,12 +19,15 @@ type Props = {
     mode:'search'|'feed'; onAnalyze?:(keyword:string)=>void;
     advisor?:unknown; loadAdvisor?:()=>Promise<{daily:unknown}|null>;
     onAngleIndex?:(value:AngleIndex)=>void;
+    /** Titles and writing notes for single posts, by post address. undefined = still loading, null = none. */
+    briefs?:ReadonlyMap<string,PostBrief>|null;
+    onTopic?:(topic:string)=>void;
     onSoloSeason?:(season:number|null)=>void;
 };
 type ListProps = Pick<Props,'mode'|'onAnalyze'> & {items:DailyStory[]};
 type Index = {generatedAt:string};
 
-function Brief({s,index,onAnalyze,checks,onCheck}:{checks?:LeaderChecks;onCheck?:(v:LeaderChecks)=>void;s:DailyStory;index:number;onAnalyze?:Props['onAnalyze']}){
+function Brief({s,index,feed,onAnalyze,checks,onCheck}:{feed:boolean;checks?:LeaderChecks;onCheck?:(v:LeaderChecks)=>void;s:DailyStory;index:number;onAnalyze?:Props['onAnalyze']}){
     const [copied,setCopied]=useState<'ok'|'manual'|'title'|'manualTitle'|null>(null);
     const attempt=useRef(0);
     const [preview,setPreview]=useState(false);
@@ -40,8 +44,8 @@ function Brief({s,index,onAnalyze,checks,onCheck}:{checks?:LeaderChecks;onCheck?
         }
     }
     return <>
-        <div className="dt-kicker">{index<0?'선택한 글':String(index+1).padStart(2,'0')}　홈판 추천 제목　/　{s.keyword}</div>
-        {s.angle?<HomeAnglePanel angle={s.angle} baseText={s.guideExtra} visual={!!s.media.scene} checks={checks} onCheck={onCheck}
+        {(!s.angle||index<0)&&<div className="dt-kicker">{index<0?'선택한 글':String(index+1).padStart(2,'0')}　홈판 추천 제목　/　{s.angle?.written?s.category:s.keyword}</div>}
+        {s.angle?<HomeAnglePanel angle={s.angle} search={!feed} baseText={s.guideExtra} visual={!!s.media.scene} checks={checks} onCheck={onCheck}
             onAnalyze={onAnalyze?()=>onAnalyze(s.measure?.keyword||s.keyword):undefined}/>:<>
         <h4>{plan.hook.title}</h4>
         <p className="dt-note">예상 독자　{plan.reader}</p>
@@ -57,7 +61,7 @@ function Brief({s,index,onAnalyze,checks,onCheck}:{checks?:LeaderChecks;onCheck?
         <HeadlineReview s={s}/>
         </>}
         {(!s.angle?.photo||s.media.scene)&&<DailyImages s={s}/>}
-        {s.angle?<p className="dt-note"><b>눈길을 끌 사진　</b>{s.angle.visual}</p>:<section className="dt-hook" aria-label="홈판 작성 방향">
+        {s.angle?!feed&&<p className="dt-note"><b>눈길을 끌 사진　</b>{s.angle.visual}</p>:<section className="dt-hook" aria-label="홈판 작성 방향">
             <h5>스크롤을 멈추고 읽게 하려면</h5>
             <dl>
                 <div><dt>눈길을 끌 사진</dt><dd>{plan.hook.stop}</dd></div>
@@ -73,6 +77,8 @@ function Brief({s,index,onAnalyze,checks,onCheck}:{checks?:LeaderChecks;onCheck?
             <p className="dt-note">{[!s.proof?'홈판 노출 미확인':'',!s.rise?'반응 증가 미확인':'',!s.measure?'검색량 미측정':''].filter(Boolean).join(' · ')}</p>
             {s.sources.map((src,i)=><a key={src.url} href={src.url} rel="noreferrer" target="_blank">{i?'관련 글':'원문'} ↗　{src.title}</a>)}
         </div>
+        {/* The home-feed guide replaces this template outline, except for the posts an editor checked. */}
+        {(!feed||!s.angle||s.angle.ready)&&<details className="dt-fold" open={!s.angle}><summary>쓰는 순서와 넣을 내용</summary>
         <div className="dt-titles"><p><b>검색 제목</b>{plan.seoTitle}</p>{!s.angle&&<p><b>홈판 제목 대안</b>{plan.feedTitle}</p>}</div>
         <h5>이렇게 쓰세요</h5>{plan.lead!==plan.hook.payoff&&<p>{plan.lead}</p>}
         <ol>{plan.outline.map(line=><li key={line}>{line}</li>)}</ol>
@@ -82,12 +88,15 @@ function Brief({s,index,onAnalyze,checks,onCheck}:{checks?:LeaderChecks;onCheck?
             <div><h5>뺄 내용</h5>{plan.avoid.map(v=><p key={v}>{v}</p>)}</div>
         </div>
         {plan.visual!==plan.hook.stop&&<><h5>대표 이미지 대안</h5><p>{plan.visual}</p></>}
+        </details>}
     </>;
 }
 
 export function DailyList({items:source,mode,onAnalyze}:ListProps){
     const [manual,setManual]=useState<Record<string,LeaderChecks>>({});
     const [ordered,setOrdered]=useState(false);
+    // On a phone the first five are shown with a button for the rest; a wide screen always shows ten.
+    const [all,setAll]=useState(false);
     const keyFor=(s:DailyStory)=>s.url+'|'+s.title;
     const assess=(s:DailyStory)=>s.angle?leaderScore(leaderInput(s.angle,!!s.media.scene),manual[keyFor(s)]):null;
     const points=(s:DailyStory)=>assess(s)?.score??-1;
@@ -109,27 +118,29 @@ export function DailyList({items:source,mode,onAnalyze}:ListProps){
             detail.current.scrollIntoView({block:'start'});
         }
     }
-    return <>
-        <div className="dt-controls">
+    const controls=<div className="dt-controls">
             <div className="dt-tabs">{(['feed','search','question'] as const).map(v=><button type="button" key={v} aria-pressed={view===v} onClick={()=>setView(v)}>{v==='feed'?'홈판 제목으로 보기':v==='search'?'검색어로 보기':'독자 질문으로 보기'}</button>)}</div>
             {scored&&<div className="dt-tabs ln-order"><button type="button" aria-pressed={ordered} onClick={()=>{setOrdered(!ordered);setSelected(null);}}>평가점수순</button>
                 <span className="dt-note">80점 이상 {items.filter(s=>assess(s)?.priority).length}건</span></div>}
             <span className="dt-note">홈판 원문 일치 {items.filter(s=>s.proof).length} · 반응 증가 {items.filter(s=>s.rise).length} · 검색량 확인 {items.filter(s=>s.measure).length}</span>
-        </div>
+        </div>;
+    return <>
+        {mode==='feed'?<details className="dt-fold plain"><summary>보는 방법 바꾸기</summary>{controls}</details>:controls}
         <div className="dt-grid">
-            <ol className="dt-list" ref={list} aria-label="오늘 쓸 글 목록">
+            <div><ol className={'dt-list'+(mode==='feed'?' feed'+(all?'':' short'):'')} ref={list} aria-label="오늘 쓸 글 목록">
                 {items.map((s,i)=><li key={s.url}><button type="button" aria-pressed={index===i} onClick={()=>open(s)}>
                     <span className="dt-num">{String(i+1).padStart(2,'0')}</span>
-                    <span>{view==='feed'&&<span className="dt-subject">{s.keyword}</span>}
+                    <span>{view==='feed'&&<span className="dt-subject">{s.angle?.written?s.category:s.keyword}</span>}
                     <strong>{view==='search'?s.keyword:view==='question'?s.plan.question:s.plan.hook.title}</strong>
-                    {scored&&s.angle&&<small className="ln-priority">{points(s)}점 · {assess(s)?.label}</small>}
-                    <small>{[view==='question'?s.keyword:'',s.angle&&!s.angle.ready?'확인용 초안':'',s.proof?'홈판 '+(s.proof.rank?s.proof.rank+'위':'기록'):'',s.rise?s.rise.label+' +'+s.rise.change.toLocaleString('ko-KR'):'',
+                    {scored&&ordered&&s.angle&&<small className="ln-priority">{points(s)}점 · {assess(s)?.label}</small>}
+                    <small>{[view==='question'?s.keyword:'',s.angle&&!s.angle.ready&&!s.angle.written?'제목 초안':'',s.proof?'홈판 '+(s.proof.rank?s.proof.rank+'위':'기록'):'',s.rise?s.rise.label+' +'+s.rise.change.toLocaleString('ko-KR'):'',
                         !s.rise&&!s.proof?'관련 글 '+s.sources.length+'곳':'',view==='search'&&s.measure?'「'+s.measure.keyword+'」 월 '+s.measure.volume.toLocaleString('ko-KR')+'회':''].filter(Boolean).join(' · ')}</small></span>
                 </button></li>)}
             </ol>
+            {mode==='feed'&&!all&&items.length>5&&<button type="button" className="dt-rest" onClick={()=>setAll(true)}>나머지 {items.length-5}개 보기</button>}</div>
             <div ref={detail} className="dt-detail" tabIndex={-1}>
                 {selected&&items[index]?.plan.text!==selected.plan.text&&<button type="button" onClick={()=>setSelected(items[index]||null)}>선택 당시 자료입니다 · 최신 추천 보기</button>}
-                {chosen&&<Brief key={chosen.plan.text} s={chosen} index={index} onAnalyze={onAnalyze} checks={manual[keyFor(chosen)]??{}}
+                {chosen&&<Brief key={chosen.plan.text} s={chosen} index={index} feed={mode==='feed'} onAnalyze={onAnalyze} checks={manual[keyFor(chosen)]??{}}
                     onCheck={next=>{setSelected(chosen);setManual(prev=>({...prev,[keyFor(chosen)]:next}));}}/>}
                 <button type="button" className="dt-return" onClick={()=>{list.current?.scrollIntoView({block:'start'});list.current?.querySelector<HTMLButtonElement>('[aria-pressed=true]')?.focus({preventScroll:true});}}>↑ 목록으로</button>
             </div>
@@ -137,7 +148,7 @@ export function DailyList({items:source,mode,onAnalyze}:ListProps){
     </>;
 }
 
-export default function DailyTen({mode,advisor,loadAdvisor,onAnalyze,onSoloSeason,onAngleIndex}:Props){
+export default function DailyTen({mode,advisor,loadAdvisor,onAnalyze,onSoloSeason,onAngleIndex,briefs,onTopic}:Props){
     const [topic,setTopic]=useState(()=>{
         const value=mode==='feed'&&typeof window!=='undefined'?new URLSearchParams(window.location.search).get('topic'):'';
         return value==='solo'?'나는 솔로':value&&BENCHMARK_TOPICS.includes(value)?value:'전체';
@@ -147,6 +158,7 @@ export default function DailyTen({mode,advisor,loadAdvisor,onAnalyze,onSoloSeaso
     const top=useRef<HTMLButtonElement>(null);
     function chooseTopic(value:string){
         setTopic(value);
+        onTopic?.(value);
         const url=new URL(window.location.href);
         if(!/^https?:$/.test(url.protocol))return;
         if(value!=='전체')url.searchParams.set('topic',value==='나는 솔로'?'solo':value);
@@ -218,13 +230,16 @@ export default function DailyTen({mode,advisor,loadAdvisor,onAnalyze,onSoloSeaso
     },[mode,round]);
     const debates=useMemo(()=>mode==='feed'?earlyDebates(news,now,topic):[],[news,now,topic,mode]);
     const newsAt=Date.parse(news?.generatedAt??'');
-    const angles=useMemo(()=>createAngleIndex(index,advisor??local,now),[index,advisor,local,now]);
+    const angles=useMemo(()=>createAngleIndex(index,advisor??local,now,briefs??undefined),[index,advisor,local,now,briefs]);
     useEffect(()=>{onAngleIndex?.(angles);},[angles,onAngleIndex]);
-    const items=useMemo(()=>solo?[]:selectTen(index,advisor??local,now,topic,mode==='feed'?angles:undefined),
-        [index,advisor,local,now,solo,topic,mode,angles]);
+    // Wait for the written titles, so the list does not change under the reader a second later.
+    const waiting=mode==='feed'&&briefs===undefined;
+    const items=useMemo(()=>solo||waiting?[]:selectTen(index,advisor??local,now,topic,mode==='feed'?angles:undefined),
+        [index,advisor,local,now,solo,waiting,topic,mode,angles]);
     const count=solo&&board?board.ideas.filter(item=>item.hook).length:items.length;
     const leads=solo&&board?board.ideas.length-count:0;
     const day=kstStamp(now).slice(0,10);
+    const legend=<p className="dt-note">홈판은 어드바이저 상위 글과 주소가 일치한 경우, 반응은 같은 원문의 두 시점에서 증가한 수치입니다. 두 항목은 겹칠 수 있습니다. 검색량은 표시된 측정어 기준이며 제안한 글의 노출을 보장하지 않습니다.</p>;
     return <section className="dt-board" aria-label="오늘 쓸 글">
         <div className="dt-top"><div><div className="dt-kicker">{day.replace(/-/g,'.')}　/　{mode==='feed'?'홈판 추천 소재와 제목':'네이버 추천 키워드'}</div>
             <h3>{topic!=='전체'?topic+' · ':''}{count?'오늘 쓸 글 '+count+'개':leads?'공식 클립':'오늘 쓸 글'}</h3>
@@ -245,10 +260,10 @@ export default function DailyTen({mode,advisor,loadAdvisor,onAnalyze,onSoloSeaso
             {Number.isFinite(newsAt)&&debates.length>0&&<div className="dt-note">{news.retained?'수집 지연 · 직전 자료':'기사 수집'} {kstStamp(newsAt).slice(5)} KST</div>}
             <EarlyDebates items={debates} now={now}/>
         </>}
-        {solo&&board?<SoloPane key={board.episode} board={board} angleIndex={angles} onAnalyze={onAnalyze}/>:!items.length?<p role="status">{state==='loading'?'홈판 원문과 시간대별 반응을 대조하고 있습니다…':'지금은 이 분야에서 추천할 근거가 부족합니다. 아래 분야별 자료도 살펴보세요.'}</p>:<>
+        {solo&&board?<SoloPane key={board.episode} board={board} angleIndex={angles} onAnalyze={onAnalyze}/>:!items.length?<p role="status">{state==='loading'||waiting?'오늘 쓸 글을 고르고 있습니다…':'지금은 이 분야에서 추천할 근거가 부족합니다. 아래 분야별 자료도 살펴보세요.'}</p>:<>
             {items.length<10&&<p>근거가 확인된 {items.length}개만 표시합니다. 최대 10개까지 선정합니다.</p>}
             <DailyList key={day+topic} mode={mode} items={items} onAnalyze={onAnalyze}/>
-            <p className="dt-note">홈판은 어드바이저 상위 글과 주소가 일치한 경우, 반응은 같은 원문의 두 시점에서 증가한 수치입니다. 두 항목은 겹칠 수 있습니다. 검색량은 표시된 측정어 기준이며 제안한 글의 노출을 보장하지 않습니다.</p>
+            {mode==='feed'?<details className="dt-fold plain"><summary>수치 읽는 법</summary>{legend}</details>:legend}
         </>}
     </section>;
 }

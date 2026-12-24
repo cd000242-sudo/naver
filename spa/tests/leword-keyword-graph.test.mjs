@@ -121,7 +121,7 @@ const SCREENS = [
     'RealtimeStrip.tsx', 'LiveNichePanel.tsx', 'ShortentsRisingPanel.tsx', 'ShortentsUpcomingPanel.tsx',
     'TodayPicksBoard.tsx', 'TopicBriefsBoard.tsx', 'AnalyzeTab.tsx', 'TrendCsvPanel.tsx', 'PostPlanTab.tsx',
     'KinGoldenTab.tsx', 'CoupangBoard.tsx', 'AffiliateGoldenParts.tsx', 'YoutubeTab.tsx', 'RadarTab.tsx', 'RankTab.tsx',
-    'adsense/AdsenseDemand.tsx', 'adsense/AdsenseWriteAids.tsx', 'homefeed/HomefeedBenchmarkCard.tsx', 'homefeed/UpcomingTopicsPanel.tsx',
+    'adsense/AdsenseDemand.tsx', 'adsense/AdsenseWriteAids.tsx', 'homefeed/HomefeedBenchmarkCard.tsx',
     'shared/KeywordAids.tsx',
 ];
 test('키워드가 보이는 화면은 모두 공용 그래프 부품을 쓰고, 그래프 자리에 "준비 중"이 없다', () => {

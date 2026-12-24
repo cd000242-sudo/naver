@@ -26,6 +26,9 @@
 .ha-reference a,.ha-links a{color:var(--lw-text);text-decoration:underline;text-underline-offset:3px}
 .ha-reference a{display:block;margin:6px 0;font-weight:650}
 .ha-reference p+p{margin-top:5px}
+.ha-more{margin:12px 0;border:1px solid var(--lw-line);border-radius:12px;padding:0 14px}
+.ha-more>summary{cursor:pointer;padding:12px 0;font-weight:600;color:var(--lw-text-secondary)}
+.ha-more[open]{padding-bottom:12px}
 @container(max-width:490px){.ha-panel dl>div{grid-template-columns:minmax(0,1fr)}.ha-panel .ha-actions button{flex:auto;padding:8px;font-size:13px}}
 .dt-tabs .dt-category{display:inline-flex;gap:9px;align-items:center;padding:0 4px;font-size:14px;font-weight:650;color:var(--lw-text-secondary)}
 .dt-category select{padding:9px 12px;font:inherit;background:var(--lw-surface);color:var(--lw-text);border:1px solid var(--lw-line);border-radius:10px;cursor:pointer}
