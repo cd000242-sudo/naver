@@ -12,7 +12,7 @@ export const SOCIAL_REDIRECT = 'https://leaderspro.kr/login';
 export const SOCIAL_PENDING_MS = 10 * 60 * 1000;
 
 /** Public by design: they are part of the address of the consent page. Empty = that button is not shown. */
-export const SOCIAL_CLIENT_IDS = Object.freeze({ kakao: '', naver: '', google: '' });
+export const SOCIAL_CLIENT_IDS = Object.freeze({ kakao: '3da2e2d686c079879f887c0f85e300af', naver: '', google: '' });
 
 export const SOCIAL_PROVIDERS = Object.freeze([
     Object.freeze({ id: 'kakao', name: '카카오', label: '카카오 로그인', authorize: 'https://kauth.kakao.com/oauth/authorize', extra: Object.freeze({}) }),

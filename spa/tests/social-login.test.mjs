@@ -128,11 +128,13 @@ test('a member without a password is led to making one before a code can be regi
     }
 });
 
-test('내 정보: connected logins can be taken off, and nothing is drawn while no company is on', () => {
+test('내 정보: connected logins can be taken off, and only a company that is switched on is offered', () => {
     const html = show('../../src/components/account/SocialLinks.tsx', { linked: ['kakao'], hasPassword: true });
     assert.match(html, /카카오[^<]*<small>연결됨/);
     assert.match(html, /aria-label="카카오 해제"/);
-    assert.equal(show('../../src/components/account/SocialLinks.tsx', { linked: [], hasPassword: true }), '');
+    const none = show('../../src/components/account/SocialLinks.tsx', { linked: [], hasPassword: true });
+    assert.match(none, /aria-label="카카오 연결"/);
+    assert.doesNotMatch(none, /네이버|구글|연결됨/);
 });
 
 test('회원 탈퇴 is closed at first, and the login screen says goodbye only to somebody who is logged out', () => {
