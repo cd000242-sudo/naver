@@ -1,5 +1,5 @@
-import { officialIssueUrl } from '../../../lib/affiliateMemberShare.mjs';
 import { boughtText, perSale, priceText, proofLine, reasonTags, type NowRow } from '../../../lib/affiliateNow.mjs';
+import IssueLinks from './IssueLinks';
 import SeatPhone from './SeatPhone';
 
 /** One search opened: why today, what it sells for, and the first page it was read from. */
@@ -14,7 +14,7 @@ export default function NowCard({ row, onPlan, onAnalyze }: { row: NowRow; onPla
                 <dl className="nw-facts">
                     <div><dt>한 달 검색</dt><dd>{row.volume.toLocaleString('ko-KR')}번</dd></div>
                     <div><dt>쌓인 블로그 글</dt><dd>{row.docs.toLocaleString('ko-KR')}개</dd></div>
-                    <div><dt>1건 팔리면</dt><dd>약 {perSale(row.price)}<small>보통 가격 {priceText(row.price)}의 3%로 계산</small></dd></div>
+                    <div><dt>1건 팔리면</dt><dd>약 {perSale(row.price)}<small>보통 가격 {priceText(row.price)}의 3%(쿠팡 기준)로 계산</small></dd></div>
                 </dl>
                 {product && (
                     <p className="nw-product">
@@ -25,9 +25,9 @@ export default function NowCard({ row, onPlan, onAnalyze }: { row: NowRow; onPla
                         </span>
                     </p>
                 )}
+                <IssueLinks key={row.keyword} name={product?.name || row.keyword} />
                 <div className="nw-actions">
                     <button type="button" className="is-main" onClick={() => onPlan(row.keyword)}>제목부터 글 설계하기</button>
-                    <a href={officialIssueUrl('coupang')} target="_blank" rel="noreferrer">쿠팡에서 내 링크 만들기 ↗</a>
                     <a href={`https://m.search.naver.com/search.naver?query=${encodeURIComponent(row.keyword)}`} target="_blank" rel="noreferrer">첫 화면 직접 보기 ↗</a>
                     <button type="button" onClick={() => onAnalyze(row.keyword)}>키워드 분석</button>
                 </div>
