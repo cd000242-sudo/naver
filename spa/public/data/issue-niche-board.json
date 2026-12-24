@@ -1,20 +1,1188 @@
 {
-  "publishedAt": "2026-12-23T09:16:18.139Z",
+  "publishedAt": "2026-12-24T00:53:01.937Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
     "issues": 18,
     "candidates": 240,
     "niche": 0,
-    "preemption": 6,
+    "preemption": 15,
     "pending": 0
   },
   "freeSample": {
-    "day": "2026-12-23",
+    "day": "2026-12-24",
     "keywords": []
   },
   "rows": [],
   "observations": [
+    {
+      "keyword": "심형탁 시험관",
+      "issue": "심형탁",
+      "topic": "심형탁",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 173,
+      "documentCountMeasured": true,
+      "searchVolume": 190,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "rising",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "검색량 190",
+        "문서수 173",
+        "선점 후보 — 경쟁 문서 173건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "심형탁이 아내 사야의 쌍둥이 임신을 발표하며 세 아이 아빠가 된다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "심형탁 시험관 쌍둥이 임신 발표, 하루 동생 소식과 5명 가족 정리",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "심형탁 시험관 이야기 찾아보다가 둘째 소식에서 다들 한 번씩 헷갈리더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "심형탁 사야 나이차이",
+          "searchVolume": 60,
+          "frame": "compare"
+        },
+        {
+          "keyword": "심형탁 아들 하루",
+          "searchVolume": 12510,
+          "frame": "generic"
+        },
+        {
+          "keyword": "심형탁 둘째",
+          "searchVolume": 1640,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "심형탁 아들 하루",
+          "searchVolume": 12510,
+          "documentCount": 4205,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "심형탁 둘째",
+          "searchVolume": 1640,
+          "documentCount": 1276,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "심형탁 쌍둥이",
+          "searchVolume": 1030,
+          "documentCount": 879,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "심형탁 사야 나이차이",
+          "searchVolume": 60,
+          "documentCount": 707,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "심형탁 쌍둥이 임신",
+          "searchVolume": 50,
+          "documentCount": 472,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "심형탁 사야 임신",
+          "searchVolume": 30,
+          "documentCount": 944,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "심형탁 사야 쌍둥이",
+          "searchVolume": 20,
+          "documentCount": 459,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "심형탁 사야 둘째",
+          "searchVolume": 20,
+          "documentCount": 543,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T00:51:00.506Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "크릿벤처스 529억",
+      "issue": "크릿벤처스",
+      "topic": "크릿벤처스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 4,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 4",
+        "선점 후보 — 경쟁 문서 4건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "크릿벤처스가 올해 AI 기업 17곳에 전체 투자금의 72%인 529억원을 투자했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "크릿벤처스 529억 AI 기업 17곳 투자, 전체 투자금의 72%",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "게임 투자하던 크릿벤처스 529억 들어간 AI 17곳 보니 퓨리오사만이 아니었네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "크릿벤처스",
+          "searchVolume": 320,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "크릿벤처스",
+          "searchVolume": 320,
+          "documentCount": 771,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T00:51:00.506Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "크릿벤처스 인턴",
+      "issue": "크릿벤처스",
+      "topic": "크릿벤처스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 16,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 16",
+        "선점 후보 — 경쟁 문서 16건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "크릿벤처스가 올해 AI 기업 17곳에 전체 투자금의 72%인 529억원을 투자했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "크릿벤처스 인턴 지원 전 볼 AI 투자 529억·17곳, 비중 72%",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "크릿벤처스 인턴 채용 볼 때 게임 투자사로만 알면 AI 529억을 놓치기 쉬워요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T00:51:00.506Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "메가존 대졸 초봉",
+      "issue": "메가존",
+      "topic": "메가존",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 17,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 17",
+        "선점 후보 — 경쟁 문서 17건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "메가존이 삼성SDS·LG CNS·SK AX와 함께 클로드 국내 리셀러로 선정됐다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "메가존 대졸 초봉 메가존클라우드 신입 연봉 기본급·성과급 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "메가존 대졸 초봉 찾다가 메가존클라우드 연봉이랑 섞어 보면 의외로 헷갈려요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T00:51:00.506Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "크릿벤처스 국방드론",
+      "issue": "크릿벤처스",
+      "topic": "크릿벤처스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 30,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 30",
+        "선점 후보 — 경쟁 문서 30건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "크릿벤처스가 올해 AI 기업 17곳에 전체 투자금의 72%인 529억원을 투자했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "크릿벤처스 국방드론 투자, 올해 AI 17곳 529억 비중 72%",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "크릿벤처스 국방드론 투자 게임 회사만 보던 곳이 529억 쓴 데는 이유가 있네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "크릿벤처스",
+          "searchVolume": 320,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "크릿벤처스",
+          "searchVolume": 320,
+          "documentCount": 771,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T00:51:00.506Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "크릿벤처스 투자기업 명단",
+      "issue": "크릿벤처스",
+      "topic": "크릿벤처스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "next-wave",
+      "originReason": "AI 기업 17곳이 어디인지 궁금",
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 35,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 35",
+        "선점 후보 — 경쟁 문서 35건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "next-wave",
+          "text": "다음 물결 — AI 기업 17곳이 어디인지 궁금"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "크릿벤처스가 올해 AI 기업 17곳에 전체 투자금의 72%인 529억원을 투자했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "크릿벤처스 투자기업 명단 AI 17곳 529억, 전체 투자금 72% 비중",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "크릿벤처스 투자기업 명단 보니 게임보다 AI 17곳에 쏠린 이유가 있네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "크릿벤처스",
+          "searchVolume": 320,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "크릿벤처스",
+          "searchVolume": 320,
+          "documentCount": 771,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T00:51:00.506Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "크릿벤처스 aum",
+      "issue": "크릿벤처스",
+      "topic": "크릿벤처스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 44,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 44",
+        "선점 후보 — 경쟁 문서 44건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "크릿벤처스가 올해 AI 기업 17곳에 전체 투자금의 72%인 529억원을 투자했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "크릿벤처스 aum 볼 때 함께 볼 올해 AI 투자 529억·17곳",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "크릿벤처스 aum 찾다 보니 AI 17곳에 529억 넣은 이유가 더 궁금해지네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "크릿벤처스",
+          "searchVolume": 320,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "크릿벤처스",
+          "searchVolume": 320,
+          "documentCount": 771,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T00:51:00.506Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "크릿벤처스 위치",
+      "issue": "크릿벤처스",
+      "topic": "크릿벤처스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 64,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 64",
+        "선점 후보 — 경쟁 문서 64건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "크릿벤처스가 올해 AI 기업 17곳에 전체 투자금의 72%인 529억원을 투자했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "크릿벤처스 위치와 투자 현황, 올해 AI 17곳 529억 비중 72%",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "크릿벤처스 위치만 보고 넘기면 AI 17곳 투자 흐름은 많이들 놓치더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T00:51:00.506Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "크릿벤처스 송재준",
+      "issue": "크릿벤처스",
+      "topic": "크릿벤처스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 110,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 110",
+        "선점 후보 — 경쟁 문서 110건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "크릿벤처스가 올해 AI 기업 17곳에 전체 투자금의 72%인 529억원을 투자했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "크릿벤처스 송재준 AI 투자 529억, 17곳에 72% 쏠린 이유",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "크릿벤처스 송재준 게임만 투자하는 줄 알았는데 529억 간 곳이 의외네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T00:51:00.506Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "크릿벤처스 포트폴리오",
+      "issue": "크릿벤처스",
+      "topic": "크릿벤처스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 113,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 113",
+        "선점 후보 — 경쟁 문서 113건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "크릿벤처스가 올해 AI 기업 17곳에 전체 투자금의 72%인 529억원을 투자했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "크릿벤처스 포트폴리오 올해 AI 17곳 529억, 투자 비중 72%",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "크릿벤처스 포트폴리오 게임만 있는 줄 알았는데 AI 17곳에서 갈리네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "크릿벤처스",
+          "searchVolume": 320,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "크릿벤처스",
+          "searchVolume": 320,
+          "documentCount": 771,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T00:51:00.506Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "크릿벤처스 퓨리오사AI",
+      "issue": "크릿벤처스",
+      "topic": "크릿벤처스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 133,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 133",
+        "선점 후보 — 경쟁 문서 133건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "크릿벤처스가 올해 AI 기업 17곳에 전체 투자금의 72%인 529억원을 투자했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "크릿벤처스 퓨리오사AI 투자, AI 17곳 529억 비중 72%",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "크릿벤처스 퓨리오사AI 관련주로만 찾다간 529억 흐름을 의외로 놓치겠더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "크릿벤처스",
+          "searchVolume": 320,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "크릿벤처스",
+          "searchVolume": 320,
+          "documentCount": 771,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 2,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T00:51:00.506Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "크릿벤처스 채용",
+      "issue": "크릿벤처스",
+      "topic": "크릿벤처스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 148,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 148",
+        "선점 후보 — 경쟁 문서 148건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "크릿벤처스가 올해 AI 기업 17곳에 전체 투자금의 72%인 529억원을 투자했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "크릿벤처스 채용 전 볼 투자 현황 AI 17곳 529억 비중 72%",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "크릿벤처스 채용 볼 때 포트폴리오를 게임만 떠올리면 올해 529억에서 갈려요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "크릿벤처스",
+          "searchVolume": 320,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "크릿벤처스",
+          "searchVolume": 320,
+          "documentCount": 771,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T00:51:00.506Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "질병청 공무직",
+      "issue": "질병청",
+      "topic": "질병청",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 153,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 153",
+        "선점 후보 — 경쟁 문서 153건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "질병청이 AI 전환 전략을 내고 중국 신장을 메르스 중점검역지역으로 지정했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "질병청 공무직 채용 자격요건·연봉·면접, 기간제와 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "질병청 공무직 채용 공고 볼 때 기간제랑 많이들 헷갈리는 데가 여기예요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 1,
+      "kinTop": [
+        {
+          "title": "공무직에 대해서",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40601&docId=494277802&answerNo=5",
+          "views": 492,
+          "answers": 5
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-24T00:51:00.506Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "크릿벤처스 주식회사",
+      "issue": "크릿벤처스",
+      "topic": "크릿벤처스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 166,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 166",
+        "선점 후보 — 경쟁 문서 166건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "크릿벤처스가 올해 AI 기업 17곳에 전체 투자금의 72%인 529억원을 투자했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "크릿벤처스 주식회사 올해 AI 17곳 529억 투자, 전체의 72%",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "크릿벤처스 주식회사 투자 게임만 하는 줄 알았다면 529억 간 곳이 의외예요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "크릿벤처스",
+          "searchVolume": 320,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "크릿벤처스",
+          "searchVolume": 320,
+          "documentCount": 771,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T00:51:00.506Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "크릿벤처스 컴투스",
+      "issue": "크릿벤처스",
+      "topic": "크릿벤처스",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 196,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 196",
+        "선점 후보 — 경쟁 문서 196건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "크릿벤처스가 올해 AI 기업 17곳에 전체 투자금의 72%인 529억원을 투자했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "크릿벤처스 컴투스 관계와 올해 AI 17곳 529억 투자 내용",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "크릿벤처스 컴투스 게임 투자사로 많이들 아는데 올해 529억 간 곳은 의외네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "크릿벤처스",
+          "searchVolume": 320,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "크릿벤처스",
+          "searchVolume": 320,
+          "documentCount": 771,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 2,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T00:51:00.506Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
     {
       "keyword": "강동윤 오유진 나이차",
       "issue": "강동윤",
@@ -118,7 +1286,8 @@
       "monetize": null,
       "measuredAt": "2026-12-23T09:15:03.392Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "강동윤 셰프",
@@ -235,7 +1404,8 @@
       "monetize": null,
       "measuredAt": "2026-12-23T09:15:03.392Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "강동윤 결혼식 날짜",
@@ -358,7 +1528,8 @@
       "monetize": null,
       "measuredAt": "2026-12-23T09:15:03.392Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "강동윤 아우모비오",
@@ -481,80 +1652,8 @@
       "monetize": null,
       "measuredAt": "2026-12-23T09:15:03.392Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
-    },
-    {
-      "keyword": "질병청 공무직",
-      "issue": "질병청",
-      "topic": "질병청",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 153,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 153",
-        "선점 후보 — 경쟁 문서 153건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "질병청이 AI 감염병 대응 전략을 세우고 메르스 발생 중국 신장을 중점검역지역으로 지정했기 때문",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "질병청 공무직 채용 공고 보는 법, 연봉·면접·기간제 차이 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "질병청 공무직 채용 공고만 보고 기간제랑 같은 줄 알면 여기서 많이들 헷갈려요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 1,
-      "kinTop": [
-        {
-          "title": "공무직에 대해서",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=40601&docId=494277802&answerNo=5",
-          "views": 490,
-          "answers": 5
-        }
-      ],
-      "monetize": null,
-      "measuredAt": "2026-12-23T09:15:03.392Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "질병청 AX 전략",
@@ -616,7 +1715,8 @@
       "monetize": null,
       "measuredAt": "2026-12-23T09:15:03.392Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "인도네시아 국가기본도",
@@ -5300,787 +6400,35 @@
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified",
       "carried": true
-    },
-    {
-      "keyword": "제논 헥사 순서",
-      "issue": "제논",
-      "topic": "제논",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 72,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "rising",
-      "isHot": true,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 72",
-        "선점 후보 — 경쟁 문서 72건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "제논이 약 21억원 규모의 NH투자증권 전사 AI 플랫폼 구축 사업을 수주했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "제논 헥사 순서 메이플 6차 스킬·마스터리·강화 코어 우선순위 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "제논 헥사 순서 찾다 보면 헥사 스탯은 언제 손대야 할지 은근히 헷갈리네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "제논 헥사 스탯",
-          "searchVolume": 10,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "제논 헥사 스탯",
-          "searchVolume": 10,
-          "documentCount": 92,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 2,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "제논 쿨뚝",
-      "issue": "제논",
-      "topic": "제논",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 116,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "rising",
-      "isHot": true,
-      "frontalDocCount": 2,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 116",
-        "선점 후보 — 경쟁 문서 116건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 2건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "제논이 약 21억원 규모의 NH투자증권 전사 AI 플랫폼 구축 사업을 수주했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "제논 쿨뚝 메이플 쿨감 모자와 스탯 모자 비교, 헥사 강화 순서",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "제논 쿨뚝 살까 말까 고민이면 헥사 강화 순서랑 같이 봐야 덜 헤매요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 21,
-      "kinTop": [
-        {
-          "title": "메이플 제논 템 질문",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=2011403&docId=480441915&answerNo=2",
-          "views": 686,
-          "answers": 2
-        },
-        {
-          "title": "메이플스토리 제논에 대해서요",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=2011402&docId=484833345&answerNo=1",
-          "views": 271,
-          "answers": 2
-        },
-        {
-          "title": "메이플스토리 직업이 쓰레기여도 포함해서 쿨뚝 효율이 제....",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=2011402&docId=489774763&answerNo=1",
-          "views": 250,
-          "answers": 3
-        }
-      ],
-      "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "제논 GenON",
-      "issue": "제논",
-      "topic": "제논",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 225,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "rising",
-      "isHot": true,
-      "frontalDocCount": 6,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 225",
-        "선점 후보 — 경쟁 문서 225건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 6건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "제논이 약 21억원 규모의 NH투자증권 전사 AI 플랫폼 구축 사업을 수주했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "제논 GenON NH투자증권 AI 플랫폼 21억원 수주 내용",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "제논 GenON 상장 궁금해서 왔다면 NH투자증권 21억 계약부터 보게 되네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "제논 상장",
-          "searchVolume": 810,
-          "frame": "generic"
-        },
-        {
-          "keyword": "제논 주가",
-          "searchVolume": 90,
-          "frame": "generic"
-        },
-        {
-          "keyword": "제논 채용",
-          "searchVolume": 20,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "제논 상장",
-          "searchVolume": 810,
-          "documentCount": 4872,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "제논 주가",
-          "searchVolume": 90,
-          "documentCount": 4207,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "제논 채용",
-          "searchVolume": 20,
-          "documentCount": 2025,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "메디인테크 비상장주식",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "next-wave",
-      "originReason": "상장 전 투자 가능성이 궁금함",
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 32,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 2,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 32",
-        "선점 후보 — 경쟁 문서 32건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "next-wave",
-          "text": "다음 물결 — 상장 전 투자 가능성이 궁금함"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 2건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억원 규모 시리즈C 투자 유치를 마무리했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 비상장주식 시리즈C 438억 투자 유치와 수술로봇 개발 현황",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 비상장주식 438억 투자 소식에 주가부터 찾아보면 의외로 헷갈려요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "메디인테크 메모리",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 114,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 114",
-        "선점 후보 — 경쟁 문서 114건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억원 규모 시리즈C 투자 유치를 마무리했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 메모리 시리즈C 438억 투자 유치와 로봇 내시경",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 메모리 찾다 보니 주가보다 438억 투자 유치 얘기가 먼저 나오네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "동서울변환소 증설 인허가",
-      "issue": "동서울변환소 증설 인허가",
-      "topic": "동서울변환소 증설 인허가",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": false,
-      "origin": "head",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 171,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 171",
-        "선점 후보 — 경쟁 문서 171건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "주민 협의안 부결에도 한전이 특별법으로 동서울변환소 증설 인허가에 착수했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "동서울변환소 증설 인허가 착수, 넉 달 돌아 특별법 적용된 이유와 쟁점",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "동서울변환소 증설 인허가 왜 이리 꼬였나 했더니 위치부터 다시 보게 되네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "동서울변환소",
-          "searchVolume": 960,
-          "frame": "generic"
-        },
-        {
-          "keyword": "동서울변환소 위치",
-          "searchVolume": 120,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "동서울변환소",
-          "searchVolume": 960,
-          "documentCount": 834,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "동서울변환소 위치",
-          "searchVolume": 120,
-          "documentCount": 280,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-21T21:22:25.746Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "한영 시니어뜻",
-      "issue": "한영",
-      "topic": "한영",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 294,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 294",
-        "선점 후보 — 경쟁 문서 294건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "박군·한영 부부가 시험관 시술 27번 끝에 중단을 결정했다고 밝혔다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "정보",
-      "adsenseFit": true,
-      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
-      "titles": {
-        "seo": {
-          "text": "한영 시니어뜻 EY한영 회계법인 직급과 연봉 함께 보기",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "한영 시니어뜻 어르신으로 알고 EY한영 연봉 찾아보면 많이들 헷갈려요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": {
-        "verdict": "bad",
-        "points": [
-          {
-            "text": "검색자가 원하는 것: 실측 키워드 '한영 시니어뜻'은 '뜻'으로 끝나므로 원하는 것은 도구 URL·구매처·절차가 아니라 단어 풀이(정보)다. '한영'이 붙어 있어 영어 senior의 우리말 의미를 찾는 사전형 검색으로 읽힌다. '연장자, 상급자, 선임, (미국 고교·대학의) 졸업반' 정도만 확인하면 만족한다."
-          },
-          {
-            "text": "의도의 불확실성: '한영'이 한영사전·한영 번역을 뜻하는지, 한영고 같은 고유명사나 특정 업체명인지 키워드만으로는 확정할 수 없다. 같이 검색되는 확인된 검색어가 '(없음)'이라 이를 가려 줄 실측 근거도 없다. 어느 쪽으로 써도 의도가 빗나갈 위험이 있다."
-          },
-          {
-            "text": "광고 클릭 상태: '한영 시니어뜻'에는 가격·추천·신청·비교처럼 돈을 쓰거나 행동하려는 말이 전혀 없다. 뜰 법한 광고는 영어 회화·번역 앱·어학 강의 쪽이고, '시니어'라는 단어 때문에 실버 보험·요양·시니어 일자리 광고가 섞일 수 있다. 그러나 뜻을 확인하러 온 사람은 노후 상품을 찾는 사람이 아니므로 광고와 의도가 어긋난다."
-          },
-          {
-            "text": "체류 시간: '시니어뜻'은 한 줄 얻고 나가는 검색이다. 검색 결과 상단의 사전 풀이나 AI 요약에서 답이 끝날 수 있어 블로그까지 들어올 이유가 약하다. 들어와도 첫 문단에서 뜻을 확인하면 스크롤할 이유가 없어 본문 중·하단 광고는 노출되기 어렵다."
-          }
-        ],
-        "angle": "이 키워드를 단독 제목으로 삼지 마라. 굳이 쓴다면 '시니어 뜻'은 첫 문단에서 바로 답하고, 본문은 읽어야 풀리는 문제로 옮긴다. 예: 채용 공고의 시니어·주니어 구분과 연차 해석, 또는 시니어 할인·일자리·복지의 제도별 나이 기준 비교. 단, 둘 다 이번 실측 값에는 없는 주제이므로 해당 검색어의 수요를 먼저 따로 확인한 뒤 결정하라."
-      },
-      "measuredAt": "2026-12-21T21:22:25.746Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "제논 초봉",
-      "issue": "제논",
-      "topic": "제논",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 7,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "rising",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 7",
-        "선점 후보 — 경쟁 문서 7건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-21T09:44:07.293Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "제논 체급",
-      "issue": "제논",
-      "topic": "제논",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 283,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "rising",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 283",
-        "선점 후보 — 경쟁 문서 283건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": null,
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": null,
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 42,
-      "kinTop": [
-        {
-          "title": "메이플 키네vs제논",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=2011402&docId=494566204&answerNo=2",
-          "views": 101,
-          "answers": 2
-        },
-        {
-          "title": "메이플 본캐 제논vs키네",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=2011402&docId=494683744&answerNo=1",
-          "views": 59,
-          "answers": 1
-        }
-      ],
-      "monetize": null,
-      "measuredAt": "2026-12-21T09:44:07.293Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
     }
   ],
   "rejectedCount": 0,
   "issues": [
     {
-      "issue": "공공기관 이전 시동",
+      "issue": "SK하이닉스 AI펀드 출자",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": true,
-      "why": "2차 공공기관 이전 계획이 나와 충청·경북·전북 등 지역별 유치 결과가 갈렸기 때문",
+      "why": "SK하이닉스가 내년 AI·반도체 펀드에 13조4천억원 출자를 결정했다.",
       "headlines": [
         {
-          "title": "'27개 최다' 세종 등 2차 이전 3분의1 품은 대전·세종·충남 '대환영'",
+          "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조4천억 출자 결정",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-23T03:18:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016516425?sid=102"
+          "publishedAt": "2026-12-23T22:44:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016518206?sid=105"
         },
         {
-          "title": "경북도, 12개 공공기관 유치…첨단물류·산림·말산업 신성장축 시동",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-23T06:41:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005459495?sid=102"
+          "title": "SK하이닉스 “내년 AI·반도체 펀드에 13조4천억 출자”",
+          "press": "news.kbs.co.kr",
+          "publishedAt": "2026-12-23T23:13:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/056/0012319498?sid=101"
         },
         {
-          "title": "\"2차 공공기관도 신서혁신도시로\"... 대구 동구, 집적화 시동",
-          "press": "hankookilbo.com",
-          "publishedAt": "2026-12-23T05:41:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/469/0000973195?sid=102"
+          "title": "SK하이닉스, AI·반도체 펀드에 13.4조 출자",
+          "press": "sedaily.com",
+          "publishedAt": "2026-12-23T23:31:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/011/0004696181?sid=101"
         }
       ],
       "concentrated": [],
@@ -6088,106 +6436,159 @@
       "rowCount": 0
     },
     {
-      "issue": "헌재",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "헌재가 재판소원을 처음 인용해 대법원 확정판결을 취소했기 때문",
-      "headlines": [
-        {
-          "title": "헌재, '방통위원장 자동면직' 이진숙 헌법소원 각하",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-23T06:25:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016517236?sid=102"
-        },
-        {
-          "title": "헌재, 재판소원 첫 인용…대법 판결 뒤집었다",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-23T08:47:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005369103?sid=102"
-        },
-        {
-          "title": "헌재, 재판소원 첫 인용... 대법 판결 무효화했다",
-          "press": "chosun.com",
-          "publishedAt": "2026-12-23T06:26:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/023/0004017141?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "헌재 재판관",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "헌재 탄핵",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "헌재 재판관 수",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "헌재 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "헌재 브리핑",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "이종석 헌재",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "헌재 대법 차이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "헌재 판례",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "제주 특별재난지역 선포",
+      "issue": "호날두 슈퍼컵 우승",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": false,
-      "why": "이 대통령이 우박 피해를 본 서귀포 남원·성산·표선을 특별재난지역으로 선포했기 때문",
+      "why": "호날두가 통산 992호 골로 알나스르의 사우디 슈퍼컵 우승을 이끌었다.",
       "headlines": [
         {
-          "title": "'우박 피해' 제주 서귀포 남원·성산·표선 특별재난지역 선포",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-23T07:08:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016517430?sid=102"
+          "title": "호날두, 통산 992호 골로 알나스르 슈퍼컵 우승 견인",
+          "press": "news.sbs.co.kr",
+          "publishedAt": "2026-12-23T23:33:00.000Z",
+          "link": "https://m.sports.naver.com/kfootball/article/055/0001412795"
         },
         {
-          "title": "[속보] 이 대통령, '우박 피해' 서귀포 읍·면 3곳에 특별재난지역 선포",
-          "press": "hankookilbo.com",
-          "publishedAt": "2026-12-23T06:41:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/469/0000973232?sid=100"
-        },
-        {
-          "title": "李대통령, '우박·강풍 피해' 제주 서귀포 3개 읍·면 특별재난지역 선...",
+          "title": "호날두, PK로 통산 992호 골…사우디 슈퍼컵 우승 견인",
           "press": "news1.kr",
-          "publishedAt": "2026-12-23T06:42:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009362031?sid=100"
+          "publishedAt": "2026-12-23T23:16:00.000Z",
+          "link": "https://m.sports.naver.com/kfootball/article/421/0009362930"
+        },
+        {
+          "title": "호날두, 통산 992호 골…알나스르 슈퍼컵 우승 견인",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-23T22:50:00.000Z",
+          "link": "https://m.sports.naver.com/kfootball/article/003/0014404168"
         }
       ],
       "concentrated": [],
       "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "미중 무역휴전 연장",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "미중이 다음달 10일 끝날 무역휴전을 내년 7월10일까지 연장하기로 했다.",
+      "headlines": [
+        {
+          "title": "미중, 무역 휴전 6개월 연장 합의…내년 7월10일까지",
+          "press": "sidae.com",
+          "publishedAt": "2026-12-23T23:39:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/417/0001169070?sid=104"
+        },
+        {
+          "title": "미중 무역 충돌은 피했다…다음달 10일 종료되는 무역휴전 6개월 연장",
+          "press": "nocutnews.co.kr",
+          "publishedAt": "2026-12-23T21:49:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/079/0004223568?sid=104"
+        },
+        {
+          "title": "美, 中 무역전쟁 휴전 6개월 연장...내년 7월 10일까지",
+          "press": "fnnews.com",
+          "publishedAt": "2026-12-23T21:45:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/014/0005624075?sid=104"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "심형탁",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "rising",
+      "isHot": true,
+      "why": "심형탁이 아내 사야의 쌍둥이 임신을 발표하며 세 아이 아빠가 된다.",
+      "headlines": [
+        {
+          "title": "심형탁♥사야, 쌍둥이 임신",
+          "press": "bntnews.co.kr",
+          "publishedAt": "2026-12-23T21:50:00.000Z",
+          "link": "https://www.bntnews.co.kr/article/view/bnt202612240008"
+        },
+        {
+          "title": "심형탁, 세 아이 아빠 된다… 쌍둥이 임신 발표",
+          "press": "hankookilbo.com",
+          "publishedAt": "2026-12-23T23:26:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/469/0000973358?sid=103"
+        },
+        {
+          "title": "심형탁, 세 아이 아빠 된다 “아내 사야가 쌍둥이 임신”",
+          "press": "news.jtbc.co.kr",
+          "publishedAt": "2026-12-23T23:43:00.000Z",
+          "link": "https://m.entertain.naver.com/article/437/0000527160"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "심형탁 와이프",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "심형탁 아기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "심형탁 둘째",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "심형탁 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "심형탁 부모",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "심형탁 하루",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "심형탁 가족사",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "심형탁 사야",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "심형탁 쌍둥이 성별",
+          "reason": "임신 발표 뒤 가장 먼저 찾는 정보",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "심형탁 쌍둥이 태명",
+          "reason": "새 아이들의 애칭 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "심형탁 하루 개월수",
+          "reason": "첫째와 쌍둥이의 터울 계산",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
       "rowCount": 0
     },
     {
@@ -6196,206 +6597,218 @@
       "lane": "realtime",
       "issueStatus": "rising",
       "isHot": true,
-      "why": "조희대 탄핵소추를 규탄하는 대학생들이 신촌에 집결해 국회 행진을 예고했기 때문",
+      "why": "조희대 대법원장 탄핵소추를 규탄하는 결의가 대학 20곳으로 늘었다.",
       "headlines": [
         {
-          "title": "[속보] 탄핵규탄 대학생집회 “오후 5시30분 2500명 집결”",
-          "press": "kmib.co.kr",
-          "publishedAt": "2026-12-23T08:54:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/005/0001893081?sid=102"
-        },
-        {
-          "title": "[속보] '조희대 탄핵규탄' 대학생들 신촌 집결 시작…국회로 행진 예고",
-          "press": "busan.com",
-          "publishedAt": "2026-12-23T08:31:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/082/0001413221?sid=102"
-        },
-        {
-          "title": "서울대·서강대·경희대·단국대·이대, 曺탄핵소추 규탄 결의(종합3보)",
+          "title": "'탄핵규탄' 결의 대학 20곳으로 늘어…30여곳 학생총회 예고",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-22T19:48:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016515352?sid=102"
+          "publishedAt": "2026-12-23T23:53:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016518278?sid=102"
+        },
+        {
+          "title": "[속보] 들불처럼 번지는 대학생들의 함성…'조희대 탄핵규탄' 결의 대학...",
+          "press": "wowtv.co.kr",
+          "publishedAt": "2026-12-24T00:37:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/215/0001277355?sid=100"
+        },
+        {
+          "title": "전남대도 조희대 탄핵소추 규탄 결의안 가결…찬성 91.01%",
+          "press": "news.tf.co.kr",
+          "publishedAt": "2026-12-23T21:15:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/629/0000564975?sid=102"
         }
       ],
       "concentrated": [
+        {
+          "keyword": "조희대 탄핵 규탄뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
         {
           "keyword": "조희대",
           "searchVolume": null,
           "origin": "autocomplete"
-        },
-        {
-          "keyword": "조희대 탄핵",
-          "searchVolume": null,
-          "origin": "autocomplete"
         }
       ],
       "nextWave": [],
       "rowCount": 0
     },
     {
-      "issue": "기촉법 본회의 통과",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "일몰 이틀 앞두고 기촉법이 국회를 통과해 워크아웃제가 2030년까지 연장됐기 때문",
-      "headlines": [
-        {
-          "title": "국힘 '8박9일' 필버 예고에 국회 또 스톱…기촉법은 본회의 통과",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-23T07:14:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005459549?sid=100"
-        },
-        {
-          "title": "[속보]기촉법 국회 통과…기업 워크아웃제 2030년까지 연장",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-23T06:31:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006430042?sid=100"
-        },
-        {
-          "title": "본회의서 기촉법만 통과 전망…민생법안은 첩첩산중",
-          "press": "view.asiae.co.kr",
-          "publishedAt": "2026-12-23T02:11:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/277/0005860174?sid=100"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "이찬진",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "rising",
-      "isHot": true,
-      "why": "이찬진이 단일종목 레버리지 ETF 도입을 후회한다며 일부 상폐 논의를 밝혔기 때문",
-      "headlines": [
-        {
-          "title": "이찬진 \"단일종목 레버리지 ETF 도입 후회…일부 상폐 논의\"(종합)",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-21T08:14:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016512383?sid=101"
-        },
-        {
-          "title": "'실세' 이찬진의 힘?…'서울 금감원-세종 한은' 운명 왜 갈렸나[공공기...",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-23T03:12:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014402170?sid=101"
-        },
-        {
-          "title": "이찬진 “단종레 ETF 도입 후회”…‘좀비 ETF’ 상폐 논의",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-22T02:22:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/024/0000110503?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "이찬진 금감원장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김희애 이찬진",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "이찬진 김희애",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "이찬진 재산",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "이찬진 레버리지",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "이찬진 etf",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "이찬진 근황",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "이찬진 금융감독원",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "닛케이 평균주가",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "반도체주 매도와 미국 반도체 수출 규제 여파로 닛케이가 1.34% 하락했기 때문",
-      "headlines": [
-        {
-          "title": "日 증시, 반도체주 약세에 일제히 하락…닛케이 1.34%↓",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-23T07:39:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014403339?sid=104"
-        },
-        {
-          "title": "[일본 증시] 닛케이, 반도체주 매도에 1.34% 하락...6만선은 지켜",
-          "press": "newspim.com",
-          "publishedAt": "2026-12-23T07:37:00.000Z",
-          "link": "https://www.newspim.com/news/view/20261223001175"
-        },
-        {
-          "title": "닛케이 1.34% 속락…반도체·미중 리스크에 6만 엔 위협",
-          "press": "g-enews.com",
-          "publishedAt": "2026-12-23T08:54:00.000Z",
-          "link": "https://www.g-enews.com/view.php?ud=202612231752264905e7e8286d56_1"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "코스피 상승 마감",
+      "issue": "주주",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "stable",
       "isHot": true,
-      "why": "기관 매수세와 미래기금 투자 개시 속에 코스피가 0.97% 오른 5223.44로 마감했기 때문",
+      "why": "자사주 소각도 배당세 혜택 기준에 포함된다는 소식에 재평가 기대가 나온다.",
       "headlines": [
         {
-          "title": "코스피, 상승 마감",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-23T06:51:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016517382?sid=101"
+          "title": "\"자사주 소각도 배당세 혜택 기준에 포함\"…삼전닉스 재평가 기대",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-23T22:43:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005369276?sid=101"
         },
         {
-          "title": "코스피, 기관 매수세에 5220선 상승 마감",
-          "press": "view.asiae.co.kr",
-          "publishedAt": "2026-12-23T07:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/277/0005860363?sid=101"
+          "title": "SK이노베이션-SK아이이테크놀로지 합병, 이사회·주주총회 결의",
+          "press": "segye.com",
+          "publishedAt": "2026-12-22T10:52:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/022/0004185118?sid=101"
         },
         {
-          "title": "코스피, 기관 매수세에 1% 상승 마감…미래기금 투자 개시",
-          "press": "news.kbs.co.kr",
-          "publishedAt": "2026-12-23T06:58:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/056/0012319001?sid=101"
+          "title": "롯데쇼핑, 주주 우대 멤버십 혜택 확대 나선다",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-23T01:44:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005781644?sid=103"
         }
       ],
       "concentrated": [
         {
-          "keyword": "코스피",
+          "keyword": "주주 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "주주 우선주의",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "주주 이사 차이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "주주 장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "주주 가젯",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "주주 공시",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "주주 권리",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "주주 기간",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "롯데쇼핑 주주 혜택",
+          "reason": "확대될 멤버십 조건과 내용 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "우크라이나 러시아 성탄",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "성탄 휴전 직전까지 러·우 공방이 이어져 우크라이나에서 17명이 숨졌다.",
+      "headlines": [
+        {
+          "title": "러·우크라 성탄 휴전 직전까지 난타전…우크라서 17명 숨져(종합2보)",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-23T21:20:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016518170?sid=104"
+        },
+        {
+          "title": "러·우크라 '성탄 휴전' 앞두고도 난타전…우크라서 17명 사망",
+          "press": "mbn.mk.co.kr",
+          "publishedAt": "2026-12-23T23:18:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/057/0001984019?sid=104"
+        },
+        {
+          "title": "핀란드, 영공 침범 비행체 격추…러-우, 성탄 휴전 직전까지 난타전",
+          "press": "news.kbs.co.kr",
+          "publishedAt": "2026-12-23T21:27:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/056/0012319441?sid=104"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "용인시",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "용인시와 광주시가 경강선 연장의 국가철도망 신규사업 반영을 촉구했다.",
+      "headlines": [
+        {
+          "title": "광주시·용인시, 경강선 연장 신규사업 반영 촉구",
+          "press": "ohmynews.com",
+          "publishedAt": "2026-12-23T06:51:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/047/0002540534?sid=100"
+        },
+        {
+          "title": "용인시의회, '의장석 등 점거' 시의원에 3개월간 의정비 미지급",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-23T02:13:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016516188?sid=100"
+        },
+        {
+          "title": "용인·광주시장 “경강선 연장 국가철도망 신규사업 반영해야”…공동...",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-23T04:40:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/009/0005781730?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "용인시 날씨",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "용인시 평생학습관",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "용인시 처인구",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "용인시 인구",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "용인시 지도",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "용인시 통합수강신청",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "용인시 퀵전화번호",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "용인시 혜택",
           "searchVolume": null,
           "origin": "autocomplete"
         }
@@ -6404,33 +6817,658 @@
       "rowCount": 0
     },
     {
-      "issue": "FC서울 김기동 감독",
-      "issueType": "entertainment",
+      "issue": "트럼프 아이젠코트 회담",
+      "issueType": "fresh",
       "lane": "realtime",
-      "issueStatus": "unknown",
+      "issueStatus": "stable",
       "isHot": true,
-      "why": "FC서울이 10년 만의 리그 우승을 이끈 김기동 감독과 재계약했기 때문",
+      "why": "트럼프가 이스라엘 새 총리 아이젠코트와 첫 회담을 하고 이란 문제를 논했다.",
       "headlines": [
         {
-          "title": "FC서울, 10년 만의 리그 우승 지휘한 김기동 감독과 재계약",
+          "title": "트럼프 \"아이젠코트와 네타냐후, 이란 문제선 '쌍둥이' 같아\"",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-23T08:05:00.000Z",
-          "link": "https://m.sports.naver.com/kfootball/article/001/0016517622"
+          "publishedAt": "2026-12-23T19:32:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016518135?sid=104"
         },
         {
-          "title": "FC 서울, '우승 사령탑' 김기동 감독과 재계약",
+          "title": "트럼프·아이젠코트 첫 회담...이란 전쟁 분수령",
+          "press": "ytn.co.kr",
+          "publishedAt": "2026-12-22T23:04:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/052/0002450708?sid=104"
+        },
+        {
+          "title": "트럼프, 이스라엘 새 총리와 첫 회담…\"당장 이란 공격 계획 없어\"",
           "press": "news.tvchosun.com",
-          "publishedAt": "2026-12-23T07:39:00.000Z",
-          "link": "https://m.sports.naver.com/kfootball/article/448/0000659323"
-        },
-        {
-          "title": "FC서울, '10년 만의 리그 우승' 김기동 감독과 재계약",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2026-12-23T08:13:00.000Z",
-          "link": "https://m.sports.naver.com/kfootball/article/055/0001412658"
+          "publishedAt": "2026-12-23T07:18:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/448/0000659316?sid=104"
         }
       ],
       "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "한성숙 총리",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "한성숙 총리가 일몰법 연장을 촉구하고 공공기관 174곳 지방이전 추진을 밝혔다.",
+      "headlines": [
+        {
+          "title": "韓총리 \"필버 존중하나 민생 우선\"…국회에 '일몰법 연장' 촉구",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-24T00:02:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016518322?sid=100"
+        },
+        {
+          "title": "韓총리 \"공공기관 174곳·3만 5000명 지방 이전 추진\"",
+          "press": "news.tf.co.kr",
+          "publishedAt": "2026-12-23T01:52:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/629/0000564599?sid=100"
+        },
+        {
+          "title": "한 총리 \"국민 삶보다 우선할 수 없어\" 민생법안 처리 촉구",
+          "press": "imnews.imbc.com",
+          "publishedAt": "2026-12-24T00:17:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/214/0001544190?sid=100"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "한성숙",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "AI 경쟁",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "한국 '무료AI' 실험이 주목받고 SK하이닉스는 13.4조원 출자에 나섰다.",
+      "headlines": [
+        {
+          "title": "美디지털경제 전문가 \"한국 '무료AI' 실험, 미국에 보내는 경고\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-23T23:07:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016518229?sid=104"
+        },
+        {
+          "title": "\"AI로 돈 얼마나 벌었길래\"…SK하이닉스, 최대 13.4조 투자(종합)",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-24T00:03:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006430428?sid=101"
+        },
+        {
+          "title": "SK하이닉스, 현금 '13.4조원' 쏜다...AI·반도체 펀드 출자",
+          "press": "wowtv.co.kr",
+          "publishedAt": "2026-12-23T23:32:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/215/0001277346?sid=105"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "구글",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "구글이 유럽서 130조원 넘게 벌고 세금은 0.4%라는 EU 세무보고가 공개됐다.",
+      "headlines": [
+        {
+          "title": "챗GPT도 제쳤다…뮤즈·피클·버드, 구글·애플 앱마켓 휩쓴 'AI 비서' 3파...",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-23T21:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014404104?sid=105"
+        },
+        {
+          "title": "구글, 내년 3월 일부 타원곡선 인증서 차단…한국전자인증, 자동화 사업...",
+          "press": "edaily.co.kr",
+          "publishedAt": "2026-12-23T07:39:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/018/0006430125?sid=105"
+        },
+        {
+          "title": "구글, 유럽서 136조원 벌고 세금은 '찔끔'…EU 세무보고 첫 공개",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-20T22:11:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016510336?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "구글 제미나이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 번역기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 영국",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 클래스룸",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 환불 신청",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 원",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 챗",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "구글 법인세",
+          "reason": "국내 납부액과의 비교 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "구글 인증서 교체",
+          "reason": "내년 3월 차단 전 대응 필요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "앤트로픽",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "앤트로픽 주가가 11% 급등하며 뉴욕증시 기술주 강세 속에 주목받았다.",
+      "headlines": [
+        {
+          "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합)",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-23T22:25:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016518197?sid=104"
+        },
+        {
+          "title": "‘AI 투톱’ 앤트로픽 남매, FT 올해의 인물 선정",
+          "press": "biz.chosun.com",
+          "publishedAt": "2026-12-23T13:48:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/366/0001213733?sid=104"
+        },
+        {
+          "title": "앤트로픽이 코인 구원투수 되나…비트코인, 4.9만달러 터치",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-23T06:06:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005459468?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "앤트로픽 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 클로드",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 ceo",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 상장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 관련주",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "앤트로픽 etf",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "칩 수출통제법 거부권",
+          "reason": "급등 배경인 거부권의 실현 여부",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "앤트로픽 실적 발표일",
+          "reason": "급등 뒤 실적 확인 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "앤트로픽 나스닥100 편입",
+          "reason": "지수 편입 가능성에 대한 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "질병청",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "질병청이 AI 전환 전략을 내고 중국 신장을 메르스 중점검역지역으로 지정했다.",
+      "headlines": [
+        {
+          "title": "\"AI로 감염병 조기 감지·200일 내 백신 개발\"…질병청, AX 전략 수립",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-23T01:02:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005459268?sid=103"
+        },
+        {
+          "title": "질병청, 메르스 발생 중국 신장위구르자치구 중점검역지역 지정",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-22T05:21:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016514309?sid=102"
+        },
+        {
+          "title": "질병관리도 AI로 선제 대응…신종감염병 예측·200일 내 백신 개발 추진",
+          "press": "segye.com",
+          "publishedAt": "2026-12-23T08:02:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/022/0004185351?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "질병청 예방접종",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "질병청 채용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "질병청 백신",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "질병청 성장 계산",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "질병청 위치",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "질병청 독감",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "질병청 성장발달",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "질병청 공무직",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "피규어",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "피규어AI가 로봇 400대의 24시간 설거지 학습 '더 루프'를 공개했다.",
+      "headlines": [
+        {
+          "title": "로봇 400대가 24시간 설거지 특훈⋯피규어AI '더 루프' 공개",
+          "press": "inews24.com",
+          "publishedAt": "2026-12-22T21:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/031/0001086408?sid=105"
+        },
+        {
+          "title": "피규어AI 휴머노이드 400대, 5분마다 함께 재학습",
+          "press": "wikitree.co.kr",
+          "publishedAt": "2026-12-23T06:08:00.000Z",
+          "link": "https://www.wikitree.co.kr/articles/1185790"
+        },
+        {
+          "title": "로봇 400대, 24시간 설거지 연습…한대의 실수, 모두가 배운다",
+          "press": "donga.com",
+          "publishedAt": "2026-12-23T01:35:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/020/0003771908?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "피규어제작",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "피규어 청소하는법",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "피규어 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "피규어 정리함",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "피규어 넨도 차이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "피규어 영어로",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "피규어 장식장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "피규어 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "크릿벤처스",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "크릿벤처스가 올해 AI 기업 17곳에 전체 투자금의 72%인 529억원을 투자했다.",
+      "headlines": [
+        {
+          "title": "퓨리오사부터 국방드론까지…콘텐츠 강자 크릿벤처스, AI에 529억 베팅",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-23T06:30:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005459486?sid=101"
+        },
+        {
+          "title": "크릿벤처스, 올해 AI 분야에 529억 투자 ··· 전체 투자금 72% 차지",
+          "press": "datanet.co.kr",
+          "publishedAt": "2026-12-23T01:08:00.000Z",
+          "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301571"
+        },
+        {
+          "title": "크릿벤처스, 올해 AI 분야 17곳 투자",
+          "press": "view.asiae.co.kr",
+          "publishedAt": "2026-12-23T00:30:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/277/0005860034?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "크릿벤처스 위치",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "크릿벤처스 대표",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "크릿벤처스 인턴",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "크릿벤처스 채용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "크릿벤처스 투자",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "크릿벤처스 aum",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "크릿벤처스 송재준",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "크릿벤처스 컴투스",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "크릿벤처스 투자기업 명단",
+          "reason": "AI 기업 17곳이 어디인지 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "클로드",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "앤트로픽이 '클로드 오퍼스 5.6'을 출시했고 슈퍼로이어 연동도 시작됐다.",
+      "headlines": [
+        {
+          "title": "앤트로픽, 'AI가 AI 만드는' 자기개선 내년 여름 예상",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-23T01:40:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016516026?sid=101"
+        },
+        {
+          "title": "\"유료 가입자도 못 쓴다\"…오픈AI, 미공개 모델 'GPT-에이다' 기업에 선...",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-22T00:42:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014398501?sid=105"
+        },
+        {
+          "title": "챗GPT·클로드 앞섰다…‘피클’ 재방문율 59.4%",
+          "press": "magazine.hankyung.com",
+          "publishedAt": "2026-12-22T02:36:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/050/0000114783?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "클로드 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 요금제",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 무료",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 듀엣",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 모네",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 프로",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 디자인",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "클로드 슈퍼로이어 연결",
+          "reason": "챗봇에서 불러 쓰는 방법 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "메가존",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "메가존이 삼성SDS·LG CNS·SK AX와 함께 클로드 국내 리셀러로 선정됐다.",
+      "headlines": [
+        {
+          "title": "앤트로픽, 국내 IT서비스 3사·메가존과 '클로드' 공급 확대",
+          "press": "zdnet.co.kr",
+          "publishedAt": "2026-12-14T21:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/092/0002449551?sid=105"
+        },
+        {
+          "title": "삼성SDS·LG CNS·SK AX·메가존, '클로드' 국내 리셀러 된다",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-14T21:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014383050?sid=105"
+        },
+        {
+          "title": "[게시판] 메가존, AI OS '에어 스튜디오' GS 1등급 인증 등 단신",
+          "press": "aitimes.com",
+          "publishedAt": "2026-12-23T08:50:00.000Z",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=218774"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "메가존 채용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "과천 메가존",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메가존 매출",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메가존 상장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메가존 본사",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메가존 사옥",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메가존 연봉",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "메가존 위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
       "nextWave": [],
       "rowCount": 0
     },
@@ -6540,629 +7578,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
-    },
-    {
-      "issue": "구글",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "구글이 유럽에서 130조원대를 벌고 세금은 0.4%라는 EU 세무보고가 공개됐기 때문",
-      "headlines": [
-        {
-          "title": "구글, 내년 3월 일부 타원곡선 인증서 차단…한국전자인증, 자동화 사업...",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-23T07:39:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006430125?sid=105"
-        },
-        {
-          "title": "구글, 유럽서 136조원 벌고 세금은 '찔끔'…EU 세무보고 첫 공개",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-20T22:11:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016510336?sid=104"
-        },
-        {
-          "title": "구글, 유럽서 130조원 벌고 세금은 0.4%…EU 세무보고 공개",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-21T04:37:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005458164?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "구글 제미나이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 번역기",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 영국",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 클래스룸",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 원",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 챗",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "구글 폼",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "앤트로픽",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "앤트로픽 급등에 관련 ETF 수익률이 뛰고 비트코인 반등과도 엮여 주목받기 때문",
-      "headlines": [
-        {
-          "title": "앤트로픽이 코인 구원투수 되나…비트코인, 4.9만달러 터치",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-23T06:06:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005459468?sid=101"
-        },
-        {
-          "title": "앤트로픽 급등에…미래에셋 글로벌LLM ETF, 상장 한 달 수익률 32.74%",
-          "press": "etnews.com",
-          "publishedAt": "2026-12-23T01:05:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/030/0003500040?sid=101"
-        },
-        {
-          "title": "앤트로픽 “AI가 AI 개발하는 ‘재귀적 자기개선’ 내년 여름 가능”",
-          "press": "biz.chosun.com",
-          "publishedAt": "2026-12-23T04:32:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001213588?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "앤트로픽 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 클로드",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 ceo",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 관련주",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 etf",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "앤트로픽 오픈AI 비교",
-          "reason": "경쟁사와의 기업 위상 비교 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "앤트로픽 실적발표",
-          "reason": "급등 이후 실적 확인 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "질병청",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "질병청이 AI 감염병 대응 전략을 세우고 메르스 발생 중국 신장을 중점검역지역으로 지정했기 때문",
-      "headlines": [
-        {
-          "title": "\"AI로 감염병 조기 감지·200일 내 백신 개발\"…질병청, AX 전략 수립",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-23T01:02:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005459268?sid=103"
-        },
-        {
-          "title": "질병청, 메르스 발생 중국 신장위구르자치구 중점검역지역 지정",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-22T05:21:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016514309?sid=102"
-        },
-        {
-          "title": "질병관리도 AI로 선제 대응…신종감염병 예측·200일 내 백신 개발 추진",
-          "press": "segye.com",
-          "publishedAt": "2026-12-23T08:02:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/022/0004185351?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "질병청 예방접종",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "질병청 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "질병청 백신",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "질병청 성장 계산",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "질병청 위치",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "질병청 독감",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "질병청 공무직",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "질병청 성장발달",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "피규어",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "피규어AI가 로봇 400대의 24시간 설거지 훈련을 공개하고 SAMG엔터도 피규어 브랜드를 냈기 때문",
-      "headlines": [
-        {
-          "title": "로봇 400대가 24시간 설거지 특훈⋯피규어AI '더 루프' 공개",
-          "press": "inews24.com",
-          "publishedAt": "2026-12-22T21:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/031/0001086408?sid=105"
-        },
-        {
-          "title": "피규어AI 휴머노이드 400대, 5분마다 함께 재학습",
-          "press": "wikitree.co.kr",
-          "publishedAt": "2026-12-23T06:08:00.000Z",
-          "link": "https://www.wikitree.co.kr/articles/1185790"
-        },
-        {
-          "title": "로봇 400대, 24시간 설거지 연습…한대의 실수, 모두가 배운다",
-          "press": "donga.com",
-          "publishedAt": "2026-12-23T01:35:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771908?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "피규어제작",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "피규어 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "피규어 정리함",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "피규어 넨도 차이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "피규어 갤러리",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "피규어 영어로",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "피규어 장식장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "피규어 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "크릿벤처스",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "dead",
-      "isHot": false,
-      "why": "크릿벤처스가 올해 AI 기업 17곳에 전체 투자금의 72%인 529억원을 투자했기 때문",
-      "headlines": [
-        {
-          "title": "퓨리오사부터 국방드론까지…콘텐츠 강자 크릿벤처스, AI에 529억 베팅",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-23T06:30:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005459486?sid=101"
-        },
-        {
-          "title": "크릿벤처스, 올해 AI 분야에 529억 투자 ··· 전체 투자금 72% 차지",
-          "press": "datanet.co.kr",
-          "publishedAt": "2026-12-23T01:08:00.000Z",
-          "link": "https://www.datanet.co.kr/news/articleView.html?idxno=301571"
-        },
-        {
-          "title": "크릿벤처스, 올해 AI 분야 17곳 투자",
-          "press": "view.asiae.co.kr",
-          "publishedAt": "2026-12-23T00:30:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/277/0005860034?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "크릿벤처스 위치",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "크릿벤처스 대표",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "크릿벤처스 인턴",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "크릿벤처스 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "크릿벤처스 투자",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "크릿벤처스 aum",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "크릿벤처스 송재준",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "크릿벤처스 컴투스",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "크릿벤처스 2027 투자",
-          "reason": "내년 투자 방향에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "클로드",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "앤트로픽이 클로드 오퍼스 5.6을 출시하고 슈퍼로이어의 클로드 연동 소식도 나왔기 때문",
-      "headlines": [
-        {
-          "title": "앤트로픽, 'AI가 AI 만드는' 자기개선 내년 여름 예상",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-23T01:40:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016516026?sid=101"
-        },
-        {
-          "title": "\"유료 가입자도 못 쓴다\"…오픈AI, 미공개 모델 'GPT-에이다' 기업에 선...",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-22T00:42:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398501?sid=105"
-        },
-        {
-          "title": "챗GPT·클로드 앞섰다…‘피클’ 재방문율 59.4%",
-          "press": "magazine.hankyung.com",
-          "publishedAt": "2026-12-22T02:36:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/050/0000114783?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "클로드 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 요금제",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 무료",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 듀엣",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 모네",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 프로",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 디자인",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 데스크탑",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "클로드 법률 활용",
-          "reason": "슈퍼로이어 연동으로 활용법 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "클로드 다음 모델",
-          "reason": "자기개선 전망에 후속 모델 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "메가존",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "메가존이 클로드 국내 리셀러로 합류하고 AI OS '에어 스튜디오'로 GS 1등급을 받았기 때문",
-      "headlines": [
-        {
-          "title": "[게시판] 메가존, AI OS '에어 스튜디오' GS 1등급 인증 등 단신",
-          "press": "aitimes.com",
-          "publishedAt": "2026-12-23T08:50:00.000Z",
-          "link": "https://www.aitimes.com/news/articleView.html?idxno=218774"
-        },
-        {
-          "title": "메가존·인핸스·투라인클라우드, GS인증 1등급 획득…공공시장 공략",
-          "press": "ddaily.co.kr",
-          "publishedAt": "2026-12-23T00:44:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/138/0002253105?sid=105"
-        },
-        {
-          "title": "앤트로픽, 국내 IT서비스 3사·메가존과 '클로드' 공급 확대",
-          "press": "zdnet.co.kr",
-          "publishedAt": "2026-12-14T21:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/092/0002449551?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "메가존 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메가존 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메가존 매출",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메가존 본사",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메가존 사옥",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메가존 연봉",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메가존 위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메가존 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "ETRI",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "ETRI가 제조현장 피지컬 AI 국제표준 개발을 주도하고 대덕특구 홍보대상에도 선정됐기 때문",
-      "headlines": [
-        {
-          "title": "ETRI, 제조현장 '피지컬 AI' 국제표준 개발 주도",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-23T01:18:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009360841?sid=102"
-        },
-        {
-          "title": "2026 대덕특구 홍보대상에 'ETRI·기계연' 선정",
-          "press": "nocutnews.co.kr",
-          "publishedAt": "2026-12-23T05:09:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/079/0004223282?sid=102"
-        },
-        {
-          "title": "대덕특구 홍보대상, ETRI·기계연 선정",
-          "press": "kukinews.com",
-          "publishedAt": "2026-12-23T08:44:00.000Z",
-          "link": "https://www.kukinews.com/article/view/kuk202612230185?mtm_campaign=naver"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "etri 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "etri 인턴",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "etri 인턴 합격",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "etri 교육",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "etri 기숙사",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "etri 위치",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "etri 인턴 발표",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "etri 동계인턴",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "ETRI 기술이전",
-          "reason": "기업의 기술 활용 방법 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "롯데리아",
@@ -8550,246 +8967,6 @@
         {
           "keyword": "메디인테크 수술로봇 출시",
           "reason": "투자금으로 개발할 제품 시기 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "동서울변환소 증설 인허가",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "주민 협의안 부결에도 한전이 특별법으로 동서울변환소 증설 인허가에 착수했다.",
-      "headlines": [
-        {
-          "title": "한전, 동서울변환소 증설 인허가 착수… 넉 달 돌아 결국 특별법으로",
-          "press": "chosun.com",
-          "publishedAt": "2026-12-21T09:02:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/023/0004016682?sid=101"
-        },
-        {
-          "title": "\"더는 못기다린다\"…한전, 동서울변환소 증설 인허가 착수",
-          "press": "view.asiae.co.kr",
-          "publishedAt": "2026-12-21T08:59:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/277/0005859302?sid=101"
-        },
-        {
-          "title": "동서울변환소 증설 인허가 착수…전력망 특별법 가동",
-          "press": "sedaily.com",
-          "publishedAt": "2026-12-21T09:19:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/011/0004695181?sid=101"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "동서울변환소",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "동서울변환소 증설",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "한영",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "박군·한영 부부가 시험관 시술 27번 끝에 중단을 결정했다고 밝혔다.",
-      "headlines": [
-        {
-          "title": "박군, 아내 한영에 \"여보, 그만두자\"...결국 시험관 포기",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-21T20:00:00.000Z",
-          "link": "https://m.entertain.naver.com/article/008/0005458495"
-        },
-        {
-          "title": "한영, 시험관 중단…8살 연하 남편 박군 \"도저히 못 보겠더라\"",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-21T15:00:00.000Z",
-          "link": "https://m.entertain.naver.com/article/003/0014397986"
-        },
-        {
-          "title": "박군♥한영, 시험관 27번 끝에 시술 중단 \"아내 아프면 어떡하냐, 난 아...",
-          "press": "sportschosun.com",
-          "publishedAt": "2026-12-21T12:25:00.000Z",
-          "link": "https://m.entertain.naver.com/article/076/0004477081"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "한영 박군",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "박군 한영",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "한영 알트키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "한영 정형외과",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "한영 안됨",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "한영 전환",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "한영 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "한영 초봉",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "박군 한영 근황",
-          "reason": "시술 중단 후 부부의 일상이 궁금함",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "한영 건강 상태",
-          "reason": "시술로 힘들었던 몸 상태에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "박군 한영 2세",
-          "reason": "향후 자녀 계획이 궁금함",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "박군 한영 러브스토리",
-          "reason": "부부의 만남 과정이 재조명됨",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "제논",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "rising",
-      "isHot": true,
-      "why": "제논이 약 21억원 규모의 NH투자증권 전사 AI 플랫폼 구축 사업을 수주했다.",
-      "headlines": [
-        {
-          "title": "제논, NH투자증권에 AI 에이전트 구축…금융 AX 확대",
-          "press": "zdnet.co.kr",
-          "publishedAt": "2026-12-21T06:26:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/092/0002450435?sid=105"
-        },
-        {
-          "title": "제논, NH투자증권 '클라우드 AI 플랫폼' 구축 사업 수주",
-          "press": "etnews.com",
-          "publishedAt": "2026-12-21T08:52:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/030/0003499304?sid=105"
-        },
-        {
-          "title": "제논, 21억원 규모 NH투자증권 AI 플랫폼 구축 수주",
-          "press": "inews24.com",
-          "publishedAt": "2026-12-21T06:18:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/031/0001085854?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "제논 공모주",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "제논 수요예측",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "제논 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "제논 드라코 수경",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "커세어 제논 엣지",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "레카로 제논",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "제논 라이트 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "제논 할로겐 차이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "제논 주가전망",
-          "reason": "수주가 주가에 미칠 영향이 궁금함",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "제논 추가 수주",
-          "reason": "다른 금융사로의 확대에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "제논 고객사",
-          "reason": "기존 구축 사례를 확인하려 함",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
