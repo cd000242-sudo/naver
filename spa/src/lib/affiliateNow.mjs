@@ -3,23 +3,12 @@
  * each search was opened on a phone page, and the posts on it carry their dates. The screen only words what was measured.
  */
 import { affiliateCategory } from './affiliateGolden.mjs';
+import { spokenAge, withinDays } from './spokenAge.mjs';
+
+export { spokenAge, withinDays };
 
 const HOUR = 3_600_000;
 const won = (value) => `${Math.round(value).toLocaleString('ko-KR')}원`;
-
-/** Age in days -> what a person says. */
-export function spokenAge(age) {
-  if (age === null || age === undefined) return '날짜 없음';
-  if (age < 1) return '오늘';
-  if (age < 2) return '어제';
-  if (age < 7) return `${Math.floor(age)}일 전`;
-  if (age < 30) return `${Math.floor(age / 7)}주 전`;
-  if (age < 365) return `${Math.floor(age / 30)}개월 전`;
-  return `${Math.floor(age / 365)}년 전`;
-}
-
-/** How soon the small blog got in: a post of age 1 seen on the page got there within a day. True on any later day too. */
-export const withinDays = (age) => (age < 1 ? '쓴 그날' : age < 2 ? '쓴 지 하루 만에' : `쓴 지 ${Math.floor(age)}일 안에`);
 
 /** The one sentence that says why it is worth a post today. Measured facts only, no promise. */
 export function proofLine(row) {

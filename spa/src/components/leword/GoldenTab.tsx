@@ -21,9 +21,12 @@ import { currentGoldenBriefRows } from '../../lib/goldenCurrentBriefs';
 import { defaultGoldenDailyView, goldenDailyCheckedAt, goldenDailyStatus, selectGoldenDailyRows, summarizeGoldenDaily } from '../../lib/goldenDailyModel';
 import GoldenTrendCandidates, { type GoldenTrendCandidate } from './GoldenTrendCandidates';
 // 검색어 덧붙이기(2026-10-21 사장님 "리더남 황금키워드에도 마찬가지") — 판정 문장 · 해결할 문제 · 행동 제목 · 벤치마킹, 같은 등급 · 입찰가 안에서 지금 뜨는 키워드 먼저
-import { enrichKey, isHotEnrich, loadKeywordEnrich, type KeywordEnrich } from '../../lib/keywordEnrich.mjs';
+import { enrichKey, isHotEnrich, type KeywordEnrich } from '../../lib/keywordEnrich.mjs';
 import KeywordAids from './shared/KeywordAids';
 import Reveal from '../motion/Reveal';
+import SeatFilter from './seat/SeatFilter';
+import SeatLine from './seat/SeatLine';
+import { countSeats, inSeatView, resolveSeatView, seatDates, seatRank, type SeatMap, type SeatView } from '../../lib/seatNow.mjs';
 
 /**
  * 네이버 데이터랩 검색어 트렌드. 우리가 그리는 그림이 아니라 네이버가 그린 것을 연다.
@@ -48,7 +51,11 @@ type Board = {
 };
 
 const BOARD_URL = '/data/preemption-board.json';
-function GoldenTab({ onAnalyze, onPlan, enrich }: { onAnalyze: (keyword: string) => void; onPlan?: (keyword: string) => void; enrich?: Map<string, KeywordEnrich> }) {
+function GoldenTab({ onAnalyze, onPlan, enrich, seats, seatPick, onSeatPick }: {
+    onAnalyze: (keyword: string) => void; onPlan?: (keyword: string) => void; enrich?: Map<string, KeywordEnrich>;
+    /** 네이버 첫 화면을 직접 열어 본 결과(2026-12-24) — 이번 주에 쓴 글이 올라가 있는가. 없으면 예전 화면 그대로다. */
+    seats?: SeatMap; seatPick?: SeatView | null; onSeatPick?: (view: SeatView) => void;
+}) {
     const [board, setBoard] = useState<Board | null>(null);
     const [status, setStatus] = useState<'loading' | 'ready' | 'empty' | 'error'>('loading');
     const [topic, setTopic] = useState('전체');
@@ -58,7 +65,7 @@ function GoldenTab({ onAnalyze, onPlan, enrich }: { onAnalyze: (keyword: string)
     const [moneyMin, setMoneyMin] = useState(0);
     // 라이선스 코드 또는 자기 API 키. 둘 중 하나면 전부 열린다.
     const [unlocked, setUnlocked] = useState(() => isUnlocked());
-    // 덧붙이기 자료는 바깥 껍데기(GoldenTabWithEnrich)가 읽어 넘긴다 — 이 컴포넌트에 상태 · effect 를 늘리면 화면 테스트의 훅 순서가 밀린다.
+    // 덧붙이기 자료는 바깥 껍데기(seat/GoldenTabWithSeats)가 읽어 넘긴다 — 이 컴포넌트에 상태 · effect 를 늘리면 화면 테스트의 훅 순서가 밀린다.
     const enrichOf = (keyword: string) => enrich?.get(enrichKey(keyword));
     /** 실행 계획을 펼친 카드. 한 번에 하나만 연다 — 다 펼치면 목록이 안 읽힌다. */
     const [openPlan, setOpenPlan] = useState('');
@@ -87,12 +94,33 @@ function GoldenTab({ onAnalyze, onPlan, enrich }: { onAnalyze: (keyword: string)
     const [currentBriefSource, setCurrentBriefSource] = useState('');
     const [dailyView, setDailyView] = useState<'today' | 'recent' | 'all'>('today');
     const dailySummary = useMemo(() => summarizeGoldenDaily(board?.rows || [], now), [board, now]);
+    const seatCounts = countSeats(board?.rows || [], seats);
+    const seatView = resolveSeatView(seatPick, seatCounts);
+    /*
+     * 실제로 열어 줄 다섯 이름.
+     *
+     * 발행본이 하루 동안 박아 둔 이름을 그대로 쓰되, **보드에서 사라진 자리는 메운다**.
+     * 실측(2026-09-11): 발행본의 다섯 중 보드에 남은 것이 하나뿐이라 방문자가 카드 한 장만 봤다
+     * (사장님 "황금키워드는 1개만 보인다고 문의왔어요"). 발행기도 같은 함수를 쓴다 —
+     * 둘이 다른 다섯을 고르면 잠금과 정렬이 어긋난다.
+     *
+     * 메울 때는 board.rows(발행 순서) 에서만 가져온다. 화면이 주제·레인으로 거른 목록에서
+     * 채우면 필터를 돌려 가며 새 키워드를 여는 구멍이 생긴다.
+     */
+    const freeNames = useMemo(() => {
+        // 처음 열리는 '오늘 확인'(없으면 최근 7일) 목록에서 먼저 연다 — 필터 전 전체라 하루 동안 같은 다섯(2026-10-07).
+        const all = board?.rows || [];
+        const firstSeen = [...selectGoldenDailyRows(all, 'today', now), ...selectGoldenDailyRows(all, 'recent', now)].map((row) => row.keyword);
+        return repairFreeSample(board, board?.freeSample?.keywords, firstSeen);
+    }, [board, now]);
     const dailyRows = useMemo(() => {
         const all = board?.rows || [];
+        // 첫 화면으로 고를 때는 확인 날짜를 따지지 않는다 — 자리는 오늘 직접 열어 본 것이다. 비회원의 무료 다섯은 늘 남긴다.
+        if (seatView !== 'all') return all.filter((row) => inSeatView(seats?.get(row.keyword), seatView) || (!unlocked && freeNames.includes(row.keyword)));
         if (dailyView === 'all') return all;
         const today = selectGoldenDailyRows(all, 'today', now);
         return dailyView === 'today' ? today : [...today, ...selectGoldenDailyRows(all, 'recent', now)];
-    }, [board, dailyView, now]);
+    }, [board, dailyView, now, seatView, seats, unlocked, freeNames]);
     /*
      * 처음 열 보기는 보드를 읽은 뒤 한 번만 고른다 — 회차 없는 날 '오늘 확인' 0행으로 판이 빈 것처럼 보이던 것(2026-10-06).
      * 사용자가 버튼을 누른 뒤로는 그 선택을 따른다.
@@ -103,6 +131,7 @@ function GoldenTab({ onAnalyze, onPlan, enrich }: { onAnalyze: (keyword: string)
         setDailyView(view); setTopic('전체'); setWriteLane('all'); setMoneyMin(0); setFocus('all');
         setOpenPlan(''); setChartKeyword('');
     };
+    const changeSeatView = (view: SeatView) => { changeDailyView(dailyView); onSeatPick?.(view); };
 
     /*
      * 그래프 — 앱의 30일 트렌드와 같은 실측을 웹에 그린다. 앱이 꺼져 있으면
@@ -163,24 +192,6 @@ function GoldenTab({ onAnalyze, onPlan, enrich }: { onAnalyze: (keyword: string)
         return [...counts.entries()].sort((a, b) => b[1] - a[1]);
     }, [dailyRows]);
 
-    /*
-     * 실제로 열어 줄 다섯 이름.
-     *
-     * 발행본이 하루 동안 박아 둔 이름을 그대로 쓰되, **보드에서 사라진 자리는 메운다**.
-     * 실측(2026-09-11): 발행본의 다섯 중 보드에 남은 것이 하나뿐이라 방문자가 카드 한 장만 봤다
-     * (사장님 "황금키워드는 1개만 보인다고 문의왔어요"). 발행기도 같은 함수를 쓴다 —
-     * 둘이 다른 다섯을 고르면 잠금과 정렬이 어긋난다.
-     *
-     * 메울 때는 board.rows(발행 순서) 에서만 가져온다. 화면이 주제·레인으로 거른 목록에서
-     * 채우면 필터를 돌려 가며 새 키워드를 여는 구멍이 생긴다.
-     */
-    const freeNames = useMemo(() => {
-        // 처음 열리는 '오늘 확인'(없으면 최근 7일) 목록에서 먼저 연다 — 필터 전 전체라 하루 동안 같은 다섯(2026-10-07).
-        const all = board?.rows || [];
-        const firstSeen = [...selectGoldenDailyRows(all, 'today', now), ...selectGoldenDailyRows(all, 'recent', now)].map((row) => row.keyword);
-        return repairFreeSample(board, board?.freeSample?.keywords, firstSeen);
-    }, [board, now]);
-
     const currentRows = useMemo(() => currentGoldenBriefRows(currentBriefs, now), [currentBriefs, now]);
     const focusSummary = useMemo(() => summarizeGoldenFocus(dailyRows, now), [dailyRows, now]);
     const trendCandidates = useMemo(() => (Array.isArray(board?.trendCandidates) ? board.trendCandidates : []).filter((row) =>
@@ -220,6 +231,9 @@ function GoldenTab({ onAnalyze, onPlan, enrich }: { onAnalyze: (keyword: string)
          * 배지와 순서가 어긋난다.
          */
         const sorted = [...filtered].sort((a, b) => {
+            // 첫 화면으로 고른 목록은 자리가 확실한 것부터, 같은 자리 안에서 아래 기준을 그대로 쓴다.
+            const seatGap = seatView === 'all' ? 0 : seatRank(seats?.get(a.keyword)) - seatRank(seats?.get(b.keyword));
+            if (seatGap) return seatGap;
             /*
              * 경제 우선 정렬(09-28)은 뺐다 — 사장님 정정(2026-09-29): 경제 비중은 **발굴**에서
              * 늘리는 것이지 화면에서 경제를 맨 앞에 세우는 게 아니다. 경제만 보려면
@@ -312,8 +326,8 @@ function GoldenTab({ onAnalyze, onPlan, enrich }: { onAnalyze: (keyword: string)
          * 순서는 안 무너진다. 주제 필터를 걸면 원래 정렬로 돌아간다.
          */
         // 오늘/최근 목록은 측정 시점과 작성 시기 순서를 유지한다. 보관 목록만 주제를 섞는다.
-        if (dailyView !== 'all') return hoistFree(filtered);
-        if (topic !== '전체') return hoistFree(sorted);
+        if (seatView === 'all' && dailyView !== 'all') return hoistFree(filtered);
+        if (topic !== '전체' || seatView !== 'all') return hoistFree(sorted);
         const byTopicOrder = new Map<string, PreemptionRow[]>();
         for (const row of sorted) {
             const key = row.topic || '?';
@@ -346,20 +360,55 @@ function GoldenTab({ onAnalyze, onPlan, enrich }: { onAnalyze: (keyword: string)
             depth += 1;
         }
         return hoistFree(interleaved);
-    }, [dailyRows, dailyView, topic, writeLane, moneyMin, focus, now, shuffleSeed, unlocked, freeNames, enrich]);
+    }, [dailyRows, dailyView, topic, writeLane, moneyMin, focus, now, shuffleSeed, unlocked, freeNames, enrich, seats, seatView]);
 
     /** 계획 창에 띄울 행. 목록 밖에 한 개만 둔다 — 카드마다 창을 만들 이유가 없다. */
     const planRow = useMemo(() => rows.find((row) => row.keyword === openPlan) || null, [rows, openPlan]);
 
     useEffect(() => {
         setVisibleCount(60);
-    }, [topic, writeLane, moneyMin, focus, dailyView]);
+    }, [topic, writeLane, moneyMin, focus, dailyView, seatView]);
 
     // '지식인 황금질문'은 좌측 메뉴 독립 탭(KinGoldenTab)으로 옮겨졌다(2026-08-20 정정).
     const publishedLabel = board?.publishedAt
         ? new Intl.DateTimeFormat('ko-KR', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' })
             .format(new Date(board.publishedAt))
         : '';
+
+    const fineFilters = (
+        <>
+            <div className="lw-segment lw-segment-wrap lw-write-lanes" role="group" aria-label="경제와 최근 트렌드로 거르기">
+                {focusOptions.map((option) => (
+                    <button key={option.id} type="button" className={focus === option.id ? 'on' : ''}
+                        aria-pressed={focus === option.id} onClick={() => setFocus(option.id)}>
+                        {option.label} <em>{option.count}</em>
+                    </button>
+                ))}
+            </div>
+            <details style={{ margin: '8px 0 16px', color: 'var(--lw-text-secondary)', fontSize: 13 }}>
+                <summary style={{ cursor: 'pointer' }}>선정 기준·검색 지표 안내</summary>
+                <p className="lw-write-hint">오늘·최근 목록은 실제 확인일과 현재 작성 시기로 추립니다. 전체 보관은 주제를 섞어 보여주며, 카드의 시즌 배지를 유지합니다. 경제·지원금 필터는 아래 주제·용도·입찰가 조건과 함께 적용됩니다. 입찰가는 광고주의 경쟁 지표이며 예상 수익이 아닙니다.</p>
+                {focusSummary.stale > 0 && <p className="lw-note lw-note-limit">검색결과 확인이 7일 넘게 지난 항목 또는 확인일이 없는 항목 {focusSummary.stale}개는 최근 상승에서 제외했습니다. 카드의 확인일을 함께 살펴보세요.</p>}
+            </details>
+
+            <WriteLaneFilter
+                value={writeLane}
+                onChange={setWriteLane}
+                counts={{
+                    total: dailyRows.length,
+                    laneCount: (laneId) => dailyRows.filter((row) => rowMatchesWriteLane(row, laneId)).length,
+                }}
+            />
+
+            <MoneyFilter
+                value={moneyMin}
+                onChange={setMoneyMin}
+                measured={dailyRows.filter((row) => row.money).length}
+                countAtLeast={(min) => dailyRows.filter((row) => (row.money?.value ?? 0) >= min).length}
+                total={dailyRows.length}
+            />
+        </>
+    );
 
     return (
         <>
@@ -415,6 +464,8 @@ function GoldenTab({ onAnalyze, onPlan, enrich }: { onAnalyze: (keyword: string)
                             <h2 style={{ fontSize: 22, margin: 0 }}>오늘 쓸 키워드 찾기</h2>
                             <span style={{ fontSize: 13, color: 'var(--lw-text-muted)' }}>{new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', month: 'long', day: 'numeric' }).format(now)} 기준</span>
                         </div>
+                        {!!seats?.size && <SeatFilter view={seatView} counts={seatCounts} onPick={changeSeatView} />}
+                        {seatView === 'all' ? <>
                         <div role="group" aria-label="키워드 확인 시점" style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginTop: 16 }}>
                             {([
                                 { id: 'today', label: '오늘 확인', count: dailySummary.today },
@@ -426,47 +477,19 @@ function GoldenTab({ onAnalyze, onPlan, enrich }: { onAnalyze: (keyword: string)
                             ? '한국 시간 오늘 확인한 수요·검색결과 중, 황금 비율과 경쟁 여지가 확인된 키워드입니다. 먼 시즌의 준비 주제는 보관 목록에 둡니다.'
                             : dailyView === 'recent' ? '최근 7일 안에 확인한 후보입니다. 오늘 확인된 항목도 함께 보여주며, 카드에 실제 확인일을 표시합니다.'
                             : '기존 키워드 전체를 보관합니다. 지난 측정·미리 준비할 시즌 주제도 포함되니 작성 전 다시 확인하세요.'} 월 검색량은 월간 조회수이며 오늘 하루의 검색량이 아닙니다.</p>
+                        </> : <p className="sn-note">네이버 첫 화면을 48시간 안에 직접 열어 확인했습니다. 순위를 보장하지는 않습니다.</p>}
                     </div>
                     <div className="lw-toolbar"><span className="lw-count">현재 조건 {rows.length}개 · 주제 {topics.length}종</span></div>
 
                     {dailyRows.length > 0 && <>
-                    <div className="lw-segment lw-segment-wrap lw-write-lanes" role="group" aria-label="경제와 최근 트렌드로 거르기">
-                        {focusOptions.map((option) => (
-                            <button key={option.id} type="button" className={focus === option.id ? 'on' : ''}
-                                aria-pressed={focus === option.id} onClick={() => setFocus(option.id)}>
-                                {option.label} <em>{option.count}</em>
-                            </button>
-                        ))}
-                    </div>
-                    <details style={{ margin: '8px 0 16px', color: 'var(--lw-text-secondary)', fontSize: 13 }}>
-                        <summary style={{ cursor: 'pointer' }}>선정 기준·검색 지표 안내</summary>
-                        <p className="lw-write-hint">오늘·최근 목록은 실제 확인일과 현재 작성 시기로 추립니다. 전체 보관은 주제를 섞어 보여주며, 카드의 시즌 배지를 유지합니다. 경제·지원금 필터는 아래 주제·용도·입찰가 조건과 함께 적용됩니다. 입찰가는 광고주의 경쟁 지표이며 예상 수익이 아닙니다.</p>
-                        {focusSummary.stale > 0 && <p className="lw-note lw-note-limit">검색결과 확인이 7일 넘게 지난 항목 또는 확인일이 없는 항목 {focusSummary.stale}개는 최근 상승에서 제외했습니다. 카드의 확인일을 함께 살펴보세요.</p>}
-                    </details>
-
-                    <WriteLaneFilter
-                        value={writeLane}
-                        onChange={setWriteLane}
-                        counts={{
-                            total: dailyRows.length,
-                            laneCount: (laneId) => dailyRows.filter((row) => rowMatchesWriteLane(row, laneId)).length,
-                        }}
-                    />
-
-                    <MoneyFilter
-                        value={moneyMin}
-                        onChange={setMoneyMin}
-                        measured={dailyRows.filter((row) => row.money).length}
-                        countAtLeast={(min) => dailyRows.filter((row) => (row.money?.value ?? 0) >= min).length}
-                        total={dailyRows.length}
-                    />
+                    {seatView === 'all' ? fineFilters : <details className="sn-fine"><summary>글 쓸 곳 · 입찰가로 더 고르기</summary>{fineFilters}</details>}
 
                     <TopicFilter value={topic} onChange={setTopic} topics={topics} total={dailyRows.length} />
                     </>}
 
-                    {dailyView === 'all' && <GoldenTrendCandidates rows={trendCandidates} unlocked={unlocked} now={now}
+                    {seatView === 'all' && dailyView === 'all' && <GoldenTrendCandidates rows={trendCandidates} unlocked={unlocked} now={now}
                         onUnlock={() => setUnlocked(true)} onAnalyze={onAnalyze} />}
-                    {trendCandidates.length > 0 && <h3 style={{ margin: '24px 0 12px' }}>{dailyView === 'all' ? '탐색·계절성 목록' : dailyView === 'today' ? '오늘 확인한 황금키워드' : '최근 확인한 황금키워드'} · {rows.length}개</h3>}
+                    {seatView === 'all' && trendCandidates.length > 0 && <h3 style={{ margin: '24px 0 12px' }}>{dailyView === 'all' ? '탐색·계절성 목록' : dailyView === 'today' ? '오늘 확인한 황금키워드' : '최근 확인한 황금키워드'} · {rows.length}개</h3>}
 
                     {!unlocked && rows.length > FREE_BOARD_ROWS && (
                         <LicenseGate
@@ -476,7 +499,7 @@ function GoldenTab({ onAnalyze, onPlan, enrich }: { onAnalyze: (keyword: string)
                     )}
 
                     {/* Cards rise in order (50ms apart, 500ms at most); a new filter replays it. */}
-                    <Reveal stagger key={`${dailyView}|${focus}|${topic}|${writeLane}|${moneyMin}`} className="lw-board-list">
+                    <Reveal stagger key={`${seatView}|${dailyView}|${focus}|${topic}|${writeLane}|${moneyMin}`} className="lw-board-list">
                         {rows.slice(0, visibleCount).map((row, index) => {
                             /*
                              * 잠금 판정은 순번이 아니라 **이름**으로 한다.
@@ -492,6 +515,7 @@ function GoldenTab({ onAnalyze, onPlan, enrich }: { onAnalyze: (keyword: string)
                                     : index >= FREE_BOARD_ROWS);
                             return (
                         <div key={`${row.topic}-${row.keyword}`}>
+                        <SeatLine seat={seats?.get(row.keyword)} />
                         <PreemptionCard
                             onPlan={onPlan}
                             /*
@@ -504,9 +528,9 @@ function GoldenTab({ onAnalyze, onPlan, enrich }: { onAnalyze: (keyword: string)
                             row={row}
                             titleReview
                             headTags={<>
-                                {dailyView !== 'all' && <span style={{ color: 'var(--lw-positive)', fontSize: 13 }}>✓ {goldenDailyStatus(row, now).reason}</span>}
+                                {seatView === 'all' && dailyView !== 'all' && <span style={{ color: 'var(--lw-positive)', fontSize: 13 }}>✓ {goldenDailyStatus(row, now).reason}</span>}
                                 <span className="lw-surface-tag">{row.topic}</span>
-                                <span className="lw-slot-basis">{goldenMeasurementLabel({ ...row, measuredAt: goldenDailyCheckedAt(row, now) === null ? null : new Date(goldenDailyCheckedAt(row, now)!).toISOString() }, now)}</span>
+                                <span className="lw-slot-basis">{seats?.has(row.keyword) ? seatDates(seats.get(row.keyword)!, row.searchVolumeMeasuredAt ?? row.measuredAt) : goldenMeasurementLabel({ ...row, measuredAt: goldenDailyCheckedAt(row, now) === null ? null : new Date(goldenDailyCheckedAt(row, now)!).toISOString() }, now)}</span>
                                 {sevenDayRise(row) !== null && <span className="lw-trend-tag">최근 7일 수요 {sevenDayRise(row)!.toFixed(2)}배</span>}
                             </>}
                             rank={index + 1}
@@ -557,7 +581,7 @@ function GoldenTab({ onAnalyze, onPlan, enrich }: { onAnalyze: (keyword: string)
                       * 매 회차 80건쯤이 그렇게 버려졌다 — 사장님 지적으로 드러났다.
                       * 주제 필터는 여기에도 건다(위에서 고른 주제와 따로 놀면 안 된다).
                       */}
-                    {dailyView === 'all' && <details style={{ marginTop: 20 }}>
+                    {seatView === 'all' && dailyView === 'all' && <details style={{ marginTop: 20 }}>
                         <summary style={{ cursor: 'pointer', padding: 16, border: '1px solid var(--lw-line)', borderRadius: 14 }}>외부유입 참고 키워드 보기</summary>
                         <ExternalTrafficBoard
                             rows={(board.reference || []).filter((row) => topic === '전체' || row.topic === topic)}
@@ -593,13 +617,6 @@ function GoldenTab({ onAnalyze, onPlan, enrich }: { onAnalyze: (keyword: string)
             )}
         </>
     );
-}
-
-/** 덧붙이기 자료(/data/keyword-enrich.json)를 읽어 황금 탭에 넘기는 껍데기(2026-10-21). */
-export function GoldenTabWithEnrich(props: { onAnalyze: (keyword: string) => void; onPlan?: (keyword: string) => void }) {
-    const [enrich, setEnrich] = useState<Map<string, KeywordEnrich>>(() => new Map());
-    useEffect(() => { let alive = true; void loadKeywordEnrich().then((map) => { if (alive) setEnrich(map); }); return () => { alive = false; }; }, []);
-    return <GoldenTab {...props} enrich={enrich} />;
 }
 
 export default GoldenTab;

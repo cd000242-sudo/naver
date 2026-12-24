@@ -1,0 +1,22 @@
+export type Seat = {
+  seat: 'open' | 'narrow' | 'quiet' | 'shut'; week: number; wrote: number | null; newest: number | null;
+  small: { age: number; visitors: number } | null; at: string;
+};
+export type SeatMap = Map<string, Seat>;
+export type SeatView = 'now' | 'quiet' | 'all';
+export type SeatCounts = Record<SeatView, number>;
+export type CitedPost = { day: string | null; small: boolean | null; at: string };
+export type CitedFacts = { newest: number | null; fresh: boolean; small: boolean };
+export const SEAT_LABEL: Record<Seat['seat'], string>;
+export function parseSeats(data: unknown, now: number): SeatMap;
+export function seatProof(seat: Seat): string;
+export function seatDates(seat: Seat, volumeAt: string | null | undefined): string;
+export function seatRank(seat: Seat | undefined): number;
+export function inSeatView(seat: Seat | undefined, view: SeatView): boolean;
+export function countSeats(rows: readonly { keyword: string }[], seats: SeatMap | undefined): SeatCounts;
+export function resolveSeatView(picked: SeatView | null | undefined, counts: SeatCounts): SeatView;
+export function parseCited(data: unknown): Map<string, CitedPost>;
+export function citedFacts(sources: readonly { url: string }[], posts: Map<string, CitedPost>, now: number): CitedFacts | null;
+export function citedLine(facts: CitedFacts | null | undefined): string;
+export function loadSeats(now?: number): Promise<SeatMap>;
+export function loadCited(): Promise<Map<string, CitedPost>>;

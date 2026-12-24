@@ -2,12 +2,14 @@ import {useEffect,useMemo,useRef,useState} from 'react';
 import {articleMatches,categoryProfile,citationPlan,evidence,localStamp,matchesSearch,naverSearch,readCitations,readTopics,verified,type Citation} from '../../lib/citationBoard';
 import {canonicalPostUrl} from '../../lib/dailyProof';
 import {bodySummary,insightsFor} from '../../lib/citationInsights';
+import {citedFacts,citedLine,loadCited,type CitedFacts,type CitedPost} from '../../lib/seatNow.mjs';
 import './AiBriefingTab.css';
 
 type Actions={onAnalyze?:(q:string)=>void;onPlan?:(q:string)=>void};
-type ViewProps=Actions&{rows:Citation[];topics?:string[];now:number};
+type ViewProps=Actions&{rows:Citation[];topics?:string[];now:number;cited?:Map<string,CitedPost>};
 const target=10;
 const noTopics:string[]=[];
+const noCited=new Map<string,CitedPost>();
 const external={target:'_blank',rel:'noreferrer'} as const;
 const fmt=(n:number)=>n.toLocaleString('ko-KR');
 const filters=[
@@ -15,7 +17,11 @@ const filters=[
     ['repeat','여러 날 인용',(r:Citation)=>r.days>1],
     ['single','하루만 인용',(r:Citation)=>r.days===1],
     ['analysis','본문 분석',(r:Citation)=>r.sources.some(s=>!!s.body)],
+    ['fresh','이번 주 글이 인용됨',(_r:Citation,f?:CitedFacts|null)=>!!f?.fresh],
+    ['small','작은 블로그도 인용됨',(_r:Citation,f?:CitedFacts|null)=>!!f?.small],
 ] as const;
+// Shown in this order; the two measured ones only when the quoted posts were read.
+const order=[0,4,5,1,2,3];
 
 function Analysis({row:r}:{row:Citation}){
     const {read,outline,features,hypothesis}=insightsFor(r.sources,r.keyword);
@@ -56,7 +62,7 @@ function Sources({row:r}:{row:Citation}){
     </section>;
 }
 
-function Writing({row:r,rows,onAnalyze,onPlan}:Actions&{row:Citation;rows:Citation[]}){
+function Writing({row:r,rows,fact,onAnalyze,onPlan}:Actions&{row:Citation;rows:Citation[];fact:string}){
     const {angle:a,gap,text}=citationPlan(r,rows);
     const [open,toggle]=useState(false);
     const [message,report]=useState('');
@@ -67,6 +73,7 @@ function Writing({row:r,rows,onAnalyze,onPlan}:Actions&{row:Citation;rows:Citati
     return <>
         <div className="ab-tag">{r.topic}　/　{r.keyword}</div>
         <p className="ab-frequency">{evidence(r)} · 블로그 출처 {r.blogs}건</p>
+        {fact&&<p className="ab-cited">{fact}</p>}
         <h3>{a.title}</h3>
         <p>{a.question}</p>
         <div className="ab-tools">
@@ -109,10 +116,12 @@ function CheckArticle({rows,choose}:{rows:Citation[];choose:(r:Citation)=>void})
     </details>;
 }
 
-export function BriefingView({rows:input,topics:names=noTopics,now,onAnalyze,onPlan}:ViewProps){
+export function BriefingView({rows:input,topics:names=noTopics,cited=noCited,now,onAnalyze,onPlan}:ViewProps){
     const rows=useMemo(()=>input.filter(r=>verified(r)&&r.checked<=now&&now-r.checked<48*3600000),[input,now]);
+    const facts=useMemo(()=>new Map(rows.map(r=>[r.keyword,citedFacts(r.sources,cited,now)] as const)),[rows,cited,now]);
+    const factOf=(r:Citation)=>facts.get(r.keyword);
     const [query,setQuery]=useState('');
-    const [group,pick]=useState(0);
+    const [picked,pick]=useState<number|null>(null);
     const [selection,select]=useState('');
     const pane=useRef<HTMLDivElement>(null), search=useRef<HTMLInputElement>(null);
     const [category,setCategory]=useState('');
@@ -120,10 +129,13 @@ export function BriefingView({rows:input,topics:names=noTopics,now,onAnalyze,onP
         .map(t=>categoryProfile(rows,t)),[rows,names]);
     const reached=topics.filter(p=>p.cited>=target).length;
     const profile=topics.find(p=>p.topic===category);
-    function changeTopic(t:string){setCategory(t);setQuery('');pick(0);select('');}
+    function changeTopic(t:string){setCategory(t);setQuery('');pick(null);select('');}
     const scope=rows.filter(r=>!profile||r.topic===profile.topic);
-    const counts=filters.map(([, ,test])=>scope.filter(test).length);
-    const visible=scope.filter(filters[group][2]).filter(r=>matchesSearch(r,query));
+    const counts=filters.map(([, ,test])=>scope.filter(r=>test(r,factOf(r))).length);
+    // Before the reader picks: searches that quoted a post of this week, when there are enough of them.
+    const group=picked??(counts[4]>=5?4:0);
+    const matched=scope.filter(r=>filters[group][2](r,factOf(r))).filter(r=>matchesSearch(r,query));
+    const visible=filters[group][0]==='fresh'?[...matched].sort((a,b)=>(factOf(a)?.newest??999)-(factOf(b)?.newest??999)):matched;
     const active=visible.find(r=>r.keyword===selection)||visible[0];
     function choose(r:Citation,reset=false){
         if(reset){pick(0);setQuery('');setCategory('');}
@@ -159,8 +171,8 @@ export function BriefingView({rows:input,topics:names=noTopics,now,onAnalyze,onP
                 {p.cited<target&&<span className="ab-progress">{target-p.cited}개 추가 탐색 중</span>}</button>)}</div>
         </details>
         {profile&&<p className="ab-profile" role="status">{profile.summary}{profile.cited<target&&' · '+(target-profile.cited)+'개 추가 탐색 중'}</p>}
-        <div className="ab-filters">{filters.map(([key,label],i)=>
-            <button key={key} type="button" aria-pressed={group===i} onClick={()=>{pick(i);select('');}}>{label}<b>{counts[i]}</b></button>)}
+        <div className={'ab-filters'+(cited.size?' has-cited':'')}>{order.filter(i=>cited.size>0||i<4).map(i=>
+            <button key={filters[i][0]} type="button" aria-pressed={group===i} onClick={()=>{pick(i);select('');}}>{filters[i][1]}<b>{counts[i]}</b></button>)}
         </div>
         {scope.length>0&&!counts[1]&&<p className="ab-muted">아직 각 검색어의 인용을 하루씩만 확인했습니다. 다른 날에도 인용되면 목록 상단으로 올라옵니다.</p>}
         <details className="ab-info">
@@ -183,17 +195,18 @@ export function BriefingView({rows:input,topics:names=noTopics,now,onAnalyze,onP
             <div className="ab-menu">
                 <input ref={search} type="search" value={query} maxLength={60} placeholder="키워드·주제 찾기" aria-label="키워드 또는 주제 검색"
                     onChange={e=>{setQuery(e.target.value);select('');}}/>
-                <div className="ab-line"><b>{visible.length}개 검색어</b><span>인용 지속성순</span></div>
+                <div className="ab-line"><b>{visible.length}개 검색어</b><span>{filters[group][0]==='fresh'?'최근 글순':'인용 지속성순'}</span></div>
                 <div className="ab-list" aria-label="인용 키워드 목록" key={JSON.stringify([category,group,query])}>
                     {visible.map(r=><button key={r.keyword} type="button" aria-pressed={r===active} onClick={()=>choose(r)}>
                         <span className="ab-line"><strong>{r.keyword}</strong><em>블로그 {r.blogs}건</em></span>
                         <span className="ab-frequency">{evidence(r)}</span>
+                        {citedLine(factOf(r))&&<span className="ab-cited">{citedLine(factOf(r))}</span>}
                         <small>{r.topic}{r.volume!==null?' · 월 '+fmt(r.volume)+'회 ('+localStamp(r.measured).slice(2,10).replace(/-/g,'.')+')':''}</small>
                     </button>)}
                 </div>
             </div>
             <div className="ab-pane" tabIndex={-1} ref={pane}>
-                {active?<Writing key={active.keyword+active.checked} row={active} rows={rows} onAnalyze={onAnalyze} onPlan={onPlan}/>:
+                {active?<Writing key={active.keyword+active.checked} row={active} rows={rows} fact={citedLine(factOf(active))} onAnalyze={onAnalyze} onPlan={onPlan}/>:
                     <div className="ab-blank"><h4>{filters[group][0]==='repeat'&&!query?'다른 날의 관측이 더 필요합니다.':'조건에 맞는 검색어가 없습니다.'}</h4>
                         <p>{filters[group][0]==='repeat'?'서로 다른 날에 블로그 출처가 확인되면 이 목록에 표시합니다.':'수집되지 않은 검색어의 인용 여부는 단정할 수 없습니다.'}</p>
                         <button type="button" onClick={()=>changeTopic('')}>전체 인용 보기</button>
@@ -210,6 +223,8 @@ export default function AiBriefingTab(props:Actions){
     const [now,tick]=useState(Date.now);
     const [round,reload]=useState(0);
     const [state,set]=useState<'loading'|'ok'|'error'>('loading');
+    const [cited,setCited]=useState(noCited);
+    useEffect(()=>{let alive=true;void loadCited().then(posts=>{if(alive)setCited(posts);});return ()=>{alive=false;};},[]);
     const rows=useMemo(()=>readCitations(payload,now),[payload,now]);
     const topics=useMemo(()=>readTopics(payload),[payload]);
     useEffect(()=>{
@@ -227,7 +242,7 @@ export default function AiBriefingTab(props:Actions){
         return ()=>{alive=false;request.abort();clearInterval(timer);clearTimeout(timeout);};
     },[round]);
     return <section className="ab-root" aria-label="네이버 AI 브리핑">
-        {(rows.length>0||topics.length>0)&&<BriefingView {...props} rows={rows} topics={topics} now={now}/>}
+        {(rows.length>0||topics.length>0)&&<BriefingView {...props} rows={rows} topics={topics} cited={cited} now={now}/>}
         {state==='loading'?<p role="status">인용 출처를 읽고 있습니다…</p>:<div className="ab-retry">
             {state==='error'&&<p role="alert">새 자료를 불러오지 못했습니다. 기존 기록이 있으면 그대로 표시합니다.</p>}
             <button type="button" onClick={()=>reload(n=>n+1)}>최신 수집 자료 다시 읽기</button>

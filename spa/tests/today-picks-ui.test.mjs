@@ -6,9 +6,12 @@ import { createRequire } from 'node:module';
 import React from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 const require = createRequire(import.meta.url);
+// Each render loads every module again; they are translated only once.
+const translated=new Map();
 function load(path, hooks, unlocked) {
  const url = new URL(path, import.meta.url);
- const code = ts.transpileModule(fs.readFileSync(url,'utf8'), {compilerOptions:{module:ts.ModuleKind.CommonJS,jsx:ts.JsxEmit.ReactJSX,target:ts.ScriptTarget.ES2020}}).outputText;
+ if(!translated.has(url.href))translated.set(url.href,ts.transpileModule(fs.readFileSync(url,'utf8'), {compilerOptions:{module:ts.ModuleKind.CommonJS,jsx:ts.JsxEmit.ReactJSX,target:ts.ScriptTarget.ES2020}}).outputText);
+ const code = translated.get(url.href);
  const output={exports:{}};
  new Function('require','module','exports',code)((id)=>{
   if(id === 'react' && hooks)return hooks;

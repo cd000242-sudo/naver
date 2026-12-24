@@ -12,6 +12,9 @@ import { FREE_PICK_ROWS, pickCountText, pickFreshnessLabel, summarizePickTopic, 
 import { archiveDays } from '../../lib/todayPicksArchive.mjs';
 import Reveal from '../motion/Reveal';
 import KeywordGraph from './shared/KeywordGraph';
+import SeatLine from './seat/SeatLine';
+import SeatPicks from './seat/SeatPicks';
+import { loadSeats, type SeatMap } from '../../lib/seatNow.mjs';
 
 /**
  * 오늘의 네이버 추천키워드 — 사이드 메뉴에서 실검 틈새키워드와 키워드 분석 **사이의 서브탭**,
@@ -109,6 +112,8 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
     const [archiveIndex, setArchiveIndex] = useState<unknown>(null);
     const [expanded, setExpanded] = useState('');
     const [enrich, setEnrich] = useState<Map<string,KeywordEnrich>>(() => new Map());
+    const [seats, setSeats] = useState<SeatMap>(() => new Map());
+    useEffect(() => { let alive = true; void loadSeats().then((map) => { if (alive) setSeats(map); }); return () => { alive = false; }; }, []);
 
     useEffect(() => {
         if (day || !unlocked) return;
@@ -156,6 +161,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
         const list = rankPicks(item, editionDay, trends);
         return visiblePickRows(unlocked ? list : goldFirst(list, minRatio, FREE_PICK_ROWS),unlocked);
     }),[topics,editionDay,trends,unlocked,minRatio]);
+    const openTopics = useMemo(() => topics.map(({ topic: name }, index) => ({ topic: name, rows: ranked[index].map(({ row }) => row) })), [topics, ranked]);
     const highlights = useMemo(() => shortlist(unlocked ? ranked : ranked.map(list => list.filter(({ row }) => row.ratio >= minRatio))), [ranked,unlocked,minRatio]);
     const rows = active ? ranked[topics.indexOf(active)] : [];
     const activeSummary = active ? summarizePickTopic(active, minRatio, data?.keep) : null;
@@ -179,6 +185,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
     return (
         <section className="lw-picks lw-picks-tab" aria-labelledby="lw-picks-title">
             <h2 id="lw-picks-title" hidden>오늘의 네이버 추천키워드</h2>
+            {!day && <SeatPicks topics={topics} open={openTopics} seats={seats} active={active?.topic ?? null} onAnalyze={onAnalyze} />}
             {unlocked && !day && <DailyTen mode="search" onAnalyze={onAnalyze} loadAdvisor={loadAdvisor} />}
             <TabIntro title={unlocked && !day ? '분야별 검색 자료' : '오늘의 네이버 추천키워드'} desc={summary} source={SOURCE_LINE} />
 
@@ -257,6 +264,7 @@ export default function TodayPicksBoard({ onAnalyze, topic, onTopics, onTopicCha
                                             {row.money?.tier === 'high' && <span className="lw-picks-chip lw-picks-money">고단가</span>}
                                             {row.seasonPeakMonth && <span className="lw-picks-chip lw-picks-season">{row.seasonPeakMonth}월 시즌 앞</span>}
                                             {pickFreshnessLabel(row) && <span className="lw-picks-chip" title="최근 추천 이력에 포함된 키워드입니다">{pickFreshnessLabel(row)}</span>}
+                                            {!day && <SeatLine seat={seats.get(row.keyword)} />}
                                             {' '}<KeywordGraph keyword={row.keyword} series={demand?.series} unit="week" asOf={demand?.asOf} />
                                             <button type="button" className="rq-open" aria-expanded={expanded === rowId}
                                                 aria-label={row.keyword+' 글 방향'} onClick={()=>setExpanded(expanded === rowId ? '' : rowId)}>

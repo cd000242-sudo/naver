@@ -24,6 +24,7 @@ export function useReveal(ref: RefObject<HTMLElement>, options: { stagger?: bool
         el.dataset.reveal = 'pending';
         if (stagger) el.dataset.revealStagger = '';
         let timer = 0;
+        // threshold 0: a list of 60 cards is so tall that even 1% of it does not fit on a phone, and it would stay invisible.
         const observer = new IntersectionObserver((entries) => {
             if (!entries.some((entry) => entry.isIntersecting)) return;
             observer.disconnect();
@@ -35,7 +36,7 @@ export function useReveal(ref: RefObject<HTMLElement>, options: { stagger?: bool
                 el.dataset.reveal = 'done';
                 children.forEach((child) => child.style.removeProperty('--rv-i'));
             }, total);
-        }, { rootMargin: '0px 0px -6% 0px', threshold: 0.01 });
+        }, { rootMargin: '0px 0px -6% 0px', threshold: 0 });
         observer.observe(el);
         return () => {
             observer.disconnect();
