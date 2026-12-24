@@ -21,7 +21,6 @@ function LewordStyles() {
                 display: grid;
                 grid-template-columns: 248px minmax(0, 1fr);
                 min-height: calc(100vh - 72px);
-                padding-top: 72px;
                 /* Light page, no colour bloom (2026-11 light pass). */
                 background: var(--lw-page);
                 color: var(--lw-text);
@@ -293,9 +292,9 @@ function LewordStyles() {
              */
             /* ── 로그인 ─────────────────────────────────────────── */
             .lw-acct {
-                display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
-                padding: 12px 16px; margin-bottom: 16px;
-                border: 1px solid var(--lw-line); border-radius: 10px; background: var(--lw-surface);
+                /* One quiet line: the work below is what the visit is for. */
+                display: flex; align-items: center; gap: 8px 12px; flex-wrap: wrap;
+                margin-bottom: 20px;
             }
             .lw-acct-face {
                 width: 30px; height: 30px; border-radius: 10px; display: grid; place-items: center; flex: none;
@@ -303,7 +302,7 @@ function LewordStyles() {
                 color: var(--lw-text-secondary); font-weight: 600; font-size: 13px;
             }
             .lw-acct-id { font-weight: 600; font-size: 15px; color: var(--lw-text); }
-            .lw-acct-meta { color: var(--lw-text-muted); font-size: 13px; font-family: ui-monospace, monospace; }
+            .lw-acct-meta { color: var(--lw-text-secondary); font-size: 15px; }
             .lw-acct-left {
                 display: inline-flex; align-items: center; gap: 8px; padding: 3px 12px; border-radius: 999px;
                 font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums;
@@ -313,9 +312,11 @@ function LewordStyles() {
             .lw-acct-left.out { background: var(--lw-surface); color: var(--lw-negative); }
             .lw-acct-left i { width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
             .lw-acct-btn {
-                margin-left: auto; padding: 8px 12px; border-radius: 10px; cursor: pointer;
-                border: 1px solid var(--lw-line); background: transparent; color: var(--lw-text-secondary); font-size: 13px;
+                display: inline-flex; align-items: center; min-height: 44px;
+                margin-left: auto; padding: 0 14px; border-radius: 10px; cursor: pointer;
+                border: 1px solid var(--lw-line); background: var(--lw-surface); color: var(--lw-text-secondary); font-size: 15px; text-decoration: none;
             }
+            .lw-acct-btn ~ .lw-acct-btn { margin-left: 0; }
             .lw-acct-btn:hover { border-color: var(--lw-accent-line); color: var(--lw-text); }
             .lw-acct-btn.on { border-color: var(--lw-accent-line); background: var(--lw-raised); color: var(--lw-accent-ink); font-weight: 600; }
 
@@ -2141,7 +2142,9 @@ function LewordStyles() {
                  * 세로 사이드탭은 숨기고, [현재 탭명 · ☰] 버튼 하나 + 펼침 메뉴만 쓴다.
                  */
                 .lw-nav { display: none; }
-                .lw-brand { padding: 0 2px 12px; }
+                .lw-brand, .lw-acct-face { display: none; }
+                .lw-acct { gap: 8px; }
+                .lw-acct-btn { padding: 0 10px; }
                 /*
                  * overflow 를 visible 로 되돌려야 한다 — 데스크톱 사이드바의
                  * overflow-y:auto 가 남으면 절대배치 메뉴가 이 박스 안에서

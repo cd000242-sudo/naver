@@ -125,8 +125,9 @@ test('just above the breakpoint (up to 1439px) the brand keeps its logo and give
 });
 
 test('bar height stays within the 72px other layouts reserve (LEWORD console, sticky boards)', () => {
-    const lewordStyles = read('../src/components/leword/LewordStyles.tsx');
-    const reserved = Number(lewordStyles.match(/padding-top:\s*(\d+)px/)[1]);
+    // Layout reserves the bar once for the LEWORD console; a second reserve inside the page left an empty band under the bar.
+    const reserved = Number(read('../src/components/Layout.tsx').match(/paddingTop: isLewordConsole \? (\d+) : 0/)[1]);
+    assert.doesNotMatch(read('../src/components/leword/LewordStyles.tsx'), /padding-top:\s*72px/);
     assert.equal(reserved, 72);
     const [root] = rulesFor(navRules, '.site-nav');
     assert.equal(declaration(root.body, '--site-nav-h'), '72px');

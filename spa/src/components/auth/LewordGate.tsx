@@ -2,6 +2,8 @@ import { useCallback, useEffect, useState, type ReactNode } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { forgetLewordVerification, rememberedLewordAccess, resolveLewordAccess, type LewordAccess } from '../../lib/communityAuth';
 import { useSiteSession } from '../../lib/useSiteSession';
+import { loginPath } from '../../lib/siteAuthModel.mjs';
+import LewordHero from '../leword/now/LewordHero';
 import LicenseRegister from './LicenseRegister';
 import LoginRequired from './LoginRequired';
 import '../../styles/light-page.css';
@@ -76,6 +78,18 @@ export function LewordGateView({ access, onRetry, onOpened, next }: ViewProps) {
     }
 }
 
+/** Above the closed door: today's page with the search word hidden, so a visitor sees what LEWORD is before being asked for anything. */
+function GateHero({ kind, next }: { kind: LewordAccess['kind']; next: string }) {
+    if (kind !== 'login' && kind !== 'not-activated' && kind !== 'expired') return null;
+    return (
+        <div className="au-hero">
+            <LewordHero masked action={(count) => (kind === 'login'
+                ? <Link className="is-main" to={loginPath(next)}>로그인하고 오늘 글감 {count}개 보기</Link>
+                : <Link className="is-main" to="/pricing">이용권 보고 오늘 글감 {count}개 열기</Link>)} />
+        </div>
+    );
+}
+
 /**
  * Route guard for /leword. No login → "log in first". A login → the SERVER decides (verify-web-login with the
  * community token); the role shown on screen is never trusted. The LEWORD page is rendered only on a yes: a yes of
@@ -105,10 +119,10 @@ function LewordGate({ children }: { children: ReactNode }) {
     const retry = () => { forgetLewordVerification(); check(); };
 
     if (!site.community && !site.leword) {
-        return <LewordGateView access={{ kind: 'login', message: '' }} onRetry={retry} onOpened={retry} next={next} />;
+        return <><GateHero kind="login" next={next} /><LewordGateView access={{ kind: 'login', message: '' }} onRetry={retry} onOpened={retry} next={next} /></>;
     }
     if (access?.kind === 'ok') return <>{children}</>;
-    return <LewordGateView access={access} onRetry={retry} onOpened={retry} next={next} />;
+    return <>{access && <GateHero kind={access.kind} next={next} />}<LewordGateView access={access} onRetry={retry} onOpened={retry} next={next} /></>;
 }
 
 export default LewordGate;

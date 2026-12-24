@@ -1,0 +1,152 @@
+/* "Write this today": the plaza gold for the one open search, and the first page drawn as seats. Yellow seat = written this week. */
+.nw {
+    --nw-gold: #f5b40a;
+    --nw-ink: #1d1605;
+    container-type: inline-size;
+    margin: 0 0 40px;
+    color: var(--nw-ink);
+    word-break: keep-all;
+}
+.nw-head h1 { margin: 0; font-size: clamp(30px, 3.4vw, 44px); font-weight: 900; line-height: 1.15; letter-spacing: -0.045em; }
+.nw-head h1 b { color: #8a5b00; font-variant-numeric: tabular-nums; }
+.nw-head p { max-width: 38em; margin: 10px 0 0; font-size: 17px; line-height: 1.55; color: #4a453a; }
+.nw-head p span { white-space: nowrap; font-weight: 700; color: #0f6b57; }
+.nw-head p span.is-old { color: #a8401d; }
+.nw-note { margin: 12px 0 0; padding: 12px 16px; border-radius: 10px; background: #fbe4d8; font-size: 16px; line-height: 1.5; }
+.nw-wait h1 { font-size: 32px; font-weight: 900; letter-spacing: -0.04em; }
+.nw-wait p { font-size: 17px; }
+
+.nw-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 16px; }
+.nw-chips button {
+    min-height: 44px; padding: 0 16px; border: 1px solid #d8d1bd; border-radius: 10px; background: #fff;
+    color: inherit; font-size: 16px; font-weight: 600; cursor: pointer;
+}
+.nw-chips button b { margin-left: 2px; font-weight: 500; color: #7a705a; font-variant-numeric: tabular-nums; }
+.nw-chips button[aria-pressed='true'] { border-color: var(--nw-ink); background: var(--nw-ink); color: #fff; }
+.nw-chips button[aria-pressed='true'] b { color: var(--nw-gold); }
+
+.nw-list { margin: 0; padding: 0; list-style: none; border-top: 2px solid var(--nw-ink); }
+.nw-list > li { border-bottom: 1px solid #ddd6c4; }
+.nw-list > li.is-open { border-bottom-color: transparent; }
+
+/* A closed row: seats, word, three figures. */
+.nw-row {
+    display: grid;
+    grid-template-columns: 116px minmax(0, 1fr) repeat(3, 104px);
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+    min-height: 84px;
+    padding: 12px 12px 12px 4px;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 160ms;
+}
+.nw-row:hover { background: #fdf3d6; }
+.nw-row-word strong { display: block; font-size: 21px; font-weight: 800; letter-spacing: -0.03em; }
+.nw-row-word small { display: block; margin-top: 2px; font-size: 15px; line-height: 1.45; color: #5c5648; }
+.nw-row-figure { font-size: 17px; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.nw-row-figure small { display: block; font-size: 13px; font-weight: 500; color: #7a705a; }
+.nw-strip { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; }
+.nw-strip i { height: 14px; border-radius: 3px; background: #dcd7c9; }
+.nw-strip i.is-fresh { background: var(--nw-gold); box-shadow: inset 0 0 0 1.5px var(--nw-ink); }
+.nw-strip i.is-none { background: transparent; box-shadow: inset 0 0 0 1px #e6e1d3; }
+
+/* The open row: the gold field. */
+.nw-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 332px);
+    gap: 40px;
+    padding: 36px 36px 0;
+    border-radius: 16px;
+    margin: 12px 0;
+    background: var(--nw-gold);
+    overflow: hidden;
+}
+.nw-card-copy { padding-bottom: 36px; }
+.nw-card h2 { margin: 0; font-size: clamp(38px, 6.4cqi, 68px); font-weight: 900; line-height: 1.12; letter-spacing: -0.035em; overflow-wrap: anywhere; }
+.nw-proof { max-width: 24em; margin: 16px 0 0; font-size: 21px; font-weight: 700; line-height: 1.45; letter-spacing: -0.02em; }
+.nw-tags { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 8px 0 0; font-size: 16px; font-weight: 600; }
+.nw-tags:empty { display: none; }
+.nw-tags span::before { content: '✓ '; }
+.nw-facts { display: flex; flex-wrap: wrap; gap: 12px 32px; margin: 24px 0 0; }
+.nw-facts dt { font-size: 15px; }
+.nw-facts dd { margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+.nw-facts dd small { display: block; font-size: 13px; font-weight: 500; letter-spacing: 0; }
+.nw-product { display: flex; align-items: center; gap: 12px; margin: 20px 0 0; font-size: 16px; line-height: 1.4; }
+.nw-product img { flex: none; width: 56px; height: 56px; border-radius: 10px; object-fit: cover; background: #fff; }
+.nw-product a { color: inherit; font-weight: 600; text-underline-offset: 3px; }
+.nw-product small { display: block; font-size: 15px; }
+.nw-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; }
+.nw-actions > * {
+    display: inline-flex; align-items: center; min-height: 48px; padding: 0 16px; border: 2px solid transparent; border-radius: 12px;
+    background: rgba(29, 22, 5, 0.1); color: inherit; font: inherit; font-size: 16px; font-weight: 700; text-decoration: none; cursor: pointer;
+    transition: background-color 160ms;
+}
+.nw-actions > *:hover { background: rgba(29, 22, 5, 0.2); }
+.nw-actions > .is-main { background: var(--nw-ink); color: #fff; padding: 0 20px; }
+.nw-actions > .is-main:hover { background: #3a2f12; }
+.nw :is(button, a):focus-visible { outline: 3px solid var(--nw-ink); outline-offset: 3px; }
+
+/* First screen of /leword: the same field, with the sentence as the title. */
+.nw-hero .nw-card { margin-top: 0; }
+/* On the closed door the hero stands on the page itself. */
+.au-hero { padding: 24px max(16px, calc(50% - 560px)) 0; background: #fbf6e6; }
+.au-hero + .lp { padding-top: 0; }
+.au-hero .nw { margin-bottom: 0; }
+.nw-hero .nw-card-copy { align-self: center; }
+.nw-hero h2 { max-width: 12.5em; font-size: clamp(32px, 4.8cqi, 54px); line-height: 1.2; text-wrap: balance; }
+.nw-hero h2 span { white-space: nowrap; }
+.nw-hero .nw-proof { font-size: 18px; font-weight: 500; }
+
+/* The phone: it stands on the bottom edge of the gold field, cut by it. */
+.nw-phone { align-self: end; margin: 0; padding: 14px 14px 0; border: 8px solid var(--nw-ink); border-bottom: 0; border-radius: 34px 34px 0 0; background: #fff; }
+.nw-phone-bar { display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 14px; border: 2px solid #1f9d55; border-radius: 22px; font-size: 16px; font-weight: 600; white-space: nowrap; overflow: hidden; }
+.nw-phone-bar b { color: #1f9d55; font-weight: 900; }
+.nw-phone-bar span { overflow: hidden; text-overflow: ellipsis; }
+.nw-phone ol { display: grid; gap: 6px; margin: 12px 0 0; padding: 0; list-style: none; }
+.nw-phone li {
+    position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 5px 12px; align-items: center;
+    min-height: 40px; padding: 7px 12px; border-radius: 9px; background: #f1efe8; color: #6b6555;
+}
+.nw-phone li:last-child { border-radius: 9px 9px 0 0; }
+.nw-phone li > i { grid-column: 1; height: 7px; border-radius: 4px; background: currentColor; opacity: 0.28; }
+.nw-phone li > i + i { width: 62%; }
+.nw-phone time { grid-column: 2; grid-row: 1 / span 2; font-size: 14px; font-weight: 600; }
+.nw-phone li.is-fresh { background: var(--nw-gold); color: var(--nw-ink); animation: nw-seat 420ms cubic-bezier(0.22, 1, 0.36, 1) both; animation-delay: calc(var(--nw-turn) * 55ms); }
+.nw-phone li.is-fresh time { font-weight: 800; }
+.nw-phone li > em { grid-column: 1 / -1; font-size: 13px; font-style: normal; font-weight: 800; }
+@keyframes nw-seat { from { background: #f1efe8; transform: translateX(-10px); } to { transform: none; } }
+
+.nw-more { display: flex; gap: 8px; margin: 16px 0 0; }
+.nw-more button { min-height: 48px; padding: 0 20px; border: 2px solid var(--nw-ink); border-radius: 12px; background: transparent; color: inherit; font: inherit; font-size: 16px; font-weight: 700; cursor: pointer; }
+.nw-more button + button { border-color: transparent; background: #ece6d6; }
+
+/* Platform goods below: folded, the list above is the answer. */
+.nw-old > summary { display: flex; align-items: center; min-height: 56px; font-size: 18px; font-weight: 700; cursor: pointer; }
+.nw-old > summary::before { content: '＋'; margin-right: 8px; }
+.nw-old[open] > summary::before { content: '－'; }
+.nw-old[open] > summary { margin-bottom: 16px; }
+
+@container (max-width: 760px) {
+    /* One line that slides: nine kinds would push the first search off the phone screen. */
+    .nw-chips { flex-wrap: nowrap; margin: 16px -16px 12px; padding: 0 16px; overflow-x: auto; scrollbar-width: none; }
+    .nw-chips button { flex: none; }
+    .nw-row { grid-template-columns: 68px minmax(0, 1fr); gap: 4px 12px; min-height: 0; padding: 14px 4px; }
+    .nw-strip { grid-template-columns: repeat(4, 1fr); grid-row: 1 / span 2; }
+    .nw-row-figure { display: none; }
+    .nw-row-word { grid-column: 2; }
+    .nw-card { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 24px 20px 0; }
+    .nw-card-copy { padding-bottom: 28px; }
+    .nw-proof { margin-top: 10px; font-size: 19px; }
+    .nw-facts { gap: 12px 24px; margin-top: 16px; }
+    .nw-facts dd { font-size: 21px; }
+    .nw-actions > * { flex: 1 1 auto; justify-content: center; }
+    .nw-actions > .is-main { flex-basis: 100%; }
+    .nw-phone { width: min(100%, 320px); margin: 0 auto; box-sizing: border-box; }
+}
+@media (prefers-reduced-motion: reduce) { .nw-phone li.is-fresh { animation: none; } .nw-row, .nw-actions > * { transition: none; } }

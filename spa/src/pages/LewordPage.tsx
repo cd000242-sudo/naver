@@ -22,6 +22,7 @@ import KeysTab from '../components/leword/KeysTab';
 import KinGoldenTab from '../components/leword/KinGoldenTab';
 import LewordStyles from '../components/leword/LewordStyles';
 import LewordNavInk from '../components/leword/LewordNavInk';
+import LewordHero from '../components/leword/now/LewordHero';
 import MyBlogTab from '../components/leword/MyBlogTab';
 import RadarTab from '../components/leword/RadarTab';
 import RankTab from '../components/leword/RankTab';
@@ -435,6 +436,7 @@ function LewordPage() {
                         <button type="button" className="lw-acct-btn on" onClick={() => setAuthOpen(true)}>로그인 · 계정 만들기</button>
                     </section>
                 )}
+                {activeTab === 'golden' && <LewordHero masked={!session} action={(count) => <button type="button" className="is-main" onClick={() => { if (session) selectTab('affiliate'); else setAuthOpen(true); }}>오늘 쓸 제휴 글감 {count}개 보기</button>} />}
                 {!lockedTab && activeTab === 'golden' && <GoldenTabWithEnrich key={session ? session.userId : 'guest'} onAnalyze={sendToAnalyze} onPlan={sendToPlan} />}
                 {!lockedTab && activeTab === 'issue' && <IssueNicheTab key={session ? session.userId : 'guest'} onAnalyze={sendToAnalyze} onPlan={sendToPlan} />}
                 {!lockedTab && activeTab === 'homefeed' && <HomefeedTab key={session?.userId} onAnalyze={sendToAnalyze} />}
@@ -450,7 +452,7 @@ function LewordPage() {
                 {!lockedTab && activeTab === 'plan' && <PostPlanTab initialKeyword={handoffKeyword} />}
                 {!lockedTab && activeTab === 'affiliate' && <div key={session?.userId}>
                     <AffiliateAdmin />
-                    <AffiliateTab onAnalyze={sendToAnalyze} />
+                    <AffiliateTab onAnalyze={sendToAnalyze} onPlan={sendToPlan} />
                 </div>}
                 {!lockedTab && activeTab === 'youtube' && <YoutubeTab onAnalyze={sendToAnalyze} />}
                 {!lockedTab && activeTab === 'radar' && <RadarTab initialUrl={handoffPostUrl} />}

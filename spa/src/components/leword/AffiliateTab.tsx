@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react';
-import { TabIntro } from './LewordShared';
 import LicenseGate, { isUnlocked } from './LicenseGate';
 import AffiliateTitles from './AffiliateTitles';
 import CoupangBoard from './CoupangBoard';
@@ -17,6 +16,7 @@ import { enrichKey, loadKeywordEnrich, type KeywordEnrich } from '../../lib/keyw
 import { AffiliateGoldenAids, CategoryChips, CategoryGoldenKeywords, GoldenRatioBadge, NonGoldenList, RankedAffiliateProducts, assessmentForGolden, displayGolden } from './AffiliateGoldenParts';
 import { loadCategoryGolden, mergeCategorySummary, type CategoryGolden } from '../../lib/affiliateCategoryGolden.mjs';
 import KeywordGraph from './shared/KeywordGraph';
+import AffiliateNow from './now/AffiliateNow';
 
 /**
  * 제휴 황금키워드 — 플랫폼별 서브탭.
@@ -137,7 +137,8 @@ function verdictBadge(item: CampaignItem) {
     return { label: `포화 · 정면 ${top.exact}개`, color: 'var(--lw-negative)', bg: 'var(--lw-negative-soft)' };
 }
 
-function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
+/** Goods taken from each platform's own list. Folded under the list of today (AffiliateNow), and loaded only when it is opened. */
+function PlatformGoods({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
     const [lane, setLane] = useState<LaneId>('coupang');
     const [unlocked, setUnlocked] = useState(() => isUnlocked());
     const [snapshot, setSnapshot] = useState<CampaignSnapshot | null>(null);
@@ -221,11 +222,7 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
                     ))}
                 </div>
             </nav>
-            <TabIntro
-                title="제휴 황금키워드"
-                desc="월 검색량이 블로그 문서수보다 많은 상품에서 지금 쓸 후보를 고릅니다. 카드에서 최근 검색 추이 또는 계절 근거와 구매 관련 검색어를 확인하세요."
-                source={`쿠팡 파트너스 베스트셀러·골드박스 · 네이버 검색광고 · 블로그 검색 API · ${staleNote}`}
-            />
+            <p className="lw-source">쿠팡 파트너스 베스트셀러·골드박스 · 네이버 검색광고 · 블로그 검색 API · {staleNote}</p>
 
             {collectedAgeDays !== null && collectedAgeDays >= 2 && (
                 <div className="lw-note">
@@ -445,6 +442,19 @@ function AffiliateTab({ onAnalyze }: { onAnalyze: (keyword: string) => void }) {
             {lane === 'coupang' && (
                 <CoupangBoard key={member} member={member} onAnalyze={onAnalyze} lane={lane} />
             )}
+        </>
+    );
+}
+
+function AffiliateTab({ onAnalyze, onPlan }: { onAnalyze: (keyword: string) => void; onPlan: (keyword: string) => void }) {
+    const [goodsOpen, setGoodsOpen] = useState(false);
+    return (
+        <>
+            <AffiliateNow onPlan={onPlan} onAnalyze={onAnalyze} />
+            <details className="nw-old" onToggle={(event) => { if (event.currentTarget.open) setGoodsOpen(true); }}>
+                <summary>쿠팡 · 토스 · 브랜드커넥트 상품에서 고르기</summary>
+                {goodsOpen && <PlatformGoods onAnalyze={onAnalyze} />}
+            </details>
         </>
     );
 }
