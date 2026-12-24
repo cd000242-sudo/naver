@@ -8,9 +8,9 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "조석래 회장 서울대병원 살인 혐의",
-          "title": "조석래 회장 서울대병원 살인 혐의",
-          "rawKeyword": "조석래 회장 서울대병원 살인 혐의",
+          "keyword": "조석래 서울대병원 살인 혐의",
+          "title": "조석래 서울대병원 살인 혐의",
+          "rawKeyword": "조석래 서울대병원 살인 혐의",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "naver",
@@ -29,11 +29,47 @@
         {
           "id": "naver-2",
           "rank": 2,
+          "keyword": "미중 무역휴전 연장",
+          "title": "미중 무역휴전 연장",
+          "rawKeyword": "미중 무역휴전 연장",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "naver",
+          "expansions": [
+            "미중 무역휴전 연장 논의",
+            "미중 무역 휴전 연장"
+          ],
+          "expansionSeed": "미중 무역휴전 연장"
+        },
+        {
+          "id": "naver-3",
+          "rank": 3,
+          "keyword": "조덕배 휠체어 생활 근황",
+          "title": "조덕배 휠체어 생활 근황",
+          "rawKeyword": "조덕배 휠체어 생활 근황",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "naver",
+          "expansions": [
+            "조덕배 꿈에",
+            "조덕배노래",
+            "꿈에 조덕배",
+            "조덕배장르",
+            "휠체어 무료대여",
+            "휠체어 대여",
+            "휠체어 가격",
+            "휠체어 경사로"
+          ],
+          "expansionSeed": "조덕배"
+        },
+        {
+          "id": "naver-4",
+          "rank": 4,
           "keyword": "국민연금 국내주식 투자 축소",
           "title": "국민연금 국내주식 투자 축소",
           "rawKeyword": "국민연금 국내주식 투자 축소",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
+          "priority": 97,
           "source": "naver",
           "expansions": [
             "국민연금공단",
@@ -48,13 +84,55 @@
           "expansionSeed": "국민연금"
         },
         {
-          "id": "naver-3",
-          "rank": 3,
+          "id": "naver-5",
+          "rank": 5,
+          "keyword": "AI 부정행위 수사",
+          "title": "AI 부정행위 수사",
+          "rawKeyword": "AI 부정행위 수사",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "naver",
+          "expansions": [
+            "AI 안경",
+            "수사 뜻",
+            "수사반장",
+            "중대범죄수사청",
+            "고려대 부정행위",
+            "하늘고 부정행위",
+            "ai 부정행위",
+            "연세대 부정행위"
+          ],
+          "expansionSeed": "AI"
+        },
+        {
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "중소벤처기업진흥공단",
+          "title": "중소벤처기업진흥공단",
+          "rawKeyword": "중소벤처기업진흥공단",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "중소벤처기업진흥공단 채용",
+            "중소벤처기업진흥공단 연봉",
+            "중소벤처기업진흥공단 인턴",
+            "중소벤처기업진흥공단 본사",
+            "중소벤처기업진흥공단 인턴 후기",
+            "중소벤처기업진흥공단 면접 후기",
+            "중소벤처기업진흥공단 대출",
+            "중소벤처기업진흥공단 인사"
+          ],
+          "expansionSeed": "중소벤처기업진흥공단"
+        },
+        {
+          "id": "naver-7",
+          "rank": 7,
           "keyword": "우크라이나 러시아 성탄 공습",
           "title": "우크라이나 러시아 성탄 공습",
           "rawKeyword": "우크라이나 러시아 성탄 공습",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 98,
+          "priority": 94,
           "source": "naver",
           "expansions": [
             "우크라이나 러시아 전쟁",
@@ -69,145 +147,67 @@
           "expansionSeed": "우크라이나"
         },
         {
-          "id": "naver-4",
-          "rank": 4,
-          "keyword": "미중 무역휴전 연장",
-          "title": "미중 무역휴전 연장",
-          "rawKeyword": "미중 무역휴전 연장",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "naver",
-          "expansions": [
-            "미중 무역휴전 연장 논의",
-            "미중 무역 휴전 연장"
-          ],
-          "expansionSeed": "미중 무역휴전 연장"
-        },
-        {
-          "id": "naver-5",
-          "rank": 5,
-          "keyword": "SOOP 김세진 감독 외인 교체 고려",
-          "title": "SOOP 김세진 감독 외인 교체 고려",
-          "rawKeyword": "SOOP 김세진 감독 외인 교체 고려",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "김세진 감독",
-            "배구감독 김세진",
-            "김세진소아과",
-            "배구 김세진",
-            "김세진 배구",
-            "김세진 나무위키",
-            "김세진 육사",
-            "배구선수 김세진"
-          ],
-          "expansionSeed": "김세진"
-        },
-        {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "청 직원 AI 역량 강화",
-          "title": "청 직원 AI 역량 강화",
-          "rawKeyword": "청 직원 AI 역량 강화",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "직원 영어로",
-            "한국은행 직원수",
-            "코트라 직원수",
-            "아시아나 직원",
-            "대학교직원신문",
-            "성심당 직원수",
-            "선관위 직원",
-            "공무직원 갤러리"
-          ],
-          "expansionSeed": "직원"
-        },
-        {
-          "id": "naver-7",
-          "rank": 7,
-          "keyword": "7살 딸 방치한 친부",
-          "title": "7살 딸 방치한 친부",
-          "rawKeyword": "7살 딸 방치한 친부",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "naver",
-          "expansions": [
-            "7살 여아 선물",
-            "7살 남아 선물",
-            "7살 평균키",
-            "7살 보드게임",
-            "7살차이",
-            "7살 선물",
-            "7살 장난감",
-            "7살 남아 장난감"
-          ],
-          "expansionSeed": "7살"
-        },
-        {
           "id": "naver-8",
           "rank": 8,
-          "keyword": "물류관리사",
-          "title": "물류",
-          "rawKeyword": "물류",
+          "keyword": "윤석열 명태균 여론조사 무죄",
+          "title": "윤석열 명태균 여론조사 무죄",
+          "rawKeyword": "윤석열 명태균 여론조사 무죄",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "naver",
           "expansions": [
-            "물류관리사",
-            "물류센터",
-            "물류 채용",
-            "평택 물류창고",
-            "가포물류",
-            "쿠팡 물류센터",
-            "물류창고",
-            "나라물류"
+            "윤석열 무죄",
+            "명태균 무죄",
+            "명태균 여론조사",
+            "윤석열 계엄",
+            "윤석열 탄핵",
+            "윤석열 재판",
+            "윤석열석방",
+            "윤석열 선고"
           ],
-          "expansionSeed": "물류"
+          "expansionSeed": "윤석열"
         },
         {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "파키스탄 장례식 테러",
-          "title": "파키스탄 장례식 테러",
-          "rawKeyword": "파키스탄 장례식 테러",
+          "keyword": "7세 딸 3개월 방치한 친부",
+          "title": "7세 딸 3개월 방치한 친부",
+          "rawKeyword": "7세 딸 3개월 방치한 친부",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "장례식장 예절",
-            "장례식 복장",
-            "장례식 부조금",
-            "장례식 절차",
-            "장례식 절",
-            "장례식 예절",
-            "장례식 꽃",
-            "장례식장"
+            "7세 여아 선물",
+            "7세 남아 선물",
+            "7세 평균키",
+            "7세 전집",
+            "7세대 포켓몬",
+            "7세븐스튜디오",
+            "머스탱 7세대",
+            "7세 장난감"
           ],
-          "expansionSeed": "장례식"
+          "expansionSeed": "7세"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "부모님 기억 잃어",
-          "title": "부모님 기억 잃어",
-          "rawKeyword": "부모님 기억 잃어",
+          "keyword": "이상민",
+          "title": "이상민",
+          "rawKeyword": "이상민",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "부모님 생신선물",
-            "부모님 선물",
-            "부모님 동의서",
-            "부모님 식사",
-            "부모님 결혼기념일",
-            "에일리 부모님",
-            "부모님 해외여행",
-            "김민 부모님"
+            "이상민 와이프",
+            "이상민 이혜영 빚",
+            "이상민 장관",
+            "이상민 농구선수",
+            "이상민 나무위키",
+            "이상민 가수",
+            "이상민 빚",
+            "이상민 배우"
           ],
-          "expansionSeed": "부모님"
+          "expansionSeed": "이상민"
         }
       ]
     },
@@ -218,32 +218,74 @@
         {
           "id": "daum-1",
           "rank": 1,
-          "keyword": "특종세상 조덕배 근황",
-          "title": "특종세상 조덕배 근황",
-          "rawKeyword": "특종세상 조덕배 근황",
+          "keyword": "솔비 이규한 2세 압박",
+          "title": "솔비 이규한 2세 압박",
+          "rawKeyword": "솔비 이규한 2세 압박",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "daum",
           "expansions": [
-            "조덕배 꿈에",
-            "조덕배노래",
-            "꿈에 조덕배",
-            "조덕배장르",
-            "현장르포 특종세상",
-            "mbn 특종세상",
-            "특종세상 딸을지켜줘",
-            "특종세상재방송"
+            "이규한 솔비",
+            "솔비 이규한",
+            "솔비 이규한 웨딩",
+            "이규한 남유정",
+            "이규한 유정",
+            "이규한 나무위키",
+            "이규한 집안",
+            "남유정 이규한"
           ],
-          "expansionSeed": "조덕배"
+          "expansionSeed": "이규한"
         },
         {
           "id": "daum-2",
           "rank": 2,
+          "keyword": "양지원 구로 김용빈 정체",
+          "title": "양지원 구로 김용빈 정체",
+          "rawKeyword": "양지원 구로 김용빈 정체",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "daum",
+          "expansions": [
+            "가수양지원",
+            "양지원 팬카페",
+            "양지원 승마",
+            "스피카 양지원",
+            "양준모 양지원",
+            "양지원 양준모",
+            "양지원 나무위키",
+            "김용빈 콘서트"
+          ],
+          "expansionSeed": "양지원"
+        },
+        {
+          "id": "daum-3",
+          "rank": 3,
+          "keyword": "윤한 서래마을 집 공개",
+          "title": "윤한 서래마을 집 공개",
+          "rawKeyword": "윤한 서래마을 집 공개",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "daum",
+          "expansions": [
+            "서래마을",
+            "서래마을 맛집",
+            "서래마을 빌라",
+            "서래마을 매매",
+            "서래마을 카페",
+            "도우룸 서래마을",
+            "서래마을 스테이크",
+            "서래마을 로얄맨션"
+          ],
+          "expansionSeed": "서래마"
+        },
+        {
+          "id": "daum-4",
+          "rank": 4,
           "keyword": "가비 로브 결혼 임신 발표",
           "title": "가비 로브 결혼 임신 발표",
           "rawKeyword": "가비 로브 결혼 임신 발표",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 99,
+          "priority": 97,
           "source": "daum",
           "expansions": [
             "가비 나무위키",
@@ -258,13 +300,118 @@
           "expansionSeed": "가비"
         },
         {
-          "id": "daum-3",
-          "rank": 3,
-          "keyword": "이개호 전남대 비판",
-          "title": "이개호 전남대 비판",
-          "rawKeyword": "이개호 전남대 비판",
+          "id": "daum-5",
+          "rank": 5,
+          "keyword": "꼬꼬무 장기려 박사 편",
+          "title": "꼬꼬무 장기려 박사 편",
+          "rawKeyword": "꼬꼬무 장기려 박사 편",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 98,
+          "priority": 96,
+          "source": "daum",
+          "expansions": [
+            "장기려박사",
+            "장기려병원",
+            "장기려관",
+            "장기려기념사업회",
+            "장기려관 뜻",
+            "장기려재단",
+            "장기려박물관",
+            "꼬꼬무 s고"
+          ],
+          "expansionSeed": "장기려"
+        },
+        {
+          "id": "daum-6",
+          "rank": 6,
+          "keyword": "이지영 이투스 인강 중단 예고",
+          "title": "이지영 이투스 인강 중단 예고",
+          "rawKeyword": "이지영 이투스 인강 중단 예고",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "daum",
+          "expansions": [
+            "이투스 이지영",
+            "이투스 인강",
+            "이지영 강사",
+            "이지영 나무위키",
+            "이지영 포수",
+            "이지영 재산",
+            "이지영 유희관",
+            "사탐 이지영"
+          ],
+          "expansionSeed": "이지영"
+        },
+        {
+          "id": "daum-7",
+          "rank": 7,
+          "keyword": "이혼숙려캠프 규칙부부",
+          "title": "이혼숙려캠프 규칙부부",
+          "rawKeyword": "이혼숙려캠프 규칙부부",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "daum",
+          "expansions": [
+            "이혼숙려캠프 자살",
+            "이혼숙려캠프 출연료",
+            "이혼숙려캠프 재방송",
+            "이혼숙려캠프 26기",
+            "이혼숙려캠프 캐나다",
+            "이혼숙려캠프 갤",
+            "이혼숙려캠프 출연진",
+            "이혼숙려캠프 약대"
+          ],
+          "expansionSeed": "이혼숙려캠프"
+        },
+        {
+          "id": "daum-8",
+          "rank": 8,
+          "keyword": "조영남 신간 출간",
+          "title": "조영남 신간 출간",
+          "rawKeyword": "조영남 신간 출간",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 93,
+          "source": "daum",
+          "expansions": [
+            "가수조영남",
+            "조영남 윤여정",
+            "조영남 노래",
+            "조영남 나무위키",
+            "윤여정 조영남",
+            "서은혜 조영남",
+            "조영남 교수",
+            "조영남동생"
+          ],
+          "expansionSeed": "조영남"
+        },
+        {
+          "id": "daum-9",
+          "rank": 9,
+          "keyword": "아이브 레이 레드카펫",
+          "title": "아이브 레이 레드카펫",
+          "rawKeyword": "아이브 레이 레드카펫",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 92,
+          "source": "daum",
+          "expansions": [
+            "아이브 레이",
+            "아이브 리즈",
+            "아이브 나무위키",
+            "아이브 이서",
+            "아이브 가을",
+            "아이브 유진",
+            "아이브 앨범",
+            "아이브 콘서트"
+          ],
+          "expansionSeed": "아이브"
+        },
+        {
+          "id": "daum-10",
+          "rank": 10,
+          "keyword": "이개호 전남대 탄핵 규탄 비판",
+          "title": "이개호 전남대 탄핵 규탄 비판",
+          "rawKeyword": "이개호 전남대 탄핵 규탄 비판",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 91,
           "source": "daum",
           "expansions": [
             "전남대학교",
@@ -277,153 +424,6 @@
             "전남대 입결"
           ],
           "expansionSeed": "이개호"
-        },
-        {
-          "id": "daum-4",
-          "rank": 4,
-          "keyword": "흥국생명 2연패 탈출",
-          "title": "흥국생명 2연패 탈출",
-          "rawKeyword": "흥국생명 2연패 탈출",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "daum",
-          "expansions": [
-            "흥국생명 배구단",
-            "흥국생명 고객센터",
-            "흥국생명 보험금청구",
-            "흥국생명 배구",
-            "흥국생명보험",
-            "흥국생명 감독",
-            "흥국생명빌딩",
-            "흥국생명 박민지"
-          ],
-          "expansionSeed": "흥국생명"
-        },
-        {
-          "id": "daum-5",
-          "rank": 5,
-          "keyword": "최시원 대학생 응원",
-          "title": "최시원 대학생 응원",
-          "rawKeyword": "최시원 대학생 응원",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "daum",
-          "expansions": [
-            "최시원 강아지",
-            "최시원 에일리",
-            "최시원 나무위키",
-            "최시원 포춘쿠키",
-            "최시원 집안",
-            "최시원 리즈",
-            "최시원 우파",
-            "최시원 단무지"
-          ],
-          "expansionSeed": "최시원"
-        },
-        {
-          "id": "daum-6",
-          "rank": 6,
-          "keyword": "조석래 사망 경위 수사",
-          "title": "조석래 사망 경위 수사",
-          "rawKeyword": "조석래 사망 경위 수사",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "daum",
-          "expansions": [
-            "수사 뜻",
-            "수사반장",
-            "중대범죄수사청",
-            "경위 계급",
-            "경위 뜻",
-            "경위서",
-            "경위 월급",
-            "경위공채"
-          ],
-          "expansionSeed": "수사"
-        },
-        {
-          "id": "daum-7",
-          "rank": 7,
-          "keyword": "관세사 수석 합격자 수사",
-          "title": "관세사 수석 합격자 수사",
-          "rawKeyword": "관세사 수석 합격자 수사",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "daum",
-          "expansions": [
-            "관세사영어",
-            "관세사1차",
-            "관세사시험",
-            "관세사인강",
-            "수사 뜻",
-            "수사반장",
-            "중대범죄수사청",
-            "수석 뜻"
-          ],
-          "expansionSeed": "관세사"
-        },
-        {
-          "id": "daum-8",
-          "rank": 8,
-          "keyword": "김민웅 대학생 비판",
-          "title": "김민웅 대학생 비판",
-          "rawKeyword": "김민웅 대학생 비판",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 93,
-          "source": "daum",
-          "expansions": [
-            "비판텐 연고",
-            "비판텐",
-            "비판텐 효능",
-            "비판 뜻",
-            "비판텐 연고 가격",
-            "비판톨",
-            "비판톨 립크림",
-            "대학생 시국선언"
-          ],
-          "expansionSeed": "김민웅"
-        },
-        {
-          "id": "daum-9",
-          "rank": 9,
-          "keyword": "서태지 잠정 휴기",
-          "title": "서태지 잠정 휴기",
-          "rawKeyword": "서태지 잠정 휴기",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 92,
-          "source": "daum",
-          "expansions": [
-            "서태지와 아이들",
-            "서태지 이은성",
-            "서태지 와이프",
-            "서태지 이지아",
-            "서태지 근황",
-            "서태지 나무위키",
-            "서태지 표절곡",
-            "서태지 컴백홈"
-          ],
-          "expansionSeed": "서태지"
-        },
-        {
-          "id": "daum-10",
-          "rank": 10,
-          "keyword": "편스토랑 이정현 아일릿",
-          "title": "편스토랑 이정현 아일릿",
-          "rawKeyword": "편스토랑 이정현 아일릿",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 91,
-          "source": "daum",
-          "expansions": [
-            "농구 이정현",
-            "이정현 배우",
-            "이정현 가수",
-            "이정현 국회의원",
-            "이정현 와",
-            "이정현 농구",
-            "이정현 나무위키",
-            "소노 이정현"
-          ],
-          "expansionSeed": "이정현"
         }
       ]
     },
@@ -434,95 +434,11 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "김세진 감독",
-          "title": "김세진 감독",
-          "rawKeyword": "김세진 감독",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 100,
-          "source": "nate",
-          "expansions": [
-            "김세진 감독",
-            "배구감독 김세진",
-            "김세진소아과",
-            "배구 김세진",
-            "김세진 배구",
-            "김세진 나무위키",
-            "김세진 육사",
-            "배구선수 김세진"
-          ],
-          "expansionSeed": "김세진"
-        },
-        {
-          "id": "nate-2",
-          "rank": 2,
-          "keyword": "가비 결혼 발표",
-          "title": "가비 결혼 발표",
-          "rawKeyword": "가비 결혼 발표",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 99,
-          "source": "nate",
-          "expansions": [
-            "가비 나무위키",
-            "가비 축구선수",
-            "가비 라디오",
-            "가비엔제이",
-            "가비아",
-            "폰가비",
-            "가비지타임",
-            "결혼에대하여"
-          ],
-          "expansionSeed": "가비"
-        },
-        {
-          "id": "nate-3",
-          "rank": 3,
-          "keyword": "요시하라 토모코 감독",
-          "title": "요시하라 토모코 감독",
-          "rawKeyword": "요시하라 토모코 감독",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 98,
-          "source": "nate",
-          "expansions": [
-            "요시하라 토모코",
-            "요시하라 감독",
-            "요시하라 계약기간",
-            "요시하라 뜻",
-            "요시하라 위치",
-            "요시하라 면세",
-            "요시하라 냄비 뜻",
-            "야마구치 토모코"
-          ],
-          "expansionSeed": "요시하라"
-        },
-        {
-          "id": "nate-4",
-          "rank": 4,
-          "keyword": "이다해 딸에 엄마",
-          "title": "이다해 딸에 엄마",
-          "rawKeyword": "이다해 딸에 엄마",
-          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 97,
-          "source": "nate",
-          "expansions": [
-            "이다해 세븐",
-            "이다해 나무위키",
-            "이다해 시험관",
-            "이다해 산후조리원",
-            "세븐 이다해",
-            "이다해 중국",
-            "이다해 만삭",
-            "이다해 아기"
-          ],
-          "expansionSeed": "이다해"
-        },
-        {
-          "id": "nate-5",
-          "rank": 5,
           "keyword": "미스터 트롯4",
           "title": "미스터 트롯4",
           "rawKeyword": "미스터 트롯4",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
-          "priority": 96,
+          "priority": 100,
           "source": "nate",
           "expansions": [
             "미스터 트롯40방영일자",
@@ -535,6 +451,90 @@
             "미스터트롯4방송날짜"
           ],
           "expansionSeed": "미스터 트롯4"
+        },
+        {
+          "id": "nate-2",
+          "rank": 2,
+          "keyword": "AI 부정행위 의혹",
+          "title": "AI 부정행위 의혹",
+          "rawKeyword": "AI 부정행위 의혹",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "nate",
+          "expansions": [
+            "AI 안경",
+            "의혹 뜻",
+            "표절의혹",
+            "의혹 영어로",
+            "의혹 해소",
+            "의혹하다 뜻",
+            "의혹을 가지다",
+            "고려대 부정행위"
+          ],
+          "expansionSeed": "AI"
+        },
+        {
+          "id": "nate-3",
+          "rank": 3,
+          "keyword": "가비 임신 발표",
+          "title": "가비 임신 발표",
+          "rawKeyword": "가비 임신 발표",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 98,
+          "source": "nate",
+          "expansions": [
+            "가비 나무위키",
+            "가비 축구선수",
+            "가비 라디오",
+            "가비엔제이",
+            "가비아",
+            "폰가비",
+            "가비지타임",
+            "임신 극초기증상"
+          ],
+          "expansionSeed": "가비"
+        },
+        {
+          "id": "nate-4",
+          "rank": 4,
+          "keyword": "AI 못하면 역량",
+          "title": "AI 못하면 역량",
+          "rawKeyword": "AI 못하면 역량",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "nate",
+          "expansions": [
+            "AI 안경",
+            "역량 뜻",
+            "국민역량계좌",
+            "역량검사",
+            "ai역량검사",
+            "잡다 ai역량검사",
+            "국민역량계좌제",
+            "경상대 학생역량"
+          ],
+          "expansionSeed": "AI"
+        },
+        {
+          "id": "nate-5",
+          "rank": 5,
+          "keyword": "마약 좀비 징역",
+          "title": "마약 좀비 징역",
+          "rawKeyword": "마약 좀비 징역",
+          "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "nate",
+          "expansions": [
+            "마약계란장",
+            "마약왕",
+            "마약 증상",
+            "마약검사",
+            "부산마약변호사",
+            "한외마약",
+            "마약변호사",
+            "징역갤러리"
+          ],
+          "expansionSeed": "마약"
         }
       ]
     },
@@ -1638,8 +1638,7 @@
             "따뜻한하루"
           ],
           "expansionSeed": "차승원",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2026.12.24 ・ 21:30",
           "publishedLabel": "2026-12-24T12:30:09.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122419512346602_1.jpg",
           "insight": {
@@ -1696,8 +1695,7 @@
             "딸과엄마꿈해몽"
           ],
           "expansionSeed": "이하늬",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2026.12.24 ・ 21:12",
           "publishedLabel": "2026-12-24T12:12:23.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122420472563277_1.jpg",
           "insight": {
@@ -1754,8 +1752,7 @@
             "김영대동물병원"
           ],
           "expansionSeed": "김영대",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "2026.12.24 ・ 20:47",
           "publishedLabel": "2026-12-24T11:47:47.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122419552318132_1.jpg",
           "insight": {
@@ -1812,8 +1809,7 @@
             "귀여워서 미안해 tj"
           ],
           "expansionSeed": "신인상",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "2026.12.24 ・ 20:47",
           "publishedLabel": "2026-12-24T11:47:06.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122419374776477_1.jpg",
           "insight": {
@@ -1870,8 +1866,7 @@
             "결국 너야"
           ],
           "expansionSeed": "서태지",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "2026.12.24 ・ 20:43",
           "publishedLabel": "2026-12-24T11:43:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122420372062668_1.jpg",
           "insight": {
@@ -1928,8 +1923,7 @@
             "이혜영 얼굴"
           ],
           "expansionSeed": "이혜영",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "2026.12.24 ・ 20:35",
           "publishedLabel": "2026-12-24T11:35:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122417472697659_1.jpg",
           "insight": {
@@ -1986,8 +1980,7 @@
             "이상민 배우"
           ],
           "expansionSeed": "이상민",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "2026.12.24 ・ 20:26",
           "publishedLabel": "2026-12-24T11:26:33.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122420183767834_1.jpg",
           "insight": {
@@ -2044,8 +2037,7 @@
             "스키즈 한"
           ],
           "expansionSeed": "한가인",
-          "ago": "2시간 전",
-          "agoMinutes": 120,
+          "ago": "2026.12.24 ・ 20:12",
           "publishedLabel": "2026-12-24T11:12:51.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122419411329453_1.jpg",
           "insight": {
@@ -2102,8 +2094,7 @@
             "글로벌블루"
           ],
           "expansionSeed": "이세영",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
+          "ago": "2026.12.24 ・ 20:07",
           "publishedLabel": "2026-12-24T11:07:27.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122419573269982_1.jpg",
           "insight": {
@@ -2160,8 +2151,7 @@
             "박은빈 배구"
           ],
           "expansionSeed": "박은빈",
-          "ago": "3시간 전",
-          "agoMinutes": 180,
+          "ago": "2026.12.24 ・ 20:04",
           "publishedLabel": "2026-12-24T11:04:19.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122419572868564_1.jpg",
           "insight": {
@@ -2199,5 +2189,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-24T14:12:12.012Z"
+  "updatedAt": "2026-12-24T15:11:40.393Z"
 }
