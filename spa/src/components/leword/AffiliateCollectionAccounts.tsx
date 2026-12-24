@@ -56,6 +56,7 @@ export default function AffiliateCollectionAccounts({ user }: { user: string }) 
             for (const platform of ['toss', 'brandconnect']) {
                 const site = data?.sites?.[platform];
                 if (!Array.isArray(site?.items)) continue;
+                if (site.status === 'stopped') { show(platform, '사이트에 올리지 않음(플랫폼 약관)'); continue; }
                 const condition = site.status === 'login-required' ? ' · 지난 수집 당시 로그인 만료' : site.status === 'collection-failed' ? ' · 지난 수집 실패' : '';
                 show(platform, `게시된 상품 ${site.items.length}개${condition}`);
             }

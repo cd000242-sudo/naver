@@ -84,8 +84,8 @@ function ProductShare({ member, lane, name, image, canonical, sourceUrl, scope }
     };
     const packet = shareContent(name, link, imageUrl);
     const instructions = {
-        coupang: '본인 쿠팡 파트너스에서 상품명을 검색하거나, 복사한 상품 주소로 간편 링크를 만드세요.',
-        toss: '본인 쉐어링크의 추천 링크에서 상품을 찾아 발급하세요. 토스 앱에서는 상품 상세의 공유 메뉴를 이용하세요.',
+        coupang: '이 상품을 검색한 화면이 열립니다. 로그인 화면이 나오면 로그인한 뒤 한 번 더 누르세요. 복사한 상품 주소로 간편 링크를 만들어도 됩니다.',
+        toss: '토스는 PC에 상품 검색이 없습니다. 상품명을 복사해 토스 앱 쇼핑에서 찾고, 상품의 공유 메뉴에서 발급하세요.',
         brandconnect: '본인 스페이스의 쇼핑 커넥트 → 상품 찾기에서 상품명을 검색한 뒤 링크를 발급하세요.',
     };
     const platform = { coupang: '쿠팡 파트너스', toss: '토스 쉐어링크', brandconnect: '브랜드커넥트' }[lane];

@@ -67,31 +67,6 @@ function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
             .catch(() => { /* 보드 없음 = 결합 패널 없이 계속 */ });
         return () => { cancelled = true; };
     }, []);
-    /*
-     * 제휴 상품 실측(사장님 지시 2026-08-23: "제휴 보면 크롤링해서 가격이랑
-     * 잘 들고오잖아? 그걸 활용하고").
-     *
-     * 네이버 '쇼핑 상품수'는 쇼핑 검색 API 종료로 영영 못 잰다 — 그 자리에
-     * 계속 '—' 만 떠 있었다. 대신 제휴 회차가 실제로 긁어 온 상품(이름·브랜드·
-     * 가격)을 붙인다. 네이버 상품수와 다른 사실이므로 이름도 다르게 적는다.
-     */
-    const [affiliate, setAffiliate] = useState<Array<{ name: string; brand: string; price: unknown; keyword: string; url: string }>>([]);
-    useEffect(() => {
-        let cancelled = false;
-        fetch('/data/affiliate-campaigns.json', { cache: 'no-store' })
-            .then((res) => (res.ok ? res.json() : null))
-            .then((data) => {
-                if (cancelled || !data || !data.sites) return;
-                const flat: Array<{ name: string; brand: string; price: unknown; keyword: string; url: string }> = [];
-                for (const site of Object.values(data.sites as Record<string, unknown>)) {
-                    const list = Array.isArray(site) ? site : [];
-                    for (const item of list) flat.push(item as never);
-                }
-                setAffiliate(flat);
-            })
-            .catch(() => { /* 제휴 파일이 없어도 분석은 그대로 돈다 */ });
-        return () => { cancelled = true; };
-    }, []);
     const [usage, setUsage] = useState<KeywordUsage | null>(null);
     const [error, setError] = useState<{ code?: string; message?: string; missing?: string[] }>({});
     const [loading, setLoading] = useState(false);
@@ -504,26 +479,6 @@ function AnalyzeTab({ initialKeyword }: { initialKeyword: string }) {
                                 <MetricCell label="모바일" value={formatCount(measured.searchVolumeMobile)} />
                                 <MetricCell label="블로그 문서수" value={formatCount(measured.documentCount)} />
                                 <MetricCell label="지식인 질문" value={formatCount(measured.kinCount ?? null)} note="질문 많음 = 답 찾는 중" />
-                                {(() => {
-                                    /*
-                                     * 네이버 쇼핑 상품수는 못 잰다(검색 API 종료). 대신 제휴 회차가
-                                     * 실제로 긁어 온 상품을 센다. 다른 사실이므로 이름도 다르게 적는다.
-                                     */
-                                    const hits = affiliate.filter((item) =>
-                                        compact(String(item.keyword || '')) === compact(result.keyword)
-                                        || compact(String(item.name || '')).includes(compact(result.keyword)));
-                                    const prices = hits
-                                        .map((item) => Number(item.price))
-                                        .filter((n) => Number.isFinite(n) && n > 0);
-                                    const low = prices.length > 0 ? Math.min(...prices) : null;
-                                    return (
-                                        <MetricCell
-                                            label="제휴 상품"
-                                            value={hits.length > 0 ? `${hits.length}개` : '없음'}
-                                            note={low !== null ? `최저 ${low.toLocaleString('ko-KR')}원` : '제휴 회차 실측'}
-                                        />
-                                    );
-                                })()}
                                 <MetricCell label="광고 경쟁도" value={measured.competition || '—'} note="검색광고 표기" />
                                 {/* 광고수·빈자리 — 검색결과를 직접 열어 본 회차 실측(보드에 있는 키워드만). */}
                                 {boardRow && typeof boardRow.serp?.adCount === 'number' && (

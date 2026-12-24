@@ -16,7 +16,7 @@ test('사이트 제목 엔진 사본은 앱 원본과 같은 제목을 낸다', 
   }
 });
 
-import { affiliateCandidates, matchAppPlan, questionChecklist } from '../src/lib/postPlanSiteModel.mjs';
+import { matchAppPlan, questionChecklist } from '../src/lib/postPlanSiteModel.mjs';
 
 test('질문 체크리스트 — 앱과 같은 규칙(작성일 · 키워드 낱말 절반 · 최근 순 · 출처 이름)', () => {
   const at = (title, i, extra = {}) => ({ source: 'cafearticle', title, link: `https://cafe.naver.com/a/${i}`, postdate: '2026-10-06', postedAt: `2026-10-06T0${i}:00:00Z`, ...extra });
@@ -24,12 +24,6 @@ test('질문 체크리스트 — 앱과 같은 규칙(작성일 · 키워드 낱
   const list = questionChecklist(items, 10, '자동차 보험 갱신');
   assert.deepEqual(list.map((q) => q.title), ['개인택시 자동차보험 다이렉트', 'KB다이렉트 자동차보험 대중교통 할인']);
   assert.equal(list[1].where, '카페 · 차 카페');
-});
-
-test('제휴 후보 — 겹친 낱말 길이 합 순 · 없으면 빈 목록', () => {
-  const snapshot = { sites: { toss: { label: '토스쇼핑', items: [{ name: '차량용 블랙박스', keyword: '블랙박스' }, { name: '자동차 방향제', keyword: '방향제' }] } } };
-  assert.deepEqual(affiliateCandidates('자동차 블랙박스 할인', snapshot, 3).map((a) => a.name), ['차량용 블랙박스', '자동차 방향제']);
-  assert.deepEqual(affiliateCandidates('엑셀 함수', snapshot, 3), []);
 });
 
 test('앱 설계 덧붙이기 — 띄어쓰기 무시하고 같은 키워드의 가장 최근 설계', () => {

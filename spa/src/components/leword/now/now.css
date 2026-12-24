@@ -82,14 +82,21 @@
 .nw-product a { color: inherit; font-weight: 600; text-underline-offset: 3px; }
 .nw-product small { display: block; font-size: 15px; }
 .nw-issue { margin: 24px 0 0; }
-.nw-issue p { margin: 0 0 8px; font-size: 16px; font-weight: 700; }
-.nw-issue div { display: flex; flex-wrap: wrap; gap: 8px; }
-.nw-issue a {
-    display: inline-flex; align-items: center; min-height: 48px; padding: 0 16px; border: 2px solid var(--nw-ink); border-radius: 12px;
-    color: inherit; font-size: 16px; font-weight: 700; text-decoration: none; transition: background-color 160ms;
+.nw-issue > p { margin: 0 0 8px; font-size: 16px; font-weight: 700; }
+.nw-issue-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.nw-issue-row > *, .nw-space button {
+    display: inline-flex; align-items: center; min-height: 48px; padding: 0 16px; border: 2px solid currentColor; border-radius: 12px;
+    background: transparent; color: inherit; font: inherit; font-size: 16px; font-weight: 700; text-decoration: none; cursor: pointer; transition: background-color 160ms;
 }
-.nw-issue a:hover { background: rgba(29, 22, 5, 0.1); }
-.nw-issue small a.nw-plain { display: inline; min-height: 0; padding: 0; border: 0; font-size: inherit; text-decoration: underline; }
+.nw-issue-row > .is-copy { border-color: transparent; background: rgba(29, 22, 5, 0.1); }
+.nw-issue-row > *:hover, .nw-space button:hover { background: rgba(29, 22, 5, 0.1); }
+.nw-issue-row > .is-copy:hover { background: rgba(29, 22, 5, 0.2); }
+.nw-space { margin: 12px 0 0; }
+.nw-space p { margin: 0 0 8px; font-size: 16px; line-height: 1.5; }
+.nw-space a { color: inherit; font-weight: 700; text-underline-offset: 3px; }
+.nw-space div { display: flex; flex-wrap: wrap; gap: 8px; }
+.nw-space input { flex: 1 1 240px; min-width: 0; min-height: 48px; box-sizing: border-box; padding: 0 12px; border: 2px solid currentColor; border-radius: 12px; background: #fff; color: #1d1605; font: inherit; font-size: 16px; }
+.nw-space small { font-weight: 700; }
 .nw-issue small { display: block; margin-top: 8px; font-size: 15px; line-height: 1.5; }
 .nw-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; }
 .nw-actions > * {
@@ -155,8 +162,8 @@
     .nw-proof { margin-top: 10px; font-size: 19px; }
     .nw-facts { gap: 12px 24px; margin-top: 16px; }
     .nw-facts dd { font-size: 21px; }
-    .nw-actions > *, .nw-issue a { flex: 1 1 auto; justify-content: center; }
+    .nw-actions > *, .nw-issue-row > * { flex: 1 1 auto; justify-content: center; }
     .nw-actions > .is-main { flex-basis: 100%; }
     .nw-phone { width: min(100%, 320px); margin: 0 auto; box-sizing: border-box; }
 }
-@media (prefers-reduced-motion: reduce) { .nw-phone li.is-fresh { animation: none; } .nw-row, .nw-issue a, .nw-actions > * { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .nw-phone li.is-fresh { animation: none; } .nw-row, .nw-issue-row > *, .nw-actions > * { transition: none; } }

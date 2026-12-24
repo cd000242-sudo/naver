@@ -1,10 +1,8 @@
 /**
  * 사이트판 글 한 편 유입 설계실(2026-10-06 4차) — 순수 함수.
- * 질문 체크리스트 · 제휴 후보 규칙은 앱 레포 src/utils/post-plan/post-plan-model.ts 와 같다(두 곳을 같이 고칠 것).
+ * 질문 체크리스트 규칙은 앱 레포 src/utils/post-plan/post-plan-model.ts 와 같다(두 곳을 같이 고칠 것).
  * 추정치(확률 · 예상 유입)는 만들지 않는다.
  */
-import { publicProductUrl } from './affiliateMemberShare.mjs';
-
 const whereOf = (item) => {
   if (item.source === 'kin') return '지식인';
   if (item.source === 'cafearticle') return item.cafeName ? `카페 · ${item.cafeName}` : '카페';
@@ -28,26 +26,6 @@ export function questionChecklist(items, limit, keyword = '', alsoKeywords = [])
     .filter((item) => { if (seen.has(item.link)) return false; seen.add(item.link); return true; })
     .slice(0, limit)
     .map((item) => ({ title: String(item.title), link: String(item.link), where: whereOf(item), postdate: String(item.postdate) }));
-}
-
-const AFFILIATE_STOP = new Set(['할인', '방법', '추천', '후기', '가격', '비교', '정리', '신청', '갱신', '이유', '종류', '차이', '꿀팁']);
-
-/** 키워드 낱말이 상품 이름 · 검색어에 든 제휴 상품 후보. 겹친 낱말 길이 합 순(같으면 받은 순서). 없으면 빈 목록. */
-export function affiliateCandidates(keyword, snapshot, limit) {
-  const words = [...new Set(String(keyword || '').split(/\s+/).filter((w) => w.length >= 2 && !AFFILIATE_STOP.has(w)))];
-  if (!words.length || !snapshot || !snapshot.sites) return [];
-  const scored = [];
-  let order = 0;
-  for (const [lane, site] of Object.entries(snapshot.sites)) {
-    for (const item of Array.isArray(site && site.items) ? site.items : []) {
-      const text = `${item && item.name || ''} ${item && item.keyword || ''}`;
-      const score = words.filter((w) => text.includes(w)).reduce((sum, w) => sum + w.length, 0);
-      order += 1;
-      if (!score || !item.name) continue;
-      scored.push({ score, order, item: { name: String(item.name), platform: String(site.label || ''), keyword: String(item.keyword || ''), reward: String(item.reward || ''), link: publicProductUrl(lane, item.url || item.link) } });
-    }
-  }
-  return scored.sort((a, b) => b.score - a.score || a.order - b.order).slice(0, limit).map((s) => s.item);
 }
 
 /** 앱 설계 중 같은 키워드(띄어쓰기 무시)의 가장 최근 것. 없으면 null. */

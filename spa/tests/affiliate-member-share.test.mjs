@@ -1,11 +1,19 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { clipboardIssuedLink, issuedLink, officialIssueUrl, publicProductUrl, shareContent, shareStorageKey } from '../src/lib/affiliateMemberShare.mjs';
-import { affiliateCandidates } from '../src/lib/postPlanSiteModel.mjs';
+import { readFileSync } from 'node:fs';
+import { clipboardIssuedLink, issuedLink, officialIssueUrl, publicProductUrl, shareContent, shareStorageKey, spaceIdFrom } from '../src/lib/affiliateMemberShare.mjs';
+import { withoutGoods } from '../scripts/strip-affiliate-goods.mjs';
 
-test('글 설계실의 제휴 후보도 수집 계정 링크를 회원에게 넘기지 않는다', () => {
-  const row = { name: '방한 마스크', url: 'https://toss.im/_m/collector' };
-  assert.equal(affiliateCandidates('마스크', { sites: { toss: { items: [row] } } }, 1)[0].link, '');
+const read = (path) => readFileSync(new URL(path, import.meta.url), 'utf8');
+
+test('토스와 브랜드커넥트의 상품은 사이트에 싣지 않는다 — 누가 다시 올려도 빌드가 걷어 낸다', () => {
+  const { sites } = JSON.parse(read('../public/data/affiliate-campaigns.json'));
+  assert.deepEqual([sites.toss.items, sites.brandconnect.items], [[], []]);
+  const built = withoutGoods({ collectedAt: 'x', sites: { toss: { label: '토스', items: [{ name: '상품' }], status: 'ready' }, kinds: { items: [{ needKeyword: '냄비' }] } } });
+  assert.deepEqual(built, { collectedAt: 'x', sites: { toss: { label: '토스', items: [], collectedAt: null, status: 'stopped' }, kinds: { items: [{ needKeyword: '냄비' }] } } });
+  assert.deepEqual(withoutGoods(null).sites, {});
+  assert.match(read('../package.json'), /vite build && node scripts\/strip-affiliate-goods\.mjs dist\/data\/affiliate-campaigns\.json/);
+  for (const screen of ['AffiliateTab', 'LaneWords', 'PostPlanTab', 'AnalyzeTab']) assert.doesNotMatch(read(`../src/components/leword/${screen}.tsx`), /affiliate-campaigns/);
 });
 
 test('only canonical product pages can be opened from snapshots or signed', () => {
@@ -49,6 +57,28 @@ test('brand connect opens on the search word only inside the member’s own spac
     'https://brandconnect.naver.com/12345678/affiliate/products/search?query=' + encodeURIComponent('풍년 압력밥솥&x=1') + '&tab=product');
   assert.equal(officialIssueUrl('brandconnect', '', '풍년압력밥솥'), 'https://brandconnect.naver.com/');
   assert.equal(officialIssueUrl('toss', '12345678', '풍년압력밥솥'), 'https://sharelink.toss.im/links/best-ranking');
+});
+
+test('coupang opens on the search word, with characters that would break the path taken out', () => {
+  assert.equal(officialIssueUrl('coupang', '', ' 풍년압력밥솥 '), 'https://partners.coupang.com/#affiliate/ws/link/0/' + encodeURIComponent('풍년압력밥솥'));
+  assert.equal(officialIssueUrl('coupang', '', '물티슈 1/2 100%'), 'https://partners.coupang.com/#affiliate/ws/link/0/' + encodeURIComponent('물티슈 1 2 100'));
+});
+
+test('the space number is read from the number itself or any address after login', () => {
+  assert.equal(spaceIdFrom(' 123456789012345 '), '123456789012345');
+  assert.equal(spaceIdFrom('https://brandconnect.naver.com/123456789012345/affiliate/products?x=1'), '123456789012345');
+  assert.equal(spaceIdFrom('brandconnect.naver.com/123456789012345'), '123456789012345');
+  for (const text of ['', '123', 'https://brandconnect.naver.com/', 'https://brandconnect.naver.com/affiliate/products', 'https://evil.test/brandconnect.naver.com/123456789012345', 'https://brandconnect.naver.com.evil.test/123456789012345']) assert.equal(spaceIdFrom(text), '');
+});
+
+test('the card copies the product name but searches the short word, and says plainly that Toss has no web search', () => {
+  const links = read('../src/components/leword/now/IssueLinks.tsx');
+  assert.match(links, /writeText\(name\)/);
+  assert.match(links, />제품명 복사</);
+  assert.equal((links.match(/officialIssueUrl\('(?:coupang|brandconnect)', [^)]*, keyword\)/g) || []).length, 3);
+  assert.match(links, /토스는 PC에 상품 검색이 없어/);
+  assert.match(read('../src/components/leword/now/NowCard.tsx'), /<IssueLinks key=\{row\.keyword\} name=\{product\?\.name \|\| row\.keyword\} keyword=\{row\.keyword\}/);
+  assert.match(read('../src/components/leword/PostPlanTab.tsx'), /<IssueLinks /);
 });
 
 test('쿠팡과 토스의 상품명이 들어 있는 복사 문구에서 플랫폼별 링크 하나만 가져온다', () => {

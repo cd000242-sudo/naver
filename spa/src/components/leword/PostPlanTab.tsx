@@ -2,11 +2,12 @@ import { useEffect, useState } from 'react';
 import { callWorkerRaw, fetchKeywordBid, fetchKeywordDocs, fetchKeywordExpansions, fetchKeywordFrontal, fetchKeywordVolumes } from '../../lib/keywordApi';
 import { frontalCount, FRONTAL_SATURATION } from '../../lib/expansionTier';
 import { forgeVariedTitles } from '../../lib/titleForge.generated.mjs';
-import { affiliateCandidates, expansionRetryQueries, matchAppPlan, questionChecklist, searchCuriosities, spaceOutKeyword, volumeOf, type AffiliateCandidate, type PlanQuestion } from '../../lib/postPlanSiteModel.mjs';
+import { expansionRetryQueries, matchAppPlan, questionChecklist, searchCuriosities, spaceOutKeyword, volumeOf, type PlanQuestion } from '../../lib/postPlanSiteModel.mjs';
 import { loadAppPlans, type AppPlan, type AppPlansLoad } from '../../lib/postPlanSync';
 import CountUp from '../motion/CountUp';
 import Reveal from '../motion/Reveal';
 import KeywordGraph from './shared/KeywordGraph';
+import IssueLinks from './now/IssueLinks';
 
 /*
  * 글 한 편 유입 설계실 — 사이트판(2026-10-06 4차, 사장님 "사이트판 설계실 + 앱 결과 동기화").
@@ -28,7 +29,6 @@ interface SiteResult {
     questionsNote: string;
     bid: number | null;
     bidNote: string;
-    affiliate: AffiliateCandidate[];
 }
 
 const num = (v: number | null | undefined) => (typeof v === 'number' && Number.isFinite(v) ? v.toLocaleString('ko-KR') : '—');
@@ -60,14 +60,13 @@ async function measureOnSite(keyword: string): Promise<SiteResult> {
             shortQueries: JSON.stringify([keyword, ...extra]),
         }).then((radar) => ({ radar, extra }));
     });
-    const [vol, docs, frontal, searched, radarOut, bid, affiliate, board] = await Promise.all([
+    const [vol, docs, frontal, searched, radarOut, bid, board] = await Promise.all([
         fetchKeywordVolumes([keyword]),
         fetchKeywordDocs([keyword]),
         fetchKeywordFrontal([keyword]),
         searchesRun,
         radarRun,
         fetchKeywordBid(keyword),
-        json('/data/affiliate-campaigns.json'),
         json('/data/preemption-board.json'),
     ]);
     const { radar, extra } = radarOut;
@@ -91,7 +90,6 @@ async function measureOnSite(keyword: string): Promise<SiteResult> {
         questionsNote: radar && radar.ok ? '' : '질문을 찾지 못했습니다 — 잠시 뒤 다시 눌러 주세요.',
         bid: bid.ok ? (bid.data?.bid ?? null) : null,
         bidNote: bid.ok ? '' : (bid.message || '내 API 키 탭에 검색광고 키를 넣으면 입찰가를 잽니다.'),
-        affiliate: affiliateCandidates(keyword, affiliate, 3),
     };
 }
 
@@ -249,10 +247,7 @@ export default function PostPlanTab({ initialKeyword = '' }: { initialKeyword?: 
                         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
                             <Stat label="모바일 파워링크 3위 입찰가" value={result.bid == null ? '—' : `${num(result.bid)}원`} count={result.bid} unit="원" note={result.bidNote || '검색광고 입찰가 조회(실측)'} />
                         </div>
-                        {result.affiliate.length
-                            ? <div style={{ marginTop: 8 }}><div style={{ fontSize: 13, color: 'var(--lw-text-muted)' }}>관련 제휴 상품 후보(이름이 겹치는 상품 · 성과 판정 아님)</div>
-                                {result.affiliate.map((a) => <div key={a.name} style={{ fontSize: 15, color: 'var(--lw-text)', padding: '4px 0' }}>{a.platform} · {a.name}{a.reward && <span style={{ color: 'var(--lw-accent-ink)' }}> {a.reward}</span>}</div>)}</div>
-                            : <p style={{ fontSize: 13, color: 'var(--lw-text-muted)', marginTop: 8 }}>이름이 겹치는 제휴 상품이 없습니다.</p>}
+                        <IssueLinks key={result.keyword} name={result.keyword} keyword={result.keyword} />
                     </Box>
                     {matched && app.status === 'ok' && <AppPlanBlock plan={matched} from={app.from} />}
                 </Reveal>

@@ -97,11 +97,14 @@ test('카테고리 요약: 개수 많은 순, 각 카테고리의 1위 황금 �
   assert.deepEqual(summary.map((s) => [s.category, s.count, s.top?.query]), [['식품', 2, '순대'], ['뷰티', 1, '크림']]);
 });
 
-test('실데이터: 토스·브랜드커넥트 상품 중 기타로 빠지는 비율이 25% 미만', () => {
+test('매일 재는 씨앗은 상품 이름 없는 일반 낱말이고, 전부 분류가 된다', () => {
   const data = JSON.parse(readFileSync(new URL('../public/data/affiliate-campaigns.json', import.meta.url), 'utf8'));
   const items = Object.values(data.sites).flatMap((site) => site.items);
-  const other = items.filter((item) => affiliateCategory(item) === '기타');
-  assert.ok(other.length / items.length < 0.25, `기타 ${other.length}/${items.length}: ${other.slice(0, 15).map((i) => i.name.slice(0, 20)).join(' | ')}`);
+  assert.ok(items.length >= 30 && items.length <= 65, String(items.length));
+  for (const item of items) {
+    assert.deepEqual(Object.keys(item), ['needKeyword', 'source']);
+    assert.notEqual(affiliateCategory(item), '기타', item.needKeyword);
+  }
 });
 
 test('카테고리 회귀: 실데이터 오분류 사례(2026-10-29 점검)', () => {

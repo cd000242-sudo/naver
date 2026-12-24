@@ -95,7 +95,7 @@ export function CategoryChips({ summary, value, total, onChange }: { summary: Ca
                     title={s.top?.ratio != null ? `${s.category} 「${s.top.query}」 검색 ${fmt(s.top.volume)} / 문서 ${fmt(s.top.docs)}` : undefined}
                     style={chip(value === s.category)}
                 >
-                    <strong style={{ fontSize: 13, fontWeight: 600 }}>{s.category} <em style={{ fontStyle: 'normal', color: 'var(--lw-accent-ink)' }}>{s.keywords ? `검색어 ${s.keywords} · 상품 ${s.count}` : s.count}</em></strong>
+                    <strong style={{ fontSize: 13, fontWeight: 600 }}>{s.category} <em style={{ fontStyle: 'normal', color: 'var(--lw-accent-ink)' }}>{s.keywords ? `검색어 ${s.keywords}${s.count ? ` · 상품 ${s.count}` : ''}` : s.count}</em></strong>
                     <span style={{ fontSize: 13, color: 'var(--lw-text-secondary)', maxWidth: 170, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
                         {s.top?.ratio != null ? `${s.count ? '상품 검색어' : '연관 검색어'} ${s.top.query} · ${ratioText(s.top.ratio)}배` : '수치 미측정'}
                     </span>
@@ -157,8 +157,10 @@ export function NonGoldenList({ rows }: { rows: Array<{ key: string; name: strin
  * 상품명 검색어는 대개 문서가 검색보다 많다(실측 280개 중 황금 4개). 그래서 카테고리 대표어의 연관어를 매일 재서
  * 문서 < 검색인 말만 싣는다 — 이 말로 글을 쓰고, 같은 카테고리 제휴 상품을 본문에 거는 동선이다.
  */
-export function CategoryGoldenKeywords({ category, byCategory, builtAt, onAnalyze, productNames = [] }: {
+export function CategoryGoldenKeywords({ category, byCategory, builtAt, onAnalyze, productNames = [], issue }: {
     category: string; byCategory: Map<string, CategoryGoldenKeyword[]>; builtAt: string; onAnalyze: (keyword: string) => void; productNames?: string[];
+    /** The platform's own search for the word, first in the row. */
+    issue?: (keyword: string) => ReactNode;
 }) {
     const rows = categoryGoldenTop(byCategory, category, category === '전체' ? 15 : 30);
     if (!rows.length) return null;
@@ -201,6 +203,7 @@ export function CategoryGoldenKeywords({ category, byCategory, builtAt, onAnalyz
                                 <td style={cell}>{fmt(k.docs)}</td>
                                 <td style={cell}>{k.ratio !== null ? `${ratioText(k.ratio)}배` : '—'}</td>
                                 <td style={{ ...cell, display: 'flex', gap: 6, justifyContent: 'flex-end' }}>
+                                    {issue?.(k.keyword)}
                                     <button type="button" className="lw-mini" style={{ minHeight: 44 }} onClick={() => onAnalyze(k.keyword)}>분석</button>
                                     <a className="lw-mini" style={{ minHeight: 44, display: 'inline-flex', alignItems: 'center' }} href={`https://search.naver.com/search.naver?ssc=tab.blog.all&query=${encodeURIComponent(k.keyword)}`} target="_blank" rel="noreferrer">네이버</a>
                                 </td>

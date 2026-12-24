@@ -42,9 +42,15 @@ export function shareStorageKey(member, lane, { productId, canonical, brand, nam
   return identity ? 'leword.affiliate.share.v1.' + JSON.stringify([member, lane, ...identity]) : '';
 }
 
-/** Where a member issues their own link. With a space ID and a search word, Brand Connect opens on that search. */
+/**
+ * Where a member issues their own link, opened on the search itself where the platform allows it.
+ * Coupang keeps its search in the hash; Brand Connect needs the member's own space number; Toss has no search on the web.
+ */
 export function officialIssueUrl(lane, spaceId = '', query = '') {
-  if (lane === 'coupang') return 'https://partners.coupang.com/';
+  if (lane === 'coupang') {
+    const word = String(query || '').replace(/[\s/?#%&]+/g, ' ').trim();
+    return 'https://partners.coupang.com/' + (word ? '#affiliate/ws/link/0/' + encodeURIComponent(word) : '');
+  }
   if (lane === 'toss') return 'https://sharelink.toss.im/links/best-ranking';
   if (lane === 'brandconnect') {
     if (!/^[\w-]+$/.test(spaceId)) return 'https://brandconnect.naver.com/';
@@ -53,6 +59,13 @@ export function officialIssueUrl(lane, spaceId = '', query = '') {
     return word ? products + '/search?query=' + encodeURIComponent(word) + '&tab=product' : products;
   }
   return '';
+}
+
+/** The space number out of whatever was pasted: the number alone, or any Brand Connect address after login. */
+export function spaceIdFrom(text) {
+  const value = String(text || '').trim();
+  if (/^\d{8,}$/.test(value)) return value;
+  return /^(?:https:\/\/)?brandconnect\.naver\.com\/(\d{8,})(?:[/?#]|$)/.exec(value)?.[1] || '';
 }
 
 export function clipboardIssuedLink(lane, text) {
