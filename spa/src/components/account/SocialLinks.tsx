@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { resetPasswordPath } from '../../lib/accountModel.mjs';
-import { goFromMe } from '../../lib/socialTrip';
-import { socialChoices, socialProvider, type SocialId } from '../../lib/socialLogin.mjs';
+import { goFromMe, offeredSocial } from '../../lib/socialTrip';
+import { socialProvider, type SocialId } from '../../lib/socialLogin.mjs';
 import { SocialMark } from '../auth/SocialButtons';
 
 /** Made with Kakao / Naver / Google: the programs still ask for an id and a password, so one is needed before a code. */
@@ -22,7 +22,7 @@ export function NoPasswordNote({ userId }: { userId: string }) {
  */
 function SocialLinks({ linked, hasPassword }: { linked: readonly SocialId[]; hasPassword: boolean }) {
     const [error, setError] = useState('');
-    const offered = socialChoices(typeof navigator === 'undefined' ? '' : navigator.userAgent).map((provider) => provider.id);
+    const offered = offeredSocial().map((provider) => provider.id);
     const rows = [...new Set<SocialId>([...linked, ...offered])];
     if (rows.length === 0) return null;
 

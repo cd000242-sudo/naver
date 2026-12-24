@@ -11,10 +11,12 @@ export type SocialTrip =
 export const SOCIAL_REDIRECT: string;
 export const SOCIAL_PENDING_MS: number;
 export const SOCIAL_CLIENT_IDS: SocialIds;
+export const SOCIAL_IN_REVIEW: readonly SocialId[];
 export const SOCIAL_PROVIDERS: readonly SocialProvider[];
 export function socialProvider(id: unknown): SocialProvider | null;
 export function socialName(id: unknown): string;
-export function socialChoices(userAgent?: string, ids?: SocialIds): SocialProvider[];
+export function socialChoices(userAgent?: string, ids?: SocialIds, hidden?: readonly SocialId[]): SocialProvider[];
+export function asksForReview(search: unknown): boolean;
 export function socialAddress(id: SocialId, state: string, ids?: SocialIds): string;
 export function readReturn(pathname: string, search: string): SocialReturn | null;
 export function judgeReturn(back: SocialReturn, pending: SocialPending | null, nowMs: number): SocialTrip;

@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { startSocial } from '../../lib/socialTrip';
-import { socialChoices, type SocialId } from '../../lib/socialLogin.mjs';
+import { offeredSocial, startSocial } from '../../lib/socialTrip';
+import type { SocialId } from '../../lib/socialLogin.mjs';
 import './social.css';
 
 /** The companies' own marks, drawn small. Their guides ask for the mark, the colour and the plain word 로그인. */
@@ -28,7 +28,7 @@ export function SocialMark({ id }: { id: SocialId }) {
 /** One button per company that is switched on; nothing at all while none is. */
 function SocialButtons({ next = '' }: { next?: string }) {
     const [problem, setProblem] = useState('');
-    const choices = socialChoices(typeof navigator === 'undefined' ? '' : navigator.userAgent);
+    const choices = offeredSocial();
     if (choices.length === 0) return null;
     return (
         <div className="so-block">
