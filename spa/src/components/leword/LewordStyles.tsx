@@ -285,11 +285,6 @@ function LewordStyles() {
             .lw-usage-row { display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 13px; }
             .lw-usage-label { width: 56px; color: var(--lw-text-secondary); flex: none; }
             .lw-usage-reset { color: var(--lw-text-muted); white-space: nowrap; flex: none; }
-            /*
-             * 유튜브 빈자리 — 영상 / 실측 / 글감 3단(사장님 지정 배치 2026-08-20).
-             * lw-card 클래스를 쓰지 않는다. 그게 세로 쌓기라 grid 를 덮어써서
-             * 카드가 가운데로 무너졌다(실측). 이 줄은 자기 배경을 직접 갖는다.
-             */
             /* ── 로그인 ─────────────────────────────────────────── */
             .lw-acct {
                 /* One quiet line: the work below is what the visit is for. */
@@ -444,7 +439,7 @@ function LewordStyles() {
             .lw-aff-ideas { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
             .lw-aff-ideas li { padding: 8px 12px; border-radius: 10px; background: var(--lw-surface); }
             /* 공식을 다 갖춘 하나 — 테두리 하나로만 말한다. 여러 개를 강조하면 고를 값이 없다. */
-            .lw-aff-ideas li.on, .lw-yt-ideas li.on { background: var(--lw-raised); box-shadow: none; }
+            .lw-aff-ideas li.on { background: var(--lw-raised); box-shadow: none; }
             .lw-pick {
                 display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 999px;
                 background: var(--lw-surface); color: var(--lw-accent-ink); font-size: 13px; font-weight: 600;
@@ -454,92 +449,9 @@ function LewordStyles() {
             .lw-aff-ideas button.lw-aff-ideakey:hover { text-decoration: underline; }
             .lw-aff-ideas p { margin: 4px 0 0; font-size: 13px; line-height: 1.5; color: var(--lw-text-secondary); overflow-wrap: anywhere; }
             .lw-aff-ideas em { display: inline-block; min-width: 30px; margin-right: 4px; color: var(--lw-text-muted); font-style: normal; font-size: 13px; }
-            .lw-yt-meta { margin-left: auto; color: var(--lw-text-muted); font-size: 13px; }
-            .lw-yt-filters { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; margin-top: 12px; }
-            .lw-yt-forms, .lw-yt-cats { display: flex; flex-wrap: wrap; gap: 8px; }
-            .lw-yt-forms button, .lw-yt-cats button {
-                padding: 8px 12px; border: 1px solid var(--lw-line); border-radius: 999px;
-                background: transparent; color: var(--lw-text-secondary); font-size: 13px; cursor: pointer;
-            }
-            .lw-yt-forms button em, .lw-yt-cats button em { font-style: normal; color: var(--lw-text-muted); margin-left: 3px; font-size: 13px; }
-            .lw-yt-forms button:hover, .lw-yt-cats button:hover { border-color: var(--lw-accent-line); color: var(--lw-text); }
-            .lw-yt-forms button.on, .lw-yt-cats button.on { border-color: var(--lw-accent-line); background: var(--lw-raised); color: var(--lw-text); font-weight: 600; }
-            .lw-yt-forms button.on em, .lw-yt-cats button.on em { color: var(--lw-text-secondary); }
             /* 형식 고르개는 카테고리보다 위계가 위다 — 세로 구분선으로 갈라 둔다. */
-            .lw-yt-cats { padding-left: 16px; border-left: 1px solid var(--lw-line); }
-            .lw-yt-tags { display: flex; gap: 8px; margin: 8px 0 0; }
-            .lw-yt-form, .lw-yt-cat { padding: 2px 8px; border-radius: 999px; font-size: 13px; font-weight: 600; }
-            .lw-yt-form-short { background: var(--lw-surface); color: var(--lw-negative); }
-            .lw-yt-form-long { background: var(--lw-surface); color: var(--lw-text-secondary); }
-            .lw-yt-cat { background: var(--lw-raised); color: var(--lw-text-secondary); font-weight: 400; }
             /* 글감 주제 배지 — 쇼핑각 금색·복지 초록·AI 청록. 근거는 title 툴팁에. */
-            .lw-yt-topic { padding: 2px 8px; border-radius: 999px; font-size: 13px; font-weight: 600; }
-            .lw-yt-topic-shopping { background: var(--lw-surface); color: var(--lw-accent-ink); }
-            .lw-yt-topic-policy { background: var(--lw-surface); color: var(--lw-positive); }
-            .lw-yt-topic-ai { background: var(--lw-surface); color: var(--lw-positive); }
-            .lw-yt-topics button.on { border-color: var(--lw-accent-line); background: var(--lw-raised); }
-            @media (max-width: 680px) {
-                .lw-yt-cats { padding-left: 0; border-left: 0; }
-            }
-            .lw-yt-gap { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
-            .lw-yt-row {
-                display: grid; grid-template-columns: 260px minmax(0, 1fr) minmax(0, 320px);
-                gap: 20px; align-items: start; padding: 16px;
-                border: 1px solid var(--lw-line); border-radius: 14px; background: var(--lw-surface);
-            }
-            .lw-yt-video { width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: var(--lw-surface); }
-            .lw-yt-video iframe { width: 100%; height: 100%; border: 0; display: block; }
-            .lw-yt-video > button { position: relative; display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
-            .lw-yt-video img { width: 100%; height: 100%; object-fit: cover; display: block; }
-            .lw-yt-play {
-                position: absolute; inset: 0; margin: auto; width: 46px; height: 46px; border-radius: 50%;
-                display: grid; place-items: center; background: var(--lw-surface); color: var(--lw-text); font-size: 17px; box-shadow: var(--lw-shadow-float);
-                transition: transform var(--lw-fast) var(--lw-ease), background var(--lw-fast) var(--lw-ease);
-            }
-            .lw-yt-video > button:hover .lw-yt-play { background: var(--lw-raised); transform: scale(1.04); }
 
-            .lw-yt-body { min-width: 0; }
-            .lw-yt-body h3 { margin: 0 0 8px; font-size: 17px; color: var(--lw-text); overflow-wrap: anywhere; }
-            .lw-yt-metrics { display: flex; flex-wrap: wrap; gap: 8px 16px; font-size: 13px; color: var(--lw-text-secondary); }
-            .lw-yt-metrics strong { color: var(--lw-text); font-variant-numeric: tabular-nums; }
-            .lw-yt-ratio strong { color: var(--lw-accent-ink); }
-            .lw-yt-from { margin: 8px 0 0; color: var(--lw-text-muted); font-size: 13px; line-height: 1.5; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-            .lw-yt-date { margin: 4px 0 0; color: var(--lw-text-muted); font-size: 13px; }
-            .lw-yt-date span { color: var(--lw-text-muted); }
-            .lw-yt-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-            .lw-yt-analyze { padding: 8px 12px; border: 1px solid var(--lw-line); border-radius: 10px; background: var(--lw-surface); color: var(--lw-text-secondary); font-size: 13px; font-weight: 600; cursor: pointer; }
-            .lw-yt-act {
-                padding: 8px 12px; border: 1px solid var(--lw-line); border-radius: 10px;
-                background: transparent; color: var(--lw-text-secondary); font-size: 13px; font-weight: 600;
-                cursor: pointer; text-decoration: none; display: inline-flex; align-items: center;
-            }
-            .lw-yt-act:hover { border-color: var(--lw-accent-line); color: var(--lw-text); }
-            .lw-yt-analyze:hover { background: var(--lw-raised); color: var(--lw-text); }
-
-            .lw-yt-write { min-width: 0; padding-left: 16px; border-left: 1px solid var(--lw-line); }
-            .lw-yt-write h4 { margin: 0 0 8px; font-size: 13px; font-weight: 600; color: var(--lw-text-secondary); }
-            .lw-yt-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
-            .lw-yt-chips button { padding: 4px 8px; border: 1px solid var(--lw-line); border-radius: 999px; background: transparent; color: var(--lw-text-secondary); font-size: 13px; cursor: pointer; }
-            .lw-yt-chips button:hover { border-color: var(--lw-accent-line); color: var(--lw-text); }
-            .lw-yt-make { padding: 8px 12px; border: 1px solid var(--lw-accent-line); border-radius: 10px; background: var(--lw-surface); color: var(--lw-accent-ink); font-size: 13px; font-weight: 600; cursor: pointer; }
-            .lw-yt-make:hover { background: var(--lw-raised); color: var(--lw-text); }
-            .lw-yt-hint { margin: 0; color: var(--lw-text-muted); font-size: 13px; }
-            .lw-yt-err { margin: 0 0 8px; color: var(--lw-negative); font-size: 13px; }
-            .lw-yt-ideas { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
-            .lw-yt-ideas li { padding: 8px 12px; border-radius: 10px; background: var(--lw-surface); }
-            .lw-yt-ideakey { padding: 0; border: 0; background: none; color: var(--lw-accent-ink); font-size: 13px; font-weight: 600; cursor: pointer; text-align: left; }
-            .lw-yt-ideakey:hover { text-decoration: underline; }
-            .lw-yt-ideas p { margin: 4px 0 0; font-size: 13px; line-height: 1.5; color: var(--lw-text-secondary); overflow-wrap: anywhere; }
-            .lw-yt-ideas em { display: inline-block; min-width: 30px; margin-right: 4px; color: var(--lw-text-muted); font-style: normal; font-size: 13px; }
-
-            @media (max-width: 1180px) {
-                .lw-yt-row { grid-template-columns: 220px minmax(0, 1fr); }
-                .lw-yt-write { grid-column: 1 / -1; padding-left: 0; padding-top: 12px; border-left: 0; border-top: 1px solid var(--lw-line); }
-            }
-            @media (max-width: 680px) {
-                .lw-yt-row { grid-template-columns: 1fr; }
-                .lw-yt-meta { margin-left: 0; flex-basis: 100%; }
-            }
             .lw-usage-err { margin: 4px 0 0; color: var(--lw-negative); font-size: 13px; }
             .lw-usage-foot { margin: 8px 0 0; color: var(--lw-text-muted); font-size: 13px; }
             .lw-usage-foot b { color: var(--lw-text-secondary); font-weight: 600; }
@@ -727,37 +639,6 @@ function LewordStyles() {
             .lw-tabrank-card.on b { color: var(--lw-positive); }
             .lw-tabrank-card em { font-style: normal; font-size: 13px; color: var(--lw-text-muted); }
 
-            /* 유튜브 지금 갱신 — 스냅샷과 별개라는 것이 눈에 보여야 한다. */
-            .lw-yt-live-btn {
-                margin-left: auto; padding: 8px 16px; border-radius: 10px; border: 0; cursor: pointer;
-                background: var(--lw-negative-soft); color: var(--lw-text); font: inherit; font-size: 13px; font-weight: 600; white-space: nowrap;
-            }
-            .lw-yt-live-btn:disabled { opacity: .6; cursor: not-allowed; }
-            .lw-live-panel {
-                margin: 16px 0 20px; padding: 16px 20px; border-radius: 14px;
-                border: 1px solid var(--lw-line);
-                background: transparent;
-            }
-            .lw-live-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
-            .lw-live-head b { font-size: 15px; color: var(--lw-negative); }
-            .lw-live-head span { flex: 1; min-width: 240px; font-size: 13px; color: var(--lw-text-muted); line-height: 1.55; }
-            .lw-live-head button {
-                border: 1px solid var(--lw-line); background: transparent; color: var(--lw-text-secondary);
-                border-radius: 10px; padding: 4px 12px; cursor: pointer; font: inherit; font-size: 13px;
-            }
-            .lw-live-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; }
-            .lw-live-card {
-                display: flex; flex-direction: column; gap: 4px; text-decoration: none;
-                padding: 8px; border-radius: 10px; background: var(--lw-surface);
-                border: 1px solid var(--lw-line);
-            }
-            .lw-live-card:hover { border-color: var(--lw-accent-line); }
-            .lw-live-card img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 7px; }
-            .lw-live-card b {
-                font-size: 13px; font-weight: 600; color: var(--lw-text); line-height: 1.45;
-                display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
-            }
-            .lw-live-card em { font-style: normal; font-size: 13px; color: var(--lw-text-muted); }
             .lw-note-err { border-color: var(--lw-line-strong); color: var(--lw-negative); }
 
             /* 제휴 — 막힌 니즈 옆에 실제로 뚫리는 자리. 초록은 "여기로 쓰면 된다"는 뜻이다. */

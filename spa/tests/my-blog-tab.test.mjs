@@ -98,6 +98,8 @@ test('내 블로그 · 글 RPM 탭은 메뉴와 주소 진입에서 숨긴다', 
  const page = fs.readFileSync(new URL('../src/pages/LewordPage.tsx', import.meta.url), 'utf8');
  assert.match(page, /const HIDDEN_TABS[^=]*= new Set\(\['myblog', 'rpm'\]\)/);
  assert.doesNotMatch(page, /\{TABS\.map\(\(tab\)/);
- assert.equal((page.match(/\{VISIBLE_TABS\.map\(\(tab\)/g) || []).length, 2);
+ // Both menus draw from MENU_TABS, which is VISIBLE_TABS without the retired planner entry.
+ assert.match(page, /const MENU_TABS = VISIBLE_TABS\.filter\(\(tab\) => tab\.id !== 'plan'\)/);
+ assert.equal((page.match(/\{MENU_TABS\.map\(\(tab\)/g) || []).length, 2);
  assert.match(page, /return VISIBLE_TABS\.some\(\(tab\) => tab\.id === value\)/);
 });

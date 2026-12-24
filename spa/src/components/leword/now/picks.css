@@ -1,0 +1,66 @@
+/* Additions for the boards built on PickBoard. Colours, rows and the gold field come from now.css. */
+.pb .nw-row { grid-template-columns: minmax(0, 1fr) repeat(3, 104px); padding-left: 12px; }
+.pb-pictured .nw-row { grid-template-columns: 116px minmax(0, 1fr) repeat(3, 104px); padding-left: 4px; }
+.pb .nw-row-word small { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+.pb-shot { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 9; border-radius: 8px; background: #dcd7c9; }
+.pb-shot :is(img, iframe) { display: block; width: 100%; height: 100%; border: 0; object-fit: cover; }
+.pb-shot.is-tall { aspect-ratio: 9 / 16; }
+.pb-play { width: 100%; padding: 0; border: 0; border-radius: 12px; cursor: pointer; }
+.pb-play > span { position: absolute; inset: 0; margin: auto; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: #fff; color: var(--nw-ink); transition: transform 160ms; }
+.pb-play > span svg { margin-left: 3px; }
+.pb-play:hover > span { transform: scale(1.08); }
+
+.nw-card.is-wide { grid-template-columns: minmax(0, 1fr); }
+.pb-video { margin: 0 0 36px; }
+.pb-video .pb-shot { border-radius: 12px; }
+.pb-video figcaption { margin: 12px 0 0; font-size: 16px; line-height: 1.45; }
+.pb-video a { color: inherit; font-weight: 700; text-underline-offset: 3px; }
+.pb-video small { display: block; margin-top: 4px; font-size: 15px; }
+.pb-quote { max-width: 40em; margin: 16px 0 0; padding: 12px 16px; border-radius: 10px; background: rgba(255, 255, 255, 0.5); font-size: 17px; line-height: 1.6; }
+.pb .nw-card h2 { max-width: 15em; font-size: clamp(30px, 4.6cqi, 48px); text-wrap: balance; }
+.pb .nw-proof { max-width: 34em; font-size: 19px; font-weight: 600; }
+.pb-title-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 32px; margin: 28px 0 0; }
+.pb h3 { margin: 0 0 8px; font-size: 16px; font-weight: 800; }
+.pb-titles ul { margin: 0; padding: 0; list-style: none; border-top: 2px solid currentColor; }
+.pb-titles li { display: flex; align-items: stretch; gap: 8px; border-bottom: 1px solid rgba(29, 22, 5, 0.25); }
+.pb-titles li > button:first-child { flex: 1; min-height: 48px; padding: 10px 0; border: 0; background: transparent; color: inherit; font: inherit; font-size: 16px; line-height: 1.45; text-align: left; cursor: pointer; }
+.pb-titles li > button:first-child::before { content: '○ '; }
+.pb-titles li > button[aria-pressed='true'] { font-weight: 800; }
+.pb-titles li > button[aria-pressed='true']::before { content: '● '; }
+.pb-copy { flex: none; align-self: center; min-height: 44px; padding: 0 12px; border: 0; border-radius: 10px; background: rgba(29, 22, 5, 0.1); color: inherit; font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
+.pb-copy:hover { background: rgba(29, 22, 5, 0.2); }
+.pb-how { margin: 24px 0 0; font-size: 16px; line-height: 1.5; }
+.pb-how + .nw-actions { margin-top: 8px; }
+.pb-manual { flex-basis: 100%; width: 100%; height: 160px; box-sizing: border-box; padding: 12px; border: 2px solid var(--nw-ink); border-radius: 12px; background: #fff; color: var(--nw-ink); font: inherit; font-size: 15px; }
+.pb-fold { margin: 16px 0 0; font-size: 16px; line-height: 1.6; }
+.pb-fold > summary { display: flex; align-items: center; min-height: 48px; font-weight: 700; cursor: pointer; }
+.pb-fold > summary::before { content: '＋'; margin-right: 8px; }
+.pb-fold[open] > summary::before { content: '－'; }
+.pb-fold :is(ol, ul) { max-width: 44em; margin: 0 0 16px; padding-left: 1.3em; }
+.pb-ideas { list-style: none; }
+.pb-fold .pb-ideas { padding: 0; }
+.pb-ideas li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 6px 0; border-bottom: 1px solid rgba(29, 22, 5, 0.25); }
+.pb-ideas small { font-size: 14px; font-weight: 700; }
+.pb-fold a { color: inherit; font-weight: 600; text-underline-offset: 3px; }
+
+.pb-videos { margin: 16px 0 0; }
+.pb-videos ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 24px 16px; margin: 0; padding: 0; list-style: none; }
+.pb-videos a { color: inherit; text-decoration: none; }
+.pb-videos a:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+.pb-videos strong { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; margin: 8px 0 0; font-size: 16px; line-height: 1.4; }
+.pb-videos small { display: block; margin-top: 4px; font-size: 15px; color: #5c5648; }
+
+@media (prefers-reduced-motion: reduce) { .pb-play > span { transition: none; } }
+@container (max-width: 760px) {
+    .pb-video { grid-row: 1; margin: 0 0 20px; }
+    .pb-videos ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .pb .nw-row { grid-template-columns: auto auto 1fr; gap: 6px 14px; padding: 14px 4px; }
+    .pb-pictured .nw-row { grid-template-columns: 96px minmax(0, auto) minmax(0, 1fr); gap: 6px 12px; }
+    .pb-pictured .nw-row > .pb-shot { grid-row: 1 / span 2; align-self: start; }
+    .pb .nw-row-word { grid-column: 1 / -1; }
+    .pb-pictured .nw-row-word { grid-column: 2 / -1; }
+    .pb .nw-row-figure { display: block; font-size: 14px; text-align: left; }
+    .pb.pb-pictured .nw-row-figure:last-child { display: none; }
+    .pb .nw-row-figure small { display: inline; margin-right: 4px; }
+    .pb-title-pair { grid-template-columns: minmax(0, 1fr); }
+}

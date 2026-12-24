@@ -120,7 +120,7 @@ const SCREENS = [
     'PreemptionCard.tsx', 'GoldenTrendCandidates.tsx', 'GoldenWritingRecommendations.tsx', 'ExternalTrafficBoard.tsx',
     'RealtimeStrip.tsx', 'LiveNichePanel.tsx', 'ShortentsRisingPanel.tsx', 'ShortentsUpcomingPanel.tsx',
     'TodayPicksBoard.tsx', 'TopicBriefsBoard.tsx', 'AnalyzeTab.tsx', 'TrendCsvPanel.tsx', 'PostPlanTab.tsx',
-    'KinGoldenTab.tsx', 'CoupangBoard.tsx', 'AffiliateGoldenParts.tsx', 'YoutubeTab.tsx', 'RadarTab.tsx', 'RankTab.tsx',
+    'KinGoldenTab.tsx', 'CoupangBoard.tsx', 'AffiliateGoldenParts.tsx', 'now/YoutubeNowCard.tsx', 'RadarTab.tsx', 'RankTab.tsx',
     'adsense/AdsenseDemand.tsx', 'adsense/AdsenseWriteAids.tsx', 'homefeed/HomefeedBenchmarkCard.tsx',
     'shared/KeywordAids.tsx',
 ];

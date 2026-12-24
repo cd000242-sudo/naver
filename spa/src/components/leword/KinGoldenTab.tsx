@@ -3,7 +3,8 @@ import { useReveal } from '../motion/Reveal';
 import { fetchKinQuestion, formatCount, searchKinQuestions, type KinPostIdea } from '../../lib/keywordApi';
 import { BRIDGE_OFFLINE_NOTE, bridgeFailureNote, bridgeKinAnswer, bridgePostIdeas, probeBridge, usablePostIdeas, type BridgeStatus } from '../../lib/bridge';
 import { loadUserKeys } from '../../lib/userKeys';
-import { TabIntro } from './LewordShared';
+import KinNow from './now/KinNow';
+import { DeepBoard } from './now/PickBoard';
 import KeywordGraph from './shared/KeywordGraph';
 
 /**
@@ -326,18 +327,11 @@ function KinGoldenTab({ onAnalyze }: { onAnalyze?: (keyword: string) => void }) 
     /** 이미 작업한 질문인지 — 다른 레인에서도 표시해 중복 작업을 막는다. */
     const workedIds = useMemo(() => new Set(worked.map((item) => docIdOfLink(item.link))), [worked]);
 
-    const fetchedLabel = data?.fetchedAt
-        ? new Intl.DateTimeFormat('ko-KR', { month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit' }).format(new Date(data.fetchedAt))
-        : '';
-
     return (
         <>
-            <TabIntro
-                title="지식인 황금질문"
-                desc="질문이 곧 키워드입니다. 많이 본 질문은 지금 카페·SNS·검색에서도 같은 질문이 터지고 있다는 실측 신호라, 답변에 글 링크를 얹으면 외부유입이 연쇄됩니다. 조회수·답변수는 전부 질문 페이지 실측입니다."
-                source={`지식인 실측 수집${fetchedLabel ? ` · ${fetchedLabel} 수집` : ''} · 15분마다 갱신`}
-            />
+            <KinNow data={data} failed={status === 'error'} workedIds={workedIds} onAnswer={openWork} />
 
+            <DeepBoard label={worked.length ? `내가 작업한 질문 ${worked.length}개 · 질문 검색 · 모든 질문 보기` : '질문 검색 · 모든 질문 보기'}>
             <div className="lw-segment lw-segment-wrap" role="group" aria-label="질문 레인">
                 {LANES.map((item) => (
                     <button
@@ -383,7 +377,7 @@ function KinGoldenTab({ onAnalyze }: { onAnalyze?: (keyword: string) => void }) 
             {status === 'error' && (
                 <div className="lw-note lw-note-error">
                     <strong>아직 수집 전입니다</strong>
-                    <p>15분 주기 수집이 한 번 돌면 여기에 채워집니다.</p>
+                    <p>한 시간 안팎으로 새로 채워집니다.</p>
                 </div>
             )}
 
@@ -396,7 +390,7 @@ function KinGoldenTab({ onAnalyze }: { onAnalyze?: (keyword: string) => void }) 
             {lane === 'worked' && laneItems.length === 0 && (
                 <div className="lw-note">
                     아직 없습니다. 질문에서 [답변 달기] → [AI 답변 생성]을 하면 그 질문과 초안이 여기 남습니다
-                    — 목록이 15분마다 갱신돼도 사라지지 않습니다.
+                    — 목록이 새로 바뀌어도 사라지지 않습니다.
                 </div>
             )}
             {status === 'ready' && lane === 'hidden' && laneItems.length === 0 && (
@@ -414,7 +408,7 @@ function KinGoldenTab({ onAnalyze }: { onAnalyze?: (keyword: string) => void }) 
                                 <small>
                                     {typeof q.views === 'number' && <b>조회 {formatCount(q.views)}</b>}
                                     {typeof q.viewsDelta === 'number' && q.viewsDelta > 0 && (
-                                        <> · <em className="lw-kg-up">15분간 +{formatCount(q.viewsDelta)}</em></>
+                                        <> · <em className="lw-kg-up">직전 확인보다 +{formatCount(q.viewsDelta)}</em></>
                                     )}
                                     {typeof q.answers === 'number' && <> · 답변 {q.answers}</>}
                                     {q.askedAt && <> · {q.askedAt.slice(5)} 질문</>}
@@ -453,6 +447,7 @@ function KinGoldenTab({ onAnalyze }: { onAnalyze?: (keyword: string) => void }) 
                     ))}
                 </RevealOl>
             )}
+            </DeepBoard>
 
             {/* 답변 작업대 — 질문 전문 + AI 초안 + 10:1 링크 장부. 게시는 사용자가 직접. */}
             {work && (

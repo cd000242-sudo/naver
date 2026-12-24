@@ -23,7 +23,7 @@ export interface TopicBriefs { builtAt: string; day?: string; slot?: RoundSlot; 
 const SLOT_TIME: Record<RoundSlot, string> = { 아침: '04:23', 오후: '10:23', 저녁: '16:23' };
 const SLOT_ORDER: Record<RoundSlot, number> = { 아침: 0, 오후: 1, 저녁: 2 };
 const FREE_BRIEFS = 3;
-const PAGE_SIZE = 30;
+const PAGE_SIZE = 10;
 const PRIORITY_STORAGE = 'leword.briefs.main-field.v1';
 const FINANCIAL_FIRST = '__financial__';
 const ORIGINAL_ORDER = '__all__';

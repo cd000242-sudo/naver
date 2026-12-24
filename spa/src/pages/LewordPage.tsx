@@ -28,7 +28,7 @@ import RadarTab from '../components/leword/RadarTab';
 import RankTab from '../components/leword/RankTab';
 import RpmTab from '../components/leword/RpmTab';
 import TodayPicksBoard from '../components/leword/TodayPicksBoard';
-import TopicBriefsBoard from '../components/leword/TopicBriefsBoard';
+import BriefsNow from '../components/leword/now/BriefsNow';
 import { installKeySyncListener } from '../lib/keySync';
 import YoutubeTab from '../components/leword/YoutubeTab';
 import AssistantPanel from '../components/leword/AssistantPanel';
@@ -87,6 +87,8 @@ const GUEST_TABS: ReadonlySet<string> = new Set(['golden', 'issue']);
  */
 const HIDDEN_TABS: ReadonlySet<string> = new Set(['myblog', 'rpm']);
 const VISIBLE_TABS = TABS.filter((tab) => !HIDDEN_TABS.has(tab.id));
+// 설계실은 메뉴에서만 뺀다(사장님 2026-12-24 "굳이 다들 안 쓰시는 것 같네"). 「제목부터 글 설계하기」 단추와 주소로는 그대로 열린다.
+const MENU_TABS = VISIBLE_TABS.filter((tab) => tab.id !== 'plan');
 
 function isTabId(value: string): value is TabId {
     return VISIBLE_TABS.some((tab) => tab.id === value);
@@ -281,7 +283,7 @@ function LewordPage() {
                 </button>
                 {mobileNavOpen && (
                     <div className="lw-mobile-menu" id="lw-mobile-menu" role="menu">
-                        {VISIBLE_TABS.map((tab) => (
+                        {MENU_TABS.map((tab) => (
                             <button
                                 key={tab.id}
                                 type="button"
@@ -299,7 +301,7 @@ function LewordPage() {
 
                 <nav className="lw-nav">
                     <LewordNavInk activeSelector=".lw-navi.on:not(.lw-navi-sub)" activeKey={`${activeTab}|${picksTopics.length}|${picksFolded}`} />
-                    {VISIBLE_TABS.map((tab) => (
+                    {MENU_TABS.map((tab) => (
                         <Fragment key={tab.id}>
                         <div className={tab.id === 'picks' ? `lw-navi-wrap${activeTab === 'picks' && picksTopics.length > 0 ? ' has-fold' : ''}` : undefined}>
                         <button
@@ -446,7 +448,7 @@ function LewordPage() {
                 {/* 실검 틈새키워드와 키워드 분석 사이의 서브탭 — 오늘의 네이버 추천키워드(사장님 2026-09-08). */}
                 {!lockedTab && activeTab === 'picks' && <TodayPicksBoard loadAdvisor={loadAdvisorDaily} key={session ? session.userId : 'guest'} onAnalyze={sendToAnalyze} topic={currentPicksTopic} onTopics={setPicksTopics} onTopicChange={choosePicksTopic} />}
                 {/* 오늘의 글감 — NOW/NEXT/ALWAYS 브리프(사장님 예시 형식 2026-09-09). */}
-                {!lockedTab && activeTab === 'briefs' && <TopicBriefsBoard key={session ? session.userId : 'guest'} onAnalyze={sendToAnalyze} />}
+                {!lockedTab && activeTab === 'briefs' && <BriefsNow key={session ? session.userId : 'guest'} onAnalyze={sendToAnalyze} />}
                 {!lockedTab && activeTab === 'kin' && <KinGoldenTab onAnalyze={sendToAnalyze} />}
                 {!lockedTab && activeTab === 'analyze' && <AnalyzeTab initialKeyword={handoffKeyword} />}
                 {!lockedTab && activeTab === 'plan' && <PostPlanTab initialKeyword={handoffKeyword} />}

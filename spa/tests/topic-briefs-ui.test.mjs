@@ -146,12 +146,12 @@ test('a small latest edition cannot disappear from the guest preview when the ar
  assert.equal(cards().length,3);
  assert.ok(cards().some(c=>c.props.brief.core.keyword==='지원 공고 5'));
 });
-test('shelf lists thirty cards at a time and reveals more on demand',()=>{
+test('shelf lists ten cards at a time and reveals more on demand',()=>{
  unlocked=true;const view=harness('TopicBriefsContent');
- const props={data:{builtAt:new Date().toISOString(),briefs:Array.from({length:35},(_,i)=>item(i+1))}};
- let tree=view(props);assert.equal(nodes(tree,n=>n.type?.name==='BriefCard').length,30);
+ const props={data:{builtAt:new Date().toISOString(),briefs:Array.from({length:15},(_,i)=>item(i+1))}};
+ let tree=view(props);assert.equal(nodes(tree,n=>n.type?.name==='BriefCard').length,10);
  const more=nodes(tree,n=>n.type==='button'&&n.props.className?.includes('tb-more'))[0];assert.ok(more);assert.match(String(more.props.children.join?.('')??more.props.children),/5/);
- more.props.onClick();tree=view(props);assert.equal(nodes(tree,n=>n.type?.name==='BriefCard').length,35);
+ more.props.onClick();tree=view(props);assert.equal(nodes(tree,n=>n.type?.name==='BriefCard').length,15);
  assert.equal(nodes(tree,n=>n.type==='button'&&n.props.className?.includes('tb-more')).length,0);
  unlocked=false;assert.equal((render(props.data.briefs).match(/class="tb-card /g)||[]).length,3,'무료 3건 게이트는 그대로');
 });
