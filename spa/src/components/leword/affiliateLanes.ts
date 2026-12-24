@@ -44,7 +44,7 @@ export const AFFILIATE_LANES: readonly AffiliateLane[] = [
         id: 'toss',
         label: '토스쇼핑 쉐어링크',
         desc: '상품 카드는 떴는데 브랜드가 특정되지 않은 자리입니다.',
-        status: '상품은 토스 앱 쇼핑에서 찾습니다',
+        status: '쉐어링크에 로그인해 상품을 고르고 링크를 발급합니다',
         consoleUrl: 'https://sharelink.toss.im/home',
         search: null,
     },

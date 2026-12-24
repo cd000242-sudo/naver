@@ -14,7 +14,7 @@ const noteText = (note: Note, keyword: string) => ({
     brandconnect: '검색 결과에서 상품 옆 「링크 발급」을 누르세요. 결과가 없으면 검색어를 짧게 줄여 보세요.',
     brandconnectHome: `브랜드커넥트 상품 찾기를 열고 「${keyword}」 검색어를 복사했습니다. 검색 칸에 붙여 넣고, 상품 옆 「링크 발급」을 누르세요.`,
     saved: '저장했습니다. 이제 단추를 누르면 검색 결과가 바로 열립니다.',
-    toss: `토스쇼핑을 열었습니다. PC에서는 나온 QR코드를 휴대폰으로 찍으세요. 토스 앱에서 「${keyword}」 검색 → 상품 → 공유 → 공개된 곳에 공유하기`,
+    toss: '토스 쉐어링크를 열었습니다. 상품 옆 「링크 발급」을 누르면 내 링크가 복사됩니다. 로그인 화면이 나오면 로그인한 뒤 단추를 한 번 더 누르세요.',
 })[note];
 
 /**
@@ -39,9 +39,10 @@ export default function IssueLinks({ name, keyword }: { name: string; keyword: s
                 <button type="button" className="is-copy" onClick={() => { copy(name).then(() => setNote('name'), () => setNote('blocked')); }}>제품명 복사</button>
                 <a href={officialIssueUrl('coupang', '', keyword)} target="_blank" rel="noreferrer" onClick={() => setNote('coupang')}>쿠팡에서 찾기 ↗</a>
                 <a href={officialIssueUrl('brandconnect', space, keyword)} target="_blank" rel="noreferrer" onClick={openBrandConnect}>브랜드커넥트에서 찾기 ↗</a>
-                <a href={officialIssueUrl('toss', '', keyword)} target="_blank" rel="noreferrer" onClick={() => { copy(keyword).catch(() => {}); setNote('toss'); }}>토스에서 찾기 ↗</a>
+                <a href={officialIssueUrl('toss', '', keyword)} target="_blank" rel="noreferrer" onClick={() => { copy(keyword).catch(() => {}); setNote('toss'); }}>토스 링크 발급 ↗</a>
             </div>
             <small role="status">{noteText(note, keyword)}</small>
+            {note === 'toss' && <small>검색 칸이 없으니 PC에서는 Ctrl+F를 누르고 복사된 검색어를 붙여 넣어 찾으세요. 목록에 없으면 토스 앱의 상품 화면 → 공유에서 만듭니다.</small>}
             {asking && !space && <SpaceIdField onSaved={(id) => { setSpace(id); setNote('saved'); }} />}
             <small>수수료: 토스 5%(선착순 특가 3%) · 브랜드커넥트는 상품마다 다르고 검색 결과에 나옵니다.</small>
         </div>

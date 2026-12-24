@@ -56,7 +56,7 @@ test('brand connect opens on the search word only inside the member’s own spac
   assert.equal(officialIssueUrl('brandconnect', '12345678', ' 풍년 압력밥솥&x=1 '),
     'https://brandconnect.naver.com/12345678/affiliate/products/search?query=' + encodeURIComponent('풍년 압력밥솥&x=1') + '&tab=product');
   assert.equal(officialIssueUrl('brandconnect', '', '풍년압력밥솥'), 'https://brandconnect.naver.com/');
-  assert.equal(officialIssueUrl('toss', '12345678', '풍년압력밥솥'), 'https://toss.shopping/s/home');
+  assert.equal(officialIssueUrl('toss', '12345678', '풍년압력밥솥'), 'https://sharelink.toss.im/links/best-ranking', 'the place that issues links, not the shop itself');
 });
 
 test('coupang opens on the search word, with characters that would break the path taken out', () => {
@@ -76,7 +76,12 @@ test('every platform opens on the first press; the card copies the product name 
   assert.match(links, /copy\(name\)/);
   assert.match(links, />제품명 복사</);
   assert.equal((links.match(/<a href=\{officialIssueUrl\('(?:coupang|brandconnect|toss)', [^)]*, keyword\)\} target="_blank"/g) || []).length, 3);
-  assert.match(links, /토스 앱에서 「\$\{keyword\}」 검색/);
+  assert.match(links, />토스 링크 발급 ↗</);
+  for (const file of ['now/IssueLinks', 'LaneWords', 'MemberAffiliateShare']) {
+    const text = read(`../src/components/leword/${file}.tsx`);
+    assert.match(text, /「링크 발급」/, file);
+    assert.doesNotMatch(text, /QR코드|toss\.shopping/, `${file}: Toss links are issued on a computer too`);
+  }
   assert.match(read('../src/components/leword/now/NowCard.tsx'), /<IssueLinks key=\{row\.keyword\} name=\{product\?\.name \|\| row\.keyword\} keyword=\{row\.keyword\}/);
   assert.match(read('../src/components/leword/PostPlanTab.tsx'), /<IssueLinks /);
 });
