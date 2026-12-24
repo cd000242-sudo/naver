@@ -1,12 +1,12 @@
 {
-  "publishedAt": "2026-12-24T02:32:15.706Z",
+  "publishedAt": "2026-12-24T09:13:02.521Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
-    "issues": 17,
-    "candidates": 240,
+    "issues": 18,
+    "candidates": 218,
     "niche": 0,
-    "preemption": 7,
+    "preemption": 23,
     "pending": 0
   },
   "freeSample": {
@@ -15,6 +15,1715 @@
   },
   "rows": [],
   "observations": [
+    {
+      "keyword": "셀렉트스타 급여일자",
+      "issue": "셀렉트스타",
+      "topic": "셀렉트스타",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 20,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 20",
+        "선점 후보 — 경쟁 문서 20건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "셀렉트스타의 AI 가드레일 연구 논문이 ICLR 2027 메인 트랙에 채택됐다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "셀렉트스타 급여일자 입사 전 확인할 곳과 채용·연봉 정보",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "셀렉트스타 급여일자 찾다가 연봉만 보고 넘기면 의외로 놓치는 게 있더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "셀렉트스타 채용",
+          "searchVolume": 20,
+          "frame": "generic"
+        },
+        {
+          "keyword": "셀렉트스타 연봉",
+          "searchVolume": 20,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "셀렉트스타 채용",
+          "searchVolume": 20,
+          "documentCount": 581,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "셀렉트스타 연봉",
+          "searchVolume": 20,
+          "documentCount": 207,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "셀렉트스타 ICLR",
+      "issue": "셀렉트스타",
+      "topic": "셀렉트스타",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 23,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 2,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 23",
+        "선점 후보 — 경쟁 문서 23건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 2건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "셀렉트스타의 AI 가드레일 연구 논문이 ICLR 2027 메인 트랙에 채택됐다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "셀렉트스타 ICLR 2027 메인 트랙 채택, AI 가드레일 정확도 3배 논문",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "셀렉트스타 ICLR 논문 보니 AI 가드레일이 멀쩡한 업무까지 막는 이유 있었네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "셀렉트스타",
+          "searchVolume": 1330,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "셀렉트스타",
+          "searchVolume": 1330,
+          "documentCount": 21263,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "glm-5.4 size",
+      "issue": "GLM-5.4",
+      "topic": "GLM-5.4",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 32,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 32",
+        "선점 후보 — 경쟁 문서 32건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "즈푸가 7,500억 파라미터의 GLM-5.4로 2조~3조급 성능을 주장했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "glm-5.4 size 7,500억 파라미터, 2조~3조급 성능 주장 근거는",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "glm-5.4 size 2조급이라는 말 어디서 나왔는지 출처부터 보게 되네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "셀렉트스타 신입연봉",
+      "issue": "셀렉트스타",
+      "topic": "셀렉트스타",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 34,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 34",
+        "선점 후보 — 경쟁 문서 34건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "셀렉트스타의 AI 가드레일 연구 논문이 ICLR 2027 메인 트랙에 채택됐다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "셀렉트스타 신입연봉 채용 조건, ICLR 2027 논문 채택 기업",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "셀렉트스타 신입연봉만 보고 채용 지원하면 의외로 놓치는 게 있어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "셀렉트스타 연봉",
+          "searchVolume": 20,
+          "frame": "generic"
+        },
+        {
+          "keyword": "셀렉트스타 채용",
+          "searchVolume": 20,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "셀렉트스타 연봉",
+          "searchVolume": 20,
+          "documentCount": 207,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "셀렉트스타 채용",
+          "searchVolume": 20,
+          "documentCount": 581,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "인사하는 엘레나 리바키나",
+      "issue": "인사하는 엘레나 리바키나",
+      "topic": "인사하는 엘레나 리바키나",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": false,
+      "origin": "head",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 44,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 44",
+        "선점 후보 — 경쟁 문서 44건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "여자테니스 세계 1위 엘레나 리바키나가 한국을 찾아 팬들에게 인사했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "인사하는 엘레나 리바키나 세계랭킹 1위 국적 시비옹테크 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "인사하는 엘레나 리바키나 세계랭킹 1위인데 국적은 많이들 헷갈리더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "glm-5.4 benchmark",
+      "issue": "GLM-5.4",
+      "topic": "GLM-5.4",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 43,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 43",
+        "선점 후보 — 경쟁 문서 43건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "즈푸가 7,500억 파라미터의 GLM-5.4로 2조~3조급 성능을 주장했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "glm-5.4 benchmark 7,500억 파라미터 성능 수치",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "glm-5.4 benchmark 표에서 점수만 보고 고르면 생각보다 헷갈려요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "GLM-5.4 주간 한도",
+      "issue": "GLM-5.4",
+      "topic": "GLM-5.4",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 49,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 49",
+        "선점 후보 — 경쟁 문서 49건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "즈푸가 7,500억 파라미터의 GLM-5.4로 2조~3조급 성능을 주장했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "GLM-5.4 주간 한도 50% 확대, GLM-5.3과 비교한 차이",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "GLM-5.4 주간 한도 50% 늘었다는데 GLM-5.3 쓰던 분들 여기서 많이 헷갈려",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "셀렉트스타 가드레일",
+      "issue": "셀렉트스타",
+      "topic": "셀렉트스타",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 50,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 50",
+        "선점 후보 — 경쟁 문서 50건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "셀렉트스타의 AI 가드레일 연구 논문이 ICLR 2027 메인 트랙에 채택됐다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "셀렉트스타 가드레일 ICLR 2027 논문 채택, 정확도 3배 의미",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "셀렉트스타 가드레일 논문에서 AI가 멀쩡한 업무까지 막는 이유가 의외였어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "셀렉트스타",
+          "searchVolume": 1330,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "셀렉트스타",
+          "searchVolume": 1330,
+          "documentCount": 21263,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 2,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "glm-5.4 open weight",
+      "issue": "GLM-5.4",
+      "topic": "GLM-5.4",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 54,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 54",
+        "선점 후보 — 경쟁 문서 54건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "즈푸가 7,500억 파라미터의 GLM-5.4로 2조~3조급 성능을 주장했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "glm-5.4 open weight 5.3 대비 주간 한도 50% 확대",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "glm-5.4 open weight 받기 전에 이걸 안 보면 다시 지우게 되더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "glm-5.4 artificial analysis",
+      "issue": "GLM-5.4",
+      "topic": "GLM-5.4",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 59,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 59",
+        "선점 후보 — 경쟁 문서 59건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "즈푸가 7,500억 파라미터의 GLM-5.4로 2조~3조급 성능을 주장했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "glm-5.4 artificial analysis 파라미터 7500억",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "glm-5.4 artificial analysis 성능 2조급인지 여기서 갈려요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "glm-5.4 huggingface",
+      "issue": "GLM-5.4",
+      "topic": "GLM-5.4",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 70,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 70",
+        "선점 후보 — 경쟁 문서 70건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "즈푸가 7,500억 파라미터의 GLM-5.4로 2조~3조급 성능을 주장했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "glm-5.4 huggingface 5.3 대비 주간 한도 50% 확대",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "glm-5.4 huggingface 받기 전에 용량부터 보고 디스크를 다시 봤네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "셀렉트스타 한양대",
+      "issue": "셀렉트스타",
+      "topic": "셀렉트스타",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 74,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 74",
+        "선점 후보 — 경쟁 문서 74건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "셀렉트스타의 AI 가드레일 연구 논문이 ICLR 2027 메인 트랙에 채택됐다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "셀렉트스타 한양대 AI 가드레일 ICLR 2027 채택, 정확도 3배",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "셀렉트스타 한양대 논문 읽다 보니 채용 공고까지 다시 열어보게 되네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "셀렉트스타 채용",
+          "searchVolume": 20,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "셀렉트스타 채용",
+          "searchVolume": 20,
+          "documentCount": 581,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "셀렉트스타 경비율",
+      "issue": "셀렉트스타",
+      "topic": "셀렉트스타",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 108,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 108",
+        "선점 후보 — 경쟁 문서 108건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "셀렉트스타의 AI 가드레일 연구 논문이 ICLR 2027 메인 트랙에 채택됐다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "셀렉트스타 경비율 조회 전 단순경비율·기준경비율 2가지 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "셀렉트스타 경비율 찾을 때 단순경비율인지 기준경비율인지 여기서 많이들 갈려요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "GLM-5.4 요금제",
+      "issue": "GLM-5.4",
+      "topic": "GLM-5.4",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 105,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 105",
+        "선점 후보 — 경쟁 문서 105건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "즈푸가 7,500억 파라미터의 GLM-5.4로 2조~3조급 성능을 주장했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "거래",
+      "adsenseFit": false,
+      "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
+      "titles": {
+        "seo": {
+          "text": "GLM-5.4 요금제 주간 한도 50% 확대, GLM-5.3과 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "GLM-5.4 요금제 주간 한도 50% 늘었다는데 가격만 보면 많이들 놓치는 게 있네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "김규하 합참의장 현장",
+      "issue": "김규하 합참의장 현장",
+      "topic": "김규하 합참의장 현장",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": false,
+      "origin": "head",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 160,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 160",
+        "선점 후보 — 경쟁 문서 160건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "김규하 합참의장이 취임 후 첫 현장점검에서 적 도발 시 철저한 응징을 강조했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "김규하 합참의장 현장점검, 취임 후 첫 부대 방문 발언과 대비태세 주문",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "김규하 합참의장 현장 점검 응징 발언만 보고 넘기면 의외로 놓치는 말이 있더라고요",
+          "frame": "ai",
+          "basis": "메인+후킹 (실측 근거·확장어 미포함)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "김규하 합참의장",
+          "searchVolume": 4740,
+          "frame": "generic"
+        },
+        {
+          "keyword": "김규하 대장 프로필",
+          "searchVolume": 370,
+          "frame": "generic"
+        },
+        {
+          "keyword": "김규하 합참의장 프로필",
+          "searchVolume": 110,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "김규하 합참의장",
+          "searchVolume": 4740,
+          "documentCount": 703,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "김규하 대장 프로필",
+          "searchVolume": 370,
+          "documentCount": 186,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "김규하 합참의장 프로필",
+          "searchVolume": 110,
+          "documentCount": 177,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "김규하 합참의장 고향",
+          "searchVolume": 60,
+          "documentCount": 77,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "김규하 합참의장 취임",
+          "searchVolume": 10,
+          "documentCount": 228,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "옌스 카스트로프 최고속도",
+      "issue": "옌스 카스트로프",
+      "topic": "옌스 카스트로프",
+      "lane": "realtime",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 189,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": true,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 189",
+        "선점 후보 — 경쟁 문서 189건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        },
+        {
+          "code": "fresh",
+          "text": "이슈 자체가 지금 뜨는 중(HOT)"
+        }
+      ],
+      "whySearch": {
+        "text": "황희찬이 옌스 카스트로프와의 코리안 더비에서 2경기 연속골로 샬케 승리를 이끌었다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "옌스 카스트로프 최고속도와 포지션, 황희찬과 코리안더비 맞대결",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "옌스 카스트로프 최고속도 찾다가 국적 얘기까지 읽느라 탭을 못 닫았어요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "옌스 카스트로프 국적",
+          "searchVolume": 20,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "옌스 카스트로프 국적",
+          "searchVolume": 20,
+          "documentCount": 1038,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "glm-5.4-flash",
+      "issue": "GLM-5.4",
+      "topic": "GLM-5.4",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 166,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 166",
+        "선점 후보 — 경쟁 문서 166건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "즈푸가 7,500억 파라미터의 GLM-5.4로 2조~3조급 성능을 주장했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "glm-5.4-flash 찾는다면 GLM 5.4 한도 50% 확대부터",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "glm-5.4-flash 찾다 보면 glm 5.4 한도 50%에서 헷갈려요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "GLM-5.4 파라미터",
+      "issue": "GLM-5.4",
+      "topic": "GLM-5.4",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 161,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 161",
+        "선점 후보 — 경쟁 문서 161건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "즈푸가 7,500억 파라미터의 GLM-5.4로 2조~3조급 성능을 주장했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "GLM-5.4 파라미터 7,500억, 2조~3조급 성능 주장과 GLM-5.3 차이",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "GLM-5.4 파라미터 숫자만 보고 성능 짐작하면 의외로 엇나가기 쉽더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "GLM-5.4 GLM-5.3 차이",
+      "issue": "GLM-5.4",
+      "topic": "GLM-5.4",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 155,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 155",
+        "선점 후보 — 경쟁 문서 155건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "즈푸가 7,500억 파라미터의 GLM-5.4로 2조~3조급 성능을 주장했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "구매 검토",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "GLM-5.4 GLM-5.3 차이 주간 한도 50% 확대·성능 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "GLM-5.4 GLM-5.3 차이 주간 한도 50%만 보고 고르면 의외로 헷갈려요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 1,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "셀렉트스타 아르바이트",
+      "issue": "셀렉트스타",
+      "topic": "셀렉트스타",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 169,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 169",
+        "선점 후보 — 경쟁 문서 169건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "셀렉트스타의 AI 가드레일 연구 논문이 ICLR 2027 메인 트랙에 채택됐다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "셀렉트스타 아르바이트 지원 전 체크, ICLR 2027 채택 AI 기업",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "셀렉트스타 아르바이트 찾는데 AI 정확도 3배 뉴스만 나오면 채용부터 보세요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "셀렉트스타 알바",
+          "searchVolume": 60,
+          "frame": "generic"
+        },
+        {
+          "keyword": "셀렉트스타 채용",
+          "searchVolume": 20,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "셀렉트스타 알바",
+          "searchVolume": 60,
+          "documentCount": 491,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "셀렉트스타 채용",
+          "searchVolume": 20,
+          "documentCount": 581,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 9,
+      "kinTop": [
+        {
+          "title": "셀렉트스타 알바",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40611&docId=477274158&answerNo=2",
+          "views": 367,
+          "answers": 2
+        },
+        {
+          "title": "셀렉트스타 작문 알바",
+          "link": "https://kin.naver.com/qna/detail.naver?dirId=40611&docId=437250512&answerNo=0",
+          "views": 26,
+          "answers": 1
+        }
+      ],
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "GLM-5.4 성능 검증",
+      "issue": "GLM-5.4",
+      "topic": "GLM-5.4",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "next-wave",
+      "originReason": "2조~3조급 주장의 사실 여부 궁금",
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 221,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 221",
+        "선점 후보 — 경쟁 문서 221건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "next-wave",
+          "text": "다음 물결 — 2조~3조급 주장의 사실 여부 궁금"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "즈푸가 7,500억 파라미터의 GLM-5.4로 2조~3조급 성능을 주장했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "GLM-5.4 성능 검증 7,500억 파라미터와 2조~3조급 주장 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "GLM-5.4 성능 검증 표만 믿고 넘어가려다 이 항목에서 의외로 멈추게 되네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "셀렉트스타 블라인드",
+      "issue": "셀렉트스타",
+      "topic": "셀렉트스타",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 228,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 228",
+        "선점 후보 — 경쟁 문서 228건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "셀렉트스타의 AI 가드레일 연구 논문이 ICLR 2027 메인 트랙에 채택됐다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "셀렉트스타 블라인드 검색 전 확인할 채용·연봉과 ICLR 2027 논문",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "셀렉트스타 블라인드만 보고 채용 넣으면 ICLR 2027 논문은 놓치기 쉬워요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "셀렉트스타 상장",
+          "searchVolume": 70,
+          "frame": "generic"
+        },
+        {
+          "keyword": "셀렉트스타 채용",
+          "searchVolume": 20,
+          "frame": "generic"
+        },
+        {
+          "keyword": "셀렉트스타 연봉",
+          "searchVolume": 20,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "셀렉트스타 상장",
+          "searchVolume": 70,
+          "documentCount": 1010,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "셀렉트스타 채용",
+          "searchVolume": 20,
+          "documentCount": 581,
+          "source": "ai-verified"
+        },
+        {
+          "keyword": "셀렉트스타 연봉",
+          "searchVolume": 20,
+          "documentCount": 207,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "GLM-5.4 사용법",
+      "issue": "GLM-5.4",
+      "topic": "GLM-5.4",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 262,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": false,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "unknown",
+      "isHot": false,
+      "frontalDocCount": 4,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 262",
+        "선점 후보 — 경쟁 문서 262건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 4건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "즈푸가 7,500억 파라미터의 GLM-5.4로 2조~3조급 성능을 주장했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "GLM-5.4 사용법 GLM-5.3 대비 주간 한도 50% 확대 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "GLM-5.4 사용법 찾다가 주간 한도 50% 늘어난 건 많이들 놓치더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": null,
+      "keywordPool": null,
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-24T09:10:22.224Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
     {
       "keyword": "질병청 나라배움터",
       "issue": "질병청",
@@ -114,7 +1823,8 @@
       "monetize": null,
       "measuredAt": "2026-12-24T02:30:28.134Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "키빗업 루키아 사과문",
@@ -204,7 +1914,8 @@
       "monetize": null,
       "measuredAt": "2026-12-24T02:30:28.134Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메가존 대졸 초봉",
@@ -283,7 +1994,8 @@
       "monetize": null,
       "measuredAt": "2026-12-24T02:30:28.134Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "허철훈 3차 소환",
@@ -373,7 +2085,8 @@
       "monetize": null,
       "measuredAt": "2026-12-24T02:30:28.134Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "메가존 클로드 리셀러",
@@ -435,7 +2148,8 @@
       "monetize": null,
       "measuredAt": "2026-12-24T02:30:28.134Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "질병청 공무직",
@@ -503,7 +2217,8 @@
       "monetize": null,
       "measuredAt": "2026-12-24T02:30:28.134Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "질병청 AX 전략",
@@ -571,7 +2286,8 @@
       "monetize": null,
       "measuredAt": "2026-12-24T02:30:28.134Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "심형탁 시험관",
@@ -5434,1480 +7150,35 @@
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified",
       "carried": true
-    },
-    {
-      "keyword": "메디인테크 연봉",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 13,
-      "documentCountMeasured": true,
-      "searchVolume": 20,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "검색량 20",
-        "문서수 13",
-        "선점 후보 — 경쟁 문서 13건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 연봉 시리즈C 438억 투자 유치 후 지원 전 확인할 것",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 연봉 보러 갔다가 채용 공고부터 다시 열어보게 되는 이유가 있네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 기업정보",
-          "searchVolume": 10,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "메디인테크 기업정보",
-          "searchVolume": 10,
-          "documentCount": 452,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-22T03:04:20.479Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "메디인테크 매출",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 114,
-      "documentCountMeasured": true,
-      "searchVolume": 10,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "검색량 10",
-        "문서수 114",
-        "선점 후보 — 경쟁 문서 114건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 매출 전에 볼 시리즈C 438억 투자와 로봇 내시경 사업",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 매출 보다가 채용 공고까지 열어보니 438억 쓰는 데가 생각보다 뚜렷하네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 연봉",
-          "searchVolume": 20,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "메디인테크 연봉",
-          "searchVolume": 20,
-          "documentCount": 13,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-22T03:04:20.479Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "메디인테크 438억",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 9,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 1,
-      "reasons": [
-        "문서수 9",
-        "선점 후보 — 경쟁 문서 9건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 1건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 438억 시리즈C 투자 유치, AI 로봇 내시경과 수술로봇 계획",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 438억 투자 소식에 주가부터 검색했는데 생각보다 찾기 어렵네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-22T03:04:20.479Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "메디인테크 투자사",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 39,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 39",
-        "선점 후보 — 경쟁 문서 39건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 투자사 시리즈C 438억 유치, 산업은행 참여와 수술로봇 계획",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 투자사 명단 보다가 주가부터 검색한 분들 여기서 다들 멈칫하더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-22T03:04:20.479Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "메디인테크 채용",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 60,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 60",
-        "선점 후보 — 경쟁 문서 60건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 채용 전 볼 시리즈C 438억 투자와 수술로봇 개발 현황",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 채용 공고 보다가 연봉 칸에서 생각보다 오래 멈춰 있게 되네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크",
-          "searchVolume": 1340,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 연봉",
-          "searchVolume": 20,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크",
-          "searchVolume": 1340,
-          "documentCount": 694,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "메디인테크 연봉",
-          "searchVolume": 20,
-          "documentCount": 13,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-22T03:04:20.479Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "메디인테크 이치원",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 71,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 71",
-        "선점 후보 — 경쟁 문서 71건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 이치원 시리즈C 438억 투자, 로봇 내시경에서 수술로봇까지",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 이치원 주가부터 검색했다면 의외로 여기서 다들 멈칫하더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-22T03:04:20.479Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "GPT-6.2 사이버 미토스",
-      "issue": "GPT-6.2 사이버",
-      "topic": "GPT-6.2 사이버",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 107,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": false,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 107",
-        "선점 후보 — 경쟁 문서 107건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "오픈AI가 모의해킹 성공률이 미토스의 2배라는 ‘GPT-6.2 사이버’를 공개해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "GPT-6.2 사이버 미토스 비교, 모의해킹 성공률 2배 차이",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "GPT-6.2 사이버 미토스 성능 2배라는데 많이들 여기서 착각하더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-22T03:04:20.479Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "메디인테크 상장",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "next-wave",
-      "originReason": "시리즈C 이후 상장 추진 여부 관심",
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 117,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 117",
-        "선점 후보 — 경쟁 문서 117건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "next-wave",
-          "text": "다음 물결 — 시리즈C 이후 상장 추진 여부 관심"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 상장 전 확인할 시리즈C 438억 투자와 로봇 내시경 사업",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 상장 전인데 주가부터 찾게 된다면 시리즈C 438억 쓰임새가 먼저더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-22T03:04:20.479Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "메디인테크 기업가치",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "next-wave",
-      "originReason": "438억 투자에서 인정받은 몸값 궁금",
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 143,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 143",
-        "선점 후보 — 경쟁 문서 143건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "next-wave",
-          "text": "다음 물결 — 438억 투자에서 인정받은 몸값 궁금"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 기업가치 시리즈C 438억 투자 유치와 수술로봇 개발 계획",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 기업가치 보다가 주가부터 검색하면 의외로 헷갈리는 게 있더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크",
-          "searchVolume": 1340,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크",
-          "searchVolume": 1340,
-          "documentCount": 694,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-22T03:04:20.479Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "메디인테크 수술로봇",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 128,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 128",
-        "선점 후보 — 경쟁 문서 128건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 수술로봇 시리즈C 438억 투자 유치, 로봇 내시경 다음 단계는",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 수술로봇 소식에 주가부터 검색했다면 종목창 닫기 전에 볼 게 있어요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크",
-          "searchVolume": 1340,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크",
-          "searchVolume": 1340,
-          "documentCount": 694,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-22T03:04:20.479Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "메디인테크 산업은행",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 144,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 144",
-        "선점 후보 — 경쟁 문서 144건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 산업은행 투자, 시리즈C 438억원과 수술로봇 개발 계획",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 산업은행 투자 소식에 주가부터 검색하면 생각보다 헷갈리겠더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크",
-          "searchVolume": 1340,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크",
-          "searchVolume": 1340,
-          "documentCount": 694,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-22T03:04:20.479Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "메디인테크 로봇 내시경",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 172,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 4,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 172",
-        "선점 후보 — 경쟁 문서 172건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 4건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 로봇 내시경 시리즈C 438억 투자 유치, 수술로봇 개발 계획",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 로봇 내시경 주가 검색하기 전에 상장 여부부터 봐야겠더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크",
-          "searchVolume": 1340,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크",
-          "searchVolume": 1340,
-          "documentCount": 694,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-22T03:04:20.479Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "메디인테크 기업규모",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 219,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 219",
-        "선점 후보 — 경쟁 문서 219건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 기업규모, 시리즈C 438억 투자 유치와 수술로봇 개발 현황",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 기업규모 보다가 채용 공고까지 열어보니 438억 투자금 갈 곳이 보이네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 연봉",
-          "searchVolume": 20,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "메디인테크 연봉",
-          "searchVolume": 20,
-          "documentCount": 13,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-22T03:04:20.479Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "메디인테크 투자유치",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 195,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 2,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 195",
-        "선점 후보 — 경쟁 문서 195건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 2건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 투자유치 시리즈C 438억원, 로봇 내시경 다음은 수술로봇",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 투자유치 소식에 주가부터 검색했다면 이것부터 보셔야겠더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크",
-          "searchVolume": 1340,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크",
-          "searchVolume": 1340,
-          "documentCount": 694,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-22T03:04:20.479Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "메디인테크 내시경",
-      "issue": "메디인테크",
-      "topic": "메디인테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 282,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 6,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 282",
-        "선점 후보 — 경쟁 문서 282건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 6건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "메디인테크 내시경 시리즈C 438억 투자, 수술로봇까지 넓힌 이유",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "메디인테크 내시경 찾다가 주가부터 검색했는데 438억 얘기에서 손이 멈췄네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "frame": "generic"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": 60,
-          "documentCount": 54,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-22T03:04:20.479Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
     }
   ],
   "rejectedCount": 0,
   "issues": [
     {
-      "issue": "노태악 첫 소환",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "선관위 특검이 '외유성 출장' 의혹으로 노태악 전 선관위원장을 첫 피의자 소환했다.",
-      "headlines": [
-        {
-          "title": "선관위 특검, 노태악 첫 피의자 소환...'외유성 출장' 조사",
-          "press": "ytn.co.kr",
-          "publishedAt": "2026-12-24T01:51:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/052/0002451312?sid=102"
-        },
-        {
-          "title": "선관위 특검, 노태악 첫 소환·허철훈 3차 소환…'윗선 수사' 속도(종합...",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-24T01:06:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009363293?sid=102"
-        },
-        {
-          "title": "선관위 특검 , '외유성 출장 의혹' 노태악 첫 소환…묵묵부답 출석",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-24T00:32:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005459805?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "노태악",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "한준호 장관",
+      "issue": "김명수 1심 무죄",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": false,
-      "why": "한준호 행안부장관이 본인 관련 고발 사건의 직무를 회피하되 인사권은 유지하기로 했다.",
+      "why": "계엄 가담 혐의를 받은 김명수 전 합참의장이 1심에서 무죄를 선고받았다.",
       "headlines": [
         {
-          "title": "한준호 장관, ‘고발 사건’ 직무 회피…인사권은 제외",
-          "press": "news.kbs.co.kr",
-          "publishedAt": "2026-12-23T12:34:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/056/0012319244?sid=102"
-        },
-        {
-          "title": "'본인 사건' 회피 신청한 한준호‥\"경찰 인사권은?\"",
-          "press": "imnews.imbc.com",
-          "publishedAt": "2026-12-23T11:13:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/214/0001544081?sid=102"
-        },
-        {
-          "title": "한준호 행안부장관, 본인 관련 고발 사건 직무회피",
-          "press": "ytn.co.kr",
-          "publishedAt": "2026-12-23T07:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/052/0002450982?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "한준호 장관 임명",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "한준호",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "조희대 재판관 기피",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "조희대 측이 헌법재판관 기피신청을 보류하고 직무정지 가처분은 추후 결정하기로 했다.",
-      "headlines": [
-        {
-          "title": "조희대측, 재판관 기피신청 보류…직무정지 가처분은 추후 결론",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-24T01:26:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016518605?sid=102"
-        },
-        {
-          "title": "[속보]조희대 측, 헌법재판관 기피신청 보류",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-24T01:14:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006430500?sid=102"
-        },
-        {
-          "title": "조희대 측, 재판관 기피 신청 보류…“효력정지 가처분 추후 결정”",
-          "press": "news.kbs.co.kr",
-          "publishedAt": "2026-12-24T01:30:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/056/0012319621?sid=102"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "트럼프 동맹국 압박",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "트럼프가 군사보호 대가로 미국산 구매를 요구하고 반도체 수출통제법에 거부권을 시사했다.",
-      "headlines": [
-        {
-          "title": "트럼프, 中엔 또 무역 휴전 연장… 한국엔 돈 받고도 미군 철수 엄포",
-          "press": "chosun.com",
-          "publishedAt": "2026-12-23T22:57:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/023/0004017312?sid=104"
-        },
-        {
-          "title": "트럼프 “美 군사보호, 대가는 미국산 구매” 거세지는 동맹국 압박",
-          "press": "biz.heraldcorp.com",
-          "publishedAt": "2026-12-24T02:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/016/0002741349?sid=104"
-        },
-        {
-          "title": "트럼프, 반도체 규제법 거부권 시사…\"대규모 무역전쟁 초래할 것\"",
+          "title": "'계엄 가담 혐의' 김명수 전 합참의장 1심 무죄…\"계엄 예상 못해\"(종합...",
           "press": "news1.kr",
-          "publishedAt": "2026-12-23T21:41:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009362884?sid=101"
+          "publishedAt": "2026-12-24T07:44:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009364465?sid=102"
+        },
+        {
+          "title": "김명수 전 합참의장, 1심 무죄…\"국헌 문란 목적 인정 안 돼\"",
+          "press": "mbn.mk.co.kr",
+          "publishedAt": "2026-12-24T07:15:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/057/0001984116?sid=102"
+        },
+        {
+          "title": "[속보]‘내란 가담 혐의’ 김명수 전 합참의장, 1심 무죄 선고",
+          "press": "khan.co.kr",
+          "publishedAt": "2026-12-24T05:55:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/032/0003491076?sid=102"
         }
       ],
       "concentrated": [],
@@ -6915,161 +7186,304 @@
       "rowCount": 0
     },
     {
-      "issue": "키빗업 루키아 사과문",
-      "issueType": "entertainment",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "키빗업 루키아가 SNS로 폭로된 사생활 의혹에 자필 사과문을 공개했다.",
-      "headlines": [
-        {
-          "title": "키빗업 루키아, 자필 사과문 공개",
-          "press": "topstarnews.net",
-          "publishedAt": "2026-12-24T00:50:00.000Z",
-          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16308383"
-        },
-        {
-          "title": "가명으로 女에 집적…'김재중 그룹' 키빗업 루키아, SNS 폭로에 사과문...",
-          "press": "sportschosun.com",
-          "publishedAt": "2026-12-23T23:28:00.000Z",
-          "link": "https://m.entertain.naver.com/article/076/0004477783"
-        },
-        {
-          "title": "'김재중 그룹' 키빗업 루키아, 사생활 논란에 자필 사과문…\"팬들께 큰...",
-          "press": "xportsnews.com",
-          "publishedAt": "2026-12-24T00:53:00.000Z",
-          "link": "https://m.entertain.naver.com/article/311/0002092600"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "코스피 1% 상승",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "코스피가 미중 휴전 연장 속에 기관 매수세로 1% 상승 마감했다.",
-      "headlines": [
-        {
-          "title": "코스피, 장 초반 1% 가까이 상승…5270선",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-24T00:14:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005369308?sid=101"
-        },
-        {
-          "title": "코스피, 기관 매수세에 1% 상승 마감",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-23T06:45:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016517358?sid=101"
-        },
-        {
-          "title": "코스피·코스닥 동반 상승 출발…삼전닉스 1%대↑",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-24T00:14:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005459797?sid=101"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "우즈",
+      "issue": "코스피 상승 마감",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "stable",
       "isHot": true,
-      "why": "타이거 우즈가 PGA투어 통산 상금 출전권을 사용해 내년 출전 대회를 넓혔다.",
+      "why": "코스피가 이틀 연속 올라 0.4% 상승 마감하며 산타랠리 기대가 거론됐다.",
       "headlines": [
         {
-          "title": "우즈, PGA투어 통산 상금 출전권 사용…내년 출전 대회 넓혔다",
+          "title": "산타랠리 불씨? 코스피 이틀 연속 올랐지만 0.4% '찔끔' 상승(종합)",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-23T22:25:00.000Z",
-          "link": "https://m.sports.naver.com/golf/article/001/0016518196"
+          "publishedAt": "2026-12-24T07:14:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016519690?sid=101"
         },
         {
-          "title": "우즈, PGA 투어 통산 상금 출전권 사용…내년 출전 대회 늘렸다",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-23T23:27:00.000Z",
-          "link": "https://m.sports.naver.com/golf/article/003/0014404193"
-        },
-        {
-          "title": "타이거 우즈, 내년 PGA 투어 출전 확대…통산 상금 출전권 사용",
-          "press": "joongang.co.kr",
-          "publishedAt": "2026-12-24T00:45:00.000Z",
-          "link": "https://m.sports.naver.com/golf/article/025/0003574924"
+          "title": "코스피, 상승 마감",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-23T06:51:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016517382?sid=101"
         }
       ],
       "concentrated": [
         {
-          "keyword": "우즈 조승연",
+          "keyword": "코스피",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "한학자 항소심 징역",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "정교유착 혐의의 한학자 통일교 총재가 항소심에서 1심보다 늘어난 징역 2년 4개월을 선고받았다.",
+      "headlines": [
+        {
+          "title": "'정교유착' 한학자 항소심서 징역 2년 4개월…1심보다 형 늘어",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-24T07:13:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014405895?sid=102"
+        },
+        {
+          "title": "'정교유착 의혹' 한학자 항소심서 징역 2년 4개월...'쪼개기 후원' 유죄...",
+          "press": "fnnews.com",
+          "publishedAt": "2026-12-24T07:06:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/014/0005624428?sid=102"
+        },
+        {
+          "title": "한학자 통일교 총재, 항소심 징역 2년4개월…1심보다 늘어",
+          "press": "dailian.co.kr",
+          "publishedAt": "2026-12-24T07:57:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/119/0003170546?sid=102"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "세종 중학교 흉기",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "dead",
+      "isHot": false,
+      "why": "세종 중학교 흉기 살인 사건의 김건학이 보복살인 등 혐의로 구속기소됐다.",
+      "headlines": [
+        {
+          "title": "'세종 중학교 흉기 살인' 김건학 구속기소…보복살인 혐의",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-24T07:54:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016519811?sid=102"
+        },
+        {
+          "title": "‘세종 중학교 흉기 살인’ 김건학, 스토킹 피해자에 자기 속옷 보내",
+          "press": "donga.com",
+          "publishedAt": "2026-12-24T08:04:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/020/0003772377?sid=102"
+        },
+        {
+          "title": "세종 중학교 흉기 살인범 김건학 구속기소…계획범죄 확인",
+          "press": "nocutnews.co.kr",
+          "publishedAt": "2026-12-24T07:41:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/079/0004223839?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "세종",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "한강 AI 인명구조",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "풍덩 소리를 감지해 드론이 구명튜브를 투하하는 한강 AI 인명구조 시연회가 열렸다.",
+      "headlines": [
+        {
+          "title": "한강 인명구조 피지컬 AI '풍덩' 시연회",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-24T05:52:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014405550?sid=102"
+        },
+        {
+          "title": "[르포] 한강서 '풍덩' 소리 듣고 드론 띄운 AI…수분만에 인명구조",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-24T07:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016519636?sid=105"
+        },
+        {
+          "title": "AI가 “풍덩” 소리 감지하니 드론이 구명튜브 투하…한강 인명구조가 ...",
+          "press": "khan.co.kr",
+          "publishedAt": "2026-12-24T08:41:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/032/0003491124?sid=102"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "인사하는 엘레나 리바키나",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "여자테니스 세계 1위 엘레나 리바키나가 한국을 찾아 팬들에게 인사했다.",
+      "headlines": [
+        {
+          "title": "인사하는 엘레나 리바키나",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-24T07:23:00.000Z",
+          "link": "https://m.sports.naver.com/general/article/001/0016519718"
+        },
+        {
+          "title": "손 인사하는 엘레나 리바키나",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-24T07:18:00.000Z",
+          "link": "https://m.sports.naver.com/general/article/421/0009364365"
+        },
+        {
+          "title": "[사진]한국 팬들과의 만남 앞둔 랭킹 1위 엘레나 리바키나",
+          "press": "osen.co.kr",
+          "publishedAt": "2026-12-24T07:23:00.000Z",
+          "link": "https://m.sports.naver.com/general/article/109/0005657174"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "엘레나",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "우즈 drowning",
+          "keyword": "엘레나 리바키나",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "옌스 카스트로프",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "황희찬이 옌스 카스트로프와의 코리안 더비에서 2경기 연속골로 샬케 승리를 이끌었다.",
+      "headlines": [
+        {
+          "title": "황희찬, 옌스 앞에서 2경기 연속골…샬케 2연승 견인",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-21T00:23:00.000Z",
+          "link": "https://m.sports.naver.com/wfootball/article/421/0009355765"
+        },
+        {
+          "title": "日 이타쿠라 속인 황희찬의 '완벽 페인트' 모션→2경기 연속골 쾅! MOM까...",
+          "press": "starnewskorea.com",
+          "publishedAt": "2026-12-20T23:42:00.000Z",
+          "link": "https://m.sports.naver.com/wfootball/article/108/0003496710"
+        },
+        {
+          "title": "황희찬, 옌스와의 코리안더비서 웃었다…2경기 연속골",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-20T22:57:00.000Z",
+          "link": "https://m.sports.naver.com/wfootball/article/003/0014395401"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "옌스 카스트로프 최고속도",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "우즈 나무위키",
+          "keyword": "옌스카스트로프 국가",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "우즈 노래",
+          "keyword": "옌스 카스트로프 통계",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "신민아",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "신민아가 연말을 맞아 2억 6천만 원을 기부하며 17년째 나눔을 이어갔다.",
+      "headlines": [
+        {
+          "title": "'17년 기부' 신민아, 올 연말도 한림화상재단 등에 2억 6천만 원 쾌척",
+          "press": "nocutnews.co.kr",
+          "publishedAt": "2026-12-24T08:20:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/079/0004223859?sid=103"
+        },
+        {
+          "title": "‘기부 천사’ 신민아, 아산병원 등에 또 2억6000만원…남편도 선물 전...",
+          "press": "donga.com",
+          "publishedAt": "2026-12-24T07:29:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/020/0003772359?sid=102"
+        },
+        {
+          "title": "아내는 기부, 남편은 산타…신민아·김우빈, 나란히 '따뜻한 소식'",
+          "press": "wowtv.co.kr",
+          "publishedAt": "2026-12-24T07:57:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/215/0001277429?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "신민아 김우빈",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "우즈 드라우닝",
+          "keyword": "신민아 나무위키",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "우즈 나이",
+          "keyword": "고은아 신민아",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "우즈 앨범",
+          "keyword": "신민아 결혼식",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "우즈 논란",
+          "keyword": "신민아 드라마",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "신민아 주지훈",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "신민아 고은아",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "김우빈 신민아",
           "searchVolume": null,
           "origin": "autocomplete"
         }
       ],
       "nextWave": [
         {
-          "keyword": "우즈 복귀전",
-          "reason": "내년 첫 출전 대회가 어디일지",
+          "keyword": "신민아 차기작",
+          "reason": "선행 소식 이후 작품 활동 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
-          "keyword": "우즈 내년 일정",
-          "reason": "늘어난 출전 대회의 구체적 목록",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "우즈 마스터스 출전",
-          "reason": "메이저 대회 출전 여부에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "우즈 몸상태",
-          "reason": "출전 확대를 감당할 컨디션 확인",
+          "keyword": "한림화상재단",
+          "reason": "기부처가 어떤 곳인지 확인 수요",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
@@ -7078,30 +7492,30 @@
       "rowCount": 0
     },
     {
-      "issue": "SK하이닉스 13조 AI반도체",
+      "issue": "김규하 합참의장 현장",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "unknown",
       "isHot": true,
-      "why": "SK하이닉스가 내년 AI·반도체 펀드에 13조원을 투자하기로 했다.",
+      "why": "김규하 합참의장이 취임 후 첫 현장점검에서 적 도발 시 철저한 응징을 강조했다.",
       "headlines": [
         {
-          "title": "AI 판 키우는 SK하이닉스…내년 AI·반도체 펀드에 13조 투자",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-24T01:02:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005459834?sid=101"
+          "title": "취임 후 첫 '현장점검' 김규하 합참의장 \"적 도발시 철저히 응징\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-24T07:34:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016519757?sid=100"
         },
         {
-          "title": "[속보] SK하이닉스, AI·반도체 펀드에 13조원 투자",
-          "press": "biz.heraldcorp.com",
-          "publishedAt": "2026-12-23T22:43:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/016/0002741208?sid=105"
+          "title": "합참의장, 취임 후 첫 부대 현장점검…'확고한 대비태세·단호한 대응' ...",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-24T08:03:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014406062?sid=100"
         },
         {
-          "title": "SK하이닉스, AI·반도체 펀드에 13조 베팅…내 배당금 줄어들까?",
-          "press": "joseilbo.com",
-          "publishedAt": "2026-12-24T01:06:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/123/0002396874?sid=101"
+          "title": "김규하 합참의장, 취임 첫 현장점검…\"도발하면 철저히 응징\"",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-24T07:37:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009364440?sid=100"
         }
       ],
       "concentrated": [],
@@ -7109,70 +7523,198 @@
       "rowCount": 0
     },
     {
-      "issue": "디즈니",
+      "issue": "성탄절 한파 대설",
       "issueType": "fresh",
       "lane": "realtime",
-      "issueStatus": "stable",
+      "issueStatus": "unknown",
       "isHot": true,
-      "why": "'재혼 황후'가 디즈니+ 역대 로컬 오리지널 최다 시청작에 올랐다.",
+      "why": "성탄절 연휴 서해안 대설과 함께 토요일 아침 영하 16도 한파가 예보됐다.",
       "headlines": [
         {
-          "title": "'재혼 황후', 디즈니+ 로컬 오리지널 역대 최다 시청",
-          "press": "bntnews.co.kr",
-          "publishedAt": "2026-12-24T00:26:00.000Z",
-          "link": "https://www.bntnews.co.kr/article/view/bnt202612240135"
+          "title": "크리스마스 서해안 '대설'…오후부터 한파, 토요일 아침 -16도",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-24T08:29:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016519860?sid=102"
         },
         {
-          "title": "'재혼 황후', 디즈니+ 새 역사 썼다..역대 로컬 오리지널 최다 시청작",
-          "press": "starnewskorea.com",
-          "publishedAt": "2026-12-24T00:14:00.000Z",
-          "link": "https://m.entertain.naver.com/article/108/0003497489"
+          "title": "성탄절 연휴 영하 13도 강추위…서울시, 한파·대설 긴급 점검",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-24T06:12:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014405651?sid=102"
         },
         {
-          "title": "'재혼 황후', 역대 로컬 오리지널 최다 시청작…디즈니 \"K-콘텐츠 투자 ...",
-          "press": "ent.sbs.co.kr",
-          "publishedAt": "2026-12-24T02:11:00.000Z",
-          "link": "https://m.entertain.naver.com/article/416/0000328918"
+          "title": "서해안 대설에 한파까지…성탄절 연휴 ‘꽁꽁’",
+          "press": "news.kbs.co.kr",
+          "publishedAt": "2026-12-24T08:06:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/056/0012319829?sid=102"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "편집 가능",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "무신사가 강남·명동 편집숍을 접고 신발·뷰티 등 전문 매장 중심으로 재편한다.",
+      "headlines": [
+        {
+          "title": "무신사, 강남·명동 편집숍 접는다…신발·뷰티로 중심 재편",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-24T05:04:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014405352?sid=101"
+        },
+        {
+          "title": "무신사, 강남·명동 편집숍 문 닫는다…카테고리 전문 매장 확대",
+          "press": "ajunews.com",
+          "publishedAt": "2026-12-24T05:12:00.000Z",
+          "link": "https://www.ajunews.com/view/20261224141000173"
+        },
+        {
+          "title": "강남·명동 편집숍 접는 무신사… 핵심 상권·전문 매장에 집중",
+          "press": "newsmap.co.kr",
+          "publishedAt": "2026-12-24T04:28:00.000Z",
+          "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=7354"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "엔비디아",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "스페이스X가 내년 엔비디아 칩을 334조원어치 구매할 것이란 보도가 나왔다.",
+      "headlines": [
+        {
+          "title": "알리바바서 엔비디아 최신칩 사용확증 찾은 청년…\"우연히 발견\"",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-23T22:51:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016518210?sid=104"
+        },
+        {
+          "title": "NYT “스페이스X, 내년 엔비디아 칩 334조원치 구매”",
+          "press": "etnews.com",
+          "publishedAt": "2026-12-23T23:34:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/030/0003500401?sid=105"
+        },
+        {
+          "title": "'엔비디아 VIP' 스페이스X에 파격 혜택...\"내년엔 칩 335조원 산다\"",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-23T22:22:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005459768?sid=104"
         }
       ],
       "concentrated": [
         {
-          "keyword": "디즈니 플러스",
-          "searchVolume": 387200,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "디즈니 영화",
+          "keyword": "엔비디아 주가",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "디즈니 플러스 추천",
-          "searchVolume": 20840,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "디즈니 드라마",
+          "keyword": "엔비디아 젠슨황",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "디즈니 캐릭터",
+          "keyword": "엔비디아 주식",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "디즈니 로키",
+          "keyword": "엔비디아 실적발표",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "디즈니 크루즈",
+          "keyword": "엔비디아 분기보고서",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "디즈니+ 공식 홈페이지",
+          "keyword": "엔비디아 전망",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "엔비디아 그래픽카드",
+          "searchVolume": 4020,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "엔비디아 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "엔비디아 목표주가",
+          "reason": "대형 구매 전망의 주가 반영 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "엔비디아 수출통제",
+          "reason": "알리바바 칩 사용 확인 이후 규제 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "엔비디아 HBM 수혜주",
+          "reason": "칩 대량 구매의 국내 수혜 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "엔비디아 다음 실적",
+          "reason": "구매 물량의 매출 반영 시점 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "GPT-6.3 아스트라",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "dead",
+      "isHot": false,
+      "why": "손만 보고 비밀번호를 맞히는지 아스트라 6.3을 실험한 보도가 나왔다.",
+      "headlines": [
+        {
+          "title": "[오그랲] 손만 보고 비밀번호 맞히는 AI? 아스트라 6.3 직접 실험해봄",
+          "press": "news.sbs.co.kr",
+          "publishedAt": "2026-12-24T08:35:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/055/0001412961?sid=101"
+        },
+        {
+          "title": "앤트로픽, 오퍼스5.6 공개…'페이블'·'아스트라' 앞서",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-22T05:58:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009359423?sid=105"
+        },
+        {
+          "title": "오픈AI, 차세대 AI '에이다' 공개…반도체 설계·GPU 최적화",
+          "press": "etnews.com",
+          "publishedAt": "2026-12-21T21:48:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/030/0003499376?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "GPT-6.3 아스트라 공개",
           "searchVolume": null,
           "origin": "autocomplete"
         }
@@ -7181,13 +7723,19 @@
       "rowCount": 0
     },
     {
-      "issue": "AI 경쟁",
+      "issue": "오픈AI",
       "issueType": "fresh",
       "lane": "tech",
-      "issueStatus": "unknown",
+      "issueStatus": "declining",
       "isHot": false,
-      "why": "미국 전문가가 한국의 '모두의 AI'에 주목하고 SK하이닉스는 대규모 투자에 나섰다.",
+      "why": "중국산 오픈 웨이트 AI를 악용한 해킹이 급증했다는 보도가 나왔다.",
       "headlines": [
+        {
+          "title": "오픈서베이, 'AI 합성소비자'로 신제품 아이디어 평가·검증",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-24T08:08:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005460114?sid=101"
+        },
         {
           "title": "美디지털경제 전문가 \"한국 '무료AI' 실험, 미국에 보내는 경고\"",
           "press": "yna.co.kr",
@@ -7195,107 +7743,55 @@
           "link": "https://n.news.naver.com/mnews/article/001/0016518229?sid=104"
         },
         {
-          "title": "\"AI로 돈 얼마나 벌었길래\"…SK하이닉스, 최대 13.4조 투자(종합)",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-24T00:03:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006430428?sid=101"
-        },
-        {
-          "title": "[하워드 막스 메모] \"일반인의 시선으로 바라본 AI, 투자 해야 하는가\"",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-24T01:43:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005369365?sid=101"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "구글",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "구글이 승인된 기업·기관만 쓰는 보안용 AI '제미나이 헬륨'을 공급한다.",
-      "headlines": [
-        {
-          "title": "젠틀몬스터, 삼성·구글 스마트안경 인기에 예약 매장 7→13곳 확대",
-          "press": "biz.chosun.com",
-          "publishedAt": "2026-12-24T01:37:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001213831?sid=101"
-        },
-        {
-          "title": "구글, 보안용 AI '제미나이 헬륨' 공급…승인 기업·기관만 쓴다",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-24T01:02:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014404536?sid=105"
-        },
-        {
-          "title": "구글, 내년 3월 일부 타원곡선 인증서 차단…한국전자인증, 자동화 사업...",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-23T07:39:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006430125?sid=105"
+          "title": "\"25분 만에 기밀 탈취\"...중국산 오픈 웨이트 AI 악용 해킹 급증",
+          "press": "ytn.co.kr",
+          "publishedAt": "2026-12-24T02:12:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/052/0002451322?sid=104"
         }
       ],
       "concentrated": [
         {
-          "keyword": "구글 제미나이",
+          "keyword": "오픈ai 상장",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "구글 주가",
+          "keyword": "오픈ai 주가",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "구글 번역기",
+          "keyword": "오픈ai 대표",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "구글 영국",
+          "keyword": "오픈ai 뜻",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "구글 클래스룸",
+          "keyword": "오픈ai 종류",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "구글 주식",
+          "keyword": "오픈ai 순위",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "구글 환불 신청",
+          "keyword": "오픈ai 주식",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "구글 원",
+          "keyword": "오픈ai ceo",
           "searchVolume": null,
           "origin": "autocomplete"
         }
       ],
-      "nextWave": [
-        {
-          "keyword": "구글 인증서 차단",
-          "reason": "내년 3월 차단에 대비한 조치 확인",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "구글 디지털세",
-          "reason": "유럽 세금 0.4% 공개 후 과세 논의",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
+      "nextWave": [],
       "rowCount": 0
     },
     {
@@ -7304,7 +7800,7 @@
       "lane": "tech",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "앤트로픽이 칩 수출통제법 거부권 기대 속에 11% 급등했다.",
+      "why": "뉴욕증시가 기술주 강세로 반등한 가운데 앤트로픽이 11% 급등했다.",
       "headlines": [
         {
           "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합)",
@@ -7313,16 +7809,16 @@
           "link": "https://n.news.naver.com/mnews/article/001/0016518197?sid=104"
         },
         {
-          "title": "‘AI 투톱’ 앤트로픽 남매, FT 올해의 인물 선정",
-          "press": "biz.chosun.com",
-          "publishedAt": "2026-12-23T13:48:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001213733?sid=104"
+          "title": "수십만 AI가 대화하는 앤트로픽…인간은 무슨 말인지도 모른다",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-23T23:58:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005369298?sid=104"
         },
         {
-          "title": "앤트로픽이 코인 구원투수 되나…비트코인, 4.9만달러 터치",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-23T06:06:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005459468?sid=101"
+          "title": "\"수학 질문했더니 성능 강등 당해\" 협조 거부하는 클로드…왜?",
+          "press": "view.asiae.co.kr",
+          "publishedAt": "2026-12-24T08:08:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/277/0005860905?sid=105"
         }
       ],
       "concentrated": [
@@ -7369,35 +7865,325 @@
       ],
       "nextWave": [
         {
+          "keyword": "칩 수출통제법 거부권",
+          "reason": "급등 배경인 트럼프 결정에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
           "keyword": "앤트로픽 목표주가",
-          "reason": "급등 후 추가 상승 여력에 관심",
+          "reason": "11% 급등 이후 추가 상승 여부 관심",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         },
         {
-          "keyword": "앤트로픽 실적발표일",
-          "reason": "주가의 다음 변수가 될 일정",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "앤트로픽 나스닥100 편입",
-          "reason": "지수 편입에 따른 수급 기대",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "앤트로픽 오픈AI 비교",
-          "reason": "'AI 투톱'의 경쟁 구도에 관심",
+          "keyword": "앤트로픽 실적 발표일",
+          "reason": "주가를 가를 다음 일정 확인",
           "searchVolume": null,
           "documentCount": null,
           "onBoard": false
         }
       ],
       "rowCount": 0
+    },
+    {
+      "issue": "AI시대",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "AI에 일자리를 뺏기면 재취업할 수 있을지가 청년들의 질문 1위로 꼽혔다.",
+      "headlines": [
+        {
+          "title": "AI 시대 청년들 질문 1위...\"일자리 뺏기면 재취업 될까요\"",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-24T03:55:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005459938?sid=101"
+        },
+        {
+          "title": "노동부 질문 받자 청년들 \"AI가 신입 일 대신하면 어디로\"",
+          "press": "nocutnews.co.kr",
+          "publishedAt": "2026-12-24T00:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/079/0004223581?sid=102"
+        },
+        {
+          "title": "[하워드 막스 메모] \"일반인의 시선으로 바라본 AI, 투자 해야 하는가\"",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-24T01:43:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005369365?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "ai시대 유망직종",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ai 시대 직업",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ai시대 없어질 직업",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ai시대 공무원",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ai시대 교육",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ai시대 공부",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ai시대 생존전략",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ai 시대 책",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "셀렉트스타",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "셀렉트스타의 AI 가드레일 연구 논문이 ICLR 2027 메인 트랙에 채택됐다.",
+      "headlines": [
+        {
+          "title": "셀렉트스타, AI 가드레일 연구 논문 'ICLR 2027' 채택",
+          "press": "epnc.co.kr",
+          "publishedAt": "2026-12-24T04:54:00.000Z",
+          "link": "https://www.epnc.co.kr/news/articleView.html?idxno=411753"
+        },
+        {
+          "title": "셀렉트스타, AI 가드레일 논문 'ICLR 2027' 메인 트랙 채택",
+          "press": "itdaily.kr",
+          "publishedAt": "2026-12-24T03:14:00.000Z",
+          "link": "https://www.itdaily.kr/news/articleView.html?idxno=243925"
+        },
+        {
+          "title": "\"AI 서비스 위험 사전 진단\"…'AI 가드레일' 연구 국제학회 채택",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-24T04:19:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005459953?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "셀렉트스타 상장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "셀렉트스타 채용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "셀렉트스타 연봉",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "셀렉트스타 알바",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "셀렉트스타 매출",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "셀렉트스타 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "셀렉트스타 전화번호",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "셀렉트스타 주식회사",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "셀렉트스타 투자 유치",
+          "reason": "기술 성과 이후 기업 성장성 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "GLM-5.4",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "즈푸가 7,500억 파라미터의 GLM-5.4로 2조~3조급 성능을 주장했다.",
+      "headlines": [
+        {
+          "title": "즈푸 GLM-5.4, 7,500억 파라미터로 2조~3조급 성능 주장…수치는 30B 모델...",
+          "press": "wikitree.co.kr",
+          "publishedAt": "2026-11-25T12:10:00.000Z",
+          "link": "https://www.wikitree.co.kr/articles/1177797"
+        },
+        {
+          "title": "카파시의 질문 \"검색하는 AI는 아무것도 쌓지 않는다\"",
+          "press": "ohmynews.com",
+          "publishedAt": "2026-11-25T05:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/047/0002537189?sid=101"
+        },
+        {
+          "title": "Z.ai 'GLM-5.5' 출시 지연…문샷 AI도 개발 주기 두배 전망",
+          "press": "aitimes.com",
+          "publishedAt": "2026-11-26T21:22:00.000Z",
+          "link": "https://www.aitimes.com/news/articleView.html?idxno=217838"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "glm-5.4 성능",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "glm-5.4 size",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "glm-5.4-flash",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "glm-5.4 benchmark",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "glm-5.4 huggingface",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "glm-5.4 open weight",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "glm-5.4 artificial analysis",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "GLM-5.4 성능 검증",
+          "reason": "2조~3조급 주장의 사실 여부 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "노태악 첫 소환",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "선관위 특검이 '외유성 출장' 의혹으로 노태악 전 선관위원장을 첫 피의자 소환했다.",
+      "headlines": [
+        {
+          "title": "선관위 특검, 노태악 첫 피의자 소환...'외유성 출장' 조사",
+          "press": "ytn.co.kr",
+          "publishedAt": "2026-12-24T01:51:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/052/0002451312?sid=102"
+        },
+        {
+          "title": "선관위 특검, 노태악 첫 소환·허철훈 3차 소환…'윗선 수사' 속도(종합...",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-24T01:06:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009363293?sid=102"
+        },
+        {
+          "title": "선관위 특검 , '외유성 출장 의혹' 노태악 첫 소환…묵묵부답 출석",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-24T00:32:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005459805?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "노태악",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0,
+      "carried": true
+    },
+    {
+      "issue": "키빗업 루키아 사과문",
+      "issueType": "entertainment",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "키빗업 루키아가 SNS로 폭로된 사생활 의혹에 자필 사과문을 공개했다.",
+      "headlines": [
+        {
+          "title": "키빗업 루키아, 자필 사과문 공개",
+          "press": "topstarnews.net",
+          "publishedAt": "2026-12-24T00:50:00.000Z",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16308383"
+        },
+        {
+          "title": "가명으로 女에 집적…'김재중 그룹' 키빗업 루키아, SNS 폭로에 사과문...",
+          "press": "sportschosun.com",
+          "publishedAt": "2026-12-23T23:28:00.000Z",
+          "link": "https://m.entertain.naver.com/article/076/0004477783"
+        },
+        {
+          "title": "'김재중 그룹' 키빗업 루키아, 사생활 논란에 자필 사과문…\"팬들께 큰...",
+          "press": "xportsnews.com",
+          "publishedAt": "2026-12-24T00:53:00.000Z",
+          "link": "https://m.entertain.naver.com/article/311/0002092600"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "질병청",
@@ -7469,79 +8255,8 @@
         }
       ],
       "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "피규어",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "피규어AI가 로봇 400대가 24시간 설거지를 연습하며 함께 학습하는 '더 루프'를 공개했다.",
-      "headlines": [
-        {
-          "title": "로봇 400대가 24시간 설거지 특훈⋯피규어AI '더 루프' 공개",
-          "press": "inews24.com",
-          "publishedAt": "2026-12-22T21:01:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/031/0001086408?sid=105"
-        },
-        {
-          "title": "피규어AI 휴머노이드 400대, 5분마다 함께 재학습",
-          "press": "wikitree.co.kr",
-          "publishedAt": "2026-12-23T06:08:00.000Z",
-          "link": "https://www.wikitree.co.kr/articles/1185790"
-        },
-        {
-          "title": "로봇 400대, 24시간 설거지 연습…한대의 실수, 모두가 배운다",
-          "press": "donga.com",
-          "publishedAt": "2026-12-23T01:35:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/020/0003771908?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "피규어제작",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "피규어 청소하는법",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "피규어 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "피규어 정리함",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "피규어 넨도 차이",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "피규어 영어로",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "피규어 장식장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "피규어 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "크릿벤처스",
@@ -7628,101 +8343,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
-    },
-    {
-      "issue": "클로드",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "안전장치를 강화한 클로드가 수학풀이를 거부해 '연구 검열' 불만이 나왔다.",
-      "headlines": [
-        {
-          "title": "'안전장치 강화' 클로드 수학풀이 거부에 \"연구 검열\" 불만도",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-24T02:02:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016518759?sid=104"
-        },
-        {
-          "title": "[하워드 막스 메모] \"일반인의 시선으로 바라본 AI, 투자 해야 하는가\"",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-24T01:43:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005369365?sid=101"
-        },
-        {
-          "title": "\"유료 가입자도 못 쓴다\"…오픈AI, 미공개 모델 'GPT-에이다' 기업에 선...",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-22T00:42:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014398501?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "클로드 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 요금제",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 무료",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 듀엣",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 모네",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 프로",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "클로드 디자인",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "클로드 거부 해결",
-          "reason": "답변이 막혔을 때 대처법을 찾음",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "클로드 안전장치 완화",
-          "reason": "제한이 조정될지 여부에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "슈퍼로이어 클로드 연결",
-          "reason": "챗봇에서 법률 AI를 쓰는 방법",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "메가존",
@@ -7794,7 +8416,8 @@
         }
       ],
       "nextWave": [],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "심형탁",
@@ -9242,155 +9865,6 @@
         }
       ],
       "nextWave": [],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "GPT-6.2 사이버",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "오픈AI가 모의해킹 성공률이 미토스의 2배라는 ‘GPT-6.2 사이버’를 공개해서",
-      "headlines": [
-        {
-          "title": "오픈AI 'GPT-6.2 사이버' 공개…모의해킹 성공률 미토스 2배",
-          "press": "it.chosun.com",
-          "publishedAt": "2026-12-22T01:56:00.000Z",
-          "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003910"
-        },
-        {
-          "title": "GPT-6.2 사이버·클로드 5.6 동시 출격…AI 업계 '안전장치' 놓고 충돌",
-          "press": "digitaltoday.co.kr",
-          "publishedAt": "2026-12-22T01:02:00.000Z",
-          "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724429"
-        },
-        {
-          "title": "오픈AI, 산업 난제 풀 AI 'GPT-에이다' 공개…반도체도 직접 설계",
-          "press": "zdnet.co.kr",
-          "publishedAt": "2026-12-22T00:34:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/092/0002450512?sid=105"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [
-        {
-          "keyword": "GPT-6.2 사이버 사용법",
-          "reason": "공개 직후 이용 방법에 대한 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "GPT-6.2 사이버 신청",
-          "reason": "보안 전문가 우선 개방의 자격 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "메디인테크",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "메디인테크가 438억 원 규모 시리즈C 투자 유치를 마무리해서",
-      "headlines": [
-        {
-          "title": "메디인테크, '시리즈C' 438억 클로징…치료·수술로봇 개발 속도",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-21T03:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005458136?sid=101"
-        },
-        {
-          "title": "'AI 로봇 내시경' 메디인테크, 시리즈C 438억원 투자 유치 마무리",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-21T05:05:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009356752?sid=103"
-        },
-        {
-          "title": "메디인테크, 시리즈C 438억원 투자 유치…내시경 넘어 수술로봇 개발",
-          "press": "etnews.com",
-          "publishedAt": "2026-12-21T04:52:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/030/0003499158?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "메디인테크 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메디인테크 매출",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메디인테크 연봉",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메디인테크 기업정보",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메디인테크 기업규모",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메디인테크 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메디인테크 대표",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "메디인테크 투자",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "메디인테크 상장",
-          "reason": "시리즈C 이후 상장 추진 여부 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "메디인테크 기업가치",
-          "reason": "438억 투자에서 인정받은 몸값 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "메디인테크 비상장주식",
-          "reason": "상장 전 투자 가능 여부에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "메디인테크 수술로봇 출시",
-          "reason": "투자금으로 개발할 제품 시기 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
       "rowCount": 0,
       "carried": true
     }
