@@ -131,7 +131,7 @@ function GoldenTab({ onAnalyze, onPlan, enrich, seats, seatPick, onSeatPick }: {
         setDailyView(view); setTopic('전체'); setWriteLane('all'); setMoneyMin(0); setFocus('all');
         setOpenPlan(''); setChartKeyword('');
     };
-    const changeSeatView = (view: SeatView) => { changeDailyView(dailyView); onSeatPick?.(view); };
+    const changeSeatView = (view: SeatView) => { changeDailyView(view === 'all' ? 'all' : dailyView); onSeatPick?.(view); }; // '전체 414'를 누르면 414개가 나와야 한다
 
     /*
      * 그래프 — 앱의 30일 트렌드와 같은 실측을 웹에 그린다. 앱이 꺼져 있으면
