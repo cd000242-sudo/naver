@@ -29,6 +29,32 @@ export function leadsOf(chunk) {
     .filter((lead) => lead.length >= 2 && lead.length <= 20 && !STOP_LEADS.has(lead.toLowerCase()));
 }
 
+/** 괄호 속 작품 이름 — 〈인디안 인형처럼〉 은 통째로 하나의 이름이다. */
+const WORK_NAME = /[＜〈《「『<]\s*([^＜＞〈〉《》「」『』<>]{2,20}?)\s*[＞〉》」』>]/g;
+
+/**
+ * 제목 하나에서 자동완성에 물어볼 말. 작품 이름은 쪼개지 않고 통째로만 묻는다 —
+ * "인디안" 만 떼어 물으면 노래가 아니라 옷 상표 "인디안 패딩" 이 온다(실측 2026-12-25).
+ */
+export function leadsOfTitle(title) {
+  const works = [...String(title).matchAll(WORK_NAME)].map((match) => match[1].replace(/\s+/g, ' '));
+  return [...new Set([...works, ...chunksOf(String(title).replace(WORK_NAME, ' | ')).flatMap(leadsOf)])];
+}
+
+/**
+ * 짧은 말로 찾은 글 수는, 그 말이 든 긴 말로 찾은 글 수보다 적을 수 없다. 그런데 네이버는
+ * "혼마니" 에 6개, "혼마니 아리가또네" 에 459개를 준다(실측 2026-12-25). 적게 나온 쪽을 끌어올린다.
+ * weekPosts null 은 많아서 다 세지 않은 말이다 — 그 말이 든 짧은 말도 몇 개인지 말할 수 없다.
+ */
+export function liftSupply(rows) {
+  const words = rows.map((row) => new Set(row.keyword.split(/\s+/)));
+  return rows.map((row, index) => {
+    const wider = rows.filter((_, other) => [...words[index]].every((word) => words[other].has(word)));
+    const unknown = wider.some((item) => item.weekPosts === null);
+    return { ...row, documentCount: Math.max(...wider.map((item) => item.documentCount)), weekPosts: unknown ? null : Math.max(...wider.map((item) => item.weekPosts)) };
+  });
+}
+
 /**
  * 자동완성 결과 중 후보로 **시작하는** 것만 취한다. 경계까지 본다 — "도파" 로 물으면
  * "도파민 뜻" 이 오는데 이건 다른 말이다(실측).
@@ -60,7 +86,11 @@ export function readersPerPost({ searchVolume, weekPosts }) {
   return Math.round(searchVolume / Math.max(1, (weekPosts * 30) / 7));
 }
 
-export const PICK_RULE = Object.freeze({ minVolume: 500, maxWeekPosts: 60, minReaders: 30, perVideo: 2, perSubject: 2, limit: 60 });
+/** 이번 주에 500개 넘게 올라온 말은 붐비는 말이다. 그 아래는 찾는 사람 수로 견준다. */
+export const PICK_RULE = Object.freeze({ minVolume: 500, maxWeekPosts: 500, minReaders: 30, perVideo: 2, perSubject: 2, limit: 60 });
+
+/** 새 글이 100개를 넘을 때, 이만큼은 찾아야 새 글 한 편에 돌아가는 사람이 기준을 넘는다. 그 아래 말은 마저 세지 않는다. */
+export const WORTH_COUNTING = Math.ceil((PICK_RULE.minReaders * 100 * 30) / 7);
 
 /** 오늘 쓸 만한 것 — 찾는 사람은 많은데 이번 주에 올라온 새 글이 적은 순서. 며칠 안 된 영상에 무게를 둔다. */
 export function choosePicks(rows, { now, previous = [], rule = PICK_RULE }) {
@@ -72,7 +102,7 @@ export function choosePicks(rows, { now, previous = [], rule = PICK_RULE }) {
   const video = new Map(), subject = new Map();
   const take = (map, key, most) => { const used = map.get(key) || 0; if (used >= most) return false; map.set(key, used + 1); return true; };
   return rows
-    .filter((row) => Number.isFinite(row.weekPosts) && row.searchVolume >= rule.minVolume && row.weekPosts <= rule.maxWeekPosts)
+    .filter((row) => Number.isFinite(row.weekPosts) && row.searchVolume >= rule.minVolume && row.weekPosts < rule.maxWeekPosts)
     .filter((row) => isWritableYoutubeTopic(row.keyword, row.video, row.expansions))
     .map((row) => ({ ...row, readers: readersPerPost(row) }))
     .filter((row) => row.readers >= rule.minReaders)

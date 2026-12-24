@@ -14,9 +14,9 @@ import { writeFileSync, readFileSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isUsefulYoutubeLead, isRelevantYoutubeTopic, isWritableYoutubeTopic } from '../spa/src/lib/youtubeTopicQuality.mjs';
-import { fetchAutocomplete, fetchBlogSupply, fetchVolumeDetails, missingNaverCredentials, sleep } from './lib/naver-measure.mjs';
+import { fetchAutocomplete, fetchBlogSupply, fetchBusyWeek, fetchVolumeDetails, missingNaverCredentials, sleep } from './lib/naver-measure.mjs';
 import { openMeasureCache } from './lib/measure-cache.mjs';
-import { chooseGapRows, choosePicks, chunksOf, compact, leadsOf, publishDecision, suggestionsFor, usableVideos } from './lib/youtube-gap-pick.mjs';
+import { chooseGapRows, choosePicks, compact, leadsOfTitle, liftSupply, PICK_RULE, publishDecision, suggestionsFor, usableVideos, WORTH_COUNTING } from './lib/youtube-gap-pick.mjs';
 import { boardVideos, popularVideos, shortFormOf } from './lib/youtube-gap-sources.mjs';
 import { probeShoppingClicks } from './shopping-insight.mjs';
 
@@ -95,7 +95,7 @@ async function searchWordsOf(videos) {
     };
     // 자동완성은 남의 서버다 — 줄을 4개까지만 쓴다.
     const skipped = await inLanes(videos, 4, () => past(0.45), async (video) => {
-        const leads = [...new Set(chunksOf(video.title).flatMap(leadsOf))].filter(isUsefulYoutubeLead).slice(0, 8);
+        const leads = leadsOfTitle(video.title).filter(isUsefulYoutubeLead).slice(0, 8);
         for (const lead of leads) {
             for (const keyword of (await ask(lead)).filter((word) => isRelevantYoutubeTopic(word, video.title)).slice(0, 6)) {
                 if (!source.has(keyword)) source.set(keyword, video);
@@ -117,16 +117,29 @@ async function volumesOf(keywords) {
     return volumes;
 }
 
+/** 쌓인 글과 이번 주 새 글. week null 은 "많아서 다 세지 않았다", 통째로 null 은 답을 못 받은 것이다. */
+async function countPosts(word, volume) {
+    const { total, week } = await fetchBlogSupply(word) || {};
+    if (total === undefined) return null;
+    if (week < 100) return { total, week };
+    if (volume < WORTH_COUNTING) return { total, week: null };
+    const most = PICK_RULE.maxWeekPosts;
+    const exact = await fetchBusyWeek(word, { most });
+    return exact === null ? null : { total, week: exact < most ? exact : null };
+}
+
 /** ④ 글 수. 몇 시간 안에 잰 것은 다시 묻지 않는다. 연달아 답이 없으면 하루 한도가 끝난 것이라 멈춘다. */
-async function supplyOf(words, cache) {
+async function supplyOf(volumes, cache) {
+    const words = [...volumes.keys()];
     const found = new Map();
     let asked = 0, answered = 0, silent = 0;
     const known = (word) => cache.get(`supply:${compact(word)}`, SUPPLY_AGE);
-    for (const word of words) { const value = known(word); if (value) found.set(word, value); }
+    // week 100 은 100 에서 멈춘 예전 값이라 다시 센다.
+    for (const word of words) { const value = known(word); if (value && value.week !== 100) found.set(word, value); }
     const fresh = words.filter((word) => !found.has(word)).slice(0, MAX_LOOKUPS);
     await inLanes(fresh, 4, () => past(0.95) || silent >= 8, async (word) => {
         asked += 1;
-        const value = await fetchBlogSupply(word);
+        const value = await countPosts(word, volumes.get(word));
         await sleep(140);
         if (!value) { silent += 1; return; }
         silent = 0; answered += 1;
@@ -177,13 +190,14 @@ async function main() {
     log(`검색어 ${source.size}개 → 검색량 ${MIN_VOLUME}+ 이고 글로 쓸 만한 것 ${words.length}개`);
     log(`  앞쪽: ${words.slice(0, 40).map(({ keyword, detail }) => `${keyword} ${detail.volume}`).join(' · ')}`);
 
-    const supply = await supplyOf(words.map(({ keyword }) => keyword), cache);
-    const measured = words.filter(({ keyword }) => supply.found.has(keyword)).map(({ keyword, video, detail }) => {
+    const supply = await supplyOf(new Map(words.map(({ keyword, detail }) => [keyword, detail.volume])), cache);
+    const counted = words.filter(({ keyword }) => supply.found.has(keyword)).map(({ keyword, video, detail }) => {
         const { total, week } = supply.found.get(keyword);
-        const ratio = total > 0 ? detail.volume / total : detail.volume;
         return { keyword, expansions: [], searchVolume: detail.volume, compIdx: detail.compIdx || '', topics: [],
-            documentCount: total, weekPosts: week, ratio: Math.round(ratio * 10) / 10, video };
+            documentCount: total, weekPosts: week, ratio: 0, video };
     });
+    const measured = liftSupply(counted)
+        .map((row) => ({ ...row, ratio: Math.round((row.searchVolume / Math.max(1, row.documentCount)) * 10) / 10 }));
     // 게임 말은 이어지는 검색어를 받아야 가릴 수 있다. 여기서는 있다고 치고 뽑고, 받은 뒤(finish) 다시 고른다.
     const likely = choosePicks(measured.map((row) => ({ ...row, expansions: [`${row.keyword} 공략`] })), { now }).map((row) => row.keyword);
     const gap = chooseGapRows(measured, { maxDocs: MAX_DOCS, minRatio: MIN_RATIO, perVideo: MAX_PER_VIDEO, limit: MAX_ROWS });

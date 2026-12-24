@@ -155,10 +155,32 @@ export async function fetchBlogSupply(keyword, now = Date.now()) {
     const data = await searchBlog(`query=${encodeURIComponent(keyword)}&display=100&sort=date`);
     const total = Number(data?.total);
     if (!data || !Number.isFinite(total)) return null;
-    // 글 날짜는 한국 날짜(20261224)로 온다.
-    const since = new Date(now + 9 * 3_600_000 - 6 * 86_400_000).toISOString().slice(0, 10).replace(/-/g, '');
-    const week = (data.items || []).filter((item) => String(item.postdate || '') >= since).length;
-    return { total, week };
+    return { total, week: countSince(data, weekStart(now)) };
+}
+
+/** 최근 7일의 첫날. 글 날짜는 한국 날짜(20261224)로 온다. */
+const weekStart = (now) => new Date(now + 9 * 3_600_000 - 6 * 86_400_000).toISOString().slice(0, 10).replace(/-/g, '');
+const countSince = (data, since) => (data?.items || []).filter((item) => String(item.postdate || '') >= since).length;
+
+/**
+ * 이번 주 새 글이 100개를 넘는 말을 most 개까지 마저 센다(2026-12-25). 100 에서 멈추면 한 달에 11만 번
+ * 찾고 새 글이 105개뿐인 말도 꽉 찬 말과 함께 버려진다. 최신순 쪽을 반씩 좁혀 두세 번만 묻는다.
+ * most 를 돌려주면 "그 이상"이라는 뜻이다. 한 번이라도 답을 못 받으면 null.
+ */
+export async function fetchBusyWeek(keyword, { now = Date.now(), most = 500 } = {}) {
+    const since = weekStart(now);
+    let low = 1, high = most / 100 - 1, last = null;
+    while (low <= high) {
+        const page = Math.floor((low + high) / 2);
+        const data = await searchBlog(`query=${encodeURIComponent(keyword)}&display=100&sort=date&start=${page * 100 + 1}`);
+        if (!data) return null;
+        const count = countSince(data, since);
+        if (count === 100) { low = page + 1; continue; }
+        last = page * 100 + count;
+        if (count > 0) return last;
+        high = page - 1;
+    }
+    return last ?? most;
 }
 
 /**

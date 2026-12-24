@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { chooseGapRows, choosePicks, chunksOf, leadsOf, publishDecision, readersPerPost, suggestionsFor, usableVideos } from '../lib/youtube-gap-pick.mjs';
+import { chooseGapRows, choosePicks, chunksOf, leadsOf, leadsOfTitle, liftSupply, publishDecision, readersPerPost, suggestionsFor, usableVideos, WORTH_COUNTING } from '../lib/youtube-gap-pick.mjs';
 import { openMeasureCache } from '../lib/measure-cache.mjs';
 
 const NOW = Date.parse('2026-12-24T12:00:00Z');
@@ -18,7 +18,13 @@ test('찾는 사람은 많고 이번 주 새 글이 적은 말이 앞에 온다'
 });
 
 test('이미 이번 주 글이 꽉 찼거나, 새 글 수를 못 잰 말은 싣지 않는다', () => {
-  assert.deepEqual(choosePicks([row('영화', { searchVolume: 2_000_000, weekPosts: 100 }), row('못 잰 말', { weekPosts: undefined })], { now: NOW }), []);
+  assert.deepEqual(choosePicks([row('영화', { searchVolume: 2_000_000, weekPosts: 500 }), row('못 잰 말', { weekPosts: null })], { now: NOW }), []);
+});
+
+test('새 글이 100개를 넘어도 찾는 사람이 훨씬 많으면 싣는다', () => {
+  const picks = choosePicks([row('곽진언', { searchVolume: 113_100, weekPosts: 105 }), row('짜파게티', { searchVolume: 26_830, weekPosts: 480 })], { now: NOW });
+  assert.deepEqual(picks.map((pick) => [pick.keyword, pick.readers]), [['곽진언', 251]]);
+  assert.equal(WORTH_COUNTING, 12_858);
 });
 
 test('한 영상과 한 소재가 목록을 채우지 못한다', () => {
@@ -54,6 +60,24 @@ test('제목 덩어리에서 실제 검색어만 잇는다', () => {
   assert.deepEqual(chunksOf('[굿파트너2 11화 예고] 김석훈 | SBS').slice(0, 2), ['굿파트너2 11화 예고', '김석훈']);
   assert.deepEqual(leadsOf('진짜 겨울 나기'), ['진짜 겨울', '진짜 겨울 나기']);
   assert.deepEqual(suggestionsFor('도파', ['도파민 뜻', '도파 가격']), ['도파 가격']);
+});
+
+test('괄호 속 작품 이름은 쪼개지 않는다', () => {
+  const leads = leadsOfTitle('[놀면 뭐하니?] 거미가 부르는 ＜인디안 인형처럼＞ 하하X허경환');
+  assert.ok(leads.includes('인디안 인형처럼'));
+  assert.ok(!leads.includes('인디안')); // "인디안" 을 물으면 옷 상표 "인디안 패딩" 이 온다(2026-12-25)
+  assert.ok(leads.includes('거미가') && leads.includes('놀면'));
+});
+
+test('짧은 말의 글 수는 그 말이 든 긴 말의 글 수보다 적을 수 없다', () => {
+  const lifted = liftSupply([
+    { keyword: '혼마니', documentCount: 6, weekPosts: 0 },
+    { keyword: '혼마니 아리가또네', documentCount: 459, weekPosts: 17 },
+    { keyword: '혼마니또 뜻', documentCount: 900, weekPosts: 50 },
+  ]);
+  assert.deepEqual(lifted.map((item) => [item.documentCount, item.weekPosts]), [[459, 17], [459, 17], [900, 50]]);
+  const crowded = liftSupply([{ keyword: '리센느', documentCount: 10, weekPosts: 3 }, { keyword: '리센느 원이', documentCount: 9000, weekPosts: null }]);
+  assert.equal(crowded[0].weekPosts, null);
 });
 
 test('기억: 오래된 값은 다시 재고, 깨진 파일은 빈 기억으로 시작한다', () => {
