@@ -134,7 +134,8 @@ test('내 정보: connected logins can be taken off, and only a company that is 
     assert.match(html, /aria-label="카카오 해제"/);
     const none = show('../../src/components/account/SocialLinks.tsx', { linked: [], hasPassword: true });
     assert.match(none, /aria-label="카카오 연결"/);
-    assert.doesNotMatch(none, /네이버|구글|연결됨/);
+    assert.match(none, /aria-label="구글 연결"/);
+    assert.doesNotMatch(none, /네이버|연결됨/);
 });
 
 test('회원 탈퇴 is closed at first, and the login screen says goodbye only to somebody who is logged out', () => {
