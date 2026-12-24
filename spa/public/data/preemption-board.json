@@ -1,5 +1,5 @@
 {
- "publishedAt": "2026-12-24T02:04:12.557Z",
+ "publishedAt": "2026-12-24T02:45:32.205Z",
  "publicationMode": "daily",
  "lastFullPublishedAt": "2026-11-30T02:01:27.907Z",
  "freeSample": {
@@ -15,7 +15,7 @@
  "generator": "preemption-board-batch",
  "topicsTotal": 32,
  "topicsWithRows": 32,
- "verified": 24,
+ "verified": 13,
  "rows": [
   {
    "serpSections": [
@@ -301,7 +301,7 @@
    },
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-27T04:29:08.707Z",
+    "checkedAt": "2026-12-24T02:43:43.577Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -3917,287 +3917,6 @@
   },
   {
    "serpSections": [
-    "AI브리핑",
-    "카페",
-    "지식스니펫",
-    "인플루언서"
-   ],
-   "layoutBestFor": "naver-blog",
-   "layoutHeadline": "블로그 글이 맨 위에 뜨는 화면 — 네이버 블로그로 붙는 자리다",
-   "layoutRanked": [
-    {
-     "surface": "naver-blog",
-     "label": "네이버 블로그·카페",
-     "position": 2
-    },
-    {
-     "surface": "kin",
-     "label": "지식iN 답변",
-     "position": 3
-    }
-   ],
-   "layoutAdsOnTop": false,
-   "earlyMover": false,
-   "earlyMoverReasons": [],
-   "sectionsMeasured": true,
-   "intentSource": "serp",
-   "keyword": "오이도 승원호",
-   "topic": "취미",
-   "tier": "golden-ratio",
-   "tierLabel": "황금 비율 — 검색량 > 문서수",
-   "openSlot": 10,
-   "searchVolume": 11920,
-   "documentCount": 177,
-   "evidence": [
-    {
-     "code": "demand",
-     "text": "월 검색량 11,920 · 문서수 177"
-    },
-    {
-     "code": "open-slot",
-     "text": "상위 10번째 자리가 비어 있음"
-    },
-    {
-     "code": "contested",
-     "text": "상위 10개 중 정면으로 다룬 글 3건"
-    },
-    {
-     "code": "golden-ratio",
-     "text": "월 검색량 11,920 > 문서수 177 — 수요가 공급을 넘는 황금 비율"
-    },
-    {
-     "code": "not-realtime",
-     "text": "실시간 검색어에는 아직 없음"
-    },
-    {
-     "code": "ai-briefing",
-     "text": "AI 브리핑이 떠 있고 5개 글을 인용 중"
-    }
-   ],
-   "intentLabel": "정보",
-   "briefingRisk": null,
-   "regulatoryLabel": "",
-   "trendLabel": "상승세",
-   "shortTermTrend": {
-    "status": "unknown",
-    "ratio": null,
-    "measuredAt": null,
-    "windowEnd": null,
-    "series": []
-   },
-   "currentSource": null,
-   "seedKind": null,
-   "expansionWords": null,
-   "timing": "",
-   "monthsToPeak": 10,
-   "timingGroup": "성수기 지남",
-   "titles": {
-    "seo": {
-     "text": "",
-     "frame": "generic",
-     "basis": "제목 제안 보류 — 구체적인 검색 질문과 출처 확인 필요"
-    },
-    "home": {
-     "text": "",
-     "frame": "generic",
-     "basis": "제목 제안 보류 — 구체적인 검색 질문과 출처 확인 필요"
-    }
-   },
-   "adsenseFit": false,
-   "adClicks": 0,
-   "adCtrPc": 0,
-   "adCtrMobile": 0,
-   "adDepth": 0,
-   "monetize": null,
-   "whySearch": null,
-   "brief": null,
-   "kinCount": null,
-   "kinTop": null,
-   "keywordPool": null,
-   "trend": null,
-   "adsenseReason": "검색광고 노출 0개 실측 — 광고주가 안 붙는 말이라 광고 클릭 기대가 낮다",
-   "subKeywords": [],
-   "measuredAt": "2026-11-11T02:09:38.488Z",
-   "searchVolumeMeasuredAt": "2026-11-11T02:09:37.693Z",
-   "documentCountMeasuredAt": "2026-11-11T02:09:38.488Z",
-   "demandAsOf": "2026-11",
-   "latestVsPeakPct": 29,
-   "monthsSincePeak": 1,
-   "recencySummary": "2026-11 기준 최고치의 29% (정점은 1개월 전)",
-   "demandSeries": [
-    {
-     "period": "2024-11-01",
-     "ratio": 53.1
-    },
-    {
-     "period": "2024-12-01",
-     "ratio": 31.1
-    },
-    {
-     "period": "2025-01-01",
-     "ratio": 24.6
-    },
-    {
-     "period": "2025-02-01",
-     "ratio": 16.3
-    },
-    {
-     "period": "2025-03-01",
-     "ratio": 29.5
-    },
-    {
-     "period": "2025-04-01",
-     "ratio": 42
-    },
-    {
-     "period": "2025-05-01",
-     "ratio": 60.8
-    },
-    {
-     "period": "2025-06-01",
-     "ratio": 42.5
-    },
-    {
-     "period": "2025-07-01",
-     "ratio": 39.8
-    },
-    {
-     "period": "2025-08-01",
-     "ratio": 43.2
-    },
-    {
-     "period": "2025-09-01",
-     "ratio": 68
-    },
-    {
-     "period": "2025-10-01",
-     "ratio": 71.3
-    },
-    {
-     "period": "2025-11-01",
-     "ratio": 64.9
-    },
-    {
-     "period": "2025-12-01",
-     "ratio": 42.3
-    },
-    {
-     "period": "2026-01-01",
-     "ratio": 19.9
-    },
-    {
-     "period": "2026-02-01",
-     "ratio": 19.7
-    },
-    {
-     "period": "2026-03-01",
-     "ratio": 36.5
-    },
-    {
-     "period": "2026-04-01",
-     "ratio": 49.7
-    },
-    {
-     "period": "2026-05-01",
-     "ratio": 55
-    },
-    {
-     "period": "2026-06-01",
-     "ratio": 43.4
-    },
-    {
-     "period": "2026-07-01",
-     "ratio": 49.4
-    },
-    {
-     "period": "2026-08-01",
-     "ratio": 56.6
-    },
-    {
-     "period": "2026-09-01",
-     "ratio": 98.7
-    },
-    {
-     "period": "2026-10-01",
-     "ratio": 100
-    },
-    {
-     "period": "2026-11-01",
-     "ratio": 28.5
-    }
-   ],
-   "meaning": {
-    "citedTitles": [
-     "오이도 승원호,배낚시,선상낚시 전문",
-     "26.11.01 오이도 승원호 오후배 우중출조 쭈꾸미 갑오징어",
-     "오이도 승원2호 11월 5일 오전배 조행기"
-    ],
-    "questions": [],
-    "productNames": [
-     "[오이도 승원호] 승원호 오후배 - 더피싱,배낚시,선상낚시,낚시배,출조버스,실시간예약"
-    ],
-    "priceMedian": null,
-    "priceSamples": 0
-   },
-   "serp": {
-    "sampledTitles": 10,
-    "exactTitleHits": 3,
-    "medianDaysAgo": 14,
-    "hasAiBriefing": true,
-    "aiBriefingSourceCount": 5,
-    "adCount": 0,
-    "slots": [
-     {
-      "rank": 1,
-      "title": "오이도 승원2호 쭈꾸미 낚시｜쭈꾸미·갑오징어 선상낚시 오전 시간배 조과 후기",
-      "coverage": 0.83
-     },
-     {
-      "rank": 2,
-      "title": "오이도 승원2호 쭈꾸미 오후시간배 예약 낚싯대 대여 주차 배낚시 추천",
-      "coverage": 0.83
-     },
-     {
-      "rank": 3,
-      "title": "26.11.01 오이도 승원호 오후배 우중출조 쭈꾸미 갑오징어",
-      "coverage": 1
-     },
-     {
-      "rank": 4,
-      "title": "오이도 시간배 승원2호 쭈갑 조행기, 11월 쭈갑낚시",
-      "coverage": 0.83
-     },
-     {
-      "rank": 5,
-      "title": "오이도 승원호 쭈갑 선상낚시 오후배 9물 후기",
-      "coverage": 1
-     },
-     {
-      "rank": 6,
-      "title": "쭈꾸미 낚시 시즌｜오이도 승원호 시간배 예약부터 배낚시·쭈꾸미삼겹살 후기",
-      "coverage": 1
-     }
-    ]
-   },
-   "demandSeriesCheckedAt": "2026-11-11T02:12:56.517Z",
-   "frontalSaturated": false,
-   "peakMonth": 10,
-   "peakMultiplier": 2.2,
-   "peakRecurring": true,
-   "peakVolume": 41825,
-   "peakConfidence": "2년 반복 확인",
-   "effectiveVolume": 11920,
-   "preemptRank": 2,
-   "carried": true,
-   "money": {
-    "value": 70,
-    "tier": "none",
-    "pc": 70,
-    "mobile": 70
-   }
-  },
-  {
-   "serpSections": [
     "인플루언서",
     "카페",
     "뉴스",
@@ -5870,7 +5589,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -6131,7 +5850,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-26",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -6989,7 +6708,8 @@
    "peakVolume": 8577,
    "peakConfidence": "1년치만 봄",
    "effectiveVolume": 6510,
-   "preemptRank": 2
+   "preemptRank": 2,
+   "carried": true
   },
   {
    "serpSections": [],
@@ -7038,7 +6758,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -7586,7 +7306,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -7883,7 +7603,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -8368,7 +8088,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -8551,7 +8271,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-26",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -9924,7 +9644,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -10183,7 +9903,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -10520,7 +10240,7 @@
    "carried": true,
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-28T04:09:45.348Z",
+    "checkedAt": "2026-12-24T02:44:06.242Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -10599,7 +10319,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -11063,7 +10783,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-26",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -11367,7 +11087,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -11862,7 +11582,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-26",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -12818,7 +12538,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -13012,7 +12732,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -14686,7 +14406,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -15040,7 +14760,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -16877,6 +16597,375 @@
   },
   {
    "serpSections": [
+    "AI브리핑",
+    "파워링크",
+    "인기글",
+    "웹사이트",
+    "지식스니펫",
+    "동영상",
+    "카페",
+    "이미지"
+   ],
+   "layoutBestFor": "naver-blog",
+   "layoutHeadline": "블로그 글이 맨 위에 뜨는 화면 — 네이버 블로그로 붙는 자리다",
+   "layoutRanked": [
+    {
+     "surface": "naver-blog",
+     "label": "네이버 블로그·카페",
+     "position": 3
+    },
+    {
+     "surface": "wordpress",
+     "label": "워드프레스·자체 사이트",
+     "position": 4
+    },
+    {
+     "surface": "kin",
+     "label": "지식iN 답변",
+     "position": 5
+    }
+   ],
+   "layoutAdsOnTop": false,
+   "earlyMover": false,
+   "earlyMoverReasons": [],
+   "sectionsMeasured": true,
+   "intentSource": "lexical",
+   "keyword": "숏드라마 무료보기",
+   "topic": "드라마",
+   "tier": "page1-weak",
+   "tierLabel": "1페이지에 빈자리 (실시간 노출 중)",
+   "openSlot": 2,
+   "searchVolume": 2530,
+   "documentCount": 7237,
+   "evidence": [
+    {
+     "code": "demand",
+     "text": "월 검색량 2,530 · 문서수 7,237"
+    },
+    {
+     "code": "ads",
+     "text": "상단 광고 4건 — 광고주가 돈을 넣는 검색어다"
+    },
+    {
+     "code": "open-slot",
+     "text": "상위 2번째 자리가 비어 있음"
+    },
+    {
+     "code": "empty-field",
+     "text": "상위 10개 중 정면으로 다룬 글 0건"
+    },
+    {
+     "code": "not-realtime",
+     "text": "실시간 검색어에는 아직 없음"
+    },
+    {
+     "code": "ai-briefing",
+     "text": "AI 브리핑이 떠 있고 7개 글을 인용 중"
+    }
+   ],
+   "intentLabel": "거래",
+   "briefingRisk": null,
+   "regulatoryLabel": "",
+   "trendLabel": "상승세",
+   "shortTermTrend": {
+    "status": "flat",
+    "ratio": 1.1452,
+    "measuredAt": "2026-12-24T02:45:22.934Z",
+    "windowEnd": "2026-12-23",
+    "series": [
+     {
+      "period": "2026-12-10",
+      "ratio": 52.11267
+     },
+     {
+      "period": "2026-12-11",
+      "ratio": 55.6338
+     },
+     {
+      "period": "2026-12-12",
+      "ratio": 64.0845
+     },
+     {
+      "period": "2026-12-13",
+      "ratio": 70.42253
+     },
+     {
+      "period": "2026-12-14",
+      "ratio": 78.16901
+     },
+     {
+      "period": "2026-12-15",
+      "ratio": 63.38028
+     },
+     {
+      "period": "2026-12-16",
+      "ratio": 47.88732
+     },
+     {
+      "period": "2026-12-17",
+      "ratio": 57.04225
+     },
+     {
+      "period": "2026-12-18",
+      "ratio": 56.33802
+     },
+     {
+      "period": "2026-12-19",
+      "ratio": 100
+     },
+     {
+      "period": "2026-12-20",
+      "ratio": 88.02816
+     },
+     {
+      "period": "2026-12-21",
+      "ratio": 78.87323
+     },
+     {
+      "period": "2026-12-22",
+      "ratio": 59.15492
+     },
+     {
+      "period": "2026-12-23",
+      "ratio": 54.92957
+     }
+    ]
+   },
+   "currentSource": null,
+   "seedKind": null,
+   "expansionWords": null,
+   "timing": "",
+   "monthsToPeak": null,
+   "timingGroup": "",
+   "titles": {
+    "seo": {
+     "text": "숏드라마 무료보기 추천 고르는 기준",
+     "frame": "recommend",
+     "basis": "검색 질문 '숏드라마 추천' 기반 초안 · 경쟁 제목 0개 중 동일 유형 0개 · 본문 사실 확인 필요"
+    },
+    "home": {
+     "text": "숏드라마 무료보기 고르다 지쳤다면 볼 것",
+     "frame": "recommend",
+     "basis": "검색 질문 '숏드라마 추천' 기반 초안 · 경쟁 제목 0개 중 동일 유형 0개 · 본문 사실 확인 필요"
+    }
+   },
+   "adsenseFit": false,
+   "adClicks": null,
+   "adCtrPc": null,
+   "adCtrMobile": null,
+   "adDepth": null,
+   "monetize": null,
+   "whySearch": null,
+   "brief": null,
+   "kinCount": null,
+   "kinTop": null,
+   "keywordPool": [
+    {
+     "keyword": "숏드라마 추천",
+     "searchVolume": 580,
+     "source": "ai-verified",
+     "documentCount": 30101
+    },
+    {
+     "keyword": "숏드라마 무료",
+     "searchVolume": 100,
+     "source": "ai-verified",
+     "documentCount": 5931
+    },
+    {
+     "keyword": "숏드라마 앱",
+     "searchVolume": 40,
+     "source": "ai-verified",
+     "documentCount": 4760
+    },
+    {
+     "keyword": "숏드라마 사이트",
+     "searchVolume": 20,
+     "source": "ai-verified",
+     "documentCount": 4987
+    },
+    {
+     "keyword": "숏드라마 앱 추천",
+     "searchVolume": 20,
+     "source": "ai-verified",
+     "documentCount": 2317
+    },
+    {
+     "keyword": "숏드라마 다시보기",
+     "searchVolume": 20,
+     "source": "ai-verified",
+     "documentCount": 33933
+    }
+   ],
+   "trend": {
+    "series": [
+     19,
+     17,
+     50,
+     53,
+     43,
+     33,
+     38,
+     36,
+     49,
+     51,
+     53,
+     47,
+     38,
+     51,
+     61,
+     75,
+     86,
+     100,
+     75,
+     56,
+     35,
+     55,
+     41,
+     59,
+     62,
+     69,
+     55,
+     29,
+     30
+    ],
+    "label": "",
+    "recommendation": ""
+   },
+   "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
+   "subKeywords": [
+    {
+     "keyword": "숏드라마 추천",
+     "searchVolume": 580,
+     "frame": "recommend"
+    },
+    {
+     "keyword": "숏드라마 무료",
+     "searchVolume": 100,
+     "frame": "generic"
+    },
+    {
+     "keyword": "숏드라마 앱",
+     "searchVolume": 40,
+     "frame": "generic"
+    }
+   ],
+   "measuredAt": "2026-12-24T02:44:06.017Z",
+   "searchVolumeMeasuredAt": "2026-12-24T02:44:05.194Z",
+   "documentCountMeasuredAt": "2026-12-24T02:44:06.017Z",
+   "demandAsOf": "2026-12",
+   "latestVsPeakPct": 91,
+   "monthsSincePeak": 4,
+   "recencySummary": "2026-12 기준 최고치의 91% (정점은 4개월 전)",
+   "demandSeries": [
+    {
+     "period": "2025-04-01",
+     "ratio": 0.3
+    },
+    {
+     "period": "2025-06-01",
+     "ratio": 0.4
+    },
+    {
+     "period": "2026-03-01",
+     "ratio": 0.2
+    },
+    {
+     "period": "2026-04-01",
+     "ratio": 12.7
+    },
+    {
+     "period": "2026-05-01",
+     "ratio": 49.4
+    },
+    {
+     "period": "2026-06-01",
+     "ratio": 50.8
+    },
+    {
+     "period": "2026-07-01",
+     "ratio": 70.8
+    },
+    {
+     "period": "2026-08-01",
+     "ratio": 100
+    },
+    {
+     "period": "2026-09-01",
+     "ratio": 73.9
+    },
+    {
+     "period": "2026-10-01",
+     "ratio": 82.5
+    },
+    {
+     "period": "2026-11-01",
+     "ratio": 73.7
+    },
+    {
+     "period": "2026-12-01",
+     "ratio": 91
+    }
+   ],
+   "meaning": {
+    "citedTitles": [
+     "2026년 최고의 숏드라마 앱 10선: 무료로 사용해 볼 수 있는 옵션",
+     "숏드라마 앱 결제 비교, 코인·구독 차이와 확인할 것 4가지",
+     "NetShort vs DramaWave｜숏드라마 앱 비교, 무료 시청 어디까지 가능할까?"
+    ],
+    "questions": [],
+    "productNames": [],
+    "priceMedian": null,
+    "priceSamples": 0
+   },
+   "serp": {
+    "sampledTitles": 10,
+    "exactTitleHits": 0,
+    "medianDaysAgo": 14,
+    "hasAiBriefing": true,
+    "aiBriefingSourceCount": 7,
+    "adCount": 4,
+    "slots": [
+     {
+      "rank": 1,
+      "title": "2026 중국 숏드라마 무료 시청 사이트·어플 추천 BEST 8｜한국어 자막, 광고, 전편 무료 비교",
+      "coverage": 0.75
+     },
+     {
+      "rank": 2,
+      "title": "(업데이트 차원 다시 쓰는) 중국 세로 숏드라마 OTT 플랫폼 초보자 가이드",
+      "coverage": 0.5
+     },
+     {
+      "rank": 3,
+      "title": "숏드라마 입문 가이드｜첫 작품 고르는 법 3가지",
+      "coverage": 0.5
+     },
+     {
+      "rank": 4,
+      "title": "마누스 AI로 10분 만에 숏드라마 만들기 사용법과 무료 크레딧",
+      "coverage": 0.75
+     },
+     {
+      "rank": 5,
+      "title": "\"유치하다고 욕하면서 또 본다\" 중국 회귀 드라마, 대체 무슨 매력이길래?",
+      "coverage": 0.38
+     },
+     {
+      "rank": 6,
+      "title": "숏드라마 추천 12편｜마피아·늑대인간·드래곤에 빠졌다가 6주 호구와트 맞은 썰",
+      "coverage": 0.5
+     }
+    ]
+   },
+   "demandSeriesCheckedAt": "2026-12-24T02:45:18.937Z",
+   "frontalSaturated": false,
+   "effectiveVolume": 2530,
+   "peakConfidence": "",
+   "preemptRank": 2
+  },
+  {
+   "serpSections": [
     "파워링크",
     "AI브리핑",
     "카페",
@@ -16955,7 +17044,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -17243,7 +17332,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-26",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -17499,7 +17588,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -18016,7 +18105,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -19630,7 +19719,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -20255,7 +20344,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -22742,7 +22831,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -22925,7 +23014,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -23109,7 +23198,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -24419,7 +24508,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -25050,7 +25139,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -26068,320 +26157,6 @@
   {
    "serpSections": [
     "AI브리핑",
-    "파워링크",
-    "웹사이트",
-    "카페",
-    "인기글",
-    "지식스니펫",
-    "이미지"
-   ],
-   "layoutBestFor": "wordpress",
-   "layoutHeadline": "웹사이트가 블로그보다 위에 뜬다 — 워드프레스·자체 사이트가 유리하다",
-   "layoutRanked": [
-    {
-     "surface": "wordpress",
-     "label": "워드프레스·자체 사이트",
-     "position": 3
-    },
-    {
-     "surface": "naver-blog",
-     "label": "네이버 블로그·카페",
-     "position": 4
-    },
-    {
-     "surface": "kin",
-     "label": "지식iN 답변",
-     "position": 6
-    }
-   ],
-   "layoutAdsOnTop": false,
-   "earlyMover": false,
-   "earlyMoverReasons": [],
-   "sectionsMeasured": true,
-   "intentSource": "lexical",
-   "keyword": "숏드라마 무료보기",
-   "topic": "드라마",
-   "tier": "page1-weak",
-   "tierLabel": "1페이지에 빈자리 (실시간 노출 중)",
-   "openSlot": 2,
-   "searchVolume": 1590,
-   "documentCount": 6776,
-   "evidence": [
-    {
-     "code": "demand",
-     "text": "월 검색량 1,590 · 문서수 6,776"
-    },
-    {
-     "code": "ads",
-     "text": "상단 광고 4건 — 광고주가 돈을 넣는 검색어다"
-    },
-    {
-     "code": "open-slot",
-     "text": "상위 2번째 자리가 비어 있음"
-    },
-    {
-     "code": "empty-field",
-     "text": "상위 10개 중 정면으로 다룬 글 0건"
-    },
-    {
-     "code": "not-realtime",
-     "text": "실시간 검색어에는 아직 없음"
-    },
-    {
-     "code": "ai-briefing",
-     "text": "AI 브리핑이 떠 있고 6개 글을 인용 중"
-    }
-   ],
-   "intentLabel": "거래",
-   "briefingRisk": null,
-   "regulatoryLabel": "",
-   "trendLabel": "판정불가",
-   "shortTermTrend": {
-    "status": "unknown",
-    "ratio": null,
-    "measuredAt": null,
-    "windowEnd": "2026-11-27",
-    "series": []
-   },
-   "currentSource": null,
-   "seedKind": null,
-   "expansionWords": null,
-   "timing": "",
-   "monthsToPeak": null,
-   "timingGroup": "",
-   "titles": {
-    "seo": {
-     "text": "숏드라마 무료보기 추천 고르는 기준",
-     "frame": "recommend",
-     "basis": "검색 질문 '숏드라마 추천' 기반 초안 · 경쟁 제목 0개 중 동일 유형 0개 · 본문 사실 확인 필요"
-    },
-    "home": {
-     "text": "숏드라마 무료보기 고르다 지쳤다면 볼 것",
-     "frame": "recommend",
-     "basis": "검색 질문 '숏드라마 추천' 기반 초안 · 경쟁 제목 0개 중 동일 유형 0개 · 본문 사실 확인 필요"
-    }
-   },
-   "adsenseFit": false,
-   "adClicks": 19.099999999999998,
-   "adCtrPc": 1.34,
-   "adCtrMobile": 1.24,
-   "adDepth": 4,
-   "monetize": null,
-   "whySearch": null,
-   "brief": null,
-   "kinCount": null,
-   "kinTop": null,
-   "keywordPool": [
-    {
-     "keyword": "숏드라마 추천",
-     "searchVolume": 580,
-     "source": "ai-verified",
-     "documentCount": 30101
-    },
-    {
-     "keyword": "숏드라마 무료",
-     "searchVolume": 100,
-     "source": "ai-verified",
-     "documentCount": 5931
-    },
-    {
-     "keyword": "숏드라마 앱",
-     "searchVolume": 40,
-     "source": "ai-verified",
-     "documentCount": 4760
-    },
-    {
-     "keyword": "숏드라마 사이트",
-     "searchVolume": 20,
-     "source": "ai-verified",
-     "documentCount": 4987
-    },
-    {
-     "keyword": "숏드라마 앱 추천",
-     "searchVolume": 20,
-     "source": "ai-verified",
-     "documentCount": 2317
-    },
-    {
-     "keyword": "숏드라마 다시보기",
-     "searchVolume": 20,
-     "source": "ai-verified",
-     "documentCount": 33933
-    }
-   ],
-   "trend": {
-    "series": [
-     19,
-     17,
-     50,
-     53,
-     43,
-     33,
-     38,
-     36,
-     49,
-     51,
-     53,
-     47,
-     38,
-     51,
-     61,
-     75,
-     86,
-     100,
-     75,
-     56,
-     35,
-     55,
-     41,
-     59,
-     62,
-     69,
-     55,
-     29,
-     30
-    ],
-    "label": "",
-    "recommendation": ""
-   },
-   "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
-   "subKeywords": [
-    {
-     "keyword": "숏드라마 추천",
-     "searchVolume": 580,
-     "frame": "recommend"
-    },
-    {
-     "keyword": "숏드라마 무료",
-     "searchVolume": 100,
-     "frame": "generic"
-    },
-    {
-     "keyword": "숏드라마 앱",
-     "searchVolume": 40,
-     "frame": "generic"
-    }
-   ],
-   "measuredAt": "2026-11-28T04:09:44.020Z",
-   "searchVolumeMeasuredAt": "2026-11-28T04:09:43.149Z",
-   "documentCountMeasuredAt": "2026-11-28T04:09:44.020Z",
-   "demandAsOf": "2026-11",
-   "latestVsPeakPct": 63,
-   "monthsSincePeak": 3,
-   "recencySummary": "2026-11 기준 최고치의 63% (정점은 3개월 전)",
-   "demandSeries": [
-    {
-     "period": "2025-04-01",
-     "ratio": 0.3
-    },
-    {
-     "period": "2025-06-01",
-     "ratio": 0.4
-    },
-    {
-     "period": "2026-03-01",
-     "ratio": 0.2
-    },
-    {
-     "period": "2026-04-01",
-     "ratio": 12.7
-    },
-    {
-     "period": "2026-05-01",
-     "ratio": 49.4
-    },
-    {
-     "period": "2026-06-01",
-     "ratio": 50.8
-    },
-    {
-     "period": "2026-07-01",
-     "ratio": 70.8
-    },
-    {
-     "period": "2026-08-01",
-     "ratio": 100
-    },
-    {
-     "period": "2026-09-01",
-     "ratio": 73.9
-    },
-    {
-     "period": "2026-10-01",
-     "ratio": 82.5
-    },
-    {
-     "period": "2026-11-01",
-     "ratio": 62.9
-    }
-   ],
-   "meaning": {
-    "citedTitles": [
-     "NetShort vs DramaWave｜숏드라마 앱 비교, 무료 시청 어디까지 가능할까?",
-     "숏드라마 무료보기 사이트, 다들 쓰는 그 방법 진짜 될까",
-     "하루 98분씩 본다더니, ai 숏드라마 공짜 구간은 딱 여기까지"
-    ],
-    "questions": [],
-    "productNames": [],
-    "priceMedian": null,
-    "priceSamples": 0
-   },
-   "serp": {
-    "sampledTitles": 10,
-    "exactTitleHits": 0,
-    "medianDaysAgo": 14,
-    "hasAiBriefing": true,
-    "aiBriefingSourceCount": 6,
-    "adCount": 4,
-    "slots": [
-     {
-      "rank": 1,
-      "title": "2026년 AI 드라마 추천 총정리! 무료로 보는 방법부터 안전한 사이트, 연령별 추천까지",
-      "coverage": 0.63
-     },
-     {
-      "rank": 2,
-      "title": "하루 98분씩 본다더니, ai 숏드라마 공짜 구간은 딱 여기까지",
-      "coverage": 0.5
-     },
-     {
-      "rank": 3,
-      "title": "\"중국드라마는 너무 길다더니\" 중국 숏드라마 2분짜리에 빠진 이유",
-      "coverage": 0.5
-     },
-     {
-      "rank": 4,
-      "title": "숏드라마 입문 가이드｜첫 작품 고르는 법 3가지",
-      "coverage": 0.5
-     },
-     {
-      "rank": 5,
-      "title": "(업데이트 차원 다시 쓰는) 중국 세로 숏드라마 OTT 플랫폼 초보자 가이드",
-      "coverage": 0.5
-     },
-     {
-      "rank": 6,
-      "title": "숏드라마 '10화까지 무료'라더니, 11화서 결제창 뜨는 이유",
-      "coverage": 0.75
-     }
-    ]
-   },
-   "demandSeriesCheckedAt": "2026-11-28T04:19:24.431Z",
-   "frontalSaturated": false,
-   "effectiveVolume": 1590,
-   "peakConfidence": "",
-   "preemptRank": 2,
-   "carried": true,
-   "money": {
-    "value": 140,
-    "tier": "low",
-    "pc": 130,
-    "mobile": 140
-   }
-  },
-  {
-   "serpSections": [
-    "AI브리핑",
     "AI추천",
     "카페",
     "지식iN",
@@ -27132,7 +26907,7 @@
    "carried": true,
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-28T04:09:42.252Z",
+    "checkedAt": "2026-12-24T02:44:04.319Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -27183,7 +26958,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -27364,7 +27139,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -28046,7 +27821,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -29124,8 +28899,8 @@
    "carried": true,
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-28T04:09:28.429Z",
-    "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
+    "checkedAt": "2026-12-24T02:43:51.283Z",
+    "reason": "최근 검색결과 재검증에서 추천 조건을 충족하지 못했습니다."
    }
   },
   {
@@ -29197,7 +28972,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -31901,7 +31676,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -32938,7 +32713,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -34879,7 +34654,7 @@
    "carried": true,
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-28T04:09:36.501Z",
+    "checkedAt": "2026-12-24T02:43:58.686Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -35608,7 +35383,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -38355,7 +38130,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -38537,7 +38312,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -39761,7 +39536,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -40215,7 +39990,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -41206,7 +40981,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -41641,7 +41416,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -42435,7 +42210,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -43664,7 +43439,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -43848,7 +43623,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -44626,7 +44401,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -46470,7 +46245,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -46651,7 +46426,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -46843,7 +46618,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -47702,6 +47477,11 @@
     "tier": "low",
     "pc": 100,
     "mobile": 170
+   },
+   "revalidation": {
+    "status": "rejected",
+    "checkedAt": "2026-12-24T02:43:59.593Z",
+    "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
   {
@@ -48214,7 +47994,7 @@
    "carried": true,
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-28T04:09:31.128Z",
+    "checkedAt": "2026-12-24T02:43:53.293Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -48714,7 +48494,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -49037,7 +48817,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -49237,7 +49017,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -49398,7 +49178,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -49832,7 +49612,7 @@
    "carried": true,
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-28T04:09:35.633Z",
+    "checkedAt": "2026-12-24T02:43:57.884Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -51286,7 +51066,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -52284,7 +52064,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -52479,7 +52259,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -52838,7 +52618,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -53239,7 +53019,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -55329,7 +55109,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -55990,7 +55770,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -56886,7 +56666,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -57369,292 +57149,6 @@
   },
   {
    "serpSections": [
-    "인플루언서",
-    "지식스니펫",
-    "웹사이트",
-    "카페",
-    "이미지",
-    "인기글",
-    "지식iN",
-    "뉴스"
-   ],
-   "layoutBestFor": "naver-blog",
-   "layoutHeadline": "블로그 글이 맨 위에 뜨는 화면 — 네이버 블로그로 붙는 자리다",
-   "layoutRanked": [
-    {
-     "surface": "naver-blog",
-     "label": "네이버 블로그·카페",
-     "position": 1
-    },
-    {
-     "surface": "kin",
-     "label": "지식iN 답변",
-     "position": 2
-    },
-    {
-     "surface": "wordpress",
-     "label": "워드프레스·자체 사이트",
-     "position": 3
-    }
-   ],
-   "layoutAdsOnTop": false,
-   "earlyMover": false,
-   "earlyMoverReasons": [],
-   "sectionsMeasured": true,
-   "intentSource": "serp",
-   "keyword": "발로란트 트래커",
-   "topic": "게임",
-   "tier": "golden-ratio",
-   "tierLabel": "황금 비율 — 검색량 > 문서수",
-   "openSlot": 4,
-   "searchVolume": 25900,
-   "documentCount": 205,
-   "evidence": [
-    {
-     "code": "demand",
-     "text": "월 검색량 25,900 · 문서수 205"
-    },
-    {
-     "code": "open-slot",
-     "text": "상위 4번째 자리가 비어 있음"
-    },
-    {
-     "code": "contested",
-     "text": "상위 10개 중 정면으로 다룬 글 8건"
-    },
-    {
-     "code": "golden-ratio",
-     "text": "월 검색량 25,900 > 문서수 205 — 수요가 공급을 넘는 황금 비율"
-    },
-    {
-     "code": "not-realtime",
-     "text": "실시간 검색어에는 아직 없음"
-    },
-    {
-     "code": "ai-briefing",
-     "text": "AI 브리핑 없음 — 클릭이 글로 온다"
-    }
-   ],
-   "intentLabel": "정보",
-   "briefingRisk": null,
-   "regulatoryLabel": "",
-   "trendLabel": "상승세",
-   "shortTermTrend": {
-    "status": "unknown",
-    "ratio": null,
-    "measuredAt": null,
-    "windowEnd": "2026-11-27",
-    "series": []
-   },
-   "currentSource": null,
-   "seedKind": null,
-   "expansionWords": null,
-   "timing": "",
-   "monthsToPeak": null,
-   "timingGroup": "",
-   "titles": {
-    "seo": {
-     "text": "",
-     "frame": "generic",
-     "basis": "제목 제안 보류 — 구체적인 검색 질문과 출처 확인 필요"
-    },
-    "home": {
-     "text": "",
-     "frame": "generic",
-     "basis": "제목 제안 보류 — 구체적인 검색 질문과 출처 확인 필요"
-    }
-   },
-   "adsenseFit": false,
-   "adClicks": 0,
-   "adCtrPc": 0,
-   "adCtrMobile": 0,
-   "adDepth": 0,
-   "monetize": null,
-   "whySearch": null,
-   "brief": null,
-   "kinCount": null,
-   "kinTop": null,
-   "keywordPool": null,
-   "trend": null,
-   "adsenseReason": "검색광고 노출 0개 실측 — 광고주가 안 붙는 말이라 광고 클릭 기대가 낮다",
-   "subKeywords": [],
-   "measuredAt": "2026-11-28T04:09:48.201Z",
-   "searchVolumeMeasuredAt": "2026-11-28T04:09:47.407Z",
-   "documentCountMeasuredAt": "2026-11-28T04:09:48.201Z",
-   "demandAsOf": "2026-11",
-   "latestVsPeakPct": 74,
-   "monthsSincePeak": 3,
-   "recencySummary": "2026-11 기준 최고치의 74% (정점은 3개월 전)",
-   "demandSeries": [
-    {
-     "period": "2024-11-01",
-     "ratio": 43.6
-    },
-    {
-     "period": "2024-12-01",
-     "ratio": 41.7
-    },
-    {
-     "period": "2025-01-01",
-     "ratio": 52.7
-    },
-    {
-     "period": "2025-02-01",
-     "ratio": 60.4
-    },
-    {
-     "period": "2025-03-01",
-     "ratio": 55.5
-    },
-    {
-     "period": "2025-04-01",
-     "ratio": 47
-    },
-    {
-     "period": "2025-05-01",
-     "ratio": 57.4
-    },
-    {
-     "period": "2025-06-01",
-     "ratio": 50.4
-    },
-    {
-     "period": "2025-07-01",
-     "ratio": 55.4
-    },
-    {
-     "period": "2025-08-01",
-     "ratio": 57.3
-    },
-    {
-     "period": "2025-09-01",
-     "ratio": 48.9
-    },
-    {
-     "period": "2025-10-01",
-     "ratio": 50.3
-    },
-    {
-     "period": "2025-11-01",
-     "ratio": 47
-    },
-    {
-     "period": "2025-12-01",
-     "ratio": 47
-    },
-    {
-     "period": "2026-01-01",
-     "ratio": 62.5
-    },
-    {
-     "period": "2026-02-01",
-     "ratio": 68.4
-    },
-    {
-     "period": "2026-03-01",
-     "ratio": 68.6
-    },
-    {
-     "period": "2026-04-01",
-     "ratio": 65.9
-    },
-    {
-     "period": "2026-05-01",
-     "ratio": 81.3
-    },
-    {
-     "period": "2026-06-01",
-     "ratio": 69.6
-    },
-    {
-     "period": "2026-07-01",
-     "ratio": 79.4
-    },
-    {
-     "period": "2026-08-01",
-     "ratio": 100
-    },
-    {
-     "period": "2026-09-01",
-     "ratio": 89.7
-    },
-    {
-     "period": "2026-10-01",
-     "ratio": 91.9
-    },
-    {
-     "period": "2026-11-01",
-     "ratio": 73.8
-    }
-   ],
-   "meaning": {
-    "citedTitles": [],
-    "questions": [],
-    "productNames": [
-     "발로란트 트래커 전적 검색 - 실시간 랭크, 리더보드, 요원 메타 | valking.gg"
-    ],
-    "priceMedian": null,
-    "priceSamples": 0
-   },
-   "serp": {
-    "sampledTitles": 10,
-    "exactTitleHits": 8,
-    "medianDaysAgo": 14,
-    "hasAiBriefing": false,
-    "aiBriefingSourceCount": 0,
-    "adCount": 0,
-    "slots": [
-     {
-      "rank": 1,
-      "title": "발로란트 트래커에서 내 전적이 안 보인다면?해결법 총정리",
-      "coverage": 1
-     },
-     {
-      "rank": 2,
-      "title": "발로란트 트래커 사용 방법 및 다운로드, 트래커 활용해서 랭크 올리기",
-      "coverage": 1
-     },
-     {
-      "rank": 3,
-      "title": "발로란트 트래커 사용법 밴 걱정 없이 전적검색 비공개까지 한 방에 정리",
-      "coverage": 1
-     },
-     {
-      "rank": 4,
-      "title": "\"전적이 왜 공개돼 있지?\" 동의한 적 있는 발로란트 opgg",
-      "coverage": 0.5
-     },
-     {
-      "rank": 5,
-      "title": "발로란트 트래커로 찾은 내 인생 요원! 제트보다 세이지가 승률 높다면?",
-      "coverage": 1
-     },
-     {
-      "rank": 6,
-      "title": "발로란트 트래커 다운로드 오버울프 사용법 설정",
-      "coverage": 1
-     }
-    ]
-   },
-   "demandSeriesCheckedAt": "2026-11-28T04:19:24.431Z",
-   "frontalSaturated": true,
-   "peakMonth": 8,
-   "peakMultiplier": 1.4,
-   "peakRecurring": false,
-   "peakVolume": 35095,
-   "peakConfidence": "작년엔 다른 달",
-   "effectiveVolume": 25900,
-   "preemptRank": 2,
-   "carried": true,
-   "money": {
-    "value": 70,
-    "tier": "none",
-    "pc": 70,
-    "mobile": 70
-   }
-  },
-  {
-   "serpSections": [
     "카페",
     "인플루언서",
     "파워링크",
@@ -57848,6 +57342,341 @@
     "pc": 70,
     "mobile": 70
    }
+  },
+  {
+   "serpSections": [
+    "파워링크",
+    "지식스니펫",
+    "인기글",
+    "웹사이트",
+    "이미지"
+   ],
+   "layoutBestFor": "kin",
+   "layoutHeadline": "지식iN 이 블로그보다 위에 뜬다 — 답변을 달아 내 채널로 끌어오는 편이 빠르다",
+   "layoutRanked": [
+    {
+     "surface": "kin",
+     "label": "지식iN 답변",
+     "position": 2
+    },
+    {
+     "surface": "naver-blog",
+     "label": "네이버 블로그·카페",
+     "position": 3
+    },
+    {
+     "surface": "wordpress",
+     "label": "워드프레스·자체 사이트",
+     "position": 4
+    }
+   ],
+   "layoutAdsOnTop": true,
+   "earlyMover": false,
+   "earlyMoverReasons": [],
+   "sectionsMeasured": true,
+   "intentSource": "serp",
+   "keyword": "인스타 폰트 변환",
+   "topic": "좋은글·이미지",
+   "tier": "golden-ratio",
+   "tierLabel": "황금 비율 — 검색량 > 문서수",
+   "openSlot": 8,
+   "searchVolume": 8270,
+   "documentCount": 6532,
+   "evidence": [
+    {
+     "code": "demand",
+     "text": "월 검색량 8,270 · 문서수 6,532"
+    },
+    {
+     "code": "ads",
+     "text": "상단 광고 2건 — 광고주가 돈을 넣는 검색어다"
+    },
+    {
+     "code": "open-slot",
+     "text": "상위 8번째 자리가 비어 있음"
+    },
+    {
+     "code": "contested",
+     "text": "상위 10개 중 정면으로 다룬 글 8건"
+    },
+    {
+     "code": "golden-ratio",
+     "text": "월 검색량 8,270 > 문서수 6,532 — 수요가 공급을 넘는 황금 비율"
+    },
+    {
+     "code": "not-realtime",
+     "text": "실시간 검색어에는 아직 없음"
+    },
+    {
+     "code": "ai-briefing",
+     "text": "AI 브리핑 없음 — 클릭이 글로 온다"
+    }
+   ],
+   "intentLabel": "거래",
+   "briefingRisk": null,
+   "regulatoryLabel": "",
+   "trendLabel": "에버그린",
+   "shortTermTrend": {
+    "status": "flat",
+    "ratio": 0.9493,
+    "measuredAt": "2026-12-24T02:45:22.934Z",
+    "windowEnd": "2026-12-23",
+    "series": [
+     {
+      "period": "2026-12-10",
+      "ratio": 82.53012
+     },
+     {
+      "period": "2026-12-11",
+      "ratio": 73.49397
+     },
+     {
+      "period": "2026-12-12",
+      "ratio": 84.63855
+     },
+     {
+      "period": "2026-12-13",
+      "ratio": 100
+     },
+     {
+      "period": "2026-12-14",
+      "ratio": 90.06024
+     },
+     {
+      "period": "2026-12-15",
+      "ratio": 80.12048
+     },
+     {
+      "period": "2026-12-16",
+      "ratio": 95.18072
+     },
+     {
+      "period": "2026-12-17",
+      "ratio": 66.26506
+     },
+     {
+      "period": "2026-12-18",
+      "ratio": 82.53012
+     },
+     {
+      "period": "2026-12-19",
+      "ratio": 75.6024
+     },
+     {
+      "period": "2026-12-20",
+      "ratio": 91.86746
+     },
+     {
+      "period": "2026-12-21",
+      "ratio": 87.9518
+     },
+     {
+      "period": "2026-12-22",
+      "ratio": 85.54216
+     },
+     {
+      "period": "2026-12-23",
+      "ratio": 85.54216
+     }
+    ]
+   },
+   "currentSource": null,
+   "seedKind": null,
+   "expansionWords": null,
+   "timing": "",
+   "monthsToPeak": null,
+   "timingGroup": "",
+   "titles": {
+    "seo": {
+     "text": "",
+     "frame": "generic",
+     "basis": "제목 제안 보류 — 구체적인 검색 질문과 출처 확인 필요"
+    },
+    "home": {
+     "text": "",
+     "frame": "generic",
+     "basis": "제목 제안 보류 — 구체적인 검색 질문과 출처 확인 필요"
+    }
+   },
+   "adsenseFit": false,
+   "adClicks": null,
+   "adCtrPc": null,
+   "adCtrMobile": null,
+   "adDepth": null,
+   "monetize": null,
+   "whySearch": null,
+   "brief": null,
+   "kinCount": null,
+   "kinTop": null,
+   "keywordPool": null,
+   "trend": null,
+   "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
+   "subKeywords": [],
+   "measuredAt": "2026-12-24T02:44:10.892Z",
+   "searchVolumeMeasuredAt": "2026-12-24T02:44:10.083Z",
+   "documentCountMeasuredAt": "2026-12-24T02:44:10.892Z",
+   "demandAsOf": "2026-12",
+   "latestVsPeakPct": 66,
+   "monthsSincePeak": 9,
+   "recencySummary": "2026-12 기준 최고치의 66% (정점은 9개월 전)",
+   "demandSeries": [
+    {
+     "period": "2024-12-01",
+     "ratio": 65.4
+    },
+    {
+     "period": "2025-01-01",
+     "ratio": 73.8
+    },
+    {
+     "period": "2025-02-01",
+     "ratio": 72.5
+    },
+    {
+     "period": "2025-03-01",
+     "ratio": 57.5
+    },
+    {
+     "period": "2025-04-01",
+     "ratio": 56
+    },
+    {
+     "period": "2025-05-01",
+     "ratio": 59.4
+    },
+    {
+     "period": "2025-06-01",
+     "ratio": 59.7
+    },
+    {
+     "period": "2025-07-01",
+     "ratio": 82.1
+    },
+    {
+     "period": "2025-08-01",
+     "ratio": 76.5
+    },
+    {
+     "period": "2025-09-01",
+     "ratio": 99
+    },
+    {
+     "period": "2025-10-01",
+     "ratio": 98.6
+    },
+    {
+     "period": "2025-11-01",
+     "ratio": 84.2
+    },
+    {
+     "period": "2025-12-01",
+     "ratio": 90.9
+    },
+    {
+     "period": "2026-01-01",
+     "ratio": 92.9
+    },
+    {
+     "period": "2026-02-01",
+     "ratio": 96.5
+    },
+    {
+     "period": "2026-03-01",
+     "ratio": 100
+    },
+    {
+     "period": "2026-04-01",
+     "ratio": 94.3
+    },
+    {
+     "period": "2026-05-01",
+     "ratio": 90.4
+    },
+    {
+     "period": "2026-06-01",
+     "ratio": 82.8
+    },
+    {
+     "period": "2026-07-01",
+     "ratio": 89.2
+    },
+    {
+     "period": "2026-08-01",
+     "ratio": 87
+    },
+    {
+     "period": "2026-09-01",
+     "ratio": 76.1
+    },
+    {
+     "period": "2026-10-01",
+     "ratio": 83.6
+    },
+    {
+     "period": "2026-11-01",
+     "ratio": 79.4
+    },
+    {
+     "period": "2026-12-01",
+     "ratio": 65.7
+    }
+   ],
+   "meaning": {
+    "citedTitles": [],
+    "questions": [],
+    "productNames": [],
+    "priceMedian": null,
+    "priceSamples": 0
+   },
+   "serp": {
+    "sampledTitles": 10,
+    "exactTitleHits": 8,
+    "medianDaysAgo": 21,
+    "hasAiBriefing": false,
+    "aiBriefingSourceCount": 0,
+    "adCount": 2,
+    "slots": [
+     {
+      "rank": 1,
+      "title": "인스타 글씨체 변환, 영어 필기체 폰트 사이트 프로필 적용 방법까지",
+      "coverage": 1
+     },
+     {
+      "rank": 2,
+      "title": "인스타 글씨체 변환 프로필 소개글 예쁘게 꾸미는 방법",
+      "coverage": 0.67
+     },
+     {
+      "rank": 3,
+      "title": "인스타 폰트 변환 사이트 영문 한글 글씨체 꾸미기와 복사 붙여넣기 방법",
+      "coverage": 1
+     },
+     {
+      "rank": 4,
+      "title": "인스타 폰트 변환, 프로필 글씨 예쁘게 바꾸는 방법",
+      "coverage": 1
+     },
+     {
+      "rank": 5,
+      "title": "인스타 폰트 변환 - 예쁜 글씨체로 소개 프로필 꾸미기",
+      "coverage": 1
+     },
+     {
+      "rank": 6,
+      "title": "인스타 글씨체 변환 사이트, 예쁜 영어 폰트 복사해서 쓰는 법",
+      "coverage": 1
+     }
+    ]
+   },
+   "demandSeriesCheckedAt": "2026-12-24T02:45:18.937Z",
+   "frontalSaturated": true,
+   "peakMonth": 3,
+   "peakMultiplier": 1.1,
+   "peakRecurring": false,
+   "peakVolume": 10416,
+   "peakConfidence": "작년엔 다른 달",
+   "effectiveVolume": 8270,
+   "preemptRank": 2
   },
   {
    "serpSections": [
@@ -58474,7 +58303,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -59087,7 +58916,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -60256,7 +60085,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -60711,7 +60540,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -63031,7 +62860,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -63688,7 +63517,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -63937,7 +63766,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -65376,317 +65205,6 @@
   {
    "serpSections": [
     "파워링크",
-    "인기글",
-    "지식스니펫",
-    "웹사이트",
-    "인플루언서",
-    "지식iN",
-    "이미지",
-    "카페"
-   ],
-   "layoutBestFor": "naver-blog",
-   "layoutHeadline": "블로그 글이 맨 위에 뜨는 화면 — 네이버 블로그로 붙는 자리다",
-   "layoutRanked": [
-    {
-     "surface": "naver-blog",
-     "label": "네이버 블로그·카페",
-     "position": 2
-    },
-    {
-     "surface": "kin",
-     "label": "지식iN 답변",
-     "position": 3
-    },
-    {
-     "surface": "wordpress",
-     "label": "워드프레스·자체 사이트",
-     "position": 4
-    }
-   ],
-   "layoutAdsOnTop": true,
-   "earlyMover": false,
-   "earlyMoverReasons": [],
-   "sectionsMeasured": true,
-   "intentSource": "serp",
-   "keyword": "인스타 폰트 변환",
-   "topic": "좋은글·이미지",
-   "tier": "golden-ratio",
-   "tierLabel": "황금 비율 — 검색량 > 문서수",
-   "openSlot": 4,
-   "searchVolume": 7940,
-   "documentCount": 6460,
-   "evidence": [
-    {
-     "code": "demand",
-     "text": "월 검색량 7,940 · 문서수 6,460"
-    },
-    {
-     "code": "ads",
-     "text": "상단 광고 2건 — 광고주가 돈을 넣는 검색어다"
-    },
-    {
-     "code": "open-slot",
-     "text": "상위 4번째 자리가 비어 있음"
-    },
-    {
-     "code": "contested",
-     "text": "상위 10개 중 정면으로 다룬 글 7건"
-    },
-    {
-     "code": "golden-ratio",
-     "text": "월 검색량 7,940 > 문서수 6,460 — 수요가 공급을 넘는 황금 비율"
-    },
-    {
-     "code": "not-realtime",
-     "text": "실시간 검색어에는 아직 없음"
-    },
-    {
-     "code": "ai-briefing",
-     "text": "AI 브리핑 없음 — 클릭이 글로 온다"
-    }
-   ],
-   "intentLabel": "정보",
-   "briefingRisk": "low",
-   "regulatoryLabel": "",
-   "trendLabel": "에버그린",
-   "shortTermTrend": {
-    "status": "unknown",
-    "ratio": null,
-    "measuredAt": null,
-    "windowEnd": "2026-11-27",
-    "series": []
-   },
-   "currentSource": null,
-   "seedKind": null,
-   "expansionWords": null,
-   "timing": "",
-   "monthsToPeak": 0,
-   "timingGroup": "연중 상시",
-   "titles": {
-    "seo": {
-     "text": "",
-     "frame": "generic",
-     "basis": "제목 제안 보류 — 구체적인 검색 질문과 출처 확인 필요"
-    },
-    "home": {
-     "text": "",
-     "frame": "generic",
-     "basis": "제목 제안 보류 — 구체적인 검색 질문과 출처 확인 필요"
-    }
-   },
-   "adsenseFit": true,
-   "adClicks": 12.6,
-   "adCtrPc": 0,
-   "adCtrMobile": 0.19,
-   "adDepth": 2,
-   "monetize": null,
-   "whySearch": null,
-   "brief": null,
-   "kinCount": 574,
-   "kinTop": [
-    {
-     "title": "인스타 일본어 글씨체",
-     "link": "https://kin.naver.com/qna/detail.naver?dirId=1061203&docId=494808330&answerNo=1",
-     "views": 867,
-     "answers": 1
-    },
-    {
-     "title": "인스타 폰트 이것좀 제발 알려주세요",
-     "link": "https://kin.naver.com/qna/detail.naver?dirId=1061203&docId=495474772&answerNo=2",
-     "views": 311,
-     "answers": 2
-    },
-    {
-     "title": "인스타 태그 폰트",
-     "link": "https://kin.naver.com/qna/detail.naver?dirId=31402&docId=496013459&answerNo=2",
-     "views": 69,
-     "answers": 2
-    },
-    {
-     "title": "쇼핑몰 인스타 피드 꾸미기",
-     "link": "https://kin.naver.com/qna/detail.naver?dirId=1061203&docId=495623539&answerNo=1",
-     "views": 43,
-     "answers": 3
-    }
-   ],
-   "kinMode": "date-views-v2",
-   "keywordPool": null,
-   "trend": null,
-   "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
-   "subKeywords": [],
-   "measuredAt": "2026-11-23T00:11:18.290Z",
-   "demandAsOf": "2026-11",
-   "latestVsPeakPct": 58,
-   "monthsSincePeak": 8,
-   "recencySummary": "2026-11 기준 최고치의 58% (정점은 8개월 전)",
-   "demandSeries": [
-    {
-     "period": "2024-11-01",
-     "ratio": 60.9
-    },
-    {
-     "period": "2024-12-01",
-     "ratio": 65.4
-    },
-    {
-     "period": "2025-01-01",
-     "ratio": 73.8
-    },
-    {
-     "period": "2025-02-01",
-     "ratio": 72.5
-    },
-    {
-     "period": "2025-03-01",
-     "ratio": 57.5
-    },
-    {
-     "period": "2025-04-01",
-     "ratio": 56
-    },
-    {
-     "period": "2025-05-01",
-     "ratio": 59.4
-    },
-    {
-     "period": "2025-06-01",
-     "ratio": 59.7
-    },
-    {
-     "period": "2025-07-01",
-     "ratio": 82.1
-    },
-    {
-     "period": "2025-08-01",
-     "ratio": 76.5
-    },
-    {
-     "period": "2025-09-01",
-     "ratio": 99
-    },
-    {
-     "period": "2025-10-01",
-     "ratio": 98.6
-    },
-    {
-     "period": "2025-11-01",
-     "ratio": 84.2
-    },
-    {
-     "period": "2025-12-01",
-     "ratio": 90.9
-    },
-    {
-     "period": "2026-01-01",
-     "ratio": 92.9
-    },
-    {
-     "period": "2026-02-01",
-     "ratio": 96.5
-    },
-    {
-     "period": "2026-03-01",
-     "ratio": 100
-    },
-    {
-     "period": "2026-04-01",
-     "ratio": 94.3
-    },
-    {
-     "period": "2026-05-01",
-     "ratio": 90.4
-    },
-    {
-     "period": "2026-06-01",
-     "ratio": 82.8
-    },
-    {
-     "period": "2026-07-01",
-     "ratio": 89.2
-    },
-    {
-     "period": "2026-08-01",
-     "ratio": 87
-    },
-    {
-     "period": "2026-09-01",
-     "ratio": 76.1
-    },
-    {
-     "period": "2026-10-01",
-     "ratio": 83.6
-    },
-    {
-     "period": "2026-11-01",
-     "ratio": 58.5
-    }
-   ],
-   "meaning": {
-    "citedTitles": [],
-    "questions": [],
-    "productNames": [],
-    "priceMedian": null,
-    "priceSamples": 0
-   },
-   "serp": {
-    "sampledTitles": 10,
-    "exactTitleHits": 7,
-    "medianDaysAgo": 21,
-    "hasAiBriefing": false,
-    "aiBriefingSourceCount": 0,
-    "adCount": 2,
-    "slots": [
-     {
-      "rank": 1,
-      "title": "인스타 폰트 변환 이렇게 쉽다고? 프로필 이름부터 소개글까지 예쁘게 꾸미는 법",
-      "coverage": 1
-     },
-     {
-      "rank": 2,
-      "title": "인스타 폰트 변환, 프로필 글씨 예쁘게 바꾸는 방법",
-      "coverage": 1
-     },
-     {
-      "rank": 3,
-      "title": "[IT인사이트] 인스타그램 폰트변환 완벽 가이드: 프로필·게시글 글씨체 바꾸는 방법부터 주의할 점까지",
-      "coverage": 1
-     },
-     {
-      "rank": 4,
-      "title": "인스타 프로필 글씨체 바꾸는 법, 한글 이름·소개글까지 3분",
-      "coverage": 0.33
-     },
-     {
-      "rank": 5,
-      "title": "인스타 폰트 변환 - 예쁜 글씨체로 소개 프로필 꾸미기",
-      "coverage": 1
-     },
-     {
-      "rank": 6,
-      "title": "인스타 글씨체 바꾸는 법, 프로필 소개글에 예쁜 폰트 넣는 방법",
-      "coverage": 0.67
-     }
-    ]
-   },
-   "money": {
-    "value": 170,
-    "tier": "low",
-    "pc": 80,
-    "mobile": 170
-   },
-   "frontalSaturated": false,
-   "peakMonth": 3,
-   "peakMultiplier": 1.1,
-   "peakRecurring": false,
-   "peakVolume": 13573,
-   "peakConfidence": "작년엔 다른 달",
-   "effectiveVolume": 7940,
-   "preemptRank": 3,
-   "carried": true
-  },
-  {
-   "serpSections": [
-    "파워링크",
     "인플루언서",
     "카페",
     "이미지",
@@ -66037,7 +65555,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -66806,7 +66324,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -68694,7 +68212,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -68989,7 +68507,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -70143,7 +69661,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -75197,293 +74715,6 @@
   },
   {
    "serpSections": [
-    "파워링크",
-    "AI브리핑",
-    "인플루언서",
-    "카페",
-    "지식스니펫",
-    "AI추천",
-    "이미지"
-   ],
-   "layoutBestFor": "naver-blog",
-   "layoutHeadline": "블로그 글이 맨 위에 뜨는 화면 — 네이버 블로그로 붙는 자리다",
-   "layoutRanked": [
-    {
-     "surface": "naver-blog",
-     "label": "네이버 블로그·카페",
-     "position": 3
-    },
-    {
-     "surface": "kin",
-     "label": "지식iN 답변",
-     "position": 5
-    }
-   ],
-   "layoutAdsOnTop": true,
-   "earlyMover": false,
-   "earlyMoverReasons": [],
-   "sectionsMeasured": true,
-   "intentSource": "serp",
-   "keyword": "기탄수학 단계표",
-   "topic": "어학·외국어",
-   "tier": "contested",
-   "tierLabel": "경합 — 정면 대응 있음",
-   "openSlot": 7,
-   "searchVolume": 1740,
-   "documentCount": 5377,
-   "evidence": [
-    {
-     "code": "demand",
-     "text": "월 검색량 1,740 · 문서수 5,377"
-    },
-    {
-     "code": "ads",
-     "text": "상단 광고 4건 — 광고주가 돈을 넣는 검색어다"
-    },
-    {
-     "code": "open-slot",
-     "text": "상위 7번째 자리가 비어 있음"
-    },
-    {
-     "code": "contested",
-     "text": "상위 10개 중 정면으로 다룬 글 1건"
-    },
-    {
-     "code": "not-realtime",
-     "text": "실시간 검색어에는 아직 없음"
-    },
-    {
-     "code": "ai-briefing",
-     "text": "AI 브리핑이 떠 있고 3개 글을 인용 중"
-    }
-   ],
-   "intentLabel": "거래",
-   "briefingRisk": null,
-   "regulatoryLabel": "",
-   "trendLabel": "상승세",
-   "shortTermTrend": {
-    "status": "unknown",
-    "ratio": null,
-    "measuredAt": null,
-    "windowEnd": null,
-    "series": []
-   },
-   "currentSource": null,
-   "seedKind": null,
-   "expansionWords": null,
-   "timing": "",
-   "monthsToPeak": null,
-   "timingGroup": "",
-   "titles": {
-    "seo": {
-     "text": "",
-     "frame": "generic",
-     "basis": "제목 제안 보류 — 구체적인 검색 질문과 출처 확인 필요"
-    },
-    "home": {
-     "text": "",
-     "frame": "generic",
-     "basis": "제목 제안 보류 — 구체적인 검색 질문과 출처 확인 필요"
-    }
-   },
-   "adsenseFit": false,
-   "adClicks": 29,
-   "adCtrPc": 0.8,
-   "adCtrMobile": 2.03,
-   "adDepth": 5,
-   "monetize": null,
-   "whySearch": null,
-   "brief": null,
-   "kinCount": null,
-   "kinTop": null,
-   "keywordPool": null,
-   "trend": null,
-   "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
-   "subKeywords": [],
-   "measuredAt": "2026-11-10T04:21:09.837Z",
-   "searchVolumeMeasuredAt": "2026-11-10T04:21:08.934Z",
-   "documentCountMeasuredAt": "2026-11-10T04:21:09.837Z",
-   "demandAsOf": "2026-11",
-   "latestVsPeakPct": 15,
-   "monthsSincePeak": 10,
-   "recencySummary": "2026-11 기준 최고치의 15% (정점은 10개월 전)",
-   "demandSeries": [
-    {
-     "period": "2024-11-01",
-     "ratio": 2.5
-    },
-    {
-     "period": "2024-12-01",
-     "ratio": 3.7
-    },
-    {
-     "period": "2025-01-01",
-     "ratio": 5.7
-    },
-    {
-     "period": "2025-02-01",
-     "ratio": 5
-    },
-    {
-     "period": "2025-03-01",
-     "ratio": 10.4
-    },
-    {
-     "period": "2025-04-01",
-     "ratio": 8.6
-    },
-    {
-     "period": "2025-05-01",
-     "ratio": 9.6
-    },
-    {
-     "period": "2025-06-01",
-     "ratio": 9.3
-    },
-    {
-     "period": "2025-07-01",
-     "ratio": 14.7
-    },
-    {
-     "period": "2025-08-01",
-     "ratio": 22.2
-    },
-    {
-     "period": "2025-09-01",
-     "ratio": 16.3
-    },
-    {
-     "period": "2025-10-01",
-     "ratio": 13
-    },
-    {
-     "period": "2025-11-01",
-     "ratio": 13.2
-    },
-    {
-     "period": "2025-12-01",
-     "ratio": 23.5
-    },
-    {
-     "period": "2026-01-01",
-     "ratio": 100
-    },
-    {
-     "period": "2026-02-01",
-     "ratio": 66.6
-    },
-    {
-     "period": "2026-03-01",
-     "ratio": 79.9
-    },
-    {
-     "period": "2026-04-01",
-     "ratio": 59.9
-    },
-    {
-     "period": "2026-05-01",
-     "ratio": 50.6
-    },
-    {
-     "period": "2026-06-01",
-     "ratio": 57.9
-    },
-    {
-     "period": "2026-07-01",
-     "ratio": 75
-    },
-    {
-     "period": "2026-08-01",
-     "ratio": 64.8
-    },
-    {
-     "period": "2026-09-01",
-     "ratio": 46.1
-    },
-    {
-     "period": "2026-10-01",
-     "ratio": 54.1
-    },
-    {
-     "period": "2026-11-01",
-     "ratio": 15.5
-    }
-   ],
-   "meaning": {
-    "citedTitles": [
-     "기탄수학 단계표 순서 연산 습관 잡는 장단점 활용법",
-     "기탄수학 단계별 연령·학년 정리｜48개월 아들의 A단계 완주 이야기",
-     "기탄수학 단원별 세부 목차 (A~O단계 전부)(하루 페이지 권장량O)"
-    ],
-    "questions": [],
-    "productNames": [],
-    "priceMedian": 25000,
-    "priceSamples": 4
-   },
-   "serp": {
-    "sampledTitles": 10,
-    "exactTitleHits": 1,
-    "medianDaysAgo": 21,
-    "hasAiBriefing": true,
-    "aiBriefingSourceCount": 3,
-    "adCount": 4,
-    "slots": [
-     {
-      "rank": 1,
-      "title": "기탄수학 단계별 목차 A~M｜A-1부터 M-5까지 한눈에 정리",
-      "coverage": 0.83
-     },
-     {
-      "rank": 2,
-      "title": "기탄수학 단계별 연령·학년 정리｜48개월 아들의 A단계 완주 이야기",
-      "coverage": 0.83
-     },
-     {
-      "rank": 3,
-      "title": "기탄수학 단계표 순서 연산 습관 잡는 장단점 활용법",
-      "coverage": 1
-     },
-     {
-      "rank": 4,
-      "title": "기탄수학 단원별 세부 목차 (A~O단계 전부)(하루 페이지 권장량O)",
-      "coverage": 0.83
-     },
-     {
-      "rank": 5,
-      "title": "기탄수학 E단계 1권",
-      "coverage": 0.83
-     },
-     {
-      "rank": 6,
-      "title": "기탄수학 A~O단계 총정리｜초등·중등·고등 몇 학년 과정일까? 학교 수학 진도 비교",
-      "coverage": 0.83
-     }
-    ]
-   },
-   "demandSeriesCheckedAt": "2026-11-10T04:28:52.198Z",
-   "frontalSaturated": false,
-   "peakMonth": 1,
-   "peakMultiplier": 1.7,
-   "peakRecurring": false,
-   "peakVolume": 11226,
-   "peakConfidence": "작년엔 다른 달",
-   "effectiveVolume": 1740,
-   "preemptRank": 3,
-   "carried": true,
-   "money": {
-    "value": 580,
-    "tier": "low",
-    "pc": 170,
-    "mobile": 580
-   },
-   "revalidation": {
-    "status": "rejected",
-    "checkedAt": "2026-11-28T04:09:39.316Z",
-    "reason": "최근 검색결과 재검증에서 추천 조건을 충족하지 못했습니다."
-   }
-  },
-  {
-   "serpSections": [
     "AI브리핑",
     "카페",
     "지식스니펫",
@@ -76111,7 +75342,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -76433,7 +75664,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-26",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -76873,7 +76104,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-26",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -77160,7 +76391,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-26",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -77608,7 +76839,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -79048,7 +78279,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -81171,7 +80402,8 @@
    "frontalSaturated": false,
    "effectiveVolume": 1050,
    "peakConfidence": "",
-   "preemptRank": 3
+   "preemptRank": 3,
+   "carried": true
   },
   {
    "serpSections": [
@@ -82052,7 +81284,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -82579,7 +81811,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -82845,7 +82077,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -83364,8 +82596,8 @@
    "carried": true,
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-10T04:20:52.785Z",
-    "reason": "최근 검색결과 재검증에서 추천 조건을 충족하지 못했습니다."
+    "checkedAt": "2026-12-24T02:43:44.465Z",
+    "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
   {
@@ -83447,7 +82679,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -83701,7 +82933,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-26",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -83995,7 +83227,12 @@
    "peakConfidence": "작년엔 다른 달",
    "effectiveVolume": 890,
    "preemptRank": 3,
-   "carried": true
+   "carried": true,
+   "revalidation": {
+    "status": "rejected",
+    "checkedAt": "2026-12-24T02:43:49.347Z",
+    "reason": "최근 검색결과 재검증에서 추천 조건을 충족하지 못했습니다."
+   }
   },
   {
    "serpSections": [
@@ -84708,7 +83945,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -84984,7 +84221,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -86132,7 +85369,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-26",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -89961,7 +89198,7 @@
    "carried": true,
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-28T04:09:49.526Z",
+    "checkedAt": "2026-12-24T02:44:09.221Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -91328,7 +90565,8 @@
    "peakVolume": 1335,
    "peakConfidence": "1년치만 봄",
    "effectiveVolume": 670,
-   "preemptRank": 3
+   "preemptRank": 3,
+   "carried": true
   },
   {
    "serpSections": [
@@ -91400,7 +90638,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -92114,8 +91352,7 @@
     "웹사이트",
     "파워링크",
     "지식스니펫",
-    "인기글",
-    "인플루언서"
+    "인기글"
    ],
    "layoutBestFor": "wordpress",
    "layoutHeadline": "웹사이트가 블로그보다 위에 뜬다 — 워드프레스·자체 사이트가 유리하다",
@@ -92145,13 +91382,13 @@
    "topic": "게임",
    "tier": "page1-weak",
    "tierLabel": "1페이지에 빈자리 (실시간 노출 중)",
-   "openSlot": 7,
+   "openSlot": 10,
    "searchVolume": 660,
-   "documentCount": 285,
+   "documentCount": 284,
    "evidence": [
     {
      "code": "demand",
-     "text": "월 검색량 660 · 문서수 285"
+     "text": "월 검색량 660 · 문서수 284"
     },
     {
      "code": "ads",
@@ -92159,7 +91396,7 @@
     },
     {
      "code": "open-slot",
-     "text": "상위 7번째 자리가 비어 있음"
+     "text": "상위 10번째 자리가 비어 있음"
     },
     {
      "code": "empty-field",
@@ -92167,7 +91404,7 @@
     },
     {
      "code": "golden-ratio",
-     "text": "월 검색량 660 > 문서수 285 — 수요가 공급을 넘는 황금 비율"
+     "text": "월 검색량 660 > 문서수 284 — 수요가 공급을 넘는 황금 비율"
     },
     {
      "code": "not-realtime",
@@ -92175,26 +91412,83 @@
     },
     {
      "code": "ai-briefing",
-     "text": "AI 브리핑이 떠 있고 4개 글을 인용 중"
+     "text": "AI 브리핑이 떠 있고 5개 글을 인용 중"
     }
    ],
    "intentLabel": "거래",
-   "briefingRisk": "low",
+   "briefingRisk": null,
    "regulatoryLabel": "",
    "trendLabel": "상승세",
    "shortTermTrend": {
-    "status": "unknown",
-    "ratio": null,
-    "measuredAt": null,
-    "windowEnd": "2026-11-26",
-    "series": []
+    "status": "flat",
+    "ratio": 0.9712,
+    "measuredAt": "2026-12-24T02:45:22.934Z",
+    "windowEnd": "2026-12-23",
+    "series": [
+     {
+      "period": "2026-12-10",
+      "ratio": 64.70588
+     },
+     {
+      "period": "2026-12-11",
+      "ratio": 55.88235
+     },
+     {
+      "period": "2026-12-12",
+      "ratio": 58.82352
+     },
+     {
+      "period": "2026-12-13",
+      "ratio": 47.05882
+     },
+     {
+      "period": "2026-12-14",
+      "ratio": 61.7647
+     },
+     {
+      "period": "2026-12-15",
+      "ratio": 58.82352
+     },
+     {
+      "period": "2026-12-16",
+      "ratio": 61.7647
+     },
+     {
+      "period": "2026-12-17",
+      "ratio": 47.05882
+     },
+     {
+      "period": "2026-12-18",
+      "ratio": 52.94117
+     },
+     {
+      "period": "2026-12-19",
+      "ratio": 67.64705
+     },
+     {
+      "period": "2026-12-20",
+      "ratio": 76.47058
+     },
+     {
+      "period": "2026-12-21",
+      "ratio": 41.17647
+     },
+     {
+      "period": "2026-12-22",
+      "ratio": 52.94117
+     },
+     {
+      "period": "2026-12-23",
+      "ratio": 58.82352
+     }
+    ]
    },
    "currentSource": null,
    "seedKind": null,
    "expansionWords": null,
    "timing": "",
-   "monthsToPeak": 0,
-   "timingGroup": "지금 뜨는 중",
+   "monthsToPeak": null,
+   "timingGroup": "",
    "titles": {
     "seo": {
      "text": "",
@@ -92208,10 +91502,10 @@
     }
    },
    "adsenseFit": false,
-   "adClicks": 0,
-   "adCtrPc": 0,
-   "adCtrMobile": 0,
-   "adDepth": 1,
+   "adClicks": null,
+   "adCtrPc": null,
+   "adCtrMobile": null,
+   "adDepth": null,
    "monetize": null,
    "whySearch": null,
    "brief": null,
@@ -92255,11 +91549,13 @@
    },
    "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
    "subKeywords": [],
-   "measuredAt": "2026-11-27T00:04:50.228Z",
-   "demandAsOf": "2026-11",
-   "latestVsPeakPct": 29,
-   "monthsSincePeak": 5,
-   "recencySummary": "2026-11 기준 최고치의 29% (정점은 5개월 전)",
+   "measuredAt": "2026-12-24T02:43:47.408Z",
+   "searchVolumeMeasuredAt": "2026-12-24T02:43:45.362Z",
+   "documentCountMeasuredAt": "2026-12-24T02:43:47.408Z",
+   "demandAsOf": "2026-12",
+   "latestVsPeakPct": 25,
+   "monthsSincePeak": 6,
+   "recencySummary": "2026-12 기준 최고치의 25% (정점은 6개월 전)",
    "demandSeries": [
     {
      "period": "2025-04-01",
@@ -92327,18 +91623,20 @@
     },
     {
      "period": "2026-11-01",
-     "ratio": 29.5
+     "ratio": 34.1
+    },
+    {
+     "period": "2026-12-01",
+     "ratio": 24.5
     }
    ],
    "meaning": {
     "citedTitles": [
      "Poki (포키) - 무료 온라인 게임 - 지금 플레이하세요!",
-     "Poki - Google Play",
-     "포키 무료게임 바로가기 (+ 설치 없이 하는 법, 계정 저장 기준)"
+     "포키 무료게임 사이트 안내 및 인기게임 top.5",
+     "포키 무료게임하기 POKI 사이트 링크"
     ],
-    "questions": [
-     "Poki Games FF는 응용 프로그램 없이도 무료 발사를 할 수 있습니까?"
-    ],
+    "questions": [],
     "productNames": [],
     "priceMedian": null,
     "priceSamples": 0
@@ -92346,58 +91644,52 @@
    "serp": {
     "sampledTitles": 10,
     "exactTitleHits": 0,
-    "medianDaysAgo": 14,
+    "medianDaysAgo": 6,
     "hasAiBriefing": true,
-    "aiBriefingSourceCount": 4,
+    "aiBriefingSourceCount": 5,
     "adCount": 1,
     "slots": [
      {
       "rank": 1,
-      "title": "POKI 포키 무료게임 하는 방법, PC·모바일 접속과 계정 저장",
+      "title": "[리뷰] 포키(Poki) 무료게임 추천, 설치 없이 즐기는 인기 웹게임과 저장 주의사항",
       "coverage": 0.75
      },
      {
       "rank": 2,
-      "title": "포키 무료게임 바로가기 (+ 설치 없이 하는 법, 계정 저장 기준)",
+      "title": "무료게임 POKI 포키 바로가기 | 계정 저장 기준 확인 방법",
       "coverage": 0.75
      },
      {
       "rank": 3,
-      "title": "포키 무료게임 사이트 안내 및 인기게임 top.5",
-      "coverage": 0.75
-     },
-     {
-      "rank": 4,
-      "title": "무료게임 포키(Poki) 를 소개해요",
-      "coverage": 0.75
-     },
-     {
-      "rank": 5,
       "title": "포키 무료 게임바로가기 https://poki.com/kr",
       "coverage": 0.75
      },
      {
+      "rank": 4,
+      "title": "포키 무료게임 바로가기 (+ 설치 없이 하는 법, 계정 저장 기준)",
+      "coverage": 0.75
+     },
+     {
+      "rank": 5,
+      "title": "포키 무료게임 사이트 안내 및 인기게임 top.5",
+      "coverage": 0.75
+     },
+     {
       "rank": 6,
-      "title": "[포키] Poki라는 무료게임 사이트를 소개합니다",
+      "title": "무료게임 포키(Poki) 를 소개해요",
       "coverage": 0.75
      }
     ]
    },
-   "money": {
-    "value": 70,
-    "tier": "none",
-    "pc": 70,
-    "mobile": 70
-   },
+   "demandSeriesCheckedAt": "2026-12-24T02:45:18.937Z",
    "frontalSaturated": false,
    "peakMonth": 6,
    "peakMultiplier": 2.3,
    "peakRecurring": null,
-   "peakVolume": 2237,
+   "peakVolume": 1935,
    "peakConfidence": "1년치만 봄",
    "effectiveVolume": 660,
-   "preemptRank": 3,
-   "carried": true
+   "preemptRank": 3
   },
   {
    "serpSections": [
@@ -93082,7 +92374,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -93781,7 +93073,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -94610,7 +93902,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-26",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -95650,7 +94942,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -96398,7 +95690,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -98334,7 +97626,7 @@
    "carried": true,
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-10T04:21:02.174Z",
+    "checkedAt": "2026-12-24T02:43:55.096Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -98643,7 +97935,7 @@
    "carried": true,
    "revalidation": {
     "status": "rejected",
-    "checkedAt": "2026-11-28T04:09:29.308Z",
+    "checkedAt": "2026-12-24T02:43:51.507Z",
     "reason": "월 검색량이 추천 기준보다 낮아졌습니다."
    }
   },
@@ -99392,7 +98684,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -99954,7 +99246,8 @@
    "peakVolume": 1171,
    "peakConfidence": "2년 반복 확인",
    "effectiveVolume": 500,
-   "preemptRank": 3
+   "preemptRank": 3,
+   "carried": true
   },
   {
    "serpSections": [
@@ -100891,7 +100184,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-27",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -101490,7 +100783,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -104661,7 +103954,7 @@
     "status": "unknown",
     "ratio": null,
     "measuredAt": null,
-    "windowEnd": "2026-11-29",
+    "windowEnd": null,
     "series": []
    },
    "currentSource": null,
@@ -105350,243 +104643,225 @@
    }
   }
  ],
- "trendCandidates": [],
+ "trendCandidates": [
+  {
+   "keyword": "혼인지원금",
+   "topic": "사회·정치",
+   "searchVolume": 5540,
+   "documentCount": 315700,
+   "measuredAt": "2026-12-24T02:44:25.894Z",
+   "shortTermTrend": {
+    "status": "rising",
+    "ratio": 3.0301,
+    "measuredAt": "2026-12-24T02:45:22.934Z",
+    "windowEnd": "2026-12-23",
+    "series": [
+     {
+      "period": "2026-12-10",
+      "ratio": 10.42253
+     },
+     {
+      "period": "2026-12-11",
+      "ratio": 9.29577
+     },
+     {
+      "period": "2026-12-12",
+      "ratio": 5.07042
+     },
+     {
+      "period": "2026-12-13",
+      "ratio": 6.66666
+     },
+     {
+      "period": "2026-12-14",
+      "ratio": 13.89671
+     },
+     {
+      "period": "2026-12-15",
+      "ratio": 9.85915
+     },
+     {
+      "period": "2026-12-16",
+      "ratio": 19.62441
+     },
+     {
+      "period": "2026-12-17",
+      "ratio": 14.55399
+     },
+     {
+      "period": "2026-12-18",
+      "ratio": 9.95305
+     },
+     {
+      "period": "2026-12-19",
+      "ratio": 4.03755
+     },
+     {
+      "period": "2026-12-20",
+      "ratio": 5.5399
+     },
+     {
+      "period": "2026-12-21",
+      "ratio": 13.89671
+     },
+     {
+      "period": "2026-12-22",
+      "ratio": 100
+     },
+     {
+      "period": "2026-12-23",
+      "ratio": 78.77934
+     }
+    ]
+   },
+   "money": null,
+   "currentSource": {
+    "keyword": "혼인지원금",
+    "topic": "비즈니스·경제",
+    "kind": "current-brief",
+    "sourceAt": "2026-12-17T09:30:00.000Z",
+    "sourceUrl": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452529"
+   },
+   "sampledTitles": 10,
+   "facingPosts": 10,
+   "reason": "문서수 315,700 — 검색량 5,540의 57배라 소음이 너무 두껍다",
+   "note": "문서수 315,700 — 검색량 5,540의 57배라 소음이 너무 두껍다",
+   "sourceUrl": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452529",
+   "serp": {
+    "sampledTitles": 10,
+    "exactTitleHits": 10,
+    "topTitles": [
+     "결혼하면 100만원 받는다? 2027년 혼인지원금 대상과 조건",
+     "2027 혼인지원금 100만원, 혼인신고 올해 할까 내년에 할까?",
+     "2027년 혼인지원금 100만원, 지급시기와 조건, 신청방법은?",
+     "27년 신혼부부 정부지원금 총정리 | 혼인지원금, 아동기본수당",
+     "2027년 혼인지원금 100만원, 지급 대상과 신청 시기는 언제부터?",
+     "혼인지원금 100만 원, 저는 받을 수 있나요? 12월에 혼인신고한 부부는 얼마 손해일까?",
+     "혼인신고하면 100만원 준다고? 2027년 혼인지원금 지급 기준",
+     "2027년 혼인지원금 100만원, 소득 및 나이 제한도 없다? (ft. 지급일)",
+     "2026vs2027 결혼 혜택 비교! 혼인지원금 100만 원, 출산지원금 최대 2,000만 원, 27년 아동수당 총정리",
+     "1월에 혼인신고해도 받을까? 2027 혼인지원금 100만 원 하반기 지급 기준"
+    ]
+   },
+   "serpSections": [
+    "파워링크",
+    "AI브리핑",
+    "뉴스",
+    "인기글",
+    "지식스니펫",
+    "웹사이트",
+    "이미지"
+   ],
+   "monetize": null
+  }
+ ],
  "reference": [
   {
-   "keyword": "이혼서류 양식 받는곳",
-   "topic": "비즈니스·경제",
-   "searchVolume": 8500,
-   "documentCount": 8903,
-   "adCount": 10,
-   "facingPosts": 4,
-   "sampledTitles": 10,
-   "note": "상위 10개 중 4개가 이미 정면으로 다뤘습니다",
-   "intentLabel": "",
-   "trendLabel": "",
-   "recencySummary": "",
-   "demandAsOf": null,
-   "measuredAt": "2026-12-24T02:01:31.219Z"
-  },
-  {
-   "keyword": "알바 근로계약서 양식",
-   "topic": "비즈니스·경제",
-   "searchVolume": 620,
-   "documentCount": 8641,
-   "adCount": 10,
-   "facingPosts": 7,
-   "sampledTitles": 10,
-   "note": "상위 10개 중 7개가 이미 정면으로 다뤘습니다",
-   "intentLabel": "",
-   "trendLabel": "",
-   "recencySummary": "",
-   "demandAsOf": null,
-   "measuredAt": "2026-12-24T02:01:34.112Z"
-  },
-  {
-   "keyword": "연금저축 IRP 세액공제",
-   "topic": "비즈니스·경제",
-   "searchVolume": 1930,
-   "documentCount": 237718,
-   "adCount": 7,
-   "facingPosts": 10,
-   "sampledTitles": 10,
-   "note": "상위 10개 중 10개가 이미 정면으로 다뤘습니다",
-   "intentLabel": "",
-   "trendLabel": "",
-   "recencySummary": "",
-   "demandAsOf": null,
-   "measuredAt": "2026-12-24T02:02:01.446Z"
-  },
-  {
-   "keyword": "국민연금",
-   "topic": "주제 선택 안 함",
-   "searchVolume": 310900,
-   "documentCount": 2167580,
-   "adCount": 1,
-   "facingPosts": 10,
-   "sampledTitles": 10,
-   "note": "상위 10개 중 10개가 이미 정면으로 다뤘습니다",
-   "intentLabel": "",
-   "trendLabel": "",
-   "recencySummary": "",
-   "demandAsOf": null,
-   "measuredAt": "2026-12-24T02:02:05.358Z"
-  },
-  {
-   "keyword": "주택청약 소득공제",
-   "topic": "비즈니스·경제",
-   "searchVolume": 1310,
-   "documentCount": 181681,
-   "adCount": 3,
-   "facingPosts": 10,
-   "sampledTitles": 10,
-   "note": "상위 10개 중 10개가 이미 정면으로 다뤘습니다",
-   "intentLabel": "",
-   "trendLabel": "",
-   "recencySummary": "",
-   "demandAsOf": null,
-   "measuredAt": "2026-12-24T02:02:06.511Z"
-  },
-  {
-   "keyword": "아이맞이지원금",
-   "topic": "비즈니스·경제",
-   "searchVolume": 19070,
-   "documentCount": 132128,
-   "adCount": 0,
-   "facingPosts": 10,
-   "sampledTitles": 10,
-   "note": "상위 10개 중 10개가 이미 정면으로 다뤘습니다",
-   "intentLabel": "",
-   "trendLabel": "",
-   "recencySummary": "",
-   "demandAsOf": null,
-   "measuredAt": "2026-12-24T02:02:07.747Z"
-  },
-  {
-   "keyword": "리드코프 대출 후기",
-   "topic": "주제 선택 안 함",
-   "searchVolume": 1080,
-   "documentCount": 1941,
-   "adCount": 1,
-   "facingPosts": 5,
-   "sampledTitles": 10,
-   "note": "상위 10개 중 5개가 이미 정면으로 다뤘습니다",
-   "intentLabel": "",
-   "trendLabel": "",
-   "recencySummary": "",
-   "demandAsOf": null,
-   "measuredAt": "2026-12-24T02:01:30.083Z"
-  },
-  {
-   "keyword": "인천 산후조리원 지원금",
-   "topic": "육아·결혼",
-   "searchVolume": 740,
-   "documentCount": 9564,
-   "adCount": 1,
-   "facingPosts": 0,
-   "sampledTitles": 10,
-   "note": "상위 10개 중 9개가 비슷한 내용을 다뤘습니다",
-   "intentLabel": "",
-   "trendLabel": "",
-   "recencySummary": "",
-   "demandAsOf": null,
-   "measuredAt": "2026-12-24T02:01:32.375Z"
-  },
-  {
-   "keyword": "임영웅 김해",
-   "topic": "영화",
-   "searchVolume": 1530,
-   "documentCount": 2812,
-   "adCount": 0,
-   "facingPosts": 9,
-   "sampledTitles": 10,
-   "note": "상위 10개 중 9개가 이미 정면으로 다뤘습니다",
-   "intentLabel": "",
-   "trendLabel": "",
-   "recencySummary": "",
-   "demandAsOf": null,
-   "measuredAt": "2026-12-24T02:01:38.836Z"
-  },
-  {
-   "keyword": "마마마 발푸르기스",
-   "topic": "만화·애니",
-   "searchVolume": 1320,
-   "documentCount": 1559,
-   "adCount": 1,
-   "facingPosts": 7,
-   "sampledTitles": 10,
-   "note": "상위 10개 중 7개가 이미 정면으로 다뤘습니다",
-   "intentLabel": "",
-   "trendLabel": "",
-   "recencySummary": "",
-   "demandAsOf": null,
-   "measuredAt": "2026-12-24T02:01:39.952Z"
-  },
-  {
-   "keyword": "메가하우스 공식몰",
-   "topic": "만화·애니",
-   "searchVolume": 4710,
-   "documentCount": 5169,
-   "adCount": 1,
-   "facingPosts": 2,
-   "sampledTitles": 10,
-   "note": "상위 10개 중 2개가 이미 정면으로 다뤘습니다",
-   "intentLabel": "",
-   "trendLabel": "",
-   "recencySummary": "",
-   "demandAsOf": null,
-   "measuredAt": "2026-12-24T02:01:52.537Z"
-  },
-  {
-   "keyword": "룰렛돌리기 사이트",
-   "topic": "게임",
-   "searchVolume": 730,
-   "documentCount": 9954,
-   "adCount": 3,
-   "facingPosts": 5,
-   "sampledTitles": 10,
-   "note": "상위 10개 중 5개가 이미 정면으로 다뤘습니다",
-   "intentLabel": "",
-   "trendLabel": "",
-   "recencySummary": "",
-   "demandAsOf": null,
-   "measuredAt": "2026-12-24T02:01:51.335Z"
-  },
-  {
-   "keyword": "pc mmorpg 순위",
-   "topic": "게임",
-   "searchVolume": 1780,
-   "documentCount": 18908,
-   "adCount": 10,
-   "facingPosts": 0,
-   "sampledTitles": 10,
-   "note": "상위 10개 중 7개가 비슷한 내용을 다뤘습니다",
-   "intentLabel": "",
-   "trendLabel": "",
-   "recencySummary": "",
-   "demandAsOf": null,
-   "measuredAt": "2026-12-24T02:01:53.703Z"
-  },
-  {
-   "keyword": "최민준 미술학원",
-   "topic": "미술·디자인",
-   "searchVolume": 1380,
-   "documentCount": 1630,
-   "adCount": 0,
-   "facingPosts": 6,
-   "sampledTitles": 10,
-   "note": "상위 10개 중 6개가 이미 정면으로 다뤘습니다",
-   "intentLabel": "",
-   "trendLabel": "",
-   "recencySummary": "",
-   "demandAsOf": null,
-   "measuredAt": "2026-12-24T02:01:54.815Z"
-  },
-  {
-   "keyword": "디즈니플러스 무료체험 7일",
-   "topic": "건강·의학",
-   "searchVolume": 640,
-   "documentCount": 5097,
-   "adCount": 1,
-   "facingPosts": 2,
-   "sampledTitles": 10,
-   "note": "상위 10개 중 2개가 이미 정면으로 다뤘습니다",
-   "intentLabel": "",
-   "trendLabel": "",
-   "recencySummary": "",
-   "demandAsOf": null,
-   "measuredAt": "2026-12-24T02:01:57.137Z"
-  }
- ],
- "routedShopping": [
-  {
-   "topic": "상품리뷰",
-   "keyword": "물걸래 청소기 추천",
+   "keyword": "볼트업 충전요금",
+   "topic": "자동차",
    "searchVolume": 690,
-   "reasons": [
-    "SERP 2번째 구획이 쇼핑 — 검색 화면이 상품판이다"
-   ]
+   "documentCount": 736,
+   "adCount": 2,
+   "facingPosts": 5,
+   "sampledTitles": 10,
+   "note": "상위 10개 중 5개가 이미 정면으로 다뤘습니다",
+   "intentLabel": "",
+   "trendLabel": "",
+   "recencySummary": "",
+   "demandAsOf": null,
+   "measuredAt": "2026-12-24T02:43:49.347Z"
+  },
+  {
+   "keyword": "사진 보정하는 앱 무료",
+   "topic": "사진",
+   "searchVolume": 560,
+   "documentCount": 14251,
+   "adCount": 8,
+   "facingPosts": 1,
+   "sampledTitles": 10,
+   "note": "상위 10개 중 1개가 이미 정면으로 다뤘습니다",
+   "intentLabel": "",
+   "trendLabel": "",
+   "recencySummary": "",
+   "demandAsOf": null,
+   "measuredAt": "2026-12-24T02:43:51.283Z"
+  },
+  {
+   "keyword": "대체인력지원금",
+   "topic": "비즈니스·경제",
+   "searchVolume": 1500,
+   "documentCount": 158320,
+   "adCount": 3,
+   "facingPosts": 10,
+   "sampledTitles": 10,
+   "note": "상위 10개 중 10개가 이미 정면으로 다뤘습니다",
+   "intentLabel": "",
+   "trendLabel": "",
+   "recencySummary": "",
+   "demandAsOf": null,
+   "measuredAt": "2026-12-24T02:44:16.510Z"
+  },
+  {
+   "keyword": "긴급생계지원금",
+   "topic": "비즈니스·경제",
+   "searchVolume": 29980,
+   "documentCount": 160954,
+   "adCount": 0,
+   "facingPosts": 10,
+   "sampledTitles": 10,
+   "note": "상위 10개 중 10개가 이미 정면으로 다뤘습니다",
+   "intentLabel": "",
+   "trendLabel": "",
+   "recencySummary": "",
+   "demandAsOf": null,
+   "measuredAt": "2026-12-24T02:44:17.574Z"
+  },
+  {
+   "keyword": "혼인지원금",
+   "topic": "사회·정치",
+   "searchVolume": 5540,
+   "documentCount": 315700,
+   "adCount": 9,
+   "facingPosts": 10,
+   "sampledTitles": 10,
+   "note": "상위 10개 중 10개가 이미 정면으로 다뤘습니다",
+   "intentLabel": "",
+   "trendLabel": "",
+   "recencySummary": "",
+   "demandAsOf": null,
+   "measuredAt": "2026-12-24T02:44:25.894Z"
+  },
+  {
+   "keyword": "월미바다열차",
+   "topic": "국내여행",
+   "searchVolume": 6960,
+   "documentCount": 17833,
+   "adCount": 0,
+   "facingPosts": 10,
+   "sampledTitles": 10,
+   "note": "상위 10개 중 10개가 이미 정면으로 다뤘습니다",
+   "intentLabel": "",
+   "trendLabel": "",
+   "recencySummary": "",
+   "demandAsOf": null,
+   "measuredAt": "2026-12-24T02:44:28.729Z"
+  },
+  {
+   "keyword": "코스닥 승강제",
+   "topic": "주제 선택 안 함",
+   "searchVolume": 1400,
+   "documentCount": 7008,
+   "adCount": 0,
+   "facingPosts": 10,
+   "sampledTitles": 10,
+   "note": "상위 10개 중 10개가 이미 정면으로 다뤘습니다",
+   "intentLabel": "",
+   "trendLabel": "",
+   "recencySummary": "",
+   "demandAsOf": null,
+   "measuredAt": "2026-12-24T02:44:29.752Z"
   }
  ],
- "revalidatedAt": "2026-12-24T02:01:57.608Z"
+ "routedShopping": [],
+ "revalidatedAt": "2026-12-24T02:44:09.221Z"
 }
