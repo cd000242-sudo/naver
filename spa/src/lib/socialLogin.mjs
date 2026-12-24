@@ -12,10 +12,7 @@ export const SOCIAL_REDIRECT = 'https://leaderspro.kr/login';
 export const SOCIAL_PENDING_MS = 10 * 60 * 1000;
 
 /** Public by design: they are part of the address of the consent page. Empty = that button is not shown. */
-export const SOCIAL_CLIENT_IDS = Object.freeze({ kakao: '3da2e2d686c079879f887c0f85e300af', naver: 'LByfJm1In8ugCFZohmYQ', google: '' });
-
-/** Registered, but the company has not reviewed it yet: only its own test ids get in, so members do not see the button. */
-export const SOCIAL_IN_REVIEW = Object.freeze(['naver']);
+export const SOCIAL_CLIENT_IDS = Object.freeze({ kakao: '3da2e2d686c079879f887c0f85e300af', naver: '', google: '' });
 
 export const SOCIAL_PROVIDERS = Object.freeze([
     Object.freeze({ id: 'kakao', name: '카카오', label: '카카오 로그인', authorize: 'https://kauth.kakao.com/oauth/authorize', extra: Object.freeze({}) }),
@@ -32,9 +29,9 @@ const SOCIAL_INTENTS = ['login', 'link', 'unlink', 'leave'];
 /** Google refuses to open inside another app's own browser window, so its button would only lead to an error there. */
 const IN_APP_BROWSER = /KAKAOTALK|NAVER\(inapp|DaumApps|Instagram|FBAN|FBAV|FB_IAB|\bLine\/|; wv\)/i;
 
-export function socialChoices(userAgent = '', ids = SOCIAL_CLIENT_IDS, hidden = []) {
+export function socialChoices(userAgent = '', ids = SOCIAL_CLIENT_IDS) {
     const inApp = IN_APP_BROWSER.test(String(userAgent));
-    return SOCIAL_PROVIDERS.filter((provider) => Boolean(ids[provider.id]) && !hidden.includes(provider.id) && !(inApp && provider.id === 'google'));
+    return SOCIAL_PROVIDERS.filter((provider) => Boolean(ids[provider.id]) && !(inApp && provider.id === 'google'));
 }
 
 export function socialAddress(id, state, ids = SOCIAL_CLIENT_IDS) {
@@ -43,9 +40,6 @@ export function socialAddress(id, state, ids = SOCIAL_CLIENT_IDS) {
     const query = new URLSearchParams({ response_type: 'code', client_id: ids[id], redirect_uri: SOCIAL_REDIRECT, state, ...provider.extra });
     return `${provider.authorize}?${query}`;
 }
-
-/** /login?review=naver: this browser tries the buttons that are still in review. */
-export const asksForReview = (search) => SOCIAL_IN_REVIEW.includes(new URLSearchParams(String(search ?? '')).get('review'));
 
 /** What /login was opened with when a company sent the person back; null for an ordinary visit. */
 export function readReturn(pathname, search) {

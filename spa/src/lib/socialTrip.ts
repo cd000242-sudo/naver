@@ -4,14 +4,12 @@
  * entry and no link.
  */
 import {
-    SOCIAL_CLIENT_IDS, SOCIAL_IN_REVIEW, asksForReview, judgeReturn, readReturn, socialAddress, socialChoices, socialName,
-    type SocialId, type SocialIntent, type SocialPending, type SocialProvider, type SocialTrip,
+    judgeReturn, readReturn, socialAddress, socialChoices, socialName, type SocialId, type SocialIntent, type SocialPending, type SocialTrip,
 } from './socialLogin.mjs';
 import { loginPath } from './siteAuthModel.mjs';
 
 /** localStorage, not sessionStorage: a phone may come back in a new tab after the company's app was opened. */
 const PENDING_KEY = 'leaderspro.social.pending.v1';
-const REVIEW_KEY = 'leaderspro.social.review.v1';
 let trip: SocialTrip | null = null;
 
 function takePending(): SocialPending | null {
@@ -22,13 +20,6 @@ function takePending(): SocialPending | null {
     } catch {
         return null;
     }
-}
-
-/** The buttons this browser may see: one still in review only after /login?review=… was opened here. */
-export function offeredSocial(): SocialProvider[] {
-    let trying = false;
-    try { trying = localStorage.getItem(REVIEW_KEY) === '1'; } catch { /* no memory: the ordinary buttons */ }
-    return socialChoices(typeof navigator === 'undefined' ? '' : navigator.userAgent, SOCIAL_CLIENT_IDS, trying ? [] : SOCIAL_IN_REVIEW);
 }
 
 /** Goes to the company's page. False when the browser cannot remember the trip (then the return could not be checked). */
@@ -56,9 +47,6 @@ export function goFromMe(provider: SocialId, intent: Exclude<SocialIntent, 'logi
 
 /** Runs once before the first render: keeps the return and cleans the address. */
 export function catchSocialReturn(): void {
-    if (asksForReview(window.location.search)) {
-        try { localStorage.setItem(REVIEW_KEY, '1'); } catch { /* no memory: the ordinary buttons */ }
-    }
     const back = readReturn(window.location.pathname, window.location.search);
     if (!back) return;
     trip = judgeReturn(back, takePending(), Date.now());

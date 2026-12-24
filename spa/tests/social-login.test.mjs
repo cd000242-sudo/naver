@@ -7,7 +7,7 @@ import { createRequire } from 'node:module';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { createElement } from 'react';
 import { createLoader, fakeBrowser, restoreBrowser } from './helpers/load-ts.mjs';
-import { asksForReview, SOCIAL_PENDING_MS, SOCIAL_PROVIDERS, SOCIAL_REDIRECT, judgeReturn, readReturn, socialAddress, socialChoices, socialList } from '../src/lib/socialLogin.mjs';
+import { SOCIAL_PENDING_MS, SOCIAL_PROVIDERS, SOCIAL_REDIRECT, judgeReturn, readReturn, socialAddress, socialChoices, socialList } from '../src/lib/socialLogin.mjs';
 import { leftPath } from '../src/lib/siteAuthModel.mjs';
 
 const require = createRequire(import.meta.url);
@@ -22,27 +22,6 @@ test('only the companies with an id get a button, and Google is left out inside 
     assert.deepEqual(socialChoices('Mozilla/5.0 Chrome/130', IDS).map((p) => p.id), ['kakao', 'naver', 'google']);
     for (const agent of ['Mobile KAKAOTALK 10.9', 'NAVER(inapp; search; 1000)', 'Instagram 300', 'Android; wv) Chrome']) {
         assert.deepEqual(socialChoices(agent, IDS).map((p) => p.id), ['kakao', 'naver'], agent);
-    }
-});
-
-test('a company still in review shows its button only in a browser that opened /login?review=', () => {
-    assert.deepEqual(socialChoices('Chrome', IDS, ['naver']).map((p) => p.id), ['kakao', 'google']);
-    assert.equal(asksForReview('?review=naver'), true);
-    for (const search of ['', '?review=', '?review=kakao', '?next=naver', undefined]) assert.equal(asksForReview(search), false, String(search));
-    const browser = fakeBrowser();
-    try {
-        const trip = createLoader()('../../src/lib/socialTrip.ts');
-        const visit = (search) => {
-            Object.defineProperty(window, 'location', { configurable: true, value: { pathname: '/login', search } });
-            trip.catchSocialReturn();
-            return trip.offeredSocial().map((p) => p.id);
-        };
-        assert.deepEqual(visit(''), ['kakao']);
-        assert.deepEqual(visit('?review=naver'), ['kakao', 'naver']);
-        assert.deepEqual(visit(''), ['kakao', 'naver'], 'kept for the way back from the company');
-        assert.equal(browser.store.get('leaderspro.social.review.v1'), '1');
-    } finally {
-        restoreBrowser();
     }
 });
 
