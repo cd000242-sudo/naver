@@ -56,7 +56,7 @@ test('brand connect opens on the search word only inside the member’s own spac
   assert.equal(officialIssueUrl('brandconnect', '12345678', ' 풍년 압력밥솥&x=1 '),
     'https://brandconnect.naver.com/12345678/affiliate/products/search?query=' + encodeURIComponent('풍년 압력밥솥&x=1') + '&tab=product');
   assert.equal(officialIssueUrl('brandconnect', '', '풍년압력밥솥'), 'https://brandconnect.naver.com/');
-  assert.equal(officialIssueUrl('toss', '12345678', '풍년압력밥솥'), 'https://sharelink.toss.im/links/best-ranking');
+  assert.equal(officialIssueUrl('toss', '12345678', '풍년압력밥솥'), 'https://toss.shopping/s/home');
 });
 
 test('coupang opens on the search word, with characters that would break the path taken out', () => {
@@ -71,12 +71,12 @@ test('the space number is read from the number itself or any address after login
   for (const text of ['', '123', 'https://brandconnect.naver.com/', 'https://brandconnect.naver.com/affiliate/products', 'https://evil.test/brandconnect.naver.com/123456789012345', 'https://brandconnect.naver.com.evil.test/123456789012345']) assert.equal(spaceIdFrom(text), '');
 });
 
-test('the card copies the product name but searches the short word, and says plainly that Toss has no web search', () => {
+test('every platform opens on the first press; the card copies the product name but searches the short word', () => {
   const links = read('../src/components/leword/now/IssueLinks.tsx');
-  assert.match(links, /writeText\(name\)/);
+  assert.match(links, /copy\(name\)/);
   assert.match(links, />제품명 복사</);
-  assert.equal((links.match(/officialIssueUrl\('(?:coupang|brandconnect)', [^)]*, keyword\)/g) || []).length, 3);
-  assert.match(links, /토스는 PC에 상품 검색이 없어/);
+  assert.equal((links.match(/<a href=\{officialIssueUrl\('(?:coupang|brandconnect|toss)', [^)]*, keyword\)\} target="_blank"/g) || []).length, 3);
+  assert.match(links, /토스 앱에서 「\$\{keyword\}」 검색/);
   assert.match(read('../src/components/leword/now/NowCard.tsx'), /<IssueLinks key=\{row\.keyword\} name=\{product\?\.name \|\| row\.keyword\} keyword=\{row\.keyword\}/);
   assert.match(read('../src/components/leword/PostPlanTab.tsx'), /<IssueLinks /);
 });

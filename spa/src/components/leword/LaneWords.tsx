@@ -25,14 +25,16 @@ export default function LaneWords({ lane, onAnalyze }: { lane: 'toss' | 'brandco
     return (
         <>
             {lane === 'toss'
-                ? <p className="lw-write-hint">토스는 PC에 상품 검색이 없습니다. 검색어를 복사해 토스 앱 쇼핑에서 찾고, 상품 → 공유 → 공개된 곳에 공유하기로 링크를 만드세요.</p>
-                : <p className="lw-write-hint">「브랜드커넥트」를 누르면 그 검색어의 상품과 수수료가 바로 나옵니다. 상품 옆 「링크 발급」을 누르세요.</p>}
-            {lane === 'brandconnect' && !space && <SpaceIdField onSaved={(id) => { setSpace(id); window.open(officialIssueUrl('brandconnect', id), '_blank', 'noopener,noreferrer'); }} />}
+                ? <p className="lw-write-hint">「토스」를 누르면 검색어를 복사하고 토스쇼핑을 엽니다. PC에서는 나온 QR코드를 휴대폰으로 찍으세요. 토스 앱에서 검색 → 상품 → 공유 → 공개된 곳에 공유하기로 링크를 만듭니다.</p>
+                : <p className="lw-write-hint">{space ? '「브랜드커넥트」를 누르면 그 검색어의 상품과 수수료가 바로 나옵니다.' : '「브랜드커넥트」를 누르면 검색어를 복사하고 상품 찾기를 엽니다. 검색 칸에 붙여 넣으세요.'} 상품 옆 「링크 발급」을 누르면 됩니다.</p>}
+            {lane === 'brandconnect' && !space && <SpaceIdField onSaved={setSpace} />}
             <CategoryChips summary={summary} value={active} total={total} onChange={setCategory} />
             <CategoryGoldenKeywords category={active} byCategory={golden.byCategory} builtAt={golden.builtAt} onAnalyze={onAnalyze}
-                issue={(keyword) => lane === 'toss'
-                    ? <button type="button" className="lw-mini" style={tall} onClick={() => copy(keyword)}>{copied === keyword ? '복사됨' : '복사'}</button>
-                    : space ? <a className="lw-mini" style={tall} href={officialIssueUrl('brandconnect', space, keyword)} target="_blank" rel="noreferrer">브랜드커넥트</a> : null} />
+                issue={(keyword) => (
+                    <a className="lw-mini" style={tall} href={officialIssueUrl(lane, space, keyword)} target="_blank" rel="noreferrer" onClick={() => copy(keyword)}>
+                        {copied === keyword ? '복사됨' : lane === 'toss' ? '토스' : '브랜드커넥트'}
+                    </a>
+                )} />
         </>
     );
 }

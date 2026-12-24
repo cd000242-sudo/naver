@@ -44,14 +44,15 @@ export function shareStorageKey(member, lane, { productId, canonical, brand, nam
 
 /**
  * Where a member issues their own link, opened on the search itself where the platform allows it.
- * Coupang keeps its search in the hash; Brand Connect needs the member's own space number; Toss has no search on the web.
+ * Coupang keeps its search in the hash. Brand Connect needs the member's own space number; its front page goes to that member's product search.
+ * Toss lists goods only in its app, so a product opens Toss Shopping there: the app on a phone, a QR code on a computer.
  */
 export function officialIssueUrl(lane, spaceId = '', query = '') {
   if (lane === 'coupang') {
     const word = String(query || '').replace(/[\s/?#%&]+/g, ' ').trim();
     return 'https://partners.coupang.com/' + (word ? '#affiliate/ws/link/0/' + encodeURIComponent(word) : '');
   }
-  if (lane === 'toss') return 'https://sharelink.toss.im/links/best-ranking';
+  if (lane === 'toss') return String(query || '').trim() ? 'https://toss.shopping/s/home' : 'https://sharelink.toss.im/links/best-ranking';
   if (lane === 'brandconnect') {
     if (!/^[\w-]+$/.test(spaceId)) return 'https://brandconnect.naver.com/';
     const products = 'https://brandconnect.naver.com/' + spaceId + '/affiliate/products';
