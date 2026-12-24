@@ -87,6 +87,8 @@ export type PreemptionRow = {
     demandAsOf?: string | null;
     /** 이 자리를 실제로 잰 시각 — 며칠 지난 값인지 화면이 밝힌다. */
     measuredAt?: string | null;
+    /** 검색량을 잰 때 — 첫 화면을 연 때와 다르다. */
+    searchVolumeMeasuredAt?: string | null;
     /** "지금 왜 검색되는가" — 에이전트 추론 한 문장. 라벨로 실측과 구분한다. */
     whySearch?: { text: string; basis?: string } | null;
     /**
