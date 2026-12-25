@@ -17,6 +17,7 @@ import CommentSection from './CommentSection';
 import PostAdminBar from './PostAdminBar';
 import PostPreview from './PostPreview';
 import PostView from './PostView';
+import { PrivateCard } from './PrivatePost';
 import ReportDialog from './ReportDialog';
 
 type Props = {
@@ -91,6 +92,9 @@ function PostDetail({ id, boards, boardId, profile, reportConfig, preview = null
             </section>
         );
     }
+
+    // Somebody else's private post: the server sent a cover and nothing to read, like or report.
+    if (post.locked) return <PrivateCard back={back} />;
 
     const like = () => {
         setNotice('');

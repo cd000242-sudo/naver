@@ -54,6 +54,8 @@ export function boardList(serverConfig) {
             dailyLimit: Number.isFinite(remote.dailyLimit) ? remote.dailyLimit : base.dailyLimit,
             statuses: Array.isArray(remote.statuses) ? Object.freeze(remote.statuses.map(String)) : base.statuses,
             defaultStatus: typeof remote.defaultStatus === 'string' ? remote.defaultStatus : base.defaultStatus,
+            // Only the server's word opens the 비공개 checkbox: one that does not know it would publish the post for everybody.
+            allowPrivate: remote.allowPrivate === true,
         });
     });
 }

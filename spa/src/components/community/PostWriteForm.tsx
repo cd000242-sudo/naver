@@ -10,6 +10,7 @@ import { buildThumb } from '../../lib/communityThumbMake';
 import LevelUpCard from './LevelUpCard';
 import { GREETING_BOARD, SECRET_BOARD, SECRET_LIFETIME_HINT, SECRET_REMOTE_HINT, secretAccess } from '../../lib/communitySecret.mjs';
 import NicknameForm from './NicknameForm';
+import { PrivateCheck } from './PrivatePost';
 import PromoFields, { usePromoDraft } from './PromoFields';
 import RichEditor, { type RichEditorHandle } from './RichEditor';
 
@@ -41,6 +42,7 @@ function PostWriteForm({ boards, defaultBoard, defaultPlatform, profile, onDone,
     const [boardId, setBoardId] = useState(editing?.board ?? first?.id ?? 'free');
     const [title, setTitle] = useState(editing?.title ?? '');
     const [body, setBody] = useState(editing?.format === 'rich' ? '' : editing?.body ?? '');
+    const [isPrivate, setIsPrivate] = useState(editing?.isPrivate ?? false);
     const [busy, setBusy] = useState(false);
     const [error, setError] = useState('');
     const editor = useRef<RichEditorHandle>(null);
@@ -97,11 +99,11 @@ function PostWriteForm({ boards, defaultBoard, defaultPlatform, profile, onDone,
         const draft: PostDraft = {
             board: boardId, title: title.trim(), body: written ? serializeRichDoc(written.blocks) : body.trim(), url: promoDraft.url.trim(),
             ...(promo ? { platform: promoDraft.platform } : {}), ...(written ? { format: 'rich' as const, images: written.images } : {}),
-            ...(thumb ? { thumb } : {}),
+            ...(thumb ? { thumb } : {}), ...(board?.allowPrivate ? { isPrivate } : {}),
         };
         if (!editing && onSubmitNew) { setBusy(false); onSubmitNew(draft); return; }
         const result = editing
-            ? await boardApi.updatePost(editing.id, { title: draft.title, body: draft.body, promo, images: draft.images, thumb: draft.thumb })
+            ? await boardApi.updatePost(editing.id, { title: draft.title, body: draft.body, promo, images: draft.images, thumb: draft.thumb, isPrivate: draft.isPrivate })
             : await boardApi.writePost(draft);
         setBusy(false);
         if (editing && result.ok) forgetThumbs(editing.id);
@@ -144,6 +146,7 @@ function PostWriteForm({ boards, defaultBoard, defaultPlatform, profile, onDone,
                     )}
                 </>
             )}
+            {board?.allowPrivate ? <PrivateCheck checked={isPrivate} onChange={setIsPrivate} disabled={busy} /> : null}
             {isAssociate(profile) && !editing ? <p className="au-help">준회원은 가입인사 게시판에 인사 1개를 쓸 수 있어요.</p> : null}
             {boardId === SECRET_BOARD ? <p className="au-help">사진 없이 글로만 올려 주세요.</p> : null}
             {boardId === SECRET_BOARD ? <p className="au-help cm-secret-life">{SECRET_REMOTE_HINT}</p> : null}

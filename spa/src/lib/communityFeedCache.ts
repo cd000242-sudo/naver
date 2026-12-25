@@ -1,17 +1,21 @@
 /**
- * The last community list the browser drew, kept in sessionStorage so the next visit can draw it BEFORE the
- * server answers (stale-while-revalidate). Public list information only: post rows as the screen draws them,
- * the board settings, the weekly top and the board counts. Never a token, a password, a phone number, or the
- * user id itself (keys carry a short one-way tag of it). Emptied on logout and when another person logs in.
+ * The last community lists the browser drew, kept next to the login (localStorage) so the next visit can draw them
+ * BEFORE the server answers (stale-while-revalidate). List information only: post rows as the screen draws them,
+ * the board settings, the weekly top and the board counts. Never a token, a password, a phone number, the text of a
+ * private post, or the user id itself (keys carry a short one-way tag of it). Emptied on logout and when another
+ * person logs in.
  */
 import { normalizePosts, type PostItem } from './communityData';
 import { feedViewKey, userTag, type FeedConfig } from './communityFeedModel.mjs';
 
-// v2 (2026-11-08): the notices left 최근 소식, so lists and counts saved before that must not be drawn again.
-const PREFIX = 'leaderspro.community.feed.v2';
+// v3 (2026-12-25): rows know 비공개, and the lists outlive the tab.
+const PREFIX = 'leaderspro.community.feed.v3';
 const INDEX_KEY = `${PREFIX}:index`;
-const MAX_LISTS = 16;
-const MAX_AGE_MS = 6 * 60 * 60 * 1000;
+/** Ten boards come together (communityBoardPages), so the pages and sorts opened by hand need room of their own. */
+const MAX_LISTS = 26;
+const MAX_AGE_MS = 3 * 24 * 60 * 60 * 1000;
+/** Whose lists a visitor without a login reads and saves. */
+export const GUEST_ID = 'guest';
 
 type View = { board: string; sort: string; page: number; platform?: string };
 
@@ -32,7 +36,7 @@ type MetaEntry = Stamped & { config: FeedConfig | null; weekly: unknown[] | null
 
 function store(): Storage | null {
     try {
-        return typeof sessionStorage === 'undefined' ? null : sessionStorage;
+        return typeof localStorage === 'undefined' ? null : localStorage;
     } catch {
         return null;
     }
@@ -59,7 +63,7 @@ const readIndex = (area: Storage): string[] => {
 };
 
 /** Rows are re-normalized both ways, so only the fields the screen knows can ever be stored or drawn. */
-const rows = (raw: unknown): PostItem[] => normalizePosts(raw).map((post) => ({ ...post, body: '' }));
+const rows = (raw: unknown): PostItem[] => normalizePosts(raw).map((post) => ({ ...post, body: '', excerpt: post.isPrivate ? '' : post.excerpt }));
 
 const listKey = (userId: string, view: View) => `${PREFIX}:${userTag(userId)}:${feedViewKey(view)}`;
 const metaKey = (userId: string) => `${PREFIX}:${userTag(userId)}:meta`;

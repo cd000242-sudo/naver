@@ -54,6 +54,7 @@ function pickBoard(entry) {
     if (Number.isFinite(entry.dailyLimit)) picked.dailyLimit = entry.dailyLimit;
     if (Array.isArray(entry.statuses)) picked.statuses = entry.statuses.map(String);
     if (typeof entry.defaultStatus === 'string') picked.defaultStatus = entry.defaultStatus;
+    if (entry.allowPrivate === true) picked.allowPrivate = true;
     return picked;
 }
 

@@ -44,6 +44,15 @@ export function separateSessionStorage() {
     return store;
 }
 
+/** The saved lists alone: they live in localStorage, next to the login. */
+const savedLists = (store) => {
+    const isList = (key) => key.startsWith('leaderspro.community.feed');
+    return {
+        keys: () => [...store.keys()].filter(isList), entries: () => [...store.entries()].filter(([key]) => isList(key)),
+        get: (key) => store.get(key), set: (key, value) => store.set(key, value),
+    };
+};
+
 export async function withFeed(replies, body, user = member()) {
     const browser = fakeBrowser(replies);
     const sessionStore = separateSessionStorage();
@@ -55,7 +64,7 @@ export async function withFeed(replies, body, user = member()) {
             api: load('../../src/lib/communityApi.ts'),
         };
         if (user) modules.session.saveCommunitySession(modules.session.toCommunitySession(user));
-        return await body({ browser, sessionStore, load, ...modules });
+        return await body({ browser, sessionStore, listStore: savedLists(browser.store), load, ...modules });
     } finally { restoreBrowser(); }
 }
 

@@ -4,6 +4,7 @@ import { boardLabel, formatPostDate, type BoardConfig } from '../../lib/communit
 import { useAvatars } from '../../lib/useAvatars';
 import Avatar from './Avatar';
 import { GradeBadge, NoticeBadge, StatusBadge } from './Badges';
+import { PrivateChip } from './PrivatePost';
 
 type Props = { post: PostItem; boards: readonly BoardConfig[]; back: string; now?: number };
 
@@ -21,6 +22,7 @@ function PostPreview({ post, boards, back, now = Date.now() }: Props) {
                     <div className="cm-post-meta">
                         {post.notice ? <NoticeBadge kind={post.noticeBadge} /> : null}
                         <span className="cm-board-tag">{boardLabel(post.board, boards)}</span>
+                        {post.isPrivate ? <PrivateChip /> : null}
                         <StatusBadge board={post.board} status={post.status} />
                     </div>
                     <h1 className="cm-post-title">{post.title}</h1>

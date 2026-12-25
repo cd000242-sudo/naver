@@ -23,11 +23,11 @@ export function reportReasons(serverConfig) {
 
 /**
  * What [신고] does for this reader on this post:
- *   hidden   not drawn (my own post, a notice, a post still being sent, or nothing to report)
+ *   hidden   not drawn (my own post, a notice, a post still being sent, a private post I cannot read, or nothing to report)
  *   login    drawn, and pressing it goes to the login page (nobody is logged in)
  *   report   drawn, and pressing it opens the report dialog
  */
 export function reportAction(post, profile) {
-    if (!post || post.mine === true || post.notice === true || post.delivery) return 'hidden';
+    if (!post || post.mine === true || post.notice === true || post.locked === true || post.delivery) return 'hidden';
     return profile ? 'report' : 'login';
 }

@@ -5,9 +5,10 @@
  */
 import { boardApi, callReader, type ApiFailure } from './communityApi';
 import { keepToken } from './communityAuth';
+import { boardPagesDue, keepBoardPages, warmGuestBoards } from './communityBoardPages';
 import { COMMUNITY_ACTIONS, NOTICE_BOARD } from './communityContract.mjs';
 import { normalizePosts, type PostItem } from './communityData';
-import { findCachedPost, readFeedCache, writeFeedCache, type CachedFeed } from './communityFeedCache';
+import { GUEST_ID, findCachedPost, readFeedCache, writeFeedCache, type CachedFeed } from './communityFeedCache';
 import { FEED_PAGE_SIZE, answerKnowsNotice, countsForOldServer, isInvalidBoardReply, judgeFeedReply, pickConfig, pickCounts } from './communityFeedModel.mjs';
 import { loadNewsSplit, markNoticeBoardNew, markNoticeBoardOld, noticeBoardIsOld } from './communityNoticeCompat';
 import { ALL_BOARD, BOARD_ORDER, mergeBoardPages, type SortKey } from './communityModel.mjs';
@@ -119,20 +120,23 @@ function adoptProfile(profile: unknown): void {
     if (JSON.stringify(next) !== JSON.stringify(current)) keepToken(current, incoming);
 }
 
-function remember(view: FeedView, bundle: FeedBundle): void {
-    const session = loadCommunitySession();
-    if (session) writeFeedCache(session.userId, view, bundle);
-}
+/** Whose saved lists this browser uses now: the member's, or the visitor's. */
+const readerId = (): string => loadCommunitySession()?.userId || GUEST_ID;
 
 /**
  * One screen from the server. Never throws. On success the answer is also saved for the next visit.
  * `wants` only matters for an old server (which needs separate calls for the settings and the weekly top).
  */
 export async function loadCommunityFeed(view: FeedView, wants: LegacyWants = { config: true, weekly: true }): Promise<FeedLoad> {
+    const reader = readerId();
     const loaded = await loadFresh(view, wants);
-    if (loaded.ok) remember(view, loaded.bundle);
+    // Logged in or out while the answer was on its way: it belongs to nobody's saved lists now.
+    if (loaded.ok && reader === readerId()) writeFeedCache(reader, view, loaded.bundle);
     return loaded;
 }
+
+/** After a visitor's list is drawn: the other open boards, so their tabs open at once. Resolves true when something new was saved. */
+export const warmOtherBoards = (view: FeedView): Promise<boolean> => (readerId() === GUEST_ID ? warmGuestBoards(view.board) : Promise.resolve(false));
 
 /** The two screens an old server mixes up: it lists the notices inside `news`. */
 const isMixedBoard = (view: FeedView): boolean => view.board === NOTICE_BOARD || view.board === 'news';
@@ -141,6 +145,8 @@ const isMixedBoard = (view: FeedView): boolean => view.board === NOTICE_BOARD ||
 const askFeed = (view: FeedView) => callReader(COMMUNITY_ACTIONS.feed, {
     board: view.board, sort: view.sort, page: view.page, pageSize: FEED_PAGE_SIZE, weeklyLimit: WEEKLY_LIMIT,
     ...(view.board === 'promo' ? { platform: normalizePlatform(view.platform) } : {}),
+    // A member's answer brings the first page of every other board along (see communityBoardPages).
+    ...(readerId() !== GUEST_ID && boardPagesDue(readerId(), view.board) ? { withBoards: true } : {}),
 });
 
 /** An old server: 공지사항 / 최근 소식 are cut out of the news board here. An empty 공지사항 asks the feed once more, in case the server was updated meanwhile. */
@@ -162,6 +168,7 @@ async function loadFresh(view: FeedView, wants: LegacyWants): Promise<FeedLoad> 
     if (verdict === 'use' && result.ok) {
         adoptProfile((result as { profile?: unknown }).profile);
         noteScreenAnswer(result);
+        if (loadCommunitySession()) keepBoardPages(readerId(), result);
         const bundle = fromFeedAnswer(result);
         if (answerKnowsNotice(result)) {
             markNoticeBoardNew();
@@ -186,13 +193,11 @@ async function loadFresh(view: FeedView, wants: LegacyWants): Promise<FeedLoad> 
 
 /** What the browser saved last time for this screen and this person, to draw before the server answers. */
 export function peekCommunityFeed(view: FeedView): { bundle: FeedBundle } | null {
-    const session = loadCommunitySession();
-    const saved = session ? readFeedCache(session.userId, view) : null;
+    const saved = readFeedCache(readerId(), view);
     return saved ? { bundle: saved } : null;
 }
 
 /** A post already seen in a saved list, for the detail page to draw while the full text is on its way. */
 export function findKnownPost(id: string): PostItem | null {
-    const session = loadCommunitySession();
-    return session ? findCachedPost(session.userId, id) : null;
+    return findCachedPost(readerId(), id);
 }

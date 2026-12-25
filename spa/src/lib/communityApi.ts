@@ -73,6 +73,8 @@ export type PostDraft = {
     images?: UploadImage[];
     /** Thumbnail of the first picture: base64 JPEG (forum contract 1115 section A). */
     thumb?: string;
+    /** 비공개: only the writer and the operator read it. Left out on boards that do not have it. */
+    isPrivate?: boolean;
 };
 
 /** The promo board lists one platform at a time; every other board has no platform. */
@@ -84,6 +86,7 @@ const richFields = (draft: { format?: 'rich'; images?: UploadImage[]; thumb?: st
     ...(draft.images && draft.images.length > 0 ? { images: draft.images } : {}),
     ...(draft.thumb ? { thumb: draft.thumb } : {}),
 });
+const privateField = (draft: { isPrivate?: boolean }): Record<string, boolean> => (draft.isPrivate === undefined ? {} : { private: draft.isPrivate });
 export type ReportInput = { targetType: 'post' | 'comment'; targetId: string; reason: string; detail?: string };
 
 export const boardApi = {
@@ -103,11 +106,11 @@ export const boardApi = {
             title: draft.title,
             ...(draft.board === 'promo'
                 ? { url: draft.url, ...platformField('promo', draft.platform), summary: draft.body }
-                : { body: draft.body, ...richFields({ ...draft, thumb: draft.format === 'rich' ? draft.thumb : undefined }) }),
+                : { body: draft.body, ...richFields({ ...draft, thumb: draft.format === 'rich' ? draft.thumb : undefined }), ...privateField(draft) }),
             requestId,
         })),
-    updatePost: (id: string, draft: { title: string; body: string; promo: boolean; images?: UploadImage[]; thumb?: string }) => callWithToken('community-post-update', {
-        id, title: draft.title, ...(draft.promo ? { summary: draft.body } : { body: draft.body, ...richFields({ images: draft.images, thumb: draft.thumb }) }),
+    updatePost: (id: string, draft: { title: string; body: string; promo: boolean; images?: UploadImage[]; thumb?: string; isPrivate?: boolean }) => callWithToken('community-post-update', {
+        id, title: draft.title, ...(draft.promo ? { summary: draft.body } : { body: draft.body, ...richFields({ images: draft.images, thumb: draft.thumb }), ...privateField(draft) }),
     }),
     /** 준회원 → 새싹. The answer is `{ ok, level }`, or `LEVEL_UP_NOT_READY` with `need` (true = still missing). */
     levelUp: () => callWithToken(COMMUNITY_ACTIONS.levelUp),

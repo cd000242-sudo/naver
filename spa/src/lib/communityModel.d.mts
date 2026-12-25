@@ -9,6 +9,8 @@ export type BoardConfig = Readonly<{
     note: string;
     /** 시크릿 클래스: drawn with a lock; its posts reach only the members of the class. */
     locked: boolean;
+    /** The server takes 비공개 글 on this board: the write form offers the checkbox. */
+    allowPrivate?: boolean;
 }>;
 export type SortKey = 'latest' | 'popular' | 'comments';
 export type GradeInfo = { key: string; label: string; min?: number; nextAt?: number | null; nextLabel?: string | null };

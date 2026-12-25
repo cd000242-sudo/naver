@@ -12,8 +12,10 @@ import { useAvatars } from '../../lib/useAvatars';
 import Avatar from './Avatar';
 import { GradeBadge, NoticeBadge, QnaChip, StatusBadge } from './Badges';
 import LeadCard from './LeadCard';
+import LockMark from './LockMark';
 import NoticeLeadCard from './NoticeLeadCard';
 import PostThumb from './PostThumb';
+import { PrivateChip } from './PrivatePost';
 import RowMenu from './RowMenu';
 
 type Props = {
@@ -80,7 +82,10 @@ function PostRow({ post, pinned, boardId, boards, sort, now, moderator, avatars,
                 {moderator && post.hidden ? <span className="lp-state lp-state-wait">숨김</span> : null}
                 {moderator && post.openReports > 0 ? <span className="lp-state lp-state-report">신고 {post.openReports}</span> : null}
                 <QnaChip post={post} />
-                {post.delivery
+                {post.isPrivate && !post.locked ? <PrivateChip /> : null}
+                {post.locked
+                    ? <span className="cm-title is-locked"><LockMark size={13} /><span className="t">{post.title}</span></span>
+                    : post.delivery
                     ? <span className="cm-title"><span className="t">{post.title}</span></span>
                     : <Link className="cm-title" to={communityPath({ board: boardId, sort, post: post.id })}><span className="t">{post.title}</span></Link>}
                 {post.comments > 0 && !qna ? <em className="cm-cmt">[{post.comments}]</em> : null}

@@ -9,6 +9,7 @@ import { loginPath } from '../../lib/siteAuthModel.mjs';
 import GuestComments from './GuestComments';
 import PostPreview from './PostPreview';
 import PostView from './PostView';
+import { PrivateCard } from './PrivatePost';
 
 type Props = {
     id: string;
@@ -61,6 +62,7 @@ function GuestPostDetail({ id, boards, boardId, preview = null, onBlocked }: Pro
             </section>
         );
     }
+    if (post.locked) return <PrivateCard back={back} />;
     const toLogin = () => navigate(loginPath(here));
     return (
         <div className="cm-detail">

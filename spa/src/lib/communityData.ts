@@ -64,6 +64,10 @@ export type PostItem = {
     solved: boolean;
     /** 질문하기, detail reply: id of the accepted comment; '' when none. */
     acceptedCommentId: string;
+    /** 비공개 글: only the writer and the operator read it. */
+    isPrivate: boolean;
+    /** This reader is neither: the server sent 비공개글입니다 and nothing of the post. */
+    locked: boolean;
     /** Set only on a row the reader just wrote and the server has not confirmed: sending, or failed (with `failure`). */
     delivery?: 'sending' | 'failed';
     failure?: string;
@@ -174,6 +178,8 @@ export function normalizePost(raw: unknown): PostItem | null {
         rank: count(source.rank),
         solved: source.solved === true || acceptedCommentId !== '',
         acceptedCommentId,
+        isPrivate: source.isPrivate === true,
+        locked: source.locked === true,
     };
 }
 

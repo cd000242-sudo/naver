@@ -5,6 +5,7 @@ import { reportAction } from '../../lib/communityReport.mjs';
 import { useAvatars } from '../../lib/useAvatars';
 import Avatar from './Avatar';
 import { GradeBadge, NoticeBadge, QnaChip, StatusBadge } from './Badges';
+import { PrivateChip } from './PrivatePost';
 import RichBody from './RichBody';
 import NoticeAttachments from '../NoticeAttachments';
 
@@ -37,6 +38,7 @@ function PostView({ post, boards, busy = false, onLike, onReport, onEdit, onDele
                 <div className="cm-post-meta">
                     {post.notice ? <NoticeBadge kind={post.noticeBadge} /> : null}
                     <span className="cm-board-tag">{boardLabel(post.board, boards)}</span>
+                    {post.isPrivate ? <PrivateChip /> : null}
                     {post.board === 'qna' ? <QnaChip post={post} /> : <StatusBadge board={post.board} status={post.status} />}
                 </div>
                 <h1 className="cm-post-title">{post.title}</h1>
@@ -62,7 +64,7 @@ function PostView({ post, boards, busy = false, onLike, onReport, onEdit, onDele
                 {(post.mine && !post.notice) || !post.likable
                     ? <span className="cm-like cm-like-static"><b>{post.likes}</b> 좋아요</span>
                     : <button type="button" className="cm-like" aria-pressed={post.liked} disabled={busy} onClick={onLike}><b>{post.likes}</b> 좋아요</button>}
-                {post.mine && onShare ? <button type="button" className="cm-act" onClick={onShare}>공유</button> : null}
+                {post.mine && onShare && !post.isPrivate ? <button type="button" className="cm-act" onClick={onShare}>공유</button> : null}
                 {post.notice ? null : post.mine ? (
                     <>
                         <button type="button" className="cm-act" onClick={onEdit}>수정</button>
