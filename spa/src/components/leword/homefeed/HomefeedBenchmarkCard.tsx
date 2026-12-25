@@ -20,6 +20,7 @@ import { HomeAnglePanel } from '../HomeAnglePanel';
 import { HomeSteps } from '../HomeSteps';
 import BenchmarkSources from './BenchmarkSources';
 import HomefeedCardQuick from './HomefeedCardQuick';
+import HomefeedAngleCard from './HomefeedAngleCard';
 const monthDay=(day:string)=>{const m=/^\d{4}-(\d{2})-(\d{2})$/.exec(day||'');return m?`${Number(m[1])}/${Number(m[2])}`:day;};
 const LABELS = {'review-now':'지금 검토',verify:'추가 확인',stale:'시점 재검토'};
 function TitleRow({label,text,editor=false}:{label:string;text:string;editor?:boolean}) {
@@ -114,21 +115,24 @@ export default function HomefeedBenchmarkCard({candidate:c,angleIndex,activeSeas
  const own:WritingInput={...story.brief,category:c.category,headline:c.title||c.keyword,url:story.url,title:bestTitle,written:!!bestTitle};
  const instruction=angle?angleText(angle):homeInstruction(own);
  const toggle=onToggle&&<button type="button" className="hfb-open" aria-expanded={open} onClick={onToggle}>{open?'접기':'쓰는 순서 보기'}</button>;
- const quick=<HomefeedCardQuick c={c} instruction={instruction} title={bestTitle} direction={readDirection(story.brief.direction)} enrich={enrich}/>;
- return <article id={`hfb-card-${c.id}`} tabIndex={-1} className={`hfb-card ${c.recommended?'recommended':''}${open?' is-open':bestTitle?' has-title':''}`}>
+ const pack=c.anglePack;
+ // Titles made on the reader's own PC are kept; the pack's own titles are already on the card.
+ const spare=pack?made:titles;
+ const quick=pack?<HomefeedAngleCard c={c} pack={pack} input={own} open={open}/>:<HomefeedCardQuick c={c} instruction={instruction} title={bestTitle} direction={readDirection(story.brief.direction)} enrich={enrich}/>;
+ return <article id={`hfb-card-${c.id}`} tabIndex={-1} className={`hfb-card ${c.recommended?'recommended':''}${open?' is-open':pack?' has-title has-angle':bestTitle?' has-title':''}`}>
   <div className="hfb-card-top"><span className={`hfb-status ${c.status}`}>{LABELS[c.status]}</span>{c.recommended&&<span className="hfb-star" aria-label="우선 검토 추천">★ 추천</span>}{proof&&<span className={`hfb-proof ${proof.kind}`}>{proof.kind==='same-post'?'이 글이 실제 홈판':'비슷한 소재가 실제 홈판'} {proof.rank?`${proof.rank}위`:''} · {monthDay(proof.day)}</span>}{evidence?.mine&&<span className="hfb-proof mine">내 블로그 홈판 유입 소재 · {evidence.mine.count.toLocaleString('ko-KR')}회</span>}<span className="hfb-category">{c.category}{c.category===SOLO_TOPIC&&' · '+soloSeasonLabel(c,activeSeason??0)}</span><span className="hfb-timing">{c.freshnessLabel||'작성 시점 확인 필요'}</span></div>
   <div className="hfb-headline"><h3>{c.title||c.keyword}</h3><CopyHeadline text={c.title||c.keyword}/></div>
-  {(!open||!angle)&&quick}
+  {(!open||!angle||pack)&&quick}
   <div className="hfb-card-tools">{toggle}{onToggleWritten&&<WrittenToggle written={written} onToggle={onToggleWritten}/>}</div>
   {open&&<>
-  {angle?<HomeAnglePanel key={angle.title} angle={angle}/>:<HomeSteps input={own}/>}
+  {!pack&&(angle?<HomeAnglePanel key={angle.title} angle={angle}/>:<HomeSteps input={own}/>)}
   <p className="hfb-summary">{c.summary||'원문을 확인한 뒤 사건 내용을 정리해 주세요.'}</p>
   {c.summaryAttribution&&<p className="hfb-attribution">{c.summaryAttribution}</p>}
   <BenchmarkSources sources={c.sources} />
   {(proof||evidence?.mine)&&<div className="hfb-proof-box">{proof&&<p><b>실제 홈판 {proof.rank?`${proof.rank}위`:''} ({monthDay(proof.day)})</b> {proof.url?<a href={proof.url} target="_blank" rel="noopener noreferrer">{proof.title} ↗</a>:proof.title}</p>}{evidence?.mine&&<p><b>내 글 홈판 유입 {evidence.mine.count.toLocaleString('ko-KR')}회 ({monthDay(evidence.mine.day)})</b> {evidence.mine.title}</p>}<small>어드바이저 실측과 맞댄 결과입니다. 같은 소재라도 이번 글의 홈판 노출을 보장하지는 않습니다.</small></div>}
-  <details className="hfb-reference" open={!onToggle}>
-   <summary>{titles.length?`다른 제목 ${titles.length}개 보기`:'내 구독 AI로 제목 만들기'}</summary>
-   <TitleList key={bestTitle} titles={titles} drafts={drafts} editorTitle={c.homeTitle} c={c} setMade={setMade}/>
+  <details className="hfb-reference" open={!onToggle&&!pack}>
+   <summary>{spare.length?`다른 제목 ${spare.length}개 보기`:'내 구독 AI로 제목 더 만들기'}</summary>
+   <TitleList key={bestTitle} titles={spare} drafts={drafts} editorTitle={c.homeTitle} c={c} setMade={setMade}/>
   </details>
   <details className="hfb-reference" open={!onToggle}><summary>지금 쓸지 · 검색 추이</summary>
   <p className="hfb-now"><DemandStep demand={enrich?.demand} fallback="원문 발행일과 사건일을 비교하고 후속 보도나 정정이 있는지 먼저 확인하세요." /></p>

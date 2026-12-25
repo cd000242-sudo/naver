@@ -25,6 +25,7 @@
 .hfp-list .hfb-card:not(.is-open) :is(.hfb-headline-copy,.hfb-timing){display:none}
 .hfp-list .hfb-card.has-title h3{margin:6px 0 10px;font-size:14px;font-weight:500;color:var(--lw-text-secondary);-webkit-line-clamp:1}
 .hfp-list .hfb-card.has-title h3::before{content:'원문 ';color:var(--lw-text-muted)}
+.hfp-list .hfb-card.has-angle h3::before{content:'이미 나온 글 '}
 .hfb-card-tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
 .hfb-card-tools:empty{display:none}.hfb-card-tools .hfb-written{margin-top:0}
 .hfp-list .hfb-card:not(.is-open) .hfb-card-tools>*{flex:1}

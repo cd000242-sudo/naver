@@ -5,6 +5,7 @@ import { benchmarkCategories, currentSoloFirst, recentSoloReference, SOLO_TOPIC 
 import { soloEpisode } from '../../../lib/soloEpisode';
 import { fetchLiveFeeds } from '../../../lib/homefeedLiveFetch';
 import { withGuides } from '../../../lib/homefeedGuides.mjs';
+import { attachPacks } from '../../../lib/anglePack';
 import { dropMisfits } from '../../../lib/homeTitleFit.mjs';
 import { briefsByPost, type PostBrief } from '../../../lib/homeBrief';
 import { homeSections } from '../../../lib/homeSections';
@@ -28,7 +29,7 @@ import { findFollowUp, isWrittenCard, useWrittenTopics } from './writtenTopics';
 import DailyTen from '../DailyTen';
 import type { AngleIndex } from '../../../lib/homeAngle';
 
-const FILTERS = [['all','전체'],['titled','제목까지 준비됨'],['recommended','★ 여러 곳이 다룬 소재'],['review-now','지금 검토'],['verify','추가 확인'],['stale','시점 재검토']];
+const FILTERS = [['all','전체'],['angled','각도까지 준비됨'],['recommended','★ 여러 곳이 다룬 소재'],['review-now','지금 검토'],['verify','추가 확인'],['stale','시점 재검토']];
 const PAGE = 8;
 /** Materials per topic while the board shows every topic. */
 const PER_TOPIC = 2;
@@ -76,15 +77,18 @@ export default function HomefeedBenchmarkBoard({onAnalyze}:{onAnalyze?:(keyword:
   const controller = new AbortController(); request.current = controller;
   const timeout = window.setTimeout(()=>controller.abort(),25_000);
   setLoading(true);
-  let raw: unknown = null;
+  let raw: unknown = null, packs: unknown = null;
   try {
    // 작성 안내는 따로 쌓이는 파일(2026-10-10 안내 작업이 카드마다 지음) — 못 받아도 판은 그린다(안내 칸만 빈다).
    const guidesFile = fetch('/data/homefeed-benchmark-guides.json',{cache:'no-store',signal:controller.signal}).then((r)=>r.ok?r.json():null).catch(()=>null);
+   // 각도 묶음(2026-12-25)도 따로 쌓인다 — 없으면 카드는 예전 모양으로 그린다.
+   const packsFile = fetch('/data/homefeed-benchmark-angles.json',{cache:'no-store',signal:controller.signal}).then((r)=>r.ok?r.json():null).catch(()=>null);
    const response = await fetch('/data/homefeed-benchmarks.json',{cache:'no-store',signal:controller.signal});
    if (!response.ok) throw new Error('공개 벤치마크 자료를 불러오지 못했습니다.');
    raw = withGuides(await response.json(), await guidesFile);
+   packs = await packsFile;
    if(request.current !== controller) return;
-   const first = dropMisfits(normalizeBenchmarkBoard(raw));
+   const first = attachPacks(dropMisfits(normalizeBenchmarkBoard(raw)), packs);
    setData(first); setBriefs(briefsByPost(first?.candidates, (url)=>canonicalPostUrl(url)??'')); setError(''); setNow(Date.now());
   } catch (cause) {
    if(request.current === controller) setBriefs((kept)=>kept??null);
@@ -100,7 +104,7 @@ export default function HomefeedBenchmarkBoard({onAnalyze}:{onAnalyze?:(keyword:
    if (live) {
     const merged = await mergeLiveBoardOffThread(raw, live.feeds, live.fetchedAt);
     if(request.current !== controller) return;
-    setData(dropMisfits(normalizeBenchmarkBoard(merged))); setLiveAt(live.fetchedAt); setLiveFailed(false); setNow(Date.now());
+    setData(attachPacks(dropMisfits(normalizeBenchmarkBoard(merged)), packs)); setLiveAt(live.fetchedAt); setLiveFailed(false); setNow(Date.now());
    }
    else setLiveFailed(true);
   } catch { if(request.current === controller) setLiveFailed(true); }
@@ -148,7 +152,7 @@ export default function HomefeedBenchmarkBoard({onAnalyze}:{onAnalyze?:(keyword:
  const proofText=useMemo(()=>describeEvidence(proofSummary,{homefeed:annotated.filter(c=>c.evidence.homefeed).length,mine:annotated.filter(c=>c.evidence.mine).length},advisor?.from),[proofSummary,annotated,advisor]);
  const items=useMemo(()=>{
   if(status==='homefeed'||status==='mine') return filterBenchmarks(ordered.filter(c=>status==='homefeed'?c.evidence.homefeed:c.evidence.mine),{category,status:'all',query}) as typeof annotated;
-  if(status==='titled') return filterBenchmarks(ordered.filter(c=>c.homeTitles.length),{category,status:'all',query}) as typeof annotated;
+  if(status==='angled') return filterBenchmarks(ordered.filter(c=>c.anglePack),{category,status:'all',query}) as typeof annotated;
   return filterBenchmarks(ordered,{category,status,query}) as typeof annotated;
  },[ordered,category,status,query]);
  /* Open a card and bring it to the top of the screen (raise the list limit if needed). */
@@ -176,7 +180,7 @@ export default function HomefeedBenchmarkBoard({onAnalyze}:{onAnalyze?:(keyword:
  },[grouped,items,activeSeason,now]);
  const healthy=view?.sources.filter(s=>s.status==='ok').length??0;
  const options=useMemo(()=>[...FILTERS,...(proofSummary?PROOF_FILTERS:[])].map(([id,label])=>({id,label,count:scoped.filter(c=>
-  id==='all'?true:id==='titled'?c.homeTitles.length>0:id==='recommended'?c.recommended:id==='homefeed'?c.evidence.homefeed:id==='mine'?c.evidence.mine:c.status===id).length})),[scoped,proofSummary]);
+  id==='all'?true:id==='angled'?!!c.anglePack:id==='recommended'?c.recommended:id==='homefeed'?c.evidence.homefeed:id==='mine'?c.evidence.mine:c.status===id).length})),[scoped,proofSummary]);
  const collected=view ? (livePending ? `${benchmarkTime(view.generatedAt)} 수집 · 새 글 받는 중…` : liveAt && !liveFailed ? `${benchmarkTime(liveAt)} 수집` : `${benchmarkTime(view.generatedAt)} 수집 · 새 글 받기 실패`) : '자료 연결 중';
  const toolbar=useRef<HTMLDivElement>(null);
  const renderCard=(c:typeof annotated[number])=><HomefeedBenchmarkCard key={c.id} candidate={c} angleIndex={angleIndex} activeSeason={activeSeason} evidence={c.evidence} enrich={c.searchTargets[0]?enrich.get(enrichKey(c.searchTargets[0])):undefined} written={isWrittenCard(written.list,c)} onToggleWritten={()=>written.toggle(c)} open={openId===c.id} onToggle={()=>toggleCard(c.id)}/>;
@@ -207,7 +211,7 @@ export default function HomefeedBenchmarkBoard({onAnalyze}:{onAnalyze?:(keyword:
    {items.length===0 && <div className="hfb-empty"><strong>이 조건에 맞는 소재가 없습니다.</strong><button type="button" onClick={()=>{setCategory('전체');setStatus('all');setQuery('');}}>전체 소재 보기</button></div>}
    {!grouped&&items.length>limit&&<button type="button" className="hfb-more" onClick={()=>setLimit(n=>n+PAGE)}>소재 더 보기 · {Math.min(limit,items.length)}/{items.length}</button>}
    <details className="hfp-notes"><summary>순서와 수집 상태</summary>
-    <p>분야 순서는 9월 24일부터 12월 22일까지 실제 홈판 1~20위에 오른 글 1,093편을 제목으로 나눠 많은 순서대로 놓은 것입니다. 제목만으로 분야를 알 수 없는 387편은 뺐습니다. 분야 안에서는 함께 쓴 채널이 적고 작성 안내가 있는 소재가 먼저이고, 검색에 더 맞는 소재는 뒤로 갑니다. ★는 이틀 안에 두 곳 이상이 다룬 소재입니다. 순서는 매시 정각에 새로 섞입니다. 홈판 노출은 보장되지 않습니다.</p>
+    <p>분야 순서는 9월 24일부터 12월 22일까지 실제 홈판 1~20위에 오른 글 1,093편을 제목으로 나눠 많은 순서대로 놓은 것입니다. 제목만으로 분야를 알 수 없는 387편은 뺐습니다. 분야 안에서는 각도를 찾아 둔 소재, 함께 쓴 채널이 적고 작성 안내가 있는 소재가 먼저이고, 검색에 더 맞는 소재는 뒤로 갑니다. ★는 이틀 안에 두 곳 이상이 다룬 소재입니다. 순서는 매시 정각에 새로 섞입니다. 홈판 노출은 보장되지 않습니다.</p>
     <p className="hfb-proof-summary">{proofSummary ? proofText : 'LEWORD 앱에서 네이버 로그인(어드바이저) 후 동기화하면, 실제 홈판에 오른 소재와 내 블로그 홈판 유입 소재를 카드에 표시합니다.'}</p>
     <details className="hfb-coverage"><summary>출처 {healthy}/{view.sourceCount}곳 확인 · 게시물 {view.collectedPostCount.toLocaleString('ko-KR')}개 수집</summary>
      <div className="hfb-source-grid">{view.sources.map((s,index)=><div key={`${s.id}-${index}`} className="hfb-channel"><b>{s.url ? <a href={s.url} target="_blank" rel="noopener noreferrer">{s.name} ↗</a> : s.name}</b><span data-state={s.status}>{SOURCE_STATUS[s.status]}{s.status==='ok'?` · ${s.postCount}개`:''}</span>{s.reason&&<small>{s.reason}</small>}<small>확인 {benchmarkTime(s.capturedAt)}</small></div>)}</div>

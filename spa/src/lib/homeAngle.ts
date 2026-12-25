@@ -166,7 +166,7 @@ export function homeAngle(index:AngleIndex,story:Story):HomeAngle|null{
     const rise=signal&&normal(signal.title)===normal(story.title)?signal:undefined;
     const links=relatedLinks(index,url,result.keyword,story.title);
     const writing={category:result.category,headline:story.title,url,titles,summary:summary||brief?.summary||'',direction:brief?.direction,
-        include:brief?.include,avoid:brief?.avoid,verify:brief?.verify,terms:brief?.terms,stale:brief?.stale,clues:focus,links:links.slice(0,3)};
+        include:brief?.include,avoid:brief?.avoid,verify:brief?.verify,terms:brief?.terms,stale:brief?.stale,pack:brief?.pack,clues:focus,links:links.slice(0,3)};
     return {...result,written:titles.length>0,writing,photo,url,links,now:index.now,rise,visualHints:body?.visualHints??[],ready:!!note&&!photo?.ai,basis:basis+(photo?.reviewed?' · 사진 대조':photo?.ai?' · AI 사진 분석':photo?.detail?' · 자동 색상 분석':''),paragraphs:body?.paragraphs??0,focus,
         comparison:compare(result.title),alternativeComparison:compare(result.alternative)};
 }

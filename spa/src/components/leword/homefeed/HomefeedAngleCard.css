@@ -1,0 +1,33 @@
+/* Angle card (2026-12-25): pick an angle, pick a title, copy. The three steps are numbered because they are done in order. */
+.hfa{display:grid;gap:14px;align-content:start}
+.hfa-step{display:grid;gap:8px}
+.hfa-label{margin:0;font-size:13px;font-weight:600;color:var(--lw-accent-ink)}
+.hfa-kinds{display:flex;flex-wrap:wrap;gap:6px}
+.hfa-kinds button{flex:1 1 auto;min-height:44px;padding:0 12px;border:1px solid var(--lw-line);border-radius:10px;background:var(--lw-surface);color:var(--lw-text-secondary);font-size:15px;font-weight:600;white-space:nowrap}
+.hfa-kinds button:hover{border-color:var(--lw-line-strong)}
+.hfa-kinds button[aria-pressed=true]{border-color:#10614e;background:#10614e;color:#fff}
+.hfa-why{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center}
+.hfa-photo{position:relative;display:block;height:64px;border-radius:10px;overflow:hidden;background:var(--lw-raised)}
+.hfa-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.hfa-why p{margin:0;font-size:15px;line-height:1.5;color:var(--lw-text);word-break:keep-all}
+.hfa-why small{display:block;margin-top:2px;font-size:13px;color:var(--lw-text-secondary)}
+.hfa-titles{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.hfa-titles li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:stretch;border:1px solid var(--lw-line);border-radius:10px;background:var(--lw-surface);overflow:hidden}
+.hfa-titles li.on{border-color:var(--lw-accent);background:var(--lw-accent-soft)}
+.hfa-titles .pick{min-height:52px;padding:10px 14px;border:0;background:none;color:var(--lw-text);font-size:17px;font-weight:700;line-height:1.45;letter-spacing:-.3px;text-align:left;word-break:keep-all;overflow-wrap:anywhere}
+.hfa-titles li:not(.on) .pick{font-weight:500;color:var(--lw-text-secondary)}
+.hfa-titles .copy{min-width:56px;min-height:44px;padding:0 12px;border:0;border-left:1px solid var(--lw-line);background:none;color:var(--lw-text-secondary);font-size:14px;font-weight:600}
+.hfa-titles .copy:hover{background:var(--lw-raised);color:var(--lw-text)}
+.hfa-main{min-height:50px;border:1px solid #10614e;border-radius:10px;background:#10614e;color:#fff;font-size:16px;font-weight:700}
+.hfa-main:hover{background:#094738}
+.hfa :is(button,a,summary):focus-visible{outline:3px solid var(--lw-accent);outline-offset:2px}
+.hfa-notice{margin:0;font-size:14px;color:var(--lw-accent-ink)}
+.hfa textarea{width:100%;padding:12px;border:1px solid var(--lw-line);border-radius:10px;background:var(--lw-surface);color:var(--lw-text);font:inherit;font-size:14px}
+.hfa-words>div{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.hfa-words button{min-height:44px;padding:0 13px;border:1px solid var(--lw-line);border-radius:999px;background:var(--lw-raised);color:var(--lw-text);font-size:14px}
+.hfa-words button[aria-expanded=true]{border-color:var(--lw-accent);background:var(--lw-accent-soft)}
+.hfa-words>p[role=status]{margin:8px 0 0;font-size:14px;line-height:1.55;color:var(--lw-text-secondary)}
+.hfa-facts h4{margin:0 0 6px;font-size:16px;color:var(--lw-text)}
+.hfa-facts ul{display:grid;gap:4px;margin:0;padding-left:18px;font-size:15px;line-height:1.6;color:var(--lw-text)}
+.hfa-facts :is(a),.hfa-words a{font-size:13px;color:var(--lw-accent-ink);white-space:nowrap}
+.hfa-facts small{display:block;margin-top:6px;font-size:13px;color:var(--lw-text-secondary)}

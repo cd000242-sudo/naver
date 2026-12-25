@@ -5,8 +5,10 @@
  * long homefeed-top history, which for a new blogger is a head-on fight with big blogs. This order uses only fields the
  * board already carries; the data format is not changed.
  *
- *   score = guide * 100 - channels * 10 - tops * 2 - (search ? 250 : 0) - (risky ? 1000 : 0)
+ *   score = pack * 300 + guide * 100 - channels * 10 - tops * 2 - (search ? 250 : 0) - (risky ? 1000 : 0)
  *
+ *   pack     angles, facts and titles were found for this very card (2026-12-25) = 1. Such a card can be written at once, so it
+ *            leads its topic; the search and risk penalties still move it down.
  *   guide    writingDirection present = 2, plus homeTitles (or the editor homeTitle) present = 1  -> 0..3
  *            The guide weight (100) is larger than any competition penalty (max 50 + 40), so a card without a guide
  *            always sorts below every card that has one.
@@ -31,7 +33,7 @@ const MAX_TOPS = 20;
 /** "○○ 퀴즈 정답" posts are looked up for one day and do not travel on the home feed. */
 const QUIZ_ANSWER = /(?:퀴즈|챌린지).*정답|정답.*(?:퀴즈|챌린지)/;
 
-type Rankable = Pick<BenchmarkCandidate, 'title' | 'writingDirection' | 'homeTitles' | 'homeTitle' | 'sources' | 'flags' | 'status'>;
+type Rankable = Pick<BenchmarkCandidate, 'title' | 'writingDirection' | 'homeTitles' | 'homeTitle' | 'sources' | 'flags' | 'status' | 'anglePack'>;
 
 export function channelCount(c: Pick<BenchmarkCandidate, 'sources'>): number {
     return new Set(c.sources.map((s) => s.id || s.url || s.name)).size;
@@ -53,7 +55,7 @@ export function beginnerScore(c: Rankable): number {
     const channels = Math.min(Math.max(channelCount(c), 1), MAX_CHANNELS);
     const tops = Math.min(sourceTops(c), MAX_TOPS);
     const search = readDirection(c.writingDirection).searchFirst ? 250 : 0;
-    return guideLevel(c) * 100 - channels * 10 - tops * 2 - search - (isRiskyForBeginner(c) || QUIZ_ANSWER.test(c.title) ? 1000 : 0);
+    return (c.anglePack ? 300 : 0) + guideLevel(c) * 100 - channels * 10 - tops * 2 - search - (isRiskyForBeginner(c) || QUIZ_ANSWER.test(c.title) ? 1000 : 0);
 }
 
 /** Returns a new array in beginner order; the input is not changed. */

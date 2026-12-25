@@ -62,7 +62,7 @@ test('홈판 화면 모델은 출처 · 카드를 300에서 자르지 않는다 
 test('홈판 벤치마크는 정기 판을 먼저 그리고 실시간 판은 뒤에서 바꿔 끼운다', () => {
   const board = read('../src/components/leword/homefeed/HomefeedBenchmarkBoard.tsx');
   assert.doesNotMatch(board, /Promise\.all\(\[\s*fetch\('\/data\/homefeed-benchmarks\.json'/);
-  assert.match(board, /const first = dropMisfits\(normalizeBenchmarkBoard\(raw\)\);/);
+  assert.match(board, /const first = attachPacks\(dropMisfits\(normalizeBenchmarkBoard\(raw\)\), packs\);/);
   const firstPaint = board.indexOf('setData(first)');
   const liveCall = board.indexOf('fetchLiveFeeds(');
   assert.ok(firstPaint > 0 && liveCall > firstPaint, '정기 판을 그린 뒤에 실시간을 부른다');

@@ -1,4 +1,5 @@
 import type { BenchmarkCandidate } from './homefeedBenchmarkModel.mjs';
+import type { AnglePack } from './anglePack';
 import { cleanList } from './articleGuide';
 import { sharesSubject } from './homeTitleFit.mjs';
 
@@ -12,6 +13,8 @@ export interface PostBrief {
     terms: string[];
     summary: string;
     stale: boolean;
+    /** Angles found for this post, with the facts and titles of each. */
+    pack?: AnglePack;
 }
 
 /** Text collected from other sites: no phone number, address, link, or sentence that tries to give orders to an AI. */
@@ -29,6 +32,7 @@ export function briefOf(card: BenchmarkCandidate, summary = card.summary): PostB
         terms: safeItems(card.searchTargets),
         summary: safeText(summary),
         stale: card.status === 'stale',
+        ...(card.anglePack ? { pack: card.anglePack } : {}),
     };
 }
 
@@ -48,7 +52,7 @@ export function briefsByPost(cards: readonly BenchmarkCandidate[] | undefined, c
             const brief = briefOf(card, source.summary || '');
             out.set(url, {
                 ...brief,
-                ...(titles ? {} : { titles: [] }),
+                ...(titles ? {} : { titles: [], pack: undefined }),
                 ...(direction ? {} : { direction: '', include: [], avoid: [], verify: [], terms: [] }),
             });
         }
