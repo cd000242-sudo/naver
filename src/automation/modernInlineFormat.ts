@@ -18,6 +18,8 @@ export interface ModernParagraphTools {
   splitSentences(text: string): string[];
   score(text: string): number;
   escape(text: string): string;
+  /** The line of a spoken block that may carry the coloured phrase; -1 when only pieces of sentences are left. */
+  spokenLine(lines: readonly string[]): number;
 }
 
 export interface ModernParagraphFormat {
@@ -116,6 +118,16 @@ export function pickEmphasisPhrase(sentence: string): EmphasisSplit | null {
   return { before: sentence.slice(0, startPos), phrase, after: sentence.slice(endPos) };
 }
 
+const MODERN_SPOKEN_LINE_CHARS = 34;
+const MODERN_SPOKEN_TAIL_RE = /\s*(?:[ㅎㅋㅠㅜ]+)?[.!…~]*$/u;
+
+/** A line of a spoken article is a phrase already: its quoted remark, else the whole line without the laughter behind it. */
+export function pickSpokenPhrase(line: string): EmphasisSplit | null {
+  if (MODERN_QUOTED_PHRASE_RE.test(line) || line.trim().length > MODERN_SPOKEN_LINE_CHARS) return pickEmphasisPhrase(line);
+  const phrase = line.replace(MODERN_SPOKEN_TAIL_RE, '');
+  return phrase.trim().length < MODERN_MIN_PHRASE_CHARS ? null : { before: '', phrase, after: line.slice(phrase.length) };
+}
+
 function modernEscapeHtmlText(value: string): string {
   return value
     .replace(/&/g, '&amp;')
@@ -209,8 +221,8 @@ export function renderModernParagraph(
     return { html: `${leadHtml}${modernAccentSpan(format.accentColor, tools.escape(questions.join(' ')))}`, emphasized: false, keywordBolds: 0 };
   }
 
-  const best = modernBestSentenceIndex(sentences, tools);
-  const split = pickEmphasisPhrase(sentences[best]);
+  const best = byLine ? tools.spokenLine(sentences) : modernBestSentenceIndex(sentences, tools);
+  const split = best < 0 ? null : byLine ? pickSpokenPhrase(sentences[best]) : pickEmphasisPhrase(sentences[best]);
   if (!split) return modernRenderPlain(text, format, tools);
   const emphasized = [
     split.before ? tools.formatPlain(split.before) : '',

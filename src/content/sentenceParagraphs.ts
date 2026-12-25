@@ -75,6 +75,22 @@ export function groupSpokenLines(lines: readonly string[]): string[] {
   });
 }
 
+/** A line where a spoken sentence stops. "필요", "그보다", "날마다", "다음", "쓰니까" end in the same letters without ending anything. */
+const SPOKEN_STOP = /(?:(?<![필중소수])요|(?<![보마])다|(?<!니)까|(?<![다처마])음|(?<!동)네|[죠끝]|[.!?…~])["”'’)\]]*(?:\s*[ㅎㅋㅠㅜ]+)?["”'’)\]]*[.!?…~]*$/u;
+const MAX_MARKED_LINES = 2;
+
+/** One sentence of a spoken block: its first and last line, and its words on one line. */
+export interface SpokenSentence { readonly from: number; readonly to: number; readonly text: string }
+
+/** The whole sentences of a spoken block that fit in two lines; the only ones a highlighter may mark (2026-12-26). */
+export function completeSpokenSentences(lines: readonly string[]): SpokenSentence[] {
+  const stops = lines.flatMap((line, i) => (SPOKEN_STOP.test(line.trim()) ? [i] : []));
+  return stops.flatMap((to, k) => {
+    const from = k === 0 ? 0 : stops[k - 1] + 1;
+    return to - from < MAX_MARKED_LINES ? [{ from, to, text: lines.slice(from, to + 1).map((line) => line.trim()).join(' ') }] : [];
+  });
+}
+
 function regroupLine(line: string, maxSentences: number): string {
   if (KEEP_WHOLE.test(line)) return line;
   const sentences = line.split(SENTENCE_BOUNDARY).filter((s) => s.length > 0);

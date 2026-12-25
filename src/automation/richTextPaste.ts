@@ -1,7 +1,7 @@
 import type { Frame, KeyInput, Page } from 'puppeteer';
 import { balanceMobileLineBreaks } from '../content/mobileLineBalance.js';
 import { normalizeBarePipeTables } from './barePipeTable.js';
-import { groupSpokenLines, isSpokenLineBlock, paragraphGroupSizes } from '../content/sentenceParagraphs.js';
+import { completeSpokenSentences, groupSpokenLines, isSpokenLineBlock, paragraphGroupSizes } from '../content/sentenceParagraphs.js';
 import {
   PASTE_FALLBACK_ARRIVAL_MAX_WAIT_MS,
   detectLateArrival,
@@ -1436,6 +1436,20 @@ function highlightPriority(value: string): number {
   return 0;
 }
 
+/** Single quotes also hold names ('놀면 뭐하니?', '하하 PD'); only a remark ("'맞다'고 했다") is worth marking. */
+const QUOTED_NAME_RE = /(^|[\s([{])['‘]([^'’\n]{2,})['’](?!\s*$|(?:이?라[고며는던]|고|면서|였|이었|입니다|이?에요|예요|[.!?…]))/g;
+
+interface ScoredSpokenSentence { readonly from: number; readonly to: number; readonly score: number; readonly priority: number }
+
+/** The sentence of a spoken block worth marking, or null: half a sentence is never marked. */
+function bestSpokenSentence(lines: readonly string[]): ScoredSpokenSentence | null {
+  return completeSpokenSentences(lines).reduce<ScoredSpokenSentence | null>((best, { from, to, text }) => {
+    const value = text.replace(QUOTED_NAME_RE, '$1$2');
+    const score = scoreImportantSentence(value);
+    return !best || score > best.score ? { from, to, score, priority: highlightPriority(value) } : best;
+  }, null);
+}
+
 function extractHighlightTerms(text: string): string[] {
   const words = normalizeText(stripInlineMarkdown(text))
     .replace(/[^\p{L}\p{N}\s-]/gu, ' ')
@@ -1481,8 +1495,12 @@ function applyTermHighlights(escapedText: string, terms: string[], theme: SoftHi
  * 문단 안에서 가장 중요한 한 문장만 칠한다. 문장이 하나면 그대로.
  */
 function formatInlineHighlightBestSentence(text: string, terms: string[], theme: SoftHighlightTheme): string {
-  const byLine = text.includes('\n') && !STEP_ARROW_RE.test(text);
-  const sentences = (byLine ? text.split('\n') : splitSentencesForMobile(text)).map((s) => s.trim()).filter(Boolean);
+  if (text.includes('\n') && !STEP_ARROW_RE.test(text)) {
+    const lines = text.split('\n');
+    const best = bestSpokenSentence(lines);
+    return lines.map((line, i) => formatInline(line, terms, best !== null && i >= best.from && i <= best.to, theme)).join('<br>');
+  }
+  const sentences = splitSentencesForMobile(text).map((s) => s.trim()).filter(Boolean);
   if (sentences.length <= 1) return formatInline(text, terms, true, theme);
   let bestIndex = 0;
   let bestScore = -Infinity;
@@ -1490,7 +1508,7 @@ function formatInlineHighlightBestSentence(text: string, terms: string[], theme:
     const score = scoreImportantSentence(sentence);
     if (score > bestScore) { bestScore = score; bestIndex = index; }
   });
-  return sentences.map((sentence, index) => formatInline(sentence, terms, index === bestIndex, theme)).join(byLine ? '<br>' : ' ');
+  return sentences.map((sentence, index) => formatInline(sentence, terms, index === bestIndex, theme)).join(' ');
 }
 
 function formatInline(text: string, _terms: string[], highlightWhole: boolean, theme: SoftHighlightTheme): string {
@@ -1909,13 +1927,13 @@ export function buildMobileRichHtml(text: string, options: MobileRichHtmlOptions
     if (flowParagraphs && pendingAnswerNumber === null && isSpokenLineBlock(lines)
       && mergeLabelValueRuns(lines).length === lines.length && !lines.some(isMarkedLine)) {
       for (const text of groupSpokenLines(lines)) {
-        const spokenLines = text.split('\n');
+        const best = bestSpokenSentence(text.split('\n'));
         nodes.push({
           type: 'paragraph',
           text,
           plain: stripInlineMarkdown(text),
-          score: Math.max(...spokenLines.map(scoreImportantSentence)),
-          priority: Math.max(...spokenLines.map(highlightPriority)),
+          score: best?.score ?? 0,
+          priority: best?.priority ?? 0,
           sectionIndex: currentSectionIndex,
           endsSourceLine: true,
         });
@@ -2027,6 +2045,11 @@ export function buildMobileRichHtml(text: string, options: MobileRichHtmlOptions
     splitSentences: splitSentencesForMobile,
     score: scoreImportantSentence,
     escape: escapeHtml,
+    spokenLine: (lines) => {
+      const best = bestSpokenSentence(lines);
+      // The coloured phrase is part of one line: the quoted remark, else the line the sentence ends on.
+      return best ? lines.findIndex((line, i) => i >= best.from && (i === best.to || matchesAny(QUOTED_SEGMENT_PATTERNS, line.replace(QUOTED_NAME_RE, '$1$2')))) : -1;
+    },
   };
   let emphasisCount = 0;
   let keywordBoldCount = 0;
