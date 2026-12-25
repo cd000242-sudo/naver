@@ -14,7 +14,7 @@ export const ENTITY_SUBJECT_TYPE = 'entity';
 export const isEntitySubject = (subjectType: string | undefined): boolean => subjectType === ENTITY_SUBJECT_TYPE;
 
 /** Added to the subjectType rule of the plan prompt (queryFanout.ts). */
-export const ENTITY_SUBJECT_PLAN_RULE = `  "${ENTITY_SUBJECT_TYPE}"(지역 · 기관 · 기업 · 정책 · 제도처럼 사람도 팀 · 그룹도 아닌 주체. 예: "무안군", "국민연금", "청년도약계좌").
+export const ENTITY_SUBJECT_PLAN_RULE = `  "${ENTITY_SUBJECT_TYPE}"(지역 · 기관 · 기업 · 정책 · 제도 · 서비스 · 앱 · 제품처럼 사람도 팀 · 그룹도 아닌 주체. 예: "무안군", "국민연금", "청년도약계좌", "클로드").
   주체가 사람이나 팀 · 그룹이면 ${ENTITY_SUBJECT_TYPE} 를 고르지 않는다.`;
 
 export const SECTION_SUBJECT_MAX_CHARS = 20;

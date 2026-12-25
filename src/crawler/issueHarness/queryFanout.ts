@@ -12,6 +12,7 @@ import { buildAnalysisBlocks } from './analysisInput.js';
 import { shortenIssueQuery } from './queryLength.js';
 import { parseEditorialRoles, requiredEditorialRoles } from './editorialRoles.js';
 import { SCENE_NEED_PLAN_RULE, sceneNeedField } from './sceneNeed.js';
+import { OFFICIAL_PAGES_PLAN_RULE, officialPageFields } from './officialPages.js';
 import { anchorSectionQuery, ENTITY_SUBJECT_PLAN_RULE, ENTITY_SUBJECT_TYPE, SECTION_SUBJECT_PLAN_RULE, sectionSubjectField } from './entitySubject.js';
 
 const LOG = '[IssueQueryFanout]';
@@ -114,6 +115,7 @@ ${articleBlock ? `\n# 본문 전체(발췌)\n${articleBlock}\n` : ''}
   "public-figure"(정치인·기업인 등 공적 인물), "private"(사건 당사자·일반인 — 얼굴이 공개적으로
   알려지지 않음). 직업 소개가 생략돼도 공항패션·출국룩 등 공개 일정과 소속·활동 맥락에서 연예인임이 분명하면 celebrity다. 일반인 사건, 동명이인, 신원이 불분명한 경우는 private다. 이름만 보고 연예인으로 추정하지 않는다.
 ${ENTITY_SUBJECT_PLAN_RULE}
+${OFFICIAL_PAGES_PLAN_RULE}
 
 # 2단계: 소제목별 검색어 (사건 맥락 기준)
 검색어보다 먼저 각 문단에서 사진이 할 역할을 판단하세요.
@@ -159,6 +161,8 @@ ${SECTION_SUBJECT_PLAN_RULE}
   "programName": "...",
   "contextSummary": "...",
   "subjectType": "celebrity|public-figure|private|${ENTITY_SUBJECT_TYPE}",
+  "officialPages": [],
+  "officialQueries": [],
   "sets": [
     {"index": 1, "koreanQuery": "...", "englishQuery": "...", "fandomQuery": "...", "eventQuery": "...", "imageCount": 1, "sceneNeed": "...", "sectionSubject": "", "preferredRoles": ["portrait"], "requiredRoles": [], "focusedQuery": "..."}
   ]
@@ -266,6 +270,7 @@ export async function buildIssueQueryPlan(
       subjectType,
       querySets,
       aiGenerated: true,
+      ...officialPageFields(parsed, subjectType === ENTITY_SUBJECT_TYPE),
     };
   } catch (error) {
     const reason = (error as Error)?.message || String(error);

@@ -63,6 +63,9 @@ export interface IssueQueryPlan {
   aiGenerated: boolean;
   /** Why the heading-text fallback ran (engine unusable / call failed); unset when the model answered. */
   fallbackReason?: string;
+  /** [2026-12-25] Entity subject only: public pages that explain the post, captured before any photo search (officialPages.ts). */
+  officialPages?: string[];
+  officialQueries?: string[];
 }
 
 /** One candidate image found by any source adapter. */
@@ -197,6 +200,8 @@ export interface IssueHarnessOptions {
   instagramPhotoCapture?: boolean;
   instagramSourceSession?: import('./sources/instagramSource.js').InstagramSourceSession;
   onInstagramLoginRequired?: () => Promise<boolean>;
+  /** [2026-12-25] Epoch ms after which no further repair round starts (the round that is running finishes). */
+  softStopAt?: number;
   /** Stops the run when it is cancelled: scene captures between moments, the collector before the next source and heading. */
   signal?: AbortSignal;
   /** [2026-12-16] What the owner watches of the scene captures: a visible browser window and each kept scene. Left out: hidden. */

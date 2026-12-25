@@ -86,14 +86,17 @@ export function createDailyCollectDeps(context: {
         youtubeSceneCapture: config.youtubeSceneCapture !== false, instagramPhotoCapture: config.instagramPhotoCapture !== false, signal: context.signal };
       // Unattended subscriptions use the same checked section repairs. Keep a caller's
       // explicit source restriction and do not opt a paid or caption pass into extra calls.
-      if (!visionRoute?.free || paidRetry || context.scope || !payload.headings.some(h => h.body?.trim())) {
-        return collectIssueImages(payload, options);
-      }
+      const single = !visionRoute?.free || paidRetry || Boolean(context.scope) || !payload.headings.some(h => h.body?.trim());
       const { collectWithAutoWiden } = await import('./issueCollectWiden.js');
+      const { collectComplete } = await import('./issueCollectComplete.js');
       const { runPlanStage } = await import('../../crawler/issueHarness/planStage.js');
       const { createPhashRegistry } = await import('../../crawler/issueHarness/funnel.js');
-      return collectWithAutoWiden(payload, { ...options, pursueSectionPhotos: true },
-        { collect: collectIssueImages, plan: runPlanStage, newRegistry: createPhashRegistry });
+      // [2026-12-25] Either way a post gets its public pages first and no heading is left empty while something was seen.
+      return collectComplete(payload, { ...options, ...(single ? {} : { pursueSectionPhotos: true }) }, {
+        plan: runPlanStage, newRegistry: createPhashRegistry,
+        search: (open, limits, plan) => single ? collectIssueImages(open, { ...limits, plan })
+          : collectWithAutoWiden(open, limits, { collect: collectIssueImages, plan: async () => plan, newRegistry: createPhashRegistry }),
+      });
     },
     async fetch(candidate) {
       const { fetchAndValidateCandidate } = await import('../../crawler/issueHarness/candidateFetcher.js');

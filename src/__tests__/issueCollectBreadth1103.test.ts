@@ -23,7 +23,7 @@ describe('이미지 탭 AI 자동 수집 범위 — 하나로 통일', () => {
     expect([...COLLECT_PHOTOS_SOURCES].sort()).toEqual(['daum', 'instagram', 'naver', 'naver-date', 'news-og', 'youtube-scene']);
     expect(typeof COLLECT_PHOTOS_SCOPE.candidateFilter).toBe('function');
     const handler = read('main/ipc/issueCollectHandlers.ts');
-    expect(handler).toContain('collectWithAutoWiden(v.value');
+    expect(handler).toContain('collectComplete(v.value'); // [2026-12-25] the bounded job around collectWithAutoWiden
     expect(handler).toContain('scope: COLLECT_PHOTOS_SCOPE');
     expect(handler).not.toMatch(/breadth|const wide\b/);
   });

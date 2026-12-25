@@ -60,6 +60,7 @@ export function registerPlacedPhotos(registry: PhashRegistry, placed: readonly F
 
 /** Higher = more likely to be a clean original photo for issue content. */
 const SOURCE_WEIGHT: Record<string, number> = {
+  'page-capture': 4, // a public page's own screen captured by us (2026-12-25)
   'youtube-scene': 4, // official broadcast scene captured by us (2026-11-29 사장님: 캡처가 먼저)
   instagram: 3.5, // the person's own verified Instagram account (2026-12-01)
   'news-og': 3,
@@ -266,6 +267,7 @@ export async function refineHeadingCandidates(
   if (options.visionRoute) {
     visionUsed = true;
     const saveOverlay = overlayOnlyCollector(options.creditedFallbackSink, options.subjectContext.heading);
+    const saveNear = overlayOnlyCollector(options.creditedFallbackSink, options.subjectContext.heading, true);
     const judged = await runVisionGate(
       validated,
       options.visionRoute,
@@ -274,12 +276,14 @@ export async function refineHeadingCandidates(
       cleanTarget,
       options.visionInspectionCeiling,
       saveOverlay && (item => {
-        if (!belowSectionMinimum(options.subjectContext, item)) saveOverlay(item);
+        (belowSectionMinimum(options.subjectContext, item) ? saveNear : saveOverlay)?.(item);
       }),
       options.inspectedSceneUrls,
       options.signal,
+      saveNear,
     );
     clean = judged.filter(item => !belowSectionMinimum(options.subjectContext, item));
+    judged.filter(item => !clean.includes(item)).forEach(item => saveNear?.(item));
     weakSectionPhotos = judged.length - clean.length;
   } else {
     /*

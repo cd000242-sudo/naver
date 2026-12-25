@@ -6,6 +6,7 @@
 
 import type { FetchedCandidate } from '../../crawler/issueHarness/candidateFetcher.js';
 import { sceneOriginLabel, type SceneScreen } from '../../crawler/issueHarness/sceneCaptureView.js';
+import { isPageCaptureCandidate } from '../../crawler/issueHarness/pageCaptureFiles.js';
 import type { IssueCandidateImage, IssueProgressInfo } from '../../crawler/issueHarness/types.js';
 import { withPortraitSubstituteTail } from '../../crawler/issueHarness/sceneNeed.js';
 import { createSiteNameResolver } from './collectPhotosSiteName.js';
@@ -72,7 +73,7 @@ export function photoSourceLabel(candidate: IssueCandidateImage, siteName?: stri
   if (candidate.sceneOrigin) return sceneOriginLabel(candidate.sceneOrigin);
   if (candidate.sourceName === 'instagram') return '인스타그램 사진';
   if (candidate.sourceName === 'youtube') return '유튜브 썸네일';
-  const kind = candidate.sourceName === 'news-og' ? '기사 사진' : '사진';
+  const kind = isPageCaptureCandidate(candidate) ? '화면 캡처' : candidate.sourceName === 'news-og' ? '기사 사진' : '사진';
   const name = String(siteName || '').trim() || hostOf(candidate.pageUrl);
   return name ? `${kind} · ${name}` : kind;
 }

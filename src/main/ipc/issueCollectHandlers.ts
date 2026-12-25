@@ -18,6 +18,7 @@ import { resolveSelectedEngineRoute } from './paraphraseAnalysisHandlers.js';
 import { COLLECT_PHOTOS_SCOPE } from '../services/collectPhotosEngine.js';
 import { buildIssueCollectSources } from '../services/issueCollectSources.js';
 import { collectWithAutoWiden } from '../services/issueCollectWiden.js';
+import { collectComplete } from '../services/issueCollectComplete.js';
 import { createIssueCollectLive, readSceneScreen } from '../services/issueCollectLive.js';
 import { createCoverBriefPlan } from '../services/issueCoverStage.js';
 import { cancelIssueCollect, trackIssueCollect } from '../services/issueCollectCancel.js';
@@ -148,7 +149,8 @@ export function registerIssueCollectHandlers(): void {
       const onInstagramLoginRequired = createInstagramLoginRecovery({ signal: controller.signal, notify: live.log });
       const sceneCaptureView = { visible: sceneCaptureWindowVisible, screen: sceneCaptureWindowVisible ? await readSceneScreen() : undefined,
         onScene: live.onScene, notify: live.log };
-      const result = await collectWithAutoWiden(v.value, {
+      // [2026-12-25] Public pages first, photo search with a time limit, then the closest material for what is still empty.
+      const result = await collectComplete(v.value, {
         scope: COLLECT_PHOTOS_SCOPE,
         pursueSectionPhotos: Boolean(visionRoute),
         sceneResearch: visionRoute ? publicSceneResearch(ownBlogId) : undefined,
@@ -165,7 +167,8 @@ export function registerIssueCollectHandlers(): void {
         // 진행 상황을 렌더러 진행 모달로 실시간 중계
         onProgress: live.onProgress,
         // [2026-12-16] The plan stage also looks at other blogs' covers once and names the cover scene (issueCoverStage).
-      }, { collect: collectIssueImages, plan: createCoverBriefPlan(runPlanStage, { onReference: live.onReference, ownBlogId }), newRegistry: createPhashRegistry })
+      }, { plan: createCoverBriefPlan(runPlanStage, { onReference: live.onReference, ownBlogId }), newRegistry: createPhashRegistry,
+        search: (open, limits, plan) => collectWithAutoWiden(open, limits, { collect: collectIssueImages, plan: async () => plan, newRegistry: createPhashRegistry }) })
         .finally(() => { release(); _event.sender.removeListener?.('destroyed', cancel); });
       // Every picture is sent before the answer, so none arrives after the progress window has closed its listener.
       await live.settle();

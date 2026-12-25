@@ -8,6 +8,7 @@
 
 import { isSceneCaptureUrl } from './sceneCaptureFiles.js';
 import { isInstagramPhotoUrl } from './instagramPhotoFiles.js';
+import { isPageCaptureUrl } from './pageCaptureFiles.js';
 
 /** Stock/watermark domains — always blocked regardless of mode. */
 const STOCK_WATERMARK_PATTERNS = [
@@ -40,6 +41,8 @@ export function isIssueBlockedUrl(url: string): boolean {
   if (isSceneCaptureUrl(url)) return false;
   // [2026-12-01] Photos of a person's own Instagram posts are local files in their own temp folder as well.
   if (isInstagramPhotoUrl(url)) return false;
+  // [2026-12-25] Screens captured from public pages (pageCapture) are local files too.
+  if (isPageCaptureUrl(url)) return false;
   if (!/^https?:\/\//i.test(url)) return true;
   const lower = url.toLowerCase();
   for (const p of STOCK_WATERMARK_PATTERNS) {

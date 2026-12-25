@@ -7,6 +7,7 @@ import sharp from 'sharp';
 import type { EditorialEvidenceLevel, EditorialImageRole, IssueCandidateImage } from './types.js';
 import { isSceneCaptureUrl, readSceneCapture } from './sceneCaptureFiles.js';
 import { isInstagramPhotoUrl, readInstagramPhoto } from './instagramPhotoFiles.js';
+import { isPageCaptureUrl, readPageCapture } from './pageCaptureFiles.js';
 
 const LOG = '[IssueFetcher]';
 const FETCH_TIMEOUT_MS = 8000;
@@ -138,11 +139,12 @@ export async function fetchAndValidateCandidate(
   rejectSmall?: (url: string) => void,
 ): Promise<FetchedCandidate | null> {
   const urls = [candidate.url, candidate.thumbnailUrl].filter(
-    (u): u is string => !!u && (/^https?:\/\//i.test(u) || isSceneCaptureUrl(u) || isInstagramPhotoUrl(u)),
+    (u): u is string => !!u && (/^https?:\/\//i.test(u) || isSceneCaptureUrl(u) || isInstagramPhotoUrl(u) || isPageCaptureUrl(u)),
   );
   for (const url of urls) {
     const buffer = isSceneCaptureUrl(url) ? await readSceneCapture(url)
-      : isInstagramPhotoUrl(url) ? await readInstagramPhoto(url) : await fetchBuffer(url);
+      : isInstagramPhotoUrl(url) ? await readInstagramPhoto(url)
+      : isPageCaptureUrl(url) ? await readPageCapture(url) : await fetchBuffer(url);
     if (!buffer) continue;
     try {
       const meta = await sharp(buffer).metadata();

@@ -50,6 +50,9 @@ const WIDEN_BAND_HIGH = 94;
 export const widenNoticeLine = (count: number): string => `🔎 빈 소제목 ${count}개 — 블로그 · 커뮤니티 · 해외까지 넓혀 찾습니다`;
 export const widenResultLine = (filled: number, empty: number): string => `🔎 넓혀 찾기 결과: 빈 소제목 ${empty}개 중 ${filled}개를 채웠습니다`;
 export const widenStoppedLine = (reason: string): string => `⚠️ 넓혀 찾기를 멈췄습니다 — ${reason} (앞서 찾은 사진은 그대로 둡니다)`;
+/** `signal.reason` of a run stopped by its own time limit, not by the owner. */
+export const TIME_UP = 'issue-collect-time-up';
+export const TIME_UP_LINE = '⏱️ 정한 시간이 되어 찾기를 마치고, 남은 칸은 가까운 자료로 채웁니다';
 export const creditedFallbackLine = (count: number): string => `🏷️ 깨끗한 사진이 없는 ${count}칸은 워터마크가 있는 사진을 출처와 함께 넣었습니다`;
 
 export function mapProgressBand(percent: number, low: number, high: number): number {
@@ -213,12 +216,14 @@ async function collectWithSession<P extends IssueCollectPayload>(payload: P, opt
   // [2026-12-17] Entity subject only: headings whose first repair round verified no photo (headingsToGiveUp); always empty otherwise.
   const givenUp = new Set<string>();
   for (let round = 0; round < limits.length; round++) {
+    // [2026-12-25] At least one repair round always runs; the ones after it stop at the caller's time limit.
+    if (round > 0 && options.softStopAt !== undefined && Date.now() >= options.softStopAt) { lines.push(TIME_UP_LINE); stoppedEarly = true; break; }
     const currentEmpty = pickEmptyHeadings(payload.headings, current.images);
     const currentGaps = requiredCoverage(plan, current)?.missing || [];
     const pending = new Set([...currentEmpty.map(heading => heading.title), ...currentGaps.map(gap => gap.heading)].filter(title => !givenUp.has(title)));
     if (!pending.size) break;
     if (options.signal?.aborted || (options.visionRoute && shared.visionBudget.inspected >= shared.visionBudget.maxImages)) {
-      const stopped = widenStoppedLine(options.signal?.aborted ? '사용자가 취소했습니다' : '이번 수집의 이미지 검사 한도를 모두 사용했습니다');
+      const stopped = widenStoppedLine(options.signal?.aborted ? (options.signal.reason === TIME_UP ? '정한 시간이 되었습니다' : '사용자가 취소했습니다') : '이번 수집의 이미지 검사 한도를 모두 사용했습니다');
       emit(WIDEN_BAND_HIGH, stopped); lines.push(stopped); stoppedEarly = true; break;
     }
     // Preview the final deduplication and credit checks without placing anything.

@@ -56,6 +56,8 @@ export interface OverlayOnlyEntry {
   qualityScore?: number;
   dhash?: bigint;
   panelPrint?: PanelPrint;
+  /** [2026-12-25] Right subject but not this paragraph's scene. Used only by the last resort (issueLastResort.ts). */
+  near?: true;
 }
 
 /** heading (trimmed) -> overlay-only photos judged for it. A shared accumulator, like attemptedUrlsByHeading. */
@@ -64,7 +66,7 @@ export type CreditedFallbackSink = Map<string, OverlayOnlyEntry[]>;
 export const createCreditedFallbackSink = (): CreditedFallbackSink => new Map();
 
 /** Keeps the candidate and its verdict data only - never the downloaded bytes. One entry per address. */
-export function addOverlayOnly(sink: CreditedFallbackSink, heading: string, item: FetchedCandidate): void {
+export function addOverlayOnly(sink: CreditedFallbackSink, heading: string, item: FetchedCandidate, near = false): void {
   const key = heading.trim();
   const list = sink.get(key) ?? [];
   if (list.some((entry) => entry.candidate.url === item.candidate.url)) return;
@@ -72,19 +74,19 @@ export function addOverlayOnly(sink: CreditedFallbackSink, heading: string, item
     candidate: { ...item.candidate, width: item.width, height: item.height },
     evidenceLevel: item.evidenceLevel, soloSubject: item.soloSubject,
     relevanceScore: item.relevanceScore, qualityScore: item.qualityScore, dhash: item.dhash, composition: item.composition,
-    ...(item.panelPrint ? { panelPrint: item.panelPrint } : {}),
+    ...(item.panelPrint ? { panelPrint: item.panelPrint } : {}), ...(near ? { near: true as const } : {}),
   }]);
 }
 
 /** The callback the vision gate calls per overlay-only photo; absent when the caller keeps no sink. */
-export function overlayOnlyCollector(sink: CreditedFallbackSink | undefined, heading: string): ((item: FetchedCandidate) => void) | undefined {
-  return sink ? (item) => addOverlayOnly(sink, heading, item) : undefined;
+export function overlayOnlyCollector(sink: CreditedFallbackSink | undefined, heading: string, near = false): ((item: FetchedCandidate) => void) | undefined {
+  return sink ? (item) => addOverlayOnly(sink, heading, item, near) : undefined;
 }
 
 const score = (value?: number): number => (typeof value === 'number' && Number.isFinite(value) ? value : -1);
 
-/** A source page is required to name the source; neither the photo nor its page may sit on a risky publisher. */
-function creditable(entry: OverlayOnlyEntry): boolean {
+/** Exported for the last resort. A source page is required to name the source; neither the photo nor its page may sit on a risky publisher. */
+export function creditableEntry(entry: OverlayOnlyEntry): boolean {
   const { url, pageUrl } = entry.candidate;
   return /^https?:\/\//i.test(pageUrl ?? '') && !isRiskyPressUrl(url) && !isRiskyPressUrl(pageUrl);
 }
@@ -101,7 +103,7 @@ function pickCreditedPhoto(
   const ranked = [...entries].sort((a, b) => scenePriority(b) - scenePriority(a)
     || (cover ? Number(b.soloSubject === true) - Number(a.soloSubject === true) : 0)
     || score(b.relevanceScore) - score(a.relevanceScore) || score(b.qualityScore) - score(a.qualityScore));
-  const eligible = ranked.filter((entry) => creditable(entry) && !placedUrls.has(entry.candidate.url)
+  const eligible = ranked.filter((entry) => !entry.near && creditableEntry(entry) && !placedUrls.has(entry.candidate.url)
     && !panels.some(panel => sharesPanel(panel, entry.panelPrint))
     && !(entry.dhash !== undefined && placedHashes.some((hash) => hammingDistance(hash, entry.dhash as bigint) <= SAME_PHOTO_DISTANCE)));
   return diversifyFrames(eligible,{hashes:placedHashes,frames})[0];
@@ -135,7 +137,7 @@ export function applyCreditedFallback(
   const frames: Composition[] = [...placedFrames];
   const panels = [...placedPanels];
   const filled: string[] = [];
-  const priority = (title: string) => Math.max(0, ...(sink.get(title.trim()) ?? []).filter(creditable).map(scenePriority));
+  const priority = (title: string) => Math.max(0, ...(sink.get(title.trim()) ?? []).filter(entry => !entry.near && creditableEntry(entry)).map(scenePriority));
   for (const title of [...headings].sort((a, b) => priority(b) - priority(a))) {
     if ((images[title]?.length ?? 0) > 0) continue;
     const picked = pickCreditedPhoto(sink.get(title.trim()) ?? [], usedUrls, usedHashes, title, frames, panels);

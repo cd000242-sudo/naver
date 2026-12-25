@@ -257,7 +257,9 @@ describe('editorial section auto-placement after ranking', () => {
       visionRoute:route,visionBudget:createVisionBudget(12),phashRegistry:createPhashRegistry(),
       subjectContext:{...ctx,heading},cleanTarget:items.length,creditedFallbackSink:sink,
     });
-    return {scores:result.clean.map(p=>p.relevanceScore), fallback:sink.get(heading)?.map((p:FetchedCandidate)=>p.relevanceScore) ?? []};
+    return {scores:result.clean.map(p=>p.relevanceScore), // [2026-12-25] A weak photo is kept only as the very last resort (`near`), never on the credit-only path.
+      fallback:(sink.get(heading) ?? []).filter((p:{near?:true})=>!p.near).map((p:FetchedCandidate)=>p.relevanceScore),
+      lastResort:(sink.get(heading) ?? []).filter((p:{near?:true})=>p.near).map((p:FetchedCandidate)=>p.relevanceScore)};
   }
   it('does not fill an optional second position with a weak portrait',async()=>{
     expect((await refine([78,58])).scores).toEqual([78]);
@@ -268,7 +270,9 @@ describe('editorial section auto-placement after ranking', () => {
     expect((await refine([70])).scores).toEqual([70]);
   });
   it('does not put the weak photo back through the credit-only path',async()=>{
-    expect((await refine([81,50],ctx.heading,true)).fallback).toEqual([81]);
+    const kept = await refine([81,50],ctx.heading,true);
+    expect(kept.fallback).toEqual([81]);
+    expect(kept.lastResort).toEqual([50]);
   });
   it('does not use the section floor on the cover',async()=>{
     expect((await refine([65],'🖼️ 썸네일')).scores).toEqual([65]);

@@ -11,6 +11,8 @@ import { judgeImagesWithRoute } from './visionJudges.js';
 import { classifyVisionEngineFailure } from './visionEngineError.js';
 import type { IssueVisionRoute } from './visionRoute.js';
 import { isBroadcastSceneCandidate } from './sceneCaptureFiles.js';
+import { buildEntityVisionPrompt } from './entityVisionPrompt.js';
+import { isEntitySubject } from './entitySubject.js';
 import { missingRequiredRoles, parseEditorialEvidence, parseEditorialRoles } from './editorialRoles.js';
 import type { EditorialEvidenceLevel, EditorialImageRole } from './types.js';
 import { normalizeSourcePublishedAt } from './sourceRecency.js';
@@ -42,6 +44,7 @@ export interface VisionVerdict {
   verifiedRoles?: EditorialImageRole[];
   evidenceLevel?: EditorialEvidenceLevel;
   overlayOnly?: boolean; // rejected ONLY for a watermark / text overlay (credited fallback); clean is unaffected
+  near?: boolean; // right subject, only not this paragraph's scene (last resort); clean is unaffected
 }
 
 export interface VisionGateBudget {
@@ -233,7 +236,7 @@ reason에는 false인 이유를 짧게 쓰세요 (예: "무관-고양이", "자�
 }
 
 /** Exported for unit tests — fail-closed verdict parsing. */
-export function parseVerdicts(text: string, count: number, options: { requireSectionMatch?: boolean; requireScores?: boolean; allowPrimaryMaterial?: boolean; allowBroadcastOverlay?: boolean; requireOutfit?: boolean; requirePlayer?: boolean; requireSportsScene?: boolean; music?: MusicNeed } = {}): VisionVerdict[] {
+export function parseVerdicts(text: string, count: number, options: { requireSectionMatch?: boolean; requireScores?: boolean; allowPrimaryMaterial?: boolean; allowBroadcastOverlay?: boolean; requireOutfit?: boolean; requirePlayer?: boolean; requireSportsScene?: boolean; music?: MusicNeed; entity?: boolean } = {}): VisionVerdict[] {
   const fallback: VisionVerdict[] = Array.from({ length: count }, () => ({
     clean: false,
     reason: 'parse-failed',
@@ -275,13 +278,17 @@ export function parseVerdicts(text: string, count: number, options: { requireSec
       }
       const rejectedOverlay = options.allowBroadcastOverlay !== true && (match.watermark === true || match.textOverlay === true);
       const overlayOnly = rejectedOverlay && relevant && sectionRelevant && (isPhoto || isPrimaryMaterial) && validScores && match.lowQuality !== true;
+      // [2026-12-25] Right subject, readable, nothing false about it - only not this paragraph's scene. The gate still refuses
+      // it; the last resort may use it instead of an empty slot (issueLastResort.ts).
+      const clean = relevant && sectionRelevant && (isPhoto || isPrimaryMaterial) && cleanFlags && validScores && !rejectedOverlay && match.lowQuality !== true;
+      const near = !clean && relevant && match.captionConflict !== true && match.lowQuality !== true && !overlayOnly && (isPhoto || options.entity === true);
       const reasonFallback = !relevant ? 'irrelevant' : !sectionRelevant ? 'section-irrelevant' : !(isPhoto || isPrimaryMaterial) ? 'not-photo' : !validScores ? 'invalid-scores' : rejectedOverlay ? 'watermark-or-overlay' : '';
       return {
-        clean: relevant && sectionRelevant && (isPhoto || isPrimaryMaterial) && cleanFlags && validScores && !rejectedOverlay && match.lowQuality !== true,
+        clean,
         reason: String(match.reason || reasonFallback),
         soloSubject: match.soloSubject === true,
         ...(parseComposition(match.composition) ? {composition:parseComposition(match.composition)} : {}),
-        ...(overlayOnly ? { overlayOnly: true } : {}),
+        ...(overlayOnly ? { overlayOnly: true } : {}), ...(near ? { near: true } : {}),
         ...(validScore(match.relevanceScore) ? { relevanceScore: match.relevanceScore } : {}),
         ...(validScore(match.qualityScore) ? { qualityScore: match.qualityScore } : {}),
         ...(verifiedRoles ? { verifiedRoles } : {}),
@@ -320,6 +327,11 @@ async function judgeBatch(
     const published = candidate.publicationDateSource ? normalizeSourcePublishedAt(candidate.sourcePublishedAt) : undefined;
     return `${sourceDescription(candidate.caption, candidate.photoCaption)} (${page}; 출처 게시일: ${published || '미상'}, 촬영일 아님)`;
   });
+  // A post about a service, a product or a scheme is explained by screens, tables and notices: its own question, same fields.
+  if (isEntitySubject(ctx.subjectType)) {
+    const answer = await judgeImagesWithRoute(images, buildEntityVisionPrompt(ctx, references, scene), route);
+    return signal?.aborted ? [] : parseVerdicts(answer.trim(), batch.length, { requireSectionMatch: true, requireScores: true, allowPrimaryMaterial: true, allowBroadcastOverlay: scene, entity: true });
+  }
   const requireOutfit = needsOutfit(ctx.originalTopic || '', [ctx.sceneNeed, ctx.contextSummary, ctx.heading, ctx.headingBody].join(' '));
   const text = await judgeImagesWithRoute(images, buildVisionPrompt(ctx, scene, references, requireOutfit), route);
   if (signal?.aborted) return [];
@@ -335,6 +347,7 @@ async function judgeBatch(
  * - Exception: a usage limit / lost login / refused key throws VisionEngineUnavailableError at the first failure
  *   (the check cannot run at all — see visionEngineError.ts), so no further batch is sent.
  * - onOverlayOnly gets each photo rejected ONLY for a watermark / text overlay (with its scores); the result is unchanged.
+ * - onNearMiss gets each photo of the right subject that only misses this paragraph's scene; the result is unchanged.
  */
 export async function runVisionGate(
   items: FetchedCandidate[],
@@ -346,6 +359,7 @@ export async function runVisionGate(
   onOverlayOnly?: (item: FetchedCandidate) => void,
   inspectedSceneUrls?: Set<string>,
   signal?: AbortSignal,
+  onNearMiss?: (item: FetchedCandidate) => void,
 ): Promise<FetchedCandidate[]> {
   if (items.length === 0) return [];
   // 주체가 없으면 관련성을 판정할 기준이 없다 → 전량 탈락(빈 슬롯).
@@ -396,7 +410,8 @@ export async function runVisionGate(
             relevanceScore: verdicts[idx].relevanceScore, qualityScore: verdicts[idx].qualityScore,
             verifiedRoles: verdicts[idx].verifiedRoles, evidenceLevel: verdicts[idx].evidenceLevel, composition: verdicts[idx].composition });
         } else {
-          if (verdicts[idx]?.overlayOnly) onOverlayOnly?.({ ...item, relevanceScore: verdicts[idx].relevanceScore, qualityScore: verdicts[idx].qualityScore,
+          const save = verdicts[idx]?.overlayOnly ? onOverlayOnly : verdicts[idx]?.near ? onNearMiss : undefined;
+          save?.({ ...item, relevanceScore: verdicts[idx].relevanceScore, qualityScore: verdicts[idx].qualityScore,
             soloSubject: verdicts[idx].soloSubject, evidenceLevel: verdicts[idx].evidenceLevel, composition: verdicts[idx].composition });
           console.log(
             `${LOG} 🚫 탈락 (${verdicts[idx]?.reason || '?'}): ${item.candidate.url.slice(0, 70)}`,
