@@ -1,9 +1,429 @@
 {
   "schemaVersion": 1,
-  "builtAt": "2026-12-24T02:59:14.460Z",
+  "builtAt": "2026-12-25T02:50:39.647Z",
   "source": "naver-searchad+blog-search",
   "minVolume": 100,
   "categories": {
+    "식품": {
+      "seeds": [
+        "사과",
+        "감귤",
+        "견과류",
+        "원두",
+        "밀키트"
+      ],
+      "measured": 150,
+      "keywords": [
+        {
+          "keyword": "엔부사과",
+          "volume": 29260,
+          "docs": 4435,
+          "docRatio": 0.1516,
+          "grade": "S",
+          "seed": "사과",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "불로초감귤",
+          "volume": 13630,
+          "docs": 4877,
+          "docRatio": 0.3578,
+          "grade": "A",
+          "seed": "감귤",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "청송사과직판장",
+          "volume": 2980,
+          "docs": 1104,
+          "docRatio": 0.3705,
+          "grade": "A",
+          "seed": "사과",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "앤비사과",
+          "volume": 2730,
+          "docs": 1220,
+          "docRatio": 0.4469,
+          "grade": "A",
+          "seed": "사과",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "엔비사과",
+          "volume": 29750,
+          "docs": 15380,
+          "docRatio": 0.517,
+          "grade": "A",
+          "seed": "사과",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "타이백감귤",
+          "volume": 8440,
+          "docs": 8293,
+          "docRatio": 0.9826,
+          "grade": "B",
+          "seed": "감귤",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        }
+      ]
+    },
+    "건강식품": {
+      "seeds": [
+        "유산균",
+        "콜라겐",
+        "비타민",
+        "홍삼",
+        "단백질"
+      ],
+      "measured": 150,
+      "keywords": [
+        {
+          "keyword": "정관장홍삼진고데일리스틱",
+          "volume": 2400,
+          "docs": 956,
+          "docRatio": 0.3983,
+          "grade": "A",
+          "seed": "홍삼",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "정관장홍삼정로얄240G",
+          "volume": 1830,
+          "docs": 796,
+          "docRatio": 0.435,
+          "grade": "A",
+          "seed": "홍삼",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "BG유산균",
+          "volume": 1390,
+          "docs": 1052,
+          "docRatio": 0.7568,
+          "grade": "B",
+          "seed": "유산균",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "초저분자어린콜라겐",
+          "volume": 12210,
+          "docs": 9441,
+          "docRatio": 0.7732,
+          "grade": "B",
+          "seed": "콜라겐",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "정관장홍삼진고",
+          "volume": 5060,
+          "docs": 4093,
+          "docRatio": 0.8089,
+          "grade": "B",
+          "seed": "홍삼",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "정관장홍삼정240G",
+          "volume": 4170,
+          "docs": 4086,
+          "docRatio": 0.9799,
+          "grade": "B",
+          "seed": "홍삼",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        }
+      ]
+    },
+    "뷰티": {
+      "seeds": [
+        "크림",
+        "세럼",
+        "샴푸",
+        "선크림",
+        "립밤"
+      ],
+      "measured": 150,
+      "keywords": [
+        {
+          "keyword": "홍현희샴푸",
+          "volume": 6420,
+          "docs": 1520,
+          "docRatio": 0.2368,
+          "grade": "S",
+          "seed": "샴푸",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "비레디립밤",
+          "volume": 3560,
+          "docs": 1466,
+          "docRatio": 0.4118,
+          "grade": "A",
+          "seed": "립밤",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "멜라논크림",
+          "volume": 25020,
+          "docs": 18987,
+          "docRatio": 0.7589,
+          "grade": "B",
+          "seed": "크림",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "멜라토닝크림",
+          "volume": 21080,
+          "docs": 18263,
+          "docRatio": 0.8664,
+          "grade": "B",
+          "seed": "크림",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        }
+      ]
+    },
+    "생활용품": {
+      "seeds": [
+        "세제",
+        "수건",
+        "물티슈",
+        "핫팩",
+        "디퓨저"
+      ],
+      "measured": 150,
+      "keywords": [
+        {
+          "keyword": "손일병핫팩",
+          "volume": 3690,
+          "docs": 1482,
+          "docRatio": 0.4016,
+          "grade": "A",
+          "seed": "핫팩",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "박상병핫팩",
+          "volume": 1910,
+          "docs": 964,
+          "docRatio": 0.5047,
+          "grade": "A",
+          "seed": "핫팩",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "카포드캡슐세제",
+          "volume": 4760,
+          "docs": 3780,
+          "docRatio": 0.7941,
+          "grade": "B",
+          "seed": "세제",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "화롯불핫팩",
+          "volume": 1400,
+          "docs": 1371,
+          "docRatio": 0.9793,
+          "grade": "B",
+          "seed": "핫팩",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        }
+      ]
+    },
+    "주방용품": {
+      "seeds": [
+        "냄비",
+        "프라이팬",
+        "텀블러",
+        "도마",
+        "밀폐용기"
+      ],
+      "measured": 150,
+      "keywords": [
+        {
+          "keyword": "오왈라텀블러",
+          "volume": 17100,
+          "docs": 3389,
+          "docRatio": 0.1982,
+          "grade": "S",
+          "seed": "텀블러",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "저압냄비",
+          "volume": 33910,
+          "docs": 6748,
+          "docRatio": 0.199,
+          "grade": "S",
+          "seed": "냄비",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "스텐리텀블러",
+          "volume": 35540,
+          "docs": 15675,
+          "docRatio": 0.4411,
+          "grade": "A",
+          "seed": "텀블러",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "핀일로냄비",
+          "volume": 2670,
+          "docs": 1855,
+          "docRatio": 0.6948,
+          "grade": "A",
+          "seed": "냄비",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "AMT냄비",
+          "volume": 12330,
+          "docs": 11389,
+          "docRatio": 0.9237,
+          "grade": "B",
+          "seed": "냄비",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "써모스텀블러",
+          "volume": 32200,
+          "docs": 29895,
+          "docRatio": 0.9284,
+          "grade": "B",
+          "seed": "텀블러",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        }
+      ]
+    },
+    "가전디지털": {
+      "seeds": [
+        "가습기",
+        "청소기",
+        "밥솥",
+        "이어폰",
+        "온수매트"
+      ],
+      "measured": 150,
+      "keywords": [
+        {
+          "keyword": "루메나가습기",
+          "volume": 33310,
+          "docs": 9843,
+          "docRatio": 0.2955,
+          "grade": "S",
+          "seed": "가습기",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "조지루시가습기",
+          "volume": 47780,
+          "docs": 15635,
+          "docRatio": 0.3272,
+          "grade": "A",
+          "seed": "가습기",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "풍년압력밥솥",
+          "volume": 33890,
+          "docs": 13901,
+          "docRatio": 0.4102,
+          "grade": "A",
+          "seed": "밥솥",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "신일가열식가습기",
+          "volume": 14000,
+          "docs": 6316,
+          "docRatio": 0.4511,
+          "grade": "A",
+          "seed": "가습기",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "아이닉가습기",
+          "volume": 4020,
+          "docs": 2580,
+          "docRatio": 0.6418,
+          "grade": "A",
+          "seed": "가습기",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "휘슬러압력밥솥",
+          "volume": 19720,
+          "docs": 13222,
+          "docRatio": 0.6705,
+          "grade": "A",
+          "seed": "밥솥",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "벤타가습기",
+          "volume": 13190,
+          "docs": 10920,
+          "docRatio": 0.8279,
+          "grade": "B",
+          "seed": "가습기",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        },
+        {
+          "keyword": "쿠쿠가열식가습기",
+          "volume": 5210,
+          "docs": 4384,
+          "docRatio": 0.8415,
+          "grade": "B",
+          "seed": "가습기",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        }
+      ]
+    },
+    "출산/육아": {
+      "seeds": [
+        "기저귀",
+        "분유포트",
+        "유모차",
+        "젖병",
+        "장난감"
+      ],
+      "measured": 150,
+      "keywords": [
+        {
+          "keyword": "보르르분유포트",
+          "volume": 27480,
+          "docs": 14840,
+          "docRatio": 0.54,
+          "grade": "A",
+          "seed": "분유포트",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        }
+      ]
+    },
+    "반려동물": {
+      "seeds": [
+        "사료",
+        "고양이모래",
+        "강아지간식",
+        "배변패드",
+        "캣타워"
+      ],
+      "measured": 150,
+      "keywords": [
+        {
+          "keyword": "아몬스배변패드",
+          "volume": 1020,
+          "docs": 873,
+          "docRatio": 0.8559,
+          "grade": "B",
+          "seed": "배변패드",
+          "measuredAt": "2026-12-25T02:50:39.647Z"
+        }
+      ]
+    },
     "패션": {
       "seeds": [
         "티셔츠",
@@ -21,225 +441,6 @@
           "docRatio": 0.9161,
           "grade": "B",
           "seed": "팬티",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        }
-      ]
-    },
-    "식품": {
-      "seeds": [
-        "한판",
-        "새우",
-        "파지",
-        "두리안",
-        "무라벨"
-      ],
-      "measured": 69,
-      "keywords": [
-        {
-          "keyword": "새우젖육젖",
-          "volume": 1300,
-          "docs": 416,
-          "docRatio": 0.32,
-          "grade": "A",
-          "seed": "새우",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        },
-        {
-          "keyword": "북새우젓",
-          "volume": 3720,
-          "docs": 1369,
-          "docRatio": 0.368,
-          "grade": "A",
-          "seed": "새우",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        },
-        {
-          "keyword": "김장용생새우",
-          "volume": 12430,
-          "docs": 9671,
-          "docRatio": 0.778,
-          "grade": "B",
-          "seed": "새우",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        }
-      ]
-    },
-    "가전디지털": {
-      "seeds": [
-        "가습기",
-        "드라이기",
-        "마사지기",
-        "청소기",
-        "무선 이어폰"
-      ],
-      "measured": 150,
-      "keywords": [
-        {
-          "keyword": "루메나가습기",
-          "volume": 34680,
-          "docs": 9816,
-          "docRatio": 0.283,
-          "grade": "S",
-          "seed": "가습기",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        },
-        {
-          "keyword": "조지루시가습기",
-          "volume": 49830,
-          "docs": 15599,
-          "docRatio": 0.313,
-          "grade": "A",
-          "seed": "가습기",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        },
-        {
-          "keyword": "신일가열식가습기",
-          "volume": 14500,
-          "docs": 6294,
-          "docRatio": 0.4341,
-          "grade": "A",
-          "seed": "가습기",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        },
-        {
-          "keyword": "아이닉가습기",
-          "volume": 4230,
-          "docs": 2575,
-          "docRatio": 0.6087,
-          "grade": "A",
-          "seed": "가습기",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        },
-        {
-          "keyword": "스탠딩드라이기",
-          "volume": 15290,
-          "docs": 10466,
-          "docRatio": 0.6845,
-          "grade": "A",
-          "seed": "드라이기",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        },
-        {
-          "keyword": "쿠쿠가열식가습기",
-          "volume": 5460,
-          "docs": 4329,
-          "docRatio": 0.7929,
-          "grade": "B",
-          "seed": "가습기",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        },
-        {
-          "keyword": "벤타가습기",
-          "volume": 13730,
-          "docs": 10905,
-          "docRatio": 0.7942,
-          "grade": "B",
-          "seed": "가습기",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        },
-        {
-          "keyword": "낫싱이어폰",
-          "volume": 2950,
-          "docs": 2387,
-          "docRatio": 0.8092,
-          "grade": "B",
-          "seed": "무선 이어폰",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        },
-        {
-          "keyword": "JMW드라이기",
-          "volume": 52150,
-          "docs": 45310,
-          "docRatio": 0.8688,
-          "grade": "B",
-          "seed": "드라이기",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        },
-        {
-          "keyword": "예스뷰티드라이기",
-          "volume": 4470,
-          "docs": 4283,
-          "docRatio": 0.9582,
-          "grade": "B",
-          "seed": "드라이기",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        }
-      ]
-    },
-    "주방용품": {
-      "seeds": [
-        "과도",
-        "냄비",
-        "위생수세미",
-        "양면도마",
-        "다이닝"
-      ],
-      "measured": 67,
-      "keywords": [
-        {
-          "keyword": "저압냄비",
-          "volume": 34150,
-          "docs": 6758,
-          "docRatio": 0.1979,
-          "grade": "S",
-          "seed": "냄비",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        },
-        {
-          "keyword": "핀일로냄비",
-          "volume": 2670,
-          "docs": 1854,
-          "docRatio": 0.6944,
-          "grade": "A",
-          "seed": "냄비",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        },
-        {
-          "keyword": "AMT냄비",
-          "volume": 12350,
-          "docs": 11372,
-          "docRatio": 0.9208,
-          "grade": "B",
-          "seed": "냄비",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        }
-      ]
-    },
-    "뷰티": {
-      "seeds": [
-        "크림",
-        "세럼",
-        "샴푸",
-        "바디워시",
-        "컨실러"
-      ],
-      "measured": 150,
-      "keywords": [
-        {
-          "keyword": "홍현희샴푸",
-          "volume": 6530,
-          "docs": 1520,
-          "docRatio": 0.2328,
-          "grade": "S",
-          "seed": "샴푸",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        },
-        {
-          "keyword": "멜라논크림",
-          "volume": 24640,
-          "docs": 18970,
-          "docRatio": 0.7699,
-          "grade": "B",
-          "seed": "크림",
-          "measuredAt": "2026-12-24T02:59:14.460Z"
-        },
-        {
-          "keyword": "멜라토닝크림",
-          "volume": 21200,
-          "docs": 18235,
-          "docRatio": 0.8601,
-          "grade": "B",
-          "seed": "크림",
           "measuredAt": "2026-12-24T02:59:14.460Z"
         }
       ]
