@@ -34,14 +34,14 @@ function codexOk(): void {
   });
 }
 
-describe('tier profiles (codex main/light, claude both sonnet)', () => {
+describe('tier profiles (codex main/light, claude opus/sonnet)', () => {
   beforeEach(() => spawnMock.mockReset());
 
-  it('constants: codex gpt-6.1-terra medium/low, claude claude-sonnet-5-5 for both tiers', () => {
+  it('constants: codex gpt-6.1-terra medium/low, claude opus-5-6 writes and sonnet-5-6 helps', () => {
     expect(AGENT_TIER_PROFILES.codex.main).toEqual({ model: 'gpt-6.1-terra', effort: 'medium' });
     expect(AGENT_TIER_PROFILES.codex.light).toEqual({ model: 'gpt-6.1-terra', effort: 'low' });
-    expect(AGENT_TIER_PROFILES.claude.main.model).toBe('claude-sonnet-5-5');
-    expect(AGENT_TIER_PROFILES.claude.light.model).toBe('claude-sonnet-5-5');
+    expect(AGENT_TIER_PROFILES.claude.main).toEqual({ model: 'claude-opus-5-6', effort: 'low' });
+    expect(AGENT_TIER_PROFILES.claude.light).toEqual({ model: 'claude-sonnet-5-6', effort: 'low' });
     // [2026-11-17 owner] Gemini (agy) has defaults now; the effort lives in the model id, so no effort field.
     expect(resolveAgentRunProfile('gemini', { tier: 'light' })).toEqual({ model: 'gemini-3.8-flash-low', tier: 'light' });
   });
@@ -56,11 +56,11 @@ describe('tier profiles (codex main/light, claude both sonnet)', () => {
     expect(codexArgs()).toEqual(expect.arrayContaining(['-m', 'gpt-6-astra', '-c', 'model_reasoning_effort=low']));
   });
 
-  it('runClaude uses sonnet for light calls too (no Haiku)', async () => {
+  it('runClaude uses sonnet for light calls (no Haiku)', async () => {
     spawnMock.mockResolvedValue({ code: 0, stdout: JSON.stringify({ is_error: false, result: 'ok' }), stderr: '' });
     await runClaude('p', { tier: 'light' });
     const args = spawnMock.mock.calls[0][0].args as string[];
-    expect(args).toEqual(expect.arrayContaining(['--model', 'claude-sonnet-5-5']));
+    expect(args).toEqual(expect.arrayContaining(['--model', 'claude-sonnet-5-6']));
   });
 });
 

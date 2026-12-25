@@ -76,7 +76,7 @@ export function resolveAgentModel(
  * 에이전트별 모델 후보. 전부 CLI/공식 문서에서 확인한 값이다(2026-09-10 최초, 2026-11-07 갱신).
  *   claude --help  → "an alias for the latest model (e.g. 'fable', 'opus', or 'sonnet')
  *                     or a model's full name (e.g. 'claude-fable-5')"
- *                    별칭은 opus→CLI 기본 Opus, sonnet→Sonnet 5.5, haiku→Haiku 5.5, fable→Fable 5.1
+ *                    별칭은 opus→Opus 5.6, sonnet→Sonnet 5.6, haiku→Haiku 5.5, fable→Fable 5.2 (2026-12-25 공식 문서)
  *   agy models     → 2026-11-07 실측: gemini-4-argon-*, gemini-3.8-flash-*, claude-opus-5-5-*,
  *                    claude-sonnet-5-5-*, gpt-oss-120b-medium (low/medium/high 는 목록 그대로)
  *   codex          → 2026-11-07 구독 모델 목록 (gpt-5.5 는 10/14 은퇴)
@@ -96,12 +96,13 @@ export const AGENT_MODEL_PRESETS: Readonly<Record<string, ReadonlyArray<{ value:
     { value: 'gpt-5.6-luna', label: 'GPT-5.6 루나' },
   ],
   'agent-claude': [
-    { value: 'fable', label: '페이블 5.1 (최상위 별칭)' },
-    { value: 'opus', label: '오푸스 (CLI 별칭)' },
-    { value: 'sonnet', label: '소넷 5.5 (별칭)' },
-    { value: 'haiku', label: '하이쿠 5.5 (가장 빠름·별칭)' },
+    { value: 'claude-opus-5-6', label: '오푸스 5.6 (글이 가장 좋음 · 추천)' },
+    { value: 'claude-sonnet-5-6', label: '소넷 5.6 (가장 빠르고 한도를 덜 씀)' },
+    { value: 'fable', label: '페이블 5.2 (최상위 별칭)' },
+    { value: 'opus', label: '오푸스 (항상 최신·별칭)' },
+    { value: 'sonnet', label: '소넷 (항상 최신·별칭)' },
+    { value: 'haiku', label: '하이쿠 5.5 (별칭)' },
     { value: 'claude-fable-5-1', label: 'claude-fable-5-1 (버전 고정)' },
-    { value: 'claude-opus-5-6', label: 'Claude Opus 5.6 (버전 고정)' },
     { value: 'claude-opus-5-5', label: 'claude-opus-5-5 (버전 고정)' },
     { value: 'claude-sonnet-5-5', label: 'claude-sonnet-5-5 (버전 고정)' },
     { value: 'claude-haiku-5-5', label: 'claude-haiku-5-5 (버전 고정)' },

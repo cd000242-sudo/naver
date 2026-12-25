@@ -287,8 +287,8 @@ describe('Gemini CLI default model', () => {
     expect(src('src/agentCli/geminiRunner.ts')).toMatch(/resolveAgentRunModel\('gemini', opts\.model, opts\.tier\)/);
   });
 
-  it('Claude Code stays on Sonnet 5.5 and Codex images on the small model', () => {
-    expect(resolveAgentRunModel('claude', '')).toBe('claude-sonnet-5-5');
+  it('Claude Code writes on Opus 5.6 and Codex images on the small model', () => {
+    expect(resolveAgentRunModel('claude', '')).toBe('claude-opus-5-6');
     expect(src('src/agentCli/agentModelDefaults.ts')).toMatch(/codex: Object\.freeze\(\{ model: 'gpt-6-luna', effort: 'low' as const \}\)/);
   });
 });

@@ -15,7 +15,7 @@ import { classifyExit } from '../agentCli/parse';
 import { AgentCliError } from '../agentCli/types';
 
 const CODEX_REFUSAL = "The 'gpt-6.1-terra' model is not supported when using Codex with a ChatGPT account.";
-const CLAUDE_REFUSAL = "There's an issue with the selected model (claude-sonnet-5-5). It may not exist or you may not have access to it.";
+const CLAUDE_REFUSAL = "There's an issue with the selected model (claude-opus-5-6). It may not exist or you may not have access to it.";
 
 function codexOk(): void {
   spawnMock.mockImplementation(async (...call: unknown[]) => {
@@ -35,8 +35,9 @@ describe('agent default models (2026-11-03)', () => {
   beforeEach(() => spawnMock.mockReset());
 
   // [2026-11-17 owner] Gemini (agy) now defaults to 3.8 Flash as well.
-  it('claude = claude-sonnet-5-5, codex = gpt-6.1-terra, gemini = gemini-3.8-flash-medium', () => {
-    expect(AGENT_DEFAULT_MODELS.claude).toBe('claude-sonnet-5-5');
+  // [2026-12-25] Claude Code writes on Opus 5.6 (measured: better article, half the time, fewer tokens than Sonnet 5.5).
+  it('claude = claude-opus-5-6, codex = gpt-6.1-terra, gemini = gemini-3.8-flash-medium', () => {
+    expect(AGENT_DEFAULT_MODELS.claude).toBe('claude-opus-5-6');
     expect(AGENT_DEFAULT_MODELS.codex).toBe('gpt-6.1-terra');
     expect(resolveAgentRunModel('gemini', '')).toBe('gemini-3.8-flash-medium');
   });
@@ -45,16 +46,16 @@ describe('agent default models (2026-11-03)', () => {
     expect(resolveAgentRunModel('codex', 'gpt-6-astra')).toBe('gpt-6-astra');
     expect(resolveAgentRunModel('claude', '  opus ')).toBe('opus');
     expect(resolveAgentRunModel('codex', '   ')).toBe('gpt-6.1-terra');
-    expect(resolveAgentRunModel('claude', undefined)).toBe('claude-sonnet-5-5');
+    expect(resolveAgentRunModel('claude', undefined)).toBe('claude-opus-5-6');
   });
 
   it('runClaude passes the default, and an explicit model instead of it', async () => {
     claudeOk();
     await runClaude('p');
-    expect(lastArgs()).toEqual(expect.arrayContaining(['--model', 'claude-sonnet-5-5']));
+    expect(lastArgs()).toEqual(expect.arrayContaining(['--model', 'claude-opus-5-6']));
     await runClaude('p', { model: 'opus' });
     expect(lastArgs()).toEqual(expect.arrayContaining(['--model', 'opus']));
-    expect(lastArgs()).not.toContain('claude-sonnet-5-5');
+    expect(lastArgs()).not.toContain('claude-opus-5-6');
   });
 
   it('runCodex passes the default, and an explicit model instead of it', async () => {
@@ -80,7 +81,7 @@ describe('agent default models (2026-11-03)', () => {
     spawnMock.mockResolvedValue({ code: 1, stdout: JSON.stringify({ is_error: true, result: CLAUDE_REFUSAL }), stderr: '' });
     const a = await runClaude('p').catch((e) => e);
     expect(a.code).toBe('model_unavailable');
-    expect(a.message).toContain('Claude Code 구독에서 claude-sonnet-5-5 를 쓸 수 없습니다');
+    expect(a.message).toContain('Claude Code 구독에서 claude-opus-5-6 를 쓸 수 없습니다');
     spawnMock.mockReset().mockResolvedValue({ code: 0, stdout: JSON.stringify({ is_error: true, result: CLAUDE_REFUSAL }), stderr: '' });
     const b = await runClaude('p', { model: 'sonnet' }).catch((e) => e);
     expect(b.code).toBe('model_unavailable');
@@ -96,7 +97,7 @@ describe('agent default models (2026-11-03)', () => {
   });
 
   it('status-line text: saved model, app default (gemini included since 2026-11-17)', () => {
-    expect(describeAgentModelLine('claude', '')).toBe('기본 모델: Sonnet 5.5');
+    expect(describeAgentModelLine('claude', '')).toBe('기본 모델: Opus 5.6');
     expect(describeAgentModelLine('codex', undefined)).toBe('기본 모델: GPT-6.1 Terra');
     expect(describeAgentModelLine('codex', 'gpt-6-astra')).toBe('모델: gpt-6-astra');
     expect(describeAgentModelLine('gemini', '')).toBe('기본 모델: Gemini 3.8 Flash');

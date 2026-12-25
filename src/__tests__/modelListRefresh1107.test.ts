@@ -205,7 +205,7 @@ describe('agent (subscription CLI) model candidates', () => {
     const { AGENT_MODEL_PRESETS } = await load();
     const v = values(AGENT_MODEL_PRESETS['agent-claude']);
     expect(v).toEqual(expect.arrayContaining(['fable', 'opus', 'sonnet', 'haiku',
-      'claude-opus-5-6', 'claude-opus-5-5', 'claude-sonnet-5-5', 'claude-haiku-5-5', 'claude-fable-5-1']));
+      'claude-opus-5-6', 'claude-sonnet-5-6', 'claude-opus-5-5', 'claude-sonnet-5-5', 'claude-haiku-5-5', 'claude-fable-5-1']));
     for (const gone of ['claude-fable-5', 'claude-opus-5', 'claude-sonnet-5', 'claude-haiku-4-5-20251001']) {
       expect(v).not.toContain(gone);
     }

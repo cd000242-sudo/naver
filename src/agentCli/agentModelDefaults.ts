@@ -27,15 +27,19 @@ export interface AgentTierProfile {
 /**
  * gpt-6.1-terra needs Codex CLI >= 0.159.0 (see agentMinVersion). Light is the same model at lower effort:
  * 6.1 Terra is cheaper than or equal to the older small model and newer, so one model keeps the card simple.
- * Claude: Sonnet for both tiers — lowering light calls to Haiku is the owner's decision, not made here.
+ * Claude: Opus writes, Sonnet runs the small helper calls — lowering light calls to Haiku is the owner's decision, not made here.
  */
 export const AGENT_TIER_PROFILES: Readonly<Record<AgentDefaultModelProvider, Readonly<Record<AgentTier, AgentTierProfile>>>> = Object.freeze({
   // [2026-11-04] Claude effort = `--effort` (thinking depth). Owner target "글쓰기 2분대". Same harmony body prompt, measured:
   //   CLI default 487.7 s / 71,900 output tokens (answer overflowed, only its tail came back); medium 140~163 s;
   //   low 102.7~175.8 s, complete JSON both times, same structure (6 headings, ~2,000-char body, 4 title candidates).
+  // [2026-12-25] Opus 5.6 / Sonnet 5.6. Same one-page instruction and material, three articles each: Sonnet 5.5 124~213 s and
+  //   19,000~33,000 output tokens; Sonnet 5.6 42~56 s, about 7,100; Opus 5.6 65 s, about 7,600, and the best article every time.
+  //   At list prices an Opus article costs less than the old long instruction did on Sonnet 5.5 ($0.34 against $0.44).
+  //   Both answer on every Claude Code the app accepts (checked down to 2.1.250), so the minimum version stays.
   claude: Object.freeze({
-    main: Object.freeze({ model: 'claude-sonnet-5-5', effort: 'low' as const }),
-    light: Object.freeze({ model: 'claude-sonnet-5-5', effort: 'low' as const }),
+    main: Object.freeze({ model: 'claude-opus-5-6', effort: 'low' as const }),
+    light: Object.freeze({ model: 'claude-sonnet-5-6', effort: 'low' as const }),
   }),
   codex: Object.freeze({
     main: Object.freeze({ model: 'gpt-6.1-terra', effort: 'medium' as const }),
@@ -76,7 +80,7 @@ export const AGENT_DEFAULT_MODELS: Readonly<Record<AgentDefaultModelProvider, st
 
 /** Short names for the settings card status line. */
 export const AGENT_DEFAULT_MODEL_LABELS: Readonly<Record<AgentDefaultModelProvider, string>> = Object.freeze({
-  claude: 'Sonnet 5.5',
+  claude: 'Opus 5.6',
   codex: 'GPT-6.1 Terra',
   gemini: 'Gemini 3.8 Flash',
 });
