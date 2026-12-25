@@ -1,5 +1,8 @@
 import { calculateSimilarity } from './contentDuplicateHeuristics.js';
 
+/** "1인 가구는 월 71만 원" and "2인 가구는 월 117만 원" share every word: lines that differ in a number are two facts (2026-12-26). */
+const sameNumbers = (a: string, b: string): boolean => (a.match(/\d+/g) ?? []).join() === (b.match(/\d+/g) ?? []).join();
+
 type HeadingLike = {
   title?: string;
 };
@@ -164,7 +167,7 @@ export function removeDuplicateHeadings(bodyPlain: string, headings: HeadingLike
     let isDuplicate = false;
     for (const seen of seenParagraphs) {
       const similarity = calculateSimilarity(comparable, seen);
-      if (similarity > 0.85) {
+      if (similarity > 0.85 && sameNumbers(comparable, seen)) {
         isDuplicate = true;
         console.warn(`[중복 내용 감지]유사도 ${(similarity * 100).toFixed(1)}% - 중복 문단 제거`);
         break;
@@ -257,7 +260,7 @@ export function removeDuplicateHeadings(bodyPlain: string, headings: HeadingLike
       for (const seen of seenSentences) {
         if (seen.startsWith('closing_')) continue;
         const similarity = calculateSimilarity(normalized, seen);
-        if (similarity > 0.6) {
+        if (similarity > 0.6 && sameNumbers(normalized, seen)) {
           isDuplicate = true;
           break;
         }

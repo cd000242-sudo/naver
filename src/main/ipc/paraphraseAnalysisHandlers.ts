@@ -18,6 +18,7 @@ import {
   OPENAI_TEXT_MODELS,
   resolveTextModelProfileForVendor,
 } from '../../runtime/modelRegistry.js';
+import { resolveAgentModel } from '../../runtime/agentModelPolicy.js';
 import { isOpenAiReasoningModel } from '../../runtime/openaiReasoningFamily.js';
 import { buildGeminiModelChain } from '../../contentGeminiModelPolicy.js';
 import { describeClaudeReplyShape, pickClaudeAnswerText } from './claudeAnswerText.js';
@@ -162,12 +163,12 @@ async function callAgent(provider: 'codex' | 'claude' | 'gemini', prompt: string
 }
 
 /** 구독 에이전트로 자유 형식 텍스트 답을 받는다 — 스키마가 분석용이라 다른 보조 작업에는 맞지 않는다. */
-async function callAgentText(provider: 'codex' | 'claude' | 'gemini', prompt: string, options?: AnalysisCallOptions, agentTier: 'main' | 'light' = 'main'): Promise<string> {
+async function callAgentText(provider: 'codex' | 'claude' | 'gemini', prompt: string, options?: AnalysisCallOptions, agentTier: 'main' | 'light' = 'main', model?: string): Promise<string> {
   const { generateWithAgent } = await import('../../agentCli/index.js');
   const { createAgentProductPolicyContext } = await import('../../agentCli/productPolicy.js');
   options?.signal?.throwIfAborted();
   const result = await generateWithAgent(
-    { provider, prompt, tier: agentTier, timeoutMs: resolveTimeout(options), signal: options?.signal },
+    { provider, prompt, model, tier: agentTier, timeoutMs: resolveTimeout(options), signal: options?.signal },
     createAgentProductPolicyContext({ allowClaudeSubscription: true }),
   );
   options?.signal?.throwIfAborted();
@@ -286,9 +287,13 @@ function resolveEngineRoute(
       return generateMuseWebText(prompt, { signal: options?.signal, timeoutMs: resolveTimeout(options) });
     },
   };
-  if (generator === 'agent-codex') return { engine: 'codex(구독)', subscription: true, tier, callModel: (p, o) => callAgentText('codex', p, o, tier === 'quality' ? 'main' : 'light') };
-  if (generator === 'agent-claude') return { engine: 'claude(구독)', subscription: true, tier, callModel: (p, o) => callAgentText('claude', p, o, tier === 'quality' ? 'main' : 'light') };
-  if (generator === 'agent-gemini') return { engine: 'gemini(구독)', subscription: true, tier, callModel: (p, o) => callAgentText('gemini', p, o, tier === 'quality' ? 'main' : 'light') };
+  // [2026-12-26] Calls that touch the article run on the model the person picked for the agent, like the article itself.
+  //   Without this a person who chose Sonnet still spent the Opus allowance on every blueprint and desk edit.
+  const agentModel = tier === 'quality' ? resolveAgentModel(generator, config) : undefined;
+  const agentTier = tier === 'quality' ? 'main' : 'light';
+  if (generator === 'agent-codex') return { engine: 'codex(구독)', subscription: true, tier, callModel: (p, o) => callAgentText('codex', p, o, agentTier, agentModel) };
+  if (generator === 'agent-claude') return { engine: 'claude(구독)', subscription: true, tier, callModel: (p, o) => callAgentText('claude', p, o, agentTier, agentModel) };
+  if (generator === 'agent-gemini') return { engine: 'gemini(구독)', subscription: true, tier, callModel: (p, o) => callAgentText('gemini', p, o, agentTier, agentModel) };
   if (generator === 'openai') {
     const openaiKey = key('openaiApiKey');
     const model = qualityModel || OPENAI_ANALYSIS_MODEL;

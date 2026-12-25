@@ -8,6 +8,7 @@
 // so the two never drift apart.
 
 import type { StructuredContent } from '../../contentGenerator';
+import { findHeadingLine, findHeadingTitle } from '../../content/headingLine.js';
 import type { ArticleModel, ArticleSection } from './types';
 
 const MIN_INFERRED_INTRO_CHARS = 20;
@@ -38,7 +39,7 @@ export function bodyHasHeadingMarkers(bodyPlain: string, titles: readonly string
 
 function inferIntroduction(bodyPlain: string, firstTitle: string, articleTitle: string): string {
   if (!firstTitle) return '';
-  const pos = bodyPlain.indexOf(firstTitle);
+  const pos = findHeadingTitle(bodyPlain, firstTitle);
   if (pos <= 0) return '';
   let intro = bodyPlain.slice(0, pos).trim();
   const lines = intro.split('\n').map((l) => l.trim());
@@ -72,8 +73,10 @@ function sliceSectionsFromBody(
 ): string[] {
   const out: string[] = [];
   let cursor = 0;
-  const positions: number[] = titles.map((t) => {
-    const p = t ? bodyPlain.indexOf(t, cursor) : -1;
+  // When headings stand on their own lines, one that does not is missing: its words inside a sentence are not a heading.
+  const locate = titles.some((t) => findHeadingLine(bodyPlain, t) >= 0) ? findHeadingLine : findHeadingTitle;
+  const positions: number[] = titles.map((t, i) => {
+    const p = locate(bodyPlain, t, cursor, contents[i]);
     if (p >= 0) cursor = p + t.length;
     return p;
   });
@@ -133,9 +136,9 @@ export function buildArticleModel(content: StructuredContent): ArticleModel {
   };
 }
 
-function replaceFirst(haystack: string, needle: string, replacement: string): string {
+function replaceFirst(haystack: string, needle: string, replacement: string, fromEnd = false): string {
   if (!needle) return haystack;
-  const idx = haystack.indexOf(needle);
+  const idx = fromEnd ? haystack.lastIndexOf(needle) : haystack.indexOf(needle);
   if (idx < 0) return haystack;
   return haystack.slice(0, idx) + replacement + haystack.slice(idx + needle.length);
 }
@@ -165,11 +168,16 @@ export function applySectionEdits(
       bodyPlain = replaceFirst(bodyPlain, section.text, replacement);
     } else if (section.kind === 'conclusion') {
       conclusion = replacement;
-      bodyPlain = replaceFirst(bodyPlain, section.text, replacement);
+      bodyPlain = replaceFirst(bodyPlain, section.text, replacement, true);
     } else if (section.kind === 'cta') {
       cta = { ...(cta || { text: '' }), text: replacement };
     } else if (typeof section.headingIndex === 'number' && headings[section.headingIndex]) {
       const h = headings[section.headingIndex];
+      // The publisher reads the body when it carries the headings: a change that cannot be written there would only split the two.
+      if (model.bodyHasHeadingMarkers && !bodyPlain.includes(section.text)) {
+        console.warn(`[SectionModel] "${section.title}" 대목을 본문에서 찾지 못해 이 고침은 쓰지 않습니다`);
+        continue;
+      }
       headings[section.headingIndex] = { ...h, content: replacement };
       bodyPlain = replaceFirst(bodyPlain, section.text, replacement);
     }

@@ -104,6 +104,9 @@ export function normalizeReadableBodyText(raw: string): string {
         if (lines.length <= 1) return block.trim();
         // [2026-12-25] Short spoken lines are one block on purpose — a blank line after each of them broke the rhythm.
         if (isSpokenLineBlock(lines) && !lines.some(isHeadingLine)) return lines.join('\n');
+        // A heading right on top of its short lines: the lines below it are still one block.
+        const rest = lines.slice(1);
+        if (isHeadingLine(lines[0]) && isSpokenLineBlock(rest) && !rest.some(isHeadingLine)) return `${lines[0]}\n\n${rest.join('\n')}`;
 
         const out: string[] = [];
         let buf = '';

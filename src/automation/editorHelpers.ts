@@ -25,6 +25,7 @@ import { extractCoreKeywords, safeKeyboardType, humanKeyboardType } from './typi
 import { buildMobileRichHtml, pasteRichHtmlAtCursor, buildTypingStyleResetHtml, pickRichArticleThemes, ensureTailTypingReady, focusLastEditableLine, SMART_EDITOR_ROOT_SELECTORS } from './richTextPaste.js';
 import { planImageTextInterleave } from './imageTextInterleavePlan.js';
 import { stripBoundaryHeading, headingLineBoundary } from './structuredHeadingCleanup.js';
+import { findHeadingLine, findHeadingTitle } from '../content/headingLine.js';
 import { BODY_STYLE_ENV_KEY, BODY_EMPHASIS_ENV_KEY, normalizeBodyEmphasis, bodyFontSizeFor, bodyTextColorFor, consumeRichUsage, createArticleFormatState, describeArticleFormat, richPasteOptionsFor, subheadingQuotationStyleFor, withFormatStage } from './articleBodyStyle.js';
 import { insertDividerForFormat } from './modernEditorSteps.js';
 import { planTypingFallback, splitFallbackParagraphs, sliceParagraphFromNormalizedOffset, readEditorBodyText } from './typingFallbackPlan.js';
@@ -1034,7 +1035,7 @@ export async function applyStructuredContent(self: any, resolved: ResolvedRunOpt
       for (let hi = 0; hi < headings.length; hi++) {
         const h = headings[hi];
         if (!h?.title) continue;
-        const idx = bodyText.indexOf(h.title, searchFrom);
+        const idx = findHeadingTitle(bodyText, h.title, searchFrom, h.content);
         if (idx >= 0) {
           const boundary = headingLineBoundary(bodyText, idx);
           positions.push({ title: h.title, headingIdx: hi, pos: boundary, len: idx - boundary + h.title.length });
@@ -3608,19 +3609,22 @@ export function extractBodyForHeading(self: any, fullBody: string, headingTitle:
     // "소제목: 내용" 형식으로 찾기
     const currentTitleEscaped = currentTitle.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
     const currentPattern = new RegExp(`${currentTitleEscaped}\\s*:?\\s*`, 'i');
-    const currentMatch = fullBody.match(currentPattern);
+    // [2026-12-26] The heading's own line first: its words can also stand inside a sentence of an earlier section.
+    const currentFrom = Math.max(0, findHeadingLine(fullBody, currentTitle, 0, allHeadings[headingIndex]?.content));
+    const currentMatch = fullBody.slice(currentFrom).match(currentPattern);
 
     if (currentMatch && currentMatch.index !== undefined) {
-      const startIdx = currentMatch.index + currentMatch[0].length;
+      const startIdx = currentFrom + currentMatch.index + currentMatch[0].length;
       let endIdx = fullBody.length;
 
       // 다음 소제목까지 찾기
       if (nextTitle) {
         const nextTitleEscaped = nextTitle.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
         const nextPattern = new RegExp(`${nextTitleEscaped}\\s*:?\\s*`, 'i');
-        const nextMatch = fullBody.substring(startIdx).match(nextPattern);
+        const nextFrom = Math.max(startIdx, findHeadingLine(fullBody, nextTitle, startIdx, allHeadings[headingIndex + 1]?.content));
+        const nextMatch = fullBody.substring(nextFrom).match(nextPattern);
         if (nextMatch && nextMatch.index !== undefined) {
-          endIdx = headingLineBoundary(fullBody, startIdx + nextMatch.index);
+          endIdx = headingLineBoundary(fullBody, nextFrom + nextMatch.index);
         }
       }
 

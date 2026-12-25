@@ -380,7 +380,7 @@ export function fixJsonAtPosition(jsonString: string, position: number): string 
 }
 
 export function safeParseJson<T>(text: string): T {
-  // [2026-12-25] 소제목 하나를 괄호 두 개로 닫은 응답은 아래 추출이 그 자리에서 글을 잘라 버린다 — 남는 괄호부터 뺀다.
+  // [2026-12-25] A heading closed with two braces made the extraction below cut the article there, so stray closers go first.
   const withoutStray = dropStrayClosers(text);
   if (withoutStray) console.warn('[JSON 파싱] 남는 닫는 괄호를 빼고 읽습니다');
   let cleaned = cleanJsonOutput(withoutStray ?? text);

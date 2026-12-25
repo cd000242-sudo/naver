@@ -156,7 +156,7 @@ export function isSemiAutoHeadingCandidate(lines: readonly string[], index: numb
 /**
  * [2026-12-25] An article written in short spoken lines ("허경환 씨 결혼 소식 보셨나요 / 혼전임신까지 같이 터졌더라고요") has no
  * periods, so the first line of every block looked like a heading (measured: 19 headings instead of 4). In such an
- * article a heading is a line that stands alone between two blank lines.
+ * article the lines that stand alone between two blank lines are the headings.
  */
 function isSpokenDocument(lines: readonly string[]): boolean {
   const blocks = lines.join('\n').split(/\n\s*\n/).map((block) => block.split('\n').filter((line) => line.trim())).filter((block) => block.length > 0);
@@ -164,14 +164,24 @@ function isSpokenDocument(lines: readonly string[]): boolean {
   return spoken >= 3 && spoken * 2 >= blocks.length;
 }
 
+/** A spoken sentence, or a line that runs on into the next one ("제작진 중에 새신랑이 / 실제로 …"): not a heading. */
+const RUNS_ON = /(?:[요죠를]|구나|거든|는데|은데|던데|했데|더니|다가|면서|지만|라서|[해어아]서|에서|니까|다며|라며|[다라]고|[했하이였었았]고|에게|처럼|(?<!차|아|놀|높|길|깊|넓)이|(?<![평작물단원정시휴국문추증주유불허])가)[\sㄱ-ㅎㅏ-ㅣ~.!?…]*$/u;
+
+/** Which candidates of a spoken article are headings. Manuscripts also come as "heading / line / line" with no blank line after it. */
+function pickSpokenHeadingLines(lines: readonly string[]): ReadonlySet<number> {
+  const candidates = lines.map((_, index) => index).filter((index) => isSemiAutoHeadingCandidate(lines, index));
+  const alone = candidates.filter((index) => !String(lines[index + 1] || '').trim());
+  const isPhrase = (index: number): boolean => !RUNS_ON.test(normalizeSemiAutoHeadingTitle(lines[index]));
+  return new Set(alone.filter(isPhrase).length >= 2 ? alone : candidates.filter(isPhrase));
+}
+
 function findSemiAutoHeadingMatches(lines: readonly string[]): SemiAutoHeadingMatch[] {
   const matches: SemiAutoHeadingMatch[] = [];
   const seen = new Set<string>();
-  const mustStandAlone = isSpokenDocument(lines);
+  const spokenHeadings = isSpokenDocument(lines) ? pickSpokenHeadingLines(lines) : null;
 
   lines.forEach((line, index) => {
-    if (!isSemiAutoHeadingCandidate(lines, index)) return;
-    if (mustStandAlone && String(lines[index + 1] || '').trim()) return;
+    if (spokenHeadings ? !spokenHeadings.has(index) : !isSemiAutoHeadingCandidate(lines, index)) return;
     const title = normalizeSemiAutoHeadingTitle(line);
     const key = title.toLowerCase();
     if (!title || seen.has(key)) return;

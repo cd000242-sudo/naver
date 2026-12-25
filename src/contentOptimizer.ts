@@ -212,7 +212,8 @@ const LOW_QUALITY_2025: RegExp[] = [
   /…{2,}/g,
 
   // 과도한 특수문자
-  /[★☆●○◆◇■□]{3,}/g,
+  // [2026-12-26] A rating ("★★★★☆", "별점 ★★★★★") is a fact of the material, not decoration.
+  /(?<!(?:별점|평점|만족도|평가|점수)[^\n]{0,8})(?<![★☆])(?!★{1,4}☆{1,4}(?![★☆]))[★☆●○◆◇■□]{3,}/g,
 
   // [2026-12-25] Click-bait phrase deletions were removed for the same reason as above: they left broken sentences.
 ];
@@ -369,7 +370,8 @@ function removeLowQualityPatterns(text: string, silent: boolean = false): string
     result = result.replace(pattern, (match) => {
       // 이모지는 하나만 남김
       if (/[\u{1F300}-\u{1F9FF}]/u.test(match)) {
-        return match.charAt(0);
+        // [2026-12-26] charAt(0) kept half of the emoji (a broken character) and swallowed the line break after it.
+        return `${Array.from(match)[0]}${/\s*$/.exec(match)?.[0] ?? ''}`;
       }
       // 느낌표/물음표는 3개까지
       if (/^[!?]+$/.test(match)) {

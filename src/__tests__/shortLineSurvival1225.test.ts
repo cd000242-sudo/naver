@@ -109,6 +109,8 @@ describe('spoken line rhythm', () => {
 
   it('survives the editor normalizer and shows its line breaks in the preview', () => {
     expect(normalizeReadableBodyText(spoken)).toBe(spoken);
+    // A marked heading right on top of the lines used to push a blank line between every one of them.
+    expect(normalizeReadableBodyText('## 첫 소제목\n결혼 소식 보셨나요\n저는 좀 놀랐어요 ㅎㅎ')).toBe('## 첫 소제목\n\n결혼 소식 보셨나요\n저는 좀 놀랐어요 ㅎㅎ');
     expect(formatParagraph('첫 줄이에요\n둘째 줄이에요')).toContain('첫 줄이에요<br>둘째 줄이에요');
   });
 
@@ -151,6 +153,22 @@ describe('a pasted spoken article without ## marks', () => {
 
   it('takes only the lines that stand alone as headings', () => {
     expect(extractSemiAutoHeadingsFromBody(pasted).map((h) => h.title)).toEqual(['새신랑 기운을 느낀 무당 설화', '7월 핑계고, 장가는 다음 주에']);
+  });
+
+  // [2026-12-26 review] The rule above alone took every heading away from a manuscript pasted as "heading / line / line".
+  it('keeps headings that sit right on top of their short lines', () => {
+    const sections = ['허경환 결혼 발표', '혼전임신까지 알렸다', '팬들이 놀란 까닭'].map((title) => `${title}\n식은 내년 봄이래요\n장소는 아직 안 정했고요`);
+    expect(extractSemiAutoHeadingsFromBody(sections.join('\n\n')).map((h) => h.title)).toEqual(['허경환 결혼 발표', '혼전임신까지 알렸다', '팬들이 놀란 까닭']);
+  });
+
+  it('keeps them when a heading carries more than one block', () => {
+    const body = '결혼 소식 보셨나요\n저도 놀랐어요\n\n허경환 결혼 발표\n식은 내년 봄이래요\n\n장소는 아직이고요\n하객도 안 정했대요\n\n팬들이 놀란 까닭\n티를 전혀 안 냈거든요';
+    expect(extractSemiAutoHeadingsFromBody(body).map((h) => h.title)).toEqual(['허경환 결혼 발표', '팬들이 놀란 까닭']);
+  });
+
+  it('finds none in a spoken article that has none', () => {
+    const body = '결혼 소식 보셨나요\n저도 놀랐어요\n\n처음엔 그냥 축하할 일이구나\n했는데 멈췄어요\n\n제작진 중에 새신랑이\n실제로 있었대요\n\n그 영상은 조회수가 800만 회를\n넘겼다고 하더라고요';
+    expect(extractSemiAutoHeadingsFromBody(body)).toEqual([]);
   });
 });
 
