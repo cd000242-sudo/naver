@@ -1,12 +1,12 @@
 {
-  "publishedAt": "2026-12-25T00:40:46.175Z",
+  "publishedAt": "2026-12-25T09:25:29.483Z",
   "generator": "issue-niche-board",
   "schedule": "매일 05·11·17시(KST) 갱신",
   "measured": {
     "issues": 17,
-    "candidates": 239,
+    "candidates": 240,
     "niche": 0,
-    "preemption": 22,
+    "preemption": 8,
     "pending": 0
   },
   "freeSample": {
@@ -15,6 +15,659 @@
   },
   "rows": [],
   "observations": [
+    {
+      "keyword": "코그니션 젤릭 인수",
+      "issue": "코그니션",
+      "topic": "코그니션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "derived",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 3,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 3",
+        "선점 후보 — 경쟁 문서 3건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "코그니션이 AI 코딩 '데빈'의 아이폰 앱을 내놓고 보안사 젤릭을 인수했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "코그니션 젤릭 인수 데빈 AI 개발사와 웹3 보안사 사업 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "코그니션 젤릭 인수 데빈 AI만 알고 보면 왜 웹3 보안사인지 의외로 헷갈려요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "코그니션 AI",
+          "searchVolume": 20,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "코그니션 AI",
+          "searchVolume": 20,
+          "documentCount": 1015,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-25T09:23:54.741Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "코그니션 국적",
+      "issue": "코그니션",
+      "topic": "코그니션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 20,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 20",
+        "선점 후보 — 경쟁 문서 20건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "코그니션이 AI 코딩 '데빈'의 아이폰 앱을 내놓고 보안사 젤릭을 인수했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "코그니션 국적 어디? 데빈 개발사와 스케일드 코그니션 2곳 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "코그니션 국적 찾다 보니 코그니션 주가까지 검색하게 되는 이유가 있더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "코그니션 AI",
+          "searchVolume": 20,
+          "frame": "generic"
+        },
+        {
+          "keyword": "코그니션 주가",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "코그니션 AI",
+          "searchVolume": 20,
+          "documentCount": 1015,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-25T09:23:54.741Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "코그니션 테라퓨틱스 주가",
+      "issue": "코그니션",
+      "topic": "코그니션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 58,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 3,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 58",
+        "선점 후보 — 경쟁 문서 58건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 3건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "코그니션이 AI 코딩 '데빈'의 아이폰 앱을 내놓고 보안사 젤릭을 인수했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "코그니션 테라퓨틱스 주가 CGTX와 데빈 개발사 코그니션 차이 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "코그니션 테라퓨틱스 주가 찾다가 데빈 뉴스만 봤다면 CGTX부터 확인해 보세요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "코그니션 테라퓨틱스",
+          "searchVolume": 150,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "코그니션 테라퓨틱스",
+          "searchVolume": 150,
+          "documentCount": 73,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-25T09:23:54.741Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "코그니션 채용",
+      "issue": "코그니션",
+      "topic": "코그니션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 135,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 135",
+        "선점 후보 — 경쟁 문서 135건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "코그니션이 AI 코딩 '데빈'의 아이폰 앱을 내놓고 보안사 젤릭을 인수했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "코그니션 채용 데빈 개발사와 스케일드 코그니션 차이 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "코그니션 채용 찾다 보니 코그니션 AI 말고 이름 비슷한 회사가 또 나오더라고요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "코그니션 AI",
+          "searchVolume": 20,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "코그니션 AI",
+          "searchVolume": 20,
+          "documentCount": 1015,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-25T09:23:54.741Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "코그니션 트레이닝",
+      "issue": "코그니션",
+      "topic": "코그니션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 127,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 127",
+        "선점 후보 — 경쟁 문서 127건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "코그니션이 AI 코딩 '데빈'의 아이폰 앱을 내놓고 보안사 젤릭을 인수했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "코그니션 트레이닝 뜻과 데빈 개발사 코그니션 AI 차이 비교",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "코그니션 트레이닝 뜻 찾다가 코그니션 AI 회사 얘기만 한참 읽게 되네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "코그니션 AI",
+          "searchVolume": 20,
+          "frame": "generic"
+        },
+        {
+          "keyword": "코그니션 주가",
+          "searchVolume": null,
+          "frame": "generic"
+        },
+        {
+          "keyword": "코그니션 뜻",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "코그니션 AI",
+          "searchVolume": 20,
+          "documentCount": 1015,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-25T09:23:54.741Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "코그니션 설립일",
+      "issue": "코그니션",
+      "topic": "코그니션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 192,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 0,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 192",
+        "선점 후보 — 경쟁 문서 192건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 0건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "코그니션이 AI 코딩 '데빈'의 아이폰 앱을 내놓고 보안사 젤릭을 인수했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "코그니션 설립일과 데빈 개발사 정보, 젤릭 인수·아이폰 앱까지",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "코그니션 설립일 찾다가 코그니션 AI 말고 이름 같은 회사만 한참 봤네요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "코그니션 AI",
+          "searchVolume": 20,
+          "frame": "generic"
+        },
+        {
+          "keyword": "코그니션 주가",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "코그니션 AI",
+          "searchVolume": 20,
+          "documentCount": 1015,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-25T09:23:54.741Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "코그니션 주가",
+      "issue": "코그니션",
+      "topic": "코그니션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 287,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 287",
+        "선점 후보 — 경쟁 문서 287건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "코그니션이 AI 코딩 '데빈'의 아이폰 앱을 내놓고 보안사 젤릭을 인수했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "코그니션 주가 조회 전 볼 상장 여부, 데빈 개발사와 젤릭 인수",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "코그니션 주가 찾을 때 데빈 AI 개발사가 맞는지부터 봐야 덜 헷갈려요",
+          "frame": "ai",
+          "basis": "메인+서브+후킹 (실측 근거)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "코그니션 AI",
+          "searchVolume": 20,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "코그니션 AI",
+          "searchVolume": 20,
+          "documentCount": 1015,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-25T09:23:54.741Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
+    {
+      "keyword": "코그니션 허브",
+      "issue": "코그니션",
+      "topic": "코그니션",
+      "lane": "tech",
+      "issueType": "fresh",
+      "isDerived": true,
+      "origin": "autocomplete",
+      "originReason": null,
+      "verdict": "preemption",
+      "preemptionKind": "no-demand",
+      "serp": null,
+      "documentCount": 284,
+      "documentCountMeasured": true,
+      "searchVolume": null,
+      "searchVolumeLt10": true,
+      "hasLiveDemand": false,
+      "demandStatus": "unknown",
+      "demandRatio": 0,
+      "issueStatus": "stable",
+      "isHot": false,
+      "frontalDocCount": 1,
+      "freshFrontalCount": 0,
+      "reasons": [
+        "문서수 284",
+        "선점 후보 — 경쟁 문서 284건, 수요 미검출"
+      ],
+      "evidence": [
+        {
+          "code": "autocomplete",
+          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
+        },
+        {
+          "code": "empty-field",
+          "text": "정면으로 다룬 글 1건 (최근 0건)"
+        }
+      ],
+      "whySearch": {
+        "text": "코그니션이 AI 코딩 '데빈'의 아이폰 앱을 내놓고 보안사 젤릭을 인수했다.",
+        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
+      },
+      "intentLabel": "분류 안 됨",
+      "adsenseFit": null,
+      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
+      "titles": {
+        "seo": {
+          "text": "코그니션 허브 데빈 아이폰 앱 결제와 웹 차이, 젤릭 인수까지",
+          "frame": "ai",
+          "basis": "실측 풀 근거 AI 작성"
+        },
+        "home": {
+          "text": "코그니션 허브 찾다 본 데빈 아이폰 앱 결제는 웹이랑 의외로 다르네요",
+          "frame": "ai",
+          "basis": "메인+후킹 (실측 근거·확장어 미포함)"
+        }
+      },
+      "subKeywords": [
+        {
+          "keyword": "코그니션 AI",
+          "searchVolume": 20,
+          "frame": "generic"
+        },
+        {
+          "keyword": "코그니션 주가",
+          "searchVolume": null,
+          "frame": "generic"
+        }
+      ],
+      "keywordPool": [
+        {
+          "keyword": "코그니션 AI",
+          "searchVolume": 20,
+          "documentCount": 1015,
+          "source": "ai-verified"
+        }
+      ],
+      "trend": null,
+      "kinCount": 0,
+      "kinTop": null,
+      "monetize": null,
+      "measuredAt": "2026-12-25T09:23:54.741Z",
+      "recommendationStatus": "observe",
+      "exclusionReason": "demand-unverified"
+    },
     {
       "keyword": "셀렉트스타 ICLR 논문",
       "issue": "셀렉트스타",
@@ -110,7 +763,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "강진광주고속도로 버스 퍼레이드",
@@ -189,7 +843,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "셀렉트스타 급여일자",
@@ -290,7 +945,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "셀렉트스타 가드레일 상용화",
@@ -380,7 +1036,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "glm-5.4 size",
@@ -446,7 +1103,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "셀렉트스타 신입연봉",
@@ -536,7 +1194,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "glm-5.4 benchmark",
@@ -602,7 +1261,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "GLM-5.4 주간 한도",
@@ -664,7 +1324,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "셀렉트스타 AI 가드레일",
@@ -739,7 +1400,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "glm-5.4 open weight",
@@ -805,7 +1467,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "glm-5.4 artificial analysis",
@@ -871,7 +1534,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "즈푸AI GLM-5.4",
@@ -933,7 +1597,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "셀렉트스타 한양대 연구",
@@ -1030,7 +1695,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "glm-5.4 huggingface",
@@ -1096,7 +1762,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "GLM-5.4 로컬 실행",
@@ -1162,7 +1829,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "GLM-5.4 루프 트랜스포머",
@@ -1224,7 +1892,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "셀렉트스타 경비율",
@@ -1314,7 +1983,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "glm-5.4-flash",
@@ -1380,7 +2050,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "GLM-5.4 파라미터",
@@ -1442,7 +2113,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "GLM-5.4 GLM-5.3 차이",
@@ -1504,7 +2176,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "셀렉트스타 아르바이트",
@@ -1607,7 +2280,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "셀렉트스타 블라인드",
@@ -1708,7 +2382,8 @@
       "monetize": null,
       "measuredAt": "2026-12-25T00:37:59.964Z",
       "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified"
+      "exclusionReason": "demand-unverified",
+      "carried": true
     },
     {
       "keyword": "셀렉트스타 ICLR",
@@ -4002,2240 +4677,1032 @@
       "recommendationStatus": "observe",
       "exclusionReason": "demand-unverified",
       "carried": true
-    },
-    {
-      "keyword": "강동윤 오유진 나이차",
-      "issue": "강동윤",
-      "topic": "강동윤",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "next-wave",
-      "originReason": "부부의 나이 차이가 궁금",
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 16,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "rising",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 16",
-        "선점 후보 — 경쟁 문서 16건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "next-wave",
-          "text": "다음 물결 — 부부의 나이 차이가 궁금"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "강동윤·오유진 9단이 4년 열애 끝에 내년 2월 결혼한다는 소식이 전해졌기 때문",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "강동윤 오유진 나이차와 4년 열애, 내년 2월 결혼 소식",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "강동윤 오유진 나이차 궁금해서 보니 내년 2월 결혼까지 4년이 걸렸더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "강동윤 오유진",
-          "searchVolume": 750,
-          "frame": "generic"
-        },
-        {
-          "keyword": "강동윤 오유진 결혼",
-          "searchVolume": 120,
-          "frame": "generic"
-        },
-        {
-          "keyword": "강동윤 바둑기사",
-          "searchVolume": 20,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "강동윤 오유진",
-          "searchVolume": 750,
-          "documentCount": 526,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "강동윤 오유진 결혼",
-          "searchVolume": 120,
-          "documentCount": 18,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "강동윤 바둑기사",
-          "searchVolume": 20,
-          "documentCount": 4066,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T09:15:03.392Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "강동윤 셰프",
-      "issue": "강동윤",
-      "topic": "강동윤",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 30,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "rising",
-      "isHot": true,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 30",
-        "선점 후보 — 경쟁 문서 30건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "강동윤·오유진 9단이 4년 열애 끝에 내년 2월 결혼한다는 소식이 전해졌기 때문",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "강동윤 셰프 검색 시 나오는 강동윤 9단, 오유진과 내년 2월 결혼",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "강동윤 셰프 찾는데 강동윤 9단 결혼 기사만 나온다면 여기서 헷갈린 거예요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "강동윤 오유진",
-          "searchVolume": 750,
-          "frame": "generic"
-        },
-        {
-          "keyword": "강동윤 바둑",
-          "searchVolume": 280,
-          "frame": "generic"
-        },
-        {
-          "keyword": "강동윤 오유진 결혼",
-          "searchVolume": 120,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "강동윤 오유진",
-          "searchVolume": 750,
-          "documentCount": 526,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "강동윤 바둑",
-          "searchVolume": 280,
-          "documentCount": 5639,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "강동윤 오유진 결혼",
-          "searchVolume": 120,
-          "documentCount": 18,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "강동윤 9단",
-          "searchVolume": 70,
-          "documentCount": 4919,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "강동윤 결혼",
-          "searchVolume": 50,
-          "documentCount": 495,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T09:15:03.392Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "강동윤 결혼식 날짜",
-      "issue": "강동윤",
-      "topic": "강동윤",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "next-wave",
-      "originReason": "내년 2월 중 정확한 날짜 관심",
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 26,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "rising",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 26",
-        "선점 후보 — 경쟁 문서 26건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "next-wave",
-          "text": "다음 물결 — 내년 2월 중 정확한 날짜 관심"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "강동윤·오유진 9단이 4년 열애 끝에 내년 2월 결혼한다는 소식이 전해졌기 때문",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "강동윤 결혼식 날짜 내년 2월, 오유진 9단과 4년 열애 끝 결혼",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "강동윤 결혼식 날짜만 보고 넘기면 오유진 9단과 4년 열애 얘기는 놓치기 쉬워요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "강동윤 오유진",
-          "searchVolume": 750,
-          "frame": "generic"
-        },
-        {
-          "keyword": "강동윤 바둑",
-          "searchVolume": 280,
-          "frame": "generic"
-        },
-        {
-          "keyword": "강동윤 프로필",
-          "searchVolume": 190,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "강동윤 오유진",
-          "searchVolume": 750,
-          "documentCount": 526,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "강동윤 바둑",
-          "searchVolume": 280,
-          "documentCount": 5639,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "강동윤 프로필",
-          "searchVolume": 190,
-          "documentCount": 325,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "강동윤 오유진 결혼",
-          "searchVolume": 120,
-          "documentCount": 18,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "강동윤 9단",
-          "searchVolume": 70,
-          "documentCount": 4919,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "강동윤 바둑기사",
-          "searchVolume": 20,
-          "documentCount": 4066,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T09:15:03.392Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "강동윤 아우모비오",
-      "issue": "강동윤",
-      "topic": "강동윤",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 32,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "rising",
-      "isHot": true,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 32",
-        "선점 후보 — 경쟁 문서 32건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "강동윤·오유진 9단이 4년 열애 끝에 내년 2월 결혼한다는 소식이 전해졌기 때문",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "강동윤 아우모비오 오유진 9단과 4년 열애 끝 내년 2월 결혼",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "강동윤 아우모비오 검색하면 왜 오유진 9단과 4년 열애 얘기가 먼저 나올까요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "강동윤 오유진",
-          "searchVolume": 750,
-          "frame": "generic"
-        },
-        {
-          "keyword": "강동윤 바둑",
-          "searchVolume": 280,
-          "frame": "generic"
-        },
-        {
-          "keyword": "강동윤 프로필",
-          "searchVolume": 190,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "강동윤 오유진",
-          "searchVolume": 750,
-          "documentCount": 526,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "강동윤 바둑",
-          "searchVolume": 280,
-          "documentCount": 5639,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "강동윤 프로필",
-          "searchVolume": 190,
-          "documentCount": 325,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "강동윤 오유진 결혼",
-          "searchVolume": 120,
-          "documentCount": 18,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "강동윤 9단",
-          "searchVolume": 70,
-          "documentCount": 4919,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "강동윤 바둑기사",
-          "searchVolume": 20,
-          "documentCount": 4066,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T09:15:03.392Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "인도네시아 국가기본도",
-      "issue": "모빌테크",
-      "topic": "모빌테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 2,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 2",
-        "선점 후보 — 경쟁 문서 2건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "모빌테크가 인도네시아 국가기본도 구축 국책사업을 수주했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "인도네시아 국가기본도 자바 1권역 수주, 서울 39배 면적 지도 사업",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "인도네시아 국가기본도 자바섬 지도부터 다시 그린다는데 방식이 의외로 다르네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "인도네시아 지도",
-          "searchVolume": 2900,
-          "frame": "generic"
-        },
-        {
-          "keyword": "인도네시아 자바섬",
-          "searchVolume": 310,
-          "frame": "generic"
-        },
-        {
-          "keyword": "인도네시아 자바섬 지도",
-          "searchVolume": 30,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "인도네시아 지도",
-          "searchVolume": 2900,
-          "documentCount": 173311,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "인도네시아 자바섬",
-          "searchVolume": 310,
-          "documentCount": 33221,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "인도네시아 자바섬 지도",
-          "searchVolume": 30,
-          "documentCount": 5882,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "LGU+ 로빙 방법",
-      "issue": "LGU+",
-      "topic": "LGU+",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 7,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 7",
-        "선점 후보 — 경쟁 문서 7건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "LGU+가 피클과 AI 협력에 나서고 차량용 AI 익시 드라이빙을 출시했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "거래",
-      "adsenseFit": false,
-      "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
-      "titles": {
-        "seo": {
-          "text": "LGU+ 로빙 방법 로밍 신청부터 요금제 비교, 데이터 차단까지",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "LGU+ 로빙 방법 찾다가 로밍 요금제에서 많이들 헷갈리는 게 있더라고요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 2,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "모빌테크 자바 1권역",
-      "issue": "모빌테크",
-      "topic": "모빌테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 7,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 7",
-        "선점 후보 — 경쟁 문서 7건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "모빌테크가 인도네시아 국가기본도 구축 국책사업을 수주했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "모빌테크 자바 1권역 수주 서울 39배 면적 인도네시아 국가기본도",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "모빌테크 자바 1권역 서울 39배 지도라는데 주가 찾다 보면 여기서 막혀요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "모빌테크 상장",
-          "searchVolume": 100,
-          "frame": "generic"
-        },
-        {
-          "keyword": "모빌테크 채용",
-          "searchVolume": 50,
-          "frame": "generic"
-        },
-        {
-          "keyword": "모빌테크 주가",
-          "searchVolume": 20,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "모빌테크 상장",
-          "searchVolume": 100,
-          "documentCount": 10248,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "모빌테크 채용",
-          "searchVolume": 50,
-          "documentCount": 2325,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "모빌테크 주가",
-          "searchVolume": 20,
-          "documentCount": 23182,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "모빌테크 연봉",
-          "searchVolume": 10,
-          "documentCount": 795,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "일레븐랩스 구독취소",
-      "issue": "일레븐랩스",
-      "topic": "일레븐랩스",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 157,
-      "documentCountMeasured": true,
-      "searchVolume": 20,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 1,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "검색량 20",
-        "문서수 157",
-        "선점 후보 — 경쟁 문서 157건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 1건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "일레븐랩스가 90개 언어를 지원하는 회의록·음성 입력 앱 일레븐AI를 출시했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "일레븐랩스 구독취소 전 확인할 환불 조건과 무료·유료 요금제 차이",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "일레븐랩스 구독취소 전에 무료 플랜이랑 뭐가 다른지부터 다시 보게 되네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "일레븐랩스 무료",
-          "searchVolume": 390,
-          "frame": "generic"
-        },
-        {
-          "keyword": "일레븐랩스 가격",
-          "searchVolume": 380,
-          "frame": "price"
-        },
-        {
-          "keyword": "일레븐랩스 사용법",
-          "searchVolume": 150,
-          "frame": "howto"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "일레븐랩스 무료",
-          "searchVolume": 390,
-          "documentCount": 3285,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 가격",
-          "searchVolume": 380,
-          "documentCount": 2773,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 사용법",
-          "searchVolume": 150,
-          "documentCount": 4598,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 한국어",
-          "searchVolume": 100,
-          "documentCount": 2560,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 요금제",
-          "searchVolume": 40,
-          "documentCount": 1476,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 환불",
-          "searchVolume": 30,
-          "documentCount": 292,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 1,
-      "kinTop": [
-        {
-          "title": "일레븐랩스 한달만 결제",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=3031003&docId=494875667&answerNo=1",
-          "views": 28,
-          "answers": 1
-        }
-      ],
-      "monetize": null,
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "일레븐랩스 해지",
-      "issue": "일레븐랩스",
-      "topic": "일레븐랩스",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 294,
-      "documentCountMeasured": true,
-      "searchVolume": 10,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 2,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "검색량 10",
-        "문서수 294",
-        "선점 후보 — 경쟁 문서 294건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 2건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "일레븐랩스가 90개 언어를 지원하는 회의록·음성 입력 앱 일레븐AI를 출시했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "일레븐랩스 해지 전 확인할 구독 취소·환불·요금제 3가지",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "일레븐랩스 해지 전에 무료 플랜이랑 가격표 다시 보니 생각보다 헷갈리네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "일레븐랩스 무료",
-          "searchVolume": 390,
-          "frame": "generic"
-        },
-        {
-          "keyword": "일레븐랩스 가격",
-          "searchVolume": 380,
-          "frame": "price"
-        },
-        {
-          "keyword": "일레븐랩스 사용법",
-          "searchVolume": 150,
-          "frame": "howto"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "일레븐랩스 무료",
-          "searchVolume": 390,
-          "documentCount": 3285,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 가격",
-          "searchVolume": 380,
-          "documentCount": 2773,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 사용법",
-          "searchVolume": 150,
-          "documentCount": 4598,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 요금제",
-          "searchVolume": 40,
-          "documentCount": 1476,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 환불",
-          "searchVolume": 30,
-          "documentCount": 292,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 구독 취소",
-          "searchVolume": 20,
-          "documentCount": 157,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 크레딧",
-          "searchVolume": 10,
-          "documentCount": 1182,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 1,
-      "kinTop": [
-        {
-          "title": "일레븐랩스 한달만 결제",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=3031003&docId=494875667&answerNo=1",
-          "views": 28,
-          "answers": 1
-        }
-      ],
-      "monetize": null,
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "일레븐랩스 환불",
-      "issue": "일레븐랩스",
-      "topic": "일레븐랩스",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 292,
-      "documentCountMeasured": true,
-      "searchVolume": 30,
-      "searchVolumeLt10": false,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 2,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "검색량 30",
-        "문서수 292",
-        "선점 후보 — 경쟁 문서 292건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 2건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "일레븐랩스가 90개 언어를 지원하는 회의록·음성 입력 앱 일레븐AI를 출시했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "일레븐랩스 환불 구독 취소와 차이, 요금제 결제 전 확인할 조건",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "일레븐랩스 환불 문의 쓰려다가 일레븐랩스 요금제 화면부터 다시 열어보게 되네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "일레븐랩스 가격",
-          "searchVolume": 380,
-          "frame": "price"
-        },
-        {
-          "keyword": "일레븐랩스 사용법",
-          "searchVolume": 150,
-          "frame": "howto"
-        },
-        {
-          "keyword": "일레븐랩스 요금제",
-          "searchVolume": 40,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "일레븐랩스 가격",
-          "searchVolume": 380,
-          "documentCount": 2773,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 사용법",
-          "searchVolume": 150,
-          "documentCount": 4598,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 요금제",
-          "searchVolume": 40,
-          "documentCount": 1476,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 구독 취소",
-          "searchVolume": 20,
-          "documentCount": 157,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 크레딧",
-          "searchVolume": 10,
-          "documentCount": 1182,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 6,
-      "kinTop": [
-        {
-          "title": "일레븐랩스 환불 될까요?",
-          "link": "https://kin.naver.com/qna/detail.naver?dirId=1060305&docId=493595217&answerNo=7",
-          "views": 363,
-          "answers": 7
-        }
-      ],
-      "monetize": null,
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "익시 드라이빙 사용법",
-      "issue": "익시 드라이빙",
-      "topic": "익시 드라이빙",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 18,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 18",
-        "선점 후보 — 경쟁 문서 18건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "LG유플러스가 차량용 AI 익시 드라이빙을 출시해 렉스턴 PHEV에 첫 탑재했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "익시 드라이빙 사용법 렉스턴 PHEV 첫 탑재 차량용 AI 지원 차종",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "익시 드라이빙 사용법 찾기 전에 내 렉스턴도 되는지부터 봐야 해요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "익시 드라이빙",
-          "searchVolume": 50,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "익시 드라이빙",
-          "searchVolume": 50,
-          "documentCount": 557,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "롯데리아 플러튼",
-      "issue": "롯데리아",
-      "topic": "롯데리아",
-      "lane": "realtime",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 29,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": true,
-      "frontalDocCount": 4,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 29",
-        "선점 후보 — 경쟁 문서 29건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 4건 (최근 0건)"
-        },
-        {
-          "code": "fresh",
-          "text": "이슈 자체가 지금 뜨는 중(HOT)"
-        }
-      ],
-      "whySearch": {
-        "text": "롯데리아 매장 탈의실 7년 불법촬영과 점주 은폐 의혹에 여성단체가 규명을 촉구했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "롯데리아 플러튼 미국 1호점 메뉴 가격 위치, 한국 매장과 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "롯데리아 플러튼 미국 1호점 메뉴 한국이랑 같은 줄 알았다면 여기서 갈려요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "롯데리아 불법촬영",
-          "searchVolume": 340,
-          "frame": "generic"
-        },
-        {
-          "keyword": "롯데리아 미국",
-          "searchVolume": 50,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "롯데리아 불법촬영",
-          "searchVolume": 340,
-          "documentCount": 0,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "롯데리아 미국",
-          "searchVolume": 50,
-          "documentCount": 49094,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "모빌테크 잡플래닛",
-      "issue": "모빌테크",
-      "topic": "모빌테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 28,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 28",
-        "선점 후보 — 경쟁 문서 28건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "모빌테크가 인도네시아 국가기본도 구축 국책사업을 수주했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "home": {
-          "text": "채용 지원 전에 모빌테크 잡플래닛만 보면 서울 39배 지도 사업은 놓치기 쉬워요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "모빌테크",
-          "searchVolume": 1040,
-          "frame": "generic"
-        },
-        {
-          "keyword": "모빌테크 상장",
-          "searchVolume": 100,
-          "frame": "generic"
-        },
-        {
-          "keyword": "모빌테크 채용",
-          "searchVolume": 50,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "모빌테크",
-          "searchVolume": 1040,
-          "documentCount": 43015,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "모빌테크 상장",
-          "searchVolume": 100,
-          "documentCount": 10248,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "모빌테크 채용",
-          "searchVolume": 50,
-          "documentCount": 2325,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "모빌테크 주가",
-          "searchVolume": 20,
-          "documentCount": 23182,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "모빌테크 연봉",
-          "searchVolume": 10,
-          "documentCount": 795,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "익시드라이빙뜻",
-      "issue": "익시 드라이빙",
-      "topic": "익시 드라이빙",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 53,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 53",
-        "선점 후보 — 경쟁 문서 53건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "LG유플러스가 차량용 AI 익시 드라이빙을 출시해 렉스턴 PHEV에 첫 탑재했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "정보",
-      "adsenseFit": true,
-      "adsenseReason": "정보형 검색 — 광고 게재·클릭 최적",
-      "titles": {
-        "seo": {
-          "text": "익시드라이빙뜻 LG유플러스 차량용 AI, 렉스턴 PHEV 첫 탑재 정리",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "익시드라이빙뜻 LG유플러스 익시인 건 알겠는데 렉스턴이면 다 되는지 헷갈리네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": {
-        "verdict": "bad",
-        "points": [
-          {
-            "text": "[만족 조건] '익시드라이빙뜻'은 끝에 '뜻'이 붙은 정의 검색이다. 검색자가 원하는 것은 도구 URL, 구매처, 절차가 아니라 '이 말이 무슨 의미인가'라는 짧은 정보다. 뜻과 어원만 확인하면 목적이 끝난다."
-          },
-          {
-            "text": "[의미 불확실] '익시드라이빙'은 널리 정착된 단어로 확인되지 않는다. '익시드(exceed)+라이빙'인지 '익시+드라이빙(driving)'인지, 브랜드명·슬로건·오타인지 키워드만으로는 가릴 수 없다. 출처를 확인하지 않고 뜻을 단정하면 틀린 글이 될 위험이 크다."
-          },
-          {
-            "text": "[광고 클릭 상태] '익시드라이빙뜻'에는 가격, 추천, 후기, 신청, 비교 같은 구매·비교 신호가 없다. '드라이빙'으로 해석되면 자동차·보험·운전 관련 광고가 문맥상 붙을 수는 있다. 그러나 검색자는 차를 사거나 보험을 비교하려는 상태가 아니라 단어를 이해하려는 상태라서 클릭 동기가 약하다."
-          },
-          {
-            "text": "[체류 시간] '뜻' 검색은 한 줄 답을 얻고 나가는 유형이다. 검색 결과 요약이나 AI 답변에서 해결되면 블로그에 들어오지 않을 수도 있다. 답을 뒤로 숨겨 체류를 늘리면 이탈만 부른다."
-          }
-        ],
-        "angle": "단독 글로는 비추천. 굳이 쓴다면 이 말이 실제로 쓰인 출처(광고, 제품, 방송, 게임 등)를 먼저 확인하고, 첫 문단에 뜻과 출처를 바로 제시한다. 특정 차량·서비스·제품의 용어로 확인될 때만 그 대상의 기능, 비용, 선택 기준을 다루는 글을 본편으로 삼고 '익시드라이빙뜻'은 그 안의 소제목으로 넣는다. 출처가 확인되지 않으면 쓰지 않는다."
-      },
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "익시 드라이빙 적용차종",
-      "issue": "익시 드라이빙",
-      "topic": "익시 드라이빙",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "next-wave",
-      "originReason": "렉스턴 다음 탑재 차량이 궁금",
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 58,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 58",
-        "선점 후보 — 경쟁 문서 58건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "next-wave",
-          "text": "다음 물결 — 렉스턴 다음 탑재 차량이 궁금"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "LG유플러스가 차량용 AI 익시 드라이빙을 출시해 렉스턴 PHEV에 첫 탑재했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "익시 드라이빙 적용차종 렉스턴 PHEV 첫 탑재, 차량용 AI 기능 정리",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "익시 드라이빙 적용차종 찾다 보니 렉스턴 PHEV 가격부터 다시 보게 되네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "익시 드라이빙",
-          "searchVolume": 50,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "익시 드라이빙",
-          "searchVolume": 50,
-          "documentCount": 557,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "kt인베스트먼트 김진수",
-      "issue": "KT인베스트먼트",
-      "topic": "KT인베스트먼트",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 55,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 55",
-        "선점 후보 — 경쟁 문서 55건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "KT인베스트먼트가 역대 최대인 800억원 펀드를 결성해 AI 투자를 확대한다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "구매 검토",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "kt인베스트먼트 김진수 800억 펀드 규모와 AI 반도체 투자 분야",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "kt인베스트먼트 김진수 검색했다면 800억 펀드가 어디로 가는지부터 보세요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "익시 드라이빙 요금",
-      "issue": "익시 드라이빙",
-      "topic": "익시 드라이빙",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "next-wave",
-      "originReason": "무료 제공 기간과 이용료에 관심",
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 71,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 71",
-        "선점 후보 — 경쟁 문서 71건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "next-wave",
-          "text": "다음 물결 — 무료 제공 기간과 이용료에 관심"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "LG유플러스가 차량용 AI 익시 드라이빙을 출시해 렉스턴 PHEV에 첫 탑재했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "거래",
-      "adsenseFit": false,
-      "adsenseReason": "거래형 검색 — 구매 직전이라 광고 클릭이 거의 없다",
-      "titles": {
-        "seo": {
-          "text": "익시 드라이빙 요금 렉스턴 PHEV 첫 탑재 시점에 확인할 것",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "익시 드라이빙 요금 렉스턴 PHEV 살 때 따로 내는 건지 은근 헷갈리네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "익시 드라이빙",
-          "searchVolume": 50,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "익시 드라이빙",
-          "searchVolume": 50,
-          "documentCount": 557,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "일레븐AI 클로바노트 비교",
-      "issue": "일레븐AI",
-      "topic": "일레븐AI",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "next-wave",
-      "originReason": "기존 회의록 앱과의 차이에 관심",
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 93,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 93",
-        "선점 후보 — 경쟁 문서 93건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "next-wave",
-          "text": "다음 물결 — 기존 회의록 앱과의 차이에 관심"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "일레븐랩스가 회의 노트와 음성 입력을 통합한 데스크톱 앱 일레븐AI를 공개했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "구매 검토",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "일레븐AI 클로바노트 비교, 90개 언어 지원과 회의록·음성 입력 차이",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "일레븐AI 클로바노트 비교할 때 90개 언어만 보면 회의록 작성에서 갈려요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "kt인베스트먼트 aum",
-      "issue": "KT인베스트먼트",
-      "topic": "KT인베스트먼트",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 192,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 192",
-        "선점 후보 — 경쟁 문서 192건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "KT인베스트먼트가 역대 최대인 800억원 펀드를 결성해 AI 투자를 확대한다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "구매 검토",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "kt인베스트먼트 aum 800억 펀드 결성과 AI 반도체 투자 방향",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "kt인베스트먼트 aum을 800억 펀드랑 같은 숫자로 보면 헷갈려요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "kt인베스트먼트 블라인드",
-      "issue": "KT인베스트먼트",
-      "topic": "KT인베스트먼트",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 197,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 197",
-        "선점 후보 — 경쟁 문서 197건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "KT인베스트먼트가 역대 최대인 800억원 펀드를 결성해 AI 투자를 확대한다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "구매 검토",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "kt인베스트먼트 블라인드 보기 전 확인할 800억 펀드와 투자 분야",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "kt인베스트먼트 블라인드에서 연봉만 찾다 보면 800억 펀드는 놓치기 쉬워요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "kt인베스트먼트",
-          "searchVolume": 240,
-          "frame": "recommend"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "kt인베스트먼트",
-          "searchVolume": 240,
-          "documentCount": 20207,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "인도네시아 공간정보청",
-      "issue": "모빌테크",
-      "topic": "모빌테크",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 231,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 231",
-        "선점 후보 — 경쟁 문서 231건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "모빌테크가 인도네시아 국가기본도 구축 국책사업을 수주했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "인도네시아 공간정보청 국가기본도 사업 서울 39배 면적 자바 1권역",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "인도네시아 공간정보청 지도 서울 39배 면적인데 그리는 방식이 의외로 다르네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "인도네시아 지도",
-          "searchVolume": 2900,
-          "frame": "generic"
-        },
-        {
-          "keyword": "인도네시아 자바섬",
-          "searchVolume": 310,
-          "frame": "generic"
-        },
-        {
-          "keyword": "인도네시아 자바섬 지도",
-          "searchVolume": 30,
-          "frame": "generic"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "인도네시아 지도",
-          "searchVolume": 2900,
-          "documentCount": 173311,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "인도네시아 자바섬",
-          "searchVolume": 310,
-          "documentCount": 33221,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "인도네시아 자바섬 지도",
-          "searchVolume": 30,
-          "documentCount": 5882,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "일레븐랩스 감정태그",
-      "issue": "일레븐랩스",
-      "topic": "일레븐랩스",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "autocomplete",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 244,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "stable",
-      "isHot": false,
-      "frontalDocCount": 3,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 244",
-        "선점 후보 — 경쟁 문서 244건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "autocomplete",
-          "text": "네이버 자동완성 실측 — 사람들이 이미 치는 말"
-        },
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 3건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "일레븐랩스가 90개 언어를 지원하는 회의록·음성 입력 앱 일레븐AI를 출시했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "일레븐랩스 감정태그 사용법과 무료·유료 요금제 비교",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "일레븐랩스 감정태그 넣었는데 말투가 그대로면 사용법에서 많이들 놓치는 게 있어요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": [
-        {
-          "keyword": "일레븐랩스 무료",
-          "searchVolume": 390,
-          "frame": "generic"
-        },
-        {
-          "keyword": "일레븐랩스 가격",
-          "searchVolume": 380,
-          "frame": "price"
-        },
-        {
-          "keyword": "일레븐랩스 사용법",
-          "searchVolume": 150,
-          "frame": "howto"
-        }
-      ],
-      "keywordPool": [
-        {
-          "keyword": "일레븐랩스 무료",
-          "searchVolume": 390,
-          "documentCount": 3285,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 가격",
-          "searchVolume": 380,
-          "documentCount": 2773,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 사용법",
-          "searchVolume": 150,
-          "documentCount": 4598,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 한국어",
-          "searchVolume": 100,
-          "documentCount": 2560,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 API",
-          "searchVolume": 90,
-          "documentCount": 941,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 요금제",
-          "searchVolume": 40,
-          "documentCount": 1476,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 환불",
-          "searchVolume": 30,
-          "documentCount": 292,
-          "source": "ai-verified"
-        },
-        {
-          "keyword": "일레븐랩스 구독 취소",
-          "searchVolume": 20,
-          "documentCount": 157,
-          "source": "ai-verified"
-        }
-      ],
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
-    },
-    {
-      "keyword": "일레븐AI 데스크톱 앱",
-      "issue": "일레븐AI",
-      "topic": "일레븐AI",
-      "lane": "tech",
-      "issueType": "fresh",
-      "isDerived": true,
-      "origin": "derived",
-      "originReason": null,
-      "verdict": "preemption",
-      "preemptionKind": "no-demand",
-      "serp": null,
-      "documentCount": 279,
-      "documentCountMeasured": true,
-      "searchVolume": null,
-      "searchVolumeLt10": true,
-      "hasLiveDemand": false,
-      "demandStatus": "unknown",
-      "demandRatio": 0,
-      "issueStatus": "unknown",
-      "isHot": false,
-      "frontalDocCount": 0,
-      "freshFrontalCount": 0,
-      "reasons": [
-        "문서수 279",
-        "선점 후보 — 경쟁 문서 279건, 수요 미검출"
-      ],
-      "evidence": [
-        {
-          "code": "empty-field",
-          "text": "정면으로 다룬 글 0건 (최근 0건)"
-        }
-      ],
-      "whySearch": {
-        "text": "일레븐랩스가 회의 노트와 음성 입력을 통합한 데스크톱 앱 일레븐AI를 공개했다.",
-        "basis": "뉴스 헤드라인 6건 근거 · 에이전트 추론(헤드라인 밖 사실 검증 탈락)"
-      },
-      "intentLabel": "분류 안 됨",
-      "adsenseFit": null,
-      "adsenseReason": "의도·CPC·광고 실측 부족 — 판정하지 않는다",
-      "titles": {
-        "seo": {
-          "text": "일레븐AI 데스크톱 앱 회의록·음성 입력 기능과 90개 언어 지원 범위",
-          "frame": "ai",
-          "basis": "실측 풀 근거 AI 작성"
-        },
-        "home": {
-          "text": "일레븐AI 데스크톱 앱 90개 언어라는데 일레븐랩스 요금제랑 같은 건지 헷갈리네요",
-          "frame": "ai",
-          "basis": "메인+서브+후킹 (실측 근거)"
-        }
-      },
-      "subKeywords": null,
-      "keywordPool": null,
-      "trend": null,
-      "kinCount": 0,
-      "kinTop": null,
-      "monetize": null,
-      "measuredAt": "2026-12-23T03:26:36.978Z",
-      "recommendationStatus": "observe",
-      "exclusionReason": "demand-unverified",
-      "carried": true
     }
   ],
   "rejectedCount": 0,
   "issues": [
     {
-      "issue": "트럼프 반도체 수출통제법",
+      "issue": "장흥 주택 화재",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "성탄절 장흥 주택 화재로 부모 외출 중 어린 3남매가 숨졌다.",
+      "headlines": [
+        {
+          "title": "장흥서 주택 화재…어린이 3명 사망",
+          "press": "news.kbs.co.kr",
+          "publishedAt": "2026-12-25T04:57:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/056/0012320468?sid=102"
+        },
+        {
+          "title": "성탄절 장흥서 주택 화재‥어린이 3명 심정지",
+          "press": "imnews.imbc.com",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/214/0001544457?sid=102"
+        },
+        {
+          "title": "크리스마스에 닥친 비극…전남광주 장흥 주택 화재로 삼남매 사망",
+          "press": "mbn.mk.co.kr",
+          "publishedAt": "2026-12-25T05:59:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/057/0001984209?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "장흥",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "아리나 사발렌카 공격",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "아리나 사발렌카의 경기 중 공격 장면 사진이 잇따라 보도됐다.",
+      "headlines": [
+        {
+          "title": "공 넘기는 사발렌카",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-25T07:19:00.000Z",
+          "link": "https://m.sports.naver.com/general/article/421/0009365144"
+        },
+        {
+          "title": "[사진]아리나 사발렌카,'공격 시도'",
+          "press": "osen.co.kr",
+          "publishedAt": "2026-12-25T08:13:00.000Z",
+          "link": "https://m.sports.naver.com/general/article/109/0005657756"
+        },
+        {
+          "title": "[사진]아리나 사발렌카,'강한 공격'",
+          "press": "osen.co.kr",
+          "publishedAt": "2026-12-25T07:47:00.000Z",
+          "link": "https://m.sports.naver.com/general/article/109/0005657710"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "아리나 사발렌카",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "아리나",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "조국 조희대 탄핵",
       "issueType": "fresh",
       "lane": "realtime",
       "issueStatus": "stable",
       "isHot": false,
-      "why": "트럼프가 대중 반도체 수출통제법에 거부권 없이 서명하겠다고 밝히고 중국이 보복을 예고해서",
+      "why": "조국이 조희대 탄핵 철회를 주장하는 민주당 의원들을 비겁하다고 비판했다.",
+      "headlines": [
+        {
+          "title": "조국 “‘조희대 탄핵 철회’ 주장하는 민주 의원들, 비겁 그 자체”",
+          "press": "hani.co.kr",
+          "publishedAt": "2026-12-25T07:50:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/028/0002838582?sid=100"
+        },
+        {
+          "title": "조국 “조희대 탄핵, 한준호 임명 맞물려 반대의견 증폭”",
+          "press": "biz.heraldcorp.com",
+          "publishedAt": "2026-12-25T06:17:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/016/0002741686?sid=100"
+        },
+        {
+          "title": "조국 “조희대 탄핵 철회하자는 의원들 비겁 그자체…낮은 자세로 탄핵...",
+          "press": "khan.co.kr",
+          "publishedAt": "2026-12-25T05:05:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/032/0003491291?sid=100"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "조국",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "관세청 여행자",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "관세청 여행자 세관신고 웹이 AI 해킹을 당해 86만명 정보 유출이 추정된다.",
+      "headlines": [
+        {
+          "title": "관세청 여행자 세관신고 웹 해킹…86만명 개인정보 노출 추정",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-25T06:22:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009365112?sid=102"
+        },
+        {
+          "title": "AI 해킹에 뚫린 관세청…여행자 86만명 개인정보 유출 추정",
+          "press": "kmib.co.kr",
+          "publishedAt": "2026-12-25T06:38:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/005/0001893472?sid=102"
+        },
+        {
+          "title": "관세청도 털렸다…여행자 세관신고 웹 AI 해킹, 86만명 정보 유출",
+          "press": "biz.chosun.com",
+          "publishedAt": "2026-12-25T06:18:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/366/0001214028?sid=102"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "관세청 여행자 세관신고",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "관세청 여행자 휴대품",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "관세청 여행자 예상세액",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "관세청 여행자 세금",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "관세청 여행자 신고",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "관세청",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "SBS 가요대전",
+      "issueType": "entertainment",
+      "lane": "realtime",
+      "issueStatus": "rising",
+      "isHot": true,
+      "why": "지수가 MC를 맡고 있지 등이 참석한 SBS 가요대전 현장이 보도됐다.",
+      "headlines": [
+        {
+          "title": "SBS 가요대전 참석한 있지",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-25T06:59:00.000Z",
+          "link": "https://m.entertain.naver.com/article/001/0016520430"
+        },
+        {
+          "title": "[포토] 러블리 키키",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-25T05:50:00.000Z",
+          "link": "https://m.entertain.naver.com/article/009/0005782692"
+        },
+        {
+          "title": "SBS 가요대전 MC 맡은 지수",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-25T07:00:00.000Z",
+          "link": "https://m.entertain.naver.com/article/001/0016520438"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "sbs 가요대전 라인업",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "sbs 가요대전 2026",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "sbs 가요대전 시간",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "sbs 가요대전 방청",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "sbs 가요대전 순서",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "sbs 가요대전 티켓",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "sbs 가요대전 리센느",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "sbs",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "제주 강풍 항공편",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "성탄절 제주 강풍으로 항공편이 무더기 결항·지연되고 피해가 잇따랐다.",
+      "headlines": [
+        {
+          "title": "제주에 또 강풍 '부러지고 떨어지고'…항공편 무더기 결항",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-25T08:19:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016520494?sid=102"
+        },
+        {
+          "title": "제주, 강풍에 항공기 무더기 결항···제주도 비상 1단계 가동",
+          "press": "khan.co.kr",
+          "publishedAt": "2026-12-25T08:25:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/032/0003491321?sid=102"
+        },
+        {
+          "title": "성탄절 제주 강풍에 항공편 39편 결항·59편 지연…피해 신고 잇따라",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-25T08:18:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009365175?sid=102"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "오사카",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "stable",
+      "isHot": true,
+      "why": "오사카 나오미의 경기 사진과 'THE SIX' 1회전 탈락 소식이 보도됐다.",
+      "headlines": [
+        {
+          "title": "집중하는 오사카 나오미",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-25T07:35:00.000Z",
+          "link": "https://m.sports.naver.com/general/article/421/0009365160"
+        },
+        {
+          "title": "\"또 다른 방식으로 내년 패션 준비 중\"… 'THE SIX' 1회전 탈락한 오사카...",
+          "press": "tennis.co.kr",
+          "publishedAt": "2026-12-25T08:04:00.000Z",
+          "link": "https://m.sports.naver.com/general/article/481/0000014965"
+        },
+        {
+          "title": "[사진]나오미 오사카,'받는다'",
+          "press": "osen.co.kr",
+          "publishedAt": "2026-12-25T08:06:00.000Z",
+          "link": "https://m.sports.naver.com/general/article/109/0005657731"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "오사카 날씨",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오사카 항공권",
+          "searchVolume": 276600,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오사카 가볼만한곳",
+          "searchVolume": 54300,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오사카 여행",
+          "searchVolume": 66800,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오사카 유니버셜",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오사카 도톤보리",
+          "searchVolume": 23390,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오사카 쇼핑",
+          "searchVolume": 18040,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오사카 맛집",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "오사카 나오미 인터뷰",
+          "reason": "탈락 후 발언 전문을 찾음",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "닛케이 평균주가",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": true,
+      "why": "닛케이가 AI·반도체주 약세와 미·중 변수에 등락을 거듭하고 있다.",
+      "headlines": [
+        {
+          "title": "日증시, AI·반도체주 약세에 하락 마감…닛케이지수 0.61%↓",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-25T07:29:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014406824?sid=104"
+        },
+        {
+          "title": "[일본 증시] 닛케이, 3일 만에 반등...미·중 휴전 연장에 0.7% 상승",
+          "press": "newspim.com",
+          "publishedAt": "2026-12-24T07:26:00.000Z",
+          "link": "https://www.newspim.com/news/view/20261224000951"
+        },
+        {
+          "title": "닛케이 1.34% 속락…반도체·미중 리스크에 6만 엔 위협",
+          "press": "g-enews.com",
+          "publishedAt": "2026-12-23T08:54:00.000Z",
+          "link": "https://www.g-enews.com/view.php?ud=202612231752264905e7e8286d56_1"
+        }
+      ],
+      "concentrated": [],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "대한항공 5연승 선두",
+      "issueType": "fresh",
+      "lane": "realtime",
+      "issueStatus": "unknown",
+      "isHot": false,
+      "why": "정지석의 트리플크라운으로 대한항공이 OK저축은행을 꺾고 5연승 선두에 올랐다.",
+      "headlines": [
+        {
+          "title": "'정지석 트리플크라운' 대한항공, OK저축은행 꺾고 5연승…선두 도약",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-25T07:11:00.000Z",
+          "link": "https://m.sports.naver.com/volleyball/article/003/0014406817"
+        },
+        {
+          "title": "프로배구 대한항공, 5연승 달리며 선두 도약…정지석 트리플크라운",
+          "press": "news.sbs.co.kr",
+          "publishedAt": "2026-12-25T07:51:00.000Z",
+          "link": "https://m.sports.naver.com/volleyball/article/055/0001413136"
+        },
+        {
+          "title": "대한항공, '5연승+선두 도약' 크리스마스 선물…정지석 트리플크라운",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-25T07:19:00.000Z",
+          "link": "https://m.sports.naver.com/volleyball/article/421/0009365142"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "대한항공",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "오픈AI",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "declining",
+      "isHot": false,
+      "why": "오픈AI가 첫 AI 기기 출시를 앞두고 서울에서도 마케팅 인력을 채용한다.",
+      "headlines": [
+        {
+          "title": "오픈AI 첫 굿즈 출시 앞두고 “연봉 5.6억” 채용 공고",
+          "press": "kmib.co.kr",
+          "publishedAt": "2026-12-25T05:53:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/005/0001893470?sid=101"
+        },
+        {
+          "title": "애플 출신 디자이너가 만든 오픈AI 첫 기기 한국서 만나나",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-25T01:37:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005369712?sid=105"
+        },
+        {
+          "title": "오픈AI, 첫 AI 기기 출시 임박…애플 출신 디자이너와 손잡고 하드웨어...",
+          "press": "economist.co.kr",
+          "publishedAt": "2026-12-25T08:59:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/243/0000107599?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "오픈ai 상장",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 대표",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 종류",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 순위",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai 주식",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "오픈ai ceo",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "오픈AI 기기 출시일",
+          "reason": "정확한 공개 시점이 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "오픈AI 기기 기능",
+          "reason": "스마트폰과의 차이가 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "오픈AI 한국 출시",
+          "reason": "국내 출시 여부에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "오픈AI 기기 관련주",
+          "reason": "부품 공급사 수혜 여부에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "MS",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "GC녹십자MS가 육아휴직 불이익 의혹으로 직권조사를 받고 새 대표를 선임했다.",
+      "headlines": [
+        {
+          "title": "GC녹십자MS, '욕설파문' 수습국면…새 수장 선임",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-23T04:56:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014402509?sid=102"
+        },
+        {
+          "title": "노동부, '육아휴직 불이익 의혹' 녹십자MS 직권조사",
+          "press": "mt.co.kr",
+          "publishedAt": "2026-12-22T09:20:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/008/0005459088?sid=101"
+        },
+        {
+          "title": "GC녹십자MS, 새 대표에 '36년 그룹 경력' 박순영 선임",
+          "press": "news1.kr",
+          "publishedAt": "2026-12-23T08:13:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/421/0009362322?sid=103"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "ms 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ms 오피스",
+          "searchVolume": 26900,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ms 오피스 365",
+          "searchVolume": 7860,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ms 정품인증방법",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ms office",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ms 팀즈 사용방법",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ms 팀",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "ms 경고",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "클로드 코드",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "앤트로픽이 코딩 성능을 대폭 개선한 클로드 5.6 2종을 출시했다.",
+      "headlines": [
+        {
+          "title": "클로드 코드 배우고 똑똑해진 거 같았는데…[두런두런AI ㉞]",
+          "press": "hani.co.kr",
+          "publishedAt": "2026-12-24T07:54:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/028/0002838432?sid=105"
+        },
+        {
+          "title": "클로드·GPT 높아진 문턱…국내 개발사 부담 커져",
+          "press": "sidae.com",
+          "publishedAt": "2026-12-24T22:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/417/0001169188?sid=105"
+        },
+        {
+          "title": "마이크로소프트, 클로드 코드로 사진 앱 개발…5주 커밋 1,021건에 버그도...",
+          "press": "wikitree.co.kr",
+          "publishedAt": "2026-12-24T20:08:00.000Z",
+          "link": "https://www.wikitree.co.kr/articles/1186289"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "클로드 코드 사용방법",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 코드 요금제",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 코드 무료",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 코드 책",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 코드 강의",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 코드 설치",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 코드 모바일",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "클로드 코드 앱",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "클로드 코드 토큰절약",
+          "reason": "사용 비용을 줄이려는 수요",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "애플",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "일본 기상청이 아이폰 날씨 앱을 무허가 예보로 지적하자 애플이 허가를 추진한다.",
+      "headlines": [
+        {
+          "title": "애플 출신 디자이너가 만든 오픈AI 첫 기기 한국서 만나나",
+          "press": "hankyung.com",
+          "publishedAt": "2026-12-25T01:37:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/015/0005369712?sid=105"
+        },
+        {
+          "title": "오픈AI, 첫 AI 기기 출시 임박…애플 출신 디자이너와 손잡고 하드웨어...",
+          "press": "economist.co.kr",
+          "publishedAt": "2026-12-25T08:59:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/243/0000107599?sid=101"
+        },
+        {
+          "title": "애플·삼성과 손잡았다...비에이치 주가 ‘불기둥’ [오늘, 이 종목]",
+          "press": "mk.co.kr",
+          "publishedAt": "2026-12-24T07:12:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/024/0000110574?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "애플 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애플 서비스센터",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애플 환불",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애플 보증 확인",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애플 주식",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애플 맥",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애플 탭",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "애플 홈",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "애플 예보업무 허가",
+          "reason": "허가 취득 시점에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "애플 오픈AI 경쟁",
+          "reason": "오픈AI 기기 출시의 영향이 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "뉴욕주",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "dead",
+      "isHot": false,
+      "why": "뉴욕주가 2027년 말까지 데이터센터 건설에 제동을 걸었다.",
+      "headlines": [
+        {
+          "title": "美 뉴욕주, 2027년 말까지 데이터센터 건설 제동… 돈 있어도 ‘민심’...",
+          "press": "chosun.com",
+          "publishedAt": "2026-12-25T05:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/023/0004017519?sid=105"
+        },
+        {
+          "title": "뉴욕주, 모든 상점서 호신용 스프레이 판매 허용",
+          "press": "koreadaily.com",
+          "publishedAt": "2026-12-25T04:28:00.000Z",
+          "link": "https://www.koreadaily.com/article/20261224202705326"
+        },
+        {
+          "title": "美 규제에 SK하이닉스 떠난 뉴욕…13일 만에 마이크론이 깃발 꽂았다[bi...",
+          "press": "sedaily.com",
+          "publishedAt": "2026-12-25T04:01:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/011/0004696566?sid=101"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "뉴욕주 스키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "뉴욕주 날씨",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "뉴욕주 도시",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "뉴욕주 면적",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "뉴욕주 세금",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "뉴욕주 수도",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "뉴욕주 시간",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "뉴욕주 시차",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [],
+      "rowCount": 0
+    },
+    {
+      "issue": "구글",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "구글이 사이버 방어 특화 AI '제미나이 헬륨 포 사이버'를 공개했다.",
+      "headlines": [
+        {
+          "title": "가계부·재고 관리 앱 직접 짠다…AI 비서가 만든 '50대 코딩족'",
+          "press": "newsis.com",
+          "publishedAt": "2026-12-25T00:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/003/0014406432?sid=105"
+        },
+        {
+          "title": "젠틀몬스터, 삼성·구글 스마트안경 인기에 예약 매장 7→13곳 확대",
+          "press": "biz.chosun.com",
+          "publishedAt": "2026-12-24T01:37:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/366/0001213831?sid=101"
+        },
+        {
+          "title": "[AI프리즘] 인터넷 누비는 'AI 학습용 봇'…검색 봇에 1%P차 추격",
+          "press": "yna.co.kr",
+          "publishedAt": "2026-12-24T21:00:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016520043?sid=105"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "구글 제미나이",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 번역기",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 영국",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 클래스룸",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 환불 신청",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 원",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "구글 챗",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "구글 스마트안경 출시일",
+          "reason": "예약 이후 수령 시점에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "구글 스마트안경 기능",
+          "reason": "실제 활용 범위가 궁금",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        },
+        {
+          "keyword": "구글 주가 전망",
+          "reason": "주가 회복세가 이어질지 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "코그니션",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "코그니션이 AI 코딩 '데빈'의 아이폰 앱을 내놓고 보안사 젤릭을 인수했다.",
+      "headlines": [
+        {
+          "title": "코딩 에이전트 데빈, 아이폰·아이패드로 왔지만…앱 내 결제는 웹보다...",
+          "press": "wikitree.co.kr",
+          "publishedAt": "2026-12-24T13:38:00.000Z",
+          "link": "https://www.wikitree.co.kr/articles/1186266"
+        },
+        {
+          "title": "스케일드 코그니션, 고객센터 발신 AI 식별 모델 'AgentID' 국내 출시",
+          "press": "aitimes.kr",
+          "publishedAt": "2026-12-22T08:44:00.000Z",
+          "link": "https://www.aitimes.kr/news/articleView.html?idxno=43362"
+        },
+        {
+          "title": "유니콘만으론 부족하다…‘기업가치 1조 달러’ 스타트업 찾아 나선 투...",
+          "press": "donga.com",
+          "publishedAt": "2026-12-22T08:06:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/020/0003771677?sid=104"
+        }
+      ],
+      "concentrated": [
+        {
+          "keyword": "코그니션 ai",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "코그니션 테라퓨틱스",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "코그니션 뜻",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "코그니션 국적",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "코그니션 주가",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "코그니션 설립일",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "코그니션 데빈",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "코그니션 채용",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        }
+      ],
+      "nextWave": [
+        {
+          "keyword": "코그니션 상장",
+          "reason": "기업공개 가능성에 관심",
+          "searchVolume": null,
+          "documentCount": null,
+          "onBoard": false
+        }
+      ],
+      "rowCount": 0
+    },
+    {
+      "issue": "트럼프",
+      "issueType": "fresh",
+      "lane": "tech",
+      "issueStatus": "stable",
+      "isHot": false,
+      "why": "트럼프가 대중 반도체 수출통제법에 거부권 대신 서명하겠다고 밝혔다.",
       "headlines": [
         {
           "title": "트럼프 \"대중국 반도체 수출통제법 서명할 것\"",
@@ -6244,235 +5711,60 @@
           "link": "https://n.news.naver.com/mnews/article/214/0001544407?sid=104"
         },
         {
-          "title": "트럼프 \"반도체 수출통제법 곧 서명\"...중국, 보복 예고",
-          "press": "ytn.co.kr",
-          "publishedAt": "2026-12-24T23:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/052/0002451751?sid=104"
-        },
-        {
-          "title": "트럼프 “칩 수출통제법에 거부권 아닌 서명할 것”",
-          "press": "news.kbs.co.kr",
-          "publishedAt": "2026-12-24T21:19:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/056/0012320197?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "트럼프",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "진도 선박 충돌",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "진도 해상에서 선박이 충돌해 이 대통령이 해양오염 확산 방지에 총력을 지시해서",
-      "headlines": [
-        {
-          "title": "한준호, 진도 해상 선박 충돌에 \"피해 최소화\" 긴급 지시",
+          "title": "트럼프 \"칩 수출통제법안에 거부권 행사 안 하고 서명할 것\"",
           "press": "yna.co.kr",
-          "publishedAt": "2026-12-24T22:53:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016520096?sid=102"
+          "publishedAt": "2026-12-24T18:06:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/001/0016520023?sid=104"
         },
         {
-          "title": "이 대통령, 진도 해상 선박 충돌에 \"해양오염 방지 총력\" 지시",
-          "press": "news.jtbc.co.kr",
-          "publishedAt": "2026-12-24T22:28:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/437/0000527325?sid=102"
-        },
-        {
-          "title": "李대통령, 진도 해상 선박 충돌에 \"해양오염 방지 총력\" 지시",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-24T23:29:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005460230?sid=100"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [
-        {
-          "keyword": "진도 선박충돌 수사",
-          "reason": "사고 책임과 과실 여부로 관심 이동",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "미스터 트롯4",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "rising",
-      "isHot": true,
-      "why": "미스터트롯4가 시청률 11.9%로 2주 연속 목요 예능 1위를 기록해서",
-      "headlines": [
-        {
-          "title": "미스터트롯4, 참가자 올스타?",
-          "press": "bntnews.co.kr",
-          "publishedAt": "2026-12-24T13:40:00.000Z",
-          "link": "https://www.bntnews.co.kr/article/view/bnt202612240343"
-        },
-        {
-          "title": "‘미스터트롯4’ 임찬, 무덤덤 3전4기",
-          "press": "sports.khan.co.kr",
-          "publishedAt": "2026-12-24T23:25:00.000Z",
-          "link": "https://m.entertain.naver.com/article/144/0001156721"
-        },
-        {
-          "title": "'미스터트롯4', 시청률 11.9%…2주 연속 목요 예능 1위[시청률 VS.]",
-          "press": "celuvmedia.com",
-          "publishedAt": "2026-12-25T00:10:00.000Z",
-          "link": "http://www.celuvmedia.com/article.php?aid=1798157053533204010"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "미스터트롯4 재방송",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "미스터트롯4 참가자명단",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "미스터트롯4 심사위원",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "미스터트롯4 ott",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "미스터트롯4 참가자",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "미스터트롯4 최종순위",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "미스터트롯4 본선 진출자",
-          "reason": "다음 라운드에 누가 오를지 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "미스터트롯4 탈락자",
-          "reason": "방송 직후 탈락 명단을 찾는 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "미스터트롯4 투표방법",
-          "reason": "응원 참가자에게 투표하려는 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "미스터트롯4 결승 날짜",
-          "reason": "최종 우승자가 가려질 시점이 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "미스터트롯4 방청 당첨",
-          "reason": "26일 신청 마감 후 당첨 확인 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "산타 랠리 기대감",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "unknown",
-      "isHot": true,
-      "why": "뉴욕증시가 산타랠리 기대감 속에 3대 지수 모두 상승 마감해서",
-      "headlines": [
-        {
-          "title": "뉴욕증시, 일제히 상승 마감…'산타랠리' 기대감(종합)",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-24T19:29:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016520031?sid=104"
-        },
-        {
-          "title": "뉴욕증시, ‘산타랠리’ 기대감 속 일제히 상승 마감",
-          "press": "news.kbs.co.kr",
-          "publishedAt": "2026-12-24T19:32:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/056/0012320189?sid=104"
-        },
-        {
-          "title": "뉴욕증시, '산타 랠리' 기대감 속 일제히 상승 마감",
+          "title": "트럼프 \"칩통제법 서명하겠지만…세부사항 대통령에 달려\"",
           "press": "news.sbs.co.kr",
-          "publishedAt": "2026-12-24T19:00:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/055/0001413024?sid=104"
+          "publishedAt": "2026-12-25T02:02:00.000Z",
+          "link": "https://n.news.naver.com/mnews/article/055/0001413092?sid=104"
         }
       ],
       "concentrated": [
         {
-          "keyword": "산타",
+          "keyword": "트럼프 임기",
           "searchVolume": null,
           "origin": "autocomplete"
         },
         {
-          "keyword": "산타랠리",
+          "keyword": "트럼프 탄핵",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "트럼프 나무위키",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "트럼프 이재명",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "트럼프 이란",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "트럼프 김정은",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "나홀로집에 트럼프",
+          "searchVolume": null,
+          "origin": "autocomplete"
+        },
+        {
+          "keyword": "도널드 트럼프",
           "searchVolume": null,
           "origin": "autocomplete"
         }
       ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "가비와 로브",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "댄서 가비가 3세 연하 싱어송라이터 로브와의 결혼과 임신 소식을 발표해서",
-      "headlines": [
-        {
-          "title": "[속보] 댄서 가비, 혼전임신→결혼 발표…남편은 3세 연하 가수 로브",
-          "press": "sports.khan.co.kr",
-          "publishedAt": "2026-12-24T08:56:00.000Z",
-          "link": "https://m.entertain.naver.com/article/144/0001156685"
-        },
-        {
-          "title": "가비, 96년생 연인 ♥로브와 임신 발표 후..남편과 子자랑 [스타이슈]",
-          "press": "starnewskorea.com",
-          "publishedAt": "2026-12-24T22:00:00.000Z",
-          "link": "https://m.entertain.naver.com/article/108/0003497766"
-        },
-        {
-          "title": "가비 “임신했습니다” 깜짝 발표…싱어송라이터 로브와 2년뒤 결혼",
-          "press": "seoul.co.kr",
-          "publishedAt": "2026-12-24T12:11:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/081/0003712183?sid=103"
-        }
-      ],
-      "concentrated": [],
       "nextWave": [],
       "rowCount": 0
     },
@@ -6526,599 +5818,8 @@
         }
       ],
       "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "조희대 탄핵 반대",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "rising",
-      "isHot": true,
-      "why": "이개호 의원이 모교 전남대의 조희대 탄핵 규탄 의결을 공개 비판해서",
-      "headlines": [
-        {
-          "title": "與이개호, 모교 향해 \"曺따위 지키기는 전남대 학생답지 못해\"",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-24T11:39:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016519956?sid=100"
-        },
-        {
-          "title": "與이개호 \"조희대 따위 지키려 나선 건 전남대 학생답지 못해\"",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-24T11:12:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009364670?sid=100"
-        },
-        {
-          "title": "모교 후배들 ‘조희대 탄핵 규탄’에…與이개호 “전남대 학생답지 못해...",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-24T12:53:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/009/0005782595?sid=100"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "김수현",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "declining",
-      "isHot": true,
-      "why": "김수현 측이 홈플러스에 광고 모델료 10억여 원을 청구하며 법정 공방을 벌여서",
-      "headlines": [
-        {
-          "title": "김수현 측 \"광고료 10억 못 받아\"…홈플러스와 법정 공방",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-24T05:41:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005369446?sid=102"
-        },
-        {
-          "title": "김수현, 홈플러스에 광고료 10억4500만원 청구… 모델료 놓고 법정 공방",
-          "press": "biz.chosun.com",
-          "publishedAt": "2026-12-24T06:09:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/366/0001213908?sid=102"
-        },
-        {
-          "title": "\"10억4500만원 달라\"…배우 김수현, 홈플러스 모델료 놓고 법정 공방",
-          "press": "imaeil.com",
-          "publishedAt": "2026-12-24T07:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/088/0001047787?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "김수현 김새론",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김수현 배우",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "aaa 김수현",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김수현 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김수현 김지원",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김수현 드라마",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김수현 무죄",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "김수현 시상식",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "김수현 홈플러스 판결",
-          "reason": "모델료를 받을 수 있을지 결과 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "홈플러스 김수현 반박",
-          "reason": "광고 효과를 둘러싼 홈플러스 주장",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "김수현 광고주 소송",
-          "reason": "다른 광고 관련 분쟁으로 관심 확장",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "김수현 차기작",
-          "reason": "법적 분쟁 속 활동 재개 여부 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "다우 존스 산업평균지수",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "미중 무역휴전 연장과 산타랠리 기대에 다우가 0.86% 올라 5만 선을 돌파해서",
-      "headlines": [
-        {
-          "title": "[뉴욕마감] 미중 무역휴전 연장에 일제히 상승…다우 0.86%↑",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-24T18:41:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009364754?sid=104"
-        },
-        {
-          "title": "‘산타 랠리’ 첫날 다우 0.86% 상승… 트럼프 수출 규제법 서명 예고에...",
-          "press": "chosun.com",
-          "publishedAt": "2026-12-24T22:56:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/023/0004017495?sid=101"
-        },
-        {
-          "title": "뉴욕증시, '산타랠리' 기대감에 상승…다우존스 0.9%↑",
-          "press": "womennews.co.kr",
-          "publishedAt": "2026-12-24T21:40:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/310/0000142964?sid=104"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "트럼프",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "트럼프가 칩 수출통제법안에 거부권을 행사하지 않고 서명하겠다고 밝혀서",
-      "headlines": [
-        {
-          "title": "트럼프 “칩 수출통제법에 거부권 아닌 서명할 것”",
-          "press": "news.kbs.co.kr",
-          "publishedAt": "2026-12-24T21:19:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/056/0012320197?sid=104"
-        },
-        {
-          "title": "트럼프 \"대중국 반도체 수출통제법 서명할 것\"",
-          "press": "imnews.imbc.com",
-          "publishedAt": "2026-12-24T22:19:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/214/0001544407?sid=104"
-        },
-        {
-          "title": "트럼프 \"반도체 수출통제법 곧 서명\"...중국, 보복 예고",
-          "press": "ytn.co.kr",
-          "publishedAt": "2026-12-24T23:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/052/0002451751?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "트럼프 임기",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "트럼프 탄핵",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "트럼프 나무위키",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "트럼프 이재명",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "트럼프 이란",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "트럼프 김정은",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "나홀로집에 트럼프",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "도널드 트럼프",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "트럼프 서명 시점",
-          "reason": "곧 서명한다고 해 정확한 시점이 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "트럼프 시진핑 회담",
-          "reason": "갈등을 풀 정상 간 대화 여부 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "트럼프 반도체 관세",
-          "reason": "수출통제 이후 추가 조치가 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "편집 가능",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "무신사가 강남·명동 편집숍을 접고 신발·뷰티 전문 매장 중심으로 재편해서",
-      "headlines": [
-        {
-          "title": "무신사, 강남·명동 편집숍 접는다…신발·뷰티로 중심 재편",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-24T05:04:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014405352?sid=101"
-        },
-        {
-          "title": "무신사, 강남·명동 편집숍 문 닫는다…카테고리 전문 매장 확대",
-          "press": "ajunews.com",
-          "publishedAt": "2026-12-24T05:12:00.000Z",
-          "link": "https://www.ajunews.com/view/20261224141000173"
-        },
-        {
-          "title": "강남·명동 편집숍 접는 무신사… 핵심 상권·전문 매장에 집중",
-          "press": "newsmap.co.kr",
-          "publishedAt": "2026-12-24T04:28:00.000Z",
-          "link": "https://www.newsmap.co.kr/news/articleView.html?idxno=7354"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "엔비디아",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "스페이스X가 내년 334조원치 AI 칩을 사는 엔비디아 최대 고객으로 알려져서",
-      "headlines": [
-        {
-          "title": "스페이스X, 엔비디아 최대 고객 등극…내년 매출 3분의 1차지 [마켓무버...",
-          "press": "sedaily.com",
-          "publishedAt": "2026-12-24T08:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/011/0004696411?sid=104"
-        },
-        {
-          "title": "엔비디아 던진 '빅쇼트' 버리…이틀 만에 갈아탄 '이 종목'",
-          "press": "edaily.co.kr",
-          "publishedAt": "2026-12-24T13:56:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/018/0006430824?sid=101"
-        },
-        {
-          "title": "엔비디아 최대 고객 된 ‘이 회사’…내년 AI 칩만 334조원어치 쓸어 담...",
-          "press": "mk.co.kr",
-          "publishedAt": "2026-12-24T00:37:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/009/0005782165?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "엔비디아 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 젠슨황",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 주식",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 실적발표",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 그래픽카드",
-          "searchVolume": 3800,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 전망",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "엔비디아 배당금",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "엔비디아 내년 매출",
-          "reason": "대형 고객이 실적에 줄 효과 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "엔비디아 고객 편중",
-          "reason": "매출 3분의 1 쏠림에 따른 위험 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "엔비디아 중국 수출",
-          "reason": "알리바바 칩 사용 확인 뒤 규제 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
-    },
-    {
-      "issue": "GPT-6.3 아스트라",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "dead",
-      "isHot": false,
-      "why": "아스트라 6.3의 비밀번호 추측 실험이 보도되고 오퍼스5.6이 앞선다는 비교가 나와서",
-      "headlines": [
-        {
-          "title": "[오그랲] 손만 보고 비밀번호 맞히는 AI? 아스트라 6.3 직접 실험해봄",
-          "press": "news.sbs.co.kr",
-          "publishedAt": "2026-12-24T08:35:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/055/0001412961?sid=101"
-        },
-        {
-          "title": "앤트로픽, 오퍼스5.6 공개…'페이블'·'아스트라' 앞서",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-22T05:58:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009359423?sid=105"
-        },
-        {
-          "title": "오픈AI, 차세대 AI '에이다' 공개…반도체 설계·GPU 최적화",
-          "press": "etnews.com",
-          "publishedAt": "2026-12-21T21:48:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/030/0003499376?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "GPT-6.3 아스트라 공개",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "오픈AI",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "declining",
-      "isHot": false,
-      "why": "올트먼이 '절박한 순간'이라며 AI의 똑똑함을 제한할 연방기구 신설을 촉구해서",
-      "headlines": [
-        {
-          "title": "올트먼 \"절박한 순간\"…AI '똑똑함' 제한할 연방기구 신설 촉구",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-24T08:24:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016519855?sid=101"
-        },
-        {
-          "title": "오픈서베이, 'AI 합성소비자'로 신제품 아이디어 평가·검증",
-          "press": "mt.co.kr",
-          "publishedAt": "2026-12-24T08:08:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/008/0005460114?sid=101"
-        },
-        {
-          "title": "\"25분 만에 기밀 탈취\"...중국산 오픈 웨이트 AI 악용 해킹 급증",
-          "press": "ytn.co.kr",
-          "publishedAt": "2026-12-24T02:12:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/052/0002451322?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "오픈ai 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 대표",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 종류",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 순위",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai 주식",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오픈ai ceo",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
-      "rowCount": 0
-    },
-    {
-      "issue": "앤트로픽",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "앤트로픽이 상장 후 최고가를 기록하며 스페이스X 시총을 턱밑까지 추격해서",
-      "headlines": [
-        {
-          "title": "앤트로픽 상장후 최고가…스페이스X 시총 턱밑 추격",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-24T20:19:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016520036?sid=101"
-        },
-        {
-          "title": "앤트로픽 상장 이후 최고가...스페이스X 시총 턱밑 추격",
-          "press": "ytn.co.kr",
-          "publishedAt": "2026-12-24T23:14:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/052/0002451748?sid=104"
-        },
-        {
-          "title": "수십만 AI가 대화하는 앤트로픽…인간은 무슨 말인지도 모른다",
-          "press": "hankyung.com",
-          "publishedAt": "2026-12-23T23:58:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/015/0005369298?sid=104"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "앤트로픽 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 클로드",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 ceo",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 관련주",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "앤트로픽 etf",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "앤트로픽 시총 순위",
-          "reason": "스페이스X를 넘어설지가 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "앤트로픽 목표주가",
-          "reason": "최고가 이후 추가 상승 여력이 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "앤트로픽 주가 변동성",
-          "reason": "나스닥100 편입 뒤 흔들림이 커진 배경",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "앤트로픽 실적발표일",
-          "reason": "주가를 뒷받침할 실적 확인 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "셀렉트스타",
@@ -7205,7 +5906,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "GLM-5.4",
@@ -7294,7 +5996,8 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0
+      "rowCount": 0,
+      "carried": true
     },
     {
       "issue": "인사하는 엘레나 리바키나",
@@ -7815,712 +6518,6 @@
           "onBoard": false
         }
       ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "강동윤",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "rising",
-      "isHot": true,
-      "why": "강동윤·오유진 9단이 4년 열애 끝에 내년 2월 결혼한다는 소식이 전해졌기 때문",
-      "headlines": [
-        {
-          "title": "강동윤·오유진 9단 백년가약…바둑 '세계 챔피언' 부부 탄생",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-23T04:15:00.000Z",
-          "link": "https://m.sports.naver.com/general/article/001/0016516557"
-        },
-        {
-          "title": "바둑계 '세계 챔피언 부부' 탄생…강동윤·오유진, 내년 2월 결혼",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-23T02:40:00.000Z",
-          "link": "https://m.sports.naver.com/general/article/421/0009361249"
-        },
-        {
-          "title": "세계대회 우승 경험 강동윤·오유진 9단 결혼…‘챔피언 부부’ 탄생",
-          "press": "hani.co.kr",
-          "publishedAt": "2026-12-23T07:40:00.000Z",
-          "link": "https://m.sports.naver.com/general/article/028/0002838248"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "강동윤 오유진",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "강동윤 바둑",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "오유진 강동윤",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "신진서 강동윤",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "강동윤 9단",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "강동윤 결혼",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "강동윤 교수",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "강동윤 목사",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "강동윤 결혼식 날짜",
-          "reason": "내년 2월 중 정확한 날짜 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "강동윤 오유진 나이차",
-          "reason": "부부의 나이 차이가 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "강동윤 오유진 열애",
-          "reason": "4년 열애의 시작과 과정 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "강동윤 오유진 상대전적",
-          "reason": "부부 기사의 맞대결 기록 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "강동윤 오유진 웨딩",
-          "reason": "결혼 사진과 예식 소식 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "롯데리아",
-      "issueType": "fresh",
-      "lane": "realtime",
-      "issueStatus": "stable",
-      "isHot": true,
-      "why": "롯데리아 매장 탈의실 7년 불법촬영과 점주 은폐 의혹에 여성단체가 규명을 촉구했다.",
-      "headlines": [
-        {
-          "title": "“믿었던 사람에 당했다” 7년간 찍힌 ‘롯데리아 몰카’…피해자의 눈...",
-          "press": "seoul.co.kr",
-          "publishedAt": "2026-12-23T02:25:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/081/0003711552?sid=102"
-        },
-        {
-          "title": "‘탈의실 불법촬영’ 롯데리아 사태…여성단체 “점주 은폐 경위 밝혀야...",
-          "press": "hani.co.kr",
-          "publishedAt": "2026-12-22T09:52:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/028/0002838092?sid=102"
-        },
-        {
-          "title": "'7년 불법 촬영 의혹' 롯데리아 매장…여성단체 \"점주 은폐는 책임 방기...",
-          "press": "view.asiae.co.kr",
-          "publishedAt": "2026-12-22T23:58:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/277/0005860008?sid=102"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "롯데리아 메뉴",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데리아 착한점심",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데리아 신메뉴",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데리아 행사",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데리아 무신사",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데리아 런치",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데리아 새우버거",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "롯데리아 버거",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "롯데리아 본사 입장",
-          "reason": "가맹본부의 사과와 대응이 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "롯데리아 점주 처벌",
-          "reason": "은폐 의혹의 법적 책임 여부 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "롯데리아 가맹계약 해지",
-          "reason": "해당 매장에 대한 본사 조치 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "롯데리아 피해자 보상",
-          "reason": "피해 직원 지원과 배상에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "모빌테크",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "모빌테크가 인도네시아 국가기본도 구축 국책사업을 수주했다.",
-      "headlines": [
-        {
-          "title": "모빌테크, 인도네시아 공간정보청 발주 사업 수주…\"글로벌 공공 시장 ...",
-          "press": "zdnet.co.kr",
-          "publishedAt": "2026-12-23T00:15:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/092/0002450667?sid=105"
-        },
-        {
-          "title": "[테크스냅] SK쉴더스, 협력사와 작업장 안전 강화 맞손",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-23T01:29:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016515964?sid=105"
-        },
-        {
-          "title": "모빌테크, 인도네시아 국가기본도 만든다",
-          "press": "sedaily.com",
-          "publishedAt": "2026-12-22T09:06:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/011/0004695603?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "모빌테크 상장",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "모빌테크 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "모빌테크 주가",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "모빌테크 연봉",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "모빌테크 대표",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "모빌테크 매출",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "모빌테크 인원수",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "모빌테크 영업이익",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "모빌테크 수주 금액",
-          "reason": "수주 규모와 매출 영향이 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "모빌테크 상장 일정",
-          "reason": "수주가 상장 추진에 줄 영향 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "모빌테크 관련주",
-          "reason": "수주 수혜 종목을 찾는 투자자 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "모빌테크 해외사업",
-          "reason": "다음 글로벌 공공사업 진출지 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "일레븐AI",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "unknown",
-      "isHot": false,
-      "why": "일레븐랩스가 회의 노트와 음성 입력을 통합한 데스크톱 앱 일레븐AI를 공개했다.",
-      "headlines": [
-        {
-          "title": "일레븐랩스, AI 회의 기록·음성 입력 통합 앱 공개",
-          "press": "sentv.co.kr",
-          "publishedAt": "2026-12-22T23:48:00.000Z",
-          "link": "https://www.sentv.co.kr/article/view/sentv202612230036"
-        },
-        {
-          "title": "일레븐랩스, 회의 노트·음성 입력 통합 앱 '일레븐AI' 공개",
-          "press": "hansbiz.co.kr",
-          "publishedAt": "2026-12-23T02:32:00.000Z",
-          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897652"
-        },
-        {
-          "title": "일레븐랩스, 회의 노트·음성 입력 통합 데스크탑 앱 '일레븐AI' 출시",
-          "press": "hellot.net",
-          "publishedAt": "2026-12-23T01:42:00.000Z",
-          "link": "https://www.hellot.net/news/article.html?no=117356"
-        }
-      ],
-      "concentrated": [],
-      "nextWave": [
-        {
-          "keyword": "일레븐AI 요금",
-          "reason": "무료 범위와 유료 조건이 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "일레븐AI 클로바노트 비교",
-          "reason": "기존 회의록 앱과의 차이에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "일레븐AI 모바일",
-          "reason": "데스크톱 외 모바일 지원 여부 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "일레븐AI 한국어 정확도",
-          "reason": "한국어 인식 성능을 확인하려는 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "일레븐AI 보안",
-          "reason": "회의 녹음 데이터 처리 방식이 걱정",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "일레븐랩스",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "일레븐랩스가 90개 언어를 지원하는 회의록·음성 입력 앱 일레븐AI를 출시했다.",
-      "headlines": [
-        {
-          "title": "일레븐랩스, AI 회의 기록·음성 입력 통합 앱 공개",
-          "press": "sentv.co.kr",
-          "publishedAt": "2026-12-22T23:48:00.000Z",
-          "link": "https://www.sentv.co.kr/article/view/sentv202612230036"
-        },
-        {
-          "title": "일레븐랩스, 회의 기록·음성 입력 통합한 데스크톱 앱 공개",
-          "press": "lawissue.co.kr",
-          "publishedAt": "2026-12-23T01:28:00.000Z",
-          "link": "https://www.lawissue.co.kr/view.php?ud=202612231026195173204ead0791_12"
-        },
-        {
-          "title": "일레븐랩스, 회의 노트·음성 입력 통합 앱 '일레븐AI' 공개",
-          "press": "hansbiz.co.kr",
-          "publishedAt": "2026-12-23T02:32:00.000Z",
-          "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897652"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "일레븐랩스 무료",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "일레븐랩스 수익",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "일레븐랩스 사용법",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "일레븐랩스 요금",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "일레븐랩스 ai",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "일레븐랩스 해지",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "일레븐랩스 목소리",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "일레븐랩스 환불",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "일레븐랩스 앱 다운로드",
-          "reason": "출시 소식 후 설치 방법을 찾는 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "일레븐랩스 회의록 요금",
-          "reason": "기존 요금제에 포함되는지 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "일레븐랩스 맥 윈도우",
-          "reason": "지원 운영체제를 확인하려는 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "일레븐랩스 상장",
-          "reason": "사업 확장에 따른 상장 여부 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "일레븐랩스 한국 지사",
-          "reason": "국내 사업 확대 여부에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "KT인베스트먼트",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "KT인베스트먼트가 역대 최대인 800억원 펀드를 결성해 AI 투자를 확대한다.",
-      "headlines": [
-        {
-          "title": "KT인베스트먼트, 800억원 펀드 결성…AI 밸류체인 투자 확대",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-23T02:49:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016516340?sid=105"
-        },
-        {
-          "title": "KT인베스트먼트, 800억 펀드 결성…AI 유니콘 발굴 나선다",
-          "press": "news1.kr",
-          "publishedAt": "2026-12-23T01:11:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/421/0009360815?sid=105"
-        },
-        {
-          "title": "KT인베스트먼트, 역대 최대 800억원 펀드 조성…AI 유망 기업에 투자",
-          "press": "newsis.com",
-          "publishedAt": "2026-12-23T00:17:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/003/0014401275?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "kt인베스트먼트 대표",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "kt인베스트먼트 연봉",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "kt인베스트먼트 채용",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "kt인베스트먼트 aum",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "kt인베스트먼트 김진수",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "kt인베스트먼트 블라인드",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "KT인베스트먼트 1호 투자",
-          "reason": "새 펀드의 첫 투자처가 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "KT인베스트먼트 투자유치",
-          "reason": "스타트업의 투자 신청 방법 수요",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "익시 드라이빙",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "LG유플러스가 차량용 AI 익시 드라이빙을 출시해 렉스턴 PHEV에 첫 탑재했다.",
-      "headlines": [
-        {
-          "title": "LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-23T00:56:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016515729?sid=105"
-        },
-        {
-          "title": "LGU+, 차량용 AI '익시 드라이빙' 출시…렉스턴에 첫 탑재",
-          "press": "zdnet.co.kr",
-          "publishedAt": "2026-12-23T00:30:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/092/0002450672?sid=105"
-        },
-        {
-          "title": "LG유플러스, 차량용 AI 에이전트 ‘익시 드라이빙’ 출시",
-          "press": "sports.khan.co.kr",
-          "publishedAt": "2026-12-23T01:28:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/144/0001156367?sid=103"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "익시드라이빙뜻",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "익시",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [
-        {
-          "keyword": "익시 드라이빙 적용차종",
-          "reason": "렉스턴 다음 탑재 차량이 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "익시 드라이빙 요금",
-          "reason": "무료 제공 기간과 이용료에 관심",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        },
-        {
-          "keyword": "익시 드라이빙 업데이트",
-          "reason": "기존 차량에도 적용될지 궁금",
-          "searchVolume": null,
-          "documentCount": null,
-          "onBoard": false
-        }
-      ],
-      "rowCount": 0,
-      "carried": true
-    },
-    {
-      "issue": "LGU+",
-      "issueType": "fresh",
-      "lane": "tech",
-      "issueStatus": "stable",
-      "isHot": false,
-      "why": "LGU+가 피클과 AI 협력에 나서고 차량용 AI 익시 드라이빙을 출시했다.",
-      "headlines": [
-        {
-          "title": "KT·LGU+, 피클과 나란히 맞손…인프라·통신 협력(종합)",
-          "press": "yna.co.kr",
-          "publishedAt": "2026-12-22T05:13:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/001/0016514267?sid=105"
-        },
-        {
-          "title": "KT·LGU+, 피클과 나란히 맞손…AI 사업 영역 확대",
-          "press": "news.tf.co.kr",
-          "publishedAt": "2026-12-22T05:35:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/629/0000564325?sid=105"
-        },
-        {
-          "title": "LGU+, 차량용 AI '익시 드라이빙' 출시…렉스턴에 첫 탑재",
-          "press": "zdnet.co.kr",
-          "publishedAt": "2026-12-23T00:30:00.000Z",
-          "link": "https://n.news.naver.com/mnews/article/092/0002450672?sid=105"
-        }
-      ],
-      "concentrated": [
-        {
-          "keyword": "lg u+ 고객센터",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg u+ 대리점",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg u+ 알뜰폰",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg u+ 인터넷",
-          "searchVolume": 3940,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg u+ 협박",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "LGU+ 요금제",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg u+ 로밍",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        },
-        {
-          "keyword": "lg u+ 허성원",
-          "searchVolume": null,
-          "origin": "autocomplete"
-        }
-      ],
-      "nextWave": [],
       "rowCount": 0,
       "carried": true
     }
