@@ -24,4 +24,41 @@ describe('optimizeContentForNaver — low-quality pattern narrowing', () => {
 
     expect(out).not.toMatch(/★{3,}/);
   });
+
+  // [2026-12-25] Measured on 128 real runs: the model wrote a stiff synonym once, the app added 27 more.
+  it('never swaps plain spoken words for stiff synonyms', () => {
+    const body = '이런 말은 좋은 뜻이에요. 많은 사람이 그런 줄 알았죠. 괜찮은 선택이에요.';
+    const runs = Array.from({ length: 60 }, () => String(optimizeContentForNaver(body, 'friendly', true, { skipDictInjection: true })));
+
+    expect(new Set(runs)).toEqual(new Set([body]));
+  });
+
+  it('does not cut words out of the middle of a sentence', () => {
+    const body = '선착순 마감이 아니라 기간 안에만 내면 돼요. 이번 색은 한정 수량이라 다시 안 나와요. 기적의 역전승이었죠.';
+
+    expect(optimizeContentForNaver(body, 'friendly', true, { skipDictInjection: true })).toBe(body);
+  });
+
+  it('keeps an excited quote as it was said but trims a wall of marks', () => {
+    expect(optimizeContentForNaver('"오일이 콸콸!!!"', 'friendly', true, { skipDictInjection: true })).toBe('"오일이 콸콸!!!"');
+    expect(optimizeContentForNaver('대박이에요!!!!!!', 'friendly', true, { skipDictInjection: true })).toBe('대박이에요!!!');
+  });
+
+  // Every one of the 7 hits in 134 real runs broke a good sentence; one of them erased a stated amount.
+  it.each([
+    '여러분은 어떻게 생각하시나요?',
+    '1년 더 남았다는 사실 알고 계셨나요?',
+    '핑크뮬리만 있는 곳이 아니라는 점도 참고하세요.',
+    '7억~8억 원 이상을 언급했습니다. 차용증에 관한 내용이었습니다.',
+    '지금까지 쌓은 순위를 지킬지는 단지가 어디냐에 달렸어요. 결과는 최고였습니다.',
+    '진짜 진짜 맛있었어요.',
+  ])('keeps a sentence whole: %s', (body) => {
+    expect(optimizeContentForNaver(body, 'friendly', true, { skipDictInjection: true })).toBe(body);
+  });
+
+  it('drops a sign-off as a whole sentence, never half of it', () => {
+    const body = '색은 네 가지예요.\n\n이 글이 도움이 되었으면 좋겠습니다. 끝까지 읽어 주셔서 감사합니다.';
+
+    expect(optimizeContentForNaver(body, 'friendly', true, { skipDictInjection: true })).toBe('색은 네 가지예요.');
+  });
 });

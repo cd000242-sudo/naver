@@ -39,6 +39,37 @@ export function paragraphGroupSizes(sentenceCount: number, maxSentences: number 
   return Array.from({ length: groups }, (_, i) => base + (i < extra ? 1 : 0));
 }
 
+/** A line longer than this is a paragraph of its own, not a spoken line. */
+const SPOKEN_LINE_CHARS = 60;
+const MIN_SPOKEN_LINES = 2;
+/** A full stop that ends a Korean sentence. Dots of an ellipsis, a number or an address do not count. */
+const KOREAN_FULL_STOP = /(?<=[가-힣]["”’)]?)\.(?!\.)/gu;
+
+/**
+ * [2026-12-25 사장님 "실제 사람이 쓴 것처럼"] A block written in short lines without periods ("허경환 씨 결혼 소식 보셨나요 /
+ * 혼전임신까지 같이 터졌더라고요") keeps its line breaks: the break is the only sentence mark it has. Prose blocks, whose
+ * sentences end with periods, are still joined into one flowing paragraph (2026-09-02 decision).
+ */
+export function isSpokenLineBlock(lines: readonly string[]): boolean {
+  const prose = lines.map((line) => line.trim()).filter(Boolean);
+  if (prose.length < MIN_SPOKEN_LINES) return false;
+  if (prose.some((line) => KEEP_WHOLE.test(line) || line.length > SPOKEN_LINE_CHARS)) return false;
+  // Full stops inside a quotation belong to the speaker, not to the writer's paragraph.
+  const own = prose.join('\n').replace(/“[^”]*”|"[^"]*"/gu, '“”');
+  return (own.match(KOREAN_FULL_STOP) || []).length * 2 <= prose.length;
+}
+
+/** Spoken lines that stay together on screen: two to four lines, then a blank line. */
+export function groupSpokenLines(lines: readonly string[]): string[] {
+  const maxLines = 4;
+  if (lines.length <= maxLines + 1) return [lines.join('\n')];
+  const sizes = paragraphGroupSizes(lines.length, maxLines);
+  return sizes.map((size, i) => {
+    const from = sizes.slice(0, i).reduce((sum, n) => sum + n, 0);
+    return lines.slice(from, from + size).join('\n');
+  });
+}
+
 function regroupLine(line: string, maxSentences: number): string {
   if (KEEP_WHOLE.test(line)) return line;
   const sentences = line.split(SENTENCE_BOUNDARY).filter((s) => s.length > 0);
@@ -72,6 +103,7 @@ export function enforceSentenceParagraphs(
     .split(/(\n{2,})/u)
     .map((segment) => {
       if (/^\n{2,}$/u.test(segment)) return segment;
+      if (isSpokenLineBlock(segment.split('\n'))) return segment;
       return segment
         .split('\n')
         // [2026-09-02 사장님 참고글] 빈 줄이 문단 경계다. 그 안의 홑 줄바꿈(모델이 문장마다 넣은 것)은 같은 문단이라

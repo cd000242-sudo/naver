@@ -11,54 +11,23 @@
  * - 애드포스트 수익률 극대화
  */
 
-// ✅ 중복 문구 패턴 (완전 제거)
-const DUPLICATE_PHRASES: RegExp[] = [
-  // 뻔한 마무리 문구
-  /도움이\s*되었으면\s*좋겠습니다?\.?/gi,
-  /도움이\s*되셨으면\s*좋겠습니다?\.?/gi,
-  /도움이\s*되길\s*바랍니다?\.?/gi,
-  /참고가\s*되셨으면\s*좋겠습니다?\.?/gi,
-  /참고하세요\.?/gi,
-  /이상으로\s*.+마치겠습니다?\.?/gi,
-  /이상\s*.+내용이었습니다?\.?/gi,
-  /긴\s*글\s*읽어\s*주셔서\s*감사합니다?\.?/gi,
-  /읽어\s*주셔서\s*감사합니다?\.?/gi,
-  /끝까지\s*읽어\s*주셔서\s*감사합니다?\.?/gi,
-  /지금까지\s*.+였습니다?\.?/gi,
-  /오늘\s*포스팅은\s*여기까지입니다?\.?/gi,
-  /다음에\s*또\s*만나요\.?/gi,
-  /다음\s*포스팅에서\s*만나요\.?/gi,
-  /그럼\s*다음에\s*또\s*봐요\.?/gi,
-
-  // AI 특유 문구
-  /지금\s*바로\s*확인해\s*보세요[!.]*/gi,
-  /함께\s*알아보겠습니다?\.?/gi,
-  /함께\s*살펴보겠습니다?\.?/gi,
-  /알아보도록\s*하겠습니다?\.?/gi,
-  /살펴보도록\s*하겠습니다?\.?/gi,
-  /시작하겠습니다?\.?/gi,
-  /시작해\s*볼까요\??/gi,
-  /한번\s*알아볼까요\??/gi,
-
-  // 반복되는 강조 표현
-  /정말\s*정말/gi,
-  /진짜\s*진짜/gi,
-  /매우\s*매우/gi,
-  /아주\s*아주/gi,
-  /너무\s*너무/gi,
-
-  // 쓸데없는 질문
-  /어떻게\s*생각하시나요\??/gi,
-  /어떠신가요\??/gi,
-  /궁금하시죠\??/gi,
-  /알고\s*계셨나요\??/gi,
-  /들어보셨나요\??/gi,
-
-  // 불필요한 소개
-  /오늘은\s*.+에\s*대해\s*알아보겠습니다?\.?/gi,
-  /오늘\s*주제는\s*.+입니다?\.?/gi,
-  /오늘의\s*주제는\s*.+입니다?\.?/gi,
+// ✅ 상투적인 인사 문장 — 문장 전체가 인사일 때만 그 문장을 뺀다
+// [2026-12-25] These used to be cut out wherever they matched. On 134 stored runs all 7 hits broke a good sentence:
+//   "…점도 참고하세요." lost its verb, "여러분은 어떻게 생각하시나요?" became "여러분은", and "이상 .+내용이었습니다"
+//   erased a stated amount. Questions to the reader and doubled words ("진짜 진짜") are ordinary speech, so they stay.
+const SIGN_OFF_SENTENCES: RegExp[] = [
+  /도움이\s*(?:되었으면|되셨으면)\s*좋겠습니다$/,
+  /도움이\s*되길\s*바랍니다$/,
+  /참고가\s*되셨으면\s*좋겠습니다$/,
+  /^이상으로\s*.+마치겠습니다$/,
+  /읽어\s*주셔서\s*감사합니다$/,
+  /^오늘\s*포스팅은\s*여기까지입니다$/,
+  /^(?:그럼\s*)?다음(?:에\s*또|\s*포스팅에서)\s*(?:만나요|봐요)$/,
+  /(?:알아보|살펴보)(?:겠습니다|도록\s*하겠습니다)$/,
+  /^(?:그럼\s*)?(?:지금\s*)?시작하겠습니다$/,
+  /^오늘(?:의)?\s*주제는\s*.+입니다$/,
 ];
+const MAX_SIGN_OFF_CHARS = 45;
 
 // ✅ 저품질 표현 (네이버 필터링 대상)
 const LOW_QUALITY_PATTERNS: RegExp[] = [
@@ -66,39 +35,15 @@ const LOW_QUALITY_PATTERNS: RegExp[] = [
   /([\u{1F300}-\u{1F9FF}][\s]*){3,}/gu,
 
   // 과도한 느낌표/물음표
-  /[!]{3,}/g,
-  /[?]{3,}/g,
+  // [2026-12-25] Three marks are ordinary speech and often sit inside a direct quote; only a wall of them is noise.
   /[!?]{4,}/g,
 
   // 과도한 강조
   /\*{3,}/g,
   /_{3,}/g,
 
-  // 링크 스팸 표현
-  /클릭하세요[!]*/gi,
-  /지금\s*바로\s*신청/gi,
-  /무료\s*신청/gi,
-  /선착순\s*마감/gi,
-  /한정\s*수량/gi,
-
-  // 과장 표현
-  /100%\s*보장/gi,
-  /완벽한\s*해결/gi,
-  /기적의/gi,
-  /놀라운\s*효과/gi,
-  /단\s*\d+일\s*만에/gi,
-];
-
-// ✅ 네이버 2024.12 로직 대응 - 전문성/독창성 키워드
-const EXPERTISE_ENHANCERS = [
-  { weak: '좋은', strong: '탁월한' },
-  { weak: '많은', strong: '다양한' },
-  { weak: '중요한', strong: '핵심적인' },
-  { weak: '필요한', strong: '필수적인' },
-  { weak: '괜찮은', strong: '우수한' },
-  { weak: '이런', strong: '이러한' },
-  { weak: '그런', strong: '그러한' },
-  { weak: '저런', strong: '저러한' },
+  // [2026-12-25] Phrase deletions ("선착순 마감", "한정 수량", "기적의" …) were removed. They cut the words out of
+  //   the middle of a sentence: "선착순 마감이 아니라 기간 안에만" came out as "이 아니라 기간 안에만".
 ];
 
 // ✅ 애드포스트 수익 극대화 - CTR 향상 표현
@@ -269,14 +214,7 @@ const LOW_QUALITY_2025: RegExp[] = [
   // 과도한 특수문자
   /[★☆●○◆◇■□]{3,}/g,
 
-  // 클릭 유도 스팸
-  /필독[!]*/gi,
-  /꼭\s*봐야\s*할/gi,
-  /충격\s*실화/gi,
-  /대박\s*사건/gi,
-
-  // 허위/과장 광고 (실제 수치·정보가 없는 정형 스팸 문구만)
-  /오늘만\s*특가/gi,
+  // [2026-12-25] Click-bait phrase deletions were removed for the same reason as above: they left broken sentences.
 ];
 
 // ✅ 로그 중복 방지 플래그
@@ -312,8 +250,8 @@ export function optimizeContentForNaver(
 
   let result = content;
 
-  // 1. 중복 문구 완전 제거
-  result = removeDuplicatePhrases(result, silent);
+  // 1. 상투적인 인사 문장 제거
+  result = removeSignOffSentences(result, silent);
 
   // 2. 저품질 표현 제거 (2025년 강화)
   result = removeLowQualityPatterns(result, silent);
@@ -322,8 +260,9 @@ export function optimizeContentForNaver(
   // 3. 연속 중복 문장 제거
   result = removeConsecutiveDuplicates(result);
 
-  // 4. 전문성 표현 강화
-  result = enhanceExpertise(result, silent);
+  // 4. [2026-12-25] The synonym swap ("좋은"→"탁월한", "많은"→"다양한", "이런"→"이러한", 30% at random) was removed.
+  //   Measured on 128 stored runs: the model wrote such a word once, the published text had 28.
+  //   It made the voice stiff and could change the meaning ("많은 사람" is not "다양한 사람").
 
   // 5. [2026-08-05] E-E-A-T 사전 주입을 파이프라인에서 분리했다.
   //   문단 경계가 복원되기 전에는 본문이 한 덩어리라 이 단계가 사실상 잠들어 있었다.
@@ -396,20 +335,24 @@ export function resetOptimizerLog(): void {
 }
 
 /**
- * 중복 문구 완전 제거
+ * 상투적인 인사 문장 제거 — 문장 단위로만 뺀다
  */
-function removeDuplicatePhrases(text: string, silent: boolean = false): string {
-  let result = text;
+function removeSignOffSentences(text: string, silent: boolean = false): string {
   let removedCount = 0;
+  const isSignOff = (sentence: string): boolean => {
+    const bare = sentence.trim().replace(/[.!~]+$/, '');
+    return bare.length > 0 && bare.length <= MAX_SIGN_OFF_CHARS && SIGN_OFF_SENTENCES.some((pattern) => pattern.test(bare));
+  };
 
-  for (const pattern of DUPLICATE_PHRASES) {
-    const before = result;
-    result = result.replace(pattern, '');
-    if (before !== result) removedCount++;
-  }
+  const result = text.split('\n').map((line) => {
+    const sentences = line.split(/(?<=[.!?])[ \t]+/);
+    const kept = sentences.filter((sentence) => !isSignOff(sentence));
+    removedCount += sentences.length - kept.length;
+    return kept.length === sentences.length ? line : kept.join(' ');
+  }).join('\n');
 
   if (!silent && removedCount > 0) {
-    console.log(`[ContentOptimizer] 중복 문구 ${removedCount}개 제거`);
+    console.log(`[ContentOptimizer] 인사 문장 ${removedCount}개 제거`);
   }
   return result;
 }
@@ -428,9 +371,9 @@ function removeLowQualityPatterns(text: string, silent: boolean = false): string
       if (/[\u{1F300}-\u{1F9FF}]/u.test(match)) {
         return match.charAt(0);
       }
-      // 느낌표/물음표는 2개까지
+      // 느낌표/물음표는 3개까지
       if (/^[!?]+$/.test(match)) {
-        return match.slice(0, 2);
+        return match.slice(0, 3);
       }
       return '';
     });
@@ -488,31 +431,6 @@ function removeConsecutiveDuplicates(text: string): string {
   }
 
   return processed.join('');
-}
-
-/**
- * 전문성 표현 강화
- */
-function enhanceExpertise(text: string, silent: boolean = false): string {
-  let result = text;
-  let enhancedCount = 0;
-
-  for (const { weak, strong } of EXPERTISE_ENHANCERS) {
-    // 문맥상 자연스러운 경우에만 변환 (30% 확률)
-    const regex = new RegExp(`(^|\\s)${weak}(\\s)`, 'g');
-    result = result.replace(regex, (match, prefix, suffix) => {
-      if (Math.random() < 0.3) {
-        enhancedCount++;
-        return prefix + strong + suffix;
-      }
-      return match;
-    });
-  }
-
-  if (!silent && enhancedCount > 0) {
-    console.log(`[ContentOptimizer] 전문성 표현 ${enhancedCount}개 강화`);
-  }
-  return result;
 }
 
 /**

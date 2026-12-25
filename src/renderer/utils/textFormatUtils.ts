@@ -4,6 +4,8 @@
  * 본문 텍스트 정규화 및 미리보기용 포맷팅 함수들
  */
 
+import { isSpokenLineBlock } from '../../content/sentenceParagraphs.js';
+
 /**
  * 본문을 문단으로 포맷팅 (미리보기용)
  */
@@ -100,6 +102,8 @@ export function normalizeReadableBodyText(raw: string): string {
     const normalizeBlock = (block: string): string => {
         const lines = block.split(/\n+/).map(l => l.trim()).filter(Boolean);
         if (lines.length <= 1) return block.trim();
+        // [2026-12-25] Short spoken lines are one block on purpose — a blank line after each of them broke the rhythm.
+        if (isSpokenLineBlock(lines) && !lines.some(isHeadingLine)) return lines.join('\n');
 
         const out: string[] = [];
         let buf = '';
@@ -174,5 +178,5 @@ export function formatParagraph(para: string): string {
     }
 
     // 일반 문단
-    return `<p style="margin-bottom: 1.2rem; line-height: 1.8; text-indent: 0.5rem;">${para}</p>`;
+    return `<p style="margin-bottom: 1.2rem; line-height: 1.8; text-indent: 0.5rem;">${para.replace(/\n/g, '<br>')}</p>`;
 }

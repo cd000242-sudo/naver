@@ -196,14 +196,16 @@ export function renderModernParagraph(
   tools: ModernParagraphTools,
 ): ModernParagraphResult {
   // Step chains keep their <br> breaks and inline markdown keeps its bold — both stay plain.
-  if (mode === 'plain' || text.includes('\n') || /\*\*|`/.test(text)) return modernRenderPlain(text, format, tools);
-  const sentences = tools.splitSentences(text);
+  const byLine = text.includes('\n') && !/→|➡|⇒|->|=>/.test(text); // spoken lines: each line is one sentence
+  if (mode === 'plain' || (text.includes('\n') && !byLine) || /\*\*|`/.test(text)) return modernRenderPlain(text, format, tools);
+  const joiner = byLine ? '<br>' : ' ';
+  const sentences = byLine ? text.split('\n') : tools.splitSentences(text);
   if (sentences.length === 0) return modernRenderPlain(text, format, tools);
 
   if (mode === 'closing') {
     const { lead, questions } = splitTrailingQuestions(sentences);
     if (questions.length === 0) return modernRenderPlain(text, format, tools);
-    const leadHtml = lead.length > 0 ? `${lead.map((s) => tools.formatPlain(s)).join(' ')} ` : '';
+    const leadHtml = lead.length > 0 ? `${lead.map((s) => tools.formatPlain(s)).join(joiner)}${joiner}` : '';
     return { html: `${leadHtml}${modernAccentSpan(format.accentColor, tools.escape(questions.join(' ')))}`, emphasized: false, keywordBolds: 0 };
   }
 
@@ -215,6 +217,6 @@ export function renderModernParagraph(
     modernAccentSpan(format.accentColor, tools.escape(split.phrase)),
     split.after ? tools.formatPlain(split.after) : '',
   ].join('');
-  const html = sentences.map((s, i) => (i === best ? emphasized : tools.formatPlain(s))).join(' ');
+  const html = sentences.map((s, i) => (i === best ? emphasized : tools.formatPlain(s))).join(joiner);
   return { html, emphasized: true, keywordBolds: 0 };
 }

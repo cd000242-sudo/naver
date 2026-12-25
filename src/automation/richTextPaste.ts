@@ -1,7 +1,7 @@
 import type { Frame, KeyInput, Page } from 'puppeteer';
 import { balanceMobileLineBreaks } from '../content/mobileLineBalance.js';
 import { normalizeBarePipeTables } from './barePipeTable.js';
-import { paragraphGroupSizes } from '../content/sentenceParagraphs.js';
+import { groupSpokenLines, isSpokenLineBlock, paragraphGroupSizes } from '../content/sentenceParagraphs.js';
 import {
   PASTE_FALLBACK_ARRIVAL_MAX_WAIT_MS,
   detectLateArrival,
@@ -1481,7 +1481,8 @@ function applyTermHighlights(escapedText: string, terms: string[], theme: SoftHi
  * 문단 안에서 가장 중요한 한 문장만 칠한다. 문장이 하나면 그대로.
  */
 function formatInlineHighlightBestSentence(text: string, terms: string[], theme: SoftHighlightTheme): string {
-  const sentences = splitSentencesForMobile(text).map((s) => s.trim()).filter(Boolean);
+  const byLine = text.includes('\n') && !STEP_ARROW_RE.test(text);
+  const sentences = (byLine ? text.split('\n') : splitSentencesForMobile(text)).map((s) => s.trim()).filter(Boolean);
   if (sentences.length <= 1) return formatInline(text, terms, true, theme);
   let bestIndex = 0;
   let bestScore = -Infinity;
@@ -1489,7 +1490,7 @@ function formatInlineHighlightBestSentence(text: string, terms: string[], theme:
     const score = scoreImportantSentence(sentence);
     if (score > bestScore) { bestScore = score; bestIndex = index; }
   });
-  return sentences.map((sentence, index) => formatInline(sentence, terms, index === bestIndex, theme)).join(' ');
+  return sentences.map((sentence, index) => formatInline(sentence, terms, index === bestIndex, theme)).join(byLine ? '<br>' : ' ');
 }
 
 function formatInline(text: string, _terms: string[], highlightWhole: boolean, theme: SoftHighlightTheme): string {
@@ -1898,6 +1899,27 @@ export function buildMobileRichHtml(text: string, options: MobileRichHtmlOptions
     if (isReadableListBlock(lines)) {
       const list = readableListBlockToHtml(lines, terms, highlightTheme, bodyTextColor);
       nodes.push({ type: 'list', html: list.html, plain: list.plain, count: lines.length });
+      continue;
+    }
+
+    // [2026-12-25] Lines a person broke on purpose (short, no periods) stay one paragraph with <br> breaks.
+    //   One <p> per line put a blank line after every line on the published page.
+    const isMarkedLine = (line: string): boolean => /^#{1,4}\s/.test(line) || STEP_ARROW_RE.test(line)
+      || isReadableStandaloneAnswerLabel(line) || Boolean(parseReadableQuestionLine(line)) || Boolean(parseReadableAnswerLine(line));
+    if (flowParagraphs && pendingAnswerNumber === null && isSpokenLineBlock(lines)
+      && mergeLabelValueRuns(lines).length === lines.length && !lines.some(isMarkedLine)) {
+      for (const text of groupSpokenLines(lines)) {
+        const spokenLines = text.split('\n');
+        nodes.push({
+          type: 'paragraph',
+          text,
+          plain: stripInlineMarkdown(text),
+          score: Math.max(...spokenLines.map(scoreImportantSentence)),
+          priority: Math.max(...spokenLines.map(highlightPriority)),
+          sectionIndex: currentSectionIndex,
+          endsSourceLine: true,
+        });
+      }
       continue;
     }
 

@@ -1,3 +1,4 @@
+import { isSpokenLineBlock } from '../../content/sentenceParagraphs.js';
 import { listHeadingLines } from './headingMarkup.js';
 
 export interface SemiAutoExtractedHeading {
@@ -152,12 +153,25 @@ export function isSemiAutoHeadingCandidate(lines: readonly string[], index: numb
     && (title.length <= 34 || hasHeadingKeyword);
 }
 
+/**
+ * [2026-12-25] An article written in short spoken lines ("허경환 씨 결혼 소식 보셨나요 / 혼전임신까지 같이 터졌더라고요") has no
+ * periods, so the first line of every block looked like a heading (measured: 19 headings instead of 4). In such an
+ * article a heading is a line that stands alone between two blank lines.
+ */
+function isSpokenDocument(lines: readonly string[]): boolean {
+  const blocks = lines.join('\n').split(/\n\s*\n/).map((block) => block.split('\n').filter((line) => line.trim())).filter((block) => block.length > 0);
+  const spoken = blocks.filter((block) => isSpokenLineBlock(block)).length;
+  return spoken >= 3 && spoken * 2 >= blocks.length;
+}
+
 function findSemiAutoHeadingMatches(lines: readonly string[]): SemiAutoHeadingMatch[] {
   const matches: SemiAutoHeadingMatch[] = [];
   const seen = new Set<string>();
+  const mustStandAlone = isSpokenDocument(lines);
 
   lines.forEach((line, index) => {
     if (!isSemiAutoHeadingCandidate(lines, index)) return;
+    if (mustStandAlone && String(lines[index + 1] || '').trim()) return;
     const title = normalizeSemiAutoHeadingTitle(line);
     const key = title.toLowerCase();
     if (!title || seen.has(key)) return;

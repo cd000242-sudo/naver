@@ -20,6 +20,12 @@ function restoreDecimalPoints(value: string): string {
   return value.split(DECIMAL_POINT_PLACEHOLDER).join('.');
 }
 
+/** A line this short is a heading line or a spoken aside ("ㅋㅋㅋㅋ", "이게 진짜예요?"), never a repeated paragraph. */
+const SHORT_LINE_CHARS = 20;
+/** Below this, two sentences share words by chance, so they are not compared as duplicates. */
+const MIN_COMPARABLE_SENTENCE_CHARS = 12;
+const HAS_LETTERS = /[\p{L}\p{N}]/u;
+
 export function removeDuplicateHeadings(bodyPlain: string, headings: HeadingLike[]): string {
   if (!bodyPlain || !headings || headings.length === 0) return bodyPlain;
 
@@ -53,6 +59,9 @@ export function removeDuplicateHeadings(bodyPlain: string, headings: HeadingLike
     }
   });
 
+  // [2026-12-25 live] Every paragraph of 20 characters or less used to be dropped here. That removed the heading lines
+  //   themselves, so the review step read two sections as one and the last section was published twice.
+  const headingLines = new Set(headings.map((h) => (typeof h?.title === 'string' ? h.title.trim() : '')).filter(Boolean));
   const paragraphs = cleaned.split(/\n\n+/);
   const seenParagraphs = new Set<string>();
   const uniqueParagraphs: string[] = [];
@@ -124,6 +133,11 @@ export function removeDuplicateHeadings(bodyPlain: string, headings: HeadingLike
   let closingParagraphFound = false;
 
   for (const paragraph of paragraphs) {
+    if (!HAS_LETTERS.test(paragraph)) continue;
+    if (headingLines.has(paragraph.trim())) {
+      uniqueParagraphs.push(paragraph);
+      continue;
+    }
     const normalized = paragraph.trim().toLowerCase().replace(/\s+/g, ' ');
     // [2026-08-05] 비교용은 불릿 마커·문장부호까지 제거한다(문장 dedupe와 동일 규칙).
     //   실측: 같은 내용이 불릿판("- …")과 평문판("….")으로 2벌 발행 — 토큰 끝 문장부호
@@ -140,6 +154,11 @@ export function removeDuplicateHeadings(bodyPlain: string, headings: HeadingLike
         continue;
       }
       closingParagraphFound = true;
+    }
+
+    if (normalized.length <= SHORT_LINE_CHARS) {
+      uniqueParagraphs.push(paragraph);
+      continue;
     }
 
     let isDuplicate = false;
@@ -162,7 +181,7 @@ export function removeDuplicateHeadings(bodyPlain: string, headings: HeadingLike
       }
     }
 
-    if (!isDuplicate && normalized.length > 20) {
+    if (!isDuplicate) {
       seenParagraphs.add(comparable);
       uniqueParagraphs.push(paragraph);
     }
@@ -205,15 +224,18 @@ export function removeDuplicateHeadings(bodyPlain: string, headings: HeadingLike
      * 소수점을 자리표로 감춰 두고 쪼갠 뒤 되돌린다. richTextPaste 의 순서 점(1. 2. 3.)
      * 보호와 같은 방식이다.
      */
-    const guarded = protectDecimalPoints(paragraph);
-    const sentences = guarded
-      .split(/[.!?。！？]\s*/)
-      .map(restoreDecimalPoints)
-      .filter((sentence) => sentence.trim().length > 5);
-    totalSentenceCount += sentences.length;
-    const uniqueSentences: string[] = [];
+    if (headingLines.has(paragraph.trim())) {
+      rebuiltParagraphs.push(paragraph);
+      continue;
+    }
+    // Each piece keeps its own punctuation and line break, so removing one sentence leaves the others untouched.
+    const pieces = (protectDecimalPoints(paragraph).match(/[^.!?。！？]*[.!?。！？]+\s*|[^.!?。！？]+$/g) || [])
+      .map(restoreDecimalPoints);
+    totalSentenceCount += pieces.length;
+    const keptPieces: string[] = [];
 
-    for (const sentence of sentences) {
+    for (const piece of pieces) {
+      const sentence = piece.replace(/[.!?。！？]+\s*$/, '');
       const normalized = sentence.trim().toLowerCase().replace(/\s+/g, ' ').replace(/[^\w\s가-힣]/g, '');
       const hasClosingPattern = closingPatterns.some((pattern) => {
         pattern.lastIndex = 0;
@@ -226,6 +248,11 @@ export function removeDuplicateHeadings(bodyPlain: string, headings: HeadingLike
         seenSentences.add(`closing_${patternKey} `);
       }
 
+      if (normalized.trim().length < MIN_COMPARABLE_SENTENCE_CHARS) {
+        keptPieces.push(piece);
+        continue;
+      }
+
       let isDuplicate = false;
       for (const seen of seenSentences) {
         if (seen.startsWith('closing_')) continue;
@@ -236,22 +263,20 @@ export function removeDuplicateHeadings(bodyPlain: string, headings: HeadingLike
         }
       }
 
-      if (!isDuplicate && normalized.length > 5) {
+      if (!isDuplicate) {
         seenSentences.add(normalized);
-        uniqueSentences.push(sentence);
+        keptPieces.push(piece);
       }
     }
 
-    if (uniqueSentences.length === sentences.length) {
+    if (keptPieces.length === pieces.length) {
       // 중복이 없는 문단은 원문 그대로 보존한다(불릿·물음표 등 서식 유지).
       rebuiltParagraphs.push(paragraph);
       continue;
     }
 
-    removedSentenceCount += sentences.length - uniqueSentences.length;
-    if (uniqueSentences.length > 0) {
-      rebuiltParagraphs.push(`${uniqueSentences.map((sentence) => sentence.trim()).join('. ')}.`);
-    }
+    removedSentenceCount += pieces.length - keptPieces.length;
+    if (keptPieces.length > 0) rebuiltParagraphs.push(keptPieces.join('').trim());
   }
 
   if (removedSentenceCount > 0) {

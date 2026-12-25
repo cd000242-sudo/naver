@@ -48,9 +48,26 @@ function inferIntroduction(bodyPlain: string, firstTitle: string, articleTitle: 
   return intro.length > MIN_INFERRED_INTRO_CHARS ? intro : '';
 }
 
+/** First line of a section text: enough to find where that section starts inside a merged slice. */
+function openingLine(text: string): string {
+  return text.split('\n').map((l) => l.trim()).find((l) => l.length > 0) || '';
+}
+
+/**
+ * [2026-12-25 live] When the next heading line is missing from bodyPlain, the slice of the current section also holds
+ * the next section, and an edit then wrote both into one heading. Cut the slice where the missing section starts;
+ * when that point cannot be found, return '' so the caller reads heading.content instead.
+ */
+function cutBeforeMissingSection(text: string, nextContent: string): string {
+  const opening = openingLine(nextContent);
+  const at = opening ? text.indexOf(opening) : -1;
+  return at > 0 ? text.slice(0, at).trim() : '';
+}
+
 function sliceSectionsFromBody(
   bodyPlain: string,
   titles: readonly string[],
+  contents: readonly string[],
   conclusion: string,
 ): string[] {
   const out: string[] = [];
@@ -68,6 +85,7 @@ function sliceSectionsFromBody(
       if (positions[j] > start) { end = positions[j]; break; }
     }
     let text = bodyPlain.slice(start + titles[i].length, end).trim();
+    if (i + 1 < titles.length && positions[i + 1] < 0) text = cutBeforeMissingSection(text, contents[i + 1]);
     if (i === titles.length - 1 && conclusion && text.endsWith(conclusion)) {
       text = text.slice(0, text.length - conclusion.length).trim();
     }
@@ -86,13 +104,14 @@ export function buildArticleModel(content: StructuredContent): ArticleModel {
   const articleTitle = clean(content.selectedTitle);
   const explicitIntro = clean(content.introduction);
   const intro = explicitIntro || (markers ? inferIntroduction(bodyPlain, titles[0] || '', articleTitle) : '');
-  const sliced = markers ? sliceSectionsFromBody(bodyPlain, titles, conclusion) : [];
+  const contents = headings.map((h, i) => stripLeadingTitle(clean(h?.content), titles[i]));
+  const sliced = markers ? sliceSectionsFromBody(bodyPlain, titles, contents, conclusion) : [];
 
   const sections: ArticleSection[] = [];
   if (intro) sections.push({ id: 'intro', kind: 'intro', title: '도입부', text: intro });
   headings.forEach((h, i) => {
     const fromBody = markers ? sliced[i] : '';
-    const text = fromBody || stripLeadingTitle(clean(h?.content), titles[i]);
+    const text = fromBody || contents[i];
     sections.push({
       id: `s${i + 1}`,
       kind: 'section',

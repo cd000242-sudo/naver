@@ -77,5 +77,13 @@
 //   (불명확 증거는 진입 시 확인된 세션으로 계속). 블로그 주소를 붙여 넣은 계정 ID는 순수 ID로
 //   환원한다. 저널·가드의 상태 파일 교체는 EPERM/EBUSY/EACCES 에서 최대 5회(≤650ms) 재시도하고
 //   그래도 실패하면 종전처럼 멈춘다.
+// [2026-12-25] 후처리가 글을 망가뜨리던 것을 고쳐 재계산했다.
+//   바뀐 해시 대상: src/contentDuplicateCleanup.ts, src/contentOptimizer.ts,
+//   src/content/sentenceParagraphs.ts, src/quality/critique/sectionModel.ts,
+//   src/automation/richTextPaste.ts, src/automation/modernInlineFormat.ts,
+//   src/renderer/utils/semiAutoHeadingExtractor.ts, src/renderer/utils/textFormatUtils.ts,
+//   그리고 AI 자동 수집 보강(a775e766b)에서 바뀐 수집 모듈
+//   내용: 20자 이하 줄 삭제 중단, 짧은 말투 줄의 줄바꿈 보존, 무작위 유의어 치환 제거,
+//   문장 중간 삭제 규칙 제거. 품질 게이트를 새로 켜는 변경은 아니다.
 export const CONTENT_QUALITY_V3_CANDIDATE_RUNTIME_SHA256 =
-  'a18fb74b26ad341334cd0dd8579b7765b333581a1020fb249abd21694ff6a776' as const;
+  '507f90e99297636c0192f7a6e412fea411e8775038552204b356295a0038f56c' as const;
