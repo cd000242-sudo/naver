@@ -51,3 +51,22 @@ describe('검색어 변형구가 이미 제목에 있으면 접두를 생략한�
     expect(moved.split('전기세 절약').length - 1).toBe(1);
   });
 });
+
+describe('[2026-12-25] a homefeed title that already names the subject gets no prefix', () => {
+  const home = { homefeed: true, maxWidth: 40 } as const;
+
+  it('ignores spacing and letter case', () => {
+    const lit = '수능 국어 56문제를 65분 안에 풀겠다던 리트 만점자';
+    expect(applyKeywordPrefixToTitle(lit, '리트만점자 심정지상태로 발견', home)).toBe(lit);
+    const ev7 = '보조금 받으면 4,300만원이라던 EV7, 아직 값을 모른다';
+    expect(applyKeywordPrefixToTitle(ev7, 'ev7 가격', home)).toBe(ev7);
+  });
+
+  it('still repairs a title that lost its subject', () => {
+    expect(applyKeywordPrefixToTitle('총각 유행어로 답한 날', '허경환 결혼 발표', home)).toContain('허경환');
+  });
+
+  it('does not take a generic opening word for the subject', () => {
+    expect(applyKeywordPrefixToTitle('신형 모델의 깜빡이가 내려간 이유', '신형 투싼 방향지시등', home)).toContain('투싼');
+  });
+});

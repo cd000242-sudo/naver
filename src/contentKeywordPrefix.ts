@@ -4,7 +4,7 @@
  * 키워드/제품명 prefix 보장 + review 제목 정제. 모두 pure (console.log only).
  */
 
-import { coversAirportLook } from './content/keywordTitlePrefixPolicy.js';
+import { coversAirportLook, namesKeywordSubject } from './content/keywordTitlePrefixPolicy.js';
 import type { StructuredContent } from './contentGenerator';
 import { collapseDuplicateLeadingYearTitle } from './contentTitleYearGuard';
 import { normalizeTitleWhitespace } from './contentTextHelpers';
@@ -101,6 +101,7 @@ export function applyKeywordPrefixToTitle(title: string, keyword: string, option
       const size = (value: string) => useWidth ? measureTitleWidth(value) : value.length;
       return size(headline) <= maxTitleLength ? headline : cleanTitle;
     }
+    if (namesKeywordSubject(cleanKeyword, cleanTitle)) return cleanTitle;
   }
 
   // [Phase 1] 앞3자 강제 모드: 이미 선두면 무변경, 아니면 조기탈출 건너뛰고 재배치로 직행.
@@ -132,7 +133,7 @@ export function applyKeywordPrefixToTitle(title: string, keyword: string, option
       .replace(/\s+/g, ' ')
       // ✅ [2026-02-24] 숫자 사이 쉼표 보호 (1,000원 등)
       .replace(/(?<!\d)\s*,\s*/g, ', ')
-      .replace(/,\s+(?=\d{3})/g, ',')
+      .replace(/(?<=(?<!\d)\d{1,3}),\s+(?=\d{3}(?!\d))/g, ',')
       .replace(/\s*:\s*/g, ': ')
       .replace(/\s*\|\s*/g, ' | ')
       .trim();

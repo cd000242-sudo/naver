@@ -207,7 +207,7 @@ export function normalizeTitleWhitespace(text: string): string {
     .replace(/\s+/g, ' ')
     // 숫자 사이 쉼표 보호 (1,000원 등 천 단위 구분자 유지)
     .replace(/(?<!\d)\s*,\s*/g, ', ')
-    .replace(/,\s+(?=\d{3})/g, ',')  // 이미 깨진 "1, 000" 복구
+    .replace(/(?<=(?<!\d)\d{1,3}),\s+(?=\d{3}(?!\d))/g, ',')  // 이미 깨진 "1, 000" 복구
     .replace(/\s*:\s*/g, ': ')
     .replace(/\s*\|\s*/g, ' | ')
     .replace(/\s{2,}/g, ' ')

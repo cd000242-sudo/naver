@@ -120,3 +120,17 @@ export function decideKeywordPrefix(keyword: string, title: string): KeywordPref
     totalTokens: tokens.length,
   };
 }
+
+// Words that open many searches without naming anything: "신형 투싼 방향지시등" is about 투싼.
+const GENERIC_OPENING = /^(?:\d.*|신형|구형|최신|최근|오늘|이번|올해|국내|한국|추석|설날|명절)$/u;
+
+/**
+ * True when the title already names what the search is about, whatever its spacing or case ("리트만점자" / "리트 만점자",
+ * "ev7" / "EV7"). The homefeed prefix only repairs a title that lost its subject; glued onto one that has it, it published
+ * "ev7 가격 보조금 받으면 4,300만원이라던 EV7 …" and "리트만점자 심정지상태로 발견 수능 국어 … 리트 만점자".
+ */
+export function namesKeywordSubject(keyword: string, title: string): boolean {
+  const squash = (text: string): string => text.toLowerCase().replace(/\s+/g, '');
+  const subject = keyword.split(/\s+/).find((token) => token.length >= 2 && !GENERIC_OPENING.test(token));
+  return Boolean(subject) && squash(title).includes(squash(subject as string));
+}

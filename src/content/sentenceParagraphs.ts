@@ -39,8 +39,10 @@ export function paragraphGroupSizes(sentenceCount: number, maxSentences: number 
   return Array.from({ length: groups }, (_, i) => base + (i < extra ? 1 : 0));
 }
 
-/** A line longer than this is a paragraph of its own, not a spoken line. */
+/** Longer lines count as spoken only when they end like a sentence: hard-wrapped prose breaks in the middle of one. */
 const SPOKEN_LINE_CHARS = 60;
+/** How a line without a period still ends a sentence: "~했어요", "~셈이죠 ㅎㄷㄷ", a closing quotation mark. */
+const SPOKEN_END = /(?:[요다죠까네고데][.~!?…]*\s*[ㄱ-ㅎㅏ-ㅣ]*|[”"’'])[.~!?…]*$/u;
 const MIN_SPOKEN_LINES = 2;
 /** A full stop that ends a Korean sentence. Dots of an ellipsis, a number or an address do not count. */
 const KOREAN_FULL_STOP = /(?<=[가-힣]["”’)]?)\.(?!\.)/gu;
@@ -53,7 +55,10 @@ const KOREAN_FULL_STOP = /(?<=[가-힣]["”’)]?)\.(?!\.)/gu;
 export function isSpokenLineBlock(lines: readonly string[]): boolean {
   const prose = lines.map((line) => line.trim()).filter(Boolean);
   if (prose.length < MIN_SPOKEN_LINES) return false;
-  if (prose.some((line) => KEEP_WHOLE.test(line) || line.length > SPOKEN_LINE_CHARS)) return false;
+  if (prose.some((line) => KEEP_WHOLE.test(line))) return false;
+  // [2026-12-25 live] One long quotation in the block used to glue every line together: "정리된 건 아니에요 정책 신뢰성을 …".
+  const isLong = prose.some((line) => line.length > SPOKEN_LINE_CHARS);
+  if (isLong && prose.filter((line) => SPOKEN_END.test(line)).length * 2 <= prose.length) return false;
   // Full stops inside a quotation belong to the speaker, not to the writer's paragraph.
   const own = prose.join('\n').replace(/“[^”]*”|"[^"]*"/gu, '“”');
   return (own.match(KOREAN_FULL_STOP) || []).length * 2 <= prose.length;

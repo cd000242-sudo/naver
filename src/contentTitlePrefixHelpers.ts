@@ -18,7 +18,8 @@ export function buildTitlePrefixCandidates(selectedTitle: string, productName: s
 
   const titleWords = title
     .replace(/[!?]+/g, ' ')
-    .replace(/\s*,\s*/g, ', ')
+    // The comma of "5,323만" is not a pause: split there, a two-word opening counted as three and was cut off.
+    .replace(/\s*(?:(?<!\d),|,(?!\d))\s*/g, ', ')
     .split(/\s+/)
     .map((w) => String(w || '').trim())
     .filter(Boolean);
@@ -91,6 +92,11 @@ export function stripReviewTitlePrefixFromHeading(headingTitle: string, selected
 
     if (normalizedHeading.startsWith(normalizedPrefix)) {
       let remainder = normalizedHeading.slice(normalizedPrefix.length).trim();
+      // [2026-12-25] The cut must not land inside a number: the comma of "4,300만원" was read as a pause, so the
+      //   heading "보조금 받으면 4,300만원이라는 말은" went out as "300만원이라는 말은".
+      if (/\d$/u.test(normalizedPrefix) && /^[,.]?\d/u.test(remainder)) continue;
+      // Nor between a number and its unit: "EV5가 5,323만" + "원이라" went out as "원이라 EV7은 …".
+      if (/[\d만억천]$/u.test(normalizedPrefix) && /^(?:원|만|억|명|개|건|대|km|%)/u.test(remainder)) continue;
       remainder = remainder.replace(/^[\s\-–—:|·•,]+/, '').trim();
 
       // The cut must not land inside the product name: "미쉐린 프라이머시 4" + "플러스" is still the name.

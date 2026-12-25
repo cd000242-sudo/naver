@@ -4,6 +4,7 @@ import { applySectionEdits, buildArticleModel } from '../quality/critique/sectio
 import { buildMobileRichHtml, pickRichArticleThemes } from '../automation/richTextPaste.js';
 import { extractSemiAutoHeadingsFromBody } from '../renderer/utils/semiAutoHeadingExtractor.js';
 import { formatParagraph, normalizeReadableBodyText } from '../renderer/utils/textFormatUtils.js';
+import { normalizeTitleWhitespace } from '../contentTextHelpers';
 import { enforceSentenceParagraphs } from '../content/sentenceParagraphs.js';
 import type { StructuredContent } from '../contentGenerator';
 
@@ -20,6 +21,8 @@ const headings = [
   { title: '소재와 색상 코드, 한 번에 보기', content: '겉감은 나일론이고 충전재는 폴리에스터라 가볍게 겹쳐 입기에 부담이 없어요.' },
 ];
 const bodyOf = (items: typeof headings): string => items.map((h) => `${h.title}\n\n${h.content}`).join('\n\n\n');
+
+import { stripReviewTitlePrefixFromHeading } from '../contentTitlePrefixHelpers';
 
 describe('short lines survive the duplicate cleanup', () => {
   it('keeps heading lines of 20 characters or less', () => {
@@ -88,6 +91,18 @@ describe('spoken line rhythm', () => {
     expect(enforceSentenceParagraphs(block, 3)).toBe(block);
   });
 
+  it('is not glued together by one long quotation in the block', () => {
+    const block = '당내에서도 한 번에 정리된 건 아니에요\n정책 신뢰성을 훼손해선 안 되니 이번엔 과세하자는 입장과, 인프라 준비가 덜 됐으니 한 번 더 미루자는 의견이 맞섰다고 해요\n결국 유예 방침으로 결정됐고요';
+    expect(enforceSentenceParagraphs(block, 3)).toBe(block);
+    const wrapped = '정책 신뢰성을 훼손해선 안 되니 이번에는 과세해야 한다는 입장과 인프라 준비가 덜 됐으니 한 번 더 미루자는 의견이\n서로 맞섰다고 해요';
+    expect(enforceSentenceParagraphs(wrapped, 3)).toBe(wrapped.replace('\n', ' '));
+  });
+
+  it('keeps the space after a comma between two amounts in a heading', () => {
+    expect(normalizeTitleWhitespace('1,000만원 벌면 165만원, 250만원까지는 0원')).toBe('1,000만원 벌면 165만원, 250만원까지는 0원');
+    expect(normalizeTitleWhitespace('가격은 1, 000원')).toBe('가격은 1,000원');
+  });
+
   it('joins prose that was hard-wrapped in the middle of a sentence', () => {
     expect(enforceSentenceParagraphs('어깨가 넉넉하게 나왔어요. 밝은 색이\n한결 나았어요. 그래서 바꿨어요.', 3)).toBe('어깨가 넉넉하게 나왔어요. 밝은 색이 한결 나았어요. 그래서 바꿨어요.');
   });
@@ -136,5 +151,23 @@ describe('a pasted spoken article without ## marks', () => {
 
   it('takes only the lines that stand alone as headings', () => {
     expect(extractSemiAutoHeadingsFromBody(pasted).map((h) => h.title)).toEqual(['새신랑 기운을 느낀 무당 설화', '7월 핑계고, 장가는 다음 주에']);
+  });
+});
+
+describe('a heading that opens like the title keeps its numbers', () => {
+  it('does not cut inside a thousands number', () => {
+    const heading = '보조금 받으면 4,300만원이라는 말은 계산할 수 없는 숫자예요';
+    const title = '보조금 받으면 4,300만원이라던 EV7, 아직 실구매가를 못 구하는 이유';
+    expect(stripReviewTitlePrefixFromHeading(heading, title, '')).toBe(heading);
+  });
+
+  it('does not cut between a number and its unit', () => {
+    const heading = 'EV5가 5,323만 원이라 EV7은 그보다 높게 전망됩니다';
+    expect(stripReviewTitlePrefixFromHeading(heading, 'EV5가 5,323만 원인데 EV7은 더 비싸다는 전망', '')).toBe(heading);
+    expect(stripReviewTitlePrefixFromHeading(heading, '기아 EV5가 5,323만 원인데 더 비싸다는 전망', '')).toBe(heading);
+  });
+
+  it('still drops a title phrase that is not part of a number', () => {
+    expect(stripReviewTitlePrefixFromHeading('김도영 MVP 수상, 수비상이 먼저였다', '김도영 MVP 수상, 달라진 수비', '')).toBe('수비상이 먼저였다');
   });
 });
