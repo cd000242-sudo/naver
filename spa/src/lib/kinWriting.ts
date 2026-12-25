@@ -12,10 +12,10 @@ export function kinCare(group: string): string {
 const HOME_KIT: Readonly<Record<string, string>> = {
     '돈 · 세금': '생활경제', '일 · 월급': '생활경제', '집 · 법': '주거', '휴대폰 · 컴퓨터': 'IT', '차 · 교통': '자동차', 여행: '여행', '몸 · 건강': '건강', 볼거리: '문화',
 };
-const sourceOf = (q: KinPick) => [`지식인 질문: ${q.title}`, q.summary ? `질문 내용: ${q.summary}` : '', `질문 주소: ${q.link}`].filter(Boolean);
+const sourceOf = (q: Pick<KinPick, 'title' | 'link' | 'summary'>) => [`지식인 질문: ${q.title}`, q.summary ? `질문 내용: ${q.summary}` : '', `질문 주소: ${q.link}`].filter(Boolean);
 
-/** The answer itself, to be pasted into the question. */
-export function kinAnswerGuide(q: KinPick): string {
+/** The answer itself, to be pasted into the question. With `post`, it ends by pointing to that post. */
+export function kinAnswerGuide(q: Pick<KinPick, 'title' | 'link' | 'summary' | 'group'>, post?: { title: string; url: string }): string {
     const care = kinCare(q.group);
     return [
         '네이버 지식인 질문에 달 답변을 써 주세요. 과정 설명 없이 바로 붙여 넣을 답변만 주세요.',
@@ -26,8 +26,9 @@ export function kinAnswerGuide(q: KinPick): string {
             '사정에 따라 답이 달라지면 어떤 경우에 어떻게 달라지는지 나눠 적습니다.',
             care || '확인하지 못한 것은 단정하지 않고, 어디에서 확인하면 되는지 적습니다.',
             '전체 5~9문장, 옆 사람에게 말하듯 부드러운 존댓말로 씁니다. 굵은 글씨 표시와 특수 기호는 쓰지 않습니다.',
-            '광고, 링크, 채택 부탁은 넣지 않습니다. 겪지 않은 일을 겪은 것처럼 쓰지 않습니다.',
-        ].map((line) => `- ${line}`).join('\n')}`,
+            post ? `답을 다 쓴 뒤 마지막 한 문장으로, 더 자세히 적어 둔 글이 있다고 알리고 주소를 그대로 붙입니다: ${post.url}${post.title ? ` (글 제목: ${post.title})` : ''}` : '',
+            `광고, ${post ? '' : '링크, '}채택 부탁은 넣지 않습니다. 겪지 않은 일을 겪은 것처럼 쓰지 않습니다.`,
+        ].filter(Boolean).map((line) => `- ${line}`).join('\n')}`,
         '[내보내기 전에 스스로 고치기]\n- 질문한 사람이 이 답만 읽고 다음에 할 일을 알 수 있는가\n- 자료로 확인하지 못한 숫자나 날짜가 있는가. 있으면 지운다',
     ].join('\n\n');
 }

@@ -75,7 +75,7 @@ function renderAnalyze(error) {
     fakeBrowser();
     try {
         let stateIndex = 0;
-        const ERROR_STATE = 6; // AnalyzeTab useState order: keyword, mode, copied, result, boardRows, usage, error
+        const ERROR_STATE = 0; // useKeywordAnalysis keeps the error in its first useState
         const hooks = {
             ...React,
             useState: (initial) => { const index = stateIndex++; return [index === ERROR_STATE ? error : typeof initial === 'function' ? initial() : initial, () => {}]; },

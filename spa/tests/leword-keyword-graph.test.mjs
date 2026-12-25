@@ -119,8 +119,8 @@ test('추이 자료가 없는 검색어는 없다고 말하고 선을 그리지 
 const SCREENS = [
     'PreemptionCard.tsx', 'GoldenTrendCandidates.tsx', 'GoldenWritingRecommendations.tsx', 'ExternalTrafficBoard.tsx',
     'RealtimeStrip.tsx', 'LiveNichePanel.tsx', 'ShortentsRisingPanel.tsx', 'ShortentsUpcomingPanel.tsx',
-    'TodayPicksBoard.tsx', 'TopicBriefsBoard.tsx', 'AnalyzeTab.tsx', 'TrendCsvPanel.tsx', 'PostPlanTab.tsx',
-    'KinGoldenTab.tsx', 'CoupangBoard.tsx', 'AffiliateGoldenParts.tsx', 'now/YoutubeNowCard.tsx', 'RadarTab.tsx', 'RankTab.tsx',
+    'TodayPicksBoard.tsx', 'TopicBriefsBoard.tsx', 'analyze/VerdictCard.tsx', 'analyze/WordTables.tsx', 'analyze/IdeasList.tsx', 'TrendCsvPanel.tsx', 'PostPlanTab.tsx',
+    'KinGoldenTab.tsx', 'CoupangBoard.tsx', 'AffiliateGoldenParts.tsx', 'now/YoutubeNowCard.tsx', 'radar/RadarWords.tsx', 'rank/RankList.tsx', 'rank/PostRank.tsx',
     'adsense/AdsenseDemand.tsx', 'adsense/AdsenseWriteAids.tsx', 'homefeed/HomefeedBenchmarkCard.tsx',
     'shared/KeywordAids.tsx',
 ];
@@ -130,10 +130,10 @@ test('키워드가 보이는 화면은 모두 공용 그래프 부품을 쓰고,
         assert.match(source, /<KeywordGraph keyword=\{/, file);
         assert.doesNotMatch(source, /검색 추이 그래프 준비 중 — (?:하루|3시간)/, file);
     }
-    // 작은 선을 따로 그리는 부품은 공용 부품과 분석 탭 대표 그래프 · 홈(사이트 첫 화면)뿐이다.
+    // 작은 선을 그리는 부품은 공용 부품 하나뿐이다.
     const dir = new URL('../src/components/leword/', import.meta.url);
     const users = fs.readdirSync(dir, { recursive: true }).map(String).filter((name) => name.endsWith('.tsx'))
         .filter((name) => /<TrendSparkline\b/.test(fs.readFileSync(new URL(name.replace(/\\/g, '/'), dir), 'utf8')))
         .map((name) => name.replace(/\\/g, '/')).sort();
-    assert.deepEqual(users, ['AnalyzeTab.tsx', 'shared/KeywordGraph.tsx']);
+    assert.deepEqual(users, ['shared/KeywordGraph.tsx']);
 });

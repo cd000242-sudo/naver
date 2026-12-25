@@ -83,9 +83,10 @@ test('사이트는 워커의 AI 액션을 부르지 않고, 글 진단 체크리
 test('AI 화면은 워커 대신 앱 브리지를 부른다', () => {
     const expectations = {
         'components/leword/KinGoldenTab.tsx': [/bridgeKinAnswer\(/, /bridgePostIdeas\(\{\s*kind: 'kin'/],
-        'components/leword/RadarTab.tsx': [/bridgeKinAnswer\(/, /bridgeRadarAnalyze\(/, /bridgeRadarEvaluate\(/],
-        'components/leword/AnalyzeTab.tsx': [/bridgePostIdeas\(/],
-        'components/leword/RankTab.tsx': [/bridgePostAnalyze\(/, /fetchPostChecklist\(/],
+        'components/leword/radar/AnswerDesk.tsx': [/bridgeKinAnswer\(/],
+        'lib/radarAi.ts': [/bridgeRadarAnalyze\(/, /bridgeRadarEvaluate\(/],
+        'components/leword/analyze/useKeywordAnalysis.ts': [/bridgePostIdeas\(/],
+        'components/leword/rank/useDoctor.ts': [/bridgePostAnalyze\(/, /fetchPostChecklist\(/],
         'components/leword/useMindmap.ts': [/bridgeMindmap\(keyword\)/],
     };
     for (const [path, patterns] of Object.entries(expectations)) {

@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'react';
 
-interface Props { text: () => string; done?: string; className?: string; children: string }
+interface Props { text: () => string; done?: string; className?: string; onCopied?: () => void; children: string }
 
 /** Copies, says so in place, and when the browser refuses, opens the text so it can be taken by hand. */
-export default function CopyButton({ text, done = '복사했습니다', className, children }: Props) {
+export default function CopyButton({ text, done = '복사했습니다', className, onCopied, children }: Props) {
     const [state, setState] = useState<'idle' | 'done' | 'refused'>('idle');
     useEffect(() => {
         if (state !== 'done') return undefined;
@@ -11,7 +11,7 @@ export default function CopyButton({ text, done = '복사했습니다', classNam
         return () => window.clearTimeout(timer);
     }, [state]);
     const copy = async () => {
-        try { await navigator.clipboard.writeText(text()); setState('done'); } catch { setState('refused'); }
+        try { await navigator.clipboard.writeText(text()); setState('done'); onCopied?.(); } catch { setState('refused'); }
     };
     return (
         <>

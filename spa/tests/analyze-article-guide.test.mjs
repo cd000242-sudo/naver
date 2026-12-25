@@ -35,6 +35,8 @@ function analysisTab(results) {
     const bridge = load('../../src/lib/bridge.ts');
     const AnalyzeTab = load('../../src/components/leword/AnalyzeTab.tsx').default;
     const ArticleGuide = load('../../src/components/leword/shared/ArticleGuide.tsx').default;
+    const AnalyzeSearch = load('../../src/components/leword/analyze/AnalyzeSearch.tsx').default;
+    const VerdictCard = load('../../src/components/leword/analyze/VerdictCard.tsx').default;
     const find = predicate => {
         const visit = element => {
             if (!React.isValidElement(element)) return;
@@ -46,15 +48,15 @@ function analysisTab(results) {
         effects.splice(0).forEach(effect => effect());
         return node;
     };
-    const enter = keyword => find(e => e.props.type === 'search').props.onChange({ target: { value: keyword } });
+    const enter = keyword => find(e => e.type === AnalyzeSearch).props.onChange(keyword);
     return {
         enter, bridge, api,
         submit(keyword) {
             enter(keyword);
-            find(e => e.type === 'form').props.onSubmit({ preventDefault() {} });
+            find(e => e.type === AnalyzeSearch).props.onSubmit();
         },
         guide: () => find(e => e.type === ArticleGuide)?.props,
-        makeTitles: () => find(e => e.props.children === '글감·제목 만들기').props.onClick(),
+        makeTitles: () => find(e => e.type === VerdictCard).props.onIdeas(),
     };
 }
 

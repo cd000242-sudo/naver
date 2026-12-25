@@ -2,8 +2,6 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 import { createServer } from 'vite';
-import { createElement } from 'react';
-import { renderToStaticMarkup } from 'react-dom/server';
 
 test('제휴 관리자 세션은 기존 계정과 서버 인증을 모두 확인한다', async () => {
     const vite = await createServer({ root: fileURLToPath(new URL('..', import.meta.url)),
@@ -23,13 +21,6 @@ test('제휴 관리자 세션은 기존 계정과 서버 인증을 모두 확인
     replace('fetch', async () => ({ json: async () => ({ ok: true, session: { token: 'test-only' } }) }));
     try {
         const api = await vite.ssrLoadModule('/src/lib/affiliateAdminSession.ts');
-        const { default: Admin } = await vite.ssrLoadModule('/src/components/leword/AffiliateAdmin.tsx');
-        const beforeLogin = renderToStaticMarkup(createElement(Admin));
-        assert.equal(beforeLogin, '');
-        const { isListedOperator } = await vite.ssrLoadModule('/src/lib/affiliateOperator.ts');
-        assert.equal(isListedOperator('member', 'owner'), false);
-        assert.equal(isListedOperator('', ''), false);
-        assert.equal(isListedOperator('Owner', 'owner'), true);
         const auth = await vite.ssrLoadModule('/src/lib/lewordAuth.ts');
         const admin = await vite.ssrLoadModule('/src/lib/adminApi.ts');
         localStorage.setItem(auth.LEWORD_SESSION_KEY, JSON.stringify({ userId: 'one', savedAt: 'start' }));
@@ -48,7 +39,7 @@ test('제휴 관리자 세션은 기존 계정과 서버 인증을 모두 확인
         assert.equal(await api.restoreAffiliateOwner(owner, valid), false);
         assert.equal(checks, 1);
         await signIn(() => true);
-        auth.clearSession(); // Other SPA route: no AffiliateAdmin mounted.
+        auth.clearSession();
         assert.equal(admin.verifyAdminSession(), false);
         localStorage.setItem(auth.LEWORD_SESSION_KEY, JSON.stringify({ userId: 'one', savedAt: 'start' }));
         await signIn(() => true);

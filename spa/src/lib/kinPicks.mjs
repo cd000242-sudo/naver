@@ -48,7 +48,7 @@ export const kinDocId = (link) => (String(link || '').match(/docId=(\d+)/) || []
 
 const DAY = 86_400_000;
 /** 답변이 적을수록 새 답이 보일 자리가 크다. */
-const roomOf = (answers) => (typeof answers !== 'number' ? 1 : answers <= 1 ? 2 : answers <= 3 ? 1.6 : answers <= 6 ? 1.1 : answers <= 12 ? 0.8 : 0.5);
+export const roomOf = (answers) => (typeof answers !== 'number' ? 1 : answers <= 1 ? 2 : answers <= 3 ? 1.6 : answers <= 6 ? 1.1 : answers <= 12 ? 0.8 : 0.5);
 /** 건강 물음은 남이 답을 정해 줄 수 없어 뒤로 둔다. */
 const weightOf = (group) => (group === '몸 · 건강' ? 0.6 : /돈|일|집|휴대폰/u.test(group) ? 1.3 : 1);
 

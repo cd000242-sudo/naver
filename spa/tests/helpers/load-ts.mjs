@@ -64,10 +64,10 @@ export function fakeBrowser(replies = {}, raw = {}) {
         urls.push(String(url));
         const body = JSON.parse(init.body);
         calls.push(body);
-        if (body.action in raw) return { text: async () => raw[body.action] };
+        if (body.action in raw) return { ok: true, status: 200, text: async () => raw[body.action] };
         const reply = replies[body.action];
         const value = typeof reply === 'function' ? reply(body) : reply;
-        return { text: async () => JSON.stringify(value ?? { ok: false, code: 'UNSCRIPTED', message: `no reply scripted for ${body.action}` }) };
+        return { ok: true, status: 200, text: async () => JSON.stringify(value ?? { ok: false, code: 'UNSCRIPTED', message: `no reply scripted for ${body.action}` }) };
     };
     const events = [];
     return {

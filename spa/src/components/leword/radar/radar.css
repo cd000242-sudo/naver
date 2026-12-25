@@ -1,0 +1,31 @@
+/* A question and the seat under it. Field, rows, search box and phone come from now.css, picks.css and analyze.css. */
+.pb.rd .nw-card h2 { font-size: clamp(28px, 4.4cqi, 46px); }
+.rd-words { margin: 0 0 20px; }
+.rd-post { margin: 0 0 10px; font-size: 17px; line-height: 1.5; }
+.rd-post small { margin-right: 6px; font-size: 15px; color: #5c5648; }
+.rd-post a { color: inherit; font-weight: 700; text-underline-offset: 3px; }
+.rd-words ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.rd-words li.is-used { display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 6px 0 14px; border-radius: 10px; background: #ece6d6; font-size: 16px; }
+.rd-words li small { font-size: 14px; font-weight: 500; }
+.rd-words li button:not(.lw-kwgraph-btn) { min-height: 44px; padding: 0 14px; border: 2px solid #cfc5ab; border-radius: 10px; background: transparent; color: inherit; font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; }
+.rd-words li button:not(.lw-kwgraph-btn):hover { border-color: var(--nw-ink); }
+.rd-words li button:disabled { opacity: 0.55; cursor: default; }
+
+.rd-ask { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px; padding: 6px 4px 4px; font-size: 16px; font-weight: 800; line-height: 1.4; }
+.rd-ask b { color: #1f9d55; font-weight: 900; }
+.rd-ask span { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 3; }
+.rd-phone li.is-fresh { padding: 14px 12px 22px; }
+.rd-phone li.is-fresh b { display: block; font-size: 17px; font-weight: 900; }
+.rd-phone li.is-fresh em { display: -webkit-box; overflow: hidden; margin-top: 4px; -webkit-box-orient: vertical; -webkit-line-clamp: 2; font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+.rd-gate { margin: 16px 0; font-size: 16px; line-height: 1.6; }
+.rd > .nw-old { margin-top: 32px; border-top: 1px solid #ddd6c4; }
+
+.rd-desk .lw-plan-body { display: grid; gap: 16px; }
+.rd-question { max-height: 12em; margin: 0; padding: 12px 16px; overflow-y: auto; border-radius: 10px; background: #f3efe4; font-size: 16px; line-height: 1.6; white-space: pre-line; }
+.rd-link { display: grid; gap: 8px; font-size: 16px; }
+.rd-link label { display: flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 700; }
+.rd-link input[type='checkbox'] { width: 20px; height: 20px; }
+.rd-link input[type='text'] { min-height: 48px; padding: 0 14px; border: 2px solid #cfc5ab; border-radius: 10px; background: #fff; color: inherit; font: inherit; font-size: 16px; }
+.rd-link small { font-size: 15px; line-height: 1.5; }
+.rd-tools { margin: 0; }

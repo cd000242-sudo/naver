@@ -8,7 +8,6 @@ import { LEWORD_GUIDE_URL } from '../lib/purchaseGuide.mjs';
 const WEB_SESSION_PING_MS = 3 * 60 * 1000;
 import { Link, useSearchParams } from 'react-router-dom';
 import AffiliateTab from '../components/leword/AffiliateTab';
-import AffiliateAdmin from '../components/leword/AffiliateAdmin';
 import AnalyzeTab from '../components/leword/AnalyzeTab';
 import PostPlanTab from '../components/leword/PostPlanTab';
 import GoldenTabWithSeats from '../components/leword/seat/GoldenTabWithSeats';
@@ -453,7 +452,6 @@ function LewordPage() {
                 {!lockedTab && activeTab === 'analyze' && <AnalyzeTab initialKeyword={handoffKeyword} />}
                 {!lockedTab && activeTab === 'plan' && <PostPlanTab initialKeyword={handoffKeyword} />}
                 {!lockedTab && activeTab === 'affiliate' && <div key={session?.userId}>
-                    <AffiliateAdmin />
                     <AffiliateTab onAnalyze={sendToAnalyze} onPlan={sendToPlan} />
                 </div>}
                 {!lockedTab && activeTab === 'youtube' && <YoutubeTab onAnalyze={sendToAnalyze} />}
