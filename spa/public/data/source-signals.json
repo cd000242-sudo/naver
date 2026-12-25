@@ -8,32 +8,11 @@
         {
           "id": "naver-1",
           "rank": 1,
-          "keyword": "진도 해상 선박 충돌 대응",
-          "title": "진도 해상 선박 충돌 대응",
-          "rawKeyword": "진도 해상 선박 충돌 대응",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 100,
-          "source": "naver",
-          "expansions": [
-            "현대해상",
-            "해상펜션",
-            "해상날씨",
-            "해상도",
-            "현대해상 보험",
-            "현대해상 채용",
-            "현대해상 주가",
-            "해상궁"
-          ],
-          "expansionSeed": "해상"
-        },
-        {
-          "id": "naver-2",
-          "rank": 2,
           "keyword": "트럼프 반도체 수출통제법 서명",
           "title": "트럼프 반도체 수출통제법 서명",
           "rawKeyword": "트럼프 반도체 수출통제법 서명",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 99,
+          "priority": 100,
           "source": "naver",
           "expansions": [
             "트럼프 임기",
@@ -48,11 +27,32 @@
           "expansionSeed": "트럼프"
         },
         {
+          "id": "naver-2",
+          "rank": 2,
+          "keyword": "진도 선박 충돌 사고 발생",
+          "title": "진도 선박 충돌 사고 발생",
+          "rawKeyword": "진도 선박 충돌 사고 발생",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 99,
+          "source": "naver",
+          "expansions": [
+            "선박사고",
+            "선박갤러리",
+            "선박 뜻",
+            "선박갤",
+            "선박화재",
+            "도시선박",
+            "중고선박",
+            "북한선박"
+          ],
+          "expansionSeed": "선박"
+        },
+        {
           "id": "naver-3",
           "rank": 3,
-          "keyword": "오현규 9호골 베식타시 16강행",
-          "title": "오현규 9호골 베식타시 16강행",
-          "rawKeyword": "오현규 9호골 베식타시 16강행",
+          "keyword": "오현규 시즌 9호골 터졌다",
+          "title": "오현규 시즌 9호골 터졌다",
+          "rawKeyword": "오현규 시즌 9호골 터졌다",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "naver",
@@ -63,18 +63,103 @@
             "축구선수 오현규",
             "오현규 데블스플랜",
             "오현규 이적",
-            "오현규 골"
+            "오현규 골",
+            "가족계획 시즌2"
           ],
           "expansionSeed": "오현규"
         },
         {
           "id": "naver-4",
           "rank": 4,
+          "keyword": "허경환 예비신부 공개",
+          "title": "허경환 예비신부 공개",
+          "rawKeyword": "허경환 예비신부 공개",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 97,
+          "source": "naver",
+          "expansions": [
+            "허경환 예비신부",
+            "허경환 신부",
+            "허경환 와이프",
+            "허경환 나무위키",
+            "허경환 닭가슴살",
+            "허경환 엄마",
+            "허경환 유행어",
+            "허경환 사주"
+          ],
+          "expansionSeed": "허경환"
+        },
+        {
+          "id": "naver-5",
+          "rank": 5,
+          "keyword": "해군 부사관",
+          "title": "해군 부사관",
+          "rawKeyword": "해군 부사관",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 96,
+          "source": "naver",
+          "expansions": [
+            "해군 부사관 모집",
+            "해군 부사관 월급",
+            "해군 부사관 지원",
+            "해군 부사관 정복",
+            "해군 부사관 면접",
+            "여자 해군 부사관",
+            "해군 부사관 295기",
+            "해군 부사관 경쟁률"
+          ],
+          "expansionSeed": "해군 부사관"
+        },
+        {
+          "id": "naver-6",
+          "rank": 6,
+          "keyword": "이재명 대통령 성탄절 메시지",
+          "title": "이재명 대통령 성탄절 메시지",
+          "rawKeyword": "이재명 대통령 성탄절 메시지",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 95,
+          "source": "naver",
+          "expansions": [
+            "이재명 대통령",
+            "이재명 탄핵",
+            "이재명 지지율",
+            "이재명 임기",
+            "이재명 재판",
+            "이재명 탄핵 집회",
+            "이재명 형",
+            "이재명 계엄"
+          ],
+          "expansionSeed": "이재명"
+        },
+        {
+          "id": "naver-7",
+          "rank": 7,
+          "keyword": "운석 가격",
+          "title": "운석",
+          "rawKeyword": "운석",
+          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "naver",
+          "expansions": [
+            "운석 가격",
+            "운석전",
+            "운석 떨어지는 꿈",
+            "운서 고가생막창",
+            "운서 고기집",
+            "진주 운석빵",
+            "운서 고기",
+            "운서 곱창"
+          ],
+          "expansionSeed": "운석"
+        },
+        {
+          "id": "naver-8",
+          "rank": 8,
           "keyword": "농협 조합장 뇌물 징역 확정",
           "title": "농협 조합장 뇌물 징역 확정",
           "rawKeyword": "농협 조합장 뇌물 징역 확정",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 97,
+          "priority": 93,
           "source": "naver",
           "expansions": [
             "농협조합장선거",
@@ -89,125 +174,46 @@
           "expansionSeed": "조합장"
         },
         {
-          "id": "naver-5",
-          "rank": 5,
-          "keyword": "운세",
-          "title": "운세",
-          "rawKeyword": "운세",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 96,
-          "source": "naver",
-          "expansions": [
-            "오늘띠별운세",
-            "닭띠오늘의운세",
-            "양띠오늘의운세"
-          ],
-          "expansionSeed": "운세"
-        },
-        {
-          "id": "naver-6",
-          "rank": 6,
-          "keyword": "허경환 예비 신부 최초 공개",
-          "title": "허경환 예비 신부 최초 공개",
-          "rawKeyword": "허경환 예비 신부 최초 공개",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 95,
-          "source": "naver",
-          "expansions": [
-            "허경환 신부",
-            "강문경예비신부",
-            "허경환 와이프",
-            "허경환 나무위키",
-            "허경환 닭가슴살",
-            "허경환 엄마",
-            "허경환 유행어",
-            "허경환 사주"
-          ],
-          "expansionSeed": "허경환"
-        },
-        {
-          "id": "naver-7",
-          "rank": 7,
-          "keyword": "배당금 높은 주식",
-          "title": "배당",
-          "rawKeyword": "배당",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 94,
-          "source": "naver",
-          "expansions": [
-            "배당금 높은 주식",
-            "배당 etf",
-            "배당주",
-            "배당락일",
-            "배당 뜻",
-            "삼성전자 배당금",
-            "배당락",
-            "국민배당금"
-          ],
-          "expansionSeed": "배당"
-        },
-        {
-          "id": "naver-8",
-          "rank": 8,
-          "keyword": "해병대",
-          "title": "해병대",
-          "rawKeyword": "해병대",
-          "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
-          "priority": 93,
-          "source": "naver",
-          "expansions": [
-            "해병대 지원",
-            "해병대 복무기간",
-            "해병대 기수",
-            "해병대 교육훈련단",
-            "해병대 1사단",
-            "해병대 옷",
-            "해병대 사령관",
-            "해병대 비니"
-          ],
-          "expansionSeed": "해병대"
-        },
-        {
           "id": "naver-9",
           "rank": 9,
-          "keyword": "서울대병원 개인정보 유출",
-          "title": "서울대병원 개인정보 유출",
-          "rawKeyword": "서울대병원 개인정보 유출",
+          "keyword": "내년 넷째 출산",
+          "title": "내년 넷째 출산",
+          "rawKeyword": "내년 넷째 출산",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "naver",
           "expansions": [
-            "개인정보유출",
-            "서울대병원 유출",
-            "분당서울대병원",
-            "서울대병원 채용",
-            "서울대병원 식당",
-            "서울대병원 맛집",
-            "분당서울대병원 채용",
-            "서울대병원 예약"
+            "내년 무슨해",
+            "내년 띠",
+            "내년 최저임금",
+            "내년 무슨띠",
+            "내년 삼재띠",
+            "내년 운세",
+            "내년 달력",
+            "내년 해"
           ],
-          "expansionSeed": "서울대병원"
+          "expansionSeed": "내년"
         },
         {
           "id": "naver-10",
           "rank": 10,
-          "keyword": "월 2만원 약속 깨짐",
-          "title": "월 2만원 약속 깨짐",
-          "rawKeyword": "월 2만원 약속 깨짐",
+          "keyword": "이규한",
+          "title": "이규한",
+          "rawKeyword": "이규한",
           "description": "네이버 실시간 흐름에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "naver",
           "expansions": [
-            "2만원대 선물",
-            "2만원 이하 선물",
-            "2만원 선물",
-            "마니또 선물 2만원",
-            "배민클럽 2만원",
-            "배민 2만원 쿠폰",
-            "캐치테이블 2만원",
-            "2만원대 연말 선물"
+            "이규한 남유정",
+            "이규한 솔비",
+            "이규한 유정",
+            "이규한 나무위키",
+            "이규한 집안",
+            "솔비 이규한",
+            "남유정 이규한",
+            "이규한 프로필"
           ],
-          "expansionSeed": "2만원"
+          "expansionSeed": "이규한"
         }
       ]
     },
@@ -218,137 +224,106 @@
         {
           "id": "daum-1",
           "rank": 1,
-          "keyword": "꼬꼬무 장기려 박사 삶",
-          "title": "꼬꼬무 장기려 박사 삶",
-          "rawKeyword": "꼬꼬무 장기려 박사 삶",
+          "keyword": "이 대통령 성탄 메시지",
+          "title": "이 대통령 성탄 메시지",
+          "rawKeyword": "이 대통령 성탄 메시지",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "daum",
           "expansions": [
-            "장기려박사",
-            "꼬꼬무 장기려",
-            "장기려박사 병원",
-            "장기려병원",
-            "장기려 나무위키",
-            "장기려관",
-            "장기려관 뜻",
-            "꼬꼬무 레전드편"
+            "성탄메시지",
+            "역대 대통령 순서",
+            "대통령 지지율",
+            "대통령 임기",
+            "대통령선거",
+            "이재명 대통령 임기",
+            "대통령 월급",
+            "대통령 순서"
           ],
-          "expansionSeed": "장기려"
+          "expansionSeed": "대통령"
         },
         {
           "id": "daum-2",
           "rank": 2,
-          "keyword": "진도 해상 화물선 충돌",
-          "title": "진도 해상 화물선 충돌",
-          "rawKeyword": "진도 해상 화물선 충돌",
+          "keyword": "용경빈 아나운서",
+          "title": "용경빈 아나운서",
+          "rawKeyword": "용경빈 아나운서",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 99,
           "source": "daum",
-          "expansions": [
-            "현대해상",
-            "해상펜션",
-            "해상날씨",
-            "해상도",
-            "현대해상 보험",
-            "현대해상 채용",
-            "현대해상 주가",
-            "해상궁"
-          ],
-          "expansionSeed": "해상"
+          "expansions": []
         },
         {
           "id": "daum-3",
           "rank": 3,
-          "keyword": "포켓몬 카드 절도 집행유예",
-          "title": "포켓몬 카드 절도 집행유예",
-          "rawKeyword": "포켓몬 카드 절도 집행유예",
+          "keyword": "랜섬웨어 조직원 송환",
+          "title": "랜섬웨어 조직원 송환",
+          "rawKeyword": "랜섬웨어 조직원 송환",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "daum",
           "expansions": [
-            "포켓몬카드",
-            "포켓몬 30주년 카드",
-            "포켓몬 화석박물관",
-            "포켓몬스토어",
-            "포켓몬 도감",
-            "포켓몬 종류",
-            "포켓몬 피규어",
-            "포켓몬 30주년"
+            "조직원 뜻",
+            "조직원5명",
+            "조직원들 사이에 뜻",
+            "조직원이 되는 꿈",
+            "조직원 평가 방법",
+            "랜섬웨어종류",
+            "랜섬웨어감염",
+            "스마트폰랜섬웨어"
           ],
-          "expansionSeed": "포켓몬"
+          "expansionSeed": "조직원"
         },
         {
           "id": "daum-4",
           "rank": 4,
-          "keyword": "가비 결혼 임신 발표",
-          "title": "가비 결혼 임신 발표",
-          "rawKeyword": "가비 결혼 임신 발표",
+          "keyword": "이필량 정읍 합류 예정",
+          "title": "이필량 정읍 합류 예정",
+          "rawKeyword": "이필량 정읍 합류 예정",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 97,
           "source": "daum",
           "expansions": [
-            "가비 나무위키",
-            "가비 축구선수",
-            "가비엔제이",
-            "가비 라디오",
-            "가비 로브",
-            "가비아",
-            "로브 가비",
-            "폰가비"
+            "이필량의사",
+            "이필량 교수",
+            "아산병원 이필량",
+            "이필량선생님",
+            "예정화",
+            "개봉예정영화",
+            "영화 개봉예정작",
+            "출산예정일"
           ],
-          "expansionSeed": "가비"
+          "expansionSeed": "이필량"
         },
         {
           "id": "daum-5",
           "rank": 5,
-          "keyword": "너의 그라운드",
-          "title": "너의 그라운드",
-          "rawKeyword": "너의 그라운드",
+          "keyword": "김민웅 대학생 집회 비판",
+          "title": "김민웅 대학생 집회 비판",
+          "rawKeyword": "김민웅 대학생 집회 비판",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "daum",
           "expansions": [
-            "너의 그라운드 나무위키",
-            "너의 그라운드 ott",
-            "드라마 너의 그라운드",
-            "너의 그라운드 프리미어",
-            "너의 그라운드 원작",
-            "너의 그라운드 방영일",
-            "너의 그라운드 촬영지",
-            "너의 그라운드 드라마"
+            "대학생 집회",
+            "김민웅목사",
+            "김민웅 나무위키",
+            "비판텐 연고",
+            "비판텐",
+            "비판텐 효능",
+            "비판 뜻",
+            "비판텐 연고 가격"
           ],
-          "expansionSeed": "너의 그라운드"
+          "expansionSeed": "김민웅"
         },
         {
           "id": "daum-6",
           "rank": 6,
-          "keyword": "이지영 이투스 인강 중단 예고",
-          "title": "이지영 이투스 인강 중단 예고",
-          "rawKeyword": "이지영 이투스 인강 중단 예고",
+          "keyword": "서태지 부모 돌봄 잠정 휴기",
+          "title": "서태지 부모 돌봄 잠정 휴기",
+          "rawKeyword": "서태지 부모 돌봄 잠정 휴기",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 95,
-          "source": "daum",
-          "expansions": [
-            "이지영 이투스",
-            "이투스 이지영",
-            "이투스 인강",
-            "이지영 강사",
-            "이지영 나무위키",
-            "이지영 포수",
-            "이지영 재산",
-            "이지영 중대발표"
-          ],
-          "expansionSeed": "이지영"
-        },
-        {
-          "id": "daum-7",
-          "rank": 7,
-          "keyword": "서태지 잠정 휴기",
-          "title": "서태지 잠정 휴기",
-          "rawKeyword": "서태지 잠정 휴기",
-          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
-          "priority": 94,
           "source": "daum",
           "expansions": [
             "서태지와 아이들",
@@ -363,67 +338,88 @@
           "expansionSeed": "서태지"
         },
         {
+          "id": "daum-7",
+          "rank": 7,
+          "keyword": "임경수 의사",
+          "title": "임경수 의사",
+          "rawKeyword": "임경수 의사",
+          "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
+          "priority": 94,
+          "source": "daum",
+          "expansions": [
+            "임경수 의사",
+            "의사 임경수",
+            "유퀴즈 임경수",
+            "임경수 나무위키",
+            "임경수 교수",
+            "낭만닥터 임경수",
+            "의사 뜻",
+            "의사 되는 과정"
+          ],
+          "expansionSeed": "임경수"
+        },
+        {
           "id": "daum-8",
           "rank": 8,
-          "keyword": "조정훈 한은 이전 제외 발의",
-          "title": "조정훈 한은 이전 제외 발의",
-          "rawKeyword": "조정훈 한은 이전 제외 발의",
+          "keyword": "진도 화물선 충돌",
+          "title": "진도 화물선 충돌",
+          "rawKeyword": "진도 화물선 충돌",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 93,
           "source": "daum",
           "expansions": [
-            "한은 지방이전",
-            "제외 뜻",
-            "제외하다",
-            "1256회 제외수",
-            "로또 제외수",
-            "1256회 제외",
-            "제외 영어로",
-            "제외수"
+            "레고 화물선",
+            "화물선 크기",
+            "화물선 영어로",
+            "화물선 레고",
+            "화물선 속도",
+            "화물선 뜻",
+            "화물선 장난감",
+            "화물선 침몰"
           ],
-          "expansionSeed": "제외"
+          "expansionSeed": "화물선"
         },
         {
           "id": "daum-9",
           "rank": 9,
-          "keyword": "오현규 시즌 9호골",
-          "title": "오현규 시즌 9호골",
-          "rawKeyword": "오현규 시즌 9호골",
+          "keyword": "가비 로브 결혼 임신 발표",
+          "title": "가비 로브 결혼 임신 발표",
+          "rawKeyword": "가비 로브 결혼 임신 발표",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 92,
           "source": "daum",
           "expansions": [
-            "오현규 나무위키",
-            "오현규 연봉",
-            "오현규 토트넘",
-            "축구선수 오현규",
-            "오현규 데블스플랜",
-            "오현규 이적",
-            "오현규 골",
-            "가족계획 시즌2"
+            "가비 로브",
+            "로브 가비",
+            "가비 나무위키",
+            "가비 축구선수",
+            "가비엔제이",
+            "가비 라디오",
+            "가비아",
+            "폰가비"
           ],
-          "expansionSeed": "오현규"
+          "expansionSeed": "가비"
         },
         {
           "id": "daum-10",
           "rank": 10,
-          "keyword": "욕망의 덫",
-          "title": "욕망의 덫",
-          "rawKeyword": "욕망의 덫",
+          "keyword": "조석래 사망 경위 수사",
+          "title": "조석래 사망 경위 수사",
+          "rawKeyword": "조석래 사망 경위 수사",
           "description": "다음 실시간 트렌드에서 수집한 검색 신호입니다.",
           "priority": 91,
           "source": "daum",
           "expansions": [
-            "욕망의 덫 몇부작",
-            "욕망의 덫 등장인물",
-            "욕망의 덫 재방송",
-            "욕망의 덫 후속",
-            "욕망의 덫 나무위키",
-            "욕망의 덫 결방",
-            "욕망의 덫 시청률",
-            "욕망의 덫 ott"
+            "조석래회장",
+            "효성 조석래",
+            "조석래 나무위키",
+            "효성그룹 조석래",
+            "조석래 서울대병원",
+            "조석래 효성",
+            "조석래 명예회장",
+            "효성조석래회장"
           ],
-          "expansionSeed": "욕망의 덫"
+          "expansionSeed": "조석래"
         }
       ]
     },
@@ -434,23 +430,23 @@
         {
           "id": "nate-1",
           "rank": 1,
-          "keyword": "진도 해상 선박",
-          "title": "진도 해상 선박",
-          "rawKeyword": "진도 해상 선박",
+          "keyword": "진도 해상서 충돌",
+          "title": "진도 해상서 충돌",
+          "rawKeyword": "진도 해상서 충돌",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 100,
           "source": "nate",
           "expansions": [
-            "현대해상",
-            "해상펜션",
-            "해상날씨",
-            "해상도",
-            "현대해상 보험",
-            "현대해상 채용",
-            "현대해상 주가",
-            "해상궁"
+            "어깨충돌증후군",
+            "충돌 뜻",
+            "충돌 가사",
+            "이해충돌",
+            "후측방충돌방지",
+            "이해충돌뜻",
+            "이해충돌방지법",
+            "추돌 충돌"
           ],
-          "expansionSeed": "해상"
+          "expansionSeed": "충돌"
         },
         {
           "id": "nate-2",
@@ -476,23 +472,23 @@
         {
           "id": "nate-3",
           "rank": 3,
-          "keyword": "허경환 예비 공개",
-          "title": "허경환 예비 공개",
-          "rawKeyword": "허경환 예비 공개",
+          "keyword": "내년 출산 예정",
+          "title": "내년 출산 예정",
+          "rawKeyword": "내년 출산 예정",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 98,
           "source": "nate",
           "expansions": [
-            "허경환 신부",
-            "허경환 와이프",
-            "허경환 나무위키",
-            "허경환 닭가슴살",
-            "허경환 엄마",
-            "허경환 유행어",
-            "허경환 사주",
-            "허경환 무당"
+            "출산예정일",
+            "내년 무슨해",
+            "내년 띠",
+            "내년 최저임금",
+            "내년 무슨띠",
+            "내년 삼재띠",
+            "내년 운세",
+            "내년 달력"
           ],
-          "expansionSeed": "허경환"
+          "expansionSeed": "내년"
         },
         {
           "id": "nate-4",
@@ -518,17 +514,23 @@
         {
           "id": "nate-5",
           "rank": 5,
-          "keyword": "히샤를리송 트라브존스포르 이적",
-          "title": "히샤를리송 트라브존스포르 이적",
-          "rawKeyword": "히샤를리송 트라브존스포르 이적",
+          "keyword": "포항 황서웅과 재계약",
+          "title": "포항 황서웅과 재계약",
+          "rawKeyword": "포항 황서웅과 재계약",
           "description": "네이트 실시간 이슈 키워드에서 수집한 검색 신호입니다.",
           "priority": 96,
           "source": "nate",
           "expansions": [
-            "히샤를리송 나무",
-            "히샤를리송 맨유"
+            "포항 날씨",
+            "포항 가볼만한곳",
+            "포항 맛집",
+            "포항 죽도시장",
+            "포항 숙소",
+            "포항 펜션",
+            "포항 과메기",
+            "포항스틸러스"
           ],
-          "expansionSeed": "히샤를리송"
+          "expansionSeed": "포항"
         }
       ]
     },
@@ -1615,11 +1617,69 @@
         {
           "id": "issue-1",
           "rank": 1,
+          "keyword": "'29세' 블랙핑크 리사 \"결혼 타이밍 따로 없다\" 의미심장 고백",
+          "title": "'29세' 블랙핑크 리사 \"결혼 타이밍 따로 없다\" 의미심장 고백",
+          "rawKeyword": "'29세' 블랙핑크 리사 \"결혼 타이밍 따로 없다\" 의미심장 고백",
+          "description": "스타뉴스 최신 기사 · '29세' 블랙핑크 리사 \"결혼 타이밍 따로 없다\" 의미심장 고백",
+          "priority": 100,
+          "source": "issue",
+          "officialUrl": "https://www.starnewskorea.com/star/2026/12/25/2026122510263668303",
+          "sourceLabel": "스타뉴스",
+          "expansions": [
+            "블랙핑크 리사",
+            "블랙핑크 지수",
+            "블랙핑크 제니",
+            "블랙핑크 해체",
+            "블랙핑크 갤러리",
+            "블랙핑크 나무위키",
+            "블랙핑크 로제",
+            "엄마는 블랙핑크"
+          ],
+          "expansionSeed": "29세",
+          "ago": "34분 전",
+          "agoMinutes": 34,
+          "publishedLabel": "2026-12-25T01:33:10.000Z",
+          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122510263668303_1.jpg",
+          "insight": {
+            "titles": {
+              "seo": "'29세' 블랙핑크 리사 \"결혼 타이밍 따로 없다\" 의미심장 고백 최신 이슈와 핵심 내용 정리",
+              "home": "'29세' 블랙핑크 리사 \"결혼 타이밍 따로 없다\" 의미심장 고백, '29세' 블랙핑크 리사 \"결혼 타이밍 따로 없다\" 의미심장 고백 관련 확인할 점",
+              "topic": "'29세' 블랙핑크 리사 \"결혼 타이밍 따로 없다\" 의미심장 고백",
+              "topicGroup": "이슈 실시간 검색어"
+            },
+            "facts": [
+              {
+                "text": "스타뉴스 최신 기사 · '29세' 블랙핑크 리사 \"결혼 타이밍 따로 없다\" 의미심장 고백",
+                "sourceIndex": 0
+              }
+            ],
+            "links": [
+              {
+                "url": "https://www.starnewskorea.com/star/2026/12/25/2026122510263668303",
+                "press": "스타뉴스"
+              }
+            ],
+            "images": [
+              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122510263668303_1.jpg"
+            ],
+            "press": [
+              "스타뉴스"
+            ],
+            "headlines": [
+              "'29세' 블랙핑크 리사 \"결혼 타이밍 따로 없다\" 의미심장 고백"
+            ],
+            "extraction": "playwright",
+            "collectedAt": "2026-12-25T02:09:11.983Z"
+          }
+        },
+        {
+          "id": "issue-2",
+          "rank": 2,
           "keyword": "'K팝 퀸' 역대급 근황, 몰라보게 예뻐졌다..보아, 18년만 'SBS 가요대전' 무대",
           "title": "'K팝 퀸' 역대급 근황, 몰라보게 예뻐졌다..보아, 18년만 'SBS 가요대전' 무대",
           "rawKeyword": "'K팝 퀸' 역대급 근황, 몰라보게 예뻐졌다..보아, 18년만 'SBS 가요대전' 무대",
           "description": "스타뉴스 최신 기사 · 'K팝 퀸' 역대급 근황, 몰라보게 예뻐졌다..보아, 18년만 'SBS 가요대전' 무대",
-          "priority": 100,
+          "priority": 99,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/25/2026122509412990926",
           "sourceLabel": "스타뉴스",
@@ -1634,8 +1694,8 @@
             "무대의상"
           ],
           "expansionSeed": "K팝",
-          "ago": "13분 전",
-          "agoMinutes": 13,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-25T00:48:38.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122509412990926_1.jpg",
           "insight": {
@@ -1667,17 +1727,17 @@
               "'K팝 퀸' 역대급 근황, 몰라보게 예뻐졌다..보아, 18년만 'SBS 가요대전' 무대"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-25T01:03:34.058Z"
+            "collectedAt": "2026-12-25T02:09:11.983Z"
           }
         },
         {
-          "id": "issue-2",
-          "rank": 2,
+          "id": "issue-3",
+          "rank": 3,
           "keyword": "KCM♥방예원 부부, 알고 보니 '넷째' 품고 지각 결혼식..\"출산 예정일? 내년 6월\"",
           "title": "KCM♥방예원 부부, 알고 보니 '넷째' 품고 지각 결혼식..\"출산 예정일? 내년 6월\"",
           "rawKeyword": "KCM♥방예원 부부, 알고 보니 '넷째' 품고 지각 결혼식..\"출산 예정일? 내년 6월\"",
           "description": "스타뉴스 최신 기사 · KCM♥방예원 부부, 알고 보니 '넷째' 품고 지각 결혼식..\"출산 예정일? 내년 6월\"",
-          "priority": 99,
+          "priority": 98,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/25/2026122509171459059",
           "sourceLabel": "스타뉴스",
@@ -1692,8 +1752,8 @@
             "부부의세계"
           ],
           "expansionSeed": "부부",
-          "ago": "25분 전",
-          "agoMinutes": 25,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-25T00:37:15.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122509171459059_1.jpg",
           "insight": {
@@ -1725,17 +1785,17 @@
               "KCM♥방예원 부부, 알고 보니 '넷째' 품고 지각 결혼식..\"출산 예정일? 내년 6월\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-25T01:03:34.058Z"
+            "collectedAt": "2026-12-25T02:09:11.983Z"
           }
         },
         {
-          "id": "issue-3",
-          "rank": 3,
+          "id": "issue-4",
+          "rank": 4,
           "keyword": "'이다인 남편' 이승기, 환아들 위해 '300만원' 즉석에서 결제 \"36개월 할부 아닌 '일시불'\"",
           "title": "'이다인 남편' 이승기, 환아들 위해 '300만원' 즉석에서 결제 \"36개월 할부 아닌 '일시불'\"",
           "rawKeyword": "'이다인 남편' 이승기, 환아들 위해 '300만원' 즉석에서 결제 \"36개월 할부 아닌 '일시불'\"",
           "description": "스타뉴스 최신 기사 · '이다인 남편' 이승기, 환아들 위해 '300만원' 즉석에서 결제 \"36개월 할부 아닌 '일시불'\"",
-          "priority": 98,
+          "priority": 97,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/25/2026122509051545501",
           "sourceLabel": "스타뉴스",
@@ -1750,8 +1810,8 @@
             "이다인 이승기"
           ],
           "expansionSeed": "이다인",
-          "ago": "45분 전",
-          "agoMinutes": 45,
+          "ago": "1시간 전",
+          "agoMinutes": 60,
           "publishedLabel": "2026-12-25T00:16:52.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122509051545501_1.jpg",
           "insight": {
@@ -1783,17 +1843,17 @@
               "'이다인 남편' 이승기, 환아들 위해 '300만원' 즉석에서 결제 \"36개월 할부 아닌 '일시불'\""
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-25T01:03:34.058Z"
+            "collectedAt": "2026-12-25T02:09:11.983Z"
           }
         },
         {
-          "id": "issue-4",
-          "rank": 4,
+          "id": "issue-5",
+          "rank": 5,
           "keyword": "'괴물 신인' 코르티스, 데뷔 앨범도 스포티파이 9억 스트리밍",
           "title": "'괴물 신인' 코르티스, 데뷔 앨범도 스포티파이 9억 스트리밍",
           "rawKeyword": "'괴물 신인' 코르티스, 데뷔 앨범도 스포티파이 9억 스트리밍",
           "description": "스타뉴스 최신 기사 · '괴물 신인' 코르티스, 데뷔 앨범도 스포티파이 9억 스트리밍",
-          "priority": 97,
+          "priority": 96,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/25/2026122508312010609",
           "sourceLabel": "스타뉴스",
@@ -1808,8 +1868,8 @@
             "멜론 스트리밍"
           ],
           "expansionSeed": "괴물",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-24T23:39:30.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122508312010609_1.jpg",
           "insight": {
@@ -1841,17 +1901,17 @@
               "'괴물 신인' 코르티스, 데뷔 앨범도 스포티파이 9억 스트리밍"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-25T00:09:51.255Z"
+            "collectedAt": "2026-12-25T02:09:11.983Z"
           }
         },
         {
-          "id": "issue-5",
-          "rank": 5,
+          "id": "issue-6",
+          "rank": 6,
           "keyword": "'이혼' 클라라, 가족 일상 최초 공개",
           "title": "'이혼' 클라라, 가족 일상 최초 공개",
           "rawKeyword": "'이혼' 클라라, 가족 일상 최초 공개",
           "description": "스타뉴스 최신 기사 · '이혼' 클라라, 가족 일상 최초 공개",
-          "priority": 96,
+          "priority": 95,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/25/2026122508201021907",
           "sourceLabel": "스타뉴스",
@@ -1866,8 +1926,8 @@
             "빵빵이의 일상"
           ],
           "expansionSeed": "이혼",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-24T23:30:50.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122508201021907_1.jpg",
           "insight": {
@@ -1899,17 +1959,17 @@
               "'이혼' 클라라, 가족 일상 최초 공개"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-25T00:09:51.255Z"
+            "collectedAt": "2026-12-25T02:09:11.983Z"
           }
         },
         {
-          "id": "issue-6",
-          "rank": 6,
+          "id": "issue-7",
+          "rank": 7,
           "keyword": "'음원 황제' 임영웅, 빌보드 코리아 '글로벌 K-송' 차트 석권..10곡 동시 진입",
           "title": "'음원 황제' 임영웅, 빌보드 코리아 '글로벌 K-송' 차트 석권..10곡 동시 진입",
           "rawKeyword": "'음원 황제' 임영웅, 빌보드 코리아 '글로벌 K-송' 차트 석권..10곡 동시 진입",
           "description": "스타뉴스 최신 기사 · '음원 황제' 임영웅, 빌보드 코리아 '글로벌 K-송' 차트 석권..10곡 동시 진입",
-          "priority": 95,
+          "priority": 94,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/music/2026/12/25/2026122506293586261",
           "sourceLabel": "스타뉴스",
@@ -1924,8 +1984,8 @@
             "진입장벽"
           ],
           "expansionSeed": "임영웅",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-24T23:30:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122506293586261_1.jpg",
           "insight": {
@@ -1957,17 +2017,17 @@
               "'음원 황제' 임영웅, 빌보드 코리아 '글로벌 K-송' 차트 석권..10곡 동시 진입"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-25T00:09:51.255Z"
+            "collectedAt": "2026-12-25T02:09:11.983Z"
           }
         },
         {
-          "id": "issue-7",
-          "rank": 7,
+          "id": "issue-8",
+          "rank": 8,
           "keyword": "임영웅 팬클럽 '울산온기방', 지역 아동에 따뜻한 겨울 선물..연말 맞아 울산 중구 지역아동센터에 400만원 기탁",
           "title": "임영웅 팬클럽 '울산온기방', 지역 아동에 따뜻한 겨울 선물..연말 맞아 울산 중구 지역아동센터에 400만원 기탁",
           "rawKeyword": "임영웅 팬클럽 '울산온기방', 지역 아동에 따뜻한 겨울 선물..연말 맞아 울산 중구 지역아동센터에 400만원 기탁",
           "description": "스타뉴스 최신 기사 · 임영웅 팬클럽 '울산온기방', 지역 아동에 따뜻한 겨울 선물..연말 맞아 울산 중구 지역아동센터에 400만원 기탁",
-          "priority": 94,
+          "priority": 93,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/25/2026122506230681173",
           "sourceLabel": "스타뉴스",
@@ -1982,8 +2042,8 @@
             "임영웅 성시경"
           ],
           "expansionSeed": "임영웅",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-24T23:30:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122506230681173_1.jpg",
           "insight": {
@@ -2015,17 +2075,17 @@
               "임영웅 팬클럽 '울산온기방', 지역 아동에 따뜻한 겨울 선물..연말 맞아 울산 중구 지역아동센터에 400만원 기탁"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-25T00:09:51.255Z"
+            "collectedAt": "2026-12-25T02:09:11.983Z"
           }
         },
         {
-          "id": "issue-8",
-          "rank": 8,
+          "id": "issue-9",
+          "rank": 9,
           "keyword": "3년째 이어온 연말 나눔..임영웅 팬클럽 '영웅시대 광주전남', 아동 위한 맞춤형 김장김치 200만원 상당 전달",
           "title": "3년째 이어온 연말 나눔..임영웅 팬클럽 '영웅시대 광주전남', 아동 위한 맞춤형 김장김치 200만원 상당 전달",
           "rawKeyword": "3년째 이어온 연말 나눔..임영웅 팬클럽 '영웅시대 광주전남', 아동 위한 맞춤형 김장김치 200만원 상당 전달",
           "description": "스타뉴스 최신 기사 · 3년째 이어온 연말 나눔..임영웅 팬클럽 '영웅시대 광주전남', 아동 위한 맞춤형 김장김치 200만원 상당 전달",
-          "priority": 93,
+          "priority": 92,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/25/2026122506075041965",
           "sourceLabel": "스타뉴스",
@@ -2040,8 +2100,8 @@
             "3년째최저시급"
           ],
           "expansionSeed": "이어온",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-24T23:30:00.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122506075041965_1.jpg",
           "insight": {
@@ -2073,17 +2133,17 @@
               "3년째 이어온 연말 나눔..임영웅 팬클럽 '영웅시대 광주전남', 아동 위한 맞춤형 김장김치 200만원 상당 전달"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-25T00:09:51.255Z"
+            "collectedAt": "2026-12-25T02:09:11.983Z"
           }
         },
         {
-          "id": "issue-9",
-          "rank": 9,
+          "id": "issue-10",
+          "rank": 10,
           "keyword": "허경환, '임신' 예비 신부 정체 공개",
           "title": "허경환, '임신' 예비 신부 정체 공개",
           "rawKeyword": "허경환, '임신' 예비 신부 정체 공개",
           "description": "스타뉴스 최신 기사 · 허경환, '임신' 예비 신부 정체 공개",
-          "priority": 92,
+          "priority": 91,
           "source": "issue",
           "officialUrl": "https://www.starnewskorea.com/star/2026/12/25/2026122508145965798",
           "sourceLabel": "스타뉴스",
@@ -2098,8 +2158,8 @@
             "예비소집일"
           ],
           "expansionSeed": "허경환",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
+          "ago": "2시간 전",
+          "agoMinutes": 120,
           "publishedLabel": "2026-12-24T23:19:15.000Z",
           "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122508145965798_1.jpg",
           "insight": {
@@ -2131,69 +2191,11 @@
               "허경환, '임신' 예비 신부 정체 공개"
             ],
             "extraction": "playwright",
-            "collectedAt": "2026-12-25T00:09:51.255Z"
-          }
-        },
-        {
-          "id": "issue-10",
-          "rank": 10,
-          "keyword": "'덩어리즈' 구성환·이선민, 김신영 위한 서프라이즈 생일 파티",
-          "title": "'덩어리즈' 구성환·이선민, 김신영 위한 서프라이즈 생일 파티",
-          "rawKeyword": "'덩어리즈' 구성환·이선민, 김신영 위한 서프라이즈 생일 파티",
-          "description": "스타뉴스 최신 기사 · '덩어리즈' 구성환·이선민, 김신영 위한 서프라이즈 생일 파티",
-          "priority": 91,
-          "source": "issue",
-          "officialUrl": "https://www.starnewskorea.com/star/2026/12/25/2026122508065183661",
-          "sourceLabel": "스타뉴스",
-          "expansions": [
-            "김신영 나무위키",
-            "김신영 롤팬",
-            "김신영 라디오",
-            "김신영 다이어트",
-            "김신영 냄비",
-            "김신영 피자",
-            "헤어질결심 김신영",
-            "김신영 집"
-          ],
-          "expansionSeed": "김신영",
-          "ago": "1시간 전",
-          "agoMinutes": 60,
-          "publishedLabel": "2026-12-24T23:14:28.000Z",
-          "image": "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122508065183661_1.jpg",
-          "insight": {
-            "titles": {
-              "seo": "'덩어리즈' 구성환·이선민, 김신영 위한 서프라이즈 생일 파티 최신 이슈와 핵심 내용 정리",
-              "home": "'덩어리즈' 구성환·이선민, 김신영 위한 서프라이즈 생일 파티, '덩어리즈' 구성환·이선민, 김신영 위한 서프라이즈 생일 파티 관련 확인할 점",
-              "topic": "'덩어리즈' 구성환·이선민, 김신영 위한 서프라이즈 생일 파티",
-              "topicGroup": "이슈 실시간 검색어"
-            },
-            "facts": [
-              {
-                "text": "스타뉴스 최신 기사 · '덩어리즈' 구성환·이선민, 김신영 위한 서프라이즈 생일 파티",
-                "sourceIndex": 0
-              }
-            ],
-            "links": [
-              {
-                "url": "https://www.starnewskorea.com/star/2026/12/25/2026122508065183661",
-                "press": "스타뉴스"
-              }
-            ],
-            "images": [
-              "https://image.starnewskorea.com/i/11-160/21/2026/12/2026122508065183661_1.jpg"
-            ],
-            "press": [
-              "스타뉴스"
-            ],
-            "headlines": [
-              "'덩어리즈' 구성환·이선민, 김신영 위한 서프라이즈 생일 파티"
-            ],
-            "extraction": "playwright",
-            "collectedAt": "2026-12-25T00:09:51.255Z"
+            "collectedAt": "2026-12-25T02:09:11.983Z"
           }
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-25T01:05:28.181Z"
+  "updatedAt": "2026-12-25T02:11:18.900Z"
 }
