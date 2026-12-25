@@ -8,7 +8,7 @@ import { runOptimistic } from '../../lib/communityOptimistic';
 import { mergeServerComments } from '../../lib/communityOutbox';
 import { isQnaPost } from '../../lib/communityQna.mjs';
 import { reportAction } from '../../lib/communityReport.mjs';
-import { buildShareText, sharePost } from '../../lib/communityShare.mjs';
+import { buildShareText, isPublished, sharePost } from '../../lib/communityShare.mjs';
 import { copyWithSelection } from '../../lib/copyWithSelection';
 import { useAcceptAnswer } from '../../lib/useAcceptAnswer';
 import { loginPath } from '../../lib/siteAuthModel.mjs';
@@ -113,7 +113,8 @@ function PostDetail({ id, boards, boardId, profile, reportConfig, preview = null
     // A phone opens its share sheet (KakaoTalk and the rest); a desktop copies the text, which is what people paste there.
     const share = async () => {
         const touch = typeof window.matchMedia === 'function' && window.matchMedia('(pointer: coarse)').matches;
-        const outcome = await sharePost(buildShareText(post, window.location.origin), {
+        const published = await isPublished(post);
+        const outcome = await sharePost(buildShareText(post, window.location.origin, { published }), {
             share: touch && typeof navigator.share === 'function' ? (data) => navigator.share(data) : undefined,
             copy: navigator.clipboard ? (text) => navigator.clipboard.writeText(text) : undefined,
             copyLegacy: copyWithSelection,

@@ -16,6 +16,8 @@ type Props = {
     boards: readonly BoardConfig[];
     boardId: string;
     preview?: PostItem | null;
+    /** The post built into the page (public address): shown at once, then refreshed from the server. */
+    first?: PostItem | null;
     /** The server says this post is for members (or the server is still members-only): the page shows the login. */
     onBlocked: () => void;
 };
@@ -23,20 +25,22 @@ type Props = {
 const nothing = () => undefined;
 
 /** One post for a guest: the text and pictures; like and report lead to the login, comments are for members. */
-function GuestPostDetail({ id, boards, boardId, preview = null, onBlocked }: Props) {
+function GuestPostDetail({ id, boards, boardId, preview = null, first = null, onBlocked }: Props) {
     const navigate = useNavigate();
-    const [post, setPost] = useState<PostItem | null>(null);
-    const [status, setStatus] = useState<'loading' | 'ready' | 'error'>('loading');
+    const [post, setPost] = useState<PostItem | null>(first);
+    const [status, setStatus] = useState<'loading' | 'ready' | 'error'>(first ? 'ready' : 'loading');
     const [message, setMessage] = useState('');
 
     useEffect(() => {
         let alive = true;
-        setStatus('loading');
-        setPost(null);
+        setStatus(first ? 'ready' : 'loading');
+        setPost(first);
         void boardApi.post(id).then((result) => {
             if (!alive) return;
             if (!result.ok) {
                 if (isLoginReply(result.code)) onBlocked();
+                // A busy server does not take away the copy the page came with; a post that is gone does.
+                else if (first && result.code !== 'NOT_FOUND') return;
                 setStatus('error');
                 setMessage(result.message);
                 return;

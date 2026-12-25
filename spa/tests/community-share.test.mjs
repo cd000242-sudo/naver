@@ -1,8 +1,8 @@
-// [2026-11-20] Owner: "내가 쓴 글 공유할 수 있도록 — 카톡이나 원하는 곳에". The community is login-only, so what is
-// shared is the title, a short summary and the address: the reader gets the gist at once and the full post after login.
+// [2026-11-20] Owner: "내가 쓴 글 공유할 수 있도록 — 카톡이나 원하는 곳에". What is shared is the title, a short summary
+// and the address. [2026-12-25] Posts of the open boards have their own public page, so no login note there.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildShareText, sharePost, shareSummaryLines } from '../src/lib/communityShare.mjs';
+import { buildShareText, isPublished, sharePost, shareSummaryLines } from '../src/lib/communityShare.mjs';
 
 const run = (x) => ({ x });
 const rich = (...blocks) => JSON.stringify({ v: 1, blocks });
@@ -34,10 +34,10 @@ test('summary: a "요약" heading followed by something other than a list falls 
     assert.deepEqual(shareSummaryLines(post({ body })), ['요약 목록이 아닌 문단']);
 });
 
-test('share text: title, bulleted summary, then the post address with the login note', () => {
-    const shared = buildShareText(post(), 'https://leaderspro.kr');
+test('share text: title, bulleted summary, then the public address of a published news post', () => {
+    const shared = buildShareText(post(), 'https://leaderspro.kr', { published: true });
     assert.equal(shared.title, '블로그 소식 3가지');
-    assert.equal(shared.url, 'https://leaderspro.kr/community?board=news&post=p_0123456789abcdef');
+    assert.equal(shared.url, 'https://leaderspro.kr/news/p_0123456789abcdef');
     assert.equal(shared.text, [
         '블로그 소식 3가지',
         '',
@@ -45,13 +45,29 @@ test('share text: title, bulleted summary, then the post address with the login 
         '· 둘째 줄입니다.',
         '· 셋째 줄입니다.',
         '',
-        '전체 글 보기(로그인 필요): https://leaderspro.kr/community?board=news&post=p_0123456789abcdef',
+        '전체 글 보기: https://leaderspro.kr/news/p_0123456789abcdef',
     ].join('\n'));
 });
 
 test('share text: no summary leaves just the title and the address; a trailing slash on the origin is not doubled', () => {
     const shared = buildShareText(post({ body: '', format: '' }), 'https://leaderspro.kr/');
-    assert.equal(shared.text, '블로그 소식 3가지\n\n전체 글 보기(로그인 필요): https://leaderspro.kr/community?board=news&post=p_0123456789abcdef');
+    assert.equal(shared.text, '블로그 소식 3가지\n\n전체 글 보기: https://leaderspro.kr/community?board=news&post=p_0123456789abcdef');
+});
+
+test('share text: a members-only board keeps its community address and says a login is needed, published or not', () => {
+    const shared = buildShareText(post({ board: 'free', body: '', format: '' }), 'https://leaderspro.kr', { published: true });
+    assert.equal(shared.text, '블로그 소식 3가지\n\n전체 글 보기(로그인 필요): https://leaderspro.kr/community?board=free&post=p_0123456789abcdef');
+});
+
+test('the public page is asked for before its address is shared; a missing page, no answer or a private post says no', async () => {
+    const asked = [];
+    const answer = (ok) => async (path, init) => { asked.push(`${init.method} ${path}`); return { ok }; };
+    assert.equal(await isPublished(post(), answer(true)), true);
+    assert.equal(await isPublished(post(), answer(false)), false);
+    assert.equal(await isPublished(post(), async () => { throw new Error('offline'); }), false);
+    assert.equal(await isPublished(post({ board: 'free' }), answer(true)), false);
+    assert.equal(await isPublished(post({ isPrivate: true }), answer(true)), false);
+    assert.deepEqual(asked, ['HEAD /news/p_0123456789abcdef', 'HEAD /news/p_0123456789abcdef']);
 });
 
 test('sharing: the device share sheet is used when there is one, and gets the whole text', async () => {

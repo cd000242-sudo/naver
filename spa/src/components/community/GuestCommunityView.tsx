@@ -36,6 +36,8 @@ type Props = {
     onBlocked?: () => void;
     /** Boards with a post the reader has not seen: the board menu and the phone tabs mark them with the yellow NEW!. */
     newBoards?: BoardNewMap;
+    /** The post built into the page, when it was opened by its public address (/news/<id>, /notice/<id>). */
+    first?: PostItem | null;
 };
 
 const ALL_NOTE = '전체글은 게시판마다 최신 글 20개씩 모아 보여 드려요.';
@@ -45,7 +47,7 @@ const nothing = () => undefined;
  * /community for a visitor who is not logged in: the 공지사항 / 최근 소식 lists and posts, read only. Writing, the other
  * boards and an old members-only server (LOGIN_REQUIRED) show the login screen of today.
  */
-function GuestCommunityView({ view, feed, boards, next, legacy, blocked = false, onBlocked = nothing, newBoards = {} }: Props) {
+function GuestCommunityView({ view, feed, boards, next, legacy, blocked = false, onBlocked = nothing, newBoards = {}, first = null }: Props) {
     const navigate = useNavigate();
     const grades = useMemo(() => gradeGuide(feed.config), [feed.config]);
     const scoreRules = useMemo(() => scoreRulesText(feed.config?.scoreRules), [feed.config]);
@@ -82,7 +84,7 @@ function GuestCommunityView({ view, feed, boards, next, legacy, blocked = false,
                 <div className="cm-main">
                     <BoardTabs boards={boards} boardId={view.board} hrefOf={guestBoardHref} newBoards={newBoards} />
                     {locked ? <SecretLockCard /> : view.post ? (
-                        <GuestPostDetail key={view.post} id={view.post} boards={boards} boardId={view.board} preview={preview} onBlocked={onBlocked} />
+                        <GuestPostDetail key={view.post} id={view.post} boards={boards} boardId={view.board} preview={preview} first={first} onBlocked={onBlocked} />
                     ) : (
                         <>
                             {/* An empty ranking at the top only says "nobody is here"; it comes back with the first liked post. */}

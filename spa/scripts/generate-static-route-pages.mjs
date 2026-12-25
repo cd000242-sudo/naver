@@ -85,9 +85,14 @@ const routes = [
   // picked by ?board= inside /community, and a share card cannot differ by query, so each kind gets its own path
   // that opens the notice board (App.tsx redirects).
   {
+    path: 'news',
+    title: '블로그 AI 소식 모음 | 리더스프로',
+    description: '네이버 블로그·구글·챗GPT·클로드·제미나이 새 소식을 블로그 하는 분 기준으로 정리합니다. 무엇이 바뀌었고 오늘 무엇을 하면 되는지 적었습니다.',
+  },
+  {
     path: 'notice',
-    title: '공지사항 | Leaders Pro',
-    description: 'Leaders Pro 의 주요 소식과 공지를 확인하세요.',
+    title: '공지사항·업데이트 내역 | 리더스프로',
+    description: '리더스 네이버 자동화·LEWORD·Orbit 업데이트 내역과 무료강의 실습 자료, 사용 안내를 확인하세요.',
   },
   {
     path: 'updates',
@@ -359,6 +364,7 @@ const OG_IMAGE_BY_ROUTE = {
   chatbots: 'og/chatbot.jpg',
   reviews: 'og/revenue.jpg',         // 수익 후기
   community: 'og/community.jpg',
+  news: 'og/community.jpg',
   notice: 'og/notice.jpg',
   updates: 'og/updates.jpg',
   tips: 'og/tips.jpg',

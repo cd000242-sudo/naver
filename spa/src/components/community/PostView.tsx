@@ -6,6 +6,7 @@ import { useAvatars } from '../../lib/useAvatars';
 import Avatar from './Avatar';
 import { GradeBadge, NoticeBadge, QnaChip, StatusBadge } from './Badges';
 import { PrivateChip } from './PrivatePost';
+import PlainBody from './PlainBody';
 import RichBody from './RichBody';
 import NoticeAttachments from '../NoticeAttachments';
 
@@ -58,7 +59,7 @@ function PostView({ post, boards, busy = false, onLike, onReport, onEdit, onDele
                     <span className="cm-promo-given">이 사람이 들른 글 {post.given}</span>
                 </div>
             ) : null}
-            {post.format === 'rich' ? <RichBody postId={post.id} body={post.body} /> : <div className="cm-body">{post.body}</div>}
+            {post.format === 'rich' ? <RichBody postId={post.id} body={post.body} /> : <PlainBody body={post.body} links={post.notice} />}
             {post.notice && <NoticeAttachments files={post.attachments} />}
             <footer className="cm-post-actions">
                 {(post.mine && !post.notice) || !post.likable

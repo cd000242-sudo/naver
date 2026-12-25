@@ -1,12 +1,15 @@
-// Sharing a community post outside the site (KakaoTalk, messages, anywhere the device offers). The community is
-// login-only, so the shared text carries the title, a short summary and the address: the reader gets the gist at once
-// and opens the full post after logging in. Pure: the browser pieces (share sheet, clipboard) are passed in.
+// Sharing a community post outside the site (KakaoTalk, messages, anywhere the device offers). The shared text carries
+// the title, a short summary and the address, so the reader gets the gist at once. A post of an open board (공지사항 /
+// 최근 소식) opens for everybody; the other boards open after a login, and the text says so.
+// Pure: the browser pieces (share sheet, clipboard) are passed in.
 import { communityPath } from './communityModel.mjs';
 import { parseRichBody, richExcerpt } from './communityRich.mjs';
+import { publicPostPath } from './publicPosts.mjs';
 
 const SUMMARY_LINES = 3;
 const EXCERPT_MAX = 120;
 const LOGIN_NOTE = '전체 글 보기(로그인 필요)';
+const OPEN_NOTE = '전체 글 보기';
 /** How long the clipboard may take before the older copy is tried. */
 const COPY_TIMEOUT_MS = 1200;
 
@@ -27,11 +30,26 @@ export function shareSummaryLines(post) {
     return excerpt ? [excerpt] : [];
 }
 
-/** `{ title, text, url }` for one post; `text` is complete on its own (it ends with the address). */
-export function buildShareText(post, origin) {
-    const url = `${String(origin ?? '').replace(/\/+$/, '')}${communityPath({ board: post.board, post: post.id })}`;
+/** Whether the post's own page is already on the site (it is built within the hour after posting). Never throws. */
+export async function isPublished(post, fetchImpl = globalThis.fetch) {
+    const path = publicPostPath(post);
+    if (!path) return false;
+    try {
+        return (await fetchImpl(path, { method: 'HEAD', cache: 'no-store', signal: AbortSignal.timeout(COPY_TIMEOUT_MS) })).ok;
+    } catch {
+        return false;
+    }
+}
+
+/**
+ * `{ title, text, url }` for one post; `text` is complete on its own (it ends with the address). With `published` the
+ * address is the post's own page (a link card shows its title and picture); until that page exists, the community's.
+ */
+export function buildShareText(post, origin, { published = false } = {}) {
+    const open = publicPostPath(post);
+    const url = `${String(origin ?? '').replace(/\/+$/, '')}${published && open ? open : communityPath({ board: post.board, post: post.id })}`;
     const lines = shareSummaryLines(post).map((line) => `· ${line}`);
-    const text = [post.title, ...(lines.length > 0 ? ['', ...lines] : []), '', `${LOGIN_NOTE}: ${url}`].join('\n');
+    const text = [post.title, ...(lines.length > 0 ? ['', ...lines] : []), '', `${open ? OPEN_NOTE : LOGIN_NOTE}: ${url}`].join('\n');
     return { title: post.title, text, url };
 }
 

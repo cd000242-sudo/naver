@@ -1,14 +1,18 @@
-import { useEffect, useRef, useState } from 'react';
+import { useContext, useEffect, useRef, useState } from 'react';
 import { fetchPostImage } from '../../lib/communityPostImage';
+import { PublishedPictures } from './publishedPictures';
 
 type Props = { postId: string; imageId: string; alt: string };
 
-/** One picture of a post. The server is asked only when it scrolls near the screen; until then a quiet box holds its place. */
+/** One picture of a post. A picture published as a file with the page is shown from there; otherwise the server is asked only when it scrolls near the screen; until then a quiet box holds its place. */
 function PostImage({ postId, imageId, alt }: Props) {
     const holder = useRef<HTMLElement>(null);
     const [near, setNear] = useState(false);
     const [state, setState] = useState<{ src: string } | { error: string } | null>(null);
     const [again, setAgain] = useState(0);
+    const [lost, setLost] = useState(false);
+    const published = useContext(PublishedPictures)[imageId];
+    const ready = published && !lost ? published : '';
 
     useEffect(() => {
         const element = holder.current;
@@ -17,15 +21,19 @@ function PostImage({ postId, imageId, alt }: Props) {
         const watch = new IntersectionObserver((entries) => { if (entries.some((entry) => entry.isIntersecting)) setNear(true); }, { rootMargin: '300px' });
         watch.observe(element);
         return () => watch.disconnect();
-    }, [near]);
+    }, [near, ready]);
 
     useEffect(() => {
-        if (!near) return undefined;
+        if (!near || ready) return undefined;
         let alive = true;
         setState(null);
         void fetchPostImage(postId, imageId).then((result) => { if (alive) setState(result.ok ? { src: result.src } : { error: result.message }); });
         return () => { alive = false; };
-    }, [near, postId, imageId, again]);
+    }, [near, ready, postId, imageId, again]);
+
+    if (ready) {
+        return <figure className="cm-pic"><img src={ready} alt={alt} loading="lazy" decoding="async" onError={() => setLost(true)} /></figure>;
+    }
 
     if (state && 'src' in state) {
         return <figure className="cm-pic"><img src={state.src} alt={alt} loading="lazy" decoding="async" /></figure>;

@@ -6,7 +6,7 @@
   "description": "Leaders Pro 사이트 SPA — React 18 + Vite + TS",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build && node scripts/strip-affiliate-goods.mjs dist/data/affiliate-campaigns.json && node scripts/generate-static-route-pages.mjs && node scripts/build-daily.mjs",
+    "build": "tsc --noEmit && vite build && node scripts/strip-affiliate-goods.mjs dist/data/affiliate-campaigns.json && node scripts/generate-static-route-pages.mjs && node scripts/build-public-posts.mjs && node scripts/build-daily.mjs",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit"
   },

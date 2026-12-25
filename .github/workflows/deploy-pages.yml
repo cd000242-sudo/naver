@@ -50,6 +50,9 @@ jobs:
       - name: Verify Muse referral sharing and navigation
         run: node --test spa/tests/muse*.test.mjs spa/tests/nav-menu-model.test.mjs spa/tests/navbar-render.test.mjs spa/tests/navbar-style.test.mjs scripts/tests/muse-referrals*.test.mjs scripts/tests/prepare-muse-gas.test.mjs
 
+      - name: Verify public post pages, sitemap and sharing
+        run: node --test spa/tests/public-post*.test.mjs spa/tests/community-share.test.mjs
+
       - name: Verify classroom, course links and worker tour
         run: node --test spa/tests/classroom*.test.mjs spa/tests/studio-tour.test.mjs spa/tests/worker-tour.test.mjs
 
@@ -124,7 +127,7 @@ jobs:
             ! -name 'fail.html' \
             ! -name 'leword-pro-web.html' \
             -exec cp _site/index.html {} \;
-          routes=(products detail leword-detail leword orbit pricing download chatbots muse-tokens reviews community login signup me lookup refund privacy terms)
+          routes=(products detail leword-detail leword orbit pricing download chatbots muse-tokens reviews community news notice updates tips login signup me lookup refund privacy terms)
           for page in "${routes[@]}"; do
             if [ -f "_site/${page}/index.html" ]; then
               cp "_site/${page}/index.html" "_site/${page}.html"
@@ -158,3 +161,9 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      # New and changed posts only (spa/scripts/build-public-posts.mjs writes the list); search engines then read them sooner.
+      - name: Tell the search engines about new posts
+        continue-on-error: true
+        timeout-minutes: 2
+        run: node spa/scripts/notify-search.mjs "$RUNNER_TEMP/search-urls.json"

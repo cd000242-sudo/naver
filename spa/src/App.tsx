@@ -24,6 +24,7 @@ const ChatbotsPage = lazy(() => import('./pages/ChatbotsPage'));
 const MuseTokensPage = lazy(() => import('./pages/MuseTokensPage'));
 const ReviewsPage = lazy(() => import('./pages/ReviewsPage'));
 const CommunityEntry = lazy(() => import('./pages/CommunityEntry'));
+const PublicPostPage = lazy(() => import('./pages/PublicPostPage'));
 const MyPage = lazy(() => import('./pages/MyPage'));
 const LookupPage = lazy(() => import('./pages/LookupPage'));
 const RefundPage = lazy(() => import('./pages/RefundPage'));
@@ -97,6 +98,10 @@ function App() {
                     <Route path="/signup" element={<SignupPage />} />
                     <Route path="/community" element={<CommunityEntry />} />
                     <Route path="/community.html" element={<CommunityEntry />} />
+                    {/* Public address of one post of an open board: what search results and shared links open. */}
+                    <Route path="/news/:postId" element={<PublicPostPage board="news" />} />
+                    <Route path="/notice/:postId" element={<PublicPostPage board="notice" />} />
+                    <Route path="/news" element={<Navigate to="/community?board=news" replace />} />
                     {/* Share addresses with their own link cards (notice / update / tip): all open the notice board. */}
                     {['/notice', '/updates', '/tips'].flatMap((path) => [path, `${path}.html`]).map((path) => (
                         <Route key={path} path={path} element={<Navigate to="/community?board=notice" replace />} />
